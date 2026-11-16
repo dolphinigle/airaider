@@ -113,7 +113,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
  */
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {
   const made: Record<string, number> = {}, starved: Record<string, string[]> = {};
-  if (plan.auto) b.tiles = plan.tiles.map(r => r.good); // the Auto planner's paint stays on the tiles (Manual picks up from it)
+  if (plan.auto) b.tiles = plan.tiles.map(r => r.key); // the Auto planner's paint stays on the tiles (Manual picks up from it)
   const tiles: Record<string, number> = {}, hands: Record<string, Set<string>> = {};
   for (const r of plan.tiles) {
     if (!r.good) continue;
@@ -370,7 +370,9 @@ interface Basket { unit: Merc; need: string; items: { tier: number; good: string
 /**
  * Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short
  * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
- * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment and the dreads only through their building.
+ * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment only through its building. D-0903: a thrall
+ * draws its two dreads' tier-1 goods (the five basics: Keep's water, vegetables, herbs and linen, Discipline's wood) the same way,
+ * always on: through the building's tier-1 items when it serves, else as a ration with no Terror.
  */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
@@ -380,7 +382,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
       // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
       const free = !u.thrall && needFree(s, need) && !!nb && nb.eff > 0;
       const served = free || serving(s, need);
-      if (!served && (u.thrall || !isBasic(need))) continue;
+      if (!served && !u.thrall && !isBasic(need)) continue; // D-0903: a thrall's dreads draw their tier-1 basics as a ration too
       const items: Basket['items'] = [];
       if (served) {
         const ne = nodeEffs(s, nb!);

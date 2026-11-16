@@ -10,7 +10,7 @@
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
-import { autoNodeReady, boostMods, tileGate } from '../base/tiles';
+import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
@@ -117,11 +117,15 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   const b = s.base.buildings[name], p = projectedState(s), made = p.base.made[name]?.[good] ?? 0;
   const target = b?.targets?.[good];
   if (!b || target == null || (s.stock[good] ?? 0) + made + 0.05 < target) return { units: made, atTarget: false };
-  const recipes = GOODS[good]?.sources.find(x => x.building === name)?.recipes ?? [];
-  const inputs = recipes.length ? Math.max(...recipes.map(r => (r.length ? Math.min(...r.map(x => s.stock[x] ?? 0)) : Infinity))) : Infinity;
-  // D-0549: the work its tiles of that good could take this week (the workers' work, capped at those tiles), at its effectiveness
-  const w = p.base.wp[name], work = Math.min(w?.tiles?.raw ?? 0, b.tiles.filter(x => x === good).length) * ((w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff);
-  const all = Math.min(inputs, work / unitWork(good));
+  // D-0549: the work its tiles of that good could take this week (the workers' work, capped at those tiles), at its effectiveness;
+  // D-0871, D-0894: each recipe tile at its own work, capped by its own inputs in stock (the work shared by tile count)
+  const w = p.base.wp[name], keys = b.tiles.filter((x): x is string => !!x && tileGood(x) === good), per = (w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff;
+  const share = keys.length ? Math.min(w?.tiles?.raw ?? 0, keys.length) / keys.length : 0;
+  let all = 0;
+  for (const k of new Set(keys)) {
+    const rc = tileRecipe(name, k) ?? [], n = keys.filter(x => x === k).length;
+    all += Math.min(rc.length ? Math.min(...rc.map(x => s.stock[x] ?? 0)) : Infinity, (n * share * per) / unitWork(good, rc));
+  }
   return { units: Math.max(made, all), atTarget: all > made + 0.05 };
 }
 /** A goods building's main good: the good it makes most this week (the engine's key number), else last week's, else its first starting good. */

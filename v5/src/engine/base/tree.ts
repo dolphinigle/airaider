@@ -23,29 +23,30 @@ export const isDread = (need: string): boolean => need === 'Keep' || need === 'D
 
 // ------------------------------------------------------------ goods: value and unit work (D-0302)
 
-/** The cheapest-listed (first) recipe at a good's first source; [] for a good gathered from nothing. */
+/** The first-listed recipe at a good's first source; [] for a good gathered from nothing. */
 const firstRecipe = (good: string): string[] => GOODS[good]?.sources[0]?.recipes[0] ?? [];
 
-/** The frame's reading of a good's worth: its first recipe's inputs at this reading + its own work (≈ the tier frame). Only
- *  unitWork reads it, to back a good's own work out of the frame; every price reads goodValue (D-0800). */
-const framedValue = (good: string): number => firstRecipe(good).reduce((a, x) => a + framedValue(x), 0) + unitWork(good);
+/** The frame's reading of a good's worth: its first recipe's inputs at this reading + that recipe's own work (≈ the tier frame).
+ *  Only unitWork reads it, to back a recipe's own work out of the frame; every price reads goodValue (D-0800). */
+const framedValue = (good: string): number => firstRecipe(good).reduce((a, x) => a + framedValue(x), 0) + unitWork(good, firstRecipe(good));
 
 /**
- * A unit's own work in WP (D-0302: "a unit costs its own work in WP"), what a tile pays a unit whatever recipe it runs. Claude's
- * reading (base.md Open details): the tier frame (P.base.goodValueWp) minus its first recipe's inputs, at least P.base.minUnitWork.
+ * A unit's own work in WP (D-0302: "a unit costs its own work in WP"), what a tile running `recipe` pays a unit. D-0894: the good's
+ * tier frame (P.base.goodValueWp) less THAT recipe's inputs (their frame reading), at least P.base.minUnitWork; a source gathered
+ * from nothing (`[]`) pays the whole frame. `recipe` absent: the good's first recipe at its first source (a reading with no tile).
  */
-export function unitWork(good: string): number {
+export function unitWork(good: string, recipe: string[] = firstRecipe(good)): number {
   const g = GOODS[good];
   if (!g) return 1;
-  const inputs = firstRecipe(good).reduce((a, x) => a + framedValue(x), 0);
+  const inputs = recipe.reduce((a, x) => a + framedValue(x), 0);
   return Math.max(P.base.minUnitWork, P.base.goodValueWp[g.tier - 1]! - inputs);
 }
 
 let VALUES: Map<string, number> | undefined, VALUES_OF: number[] = []; // the frame and minimum it was computed on (a bench --set may change them)
 /**
- * D-0302, D-0800: a good's value is the WP to make it the cheapest way: its own work + the cheapest recipe's inputs over every
- * source (a gathered source's recipe is nothing). Computed, never set, once for every good: costs relaxed to a fixed point, so a
- * recipe cycle never lowers a value (every own work is above 0). Every price in WP or gold reads it.
+ * D-0302, D-0800: a good's value is the WP to make it the cheapest way: over every source's recipes (a gathered source's recipe is
+ * nothing), the inputs plus that recipe's own work (D-0894), the lowest. Computed, never set, once for every good: costs relaxed to a
+ * fixed point, so a recipe cycle never lowers a value (every own work is above 0). Every price in WP or gold reads it.
  */
 export function goodValue(good: string): number {
   const f = P.base.goodValueWp;
@@ -55,9 +56,8 @@ export function goodValue(good: string): number {
     for (let changed = true; changed;) {
       changed = false;
       for (const [g, def] of Object.entries(GOODS)) {
-        let best = Infinity;
-        for (const src of def.sources) for (const r of src.recipes.length ? src.recipes : [[]]) best = Math.min(best, r.reduce((a, x) => a + (v.get(x) ?? Infinity), 0));
-        const next = best + unitWork(g);
+        let next = Infinity;
+        for (const src of def.sources) for (const r of src.recipes.length ? src.recipes : [[]]) next = Math.min(next, r.reduce((a, x) => a + (v.get(x) ?? Infinity), 0) + unitWork(g, r));
         if (next < v.get(g)! - 1e-12) { v.set(g, next); changed = true; }
       }
     }

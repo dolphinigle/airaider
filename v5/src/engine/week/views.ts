@@ -15,7 +15,7 @@ import { loanedOut } from '../contracts/read';
 import { payFactor, payRule } from '../contracts';
 import { starOdds } from '../quest/board';
 import { needFree, outputMult } from '../events/read';
-import { boostMods, lastGood, recipesAt, tileGate, tilePrice, tileYield } from '../base/tiles';
+import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
@@ -346,14 +346,23 @@ export interface TileGood {
   gate: number;              // D-0552: the Job skill level its tiles need (1: none)
   gateText: string | null;   // "Cooking 3" (null: no gate)
   met: boolean;              // a present worker meets the gate
+  picks: TilePick[];         // D-0871: its recipe tiles (one for a good with one way here); perTile above is the cheapest's
+}
+/** D-0871: one recipe tile a building may paint (the picker's row): its key, its name ("oil ← fish"), a full tile's units at its own work (D-0894), what a unit eats. */
+export interface TilePick {
+  key: string; good: string; label: string; icon: string; perTile: number; tiles: number;
+  ratio: string | null;      // "1 fish → 1 oil"; null: made from nothing
+  inputs: { good: string; icon: string; have: number }[];
+  gate: number; gateText: string | null; met: boolean;
 }
 export interface TileView {
   name: string;
   cells: TileCell[];
   goods: TileGood[];         // every good it may make now, in the building's order
+  picks: TilePick[];         // D-0871: every recipe tile it may paint now (the goods' picks in order): the picker
   raw: number; used: number; unused: number; idle: number;
   price: number;             // the next tile's gold
-  next: string | null;       // the good a bought tile starts as
+  next: string | null;       // the paint a bought tile starts as, named (tileLabel)
   away: string[];            // its workers away this week (the GUI's ghost on idle tiles)
   skill: string | null;      // D-0552: its Job's skill ("Cooking"), the one its gates read
   best: number;              // ... the best present worker's level in it (0: nobody)
@@ -364,7 +373,7 @@ const pctText = (x: number): string => `${Math.round(x * 100)}%`;
 /** The tiles' caption, tip and text status in game words (one place, both UIs). */
 function tileCell(r: TileRow, i: number, b: BuildingState, skill: string | null, best: number): TileCell {
   const gt = r.gate && skill ? `${skill} ${r.gate}` : '';
-  const n = r.good ? `${r.good.charAt(0).toUpperCase()}${r.good.slice(1)} tile` : 'Empty tile', tgt = r.good ? b.targets?.[r.good] : undefined;
+  const lab = r.key ? tileLabel(r.key) : null, n = lab ? `${lab.charAt(0).toUpperCase()}${lab.slice(1)} tile` : 'Empty tile', tgt = r.good ? b.targets?.[r.good] : undefined;
   const needs = (r.needs ?? []).join(' and '), icons = (r.needs ?? []).map(goodGlyph).join('');
   const made = r.units > EPS ? ` · +${figText(r.units)} ${r.good}` : '';
   const [caption, tip, status]: [string, string, string] =
@@ -394,12 +403,21 @@ export function tileView(s: GameState, name: string): TileView | null {
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => !p.gone.has(id)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m);
   const lv = (m: Merc): number => (skill ? Math.round(skillLevel(m, skill as SkillName) * 10) / 10 : 0), best = Math.max(0, ...present.map(lv));
   const eff = w.eff * outputMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b, skill, best));
-  const goods = unlockedGoods(s, b).map((g): TileGood => ({
-    gate: tileGate(name, g), gateText: tileGate(name, g) > 1 && skill ? `${skill} ${tileGate(name, g)}` : null, met: tileGate(name, g) <= 1 || best + 1e-9 >= tileGate(name, g),
-    good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
-    stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: [...new Set(recipesAt(name, g).flat())].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 })),
-    ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `1 ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
-  }));
+  const inputsOf = (xs: string[]): TilePick['inputs'] => [...new Set(xs)].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 }));
+  const goods = unlockedGoods(s, b).map((g): TileGood => {
+    const gate = tileGate(name, g), gateText = gate > 1 && skill ? `${skill} ${gate}` : null, met = gate <= 1 || best + 1e-9 >= gate;
+    const picks = keysCheapFirst(name, g).map((key): TilePick => {
+      const rc = tileRecipe(name, key) ?? [];
+      return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
+        ratio: rc.length ? `${rc.map(x => `1 ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met };
+    });
+    return {
+      gate, gateText, met, picks,
+      good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: picks[0]!.perTile,
+      stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: inputsOf(recipesAt(name, g).flat()),
+      ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `1 ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
+    };
+  });
   const away = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => p.gone.has(id));
   // D-0552: the work left unused and whose: a worker below the lowest gate of the tiles left unworked, else no tile for it
   const open = plan.tiles.filter(x => x.good && (x.state === 'idle' || x.why === 'skill') && x.gate).map(x => x.gate!);
@@ -415,7 +433,7 @@ export function tileView(s: GameState, name: string): TileView | null {
     ...(whose.some(x => x.includes('below')) ? [`below a gate: ${whose.filter(x => x.includes('below')).join('; ')}`] : []),
     ...(plan.tiles.some(r => r.why === 'winter') ? ['Winter: food crops rest'] : []),
   ];
-  return { name, cells, goods, raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: lastGood(b), away, skill, best, spare, warns };
+  return { name, cells, goods, picks: goods.flatMap(g => g.picks), raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: lastGood(b) ? tileLabel(lastGood(b)!) : null, away, skill, best, spare, warns };
 }
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
@@ -433,11 +451,12 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   let icon: string = RESOURCE_GLYPH.work, value = wp, last = lastWp, goods: BuildingKey['goods'] = [], serves: boolean | null = null;
   if (kind === 'goods') {
     const made = pb.made[name] ?? {}, before = s.base.made[name] ?? {}, unlocked = new Set(unlockedGoods(s, b));
-    const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.tiles.filter((g): g is string => !!g && unlocked.has(g))])];
+    const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.tiles.filter((k): k is string => !!k).map(tileGood).filter(g => unlocked.has(g))])];
     goods = names.map(g => ({ good: g, icon: goodGlyph(g), units: made[g] ?? 0, last: before[g] ?? 0 })).sort((x, y) => y.units - x.units || y.last - x.last);
     value = goods[0]?.units ?? 0; // the top good's units under its own icon; every good's are in goods[] (the tile's chip row)
     last = goods[0]?.last ?? 0;
-    icon = goods[0]?.icon ?? goodGlyph(b.tiles.find(g => g) ?? BUILDINGS[name]?.base.goods[0] ?? '');
+    const k0 = b.tiles.find(k => k);
+    icon = goods[0]?.icon ?? goodGlyph(k0 ? tileGood(k0) : BUILDINGS[name]?.base.goods[0] ?? '');
   } else if (kind === 'prestige') {
     icon = RESOURCE_GLYPH.prestige;
     value = pb.prestige.sources[name] ?? 0;

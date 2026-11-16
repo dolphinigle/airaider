@@ -3,7 +3,7 @@ import { BASIC_NEEDS, BUILDINGS, GOODS, LEDGER, NEED_BUILDING } from './data';
 import type { GameState } from './types';
 
 /** The Food group (D-0348): the top bar's Food sum, D-0426's winter halt (calendar.ts) and the hunger ladder's food goods. */
-export const FOOD_GOODS: ReadonlySet<string> = new Set(['vegetables', 'grain', 'fruit', 'milk', 'honey', 'meat', 'fish', 'meal', 'feast', 'bread', 'cheese', 'sweets', 'gruel']);
+export const FOOD_GOODS: ReadonlySet<string> = new Set(['vegetables', 'grain', 'fruit', 'milk', 'honey', 'meat', 'fish', 'mushrooms', 'meal', 'feast', 'roast', 'bread', 'cheese', 'sweets', 'gruel']) // D-0871: mushrooms, not gathered in winter;
 /** D-0451 (Claude's reading): the Medicine need's goods, every good of the ledger's Medicine items: with all of them at zero stock when the squad comes home, the wounded do not heal (roster's homeComing). */
 export const MEDICINE_GOODS: readonly string[] = [...new Set(LEDGER.needs.Medicine!.flatMap(r => r.goods))];
 /** D-0451: is every Medicine good out of stock? (the shortage: no HP heals this week) */

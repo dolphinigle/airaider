@@ -13,7 +13,7 @@ import {
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
   supported,
 } from '../../engine/index';
-import { slotScore } from '../../engine/base';
+import { slotScore, tileLabel } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 
@@ -117,20 +117,24 @@ const JOBS_BOARD: Render = s => {
 function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   const v = tileView(s, b.name);
   if (!v) return [];
-  const w = Math.max(5, ...v.cells.map(c => (c.good ?? '').length)), bar = (x: number): string => '█'.repeat(Math.round(x * 10)) + '░'.repeat(10 - Math.round(x * 10));
+  const lab = (c: { key: string | null }): string => (c.key ? tileLabel(c.key) : '(empty)');
+  const w = Math.max(5, ...v.cells.map(c => lab(c).length)), bar = (x: number): string => '█'.repeat(Math.round(x * 10)) + '░'.repeat(10 - Math.round(x * 10));
   const mode = b.auto && s.base.autoTiles ? 'Auto: lowest stock first until its target' : `Manual${s.base.autoTiles ? '' : '; Auto is a Research unlock'}`;
   const out = [`  Tiles (${mode}): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})${v.spare ? ` · unused ${v.spare}` : ''}`];
-  for (const c of v.cells) out.push(`    ${String(c.index + 1).padStart(2)} ${(c.good ?? '(empty)').padEnd(w)} ${c.good ? bar(c.share) : '          '} ${c.status}${c.workers.length ? ` [${c.workers.map(id => unitName(s, id)).join(', ')}]` : ''}`);
+  for (const c of v.cells) out.push(`    ${String(c.index + 1).padStart(2)} ${lab(c).padEnd(w)} ${c.good ? bar(c.share) : '          '} ${c.status}${c.workers.length ? ` [${c.workers.map(id => unitName(s, id)).join(', ')}]` : ''}`);
   const tb = cs.find(c => c.cmd.t === 'buyTile');
   out.push(`    + tile ${v.cells.length + 1}: ${v.price} g, starts as ${v.next ?? 'empty'}${tb ? ` [${tb.id}]` : ' (short of gold)'}`);
   if (v.warns.length) out.push(`  ${v.warns.join(' · ')}`);
   out.push('  Production this week:');
   for (const g of v.goods) {
     const ins = g.inputs.length ? ` · ${g.ratio ?? 'eats'} (in stock: ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})` : '';
-    out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
+    const many = g.picks.length > 1;
+    out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'}${many ? '' : ` (+${r1(g.perTile)} a full tile)`} · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${many ? '' : ins}`);
+    // D-0871: a good with several recipes here: one tile pick a recipe, each with its key to paint
+    if (many) for (const k of g.picks) out.push(`      ${k.label} [paint "${k.key}"]: ${k.tiles} tile${k.tiles === 1 ? '' : 's'} (+${r1(k.perTile)} a full tile) · ${k.ratio} (in stock: ${k.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})`);
   }
   const ta = cs.find(c => c.cmd.t === 'tileMode');
-  out.push(`  ${b.auto && s.base.autoTiles ? '' : `Paint: tile "${b.name}" <n|a-b|all> <good|none> · `}target "${b.name}" <good> <n|off> (mk<n> raises one by a step)${ta ? ` · tile auto "${b.name}" ${b.auto ? 'off' : 'on'} [${ta.id}]` : ''}`);
+  out.push(`  ${b.auto && s.base.autoTiles ? '' : `Paint: tile "${b.name}" <n|a-b|all> <good|recipe key|none> · `}target "${b.name}" <good> <n|off> (mk<n> raises one by a step)${ta ? ` · tile auto "${b.name}" ${b.auto ? 'off' : 'on'} [${ta.id}]` : ''}`);
   return out;
 }
 

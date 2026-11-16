@@ -137,7 +137,7 @@
   },
   {
    "name": "meat",
-   "tier": 2,
+   "tier": 3,
    "raw": true,
    "perishable": true,
    "sources": [
@@ -159,7 +159,7 @@
      "building": "Hunter's Lodge",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "tier 3 with no feed: a Lodge tile pays the whole tier-3 work a unit, the Pasture's less (its feed carries the rest)",
      "flagged": false
     }
    ]
@@ -255,6 +255,21 @@
    ]
   },
   {
+   "name": "mushrooms",
+   "tier": 2,
+   "raw": true,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [],
+     "note": ": new; food, perishable",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "wood",
    "tier": 1,
    "raw": true,
@@ -292,6 +307,20 @@
      "gathered": true,
      "recipes": [],
      "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "clay",
+   "tier": 3,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Work Yard",
+     "gathered": true,
+     "recipes": [],
+     "note": ": dug beside the sand pit (was the Workshop's, from stone)",
      "flagged": false
     }
    ]
@@ -436,19 +465,16 @@
      "recipes": [
       [
        "planks"
-      ],
-      [
-       "parchment"
       ]
      ],
-     "note": "dice or cards",
+     "note": "dice (the card recipe from parchment went with parchment's tier 3)",
      "flagged": false
     }
    ]
   },
   {
    "name": "parchment",
-   "tier": 2,
+   "tier": 3,
    "raw": false,
    "sources": [
     {
@@ -469,24 +495,6 @@
   },
   {
    "name": "salt",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Workshop",
-     "gathered": false,
-     "recipes": [
-      [
-       "stone"
-      ]
-     ],
-     "note": "ground from rock salt",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "clay",
    "tier": 3,
    "raw": false,
    "sources": [
@@ -498,7 +506,7 @@
        "stone"
       ]
      ],
-     "note": "",
+     "note": "ground from rock salt; tier 3",
      "flagged": false
     }
    ]
@@ -607,6 +615,25 @@
      "gathered": false,
      "recipes": [
       [
+       "wool"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "gloves",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "leather",
        "wool"
       ]
      ],
@@ -888,9 +915,13 @@
       [
        "flowers",
        "salt"
+      ],
+      [
+       "mushrooms",
+       "salt"
       ]
      ],
-     "note": "",
+     "note": ": or mushroom dye",
      "flagged": false
     }
    ]
@@ -951,6 +982,26 @@
       ]
      ],
      "note": "drunk; glassware is the bottle",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fragrance",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "spirits",
+       "glassware"
+      ]
+     ],
+     "note": "perfume: flowers steeped in spirits, bottled",
      "flagged": false
     }
    ]
@@ -1032,21 +1083,16 @@
       ],
       [
        "vegetables",
-       "meat",
-       "fruit"
+       "mushrooms",
+       "fish"
       ],
       [
        "vegetables",
-       "fish",
-       "fruit"
-      ],
-      [
        "meat",
-       "fish",
-       "fruit"
+       "mushrooms"
       ]
      ],
-     "note": "any three of vegetables, meat, fish and fruit",
+     "note": ": vegetables and two of meat, fish and mushrooms",
      "flagged": false
     }
    ]
@@ -1073,6 +1119,28 @@
    ]
   },
   {
+   "name": "roast",
+   "tier": 4,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "meat",
+       "salt",
+       "herbs",
+       "mushrooms"
+      ]
+     ],
+     "note": ": roast with herbs and mushrooms",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "bread",
    "tier": 3,
    "raw": false,
@@ -1083,10 +1151,11 @@
      "gathered": false,
      "recipes": [
       [
-       "grain"
+       "grain",
+       "salt"
       ]
      ],
-     "note": "Bakery upgrade",
+     "note": "Bakery upgrade; salted",
      "flagged": false
     }
    ]
@@ -1102,10 +1171,11 @@
      "gathered": false,
      "recipes": [
       [
-       "milk"
+       "milk",
+       "salt"
       ]
      ],
-     "note": "",
+     "note": "salted",
      "flagged": false
     }
    ]
@@ -1168,14 +1238,9 @@
       [
        "herbs",
        "honey"
-      ],
-      [
-       "herbs",
-       "water",
-       "milk"
       ]
      ],
-     "note": "fruit, honey or milk tea",
+     "note": "fruit or honey tea (the milk tea is gone)",
      "flagged": false
     }
    ]
@@ -1193,9 +1258,13 @@
       [
        "grain",
        "pottery"
+      ],
+      [
+       "mushrooms",
+       "pottery"
       ]
      ],
-     "note": "Brewery upgrade; pottery is the jar",
+     "note": "Brewery upgrade; pottery is the jar; or mushroom beer",
      "flagged": false
     }
    ]
@@ -1233,9 +1302,13 @@
       [
        "grain",
        "water"
+      ],
+      [
+       "mushrooms",
+       "water"
       ]
      ],
-     "note": "",
+     "note": "or mushroom gruel",
      "flagged": false
     }
    ]
@@ -1484,7 +1557,7 @@
     {
      "name": "meat",
      "recipes": [],
-     "note": "",
+     "note": "tier 3 with no feed: a Lodge tile pays the whole tier-3 work a unit, the Pasture's less (its feed carries the rest)",
      "flagged": false
     },
     {
@@ -1503,6 +1576,12 @@
      "name": "fish",
      "recipes": [],
      "note": "fishing upgrade (the Fishery folded in)",
+     "flagged": false
+    },
+    {
+     "name": "mushrooms",
+     "recipes": [],
+     "note": ": new; food, perishable",
      "flagged": false
     }
    ]
@@ -1527,6 +1606,12 @@
      "name": "sand",
      "recipes": [],
      "note": "",
+     "flagged": false
+    },
+    {
+     "name": "clay",
+     "recipes": [],
+     "note": ": dug beside the sand pit (was the Workshop's, from stone)",
      "flagged": false
     }
    ]
@@ -1613,12 +1698,9 @@
      "recipes": [
       [
        "planks"
-      ],
-      [
-       "parchment"
       ]
      ],
-     "note": "dice or cards",
+     "note": "dice (the card recipe from parchment went with parchment's tier 3)",
      "flagged": false
     },
     {
@@ -1641,17 +1723,7 @@
        "stone"
       ]
      ],
-     "note": "ground from rock salt",
-     "flagged": false
-    },
-    {
-     "name": "clay",
-     "recipes": [
-      [
-       "stone"
-      ]
-     ],
-     "note": "",
+     "note": "ground from rock salt; tier 3",
      "flagged": false
     },
     {
@@ -1718,6 +1790,17 @@
      "name": "cloak",
      "recipes": [
       [
+       "wool"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "gloves",
+     "recipes": [
+      [
+       "leather",
        "wool"
       ]
      ],
@@ -1899,9 +1982,13 @@
       [
        "flowers",
        "salt"
+      ],
+      [
+       "mushrooms",
+       "salt"
       ]
      ],
-     "note": "",
+     "note": ": or mushroom dye",
      "flagged": false
     },
     {
@@ -1938,6 +2025,18 @@
       ]
      ],
      "note": "drunk; glassware is the bottle",
+     "flagged": false
+    },
+    {
+     "name": "fragrance",
+     "recipes": [
+      [
+       "flowers",
+       "spirits",
+       "glassware"
+      ]
+     ],
+     "note": "perfume: flowers steeped in spirits, bottled",
      "flagged": false
     },
     {
@@ -1991,21 +2090,16 @@
       ],
       [
        "vegetables",
-       "meat",
-       "fruit"
+       "mushrooms",
+       "fish"
       ],
       [
        "vegetables",
-       "fish",
-       "fruit"
-      ],
-      [
        "meat",
-       "fish",
-       "fruit"
+       "mushrooms"
       ]
      ],
-     "note": "any three of vegetables, meat, fish and fruit",
+     "note": ": vegetables and two of meat, fish and mushrooms",
      "flagged": false
     },
     {
@@ -2021,23 +2115,38 @@
      "flagged": false
     },
     {
+     "name": "roast",
+     "recipes": [
+      [
+       "meat",
+       "salt",
+       "herbs",
+       "mushrooms"
+      ]
+     ],
+     "note": ": roast with herbs and mushrooms",
+     "flagged": false
+    },
+    {
      "name": "bread",
      "recipes": [
       [
-       "grain"
+       "grain",
+       "salt"
       ]
      ],
-     "note": "Bakery upgrade",
+     "note": "Bakery upgrade; salted",
      "flagged": false
     },
     {
      "name": "cheese",
      "recipes": [
       [
-       "milk"
+       "milk",
+       "salt"
       ]
      ],
-     "note": "",
+     "note": "salted",
      "flagged": false
     },
     {
@@ -2073,14 +2182,9 @@
       [
        "herbs",
        "honey"
-      ],
-      [
-       "herbs",
-       "water",
-       "milk"
       ]
      ],
-     "note": "fruit, honey or milk tea",
+     "note": "fruit or honey tea (the milk tea is gone)",
      "flagged": false
     },
     {
@@ -2089,9 +2193,13 @@
       [
        "grain",
        "pottery"
+      ],
+      [
+       "mushrooms",
+       "pottery"
       ]
      ],
-     "note": "Brewery upgrade; pottery is the jar",
+     "note": "Brewery upgrade; pottery is the jar; or mushroom beer",
      "flagged": false
     },
     {
@@ -2111,9 +2219,13 @@
       [
        "grain",
        "water"
+      ],
+      [
+       "mushrooms",
+       "water"
       ]
      ],
-     "note": "",
+     "note": "or mushroom gruel",
      "flagged": false
     }
    ]
@@ -2224,38 +2336,37 @@
    },
    {
     "tier": 2,
-    "label": "Basic clothes",
-    "goods": [
-     "basic clothes"
-    ]
-   },
-   {
-    "tier": 2,
     "label": "Very hot bath",
     "goods": [
      "coal"
     ]
    },
    {
-    "tier": 3,
-    "label": "Barber (iron or steel tools)",
+    "tier": 2,
+    "label": "Bath oil",
     "goods": [
-     "iron tools",
-     "steel tools"
+     "oil"
     ]
    },
    {
     "tier": 3,
-    "label": "Cloaks",
+    "label": "Towels",
     "goods": [
-     "cloak"
+     "wool"
     ]
    },
    {
     "tier": 3,
-    "label": "Herbal bath",
+    "label": "Bath salts",
     "goods": [
-     "herbs"
+     "salt"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Wash basins",
+    "goods": [
+     "pottery"
     ]
    },
    {
@@ -2267,16 +2378,16 @@
    },
    {
     "tier": 4,
-    "label": "Spa",
+    "label": "Hair dye",
     "goods": [
-     "salt"
+     "dye"
     ]
    },
    {
     "tier": 4,
-    "label": "Hair dye",
+    "label": "Perfume",
     "goods": [
-     "dye"
+     "fragrance"
     ]
    }
   ],
@@ -2286,13 +2397,6 @@
     "label": "Raw vegetables",
     "goods": [
      "vegetables"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Meat",
-    "goods": [
-     "meat"
     ]
    },
    {
@@ -2311,9 +2415,9 @@
    },
    {
     "tier": 2,
-    "label": "Woodenware",
+    "label": "Mushrooms",
     "goods": [
-     "woodenware"
+     "mushrooms"
     ]
    },
    {
@@ -2353,9 +2457,9 @@
    },
    {
     "tier": 4,
-    "label": "Pottery",
+    "label": "Roast",
     "goods": [
-     "pottery"
+     "roast"
     ]
    }
   ],
@@ -2455,9 +2559,9 @@
    },
    {
     "tier": 2,
-    "label": "Washing",
+    "label": "Leather",
     "goods": [
-     "water"
+     "leather"
     ]
    },
    {
@@ -2476,9 +2580,9 @@
    },
    {
     "tier": 3,
-    "label": "Laundry soap",
+    "label": "Gloves",
     "goods": [
-     "soap"
+     "gloves"
     ]
    },
    {
@@ -2596,22 +2700,32 @@
    {
     "tier": 3,
     "label": "Brawling Cage",
+    "goods": []
+   },
+   {
+    "tier": 3,
+    "label": "Reading",
     "goods": [
-     "bandages"
+     "parchment"
     ]
    },
    {
     "tier": 4,
     "label": "Theatre",
-    "goods": [
-     "fine clothes"
-    ]
+    "goods": []
    },
    {
     "tier": 4,
     "label": "Magicians",
     "goods": [
      "lightning essence"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Painting",
+    "goods": [
+     "ink"
     ]
    }
   ]
@@ -2626,6 +2740,27 @@
     ]
    },
    {
+    "tier": 1,
+    "label": "Vegetables",
+    "goods": [
+     "vegetables"
+    ]
+   },
+   {
+    "tier": 1,
+    "label": "Herbs",
+    "goods": [
+     "herbs"
+    ]
+   },
+   {
+    "tier": 1,
+    "label": "Linen",
+    "goods": [
+     "linen"
+    ]
+   },
+   {
     "tier": 2,
     "label": "Gruel",
     "goods": [
@@ -2637,20 +2772,6 @@
     "label": "Basic clothes",
     "goods": [
      "basic clothes"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Herbs",
-    "goods": [
-     "herbs"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Linen",
-    "goods": [
-     "linen"
     ]
    },
    {
@@ -2747,6 +2868,13 @@
   ],
   "Discipline": [
    {
+    "tier": 1,
+    "label": "Hauling wood",
+    "goods": [
+     "wood"
+    ]
+   },
+   {
     "tier": 2,
     "label": "Rope",
     "goods": [
@@ -2755,16 +2883,23 @@
    },
    {
     "tier": 2,
-    "label": "Meat",
+    "label": "Leather",
     "goods": [
-     "meat"
+     "leather"
     ]
    },
    {
     "tier": 2,
-    "label": "Leather",
+    "label": "Breaking stone",
     "goods": [
-     "leather"
+     "stone"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Meat",
+    "goods": [
+     "meat"
     ]
    },
    {
@@ -2807,6 +2942,13 @@
     "label": "Beasts",
     "goods": [
      "beasts"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Roast reward",
+    "goods": [
+     "roast"
     ]
    }
   ]
@@ -2875,9 +3017,9 @@
    },
    {
     "tier": 4,
-    "label": "Banquet",
+    "label": "Perfumed Rooms",
     "goods": [
-     "feast"
+     "fragrance"
     ]
    }
   ],
@@ -3149,10 +3291,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Banquet",
+     "name": "Perfumed Rooms",
      "tier": 4,
      "consumes": [
-      "feast"
+      "fragrance"
      ]
     }
    ],
@@ -3477,7 +3619,7 @@
     {
      "kind": "yield",
      "name": "meat",
-     "tier": 2,
+     "tier": 3,
      "good": "meat"
     },
     {
@@ -3560,7 +3702,7 @@
     {
      "kind": "yield",
      "name": "meat",
-     "tier": 2,
+     "tier": 3,
      "good": "meat"
     },
     {
@@ -3576,6 +3718,12 @@
      "good": "fish"
     },
     {
+     "kind": "yield",
+     "name": "mushrooms",
+     "tier": 2,
+     "good": "mushrooms"
+    },
+    {
      "kind": "toggle",
      "name": "Snares",
      "tier": 2,
@@ -3585,10 +3733,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Gear Belts",
+     "name": "Hunting Gloves",
      "tier": 3,
      "consumes": [
-      "leather"
+      "gloves"
      ]
     },
     {
@@ -3633,6 +3781,12 @@
      "name": "sand",
      "tier": 3,
      "good": "sand"
+    },
+    {
+     "kind": "yield",
+     "name": "clay",
+     "tier": 3,
+     "good": "clay"
     },
     {
      "kind": "toggle",
@@ -3767,7 +3921,7 @@
     {
      "kind": "yield",
      "name": "parchment",
-     "tier": 2,
+     "tier": 3,
      "good": "parchment"
     },
     {
@@ -3778,12 +3932,6 @@
     },
     {
      "kind": "yield",
-     "name": "clay",
-     "tier": 3,
-     "good": "clay"
-    },
-    {
-     "kind": "yield",
      "name": "pottery",
      "tier": 3,
      "good": "pottery"
@@ -3791,13 +3939,13 @@
     {
      "kind": "yield",
      "name": "salt",
-     "tier": 4,
+     "tier": 3,
      "good": "salt"
     },
     {
      "kind": "toggle",
      "name": "Blueprints",
-     "tier": 2,
+     "tier": 3,
      "consumes": [
       "parchment"
      ]
@@ -3873,6 +4021,12 @@
     },
     {
      "kind": "yield",
+     "name": "gloves",
+     "tier": 3,
+     "good": "gloves"
+    },
+    {
+     "kind": "yield",
      "name": "belts and clasps",
      "tier": 3,
      "good": "belts and clasps"
@@ -3892,7 +4046,7 @@
     {
      "kind": "toggle",
      "name": "Patterns",
-     "tier": 2,
+     "tier": 3,
      "consumes": [
       "parchment"
      ]
@@ -3978,10 +4132,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Coal Fire",
+     "name": "Smith's Gloves",
      "tier": 3,
      "consumes": [
-      "coal"
+      "gloves"
      ]
     },
     {
@@ -4070,6 +4224,12 @@
      "name": "liqueur",
      "tier": 4,
      "good": "liqueur"
+    },
+    {
+     "kind": "yield",
+     "name": "fragrance",
+     "tier": 4,
+     "good": "fragrance"
     },
     {
      "kind": "toggle",
@@ -4171,6 +4331,12 @@
      "name": "sweets",
      "tier": 4,
      "good": "sweets"
+    },
+    {
+     "kind": "yield",
+     "name": "roast",
+     "tier": 4,
+     "good": "roast"
     },
     {
      "kind": "toggle",
@@ -4298,14 +4464,6 @@
     },
     {
      "kind": "toggle",
-     "name": "Basic clothes",
-     "tier": 2,
-     "consumes": [
-      "basic clothes"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Very hot bath",
      "tier": 2,
      "consumes": [
@@ -4314,27 +4472,34 @@
     },
     {
      "kind": "toggle",
-     "name": "Barber (iron or steel tools)",
-     "tier": 3,
+     "name": "Bath oil",
+     "tier": 2,
      "consumes": [
-      "iron tools",
-      "steel tools"
+      "oil"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Cloaks",
+     "name": "Towels",
      "tier": 3,
      "consumes": [
-      "cloak"
+      "wool"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Herbal bath",
+     "name": "Bath salts",
      "tier": 3,
      "consumes": [
-      "herbs"
+      "salt"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Wash basins",
+     "tier": 3,
+     "consumes": [
+      "pottery"
      ]
     },
     {
@@ -4347,18 +4512,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Spa",
-     "tier": 4,
-     "consumes": [
-      "salt"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Hair dye",
      "tier": 4,
      "consumes": [
       "dye"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Perfume",
+     "tier": 4,
+     "consumes": [
+      "fragrance"
      ]
     }
    ],
@@ -4386,14 +4551,6 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Meat",
-     "tier": 2,
-     "consumes": [
-      "meat"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Fish",
      "tier": 2,
      "consumes": [
@@ -4410,10 +4567,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Woodenware",
+     "name": "Mushrooms",
      "tier": 2,
      "consumes": [
-      "woodenware"
+      "mushrooms"
      ]
     },
     {
@@ -4458,10 +4615,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Pottery",
+     "name": "Roast",
      "tier": 4,
      "consumes": [
-      "pottery"
+      "roast"
      ]
     }
    ],
@@ -4600,10 +4757,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Washing",
+     "name": "Leather",
      "tier": 2,
      "consumes": [
-      "water"
+      "leather"
      ]
     },
     {
@@ -4624,10 +4781,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Laundry soap",
+     "name": "Gloves",
      "tier": 3,
      "consumes": [
-      "soap"
+      "gloves"
      ]
     },
     {
@@ -4795,20 +4952,22 @@
      ]
     },
     {
-     "kind": "toggle",
+     "kind": "special",
      "name": "Brawling Cage",
-     "tier": 3,
-     "consumes": [
-      "bandages"
-     ]
+     "tier": 3
     },
     {
      "kind": "toggle",
-     "name": "Theatre",
-     "tier": 4,
+     "name": "Reading",
+     "tier": 3,
      "consumes": [
-      "fine clothes"
+      "parchment"
      ]
+    },
+    {
+     "kind": "special",
+     "name": "Theatre",
+     "tier": 4
     },
     {
      "kind": "toggle",
@@ -4816,6 +4975,14 @@
      "tier": 4,
      "consumes": [
       "lightning essence"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Painting",
+     "tier": 4,
+     "consumes": [
+      "ink"
      ]
     }
    ],
@@ -4829,12 +4996,12 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs."
+    "text": "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 5 rooms. Each room is an upgrade that adds 1 to the fort's max mercs; a room holds no Prestige."
    },
    "upgrades": [
     {
      "kind": "special",
-     "name": "Rooms up to 6",
+     "name": "Rooms up to 10",
      "tier": 1
     },
     {
@@ -4844,22 +5011,22 @@
     },
     {
      "kind": "special",
-     "name": "Rooms up to 10",
+     "name": "Rooms up to 15",
      "tier": 2
     },
     {
      "kind": "special",
-     "name": "Rooms up to 14",
+     "name": "Rooms up to 20",
      "tier": 3
     },
     {
      "kind": "special",
-     "name": "Rooms up to 18",
+     "name": "Rooms up to 25",
      "tier": 4
     }
    ],
    "prestigeBonus": "",
-   "note": "Room counts are Claude's draft; the balancer sets them and the rising room price."
+   "note": ": 5 / 10 / 15 / 20 / 25, the same as the cells; past the top a room still buys at a steep price."
   },
   {
    "category": "Captives",
@@ -4868,13 +5035,13 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "The thralls' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max thralls. Thralls start around tier 2 (balancer)."
+    "text": "The thralls' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 5 cells. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige."
    },
    "upgrades": [
     {
      "kind": "special",
-     "name": "Cells up to 3",
-     "tier": 2
+     "name": "Cells up to 10",
+     "tier": 1
     },
     {
      "kind": "special",
@@ -4883,22 +5050,22 @@
     },
     {
      "kind": "special",
-     "name": "Cells up to 6",
+     "name": "Cells up to 15",
      "tier": 2
     },
     {
      "kind": "special",
-     "name": "Cells up to 9",
+     "name": "Cells up to 20",
      "tier": 3
     },
     {
      "kind": "special",
-     "name": "Cells up to 12",
+     "name": "Cells up to 25",
      "tier": 4
     }
    ],
    "prestigeBonus": "",
-   "note": "Cell counts are Claude's draft; the balancer sets them and the rising cell price."
+   "note": ": 5 / 10 / 15 / 20 / 25, the same as the rooms."
   },
   {
    "category": "Captives",
@@ -4914,7 +5081,10 @@
    ],
    "base": {
     "goods": [
-     "water"
+     "water",
+     "vegetables",
+     "herbs",
+     "linen"
     ],
     "text": "Keep from tier 1 · The Interrogation Room (a tier-1 upgrade) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not the Keep's: the Yard serves Keep with nobody in it."
    },
@@ -4938,22 +5108,6 @@
      "tier": 2,
      "consumes": [
       "basic clothes"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Herbs",
-     "tier": 2,
-     "consumes": [
-      "herbs"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Linen",
-     "tier": 2,
-     "consumes": [
-      "linen"
      ]
     },
     {
@@ -5077,7 +5231,9 @@
     }
    ],
    "base": {
-    "goods": [],
+    "goods": [
+     "wood"
+    ],
     "text": "Discipline from tier 1 · Merc workers. Heavy on workers, light on goods."
    },
    "upgrades": [
@@ -5091,18 +5247,26 @@
     },
     {
      "kind": "toggle",
-     "name": "Meat",
-     "tier": 2,
-     "consumes": [
-      "meat"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Leather",
      "tier": 2,
      "consumes": [
       "leather"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Breaking stone",
+     "tier": 2,
+     "consumes": [
+      "stone"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meat",
+     "tier": 3,
+     "consumes": [
+      "meat"
      ]
     },
     {
@@ -5151,6 +5315,14 @@
      "tier": 4,
      "consumes": [
       "beasts"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Roast reward",
+     "tier": 4,
+     "consumes": [
+      "roast"
      ]
     }
    ],
@@ -5261,7 +5433,7 @@
     {
      "kind": "toggle",
      "name": "Manuals",
-     "tier": 2,
+     "tier": 3,
      "consumes": [
       "parchment"
      ]

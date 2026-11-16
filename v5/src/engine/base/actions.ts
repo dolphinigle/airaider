@@ -21,7 +21,7 @@ import { AUTO_NODE, BEDS_NODE, WARD_NODE, FORGE, NEED_OF, RELIC_NODE, autoNodeCo
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, healFeeText, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
-import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tilePrice } from './tiles';
+import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -108,7 +108,8 @@ export function boostView(s: GameState): BoostView[] {
       const rows = w?.tiles?.tiles.filter(r => r.good === good) ?? [];
       const made = rows.reduce((a, r) => a + r.units, 0), bound = rows.filter(r => r.state === 'worked' || (r.state === 'part' && !r.needs?.length)).reduce((a, r) => a + r.units, 0);
       const nextMade = made + (E + mod > 1e-9 ? (bound * pct) / (E + mod) : 0);
-      const gainGold = (nextMade - made) * unitWork(good) * P.base.wpToGold;
+      // D-0894: each tile's extra units at its own recipe's work
+      const gainGold = (E + mod > 1e-9 ? rows.filter(r => r.state === 'worked' || (r.state === 'part' && !r.needs?.length)).reduce((a, r) => a + ((r.units * pct) / (E + mod)) * unitWork(good, r.recipe), 0) : 0) * P.base.wpToGold;
       const sh = shortOf(s, cost);
       const blocked = !libraryOpen(s) ? 'build the Library first' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
       out.push({
@@ -421,7 +422,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
     if (s.base.autoTiles) out.push({ id: 'ta', label: `Switch ${b.name}'s tiles to ${b.auto ? 'Manual' : 'Auto (lowest stock first until its target)'}`, group: 'production', cmd: { t: 'tileMode', building: b.name, auto: !b.auto } });
     const price = tilePrice(b);
-    if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${lastGood(b) ?? 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
+    if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${lastGood(b) ? tileLabel(lastGood(b)!) : 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
     // D-0324: make-until targets: raise a good's by a step (mk<n>), clear one (mk<n>x); any number: the free `makeUntil` command
     unlockedGoods(s, b, act).forEach((g, i) => {
       const cur = b.targets?.[g];
@@ -779,9 +780,11 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (s.phase !== 'plan') return err(ev, 'Tiles are painted in the plan phase.');
       if (autoOn(s, b)) return err(ev, `${b.name} is on Auto: switch it to Manual to paint.`);
       if (!Number.isInteger(cmd.tile) || cmd.tile < 0 || cmd.tile >= b.tiles.length) return err(ev, `${b.name} has tiles 1 to ${b.tiles.length}.`);
-      if (cmd.good != null && !unlockedGoods(s, b).includes(cmd.good)) return err(ev, `${b.name} can't make ${cmd.good} now.`);
+      if (cmd.good != null && !unlockedGoods(s, b).includes(tileGood(cmd.good))) return err(ev, `${b.name} can't make ${tileGood(cmd.good)} now.`);
+      // D-0871: one tile, one recipe: a good with several recipes here is painted with one of them
+      if (cmd.good != null && !tileRecipe(b.name, cmd.good)) return err(ev, `${tileGood(cmd.good)} has ${tileKeys(b.name, tileGood(cmd.good)).length} recipes at ${b.name}: paint one of ${tileKeys(b.name, tileGood(cmd.good)).join(', ')}.`);
       b.tiles = b.tiles.map((g, i) => (i === cmd.tile ? cmd.good : g));
-      return info(ev, `${b.name}: tile ${cmd.tile + 1} ${cmd.good ?? 'empty'}.`);
+      return info(ev, `${b.name}: tile ${cmd.tile + 1} ${cmd.good ? tileLabel(cmd.good) : 'empty'}.`);
     }
     case 'tileMode': { // D-0549: listed once the Auto tiles research is bought
       const b = s.base.buildings[cmd.building];
@@ -796,7 +799,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (price > s.gold) return err(ev, `Tile ${b.tiles.length + 1} at ${b.name}: ${price} g (have ${s.gold}).`);
       s.gold -= price;
       b.tiles = [...b.tiles, good];
-      ev.push({ t: 'upgraded', building: b.name, node: 'tile', text: `${b.name}: bought tile ${b.tiles.length} (${price} g), ${good ?? 'empty'}.` });
+      ev.push({ t: 'upgraded', building: b.name, node: 'tile', text: `${b.name}: bought tile ${b.tiles.length} (${price} g), ${good ? tileLabel(good) : 'empty'}.` });
       return;
     }
     case 'assign': {

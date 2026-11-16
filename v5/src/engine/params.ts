@@ -208,13 +208,13 @@ export const P = {
       minSkill: {
         flax: 2, flowers: 4, fruit: 4,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks; D-0791 (E-0350): fruit 6 -> 4, the Mess Hall's and Tavern's tier-2 good)
         wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
-        "Hunter's Lodge:hides": 3, fish: 4,                                             // Hunter's Lodge
+        "Hunter's Lodge:hides": 3, fish: 4, mushrooms: 3,                               // Hunter's Lodge (D-0871: mushrooms, tier 2, as the Lodge's hides; the builder's, the balancer's to move)
         'iron ore': 4, gems: 8,                                                         // Mine
         rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
-        leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
+        leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor (D-0888: gloves as belts and clasps)
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
-        soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, // Alchemy Lab
-        bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, feast: 10,           // Kitchen
+        soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, fragrance: 8, medicines: 9, // Alchemy Lab (D-0885: fragrance as the potion, its shape)
+        bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, roast: 8, feast: 10, // Kitchen (D-0895: roast as sweets)
         'strong fertilizer': 7,                                                         // Laboratory
       } as Record<string, number>,
       autoGold: 150,         // D-0549 ("auto: this is unlockable via a PAID research option"): the one global Auto tiles research node, gold only (no Prestige, so a shortfall never turns it off); open once a production building reaches step 2

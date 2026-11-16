@@ -29,7 +29,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
        cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
-       cli tile <building> <n|a-b|all> <good|none>   paint tiles (free) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
+       cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)

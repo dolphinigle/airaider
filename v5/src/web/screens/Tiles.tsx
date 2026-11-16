@@ -75,18 +75,19 @@ function Mode({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]
   );
 }
 
-/** The tile picker: the building's goods (icon, name, a full tile's units) and Clear. */
+/** The tile picker: the building's recipe tiles (D-0871: one a recipe, "oil ← fish"; icon, name, a full tile's units) and Clear. */
 function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileView; at: HTMLElement | null; tile: number; onClose: () => void; send: Send }) {
-  const paint = (good: string | null): void => { onClose(); send({ id: 'paint', label: `Paint tile ${tile + 1} ${good ?? 'empty'}`, cmd: { t: 'paint', building: b.name, tile, good } }); };
+  const paint = (key: string | null, label?: string): void => { onClose(); send({ id: 'paint', label: `Paint tile ${tile + 1} ${label ?? 'empty'}`, cmd: { t: 'paint', building: b.name, tile, good: key } }); };
   return (
     <Popover anchor={at} open={!!at} onClose={onClose} title={`Tile ${tile + 1}`} testid="tile-picker">
       <div className="tl-picks">
-        {v.goods.map(g => {
+        {v.picks.map(g => {
           return (
-            <button key={g.good} type="button" className={`tl-pick${b.tiles[tile] === g.good ? ' on' : ''}`} onClick={() => paint(g.good)} data-testid="tile-pick">
+            <button key={g.key} type="button" className={`tl-pick${b.tiles[tile] === g.key ? ' on' : ''}`} onClick={() => paint(g.key, g.label)} data-testid="tile-pick" data-key={g.key}
+              {...tip([cap1(g.label), g.ratio ?? 'made from nothing', g.inputs.length ? `in stock: ${g.inputs.map(x => `${x.good} ${num(x.have)}`).join(', ')}` : null])}>
               <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>
-              <span className="tl-pname">{cap1(g.good)}{g.gateText && <small className={`tl-pgate${g.met ? '' : ' no'}`}>{g.met ? g.gateText : `Needs ${g.gateText} · best here ${v.best}`}</small>}</span>
-              <Chip size="sm" icon={<GoodIcon good={g.good} />} n={`+${num(g.perTile)}`} tip={[cap1(g.good), `a full tile makes ${num(g.perTile)} a week`]} />
+              <span className="tl-pname">{cap1(g.label)}{g.gateText && <small className={`tl-pgate${g.met ? '' : ' no'}`}>{g.met ? g.gateText : `Needs ${g.gateText} · best here ${v.best}`}</small>}</span>
+              <Chip size="sm" icon={<GoodIcon good={g.good} />} n={`+${num(g.perTile)}`} tip={[cap1(g.label), `a full tile makes ${num(g.perTile)} a week`]} />
             </button>
           );
         })}
@@ -137,7 +138,9 @@ function CropCard({ s, b, g, v, cs, send }: { s: GameState; b: BuildingState; g:
       <span className="tl-pips">{mine.length ? mine.map(c => <span key={c.index} className={`tl-pip ${c.state}`} style={{ ['--f' as string]: c.share }} {...tip(c.tip)} />) : <small className="tl-none">no tiles</small>}</span>
       <span className="tl-units"><b>{g.units > 0.004 ? `+${num(g.units)}` : '0'}</b> <small>/ wk</small></span>
       {/* the designer, 2026-11-15: a converting building says its ratio, in the open; and what one full tile makes */}
-      <small className="tl-ratio" data-testid="crop-ratio">{g.ratio ? `${g.ratio} · ` : ''}{num(g.perTile)} a full tile</small>
+      {g.picks.length > 1
+        ? g.picks.map(k => <small key={k.key} className="tl-ratio" data-testid="crop-ratio">{k.ratio} · {num(k.perTile)} a full tile · ×{k.tiles}</small>)
+        : <small className="tl-ratio" data-testid="crop-ratio">{g.ratio ? `${g.ratio} · ` : ''}{num(g.perTile)} a full tile</small>}
       {g.inputs.length > 0 && <span className="tl-eats"><small>eats</small>{g.inputs.map(x => <Chip key={x.good} size="sm" icon={<GoodIcon good={x.good} />} n={x.have} short={x.have < 0.05} tip={[x.good, `${num(x.have)} in stock`]} />)}</span>}
       <Gauge size="sm" tone="ok" value={g.stock} max={Math.max(1, g.stock, g.target ?? 0) * 1.15} target={g.target ?? undefined} tip={[g.good, `stock ${num(g.stock)}`, g.target != null ? `make until ${g.target}` : 'no target']} />
       <small className="tl-stock">{num(g.stock)} / {g.target ?? '–'}</small>
