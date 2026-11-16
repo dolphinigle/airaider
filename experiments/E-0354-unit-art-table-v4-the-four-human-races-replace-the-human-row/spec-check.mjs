@@ -76,6 +76,7 @@ for (const t of tables) {
       if (!/\bskin\b/i.test(sp.body || '')) err(id, 'body does not carry the skin colour (from body_note)');
       if (/^an? (desert-dweller|dweller|warrior|fighter|merchant|noble)\b/i.test(op?.[1] || '')) warn(id, `face opener names a role, not a people: "${op[1]}"`);
     }
+    for (const [k, v] of Object.entries(lines)) if (/\b(the foe|the enemy|an enemy|(his|her) (opponent|foe|enemy|rival)|the opponent)\b/i.test(v || '')) warn(id, `${k} names an enemy figure ("${v.match(/\b(the foe|the enemy|an enemy|(his|her) (opponent|foe|enemy|rival)|the opponent)\b/i)[0]}"): it can be drawn; say "to the right"`);
     const HAIR = /\b(chest|body|belly|arm|leg|forearm) hair|\bhairy\b|treasure trail|smooth-chested|hairless/i;
     const allText = [sp.body, sp.face, sp.details, sp.clothes, ...Object.values(lines), p.rest?.a, p.rest?.b, p.work?.a, p.work?.b].join(' ');
     if (HUMAN && sp.gender === 'man' && sp.race !== 'northerner' && HAIR.test(allText)) err(id, `body hair named on a ${sp.race} man ("${allText.match(HAIR)[0]}"): leave it to the drawer`);

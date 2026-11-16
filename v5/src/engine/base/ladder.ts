@@ -103,7 +103,7 @@ export const standingOf = (s: GameState): Standing => standingAt(rungsPaid(s));
 export interface RungView { at: number; reward: string; left: number; prize: boolean; manpower: number; limit: number } // D-0815: what it adds to the manpower limit, and the limit after it
 /** D-0815: the overall manpower limit once rung k (0-based) is paid: base + perRung x (k + 1). */
 export const limitAfter = (k: number): number => P.prestige.manpower.base + P.prestige.manpower.perRung * (k + 1);
-/** D-0815: the words a rung's line carries beside its prize: "+0.5 manpower limit". */
+/** D-0815: the words a rung's line carries beside its prize: "+0.4 manpower limit". */
 export const manpowerWords = (): string => `+${Math.round(P.prestige.manpower.perRung * 100) / 100} manpower limit`;
 /**
  * The next rung and how far held is from it, and (D-0426 item 4) the next big prize when the next rung is a small one: the top

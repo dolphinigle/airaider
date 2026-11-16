@@ -1,5 +1,5 @@
 // D-0813, D-0815, D-0843: three limits (mercs by the Dormitory's rooms, thralls by the Captive Quarters' cells, and the overall manpower
-// limit: mercs + 0.5 a thrall against 6 + 0.5 a Prestige rung paid); D-0839, D-0840: the overall limit is a soft cap: nothing is
+// limit: mercs + 0.5 a thrall against 8 + 0.4 a Prestige rung paid (D-0847)); D-0839, D-0840: the overall limit is a soft cap: nothing is
 // blocked, and while over it every merc's Morale and thrall's Terror supports ceil(points over x overLevels) levels fewer;
 // D-0809 point 3: rooms and cells past the top tier's cap at a steep price, no hard cap; D-0812 point 3, D-0814, D-0816: one
 // Thrall master (a merc at work) handles 4 thralls, fewer cut Discipline in proportion.
@@ -45,19 +45,19 @@ function strong(m: Merc): Merc {
 }
 
 describe('D-0815: the overall manpower limit follows the Prestige ladder', () => {
-  it('6 at no rung, +0.5 a rung paid; the ladder says it and a rung paid reports the new limit', () => {
+  it('8 at no rung, +0.4 a rung paid (D-0847); the ladder says it and a rung paid reports the new limit', () => {
     const s = game();
-    expect(manpowerLimit(s)).toBe(6);
-    s.base.prestige.rungs = 4;
     expect(manpowerLimit(s)).toBe(8);
+    s.base.prestige.rungs = 4;
+    expect(manpowerLimit(s)).toBeCloseTo(9.6);
     const g = nextRung(s);
-    expect(g).toMatchObject({ manpower: P.prestige.manpower.perRung, limit: 8.5 });
+    expect(g).toMatchObject({ manpower: P.prestige.manpower.perRung, limit: 10 });
     s.base.prestige.held = rungAt(4);
     const ev: GameEvent[] = [], lines = claimRungs(s, ev);
-    expect(lines[0]).toMatch(/The manpower limit rises to 8\.5\./);
-    expect(manpowerLimit(s)).toBe(8.5);
+    expect(lines[0]).toMatch(/The manpower limit rises to 10\./);
+    expect(manpowerLimit(s)).toBeCloseTo(10);
     s.base.prestige.held = 0; // held falls: the rungs stay paid, the limit never falls
-    expect(manpowerLimit(s)).toBe(8.5);
+    expect(manpowerLimit(s)).toBeCloseTo(10);
   });
   it('D-0843: a thrall counts 0.5 (a master and four thralls take three), a captive in the pens counts nothing; the top bar figures in both UIs', () => {
     const s = game();
@@ -70,29 +70,29 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
     expect(1 + 4 * P.base.thrallHousing).toBe(3); // D-0843's anchor
     expect(manpowerUsed(s)).toBe(5.5);
     const v = manpowerView(s);
-    expect(v.text).toBe('Manpower 5.5 / 6');
+    expect(v.text).toBe('Manpower 5.5 / 8');
     expect(v.breakdown).toBe('mercs 4, thralls 3 x 0.5');
-    expect(header(s)).toContain('Manpower 5.5 / 6 (mercs 4, thralls 3 x 0.5)');
-    expect(header(s)).toContain('+0.5 manpower limit (to 6.5)');
-    expect(limitLines(s)).toEqual(['Mercs 4 of 5 rooms', 'Thralls 3 of 2 cells', 'Manpower 5.5 of 6 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆33) raises it to 6.5']);
+    expect(header(s)).toContain('Manpower 5.5 / 8 (mercs 4, thralls 3 x 0.5)');
+    expect(header(s)).toContain('+0.4 manpower limit (to 8.4)');
+    expect(limitLines(s)).toEqual(['Mercs 4 of 5 rooms', 'Thralls 3 of 2 cells', 'Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆33) raises it to 8.4']);
   });
 });
 
 describe('D-0839: the overall limit blocks nothing; rooms and cells still do', () => {
   it('a hire at the limit is listed, warns before the click what going over costs and the way back, and goes through', () => {
     const s = on(game(), 'unknowns');
-    mercs(s, 3);                                  // 6 mercs: the limit, one free room
+    mercs(s, 5);                                  // 8 mercs: the limit, one free room
     const m = newMerc(s); s.roster.met.push(m);
     const hire = (c: Choice): boolean => c.cmd.t === 'hire' && c.cmd.unit === m.id;
     expect(joinBlock(s, 'merc')).toBe('');
-    const warn = `Over the manpower limit with this hire (7 of 6; a merc takes 1): everyone's Morale will support 5 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 7, or dismiss a merc (its card).`;
+    const warn = `Over the manpower limit with this hire (9 of 8; a merc takes 1): everyone's Morale will support 5 levels fewer. Back within: the Prestige rung at ◆${rungAt(2)} raises the limit to 9.2, or dismiss a merc (its card).`;
     expect(manpowerWarn(s, 'merc')).toBe(warn);
     expect(metLines(s)).toContain(`  ${warn}`);  // the text UI says the same before the click
     const c = has(s, hire)!;
     expect(c).toBeDefined();
     const r = step(s, c.cmd);
     expect(r.events.some(e => e.t === 'error')).toBe(false);
-    expect(r.state.roster.mercs).toHaveLength(7);
+    expect(r.state.roster.mercs).toHaveLength(9);
     expect(r.events.find(e => e.t === 'hire')!.text).toContain(warn);
     // a full Dormitory still blocks
     const full = on(game(), 'unknowns'); mercs(full, 3, 0);
@@ -102,24 +102,24 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
   });
   it('already over: the warning says it keeps the company over and the levels now', () => {
     const s = on(game(), 'unknowns');
-    mercs(s, 4);                                  // 7 of 6
-    expect(manpowerWarn(s, 'merc')).toMatch(/^Still over the manpower limit with this hire \(8 of 6; a merc takes 1\): everyone's Morale will support 10 levels fewer \(5 now\)\. Back within: the Prestige rung at ◆\d+ raises the limit to 8, or dismiss a merc \(its card\)\.$/);
+    mercs(s, 6);                                  // 9 of 8
+    expect(manpowerWarn(s, 'merc')).toMatch(/^Still over the manpower limit with this hire \(10 of 8; a merc takes 1\): everyone's Morale will support 10 levels fewer \(5 now\)\. Back within: the Prestige rung at ◆\d+ raises the limit to 10, or dismiss a merc \(its card\)\.$/);
   });
   it('an upgrade to a thrall over the limit is listed with its warning (both UIs) and goes through; a full cell block still blocks', () => {
     const s = on(game(), 'pens');
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
     s.base.buildings[YARD] = makeBuilding(YARD, 9);
-    mercs(s, 3);                                  // 6 mercs: at the limit
+    mercs(s, 5);                                  // 8 mercs: at the limit
     const c = newMerc(s, { captive: true }); s.roster.pens.push(c);
     const up = (x: Choice): boolean => x.cmd.t === 'enthrall' && x.cmd.unit === c.id;
     expect(manpowerFits(s, 'thrall')).toBe(false);
     expect(upgradeBlock(s)).toBe('');
     const w = upgradeWarn(s);
-    expect(w).toBe("Upgrade to a thrall: Over the manpower limit with this thrall (6.5 of 6; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the next Prestige rung (◆33) raises the limit to 6.5, or sell a thrall (Market).");
+    expect(w).toBe(`Upgrade to a thrall: Over the manpower limit with this thrall (8.5 of 8; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 8.8, or sell a thrall (Market).`);
     expect(pensLines(s)).toContain(w);
     const after = step(s, has(s, up)!.cmd).state;
     expect(after.roster.thralls).toHaveLength(1);
-    expect(manpowerUsed(after)).toBe(6.5);
+    expect(manpowerUsed(after)).toBe(8.5);
     expect(after.roster.thralls[0]!.over).toBe(3);
   });
 });
@@ -138,14 +138,14 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
     expect(levelsLostAt(8, 6)).toBe(10);
     expect(levelsLostAt(0.1 + 0.2 + 6.7, 7)).toBe(0); // 7.000000000000001 against 7
     expect(levelsLostAt(10.5, 9.5)).toBe(5);
-    const s = game(); mercs(s, 4); syncOver(s);  // 7 of 6
+    const s = game(); mercs(s, 6); syncOver(s);  // 9 of 8
     const m = s.roster.mercs[0]!;
     m.level = 2; m.morale = P.morale.forLevel[2]!; m.moraleLevel = 2;
     expect(supportLevel(m)).toBe(1);              // floor Lv 1
   });
   it('the skill cap, the working level, the XP bar and the level-up click read the lowered level; the penalty ends when a rung is paid or a merc dismissed', () => {
     const s = on(game(), 'unknowns');
-    mercs(s, 3);
+    mercs(s, 5);
     const m = strong(s.roster.mercs[0]!), k = Object.keys(m.skills)[0] as keyof typeof m.skills;
     const eff0 = effLevel(m, k);
     expect(trainedLevel(m, k)).toBe(12);
@@ -166,21 +166,21 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
     expect(xpBar(v).needMorale).toBe(P.morale.forLevel[13]);
     v.morale = P.morale.forLevel[13]!;
     expect(canLevelUp(v)).toBe(true);
-    // a rung paid: the limit rises to 7, the penalty ends at once
-    const paid = structuredClone(over); paid.base.prestige.rungs = 2;
+    // a rung paid: the limit rises to 9.2, the penalty ends at once
+    const paid = structuredClone(over); paid.base.prestige.rungs = 3;
     const back = step(paid, choices(paid).find(c => c.cmd.t === 'open')!.cmd).state; // any listed command: the next step reads the new limit
     expect(back.roster.mercs.every(x => x.over === undefined)).toBe(true);
-    // a merc dismissed: back to 6 of 6
+    // a merc dismissed: back to 8 of 8
     const d = on(structuredClone(over), 'merc'); d.screen = { name: 'merc', id: n.id, from: 'base' };
     const dc = choices(d).find(c => c.cmd.t === 'dismiss')!;
     const left = step(d, dc.cmd).state;
-    expect(manpowerUsed(left)).toBe(6);
+    expect(manpowerUsed(left)).toBe(8);
     expect(levelsLost(left)).toBe(0);
     expect(supportLevel(left.roster.mercs.find(x => x.id === m.id)!)).toBe(12);
   });
   it('a hire over the limit in the Plan phase lowers the shown quest odds\' power and the home work at once', () => {
     const s = on(game(), 'unknowns');
-    mercs(s, 3);
+    mercs(s, 5);
     for (const m of s.roster.mercs) strong(m);
     const w = s.roster.mercs.at(-1)!; w.skills.Athletics = { star: 2, level: 12, xp: 0 }; // the Work Yard's Laborer
     const q = s.quest.board[0]!, squad = s.roster.mercs.slice(0, q.size).map(m => m.id);
@@ -199,8 +199,8 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
     const s = game();
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
     s.base.buildings[YARD] = makeBuilding(YARD, 9);
-    mercs(s, 3);
-    const [t] = thralls(s, 1);                    // 6.5 of 6: 3 levels
+    mercs(s, 5);
+    const [t] = thralls(s, 1);                    // 8.5 of 8: 3 levels
     strong(t!);
     const c = newMerc(s, { captive: true }); s.roster.pens.push(c);
     syncOver(s);
@@ -211,18 +211,18 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
   });
   it('shown: the top bar (both UIs), the Morale list row (both UIs), End week\'s warning', () => {
     const s = on(game(), 'weekplan');
-    mercs(s, 4); syncOver(s);                     // 7 of 6
+    mercs(s, 6); syncOver(s);                     // 9 of 8
     const v = manpowerView(s);
     expect(v.cost).toBe('everyone −5 levels');
-    expect(v.text).toBe('Manpower 7 / 6: everyone −5 levels');
-    expect(header(s)).toContain('👥 7 / 6 manpower: everyone −5 levels (OVER the limit; mercs 7, thralls 0 x 0.5)');
+    expect(v.text).toBe('Manpower 9 / 8: everyone −5 levels');
+    expect(header(s)).toContain('👥 9 / 8 manpower: everyone −5 levels (OVER the limit; mercs 9, thralls 0 x 0.5)');
     const m = s.roster.mercs[0]!, ms = moraleSources(s, m);
     expect(overLine(s)).toBe('Over the manpower limit by 1: supports 5 levels fewer');
     expect(ms.over).toBe('Over the manpower limit by 1: supports 5 levels fewer');
     expect(ms.lost).toBe(5);
     expect(ms.support).toBe(supportLevel(m));
     const w = overWarning(s);
-    expect(w).toBe(`Over the manpower limit (7 of 6): everyone's Morale supports 5 levels fewer while it lasts. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 7, or dismiss a merc (its card).`);
+    expect(w).toBe(`Over the manpower limit (9 of 8): everyone's Morale supports 5 levels fewer while it lasts. Back within: the Prestige rung at ◆${rungAt(2)} raises the limit to 9.2, or dismiss a merc (its card).`);
     expect(weekPlan(s).warnings.find(x => x.kind === 'manpower')).toMatchObject({ text: w, n: 1, of: 5 });
     // the text UI: the merc's card carries the same row and the lowered "supports Lv"; the week plan the same warning
     const card = renderScreen({ ...s, screen: { name: 'merc', id: m.id, from: 'base' } }, []);

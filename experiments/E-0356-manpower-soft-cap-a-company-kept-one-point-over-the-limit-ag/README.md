@@ -26,7 +26,7 @@ game). Per seed at weeks 20 and 60 it prints quests won (and hard ones), the gol
 working level (their level held to what Morale supports after the overage) and mean level, Prestige rungs paid, manpower used / limit,
 the levels lost then, and the weeks spent over so far. Run from `v5/`, inside the heavy lock:
 `npx tsx ../experiments/E-0356-*/compare.ts --weeks 60 [--set prestige.manpower.overLevels=4] --json raw/olN.json`. The same switch
-works for the bench: `AIRAIDER_OVER_MANPOWER=1 npm run -s cli -- bench --seeds 6 --weeks 60`. Three runs: overLevels 3, 4, 5.
+works for the bench: `npm run -s cli -- bench --seeds 6 --weeks 60 --set HABITS.overManpower=1`. Three runs: overLevels 3, 4, 5.
 
 ## Result
 

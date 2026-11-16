@@ -722,4 +722,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0843](D-0843-a-thrall-counts-half-a-merc-of-manpower.md) | A thrall counts half a merc of manpower: one Thrall master and four thralls take three mercs' worth | accepted | designer | 2026-11-16 |
 | [D-0844](D-0844-a-jobs-who-label-is-icons-as-relics-use.md) | A Job's who-label is icons, as relics use | accepted | designer | 2026-11-16 |
 | [D-0845](D-0845-the-recruiter-trader-broker-steward-and-trainers-are-mercs-only.md) | The Recruiter, the Trader, the Broker, the Steward and the Trainers are mercs only | accepted | designer | 2026-11-16 |
+| [D-0846](D-0846-balance-pass-e-0355-habits-materials-hard-gold-levels.md) | "Balance pass E-0355: the auto-player's habits for the Torture Chamber, the masters and the Forge; Materials 20, hard 2.8, gold-level growth 1.15" | accepted | claude | 2026-11-16 |
+| [D-0847](D-0847-the-manpower-limit-is-8-and-0-4-a-prestige-rung.md) | The manpower limit is 8 + 0.4 a Prestige rung | accepted | claude | 2026-11-16 |
 <!-- index:end -->
