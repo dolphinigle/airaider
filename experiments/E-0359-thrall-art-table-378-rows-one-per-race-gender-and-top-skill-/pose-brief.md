@@ -89,6 +89,26 @@ Hit from the right, a short step back as the chains allow. **The rags tear here 
 
 Name the tool and the object in both `a` and `b`.
 
+## Lessons from the E-0354 image checks (408 mercs; the designer: "do apply the lessons from the redraw earlier to the thralls")
+
+The full-size checks of E-0354's 408 mercs found 125 must-redos. They failed in the same few ways, and every one applies to thralls:
+
+- **Childlike (33): clean-shaven men read as boys in the sprite boxes, above all in hurt.** A smooth face plus a wince drew a teenage boy (Eastern 10, Southern 11, Western 7). Give every man's `face` hard adult anchors that survive at sprite size: stubble or a beard, or a heavy square jaw, lines at the eyes or a broken nose. Write the hurt line with an adult reaction: a grimace through gritted teeth, a snarl, a grunt, never a wide-eyed whimper. Three women's faces read teenage from stacked soft cues (round eyes, upturned nose, rosy cheeks, sweet, shy). Give women sharp, mature anchors too: high cheekbones, a long face, a strong jaw, fine lines.
+- **SFW (39): the hurt box tore women's skirts to the hip and tops off the bust, and the shorts or underskirt the spec named came out as briefs or vanished.** The thrall rags are short and simple, so:
+  - Name the covering layer in `clothes` as a real garment: knee-length breeches, snug shorts to mid-thigh, a laced bodice or a wrapped chest cloth.
+  - In the hurt line, tear only the sleeves, the hem below mid-thigh, the midriff and the outer wrap. Say the breeches or shorts and the chest wrap "stay on and whole".
+  - Never tear a loincloth.
+  - On a man in a loincloth or short ragged trousers, keep the legs together or the cloth hanging down in rest and wind-up. Two men's sheets showed anatomy under a loincloth or a bare crotch in a sitting rest.
+  - No nipple points: no thin, clingy or wet cloth over the bust.
+- **Bulge missing (29): "fitted" trousers drew baggy**, and dark leather or a front flap hid it. On a `large` row, write the lower garment as snug or close-fitting, with the cloth stretched over the thighs: "snug patched wool breeches". Use a light undyed tone, and nothing in front. The splash keeps the hips square to the viewer.
+- **Broken (20): props with writing drew legible text** (slates, labels, scrolls, tablets, brands, numbers). Never ask for letters, numbers or characters on anything. Write "tally strokes", "a blank label", "abstract brush strokes", "a plain sigil". Also watch for a third or missing arm in hurt: name both arms' places.
+- **Race (7):**
+  - **Non-human hurt faces turned human:** a catkin lost his ears and muzzle, an elf her ears. In hurt and every narrow box, say the ears, muzzle, snout, scales or horns stay, e.g. "the cat ears flattened".
+  - **A tail hidden under a long cloak went missing.** Name the tail in the poses of tailed races.
+  - **A "fair" Southern man drew tan.** Say the skin in both face and body, as the rules ask.
+- **Moderation:** the blood mages' cut palms and blood lines were blocked three times as self-harm or violence. Thralls have no blood, no cuts, no wounds and no self-harm in any box. Magic shows as light, smoke or sparks.
+- **The shared prompt (`prompt-final.mjs`) is being fixed for the same causes in the E-0354 re-roll.** Thrall prompts pick up those fixes automatically; your spec words still have to carry the points above.
+
 ## Check
 
 From the repo root, run `python3 experiments/E-0359-*/spec-check.py <race>-<gender> ...` until both of your tables show 0 errors. Read the warnings and fix the real ones. Then read your specs against the rules yourself, for what code can't see:

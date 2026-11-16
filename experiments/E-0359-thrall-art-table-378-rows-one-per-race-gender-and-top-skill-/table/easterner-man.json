@@ -24,7 +24,7 @@
   "before": "a sword-dancer who fought mock duels at street fairs and challenged any passer-by to a real one",
   "personality": "sunny, loud, sees every day as a new bout",
   "expression": "a big, bright grin, ready to spar",
-  "look": "a Chinese face: spiky short black hair with a red streak, clean-shaven, light tan skin, bright laughing narrow eyes, a broad straight nose, a big grin with dimples",
+  "look": "a Chinese face: spiky short black hair with a red streak, light stubble on a square jaw, light tan skin, bright laughing narrow eyes, a broad straight nose, a big grin",
   "body_note": "light tan muscular chest bare in the open shirt",
   "rags": "an open sleeveless undyed cotton shirt, loose oatmeal trousers tied at the ankle, a sacking sash, straw sandals",
   "restraints": "none",
@@ -217,7 +217,7 @@
   "before": "a rice farmer who planted a whole valley's paddies each spring and sang to the seedlings",
   "personality": "gentle, simple, eager to please",
   "expression": "a soft, eager-to-please smile",
-  "look": "a Korean face: a shaggy black bowl of hair, a faint moustache, sun-browned light tan skin, gentle single-lidded eyes, a wide flat nose, a soft smile with dimples",
+  "look": "a Korean face: shaggy black hair cropped above the ears, heavy black stubble, sun-browned light tan skin, gentle single-lidded eyes with crow's feet, a wide flat nose, a broad square jaw",
   "body_note": "light tan muscular chest bare in the open vest",
   "rags": "an open sleeveless undyed hemp vest, loose knee-length trousers rolled up, bare muddy feet",
   "restraints": "none",
@@ -264,7 +264,7 @@
   "before": "a courtier famed for kemari, the court kick-ball game, who never once let the ball touch the ground",
   "personality": "refined, aloof, offended by labour",
   "expression": "a haughty, offended look down his nose, the chin tilted away",
-  "look": "a Japanese face: short swept-back dark-brown hair with a neat side part, clean-shaven, pale fair skin, aloof narrow eyes, a fine straight nose, a long elegant jaw",
+  "look": "a Japanese face: short swept-back dark-brown hair with a neat side part, clean-shaven, pale fair skin, aloof narrow eyes, a fine straight nose, a long hard jaw, faint lines at the mouth, a man near forty",
   "body_note": "pale fair slender arms and long legs",
   "rags": "a faded grey cotton shirt and close trousers wrapped snug to his slender body with undyed cloth strips",
   "restraints": "none",
@@ -313,11 +313,11 @@
   "before": "a salt-well digger who drilled the deep brine wells and told jokes all the way down",
   "personality": "cheerful, tireless, jokes through the dark",
   "expression": "a big, bright grin, the teeth white in a dusty face",
-  "look": "a Chinese face: a shaved head, a thin black moustache, light tan skin, bright merry narrow eyes, a broad flat nose, a wide grin",
+  "look": "a Chinese face: a shaved head, a short rough black beard, light tan skin, bright merry narrow eyes, a broad flat nose, a wide grin",
   "body_note": "broad light-tan forearms streaked with dust",
   "rags": "a long-sleeved dun hemp jacket and loose trousers, both crusted white at the hems, a sacking sash",
   "restraints": "iron manacles on both wrists joined by a short chain",
-  "keepsake": "a copper coin on a cord at his wrist",
+  "keepsake": "a copper salt-well tally token on a cord at his belt",
   "job_piece": "a short miner's pick",
   "colors": [
    [
@@ -358,8 +358,8 @@
    "iron manacles at the wrists joined by a short chain"
   ],
   "collar": "none",
-  "name": "Japanese noodle-stall cook thrall",
-  "before": "a night-market noodle cook who served drunks and samurai alike from one steaming stall",
+  "name": "Japanese skewer-grill cook thrall",
+  "before": "a night-market skewer cook who served drunks and samurai alike from one smoky grill",
   "personality": "cool, unhurried, unbothered",
   "expression": "a calm, amused half-smile, the eyes half lidded",
   "look": "a Japanese face: messy black hair tied back, light stubble, light tan skin, relaxed half-lidded eyes, a straight nose, a lazy smile",
@@ -367,7 +367,7 @@
   "rags": "short loose sackcloth trousers rolled to the knee, his chest bare, bare feet",
   "restraints": "iron manacles on both wrists joined by a short chain",
   "keepsake": "a faded indigo twisted headband from his old stall",
-  "job_piece": "a steaming bowl of noodles",
+  "job_piece": "a tray of grilled skewers",
   "colors": [
    [
     "sackcloth",
@@ -409,7 +409,7 @@
   "before": "a mountain bowl-turner who shaped wooden bowls on a foot lathe for sixty years",
   "personality": "calm, wise, patient",
   "expression": "a calm, peaceful half-smile",
-  "look": "a Japanese face: long white hair tied in a low tail, a short white beard, light tan weathered skin, calm half-closed single-lidded eyes, a broad nose, deep lines at the eyes",
+  "look": "a Japanese face: short iron-grey hair, a clean-shaven square jaw, light tan weathered skin, calm half-closed single-lidded eyes, a broad nose, a scar across one cheek",
   "body_note": "broad light-tan weathered forearms",
   "rags": "a long-sleeved faded grey hemp jacket tied closed, loose trousers, wood shavings on the sleeves, straw sandals",
   "restraints": "none",
@@ -753,7 +753,7 @@
   "before": "a scribe of the royal archive who copied the annals for his old lord and still bows at his name",
   "personality": "loyal, warm, attentive",
   "expression": "a warm, devoted smile",
-  "look": "a Korean face: soft wavy dark-brown hair, clean-shaven, fair skin, warm single-lidded eyes, a straight nose, a gentle mouth",
+  "look": "a Korean face: wavy dark-brown hair to the jaw, a faint shadow of stubble, fair skin, warm single-lidded eyes with fine lines at the corners, a long straight nose, a firm square jaw, a man in his thirties",
   "body_note": "fair chest bare in the open jacket",
   "rags": "a faded oatmeal cotton jacket open over his chest, loose grey trousers, ink stains on the sleeves, bare feet",
   "restraints": "none",
@@ -904,7 +904,7 @@
   "body_note": "thick light-tan forearms and a round belly",
   "rags": "a long-sleeved dun hemp shirt tied closed, close-fitting trousers wrapped at the shins, straw sandals",
   "restraints": "iron manacles on both wrists joined by a short chain",
-  "keepsake": "a sky-blue cord with a little bell tied round his wrist",
+  "keepsake": "a sky-blue cord bracelet with a carved wooden ox bead",
   "job_piece": "a heavy bale of hay on one shoulder",
   "colors": [
    [
@@ -951,20 +951,20 @@
   "body_note": "fair lean forearms and quick hands",
   "rags": "a faded bone cotton shirt and trousers wrapped snug with grey cloth strips, a pouch of herbs at the waist",
   "restraints": "none",
-  "keepsake": "a small silver needle case on a cord",
+  "keepsake": "a small celadon-green pill bottle on a cord",
   "job_piece": "a clay pot of herbal medicine",
   "colors": [
    [
     "bone",
-    "#e2d9c6"
+    "#e1dacb"
    ],
    [
     "grey",
-    "#8c8984"
+    "#9a978f"
    ],
    [
-    "silver",
-    "#bcc0c6"
+    "celadon",
+    "#9cc3a8"
    ]
   ],
   "height_cm": 176
@@ -996,16 +996,16 @@
    "chain": "none",
    "front": "ring"
   },
-  "name": "Chinese firework-maker thrall",
-  "before": "a firework maker who mixed powders for festival nights and napped between the bangs",
+  "name": "Chinese medicine-wine brewer thrall",
+  "before": "a brewer of ginseng medicine wines in a river town, who napped between batches",
   "personality": "lazy, unbothered, amused",
   "expression": "a calm, amused half-smile, the eyes nearly closed",
   "look": "a Chinese face: a long unkempt black ponytail, heavy stubble, light tan skin, sleepy half-lidded phoenix eyes, a flat wide nose, a lazy lopsided smile",
-  "body_note": "broad light-tan forearms with soot on them",
-  "rags": "a long-sleeved scorched grey cotton jacket tied closed, loose trousers, a sacking sash",
+  "body_note": "broad light-tan forearms stained with wine lees",
+  "rags": "a long-sleeved wine-stained grey cotton jacket tied closed, loose trousers, a sacking sash",
   "restraints": "a riveted iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
-  "keepsake": "a pink silk ribbon tied in his hair",
-  "job_piece": "a jar of lamp oil",
+  "keepsake": "a pink silk cord knotted round one wrist",
+  "job_piece": "a stoppered jar of medicine wine",
   "colors": [
    [
     "grey",

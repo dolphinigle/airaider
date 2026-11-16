@@ -1,11 +1,11 @@
 # E-0354: merge the per-slice image checks (checks/*-splash.json, checks/*-sheet-[ab].json) into checks/reroll-proposal.json.
 # python3 reroll-proposal.py [checks/extra-redo.json]   (extra: {id: {stage, kind, reason}} for designer picks and sheets blocked by moderation; _spec_first: {id: the spec line to change before the re-roll})
-# must_redo: SFW, childlike, broken (missing image, anatomy, second figure, lettering, ...), wrong race or skin, bulge (missing or outline), designer picks.
+# must_redo: SFW (an outlined bulge included), childlike, broken (missing image, anatomy, second figure, lettering, ...), wrong race or skin, designer picks. A missing bulge alone is not a redo (D-0905).
 # frame_optional: frame defects and look drift (the designer's pick). Cost on the Batch API: a splash redo redraws the splash and its sheet.
 import glob, json, os, sys
 here = os.path.dirname(os.path.abspath(__file__)); C = os.path.join(here, 'checks')
 SPLASH, SHEET = 0.0088, 0.0177
-MUST = {'sfw', 'childlike', 'broken', 'race', 'bulge', 'designer'}
+MUST = {'sfw', 'childlike', 'broken', 'race', 'designer'}  # D-0905: a missing bulge alone is never a redraw (an outlined one is sfw)
 ver = {}  # id -> {'splash': entry, 'sheet': entry}
 for f in sorted(glob.glob(os.path.join(C, '*-splash.json')) + glob.glob(os.path.join(C, '*-sheet-[ab].json'))):
     kind = 'splash' if f.endswith('-splash.json') else 'sheet'
