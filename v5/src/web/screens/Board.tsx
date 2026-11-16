@@ -31,11 +31,11 @@ const Skulls = ({ d, level }: { d: Difficulty; level: number }) => <>
   <span className="qb-skulls"><Pips n={SKULLS[d] ?? 1} max={d === 'nightmare' ? 4 : 3} icon="☠" tone="bad" tip={[DIFF_NAME[d], `Level ${level}`]} /></span>
   <span className={`qb-diff d-${d}`}>{DIFF_NAME[d]}</span>
 </>;
-/** D-0804: a standing nightmare's clock, written on the card (not hover-only). */
-const staysText = (s: GameState, q: Quest): string => { const n = weeksLeft(s, q) ?? 0; return n <= 1 ? 'Stays: last week' : `Stays: ${n} weeks left`; };
+/** D-0804, D-0828: a standing nightmare's clock and its one try, written on the card (not hover-only). */
+const weeksText = (s: GameState, q: Quest): string => { const n = weeksLeft(s, q) ?? 0; return n <= 1 ? 'last week' : `${n} weeks left`; };
 function Stays({ s, q }: { s: GameState; q: Quest }) {
-  return <span className="qb-stays" data-testid="stays" {...tip(['Stays on the board', `${staysText(s, q).replace('Stays: ', '')}`, 'A win or the end of its weeks brings a new one; a failed try leaves it, less what it brought home'])}>
-    <span aria-hidden="true">⏳</span>{staysText(s, q)}</span>;
+  return <span className="qb-stays" data-testid="stays" {...tip(['Stays on the board', `up to ${P.quest.nightmareWeeks} weeks: ${weeksText(s, q)}`, 'One try: a new one the week after a squad is sent, won or lost'])}>
+    <span aria-hidden="true">⏳</span>Stays: {weeksText(s, q)} · one try</span>;
 }
 /** D-0804: a place the War Room's upgrades open, while it is not on the board: the upgrade that opens it, written. */
 function LockedCard({ l, small }: { l: LockedPlace; small?: boolean }) {
@@ -43,7 +43,6 @@ function LockedCard({ l, small }: { l: LockedPlace; small?: boolean }) {
     <div className={`qb-locked${small ? ' small' : ''}${l.next ? ' next' : ''}`} data-testid="locked-place" data-diff={l.difficulty}>
       <span className="qb-lhead"><span aria-hidden="true">{l.next ? '⏳' : '🔒'}</span><b>{l.title}</b></span>
       <span className="qb-lline">{l.line}</span>
-      {!small && l.difficulty === 'nightmare' && !l.next && <span className="qb-lline">A new one after a win, or after {P.quest.nightmareWeeks} weeks</span>}
     </div>
   );
 }
@@ -156,7 +155,7 @@ function QuestTab({ s, q, c, send }: { s: GameState; q: Quest; c?: Choice; send:
     <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} disabled={!c} onClick={() => c && send(c)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><Skulls d={q.difficulty} level={q.level} /></span>
       <span className="qb-qtitle">{q.title}</span>
-      <span className="qb-qgold"><span aria-hidden="true">🪙</span>{num(questGold(q))}{q.stands != null && <b className="qb-qstays">⏳ {staysText(s, q).replace('Stays: ', '')}</b>}</span>
+      <span className="qb-qgold"><span aria-hidden="true">🪙</span>{num(questGold(q))}{q.stands != null && <b className="qb-qstays">⏳ {weeksText(s, q)}</b>}</span>
       <Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null]} />
     </button>
   );

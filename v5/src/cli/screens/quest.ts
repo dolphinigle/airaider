@@ -19,10 +19,10 @@ function nodeText(n: QuestNode): string {
   return `${n.skill} check (pass +${n.pass.amount}g / fail ${fail})`;
 }
 
-/** D-0804: a standing nightmare's clock in words: the weeks it has left and what replaces it. */
+/** D-0804, D-0828: a standing nightmare's clock in words: the weeks it has left and what replaces it (one try). */
 export function standsText(s: GameState, q: Quest): string {
   const n = weeksLeft(s, q) ?? 0;
-  return `${n <= 1 ? 'this is its last week' : `${n} weeks left`}; a win or the end of its weeks brings a new one, a failed try leaves it`;
+  return `${n <= 1 ? 'this is its last week' : `${n} weeks left`} (up to ${P.quest.nightmareWeeks}); one try: a new one the week after a squad is sent, won or lost`;
 }
 
 function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[] {
