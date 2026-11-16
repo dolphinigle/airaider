@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, needItems, ownGoods, slotName } from '../base';
+import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, needItems, ownGoods, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -398,11 +398,15 @@ function rollTraits(r: RngState, race: Race, gender: string, background: string,
 }
 
 /** A random want of any group (the engine's own want on every slot, D-0299). */
-function randomWant(r: RngState): Want {
+/** One random quality want, never one already held (`held`): a group that still has a value left, then one of its values left; null when none is left. */
+function randomWant(r: RngState, held: readonly Want[] = []): Want | null {
   // D-0427: no subtypes, and Type is the slot's gate (its ask), not a want; Attribute is a quality group
-  const group = pick(r, ['Attribute', 'Skill', 'Element', 'Style'] as const);
-  const value = group === 'Attribute' ? pick(r, ATTRS) : group === 'Skill' ? pick(r, RELIC_SKILLS) : group === 'Element' ? pick(r, ELEMENTS) : pick(r, STYLES);
-  return { group, value };
+  const values = { Attribute: ATTRS, Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES } as Record<'Attribute' | 'Skill' | 'Element' | 'Style', readonly string[]>;
+  const left = (g: keyof typeof values): string[] => values[g].filter(v => !held.some(w => w.group === g && w.value === v));
+  const groups = (['Attribute', 'Skill', 'Element', 'Style'] as const).filter(g => left(g).length);
+  if (!groups.length) return null;
+  const group = pick(r, groups);
+  return { group, value: pick(r, left(group)) };
 }
 
 /**
@@ -464,11 +468,12 @@ export function rollAttr(r: RngState): number {
   return clamp(odds[odds.length - 1]![0] + hi, p.attrRange[0], p.attrRange[1]);
 }
 
-/** D-0299, D-0303: a room's (cell's) wants follow its unit: one Style (its race's about half the time), one quality, one random. */
+/** D-0299, D-0303: a room's (cell's) wants follow its unit: one Style (its race's about half the time), one quality, one random, all distinct. */
 function rollWants(r: RngState, race: Race): Want[] {
   const style = chance(r, P.roster.wantRaceStyle) ? pick(r, RACE_STYLES[race]) : pick(r, STYLES);
   const quality: Want = chance(r, P.roster.wantSkillShare) ? { group: 'Skill', value: pick(r, RELIC_SKILLS) } : { group: 'Element', value: pick(r, ELEMENTS) };
-  return [{ group: 'Style', value: style }, quality, randomWant(r)];
+  const wants: Want[] = [{ group: 'Style', value: style }, quality], third = randomWant(r, wants); // distinct: slotScore counts each want once
+  return third ? [...wants, third] : wants;
 }
 
 /**
@@ -804,22 +809,24 @@ export const marketTicketText = (): string => {
 };
 
 /**
- * D-0797, D-0799: the Smithy's Relic forge upgrade is bought: P.roster.smithyMaterial Material Unknowns join the Unknowns, each dealt
+ * D-0797, D-0802: the Forge is built: P.roster.forgeMaterial Material Unknowns join the Unknowns, each dealt
  * as a plain Market ware is (the stall's star row, the roster's median level, its own leans), with a news line, then the forge's
- * notice (D-0798). The upgrade is bought once a game, so this runs once. Its dice are their own stream (seeded by the seed), so the
+ * notice (D-0798). Once a game (roster.forgeGift): a Forge built again gives nothing. Its dice are their own stream (seeded by the seed), so the
  * main stream draws nothing for it in the plan phase (preload.md); a Material reveals no unit (its AI call stays at the identify).
  */
 export function openForge(s: GameState, ev: GameEvent[]): void {
   const main = s.rng, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b), level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
   const got: Ticket[] = [];
-  s.rng = seedRng(hash(`${s.seed}:smithyMaterial`));
+  if (s.roster.forgeGift) return; // once a game: a Forge built again gives nothing
+  s.roster.forgeGift = true;
+  s.rng = seedRng(hash(`${s.seed}:forgeMaterial`));
   try {
-    for (let i = 0; i < P.roster.smithyMaterial; i++) {
-      const t = marketTable(s), tk = newTicket(s, 'material', rowStar(s, t.steps, t.rows), level, 'smithy');
+    for (let i = 0; i < P.roster.forgeMaterial; i++) {
+      const t = marketTable(s), tk = newTicket(s, 'material', rowStar(s, t.steps, t.rows), level, 'forge');
       s.roster.tickets.push(tk);
       tally(s, 'unknown');
       got.push(tk);
-      ev.push({ t: 'info', text: `A Material arrived with the Relic Forge: ${ticketFlavor(tk)} (${STAR_NUM(tk.star)}): identify it on Unknowns.` });
+      ev.push({ t: 'info', text: `A Material arrived with the Forge: ${ticketFlavor(tk)} (${STAR_NUM(tk.star)}): identify it on Unknowns.` });
     }
   } finally { s.rng = main; }
   ev.push(forgeNotice(s, got));
@@ -910,7 +917,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     materialRequest(s, g);
     tally(s, 'identify');
     star = g.star;
-    result = `${g.name} ${starText(star)}${star > t.star ? ` (climbed from ${starText(t.star)})` : ''} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once a Smithy stands)'}`;
+    result = `${g.name} ${starText(star)}${star > t.star ? ` (climbed from ${starText(t.star)})` : ''} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once the Forge stands)'}`;
   }
   const ref = t.kind === 'material' ? ro.materials.at(-1)!.id : ro.met.at(-1)!.id;
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}`, no, star: t.star, level: t.level, leans: t.leans ?? [], ref });
@@ -1084,7 +1091,7 @@ export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameE
 const unitNo = (s: GameState, m: Merc): string => (m.thrall ? `th${s.roster.thralls.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
 const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet', material: 'Identify' };
 
-/** Choices on the roster, merc, unknowns, reward, forge and pens screens (ids: lv rv hire keep pass dm; the forge's fm fty fsk fst fgo, forge.ts; the pens' cpt cpx cup, captives.ts; the merc card's su<k>, starup.ts). */
+/** Choices on the roster, merc, unknowns, reward, forge and pens screens (ids: lv rv hire keep pass dm; the Forge's fm fcl fty fsk fst, forge.ts; the pens' cpt cpx cup, captives.ts; the merc card's su<k>, starup.ts). */
 export function rosterChoices(s: GameState): Choice[] {
   const out: Choice[] = [...forgeChoices(s), ...captiveChoices(s), ...starUpChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
   // D-0298, D-0299: the level-up click, gated by Morale (Terror), on the board and the Roster (and the merc card below)
@@ -1098,8 +1105,8 @@ export function rosterChoices(s: GameState): Choice[] {
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
   }
-  // D-0427: the forge opens from the Smithy's card (and from the base)
-  if (plan && sc === 'building' && s.screen.id === 'Smithy' && forgeOpen(s)) out.push({ id: 'forge', label: `Open the forge (${ro.materials.length} Material${ro.materials.length === 1 ? '' : 's'} to forge)`, group: 'open', cmd: { t: 'open', screen: 'forge' } });
+  // D-0427, D-0802: the Forge's screen opens from its card (and from the base)
+  if (plan && sc === 'building' && s.screen.id === FORGE && forgeOpen(s)) out.push({ id: 'forge', label: `Open the Forge (its Forger, the Material on it and its order; ${ro.materials.length} Material${ro.materials.length === 1 ? '' : 's'} held)`, group: 'open', cmd: { t: 'open', screen: 'forge' } });
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
     // ids from the thing's own id, not its place: a chain (keep, then sell) must not slide onto the next item (E-0039 playtest r4)
@@ -1179,7 +1186,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       ev.push({ t: 'pass', unit: m.id, text: `${m.name} goes on their way.` });
       return;
     }
-    case 'forgeDraft': case 'forge': return applyForgeCommand(s, cmd, ev);
+    case 'forgeDraft': case 'forgeClear': return applyForgeCommand(s, cmd, ev);
     case 'starUp': return applyStarUp(s, cmd, ev); // D-0474
     default: err(ev, `roster: unknown command`);
   }
@@ -1269,7 +1276,8 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
       continue;
     }
     add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1))); // balance.md: rises with level, as quest XP does (E-0039 r2)
-    if (job?.skill) gainSkillXp(m, job.skill, p.skillXpWork, ev);
+    const k = job?.skill ?? (w.building === FORGE && w.skill && m.skills[w.skill as SkillName] ? w.skill as SkillName : null); // D-0802: the Forger's ordered Type's skill
+    if (k) gainSkillXp(m, k, p.skillXpWork, ev);
   }
   const run = s.quest.run;
   if (questRan && run) {

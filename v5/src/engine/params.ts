@@ -221,7 +221,7 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Smithy: 3, Shrine: 4, Laboratory: 4, // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+      Smithy: 3, Shrine: 4, Laboratory: 4, Forge: 3, // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
@@ -382,7 +382,7 @@ export const P = {
     // is a plain Unknown, with chance `none` when no Trader worked the stall that week, `trader` when one did; each Market tier's
     // premium shows with chance `premium`, only when a Trader worked the stall. A ticket on the stall is bought by whoever looks.
     marketTicket: { none: 0.10, trader: 0.35, premium: 0.15 },
-    smithyMaterial: 1,       // D-0797, D-0799: Material Unknowns that join the Unknowns when the Smithy's Relic forge upgrade is bought (once a game)
+    forgeMaterial: 1,        // D-0797, D-0802: Material Unknowns that join the Unknowns when the Forge is built (once a game)
     marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, the goods among this many first sell without a Trader (with the
                              //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one (an Unknown never does, D-0795)
     marketSmallGoodTier: 1,  // D-0329 ("SMALL amount of items"): standing goods up to this tier sell without a Trader (tier 1: wood,
@@ -414,9 +414,13 @@ export const P = {
     namedSkill: 0.5,         // forge.md rule 4: naming the Skill quality costs half a star ...
     leanDiscount: 0.5,       //   ... less this x the chance of its Skill lean (D-0466 item 5: by strength) for a Skill the Material leans toward
     perStar: 0.5,            //   ... and each target star above 1 half a star more
-    threshold: { perStar: 2, plus: -1, max: 9 }, // forge.md rule 5 (E-0103 mock): the roster skill a Material needs = min(max, round(2 x base star - 1))
-    shortCost: 0.1,          // forge.md rule 5 (E-0103 mock): each level short of the threshold makes the picks' cost x (1 + this); over-leveling gives nothing (BT-010)
-    spread: { base: 0.35, aimed: 0.1, perShort: 0.04 }, // forge.md rule 4 (E-0103 mock): the bell curve's sd in stars; an aimed Skill and each level short widen it
+    // D-0802 point 4, D-0803: the Forge's work a Material needs for the full result, by its base star 1★ to 5★ (a half star midway),
+    // in the unit of a building's work (W x (1 + mods)). Starting numbers (Claude's): 1★ is met by a skill-3 Forger in a bare Forge
+    // (W 1.7), 5★ only by a skill-15 Forger with every tier step and named upgrade bought (5.9 x 1.9 = 11.2); geometric between. The balancer's.
+    need: [1.7, 2.7, 4.3, 6.9, 11],
+    upgradeMod: 0.25,        // D-0803: each named Forge upgrade (one a tier, bought for good, no goods drawn) adds this to the Forge's mods
+    shortCost: 0.3,          // forge.md rule 5, D-0802: the picks' cost x (1 + this x the share of the need the Forge is short); a third short = +0.1, one skill level short of the old threshold (E-0103 mock); over the need gives nothing (BT-010)
+    spread: { base: 0.35, aimed: 0.1, perShort: 0.12 }, // forge.md rule 4 (E-0103 mock): the bell curve's sd in stars; an aimed Skill widens it, and the share short x perShort (a third short = the old +0.04 a level)
     floor: 0.5,              // E-0103 mock: Craftsmanship never falls below half a star, never above 5
     leanFollow: 0.7,         // forge.md rule 3 (E-0103 mock): an unaimed Skill quality is one the Material leans toward this often (weighted by strength, D-0466), else any
     bonusSkill: 0.25,        // forge.md rule 3: a bonus second Skill quality at 1 star this often (a leaning other than the first 60% of the time)
@@ -429,7 +433,7 @@ export const P = {
       Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 1 },
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
     } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; sell?: number }>,
-    // forge.md rule 7, balance.md's forge cost kept: 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
+    // forge.md rule 7, balance.md's forge cost kept (D-0802 point 6: paid as the relic is made): 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
     cost: { base: 30, perLevel: 0.15, perStar: 1.3, aimed: 1.5 },
   },
 

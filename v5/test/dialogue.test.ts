@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openEquip, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds, openEquip } from './unlock-helpers';
 import { aiRequests, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
