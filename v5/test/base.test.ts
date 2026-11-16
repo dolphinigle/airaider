@@ -1,5 +1,6 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
 import { describe, expect, it } from 'vitest';
+import { openBeds } from './unlock-helpers';
 import { FOOD_GOODS, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
@@ -617,7 +618,7 @@ describe('the Infirmary: one injury a week for its fee (D-0671)', () => {
     plain(doc!, { Doctor: 9 }); plain(pat!);
     pat!.level = level;
     pat!.injuries = ['Fever', 'Black Eye', 'Bad Back'].slice(0, injuries).map(name => ({ name, attr: 'CON' as const, week: 1 }));
-    build(s, 'Infirmary');
+    build(s, 'Infirmary'); openBeds(s.base.buildings.Infirmary!); // D-0799: the beds are an upgrade
     if (doctor) run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
     run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
     return { s, pat: pat!, fee: Math.round(P.roster.healFee.base + level * P.roster.healFee.perLevel) };

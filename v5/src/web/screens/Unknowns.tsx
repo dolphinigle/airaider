@@ -16,7 +16,7 @@ import {
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
-import { NamedTraits } from './common';
+import { NamedTraits, ToForge } from './common';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
 import { AttrIcon } from '../AttrIcon';
@@ -25,7 +25,7 @@ import './unknowns.css';
 import { SkillIcon } from '../SkillIcon';
 import { TypeIcon } from '../TypeIcon';
 
-const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize' };
+const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', smithy: 'the Smithy' };
 const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
 /** A standing ticket card on the shelf: '#n', ✨ when rare, the kind icon, its star row, the lean chips; Open and the 💰 corner. */
@@ -128,7 +128,7 @@ function SellRow({ s, c, send }: { s: GameState; c: Choice; send: ScreenProps['s
   );
 }
 
-export function Unknowns({ s, cs, send }: ScreenProps) {
+export function Unknowns({ s, cs, send, act }: ScreenProps) {
   const ro = s.roster, all = byId(cs, 'rvall');
   const [selling, setSelling] = useState(false);
   const sellOf = (id: string) => findChoice(cs, 'sell', c => c.id === id);
@@ -151,9 +151,10 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
         )) : <span className="un-src">
           <span role="img" aria-label="Quests" {...tip(['Quests', 'drop Unknowns'])}>⚔</span>
           <span role="img" aria-label="Inn" {...tip(['The Inn', 'staffed, it brings Strangers each week'])}>🍺</span>
-          <span role="img" aria-label="Market" {...tip(['The Market', 'sells Unknowns'])}>🛒</span>
+          <span role="img" aria-label="Market" {...tip(['The Market', 'sometimes has an Unknown'])}>🛒</span>
         </span>}
       </div>
+      {(ro.materials.length > 0 || ro.tickets.some(t => t.kind === 'material')) && <ToForge s={s} act={act} className="un-forge" />}
       {ro.met.length > 0 && (
         <section className="un-metlist" data-testid="met">
           <header className="un-mh">

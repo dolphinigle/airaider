@@ -1,5 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
@@ -426,7 +427,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
 
   it('17. only a Patient (2 slots at most) loses injuries, the oldest first; an injured merc at another Job keeps them', () => {
     const s = newGame({ seed: 36 });
-    s.base.buildings.Infirmary = makeBuilding('Infirmary', 9);
+    s.base.buildings.Infirmary = bedsInfirmary(9);
     expect(JOBS.Infirmary![1]).toMatchObject({ kind: 'patient', max: 2 });
     expect(JSON.stringify(treeOf('Infirmary')).match(/slot1"/g)).toHaveLength(1); // 1 slot + one copy node
     const [, pat, other] = s.roster.mercs; // no Doctor: a Patient heals a share of an injury a week alone (Open details)

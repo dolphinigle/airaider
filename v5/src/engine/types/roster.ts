@@ -129,7 +129,7 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige';
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'smithy'; // smithy: D-0797's Material, with the Relic forge upgrade
   week: number;
 }
 
@@ -210,6 +210,9 @@ export type RosterEvent =
   // ref the ticket or the relic). `headline` is the engine's short line ("A 4★ Material!"); the UIs read the thing by `ref` for its
   // name and AI flavor line as they stand now; `detail` what it was when found (the line to show once it is gone)
   | { t: 'find'; at: FindAt; kind: FindKind; star: number; ref: string; headline: string; detail: string; text: string }
+  // D-0798: a first-time unlock's notice (the relic forge opening): a title, the lines the player needs (written, never a hover) and
+  // the screen its button goes to; `text` the whole block for the text UI. The web UI shows it as the reward popup once.
+  | { t: 'notice'; id: string; title: string; lines: string[]; go: 'forge' | null; text: string }
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }

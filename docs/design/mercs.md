@@ -138,10 +138,10 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **Each injury is an injury trait at −4 to one attribute,** kept until treated (D-0298, D-0305): Broken Arm, Torn Muscle, Bad Back STR; Twisted Ankle, Sprained Wrist DEX; Concussion, Ringing Ears INT; Black Eye, Shaken CHA; Cracked Ribs, Deep Gash, Fever CON.
 - **HP between quests:** HP is full when the squad comes home, at no cost: no Herbs are spent per HP (D-0305, D-0450). **The one exception is the Medicine shortage** (D-0451, built): from week 1, Infirmary or not, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and their HP carries into the next week; the Week plan and the home report say "no medicine: the wounded stay wounded". A week with any Medicine good in stock heals everyone fully. The fight start HP, the shown odds and the squad picker read the carried HP. The balancer keeps it rare for a sensible player (the starting Herbs, D-0452; BT-006).
 - **At most 3 injuries; the 4th kills** (D-0305). Death and dismissing are the only losses (D-0291).
-- **The Infirmary's Patient bed heals injuries, one a week for its treatment fee** (base + a part a level; short of it the injury waits in the bed), the oldest first; no Doctor needed (D-0305, D-0662, D-0671). The card shows the fee beside the injuries. Detail: [base.md](base.md), [quests.md](quests.md).
+- **The Infirmary's Patient bed heals injuries, one a week for its treatment fee** (the beds open with the Infirmary's tier-1 Patient beds upgrade, D-0799) (base + a part a level; short of it the injury waits in the bed), the oldest first; no Doctor needed (D-0305, D-0662, D-0671). The card shows the fee beside the injuries. Detail: [base.md](base.md), [quests.md](quests.md).
 
 ### Relics on the merc
-- **A merc has a room relic slot (raises Morale) and one equipped relic slot,** both Type-gated; the AI picks the Types (D-0427). Slot rules: Relic slots and the rating, below.
+- **A merc has a room relic slot (raises Morale) and one equipped relic slot,** both Type-gated; the AI picks the Types (D-0427). The equipped slot opens with the Prestige ladder's first relic prize (D-0799). Slot rules: Relic slots and the rating, below.
 - **An Attribute quality on the equipped relic applies to that merc** (D-0427): +0.5 to that attribute a star, cap +2, kept in tenths (D-0457, placeholder). What a Skill quality on it does is open ([forge.md](forge.md)).
 - **A thrall's cell has one relic slot** (D-0300, D-0427, D-0428).
 

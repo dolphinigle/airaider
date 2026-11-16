@@ -46,8 +46,22 @@ export function rung(k: number): Rung {
   if (slot === 'goods') { const n = L.goods[0] + L.goods[1] * k; return { index, at, kind: 'goods', amount: n, star: 0, good: 'wood', prize: false, text: `${n} wood` }; }
   const n = prizesBefore(k), kind = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
-  return { index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic` : ticketText(kind, star) };
+  // D-0799: the first relic prize opens every merc's own relic slot, and says so
+  const opens = kind === 'relic' && k === firstRelicRung() ? ' (it opens every merc\'s own relic slot)' : '';
+  return { index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic${opens}` : ticketText(kind, star) };
 }
+
+/** D-0799: the first ladder rung that pays a relic (the first prize rung whose prize is a relic); -1 if the ladder pays none. */
+export function firstRelicRung(): number {
+  const L = P.prestige.ladder, per = L.cycle.filter(x => x === 'prize').length;
+  if (!per || !L.prizes.includes('relic')) return -1;
+  for (let k = 1; k < 1 + L.cycle.length * L.prizes.length; k++) if (L.cycle[(k - 1) % L.cycle.length] === 'prize' && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
+  return -1;
+}
+/** D-0799 (designer: "merc relic slot ... should open with the prestige one that gives free relic"): the equipped slots are open once that rung is paid. */
+export const equipOpen = (s: GameState): boolean => { const k = firstRelicRung(); return k >= 0 && rungsPaid(s) > k; };
+/** D-0799: the Prestige held at which the equipped slots open (the first relic prize's rung), for both UIs' lines. */
+export const equipOpensAt = (): number => rungAt(Math.max(0, firstRelicRung()));
 
 /**
  * Rung k as it pays in this game now. D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
@@ -113,7 +127,8 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     if (r.kind === 'gold') s.gold += r.amount;
     else if (r.kind === 'goods') s.stock[r.good!] = (s.stock[r.good!] ?? 0) + r.amount;
     else if (r.kind === 'relic') {
-      const x = prizeRelic(s, r.star, medianLevel(s));
+      // D-0799: the relic that opens the mercs' own slots is dealt a Type one of them asks for, so it has a place to go
+      const x = prizeRelic(s, r.star, medianLevel(s), k === firstRelicRung() ? s.roster.mercs.flatMap(m => m.equipAsk) : undefined);
       where = ` (see Stock): ${x.name}, a ${x.type}, Craftsmanship ${starText(x.craftsmanship)}`;
       Object.assign(paid, { type: x.type, detail: `${x.name}, a ${x.type}, Craftsmanship ${starText(x.craftsmanship)}: place it from Stock` });
       find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type} (Craftsmanship ${starText(x.craftsmanship)}): place it from Stock.`);

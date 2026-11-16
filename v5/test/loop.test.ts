@@ -3,6 +3,7 @@
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
 import { firstType, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
@@ -129,7 +130,7 @@ describe('loop.md checklist: the week', () => {
     for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s0.stock[g] = 1e4;
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
-    s0.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    s0.base.buildings.Smithy = forgeSmithy(9);
     s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
     s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];

@@ -134,7 +134,7 @@ export const P = {
     // D-0760 (the designer: "most morale buildings should start unlocking theri worker slot when you reach tier 2 on them"; the tiers the
     // balancer's, D-0771): the tier at which a building's worker place opens (below it, no place; every other building: tier 1). The Morale
     // buildings; D-0780 (the designer: "market trader slot should be unlocked later"): the Market's Trader, below it the no-Trader stall.
-    // The Infirmary's Patient beds are not worker places and stay from tier 1. The Torture Chamber keeps its tier-1 Thrall master place.
+    // The Infirmary's Patient beds are not worker places: they open with its tier-1 Patient beds upgrade (D-0799). The Torture Chamber keeps its tier-1 Thrall master place.
     placeTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2, Market: 2 } as Record<string, number>,
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
@@ -378,12 +378,15 @@ export const P = {
     marketStandingQty: [5, 8, 12, 16], // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
     marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
-    marketGoodsShare: 0.3,   // E-0039 r2 sketch: share of the stall's wares that are goods (was the quest drops' 0.25)
+    // D-0795 (designer: "make market RARELY sell tickets, especially when unstaffed"): the week's wares are goods; at most one of them
+    // is a plain Unknown, with chance `none` when no Trader worked the stall that week, `trader` when one did; each Market tier's
+    // premium shows with chance `premium`, only when a Trader worked the stall. A ticket on the stall is bought by whoever looks.
+    marketTicket: { none: 0.10, trader: 0.35, premium: 0.15 },
+    smithyMaterial: 1,       // D-0797, D-0799: Material Unknowns that join the Unknowns when the Smithy's Relic forge upgrade is bought (once a game)
     marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, the goods among this many first sell without a Trader (with the
-                             //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest, and every Unknown (D-0788), need one
+                             //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one (an Unknown never does, D-0795)
     marketSmallGoodTier: 1,  // D-0329 ("SMALL amount of items"): standing goods up to this tier sell without a Trader (tier 1: wood,
                              //   water, vegetables, flax, herbs, linen); exit check: all standing goods made 26 of 34 wares buyable without one
-    premiumPerTier: 1,       // D-0329 (sketch): premium tickets on the stall per Market tier (a Trader at work to buy)
     premiumRows: 2,          // D-0329 (sketch +1 to +2): a premium ticket's quality-star row sits this many rows above the week's wares,
                              //   at the roster's top level (the wares: its median)
     premiumStarUp: 0.5,      // D-0329 "better than the week's wares": the premium quality star is its row's roll plus this (capped 4.5★, never

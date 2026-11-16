@@ -8,7 +8,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  choices, buildingTree, basePlots, tileView, healFeeText,
+  choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen, equipOpen, equipOpensAt,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -47,8 +47,9 @@ function jobsLine(s: GameState, b: BuildingState): string {
     const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone));
     // D-0760: a Morale building below its opening tier has no worker place; it serves with nobody in it
     if (def.kind === 'worker' && b.tier < placeTier(b.name) && !j.workers.length) return b.name === 'Market' // D-0780
-      ? `no Trader place until Tier ${placeTier(b.name)} (the stall sells goods only; recruits and other Unknowns need a Trader)`
+      ? `no Trader place until Tier ${placeTier(b.name)} (the stall sells the small stock of goods; Strangers turn up rarely, more often with a Trader)`
       : `${one ? '' : `${def.name} `}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
+    if (def.kind === 'patient' && j.slots === 0 && !j.workers.length) return `${def.name}: no bed until the Patient Beds upgrade`; // D-0799
     return `${one ? '' : `${def.name} `}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }
@@ -305,7 +306,7 @@ const STOCK: Render = s => {
     out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed; where it fits (the rel choices place it or swap one out):'}`);
     if (!r.slot) out.push(...fitLines(s, r, '    ')); // D-0426 item 5: the relic assignment
   }
-  if (s.roster.materials.length) out.push('Materials (D-0427: forge at the Smithy, or sell at the Market):', ...s.roster.materials.map(g => `  ${g.name} ${g.star}★ (${materialSummary(g)})`));
+  if (s.roster.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Smithy (base: forge)' : "forge them into relics once the Smithy's Relic Forge upgrade is bought"}, or sell at the Market):`, ...s.roster.materials.map(g => `  ${g.name} ${g.star}★ (${materialSummary(g)})`));
   return out;
 };
 

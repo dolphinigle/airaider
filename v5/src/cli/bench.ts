@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { NEED_OF } from '../engine/base';
@@ -221,7 +221,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
     // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
     if (finds.pensWeek == null && r.state.base.buildings["Captives' Yard"]) finds.pensWeek = r.state.week;
-    if (finds.smithyWeek == null && r.state.base.buildings.Smithy) finds.smithyWeek = r.state.week;
+    if (finds.smithyWeek == null && forgeOpen(r.state)) finds.smithyWeek = r.state.week; // D-0799: the forge's week (its upgrade bought)
     for (const t of r.state.roster.tickets) {
       if (ticketSeen.has(t.id)) continue;
       ticketSeen.add(t.id);

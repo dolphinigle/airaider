@@ -1,6 +1,7 @@
 // D-0628: the End week confirmation's content (endWeekSummary) is the Week plan's lanes and warnings and previewWeek's gold and goods,
 // read without changing the state; the text UI prints the same summary.
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { P, endWeekSummary, healFee, newGame, previewWeek, weekPlan, type GameState } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { endWeekText } from '../src/cli/screens/contracts';
@@ -52,7 +53,7 @@ describe('End week summary (D-0628)', () => {
     expect(text).toContain('do end yes');
   });
   it('D-0662: a heal due this week shows its treatment fee in the expected gold, and one short of gold says so', () => {
-    const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= makeBuilding('Infirmary', 6);
+    const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= bedsInfirmary(6);
     inf.jobs[1]!.workers = [m.id];
     m.injuries = [{ name: 'Fever', attr: 'CON', week: 1 }];
     const fee = healFee(m);

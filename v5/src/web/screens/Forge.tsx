@@ -11,7 +11,7 @@
 import type { Choice, GameState, Material, Merc, Relic, RelicSlotRef } from '../../engine/types';
 import { RELIC_SKILLS, RELIC_TYPES } from '../../engine/data';
 import {
-  askedBy, bestForger, draftRelic, equipText, forgeLines, forgeOpen, forgePreview, lastForged, normDraft, qualityGlyph,
+  askedBy, bestForger, draftRelic, equipText, forgeLines, forgeOpen, forgePreview, lastForged, normDraft, qualityGlyph, relicSlotGuide,
   skillGlyph, skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCostText, typeLeans, type ForgePreview, type SlotFit,
 } from '../../engine/index';
 import { KIND_ICON, buildingImg, byId, r1 } from '../look';
@@ -37,7 +37,7 @@ const rolledLine = (s: GameState): string | null => forgeLines(s).map(l => l.tri
 
 export function Forge({ s, cs, send }: ScreenProps) {
   const d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d), last = lastForged(s);
-  if (!forgeOpen(s)) return <section className="screen"><ScreenHead title="Forge" cs={cs} send={send} /><p className="fg-empty"><span aria-hidden="true">⚒</span> Build the Smithy</p></section>;
+  if (!forgeOpen(s)) return <section className="screen"><ScreenHead title="Forge" cs={cs} send={send} /><p className="fg-empty"><span aria-hidden="true">⚒</span> {s.base.buildings.Smithy ? "Buy the Smithy's Relic Forge upgrade" : 'Build the Smithy, then buy its Relic Forge upgrade'}</p></section>;
   const loose = last && !last.relic.slot ? last.relic : null;
   const fitsOf: { r: Relic; live: boolean } | null = loose ? { r: loose, live: true } : d && p ? { r: draftRelic(s, d)!, live: false } : null;
   return (
@@ -48,7 +48,7 @@ export function Forge({ s, cs, send }: ScreenProps) {
         <div className="fg-anvil" data-testid="forge-anvil">
           {d && p ? <Anvil s={s} cs={cs} send={send} p={p} />
             : last ? <NewRelic s={s} r={last.relic} luck={last.luck} expected={last.expected} />
-              : <p className="fg-empty"><span aria-hidden="true">{MAT}</span> {s.roster.materials.length ? 'Pick a Material' : 'Materials drop from quests'}</p>}
+              : <p className="fg-empty"><span aria-hidden="true">{MAT}</span> {s.roster.materials.length ? 'Pick a Material' : s.roster.tickets.some(t => t.kind === 'material') ? 'A Material Unknown waits: identify it on the Unknowns screen first' : 'Materials drop from quests now and then'}</p>}
         </div>
         {fitsOf && <Fits s={s} cs={cs} send={send} r={fitsOf.r} live={fitsOf.live} />}
       </div>
@@ -230,8 +230,14 @@ function NewRelic({ s, r, luck, expected }: { s: GameState; r: Relic; luck: stri
         {r.traits.map(t => <Chip key={t} size="sm" icon="✨" text={t} tip={[traitText(t)]} />)}
       </span>
       {r.slot && <span className="fg-where"><Badge kind="pin" tip={['Placed', relicWhere(s, r)]} /> {relicWhere(s, r)}</span>}
+      <SlotGuide s={s} />
     </div>
   );
+}
+
+/** D-0798 item 3: where a relic goes, written out: each kind of slot, open now or what opens it (the engine's relicSlotGuide, as the text UI). */
+export function SlotGuide({ s }: { s: GameState }) {
+  return <ul className="note fg-guide" data-testid="slot-guide">{relicSlotGuide(s).map(l => <li key={l}>{l}</li>)}</ul>;
 }
 
 const housingOf = (s: GameState, slot: RelicSlotRef): Merc | undefined => {

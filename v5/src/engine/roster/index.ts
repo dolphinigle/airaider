@@ -22,7 +22,7 @@ import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
-import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
+import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
 import { dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
 
@@ -719,7 +719,7 @@ export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): 
   return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
 }
 
-/** D-0300, D-0329, D-0788: the full stall, every Unknown and its premium tickets need the Market's Trader in its Job; the small stock (goods) and selling never do. */
+/** D-0300, D-0329, D-0795: the full goods stall needs the Market's Trader in its Job; the small stock (goods), any Unknown on the stall and selling never do. */
 /** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
 export const traderAtWork = (s: GameState): boolean => {
   const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []), b = s.base.buildings.Market;
@@ -736,12 +736,14 @@ export function marketTable(s: GameState, up = 0): { steps: number; rows: number
 }
 
 /**
- * The week's stall (D-0300, D-0305, D-0320, D-0329; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
- * bundles (goods of tier ≤ the base's highest tier + 1, most of them goods the base uses or builds with), the rest Unknowns of every kind at the roster's
- * median level, the standing goods, and P.roster.premiumPerTier premium tickets a Market tier. Every price is P.quest.marketMarkup ×
- * value (premium: P.quest.premiumMarkup), so a bought Unknown always costs more than it sells for (D-0300). D-0788: every Unknown needs
- * the Trader; the small stock (needsTrader false) is the goods among the first P.roster.marketSmallWares wares and the standing goods
- * up to P.roster.marketSmallGoodTier at the smallest bundle (D-0329), so with no Trader the stall sells goods only.
+ * The week's stall (D-0300, D-0305, D-0320, D-0329, D-0795; balance.md "Market"): P.start.marketWares goods bundles (goods of tier ≤
+ * the base's highest tier + 1, most of them goods the base uses or builds with) and the standing goods. D-0795: by chance one of the
+ * week's wares is instead a plain Unknown of any kind at the roster's median level (P.roster.marketTicket.none when no Trader worked
+ * the stall this week, .trader when one did: worked is read as the star row reads it, the Market's output), and each Market tier's
+ * premium shows by chance (.premium), only when a Trader worked it. Every price is P.quest.marketMarkup × value (premium:
+ * P.quest.premiumMarkup), so a bought Unknown always costs more than it sells for (D-0300). An Unknown on the stall sells to whoever
+ * looks; the small stock (needsTrader false) is the goods among the first P.roster.marketSmallWares wares and the standing goods up
+ * to P.roster.marketSmallGoodTier at the smallest bundle (D-0329).
  */
 export function restockMarket(s: GameState): Ware[] {
   const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
@@ -751,7 +753,8 @@ export function restockMarket(s: GameState): Ware[] {
   // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
   const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: true, premium: false, small: null, ...w });
-  const ticketWare = (t: Ticket, needsTrader: boolean, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader });
+  // D-0795: an Unknown on the stall can be bought by whoever looks (the Trader's part is that one turns up)
+  const ticketWare = (t: Ticket, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader: false });
   // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked; D-0800: on goodValue, the one value
   const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * goodValue(g) * P.base.wpToGold * marketMult(s, g));
   const out: Ware[] = [];
@@ -769,26 +772,57 @@ export function restockMarket(s: GameState): Ware[] {
     const small = (GOODS[g]?.tier ?? 1) <= ro.marketSmallGoodTier;
     out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty), needsTrader: !small, small: small && qty > smallQty ? { qty: smallQty, price: goodsPrice(g, smallQty) } : null }));
   }
+  const worked = buildingOutput(s, 'Market') > 0, odds = ro.marketTicket;
+  // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
+  const ticketAt = chance(r, worked ? odds.trader : odds.none) ? P.start.marketWares - 1 : -1;
   for (let i = 0; i < P.start.marketWares; i++) {
-    const needsTrader = i >= ro.marketSmallWares; // D-0329: the first few of the week's wares are the small stock (D-0788: their goods only)
-    if (goods.length && chance(r, ro.marketGoodsShare)) {
-      const g = pick(r, mine.length && chance(r, ro.marketOwnGoods) ? mine : goods);
-      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader }));
-    } else {
-      const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge stands
+    if (i === ticketAt) {
+      const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge is open
       const t = marketTable(s);
-      out.push(ticketWare(newTicket(s, kind, rowStar(s, t.steps, t.rows), level, 'market'), true)); // D-0788: an Unknown needs the Trader
+      out.push(ticketWare(newTicket(s, kind, rowStar(s, t.steps, t.rows), level, 'market')));
+    } else if (goods.length) {
+      const g = pick(r, mine.length && chance(r, ro.marketOwnGoods) ? mine : goods);
+      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader: i >= ro.marketSmallWares })); // D-0329: the first few are the small stock
     }
   }
   // D-0329: premium tickets, the late gold sink: at the roster's top level, the quality-star row P.roster.premiumRows above the wares'
-  // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor)
-  for (let i = 0; i < ro.premiumPerTier * mt; i++) {
+  // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor). D-0795: each
+  // Market tier's by chance, only when a Trader worked the stall
+  for (let i = 0; worked && i < mt; i++) {
+    if (!chance(r, odds.premium)) continue;
     const kind = drawKind(s);
     const pt = marketTable(s, ro.premiumRows), star = Math.min(4.5, rowStar(s, pt.steps, pt.rows) + ro.premiumStarUp);
     // a unit premium promises its star (roster's promiseLean, D-0464 item 3 with D-0466), so it is never the plain 1★; a Material's star is inherent
-    out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market', kind === 'material' ? [] : [promiseLean(s.rng, star)]), true, q.premiumMarkup), premium: true });
+    out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market', kind === 'material' ? [] : [promiseLean(s.rng, star)]), q.premiumMarkup), premium: true });
   }
   return out;
+}
+/** D-0795: the stall's line on how often an Unknown turns up, for both UIs (the numbers are P.roster.marketTicket's). */
+export const marketTicketText = (): string => {
+  const o = P.roster.marketTicket, pc = (x: number): string => `${Math.round(x * 100)}%`;
+  return `Strangers turn up rarely, more often with a Trader: an Unknown ${pc(o.none)} of weeks with no Trader, ${pc(o.trader)} with one; with a Trader each Market tier also brings a premium ${pc(o.premium)} of weeks. Anyone can buy one that shows.`;
+};
+
+/**
+ * D-0797, D-0799: the Smithy's Relic forge upgrade is bought: P.roster.smithyMaterial Material Unknowns join the Unknowns, each dealt
+ * as a plain Market ware is (the stall's star row, the roster's median level, its own leans), with a news line, then the forge's
+ * notice (D-0798). The upgrade is bought once a game, so this runs once. Its dice are their own stream (seeded by the seed), so the
+ * main stream draws nothing for it in the plan phase (preload.md); a Material reveals no unit (its AI call stays at the identify).
+ */
+export function openForge(s: GameState, ev: GameEvent[]): void {
+  const main = s.rng, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b), level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
+  const got: Ticket[] = [];
+  s.rng = seedRng(hash(`${s.seed}:smithyMaterial`));
+  try {
+    for (let i = 0; i < P.roster.smithyMaterial; i++) {
+      const t = marketTable(s), tk = newTicket(s, 'material', rowStar(s, t.steps, t.rows), level, 'smithy');
+      s.roster.tickets.push(tk);
+      tally(s, 'unknown');
+      got.push(tk);
+      ev.push({ t: 'info', text: `A Material arrived with the Relic Forge: ${ticketShown(tk)} (identify it on Unknowns).` });
+    }
+  } finally { s.rng = main; }
+  ev.push(forgeNotice(s, got));
 }
 
 /**

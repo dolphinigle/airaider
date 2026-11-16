@@ -1,5 +1,6 @@
 // D-0405, D-0409: the Contracts Office board (Supply, Merc loan, Relic buyer), the Broker Job, and the Week plan view.
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
@@ -353,7 +354,7 @@ describe('D-0405: Merc loan', () => {
     expect(t.contracts.offers[0]).toMatchObject({ status: 'open' });
     expect(t.contracts.offers[0]).not.toHaveProperty('unit');
     // a Patient is not offered
-    t.base.buildings.Infirmary = makeBuilding('Infirmary', 11);
+    t.base.buildings.Infirmary = bedsInfirmary(11);
     t.base.buildings.Infirmary.jobs[1]!.workers = [a.id];
     expect(loanCandidates(t, o1).map(m => m.id)).not.toContain(a.id);
   });
