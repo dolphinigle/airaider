@@ -635,7 +635,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Indian-style high-pass frost mage",
+  "name": "Indian-style bazaar ice-seller",
   "heritage": "indian",
   "skin": "fair",
   "look": "an Indian-style face: long black hair, a short black beard, fair skin with rosy cheeks, large dark eyes, a straight aquiline nose, a round face",
@@ -644,8 +644,8 @@
   "body": "musclegut",
   "bulge": "none",
   "archetype_family": "genki",
-  "twist": "mountain-pass frost mage who still claps every time it snows, even when he made it",
-  "personality": "cheerful, chatty, warm in the cold",
+  "twist": "freezes sherbet for the whole bazaar in the hottest week, bundled in his feather cloak against his own frost, and claps every time a cup sets",
+  "personality": "cheerful, chatty, generous; a crowd-pleaser in the heat",
   "expression": "a delighted, rosy grin",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "hooded swan-feather elven cloak",
@@ -665,11 +665,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a crystal-tipped staff swirling with snowflakes",
+  "gear": "a brass sherbet cup, and frost from his free hand",
   "work": "lore",
   "transform": "",
   "height_cm": 179,
-  "change": "critic: hooded swan-feather elven cloak"
+  "change": "critic: hooded swan-feather elven cloak; twin: both Indian-style Himalayan frost mages with crystal staffs; now a genki bazaar ice-seller freezing sherbet with his bare hand"
  },
  {
   "key": "lightning-magic",
@@ -929,7 +929,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Desert sun-healer father",
+  "name": "Desert oasis well-priest",
   "heritage": "desert",
   "skin": "tanned",
   "look": "a desert face: short grey-shot black curls, a full grey-shot beard, sun-tanned skin, warm crinkled dark eyes, a broad aquiline nose",
@@ -938,32 +938,32 @@
   "body": "bara",
   "bulge": "none",
   "archetype_family": "daddy",
-  "twist": "sun-healer who sets bones while telling the same story about his eight daughters, and the daughters change with every telling",
-  "personality": "warm, fatherly, rambling; steady hands",
-  "expression": "a warm, fatherly smile",
+  "twist": "well-priest who blesses every waterskin in the caravan and quietly refills the last ones from his own",
+  "personality": "warm, fatherly, generous; gives his share first and his advice second",
+  "expression": "a warm, crinkle-eyed smile",
   "clothing_family": "armored",
-  "clothing_subtype": "embossed old-empire bronze breastplate",
-  "clothing": "a bronze breastplate embossed with old-empire scale and sun motifs over a long white tunic, a broad gilt ritual collar, fitted white trousers, soft leather boots",
+  "clothing_subtype": "patinated copper breastplate with wave motifs",
+  "clothing": "a green-patinated copper breastplate embossed with old-empire wave and reed motifs over a long-sleeved white linen tunic, a broad turquoise-and-copper ritual collar, copper scale shoulder guards, fitted sand-coloured trousers, soft leather boots",
   "colors": [
    [
-    "collar gilt",
-    "#cfc75e"
+    "patina green",
+    "#3f8a78"
    ],
    [
     "tunic white",
     "#f6f2e8"
    ],
    [
-    "breastplate bronze",
-    "#7a5a2a"
+    "collar turquoise",
+    "#30c0b8"
    ]
   ],
   "furry": "none",
-  "gear": "a tall staff topped with a crystal that blazes with healing light",
+  "gear": "a long-spouted brass water ewer full of radiant holy water",
   "work": "doctor",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt; critic 2: a healer who rambles about his eight daughters; no caravan"
+  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt; critic 2: a healer who rambles about his eight daughters; no caravan; twin: both Desert sun-healers in old-empire bronze with a blazing staff; now an oasis well-priest in patinated copper with a brass ewer of holy water"
  },
  {
   "key": "spirit-nature",
@@ -1097,7 +1097,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Tribal cheetah runner",
+  "name": "Tribal hyena runner",
   "heritage": "tribal",
   "skin": "brown",
   "look": "a tribal face: short black hair, clean-shaven, warm brown skin, sunny dark eyes, a broad soft nose, high cheekbones",
@@ -1106,9 +1106,9 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "golden himbo",
-  "twist": "runner whose cheetah sleeps on his chest every night, so he never moves till it wakes",
-  "personality": "sunny, simple, devoted to the cat",
-  "expression": "a big, sunny grin",
+  "twist": "runner whose spotted hyena laughs at every joke he tells, so he is sure he is the funniest man alive",
+  "personality": "sunny, simple, proud of his jokes; devoted to the hyena",
+  "expression": "a big, proud, sunny grin",
   "clothing_family": "revealing",
   "clothing_subtype": "open leopard-print hide vest",
   "clothing": "an open spotted-hide vest over his bare chest, a short leather kilt, bead armbands, leather sandals",
@@ -1127,11 +1127,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a short throwing stick, and a sleek spotted cheetah companion at his side",
+  "gear": "a short throwing stick, and a thigh-high spotted hyena companion",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 186,
-  "change": ""
+  "change": "twin: both had a cheetah; now a himbo whose spotted hyena laughs at all his jokes"
  },
  {
   "key": "unorthodox-spirit",

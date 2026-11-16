@@ -1,0 +1,458 @@
+[
+ {
+  "race": "northerner",
+  "key": "crafting",
+  "changed": "man",
+  "was": "Nordic dragon-prow shipwright",
+  "now": "Nordic ski-maker",
+  "why": "the Nordic woman is also a longship shipwright with the same bearded axe, and the dragon prow echoed the Island man's canoe prow; now a ski-maker"
+ },
+ {
+  "race": "northerner",
+  "key": "doctor",
+  "changed": "man",
+  "was": "Slavic hot-spring healer",
+  "now": "Slavic taiga ginseng healer",
+  "why": "both were bath healers with a wooden bucket of steaming water in a yukata (soak cures); now a ginseng healer from the eastern border"
+ },
+ {
+  "race": "northerner",
+  "key": "unarmed",
+  "changed": "woman",
+  "was": "Slavic river-ice brawler",
+  "now": "Slavic roadhouse keeper",
+  "why": "both were river-ice fist-fighters at the winter village fights who tend the bruises after; now a post-road innkeeper who throws out brawlers"
+ },
+ {
+  "race": "northerner",
+  "key": "mining",
+  "changed": "woman",
+  "was": "Slavic salt-mine forewoman",
+  "now": "Slavic malachite miner",
+  "why": "both worked the same Slavic salt mine with a pick (and the Desert woman cuts salt too); now a copper-mountain malachite miner"
+ },
+ {
+  "race": "northerner",
+  "key": "cooking",
+  "changed": "woman",
+  "was": "Nordic longhouse cook",
+  "now": "Nordic smokehouse fish-curer",
+  "why": "same hook as the Slavic man (won't let anyone leave her table hungry), same big pot and ladle (the Mediterranean woman too); now a smokehouse fish-curer"
+ },
+ {
+  "race": "northerner",
+  "key": "survival",
+  "changed": "woman",
+  "was": "Nordic forest trapper",
+  "now": "Nordic ice-floe seal hunter",
+  "why": "both were Nordic trappers with a hunting knife and a coil of snare wire; now a seal hunter off the sea ice"
+ },
+ {
+  "race": "northerner",
+  "key": "bow",
+  "changed": "woman",
+  "was": "Nordic ski-huntress",
+  "now": "Nordic fjord-watch archer",
+  "why": "both were Nordic ski hunters with a bow on short skis; now a headland archer who watches the fjord for raiders"
+ },
+ {
+  "race": "northerner",
+  "key": "holy",
+  "changed": "woman",
+  "was": "Nordic midnight-sun paladin",
+  "now": "Nordic cairn-raising paladin",
+  "why": "same hook as the Nordic man (stands the night watch, his long winter night, her white summer night) and a mace each; now a paladin who raises a cairn over every fallen comrade, with a warhammer"
+ },
+ {
+  "race": "northerner",
+  "key": "unorthodox-melee",
+  "changed": "woman",
+  "was": "Nordic longship oar-swinger",
+  "now": "Nordic hay-fork farmhand",
+  "why": "both were longship crew swinging the ship's own gear (his anchor, her oar); now a farmhand with a hay fork"
+ },
+ {
+  "race": "northerner",
+  "key": "lore",
+  "changed": "woman",
+  "was": "Nordic saga-keeper",
+  "now": "Nordic law-speaker",
+  "why": "both were Nordic rune-carvers in old-empire robes (his chisel and rune-stones, her tablet and rune knife); now the law-speaker of the summer assembly"
+ },
+ {
+  "race": "westerner",
+  "key": "weapon-and-shield",
+  "changed": "man",
+  "was": "European lion knight",
+  "now": "European rodelero sergeant",
+  "why": "both were European plate knights with a painted heater shield and tabard (lion and rose); now a sword-and-buckler rodelero sergeant in half-armour"
+ },
+ {
+  "race": "westerner",
+  "key": "leadership",
+  "changed": "man",
+  "was": "Roman legion legate",
+  "now": "Roman trireme captain",
+  "why": "both were Roman legates with a gladius leading the charge on foot; now a trireme captain who beats the rowers' stroke himself"
+ },
+ {
+  "race": "westerner",
+  "key": "smithing",
+  "changed": "man",
+  "was": "Roman bronze-smith",
+  "now": "Roman helmet-maker",
+  "why": "both were Roman bronze workers at the forge (a bronze-smith and a bronze-caster); now an armourer who raises iron helmets from one sheet"
+ },
+ {
+  "race": "westerner",
+  "key": "doctor",
+  "changed": "man",
+  "was": "Roman field surgeon",
+  "now": "Roman eye-salve doctor",
+  "why": "both were Roman army surgeons with a satchel of bandages and bronze tools; now an eye doctor who stamps his name on his salve sticks"
+ },
+ {
+  "race": "westerner",
+  "key": "two-handed-graceful",
+  "changed": "woman",
+  "was": "European flamberge champion",
+  "now": "European headsman's daughter",
+  "why": "both were fencing-school masters with a flame-bladed two-hander (zweihander and flamberge); now a headsman's daughter with her father's executioner's sword"
+ },
+ {
+  "race": "westerner",
+  "key": "unarmed",
+  "changed": "woman",
+  "was": "Roman pankration champion",
+  "now": "Roman vigiles night-watch brawler",
+  "why": "both were Roman pankration champions; now a night-watch brawler of the city vigiles who writes up every fight she breaks up"
+ },
+ {
+  "race": "westerner",
+  "key": "polearm",
+  "changed": "woman",
+  "was": "Roman trident retiaria",
+  "now": "Roman lictor",
+  "why": "the Roman man's unorthodox-melee row is also an arena retiarius with net and trident; now a lictor who clears crowds with the fasces"
+ },
+ {
+  "race": "westerner",
+  "key": "bow",
+  "changed": "woman",
+  "was": "European greenwood outlaw",
+  "now": "European fairground archery hustler",
+  "why": "both were Robin Hood longbow outlaws robbing the road in the greenwood; now a fairground archery hustler"
+ },
+ {
+  "race": "westerner",
+  "key": "spirit-nature",
+  "changed": "woman",
+  "was": "European hare-spirit hedge-witch",
+  "now": "European swan-spirit lake witch",
+  "why": "both were European hedge druids with a glowing spirit hare; now a shy lake witch whose swan spirit talks for her"
+ },
+ {
+  "race": "westerner",
+  "key": "fae",
+  "changed": "woman",
+  "was": "European fae-bargain bride",
+  "now": "European wisp-lantern smuggler",
+  "why": "same hook as the European man (traded something precious to a fae lord or queen for glamour) and the same will-o'-wisps; now a bog smuggler with a wisp in a lantern"
+ },
+ {
+  "race": "westerner",
+  "key": "tailoring",
+  "changed": "woman",
+  "was": "European kimono tailor",
+  "now": "European lace-maker",
+  "why": "both were European tailors of eastern silk (a haori couturier and a kimono tailor) with shears and a pincushion on the wrist; now a lace-maker in a qipao"
+ },
+ {
+  "race": "westerner",
+  "key": "lore",
+  "changed": "woman",
+  "was": "Roman scroll-librarian",
+  "now": "Roman shorthand secretary",
+  "why": "both were Roman librarians carrying the library about (a tome and an armful of scrolls); now a shorthand secretary of the war councils"
+ },
+ {
+  "race": "easterner",
+  "key": "weapon-and-shield",
+  "changed": "woman",
+  "was": "Chinese tiger-shield sergeant",
+  "now": "Chinese silver-convoy guard",
+  "why": "both carried the same snarling-tiger rattan shield as garrison guards; now a silver-convoy guard with a plain black-lacquered shield"
+ },
+ {
+  "race": "easterner",
+  "key": "unarmed",
+  "changed": "woman",
+  "was": "Chinese drunken-fist boxer",
+  "now": "Chinese tai-chi master",
+  "why": "both were drunken-fist boxers with wine gourds; now a drowsy tai-chi master who turns punches aside with slow open palms"
+ },
+ {
+  "race": "easterner",
+  "key": "firearm",
+  "changed": "woman",
+  "was": "Japanese tanegashima gunner",
+  "now": "Japanese castle-wall gunner",
+  "why": "both were ashigaru tanegashima gunners in cuirass and jingasa; now a castle-wall sniper with a very long heavy gun on a forked rest"
+ },
+ {
+  "race": "easterner",
+  "key": "animal-companion",
+  "changed": "woman",
+  "was": "Korean jindo-dog huntress",
+  "now": "Korean eagle-owl huntress",
+  "why": "both were Korean Jindo-dog owners; now a night huntress with a big eagle-owl on her falconer's glove"
+ },
+ {
+  "race": "easterner",
+  "key": "nature",
+  "changed": "woman",
+  "was": "Chinese mountain tea-picker",
+  "now": "Chinese lotus-pond farmer",
+  "why": "both were mountain tea-pickers who know every leaf; now an airhead lotus-pond farmer who talks to the flowers"
+ },
+ {
+  "race": "easterner",
+  "key": "survival",
+  "changed": "woman",
+  "was": "Japanese matagi snow-hunter",
+  "now": "Japanese yamabushi ridge-walker",
+  "why": "both were matagi hunters with a spear and a coil of rope; now a stoic yamabushi ridge ascetic with a ringed staff"
+ },
+ {
+  "race": "easterner",
+  "key": "leadership",
+  "changed": "woman",
+  "was": "Korean turtle-ship admiral",
+  "now": "Korean beacon-fire commander",
+  "why": "both were Korean turtle-ship admirals; now a beacon-fire commander who drills her signal crews"
+ },
+ {
+  "race": "easterner",
+  "key": "intimidation",
+  "changed": "woman",
+  "was": "Japanese gambling-den enforcer",
+  "now": "Japanese pawnshop tough",
+  "why": "both were gambling-den enforcers who never stand up; now a pawnshop tough nobody haggles with twice (the seed's debt collecting dropped: the orc enforcer collects debts)"
+ },
+ {
+  "race": "easterner",
+  "key": "smithing",
+  "changed": "woman",
+  "was": "Japanese swordsmith",
+  "now": "Japanese iron-kettle caster",
+  "why": "both were Japanese katana smiths; now a kettle caster with a small tapping hammer and a fresh iron kettle (no ladle or tongs: the Roman bronze-caster has both)"
+ },
+ {
+  "race": "easterner",
+  "key": "animal-handling",
+  "changed": "woman",
+  "was": "Japanese cormorant fisher",
+  "now": "Japanese koi breeder",
+  "why": "both were cormorant fishers; now a sweetheart koi breeder with one koi in a bucket and a hand net"
+ },
+ {
+  "race": "easterner",
+  "key": "doctor",
+  "changed": "woman",
+  "was": "Chinese needle physician",
+  "now": "Chinese fire-cupping physician",
+  "why": "both were silver-needle acupuncturists; now a sadist fire-cupping physician with glass jars and a lit taper"
+ },
+ {
+  "race": "easterner",
+  "key": "lore",
+  "changed": "woman",
+  "was": "Korean star-chart scholar",
+  "now": "Korean alphabet teacher",
+  "why": "both were Korean court astronomers with an armillary sphere; now a klutz letters teacher with a hanging scroll of the alphabet"
+ },
+ {
+  "race": "easterner",
+  "key": "cooking",
+  "changed": "woman",
+  "was": "Japanese noodle-stall keeper",
+  "now": "Japanese mochi pounder",
+  "why": "both were noodle cooks; now an onee-san mochi pounder with a big wooden mallet"
+ },
+ {
+  "race": "easterner",
+  "key": "spirit-nature",
+  "changed": "woman",
+  "was": "Japanese crane-spirit hermit",
+  "now": "Japanese snow-monkey shrine keeper",
+  "why": "both were Japanese mountain hermits with a white spirit animal; now a shy shrine keeper with a sakaki branch and a snow-monkey spirit"
+ },
+ {
+  "race": "easterner",
+  "key": "unorthodox-ranged",
+  "changed": "woman",
+  "was": "Chinese meteor-hammer performer",
+  "now": "Chinese copper-coin flinger",
+  "why": "both were Chinese street performers with a rope weapon (the Wolfkin man also has a meteor hammer); now a chuunibyou who flings sharpened copper coins from a 'sealed' bandaged arm (not a named technique per throw: the critic cut that hook)"
+ },
+ {
+  "race": "easterner",
+  "key": "unorthodox-melee",
+  "changed": "man",
+  "was": "Japanese iron-fan retainer",
+  "now": "Japanese man-catcher constable",
+  "why": "both were polite iron-fan fighters; now a gentleman constable who pins brawlers with a sasumata and apologises the whole time"
+ },
+ {
+  "race": "easterner",
+  "key": "mining",
+  "changed": "man",
+  "was": "Chinese jade miner",
+  "now": "Chinese kaolin-clay digger",
+  "why": "both were Chinese jade miners; now a smiling kaolin-clay digger who sells one seam of porcelain clay to three kilns"
+ },
+ {
+  "race": "easterner",
+  "key": "unorthodox-spirit",
+  "changed": "man",
+  "was": "Japanese haunted-umbrella drifter",
+  "now": "Japanese tanuki-statue thief",
+  "why": "both carried a one-eyed haunted paper umbrella; now a sly thief whose stolen clay tanuki statue brawls for him"
+ },
+ {
+  "race": "easterner",
+  "key": "unorthodox-magic",
+  "changed": "man",
+  "was": "Japanese paper-crane folder",
+  "now": "Japanese wind-chime mage",
+  "why": "cross-key twin with the woman's faith row (both folded paper cranes for the wounded in a plain kimono with tied-back sleeves); now a wind-chime mage in a summer yukata"
+ },
+ {
+  "race": "easterner",
+  "key": "frost-magic",
+  "changed": "man",
+  "was": "Korean winter scholar",
+  "now": "Korean winter scholar",
+  "why": "same hook as the yuki-onna (a kuudere who secretly leaves kindness at doors); now he writes a winter verse in frost on enemy armour and thaws only those who can finish it"
+ },
+ {
+  "race": "easterner",
+  "key": "bow",
+  "changed": "man",
+  "was": "Korean horn-bow hunter",
+  "now": "Korean pyeonjeon tube-archer",
+  "why": "both were quiet Korean archers with a short horn bow; now a coastal-fort tube-archer who shoots short darts down a wooden half-pipe"
+ },
+ {
+  "race": "southerner",
+  "key": "two-handed-heavy",
+  "changed": "woman",
+  "was": "Island shark-tooth clubber",
+  "now": "Island earth-oven keeper",
+  "why": "both Island shark-tooth club fighters; now an earth-oven keeper with a paddle-headed ironwood club"
+ },
+ {
+  "race": "southerner",
+  "key": "single-weapon",
+  "changed": "woman",
+  "was": "Mediterranean cutlass smuggler",
+  "now": "Mediterranean torera",
+  "why": "both Mediterranean harbour cutlass rogues; now a smug torera with an estoque and a red muleta"
+ },
+ {
+  "race": "southerner",
+  "key": "fire-magic",
+  "changed": "woman",
+  "was": "Island sunfire dancer",
+  "now": "Island beach-bar fire-witch",
+  "why": "both Island fire dancers; now the beach-bar fire-witch with a coconut-shell cup and tossed fireballs"
+ },
+ {
+  "race": "southerner",
+  "key": "holy",
+  "changed": "man",
+  "was": "Desert sun-healer father",
+  "now": "Desert oasis well-priest",
+  "why": "both Desert sun-healers in old-empire bronze with a blazing staff; now an oasis well-priest in patinated copper with a brass ewer of holy water"
+ },
+ {
+  "race": "southerner",
+  "key": "draconic",
+  "changed": "woman",
+  "was": "Desert sand-wyrm survivor",
+  "now": "Desert dragon-graveyard scavenger",
+  "why": "both had a Desert sand-wyrm spirit; now a dragon-graveyard scavenger with a dragon-bone blade and a pale ghost-dragon"
+ },
+ {
+  "race": "southerner",
+  "key": "animal-companion",
+  "changed": "man",
+  "was": "Tribal cheetah runner",
+  "now": "Tribal hyena runner",
+  "why": "both had a cheetah; now a himbo whose spotted hyena laughs at all his jokes"
+ },
+ {
+  "race": "southerner",
+  "key": "nature",
+  "changed": "woman",
+  "was": "Indian-style jasmine gardener",
+  "now": "Indian-style mango-orchard keeper",
+  "why": "both Indian-style gardeners who grow or thread something for every merc; now a tree-climbing mango-orchard keeper with a fruit-picking pole"
+ },
+ {
+  "race": "southerner",
+  "key": "cooking",
+  "changed": "woman",
+  "was": "Mediterranean harbour fish-stew cook",
+  "now": "Mediterranean paella cook",
+  "why": "both Mediterranean harbour fish cooks; now a big-sister paella cook with a huge flat pan on a fire"
+ },
+ {
+  "race": "southerner",
+  "key": "smithing",
+  "changed": "woman",
+  "was": "Indian-style crucible-steel smith",
+  "now": "Indian-style goldsmith",
+  "why": "both Indian-style crucible / watered-steel blade smiths; now an obsessive goldsmith on one filigree bangle"
+ },
+ {
+  "race": "southerner",
+  "key": "frost-magic",
+  "changed": "man",
+  "was": "Indian-style high-pass frost mage",
+  "now": "Indian-style bazaar ice-seller",
+  "why": "both Indian-style Himalayan frost mages with crystal staffs; now a genki bazaar ice-seller freezing sherbet with his bare hand"
+ },
+ {
+  "race": "southerner",
+  "key": "elemental-magic",
+  "changed": "woman",
+  "was": "Island tide-and-ember caller",
+  "now": "Island wind-gourd keeper",
+  "why": "both Island callers of sea, wind, fire and stone; now a lazy keeper of the elements in four corked calabash gourds"
+ },
+ {
+  "race": "southerner",
+  "key": "blood-magic",
+  "changed": "woman",
+  "was": "Tribal blood-paint witch",
+  "now": "Tribal blood-serpent witch",
+  "why": "both Tribal blood-paint casters with a bone knife; now a sadist with a bone awl whose blood becomes a crimson serpent"
+ },
+ {
+  "race": "southerner",
+  "key": "unorthodox-magic",
+  "changed": "woman",
+  "was": "Indian-style snake-charmer witch",
+  "now": "Indian-style rangoli witch",
+  "why": "both charm with a gourd flute (the man's animal-handling row is a snake charmer too); now a lazy rangoli witch whose coloured-powder patterns fight; work Alchemy (turmeric paste) since snake-keeping no longer fits"
+ },
+ {
+  "race": "southerner",
+  "key": "tailoring",
+  "changed": "woman",
+  "was": "Indian-style eastern-silk weaver",
+  "now": "Indian-style block-printer",
+  "why": "both Indian-style weavers with a bolt of silk; now a smug block-printer who wears the eastern sheath cut because it shows a print unbroken"
+ }
+]

@@ -341,7 +341,7 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Japanese iron-fan retainer",
+  "name": "Japanese man-catcher constable",
   "heritage": "japanese",
   "skin": "fair",
   "look": "a Japanese face: neat black hair in a samurai topknot, clean-shaven, fair skin, calm single-lidded eyes, a straight nose, a gentle mouth",
@@ -350,32 +350,32 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "gentleman",
-  "twist": "castle retainer who disarms men with an iron war fan, then fans them cool while they get their breath back",
-  "personality": "courteous, gracious, unflappable",
-  "expression": "a polite, gentle smile",
+  "twist": "town constable who pins brawlers to the wall with his man-catcher fork and apologises to them the whole time",
+  "personality": "courteous, patient, mild-mannered; never raises his voice, even mid-arrest",
+  "expression": "an apologetic, polite smile",
   "clothing_family": "armored",
-  "clothing_subtype": "light samurai armor over a hakama",
-  "clothing": "light samurai armor: a lacquered plum chest plate, small shoulder plates and armored sleeves, laced with gold cord over a dark hakama, white tabi, straw sandals",
+  "clothing_subtype": "chain-mail shirt under a short haori",
+  "clothing": "a fitted chain-mail shirt under a short navy haori jacket with its hem tucked up into his belt, iron-plated armored sleeves to the elbow, a teal headband with a small iron brow plate, fitted dark-grey trousers bound at the shin, white tabi, straw sandals",
   "colors": [
    [
-    "lacquer plum",
-    "#5a2048"
+    "constable navy",
+    "#2a3e5a"
    ],
    [
-    "lacing gold",
-    "#d4a640"
+    "mail steel",
+    "#8d959e"
    ],
    [
-    "hakama charcoal",
-    "#2e2f33"
+    "headband teal",
+    "#3a7a6a"
    ]
   ],
   "furry": "none",
-  "gear": "a heavy iron war fan with a lacquered gold face",
+  "gear": "a sasumata man-catcher: a long wooden pole with a U-shaped iron fork at its tip",
   "work": "leadership",
   "transform": "",
   "height_cm": 178,
-  "change": "critic: fans the fallen cool instead of bowing"
+  "change": "critic: fans the fallen cool instead of bowing; twin: both were polite iron-fan fighters; now a gentleman constable who pins brawlers with a sasumata and apologises the whole time"
  },
  {
   "key": "bow",
@@ -383,7 +383,7 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Korean horn-bow hunter",
+  "name": "Korean pyeonjeon tube-archer",
   "heritage": "korean",
   "skin": "fair",
   "look": "a Korean face: short black hair under a fur cap, clean-shaven, fair skin, single-lidded calm dark eyes, a straight nose, a clean square jaw",
@@ -392,32 +392,32 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "kuudere",
-  "twist": "mountain archer who answers every question with one word and every insult with one arrow",
-  "personality": "cool, silent, exact; warmer to his horse than to people",
+  "twist": "coastal-fort archer who shoots short darts down a wooden half-pipe farther than any longbow and has never once explained the tube",
+  "personality": "cool, silent, exact; answers every question about the tube with a shrug",
   "expression": "a flat, cool stare",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted hide hunting jacket with bone beads",
-  "clothing": "a fitted hide hunting jacket trimmed with fox fur and strings of bone beads, leather arm guards, a wide black sash, fitted grey trousers bound at the shin, fur-lined boots",
+  "clothing_subtype": "fitted sealskin hunting jacket with bone beads",
+  "clothing": "a fitted grey sealskin hunting jacket trimmed with pale grey fur and strings of bone beads, leather arm guards, a wide deep-teal sash, fitted dark trousers bound at the shin, fur-lined boots",
   "colors": [
    [
-    "hide brown",
-    "#5d4b3b"
+    "sealhide grey",
+    "#6a7880"
    ],
    [
-    "fox trim",
-    "#d07a3a"
+    "fur trim frost",
+    "#a8b8c0"
    ],
    [
-    "bead ivory",
-    "#efe8d6"
+    "sash teal",
+    "#2a5a6a"
    ]
   ],
   "furry": "none",
-  "gear": "a short curved Korean horn bow and a quiver of black-fletched arrows",
+  "gear": "a short curved Korean horn bow, a wooden half-pipe arrow tube on a wrist cord, and a quiver of short red-fletched darts",
   "work": "survival",
   "transform": "",
   "height_cm": 181,
-  "change": ""
+  "change": "twin: both were quiet Korean archers with a short horn bow; now a coastal-fort tube-archer who shoots short darts down a wooden half-pipe"
  },
  {
   "key": "crossbow",
@@ -644,9 +644,9 @@
   "body": "slender",
   "bulge": "none",
   "archetype_family": "kuudere",
-  "twist": "winter scholar who answers to no one and leaves hot rice, unsigned, at the door of every freezing traveller",
-  "personality": "cold, terse, precise; secretly kind to the cold and hungry",
-  "expression": "a cool, indifferent stare",
+  "twist": "winter scholar who brushes a winter poem in frost on every enemy's armour and thaws only those who can finish the verse",
+  "personality": "cold, terse, exacting; respects nothing but a quick wit",
+  "expression": "a cool, expectant stare",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "slate elven over-robe with silver leaves",
   "clothing": "a long flowing elven over-robe of slate-blue silk embroidered with silver leaves, an ice-blue inner layer, a thin silver circlet, soft white boots",
@@ -669,7 +669,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 179,
-  "change": "critic: leaves hot rice for travellers"
+  "change": "critic: leaves hot rice for travellers; twin: same hook as the yuki-onna (a kuudere who secretly leaves kindness at doors); now he writes a winter verse in frost on enemy armour and thaws only those who can finish it"
  },
  {
   "key": "lightning-magic",
@@ -845,41 +845,41 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Japanese paper-crane folder",
+  "name": "Japanese wind-chime mage",
   "heritage": "japanese",
   "skin": "fair",
   "look": "a Japanese face: soft black hair tied back with a white cord, clean-shaven, fair skin, gentle single-lidded eyes, a small straight nose, a soft smile",
-  "body_note": "fair lean forearms bare from the tied-back sleeves",
+  "body_note": "fair lean forearms bare below the short yukata sleeves",
   "dress": "eastern",
   "body": "lean",
   "bulge": "none",
   "archetype_family": "innocent sweetheart",
-  "twist": "paper-folder who folds a thousand cranes a week and gives the spare ones to the wounded",
-  "personality": "sweet, earnest, endlessly patient",
-  "expression": "a soft, hopeful smile",
+  "twist": "wind-chime maker who hangs a glass chime by every tent so the wounded can sleep to its sound, and whose chimes loose blades of wind in battle",
+  "personality": "sweet, earnest, dreamy; hears every breeze as music",
+  "expression": "a soft, listening smile",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "plain kimono with tied-back sleeves",
-  "clothing": "a plain sky-blue kimono with the sleeves tied back by a white cord, a navy hakama, white tabi, wooden sandals",
+  "clothing_subtype": "plain cotton summer yukata",
+  "clothing": "a plain pale mint-green cotton summer yukata with short wide sleeves, a narrow navy obi, a white under-collar, wooden geta",
   "colors": [
    [
-    "kimono sky",
-    "#64ace4"
+    "yukata mint",
+    "#a3d6c2"
    ],
    [
-    "hakama navy",
-    "#1b2747"
+    "obi navy",
+    "#1e2a48"
    ],
    [
-    "crane paper",
-    "#f8f4ec"
+    "goldfish red",
+    "#d2453a"
    ]
   ],
   "furry": "none",
-  "gear": "paper magic: a swirl of folded paper cranes that cut like blades",
+  "gear": "three glass wind chimes painted with red goldfish, hung on a short bamboo rod",
   "work": "tailoring",
   "transform": "",
   "height_cm": 175,
-  "change": ""
+  "change": "twin: cross-key twin with the woman's faith row (both folded paper cranes for the wounded in a plain kimono with tied-back sleeves); now a wind-chime mage in a summer yukata"
  },
  {
   "key": "fae",
@@ -1139,7 +1139,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Japanese haunted-umbrella drifter",
+  "name": "Japanese tanuki-statue thief",
   "heritage": "japanese",
   "skin": "light tan",
   "look": "a Japanese face: shaggy black hair, black stubble, light tan skin, sly single-lidded eyes, a broad nose, a crooked smile",
@@ -1148,8 +1148,8 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "sly rogue",
-  "twist": "drifter who won a one-eyed haunted umbrella at dice and uses it as a weapon, a shield and a lookout",
-  "personality": "sly, easy-going, lucky; talks to the umbrella",
+  "twist": "shrine thief who stole a clay tanuki statue that woke up, took a liking to him, and now brawls for him",
+  "personality": "sly, easy-going, shameless; swears the statue followed him home",
   "expression": "a sly, crooked smile",
   "clothing_family": "revealing",
   "clothing_subtype": "fur cape thrown back over a bare chest",
@@ -1164,16 +1164,16 @@
     "#8a8a86"
    ],
    [
-    "umbrella red",
-    "#c41e3a"
+    "tanuki clay",
+    "#9a6a3c"
    ]
   ],
   "furry": "none",
-  "gear": "a haunted red paper umbrella with one blinking eye and a long tongue",
+  "gear": "a knee-high living clay tanuki statue in a straw hat, with a little sake flask tied at its belly",
   "work": "negotiation",
   "transform": "",
   "height_cm": 179,
-  "change": "critic: fur cape thrown back instead of a fur-collared coat; critic: verdigris trousers"
+  "change": "critic: fur cape thrown back instead of a fur-collared coat; critic: verdigris trousers; twin: both carried a one-eyed haunted paper umbrella; now a sly thief whose stolen clay tanuki statue brawls for him"
  },
  {
   "key": "nature",
@@ -1265,41 +1265,41 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Chinese jade miner",
+  "name": "Chinese kaolin-clay digger",
   "heritage": "chinese",
   "skin": "light tan",
-  "look": "a Chinese face: short black hair, a thin moustache, light tan skin dusted green with jade, shrewd narrow eyes, a straight nose",
+  "look": "a Chinese face: short black hair, a thin moustache, light tan skin dusted white with clay, shrewd narrow eyes, a straight nose",
   "body_note": "broad light-tan chest bare under the iron chest-strap",
   "dress": "orcish",
   "body": "bara",
   "bulge": "large",
   "archetype_family": "smiling schemer",
-  "twist": "jade miner who pockets the best stone and sells it back to the mine owner at twice the price",
-  "personality": "smiling, patient, crooked",
-  "expression": "a sly, satisfied smile",
+  "twist": "clay digger who sells the same seam of white porcelain clay to three rival kilns, each as the only pure seam in the province",
+  "personality": "smiling, smooth-talking, patient; never tells the same lie twice to the same man",
+  "expression": "a broad, trustworthy smile",
   "clothing_family": "revealing",
   "clothing_subtype": "riveted iron chest-strap over a bare chest",
-  "clothing": "a riveted iron chest-strap and one iron shoulder guard over his bare chest, iron bracers, fitted black trousers tucked into iron-shod boots",
+  "clothing": "a riveted iron chest-strap and one iron shoulder guard over his bare chest, iron bracers, a rope belt with nothing hanging from it, fitted dark-indigo work trousers, tucked into iron-shod boots",
   "colors": [
    [
     "harness black",
     "#3c3f45"
    ],
    [
-    "jade green",
-    "#2fa070"
+    "kaolin white",
+    "#ece8de"
    ],
    [
-    "ring iron",
-    "#6a6e72"
+    "trouser indigo",
+    "#2d3d66"
    ]
   ],
   "furry": "none",
-  "gear": "a short pick and a lump of raw green jade",
+  "gear": "a long-handled pick and a lump of pure white kaolin clay",
   "work": "mining",
   "transform": "",
   "height_cm": 178,
-  "change": ""
+  "change": "twin: both were Chinese jade miners; now a smiling kaolin-clay digger who sells one seam of porcelain clay to three kilns; pose writer: clothing synced from the spec"
  },
  {
   "key": "cooking",

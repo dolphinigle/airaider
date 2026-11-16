@@ -1381,7 +1381,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Nordic dragon-prow shipwright",
+  "name": "Nordic ski-maker",
   "heritage": "nordic",
   "skin": "fair",
   "look": "a Nordic face: long ash-blond hair tied in a knot, a short ash-blond beard, fair skin, steady blue eyes, broad high cheekbones, a long straight nose",
@@ -1391,32 +1391,32 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "stoic warrior",
-  "twist": "shipwright who carves a dragon prow for every ship and shows it to no one until the launch",
-  "personality": "patient, silent, exacting",
-  "expression": "a quiet, focused frown",
+  "twist": "ski-maker who shapes every pair of skis to its owner's stride and will not sell a pair to anyone he has not watched walk",
+  "personality": "patient, silent, exacting; watches feet before faces",
+  "expression": "a quiet, measuring look",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted sleeveless work tunic",
-  "clothing": "a fitted sleeveless moss-green wool work tunic laced at the sides, a leather tool belt, tight brown wool trousers, wrapped shins",
+  "clothing_subtype": "fitted knitted work jersey",
+  "clothing": "a fitted short-sleeved slate-blue knitted wool jersey, a leather tool belt, tight brown wool trousers, birch-bark-lined leather boots",
   "colors": [
    [
-    "moss",
-    "#6c7d36"
+    "jersey slate blue",
+    "#4a6378"
    ],
    [
-    "oak brown",
-    "#8a6440"
+    "birch pale",
+    "#e6dcc4"
    ],
    [
-    "pitch black",
-    "#1a1a1c"
+    "pine-tar brown",
+    "#4a2e1c"
    ]
   ],
   "furry": "none",
-  "gear": "a bearded shipwright's axe and a half-carved dragon-head prow",
+  "gear": "a two-handled drawknife and a half-shaped birch ski as long as he is tall",
   "work": "crafting",
   "transform": "",
   "height_cm": 188,
-  "change": ""
+  "change": "twin: the Nordic woman is also a longship shipwright with the same bearded axe, and the dragon prow echoed the Island man's canoe prow; now a ski-maker"
  },
  {
   "key": "tailoring",
@@ -1854,7 +1854,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic hot-spring healer",
+  "name": "Slavic taiga ginseng healer",
   "heritage": "slavic",
   "skin": "pale fair",
   "look": "a Slavic face: silver-grey hair tied back, a neat silver beard, pale fair skin, sharp grey eyes behind round spectacles, broad high cheekbones, a long nose",
@@ -1864,32 +1864,32 @@
   "body": "mature",
   "bulge": "none",
   "archetype_family": "ancient sage",
-  "twist": "healer who learned in a far-eastern hot-spring town and prescribes a scalding soak for every wound, broken bones included",
-  "personality": "unhurried, wry, unbudgeable; gentle hands",
-  "expression": "a dry, patient half-smile",
+  "twist": "healer who spent forty winters on the eastern border learning the root trade, and prescribes one sliver of ginseng for every wound and two for a broken heart",
+  "personality": "unhurried, wry, stubborn; gentle hands and a long memory",
+  "expression": "a dry, knowing half-smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "yukata tied snug",
-  "clothing": "a fitted dusk-indigo cotton yukata tied snug with a peach sash, a folded sand-linen towel over one shoulder, wooden geta",
+  "clothing_subtype": "quilted eastern herbalist's jacket",
+  "clothing": "a fitted quilted indigo jacket in the eastern cut with frog buttons closed to the throat, fitted dark trousers bound at the ankle, a woven root-gatherer's sash, felt-soled cloth shoes",
   "colors": [
    [
-    "yukata indigo",
-    "#2a3a5a"
+    "jacket indigo",
+    "#2e4a6a"
    ],
    [
-    "sash peach",
-    "#e8a080"
+    "root ivory",
+    "#e9dcbc"
    ],
    [
-    "towel sand",
-    "#d8c8a8"
+    "lacquer red",
+    "#8e2a22"
    ]
   ],
   "furry": "none",
-  "gear": "a wooden bath bucket of steaming water and a jar of mineral salts",
+  "gear": "a long digger's staff tipped with a deer-antler pick, and a red-lacquered root case at his hip",
   "work": "doctor",
   "transform": "",
   "height_cm": 181,
-  "change": "critic: pulse-reader instead of a third bone-setter; critic 2: hot-spring healer in a yukata; ancient sage instead of kuudere"
+  "change": "critic: pulse-reader instead of a third bone-setter; critic 2: hot-spring healer in a yukata; ancient sage instead of kuudere; twin: both were bath healers with a wooden bucket of steaming water in a yukata (soak cures); now a ginseng healer from the eastern border"
  },
  {
   "key": "alchemy",
