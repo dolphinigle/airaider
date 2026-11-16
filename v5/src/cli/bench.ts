@@ -10,6 +10,7 @@
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
 import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, isHalt, maxHp, medicineOut, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
+import { freeRooms, handledShare, manpowerFits, manpowerLimit, manpowerUsed } from '../engine/index'; // D-0813: the manpower table
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { NEED_OF } from '../engine/base';
@@ -81,6 +82,7 @@ interface WeekSeen {
   forgeGold: number;
   placed: number;
   pens: PensSeen;          // D-0428, BT-011: the pens so far (cumulative): skill XP trained at the Pit, captives sold, sold to a Captive buyer, upgraded, gold
+  man: ManSeen;            // D-0813, D-0815, D-0812 point 3: manpower used and the limit, the Thrall masters at work and the handled share
   rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
   tileGold: number;        // D-0549: gold spent on tiles so far (cumulative); unusedWp, rawWp: the production buildings' work this week no tile took, and their workers' work
   gateUnused: number;      // D-0552: of the unused work, the part in buildings with a tile skipped for a skill gate or a gated tile idle (work below a gate)
@@ -308,7 +310,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       for (const m of s.roster.mercs) for (const n of m.unmet ?? []) unmet[n] = (unmet[n] ?? 0) + 1;
       const tp = Object.values(s.base.wp).map(w => w.tiles).filter(x => !!x);
       const gateUnused = tp.filter(x => x!.tiles.some(r => r.why === 'skill' || (r.state === 'idle' && r.gate))).reduce((a, x) => a + x!.unused, 0);
-      seen.push({ gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      const man = manSeen(s);
+      seen.push({ man, gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; world = null; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -407,6 +410,26 @@ function unitsTable(runs: SeedRun[]): string {
   const sum = (f: (r: SeedRun) => number): number => runs.reduce((a, r) => a + f(r), 0);
   lines.push(`all seeds: star-ups ${sum(r => r.units.starUps)} (${sum(r => r.units.gold)} g) · starting roster alive ${sum(r => r.units.starters.filter(id => r.final.roster.mercs.some(m => m.id === id)).length)}/${sum(r => r.units.starters.length)} · dismissals ${r1(sum(r => r.final.roster.fallen.filter(f => f.cause === 'dismissed').length) / Math.max(1, runs.length))} a run · deaths ${r1(sum(r => r.deaths) / Math.max(1, runs.length))} a run`);
   return lines.join('\n');
+}
+
+/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits); blocked (a met recruit waits with a
+ *  free room and the limit stops the hire); the Thrall masters who worked last week, the thralls and the handled share. */
+interface ManSeen { used: number; limit: number; full: boolean; blocked: boolean; masters: number; thralls: number; share: number }
+function manSeen(s: GameState): ManSeen {
+  const masters = s.base.masters ?? 0, thralls = s.roster.thralls.length, full = !manpowerFits(s, 'merc');
+  const blocked = full && s.roster.met.some(m => !m.captive) && freeRooms(s) > 0;
+  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, blocked, masters, thralls, share: handledShare(masters, thralls) };
+}
+/** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit and the first hire it blocked. */
+function manpowerTable(runs: SeedRun[]): string {
+  return runs.map(r => {
+    if (!r.weeks.some(x => x.man)) return `seed ${r.seed}: no manpower figures (a run from before D-0813)`;
+    const at = [20, 60, 120, 240].map(wk => r.weeks.find(x => x.week === wk)).filter((x): x is WeekSeen => !!x)
+      .map(x => `wk${x.week} ${r1(x.man.used)}/${r1(x.man.limit)} (masters ${x.man.masters}/thralls ${x.man.thralls}, handled ${pct(x.man.share)})`);
+    const full = r.weeks.filter(x => x.man.full).length, first = r.weeks.find(x => x.man.blocked)?.week;
+    const unh = r.weeks.filter(x => x.man.thralls > 0 && x.man.share < 1 - 1e-9).length;
+    return `seed ${r.seed}: ${at.join(' · ')} · at the limit ${full} wk · first hire blocked wk ${first ?? '-'} · weeks with thralls unhandled ${unh}`;
+  }).join('\n');
 }
 
 /** BT-011: the rungs paid by the end and the week each was first paid (the ignoring player must reach each, later). */
@@ -662,6 +685,8 @@ function report(runs: SeedRun[], weeks: number): void {
   console.log(unitsTable(runs));
   console.log('\nThe forge (D-0427, BT-010):');
   console.log(forgeTable(runs));
+  console.log('\nManpower (D-0813, D-0815; Thrall masters D-0812 point 3):');
+  console.log(manpowerTable(runs));
   console.log('\nThe pens (D-0428, BT-011):');
   console.log(pensTable(runs));
   console.log('\nFinds (D-0426 item 4: rare gated drops, the Prestige prizes):');

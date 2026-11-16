@@ -15,8 +15,8 @@ import { HOUSING, roomsPastCap, treeOf } from './tree';
 
 export type ManKind = 'merc' | 'thrall';
 const EPS = 1e-9;
-/** One decimal where needed: 13, 13.5, 13.3 (13.25). */
-export const mpText = (x: number): string => String(Math.round(x * 10) / 10);
+/** Only the decimals needed, at most two: 13, 13.5, 13.25 (a thrall at 0.75 makes quarters; one decimal would show 5.25 as 5.3, and a thrall that fits would look blocked). */
+export const mpText = (x: number): string => String(Math.round(x * 100) / 100);
 /** What one more merc or thrall takes of the overall limit. */
 export const manpowerTake = (kind: ManKind): number => (kind === 'merc' ? 1 : P.base.thrallHousing);
 /** The overall limit at `rungs` rungs paid (default: the game's now). */

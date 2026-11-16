@@ -751,9 +751,10 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Common Room' && e.node === 't2')!.id });
     expect(activeNodes(s, cr).slot0).toBe(1);
   });
-  it('P13: repeatable nodes buy up to max and cost only the next copy', () => {
+  it('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {
     const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;
-    expect(room.max).toBe(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
+    expect(room.max).toBeNull();
+    expect(room.copyTiers).toHaveLength(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
     const c0 = nodeCost('Dormitory', room, 0), c1 = nodeCost('Dormitory', room, 1);
     expect(c1.prestige).toBe(c0.prestige + 1);
     expect(c1.gold).toBeGreaterThan(c0.gold);

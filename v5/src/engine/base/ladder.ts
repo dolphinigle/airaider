@@ -104,7 +104,7 @@ export interface RungView { at: number; reward: string; left: number; prize: boo
 /** D-0815: the overall manpower limit once rung k (0-based) is paid: base + perRung x (k + 1). */
 export const limitAfter = (k: number): number => P.prestige.manpower.base + P.prestige.manpower.perRung * (k + 1);
 /** D-0815: the words a rung's line carries beside its prize: "+0.5 manpower limit". */
-export const manpowerWords = (): string => `+${Math.round(P.prestige.manpower.perRung * 10) / 10} manpower limit`;
+export const manpowerWords = (): string => `+${Math.round(P.prestige.manpower.perRung * 100) / 100} manpower limit`;
 /**
  * The next rung and how far held is from it, and (D-0426 item 4) the next big prize when the next rung is a small one: the top
  * bar and the header (both UIs) show what each pays.
@@ -147,7 +147,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
       if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
-    const text = `Prestige ${r.at} reached: ${r.text}${where}. The manpower limit rises to ${Math.round(limitAfter(k) * 10) / 10}.`; // D-0815
+    const text = `Prestige ${r.at} reached: ${r.text}${where}. The manpower limit rises to ${Math.round(limitAfter(k) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
     find?.();
