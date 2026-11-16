@@ -746,4 +746,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0867](D-0867-the-hunter-s-lodge-hunts-meat-and-hides-together-half-each.md) | The Hunter's Lodge hunts meat and hides together, half each; the Pasture stays the place to make one of them | superseded → D-0868 | designer | 2026-11-16 |
 | [D-0868](D-0868-the-hunter-s-lodge-keeps-meat-or-hides-one-at-a-time.md) | The Hunter's Lodge keeps making meat or hides, one at a time (D-0867 withdrawn) | accepted | designer | 2026-11-16 |
 | [D-0869](D-0869-meat-and-hides-only-at-the-pasture-the-herbalist-lodge.md) | Meat and hides come only from the Pasture; the Hunter's Lodge becomes the Herbalist Lodge (herbs, flowers, honey, fish) | accepted | designer | 2026-11-16 |
+| [D-0870](D-0870-thrall-art-tables-follow-the-merc-table-rules-with-a-loosene.md) | Thrall art tables follow the merc table rules with a loosened similarity check | accepted | designer | 2026-11-16 |
 <!-- index:end -->
