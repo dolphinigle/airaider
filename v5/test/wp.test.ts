@@ -29,7 +29,7 @@ const worker = (s: GameState, skill: string, level: number): Merc => {
   const m = s.roster.mercs[0]!;
   (m.skills as Record<string, unknown>)[skill] = { star: 3, level, xp: 0 };
   for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 100;
-  m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender').map(t => (t.kind === 'race' ? { ...t, name: 'human' } : t));
+  m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender').map(t => (t.kind === 'race' ? { ...t, name: 'westerner' } : t));
   m.level = Math.max(m.level, level);
   m.moraleLevel = 20;
   return m;

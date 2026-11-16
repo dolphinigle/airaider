@@ -633,10 +633,10 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed-heavy');
     expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Ranged: st(2) }, fighter('Ranged', 'Bow')))).toBe('elf-man/animal-handling');
     expect(artKey(unit('catfolk', 'woman', { Melee: st(2) }, fighter('Melee', 'Weapon and shield')))).toBe('catkin-woman/weapon-and-shield'); // the folder name
-    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/beast-form');
-    expect(artKey(unit('human', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/firearm');
-    expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/elemental-magic');
-    expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
+    expect(artKey(unit('westerner', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/beast-form');
+    expect(artKey(unit('westerner', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/firearm');
+    expect(artKey(unit('westerner', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/elemental-magic');
+    expect(artKey(unit('westerner', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Animal companion')))).toBe('orc-man/animal-companion');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/fae');
     expect(artKey(unit('elf', 'woman', { Spirit: st(2) }, fighter('Spirit', 'Nature')))).toBe('elf-woman/spirit-nature');
@@ -655,11 +655,11 @@ describe('mercs.md checklist: art (D-0327)', () => {
   it('M27: a thrall uses its own sheet; a unit with no skills known has none', () => {
     const cap = many(20, 2, true);
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
-    expect(artKey(unit('human', 'man', {}))).toBeNull();
+    expect(artKey(unit('westerner', 'man', {}))).toBeNull();
   });
   it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; each shows its own row', () => {
     const dealt = (race: string, style: string): number => Array.from({ length: 300 }, (_, k) => rollBattleSkill(seedRng(k), 'Melee', 2, 'Hunter', race)).filter(b => b.deal?.styles.includes(style)).length;
-    for (const race of ['human', 'elf', 'orc']) { expect(dealt(race, 'Natural weapons'), race).toBe(0); expect(dealt(race, 'Beast form'), race).toBeGreaterThan(0); }
+    for (const race of ['westerner', 'easterner', 'elf', 'orc']) { expect(dealt(race, 'Natural weapons'), race).toBe(0); expect(dealt(race, 'Beast form'), race).toBeGreaterThan(0); }
     for (const race of ['wolfkin', 'catfolk', 'dragonkin']) { expect(dealt(race, 'Beast form'), race).toBe(0); expect(dealt(race, 'Natural weapons'), race).toBeGreaterThan(0); }
     expect(artKey(unit('orc', 'man', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('orc-man/beast-form');
     expect(artKey(unit('catfolk', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('catkin-man/natural-weapons');
@@ -669,7 +669,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
   });
   it('M27: every style of every class names a sheet that ships', () => {
     for (const [cls, styles] of Object.entries(FIGHT_STYLES) as [string, readonly string[]][]) for (const style of styles) for (const type of cls === 'Magic' ? ['Fire', 'Frost', 'Lightning', 'Chaos'] as const : [undefined]) {
-      const k = artKey(unit('human', 'woman', { [cls]: st(3) }, fighter(cls as Merc['battle'][number]['skill'], style, type)));
+      const k = artKey(unit('westerner', 'woman', { [cls]: st(3) }, fighter(cls as Merc['battle'][number]['skill'], style, type)));
       expect(existsSync(`public/img/units/${k}-splash.webp`), k!).toBe(true);
     }
   });

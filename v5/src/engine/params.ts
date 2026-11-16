@@ -375,6 +375,9 @@ export const P = {
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
     moveDeal: 3,             // D-0556 item 13a: the engine deals three moves from the class's own pool; one is picked
     styleDeal: 3,            // D-0556 item 13c, D-0561 item 5: three fight styles dealt (a Magic merc: its type's own and two that fit)
+    // D-0818 item 4: how often each race is dealt (the roll, a ticket's race lean, a Captive buyer's race ask); the four human peoples share
+    // one race's share (a quarter each), as the single human had, until the designer rules
+    raceWeight: { northerner: 0.25, westerner: 0.25, easterner: 0.25, southerner: 0.25, wolfkin: 1, catfolk: 1, elf: 1, dragonkin: 1, orc: 1 } as Record<string, number>,
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
     marketGoodsQty: 5,       // sketch: units in one goods ware

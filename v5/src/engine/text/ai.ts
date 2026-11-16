@@ -18,7 +18,7 @@ import { ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAf
 import { endWords, factWords } from '../quest/foresee';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
+  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
@@ -92,7 +92,7 @@ const leanWords = (ls: readonly Lean[] | undefined): string[] =>
   (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group !== 'Trait').map(l => (l.group === 'Skill' ? l.name : qualityWords({ group: l.group, value: l.name })));
 /** X2 (the zero-context prompt check: a race read as a skill): the Guaranteed Trait leans apart, what the find is ("wolfkin", "woman", "tool"). */
 const isWords = (ls: readonly Lean[] | undefined): string[] =>
-  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => l.name.toLowerCase());
+  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => (l.kind === 'race' ? raceForAi(l.name) : l.name.toLowerCase())); // D-0821: a human race's mask
 /** a found quality that came from one of the Material's leans that applied (D-0466) */
 const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.star != null && l.group === q.group && l.name === q.value);
 /** a quest's Unknown drops in node order (the card's drop lines) */
@@ -176,7 +176,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   const does = pool.filter(k => m.skills[k as SkillName]).sort((a, b) => (m.skills[b as SkillName]?.star ?? 0) - (m.skills[a as SkillName]?.star ?? 0))[0];
   put(s, {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(m.captive ? { captive: true as const } : {}),
-    race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
+    race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines)
     found: m.ticket ? foundWords(m.ticket) : '',
     known, fights, ...(does && !m.captive ? { does } : {}),
@@ -193,7 +193,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
 /** D-0335: the abilities call's merc: race, gender and personality traits (no trade or backstory; other calls keep theirs). */
 function abilitiesWho(m: Merc): string {
   const p = m.traits.filter(t => t.kind === 'personality').map(t => t.name);
-  return `${traitOf(m, 'race')} ${traitOf(m, 'gender')}.${p.length ? `\nPersonality: ${p.join(', ')}.` : ''}`;
+  return `${raceForAi(traitOf(m, 'race'))} ${traitOf(m, 'gender')}.${p.length ? `\nPersonality: ${p.join(', ')}.` : ''}`;
 }
 
 /** A rule in words for the model: the numbers in brackets left out ("takes even less damage (40% instead of 25%)" → "takes even less damage"). */

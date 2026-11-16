@@ -11,7 +11,7 @@
 
 import { useState } from 'react';
 import type { CaptiveOffer, GameState, Merc } from '../../engine/types';
-import { ALL_SKILLS, type SkillName } from '../../engine/data';
+import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
   PIT, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, freeCells, freePens, penCap, pensFull, pensLines,
   pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, upgradeBlock, upgradeFee, upgradeLine, weeksText,
@@ -102,7 +102,7 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
         <PortraitCard m={c} size="lg" stars c={open} send={send} testid="captive-face" tip={[c.name, `💰 ${price}`, ...captiveWants(s, c).map(w => `📜 ${w}`), 'Open its card']} />
       </span>
       <div className="pn-body">
-        <span className="pn-who">{who.map(t => <span key={t.name} className="pn-ti" {...tip([t.name, t.kind])}>{traitGlyph(t.kind, t.name)}</span>)}</span>
+        <span className="pn-who">{who.map(t => t.kind === 'race' ? <Chip key={t.name} size="sm" icon={traitGlyph(t.kind, t.name)} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race']} /> : <span key={t.name} className="pn-ti" {...tip([t.name, t.kind])}>{traitGlyph(t.kind, t.name)}</span>)}</span>
         <span className="pn-skills">{skills.map(k => <SkillTile key={k} c={c} k={k} />)}</span>
         {traits.length > 0 && <span className="pn-traits">{traits.map((t, i) => <span key={i} className="pn-ti" {...tip([t.name, t.kind])}>{traitGlyph(t.kind, t.name)}</span>)}</span>}
         {s.base.buildings[PIT] && <Lesson s={s} cs={cs} send={send} c={c} />}
@@ -122,7 +122,7 @@ function Buyer({ s, o, go }: { s: GameState; o: CaptiveOffer; go?: () => void })
   return (
     <NodeCard size="sm" icon={<span className="pn-ask"><SkillIcon skill={o.skill} /><b className="pn-slv">{o.level}</b></span>} state={fill.length ? 'ready' : 'short'} onClick={go} testid="captive-buyer"
       tip={[o.client, `${o.skill} ${o.level}${o.cond ? `, ${o.cond.value}` : ''}`, buyerFit(s, o)]}
-      title={<span className="pn-want">{o.cond && <span className="pn-ti" {...tip([o.cond.value, o.cond.kind])}>{traitGlyph(o.cond.kind, o.cond.value)}</span>}<Chip size="sm" icon="🪙" n={o.price} tone="gold" /></span>}
+      title={<span className="pn-want">{o.cond && <span className="pn-ti" {...tip([o.cond.kind === 'race' ? raceLabel(o.cond.value) : o.cond.value, o.cond.kind])}>{traitGlyph(o.cond.kind, o.cond.value)}</span>}<Chip size="sm" icon="🪙" n={o.price} tone="gold" /></span>}
       effect={<span className="pn-fit">
         {fill.map(c => <span key={c.id} className="pn-fc ok"><PortraitCard m={c} size="xs" tip={[c.name, 'fills it now']} /><span aria-hidden="true">✓</span></span>)}
         {!fill.length && near.map(c => <span key={c.id} className="pn-fc"><PortraitCard m={c} size="xs" dim tip={[c.name, `train ${o.skill} to ${o.level}`]} /><span aria-hidden="true">🎯</span></span>)}

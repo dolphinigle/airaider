@@ -45,7 +45,7 @@ const unit = (id: string, name: string, race: string, gender: string, skill: str
 
 /** The frames' sample units and numbers (made up, as SAMPLE). */
 export const UNITS = {
-  brenna: unit('g1', 'Brenna Ash', 'human', 'woman', 'Doctor', 3, 7),
+  brenna: unit('g1', 'Brenna Ash', 'westerner', 'woman', 'Doctor', 3, 7),
   odo: unit('g2', 'Odo Vane', 'orc', 'man', 'Two-handed', 4.5, 12),
   sel: unit('g3', 'Sel Marrow', 'elf', 'woman', 'Holy Magic', 5, 18),
   pim: unit('g4', 'Pim Hollow', 'catfolk', 'woman', 'Cooking', 1, 2),
