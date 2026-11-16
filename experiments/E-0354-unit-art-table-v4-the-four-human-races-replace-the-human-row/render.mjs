@@ -1,12 +1,18 @@
-// E-0354: write each sample's two rendered prompts (splash+faces, sheet) to prompts/, for the context-free read before any image call.
+// E-0354: write the rendered prompts (splash+faces, sheet) of the given merc ids ("<race>-<gender>/<key>") to prompts/,
+// for the context-free read before any image call. Usage: node render.mjs <id ...>
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { splashFacesPrompt, spritePrompt } from '../E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/prompt-final.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
-for (const f of fs.readdirSync(path.join(here, 'specs')).filter(f => f.endsWith('.json')))
-  for (const [k, sp] of Object.entries(JSON.parse(fs.readFileSync(path.join(here, 'specs', f), 'utf8')))) {
-    const id = f.slice(0, -5) + '__' + k;
-    fs.writeFileSync(path.join(here, 'prompts', id + '-splash.txt'), splashFacesPrompt(sp));
-    fs.writeFileSync(path.join(here, 'prompts', id + '-sheet.txt'), spritePrompt(sp, { template: true, standin: true }));
-  }
+const ids = process.argv.slice(2);
+if (!ids.length) { console.error('usage: node render.mjs <race-gender/key ...>'); process.exit(1); }
+for (const id of ids) {
+  const [t, k] = id.split('/');
+  const sp = JSON.parse(fs.readFileSync(path.join(here, 'specs', t + '.json'), 'utf8'))[k];
+  if (!sp) { console.error('unknown id', id); process.exit(1); }
+  const f = t + '__' + k;
+  fs.writeFileSync(path.join(here, 'prompts', f + '-splash.txt'), splashFacesPrompt(sp));
+  fs.writeFileSync(path.join(here, 'prompts', f + '-sheet.txt'), spritePrompt(sp, { template: true, standin: true }));
+}
+console.log(ids.length, 'mercs rendered');

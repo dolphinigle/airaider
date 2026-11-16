@@ -1,0 +1,782 @@
+[
+ {
+  "id": "northerner-man/polearm",
+  "path": "poses.victory",
+  "new": "standing with his ankles crossed, slouched against the atgeir planted upright beside him, idly polishing one gold ring on his forearm against the crimson silk tunic, a bored lopsided smirk",
+  "why": "coin bite x3 (westerner-man/firearm, westerner-woman/two-handed-heavy): kept the landsknecht's; the bored palace guard gets his own idle vanity"
+ },
+ {
+  "id": "westerner-man/firearm",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the musket propped upright against his right shoulder, one pistol pulled from his sash and spun once on his trigger finger at hip height, a lazy lopsided smirk",
+  "why": "coin bite x3 with northerner-man/polearm and westerner-woman/two-handed-heavy; a pistol twirl uses his brace of pistols"
+ },
+ {
+  "id": "northerner-woman/frost-magic",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the tall black staff upright at her side, straightening the silver snowflake brooch at her throat with two gloved fingers, chin lifted, a sly heavy-lidded smile",
+  "why": "finger-wag scold x3 in northerner-woman (polearm, frost-magic, faith) plus northerner-man/crossbow; kept the camp-cook's spoon"
+ },
+ {
+  "id": "northerner-woman/faith",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the hearth-pan held at her hip, shaking the string of carved wooden vow-tokens at chest height so they clack, a grudging crooked smile she tries to hide behind a scowl",
+  "why": "finger-wag scold x3 in northerner-woman; her own vow-tokens instead"
+ },
+ {
+  "id": "southerner-man/intimidation",
+  "path": "poses.victory",
+  "new": "standing with his feet planted wide, the coiled bullwhip hooked at his hip, both fists raised at his temples with the index fingers pointed forward like bull horns, a huge booming grin",
+  "why": "fists-on-hips head-back laugh x4 (northerner-man/artistry, southerner-man/cooking, westerner-man/nature), two in southerner-man; bull horns for the bull-grappler"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the basket of dark grapes on his hip, biting a grape off a bunch held up above his mouth, the eyes closed in bliss",
+  "why": "fists-on-hips head-back laugh x4 (northerner-man/artistry, southerner-man/cooking, southerner-man/intimidation)"
+ },
+ {
+  "id": "southerner-man/nature",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the small hoe planted beside him, the basket on his hip, tucking a second red chilli behind his other ear with a proud warm grin",
+  "why": "thumbs-up twice in southerner-man (single-weapon) and six human thumbs-ups overall"
+ },
+ {
+  "id": "easterner-woman/cooking",
+  "path": "poses.victory",
+  "new": "standing with her geta apart, the big wooden mochi mallet planted head-down beside her under one hand, pulling a long stretchy strand of fresh mochi off her fingertips with her teeth, a warm teasing grin",
+  "why": "V-sign wink twice in easterner-woman (dual-wield); kept the kunoichi's"
+ },
+ {
+  "id": "southerner-woman/elemental-magic",
+  "path": "poses.victory",
+  "new": "slouched on bare feet apart, the four calabash gourds at her hip, one lazy finger pointing from them to the right for someone else to carry them, a sleepy contented smile",
+  "why": "yawn x6 in human victories, two in southerner-woman (two-handed-heavy); her twist (makes others carry the gourds) instead"
+ },
+ {
+  "id": "easterner-woman/unarmed",
+  "path": "poses.victory",
+  "new": "balanced on one foot in a white-crane stance with the other knee raised, both open arms floating out wide at shoulder height, eyes closed, a slow contented smile",
+  "why": "yawn x6 in human victories, with easterner-man/weapon-and-shield in the same race"
+ },
+ {
+  "id": "easterner-woman/two-handed-graceful",
+  "path": "poses.victory",
+  "new": "swaying on one foot with the other boot kicked up behind her, the miaodao point-down along her leg, her free arm flung wide for balance, the gourd swinging, a loud merry laugh",
+  "why": "same picture as easterner-man/unarmed (the other easterner drunk): a gourd toast to the right; a reeling drunk's balance instead"
+ },
+ {
+  "id": "easterner-man/leadership",
+  "path": "poses.victory",
+  "new": "standing with his feet together, the commander's baton tucked under one arm, the small brass compass open on his palm, glancing down at it with a calm faint smile",
+  "why": "three drinks in easterner-man (unarmed toast, elemental-magic sip, leadership sip)"
+ },
+ {
+  "id": "southerner-woman/crossbow",
+  "path": "poses.victory",
+  "new": "standing with her boots apart and swaying gently, the arbalest slung on her back, humming a lullaby with her eyes closed, both big hands clasped loosely at her belly, a big warm smile",
+  "why": "hand-on-chest with eyes closed twice in southerner-woman (polearm); her camel lullaby instead"
+ },
+ {
+  "id": "easterner-man/negotiation",
+  "path": "poses.victory",
+  "new": "a happy little bounce on his toes that hitches the back-frame higher, both thumbs in its straps, the string of brass coins at his waist, the round cheeks lifted in a big bashful smile",
+  "why": "sheepish head-rub twice in easterner-man (unorthodox-melee)"
+ },
+ {
+  "id": "southerner-man/doctor",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the arrow forceps and bandage roll tucked under one arm, his free hand patting the air at chest height as if calming a patient, a slow reassuring smile",
+  "why": "soup held out to the right, same as easterner-man/holy's ladle; nine 'held out to the right' offers across the human victories"
+ },
+ {
+  "id": "westerner-man/athletics",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, one arm hooked round the pine caber upright beside him, the other hand waving at head height to the right, a sweaty grin with the eyes squeezed shut",
+  "why": "item held out to the right twice in westerner-man (frost-magic teacup)"
+ },
+ {
+  "id": "easterner-woman/smithing",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the iron kettle held up by its handle beside her ear, tapping it once with the small hammer and listening, a faint satisfied curl of the lips",
+  "why": "item held out to the right twice in easterner-woman (frost-magic snowball)"
+ },
+ {
+  "id": "easterner-woman/fire-magic",
+  "path": "poses.victory",
+  "new": "standing with her sandals apart, the torch-staff planted upright beside her, both hands flung up to head height in a 'ta-da' as a ring of tiny fireworks pops round her, a huge delighted laugh",
+  "why": "same picture as easterner-man/lightning-magic: a hop with a fist pumped at chest height and sparks"
+ },
+ {
+  "id": "southerner-man/fire-magic",
+  "path": "poses.victory",
+  "new": "standing with his bare feet apart, the fire-knife spun in a blazing wheel at his right hip, his left hand held out palm-up for applause, a showman's grin, one eyebrow cocked",
+  "why": "fist pumped at chest height twice in southerner-man (roguery), seven human fist pumps"
+ },
+ {
+  "id": "southerner-man/crossbow",
+  "path": "poses.victory",
+  "new": "standing with his feet apart and his belly out, the crossbow under his left arm, ticking one more mark on its stock with the pencil stub, a genial greedy smile",
+  "why": "coin flicked up twice in southerner-man (two-handed-graceful), and southerner-woman/animal-companion; the line was the chart's VI14 word for word"
+ },
+ {
+  "id": "easterner-woman/intimidation",
+  "path": "poses.victory",
+  "new": "squatting low on her heels in a delinquent crouch with her knees apart, elbows on her knees, the spiked chain dangling from one fist and the key ring at her belt, a loud gold-toothed laugh",
+  "why": "toss-and-catch x3 in easterner-woman (fae dice, unorthodox-ranged coin)"
+ },
+ {
+  "id": "northerner-man/negotiation",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the small brass samovar set down by his boot, both arms spread wide at chest height in welcome, the tea glass in one hand, a slow contented smile",
+  "why": "three drinks in northerner-man (two-handed-heavy horn toast, alchemy swig) and six toasts across the humans"
+ },
+ {
+  "id": "southerner-woman/weapon-and-shield",
+  "path": "poses.victory",
+  "new": "standing tall with her bare feet apart, the dhal shield on her arm and the talwar point-down at her side, a warm motherly laugh with her eyes closed and her shield hand at her cheek",
+  "why": "beckoning to the right twice in southerner-woman (artistry); kept the flamenco dancer's"
+ },
+ {
+  "id": "southerner-woman/draconic",
+  "path": "poses.victory",
+  "new": "standing with her boots apart, the dragon-bone blade resting point-down by her boot, tossing one bone scrap down to the pale ghost-dragon at her heel, which snaps at it and misses, a short dry laugh",
+  "why": "brow wiped with the wrist twice in southerner-woman (unarmed)"
+ },
+ {
+  "id": "westerner-man/elemental-magic",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the quarterstaff upright in one fist, its four elements spinning, his other forefinger jabbed up at head height in a lecturer's 'and that proves it', a fierce grin",
+  "why": "fingers counted up at chest height twice in westerner-man (unarmed ten fingers)"
+ },
+ {
+  "id": "westerner-man/tailoring",
+  "path": "poses.victory",
+  "new": "standing with his feet together and his weight on one hip, the long shears closed in one hand, straightening the pearl pin in his lapel with two fingers, a thin satisfied smirk",
+  "why": "slow mocking claps twice in westerner-man (dark-magic)"
+ },
+ {
+  "id": "easterner-man/dark-magic",
+  "path": "poses.victory",
+  "new": "standing with his feet together, the scroll of death poems rolled shut against his chest, the back of one ink-stained hand pressed to his brow in a melodramatic sigh, a thin gloomy half-smile",
+  "why": "same picture as westerner-woman/faith: crossing out one name in a book with a pen"
+ },
+ {
+  "id": "northerner-woman/mining",
+  "path": "poses.victory",
+  "new": "up on her toes with her feet apart, the pickaxe hoisted upright in one fist, the malachite in her belt pouch, peering eagerly to the right as if the Mistress of the Mountain were watching, a proud grin",
+  "why": "kiss business x4 in northerner-woman (throwing, firearm, fire-magic)"
+ },
+ {
+  "id": "westerner-man/two-handed-graceful",
+  "path": "poses.victory",
+  "new": "standing with his bare feet wide, one forearm draped over the crossguard of the zweihander planted point-down beside him, the other hand rapping its blade for luck, a wide winner's grin",
+  "why": "kissing an object x3 in westerner-man (unorthodox-melee bicep, faith hen)"
+ },
+ {
+  "id": "northerner-woman/survival",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the harpoon upright beside her, her head tilted to the right as if listening to the far ice, a quiet smile with the eyes closed",
+  "why": "finger to the lips 'shh' twice in northerner-woman (lightning-magic)"
+ },
+ {
+  "id": "northerner-woman/unorthodox-spirit",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the effigy pole upright in one hand, one small pale spirit settling on her other open palm, a reluctant embarrassed smile, the eyes looking away",
+  "why": "tsundere chin-up pout twice in northerner-woman (single-weapon hmph), four across the humans"
+ },
+ {
+  "id": "easterner-man/nature",
+  "path": "poses.victory",
+  "new": "standing with his feet together and his big shoulders hunched shyly, the woven tea basket on his hip, sniffing one fresh tea leaf held under his nose, the eyes closed, a shy warm smile",
+  "why": "bows x4 in easterner-man (two-handed-graceful, cooking, crafting); his twist (knows each bush by smell) instead"
+ },
+ {
+  "id": "northerner-man/survival",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the long hunting knife at his belt and the snare wire on his forearm, brushing the frost off his eyebrows with one big mitten, a bashful grin in the huge beard",
+  "why": "sheepish head-rub twice in northerner-man (beast-form)"
+ },
+ {
+  "id": "easterner-man/faith",
+  "path": "poses.serious",
+  "new": "standing with his feet together, the lacquered box held open before his chest in both hands, reading one glowing name tablet in it with the eyes lowered, the calm fatherly face gone grave",
+  "why": "palm-out halt twice in easterner-man (crafting); his twist (reads a name before each fight) instead"
+ },
+ {
+  "id": "westerner-woman/survival",
+  "path": "poses.serious",
+  "new": "kneeling on one knee, the ice axe driven point-down into the ground before her under both hands like an anchor, the walking staff leaning upright against her side, a hard squint to the right",
+  "why": "palm-out halt x3 in westerner-woman (firearm, doctor); kept the lieutenant's"
+ },
+ {
+  "id": "westerner-woman/doctor",
+  "path": "poses.serious",
+  "new": "standing very straight with her feet together, the bronze probe from her hair knot held up at chest height, the tool roll clutched in her other arm, the satchel at her hip, the tired eyes hard",
+  "why": "palm-out halt x3 in westerner-woman (firearm, survival)"
+ },
+ {
+  "id": "easterner-man/unorthodox-spirit",
+  "path": "poses.serious",
+  "new": "one boot set up on the clay tanuki statue's straw hat, both thumbs hooked in his red sash, the statue raising its little fists, both glaring to the right, the crooked smile gone",
+  "why": "arms folded x4 in easterner-man (spirit-nature, mining, lore)"
+ },
+ {
+  "id": "easterner-man/mining",
+  "path": "poses.serious",
+  "new": "feet set wide, the long-handled pick upright beside him, the lump of kaolin squeezed in his other raised fist so white dust trickles out, the smile held, the narrow eyes cold to the right",
+  "why": "arms folded x4 in easterner-man (spirit-nature, unorthodox-spirit, lore)"
+ },
+ {
+  "id": "southerner-man/holy",
+  "path": "poses.serious",
+  "new": "feet planted apart, the brass ewer raised at shoulder height in one hand with its glowing spout tipped toward the right, his other hand laid flat on the copper breastplate, a stern fatherly glare",
+  "why": "arms folded x3 in southerner-man (dark-magic, beast-form)"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.serious",
+  "new": "feet planted, the curved pruning knife held point-down along his forearm at chest height, the basket of grapes set at his feet, the fatherly warmth gone stern, eyes to the right",
+  "why": "arms folded twice in westerner-man (cooking)"
+ },
+ {
+  "id": "northerner-woman/blood-magic",
+  "path": "poses.serious",
+  "new": "feet planted apart, the bone knife held point-up before her face, red ice spikes growing out along the iron vambrace behind it, a cold stare past the blade to the right",
+  "why": "arms folded twice in northerner-woman (intimidation); kept the ataman's"
+ },
+ {
+  "id": "westerner-woman/fire-magic",
+  "path": "poses.serious",
+  "new": "feet planted, the siphon-staff held slanted before her in both hands with the dragon-head nozzle lowered toward the right, a bead of sea-fire glowing at its lip, the eyes cold",
+  "why": "same picture as westerner-woman/beast-form: one finger raised to the lips, the eyes cold to the right"
+ },
+ {
+  "id": "northerner-woman/holy",
+  "path": "poses.serious",
+  "new": "kneeling on one knee, the warhammer planted head-down before her under one hand, its head glowing, the small round shield on her other arm, head bowed, the hard eyes up to the right",
+  "why": "same picture as northerner-woman/weapon-and-shield: the round shield raised to the eyes, only the eyes showing over the rim"
+ },
+ {
+  "id": "easterner-man/cooking",
+  "path": "poses.serious",
+  "new": "feet planted wide, the coiled noodle rope slapped down onto his left palm in a puff of flour, the grin gone to a focused glare to the right",
+  "why": "a cord pulled taut between both fists at chest height twice in easterner-man (unorthodox-ranged rope)"
+ },
+ {
+  "id": "easterner-woman/blood-magic",
+  "path": "poses.serious",
+  "new": "feet apart, one hand raised before her face, the red thread on her little finger glowing and its loose end rising like a snake toward the right, one brow raised, a stern big-sister look",
+  "why": "a cord pulled taut between both fists twice in easterner-woman (lightning-magic kite string)"
+ },
+ {
+  "id": "southerner-woman/roguery",
+  "path": "poses.serious",
+  "new": "boots apart, the short blade drawn and held point-down at her side, the grappling hook swinging slowly on a short loop of cord from her other hand, chin down, a cold hard stare to the right",
+  "why": "a cord pulled taut between both fists twice in southerner-woman (crafting bead collar)"
+ },
+ {
+  "id": "northerner-woman/unorthodox-magic",
+  "path": "poses.serious",
+  "new": "feet apart, three painted nesting dolls lined up along her raised forearm, her other hand resting on the largest doll's head, the grin gone sly and cold, eyes to the right",
+  "why": "a small thing held up between two fingers at eye level x4 in northerner-woman (elemental-magic, tailoring, negotiation)"
+ },
+ {
+  "id": "northerner-woman/tailoring",
+  "path": "poses.serious",
+  "new": "feet apart, the embroidery hoop held up beside her face, the shears hooked on that thumb, her other hand drawing the silver needle out in one slow stitch, eyes cold to the right",
+  "why": "a small thing held up between two fingers at eye level x4 in northerner-woman (elemental-magic, unorthodox-magic, negotiation)"
+ },
+ {
+  "id": "northerner-woman/two-handed-heavy",
+  "path": "poses.serious",
+  "new": "knees bent and feet planted wide, the huge mace angled down before her in both hands, its head on the ground by her boot, hunched like a bear guarding its den, a hard protective stare",
+  "why": "arm spread out to shelter someone behind, same as northerner-man/survival in the same race (and westerner-man/mining)"
+ },
+ {
+  "id": "westerner-man/athletics",
+  "path": "poses.serious",
+  "new": "feet planted wide, the pine caber stood upright beside him under one hand, rolling his big bare shoulders with his chest puffed out, the sunny grin gone to a determined frown to the right",
+  "why": "something slapped into the palm twice in westerner-man (lightning-magic war club)"
+ },
+ {
+  "id": "easterner-woman/spirit-nature",
+  "path": "poses.serious",
+  "new": "crouched low with her boots together, one arm round the glowing snow-monkey spirit at her side, the sakaki branch held upright before them both like a ward, both staring hard to the right",
+  "why": "an arm held out to the right at full length x5 in easterner-woman (holy, crossbow, unorthodox-spirit, beast-form)"
+ },
+ {
+  "id": "northerner-man/mining",
+  "path": "poses.serious",
+  "new": "feet apart, the short salt pick gripped head-up beside his shoulder, his left forearm with the faded convict number held across his belly, the brass lamp at his belt, a flat dead stare to the right",
+  "why": "neck rolled or cracked twice in northerner-man (unarmed)"
+ },
+ {
+  "id": "easterner-woman/throwing",
+  "path": "poses.serious",
+  "new": "standing tall and still with her bare feet together and one hip out, a single throwing knife balanced point-down on one fingertip at chest height, the bolero's bells silent, eyes narrowed to the right",
+  "why": "low crouch on the balls of the feet with blades at the chest twice in easterner-woman (dual-wield)"
+ },
+ {
+  "id": "easterner-woman/two-handed-graceful",
+  "path": "poses.serious",
+  "new": "feet set wide and steady, the wine gourd raised to her lips mid-swig, the miaodao held low and angled forward toward the right in her other hand, both eyes sober and sharp over the gourd",
+  "why": "'suddenly sober' with the weapon held before the chest, same idea as easterner-man/unarmed (the other easterner drunk); a drunken-fist guard instead"
+ },
+ {
+  "id": "northerner-woman/crafting",
+  "path": "poses.serious",
+  "new": "feet planted wide, the bearded axe held up by its head with the haft hanging down, sighting along the haft's edge with one eye shut toward the right, the auger through her tool belt",
+  "why": "same picture as northerner-man/two-handed-heavy (same race): the axe upright before her in both fists, the blade beside the face"
+ },
+ {
+  "id": "southerner-man/mining",
+  "path": "poses.serious",
+  "new": "feet planted wide, the heavy pick head-down beside him under one fist, two fingers of his other hand smearing a stripe of red ochre down his cheek, head lowered, a defiant glare to the right",
+  "why": "weapon gripped upright before him in both fists, same as southerner-man/leadership and lightning-magic"
+ },
+ {
+  "id": "easterner-woman/cooking",
+  "path": "poses.serious",
+  "new": "feet apart, the wooden mochi mallet raised head-up beside her head in one fist, her other hand on her hip, a level big-sister stare to the right",
+  "why": "both hands stacked on a weapon planted head-down, twice in easterner-woman (two-handed-heavy)"
+ },
+ {
+  "id": "northerner-man/elemental-magic",
+  "path": "faces.shocked",
+  "new": "indignant: the sly grin twisted into an outraged bark, the ruddy face going purple, frost and sparks popping round the braided beard",
+  "why": "frozen smile with a twitching eye and a sweat drop x6 in northerner-man (32 twitches across the humans, 19 in the other five races)"
+ },
+ {
+  "id": "northerner-man/crafting",
+  "path": "faces.shocked",
+  "new": "startled: the steady blue eyes snapped round, both brows jumping, the long hair knot jolted loose and flopping over one ear, the mouth clamped shut",
+  "why": "frozen twitch-and-sweat x6 in northerner-man"
+ },
+ {
+  "id": "northerner-man/alchemy",
+  "path": "faces.shocked",
+  "new": "flustered: the red nose glowing redder, the cheeks puffed, the cheerful grey eyes gone round, a little puff of spice sneezed from his nose",
+  "why": "frozen twitch-and-sweat x6 in northerner-man; hiccups x4 in the humans, none in the other races"
+ },
+ {
+  "id": "northerner-man/dark-magic",
+  "path": "faces.shocked",
+  "new": "indignant: the thin smile twisted into a sneer, one silver-ringed hand pressed over the old scar at his heart, the icy eyes narrowed to slits",
+  "why": "a frost crack up the cheek x3 (easterner-man/frost-magic, northerner-woman/frost-magic), a frost mage's gag on a dark mage"
+ },
+ {
+  "id": "southerner-man/crossbow",
+  "path": "faces.shocked",
+  "new": "nervous grin: gritted teeth under the moustache, the eyes darting sideways, the pencil stub dropping from behind his ear, a fat sweat drop under the morion",
+  "why": "frozen twitch-and-sweat x5 in southerner-man"
+ },
+ {
+  "id": "southerner-man/negotiation",
+  "path": "faces.shocked",
+  "new": "drained: the broad smile still on but the face gone grey, blue shadow lines down the forehead, the eyes small and darting",
+  "why": "frozen twitch-and-sweat x5 in southerner-man"
+ },
+ {
+  "id": "southerner-man/smithing",
+  "path": "faces.shocked",
+  "new": "flustered: the intense eyes flown wide, one sooty hand clapped over his own mouth as if he had blurted the recipe, a big sweat drop",
+  "why": "frozen twitch-and-sweat x5 in southerner-man"
+ },
+ {
+  "id": "southerner-woman/intimidation",
+  "path": "faces.shocked",
+  "new": "cartoonish: the stern glare unmoved, but the long braid sprung straight up behind her head like an exclamation mark, the eyes shrunk to two hard dots",
+  "why": "frozen twitch-and-sweat x5 in southerner-woman"
+ },
+ {
+  "id": "southerner-woman/smithing",
+  "path": "faces.shocked",
+  "new": "cartoonish: the eyes turned to two glowing gold rings, the mouth a wobbly squiggle, a curl of forge smoke over her coiled hair",
+  "why": "frozen twitch-and-sweat x5 in southerner-woman"
+ },
+ {
+  "id": "westerner-man/weapon-and-shield",
+  "path": "faces.shocked",
+  "new": "startled: the steady blue eyes snapped wide, the morion jolted crooked over one brow, the square jaw clamped",
+  "why": "frozen twitch-and-sweat x4 in westerner-man"
+ },
+ {
+  "id": "westerner-man/negotiation",
+  "path": "faces.shocked",
+  "new": "flustered: the smooth smile gone wobbly, the cold eyes darting, the orange blossom at his collar wilting, one ringed hand flown to his beard",
+  "why": "frozen twitch-and-sweat x4 in westerner-man"
+ },
+ {
+  "id": "easterner-woman/mining",
+  "path": "faces.shocked",
+  "new": "cartoonish: a chunk of tunnel rock bonking her head with a cartoon bump, the eyes crossed, the wry half-smile still hanging on",
+  "why": "frozen twitch x5 in easterner-woman"
+ },
+ {
+  "id": "easterner-woman/alchemy",
+  "path": "faces.shocked",
+  "new": "indignant: one straight brow arched sky-high, the lips pressed thin, a herb vial cracking in her fist with a puff of green smoke",
+  "why": "frozen twitch x5 in easterner-woman"
+ },
+ {
+  "id": "westerner-woman/alchemy",
+  "path": "faces.shocked",
+  "new": "cartoonish: a flask bursting beside her face in a green puff, the eyes two big blank dots in the smoke, the manic grin knocked crooked",
+  "why": "frozen twitch x4 in westerner-woman"
+ },
+ {
+  "id": "southerner-woman/crossbow",
+  "path": "faces.shocked",
+  "new": "frozen: the kind half-smile stuck, the soft eyes gone round and blinking slowly, the camel bell on her braid still swinging, a small 'oh'",
+  "why": "big white-circle eyes x7 in southerner-woman (28 across the humans)"
+ },
+ {
+  "id": "southerner-woman/throwing",
+  "path": "faces.shocked",
+  "new": "indignant: a loud 'hey!' with the cheeks puffed out, both fists clenched by her cheeks, the shell medal bouncing on its cord",
+  "why": "white-circle eyes x7 in southerner-woman"
+ },
+ {
+  "id": "southerner-woman/fire-magic",
+  "path": "faces.shocked",
+  "new": "flustered: the flirty grin gone wobbly, a hot blush to the ears, a little flame puffing up off her fingertips beside her cheek",
+  "why": "white-circle eyes x7 in southerner-woman"
+ },
+ {
+  "id": "southerner-woman/elemental-magic",
+  "path": "faces.shocked",
+  "new": "frozen: the lazy smile unmoved, the half-closed eyes opening a slow fraction, a cork popping loose beside her ear with a puff of wind blowing her hair straight back",
+  "why": "white-circle eyes x7 in southerner-woman; kept her cork gag"
+ },
+ {
+  "id": "southerner-woman/leadership",
+  "path": "faces.shocked",
+  "new": "flustered: the smug smirk cracked into a wobbly line, the cheeks red, a sweat drop, the chin still stubbornly up",
+  "why": "'WHAT?!' mid-shout on four leadership rows (easterner-, westerner-woman, southerner-man); same words as westerner-woman/leadership"
+ },
+ {
+  "id": "southerner-man/leadership",
+  "path": "faces.shocked",
+  "new": "frozen: the proud commanding gaze held rigid, the nostrils flared, the jade plug popping out of one ear",
+  "why": "furious mid-shout on four leadership rows"
+ },
+ {
+  "id": "westerner-man/leadership",
+  "path": "faces.shocked",
+  "new": "flustered: the broad grin gone wobbly, the ears red, one rope-callused hand rubbing the bronze dolphin pendant for luck, a big sweat drop",
+  "why": "white-circle eyes x6 in westerner-man"
+ },
+ {
+  "id": "westerner-man/unarmed",
+  "path": "faces.shocked",
+  "new": "frozen mid-yawn: the jaw stuck open, one heavy-lidded eye opened a crack, a small '?' over the cauliflower ear",
+  "why": "white-circle eyes x6 in westerner-man"
+ },
+ {
+  "id": "easterner-woman/throwing",
+  "path": "faces.shocked",
+  "new": "frozen: the small knowing smile held still, the silver chain on her forehead knocked askew, the eyes snapped wide",
+  "why": "the chart's SH01 word for word (white circles, squiggle mouth, huge sweat drop), as on southerner-man/athletics and westerner-woman/unorthodox-melee"
+ },
+ {
+  "id": "southerner-man/athletics",
+  "path": "faces.shocked",
+  "new": "flustered: the big sunny grin gone wobbly, the cheeks puffed red, a cloud of coral dust puffing off his hair",
+  "why": "SH01 word for word, white-circle eyes x5 in southerner-man"
+ },
+ {
+  "id": "southerner-man/bow",
+  "path": "faces.shocked",
+  "new": "deadpan: the heavy lids lifted only halfway in one long slow blink, a single sweat drop sliding past the kohl line",
+  "why": "white-circle eyes x5 in southerner-man"
+ },
+ {
+  "id": "westerner-woman/unorthodox-melee",
+  "path": "faces.shocked",
+  "new": "indignant: the proud laugh cut off, the cheeks puffed red, both arms flexed up by her face out of habit, the gold star in her hair knocked crooked",
+  "why": "SH01 word for word"
+ },
+ {
+  "id": "northerner-woman/cooking",
+  "path": "faces.shocked",
+  "new": "flustered: the warm smile slipping into a worried 'oh dear', one hand flown to her soot-smudged cheek, the eyes wide",
+  "why": "white-circle eyes x4 in northerner-woman"
+ },
+ {
+  "id": "easterner-woman/doctor",
+  "path": "faces.shocked",
+  "new": "frozen: the faint smile kept, one glass cupping jar stuck fast to her forehead with a little pop, the eyes blinking",
+  "why": "same words as southerner-man/fire-magic: eyebrows singed into two smoking squiggles, dot eyes"
+ },
+ {
+  "id": "southerner-man/cooking",
+  "path": "faces.shocked",
+  "new": "cartoonish: one grilled fish flopped across his curls, the eyes two startled dots, the singing mouth stuck open",
+  "why": "moustache sprung straight out sideways x4 (northerner-man/single-weapon, westerner-man/artistry, easterner-man/dual-wield)"
+ },
+ {
+  "id": "easterner-woman/intimidation",
+  "path": "faces.shocked",
+  "new": "flustered: the cocky grin cracked into a nervous gold-toothed grimace, the cheeks red, the eyes darting sideways, a sweat drop",
+  "why": "ponytail frizzed straight up with dot eyes twice in easterner-woman (two-handed-heavy)"
+ },
+ {
+  "id": "northerner-woman/draconic",
+  "path": "faces.shocked",
+  "new": "cartoonish: the eyes turned to tearful spirals, one hand flung to her brow in a theatrical swoon, the tiny red dragon spirit fainting beside her face",
+  "why": "ponytail frizzed straight up with swirl eyes twice in northerner-woman (throwing)"
+ },
+ {
+  "id": "easterner-woman/artistry",
+  "path": "faces.shocked",
+  "new": "cartoonish: one painted plate landing upside down on her head like a hat, the eyes two blinking dots, a big sweat drop flying",
+  "why": "spiral eyes and squiggle mouth x3 in easterner-woman (polearm, unorthodox-spirit)"
+ },
+ {
+  "id": "easterner-woman/two-handed-graceful",
+  "path": "faces.shocked",
+  "new": "indignant: the tipsy grin gone to a sloppy outraged pout, the cheeks bright red, one wobbly finger raised to argue",
+  "why": "hiccup bubble and red cheeks, same as easterner-man/unarmed (the other easterner drunk)"
+ },
+ {
+  "id": "westerner-woman/fae",
+  "path": "faces.shocked",
+  "new": "frozen: the sly sidelong smile held, the eyes sliding fast to one side as if hunting for her second way out, a cold sweat at the temple",
+  "why": "same picture as westerner-woman/polearm: an affronted 'o' with one hand pressed to the chest"
+ },
+ {
+  "id": "westerner-man/athletics",
+  "path": "faces.shocked",
+  "new": "flustered: the sunny face gone red, the eyes wide and blinking, the mouth a wobbly 'huh?'",
+  "why": "same picture as westerner-man/unorthodox-ranged: two dot eyes, the jaw dropped long and slack"
+ },
+ {
+  "id": "northerner-woman/survival",
+  "path": "faces.shocked",
+  "new": "frozen stiff: the knowing smile locked in place, the ivory seal charm in her braid standing straight out, the eyes gone wide and still",
+  "why": "frost creeping over the cheek twice in northerner-woman (frost-magic)"
+ },
+ {
+  "id": "southerner-woman/cooking",
+  "path": "faces.shocked",
+  "new": "indignant: the warm laugh cut short into a pursed big-sister 'excuse me?', the eyes narrowed, the rosemary sprig bouncing loose from her kerchief",
+  "why": "both hands flown to the cheeks twice in southerner-woman (holy)"
+ },
+ {
+  "id": "westerner-woman/spirit-nature",
+  "path": "faces.shocked",
+  "new": "flustered: the face red to the ears, hiding behind the reed whistle held up before her lips, the eyes squeezed shut",
+  "why": "both hands over the mouth twice in westerner-woman (unorthodox-spirit)"
+ },
+ {
+  "id": "westerner-man/holy",
+  "path": "faces.shocked",
+  "new": "frozen: the soft kind smile stuck in place, the eyes round, a pink flush slowly climbing from his neck to his ears",
+  "why": "both hands raised in a flustered wave x4 in westerner-man (dual-wield, fae, roguery)"
+ },
+ {
+  "id": "westerner-man/roguery",
+  "path": "faces.shocked",
+  "new": "caught out: the suave smile frozen into a crooked grin, one eyebrow up, a lock of hair falling over one eye",
+  "why": "both hands raised x4 in westerner-man"
+ },
+ {
+  "id": "southerner-man/doctor",
+  "path": "faces.shocked",
+  "new": "flustered: the soft eyes wide and worried, the big shoulders hunched up to his ears, the mouth a soft wobbly 'oh', a sweat drop",
+  "why": "both hands raised x3 in southerner-man (weapon-and-shield, animal-handling)"
+ },
+ {
+  "id": "easterner-man/athletics",
+  "path": "faces.shocked",
+  "new": "indignant: the polite smile dropped, the full cheeks puffed in a sulky sumo pout, the brows knitted, salt grains flying off his topknot",
+  "why": "tiny dot eyes x9 in easterner-man"
+ },
+ {
+  "id": "easterner-man/intimidation",
+  "path": "faces.shocked",
+  "new": "indignant: the mocking smirk twisted into a theatrical sneer, the lip curled, one slicked lock of hair sprung loose",
+  "why": "tiny dot eyes x9 in easterner-man"
+ },
+ {
+  "id": "easterner-woman/draconic",
+  "path": "faces.shocked",
+  "new": "cartoonish: the jade serpent clamped on the end of her braid beside her cheek, the eyes squeezed into two arcs, the mouth a wide yelping line",
+  "why": "dot eyes x9 in easterner-woman, this one with a plain wobbly line"
+ },
+ {
+  "id": "westerner-woman/intimidation",
+  "path": "poses.windup",
+  "new": "weight on her back foot, the long whip's coils gathered in her right fist at her left hip, the lash trailing on the ground before her boots, the brass arena token in her left hand",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "westerner-woman/intimidation",
+  "path": "poses.attack",
+  "new": "a low lashing crack to the right, the long whip snaking along the ground and wrapping round at ankle height at the far end of the box, the brass arena token in her other hand, a cold smile",
+  "why": "same picture as easterner-woman/negotiation: a coin flicked off the thumb like a bullet with a trail, bursting at the far end"
+ },
+ {
+  "id": "westerner-woman/blood-magic",
+  "path": "poses.windup",
+  "new": "feet set apart, her body turned away to the left, the silver dagger drawn across her palm at her chest, blood beading along the cut and hardening into small red thorns",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "westerner-woman/blood-magic",
+  "path": "poses.attack",
+  "new": "spinning on her heel on the left, her cut palm swept out to the right, a crescent wave of red blood thorns slicing out level and ending inside the box, the silver dagger at her hip",
+  "why": "a blood whip, as on northerner-man/blood-magic and the catkin and dragonkin blood mages"
+ },
+ {
+  "id": "westerner-woman/doctor",
+  "path": "poses.attack",
+  "new": "a quick stepping slash to the right, the small round-bladed bronze saw swept out at full reach in one thin bright arc ending inside the box, the satchel at her hip",
+  "why": "discus throw twice in westerner-woman (artistry tambourine); the wind-up (saw held back across the chest) still leads into it"
+ },
+ {
+  "id": "westerner-woman/holy",
+  "path": "poses.windup",
+  "new": "feet set apart, the sun staff held upright before her and turned once in her hands, a small blazing sun disc forming at its head beside her face",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "westerner-woman/holy",
+  "path": "poses.attack",
+  "new": "standing on the left, the sun staff swung out to the right, the small blazing sun disc flung off its head, rolling along the ground and bursting in searing light at the far end",
+  "why": "blown kiss of light, same as easterner-man/fae, whose kiss is his whole theme"
+ },
+ {
+  "id": "westerner-man/animal-handling",
+  "path": "poses.windup",
+  "new": "feet apart, the coiled chariot reins swung back beside his head in his right fist, the long driver's whip held upright in his left, an eager grin",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "westerner-man/animal-handling",
+  "path": "poses.attack",
+  "new": "a big swinging lash of the coiled chariot reins to the right, the heavy leather loops cracking out at full reach like a flail, the long driver's whip in his other hand, an eager shout",
+  "why": "shoulder charge, same as westerner-woman/leadership (same race) and southerner-man/mining"
+ },
+ {
+  "id": "westerner-man/doctor",
+  "path": "poses.windup",
+  "new": "side-on with his feet apart, the slim bronze probe drawn back beside his cheek point-forward, the box of salve sticks in the crook of his left arm",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "westerner-man/doctor",
+  "path": "poses.attack",
+  "new": "a quick fencer's jab to the right off his front foot, the slim bronze probe thrust out at full reach, a small bright flash at its tip inside the box, the salve box in his other arm",
+  "why": "same picture as northerner-man/alchemy: a powder cloud blown off the open palm"
+ },
+ {
+  "id": "southerner-man/doctor",
+  "path": "poses.windup",
+  "new": "feet apart, the roll of bandages drawn back beside his shoulder in his right hand with its loose end trailing, the arrow forceps in his left hand",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "southerner-man/doctor",
+  "path": "poses.attack",
+  "new": "standing on the left, the roll of bandages flung out to the right, unrolling into a long white streamer that loops round at the far end of the box and snaps tight, the forceps in his other hand",
+  "why": "open-palm shove x3 in southerner-man (unarmed, elemental-magic)"
+ },
+ {
+  "id": "southerner-man/blood-magic",
+  "path": "poses.windup",
+  "new": "feet wide, the bone knife drawn down his left forearm, the crimson blood spear hovering upright beside his raised left hand and splitting into five",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "southerner-man/blood-magic",
+  "path": "poses.attack",
+  "new": "standing on the left, his bleeding left arm swept out to the right, the blood spear split into a fan of five red spears flying out level and pinning into the far end, the bone knife in his right fist",
+  "why": "overarm spear hurl x3 in southerner-man (throwing, leadership)"
+ },
+ {
+  "id": "southerner-man/leadership",
+  "path": "poses.windup",
+  "new": "feet wide, the long war staff raised upright beside his head in both fists, its carved head up, the feathers swinging",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "southerner-man/leadership",
+  "path": "poses.attack",
+  "new": "a two-handed overhand slam of the long war staff down to the right at full reach, its carved head striking the ground in a burst of feathers and dust inside the box",
+  "why": "javelin throw x3 in southerner-man (throwing, blood-magic)"
+ },
+ {
+  "id": "northerner-woman/blood-magic",
+  "path": "poses.windup",
+  "new": "feet apart, the bone knife drawn across her left palm, a long spear of red blood-ice growing upright in that fist beside her head",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "northerner-woman/blood-magic",
+  "path": "poses.attack",
+  "new": "a hard overarm throw to the right, the spear of red blood-ice hurled level from her left hand and shattering in red shards at the far end of the box, the bone knife in her right fist",
+  "why": "a row of spikes bursting up from the ground x4 in northerner-woman (holy, mining, unorthodox-spirit), and northerner-man/frost-magic"
+ },
+ {
+  "id": "northerner-woman/unorthodox-spirit",
+  "path": "poses.attack",
+  "new": "standing on the left, the burning effigy pole thrust out to the right, a flock of small pale winter spirits streaming off the straw figure in a gust of snow to the far end of the box",
+  "why": "ice spikes bursting up at the far end x4 in northerner-woman; the wind-up (pole drawn back upright, flames flaring) still leads into it"
+ },
+ {
+  "id": "northerner-woman/smithing",
+  "path": "poses.attack",
+  "new": "a big swinging hammer blow down and across to the right off her front boot, the smithing hammer at full reach in a shower of forge sparks, the tongs held back in her other hand",
+  "why": "weapon thrown end over end twice in northerner-woman (throwing axes); the wind-up (hammer drawn up by the ear) still leads into it"
+ },
+ {
+  "id": "northerner-man/cooking",
+  "path": "poses.windup",
+  "new": "feet apart, the steaming pot of dumplings hugged at his belly in his left arm, the huge ladle drawn back upright beside his head in his right fist",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "northerner-man/cooking",
+  "path": "poses.attack",
+  "new": "a big swat of the huge ladle to the right at full reach like a club, broth spraying from its bowl, the steaming pot of dumplings hugged at his belly in his other arm",
+  "why": "scalding steam jet twice in northerner-man (negotiation samovar)"
+ },
+ {
+  "id": "easterner-woman/fae",
+  "path": "poses.windup",
+  "new": "crouched on one knee, the two glowing goblin dice shaken in her cupped hands beside her ear, blue goblin-fire leaking between her fingers",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "easterner-woman/fae",
+  "path": "poses.attack",
+  "new": "kneeling on one knee on the left, the two glowing goblin dice rolled out along the ground to the right, tumbling to the far end of the box and bursting into two pillars of blue goblin-fire",
+  "why": "'standing on the left with her feet apart' opens 25 of easterner-woman's attacks; a gambler's floor roll gives one a new body shape"
+ },
+ {
+  "id": "easterner-woman/elemental-magic",
+  "path": "poses.windup",
+  "new": "rising on her toes with her body turned, the five painted fans snapped open in a half circle before her chest",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "easterner-woman/elemental-magic",
+  "path": "poses.attack",
+  "new": "a spinning fan-dance turn on the left, the five painted fans whirled open round her, five coloured bands of water, fire, earth, wind and shadow spiralling out to the right and ending inside the box",
+  "why": "'standing on the left with her feet apart' x25 in easterner-woman's attacks"
+ },
+ {
+  "id": "easterner-woman/holy",
+  "path": "poses.windup",
+  "new": "kneeling on one knee, the bronze mirror drawn back toward her shoulder and tilted, light gathering on its face",
+  "why": "follows the new attack"
+ },
+ {
+  "id": "easterner-woman/holy",
+  "path": "poses.attack",
+  "new": "kneeling on one knee on the left, the bronze mirror held up in both hands and turned to the right, a straight beam of radiant light shining out from its face across the box",
+  "why": "'standing on the left with her feet apart' x25 in easterner-woman's attacks"
+ }
+]
