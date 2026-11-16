@@ -169,8 +169,8 @@
    "iron manacles at the wrists joined by a short chain"
   ],
   "collar": "none",
-  "name": "European barrow-shrine brawler thrall",
-  "before": "the keeper of a village barrow-shrine, who kept its lamps lit and threw grave-robbers down its steps",
+  "name": "European crossroads-shrine brawler thrall",
+  "before": "the keeper of a crossroads shrine, who tended its candles and threw thieves off the offerings with his fists",
   "personality": "cocky, rebellious, hates his chains",
   "expression": "a mocking, defiant sneer",
   "look": "a European face: messy dark-brown hair, a thick dark stubble beard, fair skin, fierce green eyes, a broken high-bridged nose, deep-set eyes under heavy brows",
@@ -223,7 +223,7 @@
   "before": "a farmer whose family had tended the same hillside orchard for six generations before the raid",
   "personality": "sullen, bitter, brooding",
   "expression": "a seething, resentful scowl",
-  "look": "a Roman face: short black hair cropped close, clean-shaven, fair skin, dark brooding eyes under heavy brows, a straight Greek nose, a sullen mouth",
+  "look": "a Roman face: shaggy black curls to the jaw, a thick black stubble, fair skin, dark brooding eyes under heavy brows, a straight Greek nose, a sullen mouth",
   "body_note": "fair skin of his strong arms and shoulders",
   "rags": "a long-sleeved faded oatmeal tunic to the knee, patched, belted with a sacking strip, rough sandals",
   "restraints": "iron manacles on both wrists joined by a short chain",
@@ -371,28 +371,28 @@
   "weight": "none",
   "pieces": [],
   "collar": "none",
-  "name": "European tavern cook thrall",
+  "name": "European crossroads-inn cook thrall",
   "before": "the cook of a crossroads tavern, famous for his pies and for believing every traveller's tale",
   "personality": "sunny, simple, eager to please",
   "expression": "a soft, eager-to-please smile",
-  "look": "a European face: tousled dark-gold hair, light stubble, fair skin, big friendly blue eyes, a high-bridged nose, a broad open smile",
+  "look": "a European face: tousled dark-gold hair, a stubbled square jaw, fair skin, friendly blue eyes with crow's feet, a high-bridged nose, a broad open smile",
   "body_note": "fair muscular forearms dusted with flour",
   "rags": "a long-sleeved undyed linen shirt and loose trousers, a stained cook's apron, bare feet",
   "restraints": "none",
-  "keepsake": "a little blue enamel spoon charm on a cord",
+  "keepsake": "a little pink enamel spoon charm on a cord",
   "job_piece": "a tray of fresh bread loaves",
   "colors": [
    [
     "undyed",
-    "#dbd0b6"
+    "#e6dfd0"
    ],
    [
     "apron grey",
-    "#8f8c86"
+    "#9b968d"
    ],
    [
-    "enamel blue",
-    "#3b64a8"
+    "enamel pink",
+    "#d77a9a"
    ]
   ],
   "height_cm": 184
@@ -478,24 +478,24 @@
   "before": "a court dress-maker who dressed duchesses and slipped pins into the gowns of anyone who crossed him",
   "personality": "polite, patient, cruel",
   "expression": "a calm, chilling smile, polite as a fitting",
-  "look": "a European face: long dark-chestnut hair tied back with a cord, a clean-shaven square jaw, pale fair skin, cold pale-grey eyes, an aquiline high-bridged nose, a thin polite smile",
+  "look": "a European face: close-cropped black hair going iron-grey at the temples, a clean-shaven square jaw, pale fair skin, cold pale-grey eyes, an aquiline high-bridged nose, a thin polite smile",
   "body_note": "massive fair-skinned chest and arms in the snug shirt",
   "rags": "a sleeveless grey linen shirt and close-fitting dun breeches, both altered to fit him exactly, a measuring cord knotted at the hip",
   "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
-  "keepsake": "a gold needle-case on a cord at his belt",
+  "keepsake": "a scrap of teal brocade from a duchess's gown, tucked in his belt",
   "job_piece": "a bolt of undyed linen",
   "colors": [
    [
     "grey",
-    "#8d8a84"
+    "#9c9a94"
    ],
    [
     "dun",
-    "#a08d6f"
+    "#a08e6e"
    ],
    [
-    "gold",
-    "#c39a3c"
+    "teal brocade",
+    "#2e7d7a"
    ]
   ],
   "height_cm": 185
@@ -676,7 +676,7 @@
   "before": "a militia sergeant who drilled a market town's watch and held its bridge for a whole afternoon",
   "personality": "earnest, dutiful, tries to keep the others in line",
   "expression": "a focused, satisfied look",
-  "look": "a European face: short neat chestnut hair, clean-shaven, fair skin, earnest bright hazel eyes, a high-bridged nose, a strong cleft chin",
+  "look": "a European face: swept-back auburn hair greying at the temples, a neat auburn moustache, fair skin, earnest bright hazel eyes, a high-bridged nose, a strong cleft chin",
   "body_note": "fair-skinned chest bare in the open shirt",
   "rags": "an undyed linen shirt hanging open over his chest, sleeves rolled, faded grey trousers, worn boots",
   "restraints": "iron manacles on both wrists, unchained",
@@ -870,28 +870,28 @@
    "chain": "none",
    "front": "plain"
   },
-  "name": "European tavern card-sharp thrall",
-  "before": "a card-sharp who worked the inns of three kingdoms and left a broken heart in each",
+  "name": "European marriage-swindler thrall",
+  "before": "a swindler who courted rich widows in three kingdoms and vanished with their dowries",
   "personality": "lecherous, charming, shameless",
   "expression": "a playful wink and a grin",
   "look": "a European face: curly auburn hair, a rakish auburn moustache, fair ruddy skin, merry roguish green eyes, a big high-bridged nose, dimples",
   "body_note": "fair ruddy forearms and a round belly",
   "rags": "a long-sleeved faded oatmeal shirt laced loosely and loose trousers, a sacking sash",
   "restraints": "only a rawhide cord collar, knotted and worn tan-brown, its front smooth and plain all the way round, hanging loose and low like a necklace on his collarbones with clear space at his throat",
-  "keepsake": "a red-backed playing card tucked in his sash",
+  "keepsake": "a red glass heart locket on a cord at his belt",
   "job_piece": "a tray of tankards",
   "colors": [
    [
     "oatmeal",
-    "#d0c3a4"
+    "#d6ccb5"
    ],
    [
     "sacking",
-    "#aa9772"
+    "#a8916a"
    ],
    [
-    "card red",
-    "#b52a35"
+    "locket red",
+    "#b3262e"
    ]
   ],
   "height_cm": 179
@@ -978,20 +978,20 @@
   "body_note": "fair weathered lean chest and arms",
   "rags": "short linen trousers tied with twine, his chest bare, sandals",
   "restraints": "rawhide cuffs at the wrists tied together with a short cord",
-  "keepsake": "a small blue glass medicine vial on a cord",
+  "keepsake": "a small amber glass medicine vial on a cord",
   "job_piece": "a roll of bandages",
   "colors": [
    [
     "linen",
-    "#d9ceb4"
+    "#e2dccb"
    ],
    [
     "twine",
-    "#bba886"
+    "#b5a17a"
    ],
    [
-    "blue glass",
-    "#3c74b8"
+    "amber glass",
+    "#c98a1d"
    ]
   ],
   "height_cm": 178

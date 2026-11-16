@@ -1,0 +1,1508 @@
+{
+ "melee": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 190,
+  "skill": "Melee",
+  "name": "Orc arena-champion thrall",
+  "body": "a mature, heavyset adult build: broad, heavy dark olive-green chest and arms, a thick waist, strong legs",
+  "face": "weathered dark olive-green orc skin, long grey-streaked black hair tied in a warrior's tail, a short grey-black beard, furious amber eyes under a heavy brow, two thick chipped tusks, a mature older face",
+  "details": "a faded purple champion's sash tied round one bicep, kept from his old life",
+  "clothes": "an open sleeveless vest of faded dun sackcloth over his chest, knee-length grey trousers belted with a knotted cloth, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a wooden practice sword",
+  "colors": [
+   "dun",
+   "grey",
+   "faded purple"
+  ],
+  "personality": "proud, hot-tempered, unbroken",
+  "expression": "an angry, defiant glare, the tusks bared",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "feet set as wide as the ankle chain allows, wrenching his body round in a furious twist, the wooden practice sword whipped back in one fist like a real blade, the free fist clenched, tusks bared in a glare at the viewer",
+  "faces": {
+   "neutral": "a sullen glare under the heavy brow, the tusks set",
+   "happy": "a mocking sneer off one chipped tusk, never friendly",
+   "serious": "a furious snarl, the tusks bared and the teeth gritted",
+   "shocked": "startled outrage: the amber eyes wide, the brows slammed down, the grey-black beard bristling round the tusks"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by his left foot, rolling his heavy shoulders, the wooden practice sword upright in his right fist, the tusks bared in a glare to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by his left foot, body coiled, the wooden practice sword drawn up upright beside his right shoulder in both fists, teeth gritted behind the tusks",
+   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by his heel, a furious two-handed arena slash, the wooden practice sword swept level out to the right at full reach, the tusks bared, ending inside the box",
+   "hurt": "hit from the right, rocked back as the ankle chain allows, the iron ball by his foot, the practice sword raised to guard, a snarl through gritted tusks, the vest burst open on his chest, the trousers torn at the knees",
+   "victory": "stamping his fettered foot so the ankle chain rattles, the iron ball by his heel, the wooden practice sword jabbed up at head height, roaring a champion's mocking challenge through his tusks",
+   "serious": "feet a short pace apart as the ankle chain allows, the iron ball by his foot, the wooden practice sword planted point-down with both fists on the pommel, leaning in, a furious tusked snarl to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by his foot, the practice sword tucked under one arm, rubbing the faded purple sash on his bicep with his thumb, a grim proud smile round the tusks",
+   "rest": {
+    "pose": "sitting on the ground, back hunched, one knee up with a forearm over it, the iron ball by his foot, the wooden practice sword leaning upright against his shoulder, the tusks set",
+    "a": "rubbing his fettered ankle, glaring to the right, the iron ball by his foot",
+    "b": "eyes shut, a long angry breath through the tusks, the iron ball by his foot"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "training-pit drill, feet a short pace apart as the ankle chain allows, the iron ball by his foot, slapping the wooden practice sword on his palm and barking orders to the right through his tusks",
+    "a": "the wooden practice sword raised upright at his chest, mouth open in a tusked bark, the iron ball by his foot",
+    "b": "the wooden practice sword slapped down flat onto his open palm, a hard glare, the iron ball by his foot"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the iron ball dragging behind, the wooden practice sword upright in his right fist, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the wooden practice sword upright in his right fist, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "weathered dark olive-green orc skin, long grey-streaked black hair tied in a warrior's tail, a short grey-black beard, furious amber eyes under a heavy brow, two thick chipped tusks, a mature older face",
+   "body_note": "broad, heavy dark olive-green chest and arms",
+   "body_hair": null,
+   "body": "mature",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "hot-blooded hero",
+   "before": "fought as a free arena champion for six seasons, until his clan was sold out from under him",
+   "rags_cut": "open",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "ranged": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 192,
+  "skill": "Ranged",
+  "name": "Orc steppe-archer thrall",
+  "body": "a massive bara build: a huge broad chest, cut heavy abs, thick legs, massive grey-green chest and arms",
+  "face": "dusky grey-green orc skin, a shaved head with a long black topknot, a drooping black moustache, steady narrow dark eyes, two short tusks, a mature face",
+  "details": "a turquoise stone on a cord in his topknot, kept from his old life",
+  "clothes": "an open sleeveless shirt of faded ash linen, wide knee-length oatmeal trousers tied at the calves, bare feet; restraints: his wrists bound in front with rope",
+  "gear": "a bundle of arrow shafts to fletch",
+  "colors": [
+   "ash",
+   "oatmeal",
+   "turquoise"
+  ],
+  "personality": "stoic, quiet, patient",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "middle",
+  "splash": "feet planted wide, body twisted back from the hips, both rope-bound hands drawing the bundle of arrow shafts back past his cheek like a javelin to throw, the steady dark eyes calm on the viewer over his short tusks",
+  "faces": {
+   "neutral": "a calm, steady look under the drooping moustache, the short tusks showing",
+   "happy": "a slow, quiet smile under the moustache",
+   "serious": "a hard level stare down an imagined arrow, the jaw set",
+   "shocked": "frozen stiff: the narrow eyes gone wide and round, the moustache twitching, a sweat drop on the shaved scalp"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking from heel to heel as if on horseback, the bundle of arrow shafts held upright in both rope-bound hands at his chest, the short tusks showing, a calm look to the right",
+   "windup": "feet planted wide, body twisted back, both rope-bound hands raising one arrow shaft upright beside his right ear, the bundle of shafts at his feet, eyes narrowed over the tusks",
+   "attack": "feet planted wide with the front knee bent, the bundle of shafts at his feet, both rope-bound hands hurling one arrow shaft to the right like a javelin, the shaft flying straight and ending inside the box, the tusks set",
+   "hurt": "hit from the right, rocked back a step, feet apart, both rope-bound hands clutching the bundle of shafts to his chest, a grunt through gritted tusks, the sleeveless shirt burst open on his chest, the trousers torn at both knees",
+   "victory": "feet apart, rocking back on his heels, both rope-bound hands tapping the bundle of arrow shafts to his brow in a steppe rider's salute, a slow quiet smile round the short tusks",
+   "serious": "feet planted wide, sighting along one arrow shaft held level at eye height in both rope-bound hands, the bundle of shafts at his feet, the tusks set, a hard level stare to the right",
+   "leisure": "squatting low on his heels, the bundle of shafts across his thighs, both rope-bound hands plucking one loose feather from the bundle and blowing it gently away, a faint smile round the tusks",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the bundle of arrow shafts across his lap under both rope-bound hands, the short tusks showing",
+    "a": "chewing a stalk of grass, eyes to the right",
+    "b": "head tipped back, eyes shut, a slow breath"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "fletching, feet apart, the bundle of arrow shafts at his feet, both rope-bound hands binding one feather onto a shaft with thread at his chest, the tusks showing in concentration",
+    "a": "one feather held to one arrow shaft, both bound hands winding the thread, the bundle of shafts at his feet",
+    "b": "the finished arrow shaft held up to one eye in both bound hands to check it straight, the bundle of shafts at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, both rope-bound hands holding the bundle of arrow shafts upright at his chest, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, both rope-bound hands holding the bundle of arrow shafts upright at his chest, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "dusky grey-green orc skin, a shaved head with a long black topknot, a drooping black moustache, steady narrow dark eyes, two short tusks, a mature face",
+   "body_note": "massive grey-green chest and arms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "stoic warrior",
+   "before": "rode and shot for a steppe khan until the khan's herds were raided out from under him",
+   "rags_cut": "open",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 188,
+  "skill": "Magic",
+  "name": "Orc hedge-hexer thrall",
+  "body": "a lean, broad-shouldered hunk build: a broad chest under the tunic, a narrow waist, strong legs, jade-green forearms and broad shoulders",
+  "face": "smooth jade-green orc skin, slicked-back black hair with a widow's peak, a thin black goatee, sly narrowed yellow eyes, two small neat tusks, a mature face, a heavy square jaw, fine lines at the eyes",
+  "details": "a violet glass bead in one ear, kept from his old life",
+  "clothes": "a long-sleeved faded grey tunic to the knee, belted with a cloth strip, bare feet; restraints: a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a cracked focus crystal in one hand",
+  "colors": [
+   "grey",
+   "dun belt",
+   "violet"
+  ],
+  "personality": "sly, smooth, watchful",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "light",
+  "splash": "stepping sideways in a sly half-turn, the cracked focus crystal flipped up from his palm in a spark of violet light, the other hand tucked behind his back, a sly knowing smirk at the viewer over his neat tusks",
+  "faces": {
+   "neutral": "a cool, sly little smile, the yellow eyes narrowed",
+   "happy": "a smug grin, one neat tusk showing, a brow raised",
+   "serious": "a cold, calculating stare down the nose",
+   "shocked": "caught out: the yellow eyes popped wide as white dots, a big sweat drop, the goatee bristling"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, tossing the cracked focus crystal from hand to hand at waist height, a sly smirk off one neat tusk to the right",
+   "windup": "feet apart, body turned side-on, the cracked focus crystal held up beside his cheek between two fingers, violet sparks crackling in the crack, eyes narrowed above the tusks",
+   "attack": "feet apart with the front knee bent, a flick of the wrist hurling a crackling violet hex bolt out of the cracked focus crystal to the right, ending in a sputtering violet burst inside the box, the tusks bared",
+   "hurt": "hit from the right, staggered back a step, feet apart, both hands clutching the cracked focus crystal to his chest, a grimace through gritted tusks, the tunic burst open at the chest, the sleeves torn",
+   "victory": "feet apart, rolling a copper coin across his knuckles at chest height, the cracked focus crystal in his other hand, a smug satisfied grin off one tusk",
+   "serious": "feet apart, leaning in, the cracked focus crystal held up before one eye like a lens, a thin violet glow on his face and tusks, a cold calculating stare to the right",
+   "leisure": "feet crossed at the ankles, leaning back on one hip, polishing the cracked focus crystal on his sleeve and admiring his own reflection in it, a pleased smirk round the neat tusks",
+   "rest": {
+    "pose": "sitting sideways with his legs folded to one side, the cracked focus crystal held in his lap in both hands, the neat tusks showing",
+    "a": "one eye open to the right, a sly smile",
+    "b": "both eyes shut, feigning sleep, the crystal hidden in his fist"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, grinding a cure salve in one small stone mortar held in the crook of his left arm, the cracked focus crystal used as the pestle, the tusks showing",
+    "a": "the cracked focus crystal pressed and turned in the small stone mortar",
+    "b": "the cracked focus crystal lifted, a puff of violet dust rising from the small stone mortar"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the cracked focus crystal in his right hand at his waist, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the cracked focus crystal in his right hand at his waist, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "smooth jade-green orc skin, slicked-back black hair with a widow's peak, a thin black goatee, sly narrowed yellow eyes, two small neat tusks, a mature face",
+   "body_note": "jade-green forearms and broad shoulders",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "sly rogue",
+   "before": "sold curses and cures in a frontier town and always knew who would pay the most",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "spirit": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 191,
+  "skill": "Spirit",
+  "name": "Orc bone-reader thrall",
+  "body": "a lean, broad hunk build: a broad chest, a tight waist, strong arms, deep pine-green chest and arms",
+  "face": "deep pine-green orc skin, a shaved scalp painted with faded white lines, a long black braided beard, pale unblinking grey eyes, two long tusks, a mature face",
+  "details": "a hammered copper ring through one ear, kept from his old life",
+  "clothes": "a faded dun cloth wrapped snug round his chest and belted tight, snug grey breeches, bare feet; restraints: iron fetters at both ankles joined by a short chain, and a heavy iron chain round his waist like a belt",
+  "gear": "a carved spirit charm of bone",
+  "colors": [
+   "dun",
+   "grey",
+   "copper"
+  ],
+  "personality": "wild, calm, merciless",
+  "expression": "a calm, chilling smile",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "splash": "leaning in sideways with a slow step as the ankle chain allows, the heavy waist chain pulled taut in one fist, the bone charm swinging slowly from its cord in the other hand, a calm chilling smile between the long tusks",
+  "faces": {
+   "neutral": "a calm, cold, unblinking stare, the long tusks still",
+   "happy": "a slow smile that never reaches the pale eyes",
+   "serious": "a cold, flat, murderous stare, the tusks bared",
+   "shocked": "a brief start: the pale eyes slightly widened, the mouth still calm"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, swaying slowly, the carved bone charm swinging from its cord in his right hand, the left hand testing the waist chain, a chilling tusked smile to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, the carved bone charm held up before his face in his right hand, pale bone-white mist curling from it round his tusks, eyes fixed",
+   "attack": "feet a short pace apart as the ankle chain allows, the carved bone charm flung out to the right on its cord, pale bone-white mist pouring from it and ending in a cold burst inside the box, the tusks bared",
+   "hurt": "hit from the right, swaying back as far as the ankle chain allows, both hands clutching the bone charm to his chest, a hiss through gritted tusks, the chest wrap burst open, the breeches torn at the knees",
+   "victory": "feet a short pace apart as the ankle chain allows, slowly running the heavy waist chain through his fingers, the bone charm hung from his other hand, a slow smile between the tusks that never reaches the eyes",
+   "serious": "feet a short pace apart as the ankle chain allows, head lowered, the carved bone charm held out at arm's length to the right at chest height, a cold flat stare over it, the tusks bared",
+   "leisure": "squatting low on his heels, the ankle chain slack, casting three small knucklebones from his palm onto the ground before him and reading them, the bone charm on its cord round his wrist, the tusks showing",
+   "rest": {
+    "pose": "kneeling and sitting back on his heels, the ankle chain under him, the carved bone charm held in both hands on his thighs, the tusks showing",
+    "a": "eyes closed, lips moving in a murmur",
+    "b": "pale eyes opened to the right, a slow smile"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "feet a short pace apart as the ankle chain allows, curating the carved bone spirit charm as a relic, rubbing it clean with a scrap of cloth, the tusks showing",
+    "a": "the bone charm rubbed with the cloth scrap at his chest",
+    "b": "the bone charm held up at eye height and turned to the light, the cloth scrap in his other hand, a slow smile"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the bone charm swinging from its cord in his right hand, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bone charm swinging from its cord in his right hand, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "deep pine-green orc skin, a shaved scalp painted with faded white lines, a long black braided beard, pale unblinking grey eyes, two long tusks, a mature face",
+   "body_note": "deep pine-green chest and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "wild barbarian",
+   "before": "read bones for a raiding warband and named who would fall in each raid",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 189,
+  "skill": "Nature",
+  "name": "Orc cabbage-farmer thrall",
+  "body": "a strong musclegut build: a broad chest, thick olive-green arms and a round belly, sturdy legs",
+  "face": "warm olive-green orc skin, short curly brown hair, a full round brown beard, kind brown eyes, round cheeks, two short blunt tusks, a mature face",
+  "details": "a yellow straw flower tucked behind one ear, kept from his old life",
+  "clothes": "a snug faded oatmeal shirt with the sleeves rolled, belted under his belly with a cloth strip, snug dun trousers, muddy bare feet; restraints: rough rawhide cuffs at both wrists, tied with cord, not joined",
+  "gear": "a basket of cabbages on one hip",
+  "colors": [
+   "oatmeal",
+   "dun",
+   "straw yellow"
+  ],
+  "personality": "loyal, warm, devoted",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "light",
+  "splash": "stepping forward mid-stride to the side, swinging one big cabbage out of the basket on his hip and offering it to the viewer at arm's length, a warm devoted beaming smile round the blunt tusks",
+  "faces": {
+   "neutral": "a gentle, attentive look, the brown eyes soft",
+   "happy": "a glowing, round-cheeked adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the brown eyes huge and round, one big hand clapped to his chest"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking side to side, the basket of cabbages on his left hip, his right hand patting a cabbage, a warm smile round the blunt tusks to the right",
+   "windup": "feet apart, body turned, one big cabbage lifted from the basket on his hip and drawn back upright beside his right shoulder, cheeks puffed round the tusks",
+   "attack": "feet planted wide with the front knee bent, the basket on his hip, an overarm hurl of one big cabbage to the right, the cabbage thudding down inside the box with leaves scattering, the tusks set",
+   "hurt": "hit from the right, rocked back a step, feet apart, both arms hugging the basket of cabbages to his belly, a grunt through gritted teeth and blunt tusks, the snug shirt burst open on his chest, the trousers torn at the knees",
+   "victory": "bouncing on his toes, feet apart, the basket of cabbages held up at chest height in both arms like a gift, a glowing adoring smile round the blunt tusks",
+   "serious": "feet planted wide, the basket of cabbages hugged to his side under one arm, the other hand raised in front of it as a shield, a worried determined frown over the tusks to the right",
+   "leisure": "crouched on his heels, the basket at his knee, gently lifting a fat green caterpillar off a cabbage leaf onto his fingertip, smiling at it round his tusks",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the basket of cabbages in his lap under both arms, the blunt tusks showing",
+    "a": "munching one raw cabbage leaf",
+    "b": "a contented sigh, patting his round belly"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "kneeling on one knee, cutting a cabbage from its stalk at his feet with a short knife, the basket of cabbages on the ground at his side, the tusks showing in a smile",
+    "a": "the short knife at the cabbage stalk at his feet, the basket at his side",
+    "b": "the cut cabbage lifted into the basket at his side, a happy smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of cabbages on his left hip under one arm, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the basket of cabbages on his left hip under one arm, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "warm olive-green orc skin, short curly brown hair, a full round brown beard, kind brown eyes, round cheeks, two short blunt tusks, a mature face",
+   "body_note": "thick olive-green arms and a round belly",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "loyal retainer",
+   "before": "kept a chieftain's vegetable gardens and followed him into exile",
+   "rags_cut": "fitted",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "athletics": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 194,
+  "skill": "Athletics",
+  "name": "Orc water-carrier thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, massive arms, massive leaf-green chest, abs and thighs",
+  "face": "bright leaf-green orc skin, a short black crop, a short black beard on a heavy square jaw, honest brown eyes with laugh lines, a wide warm smile, two thick tusks, a mature face",
+  "details": "a sky-blue painted pebble from his village well, on a cord, kept from his old life",
+  "clothes": "a snug sleeveless shirt of faded ash linen, snug knee-length grey trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched over the thighs, on a cloth belt with nothing hanging from it, bare feet; no restraints",
+  "gear": "a stone block carried on one shoulder",
+  "colors": [
+   "ash",
+   "grey",
+   "sky blue"
+  ],
+  "personality": "sweet, guileless, devoted",
+  "expression": "a warm, devoted smile, the eyes bright",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "legs apart and hips square to the viewer, leaning back against the weight, pressing the stone block out before his chest at arm's length in both hands like an offering, beaming a warm devoted smile over it round his thick tusks",
+  "faces": {
+   "neutral": "a gentle, attentive look, the brown eyes bright",
+   "happy": "a wide warm grin, the laugh lines deep",
+   "serious": "a worried frown on the square jaw, eager to help",
+   "shocked": "a big hand slapped to his chest, the brown eyes round as saucers, a little sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing gently on his knees under the load, the stone block on his right shoulder under one hand, the top of the block no higher than his head, a warm tusked smile to the right",
+   "windup": "feet apart, knees bent, the stone block lowered from his shoulder and held against his chest in both arms, ready to heave, the thick tusks set",
+   "attack": "feet planted wide with the front knee bent, a two-armed shot-put heave of the stone block to the right, the block flying out and landing with a thud inside the box, the tusks bared with effort",
+   "hurt": "hit from the right, rocked back a step, feet apart, both arms hugging the stone block to his chest, a grunt through gritted tusks, the snug shirt burst open on his chest, the trousers torn at the knees",
+   "victory": "rising on his toes, feet apart, the stone block held up at chest height in both hands like a gift, a glowing adoring smile round the thick tusks",
+   "serious": "feet planted wide, the stone block stood upright on the ground before his feet with one big hand on top, leaning in, a worried determined frown over the tusks to the right",
+   "leisure": "feet apart, the stone block set at his feet, holding up the sky-blue pebble on its cord in his fingers, the other hand on his hip, smiling softly at it round his tusks",
+   "rest": {
+    "pose": "sitting on the stone block with his feet apart, leaning forward with his forearms on his knees, the thick tusks showing",
+    "a": "drinking from one wooden water dipper",
+    "b": "the dipper lowered, wiping his mouth with the back of a hand, smiling"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "work-yard hauling, feet apart, knees bent, tipping the stone block up onto its end at his feet with both hands, the tusks set with effort",
+    "a": "squatting, both hands under the stone block lying on its side at his feet",
+    "b": "standing, the stone block stood upright on its end at his feet, both palms on top, grinning"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the stone block on his right shoulder under one hand, its top no higher than his head, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the stone block on his right shoulder under one hand, its top no higher than his head, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "bright leaf-green orc skin, a short black crop, a short black beard on a heavy square jaw, honest brown eyes with laugh lines, a wide warm smile, two thick tusks, a mature face",
+   "body_note": "massive leaf-green chest, abs and thighs",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "innocent sweetheart",
+   "before": "carried water and stones for a hill village and helped anyone who asked",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 190,
+  "skill": "Mining",
+  "name": "Orc coal-digger thrall",
+  "body": "a heavy musclegut build: a broad chest, thick olive-green arms and a round belly, sturdy legs",
+  "face": "olive-green orc skin smudged with coal dust, a shaved head, a thick black beard, lazy heavy-lidded green eyes, two chipped tusks, a mature face",
+  "details": "a chip of amber on a cord at his ear, kept from his old life",
+  "clothes": "a long-sleeved knee-length tunic of coal-grey canvas belted with a cloth strip, patched at the elbows, rough foot wraps; restraints: heavy iron manacles on both wrists joined by a short iron chain",
+  "gear": "a short pick",
+  "colors": [
+   "coal grey",
+   "foot-wrap tan",
+   "amber"
+  ],
+  "personality": "unflappable, dry, easy",
+  "expression": "a calm, amused half-smile",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "both chained hands swinging the short pick back behind him in a lazy easy arc, his weight rolled onto the back foot, coal dust puffing off his tunic, a calm amused half-smile at the viewer round the chipped tusks",
+  "faces": {
+   "neutral": "a relaxed, amused look under heavy lids",
+   "happy": "a lazy, knowing smile in the black beard",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, the beard twitching"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning his weight on one hip, the short pick resting head-down against his leg in both chained hands, a lazy half-smile round the chipped tusks to the right",
+   "windup": "feet apart, body turned, both chained hands raising the short pick upright beside his right shoulder, the pick head beside his ear, the tusks set, unhurried",
+   "attack": "feet planted wide with the front knee bent, both chained hands swinging the short pick down and out to the right in one lazy chop, biting at full reach inside the box, the wrist chain taut, the tusks set",
+   "hurt": "hit from the right, rocked back a step, feet apart, both chained hands holding the short pick upright before his chest, a grunt through the chipped tusks, the tunic burst open at the chest, the sleeves torn",
+   "victory": "feet apart, both chained hands holding the short pick head at his chin and blowing the coal dust off it, a lazy knowing smile round the chipped tusks",
+   "serious": "feet apart, the short pick held upright before him in both chained hands, head tilted, the tusks set, a cool level look to the right, unhurried",
+   "leisure": "leaning back on his heels, the short pick tucked in the crook of one arm, both chained hands holding one lump of coal up to the light and admiring its shine, a lazy smile round the tusks",
+   "rest": {
+    "pose": "sitting with one knee up, both chained wrists hooked over it, the short pick across his lap, the chipped tusks showing",
+    "a": "chewing a dry crust, half-lidded",
+    "b": "head tipped back, a slow lazy doze"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "feet apart, knees bent, breaking one lump of coal rock at his feet with the short pick in both chained hands, the tusks showing",
+    "a": "the short pick raised to shoulder height in both chained hands, the coal rock whole at his feet",
+    "b": "the short pick struck down in both chained hands, the coal rock split at his feet in a puff of black dust"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, both chained hands holding the short pick head-down at his waist, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, both chained hands holding the short pick head-down at his waist, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "olive-green orc skin smudged with coal dust, a shaved head, a thick black beard, lazy heavy-lidded green eyes, two chipped tusks, a mature face",
+   "body_note": "thick olive-green arms and a round belly",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "cool guy",
+   "before": "dug coal in a deep pit for twenty years and never broke a sweat over a cave-in",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 193,
+  "skill": "Cooking",
+  "name": "Orc ferry-house cook thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, massive bright green chest and arms, thick legs",
+  "face": "bright green orc skin, a messy black topknot, light stubble, warm brown eyes with crow's feet, a broad flat nose, two short tusks, a mature face",
+  "details": "a pink seashell on a cord, kept from his old life",
+  "clothes": "a snug sleeveless shirt of stained bone linen, snug dun breeches, a cook's cloth tied at the waist, bare feet; no restraints",
+  "gear": "a big wooden ladle",
+  "colors": [
+   "bone",
+   "dun",
+   "shell pink"
+  ],
+  "personality": "simple, cheerful, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "leaning to one side mid-stir, the big wooden ladle flicked up in one hand with a splash of hot stew arcing off it, the free hand cupped beneath, a soft eager-to-please smile at the viewer round his tusks",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin, the eyes creased shut",
+   "serious": "trying to look stern: a puzzled frown, the brows bunched",
+   "shocked": "blinking, red-faced confusion, the stubbled jaw dropped"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying from foot to foot, the big wooden ladle held upright in his right hand, the left hand smoothing the cook's cloth, a soft eager smile round the tusks to the right",
+   "windup": "feet apart, body turned, the big wooden ladle drawn up upright beside his right shoulder, cheeks puffed round the tusks, eyes squeezed",
+   "attack": "feet planted wide with the front knee bent, a big overhand swing of the wooden ladle out to the right, a long splash of hot stew flying off it and ending inside the box, the tusks bared",
+   "hurt": "hit from the right, rocked back a step, feet apart, both hands hugging the wooden ladle to his chest, a grunt through gritted tusks, the snug shirt burst open on his chest, the breeches torn at the knees",
+   "victory": "a happy hop with one big foot lifted, the wooden ladle held up at head height like a prize, a big simple happy grin round the tusks",
+   "serious": "feet planted wide, the wooden ladle held up before him in both hands like a sword, trying to look stern with a puzzled frown over the tusks to the right",
+   "leisure": "feet apart, the ladle tucked under one arm, holding the pink seashell to his ear and listening with a dreamy smile round the tusks",
+   "rest": {
+    "pose": "sitting in a deep squat, eating stew from one wooden bowl in his left hand with the wooden ladle, the short tusks showing",
+    "a": "the ladle lifted to his mouth from the bowl",
+    "b": "chewing, cheeks full, a happy hum"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "serving at the mess, feet apart, leaning forward, the big wooden ladle pouring stew into one wooden bowl held out in his left hand, the tusks showing in a smile",
+    "a": "the wooden ladle raised over the wooden bowl, a careful look",
+    "b": "the wooden ladle tipped, stew poured into the bowl, a proud smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the big wooden ladle held upright in his right hand, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the big wooden ladle held upright in his right hand, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "bright green orc skin, a messy black topknot, light stubble, warm brown eyes with crow's feet, a broad flat nose, two short tusks, a mature face",
+   "body_note": "massive bright green chest and arms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "golden himbo",
+   "before": "cooked for a river ferry-house and served seconds to every traveller",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 188,
+  "skill": "Crafting",
+  "name": "Orc mask-carver thrall",
+  "body": "a heavy musclegut build: a broad chest, thick arms, thick ruddy green chest and round belly, sturdy legs",
+  "face": "ruddy dark-green orc skin, long wavy black hair, a curled black moustache, bright expressive grey eyes, two big tusks, a mature face",
+  "details": "a bright orange ribbon tied round one tusk, kept from his old life",
+  "clothes": "an open sleeveless vest of faded oatmeal canvas over his bare chest and belly, snug grey trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched over the thighs, on a cloth belt with nothing hanging from it, bare feet; restraints: a rawhide cord collar, knotted, worn and stained, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a half-carved wooden mask",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "orange"
+  ],
+  "personality": "showy, loud, theatrical",
+  "expression": "a wide, theatrical smile",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "legs apart in a grand stage stance with the hips square to the viewer, the chest twisted, the half-carved wooden mask swept up beside his face in one hand, the other arm flung wide, a wide theatrical smile round his big tusks",
+  "faces": {
+   "neutral": "a dramatic sigh, the grey eyes rolled up",
+   "happy": "a dazzling showman's smile, the moustache curled up",
+   "serious": "a tragic, furrowed scowl, the moustache drooping",
+   "shocked": "a theatrical gasp, the grey eyes huge, the moustache flung up"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking heel to toe, the half-carved wooden mask held up before his face in his right hand, peeking round it to the right with a wide grin and one big tusk",
+   "windup": "feet apart, body twisted, the half-carved wooden mask drawn back upright beside his right shoulder like a discus, eyes gleaming over the tusks",
+   "attack": "feet planted wide with the front knee bent, the half-carved wooden mask flung out to the right like a spinning plate, whirling flat and ending inside the box, a showman's whoop through his tusks",
+   "hurt": "hit from the right, rocked back a step, feet apart, both hands clutching the mask to his chest, a theatrical grimace through gritted teeth and tusks, the open vest torn at the hem and armholes, the trousers torn at the knees",
+   "victory": "feet apart, a deep sweeping stage bow to the right, the half-carved mask held out in one hand, the other hand on his heart, beaming round his tusks",
+   "serious": "feet planted wide, the half-carved wooden mask held before his face so only his scowling grey eyes and big tusks show past its rim, staring to the right",
+   "leisure": "feet apart, holding the half-carved wooden mask at arm's length and acting a silent soliloquy to it, the other hand on his heart, eyes shining above the tusks",
+   "rest": {
+    "pose": "sitting on the ground with one knee up and an arm draped on it, the half-carved wooden mask propped against his knee, the big tusks showing",
+    "a": "fanning himself with the mask",
+    "b": "a long dramatic sigh, eyes rolled up"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet apart, carving the half-carved wooden mask held against his chest with a small curved knife, curls of wood falling, the tusks bared in focus",
+    "a": "the small knife digging into the mask's brow, the mask held against his chest",
+    "b": "the mask held out to the right at arm's length to admire the cut, the knife in his other hand"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the half-carved wooden mask in his right hand at his hip, the free arm swinging in a showy strut, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the half-carved wooden mask in his right hand at his hip, the free arm swinging in a showy strut, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "ruddy dark-green orc skin, long wavy black hair, a curled black moustache, bright expressive grey eyes, two big tusks, a mature face",
+   "body_note": "thick ruddy green chest and round belly",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "showman",
+   "before": "carved painted masks for a travelling troupe and performed in every one of them",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 187,
+  "skill": "Tailoring",
+  "name": "Orc banner-embroiderer thrall",
+  "body": "a lean, broad hunk build: a broad chest, a narrow waist, long legs, teal-green broad chest and shoulders",
+  "face": "cool teal-green orc skin, long sleek black hair to the shoulders, clean-shaven, cold half-lidded golden eyes, high cheekbones, a hard jaw, two small polished tusks, a mature face, a heavy square jaw, fine lines at the eyes",
+  "details": "a gold-thread tassel tied in his hair, kept from his old life",
+  "clothes": "a faded bone linen shirt worn snug with the sleeves rolled, belted tight with a cloth sash, snug grey breeches, bare feet; restraints: rough rawhide cuffs at both wrists, tied with cord, not joined",
+  "gear": "a folded banner with a needle stuck in it",
+  "colors": [
+   "bone",
+   "grey",
+   "gold thread"
+  ],
+  "personality": "proud, aloof, scornful of labour",
+  "expression": "a haughty, offended look down his nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "turning on his heel with his chin raised, the folded banner swirled out from one hand so its plain cloth unfurls in a long sweep, the other hand on his hip, a haughty offended look down his nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile, the golden eyes half-lidded",
+   "serious": "an icy, outraged glare over the hard jaw",
+   "shocked": "affronted: the golden eyes wide, the square jaw dropped, the nostrils flared"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the folded banner draped over his left forearm, the right hand plucking the needle from it, chin raised, a cold look past the tusks to the right",
+   "windup": "feet apart, body turned, the needle pinched up beside his cheek in his right hand, a long thread trailing to the folded banner in his left, eyes narrowed above the tusks",
+   "attack": "a duellist's lunge to the right with the front knee bent, the needle thrust out at full reach on its long thread like a rapier, ending inside the box, the folded banner swept back in his left hand, the tusks bared",
+   "hurt": "hit from the right, staggered back a step, feet apart, both arms clutching the folded banner to his chest, a grimace through gritted tusks, the shirt burst open on his chest, the breeches torn at the knees, the sash still tied",
+   "victory": "feet together, chin raised, flicking imaginary dust off his shoulder with one hand, the folded banner over his other arm, a thin superior smile round the polished tusks",
+   "serious": "feet apart, back ramrod straight, the folded banner held up before his chest like a shield, an icy outraged glare past the tusks to the right",
+   "leisure": "feet crossed at the ankles, leaning back on one hip, admiring his own neat stitches on one corner of the folded banner held up to his face, a smug little smile round the tusks",
+   "rest": {
+    "pose": "sitting very upright with his legs folded to one side, the folded banner spread over his lap as a cushion, the polished tusks showing",
+    "a": "sipping from one chipped clay cup, a pinkie raised",
+    "b": "a sour grimace at the taste"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, embroidering the edge of the folded banner held up on his left forearm, the needle on its thread in his right hand, nose in the air past the tusks",
+    "a": "the needle held up at eye height, threading it, nose wrinkled",
+    "b": "the needle pushed through the folded banner's edge at his chest, the thread drawn taut"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the folded banner draped over his left forearm, the right arm swinging, chin raised, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the folded banner draped over his left forearm, the right arm swinging, chin raised, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "cool teal-green orc skin, long sleek black hair to the shoulders, clean-shaven, cold half-lidded golden eyes, high cheekbones, a hard jaw, two small polished tusks, a mature face",
+   "body_note": "teal-green broad chest and shoulders",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "aloof prince",
+   "before": "a chieftain's third son, who embroidered war banners and was waited on hand and foot",
+   "rags_cut": "fitted",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Survival",
+  "name": "Orc frontier-trapper thrall",
+  "body": "a heavy musclegut build: a broad chest, thick khaki-green arms and a round belly, sturdy legs",
+  "face": "weathered khaki-green orc skin, short grey-streaked hair, a grizzled grey beard, tired squinting brown eyes, two yellowed tusks, deep lines, a mature older face",
+  "details": "a faded blue knitted cap, kept from his old life",
+  "clothes": "a long-sleeved knee-length tunic of faded grey wool belted with a cloth strip, rough foot wraps; restraints: heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "a bundle of firewood against one hip",
+  "colors": [
+   "grey wool",
+   "foot-wrap tan",
+   "faded blue"
+  ],
+  "personality": "weary, dry, past caring",
+  "expression": "a tired, resigned half-smile",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "heavy",
+  "splash": "hunched mid-step to the side as far as the ankle chain allows, both chained hands hitching the bundle of firewood up onto his hip, the wrist chain swinging, a tired resigned half-smile at the viewer round the yellowed tusks",
+  "faces": {
+   "neutral": "a quiet, tired look under the knitted cap",
+   "happy": "a faint, tired smile in the grizzled beard",
+   "serious": "a weary frown, the deep lines set",
+   "shocked": "a tired flinch: the squinting eyes jolted wide, the grizzled beard bristling"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, shifting his weight, both chained hands hitching the bundle of firewood up against his left hip, a tired look over the yellowed tusks to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, body turned, the firewood bundle at his feet, one stick raised upright beside his right shoulder in both chained hands, the tusks set",
+   "attack": "feet a short pace apart as the ankle chain allows, the firewood bundle at his feet, both chained hands hurling one firewood stick end over end to the right, ending inside the box, the wrist chain taut, the tusks set",
+   "hurt": "hit from the right, rocked back a short step as the ankle chain allows, both chained hands hugging the firewood bundle to his belly, a weary grunt through the yellowed tusks, the wool tunic burst open at the chest, the sleeves torn",
+   "victory": "feet a short pace apart as the ankle chain allows, rolling his stiff neck, both chained hands on the firewood bundle at his hip, a faint tired smile round the tusks",
+   "serious": "feet a short pace apart as the ankle chain allows, one firewood stick held upright before him in both chained hands like a club, the bundle at his feet, a weary frown over the tusks to the right",
+   "leisure": "squatting on his heels as the ankle chain allows, the firewood bundle against his hip, both chained hands tugging the faded blue knitted cap down over his ears, eyes closed in comfort, the tusks showing",
+   "rest": {
+    "pose": "sitting on the firewood bundle with his fettered feet together, both chained wrists resting on his knees, the yellowed tusks showing",
+    "a": "head bowed, a long tired breath",
+    "b": "glancing up to the right, a faint tired smile"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "kneeling on one knee as the ankle chain allows, a small fox pelt over his thigh, both chained hands scraping it with a flat stick from the firewood bundle, the tusks set",
+    "a": "the flat stick pressed to the fox pelt at the top of his thigh, the firewood bundle at his side",
+    "b": "the flat stick drawn down the fox pelt to his knee, the firewood bundle at his side"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, both chained hands holding the bundle of firewood against his left hip, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, both chained hands holding the bundle of firewood against his left hip, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "weathered khaki-green orc skin, short grey-streaked hair, a grizzled grey beard, tired squinting brown eyes, two yellowed tusks, deep lines, a mature older face",
+   "body_note": "thick khaki-green arms and a round belly",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "jaded cynic",
+   "before": "trapped furs on the cold frontier and sold them to the men who later sold him",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Artistry",
+  "name": "Orc court-poet thrall",
+  "body": "a lean, broad hunk build: a broad chest, cut abs, a narrow waist, emerald-green chest and abs bare",
+  "face": "smooth deep emerald-green orc skin, long black hair tied neatly at the nape, a trim pointed beard, proud dark eyes, a straight nose, two neat ivory tusks, a mature face",
+  "details": "a wine-red velvet ribbon tied in his hair, kept from his old life",
+  "clothes": "short faded oatmeal trousers to mid-thigh on a knotted cloth belt, his chest bare, bare feet; restraints: his wrists bound in front with rope, and a riveted iron collar with a short length of chain hanging from its side, loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a scroll of his own poems",
+  "colors": [
+   "oatmeal",
+   "cloth grey",
+   "wine red"
+  ],
+  "personality": "refined, offended, proud",
+  "expression": "an aloof, offended look, the chin raised",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "middle",
+  "splash": "striding a step to the side mid-declamation, both rope-bound hands thrusting the unrolled scroll of his poems up before him, the pages covered in abstract ink strokes, chin lifted, an aloof offended look at the viewer past his ivory tusks",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile under the trim beard",
+   "serious": "an icy, outraged glare down the straight nose",
+   "shocked": "affronted: the dark eyes popped round and white, the beard bristling, a puff of steam from each ear"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on one hip, the rolled scroll of poems held in both rope-bound hands at his waist, tapping it impatiently, chin raised, a cold look past the tusks to the right",
+   "windup": "knees close together, body turned, the rolled scroll drawn back upright beside his right shoulder in both rope-bound hands, the short trousers hanging straight, the nostrils flared above the tusks",
+   "attack": "feet apart with the front knee bent, a sharp backhand swat of the rolled scroll out to the right at full reach in both rope-bound hands, ending inside the box, the tusks bared",
+   "hurt": "hit from the right, staggered back a step, feet apart, both rope-bound hands clutching the scroll to his chest, a grimace through gritted tusks, the wine-red ribbon torn loose, the trouser legs torn at the hem",
+   "victory": "feet together, both rope-bound hands holding the unrolled scroll up at chin height as he reads a triumphant last line aloud, eyes half shut in self-admiration, the ivory tusks showing",
+   "serious": "feet apart, back straight, both rope-bound hands holding the rolled scroll upright before his chest like a sceptre, an icy glare past the tusks to the right",
+   "leisure": "feet crossed at the ankles, leaning on one hip, both rope-bound hands holding the scroll open, silently mouthing his own verses with his eyes closed in rapture, the tusks showing",
+   "rest": {
+    "pose": "sitting very upright in seiza, the knees together, the rolled scroll across his thighs under both rope-bound hands, the ivory tusks showing",
+    "a": "eyes shut, nose in the air",
+    "b": "a disdainful sniff, one eye opened to the right"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "reciting for the hall, feet apart, both rope-bound hands holding the scroll open at chest height, then sweeping it out to the right, the tusks bared in a ringing line",
+    "a": "the scroll open before his chest in both bound hands, mouth open mid-verse",
+    "b": "the rolled scroll swept out to the right in both bound hands, head thrown back on a ringing line"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, both rope-bound hands holding the rolled scroll at his waist, the short chain swinging, chin raised, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, both rope-bound hands holding the rolled scroll at his waist, the short chain swinging, chin raised, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "smooth deep emerald-green orc skin, long black hair tied neatly at the nape, a trim pointed beard, proud dark eyes, a straight nose, two neat ivory tusks, a mature face",
+   "body_note": "emerald-green chest and abs bare",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "gentleman",
+   "before": "recited epic poems at a warlord's court in a velvet coat",
+   "rags_cut": "bare",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "plain"
+   }
+  }
+ },
+ "negotiation": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 189,
+  "skill": "Negotiation",
+  "name": "Orc truce-envoy thrall",
+  "body": "a lean, broad hunk build: a broad chest, a narrow waist, long legs, sage-green broad shoulders and arms",
+  "face": "soft sage-green orc skin, long straight white-streaked black hair worn loose, clean-shaven, calm half-lidded grey eyes, two small tusks, a mature face, a heavy square jaw, fine lines at the eyes",
+  "details": "a pale lilac cloth band round one wrist, kept from his old life",
+  "clothes": "a long-sleeved faded bone tunic ending at the waist, belted snug, snug, close-fitting ash trousers to the ankle whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched over the thighs, bare feet; restraints: a rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a closed ledger and a reed pen",
+  "colors": [
+   "bone",
+   "ash",
+   "lilac"
+  ],
+  "personality": "calm, certain, untroubled",
+  "expression": "a calm, peaceful half-smile",
+  "persona": "Serene",
+  "temperament": "Serene",
+  "weight": "light",
+  "splash": "hips square to the viewer, legs apart, the upper body in a slow graceful twist, the ledger open on one forearm, the reed pen swept out to the side as if sealing a truce, a calm peaceful half-smile round the tusks",
+  "faces": {
+   "neutral": "a calm face, the grey eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look, the square jaw set",
+   "shocked": "the calm grey eyes opened wide, the brows shot up, the mouth a small round \"o\""
+  },
+  "sheet": {
+   "idle": "feet apart, swaying gently, the closed ledger held against his chest in his left arm, the reed pen twirling slowly in his right fingers, a calm look past the small tusks to the right",
+   "windup": "feet apart, body turned, the closed ledger drawn back upright against his left shoulder in both hands, the reed pen tucked in his belt, calm eyes above the tusks",
+   "attack": "feet apart with the front knee bent, the closed ledger swung out to the right in both hands in a flat calm sweep at full reach, ending inside the box, the reed pen tucked in his belt, the tusks set",
+   "hurt": "hit from the right, swaying back a step with the feet apart, both arms hugging the ledger to his chest, a grimace through gritted tusks, the tunic burst open at the chest, the trousers torn at the knees",
+   "victory": "feet together, the ledger tucked under one arm, both hands pressed together round the reed pen before his chest in a calm bow of the head, a warm gentle smile round the tusks",
+   "serious": "feet apart, the ledger held open before him on one forearm, the blank page under the poised reed pen, a quiet grave look past the tusks to the right",
+   "leisure": "feet apart, eyes closed, the closed ledger held to his chest, breathing in slowly with his face tilted up to the sun, a peaceful smile round the small tusks",
+   "rest": {
+    "pose": "sitting cross-legged, the closed ledger on one knee, the reed pen in his hand, the small tusks showing",
+    "a": "eyes closed in calm meditation",
+    "b": "one slow breath out, a faint smile"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "drawing up a contract, feet apart, writing abstract ink strokes in the ledger held open on his left forearm with the reed pen, the tusks showing in a calm smile",
+    "a": "the reed pen writing abstract strokes across the ledger page",
+    "b": "the ledger closed and tapped once with the reed pen, a calm nod"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the closed ledger against his chest in his left arm, the reed pen in his right hand, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the closed ledger against his chest in his left arm, the reed pen in his right hand, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "soft sage-green orc skin, long straight white-streaked black hair worn loose, clean-shaven, calm half-lidded grey eyes, two small tusks, a mature face",
+   "body_note": "sage-green broad shoulders and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "zealot",
+   "before": "carried truce offers between warring clans and believed every one of them would hold",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "leadership": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 193,
+  "skill": "Leadership",
+  "name": "Orc river-raider captain thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, thick legs, massive dark sea-green chest and arms",
+  "face": "dark sea-green orc skin, a short spiky black mohawk, dark stubble, fierce red-brown eyes, a broken nose, two big tusks, a mature face",
+  "details": "a crimson bandana tied round one bicep, kept from his old life",
+  "clothes": "a snug sleeveless dun shirt, snug grey breeches on a knotted cloth belt, bare feet; restraints: a broad, heavy rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a heavy sack of grain on one shoulder",
+  "colors": [
+   "dun",
+   "grey",
+   "crimson"
+  ],
+  "personality": "cocky, rebellious, hates his collar",
+  "expression": "an angry, defiant glare, the lip curled off one tusk",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "light",
+  "splash": "mid-stride to the side, heaving the heavy grain sack off his shoulder as if to hurl it, body twisted back, the lip curled off one big tusk in an angry defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the lip curled off a tusk",
+   "happy": "a mocking, cocky sneer off one tusk, never friendly",
+   "serious": "a furious snarl, the tusks bared",
+   "shocked": "startled outrage: the red-brown eyes wide, the brows furious, the mohawk bristling"
+  },
+  "sheet": {
+   "idle": "feet planted apart, leaning forward, the heavy grain sack on his right shoulder under one fist, the top of the sack no higher than his head, glaring past his tusks to the right",
+   "windup": "feet apart, knees bent, the grain sack swung down across his body to his left hip in both fists, the tusks bared",
+   "attack": "feet planted wide with the front knee bent, a full-body shoulder charge to the right behind the grain sack held before him, the sack slammed out at full reach and ending inside the box, the tusks bared",
+   "hurt": "hit from the right, rocked back a step, feet apart, both arms hugging the grain sack to his chest, a snarl through the tusks, the snug shirt burst open on his chest, the breeches torn at the knees",
+   "victory": "feet apart, the grain sack dropped at his feet with one foot planted on it, one fist shaken at head height, roaring a mocking laugh through his big tusks",
+   "serious": "feet planted wide, the grain sack stood upright against his leg, both fists clenched before his chest, a furious tusked snarl to the right",
+   "leisure": "leaning back against the grain sack stood upright behind him, the feet crossed at the ankle, arms folded, eyes shut, humming a rowdy river song with a cocky smirk off one tusk",
+   "rest": {
+    "pose": "sitting on the grain sack with his feet apart, elbows on his knees, the big tusks showing",
+    "a": "glaring to the right, jaw set",
+    "b": "a deep yawn, the tusks bare"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "drill-yard trainer, feet apart, the grain sack on his right shoulder as the load for a carry drill, stamping the beat and barking the count through his tusks",
+    "a": "left foot stamped, mouth wide in a barked count, the grain sack on his shoulder",
+    "b": "right foot stamped, his free fist punched forward at chest height, the grain sack on his shoulder"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the grain sack on his right shoulder under one fist, its top no higher than his head, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the grain sack on his right shoulder under one fist, its top no higher than his head, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "dark sea-green orc skin, a short spiky black mohawk, dark stubble, fierce red-brown eyes, a broken nose, two big tusks, a mature face",
+   "body_note": "massive dark sea-green chest and arms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "bad boy",
+   "before": "led a raiding crew down the river and laughed at every bounty on his head",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "intimidation": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 197,
+  "skill": "Intimidation",
+  "name": "Orc tax-enforcer thrall",
+  "body": "a massive bara build: a huge thick chest, heavy arms, thick legs, massive dark slate-green chest and belly bare",
+  "face": "dark slate-green orc skin, long lank black hair, a heavy black beard, tired cynical dark eyes, two long yellowed tusks, a mature face",
+  "details": "a tarnished silver coin on a cord, kept from his old life",
+  "clothes": "a short undyed loincloth of grey sackcloth on a knotted cloth belt, his chest and thighs bare, bare feet; restraints: his wrists bound in front with rope, and a rawhide cord collar, worn and stained, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a big wooden bucket of stones in one hand",
+  "colors": [
+   "grey sackcloth",
+   "dun belt",
+   "silver"
+  ],
+  "personality": "jaded, sardonic, tired",
+  "expression": "a tired, resigned half-smile, one brow up",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "middle",
+  "splash": "leaning his huge bulk in sideways, legs apart, swinging the wooden bucket of stones up in both rope-bound hands so the stones rattle, a tired resigned half-smile at the viewer with one brow raised over the long yellowed tusks",
+  "faces": {
+   "neutral": "a quiet, tired look, one brow up",
+   "happy": "a faint, tired smile, the tusks showing",
+   "serious": "a weary frown under heavy brows",
+   "shocked": "a tired flinch, the dark eyes jolted wide, the heavy beard bristling"
+  },
+  "sheet": {
+   "idle": "feet apart, shifting his weight, the wooden bucket of stones hanging from both rope-bound hands before his knees, a tired look past the long tusks to the right",
+   "windup": "feet together, body twisted, the bucket of stones swung back across his body to his left hip in both rope-bound hands, the loincloth hanging straight down, a heavy sigh through the tusks",
+   "attack": "feet planted wide with the front knee bent, both rope-bound hands slinging the bucket of stones out to the right, the stones flying out in a spray and ending inside the box, the tusks set",
+   "hurt": "hit from the right, rocked back a step, feet apart, both rope-bound hands hugging the bucket to his belly, a tired grunt through gritted teeth and tusks, the silver coin's cord torn loose, the loincloth whole and its cloth belt still tied",
+   "victory": "feet apart, tipping the bucket of stones out at his feet with both rope-bound hands, a faint tired smile round the tusks and a shrug",
+   "serious": "feet planted wide, the bucket of stones held up before his chest in both rope-bound hands, staring flatly past the tusks to the right with a weary frown",
+   "leisure": "feet apart, the bucket of stones set at his feet, both rope-bound hands lifting the tarnished silver coin on its cord to squint at it, a dry snort through the tusks",
+   "rest": {
+    "pose": "sitting with his legs together, stretched out and crossed at the ankle, the loincloth hanging down, both rope-bound hands resting on the bucket of stones beside his hip, the tusks showing",
+    "a": "head tipped back, eyes shut",
+    "b": "one eye open to the right, a dry half-smile"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "keeping the thrall pens in line, feet apart, rattling the bucket of stones in both rope-bound hands toward the right like a warning, a flat glower over the tusks",
+    "a": "the bucket of stones lifted to his chest in both bound hands and shaken, a flat glower to the right",
+    "b": "the bucket of stones thumped down at his feet, both bound hands on its rim, a weary scowl to the right"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden bucket of stones hanging from both rope-bound hands before his knees, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the wooden bucket of stones hanging from both rope-bound hands before his knees, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "dark slate-green orc skin, long lank black hair, a heavy black beard, tired cynical dark eyes, two long yellowed tusks, a mature face",
+   "body_note": "massive dark slate-green chest and belly bare",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "bishop cynic",
+   "before": "squeezed taxes out of farmers for a lord he despised",
+   "rags_cut": "bare",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "lore": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 197,
+  "skill": "Lore",
+  "name": "Orc law-speaker thrall",
+  "body": "a huge bear build: a broad heavy chest, a huge olive-green belly and arms, thick legs",
+  "face": "deep olive-green orc skin, a bald head, a huge bushy red-brown beard, small steady green eyes, two thick blunt tusks, a mature face",
+  "details": "a carved bone bead painted ochre in his beard, kept from his old life",
+  "clothes": "a long-sleeved knee-length tunic of faded ash wool belted with a cloth strip, rough foot wraps; restraints: a single plain iron cuff at one ankle, dark and worn",
+  "gear": "a ledger and a quill",
+  "colors": [
+   "ash wool",
+   "foot-wrap tan",
+   "ochre"
+  ],
+  "personality": "patient, steady, enduring",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "mid-recitation, one heavy foot stamped forward, the ledger held open high in his left hand, the quill jabbed out to the side to mark the point, a calm steady look at the viewer over the bushy beard and blunt tusks",
+  "faces": {
+   "neutral": "a calm, steady look in the bushy beard",
+   "happy": "a slow, quiet smile in the big red-brown beard",
+   "serious": "a hard, level stare, the jaw set under the beard",
+   "shocked": "the small green eyes wide, the bushy brows shot up, a sweat drop on the bald head"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking gently on his heels, the closed ledger held against his belly in his left arm, the quill in his right hand, a calm steady look past the blunt tusks to the right",
+   "windup": "feet apart, body turned, the closed ledger raised upright beside his right shoulder in both hands, the quill held between his teeth and tusks",
+   "attack": "feet planted wide with the front knee bent, the heavy closed ledger slammed out to the right at full reach in both hands like a judge's gavel, ending inside the box, the quill between his teeth and tusks",
+   "hurt": "hit from the right, rocked back a step, feet apart, both arms hugging the ledger to his belly, a grunt through gritted tusks, the wool tunic burst open at the chest, the sleeves torn",
+   "victory": "feet apart, the ledger snapped shut against his belly in his left arm, the quill raised at head height in his right, a slow quiet satisfied smile round the tusks and a nod",
+   "serious": "feet planted wide, the ledger held open before him in one hand, the quill pointed out to the right as he speaks a verdict, a hard level stare over the tusks",
+   "leisure": "feet apart, the ledger under one arm, combing his huge bushy beard with his fingers round the ochre bead, eyes half shut, content, the tusks showing",
+   "rest": {
+    "pose": "sitting on the ground leaning back on both hands, legs stretched out, the closed ledger on his belly, the blunt tusks showing",
+    "a": "eyes shut, the belly rising and falling",
+    "b": "a deep rumbling yawn"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "keeping the company records, feet apart, the ledger held open on his left forearm, writing abstract ink strokes on its page with the quill, the tusks showing",
+    "a": "the quill set to the ledger page, mouth moving",
+    "b": "the quill lifted, the ledger page checked at arm's length, a slow nod"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the closed ledger held against his belly in his left arm, the quill in his right hand, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the closed ledger held against his belly in his left arm, the quill in his right hand, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "deep olive-green orc skin, a bald head, a huge bushy red-brown beard, small steady green eyes, two thick blunt tusks, a mature face",
+   "body_note": "huge olive-green belly and arms",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "stoic warrior",
+   "before": "recited his clan's laws from memory at every moot for thirty years",
+   "rags_cut": "covered",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 195,
+  "skill": "Smithing",
+  "name": "Orc horseshoe-smith thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, massive moss-green chest and arms, sweat-sheened, thick legs",
+  "face": "warm moss-green orc skin, short black hair with grey at the temples, a thick black beard, kind steady dark eyes, a broad nose, two short tusks, a mature face",
+  "details": "a cornflower-blue cloth band round his brow, kept from his old life",
+  "clothes": "an open sleeveless shirt of scorched oatmeal linen, knee-length soot-grey trousers on a cloth belt, a scorched cloth strip round one forearm, bare feet; no restraints",
+  "gear": "a pair of iron tongs",
+  "colors": [
+   "oatmeal",
+   "soot grey",
+   "cornflower"
+  ],
+  "personality": "fatherly, steady, quietly strong",
+  "expression": "a calm, steady look, tired and kind",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "none",
+  "splash": "feet planted wide and body turned at the waist, swinging the iron tongs round with a glowing horseshoe in their jaws, sweat shining on his chest, a calm, steady, kind look at the viewer round his short tusks",
+  "faces": {
+   "neutral": "a calm, steady look, tired and kind",
+   "happy": "a slow, quiet, fatherly smile in the thick beard",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the kind eyes wide, the brows up, a sweat drop down his temple"
+  },
+  "sheet": {
+   "idle": "feet apart, rolling one shoulder, the iron tongs held upright in his right fist, the other forearm wiping his brow with the scorched cloth, a steady look past his tusks to the right",
+   "windup": "feet apart, body turned, the iron tongs drawn up upright beside his right shoulder in both fists, the jaws open, eyes narrowed above the tusks",
+   "attack": "feet planted wide with the front knee bent, the iron tongs snapped out to the right at full reach, flinging a glowing red horseshoe spinning out in a trail of sparks and ending inside the box, the tusks set",
+   "hurt": "hit from the right, rocked back a step, feet apart, both fists holding the iron tongs up to guard, a grunt through gritted tusks, the open shirt torn from his chest, the trousers torn at the knees",
+   "victory": "feet apart, a finished horseshoe held up in the iron tongs at head height to check it, the other fist on his hip, a slow quiet fatherly smile round the tusks",
+   "serious": "feet planted wide, the iron tongs held upright before his chest in both fists, the jaws open, a hard level stare past the tusks to the right",
+   "leisure": "feet apart, the iron tongs tucked under one arm, bending one nail into a little ring between his big fingers for his sons, smiling softly at it round the tusks",
+   "rest": {
+    "pose": "sitting on the ground with one knee up and a forearm draped over it, the iron tongs leaning upright against his shoulder, the short tusks showing",
+    "a": "drinking from one tin cup",
+    "b": "the cup lowered, eyes shut, a long tired breath"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "feet apart, quenching, a glowing horseshoe held in the iron tongs over one small water bucket at his feet, the tusks showing",
+    "a": "the glowing horseshoe held up in the iron tongs over the small bucket",
+    "b": "the horseshoe plunged in the iron tongs into the small bucket, steam hissing up"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the iron tongs held in his right fist at his side, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the iron tongs held in his right fist at his side, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "warm moss-green orc skin, short black hair with grey at the temples, a thick black beard, kind steady dark eyes, a broad nose, two short tusks, a mature face",
+   "body_note": "massive moss-green chest and arms, sweat-sheened",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "daddy",
+   "before": "shod horses for a whole valley and raised four sons at the forge",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 192,
+  "skill": "Roguery",
+  "name": "Orc dock-thief thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, thick legs, massive lime-green arms and shoulders",
+  "face": "bright lime-green orc skin, a tangle of short black curls, a scruffy short beard, cheeky green eyes, two short tusks, a mature face",
+  "details": "a teal sailor's kerchief knotted round his wrist, kept from his old life",
+  "clothes": "a long-sleeved faded dun tunic ending at the waist, belted snug, snug, close-fitting grey trousers to the ankle whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched over the thighs, bare feet; no restraints",
+  "gear": "a twig broom",
+  "colors": [
+   "dun",
+   "grey",
+   "teal"
+  ],
+  "personality": "cheerful, cheeky, irrepressible",
+  "expression": "a big, bright, gap-toothed grin",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "in a cheeky jig with the legs apart and hips square to the viewer, twirling the twig broom at his side in one hand like a dance partner, the other hand flung out, a big gap-toothed grin round his tusks",
+  "faces": {
+   "neutral": "an easy, cheeky grin",
+   "happy": "a big laughing gap-toothed grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek scowl, trying to be serious",
+   "shocked": "a round-mouthed \"oh\", the green eyes turned to big white dots"
+  },
+  "sheet": {
+   "idle": "feet apart, bobbing on his toes, the twig broom leaning upright against his shoulder, both hands drumming on the handle, a cheeky grin round the tusks to the right",
+   "windup": "feet apart, body twisted, the twig broom drawn up upright beside his right shoulder in both hands like a bat, the tongue poking out the corner of his mouth past one tusk",
+   "attack": "feet planted wide with the front knee bent, a huge sweeping swat of the twig broom out to the right at full reach, a cloud of dust and twigs flying out and ending inside the box, the tusks bared in a grin",
+   "hurt": "hit from the right, rocked back a step, feet apart, both hands clutching the twig broom to his chest, a grunt through gritted tusks, the tunic burst open at the chest, the trousers torn at the knees",
+   "victory": "a happy hop with both feet together, the twig broom held up at head height in one hand, the other hand in a thumbs-up, a big laughing grin round the tusks",
+   "serious": "feet apart, the twig broom held upright before him in both hands like a sentry's pike, cheeks puffed round the tusks, trying to look serious to the right",
+   "leisure": "feet apart, the twig broom leaning upright against his shoulder, juggling three small apples at chest height, grinning round the tusks",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the twig broom leaning upright against his shoulder, the short tusks showing",
+    "a": "biting into one pinched pear",
+    "b": "chewing, a happy hum, eyes shut"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "salon courtier, feet apart, sweeping the salon floor in a gallant waltz step with the twig broom held like a dance partner, grinning round the tusks",
+    "a": "the twig broom swept across the floor in a waltz glide, chin up",
+    "b": "a deep courtly bow over the twig broom, one hand to his chest, grinning"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the twig broom leaning upright against his right shoulder, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the twig broom leaning upright against his right shoulder, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "bright lime-green orc skin, a tangle of short black curls, a scruffy short beard, cheeky green eyes, two short tusks, a mature face",
+   "body_note": "massive lime-green arms and shoulders",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "pinched cargo off the docks and grinned his way out of every arrest but the last",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Animal Handling",
+  "name": "Orc horse-breeder thrall",
+  "body": "a lean, broad hunk build: a broad chest, cut abs, a narrow waist, light jade-green chest bare under the open shirt",
+  "face": "smooth light jade-green orc skin, long wavy chestnut hair swept back, a neat thin moustache, vain half-lidded hazel eyes with long lashes, two small polished tusks, a mature handsome face, a heavy square jaw, fine lines at the eyes",
+  "details": "a peacock-blue silk ribbon tied in his hair, kept from his old life",
+  "clothes": "an open shirt of faded bone linen hanging off his chest, knee-length grey breeches, bare feet; restraints: a rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a horse brush in one hand",
+  "colors": [
+   "bone",
+   "grey",
+   "peacock blue"
+  ],
+  "personality": "vain, preening, offended by dirt",
+  "expression": "a haughty, offended look down his nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "tossing back his long chestnut hair mid-turn, the horse brush swept up in one hand as if brushing a mane, the other hand on his hip, a haughty offended look down his nose at the viewer past his polished tusks",
+  "faces": {
+   "neutral": "an aloof, offended look, the long lashes lowered",
+   "happy": "a thin, superior, self-admiring smile",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the hazel eyes wide, the square jaw dropped, the moustache aquiver"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the horse brush in his right hand flicking a speck of dust off his breeches, chin raised, a cold look past the tusks to the right",
+   "windup": "feet apart, body turned, the horse brush drawn back upright beside his right shoulder, his nose wrinkled in disgust above the tusks",
+   "attack": "feet apart with the front knee bent, a disdainful backhand fling of the horse brush to the right, the brush spinning out and ending inside the box trailing loose horsehair, the tusks bared",
+   "hurt": "hit from the right, staggered back a step, feet apart, both hands clutching the horse brush to his chest, a grimace through gritted tusks, the open shirt torn half off his chest, the breeches torn at the knees",
+   "victory": "feet together, chin raised, brushing his own long chestnut hair with the horse brush, admiring himself, a thin superior smile round the tusks",
+   "serious": "feet apart, the horse brush held up before his chest like a fencer's guard, an icy outraged glare past the tusks to the right",
+   "leisure": "feet apart, the horse brush tucked under one arm, retying the peacock-blue silk ribbon in his hair with both hands, chin raised, eyes half-lidded, the tusks showing",
+   "rest": {
+    "pose": "sitting sideways with his legs folded to one side, the horse brush in his lap, his back very straight, the polished tusks showing",
+    "a": "picking a bit of straw off his breeches with a grimace",
+    "b": "a weary sigh, the eyes rolled"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "grooming at the pasture, bent at the waist with the feet apart, brushing a knee-high woolly lamb at his feet with the horse brush, his nose wrinkled above the tusks",
+    "a": "the horse brush stroking down the knee-high lamb's back at his feet",
+    "b": "the horse brush lifted, picking wool from its bristles, the knee-high lamb at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the horse brush in his right hand, the free arm swinging, chin raised, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the horse brush in his right hand, the free arm swinging, chin raised, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "smooth light jade-green orc skin, long wavy chestnut hair swept back, a neat thin moustache, vain half-lidded hazel eyes with long lashes, two small polished tusks, a mature handsome face",
+   "body_note": "light jade-green chest bare under the open shirt",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "narcissist",
+   "before": "bred show horses for warlords and admired himself in every polished bridle",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "doctor": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 189,
+  "skill": "Doctor",
+  "name": "Orc village bonesetter thrall",
+  "body": "a lean, broad hunk build: a broad chest, cut abs, a narrow waist, yellow-green broad chest and arms bare",
+  "face": "warm yellow-green orc skin, short tidy black hair greying at the temples, a short black beard, gentle brown eyes with deep laugh lines, a broad nose, two thick blunt tusks, a mature face",
+  "details": "a small ivory-white bone bead on a cord, kept from his old life",
+  "clothes": "short faded ash trousers to mid-thigh on a knotted cloth belt, his chest bare, a cloth bag of bandages at one hip, bare feet; restraints: a single plain iron cuff at his right ankle, dull and worn",
+  "gear": "a roll of clean bandages",
+  "colors": [
+   "ash",
+   "dun belt",
+   "ivory"
+  ],
+  "personality": "gentle, soft-spoken, eager to help",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "light",
+  "splash": "hurrying a step to the side, leaning forward, the roll of clean bandages unspooling from his hands in a long white streamer, a soft eager-to-please smile at the viewer round his blunt tusks",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin, the laugh lines deep",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking hard, the mouth a wobbly squiggle, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking on his toes, the roll of clean bandages held in both hands at his chest, a soft eager smile round the blunt tusks to the right",
+   "windup": "knees close together, body turned, the bandage roll drawn back beside his right shoulder, the loose end trailing, the short trousers hanging straight, cheeks puffed round the tusks",
+   "attack": "feet apart with the front knee bent, the bandage roll flung out to the right, unrolling in a long white streamer that ends inside the box, the tusks set",
+   "hurt": "hit from the right, rocked back a step, feet apart, both hands hugging the bandage roll to his chest, a grunt through gritted tusks, the bead cord and the bag strap torn, the short trouser hems torn",
+   "victory": "feet apart, holding up one neatly tied bandage knot at chest height in both hands, beaming round the blunt tusks with the eyes squeezed shut",
+   "serious": "feet planted wide, the bandage roll held out before him in both hands, trying to look stern with a puzzled frown over the tusks to the right",
+   "leisure": "feet apart, the bandage roll tucked under one arm, wrapping a strip of bandage round one bent flower stalk to splint it, smiling at it round his tusks",
+   "rest": {
+    "pose": "sitting in seiza with the knees together, the roll of bandages in his lap, the blunt tusks showing",
+    "a": "eating one boiled egg",
+    "b": "chewing slowly, a soft happy smile"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, winding a long strip of clean bandage onto the roll in both hands at his chest, the tusks showing in a careful smile",
+    "a": "the bandage strip winding onto the roll at his chest",
+    "b": "the finished roll dropped into the cloth bag at his hip, a proud nod"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the roll of clean bandages held in both hands at his chest, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the roll of clean bandages held in both hands at his chest, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "warm yellow-green orc skin, short tidy black hair greying at the temples, a short black beard, gentle brown eyes with deep laugh lines, a broad nose, two thick blunt tusks, a mature face",
+   "body_note": "yellow-green broad chest and arms bare",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "gentle giant",
+   "before": "set broken bones for a village and never charged the poor",
+   "rags_cut": "bare",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 196,
+  "skill": "Alchemy",
+  "name": "Orc brewhouse thrall",
+  "body": "a huge bear build: a broad heavy chest, a huge tan-green belly and thick arms bare, thick legs",
+  "face": "warm tan-green orc skin, short messy black hair, a thick black beard, earnest brown eyes, round cheeks, two short tusks, a mature face",
+  "details": "a jet-black stone earring, kept from his old life",
+  "clothes": "a short undyed loincloth of oatmeal cloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tied snug at the hips, his chest bare, bare feet; no restraints",
+  "gear": "a glass flask of bubbling green brew",
+  "colors": [
+   "oatmeal",
+   "belt grey",
+   "jet black"
+  ],
+  "personality": "earnest, keen, diligent",
+  "expression": "a focused, satisfied look",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "hips square to the viewer, legs apart, leaning back mid-step, swirling the glass flask of bubbling green brew up to the light in one hand, green foam spilling over its lip, a focused satisfied look round his tusks",
+  "faces": {
+   "neutral": "an earnest, attentive look",
+   "happy": "a proud, honest grin in the thick beard",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes popped wide, the thick beard frizzed out, a puff of green smoke on his face"
+  },
+  "sheet": {
+   "idle": "feet apart, the flask of bubbling green brew held up at chest height in his right hand and gently swirled, the left fist on his hip, a keen look past the tusks to the right",
+   "windup": "feet together, body turned, the flask of bubbling green brew drawn back beside his right ear, thumb on the cork, the loincloth hanging straight down, eyes narrowed above the tusks",
+   "attack": "feet planted wide with the front knee bent, an overarm lob of the flask of bubbling green brew to the right, the flask smashing in a big green fizzing splash inside the box, the tusks bared",
+   "hurt": "hit from the right, rocked back a step, feet apart, both arms hugging the flask of brew to his belly, a grunt through gritted tusks, green foam spattered on his chest, the loincloth whole and still tied snug",
+   "victory": "feet apart, the flask of brew held up at head height, a big thumbs-up with the other hand, a proud honest grin round the tusks",
+   "serious": "feet apart, leaning in, the flask held up before one eye to check the colour, a focused frown over the tusks to the right",
+   "leisure": "feet apart, the flask in one hand, sniffing one small sprig of hops held to his nose with his eyes closed, a blissful smile round the tusks",
+   "rest": {
+    "pose": "sitting with his legs together, stretched out and crossed at the ankle, the loincloth hanging down, the flask in his lap, the short tusks showing",
+    "a": "sipping from one wooden mug of ale",
+    "b": "the mug lowered, a foam moustache, a happy sigh"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, bent forward, swirling the flask of brew over the flame of one small burner at his feet, the tusks showing in concentration",
+    "a": "the flask swirled over the small burner at his feet, the brew pale",
+    "b": "the flask lifted from the small burner, the brew bubbling bright green, a satisfied nod"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the flask of bubbling green brew held in his right hand at chest height, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the flask of bubbling green brew held in his right hand at chest height, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-man/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "warm tan-green orc skin, short messy black hair, a thick black beard, earnest brown eyes, round cheeks, two short tusks, a mature face",
+   "body_note": "huge tan-green belly and thick arms bare",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "earnest rookie",
+   "before": "brewed ale and tonics in a roadside brewhouse and wrote down every recipe",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ }
+}

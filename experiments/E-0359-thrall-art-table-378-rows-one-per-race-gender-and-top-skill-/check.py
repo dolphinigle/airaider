@@ -100,21 +100,26 @@ for t in want:
                 if 'snapped' in pc and not re.search(r'snapped|broken', rs, re.I): p.append(f'{k}: dealt broken chain missing')
             if w == 'light' and re.search(r'\bchains?\b|\blinks?\b', rs, re.I): p.append(f'{k}: light restraints carry no chain')
             if isinstance(col, dict):
-                if not re.search(r'collar', rs, re.I): p.append(f'{k}: dealt collar missing')
+                if not re.search(r'\bcollar\b', rs, re.I): p.append(f'{k}: dealt collar missing')
                 if not re.search(r'loose and low', rs, re.I) or not re.search(r'clear space at (his|her) throat', rs, re.I): p.append(f'{k}: the collar hangs "loose and low" on the collarbones "with clear space at his/her throat" (D-0863)')
                 if col['material'] == 'hide' and not re.search(r'rawhide|hide', rs, re.I): p.append(f'{k}: hide collar should say rawhide')
                 if col['front'] == 'plain' and not re.search(r'front smooth and plain all the way round', rs, re.I): p.append(f'{k}: a plain collar says "its front smooth and plain all the way round" (D-0865: the model adds rings)')
                 if col['front'] == 'ring' and not re.search(r'\bring\b', rs, re.I): p.append(f'{k}: dealt front ring missing')
                 if col['chain'] == 'broken' and not re.search(r'broken|snapped', rs, re.I): p.append(f'{k}: dealt broken collar chain missing')
                 if col['chain'] == 'hanging' and not re.search(r'chain', rs, re.I): p.append(f'{k}: dealt collar chain missing')
-            elif re.search(r'collar', rs, re.I): p.append(f'{k}: a collar not in the deal')
+            elif re.search(r'\bcollar\b', rs, re.I): p.append(f'{k}: a collar not in the deal')
             if re.search(r'\b(throat|neck)\b', rs.replace('clear space at his throat', '').replace('clear space at her throat', ''), re.I) and not re.search(r'neck-to-ankle', rs): p.append(f'{k}: restraints name the throat or neck beyond the clear-space phrase')
         # D-0862: a new character, not the merc on the same slot
-        m = merc[t].get(r.get('key'))
-        if m:
-            a, b = words(r.get('look')), words(m.get('look') or m.get('clothing'))
-            if a and b and len(a & b) / len(a | b) > .45: p.append(f'{k}: look too close to the merc on the same key ({len(a & b)} shared words)')
-            if (r.get('name') or '').replace(' thrall', '') == m['name']: p.append(f'{k}: same name as the merc')
+        # against every merc of the table, not only the one on this key (E-0359 women's critic: 25 copies of other slots' mercs)
+        # distinctive words only: words in more than a fifth of the table's merc looks are the race's formula, not the person
+        df = collections.Counter(w for m in merc[t].values() for w in words(m.get('look') or m.get('clothing')))
+        common = {w for w, n in df.items() if n > len(merc[t]) / 5}
+        a = words(r.get('look')) - common
+        for mk, m in merc[t].items():
+            b = words(m.get('look') or m.get('clothing')) - common
+            if a and b and len(a & b) >= 5 and len(a & b) / len(a | b) > .4: p.append(f'{k}: look too close to the merc {mk} ({len(a & b)} shared words)')
+            role = lambda n: set(n.lower().replace(' thrall', '').split()[1:])
+            if role(r.get('name') or '') and role(r.get('name') or '') == role(m['name']): p.append(f'{k}: same role as the merc {mk} ("{m["name"]}")')
     for x in ['name', 'keepsake', 'job_piece', 'before']:
         c = collections.Counter((r.get(x) or '').lower() for r in rows)
         for v, n in c.items():
