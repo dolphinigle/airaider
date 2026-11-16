@@ -1,6 +1,6 @@
 // D-0405: the Training Ground's trainer slots and student places (design/training.md "Trainer rows and student places").
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {

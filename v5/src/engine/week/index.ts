@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, decayWeek, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, forgeOpen, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, forgeNote, forgeOpen, forgeWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -69,7 +69,8 @@ export function projectHome(s: GameState): HomeProjection {
   liftDims(projected, away);
   const ranEff: Record<string, number> = {};
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
-  const treatment = runHomeWork(projected, away, ev).reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
+  const lines = runHomeWork(projected, away, ev), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
+  forgeWeek(projected, lines, ev); // D-0802: the Forge's relic, its gold paid (the copy's own dice stream: nothing reaches s)
   recountPrestige(projected, ev);
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
@@ -138,7 +139,7 @@ export function prestigeBreakdown(s: GameState) {
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
 const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge (Smithy)', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -242,6 +243,12 @@ function prepareWeek(s: GameState, c: GameState, away: string[]): void {
   if (away.length) {
     c.quest.run!.foreseen = s.quest.run!.foreseen;
     resolveWeek(c, away, []);
+    // D-0720, D-0802: the copy's Forge made this week's relic: its AI call is asked now, so the real week's relic is written by the report
+    const f = c.report?.forged, r = f && c.roster.relics.find(x => x.id === f.relic);
+    if (r) {
+      s.roster.forgeAhead = { relic: r.id, name: r.name, text: r.text };
+      s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${r.id}` && !s.ai.requests.some(x => x.id === q.id)));
+    }
   }
   const mark = prepMark(c), ev: GameEvent[] = [];
   syncWorn(c);
@@ -272,6 +279,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
+  const ev3 = ev.length, forgeLines = forgeWeek(s, work, ev); // 3c. D-0802: the Forge makes its relic from this week's work (its own dice stream)
+  const forged = ev.slice(ev3).find((e): e is Extract<GameEvent, { t: 'forge' }> => e.t === 'forge');
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
@@ -304,7 +313,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
     skillUps,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    forged: forged ? { relic: forged.relic, expected: forged.expected, work: forged.work, need: forged.need, gold: forged.gold, by: forged.by } : null, // D-0802: the relic the Forge made, for the reveal
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -387,11 +397,12 @@ function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const lessons = lessonNote(s);
-  const hunger = hungerPreview(s, expected), cal = calendarView(s), medicine = medicineNote(s), unmet = unmetText(expected.unmet);
+  const hunger = hungerPreview(s, expected), cal = calendarView(s), medicine = medicineNote(s), unmet = unmetText(expected.unmet), forge = forgeNote(s);
   const notes = [
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
     ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
     ...(medicine ? [medicine] : []),
+    ...(forge ? [forge] : []),
     ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),
@@ -399,7 +410,7 @@ function endChoice(s: GameState): Choice {
     ...(short.length || unmet ? [[short.length ? `SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; ')] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, medicine, forecast: cal.forecast } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, medicine, forecast: cal.forecast, forge } };
 }
 
 export interface HungerLine { unit: string; name: string; need: LeaveNeed; streak: number; leaving: boolean; shortNow: boolean; text: string }

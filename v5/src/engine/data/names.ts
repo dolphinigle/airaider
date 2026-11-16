@@ -144,11 +144,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Patterns: 'Patterns', Fulling: 'Fulling', 'Steel Needles': 'Steel Needles' },
   },
   Smithy: {
-    icon: '⚒️', role: 'Smiths forge iron, steel and tools here. Its Relic Forge upgrade turns Materials into relics.', build: 'An anvil and a fire.', gold: 'Hotter Forge', verb: 'forges',
-    steps: [s('Forge', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Forge', 'Steel that sings when struck.')],
-    // D-0798, D-0799: the card names the relic forge, an upgrade the Smithy offers from the start
-    card: 'Relic Forge upgrade: Materials become relics · metal from Foundry', items: { 'Relic forge': 'Relic Forge', 'Coal Fire': 'Coal Fire', Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
-    specials: { 'Relic forge': 'opens the relic forge: Materials become relics' },
+    icon: '⚒️', role: 'Smiths make iron, steel and tools here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
+    steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
+    card: 'Metal from Foundry', items: { 'Coal Fire': 'Coal Fire', Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
@@ -233,6 +231,13 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Drill Yard', 'Lines painted in the dust.'), s('Fencing School', 'Masters with long memories.'), s('War Academy', 'Veterans teach the next war.')],
     card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
     specials: { 'Student place 2': '+1 student place' },
+  },
+  // D-0802, D-0803: the Forge holds every craft (a smith, a tailor, a cook, a scholar works there by the ordered Type); no toggles:
+  // one named upgrade a tier, bought for good
+  Forge: {
+    icon: '🔨', gold: 'Steadier Hands', role: 'One Forger turns a Material into a relic as the week ends, by the craft the relic Type needs.', build: 'A long bench, a hearth and good light.',
+    steps: [s('Workroom', 'Tools of every trade on the walls.'), s('Atelier', 'Apprentices hand over what is needed.'), s('Masterworks', 'Patrons come to watch the work.')],
+    card: 'Relics from Materials · one Forger', items: { "Master's Bench": "Master's Bench", 'Pattern Library': 'Pattern Library', 'Grand Atelier': 'Grand Atelier' },
   },
   'Contracts Office': {
     icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',

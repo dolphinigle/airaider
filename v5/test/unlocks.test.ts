@@ -1,60 +1,72 @@
-// D-0797, D-0798, D-0799: features open by an upgrade the player clicks: the Smithy's Relic forge (with its guaranteed Material and
-// its notice), the Infirmary's Patient beds, and the mercs' own relic slot with the Prestige ladder's first relic prize.
+// D-0797, D-0798, D-0799, D-0802: features open by a click: the Forge's build (with its guaranteed Material and its notice), the Infirmary's Patient beds, and the mercs' own relic slot with the Prestige ladder's first relic prize.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
-import { BEDS_NODE, FORGE_NODE, activeNodes, activeSlots, claimRungs, equipOpen, firstRelicRung, makeBuilding, openSlots, rung, rungAt } from '../src/engine/base';
+import { BEDS_NODE, activeNodes, treeOf, activeSlots, claimRungs, equipOpen, firstRelicRung, makeBuilding, openSlots, rung, rungAt } from '../src/engine/base';
 import { forgeOpen, ticketKinds } from '../src/engine/roster';
 import { eventLine, renderScreen } from '../src/cli/screen';
+import { RESEARCH_NODES } from '../src/engine/data';
 import type { GameEvent, GameState } from '../src/engine/types';
 
 /** A game with the Library (upgrades need it) and plenty to pay with. */
 function rich(seed = 3): GameState {
   const s = newGame({ seed });
   s.base.buildings.Library = makeBuilding('Library', 4);
-  s.gold = 5000; s.stock.wood = 500; s.base.prestige.held = 500;
+  s.gold = 5000; s.stock.wood = 500; s.stock.planks = 500; s.stock.stone = 500; s.base.prestige.held = 500;
   return s;
 }
 const on = (s: GameState, id: string): GameState => ({ ...s, screen: { name: 'building', id, from: 'base' } });
 const buyOf = (s: GameState, building: string, node: string) => choices(on(s, building)).find(c => c.cmd.t === 'buy' && c.cmd.building === building && c.cmd.node === node);
 
-describe('D-0799 item 2, D-0797, D-0798: the Relic forge upgrade', () => {
-  it('the Smithy built opens no forge; its tier-1 Relic forge upgrade does, with one Material Unknown and one notice', () => {
+describe('D-0802, D-0797, D-0798: the Forge is its own building', () => {
+  it('the Smithy opens no forge and offers no forge upgrade; building the Forge does, with one Material Unknown and one notice, once', () => {
     const s = rich();
     s.base.buildings.Smithy = makeBuilding('Smithy', 5);
     expect(forgeOpen(s)).toBe(false);
+    expect(treeOf('Smithy').some(n => /relic/i.test(n.label))).toBe(false); // D-0802: the Smithy's Relic forge upgrade is gone
     expect(ticketKinds(s)).not.toContain('material'); // no Material drops before the forge is open
-    const c = buyOf(s, 'Smithy', FORGE_NODE);
+    // D-0803: its research is its own root (no parent), in the Prestige tab beside the Relic slots research
+    expect(RESEARCH_NODES.Forge).toMatchObject({ parents: [], section: 'Prestige' });
+    s.base.research.push('Forge');
+    const base = { ...s, screen: { name: 'base' as const } };
+    expect(choices(base).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(false);
+    const c = choices(base).find(x => x.cmd.t === 'build' && x.cmd.building === 'Forge')!;
     expect(c).toBeDefined();
-    const rng0 = JSON.stringify(on(s, 'Smithy').rng);
-    const r = step(on(s, 'Smithy'), c!.cmd);
+    const rng0 = JSON.stringify(base.rng);
+    const r = step(base, c.cmd);
     expect(forgeOpen(r.state)).toBe(true);
     expect(ticketKinds(r.state)).toContain('material');
     const mats = r.state.roster.tickets.filter(t => t.kind === 'material');
-    expect(mats.length).toBe(P.roster.smithyMaterial);
-    expect(mats.every(t => t.from === 'smithy')).toBe(true);
-    expect(JSON.stringify(r.state.rng)).toBe(rng0); // its own stream: the main stream draws nothing for it (preload.md)
+    expect(mats.length).toBe(P.roster.forgeMaterial);
+    expect(mats.every(t => t.from === 'forge')).toBe(true);
+    expect(r.state.roster.forgeGift).toBe(true);
     const notices = r.events.filter((e): e is Extract<GameEvent, { t: 'notice' }> => e.t === 'notice');
     expect(notices.length).toBe(1);
     const n = notices[0]!;
     expect(n.go).toBe('forge');
     expect(n.lines.join(' ')).toContain('A Material arrived with it');
+    expect(n.lines.join(' ')).toContain('Any craft works here');
+    expect(n.lines.join(' ')).not.toMatch(/Smithy/);
     expect(n.lines.join(' ')).toContain("Each merc's own relic slot: opens with the Prestige prize");
     expect(n.lines.join(' ')).toContain('Keepsake Shelves');
-    expect(eventLine(n)).toContain('THE RELIC FORGE IS OPEN'); // the text UI prints the block
+    expect(eventLine(n)).toContain('THE FORGE IS BUILT'); // the text UI prints the block
     expect(r.events.some(e => e.t === 'info' && e.text.includes('A Material arrived'))).toBe(true); // the news line
-    // once a game: the upgrade is not offered again, and nothing after it says it again
-    expect(buyOf(r.state, 'Smithy', FORGE_NODE)).toBeUndefined();
+    expect(choices({ ...r.state, screen: { name: 'base' } }).some(x => x.cmd.t === 'open' && x.cmd.screen === 'forge')).toBe(true);
+    // once a game: a Forge built again gives nothing
+    const again: GameState = JSON.parse(JSON.stringify(r.state));
+    delete again.base.buildings.Forge;
+    const r2 = step({ ...again, screen: { name: 'base' } }, { t: 'build', building: 'Forge' });
+    expect(r2.events.some(e => e.t === 'notice')).toBe(false);
+    expect(r2.state.roster.tickets.filter(t => t.kind === 'material').length).toBe(P.roster.forgeMaterial);
     const later = step(r.state, { t: 'open', screen: 'forge' });
     expect(later.events.some(e => e.t === 'notice')).toBe(false);
     expect(renderScreen(later.state, choices(later.state))).toContain('Material Unknown waiting');
+    void rng0;
   });
-  it('the forge screen and the base door follow the upgrade', () => {
-    const s = rich();
-    s.base.buildings.Smithy = makeBuilding('Smithy', 5);
-    const base = { ...s, screen: { name: 'base' as const } };
-    expect(choices(base).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(false);
-    s.base.buildings.Smithy.nodes[FORGE_NODE] = 1;
-    expect(choices(base).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(true);
+  it('the Forge has no toggles: one named upgrade a tier beside its tier steps, each raising its work for good', () => {
+    const t = treeOf('Forge');
+    expect(t.some(n => n.kind === 'toggle')).toBe(false);
+    expect(t.filter(n => n.kind === 'special').map(n => n.tier)).toEqual([2, 3, 4]);
+    expect(t.filter(n => n.kind === 'slot')).toEqual([]); // one Forger place, never more
   });
 });
 

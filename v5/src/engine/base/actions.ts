@@ -14,10 +14,10 @@ import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
   activeNodes, activeSlots, activeTier, placeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotAsk, slotOpen, slotScore, slotUnit, slotWants, workerMods, workerW,
+  slotAsk, slotOpen, slotScore, slotUnit, slotWants, workJob, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, FORGE_NODE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, FORGE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
@@ -258,7 +258,11 @@ export function baseChoices(s: GameState): Choice[] {
     // D-0426 item 5: a relic goes into a slot from where it is found: the Stock screen places any loose relic into any open slot
     // that takes it (or swaps one out); the forge screen places the relic it just made
     case 'stock': return relicChoices(s, openSlots(s), () => true, false);
-    case 'forge': { const f = s.roster.forged?.relic; return f ? relicChoices(s, openSlots(s), r => r.id === f, false) : []; }
+    // D-0802: the Forge's screen: its one Forger place (assign, unassign) and the relic it last made, placed from its reveal
+    case 'forge': {
+      const b = s.base.buildings[FORGE], f = s.roster.forged?.relic;
+      return [...(b ? [...assignFor(s, b, allUnits(s)), ...unassignFor(s, [b])] : []), ...(f ? relicChoices(s, openSlots(s), r => r.id === f, false) : [])];
+    }
     case 'needs': return needsChoices(s, sc.id);
     default: return [];
   }
@@ -347,9 +351,9 @@ export function nextTarget(s: GameState, b: BuildingState, g: string): number {
 }
 
 // D-0325: the level the Job reads (the attribute counted)
-const skillOf = (m: Merc, b: string, k: number): number => { const j = JOBS[b]![k]!; return j.skill ? effLevel(m, j.skill) : 0; };
+const skillOf = (s: GameState, m: Merc, b: string, k: number): number => { const j = workJob(s, b, JOBS[b]![k]!, m); return j.skill ? effLevel(m, j.skill) : 0; };
 const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
-  const j = JOBS[b]![k]!, away = s.quest.plan.squad.includes(m.id) ? ' (on the quest: the slot idles this week)' : '';
+  const j = workJob(s, b, JOBS[b]![k]!, m), away = s.quest.plan.squad.includes(m.id) ? ' (on the quest: the slot idles this week)' : '';
   return `${m.name}${j.skill ? ` (${j.skill} ${effLevelText(m, j.skill)})` : ''} → ${j.name} @ ${b}${away}`;
 };
 
@@ -371,11 +375,11 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
     if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
     const after = (m: Merc): number => {
       if (j.kind !== 'worker' || ctx.gone.has(m.id) || ctx.taught.has(m.id)) return now; // a worker away or taught this week adds nothing
-      const power = workerW(m, j) * (1 + workerMods(m, j, b));
+      const jw = workJob(s, b.name, j, m), power = workerW(m, jw) * (1 + workerMods(m, jw, b));
       return round1(buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } }).wp);
     };
-    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !(b.name === TRAINING && lessonFor(s, m.id))).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
-      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(m) } }));
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !(b.name === TRAINING && lessonFor(s, m.id))).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k))
+      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(m) } }));
   });
   return out;
 }
@@ -635,6 +639,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       tally(s, 'build');
       (s.raised ??= []).push({ building: name, built: true }); // D-0600: the report's dialogue speaks of it
       ev.push({ t: 'built', building: name, text: `Built ${name} (${costText(cost)}).` });
+      if (name === FORGE) openForge(s, ev); // D-0797, D-0798, D-0802: the guaranteed Material and the forge's notice, once a game
       return;
     }
     case 'research': {
@@ -687,7 +692,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (n.id === BEDS_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'patient') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0799: the first bed
       tally(s, 'upgrade');
       ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
-      if (n.id === FORGE_NODE) openForge(s, ev); // D-0797, D-0798, D-0799: the guaranteed Material and the forge's notice
       applyEff(s);
       return;
     }

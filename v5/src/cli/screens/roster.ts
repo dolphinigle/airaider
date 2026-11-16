@@ -131,7 +131,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
     if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
     out.push(...metLines(s));
-    if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Smithy (base: forge)' : "forge them into relics once the Smithy's Relic Forge upgrade is bought"}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
+    if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Forge (base: forge)' : 'forge them into relics once the Forge is built (research it on the Prestige tab)'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);

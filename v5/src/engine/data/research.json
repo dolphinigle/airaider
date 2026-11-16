@@ -169,7 +169,7 @@
      "parents": [
       "Work Yard"
      ],
-     "subtitle": "Relic forge upgrade · metal at T3",
+     "subtitle": "Iron, steel, tools · T3",
      "start": false
     },
     {
@@ -263,6 +263,12 @@
       "Library"
      ],
      "subtitle": "Thrall gladiators",
+     "start": false
+    },
+    {
+     "id": "Forge",
+     "parents": [],
+     "subtitle": "Relics from Materials · one Forger",
      "start": false
     }
    ]

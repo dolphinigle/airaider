@@ -3,7 +3,7 @@
 // switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captives' Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { OFFICE } from '../src/engine/contracts';
@@ -136,7 +136,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     const s = newGame({ seed: 5 });
     s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12; s.gold = 900;
     s.base.buildings.Library ??= makeBuilding('Library', 13);
-    s.base.buildings.Smithy = forgeSmithy(14);
+    s.base.buildings.Forge = forgeBuilding(14);
     s.roster.mercs[0]!.skills.Smithing = { star: 3, level: 5, xp: 0 };
     s.roster.materials.push(newMaterial(s, 3, 6, 'Unidentified material ★★★: a strange find'));
     setIgnoreOptional(true);
@@ -144,11 +144,11 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     const banned = [QUARTERS, YARD, PIT, 'Torture Chamber', 'Colosseum'];
     expect(candidates(s).filter(c => banned.includes(c.building))).toEqual([]);
     const r = playUntil(s, () => false, 200);
-    expect(r.picked.some(c => c.t === 'forge' || c.t === 'forgeDraft')).toBe(false);
+    expect(r.picked.some(c => c.t === 'forgeDraft')).toBe(false);
     expect(r.picked.some(c => c.t === 'sell' && c.kind === 'material')).toBe(true);
     setIgnoreOptional(false);
-    // the normal player forges that Material
-    expect(playUntil(s, c => c.t === 'forge', 200).cmd).toMatchObject({ t: 'forge' });
+    // the normal player puts that Material on the Forge (D-0802: made as the week ends)
+    expect(playUntil(s, c => c.t === 'forgeDraft', 200).cmd).toMatchObject({ t: 'forgeDraft' });
   });
 
   it('a 10-week ignoring auto-run builds no pens, cells or Pit and forges nothing', () => {
@@ -156,7 +156,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 20000 && s.history.length < 10; i++) {
       const c = autoPick(s, choices(s))!;
-      expect(c.cmd.t === 'forge' || c.cmd.t === 'enthrall' || c.cmd.t === 'pitLesson').toBe(false);
+      expect(c.cmd.t === 'forgeDraft' || c.cmd.t === 'enthrall' || c.cmd.t === 'pitLesson').toBe(false);
       s = step(s, c.cmd).state;
     }
     expect(s.history.length).toBe(10);
@@ -167,7 +167,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     for (const premium of [false, true]) {
       const s = newGame({ seed: 5 });
       s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12;
-      s.base.buildings.Smithy = forgeSmithy(14);
+      s.base.buildings.Forge = forgeBuilding(14);
       stall(s, 'material', premium);
       expect(bought(playUntil(clone(s), () => false, 200).picked)).toBe(true);
       setIgnoreOptional(true);

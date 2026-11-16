@@ -29,7 +29,7 @@ const DOORS: [string, string, string][] = [
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
-  Market: 'market', Smithy: 'forge', Dormitory: 'dorm', 'Captive Quarters': 'cells', "Captives' Yard": 'pens', 'Training Ground': 'training', 'Contracts Office': 'contracts',
+  Market: 'market', Forge: 'forge', Dormitory: 'dorm', 'Captive Quarters': 'cells', "Captives' Yard": 'pens', 'Training Ground': 'training', 'Contracts Office': 'contracts',
 };
 
 /** A worker's face (it drags and clicks) or an empty slot (`free` of them collapsed into one) that takes one; an empty slot clicked

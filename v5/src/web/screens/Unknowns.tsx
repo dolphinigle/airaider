@@ -25,7 +25,7 @@ import './unknowns.css';
 import { SkillIcon } from '../SkillIcon';
 import { TypeIcon } from '../TypeIcon';
 
-const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', smithy: 'the Smithy' };
+const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', forge: 'the Forge' };
 const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
 /** A standing ticket card on the shelf: '#n', ✨ when rare, the kind icon, its star row, the lean chips; Open and the 💰 corner. */

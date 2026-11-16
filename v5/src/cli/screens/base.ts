@@ -306,7 +306,7 @@ const STOCK: Render = s => {
     out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed; where it fits (the rel choices place it or swap one out):'}`);
     if (!r.slot) out.push(...fitLines(s, r, '    ')); // D-0426 item 5: the relic assignment
   }
-  if (s.roster.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Smithy (base: forge)' : "forge them into relics once the Smithy's Relic Forge upgrade is bought"}, or sell at the Market):`, ...s.roster.materials.map(g => `  ${g.name} ${g.star}★ (${materialSummary(g)})`));
+  if (s.roster.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Forge (base: forge)' : 'forge them into relics once the Forge is built (research it on the Prestige tab)'}, or sell at the Market):`, ...s.roster.materials.map(g => `  ${g.name} ${g.star}★ (${materialSummary(g)})`));
   return out;
 };
 

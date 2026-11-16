@@ -13,12 +13,15 @@ import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
+import { RelicCard } from './parts';
+import { SlotGuide } from './Forge';
+import { starNum } from '../icons';
 import { ChoiceBtn, Face, Silhouette, Sprite } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
 
@@ -108,7 +111,7 @@ function WorkTile({ s, name, lines }: { s: GameState; name: string; lines: WorkL
 /** The most cards the strip shows (D-0786: "need more"): two rows at the card's width. */
 const STRIP_CAP = 10; // D-0796: two rows at 1366 (the designer: "two")
 /** A scene's kind, most notable first: one unit fitting several shows the first (so the notable cards are never crowded out). */
-const SCENE_KINDS = ['hurt', 'level', 'skill', 'joined', 'quest', 'heal', 'train', 'serve', 'work', 'loan', 'leisure'] as const;
+const SCENE_KINDS = ['forge', 'hurt', 'level', 'skill', 'joined', 'quest', 'heal', 'train', 'serve', 'work', 'loan', 'leisure'] as const;
 type SceneKind = typeof SCENE_KINDS[number];
 interface Scene { kind: SceneKind; unit: string; act: Act; building?: string; text: string; made?: [string, number][]; skill?: string }
 /** A small string hash (FNV-1a): who a scene shows is dealt by the seed, the week and the kind or unit, so faces change week to week. */
@@ -118,6 +121,9 @@ const hash = (k: string): number => { let h = 2166136261; for (let i = 0; i < k.
 function sceneOf(s: GameState, m: Merc, ready: Set<string>): Scene | null {
   const r = s.report!, x = r.xp?.[m.id], w = r.work.find(l => l.unit === m.id), u = m.id;
   const hurt = m.injuries.find(i => i.week === r.week), up = (r.skillUps ?? []).find(k => k.unit === u);
+  // D-0802: the Forger whose week made a relic: the week's reveal, first
+  const made = r.forged?.by === u ? s.roster.relics.find(x => x.id === r.forged!.relic) : undefined;
+  if (made) return { kind: 'forge', unit: u, act: 'celebrate', text: `forged ${made.name}, ${made.type} ${r1(made.craftsmanship)}★` };
   if (hurt) return { kind: 'hurt', unit: u, act: 'hurt', text: `hurt: ${hurt.name}` };
   if (x?.leveled) return { kind: 'level', unit: u, act: 'celebrate', text: `Lv ${x.leveled.from} → ${x.leveled.to}` };
   if (ready.has(u)) return { kind: 'level', unit: u, act: 'celebrate', text: 'can level up' };
@@ -387,12 +393,29 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
     return lv || skills.length ? [{ m, lv, skills }] : [];
   });
   const leveled = ups.filter(u => u.lv).length;
-  const n = rungs.length + (ups.length ? 1 : 0);
+  const forged = r.forged ? s.roster.relics.find(x => x.id === r.forged!.relic) : undefined; // D-0802: the Forge's relic, revealed first
+  const n = (forged ? 1 : 0) + rungs.length + (ups.length ? 1 : 0);
   const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
   if (i >= n) return null;
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
-  if (i < rungs.length) {
-    const g = rungs[i]!, after = rungs[i + 1] ?? (pb.open ? pb.next : null);
+  if (forged && i === 0) {
+    const f = r.forged!, by = unitById(s, f.by), luck = luckText(forged.craftsmanship, f.expected);
+    return (
+      <RewardPopup key="forge" open onClose={close} testid="forge-popup" loud sound="success" button="Nice!" wide
+        title={<>🔨 The Forge made a relic</>} art={<TypeIcon type={forged.type} />} headline={`${forged.name}: ${forged.type}, Craftsmanship ${starNum(forged.craftsmanship)}`}
+        lines={[
+          `${luck === 'lucky' ? 'Lucky!' : luck === 'unlucky' ? 'Unlucky' : 'About as expected'} (expected ${f.expected}★)`,
+          `${by?.name ?? 'The Forger'}'s work ${num(f.work)} of the ${num(f.need)} the Material needed${f.work + 1e-9 >= f.need ? ': met' : ''} · ${f.gold} gold`,
+          forged.slot ? null : 'It waits loose in the stock: place it from the Forge or the Stock screen.',
+        ]}>
+        <RelicCard r={forged} s={s} />
+        <SlotGuide s={s} />
+      </RewardPopup>
+    );
+  }
+  const j = i - (forged ? 1 : 0);
+  if (j < rungs.length) {
+    const i = j, g = rungs[i]!, after = rungs[i + 1] ?? (pb.open ? pb.next : null);
     const k = rungsPaid(s) - (rungs.length - 1 - i), st = standingAt(k), fresh = st.index > standingAt(k - 1).index; // D-0629: the standing at this rung
     return (
       <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="success" button={g.prize ? 'Wonderful!' : 'Nice!'}

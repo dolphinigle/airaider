@@ -2,7 +2,7 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import { useEffect, useRef, useState } from 'react';
 import type { ScreenProps } from './props';
-import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeOpen, step, workDoes, type EventBanner } from '../../engine/index';
+import { FORGE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeOpen, step, workDoes, type EventBanner } from '../../engine/index';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
@@ -214,18 +214,22 @@ export function NoticePopup({ s, n, act, onClose }: { s: GameState; n: Notice; a
   const path = n.go ? screenPath(s, n.go) : null;
   return (
     <RewardPopup open onClose={onClose} onButton={path ? () => { onClose(); for (const c of path) act(c.cmd); } : undefined} testid="notice-popup" sound="success" loud
-      title={n.title} art={<span aria-hidden="true">⚒️</span>} lines={n.lines} button={path ? 'To the forge ▸' : 'Got it'} />
+      title={n.title} art={<span aria-hidden="true">🔨</span>} lines={n.lines} button={path ? 'To the Forge ▸' : 'Got it'} />
   );
 }
 
-/** D-0798 item 4: a held Material points at the forge (as the text UI's lists do): the line in words and, while the forge is open, a To the forge button. */
+/** D-0798 item 4, D-0802: a held Material points at the Forge (as the text UI's lists do): the line in words and a button to the
+ *  Forge while it stands, else to where it is built (the Base) or researched (the Research screen, Prestige tab). */
 export function ToForge({ s, act, className }: { s: GameState; act: ScreenProps['act']; className: string }) {
-  const open = forgeOpen(s), path = open ? screenPath(s, 'forge') : null;
+  const open = forgeOpen(s), researched = s.base.research.includes(FORGE);
+  const to: ScreenName = open ? 'forge' : researched ? 'base' : 'research', path = screenPath(s, to);
+  const line = open ? 'Materials become relics at the Forge: put one on it, order its Type and give it a Forger.'
+    : researched ? 'Materials become relics at the Forge: build it on the Base.' : 'Materials become relics at the Forge: research it (Prestige tab), then build it.';
   return (
     <p className={className} data-testid="to-forge">
-      <span aria-hidden="true">⚒️</span>
-      <span>{open ? "Materials become relics at the Smithy's forge." : "Materials become relics once the Smithy's Relic Forge upgrade is bought."}</span>
-      {path && <button type="button" className="btn small go" onClick={() => { for (const c of path) act(c.cmd); }}>To the forge ▸</button>}
+      <span aria-hidden="true">🔨</span>
+      <span>{line}</span>
+      {path && <button type="button" className="btn small go" onClick={() => { for (const c of path) act(c.cmd); }}>{open ? 'To the Forge ▸' : researched ? 'To the Base ▸' : 'To Research ▸'}</button>}
     </p>
   );
 }
