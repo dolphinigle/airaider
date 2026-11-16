@@ -773,4 +773,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0894](D-0894-a-tile-s-unit-work-is-the-frame-less-its-own-recipe-s-inputs.md) | A tile's unit work is the good's frame less its own recipe's inputs, so a recipe with no inputs pays the whole frame | accepted | claude | 2026-11-17 |
 | [D-0895](D-0895-meat-leaves-food-tier-3-roast-fills-food-tier-4.md) | Raw meat leaves the Food need; a roast (meat + salt + herbs) fills its tier 4 | accepted | designer | 2026-11-17 |
 | [D-0896](D-0896-the-roast-also-takes-mushrooms.md) | The roast is meat + salt + herbs + mushrooms | accepted | designer | 2026-11-17 |
+| [D-0897](D-0897-roast-in-the-discipline-s-tier-4.md) | The thralls' Discipline tier 4 adds roast | accepted | designer | 2026-11-17 |
 <!-- index:end -->
