@@ -32,6 +32,8 @@ A few rows start from one of the 8 sample specs the designer reviewed (`_sample`
   - **His splash keeps the front in view:** legs apart, no tucked leap or crossed legs, no raised knee, nothing held across the hips.
   - The phrase is for the splash only; the sprite prompt strips it, so write it exactly.
 - **Dress and heritage:** a merc in another culture's dress keeps their own people's looks.
+- **Tall headgear and back ornaments** (hussar wings, a tall kokoshnik or crown, a banner on the back) cross the top line of the narrow sprite boxes. Keep them at most a hand above the head; if the table makes one taller, shorten it in `clothes` and say so in your report.
+- **Clothes fixes for SFW** (an opaque underskirt under sheer cloth, shorts under a high slit, a bodice under a clingy top, a short skirt over tight breeches) go in `clothes`, as the rules ask. List each one in your report so the table can be synced.
 
 ## Variety
 
