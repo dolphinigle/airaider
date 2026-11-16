@@ -755,12 +755,12 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0876](D-0876-no-salted-meat.md) | No salted meat; salt stays at tier 3 for cheese | accepted | designer | 2026-11-17 |
 | [D-0877](D-0877-no-good-serves-two-morale-needs-the-five-basics-for-every-unit.md) | No good serves two Morale needs; bread is salted; mercs and thralls share the five tier-1 basics | accepted | designer | 2026-11-17 |
 | [D-0878](D-0878-stone-in-the-discipline-s-tier-2.md) | The Discipline's tier 2 adds stone (breaking stone) | accepted | designer | 2026-11-17 |
-| [D-0879](D-0879-the-brawling-cage-uses-cages.md) | The Entertainment need's tier-3 Brawling Cage uses cages | accepted | designer | 2026-11-17 |
+| [D-0879](D-0879-the-brawling-cage-uses-cages.md) | The Entertainment need's tier-3 Brawling Cage uses cages | superseded → D-0898 | designer | 2026-11-17 |
 | [D-0880](D-0880-painting-uses-ink-in-entertainment-tier-4.md) | The Entertainment need's tier 4 adds Painting, which uses ink | accepted | designer | 2026-11-17 |
 | [D-0881](D-0881-reading-uses-parchment-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Reading, which uses parchment | accepted | designer | 2026-11-17 |
 | [D-0882](D-0882-towels-use-wool-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds Towels, which use wool | accepted | designer | 2026-11-17 |
 | [D-0883](D-0883-leather-in-clothing-tier-2.md) | The Clothing need's tier 2 adds leather | accepted | designer | 2026-11-17 |
-| [D-0884](D-0884-sparring-uses-practice-weapons-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Sparring, which uses practice weapons | accepted | designer | 2026-11-17 |
+| [D-0884](D-0884-sparring-uses-practice-weapons-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Sparring, which uses practice weapons | superseded → D-0899 | designer | 2026-11-17 |
 | [D-0885](D-0885-fragrance-a-new-good-for-hygiene-tier-4-and-the-salon.md) | Fragrance, a new good (flowers + spirits + glassware), for the Hygiene need's tier 4 and the Salon's tier 4 | accepted | designer | 2026-11-17 |
 | [D-0886](D-0886-bath-oil-and-bath-salts-in-hygiene-seasoning-leaves-food.md) | Hygiene takes oil at tier 2 and salt at tier 3; Seasoning leaves the Food need's tier 4 | accepted | designer | 2026-11-17 |
 | [D-0887](D-0887-no-stone-in-hygiene.md) | No stone in the Hygiene need | accepted | designer | 2026-11-17 |
@@ -774,4 +774,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0895](D-0895-meat-leaves-food-tier-3-roast-fills-food-tier-4.md) | Raw meat leaves the Food need; a roast (meat + salt + herbs) fills its tier 4 | accepted | designer | 2026-11-17 |
 | [D-0896](D-0896-the-roast-also-takes-mushrooms.md) | The roast is meat + salt + herbs + mushrooms | accepted | designer | 2026-11-17 |
 | [D-0897](D-0897-roast-in-the-discipline-s-tier-4.md) | The thralls' Discipline tier 4 adds roast | accepted | designer | 2026-11-17 |
+| [D-0898](D-0898-the-brawling-cage-needs-no-goods.md) | The Brawling Cage needs no goods again; the Entertainment need stays light on goods and heavy on workers | accepted | designer | 2026-11-17 |
+| [D-0899](D-0899-no-sparring-in-entertainment.md) | No Sparring (practice weapons) in the Entertainment need | accepted | designer | 2026-11-17 |
+| [D-0900](D-0900-wash-basins-use-pottery-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds wash basins, which use pottery | accepted | designer | 2026-11-17 |
+| [D-0901](D-0901-parchment-is-a-tier-3-good.md) | Parchment is a tier-3 good; games lose the parchment recipe and three parchment toggles move to tier 3 | accepted | designer | 2026-11-17 |
 <!-- index:end -->
