@@ -760,7 +760,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0881](D-0881-reading-uses-parchment-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Reading, which uses parchment | accepted | designer | 2026-11-17 |
 | [D-0882](D-0882-towels-use-wool-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds Towels, which use wool | accepted | designer | 2026-11-17 |
 | [D-0883](D-0883-leather-in-clothing-tier-2.md) | The Clothing need's tier 2 adds leather | accepted | designer | 2026-11-17 |
-| [D-0884](D-0884-sparring-uses-practice-weapons-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Sparring, which uses practice weapons | accepted | designer | 2026-11-17 |
+| [D-0884](D-0884-sparring-uses-practice-weapons-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Sparring, which uses practice weapons | superseded → D-0899 | designer | 2026-11-17 |
 | [D-0885](D-0885-fragrance-a-new-good-for-hygiene-tier-4-and-the-salon.md) | Fragrance, a new good (flowers + spirits + glassware), for the Hygiene need's tier 4 and the Salon's tier 4 | accepted | designer | 2026-11-17 |
 | [D-0886](D-0886-bath-oil-and-bath-salts-in-hygiene-seasoning-leaves-food.md) | Hygiene takes oil at tier 2 and salt at tier 3; Seasoning leaves the Food need's tier 4 | accepted | designer | 2026-11-17 |
 | [D-0887](D-0887-no-stone-in-hygiene.md) | No stone in the Hygiene need | accepted | designer | 2026-11-17 |
@@ -775,4 +775,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0896](D-0896-the-roast-also-takes-mushrooms.md) | The roast is meat + salt + herbs + mushrooms | accepted | designer | 2026-11-17 |
 | [D-0897](D-0897-roast-in-the-discipline-s-tier-4.md) | The thralls' Discipline tier 4 adds roast | accepted | designer | 2026-11-17 |
 | [D-0898](D-0898-the-brawling-cage-needs-no-goods.md) | The Brawling Cage needs no goods again; the Entertainment need stays light on goods and heavy on workers | accepted | designer | 2026-11-17 |
+| [D-0899](D-0899-no-sparring-in-entertainment.md) | No Sparring (practice weapons) in the Entertainment need | accepted | designer | 2026-11-17 |
 <!-- index:end -->
