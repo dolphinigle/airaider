@@ -85,7 +85,7 @@ export const P = {
     // D-0857, D-0859: the Captives' Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
     // the Forge's need table by the captive's unit star (P.forge.need, a half star midway); the balancer's numbers
     winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
-    slope: 11.25,            // D-0857 point 4: weeks = 1 + slope x (1 - share), share = the Warden's work / Resistance, at most 1 (100%: 1 week; 20%: 10)
+    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Warden's work / Resistance, at most 1 (100%: 1 week; 20%: 6)
     minShare: 0.2,           // D-0857 point 4: under this share the Captive place refuses the captive ("too strong for this worker: needs work N")
   },
 
