@@ -70,7 +70,11 @@ const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the 
 const ANTHRO = { wolfkin: 'anthro wolf', catkin: 'anthro cat' };
 const PERSONA_TEXT = { 'bishop cynic': 'bad-boy cynic', lecher: 'charming flirt' };
 const colorText = cs => cs.map(c => Array.isArray(c) ? c[0] : c).join(', ').replace(/, ([^,]*)$/, ' and $1');
-const who = sp => `${sp.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${sp.name.toLowerCase()}${sp.furry === true && ANTHRO[sp.race] ? `, an ${ANTHRO[sp.race]} ${sp.gender},` : ''} with ${sp.body}`;
+// E-0354: a human race says its people in the subject too, taken from the face line's opener ("a Nordic Viking face: ..." -> ", a Nordic Viking man,"),
+// since the race sets the face (the designer: "human ones probably put race too yea since it affect face?").
+const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'];
+const people = sp => { const m = HUMAN_RACES.includes(sp.race) && /^(an? [^:,;]+?) face\b/i.exec(sp.face ?? ''); return m ? `, ${m[1]} ${sp.gender},` : ''; };
+const who = sp => `${sp.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${sp.name.toLowerCase()}${sp.furry === true && ANTHRO[sp.race] ? `, an ${ANTHRO[sp.race]} ${sp.gender},` : people(sp)} with ${sp.body}`;
 const persona = sp => `${sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ?? sp.persona.toLowerCase()) + ' archetype, ' : ''}`;
 // Call 1 draws the character from this text alone, so it gets everything.
 // The designer, 2026-11-13, on the Fable pass's splash: "for splash art, going out of border is fine. the before one is better than the new one."
