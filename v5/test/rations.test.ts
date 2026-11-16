@@ -115,12 +115,17 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     consumeNeeds(s, []);
     expect(s.roster.mercs[0]!.needs.Food ?? 0).toBeGreaterThan(bare);
   });
-  it('thralls draw no ration (they keep their dreads only); captives in the pens draw nothing', () => {
+  it('D-0903: thralls draw the five basics as a ration (the Keep\'s water, vegetables, herbs and linen, the Discipline\'s wood), no Terror; captives in the pens draw nothing', () => {
     const s = newGame({ seed: 4 }), m = s.roster.mercs.pop()!;
     m.thrall = true; s.roster.thralls.push(m);
-    const before = { ...s.stock };
+    for (const g of Object.values(RATION_GOOD)) s.stock[g] = 100;
+    const before = { ...s.stock }, q = P.morale.basketQ * P.morale.dreadFactor;
+    const thrall: Record<string, number> = { water: q / 4, vegetables: q / 4, herbs: q / 4, linen: q / 4, wood: q };
     consumeNeeds(s, []);
-    for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) expect(before[RATION_GOOD[need]!]! - s.stock[RATION_GOOD[need]!]!).toBeCloseTo(s.roster.mercs.length * P.morale.basketQ * itemDrawShare(RATION_GOOD[need]!, 1), 6);
+    for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
+      const g = RATION_GOOD[need]!;
+      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((s.roster.mercs.length * P.morale.basketQ + thrall[g]!) * itemDrawShare(g, 1), 6);
+    }
     expect(m.needs).toEqual({});
   });
 });
@@ -138,27 +143,26 @@ describe('D-0450: the floor', () => {
     const ev: GameEvent[] = [], raw = JSON.parse(JSON.stringify(s)) as GameState; // the module itself refuses too, saying why
     applyBaseCommand(raw, { t: 'access', unit: m.id, good: 'vegetables', on: false }, ev);
     expect(ev.some(e => e.t === 'error' && /last Food good/.test(e.text))).toBe(true);
-    // a Mess Hall at tier 2 serving Meat too: vegetables may go, then Meat is the last
+    // a Mess Hall at tier 2 serving Mushrooms too: vegetables may go, then Mushrooms is the last
     const b = makeBuilding('Mess Hall', 4), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
-    const meat = needItems('Food').find(i => i.label === 'Meat')!.node!;
+    const meat = needItems('Food').find(i => i.label === 'Mushrooms')!.node!;
     b.nodes[t2.id] = 1; b.nodes[meat] = 1; b.tier = 2;
     s.base.buildings['Mess Hall'] = b;
     expect(accessLock(s, m.id, 'vegetables')).toBeNull();
     const off = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false } as Command);
     expect(off.events.filter(e => e.t === 'error')).toEqual([]);
-    expect(accessLock(off.state, m.id, 'meat')).toMatch(/last Food good/);
-    expect(accessLock(off.state, m.id, 'woodenware')).toBeNull(); // a durable never holds the floor
+    expect(accessLock(off.state, m.id, 'mushrooms')).toMatch(/last Food good/);
   });
   it('the floor holds where the goods are drawn: the item with a merc\'s last ticked good switched off or gone, the ration good comes back on', () => {
     let s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
     staffedMessHall(s);
     const m = s.roster.mercs[1]!, b = s.base.buildings['Mess Hall']!, t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
-    const meat = needItems('Food').find(i => i.label === 'Meat')!.node!;
+    const meat = needItems('Food').find(i => i.label === 'Mushrooms')!.node!;
     b.nodes[t2.id] = 1; b.nodes[meat] = 1; b.tier = 2;
-    s.stock.vegetables = 50; s.stock.meat = 50;
+    s.stock.vegetables = 50; s.stock.mushrooms = 50;
     s = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false }).state;
     expect(hasAccess(s, m.id, 'vegetables')).toBe(false);
-    // the building's toggle switches Meat off: the merc's untick of vegetables no longer holds (D-0450)
+    // the building's toggle switches Mushrooms off: the merc's untick of vegetables no longer holds (D-0450)
     const toggle = (x: GameState, on: boolean): GameState => { // the building's own command (its screen lists it)
       const y = JSON.parse(JSON.stringify(x)) as GameState, ev: GameEvent[] = [];
       applyBaseCommand(y, { t: 'toggle', building: 'Mess Hall', toggle: meat, on }, ev);
@@ -177,28 +181,21 @@ describe('D-0450: the floor', () => {
       expect(x.stock.vegetables!).toBeLessThan(veg);
       expect((x.roster.mercs.find(y => y.id === m.id)!.needs.Food ?? 0)).toBeGreaterThan(0);
     }
-    // Meat back on: the old untick holds again
+    // Mushrooms back on: the old untick holds again
     const back = toggle(off, true);
     expect(hasAccess(back, m.id, 'vegetables')).toBe(false);
   });
-  it('a good shared by two basic needs (water: Drink and Clothing): after a toggle, every listed access choice changes the good', () => {
+  it('after a building toggle, every listed access choice changes the good (D-0877: no good serves two needs)', () => {
     let s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Drink', from: 'base' } };
     const m = s.roster.mercs[1]!;
-    const tier2 = (name: string, label: string, need: string): void => {
-      const b = makeBuilding(name, 4), t2 = treeOf(name).find(n => n.kind === 'tier' && n.tier === 2)!;
-      b.nodes[t2.id] = 1; b.nodes[needItems(need).find(i => i.label === label)!.node!] = 1; b.tier = 2;
-      s.base.buildings[name] = b;
-    };
-    tier2('Tavern', 'Milk', 'Drink'); tier2('Laundry', 'Washing', 'Clothing');
+    const b = makeBuilding('Tavern', 4), t2 = treeOf('Tavern').find(n => n.kind === 'tier' && n.tier === 2)!;
+    b.nodes[t2.id] = 1; b.nodes[needItems('Drink').find(i => i.label === 'Milk')!.node!] = 1; b.tier = 2;
+    s.base.buildings.Tavern = b;
     s = step(s, { t: 'access', unit: m.id, good: 'water', on: false }).state; // Milk on: water may go
     expect(hasAccess(s, m.id, 'water')).toBe(false);
     s.base.buildings.Tavern!.toggles['toggle:Milk'] = false; // the Tavern's Milk off: the Drink floor keeps water on
     expect(hasAccess(s, m.id, 'water')).toBe(true);
-    // linen is now the merc's last ticked Clothing good (water is on only through Drink's floor): no untick, the engine refuses
-    expect(accessLock(s, m.id, 'linen')).toMatch(/last Clothing good/);
     expect(accessLock(s, m.id, 'water')).toMatch(/last Drink good/);
-    const r = step({ ...s, screen: { name: 'needs', id: 'Clothing', from: 'base' } }, { t: 'access', unit: m.id, good: 'linen', on: false });
-    expect(r.events.some(e => e.t === 'error')).toBe(true);
     for (const tab of BASIC_NEEDS) { // no listed choice is a no-op
       const x: GameState = { ...s, screen: { name: 'needs', id: tab, from: 'base' } };
       for (const c of choices(x)) if (c.cmd.t === 'access') {

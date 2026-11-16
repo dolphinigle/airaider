@@ -258,7 +258,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: \+5% wood effectiveness a level: ([1-9][\d.]*) → [1-9][\d.]* a week · ◆5 · 🪙 400 \[bo\d+g1\]$/m);
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
-    expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 base Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
+    expect(mess).toMatch(/^ {4}\[#\] .+ Fried Mushrooms: \+2 base Food a merc while mushrooms is in stock · ! no mushrooms yet \(Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
     expect(mess).toMatch(/^\[#\] Stone Hall: \+5% Food effectiveness · opens 3 dishes · after Long Tables$/m);
   });
 

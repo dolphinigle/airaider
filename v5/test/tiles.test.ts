@@ -52,8 +52,8 @@ describe('D-0549: the tile plan', () => {
   });
   it('shares inputs in grid order: a tile runs out part way and the next one with none is skipped', () => {
     const s = game({ grain: 0.3, water: 10 }), b = s.base.buildings.Kitchen!; // gruel eats grain and water; bread eats grain
-    b.tiles = ['gruel', 'bread', 'juice'];
-    s.stock.fruit = 5;
+    b.tiles = ['gruel/grain+water', 'bread', 'juice'];
+    s.stock.fruit = 5; s.stock.salt = 5; // D-0877: bread is grain + salt
     const p = planTiles(s, b, { goods: b.tiles, workers: W(3), eff: 1 });
     const g = p.tiles[0]!, y = tileYield('gruel', 1);
     expect(g.state).toBe('part'); expect(g.needs).toEqual(['grain']);
@@ -193,7 +193,7 @@ describe('D-0552: skill gates and the greedy assignment', () => {
   it('fills a gated tile with the qualified workers only, lowest skill first; work below every gate stays unused', () => {
     gated({ juice: 3 }, () => {
       const s = game({ fruit: 50 }), b = s.base.buildings.Kitchen!;
-      b.tiles = ['juice', 'gruel', 'juice'];
+      b.tiles = ['juice', 'gruel/grain+water', 'juice'];
       s.stock.grain = 50; s.stock.water = 50;
       // w1 skill 2 (below the gate) 1.5 WP, w2 skill 4 1.0 WP, w3 skill 3 0.8 WP
       const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'w1', power: 1.5, skill: 2 }, { id: 'w2', power: 1, skill: 4 }, { id: 'w3', power: 0.8, skill: 3 }], eff: 1 });
@@ -208,11 +208,11 @@ describe('D-0552: skill gates and the greedy assignment', () => {
     gated({ juice: 3 }, () => {
       const s = game({ fruit: 50, gruel: 0, juice: 0 }), b = s.base.buildings.Kitchen!;
       s.stock.grain = 50; s.stock.water = 50;
-      b.tiles = ['juice', 'gruel'];
+      b.tiles = ['juice', 'gruel/grain+water'];
       const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1 });
       expect(p.tiles[0]).toMatchObject({ state: 'skip', why: 'skill', gate: 3 });
       expect(p.tiles[1]!.state).toBe('worked');
-      expect(autoPaint(s, b, { workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1, goods: ['juice', 'gruel'] }).tiles).toEqual(['gruel', 'gruel']);
+      expect(autoPaint(s, b, { workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1, goods: ['juice', 'gruel'] }).tiles).toEqual(['gruel/grain+water', 'gruel/grain+water']);
     });
   });
   it('with no gates (an empty map) every worker fills every tile in slot order, as D-0549 pooled it', () => {

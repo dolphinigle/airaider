@@ -263,7 +263,7 @@ describe('week/views: a good stopped for want of an input', () => {
   function kitchen(grain: number): GameState {
     const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
     const b = makeBuilding('Kitchen', 30);
-    b.tiles = ['gruel', 'gruel', 'gruel']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id];
+    b.tiles = ['gruel/grain+water', 'gruel/grain+water', 'gruel/grain+water']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id]; // D-0871: the grain recipe's tiles
     s.base.buildings.Kitchen = b;
     s.stock.water = 50; s.stock.grain = grain; s.stock.gruel = 0;
     return s;
