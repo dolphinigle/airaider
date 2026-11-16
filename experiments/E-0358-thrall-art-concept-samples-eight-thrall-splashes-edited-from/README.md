@@ -44,6 +44,14 @@ Run `t1` (2026-11-16, direct, medium): 8 edits, $0.211 in all (about $0.026 each
 - Collars: loose and low on all three collared t2 thralls and varied (broad iron collar, thin low ring, rawhide cord worn like a necklace). The wolfkin's collar still grew a front ring with a dangling link that was not written: plain collars need firmer wording in the table prompts.
 - Review page version 2 (same link): round 2 on top, round 1's pairs below.
 
+
+**Round 3, run `t3`: one per temperament (2026-11-16, direct, medium, text generations).** The designer: Defiant means "dislike slavery", so angry faces; and "one per temperament". A face guide for all 20 temperaments went into `temperaments.json` (splash, neutral, happy, serious, shocked; a Defiant thrall's happy face is a mocking sneer), and 12 new characters filled every temperament not yet sampled under the current rules, the Defiant wolf redone angry. The cold read (`cold-read-t3.md`) removed the literal "masochistic" from the prompt (now "hardy toiler"), took the bare shoulder and half-lidded eyes off the chained elf (a pin-up reading), dropped the iron words where a thrall wears only rope or rawhide, aged the shy catkin's and the obsessive brewer's faces, and called the dragonkin's band a collar. The collar line now ends "its front smooth and plain all the way round". Cost: 12 x about $0.0174 = $0.21.
+
+- All 20 temperaments now have a new-character sample (12 from t3, 7 from t2, the court poet); review page version 3 (same link), the 20 on top.
+- None of the 5 collars in t3 grew a front ring: the firmer wording works.
+- Restraint mix across the 20: 6 rags only, 7 one piece, 4 middle, 3 heavy.
+- Proposed re-roll: the Shy catkin, whose face reads young.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

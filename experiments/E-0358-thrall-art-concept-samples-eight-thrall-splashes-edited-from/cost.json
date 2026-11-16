@@ -344,5 +344,257 @@
    "total_tokens": 1391
   },
   "cost": 0.01793
+ },
+ {
+  "at": "2026-11-16T16:17:41.552Z",
+  "run": "t3",
+  "tag": "thrall-southerner-man/mining#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 827,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 827
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1266
+  },
+  "cost": 0.01731
+ },
+ {
+  "at": "2026-11-16T16:17:42.540Z",
+  "run": "t3",
+  "tag": "thrall-dragonkin-woman/negotiation#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 869,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 869
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1308
+  },
+  "cost": 0.01751
+ },
+ {
+  "at": "2026-11-16T16:17:42.773Z",
+  "run": "t3",
+  "tag": "thrall-wolfkin-woman/cooking#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 798,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 798
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1237
+  },
+  "cost": 0.01716
+ },
+ {
+  "at": "2026-11-16T16:17:43.142Z",
+  "run": "t3",
+  "tag": "thrall-northerner-man/cooking#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 815,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 815
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1254
+  },
+  "cost": 0.01724
+ },
+ {
+  "at": "2026-11-16T16:17:43.213Z",
+  "run": "t3",
+  "tag": "thrall-northerner-woman/survival#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 816,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 816
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1255
+  },
+  "cost": 0.01725
+ },
+ {
+  "at": "2026-11-16T16:17:43.490Z",
+  "run": "t3",
+  "tag": "thrall-southerner-woman/artistry#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 811,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 811
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1250
+  },
+  "cost": 0.01723
+ },
+ {
+  "at": "2026-11-16T16:17:44.045Z",
+  "run": "t3",
+  "tag": "thrall-elf-woman/magic#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 860,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 860
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1299
+  },
+  "cost": 0.01747
+ },
+ {
+  "at": "2026-11-16T16:17:44.736Z",
+  "run": "t3",
+  "tag": "thrall-orc-man/athletics#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 832,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 832
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1271
+  },
+  "cost": 0.01733
+ },
+ {
+  "at": "2026-11-16T16:17:45.793Z",
+  "run": "t3",
+  "tag": "thrall-easterner-woman/alchemy#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 802,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 802
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1241
+  },
+  "cost": 0.01718
+ },
+ {
+  "at": "2026-11-16T16:17:46.843Z",
+  "run": "t3",
+  "tag": "thrall-westerner-man/athletics#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 897,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 897
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1336
+  },
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:17:47.608Z",
+  "run": "t3",
+  "tag": "thrall-wolfkin-man/melee#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 938,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 938
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1377
+  },
+  "cost": 0.01786
+ },
+ {
+  "at": "2026-11-16T16:17:49.441Z",
+  "run": "t3",
+  "tag": "thrall-catkin-man/tailoring#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 828,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 828
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1267
+  },
+  "cost": 0.01731
  }
 ]

@@ -26,7 +26,15 @@ grid = ''.join(f'<figure class="cell"><a href="#{e(c["id"])}"><img src="{c["th"]
 det = ''.join(f'''<article class="pair" id="{e(c["id"])}"><header><h3>{e(c["name"])}</h3><p class="meta">{e(c["shown"])} · {e(c["g"])} · <b>{e(c["temp"])}</b> · restraints {e(c["weight"])}</p></header>
 <div class="pics"><figure><a href="{c["m"]}" target="_blank" rel="noopener"><img src="{c["m"]}" alt="merc splash" loading="lazy"></a><figcaption>Merc (E-0354)</figcaption></figure><figure><a href="{c["th"]}" target="_blank" rel="noopener"><img src="{c["th"]}" alt="thrall splash" loading="lazy"></a><figcaption>Thrall</figcaption></figure></div>
 <p class="note">{e(c["note"])}</p><details><summary>Thrall outfit as written</summary><p>{e(c["clothes"])}</p></details></article>''' for c in cards)
+T20 = json.load(open(os.path.join(here, 'temperaments.json')))
+ORDER = [k for k in T20 if not k.startswith('_')]
+pick = {}
+for c in news:
+    if c['id'].endswith('#t2') and c['temp'] == 'Defiant': continue  # the t2 wolf, redone angry in t3
+    pick[c['temp']] = c if c['temp'] not in pick or c['id'].endswith('#t3') else pick[c['temp']]
+temps = [pick[k] for k in ORDER if k in pick]
+tgrid = ''.join(f'<figure class="cell"><a href="{c["th"]}" target="_blank" rel="noopener"><img src="{c["th"]}" alt="{e(c["name"])}" loading="lazy"></a><figcaption><b>{e(c["temp"])}</b><span class="sub">{e(c["name"])} · {e(c["shown"])} {"♂" if c["g"] == "man" else "♀"} · restraints {e(c["weight"])}</span><span class="sub">{e(c["note"])}</span></figcaption></figure>' for c in temps)
 ngrid = ''.join(f'<figure class="cell"><a href="{c["th"]}" target="_blank" rel="noopener"><img src="{c["th"]}" alt="{e(c["name"])}" loading="lazy"></a><figcaption><b>{e(c["name"])}</b><span class="sub">{e(c["shown"])} {"♂" if c["g"] == "man" else "♀"} · {e(c["temp"])} · restraints {e(c["weight"])}</span><span class="sub">{e(c["note"])}</span></figcaption></figure>' for c in news)
 tpl = open(os.path.join(here, 'page-template.html')).read()
-open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{DETAIL}}', det).replace('{{FINDINGS}}', NOTES['_findings']).replace('{{N}}', str(len(cards))).replace('{{NEWGRID}}', ngrid).replace('{{FINDINGS2}}', NOTES.get('_findings2', '')).replace('{{NN}}', str(len(news))))
-print(len(cards), 'pairs', len(news), 'new')
+open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{DETAIL}}', det).replace('{{FINDINGS}}', NOTES['_findings']).replace('{{N}}', str(len(cards))).replace('{{NEWGRID}}', ngrid).replace('{{FINDINGS2}}', NOTES.get('_findings2', '')).replace('{{NN}}', str(len(news))).replace('{{TGRID}}', tgrid).replace('{{FINDINGS3}}', NOTES.get('_findings3', '')).replace('{{TN}}', str(len(temps))))
+print(len(cards), 'pairs', len(news), 'new', len(temps), 'temperaments')
