@@ -100,13 +100,17 @@ export function standingAt(rungs: number): Standing {
 }
 export const standingOf = (s: GameState): Standing => standingAt(rungsPaid(s));
 
-export interface RungView { at: number; reward: string; left: number; prize: boolean }
+export interface RungView { at: number; reward: string; left: number; prize: boolean; manpower: number; limit: number } // D-0815: what it adds to the manpower limit, and the limit after it
+/** D-0815: the overall manpower limit once rung k (0-based) is paid: base + perRung x (k + 1). */
+export const limitAfter = (k: number): number => P.prestige.manpower.base + P.prestige.manpower.perRung * (k + 1);
+/** D-0815: the words a rung's line carries beside its prize: "+0.5 manpower limit". */
+export const manpowerWords = (): string => `+${Math.round(P.prestige.manpower.perRung * 100) / 100} manpower limit`;
 /**
  * The next rung and how far held is from it, and (D-0426 item 4) the next big prize when the next rung is a small one: the top
  * bar and the header (both UIs) show what each pays.
  */
 export function nextRung(s: GameState): RungView & { held: number; next: RungView | null } {
-  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: r.note ? `${r.text} (${r.note})` : r.text, left: Math.max(0, r.at - held), prize: r.prize });
+  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: r.note ? `${r.text} (${r.note})` : r.text, left: Math.max(0, r.at - held), prize: r.prize, manpower: P.prestige.manpower.perRung, limit: limitAfter(r.index) });
   const r = rungFor(s, k);
   let j = k + 1;
   while (!r.prize && !rung(j).prize && j < k + 50) j++;
@@ -123,7 +127,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   while (rungAt(k) <= p.held && k < 200) {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
-    const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, ...(r.good ? { good: r.good } : {}) }; // D-0593: the popup's display
+    const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, ...(r.good ? { good: r.good } : {}), limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
     if (r.kind === 'gold') s.gold += r.amount;
     else if (r.kind === 'goods') s.stock[r.good!] = (s.stock[r.good!] ?? 0) + r.amount;
     else if (r.kind === 'relic') {
@@ -143,7 +147,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
       if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
-    const text = `Prestige ${r.at} reached: ${r.text}${where}.`;
+    const text = `Prestige ${r.at} reached: ${r.text}${where}. The manpower limit rises to ${Math.round(limitAfter(k) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
     find?.();

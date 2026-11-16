@@ -137,6 +137,8 @@ export interface BaseState {
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
    * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
   starved?: Record<string, Record<string, string[]>>;
+  /** D-0812 point 3: the Thrall masters (home mercs) who worked the Torture Chamber last week, set by runHomeWork; the thralls' Discipline reads its handled share. */
+  masters?: number;
   /** D-0740: last week's goods flows line by line (who made or used a good, and how), written wherever `flows` is, so a good's
    * lines sum to its made (+) and used (−); a line with `short` is something that went without (absent in an older save). */
   flowLines?: FlowLine[];
@@ -175,7 +177,7 @@ export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'roo
 
 /** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,
  * its kind and star, the good (goods), the relic's Type (relic) and where to find it now in words. */
-export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string }
+export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string; limit?: number } // limit: the manpower limit after it (D-0815)
 
 export type BaseEvent =
   | { t: 'built' | 'upgraded' | 'researched' | 'disabled' | 'enabled'; building: string; node?: string; text: string }

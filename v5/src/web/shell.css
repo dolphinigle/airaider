@@ -38,6 +38,10 @@ button.tb-block { border: 0; padding: 0 var(--s1); margin: 0; background: transp
 button.tb-block:hover { background: var(--dark-2); }
 .tb-pres { min-width: 180px; }
 .tb-mor { min-width: 140px; }
+.tb-man { min-width: 0; }
+.tb-man .tb-ic { font-size: var(--t-sm); }
+.tb-mpsub { font: 600 var(--t-xs) var(--body); color: var(--dark-muted); white-space: nowrap; }
+.tb-man.full .tb-mid { color: var(--hp-foe-l); }
 .tb-pnum { display: flex; align-items: baseline; gap: var(--s1); white-space: nowrap; line-height: 1.1; }
 .tb-pres .tb-ic { color: var(--prestige-l); font-family: var(--mono); }
 .tb-big { font: 700 var(--t-xl) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }

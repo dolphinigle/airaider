@@ -45,9 +45,11 @@ export type { FindView, ForgePreview, ForgeStep, Forger, PullCard, PullSkill, Pu
 export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, qualityGlyph, skillGlyph, traitGlyph } from './data';
 export type { IconShape } from './data';
-export { nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './base';
+export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export type { Rung, RungView } from './base';
+export { TORTURE, handledShare, handling, joinBlock, limitLines, manpowerFits, pastCapText, manpowerFull, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, unhandledWarning } from './base'; // D-0813, D-0815, D-0812 point 3
+export type { Handling, ManKind, ManpowerView } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,

@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { OFFICE, P, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes
+import { OFFICE, P, PIT, RESOURCE_GLYPH, TORTURE, YARD, handling, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -315,6 +315,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         <HuntFor s={s} cs={cs} send={send} />
         {name === 'Inn' && <WantedNotice s={s} cs={cs} send={send} />}
         <Captives s={s} name={name} cs={cs} send={send} />
+        {name === TORTURE && (() => { const h = handling(s); return <Panel className="bs-office" testid="handling"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">One Thrall master (a merc) handles {P.captives.thrallsPerMaster} thralls; with fewer, every thrall&apos;s Discipline falls in proportion.</p></Panel>; })()}
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>
     </section>

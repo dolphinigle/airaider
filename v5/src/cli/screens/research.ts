@@ -12,7 +12,7 @@ import type { GameState } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import {
   GOALS, buildingTree, buyPreviewText, gaugeScale, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap,
-  topBar, treeNodes, upkeep, upkeepState, type CostItem, type Goal, type RNode, type RTree,
+  limitLines, manpowerWords, pastCapText, topBar, treeNodes, upkeep, upkeepState, type CostItem, type Goal, type RNode, type RTree,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -51,6 +51,7 @@ function treeLines(s: GameState, t: RTree): string[] {
   const out = [`${t.icon} ${t.building.toUpperCase()}${t.state === 'built' ? ` · ${t.stepName}` : ''} · ${t.role}`];
   const key = keyText(t), full = t.state === 'built' ? `${t.stepName}: full at ${r1(gaugeScale(s, t.building))}` : '';
   out.push([key, full, `${t.ready} ready`, t.gate ? `research ${t.gate}` : ''].filter(Boolean).join(' · '));
+  if (t.building === 'Dormitory' || t.building === 'Captive Quarters') out.push(`Limits: ${limitLines(s).join(' · ')}${pastCapText(s, t.building) ? ` · ${pastCapText(s, t.building)}` : ''}`); // D-0813, D-0809 point 3
   for (const r of t.rows) {
     if (r.step) out.push(nodeLine(r.step).replace(`${r.step.icon} `, ''));
     else out.push(r.name);
@@ -119,7 +120,7 @@ const GOAL_WORDS: Record<string, Goal> = Object.fromEntries(GOALS.map(g => [g.go
 export const RESEARCH_SCREEN: Render = (s, viewArg) => {
   const words = (viewArg ?? []).map(w => w.toLowerCase()), text = words.join(' ');
   const tb = topBar(s), lib = libraryOpen(s), held = s.base.prestige.held, free = held - prestigeInUse(s);
-  const head = `RESEARCH · 🪙 ${s.gold} · ${lib ? `◆ ${free} free of ${held}` : '◆ closed (build the Library)'} · next prize at ◆${tb.goal.at}: ${tb.goal.reward} (${tb.goal.left} to go)`;
+  const head = `RESEARCH · 🪙 ${s.gold} · ${lib ? `◆ ${free} free of ${held}` : '◆ closed (build the Library)'} · next prize at ◆${tb.goal.at}: ${tb.goal.reward}, ${manpowerWords()} (${tb.goal.left} to go)`;
   const out: string[] = [head];
   const name = Object.keys(BUILDINGS).find(b => b.toLowerCase() === text);
   if (name) return [...out, ...treeLines(s, buildingTree(s, name))];

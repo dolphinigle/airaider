@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_GLYPH, choices, findView, goodsView, levelGate, levelSummary, mainScreen, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { NEED_GLYPH, choices, findView, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -112,7 +112,7 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
     pb.open ? `held ${num(pb.held)} · in use ${num(pb.inUse)} · free ${num(pb.free)}` : `held ${num(pb.held)} · the Library puts it to use`,
     live && `after this week ${num(pb.held)} → ${num(projected)}`,
     ...(live ? pb.dims : []).map(x => `${x.label} at ${Math.round(x.eff * 100)}%`),
-    `At ◆${g.at}: ${g.reward}${g.prize ? ' 🎁' : ''}`,
+    `At ◆${g.at}: ${g.reward}${g.prize ? ' 🎁' : ''}, ${manpowerWords()} (to ${mpText(g.limit)})`,
     g.next && `🎁 prize ◆${g.next.at}: ${g.next.reward}`,
   ];
   const body = <>
@@ -162,6 +162,19 @@ function MoraleBlock({ s, live, mean, levelCap, lv, onMorale }: { s: GameState; 
     : <div className="tb-block tb-mor" data-testid="morale" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
+/** D-0813, D-0815: manpower used against the overall limit (mercs + 0.75 a thrall), the two numbers on the bar with the breakdown under
+ *  them; red when no merc fits. The tip adds what raises the limit (the next Prestige rung). */
+function ManpowerBlock({ s }: { s: GameState }) {
+  const v = manpowerView(s);
+  const lines = ['Manpower', `${mpText(v.used)} used of ${mpText(v.limit)}: ${v.breakdown}`, `the next Prestige rung (◆${v.next.at}) raises the limit to ${mpText(v.next.limit)}`, 'captives in the pens take none', v.full ? 'full: no hire fits' : null];
+  return (
+    <div className={`tb-block tb-man${v.full ? ' full' : ''}`} data-testid="manpower" tabIndex={0} {...tip(lines)}>
+      <span className="tb-pnum"><span className="tb-ic" aria-hidden="true">👥</span><b className="tb-mid">{mpText(v.used)}</b><span className="tb-word">/ {mpText(v.limit)} manpower</span></span>
+      <span className="tb-mpsub" data-testid="manpower-breakdown">{v.mercs} mercs · {v.thralls} thralls ×{mpText(v.share)}</span>
+    </div>
+  );
+}
+
 export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, week }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void; onMorale?: () => void; week?: ReactNode }) {
   const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   const [menu, setMenu] = useState(false);
@@ -183,6 +196,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, w
       <Chip icon="🪙" n={b.gold} tone="gold" short={b.gold < 0} tip={['Gold', b.gold < 0 ? 'In debt: wages were paid into debt' : null]} />
       <PrestigeBlock pb={pb} live={live} onPrestige={onPrestige} />
       <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} lv={lv} onMorale={onMorale} />
+      <ManpowerBlock s={s} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}
