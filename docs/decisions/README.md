@@ -689,4 +689,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0812](D-0812-thralls-consume-less-and-need-mercs-to-look-after-them-the-shared-housing-limit-is-sized-for-both-pools.md) | Thralls consume less and need mercs to look after them; the shared housing limit is sized for both pools by the balancer | accepted | designer | 2026-11-16 |
 | [D-0813](D-0813-three-limits-mercs-by-the-dormitory-thralls-by-the-captive-quarters-and-an-overall-manpower-limit-with-its-own-upgrade.md) | "Three limits: mercs by the Dormitory, thralls by the Captive Quarters, and an overall manpower limit with its own upgrade" | accepted | designer | 2026-11-16 |
 | [D-0814](D-0814-the-mercs-needed-to-handle-thralls-make-a-thrall-cost-a-whole-merc-s-place-five-thralls-a-master.md) | The mercs needed to handle thralls make a thrall cost a whole merc's place: five thralls a master | accepted | designer | 2026-11-16 |
+| [D-0815](D-0815-the-overall-manpower-limit-rises-with-the-prestige-ladder-s-rungs.md) | The overall manpower limit rises with the Prestige ladder's rungs | accepted | designer | 2026-11-16 |
 <!-- index:end -->
