@@ -68,8 +68,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Sick Ward', 'Clean beds in a row.'), s('Surgery', 'A table, a saw, steady hands.'), s('Hospice', 'Quiet halls where wounds close.')],
     items: {
       Herbs: 'Herb Poultice', Bandages: 'Clean Bandages', Salve: 'Healing Salve', Splints: 'Splints', Potions: 'Potions', Surgery: 'Field Surgery',
-      Spirits: 'Spirits', Medicines: 'Medicines', 'Spirit essence': 'Blessed Water', Prosthetics: 'Steel Limbs',
+      Spirits: 'Spirits', Medicines: 'Medicines', 'Spirit essence': 'Blessed Water', Prosthetics: 'Steel Limbs', 'Patient beds': 'Patient Beds',
     },
+    specials: { 'Patient beds': 'opens the Patient beds: a bed heals one injury a week' }, // D-0799
   },
   'Common Room': {
     icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
@@ -143,9 +144,11 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Patterns: 'Patterns', Fulling: 'Fulling', 'Steel Needles': 'Steel Needles' },
   },
   Smithy: {
-    icon: '⚒️', role: 'Smiths forge iron, steel and tools here.', build: 'An anvil and a fire.', gold: 'Hotter Forge', verb: 'forges',
+    icon: '⚒️', role: 'Smiths forge iron, steel and tools here. Its Relic Forge upgrade turns Materials into relics.', build: 'An anvil and a fire.', gold: 'Hotter Forge', verb: 'forges',
     steps: [s('Forge', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Forge', 'Steel that sings when struck.')],
-    items: { 'Coal Fire': 'Coal Fire', Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
+    // D-0798, D-0799: the card names the relic forge, an upgrade the Smithy offers from the start
+    card: 'Relic Forge upgrade: Materials become relics · metal from Foundry', items: { 'Relic forge': 'Relic Forge', 'Coal Fire': 'Coal Fire', Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
+    specials: { 'Relic forge': 'opens the relic forge: Materials become relics' },
   },
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',

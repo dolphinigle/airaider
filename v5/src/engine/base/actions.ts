@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, dealAsk, effLevel, effLevelText, equipText, innSeekable, minStar, traitMorale } from '../roster';
+import { INN_SEEK_NODE, dealAsk, openForge, effLevel, effLevelText, equipText, innSeekable, minStar, traitMorale } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -17,7 +17,7 @@ import {
   slotAsk, slotOpen, slotScore, slotUnit, slotWants, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, FORGE_NODE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
@@ -68,6 +68,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   let blocked: string | null = null;
   if (n.max != null && copies >= n.max) blocked = 'maxed';
   else if (n.parent !== 'b' && !act[n.parent]) blocked = `needs ${treeOf(b.name).find(x => x.id === n.parent)?.label ?? n.parent}`;
+  else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'patient' && !act[BEDS_NODE]) blocked = 'needs Patient beds'; // D-0799: a second bed after the first
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
   else if (!libraryOpen(s)) blocked = 'build the Library first'; // D-0307: Prestige opens with the Library
   else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; }
@@ -233,7 +234,7 @@ export function openSlots(s: GameState): RelicSlotRef[] {
     if (slotOpen(s, ref)) out.push(ref);
     b.rooms.forEach((_, i) => { const r: RelicSlotRef = { kind: b.name === 'Dormitory' ? 'room' : 'cell', index: i }; if (slotOpen(s, r)) out.push(r); });
   }
-  for (const m of s.roster.mercs) out.push({ kind: 'equip', unit: m.id }); // D-0431: every merc's equipped slot is open
+  for (const m of s.roster.mercs) { const r: RelicSlotRef = { kind: 'equip', unit: m.id }; if (slotOpen(s, r)) out.push(r); } // D-0431, D-0799: once the first relic prize is paid
   return out;
 }
 export const slotName = (s: GameState, r: RelicSlotRef): string =>
@@ -522,7 +523,7 @@ function mercSlotChoices(s: GameState, unit: string): Choice[] {
   const h = s.base.buildings[u.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === unit) ?? -1;
   const slots: RelicSlotRef[] = [];
   if (i >= 0) { const r: RelicSlotRef = { kind: u.thrall ? 'cell' : 'room', index: i }; if (slotOpen(s, r)) slots.push(r); }
-  if (!u.thrall) slots.push({ kind: 'equip', unit });
+  if (!u.thrall) { const r: RelicSlotRef = { kind: 'equip', unit }; if (slotOpen(s, r)) slots.push(r); } // D-0799: once the first relic prize is paid
   return relicChoices(s, slots);
 }
 
@@ -590,7 +591,7 @@ export function makeBuilding(name: string, pos: number, wants: Want[] = hashWant
   const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Captive Quarters' ? P.base.cells[0]! : 0;
   return {
     // D-0760: a Morale building's worker place is not there until its opening tier (placeTier)
-    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: j.kind === 'worker' && placeTier(name) > 1 ? 0 : baseSlots(name, k), workers: [] })), toggles: {},
+    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade
     tiles: startTiles(name), relicWants: wants, relicAsk: isHousing(name) ? [] : ask,
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
@@ -683,8 +684,10 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
       if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
       if (n.kind === 'toggle') b.toggles[n.id] = true;
+      if (n.id === BEDS_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'patient') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0799: the first bed
       tally(s, 'upgrade');
       ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
+      if (n.id === FORGE_NODE) openForge(s, ev); // D-0797, D-0798, D-0799: the guaranteed Material and the forge's notice
       applyEff(s);
       return;
     }

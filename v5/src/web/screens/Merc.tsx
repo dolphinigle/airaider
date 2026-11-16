@@ -12,7 +12,7 @@ import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, 
 import {
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, equipOpen, equipOpensAt, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
@@ -303,7 +303,10 @@ function Relics({ s, cs, send, m }: Cs & { m: Merc }) {
   return (
     <div className="mc-relics">
       <span className="mc-rel" {...tip([m.thrall ? 'Cell relic' : 'Room relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`])}><span className="mc-gl" aria-hidden="true">{m.thrall ? '⛓️' : '🛏️'}</span><RoomSocket s={s} cs={cs} send={send} m={m} /></span>
-      {!m.thrall && <span className="mc-rel" {...tip(['Equipped relic', 'its Skill and Attribute qualities work on the merc'])}><span className="mc-gl" aria-hidden="true">🎒</span><RelicSocket s={s} cs={cs} send={send} slot={{ kind: 'equip', unit: m.id }} closed /></span>}
+      {!m.thrall && <span className="mc-rel" {...tip(['Equipped relic', 'its Skill and Attribute qualities work on the merc'])}><span className="mc-gl" aria-hidden="true">🎒</span>{equipOpen(s)
+        ? <RelicSocket s={s} cs={cs} send={send} slot={{ kind: 'equip', unit: m.id }} closed />
+        : <span className="rsock" data-testid="equip-locked"><Slot state="locked" size="sm" label="Own relic slot" tip={['Own relic slot', `Opens with the Prestige prize at ${equipOpensAt()} Prestige held`]}><TypeIcon type={m.equipAsk[0]} className="k-slot-pic" /></Slot>
+          <span className="note">🔒 Opens with the Prestige prize at ◆{equipOpensAt()}</span></span>}</span>}
     </div>
   );
 }

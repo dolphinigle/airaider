@@ -2,9 +2,9 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import { useEffect, useRef, useState } from 'react';
 import type { ScreenProps } from './props';
-import { KEY_EVENTS, RESOURCE_GLYPH, eventBanner, workDoes, type EventBanner } from '../../engine/index';
+import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeOpen, step, workDoes, type EventBanner } from '../../engine/index';
 import { RewardPopup } from '../RewardPopup';
-import type { Choice, GameState, Merc } from '../../engine/types';
+import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
 import { ChoiceBtn } from '../ui';
 import { Chip, Modal, tip } from '../kit';
@@ -184,5 +184,48 @@ export function EventBannerBox({ s, cs, send }: { s: ScreenProps['s']; cs?: Choi
         );
       })}
     </div>
+  );
+}
+
+// ------------------------------------------------------------ D-0798: a first-time unlock's notice (the relic forge)
+
+/** The listed choices that walk from this screen to `screen` (back first, at most three hops, tried on the pure step); null if none reaches it. */
+export function screenPath(s: GameState, screen: ScreenName): Choice[] | null {
+  const path: Choice[] = [];
+  for (let g = s, hop = 0; hop < 4; hop++) {
+    if (g.phase !== 'plan') return null;
+    if (g.screen.name === screen) return path;
+    const cs = choices(g), door = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === screen && !c.cmd.id);
+    if (door) return [...path, door];
+    const back = cs.find(c => c.cmd.t === 'back');
+    if (!back) return null;
+    path.push(back);
+    g = step(g, back.cmd).state;
+  }
+  return null;
+}
+
+export type Notice = Extract<GameEvent, { t: 'notice' }>;
+/**
+ * D-0798: the engine's notice (the relic forge opened) as the reward popup the key events use (D-0603): the title, every line written
+ * out (nothing in a hover) and one button, "To the forge" when the walk there is listed, else a plain close. Shown once, when it fires.
+ */
+export function NoticePopup({ s, n, act, onClose }: { s: GameState; n: Notice; act: ScreenProps['act']; onClose: () => void }) {
+  const path = n.go ? screenPath(s, n.go) : null;
+  return (
+    <RewardPopup open onClose={onClose} onButton={path ? () => { onClose(); for (const c of path) act(c.cmd); } : undefined} testid="notice-popup" sound="success" loud
+      title={n.title} art={<span aria-hidden="true">⚒️</span>} lines={n.lines} button={path ? 'To the forge ▸' : 'Got it'} />
+  );
+}
+
+/** D-0798 item 4: a held Material points at the forge (as the text UI's lists do): the line in words and, while the forge is open, a To the forge button. */
+export function ToForge({ s, act, className }: { s: GameState; act: ScreenProps['act']; className: string }) {
+  const open = forgeOpen(s), path = open ? screenPath(s, 'forge') : null;
+  return (
+    <p className={className} data-testid="to-forge">
+      <span aria-hidden="true">⚒️</span>
+      <span>{open ? "Materials become relics at the Smithy's forge." : "Materials become relics once the Smithy's Relic Forge upgrade is bought."}</span>
+      {path && <button type="button" className="btn small go" onClick={() => { for (const c of path) act(c.cmd); }}>To the forge ▸</button>}
+    </p>
   );
 }

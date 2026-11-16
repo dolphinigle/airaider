@@ -274,7 +274,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(traderAtWork(s)).toBe(false);
     s.quest.market = restockMarket(s);
     s = step(s, { t: 'open', screen: 'market' }).state;
-    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: goods only, recruits and other Unknowns need a Trader');
+    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: the small stock of goods'); // D-0795
     const ids = new Set(choices(s).flatMap(c => (c.cmd.t === 'buyWare' ? [c.cmd.ware] : [])));
     expect(s.quest.market.filter(w => ids.has(w.id)).every(w => !w.needsTrader)).toBe(true);
     expect(s.quest.market.filter(w => w.needsTrader).length).toBeGreaterThan(0);

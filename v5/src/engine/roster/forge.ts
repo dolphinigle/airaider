@@ -9,18 +9,52 @@
 import { P } from '../params';
 import { chance, float, int, pick, weighted, type RngState } from '../rng';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS, type QualityGroup, type RelicTrait, type RelicType, type WorkSkill } from '../data';
-import type { Choice, ForgeDraft, GameEvent, GameState, Lean, LeanResult, Material, Quality, Relic, TicketKind } from '../types';
+import type { Choice, ForgeDraft, GameEvent, GameState, Lean, LeanResult, Material, Quality, Relic, Ticket, TicketKind } from '../types';
 import { err, idNum, newId, round1, tally } from '../util';
 import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
 import { baseLevel, climbStar, levelStarCap } from './index';
-import { STRENGTH_WORD, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
-import { fitLines, openSlots, relicIn, slotAsk, slotName } from '../base';
+import { STRENGTH_WORD, ticketShown, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
+import { FORGE_NODE, activeNodes, equipOpen, equipOpensAt, fitLines, openSlots, relicIn, relicSlotsOpen, slotAsk, slotName, treeOf } from '../base';
+import { BUILDING_NAMES_DATA, RELIC_NAME } from '../data/names';
 import { pensOpen } from './captives';
 
 // ------------------------------------------------------------ the gate
 
-/** D-0427 (Claude's reading of "unlocked"): the forge stands once the Smithy is built; it needs no worker. */
-export const forgeOpen = (s: GameState): boolean => !!s.base.buildings.Smithy;
+/** D-0799 (designer: "the game should explicitly have an upgrade for smithy that allows it to forge relics"): the forge is open once
+ *  the Smithy's tier-1 Relic forge upgrade is bought and running (was: once the Smithy is built, D-0427); it needs no worker. */
+export const forgeOpen = (s: GameState): boolean => { const b = s.base.buildings.Smithy; return !!b && (activeNodes(s, b)[FORGE_NODE] ?? 0) > 0; };
+
+/**
+ * D-0798, D-0799: where a relic goes, in plain words for both UIs (the forge's notice and its reveal, the merc card): each kind of
+ * slot, open now or what opens it, named as the screens name it (rules' slotOpen is the truth these lines follow).
+ */
+export function relicSlotGuide(s: GameState): string[] {
+  const names = BUILDING_NAMES_DATA, dorm = s.base.buildings.Dormitory, cq = s.base.buildings['Captive Quarters'];
+  const housing = (b: string): string => {
+    const n = treeOf(b).find(x => x.kind === 'relic'), t = n?.tier ?? 2, step = names[b]?.steps[t - 2]?.name;
+    return `the ${b}${b.endsWith('s') ? "'" : "'s"} ${names[b]?.items?.[n?.label ?? ''] ?? n?.label ?? 'relic'} upgrade (from its ${step ? `${step} step, ` : ''}tier ${t})`;
+  };
+  const lit = (b: typeof dorm): boolean => !!b && (activeNodes(s, b).relic ?? 0) > 0;
+  return [
+    equipOpen(s) ? "Each merc's own relic slot: open now." : `Each merc's own relic slot: opens with the Prestige prize at ${equipOpensAt()} Prestige held (the first relic prize).`,
+    lit(dorm) ? 'Dormitory room slots: open now.' : `Dormitory room slots: open with ${housing('Dormitory')}.`,
+    relicSlotsOpen(s) ? 'Building slots: open now.' : `Building slots: open with the ${RELIC_NAME.name} research (offered once any building reaches tier 2).`,
+    lit(cq) ? 'Captive Quarters cell slots: open now.' : `Captive Quarters cell slots: open with ${housing('Captive Quarters')}.`,
+  ];
+}
+
+/** D-0798: the notice when the relic forge opens (the Relic forge upgrade bought): what it is, the Material that came with it, how to forge, where relics go. */
+export function forgeNotice(s: GameState, got: readonly Ticket[]): Extract<GameEvent, { t: 'notice' }> {
+  const title = 'The Relic Forge is open';
+  const lines = [
+    'The Smithy now forges relics: a Material becomes a relic, for gold, at once and with no worker.',
+    ...got.map(t => `A Material arrived with it: ${ticketShown(t)} (Lv ${t.level}). Identify it on the Unknowns screen, then forge it.`),
+    'To forge: open the forge at the Smithy, pick a Material, then its Type; a Skill quality is up to you.',
+    'More Materials are rare: quests drop them now and then, and the Market sometimes has one.',
+    'Where a relic goes:', ...relicSlotGuide(s).map(l => `  ${l}`),
+  ];
+  return { t: 'notice', id: 'forge', title, lines, go: 'forge', text: [`*** ${title.toUpperCase()} ***`, ...lines.map(l => `  ${l}`), '  (Open it from the base: forge.)'].join('\n') };
+}
 
 /**
  * The Unknown kinds that can be dealt now (quest drops, the Market, a free Unknown): recruit always, a captive only once the
@@ -266,10 +300,11 @@ function forge(s: GameState, p: ForgePreview, ev: GameEvent[]): void {
  * asks among its Type leans, else one an empty slot asks, else its strongest Type lean, so it can go into a slot at once (D-0426
  * item 5). Claude's reading.
  */
-export function prizeRelic(s: GameState, star: number, level: number): Relic {
+export function prizeRelic(s: GameState, star: number, level: number, prefer?: readonly RelicType[]): Relic {
   const id = newId(s, 'g'), leans = dealMaterialLeans(s.rng, star, levelStarCap(level)), rolled = rollMaterial(s.rng, star, level, leans, false);
   const g: Material = { id, name: materialName(s, id, materialLead(rolled.qualities)), level, ...rolled, text: ticketLine(s, { id, kind: 'material', star, leans }) };
-  const asks = openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
+  // `prefer`: the Types it must be dealt from when given (D-0799: the slots the prize opens), else the empty open slots' asks
+  const asks = prefer?.length ? [...prefer] : openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
   const type = (typeLeans(g).map(l => l.name as RelicType).find(a => asks.includes(a))) ?? asks[0] ?? firstType(g);
   return strike(s, g, type, null, 1, g.star, P.forge.spread.base);
 }
@@ -313,9 +348,11 @@ export function askedBy(s: GameState, type: RelicType): { open: number; all: num
 /** D-0427 (forge.md): the forge screen's text, for both UIs: the Materials, the picks so far, who lends the skill, the costs, and why it cannot forge. */
 export function forgeLines(s: GameState): string[] {
   const ro = s.roster, out = ['The forge (D-0427): pick a Material, its Type first, then optionally the Skill quality and its stars. Picks always land and cost Craftsmanship; the result is drawn around the expected value.'];
-  if (!forgeOpen(s)) return [...out, 'Build the Smithy to forge.'];
+  if (!forgeOpen(s)) return [...out, s.base.buildings.Smithy ? "Buy the Smithy's Relic Forge upgrade to forge." : "Build the Smithy, then buy its Relic Forge upgrade to forge."];
   out.push(`Materials (${ro.materials.length}):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
-  if (!ro.materials.length) out.push('  none: Materials drop from quests and sell at the Market.');
+  const waiting = ro.tickets.filter(t => t.kind === 'material').length;
+  if (waiting) out.push(`  ${waiting} Material Unknown${waiting === 1 ? '' : 's'} waiting: identify ${waiting === 1 ? 'it' : 'them'} on the Unknowns screen first.`);
+  if (!ro.materials.length && !waiting) out.push('  none: Materials drop from quests now and then, and the Market sometimes has one.');
   const last = lastForged(s);
   if (last) { // D-0426 item 5: the reveal, and where the new relic can go (its place choices are listed with the forge's)
     const r = last.relic;
@@ -323,6 +360,7 @@ export function forgeLines(s: GameState): string[] {
       `Just forged: ${r.name}, a ${r.type}: Craftsmanship ${starText(r.craftsmanship)}, ${last.luck} (shown ${last.expected}★, Material ${starText(r.star)})`,
       `  ${r.qualities.map(qualityText).join(', ')}; ${r.traits.length ? `traits ${r.traits.map(traitText).join(', ')}` : 'no traits'}`,
       ...(r.slot ? [`  Placed in ${slotName(s, r.slot)}.`] : [`  Where it fits (place it with the rel choices below, or later from the Stock screen):`, ...fitLines(s, r, '    ')]),
+      '  Relic slots:', ...relicSlotGuide(s).map(l => `    ${l}`), // D-0798 item 3: what is open and what opens the rest
     );
   }
   const d = normDraft(s, ro.draft), p = d && forgePreview(s, d);
