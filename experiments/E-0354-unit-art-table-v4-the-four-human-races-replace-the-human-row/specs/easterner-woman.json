@@ -584,9 +584,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with her feet planted wide, the kanabo held short below its head, smacking the studded head into her open left palm in a slow beat, glowering to the right",
-    "a": "the kanabo head lifted off her palm",
-    "b": "the kanabo head smacked into her palm, a hard glare"
+    "pose": "standing with her feet planted wide, the kanabo held short in both hands, slowly dragging its studded head along the ground before her geta in a scraping arc, glowering to the right",
+    "a": "the kanabo head scraping the ground by her left geta",
+    "b": "the kanabo head dragged across to her right geta, sparks flying, a hard glare"
    }
   },
   "posture": "crouching",
@@ -648,8 +648,8 @@
   "poses": {
    "splash": "stepping past across the panel on long legs, the miaodao held reverse-grip along her trailing forearm with the blade behind her, her other hand lifted beside her face with one finger raised, glancing coolly at the viewer",
    "idle": "side-on to the right with her feet a stride apart, the miaodao held point-down along her right leg in both hands, the red tassel hanging, her eyes half-closed",
-   "windup": "feet a stride apart, the miaodao drawn up across her body, the grip at her left hip and the blade angled up past her left shoulder, eyes to the right",
-   "attack": "one long gliding step to the right, the miaodao drawn out in a single level cut at full reach, both hands on the long grip, the red tassel streaming behind",
+   "windup": "feet a stride apart, the miaodao raised upright beside her right ear in both hands on the long grip, the blade pointing straight up, eyes to the right",
+   "attack": "a long deep step to the right, the miaodao brought straight down from above her head in both hands in one vertical chop, its tip ending low at full reach inside the box, the red tassel whipping up behind",
    "hurt": "pushed back a step onto her rear foot, the miaodao raised upright before her to block, lips tight, the sash end and the robe's hem torn, the trousers ripped at the calf, the robe whole over the bust",
    "victory": "half-turned away mid-step, the miaodao lowered point-down at her side, one finger raised beside her face: next",
    "serious": "a low wuxia stance with her feet wide and knees bent, the miaodao held upright behind her back along her spine, her free palm pushed out flat toward the right, cold eyes",
@@ -723,7 +723,7 @@
    "splash": "pole-vaulting sideways across the panel, both hands on the long spear planted butt-down below her, her legs swept up together in one straight line, the red tassel flying, grinning at the viewer",
    "idle": "bouncing on the balls of her feet, the spear held upright at her right side with its red tassel by her ear, her left hand out in an open-palm opera flourish",
    "windup": "up on her toes with her knees bent, the spear spun upright before her in both hands, its blade pointing up beside her head",
-   "attack": "a flying forward lunge to the right, her body stretched long, the spear thrust out level at full reach in both hands, the red tassel streaming",
+   "attack": "a whirling spear flourish to the right off her front foot, the spear spun in a blurred wheel at her side, its tip lashing out at full reach, the red tassel tracing a ring that ends inside the box",
    "hurt": "knocked off balance onto one foot, the spear clutched upright to her chest, eyes squeezed shut, the sash ends torn, the tunic hem ripped, the trousers torn below the knee, the tunic whole over the bust",
    "victory": "landing with her feet together in an opera flourish, the spear upright in her right hand, her left arm swept out wide to the side, a huge grin",
    "serious": "an opera stance on her right foot with the left knee lifted high, the spear held upright before her in both hands, the eyes wide and fierce to the right",
@@ -735,9 +735,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "standing with one foot on a short log on the ground, the spear slung upright on her back, sawing the log with a bow saw",
-    "a": "the bow saw pushed forward across the log under her foot",
-    "b": "the bow saw pulled back, sawdust falling from the log"
+    "pose": "crouched low on the balls of her feet, the spear slung upright on her back, splitting one short log standing on end at her feet with a hatchet in quick chops",
+    "a": "the hatchet drawn up beside her head, the short log whole on end at her feet",
+    "b": "the hatchet struck down, the short log split in two at her feet, a bright grin"
    }
   },
   "_kit": [
@@ -796,14 +796,14 @@
    "shocked": "flustered: the eyes wide and darting, the lips moving in a silent count, a spray of sweat drops"
   },
   "poses": {
-   "splash": "pivoting on one foot, the black shield swung out wide on her left arm, an arrow snapped against its bronze boss, the broad dao drawn back behind her head, a fierce earnest look at the viewer",
+   "splash": "kneeling on one knee behind the black shield planted upright on its rim before her, three snapped arrows stuck in its face, the broad dao held upright at her side, an earnest determined look at the viewer over the rim",
    "idle": "standing watchful with her boots apart, the black shield held on her left arm before her ribs, the broad dao held low along her right thigh, glancing to the right",
    "windup": "feet apart behind the black shield, the dao drawn back upright beside her head in her right hand, the shield's bronze boss leading to the right",
    "attack": "a long low cut to the right from a deep lunge, the broad dao swept out level at full reach under the black shield held up on her arm",
    "hurt": "rocked back on her heels behind the arrow-struck black shield, the dao up, teeth gritted, the jacket sleeves and puttees torn, the trousers ripped at the knee, the jacket whole over the bust",
    "victory": "standing with her boots apart, the dao point-down by her boot and the black shield on her arm, tying one more red knot into the tally cord at her belt with a proud smile",
-   "serious": "crouched low on bent knees behind the black shield held before her chest, only her eyes over its rim, the dao pointed out to the right past its edge",
-   "leisure": "kneeling on one knee, the dao across her raised knee, buffing the bronze boss of the black shield propped against her leg with a cloth until it shines",
+   "serious": "feet apart, the black shield slung on her back, the broad dao gripped upright before her centre line in both hands, jaw set, an earnest hard stare to the right",
+   "leisure": "standing on one foot, the dao through her belt and the black shield slung on her back, kicking a feathered shuttlecock up off the inside of her other boot, an earnest frown of focus",
    "rest": {
     "pose": "sitting on the ground with her legs stretched out, her back against the black shield stood on its rim behind her, the dao across her lap, nodding off",
     "a": "the chin dipping, the eyes shut",
@@ -819,7 +819,8 @@
   "_kit": [
    "dao",
    "shield"
-  ]
+  ],
+  "posture": "kneeling"
  },
  "dual-wield": {
   "_sheet": {
@@ -948,13 +949,13 @@
   },
   "poses": {
    "splash": "a dancer's deep lean back over one bent knee, the other leg stretched out on its toes, the long sword held at arm's length above her, its hilt ribbon trailing in an S-curve, smiling serenely at the viewer",
-   "idle": "a dancer's ready pose with one foot pointed forward, the long sword held reverse-grip along her right forearm with the point down, her left hand curved out at waist height",
+   "idle": "a dancer's ready pose with one foot pointed forward, the long sword held upright before her in her right hand with the hilt ribbon hanging, her left hand curved out at waist height",
    "windup": "turning on one foot, the long sword drawn back across her body to her left hip, the hilt ribbon wrapping round her, eyes to the right",
    "attack": "a spinning dance cut to the right, the long sword swept out level at full reach, the chima skirt flaring and the hilt ribbon streaming behind",
    "hurt": "stumbling back on one heel, the long sword held up before her, a pained wince, the jeogori sleeves and the hair ribbon torn, the chima hem ripped below the knee, the bodice whole",
    "victory": "a dancer's closing pose with one foot pointed forward, the long sword laid flat along her raised forearm at shoulder height, a radiant stage smile",
-   "serious": "held still on one foot with the other toe pointed behind her, the long sword upright along her forearm before her, the stage smile gone, eyes cold to the right",
-   "leisure": "standing with her weight on one hip, the long sword tucked point-down under her arm, admiring herself in one small hand mirror, touching the long binyeo pin",
+   "serious": "standing still with her feet together, the long sword point-down at her side, its hilt ribbon wound round her wrist, her other fist at her chest, the stage smile gone, eyes cold to the right",
+   "leisure": "standing with her weight on one hip, the long sword tucked point-down under her arm, fanning herself with one painted silk fan held open at her shoulder, eyes half-closed",
    "rest": {
     "pose": "sitting with her legs folded to one side, the chima spread round her, the long sword laid across her lap, fanning her face with one hand",
     "a": "fanning her face, catching her breath",
@@ -1038,9 +1039,9 @@
    },
    "work": {
     "trade": "Cooking",
-    "pose": "standing with her feet apart, one clay pot of congee held on her left forearm, stirring it in slow lazy circles with a long wooden spoon, eyes half-closed",
-    "a": "the long spoon circling slowly through the congee pot",
-    "b": "the spoon lifted from the congee pot for a slow taste"
+    "pose": "standing with her feet apart and knees soft, stretching one rope of noodle dough between her hands at chest height in slow, lazy pulls, eyes half-closed",
+    "a": "the hands brought together, the noodle dough folded double",
+    "b": "the arms spread wide at chest height, the noodle dough stretched long between them"
    }
   },
   "_kit": []
@@ -1175,7 +1176,7 @@
    "shocked": "cartoonish: the eyes turned to two small round dots, a tiny round 'o' of a mouth, one hairpin springing loose from her updo"
   },
   "poses": {
-   "splash": "gliding sideways across the panel in tiny steps, the iron war fan held open edge-out at arm's length like a blade, her other hand holding back her long sleeve, a soft modest smile at the viewer",
+   "splash": "a geisha's dance pose with one knee dipped and the toes turned in, the iron war fan opened and held up beside her face, the other hand holding back the long sleeve, a soft modest smile at the viewer",
    "idle": "standing with her toes turned in and her knees together, the iron fan held closed in both hands before her obi, the eyes lowered",
    "windup": "one small step back, the iron fan snapped open and drawn back across her body toward her left shoulder, the sleeve falling back from her wrist",
    "attack": "a precise sideways step to the right, the open iron fan swept out level at full reach, its steel ribs flashing, the long sleeve flowing behind",
@@ -1251,7 +1252,7 @@
    "shocked": "flustered: the face bright red, ducking behind her own raised hands, the eyes squeezed shut, a stream of sweat drops"
   },
   "poses": {
-   "splash": "leaning back side-on with her feet apart, the short recurved gakgung drawn to her cheek with the thumb ring at her jaw, aimed up and away to the side, her eyes cutting shyly to the viewer",
+   "splash": "standing with her knees together, tugging the hem of the borrowed elven tunic straight with one hand, the gakgung held upright at her side in the other, a shy blush, her eyes cutting to the viewer",
    "idle": "standing with her knees together, the short gakgung held upright before her chest in both hands like a little shield, peeking shyly over its grip",
    "windup": "side-on with her feet apart, an arrow nocked and the gakgung raised before her, the string half drawn back by her thumb ring",
    "attack": "side-on on the left with her feet planted apart, the gakgung at full thumb-draw, one long bamboo arrow loosed level to the right in a straight streak",

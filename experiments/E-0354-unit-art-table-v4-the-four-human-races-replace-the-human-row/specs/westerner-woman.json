@@ -287,7 +287,7 @@
   },
   "poses": {
    "splash": "boots planted apart in a swagger, the huge greatsword laid back over her shoulder along the panel's diagonal, one hand on its ricasso, the other toasting the viewer with one foaming tankard, a cocky grin",
-   "idle": "feet apart, the greatsword held upright at her right side by the grip, the blade rising past her beret, her left thumb hooked in her belt, a cocky grin to the right",
+   "idle": "feet apart, the greatsword carried point-down at a slant before her, her right hand on the long ricasso and the grip by her hip, her left thumb hooked in her belt, a cocky grin to the right",
    "windup": "feet set apart, the greatsword drawn back upright against her body in a half-sword grip, one hand on the grip at her hip and one on the ricasso at her chest, the point beside her face, one eye narrowed",
    "attack": "a long half-sword thrust to the right from a deep lunge, one hand on the grip and one on the ricasso, the greatsword's broad point driven out at full reach and ending inside the box, the beret feather flying",
    "hurt": "knocked back onto her rear heel, the greatsword held upright before her in both hands to block, teeth bared in a pained grin, one puffed sleeve slashed open, the hose torn below one knee, the beret knocked askew",
@@ -366,7 +366,7 @@
    "windup": "feet apart, the executioner's sword drawn back upright beside her right ear in both hands, the blade straight up",
    "attack": "a long graceful level sweep to the right, the executioner's sword swung out flat in both hands at full reach, her back foot pivoting, the square tip leading",
    "hurt": "knocked back on one heel, the sword held upright before her, wincing, the ruff crushed, one paned sleeve torn and the hose ripped at one thigh, the doublet whole over the bust",
-   "victory": "standing with her feet apart, the sword point-down beside her, wiping the blade very carefully with a white cloth, then glaring to the right as if daring anyone to comment",
+   "victory": "standing with her feet apart, the sword leaning upright against her shoulder, arms folded tight, chin turned up and away, eyes squeezed shut in a huffy 'hmph', cheeks pink",
    "serious": "feet set apart, the sword held upright before her centre line in both hands, perfectly still, the glare gone cold",
    "leisure": "standing with her weight on one hip, the sword leaning against her shoulder, secretly smelling one small posy of violets with a quick glance to the right",
    "rest": {
@@ -436,7 +436,7 @@
    "shocked": "indignant: the brows shot up, the mouth an affronted 'excuse me?', one hand on her chest"
   },
   "poses": {
-   "splash": "strolling forward with one hip swung out and her feet apart, the tall fasces held upright beside her, her free hand flicking the viewer out of the way, a smug half-lidded smile",
+   "splash": "feet apart, one hip swung out, the tall fasces held out before her at a slant like a barrier, its butt tapping the ground ahead of her sandal, a hand on her hip, a smug wink at the viewer",
    "idle": "feet apart with one hip out, the tall fasces held upright in her right hand with its butt by her sandal, her left hand on her hip, a smug look to the right",
    "windup": "feet apart, the fasces drawn back upright across her body in both hands, the axe blade by her left ear",
    "attack": "a long sweeping swing to the right, the fasces brought round level at full reach in both hands, the axe blade leading, the birch rods rattling",
@@ -510,13 +510,13 @@
    "shocked": "indignant: cheeks puffed red, eyes wide, a vein mark on the brow"
   },
   "poses": {
-   "splash": "striding forward across the panel, the rose shield held out on her left arm, the arming sword raised point-up beside her head in her right hand, laughing haughtily at the viewer, the tabard swirling",
-   "idle": "side-on to the right with her feet apart, the rose shield held forward on her left arm, the arming sword low at her right side, the chin raised",
+   "splash": "heels together, chin high, the back of her sword hand at her lips in an 'oh-ho-ho' laugh, the arming sword pointing up from it, the rose shield on her left arm turned to the viewer, the tabard swaying",
+   "idle": "side-on to the right with her feet apart, the rose shield held forward on her left arm, the arming sword held point-up beside her right shoulder, the chin raised",
    "windup": "feet set apart, the rose shield tucked in at her chest, the arming sword drawn back upright beside her right cheek, eyes narrowed",
    "attack": "bashing forward from the left with her feet apart, the rose shield punched out and the arming sword thrusting level to the right past its rim, the point ending inside the box, the tabard flying",
    "hurt": "knocked back on her heels, the rose shield raised before her face, the arming sword low in her right hand, wincing, the tabard torn at the hem and one side, a gauntlet strap snapped",
-   "victory": "feet together, the arming sword planted point-down before her under her right hand, the rose shield on her left arm, laughing haughtily with the chin raised",
-   "serious": "feet planted, crouched behind the raised rose shield, the arming sword's point resting on its rim aimed right, a hard glare over the rim",
+   "victory": "standing with her feet together, the arming sword planted point-down before her under her right hand, the rose shield on her left arm, dabbing one happy tear with a lace handkerchief, a trembling proud smile",
+   "serious": "feet apart and chin high, the arming sword point-down at her side, one red rose held out to the right between two fingers of her shield hand like a challenge, the rose shield on that arm, a cold haughty stare",
    "leisure": "standing with her weight on one hip, the arming sword at her hip and the rose shield leaning against her leg, smelling one red rose held up to her nose, eyes closed",
    "rest": {
     "pose": "kneeling on her heels, the rose shield leaning upright against her shoulder and the arming sword at her hip, one teacup and saucer in her hands",
@@ -660,7 +660,7 @@
    "shocked": "cartoonish: swirling spiral eyes, a dizzy pink blush, the mouth a wobbly zigzag"
   },
   "poses": {
-   "splash": "twirling on the toes of one boot as if dancing, the slim sabre held out at arm's length along the panel's diagonal, her other hand pressed to her cheek, the ponytail swinging, a bright happy smile at the viewer",
+   "splash": "sitting where she tripped, legs out and crossed at the ankle, the slim sabre held point-up in one hand as if she had just won, a butterfly on its tip, a bright happy smile at the viewer",
    "idle": "standing loosely with her feet apart, the sabre dangling point-down from two fingers at her side, her other hand twirling the end of her ponytail, a vacant happy smile to the right",
    "windup": "feet set apart, the sabre drawn back upright beside her cheek, humming with her eyes half-closed",
    "attack": "a wild spinning slash to the right as she trips forward onto one boot, the sabre flung out at full reach in a wide gleaming arc ending inside the box, a surprised little 'oh!' smile",
@@ -682,7 +682,8 @@
   },
   "_kit": [
    "sabre"
-  ]
+  ],
+  "posture": "sitting"
  },
  "unarmed": {
   "_sheet": {
@@ -737,16 +738,16 @@
   "poses": {
    "splash": "striding forward with her feet apart, one open palm thrust out flat toward the viewer as if ordering a halt, the other fist cocked at her hip, the bronze lantern swinging at her belt, a cool flat stare",
    "idle": "feet apart in a loose guard, both bracered fists low before her hips, the bronze lantern at her belt, a flat stare to the right",
-   "windup": "feet set, sinking low, both hands reaching forward open at waist height to grab, the lantern at her belt",
-   "attack": "a hard straight palm strike to the right off a long front step, her arm at full reach, her rear fist chambered at her hip, the lantern swinging at her belt",
+   "windup": "feet set, sinking low on her bent left leg, her right leg drawn in close, both bracered fists up at her chest, the lantern at her belt",
+   "attack": "a long low sweeping kick to the right, sinking onto her bent standing leg, her other leg swept out at full reach at ankle height, the lantern swinging at her belt, a curved dust trail ending inside the box",
    "hurt": "knocked back a step, both bracered forearms raised before her face, wincing, the tunic torn at the hem and one strap ripped, the breast-band and the shorts whole, the lantern swinging at her belt",
    "victory": "standing with her feet together, the lantern at her belt, writing a short line on her wax tablet with a stylus, not looking up",
-   "serious": "feet planted wide in a low wrestler's crouch, both open hands held forward at chest height, the lantern at her belt, eyes cold to the right",
-   "leisure": "standing with her weight on one leg, the lantern at her belt, cracking one walnut in her bare fist and eating the pieces one by one, flat-faced",
+   "serious": "feet apart, the bronze lantern unhooked from her belt and held up at head height in her left hand, her right fist clenched at her hip, a cold stare to the right",
+   "leisure": "standing with her weight on one leg, the lantern at her belt, tossing five small knucklebones up from her palm and catching them on the back of her hand, flat-faced",
    "rest": {
-    "pose": "sitting on her heels with her back straight, the lantern set before her knees, eyes closed, breathing slow",
-    "a": "eyes closed, a slow breath in",
-    "b": "a slow breath out, the shoulders dropping"
+    "pose": "sitting with her legs folded to one side, the lantern set beside her knee, chewing one heel of bread",
+    "a": "a bite of the bread",
+    "b": "chewing slowly, flat-faced, eyes on the right"
    },
    "work": {
     "trade": "Athletics",
@@ -885,13 +886,13 @@
    "shocked": "cartoonish: the eyes popped into two big round white circles, the jaw dropped, the tricorne jumping up off her hair"
   },
   "poses": {
-   "splash": "feet planted wide, the small iron anchor whirling round her in a circle on its heavy chain that loops across the panel, her other hand holding up one green rum bottle, laughing open-mouthed at the viewer, the coat tails flying",
+   "splash": "feet planted wide, the small iron anchor slung on its chain down her back, the green rum bottle swung up in a toast, singing off-key with her mouth wide at the viewer, the coat tails flying",
    "idle": "feet planted apart, the small iron anchor hanging on its heavy chain from her right fist at her knee, a few loops of chain wound round her forearm, her other hand tipping the tricorne back, laughing to the right",
-   "windup": "feet set wide, the anchor hauled up close beside her chest on a short length of chain, the rest of the chain wound round her forearm, a wide grin",
-   "attack": "a huge level swing to the right, the iron anchor flung out at full reach on its full length of chain and ending inside the box, her boots planted, the coat flaring",
+   "windup": "feet set wide, the anchor swung low by her right knee on a short length of chain, the rest of the chain wound round her forearm, a wide grin",
+   "attack": "a low hooking sweep to the right, the anchor flung skimming along the ground on its chain to full reach, one fluke hooking at ankle height inside the box, her boots planted, laughing",
    "hurt": "knocked back onto her heels, the anchor dropped clanking by her boot on the chain still in her fist, a yelp, one coat sleeve and the coat tails torn, the tricorne knocked askew",
-   "victory": "standing with one boot up on the anchor laid on the ground, the chain in her fist, her other fist pumped at chest height, laughing big",
-   "serious": "feet planted wide, the heavy chain pulled taut between both fists before her chest, the anchor hanging from it by her knee, the grin gone to a hard squint to the right",
+   "victory": "standing with one boot up on the anchor laid on the ground, the chain in one fist, raising the green rum bottle in a toast at chest height with the other, laughing big",
+   "serious": "feet planted wide, the anchor hanging still on a short length of chain from her right fist, her left hand tugging the tricorne down low over her eyes, the grin gone, a hard squint to the right",
    "leisure": "standing with one boot forward, the anchor hanging on its chain from her left hand, peering through one brass spyglass held to her eye, grinning",
    "rest": {
     "pose": "sitting on the ground with one knee up and her arm draped over it, the anchor beside her hip with its chain coiled in her lap, holding one green rum bottle",
@@ -965,12 +966,12 @@
    "attack": "side-on on the left with her feet apart, the short bow loosed, two arrows streaking level to the right one after the other, a grin",
    "hurt": "knocked back a step, the short bow held before her, wincing, one puffed sleeve torn and the skirt ruffle ripped, the bodice whole, the quiver at her hip",
    "victory": "standing with her feet apart, the short bow slung on her back, holding out her open palm to the right for payment, a cocky grin",
-   "serious": "down on one knee, the short bow held upright and drawn before her, one eye shut down the arrow, the grin gone",
+   "serious": "feet apart, one spare red-fletched arrow clamped in her teeth, a second nocked on the short bow held upright before her, the clumsy act dropped, eyes hard to the right",
    "leisure": "standing with her weight on one hip, the short bow slung on her back, counting a fistful of coins into the purse at her belt, humming smugly",
    "rest": {
-    "pose": "lying curled on one side with her head on her arm, the short bow hugged to her chest, napping",
-    "a": "asleep, a smug smile",
-    "b": "one eye cracked open"
+    "pose": "standing with her ankles crossed and her weight on one hip, the short bow slung on her back, one crisp apple in her hand",
+    "a": "a loud crunchy bite of the apple",
+    "b": "chewing, a smug grin, the apple tossed in her palm"
    },
    "work": {
     "trade": "Roguery",

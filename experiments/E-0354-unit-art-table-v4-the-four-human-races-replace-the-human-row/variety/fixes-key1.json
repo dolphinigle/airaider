@@ -73,7 +73,7 @@
   "id": "southerner-woman/two-handed-heavy",
   "path": "poses.rest",
   "new": {
-   "pose": "curled up on her side on the ground, knees drawn in, her head pillowed on one arm, the club laid along her back",
+   "pose": "sitting with her back against the club planted upright behind her, her legs stretched out and crossed at the ankle, asleep with her head tipped back",
    "a": "asleep, a little snore bubble",
    "b": "one eye cracked open at a smell, then shut again"
   },
@@ -95,11 +95,11 @@
   "path": "poses.work",
   "new": {
    "trade": "Intimidation",
-   "pose": "standing with her feet planted wide, the kanabo planted head-down beside her geta under her left hand, swinging one heavy iron key ring round her right forefinger, glowering to the right",
-   "a": "the iron key ring swung out at chest height, a hard glare",
-   "b": "the key ring caught jangling in her fist, a lazy smirk"
+   "pose": "standing with her feet planted wide, the kanabo held short in both hands, slowly dragging its studded head along the ground before her geta in a scraping arc, glowering to the right",
+   "a": "the kanabo head scraping the ground by her left geta",
+   "b": "the kanabo head dragged across to her right geta, sparks flying, a hard glare"
   },
-  "why": "same as westerner-man (and dragonkin-woman's fist): smacking the weapon into the open palm; westerner-man's sheepish glower keeps it, she rattles the keys"
+  "why": "same as westerner-man (and dragonkin-woman's fist): smacking the weapon into the open palm; westerner-man's sheepish glower keeps it; she scrapes the club along the ground (keys would repeat her own intimidation row)"
  },
  {
   "id": "easterner-man/two-handed-graceful",
@@ -134,7 +134,7 @@
  {
   "id": "northerner-woman/two-handed-graceful",
   "path": "poses.splash",
-  "new": "sitting on the ground with one knee up and her forearm draped over it, the other leg stretched out, the long nodachi leaning upright against her shoulder, head tipped back, a lazy half-lidded smile at the viewer",
+  "new": "lounging on the ground with one knee up and her forearm draped over it, the other leg stretched out, the long nodachi leaning upright against her shoulder, head tipped back, a lazy half-lidded smile at the viewer",
   "why": "trailing blade cluster (see easterner-man); the laid-back drifter sits instead, the key's only seated splash"
  },
  {
@@ -192,14 +192,14 @@
   "why": "small-cup cluster (see easterner-man), and his splash already raises the wine glass"
  },
  {
-  "id": "southerner-woman/two-handed-graceful",
+  "id": "southerner-man/two-handed-graceful",
   "path": "poses.rest",
   "new": {
-   "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the great-scimitar leaning upright against her shoulder, fanning her throat with one small palm-leaf fan",
-   "a": "fanning quickly, eyes closed",
-   "b": "the fan lowered, a slow sultry sigh"
+   "pose": "sitting cross-legged on the ground, the sword laid across his lap, one small silver plate of sweets on his palm, eating from it daintily",
+   "a": "lifting one sweet off the silver plate with two fingers",
+   "b": "chewing, eyes closed, the silver plate held level on his palm"
   },
-  "why": "same as southerner-man: legs folded to one side, the blade across the lap, a dainty bite or sip"
+  "why": "same as southerner-woman (same race): legs folded to one side with the blade across the lap; the key's only cross-legged rest"
  },
  {
   "id": "westerner-man/two-handed-graceful",
@@ -281,14 +281,14 @@
   "why": "same as catkin-woman: standing asleep with both hands stacked on the upright shaft"
  },
  {
-  "id": "westerner-woman/polearm",
+  "id": "northerner-woman/polearm",
   "path": "poses.rest",
   "new": {
-   "pose": "sitting on the ground leaning back on one hand, her legs stretched out and crossed at the ankle, the fasces leaning against her shoulder, picking at one small bowl of olives on her lap",
-   "a": "an olive popped into her mouth",
-   "b": "the stone flicked away, a smug smile"
+   "pose": "standing at her post with her heels together, the bardiche upright at her side in one hand, one hot meat pie in the other",
+   "a": "a bite taken from the pie, the face unchanged",
+   "b": "chewing slowly, a tiny pleased blink"
   },
-  "why": "four rests with the legs folded to one side (elf-woman, orc-woman, northerner-woman, her); same olives, new shape"
+  "why": "four rests with the legs folded to one side (elf-woman, orc-woman, westerner-woman, her); the kuudere guard eats standing at her post"
  },
  {
   "id": "easterner-woman/polearm",
@@ -444,11 +444,11 @@
   "path": "poses.work",
   "new": {
    "trade": "Smithing",
-   "pose": "standing with her feet apart, the round shield slung on her back and the bearded axe hooked at her belt, quenching one glowing company axe head held in tongs in a small water bucket at her feet, singing",
-   "a": "the glowing axe head held in the tongs above the small bucket at her feet",
-   "b": "the axe head plunged into the small bucket at her feet, a burst of steam, her mouth open in song"
+   "pose": "standing with her feet apart, the round shield slung on her back and the bearded axe hooked at her belt, oiling one loose company spearhead held up in her left hand with a rag, singing",
+   "a": "the rag at the base of the spearhead, her mouth open in song",
+   "b": "the rag drawn off the spearhead's tip, the steel gleaming"
   },
-  "why": "same as elf-woman: hammering a dent out of a company helmet on a small anvil"
+  "why": "same as elf-woman: hammering a dent out of a company helmet on a small anvil; armory upkeep instead (a quench would repeat her own smithing row)"
  },
  {
   "id": "southerner-man/dual-wield",
@@ -560,11 +560,11 @@
   "path": "poses.work",
   "new": {
    "trade": "Smithing",
-   "pose": "standing with his feet apart over one small anvil, the hand axe and the seax tucked through the back of his harness, hammering one glowing axe head with a smith's hammer, singing in time",
-   "a": "the smith's hammer drawn up to chest height, the glowing axe head on the small anvil",
-   "b": "the hammer struck down on the axe head on the small anvil, sparks flying, mouth open on the song"
+   "pose": "crouched with his feet apart, the hand axe and the seax tucked through the back of his harness, pumping one small hand bellows at his knee to stoke the forge, singing in time",
+   "a": "the bellows drawn open at his knee, mouth open on the song",
+   "b": "the bellows pressed shut, a gust of sparks to his right"
   },
-  "why": "same as wolfkin-man: sharpening a company sword on a whetstone"
+  "why": "same as wolfkin-man: sharpening a company sword on a whetstone; the forge bellows instead (an anvil would repeat his own smithing row)"
  },
  {
   "id": "easterner-man/single-weapon",
@@ -634,17 +634,7 @@
    "a": "the head tipped back, panting",
    "b": "wiping his brow with one wrist, laughing"
   },
-  "why": "five rests sit with the legs folded to one side and the blade across the lap (dragonkin-woman, easterner-woman, northerner-man, southerner-man, westerner-man); a cossack squat"
- },
- {
-  "id": "southerner-man/single-weapon",
-  "path": "poses.rest",
-  "new": {
-   "pose": "sitting with his knees drawn up and his arms loosely round them, the cutlass leaning upright against his shoulder, dozing with his chin on his knees",
-   "a": "asleep, a little smile",
-   "b": "one eye cracked open, the smile wider"
-  },
-  "why": "legs-folded cluster (see northerner-man)"
+  "why": "five rests sit with the legs folded to one side and the blade across the lap (dragonkin-woman, easterner-woman, northerner-man, southerner-man, westerner-man); a cossack squat (southerner-man keeps his)"
  },
  {
   "id": "westerner-man/single-weapon",
@@ -843,7 +833,7 @@
   "id": "southerner-man/unorthodox-melee",
   "path": "poses.rest",
   "new": {
-   "pose": "sitting cross-legged on the ground, the urumi coiled on the ground against his hip, fanning himself lazily with one palm-leaf fan",
+   "pose": "sitting with one leg stretched out and the other knee up, the urumi coiled on the ground against his hip, fanning himself lazily with one palm-leaf fan",
    "a": "the palm-leaf fan waved lazily",
    "b": "the fan stilled on his chest, eyes closed"
   },
@@ -887,9 +877,9 @@
   "id": "westerner-woman/bow",
   "path": "poses.rest",
   "new": {
-   "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the short bow across her lap, one crisp apple in her other hand",
+   "pose": "standing with her ankles crossed and her weight on one hip, the short bow slung on her back, one crisp apple in her hand",
    "a": "a loud crunchy bite of the apple",
-   "b": "chewing, a smug grin to the right"
+   "b": "chewing, a smug grin, the apple tossed in her palm"
   },
   "why": "same as southerner-man: curled on one side hugging the bow, asleep; lying fits him"
  },

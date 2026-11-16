@@ -550,8 +550,8 @@
    "shocked": "jolted awake: one eye still half-lidded, the other popped wide open, a drool line at the corner of the mouth, a big sweat drop"
   },
   "poses": {
-   "splash": "strolling sideways across the panel in one slow unhurried step, the long nodachi trailing point-down behind her from one loose hand, the other hand covering a yawn, half-lidded eyes on the viewer",
-   "idle": "standing loose with her weight on one leg, the nodachi held point-down along her right leg in one hand, the other hand tucked into her haori sleeve, eyes half-lidded",
+   "splash": "lounging on the ground with one knee up and her forearm draped over it, the other leg stretched out, the long nodachi leaning upright against her shoulder, head tipped back, a lazy half-lidded smile at the viewer",
+   "idle": "standing loose with her weight on one leg, the nodachi held upright in the crook of her left arm, its long blade rising past her ear, her right hand tucked into her haori sleeve, eyes half-lidded",
    "windup": "feet set apart and knees soft, the nodachi drawn back upright beside her right cheek in both hands, the long blade pointing up, eyes still half-lidded",
    "attack": "one unhurried step to the right, the nodachi swept out in a single long flat slash at full reach, a thin silver arc trailing the edge, her face still sleepy",
    "hurt": "knocked back on one heel, the nodachi held upright before her to block, one eye squeezed shut, the haori sleeves torn and the bodysuit ripped at the calves",
@@ -565,14 +565,15 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "crouched on her heels, the nodachi leaning upright against her shoulder, scaling one fish held by the tail with a small knife",
-    "a": "the small knife at the fish's tail, the fish held up by the tail",
-    "b": "the small knife drawn up to the fish's head, silver scales flicking off the fish"
+    "pose": "crouched on her heels, the nodachi leaning upright against her shoulder, sorting wild herbs from her palm into one small basket at her boots, unhurried",
+    "a": "one sprig of herbs lifted from her palm over the small basket at her boots",
+    "b": "the sprig dropped into the small basket at her boots, a lazy smile"
    }
   },
   "_kit": [
    "nodachi"
-  ]
+  ],
+  "posture": "sitting"
  },
  "polearm": {
   "_sheet": {
@@ -634,9 +635,9 @@
    "serious": "feet set apart, the bardiche upright beside her with its crescent blade turned edge-out to the right, her free hand resting on the bandolier of powder flasks, an unblinking stare",
    "leisure": "crouched on her heels, the bardiche leaning upright against her shoulder, one small dish of milk held out low at arm's length, her face turned away as if she is not doing it",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the bardiche leaning upright against her shoulder, one hot meat pie held in both hands",
+    "pose": "standing at her post with her heels together, the bardiche upright at her side in one hand, one hot meat pie in the other",
     "a": "a bite taken from the pie, the face unchanged",
-    "b": "chewing slowly, the pie lowered, a tiny pleased blink"
+    "b": "chewing slowly, a tiny pleased blink"
    },
    "work": {
     "trade": "Cooking",
@@ -715,9 +716,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart, the round shield slung on her back and the bearded axe hooked at her belt, hammering a dent out of one company helmet on a small stake anvil at waist height",
-    "a": "the small hammer drawn up to chest height, the helmet on the stake anvil",
-    "b": "the small hammer struck down on the helmet's dent on the stake anvil"
+    "pose": "standing with her feet apart, the round shield slung on her back and the bearded axe hooked at her belt, oiling one loose company spearhead held up in her left hand with a rag, singing",
+    "a": "the rag at the base of the spearhead, her mouth open in song",
+    "b": "the rag drawn off the spearhead's tip, the steel gleaming"
    }
   },
   "_kit": [
@@ -778,11 +779,11 @@
    "splash": "dropped low in a cossack dance squat on one heel, the other leg kicked out straight to the side, both shashka sabres crossed above her tall hat, a wry grin at the viewer",
    "idle": "feet apart and loose, both shashka sabres held point-down at her sides, the right one turning slowly in her wrist",
    "windup": "feet apart, both shashka sabres drawn back crossed before her chest, the blades up beside her face",
-   "attack": "a long lunge to the right, both shashka sabres cut down in a scissoring X at full reach, the open coat flaring behind her",
+   "attack": "striding in to the right on long steps, both shashka sabres whirled in blurred figure-eight rings at her sides, the front blade's ring at full reach, two silver loops ending inside the box, the open coat flaring",
    "hurt": "knocked back on one heel, both shashka sabres crossed before her to block, wincing, one coat sleeve torn, the trouser legs ripped and the hat knocked crooked",
    "victory": "standing with her feet apart, both shashka sabres tucked under one arm, tipping her tall lambskin hat with the other hand, a wry smile",
-   "serious": "feet planted, one shashka pointed straight to the right at arm's length at shoulder height, the other held back upright beside her ear, eyes narrowed",
-   "leisure": "standing with her feet apart, both shashka sabres crossed through her belt, strumming one small balalaika held at her hip, singing a marching song",
+   "serious": "feet planted, both shashka sabres held crossed low before her knees with the edges out, chin down under the tall lambskin hat, eyes narrowed to the right",
+   "leisure": "standing with her feet apart, both shashka sabres crossed through her belt, peeling one apple in a single long curl with a small knife, a wry smile",
    "rest": {
     "pose": "a deep squat on her heels with her forearms on her knees, both shashka sabres crossed through her belt, one short clay pipe in her mouth",
     "a": "a puff on the pipe, the eyes half-closed",
@@ -851,12 +852,12 @@
   },
   "poses": {
    "splash": "half-turned away with a huff, her feet apart, arms folded under her bust, the Viking sword held point-down in one fist against her hip, glaring back at the viewer, cheeks flushed",
-   "idle": "front foot toward the right, the Viking sword held low at her right side with the point angled forward, her left fist on her hip, chin up",
+   "idle": "front foot toward the right, the Viking sword held upright in her right fist before her chest with its blade by her cheek, her left hand gripping the amber beads, chin up",
    "windup": "feet apart, the Viking sword drawn up beside her right cheek in both hands, the point up, teeth gritted",
-   "attack": "a wide stepping forehand cut to the right, the Viking sword swept level at full reach, her crown braid swinging, the apron-dress flaring",
+   "attack": "stepping deep to the right, the Viking sword brought straight down from above her head in both hands in one heavy chop, its point ending low at full reach inside the box, her crown braid swinging",
    "hurt": "staggered back on one heel, the Viking sword up before her face to block, wincing, the linen underdress torn at the hem and the apron-dress ripped low at the ankles, the bodice whole",
    "victory": "standing with her feet apart, the Viking sword point-down at her side, her face turned away in a 'hmph' with the eyes shut, cheeks pink",
-   "serious": "feet apart, the Viking sword pointed straight to the right at arm's length, her other hand gripping the amber beads at her chest, a fierce glare",
+   "serious": "feet braced apart, the Viking sword held in a high guard beside her head, the hilt at her temple and the point angled forward toward the right, her other hand gripping the amber beads at her chest, a fierce glare",
    "leisure": "standing with her feet together, the Viking sword leaning upright against her hip, scribbling 'I am fine' on one scrap of parchment held against her palm, pouting",
    "rest": {
     "pose": "sitting on her heels, the Viking sword laid across her thighs, both hands on the blade, catching her breath",
@@ -1076,9 +1077,9 @@
   },
   "poses": {
    "splash": "charging across the panel in a long running stride, the hay fork levelled ahead of her along the diagonal in both hands, her braid flying, roaring with laughter at the viewer",
-   "idle": "feet planted wide, the hay fork held upright beside her in her right fist with its tines up, her left hand on her hip, rolling her shoulders",
+   "idle": "feet planted wide, the hay fork held at a slant across her body in both hands, its tines up past her left shoulder and the butt by her right hip, rolling her shoulders",
    "windup": "feet planted wide, the hay fork drawn back upright across her body in both hands, its tines by her left ear",
-   "attack": "a big lunging jab to the right, the hay fork thrust out level at full reach in both hands, its iron tines leading, laughing",
+   "attack": "a big two-handed swat to the right, the hay fork brought down from above her head with its iron tines slamming flat at full reach inside the box, a burst of straw, laughing",
    "hurt": "staggered back with the hay fork held upright before her, gritting her teeth, the kerchief torn, the leg wraps ripped, the bodice and the shorts whole",
    "victory": "standing with her feet apart, the hay fork planted tines-down beside her with one arm hooked round it, pumping her other fist at chest height with a roar",
    "serious": "feet braced wide, the hay fork held low and forward at her hip in both hands, the tines toward the right, the knuckles white, the grin gone",
@@ -1165,9 +1166,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the longbow slung on her back, gutting one fish laid across her raised knee with a small knife",
-    "a": "the small knife at the fish's gills on her knee",
-    "b": "the small knife drawn along the fish's belly on her knee"
+    "pose": "standing with her feet apart, the longbow slung on her back, threading cleaned fish by the gills onto one short drying cord held in her hands",
+    "a": "one fish pushed onto the drying cord at chest height",
+    "b": "the drying cord lifted, the fish hanging in a row, a small nod"
    }
   },
   "_kit": [

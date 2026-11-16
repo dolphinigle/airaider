@@ -287,7 +287,7 @@
    "shocked": "flustered: both huge hands flown up to his cheeks, the warm eyes wide and watery, a big sweat drop on the brow"
   },
   "poses": {
-   "splash": "standing square and huge with his feet planted wide, the massive iron maul hanging head-down from one fist beside his leg, the other hand raised palm-out in a gentle 'easy now', a shy smile at the viewer",
+   "splash": "standing square and huge, feet planted wide, the iron maul held upright at his right side with its head by his shoulder, his left hand raised palm-out in a gentle 'easy now', a shy smile at the viewer",
    "idle": "a heavy wide stance with his feet apart, the maul held upright at his right side by the haft under its head, the iron head by his shoulder, the left hand open and low, a mild look to the right",
    "windup": "feet set wide and knees bent, the maul angled down across his body in both hands, its iron head by his left knee, a sorry wince",
    "attack": "a huge rising upswing to the right from his bent knees, the maul swept up and out in both hands, its iron head at chest height at full reach, wincing apologetically",
@@ -369,11 +369,11 @@
    "hurt": "pushed back a half-step onto his rear foot, the zweihander held upright before him to block, one brow raised in mild annoyance, the crimson doublet torn open across his chest, one breeches leg slashed",
    "victory": "standing with his heels together, the zweihander planted point-down beside him under one hand on its crossguard, checking one small brass pocket watch in his other palm with a satisfied nod",
    "serious": "side-on to the right with his feet a stride apart and knees soft, the zweihander held low before him point-down in both hands, the wavy tip near his front boot, the half-smile gone, half-lidded eyes steady",
-   "leisure": "standing with his ankles crossed, the zweihander leaning upright against his shoulder, swirling one glass of red wine at chest height and sniffing it with half-lidded eyes",
+   "leisure": "standing with one foot crossed behind the other, the zweihander leaning upright against his shoulder, one small fencing manual open in his hand, turning a page with his thumb, a faint dry smile",
    "rest": {
-    "pose": "kneeling on his heels, the zweihander standing upright against his shoulder, two fingers pressed to his own wrist, eyes closed, counting his pulse",
-    "a": "two fingers on his wrist, the lips counting",
-    "b": "a small satisfied nod, the eyes still closed"
+    "pose": "standing with his heels together, the zweihander planted point-down before him under his left hand on the crossguard, two fingers of his right hand pressed to his throat, counting his pulse",
+    "a": "two fingers at his throat, the lips counting",
+    "b": "a small satisfied nod, the eyes closed"
    },
    "work": {
     "trade": "Athletics",
@@ -441,11 +441,11 @@
    "splash": "leaning his weight on the long halberd planted upright beside him, one boot crossed over the other, tipping one leather wine flask upside down over his open mouth to catch the last drop, a cocky bleary grin at the viewer",
    "idle": "feet wide and swaying slightly, the halberd held upright at his right side with its butt beside his boot, the short sword at his hip, his left hand rubbing his temple, a cocky squint to the right",
    "windup": "feet set wide, the halberd drawn back upright in both fists, its axe blade raised beside his head, gritting his teeth through the headache",
-   "attack": "a long stumbling lunge to the right, the halberd thrust out level in both hands with its back hook turned to snag at full reach, roaring through the hangover",
+   "attack": "a heavy staggering chop to the right, the halberd's axe blade brought down from over his head in both fists, biting the ground at full reach at the right end of the box, roaring through the hangover",
    "hurt": "knocked back onto his heels, the halberd held upright before him, a pained squint, the breastplate hanging on snapped straps, the doublet ripped open across his chest, one hose leg torn",
    "victory": "standing with his feet wide, the halberd planted upright under one arm, hugging its shaft like a drinking buddy, his free hand tipping the plumed helm to the right, a bleary grin",
    "serious": "feet set wide, sober in an instant: the halberd lowered to a slant before him in both fists with its spike aimed up toward the right, the grin gone, red-rimmed eyes narrowed",
-   "leisure": "squatting on his heels, the halberd leaning upright against his shoulder, counting his last three copper coins in one palm with a dismayed frown",
+   "leisure": "standing with his feet wide, the halberd leaning upright against his shoulder, one arm flung out at shoulder height, eyes shut and mouth wide, belting a drinking song, cheeks flushed",
    "rest": {
     "pose": "sitting slumped on the ground with his knees up, his back against the upright halberd held in the crook of his arm, the plumed helm tipped down over his eyes, dozing",
     "a": "snoring with the mouth open",
@@ -523,15 +523,15 @@
    "serious": "planted with his feet wide, the rondache braced before him with his shoulder behind it, the broad sword held upright behind the shield, eyes hard over its rim",
    "leisure": "standing with his feet apart, the rondache slung on his back and the sword sheathed at his hip, squirting a thin stream of wine into his mouth from one leather bota held out at arm's length",
    "rest": {
-    "pose": "kneeling on one knee, the rondache propped against his raised knee and the sword sheathed at his hip, wiping his brow with a kerchief",
-    "a": "the kerchief at his brow, eyes shut",
-    "b": "the kerchief lowered, a slow breath"
+    "pose": "sitting cross-legged on the ground, the rondache leaning against his back and the sword sheathed at his hip, one hard ship's biscuit in his hand",
+    "a": "tapping the biscuit on his knee with a clonk",
+    "b": "biting it with a stoic grimace"
    },
    "work": {
     "trade": "Leadership",
-    "pose": "standing with his feet apart, the rondache on his left arm, beating the time of a drill with the flat of the broad sword against the shield's rim, calling the count",
-    "a": "the flat of the sword drawn back from the rondache rim",
-    "b": "the flat of the sword struck on the rondache rim, his mouth open on a count"
+    "pose": "standing with his feet apart, the rondache on his left arm and the broad sword sheathed at his hip, drilling the line with one brass whistle on a cord",
+    "a": "the brass whistle at his lips, cheeks puffed, the rondache on his arm",
+    "b": "the whistle dropped on its cord, his right hand chopping forward to the right at chest height"
    }
   },
   "_kit": [
@@ -676,15 +676,15 @@
    "serious": "feet a stride apart, the slender sword lowered point-down to the right in a hanging guard, the red rose in his sash, the other hand raised open at chest height, the smile gone, eyes hard",
    "leisure": "standing with his weight on one hip, the slender sword at his side, plucking petals one by one off one red rose and mouthing she loves me, she loves me not",
    "rest": {
-    "pose": "sitting sideways with his legs folded, the slender sword leaning upright against his shoulder, the red rose in his sash, biting into one ripe peach",
+    "pose": "kneeling on one knee, the slender sword leaning upright against his shoulder, the red rose in his sash, biting into one ripe peach",
     "a": "a slow bite of the ripe peach",
     "b": "licking the juice off his thumb with a wink"
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with his feet apart in a slow sword dance for the room, the slender sword turned in a lazy arc at chest height, its tassel swirling, the red rose in his sash",
-    "a": "one foot stepping out, the slender sword arcing at chest height, the tassel swinging wide",
-    "b": "turned on his heel, the slender sword drawn in to his chest, a small bow of the head"
+    "pose": "standing with one foot forward, the slender sword at his side and the red rose in his sash, strumming one small lute held at his hip, singing a serenade for the room",
+    "a": "strumming the lute, mouth open in song, eyes half-closed",
+    "b": "one hand lifted off the lute strings to blow a kiss to the room, a wink"
    }
   },
   "_kit": [
@@ -905,9 +905,9 @@
    "serious": "feet wide in a low lunge, the trident angled down toward the right in one hand, the net held open low in the other like a shield, the flirt gone, the eyes sharp",
    "leisure": "standing with his ankles crossed, the trident leaning upright against his shoulder and the net over his arm, sniffing one lace handkerchief, eyes closed, delighted",
    "rest": {
-    "pose": "sitting on the ground with one knee up, the trident leaning upright against his shoulder, the net bundled at his hip, squeezing one wineskin at arm's length",
-    "a": "a thin stream of wine squirting from the wineskin into his open mouth",
-    "b": "the wineskin lowered, wiping his lips with a grin"
+    "pose": "squatting on his heels, the trident leaning upright against his shoulder and the net bundled at his hip, one bunch of grapes held up in his hand",
+    "a": "biting one grape off the bunch",
+    "b": "chewing with a sparkling wink"
    },
    "work": {
     "trade": "Artistry",
