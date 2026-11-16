@@ -747,4 +747,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0868](D-0868-the-hunter-s-lodge-keeps-meat-or-hides-one-at-a-time.md) | The Hunter's Lodge keeps making meat or hides, one at a time (D-0867 withdrawn) | accepted | designer | 2026-11-16 |
 | [D-0869](D-0869-meat-and-hides-only-at-the-pasture-the-herbalist-lodge.md) | Meat and hides come only from the Pasture; the Hunter's Lodge becomes the Herbalist Lodge (herbs, flowers, honey, fish) | accepted | designer | 2026-11-16 |
 | [D-0870](D-0870-thrall-art-tables-follow-the-merc-table-rules-with-a-loosene.md) | Thrall art tables follow the merc table rules with a loosened similarity check | accepted | designer | 2026-11-16 |
+| [D-0871](D-0871-one-tile-per-recipe-tea-and-meal-trimmed-mushrooms-at-the-hunter-s-lodge.md) | A production tile runs one recipe, picked with the good; tea and meal recipes trimmed; mushrooms gathered at the Hunter's Lodge | accepted | designer | 2026-11-16 |
 <!-- index:end -->
