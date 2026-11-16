@@ -31,13 +31,13 @@ describe('D-0818: the four human peoples', () => {
     expect(src).not.toMatch(/pick\(s\.rng, RACES\)/);
   });
 
-  it('the four together keep one race\'s share, each a quarter of it, by P.roster.raceWeight', () => {
-    const n = 24000, counts: Record<string, number> = {};
+  it('D-0826: every race equally common by P.roster.raceWeight, so humans are 4 in 9', () => {
+    const n = 27000, counts: Record<string, number> = {};
     for (let k = 0; k < n; k++) { const r = pickRace(seedRng(k * 7 + 1)); counts[r] = (counts[r] ?? 0) + 1; }
     const humans = HUMAN_RACES.reduce((a, r) => a + (counts[r] ?? 0), 0);
-    expect(humans / n).toBeGreaterThan(1 / 6 - 0.015);
-    expect(humans / n).toBeLessThan(1 / 6 + 0.015);
-    for (const r of HUMAN_RACES) { expect(counts[r]! / humans, r).toBeGreaterThan(0.22); expect(counts[r]! / humans, r).toBeLessThan(0.28); }
+    expect(humans / n).toBeGreaterThan(4 / 9 - 0.015);
+    expect(humans / n).toBeLessThan(4 / 9 + 0.015);
+    for (const r of RACES) { expect(counts[r]! / n, r).toBeGreaterThan(1 / 9 - 0.01); expect(counts[r]! / n, r).toBeLessThan(1 / 9 + 0.01); }
     // the roll itself: 1200 recruits, the four come up evenly among the humans
     const rolled = many(1200, 11).map(raceOf), hs = rolled.filter(isHuman);
     for (const r of HUMAN_RACES) expect(hs.filter(x => x === r).length / hs.length, r).toBeGreaterThan(0.17);
@@ -87,7 +87,7 @@ describe('D-0818: the four human peoples', () => {
       const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
       const user = promptFor(req).user;
       expect(user).not.toMatch(/northern human|western human|eastern human|southern human|northerner|westerner|easterner|southerner/i);
-      expect(user).not.toMatch(/\b(african|arab|arabian|muslim|islamic)\b/i); // the Arabesque Style is not a race cue
+      expect(user).not.toMatch(/\b(afric\w*|arab|arabian|muslim|islamic)\b/i); // no real-world region for the southern, no religious cue (the Arabesque Style is no race cue)
       return user.split('\n').find(l => l.startsWith("A character's card"))!;
     };
     expect(card('easterner')).toMatch(/^A character's card: an East Asian human (man|woman), once/);
@@ -95,7 +95,7 @@ describe('D-0818: the four human peoples', () => {
     expect(card('westerner')).toMatch(/^A character's card: a European or Latin human (man|woman), once/);
     expect(card('southerner')).toMatch(/^A character's card: a Persian or Polynesian human (man|woman), once/);
     expect(card('wolfkin')).toMatch(/^A character's card: a wolfkin (man|woman), once/);
-    expect(Object.values(RACE_NAMES).map(x => `${x.shown} ${x.ai}`).join(' ')).not.toMatch(/african|black/i);
+    expect(Object.values(RACE_NAMES).map(x => `${x.shown} ${x.ai}`).join(' ')).not.toMatch(/\b(afric\w*|black)\b/i);
   });
 });
 

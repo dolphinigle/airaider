@@ -2,12 +2,12 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a dragonkin man, once a sailor. How they were met: a chained smuggler from the river docks.
+A character's card: an elf man, once a sailor. How they were met: a chained smuggler from the river docks.
 Traits: Diligent.
 They already know Roguery (locks, traps and sneaking), Doctor (wounds and sickness).
 work: the two other skills that fit them best, from: Leadership (leading people), Mining (digging and rock), Athletics (climbing and running), Negotiation (talk and bargains).
 battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
-room: their room's style, from: Rustic, Ancient, Martial.
+room: their room's style, from: Rustic, Elven, Martial.
 background: their exact former trade in one or two words, a specific kind of sailor.
 name: a given name that fits them, starting with Ve.
 Archetypes that fit them, and how each talks:
@@ -74,7 +74,7 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "type": "string",
    "enum": [
     "Rustic",
-    "Ancient",
+    "Elven",
     "Martial"
    ]
   },
