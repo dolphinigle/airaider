@@ -42,6 +42,7 @@ for (const t of files) {
       if (HW && !HW.test(r.look ?? '')) p.push(`${r.key}: look does not name the ${r.heritage} look`);
       if (!/\bskin\b/i.test(r.look ?? '')) p.push(`${r.key}: look does not name the skin colour`);
       if ((r.body_note ?? '').trim().split(/\s+/).length < 3) p.push(`${r.key}: body_note should carry the skin on the bare body in a few words`);
+      if (/^(westerner|easterner|southerner)-man$/.test(t) && /\b(chest|body|belly|arm|leg|forearm) hair|\bhairy\b|treasure trail/i.test([r.look, r.body_note, r.clothing].join(' '))) p.push(`${r.key}: body hair is the Northerner's alone (designer: "body hair exclusive for nords only")`);
       if (t.startsWith('westerner') && /\bolive\b/i.test((r.look ?? '') + ' ' + (r.body_note ?? '') + ' ' + r.skin)) p.push(`${r.key}: olive skin is Southern, not Western`);
     }
     const def = Q.keys.find(k => k.key === r.key);
