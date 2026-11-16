@@ -39,6 +39,12 @@ section { display: grid; gap: 14px; }
 .spr img { width: 100%; max-width: 124px; display: block; margin: 0 auto; }
 .spr figcaption { color: #e9e4ee; font-size: 12px; line-height: 1.3; margin-top: 4px; }
 .spr figcaption span { color: #a39dab; }
+
+.buls { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.bul { margin: 0; display: grid; gap: 6px; align-content: start; }
+.bul img { width: 100%; display: block; border-radius: 4px; }
+.bul figcaption { font-size: 13px; }
+@media (max-width: 900px) { .buls { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .merc { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
 .merc .meta { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0; }
@@ -70,6 +76,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <h2>At sprite size</h2>
   <p class="lede" style="margin:0">The idle sprite of each, cut from its sheet at the same scale (one box is 2.2 m), the size it stands at in battle.</p>
   <div class="stage"><div class="sprites">{{SPRITES}}</div></div>
+</section>
+<section>
+  <h2>Bulge wording test</h2>
+  <p class="lede" style="margin:0">The Nordic man's splash with trouser wordings (direct, about $0.018 each): A to D the first round, E to H naming what is inside, S1 to S3 one wording at three sizes. Close-up on top, the whole figure below. The aim: the crotch of the trousers looks a little full, with no outline drawn.</p>
+  <div class="buls">{{BULGE}}</div>
 </section>
 <section>
   <h2>Each character</h2>

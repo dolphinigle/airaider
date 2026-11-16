@@ -1,5 +1,5 @@
 # E-0354 review page: python3 page.py <run> <out dir>  ->  <out>/index.html, <out>/img/*.jpg
-import html, json, os, sys
+import html, json, os, re, sys
 from PIL import Image
 here = os.path.dirname(os.path.abspath(__file__)); run, out = sys.argv[1], sys.argv[2]
 os.makedirs(os.path.join(out, 'img'), exist_ok=True)
@@ -7,7 +7,7 @@ rows = json.load(open(os.path.join(here, 'sample-rows.json')))
 RACES = [('northerner', 'Northern human'), ('westerner', 'Western human'), ('easterner', 'Eastern human'), ('southerner', 'Southern human')]
 DRESS = {'northern': 'Northern', 'western': 'Western', 'eastern': 'Eastern', 'southern': 'Southern'}
 OWN = {'northerner': 'northern', 'westerner': 'western', 'easterner': 'eastern', 'southerner': 'southern'}
-HER = {'nordic': 'Nordic', 'slavic': 'Slavic', 'medieval': 'Medieval European', 'mediterranean-latin': 'Mediterranean / Latin', 'japanese': 'Japanese', 'korean': 'Korean', 'chinese': 'Chinese', 'desert': 'Desert', 'beach': 'Beach / island', 'tribal': 'Tribal', 'indian': 'Indian-style', 'gothic-victorian': 'Gothic / Victorian'}
+HER = {'nordic': 'Nordic', 'slavic': 'Slavic', 'medieval': 'Medieval European', 'mediterranean-latin': 'Mediterranean / Latin', 'european': 'European', 'roman': 'Roman', 'japanese': 'Japanese', 'korean': 'Korean', 'chinese': 'Chinese', 'desert': 'Desert', 'beach': 'Beach / island', 'tribal': 'Tribal', 'indian': 'Indian-style', 'gothic-victorian': 'Gothic / Victorian'}
 e = html.escape
 def jpg(src, dst, size=None, box=None):
     im = Image.open(src).convert('RGB')
@@ -30,7 +30,8 @@ cards, lineup, sprites = {}, {}, []
 for race, shown in RACES:
     for g in ('man', 'woman'):
         t = f'{race}-{g}'; r = rows[t][0]; sp = json.load(open(os.path.join(here, 'specs', t + '.json')))[r['key']]
-        fid = f"{t}__{r['key']}"; S = os.path.join(here, 'raw', run, fid + '-splash.png'); H = os.path.join(here, 'raw', run, fid + '-sheet.png')
+        fid = f"{t}__{r['key']}"; R = [x for x in run.split(',') if os.path.exists(os.path.join(here, 'raw', x, fid + '-sheet.png'))][-1:]  # runs in order, newest wins
+        S = os.path.join(here, 'raw', R[0] if R else run, fid + '-splash.png'); H = os.path.join(here, 'raw', R[0] if R else run, fid + '-sheet.png')
         if not (os.path.exists(S) and os.path.exists(H)): continue
         s = jpg(S, fid + '-splash.jpg'); h = jpg(H, fid + '-sheet.jpg')
         idle = key(H, fid + '-idle.png', (4, 4, 252, 337))
@@ -54,6 +55,13 @@ for i in cards.values():
 <p class="tags"><span class="chip her">{e(i["her"])}</span><span class="chip skin">{e(i["skin"])} skin</span>{chip(i)}</p></header>
 <div class="pics"><a href="{i["s"]}" target="_blank" rel="noopener"><img src="{i["s"]}" alt="splash and faces" loading="lazy"></a><a href="{i["sheet"]}" target="_blank" rel="noopener"><img src="{i["sheet"]}" alt="sprite sheet" loading="lazy"></a></div>
 <dl><dt>Face</dt><dd>{e(i["face"])}</dd><dt>Outfit</dt><dd>{e(i["clothes"])}</dd></dl></article>'''
-tpl = open(os.path.join(here, 'page-template.html')).read()
+# the bulge wording test (D-0588): run "bulge", four trouser wordings on the Nordic man's splash, beside s1
+BV = json.load(open(os.path.join(here, 'tests', 'bulge.json'))) if os.path.exists(os.path.join(here, 'tests', 'bulge.json')) else {}
+bul = ''
+for k, f, txt in [('s1', os.path.join(here, 'raw', 's1', 'northerner-man__two-handed-heavy-splash.png'), 'loose undyed wool trousers full at the front (as drawn in s1)')] + [(i.split('-')[-1], os.path.join(here, 'raw', 'bulge', i.replace('/', '__') + '-splash.png'), re.split(r'belt(?: with nothing hanging from it)?, ', v['clothes'])[1].split(', cross-gartered')[0]) for i, v in BV.items()]:
+    if not os.path.exists(f): continue
+    full = jpg(f, f'bulge-{k}-full.jpg', size=(390, 520), box=(0, 0, 768, 1024)); zoom = jpg(f, f'bulge-{k}-zoom.jpg', size=(360, 360), box=(200, 380, 560, 740))
+    bul += f'<figure class="bul"><img src="{zoom}" alt="crotch close-up {k}"><img src="{full}" alt="splash {k}" loading="lazy"><figcaption><b>{e(k)}</b> {e(txt)}</figcaption></figure>'
+tpl = open(os.path.join(here, 'page-template.html')).read().replace('{{BULGE}}', bul)
 open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{SPRITES}}', spr).replace('{{DETAIL}}', det).replace('{{N}}', str(len(cards))))
 print(len(cards), 'cards')

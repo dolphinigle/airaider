@@ -708,4 +708,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0829](D-0829-guild-vaults-are-a-late-game-thing-decay-is-only-slight-time-pressure.md) | Guild Vaults are a late-game thing; decay is only slight time pressure | accepted | designer | 2026-11-16 |
 | [D-0830](D-0830-the-split-basket-stays-with-the-benched-tier-budgets.md) | The split basket stays, with the benched tier budgets; no own-budget rule | accepted | claude | 2026-11-16 |
 | [D-0831](D-0831-manpower-limits-as-built.md) | "Manpower limits as built: two decimals shown, the blocked line names the rung that fits, cells soft-capped like rooms, master places ranked 90" | accepted | claude | 2026-11-16 |
+| [D-0832](D-0832-the-western-human-s-mask-is-european-or-roman-human.md) | The Western human's mask is "European or Roman human" (no "Latin") | superseded → D-0833 | designer | 2026-11-16 |
+| [D-0833](D-0833-the-western-human-s-mask-is-european-or-greco-roman-human.md) | The Western human's mask is "European or Greco-Roman human" | accepted | designer | 2026-11-16 |
+| [D-0834](D-0834-western-is-castle-roman-and-greek-cultures-olive-skinned-mediterranean-is-southern.md) | Western humans are the castle, Roman and Greek cultures; olive-skinned Mediterranean looks are Southern | accepted | designer | 2026-11-16 |
 <!-- index:end -->
