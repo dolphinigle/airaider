@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which need, dread and toggle draws break the designer's budgeting principle (what an item draws follows how hard its good is to make), what one rule fixes the class, which steps ask goods the base cannot reach by then, and what one bench pass at the end must read and tune?
 verdict: An item now draws its tier's WP budget of its good (D-0791); with decay retuned to 0.75% gold / 0.25% goods / 1% perishable, hard's budget 2.75 and two auto-player habits (a luxury item gives way to the basic needs' share of its good; a thirsting base staffs its water first), every 6 x 120 line holds but won easy 96% and one Prestige-trap seed; no merc leaves
-decisions: [D-0789, D-0790, D-0791, D-0792]             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0789, D-0790, D-0791, D-0792, D-0793, D-0794]             # decisions it led to or proposed, e.g. [D-0005]
 commit: code/balance-2026-11-16 (from main c828e8cea)
 ---
 
@@ -200,6 +200,63 @@ Probes not kept (12 x 60): `ladderPushRungs` 5 and 8 (no change on the trap seed
 | peak skill star at hire | | 2.8★ | 2.7★ | |
 
 Other checks: the Contracts Broker left unstaffed to week 24 on seeds 1 and 4 with decay (the decay builder's note) is the same seed churn its test has recorded since D-0431 (two or three seeds flip with every rng change), not an early squeeze. Herbs on seed 2: the Hunter's Lodge (the herb maker) is built in week 23 after eight Prestige buildings and its one worker is often taken; the luxury-item habit stops the Herbal bath taking the Medicine's herbs.
+
+### Follow-up round (branch `code/balance-2026-11-16b`, from main 1e4c53092; D-0793)
+
+The coordinator's brief: build the habit that keeps a Prestige building's only worker home when its absence would dim (not the Dormitory's rooms), and the idle-beds habit; nothing else moves unless they push a line out.
+
+| line | window | R4 | **R5: both habits (final)** | beds only | keep-home only |
+|---|---|---|---|---|---|
+| won e / m / h | 97-100 / 90-96 / 85-93 | 96 / 94 / 93 | 98 / 94 / **94** (2nd half 98 / 96 / 97) | 96 / 93 / 91 | 98 / 96 / 94 |
+| hard's shown odds, wk 41-80 | 50-62% | 50.9 | 52.7 | 50.2 | 55.4 |
+| rungs 60 / 120 | 25-30 / 37-40 | 26.5 / 37.3 | 25.3 / 37.5 | 28.0 / 39.2 | 26.8 / 38.0 |
+| rungs 60, 12 x 60 (lowest) | no seed under 20 | 19 | **15** (seed 6) | 22 | 22 |
+| gold at 120 | 1,500-2,000 | 1,933 | **2,111** | 2,253 | 1,519 |
+| mercs who left (6 x 120; 12 x 60) | none | 0; 0 | **3; 3** (seed 6, Drink, wk 26-36) | 0; 0 | 0; 0 |
+| deaths per 100 wk (bench) | 0.8-2.5 | 1.4 | 0.8 | 0.8 | 0.4 |
+| injuries per 100 wk (games) | | 86.3 | 66.9 | | |
+| injured share; in bed, wk 81-120 (games) | | 22.1%; 5.4% | 13.1%; 3.1% | | |
+| herbs out (median a seed); no medicine | | 5; 1 | 5; 1 | 5; 1 | 4; 1 |
+| trap seed 6 (12 x 60): water / wood / herbs out, wk | | 8 / 24 / 45 | 23 / 24 / 47 | | |
+
+Seed 6 alone, 60 weeks (rungs at 60; left): both 15 (3 left); keep-home only 22 (0); beds only 27 (0); neither 19 (0). Seeds 1-6 of the 6 x 120 set are the first halves of the same games as the 12 x 60 set, so the trap is one game path in twelve, hit with both habits on and not with either alone.
+
+Seed 6's first 30 weeks with both habits (`early.ts`): weeks 5-15 it researches seven Prestige buildings in a row (Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum at ◆5 to ◆35 each), Prestige in use 39 -> 135 by week 10, with 8 mercs and two away every week (an unstaffed Prestige building holds nothing, D-0666); in week 10 in use passes held (135 against 128) and the auto-player disables the Dormitory's tier 2 and rooms 5-8 first, so the roster stays at 8 for 30 weeks while it lets one to three recruits go each week; weeks 13-14 the need buildings' research (Tavern, Bathhouse, Laundry, Infirmary) is disabled, Morale -0.2 with every merc unmet; from week 15 Enable / Disable flips each week as held swings with who is away, and wounded mercs are sent. The root is the first step: Prestige buildings researched faster than they can be staffed. Not tried (the brief: no third lever).
+
+Kept: both habits (each what a sensible player does). Golden re-based once, full suite once (below).
+
+### R6: open a Prestige building only when it can be staffed (D-0794)
+
+The root of the trap (above: seven Prestige buildings researched in weeks 5-15 with 8 mercs) as a habit: no further Prestige research while more than one Prestige building stands unstaffed (nobody worked it last week, or researched and not built), nor while in use plus its cost would pass the held with this week's squad away; a dip frees the newest unstaffed Prestige building's research first and the Dormitory last.
+
+| 12 x 60 | keepPrestigeWorker | rungs at 60 by seed | left | note |
+|---|---|---|---|---|
+| strict (any empty place unstaffed, none ahead) | on | 17, 18, 20, 28, 28, 21, 23, 10, 23, 20, 28, 23 | 0 | every ladder slowed (6 x 120: 22.0 / 31.8) |
+| strict | off | 29, 29, 21, 16, 24, 27, 31, 10, 26, 22, 26, 28 | 0 | |
+| loose, read from the Jobs as they stand | on | (seeds 1, 7 STUCK in week 47) | | a Curator looped Museum <-> Tavern: the gate read the Jobs the plan was moving |
+| loose, from last week's work, away check on | on | 25, 29, 21, 27, 29, **16**, 28, 33, 26, 31, 27, 26 | 0 | |
+| loose, away check off | on | 25, 29, 21, 27, 29, 13, 27, 34, 26, 23, 27, 26 | 0 | |
+| **loose, away check on (final, r6e)** | **off** | **28, 30, 22, 31, 29, 30, 27, 31, 28, 31, 28, 28** | **0** | trap seed 6: 30 |
+
+Final R6 (6 x 120 bench and the games; flags: `staffBeforePrestige` on, `prestigeAhead` 1, `prestigeAwayCheck` on, `keepPrestigeWorker` off, `bedAnyInjured` on; hard 2.75):
+
+| line | window | R4 | R5 | **R6** |
+|---|---|---|---|---|
+| won e / m / h | 97-100 / 90-96 / 85-93 | 96 / 94 / 93 | 98 / 94 / 94 | **97 / 91 / 93** |
+| hard's shown odds, bench wk 41-80 | 50-62% | 50.9 | 52.7 | **64.8** (wk 81+ 64.2; games 65 / 64) |
+| gold at 60 / 120 | -; 1,500-2,000 | 2,418 / 1,933 | 1,031 / 2,111 | **1,211 / 2,178** |
+| rungs 60 / 120; first rung | 25-30 / 37-40; wk 2-3 | 26.5 / 37.3 | 25.3 / 37.5 | **28.3 / 38.8**; wk 2-3 |
+| rungs 60, 12 x 60 (lowest) | 20 or more | 19 | 15 | **22** |
+| deaths per 100 wk (bench; games) | 0.8-2.5 | 1.4; 1.4 | 0.8; 0.8 | **0.7; 0.7** |
+| injuries per 100 wk; injured share wk 81-120 | | 86; 22% | 67; 13% | 84; 14% |
+| mercs who left (6 x 120; 12 x 60) | none | 0; 0 | 3; 3 | **0; 0** |
+| Morale-walled (bench, by seed) | 10-40% | 8-12% | | 9-10% |
+| gold held wk 91-120 (games) | levels off | 3,154 | | 2,128 |
+| decay wk 1-30 | | gold 1.6% of gold in | | gold 1.5%, goods 0.43 WP a week |
+| goods out, seed-weeks (water / wood / linen / herbs); no medicine | | 8 / 26 / 120 / 86; 32 | | 0 / 10 / 50 / 22; 8 |
+| XP a level every N wk (fighters) | | 2.8 / 6.1 / 8.6 / 13.1 | | 2.6 / 5.5 / 8.8 / 14.4 |
+
+Hard's budget stepped once to 2.8 (R7: hard's odds 58.6%, gold 1,763, won 96 / 93 / 92, rungs 24.5 / 37.8, but seed 2 at 15 rungs by week 60 on both sets): not kept. The coordinator's condition for the step was won hard and gold both over their windows; in R6 won hard is 93%, inside, so hard stays at 2.75, and the trap line holds on every seed only there.
 
 ## Verdict
 
