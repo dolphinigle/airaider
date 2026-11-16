@@ -713,5 +713,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0834](D-0834-western-is-castle-roman-and-greek-cultures-olive-skinned-mediterranean-is-southern.md) | Western humans are the castle, Roman and Greek cultures; olive-skinned Mediterranean looks are Southern | accepted | designer | 2026-11-16 |
 | [D-0835](D-0835-unit-art-the-bulge-has-four-sizes-set-in-the-table-and-writt.md) | Unit art: the bulge has four sizes, set in the table and written by the pose writer with fixed phrases | superseded → D-0837 | designer | 2026-11-16 |
 | [D-0836](D-0836-the-human-races-as-built.md) | "The human races as built: values, one name table, one weighted pick, stand-in names, glyphs" | accepted | claude | 2026-11-16 |
-| [D-0837](D-0837-unit-art-the-bulge-has-two-settings-none-or-large-very-large.md) | Unit art: the bulge has two settings, none or large; very large is dropped | accepted | designer | 2026-11-16 |
+| [D-0837](D-0837-unit-art-the-bulge-has-two-settings-none-or-large-very-large.md) | Unit art: the bulge has two settings, none or large; very large is dropped | superseded → D-0838 | designer | 2026-11-16 |
+| [D-0838](D-0838-unit-art-a-third-of-the-bara-musclegut-and-bear-men-carry-th.md) | unit art: a third of the bara, musclegut and bear men carry the large bulge, not half | accepted | designer | 2026-11-16 |
 <!-- index:end -->
