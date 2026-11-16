@@ -17,12 +17,12 @@
 - `easterner-man/throwing` (Japanese runaway shinobi): standing with his feet apart and his arms folded, the bandolier of spikes across his chest, one throwing spike twirled in his fingers, a scornful sniff to the right
 - `easterner-man/firearm` (Japanese ashigaru matchlock gunner): standing with his feet apart, the matchlock grounded upright beside him, already ramming the next shot down its barrel, eyes on the ramrod, not on the shot
 - `easterner-man/unorthodox-ranged` (Chinese rope-dart street performer): standing with his bare feet together, the rope dart coiled in one hand, the other palm held out at chest height for coins, a big grin
-- `easterner-man/fire-magic` (Korean bathhouse fire-stoker): standing with his feet apart, the iron fire tongs tucked under one arm, blowing a little curl of flame off one fingertip, a sly wink
-- `easterner-man/frost-magic` (Korean winter scholar): standing with his feet together, tucking the frost brush into his sleeve, turning his chin aside with a cold little 'hmph'
+- `easterner-man/fire-magic` (Korean bathhouse fire-stoker): leaning back on his heels with his hands clasped behind his head, the iron fire tongs hooked in the waistband of his bath drawers, steam curling off his shoulders, a lazy sly grin
+- `easterner-man/frost-magic` (Korean winter scholar): standing with his feet together, writing one last small frosted character in the air at chest height with the frost brush, the faintest satisfied smile
 - `easterner-man/lightning-magic` (Korean thunder-step dancer): hopping on one foot, the ribboned staff upright in one hand, the other fist pumped at chest height, crackling with sparks
 - `easterner-man/dark-magic` (Japanese death-poem shadowcaster): standing with his feet together, the scroll unrolled down from one hand, striking out one name on it with the brush, a disappointed sneer
 - `easterner-man/elemental-magic` (Chinese five-phase master): standing with his feet together, the gourd-topped staff in the crook of his arm, sipping from the gourd at its top with a serene smile, the orbs settling round him
-- `easterner-man/blood-magic` (Korean palace blood-physician): standing with his feet together, the rack of vials at his hip, holding one fresh blood vial up at eye level and tying a tiny label to it, smiling sweetly
+- `easterner-man/blood-magic` (Korean faint-hearted blood-physician): standing with his feet together, the silver lancet tucked under his thumb, winding a fresh linen bandage round his own cut palm, a relieved earnest smile
 - `easterner-man/unorthodox-magic` (Japanese wind-chime mage): standing with his feet together, holding the wind chimes up beside his face and tapping one glass bell with a fingertip, eyes closed, a happy smile
 - `easterner-man/fae` (Korean fairy-kissed drifter): standing with his ankles crossed, one hand smoothing his tousled hair back, a glowing petal caught between two fingers of the other, a sparkling wink
 - `easterner-man/holy` (Korean soup-pot healer): standing with his feet apart, holding out one steaming ladle to the right with the small black pot in his other arm, a beaming smile: eat up
@@ -31,12 +31,12 @@
 - `easterner-man/draconic` (Chinese river-dragon keeper): standing with his feet together, the long spear upright beside him, his free hand stroking the slim teal river dragon's head as it rests on his forearm, unbothered
 - `easterner-man/animal-companion` (Korean Jindo-dog wanderer): standing with his feet apart, the walking stick in one hand, high-fiving the white Jindo dog's paw as it jumps up at his chest, laughing
 - `easterner-man/unorthodox-spirit` (Japanese tanuki-statue thief): bending down with his feet apart to slap the raised paw of the clay tanuki statue at his knee, a shameless crooked grin
-- `easterner-man/nature` (Chinese mountain tea-grower): standing with his feet together, the woven tea basket on his hip, offering one small cup of tea forward to the right in both hands, a shy smile
+- `easterner-man/nature` (Chinese mountain tea-grower): standing with his feet together, the woven tea basket on his hip, a small shy bow with his big hands pressed together at his chest, cheeks pink
 - `easterner-man/athletics` (Japanese sumo strongman): standing with his bare feet wide, the cart shaft planted upright beside him, his free hand held flat before his chest in a polite sumo chop of thanks, a calm smile
 - `easterner-man/mining` (Chinese kaolin-clay digger): standing with his feet apart, the long-handled pick upright at his side, breaking the lump of white kaolin into three pieces on his palm with a delighted salesman's grin
 - `easterner-man/cooking` (Chinese noodle-pulling chef): a deep showman's bow from the waist with one foot drawn back, the noodle rope draped over his forearm, his free hand swept out wide
-- `easterner-man/crafting` (Japanese nail-less joiner): standing with his feet apart, arms folded with the long pull saw and the wooden mallet tucked under one arm, one curt approving nod
-- `easterner-man/tailoring` (Korean hanbok tailor): standing with his feet together, the bolt of silk under his arm and the long shears in hand, holding up one finished silk ribbon at chest height, one small satisfied nod
+- `easterner-man/crafting` (Japanese nail-less joiner): a short formal bow from the waist with his heels together, the long pull saw held point-down at one side and the wooden mallet at the other, his eyes staying up and stern
+- `easterner-man/tailoring` (Korean riverside launderer): standing with his feet apart, both wooden paddles tucked under one arm, his other hand cupped beside his mouth as if telling a juicy secret to the right, a gleeful grin
 - `easterner-man/survival` (Japanese matagi mountain hunter): standing with his feet together, the long hunting spear upright beside him, his free hand raised flat before his face in a quiet thanks, eyes closed
 - `easterner-man/artistry` (Chinese painted-face opera general): standing with his feet apart, the long opera spear upright beside him, one fist on his hip and his chin lifted proudly, soaking in the applause
 - `easterner-man/negotiation` (Korean back-frame peddler): standing with his feet apart, the back-frame on his back, scratching the back of his head with a bashful laugh
@@ -45,53 +45,53 @@
 - `easterner-man/lore` (Korean court astronomer): standing with his feet together, the armillary sphere under one arm, one finger raised in a correction, chin up, a smug look
 - `easterner-man/smithing` (Japanese swordsmith): standing with his feet together, the forge hammer at his side, holding the glowing blade up at chest height in the tongs and giving it one silent nod
 - `easterner-man/roguery` (Korean roof-running thief): standing with his feet crossed, the short curved knife tucked in his sash, one plum blossom on his fingertip blown off to the right, a sly grin
-- `easterner-man/animal-handling` (Chinese cormorant fisherman): standing with his feet apart, the long bamboo pole leaning against him, the black cormorant on his forearm holding up a fish in its beak, a sleepy proud smile
-- `easterner-man/doctor` (Chinese silver-needle acupuncturist): standing with his feet crossed, the needle roll tucked under his arm, blowing out the little burning herb cone on his fingertip with a wink
+- `easterner-man/animal-handling` (Chinese cormorant fisherman): standing with his feet apart, the long bamboo pole leaning against him, the black cormorant on his forearm holding up a fish in its beak, beaming at it like a proud father
+- `easterner-man/doctor` (Chinese silver-needle acupuncturist): standing with his feet crossed, the needle roll tucked under his arm, one silver needle held between his lips like a grass stalk, a slow wink and one finger beckoning to the right
 - `easterner-man/alchemy` (Chinese powder-corps mixer): standing with his feet apart, the smoking mortar bowl on his hip, a thumbs-up at chest height, his face soot-blackened round a huge grin
-- `easterner-man/beast-form` (Japanese oni-blood brawler): half-changed with the two yellow horns still on his brow, standing with his feet apart, one cuffed fist pounding his chest, a fanged laugh
+- `easterner-man/beast-form` (Japanese oni-blood brawler): half-changed with the two yellow horns still on his brow, standing with his feet apart, brushing dust off one shoulder with the back of his cuffed hand, a bored fanged smirk
 
 ### easterner-woman
 
 - `easterner-woman/two-handed-heavy` (Japanese kanabo sukeban): standing with her feet apart, the kanabo planted head-down beside her geta under one hand, jerking her other thumb at her own chest, a smug grin
-- `easterner-woman/two-handed-graceful` (Chinese miaodao swordswoman): half-turned away mid-step, the miaodao lowered point-down at her side, one finger raised beside her face: next
+- `easterner-woman/two-handed-graceful` (Chinese drunken-sword heroine): standing with her feet apart, the miaodao planted point-down beside her under one hand, raising the wine gourd to the right in a cheerful toast with the other, a loud laugh
 - `easterner-woman/polearm` (Chinese red-tassel spear acrobat): landing with her feet together in an opera flourish, the spear upright in her right hand, her left arm swept out wide to the side, a huge grin
 - `easterner-woman/weapon-and-shield` (Chinese silver-convoy guard): standing with her boots apart, the dao point-down by her boot and the black shield on her arm, tying one more red knot into the tally cord at her belt with a proud smile
 - `easterner-woman/dual-wield` (Japanese twin-kodachi kunoichi): crouched low on her toes, both kodachi tucked into her red obi, a V-sign held beside one winking eye
 - `easterner-woman/single-weapon` (Korean geommu sword dancer): a dancer's closing pose with one foot pointed forward, the long sword laid flat along her raised forearm at shoulder height, a radiant stage smile
 - `easterner-woman/unarmed` (Chinese tai-chi master): standing with her feet together, both palms sinking slowly down before her in a closing breath, a long contented yawn
-- `easterner-woman/unorthodox-melee` (Japanese iron-fan geisha): standing with her toes together, closing the iron fan with a soft snap and dusting off one sleeve with it, a modest smile
+- `easterner-woman/unorthodox-melee` (Japanese battledore champion): standing with her zori together, the battledore tucked under her arm, holding up the small ink brush beside her cheek, a sweet triumphant smile
 - `easterner-woman/bow` (Korean gakgung sharpshooter): a small happy bounce on her toes, the gakgung hugged to her chest in both arms, a shy relieved smile, the cheeks pink
 - `easterner-woman/crossbow` (Chinese sleeve-crossbow courtesan): standing with her slippers crossed, tucking one gold coin into her long sleeve beside the hidden sleeve crossbow, a cool smile
 - `easterner-woman/throwing` (Korean knife dancer): standing with one hip cocked and her ankles crossed, one throwing knife twirling in her right hand at chest height, one finger of her left hand laid to her lips
 - `easterner-woman/firearm` (Japanese castle-wall gunner): standing with her sandals together, the long matchlock grounded upright beside her and the forked gun rest under her arm, blowing the smoke off the match cord, eyes half-closed
 - `easterner-woman/unorthodox-ranged` (Chinese copper-coin flinger): one foot stamped forward, flipping one copper coin up off her thumb and catching it, her other hand clutching the bandaged arm, laughing at her own legend
 - `easterner-woman/fire-magic` (Korean fire-festival witch): a little hop with her feet together, the torch-staff in one hand, the other fist pumped at chest height, sparks raining round her, a huge grin
-- `easterner-woman/frost-magic` (Japanese yuki-onna ice witch): standing with her geta together, turning her face away and flicking a little frost off her fingertips, the frost wand at her side
+- `easterner-woman/frost-magic` (Japanese dreamy yuki-onna): standing with her geta together, the frost wand at her side, holding out one small snowball on her open palm to the right as a gift, a sweet dreamy smile
 - `easterner-woman/lightning-magic` (Chinese storm-kite witch): standing with her feet apart, arms folded with the string wound round one wrist, the storm kite bobbing at her shoulder, her head turned away with a pink-cheeked huff
 - `easterner-woman/dark-magic` (Chinese jiangshi-binder): a slow little hop with both feet together like the hopping dead, ringing the bronze bell once at chest height, the talismans tucked under her arm, a calm amused smile
 - `easterner-woman/elemental-magic` (Korean five-colour fan sorceress): standing with her weight on one hip, four fans closed in one hand, fanning herself with the yellow fan in the other, a warm laugh
-- `easterner-woman/blood-magic` (Korean red-thread blood witch): swaying from side to side on her toes, winding one red thread round her little finger, a dreamy blush, both shoulders hunched happily
+- `easterner-woman/blood-magic` (Korean red-thread matchmaker): standing with her feet together, tying a neat bow in one red thread between her two hands at chest height, a satisfied 'ara ara' smile
 - `easterner-woman/unorthodox-magic` (Chinese shadow-puppet witch): standing with her feet together, the red paper lantern at her side, making the leather puppet take a deep bow on its rods, a tiny proud smile
 - `easterner-woman/fae` (Korean goblin-gambler): leaning back on one heel with her feet crossed, tossing both goblin dice up from her palm to chin height and catching them, a cocky wink
 - `easterner-woman/holy` (Japanese dawn-mirror healer): kneeling on one knee, the bronze mirror hugged to her chest in one arm, her other hand laid on her heart, a gentle relieved smile
 - `easterner-woman/spirit-nature` (Japanese snow-monkey shrine keeper): standing with her boots together, the sakaki branch at her side, the glowing snow-monkey spirit hugging her leg, a small shy smile
 - `easterner-woman/faith` (Japanese thousand-crane vow-keeper): standing with her feet together, the string of cranes over her forearm, holding up one new paper crane at chest height in both hands, counting it with a bright tearful smile
-- `easterner-woman/draconic` (Korean imugi-pact princess): standing with her heels together, the pearl orb lifted at shoulder height, an 'ohoho' laugh behind the back of her other hand, the jade serpent coiled on her arm
+- `easterner-woman/draconic` (Korean imugi-pearl thief): standing with her feet apart, the wish-pearl balanced on one fingertip at chest height, giving a cheeky wink to the jade serpent glaring up from her boots
 - `easterner-woman/animal-companion` (Korean eagle-owl huntress): standing with her feet apart, the big eagle-owl landing on her gloved forearm with its wings still spread, the short hunting bow in her other hand, a big toothy grin
 - `easterner-woman/unorthodox-spirit` (Japanese tsukumogami-keeper): twirling round on the toes of one foot with the one-eyed umbrella spirit open in her hand at shoulder height, the paper-lantern spirit bouncing beside her, cheering
 - `easterner-woman/nature` (Chinese lotus-pond farmer): standing with her bare feet together, the bamboo basket on her hip and the sickle in her sash, holding one pink lotus flower beside her ear and laughing as if it told a joke
 - `easterner-woman/athletics` (Korean haenyeo diver): standing barefoot with her feet apart, the round gourd float under one arm, gulping a big breath and giving one thumbs-up at chest height
-- `easterner-woman/mining` (Chinese jade miner): planted wide with her chest out, the pickaxe planted head-down beside her, wiping the sweat off her brow with her forearm, the jade sack held up in her other hand, a wry grin
-- `easterner-woman/cooking` (Japanese mochi pounder): standing with her geta apart, the wooden mallet resting head-down on the ground under one hand, holding out one round rice cake to the right with a teasing wink
+- `easterner-woman/mining` (Chinese jade miner): feet planted wide, the pickaxe hoisted upright in her left fist, rapping her right knuckles on the iron harness over her chest like knocking on a door, the jade sack at her belt, a wry laugh
+- `easterner-woman/cooking` (Japanese mochi pounder): standing with her geta apart, the wooden mallet planted head-down beside her under one hand, a V-sign held beside one eye with a teasing big-sister wink
 - `easterner-woman/crafting` (Korean hwacha engineer): standing with her boots apart, the fire-arrow bundle under her arm, tapping the mallet twice on her own palm and nodding grudgingly
 - `easterner-woman/tailoring` (Chinese silk couturier): standing with her heels together, flicking her hair back with one hand, the closed tailor's shears in the other, the chin high
 - `easterner-woman/survival` (Japanese yamabushi ridge-walker): standing with her straw boots together, the ringed staff upright beside her, letting out one slow breath in a long white plume, eyes closed
-- `easterner-woman/artistry` (Chinese lusty pipa singer): standing with her feet crossed, the pipa resting on her hip, one strum with her head thrown back laughing
-- `easterner-woman/negotiation` (Korean caravan-master): standing with her boots together, the ledger under her arm, tucking the string of silver coins into her sash with a satisfied pat
+- `easterner-woman/artistry` (Chinese plate-spinning acrobat): standing on one foot, two painted plates spinning on bamboo rods in her hands at head height, one slipper flying off her other foot, a beaming grin
+- `easterner-woman/negotiation` (Korean caravan-master): standing with her boots together, the ledger under her arm, a slow sly bow from the waist with one hand over her heart, her eyes staying up and amused
 - `easterner-woman/leadership` (Korean beacon-fire commander): standing with her boots together, the lit torch upright at her side, snapping the flag baton down in one sharp signal, a curt nod
 - `easterner-woman/intimidation` (Japanese pawnshop tough): standing with her feet apart, the spiked chain looped over her forearm, tossing the iron key ring up and catching it with a loud jangle, a cocky grin
 - `easterner-woman/lore` (Korean alphabet teacher): standing with her toes turned in, the hanging scroll unrolled from one hand down to her knees, pointing at one letter on it with the brush, a proud little smile
-- `easterner-woman/smithing` (Japanese iron-kettle caster): standing with her feet together, the small hammer tucked in her waist cord, holding the iron kettle up by its handle and giving it one approving nod
+- `easterner-woman/smithing` (Japanese iron-kettle caster): standing with her feet together, the small hammer tucked in her waist cord, holding the iron kettle out to the right by its handle as if offering it, one brow raised: your turn to pour
 - `easterner-woman/roguery` (Chinese river-barge queen): standing with her slippers crossed, the stiletto dagger in her sash, tapping the ash out of the jade pipe against her palm, unimpressed
 - `easterner-woman/animal-handling` (Japanese koi breeder): standing with her sandals together, the wooden bucket in the crook of her arm and the hand net under her other arm, peeking into the bucket with a delighted smile
 - `easterner-woman/doctor` (Chinese fire-cupping physician): standing with her slippers together, the glass jars stacked on one palm, pinching out the taper's flame between two fingers with a slow pleased smile
@@ -100,45 +100,45 @@
 
 ### northerner-man
 
-- `northerner-man/two-handed-heavy` (Nordic Dane-axe reaver): feet apart, the Dane axe planted head-down beside him under his left hand, his right fist punched up to head height, roaring with laughter
+- `northerner-man/two-handed-heavy` (Nordic Dane-axe reaver): feet apart, the Dane axe leaning upright against his shoulder, raising one drinking horn of mead at chest height to the right in a toast to the fallen, roaring with laughter
 - `northerner-man/two-handed-graceful` (Slavic sovnya glaive dancer): heels together, the sovnya planted upright at his side in one hand, the other hand lifted at chest height correcting an invisible grip with two fingers, unsmiling
 - `northerner-man/polearm` (Nordic atgeir guardsman): standing with his feet apart, the atgeir planted upright beside him in one fist, biting one small gold coin between his teeth to test it
 - `northerner-man/weapon-and-shield` (Slavic bogatyr shield-father): standing with his feet apart, the teardrop shield resting on its point against his leg, the broad sword point-down in his right fist as he wipes his brow with that wrist, a relieved chuckle
 - `northerner-man/dual-wield` (Nordic axe-and-seax raider): standing with his feet apart, the hand axe and the seax held out low at his sides, chin up, bellowing the last line of his war song with his eyes squeezed shut
 - `northerner-man/single-weapon` (Slavic Cossack sabre dancer): standing with his feet apart, the shashka twirled once and caught point-down at his side, his other hand held out at chest height palm up, inviting the loser to dance, a laughing grin
-- `northerner-man/unarmed` (Slavic river-ice fist-fighter): standing with his feet apart, one open wrapped hand held out low to the right as if to help a fallen foe up, a warm split-lip grin
+- `northerner-man/unarmed` (Slavic river-ice fist-fighter): standing with his feet apart, slapping his bare chest twice with both wrapped hands, bellowing a laugh, steam rising off him
 - `northerner-man/unorthodox-melee` (Nordic longship anchor bosun): bare feet apart, the anchor planted flukes-down beside him under one hand, the other hand cupped round his mouth bellowing a cheer
 - `northerner-man/bow` (Nordic elf-coat ski hunter): standing with his feet apart, the short bow hanging from one hand at his side, sliding one unused arrow back into the quiver at his hip without looking, a faint smile
 - `northerner-man/crossbow` (Slavic forest-warden crossbowman): standing with his feet apart, the crossbow tucked under one arm, wagging one big finger to the right in a grandmotherly scold
 - `northerner-man/throwing` (Nordic twin-hammer thrower): jogging in place with his feet apart, both throwing hammers back in his fists, already looking right for the next fight, grinning
-- `northerner-man/firearm` (Slavic strelets sharpshooter): standing at ease with his feet apart, the long musket grounded upright beside his right boot and the berdysh beside his left, a curt nod, the lips moving as he counts
-- `northerner-man/unorthodox-ranged` (Slavic steppe bolas hunter): standing with his feet apart, winding the bolas cords round his fist, a sour sideways smirk, spitting to one side
+- `northerner-man/firearm` (Slavic strelets pie-seller): standing with his feet apart, the long musket grounded upright beside his right boot, the berdysh slung on his back, holding up one golden meat pie to the right like a prize, a broad grin
+- `northerner-man/unorthodox-ranged` (Slavic horseshoe-flinging horse thief): standing with his feet apart, tossing one iron horseshoe up at chest height and catching it on one finger by its gap, the cord of horseshoes at his hip, a sour sideways smirk
 - `northerner-man/fire-magic` (Slavic stove-sleeper fire-mage): standing with his feet apart, the oven poker tucked under one arm, patting a huge yawn with his other hand, the eyes already closing
-- `northerner-man/frost-magic` (Nordic ice jarl): standing with his feet apart, the rune staff planted upright beside him, turning his face away with his nose in the air, the cheeks pink, a little huff
-- `northerner-man/lightning-magic` (Nordic storm-caller): hopping from foot to foot in a little dance, the oak staff upright in one fist, sparks popping off its tip, a huge grin
+- `northerner-man/frost-magic` (Nordic frozen-hall jarl): standing with his feet apart, the rune staff planted upright beside him, one gauntleted fist thumped on his breastplate, chin high, a booming laugh
+- `northerner-man/lightning-magic` (Nordic storm-caller): standing with his feet apart, the oak staff clamped under one arm, both hands cupped round his mouth whooping to the right as if waking the camp, sparks popping off his hair
 - `northerner-man/dark-magic` (Slavic deathless sorcerer): standing with his heels together, the iron box held up beside his ear, shaking it gently as if listening to the heart inside, a thin smile
 - `northerner-man/elemental-magic` (Nordic storm-for-hire): standing with his feet apart, the whalebone staff in the crook of his arm, counting coins from his palm into the belt pouch, grinning
-- `northerner-man/blood-magic` (Nordic blood-brother): standing with his feet apart, the curved iron knife at his side, his scarred palm pressed over his heart, eyes closed, murmuring the names of the company
+- `northerner-man/blood-magic` (Nordic blood-brother): standing with his feet apart, the curved iron knife at his side, his scarred palm raised at head height to the right as if to clasp a brother's hand, a warm fierce grin
 - `northerner-man/unorthodox-magic` (Nordic wind-knot fisherman): standing with his feet apart, tying the loose knot back into the rope at chest height with his big fingers, a crinkle-eyed fatherly smile
-- `northerner-man/fae` (Nordic hidden-folk card cheat): standing with his feet apart, shuffling the glowing fae cards from hand to hand in a smooth arc at chest height, a smug grin
+- `northerner-man/fae` (Nordic Fossegrim fiddler): standing with his feet apart, plucking one last bright note on the fiddle held at his hip, the bow tucked under his arm, a cocky wink to the right
 - `northerner-man/holy` (Nordic dawn-warden): standing with his feet apart, the flanged mace hanging at his side, the war lantern lifted at chest height, checking its flame with a small relieved breath
 - `northerner-man/spirit-nature` (Nordic raven-spirit shaman): standing with his feet apart, the raven-skull staff upright beside him, one spirit raven on his raised forearm at head height whispering in his ear, laughing from the belly
-- `northerner-man/faith` (Slavic silent vow-knight): standing with his feet apart, the war hammer planted head-down beside him, holding the open songbook out to the right as if asking a stranger for the watchword, a hopeful look
+- `northerner-man/faith` (Slavic silent vow-knight): standing with his feet apart, the war hammer planted head-down beside him, holding the open brass icon out to the right as if asking a stranger for the watchword, a hopeful look
 - `northerner-man/draconic` (Nordic dragon-heart slayer): standing with his feet apart, the broad sword planted point-down beside him, jabbing a finger at the small green dragon spirit at his chest, arguing with it, scowling and grinning
-- `northerner-man/animal-companion` (Slavic lynx trapper): standing with his feet apart, the knee-high grey lynx rubbing against his leg, his hand scratching its tufted ear, the faintest smile
+- `northerner-man/animal-companion` (Slavic steppe-cat trapper): standing with his feet apart, the knee-high steppe cat sitting at his boots with its usual scowl, his hand scratching its small round ear, the faintest smile
 - `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): standing with his feet apart, the nesting doll held up at chest height, bowing his head to it in thanks, a fond sheepish smile
-- `northerner-man/nature` (Slavic hollow-oak hermit): standing with his bare feet apart, the oak staff in the crook of his arm, clapping his big hands happily, a sunny smile
+- `northerner-man/nature` (Slavic hollow-oak hermit): standing with his bare feet apart, the oak staff in the crook of his arm, waving one big hand at head height to the right as if calling someone in for mushroom soup, a sunny smile
 - `northerner-man/athletics` (Nordic lifting-stone champion): standing with his bare feet apart, the lifting stone set by his foot under one hand, the other hand tugging his braided beard proudly, a boastful grin
 - `northerner-man/mining` (Slavic salt-mine veteran): standing with his feet apart, the salt pick hanging at his side, the brass lamp at his belt, flicking salt dust off his sleeve with a dry shrug
-- `northerner-man/cooking` (Slavic feast-table cook): standing with his feet apart, the pot on his hip, holding the huge ladle out to the right brimming, insisting that everyone eat, a bossy grin
+- `northerner-man/cooking` (Slavic feast-table cook): standing with his feet apart, the pot hugged on his hip, drumming the back of the huge ladle on his round belly, head thrown back in a hearty laugh
 - `northerner-man/crafting` (Nordic ski-maker): standing with his feet apart, the birch ski upright beside him, flexing its curled tip once with his palm, the drawknife in his other hand, a small satisfied nod
-- `northerner-man/tailoring` (Slavic court-fashion tailor): standing with his feet apart, the shears held up at chest height, admiring his own reflection in their flat blade, a pleased smile
-- `northerner-man/survival` (Nordic winter trapper): standing with his feet apart, the long hunting knife sheathed at his belt, coiling the snare wire back over his forearm, a shy pleased nod
-- `northerner-man/artistry` (Nordic flyting skald): standing with his feet apart, the lyre at his hip, one finger pointed to the right as he sings the loser's name, laughing
-- `northerner-man/negotiation` (Slavic fur-fair trader): standing with his feet apart, the sable pelt over one arm, shaking the heavy purse beside his ear to hear the coins, a broad satisfied smile
-- `northerner-man/leadership` (Slavic hussar colonel): standing with his feet apart, already turned to the right for the next charge, the cavalry sabre raised point-up beside his head, shouting, never once looking back
+- `northerner-man/tailoring` (Slavic button-string tailor): standing with his feet apart, the shears tucked under one arm, threading one new button onto the end of his string at chest height, a fond smile
+- `northerner-man/survival` (Nordic winter trapper): standing with his feet apart, the long hunting knife at his belt and the snare wire on his forearm, scratching the back of his hood bashfully with one mitten, a shy pleased smile
+- `northerner-man/artistry` (Nordic flyting skald): feet apart, both fists on his hips, the carved lyre slung on his back, head thrown back in a loud mocking laugh
+- `northerner-man/negotiation` (Slavic samovar tea trader): standing with his feet apart, the samovar at his hip, raising the tea glass at chest height toward the right in a slow toast, a contented smile
+- `northerner-man/leadership` (Slavic silver-service hussar): standing with his feet apart, the curved sabre point-down at his side, dabbing the corner of his moustache with the white linen napkin, a satisfied smile
 - `northerner-man/intimidation` (Nordic smiling raid-chief): standing with his feet apart, the bearded axe at his side and the trophy chain round his wrist, holding up two fingers to the right with a kind smile: double the price
-- `northerner-man/lore` (Nordic rune-master): standing with his feet apart, the bag of rune-stones at his hip, wagging the chisel to the right as if refusing to carve a lie, a stern look
+- `northerner-man/lore` (Nordic rune-master): standing with his feet apart, the rune bag at his hip, stroking his braided beard with the chisel hand, a slow stern nod
 - `northerner-man/smithing` (Slavic bell-and-blade smith): standing with his feet apart, humming a tune and beating time with the forge hammer on the tongs, the cooled blade gripped in them, a proud grin
 - `northerner-man/roguery` (Slavic silk-prince con man): standing with his feet apart, the hooked knife at his side, tucking the forged seal into his tunic with a cocky wink
 - `northerner-man/animal-handling` (Nordic midwinter musher): standing with his feet apart, the sled-dog whip tucked in his belt, the waist-high sled dog up on its hind legs with its paws on his belly, ruffling its ears, laughing shyly
@@ -150,7 +150,7 @@
 
 - `northerner-woman/two-handed-heavy` (Slavic bogatyr maiden): standing with her feet apart, the mace planted head-down beside her boot, patting the top of its flanged head like a dog's, a soft relieved smile
 - `northerner-woman/two-handed-graceful` (Nordic nodachi wanderer): standing with her feet apart, the nodachi planted point-down before her, both forearms folded on its pommel and her chin on them, yawning
-- `northerner-woman/polearm` (Slavic streltsy bardiche guard): standing at attention with her heels together, the bardiche upright at her side, one small flat thumbs-up at chest height, her face unchanged
+- `northerner-woman/polearm` (Slavic streltsy camp-cook): standing with her feet apart, the bardiche planted upright beside her, wagging the wooden spoon from her sash at chest height to the right in a scolding, a warm smile
 - `northerner-woman/weapon-and-shield` (Nordic shield-wall maiden): standing with her feet apart, the round shield on her arm and the bearded axe hanging at her side, singing the victory verse with her eyes shut and one fist on her chest
 - `northerner-woman/dual-wield` (Slavic twin-shashka cossack): standing with her feet apart, both shashka sabres tucked under one arm, tipping her tall lambskin hat with the other hand, a wry smile
 - `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): standing with her feet apart, the Viking sword point-down at her side, her face turned away in a 'hmph' with the eyes shut, cheeks pink
@@ -158,38 +158,38 @@
 - `northerner-woman/unorthodox-melee` (Nordic hay-fork farmhand): standing with her feet apart, the hay fork planted tines-down beside her with one arm hooked round it, pumping her other fist at chest height with a roar
 - `northerner-woman/bow` (Nordic fjord-watch archer): standing with her feet apart, the longbow upright at her side, blowing one short note on the bone whistle at her throat, a small nod
 - `northerner-woman/crossbow` (Slavic note-pinning sniper): standing with her feet together, the crossbow hugged upright in one arm, holding up one small paper note at chest height and peeking over it, cheeks pink
-- `northerner-woman/throwing` (Nordic axe juggler): a showman's ta-da with her feet apart, both arms flung out to the sides at shoulder height with one throwing axe in each hand, a big winking grin
-- `northerner-woman/firearm` (Slavic winged-hussar pistoleer): standing with her feet apart, blowing the smoke off one pistol's muzzle at her lips, the other pistol at her hip, eyes smiling
+- `northerner-woman/throwing` (Nordic axe juggler): standing with her feet apart, one throwing axe in each hand, kissing the star-painted notch on one axe handle held at her lips, one eye winking
+- `northerner-woman/firearm` (Slavic winged-hussar pistoleer): hip cocked with her riding boots crossed at the ankle, blowing a kiss to the right from the fingertips of one hand, one wheel-lock pistol held muzzle-up in the other, a wink
 - `northerner-woman/unorthodox-ranged` (Nordic ice-fishing hook-caster): standing with her feet together, the fishing rod upright beside her, chatting happily to the barbed lure held up at her face
 - `northerner-woman/fire-magic` (Slavic firebird sorceress): standing with her heels together, the firebird feather at her side, holding out the back of her other hand at chest height as if for a kiss, chin up
-- `northerner-woman/frost-magic` (Slavic frost countess): feet together, the crystal staff upright at her side in her left hand, blowing a gentle kiss of snowflakes off her right gloved palm at chest height
+- `northerner-woman/frost-magic` (Slavic frost countess): standing with her feet together, the tall black staff upright at her side, wagging one gloved finger to the right in a fond scold, a sly heavy-lidded smile
 - `northerner-woman/lightning-magic` (Nordic storm-seeress): standing barefoot with her feet together, the silver staff upright at her side, eyes closed, one finger to her lips as if to say 'as foreseen'
-- `northerner-woman/dark-magic` (Slavic rusalka witch): standing barefoot with her feet together, the black-water orb held up against her cheek and cuddled, humming softly with her eyes shut
-- `northerner-woman/elemental-magic` (Nordic aurora sorceress): standing with her feet together, gazing at the four small lights circling her open palm at chin height, a faraway smile
-- `northerner-woman/blood-magic` (Nordic blood-ice witch): standing with her feet together, the bone knife at her side, writing one tally mark in the small black ledger held in her other hand, a stern nod
+- `northerner-woman/dark-magic` (Slavic dancing rusalka): standing barefoot on one foot with the other bare foot flicked up behind her, the orb tucked at her hip, flinging one handful of water toward the right with a laugh
+- `northerner-woman/elemental-magic` (Nordic aurora sorceress): a slow curtsy with one foot slid behind the other, one gloved hand at her chest, the four small lights circling her, a faraway half-smile
+- `northerner-woman/blood-magic` (Nordic blood-ice witch): heels together and back straight, a crisp salute at her brow, the bone knife held point-down at her side, a stern satisfied nod
 - `northerner-woman/unorthodox-magic` (Slavic matryoshka witch): standing with her feet together, snapping the nesting doll shut and tucking the last tiny doll into her apron pocket with a wink
 - `northerner-woman/fae` (Nordic huldra-kissed milkmaid): standing barefoot with her feet together, palms pressed together at her chin in thanks, the milking pail hanging from her wrist and the birch switch tucked in her girdle
 - `northerner-woman/holy` (Nordic cairn-raising paladin): standing with her feet apart, the small round shield on her arm, setting the warhammer head-down at her feet and bowing her head over it for a moment, a small earnest smile
-- `northerner-woman/spirit-nature` (Slavic arctic-fox shaman): standing with her feet together, the staff in the crook of her arm, the knee-high fox spirit jumping up against her knees as she pats its head, a serene smile
+- `northerner-woman/spirit-nature` (Slavic ermine-spirit shaman): standing with her feet together, the bone-hung staff in the crook of her arm, two fingers raised in a blessing at face height, eyes closed, a serene smile, the small ermine spirit sitting up proud at her boots
 - `northerner-woman/faith` (Slavic hearth-vow keeper): standing with her feet apart, the hearth-pan at her hip, wagging one finger to the right in a scolding, the scowl softening
 - `northerner-woman/draconic` (Slavic dragon-sabre cuirassier): standing with her heels together, the sabre held upright before her face in salute, giving it a speech with her eyes shut, the dragon spirit nodding along
-- `northerner-woman/animal-companion` (Slavic borzoi countess): standing with her feet together, the borzoi sitting at her side, one gloved hand held up at chest height as if waiting for applause, chin raised
+- `northerner-woman/animal-companion` (Slavic fox-trainer pickpocket): standing with her feet together, the knee-high red fox sitting at her boots holding up one stolen coin purse in its jaws, she lifting it away with two fingers, a look of total innocence
 - `northerner-woman/unorthodox-spirit` (Slavic straw-effigy witch): standing with her feet apart, stamping one sandal, the effigy pole tucked in the crook of her arm, a flushed pout with the chin turned up and away
 - `northerner-woman/nature` (Slavic bog-witch herbalist): standing with her feet together, the willow staff in the crook of her arm and the basket on her arm, hands clasped at her cheek, a sweet happy smile
 - `northerner-woman/athletics` (Nordic fjord ice-swimmer): standing barefoot with her feet apart, arms flung wide at shoulder height, the ice-pick on its cord at her wrist, head thrown back laughing, steam rising off her shoulders
 - `northerner-woman/mining` (Slavic malachite miner): standing with her feet apart, the pickaxe leaning against her hip, kissing the green malachite and holding it out at shoulder height to the right, a proud grin
-- `northerner-woman/cooking` (Nordic smokehouse fish-curer): standing with her feet apart, the smoked salmon hanging at her side, cutting one thin slice off it with the filleting knife and holding it out to the right, a broad smile
+- `northerner-woman/cooking` (Nordic smokehouse fish-curer): standing with her feet apart, the smoked salmon hanging from her hand by its cord, wiping the filleting knife clean on her leather apron with a slow, satisfied nod
 - `northerner-woman/crafting` (Nordic longship shipwright): standing with her feet apart, the bearded axe planted head-down beside her boot, the auger at her belt, knocking twice on the axe haft as on sound timber, a curt nod
-- `northerner-woman/tailoring` (Slavic silk embroideress): standing with her feet together, snipping one loose thread off the embroidery hoop with the shears, her face unchanged
-- `northerner-woman/survival` (Nordic ice-floe seal hunter): standing with her feet together, the harpoon upright beside her, winding the hide line back round her hand and elbow, already half-turned away, a knowing smile
+- `northerner-woman/tailoring` (Slavic silk embroideress): standing with her feet together, the embroidery hoop raised to hide the lower half of her face, the shears in her other hand, the faintest crinkle of a smile showing at her eyes over its rim
+- `northerner-woman/survival` (Nordic ice-floe seal hunter): standing with her feet together, the harpoon upright beside her, one finger raised to her lips in a 'shh', a faint knowing smile
 - `northerner-woman/artistry` (Slavic prima ballerina): a deep ballet reverence: one foot slid behind the other, both arms swept low and wide, the silver fan closed in one hand, her eyes lowered
-- `northerner-woman/negotiation` (Nordic amber merchant): standing with her feet crossed, the brass scale at her girdle, tossing the heavy pouch of amber up and catching it at chest height, smug
+- `northerner-woman/negotiation` (Nordic amber merchant): standing with her feet crossed, the brass scale at her girdle, a regal little wave of one ringed hand at shoulder height like a queen to her crowd, a smug smile
 - `northerner-woman/leadership` (Nordic quartermaster-general): standing at attention with her heels together, ticking one line in an open ledger with the tip of the baton, the sabre at her hip, a curt nod
-- `northerner-woman/intimidation` (Slavic bandit ataman): standing with her feet apart, tapping the coiled whip on her palm in a slow beat, head tilted, a cruel grin
-- `northerner-woman/lore` (Nordic law-speaker): standing with her feet together, the law-staff upright beside her, one finger raised as if citing a clause, a shy pleased smile
+- `northerner-woman/intimidation` (Slavic hard-drinking ataman): standing with her feet apart, the riding whip tucked through her belt, tipping back one clay bottle in a long swig, her other fist on her hip
+- `northerner-woman/lore` (Nordic law-speaker): a small shy bow with her feet together, both hands on the law-staff upright before her, a shy pleased smile
 - `northerner-woman/smithing` (Nordic hoard-smith): standing with her feet apart, hugging the smithing hammer and the tongs to her chest, a tearful happy beam
 - `northerner-woman/roguery` (Slavic shadow-silk burglar): standing with her ankles crossed, winding the grapple's cord round her wrist, a slow cool smile, one eye half-lidded
-- `northerner-woman/animal-handling` (Nordic reindeer herder): standing with her feet apart, ringing the reindeer bell once beside her ear, the lasso coiled at her hip, eyes closed contentedly
+- `northerner-woman/animal-handling` (Nordic reindeer lasso-herder): standing with her feet apart, coiling the lasso neatly over her forearm, the reindeer bell at her hip, a brisk satisfied nod
 - `northerner-woman/doctor` (Slavic bath-house healer): standing with her feet crossed, the bucket on her hip, blowing the steam off the birch bundle with a wink
 - `northerner-woman/alchemy` (Nordic woad-dye alchemist): standing with her feet apart, holding up one glowing vial at eye level and shouting the name of its new colour, the alembic in the crook of her arm
 - `northerner-woman/beast-form` (Nordic moon-cursed berserker): half-changed, standing with her feet apart, grey fur still on her forearms, the morningstar head-down beside her boot, rolling her neck as the fur fades
@@ -197,17 +197,17 @@
 ### southerner-man
 
 - `southerner-man/two-handed-heavy` (Island shark-tooth clubman): standing with his feet apart, the club planted head-down beside him under his left hand, plucking one shark tooth from its edge with his right and holding it up at chest height, beaming
-- `southerner-man/two-handed-graceful` (Indian-style exiled court swordsman): heels together, the sword held point-down at his side, one hand flicking a speck of dust off his jacket, chin up, not even looking
+- `southerner-man/two-handed-graceful` (Indian-style ascetic swordsman): standing with his bare feet together, the long sword point-down at his side in one hand, flicking his last coin away to the right off his thumb, a happy laugh
 - `southerner-man/polearm` (Tribal chief's-heir spearman): standing with his feet apart, the long spear planted upright beside him, one hand stroking the red feather tuft below its blade, a proud closed-eye smile
 - `southerner-man/weapon-and-shield` (Desert caravan shieldman): standing with his feet apart, the buckler on his left arm and the scimitar tucked through his sash, waving back to the left with his right hand at head height, a big warm smile
-- `southerner-man/dual-wield` (Desert twin-axe wanderer): standing loose with his feet apart, a hand axe hanging from each hand, a huge yawn with his head tipped back
-- `southerner-man/single-weapon` (Mediterranean harbour cutlass rake): standing with his feet apart, the cutlass held point-down behind his back, smoothing his curls back with the other hand, a smug wink to the right
+- `southerner-man/dual-wield` (Desert twin-axe wanderer): standing with his feet apart, both hand axes tucked through his waistband, blowing warm breath into his cupped hands and rubbing them together, a cheerful smile
+- `southerner-man/single-weapon` (Mediterranean seven-wrecks marine): standing with his feet apart, stamping one bare foot on the solid ground with a relieved grin, the cutlass point-down at his side, one thumb up at chest height
 - `southerner-man/unarmed` (Indian-style village wrestling champion): standing with his feet apart, both hands beckoning at chest height for the next challenger, the two wooden clubs slung on his back, a big sunny grin
 - `southerner-man/unorthodox-melee` (Indian-style urumi whip-swordsman): standing with his heels together, letting the urumi's blades fall in a neat coil at his feet from the hilt in his hand, a satisfied thin smile
 - `southerner-man/bow` (Desert dune-lying archer): standing with his sandals apart, the long bow propped upright against his hip, both hands laced behind his head, eyes closed, a lazy smile
-- `southerner-man/crossbow` (Mediterranean harbour-militia crossbowman): standing with his feet apart, the crossbow tucked under his left arm, writing out a fine on one small slip with his stub of pencil, a genial smile
+- `southerner-man/crossbow` (Mediterranean harbour-militia crossbowman): standing with his feet apart, the crossbow tucked under his left arm, one gold coin flicked up from his right thumb at chest height, his eyes following it, a greedy grin
 - `southerner-man/throwing` (Tribal barbed-spear thrower): standing with his bare feet apart, the bundle of short spears in his left fist, pointing one spear to the right and calling out a rival's name, a fierce grin
-- `southerner-man/firearm` (Desert bounty-rider musketeer): standing with his feet apart, the long musket grounded upright beside him, only now pouring powder down its barrel from a horn, a proud grin
+- `southerner-man/firearm` (Desert bounty-rider musketeer): feet planted wide, both huge arms flexed with the fists beside his ears, the long musket slung on his back, chest out, a big cheerful grin
 - `southerner-man/unorthodox-ranged` (Island coconut-hurling beach bum): standing with his bare feet apart, the net bag of coconuts hanging from his wrist, punching a hole in one coconut with his thumb and holding it out to the right to share, a lazy grin
 - `southerner-man/fire-magic` (Island fire-knife dancer): standing with his feet apart and his chest out, the fire-knife held upright in his right hand with both ends burning, his left fist pumped at chest height, roaring for cheers
 - `southerner-man/frost-magic` (Indian-style bazaar ice-seller): standing with his felt boots apart, clapping both hands at chest height with the brass sherbet cup hooked on one thumb, snow puffing out between his palms, beaming
@@ -223,24 +223,24 @@
 - `southerner-man/draconic` (Desert sand-wyrm warlord): standing with his feet apart, the curved sword resting point-down beside him, tossing one small treat to the sand wyrm at his feet, a slow cruel laugh
 - `southerner-man/animal-companion` (Tribal hyena runner): standing with his feet apart, the throwing stick on his hip, one finger raised telling a joke, the hyena sitting beside him laughing up at him, his own big proud grin
 - `southerner-man/unorthodox-spirit` (Tribal gourd-rattle elder): standing with his feet apart, the gourd rattle hanging at his side, waving the pale wisps away like flies with his other hand, unimpressed
-- `southerner-man/nature` (Indian-style spice gardener): standing with his feet apart, the small hoe planted beside him, the basket on his hip, handing one chilli out to the right with a warm smile
-- `southerner-man/athletics` (Island pearl diver): standing with his feet apart, the diving knife tucked in his waist cord, holding up the net of pearls at chest height to show them off, a cocky dripping grin
-- `southerner-man/mining` (Tribal ochre-pit digger): standing with his feet apart, the heavy pick planted head-down beside him, the bag of ochre at his hip, tossing one shiny red ochre stone up and catching it, a cocky grin
-- `southerner-man/cooking` (Mediterranean harbour grill cook): standing with his feet apart, the grilling fork in one hand, kissing his fingertips over the rack of grilled fish held up proudly at chest height
+- `southerner-man/nature` (Indian-style spice gardener): standing with his feet apart, the small hoe planted beside him, the basket on his hip, a thumbs-up at chest height and a warm open grin
+- `southerner-man/athletics` (Island coral-wall builder): standing with his feet apart beside the coral block at his feet, the tamping maul planted head-down beside him, patting the stone like a pet, a proud beam
+- `southerner-man/mining` (Tribal ochre-pit digger): feet apart, the heavy pick planted head-down beside him, the bag of ochre at his hip, flicking one red stone plug in his ear with a fingertip and jutting his chin out in a dare, a cocky gap-toothed grin
+- `southerner-man/cooking` (Mediterranean harbour grill cook): feet apart with his belly out, both fists on his hips with the grilling fork in one and the rack of grilled fish in the other, head thrown back in a booming laugh
 - `southerner-man/crafting` (Island outrigger-canoe carver): standing with his feet apart, the canoe prow tucked under one arm, blowing the wood dust off the stone adze, unhurried and content
 - `southerner-man/tailoring` (Indian-style gold-thread weaver): standing with his feet together, the bolt of silk hugged to his chest, wiping one happy tear away with the spindle hand, a soft smile
-- `southerner-man/survival` (Desert night-walking guide): standing with his feet apart, sliding the curved knife back into its sheath at his belt without looking, his face already turned to the right to walk on
-- `southerner-man/artistry` (Mediterranean tragic cittern-poet): standing with his feet apart, the cittern at his hip, holding one open palm out to the right for a coin while his face is turned away, a sniffy hmph
+- `southerner-man/survival` (Desert night-walking guide): standing with his feet apart, the curved knife at his belt, drawing the black felt cape closed round him with one hand, a cool half-smile
+- `southerner-man/artistry` (Mediterranean glass-cracking tenor): standing with his feet apart, the rolled opera score under his arm, counting silver coins from the small purse into his palm to pay for the glasses, a sheepish gracious smile
 - `southerner-man/negotiation` (Desert caravan merchant-prince): standing with his feet apart, the fan of contracts tucked in his belt, dropping one gold coin into the pan of the gold scale so it tips, a smug smile
-- `southerner-man/leadership` (Tribal shell-armored war chief): standing with his feet apart, the war staff planted upright beside him, one hand raised flat at chest height to halt the band, a proud nod
-- `southerner-man/intimidation` (Mediterranean press-gang boss): standing with his feet apart, the cosh hanging from his wrist by its strap, coiling the tarred rope round his elbow, a bored look
+- `southerner-man/leadership` (Tribal shell-armored war chief): standing with his feet apart, the war staff planted upright beside him, one fist laid over his heart on the shell breastplate, a proud nod
+- `southerner-man/intimidation` (Mediterranean bull-grappler): standing with his feet apart, the coiled bullwhip hooked at his hip, both fists on his hips, throwing his head back in a booming laugh
 - `southerner-man/lore` (Island star-path wayfinder): standing with his bare feet apart, the stick chart under one arm, pointing up to the right at head height and naming one star, a patient smile
-- `southerner-man/smithing` (Indian-style crucible-steel smith): standing with his feet apart, the tongs holding the finished blade up at chest height, the forge hammer at his side, one single proud nod
-- `southerner-man/roguery` (Desert bazaar breakfast thief): standing with his feet apart, taking one big crunchy bite of the stolen apple, the curved little knife in his other hand, cheeks bulging, eyes shining
+- `southerner-man/smithing` (Indian-style crucible-steel smith): standing with his feet apart, the tongs with the finished watered-steel blade tucked under one arm, the forge hammer in his other hand, one finger laid to his lips: the recipe stays secret, a sly proud grin
+- `southerner-man/roguery` (Desert bazaar breakfast thief): a little bouncing hop with both feet off the ground, one fist pumped at chest height with the stolen apple in it, the curved little knife in his other hand, a bright cheeky laugh
 - `southerner-man/animal-handling` (Indian-style snake charmer): standing with his feet apart, the hooded cobra wound up his forearm with its head beside his face, both looking smugly to the right, the gourd flute in his other hand, the basket at his feet
 - `southerner-man/doctor` (Mediterranean gentle arrow-puller): standing with his feet apart, the arrow forceps and the roll of bandages tucked under one arm, holding out one steaming bowl of soup to the right with a kind smile
-- `southerner-man/alchemy` (Mediterranean seductive perfumer): standing with his feet apart, the cut-glass flask in one hand, dabbing one drop of scent behind his own ear, a slow smug smile
-- `southerner-man/beast-form` (Island shark-blooded fisherman): half-changed, standing with his feet apart, grey sharkskin fading from his forearms, ducking his head to the right with one hand rubbing the back of his neck, the coil of fishing line in the other, apologising
+- `southerner-man/alchemy` (Mediterranean olive-oil alchemist): standing with his feet apart, the clay jug at his hip, rubbing a drop of oil between his palms with a satisfied nod, a warm smile
+- `southerner-man/beast-form` (Island shark-guardian fisherman): half-changed, grey sharkskin fading from his forearms, standing with his feet apart, laying one fish down at his feet as the shark's share, the coil of fishing line on his wrist, a calm nod
 
 ### southerner-woman
 
@@ -252,58 +252,58 @@
 - `southerner-woman/single-weapon` (Mediterranean torera): standing with her slippers together and one hip out, the estoque point-down at her side, the red muleta folded over her forearm, buffing her nails on the bolero lapel, a smug little smile
 - `southerner-woman/unarmed` (Indian-style kalari fighter): standing with her bare feet apart, wiping her brow with the back of one wrist, her other fist clenched at her side, a bright earnest grin
 - `southerner-woman/unorthodox-melee` (Desert tiger-claw bride): standing with her bare feet together, kissing the ring on her ring finger with her eyes closed, the claws tucked under her rings, a dreamy smile
-- `southerner-woman/bow` (Mediterranean island archer): standing with her sandals apart, the horn bow upright at her side, adding one more kohl tally mark on her thigh with a kohl stick, winking
+- `southerner-woman/bow` (Mediterranean harbour cat-archer): standing with her sandals apart, the horn bow upright at her side, holding up one fish speared on a red-fletched arrow at chest height, a proud warm laugh
 - `southerner-woman/crossbow` (Desert caravan-guard arbalester): standing with her boots apart, the arbalest slung on her back, one big hand laid on her chest, a slow relieved sigh and a gentle smile
 - `southerner-woman/throwing` (Island club-throwing champion): standing with her bare feet apart, both arms flung open wide at chest height for a hug, the clubs at her belt, a huge beaming smile
-- `southerner-woman/firearm` (Desert jezail sniper): standing with her feet together, the jezail upright beside her face, blowing the thin smoke off its long muzzle, eyes half-lidded
+- `southerner-woman/firearm` (Desert jezail sniper): standing with her feet together, the jezail grounded upright beside her, two fingers pressed to her lips and then laid on its long brass-inlaid barrel, eyes half-lidded, a faint unreadable smile
 - `southerner-woman/unorthodox-ranged` (Tribal boomerang huntress): standing with her feet apart, spinning one boomerang on each index finger at chest height, a cocky grin
 - `southerner-woman/fire-magic` (Island beach-bar fire-witch): standing with one hip cocked and her bare feet apart, the coconut-shell cup tipped to her lips for a long sip, a peace sign by her eye with her other hand, winking
-- `southerner-woman/frost-magic` (Indian-style mountain frost-witch): feet together, the silver staff upright at her side, eyes closed, one fingertip catching a single falling snowflake at chest height, a faint smile
+- `southerner-woman/frost-magic` (Indian-style mountain frost-witch): standing with her feet together, the silver staff upright in the crook of her arm, palms pressed together at her chest in a calm bow, eyes closed
 - `southerner-woman/lightning-magic` (Desert sandstorm queen): standing with one hip out and her feet apart, the forked staff upright at her side, tossing one fat coin purse up at chest height and catching it, a smug smirk
 - `southerner-woman/dark-magic` (Mediterranean evil-eye witch): standing with her feet together, winding the eye charm's chain round her wrist, one brow raised, a sly satisfied smile
 - `southerner-woman/elemental-magic` (Island wind-gourd keeper): standing with her bare feet apart, pushing the cork back into one calabash gourd with her thumb, the other gourds at her hip, a slow satisfied yawn
-- `southerner-woman/blood-magic` (Tribal blood-serpent witch): standing with her bare feet together, the bone awl at her hip, kissing the snout of the crimson serpent coiled round her neck, eyes half-lidded
+- `southerner-woman/blood-magic` (Tribal blood-serpent witch): standing with her bare feet together, the bone awl at her hip, dangling the crimson serpent by its tail from two fingers at chest height, watching it writhe, a slow cruel smile
 - `southerner-woman/unorthodox-magic` (Indian-style rangoli witch): standing with her bare feet together, the pouch at her hip, blowing a pinch of powder off her palm in a little pink cloud, a sleepy smile
 - `southerner-woman/fae` (Mediterranean nymph-glamour vintner): standing with one hip out and her feet apart, the silver cup lifted in a toast to the right, a warm wine-flushed laugh
 - `southerner-woman/holy` (Desert sun-disc healer): standing with her feet together, the lotus staff in the crook of her arm, both hands clasped at her cheek, eyes closed, a relieved, happy smile
 - `southerner-woman/spirit-nature` (Tribal hornbill-spirit shaman): standing with her bare feet apart, the feathered staff upright, the glowing hornbill on her forearm dropping one stolen ring into her palm, her face turned away whistling innocently
 - `southerner-woman/faith` (Mediterranean lighthouse vow-keeper): standing with her boots together, the lantern pole planted beside her, one hand raised flat at her brow, looking out over an unseen sea, a small calm smile
-- `southerner-woman/draconic` (Desert dragon-graveyard scavenger): standing with her boots apart, the dragon-bone blade resting point-down by her boot, flipping one gold coin up off her thumb and catching it, the pale ghost-dragon sulking at her heel, a wry half-smile
-- `southerner-woman/animal-companion` (Desert cheetah princess): standing with her slippered feet together, the cheetah sitting at her side, holding one hand out limp at chest height to the right to be kissed, chin raised
+- `southerner-woman/draconic` (Desert dragon-graveyard scavenger): standing with her boots apart, the dragon-bone blade resting point-down by her boot, wiping her brow with the back of her wrist, the pale ghost-dragon sulking at her heel, a wry tired half-smile
+- `southerner-woman/animal-companion` (Desert cheetah princess): standing with her slippered feet together, the cheetah sitting at her side, flicking one gold coin to the right for the company with her thumb, chin raised, the cheetah watching it fly
 - `southerner-woman/unorthodox-spirit` (Island conch-caller): standing with her bare feet together, the conch hugged to her chest in one arm, a tiny shy wave at chest height with the other hand, the cheeks pink
 - `southerner-woman/nature` (Indian-style mango-orchard keeper): standing with her bare feet together, the bamboo pole upright at her side, holding out one ripe mango to the right on her open palm, the basket on her hip, a shy happy smile
 - `southerner-woman/athletics` (Island wave-rider): standing with her bare feet apart, the surfboard planted upright beside her, flashing a hang-loose sign at chest height, a big grin
 - `southerner-woman/mining` (Desert salt-flat miner): standing with her feet apart, the iron bar planted beside her and the axe at her belt, spitting into her palms and rubbing them together, a gruff nod
-- `southerner-woman/cooking` (Mediterranean paella cook): standing with her feet apart, the paella pan leaning upright against her leg, kissing her bunched fingertips and flinging them open by her cheek, the long wooden spoon in her other hand, a wide laugh
-- `southerner-woman/crafting` (Tribal beadworker): standing with her feet together, holding up the half-strung bead collar at chest height with one more bead added, a shy proud smile
+- `southerner-woman/cooking` (Mediterranean paella cook): hip cocked, one sandal crossed in front of the other, the paella pan leaning upright against her leg, blowing a kiss off her fingertips with a wink, the long wooden spoon in her other hand
+- `southerner-woman/crafting` (Tribal beadworker): standing with her feet together, the half-strung bead collar draped over her forearm, a small happy clap of her hands at chest height, the awl in her braids, a bright earnest smile
 - `southerner-woman/tailoring` (Indian-style block-printer): standing with her slippers together, the bolt under her arm, blowing on the face of the carved print block, one brow raised to the right, a smug little smile
 - `southerner-woman/survival` (Tribal jungle tracker): standing with her bare feet apart, the machete in its belt loop, giving one silent 'all clear' hand signal at chest height, a calm nod
 - `southerner-woman/artistry` (Mediterranean lusty flamenco dancer): standing with her feet apart and one hip out, the folding fan open below her eyes, beckoning to the right with one crooked finger, the castanets on her fingers
 - `southerner-woman/negotiation` (Mediterranean fur-trade factor): standing with her boots together, tucking the sealed contract into the fur sample book with two fingers, a cool, small, satisfied smile
-- `southerner-woman/leadership` (Island war-canoe captain): standing with her bare feet apart, the steering paddle planted upright beside her, one fist pumped beside her head, roaring a victory shout
+- `southerner-woman/leadership` (Island paddle-race captain): standing with her bare feet apart, the steering paddle planted upright beside her, blowing the conch horn in one long smug note, the eyes half-closed
 - `southerner-woman/intimidation` (Indian-style riot-breaker guard-captain): standing with her heels together, sheathing the curved sword with a click, the baton under her arm, a curt nod to the right
-- `southerner-woman/lore` (Mediterranean map-maker): standing with her boots together, snapping the brass compass shut in one hand, the rolled charts under her arm, a grudging 'hmph'
+- `southerner-woman/lore` (Mediterranean relic curator): standing with her boots together, the magnifying glass on its chain, holding up one freshly tagged broken arrowhead at eye level, a delighted grin
 - `southerner-woman/smithing` (Indian-style goldsmith): standing with her feet together, the small hammer and the tongs in one hand, sliding the finished gold bangle onto her own wrist with the others, a fierce proud little smile
 - `southerner-woman/roguery` (Tribal counting-house burglar): standing with her boots apart, the short blade sheathed at her sash, pulling down one lower eyelid and sticking her tongue out at the right
-- `southerner-woman/animal-handling` (Island seabird trainer): standing with her bare feet together, the basket at her hip, her cheek pressed to the breast feathers of the frigatebird on her glove in a cuddle, eyes closed
+- `southerner-woman/animal-handling` (Island seabird trainer): bouncing on her toes with her bare feet together, the frigatebird flapping on her gloved arm, the basket at her hip, her free hand open at chest height in a big clueless 'ta-da' grin
 - `southerner-woman/doctor` (Island reef-healer): standing with her feet apart, the satchel at her hip and the bowl in one hand, a big flashy wink with a thumbs-up at chest height
 - `southerner-woman/alchemy` (Tribal frog-poison alchemist): standing with her bare feet apart, the blowpipe-flask in one hand, the frog's gourd at her belt, doubled over laughing at her own trick, one hand at her mouth
 - `southerner-woman/beast-form` (Tribal jaguar-blood huntress): half-changed, standing with her bare feet apart, golden rosetted fur fading from her forearms, the club hanging from one fist, the other fist pumped at chest height, a big toothy grin
 
 ### westerner-man
 
-- `westerner-man/two-handed-heavy` (European maul giant): standing with his feet apart, the maul leaning upright against his outer leg, folding one grey wool blanket neatly over his forearm, a gentle smile down at it
-- `westerner-man/two-handed-graceful` (European zweihander master): standing with his heels together, the zweihander planted point-down beside him under one hand on its crossguard, checking one small brass pocket watch in his other palm with a satisfied nod
+- `westerner-man/two-handed-heavy` (European champion-breaker): standing with his feet apart, the maul planted head-down beside his boot, scratching one more notch through on its haft with his thumbnail, a grim nod
+- `westerner-man/two-handed-graceful` (European zweihander gambler): standing with his bare feet apart, the zweihander planted point-down beside him under his left hand, kissing the two bone dice in his right fist, a cocky grin
 - `westerner-man/polearm` (European landsknecht halberdier): standing with his feet wide, the halberd planted upright under one arm, hugging its shaft like a drinking buddy, his free hand tipping the plumed helm to the right, a bleary grin
 - `westerner-man/weapon-and-shield` (European rodelero sergeant): standing with his feet apart, the sword point-down beside his boot, rapping the rondache's rim once with his knuckles, a short nod
-- `westerner-man/dual-wield` (European falchion turncoat): standing with his feet apart, a lazy two-finger salute off his brow with the falchion's hilt, the parrying dagger hanging low in his other hand, a sly smirk
+- `westerner-man/dual-wield` (European orc-raised foundling): standing with his feet apart, the falchion and the orc knife in one fist at his side, his other arm thrown wide at chest height for a crushing hug to the right, a huge grin
 - `westerner-man/single-weapon` (European rose duelist): standing with his feet together, bending a little to drop one red rose at his feet toward the right, the slender sword point-down in his other hand, a gallant smile
 - `westerner-man/unarmed` (Roman pankration champion): standing with his bare feet apart, holding up all ten fingers at chest height without looking, a long bored sigh
 - `westerner-man/unorthodox-melee` (Roman retiarius net-fighter): standing with his feet apart, the bronze trident planted upright beside him, the net over his arm, flexing one oiled arm and kissing the bicep, a sparkling wink
 - `westerner-man/bow` (European outlaw longbowman): standing with his feet apart, the longbow upright in his left hand, dangling one stolen pearl necklace from his right fingers at chest height, a merry wink
 - `westerner-man/crossbow` (European ship's marine): standing with his feet apart, the arbalest grounded upright under one gauntlet, the other hand clamped over his mouth, the cheeks puffed, gone green
 - `westerner-man/throwing` (European gambling-den knife thrower): standing with his feet together, holding up one playing card between two fingers at his cheek, a throwing knife in the other hand, the rest of the knives in the bandolier, a showy smirk
-- `westerner-man/firearm` (European desert-deserter musketeer): standing with his feet apart, the musket grounded upright beside him, one pistol twirled on his trigger finger at hip height before it drops back into his sash, a lazy smirk
+- `westerner-man/firearm` (European desert-deserter musketeer): standing with his feet apart, the musket grounded upright beside him, biting one gold coin to test it, a lazy lopsided smirk
 - `westerner-man/unorthodox-ranged` (Roman joke-stamped slinger): standing with his feet apart, the sling hanging from one fist, slapping his thigh with the other hand, a big belly laugh at his own joke
 - `westerner-man/fire-magic` (Roman silk pyromancer): standing with his feet crossed, the staff in the crook of his arm, both hands framing his own face at chin height, a dazzling smug smile
 - `westerner-man/frost-magic` (European winter lord): standing with his heels together, the cane hooked over his forearm and the teapot in that hand, holding out one steaming teacup on its saucer to the right, a warm courteous smile
@@ -311,96 +311,96 @@
 - `westerner-man/dark-magic` (European shadow prince): standing with his feet together, a thread of shadow coiling round one wrist, giving a slow mocking clap of his ringed hands, a cruel amused smirk
 - `westerner-man/elemental-magic` (Roman four-roots philosopher-mage): standing with his feet apart, the quarterstaff in the crook of his arm, holding up four fingers at chest height, a triumphant lecturing grin
 - `westerner-man/blood-magic` (European blood rake): standing with his feet apart, the silver knife twirled in one hand, raising the silver chalice from his belt in a toast to the right, a wink
-- `westerner-man/unorthodox-magic` (European tattoo warlock): standing with his feet wide, kissing his knuckles as one ink serpent slides back into the skin of his forearm, a cocky grin
-- `westerner-man/fae` (European changeling courtier): standing with his feet together, the hawthorn wand tucked in his coat, one open hand held out palm-up at chest height with one silver moth landing on it, a knowing smile
+- `westerner-man/unorthodox-magic` (European chalk-door convict): standing with his feet apart, blowing the white dust off the chalk and his fingertips, a cocky wink to the right
+- `westerner-man/fae` (European fae-court foundling): standing with his heels together, a formal bow from the waist toward the right with the hawthorn wand held to his chest, the eyes staying up, not a word of thanks
 - `westerner-man/holy` (Roman bronze-cuirass healer): standing with his feet apart, the sun shield on his arm and the mace hooked on his belt, a gentle thumbs-up to the right, a kind, sheepish smile
 - `westerner-man/spirit-nature` (European hare-haunted hedge druid): standing with his feet apart, the yew staff planted, offering one carrot down to the spirit hare at his boot as it turns its back on him, a sour scowl
-- `westerner-man/faith` (Roman eternal-flame keeper): standing with his feet together, the staff in the crook of his arm, peering into the bronze lamp held at his chest, a huge relieved smile: still lit
-- `westerner-man/draconic` (Roman dragon-blood prince): standing with his feet together, the longsword point-down at his side, idly scratching the green dragon spirit under its chin as it coils round his arm, chin raised, aloof
+- `westerner-man/faith` (Roman sacred-chicken keeper): standing with his feet apart, the staff in the crook of his arm, holding the white hen up at face height and kissing the top of its head, a huge relieved grin
+- `westerner-man/draconic` (Roman dragon-blood prince): standing with his feet together, sliding the longsword home into its sheath at his hip, the dragonfire snuffed out, eyes closed, chin raised
 - `westerner-man/animal-companion` (European kennelmaster): standing with his feet apart, tossing one small treat to the big war-hound, which snaps it out of the air at his boot, a quiet proud smile
-- `westerner-man/unorthodox-spirit` (European bone-casting gravedigger): standing with his feet apart, the grave spade planted beside him, glancing at the knucklebones in his open palm and giving a tired deadpan shrug
-- `westerner-man/nature` (Roman vineyard keeper): standing with his feet apart, the basket on his hip, holding out one clay cup of wine to the right, a warm fatherly smile
+- `westerner-man/unorthodox-spirit` (European knocker-friend tin miner): standing with his feet apart, the pick resting head-down by his boot, breaking off one crust of pasty and holding it down to the two knocker spirits at his feet, a warm smile
+- `westerner-man/nature` (Roman vineyard keeper): feet wide, fists on his hips, his head thrown back in a big laugh, the basket of grapes at his feet
 - `westerner-man/athletics` (European caber-tossing logger): standing with his feet apart, the caber leaning upright against his shoulder, holding out one prize ham to the right with a big sunny grin
 - `westerner-man/mining` (European mine blaster): standing with his feet apart, the lantern on his belt and the keg under his arm, patting his round belly, smoke curling off his singed moustache, a satisfied grin
 - `westerner-man/cooking` (European mess-sergeant cook): standing with his feet apart, the ladle tucked in his apron strings and the meat cleaver in one hand, holding up one small slate chalked with a big 6, utterly deadpan
 - `westerner-man/crafting` (European siege artificer): standing with his feet apart, the brass siege-engine model on his palm, tapping it with the hammer's head, a cocky told-you grin
-- `westerner-man/tailoring` (European silk-haori couturier): standing with his feet together, snipping one loose thread off his own cuff with the long shears, an unimpressed sniff
-- `westerner-man/survival` (European woodsman guide): standing with his feet apart, the hatchet tucked in his belt, holding his open palm out to the right: pay up, a wry smirk
+- `westerner-man/tailoring` (European silk-haori couturier): standing with his feet together, the long shears tucked under one arm, three slow, bored claps of his hands at chest height, eyes half-lidded
+- `westerner-man/survival` (European truffle forager): standing with his feet apart, the hatchet in his belt and the wicker basket on his arm, holding one black truffle up to his nose and sniffing it, the eyes closed in bliss
 - `westerner-man/artistry` (European troupe ringmaster): standing with his feet wide, the whip tucked under his arm, fanning out a fistful of tickets at chest height, a huge booming grin
 - `westerner-man/negotiation` (European dowry matchmaker): standing with his feet together, the ledger under his arm, rubbing his ringed hands together slowly, a predatory smile
 - `westerner-man/leadership` (Roman trireme captain): standing with his feet apart, the gladius sheathed, thumping the stroke mallet twice on his own cuirass like a drum, a big laugh
-- `westerner-man/intimidation` (European chain bruiser): standing with his feet apart, the iron chain hanging from one fist, brushing the dirt off his brass knuckles with his other hand, a calm sigh
+- `westerner-man/intimidation` (European cashiered drill sergeant): standing at attention with his heels together, tapping the rattan cane twice against his boot, the iron chain coiled at his hip, a curt dismissing nod
 - `westerner-man/lore` (Roman library giant): standing with his feet together, closing the huge tome gently against his chest, a shy bashful smile, the ears red
 - `westerner-man/smithing` (Roman helmet-maker): standing with his feet apart, the hammer at his side, knocking his own forehead against the iron helmet held in his other hand with a ringing clang, a delighted grin
 - `westerner-man/roguery` (European tower-climbing burglar): standing with his feet together, the silver dagger sheathed at his hip, pressing the sealed love letter to his heart with a dreamy sigh
 - `westerner-man/animal-handling` (Roman circus stable hand): standing with his feet apart, the reins over his arm, the driver's whip raised at head height in a winner's wave, an ecstatic grin
 - `westerner-man/doctor` (Roman eye-salve doctor): standing with his feet together, the box under his arm, holding up one stamped salve stick at arm's length and squinting at it to the right, the probe in his belt, a pleased nod
-- `westerner-man/alchemy` (European reckless alchemist): standing with his feet apart, a celebratory swig from one glowing green flask, steam puffing from his ears, a gleeful grin
+- `westerner-man/alchemy` (European ale-and-cure brewer): standing with his feet apart, the copper tankard at his hip, holding up the glowing amber cure-vial at chest height with a salesman's wink to the right
 - `westerner-man/beast-form` (European gothic gargoyle count): standing with his feet together, the slim longsword point-down beside him, drawing the red cape round himself with his other hand, chin raised, eyes closed in boredom, grey stone fading from his fingers
 
 ### westerner-woman
 
 - `westerner-woman/two-handed-heavy` (European landsknecht): standing with her feet apart, the greatsword planted point-down beside her under one hand on its crossguard, biting one won silver coin held in her other hand, a sly grin
-- `westerner-woman/two-handed-graceful` (European headsman's daughter): standing with her feet apart, the sword point-down beside her, wiping the blade very carefully with a white cloth, then glaring to the right as if daring anyone to comment
+- `westerner-woman/two-handed-graceful` (European headsman's daughter): standing with her feet apart, the sword leaning upright against her shoulder, arms folded tight, chin turned up and away, eyes squeezed shut in a huffy 'hmph', cheeks pink
 - `westerner-woman/polearm` (Roman lictor): standing with her feet apart, the fasces planted beside her, tapping its butt twice on the ground and pointing the way to the right with two fingers, a wink
-- `westerner-woman/weapon-and-shield` (European rose knight): feet together, the arming sword planted point-down before her under her right hand, the rose shield on her left arm, laughing haughtily with the chin raised
+- `westerner-woman/weapon-and-shield` (European rose knight): standing with her feet together, the arming sword planted point-down before her under her right hand, the rose shield on her left arm, dabbing one happy tear with a lace handkerchief, a trembling proud smile
 - `westerner-woman/dual-wield` (European masked-ball rapier courtesan): standing with one heeled shoe crossed before the other, the rapier's flat tapped against her red lips in a shush, the main-gauche low at her hip, a sly smile
 - `westerner-woman/single-weapon` (European fencing-school duelist): standing with her feet together, the sabre tucked under her arm, clapping her hands at chest height in delight, the eyes closed in a sunny smile
 - `westerner-woman/unarmed` (Roman vigiles night-watch brawler): standing with her feet together, the lantern at her belt, writing a short line on her wax tablet with a stylus, not looking up
-- `westerner-woman/unorthodox-melee` (European anchor corsair): standing with one boot up on the anchor laid on the ground, the chain in her fist, her other fist pumped at chest height, laughing big
+- `westerner-woman/unorthodox-melee` (European circus strongwoman): standing with her feet apart, the barbell set on end by her boot, bending one iron horseshoe open between her fists at chest height, laughing
 - `westerner-woman/bow` (European fairground archery hustler): standing with her feet apart, the short bow slung on her back, holding out her open palm to the right for payment, a cocky grin
 - `westerner-woman/crossbow` (Roman gastraphetes engineer): standing with her heels together, the gastraphetes grounded upright beside her, checking the range with a pair of bronze dividers held up at eye level toward the right, satisfied
 - `westerner-woman/throwing` (European grenadier): standing with her feet together, saluting with one hand at the mitre cap, one grenade hooked at her belt, a beaming, relieved smile on her sooty face
 - `westerner-woman/firearm` (European marine lieutenant): standing with her heels together, the musket grounded upright beside her, brushing one speck of dust off her white trousers with a fingertip, a superior smile
 - `westerner-woman/unorthodox-ranged` (Roman burning-mirror savant): standing with her sandals together, the burning-mirror tucked under one arm, holding up five ink-stained fingers at chest height, a tiny fierce smile
-- `westerner-woman/fire-magic` (Roman volcano-born pyromancer): standing with her feet crossed, the staff upright in the crook of her arm, tracing a small glowing flame sigil in the air at chest height with one fingertip, a proud smirk
+- `westerner-woman/fire-magic` (Roman Greek-fire keeper): standing with her feet together, the siphon-staff in the crook of her arm, pinching out the last lick of flame on its nozzle between two fingers, unbothered
 - `westerner-woman/frost-magic` (European canal-skater witch): balanced on one skate blade with the other heel kicked up behind her, arms out at shoulder height, the frost wand in one hand trailing snowflakes, laughing
 - `westerner-woman/lightning-magic` (European galvanist): standing with her feet apart, one Leyden jar tucked under her arm, pushing her spectacles up her nose with one sparking fingertip, a sly grin
 - `westerner-woman/dark-magic` (European grave-bell necromancer): standing with her heels together, the grave bell hanging from its handle on her wrist, pulling her lace gloves tight finger by finger, a sweet satisfied smile
-- `westerner-woman/elemental-magic` (European tower magus): standing with her feet together, the four orbs settling into a neat ring above her open palm at chest height, pushing up her spectacles with a shy, pleased little smile
-- `westerner-woman/blood-magic` (European blood countess): standing with her weight on one hip, the silver dagger held to her lips, a cold smile, one small blood whip curling into a heart shape beside her shoulder
-- `westerner-woman/unorthodox-magic` (European card seer): standing with her feet together, turning one glowing card face-out toward the right at chest height, the rest of the cards fanned at her hip, a knowing smile
+- `westerner-woman/elemental-magic` (European tower magus): standing with her feet together, both hands clasped under her chin, the four orbs bobbing round her like pleased pets, a delighted owlish blink
+- `westerner-woman/blood-magic` (European moon-bath countess): standing with her feet crossed, the silver dagger at her hip, holding the little hand mirror up at face height and admiring herself, a satisfied smile
+- `westerner-woman/unorthodox-magic` (European laundry witch): standing with her feet together, the wicker basket on her hip, folding one white sheet into a neat square at chest height, a satisfied nod
 - `westerner-woman/fae` (European wisp-lantern smuggler): standing with her feet together, the lantern held up at shoulder height, the wisp circling back inside, closing the little door with one finger and a wink
 - `westerner-woman/holy` (Roman sun-priestess): standing with her feet together, the sun staff in the crook of her arm, patting the air at head height as if patting a good boy's head, a warm smile
 - `westerner-woman/spirit-nature` (European swan-spirit lake witch): standing with her feet together, the hazel staff in the crook of her arm, the swan spirit at her side honking proudly while she covers her face with one hand
 - `westerner-woman/faith` (European witch-hunter): standing with her heels together, the brazier hanging from her wrist, crossing out one name in the open ledger with a quill, a thin satisfied mouth
-- `westerner-woman/draconic` (Roman draco-standard bearer): standing with her feet apart, the draco standard planted upright beside her, the short sword held upright in salute before her face, a steady look
+- `westerner-woman/draconic` (Roman draco-standard bearer): standing with her feet apart, the draco standard planted upright beside her with its red cloth tail streaming, one fist pressed over her heart, the short sword at her hip, a steady look
 - `westerner-woman/animal-companion` (European menagerie wolf-tamer): a big showman's bow from the waist with one arm swept out low, her boots together, the grey wolf beside her stretching its front paws out in a bow too
-- `westerner-woman/unorthodox-spirit` (European puppeteer): standing with her heels together, the marionette sitting in the crook of her arm, kissing its painted cheek, a sweet fixed smile
+- `westerner-woman/unorthodox-spirit` (European ghost-seamstress): standing with her heels together, the silver needle in one hand, the cloak held open, one small ghost-wisp settling back into a patch under her palm, a tender smile
 - `westerner-woman/nature` (Roman hillside beekeeper): standing with her feet together, the smoker at her hip, holding up the honeycomb frame dripping gold at chest height and dipping one finger in it for a taste, a sweet smile
-- `westerner-woman/athletics` (European vaulting scout): standing with her feet apart, the pike shaft planted upright beside her, beckoning to the right with two fingers, a cocky dare of a grin
-- `westerner-woman/mining` (Roman marble quarrier): standing with her feet apart, the pick planted head-down beside her, squinting at one small marble chip held up on the tip of the chisel, a grudging grunt
+- `westerner-woman/athletics` (European vaulting scout): standing with her sandalled ankles crossed, one elbow leaned on top of the pike shaft planted upright beside her, a cocky breathless grin
+- `westerner-woman/mining` (Roman dreaming quarrier): standing with her feet together, the pick head-down by her boot, blowing the marble dust off the chisel's tip, a soft dreamy smile
 - `westerner-woman/cooking` (European lusty camp cook): standing with her feet apart, the pie on one palm, banging the wooden spoon on its crust like a gavel, laughing with a flushed grin
-- `westerner-woman/crafting` (European clockwork tinkerer): standing with her feet apart, the hammer and the wrench in her harness, holding the clockwork beetle up proudly at chest height, chin up, a smug 'I thought of it first'
-- `westerner-woman/tailoring` (European lace-maker): standing with her feet together, the lace pillow in her arm, holding up one finished lace flower to the right on a fingertip, a single curt nod
+- `westerner-woman/crafting` (European clockwork tinkerer): standing with her feet apart, the hammer in her harness, wagging the brass wrench at chest height like a scolding finger, the clockwork beetle on her bun, chin up, a smug 'I thought of it first' smirk
+- `westerner-woman/tailoring` (European lace-charm maker): standing with her feet together, the lace pillow on her arm, counting the tiny lace charms on her wrist ribbon with a fingertip, a relieved smile
 - `westerner-woman/survival` (European alpine guide): standing with her feet apart, leaning on the planted walking staff, the ice axe at her belt, counting heads to the right with one finger, lips moving
-- `westerner-woman/artistry` (European tavern siren): standing with one heel forward, the lute at her hip, hugging an imaginary armful of roses to her chest with her free arm, eyes shut, beaming
-- `westerner-woman/negotiation` (European silk-road heiress): standing with her heels together, the ledger under her arm, weighing the heavy coin purse in her palm, a satisfied little smile
-- `westerner-woman/leadership` (Roman legate in orc iron): standing with her feet planted apart, the gladius pumped up beside her head, the war horn at her hip, roaring in triumph
+- `westerner-woman/artistry` (European bawdy comedienne): standing with her feet apart, slapping the tambourine against her hip for the rimshot, one eyebrow waggling
+- `westerner-woman/negotiation` (European silk-road heiress): standing, a small polite curtsy with one slipper slid behind the other, the ledger under her arm and the heavy coin purse at her wrist, a poised victorious smile
+- `westerner-woman/leadership` (Roman legate in orc iron): standing with her feet planted apart, the gladius stuck point-down in the ground beside her, the war horn at her hip, arms folded over her iron breastplate, a fierce satisfied grin
 - `westerner-woman/intimidation` (Roman arena lanista): standing with one sandal forward, the whip coiled at her hip, the token in her fist, giving a lazy thumbs-down at chest height, a cold smile
-- `westerner-woman/lore` (Roman shorthand secretary): standing with her feet together, snapping the wax tablet shut with one hand, the stylus behind her ear, an earnest satisfied nod
-- `westerner-woman/smithing` (Roman bronze-caster): standing with her feet together, the ladle at her side, the tongs and the statue at her apron, wiping a happy tear with one big knuckle, a gentle smile
+- `westerner-woman/lore` (Roman shorthand secretary): standing with her feet together, the wax tablet under her arm and the stylus behind her ear, a small bright thumbs-up at chest height, an earnest smile
+- `westerner-woman/smithing` (Roman flattering bronze-caster): standing with her feet apart, the ladle at her side, holding up one small bronze bust of a far too handsome merc in the tongs at chest height, a sly wink
 - `westerner-woman/roguery` (Roman villa forger): standing with her feet crossed, kissing the rolled deed with a dimpled grin, the stiletto tucked back in her sleeve
 - `westerner-woman/animal-handling` (European goatherd): standing with her feet apart, the crook in the crook of her arm, the bone whistle at her throat, flashing a double V-sign at chest height with a wink
 - `westerner-woman/doctor` (Roman siege surgeon): standing with her feet apart, the satchel at her hip, rolling the bronze tools up neatly into their roll, a small earnest nod
-- `westerner-woman/alchemy` (European blast-proof alchemist): standing with her feet apart, coughing out one ring of purple smoke, one flask raised in a toast at chest height, the funnel in her other hand, delighted
-- `westerner-woman/beast-form` (European nightwing duchess): standing with her heels together, half-changed with small leathery wings folded at her back and glowing red eyes, the cane planted beside her, dabbing her dark lips with the back of one finger
+- `westerner-woman/alchemy` (European orc-warband salve-brewer): standing with her feet apart, slapping a glob of glowing green salve from the clay pot onto her own scraped forearm, a fierce grin
+- `westerner-woman/beast-form` (European night-opera diva): standing with her heels together, the cane planted beside her, one hand pressed to her chest with her eyes closed, drinking in the applause, half-changed with small leathery wings at her back
 
 ## serious
 
 ### easterner-man
 
-- `easterner-man/two-handed-heavy` (Japanese kanabo float-bearer): feet planted wide, the kanabo stood head-up before him with both fists stacked on its grip at his chest, silent for once, glaring right under lowered brows
+- `easterner-man/two-handed-heavy` (Japanese kanabo float-bearer): feet planted wide, the kanabo leaning upright against his hip, both hands pulling the knot of his white brow band tight at the back of his head, silent for once, glaring right
 - `easterner-man/two-handed-graceful` (Japanese nodachi ronin): feet wide in a low stance, the nodachi held angled up before him in both hands, the tip by his head, the empty scabbard at his left hip, a hard stare to the right
 - `easterner-man/polearm` (Chinese guandao sworn general): standing tall with his feet apart, the guandao upright at his side in his right fist, his left hand drawing slowly down the length of his long black beard, a stern gaze to the right
 - `easterner-man/weapon-and-shield` (Korean tiger-shield gate guard): feet apart, the curved sabre held upright with its flat toward his face, the tiger shield tight on his arm at his chest, the lazy smile gone, eyes cold and narrow to the right
-- `easterner-man/dual-wield` (Chinese butterfly-sword smuggler): a low crouch on the balls of his feet, the chewing stopped, both butterfly swords held point-forward toward the right, the eyes narrowed
+- `easterner-man/dual-wield` (Chinese butterfly-sword smuggler): standing side-on with his feet apart, both butterfly swords held point-down along his thighs, the chewing stopped, one seed shell still on his lip, eyes narrowed to the right
 - `easterner-man/single-weapon` (Chinese jian laureate): standing on his right foot in a golden-rooster stance with the left knee raised, the jian pointed down to the right, his sword-fingers raised beside his ear, a cold stare
 - `easterner-man/unarmed` (Chinese drunken-fist master): suddenly sober: standing stock-still with his feet apart, both cup-fists held before his chest, the gourd hanging still at his hip, the eyes snapped open and sharp
 - `easterner-man/unorthodox-melee` (Japanese man-catcher constable): feet planted wide, the sasumata gripped upright in both hands before his chest with the fork tipped toward the right, the polite smile gone into a firm regretful frown
 - `easterner-man/bow` (Korean pyeonjeon tube-archer): kneeling on one knee, one short dart laid in the half-pipe tube on the horn bow, half drawn and aimed low to the right, the eyes narrowed
 - `easterner-man/crossbow` (Chinese repeating-crossbow tinkerer): feet planted wide, the brass-rimmed loupe flipped down over one eye, the repeating crossbow raised to his cheek and sighted to the right
-- `easterner-man/throwing` (Japanese runaway shinobi): low on one knee, one hand flat on the ground, a throwing spike in the other hand by his cheek, the shaggy hair hiding one eye, glaring right
+- `easterner-man/throwing` (Japanese runaway shinobi): standing very still with his feet together, his right hand raised before his face in a ninja's finger seal with one throwing spike pinched between the fingers, the shaggy hair hiding one eye, a cold glare to the right
 - `easterner-man/firearm` (Japanese ashigaru matchlock gunner): feet apart, the long matchlock held muzzle-up at a slant before his chest, the match cord clamped and smoking, the bored eyes gone sharp under the hat brim
 - `easterner-man/unorthodox-ranged` (Chinese rope-dart street performer): feet planted wide, the red rope of the rope dart pulled taut between both fists at chest height, the steel dart hanging still, the grin gone, eyes on the right
 - `easterner-man/fire-magic` (Korean bathhouse fire-stoker): feet planted, the iron fire tongs gripped in one fist, both palms burning bright, steam hissing round his bare shoulders, the sly smile gone hot and hard
@@ -408,75 +408,75 @@
 - `easterner-man/lightning-magic` (Korean thunder-step dancer): crouched in a sprinter's start on one knee, the fingertips of one hand on the ground, the ribboned staff gripped upright in the other, lightning crackling down his legs, eyes locked right
 - `easterner-man/dark-magic` (Japanese death-poem shadowcaster): feet apart, the brush pressed to the open scroll mid-stroke, black ink-shadow rising round his boots, the gloomy eyes fixed right
 - `easterner-man/elemental-magic` (Chinese five-phase master): feet planted in a low horse stance, the staff planted upright beside him, his other palm held flat before his chest, the five orbs locked still in a ring round him, the smile gone
-- `easterner-man/blood-magic` (Korean palace blood-physician): feet apart, one blood vial held out to the right between two fingers with the blood inside it glowing, the smile wide and unblinking
+- `easterner-man/blood-magic` (Korean faint-hearted blood-physician): feet planted apart, the silver lancet pressed to his own left palm, a bead of his blood welling under its point, pale but steady, the eyes fixed hard to the right
 - `easterner-man/unorthodox-magic` (Japanese wind-chime mage): feet planted apart, the bamboo rod of wind chimes held out to the right with the chimes hanging dead still, the soft smile gone firm, eyes on the right
-- `easterner-man/fae` (Korean fairy-kissed drifter): feet planted, both open hands glowing bright at his sides, glowing petals whirling in a tight ring round him, the flirty grin gone
+- `easterner-man/fae` (Korean fairy-kissed drifter): feet planted apart, the glow on his skin flared hard and white, two fingers touching the glowing kiss mark on his cheek, the flirty grin gone, eyes narrowed to the right
 - `easterner-man/holy` (Korean soup-pot healer): feet planted wide, the small black pot held up before his chest in both hands with holy light blazing up from it, the iron ladle hooked on its rim, a firm look to the right
-- `easterner-man/spirit-nature` (Japanese white-fox hermit): feet planted, the bamboo staff thrust upright before him, the knee-high white spirit fox growling at his boots wreathed in blue foxfire, the cool eyes narrowed to the right
-- `easterner-man/faith` (Korean ancestor-rite elder): feet planted, the lacquered box held out open before him in both hands, every name tablet in it blazing gold, the calm face stern
+- `easterner-man/spirit-nature` (Japanese white-fox hermit): feet planted, arms folded, the bamboo staff leaning in the crook of his arm, not looking down as the white spirit fox's tail flares with blue foxfire beside his boots, the cool eyes narrowed to the right
+- `easterner-man/faith` (Korean ancestor-rite elder): feet planted wide, the lacquered box tucked under his left arm, his right hand raised palm-out at shoulder height toward the right, the calm fatherly face gone stern
 - `easterner-man/draconic` (Chinese river-dragon keeper): feet planted wide, the long spear held at a slant before him in both hands, the slim teal river dragon coiled round its shaft with its jaws open to the right, a cold calm stare
-- `easterner-man/animal-companion` (Korean Jindo-dog wanderer): feet planted wide, the walking stick gripped upright before him, the white Jindo dog standing stiff-legged at his boots and growling, the grin gone
+- `easterner-man/animal-companion` (Korean Jindo-dog wanderer): feet planted wide, the walking stick held at an angle across his body in both hands like a quarterstaff, the white Jindo dog braced and growling at his heel, the sunny grin gone hard
 - `easterner-man/unorthodox-spirit` (Japanese tanuki-statue thief): feet planted, arms folded across his bare chest, the clay tanuki statue planted at his boots with its fists up, both glaring to the right, the crooked smile gone
 - `easterner-man/nature` (Chinese mountain tea-grower): feet planted wide, the woven tea basket set down at his boots, the small curved knife held low, his big body squared, the gentle eyes gone firm
 - `easterner-man/athletics` (Japanese sumo strongman): a low sumo ready crouch with his bare feet wide apart, one fist touching the ground, the cart shaft gripped upright in his other hand, eyes locked right
-- `easterner-man/mining` (Chinese kaolin-clay digger): feet planted wide, the long-handled pick gripped upright before his chest in both hands, the lump of kaolin pressed in one fist against the haft, the smile thin, eyes on the right
+- `easterner-man/mining` (Chinese kaolin-clay digger): feet set wide, his thick arms folded over the iron chest-strap with the lump of kaolin in one hand, the long-handled pick leaning upright against his shoulder, the smile held but the narrow eyes cold on the right
 - `easterner-man/cooking` (Chinese noodle-pulling chef): feet planted wide, the noodle rope pulled taut between his fists at chest height, flour drifting, the grin gone to a focused glare
-- `easterner-man/crafting` (Japanese nail-less joiner): feet planted wide, the long pull saw held upright before him as he sights down its straight edge with one eye, the wooden mallet at his side
-- `easterner-man/tailoring` (Korean hanbok tailor): feet apart, the long shears held open and pointed to the right at arm's length, the eyes narrowed, measuring in silence
+- `easterner-man/crafting` (Japanese nail-less joiner): feet apart, his left hand raised palm-out at shoulder height toward the right in a sharp 'stop', the long pull saw held point-down in his right hand, the wooden mallet tucked in his waist tie, a cold critical stare
+- `easterner-man/tailoring` (Korean riverside launderer): feet planted apart, both wooden paddles held crossed in an X before his chest, the mouth shut for once, a level stare to the right
 - `easterner-man/survival` (Japanese matagi mountain hunter): crouched low with his feet wide, the long hunting spear held low and forward in both hands, perfectly still, the steady eyes on the right
 - `easterner-man/artistry` (Chinese painted-face opera general): feet planted wide, the long opera spear planted upright before him, a fierce frozen stage glare to the right, the painted brows knitted
 - `easterner-man/negotiation` (Korean back-frame peddler): feet planted wide, the back-frame on his back, both big fists clenched at his sides, the soft face set firm, eyes on the right
 - `easterner-man/leadership` (Korean turtle-ship admiral): feet planted wide, studying the brass turtle-ship figure on his palm, the commander's baton tapping his chin, the eyes narrowed in thought
 - `easterner-man/intimidation` (Japanese tattooed gambling-house enforcer): feet planted wide, rolling his bare shoulders so the koi tattoo ripples across his chest and arms, the iron jitte gripped short at his side, a cold stare to the right
-- `easterner-man/lore` (Korean court astronomer): feet planted, the bronze armillary sphere held up before one eye, sighting through its rings to the right with the other eye shut
-- `easterner-man/smithing` (Japanese swordsmith): feet planted wide, the forge hammer gripped low, the glowing blade in the tongs held out toward the right, sweat on his brow, utterly silent
+- `easterner-man/lore` (Korean court astronomer): feet planted, arms folded with the bronze armillary sphere tucked in one elbow, chin raised, looking down his nose to the right
+- `easterner-man/smithing` (Japanese swordsmith): kneeling on his right knee, the tongs holding the glowing katana blade upright before him, the forge hammer resting on his raised left knee, a silent fierce stare to the right past the blade
 - `easterner-man/roguery` (Korean roof-running thief): a low crouch on the balls of his feet, the short curved knife held point-forward, his free hand on the ground, the cocky grin thinned, eyes on the right
-- `easterner-man/animal-handling` (Chinese cormorant fisherman): feet apart, the long bamboo pole planted upright beside him, the black cormorant on his forearm with its neck stretched out hissing to the right, his sleepy eyes opened a little
-- `easterner-man/doctor` (Chinese silver-needle acupuncturist): feet apart, one silver needle held up to the light between two fingers at eye height, the needle roll open on his forearm, the flirty smile gone sharp
-- `easterner-man/alchemy` (Chinese powder-corps mixer): feet planted wide, the smoking mortar bowl held before his chest, pinching powder into it with careful fingers, biting his lip in concentration
-- `easterner-man/beast-form` (Japanese oni-blood brawler): feet planted wide, the eyes burning oni-yellow, red hide creeping up his forearms, both cuffed fists clenched at his sides, a low grin to the right
+- `easterner-man/animal-handling` (Chinese cormorant fisherman): feet apart, the long bamboo pole planted upright beside him, the black cormorant on his forearm with its neck stretched out hissing to the right, a calm heavy stare
+- `easterner-man/doctor` (Chinese silver-needle acupuncturist): feet apart, three silver needles fanned between the knuckles of one fist at chest height, the other hand held out flat toward the right, the needle roll at his sash, the flirty smile gone sharp
+- `easterner-man/alchemy` (Chinese powder-corps mixer): feet planted wide, one lit powder charge held up beside his face with its fuse fizzing, the smoking mortar bowl on his hip, cheeks puffed, eyes wide on the right
+- `easterner-man/beast-form` (Japanese oni-blood brawler): feet planted wide, one cuffed arm stretched out pointing a finger to the right, red hide creeping up that arm, the eyes burning oni-yellow, a low grin
 
 ### easterner-woman
 
 - `easterner-woman/two-handed-heavy` (Japanese kanabo sukeban): hunched forward over the kanabo slammed head-down on the ground before her, feet wide, both hands stacked on the end of its haft, glaring right under lowered brows
-- `easterner-woman/two-handed-graceful` (Chinese miaodao swordswoman): a low wuxia stance with her feet wide and knees bent, the miaodao held upright behind her back along her spine, her free palm pushed out flat toward the right, cold eyes
+- `easterner-woman/two-handed-graceful` (Chinese drunken-sword heroine): feet suddenly planted wide and steady, the miaodao held upright before her in both hands, the wine gourd still at her sash, both eyes sober and sharp to the right
 - `easterner-woman/polearm` (Chinese red-tassel spear acrobat): an opera stance on her right foot with the left knee lifted high, the spear held upright before her in both hands, the eyes wide and fierce to the right
-- `easterner-woman/weapon-and-shield` (Chinese silver-convoy guard): crouched low on bent knees behind the black shield held before her chest, only her eyes over its rim, the dao pointed out to the right past its edge
+- `easterner-woman/weapon-and-shield` (Chinese silver-convoy guard): feet apart, the black shield slung on her back, the broad dao gripped upright before her centre line in both hands, jaw set, an earnest hard stare to the right
 - `easterner-woman/dual-wield` (Japanese twin-kodachi kunoichi): crouched low on the balls of her feet, both kodachi held reverse-grip along her forearms before her face, only her narrowed eyes showing over the blades
-- `easterner-woman/single-weapon` (Korean geommu sword dancer): held still on one foot with the other toe pointed behind her, the long sword upright along her forearm before her, the stage smile gone, eyes cold to the right
+- `easterner-woman/single-weapon` (Korean geommu sword dancer): standing still with her feet together, the long sword point-down at her side, its hilt ribbon wound round her wrist, her other fist at her chest, the stage smile gone, eyes cold to the right
 - `easterner-woman/unarmed` (Chinese tai-chi master): feet planted in a deep horse stance, one open palm held edge-on before her face and the other low at her hip, one sleepy eye opened sharp to the right
-- `easterner-woman/unorthodox-melee` (Japanese iron-fan geisha): feet together, the closed iron fan held point-down at her side, her free hand turned palm-out toward the right, the soft smile kept but the eyes cold
+- `easterner-woman/unorthodox-melee` (Japanese battledore champion): feet set apart and knees soft, the battledore held low and ready at her hip, the feathered shuttlecock balanced on its face, the sweet smile kept and the eyes keen to the right
 - `easterner-woman/bow` (Korean gakgung sharpshooter): side-on with her feet apart, an arrow nocked and the gakgung lowered and slanted before her knees, the thumb ring on the string, eyes fixed to the right
 - `easterner-woman/crossbow` (Chinese sleeve-crossbow courtesan): side-on with her feet apart, her right arm stretched straight out to the right at shoulder height, a bolt peeking from the sleeve crossbow in the cuff, a cold stare along it
 - `easterner-woman/throwing` (Korean knife dancer): a low crouch on the balls of her feet, one throwing knife in each hand held at chest height, the smile gone, eyes narrowed to the right
 - `easterner-woman/firearm` (Japanese castle-wall gunner): kneeling on one knee, the very long matchlock held upright before her in both hands, the forked gun rest leaning against her shoulder, one eye shut, a cold stare to the right
 - `easterner-woman/unorthodox-ranged` (Chinese copper-coin flinger): crouched low with her feet wide, the bandaged right arm held up before her face and trembling with three coins between the fingers, her left hand gripping its wrist, a dramatic glare to the right
 - `easterner-woman/fire-magic` (Korean fire-festival witch): a wide fighting stance with her knees bent, the torch-staff planted butt-down and slanted before her in both hands, its flames roaring up beside her face, a fierce grin to the right
-- `easterner-woman/frost-magic` (Japanese yuki-onna ice witch): feet apart, the frost wand pointed straight down at the ground beside her, frost spreading from its tip round her geta, the eyes cold to the right
+- `easterner-woman/frost-magic` (Japanese dreamy yuki-onna): feet apart, the frost wand pointed straight down at the ground beside her, frost spreading from its tip round her geta, a blank puzzled stare to the right
 - `easterner-woman/lightning-magic` (Chinese storm-kite witch): leaning back against the pull with her heels dug in, the kite string pulled taut between both fists before her chest, the storm kite crackling at her shoulder, a sharp glare to the right
 - `easterner-woman/dark-magic` (Chinese jiangshi-binder): feet apart, one yellow talisman held upright between two fingers before her face, the bronze bell held still in her other hand, the eyes cold to the right
 - `easterner-woman/elemental-magic` (Korean five-colour fan sorceress): standing tall with her heels together, the five fans opened into one full circle before her chest like a shield, the eyes stern over its edge to the right
-- `easterner-woman/blood-magic` (Korean red-thread blood witch): feet apart, the head tilted far to one side, one red thread drawn taut across her face between two fingers, the pupils shrunk, staring right
+- `easterner-woman/blood-magic` (Korean red-thread matchmaker): feet apart, one red thread drawn taut between her two hands before her chest, one brow raised, a stern big-sister look to the right
 - `easterner-woman/unorthodox-magic` (Chinese shadow-puppet witch): kneeling on one knee, the red paper lantern set on the ground before her, both hands working the leather puppet's rods at chest height, the eyes fixed right
 - `easterner-woman/fae` (Korean goblin-gambler): feet apart, one of the glowing goblin dice held up between two fingers at eye level, blue goblin-fire crawling up her arm, a sharp gambler's squint to the right
 - `easterner-woman/holy` (Japanese dawn-mirror healer): feet planted apart, the bronze mirror held out at arm's length toward the right with a steady beam from it, her free hand lifted palm-out at shoulder height
 - `easterner-woman/spirit-nature` (Japanese snow-monkey shrine keeper): feet apart, the sakaki branch held out to the right at arm's length, the snow-monkey spirit crouched at her boots with its fur on end, both staring right
 - `easterner-woman/faith` (Japanese thousand-crane vow-keeper): kneeling on one knee, both hands cupped round one paper crane before her chest, the strings of glowing paper cranes circling her in a slow ring, a determined frown
-- `easterner-woman/draconic` (Korean imugi-pact princess): chin high with her heels together, the pearl orb held before her face, the jade serpent rearing from her forearm toward the right, a cold imperious glare along it
+- `easterner-woman/draconic` (Korean imugi-pearl thief): feet apart and knees bent, the wish-pearl hidden behind her back, her free hand held out flat to the right, the jade serpent rearing at her heel, a narrow calculating look
 - `easterner-woman/animal-companion` (Korean eagle-owl huntress): crouched low with her feet wide, the short hunting bow drawn and aimed to the right, the big eagle-owl at her boots with its ear tufts flattened, both staring right, unblinking
 - `easterner-woman/unorthodox-spirit` (Japanese tsukumogami-keeper): feet apart, the one-eyed umbrella spirit held shut and pointed to the right like a sword, the paper-lantern spirit glowing fierce at her hip, a pouting attempt at a stern frown
 - `easterner-woman/nature` (Chinese lotus-pond farmer): feet apart, the small sickle held up before her face, the bamboo basket on her hip, frowning to the right as if someone stepped on her lotus
-- `easterner-woman/athletics` (Korean haenyeo diver): crouched low on her bare feet, the abalone hook held point-out before her, the round gourd float at her hip, the eyes sharp to the right
-- `easterner-woman/mining` (Chinese jade miner): a low ready crouch with her feet wide, the pickaxe gripped short in both hands before her chest, the jade sack at her belt, the head lamp's beam thrown toward the right
+- `easterner-woman/athletics` (Korean haenyeo diver): standing with her bare feet apart, the iron abalone hook gripped point-down in her fist, the gourd float at her hip, drawing one deep breath with her chest swelling, the eyes sharp to the right
+- `easterner-woman/mining` (Chinese jade miner): feet planted wide, the pickaxe planted head-down beside her boot under her left hand, her bare right fist clenched before her harness with the knuckles cracking, the jade sack at her belt, the head lamp's beam thrown right, a hard stare
 - `easterner-woman/cooking` (Japanese mochi pounder): one foot stamped forward, the wooden mochi mallet planted head-down before her with both hands stacked on the end of its handle, a level big-sister stare to the right
 - `easterner-woman/crafting` (Korean hwacha engineer): leaning forward over her front foot, the mallet pointed to the right like a finger, the fire-arrow bundle braced at her hip, barking a correction
-- `easterner-woman/tailoring` (Chinese silk couturier): feet apart, the closed tailor's shears pointed straight to the right at shoulder height, her other hand on her corseted waist, a withering glare
+- `easterner-woman/tailoring` (Chinese silk couturier): standing with her heels together, one hand flat on her corseted waist, the tailor's shears snapping open and shut at her hip in the other, chin lifted, a withering glare to the right
 - `easterner-woman/survival` (Japanese yamabushi ridge-walker): a deep low stance with her feet wide, the ringed iron staff planted before her in both hands, a fierce level glare to the right
-- `easterner-woman/artistry` (Chinese lusty pipa singer): standing very still with her feet together, the pipa held upright before her, one hand pressed flat on its strings to mute them, a smouldering stare to the right
+- `easterner-woman/artistry` (Chinese plate-spinning acrobat): feet planted apart, one painted plate spinning on a bamboo rod held still before her face, her eyes locked on it, the stack of plates at her hip, the lips pressed tight
 - `easterner-woman/negotiation` (Korean caravan-master): feet apart, the ledger open on her palm with one finger running down a column, the coins at her sash, a cool measuring stare to the right over the page
-- `easterner-woman/leadership` (Korean beacon-fire commander): feet planted wide, the lit torch upright beside her, the flag baton pointed straight out to the right at shoulder height, a cold glare
-- `easterner-woman/intimidation` (Japanese pawnshop tough): feet planted wide, leaning in, the spiked chain pulled taut between both fists before her chest, the key ring at her belt, a heavy-lidded glare to the right
-- `easterner-woman/lore` (Korean alphabet teacher): feet apart, the writing brush pointed out to the right like a ruler, the rolled scroll under her arm, the eyes narrowed through the spectacles
+- `easterner-woman/leadership` (Korean beacon-fire commander): feet planted wide, the lit beacon torch held up beside her head with its flame flaring, the flag baton tucked under her arm, scanning the horizon to the right with a cold glare
+- `easterner-woman/intimidation` (Japanese pawnshop tough): feet planted wide, leaning in with her chin jutted up in a delinquent glare from below, the spiked chain hanging from one fist, the key ring at her belt
+- `easterner-woman/lore` (Korean alphabet teacher): feet apart and knees braced, the rolled hanging scroll held up in both hands before her like a staff, the brush behind her ear, eyes narrowed through the spectacles to the right
 - `easterner-woman/smithing` (Japanese iron-kettle caster): crouched low on her heels, the iron kettle held low beside her knee, the small hammer gripped in her other fist, the eyes cold to the right
 - `easterner-woman/roguery` (Chinese river-barge queen): feet apart, the jade pipe lowered, the stiletto dagger held flat beneath her chin, the lazy eyes opened a little and cold to the right
 - `easterner-woman/animal-handling` (Japanese koi breeder): feet planted apart, the hand net held out before her like a shield, the wooden bucket tucked protectively at her hip, a worried frown to the right
@@ -493,37 +493,37 @@
 - `northerner-man/dual-wield` (Nordic axe-and-seax raider): standing stock-still with his feet apart, the song stopped, the flat of the seax laid against his lips as if hushing himself, the hand axe low at his side, pale green eyes fixed right
 - `northerner-man/single-weapon` (Slavic Cossack sabre dancer): feet apart, the whistling stopped, the shashka held point-down at his side, his free hand slowly twisting one end of the drooping moustache, a sharp narrow-eyed stare right
 - `northerner-man/unarmed` (Slavic river-ice fist-fighter): feet planted wide, head lowered, rolling his thick neck, both wrapped fists hanging heavy at his sides, a hard stare right from under his brows
-- `northerner-man/unorthodox-melee` (Nordic longship anchor bosun): bare feet planted wide, the anchor held head-down before him in both fists, its hooked flukes turned to the right by his knees, the jolly face gone stern, the jaw set
+- `northerner-man/unorthodox-melee` (Nordic longship anchor bosun): bare feet planted wide, arms folded across his round belly, the anchor planted flukes-down beside his leg, the jolly face gone stern, jaw set, glaring right
 - `northerner-man/bow` (Nordic elf-coat ski hunter): standing with his feet together, one white-fletched arrow held up before his eye, sighting along its shaft to the right, the short bow in his other hand at his side
 - `northerner-man/crossbow` (Slavic forest-warden crossbowman): standing very still with his feet apart, the heavy crossbow held low across his hips, his big head tilted, listening, the green eyes narrowed to the right
 - `northerner-man/throwing` (Nordic twin-hammer thrower): feet planted wide, both throwing hammers gripped at his hips, the chin down, the brows down hard, the nostrils flared, glaring right
-- `northerner-man/firearm` (Slavic strelets sharpshooter): at attention in the front rank with his heels together, the long musket upright at his right side and the berdysh upright at his left, the eyes fixed dead ahead to the right
-- `northerner-man/unorthodox-ranged` (Slavic steppe bolas hunter): feet apart and head lowered, the bolas hanging still from his fist, glaring right from under his brows with cold contempt
+- `northerner-man/firearm` (Slavic strelets pie-seller): feet planted apart, the berdysh planted upright beside him under his left hand, the long musket held upright before his chest in his right, the grin gone, a hard narrow squint to the right
+- `northerner-man/unorthodox-ranged` (Slavic horseshoe-flinging horse thief): feet apart and head lowered, two iron horseshoes clacked together in his right fist at chest height, the left fist clenched, glaring right from under his brows with cold contempt
 - `northerner-man/fire-magic` (Slavic stove-sleeper fire-mage): feet planted wide, the oven poker held low at his side with its tip blazing white, the sleepy eyes snapped wide open and glowing, the beard smouldering, a hard stare right
-- `northerner-man/frost-magic` (Nordic ice jarl): feet planted wide, the rune staff held upright before him at arm's length in one gauntlet, frost creeping up his arm, a cold glare right
-- `northerner-man/lightning-magic` (Nordic storm-caller): feet apart, one finger pointed to the right with a spark at its tip, the oak staff upright in his other fist, the grin gone fierce
+- `northerner-man/frost-magic` (Nordic frozen-hall jarl): feet planted wide, the rune staff slammed upright beside him, his free gauntlet gripping the iron hall key at his hip, a cold iron-hard glare to the right
+- `northerner-man/lightning-magic` (Nordic storm-caller): feet apart, his copper mane standing up with static, the oak staff tilted forward in both fists with its copper tip sparking toward the right, the grin gone fierce
 - `northerner-man/dark-magic` (Slavic deathless sorcerer): feet apart, the iron box held out to the right on his flat palm, his other hand resting on its lid, the icy eyes wide, the smile gone
 - `northerner-man/elemental-magic` (Nordic storm-for-hire): feet apart, the whalebone staff planted upright beside him, his other hand held out flat to the right, palm up, demanding payment first, the grin gone hard
-- `northerner-man/blood-magic` (Nordic blood-brother): feet planted wide, his scarred palm held up facing right with a bead of blood welling in it, the curved iron knife pointed down at his side, a fierce stare right
+- `northerner-man/blood-magic` (Nordic blood-brother): feet planted wide like a guard at a door, the curved iron knife gripped point-down before his chest in both fists, the crimson blood rope coiled round his boots, a fierce stare right
 - `northerner-man/unorthodox-magic` (Nordic wind-knot fisherman): feet planted wide, his big fingers on the third knot of the rope held up before his chest, the smile gone, the eyes hard to the right, dark wind gathering round him
-- `northerner-man/fae` (Nordic hidden-folk card cheat): feet apart, one glowing card held up between two fingers before his eye, its face turned to the right, the grin gone sharp
-- `northerner-man/holy` (Nordic dawn-warden): feet planted wide, the war lantern held out at arm's length toward the right with its white light blazing, the flanged mace raised beside his head, the jaw set
-- `northerner-man/spirit-nature` (Nordic raven-spirit shaman): feet planted wide, the eyes glowing grey in a trance, the raven-skull staff planted upright before him, both spirit ravens perched stock-still on its skull
-- `northerner-man/faith` (Slavic silent vow-knight): feet planted wide, the war hammer gripped upright before his chest in both fists, the songbook hanging from his wrist with its pages blazing, a fervent stare right
+- `northerner-man/fae` (Nordic Fossegrim fiddler): feet apart, the fiddle tucked under his chin and the bow set still on one string, the grin gone sharp, eyes on the right
+- `northerner-man/holy` (Nordic dawn-warden): feet planted wide, the war lantern held up at head height in his left fist, the flanged mace head-down by his right boot, squinting hard into the dark to the right, the jaw set
+- `northerner-man/spirit-nature` (Nordic raven-spirit shaman): feet planted wide, the raven-skull staff gripped upright in his left fist, one spirit raven on each shoulder with its wings spread wide behind his head like a dark crown, a fierce bared-teeth glare to the right
+- `northerner-man/faith` (Slavic silent vow-knight): feet planted wide, the war hammer gripped upright before his chest in both fists, the brass icon hanging from his wrist with its saints blazing, a fervent stare right
 - `northerner-man/draconic` (Nordic dragon-heart slayer): feet planted wide, the broad sword held upright at his side, one hand pressed over the scar holding the dragon spirit in, the gold-ringed eyes blazing right
-- `northerner-man/animal-companion` (Slavic lynx trapper): feet apart, the knee-high grey lynx arched and hissing at his boots, his eyes narrowed to the right where it looks, one hand on the coiled snare cord
-- `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): feet planted wide, the nesting doll held out to the right with its top half lifted off, the pale wisps gathered over it and glaring, his face set and obedient
-- `northerner-man/nature` (Slavic hollow-oak hermit): bare feet planted wide, the oak staff thumped down upright beside him with thorns bursting along it, the sunny smile gone to a hurt frown, the eyes on the right
+- `northerner-man/animal-companion` (Slavic steppe-cat trapper): kneeling on one knee, one hand flat on the ground reading a track, the knee-high steppe cat crouched beside him, both staring hard to the right
+- `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): feet planted wide, the nesting doll clutched closed to his chest in both arms, the small pale headscarfed wisps leaning over his shoulders and glaring to the right, his face set and obedient
+- `northerner-man/nature` (Slavic hollow-oak hermit): bare feet planted wide, his big hands balled into fists at his sides, the oak staff leaning against his shoulder, his cheeks puffed in a hurt angry frown to the right
 - `northerner-man/athletics` (Nordic lifting-stone champion): bare feet planted wide, the lifting stone hugged at his chest, the grin gone, the nostrils flaring, a hard stare right
-- `northerner-man/mining` (Slavic salt-mine veteran): feet apart, the salt pick held low and forward in his right fist, the brass lamp held up in his left and shone to the right, a flat hard stare
+- `northerner-man/mining` (Slavic salt-mine veteran): feet apart, the salt pick hanging low in his right fist, his left hand cracking his neck to one side, the brass lamp at his belt, a flat dead stare to the right
 - `northerner-man/cooking` (Slavic feast-table cook): feet planted wide, the pot at his belly, tapping the huge ladle against its rim, one eyebrow raised, a stern bossy stare right
 - `northerner-man/crafting` (Nordic ski-maker): turned side-on with his feet apart, the birch ski held upright before him like a shield, the drawknife ready at his hip, a hard silent stare right
-- `northerner-man/tailoring` (Slavic court-fashion tailor): feet apart, the tape measure snapped taut between both hands at chest height toward the right, the shears tucked under one arm, sizing up the right with a cold appraising squint
-- `northerner-man/survival` (Nordic winter trapper): feet apart and knees bent, the long hunting knife held low and forward, his other mittened hand raised flat, the gentle eyes gone sharp, listening to the right
+- `northerner-man/tailoring` (Slavic button-string tailor): feet apart, chin lowered, the button string wound tight round his left fist, the long shears held open at his right hip, a hard steady look to the right
+- `northerner-man/survival` (Nordic winter trapper): feet planted wide, standing tall and broad, the long hunting knife drawn point-down at his side, his other arm spread wide behind him as if sheltering someone, the gentle eyes gone hard to the right
 - `northerner-man/artistry` (Nordic flyting skald): feet apart, the lyre held at his hip, plucking one string slowly while he stares down the right with a mocking half-smile
-- `northerner-man/negotiation` (Slavic fur-fair trader): feet apart, the sable pelt over his arm and the purse at his sash, one ringed finger raised and wagged slowly to the right, the smile staying but the eyes cold
-- `northerner-man/leadership` (Slavic hussar colonel): feet apart, the cavalry sabre lowered point-down at his side, the dashing grin gone, glaring right with the chin raised
-- `northerner-man/intimidation` (Nordic smiling raid-chief): feet apart, the bearded axe raised beside his head in one fist, the trophy chain round that wrist, the other hand patting the air softly as if calming someone, the eyes cold
+- `northerner-man/negotiation` (Slavic samovar tea trader): feet planted apart, the samovar held at his hip, one palm raised flat at chest height toward the right: not a word until you drink, the smile patient and immovable
+- `northerner-man/leadership` (Slavic silver-service hussar): heels together and ramrod straight, the curved sabre point-down before him with both hands stacked on its hilt, the eyes cold and level to the right
+- `northerner-man/intimidation` (Nordic smiling raid-chief): feet apart, the bearded axe head-down under his right hand and the trophy chain round that wrist, counting off a price on the fingers of his left toward the right, a kind smile and cold eyes
 - `northerner-man/lore` (Nordic rune-master): feet apart, three rune-stones fanned in his palm at chest height, reading them with narrowed eyes, the chisel in his other hand
 - `northerner-man/smithing` (Slavic bell-and-blade smith): feet planted wide, the forge hammer held head-up before his chest in one fist, the tongs pointing the glowing blade to the right, a gruff stare
 - `northerner-man/roguery` (Slavic silk-prince con man): feet apart, the hooked knife held reversed along his forearm, the other hand raised with the forged seal, the cocky grin gone thin, the eyes narrowed right
@@ -536,66 +536,66 @@
 
 - `northerner-woman/two-handed-heavy` (Slavic bogatyr maiden): shoulders squared and feet planted wide, the mace upright at her side in one fist, her other arm spread out to the side as if shielding someone behind her, a hard protective stare to the right
 - `northerner-woman/two-handed-graceful` (Nordic nodachi wanderer): a low side stance with her feet wide, the nodachi held point-down behind her along her back leg, eyes finally wide open and cold on the right
-- `northerner-woman/polearm` (Slavic streltsy bardiche guard): feet set apart, the bardiche upright beside her with its crescent blade turned edge-out to the right, her free hand resting on the bandolier of powder flasks, an unblinking stare
+- `northerner-woman/polearm` (Slavic streltsy camp-cook): feet set wide, the bardiche held upright before her in both fists with its crescent blade turned edge-out to the right, a stern mother's glare
 - `northerner-woman/weapon-and-shield` (Nordic shield-wall maiden): feet braced wide, crouched behind the round shield raised to her eyes, the bearded axe's beard hooked over its rim, only her blazing eyes showing above it
-- `northerner-woman/dual-wield` (Slavic twin-shashka cossack): feet planted, one shashka pointed straight to the right at arm's length at shoulder height, the other held back upright beside her ear, eyes narrowed
-- `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): feet apart, the Viking sword pointed straight to the right at arm's length, her other hand gripping the amber beads at her chest, a fierce glare
+- `northerner-woman/dual-wield` (Slavic twin-shashka cossack): feet planted, both shashka sabres held crossed low before her knees with the edges out, chin down under the tall lambskin hat, eyes narrowed to the right
+- `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): feet braced apart, the Viking sword held in a high guard beside her head, the hilt at her temple and the point angled forward toward the right, her other hand gripping the amber beads at her chest, a fierce glare
 - `northerner-woman/unarmed` (Slavic roadhouse keeper): feet planted wide, up on the balls of her felt boots, both red-wrapped fists held low at her ribs, the grin gone, a hard level stare to the right
 - `northerner-woman/unorthodox-melee` (Nordic hay-fork farmhand): feet braced wide, the hay fork held low and forward at her hip in both hands, the tines toward the right, the knuckles white, the grin gone
 - `northerner-woman/bow` (Nordic fjord-watch archer): standing very still with her feet planted apart, the longbow upright in her left hand, her right hand flat at her brow to shade her eyes, staring hard to the right
 - `northerner-woman/crossbow` (Slavic note-pinning sniper): one boot in the crossbow's stirrup on the ground, bent forward and hauling the string back with both hands, her eyes fixed hard to the right
-- `northerner-woman/throwing` (Nordic axe juggler): feet apart, one throwing axe held up at eye level, squinting past its edge to the right, the cocky grin gone thin
-- `northerner-woman/firearm` (Slavic winged-hussar pistoleer): feet apart, tipping powder from a small flask into one pistol's pan, the second pistol tucked in her sash, her eyes on the right
+- `northerner-woman/throwing` (Nordic axe juggler): feet planted apart, one throwing axe in each fist with the hafts crossed before her chest, the cocky grin gone thin, eyes locked to the right
+- `northerner-woman/firearm` (Slavic winged-hussar pistoleer): side-on with her feet apart, one wheel-lock pistol sighted to the right at arm's length at shoulder height, the second pistol in her gold sash, the half-smile gone cool, one eye narrowed
 - `northerner-woman/unorthodox-ranged` (Nordic ice-fishing hook-caster): feet planted apart, the fishing rod bent in both hands, reeling in hard with the line drawn taut and short to the right, a rare frown
 - `northerner-woman/fire-magic` (Slavic firebird sorceress): feet apart, the firebird feather pointed straight to the right with flames licking along its edge, her other hand pressed to her kokoshnik, a cold glare
 - `northerner-woman/frost-magic` (Slavic frost countess): feet apart, the crystal staff planted beside her with frost crawling up its shaft, her free hand raised at chin height, the smile gone, a cold stare to the right
 - `northerner-woman/lightning-magic` (Nordic storm-seeress): barefoot with her feet apart, the silver staff held upright before her face, staring past it to the right with her eyes gone white with lightning
-- `northerner-woman/dark-magic` (Slavic rusalka witch): standing barefoot with her feet apart, the orb held low at her side, her wet hair hanging over her face with one wide eye showing, the smile gone
+- `northerner-woman/dark-magic` (Slavic dancing rusalka): standing barefoot with her feet apart, the orb held low at her side, her wet hair hanging over her face with one wide eye showing, the laugh gone
 - `northerner-woman/elemental-magic` (Nordic aurora sorceress): feet apart, the four lights pressed together into one white-hot point between two gloved fingers, held toward the right at eye level, the eyes sharp
 - `northerner-woman/blood-magic` (Nordic blood-ice witch): feet planted apart, arms folded across the breastplate, the bone knife in one fist, red ice crusting her knuckles, a cold stare down her nose
 - `northerner-woman/unorthodox-magic` (Slavic matryoshka witch): feet apart, the smallest nesting doll held up between two fingers at eye level, glowing red, the grin gone sly and cold
 - `northerner-woman/fae` (Nordic huldra-kissed milkmaid): barefoot with her feet apart, the birch switch held upright before her face, the glamour flaring to a cold silver glow, the milking pail at her hip, the soft smile gone
-- `northerner-woman/holy` (Nordic cairn-raising paladin): feet braced apart, the small round shield held up beside her face, the warhammer cocked behind it glowing, her eyes hard
-- `northerner-woman/spirit-nature` (Slavic arctic-fox shaman): feet planted, the staff held upright before her face, eyes closed, the knee-high fox spirit's glowing fur bristling at her boots
+- `northerner-woman/holy` (Nordic cairn-raising paladin): feet braced apart, the small round shield raised to her eyes, only her hard eyes showing above its rim, the warhammer's glowing head resting on the rim
+- `northerner-woman/spirit-nature` (Slavic ermine-spirit shaman): feet planted, the bone-hung staff in her right hand, her left palm held flat over the bristling ermine spirit at her boots, her eyes open at last and glowing pale, a still hard stare to the right
 - `northerner-woman/faith` (Slavic hearth-vow keeper): feet planted, the hearth-pan lifted at chest height with its lid open, glaring into the coals, the glow lighting her face from below
 - `northerner-woman/draconic` (Slavic dragon-sabre cuirassier): feet planted apart, whispering to the sabre held upright a hand's width from her face, the dragon spirit's eye glowing beside her own
-- `northerner-woman/animal-companion` (Slavic borzoi countess): feet apart, the waist-high borzoi standing stiff at her boots with its hackles up, her gloved finger pointed to the right, a cold stare
+- `northerner-woman/animal-companion` (Slavic fox-trainer pickpocket): feet apart, one hand resting on the head of the knee-high red fox at her boots with its hackles up, a sly narrow look to the right
 - `northerner-woman/unorthodox-spirit` (Slavic straw-effigy witch): feet apart, the effigy pole planted upright beside her, blowing on the straw figure so its flames flare pale blue, a hard glare
-- `northerner-woman/nature` (Slavic bog-witch herbalist): feet apart, the willow staff planted upright beside her, the bog-lantern blazing cold green, the sweet smile gone cold, eyes narrowed
+- `northerner-woman/nature` (Slavic bog-witch herbalist): feet apart, the willow staff tilted forward so the bog-lantern swings out before her face at head height, its cold green light on her narrowed eyes, the sweet smile gone cold
 - `northerner-woman/athletics` (Nordic fjord ice-swimmer): barefoot with her feet planted wide, the ice-pick held point-up before her chest, breath steaming, the grin gone
-- `northerner-woman/mining` (Slavic malachite miner): feet planted wide, the pickaxe gripped short below its head at chest height, the lamp on her cap flaring, the malachite in her belt pouch, eyes narrowed to the right
+- `northerner-woman/mining` (Slavic malachite miner): feet apart and chin set, the pickaxe held upright at her right side, her left hand clamped over the malachite in her belt pouch, the lamp on her cap flaring, eyes narrowed to the right
 - `northerner-woman/cooking` (Nordic smokehouse fish-curer): feet planted wide, the filleting knife held forward low at her hip, the smoked salmon hanging behind her from her other hand, a stern motherly frown
-- `northerner-woman/crafting` (Nordic longship shipwright): feet planted, the auger held point-forward before her like a dagger, the bearded axe hanging in her other hand, a hard squint to the right
-- `northerner-woman/tailoring` (Slavic silk embroideress): feet apart, the shears held open before her face like a blade, the eyes cold over them, the embroidery hoop at her hip
+- `northerner-woman/crafting` (Nordic longship shipwright): feet planted wide, the bearded axe held upright before her in both gloved fists with its beard beside her face, the auger through her tool belt, a hard squint to the right
+- `northerner-woman/tailoring` (Slavic silk embroideress): feet apart, the silver needle held up between two fingers at eye level, its long thread drawn taut down to the embroidery hoop at her hip, eyes cold past the needle to the right
 - `northerner-woman/survival` (Nordic ice-floe seal hunter): crouched low with her feet apart, perfectly still as at a breathing hole, the harpoon held poised point-down before her in both hands, eyes unblinking
 - `northerner-woman/artistry` (Slavic prima ballerina): standing in fifth position with her feet together, the silver fan snapped open beside her face, the eyes cold over its edge
-- `northerner-woman/negotiation` (Nordic amber merchant): feet apart, the brass scale held up level at eye height, one finger tipping a pan down, a cold appraising stare
-- `northerner-woman/leadership` (Nordic quartermaster-general): feet apart, the slim baton pointed to the right at arm's length, her other hand resting on the sabre hilt at her hip, a cold stare
-- `northerner-woman/intimidation` (Slavic bandit ataman): feet planted wide, the curved knife held up with its edge catching the light, the riding whip coiled at her hip, a cold grin
+- `northerner-woman/negotiation` (Nordic amber merchant): feet apart, one lump of amber held up to her eye like a monocle, peering through it coldly to the right, the brass scale hanging from her girdle
+- `northerner-woman/leadership` (Nordic quartermaster-general): heels together and back ramrod straight, the slim baton held level in both hands across her thighs, the sabre at her hip, a cold unblinking stare to the right
+- `northerner-woman/intimidation` (Slavic hard-drinking ataman): feet planted wide, arms folded with the curved knife in one fist, the riding whip coiled untouched at her hip, a hard stare to the right that needs no whip
 - `northerner-woman/lore` (Nordic law-speaker): feet set apart, the law-staff planted hard before her in both hands, chin up, reciting in a hard clear voice, eyes fixed to the right
-- `northerner-woman/smithing` (Nordic hoard-smith): feet planted wide, the smithing hammer held up beside her face, the tongs pointed to the right, the smile gone
-- `northerner-woman/roguery` (Slavic shadow-silk burglar): crouched low on the balls of her feet, one lockpick held between two fingers before her lips, the grapple coiled at her hip, cat-green eyes narrowed
-- `northerner-woman/animal-handling` (Nordic reindeer herder): feet apart, the lasso's loop held open before her in both hands, the sleepy eyes opened a crack and hard
+- `northerner-woman/smithing` (Nordic hoard-smith): feet planted wide, the smithing hammer slapped head-first into her gloved left palm at chest height, the tongs hooked in her apron, the smile gone, a hard stare to the right
+- `northerner-woman/roguery` (Slavic shadow-silk burglar): standing perfectly still with her feet together, the hooked grapple's cord wound round one fist, one lockpick held between two fingers before her lips, cat-green eyes narrowed to the right
+- `northerner-woman/animal-handling` (Nordic reindeer lasso-herder): feet apart, the lasso's loop held open before her in both hands, a firm big-sister frown to the right
 - `northerner-woman/doctor` (Slavic bath-house healer): feet apart, the birch bundle held upright before her face, dripping, the bucket hanging from her arm, the smile sharpened and the eyes narrowed
-- `northerner-woman/alchemy` (Nordic woad-dye alchemist): feet planted, one vial held up between two fingers with its colour swirling dark, the alembic hugged at her hip, the eyes glinting
+- `northerner-woman/alchemy` (Nordic woad-dye alchemist): a dramatic pose with her feet planted, one blue-stained hand spread over her face, one wild eye glinting between the fingers, the copper alembic hugged at her hip
 - `northerner-woman/beast-form` (Nordic moon-cursed berserker): feet planted wide, the morningstar's spiked head resting on the ground beside her, one hand clamped round her own wrist as if holding herself back, gold eyes glaring right
 
 ### southerner-man
 
-- `southerner-man/two-handed-heavy` (Island shark-tooth clubman): a low wrestler's crouch on wide-set bare feet, the club's toothed head resting on the ground before him under both fists stacked on the handle end, the grin gone, a hard stare to the right
-- `southerner-man/two-handed-graceful` (Indian-style exiled court swordsman): standing on his right foot with the left sole pressed to his inner knee, the sword held point-down at a slant before him in both hands, a cold stare down his nose to the right
-- `southerner-man/polearm` (Tribal chief's-heir spearman): feet apart, the long spear hugged upright against his shoulder in his left arm, his right hand held out flat to the right as if to say stop, a cold warning stare
-- `southerner-man/weapon-and-shield` (Desert caravan shieldman): a low braced crouch on wide-set boots, the buckler raised before his face, the scimitar held point-forward under it, eyes hard over the rim to the right
-- `southerner-man/dual-wield` (Desert twin-axe wanderer): a low crouch with his feet wide, one hand axe forward at chest height, the other drawn back at his hip, the lazy grin gone, eyes hard
-- `southerner-man/single-weapon` (Mediterranean harbour cutlass rake): a low duellist's crouch on bare feet, the cutlass angled forward at chest height, his free hand held back open, the grin gone, the eyes narrowed to the right
+- `southerner-man/two-handed-heavy` (Island shark-tooth clubman): knees bent deep with his bare feet planted wide, the shark-tooth club gripped upright in his right fist, his left palm slapped flat on his thigh, eyes wide in a fierce stare to the right, the grin gone
+- `southerner-man/two-handed-graceful` (Indian-style ascetic swordsman): standing on his right foot with the left sole pressed to his inner knee, the long sword held upright before him in both hands, the serene smile gone, a calm hard stare to the right
+- `southerner-man/polearm` (Tribal chief's-heir spearman): feet apart, his father's long spear pulled in and hugged upright against his chest in both arms, one shoulder turned to the right to guard it, a cold warning stare
+- `southerner-man/weapon-and-shield` (Desert caravan shieldman): feet apart, the buckler punched out at arm's length toward the right like a stop sign, the scimitar held back low at his side, the smile gone, a firm hard stare
+- `southerner-man/dual-wield` (Desert twin-axe wanderer): feet planted wide, the lazy grin gone, hefting one hand axe in his open palm to test its weight, the other axe low at his side, eyes hard to the right
+- `southerner-man/single-weapon` (Mediterranean seven-wrecks marine): feet planted wide, the cutlass held upright before his face in a marine's salute, the wry grin gone, a hard steady stare to the right
 - `southerner-man/unarmed` (Indian-style village wrestling champion): feet planted wide, bending low to rub a pinch of red earth between his palms, the two wooden clubs slung on his back, the grin gone, the eyes fixed to the right
 - `southerner-man/unorthodox-melee` (Indian-style urumi whip-swordsman): feet planted apart, the urumi's hilt held before his chest, its blades hanging in long loops at his side, eyes narrowed to the right, the smile gone cold
 - `southerner-man/bow` (Desert dune-lying archer): kneeling on one knee, an arrow nocked and the long bow drawn upright, aimed to the right, the sleepy eyes suddenly sharp
-- `southerner-man/crossbow` (Mediterranean harbour-militia crossbowman): feet planted apart, the crossbow raised and sighted to the right at chest height, one eye closed, the genial smile gone flat
+- `southerner-man/crossbow` (Mediterranean harbour-militia crossbowman): feet planted apart like an officer at a checkpoint, his left hand raised palm-out at shoulder height, the heavy crossbow upright at his right side, the smile gone thin and cold, eyes hard to the right
 - `southerner-man/throwing` (Tribal barbed-spear thrower): a low hunter's crouch on the balls of his bare feet, one barbed spear poised point-forward by his cheek, the bundle of short spears in his other fist, eyes locked to the right
-- `southerner-man/firearm` (Desert bounty-rider musketeer): feet planted wide, the long musket held upright before him in both fists by the barrel, the grin gone, a hard squint to the right
-- `southerner-man/unorthodox-ranged` (Island coconut-hurling beach bum): feet planted apart, the lazy grin gone, one coconut held up at eye level in his right hand, squinting past it to the right, the net bag of coconuts in his left
-- `southerner-man/fire-magic` (Island fire-knife dancer): feet planted wide, the fire-knife held upright before his face with both ends roaring, the grin gone fierce, glaring to the right through the flames
+- `southerner-man/firearm` (Desert bounty-rider musketeer): feet planted wide, the long musket slung on his back, cracking his big knuckles at chest height, the cheerful grin gone, a hard squint to the right
+- `southerner-man/unorthodox-ranged` (Island coconut-hurling beach bum): feet planted apart, one coconut cupped in his right hand and drawn back at his hip, the net bag of coconuts hanging from his left fist, the lazy grin gone flat, half-lidded eyes cold on the right
+- `southerner-man/fire-magic` (Island fire-knife dancer): a low wide crouch on his bare feet, the fire-knife held angled behind his back in his right hand with both ends roaring, his left palm out flat to the right, the grin gone fierce
 - `southerner-man/frost-magic` (Indian-style bazaar ice-seller): felt boots planted apart, the brass sherbet cup held to his chest, his other palm pressed out flat to the right with frost crusting over it, the grin gone, a firm frown
 - `southerner-man/lightning-magic` (Tribal storm-stamping dancer): feet planted wide and knees bent, the rain-staff gripped upright before him in both fists, the eyes bulging wide in a war face, sparks crawling up his arms
 - `southerner-man/dark-magic` (Mediterranean shadow smuggler): feet apart, his shadow risen into two black hands crossed before him like a shield, his own arms folded in his sleeves, the smile gone, the eyes cold to the right
@@ -603,30 +603,30 @@
 - `southerner-man/blood-magic` (Tribal blood-painted war-leader): feet planted wide, the bone knife pressed to his left forearm ready to cut, red drops rising off his skin, a grim stare to the right
 - `southerner-man/unorthodox-magic` (Indian-style rope-trick charmer): feet planted apart, the gourd flute held level before his lips, the hemp rope coiled tight round his left arm with its tip raised like a cobra's head, the eyes narrowed to the right
 - `southerner-man/fae` (Mediterranean nymph-courted shepherd): feet planted apart, the shepherd's crook planted upright before him in both hands, the reed pipe tucked in his armlet, the fae lights circling fast and bright, the sleepy eyes opened hard
-- `southerner-man/holy` (Desert oasis well-priest): feet planted apart, the brass ewer held out before him in both hands, holy light rising off its water, a stern fatherly glare to the right
+- `southerner-man/holy` (Desert oasis well-priest): feet planted apart, arms folded across his broad chest, the brass ewer hanging from one hand by its handle, a stern fatherly glare to the right
 - `southerner-man/spirit-nature` (Island sea-turtle spirit fisher): feet planted apart, the fishing spear angled forward in both hands, the spirit turtle floating before his chest like a glowing shield, the smile gone, eyes steady to the right
 - `southerner-man/faith` (Tribal oath-drum keeper): feet planted wide, the oath-drum held before him in both arms, his palm pressed flat on its head to silence it, the gentle eyes gone grave, a steady look to the right
 - `southerner-man/draconic` (Desert sand-wyrm warlord): feet planted apart, the curved sword pointed down to the right, the sand wyrm rearing up beside him to his chest and hissing, a cold cruel stare
 - `southerner-man/animal-companion` (Tribal hyena runner): a low crouch on his sandals, the throwing stick held back by his hip, the hyena at his knee with its hackles raised and teeth bared, both glaring to the right, the grin gone
 - `southerner-man/unorthodox-spirit` (Tribal gourd-rattle elder): feet planted apart, the gourd rattle held still before his chest, the pale wisps gone silent round him, the tired eyes suddenly sharp, a hard look to the right
 - `southerner-man/nature` (Indian-style spice gardener): feet planted apart, the small hoe gripped short like a hand axe before his chest, the basket on his hip, the warm smile gone, a firm look to the right
-- `southerner-man/athletics` (Island pearl diver): a low crouch on his bare feet, the diving knife held reverse-grip before his chest, the net of pearls at his hip, the cocky grin gone, a steady look to the right
+- `southerner-man/athletics` (Island coral-wall builder): feet planted apart, the tamping maul held upright in one fist, the coral block at his feet, arms tensed, the grin gone, a steady look to the right
 - `southerner-man/mining` (Tribal ochre-pit digger): feet planted wide, the heavy pick gripped upright before him in both fists, the bag of ochre at his hip, head lowered, a defiant glare to the right
-- `southerner-man/cooking` (Mediterranean harbour grill cook): feet planted apart, the grilling fork pointed to the right at chest height, the rack of fish held back, the merry grin gone, the moustache bristling
+- `southerner-man/cooking` (Mediterranean harbour grill cook): a low crouch on wide-set sandals, the long grilling fork angled forward and down in his right fist like a boar spear, the rack of grilled fish held back behind his hip in his left, the merry grin gone, the moustache bristling
 - `southerner-man/crafting` (Island outrigger-canoe carver): feet planted wide, the stone adze gripped short before his chest, the canoe prow upright under his arm, the calm gone, a slow heavy stare to the right
-- `southerner-man/tailoring` (Indian-style gold-thread weaver): feet planted apart, the gold thread pulled taut from the spindle between both fists before his chest, the bolt of silk under his arm, the soft eyes gone firm, looking to the right
+- `southerner-man/tailoring` (Indian-style gold-thread weaver): feet planted apart, the bolt of silk hugged protectively against his chest, the spindle gripped in his fist, the lower lip set, the soft eyes gone firm to the right
 - `southerner-man/survival` (Desert night-walking guide): a still crouch on one knee, the curved knife held low, one hand flat on the ground feeling the sand, the narrow eyes fixed to the right
-- `southerner-man/artistry` (Mediterranean tragic cittern-poet): feet planted apart, the cittern held upright before his chest like a shield, the wet eyes hard, a fierce frown to the right
-- `southerner-man/negotiation` (Desert caravan merchant-prince): feet planted apart, the gold scale held up level before his face, the fan of contracts snapped shut in his other fist, the smile gone flat, the eyes cold to the right
+- `southerner-man/artistry` (Mediterranean glass-cracking tenor): feet planted apart, the rolled opera score lowered at his side, the chest swelled on a held breath, the warm smile gone, a hard stare to the right
+- `southerner-man/negotiation` (Desert caravan merchant-prince): feet planted apart, the fan of contracts snapped shut and tapped slowly against his ringed palm, the gold scale hanging at his belt, the smile gone flat, the eyes cold to the right
 - `southerner-man/leadership` (Tribal shell-armored war chief): feet planted wide, the war staff planted before him in both fists, his chin lifted, a hard commanding stare to the right
-- `southerner-man/intimidation` (Mediterranean press-gang boss): feet planted wide, the tarred rope pulled taut between both fists before his chest, the cosh hanging from one wrist by its strap, a cold flat stare to the right
+- `southerner-man/intimidation` (Mediterranean bull-grappler): feet planted wide, head lowered, both fists clenched before his chest with the bullwhip coiled round one, a dead-still bull's stare to the right
 - `southerner-man/lore` (Island star-path wayfinder): feet planted apart, the stick chart held flat before his chest in both hands, eyes closed, feeling the swell, a grave stillness
 - `southerner-man/smithing` (Indian-style crucible-steel smith): feet planted wide, the forge hammer and the tongs crossed before his chest, the stern mouth set, a hard stare to the right
-- `southerner-man/roguery` (Desert bazaar breakfast thief): a low crouch on the balls of his feet, the curved little knife held point-forward, the apple tucked in his sash, the grin gone, the eyes sharp to the right
+- `southerner-man/roguery` (Desert bazaar breakfast thief): feet planted, side-on, the curved little knife pointed straight out to the right at arm's length, his other hand flat behind his back, the apple tucked in his sash, the grin gone, bright eyes narrowed
 - `southerner-man/animal-handling` (Indian-style snake charmer): feet planted apart, the gourd flute held before his lips, the cobra reared up out of the basket at his feet with its hood spread wide, both staring to the right
-- `southerner-man/doctor` (Mediterranean gentle arrow-puller): feet planted apart, the arrow forceps held up before his eyes and snapped open and shut once, the roll of bandages under his arm, a steady look to the right
-- `southerner-man/alchemy` (Mediterranean seductive perfumer): feet planted apart, the cut-glass flask held up before his face, its scent gone dark and swirling, the slow smile gone, the heavy-lidded eyes hard to the right
-- `southerner-man/beast-form` (Island shark-blooded fisherman): feet planted wide, head lowered, the eyes gone flat and black like a shark's, both fists clenched at his sides with the coil of fishing line wound round one, gill slits showing on his neck
+- `southerner-man/doctor` (Mediterranean gentle arrow-puller): feet planted wide, one huge hand laid flat over his heart, the arrow forceps held point-down in the other, the roll of bandages under his arm, the gentle smile gone, a steady look to the right
+- `southerner-man/alchemy` (Mediterranean olive-oil alchemist): feet planted apart, the clay jug held before his belly in both hands, the warm smile gone, a stern fatherly frown to the right
+- `southerner-man/beast-form` (Island shark-guardian fisherman): feet planted apart, arms folded across his chest, the coil of fishing line on one wrist, the eyes gone flat and black like a shark's, gill slits showing on his neck, a still stare to the right
 
 ### southerner-woman
 
@@ -638,9 +638,9 @@
 - `southerner-woman/single-weapon` (Mediterranean torera): standing very still side-on with her slippers together, the red muleta held out low before her legs by its stick, the estoque hidden point-down behind its folds, the dark eyes locked on the right
 - `southerner-woman/unarmed` (Indian-style kalari fighter): sunk into a deep lunge on her bare feet with the back knee near the ground, one open palm thrust forward toward the right and the other drawn in at her ribs, unblinking
 - `southerner-woman/unorthodox-melee` (Desert tiger-claw bride): standing very still with her bare feet together, the smile wider, both hands raised before her chest scraping the steel claws slowly together, the eyes empty on the right
-- `southerner-woman/bow` (Mediterranean island archer): side-on with her sandals planted, the horn bow upright with a red-fletched arrow drawn to her cheek, the grin gone, one eye shut, sighting to the right
+- `southerner-woman/bow` (Mediterranean harbour cat-archer): side-on with her sandals planted, the horn bow upright with a red-fletched arrow drawn to her cheek, the grin gone, one eye shut, sighting to the right
 - `southerner-woman/crossbow` (Desert caravan-guard arbalester): boots planted wide, the heavy arbalest held upright before her chest in both arms, the gentle smile gone, unmovable, eyes steady to the right
-- `southerner-woman/throwing` (Island club-throwing champion): feet planted, one club held upright before her face as she sights past it to the right, the other hand on the belt of clubs, the smile gone, eyes narrowed right
+- `southerner-woman/throwing` (Island club-throwing champion): feet planted apart, both palms slapped against her cheeks to psych herself up, the clubs on her woven belt, the smile gone, eyes fierce to the right
 - `southerner-woman/firearm` (Desert jezail sniper): side-on with her feet apart, the jezail upright before her in both hands, the headwrap tail pulled up over her nose, only the cold amber eyes showing to the right
 - `southerner-woman/unorthodox-ranged` (Tribal boomerang huntress): low on one knee with the other foot planted, both boomerangs crossed before her chest, the eyes narrowed on the right
 - `southerner-woman/fire-magic` (Island beach-bar fire-witch): bare feet planted apart, the coconut-shell cup set on her hip, her free hand held out flat to the right with a fireball crackling above the palm, the grin gone, a hard glare
@@ -650,27 +650,27 @@
 - `southerner-woman/elemental-magic` (Island wind-gourd keeper): bare feet planted wide, two calabash gourds held up before her in both hands with the corks half out, wind and embers hissing from them, the lazy smile gone, eyes steady to the right
 - `southerner-woman/blood-magic` (Tribal blood-serpent witch): a low crouch on her bare feet, drawing the bone awl slowly across her palm, the crimson serpent rising from the cut before her face, the narrow amber eyes on the right
 - `southerner-woman/unorthodox-magic` (Indian-style rangoli witch): bare feet apart, the pouch held open in one hand, a ring of glowing rangoli petals turning slowly round her ankles, the heavy lids lifted, cold eyes to the right
-- `southerner-woman/fae` (Mediterranean nymph-glamour vintner): feet apart, the silver cup tipped slowly out to the right, the wine pouring out and rising as a ring of thorny vines round her sandals, the smile gone
-- `southerner-woman/holy` (Desert sun-disc healer): feet apart, the lotus staff planted before her in both hands with the lotus blazing brighter, her gentle face set in quiet resolve to the right
+- `southerner-woman/fae` (Mediterranean nymph-glamour vintner): feet apart, the silver wine cup raised before her lips, her eyes cold over its rim to the right, green vines coiling up her arm, the warm smile gone
+- `southerner-woman/holy` (Desert sun-disc healer): feet apart, the lotus staff held at an angle across her body in both hands like a barrier, its blazing lotus by her shoulder, her gentle face set in quiet resolve to the right
 - `southerner-woman/spirit-nature` (Tribal hornbill-spirit shaman): crouched low on her bare feet, the feathered staff angled before her, the glowing hornbill perched on its tip at head height, both glaring to the right, the grin gone
-- `southerner-woman/faith` (Mediterranean lighthouse vow-keeper): boots planted wide, the lantern pole planted before her in both hands with the lantern blazing, the cloak blown back, an unbreakable stare to the right
-- `southerner-woman/draconic` (Desert dragon-graveyard scavenger): boots set wide, the dragon-bone blade held upright before her face, the pale ghost-dragon's ragged wings half-open close behind her, the narrow eyes fixed to the right
-- `southerner-woman/animal-companion` (Desert cheetah princess): feet apart, the cheetah crouched snarling at her slippers, her hand on its back, a cold imperious stare to the right
+- `southerner-woman/faith` (Mediterranean lighthouse vow-keeper): boots planted wide, the lantern pole thrust out at an angle before her in both hands with the brass lantern blazing at head height ahead of her, the cloak blown back, an unbreakable stare to the right
+- `southerner-woman/draconic` (Desert dragon-graveyard scavenger): boots set wide in a low guard, the dragon-bone blade held low and angled forward, the pale ghost-dragon's ragged wings spread wide behind her, the narrow eyes fixed to the right
+- `southerner-woman/animal-companion` (Desert cheetah princess): feet apart, one hand on her hip, the jewelled leash wrapped tight round her other fist, the cheetah straining forward at the end of it and snarling, a cold imperious stare to the right
 - `southerner-woman/unorthodox-spirit` (Island conch-caller): bare feet apart, the conch held before her mouth in both hands, the eyes suddenly steady and solemn, pale spirit-lights circling her ankles
-- `southerner-woman/nature` (Indian-style mango-orchard keeper): bare feet planted, the bamboo pole held upright before her in both hands like a staff, the basket of mangoes set down behind her heel, a quietly brave frown to the right
+- `southerner-woman/nature` (Indian-style mango-orchard keeper): bare feet planted, the bamboo pole held at a slant before her in both hands like a spear with its net end to the right, the basket of mangoes set behind her heel, a quietly brave frown to the right
 - `southerner-woman/athletics` (Island wave-rider): bare feet set wide in a low surfer's crouch, the surfboard held upright before her like a shield, eyes narrowed over its edge to the right
 - `southerner-woman/mining` (Desert salt-flat miner): feet planted wide, the axe gripped low in her right fist, the long iron bar planted upright in her left, a deep scowl to the right
-- `southerner-woman/cooking` (Mediterranean paella cook): feet planted wide, the paella pan stood upright before her legs like a round shield, the long wooden spoon pointed to the right like a sword, a stern big-sister glare
-- `southerner-woman/crafting` (Tribal beadworker): feet apart, the awl gripped point-forward in her right fist, the half-strung bead collar wound round her left, the bone needle between her lips, a hard frown to the right
+- `southerner-woman/cooking` (Mediterranean paella cook): feet planted, both fists on her hips with the long wooden spoon in one, the paella pan leaning upright against her leg, leaning forward from the waist in a stern big-sister scolding glare to the right
+- `southerner-woman/crafting` (Tribal beadworker): feet apart, the half-strung bead collar pulled taut between both fists at chest height like a cord, the awl tucked in her braids, the bone needle between her lips, a hard frown to the right
 - `southerner-woman/tailoring` (Indian-style block-printer): feet apart, the carved print block held out before her face-out like a seal, the bolt of cotton tucked under her arm, a cold exacting stare to the right
-- `southerner-woman/survival` (Tribal jungle tracker): low crouch on her bare feet, the machete held low and forward, her other hand raised flat at chest height signalling 'halt', eyes narrowed to the right
+- `southerner-woman/survival` (Tribal jungle tracker): standing stock-still on her bare feet, the long machete cocked back beside her head in her right hand, her left arm stretched forward with the fingers spread, eyes narrowed to the right
 - `southerner-woman/artistry` (Mediterranean lusty flamenco dancer): chin high and back arched, one heel stamped, the closed fan pointed to the right like a blade, the castanets clicked once in her other hand, a hard hungry stare
 - `southerner-woman/negotiation` (Mediterranean fur-trade factor): boots apart, arms folded over the fur sample book held to her chest, the sealed contract between two fingers, a long silent stare to the right
-- `southerner-woman/leadership` (Island war-canoe captain): bare feet planted wide, the steering paddle planted upright before her in both fists, the coat blown back, teeth bared, a fierce glare to the right
+- `southerner-woman/leadership` (Island paddle-race captain): bare feet planted apart, the steering paddle angled forward low in both fists, the smirk gone, a hard glare to the right
 - `southerner-woman/intimidation` (Indian-style riot-breaker guard-captain): feet planted wide, the brass-bound baton pointed straight to the right at arm's length, the curved sword at her hip, the withering glare
-- `southerner-woman/lore` (Mediterranean map-maker): boots apart, the brass compass held out at arm's length toward the right with its needle spinning, the rolled charts under her arm, a hard squint
+- `southerner-woman/lore` (Mediterranean relic curator): boots apart, the brass magnifying glass held up before one eye toward the right, a paper tag gripped in the other hand, an intent narrow squint
 - `southerner-woman/smithing` (Indian-style goldsmith): feet planted wide, the small jeweller's hammer raised at chest height, the glowing bangle held before her in the tongs, a burning narrow-eyed stare to the right
-- `southerner-woman/roguery` (Tribal counting-house burglar): low crouch on her boots, the short blade held reverse-grip before her face, the grappling cord coiled at her hip, a cold hard stare to the right
+- `southerner-woman/roguery` (Tribal counting-house burglar): standing with her boots apart, the grappling cord stretched taut between both fists at chest height, the short blade sheathed at her sash, a cold hard stare to the right
 - `southerner-woman/animal-handling` (Island seabird trainer): bare feet apart, the basket of fish at her hip, the cheeks puffed out to look fierce, the frigatebird on her glove puffing up its red throat pouch, both glaring to the right
 - `southerner-woman/doctor` (Island reef-healer): feet planted, the satchel flung open at her hip, the coconut-shell bowl held before her, the grin gone, a focused healer's frown to the right
 - `southerner-woman/alchemy` (Tribal frog-poison alchemist): feet apart and head tilted, the little glowing frog held out on her fingertip toward the right, the blowpipe-flask at her side, a sweet wicked smile, the eyes cold
@@ -678,50 +678,50 @@
 
 ### westerner-man
 
-- `westerner-man/two-handed-heavy` (European maul giant): feet planted wide and squared to the right like a shut door, the maul upright in his right fist, the left arm held out low to the side as a barrier, the smile gone, a heavy unblinking stare
-- `westerner-man/two-handed-graceful` (European zweihander master): side-on to the right with his feet a stride apart and knees soft, the zweihander held low before him point-down in both hands, the wavy tip near his front boot, the half-smile gone, half-lidded eyes steady
+- `westerner-man/two-handed-heavy` (European champion-breaker): half-turned to the right with his feet apart, the maul held upright at his right side in one fist, the left hand raised open at chest height beckoning the next challenger, a cold patient stare
+- `westerner-man/two-handed-graceful` (European zweihander gambler): side-on to the right with his bare feet a stride apart and knees soft, the zweihander held upright at his side in both hands, the wavy blade beside his cheek, the grin gone, the eyes narrowed
 - `westerner-man/polearm` (European landsknecht halberdier): feet set wide, sober in an instant: the halberd lowered to a slant before him in both fists with its spike aimed up toward the right, the grin gone, red-rimmed eyes narrowed
 - `westerner-man/weapon-and-shield` (European rodelero sergeant): planted with his feet wide, the rondache braced before him with his shoulder behind it, the broad sword held upright behind the shield, eyes hard over its rim
-- `westerner-man/dual-wield` (European falchion turncoat): feet apart and half-turned as if to walk off, the falchion low in his right hand and the parrying dagger reversed at his hip, a cold look back to the right along the blade
+- `westerner-man/dual-wield` (European orc-raised foundling): crouched low on spread boots, the falchion and the orc knife held out low and forward, the grin gone, baring his teeth in an orc snarl to the right
 - `westerner-man/single-weapon` (European rose duelist): feet a stride apart, the slender sword lowered point-down to the right in a hanging guard, the red rose in his sash, the other hand raised open at chest height, the smile gone, eyes hard
 - `westerner-man/unarmed` (Roman pankration champion): bare feet planted wide in a low wrestler's crouch, both open thonged hands held forward at chest height, wide awake for once, the eyes sharp to the right
 - `westerner-man/unorthodox-melee` (Roman retiarius net-fighter): feet wide in a low lunge, the trident angled down toward the right in one hand, the net held open low in the other like a shield, the flirt gone, the eyes sharp
 - `westerner-man/bow` (European outlaw longbowman): feet apart and side-on to the right, an arrow nocked and the longbow held low and angled down, the merry grin gone, the green eyes hard
-- `westerner-man/crossbow` (European ship's marine): feet planted wide as at the ship's rail, the arbalest held upright before his chest in both fists with a bolt laid in its groove, unblinking to the right
+- `westerner-man/crossbow` (European ship's marine): kneeling on his right knee, the arbalest grounded upright beside him with its stirrup by his knee, laying one heavy bolt in its groove with his gauntlet, eyes up and unblinking to the right, jaw clenched
 - `westerner-man/throwing` (European gambling-den knife thrower): feet apart, settling the flat-crowned hat low with one finger, one throwing knife pinched in the other hand, the bandolier of knives across his chest, a cold aim to the right
 - `westerner-man/firearm` (European desert-deserter musketeer): feet apart, the musket held upright before him, priming its pan with a pinch of powder from the horn, a cold squint to the right
-- `westerner-man/unorthodox-ranged` (Roman joke-stamped slinger): feet apart, the sling pulled taut between both fists at chest height with one lead bullet in its pouch, the grin gone, the eyes narrowed to the right
+- `westerner-man/unorthodox-ranged` (Roman joke-stamped slinger): feet planted apart, the loaded sling whirling in a tight circle beside his head at head height, the cheeky grin gone, eyes narrowed to the right
 - `westerner-man/fire-magic` (Roman silk pyromancer): feet apart, the blackened staff planted beside him with its ember flaring white-hot now that he bothers, the smugness gone, the heavy-lidded eyes hard to the right
-- `westerner-man/frost-magic` (European winter lord): feet apart, the cane held upright before his chest in both gloved hands with frost crawling up its shaft, the silver teapot hooked on one finger, the warm smile gone cold
-- `westerner-man/lightning-magic` (European storm-painted warrior): crouched low on wide feet with one palm flat on the ground, the war club gripped back at his side and crackling, the eyes fixed right like a hunter's
-- `westerner-man/dark-magic` (European shadow prince): feet apart, one ringed hand slowly closing into a fist at chest height, the shadow tendrils tightening round his wrist like a noose, the smirk gone, the eyes cold
+- `westerner-man/frost-magic` (European winter lord): feet apart, the silver teapot set down by his boot, the cane pointed to the right at chest height with frost crawling off its silver cap, the warm smile gone cold
+- `westerner-man/lightning-magic` (European storm-painted warrior): feet planted wide, the crackling war club slapped into his open left palm at chest height, the eyes fixed right like a hunter's
+- `westerner-man/dark-magic` (European shadow prince): feet apart, chin raised, his hands clasped behind his back, one shadow tendril rising from his heel and coiling up before him like a cobra, the smirk gone, eyes cold to the right
 - `westerner-man/elemental-magic` (Roman four-roots philosopher-mage): feet planted, the quarterstaff held upright before his chest in both hands with the four stones on its cap blazing, the jaw set, a hard stare to the right
-- `westerner-man/blood-magic` (European blood rake): feet apart, a bead of blood from his palm hardening into a red needle pinched between two fingers and aimed right, the silver knife reversed in the other hand, the smirk sharpened
-- `westerner-man/unorthodox-magic` (European tattoo warlock): feet planted, rolling his neck, every ink tattoo on his arms writhing and darkening, the grin flattened, a cold stare to the right
-- `westerner-man/fae` (European changeling courtier): feet apart, the hawthorn wand pointed at the ground, the glamour dropped: the dreamy eyes gone flat and cold, the silver moths hanging still round him
-- `westerner-man/holy` (Roman bronze-cuirass healer): feet planted, the sun shield raised before his chest blazing with light, the sun-headed mace raised beside his head, the kind face set firm
-- `westerner-man/spirit-nature` (European hare-haunted hedge druid): feet apart, the yew staff planted beside him, the spirit hare standing tall at his boot and glaring right with him, both with the same sour scowl
-- `westerner-man/faith` (Roman eternal-flame keeper): feet apart, the bronze lamp held up before his chest in both hands with its flame burning tall and white, the staff in the crook of his elbow, a solemn steady stare to the right
-- `westerner-man/draconic` (Roman dragon-blood prince): feet apart, the longsword held point-down before him in both hands, the green dragon spirit rearing up beside his head and hissing to the right, a cold contemptuous stare
-- `westerner-man/animal-companion` (European kennelmaster): feet apart, one hand gripping the war-hound's collar as it bares its teeth to the right at his boot, his steady eyes narrowed
-- `westerner-man/unorthodox-spirit` (European bone-casting gravedigger): feet planted wide, the grave spade jammed upright in the ground before him with both hands stacked on its handle, pale ghost hands rising round his boots, a dead flat stare to the right
-- `westerner-man/nature` (Roman vineyard keeper): feet planted, the basket set by his sandal, the curved pruning knife held low and forward, the fatherly warmth gone stern, the eyes on the right
-- `westerner-man/athletics` (European caber-tossing logger): feet planted wide, the pine caber held upright before him in both arms, the sunny grin gone to a determined frown, the eyes to the right
-- `westerner-man/mining` (European mine blaster): crouched on one knee, one palm pressed flat on the ground listening for a rumble, the lantern on his belt glowing, the warm face gone stern
+- `westerner-man/blood-magic` (European blood rake): feet apart, the silver knife spun once and caught point-down in his right hand, a crimson blade of hardened blood growing from his left fist, the smirk sharpened, eyes to the right
+- `westerner-man/unorthodox-magic` (European chalk-door convict): crouched on his heels, drawing one glowing chalk line across the ground before his boots with the chalk, glaring up to the right: cross it
+- `westerner-man/fae` (European fae-court foundling): feet planted apart, the hawthorn wand held point-out to the right at arm's length, a ring of will-o'-wisps circling him, the courtesy gone, a cold fae stare
+- `westerner-man/holy` (Roman bronze-cuirass healer): feet planted, the sun-headed mace planted head-down on the ground before him with both big hands stacked on its handle, the sun shield slung on his back, the kind face set firm, eyes on the right
+- `westerner-man/spirit-nature` (European hare-haunted hedge druid): feet apart, the yew staff held at an angle across his body in both hands in a quarterstaff guard, the spirit hare crouched ready behind his heels, a sour hard stare to the right
+- `westerner-man/faith` (Roman sacred-chicken keeper): feet planted wide, the staff planted upright beside him, the white hen perched on his forearm before his chest, man and hen staring hard to the right, the anxiety gone
+- `westerner-man/draconic` (Roman dragon-blood prince): turned side-on to the right with his feet apart, the longsword low at his side with dragonfire dripping from its point, gold scales rising up his neck, a cold stare
+- `westerner-man/animal-companion` (European kennelmaster): feet apart, the brass hunting horn raised halfway to his lips, the big war-hound pressed against his leg with its teeth bared to the right, his steady eyes narrowed
+- `westerner-man/unorthodox-spirit` (European knocker-friend tin miner): feet planted wide, the pick gripped low in both hands, the two knocker spirits at his boots with their hammers raised, all three glaring to the right
+- `westerner-man/nature` (Roman vineyard keeper): feet planted, arms folded across his broad chest with the curved pruning knife in one fist, the basket of grapes set at his feet, the fatherly warmth gone stern, the eyes on the right
+- `westerner-man/athletics` (European caber-tossing logger): feet planted wide, the pine caber stood upright beside him under one hand, his other fist pounding into his palm, the sunny grin gone to a determined frown, the eyes to the right
+- `westerner-man/mining` (European mine blaster): feet planted apart, his left arm flung out straight to the side to hold his crew back, the small powder keg hugged under his right arm with the fuse cord in that fist, the lantern on his belt, the warm face gone stern to the right
 - `westerner-man/cooking` (European mess-sergeant cook): feet apart, both arms folded over his belly with the meat cleaver in one fist and the iron ladle in the other, a flat unimpressed stare to the right
 - `westerner-man/crafting` (European siege artificer): feet apart, the brass model under his arm, sighting along the hammer's handle held up at arm's length toward the right, one eye shut, measuring the range
-- `westerner-man/tailoring` (European silk-haori couturier): heels together, the long shears held closed and upright before his face, one catty eye peering past the blades to the right
-- `westerner-man/survival` (European woodsman guide): crouched on one knee, the hatchet held low and forward, sniffing the air, the wary grey eyes narrowed to the right
-- `westerner-man/artistry` (European troupe ringmaster): feet wide, the whip's handle pointed to the right like a baton announcing the next act, the grin gone, a hard glare from under the hat brim
-- `westerner-man/negotiation` (European dowry matchmaker): feet together, the ledger snapped shut against his chest, the smile gone from his mouth too, the cold grey eyes on the right
+- `westerner-man/tailoring` (European silk-haori couturier): feet apart, weight on one hip, the long shears snapping open and shut at hip height in his right hand, the left hand tapping the pincushion on his wrist, a flat jaded stare to the right
+- `westerner-man/survival` (European truffle forager): crouched low on his heels, the hatchet held out ahead, the wicker basket at his hip, nose to the wind, the grin gone, eyes narrowed to the right
+- `westerner-man/artistry` (European troupe ringmaster): feet wide, the whip's lash pulled taut between both fists at chest height, the grin gone, a hard glare from under the hat brim to the right
+- `westerner-man/negotiation` (European dowry matchmaker): feet together, leaning a little forward, the gold-cornered ledger held behind his back in both hands, the smile gone from his mouth too, the cold grey eyes on the right
 - `westerner-man/leadership` (Roman trireme captain): feet braced wide, the gladius held forward at his hip, the stroke mallet cocked beside his ear, the jaw set, a hard stare to the right
-- `westerner-man/intimidation` (European chain bruiser): feet apart, the iron chain hanging heavy from his right fist, cracking his neck to one side, the calm grey eyes fixed right
-- `westerner-man/lore` (Roman library giant): feet planted, the huge tome open on his forearm with one big finger on a line, the shy face gone grave, a deep frown to the right
+- `westerner-man/intimidation` (European cashiered drill sergeant): leaning forward on spread boots, the rattan cane pointed out to the right at arm's length, the iron chain coiled in his other fist, jaw jutting, a glare that could peel paint
+- `westerner-man/lore` (Roman library giant): feet planted, the huge tome hugged shut against his chest in both arms, the shy face gone grave, a deep frown to the right
 - `westerner-man/smithing` (Roman helmet-maker): feet planted wide, the raising hammer held forward at his hip, the iron helmet tucked behind his hip, a stern squint to the right
-- `westerner-man/roguery` (European tower-climbing burglar): crouched on the balls of his feet, the silver dagger held flat along his forearm, one finger to his lips for silence, the eyes sharp to the right
+- `westerner-man/roguery` (European tower-climbing burglar): standing side-on and very straight on his toes as if pressed to a wall, the silver dagger held flat against his chest, one finger to his lips for silence, the eyes sharp to the right
 - `westerner-man/animal-handling` (Roman circus stable hand): feet braced apart, the chariot reins wrapped round both fists and the whip in one, leaning forward like a charioteer at the start line, eyes fixed right
 - `westerner-man/doctor` (Roman eye-salve doctor): feet apart, one hand cupped round his eye as he peers hard to the right, the bronze probe held ready in the other, the box under his arm
-- `westerner-man/alchemy` (European reckless alchemist): feet apart, holding one glowing flask up at eye level and squinting at its colour, the grin gone, a mad focused stare to the right
+- `westerner-man/alchemy` (European ale-and-cure brewer): feet planted wide, both fists on his hips with the copper tankard in one and the cure-vial in the other, the grin gone, a stern bouncer's stare to the right
 - `westerner-man/beast-form` (European gothic gargoyle count): standing with his feet together, the slim longsword held point-down at his side, his free glove raised as if to wave away a bore, a cold contemptuous stare to the right
 
 ### westerner-woman
@@ -729,48 +729,48 @@
 - `westerner-woman/two-handed-heavy` (European landsknecht): feet planted wide, the greatsword planted point-down beside her, one hand on its crossguard, the other shoving the feathered beret back off her brow, the grin gone, a hard narrow stare to the right
 - `westerner-woman/two-handed-graceful` (European headsman's daughter): feet set apart, the sword held upright before her centre line in both hands, perfectly still, the glare gone cold
 - `westerner-woman/polearm` (Roman lictor): feet set apart, the fasces planted before her in both hands, chin high, the smile gone, a cold commanding stare to the right
-- `westerner-woman/weapon-and-shield` (European rose knight): feet planted, crouched behind the raised rose shield, the arming sword's point resting on its rim aimed right, a hard glare over the rim
+- `westerner-woman/weapon-and-shield` (European rose knight): feet apart and chin high, the arming sword point-down at her side, one red rose held out to the right between two fingers of her shield hand like a challenge, the rose shield on that arm, a cold haughty stare
 - `westerner-woman/dual-wield` (European masked-ball rapier courtesan): standing side-on with her feet apart, the rapier pointed down to the right at a slant, the main-gauche reversed along her forearm before her chest, a cold stare through the mask, no smile
 - `westerner-woman/single-weapon` (European fencing-school duelist): side-on in a textbook fencing guard with her knees bent, the sabre held forward and angled up toward the right, her free hand curled up behind her head, the smile gone, a strangely calm stare
-- `westerner-woman/unarmed` (Roman vigiles night-watch brawler): feet planted wide in a low wrestler's crouch, both open hands held forward at chest height, the lantern at her belt, eyes cold to the right
-- `westerner-woman/unorthodox-melee` (European anchor corsair): feet planted wide, the heavy chain pulled taut between both fists before her chest, the anchor hanging from it by her knee, the grin gone to a hard squint to the right
-- `westerner-woman/bow` (European fairground archery hustler): down on one knee, the short bow held upright and drawn before her, one eye shut down the arrow, the grin gone
+- `westerner-woman/unarmed` (Roman vigiles night-watch brawler): feet apart, the bronze lantern unhooked from her belt and held up at head height in her left hand, her right fist clenched at her hip, a cold stare to the right
+- `westerner-woman/unorthodox-melee` (European circus strongwoman): feet planted wide in a wrestler's crouch, the barbell gripped low in both hands, the grin gone, a fierce stare to the right
+- `westerner-woman/bow` (European fairground archery hustler): feet apart, one spare red-fletched arrow clamped in her teeth, a second nocked on the short bow held upright before her, the clumsy act dropped, eyes hard to the right
 - `westerner-woman/crossbow` (Roman gastraphetes engineer): standing side-on with her feet apart, the gastraphetes braced against her belly and aimed up-angle to the right, one grey eye shut along it, the jaw set
 - `westerner-woman/throwing` (European grenadier): feet planted apart, the fuse of one grenade held to the glowing slow-match at her chest, both hands perfectly steady, the eyes hard and calm to the right
-- `westerner-woman/firearm` (European marine lieutenant): standing with her feet apart, the musket upright before her, ramming a charge down its barrel with the ramrod, the cool blue eyes hard to the right
+- `westerner-woman/firearm` (European marine lieutenant): standing with her heels together, the musket grounded upright at her right side, her left hand raised palm-out at shoulder height to halt her marines, chin up, the cool blue eyes hard to the right
 - `westerner-woman/unorthodox-ranged` (Roman burning-mirror savant): feet planted apart, the burning-mirror angled before her in both hands, a bead of white light gathering at its center, a fixed, unblinking stare to the right
-- `westerner-woman/fire-magic` (Roman volcano-born pyromancer): feet planted apart, the staff thumped upright beside her, her free hand clenched into a fist wreathed in fire at chest height, the dark eyes blazing to the right
-- `westerner-woman/frost-magic` (European canal-skater witch): feet planted apart on her skate blades, the frost wand pointed down at the ground before her, a ring of frost spreading round her boots, the grin gone, the eyes narrow to the right
+- `westerner-woman/fire-magic` (Roman Greek-fire keeper): feet planted, the siphon-staff upright beside her in one hand, one finger raised to her lips, the eyes cold to the right
+- `westerner-woman/frost-magic` (European canal-skater witch): a low speed-skater's crouch on her blades, one hand reaching forward, the frost wand drawn back at her hip, the grin gone, the eyes narrow to the right
 - `westerner-woman/lightning-magic` (European galvanist): feet planted apart, both Leyden jars held up before her chest with a thick crackling arc between them, the spectacles flashing white, the grin gone
 - `westerner-woman/dark-magic` (European grave-bell necromancer): feet apart, the grave bell held still at her chest, one fingertip pressed to its rim to mute it, the violet eyes cold to the right, the smile thin
-- `westerner-woman/elemental-magic` (European tower magus): feet planted apart, the four orbs locked in a still square before her chest, frost and flame crackling over them, the grey eyes sharp behind the spectacles
-- `westerner-woman/blood-magic` (European blood countess): feet apart, the silver dagger pressed to her open palm ready to cut, the dark eyes cold and level to the right, no smile
-- `westerner-woman/unorthodox-magic` (European card seer): feet apart, the fanned cards held still before her chest, one card turned slowly between two fingers, the heavy-lidded eyes open wide for once, staring right
+- `westerner-woman/elemental-magic` (European tower magus): feet planted apart, the spectacles pushed up onto her brow, one finger tracing a rune in the air at chest height while the four orbs spin fast round her in a tight ring, squinting hard to the right
+- `westerner-woman/blood-magic` (European moon-bath countess): feet apart, the silver dagger held to her lips, a blood whip hissing round her boots, the vanity gone, the dark eyes cold to the right
+- `westerner-woman/unorthodox-magic` (European laundry witch): feet planted, the wicker basket on her hip, one hand thrust out to the right, three sheets hanging stiff in the air round her like walls, the smile gone
 - `westerner-woman/fae` (European wisp-lantern smuggler): feet apart, the lantern held up before her face, its gold light throwing her eyes into shadow, a cold calculating stare to the right
 - `westerner-woman/holy` (Roman sun-priestess): feet planted, the sun staff thumped upright beside her and blazing white, the gentle smile gone, the warm eyes stern to the right
-- `westerner-woman/spirit-nature` (European swan-spirit lake witch): feet planted, the hazel staff planted before her in both hands, the swan spirit before her feet with its wings half-spread and its neck low, both staring hard to the right
-- `westerner-woman/faith` (European witch-hunter): feet planted apart, the chained brazier held up at chest height before her, warding smoke pouring round her boots, the ledger under her arm, the cold grey eyes hard to the right
-- `westerner-woman/draconic` (Roman draco-standard bearer): feet planted wide, the draco standard planted upright before her in both fists, its bronze dragon head beside her face with smoke trailing from its jaws, the short sword at her hip, the dark eyes level to the right
-- `westerner-woman/animal-companion` (European menagerie wolf-tamer): feet planted apart, one hand gripping the scruff of the grey wolf baring its teeth at her boot, the coiled whip in her other fist, the smile gone, the eyes hard to the right
-- `westerner-woman/unorthodox-spirit` (European puppeteer): standing still with her feet together, her head tilted far to one side, the marionette at her boots tilting its painted head the same way, the strings taut, the dark eyes empty and fixed to the right
+- `westerner-woman/spirit-nature` (European swan-spirit lake witch): feet planted, half-hidden behind the hip-high swan spirit as it raises its wings in front of her, the hazel staff held upright behind it, only her eyes showing over the wings, hard and steady to the right
+- `westerner-woman/faith` (European witch-hunter): feet planted apart, the ledger open on her left forearm, one finger pressed hard on a name, the chained brazier hanging and smoking from her wrist, the cold grey eyes lifting slowly to the right
+- `westerner-woman/draconic` (Roman draco-standard bearer): feet planted wide, the draco standard held upright in her left fist with its bronze dragon head smoking above her shoulder, the short sword drawn and held across her chest in her right, the dark eyes level to the right
+- `westerner-woman/animal-companion` (European menagerie wolf-tamer): feet planted apart, the coiled whip raised at head height ready to crack, the grey wolf crouched low and snarling beside her boots, the smile gone, the eyes hard to the right
+- `westerner-woman/unorthodox-spirit` (European ghost-seamstress): feet planted, the silver needle pointed out to the right, the patchwork cloak flared behind her, a ring of small ghost-wisps round her, the softness gone, a steady stare
 - `westerner-woman/nature` (Roman hillside beekeeper): feet planted apart, the bee-smoker held up before her face puffing a thick wall of smoke, the honeycomb frame under her arm, the swarm hovering, the sweet eyes narrowed to the right
-- `westerner-woman/athletics` (European vaulting scout): crouched low on the balls of her feet, the pike shaft gripped upright beside her in one hand, the fingertips of the other on the ground, the eyes locked to the right
-- `westerner-woman/mining` (Roman marble quarrier): feet planted wide, the stonecutter's pick gripped upright before her in both fists with its head beside her face, the chisel in her apron, dust drifting off her, the black eyes hard to the right
+- `westerner-woman/athletics` (European vaulting scout): feet apart, the pike shaft held at an angle across her body in both hands like a quarterstaff, her weight on the back leg, the eyes locked to the right
+- `westerner-woman/mining` (Roman dreaming quarrier): feet planted wide, the pick gripped low in both hands, the chisel in her apron, the dreamy look gone, the black eyes sharp to the right
 - `westerner-woman/cooking` (European lusty camp cook): feet planted, the wooden spoon pointed straight to the right like a judge passing sentence, the pie on her other palm, the laughing eyes gone narrow
 - `westerner-woman/crafting` (European clockwork tinkerer): feet planted apart, the brass wrench and the hammer held crossed before her chest, the clockwork beetle perched on her bun, a fierce glare to the right
-- `westerner-woman/tailoring` (European lace-maker): feet apart, the small shears held point-forward at chest height, the lace pillow in her other arm, a cold narrow stare right
+- `westerner-woman/tailoring` (European lace-charm maker): feet planted, the lace pillow on her hip, the small shears held open before her chest, the bobbins hanging still, a steady unblinking look to the right
 - `westerner-woman/survival` (European alpine guide): feet planted wide, the walking staff planted beside her, one hand raised palm-out at shoulder height in a halt, the ice axe in the other, a hard squint to the right
-- `westerner-woman/artistry` (European tavern siren): feet planted apart, the lute strings muted flat under her palm, the dazzling smile gone, the blue eyes cold to the right
-- `westerner-woman/negotiation` (European silk-road heiress): feet apart, the ledger open on her palm, one fingertip drawn slowly down a column of figures, the purse at her wrist, the polite smile gone cold
+- `westerner-woman/artistry` (European bawdy comedienne): feet planted, the tambourine held flat before her chest like a shield, the grin gone, a deadpan stare to the right
+- `westerner-woman/negotiation` (European silk-road heiress): feet apart, the gold-clasped ledger hugged to her chest, the heavy coin purse clenched in her other fist, one brow raised, the polite smile gone cold to the right
 - `westerner-woman/leadership` (Roman legate in orc iron): feet planted wide, impatient, tapping the flat of the gladius against her iron greave, the war horn at her hip, a fierce glare to the right
-- `westerner-woman/intimidation` (Roman arena lanista): feet planted apart, the whip's lash pulled taut between both fists before her chest, the token tucked in her chain belt, the cruel red mouth smiling, the narrow eyes cold to the right
-- `westerner-woman/lore` (Roman shorthand secretary): feet set apart, the wax tablet held up open before her toward the right as if reading it back, the stylus pointed at one line, a hard steady look
-- `westerner-woman/smithing` (Roman bronze-caster): feet planted wide, the ladle planted bowl-down beside her like a mace, the tongs gripped in her other fist, the statue in her apron pocket, the kind smile gone firm, staring right
+- `westerner-woman/intimidation` (Roman arena lanista): feet apart, the brass arena token held up between two fingers at eye level as if pricing whoever stands to the right, the whip coiled at her hip, one brow raised, the cruel red mouth smiling
+- `westerner-woman/lore` (Roman shorthand secretary): feet set apart, the wax tablet hugged to her chest, the bronze stylus behind her ear, chin up, a hard steady look to the right
+- `westerner-woman/smithing` (Roman flattering bronze-caster): feet planted wide, the tongs held open before her and the ladle low, a measuring squint to the right, sizing you up for a statue
 - `westerner-woman/roguery` (Roman villa forger): feet apart, the stiletto drawn and held flat beneath the rolled deed at chest height, the dimpled smile gone sharp, the sly eyes cold to the right
-- `westerner-woman/animal-handling` (European goatherd): feet planted wide, the crook planted upright before her in both fists, the bone whistle clenched in her teeth, a fierce protective glare to the right
-- `westerner-woman/doctor` (Roman siege surgeon): feet planted apart, the satchel at her hip, one bronze scalpel held up between two fingers at eye level, the calm eyes steady to the right
-- `westerner-woman/alchemy` (European blast-proof alchemist): feet planted apart, one bubbling flask held up at eye level, the brass funnel in her other hand, squinting at the mix, the manic grin gone tight with focus
-- `westerner-woman/beast-form` (European nightwing duchess): standing side-on with her feet apart, the silver-tipped cane pointed down to the right like a rapier, the head tilted, the dark-red eyes glowing under the blunt bangs
+- `westerner-woman/animal-handling` (European goatherd): standing with one hip out, arms folded under the bust, the crook upright in the crook of one elbow against her shoulder, the bone whistle clenched in her teeth, a hard flashy glare to the right
+- `westerner-woman/doctor` (Roman siege surgeon): standing very straight with her feet apart, the open tool roll clutched to her chest in one arm, her other hand raised palm-out to the right at shoulder height: stop, the satchel at her hip, the tired eyes gone hard
+- `westerner-woman/alchemy` (European orc-warband salve-brewer): feet planted wide, one bubbling flask held up at eye level to the right, the salve pot on her hip, the grin gone, a fierce glare
+- `westerner-woman/beast-form` (European night-opera diva): feet apart, the cane planted, one finger raised to her lips for silence, the red eyes glowing, the smile gone
 
 ## shocked
 
@@ -794,7 +794,7 @@
 - `easterner-man/lightning-magic` (Korean thunder-step dancer): indignant: a sulky pout with the cheeks puffed, both fists shaking, tiny sparks crackling off his fringe
 - `easterner-man/dark-magic` (Japanese death-poem shadowcaster): frozen: the sneer stuck in place, the pale face drained paler, one single dramatic tear
 - `easterner-man/elemental-magic` (Chinese five-phase master): cartoonish: the long white beard frizzed out in all directions, the eyes two round dots, the topknot smoking
-- `easterner-man/blood-magic` (Korean palace blood-physician): caught out: the sweet smile slipping, the eyes darting aside, a red needle dropping from his fingers
+- `easterner-man/blood-magic` (Korean faint-hearted blood-physician): cartoonish: the face gone green-white, the eyes rolling up under swaying lids, a little ring of stars circling his cap
 - `easterner-man/unorthodox-magic` (Japanese wind-chime mage): flustered: the face pink, both hands clapped over his ears, the eyes squeezed shut
 - `easterner-man/fae` (Korean fairy-kissed drifter): cartoonish: his glow flaring so bright the face washes white but for two black dot eyes, the petal behind his ear wilting
 - `easterner-man/holy` (Korean soup-pot healer): flustered: the round cheeks bright red, the warm eyes wide and teary, a worried wobble of the mouth
@@ -808,7 +808,7 @@
 - `easterner-man/mining` (Chinese kaolin-clay digger): cartoonish: the smile cracked like dry clay, the eyes two startled dots, a puff of white dust off his hair
 - `easterner-man/cooking` (Chinese noodle-pulling chef): cartoonish: a puff of flour bursting in his face, the eyes two blinking dots in the white, the grin frozen
 - `easterner-man/crafting` (Japanese nail-less joiner): indignant: the stern mouth twisted, both brows shot up, a vein mark throbbing on his temple
-- `easterner-man/tailoring` (Korean hanbok tailor): frozen: the calm look unchanged, one pin dropping from his lips, a single tiny sweat drop
+- `easterner-man/tailoring` (Korean riverside launderer): cartoonish: the jaw dropped in a huge scandalised gasp, the eyes popping wide, one hand clapped to his cheek
 - `easterner-man/survival` (Japanese matagi mountain hunter): startled: the steady eyes snapped wide, both thick brows shot up, the mouth clamped shut in the beard
 - `easterner-man/artistry` (Chinese painted-face opera general): indignant: the painted brows shot up, the mouth wide in an outraged roar, the long beard flaring
 - `easterner-man/negotiation` (Korean back-frame peddler): flustered: the round cheeks red, the kind eyes wide and teary, both big hands raised in a flustered wave
@@ -817,7 +817,7 @@
 - `easterner-man/lore` (Korean court astronomer): indignant: the disdainful eyes wide with outrage, one brow shot up, the mouth open in a scoff
 - `easterner-man/smithing` (Japanese swordsmith): frozen: the fierce stare unchanged, a big spark landing on his nose, one eye twitching
 - `easterner-man/roguery` (Korean roof-running thief): caught red-handed: a nervous toothy grin, the eyes darting, a sweat drop, the hat streamer standing on end
-- `easterner-man/animal-handling` (Chinese cormorant fisherman): cartoonish: the sleepy eyes snapping open as a wet fish slaps his cheek, a squiggle mouth, a splash of water
+- `easterner-man/animal-handling` (Chinese cormorant fisherman): indignant: the brows shot up under the hat brim, the thin beard bristling, a sharp puff of breath
 - `easterner-man/doctor` (Chinese silver-needle acupuncturist): flustered: the slow smile gone wobbly, a hot blush across his cheeks, the heavy-lidded eyes snapped wide
 - `easterner-man/alchemy` (Chinese powder-corps mixer): cartoonish: the eyebrows gone again, a little puff of smoke off his brow, the eyes two dots, the topknot frizzed
 - `easterner-man/beast-form` (Japanese oni-blood brawler): indignant: a fanged roar, the heavy brows slammed together, two little red horn nubs popping out of his forehead
@@ -825,30 +825,30 @@
 ### easterner-woman
 
 - `easterner-woman/two-handed-heavy` (Japanese kanabo sukeban): cartoonish: the eyes shrunk to two tiny black dots, the gold-tipped ponytail shot straight up, the jaw dropped, one big sweat drop
-- `easterner-woman/two-handed-graceful` (Chinese miaodao swordswoman): indignant: one fine brow arched sharply, the lips parted in a silent "hm?", a single sweat drop at the temple
+- `easterner-woman/two-handed-graceful` (Chinese drunken-sword heroine): cartoonish: a hiccup bubble popping at her lips, the eyes crossed, the cheeks bright red
 - `easterner-woman/polearm` (Chinese red-tassel spear acrobat): cartoonish: the eyes turned to two spinning spirals, the mouth a wobbly squiggle, little stars circling her two buns
 - `easterner-woman/weapon-and-shield` (Chinese silver-convoy guard): flustered: the eyes wide and darting, the lips moving in a silent count, a spray of sweat drops
 - `easterner-woman/dual-wield` (Japanese twin-kodachi kunoichi): cartoonish: the eyes popped into two big black dots, a squiggle mouth, a puff of smoke bursting beside her like a failed vanishing trick
 - `easterner-woman/single-weapon` (Korean geommu sword dancer): frozen: the stage smile stuck perfectly in place while one eye twitches, a sweat drop sliding down her temple
 - `easterner-woman/unarmed` (Chinese tai-chi master): cartoonish: snapped awake, the eyes two startled dots, a sleep bubble at her nose popping, a squiggle mouth
-- `easterner-woman/unorthodox-melee` (Japanese iron-fan geisha): cartoonish: the eyes turned to two small round dots, a tiny round 'o' of a mouth, one hairpin springing loose from her updo
+- `easterner-woman/unorthodox-melee` (Japanese battledore champion): flustered: the cheeks bright pink, the mouth a tiny wobbly 'o', a smudge of her own ink across her nose
 - `easterner-woman/bow` (Korean gakgung sharpshooter): flustered: the face bright red, ducking behind her own raised hands, the eyes squeezed shut, a stream of sweat drops
 - `easterner-woman/crossbow` (Chinese sleeve-crossbow courtesan): frozen: the cool smile held stiff with a cartoon crack-line drawn across it, one eye twitching
 - `easterner-woman/throwing` (Korean knife dancer): cartoon: the eyes turned to big white circles, a squiggle mouth, a huge sweat drop
 - `easterner-woman/firearm` (Japanese castle-wall gunner): cartoonish: the calm face blackened by a puff of powder smoke, two blinking white dots for eyes, the side lock frizzed into a smoking puff
 - `easterner-woman/unorthodox-ranged` (Chinese copper-coin flinger): cartoonish: the dramatic face collapsed, the eyes two wobbly teary circles, a squiggle mouth, steam puffing from her ears
 - `easterner-woman/fire-magic` (Korean fire-festival witch): cartoonish: her braid sizzling into a smoking frizz, the eyes two black dots, a tiny puff of smoke from her open mouth
-- `easterner-woman/frost-magic` (Japanese yuki-onna ice witch): flustered: a hot pink blush melting the frost on her cheeks into little drips, the eyes wide, one sleeve raised to hide her mouth
+- `easterner-woman/frost-magic` (Japanese dreamy yuki-onna): cartoonish: the eyes turned to two small dots, a big puff of frost bursting from her open mouth, a tiny icicle for a sweat drop
 - `easterner-woman/lightning-magic` (Chinese storm-kite witch): cartoonish: her ponytail blasted straight out sideways and crackling, the eyes two jagged white zigzags, the cheeks burning red
 - `easterner-woman/dark-magic` (Chinese jiangshi-binder): frozen: the amused smile held perfectly still, one yellow talisman fluttering down to stick on her forehead
 - `easterner-woman/elemental-magic` (Korean five-colour fan sorceress): indignant: a scolding pout, the cheeks puffed, one closed fan wagged at the viewer, a vein mark at her temple
-- `easterner-woman/blood-magic` (Korean red-thread blood witch): frozen: the devoted smile stuck, the eyes huge and glassy, the head tilting slowly to one side
+- `easterner-woman/blood-magic` (Korean red-thread matchmaker): flustered: both hands to her blushing cheeks, the eyes wide, a knot of red thread springing loose from her finger
 - `easterner-woman/unorthodox-magic` (Chinese shadow-puppet witch): flustered: ducking behind a raised leather puppet so that only her wide eyes and pink cheeks show
 - `easterner-woman/fae` (Korean goblin-gambler): cartoonish: the eyes turned to two dice showing a single pip each, the jaw dropped, a little blue wisp floating out of her mouth
 - `easterner-woman/holy` (Japanese dawn-mirror healer): cartoonish: the serene face gone to two big teary dot eyes and a wavering mouth, one huge sweat drop
 - `easterner-woman/spirit-nature` (Japanese snow-monkey shrine keeper): flustered: the cheeks pink, the eyes darting, the mouth pressed into a nervous wobbly line
 - `easterner-woman/faith` (Japanese thousand-crane vow-keeper): flustered: the eyes wide and watery, both hands flying up to catch a falling paper crane, a spray of sweat drops
-- `easterner-woman/draconic` (Korean imugi-pact princess): indignant: the mouth open in an outraged gasp, the eyes wide, the jade serpent on her arm hissing beside her cheek
+- `easterner-woman/draconic` (Korean imugi-pearl thief): cartoonish: the eyes as two dots, the mouth a wobbly line, the jade serpent snapping at her braid beside her cheek
 - `easterner-woman/animal-companion` (Korean eagle-owl huntress): cartoonish: the eyes gone huge and round as an owl's, the choppy hair puffed up like ruffled feathers, a squiggle mouth
 - `easterner-woman/unorthodox-spirit` (Japanese tsukumogami-keeper): cartoonish: the eyes turned to two swirls, a wobbly mouth, a question mark popping up beside her head
 - `easterner-woman/nature` (Chinese lotus-pond farmer): flustered: the cheeks pink, the eyes blinking fast, the mouth a surprised little 'o', the straw hat slipping over one eye
@@ -858,7 +858,7 @@
 - `easterner-woman/crafting` (Korean hwacha engineer): indignant: the mouth wide open mid-rant, a vein mark throbbing at her temple, the pencil snapping in her fist
 - `easterner-woman/tailoring` (Chinese silk couturier): cartoonish: the eyes turned to two horrified X's, the glossy chignon sprung loose, a giant sweat drop
 - `easterner-woman/survival` (Japanese yamabushi ridge-walker): indignant: the brows knotted, a sharp puff of steam from her nose, the lips pressed thin
-- `easterner-woman/artistry` (Chinese lusty pipa singer): cartoonish: the eyes turned to two pink hearts cracking in half, the mouth a wobbly line, a big sweat drop
+- `easterner-woman/artistry` (Chinese plate-spinning acrobat): cartoonish: the eyes turned to two spirals, a squiggle mouth, a big sweat drop flying
 - `easterner-woman/negotiation` (Korean caravan-master): cartoonish: the eyes turned to two spinning silver coins, the mouth a tight wobbly line, a sweat drop
 - `easterner-woman/leadership` (Korean beacon-fire commander): indignant: the cheeks flaring red, the mouth open mid-shout, one eyebrow twitching
 - `easterner-woman/intimidation` (Japanese pawnshop tough): cartoonish: the jaw dropped to her chest, the eyes popped into two big black dots, the ponytail frizzed straight up
@@ -883,32 +883,32 @@
 - `northerner-man/bow` (Nordic elf-coat ski hunter): frozen: the cool half-smile stuck in place, the pale eyes gone round, a single sweat drop sliding down his temple
 - `northerner-man/crossbow` (Slavic forest-warden crossbowman): cartoonish: both copper brows shot up, the gentle eyes turned to two round dots, a huge sweat drop on the brow
 - `northerner-man/throwing` (Nordic twin-hammer thrower): indignant: an outraged shout, the brows shot up, the braids flying out, steam puffing from his ears
-- `northerner-man/firearm` (Slavic strelets sharpshooter): frozen: the squint snapped open, the face drained pale, a single sweat drop running into the beard
-- `northerner-man/unorthodox-ranged` (Slavic steppe bolas hunter): caught out: a guilty start, the eyes darting sideways, a red flush across the nose, one big sweat drop
+- `northerner-man/firearm` (Slavic strelets pie-seller): flustered: both eyebrows shot up, the mouth open mid-haggle, a spray of sweat drops off his brow
+- `northerner-man/unorthodox-ranged` (Slavic horseshoe-flinging horse thief): caught out: a guilty start, the eyes darting sideways, a red flush across the nose, one big sweat drop
 - `northerner-man/fire-magic` (Slavic stove-sleeper fire-mage): cartoonish: jolted awake, both eyes turned to two huge round dots, the tousled hair and beard puffed out in a smoking frizz
-- `northerner-man/frost-magic` (Nordic ice jarl): flustered: the cold glare broken, the face flushed red to the ears, a startled huff of frost puffing from his mouth
+- `northerner-man/frost-magic` (Nordic frozen-hall jarl): indignant: the chin jerked up, the nostrils flared, a sharp snort of frost puffing from his nose
 - `northerner-man/lightning-magic` (Nordic storm-caller): cartoonish: the copper hair blasted straight up in a smoking frizz, the face sooty, blinking, a puff of smoke from his open mouth
 - `northerner-man/dark-magic` (Slavic deathless sorcerer): frozen: the thin smile stuck in place, the icy eyes gone wide, a crack of frost running up one cheek
 - `northerner-man/elemental-magic` (Nordic storm-for-hire): frozen: the sly grin stuck in place, one eye twitching, a big sweat drop running into the braided beard
 - `northerner-man/blood-magic` (Nordic blood-brother): flustered: the earnest face gone red, the eyes wide and wet, both hands half raised, a big sweat drop
 - `northerner-man/unorthodox-magic` (Nordic wind-knot fisherman): flustered: the bushy brows shot up, the mouth a round open O in the grey-shot beard, a big sweat drop
-- `northerner-man/fae` (Nordic hidden-folk card cheat): caught out: the sly grin frozen, one card slipping out of his sleeve, one big sweat drop
+- `northerner-man/fae` (Nordic Fossegrim fiddler): cartoonish: the eyes popped into two round dots, a snapped fiddle string curling up beside his head, the platinum hair standing on end
 - `northerner-man/holy` (Nordic dawn-warden): flustered: the calm eyes gone wide, a faint blush above the bevor, one gauntlet half raised, the mouth a small O
 - `northerner-man/spirit-nature` (Nordic raven-spirit shaman): cartoonish: the eyes turned to two tiny dots, every feather in his hair standing on end, the mouth a wobbly line
 - `northerner-man/faith` (Slavic silent vow-knight): frozen: the lips still sealed, the deep-set eyes popped wide, both brows shot up, a big sweat drop
 - `northerner-man/draconic` (Nordic dragon-heart slayer): cartoonish: the gold-ringed eyes bulging, the mouth a jagged zigzag, two puffs of green smoke from his nostrils
-- `northerner-man/animal-companion` (Slavic lynx trapper): indignant: the flat stare cracked into a glare, the nostrils flared, one brow shot up
+- `northerner-man/animal-companion` (Slavic steppe-cat trapper): indignant: the flat stare cracked into a glare, the nostrils flared, one brow shot up
 - `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): flustered: both hands thrown up, the eyes wide, the round cheeks red, a big sweat drop, glancing sideways at the doll
 - `northerner-man/nature` (Slavic hollow-oak hermit): flustered: the eyes wide and teary, the lower lip wobbling, both big hands clasped to his chest
 - `northerner-man/athletics` (Nordic lifting-stone champion): cartoonish: the red face gone white, the eyes two tiny dots, the beard braids sticking straight out
 - `northerner-man/mining` (Slavic salt-mine veteran): frozen: the deadpan stare unchanged, only one eyelid twitching, a slow sweat drop cutting through the salt dust
 - `northerner-man/cooking` (Slavic feast-table cook): indignant: the ruddy face gone purple, the curly beard bristling, steam puffing from his ears, the mouth open mid-scold
 - `northerner-man/crafting` (Nordic ski-maker): frozen stiff: the measuring look locked in place, one eyebrow twitching, a single sweat drop
-- `northerner-man/tailoring` (Slavic court-fashion tailor): indignant: scandalised, one hand flown to his bare chest, the mouth open in an affronted gasp
+- `northerner-man/tailoring` (Slavic button-string tailor): flustered: the mouth an open O, the eyes wide, a few loose buttons bouncing off his head
 - `northerner-man/survival` (Nordic winter trapper): flustered: ducking behind his big mittened hands, the face red above the beard, a big sweat drop
 - `northerner-man/artistry` (Nordic flyting skald): cartoonish: the jaw dropped to his chest, the eyes popping, one lyre string snapping beside his ear
-- `northerner-man/negotiation` (Slavic fur-fair trader): caught out: the broad smile frozen, the shrewd eyes darting sideways, sweat beading on the forehead
-- `northerner-man/leadership` (Slavic hussar colonel): frozen: the dashing grin stuck, both tips of the waxed moustache drooping, one big sweat drop
+- `northerner-man/negotiation` (Slavic samovar tea trader): frozen: the tea glass stopped halfway to his lips, the eyes wide, tea slopping over the rim
+- `northerner-man/leadership` (Slavic silver-service hussar): indignant: the composed smile gone stiff, one waxed moustache tip drooping, one brow arched in scandal
 - `northerner-man/intimidation` (Nordic smiling raid-chief): frozen: the gentle smile stuck in place, the pale eyes wide and blank, one corner of the mouth twitching
 - `northerner-man/lore` (Nordic rune-master): indignant: the white brows shot up, the beard braids bristling, the mouth open in a scandalised gasp
 - `northerner-man/smithing` (Slavic bell-and-blade smith): frozen: the hammer hand stopped in mid-air, the green eyes wide, the jaw dropped in the burnt-short beard
@@ -922,7 +922,7 @@
 
 - `northerner-woman/two-handed-heavy` (Slavic bogatyr maiden): flustered: the face bright red to the ears, both hands flying up to cover her mouth, the shoulders hunched as if to look smaller, one big sweat drop
 - `northerner-woman/two-handed-graceful` (Nordic nodachi wanderer): jolted awake: one eye still half-lidded, the other popped wide open, a drool line at the corner of the mouth, a big sweat drop
-- `northerner-woman/polearm` (Slavic streltsy bardiche guard): frozen: the deadpan face unchanged, only the eyes gone to two small round dots, a single sweat drop rolling down the cheek
+- `northerner-woman/polearm` (Slavic streltsy camp-cook): indignant: the brows shot up, the lips pursed in outrage, the fur cap jolted crooked
 - `northerner-woman/weapon-and-shield` (Nordic shield-wall maiden): cartoonish: the mouth stuck open mid-song in a wide square, the eyes turned to two big white circles, a puff of steam above one braid
 - `northerner-woman/dual-wield` (Slavic twin-shashka cossack): indignant: the brows shot up, the mouth twisted in a disbelieving 'what?', the tall hat jolted crooked
 - `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): flustered: the face red to the ears, the mouth open in a protesting 'it's not like that!', both fists clenched at her chest
@@ -936,16 +936,16 @@
 - `northerner-woman/fire-magic` (Slavic firebird sorceress): indignant: the mouth open in an affronted gasp, a little flame flaring from the top of the kokoshnik, one hand pressed to her chest
 - `northerner-woman/frost-magic` (Slavic frost countess): frozen: the smile stiff, a thin frost crack across one cheek, one sweat drop
 - `northerner-woman/lightning-magic` (Nordic storm-seeress): frozen: the calm stare unmoved, but every strand of hair standing straight up on end with static, a single sweat drop
-- `northerner-woman/dark-magic` (Slavic rusalka witch): flustered: a hand pressed to her mouth, the too-wide eyes trembling and teary, a squeak, a blush across the pale cheeks
+- `northerner-woman/dark-magic` (Slavic dancing rusalka): cartoonish: the cheeks puffed, the eyes squeezed into two arcs, a little spout of water squirting from her lips
 - `northerner-woman/elemental-magic` (Nordic aurora sorceress): a slow blink: the faraway eyes gone huge and round, the lips parted in a soundless 'oh', a tiny snowflake on the nose
 - `northerner-woman/blood-magic` (Nordic blood-ice witch): indignant: a vein throbbing at the temple, the mouth open in an outraged bark, a red ice spike cracking off her shoulder
 - `northerner-woman/unorthodox-magic` (Slavic matryoshka witch): cartoonish: the eyes turned to two big white circles, a tiny painted doll popping out of her headscarf, the mouth a round 'o'
 - `northerner-woman/fae` (Nordic huldra-kissed milkmaid): flustered: the eyes wide and shiny, both hands clutching at her flower crown, a little gasp, birch leaves swirling up round her
 - `northerner-woman/holy` (Nordic cairn-raising paladin): flustered: the earnest smile wobbling, the eyes darting, a big sweat drop, one hand clutching the pebble at her neck
-- `northerner-woman/spirit-nature` (Slavic arctic-fox shaman): cartoonish: the serene face unchanged but a huge stomach-growl symbol beside her, the eyes two flat lines, one sweat drop
+- `northerner-woman/spirit-nature` (Slavic ermine-spirit shaman): cartoonish: the serene face unchanged but a huge stomach-growl symbol beside her, the eyes two flat lines, one sweat drop
 - `northerner-woman/faith` (Slavic hearth-vow keeper): indignant: the heavy brows shot up, the mouth open in a scandalised 'well!', a puff of steam above her headscarf
 - `northerner-woman/draconic` (Slavic dragon-sabre cuirassier): cartoonish: the eyes turned to tearful spirals, the ponytail frizzed straight up, the tiny red dragon spirit fainting beside her face
-- `northerner-woman/animal-companion` (Slavic borzoi countess): indignant: the heavy-lidded eyes flown wide, one gloved hand pressed to her chest, the fur hat jolted crooked
+- `northerner-woman/animal-companion` (Slavic fox-trainer pickpocket): flustered: the grey eyes wide and innocent, both hands up palms-out, one stolen coin purse slipping out of her sleeve
 - `northerner-woman/unorthodox-spirit` (Slavic straw-effigy witch): flustered: the face bright red, the braids flying out, the mouth a jagged squiggle, a puff of smoke from her ears
 - `northerner-woman/nature` (Slavic bog-witch herbalist): flustered: both hands clasped to her cheeks, the eyes wide and teary, a little squeak, a sweat drop
 - `northerner-woman/athletics` (Nordic fjord ice-swimmer): cartoonish: the eyes turned to two tiny dots, the teeth chattering in a zigzag, icicles hanging off her wet hair
@@ -957,11 +957,11 @@
 - `northerner-woman/artistry` (Slavic prima ballerina): indignant: the poised face cracked, the mouth open in an outraged gasp, the fan snapped open in front of her chin
 - `northerner-woman/negotiation` (Nordic amber merchant): flustered: the smug smile wobbling, the eyes darting, one bead of sweat, a hand flown up to her amber beads
 - `northerner-woman/leadership` (Nordic quartermaster-general): frozen stiff: the stern face rigid, one eye twitching, a single sweat drop, the baton snapped in her fist
-- `northerner-woman/intimidation` (Slavic bandit ataman): indignant: the cruel grin twisted into a snarl, the eyes bulging, a throbbing vein on her temple
+- `northerner-woman/intimidation` (Slavic hard-drinking ataman): indignant: the grin twisted into an outraged bellow, the eyes bulging, the braid flying
 - `northerner-woman/lore` (Nordic law-speaker): flustered: peeking round the law-staff held before her face, the cheeks pink, the eyes wide
 - `northerner-woman/smithing` (Nordic hoard-smith): cartoonish: comic waterfall tears from both eyes, the mouth a wobbly wail, a puff of soot above her braided knot
 - `northerner-woman/roguery` (Slavic shadow-silk burglar): caught out: the cool smile frozen, the eyes wide, both hands raised innocently at chest height, a sweat drop
-- `northerner-woman/animal-handling` (Nordic reindeer herder): cartoonish: the eyes still half-closed but a huge 'Z' popping like a bubble over her head, the mouth a startled small square
+- `northerner-woman/animal-handling` (Nordic reindeer lasso-herder): flustered: the cheeks blazing pink, the mouth open, a little cloud of frosty breath puffing out
 - `northerner-woman/doctor` (Slavic bath-house healer): flustered: bright red to the ears, steam bursting from her head, the eyes wide, the mouth an embarrassed wobble
 - `northerner-woman/alchemy` (Nordic woad-dye alchemist): cartoonish: the face splashed bright blue, the eyes two white circles, a puff of pink smoke above her wild knot
 - `northerner-woman/beast-form` (Nordic moon-cursed berserker): frozen: the hard stare gone wide, the pupils shrunk to pinpricks, one hand clamped over her own mouth
@@ -969,11 +969,11 @@
 ### southerner-man
 
 - `southerner-man/two-handed-heavy` (Island shark-tooth clubman): cartoonish: the eyes shrunk to two tiny dots, the jaw dropped to his chest, the top-knot sprung loose
-- `southerner-man/two-handed-graceful` (Indian-style exiled court swordsman): indignant: the kohl-lined eyes flared wide, nostrils flared, one hand flung to his chest, the mouth open in outrage
+- `southerner-man/two-handed-graceful` (Indian-style ascetic swordsman): cartoonish: the calm eyes popped into big white circles, the mouth a small round "oh", one last coin slipping from his fingers
 - `southerner-man/polearm` (Tribal chief's-heir spearman): frozen stiff: the eyes wide and fixed, the jaw clenched, one red bead slipping off a braid, a single bead of sweat
 - `southerner-man/weapon-and-shield` (Desert caravan shieldman): flustered: the eyebrows shot up, both hands half-raised, an awkward wide smile, a big sweat drop on the brow
 - `southerner-man/dual-wield` (Desert twin-axe wanderer): cartoon: teeth chattering, an icicle on the nose, the eyes wide, the fur cloak clutched to the chin
-- `southerner-man/single-weapon` (Mediterranean harbour cutlass rake): flustered: a red handprint slapped across one cheek, the eyes wide, the grin frozen crooked
+- `southerner-man/single-weapon` (Mediterranean seven-wrecks marine): cartoonish: green in the face, the cheeks puffed out seasick, the eyes rolling in two little spirals
 - `southerner-man/unarmed` (Indian-style village wrestling champion): cartoonish: the eyes turned to two big swirls, the moustache drooping, a puff of red dust popping off his head
 - `southerner-man/unorthodox-melee` (Indian-style urumi whip-swordsman): frozen: the thin smile stuck in place, one eye twitching, a bead of sweat sliding down his temple
 - `southerner-man/bow` (Desert dune-lying archer): cartoonish: the eyes popped wide into two white circles for once, the head-cloth slipping, one big sweat drop
@@ -996,23 +996,23 @@
 - `southerner-man/animal-companion` (Tribal hyena runner): flustered: the grin wobbling, the mouth open mid-joke, a big sweat drop, one hand rubbing the back of his head
 - `southerner-man/unorthodox-spirit` (Tribal gourd-rattle elder): indignant: both white brows shot up, the beard bristling, the mouth open in a cranky squawk
 - `southerner-man/nature` (Indian-style spice gardener): flustered: the eyes watering, cheeks red, fanning his open mouth as if he bit a hot chilli
-- `southerner-man/athletics` (Island pearl diver): cartoonish: the cheeks puffed out holding his breath, the eyes bulging into big white circles, a squirt of water from his mouth
+- `southerner-man/athletics` (Island coral-wall builder): cartoonish: the eyes popped into big white circles, a squiggle mouth, a huge sweat drop rolling down his temple
 - `southerner-man/mining` (Tribal ochre-pit digger): indignant: the eyes bulging, red ochre dust puffing off his scalp, the gap-toothed mouth wide in a furious shout
 - `southerner-man/cooking` (Mediterranean harbour grill cook): cartoonish: the moustache springing straight out sideways, the eyes turned to big white circles, the striped cap popping up off his curls
 - `southerner-man/crafting` (Island outrigger-canoe carver): frozen: the calm eyes blinking slowly, the mouth a small o, one wood shaving drifting off his beard
 - `southerner-man/tailoring` (Indian-style gold-thread weaver): flustered: the eyes welling up, both hands pressed to his cheeks, a little wobbly mouth
 - `southerner-man/survival` (Desert night-walking guide): frozen: the narrow eyes widened a hair, one brow up, utterly still, one drop of sweat at his temple
-- `southerner-man/artistry` (Mediterranean tragic cittern-poet): flustered: blushing hard, the wet eyes wide, the mouth open mid-protest, one hand flung up
+- `southerner-man/artistry` (Mediterranean glass-cracking tenor): frozen mid-note: the mouth a perfect O, the eyes wide, one shard of glass flying past his ear
 - `southerner-man/negotiation` (Desert caravan merchant-prince): frozen: the broad smile stuck, one eye twitching, the forked beard quivering, a bead of sweat under the cap
 - `southerner-man/leadership` (Tribal shell-armored war chief): indignant: the brows shot up, the nostrils flared, the jaw dropped in a furious bellow
-- `southerner-man/intimidation` (Mediterranean press-gang boss): frozen: the cold eyes barely widened, the jaw set, a single vein twitching at his temple
+- `southerner-man/intimidation` (Mediterranean bull-grappler): cartoonish: the eyes as round as plates, two puffs of steam snorting from his nostrils
 - `southerner-man/lore` (Island star-path wayfinder): cartoonish: the eyes popped into two round dots, the grey beard puffed out, a tiny star spinning over his head
 - `southerner-man/smithing` (Indian-style crucible-steel smith): frozen: the focused stare locked, the moustache twitching once, a single drop of sweat falling from his brow
 - `southerner-man/roguery` (Desert bazaar breakfast thief): cartoonish: the eyes turned to big white circles, the apple dropping from his open mouth, a huge sweat drop
 - `southerner-man/animal-handling` (Indian-style snake charmer): flustered: the cobra hissing in his face, his eyes crossed at it, both hands up, a nervous grin
 - `southerner-man/doctor` (Mediterranean gentle arrow-puller): flustered: the soft eyes wide and worried, both huge hands held up gently, a nervous little smile, a sweat drop
-- `southerner-man/alchemy` (Mediterranean seductive perfumer): flustered: one sniff of the wrong vial, the eyes watering wide, the cheeks blushing pink, a little cough
-- `southerner-man/beast-form` (Island shark-blooded fisherman): flustered: both hands clapped over his mouth, the eyes wide and watery, blushing hard
+- `southerner-man/alchemy` (Mediterranean olive-oil alchemist): indignant: the brows shot up, one oily hand flung to his chest, the mouth open in a scandalised gasp
+- `southerner-man/beast-form` (Island shark-guardian fisherman): frozen: perfectly still, the eyes blinked shark-black for an instant, one fin popped out of his forearm
 
 ### southerner-woman
 
@@ -1024,7 +1024,7 @@
 - `southerner-woman/single-weapon` (Mediterranean torera): flustered: the smug look cracked, the cheeks flushed pink, the eyes wide, the mouth a wobbly line
 - `southerner-woman/unarmed` (Indian-style kalari fighter): flustered: the earnest eyes wide, both open hands flung up in a flailing 'wait, what?', a big sweat drop
 - `southerner-woman/unorthodox-melee` (Desert tiger-claw bride): frozen: the sweet smile stuck in place, the empty eyes shrunk to pinpricks, one finger twitching
-- `southerner-woman/bow` (Mediterranean island archer): flustered: the face bright red, both hands flown up to her cheeks, the mouth a wobbly squeak, steam puffs from her ears
+- `southerner-woman/bow` (Mediterranean harbour cat-archer): indignant: hands on her hips, the mouth open in a scold, the brows shot up
 - `southerner-woman/crossbow` (Desert caravan-guard arbalester): cartoonish: the eyes turned to two big white circles, a tiny squeak of a mouth, a little puff of breath popping out
 - `southerner-woman/throwing` (Island club-throwing champion): cartoonish: the bun springing loose, the flower lei flying off, the eyes gone to two round white dots
 - `southerner-woman/firearm` (Desert jezail sniper): frozen: the unreadable gaze unchanged, only the headwrap tail slowly sliding down off her nose, a single sweat drop
@@ -1052,9 +1052,9 @@
 - `southerner-woman/survival` (Tribal jungle tracker): frozen: the calm gaze unchanged, but a tiny green tree frog sitting on her nose, one sweat drop
 - `southerner-woman/artistry` (Mediterranean lusty flamenco dancer): flustered: the hungry smile gone pink and flustered, the fan snapped open over her mouth, the eyes wide
 - `southerner-woman/negotiation` (Mediterranean fur-trade factor): frozen: the cool stare unchanged, a single bead of sweat finally rolling down her temple
-- `southerner-woman/leadership` (Island war-canoe captain): indignant: a mid-shout 'WHAT?!' mouth, the topknot sprung loose, a vein mark at her temple
+- `southerner-woman/leadership` (Island paddle-race captain): indignant: a mid-shout 'WHAT?!' mouth, the topknot sprung loose, a vein mark at her temple
 - `southerner-woman/intimidation` (Indian-style riot-breaker guard-captain): frozen: the stern glare held stiff, one eye twitching, a single sweat drop
-- `southerner-woman/lore` (Mediterranean map-maker): indignant: a furious scowl, ink splattered across her cheek, the pencil snapped in her fingers
+- `southerner-woman/lore` (Mediterranean relic curator): frozen: the eyes huge behind the raised magnifying glass, a paper tag stuck to her own forehead
 - `southerner-woman/smithing` (Indian-style goldsmith): frozen stiff: the stare locked wide, one eye twitching, a tiny wisp of smoke curling up past her nose
 - `southerner-woman/roguery` (Tribal counting-house burglar): caught out: the cocky smirk frozen, the eyes darting aside, both hands hiding something behind her back, a big sweat drop
 - `southerner-woman/animal-handling` (Island seabird trainer): cartoonish: a white feather stuck to her nose, the eyes crossed looking at it, the mouth agape
@@ -1064,11 +1064,11 @@
 
 ### westerner-man
 
-- `westerner-man/two-handed-heavy` (European maul giant): flustered: both huge hands flown up to his cheeks, the warm eyes wide and watery, a big sweat drop on the brow
-- `westerner-man/two-handed-graceful` (European zweihander master): indignant in his quiet way: one brow arched high, the lips pressed thin, a tiny vein mark at the temple
+- `westerner-man/two-handed-heavy` (European champion-breaker): indignant: the heavy brows shot up, the mouth a flat hard line, two puffs of steam from his nostrils
+- `westerner-man/two-handed-graceful` (European zweihander gambler): cartoonish: the eyes turned to two spinning dice, the jaw dropped, a huge sweat drop
 - `westerner-man/polearm` (European landsknecht halberdier): cartoonish: a green-faced queasy gulp, the cheeks puffed out, the eyes bugging round, the moustache bristling
 - `westerner-man/weapon-and-shield` (European rodelero sergeant): frozen stiff: the level stare unchanged, one eye twitching, a single bead of sweat running down from the morion
-- `westerner-man/dual-wield` (European falchion turncoat): caught out: the sly smirk frozen into a gritted-teeth grin, a sweat drop, the cold eyes darting aside
+- `westerner-man/dual-wield` (European orc-raised foundling): flustered: the blue eyes wide and innocent, a big blush, both open hands flung up
 - `westerner-man/single-weapon` (European rose duelist): flustered: a pink blush across his cheeks, the grey-blue eyes wide, one hand pressed to his bare chest, a small gasp
 - `westerner-man/unarmed` (Roman pankration champion): cartoonish: the heavy lids snapped wide into two big round white eyes, the jaw dropped mid-yawn, a big sweat drop
 - `westerner-man/unorthodox-melee` (Roman retiarius net-fighter): flustered: blushing hot pink to the ears, the flirty grin wobbling, one hand flown to his chest
@@ -1083,31 +1083,31 @@
 - `westerner-man/dark-magic` (European shadow prince): flustered despite himself: a hot flush up to the ears, the half-lidded eyes flown wide, the lips parted
 - `westerner-man/elemental-magic` (Roman four-roots philosopher-mage): indignant: an outraged roar mid-lecture, the beard bristling, four tiny sparks of fire, frost, grit and lightning popping round his head
 - `westerner-man/blood-magic` (European blood rake): caught out: a guilty grin, two sweat drops, the eyes darting aside
-- `westerner-man/unorthodox-magic` (European tattoo warlock): cartoonish: every tattoo on his neck leaping up in fright, the eyes popped into two big white circles, the jaw dropped
-- `westerner-man/fae` (European changeling courtier): frozen: the dreamy smile fixed, the silver moths round his head stopped dead in the air, one eye twitching
+- `westerner-man/unorthodox-magic` (European chalk-door convict): cartoonish: the eyes popped into two big white circles, the jaw dropped, the chalk snapping in two in his fingers
+- `westerner-man/fae` (European fae-court foundling): frozen: the courteous look stiffened, both palms raised refusing something, a sweat drop at the temple
 - `westerner-man/holy` (Roman bronze-cuirass healer): flustered: blushing to the ears, both big hands raised in apology, a big sweat drop
 - `westerner-man/spirit-nature` (European hare-haunted hedge druid): drained: the face gone pale, blue shadow lines down the brow, the grey-green eyes wide and guilty
-- `westerner-man/faith` (Roman eternal-flame keeper): frozen in panic: the eyes huge, the face drained pale, both hands cupped before his chin as if round a flame
-- `westerner-man/draconic` (Roman dragon-blood prince): indignant: one brow shot up, the nostrils flared, a puff of green smoke escaping his lips
+- `westerner-man/faith` (Roman sacred-chicken keeper): cartoonish: the eyes two big white circles, both hands clutching his cheeks, one white feather drifting past
+- `westerner-man/draconic` (Roman dragon-blood prince): indignant: one brow shot up, the nostrils flared, a puff of smoke escaping his lips
 - `westerner-man/animal-companion` (European kennelmaster): frozen stiff: the steady stare locked, the beard bristling, one big sweat drop sliding down
-- `westerner-man/unorthodox-spirit` (European bone-casting gravedigger): frozen: a slow deadpan blink, the eyes gone to two small dots, a tiny '...' bubble
+- `westerner-man/unorthodox-spirit` (European knocker-friend tin miner): flustered: the eyes wide, both hands patting his empty jerkin pocket for the missing pasty crust, a big sweat drop
 - `westerner-man/nature` (Roman vineyard keeper): flustered: the wine-flushed cheeks gone bright red, the warm eyes wide, one grape dropping from his open mouth
 - `westerner-man/athletics` (European caber-tossing logger): cartoonish: two tiny dot eyes, the jaw dropped long and slack, a question mark popping over his head
 - `westerner-man/mining` (European mine blaster): cartoonish: the face blackened by a puff of soot, only two blinking white eyes, the moustache smoking
 - `westerner-man/cooking` (European mess-sergeant cook): indignant: the deadpan scowl twisted into a squint of disgust, the jowls quivering, a vein mark at the temple
 - `westerner-man/crafting` (European siege artificer): cartoonish: a coiled spring boinging out of his hair, the eyes two huge round circles, the mouth a wobbly squiggle
 - `westerner-man/tailoring` (European silk-haori couturier): frozen stiff in horror: the brows shot up, the mouth clamped shut, one eye twitching, a pin dropping from his lips
-- `westerner-man/survival` (European woodsman guide): caught out: the terse squint snapped wide, both brows up, a sheepish sweat drop
+- `westerner-man/survival` (European truffle forager): cartoonish: the nose twitching huge, the eyes two white dots, little puffs of steam
 - `westerner-man/artistry` (European troupe ringmaster): cartoonish: the huge moustaches springing straight out sideways, the eyes two big white circles, the jaw dropped
 - `westerner-man/negotiation` (European dowry matchmaker): frozen: the smooth smile held perfectly, one eye twitching, a single sweat drop at the temple
 - `westerner-man/leadership` (Roman trireme captain): cartoonish: the eyes two white circles, the jaw dropped, a huge sweat drop rolling off his brow
-- `westerner-man/intimidation` (European chain bruiser): flustered: a faint pink spreading over his calm face, the eyes softening wide, one big hand rubbing the back of his shaved head
+- `westerner-man/intimidation` (European cashiered drill sergeant): indignant: the face flushed purple, the eyes bulging, a vein throbbing at the temple
 - `westerner-man/lore` (Roman library giant): flustered: blushing up to the ears, the soft eyes peeking out from behind his big hands
 - `westerner-man/smithing` (Roman helmet-maker): indignant: the heavy brow knotted, the mouth wide in a bellow, steam puffing from his ears
 - `westerner-man/roguery` (European tower-climbing burglar): flustered: a deep blush, the suave smile gone wobbly, both hands raised as if caught at a window
 - `westerner-man/animal-handling` (Roman circus stable hand): flustered: the eager face gone red, the eyes wide and wet, the lower lip wobbling
 - `westerner-man/doctor` (Roman eye-salve doctor): flustered: squinting hard and leaning in, the brows high, the mouth a small 'eh?'
-- `westerner-man/alchemy` (European reckless alchemist): cartoonish: his singed hair puffing up into a smoking frizz, the eyes two big round circles, a big hiccup bubble popping from his mouth
+- `westerner-man/alchemy` (European ale-and-cure brewer): frozen: one hand clapped to his forehead in a sudden hangover, the eyes crossed, little stars circling his head
 - `westerner-man/beast-form` (European gothic gargoyle count): frozen stiff: the disdainful face set like stone, grey cracks spreading across one cheek, the eyes flashing violet
 
 ### westerner-woman
@@ -1119,51 +1119,51 @@
 - `westerner-woman/dual-wield` (European masked-ball rapier courtesan): flustered: the eyes wide behind the mask, one lace-gloved hand pressed over her red lips, a deep blush spreading below the mask
 - `westerner-woman/single-weapon` (European fencing-school duelist): cartoonish: swirling spiral eyes, a dizzy pink blush, the mouth a wobbly zigzag
 - `westerner-woman/unarmed` (Roman vigiles night-watch brawler): frozen stiff: the flat stare unchanged, a stylus snapped in her fingers, a single sweat drop
-- `westerner-woman/unorthodox-melee` (European anchor corsair): cartoonish: the eyes popped into two big round white circles, the jaw dropped, the tricorne jumping up off her hair
+- `westerner-woman/unorthodox-melee` (European circus strongwoman): cartoonish: the eyes popped into two big white circles, the jaw dropped, a huge sweat drop
 - `westerner-woman/bow` (European fairground archery hustler): cartoonish: the eyes two big dots, the cocky grin frozen crooked, a big sweat drop
 - `westerner-woman/crossbow` (Roman gastraphetes engineer): frozen: one grey eye twitching, a vein mark throbbing on her brow, the mouth clamped in a flat line
 - `westerner-woman/throwing` (European grenadier): cartoonish: a little white ghost puff floating out of her open mouth, the eyes gone blank white
 - `westerner-woman/firearm` (European marine lieutenant): the face drained pale, blue shadow lines down her forehead, the eyes wide and fixed, one bead of sweat
 - `westerner-woman/unorthodox-ranged` (Roman burning-mirror savant): cartoonish: frozen mid-sum, the eyes gone to two tiny dots, a thin wisp of smoke rising from her curls
-- `westerner-woman/fire-magic` (Roman volcano-born pyromancer): flustered: the grand pose broken, the eyes wide and teary, the cheeks bright red, the mouth wobbling
+- `westerner-woman/fire-magic` (Roman Greek-fire keeper): frozen stiff: a burning page forgotten in her fingers, the eyes wide, a thin wisp of smoke curling from her ringlets
 - `westerner-woman/frost-magic` (European canal-skater witch): flustered: the cheeks gone cherry red, the eyes wide, a big frosty breath puff bursting from her open mouth
 - `westerner-woman/lightning-magic` (European galvanist): cartoonish: the brass spectacles jumping off her nose, the eyes huge, the mouth a round O, little sparks fizzing round her head
 - `westerner-woman/dark-magic` (European grave-bell necromancer): indignant: one high arched brow shot up, the dark lips pursed in an affronted 'how dare you', a faint flush on her very fair cheeks
 - `westerner-woman/elemental-magic` (European tower magus): cartoonish: the round spectacles fogged solid white, a squiggle mouth, a little sweat drop
-- `westerner-woman/blood-magic` (European blood countess): cartoonish: the eyes turned to two little white circles, the gothic updo springing loose into a wild puff, a squiggle mouth
-- `westerner-woman/unorthodox-magic` (European card seer): flustered: the heavy-lidded eyes flown wide open, one hand clutching her shawl, the coins on her headscarf trembling
+- `westerner-woman/blood-magic` (European moon-bath countess): cartoonish: one eye twitching at an imaginary wrinkle, the jaw dropped, a crack zigzagging across the little hand mirror
+- `westerner-woman/unorthodox-magic` (European laundry witch): cartoonish: a flying sheet flopped over her head, only the two white-circle eyes peeking out
 - `westerner-woman/fae` (European wisp-lantern smuggler): indignant: the eyes wide, the mouth an affronted 'o', one hand pressed to her chest
 - `westerner-woman/holy` (Roman sun-priestess): flustered: a sudden deep blush spreading up to the diadem, the warm eyes wide, both hands cupping her cheeks
 - `westerner-woman/spirit-nature` (European swan-spirit lake witch): flustered: the face red to the ears, both hands over her mouth, a sweat drop
 - `westerner-woman/faith` (European witch-hunter): frozen: the severe stare locked in place, but one brow twitching and a bright blush shooting up her cheeks
 - `westerner-woman/draconic` (Roman draco-standard bearer): frozen: the steady eyes widened just a little, the jaw tightening, a single bead of sweat at her temple
 - `westerner-woman/animal-companion` (European menagerie wolf-tamer): cartoonish: comic waterfall tears streaming down both cheeks, the mouth a wide wobbly line
-- `westerner-woman/unorthodox-spirit` (European puppeteer): frozen: the sweet doll-like smile stuck fixed, the pupils shrunk to tiny pinpricks, a dark shadow over the eyes
+- `westerner-woman/unorthodox-spirit` (European ghost-seamstress): flustered: the eyes wide and teary, both hands pressed to her mouth, the needle dangling on its thread
 - `westerner-woman/nature` (Roman hillside beekeeper): cartoonish: one bee perched on the tip of her nose, the eyes crossed looking at it, a sweat drop
 - `westerner-woman/athletics` (European vaulting scout): indignant: the cocky grin dropped into a toothy scowl, one fist clenched by her cheek, a puff of breath from her nose
-- `westerner-woman/mining` (Roman marble quarrier): indignant: the heavy brows slammed together, the mouth open in a gruff bark, a vein mark on her dusty brow
+- `westerner-woman/mining` (Roman dreaming quarrier): frozen: the dreamy smile stuck, the eyes two dots, a puff of marble dust bursting off her curls
 - `westerner-woman/cooking` (European lusty camp cook): flustered: caught out, the cheeks flaming, a sheepish grin, one hand at her open mouth
 - `westerner-woman/crafting` (European clockwork tinkerer): flustered: blushing to the ears, the amber eyes wide, the mouth clamped in a wobbly line, steam puffing from her ears
-- `westerner-woman/tailoring` (European lace-maker): frozen stiff: the cool look unchanged, a pin dropping from her lips, one eyebrow lifting
+- `westerner-woman/tailoring` (European lace-charm maker): flustered: the eyes wide, a pin dropping from her lips, both hands clutching the lace pillow
 - `westerner-woman/survival` (European alpine guide): frozen: the squint gone wide for once, the jaw set, a single bead of sweat frozen on her brow
-- `westerner-woman/artistry` (European tavern siren): indignant: the red mouth open in an outraged gasp, one gloved hand clutching her chest, a vein mark on her brow
+- `westerner-woman/artistry` (European bawdy comedienne): cartoonish: the eyes two big white circles, a squiggle mouth, the tambourine jingling by itself
 - `westerner-woman/negotiation` (European silk-road heiress): frozen: the polite smile held perfectly, the dark-green eyes gone wide and still, one long earring swinging
 - `westerner-woman/leadership` (Roman legate in orc iron): indignant: the fierce eyes bulging, the mouth wide open in a bellowed 'WHAT', a vein mark on her brow
 - `westerner-woman/intimidation` (Roman arena lanista): frozen: the cold smirk stuck in place, the narrow eyes snapped wide, a vein throbbing at her temple
 - `westerner-woman/lore` (Roman shorthand secretary): flustered: the stylus frozen mid-word, the eyes wide, a sweat drop
-- `westerner-woman/smithing` (Roman bronze-caster): flustered: big fat tears welling up, the broad kind mouth wobbling, both big hands at her cheeks
+- `westerner-woman/smithing` (Roman flattering bronze-caster): frozen: the smirk stuck, the eyes two dots, a little cloud of furnace smoke over her head
 - `westerner-woman/roguery` (Roman villa forger): flustered: caught out, a forced dimpled smile, the eyes darting aside, a big sweat drop
 - `westerner-woman/animal-handling` (European goatherd): cartoonish: the eyes popped into two black dots, both braids sticking straight out, a squiggle mouth
 - `westerner-woman/doctor` (Roman siege surgeon): frozen: the tired eyes gone wide, one hand stopped halfway to her mouth, a single sweat drop
-- `westerner-woman/alchemy` (European blast-proof alchemist): frozen: the manic grin stuck wide, one eye twitching, a lock of singed hair sizzling and dropping off
-- `westerner-woman/beast-form` (European nightwing duchess): cartoonish: the dark-red eyes shrunk to two tiny red dots, a small puff of black smoke shaped like a bat escaping her open lips
+- `westerner-woman/alchemy` (European orc-warband salve-brewer): frozen: the grin stuck wide, one eye twitching, a lock of singed hair sizzling and dropping off
+- `westerner-woman/beast-form` (European night-opera diva): cartoonish: the dark-red eyes shrunk to two tiny red dots, a small puff of black smoke shaped like a bat escaping her open lips
 
 ## windup
 
 ### easterner-man
 
 - `easterner-man/two-handed-heavy` (Japanese kanabo float-bearer): feet planted wide, the kanabo cocked upright behind his right ear in both fists, elbows at head height, his chest swelling with a breath, mouth wide mid-chant
-- `easterner-man/two-handed-graceful` (Japanese nodachi ronin): feet set apart, knees bent, the nodachi drawn and held upright in both hands beside his right cheek in a high guard, eyes on the right
+- `easterner-man/two-handed-graceful` (Japanese nodachi ronin): feet set wide and knees bent, the nodachi still sheathed, the long black scabbard held along his left thigh in his left hand, his right hand on the grip, eyes on the right
 - `easterner-man/polearm` (Chinese guandao sworn general): feet apart, the guandao drawn back across his body in both fists, the crescent blade upright beside his left shoulder, the red cloak swinging
 - `easterner-man/weapon-and-shield` (Korean tiger-shield gate guard): feet apart, the curved sabre drawn back across his chest to his left shoulder, the tiger shield held low on his left arm, eyes half-lidded
 - `easterner-man/dual-wield` (Chinese butterfly-sword smuggler): feet apart and knees bent, his torso coiled to the left, both butterfly swords drawn in and crossed before his chest
@@ -1180,28 +1180,28 @@
 - `easterner-man/lightning-magic` (Korean thunder-step dancer): feet apart with his knees bent like a sprinter's, the ribboned staff drawn back across his body, violet lightning coiling up his arm
 - `easterner-man/dark-magic` (Japanese death-poem shadowcaster): feet apart, the scroll held open in his left hand, the brush drawn back beside his cheek, shadow welling up from the page
 - `easterner-man/elemental-magic` (Chinese five-phase master): feet apart, the gourd-topped staff drawn back upright at his side, the five orbs gathering into a tight ring before his open left palm
-- `easterner-man/blood-magic` (Korean palace blood-physician): feet apart, his right hand drawn back by his ear with blood needles hovering in a fan, the rack of vials at his hip
+- `easterner-man/blood-magic` (Korean faint-hearted blood-physician): feet apart, the silver lancet drawn across his own left palm before his chest, a ribbon of his blood curling up from the cut, his face turned half away
 - `easterner-man/unorthodox-magic` (Japanese wind-chime mage): feet apart, the bamboo rod of wind chimes drawn back beside his shoulder, his right hand lifted to flick the chimes, a breeze gathering round them
-- `easterner-man/fae` (Korean fairy-kissed drifter): feet apart, one hand drawn back by his cheek gathering a ball of glowing petals, pixie lights swirling up his arm
+- `easterner-man/fae` (Korean fairy-kissed drifter): feet apart, two fingertips pressed to his lips, his skin glowing brighter, pixie lights swirling up his arm
 - `easterner-man/holy` (Korean soup-pot healer): feet apart, the iron ladle dipped back into the small black pot at his hip, scooping up a glowing ladleful of light
 - `easterner-man/spirit-nature` (Japanese white-fox hermit): feet apart, the bamboo staff drawn back across his body, the knee-high white spirit fox crouched at his boots, its tail flaring
-- `easterner-man/faith` (Korean ancestor-rite elder): feet apart, the lacquered box open in his left arm, one name tablet drawn out and held up beside his face, glowing
+- `easterner-man/faith` (Korean ancestor-rite elder): feet apart, the lacquered box held open against his chest in both hands, its name tablets glowing gold and lifting from their rows
 - `easterner-man/draconic` (Chinese river-dragon keeper): feet apart, the long spear drawn back upright at his side, the slim teal river dragon uncoiling up his arm, water gathering round its jaws
 - `easterner-man/animal-companion` (Korean Jindo-dog wanderer): feet apart, the walking stick drawn back across his body in both hands, the thigh-high white Jindo dog crouched low at his boots, ready to spring
 - `easterner-man/unorthodox-spirit` (Japanese tanuki-statue thief): feet apart and knees bent, one hand pointing to the right, the clay tanuki statue crouched at his feet winding up for a charge
 - `easterner-man/nature` (Chinese mountain tea-grower): feet apart, the woven tea basket on his hip, his right arm drawn back by his ear, a swirl of tea leaves gathering round his hand
 - `easterner-man/athletics` (Japanese sumo strongman): bare feet planted wide, knees bent, leaning back, the cart shaft drawn back upright beside him in both fists, its end by his head
-- `easterner-man/mining` (Chinese kaolin-clay digger): feet planted wide, the long-handled pick drawn back upright beside his head in his right hand, the lump of white kaolin in his left fist
+- `easterner-man/mining` (Chinese kaolin-clay digger): feet planted wide, his right arm drawn back with the lump of white kaolin cocked beside his ear for a throw, the long-handled pick held upright in his left hand
 - `easterner-man/cooking` (Chinese noodle-pulling chef): feet apart, both hands drawn back to his left hip, gripping the long rope of noodles in a doubled loop
-- `easterner-man/crafting` (Japanese nail-less joiner): feet planted wide, the wooden mallet drawn back beside his head in his right hand, the long pull saw held low in his left
-- `easterner-man/tailoring` (Korean hanbok tailor): feet apart, the long shears drawn back open beside his cheek, the bolt of silk tucked under his left arm
-- `easterner-man/survival` (Japanese matagi mountain hunter): feet planted wide, the long hunting spear drawn back upright beside his head in his right hand ready to throw, the coil of rope at his hip
+- `easterner-man/crafting` (Japanese nail-less joiner): feet planted wide, the long pull saw drawn back point-forward at his right hip in a sword grip, the wooden mallet held back in his left
+- `easterner-man/tailoring` (Korean riverside launderer): feet apart, both wooden paddles crossed and drawn back before his chest with the elbows up, grinning to the right
+- `easterner-man/survival` (Japanese matagi mountain hunter): dropped onto his right knee, the long hunting spear gripped low in both hands with its butt by his heel and its point angled up toward the right, the coil of rope at his hip
 - `easterner-man/artistry` (Chinese painted-face opera general): feet apart, the long opera spear drawn back across his body in both hands, its red tassel by his left ear, mouth open mid-roar
 - `easterner-man/negotiation` (Korean back-frame peddler): feet planted wide, the back-frame on his back, the string of brass coins wound round his right fist and drawn back by his ear
 - `easterner-man/leadership` (Korean turtle-ship admiral): feet apart, the brass turtle-ship figure held out on his left palm, the commander's baton lifted beside his cheek
 - `easterner-man/intimidation` (Japanese tattooed gambling-house enforcer): feet planted wide, the iron jitte drawn back beside his head in his right fist, his left hand open and forward
 - `easterner-man/lore` (Korean court astronomer): feet apart, the bronze armillary sphere held out on his left palm with its rings spinning faster, his right hand drawn back by his cheek
-- `easterner-man/smithing` (Japanese swordsmith): feet planted wide, the forge hammer drawn back beside his head in his right hand, the glowing blade held forward in the tongs
+- `easterner-man/smithing` (Japanese swordsmith): feet planted wide, the tongs drawn back across his chest with the glowing katana blade upright, the forge hammer hanging at his side
 - `easterner-man/roguery` (Korean roof-running thief): feet apart and knees bent, the short curved knife drawn back across his chest in reverse grip, the bundle of silver on his back
 - `easterner-man/animal-handling` (Chinese cormorant fisherman): feet apart, the long bamboo pole drawn back upright in his right hand, the black cormorant crouched on his left forearm with its wings half spread
 - `easterner-man/doctor` (Chinese silver-needle acupuncturist): feet apart, his right hand drawn back by his ear with three silver needles between his knuckles, the needle roll in his left hand
@@ -1211,50 +1211,50 @@
 ### easterner-woman
 
 - `easterner-woman/two-handed-heavy` (Japanese kanabo sukeban): feet planted wide, torso twisted to the left, the kanabo drawn back upright beside her head in both hands, its studded head by her ear
-- `easterner-woman/two-handed-graceful` (Chinese miaodao swordswoman): feet a stride apart, the miaodao drawn up across her body, the grip at her left hip and the blade angled up past her left shoulder, eyes to the right
+- `easterner-woman/two-handed-graceful` (Chinese drunken-sword heroine): staggering onto her back foot, the miaodao drawn back upright beside her right ear in both hands, the wine gourd swinging at her sash, one eye half shut toward the right
 - `easterner-woman/polearm` (Chinese red-tassel spear acrobat): up on her toes with her knees bent, the spear spun upright before her in both hands, its blade pointing up beside her head
 - `easterner-woman/weapon-and-shield` (Chinese silver-convoy guard): feet apart behind the black shield, the dao drawn back upright beside her head in her right hand, the shield's bronze boss leading to the right
 - `easterner-woman/dual-wield` (Japanese twin-kodachi kunoichi): crouched low on her toes, both kodachi drawn up crossed before her chest in reverse grip, the violet scarf trailing
 - `easterner-woman/single-weapon` (Korean geommu sword dancer): turning on one foot, the long sword drawn back across her body to her left hip, the hilt ribbon wrapping round her, eyes to the right
 - `easterner-woman/unarmed` (Chinese tai-chi master): sinking back onto her rear foot with her body turned, both open palms drawn in slowly to her chest
-- `easterner-woman/unorthodox-melee` (Japanese iron-fan geisha): one small step back, the iron fan snapped open and drawn back across her body toward her left shoulder, the sleeve falling back from her wrist
+- `easterner-woman/unorthodox-melee` (Japanese battledore champion): one foot drawn back, the battledore drawn back upright beside her right cheek, the shuttlecock tossed up just above her left hand at chest height
 - `easterner-woman/bow` (Korean gakgung sharpshooter): side-on with her feet apart, an arrow nocked and the gakgung raised before her, the string half drawn back by her thumb ring
 - `easterner-woman/crossbow` (Chinese sleeve-crossbow courtesan): side-on with her feet apart, her right arm drawn back across her chest, the sleeve crossbow cocked in the long cuff
 - `easterner-woman/throwing` (Korean knife dancer): side-on with her feet apart, her right arm cocked back beside her ear with one throwing knife pinched in her fingers, her left arm pointing right
 - `easterner-woman/firearm` (Japanese castle-wall gunner): side-on with her feet apart, the forked gun rest planted before her, the long matchlock angled down into its fork in both hands, blowing on the match cord
 - `easterner-woman/unorthodox-ranged` (Chinese copper-coin flinger): side-on with her feet apart, the bandaged right arm drawn back across her chest with a fan of copper coins between the fingers, her left hand gripping its wrist
 - `easterner-woman/fire-magic` (Korean fire-festival witch): feet apart, the torch-staff drawn back across her body in both hands, its flaming head by her left shoulder, sparks streaming
-- `easterner-woman/frost-magic` (Japanese yuki-onna ice witch): side-on with her feet together, the frost wand drawn back beside her cheek, her lips pursed to blow, frost gathering on her open palm
+- `easterner-woman/frost-magic` (Japanese dreamy yuki-onna): side-on with her feet together, the frost wand drawn back beside her cheek, her lips pursed to blow, frost gathering on her open palm
 - `easterner-woman/lightning-magic` (Chinese storm-kite witch): feet braced apart, the kite string wound round her fist and yanked back across her body, the storm kite dipping at her shoulder, sparks gathering along the string
 - `easterner-woman/dark-magic` (Chinese jiangshi-binder): feet together, the fan of talismans drawn back beside her cheek, the bronze bell lifted at chest height, its tongue mid-swing
 - `easterner-woman/elemental-magic` (Korean five-colour fan sorceress): feet apart, the blue fan snapped open and drawn back beside her ear, the other four fans closed in her left hand
-- `easterner-woman/blood-magic` (Korean red-thread blood witch): feet apart, the red threads wound round her fingers and drawn back toward her shoulder, the head tilted, smiling
+- `easterner-woman/blood-magic` (Korean red-thread matchmaker): feet apart, the red threads wound round her fingers and drawn back toward her shoulder, a sly smile
 - `easterner-woman/unorthodox-magic` (Chinese shadow-puppet witch): feet apart, the leather puppet's rods twitched back beside her shoulder, the red paper lantern held out before her, its light flaring
 - `easterner-woman/fae` (Korean goblin-gambler): feet apart, the glowing goblin dice cocked back by her ear in her right hand, blue goblin-fire flaring round her fist
 - `easterner-woman/holy` (Japanese dawn-mirror healer): feet apart, the bronze mirror drawn back toward her shoulder and tilted, light gathering on its face
 - `easterner-woman/spirit-nature` (Japanese snow-monkey shrine keeper): feet apart, the sakaki branch drawn back beside her shoulder, the snow-monkey spirit crouched at her feet to spring, baring its teeth
 - `easterner-woman/faith` (Japanese thousand-crane vow-keeper): feet apart, the string of glowing paper cranes swung back beside her shoulder, the cranes lifting into the air along it
-- `easterner-woman/draconic` (Korean imugi-pact princess): feet apart, the pearl orb drawn back beside her shoulder, the jade serpent rearing up from her wrist with its jaws open
+- `easterner-woman/draconic` (Korean imugi-pearl thief): feet apart, the wish-pearl drawn back beside her shoulder glowing bright, the jade serpent rearing up beside her leg with its jaws open
 - `easterner-woman/animal-companion` (Korean eagle-owl huntress): crouched with her knees bent, one arrow nocked on the short hunting bow and half drawn, the big eagle-owl hunched at her feet with its wings half spread
 - `easterner-woman/unorthodox-spirit` (Japanese tsukumogami-keeper): feet apart, the one-eyed umbrella spirit snapped shut and drawn back across her body in both hands, the paper-lantern spirit puffing up at her hip
 - `easterner-woman/nature` (Chinese lotus-pond farmer): feet apart, the small sickle drawn back beside her ear, one long lotus root pulled from the basket on her hip in her other hand
 - `easterner-woman/athletics` (Korean haenyeo diver): feet apart, the round gourd float swung back in its net beside her shoulder, the abalone hook in her other hand
-- `easterner-woman/mining` (Chinese jade miner): feet planted wide, the pickaxe drawn up beside her head in both hands with its point aimed forward, the jade sack swinging at her belt
+- `easterner-woman/mining` (Chinese jade miner): feet planted wide, her bare right fist cocked back beside her ear, the pickaxe hanging head-down from her left hand, the jade sack swinging at her belt
 - `easterner-woman/cooking` (Japanese mochi pounder): feet planted wide, the wooden mochi mallet drawn back upright beside her head in both hands
 - `easterner-woman/crafting` (Korean hwacha engineer): feet apart, the bundle of fire-arrows hugged under her arm and angled forward, a fuse sparking at its end, the mallet in her other hand
-- `easterner-woman/tailoring` (Chinese silk couturier): feet apart, a long ribbon snapped taut between both hands across her chest, the tailor's shears hooked on one finger
-- `easterner-woman/survival` (Japanese yamabushi ridge-walker): feet planted apart, the ringed iron staff drawn back upright beside her shoulder with its rings jangling, her left palm pointed to the right
-- `easterner-woman/artistry` (Chinese lusty pipa singer): feet apart, the pipa raised upright before her chest, her right hand drawn back from the strings to strike, the bells jangling
-- `easterner-woman/negotiation` (Korean caravan-master): feet apart, the string of silver coins drawn back beside her ear, the ledger tucked under her arm
+- `easterner-woman/tailoring` (Chinese silk couturier): feet apart on her black heels, the closed tailor's shears drawn back beside her ear for a throw, a long ribbon trailing from her other hand
+- `easterner-woman/survival` (Japanese yamabushi ridge-walker): feet planted apart, the ringed iron staff lifted upright before her in both hands a hand's width off the ground, its rings jangling
+- `easterner-woman/artistry` (Chinese plate-spinning acrobat): feet apart, one painted plate drawn back flat beside her right shoulder like a discus, the bamboo rods tucked under her left arm
+- `easterner-woman/negotiation` (Korean caravan-master): feet apart, one silver coin balanced on her curled thumb at chest height, aimed to the right, the ledger tucked under her other arm
 - `easterner-woman/leadership` (Korean beacon-fire commander): feet apart, the signal-flag baton drawn back beside her head with its pennant snapping, the lit torch held forward in her other hand
-- `easterner-woman/intimidation` (Japanese pawnshop tough): feet planted wide, the spiked chain swung in a short tight loop beside her shoulder, the slack wound round her fist, the key ring at her belt
+- `easterner-woman/intimidation` (Japanese pawnshop tough): weight sunk on her back boot, her front knee drawn up high, the spiked chain hanging from her fist, the key ring at her belt
 - `easterner-woman/lore` (Korean alphabet teacher): feet apart, the writing brush drawn back beside her shoulder with a fat drop of glowing ink at its tip, the rolled scroll under her other arm
 - `easterner-woman/smithing` (Japanese iron-kettle caster): feet apart, the iron kettle drawn back by its handle beside her head, the small hammer held ready in her other hand
 - `easterner-woman/roguery` (Chinese river-barge queen): feet apart, the jade pipe drawn from her lips, the cheeks full of a deep breath of smoke, the stiletto dagger in her other hand
 - `easterner-woman/animal-handling` (Japanese koi breeder): feet apart, the wooden bucket swung back across her body to her left hip, the hand net held up before her chest
 - `easterner-woman/doctor` (Chinese fire-cupping physician): side-on with her feet apart, one glass cupping jar drawn back by her ear in her right hand, the lit taper held out before it, warming its mouth
-- `easterner-woman/alchemy` (Korean steppe-border herb alchemist): feet apart, one herb vial plucked from her belt and drawn back beside her ear, the bone mortar tucked in her other arm
-- `easterner-woman/beast-form` (Japanese fox-cursed noblewoman): feet apart, mid-change into the fox-beast: white fur sweeping up her arms, black claws grown, nine fox tails bursting out behind her hips, the folding fan snapped shut in her fist
+- `easterner-woman/alchemy` (Korean steppe-border herb alchemist): feet apart, the pestle raised beside her head over the bone mortar held low in her other arm
+- `easterner-woman/beast-form` (Japanese fox-cursed noblewoman): feet apart, mid-change into the fox-beast: white fur sweeping up her arms, black claws grown, nine fox tails bursting out behind her hips, the folding fan snapped open and drawn back across her chest
 
 ### northerner-man
 
@@ -1264,51 +1264,51 @@
 - `northerner-man/weapon-and-shield` (Slavic bogatyr shield-father): feet braced wide behind the teardrop shield held before him, the broad sword drawn back upright beside his head
 - `northerner-man/dual-wield` (Nordic axe-and-seax raider): feet wide, the hand axe drawn back beside his right ear and the seax tucked against his chest, the mouth open mid-song
 - `northerner-man/single-weapon` (Slavic Cossack sabre dancer): feet apart, the shashka drawn back upright across his body beside his left ear, whistling through pursed lips
-- `northerner-man/unarmed` (Slavic river-ice fist-fighter): feet set wide, his right wrapped fist drawn back by his ear, the left fist forward, the shoulders wound up
+- `northerner-man/unarmed` (Slavic river-ice fist-fighter): feet set wide and knees dipping, his right wrapped fist drawn back low at his hip, the left fist up guarding his chin, the shoulders wound up
 - `northerner-man/unorthodox-melee` (Nordic longship anchor bosun): bare feet planted wide, the anchor drawn back upright along his right side in both fists, the hooked flukes by his ear
 - `northerner-man/bow` (Nordic elf-coat ski hunter): kneeling on one knee on the left, the short bow raised before him with a white-fletched arrow nocked, the string drawn back to his chest
 - `northerner-man/crossbow` (Slavic forest-warden crossbowman): feet apart, the heavy crossbow raised to his cheek in both big hands, its stock against his shoulder, squinting down it
 - `northerner-man/throwing` (Nordic twin-hammer thrower): feet apart, both throwing hammers drawn back beside his ears, the elbows up, chest out
-- `northerner-man/firearm` (Slavic strelets sharpshooter): feet apart, the berdysh planted upright before him in his left hand, the long musket raised upright in his right, blowing on the smouldering match
-- `northerner-man/unorthodox-ranged` (Slavic steppe bolas hunter): feet apart, the bolas starting to spin in a small circle beside his head in his right fist, the eyes narrowed
+- `northerner-man/firearm` (Slavic strelets pie-seller): feet apart, the berdysh planted upright before him in his left hand, the long musket lifted upright in his right, blowing the match cord alight with puffed cheeks
+- `northerner-man/unorthodox-ranged` (Slavic horseshoe-flinging horse thief): feet apart and side-on, one iron horseshoe drawn back flat beside his ear in his right hand, his left arm pointing to the right, the cord of horseshoes at his hip
 - `northerner-man/fire-magic` (Slavic stove-sleeper fire-mage): feet apart, the oven poker drawn back upright beside his right ear, its tip flaring bright, the sleepy eyes finally opening
-- `northerner-man/frost-magic` (Nordic ice jarl): feet apart, the rune staff drawn back upright beside him in both gauntlets, frost gathering round its jagged crystal
+- `northerner-man/frost-magic` (Nordic frozen-hall jarl): feet apart, the rune staff drawn back upright beside him in both gauntlets, frost gathering round its jagged crystal
 - `northerner-man/lightning-magic` (Nordic storm-caller): feet apart, the oak staff pulled back upright beside him in both hands, lightning crawling up its copper bands
 - `northerner-man/dark-magic` (Slavic deathless sorcerer): feet apart, the iron box held close at his chest in his left hand, his right hand drawn back by his ear with black frost-smoke gathering into a ball
 - `northerner-man/elemental-magic` (Nordic storm-for-hire): feet apart, the whalebone staff pulled back upright beside him in both fists, the four elements spinning faster round its tip
 - `northerner-man/blood-magic` (Nordic blood-brother): feet apart, the cut left hand drawn back by his ear with the crimson blood rope coiling round his forearm, the curved iron knife at his chest
 - `northerner-man/unorthodox-magic` (Nordic wind-knot fisherman): feet braced wide, the knotted rope pulled taut between both fists at chest height, his fingers working at the second knot, the wind rising round him
-- `northerner-man/fae` (Nordic hidden-folk card cheat): feet apart, one glowing fae card pinched between two fingers and drawn back beside his ear, the wisps circling his wrist
-- `northerner-man/holy` (Nordic dawn-warden): feet apart, the war lantern raised before his chest in his left hand, the flanged mace drawn back upright beside his ear
+- `northerner-man/fae` (Nordic Fossegrim fiddler): feet apart, the fiddle tucked under his chin, the bow drawn back across the strings to its tip, one glowing note gathering on the strings
+- `northerner-man/holy` (Nordic dawn-warden): feet apart, the war lantern lifted beside his head in his left fist with its shutters opening, the flanged mace held low at his side
 - `northerner-man/spirit-nature` (Nordic raven-spirit shaman): feet apart, the raven-skull staff drawn back upright beside him, both spirit ravens gathered screaming on his outstretched left arm
-- `northerner-man/faith` (Slavic silent vow-knight): feet braced wide, the war hammer drawn back upright beside his ear in his right fist, the songbook swinging open on its chain with glowing pages, his mouth opening to sing
+- `northerner-man/faith` (Slavic silent vow-knight): feet braced wide, the war hammer held head-down before his boots in both fists ready to sweep up, the brass icon swinging open on its chain with its saints glowing, his lips moving in prayer
 - `northerner-man/draconic` (Nordic dragon-heart slayer): feet apart, the broad sword drawn back upright beside his head in both hands, the small green dragon spirit coiled round his arm, hissing
-- `northerner-man/animal-companion` (Slavic lynx trapper): feet apart, his right arm drawn back by his ear swinging the snare cord's weighted loop, the knee-high grey lynx crouched low at his boots ready to spring
+- `northerner-man/animal-companion` (Slavic steppe-cat trapper): feet apart, his right arm drawn back by his ear swinging the snare cord's weighted loop, the knee-high steppe cat crouched low at his boots ready to spring
 - `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): feet apart, the nesting doll held before his chest in both hands, twisting it open, pale wisps beginning to stream out
 - `northerner-man/nature` (Slavic hollow-oak hermit): bare feet apart, the oak staff drawn back upright beside him in both hands, green light gathering in its leaves
 - `northerner-man/athletics` (Nordic lifting-stone champion): bare feet wide, the huge lifting stone raised up beside his head in both hands, ready to heave
-- `northerner-man/mining` (Slavic salt-mine veteran): feet apart, the short salt pick drawn back beside his ear in both hands, the brass lamp at his belt
+- `northerner-man/mining` (Slavic salt-mine veteran): weight back on his left boot, his right knee drawn up for a kick, the salt pick held low in his right fist, the brass lamp at his belt
 - `northerner-man/cooking` (Slavic feast-table cook): feet apart, the steaming pot hugged at his belly, the huge ladle drawn back beside his ear brimming with hot broth
 - `northerner-man/crafting` (Nordic ski-maker): feet apart, the birch ski gripped in both hands and drawn back upright across his chest, the drawknife tucked in his tool belt
-- `northerner-man/tailoring` (Slavic court-fashion tailor): feet apart, the long shears snapped open beside his ear, the tape measure trailing from his other hand
-- `northerner-man/survival` (Nordic winter trapper): feet apart, a loop of snare wire swung beside his head in his right hand, the long hunting knife in his left fist
+- `northerner-man/tailoring` (Slavic button-string tailor): feet apart, the string of buttons swung back upright beside him in his left fist, the long shears held closed before his chest in his right
+- `northerner-man/survival` (Nordic winter trapper): feet set wide, his right mittened palm drawn back open beside his shoulder, the long hunting knife low in his left fist
 - `northerner-man/artistry` (Nordic flyting skald): feet apart, the lyre raised before his chest, the fingers of his right hand drawn back to strike the strings, the mouth open to sing
-- `northerner-man/negotiation` (Slavic fur-fair trader): feet apart, one fistful of gold coins drawn from the heavy purse and pulled back beside his ear, the sable pelt over his other arm
-- `northerner-man/leadership` (Slavic hussar colonel): feet apart, the cavalry sabre drawn back upright beside his head, the chin up, mid-shout
+- `northerner-man/negotiation` (Slavic samovar tea trader): feet apart, the small brass samovar swung back beside his hip in both hands, steam hissing from its little chimney
+- `northerner-man/leadership` (Slavic silver-service hussar): weight on his left boot, his body wound round to the left, the curved sabre drawn across his chest to his left side, unruffled
 - `northerner-man/intimidation` (Nordic smiling raid-chief): feet apart, the bearded axe drawn back upright beside his ear, the trophy chain wrapped round his other fist
 - `northerner-man/lore` (Nordic rune-master): feet apart, one rune-stone pinched between two fingers and drawn back beside his ear glowing, the chisel in his other hand
 - `northerner-man/smithing` (Slavic bell-and-blade smith): feet apart, the forge hammer drawn back upright beside his ear, the tongs holding the glowing blade before him
 - `northerner-man/roguery` (Slavic silk-prince con man): feet apart, the forged seal flicked up beside his head from his left thumb as a distraction, the hooked knife drawn back in his right hand
 - `northerner-man/animal-handling` (Nordic midwinter musher): feet apart, the sled-dog whip drawn back beside his ear jingling, the waist-high sled dog crouched at his boots with its ears forward
 - `northerner-man/doctor` (Slavic taiga ginseng healer): feet apart, the digger's staff drawn back upright beside him in both hands, the antler pick angled forward, the root case at his hip
-- `northerner-man/alchemy` (Slavic caravan-spirit distiller): feet apart, one spice vial drawn back beside his ear, the copper still-flask cradled in his other arm
+- `northerner-man/alchemy` (Slavic caravan-spirit distiller): feet apart, a fistful of red pepper spice held open on his palm before his lips, cheeks filled with breath, the copper still-flask cradled in his other arm
 - `northerner-man/beast-form` (Nordic bear-shirt berserker): bare feet set wide, mid-change into the bear-beast: brown fur surging up his arms, long black claws grown from his fingers, the painted claw marks glowing, one clawed hand drawn back by his ear
 
 ### northerner-woman
 
 - `northerner-woman/two-handed-heavy` (Slavic bogatyr maiden): feet planted wide, the mace pulled back close along her right side in both hands, the flanged head up by her ear and the haft angled down across her body
 - `northerner-woman/two-handed-graceful` (Nordic nodachi wanderer): feet set apart and knees soft, the nodachi drawn back upright beside her right cheek in both hands, the long blade pointing up, eyes still half-lidded
-- `northerner-woman/polearm` (Slavic streltsy bardiche guard): feet a stride apart, the bardiche drawn back upright across her body in both hands, the crescent blade beside her head
+- `northerner-woman/polearm` (Slavic streltsy camp-cook): feet a stride apart, the bardiche drawn back upright across her body in both hands, the crescent blade beside her head
 - `northerner-woman/weapon-and-shield` (Nordic shield-wall maiden): left foot forward behind the round shield, the bearded axe drawn up beside her right ear, her mouth open in a shout
 - `northerner-woman/dual-wield` (Slavic twin-shashka cossack): feet apart, both shashka sabres drawn back crossed before her chest, the blades up beside her face
 - `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): feet apart, the Viking sword drawn up beside her right cheek in both hands, the point up, teeth gritted
@@ -1322,44 +1322,44 @@
 - `northerner-woman/fire-magic` (Slavic firebird sorceress): feet apart, the firebird feather drawn back beside her right cheek, a ball of flame gathering on its tip
 - `northerner-woman/frost-magic` (Slavic frost countess): feet set apart, the crystal staff held upright before her in her left hand, her right hand drawn back to her cheek gathering a ball of swirling frost, eyes narrowed
 - `northerner-woman/lightning-magic` (Nordic storm-seeress): barefoot with her feet apart, the silver staff drawn back upright beside her, its tip crackling, her free hand lifted to shoulder height
-- `northerner-woman/dark-magic` (Slavic rusalka witch): barefoot with her feet apart, the black-water orb drawn back beside her cheek, black water swirling round her arm
+- `northerner-woman/dark-magic` (Slavic dancing rusalka): barefoot with her feet apart, the black-water orb drawn back beside her cheek, black water swirling up round her arm, a sly grin
 - `northerner-woman/elemental-magic` (Nordic aurora sorceress): feet apart, both hands drawn together at her chest, the four small lights spinning fast between them
 - `northerner-woman/blood-magic` (Nordic blood-ice witch): feet apart, the bone knife drawn back beside her cheek, red ice spikes forming along her left forearm
 - `northerner-woman/unorthodox-magic` (Slavic matryoshka witch): feet apart, twisting the nesting doll open at chest height in both hands, a glow leaking from its seam
 - `northerner-woman/fae` (Nordic huldra-kissed milkmaid): barefoot with her feet apart, the birch switch drawn back beside her right ear, the milking pail hanging at her hip
 - `northerner-woman/holy` (Nordic cairn-raising paladin): feet staggered, the warhammer drawn back beside her right ear, the small round shield forward
-- `northerner-woman/spirit-nature` (Slavic arctic-fox shaman): feet apart, the staff drawn back upright, its bones rattling, the knee-high fox spirit crouched at her boots ready to spring
+- `northerner-woman/spirit-nature` (Slavic ermine-spirit shaman): feet apart, the bone-hung staff shaken upright toward the right, its bones rattling, the small ermine spirit crouched at her boots ready to dart
 - `northerner-woman/faith` (Slavic hearth-vow keeper): feet apart, the hearth-pan drawn back across her body to her left side in both hands, its lid sliding open
 - `northerner-woman/draconic` (Slavic dragon-sabre cuirassier): feet apart, the sabre drawn back upright beside her cheek, the dragon spirit swelling with flame round the blade
-- `northerner-woman/animal-companion` (Slavic borzoi countess): feet apart, the waist-high borzoi crouched low at her boots facing right, her gloved hand lifted beside her cheek about to signal
+- `northerner-woman/animal-companion` (Slavic fox-trainer pickpocket): feet apart, one hand snapped up beside her cheek about to click her fingers, the knee-high red fox crouched low at her boots facing right, haunches raised
 - `northerner-woman/unorthodox-spirit` (Slavic straw-effigy witch): feet apart, the effigy pole drawn back upright beside her, the straw figure's flames flaring
 - `northerner-woman/nature` (Slavic bog-witch herbalist): feet apart, the willow staff drawn back upright, the bog-lantern flaring green, the basket on her arm
 - `northerner-woman/athletics` (Nordic fjord ice-swimmer): barefoot with her feet apart, the wooden ice-pick drawn back beside her ear on its cord
-- `northerner-woman/mining` (Slavic malachite miner): feet apart, the pickaxe drawn back upright beside her head in both hands, the malachite in her belt pouch
+- `northerner-woman/mining` (Slavic malachite miner): feet apart, the pickaxe raised upright before her in both hands, its point aimed at the ground at her front boot, the malachite in her belt pouch
 - `northerner-woman/cooking` (Nordic smokehouse fish-curer): feet apart, the smoked salmon swung back across her body by its cord, the filleting knife held at her hip
 - `northerner-woman/crafting` (Nordic longship shipwright): feet apart, the bearded axe drawn back upright beside her ear in both hands, the auger through her tool belt
-- `northerner-woman/tailoring` (Slavic silk embroideress): feet apart, the shears drawn back open beside her cheek, the embroidery hoop at her hip
+- `northerner-woman/tailoring` (Slavic silk embroideress): feet apart, the embroidery hoop drawn back flat across her body at her left hip for a throw, the shears in her other hand
 - `northerner-woman/survival` (Nordic ice-floe seal hunter): feet apart, the harpoon drawn back upright beside her ear, its barbed point angled forward, the hide line coiled in her other hand
 - `northerner-woman/artistry` (Slavic prima ballerina): risen on both pointes with her feet together, arms drawn in, the silver fan closed against her chest, starting a spin
-- `northerner-woman/negotiation` (Nordic amber merchant): feet apart, one big lump of raw amber drawn back beside her ear, the brass scale in her other hand
+- `northerner-woman/negotiation` (Nordic amber merchant): feet apart, one lump of raw amber held up before her eye toward the right, catching the light, the brass scale in her other hand
 - `northerner-woman/leadership` (Nordic quartermaster-general): feet apart, the sabre drawn and held upright before her face in salute, the baton tucked under her left arm
-- `northerner-woman/intimidation` (Slavic bandit ataman): feet apart, the riding whip drawn back beside her ear with the lash trailing down her back, the curved knife at her belt
+- `northerner-woman/intimidation` (Slavic hard-drinking ataman): feet apart and knees bent, the curved knife drawn and held back low across her body at her left hip, the riding whip tucked in her belt
 - `northerner-woman/lore` (Nordic law-speaker): feet apart, the law-staff drawn back upright across her body in both hands, her eyes squeezed shut
 - `northerner-woman/smithing` (Nordic hoard-smith): feet apart, the smithing hammer drawn up beside her ear, the tongs held forward
 - `northerner-woman/roguery` (Slavic shadow-silk burglar): feet apart, the hooked grapple spinning on a short cord in a small loop beside her, eyes on the right
-- `northerner-woman/animal-handling` (Nordic reindeer herder): feet apart, the lasso's loop swung in a small circle beside her head, the reindeer bell at her belt
+- `northerner-woman/animal-handling` (Nordic reindeer lasso-herder): feet apart, the lasso's loop spinning in a small circle beside her head in her right hand, the reindeer bell at her hip
 - `northerner-woman/doctor` (Slavic bath-house healer): feet apart, the birch twigs drawn back beside her ear dripping, the bucket at her hip
-- `northerner-woman/alchemy` (Nordic woad-dye alchemist): feet apart, one dye vial drawn back beside her ear, the copper alembic in the crook of her other arm
+- `northerner-woman/alchemy` (Nordic woad-dye alchemist): feet apart, the copper alembic swung back across her chest in both hands, bubbling blue, the dye vials on her belt
 - `northerner-woman/beast-form` (Nordic moon-cursed berserker): feet set apart, mid-change into the werewolf: grey fur running up her arms, the claws grown, the eyes gone gold, the morningstar drawn up beside her head
 
 ### southerner-man
 
 - `southerner-man/two-handed-heavy` (Island shark-tooth clubman): feet set wide, both fists on the handle, the shark-tooth club drawn back upright across his body with its toothed head by his left ear, eyes wide with delight
-- `southerner-man/two-handed-graceful` (Indian-style exiled court swordsman): weight on his back foot, the sword drawn back upright beside his right ear in both hands, the curved tip up, eyes narrowed to the right
+- `southerner-man/two-handed-graceful` (Indian-style ascetic swordsman): bare feet apart, his weight sinking onto the back foot, the long sword drawn back upright beside his right cheek in both hands, the eyes half-closed
 - `southerner-man/polearm` (Tribal chief's-heir spearman): feet apart with his weight back, the long spear drawn back upright beside his body in both hands, the leaf-shaped blade angled up by his head
 - `southerner-man/weapon-and-shield` (Desert caravan shieldman): feet apart, the buckler up before his chest, the scimitar drawn back upright beside his right ear
-- `southerner-man/dual-wield` (Desert twin-axe wanderer): feet set apart, both hand axes drawn back crossed in front of his chest, eyes sharpening on the right
-- `southerner-man/single-weapon` (Mediterranean harbour cutlass rake): feet apart, the cutlass drawn back upright across his chest with its blade by his left cheek, a grin
+- `southerner-man/dual-wield` (Desert twin-axe wanderer): feet set apart, one hand axe drawn back upright beside his right ear to throw, the other hand axe held low at his hip, eyes sharpening on the right
+- `southerner-man/single-weapon` (Mediterranean seven-wrecks marine): bare feet wide, the cutlass drawn back upright across his chest with its blade beside his left ear, a narrow squint to the right
 - `southerner-man/unarmed` (Indian-style village wrestling champion): crouched on wide bare feet, both open hands drawn back to his chest, palms out, the two wooden clubs slung on his back, eyes on the right
 - `southerner-man/unorthodox-melee` (Indian-style urumi whip-swordsman): feet apart, the urumi's blades swirled up in a tight coil beside him at head height, the hilt drawn back by his ear
 - `southerner-man/bow` (Desert dune-lying archer): sitting down on the ground with his legs stretched out, an arrow nocked and the long bow drawn halfway, held upright before him, one eye closed
@@ -1374,43 +1374,43 @@
 - `southerner-man/elemental-magic` (Island mixed-up elementalist): feet apart, both hands pulled back to his chest, sea water, wind, fire and sand swirling together between his palms
 - `southerner-man/blood-magic` (Tribal blood-painted war-leader): feet wide, the crimson blood spear drawn back beside his head in his left hand, the bone knife in his right
 - `southerner-man/unorthodox-magic` (Indian-style rope-trick charmer): feet apart, a sharp note on the gourd flute, the hemp rope drawn back beside him like a cobra about to strike
-- `southerner-man/fae` (Mediterranean nymph-courted shepherd): feet apart, the reed pipe raised to his lips, the shepherd's crook held upright in his other hand, fae lights gathering round him
+- `southerner-man/fae` (Mediterranean nymph-courted shepherd): feet apart, the shepherd's crook drawn back upright across his body in both hands, the reed pipe tucked in his armlet, fae lights gathering on its hook
 - `southerner-man/holy` (Desert oasis well-priest): feet apart, the brass ewer held before his chest in both hands, its spout tipped to the right, radiant water welling at its lip
 - `southerner-man/spirit-nature` (Island sea-turtle spirit fisher): feet apart, the fishing spear drawn back upright beside him, the spirit turtle drawing in its head at his hip and glowing brighter
 - `southerner-man/faith` (Tribal oath-drum keeper): feet apart, the oath-drum at his hip, his right palm drawn back beside his head ready to strike it
-- `southerner-man/draconic` (Desert sand-wyrm warlord): feet apart, the curved sword drawn back upright beside his ear, the sand wyrm coiled to strike at his feet
+- `southerner-man/draconic` (Desert sand-wyrm warlord): feet apart, the curved sword raised point-down beside his shoulder ready to stab the ground, the sand wyrm sinking into the sand at his feet
 - `southerner-man/animal-companion` (Tribal hyena runner): feet apart, the throwing stick drawn back beside his ear, the hyena crouched low at his feet with its hackles up
 - `southerner-man/unorthodox-spirit` (Tribal gourd-rattle elder): feet apart, the gourd rattle drawn back beside his ear and shaken hard, pale wisps swirling out of it
 - `southerner-man/nature` (Indian-style spice gardener): feet apart, the small hoe drawn back upright beside his head, the basket of chillies on his hip
-- `southerner-man/athletics` (Island pearl diver): feet apart and knees bent, the diving knife drawn back beside his cheek, the net of pearls at his hip, taking a deep breath
-- `southerner-man/mining` (Tribal ochre-pit digger): feet set wide, the heavy pick drawn back upright beside his head in both fists, the bag of ochre at his hip
+- `southerner-man/athletics` (Island coral-wall builder): bare feet wide, the coral block set down at his feet, the tamping maul drawn back upright beside his head in both hands, a determined grin
+- `southerner-man/mining` (Tribal ochre-pit digger): feet set wide, his bare left shoulder dropped low and turned to the right, the heavy pick held back in his right fist, the bag of ochre at his hip
 - `southerner-man/cooking` (Mediterranean harbour grill cook): feet apart, the grilling fork drawn back upright beside his ear, the rack of fish at his hip
 - `southerner-man/crafting` (Island outrigger-canoe carver): feet apart, the stone adze drawn back beside his head, the canoe prow tucked under his other arm
 - `southerner-man/tailoring` (Indian-style gold-thread weaver): feet apart, the gold thread pulled taut from the spindle between both hands, the bolt of silk under his arm
-- `southerner-man/survival` (Desert night-walking guide): feet apart and weight low, the curved knife drawn and held reverse-grip before his chest
-- `southerner-man/artistry` (Mediterranean tragic cittern-poet): feet apart, the cittern held across his body, his strumming hand drawn back beside his ear over the strings
+- `southerner-man/survival` (Desert night-walking guide): weight low on his left foot, his right felt boot drawn back across behind the left ankle, the curved knife held reverse-grip before his chest
+- `southerner-man/artistry` (Mediterranean glass-cracking tenor): feet apart, drawing a deep breath with his chest swelling, one hand pressed to his ribs, the rolled opera score held upright at his side
 - `southerner-man/negotiation` (Desert caravan merchant-prince): feet apart, the fan of contracts drawn back beside his ear, the gold scale in his other hand
-- `southerner-man/leadership` (Tribal shell-armored war chief): feet wide, the war staff drawn back upright beside him in both fists
-- `southerner-man/intimidation` (Mediterranean press-gang boss): feet wide, the slipknot loop of the tarred rope swung beside his head, the cosh in his other fist
-- `southerner-man/lore` (Island star-path wayfinder): feet apart, the stick chart held up before him, its shells beginning to glow
-- `southerner-man/smithing` (Indian-style crucible-steel smith): feet apart, the forge hammer drawn back beside his ear, the tongs holding the blade before him
+- `southerner-man/leadership` (Tribal shell-armored war chief): feet wide, the war staff drawn back upright beside his ear in his right fist, its head angled forward like a javelin, his left arm pointing to the right
+- `southerner-man/intimidation` (Mediterranean bull-grappler): feet wide, the bullwhip handle raised beside his ear in his right fist, the lash hanging down his back, his left hand spread before him
+- `southerner-man/lore` (Island star-path wayfinder): feet apart, his right arm drawn back low across his body, the stick chart held up glowing in his left hand
+- `southerner-man/smithing` (Indian-style crucible-steel smith): feet apart, the tongs raised upright before his chest with the glowing watered-steel blade pointing down, the forge hammer at his side
 - `southerner-man/roguery` (Desert bazaar breakfast thief): crouched on the balls of his feet, the stolen apple drawn back beside his ear, the curved little knife in his other hand
 - `southerner-man/animal-handling` (Indian-style snake charmer): feet apart, the gourd flute at his lips, the cobra drawn back out of the basket on his hip with its hood flared
-- `southerner-man/doctor` (Mediterranean gentle arrow-puller): feet apart, the roll of bandages drawn back beside his ear like a ball, the arrow forceps in his other hand
-- `southerner-man/alchemy` (Mediterranean seductive perfumer): feet apart, the cut-glass flask drawn back beside his cheek, its glowing scent swirling
-- `southerner-man/beast-form` (Island shark-blooded fisherman): feet set wide, mid-change into the shark-beast: grey sharkskin spreading up his arms, fins splitting from his forearms, rows of teeth showing, the coil of fishing line wound round his left wrist, his right hand drawn back
+- `southerner-man/doctor` (Mediterranean gentle arrow-puller): feet apart, his huge right palm drawn back open beside his shoulder, the roll of bandages and the arrow forceps tucked under his left arm
+- `southerner-man/alchemy` (Mediterranean olive-oil alchemist): feet apart, the clay jug drawn back upright beside his shoulder in both hands, golden oil sloshing at its lip
+- `southerner-man/beast-form` (Island shark-guardian fisherman): feet set wide, mid-change into the shark-beast: grey sharkskin spreading up his arms, fins splitting from his forearms, rows of teeth showing, the coil of fishing line wound round his left wrist, his right hand drawn back
 
 ### southerner-woman
 
 - `southerner-woman/two-handed-heavy` (Island earth-oven keeper): bare feet set wide, the huge club drawn back upright beside her right cheek in both hands, its paddle head by her ear, the sleepy eyes snapped open
 - `southerner-woman/two-handed-graceful` (Desert great-scimitar dancer): feet set apart on her toes, hips turned, the great-scimitar drawn back upright across her body in both hands, its point up beside her face
 - `southerner-woman/polearm` (Tribal lion-spear huntress): feet set apart and knees bent, the long spear drawn back close along her right side in both hands, the broad blade angled forward at shoulder height
-- `southerner-woman/weapon-and-shield` (Indian-style talwar queen): feet set apart, the dhal shield raised before her chest, the talwar drawn back upright beside her right ear
+- `southerner-woman/weapon-and-shield` (Indian-style talwar queen): feet set apart, the dhal shield raised before her chest, the talwar drawn down across her body to her left hip, edge up, eyes to the right
 - `southerner-woman/dual-wield` (Indian-style twin-kukri mercenary): boots set apart and knees bent, both kukris crossed before her chest, the curved blades turned outward
 - `southerner-woman/single-weapon` (Mediterranean torera): side-on with her feet together in her slippers, the red muleta drawn in across her body in her left hand, the estoque drawn back upright beside her cheek, point up
 - `southerner-woman/unarmed` (Indian-style kalari fighter): rising onto one bare foot, the kicking knee drawn up to her chest, both open hands up before her face in a guard
 - `southerner-woman/unorthodox-melee` (Desert tiger-claw bride): crouched forward on her bare feet, both ringed hands drawn back to her chest with the steel claws spread, the smile widening
-- `southerner-woman/bow` (Mediterranean island archer): side-on with her feet apart, the horn bow raised before her with a red-fletched arrow drawn halfway back to her chin
+- `southerner-woman/bow` (Mediterranean harbour cat-archer): side-on with her feet apart, the horn bow raised before her with a red-fletched arrow drawn halfway back to her chin
 - `southerner-woman/crossbow` (Desert caravan-guard arbalester): kneeling on one knee, the heavy arbalest stood upright before her on its stirrup, winding the crank winch round at chest height
 - `southerner-woman/throwing` (Island club-throwing champion): side-on with her bare feet apart, one throwing club drawn back beside her right ear, the free arm pointing ahead at the right
 - `southerner-woman/firearm` (Desert jezail sniper): kneeling on one knee, the jezail raised at a steep slant across her body in both hands, the curved stock at her cheek, the eyes narrowing
@@ -1432,15 +1432,15 @@
 - `southerner-woman/nature` (Indian-style mango-orchard keeper): bare feet apart, the bamboo pole drawn back upright beside her in both hands with one mango cupped in its net, the basket at her hip
 - `southerner-woman/athletics` (Island wave-rider): bare feet set apart, the surfboard gripped upright in both hands and drawn back across her body, its tip by her shoulder
 - `southerner-woman/mining` (Desert salt-flat miner): feet planted wide, the axe raised in her right hand beside her head, the long iron bar upright in her left
-- `southerner-woman/cooking` (Mediterranean paella cook): feet planted, the paella pan held upright at her left side, the long wooden spoon drawn back beside her head loaded with hot rice
+- `southerner-woman/cooking` (Mediterranean paella cook): feet planted, the huge paella pan pulled in face-out against her chest in both hands, the long wooden spoon gripped along one handle, her shoulder set
 - `southerner-woman/crafting` (Tribal beadworker): feet set apart, the half-strung bead collar wound round her left fist, its loose end drawn back beside her ear
 - `southerner-woman/tailoring` (Indian-style block-printer): feet apart, the bolt under her left arm, the carved print block drawn back beside her cheek in her right hand, its face wet with red dye
-- `southerner-woman/survival` (Tribal jungle tracker): bare feet set apart, the machete drawn back across her body with its blade by her left shoulder
+- `southerner-woman/survival` (Tribal jungle tracker): bare feet set apart, the long machete raised upright beside her head in her right hand, her left arm out for balance
 - `southerner-woman/artistry` (Mediterranean lusty flamenco dancer): feet apart and back arched, the folding fan snapped shut and drawn back beside her ear, the castanets clicking in her other hand
 - `southerner-woman/negotiation` (Mediterranean fur-trade factor): boots set apart, the fur sample book snapped shut and drawn back upright beside her shoulder in both hands
-- `southerner-woman/leadership` (Island war-canoe captain): bare feet set wide, the steering paddle drawn back upright across her body in both hands, its blade beside her head
+- `southerner-woman/leadership` (Island paddle-race captain): bare feet set wide, the steering paddle drawn back upright across her body in both hands, its blade beside her head
 - `southerner-woman/intimidation` (Indian-style riot-breaker guard-captain): feet set apart, the curved sword drawn and raised upright beside her right ear, the baton in her left hand at her chest
-- `southerner-woman/lore` (Mediterranean map-maker): boots set apart, one tightly rolled sea chart drawn back upright beside her ear, the other charts under her left arm
+- `southerner-woman/lore` (Mediterranean relic curator): boots set apart, the brass magnifying glass swung in a tight loop beside her head on its chain, the paper tags in her left hand
 - `southerner-woman/smithing` (Indian-style goldsmith): feet apart, the small jeweller's hammer drawn back beside her ear, the glowing gold bangle held out in the tongs before her chest
 - `southerner-woman/roguery` (Tribal counting-house burglar): crouched on her boots, the short blade drawn back across her chest in a reverse grip, the grappling hook swinging from her other hand
 - `southerner-woman/animal-handling` (Island seabird trainer): bare feet apart, her gloved arm drawn back beside her head, the frigatebird crouched on it ready to launch, the basket of fish at her hip
@@ -1450,11 +1450,11 @@
 
 ### westerner-man
 
-- `westerner-man/two-handed-heavy` (European maul giant): feet set wide and knees bent, the maul angled down across his body in both hands, its iron head by his left knee, a sorry wince
-- `westerner-man/two-handed-graceful` (European zweihander master): feet set a stride apart, the zweihander drawn up in both hands into a high guard beside his right ear, the wavy blade upright behind his head, perfectly calm
+- `westerner-man/two-handed-heavy` (European champion-breaker): feet set wide and knees bent, the maul gripped upright in both fists beside his right cheek, its iron head level with the top of his head, the jaw set
+- `westerner-man/two-handed-graceful` (European zweihander gambler): bare feet set a stride apart, the zweihander drawn up in both hands into a high guard beside his right ear, the wavy blade upright behind his head, a gambler's grin
 - `westerner-man/polearm` (European landsknecht halberdier): feet set wide, the halberd drawn back upright in both fists, its axe blade raised beside his head, gritting his teeth through the headache
 - `westerner-man/weapon-and-shield` (European rodelero sergeant): feet apart, the rondache held forward, the broad sword drawn back upright beside his right ear
-- `westerner-man/dual-wield` (European falchion turncoat): feet set wide, the falchion drawn up across his chest with its broad blade beside his left ear, the parrying dagger held low and forward
+- `westerner-man/dual-wield` (European orc-raised foundling): feet set wide, the falchion drawn up across his chest with its broad blade beside his left ear, the orc knife held low and forward
 - `westerner-man/single-weapon` (European rose duelist): feet apart, the slender sword drawn back upright beside his right cheek, the pale-gold tassel swinging, the red rose in his sash, a wink
 - `westerner-man/unarmed` (Roman pankration champion): bare feet set wide, crouched low, both thonged hands reaching forward at waist height to grab, the heavy lids lifted
 - `westerner-man/unorthodox-melee` (Roman retiarius net-fighter): feet set wide, the bronze trident drawn back upright beside his head in his right hand, the weighted net bunched at his left hip, a wink
@@ -1469,31 +1469,31 @@
 - `westerner-man/dark-magic` (European shadow prince): feet apart, the ringed right hand drawn across to his left shoulder, the black shadow tendrils gathering into a whip round his wrist
 - `westerner-man/elemental-magic` (Roman four-roots philosopher-mage): feet planted wide, the quarterstaff drawn back upright beside his head in both hands, fire, ice, stone and lightning swirling into a ball at its cap
 - `westerner-man/blood-magic` (European blood rake): feet apart, the cut palm raised beside his face with blood ribbons coiling round the wrist, the silver knife held reversed at his chest
-- `westerner-man/unorthodox-magic` (European tattoo warlock): feet wide, his right arm drawn back across his chest with the fist clenched, a black ink blade sliding out of the tattoos along his forearm
-- `westerner-man/fae` (European changeling courtier): feet apart, the hawthorn wand drawn back beside his cheek, will-o'-wisps gathering at its tip
+- `westerner-man/unorthodox-magic` (European chalk-door convict): feet set wide, the chalk drawn back across his chest in his right hand, a glowing chalk outline of a hound half-drawn in the air beside him
+- `westerner-man/fae` (European fae-court foundling): feet set apart, the hawthorn wand drawn back upright beside his ear, a swirl of silver moths gathering round its tip
 - `westerner-man/holy` (Roman bronze-cuirass healer): feet apart, the sun-headed mace drawn back beside his right ear with golden light gathering on its head, the sun shield held forward
 - `westerner-man/spirit-nature` (European hare-haunted hedge druid): feet apart, the yew staff drawn back upright beside his head, the glowing spirit hare crouched at his heel with its ears flat, ready to spring
-- `westerner-man/faith` (Roman eternal-flame keeper): feet apart, the bronze lamp drawn back beside his head with its flame swelling into a ball of fire, the staff held forward in his other hand
-- `westerner-man/draconic` (Roman dragon-blood prince): feet apart, the longsword drawn back upright beside his head, the green dragon spirit coiling up round the blade, its jaws opening
+- `westerner-man/faith` (Roman sacred-chicken keeper): feet set apart, the augur's staff drawn back upright beside his head in his right hand, its curled tip glowing gold, the white hen tucked under his left arm
+- `westerner-man/draconic` (Roman dragon-blood prince): feet set apart, the longsword drawn back upright beside his head in both hands, dragonfire flaring along the blade
 - `westerner-man/animal-companion` (European kennelmaster): feet apart and crouched forward, one arm thrust out pointing right, the big war-hound crouched at his boot and straining to go
-- `westerner-man/unorthodox-spirit` (European bone-casting gravedigger): feet wide, the knucklebones shaken in his cupped left hand beside his ear, the grave spade upright in his right
+- `westerner-man/unorthodox-spirit` (European knocker-friend tin miner): feet set wide, the pick drawn up upright beside his right ear in both hands, the two knocker spirits at his boots raising their tiny hammers
 - `westerner-man/nature` (Roman vineyard keeper): feet apart, one bunch of dark grapes pulled from the basket on his hip and drawn back beside his ear
 - `westerner-man/athletics` (European caber-tossing logger): feet planted wide and knees bent, the pine caber hugged upright to his chest in both arms, about to heave
 - `westerner-man/mining` (European mine blaster): feet apart, the small powder keg drawn back beside his head in his right hand with its fuse sputtering, the lantern swinging on his belt
-- `westerner-man/cooking` (European mess-sergeant cook): feet apart, the long iron ladle drawn back beside his head brimming with hot stew, the meat cleaver in his other fist
+- `westerner-man/cooking` (European mess-sergeant cook): feet apart, the meat cleaver raised beside his right ear and the long iron ladle drawn back low across his body in his left fist, crossed ready to scissor
 - `westerner-man/crafting` (European siege artificer): feet apart, the brass siege-engine model held out on his left palm with its little throwing arm cranked back, the hammer in his right fist
-- `westerner-man/tailoring` (European silk-haori couturier): feet apart, the right hand plucking a fistful of pins from the pincushion on his left wrist, the long shears in his left hand
-- `westerner-man/survival` (European woodsman guide): feet apart and knees bent, the hatchet drawn across his chest to his left shoulder, the bedroll on his back
+- `westerner-man/tailoring` (European silk-haori couturier): feet apart, the long shears held open low across his body at his left hip, the pincushion on his wrist
+- `westerner-man/survival` (European truffle forager): feet set apart, the hatchet drawn back upright beside his head, the wicker basket clutched at his hip
 - `westerner-man/artistry` (European troupe ringmaster): feet wide, the whip drawn back with its lash coiling beside his head, the other arm out for balance
 - `westerner-man/negotiation` (European dowry matchmaker): feet apart, the stiletto dagger sliding from his wide sleeve into his right hand, the ledger under his left arm
-- `westerner-man/leadership` (Roman trireme captain): feet apart, the gladius drawn back at his hip, his left hand forward, the stroke mallet in his sash
-- `westerner-man/intimidation` (European chain bruiser): feet apart, the brass-knuckled right fist drawn back beside his cheek, the iron chain hanging from his left fist
-- `westerner-man/lore` (Roman library giant): feet apart, the huge tome held shut at his chest in both hands, a deep breath drawn in, the shoulders rising
-- `westerner-man/smithing` (Roman helmet-maker): feet apart, the raising hammer drawn back beside his ear, the iron helmet under his left arm
+- `westerner-man/leadership` (Roman trireme captain): feet apart, the heavy wooden stroke mallet raised upright beside his head, the gladius at his hip
+- `westerner-man/intimidation` (European cashiered drill sergeant): feet set wide, the iron chain drawn back beside his head in his right fist, the rattan cane tucked under his left arm
+- `westerner-man/lore` (Roman library giant): feet apart, the huge tome held open wide between both hands at his chest, a deep breath drawn in, the shoulders rising
+- `westerner-man/smithing` (Roman helmet-maker): feet apart, the iron helmet drawn back across his chest on his gloved left fist, the raising hammer held at his right side
 - `westerner-man/roguery` (European tower-climbing burglar): crouched on his feet, the weight drawn back onto his rear foot, the silver dagger held reversed at his chest, the front knee lifting
 - `westerner-man/animal-handling` (Roman circus stable hand): feet apart and head lowered, the long driver's whip clenched in his fist, the shoulders hunched forward like a horse at the start
-- `westerner-man/doctor` (Roman eye-salve doctor): feet apart, his right hand drawn back by his ear with three salve sticks pinched to throw, the box under his left arm, the probe in his belt
-- `westerner-man/alchemy` (European reckless alchemist): feet apart, the smoking brass flask raised beside his ear, its cork popping, his cheeks puffed to take a swig
+- `westerner-man/doctor` (Roman eye-salve doctor): feet apart, a pinch of yellow salve powder tipped onto his open right palm held by his chin, the box under his left arm, the probe in his belt
+- `westerner-man/alchemy` (European ale-and-cure brewer): feet set wide, the copper tankard drawn back beside his head, its foaming enchanted ale fizzing gold
 - `westerner-man/beast-form` (European gothic gargoyle count): feet set apart, mid-change into the gargoyle-beast: grey stone cracking over his arms and face, small stone wings half-unfolded close at his back, the slim longsword drawn back upright beside his head
 
 ### westerner-woman
@@ -1504,52 +1504,52 @@
 - `westerner-woman/weapon-and-shield` (European rose knight): feet set apart, the rose shield tucked in at her chest, the arming sword drawn back upright beside her right cheek, eyes narrowed
 - `westerner-woman/dual-wield` (European masked-ball rapier courtesan): feet set apart, the rapier drawn back upright beside her cheek, the main-gauche held forward low at her waist, eyes narrowed behind the mask
 - `westerner-woman/single-weapon` (European fencing-school duelist): feet set apart, the sabre drawn back upright beside her cheek, humming with her eyes half-closed
-- `westerner-woman/unarmed` (Roman vigiles night-watch brawler): feet set, sinking low, both hands reaching forward open at waist height to grab, the lantern at her belt
-- `westerner-woman/unorthodox-melee` (European anchor corsair): feet set wide, the anchor hauled up close beside her chest on a short length of chain, the rest of the chain wound round her forearm, a wide grin
+- `westerner-woman/unarmed` (Roman vigiles night-watch brawler): feet set, sinking low on her bent left leg, her right leg drawn in close, both bracered fists up at her chest, the lantern at her belt
+- `westerner-woman/unorthodox-melee` (European circus strongwoman): feet set wide, the iron barbell drawn back upright at her right side in both hands, its top weight beside her ear, grinning
 - `westerner-woman/bow` (European fairground archery hustler): feet set side-on, an arrow nocked, the short bow upright before her and the string drawn to her chin
 - `westerner-woman/crossbow` (Roman gastraphetes engineer): feet set apart, the gastraphetes lifted at a steep upward angle with its stock braced against her waist, sighting along it to the right
 - `westerner-woman/throwing` (European grenadier): feet set apart, the lit grenade drawn back by her ear in her right hand, the fuse sparking, her left arm pointed right, her face suddenly calm
 - `westerner-woman/firearm` (European marine lieutenant): feet set apart, the musket drawn back upright across her body in both hands, the bayonet beside her face, eyes narrowed to the right
 - `westerner-woman/unorthodox-ranged` (Roman burning-mirror savant): feet set apart, the burning-mirror tilted up beside her head, catching a bright glint of sunlight, one eye squinting along its rim to the right
-- `westerner-woman/fire-magic` (Roman volcano-born pyromancer): feet set apart, the staff lifted upright at her side in both hands, ready to strike its butt down, the fire ball flaring, the eyes blazing
+- `westerner-woman/fire-magic` (Roman Greek-fire keeper): feet set apart, the siphon-staff drawn back upright against her body in both hands, its pump handle pulled, a bead of sea-fire glowing in the dragon-head nozzle
 - `westerner-woman/frost-magic` (European canal-skater witch): feet set apart on her skate blades, the frost wand drawn back across her chest, snowflakes gathering at its crystal tip
 - `westerner-woman/lightning-magic` (European galvanist): feet set apart, both Leyden jars pulled close together at her chest, a ball of crackling light swelling between them
 - `westerner-woman/dark-magic` (European grave-bell necromancer): feet set apart, the grave bell lifted beside her face, about to toll, shadows pooling round her boots
 - `westerner-woman/elemental-magic` (European tower magus): feet set apart, both hands drawn in to her chest, the four orbs spinning faster into a tight glowing ring between her palms
-- `westerner-woman/blood-magic` (European blood countess): feet set apart, the cut palm drawn back across her chest, the thorned blood whips coiling tight round her forearm, the silver dagger in her other hand
-- `westerner-woman/unorthodox-magic` (European card seer): feet set apart, one glowing card pinched between two fingers and drawn back by her ear, the rest of the cards fanned in her other hand
+- `westerner-woman/blood-magic` (European moon-bath countess): feet set apart, the silver dagger drawn across her palm at her chest, the blood rising into a thorned whip coiled behind her arm
+- `westerner-woman/unorthodox-magic` (European laundry witch): feet set apart, the wicker basket on her hip, her right hand drawn back beside her face, one white sheet rising off the basket and coiling round her arm
 - `westerner-woman/fae` (European wisp-lantern smuggler): feet apart, the lantern swung back across her body, its little door opening, the wisp straining out
-- `westerner-woman/holy` (Roman sun-priestess): feet set apart, the sun staff raised upright before her in both hands, its head gathering a blinding glow
+- `westerner-woman/holy` (Roman sun-priestess): feet set apart, the sun staff upright in her left hand, two fingertips of her right hand pressed to her lips, a golden glow gathering at them
 - `westerner-woman/spirit-nature` (European swan-spirit lake witch): feet apart, the hazel staff drawn back upright beside her, the swan spirit at her feet rearing back its long neck
-- `westerner-woman/faith` (European witch-hunter): feet set apart, the chained brazier hauled up beside her chest on a short chain, the ledger clutched to her chest, eyes narrowed
+- `westerner-woman/faith` (European witch-hunter): feet set apart, the silver-bound ledger held open before her chest in her left hand, her right hand drawn back across it, the chained brazier hanging from her right wrist, eyes narrowed
 - `westerner-woman/draconic` (Roman draco-standard bearer): feet set apart, the draco standard drawn back upright beside her in both hands, its red cloth tail filling with wind, the bronze jaws glowing, the short sword at her hip
-- `westerner-woman/animal-companion` (European menagerie wolf-tamer): crouched with her feet apart, one arm pointed to the right, the grey wolf crouched low at her boots with its hackles up, ready to spring
-- `westerner-woman/unorthodox-spirit` (European puppeteer): feet set apart, both hands drawn back at her chest with the glowing strings pulled taut, the marionette crouched at her feet ready to spring
+- `westerner-woman/animal-companion` (European menagerie wolf-tamer): standing with her feet apart, both arms swept down and back ready to fling up, the grey wolf crouched low at her boots, ready to spring
+- `westerner-woman/unorthodox-spirit` (European ghost-seamstress): feet set apart, the silver needle drawn back beside her ear, three small ghost-wisps gathering off the cloak's patches round her arm
 - `westerner-woman/nature` (Roman hillside beekeeper): feet set apart, the bee-smoker pumped at her chest, a dark swarm of bees gathering round the honeycomb frame held up at her side
 - `westerner-woman/athletics` (European vaulting scout): feet set apart, the pike shaft drawn back upright across her body in both hands, her weight sunk on the back leg
-- `westerner-woman/mining` (Roman marble quarrier): feet set apart, the iron chisel drawn back by her ear for a throw, the stonecutter's pick hanging from her other fist
+- `westerner-woman/mining` (Roman dreaming quarrier): feet set wide, the pick drawn up upright beside her head in both hands, the chisel in her apron, the lips moving in an apology
 - `westerner-woman/cooking` (European lusty camp cook): feet set apart, the warm pie drawn back in her right hand for a throw, the wooden spoon in her left pointing right
-- `westerner-woman/crafting` (European clockwork tinkerer): feet set apart, the hammer drawn back upright beside her cheek, the clockwork beetle clinging to its head, the wrench in her harness
-- `westerner-woman/tailoring` (European lace-maker): feet apart, a fistful of bobbins drawn back on their threads beside her hip, the lace pillow in her other arm
+- `westerner-woman/crafting` (European clockwork tinkerer): bent low over her front boot, the clockwork beetle held down by her front toe with its key wound tight, the hammer upright in her right hand, the wrench in her harness
+- `westerner-woman/tailoring` (European lace-charm maker): feet set apart, the lace pillow on her hip, her right hand drawn back beside her ear, a dozen wooden bobbins lifting off the pillow on their threads
 - `westerner-woman/survival` (European alpine guide): feet set apart, the ice axe drawn back upright beside her head, the walking staff braced in her other hand
-- `westerner-woman/artistry` (European tavern siren): feet set apart, the lute held at her chest, drawing a deep breath with the eyes closed, the chest raised
-- `westerner-woman/negotiation` (European silk-road heiress): feet set apart, the heavy coin purse swung up beside her chest on its cord, the ledger tucked under her other arm
-- `westerner-woman/leadership` (Roman legate in orc iron): feet set apart, the gladius drawn back point-forward at her hip ready to thrust, the war horn at her other hip, teeth bared
-- `westerner-woman/intimidation` (Roman arena lanista): feet set apart, the whip drawn back upright with its lash coiled at her wrist, the token clenched in her other fist
-- `westerner-woman/lore` (Roman shorthand secretary): feet apart, the stylus drawn back beside her ear like a dart, the wax tablet in her other hand
-- `westerner-woman/smithing` (Roman bronze-caster): feet set apart, the ladle drawn back upright beside her head in both hands, glowing bronze sloshing in its bowl, the tongs and the statue at her apron
+- `westerner-woman/artistry` (European bawdy comedienne): feet set apart, the tambourine drawn back beside her ear in her right hand, its brass jingles flashing
+- `westerner-woman/negotiation` (European silk-road heiress): weight on her back foot, her front knee drawn up with the slit skirt parting over the emerald shorts, the ledger hugged under one arm, the heavy coin purse swinging from that wrist
+- `westerner-woman/leadership` (Roman legate in orc iron): feet set apart, her left spiked pauldron turned forward to the right and her shoulder dropped, the gladius held back low at her hip, the war horn at her side, teeth bared
+- `westerner-woman/intimidation` (Roman arena lanista): feet set apart, the brass arena token balanced on her curled thumb at chest height, the long whip coiled in her other hand
+- `westerner-woman/lore` (Roman shorthand secretary): feet apart, the folded wax tablet raised upright beside her head by one edge, the bronze stylus in her other hand
+- `westerner-woman/smithing` (Roman flattering bronze-caster): feet set apart, the ladle drawn back upright beside her head, its bowl glowing with molten bronze, the tongs at her hip
 - `westerner-woman/roguery` (Roman villa forger): feet set apart, the stiletto slipped from her sleeve into her right hand reversed at her waist, the rolled deed held up in her other hand
-- `westerner-woman/animal-handling` (European goatherd): feet set apart, the crook drawn back upright across her body in both hands with the hook beside her head, the bone whistle at her throat
-- `westerner-woman/doctor` (Roman siege surgeon): feet set apart, one bronze scalpel drawn from the tool roll and held back by her ear, the satchel at her hip
-- `westerner-woman/alchemy` (European blast-proof alchemist): feet set apart, the bubbling flask drawn back by her ear for a throw, the brass funnel in her other hand
-- `westerner-woman/beast-form` (European nightwing duchess): the change into the night beast under way: crouched on bent knees, the cane gripped across her body, wide leathery wings unfurling from her bare back, her nails lengthening into hooked claws, the dark-red eyes glowing
+- `westerner-woman/animal-handling` (European goatherd): feet set apart, the crook upright in her left hand, the bone whistle raised to her lips in her right, cheeks puffed with a deep breath
+- `westerner-woman/doctor` (Roman siege surgeon): feet set apart, one small round-bladed bronze saw drawn from the tool roll and held back across her chest, the satchel at her hip
+- `westerner-woman/alchemy` (European orc-warband salve-brewer): feet set apart, one bubbling flask drawn back beside her head to throw, the clay salve pot on her hip
+- `westerner-woman/beast-form` (European night-opera diva): as the bat-winged night beast in her stretched gown, crouched on its clawed feet, the cane hooked on one clawed wrist, the leathery wings drawn in tight, its jaws opening on a rising note
 
 ## attack
 
 ### easterner-man
 
 - `easterner-man/two-handed-heavy` (Japanese kanabo float-bearer): a huge downward smash to the right, the kanabo brought down from above his head in both fists, its studded head pounding the ground at full reach, a burst of dust
-- `easterner-man/two-handed-graceful` (Japanese nodachi ronin): stepping in from the left in a long lunge, the nodachi cutting a long level sweep to the right in both hands, the long blade ending inside the box, a white streak trailing it
+- `easterner-man/two-handed-graceful` (Japanese nodachi ronin): a long low lunge to the right, the nodachi drawn from its black scabbard in one rising diagonal cut at full reach, the empty scabbard pulled back in his left hand, a white streak ending inside the box
 - `easterner-man/polearm` (Chinese guandao sworn general): a great sweeping crescent cut to the right at chest height, the guandao swung round in both hands at full reach, the red cloak flaring behind him
 - `easterner-man/weapon-and-shield` (Korean tiger-shield gate guard): a lazy-looking backhand cut to the right off a quick sidestep, the curved sabre swept out level at full reach, the tiger shield tucked against his chest
 - `easterner-man/dual-wield` (Chinese butterfly-sword smuggler): a whirling double slash to the right, spinning in on his front foot, both butterfly swords slicing out at full reach, a spray of seed shells trailing behind
@@ -1566,30 +1566,30 @@
 - `easterner-man/lightning-magic` (Korean thunder-step dancer): a lightning dash to the right, his body a violet blur from the left, the ribboned staff thrust out at full reach with a jagged bolt racing just ahead of its tip
 - `easterner-man/dark-magic` (Japanese death-poem shadowcaster): standing on the left, the scroll whipped open to the right, its written lines tearing off the page as a volley of black shadow characters flying out to full reach
 - `easterner-man/elemental-magic` (Chinese five-phase master): standing on the left, the gourd-topped staff thrust out to the right, the five orbs firing out in turn: water, wood, fire, metal and earth, each bursting at the end
-- `easterner-man/blood-magic` (Korean palace blood-physician): standing on the left, one blood vial uncorked in his left hand, his right arm flicked out to the right, a fine spray of hardened blood needles flying out to full reach
+- `easterner-man/blood-magic` (Korean faint-hearted blood-physician): standing on the left with his feet apart, his cut left palm thrust out to the right, a stream of crimson blood needles shooting out level to full reach, the silver lancet in his other hand, eyes screwed shut
 - `easterner-man/unorthodox-magic` (Japanese wind-chime mage): standing on the left, the glass wind chimes flicked hard on their bamboo rod, a row of thin pale crescent blades of wind slicing out to the right to full reach
-- `easterner-man/fae` (Korean fairy-kissed drifter): standing on the left, one hand flung out to the right in a flirty flick, a dazzling spray of glowing petals and pixie lights bursting out to full reach
+- `easterner-man/fae` (Korean fairy-kissed drifter): standing on the left, a kiss blown off his fingertips to the right, one glowing pink kiss of light flying out and bursting into a dazzling flash of petals at the far end of the box
 - `easterner-man/holy` (Korean soup-pot healer): standing on the left, a big fling of the iron ladle to the right, an arc of glowing golden broth bursting into holy light at full reach, the small black pot in his other arm
 - `easterner-man/spirit-nature` (Japanese white-fox hermit): standing on the left, the bamboo staff swept out to the right, the white spirit fox leaping out ahead along it trailing blue foxfire to full reach
-- `easterner-man/faith` (Korean ancestor-rite elder): standing on the left, one name tablet held out to the right as he reads it aloud, a wave of glowing golden characters sweeping out to full reach, the lacquered box in his other arm
+- `easterner-man/faith` (Korean ancestor-rite elder): standing on the left, the lacquered box held open toward the right, glowing golden name tablets flying out of it one after another and landing upright in a line to the far end of the box like a fence
 - `easterner-man/draconic` (Chinese river-dragon keeper): a long lunging thrust of the spear to the right, the slim teal river dragon spiralling out along the shaft in a torrent of water to full reach
 - `easterner-man/animal-companion` (Korean Jindo-dog wanderer): a big two-handed swing of the walking stick to the right at chest height, the white Jindo dog leaping out ahead of it with its jaws open at full reach
 - `easterner-man/unorthodox-spirit` (Japanese tanuki-statue thief): standing on the left, flicking his hand to the right, the knee-high clay tanuki statue rolling out belly-first like a cannonball to full reach, its straw hat flying
 - `easterner-man/nature` (Chinese mountain tea-grower): standing on the left, a big shove of his open palm to the right, a rolling wave of fragrant green tea leaves bowling out to full reach, the woven tea basket on his hip
 - `easterner-man/athletics` (Japanese sumo strongman): a huge sumo charge to the right, driving forward low off his back foot, the cart shaft rammed out level in both hands at full reach like a battering ram
-- `easterner-man/mining` (Chinese kaolin-clay digger): a long overhand chop down to the right off a wide stance, the long-handled pick swung out at full reach, a burst of white clay dust off its point, the lump of kaolin in his other fist
+- `easterner-man/mining` (Chinese kaolin-clay digger): a hard sidearm hurl to the right off his front foot, the lump of white kaolin flung out and bursting into a thick choking cloud of white clay dust at the far end of the box, the long-handled pick upright in his other hand
 - `easterner-man/cooking` (Chinese noodle-pulling chef): standing on the left, a big whip of the noodle rope out to the right, the long strands lashing out in a cloud of flour to full reach
-- `easterner-man/crafting` (Japanese nail-less joiner): a big mallet blow to the right at chest height off his front foot, the wooden mallet at full reach, the long pull saw held back in his other hand
-- `easterner-man/tailoring` (Korean hanbok tailor): a fast lunge to the right, the long shears snapped shut at full reach, a long ribbon of silk lashing out ahead of them
-- `easterner-man/survival` (Japanese matagi mountain hunter): a full-body throw of the hunting spear to the right off his front foot, the spear flying out level to full reach, its rope trailing back to his hand
+- `easterner-man/crafting` (Japanese nail-less joiner): a long lunging thrust to the right off his front foot, the long pull saw driven point-first at full reach like a sword, a thin straight streak of light along its blade ending inside the box, the wooden mallet held back in his other hand
+- `easterner-man/tailoring` (Korean riverside launderer): a quick drumroll of blows to the right from a long lunge, both wooden laundry paddles hammering out one after the other at full reach, splashes of soapy water bursting off them
+- `easterner-man/survival` (Japanese matagi mountain hunter): kneeling on his right knee, the long hunting spear braced with its butt at his heel and driven up at a steep angle to the right at full reach, as against a charging bear, a glint at its point inside the box
 - `easterner-man/artistry` (Chinese painted-face opera general): a booming stage lunge to the right, the long opera spear thrust out at full reach, the red tassel whirling, his free hand flung back behind him
 - `easterner-man/negotiation` (Korean back-frame peddler): a big swing of the string of brass coins to the right like a flail, the coins jangling out to full reach, the back-frame on his back
 - `easterner-man/leadership` (Korean turtle-ship admiral): standing on the left, the commander's baton swept down to point right, a volley of cannon fire booming out from the turtle-ship figure on his palm, the shots streaking to full reach
 - `easterner-man/intimidation` (Japanese tattooed gambling-house enforcer): a hard hooking strike of the iron jitte to the right at chest height off his front foot, a flash of steel off its hook at full reach
 - `easterner-man/lore` (Korean court astronomer): standing on the left, the bronze armillary sphere thrust out to the right, its glowing rings flying off spinning like discs and whirling out to full reach
-- `easterner-man/smithing` (Japanese swordsmith): a sweeping slash to the right with the glowing katana blade held in the tongs, a red-hot arc of sparks trailing it to full reach, the forge hammer held back in his other hand
+- `easterner-man/smithing` (Japanese swordsmith): a sharp flick of the tongs to the right off his front foot, a long fan of white-hot forge scale sprayed off the glowing blade, ending inside the box, the forge hammer in his other hand
 - `easterner-man/roguery` (Korean roof-running thief): a flipping slash to the right, springing in from the left, the short curved knife slicing out at full reach, a swirl of plum blossom petals trailing
-- `easterner-man/animal-handling` (Chinese cormorant fisherman): standing on the left, his left arm flung out to the right, the black cormorant diving out to full reach with its beak open, the long bamboo pole jabbing out after it
+- `easterner-man/animal-handling` (Chinese cormorant fisherman): standing on the left, a long one-handed thrust of the bamboo pole to the right like a spear, its tip jabbing at full reach, the black cormorant on his other forearm with its wings half spread, hissing
 - `easterner-man/doctor` (Chinese silver-needle acupuncturist): standing on the left, a flick of the wrist to the right, a fan of silver needles flying out to full reach, each trailing a thread of herb smoke
 - `easterner-man/alchemy` (Chinese powder-corps mixer): standing on the left, a big overarm lob to the right, three lit powder charges sailing out and bursting into firecracker blasts along the way, the smoking mortar bowl in his other arm
 - `easterner-man/beast-form` (Japanese oni-blood brawler): fully changed into the red oni-beast and no taller than in the wind-up, a huge clawed haymaker thrown to the right at full reach, the tiger loincloth stretched to fit
@@ -1597,109 +1597,109 @@
 ### easterner-woman
 
 - `easterner-woman/two-handed-heavy` (Japanese kanabo sukeban): a huge level home-run swing to the right from her wide-planted feet, the kanabo sweeping out flat at full reach in both hands, the happi coat flaring behind her
-- `easterner-woman/two-handed-graceful` (Chinese miaodao swordswoman): one long gliding step to the right, the miaodao drawn out in a single level cut at full reach, both hands on the long grip, the red tassel streaming behind
-- `easterner-woman/polearm` (Chinese red-tassel spear acrobat): a flying forward lunge to the right, her body stretched long, the spear thrust out level at full reach in both hands, the red tassel streaming
+- `easterner-woman/two-handed-graceful` (Chinese drunken-sword heroine): a stumbling lunge to the right that turns into a long low sweep, the miaodao slashing out level in both hands to full reach, the red tassel and the wine gourd flying
+- `easterner-woman/polearm` (Chinese red-tassel spear acrobat): a whirling spear flourish to the right off her front foot, the spear spun in a blurred wheel at her side, its tip lashing out at full reach, the red tassel tracing a ring that ends inside the box
 - `easterner-woman/weapon-and-shield` (Chinese silver-convoy guard): a long low cut to the right from a deep lunge, the broad dao swept out level at full reach under the black shield held up on her arm
 - `easterner-woman/dual-wield` (Japanese twin-kodachi kunoichi): a blurring dash to the right in a low crouch, both kodachi slashing out level in two crossing streaks at full reach, the violet scarf streaming behind
 - `easterner-woman/single-weapon` (Korean geommu sword dancer): a spinning dance cut to the right, the long sword swept out level at full reach, the chima skirt flaring and the hilt ribbon streaming behind
 - `easterner-woman/unarmed` (Chinese tai-chi master): a slow, soft two-palm push to the right from a deep front stance, a rolling wave of turned-aside force flowing out from her palms to full reach
-- `easterner-woman/unorthodox-melee` (Japanese iron-fan geisha): a precise sideways step to the right, the open iron fan swept out level at full reach, its steel ribs flashing, the long sleeve flowing behind
+- `easterner-woman/unorthodox-melee` (Japanese battledore champion): a crisp forehand smash to the right from a quick step, the battledore swept through at full reach, the weighted shuttlecock rocketing out level to the far end of the box trailing its bright feathers
 - `easterner-woman/bow` (Korean gakgung sharpshooter): side-on on the left with her feet planted apart, the gakgung at full thumb-draw, one long bamboo arrow loosed level to the right in a straight streak
 - `easterner-woman/crossbow` (Chinese sleeve-crossbow courtesan): side-on on the left with her feet apart, both arms flung out to the right, a stream of small bolts firing level from the sleeve crossbows in both cuffs, ending inside the box
 - `easterner-woman/throwing` (Korean knife dancer): on the left, stepping through with her right arm whipped forward, three throwing knives flying out level to the right in a spread, ending inside the box, the knife bandolier at her hips
 - `easterner-woman/firearm` (Japanese castle-wall gunner): standing side-on on the left with her feet planted wide, the very long matchlock laid level in the forked gun rest and fired to the right, a long flash and a thick plume of smoke ending inside the box
 - `easterner-woman/unorthodox-ranged` (Chinese copper-coin flinger): a sidearm fling to the right off her front foot, a spinning line of sharpened copper coins flying out edge-first to full reach, a faint glow of a coiling dragon round her bandaged arm
 - `easterner-woman/fire-magic` (Korean fire-festival witch): standing on the left with her feet apart, the torch-staff swung out level to the right, a rolling burst of festival sparks and little fireworks popping along its path
-- `easterner-woman/frost-magic` (Japanese yuki-onna ice witch): standing on the left with her geta together, blowing a long gust of freezing wind out to the right over her open palm, snowflakes and ice needles in the gust, the frost wand pointing along it
+- `easterner-woman/frost-magic` (Japanese dreamy yuki-onna): standing on the left with her geta together, blowing a long gust of freezing wind out to the right over her open palm, snowflakes and ice needles in the gust, the frost wand pointing along it
 - `easterner-woman/lightning-magic` (Chinese storm-kite witch): standing on the left with her feet braced apart, the storm kite flung out to the right on its string, a jagged bolt of lightning cracking down the taut string and out past its end
 - `easterner-woman/dark-magic` (Chinese jiangshi-binder): standing on the left with her feet together, one ring of the bronze bell, a long string of yellow talismans flying out level to the right like a paper snake
 - `easterner-woman/elemental-magic` (Korean five-colour fan sorceress): standing on the left with her feet apart, the five painted fans flung open in a row to the right, five coloured bands of water, fire, earth, wind and shadow rolling out from them
-- `easterner-woman/blood-magic` (Korean red-thread blood witch): standing on the left with her feet together, one hand flung out to the right, a fan of fine red threads lashing out at full reach, binding and slicing
+- `easterner-woman/blood-magic` (Korean red-thread matchmaker): standing on the left with her feet apart, one hand flung out to the right, a fan of fine red threads lashing out to full reach and knotting tight round their target
 - `easterner-woman/unorthodox-magic` (Chinese shadow-puppet witch): standing on the left with her feet apart, the red paper lantern thrust out to the right, a flat black shadow-tiger springing out of its light at full reach, the leather puppet jerking on its rods in her other hand
 - `easterner-woman/fae` (Korean goblin-gambler): standing on the left with her feet apart, the two glowing goblin dice flung out to the right, each bursting into a ball of blue goblin-fire at the end of its flight
 - `easterner-woman/holy` (Japanese dawn-mirror healer): standing on the left with her feet apart, the bronze mirror turned to the right, a straight beam of radiant light shining out from its face across the box
 - `easterner-woman/spirit-nature` (Japanese snow-monkey shrine keeper): standing on the left with her feet apart, the sakaki branch swept out to the right in a spray of white streamers and snowflakes, the glowing snow-monkey spirit leaping out along it to full reach, teeth bared
 - `easterner-woman/faith` (Japanese thousand-crane vow-keeper): standing on the left with her feet apart, the string of glowing paper cranes flung out to the right, the cranes flying out in a long shimmering line that ends in a small shield of light
-- `easterner-woman/draconic` (Korean imugi-pact princess): standing on the left with her feet apart, the pearl orb thrust out to the right, the jade spirit serpent shooting out from her arm along a stream of green light to full reach
+- `easterner-woman/draconic` (Korean imugi-pearl thief): standing on the left with her feet apart, the wish-pearl thrust out to the right, a stream of green pearl-light shooting out to full reach, the jade serpent lunging along it with its jaws open
 - `easterner-woman/animal-companion` (Korean eagle-owl huntress): standing on the left with her feet apart, the short hunting bow loosing one arrow to the right, the big eagle-owl swooping out low beside it with its talons stretched forward, ending inside the box
 - `easterner-woman/unorthodox-spirit` (Japanese tsukumogami-keeper): standing on the left with her feet apart, the one-eyed umbrella spirit bouncing out to the right at full reach in one big bonking hop, the paper-lantern spirit spitting a little ball of fire after it
 - `easterner-woman/nature` (Chinese lotus-pond farmer): a sidearm throw to the right, one long lotus root whirling out end over end to full reach, the small sickle in her other hand, the basket bouncing on her hip
 - `easterner-woman/athletics` (Korean haenyeo diver): standing on the left with her bare feet apart, the round gourd float swung out to the right in its net at full reach like a flail, the abalone hook in her other hand
-- `easterner-woman/mining` (Chinese jade miner): a big hooking swing of the pickaxe to the right from wide-planted feet, its point driving out level at full reach, the jade sack swinging at her belt
+- `easterner-woman/mining` (Chinese jade miner): a huge straight punch to the right with her bare scarred fist, the whole body driven behind it off the front boot, a shock ring of dust and shattered rock bursting off her knuckles at the end of the box, the pickaxe held back head-down in her other hand, the jade sack swinging at her belt
 - `easterner-woman/cooking` (Japanese mochi pounder): a heavy downward pound to the right off a wide stance, the wooden mochi mallet swung out at full reach and slammed down, a white burst of rice flour from its head
 - `easterner-woman/crafting` (Korean hwacha engineer): standing on the left with her feet apart, a fan of fire-arrows rocketing out to the right from the bundle in her arm on streaming trails of sparks, the mallet in her fist
-- `easterner-woman/tailoring` (Chinese silk couturier): standing on the left with her feet apart, a long ribbon lashed out to the right at full reach, the tailor's shears flung spinning along it to snip
-- `easterner-woman/survival` (Japanese yamabushi ridge-walker): a stamping thrust to the right off her front foot, the ringed iron staff driven out level at full reach, its rings ringing out in a burst of sound and snow
-- `easterner-woman/artistry` (Chinese lusty pipa singer): standing on the left with her feet apart, one hard sweep across the pipa's strings, a rippling wave of sound rings flying out to the right
-- `easterner-woman/negotiation` (Korean caravan-master): standing on the left with her feet apart, the string of silver coins whipped out to the right like a flail at full reach, the ledger under her arm
+- `easterner-woman/tailoring` (Chinese silk couturier): a sharp overarm throw to the right, the tailor's shears flying end over end out to the far end of the box and snapping open and shut there in a silver flash, a long ribbon trailing from her other hand
+- `easterner-woman/survival` (Japanese yamabushi ridge-walker): the ringed iron staff stamped down butt-first on the ground beside her, a ring of sound and a wave of swirling snow bursting out along the ground to the right end of the box, her other palm pushed out to the right
+- `easterner-woman/artistry` (Chinese plate-spinning acrobat): a spinning discus throw to the right, one painted porcelain plate flung out level and whirling to the far end of the box, a second plate still spinning on the bamboo rod in her other hand
+- `easterner-woman/negotiation` (Korean caravan-master): one silver coin flicked off her thumb to the right, streaking out like a bullet with a thin silver trail and cracking into a bright flash at the far end of the box, the ledger under her other arm
 - `easterner-woman/leadership` (Korean beacon-fire commander): standing on the left with her feet planted, the lit beacon torch swept out to the right, loosing a long roaring streak of signal fire to full reach, the flag baton pointing after it
-- `easterner-woman/intimidation` (Japanese pawnshop tough): a heavy sidearm swing to the right, the spiked chain whipping out level at full reach with its spiked end lashing at the far end, the key ring flying on her belt
+- `easterner-woman/intimidation` (Japanese pawnshop tough): a delinquent's front kick to the right, her iron-toed boot driven out at full reach in a cracking impact burst inside the box, the spiked chain swinging from her fist, the key ring flying at her belt
 - `easterner-woman/lore` (Korean alphabet teacher): standing on the left with her feet apart, the hanging scroll flung open to the right, a stream of glowing alphabet letters flying off it to full reach, the brush in her other hand
 - `easterner-woman/smithing` (Japanese iron-kettle caster): a hard sidearm swing to the right off her front foot, the iron kettle flung out on its handle at full reach, a scalding jet of steam bursting from its spout, the small hammer in her other hand
 - `easterner-woman/roguery` (Chinese river-barge queen): standing on the left with her feet apart, a long stream of thick pipe smoke blown out to the right, coiling like a river serpent at full reach, the stiletto dagger in her other hand
 - `easterner-woman/animal-handling` (Japanese koi breeder): standing on the left with her feet apart, a big splash of water flung out to the right from the swung wooden bucket, the koi riding the wave to full reach, the hand net in her other hand
 - `easterner-woman/doctor` (Chinese fire-cupping physician): standing on the left with her feet apart, a flick of the wrist sending three hot glass cupping jars spinning out to the right in a neat line, flame trailing from their mouths, the lit taper in her other hand
-- `easterner-woman/alchemy` (Korean steppe-border herb alchemist): standing on the left with her feet apart, one herb vial hurled to the right and bursting at full reach in a cloud of choking green smoke, the bone mortar in her other arm
-- `easterner-woman/beast-form` (Japanese fox-cursed noblewoman): fully changed into the white nine-tailed fox-beast, no taller than in the wind-up, the kimono stretched over her, a pouncing claw swipe to the right at full reach, the folding fan clutched in one paw
+- `easterner-woman/alchemy` (Korean steppe-border herb alchemist): standing on the left, the pestle slammed down into the bone mortar, a ring of choking green herb smoke blasting out low along the ground to the right to full reach
+- `easterner-woman/beast-form` (Japanese fox-cursed noblewoman): fully changed into the white nine-tailed fox-beast, no taller than in the wind-up, the kimono stretched over her, the folding fan swept out to the right, a wave of pale blue fox-fire streaming to full reach
 
 ### northerner-man
 
-- `northerner-man/two-handed-heavy` (Nordic Dane-axe reaver): stepping in from the left with his feet wide, both hands swinging the Dane axe in a long level arc to the right, the crescent blade at full reach ending inside the box, the fur mantle flying, laughing
+- `northerner-man/two-handed-heavy` (Nordic Dane-axe reaver): stepping in from the left with his feet wide, the Dane axe hewn down in a long diagonal chop from beside his left shoulder to low at full reach on the right, the crescent blade ending inside the box, laughing
 - `northerner-man/two-handed-graceful` (Slavic sovnya glaive dancer): sliding to the right on a long low lunge, the sovnya thrust out level in his right hand alone by the end of its shaft, the curved blade hooking at full reach, his left arm stretched out behind for balance
 - `northerner-man/polearm` (Nordic atgeir guardsman): a half-turn hewing cut to the right, the atgeir swung round in a flat level arc at waist height in both fists, the broad blade at full reach, his front knee bent, still bored
 - `northerner-man/weapon-and-shield` (Slavic bogatyr shield-father): stepping in to the right on a bent front knee from behind the teardrop shield, the broad sword swung down in a heavy diagonal cut at full reach
 - `northerner-man/dual-wield` (Nordic axe-and-seax raider): a lunging X-cut to the right on a bent front knee, the hand axe and the seax slashed across each other at full reach before him, howling his song
 - `northerner-man/single-weapon` (Slavic Cossack sabre dancer): a leaping downward cut to the right, the shashka swung down in a long diagonal at full reach, his back boot kicked up behind him, laughing
-- `northerner-man/unarmed` (Slavic river-ice fist-fighter): a long lunging right cross to the right, his whole body behind it, the wrapped fist at full reach, the back boot skidding behind him
+- `northerner-man/unarmed` (Slavic river-ice fist-fighter): a low driving body hook to the right, dipping on bent knees, the right wrapped fist buried at full reach at waist height, the back boot skidding behind him
 - `northerner-man/unorthodox-melee` (Nordic longship anchor bosun): a big hooking swing to the right, the anchor swung round in both fists with one hooked fluke catching out at full reach, his round belly leading, laughing
 - `northerner-man/bow` (Nordic elf-coat ski hunter): kneeling on one knee on the left, the short bow drawn to his cheek and loosed level to the right, the white-fletched arrow flying to the right end of the box
 - `northerner-man/crossbow` (Slavic forest-warden crossbowman): side-on on the left with his feet planted wide, the heavy crossbow fired level to the right from his cheek, the bolt streaking out to the right end of the box, the mild frown unchanged
 - `northerner-man/throwing` (Nordic twin-hammer thrower): a double overarm throw to the right off a hard front step, both throwing hammers spinning out level side by side to the right end of the box
-- `northerner-man/firearm` (Slavic strelets sharpshooter): side-on on the left with his feet apart, the berdysh planted before him, the long musket rested in its crescent blade and fired level to the right, a smoke plume to the right end of the box
-- `northerner-man/unorthodox-ranged` (Slavic steppe bolas hunter): a sidearm throw to the right off a wide step, the bolas spinning flat across the box with its three weights spread, the cords ending at the right edge
+- `northerner-man/firearm` (Slavic strelets pie-seller): side-on on the left with his feet apart, the long musket laid in the berdysh's crescent blade and fired level to the right, a flash and a white smoke plume running to the right end of the box
+- `northerner-man/unorthodox-ranged` (Slavic horseshoe-flinging horse thief): a whipping sidearm throw to the right off a wide step, three iron horseshoes spinning flat in a line across the box, the last one ringing at the far right end, the cord of horseshoes at his hip
 - `northerner-man/fire-magic` (Slavic stove-sleeper fire-mage): a low raking sweep to the right as if raking out a stove, the oven poker dragged along the ground, a low rolling wall of embers and flame spilling out to the right end of the box
-- `northerner-man/frost-magic` (Nordic ice jarl): the rune staff swung out level to the right from a wide stance, a row of jagged ice spikes bursting up from the ground in a line to the right end of the box
+- `northerner-man/frost-magic` (Nordic frozen-hall jarl): from a wide stance on the left, the rune staff swept low to the right, a row of jagged ice spikes bursting up from the ground one after another out to the right end of the box
 - `northerner-man/lightning-magic` (Nordic storm-caller): a whooping two-handed swing of the oak staff to the right like a bell clapper, a ring of lightning bursting out round its tip at full reach
 - `northerner-man/dark-magic` (Slavic deathless sorcerer): his right arm flung out to the right, the black frost-smoke surging forward as long clawed tendrils reaching to the right end of the box, the iron box held to his chest
 - `northerner-man/elemental-magic` (Nordic storm-for-hire): a big sweep of the whalebone staff to the right, the four elements flung off its tip in one spiral of fire, ice, wind and stone hurtling to the right end of the box
 - `northerner-man/blood-magic` (Nordic blood-brother): the crimson blood rope cracked out to the right like a whip from his flung left hand, its tip lashing at full reach at the right end of the box, the curved iron knife in his right fist
 - `northerner-man/unorthodox-magic` (Nordic wind-knot fisherman): both fists yanking the second knot of the rope open at arm's length toward the right, a howling gale bursting out to the right end of the box in swirling lines of wind
-- `northerner-man/fae` (Nordic hidden-folk card cheat): a flick of the wrist to the right, a spray of glowing fae cards flying out like thrown blades to the right end of the box, the will-o'-wisps streaking after them
-- `northerner-man/holy` (Nordic dawn-warden): the war lantern thrust out to the right at arm's length, a flare of white holy light bursting from it across the box to the right end, the flanged mace drawn back at his side
+- `northerner-man/fae` (Nordic Fossegrim fiddler): standing on the left with his feet apart, the bow slashed across the fiddle in one long stroke, a wave of glowing fae notes rolling out to the right end of the box and bursting in sparks
+- `northerner-man/holy` (Nordic dawn-warden): standing on the left, the war lantern raised high above his head in his left fist, its white light slamming down in one slanting shaft onto the far right of the box, the flanged mace low at his side
 - `northerner-man/spirit-nature` (Nordic raven-spirit shaman): the raven-skull staff swept forward to the right, the two ghostly spirit ravens diving out ahead at full reach with their claws out, black feathers trailing
-- `northerner-man/faith` (Slavic silent vow-knight): a huge level swing of the long-hafted war hammer to the right in both fists, its head at full reach trailing a band of golden light, the songbook swinging on its chain, singing
+- `northerner-man/faith` (Slavic silent vow-knight): a rising swing of the long-hafted war hammer from his boots up to the right, its head at full reach at head height, a fan of golden light in its wake, the brass icon swinging on its chain
 - `northerner-man/draconic` (Nordic dragon-heart slayer): a long lunging diagonal cut to the right, the broad sword at full reach, the small green dragon spirit lunging out with it and breathing one short burst of green flame
-- `northerner-man/animal-companion` (Slavic lynx trapper): standing on the left with one arm thrust out after it, the knee-high grey lynx springing out to the right in one long pounce at full reach, claws out
-- `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): the nesting doll twisted open and thrust out to the right in both hands, a swarm of small pale headscarfed wisps flying out to the right end of the box
-- `northerner-man/nature` (Slavic hollow-oak hermit): the oak staff swung down to the right from a wide stance, a line of thorny chartreuse vines bursting up from the ground to the right end of the box
+- `northerner-man/animal-companion` (Slavic steppe-cat trapper): the snare cord's weighted loop flung out to the right, the noose snapping shut at the far end of the box, the knee-high steppe cat running out low along the cord with its claws out
+- `northerner-man/unorthodox-spirit` (Slavic nesting-doll carver): the nesting doll twisted open and thrust out to the right in both hands, one huge pale ghostly hand in a headscarfed grandmother's sleeve reaching out of it and landing a great slap at the far end of the box
+- `northerner-man/nature` (Slavic hollow-oak hermit): a big batter's swing of the gnarled oak staff to the right, a spray of hard acorns flying off its leafy head and pelting the far end of the box
 - `northerner-man/athletics` (Nordic lifting-stone champion): a huge two-handed heave to the right, the round lifting stone hurled out level from his chest and flying to the right end of the box
-- `northerner-man/mining` (Slavic salt-mine veteran): a hard short chop to the right, the salt pick swung down at full reach, a spray of salt crystals bursting from its point, the brass lamp swinging at his belt
+- `northerner-man/mining` (Slavic salt-mine veteran): a flat-footed front kick to the right, his heavy boot driven out at full reach in a burst of salt dust off the sole, the salt pick held low in his right fist, the brass lamp swinging at his belt
 - `northerner-man/cooking` (Slavic feast-table cook): the whole steaming pot swung out to the right at arm's length, its lid flying off and a blast of scalding steam and dumplings bursting to the right end of the box, the huge ladle in his other fist
 - `northerner-man/crafting` (Nordic ski-maker): a long level sweep to the right, the half-shaped birch ski swung out flat in both hands at full reach, its curled tip leading, the drawknife tucked in his tool belt
-- `northerner-man/tailoring` (Slavic court-fashion tailor): a cutting flourish to the right, the long shears thrust out at full reach and closing with a flash, the jacket's hanging sleeves flaring behind him
-- `northerner-man/survival` (Nordic winter trapper): a sidearm cast to the right from a wide step, the loop of snare wire flying out and snapping shut at the right end of the box, the long hunting knife in his other fist
+- `northerner-man/tailoring` (Slavic button-string tailor): a lashing sidearm crack of the long button string to the right, the buttons whipping out in a glittering line to the right end of the box, the shears held back in his other hand
+- `northerner-man/survival` (Nordic winter trapper): a huge open-palm shove to the right off a wide step, his mittened palm thrust out at full reach, a gust of snow and frost bursting off it to the end of the box, the long hunting knife low in his other fist
 - `northerner-man/artistry` (Nordic flyting skald): leaning in toward the right with the lyre at his hip, one hand cupped to his mouth, hurling a flyting verse that flies out as a stream of jagged glowing runes to the right end of the box
-- `northerner-man/negotiation` (Slavic fur-fair trader): a fistful of gold coins flung out to the right from his open hand, scattering in a glittering spray to the right end of the box, the heavy purse and the sable pelt held back in his other arm
-- `northerner-man/leadership` (Slavic hussar colonel): a charging downward cut to the right, the curved cavalry sabre swept down at full reach, his front boot stamping, shouting
-- `northerner-man/intimidation` (Nordic smiling raid-chief): the chain of iron trophy rings lashed out to the right like a flail, its heavy rings cracking at full reach, the bearded axe in his other fist
+- `northerner-man/negotiation` (Slavic samovar tea trader): standing on the left with his feet apart, the small brass samovar thrust out to the right by its handles, a scalding jet of steam and boiling tea blasting from its tap to the right end of the box
+- `northerner-man/leadership` (Slavic silver-service hussar): a crisp long lunge to the right, the curved cavalry sabre extended in one clean thrust at full reach, his free hand tucked behind his back, the busby's plume streaming
+- `northerner-man/intimidation` (Nordic smiling raid-chief): a full-arm throw to the right, the bearded axe hurled spinning end over end and biting in at the far end of the box with a burst of splinters, the trophy chain swinging from his other fist
 - `northerner-man/lore` (Nordic rune-master): one glowing rune-stone flung out to the right, a big burning rune flaring up in the air at the right end of the box, the chisel in his other hand
-- `northerner-man/smithing` (Slavic bell-and-blade smith): a sweeping swing of the forge hammer to the right, a shower of sparks bursting at full reach, the tongs and the glowing blade held back in his other fist
+- `northerner-man/smithing` (Slavic bell-and-blade smith): feet set wide on the left, the forge hammer struck down on the glowing blade held out in the tongs, a ringing shockwave of bright sound rings bursting off it to the right, fading inside the box
 - `northerner-man/roguery` (Slavic silk-prince con man): a stepping backhand slap to the right with his ringed hand, a flash of gold from every ring at full reach, the hooked knife and the seal held back in his other hand
 - `northerner-man/animal-handling` (Nordic midwinter musher): a sidearm whip crack to the right, the long lash snapping at full reach with its bells jingling, the waist-high grey sled dog lunging out beside it, barking
 - `northerner-man/doctor` (Slavic taiga ginseng healer): a long low thrust to the right, the digger's staff driven out at full reach, its antler pick leading, a spray of earth, the red root case swinging at his hip
-- `northerner-man/alchemy` (Slavic caravan-spirit distiller): one spice vial hurled to the right, bursting into a choking cloud of red pepper dust at the right end of the box, the copper still-flask cradled in his other arm
+- `northerner-man/alchemy` (Slavic caravan-spirit distiller): standing on the left, blowing a palmful of red pepper spice off his open hand, a choking red cloud rolling out to the right to full reach, the copper still-flask cradled in his other arm
 - `northerner-man/beast-form` (Nordic bear-shirt berserker): fully changed into the bear-beast and no taller than in the wind-up, still in his loincloth and armbands, rearing and bringing both clawed paws crashing down to the right, the long black claws at full reach
 
 ### northerner-woman
 
 - `northerner-woman/two-handed-heavy` (Slavic bogatyr maiden): a massive forward ram to the right, both hands low on the long haft, the flanged mace head driven out level at full reach like a battering ram, her front knee bent deep
 - `northerner-woman/two-handed-graceful` (Nordic nodachi wanderer): one unhurried step to the right, the nodachi swept out in a single long flat slash at full reach, a thin silver arc trailing the edge, her face still sleepy
-- `northerner-woman/polearm` (Slavic streltsy bardiche guard): a long diagonal cleave to the right, the bardiche's crescent blade swept down from high to low at full reach, her front knee bent deep, the kaftan skirts flaring
+- `northerner-woman/polearm` (Slavic streltsy camp-cook): a big chopping cleave down to the right, the bardiche's crescent blade brought down at full reach in both hands, her front knee bent deep, the kaftan skirts flaring
 - `northerner-woman/weapon-and-shield` (Nordic shield-wall maiden): a leaping chop to the right, the bearded axe brought down at full reach past the rim of the round shield, her braids and skirt flaring, mouth wide in a war cry
-- `northerner-woman/dual-wield` (Slavic twin-shashka cossack): a long lunge to the right, both shashka sabres cut down in a scissoring X at full reach, the open coat flaring behind her
-- `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): a wide stepping forehand cut to the right, the Viking sword swept level at full reach, her crown braid swinging, the apron-dress flaring
+- `northerner-woman/dual-wield` (Slavic twin-shashka cossack): striding in to the right on long steps, both shashka sabres whirled in blurred figure-eight rings at her sides, the front blade's ring at full reach, two silver loops ending inside the box, the open coat flaring
+- `northerner-woman/single-weapon` (Nordic jarl's-daughter swordswoman): stepping deep to the right, the Viking sword brought straight down from above her head in both hands in one heavy chop, its point ending low at full reach inside the box, her crown braid swinging
 - `northerner-woman/unarmed` (Slavic roadhouse keeper): a big swinging haymaker to the right off her back foot, the right red-wrapped fist thrown out at full reach, the left hand braced on her hip, her braids flying
-- `northerner-woman/unorthodox-melee` (Nordic hay-fork farmhand): a big lunging jab to the right, the hay fork thrust out level at full reach in both hands, its iron tines leading, laughing
+- `northerner-woman/unorthodox-melee` (Nordic hay-fork farmhand): a big two-handed swat to the right, the hay fork brought down from above her head with its iron tines slamming flat at full reach inside the box, a burst of straw, laughing
 - `northerner-woman/bow` (Nordic fjord-watch archer): side-on on the left with her feet planted apart, the longbow drawn to her ear and loosed, one long arrow streaking level to the right
 - `northerner-woman/crossbow` (Slavic note-pinning sniper): standing side-on on the left with her feet apart, the crossbow shouldered and loosed, one bolt with a small paper note tied to it streaking level to the right
 - `northerner-woman/throwing` (Nordic axe juggler): a spinning throw: twirling once on her front foot, two throwing axes flung out to the right one after the other, tumbling end over end across the box
@@ -1708,44 +1708,44 @@
 - `northerner-woman/fire-magic` (Slavic firebird sorceress): standing on the left, the firebird feather flicked out to the right, a flaming firebird with spread wings swooping out level and bursting at full reach
 - `northerner-woman/frost-magic` (Slavic frost countess): standing on the left with her feet apart, the crystal staff thrust forward level in both hands, a long blast of jagged ice shards streaming out level to the right and ending inside the box, her skirt blown back
 - `northerner-woman/lightning-magic` (Nordic storm-seeress): standing barefoot on the left, the silver staff swung down to point right, one forked bolt of lightning cracking down from above onto the right end of the box
-- `northerner-woman/dark-magic` (Slavic rusalka witch): standing barefoot on the left, the orb thrust out to the right, a twisting rope of black water and pond weed lashing out at full reach and coiling at its end
+- `northerner-woman/dark-magic` (Slavic dancing rusalka): standing barefoot on the left, the orb flung forward to the right, a curling wave of black river water and pond weed rolling out at full reach and crashing at the right end of the box
 - `northerner-woman/elemental-magic` (Nordic aurora sorceress): standing on the left, both palms pushed out to the right, the four lights flung out in a spiral ribbon of aurora and bursting together at full reach
 - `northerner-woman/blood-magic` (Nordic blood-ice witch): standing on the left, the bone knife in her right hand, her left arm swept out low to the right, a row of red ice spikes bursting up from the ground out to the far right
 - `northerner-woman/unorthodox-magic` (Slavic matryoshka witch): standing on the left, tossing the opened nesting doll to the right: a row of ever-smaller dolls tumbling out one after another and bursting in little puffs of spell-light
-- `northerner-woman/fae` (Nordic huldra-kissed milkmaid): standing barefoot on the left, the birch switch flicked out to the right, a whirling gust of glowing birch leaves streaming out to full reach, the milking pail at her hip
-- `northerner-woman/holy` (Nordic cairn-raising paladin): a big stepping sideswing to the right, the warhammer swept out level at full reach trailing white holy light, a ring of light bursting at the end of the swing, the small round shield tucked in
-- `northerner-woman/spirit-nature` (Slavic arctic-fox shaman): standing on the left, the staff thrust out to the right, the glowing fox spirit pouncing out at full reach in a streak of white light, the bones on the staff rattling
+- `northerner-woman/fae` (Nordic huldra-kissed milkmaid): standing barefoot on the left, the birch switch cracked out to the right, one long silver lash of glamour whipping out from its tip to full reach, the milking pail at her hip
+- `northerner-woman/holy` (Nordic cairn-raising paladin): the warhammer brought down hard on the ground ahead of her, glowing grey standing stones bursting up one after another to the right, the tallest at the far end of the box, the small round shield tucked in
+- `northerner-woman/spirit-nature` (Slavic ermine-spirit shaman): standing on the left, the bone-hung staff shaken toward the right, the glowing ermine spirit streaking out low across the ground and leaping at the far end of the box in a burst of ice shards
 - `northerner-woman/faith` (Slavic hearth-vow keeper): a big flinging swing of the hearth-pan to the right, its lid thrown open, a spray of glowing coals and sparks bursting out at full reach
 - `northerner-woman/draconic` (Slavic dragon-sabre cuirassier): a long lunging slash to the right, the sabre swept out level and the red flame dragon bursting from the blade in a roaring arc to full reach
-- `northerner-woman/animal-companion` (Slavic borzoi countess): standing on the left with one gloved arm flung out to the right, the borzoi springing from her side in a long lunge across the box, jaws open
-- `northerner-woman/unorthodox-spirit` (Slavic straw-effigy witch): standing on the left, the effigy pole swung forward to the right, a swarm of small pale winter spirits flying out from the burning straw figure and bursting in frost at full reach
+- `northerner-woman/animal-companion` (Slavic fox-trainer pickpocket): standing on the left with her feet apart, a click of her fingers, the red fox streaking out low across the box in one long darting leap, its jaws snapping at the right end of the box
+- `northerner-woman/unorthodox-spirit` (Slavic straw-effigy witch): standing on the left, the burning effigy pole swept low along the ground to the right, a line of pale frost racing out from the straw figure and bursting up into ice spikes at the far end of the box
 - `northerner-woman/nature` (Slavic bog-witch herbalist): standing on the left, the willow staff swept out to the right, a creeping wave of bog water and reaching roots surging along the ground to full reach
-- `northerner-woman/athletics` (Nordic fjord ice-swimmer): a whipping throw of the wooden ice-pick on its cord to the right, the cord snapping taut at full reach and the pick striking, her bare front foot planted
-- `northerner-woman/mining` (Slavic malachite miner): a big sidelong pick swing to the right, the pickaxe swept out level at full reach in both hands, a burst of green stone chips, the malachite in her belt pouch
+- `northerner-woman/athletics` (Nordic fjord ice-swimmer): a hard stepping overhand strike down to the right with the wooden ice-pick, ice shards bursting up where it bites at full reach, its cord trailing from her wrist
+- `northerner-woman/mining` (Slavic malachite miner): the pickaxe struck point-down into the ground at her front boot, a line of jagged green malachite crystals bursting up out of the ground one after another along the floor to the far end of the box
 - `northerner-woman/cooking` (Nordic smokehouse fish-curer): a big swinging slap to the right, the whole smoked salmon whipped out on its cord at full reach, the filleting knife held at her hip
 - `northerner-woman/crafting` (Nordic longship shipwright): a hooking side chop to the right, the bearded axe swung at full reach with its long beard leading, wood chips flying, the auger at her belt
-- `northerner-woman/tailoring` (Slavic silk embroideress): standing on the left, a long silver thread whipped out from her needle to the right at full reach, snaring and slicing, the embroidery hoop in her other hand
+- `northerner-woman/tailoring` (Slavic silk embroideress): a flat backhand throw to the right, the embroidery hoop spinning out like a ring blade with a silver rim of light and cutting through the air to the far end of the box, the shears in her other hand
 - `northerner-woman/survival` (Nordic ice-floe seal hunter): a long harpoon throw to the right, the barbed harpoon flying level out to the far side trailing its hide line, her throwing arm extended, her front foot planted
 - `northerner-woman/artistry` (Slavic prima ballerina): a spinning pirouette on the left, the silver fan flicked open and swept out to the right, a slicing arc of wind cutting out to full reach
-- `northerner-woman/negotiation` (Nordic amber merchant): standing on the left, flinging a fistful of raw amber pieces to the right, glittering and stinging at full reach, the brass scale in her other hand
+- `northerner-woman/negotiation` (Nordic amber merchant): one lump of raw amber held up at arm's length toward the right, a burning beam of golden light focused through it and streaking out to the far end of the box, the brass scale in her other hand
 - `northerner-woman/leadership` (Nordic quartermaster-general): a precise fencer's lunge to the right, the sabre thrust out at full reach, her other hand holding the baton behind her back
-- `northerner-woman/intimidation` (Slavic bandit ataman): a long whip crack to the right, the iron-weighted lash snapping out at full reach, her front boot planted
+- `northerner-woman/intimidation` (Slavic hard-drinking ataman): a roaring charge to the right, the curved knife slashing out at full reach in a wide silver arc ending inside the box, the riding whip still tucked in her belt
 - `northerner-woman/lore` (Nordic law-speaker): a long sweeping rap of the law-staff to the right at full reach in both hands, her mouth open in a ringing shout, a ring of sound rippling out to the right
-- `northerner-woman/smithing` (Nordic hoard-smith): a big stepping hammer blow to the right, the smithing hammer swung at full reach in a shower of forge sparks, the tongs in her other hand
+- `northerner-woman/smithing` (Nordic hoard-smith): a big overarm throw to the right off her front boot, the smithing hammer spinning end over end to the far end of the box trailing forge sparks, the tongs in her other hand
 - `northerner-woman/roguery` (Slavic shadow-silk burglar): the hooked grapple flung out to the right on its cord at full reach, hooking and yanking, her feet set apart on the left
-- `northerner-woman/animal-handling` (Nordic reindeer herder): a lazy lasso throw to the right, the loop flying out at full reach and snapping shut, her feet planted on the left
+- `northerner-woman/animal-handling` (Nordic reindeer lasso-herder): a long sidearm cast to the right off a wide step, the lasso's loop flying out flat across the box and snapping shut at the right end, the reindeer bell jingling at her hip
 - `northerner-woman/doctor` (Slavic bath-house healer): standing on the left, the birch bundle swung out to the right, a scalding wave of steam and hot water bursting out to full reach, the bucket on her hip
-- `northerner-woman/alchemy` (Nordic woad-dye alchemist): standing on the left, hurling one dye vial to the right, bursting at full reach in a huge splash of woad-blue and madder-pink smoke, the alembic in her other arm
+- `northerner-woman/alchemy` (Nordic woad-dye alchemist): a dramatic sweep of the copper alembic to the right, a wide fan of woad-blue, madder-pink and gold dye vapour sprayed out to full reach, her other hand flung out with blue-stained fingers splayed
 - `northerner-woman/beast-form` (Nordic moon-cursed berserker): fully changed into the werewolf and no taller than in the wind-up, still in her mail halter and tabard skirt, a long lunging claw rake to the right at full reach, the morningstar in its other fist
 
 ### southerner-man
 
-- `southerner-man/two-handed-heavy` (Island shark-tooth clubman): stepping in to the right on wide-set bare feet, the shark-tooth club brought down from overhead in both hands in a great smash at full reach, sand bursting up where it lands inside the box
-- `southerner-man/two-handed-graceful` (Indian-style exiled court swordsman): a flying leap to the right, the sword cutting down in a wide crescent from above in both hands, landing on one bare foot with the curved tip at full reach ending inside the box, the tassel streaming
+- `southerner-man/two-handed-heavy` (Island shark-tooth clubman): a fast flat raking swing to the right at chest height, the shark-tooth club whipped across from his left shoulder in both fists, its rows of teeth tearing a jagged arc trail that ends inside the box, laughing
+- `southerner-man/two-handed-graceful` (Indian-style ascetic swordsman): one long gliding step to the right on bare feet, the long sword drawn through a wide level arc at full reach in both hands, the saffron shawl trailing, the curved tip ending inside the box
 - `southerner-man/polearm` (Tribal chief's-heir spearman): a long running thrust to the right, the long spear driven out level in both hands at full reach, its broad blade ending inside the box, the red feather tuft streaming
 - `southerner-man/weapon-and-shield` (Desert caravan shieldman): stepping in to the right behind the buckler punched forward, the scimitar sweeping round below it in a long curved cut at full reach, ending inside the box
-- `southerner-man/dual-wield` (Desert twin-axe wanderer): spinning in from the left with his feet apart, both hand axes slashing out level to the right one after the other in two arcs ending inside the box, the fur cloak swirling
-- `southerner-man/single-weapon` (Mediterranean harbour cutlass rake): stepping long to the right on bare feet, the cutlass slashing a quick X at full reach, the white coat tails flying, ending inside the box
+- `southerner-man/dual-wield` (Desert twin-axe wanderer): an easy overhand throw to the right, one bearded hand axe spinning end over end at full reach and ending inside the box, the other axe held loose at his hip, the fur cloak swinging, a lazy grin
+- `southerner-man/single-weapon` (Mediterranean seven-wrecks marine): a hard boarding slash to the right, stepping long on bare feet, the cutlass cutting down and across at full reach, spray flying off the blade, ending inside the box
 - `southerner-man/unarmed` (Indian-style village wrestling champion): a stamping charge to the right into a flat-palmed double shove, both open hands thrust out at full reach, red dust bursting off his chest, the two wooden clubs still slung on his back
 - `southerner-man/unorthodox-melee` (Indian-style urumi whip-swordsman): a long lashing whip to the right from a stepping lunge, the urumi's spring-steel blades snapping out level at full reach in a glittering wave, ending inside the box
 - `southerner-man/bow` (Desert dune-lying archer): still sitting on the ground at the left with his legs out, loosing one striped arrow to the right from the drawn long bow, the arrow streaking level to the right edge inside the box
@@ -1760,43 +1760,43 @@
 - `southerner-man/elemental-magic` (Island mixed-up elementalist): both palms shoved out to the right from a wide stance, a messy tumbling blast of sea water, sand, wind and fire rolling to the right edge of the box
 - `southerner-man/blood-magic` (Tribal blood-painted war-leader): a huge overarm hurl to the right, the crimson blood spear flying level out of his hand to the right edge of the box trailing red drops, the bone knife in his other fist
 - `southerner-man/unorthodox-magic` (Indian-style rope-trick charmer): the gourd flute at his lips, the hemp rope lashing out level to the right like a striking cobra, its tip snapping at full reach inside the box
-- `southerner-man/fae` (Mediterranean nymph-courted shepherd): a sharp trill on the reed pipe from a wide stance, a swarm of glowing fae lights and flower petals spiralling out to the right edge of the box, the shepherd's crook in his other hand
+- `southerner-man/fae` (Mediterranean nymph-courted shepherd): standing on the left, the shepherd's crook swept out low to the right at full reach like a reaping hook, glowing fae lights and flowers flaring at its hook, the reed pipe tucked in his armlet
 - `southerner-man/holy` (Desert oasis well-priest): the brass ewer poured out at his boots, a glowing stream of holy water racing along the ground to the right and bursting up as a fountain of golden light at the box's far end
 - `southerner-man/spirit-nature` (Island sea-turtle spirit fisher): the spirit turtle shooting out level to the right like a glowing teal cannonball trailing bubbles to the right edge of the box, the fishing spear thrust out after it in his right hand
 - `southerner-man/faith` (Tribal oath-drum keeper): one big palm slamming down on the oath-drum at his hip, a broad ring of warm glowing light booming out to the right in widening waves to the right edge of the box
-- `southerner-man/draconic` (Desert sand-wyrm warlord): a long sweeping slash to the right, the curved sword at full reach, the sand wyrm lunging out beside the blade with its jaws open in a spray of sand, ending inside the box
+- `southerner-man/draconic` (Desert sand-wyrm warlord): standing on the left, the curved sword stabbed point-down into the ground before his feet, the sand wyrm bursting up out of the ground at the far right end of the box in a fountain of sand, jaws wide
 - `southerner-man/animal-companion` (Tribal hyena runner): his throwing arm flung out after the throwing stick spinning level to the right, the hyena bounding low after it with its jaws wide and cackling, both at full reach and ending inside the box
 - `southerner-man/unorthodox-spirit` (Tribal gourd-rattle elder): the gourd rattle flicked out to the right from a stooped stance, a shrieking swarm of pale glowing wisps pouring out to the right edge of the box
 - `southerner-man/nature` (Indian-style spice gardener): a fistful of red chillies flung out to the right from the basket, bursting into a cloud of stinging red spice that rolls to the right edge of the box, the small hoe in his other hand
-- `southerner-man/athletics` (Island pearl diver): a long diving lunge to the right, his body stretched low like a swimmer's stroke, the diving knife slashing at full reach in a spray of sea water, the net of pearls swinging at his hip, ending inside the box
-- `southerner-man/mining` (Tribal ochre-pit digger): a huge downward swing to the right, the pick's point driven into the ground at full reach, red ochre dust and rock bursting up to the right edge of the box, the bag of ochre at his hip
+- `southerner-man/athletics` (Island coral-wall builder): a big two-handed swing of the tamping maul out to the right at full reach, the coral block left at his feet, a burst of coral chips flying at the end of the box
+- `southerner-man/mining` (Tribal ochre-pit digger): a low shoulder charge to the right, his bare ochre-dusted shoulder driven forward at full stride, a burst of red ochre dust blasting off it to the end of the box, the heavy pick held back in his right fist
 - `southerner-man/cooking` (Mediterranean harbour grill cook): a big flick of the grilling fork to the right, one hot grilled fish flying off its tines trailing smoke and sparks to the right edge of the box, the rack of fish in his other hand
 - `southerner-man/crafting` (Island outrigger-canoe carver): a big unhurried chop to the right, the stone adze swung out at full reach in a burst of wood chips, the canoe prow tucked under his other arm, ending inside the box
 - `southerner-man/tailoring` (Indian-style gold-thread weaver): the spindle flung out to the right on its gold thread, the glittering thread lashing out level at full reach and snapping tight, ending inside the box, the bolt of silk under his arm
-- `southerner-man/survival` (Desert night-walking guide): a long low gliding step to the right, the curved knife slashing out level at full reach, the felt cape flaring behind him
-- `southerner-man/artistry` (Mediterranean tragic cittern-poet): one sharp angry strum on the cittern from a wide stance, a burst of jagged sound waves shooting out to the right edge of the box
+- `southerner-man/survival` (Desert night-walking guide): a low sweeping kick to the right, a blinding wave of sand flung up off his boot to the end of the box, the curved knife held ready in reverse grip, the felt cape flaring
+- `southerner-man/artistry` (Mediterranean glass-cracking tenor): a soaring high note sung out to the right, rings of golden sound rippling out level and shattering in a burst of glittering glass at the end of the box, the rolled opera score held out in his other hand
 - `southerner-man/negotiation` (Desert caravan merchant-prince): a flick of the wrist to the right, the fan of contracts flung out in a fluttering stream of paper slicing to the right edge of the box, the gold scale in his other hand
-- `southerner-man/leadership` (Tribal shell-armored war chief): a huge sweeping blow of the war staff to the right in both hands, its carved head at full reach with feathers streaming, ending inside the box
-- `southerner-man/intimidation` (Mediterranean press-gang boss): the tarred rope's slipknot lassoed out level to the right at full reach and snapping shut inside the box, the cosh held back in his other fist
-- `southerner-man/lore` (Island star-path wayfinder): a sweep of the stick chart to the right, a spray of small glowing star-lights flying out from its shells to the right edge of the box
-- `southerner-man/smithing` (Indian-style crucible-steel smith): a long step to the right, the glowing watered-steel blade thrust out in the tongs like a sword with a hiss of heat at full reach, the forge hammer drawn back in his other fist
+- `southerner-man/leadership` (Tribal shell-armored war chief): a full-body javelin throw to the right, the long war staff hurled out with its feathers streaming and striking at the far end of the box in a burst, his throwing arm extended
+- `southerner-man/intimidation` (Mediterranean bull-grappler): the bullwhip cracked out level to the right at full reach, its lash snapping in a burst at the end of the box, his free hand spread in a grappler's grab
+- `southerner-man/lore` (Island star-path wayfinder): a slow sweep of his open right arm out to the right, a rolling ocean swell rising off the ground and surging to the end of the box where it crashes in white foam, the glowing stick chart in his left hand
+- `southerner-man/smithing` (Indian-style crucible-steel smith): a long step to the right, the glowing blade in the tongs stabbed down into the ground at full reach, a hissing burst of steam and sparks inside the box, the forge hammer drawn back in his other fist
 - `southerner-man/roguery` (Desert bazaar breakfast thief): the stolen apple pitched hard to the right off his front foot, flying level to the right edge of the box, the curved little knife held back in his other hand, his body twisted after the throw
 - `southerner-man/animal-handling` (Indian-style snake charmer): the basket on his hip swung toward the right, the hooded cobra lunging out of it at full reach with its fangs bared, the gourd flute at his lips, ending inside the box
-- `southerner-man/doctor` (Mediterranean gentle arrow-puller): the roll of bandages flung out to the right, unrolling in a long white streamer that snaps tight at full reach inside the box, the arrow forceps in his other hand
-- `southerner-man/alchemy` (Mediterranean seductive perfumer): the cut-glass flask flicked out to the right, a long glowing pink cloud of scent rolling out to the right edge of the box, little hearts bursting in it
-- `southerner-man/beast-form` (Island shark-blooded fisherman): fully changed into the shark-beast and no taller than in the wind-up, still in his breeches, a lunging bite to the right, the jaws gaping at full reach, the coil of fishing line round one wrist
+- `southerner-man/doctor` (Mediterranean gentle arrow-puller): a huge open-palmed shove to the right off his front foot, a soft but heavy burst of force at full reach ending inside the box, the roll of bandages and the arrow forceps tucked under his other arm
+- `southerner-man/alchemy` (Mediterranean olive-oil alchemist): a sweeping toss of the clay jug out to the right, a glowing golden arc of olive oil flung across the box and bursting into a slick shimmer at its end
+- `southerner-man/beast-form` (Island shark-guardian fisherman): fully changed into the shark-beast and no taller than in the wind-up, still in his breeches, a lunging bite to the right, the jaws gaping at full reach, the coil of fishing line round one wrist
 
 ### southerner-woman
 
 - `southerner-woman/two-handed-heavy` (Island earth-oven keeper): a huge flat swing to the right from wide-planted bare feet, the club's broad paddle head sweeping out level at full reach like an oar stroke, a spray of oven ash and sparks ending inside the box
 - `southerner-woman/two-handed-graceful` (Desert great-scimitar dancer): a whirling spin cut to the right, her body turned a full circle on one bare foot, the great-scimitar swept out level at full reach in one hand, the sheer panels flaring, a thin golden arc behind the blade
 - `southerner-woman/polearm` (Tribal lion-spear huntress): a lunging upward thrust to the right as if into a leaping lion, the long spear driven out at a rising slant at full reach in both hands, the back leg straight
-- `southerner-woman/weapon-and-shield` (Indian-style talwar queen): a sweeping draw-cut to the right, stepping forward past the rim of the dhal shield, the talwar sliced out level at full reach in one bright curved arc
+- `southerner-woman/weapon-and-shield` (Indian-style talwar queen): a rising backhand cut to the right, stepping forward past the rim of the dhal shield, the talwar swept up from low by her left hip to head height at full reach in one bright curved arc
 - `southerner-woman/dual-wield` (Indian-style twin-kukri mercenary): a fast double hooking slash to the right from a low step, both kukris whipped out at full reach, two short curved silver arcs crossing in the air
 - `southerner-woman/single-weapon` (Mediterranean torera): a long thrusting lunge to the right over the red muleta swept low in her left hand, the estoque driven out level at full reach, a thin silver flash at its curved tip ending inside the box
 - `southerner-woman/unarmed` (Indian-style kalari fighter): a high flying front kick to the right, one bare foot driven out at head height at full reach, the other knee tucked, both arms thrown back for balance
 - `southerner-woman/unorthodox-melee` (Desert tiger-claw bride): a lunging double rake to the right on one bent knee, both hands slashing out at full reach, the steel tiger claws leaving four crimson streaks in the air
-- `southerner-woman/bow` (Mediterranean island archer): a two-arrow shot to the right, side-on with her sandals planted, the horn bow at full draw, two red-fletched arrows streaking out level side by side and ending inside the box
+- `southerner-woman/bow` (Mediterranean harbour cat-archer): a two-arrow shot to the right, side-on with her sandals planted, the horn bow at full draw, two red-fletched arrows streaking out level side by side and ending inside the box
 - `southerner-woman/crossbow` (Desert caravan-guard arbalester): braced on one knee, the heavy arbalest rested on her raised knee and loosed to the right, one heavy bolt streaking out level and ending inside the box
 - `southerner-woman/throwing` (Island club-throwing champion): a sidearm skimming throw to the right, one knobbed club spinning out level end over end and ending inside the box, the throwing arm at full reach, the back heel kicked up
 - `southerner-woman/firearm` (Desert jezail sniper): kneeling on one knee on the left, the very long jezail fired level to the right, the curved stock at her cheek, a long plume of smoke and the shot ending inside the box
@@ -1809,26 +1809,26 @@
 - `southerner-woman/blood-magic` (Tribal blood-serpent witch): her bleeding palm thrust out to the right, the crimson serpent shooting out along the ground in long coils and striking at full reach inside the box, the bone awl in her other hand
 - `southerner-woman/unorthodox-magic` (Indian-style rangoli witch): one lazy toe-sweep to the right from her bare feet, a glowing rangoli pattern unrolling across the ground and blooming up into sharp petals of coloured light at the far end of the box, the pouch at her hip
 - `southerner-woman/fae` (Mediterranean nymph-glamour vintner): the silver wine cup swung out to the right, a lashing whip of thorny grapevines shooting out level and ending inside the box in a burst of golden pollen
-- `southerner-woman/holy` (Desert sun-disc healer): the lotus staff thrust out to the right, the lotus opening wide and a broad beam of golden light pouring out level, scattering glowing lotus petals and ending inside the box
+- `southerner-woman/holy` (Desert sun-disc healer): the butt of the lotus staff struck down on the left, glowing golden lotus flowers blooming up one after another along the ground to the right, the last one bursting open in a flare of light inside the box
 - `southerner-woman/spirit-nature` (Tribal hornbill-spirit shaman): the feathered staff thrust out to the right, the glowing hornbill diving out level at full reach with its great casqued beak striking, a trail of glowing feathers ending inside the box
 - `southerner-woman/faith` (Mediterranean lighthouse vow-keeper): the lantern pole swung out to the right, a broad lighthouse beam of golden light blazing out level across the box and ending inside it
-- `southerner-woman/draconic` (Desert dragon-graveyard scavenger): a long slash to the right from a lunging stride, the dragon-bone blade swept out level, the pale ghost-dragon surging past her along it and biting at full reach in a cold blue mist that ends inside the box
+- `southerner-woman/draconic` (Desert dragon-graveyard scavenger): a hard overhand chop down to the right with the dragon-bone blade from a lunging stride, the pale ghost-dragon's skull-like head snapping down from above onto the far end of the box in a cold blue mist
 - `southerner-woman/animal-companion` (Desert cheetah princess): standing on the left with one arm flung out to the right, the cheetah sprinting out across the box in a long low blur and pouncing at the end, inside the box
 - `southerner-woman/unorthodox-spirit` (Island conch-caller): the conch blown toward the right, a rolling wave of pale sound rings and three small sea-turtle spirit-lights rushing out level and ending inside the box
 - `southerner-woman/nature` (Indian-style mango-orchard keeper): a big flinging sweep of the bamboo pole to the right, one ripe mango flung from its net and bursting at the far end of the box in golden pulp, the basket at her hip
 - `southerner-woman/athletics` (Island wave-rider): a big sideways swing of the surfboard to the right, its flat face slamming out at full reach with a spray of seawater flying off it and ending inside the box
 - `southerner-woman/mining` (Desert salt-flat miner): a hard overarm chop to the right, the axe swung down at full reach in a burst of white salt chips, the long iron bar upright in her other hand
-- `southerner-woman/cooking` (Mediterranean paella cook): a big flicking swing of the long wooden spoon to the right from planted feet, a spray of hot saffron rice flying out and pattering down at the far end of the box, the paella pan held at her side
+- `southerner-woman/cooking` (Mediterranean paella cook): a shield bash to the right, the huge paella pan held face-out in both hands and rammed forward at full reach off her front sandal, a ringing flash and a spray of hot rice bursting off its face inside the box, the long wooden spoon gripped along one handle
 - `southerner-woman/crafting` (Tribal beadworker): the half-strung bead collar whipped out to the right like a flail at full reach, its loose beads flying off in a bright spray and ending inside the box
 - `southerner-woman/tailoring` (Indian-style block-printer): a sidearm fling to the right, the carved print block spinning out level and stamping a trail of red dye flowers across the air to the far end of the box, the bolt under her arm
-- `southerner-woman/survival` (Tribal jungle tracker): a long flat backhand chop to the right, the machete swept out at full reach in a clean green-glinting arc, her bare feet planted wide
+- `southerner-woman/survival` (Tribal jungle tracker): a leaping downward cleave to the right, the long machete brought down at full reach in a green-glinting vertical arc that ends inside the box, her bare feet off the ground
 - `southerner-woman/artistry` (Mediterranean lusty flamenco dancer): a fierce spinning heel-stamp to the right, the ruffled skirt flaring and the castanets cracking, a crimson shockwave rippling out along the ground from her heel and ending inside the box
 - `southerner-woman/negotiation` (Mediterranean fur-trade factor): the heavy fur sample book swung out to the right at full reach like a club, a burst of loose sable tufts flying and ending inside the box, her boots planted
-- `southerner-woman/leadership` (Island war-canoe captain): a hard overhand chop to the right with the edge of the steering paddle's blade at full reach in both hands, a spray of seawater flying off it, the coat tails flying
+- `southerner-woman/leadership` (Island paddle-race captain): a hard overhand chop to the right with the edge of the steering paddle's blade at full reach in both hands, a spray of seawater flying off it, the coat tails flying
 - `southerner-woman/intimidation` (Indian-style riot-breaker guard-captain): a long downward diagonal cut to the right, the curved sword swept out at full reach in a bright arc, the baton held at her chest, her front foot stamped
-- `southerner-woman/lore` (Mediterranean map-maker): a hard backhand swat to the right with one tightly rolled sea chart at full reach, a burst of paper scraps and ink flecks flying, the other charts under her arm
+- `southerner-woman/lore` (Mediterranean relic curator): the brass magnifying glass slung out to the right on its full chain like a slingstone, cracking at full reach in a bright brass flash inside the box, the paper tags in her other hand
 - `southerner-woman/smithing` (Indian-style goldsmith): a sharp sidearm flick to the right, the glowing gold bangle flung spinning from the tongs like a burning ring and bursting into sparks at the far end of the box, the small hammer in her other fist
-- `southerner-woman/roguery` (Tribal counting-house burglar): the grappling cord flung out to the right, its iron hook flying out at full reach on the taut cord and ending inside the box, the short blade in her other hand
+- `southerner-woman/roguery` (Tribal counting-house burglar): a low skid to the right on one bent leg, the short blade slashed out at full reach in a low orange arc ending inside the box, the capelet flaring, the grappling cord at her hip
 - `southerner-woman/animal-handling` (Island seabird trainer): her gloved arm flung out to the right, the frigatebird diving out level at full reach with its long hooked beak striking, ending inside the box, the basket of fish at her hip
 - `southerner-woman/doctor` (Island reef-healer): a sidearm fling to the right, a big wet glob of green seaweed poultice flying out of the coconut-shell bowl and splatting at the end of the box, the satchel at her hip
 - `southerner-woman/alchemy` (Tribal frog-poison alchemist): the blowpipe-flask at her lips, one tiny glowing dart puffed out level to the right trailing sparkly pink mist and ending inside the box, the frog's gourd at her belt
@@ -1836,11 +1836,11 @@
 
 ### westerner-man
 
-- `westerner-man/two-handed-heavy` (European maul giant): a huge rising upswing to the right from his bent knees, the maul swept up and out in both hands, its iron head at chest height at full reach, wincing apologetically
-- `westerner-man/two-handed-graceful` (European zweihander master): one clean diagonal downward cut to the right from the high guard, stepping in on his front foot, the flame-bladed zweihander's tip ending low at full reach, his face perfectly calm
-- `westerner-man/polearm` (European landsknecht halberdier): a long stumbling lunge to the right, the halberd thrust out level in both hands with its back hook turned to snag at full reach, roaring through the hangover
+- `westerner-man/two-handed-heavy` (European champion-breaker): a crushing downward blow to the right from a wide stance, the maul swung down in both hands, its iron head slamming the ground at full reach in a burst of dust and stone chips
+- `westerner-man/two-handed-graceful` (European zweihander gambler): a long reckless lunge to the right on his bare front foot, the flame-bladed zweihander thrust out level in both hands at full reach, its point ending inside the box, the grin wide
+- `westerner-man/polearm` (European landsknecht halberdier): a heavy staggering chop to the right, the halberd's axe blade brought down from over his head in both fists, biting the ground at full reach at the right end of the box, roaring through the hangover
 - `westerner-man/weapon-and-shield` (European rodelero sergeant): a stepping thrust to the right from behind the rondache, the broad sword driven out level at full reach under the shield's rim
-- `westerner-man/dual-wield` (European falchion turncoat): a backhand slash to the right on a long front step, the falchion's broad blade swept out level at full reach, the parrying dagger held back at his hip
+- `westerner-man/dual-wield` (European orc-raised foundling): a wild double chop to the right on a long front step, the falchion swept out level at full reach and the orc knife following low, roaring
 - `westerner-man/single-weapon` (European rose duelist): a flowing turning cut to the right on a long front step, the slender sword swept out level at full reach, petals of the red rose in his sash scattering along the blade
 - `westerner-man/unarmed` (Roman pankration champion): a lunging grab to the right, shooting forward low on a long front leg, both huge thonged arms reaching out at full reach to seize, the face still bored
 - `westerner-man/unorthodox-melee` (Roman retiarius net-fighter): a long lunging trident thrust to the right, the bronze trident driven out level at full reach in one hand, the weighted net trailing from the other, a sparkling grin
@@ -1851,36 +1851,36 @@
 - `westerner-man/unorthodox-ranged` (Roman joke-stamped slinger): an overhand cast to the right off his front foot, the sling's tail cracking, one stamped lead bullet streaking out level and ending inside the box
 - `westerner-man/fire-magic` (Roman silk pyromancer): a lazy one-handed toss to the right, the ember lobbed off the staff's tip in a high arc and bursting into a big round fireball at the far end of the box
 - `westerner-man/frost-magic` (European winter lord): a courteous flick of the cane out to the right, a flurry of snowflakes swirling out and freezing into a tall block of ice at the far end of the box, the teapot held safe at his chest
-- `westerner-man/lightning-magic` (European storm-painted warrior): a ground smash to the right, the war club slammed down on the ground ahead of him in both fists, a jagged line of blue lightning racing along the ground to the end of the box
+- `westerner-man/lightning-magic` (European storm-painted warrior): a big sidearm swing of the war club out to the right from a wide stance, its crackling head flinging one jagged blue bolt that forks out to the right and ends inside the box
 - `westerner-man/dark-magic` (European shadow prince): a backhand lash to the right, a long black shadow whip cracking out from his ringed hand to the end of the box, its tip curling
 - `westerner-man/elemental-magic` (Roman four-roots philosopher-mage): a big two-handed swing of the quarterstaff to the right like a hammer, four bolts flung off its cap at once: a fireball, an icicle, a rock and a spark, all ending inside the box
 - `westerner-man/blood-magic` (European blood rake): a long lunge to the right, the silver knife slashing out, a crimson blade of hardened blood the length of a sabre growing from it to full reach
-- `westerner-man/unorthodox-magic` (European tattoo warlock): a hooking punch to the right, a long black ink serpent lunging off his arm to the end of the box with its fangs open
-- `westerner-man/fae` (European changeling courtier): a sweeping flourish of the hawthorn wand to the right, a cloud of silver moths streaming out and whirling into a dazzling glamour burst at the far end of the box
+- `westerner-man/unorthodox-magic` (European chalk-door convict): one long slashing stroke of the chalk out to the right on a forward step, a glowing chalk-line hound springing off the stroke and bounding out to full reach, ending inside the box
+- `westerner-man/fae` (European fae-court foundling): a fencer's lunge to the right, the hawthorn wand thrust out at full reach, a stream of silver moths and will-o'-wisps pouring out ahead of it and ending inside the box
 - `westerner-man/holy` (Roman bronze-cuirass healer): a stepping downward blow to the right, the sun-headed mace striking down ahead at full reach in a burst of golden light, the sun shield held close
 - `westerner-man/spirit-nature` (European hare-haunted hedge druid): the yew staff swept forward to the right, the knee-high glowing spirit hare bounding out ahead to the end of the box and kicking out with both hind legs
-- `westerner-man/faith` (Roman eternal-flame keeper): a low bowling throw to the right, a ball of flame flicked from the bronze lamp skipping along the ground in three bouncing bursts to the end of the box, the staff in his other hand
-- `westerner-man/draconic` (Roman dragon-blood prince): a long lunging thrust of the longsword to the right, the green dragon spirit shooting off along the blade and snapping its jaws at the far end of the box
+- `westerner-man/faith` (Roman sacred-chicken keeper): a sweeping staff blow to the right on a long step, the curled tip of the augur's staff swung out level at full reach in a trail of holy gold light, the white hen clutched under his other arm
+- `westerner-man/draconic` (Roman dragon-blood prince): a long level slash to the right on a forward step, the longsword sweeping out at full reach and loosing a crescent of dragonfire that ends inside the box
 - `westerner-man/animal-companion` (European kennelmaster): blowing the brass hunting horn at his lips, the big brown war-hound leaping out to the right at full reach with its jaws wide
-- `westerner-man/unorthodox-spirit` (European bone-casting gravedigger): the knucklebones cast along the ground to the right, pale ghost hands bursting up out of the ground where each one lands, grabbing up all the way to the end of the box, the grave spade in his other hand
-- `westerner-man/nature` (Roman vineyard keeper): an overarm throw to the right, one bunch of grapes from the basket flying out and bursting into a snarl of grapevines at the far end of the box
+- `westerner-man/unorthodox-spirit` (European knocker-friend tin miner): a heavy downward pick blow to the right on a long step, the pick's point striking the ground at full reach, the two glowing knocker spirits darting out ahead with their tiny hammers swinging
+- `westerner-man/nature` (Roman vineyard keeper): an overarm throw to the right, one bunch of dark grapes splitting in the air into a hail of hard grapes that pelts the far end of the box, the basket on his hip
 - `westerner-man/athletics` (European caber-tossing logger): a huge caber toss to the right, the pine caber tipping over end-first out to the right and crashing down at full reach, his arms flung up after it
 - `westerner-man/mining` (European mine blaster): an underarm bowl to the right, the small powder keg rolling along the ground with its fuse fizzing and bursting in a big round blast at the end of the box, the lantern on his belt
-- `westerner-man/cooking` (European mess-sergeant cook): the long iron ladle swung out to the right, a splash of scalding stew flying out in an arc to the end of the box, the meat cleaver held back in his other fist
+- `westerner-man/cooking` (European mess-sergeant cook): a scissoring double strike to the right off his front boot, the meat cleaver chopped down and the long iron ladle hooked up at full reach, two crossing slash trails meeting in an X at the end of the box
 - `westerner-man/crafting` (European siege artificer): the brass siege-engine model on his palm flinging one tiny stone to the right in a high arc, the stone bursting into a big blast at the far end of the box, the hammer in his other hand
-- `westerner-man/tailoring` (European silk-haori couturier): a flick of the wrist to the right, a spray of glinting pins flying out level and ending inside the box, the long shears held back in his other hand
-- `westerner-man/survival` (European woodsman guide): a low hooking chop to the right from a crouch, the hatchet's beard catching at full reach, the bedroll on his back
+- `westerner-man/tailoring` (European silk-haori couturier): a low sweeping cut to the right, the long shears opened wide and swept out at knee height at full reach, scissoring shut in a thin silver crescent at the end of the box, the pincushion on his wrist
+- `westerner-man/survival` (European truffle forager): a long overhand chop to the right on a forward step, the hatchet swung out at full reach, the wicker basket held back at his hip
 - `westerner-man/artistry` (European troupe ringmaster): a long whip crack to the right, the lash snapping out level at full reach with a bang at its tip, his other arm flung back with a flourish
 - `westerner-man/negotiation` (European dowry matchmaker): a smooth sliding step to the right, the stiletto dagger thrust out from his wide sleeve at full reach, the ledger still tucked under his arm
-- `westerner-man/leadership` (Roman trireme captain): a lunging stab to the right, the gladius thrust out low at full reach, his left arm swung back, the stroke mallet in his sash
-- `westerner-man/intimidation` (European chain bruiser): a short calm straight punch to the right with the brass knuckles, a shock ring bursting at full reach, the iron chain swinging from his other fist
-- `westerner-man/lore` (Roman library giant): the huge tome thrown open toward the right, his voice booming out of its pages as a blast of glowing letters rolling to the end of the box
-- `westerner-man/smithing` (Roman helmet-maker): a big swinging hammer blow to the right at full reach, the raising hammer's round face ringing out a burst of sparks, the iron helmet under his other arm
+- `westerner-man/leadership` (Roman trireme captain): a big overhand blow of the wooden stroke mallet down to the right at full reach, a booming drumbeat ring of shockwave bursting from the impact inside the box, the gladius at his hip
+- `westerner-man/intimidation` (European cashiered drill sergeant): a long lashing chain strike to the right on a forward step, the iron chain cracking out straight at full reach, the rattan cane under his other arm
+- `westerner-man/lore` (Roman library giant): standing on the left, the huge iron-bound tome slammed shut between his big hands, a thunderclap shockwave with a crackle of lightning bursting out to the right end of the box
+- `westerner-man/smithing` (Roman helmet-maker): a deep lunge to the right, the iron helmet thrust out at full reach on his gloved left fist like a battering ram, a clang and a burst of sparks, the raising hammer held back in his other hand
 - `westerner-man/roguery` (European tower-climbing burglar): a spinning back-kick to the right, his boot heel driven out at full reach, the silver dagger held back in reverse grip, the scarf flying
 - `westerner-man/animal-handling` (Roman circus stable hand): a charging shoulder barge to the right like a racing horse, his head down and his shoulder leading at full reach, the driver's whip trailing behind him
-- `westerner-man/doctor` (Roman eye-salve doctor): a sharp flick to the right, three stamped salve sticks flung out at full reach like darts, puffs of stinging green powder where they land, the box under his arm, the probe in his belt
-- `westerner-man/alchemy` (European reckless alchemist): a swig from the brass flask, then a huge spray of glowing green flame blown out to the right to the end of the box, the flask in his fist
-- `westerner-man/beast-form` (European gothic gargoyle count): fully changed into the gargoyle-beast, no taller than in the wind-up, still in his plate and red cape, lunging to the right, the slim longsword in one stone fist, the other's black talons raking out at full reach
+- `westerner-man/doctor` (Roman eye-salve doctor): standing on the left, blowing a cloud of stinging yellow eye-salve powder off his open palm, spreading out to the right to full reach, the box under his other arm, the probe in his belt
+- `westerner-man/alchemy` (European ale-and-cure brewer): a great sloshing hurl to the right on a forward step, a wave of fizzing golden ale flung out of the copper tankard in a long arc that ends inside the box
+- `westerner-man/beast-form` (European gothic gargoyle count): fully changed into the gargoyle-beast, no taller than in the wind-up, still in his plate and red cape, a long level slash of the slim longsword to the right, a grey stone-dust arc at full reach
 
 ### westerner-woman
 
@@ -1890,42 +1890,42 @@
 - `westerner-woman/weapon-and-shield` (European rose knight): bashing forward from the left with her feet apart, the rose shield punched out and the arming sword thrusting level to the right past its rim, the point ending inside the box, the tabard flying
 - `westerner-woman/dual-wield` (European masked-ball rapier courtesan): a feint and a thrust: stepping long to the right, the main-gauche flicked out low as the feint while the rapier drives in at full reach, its point ending inside the box, the gown flaring
 - `westerner-woman/single-weapon` (European fencing-school duelist): a wild spinning slash to the right as she trips forward onto one boot, the sabre flung out at full reach in a wide gleaming arc ending inside the box, a surprised little 'oh!' smile
-- `westerner-woman/unarmed` (Roman vigiles night-watch brawler): a hard straight palm strike to the right off a long front step, her arm at full reach, her rear fist chambered at her hip, the lantern swinging at her belt
-- `westerner-woman/unorthodox-melee` (European anchor corsair): a huge level swing to the right, the iron anchor flung out at full reach on its full length of chain and ending inside the box, her boots planted, the coat flaring
+- `westerner-woman/unarmed` (Roman vigiles night-watch brawler): a long low sweeping kick to the right, sinking onto her bent standing leg, her other leg swept out at full reach at ankle height, the lantern swinging at her belt, a curved dust trail ending inside the box
+- `westerner-woman/unorthodox-melee` (European circus strongwoman): a huge swinging blow to the right like a quarterstaff, the iron barbell swept out level in both hands at full reach, its far weight ending inside the box
 - `westerner-woman/bow` (European fairground archery hustler): side-on on the left with her feet apart, the short bow loosed, two arrows streaking level to the right one after the other, a grin
 - `westerner-woman/crossbow` (Roman gastraphetes engineer): side-on on the left with her feet planted, the gastraphetes braced against her belly and loosed level to the right, one heavy bolt streaking out and ending inside the box, a puff of dust at her heel
 - `westerner-woman/throwing` (European grenadier): a low underarm bowling throw, one leg sliding forward, the lit grenade rolling and bouncing along the ground to the right and bursting in a ball of orange fire at the far end of the box
 - `westerner-woman/firearm` (European marine lieutenant): after the volley, a long bayonet lunge to the right, the musket driven out level at full reach in both hands, a wisp of smoke trailing from its muzzle, the bayonet point ending inside the box
 - `westerner-woman/unorthodox-ranged` (Roman burning-mirror savant): standing side-on on the left with her feet apart, the burning-mirror held out in both hands, a thin searing golden beam shooting level to the right and bursting into a small flame at the far end of the box
-- `westerner-woman/fire-magic` (Roman volcano-born pyromancer): the staff's butt struck on the ground on the left, three small lava geysers erupting one after another along the ground to the right, the last ending inside the box, the palla flying
+- `westerner-woman/fire-magic` (Roman Greek-fire keeper): a pumping spray to the right from a braced stance, the siphon-staff levelled in both hands, a gout of sticky sea-fire splashing across the ground at full reach and burning in a low pool inside the box
 - `westerner-woman/frost-magic` (European canal-skater witch): spinning on one skate blade in a skater's pirouette on the left, the frost wand swept out, a ring of sharp ice shards flung out to the right and ending inside the box
 - `westerner-woman/lightning-magic` (European galvanist): standing on the left with her feet apart, both Leyden jars thrust out to the right, a chain of lightning hopping out in three zigzag leaps, the last ending inside the box
 - `westerner-woman/dark-magic` (European grave-bell necromancer): standing side-on on the left, the grave bell swung and tolled toward the right, black rings of sound rippling out, shadowy skeletal arms clawing up out of the ground along them, the last inside the box
 - `westerner-woman/elemental-magic` (European tower magus): standing on the left with her feet apart, the four orbs flung out to the right one after another, a burst of fire, a splash of water, a hurled stone and a gust, the last ending inside the box
-- `westerner-woman/blood-magic` (European blood countess): standing on the left, the silver dagger at her hip, her cut palm flung out to the right, two thorned blood whips twisting into one long thorned lance at full reach, ending inside the box
-- `westerner-woman/unorthodox-magic` (European card seer): a flick of the wrist to the right from a light stance, five glowing cards flying out in a fanned spread at full reach as blades of light, ending inside the box
+- `westerner-woman/blood-magic` (European moon-bath countess): a long lashing crack to the right, a thorned whip of her own blood lashing out from her cut palm at full reach and ending inside the box, the silver dagger held back at her hip
+- `westerner-woman/unorthodox-magic` (European laundry witch): a flinging sweep of her arm to the right, a long white sheet shooting out of the wicker basket and wrapping round and round the spot at full reach, ending inside the box
 - `westerner-woman/fae` (European wisp-lantern smuggler): standing on the left with the lantern held out to the right, the will-o'-wisp darting out of it to the far right in a looping golden trail that dazzles
-- `westerner-woman/holy` (Roman sun-priestess): standing on the left, the sun staff swept forward to the right, a broad fan of golden sunbeams pouring out and searing to the far end of the box
+- `westerner-woman/holy` (Roman sun-priestess): standing on the left, the sun staff upright in her left hand, a kiss blown off her right fingertips, one glowing golden heart of sunlight flying out to the right and bursting in searing light at the far end
 - `westerner-woman/spirit-nature` (European swan-spirit lake witch): the glowing swan spirit flying out to the right at full reach with its wings beating and its beak open in a hiss, a gust of white feathers, she on the left holding the hazel staff out after it
-- `westerner-woman/faith` (European witch-hunter): standing on the left, the chained brazier swung out to the right on its full chain, a thick pale wave of warding smoke billowing out and ending inside the box, the ledger held open in her other hand
+- `westerner-woman/faith` (European witch-hunter): standing on the left, the silver-bound ledger thrust open to the right, a chain of glowing silver letters lashing out of it like a manacle and snapping shut at the far end of the box, the brazier at her wrist
 - `westerner-woman/draconic` (Roman draco-standard bearer): a charging lunge to the right, the draco standard thrust forward level in both hands, its dragon head breathing a gout of fire along its streaming tail, ending inside the box, the short sword at her hip
-- `westerner-woman/animal-companion` (European menagerie wolf-tamer): standing on the left, the whip cracked out to the right in command, the big grey wolf leaping out at full reach to the right with its jaws open, ending inside the box
-- `westerner-woman/unorthodox-spirit` (European puppeteer): standing on the left, both hands flung forward working the glowing strings, the knee-high marionette soldier leaping out to the right at full reach with its tiny sword thrust, ending inside the box
+- `westerner-woman/animal-companion` (European menagerie wolf-tamer): standing on the left with both arms flung up in a showgirl's ta-da, the grey wolf leaping out to the right in one high circus arc across the box and landing jaws first at the far end
+- `westerner-woman/unorthodox-spirit` (European ghost-seamstress): a long stitching thrust to the right, the silver needle stabbed out at full reach trailing a glowing thread, a flock of small ghost-wisps streaming along it and ending inside the box
 - `westerner-woman/nature` (Roman hillside beekeeper): standing on the left, the honeycomb frame swept out to the right, a buzzing swarm of angry bees streaming out at full reach and ending inside the box, the smoker puffing in her other hand
 - `westerner-woman/athletics` (European vaulting scout): a vaulting kick: the pike shaft planted on the left and her body swung out to the right round it, both sandals kicking out at full reach, ending inside the box, the scarf flying
-- `westerner-woman/mining` (Roman marble quarrier): a hard sidearm throw to the right off her front foot, the iron chisel hurled spinning out and cracking into a burst of marble shards at the far end of the box, the pick in her other fist
+- `westerner-woman/mining` (Roman dreaming quarrier): a huge downward pick blow to the right on a long step, the pick's point striking the ground at full reach in a burst of white marble chips, the chisel in her apron
 - `westerner-woman/cooking` (European lusty camp cook): a big overarm throw to the right, the warm pie flying out and splatting at the far end of the box in a burst of crust and filling, the wooden spoon in her other hand
-- `westerner-woman/crafting` (European clockwork tinkerer): a lunging swing of the hammer to the right at full reach, the clockwork beetle clinging to its head and shooting a spray of hot sparks that ends inside the box, the wrench in her harness
-- `westerner-woman/tailoring` (European lace-maker): a flick of the wrist to the right, a spray of pins and wooden bobbins on threads lashing out at full reach and snaring like a net, the lace pillow in her other arm
+- `westerner-woman/crafting` (European clockwork tinkerer): the clockwork beetle let loose, scuttling along the ground out to the right and bursting into a big spray of sparks, springs and gears at the far end of the box, the hammer held up in her right hand, the wrench in her harness
+- `westerner-woman/tailoring` (European lace-charm maker): a whirling throw to the right, a dozen wooden bobbins flung off the lace pillow on long threads, wrapping round the spot at full reach and ending inside the box
 - `westerner-woman/survival` (European alpine guide): a long hooking swing of the ice axe to the right from a braced stance, its pick at full reach and a spray of ice chips ending inside the box, the walking staff braced in her other hand
-- `westerner-woman/artistry` (European tavern siren): standing on the left with her feet apart, singing one high ringing note to the right over the strummed lute, rings of glittering sound rolling out and shattering at the far end of the box
-- `westerner-woman/negotiation` (European silk-road heiress): a whipping swing to the right, the heavy coin purse flung out at full reach on its long cord and bursting in a spray of gold coins at the far end of the box, the ledger under her arm
-- `westerner-woman/leadership` (Roman legate in orc iron): a driving legionary thrust to the right off a stamping front foot, the gladius stabbed out at full reach, a bright streak ending inside the box, the war horn at her hip
-- `westerner-woman/intimidation` (Roman arena lanista): a long whip crack to the right from a planted stance, the lash snapping out at full reach and cracking at the far end of the box, the token in her other fist
-- `westerner-woman/lore` (Roman shorthand secretary): a sharp throw to the right, the bronze stylus flung level at full reach like a dart, her arm out straight, the wax tablet in her other hand
-- `westerner-woman/smithing` (Roman bronze-caster): a big sweeping fling of the ladle to the right, a splash of glowing molten bronze flying out and spattering at the far end of the box, the tongs and the statue at her apron
+- `westerner-woman/artistry` (European bawdy comedienne): a spinning throw to the right, the tambourine flung out flat like a discus at full reach, jingling, ending inside the box
+- `westerner-woman/negotiation` (European silk-road heiress): a sharp high kick of her purple heeled slipper to the right, the slit skirt flaring over the emerald shorts, a bright impact burst at full reach inside the box, the ledger hugged under her arm and the purse swinging
+- `westerner-woman/leadership` (Roman legate in orc iron): a full-tilt shoulder charge to the right in her orc iron, the spiked pauldron leading at full stride, an iron-ringing impact burst at the end of the box, the gladius held back low, the war horn swinging at her hip
+- `westerner-woman/intimidation` (Roman arena lanista): the brass arena token flicked off her thumb to the right, streaking out with a gold trail and striking at the far end of the box with a ringing gong-burst, the long whip coiled in her other hand
+- `westerner-woman/lore` (Roman shorthand secretary): a sharp downward chop to the right with the edge of the folded wax tablet at full reach, a loud clack and a burst of wax flakes inside the box, the bronze stylus in her other hand
+- `westerner-woman/smithing` (Roman flattering bronze-caster): a sloshing fling to the right, a splash of glowing molten bronze flung out of the ladle in a low arc that ends inside the box, the tongs at her hip
 - `westerner-woman/roguery` (Roman villa forger): a sudden step to the right, the rolled deed flourished as a distraction while the stiletto flashes out of her sleeve in a quick thrust at full reach, ending inside the box
-- `westerner-woman/animal-handling` (European goatherd): a twirling spin to the right on one boot, the shepherd's crook swung round at waist height with the hook leading at full reach, ending inside the box, the bone whistle at her throat
-- `westerner-woman/doctor` (Roman siege surgeon): a quick sidearm throw to the right, three bronze scalpels flung out from the open tool roll and streaking to the far end of the box, the satchel at her hip
-- `westerner-woman/alchemy` (European blast-proof alchemist): a big overarm throw to the right, the bubbling flask flying out and exploding in a huge ball of purple fire and smoke at the far end of the box, the funnel in her other hand
-- `westerner-woman/beast-form` (European nightwing duchess): fully changed into the night beast, still gowned and no taller than in box 13, swooping low to the right, the cane in one claw, the other claw raking out at full reach, three red trails inside the box
+- `westerner-woman/animal-handling` (European goatherd): standing on the left with her feet set apart, one shrill blast on the bone whistle, a cone of pink sound waves streaking out to the right and ending inside the box, the crook upright in her other hand
+- `westerner-woman/doctor` (Roman siege surgeon): a sidearm hurl to the right, the small round-bladed bronze saw spinning flat through the air like a discus to the far end of the box, a gleaming ring trail behind it, the satchel at her hip
+- `westerner-woman/alchemy` (European orc-warband salve-brewer): an overarm hurl to the right on a forward step, the bubbling flask flying out and bursting at full reach in a green flash and a cloud of stinging smoke, the salve pot on her hip
+- `westerner-woman/beast-form` (European night-opera diva): as the bat-winged night beast, the cane hooked on one clawed wrist, wings flung wide, a shrieking high note blasting from its jaws to the right in rippling rings of sound that end inside the box
