@@ -42,7 +42,8 @@ export function applySets(spec: string | undefined): string[] {
   return parts.filter(Boolean).map(kv => {
     const [path, raw] = kv.split('=') as [string, string];
     const keys = path.split('.');
-    let o = P as unknown as Record<string, unknown>;
+    // E-0355: `HABITS.x=v` sets an auto-player habit (policy.ts) the same way, so habits are searched like numbers (and the playstyle switch)
+    let o = (keys[0] === 'HABITS' ? (keys.shift(), HABITS) : P) as unknown as Record<string, unknown>;
     for (const k of keys.slice(0, -1)) { if (!(k in o)) throw new Error(`--set: no P.${path}`); o = o[k] as Record<string, unknown>; }
     const last = keys.at(-1)!;
     if (!(last in o)) throw new Error(`--set: no P.${path}`);
@@ -491,13 +492,14 @@ function unitsTable(runs: SeedRun[]): string {
   return lines.join('\n');
 }
 
-/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits); blocked (a met recruit waits with a
- *  free room and the limit stops the hire); the Thrall masters who worked last week, the thralls and the handled share. */
-interface ManSeen { used: number; limit: number; full: boolean; blocked: boolean; masters: number; thralls: number; share: number }
+/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits); blocked (a met recruit waits and the
+ *  limit stops the hire: E-0355, the free-room clause dropped, since the auto-player buys no room at the limit, so it never fired); rooms
+ *  full (no free room though the limit would let one more merc in); the Thrall masters who worked last week, the thralls and the handled share. */
+interface ManSeen { used: number; limit: number; full: boolean; blocked: boolean; roomsFull: boolean; masters: number; thralls: number; share: number }
 function manSeen(s: GameState): ManSeen {
   const masters = s.base.masters ?? 0, thralls = s.roster.thralls.length, full = !manpowerFits(s, 'merc');
-  const blocked = full && s.roster.met.some(m => !m.captive) && freeRooms(s) > 0;
-  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, blocked, masters, thralls, share: handledShare(masters, thralls) };
+  const blocked = full && s.roster.met.some(m => !m.captive), roomsFull = !full && freeRooms(s) <= 0;
+  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, blocked, roomsFull, masters, thralls, share: handledShare(masters, thralls) };
 }
 /** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit and the first hire it blocked. */
 function manpowerTable(runs: SeedRun[]): string {
@@ -508,7 +510,15 @@ function manpowerTable(runs: SeedRun[]): string {
     const full = r.weeks.filter(x => x.man.full).length, first = r.weeks.find(x => x.man.blocked)?.week;
     const unh = r.weeks.filter(x => x.man.thralls > 0 && x.man.share < 1 - 1e-9).length;
     return `seed ${r.seed}: ${at.join(' · ')} · at the limit ${full} wk · first hire blocked wk ${first ?? '-'} · weeks with thralls unhandled ${unh}`;
-  }).join('\n');
+  }).join('\n') + '\n' + manpowerBands(runs);
+}
+/** E-0355: by band, all seeds: the share of seed-weeks at the manpower limit, with a met recruit blocked by it, with the rooms (not the limit) full. */
+function manpowerBands(runs: SeedRun[]): string {
+  const bands: [number, number][] = [[1, 10], [11, 20], [21, 40], [41, 60], [61, 120], [121, 240]];
+  return 'by band (share of seed-weeks): ' + bands.filter(([a]) => runs.some(r => r.weeks.length >= a)).map(([a, b]) => {
+    const ws = runs.flatMap(r => r.weeks.filter(x => x.week >= a && x.week <= b)), n = Math.max(1, ws.length);
+    return `wk ${a}-${b} at limit ${pct(ws.filter(x => x.man.full).length / n)}, hire blocked ${pct(ws.filter(x => x.man.blocked).length / n)}, rooms full ${pct(ws.filter(x => x.man.roomsFull).length / n)}`;
+  }).join(' · ');
 }
 
 /** BT-011: the rungs paid by the end and the week each was first paid (the ignoring player must reach each, later). */
@@ -704,7 +714,7 @@ function dumpRuns(runs: SeedRun[], file: string): void {
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
       sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, va: w.vaults, inj: w.injuries,
-      gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
+      gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, mp: [w.man.used, w.man.limit, +w.man.full, +w.man.blocked, w.man.thralls, w.man.masters], /* E-0355 */ gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
   }))));
 }
 
