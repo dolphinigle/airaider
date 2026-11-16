@@ -218,7 +218,7 @@ export const P = {
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
     // D-0809 point 3 (soft cap): past the top tier's cap a room or cell can still be bought, each at the rising price x this per room past the cap (compounding); the balancer's
     extraRoomGrowth: 2,
-    thrallHousing: 0.75,     // D-0810, D-0813, D-0816: a thrall takes this much of the overall manpower limit (a merc 1); captives in the pens take none
+    thrallHousing: 0.5,      // D-0810, D-0813, D-0843 (was 0.75, D-0816): a thrall takes this much of the overall manpower limit (a merc 1), so a Thrall master and his four thralls take three; captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)
     seedFromTier: 2,         // D-0644 (designer: "water building should not require water to build i think. its a weird starting game wall"): only a good of this tier or above takes a seed, so a tier-1 raw good (water, flax), the opening's basics, never costs itself to start (from tier 2 the seed is a mid-game price, its shortfall paid in gold)
@@ -320,8 +320,9 @@ export const P = {
       prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
       otherBase: 2, otherPerDepth: 2, otherPerBought: 1, // Captives, Production, Quest: 2 + 2 × depth + nodes bought there
     },
-    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + perRung x the ladder's rungs paid (never falls); the balancer's
-    manpower: { base: 6, perRung: 0.5 },
+    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + perRung x the ladder's rungs paid (never falls); the balancer's.
+    // D-0839, D-0840: a soft cap: while over it, every merc's Morale and every thrall's Terror supports ceil(points over x overLevels) levels fewer (floor Lv 1)
+    manpower: { base: 6, perRung: 0.5, overLevels: 3 },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
     slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige); room or cell 1 + copies past the start

@@ -61,6 +61,7 @@ export interface Merc {
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
+  over?: number;           // D-0840: the levels the company's manpower overage takes off what that score supports (a derived read of the roster and the limit kept by base's syncOver after every step; absent within the limit; never on a captive)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
   roomAsk: RelicType[];    // D-0427: the one Type its room's (a thrall's cell's) relic slot takes (D-0589); dealt when made (D-0431)
   equipAsk: RelicType[];   // D-0427: the one Type its equipped relic slot takes (D-0589); [] for a thrall (no equipped slot)

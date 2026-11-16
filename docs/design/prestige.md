@@ -19,7 +19,7 @@ Prestige itself is the visible opening aspiration, with a reachable next milesto
 
 ## The ladder: small rungs and big prizes (D-0426 item 4)
 
-**Every rung also raises the overall manpower limit (D-0815, built 2026-11-16):** the limit is `P.prestige.manpower` base 6 + perRung 0.5 x the rungs paid (mercs + 0.75 a thrall must stay within it; [base.md](base.md) "Housing"). Fame is what lets a company grow: there is no other upgrade for it, and the ladder (each rung dearer, no last one) is its soft cap. Each rung's line says "+0.5 manpower limit (to N)" beside its prize in both UIs (the top bar's next rung, the Prestige screen's next rung and rung marks, the text UI's Prestige list); reaching a rung reports the new limit ("The manpower limit rises to 8.5.", and a line on the rung's popup).
+**Every rung also raises the overall manpower limit (D-0815, built 2026-11-16):** the limit is `P.prestige.manpower` base 6 + perRung 0.5 x the rungs paid (mercs + 0.5 a thrall, D-0843; a soft cap: over it everyone's Morale supports fewer levels, D-0839, D-0840; [base.md](base.md) "Housing"). Fame is what lets a company grow: there is no other upgrade for it, and the ladder (each rung dearer, no last one) is its soft cap. Each rung's line says "+0.5 manpower limit (to N)" beside its prize in both UIs (the top bar's next rung, the Prestige screen's next rung and rung marks, the text UI's Prestige list); reaching a rung reports the new limit ("The manpower limit rises to 8.5.", and a line on the rung's popup).
 
 D-0426 item 4: "The Prestige ladder (D-0366/D-0367, D-0422) is where the big prizes (a 3★+ ticket, a relic) land at known milestones; quests give the small frequent rewards." The build (Claude's reading; every number `P.prestige.ladder`, the balancer's):
 

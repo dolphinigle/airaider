@@ -15,7 +15,7 @@ import { ALL_SKILLS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, GameEvent, GameState, Merc } from '../types';
 import { err, idNum, round1, tally } from '../util';
 import { starText } from '../text';
-import { activeNodes, activeSlots, freeCells, houseUnit, joinBlock, jobOutput, manpowerFits, manpowerFull } from '../base';
+import { activeNodes, activeSlots, freeCells, houseUnit, joinBlock, jobOutput, manpowerWarn } from '../base';
 import { awayIds } from '../contracts/read';
 import { baseLevel, gainSkillXp, lessonWeeks, maxHp, unitStar, unitWorth } from './index';
 import { unknownValue } from './tickets';
@@ -160,7 +160,7 @@ export function captiveChoices(s: GameState): Choice[] {
   if (sc.name === 'building' && sc.id === PIT) return lessonChoices(s);
   if (sc.name !== 'pens' || !pensOpen(s)) return [];
   const out = lessonChoices(s), fee = P.captives.upgradeFee;
-  if (s.base.buildings['Captive Quarters'] && !joinBlock(s, 'thrall') && s.gold >= fee) { // D-0813: a free cell and room under the manpower limit
+  if (s.base.buildings['Captive Quarters'] && !joinBlock(s, 'thrall') && s.gold >= fee) { // D-0813: a free cell (D-0839: the manpower limit warns, upgradeWarn)
     for (const c of s.roster.pens ?? []) out.push({
       id: `cup${idNum(c.id)}`, group: 'enthrall', cmd: { t: 'enthrall', unit: c.id },
       label: `Upgrade ${c.name} ${starText(unitStar(c))} to a thrall for ${fee} gold (a free cell; one-way: works Jobs under Terror from Lv 1)`,
@@ -177,9 +177,17 @@ export const upgradeFee = (): number => P.captives.upgradeFee;
 export function upgradeBlock(s: GameState): string {
   if (!(s.roster.pens ?? []).length) return '';
   if (!s.base.buildings['Captive Quarters']) return 'Upgrade to a thrall: build the Captive Quarters first (its cells hold thralls).';
-  if (joinBlock(s, 'thrall')) return `Upgrade to a thrall: ${joinBlock(s, 'thrall')}`; // a full cell block, then the manpower limit (D-0813)
+  if (joinBlock(s, 'thrall')) return `Upgrade to a thrall: ${joinBlock(s, 'thrall')}`; // a full cell block (D-0813)
   if (s.gold < P.captives.upgradeFee) return `Upgrade to a thrall: needs ${P.captives.upgradeFee} gold (have ${s.gold}).`;
   return '';
+}
+
+/** D-0839, D-0840: the warning before an upgrade that would put (keep) the company over the manpower limit, both UIs; '' when it
+ *  fits or the upgrade is not open (upgradeBlock says why). Nothing is blocked by it. */
+export function upgradeWarn(s: GameState): string {
+  if (!(s.roster.pens ?? []).length || upgradeBlock(s) || !s.base.buildings['Captive Quarters']) return '';
+  const w = manpowerWarn(s, 'thrall');
+  return w ? `Upgrade to a thrall: ${w}` : '';
 }
 
 /** D-0428: apply a Pit lesson or an upgrade (already checked against choices()). */
@@ -197,7 +205,7 @@ export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: s
   }
   const fee = P.captives.upgradeFee;
   if (!s.base.buildings['Captive Quarters'] || freeCells(s) <= 0) return err(ev, 'No free cell.');
-  if (!manpowerFits(s, 'thrall')) return err(ev, manpowerFull(s, 'thrall')); // D-0813, D-0815
+  const over = manpowerWarn(s, 'thrall'); // D-0839: the overall manpower limit blocks nothing; the line says what going over costs
   if (s.gold < fee) return err(ev, `The upgrade needs ${fee} gold.`);
   // D-0428 item 7: one-way; keeps identity, stars, skills (BASE levels and their XP), traits; Lv 1 with 0 XP; Terror from now on
   s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
@@ -209,7 +217,7 @@ export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: s
   const outRelic = houseUnit(s, c.id, true);
   s.gold -= fee;
   tally(s, 'enthrall');
-  ev.push({ t: 'enthrall', unit: c.id, text: `${c.name} becomes a thrall in a cell for ${fee} gold (gold ${s.gold}).${outRelic ? ` ${outRelic} does not fit the cell's slot and goes back to the stock.` : ''}` });
+  ev.push({ t: 'enthrall', unit: c.id, text: `${c.name} becomes a thrall in a cell for ${fee} gold (gold ${s.gold}).${outRelic ? ` ${outRelic} does not fit the cell's slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}` });
 }
 
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its sale price, its Pit lesson. No Level, XP, wage or Morale: a captive never works. */
@@ -246,8 +254,9 @@ export function pensLines(s: GameState): string[] {
     pit ? `${PIT}: ${pitStudents(s).length}/${P.captives.pitSeats} lesson seats, Trainer output about ${pitOutput(s)} WP = ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} XP a WP)` : `No ${PIT}: build it to train captives' skills.`,
     `Upgrade: ${upgradeLine(s)}`,
   ];
-  const block = upgradeBlock(s), waiting = pensWaiting(s), bs = captiveBuyers(s);
+  const block = upgradeBlock(s), warn = upgradeWarn(s), waiting = pensWaiting(s), bs = captiveBuyers(s);
   if (block) out.push(block);
+  if (warn) out.push(warn); // D-0840: before the click
   if (waiting) out.push(waiting, ...(freePens(s) <= 0 ? [pensFull(s)] : []));
   if (bs.length) out.push(`Captive buyers on the board (accept on the Contracts Office):`, ...bs.map(({ o, n }) => `  ${n}. ${o.text} ${buyerFit(s, o)}`));
   out.push(ro.pens.length ? 'Captives:' : '  (no captives: keep one from a captive Stranger on Unknowns)');

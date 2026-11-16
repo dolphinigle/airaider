@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerFits, manpowerFull, needItems, ownGoods, placeTier, slotName } from '../base';
+import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -90,7 +90,7 @@ export function starCap(star: number): number {
 /** The trained part after its caps: merc level (hard, D-0291) and Morale's (Terror's) level (D-0298). */
 export function trainedLevel(m: Merc, skill: SkillName): number {
   const sk = m.skills[skill];
-  return sk ? Math.min(sk.level, m.level, Math.max(1, m.moraleLevel)) : 0;
+  return sk ? Math.min(sk.level, m.level, supported(m)) : 0;
 }
 
 /**
@@ -140,7 +140,7 @@ export function effLevelText(m: Merc, skill: SkillName): string {
 }
 
 /** D-0390: the level a unit works and fights at: its real level, held down to what Morale (Terror) supports (the real level and the wage stay). */
-export const workingLevel = (m: Merc): number => Math.min(m.level, Math.max(1, m.moraleLevel));
+export const workingLevel = (m: Merc): number => Math.min(m.level, supported(m));
 
 /** HP from the working level (D-0390) and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
 export function maxHp(m: Merc): number {
@@ -156,13 +156,21 @@ export function wage(m: Merc): number {
 }
 
 export const xpToNext = (m: Merc): number => P.roster.xpToNext[m.level] ?? Infinity;
-/** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a thrall's Terror) meets the next level's need. */
-export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= (P.morale.forLevel[m.level + 1] ?? Infinity);
-/** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now; the same comparison as the click's. */
+/**
+ * D-0390, D-0840: THE level a unit's Morale (a thrall's Terror) supports now: what its score supports (`own`: the stored
+ * moraleLevel, or the score's own level), less the levels the manpower overage takes (m.over, kept by base's syncOver), floor Lv 1.
+ * Every reader of "the level Morale supports" (the skill cap, the working level, the level-up click, the XP bar, the screens) goes through here.
+ */
+export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.max(1, own - (m.captive ? 0 : (m.over ?? 0)));
+/** D-0298, D-0840: the Morale (Terror) Lv `level` needs now: the table's figure, as many levels up as the overage takes (Infinity past the table). */
+export const moraleNeed = (m: Merc, level: number): number => P.morale.forLevel[level + (m.captive ? 0 : (m.over ?? 0))] ?? Infinity;
+/** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a thrall's Terror) meets the next level's need (D-0840: over the manpower limit, a higher one). */
+export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= moraleNeed(m, m.level + 1);
+/** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score (the same comparison as the click's), through `supported`. */
 export function supportLevel(m: Merc): number {
   let lv = 1;
   for (let L = 2; L < P.morale.forLevel.length; L++) if (m.morale >= P.morale.forLevel[L]!) lv = L; else break;
-  return lv;
+  return supported(m, lv);
 }
 /** D-0390: the most XP the merc's bar holds: one full bar for the next level (P.roster.xpBank levels' worth). */
 export const xpRoom = (m: Merc): number => xpToNext(m) * P.roster.xpBank;
@@ -180,12 +188,13 @@ export interface XpBar {
 }
 export function xpBar(m: Merc): XpBar {
   const need = xpToNext(m), maxed = m.level >= P.roster.maxLevel, support = supportLevel(m);
-  const needMorale = maxed ? null : (P.morale.forLevel[m.level + 1] ?? null);
+  const needMorale = maxed ? null : (Number.isFinite(moraleNeed(m, m.level + 1)) ? moraleNeed(m, m.level + 1) : null);
   const full = !maxed && m.xp >= need, frozen = !maxed && m.level > support;
   const blocked = !maxed && (frozen || (full && !canLevelUp(m)));
   const stat = m.thrall ? 'Terror' : 'Morale';
-  const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}, below Lv ${m.level}`
-    : blocked ? `bar full and held: Lv ${m.level + 1} needs ${stat} ${needMorale}, has ${round1(m.morale)}`
+  const lost = m.captive ? 0 : (m.over ?? 0), over = lost ? ` (${lost} fewer: over the manpower limit)` : ''; // D-0840
+  const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}${over}, below Lv ${m.level}`
+    : blocked ? (needMorale == null ? `bar full and held: no ${stat} reaches Lv ${m.level + 1} while over the manpower limit` : `bar full and held: Lv ${m.level + 1} needs ${stat} ${needMorale}${lost ? ' while over the manpower limit' : ''}, has ${round1(m.morale)}`)
     : full ? 'bar full: level up' : '';
   return { xp: m.xp, need: maxed ? null : need, full, frozen, blocked, support, needMorale, why };
 }
@@ -1180,13 +1189,13 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       const m = ro.met.find(x => x.id === cmd.unit);
       if (!m || m.captive) return err(ev, 'No such Stranger.');
       if (freeRooms(s) <= 0) return err(ev, 'No free Dormitory room.'); // D-0300
-      if (!manpowerFits(s, 'merc')) return err(ev, manpowerFull(s, 'merc')); // D-0813, D-0815: the overall manpower limit
+      const over = manpowerWarn(s, 'merc'); // D-0839: the overall manpower limit blocks nothing; the hire's line says what going over costs
       ro.met = ro.met.filter(x => x.id !== m.id);
       m.joined = s.week;
       ro.mercs.push(m);
       const out = houseUnit(s, m.id, false); // D-0427: a relic left in the room that the newcomer's slot does not take goes back to the stock
       tally(s, 'hire');
-      ev.push({ t: 'hire', unit: m.id, text: `Hired ${m.name}.${out ? ` ${out} does not fit the room's slot and goes back to the stock.` : ''}` }); // D-0327: its art is the fixed set's (artKey), no image call
+      ev.push({ t: 'hire', unit: m.id, text: `Hired ${m.name}.${out ? ` ${out} does not fit the room's slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}` }); // D-0327: its art is the fixed set's (artKey), no image call
       return;
     }
     case 'pitLesson': case 'enthrall': return applyCaptiveCommand(s, cmd, ev);

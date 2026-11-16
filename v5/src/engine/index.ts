@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
+import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
 import { applyRosterCommand, dealAsk, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { OFFICE, applyContractsCommand, contractsChoices, dealBoard, newContracts } from './contracts';
@@ -24,7 +24,7 @@ export {
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeNeed, forgeNote, forgeRaises, forgeWork, forgerOf, needText, raiseLine, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
-  PIT, YARD, bestBase, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeFee, upgradeLine,
+  PIT, YARD, bestBase, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeWarn, upgradeFee, upgradeLine,
   // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
   STRENGTHS, STRENGTH_WORD, curveText, firstType, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, skillLean, skillLeans, starCurve, ticketShown,
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
@@ -35,7 +35,7 @@ export {
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   metLastWeek, metWeeksLeft, // D-0605
   INN_SEEK_NODE, innDealSteps, innSeek, innSeekOpen, innSeekable, innSteps, // D-0669, D-0690, D-0712: the Inn's Wanted notice
-  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, marketTicketText, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
+  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, marketTicketText, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
@@ -48,7 +48,7 @@ export type { IconShape } from './data';
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export type { Rung, RungView } from './base';
-export { TORTURE, handledShare, handling, joinBlock, limitLines, manpowerFits, pastCapText, manpowerFull, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, unhandledWarning } from './base'; // D-0813, D-0815, D-0812 point 3
+export { TORTURE, handledShare, handling, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, unhandledWarning } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { Handling, ManKind, ManpowerView } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
@@ -126,6 +126,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   }
   // history lines are never changed once written, so they are shared, not copied (the save grows by one line a week)
   const s: GameState = { ...clone({ ...input, history: [] }), history: input.history.slice() }, ev: GameEvent[] = [];
+  syncOver(s); // D-0840: a state made or loaded outside step carries the overage it has now
   switch (ROUTE[cmd.t]) {
     case 'week': applyWeekCommand(s, cmd as Extract<Command, { t: 'open' | 'back' | 'endWeek' | 'continue' }>, ev); break;
     case 'base':
@@ -140,8 +141,10 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
   syncWorn(s); // D-0431: an equipped relic's effect follows Relic.slot (placed, taken out, sold, its merc gone)
+  syncOver(s); // D-0840: the manpower overage's lost levels follow the roster and the limit at once (a hire, a dismissal, a rung paid)
   settle(s, ev);
   syncWorn(s);
+  syncOver(s);
   pruneAi(s);
   return { state: s, events: ev };
 }

@@ -3,7 +3,7 @@
 // the one on its base tile). A pure read of the engine's weekPlan(): each card's facts are the warning's fields, its sentence is
 // the card's tip (D-0467).
 
-import { NEED_GLYPH, PLAN_LANES as LANES, buildingKey, hungerPreview, weekPlan, type PlanRow, type PlanWarning } from '../../engine/index';
+import { NEED_GLYPH, PLAN_LANES as LANES, buildingKey, hungerPreview, mpText, weekPlan, type PlanRow, type PlanWarning } from '../../engine/index';
 import type { Choice, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { cap, goodIcon, unitById } from '../look';
@@ -47,6 +47,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'squad': return { icon: '⚔️', title: `${w.n ?? 0}/${w.of ?? 0}`, tone: 'bad' };
     case 'offers': return { icon: '📜', title: `${w.n ?? 0} expire`, tone: 'warn' };
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
+    case 'manpower': return { icon: '👥', title: `Over by ${mpText(w.n ?? 0)}: everyone −${w.of ?? 0} Lv`, tone: 'bad' };
   }
 }
 

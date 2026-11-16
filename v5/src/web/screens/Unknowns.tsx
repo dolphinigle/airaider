@@ -10,7 +10,7 @@ import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
-  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
+  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
   attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
@@ -77,7 +77,7 @@ function MetTimer({ s, m }: { s: GameState; m: Merc }) {
 function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
   const sell = findChoice(cs, 'sell', c => c.id === m.id);
-  const room = joinBlock(s, 'merc'), pen = pensFull(s), noRoom = freeRooms(s) <= 0; // D-0813: a full Dormitory, else the manpower limit
+  const room = joinBlock(s, 'merc'), pen = pensFull(s), noRoom = freeRooms(s) <= 0; // D-0813: a full Dormitory (D-0839: the manpower limit only warns)
   return (
     <div className={`un-met${m.captive ? ' cap' : ''}`} data-testid="met-card">
       <Splash m={m} name={m.name} className="un-splash" />
@@ -97,7 +97,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
         {(m.leans ?? []).length > 0 && <LeanChips leans={m.leans ?? []} />}
         <div className="un-acts">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="go big" why={room}>{`Hire 🪙${wage(m)}/wk`}</ChoiceBtn>}
-          {!m.captive && !hire && <span data-testid="no-room"><Chip icon={noRoom ? '🛏' : '👥'} text={noRoom ? 'No room' : 'Manpower full'} tone="bad" tip={[noRoom ? 'No room' : 'Manpower full', room]} /></span>}
+          {!m.captive && !hire && <span data-testid="no-room"><Chip icon="🛏" text={noRoom ? 'No room' : 'Not now'} tone="bad" tip={[noRoom ? 'No room' : 'Not now', room || null]} /></span>}
           {!m.captive && !hire && byId(cs, 'toroom') && <span data-testid="to-room"><ChoiceBtn c={byId(cs, 'toroom')} send={send} kind="big">🛏 Get a room ▸</ChoiceBtn></span>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="go big" why={pen}>Keep in pen</ChoiceBtn>}
           {m.captive && !keep && <span data-testid="no-pen"><Chip icon="⛓" text="No pen" tone="bad" tip={['No pen', pen]} /></span>}
@@ -160,10 +160,11 @@ export function Unknowns({ s, cs, send, act }: ScreenProps) {
           <header className="un-mh">
             <h3 className="k-ptitle">Just met</h3>
             {recruits && <Chip icon="🛏" n={Math.max(0, freeRooms(s))} text="free" tone={freeRooms(s) > 0 ? 'plain' : 'bad'} tip={['Free Dormitory rooms', freeRooms(s) > 0 ? 'a hire takes one' : housingFull(s, 'room')]} />}
-            {recruits && <Chip icon="👥" text={manpowerView(s).text} tone={manpowerFits(s, 'merc') ? 'plain' : 'bad'} tip={['Manpower', manpowerView(s).breakdown, 'a hire takes 1']} />}
+            {recruits && <Chip icon="👥" text={manpowerView(s).text} tone={manpowerFits(s, 'merc') ? 'plain' : 'bad'} tip={['Manpower', manpowerView(s).breakdown, 'a hire takes 1', manpowerFits(s, 'merc') ? null : 'a hire goes over the limit: see the line below']} />}
             {captives && <Chip icon="⛓" n={Math.max(0, freePens(s))} text="free" tone={freePens(s) > 0 ? 'plain' : 'bad'} tip={['Free pens', `${ro.pens.length}/${penCap(s)} held`, freePens(s) > 0 ? 'a keep takes one' : pensFull(s)]} />}
           </header>
           {recruits && joinBlock(s, 'merc') && <p className="warnline" data-testid="hire-block">{joinBlock(s, 'merc')}</p>}
+          {recruits && !joinBlock(s, 'merc') && manpowerWarn(s, 'merc') && <p className="warnline" data-testid="manpower-warn">👥 {manpowerWarn(s, 'merc')}</p>}
           {ro.met.map(m => <MetCard key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </section>
       )}

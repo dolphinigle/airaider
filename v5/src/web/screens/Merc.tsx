@@ -118,8 +118,11 @@ function MoraleList({ s, m, at, onClose }: { s: GameState; m: Merc; at: HTMLElem
             <b className="mc-mlv">{sg(r.value)}</b>
           </div>
         ))}
+        {ms.over && <div className="mc-mlrow down" data-testid="morale-over" {...tip([ms.over, 'until the company is back within the manpower limit (top bar)'])}>
+          <span className="mc-mlic" aria-hidden="true">👥</span><span className="mc-mlname">{ms.over}</span><b className="mc-mlv">−{ms.lost} Lv</b>
+        </div>}
         <div className="mc-mlrow total" data-testid="morale-total" {...tip(['Total', 'after this week as planned', `now ${num(ms.now)}`])}><span className="mc-mlic" aria-hidden="true">{ms.stat === 'Terror' ? '⛓' : '🙂'}</span><span className="mc-mlname">Total</span><b className="mc-mlv"><MoraleArrow now={ms.now} after={ms.total} /></b></div>
-        <div className="mc-mlneed" data-testid="morale-need">{ms.need == null ? 'Top level' : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
+        <div className="mc-mlneed" data-testid="morale-need">{`Supports Lv ${ms.support} · `}{ms.level >= P.roster.maxLevel ? 'Top level' : ms.need == null ? `Lv ${ms.level + 1} out of reach while over the limit` : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
       </div>}
     </Popover>
   );

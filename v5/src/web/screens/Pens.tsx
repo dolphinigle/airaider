@@ -14,7 +14,7 @@ import type { CaptiveOffer, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
   PIT, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, freeCells, freePens, penCap, pensFull, pensLines,
-  pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, upgradeBlock, upgradeFee, upgradeLine, weeksText,
+  pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, upgradeBlock, upgradeWarn, upgradeFee, upgradeLine, weeksText,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice } from '../look';
 import { StarRow } from '../icons';
@@ -150,6 +150,7 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}
       </span>} />
+      {upgradeWarn(s) && <p className="note bad" data-testid="manpower-warn">👥 {upgradeWarn(s)}</p>}
       {bs.length > 0 && <div className="pn-buyers" data-testid="captive-buyers">{bs.map(({ o }) => <Buyer key={o.id} s={s} o={o} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
       {ro.pens.length
         ? <div className="pn-grid">{ro.pens.map(c => <CaptiveCard key={c.id} s={s} cs={cs} send={send} c={c} />)}</div>

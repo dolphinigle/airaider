@@ -3,7 +3,7 @@
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, handling, joinBlock, materialSummary, pensFull, pensLines,
+  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, handling, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
   healFeeText, equipOpensAt, forgeStep, ticketFrom, relicSlotState,
@@ -19,7 +19,8 @@ export function metLines(s: GameState): string[] {
   if (!ro.met.length) return [];
   // D-0466, D-0467: the ticket's leans as given, each with its roll (the reveal output); who they are, as the GUI's met card draws it (X2 review)
   const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))} ${metLeaveText(s, m)}: ${unitSummary(m)}${greetingOf(s, m) ? `\n     “${greetingOf(s, m)}”` : ''}\n     Who they are: ${whoText(m)}\n     Leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
-  if (ro.met.some(m => !m.captive) && joinBlock(s, 'merc')) out.push(`  ${joinBlock(s, 'merc')}`); // a full Dormitory, else the manpower limit (D-0813)
+  if (ro.met.some(m => !m.captive) && joinBlock(s, 'merc')) out.push(`  ${joinBlock(s, 'merc')}`); // a full Dormitory (D-0813)
+  else if (ro.met.some(m => !m.captive) && manpowerWarn(s, 'merc')) out.push(`  ${manpowerWarn(s, 'merc')}`); // D-0840: before the hire, what going over costs
   if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;
 }
@@ -48,7 +49,8 @@ function moraleLines(s: GameState, m: Merc): string[] {
   return [
     `  ${ms.stat} after this week, where it comes from:`,
     ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
-    `    Total ${moraleArrowText(ms.now, ms.total)}${ms.need == null ? ' (top level)' : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
+    ...(ms.over ? [`    👥 ${ms.over} (-${ms.lost} Lv)`] : []), // D-0840
+    `    Total ${moraleArrowText(ms.now, ms.total)} · supports Lv ${ms.support}${ms.level >= P.roster.maxLevel ? ' (top level)' : ms.need == null ? ` · Lv ${ms.level + 1} out of reach while over the limit` : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
   ];
 }
 
