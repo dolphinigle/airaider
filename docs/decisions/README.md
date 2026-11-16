@@ -752,4 +752,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0873](D-0873-clay-is-dug-at-the-work-yard.md) | Clay is dug at the Work Yard; the Workshop's stone-to-clay recipe goes | accepted | designer | 2026-11-17 |
 | [D-0874](D-0874-salt-seasoning-and-salted-meat-bath-salts-from-stone.md) | Salt drops to tier 3 and gains Seasoning (Food tier 4) and salted meat; the Hygiene need's tier 2 takes stone as bath salts in place of basic clothes | accepted | designer | 2026-11-17 |
 | [D-0875](D-0875-cheese-is-milk-and-salt.md) | Cheese is made from milk and salt | accepted | designer | 2026-11-17 |
+| [D-0876](D-0876-no-salted-meat.md) | No salted meat; salt stays at tier 3 for cheese | accepted | designer | 2026-11-17 |
 <!-- index:end -->
