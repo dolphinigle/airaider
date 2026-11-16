@@ -765,4 +765,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0886](D-0886-bath-oil-and-bath-salts-in-hygiene-seasoning-leaves-food.md) | Hygiene takes oil at tier 2 and salt at tier 3; Seasoning leaves the Food need's tier 4 | accepted | designer | 2026-11-17 |
 | [D-0887](D-0887-no-stone-in-hygiene.md) | No stone in the Hygiene need | accepted | designer | 2026-11-17 |
 | [D-0888](D-0888-gloves-a-new-good-for-clothing-tier-3.md) | Gloves, a new good (leather + wool at the Tailor), fill the Clothing need's tier 3 | accepted | designer | 2026-11-17 |
+| [D-0889](D-0889-the-smithy-s-tier-3-toggle-is-smith-s-gloves.md) | The Smithy's tier-3 toggle is Smith's Gloves (gloves), replacing Coal Fire (coal) | accepted | designer | 2026-11-17 |
 <!-- index:end -->
