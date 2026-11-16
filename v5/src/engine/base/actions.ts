@@ -19,7 +19,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { AUTO_NODE, BEDS_NODE, FORGE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
-import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
+import { accessLock, hasAccess, healFeeText, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tilePrice } from './tiles';
 
@@ -665,7 +665,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
         return;
       }
       const r = researchOpen(s).find(x => x.id === cmd.building);
-      if (!r || !r.ready) return err(ev, `${cmd.building} can't be researched now (its parent first, D-0307).`);
+      if (!r || !r.ready) return err(ev, `${cmd.building} can't be researched now (its parent first).`);
       if (r.cost > prestigeFree(s)) return err(ev, `${cmd.building}: needs ◆${r.cost} free.`); // D-0308
       s.base.research.push(r.id);
       newEntry(s, { kind: 'research', building: r.id, node: null, label: `Research: ${r.id}`, cost: r.cost });
@@ -806,7 +806,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
-      info(ev, `${m.name} works as ${j.name} at ${b.name}.`);
+      info(ev, j.kind === 'patient' ? `${m.name} rests in a bed at the ${b.name}${m.injuries[0] ? `: ${m.injuries[0].name}, ${healFeeText(s, m)}` : ''}.` : `${m.name} works as ${j.name} at ${b.name}.`); // D-0671: a bed, not a job
       return bark(s, m, j.kind === 'patient' ? 'gift' : 'job', ev); // D-0625; D-0784 (designer): a Patient bed is thanked for, not taken as a job
     }
     case 'unassign': {
@@ -826,7 +826,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     case 'placeRelic': {
       const r = s.roster.relics.find(x => x.id === cmd.relic);
       if (!r || !slotOpen(s, cmd.slot)) return err(ev, 'That relic slot is not open.');
-      if (!fitsSlot(s, r, cmd.slot)) return err(ev, `${r.name} is a ${r.type}; ${slotName(s, cmd.slot)} takes ${askText(s, cmd.slot)} (D-0427).`);
+      if (!fitsSlot(s, r, cmd.slot)) return err(ev, `${r.name} is a ${r.type}; ${slotName(s, cmd.slot)} takes ${askText(s, cmd.slot)}.`);
       const cur = relicIn(s, cmd.slot);
       if (cur && cur.id !== r.id) cur.slot = null;
       if (!r.slot) tally(s, 'place'); // moving a placed relic is not progress (D-0292: no reward for rotating)

@@ -218,8 +218,23 @@ for (const [b, t] of Object.entries(trees)) {
 const research = { source: 'docs/research-mock.html', sections, trees, genericTree };
 
 // ---------- write ----------
+// The pages cite their records ("(D-0427)", "upgrade (D-0799):"); the game shows this text to the player, who never sees a record
+// id, so every string value loses its ids here: an id alone in brackets drops with the brackets, "(D-0574: the one Magic building)"
+// keeps its words, a bare id drops. Keys never change.
+const ID = String.raw`\b[DE]-\d{4}(?:\s*(?:\.\.|to)\s*[DE]-\d{4})?(?:\s+items?\s+\d+(?:\s*(?:,|and)\s*\d+)*)?\b`;
+function noRecordIds(t) {
+  if (!/\b[DE]-\d{4}\b/.test(t)) return t;
+  return t
+    .replace(/\s*\(([^()]*)\)/g, (all, inner) => {
+      if (!new RegExp(ID).test(inner)) return all;
+      const rest = inner.replace(new RegExp(`${ID}\\s*:\\s*`, 'g'), '').replace(new RegExp(`(?:\\s*[,;]\\s*)?${ID}`, 'g'), '').replace(/^\s*[,;]\s*/, '').trim();
+      return rest ? ` (${rest})` : '';
+    })
+    .replace(new RegExp(`\\s*${ID}`, 'g'), '');
+}
+const clean = v => (typeof v === 'string' ? noRecordIds(v) : Array.isArray(v) ? v.map(clean) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, clean(x)])) : v);
 mkdirSync(OUT, { recursive: true });
-const write = (f, j) => writeFileSync(resolve(OUT, f), JSON.stringify(j, null, 1) + '\n');
+const write = (f, j) => writeFileSync(resolve(OUT, f), JSON.stringify(clean(j), null, 1) + '\n');
 write('ledger.json', ledger);
 write('research.json', research);
 

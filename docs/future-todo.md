@@ -73,6 +73,26 @@ The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, ve
 - Bears on: the base's bottom bar and idle bench, the quest board's squad picker and squad bar, the Job board, the roster screen. Text-UI parity stays (the text UI assigns by command).
 - Same day, already done: the hover card column is gone (a right-click opens the unit card), the base grid is five buildings wide.
 
+## FT-012 — "Orb of augmentation" and the like: rare items that add a skill to a merc
+
+**Status:** future todo, not designed · **Reported:** 2026-11-16 · **When:** after v5, or at its very end
+
+The designer, 2026-11-16, verbatim: "add a future todo after or end of v5: "orb of augmentation" and the likes, e.g., "give a merc without combat skill a randomc obmat skill" or "give a merc with less than 3 non combat skill a non combat skill"."
+
+- A family of rare items in the Path of Exile currency mould (the name is from its Orb of Augmentation), each with a condition on the merc and one effect: a merc with no combat skill gains a random combat skill; a merc with fewer than 3 non-combat skills gains a non-combat skill.
+- They grow a merc the player already has, which fits "units are grown, not replaced" (D-0468).
+- To design then: the list of items and conditions, whether the gained skill is random or chosen, its star, how rare and where they drop. Related: FT-010 (the rare item that raises a skill's star) and the Material currencies of forge.md rule 8 (Reforge, Lift, Add) are the same family and should be designed together.
+
+## FT-013 — Idea pool: quests that reward events, and quests that cause a bad event when ignored
+
+**Status:** idea only, not to be implemented · **Reported:** 2026-11-16 · **When:** for the quest design session with the designer
+
+The designer, 2026-11-16, verbatim: "add to idea pool (not impl): quets can also reward events, and some quests if ignore trigger bad events"
+
+- **A quest's reward can be an event**: besides gold, goods and Unknowns, winning a quest brings on a weekly event (the events of FT-003 and events.md).
+- **Some quests punish being ignored**: a quest left on the board unsent triggers a bad event.
+- Both give the board a reason to choose beyond pay and odds, which is what the designer finds missing in quests ("i dont get the "meaningful choice" i was hoping to get there, but we need to design this together"). Bring them to that session with the standing nightmare quest (D-0804) and the earlier idea of events that involve certain mercs.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

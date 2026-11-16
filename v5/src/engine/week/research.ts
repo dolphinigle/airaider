@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
@@ -297,7 +297,12 @@ const nodeIcon = (name: string, n: NodeDef): string => {
 /** The places of a slot or room node now (Build's plus the copies bought), for "+1 place (2 → 3)". */
 function placesNow(name: string, n: NodeDef, b: BuildingState | undefined): number {
   if (n.kind === 'room') return b ? b.rooms.length : HOUSING[name]?.[0] ?? 0;
-  if (n.kind === 'slot') return b ? (b.jobs[n.job!]?.slots ?? baseSlots(name, n.job!)) : baseSlots(name, n.job!);
+  if (n.kind === 'slot') {
+    if (!b) return baseSlots(name, n.job!);
+    // D-0799: the Patient beds upgrade opens the first bed, so before it is bought the next bed is counted after that one
+    const beds = JOBS[name]?.[n.job!]?.kind === 'patient' && !b.nodes[BEDS_NODE] ? baseSlots(name, n.job!) : 0;
+    return (b.jobs[n.job!]?.slots ?? baseSlots(name, n.job!)) + beds;
+  }
   return 0;
 }
 

@@ -2,7 +2,7 @@
 
 .fg { display: grid; grid-template-columns: minmax(160px, 200px) minmax(0, 1fr) minmax(200px, 280px); gap: var(--s4); align-items: start; }
 .fg.nofits { grid-template-columns: minmax(160px, 200px) minmax(0, 1fr); }
-.fg-empty { display: flex; align-items: center; gap: var(--s2); margin: 0; padding: var(--s4); color: var(--muted); font-weight: 600; }
+.fg-empty { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin: 0; padding: var(--s4); color: var(--muted); font-weight: 600; }
 .fg-empty span { font-family: "Game Emoji", var(--body); font-size: var(--i-lg); }
 .fg-empty.small { padding: var(--s2); }
 .fg-empty.small span { font-size: var(--i-md); }
@@ -42,11 +42,13 @@
 .fg-pick { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: var(--s2) var(--s3); }
 .fg-cap { padding-top: var(--s3); font-size: var(--t-sm); font-weight: 600; color: var(--muted); min-width: 40px; }
 .fg-step { grid-column: 2; display: inline-flex; align-items: center; gap: var(--s2); }
-.fg-tiles { display: flex; flex-wrap: wrap; gap: var(--s2); }
-.fg-tile { position: relative; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; color: var(--ink); cursor: pointer;
+.fg-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: var(--s2); }
+.fg-tile { position: relative; display: grid; justify-items: center; align-content: start; gap: 2px; min-width: 0; min-height: 64px; padding: var(--s1) 2px var(--s3); color: var(--ink); cursor: pointer;
   background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1);
   transition: transform var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease); }
-.fg-tile.sk { width: 40px; height: 40px; }
+.fg-tile.sk { min-height: 56px; }
+/* the name under the icon (a fact written, not a hover): 12px, wraps on a long name */
+.fg-tn { font: 600 var(--t-xs)/1.15 var(--body); color: var(--ink); text-align: center; overflow-wrap: anywhere; max-width: 100%; }
 .fg-tile:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--focus); }
 .fg-tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
 .fg-tile.on { border: 2px solid var(--focus); background: var(--panel); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 40%, transparent), var(--sh1); }
@@ -57,7 +59,7 @@
 .fg-tb { position: absolute; top: -8px; right: -8px; }
 .fg-tc { position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); padding: 0 var(--s1); white-space: nowrap;
   font: 700 var(--t-xs) var(--mono); color: var(--bad); background: var(--bad-soft); border: 1px solid var(--bad); border-radius: var(--r-pill); }
-.fg-tiles.types { gap: var(--s3) 6px; padding-bottom: var(--s1); }
+.fg-tiles.types { row-gap: var(--s3); padding-bottom: var(--s1); }
 .fg-tiles.skills { row-gap: var(--s3); }
 
 .fg-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--hair); }
@@ -85,6 +87,9 @@
 .fg-relic.up .fg-ribbon { background: var(--ok); }
 .fg-relic.down .fg-ribbon { background: var(--bad); }
 .fg-rg { font-family: "Game Emoji", var(--body); font-size: var(--i-xl); line-height: 1; }
+.fg-rtype { font-weight: 700; color: var(--muted); }
+.fg-nofit { display: flex; align-items: center; gap: var(--s2); margin: 0; padding: var(--s2); font-weight: 600; color: var(--ink); }
+.fg-nofit .gi { width: 28px; height: 28px; }
 .fg-where { display: inline-flex; align-items: center; gap: var(--s1); font-weight: 600; }
 @keyframes fg-land { from { transform: translateY(-24px) scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
 
@@ -135,8 +140,6 @@
 .fg-mlabel { font-weight: 700; font-size: var(--t-sm); text-align: center; overflow-wrap: anywhere; }
 .fg-mneed { font: 600 var(--t-xs) var(--mono); color: var(--muted); }
 .fg-mstate { font-size: var(--t-xs); font-weight: 700; color: var(--focus); }
-.fg-tile.ty { width: auto; min-width: 62px; height: 72px; padding: var(--s1) var(--s1) 20px; grid-template-rows: auto auto; gap: 2px; }
-.fg-tn { font-size: var(--t-xs); font-weight: 600; line-height: 1; }
 .fg-exptext { font-size: var(--t-sm); }
 .fg-go { font-weight: 600; }
 @media (max-width: 700px) { .fg-top, .fg-side { grid-template-columns: minmax(0, 1fr); } }
@@ -149,8 +152,9 @@
   .fg-pick { grid-template-columns: minmax(0, 1fr); }
   .fg-cap { padding-top: 0; }
   .fg-step { grid-column: 1; }
-  .fg-tile { width: 44px; height: 44px; }
-  .fg-tile.sk { width: 40px; height: 40px; }
+  .fg-tiles { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+  .fg-tile.sk { min-height: 56px; }
+/* the name under the icon (a fact written, not a hover): 12px, wraps on a long name */
   .fg-go { margin-left: 0; flex: 1 1 100%; }
   .fg-go .btn.big { width: 100%; }
   .fg-why { text-align: left; }

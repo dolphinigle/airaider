@@ -42,7 +42,8 @@ describe('D-0802, D-0797, D-0798: the Forge is its own building', () => {
     const notices = r.events.filter((e): e is Extract<GameEvent, { t: 'notice' }> => e.t === 'notice');
     expect(notices.length).toBe(1);
     const n = notices[0]!;
-    expect(n.go).toBe('forge');
+    expect(n.go).toBe('unknowns'); // its Material waits as an Unknown: the next step is to identify it
+    expect(n.text).toContain('unknowns');
     expect(n.lines.join(' ')).toContain('A Material arrived with it');
     expect(n.lines.join(' ')).toContain('Any craft works here');
     expect(n.lines.join(' ')).not.toMatch(/Smithy/);

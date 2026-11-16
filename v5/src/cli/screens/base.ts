@@ -272,7 +272,7 @@ const NEEDS_SCREEN: Render = s => {
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
-  out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on, D-0450):` : 'Scores last week (Morale / what the next level needs):');
+  out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');
   for (const m of units) {
     const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the unmet needs' penalties, D-0546)

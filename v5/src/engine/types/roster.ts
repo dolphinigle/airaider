@@ -216,7 +216,7 @@ export type RosterEvent =
   | { t: 'find'; at: FindAt; kind: FindKind; star: number; ref: string; headline: string; detail: string; text: string }
   // D-0798: a first-time unlock's notice (the relic forge opening): a title, the lines the player needs (written, never a hover) and
   // the screen its button goes to; `text` the whole block for the text UI. The web UI shows it as the reward popup once.
-  | { t: 'notice'; id: string; title: string; lines: string[]; go: 'forge' | null; text: string }
+  | { t: 'notice'; id: string; title: string; lines: string[]; go: 'forge' | 'unknowns' | null; text: string }
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }

@@ -58,7 +58,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
-  if (isHalt(s) && P.calendar.haltBuildings.includes(building)) return 'gathers no food in winter (D-0426; its other ticked goods go on)';
+  if (isHalt(s) && P.calendar.haltBuildings.includes(building)) return 'gathers no food in winter (its other ticked goods go on)';
   if (BUILDINGS[building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[building] ?? 0)}`;
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
