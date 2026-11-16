@@ -225,7 +225,7 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
 .k-layer { position: fixed; inset: 0; display: grid; }
 .k-drawer-layer { z-index: var(--z-drawer); }
 .k-modal-layer { z-index: var(--z-modal); place-items: center; padding: var(--s4); }
-.k-pop-layer { z-index: var(--z-drawer); }
+.k-pop-layer { z-index: calc(var(--z-modal) + 20); } /* E-0357 (D-0848): above a modal it opens from (the Morale list from the unit-card popup), under toasts and tips */
 .k-pop-layer.flat { position: fixed; inset: 0 auto auto 0; width: 0; height: 0; }
 .k-backdrop { position: absolute; inset: 0; background: color-mix(in srgb, var(--dark) 55%, transparent); animation: k-fade var(--m) var(--ease); }
 .k-ohead { display: flex; align-items: center; gap: var(--s2); padding: var(--s3) var(--s3) var(--s2) var(--s4); border-bottom: 1px solid var(--hair); flex: none; }

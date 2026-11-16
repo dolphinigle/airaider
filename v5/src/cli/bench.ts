@@ -14,7 +14,7 @@ import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '..
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, workerWp } from '../engine/base';
 import { goodValue, isDread, itemDrawShare, needItems } from '../engine/base/tree';
-import { freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
+import { freeCells, freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -496,11 +496,13 @@ function unitsTable(runs: SeedRun[]): string {
  *  overage takes off (0 within the limit); blocked (E-0355: a met recruit waits while no merc fits: the limit no longer blocks a hire,
  *  D-0839, but the auto-player holds to it); rooms full (no free room though the limit would let one more merc in); the Thrall masters
  *  who worked last week, the thralls and the handled share. */
-interface ManSeen { used: number; limit: number; full: boolean; lost: number; blocked: boolean; roomsFull: boolean; masters: number; thralls: number; share: number }
+interface ManSeen { used: number; limit: number; full: boolean; lost: number; blocked: boolean; roomsFull: boolean; cellsFull: boolean; masters: number; thralls: number; share: number }
 function manSeen(s: GameState): ManSeen {
   const masters = s.base.masters ?? 0, thralls = s.roster.thralls.length, full = !manpowerFits(s, 'merc');
   const blocked = full && s.roster.met.some(m => !m.captive), roomsFull = !full && freeRooms(s) <= 0;
-  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: levelsLost(s), blocked, roomsFull, masters, thralls, share: handledShare(masters, thralls) };
+  // E-0357 (D-0854): the cells full with a captive waiting in the pens while the limit would take one more thrall
+  const cellsFull = !!s.base.buildings['Captive Quarters'] && manpowerFits(s, 'thrall') && freeCells(s) <= 0 && s.roster.pens.length > 0;
+  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: levelsLost(s), blocked, roomsFull, cellsFull, masters, thralls, share: handledShare(masters, thralls) };
 }
 /** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit,
  *  D-0840: weeks over it and the most points over. */
@@ -517,10 +519,10 @@ function manpowerTable(runs: SeedRun[]): string {
 }
 /** E-0355: by band, all seeds: the share of seed-weeks at the manpower limit, with a met recruit waiting at it, with the rooms (not the limit) full. */
 function manpowerBands(runs: SeedRun[]): string {
-  const bands: [number, number][] = [[1, 10], [11, 20], [21, 40], [41, 60], [61, 120], [121, 240]];
+  const bands: [number, number][] = [[1, 10], [11, 20], [21, 60], [61, 120], [121, 240]];
   return 'by band (share of seed-weeks): ' + bands.filter(([a]) => runs.some(r => r.weeks.length >= a)).map(([a, b]) => {
     const ws = runs.flatMap(r => r.weeks.filter(x => x.week >= a && x.week <= b)), n = Math.max(1, ws.length);
-    return `wk ${a}-${b} at limit ${pct(ws.filter(x => x.man.full).length / n)}, recruit waiting ${pct(ws.filter(x => x.man.blocked).length / n)}, rooms full ${pct(ws.filter(x => x.man.roomsFull).length / n)}`;
+    return `wk ${a}-${b} at limit ${pct(ws.filter(x => x.man.full).length / n)}, recruit waiting ${pct(ws.filter(x => x.man.blocked).length / n)}, rooms full ${pct(ws.filter(x => x.man.roomsFull).length / n)}, cells full ${pct(ws.filter(x => x.man.cellsFull).length / n)}`;
   }).join(' · ');
 }
 
@@ -718,7 +720,7 @@ function dumpRuns(runs: SeedRun[], file: string): void {
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
-      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, va: w.vaults, inj: w.injuries,
+      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, /* E-0357 */ va: w.vaults, inj: w.injuries,
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, mp: [w.man.used, w.man.limit, +w.man.full, +w.man.blocked, w.man.thralls, w.man.masters], /* E-0355 */ gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
   }))));
 }

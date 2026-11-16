@@ -234,6 +234,7 @@ Rules:
 - **Habits, not numbers, fixed the full tree's broken lines: the Forge researched once two Prestige buildings stand (1 of 6 seeds by week 120 to 6 of 6, week 18), the Torture Chamber once a thrall stands with upgrades capped by master places (weeks with thralls unhandled 76-100 to 8-51), gold levels from idle gold (idle gold after 120 41% to 22%)** (E-0355)
 - **After a large critic rewrite, run one more fresh critic.** The E-0354 men's critic changed 96 of 180 rows; a second fresh read found 22 more, several made by the first critic's rewrites (two shinobi suits, two open-kimono ronin, three caravan men) (E-0354)
 - **Pose wording that names a figure gets it drawn: 'the foe' or 'the enemy' in a pose, another person in a work pose, ghosts of people.** Say 'to the right', give the trade a solo moment, use wisps or spirit lights (E-0354)
+- **Rank a choice by the hands the wanted Jobs leave free, not the best hand on the base.** The forge ordered the Type of a crafter held on a Prestige Job and the Forger worked at skill 0 (met 24%); ranking by free hands and exempting the one-week Forger place from the sole-hand keep met 74%. Same class: the pens counted every Intimidation hand and upgraded thralls no master took (E-0357)
 
 ## Doesn't work
 

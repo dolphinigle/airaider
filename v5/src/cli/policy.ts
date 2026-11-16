@@ -19,7 +19,7 @@
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import {
-  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
+  P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
@@ -126,7 +126,9 @@ export const HABITS = {
   pensWant: 55,           // the Captives' Yard (the pens) is researched at this score once Captive Quarters stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
   pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
-  masterSlot: 90,         // D-0812 point 3 (D-0816): each Thrall master place the thralls need (one a thrallsPerMaster thralls) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120)
+  masterSlot: 101.5,      // D-0812 point 3 (D-0816): the first Thrall master place (the first thrallsPerMaster thralls) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120); E-0357: 90 -> 101.5, above prestigeHoldSlot (the staffing's sole-hand rule still keeps a Prestige building's only possible worker on it)
+  masterSlotMore: 90,     // E-0357: ... each further place the thralls need ranks here, except in a thrall company ('many': masterSlot for every place); at 101.5 for every player seed 1 lost 5 rungs by week 60 (the masters came off the Prestige buildings)
+  masterPlaceWant: 85,    // E-0357: a Thrall master place is bought at this score once the places are full with captives waiting (was 70: a Prestige-short thrall company bought every tier step first and stayed at 4 thralls on one place to week 60)
   keepCaptiveStar: 0,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it). B3 (D-0448, E-0116): 2 -> 0, free pens hold every captive until a better one needs the room (captiveReplace): weeks ending with captives in the pens 0-48 -> 26-108 of ~100, Pit XP 519 -> 5247, Captive buyers filled 49 -> 109
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   upgradeReserve: 2,      // upgrades a captive to a thrall only with a free cell and gold past the fee of this many gold reserves
@@ -148,6 +150,8 @@ export const HABITS = {
   // D-0453: the endless gold-only output boosts are the gold sink: bought from gold the goal does not need, the fastest payback first
   boostPaybackWeeks: 30,  // buys a boost only while it pays back (at last week's production) within this many weeks (E-0355: 80 bought none either in 240 weeks: late output of 6-8 WP a building pays a 400 g copy back in 100+ weeks)
   boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
+  vaultPaybackWeeks: 60,  // E-0357 (D-0850: decay 2% gold, 0.5% goods, 3% perishable): a Guild Vaults level is wanted (vaultWant) while what it saves a week (a tenth of the base decay of the gold held and the stock, at the peg) pays its gold and goods back within this many weeks (a level is permanent and the game runs ~240 weeks; at 40 none paid back by week 120: 600 gold + 18 WP against ~15 gold a week saved at 7,000 gold held)
+  vaultWant: 70,
   goldLevels: true,       // E-0355 (D-0491): gold levels on staffed Prestige and need buildings from gold the goal does not need (goldLevelAct; never bought before)
   tileUnused: 0.5,        // D-0549: buys a tile where this much of the week's work goes unused (and one more tile would take work)
   // D-0474 (D-0308, D-0468): Skill Star-up, the units' sink: a used skill (its Job's, a fighter's battle skill) the star holds back
@@ -491,7 +495,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -885,6 +889,8 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   const own = ownSlotPrio(s, b, k, copy, x);
   return x.makers.has(b) ? Math.max(own, copy ? 70 : 90) : own;
 }
+/** E-0357: the rank of a Thrall master place past the first: a thrall company's above the Prestige holds, else below them. */
+const masterRank = (): number => (HABITS.thralls === 'many' ? HABITS.masterSlot : HABITS.masterSlotMore);
 function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
   const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
   const need = NEED_OF[b];
@@ -894,7 +900,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
   // D-0812 point 3: one Thrall master (a merc) handles thrallsPerMaster thralls: as many copies as the thralls need rank as the first
   // (served or not: Discipline's tier 1 has no item, the masters' work is its service)
-  if (need === 'Discipline' && copy < Math.ceil(s.roster.thralls.length / P.captives.thrallsPerMaster)) return HABITS.masterSlot;
+  if (need === 'Discipline' && copy < Math.ceil(s.roster.thralls.length / P.captives.thrallsPerMaster)) return copy ? masterRank() : HABITS.masterSlot;
   if (need) return !x.servable.has(need) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
@@ -1018,7 +1024,9 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       // D-0453 build (U1): a hand who alone can still work a wanted slot further down is kept for it when another hand can take
       // this one (seed 1: the only Lore holder went to the Farm, the Library stood empty, held fell to 1 and the water yield
       // stayed dark for six weeks while the Laborers' Prestige-free slots, D-0455, never dimmed to free a hand)
-      if (free.length > 1) {
+      // E-0357: not on the Forge: its Forger works one week a Material, so the best crafter leaves its Job for that week (kept for a
+      // Workshop it alone could work, the Forge took a Crafting 0.9 thrall while the Crafting 8.5 hand made goods)
+      if (free.length > 1 && sl.building !== FORGE) {
         const sole = new Set<string>();
         for (let k = i + 1; k < slots.length; k++) {
           if (slots[k]!.prio < HABITS.wantedSlot) break; // sorted: the rest are below it too
@@ -1208,7 +1216,14 @@ function pensAct(s: GameState): Act | null {
   const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
   if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
   // D-0812 point 3: a thrall only while the mercs who could master it (Intimidation, not on the squad) can handle one more
-  const masters = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && JOBS[TORTURE]?.[0] && canWork(m, JOBS[TORTURE][0])).length;
+  // E-0357: counting only the masters the wanted Jobs would give: the one on the place, the hands ranked under a further master place,
+  // and with nobody on it the first (it outranks a Prestige hold); counting every Intimidation hand upgraded a fifth to eighth thrall
+  // that the hand holding the Library never mastered (seed 1: 7 thralls, 1 master, handled 57%)
+  const tj = JOBS[TORTURE]?.[0], jobs = desiredJobs(s), key = `${TORTURE}#0`;
+  const can = tj ? s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && canWork(m, tj)) : [];
+  const on = can.filter(m => jobs.want.get(m.id) === key).length, rank = (m: Merc): number => jobs.prio.get(m.id) ?? 0;
+  const more = can.filter(m => jobs.want.get(m.id) !== key && rank(m) <= masterRank()).length;
+  const masters = on + more + (!on && can.some(m => rank(m) > masterRank() && rank(m) <= HABITS.masterSlot) ? 1 : 0);
   // E-0355: and only while the Thrall master places can take them (each handles thrallsPerMaster); before the Torture Chamber stands, one
   // master's worth (it is researched once a thrall stands): without it the auto-player kept 8-10 thralls on one master or none
   const places = s.base.buildings[TORTURE] ? Math.min(masters, s.base.buildings[TORTURE]!.jobs[0]?.slots ?? 0) : 1;
@@ -1523,7 +1538,11 @@ function forgeAct(s: GameState): Act | null {
   // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: a Type lean one first (cheaper), else
   // the asked Type with the best Forger; with no empty slot, the best Type lean
   const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
-  const home = allUnits(s).filter(u => !awayIds(s).includes(u.id));
+  // E-0357: ranked by the Forgers who can actually come: a unit the wanted Jobs hold above the Forger's place (a Prestige hold, the
+  // Mess Hall, a short ration's maker) stays there, so its skill must not pick the Type (E-0355: Literature ordered for the Library's
+  // Scribe, the Forger who came worked at Lore 0)
+  const held = desiredJobs(s).prio;
+  const home = allUnits(s).filter(u => !awayIds(s).includes(u.id) && (u.id === on?.id || (held.get(u.id) ?? 0) <= HABITS.forgeSlot));
   const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b, home).level - bestForger(s, a, home).level);
   const leaned = typeLeans(mat).map(l => l.name as RelicType);
   const type = bySkill(leaned.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(leaned)[0] ?? firstType(mat);
@@ -1687,7 +1706,12 @@ function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): nu
 }
 
 
-function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
+/** E-0357: what one more Guild Vaults level saves a week, in gold: perLevel of the base decay of the gold held and of the stock at the peg. */
+function vaultSaving(s: GameState): number {
+  const d = P.base.decay, goods = Object.entries(s.stock).reduce((a, [g, q]) => a + Math.max(0, q) * (GOODS[g]?.perishable ? d.perishable : d.goods) * goodValueOf(g), 0);
+  return P.base.decaySlow.perLevel * (d.gold * Math.max(0, s.gold) + goods * P.base.wpToGold);
+}
+function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0, cost = gold): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!;
   // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
   // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
@@ -1709,14 +1733,16 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'room': return !fitsMine(s, b === 'Dormitory' ? 'merc' : 'thrall') ? 0 : b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
     // D-0812 point 3: a Thrall master place while the thralls outnumber what the places can handle
     // E-0355: and once the places are full with captives in the pens waiting to be upgraded (the upgrade waits on a place now)
-    case 'slot': if (b === TORTURE) { const can = (bs.jobs[n.job ?? 0]?.slots ?? 0) * P.captives.thrallsPerMaster, th = s.roster.thralls.length; if (th > 0 && (can < th || (can === th && s.roster.pens.length > 0))) return 70; }
+    case 'slot': if (b === TORTURE) { const places = bs.jobs[n.job ?? 0]?.slots ?? 0, can = places * P.captives.thrallsPerMaster, th = s.roster.thralls.length, j = JOBS[TORTURE]![0]!; if (th > 0 && (can < th || (can === th && s.roster.pens.length > 0 && s.roster.mercs.filter(m => canWork(m, j)).length > places))) return HABITS.masterPlaceWant; }
       return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
-    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
+    // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
+    case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
+      return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
-    case 'special': return b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
+    case 'special': return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
@@ -1921,7 +1947,7 @@ function rawCandidates(s: GameState): Candidate[] {
     for (const n of treeOf(b.name)) {
       const st = nodeState(s, b, n, act);
       if (st.blocked && !st.blocked.startsWith('short of')) continue;
-      const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold);
+      const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold, st.cost.gold + st.cost.wp * P.base.wpToGold);
       out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + seedGold(s, st.cost), wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier') });
     }
   }
@@ -2142,6 +2168,16 @@ function goldLevelAct(s: GameState): Act | null {
  * only for what the base can house (a recruit a free room, a captive ticket a free pen (D-0428), a relic an empty slot, a material a spare
  * locker place).
  */
+/**
+ * E-0357 (D-0795: an Unknown on the stall is rare and gone at the week's end): a plain Material on the stall is bought before the goal
+ * spends the week's gold (it was bought only from what the goal left: 1 of 5 seen in two 120-week games, at 76-124 gold against
+ * 600-1,100 gold of income a week), while the Forge stands, fewer than keepMaterials wait and the gold covers two reserves.
+ */
+function materialTicketAct(s: GameState): Act | null {
+  if (HABITS.ignoreOptional || !forgeOpen(s) || s.roster.materials.length >= HABITS.keepMaterials) return null;
+  const w = s.quest.market.find(x => !x.sold && !x.premium && x.ticket?.kind === 'material');
+  return w && s.gold - w.price >= 2 * goldReserve(s) ? listed(s, { screen: 'market' }, { t: 'buyWare', ware: w.id }) : null;
+}
 function marketAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'buyWare');
   if (!cs.length) return null;

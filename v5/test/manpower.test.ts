@@ -74,7 +74,7 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
     expect(v.breakdown).toBe('mercs 4, thralls 3 x 0.5');
     expect(header(s)).toContain('Manpower 5.5 / 8 (mercs 4, thralls 3 x 0.5)');
     expect(header(s)).toContain('+0.4 manpower limit (to 8.4)');
-    expect(limitLines(s)).toEqual(['Mercs 4 of 5 rooms', 'Thralls 3 of 2 cells', 'Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆33) raises it to 8.4']);
+    expect(limitLines(s)).toEqual(['Mercs 4 of 5 rooms', 'Thralls 3 of 5 cells', 'Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆33) raises it to 8.4']);
   });
 });
 
@@ -115,7 +115,7 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
     expect(manpowerFits(s, 'thrall')).toBe(false);
     expect(upgradeBlock(s)).toBe('');
     const w = upgradeWarn(s);
-    expect(w).toBe(`Upgrade to a thrall: Over the manpower limit with this thrall (8.5 of 8; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 8.8, or sell a thrall (Market).`);
+    expect(w).toBe(`Upgrade to a thrall: Over the manpower limit with this thrall (8.5 of 8; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 8.8, or dismiss a merc (its card) or sell a thrall (Market).`);
     expect(pensLines(s)).toContain(w);
     const after = step(s, has(s, up)!.cmd).state;
     expect(after.roster.thralls).toHaveLength(1);

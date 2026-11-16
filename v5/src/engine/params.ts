@@ -140,7 +140,7 @@ export const P = {
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
     // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
-    decay: { gold: 0.0075, goods: 0.0025, perishable: 0.01 }, // E-0350 (D-0792): 1% / 1% / 3% -> 0.75% / 0.25% / 1%: at the first values goods decay took 30% of the goods made in wk 1-30 and hard's shown odds fell 34.5% against 53.7% with no decay (the Morale goods it ate)
+    decay: { gold: 0.02, goods: 0.005, perishable: 0.03 }, // D-0850 (the designer: "actually make it to 3% perishable, 2% gold, 0.5% non perishable."; a trial); E-0350 (D-0792): 1% / 1% / 3% -> 0.75% / 0.25% / 1%: at the first values goods decay took 30% of the goods made in wk 1-30 and hard's shown odds fell 34.5% against 53.7% with no decay (the Morale goods it ate)
     // D-0790 ("a repeatble -10% decay up to max 80% or something (but its endgame!!!!)"): one repeatable node at the Market's tier 4, each
     // level slows all decay by `perLevel` (rates × (1 − perLevel × levels)); level k (from 0) costs the tier-4 other node's goods and gold ×
     // growth^k and its Prestige + k
@@ -231,8 +231,8 @@ export const P = {
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
-    dormRooms: [4, 8, 12, 15, 17], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (D-0809, the designer: "4 at build, then 8/12/15/17"; was 8/12/16/20; E-0039 r1: was 6/10/14/18)
-    cells: [2, 2, 4, 8, 10], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (the designer: "at build 2. tier 1 cap: none ... tier 2: 4. tier 3: 8. tier 4: 10"; was 4/8/12/16; E-0039 r1: was 3/6/9/12)
+    dormRooms: [5, 10, 15, 20, 25], // E-0357 under D-0854 ("the MANPOWER should be the main gate not this"; "e.g., 5 10 15"): rooms and cells alike; at D-0852's 4/8/12/16/20 rooms stood full with the limit free 50-70% of weeks 1-20 (now 25-30%); was 4/8/12/15/17 (D-0809: "4 at build, then 8/12/15/17")
+    cells: [5, 10, 15, 20, 25], // E-0357 under D-0854, the dorms' table (D-0852 set 4/8/12/16/20), the manpower limit the gate (D-0854); was 2/2/4/8/10 (D-0300: "at build 2. tier 1 cap: none ... tier 2: 4. tier 3: 8. tier 4: 10")
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -328,7 +328,8 @@ export const P = {
     manpower: { base: 8, perRung: 0.4, overLevels: 6 },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
-    slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige); room or cell 1 + copies past the start
+    slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige)
+    roomPrestige: 0,         // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
     relicSlotNode: 3,        // balance.md: the relic-slot node
   },
 

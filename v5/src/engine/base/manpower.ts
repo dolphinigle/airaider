@@ -55,10 +55,10 @@ export function manpowerRung(s: GameState, kind?: ManKind, need = kind ? manpowe
   return { at: rungAt(k), limit: manpowerLimit(s, k + 1), rungs: k + 1 - paid };
 }
 /** The way back under the limit, both UIs: the rung that brings `need` within, or dismissing a merc (selling a thrall). */
-function wayBack(s: GameState, need: number, kind: ManKind | 'both'): string {
+function wayBack(s: GameState, need: number, kind: 'merc' | 'both'): string {
   const r = manpowerRung(s, undefined, need);
   const raise = r.rungs === 1 ? `the next Prestige rung (◆${r.at}) raises the limit to ${mpText(r.limit)}` : `the Prestige rung at ◆${r.at} raises the limit to ${mpText(r.limit)}`;
-  const or = kind === 'merc' ? 'or dismiss a merc (its card)' : kind === 'thrall' ? 'or sell a thrall (Market)' : 'or dismiss a merc (its card) or sell a thrall (Market)';
+  const or = kind === 'merc' ? 'or dismiss a merc (its card)' : 'or dismiss a merc (its card) or sell a thrall (Market)';
   return `${raise}, ${or}`;
 }
 /** D-0840: whose levels fall, in words: mercs' Morale, and thralls' Terror once there are any (or one joins). */
@@ -73,7 +73,8 @@ export function manpowerWarn(s: GameState, kind: ManKind): string {
   const used = manpowerUsed(s), limit = manpowerLimit(s), after = used + manpowerTake(kind), lost = levelsLostAt(after, limit), now = levelsLostAt(used, limit);
   const take = kind === 'merc' ? 'a merc takes 1' : `a thrall takes ${mpText(P.base.thrallHousing)}`, what = kind === 'merc' ? 'this hire' : 'this thrall';
   const cost = `${whose(s, kind === 'thrall')} will support ${lost} level${lost === 1 ? '' : 's'} fewer${now ? ` (${now} now)` : ''}`;
-  return `${now ? 'Still over' : 'Over'} the manpower limit with ${what} (${mpText(after)} of ${mpText(limit)}; ${take}): ${cost}. Back within: ${wayBack(s, after, kind)}.`;
+  // E-0357 (D-0848): a thrall's warning names both ways back (mercs may be what put the company over; was "or sell a thrall" alone)
+  return `${now ? 'Still over' : 'Over'} the manpower limit with ${what} (${mpText(after)} of ${mpText(limit)}; ${take}): ${cost}. Back within: ${wayBack(s, after, kind === 'merc' ? 'merc' : 'both')}.`;
 }
 /** D-0840: the line in every merc's Morale (thrall's Terror) list while over; '' within the limit. */
 export function overLine(s: GameState): string {
