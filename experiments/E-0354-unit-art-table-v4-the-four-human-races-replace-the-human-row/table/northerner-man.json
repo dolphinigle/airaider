@@ -273,7 +273,7 @@
   "body": "bara",
   "bulge": "large",
   "archetype_family": "boisterous bruiser",
-  "twist": "winter fist-fighter who leads his village against the next on the frozen river every year and patches up both sides after",
+  "twist": "winter fist-fighter who leads his village against the next on the frozen river every year, and has lost every one for twenty years, gloriously",
   "personality": "rowdy, warm, thick-skinned; holds no grudge past sundown",
   "expression": "a split-lip grin, fists raised",
   "clothing_family": "revealing",
@@ -298,7 +298,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: patches up both sides instead of drinking with them; pose writer: clothing synced from the spec"
+  "change": "critic: patches up both sides instead of drinking with them; pose writer: clothing synced from the spec; repeat: tweak: \"patches up both sides after\" repeated the elf pit-fighter who helps every opponent up; now he has lost the river fight every year for twenty years, gloriously"
  },
  {
   "key": "beast-form",
@@ -521,7 +521,7 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Slavic strelets sharpshooter",
+  "name": "Slavic strelets pie-seller",
   "heritage": "slavic",
   "skin": "pale fair",
   "look": "a Slavic face: cropped ash-blond hair, a neat ash-blond beard, pale fair skin, narrowed grey eyes, broad high cheekbones, a straight nose",
@@ -530,10 +530,10 @@
   "dress": "northern",
   "body": "hunk",
   "bulge": "none",
-  "archetype_family": "stoic warrior",
-  "twist": "strelets musketeer who has stood in the same front rank for twenty winters and fires exactly one shot per attacker",
-  "personality": "patient, unmoved, dutiful; counts the enemy out loud",
-  "expression": "a narrow, steady aiming squint",
+  "archetype_family": "nice guy",
+  "twist": "strelets musketeer who keeps a pie stall in the garrison town and haggles over the price of pies between volleys",
+  "personality": "jovial, chatty, shrewd; never misses a sale or a shot",
+  "expression": "a broad, chatty grin",
   "clothing_family": "military",
   "clothing_subtype": "strelets kaftan buttoned to the knee (guard musketeer)",
   "clothing": "a long raspberry-red strelets kaftan buttoned from throat to knee, a fur-trimmed red cap, a bandolier of wooden powder flasks, a mustard-yellow sash, yellow leather boots",
@@ -556,7 +556,7 @@
   "work": "mining",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: front rank, not a gate; pose writer: gear synced from the spec"
+  "change": "critic: front rank, not a gate; pose writer: gear synced from the spec; repeat: a second stoic never-wastes-a-shot veteran musketeer beside the wolfkin grenadier; now a jolly strelets who keeps a pie stall in the garrison town"
  },
  {
   "key": "unorthodox-ranged",
@@ -564,7 +564,7 @@
   "class": "Ranged",
   "from": "E-0208 human-man/unorthodox-ranged",
   "action": "edit",
-  "name": "Slavic steppe bolas hunter",
+  "name": "Slavic horseshoe-flinging horse thief",
   "heritage": "slavic",
   "skin": "fair, weathered",
   "look": "a Slavic face: long strawberry-blond hair tied back, a short strawberry-blond beard, fair weathered skin, sharp pale green eyes, broad high cheekbones, a narrow scarred nose",
@@ -574,8 +574,8 @@
   "body": "bara",
   "bulge": "large",
   "archetype_family": "bishop cynic",
-  "twist": "steppe rider who lost his herd to a lord's tax and now brings down tax collectors' horses with bolas",
-  "personality": "taciturn, sour, sharp-eyed; secretly feeds every stray foal",
+  "twist": "horse thief who swears every horse followed him home of its own accord, and flings their old iron shoes at anyone who says otherwise",
+  "personality": "taciturn, sour, sharp-eyed; every horse in camp trails after him",
   "expression": "a cold, sideways sneer",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
@@ -595,11 +595,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a set of three-weighted leather bolas, a spare set coiled at his hip",
+  "gear": "a long cord of old iron horseshoes hung at his hip",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Northerner (the old human bolas hunter): Slavic steppe look; tassels off the belt to clear the front; the table's one ragged outfit; critic: steppe rider ruined by a tax, not an exile; pose writer: clothing and gear synced from the spec"
+  "change": "moved to Northerner (the old human bolas hunter): Slavic steppe look; tassels off the belt to clear the front; the table's one ragged outfit; critic: steppe rider ruined by a tax, not an exile; pose writer: clothing and gear synced from the spec; repeat: a second bolas rider who brings down horses (the catkin pampas horse-hunter); now a horse thief who flings old iron horseshoes"
  },
  {
   "key": "fire-magic",
@@ -650,7 +650,7 @@
   "class": "Magic",
   "from": "E-0208 human-man/frost-magic",
   "action": "edit",
-  "name": "Nordic ice jarl",
+  "name": "Nordic frozen-hall jarl",
   "heritage": "nordic",
   "skin": "pale fair",
   "look": "a Nordic face: long silver-blond hair, a short silver-blond beard, pale fair skin, cold pale blue eyes, broad high cheekbones, a proud straight nose",
@@ -659,10 +659,10 @@
   "dress": "western",
   "body": "bara",
   "bulge": "none",
-  "archetype_family": "tsundere",
-  "twist": "frozen-hearted jarl who swears he hates the stray kitten he keeps warm under his mantle",
-  "personality": "gruff, cold-spoken, proud; soft underneath and caught at it",
-  "expression": "a cold glare that keeps slipping at the corners",
+  "archetype_family": "proud warrior",
+  "twist": "jarl who froze his own sea-hall solid with his hoard inside rather than surrender it, and fights for the company until he has an army to take it back",
+  "personality": "proud, stubborn, booming; speaks of his hall as if it still stands",
+  "expression": "a proud, unbending stare, the chin high",
   "clothing_family": "armored",
   "clothing_subtype": "frost-rimed knightly plate with fur mantle",
   "clothing": "frost-rimed steel plate in the knightly style: a breastplate moulded to his huge chest, layered pauldrons, gauntlets, a heavy white fur mantle, tight navy leather breeches, steel greaves over fur-lined boots",
@@ -685,7 +685,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Northerner (the old human ice jarl): Nordic look in knightly plate; tabard skirt dropped"
+  "change": "moved to Northerner (the old human ice jarl): Nordic look in knightly plate; tabard skirt dropped; repeat: a second tsundere frost man who hides a kindness behind a cold excuse (the wolfkin frost mage); now a proud jarl who froze his own hall rather than surrender it"
  },
  {
   "key": "lightning-magic",
@@ -908,7 +908,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Nordic hidden-folk card cheat",
+  "name": "Nordic Fossegrim fiddler",
   "heritage": "nordic",
   "skin": "fair",
   "look": "a Nordic face: tousled platinum hair with one thin braid, light stubble, fair skin, mischievous grey-green eyes, broad high cheekbones, a sharp chin",
@@ -917,10 +917,10 @@
   "dress": "elven",
   "body": "hunk",
   "bulge": "none",
-  "archetype_family": "sly rogue",
-  "twist": "card cheat who wins every game against the hidden folk and is running out of hills to hide in",
-  "personality": "sly, charming, quick; never pays a debt on time",
-  "expression": "a sly, sidelong grin",
+  "archetype_family": "showman",
+  "twist": "fiddler who learned to play from the Fossegrim under a waterfall for the price of a smoked ham, and now no one can stop dancing while he plays",
+  "personality": "merry, easy, a little smug; plays until his strings smoke",
+  "expression": "a merry, cocky grin",
   "clothing_family": "revealing",
   "clothing_subtype": "cropped leaf-silk jacket over a bare chest",
   "clothing": "a cropped elven jacket of overlapping leaf-green silk leaves, open over his bare chest and abs, silver leaf cuffs, a toadstool-red silk sash knotted at the side, fitted dark grey trousers, silver-tipped boots",
@@ -939,11 +939,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a deck of glowing fae cards, will-o'-wisps swirling round his hand",
+  "gear": "a carved Hardanger fiddle and its bow, glowing fae notes drifting off the strings",
   "work": "roguery",
   "transform": "",
   "height_cm": 183,
-  "change": "critic: cropped leaf-silk jacket"
+  "change": "critic: cropped leaf-silk jacket; repeat: a second gambler who beats the fae at their own games (the Korean dokkaebi dice gambler); now a fiddler taught by the Fossegrim"
  },
  {
   "key": "holy",
@@ -1068,11 +1068,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a heavy iron-bound songbook on a chain and a long-hafted war hammer, the pages glowing as he sings",
+  "gear": "a folding brass travel-icon on a chain, its painted saints glowing when he prays, and a long-hafted war hammer",
   "work": "lore",
   "transform": "",
   "height_cm": 189,
-  "change": "critic: last knight of a lost order asking for its watchword"
+  "change": "critic: last knight of a lost order asking for its watchword; repeat: a second sworn knight who sings hymns from a held songbook into battle (the wolfkin vigil knight); the songbook is now a folding brass travel-icon, the twist kept"
  },
  {
   "key": "draconic",
@@ -1123,7 +1123,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Slavic lynx trapper",
+  "name": "Slavic steppe-cat trapper",
   "heritage": "slavic",
   "skin": "fair",
   "look": "a Slavic face: shoulder-length ash-brown hair, a short ash-brown beard, fair skin, pale amber-grey eyes, broad high cheekbones, a narrow nose",
@@ -1133,12 +1133,12 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "stoic warrior",
-  "twist": "silent trapper whose lynx does the talking: it hisses at liars and he believes it",
+  "twist": "silent trapper whose grumpy steppe cat does the talking: it hisses at liars and he believes it",
   "personality": "taciturn, watchful, dry",
   "expression": "a flat, watchful stare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted felt coat with lynx collar",
-  "clothing": "a fitted grey felt coat with a tawny lynx-fur collar, buttoned to the chest, a wide leather belt, fitted dark trousers, fur boots",
+  "clothing": "a fitted grey felt coat with a tawny fox-fur collar, buttoned to the chest, a wide leather belt, fitted dark trousers, fur boots",
   "colors": [
    [
     "felt grey",
@@ -1154,11 +1154,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a coiled snare cord on his belt, and a big grey lynx companion with tufted ears at his side",
+  "gear": "a coiled snare cord on his belt, and a knee-high grumpy steppe cat companion (a Pallas's cat) with a flat scowling face and thick grey fur",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 185,
-  "change": ""
+  "change": "repeat: the same big grey lynx companion as the catkin lynx huntress; the lynx is now a grumpy steppe cat (a Pallas's cat), the twist kept"
  },
  {
   "key": "unorthodox-spirit",
@@ -1219,7 +1219,7 @@
   "body": "bear",
   "bulge": "none",
   "archetype_family": "innocent sweetheart",
-  "twist": "carefree hermit who lives in a hollow oak and invites every passing soldier in for honey cakes",
+  "twist": "carefree hermit who lives in a hollow oak and invites every passing soldier in for mushroom soup",
   "personality": "carefree, sweet, trusting; feeds anyone who knocks",
   "expression": "a big carefree, sunny smile",
   "clothing_family": "skimpy",
@@ -1244,7 +1244,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Northerner (the old human grove hermit): Slavic look, elven leaf weave"
+  "change": "moved to Northerner (the old human grove hermit): Slavic look, elven leaf weave; repeat: tweak: the honey cakes repeated the westerner beekeeper; he now invites every passing soldier in for mushroom soup"
  },
  {
   "key": "athletics",
@@ -1424,7 +1424,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic court-fashion tailor",
+  "name": "Slavic button-string tailor",
   "heritage": "slavic",
   "skin": "pale fair",
   "look": "a Slavic face: swept-back platinum hair, a trimmed platinum moustache, pale fair skin, pale blue eyes, broad high cheekbones, a fine straight nose",
@@ -1433,10 +1433,10 @@
   "dress": "catfolk",
   "body": "hunk",
   "bulge": "large",
-  "archetype_family": "narcissist",
-  "twist": "tailor who models every coat himself and refuses to sell one to a man who would wear it worse",
-  "personality": "vain, exacting, witty",
-  "expression": "an appraising look down his nose",
+  "archetype_family": "nice guy",
+  "twist": "tailor who keeps one button from every coat he has ever made on a long string, and can tell you the life of each owner",
+  "personality": "warm, chatty, patient; remembers every customer's name",
+  "expression": "a warm, crinkle-eyed smile",
   "clothing_family": "revealing",
   "clothing_subtype": "silk jacket slipped off the shoulders over a bare chest",
   "clothing": "an embroidered plum silk arabesque jacket with long hanging sleeves, slipped off both shoulders and worn like a cape, his chest bare, a narrow silver chain belt with nothing hanging from it, fitted cream brocade trousers, pointed embroidered slippers",
@@ -1455,11 +1455,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "long tailor's shears and a tape measure",
+  "gear": "long tailor's shears and a long string of mismatched buttons looped at his hip",
   "work": "tailoring",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: silk jacket slipped off the shoulders like a cape; pose writer: clothing synced from the spec"
+  "change": "critic: silk jacket slipped off the shoulders like a cape; pose writer: clothing synced from the spec; repeat: a second narcissist couturier whose vanity is the whole character (the wolfkin couturier); now a warm tailor who keeps one button from every coat he made"
  },
  {
   "key": "survival",
@@ -1553,7 +1553,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic fur-fair trader",
+  "name": "Slavic samovar tea trader",
   "heritage": "slavic",
   "skin": "ruddy fair",
   "look": "a Slavic face: slicked copper hair, a forked copper beard, ruddy fair skin, shrewd narrow green eyes, broad high cheekbones, a fleshy nose",
@@ -1562,10 +1562,10 @@
   "dress": "southern",
   "body": "musclegut",
   "bulge": "none",
-  "archetype_family": "smiling schemer",
-  "twist": "fur trader who sells the same sable pelt to three buyers in three ports and is always gone on the next tide when they compare notes",
-  "personality": "jovial, slippery, calculating; never in port long",
-  "expression": "a broad, knowing smile",
+  "archetype_family": "laid-back",
+  "twist": "tea trader who carries a small brass samovar on every caravan and will not talk price until you have drunk three glasses with him",
+  "personality": "unhurried, hospitable, immovable; time is always on his side",
+  "expression": "a slow, contented smile",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "belted coastal linen tunic and cloak",
   "clothing": "a loose belted saffron Mediterranean linen merchant's tunic, a short indigo coastal cloak pinned at one shoulder, a red sash, rings on two fingers, leather sandals",
@@ -1584,11 +1584,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a heavy purse and a glossy sable pelt over one arm",
+  "gear": "a small brass samovar and one tea glass in a silver holder",
   "work": "negotiation",
   "transform": "",
   "height_cm": 182,
-  "change": "critic: coastal linen tunic and cloak; critic 2: sells one pelt to three buyers; scales dropped"
+  "change": "critic: coastal linen tunic and cloak; critic 2: sells one pelt to three buyers; scales dropped; repeat: a third smiling-schemer musclegut merchant in southern robes, and a sable trader like the Mediterranean fur factor; now an unhurried tea trader with a samovar"
  },
  {
   "key": "leadership",
@@ -1596,7 +1596,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic hussar colonel",
+  "name": "Slavic silver-service hussar",
   "heritage": "slavic",
   "skin": "fair",
   "look": "a Slavic face: swept-back ash-blond hair, a long waxed ash-blond moustache, fair skin, bright pale blue eyes, broad high cheekbones, a hawk nose",
@@ -1605,10 +1605,10 @@
   "dress": "northern",
   "body": "hunk",
   "bulge": "large",
-  "archetype_family": "hot-blooded hero",
-  "twist": "hussar colonel who leads every charge and has never once looked back to see if anyone followed",
-  "personality": "dashing, loud, fearless",
-  "expression": "a dashing, shouting grin",
+  "archetype_family": "gentleman",
+  "twist": "hussar colonel who lays a white tablecloth and silver for the whole company every evening, even in a ditch under fire",
+  "personality": "gallant, unflappable, courteous; good manners are his armour",
+  "expression": "a gallant, composed smile",
   "clothing_family": "military",
   "clothing_subtype": "hussar dolman, buttoned, with busby (cavalry)",
   "clothing": "a tight sky-blue hussar dolman buttoned to the throat and braided across the chest with gold cords, a fur busby with a short white plume, fitted red breeches, tall yellow boots",
@@ -1631,7 +1631,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: never looks back, no song; pose writer: clothing and gear synced from the spec"
+  "change": "critic: never looks back, no song; pose writer: clothing and gear synced from the spec; repeat: a second hot-blooded captain who leads every charge from the front (the catkin roaring captain); now a gallant hussar who lays a white tablecloth and silver for the company every evening"
  },
  {
   "key": "intimidation",
@@ -1692,7 +1692,7 @@
   "body": "mature",
   "bulge": "none",
   "archetype_family": "ancient sage",
-  "twist": "rune-master who carves the company's deeds on standing stones and refuses to carve lies, even flattering ones",
+  "twist": "rune-master who carves the company's deeds on standing stones and charges by the rune, so every hero learns to keep his deeds short",
   "personality": "dry, stern, patient",
   "expression": "a stern, knowing look",
   "clothing_family": "non-revealing, plain",
@@ -1717,7 +1717,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 182,
-  "change": ""
+  "change": "repeat: tweak: \"refuses to carve lies\" repeated the elf archive sage who heckles flattering war songs; he now charges by the rune"
  },
  {
   "key": "smithing",
