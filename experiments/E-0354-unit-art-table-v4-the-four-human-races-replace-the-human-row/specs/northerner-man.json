@@ -1,6 +1,6 @@
 {
  "two-handed-heavy": {
-  "name": "Northern Dane-axe reaver",
+  "name": "Nordic Dane-axe reaver",
   "race": "northerner",
   "gender": "man",
   "skill": "Two-handed heavy",
@@ -29,7 +29,7 @@
   "expression": "a huge open-mouthed laugh, eyes bright",
   "height_cm": 188,
   "faces": {
-   "happy": "a roaring belly laugh, the head thrown back, the beard bristling",
+   "happy": "a roaring belly laugh, the chin tipped up, the beard bristling",
    "serious": "the grin gone flat, the brows down hard, the beard bristling, a low growl",
    "shocked": "cartoon: the eyes turned to big white circles, the beard puffed out, the jaw dropped"
   },
@@ -49,9 +49,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log on a low stump at his feet with a hand axe",
-    "a": "the hand axe drawn up beside his head, the short log whole on the stump",
-    "b": "the hand axe struck down, the short log split in two on the stump"
+    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log standing on end at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole and standing on end at his feet",
+    "b": "the hand axe struck down, the short log split in two at his feet"
    }
   },
   "_kit": [

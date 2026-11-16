@@ -1,12 +1,12 @@
 {
  "frost-magic": {
-  "name": "Northern frost countess",
+  "name": "Slavic frost countess",
   "race": "northerner",
   "gender": "woman",
   "skill": "Frost",
   "furry": false,
   "body": "a tall voluptuous adult build: a full heavy bust, a narrow waist, broad hips, long legs",
-  "face": "a Slavic face: long straight platinum-blonde hair falling to her waist, pale fair skin with a rosy flush on the cheeks, high wide cheekbones, heavy-lidded pale blue eyes, full lips, a strong mature face, a beauty mark under one eye",
+  "face": "a Slavic face: long straight platinum-blonde hair falling to her waist, pale fair skin with a rosy flush on the cheeks, a broad face with high wide cheekbones and a softly upturned nose, heavy-lidded pale blue eyes, full lips, a strong mature face, a beauty mark under one eye",
   "details": "a small silver snowflake brooch at her throat, long black lace gloves",
   "clothes": "a black gothic Victorian gown: a structured, boned midnight-blue velvet corset bodice cut low with the bust fully covered, a high black lace collar open at the throat, long sheer black lace sleeves, a full floor-length black skirt over a layered midnight-blue underskirt, black heeled boots",
   "gear": "a tall black staff topped with a frozen blue crystal",
@@ -48,9 +48,9 @@
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "standing with her feet apart, the crystal staff leaning upright against her shoulder, stitching the hem of one folded cloth held in her hands",
-    "a": "the needle drawn up at chin height, the thread taut, the folded cloth in her other hand",
-    "b": "the needle pushed down into the folded cloth at her waist"
+    "pose": "standing with her feet apart, the crystal staff leaning upright against her shoulder, stitching the hem of one folded cloth",
+    "a": "one folded cloth in her left hand at her waist, the needle in her right hand drawn up at chin height, the thread taut",
+    "b": "the needle in her right hand pushed down into the folded cloth at her waist"
    }
   },
   "_kit": [

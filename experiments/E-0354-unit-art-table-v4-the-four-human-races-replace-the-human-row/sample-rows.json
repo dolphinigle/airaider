@@ -2,7 +2,7 @@
  "northerner-man": [
   {
    "key": "two-handed-heavy",
-   "name": "Northern Dane-axe reaver",
+   "name": "Nordic Dane-axe reaver",
    "heritage": "nordic",
    "skin": "ruddy fair",
    "dress": "northern",
@@ -32,7 +32,7 @@
  "northerner-woman": [
   {
    "key": "frost-magic",
-   "name": "Northern frost countess",
+   "name": "Slavic frost countess",
    "heritage": "slavic",
    "skin": "pale fair",
    "dress": "western",
@@ -62,7 +62,7 @@
  "westerner-man": [
   {
    "key": "single-weapon",
-   "name": "Western ronin duelist",
+   "name": "Latin ronin duelist",
    "heritage": "mediterranean-latin",
    "skin": "olive",
    "dress": "eastern",
@@ -92,7 +92,7 @@
  "westerner-woman": [
   {
    "key": "weapon-and-shield",
-   "name": "Western rose knight",
+   "name": "Medieval rose knight",
    "heritage": "medieval",
    "skin": "fair",
    "dress": "western",
@@ -122,7 +122,7 @@
  "easterner-man": [
   {
    "key": "two-handed-graceful",
-   "name": "Eastern nodachi ronin",
+   "name": "Japanese nodachi ronin",
    "heritage": "japanese",
    "skin": "light tan",
    "dress": "eastern",
@@ -152,7 +152,7 @@
  "easterner-woman": [
   {
    "key": "throwing",
-   "name": "Eastern knife dancer",
+   "name": "Korean knife dancer",
    "heritage": "korean",
    "skin": "fair",
    "dress": "southern",
@@ -176,13 +176,13 @@
      "#c2203a"
     ]
    ],
-   "height_cm": 165
+   "height_cm": 170
   }
  ],
  "southerner-man": [
   {
    "key": "dual-wield",
-   "name": "Southern twin-axe wanderer",
+   "name": "Desert twin-axe wanderer",
    "heritage": "desert",
    "skin": "brown",
    "dress": "northern",
@@ -212,7 +212,7 @@
  "southerner-woman": [
   {
    "key": "fire-magic",
-   "name": "Southern sunfire dancer",
+   "name": "Island sunfire dancer",
    "heritage": "beach",
    "skin": "tanned",
    "dress": "southern",

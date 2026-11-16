@@ -53,6 +53,13 @@ What would change our minds: if the races don't read apart at sprite and card si
 
 ## Result
 
+**Context-free read (before spend):** a zero-context Opus reader of the 16 rendered prompts caught: "Western" in a name can draw a cowboy; a Latin man in kimono and katana pulls Japanese; "gyaru" with bleached hair and a tan pulls a tanned Japanese gal, not an islander; three long weapons held level in narrow boxes; a third hand (gauntlet at the mouth while holding sword and shield); a cloth in both hands and one hand; tears below the waist on women against the template's rule; "swim shorts" can become briefs. All fixed before the run: names now open with the heritage word (Nordic, Slavic, Latin, Medieval, Japanese, Korean, Desert, Island), faces name concrete features (an aquiline nose, single-lidded eyes, a broad soft nose), the island woman is "Polynesian islander".
+
+**Run s1 (2026-11-16, direct, gpt-image-2.5-sunburst medium, $0.42 for 8 splashes and 8 sheets):** all 16 clean on the first call. `samples/s1-splashes.jpg`, `samples/s1-sheets-men.jpg`, `samples/s1-sheets-women.jpg`; review page claude.ai/artifact/G4WCwqbr6bKfcifjbQmb3B (`page.py`, `page-template.html`).
+- **Men read apart at once, at sprite size too:** the hairy red-bearded Viking, the olive stubbled Latin, the topknot Japanese, the brown-skinned desert man. The Latin in a kimono still reads foreign (stubble, curls, darker olive skin), the weakest pair of the four.
+- **Women:** the Korean (black hair, bangs) and the Polynesian (brown skin, dark curls) read apart. **The Slavic and the medieval Western woman differ only by hair color** (platinum vs honey-brown, both fair): with gacha hair colors free, a Western woman with platinum hair would read Northern. Cross-dress did not hide the race in any of the eight.
+- Sheets: every pose sits inside its box, the long weapons upright; heights on the guide line.
+
 ## Verdict
 
 ## Next
