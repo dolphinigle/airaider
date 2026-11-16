@@ -399,7 +399,7 @@
   "body": "a towering bara build: huge scaled pecs, boulder shoulders, massive scaled arms, a thick solid waist, tree-trunk scaled thighs, a heavy spiked dragon tail",
   "face": "dark iron-grey scales with a pale ash-grey throat and belly, a broad blunt snout full of jagged fangs, narrow blood-orange eyes, two thick black horns curving forward like a bull's, a ridge of short spikes over his brows, no head hair: bare scales over his crown",
   "details": "a chipped left horn and an iron ring through one nostril",
-  "clothes": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants, a heavy iron-studded leather flap hanging from the war belt over the front, its top pushed out round and full, falling in stiff folds below, iron-plated boots",
+  "clothes": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt with nothing hanging from it, fitted black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, iron-plated boots",
   "gear": "a huge notched greataxe, blood on the edge",
   "colors": [
    [
@@ -424,7 +424,7 @@
    "shocked": "frozen: the cruel grin stuck stiff on his face, the eyes shrunk to tiny pinpricks, one big sweat drop sliding down his snout"
   },
   "poses": {
-   "splash": "a conqueror's pose, one iron-plated boot up on the head of the greataxe laid flat on the ground, an elbow on that knee as he leans over it, the banner cloak flaring, a cruel fanged laugh at the viewer",
+   "splash": "a conqueror's pose, feet planted wide apart, one iron-plated boot resting on the head of the greataxe laid flat on the ground beside him, both fists on his hips, the banner cloak flaring, a cruel fanged laugh at the viewer",
    "idle": "feet planted wide, the greataxe hanging head-down from his right fist at arm's length, its notched bloody blade by his knee, his left claws flexing at his hip, a cruel fanged grin to the right",
    "windup": "feet set wide, the greataxe swung back low behind his right hip in both clawed hands, its blade near the ground, torso twisted away, the banner cloak flaring, grinning",
    "attack": "a spinning cleave on his front heel, the greataxe swept round at waist height to full reach on the right, a dark red blur ring ending inside the box, the cloak swirling, laughing",
@@ -447,7 +447,8 @@
   "_kit": [
    "greataxe"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the studded leather flap removed; tight pants made fitted; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: splash: the raised knee and the lean over it hid the front; now feet wide, the boot resting on the axe head beside him, fists on hips"
  },
  "two-handed-graceful": {
   "_sheet": {
@@ -539,7 +540,7 @@
   "body": "a tall regal hunk build: broad shoulders, a firm scaled chest, defined scaled abs, strong arms, a narrow waist, long strong legs, a long tapering dragon tail",
   "face": "deep bottle-green scales with a gold throat and belly, a long noble snout, cold gold eyes under heavy lids, two long black horns swept straight back like a crown, long jet-black hair growing between his horns and tied back in a low tail with a gold clasp",
   "details": "a gold signet ring on one claw and a thin scar along his jaw",
-  "clothes": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide black sash, fitted black leather pants, a stiff gold-trimmed black leather panel hanging from the sash over the front, pushed out round and full, armored boots",
+  "clothes": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, cut away at the front, a gold pauldron on one shoulder, a wide black sash with nothing hanging from it, fitted black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, armored boots",
   "gear": "a great halberd with a gold blade shaped like a dragon wing",
   "colors": [
    [
@@ -587,7 +588,8 @@
   "_kit": [
    "halberd"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the leather panel hanging from the sash removed; the coat cut away at the front; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "weapon-and-shield": {
   "_sheet": {
@@ -820,7 +822,7 @@
   "body": "a massive bara brawler build: huge scaled pecs, boulder shoulders, huge scaled arms, a thick solid scaled belly, tree-trunk thighs, a thick heavy tail",
   "face": "burnt-orange scales with a cream throat and belly, a broad battered snout with a crooked bridge, small steady brown eyes under a heavy brow, short stubby horns, a torn left ear frill, no head hair",
   "details": "a chipped fang and old white scars across his scaled knuckles",
-  "clothes": "baggy black fighting trousers loose at the hips, a rope belt with a long heavy black canvas flap hanging from it over the front to mid-thigh, full at the front, white tape wrapped round his fists and ankles, his scaled chest bare",
+  "clothes": "fitted black fighting trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a rope belt with nothing hanging from it, white tape wrapped round his fists and ankles, his scaled chest bare",
   "gear": "taped bare fists",
   "colors": [
    [
@@ -849,7 +851,7 @@
    "idle": "a heavy boxer's stance with the left foot forward and his weight back, both taped fists up at his chin, a flat, unbothered stare to the right",
    "windup": "feet planted, his right shoulder dropped and the taped right fist drawn back at his hip, the left fist guarding his chin",
    "attack": "a huge straight right punch to the right on a stepping front foot, the taped fist driven out at full reach, a ring of shockwave bursting from the knuckles inside the box",
-   "hurt": "rocked back onto his heels, both taped fists up to guard, eyes still flat, the tape torn loose and trailing from his fists and ankles, a leg of the shorts torn, the rope belt still tied",
+   "hurt": "rocked back onto his heels, both taped fists up to guard, eyes still flat, the tape torn loose and trailing from his fists and ankles, a trouser leg torn, the rope belt still tied",
    "victory": "feet apart, arms loose at his sides, rolling his thick neck to one side with a crack, eyes closed",
    "serious": "feet planted wide, chin down, tapping his taped fists together twice in front of his chest, a flat stare right",
    "leisure": "sitting with one knee up, mending one torn fishing net draped across his knee with a big wooden needle, a quiet look",
@@ -866,7 +868,8 @@
    }
   },
   "_kit": [],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the long canvas flap removed; baggy trousers changed to fitted ones; old 'full at the front' removed; the fixed phrase after the lower garment; poses: hurt: names a trouser leg, not shorts"
  },
  "natural-weapons": {
   "_sheet": {
@@ -889,7 +892,7 @@
   "body": "a hulking bara build: huge scaled pecs, massive shoulders, thick scaled arms, a thick hard waist, massive scaled thighs, a long heavy lashing tail",
   "face": "dark indigo scales with a dusky violet throat and belly, a broad fanged snout with a scarred lip, wild yellow eyes, four jagged horns, a shaggy crest of coarse black hair running along the spines of his head and nape",
   "details": "an old pit brand on one shoulder",
-  "clothes": "a shaggy brown fur loincloth on a rope belt and nothing else, its heavy front flap pushed out round and full, falling in soft folds below, red war paint smeared across his bare scaled chest and arms, bare clawed feet, broken iron manacles with dangling chain links on both wrists",
+  "clothes": "a short shaggy brown fur loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, on a rope belt, and nothing else, red war paint smeared across his bare scaled chest and arms, bare clawed feet, broken iron manacles with dangling chain links on both wrists",
   "gear": "no weapon: he fights with his claws, fangs, horns and a heavy lashing tail",
   "colors": [
    [
@@ -914,7 +917,7 @@
    "shocked": "cartoonish shock: the eyes bulging into big white circles, the scales round his face flared out, two puffs of smoke shooting from his nostrils"
   },
   "poses": {
-   "splash": "crashed down in a hero landing, one knee and one clawed fist on the ground, the other arm flung back with its broken chain whipping, tail lashing, head up, laughing wildly at the viewer",
+   "splash": "crashed down in a hero landing, a wide crouch with knees apart, one clawed fist on the ground beside his foot, the other arm flung back with its broken chain whipping, tail lashing, laughing wildly at the viewer",
    "idle": "feet wide, rolling his shoulders, the broken chains swinging from his wrists, one clawed fist raised by his chin and the other loose at his hip, the tail lashing, laughing to the right",
    "windup": "crouched low on wide feet, the right arm whipped back so its broken chain trails behind, claws spread, tail coiled, ready to lunge",
    "attack": "a lunging claw rake to the right on a long front leg, the right claws ripping through the air at full reach with the broken chain lashing ahead, three red claw trails ending inside the box",
@@ -936,7 +939,8 @@
   },
   "posture": "crouching",
   "_kit": [],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the loincloth made short, its heavy front flap removed; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: splash: the one-knee landing became a wide crouch, knees apart, the fist beside his foot (posture: crouching kept)"
  },
  "unorthodox-melee": {
   "_sheet": {
@@ -1861,7 +1865,7 @@
   "body": "a huge soft bara build: big scaled pecs, broad shoulders, massive scaled arms, a thick soft waist, heavy thighs, a thick lilac tail",
   "face": "soft lilac scales with a cream throat and belly, a round gentle snout, big earnest violet-brown eyes, short rounded horns with an orchid ribbon tied round one, a mature face, no head hair",
   "details": "a faint glowing fae sigil on the back of one hand",
-  "clothes": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, an orchid ribbon tied round one horn, snug sage-velvet breeches under the blouse's loose untucked hem, the hem full at the front, bare clawed feet",
+  "clothes": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, its hem tucked into snug sage-velvet breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a garland of fae flowers, an orchid ribbon tied round one horn, bare clawed feet",
   "gear": "fae bargains: a ring of toadstools and pixie lights that binds his foes",
   "colors": [
    [
@@ -1886,7 +1890,7 @@
    "shocked": "flustered: the eyes wide and teary, both cheeks flushed, a small wobbly mouth"
   },
   "poses": {
-   "splash": "standing knees turned in shyly on bare clawed feet in a ring of tiny glowing toadstools, one pixie light held up on a fingertip, more pixie lights settling on his horns, a wide-eyed earnest smile at the viewer",
+   "splash": "bare clawed feet set apart, knees turned in shyly, in a ring of tiny glowing toadstools, one pixie light on a raised fingertip, more settling on his horns, a wide-eyed earnest smile at the viewer",
    "idle": "feet apart, both big hands held open at chest height cupping a cluster of glowing pixie lights, an earnest smile to the right",
    "windup": "kneeling on one knee, one palm pressed to the ground, pixie lights spiralling down his arm into it",
    "attack": "kneeling on one knee on the left, one palm on the ground, a line of glowing toadstools bursting up along the ground to the right into a ring bound with pixie lights, ending inside the box",
@@ -1909,7 +1913,8 @@
   "_kit": [
    "pixie"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the blouse's loose hem tucked into the breeches; old 'the hem full at the front' removed; the fixed phrase after the lower garment; poses: splash: feet apart named, the shy knees kept"
  },
  "holy": {
   "_sheet": {
@@ -2001,7 +2006,7 @@
   "body": "a musclegut build: a broad thick scaled chest, a big round scaled belly, massive scaled arms, thick sturdy legs, a thick tail",
   "face": "bark-brown scales with a mossy-green throat and belly, a broad weathered snout with a short grey chin-frill like a beard, warm sleepy firefly-yellow eyes, gnarled antler-like horns, a shaggy mane of moss-green hair growing from his crown and between his horns down the back of his neck",
   "details": "a little mushroom growing on one horn",
-  "clothes": "an open moss-green hooded mantle, hood down, over his bare chest, moss and tiny ferns growing on his scaled shoulders and round belly, fitted leather breeches, a heavy moss-green leather flap hanging from the waist over the front, pushed out round and full, wooden bead bracelets, bare clawed feet",
+  "clothes": "an open moss-green hooded mantle, hood down, over his bare chest, moss and tiny ferns growing on his scaled shoulders and round belly, fitted leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, wooden bead bracelets, bare clawed feet",
   "gear": "a crooked root staff, glowing forest spirits swirling out of the moss on his scales",
   "colors": [
    [
@@ -2028,7 +2033,7 @@
    "shocked": "cartoonish shock: the eyes turned to two tiny dots, a wobbly mouth, a few startled glowing spirits popping out of his moss"
   },
   "poses": {
-   "splash": "leaning on the crooked root staff planted upright beside him, ankles crossed, one hand on his round belly, glowing spirits swirling up from the moss on his scales, a warm sleepy grin at the viewer",
+   "splash": "leaning on the crooked root staff planted upright beside him, his bare clawed feet apart, one hand on his round belly, glowing spirits swirling up from the moss on his scales, a warm sleepy grin at the viewer",
    "idle": "feet apart, the crooked root staff upright in his left hand beside him, his right hand open at his side with a small glowing spirit floating over it, a sleepy grin to the right",
    "windup": "feet set wide, the root staff swung back low in both hands and angled down, glowing spirits gathering along its length",
    "attack": "feet planted on the left, the root staff thrust out to the right, a swarm of glowing forest spirits streaming out along it to the right and bursting into a tangle of vines inside the box",
@@ -2051,7 +2056,8 @@
   "_kit": [
    "staff"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the moss-green leather flap removed; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: splash: the crossed ankles hid the front; now feet apart"
  },
  "faith": {
   "_sheet": {
@@ -2214,7 +2220,7 @@
   "body": "a rugged hunk build: broad shoulders, a hard bare scaled chest, thick scaled arms, a narrow waist, strong legs, a long spiked tail",
   "face": "moss-green scales with a pale lichen-green throat and belly, a strong angular snout, dominant amber eyes, long curved black horns, no head hair",
   "details": "three thin claw scars across his chest",
-  "clothes": "bare-chested, black wyvern-hide chaps over tight black shorts, a heavy rust leather flap hanging from the chaps' belt over the front, pushed out round and full, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
+  "clothes": "bare-chested, black wyvern-hide chaps over snug black shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a rust leather belt with nothing hanging from it, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
   "gear": "a rust-orange wyvern companion perched on his gauntlet",
   "colors": [
    [
@@ -2261,7 +2267,8 @@
   },
   "_kit": [],
   "_companion": "wyvern",
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the rust leather flap removed; tight shorts made snug (the E-0354 bulge2 test wording); old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "unorthodox-spirit": {
   "_sheet": {
@@ -2355,7 +2362,7 @@
   "body": "a colossal bara build: a huge bare scaled chest, massive shoulders, thick scaled arms, a thick waist, enormous legs, a long heavy tail ridged like a mountain spine",
   "face": "granite-grey scales with a pale quartz-white throat and belly, a broad ancient snout, serene glowing gold eyes, great branching horns like stone, a flowing grass-gold mane growing from his crown and between his horns down the back of his neck, like an eastern dragon",
   "details": "tiny wildflowers growing in the cracks of one horn",
-  "clothes": "a heavy belt of rough stone discs over a short heavy woven-grass loin-drape and snug shorts, the drape's front pushed out round and full, falling in stiff folds, quartz crystals growing on his scaled shoulders, his chest bare, a carved bone torc, bare clawed feet",
+  "clothes": "a heavy belt of rough stone discs with a short woven-grass loin-drape hanging only behind him, snug shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, quartz crystals growing on his scaled shoulders, his chest bare, a carved bone torc, bare clawed feet",
   "gear": "a tall pale antler-wood staff crowned with a glowing seed pod",
   "colors": [
    [
@@ -2404,7 +2411,8 @@
   "_kit": [
    "staff"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the grass loin-drape moved behind him, the snug shorts in front carry the phrase; old 'the drape's front pushed out round and full' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "athletics": {
   "_sheet": {
@@ -2497,7 +2505,7 @@
   "body": "a musclegut build: heavy bare scaled pecs, a big round bare scaled gut, massive arms, thick sturdy legs, a thick tail",
   "face": "deep sapphire-blue scales with a pale gold throat and belly, a broad smug snout with a grizzled grey chin-frill, twinkling half-lidded gold eyes, thick curved horns ringed with gold bands, no head hair",
   "details": "a gem-studded gold tooth",
-  "clothes": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight sapphire-blue canvas trousers, a heavy gold-studded leather flap hanging from the belt over the front, pushed out round and full, iron-toed boots",
+  "clothes": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt with the lantern at his hip and nothing else hanging from it, fitted sapphire-blue canvas trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, iron-toed boots",
   "gear": "a heavy iron pickaxe and a lantern hung from his belt",
   "colors": [
    [
@@ -2547,7 +2555,8 @@
    "pickaxe",
    "lantern"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the gold-studded leather flap removed, the lantern at the hip; tight trousers made fitted; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "cooking": {
   "_sheet": {
@@ -2640,7 +2649,7 @@
   "body": "a big bear build: a broad soft-muscled scaled chest, a round scaled belly, thick arms, plush heavy thighs, a thick tail",
   "face": "copper-bronze scales with a soft peach throat and belly, a stubby blunt snout, his cheeks always flushed pink, grumpy squinting green eyes, short stubby horns, a brass jeweller's loupe screwed into his right eye, no head hair",
   "details": "a stub of pencil tucked behind one horn and a smear of machine oil on his snout",
-  "clothes": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, its heavy leather tool-apron flap hanging over the front, pushed out round and full, snug peach work shorts on his plush thighs, copper-buckled work boots",
+  "clothes": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, its tools at the hips and nothing hanging from its front, snug peach work shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, hugging his plush thighs, copper-buckled work boots",
   "gear": "a clockwork lock he is tuning and a jeweller's loupe",
   "colors": [
    [
@@ -2667,7 +2676,7 @@
    "shocked": "cartoonish shock: the loupe popping out of his eye, the eyes huge, the mouth a round O, the cheeks bright red"
   },
   "poses": {
-   "splash": "sitting cross-legged with the half-open clockwork lock in his lap, little springs and gears floating round it, glaring up at the viewer through his loupe as if interrupted, a grumpy flushed scowl",
+   "splash": "standing hunched with his feet apart, the half-open clockwork lock held up at chest height, little springs and gears floating round it, glaring up at the viewer through his loupe as if interrupted, a grumpy flushed scowl",
    "idle": "hunched forward with his knees bent, squinting at the clockwork lock ticking at chest height in his left claws, the right hand hanging loose, a grumpy scowl to the right",
    "windup": "feet set apart, the clockwork lock wound tight and drawn back beside his ear in his right hand, sparks crackling from its keyhole",
    "attack": "feet planted on the left, a sidearm throw to the right, the clockwork lock flung out spinning and bursting open in a shower of springs, gears and sparks inside the box",
@@ -2687,11 +2696,11 @@
     "b": "the lock clicking open, a grumpy nod"
    }
   },
-  "posture": "sitting",
   "_kit": [
    "lock"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the tool-apron flap removed, the tools at the hips; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: splash: the cross-legged sit with the lock in his lap hid the front; now standing feet apart, the lock at chest height (posture: sitting dropped)"
  },
  "tailoring": {
   "_sheet": {
@@ -3208,7 +3217,7 @@
   "body": "a musclegut build: big sweaty bare scaled pecs, a round scaled belly, massive scaled arms, thick legs, a thick tail",
   "face": "sky-blue scales with a pale cream throat and belly sheened with sweat, a broad grinning snout, sly hungry copper eyes, short thick horns, no head hair",
   "details": "a soot smudge across his snout and a copper ring through one ear frill",
-  "clothes": "only low-slung sky-blue linen work trousers rolled to the knee, held with a copper-buckled belt, loose and full at the front, a copper chain with a hammer charm on his bare scaled chest, a soot-black sweat cloth tucked in the belt, bare clawed feet",
+  "clothes": "only low-slung sky-blue linen work trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, rolled to the knee and held with a copper-buckled belt, nothing hanging from its front, a soot-black sweat cloth tucked in it at the hip, a copper chain with a hammer charm on his bare scaled chest, bare clawed feet",
   "gear": "a forging hammer and tongs",
   "colors": [
    [
@@ -3234,7 +3243,7 @@
    "shocked": "flustered: the sly grin cracked into a sheepish one, the cheeks flushed, a sweat drop, the eyes darting aside"
   },
   "poses": {
-   "splash": "one hip cocked, one hand behind his head to show off his sweaty arm, the forging hammer hanging from the other hand, the tongs in his belt, a sly, hungry grin and a cocked brow at the viewer",
+   "splash": "one hip cocked, one hand behind his head to show off his sweaty arm, the forging hammer hanging from the other hand, the tongs hooked at his hip, a sly, hungry grin and a cocked brow at the viewer",
    "idle": "a cocky hip-shot stance with his weight on one leg, the forging hammer tapped against his right thigh, the tongs dangling open from his left fingers, a bawdy wink to the right",
    "windup": "feet set wide, the tongs drawn back beside his ear gripping one glowing rivet, the forging hammer in his other hand, a grin",
    "attack": "feet planted on the left, the tongs flung forward, a red-hot rivet hurled out of their jaws streaking to the right in a fiery line that ends inside the box, the forging hammer in his other hand",
@@ -3258,7 +3267,8 @@
    "hammer",
    "tongs"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: loose linen trousers kept low-slung but no longer loose, the sweat cloth at the hip; old 'loose and full at the front' removed; the fixed phrase after the lower garment; poses: splash: the tongs at the hip"
  },
  "roguery": {
   "_sheet": {

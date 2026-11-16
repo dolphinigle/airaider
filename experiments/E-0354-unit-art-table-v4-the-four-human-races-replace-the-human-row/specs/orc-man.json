@@ -636,7 +636,7 @@
   "body": "a lean hunk orc build: broad shoulders, a hard muscled chest, cut abs, strong arms, a narrow waist, long legs",
   "face": "bright green orc skin, an undercut with a black quiff falling over one eye, dark stubble, smouldering red-brown eyes, a split eyebrow, a gold ring on one tusk",
   "details": "a red rose tattoo on one forearm",
-  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle and a short heavy black leather flap hanging from it over the front, full at the front, tight black leather pants, black boots",
+  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle and nothing hanging from it, fitted black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black boots",
   "gear": "twin red-handled hand axes",
   "colors": [
    [
@@ -661,7 +661,7 @@
    "shocked": "caught out: the flirty smirk frozen, both hands up at his shoulders in surrender, a cheeky 'who, me?' grin"
   },
   "poses": {
-   "splash": "leaning back on one leg with the other boot crossed in front, one hand axe flipping above his open palm, the other dangling from his fingers, a flirty smirk at the viewer, one eyebrow raised",
+   "splash": "standing with his weight on one leg and his feet apart, one hand axe flipping above his open palm, the other dangling from his fingers at his side, a flirty smirk at the viewer, one eyebrow raised",
    "idle": "feet apart with his weight back, both red-handled hand axes held low and loose at his sides, twirling one by its handle, a cocky smirk to the right",
    "windup": "crouched on bent knees, both hand axes drawn back over his shoulders at head height, ready to hop forward and chop",
    "attack": "a hopping double chop to the right, both hand axes brought down together from over his shoulders at full reach, two red arcs slashing down and ending inside the box, a cocky grin",
@@ -684,7 +684,8 @@
   "_kit": [
    "axe"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the belt's leather flap removed; tight pants made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: splash: the boot crossed in front hid the front; now weight on one leg, feet apart (the E-0354 bulge2 test wording)"
  },
  "single-weapon": {
   "_sheet": {
@@ -844,7 +845,7 @@
   "body": "a hunk orc build: broad heaving pecs, thick arms, cut abs, a narrow waist, powerful legs",
   "face": "vivid green orc skin, a wild spiky black mohawk, blazing red eyes, two long sharp tusks, a heavy jaw, a snarling mouth",
   "details": "a row of tiny boar tusks pierced through one ear",
-  "clothes": "his trousers already shredded to ragged shorts by the change, a wide black studded gladiator belt with a heavy black leather flap hanging down over the front, the top of the flap pushed out round and full, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
+  "clothes": "his trousers already shredded by the change into ragged shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a wide black studded gladiator belt with nothing hanging from it, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
   "gear": "no weapon: bare fists",
   "colors": [
    [
@@ -870,7 +871,7 @@
    "shocked": "cartoonish shock: the eyes turned to big white circles, steam puffs blasting from his ears, a jagged shouting mouth"
   },
   "poses": {
-   "splash": "two-in-one: he stands front and center on wide-planted bare feet, chest out, roaring with both fists clenched low; behind him, mirroring his pose, the hulking boar-beast roars too, a head taller, its tusks inside the panel",
+   "splash": "two-in-one: he stands front and center on wide-planted bare feet, chest out, roaring with both fists clenched low at his sides; behind him, mirroring his pose, the hulking boar-beast roars too, a head taller, its tusks inside the panel",
    "idle": "a hunched heavy stance on wide bare feet, arms hanging loose with the fists clenched low, head lowered, steam puffing from his nostrils, red eyes glaring to the right",
    "windup": "the change under way, turning into the boar-beast: hunched on wide bare feet, one fist drawn back, black bristle bursting along his arms, his tusks lengthening, a black mane rising down his spine, eyes blazing red",
    "attack": "fully changed into the boar-beast, a low head-down tusk charge to the right, no taller than in box 13, the long ivory tusks leading at full reach, a dust trail behind, a short shockwave ending inside the box",
@@ -893,7 +894,8 @@
   "transform": "a hulking boar-beast: a massive bara build under coarse black bristle, a black boar mane down the spine, long curved ivory tusks, heavy black bone talons, the blue woad war paint still swirling on his chest, eyes blazing red",
   "_kit": [],
   "_beast": "boar-beast",
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the gladiator belt's leather flap removed; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: splash: the low fists put at his sides, off the front"
  },
  "unorthodox-melee": {
   "_sheet": {
@@ -916,7 +918,7 @@
   "body": "a musclegut orc build: massive rowing shoulders, huge arms, a broad thick chest, a firm round belly, thick heavy legs",
   "face": "weathered dark green orc skin, a shaved head with grey stubble, a thick grey-black beard, flat unimpressed dark eyes, deep frown lines, one broken tusk and one whole tusk",
   "details": "a faded galley number branded on one shoulder",
-  "clothes": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, skintight leather breeches, a short heavy oiled-leather flap hanging from the jerkin's hem over the front, full at the front, a broken iron shackle on one wrist, bare feet",
+  "clothes": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, ending at the waist, fitted leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a broken iron shackle on one wrist, bare feet",
   "gear": "a long iron-shod galley oar",
   "colors": [
    [
@@ -964,7 +966,8 @@
   "_kit": [
    "oar"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the jerkin hem's flap removed (the jerkin ends at the waist); skintight breeches made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "bow": {
   "_sheet": {
@@ -1056,7 +1059,7 @@
   "body": "a hulking bara orc build: huge sweat-sheened pecs, massive bare arms, broad shoulders, a thick waist, heavy legs",
   "face": "bright olive-green orc skin, a short spiky black flat-top, a black goatee, cocky green eyes, two big tusks, one of them chipped",
   "details": "a lucky copper coin on a cord round his neck",
-  "clothes": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches, a short heavy leather apron flap over the front, full at the front, heavy boots",
+  "clothes": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, fitted olive breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, heavy boots",
   "gear": "a huge steel siege arbalest with a crank windlass",
   "colors": [
    [
@@ -1081,7 +1084,7 @@
    "shocked": "cartoonish shock: the eyes bulging huge, the grin frozen with clenched teeth, shock lines round his head"
   },
   "poses": {
-   "splash": "a wide braced stance, the huge steel arbalest propped on his hip with its prod angled up across the panel, cranking its windlass one-handed, the other fist thumping his chest, a brash tusky grin at the viewer",
+   "splash": "a wide braced stance, the huge steel arbalest propped on his hip at his side with its prod angled up across the panel, cranking its windlass one-handed, the other fist thumping his chest, a brash tusky grin at the viewer",
    "idle": "feet apart, the huge arbalest hugged upright against his chest in one arm, the other fist thumping his chest, a brash grin to the right",
    "windup": "side-on with his feet wide, the huge arbalest hoisted to his hip, cranking the windlass one-handed, aiming right",
    "attack": "side-on on the left, the huge arbalest braced at his hip and fired level to the right, a heavy bolt streaking out with a shock ring and ending inside the box, his heels skidding back",
@@ -1104,7 +1107,8 @@
   "_kit": [
    "arbalest"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the leather apron flap removed; tight breeches made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: splash: the arbalest kept at his side"
  },
  "throwing": {
   "_sheet": {
@@ -1267,7 +1271,7 @@
   "body": "a huge bara orc build: huge pecs and arms straining the smock, broad shoulders, a thick solid waist, heavy legs",
   "face": "soft spring-green orc skin, short curly brown hair, a neat short brown beard, shy honey-brown eyes, two small tusks, a gentle grown man's face",
   "details": "a small brass honeybee pin on the hat band",
-  "clothes": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms, a veiled hat pushed back off his face, thick gloves, tight brown trousers under the smock's long heavy hem, the hem full at the front, boots",
+  "clothes": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms and tucked into fitted brown trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a veiled hat pushed back off his face, thick gloves, boots",
   "gear": "clay beehives hurled like grenades, angry swarms bursting out",
   "colors": [
    [
@@ -1293,7 +1297,7 @@
    "shocked": "cartoonish shock: the eyes huge behind the veil, a single bee landed on his nose, the mouth a wobbly little O"
   },
   "poses": {
-   "splash": "one boot turned in shyly, holding one clay beehive up in both gloved hands at chest height like an offering, an angry swarm of bees spiralling round him, a shy, sweet smile at the viewer",
+   "splash": "feet apart with one boot turned in shyly, holding one clay beehive up in both gloved hands at chest height like an offering, an angry swarm of bees spiralling round him, a shy, sweet smile at the viewer",
    "idle": "feet apart, one clay beehive held on his hip under one arm, a few bees circling it, the other gloved hand loose, a shy, determined look to the right",
    "windup": "a step back onto his rear foot, one clay beehive drawn back beside his head in one gloved hand, bees buzzing out of it",
    "attack": "a big overarm throw to the right, one clay beehive flying out and cracking open in an angry swarm of bees that ends inside the box",
@@ -1316,7 +1320,8 @@
   "_kit": [
    "beehive"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the smock's long hem tucked into the trousers; tight trousers made fitted; old 'the hem full at the front' removed; the fixed phrase after the lower garment; poses: splash: feet apart named"
  },
  "fire-magic": {
   "_sheet": {
@@ -1689,7 +1694,7 @@
   "body": "a massive bara orc build: huge bandaged pecs, broad shoulders, thick arms, a thick waist, heavy legs",
   "face": "pallid dark-green orc skin, long straight black hair falling round his face, dark shadows under sour red-brown eyes, a ring through his lower lip, two long tusks",
   "details": "thin pale cut scars across both palms",
-  "clothes": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, skintight black leggings, a heavy dark cloth panel hanging from the waist over the front, full at the front, a short dark hooded capelet, black boots",
+  "clothes": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, fitted black breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a short dark hooded capelet, black boots",
   "gear": "a curved bone knife, his own blood pulled into a hovering crimson glaive",
   "colors": [
    [
@@ -1719,7 +1724,7 @@
    "idle": "slouched, weight back, head cocked, the bone knife held low in reverse grip in his right hand, a drop of blood floating over his cupped left palm at chest height, a sour look right",
    "windup": "feet set apart, the crimson blood glaive formed in his right hand and held upright before his body, its blade beside his face, ready to sweep, the bone knife low in his other hand",
    "attack": "standing on the left, the hovering crimson blood glaive swung in a long level sweep to the right at full reach, a red arc trail ending inside the box, the bone knife in his other hand",
-   "hurt": "knocked back onto his rear foot, one bandaged forearm raised, the bone knife low, a sour grimace, the bandage wraps torn loose across his chest, the capelet and a legging torn",
+   "hurt": "knocked back onto his rear foot, one bandaged forearm raised, the bone knife low, a sour grimace, the bandage wraps torn loose across his chest, the capelet and a breeches leg torn",
    "victory": "feet apart, the bone knife low in one hand, rolling his eyes with a sour scoff, his other hand flicking dismissively at hip height",
    "serious": "feet apart, one fist clenched at chest height glowing red from a cut across the palm, the bone knife in the other hand, lips pressed thin, staring to the right",
    "leisure": "sitting cross-legged, the bone knife laid beside him, reading one cheap romance novel with a scowl, secretly hooked",
@@ -1738,7 +1743,8 @@
   "_kit": [
    "knife"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the hanging cloth panel removed; skintight leggings changed to fitted breeches; old 'full at the front' removed; the fixed phrase after the lower garment; poses: hurt: names the breeches leg"
  },
  "unorthodox-magic": {
   "_sheet": {
@@ -1898,7 +1904,7 @@
   "body": "a massive bara orc build: huge pecs bared by the vestments, broad shoulders, thick arms, a thick solid waist, heavy legs",
   "face": "rich deep-green orc skin, a clean-shaven head with a gold-inked sun mark on the brow, a neat short black beard, serene half-lidded amber eyes, two tusks capped in gold",
   "details": "a small gold sun pendant on his chest",
-  "clothes": "white silk vestments slit open from collar to navel over his chest, falling closed below the navel in a long heavy front panel, the panel full at the front, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers, gold-laced sandals",
+  "clothes": "short white silk vestments slit open from collar to navel over his chest and ending at the waist, a royal-purple stole embroidered in gold, its ends falling only to his waist, gold arm cuffs, a gold-chained belt with nothing hanging from it, fitted white trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, gold-laced sandals",
   "gear": "a gold censer pouring radiant holy light, a halo of sunfire round one hand",
   "colors": [
    [
@@ -1947,7 +1953,8 @@
   "_kit": [
    "censer"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the vestments' long front panel removed (they end at the waist), the stole kept short; old 'the panel full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "spirit-nature": {
   "_sheet": {
@@ -1970,7 +1977,7 @@
   "body": "a massive bara orc build: huge bare pecs, broad shoulders, thick ochre-striped arms, a thick solid waist, heavy legs",
   "face": "earthy dark green orc skin, a wild black mane of hair with feathers and bone beads in it, a shaggy black beard, wild amber eyes, two long tusks",
   "details": "a wolf-tooth earring",
-  "clothes": "bare-chested under a shaggy hide mantle hung with antler tines, a heavy hide loincloth over snug shorts, the top of its front flap pushed out round and full, the heavy hide smooth over it and falling in soft folds below, ochre stripes on his arms, bone anklets, barefoot",
+  "clothes": "bare-chested under a shaggy hide mantle hung with antler tines, snug hide shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a hide loincloth hanging only at the back from his belt, ochre stripes on his arms, bone anklets, barefoot",
   "gear": "an antler-tipped totem spear, a glowing teal spirit wolf loping beside him",
   "colors": [
    [
@@ -2019,7 +2026,8 @@
    "spear"
   ],
   "_companion": "wolf",
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the loincloth's front flap removed (it hangs only at the back, the snug shorts in front carry the phrase); old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "faith": {
   "_sheet": {
@@ -2461,7 +2469,7 @@
   "body": "a massive bara orc build: huge dusty bare pecs, broad shoulders, thick arms, a solid thick waist, heavy legs",
   "face": "olive-green orc skin smudged with coal dust, short shaggy black hair, a black stubble beard, big bright green eyes, two tusks",
   "details": "a coal-dust smudge across his nose",
-  "clothes": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers, a short heavy leather work flap hanging from the waistband over the front, full at the front, leather knee pads, iron-capped boots",
+  "clothes": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, fitted dusty-brown work trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, leather knee pads, iron-capped boots",
   "gear": "a heavy iron pickaxe and a lantern",
   "colors": [
    [
@@ -2510,7 +2518,8 @@
    "pickaxe",
    "lantern"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the waistband's work flap removed; tight trousers made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "cooking": {
   "_sheet": {
@@ -3156,7 +3165,7 @@
   "body": "a bara powerhouse orc build: massive forearms and shoulders, huge sweat-sheened pecs, a thick waist, heavy legs",
   "face": "deep olive-green orc skin, short black hair and a soot-streaked black beard, gruff dark eyes, burn scars on one cheek and shoulder, two short tusks",
   "details": "a knotted sweat rag around his neck",
-  "clothes": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a subtle bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+  "clothes": "bare-chested, low-slung rust-red work trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held up by a cream rope belt with nothing hanging from it, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
   "gear": "a heavy smith's sledgehammer",
   "colors": [
    [
@@ -3217,7 +3226,8 @@
   "_kit": [
    "sledgehammer"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: 'a subtle bulge at the crotch' replaced; the clothes are the E-0354 bulge2 test wording the designer liked; the fixed phrase after the lower garment; poses: unchanged"
  },
  "roguery": {
   "_sheet": {
@@ -3451,7 +3461,7 @@
   "body": "a musclegut orc build: big soft-muscled shoulders, thick arms, a broad hairy chest, a big round gut, thick legs",
   "face": "bright lime-green orc skin, messy black hair with a streak of green brew stain, stubble, happy round brown eyes, two tusks, a green drip on his chin",
   "details": "a small burn blister on one thumb",
-  "clothes": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut with a short heavy leather apron flap hanging from it, full at the front, snug dark trousers, copper-buckled boots",
+  "clothes": "a long stained linen alchemist's smock worn open over his bare chest and gut, its sides hanging clear of the front, a leather belt of vials slung under his gut, the vials at his hips and nothing hanging from its front, snug dark trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, copper-buckled boots",
   "gear": "a belt of glass vials and a big brass ladle dripping green brew",
   "colors": [
    [
@@ -3501,6 +3511,7 @@
    "ladle",
    "vial"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the belt's apron flap removed, the vials at the hips; old 'full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  }
 }

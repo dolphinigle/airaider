@@ -907,7 +907,7 @@
   "body": "a massive bara elf build: huge bare pecs, broad shoulders, thick arms, a solid waist, heavy legs",
   "face": "long straight ash-white hair falling loose over his shoulders, pale grey skin, long pointed ears, flat pale-gold eyes, a heavy square jaw, a calm, patient mouth, a mature face",
   "details": "a stalk of wheat tucked behind one ear",
-  "clothes": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, its heavy front fold hanging over the front, full at the front, tight black leather breeches, black forearm wraps",
+  "clothes": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak hanging behind him, open at the front, fitted black leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black forearm wraps",
   "gear": "a huge curved war scythe",
   "colors": [
    [
@@ -955,7 +955,8 @@
   "_kit": [
    "scythe"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the hip-cloak's front fold removed (the cloak hangs behind, open at the front); tight breeches made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "bow": {
   "_sheet": {
@@ -1666,7 +1667,7 @@
   "body": "a hunk elf build: a broad chest, strong shoulders and arms, a narrow waist, long strong legs",
   "face": "slicked-back dark-crimson hair, pale skin, long pointed ears, cold red-brown eyes under sharp brows, high cheekbones, a thin sardonic mouth, a mature face",
   "details": "a thin white scar across one palm",
-  "clothes": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash, its heavy ends hanging over the front, full at the front, tight black leather breeches, black boots",
+  "clothes": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash wound flat round the waist with nothing hanging from it, fitted black leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black boots",
   "gear": "a runed sickle-knife, floating spheres of his own blood hardening into spikes",
   "colors": [
    [
@@ -1713,7 +1714,8 @@
   "_kit": [
    "sickle-knife"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the sash's hanging ends removed; tight breeches made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "unorthodox-magic": {
   "_sheet": {
@@ -1945,7 +1947,7 @@
   "body": "a big bear elf build: a broad hairy chest, a big round belly, thick heavy arms, wide shoulders, sturdy legs",
   "face": "shaggy shoulder-length brown hair under the bear-head hood, ruddy tanned skin, long pointed ears, sleepy warm brown eyes, a thick brown beard, a mature face",
   "details": "a carved wooden badger charm on his bead belt",
-  "clothes": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt with a heavy fur flap hanging over the front, full at the front, fitted leather trousers, barefoot",
+  "clothes": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt with nothing hanging from it, fitted leather trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, barefoot",
   "gear": "a staff of twisted root, a glowing green spirit badger bristling at his feet",
   "colors": [
    [
@@ -1970,7 +1972,7 @@
    "shocked": "cartoonish shock: his sleepy eyes gone blank, the jaw slack, a small white ghost puff floating out of his open mouth"
   },
   "poses": {
-   "splash": "sitting on the ground with one knee up, the root staff leaning upright against his arm, laughing sleepily as the knee-high glowing green spirit badger bristles and snarls beside his bare feet",
+   "splash": "leaning lazily on the root staff upright beside him, bare feet planted apart, head tipped back laughing sleepily as the knee-high glowing green spirit badger bristles and snarls beside his feet",
    "idle": "bare feet apart, the root staff upright in one big hand, the knee-high glowing spirit badger bristling and snarling to the right in front of his feet, a sleepy smile",
    "windup": "bare feet set apart, the root staff drawn back in both hands, the spirit badger crouched low in front of him, ready to spring",
    "attack": "a big two-handed thrust of the root staff to the right as the glowing spirit badger leaps ahead of it with its claws out, both ending inside the box",
@@ -1990,12 +1992,12 @@
     "b": "the hoe chopped into the soil, the badger grumbling at the dirt"
    }
   },
-  "posture": "sitting",
   "_kit": [
    "staff"
   ],
   "_companion": "badger",
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the belt's fur flap removed; old 'full at the front' removed; the fixed phrase after the lower garment; poses: splash: the knee-up sit hid the front; now standing feet apart, the same sleepy laugh and bristling badger (posture: sitting dropped)"
  },
  "faith": {
   "_sheet": {
@@ -2018,7 +2020,7 @@
   "body": "a massive bara elf build: huge bare pecs, broad shoulders, huge arms, a solid waist, heavy legs",
   "face": "a shaved head, a short grey-blond beard, weathered pale skin, long pointed ears, calm grey eyes, faint lines of prayer script tattooed across his scalp, a mature face",
   "details": "a small bone reliquary bead hung on his chains",
-  "clothes": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt over tight leather breeches, a heavy grey wool loin panel hanging from the belt over the front, full at the front, bare feet",
+  "clothes": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt with nothing hanging from it over fitted leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bare feet",
   "gear": "a long iron-shod pilgrim's staff hung with scripture ribbons, their prayers glowing",
   "colors": [
    [
@@ -2066,7 +2068,8 @@
   "_kit": [
    "staff"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the hanging wool loin panel removed; tight breeches made fitted; old 'full at the front' removed; the fixed phrase after the lower garment; poses: unchanged"
  },
  "draconic": {
   "_sheet": {
@@ -2295,7 +2298,7 @@
   "body": "a hunk elf build: a broad chest, strong shoulders, a narrow waist, long powerful legs",
   "face": "long flowing moss-green hair threaded with small white flowers, warm golden-brown skin, long pointed ears, glowing leaf-green eyes, serene ageless features, a mature face",
   "details": "fine gold leaf-vein markings on his shoulders",
-  "clothes": "bare-chested under a great antlered crown of living wood, a long heavy trailing loin-drape of white flowers and ivy hanging from a gold girdle over snug shorts, its front pushed out round and full, gold arm torcs, bare feet",
+  "clothes": "bare-chested under a great antlered crown of living wood, a long heavy trailing loin-drape of white flowers and ivy hanging behind him from a gold girdle, nothing hanging from the girdle in front, snug moss-green shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, gold arm torcs, bare feet",
   "gear": "a living staff of twisted wood sprouting leaves and white flowers",
   "colors": [
    [
@@ -2320,11 +2323,11 @@
    "shocked": "indignant: an outraged gasp, the brows shot up, a few white petals falling from his crown"
   },
   "poses": {
-   "splash": "standing tall on bare feet planted apart, chin raised, the living staff thrust out to the side at arm's length with white flowers bursting off it, the other hand on his gold girdle, a serene amused look at the viewer",
+   "splash": "standing tall on bare feet planted apart, chin raised, the living staff thrust out to the side at arm's length with white flowers bursting off it, the other hand on his hip, a serene amused look at the viewer",
    "idle": "bare feet apart, the living staff upright in one hand with white flowers budding along it, the other hand open at his side, a serene look to the right",
    "windup": "bare feet set apart, the living staff drawn back in both hands, green vines coiling round it, ready to lash",
    "attack": "standing on the left, the living staff swept out to the right, a lash of thorny green vines bursting from its tip and ending inside the box, petals scattering",
-   "hurt": "knocked back onto his rear foot, the living staff held upright to block, a startled wince, the ivy and flowers of the loin-drape torn, an arm torc snapped open, the gold girdle still fastened",
+   "hurt": "knocked back onto his rear foot, the living staff held upright to block, a startled wince, the ivy and flowers of the trailing drape torn, an arm torc snapped open, the gold girdle still fastened",
    "victory": "bare feet together, the living staff upright in one hand, white flowers blooming in a ring round his feet, the other palm open low, a serene smile",
    "serious": "bare feet planted, the living staff planted upright, roots spreading from its foot across the ground, his eyes glowing green, a stern stare to the right",
    "leisure": "standing with his bare feet apart, the living staff leaning against his arm, counting copper coins one by one into a small pouch, solemn and careful",
@@ -2343,7 +2346,8 @@
   "_kit": [
    "staff"
   ],
-  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash"
+  "_bulge_redo": "D-0838: large bulge. Put the fixed phrase after the lower garment, clear anything hanging over the front, and keep the front in view in the splash; the sheet is redrawn from the new splash",
+  "_bulge_done": "D-0838 bulge redo done: clothes: the flower loin-drape moved behind him (as the table row has it), the shorts in front carry the phrase; old 'pushed out round and full' removed; the fixed phrase after the lower garment; poses: splash: the hand moved from the girdle to the hip; hurt: names the trailing drape"
  },
  "athletics": {
   "_sheet": {
