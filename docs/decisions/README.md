@@ -760,4 +760,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0881](D-0881-reading-uses-parchment-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Reading, which uses parchment | accepted | designer | 2026-11-17 |
 | [D-0882](D-0882-towels-use-wool-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds Towels, which use wool | accepted | designer | 2026-11-17 |
 | [D-0883](D-0883-leather-in-clothing-tier-2.md) | The Clothing need's tier 2 adds leather | accepted | designer | 2026-11-17 |
+| [D-0884](D-0884-sparring-uses-practice-weapons-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Sparring, which uses practice weapons | accepted | designer | 2026-11-17 |
 <!-- index:end -->
