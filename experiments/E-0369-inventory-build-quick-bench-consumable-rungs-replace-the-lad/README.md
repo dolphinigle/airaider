@@ -6,19 +6,19 @@ status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With the ladder's gold and goods rungs paying consumables instead (D-0976) and the Warehouse's decay x1.15 / 1/E, does the economy still work against main (gold, rungs, Morale-walled share), and how many consumables of each rarity does a game pay?
 verdict: The economy holds without the ladder's gold and goods: no stall, the pass lines hold, rungs by week 120 36/37 against main's 31/30 on seeds 2-3; gold held about 40% lower late and goods walls up; one seed-1 trajectory stalls at 21 rungs (35 on main), not reproduced by either single change; about 15 consumables by week 120, 41 a 240-week game, mostly Common, so no compensating number
-decisions: [D-0977, D-0978]
+decisions: [D-0994, D-0995]
 commit: baf4f4afd (branch code/inventory) against main be589ed5b
 ---
 
 ## Question
 
-D-0976 takes the ladder's small rungs (gold 20 + 6k, goods 6 + 2k WP) away and pays one consumable each, drawn by rarity (D-0977). The plain decay rates rise x1.15 (D-0968) and only a built Warehouse's effectiveness brings them back. Both move gold and goods, so the build needs one quick bench (AGENTS.md: economy change) against main. A stall, a gold wall or a Morale-walled share far above main's would call for one compensating number; a few percent less gold is the intended cost of the trade.
+D-0976 takes the ladder's small rungs (gold 20 + 6k, goods 6 + 2k WP) away and pays one consumable each, drawn by rarity (D-0994). The plain decay rates rise x1.15 (D-0968) and only a built Warehouse's effectiveness brings them back. Both move gold and goods, so the build needs one quick bench (AGENTS.md: economy change) against main. A stall, a gold wall or a Morale-walled share far above main's would call for one compensating number; a few percent less gold is the intended cost of the trade.
 
 ## Setup
 
 - `npm run -s cli -- bench --quick` (seeds 1-2 x 60, seed 1 x 120) on code/inventory, and `--quick --baseline be589ed5b` (main).
 - Because seed 1 x 120 diverged, three more single runs: seed 1 x 120 with the old decay rates (`--set 'base.decay={"gold":0.02,"goods":0.005,"perishable":0.03}'`), seed 1 x 120 with the auto-player never building the Warehouse (`--set HABITS.warehouseWant=0,HABITS.warehouseIdle=0`), and seeds 2-3 x 120 on both commits (`--seeds 2 --from 2 --weeks 120`).
-- The ladder's paper count: every small rung's consumable for rungs 1-37 and 1-54 over 400 seeds (rungItem, D-0977).
+- The ladder's paper count: every small rung's consumable for rungs 1-37 and 1-54 over 400 seeds (rungItem, D-0994).
 - AI off, the auto-player's default habits.
 
 ## Result
@@ -43,7 +43,7 @@ D-0976 takes the ladder's small rungs (gold 20 + 6k, goods 6 + 2k WP) away and p
 
 ## Verdict
 
-The economy still works without the ladder's gold and goods: no stall line fails, rungs keep pace on two of three seeds and the third's stall is not repeated by either change alone. No compensating number (D-0977 point 6). The trade costs gold held late and pushes the walls to goods; the designer's playtest decides whether that bites. The ladder alone pays about 41 consumables a 240-week game, far under D-0972's 100-210, as D-0976 expected.
+The economy still works without the ladder's gold and goods: no stall line fails, rungs keep pace on two of three seeds and the third's stall is not repeated by either change alone. No compensating number (D-0994 point 6). The trade costs gold held late and pushes the walls to goods; the designer's playtest decides whether that bites. The ladder alone pays about 41 consumables a 240-week game, far under D-0972's 100-210, as D-0976 expected.
 
 ## Next
 

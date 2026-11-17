@@ -904,7 +904,7 @@ function report(runs: SeedRun[], weeks: number): void {
   console.log(pensTable(runs));
   console.log('\nFinds (D-0426 item 4: rare gated drops, the Prestige prizes):');
   console.log(findsTable(runs));
-  console.log('\nThe Inventory (D-0976, D-0977: consumables paid by the ladder and the key event, by rarity; used):');
+  console.log('\nThe Inventory (D-0976, D-0994: consumables paid by the ladder and the key event, by rarity; used):');
   console.log(inventoryTable(runs));
   console.log('\nGold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):');
   console.log(avenueTable(runs, weeks));

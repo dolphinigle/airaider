@@ -1,5 +1,5 @@
 ---
-id: D-0978
+id: D-0995
 title: The Warehouse and the consumables as built; Claude's readings on the gaps (targets, rolls, the combinator, the auto-player, what is not built)
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-18

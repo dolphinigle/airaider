@@ -159,7 +159,7 @@ export function drawItem(r: RngState, hi: number, lo = 0): Item {
   if (f.skill || (f.either && chance(r, 0.5))) return { ...e, skill: pick(r, skillsFor(e)) };
   return { ...e };
 }
-/** D-0976 (Claude's, D-0977): the tiers rung k can pay: up to floor(capBase + capPerRung x k). */
+/** D-0976 (Claude's, D-0994): the tiers rung k can pay: up to floor(capBase + capPerRung x k). */
 export const rungCap = (k: number): number => Math.min(RARITY.length - 1, Math.floor(P.inventory.capBase + P.inventory.capPerRung * k + 1e-9));
 /** D-0976: rung k's consumable, drawn from the rung's own stream (the game's seed and k): the next rung shows what it pays, and s.rng draws nothing. */
 export const rungItem = (s: GameState, k: number): Item => drawItem(seedRng(hash(`${s.seed}:rung:${k}`)), rungCap(k));

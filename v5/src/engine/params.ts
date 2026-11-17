@@ -858,7 +858,7 @@ innRows: [
     // (Common 39-77, Common+ 23-46, Uncommon 13-27, Uncommon+ 10-20, Rare 8-15, Rare+ 4-11, Epic 2-8, Epic+ 1-3, Legendary about 1,
     // Legendary+ 1 game in 6-14, Mythic 1 in 45-90, Mythic+ 1 in 75-125, Mythic++ 1 in 125-170)
     tierWeight: [58, 34.5, 20, 15, 11.5, 7.5, 5, 2, 1, 0.1, 0.0148, 0.01, 0.0068],
-    // D-0976 (Claude's, the record D-0977): the ladder's rung k draws among the tiers up to floor(capBase + capPerRung x k): Uncommon at
+    // D-0976 (Claude's, the record D-0994): the ladder's rung k draws among the tiers up to floor(capBase + capPerRung x k): Uncommon at
     // rung 1, Rare from rung 10, Epic from 20, Legendary from 30, Mythic from 40, Mythic++ from 50 (the late rungs, at tiny odds)
     capBase: 2, capPerRung: 0.2,
     giftTier: 2,             // D-0970 (the artifact): the Warehouse's key event gives one Uncommon consumable

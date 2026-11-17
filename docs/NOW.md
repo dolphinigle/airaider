@@ -8,7 +8,7 @@
 
 ## The Inventory layer: BUILT on branch `code/inventory`, waiting for merge and the designer's playtest (2026-11-18)
 
-- **D-0976** (designer): the Warehouse and every approved consumable; for now consumables come only from the Prestige ladder, its gold and goods rungs replaced, placed by rarity. **D-0977** (Claude): a small rung draws by rarity weight, the reachable tiers rising with the rung (Legendary from rung 30). **D-0978** (Claude): the build's readings.
+- **D-0976** (designer): the Warehouse and every approved consumable; for now consumables come only from the Prestige ladder, its gold and goods rungs replaced, placed by rarity. **D-0994** (Claude): a small rung draws by rarity weight, the reachable tiers rising with the rung (Legendary from rung 30). **D-0995** (Claude): the build's readings.
 - Built: `v5/src/engine/inventory/` (catalogue, 13 rarity tiers, targets with odds, uses, the combinator), the Warehouse (decay × 1/E, Guild Vaults moved from the Market, the key event's Uncommon gift), the GUI Inventory screen and Warehouse card, the text UI (`cli inv`, `cli use <n> on <k>`), the auto-player's habits, `test/inventory.test.ts`. Design pages: currency.md "Built", prestige.md "The ladder", base.md, events.md.
 - Not built: shards, the Material consumables, Chaos/Divine, selling, use from a unit's card, consumable images.
 - Bench: E-0369.

@@ -3,7 +3,7 @@
 File name kept as currency.md because accepted records link to it. The player-facing name is **Consumables**, kept in the **Inventory** (D-0970).
 
 > **The key decision document for the Inventory system is the artifact "Inventory System": https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd** (the designer, 2026-11-17: "the artifact shoudl be the key decision document for the INVENTORY system. currency is part of them"). It marks each rule decided, proposal or open. This page mirrors what is decided; proposals live there until the designer rules.
-Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Designed with the designer from 2026-11-17; **built 2026-11-18 (D-0976, D-0977, D-0978): see "Built" below.**
+Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Designed with the designer from 2026-11-17; **built 2026-11-18 (D-0976, D-0994, D-0995): see "Built" below.**
 
 Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](mercs.md); the Material currencies (Reforge, Lift, Add) in [forge.md](forge.md) rule 8; the spine's worker star (D-0937, D-0950, D-0951) in [balance.md](balance.md); Prestige rewards in [prestige.md](prestige.md).
 
@@ -24,7 +24,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 6. **Items are used instantly, with no building**, on any target wherever the unit is (D-0964).
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
-8. **No item drops anywhere for now** (D-0964). **D-0976: for now they come only from the Prestige ladder** (its small rungs, D-0977) and the Warehouse's key event.
+8. **No item drops anywhere for now** (D-0964). **D-0976: for now they come only from the Prestige ladder** (its small rungs, D-0994) and the Warehouse's key event.
 9. **The inventory opens with the Warehouse** (D-0968): before it stands, items cannot be seen or used. Items and the inventory are the last layer of features built (D-0968). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
 ## The approved items (D-0962, D-0963, D-0965, D-0966, D-0967: no values, drops or sources yet)
@@ -96,11 +96,11 @@ Cut:
 ## Decided by D-0974
 - **The in-between tiers are the lower word plus "+":** Common+, Uncommon+, Rare+, Epic+, Legendary+, Mythic+ (thirteen tiers). **The top tier is Mythic++** (D-0975, was X-Mythic), in the inverse of Common's colour. The words are shown next to each consumable in game and translated. Colours: Claude's proposal in the artifact.
 
-## Built (D-0976, D-0977, D-0978; `v5/src/engine/inventory/`, `P.inventory`)
+## Built (D-0976, D-0994, D-0995; `v5/src/engine/inventory/`, `P.inventory`)
 
 - **The Warehouse** (D-0968): a staffless building (no Job, no relic slot, no gold levels), in the Quest and other group, its research a root in the Prestige tab, built at the tier-2 price. It works the week it stands: E = 1 + 10% a tier step + 10% a Guild Vaults level (its repeatable tier-4 research) divides every decay rate ([base.md](base.md) "Decay"). **Building it opens the Inventory**; until then the base shows "Inventory 🔒 Build a Warehouse to open the Inventory" and a consumable won is kept ("kept until you build a Warehouse").
 - **Its key event,** The Warehouse Opens, the week after it first stands: one free Uncommon consumable, its line explaining the Inventory ([events.md](events.md)).
-- **Sources: the Prestige ladder only** (D-0976): its three small rungs of each cycle pay one consumable each, drawn by rarity, the rarer tiers only on later rungs (D-0977; [prestige.md](prestige.md) "The ladder"). The next rung names its consumable and rarity in both UIs.
+- **Sources: the Prestige ladder only** (D-0976): its three small rungs of each cycle pay one consumable each, drawn by rarity, the rarer tiers only on later rungs (D-0994; [prestige.md](prestige.md) "The ladder"). The next rung names its consumable and rarity in both UIs.
 - **Every approved consumable** with D-0972's rarities and D-0973's half stars (a half star at the "+" tier between its neighbours). The thirteen words Common to Mythic++ and their colours (D-0974, D-0975) show on every tile.
   - **Raise a skill's star:** +½★ a use, up to its star, level and XP kept; specific (one per skill), generic (the player picks the skill), random (a random held skill, nothing if it is at or above the star), volatile (specific or generic, 50% +½★ / 50% −½★, never below the skill's minimum). Mercs and thralls.
   - **Add a skill** (craft, martial, volatile): the new skill at level 1, its star on the recruit curve from the item's star up (1★: the whole curve), at least the skill's minimum. Craft: a random specific skill, for a unit with fewer than 3. Martial: a random class for a unit with no combat skill; it fights with it (its attack dealt, the AI picks and names it). Volatile: any unit; adds one and removes a random other starred skill.

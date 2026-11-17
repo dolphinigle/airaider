@@ -1,4 +1,4 @@
-// D-0968, D-0970 to D-0977: the Warehouse, the consumables, the Inventory and the ladder's consumable rungs. One focused check per
+// D-0968, D-0970 to D-0976, D-0994: the Warehouse, the consumables, the Inventory and the ladder's consumable rungs. One focused check per
 // consumable (the targets it lists, what a use does, the dice from the use's own stream), the rarity tiers, the ladder draw and its
 // cap, the key event, decay's 1/E, and the combinator.
 import { describe, expect, it } from 'vitest';
@@ -61,7 +61,7 @@ describe('rarity (D-0971 to D-0975)', () => {
   });
 });
 
-describe('the ladder pays consumables (D-0976, D-0977)', () => {
+describe('the ladder pays consumables (D-0976, D-0994)', () => {
   it('the small rungs are consumable rungs; each names its consumable, drawn from its own stream', () => {
     const s = newGame({ seed: 4 });
     expect([1, 2, 3, 4].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic']);

@@ -1,5 +1,5 @@
 ---
-id: D-0977
+id: D-0994
 title: The ladder's consumable rungs draw by rarity weight, the reachable tiers capped by the rung index; each rung's consumable is fixed by the seed and shown in advance
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-18
