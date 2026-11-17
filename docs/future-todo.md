@@ -101,6 +101,7 @@ The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx wa
 
 - In Song of Syx, the player can raise how much of a need's good a citizen gets (a bigger food ration, for example), and that gives more happiness for more upkeep.
 - Here it would mean a unit may draw more than one share of an item it gets: more units of the good a week for more Morale. With additive draws (D-0928), the cost is simply that item's X again.
+- **The designer's shape (2026-11-17, verbatim):** "so for example, balancing wise the "wp cost per merc" for each tiered goods is per tier right? (eg say 0.1 wp for t1, 1 wp for t2, ...) -- when you unlock T2, there should be an upgrade that allows you to increase wood spending to T2 amount, which increases the morale amount apporpriately". So the steps follow the tiers. Once a need's T2 is unlocked, an upgrade lets a T1 item (wood, say) draw at T2's X, and that item then gives Morale to match. The same holds at T3 and T4. Claude's reading: Morale to match means about what a T2 item gives at that X.
 - To design then: whether "more" is a per-item step (x1, x2) or a per-need setting; which needs allow it (food first); how much Morale each step gives; whether it unlocks later by a named upgrade (D-0799, unlock by clicking); how it shows in both UIs. Balance it against the spine (balance.md section 5) like any other draw.
 
 ## Source and priority
