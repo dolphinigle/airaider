@@ -105,19 +105,19 @@ for (const [k, v] of Object.entries(groups)) row(k, ...[0, 1, 2].map(i => `+${pc
 row('BUDGET', ...E_TIER.slice(1).map(x => `+${pct(x)}`));
 
 console.log('\n## 3. Consumption: X per tier (D-0921 point 1) as a share of the spine\n');
-const Q = P.morale.basketQ;
 head('tier', 'X: one item alone in its need, merc (WP a week)', 'share of a tier-N merc\'s spine (its middle level)', 'X thrall (a dread item alone)', 'every need to this tier, a merc (WP a week)', 'Morale points it gives', 'Morale the anchor level needs', 'share of the anchor level\'s spine', 'both dreads to this tier, a thrall (WP)', 'share of the same spine');
 const basket = (need: string, t: number): { wp: number; pts: number } => {
-  const its = needItems(need).filter(i => i.tier <= t), goods = its.filter(i => i.goods.length), f = isDread(need) ? P.morale.dreadFactor : 1;
-  const wp = goods.length ? goods.reduce((a, i) => a + (Q * f / goods.length) * itemDrawShare(i.goods[0]!, i.tier) * goodValue(i.goods[0]!), 0) : 0;
+  // D-0927 (E-0365): each item draws its own tier's X (a thrall's dread item dreadDraw x X); Terror points keep dreadFactor
+  const its = needItems(need).filter(i => i.tier <= t), goods = its.filter(i => i.goods.length), f = isDread(need) ? P.morale.dreadFactor : 1, d = isDread(need) ? P.morale.dreadDraw : 1;
+  const wp = goods.reduce((a, i) => a + d * itemDrawShare(i.goods[0]!, i.tier) * goodValue(i.goods[0]!), 0);
   return { wp, pts: its.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f, 0) };
 };
 const NEEDS = Object.keys(LEDGER.needs), DREADS = Object.keys(LEDGER.dreads);
 const full = [1, 2, 3, 4].map(t => NEEDS.reduce((a, n) => { const b = basket(n, t); return { wp: a.wp + b.wp, pts: a.pts + b.pts }; }, { wp: 0, pts: 0 }));
 const fullD = [1, 2, 3, 4].map(t => DREADS.reduce((a, n) => { const b = basket(n, t); return { wp: a.wp + b.wp, pts: a.pts + b.pts }; }, { wp: 0, pts: 0 }));
 for (let t = 1; t <= 4; t++) {
-  const X = Q * P.morale.itemWp[t - 1]!;
-  row(`T${t}`, r(X, 3), pct(X / SMD[t - 1]!, 1), r(X * P.morale.dreadFactor, 3), r(full[t - 1]!.wp), full[t - 1]!.pts, P.morale.forLevel[ANCHOR[t - 1]!]!, pct(full[t - 1]!.wp / S[t - 1]!), r(fullD[t - 1]!.wp), pct(fullD[t - 1]!.wp / S[t - 1]!));
+  const X = P.morale.itemWp[t - 1]!;
+  row(`T${t}`, r(X, 3), pct(X / SMD[t - 1]!, 1), r(X * P.morale.dreadDraw, 3), r(full[t - 1]!.wp), full[t - 1]!.pts, P.morale.forLevel[ANCHOR[t - 1]!]!, pct(full[t - 1]!.wp / S[t - 1]!), r(fullD[t - 1]!.wp), pct(fullD[t - 1]!.wp / S[t - 1]!));
 }
 console.log(`\nA Morale point's weekly goods (the step from the tier below, WP a point): ${[1, 2, 3, 4].map(t => r((full[t - 1]!.wp - (t > 1 ? full[t - 2]!.wp : 0)) / (full[t - 1]!.pts - (t > 1 ? full[t - 2]!.pts : 0)), 4)).join(' / ')}.`);
 console.log(`Upkeep by level (a merc at Lv L with every need served to its tier, goods + wage, as a share of its spine):\n`);

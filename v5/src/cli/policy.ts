@@ -250,23 +250,23 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
         // the ration's tier-1 good whatever the ticks
         let picks = items.map(i => { const ok = served ? i.goods.filter(g => hasAccess(s, m.id, g)) : [i.goods[0]!]; return { tier: i.tier, g: ok.find(stocked) ?? ok[0] ?? null }; })
           .filter((x): x is { tier: number; g: string } => !!x.g);
-        // D-0531 (E-0351 point 2): in a Food or Drink basket an out good leaves while a consumed good of it is in stock, and the split is over the rest
+        // D-0531 (E-0351 point 2): in a Food or Drink basket an out good leaves while a consumed good of it is in stock
         if ((LEAVE_NEEDS as readonly string[]).includes(need) && picks.some(x => isConsumed(x.g) && stocked(x.g))) picks = picks.filter(x => stocked(x.g));
         for (const x of picks) {
-          if (!isConsumed(x.g)) continue; // a durable takes its share of the split and is not eaten
+          if (!isConsumed(x.g)) continue; // a durable is not eaten
           const cur = out.get(x.g) ?? { need, draw: 0 };
-          cur.draw += (P.morale.basketQ / picks.length) * itemDrawShare(x.g, x.tier); // D-0791
+          cur.draw += itemDrawShare(x.g, x.tier); // D-0791, D-0927: each item its own X
           out.set(x.g, cur);
         }
       }
     }
-    // E-0362 (D-0903): the thralls draw their dreads' tier-1 basics too (wood, water, vegetables, herbs, linen), dreadFactor x Q split over
-    // the dread's tier-1 items; counted here, a player keeps the wood its thralls haul (wood ran out 13-14 weeks a game in E-0361)
+    // E-0362 (D-0903): the thralls draw their dreads' tier-1 basics too (wood, water, vegetables, herbs, linen), each item dreadDraw x X
+    // (D-0927); counted here, a player keeps the wood its thralls haul (wood ran out 13-14 weeks a game in E-0361)
     if (s.roster.thralls.length && HABITS.thrallRation) for (const need of ['Keep', 'Discipline']) {
       const items = needItems(need).filter(i => i.tier === 1 && i.goods.length);
       for (const i of items) {
         const g = i.goods[0]!, cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += s.roster.thralls.length * ((P.morale.basketQ * P.morale.dreadFactor) / items.length) * itemDrawShare(g, 1);
+        cur.draw += s.roster.thralls.length * P.morale.dreadDraw * itemDrawShare(g, 1);
         out.set(g, cur);
       }
     }
@@ -1337,7 +1337,7 @@ function pensAct(s: GameState): Act | null {
 /**
  * A good the week can't cover for everyone is shared out (base.md "Shortage"), so a player unticks it for some mercs (D-0300's
  * access checkboxes): the ones it helps least keep none, so the rest get it. Supply is the stock plus last week's making; a
- * merc's draw is the basket split across the need's served items with goods. Keepers: Morale-walled mercs first (their XP waits
+ * merc's draw is the good's item's own X (D-0927). Keepers: Morale-walled mercs first (their XP waits
  * on it), then fighters, then the higher level. Enough supply ticks everyone back.
  * D-0510 (E-0164), D-0531: Food and Drink are never rationed: their even share keeps every merc over P.food.fedShare, and a good
  * with none in stock leaves the basket by itself (the engine's shareOut), so the player leaves them ticked.
@@ -1351,7 +1351,7 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
-      const draw = (P.morale.basketQ / items.length) * itemDrawShare(g, items.find(i => i.goods.includes(g))!.tier); // D-0791
+      const draw = itemDrawShare(g, items.find(i => i.goods.includes(g))!.tier); // D-0791, D-0927
       const keep = Math.floor(((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / draw + 1e-9);
       if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
@@ -1406,7 +1406,7 @@ const RESERVE_NEEDS = ['Food', 'Drink', 'Medicine'] as const;
 /** The weekly draw of `good` by a need's items (every merc on it; D-0791's units). */
 function needDraw(s: GameState, need: string, good: string): number {
   const items = drawnItems(s, need).filter(i => i.goods.length), n = s.roster.mercs.length; // E-0353: as the engine draws (a dark building: the ration)
-  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + ((n * P.morale.basketQ) / items.length / i.goods.length) * itemDrawShare(good, i.tier), 0);
+  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + (n / i.goods.length) * itemDrawShare(good, i.tier), 0); // D-0927
 }
 /**
  * E-0350 (D-0792): a Morale item outside Food and Drink (Wash Day on water, the Herbal bath on herbs) whose good the Food, Drink or
@@ -1420,10 +1420,9 @@ function itemToggleAct(s: GameState, name: string, b: GameState['base']['buildin
   const goods = n.consumes.filter(g => RESERVE_NEEDS.some(r => r !== need && needDraw(s, r, g) > 0));
   if (!goods.length) return null;
   const on = b.toggles[n.id] !== false;
-  const items = servedItems(s, need, true).filter(i => i.goods.length).length || 1;
   const covered = goods.every(g => {
     const reserve = RESERVE_NEEDS.filter(r => r !== need).reduce((a, r) => a + needDraw(s, r, g), 0);
-    const own = ((s.roster.mercs.length * P.morale.basketQ) / items) * itemDrawShare(g, n.tier);
+    const own = s.roster.mercs.length * itemDrawShare(g, n.tier); // D-0927
     return (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0) >= HABITS.urgentWeeks * reserve + own;
   });
   if (on === covered) return null;

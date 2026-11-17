@@ -36,7 +36,7 @@ describe('D-0452: the starting stock', () => {
     }
   });
   it('a clock: with no producer the starters\' rations run Food and Water out first, in a few weeks', () => {
-    const s = newGame({ seed: 1 }), draw = s.roster.mercs.length * P.morale.basketQ;
+    const s = newGame({ seed: 1 }), draw = s.roster.mercs.length * itemDrawShare('water', 1); // D-0927: each ration item its own X
     const weeks = (g: string): number => (s.stock[g] ?? 0) / draw;
     expect(weeks('vegetables')).toBeGreaterThanOrEqual(2);
     expect(weeks('vegetables')).toBeLessThanOrEqual(6);
@@ -55,14 +55,14 @@ describe('D-0452: the starting stock', () => {
 });
 
 describe('D-0449, D-0451: rations with no building, no Morale before it', () => {
-  it('with no need building each merc draws its basket Q of every basic ration good; nothing scores Morale; Food\'s zero penalty stays', () => {
+  it('with no need building each merc draws its tier-1 X of every basic ration good; nothing scores Morale; Food\'s zero penalty stays', () => {
     const s = newGame({ seed: 2 }), ev: GameEvent[] = [];
     const before = { ...s.stock }, n = s.roster.mercs.length, fed = noFed();
     s.base.flows = {};
     consumeNeeds(s, ev, fed);
     for (const need of BASIC_NEEDS) {
       const g = RATION_GOOD[need]!, eats = need === 'Food' ? s.roster.mercs.reduce((a, m) => a + 1 + m.traits.reduce((x, t) => x + (P.roster.traitFood[t.name] ?? 0), 0), 0) : n;
-      expect(before[g]! - s.stock[g]!).toBeCloseTo(eats * P.morale.basketQ * itemDrawShare(g, 1), 6); // D-0791: a tier-1 good at its value (linen 1.5 WP: 2/3)
+      expect(before[g]! - s.stock[g]!).toBeCloseTo(eats * itemDrawShare(g, 1), 6); // D-0791, D-0927: a tier-1 good's X at its value
     }
     expect(s.roster.mercs.every(m => Object.keys(m.needs).length === 0)).toBe(true); // a ration gives no Morale (D-0449 item 3)
     expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
@@ -119,12 +119,12 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     const s = newGame({ seed: 4 }), m = s.roster.mercs.pop()!;
     m.thrall = true; s.roster.thralls.push(m);
     for (const g of Object.values(RATION_GOOD)) s.stock[g] = 100;
-    const before = { ...s.stock }, q = P.morale.basketQ * P.morale.dreadFactor;
-    const thrall: Record<string, number> = { water: q / 2, vegetables: q / 3, herbs: q / 3, linen: q / 3, wood: q / 2 };
+    const before = { ...s.stock }, q = P.morale.dreadDraw; // D-0927: each dread item its own X, whatever sits beside it (wood no longer halves for water)
+    const thrall: Record<string, number> = { water: q, vegetables: q, herbs: q, linen: q, wood: q };
     consumeNeeds(s, []);
     for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
       const g = RATION_GOOD[need]!;
-      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((s.roster.mercs.length * P.morale.basketQ + thrall[g]!) * itemDrawShare(g, 1), 6);
+      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((s.roster.mercs.length + thrall[g]!) * itemDrawShare(g, 1), 6);
     }
     expect(m.needs).toEqual({});
   });

@@ -149,7 +149,7 @@ function basketOf(s: GameState, m: Merc): [number, number] {
       const g = ok.find(x => (s.stock[x] ?? 0) > 1e-9) ?? ok[0];
       if (g) goods.push([i.tier, g]);
     }
-    for (const [t, g] of goods) wp += (P.morale.basketQ / goods.length) * itemDrawShare(g, t) * goodValue(g);
+    for (const [t, g] of goods) wp += itemDrawShare(g, t) * goodValue(g); // D-0927: each item its own X
   }
   return [wp, pts];
 }
@@ -732,15 +732,15 @@ function dumpRuns(runs: SeedRun[], file: string): void {
 }
 
 /**
- * E-0353 (D-0800 points 4 to 6): the Morale cost curve inside the split basket from the data and P alone: one merc with every item
+ * E-0353 (D-0800 points 4 to 6), D-0927 (each item its own X): the Morale cost curve from the data and P alone: one merc with every item
  * to tier T on (its WP of goods a week, points, the step WP a point from the tier below), each durable's marginal when switched on
  * last in its tier's full basket, and the upkeep by level (the cheapest items first within the tier gates, as a player would add them).
  */
 export function moraleCurve(): { tot: number[]; pts: number[]; step: number[]; upkeep: number[]; durables: [string, number][]; negative: string[] } {
   type It = { need: string; tier: number; label: string; dur: boolean; good: boolean };
   const all: It[] = NEEDS.flatMap(n => needItems(n).map(i => ({ need: n, tier: i.tier, label: i.label, good: !!i.goods.length, dur: !!i.goods[0] && P.base.durableGoods.includes(i.goods[0]) })));
-  const B = P.morale.itemWp, Q = P.morale.basketQ, pp = P.morale.itemPoints;
-  const needWp = (its: It[]): number => { const g = its.filter(i => i.good); return g.length ? (Q * g.reduce((a, i) => a + B[i.tier - 1]! * (i.dur ? P.base.durableRate : 1), 0)) / g.length : 0; };
+  const B = P.morale.itemWp, pp = P.morale.itemPoints;
+  const needWp = (its: It[]): number => its.filter(i => i.good).reduce((a, i) => a + B[i.tier - 1]! * (i.dur ? P.base.durableRate : 1), 0);
   const wpOn = (on: It[]): number => NEEDS.reduce((a, n) => a + needWp(on.filter(i => i.need === n)), 0);
   const ptsOn = (on: It[]): number => on.reduce((a, i) => a + pp[i.tier - 1]!, 0);
   const tot = [1, 2, 3, 4].map(T => wpOn(all.filter(i => i.tier <= T))), pts = [1, 2, 3, 4].map(T => ptsOn(all.filter(i => i.tier <= T)));

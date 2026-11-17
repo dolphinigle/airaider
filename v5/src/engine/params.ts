@@ -241,7 +241,7 @@ export const P = {
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
   morale: {
-    basketQ: 0.15,           // balance.md: units per need, per merc, per week, split across the goods that merc gets (D-0302)
+    // D-0927 (supersedes D-0830, the split basket and basketQ 0.15): each item a unit gets draws its tier's X WP a week, whatever else is on
     itemPoints: [1, 2, 3, 4], // balance.md: a served item gives its tier in points
     // D-0789 (designer: "it cant be the same consumption as say boots consumption since boots is way harder to create"), D-0791 (E-0350):
     // an item draws its tier's WP budget of its good: its basket share x itemWp[tier] / goodValue(good) units (the value toggles divide by),
@@ -250,13 +250,22 @@ export const P = {
     // E-0353 (D-0806, D-0800 point 4): 1 / 2.5 / 5.5 / 14 -> 1 / 1.5 / 3.5 / 7 inside the split basket, so a Morale point's weekly cost rises
     // from tier 2 to tier 4 (0.031 / 0.024 / 0.039 WP a point with every item to the tier on -> 0.014 / 0.017 / 0.020) and the full tier-4
     // basket (5.68 -> 3.46 WP a merc-week) is what a top home worker makes net of wage at week 211-240 (6.1 WP, 26 g)
-    itemWp: [1, 1.5, 3.5, 7],
+    // D-0927 (E-0365 paper-x.ts): itemWp is now X itself, the WP a week ONE item draws (units = X / goodValue), whatever else is on; was
+    // a share of the split basket (basketQ 0.15 x 1 / 1.5 / 3.5 / 7 over the items on). Re-derived on paper from the spine (balance.md s5):
+    // T1 0.15 holds the five rations (0.75 WP, 22% of Lv 9's spine, the opening as benched); T2 0.032 lifts the full tier-2 basket to 1.26
+    // (27% of Lv 14's spine, was 12% under its 30%); T3 0.051 keeps tier 3 on its budget (2.08, 36%); T4 0.07 brings the full tier-4 basket
+    // 3.49 -> 3.27 (56% -> 52% of Lv 20's spine) toward the 40% pattern while a Morale point's step still rises 0.0151 / 0.0160 / 0.0165
+    // WP (D-0806): the pattern's 40% would need a tier-4 point at a third of a tier-3 one, so tier 4 stays a mild luxury quest gold carries
+    itemWp: [0.15, 0.032, 0.051, 0.07],
+    // D-0927: a thrall's dread item draws this many X (the split doubled a dread basket, dreadFactor 2 over the items on). 0.8 keeps a thrall's
+    // tier-1 and tier-2 dreads at main's 0.60 / 0.78 WP (80% / 62% of a merc's; tier 3 / 4 55% / 52%, D-0299's two thirds); Terror keeps dreadFactor
+    dreadDraw: 0.8,
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
     unmetPenalty: { Food: 2, Drink: 2, Hygiene: 1, Clothing: 1 } as Record<string, number>,
-    dreadFactor: 2,          // balance.md / D-0299: a dread gives 2 × its item tier and draws 2Q (4Q for two, 2/3 of a merc's 6Q)
+    dreadFactor: 2,          // balance.md / D-0299: a dread item gives 2 × its tier in Terror (its draw is dreadDraw, D-0927)
     roomRelicPerPoint: 1 / 3, // balance.md: room relic adds slot score ÷ 3 to its merc's Morale (cell: its thrall's Terror)
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a

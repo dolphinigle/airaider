@@ -365,10 +365,10 @@ export function hasAccess(s: GameState, unit: string, good: string): boolean {
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number; free?: boolean; ration?: boolean }
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; mult: number; free?: boolean; ration?: boolean }
 
 /**
- * Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short
+ * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
  * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
  * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment only through its building. D-0903: a thrall
  * draws its two dreads' tier-1 goods (the five basics: Keep's water, vegetables, herbs and linen, Discipline's wood) the same way,
@@ -395,21 +395,22 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.thrall ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, mult: (u.thrall ? P.morale.dreadDraw : 1) * eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
 }
-/** Units of each good a basket asks for: Q split evenly across the goods items the unit gets, each share x its tier's WP budget over the good's value (D-0791, itemDrawShare; durables at 1/4 of that). */
+/** Units of each good a basket asks for: D-0927, each goods item the unit gets draws its own tier's X WP a week over the good's value
+ *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (a thrall's dreadDraw, Fat or Skinny, Need Drain). */
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
-  const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
-  for (const i of goods) add(out, i.good!, (b.q / goods.length) * itemDrawShare(i.good!, i.tier));
+  const out: Record<string, number> = {};
+  for (const i of b.items) if (i.good) add(out, i.good, b.mult * itemDrawShare(i.good, i.tier));
   return out;
 }
 
 /** The shortage rule in words for both UIs (shareOut below; E-0043 playtest r8: the screens still said "served to nobody"). */
-export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share); a Food or Drink good with none in stock is not eaten, and the need\'s other goods take its share';
+export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share); a Food or Drink good with none in stock is skipped, and the merc is fed by the need\'s other goods';
 
 /**
  * base.md Open details "Shortage" (Claude's reading, E-0043 r8b): a good the stock can't cover for everyone is shared out:
@@ -417,10 +418,9 @@ export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for i
  * short good never moves its share onto the need's other goods (E-0042: meat short pushed the whole Food basket onto 1.3
  * vegetables, both went to nobody, and Morale fell 11.7 → 4.1). D-0531: in a Food or Drink basket (the leave needs, whose share is
  * the fed measure) an item whose good has none in stock is not eaten: it leaves the basket for the week while a consumed good of the
- * basket is in stock, so its share goes to the need's other goods (it scores nothing, as before); a basket whose consumed goods are
- * all out keeps them (the need is out). The Morale-only needs keep the out item's share where it is: their score is per item, so a
- * moved share would only draw the stocked goods down faster (E-0192 round 1: late Morale −25%). Returns each good's covered part
- * (1 = enough) and the demand.
+ * basket is in stock, so the merc's fed share is read on the goods it can eat (it scores nothing, as before; since D-0927 each item
+ * draws its own X, so nothing moves onto the other goods); a basket whose consumed goods are all out keeps them (the need is out).
+ * The Morale-only needs keep the out item where it is. Returns each good's covered part (1 = enough) and the demand.
  */
 function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { cover: Record<string, number>; demand: Record<string, number> } {
   const out = (g: string | null): boolean => !!g && have(g) <= EPS;

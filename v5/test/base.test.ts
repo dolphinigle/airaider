@@ -408,20 +408,19 @@ describe('Morale and Terror (B21–B26)', () => {
     run(s, { t: 'unassign', unit: ms[0]!.id });
     week(s);
     for (const m of ms) expect(m.morale).toBeCloseTo(P.morale.itemPoints[0]!); // unstaffed: the goods alone (D-0490, D-0492), no service points
-    expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * P.morale.basketQ);
+    expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * itemDrawShare('vegetables', 1));
     s.stock.vegetables = 0; week(s);
     for (const m of ms) expect(m.morale).toBe(-P.morale.unmetPenalty.Food!); // no Food at all: the penalty (D-0546: the other needs still met)
   });
-  it('B23: the basket is a fixed Q split over the goods a merc gets; a new good raises Morale, not the volume', () => {
+  it('B23, D-0927: each item draws its own tier\'s X whatever else is on; a new good raises Morale and adds only its own draw', () => {
     const { s, ms } = fed();
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
     run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Mushrooms' });
     s.stock.mushrooms = 100;
     week(s);
-    // D-0791: each half share is drawn at its item tier's WP budget over its good's value (vegetables T1 at 1 WP: 1; mushrooms T2 at 2 WP: 1.25)
-    const half = (ms.length * P.morale.basketQ) / 2;
-    expect((100 - s.stock.vegetables!) + (100 - s.stock.mushrooms!)).toBeCloseTo(half * (itemDrawShare('vegetables', 1) + itemDrawShare('mushrooms', 2)));
-    expect(s.stock.mushrooms).toBeCloseTo(100 - half * itemDrawShare('mushrooms', 2));
+    // D-0791, D-0927: each item draws its tier's X over its good's value, the vegetables as much as before the mushrooms came on
+    expect(s.stock.vegetables).toBeCloseTo(100 - ms.length * itemDrawShare('vegetables', 1));
+    expect(s.stock.mushrooms).toBeCloseTo(100 - ms.length * itemDrawShare('mushrooms', 2));
     expect(ms[1]!.needs.Food).toBeCloseTo((P.morale.itemPoints[0]! + P.morale.itemPoints[1]!) + s.base.output['Mess Hall']! * P.morale.servicePerWp);
   });
   it('P8, D-0292: a dimmed upgrade scales only what it unlocked; at 0% it goes dark as Disable does, and its building keeps serving', () => {
@@ -471,12 +470,12 @@ describe('Morale and Terror (B21–B26)', () => {
     const m1 = s.roster.mercs.find(x => x.id === ms[1]!.id)!; // `refused` restores the state into new objects
     expect(m1.needs.Food).toBeCloseTo(P.morale.itemPoints[1]! + s.base.output['Mess Hall']! * P.morale.servicePerWp); // the Mushrooms item alone
     const sm = itemDrawShare('mushrooms', 2); // D-0791
-    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2 * itemDrawShare('vegetables', 1));
-    expect(s.stock.mushrooms).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2 * sm - P.morale.basketQ * sm);
+    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * itemDrawShare('vegetables', 1)); // D-0927: each item its own X
+    expect(s.stock.mushrooms).toBeCloseTo(100 - ms.length * sm);
   });
   it('shortage: a good the stock can\'t cover for everyone is shared out, each item counting for its part (base.md Open details, E-0043 r8b)', () => {
     const { s, ms } = fed();
-    const full = ms.length * P.morale.basketQ;
+    const full = ms.length * itemDrawShare('vegetables', 1);
     s.stock.vegetables = full / 2;
     const ev = week(s);
     expect(ev.some(e => e.t === 'shortage' && e.good === 'vegetables' && /50%/.test(e.text))).toBe(true);
@@ -484,7 +483,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const service = buildingOutput(s, 'Mess Hall') * P.morale.servicePerWp;
     for (const m of ms) expect(m.needs.Food).toBeCloseTo(P.morale.itemPoints[0]! * 0.5 + service, 1);
   });
-  describe('D-0531: an item with none in stock leaves the basket; its share goes to the need\'s other goods', () => {
+  describe('D-0531, D-0927: an item with none in stock leaves the basket; the fed share is read on the stocked goods', () => {
     /** The Mess Hall serving vegetables, mushrooms, fish and fruit (four Food items); then one consumption step with the fed shares. */
     const four = (stock: Record<string, number>, items = ['Mushrooms', 'Fish', 'Fruit']) => {
       const { s, ms } = fed();
@@ -496,10 +495,10 @@ describe('Morale and Terror (B21–B26)', () => {
       const used = (g: string): number => (before[g] ?? 0) - (s.stock[g] ?? 0);
       return { s, ms, ev, f, used };
     };
-    it('four Food items, only vegetables in stock: every merc eats its whole basket from vegetables and is fed', () => {
+    it('four Food items, only vegetables in stock: every merc eats its vegetables and is fed', () => {
       const r = four({ vegetables: 100 });
       for (const m of r.ms) expect(r.f.Food[m.id]).toBeCloseTo(1);
-      expect(r.used('vegetables')).toBeCloseTo(r.ms.length * P.morale.basketQ); // the whole basket on the one good in stock
+      expect(r.used('vegetables')).toBeCloseTo(r.ms.length * itemDrawShare('vegetables', 1)); // D-0927: its own X, nothing moved onto it
       expect(r.ev.some(e => e.t === 'shortage' && e.good !== 'water')).toBe(false); // nothing is shared out thin: the out goods are not eaten
     });
     it('Morale: the served item scores as before and the out items score nothing (the same as a Mess Hall serving vegetables alone)', () => {
@@ -514,10 +513,10 @@ describe('Morale and Terror (B21–B26)', () => {
       for (const g of ['vegetables', 'mushrooms', 'fish', 'fruit']) expect(r.used(g)).toBe(0);
       expect(r.ev.some(e => e.t === 'shortage' && e.good === 'vegetables' && /0%/.test(e.text))).toBe(true);
     });
-    it('the stock draw adds up: a thin item keeps its share and is shared out, the out items\' share goes to the stocked ones', () => {
-      const r0 = four({ vegetables: 100, mushrooms: 100 }), k = r0.ms.length, half = k * P.morale.basketQ / 2;
-      const hv = half * itemDrawShare('vegetables', 1), hm = half * itemDrawShare('mushrooms', 2); // D-0791: each half share in its good's units
-      const r = four({ vegetables: 100, mushrooms: hm / 4 }); // fish and fruit out; mushrooms covers a quarter of its half share
+    it('the stock draw adds up: a thin item is shared out, the out items draw nothing', () => {
+      const k = four({ vegetables: 100 }).ms.length;
+      const hv = k * itemDrawShare('vegetables', 1), hm = k * itemDrawShare('mushrooms', 2); // D-0791, D-0927: each item its own X in its good's units
+      const r = four({ vegetables: 100, mushrooms: hm / 4 }); // fish and fruit out; mushrooms covers a quarter of its draw
       expect(r.used('vegetables')).toBeCloseTo(hv);
       expect(r.used('mushrooms')).toBeCloseTo(hm / 4);
       expect(r.s.stock.mushrooms).toBeCloseTo(0);
@@ -526,7 +525,7 @@ describe('Morale and Terror (B21–B26)', () => {
       expect(r.ev.some(e => e.t === 'shortage' && e.good === 'mushrooms' && /25%/.test(e.text))).toBe(true);
     });
   });
-  it('B26: thralls have no needs; Terror comes from Keep and Discipline; dread baskets are 2/3 of a merc\'s', () => {
+  it('B26: thralls have no needs; Terror comes from Keep and Discipline; a dread item draws dreadDraw x its X (D-0927)', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);
     c.thrall = true;
     s.roster.thralls.push(c);
@@ -536,8 +535,7 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(Object.keys(c.needs)).toEqual(['Keep']); // D-0903: the Discipline's wood is drawn as a ration with no Torture Chamber, no Terror
     // D-0877, D-0918: the Keep's tier 1 is vegetables, herbs and linen; herbs and linen are out, so one of the three items scores
     expect(c.morale).toBeCloseTo(1 * P.morale.dreadFactor * P.morale.itemPoints[0]! + buildingOutput(s, "Captives' Yard"));
-    expect(100 - s.stock.water!).toBeCloseTo((P.morale.basketQ * P.morale.dreadFactor) / 2 + s.roster.mercs.length * P.morale.basketQ); // D-0918: the Discipline's water (half its ration, beside wood) and the mercs' Drink ration (D-0451)
-    expect(2 * P.morale.dreadFactor / 6).toBeCloseTo(2 / 3); // two dreads at 2Q against six needs at Q
+    expect(100 - s.stock.water!).toBeCloseTo((P.morale.dreadDraw + s.roster.mercs.length) * itemDrawShare('water', 1)); // D-0918, D-0927: the Discipline's water (its own X, beside wood) and the mercs' Drink ration (D-0451)
     expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood'], ['water']]); // D-0877, D-0918
   });
   it('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
