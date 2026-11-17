@@ -65,7 +65,7 @@ The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how th
 2. Then design what each use raises (half a star or a whole one), which skills it works on, and whether the cap rises with the star (D-0298: 4 levels a star plus 1).
 3. Then where they come from: **some are given out as Prestige rewards** (the designer, 2026-11-17, verbatim: "we can GIVE OUT some of these items as pretige rewards"), the rest are rare drops. Decide how many of each rarity a game hands out.
 4. Design them with FT-012 (the orbs) as one family of currency items.
-5. The balancer then counts them in the spine's rising worker star (D-0937).
+5. The balancer then counts them in the spine's rising worker star (D-0937). **For now (D-0950, designer):** the spine assumes about 2 items a run that raise a skill to 4★; the designed count replaces it.
 
 The designer, 2026-11-17, verbatim: "ok put todo: we should start designing the "increase star rarity" endgame items. we can GIVE OUT some of these items as pretige rewards", then: "but todo not now, and the todo should start with thd esign process, in particular, that these currency items must have rarity too indiciating max rarity it can raise the skill into". The context: Morale's price is fixed and the level requirement climbs steeply (D-0936). A worker's Job skill stops at its star cap (D-0298), so better workers are the midgame and late-game lever (D-0937). These items are the other way up: they raise the star of a merc the player already has, which fits "units are grown, not replaced" (D-0468).
 
