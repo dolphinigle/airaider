@@ -134,15 +134,16 @@ Per game, seeds 1-6 x 120 (rungs at 60 / 120; Morale-walled share of all mercs; 
 | broken into thralls / won over (6 games) | 32 / 0 | 34 / 1 | 57 / 0 | 60 / 0 |
 | pass lines | all yes | all but "no pile over 10 wk" (seed 5: 12) | all yes | all yes |
 
-Seed 1 x 240 (c0 default against cA default; CAMANY240):
+Seed 1 x 240 (main's default against the fix, both playstyles of the fix; main's thrall-company 240 was not run, for machine time):
 
-| | c0 | cA |
-|---|---|---|
-| rungs at 60 / 120 / 240 | 24 / 35 / 52 | 21 / 40 / 57 |
-| Morale-walled (fighters) | 13% (20%) | 11% (19%) |
-| Guild Vaults levels at 240 | 3 (2,850 gold) | 5 (7,913 gold) |
-| idle gold after week 120 (over 2,000, goal not short of gold) | 43% of weeks | 70% of weeks |
-| deaths / quests won | 0 / 225 of 240 | 1 / 224 of 239 |
+| | c0 default | cA default | cA thrall company |
+|---|---|---|---|
+| rungs at 60 / 120 / 240 | 24 / 35 / 52 | 21 / 40 / 57 | 23 / 29 / 42 |
+| Morale-walled (fighters) | 13% (20%) | 11% (19%) | 23% (33%) |
+| thralls / masters at 120, weeks unhandled | 6/2, 3 | 5/2, 7 | 8/2, 36 |
+| Guild Vaults levels at 240 | 3 (2,850 gold) | 5 (7,913 gold) | 0 |
+| idle gold after week 120 (over 2,000, goal not short of gold) | 43% of weeks | 70% of weeks | 35% |
+| deaths / quests won | 0 / 225 of 240 | 1 / 224 of 239 | 2 / 214 of 232 |
 
 - **Rungs:** level on the default (21/33 against 22/34; per game -3 to +5) and 1 down at 120 on the thrall company (16/28 against 19/29 at 60: seeds 3 and 6 lost 5 there). At 240 seed 1 ends 5 up. E-0361's "default rungs at 120 fell 40 -> 35" was one seed; on six, main reads 34 and the fix 33.
 - **Morale walls:** the default company's walled share 16% (main 18%), in the 10-40% line on every game; the thrall company 30% on both trees (E-0361's 42% was its seed 1, now 30%).
@@ -156,7 +157,7 @@ Seed 1 x 240 (c0 default against cA default; CAMANY240):
 
 ### Checks
 
-- Typecheck clean. WP golden: GOLDEN; re-based. Full suite: SUITE.
+- Typecheck clean. WP golden re-based (`golden-first.ts` against the old golden: first changes seed 1 week 39 end, 2 week 30 end, 3 week 46 end, 5 week 44 end, 6 week 44 done, the weeks a captive sits in the pens with the Warden's place open, where the masters habits act; seed 4 unchanged; none stuck). Full suite with the new golden: 927 of 927 (74 files).
 - Text UI: `cli new --seed 7`, `cli auto --weeks 6`, then `cli do q1` by hand (the easy card picked: the board marks it and the plan line reads "Plan: Escort through the quarry"); it plays.
 
 
