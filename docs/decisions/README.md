@@ -804,4 +804,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0925](D-0925-balance-md-is-the-main-balancing-guide-budgets-are-a-tool-and-guidelines.md) | balance.md is the main balancing guide; the WP budget is one tool in it, the briefed frame is guidelines, and better ways are recommended | accepted | designer | 2026-11-17 |
 | [D-0926](D-0926-merge-e-0363-the-water-move-and-home-share-counters-patches-held.md) | Merge E-0363's tested part (the water move, the home-share counters); the value-frame and win-over patches are held for the next balancer | accepted | claude | 2026-11-17 |
 | [D-0927](D-0927-each-item-draws-its-own-tier-budget-whatever-else-is-on-the-split-basket-goes.md) | Each item draws its own tier's WP budget a week, whatever else is on; the split basket goes (mercs and thralls alike) | accepted | claude | 2026-11-17 |
+| [D-0928](D-0928-need-draws-are-additive-the-designer-confirms-d-0927.md) | Need draws are additive, an item at a time (the designer confirms D-0927) | accepted | designer | 2026-11-17 |
 <!-- index:end -->
