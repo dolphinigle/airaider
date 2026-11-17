@@ -165,7 +165,7 @@ td .chips + .chips { margin-top: 4px; }
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">airaider · prototype v5 · goods ledger · 2026-11-17 · with D-0871 to D-0877 (decided, not built yet)</span>
+    <span class="eyebrow">airaider · prototype v5 · goods ledger · 2026-11-18 · with D-0989, D-0992, D-0993 (decided, not built yet)</span>
     <h1>Production Chains</h1>
     <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, Terror in D-0299): where it comes from, what it is made of, and what consumes it each week. Click any good to trace its chain. The Buildings tab lists every building on the D-0300 shape (tiers 1–4, plus tier 5 for the postgame) and how far each is designed.</p>
     <div class="stats" id="stats"></div>
@@ -232,7 +232,7 @@ const MAKE = [
   ["Workshop", "Crafting · wood", [
     ["woodenware", [["wood"]], "plates, cups and barrels"], ["planks", [["wood"]]], ["rope", [["flax"]]], ["practice weapons", [["planks", "rope"]], "worn out weekly"],
     ["games", [["planks"]], "dice (D-0901: the card recipe from parchment went with parchment's tier 3)"],
-    ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt; tier 3 (D-0874)"], ["pottery", [["clay"]], "fired jugs, jars and dishes"]]],
+    ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt; tier 3 (D-0874)"], ["pottery", [["clay"]], "fired jugs, jars and dishes"], ["bombs", [["pottery", "coal"]], "clay pots packed with coal dust: the Mine's Blasting, and the bomb battle items (D-0989, D-0993)"]]],
   ["Tailor", "Tailoring · cloth", [
     ["linen", [["flax"]]], 
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather", "rope"]]],
@@ -251,7 +251,7 @@ const MAKE = [
     ["salve", [["herbs", "oil"]], "rubbed on"],
     ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"], ["fragrance", [["flowers", "spirits", "glassware"]], "perfume: flowers steeped in spirits, bottled (D-0885)"],
     ["medicines", [["bandages", "salve", "spirits"]]], ["liqueur", [["spirits", "juice", "honey"]]],
-    ["ink", [["coal", "oil"]], "carbon ink"]]],
+    ["ink", [["coal", "oil"]], "carbon ink"], ["poison", [["flowers", "spirits"], ["mushrooms", "spirits"]], "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, and the coatings (D-0989, D-0993)"]]],
   ["Kitchen", "Cooking · food", [
     ["meal", [["vegetables", "meat", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "meat", "mushrooms"]], "D-0871: vegetables and two of meat, fish and mushrooms"], ["feast", [["meal", "bread", "cheese"]]], ["roast", [["meat", "salt", "herbs", "mushrooms"]], "D-0896: roast with herbs and mushrooms"],
     ["bread", [["grain", "salt"]], "Bakery upgrade; salted (D-0877)"], ["cheese", [["milk", "salt"]], "salted (D-0875)"], ["sweets", [["honey", "bread", "cheese", "dye"]], "dye colors the icing"],
@@ -259,7 +259,7 @@ const MAKE = [
     ["beer", [["grain", "pottery"], ["mushrooms", "pottery"]], "Brewery upgrade; pottery is the jar; or mushroom beer (D-0871)"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
     ["gruel", [["grain", "water"], ["mushrooms", "water"]], "or mushroom gruel (D-0872)"]]],
   ["Shrine", "Spirit", [["spirit essence", [["sweets", "oil"]]]]],
-  ["Laboratory", "Magic (D-0574: the one Magic building)", [["lightning essence", [["iron", "glassware"]]], ["frost essence", [["potion", "water"]]], ["fire essence", [["spirits", "stone"]]], ["dark essence", [["beasts", "ink"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
+  ["Laboratory", "Magic (D-0574: the one Magic building)", [["magic scrolls", [["parchment", "potion"]], "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items (D-0989, D-0992)"], ["lightning essence", [["iron", "glassware"]]], ["frost essence", [["potion", "water"]]], ["fire essence", [["spirits", "stone"]]], ["dark essence", [["beasts", "ink"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
 // Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone T2 · iron, clay T3 · steel, glassware T4.
 // Not fixed: a building's upgrade can take any good that suits it (a Laboratory's upper tiers want glassware).
@@ -268,7 +268,7 @@ const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 
 const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 3, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 3, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
-  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
+  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "bombs": 3, "poison": 3, "magic scrolls": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
   "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "roast": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
@@ -303,7 +303,7 @@ const TERROR = {
     4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Cheese", ["cheese"]], ["Potions", ["potion"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
   Discipline: {1: [["Hauling wood", ["wood"]], ["Hauling water", ["water"]]],
     2: [["Rope", ["rope"]], ["Leather", ["leather"]], ["Breaking stone", ["stone"]]],
-    3: [["Meat", ["meat"]], ["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
+    3: [["Meat", ["meat"]], ["Iron tools", ["iron tools"]], ["Venom", ["poison"]], ["Cages", ["cages"]]],
     4: [["Dark essence", ["dark essence"]], ["Steel tools", ["steel tools"]], ["Beasts", ["beasts"]], ["Roast reward", ["roast"]]]},
 };
 const PRESTIGE = {
@@ -355,21 +355,21 @@ const BUILDINGS = [
     ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
       [["y", "water", 1], ["y", "sand", 3], ["y", "clay", 3], ["t", "Rope Slings", 2, ["rope"]], ["t", "Work Boots", 3, ["boots"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", ""],
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
-      [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
+      [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Blasting", 3, ["bombs"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", "D-0993: Blasting (bombs) replaced the Iron Tools toggle."],
   ]],
-  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes spirit essence.", [
+  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) comes at tier 3 (D-0992) and makes magic scrolls, then the four element essences and strong fertilizer as tier-4 recipe upgrades, with three toggles (D-0993); the Shrine (any Spirit merc) makes spirit essence, no toggles.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
-      [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 3], ["y", "practice weapons", 3], ["y", "pottery", 3], ["y", "salt", 3], ["t", "Blueprints", 3, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
+      [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 3], ["y", "practice weapons", 3], ["y", "pottery", 3], ["y", "salt", 3], ["y", "bombs", 3], ["t", "Blueprints", 3, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "gloves", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 3, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Metalwork unlocks around tier 3.",
       [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Smith's Gloves", 3, ["gloves"]], ["t", "Whetstones", 4, ["stone"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
-      [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
+      [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["y", "poison", 3], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
     ["Shrine", "settled", job("Priest", "Spirit", 0), ["spirit essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
-    ["Laboratory", "settled", job("Mage", "Magic", 0), ["lightning essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles. Any Magic merc, whatever its element, makes every element's essence here.", [["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4]], "", ""],
+    ["Laboratory", "settled", job("Mage", "Magic", 0), ["magic scrolls"], "Comes at tier 3 in the research order (D-0992). Any Magic merc, whatever its element, makes every element's essence here.", [["y", "lightning essence", 4], ["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4], ["t", "Reagents", 3, ["potion"]], ["t", "Spellbooks", 3, ["magic scrolls"]], ["t", "Focus Crystals", 4, ["gems"]]], "", "D-0993: the Laboratory's toggles (D-0574 had none)."],
   ]],
   ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [
     needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor", 1)),
@@ -408,13 +408,15 @@ for (const [need, tiers] of Object.entries(NEEDS)) for (const [t, items] of Obje
   items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Morale", owner: need, tier: +t, label})));
 for (const [dread, tiers] of Object.entries(TERROR)) for (const [t, items] of Object.entries(tiers)) items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Terror", owner: dread, tier: +t, label})));
 for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of Object.entries(tiers)) use(g, {kind: "Prestige", owner: b, tier: +t, label});
+// Building toggles outside the needs and Prestige (their cards repeat NEEDS, TERROR and PRESTIGE): gatherers, workshops, quest and other.
+BUILDINGS.filter(([grp]) => !["Prestige", "Morale", "Captives"].includes(grp)).forEach(([, , cards]) => cards.forEach(([name, , , , , ups]) => ups.filter(u => u[0] === "t").forEach(([, label, t, gs]) => gs.forEach(g => use(g, {kind: "Upgrade", owner: name, tier: +t, label})))));
 for (const x of goods.values()) x.recipes.flat().forEach(i => { const y = goods.get(i); if (!y) missing.add(i); else if (!y.feeds.includes(x.name)) y.feeds.push(x.name); });
 
 const memo = {};
 function needTier(n, seen = new Set()) { // lowest Morale tier that uses it, directly or through what it feeds
   if (n in memo) return memo[n]; if (seen.has(n)) return null; seen.add(n);
   const x = goods.get(n); let t = null;
-  x.users.filter(u => u.kind !== "Prestige").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
+  x.users.filter(u => u.kind === "Morale" || u.kind === "Terror").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
   x.feeds.forEach(f => { const ft = needTier(f, seen); if (ft != null) t = t == null ? ft : Math.min(t, ft); });
   return memo[n] = t;
 }
@@ -422,7 +424,7 @@ const pmemo = {};
 function anyTier(n, seen = new Set()) {
   if (n in pmemo) return pmemo[n]; if (seen.has(n)) return null; seen.add(n);
   const x = goods.get(n); let t = needTier(n);
-  x.users.filter(u => u.kind === "Prestige").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
+  x.users.filter(u => u.kind === "Prestige" || u.kind === "Upgrade").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
   x.feeds.forEach(f => { const ft = anyTier(f, seen); if (ft != null) t = t == null ? ft : Math.min(t, ft); });
   return pmemo[n] = t;
 }
