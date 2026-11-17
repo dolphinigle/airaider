@@ -296,16 +296,16 @@ code { font-family: var(--mono); font-size: 13px; }
   <table>
     <thead><tr><th>On the card</th><th>What it does to the squad</th><th>Items that answer it (who carries)</th></tr></thead>
     <tbody>
-      <tr><td class="nm">Weak: Fire (Undead)</td><td>Fire hits deal +50%</td><td>the squad's Fire hits; Fire essence on the side (T4)</td></tr>
-      <tr><td class="nm">Weak: Frost (Beast)</td><td>Frost hits deal +50%</td><td>the squad's Frost hits; Frost essence on the side (T4)</td></tr>
-      <tr><td class="nm">Weak: Lightning (Construct)</td><td>Lightning hits deal +50%; Construct resists Physical</td><td>the squad's Lightning hits; Lightning essence on the side (T4)</td></tr>
-      <tr><td class="nm">Weak: Dark (Humanoid)</td><td>Dark hits deal +50%</td><td>the squad's Dark hits; Dark essence on the side (T4)</td></tr>
-      <tr><td class="nm">An elite mod (hard, nightmare)</td><td>see section 7</td><td>its essence (T4)</td></tr>
-      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Powder bomb (Ranged), a Magic merc</td></tr>
-      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Hunting net, Shuriken (Ranged), Warding charm</td></tr>
-      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>Flash powder, a Ranged merc (never cut)</td></tr>
+      <tr><td class="nm">Weak: Fire (Undead)</td><td>Fire hits deal +50%</td><td>Fire Bomb, Fire essence (T3)</td></tr>
+      <tr><td class="nm">Weak: Frost (Beast)</td><td>Frost hits deal +50%</td><td>Frost essence (T3)</td></tr>
+      <tr><td class="nm">Weak: Lightning (Construct)</td><td>Lightning hits deal +50%; Construct resists Physical</td><td>Lightning essence, Flash powder (T3)</td></tr>
+      <tr><td class="nm">Weak: Dark (Humanoid)</td><td>Dark hits deal +50%</td><td>Dark essence (T3)</td></tr>
+      <tr><td class="nm">An elite mod (nightmare)</td><td>see section 7</td><td>its counter (T4)</td></tr>
+      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Fire Bomb, Powder bomb (Ranged), a Magic merc</td></tr>
+      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Shuriken (Ranged), Warding charm, Whetstone</td></tr>
+      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>Flash powder, Shuriken, a Ranged merc (never cut)</td></tr>
       <tr><td class="nm">Regenerating</td><td>foes heal 4.5% a second</td><td>Venom (Melee)</td></tr>
-      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Thorn wraps (Melee)</td></tr>
+      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Thorn wraps (Melee), a Ranged or Magic merc</td></tr>
       <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Bandages, Trail rations, Healing draught</td></tr>
       <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Scout's map (the merc who takes the check)</td></tr>
       <tr><td class="nm">A merc may die (3 injuries)</td><td>the 4th injury kills</td><td>Smelling salts (on that merc)</td></tr>
@@ -336,63 +336,64 @@ code { font-family: var(--mono); font-size: 13px; }
 <section id="items">
   <div class="sec-head">
     <span class="eyebrow">7 · The catalogue</span>
-    <h2>One identity per tier</h2>
+    <h2>One identity per tier <span class="tag dec">decided · D-0981</span></h2>
   </div>
   <ul class="rules">
-    <li class="dec"><b>No duplicates, and a clear identity per tier</b> (D-0978, the designer's take). A later tier never brings a stronger copy of an earlier item. It brings a new kind of answer, so the T1 items stay worth their slot at the end of the game.</li>
-    <li class="dec"><b>T3 and T4 are both counters; T4 counters the mods found only on hard and nightmare quests</b> (D-0980).</li>
+    <li class="dec"><b>No duplicates, and a clear identity per tier</b> (D-0978). A later tier never brings a stronger copy of an earlier item, so the T1 items stay worth their slot at the end of the game.</li>
   </ul>
   <div class="tiers">
-    <div class="tierc des"><span class="tk">T1 · designer's idea</span><h3>Between fights</h3><p class="q">"How does my squad arrive at the next fight?"</p><p>Recovery and preparation, after a fight or at the next one's start. They matter most on long quests.</p></div>
-    <div class="tierc"><span class="tk">T2 · proposal</span><h3>The bad moment</h3><p class="q">"What happens when a fight goes wrong?"</p><p>One trigger when the carrier is in trouble. Defence and survival.</p></div>
-    <div class="tierc dec"><span class="tk">T3 · decided</span><h3>Counters</h3><p class="q">"Which mod does this quest have?"</p><p>Each answers one battle mod any quest can deal: Swarm, Single target, Evasive, Regenerating, Thorns.</p></div>
-    <div class="tierc dec"><span class="tk">T4 · decided</span><h3>Elite counters</h3><p class="q">"Which elite mod does this hard quest have?"</p><p>Each answers one elite mod, found only on hard and nightmare quests.</p></div>
+    <div class="tierc dec"><span class="tk">T1</span><h3>Between fights, general buffs</h3><p>Recovery after a fight, or a buff for the whole quest.</p></div>
+    <div class="tierc dec"><span class="tk">T2</span><h3>Reactive</h3><p>Fires in the fight when something happens to the carrier. T1 and T2 unlock together in practice.</p></div>
+    <div class="tierc dec"><span class="tk">T3</span><h3>Damage types</h3><p>Area attacks, elemental damage, poison: a new way for the carrier to deal damage. They answer the battle mods and the family's Weak as a matter of course.</p></div>
+    <div class="tierc dec"><span class="tk">T4</span><h3>Elite counters</h3><p>Each answers one elite mod of the nightmare quests.</p></div>
   </div>
 
   <div class="scroll">
   <table>
-    <thead><tr><th>Tier</th><th>Item</th><th>Who</th><th>Uses</th><th>Does, for the carrier</th><th>Answers</th></tr></thead>
+    <thead><tr><th>Tier</th><th>Item</th><th>Who</th><th>Uses</th><th>Does, for the carrier</th><th>Good on</th></tr></thead>
     <tbody>
       <tr class="des"><td class="tr">T1</td><td class="nm">Bandages ◆</td><td>anyone</td><td class="gd">linen</td><td>heals 15% more of its max HP after each fight</td><td>long quests</td></tr>
       <tr><td class="tr">T1</td><td class="nm">Trail rations</td><td>anyone</td><td class="gd">vegetables</td><td>after going down, it starts the next fight at 40% HP, not 1 HP</td><td>a fragile front</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>Melee, Ranged</td><td class="gd">wood</td><td>its first hit of each fight is a sure crit</td><td>a fight opener</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>Melee, Ranged</td><td class="gd">stone</td><td>+10% damage all quest</td><td>any fight</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">leather</td><td>+10% Tough all quest</td><td>the front</td></tr>
       <tr><td class="tr">T1</td><td class="nm">Scout's map</td><td>anyone</td><td class="gd">linen</td><td>+20% on any check it takes</td><td>a risky check</td></tr>
       <tr class="des"><td class="tr">T2</td><td class="nm">Healing draught ◆</td><td>anyone</td><td class="gd">potion</td><td>below 50% HP, heals 50% of its max HP, once a fight</td><td>a strong boss</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Smoke bomb</td><td>anyone</td><td class="gd">coal</td><td>the first time it drops below 50% HP, the next two foe hits on it miss</td><td>the front under fire</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Warding charm</td><td>anyone</td><td class="gd">leather</td><td>the first big hit of each fight (over 20% of its HP) is halved</td><td>a hard-hitting boss</td></tr>
+      <tr><td class="tr">T2</td><td class="nm">Thorn wraps</td><td>Melee</td><td class="gd">rope</td><td>a Thorns hit on it is turned back on the foe</td><td>Thorns</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Smelling salts</td><td>anyone</td><td class="gd">spirits</td><td>once a quest, when it goes down, it stands up at 30% HP and takes no injury</td><td>a merc on 3 injuries</td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Powder bomb</td><td>Ranged</td><td class="gd">salt</td><td>every 7 s, a blast to every foe, from its Ranged skill</td><td><b>Swarm</b></td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Hunting net</td><td>anyone</td><td class="gd">rope</td><td>every 10 s, the lone foe's timer stops for 3 s</td><td><b>Single target</b></td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Flash powder</td><td>anyone</td><td class="gd">glassware</td><td>every 8 s, strips every foe's Evasive shield</td><td><b>Evasive</b></td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Venom</td><td>Melee</td><td class="gd">mushrooms</td><td>every 5 s, its next hit poisons: that foe can't heal and takes damage over 4 s</td><td><b>Regenerating</b></td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Thorn wraps</td><td>Melee</td><td class="gd">leather</td><td>Thorns never hurts it</td><td><b>Thorns</b></td></tr>
-      <tr class="des"><td class="tr">T3</td><td class="nm">Shuriken ◆</td><td>Ranged</td><td class="gd">iron</td><td>every 3 s, a quick sure hit on the foe with the least HP, from its Ranged skill</td><td><b>the boss's guards</b>, Swarm's stragglers</td></tr>
-      <tr class="des"><td class="tr">T4</td><td class="nm">Fire essence ◆</td><td>any fighter</td><td class="gd">fire essence</td><td>its hits deal +40% as Fire; a foe it kills stays down</td><td><b>Undying</b></td></tr>
-      <tr class="des"><td class="tr">T4</td><td class="nm">Frost essence ◆</td><td>any fighter</td><td class="gd">frost essence</td><td>its hits deal +40% as Frost and reset the foe's speed</td><td><b>Frenzied</b></td></tr>
-      <tr class="des"><td class="tr">T4</td><td class="nm">Lightning essence ◆</td><td>any fighter</td><td class="gd">lightning essence</td><td>its hits deal +40% as Lightning, through armour</td><td><b>Ironclad</b></td></tr>
-      <tr class="des"><td class="tr">T4</td><td class="nm">Dark essence ◆</td><td>any fighter</td><td class="gd">dark essence</td><td>its hits deal +40% as Dark and break the foe's shield</td><td><b>Warded</b></td></tr>
-      <tr class="des"><td class="tr">T4</td><td class="nm">Spirit essence ◆</td><td>any fighter</td><td class="gd">spirit essence</td><td>its hits deal +40% as Spirit and lift the curse for 3 s</td><td><b>Cursed</b></td></tr>
+      <tr class="des"><td class="tr">T3</td><td class="nm">Fire Bomb ◆</td><td>Ranged</td><td class="gd">oil</td><td>every 7 s, a Fire blast to every foe, from its Ranged skill</td><td>Swarm, Weak: Fire</td></tr>
+      <tr><td class="tr">T3</td><td class="nm">Powder bomb</td><td>Ranged</td><td class="gd">salt</td><td>every 7 s, a Physical blast to every foe, from its Ranged skill</td><td>Swarm</td></tr>
+      <tr class="des"><td class="tr">T3</td><td class="nm">Shuriken ◆</td><td>Ranged</td><td class="gd">iron</td><td>every 3 s, a quick sure hit on the foe with the least HP</td><td>Single target, Evasive</td></tr>
+      <tr><td class="tr">T3</td><td class="nm">Venom</td><td>Melee</td><td class="gd">mushrooms</td><td>its hits poison: damage over 4 s, and the foe can't heal</td><td>Regenerating</td></tr>
+      <tr><td class="tr">T3</td><td class="nm">Flash powder</td><td>anyone</td><td class="gd">glassware</td><td>every 8 s, a Lightning flash that strips every foe's Evasive shield</td><td>Evasive</td></tr>
+      <tr class="des"><td class="tr">T3</td><td class="nm">Fire · Frost · Lightning · Dark · Spirit essence ◆</td><td>any fighter</td><td class="gd">that essence</td><td>its hits deal +40% as that element</td><td>Weak: that element</td></tr>
+      <tr><td class="tr">T4</td><td class="nm">Sealing ink</td><td>any fighter</td><td class="gd">ink</td><td>a foe it hits last can't rise</td><td><b>Undying</b></td></tr>
+      <tr><td class="tr">T4</td><td class="nm">Sleep incense</td><td>anyone</td><td class="gd">fragrance</td><td>every 6 s, the foes' frenzy resets</td><td><b>Frenzied</b></td></tr>
+      <tr><td class="tr">T4</td><td class="nm">Rending acid</td><td>Melee, Ranged</td><td class="gd">dye</td><td>its hits ignore Ironclad</td><td><b>Ironclad</b></td></tr>
+      <tr><td class="tr">T4</td><td class="nm">Null gem</td><td>any fighter</td><td class="gd">gems</td><td>its hits break a foe's ward</td><td><b>Warded</b></td></tr>
+      <tr><td class="tr">T4</td><td class="nm">Blessed amulet</td><td>anyone</td><td class="gd">jewelry</td><td>the curse can't touch it, and its heals reach the squad through the curse</td><td><b>Cursed</b></td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">The essences stay the designer's endgame elemental damage. Each also counters one elite mod, so T4 keeps the "exploiting weakness" feel inside its counter job. The Spell scroll and the Censer go: they countered no mod. The goods each item uses can be of any tier, so an item that uses potion waits for the Alchemy Lab's potion. Numbers are starting points for the balancer.</p>
+  <p class="note">The essences moved to T3, where the designer put elemental damage; the T4 counters are new items made from T4 goods. Fire and Lightning have an early answer at T3 (the Fire Bomb on oil, the Flash powder on glassware); the other elements wait for the Laboratory's essences. An item's goods can be of any tier, so one that uses potion waits for the Alchemy Lab's potion. Numbers are starting points for the balancer.</p>
 
-  <h3>Elite foe mods <span class="tag dec">hard and nightmare only · D-0980</span></h3>
+  <h3>Elite foe mods <span class="tag dec">nightmare quests · D-0981</span></h3>
   <div class="scroll">
   <table>
     <thead><tr><th>Elite mod</th><th>The foes</th><th>Countered by</th></tr></thead>
     <tbody>
-      <tr><td class="nm">Undying</td><td>each foe rises once at 30% HP</td><td>Fire essence: a foe that dies to fire stays down</td></tr>
-      <tr><td class="nm">Frenzied</td><td>the foes' timers run faster as the fight goes on</td><td>Frost essence: a frost hit resets the foe's speed</td></tr>
-      <tr><td class="nm">Ironclad</td><td>Physical hits deal 60% less</td><td>Lightning essence: lightning goes through the armour</td></tr>
-      <tr><td class="nm">Warded</td><td>the foes shield each other every 5 s</td><td>Dark essence: a dark hit breaks the shield</td></tr>
-      <tr><td class="nm">Cursed</td><td>the squad can't heal</td><td>Spirit essence: each spirit hit lifts the curse for 3 s</td></tr>
+      <tr><td class="nm">Undying</td><td>each foe rises once at 30% HP</td><td>Sealing ink</td></tr>
+      <tr><td class="nm">Frenzied</td><td>the foes' timers run faster as the fight goes on</td><td>Sleep incense</td></tr>
+      <tr><td class="nm">Ironclad</td><td>every hit deals 60% less</td><td>Rending acid</td></tr>
+      <tr><td class="nm">Warded</td><td>the foes ward each other every 5 s</td><td>Null gem</td></tr>
+      <tr><td class="nm">Cursed</td><td>the squad can't heal</td><td>Blessed amulet</td></tr>
     </tbody>
   </table>
   </div>
   <ul class="rules">
-    <li class="pro"><b>The nightmare always has one elite mod, the hard quest one from the week the Arsenal's T4 stands,</b> so the counter can be had before the mod is met. The card shows it in red with its counter named.</li>
-    <li class="open"><b>Where a family's Weak is answered:</b> by the mercs' own damage types (a Magic merc's element, the conversion mods), as today, or by an item as well? The T4 essences exploit it on the side.</li>
+    <li class="pro"><b>A nightmare deals one elite mod; it is shown in red on its card with its counter named.</b> It stands up to 4 weeks (D-0804), time to unlock or stock the counter.</li>
+    <li class="open"><b>Does the hard quest ever deal an elite mod?</b> D-0981 says nightmare maps; the proposal keeps them to the nightmare.</li>
   </ul>
 </section>
 
@@ -454,9 +455,8 @@ code { font-family: var(--mono); font-size: 13px; }
   <ol>
     <li><b>Answered (D-0977):</b> one slot per merc, the item works for its carrier, attack items run on their own cooldown from the carrier's skill and class; medium 1, hard 2, nightmare 3 right items set the reward budgets; how often an item fires depends on the item.</li>
     <li><b>Answered (D-0978):</b> the Arsenal unlocks the items by gold-and-goods upgrades; its effectiveness divides their goods; no duplicates, one identity per tier.</li>
-    <li><b>Answered (D-0980):</b> T3 and T4 are both counters; T4 counters the hard- and nightmare-only mods.</li>
-    <li><b>T2 "the bad moment":</b> does it read right?</li>
-    <li><b>The family's Weak:</b> answered by the mercs' own damage types only, or by an item as well (section 7)?</li>
+    <li><b>Answered (D-0981):</b> T1 between fights or general buffs, T2 reactive, T3 damage types, T4 counters to the nightmare's elite mods.</li>
+    <li><b>Hard quests and elite mods:</b> nightmare only, or the hard quest too, late?</li>
     <li><b>The item list:</b> which to keep, cut or add, tier by tier.</li>
     <li><b>Easy quests carry nothing?</b> The proposal keeps the easy fallback free of goods.</li>
     <li><b>The cost rule:</b> one share of the quest's pay per item, in that item's good (about 12% each to start). Is that the shape you meant?</li>
