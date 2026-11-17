@@ -22,7 +22,10 @@ What would change our minds: a step that costs the ladder (rungs at 120 down by 
 
 Worktree `/home/irvan/airaider-bal3`, branch `code/balance-2026-11-17b` from main 31817ee21. AI off, no OpenAI key. Every bench runs on a frozen copy (`snap.sh`) under the heavy lock, `--jobs 3`.
 
-- `paper-x.ts`: X per tier on paper (D-0927): a merc's basket with every need to tier T on, points, the step cost of a Morale point, the share of the anchor level's spine, upkeep by level, a thrall's dreads; the split basket's numbers beside it. `cd v5 && npx tsx ../experiments/E-0365-*/paper-x.ts [x1,x2,x3,x4[,dreadDraw]]`.
+- `paper-x.ts` (output `paper-out.md`): every paper table, from P and the data: X per tier and the full baskets, Morale per WP by step, max spending per good, the chain premium and every recipe against its good's value, Morale by level (with the wage, against the spine), Prestige by rung. `cd v5 && npx tsx ../experiments/E-0365-*/paper-x.ts`.
+- `sum.mjs` (one line per game and the medians: rungs, walled, Morale, hard's odds, gold, deaths, thralls and masters, home share), `wpmerc.mjs` (per game, a production hand's work and Effectiveness against the Morale and rungs reached: the D-0936 check).
+- The bench now prints the guide's spine reads (a production hand's work against the spine at the mean level, the Effectiveness production hands and all workers stand in, their Job skill's star).
+- `v5/test/gui/levels.mjs`: the Needs screen's spending bars on port 5199, AI off.
 - `r.sh` (one run), `six.sh` (6 x 120, both companies), `confirm.sh` (6 x 120 and 1 x 240, both companies), `snap.sh` (the frozen copy, from a commit or the worktree).
 - Baseline: `confirm.sh main 31817ee21`.
 

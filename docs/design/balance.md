@@ -174,7 +174,7 @@ Each multiplier is counted in one place. A table below says which side it is on.
 
 spine = W(the Job skill the level implies) x (1 + the band's expected Effectiveness).
 
-| Lv | Morale needed | Tier band | Home weeks to reach | Job skill implied | W(skill) | Expected Effectiveness | **Spine (WP a week)** | Wage (gold) | Wage ÷ spine | Bench week: mean merc / top merc |
+| Lv | Morale needed (D-0936) | Tier band | Home weeks to reach | Job skill implied | W(skill) | Expected Effectiveness | **Spine (WP a week)** | Wage (gold) | Wage ÷ spine | Bench week: mean merc / top merc |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0 | 1 | 0 | 1 | 1.00 | +10% | **1.10** | 2 | 18% | 1 / 1 |
 | 2 | 0 | 1 | 2 | 2 | 1.35 | +10% | **1.49** | 3 | 20% | 5 / 5 |
@@ -182,20 +182,20 @@ spine = W(the Job skill the level implies) x (1 + the band's expected Effectiven
 | 4 | 2.5 | 1 | 8 | 3 | 1.70 | +10% | **1.87** | 5 | 27% | 15 / 10 |
 | 5 | 3 | 1 | 12 | 4 | 2.05 | +10% | **2.25** | 6 | 27% | 20 / 12 |
 | 6 | 3.5 | 1 | 18 | 5 | 2.40 | +10% | **2.64** | 7 | 27% | 27 / 15 |
-| 7 | 4 | 1 | 25 | 5 | 2.40 | +10% | **2.64** | 8 | 30% | 40 / 17 |
-| 8 | 4.5 | 1 | 34 | 6 | 2.75 | +10% | **3.03** | 10 | 33% | 60 / 20 |
-| **9** | 5 | 1 | 45 | 7 | 3.10 | +10% | **3.41** | 11 | 32% | 85 / 27 |
-| 10 | 18 | 2 | 58 | 8 | 3.45 | +25% | **4.31** | 13 | 30% | 115 / 50 |
-| 11 | 27 | 2 | 72 | 9 | 3.80 | +25% | **4.75** | 14 | 29% | 150 / 80 |
-| 12 | 35 | 2 | 88 | 9 | 3.80 | +25% | **4.75** | 16 | 34% | 165 / 90 |
-| 13 | 42 | 2 | 107 | 9 | 3.80 | +25% | **4.75** | 18 | 38% | 180 / 100 |
-| **14** | 44 | 2 | 127 | 9 | 3.80 | +25% | **4.75** | 20 | 42% | 200 / 115 |
-| 15 | 60 | 3 | 150 | 9 | 3.80 | +40% | **5.32** | 22 | 41% | 225 / 150 |
-| 16 | 73 | 3 | 175 | 9 | 3.80 | +40% | **5.32** | 24 | 45% | after 240 / 165 |
-| 17 | 87 | 3 | 202 | 10 | 4.15 | +40% | **5.81** | 26 | 45% | - / 180 |
-| **18** | 95 | 3 | 232 | 10 | 4.15 | +40% | **5.81** | 28 | 48% | - / 210 |
-| 19 | 125 | 4 | 263 | 10 | 4.15 | +50% | **6.23** | 30 | 48% | - / 240 |
-| **20** | 165 | 4 | 298 | 10 | 4.15 | +50% | **6.23** | 33 | 53% | - / - |
+| 7 | 4.1 | 1 | 25 | 5 | 2.40 | +10% | **2.64** | 8 | 30% | 40 / 17 |
+| 8 | 5.6 | 1 | 34 | 6 | 2.75 | +10% | **3.03** | 10 | 33% | 60 / 20 |
+| **9** | 7.6 | 1 | 45 | 7 | 3.10 | +10% | **3.41** | 11 | 32% | 85 / 27 |
+| 10 | 10.3 | 2 | 58 | 8 | 3.45 | +25% | **4.31** | 13 | 30% | 115 / 50 |
+| 11 | 13.9 | 2 | 72 | 9 | 3.80 | +25% | **4.75** | 14 | 29% | 150 / 80 |
+| 12 | 18.9 | 2 | 88 | 9 | 3.80 | +25% | **4.75** | 16 | 34% | 165 / 90 |
+| 13 | 25.7 | 2 | 107 | 9 | 3.80 | +25% | **4.75** | 18 | 38% | 180 / 100 |
+| **14** | 35 | 2 | 127 | 9 | 3.80 | +25% | **4.75** | 20 | 42% | 200 / 115 |
+| 15 | 47.5 | 3 | 150 | 9 | 3.80 | +40% | **5.32** | 22 | 41% | 225 / 150 |
+| 16 | 64.5 | 3 | 175 | 9 | 3.80 | +40% | **5.32** | 24 | 45% | after 240 / 165 |
+| 17 | 87.7 | 3 | 202 | 10 | 4.15 | +40% | **5.81** | 26 | 45% | - / 180 |
+| **18** | 119 | 3 | 232 | 10 | 4.15 | +40% | **5.81** | 28 | 48% | - / 210 |
+| 19 | 162 | 4 | 263 | 10 | 4.15 | +50% | **6.23** | 30 | 48% | - / 240 |
+| **20** | 220 | 4 | 298 | 10 | 4.15 | +50% | **6.23** | 33 | 53% | - / - |
 
 - **The tier band** is the Morale tier a level needs: every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 (D-0300; the anchors in bold). "A tier-N merc" below is the band's middle level: Lv 5 / 12 / 16 / 20, spine 2.25 / 4.75 / 5.32 / 6.23.
 - **Home weeks** is a merc that only works at home with Morale never short. A merc that quests every week levels about four times as fast (Lv 9 in 13 weeks, Lv 14 in 34), and Morale is then its gate.
@@ -518,28 +518,28 @@ All sketches; the decision named is the one each number serves. These are the en
 
 ### Mercs: XP, Morale, wages (D-0291, D-0298, D-0300)
 
-| Lv | W if the Job skill equals the level (the ceiling; section 5 has the expected skill) | Wage (gold/wk) | XP to next | Morale to reach this Lv |
+| Lv | W if the Job skill equals the level (the ceiling; section 5 has the expected skill) | Wage (gold/wk) | XP to next | Morale to reach this Lv (D-0936, E-0365: the requirement climbs) |
 |---|---|---|---|---|
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |
-| 3 | 1.70 | 4 | 48 | 1.5 |
-| 4 | 2.05 | 5 | 68 | 2.5 |
-| 5 | 2.40 | 6 | 92 | 3 |
-| 6 | 2.75 | 7 | 120 | 3.5 |
-| 7 | 3.10 | 8 | 152 | 4 |
-| 8 | 3.45 | 10 | 188 | 4.5 |
-| **9** | 3.80 | 11 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 13 | 272 | 18 |
-| 11 | 4.50 | 14 | 320 | 27 |
-| 12 | 4.85 | 16 | 372 | 35 |
-| 13 | 5.20 | 18 | 428 | 42 |
-| **14** | 5.55 | 20 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 22 | 552 | 60 |
-| 16 | 6.25 | 24 | 620 | 73 |
-| 17 | 6.60 | 26 | 692 | 87 |
-| **18** | 6.95 | 28 | 768 | **95** (through T3 ≈ 90 + service) |
-| 19 | 7.30 | 30 | 848 | 125 |
-| **20** | 7.65 | 33 | – | **165** (through T4 ≈ 158 + service) |
+| 3 | 1.70 | 4 | 48 | 1.5 (was 1.5) |
+| 4 | 2.05 | 5 | 68 | 2.5 (was 2.5) |
+| 5 | 2.40 | 6 | 92 | 3 (was 3) |
+| 6 | 2.75 | 7 | 120 | 3.5 (was 3.5) |
+| 7 | 3.10 | 8 | 152 | 4.1 (was 4) |
+| 8 | 3.45 | 10 | 188 | 5.6 (was 4.5) |
+| **9** | 3.80 | 11 | 228 | **7.6** (was 5) |
+| 10 | 4.15 | 13 | 272 | 10.3 (was 18) |
+| 11 | 4.50 | 14 | 320 | 13.9 (was 27) |
+| 12 | 4.85 | 16 | 372 | 18.9 (was 35) |
+| 13 | 5.20 | 18 | 428 | 25.7 (was 42) |
+| **14** | 5.55 | 20 | 488 | **35** (was 44) |
+| 15 | 5.90 | 22 | 552 | 47.5 (was 60) |
+| 16 | 6.25 | 24 | 620 | 64.5 (was 73) |
+| 17 | 6.60 | 26 | 692 | 87.7 (was 87) |
+| **18** | 6.95 | 28 | 768 | **119** (was 95) |
+| 19 | 7.30 | 30 | 848 | 162 (was 125) |
+| **20** | 7.65 | 33 | – | **220** (was 165) |
 
 - **XP formula:** 20 + 10(L − 1) + 2(L − 1)², and every step from Lv 2 up costs 15% more (D-0711: XP ran ahead of Morale from week 21; Lv 1 to 2 stays 20); 7,251 XP from Lv 1 to 20 (was 6,308). **Merc XP a week:** home work 15 (E-0102: was 10) × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 30, was 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 30 / 45 / 68 (easy / medium / hard; E-0102 ×1.5, was 20 / 30 / 45) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
 - **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).

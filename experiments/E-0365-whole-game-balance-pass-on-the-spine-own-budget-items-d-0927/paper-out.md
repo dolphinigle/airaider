@@ -189,6 +189,22 @@ Morale per WP by step (D-0936: the price is flat; a dread item gives twice the p
 
 Recipes dearer than their good: 0.
 
+### The spine with better workers (D-0937, D-0938): the competent column against the 2★ floor
+
+| Lv | floor: 2★ skill, spine | competent: star, skill, spine | goods for the level + wage, of the floor spine | of the competent spine |
+|---|---|---|---|---|
+| 5 | 5, 2.64 | 2★, 5, 2.64 | 25% | 25% |
+| 9 | 8, 3.79 | 2★, 8, 3.79 | 33% | 33% |
+| 10 | 8, 4.31 | 3★, 8, 4.31 | 34% | 34% |
+| 12 | 9, 4.75 | 3★, 10, 5.19 | 41% | 37% |
+| 14 | 9, 4.75 | 3★, 11, 5.63 | 55% | 47% |
+| 15 | 9, 5.32 | 4★, 12, 6.79 | 57% | 45% |
+| 16 | 10, 5.81 | 4★, 13, 7.28 | 61% | 49% |
+| 17 | 10, 5.81 | 4★, 13, 7.28 | 72% | 57% |
+| 18 | 10, 5.81 | 4★, 14, 7.77 | 85% | 64% |
+| 19 | 10, 6.23 | 5★, 15, 8.85 | 95% | 67% |
+| 20 | 10, 6.23 | 5★, 15, 8.85 | 117% | 82% |
+
 ### Morale by level (D-0936): the Morale a level needs and the WP a merc-week of goods that buys it at the flat price
 
 A point costs 0.018 WP a merc-week at every tier and step. The goods' WP below ignores service points and relics (they lower it).
