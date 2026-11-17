@@ -56,9 +56,10 @@
   "moved_up": "middle"
  },
  "dragonkin-man/smithing": {
-  "main": "yoke",
+  "main": "shoulder-loops",
   "pieces": [
-   "yoke",
+   "shoulder-loops",
+   "manacles-chained",
    "fetters"
   ],
   "loincloth": false,
@@ -174,9 +175,10 @@
   "moved_up": "middle"
  },
  "northerner-man/cooking": {
-  "main": "yoke",
+  "main": "shoulder-loops",
   "pieces": [
-   "yoke",
+   "shoulder-loops",
+   "manacles-chained",
    "fetters-ball"
   ],
   "loincloth": false,
@@ -285,9 +287,10 @@
   "moved_up": null
  },
  "westerner-man/magic": {
-  "main": "yoke",
+  "main": "shoulder-loops",
   "pieces": [
-   "yoke"
+   "shoulder-loops",
+   "manacles-chained"
   ],
   "loincloth": false,
   "over_shirt": false,
@@ -439,9 +442,10 @@
   "moved_up": null
  },
  "easterner-woman/leadership": {
-  "main": "yoke",
+  "main": "shoulder-loops",
   "pieces": [
-   "yoke"
+   "shoulder-loops",
+   "manacles-chained"
   ],
   "loincloth": false,
   "over_shirt": false,

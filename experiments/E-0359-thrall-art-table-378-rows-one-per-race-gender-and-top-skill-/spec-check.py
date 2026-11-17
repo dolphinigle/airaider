@@ -68,9 +68,9 @@ for t in tabs:
         if r['race'] in ('catkin', 'wolfkin', 'dragonkin', 'elf', 'orc') and not re.search(r'ears?|tusks?|horns?|snout|muzzle|scales?|tail', sh.get('hurt', ''), re.I): W.append(f'{k}: hurt: name the race features (ears, tusks, horns, muzzle, tail) so the face stays non-human')
         # restraints in every box
         pcs = ' '.join(m.get('pieces') or [])
-        wrists = re.search(r'manacles at the wrists joined|wrists bound|tied together|snapped|collar-to-wrists|wrist-stock|pillory|yoke|bracers|\bbar\b|manacles-chained|hide-cuffs-tied', pcs)
+        wrists = re.search(r'manacles at the wrists joined|wrists bound|tied together|snapped|collar-to-wrists|wrist-stock|pillory|yoke|shoulder-loops|bracers|\bbar\b|manacles-chained|hide-cuffs-tied', pcs)
         ankles = re.search(r'fetters', pcs)
-        MAIN = {'harness-x': r'harness', 'harness-diag': r'strap|harness', 'harness-shoulder': r'harness', 'collar-to-wrists': r'chain', 'wrist-stock': r'stock', 'pillory': r'stock', 'torso-chain': r'chain', 'yoke': r'yoke', 'bracers': r'bracer', 'bar': r'\bbar\b', 'hobble': r'hobble', 'trailing': r'trailing|broken chain|long chain', 'block': r'block', 'fetters-ball': r'\bball\b'}
+        MAIN = {'harness-x': r'harness', 'harness-diag': r'strap|harness', 'harness-shoulder': r'harness', 'collar-to-wrists': r'chain', 'wrist-stock': r'stock', 'pillory': r'stock', 'torso-chain': r'chain', 'yoke': r'yoke', 'shoulder-loops': r'shoulder chain|shoulder loop|loops?', 'bracers': r'bracer', 'bar': r'\bbar\b', 'hobble': r'hobble', 'trailing': r'trailing|broken chain|long chain', 'block': r'block', 'fetters-ball': r'\bball\b'}
         boxes = {x: sh.get(x, '') for x in ['idle', 'windup', 'attack', 'victory', 'serious', 'leisure', 'walkA', 'walkB']}
         boxes.update({'rest': ' '.join(sh.get('rest', {}).values()), 'work': ' '.join(v for kk, v in sh.get('work', {}).items() if kk != 'trade'), 'splash': sp.get('splash', '')})
         for b, s in boxes.items():

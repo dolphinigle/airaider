@@ -215,7 +215,8 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "yoke",
+   "shoulder-loops",
+   "manacles-chained",
    "fetters-ball"
   ],
   "collar": {
@@ -1135,7 +1136,8 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "yoke"
+   "shoulder-loops",
+   "manacles-chained"
   ],
   "collar": "none"
  },
@@ -2925,7 +2927,8 @@
   "heritage": "korean",
   "weight": "heavy",
   "pieces": [
-   "yoke"
+   "shoulder-loops",
+   "manacles-chained"
   ],
   "collar": {
    "material": "iron",
@@ -8509,7 +8512,8 @@
   "bulge": "large",
   "weight": "heavy",
   "pieces": [
-   "yoke",
+   "shoulder-loops",
+   "manacles-chained",
    "fetters"
   ],
   "collar": {

@@ -1190,7 +1190,7 @@
   "body": "a bara adult build: a huge soot-streaked scaled chest with an ember-red belly, boulder shoulders, massive scaled arms, a thick waist, tree-trunk scaled thighs, a thick black tail",
   "face": "a dragon's heavy head with a broad blunt snout, smoke-black scales with an ember-red throat and belly, tired copper eyes, short thick horns blackened by soot, no head hair, a mature face",
   "details": "a silver ring from his last pay, worn on one claw, kept from his old life",
-  "clothes": "short ragged sooty sackcloth breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted with a knotted cloth with nothing hanging from it, his scaled chest bare, bare clawed feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a short heavy wooden yoke, no wider than his shoulders, resting across them behind his neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach his chest, and iron fetters at both ankles joined by a short chain",
+  "clothes": "short ragged sooty sackcloth breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted with a knotted cloth with nothing hanging from it, his scaled chest bare, bare clawed feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a heavy iron chain looped round both shoulders, passing under each armpit and back over the top of each shoulder, the two loops crossing at a plain iron ring between his shoulder blades, and iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a pair of iron tongs",
   "colors": [
    "sackcloth",
@@ -1202,7 +1202,7 @@
   "persona": "Resigned",
   "temperament": "Resigned",
   "weight": "heavy",
-  "splash": "hauling a glowing bar up in the iron tongs, both hands straining on their chains to the wooden yoke across his shoulders, the hips square, the feet a short pace apart on the ankle chain, a tired resigned half-smile at the viewer",
+  "splash": "hauling a glowing bar up in the iron tongs, both chained hands straining, the iron chain looped round each shoulder and through each armpit pulled taut, the hips square, feet a short pace apart on the ankle chain, the hide collar low, a tired half-smile at the viewer",
   "faces": {
    "neutral": "a quiet, tired look, the copper eyes dull",
    "happy": "a faint, tired smile",
@@ -1210,26 +1210,26 @@
    "shocked": "a tired flinch, the eyes wide, a spark on the snout"
   },
   "sheet": {
-   "idle": "the feet a short pace apart on the ankle chain, sagging under the wooden yoke across his shoulders, the iron tongs hanging from both chained hands at his chest, the hide collar low, a tired half-smile to the right",
-   "windup": "the feet a short pace apart on the ankle chain, the body twisted left under the wooden yoke, its right end swung back, the iron tongs drawn in to his chest in both chained hands, a weary squint",
-   "attack": "the feet a short pace apart on the ankle chain, the body twisting hard so the yoke's end swings round, the iron tongs jabbed out to the right in both chained hands, a glowing coal flung from their jaws to full reach",
-   "hurt": "knocked back a short step on the ankle chain, the wooden yoke tipped on his shoulders, the tongs hugged to his chest in both chained hands, a grunt, the horns and snout set, the breeches torn at the thighs, the belt still tied",
-   "victory": "the feet a short pace apart on the ankle chain, a slow shrug that rocks the wooden yoke, the iron tongs clacked twice at chest height in both chained hands, a faint tired smile",
-   "serious": "the feet a short pace apart on the ankle chain, the shoulders squared under the wooden yoke, the iron tongs held upright before his chest in both chained hands, a weary flat frown to the right",
-   "leisure": "the feet a short pace apart on the ankle chain, the wooden yoke on his shoulders, the iron tongs in the crook of one arm, turning the silver ring on his claw with both chained hands, a faint bitter smile",
+   "idle": "feet a short pace apart on the ankle chain, the shoulders sagging in the chain looped round both shoulders, the iron tongs hanging from both chained hands at his chest, the hide collar low, the tail behind him, a tired half-smile to the right",
+   "windup": "feet a short pace apart on the ankle chain, the body twisted to the left, the iron tongs drawn in to his chest in both chained hands, the chain looped round both shoulders, the hide collar low, the tail behind him, a weary squint",
+   "attack": "feet a short pace apart on the ankle chain, the front knee bent, twisting hard to the right, the iron tongs jabbed out in both chained hands, a glowing coal flung to full reach, the chain looped round both shoulders, the hide collar low",
+   "hurt": "knocked back a short step on the ankle chain, the tongs hugged to his chest in both chained hands, the chain looped round both shoulders, a grunt, the horns and snout set, the breeches torn at the thighs, the belt still tied, the hide collar low",
+   "victory": "feet a short pace apart on the ankle chain, a slow shrug that lifts the chain looped round both shoulders, the iron tongs clacked twice at chest height in both chained hands, the hide collar low, a faint tired smile",
+   "serious": "feet a short pace apart on the ankle chain, the shoulders squared in the chain looped round both shoulders, the iron tongs upright before his chest in both chained hands, the hide collar low, a weary flat frown to the right",
+   "leisure": "feet a short pace apart on the ankle chain, the iron tongs in the crook of one arm, turning the silver ring on his claw with both chained hands, the chain looped round both shoulders, the hide collar low, a faint bitter smile",
    "rest": {
-    "pose": "squatting low on his heels, the wooden yoke level across his shoulders, both chained hands loose between his knees holding the iron tongs, the ankle chain between his feet, the tail curled",
+    "pose": "squatting low on his heels, the knees together, both chained hands loose between his knees holding the iron tongs, the chain looped round both shoulders, the hide collar low, the ankle chain between his feet, the tail curled",
     "a": "the head down, a long smoky sigh",
     "b": "one tired eye slid to the right"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "forge, the feet a short pace apart on the ankle chain, the wooden yoke across his shoulders, one glowing bar held on a small anvil in the iron tongs in both chained hands, flame breathed onto it",
-    "a": "the glowing bar on the small anvil in the iron tongs, both chained hands steady under the yoke",
-    "b": "flame breathed onto the bar on the small anvil, the iron tongs steady in both chained hands under the yoke"
+    "pose": "forge, feet a short pace apart on the ankle chain, one glowing bar held on a small anvil in the iron tongs in both chained hands, the chain looped round both shoulders, the hide collar low, flame breathed onto it",
+    "a": "the glowing bar on the small anvil in the iron tongs, both chained hands steady",
+    "b": "flame breathed onto the bar on the small anvil, the iron tongs steady in both chained hands"
    },
-   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the wooden yoke level on his shoulders, the iron tongs in both chained hands before his chest, the tail swaying",
-   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the wooden yoke level on his shoulders, the iron tongs in both chained hands before his chest"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the iron tongs in both chained hands before his chest, the chain looped round both shoulders, the hide collar low, the tail swaying",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the iron tongs in both chained hands before his chest, the chain looped round both shoulders, the hide collar low"
   },
   "_sheet": {
    "id": "dragonkin-man/smithing",
@@ -1246,7 +1246,8 @@
    "before": "forged blades for whichever army paid most and never asked whose side he was on",
    "rags_cut": "bare",
    "pieces": [
-    "yoke",
+    "shoulder-loops",
+    "manacles-chained",
     "fetters"
    ],
    "collar": {
@@ -1256,9 +1257,10 @@
    }
   },
   "_redo": {
-   "main": "yoke",
+   "main": "shoulder-loops",
    "pieces": [
-    "yoke",
+    "shoulder-loops",
+    "manacles-chained",
     "fetters"
    ],
    "loincloth": false,

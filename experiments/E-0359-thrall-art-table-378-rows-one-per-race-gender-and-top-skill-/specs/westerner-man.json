@@ -149,7 +149,7 @@
   "body": "a heavy musclegut adult build: a broad strong chest, a big round belly, massive arms and thick legs, big fair-skinned arms and a heavy round belly",
   "face": "a European face: short thick black hair with a grey streak, a heavy black beard, fair skin, steady dark-grey eyes, a broad high-bridged nose, deep-set eyes, a mature face",
   "details": "a midnight-blue mage's cord tied round one wrist, kept from his old life",
-  "clothes": "a sleeveless oatmeal shirt wrapped snug round his belly with a broad sacking sash, its ends tucked in, close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, foot-wraps; restraints: a short heavy wooden yoke, no wider than his shoulders, resting across them behind his neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach his chest",
+  "clothes": "a sleeveless oatmeal shirt wrapped snug round his belly with a broad sacking sash, its ends tucked in, close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, foot-wraps; restraints: a heavy iron chain looped round both shoulders, passing under each armpit and back over the top of each shoulder, the two loops crossing at a plain iron ring between his shoulder blades, and iron manacles at the wrists joined by a short chain",
   "gear": "a cracked focus crystal",
   "colors": [
    "oatmeal",
@@ -161,7 +161,7 @@
   "persona": "Enduring",
   "temperament": "Enduring",
   "weight": "heavy",
-  "splash": "planting his feet wide, the hips square, both wrists chained to the ends of the short wooden yoke on his shoulders, the cracked focus crystal thrust out at chest height, a dome of blue ward-light bursting out round him, a calm steady look at the viewer",
+  "splash": "planting his feet wide, the hips square, the cracked focus crystal thrust out at chest height in both chained hands, the iron chain looped round each shoulder and through each armpit, a dome of blue ward-light bursting out round him, a calm steady look at the viewer",
   "faces": {
    "neutral": "a calm, steady look, the jaw set under the heavy beard",
    "happy": "a slow, quiet smile in the black beard",
@@ -169,26 +169,26 @@
    "shocked": "frozen stiff, the eyes wide, a sweat drop running into the beard"
   },
   "sheet": {
-   "idle": "feet apart, the shoulders squared under the short wooden yoke, both wrists chained to its ends, the cracked focus crystal held at his chest in both hands, a faint blue glow, a calm steady look to the right",
-   "windup": "feet apart, the shoulders twisted back to the left, the wooden yoke turned with them, the cracked crystal drawn in to his chest in both chained hands, blue light gathering, the jaw set",
-   "attack": "feet planted apart, the front knee bent, a twist of the shoulders to the right, the end of the wooden yoke swinging out, the cracked crystal thrust out at chest height in both chained hands, a wall of blue ward-light shoving out to the right",
-   "hurt": "knocked back a step, the wooden yoke tilted on his shoulders, the cracked crystal clutched to his chest in both chained hands, a grimace in the heavy black beard, the oatmeal shirt burst open on his chest, the breeches torn at the knee",
-   "victory": "feet apart, the shoulders squared under the wooden yoke, the cracked crystal held up at chest height in both chained hands, glowing a steady blue, a slow quiet smile in the black beard",
-   "serious": "feet planted apart, knees bent, braced under the wooden yoke, both chained hands round the cracked crystal at his chest, hard blue ward-light rippling round him, a hard level stare to the right",
-   "leisure": "feet apart, the cracked crystal tucked in the side of his sash, winding the midnight-blue cord at his wrist round one thick finger, both wrists chained to the wooden yoke, a faraway look",
+   "idle": "feet apart, the shoulders squared in the iron chain looped round each shoulder and through each armpit, the cracked focus crystal held at his chest in both chained hands, a faint blue glow, a calm steady look to the right",
+   "windup": "feet apart, the shoulders twisted back to the left, the cracked crystal drawn in to his chest in both chained hands, the chain looped round both shoulders, blue light gathering, the jaw set",
+   "attack": "feet planted apart, the front knee bent, a twist of the shoulders to the right, the cracked crystal thrust out at chest height in both chained hands, the chain looped round both shoulders, a wall of blue ward-light shoving out to the right",
+   "hurt": "knocked back a step, the cracked crystal clutched to his chest in both chained hands, the chain looped round both shoulders, a grimace in the heavy black beard, the oatmeal shirt burst open on his chest, the breeches torn at the knee",
+   "victory": "feet apart, the shoulders squared in the chain looped round both shoulders, the cracked crystal held up at chest height in both chained hands, glowing a steady blue, a slow quiet smile in the black beard",
+   "serious": "feet planted apart, knees bent, braced in the chain looped round both shoulders, both chained hands round the cracked crystal at his chest, hard blue ward-light rippling round him, a hard level stare to the right",
+   "leisure": "feet apart, the cracked crystal tucked in the side of his sash, winding the midnight-blue cord at his wrist round one thick finger, both manacled hands together, the chain looped round both shoulders, a faraway look",
    "rest": {
-    "pose": "sitting on the ground with the knees together, the wooden yoke on his shoulders, the cracked focus crystal held at his chest in both chained hands, the shoulders slumped",
+    "pose": "sitting on the ground with the knees together, the cracked focus crystal held at his chest in both chained hands, the chain looped round both shoulders, the shoulders slumped",
     "a": "the head down, a long tired breath",
     "b": "the head lifted, the crystal glowing faintly, a slow quiet smile"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "feet apart, charging one stoppered glass flask with blue light, the flask in his left hand and the cracked focus crystal in his right at his chest, both wrists chained to the wooden yoke",
-    "a": "the crystal held over the flask at his chest, the liquid in the flask dark",
-    "b": "the flask raised to his chin, the liquid glowing blue, the crystal beside it"
+    "pose": "feet apart, charging one stoppered glass flask with blue light, the flask and the cracked focus crystal held together at his chest in both chained hands, the chain looped round both shoulders",
+    "a": "the crystal held over the flask at his chest in both chained hands, the liquid in the flask dark",
+    "b": "the flask raised to his chin in both chained hands, the liquid glowing blue, the crystal beside it"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked crystal at his chest in both hands chained to the wooden yoke",
-   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden yoke level on his shoulders, the cracked crystal at his chest in both chained hands"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked crystal at his chest in both chained hands, the chain looped round both shoulders",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the cracked crystal at his chest in both chained hands, the chain looped round both shoulders"
   },
   "_sheet": {
    "id": "westerner-man/magic",
@@ -205,14 +205,16 @@
    "before": "a city's ward-mage who held its walls' spells through a long siege, until the gate fell instead",
    "rags_cut": "fitted",
    "pieces": [
-    "yoke"
+    "shoulder-loops",
+    "manacles-chained"
    ],
    "collar": "none"
   },
   "_redo": {
-   "main": "yoke",
+   "main": "shoulder-loops",
    "pieces": [
-    "yoke"
+    "shoulder-loops",
+    "manacles-chained"
    ],
    "loincloth": false,
    "over_shirt": false,

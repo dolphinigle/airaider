@@ -936,7 +936,7 @@
   "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan strong arms and shoulders, light tan skin",
   "face": "a Korean face: fierce single-lidded eyes, heavy angled brows, a short nose, a snarling mouth, a square jaw, black hair in a ragged short crop, light tan skin, a mature face",
   "details": "a red cloth armband from her old band, kept from her old life",
-  "clothes": "a sleeveless dun hemp top over a wrapped hemp chest cloth, and trousers wrapped snug with grey cloth strips, wrapped forearms; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and a short heavy wooden yoke, no wider than her shoulders, resting across them behind her neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach her chest",
+  "clothes": "a sleeveless dun hemp top over a wrapped hemp chest cloth, and trousers wrapped snug with grey cloth strips, wrapped forearms; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and a heavy iron chain looped round both shoulders, passing under each armpit and back over the top of each shoulder, the two loops crossing at a plain iron ring between her shoulder blades, and iron manacles at the wrists joined by a short chain",
   "gear": "a work-gang tally board",
   "colors": [
    "dun",
@@ -948,7 +948,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "striding forward mid-shout, the feet apart, the short wooden yoke across her shoulders, both wrists chained to its ends, the tally board clenched at her chest in both fists, the shoulders wrenched against the yoke, the iron collar low, a furious snarl at the viewer",
+  "splash": "striding forward mid-shout, the feet apart, the tally board clenched at her chest in both chained fists, the shoulders wrenched against the iron chain looped round each shoulder and through each armpit, the iron collar low, a furious snarl at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -956,26 +956,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "feet apart, rolling the shoulders under the short wooden yoke, both wrists chained to its ends, the tally board held at her chest, the iron collar low, glaring to the right",
-   "windup": "feet apart, the shoulders twisted back to the left, the wooden yoke turned with them, the tally board gripped at her chest in both chained hands, the teeth gritted",
-   "attack": "feet planted apart, the front knee bent, a hard twist of the shoulders to the right, the end of the wooden yoke swinging out like a club at full reach, the tally board in her chained hands at her chest",
-   "hurt": "knocked back a step, the wooden yoke tilted on her shoulders, the tally board hugged to her chest in both chained hands, a snarl, the forearm wraps frayed, the trouser legs torn below the knee, the top and trousers stay on and whole over the bust and hips",
-   "victory": "feet apart, the shoulders heaved up under the wooden yoke, the wrist chains rattling, the tally board shaken at her chest, a mocking defiant sneer",
-   "serious": "feet planted apart, knees bent, the head lowered, braced under the wooden yoke, the tally board held at her chest in both chained hands like a shield, a furious snarl to the right",
-   "leisure": "feet apart, glancing down at the red cloth armband on her arm, the glare softened for a moment, the tally board at her chest in both hands chained to the wooden yoke",
+   "idle": "feet apart, rolling the shoulders against the iron chain looped round each shoulder and through each armpit, the tally board at her chest in both chained hands, the iron collar low, glaring to the right",
+   "windup": "feet apart, the shoulders twisted back to the left, the tally board drawn back to her left shoulder in both chained hands, the chain looped round both shoulders, the iron collar low, the teeth gritted",
+   "attack": "feet planted apart, the front knee bent, a hard twist to the right, the tally board swung out edge-first in both chained hands like a club at full reach, the wrist chain taut, the chain looped round both shoulders, the iron collar low",
+   "hurt": "knocked back a step, the tally board hugged to her chest in both chained hands, the chain looped round both shoulders, a snarl, the trouser legs torn below the knee, the collar low, the top and trousers whole over the bust and hips",
+   "victory": "feet apart, the tally board shaken at chest height in both chained fists, the wrist chain rattling, the shoulders heaved up in the chain looped round both shoulders, the iron collar low, a mocking defiant sneer",
+   "serious": "feet planted apart, knees bent, the head lowered, the tally board held at her chest in both chained hands like a shield, the chain looped round both shoulders, the iron collar low, a furious snarl to the right",
+   "leisure": "feet apart, glancing down at the red cloth armband on her arm, the glare softened for a moment, the tally board at her chest in both chained hands, the chain looped round both shoulders, the iron collar low",
    "rest": {
-    "pose": "sitting with one knee up, the wooden yoke on her shoulders, the tally board on her knee under her chained hands",
+    "pose": "sitting with one knee up, the tally board on her knee under her chained hands, the chain looped round both shoulders, the iron collar low",
     "a": "glaring to the right",
     "b": "a sullen huff, the eyes shut"
    },
    "work": {
     "trade": "Leadership",
-    "pose": "calling the work gang, feet apart, slapping the tally board at her chest with one chained hand and barking to the right, the wooden yoke on her shoulders",
-    "a": "the tally board at her chest, the mouth open in a shout, the yoke on her shoulders",
-    "b": "one notch scored on the tally board with her thumbnail, a fierce nod, the wrist chains hanging"
+    "pose": "calling the work gang, feet apart, slapping the tally board at her chest with both chained hands and barking to the right, the chain looped round both shoulders, the iron collar low",
+    "a": "the tally board at her chest in both chained hands, the mouth open in a shout",
+    "b": "one notch scored on the tally board with her thumbnail, both chained hands on it, a fierce nod"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden yoke on her shoulders, the tally board at her chest in her chained hands",
-   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden yoke level on her shoulders, the tally board at her chest in her chained hands"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the tally board at her chest in both chained hands, the chain looped round both shoulders, the iron collar low",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the tally board at her chest in both chained hands, the chain looped round both shoulders, the iron collar low"
   },
   "_sheet": {
    "id": "easterner-woman/leadership",
@@ -992,7 +992,8 @@
    "before": "the leader of a rebel band in the hills, who raided tax convoys until her own men sold her",
    "rags_cut": "fitted",
    "pieces": [
-    "yoke"
+    "shoulder-loops",
+    "manacles-chained"
    ],
    "collar": {
     "material": "iron",
@@ -1001,9 +1002,10 @@
    }
   },
   "_redo": {
-   "main": "yoke",
+   "main": "shoulder-loops",
    "pieces": [
-    "yoke"
+    "shoulder-loops",
+    "manacles-chained"
    ],
    "loincloth": false,
    "over_shirt": false,
