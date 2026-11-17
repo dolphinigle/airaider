@@ -117,14 +117,10 @@
   "heritage": "slavic",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "wrist-stock",
+   "fetters"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  },
+  "collar": "none",
   "name": "Slavic hedge-witch thrall",
   "before": "a hedge-witch who sold charms, cures and the odd curse from a hut at the forest edge",
   "personality": "sly, patient, always bargaining",
@@ -132,7 +128,7 @@
   "look": "a Slavic face: wide high cheekbones, a small sharp nose, sly half-lidded green eyes, a crooked knowing mouth, a beauty mark, long wavy copper hair with a few thin braids, fair skin",
   "body_note": "fair bare shoulders and the top of her cleavage",
   "rags": "a low-necked sleeveless oatmeal linen dress with a deep neckline showing cleavage, belted with a strip of sacking, bare feet",
-  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "restraints": "both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a violet glass bead on a thread in her hair",
   "job_piece": "a flask of faintly glowing green reagent",
   "colors": [
@@ -171,8 +167,8 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "pillory",
+   "block"
   ],
   "collar": "none",
   "name": "Nordic standing-stone keeper thrall",
@@ -182,7 +178,7 @@
   "look": "a Nordic face: a long straight nose, high broad cheekbones, a hard square jaw, narrowed sea-grey eyes, thick straight brows, white-blond hair shaved at the sides with a long top braid, fair skin",
   "body_note": "fair muscular arms and shoulders",
   "rags": "a sleeveless grey wool tunic and leggings wrapped snug to her body with strips of undyed cloth, a short wool shawl knotted at the hip",
-  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "restraints": "a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on her shoulders, locked round her neck through a wide hole with clear space at her throat and round both wrists through two smaller holes either side of her head, and a heavy wooden block locked round one ankle",
   "keepsake": "an orange-painted river pebble on a cord at her wrist",
   "job_piece": "a little stone shrine lamp",
   "colors": [
@@ -564,11 +560,11 @@
   "heritage": "slavic",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "wrist-stock",
+   "hobble"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
    "front": "plain"
   },
@@ -579,7 +575,7 @@
   "look": "a Slavic face: wide high cheekbones, a straight short nose, blazing green eyes under furious brows, a full mouth, a wild mane of flame-red hair, fair skin",
   "body_note": "fair bare midriff, arms and long legs",
   "rags": "a short ash-grey linen wrap top and a short sackcloth skirt, her midriff and legs bare, bare feet",
-  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side, and a hobble rope tied between her ankles, a short pace long",
   "keepsake": "small red glass beads braided into her hair",
   "job_piece": "an unlit fire-dancer's baton",
   "colors": [
@@ -665,8 +661,7 @@
   "heritage": "nordic",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "wrist-stock"
   ],
   "collar": "none",
   "name": "Nordic raid-captain thrall",
@@ -676,7 +671,7 @@
   "look": "a Nordic face: a strong hooked nose, wide high cheekbones, a hard jaw, fierce ice-grey eyes, short wild copper-red hair, fair skin with freckles",
   "body_note": "fair freckled shoulders and cleavage at the open neck",
   "rags": "a sleeveless sackcloth shirt with a low open neckline, loose dun trousers wrapped at the calves, bare feet",
-  "restraints": "a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "restraints": "both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side",
   "keepsake": "a sea-blue enamel arm ring",
   "job_piece": "a work-gang tally board",
   "colors": [

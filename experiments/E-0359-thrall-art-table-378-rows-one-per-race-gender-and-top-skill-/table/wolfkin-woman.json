@@ -252,10 +252,14 @@
   "rags_cut": "covered",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "collar-to-wrists",
+   "fetters"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
   "name": "Wolfkin oar-hand thrall",
   "before": "pulled an oar on the river barges for ten years and hated every captain she rowed for",
   "personality": "sour, blunt, quietly furious",
@@ -263,7 +267,7 @@
   "look": "a human face with no fur, a thick dark-auburn braid, ruddy sun-browned skin, smouldering brown eyes under heavy brows, a broad nose, a hard set mouth, russet wolf ears, a mature face",
   "body_note": "a curvy, strong build: strong shoulders, powerful arms, a full bust, wide hips, thick strong thighs, a bushy russet wolf tail",
   "rags": "a long faded dun tunic dress with the long sleeves pushed up, belted with a knotted cloth, the hem frayed at the shin, bare feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above her chest, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a faded blue barge pennant tied round one forearm",
   "job_piece": "a sack of river stones on one shoulder",
   "colors": [

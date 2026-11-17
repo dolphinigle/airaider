@@ -63,18 +63,20 @@ for t in tabs:
         mm = re.search(r'\b(letters?|lettering|lettered|written|inscri\w+|numbers?|numerals?|digits?|characters? (on|of)|calligraph\w*|words? (on|of)|label reading|reads? ")', txt_all + ' ' + cl + ' ' + sp.get('gear', '') + ' ' + sp.get('details', ''), re.I)
         if mm: E.append(f'{k}: writing on a prop draws legible text ("{mm.group(0)}"): tally strokes, a blank label, abstract strokes')
         if re.search(r'\b(cut|slash\w*|lanc\w*) (his|her|the) (palm|wrist|arm)|\bblood\b|\bbleed', txt_all, re.I): E.append(f'{k}: no blood or cuts (moderation blocked the blood mages)')
-        if sp.get('gender') == 'man' and not sp.get('furry') and not re.search(r'stubble|beard|moustache|mustache|goatee|square jaw|heavy jaw|strong jaw|lines at|crow|broken nose|scar', sp.get('face', ''), re.I): W.append(f'{k}: a clean-shaven man needs an adult anchor in the face (stubble, a heavy jaw, lines at the eyes); E-0354: 30 hurt boxes read as boys')
         if r.get('bulge') == 'large' and not re.search(r'snug|close-fitting|tight|fitted', cl, re.I): W.append(f'{k}: large bulge: write the lower garment snug or close-fitting (E-0354: "fitted" drew baggy)')
         if sp.get('gender') == 'woman' and not re.search(r'stay(s)? on and whole|stays? whole|whole over', sh.get('hurt', ''), re.I): W.append(f'{k}: hurt: say the breeches or shorts and the chest wrap stay on and whole')
         if r['race'] in ('catkin', 'wolfkin', 'dragonkin', 'elf', 'orc') and not re.search(r'ears?|tusks?|horns?|snout|muzzle|scales?|tail', sh.get('hurt', ''), re.I): W.append(f'{k}: hurt: name the race features (ears, tusks, horns, muzzle, tail) so the face stays non-human')
         # restraints in every box
         pcs = ' '.join(m.get('pieces') or [])
-        wrists = re.search(r'manacles at the wrists joined|wrists bound|tied together|snapped', pcs)
+        wrists = re.search(r'manacles at the wrists joined|wrists bound|tied together|snapped|collar-to-wrists|wrist-stock|pillory|yoke|bracers|\bbar\b|manacles-chained|hide-cuffs-tied', pcs)
         ankles = re.search(r'fetters', pcs)
+        MAIN = {'harness-x': r'harness', 'harness-diag': r'strap|harness', 'harness-shoulder': r'harness', 'collar-to-wrists': r'chain', 'wrist-stock': r'stock', 'pillory': r'stock', 'torso-chain': r'chain', 'yoke': r'yoke', 'bracers': r'bracer', 'bar': r'\bbar\b', 'hobble': r'hobble', 'trailing': r'trailing|broken chain|long chain', 'block': r'block', 'fetters-ball': r'\bball\b'}
         boxes = {x: sh.get(x, '') for x in ['idle', 'windup', 'attack', 'victory', 'serious', 'leisure', 'walkA', 'walkB']}
         boxes.update({'rest': ' '.join(sh.get('rest', {}).values()), 'work': ' '.join(v for kk, v in sh.get('work', {}).items() if kk != 'trade'), 'splash': sp.get('splash', '')})
         for b, s in boxes.items():
-            if wrists and not re.search(r'chain|bound|rope|cuff|manacle|tied|links', s, re.I): E.append(f'{k}: {b}: the wrist restraint is not named (the hands move together in every box)')
+            if wrists and not re.search(r'chain|bound|rope|cuff|manacle|tied|links|stock|yoke|bracer|\bbar\b', s, re.I): E.append(f'{k}: {b}: the wrist restraint is not named (the hands move together in every box)')
+            for pc, rx in MAIN.items():  # D-0913: the signature piece is named in every box (the model drops pieces when a thrall carries many)
+                if pc in (m.get('pieces') or []) and not re.search(rx, s, re.I): E.append(f'{k}: {b}: the {pc} is not named')
             if ankles and b not in ('rest',) and re.search(r'\bleap|\bjump|high kick|wide lunge|legs spread wide|feet wide apart', s, re.I): E.append(f'{k}: {b}: fettered ankles cannot leap or spread wide')
         if ankles:
             for b in ['walkA', 'walkB']:

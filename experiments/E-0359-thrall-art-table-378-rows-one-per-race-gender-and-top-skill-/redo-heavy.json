@@ -1,0 +1,623 @@
+{
+ "catkin-man/survival": {
+  "main": "harness-x",
+  "pieces": [
+   "harness-x",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "catkin-man/leadership": {
+  "main": "bracers",
+  "pieces": [
+   "bracers"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "catkin-man/smithing": {
+  "main": "harness-x",
+  "pieces": [
+   "harness-x",
+   "manacles-chained",
+   "trailing"
+  ],
+  "loincloth": true,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "dragonkin-man/nature": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "fetters-ball"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "dragonkin-man/leadership": {
+  "main": "torso-chain",
+  "pieces": [
+   "torso-chain",
+   "hide-cuffs-tied",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "dragonkin-man/smithing": {
+  "main": "yoke",
+  "pieces": [
+   "yoke",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "dragonkin-man/roguery": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "dragonkin-man/doctor": {
+  "main": "harness-diag",
+  "pieces": [
+   "harness-diag",
+   "hide-cuffs-tied"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "dragonkin-man/alchemy": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "hobble"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "easterner-man/survival": {
+  "main": "bracers",
+  "pieces": [
+   "bracers"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "elf-man/cooking": {
+  "main": "harness-shoulder",
+  "pieces": [
+   "harness-shoulder",
+   "hide-cuffs-tied"
+  ],
+  "loincloth": true,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "elf-man/tailoring": {
+  "main": "pillory",
+  "pieces": [
+   "pillory"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": "middle"
+ },
+ "elf-man/alchemy": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock",
+   "hobble"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "northerner-man/ranged": {
+  "main": "harness-shoulder",
+  "pieces": [
+   "harness-shoulder",
+   "manacles-chained"
+  ],
+  "loincloth": false,
+  "over_shirt": true,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-man/spirit": {
+  "main": "harness-x",
+  "pieces": [
+   "harness-x",
+   "hobble"
+  ],
+  "loincloth": false,
+  "over_shirt": true,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-man/mining": {
+  "main": "bar",
+  "pieces": [
+   "bar"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "northerner-man/cooking": {
+  "main": "yoke",
+  "pieces": [
+   "yoke",
+   "fetters-ball"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "northerner-man/intimidation": {
+  "main": "harness-shoulder",
+  "pieces": [
+   "harness-shoulder",
+   "manacles-chained",
+   "fetters-ball"
+  ],
+  "loincloth": false,
+  "over_shirt": true,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-man/lore": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-man/melee": {
+  "main": "harness-diag",
+  "pieces": [
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
+  ],
+  "loincloth": true,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-man/spirit": {
+  "main": "harness-shoulder",
+  "pieces": [
+   "harness-shoulder",
+   "hide-cuffs-tied",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-man/survival": {
+  "main": "pillory",
+  "pieces": [
+   "pillory",
+   "fetters-ball"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "southerner-man/artistry": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "southerner-man/animal-handling": {
+  "main": "bracers",
+  "pieces": [
+   "bracers"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "southerner-man/doctor": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": "middle"
+ },
+ "southerner-man/alchemy": {
+  "main": "harness-diag",
+  "pieces": [
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "westerner-man/magic": {
+  "main": "yoke",
+  "pieces": [
+   "yoke"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "westerner-man/spirit": {
+  "main": "bar",
+  "pieces": [
+   "bar",
+   "block"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "westerner-man/nature": {
+  "main": "torso-chain",
+  "pieces": [
+   "torso-chain",
+   "hide-cuffs-tied"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "westerner-man/mining": {
+  "main": "pillory",
+  "pieces": [
+   "pillory",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "westerner-man/tailoring": {
+  "main": "harness-diag",
+  "pieces": [
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "westerner-man/artistry": {
+  "main": "torso-chain",
+  "pieces": [
+   "torso-chain",
+   "manacles-chained"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": "middle"
+ },
+ "wolfkin-man/spirit": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "wolfkin-man/survival": {
+  "main": "harness-x",
+  "pieces": [
+   "harness-x",
+   "manacles-chained",
+   "block"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "wolfkin-man/alchemy": {
+  "main": "harness-diag",
+  "pieces": [
+   "harness-diag",
+   "fetters"
+  ],
+  "loincloth": true,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": "middle"
+ },
+ "catkin-woman/melee": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "trailing"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "catkin-woman/survival": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "fetters-ball"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "dragonkin-woman/ranged": {
+  "main": "pillory",
+  "pieces": [
+   "pillory"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": true,
+  "moved_up": null
+ },
+ "dragonkin-woman/magic": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "hobble"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "dragonkin-woman/nature": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "block"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "easterner-woman/leadership": {
+  "main": "yoke",
+  "pieces": [
+   "yoke"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "easterner-woman/animal-handling": {
+  "main": "bar",
+  "pieces": [
+   "bar",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "elf-woman/nature": {
+  "main": "pillory",
+  "pieces": [
+   "pillory",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "elf-woman/smithing": {
+  "main": "torso-chain",
+  "pieces": [
+   "torso-chain"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-woman/magic": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-woman/spirit": {
+  "main": "pillory",
+  "pieces": [
+   "pillory",
+   "block"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-woman/artistry": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock",
+   "hobble"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "northerner-woman/leadership": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-woman/magic": {
+  "main": "harness-diag",
+  "pieces": [
+   "harness-diag",
+   "manacles-chained"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-woman/nature": {
+  "main": "wrist-stock",
+  "pieces": [
+   "wrist-stock"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-woman/smithing": {
+  "main": "bracers",
+  "pieces": [
+   "bracers",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "orc-woman/roguery": {
+  "main": "torso-chain",
+  "pieces": [
+   "torso-chain",
+   "manacles-chained"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "southerner-woman/melee": {
+  "main": "harness-shoulder",
+  "pieces": [
+   "harness-shoulder",
+   "manacles-chained"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "southerner-woman/negotiation": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "westerner-woman/crafting": {
+  "main": "torso-chain",
+  "pieces": [
+   "torso-chain",
+   "manacles-chained",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "westerner-woman/alchemy": {
+  "main": "bracers",
+  "pieces": [
+   "bracers"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ },
+ "wolfkin-woman/athletics": {
+  "main": "collar-to-wrists",
+  "pieces": [
+   "collar-to-wrists",
+   "fetters"
+  ],
+  "loincloth": false,
+  "over_shirt": false,
+  "scars": false,
+  "moved_up": null
+ }
+}

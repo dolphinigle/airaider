@@ -16,7 +16,7 @@ const MODEL = 'gpt-image-2.5-sunburst', Q = process.env.QUALITY || 'medium'; // 
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
 // a thrall spec -> the prompt-final spec (E-0358 thrallSpec for new characters): the splash and sheet slots become poses
-const toSpec = t => { const { splash, sheet, temperament, weight, _sheet, ...rest } = t; return { ...rest, poses: { splash, ...(sheet ?? {}) } }; };
+const toSpec = t => { const { splash, sheet, temperament, weight, _sheet, _redo, ...rest } = t; return { ...rest, poses: { splash, ...(sheet ?? {}) } }; };
 // E-0358 thrall.mjs THRALL, word for word
 const THRALL = sp => {
   const none = /no restraints/.test(sp.clothes), collar = /collar|round (?:his|her) neck/.test(sp.clothes);

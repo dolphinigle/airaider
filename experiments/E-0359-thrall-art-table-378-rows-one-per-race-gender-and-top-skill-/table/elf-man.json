@@ -368,13 +368,13 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-shoulder",
+   "hide-cuffs-tied"
   ],
   "collar": {
    "material": "iron",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   },
   "name": "Elf banquet-cook thrall",
   "before": "cooked for a tyrant's banquets and poisoned only the guests he disliked",
@@ -382,8 +382,8 @@
   "expression": "a calm, chilling smile",
   "look": "sleek jet-black hair slicked back, very pale skin, long pointed ears, cold pale-gold eyes, sharp cheekbones, a too-polite mouth, a mature face",
   "body_note": "pale broad chest and arms",
-  "rags": "short faded grey trousers to mid-thigh with a knotted cloth belt, his chest bare, a stained bone-white cloth tucked at his hip, bare feet",
-  "restraints": "a broad, heavy iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, heavy iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "rags": "a snug, form-fitting undyed homespun loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare feet",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's shoulder harness of thick rawhide straps over both shoulders like a short open mantle across his bare chest, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on his breastbone, and rough hide cuffs at the wrists tied together with cord",
   "keepsake": "a garnet stud in one ear",
   "job_piece": "a long wooden spoon",
   "colors": [
@@ -469,15 +469,11 @@
   "temperament": "Menacing",
   "rags_cut": "open",
   "bulge": "none",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "pillory"
   ],
-  "collar": {
-   "material": "hide",
-   "chain": "none",
-   "front": "plain"
-  },
+  "collar": "none",
   "name": "Elf war-cloak stitcher thrall",
   "before": "stitched war-cloaks for a raiding clan and rode with it on every raid",
   "personality": "wild, grinning, waiting for his chance",
@@ -485,7 +481,7 @@
   "look": "a wild mane of rust-red hair, tanned skin, long pointed ears, pale yellow eyes, a heavy jaw with rough stubble, faded red war-paint lines under the eyes, a mature face",
   "body_note": "tanned broad chest and heavy arms",
   "rags": "an open sleeveless vest of faded dun sackcloth over his bare chest, knee-length grey trousers, bare feet",
-  "restraints": "iron manacles on both wrists with the chain between them snapped, broken links trailing from each, and a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "restraints": "a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on his shoulders, locked round his neck through a wide hole with clear space at his throat and round both wrists through two smaller holes either side of his head",
   "keepsake": "a red-painted wooden bead braided at his temple",
   "job_piece": "a folded cloak with a bone needle stuck in it",
   "colors": [
@@ -502,7 +498,8 @@
     "#b23a32"
    ]
   ],
-  "height_cm": 189
+  "height_cm": 189,
+  "moved_up": "middle"
  },
  {
   "id": "elf-man/survival",
@@ -1003,9 +1000,10 @@
   "temperament": "Enduring",
   "rags_cut": "fitted",
   "bulge": "none",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "wrist-stock",
+   "hobble"
   ],
   "collar": "none",
   "name": "Elf potion-brewer thrall",
@@ -1015,7 +1013,7 @@
   "look": "short dark-teal hair, golden-tan skin, long pointed ears, steady sea-grey eyes, a strong straight nose, a short dark beard, a mature face",
   "body_note": "golden-tan broad chest and arms",
   "rags": "a snug sleeveless shirt of stain-blotched grey linen belted tight, snug oatmeal breeches, bare feet",
-  "restraints": "heavy iron manacles on both wrists joined by a short iron chain",
+  "restraints": "both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round his wrists through two round holes side by side, the hands sticking out on the near side, and a hobble rope tied between his ankles, a short pace long",
   "keepsake": "a small bright-yellow glass bead on a cord at his ear",
   "job_piece": "a glass flask of bubbling green reagent",
   "colors": [
@@ -1032,6 +1030,7 @@
     "#e0c03a"
    ]
   ],
-  "height_cm": 185
+  "height_cm": 185,
+  "moved_up": "middle"
  }
 ]

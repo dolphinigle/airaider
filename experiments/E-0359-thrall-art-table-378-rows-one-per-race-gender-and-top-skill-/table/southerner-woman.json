@@ -19,10 +19,14 @@
   "skin": "brown",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-shoulder",
+   "manacles-chained"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
+  },
   "name": "Island arena duellist thrall",
   "before": "fought shark-tooth duels in island arenas and left her rivals limping for the crowd",
   "personality": "silky, patient, cruel; enjoys other people's fear",
@@ -30,7 +34,7 @@
   "look": "a Polynesian islander face: long straight black hair to the hips, warm brown skin, cold narrow dark eyes, sharp high cheekbones, a broad soft nose, a thin calm mouth, a mature face",
   "body_note": "lean warm-brown arms, shoulders and cleavage",
   "rags": "a sleeveless faded sand linen tunic with a deep low neckline, belted with a knotted cloth, frayed at the knee, bare feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging loose at one hip",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a snapped length of heavy chain hanging from its front ring down her chest like a broken leash, a gladiator's shoulder harness of thick rawhide straps over both shoulders like a short open mantle across over her top, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on her breastbone, and iron manacles at the wrists joined by a short chain",
   "keepsake": "a black pearl on a cord at one ear",
   "job_piece": "a padded training-dummy arm held under one arm",
   "colors": [
@@ -602,10 +606,13 @@
   "skin": "olive",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "collar-to-wrists"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
   "name": "Mediterranean fish-market haggler thrall",
   "before": "bought whole catches off the boats and shouted down every merchant on the quay",
   "personality": "brash, stubborn, furious at her chains",
@@ -613,7 +620,7 @@
   "look": "a Mediterranean face: short choppy black curls pushed off the brow, warm olive skin, fierce hazel eyes, heavy arched brows, a slightly crooked nose, a wide hard mouth, a mature face",
   "body_note": "warm olive arms and full shoulders",
   "rags": "a faded bone linen shirt with the sleeves rolled, knotted snug under the bust, snug grey breeches to the knee, bare feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, and iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above her chest",
   "keepsake": "a bright coral-red bead bracelet",
   "job_piece": "a wooden tally board and a stick of chalk",
   "colors": [

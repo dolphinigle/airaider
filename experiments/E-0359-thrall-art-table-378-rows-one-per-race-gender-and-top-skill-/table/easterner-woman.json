@@ -647,12 +647,11 @@
   "heritage": "korean",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "yoke"
   ],
   "collar": {
    "material": "iron",
-   "chain": "broken",
+   "chain": "none",
    "front": "plain"
   },
   "name": "Korean rebel-band leader thrall",
@@ -662,7 +661,7 @@
   "look": "a Korean face: fierce single-lidded eyes, heavy angled brows, a short nose, a snarling mouth, a square jaw, black hair in a ragged short crop, light tan skin",
   "body_note": "light tan strong arms and shoulders",
   "rags": "a sleeveless dun hemp top and trousers wrapped snug with grey cloth strips, wrapped forearms",
-  "restraints": "a hinged iron collar, its front smooth and plain all the way round, a snapped length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and a short heavy wooden yoke, no wider than her shoulders, resting across them behind her neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach her chest",
   "keepsake": "a red cloth armband from her old band",
   "job_piece": "a work-gang tally board",
   "colors": [
@@ -886,13 +885,13 @@
   "heritage": "japanese",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "bar",
+   "fetters"
   ],
   "collar": {
-   "material": "iron",
+   "material": "hide",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   },
   "name": "Japanese pack-horse driver thrall",
   "before": "a pack-horse driver on the mountain post road, who swore at her horses and would have died for them",
@@ -901,7 +900,7 @@
   "look": "a Japanese face: narrow angry single-lidded eyes, heavy straight brows, a short straight nose, a stubborn scowl, a firm jaw, long black hair in a thick braid, light tan skin",
   "body_note": "light tan strong arms and legs",
   "rags": "a dun hemp top and short trousers wrapped snug with cloth strips, wrapped shins, straw sandals",
-  "restraints": "a hinged iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles at both wrists locked to the two ends of a rigid iron bar, holding the wrists a forearm apart, and iron fetters at both ankles joined by a short chain",
   "keepsake": "an indigo cloth band in her braid",
   "job_piece": "a bundle of hay under one arm",
   "colors": [

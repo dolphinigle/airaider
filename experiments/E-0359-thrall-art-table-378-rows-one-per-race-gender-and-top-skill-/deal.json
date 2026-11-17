@@ -47,13 +47,13 @@
   "body_hair": "no",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-shoulder",
+   "manacles-chained"
   ],
   "collar": {
-   "material": "iron",
+   "material": "hide",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   }
  },
  "northerner-man/magic": {
@@ -100,14 +100,10 @@
   "body_hair": "no",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "harness-x",
+   "hobble"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  }
+  "collar": "none"
  },
  "northerner-man/nature": {
   "id": "northerner-man/nature",
@@ -125,15 +121,24 @@
   "archetype_family": "hot-blooded hero",
   "temperament": "Defiant",
   "rags_cut": "bare",
-  "bulge": "none",
+  "bulge": "large",
   "heritage": "slavic",
   "body_hair": "light",
   "weight": "heavy",
   "pieces": [
+   "a gladiator's rawhide harness",
+   "a collar with a broken leash chain",
+   "the wrists locked inside a heavy wooden stock",
    "iron fetters at both ankles joined by a short chain",
-   "a heavy wooden block locked round one ankle"
+   "an iron ball on a chain at one ankle"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
+  },
+  "persona_word": null,
+  "moved_from": null
  },
  "northerner-man/athletics": {
   "id": "northerner-man/athletics",
@@ -177,15 +182,16 @@
   "bulge": "none",
   "heritage": "slavic",
   "body_hair": "no",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "wrists bound in front with rope"
+   "bar"
   ],
   "collar": {
    "material": "iron",
-   "chain": "none",
+   "chain": "broken",
    "front": "ring"
-  }
+  },
+  "moved_up": "middle"
  },
  "northerner-man/cooking": {
   "id": "northerner-man/cooking",
@@ -209,10 +215,14 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "yoke",
+   "fetters-ball"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
   "persona_word": "hardy toiler"
  },
  "northerner-man/crafting": {
@@ -394,8 +404,9 @@
   "body_hair": "no",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-shoulder",
+   "manacles-chained",
+   "fetters-ball"
   ],
   "collar": {
    "material": "iron",
@@ -424,13 +435,12 @@
   "body_hair": "light",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "collar-to-wrists"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
-   "front": "plain"
+   "front": "ring"
   }
  },
  "northerner-man/smithing": {
@@ -623,14 +633,10 @@
   "heritage": "slavic",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "wrist-stock",
+   "fetters"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  }
+  "collar": "none"
  },
  "northerner-woman/spirit": {
   "id": "northerner-woman/spirit",
@@ -652,8 +658,8 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "pillory",
+   "block"
   ],
   "collar": "none"
  },
@@ -845,11 +851,11 @@
   "heritage": "slavic",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "wrist-stock",
+   "hobble"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
    "front": "plain"
   }
@@ -896,8 +902,7 @@
   "heritage": "nordic",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "wrist-stock"
   ],
   "collar": "none"
  },
@@ -1130,8 +1135,7 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "yoke"
   ],
   "collar": "none"
  },
@@ -1155,10 +1159,14 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "bar",
+   "block"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
  },
  "westerner-man/nature": {
   "id": "westerner-man/nature",
@@ -1179,11 +1187,17 @@
   "bulge": "none",
   "heritage": "roman",
   "moved_from": "Defiant",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "torso-chain",
+   "hide-cuffs-tied"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "moved_up": "middle"
  },
  "westerner-man/athletics": {
   "id": "westerner-man/athletics",
@@ -1230,14 +1244,10 @@
   "moved_from": "Defiant",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "pillory",
+   "fetters"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "hanging",
-   "front": "plain"
-  },
+  "collar": "none",
   "persona_word": "hardy toiler"
  },
  "westerner-man/cooking": {
@@ -1310,8 +1320,9 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
   ],
   "collar": {
    "material": "hide",
@@ -1359,15 +1370,17 @@
   "rags_cut": "covered",
   "bulge": "none",
   "heritage": "european",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "torso-chain",
+   "manacles-chained"
   ],
   "collar": {
    "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  }
+   "chain": "broken",
+   "front": "ring"
+  },
+  "moved_up": "middle"
  },
  "westerner-man/negotiation": {
   "id": "westerner-man/negotiation",
@@ -1795,10 +1808,15 @@
   "heritage": "roman",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "torso-chain",
+   "manacles-chained",
+   "fetters"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
  },
  "westerner-woman/tailoring": {
   "id": "westerner-woman/tailoring",
@@ -2079,8 +2097,7 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "bracers"
   ],
   "collar": {
    "material": "hide",
@@ -2343,8 +2360,7 @@
   "heritage": "japanese",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "bracers"
   ],
   "collar": "none"
  },
@@ -2909,12 +2925,11 @@
   "heritage": "korean",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "yoke"
   ],
   "collar": {
    "material": "iron",
-   "chain": "broken",
+   "chain": "none",
    "front": "plain"
   }
  },
@@ -3023,13 +3038,13 @@
   "heritage": "japanese",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "bar",
+   "fetters"
   ],
   "collar": {
-   "material": "iron",
+   "material": "hide",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   }
  },
  "easterner-woman/doctor": {
@@ -3371,15 +3386,17 @@
   "bulge": "none",
   "heritage": "desert",
   "skin": "tanned",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "collar-to-wrists",
+   "fetters"
   ],
   "collar": {
    "material": "iron",
-   "chain": "hanging",
-   "front": "plain"
-  }
+   "chain": "none",
+   "front": "ring"
+  },
+  "moved_up": "middle"
  },
  "southerner-man/negotiation": {
   "id": "southerner-man/negotiation",
@@ -3552,11 +3569,10 @@
   "skin": "brown",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "bracers"
   ],
   "collar": {
-   "material": "iron",
+   "material": "hide",
    "chain": "none",
    "front": "plain"
   }
@@ -3580,11 +3596,16 @@
   "bulge": "none",
   "heritage": "indian",
   "skin": "tanned",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "wrist-stock"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
+  },
+  "moved_up": "middle"
  },
  "southerner-man/alchemy": {
   "id": "southerner-man/alchemy",
@@ -3607,8 +3628,9 @@
   "skin": "olive",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy wooden block locked round one ankle"
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
   ],
   "collar": {
    "material": "iron",
@@ -3636,10 +3658,14 @@
   "skin": "brown",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-shoulder",
+   "manacles-chained"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
+  }
  },
  "southerner-woman/ranged": {
   "id": "southerner-woman/ranged",
@@ -3919,10 +3945,13 @@
   "skin": "olive",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "collar-to-wrists"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
  },
  "southerner-woman/leadership": {
   "id": "southerner-woman/leadership",
@@ -4310,13 +4339,13 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-shoulder",
+   "hide-cuffs-tied"
   ],
   "collar": {
    "material": "iron",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   }
  },
  "elf-man/crafting": {
@@ -4357,15 +4386,12 @@
   "temperament": "Menacing",
   "rags_cut": "open",
   "bulge": "none",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "pillory"
   ],
-  "collar": {
-   "material": "hide",
-   "chain": "none",
-   "front": "plain"
-  }
+  "collar": "none",
+  "moved_up": "middle"
  },
  "elf-man/survival": {
   "id": "elf-man/survival",
@@ -4620,11 +4646,13 @@
   "temperament": "Enduring",
   "rags_cut": "fitted",
   "bulge": "none",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "wrist-stock",
+   "hobble"
   ],
-  "collar": "none"
+  "collar": "none",
+  "moved_up": "middle"
  },
  "elf-woman/melee": {
   "id": "elf-woman/melee",
@@ -4734,8 +4762,8 @@
   "rags_cut": "fitted",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "pillory",
+   "fetters"
   ],
   "collar": "none"
  },
@@ -5009,11 +5037,10 @@
   "rags_cut": "open",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "torso-chain"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
    "front": "plain"
   }
@@ -5294,11 +5321,17 @@
   "rags_cut": "covered",
   "bulge": "large",
   "moved_from": "Defiant",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "a gladiator's chain harness",
+   "iron manacles at the wrists joined by a short chain",
+   "iron fetters at both ankles joined by a short chain"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
   "persona_word": "hardy toiler"
  },
  "catkin-man/crafting": {
@@ -5368,11 +5401,11 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-x",
+   "fetters"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
    "front": "plain"
   }
@@ -5446,10 +5479,13 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "bracers"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
  },
  "catkin-man/intimidation": {
   "id": "catkin-man/intimidation",
@@ -5514,10 +5550,15 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "harness-x",
+   "manacles-chained",
+   "trailing"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
+  }
  },
  "catkin-man/roguery": {
   "id": "catkin-man/roguery",
@@ -5633,13 +5674,13 @@
   "rags_cut": "bare",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "collar-to-wrists",
+   "trailing"
   ],
   "collar": {
    "material": "iron",
    "chain": "none",
-   "front": "plain"
+   "front": "ring"
   }
  },
  "catkin-woman/ranged": {
@@ -5857,10 +5898,14 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "collar-to-wrists",
+   "fetters-ball"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
   "persona_word": "hardy toiler"
  },
  "catkin-woman/artistry": {
@@ -6150,11 +6195,18 @@
   "temperament": "Defiant",
   "rags_cut": "open",
   "bulge": "none",
-  "weight": "light",
+  "weight": "heavy",
   "pieces": [
-   "one iron cuff at an ankle, unchained"
+   "a gladiator's chain harness",
+   "iron manacles at the wrists joined by a short chain"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": null,
+  "moved_from": null
  },
  "wolfkin-man/spirit": {
   "id": "wolfkin-man/spirit",
@@ -6175,10 +6227,14 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "wrist-stock",
+   "fetters"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
  },
  "wolfkin-man/nature": {
   "id": "wolfkin-man/nature",
@@ -6219,15 +6275,13 @@
   "temperament": "Menacing",
   "rags_cut": "covered",
   "bulge": "large",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "wrists bound in front with rope"
+   "harness-diag",
+   "fetters"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  }
+  "collar": "none",
+  "moved_up": "middle"
  },
  "wolfkin-man/mining": {
   "id": "wolfkin-man/mining",
@@ -6346,8 +6400,9 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-x",
+   "manacles-chained",
+   "block"
   ],
   "collar": "none"
  },
@@ -6707,10 +6762,14 @@
   "rags_cut": "covered",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "collar-to-wrists",
+   "fetters"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
  },
  "wolfkin-woman/mining": {
   "id": "wolfkin-woman/mining",
@@ -7068,13 +7127,14 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
   ],
   "collar": {
-   "material": "hide",
-   "chain": "none",
-   "front": "plain"
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
   }
  },
  "orc-man/ranged": {
@@ -7144,10 +7204,15 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-shoulder",
+   "hide-cuffs-tied",
+   "fetters"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
  },
  "orc-man/nature": {
   "id": "orc-man/nature",
@@ -7304,8 +7369,8 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "pillory",
+   "fetters-ball"
   ],
   "collar": "none"
  },
@@ -7613,10 +7678,14 @@
   "rags_cut": "covered",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-diag",
+   "manacles-chained"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
  },
  "orc-woman/spirit": {
   "id": "orc-woman/spirit",
@@ -7656,11 +7725,10 @@
   "rags_cut": "fitted",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "wrist-stock"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
    "front": "plain"
   }
@@ -7929,13 +7997,13 @@
   "rags_cut": "fitted",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "bracers",
+   "fetters"
   ],
   "collar": {
    "material": "iron",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   }
  },
  "orc-woman/roguery": {
@@ -7956,13 +8024,13 @@
   "rags_cut": "bare",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "torso-chain",
+   "manacles-chained"
   ],
   "collar": {
    "material": "iron",
-   "chain": "none",
-   "front": "plain"
+   "chain": "broken",
+   "front": "ring"
   }
  },
  "orc-woman/animal-handling": {
@@ -8142,13 +8210,13 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "collar-to-wrists",
+   "fetters-ball"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
-   "front": "plain"
+   "front": "ring"
   }
  },
  "dragonkin-man/athletics": {
@@ -8357,11 +8425,18 @@
   "temperament": "Defiant",
   "rags_cut": "open",
   "bulge": "none",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "hide cuffs at the wrists tied together with cord"
+   "torso-chain",
+   "hide-cuffs-tied",
+   "fetters"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "moved_up": "middle"
  },
  "dragonkin-man/intimidation": {
   "id": "dragonkin-man/intimidation",
@@ -8432,15 +8507,17 @@
   "temperament": "Resigned",
   "rags_cut": "bare",
   "bulge": "large",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "yoke",
+   "fetters"
   ],
   "collar": {
-   "material": "iron",
+   "material": "hide",
    "chain": "none",
    "front": "plain"
-  }
+  },
+  "moved_up": "middle"
  },
  "dragonkin-man/roguery": {
   "id": "dragonkin-man/roguery",
@@ -8461,13 +8538,13 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "collar-to-wrists",
+   "fetters"
   ],
   "collar": {
    "material": "iron",
    "chain": "none",
-   "front": "plain"
+   "front": "ring"
   }
  },
  "dragonkin-man/animal-handling": {
@@ -8517,14 +8594,10 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-diag",
+   "hide-cuffs-tied"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "broken",
-   "front": "plain"
-  }
+  "collar": "none"
  },
  "dragonkin-man/alchemy": {
   "id": "dragonkin-man/alchemy",
@@ -8545,10 +8618,14 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "collar-to-wrists",
+   "hobble"
   ],
-  "collar": "none"
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
  },
  "dragonkin-woman/melee": {
   "id": "dragonkin-woman/melee",
@@ -8588,14 +8665,9 @@
   "rags_cut": "bare",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "pillory"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "broken",
-   "front": "plain"
-  }
+  "collar": "none"
  },
  "dragonkin-woman/magic": {
   "id": "dragonkin-woman/magic",
@@ -8615,13 +8687,13 @@
   "rags_cut": "fitted",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "collar-to-wrists",
+   "hobble"
   ],
   "collar": {
    "material": "iron",
-   "chain": "broken",
-   "front": "plain"
+   "chain": "none",
+   "front": "ring"
   }
  },
  "dragonkin-woman/spirit": {
@@ -8664,13 +8736,13 @@
   "rags_cut": "covered",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy wooden block locked round one ankle"
+   "collar-to-wrists",
+   "block"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
-   "front": "plain"
+   "front": "ring"
   }
  },
  "dragonkin-woman/athletics": {

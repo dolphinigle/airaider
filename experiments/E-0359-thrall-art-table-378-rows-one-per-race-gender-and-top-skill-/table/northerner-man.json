@@ -72,13 +72,13 @@
   "body_hair": "no",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-shoulder",
+   "manacles-chained"
   ],
   "collar": {
-   "material": "iron",
+   "material": "hide",
    "chain": "none",
-   "front": "ring"
+   "front": "plain"
   },
   "name": "Slavic taiga bounty-hunter thrall",
   "before": "a taiga hunter who shot wolves for the bounty, and men when the bounty was on men",
@@ -87,7 +87,7 @@
   "look": "a Slavic face: long iron-grey hair streaked with ash-blond, a short grizzled grey beard, weathered fair skin, pale wolf-grey eyes, broad high cheekbones, deep lines at the eyes, a thin calm mouth",
   "body_note": "weathered fair shoulders and sinewy forearms",
   "rags": "a dun wool shirt and rough trousers wrapped snug to his body, a sacking sash at the waist and sacking wraps on the calves, frayed hunter's foot-wraps",
-  "restraints": "a hinged iron collar with a single iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a heavy iron chain round his waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's shoulder harness of thick rawhide straps over both shoulders like a short open mantle across over his shirt, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on his breastbone, and iron manacles at the wrists joined by a short chain",
   "keepsake": "a wolf's fang on a faded green cord, tied round his wrist",
   "job_piece": "a bundle of arrow shafts to fletch",
   "colors": [
@@ -175,14 +175,10 @@
   "body_hair": "no",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "harness-x",
+   "hobble"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  },
+  "collar": "none",
   "name": "Nordic barrow-warden thrall",
   "before": "the warden of his clan's ancestor barrow, who kept its lamps lit and fought the raiders on its slope",
   "personality": "proud, hot-tempered, will not bow",
@@ -190,7 +186,7 @@
   "look": "a Nordic face: a mane of wild copper hair, a thick copper beard tied in one knot, ruddy fair skin, furious pale green eyes under heavy brows, broad high cheekbones, a broken nose",
   "body_note": "big ruddy fair arms and a broad heavy middle",
   "rags": "a long-sleeved ash-grey sackcloth tunic to the knee, patched, belted with a strip of hide, rough trousers, foot-wraps",
-  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "restraints": "a gladiator's harness of thick rawhide straps crossing over his shirt in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, and a hobble rope tied between his ankles, a short pace long",
   "keepsake": "a bone charm painted red ochre, on a cord at his belt",
   "job_piece": "a carved spirit charm of driftwood",
   "colors": [
@@ -236,7 +232,11 @@
    "iron fetters at both ankles joined by a short chain",
    "an iron ball on a chain at one ankle"
   ],
-  "collar": "iron",
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
+  },
   "name": "Slavic rye-farmer thrall",
   "before": "a rye farmer who led his village with pitchforks against the raiders, and lost",
   "personality": "hot-blooded, stubborn, a fighter for his own",
@@ -331,13 +331,13 @@
   "bulge": "none",
   "heritage": "slavic",
   "body_hair": "no",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "wrists bound in front with rope"
+   "bar"
   ],
   "collar": {
    "material": "iron",
-   "chain": "none",
+   "chain": "broken",
    "front": "ring"
   },
   "name": "Slavic copper-pit rioter thrall",
@@ -347,7 +347,7 @@
   "look": "a Slavic face: short spiky platinum hair, a sharp unshaven jaw, freckled fair skin, narrowed ice-green eyes, wide flat cheekbones, a cocky lopsided mouth",
   "body_note": "broad pale fair chest and huge arms, grimy with green copper dust",
   "rags": "a long-sleeved faded grey wool miner's shirt and heavy trousers, both stained green-grey with copper dust, a frayed cloth cap pushed back",
-  "restraints": "a riveted iron band collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, and his wrists bound in front with rough rope",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, and iron manacles at both wrists locked to the two ends of a rigid iron bar, holding the wrists a forearm apart",
   "keepsake": "a verdigris-green copper coin on a cord at his wrist",
   "job_piece": "a short miner's pick",
   "colors": [
@@ -364,7 +364,8 @@
     "#3f8f7a"
    ]
   ],
-  "height_cm": 186
+  "height_cm": 186,
+  "moved_up": "middle"
  },
  {
   "id": "northerner-man/cooking",
@@ -388,10 +389,14 @@
   "moved_from": "Cheerful survivor",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "yoke",
+   "fetters-ball"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
   "persona_word": "hardy toiler",
   "name": "Nordic longhouse cook thrall",
   "before": "the cook of a great longhouse, who fed sixty mouths from one fire every night of the winter",
@@ -400,7 +405,7 @@
   "look": "a Nordic face: a shaved head, a great forked flame-red beard braided at the tips, ruddy fair skin, small pale blue eyes creased with laughter, wide cheekbones, a broad nose",
   "body_note": "huge ruddy fair chest and round belly under thick red chest hair, soot-smudged from the fire",
   "rags": "an open sleeveless oatmeal vest over his bare chest, baggy sackcloth trousers tied with twine, a scorched cook's cloth tucked at the hip, bare feet",
-  "restraints": "a heavy iron chain round his waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a short heavy wooden yoke, no wider than his shoulders, resting across them behind his neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach his chest, and iron fetters at both ankles joined by a short chain, and an iron ball on a chain at his right ankle",
   "keepsake": "a saffron-yellow bead braided into his beard",
   "job_piece": "a cauldron of stew carried by its handle",
   "colors": [
@@ -748,8 +753,9 @@
   "body_hair": "no",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-shoulder",
+   "manacles-chained",
+   "fetters-ball"
   ],
   "collar": {
    "material": "iron",
@@ -763,7 +769,7 @@
   "look": "a Slavic face: a shaved head, a thick drooping copper moustache, pale fair skin, small cold pale-blue eyes, broad high cheekbones, a heavy jaw",
   "body_note": "huge pale fair forearms and a heavy chest under the laced shirt",
   "rags": "a long-sleeved ash-grey wool shirt laced high, heavy sackcloth trousers, foot-wraps",
-  "restraints": "a broad heavy iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's shoulder harness of thick rawhide straps over both shoulders like a short open mantle across over his shirt, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on his breastbone, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain, and an iron ball on a chain at his right ankle",
   "keepsake": "a gold signet ring on his little finger",
   "job_piece": "a heavy pail of water",
   "colors": [
@@ -803,13 +809,12 @@
   "body_hair": "light",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "collar-to-wrists"
   ],
   "collar": {
-   "material": "hide",
+   "material": "iron",
    "chain": "none",
-   "front": "plain"
+   "front": "ring"
   },
   "name": "Slavic chronicle-keeper thrall",
   "before": "the keeper of a prince's chronicles, who wrote down forty years of the realm's wars in a fine hand",
@@ -818,7 +823,7 @@
   "look": "a Slavic face: thinning flaxen hair gone grey at the temples, a full round flaxen beard, ruddy fair skin, kind deep-set grey eyes, broad high cheekbones, a broad soft nose and laugh lines",
   "body_note": "ruddy fair forearms and a broad belly, a light dusting of pale hair on his chest",
   "rags": "an undyed linen shirt and trousers wrapped snug round his broad middle with a long strip of sacking, ink stains on both sleeves",
-  "restraints": "a rough rawhide collar, stitched and tied with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, and iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above his chest",
   "keepsake": "a scarlet ribbon bookmark tied round his wrist",
   "job_piece": "a stack of bound ledgers held against his chest",
   "colors": [

@@ -119,7 +119,11 @@
    "a gladiator's chain harness",
    "iron manacles at the wrists joined by a short chain"
   ],
-  "collar": "iron",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
   "name": "Wolfkin storm-caller thrall",
   "before": "called down storms for a raider fleet and laughed at every captain who crossed him",
   "personality": "cocky, rebellious, hot-tempered",
@@ -165,10 +169,14 @@
   "bulge": "large",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   "wrist-stock",
+   "fetters"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
   "name": "Wolfkin spirit-drummer thrall",
   "before": "drummed for his clan's spirit rites and swore he would drum again on the slavers' graves",
   "personality": "proud, prickly, fiercely unbowed",
@@ -176,7 +184,7 @@
   "look": "a red wolf's broad head, rust-red fur with black-tipped ears, a cream chest, fierce amber eyes, a broad snarling muzzle, short fur over his crown, no head hair",
   "body_note": "a bara furry build: huge furry pecs with a cream chest, broad shoulders, thick rust-red furry arms, a thick solid waist, massive furry thighs, a bushy black-tipped tail",
   "rags": "a faded sackcloth strip wrapped snug round his chest and over one shoulder, snug ragged knee breeches belted tight with a knotted cloth, bare feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round his wrists through two round holes side by side, the hands sticking out on the near side, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a string of blue clay beads round one wrist",
   "job_piece": "a carved wooden spirit charm",
   "colors": [
@@ -511,8 +519,9 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-x",
+   "manacles-chained",
+   "block"
   ],
   "collar": "none",
   "name": "Wolfkin mountain-tracker thrall",
@@ -522,7 +531,7 @@
   "look": "a dark grey wolf's massive broad head, storm-grey fur with a pale ash chest and belly, cold pale-green eyes, a heavy notched muzzle, a wild shaggy mane of black hair growing from his crown fur and spilling over his shoulders",
   "body_note": "a big bear furry build: a broad barrel furry chest with a pale ash chest, a thick round furry belly over solid muscle, heavy furry arms, thick legs, a big bushy dark tail",
   "rags": "a strip of faded dun cloth wrapped snug round his chest, snug ragged grey breeches bound at the calves with cloth strips, bare feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "restraints": "a gladiator's harness of thick rawhide straps crossing his bare chest in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, iron manacles at the wrists joined by a short chain, and a heavy wooden block locked round one ankle",
   "keepsake": "an ochre-yellow bone bead in his mane",
   "job_piece": "a bundle of firewood under one arm",
   "colors": [
@@ -984,23 +993,20 @@
   "temperament": "Menacing",
   "rags_cut": "open",
   "bulge": "none",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "wrists bound in front with rope"
+   "harness-diag",
+   "fetters"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "none",
-   "front": "plain"
-  },
+  "collar": "none",
   "name": "Wolfkin vat-stirrer thrall",
   "before": "stirred the vats for a city poisoner and never tasted what he made",
   "personality": "calm, cruel, patient",
   "expression": "a calm, chilling smile, the fangs showing",
   "look": "a golden wolf's broad handsome head, bright golden-blond fur with a cream chest and belly, cold pale-blue eyes, a long scarred muzzle, a messy swept forelock of pale honey hair growing from his crown fur",
   "body_note": "a hunk furry build: broad furry shoulders, a big firm furry chest with a cream chest, strong furry arms, a trim waist, long strong furry legs, a fluffy golden tail",
-  "rags": "a sleeveless faded ash shirt hanging open over his furry chest, stained with spills, ragged dun trousers belted with a knotted cloth, bare feet",
-  "restraints": "a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and his wrists bound in front with rope",
+  "rags": "a snug, form-fitting undyed sackcloth loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare feet",
+  "restraints": "a single gladiator's strap of heavy iron chain slung diagonally across his bare chest from the left shoulder to the right hip, with a plain iron ring at the shoulder, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a lime-green glass bead in one ear",
   "job_piece": "a long wooden stirring paddle",
   "colors": [
@@ -1017,6 +1023,7 @@
     "#8fbf3a"
    ]
   ],
-  "height_cm": 187
+  "height_cm": 187,
+  "moved_up": "middle"
  }
 ]

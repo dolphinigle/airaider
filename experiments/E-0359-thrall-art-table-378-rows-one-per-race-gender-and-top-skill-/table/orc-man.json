@@ -18,13 +18,14 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
   ],
   "collar": {
-   "material": "hide",
-   "chain": "none",
-   "front": "plain"
+   "material": "iron",
+   "chain": "broken",
+   "front": "ring"
   },
   "name": "Orc arena-champion thrall",
   "before": "fought as a free arena champion for six seasons, until his clan was sold out from under him",
@@ -32,8 +33,8 @@
   "expression": "an angry, defiant glare, the tusks bared",
   "look": "weathered dark olive-green orc skin, long grey-streaked black hair tied in a warrior's tail, a short grey-black beard, furious amber eyes under a heavy brow, two thick chipped tusks, a mature older face",
   "body_note": "broad, heavy dark olive-green chest and arms",
-  "rags": "an open sleeveless vest of faded dun sackcloth over his chest, knee-length grey trousers belted with a knotted cloth, bare feet",
-  "restraints": "a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "rags": "a snug, form-fitting undyed homespun loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare feet",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, a single gladiator's strap of thick rawhide slung diagonally across his bare chest from the left shoulder to the right hip, with a plain iron ring at the shoulder, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a faded purple champion's sash tied round one bicep",
   "job_piece": "a wooden practice sword",
   "colors": [
@@ -169,10 +170,15 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "a heavy chain wound once round the waist"
+   "harness-shoulder",
+   "hide-cuffs-tied",
+   "fetters"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
   "name": "Orc bone-reader thrall",
   "before": "read bones for a raiding warband and named who would fall in each raid",
   "personality": "wild, calm, merciless",
@@ -180,7 +186,7 @@
   "look": "deep pine-green orc skin, a shaved scalp painted with faded white lines, a long black braided beard, pale unblinking grey eyes, two long tusks, a mature face",
   "body_note": "deep pine-green chest and arms",
   "rags": "a faded dun cloth wrapped snug round his chest and belted tight, snug grey breeches, bare feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and a heavy iron chain round his waist like a belt",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's shoulder harness of plain iron links over both shoulders like a short open mantle across his bare chest, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on his breastbone, rough hide cuffs at the wrists tied together with cord, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a hammered copper ring through one ear",
   "job_piece": "a carved spirit charm of bone",
   "colors": [
@@ -504,8 +510,8 @@
   "bulge": "none",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "pillory",
+   "fetters-ball"
   ],
   "collar": "none",
   "name": "Orc frontier-trapper thrall",
@@ -515,7 +521,7 @@
   "look": "weathered khaki-green orc skin, short grey-streaked hair, a grizzled grey beard, tired squinting brown eyes, two yellowed tusks, deep lines, a mature older face",
   "body_note": "thick khaki-green arms and a round belly",
   "rags": "a long-sleeved knee-length tunic of faded grey wool belted with a cloth strip, rough foot wraps",
-  "restraints": "heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on his shoulders, locked round his neck through a wide hole with clear space at his throat and round both wrists through two smaller holes either side of his head, and iron fetters at both ankles joined by a short chain, and an iron ball on a chain at his right ankle",
   "keepsake": "a faded blue knitted cap",
   "job_piece": "a bundle of firewood against one hip",
   "colors": [

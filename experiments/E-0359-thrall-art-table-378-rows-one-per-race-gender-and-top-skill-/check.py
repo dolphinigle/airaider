@@ -108,7 +108,8 @@ for t in want:
                 if col['chain'] == 'broken' and not re.search(r'broken|snapped', rs, re.I): p.append(f'{k}: dealt broken collar chain missing')
                 if col['chain'] == 'hanging' and not re.search(r'chain', rs, re.I): p.append(f'{k}: dealt collar chain missing')
             elif re.search(r'\bcollar\b', rs, re.I): p.append(f'{k}: a collar not in the deal')
-            if re.search(r'\b(throat|neck)\b', rs.replace('clear space at his throat', '').replace('clear space at her throat', ''), re.I) and not re.search(r'neck-to-ankle', rs): p.append(f'{k}: restraints name the throat or neck beyond the clear-space phrase')
+            rs_n = re.sub(r'clear space at (his|her) throat|neck-and-wrist stock|locked round (his|her) neck through a wide hole|behind (his|her) neck', '', rs)  # D-0913: the yoke and the neck-and-wrist stock name the neck
+            if re.search(r'\b(throat|neck)\b', rs_n, re.I) and not re.search(r'neck-to-ankle', rs): p.append(f'{k}: restraints name the throat or neck beyond the clear-space phrase')
         # D-0862: a new character, not the merc on the same slot
         # against every merc of the table, not only the one on this key (E-0359 women's critic: 25 copies of other slots' mercs)
         # distinctive words only: words in more than a fifth of the table's merc looks are the race's formula, not the person

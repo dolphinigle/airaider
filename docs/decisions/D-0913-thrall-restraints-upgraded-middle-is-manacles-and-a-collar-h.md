@@ -35,6 +35,36 @@ The designer, after the t1 sample (2026-11-17), verbatim, in order: "also change
     - t5 locks the wrists inside the stock, through two holes in the plank, uses a rawhide harness, and swaps the flowers for a blue wool arm cord.
     - t6 adds a snug loincloth worn like a jockstrap, with the large-bulge phrase.
 - **Heavy restraints may go up to the maximum** (the designer: "we can do that for heavy restraints too"). A heavy row can stack a harness (iron chain or rawhide), a collar with a broken leash chain, manacles or a wooden stock with the wrists locked inside it, fetters, a ball, and healed whip scars. The image model drops one or two pieces per sheet box when it carries this many, so the writers name each piece in every box.
+- **The heavy redo (the designer's go, 2026-11-17)**, verbatim, in order:
+
+  > t6 looks good. ok before we redo many of the heavy restraint, first tell me restraint list and get ideas. the issues right now are most of them wearing ball chains, which gets old fast.
+
+  > neck also an try one with chain conecting to wrists. canque bad but neck wrist stock can try. torso: harness, both hide and chain are good. belly chain sounds weird. can also vary the harness, some X, some are diagonal only, some covering to bicep/shoulders. dont have brand i think, too fetishy. just have healed whip scars only on some. ok 20% is too high, lets try 16%. dont fix the medium ones, just fix the heavy ones. also for clothing, loincloth on heavy is appropriate too but just very few. can also try for very few to have the restraints (eg harness) outside of shirt. first propose what you are going to redo also make the restraint heavier on male in general
+
+  > like harness on female should be very very few
+
+  > scars on women also a lot fewer
+
+  > ok go ahead
+
+  - **Heavy is about 16% of rows:** 38 men (20%) and 22 women (12%). Ten men move up from middle (Defiant, Menacing, Resentful and Proud first); middle, light and none rows are not redone.
+  - **Each heavy row carries one signature piece,** so the silhouettes vary:
+    - a harness, chain or hide, in three cuts: an X across the chest, one diagonal strap, or a shoulder harness down to arm bands;
+    - a collar chained down to the wrist manacles;
+    - the wrists locked inside a wooden stock, or a neck-and-wrist stock;
+    - a chain wound round the torso pinning the upper arms;
+    - a short ox yoke with the wrists chained to its ends;
+    - wide iron bracers joined by chain;
+    - a rigid iron bar between the wrists.
+  - **Limits on the extras:**
+    - Harness on women: two rows at most.
+    - Cut: the cangue (wooden neck board), the belly chain, and brands ("too fetishy").
+    - Fetters: about 40% of heavy rows. The iron ball: about 10%.
+    - The rest of the legs: a wooden block, a hobble rope, or one ankle cuff with a long broken chain trailing behind.
+    - Collars: on most, about 1 in 6 with a broken leash chain.
+    - Healed whip scars: 10 men and 1 woman.
+    - A snug jockstrap-style loincloth: 4 men. The harness worn over the shirt: 3 men.
+  - `redeal-heavy.py` (seed 9131) makes the deal and writes `redo-heavy.json`. Opus pose writers rewrite those 57 rows' poses, and the three approved tests (t1, t2, t6) stay as drawn.
 - **The word filters only guard what the designer ruled** (the designer: "your sfw filter is too strict"). `check.py` and `spec-check.py` flag "leather" (write hide), blood and fresh wounds (the image model's moderation blocks them, E-0354), youthful words, and arousal on Masochistic rows. Gags, blindfolds, cages, brands, spikes, gloss, whip marks, welts and scars are no longer flagged. SFW means no genitals showing (D-0907).
 
 ## Consequences

@@ -115,8 +115,7 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "an iron ball on a chain at one ankle"
+   "yoke"
   ],
   "collar": "none",
   "name": "European wall-ward mage thrall",
@@ -126,7 +125,7 @@
   "look": "a European face: short thick black hair with a grey streak, a heavy black beard, fair skin, steady dark-grey eyes, a broad high-bridged nose, deep-set eyes",
   "body_note": "big fair-skinned arms and a heavy round belly",
   "rags": "a sleeveless oatmeal shirt wrapped snug round his belly with a broad sacking sash, close-fitting dun breeches, foot-wraps",
-  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "restraints": "a short heavy wooden yoke, no wider than his shoulders, resting across them behind his neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach his chest",
   "keepsake": "a midnight-blue mage's cord tied round one wrist",
   "job_piece": "a cracked focus crystal",
   "colors": [
@@ -165,10 +164,14 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "bar",
+   "block"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
   "name": "European crossroads-shrine brawler thrall",
   "before": "the keeper of a crossroads shrine, who tended its candles and threw thieves off the offerings with his fists",
   "personality": "cocky, rebellious, hates his chains",
@@ -176,7 +179,7 @@
   "look": "a European face: messy dark-brown hair, a thick dark stubble beard, fair skin, fierce green eyes, a broken high-bridged nose, deep-set eyes under heavy brows",
   "body_note": "huge fair-skinned chest and belly bare in the open vest",
   "rags": "an open sleeveless sackcloth vest over his bare chest, loose grey trousers tied with twine, bare feet",
-  "restraints": "iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles at both wrists locked to the two ends of a rigid iron bar, holding the wrists a forearm apart, and a heavy wooden block locked round one ankle",
   "keepsake": "a faded orange silk scarf tied round his bicep",
   "job_piece": "a bundle of dried herbs",
   "colors": [
@@ -214,11 +217,16 @@
   "bulge": "none",
   "heritage": "roman",
   "moved_from": "Defiant",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "torso-chain",
+   "hide-cuffs-tied"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
   "name": "Roman orchard-farmer thrall",
   "before": "a farmer whose family had tended the same hillside orchard for six generations before the raid",
   "personality": "sullen, bitter, brooding",
@@ -226,7 +234,7 @@
   "look": "a Roman face: shaggy black curls to the jaw, a thick black stubble, fair skin, dark brooding eyes under heavy brows, a straight Greek nose, a sullen mouth",
   "body_note": "fair skin of his strong arms and shoulders",
   "rags": "a long-sleeved faded oatmeal tunic to the knee, patched, belted with a sacking strip, rough sandals",
-  "restraints": "iron manacles on both wrists joined by a short chain",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a heavy iron chain wound three times round his upper arms and chest, pinning the upper arms to his sides with the forearms free, its ends locked by a plain iron lock at the front, and rough hide cuffs at the wrists tied together with cord",
   "keepsake": "a pomegranate-red clay bead on a cord",
   "job_piece": "a basket of apples on one hip",
   "colors": [
@@ -243,7 +251,8 @@
     "#a3233a"
    ]
   ],
-  "height_cm": 183
+  "height_cm": 183,
+  "moved_up": "middle"
  },
  {
   "id": "westerner-man/athletics",
@@ -315,14 +324,10 @@
   "moved_from": "Defiant",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "pillory",
+   "fetters"
   ],
-  "collar": {
-   "material": "iron",
-   "chain": "hanging",
-   "front": "plain"
-  },
+  "collar": "none",
   "persona_word": "hardy toiler",
   "name": "European coal-pit hewer thrall",
   "before": "a coal hewer who always took the deepest seam and the longest shift, and sang down there",
@@ -331,7 +336,7 @@
   "look": "a European face: a shaved head, a big bushy dark-brown beard, fair skin, bright eager hazel eyes, a hooked high-bridged nose, a wide gap-toothed grin",
   "body_note": "huge fair-skinned chest and belly streaked with coal dust",
   "rags": "close-fitting dun breeches belted snug, a sleeveless grey undershirt pulled tight over his belly, coal-blackened foot-wraps",
-  "restraints": "a heavy riveted iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on his shoulders, locked round his neck through a wide hole with clear space at his throat and round both wrists through two smaller holes either side of his head, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a canary-yellow ribbon tied round one wrist",
   "job_piece": "a short miner's pick",
   "colors": [
@@ -466,8 +471,9 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "harness-diag",
+   "manacles-chained",
+   "fetters"
   ],
   "collar": {
    "material": "hide",
@@ -481,7 +487,7 @@
   "look": "a European face: close-cropped black hair going iron-grey at the temples, a clean-shaven square jaw, pale fair skin, cold pale-grey eyes, an aquiline high-bridged nose, a thin polite smile",
   "body_note": "massive fair-skinned chest and arms in the snug shirt",
   "rags": "a sleeveless grey linen shirt and close-fitting dun breeches, both altered to fit him exactly, a measuring cord knotted at the hip",
-  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a single gladiator's strap of heavy iron chain slung diagonally across his bare chest from the left shoulder to the right hip, with a plain iron ring at the shoulder, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a scrap of teal brocade from a duchess's gown, tucked in his belt",
   "job_piece": "a bolt of undyed linen",
   "colors": [
@@ -565,14 +571,15 @@
   "rags_cut": "covered",
   "bulge": "none",
   "heritage": "european",
-  "weight": "middle",
+  "weight": "heavy",
   "pieces": [
-   "iron manacles at the wrists joined by a short chain"
+   "torso-chain",
+   "manacles-chained"
   ],
   "collar": {
    "material": "iron",
-   "chain": "none",
-   "front": "plain"
+   "chain": "broken",
+   "front": "ring"
   },
   "name": "European carnival knife-juggler thrall",
   "before": "a carnival juggler who threw knives round volunteers and once, on purpose, did not miss",
@@ -581,7 +588,7 @@
   "look": "a European face: long wild raven-black hair, a rough black beard, pale fair skin, pale ice-grey eyes, a hawkish high-bridged nose, sunken deep-set eyes",
   "body_note": "huge fair-skinned forearms with old faded tattoos",
   "rags": "a long-sleeved motley shirt bleached to oatmeal, loose grey trousers, bare feet",
-  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "restraints": "a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, a heavy iron chain wound three times round his upper arms and chest, pinning the upper arms to his sides with the forearms free, its ends locked by a plain iron lock at the front, and iron manacles at the wrists joined by a short chain",
   "keepsake": "a little brass bell on a cord",
   "job_piece": "a set of wooden juggling clubs",
   "colors": [
@@ -598,7 +605,8 @@
     "#b8923e"
    ]
   ],
-  "height_cm": 186
+  "height_cm": 186,
+  "moved_up": "middle"
  },
  {
   "id": "westerner-man/negotiation",

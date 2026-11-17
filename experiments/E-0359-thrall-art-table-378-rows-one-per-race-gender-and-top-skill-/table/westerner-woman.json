@@ -409,10 +409,15 @@
   "heritage": "roman",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "torso-chain",
+   "manacles-chained",
+   "fetters"
   ],
-  "collar": "none",
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
   "name": "Roman lock-maker thrall",
   "before": "a lock-maker whose locks no thief could open, and who liked to watch them try",
   "personality": "polite, patient, enjoys others' pain",
@@ -420,7 +425,7 @@
   "look": "a Roman face: a straight Greco-Roman nose, cold heavy-lidded grey eyes, high arched brows, a thin cruel smile, ash-brown hair in a sleek high coil, marble-fair skin",
   "body_note": "marble-fair arms and a full figure in the snug wrap",
   "rags": "a long faded grey linen dress wrapped snug to her figure, sleeves rolled, a sacking belt, metal filings on the skirt",
-  "restraints": "iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain wound three times round her upper arms and waist, below the bust, pinning the upper arms to her sides with the forearms free, its ends locked by a plain iron lock at the front, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "keepsake": "a gold-wire ring",
   "job_piece": "a wooden puzzle-lock box",
   "colors": [
@@ -993,8 +998,7 @@
   "heritage": "european",
   "weight": "heavy",
   "pieces": [
-   "iron fetters at both ankles joined by a short chain",
-   "iron manacles at the wrists joined by a short chain"
+   "bracers"
   ],
   "collar": {
    "material": "hide",
@@ -1008,7 +1012,7 @@
   "look": "a European face: a fine high-bridged nose, wide deep-set violet eyes, a dramatic mouth, long rich mahogany-brown hair in big waves, fair skin",
   "body_note": "fair slender forearms",
   "rags": "a long-sleeved faded grey wool dress to the ankle, a sacking sash knotted at the waist",
-  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and wide iron bracers from wrist to mid-forearm on both arms, joined by a short heavy chain",
   "keepsake": "a peacock-blue ribbon from her fair stall tied round her wrist",
   "job_piece": "a small glass flask of oil",
   "colors": [
