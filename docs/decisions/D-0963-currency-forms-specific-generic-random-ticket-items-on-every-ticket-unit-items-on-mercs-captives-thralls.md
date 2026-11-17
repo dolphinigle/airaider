@@ -20,6 +20,10 @@ Then, on my question whether steering a ticket (adding a lean or raising its str
 
 > steering ticket is the chaos orb variant
 
+And then, verbatim:
+
+> pls also record they all have stars (rarities)
+
 Still a brainstorm: no values, drops or sources (D-0962).
 
 ## Decision
@@ -34,6 +38,7 @@ Still a brainstorm: no values, drops or sources (D-0962).
 4. **The items for tickets work on every kind of ticket:** recruit, captive and Material tickets alike.
 5. **The items for units work on mercs, captives and thralls alike.**
 6. **Steering a ticket is a variant of the heavy reroll** (the Chaos Orb, D-0962 item 4). The ticket is rerolled with a steer, such as a lean, rather than having a lean added to its pre-rolled result.
+7. **Every currency item has a star, its rarity**, whatever its kind: unit, ticket or relic items alike (FT-010's rule that the star is the highest a skill is raised to is how it reads on the star-raising items).
 
 ## Consequences
 

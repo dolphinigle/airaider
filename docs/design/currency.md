@@ -13,7 +13,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 7. **Many kinds of item**, multiplied for example one per skill (that skill's XP, that skill's star, and so on).
 
 ## Rules
-1. **An item's rarity is the highest star it can raise a skill to** (FT-010, designer 2026-11-17): a 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
+1. **Every currency item has a star, its rarity** (D-0963), whatever it works on. On a star-raising item the star is the highest it can raise a skill to (FT-010, designer 2026-11-17): a 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
 2. **For now the spine counts about two items a run that raise a skill to 4★** (D-0950); 4★ recruits stay special and most workers aim at 3 to 3.5★ (D-0951).
 3. **Items that raise a merc are always risk-free**, at every rarity, the 4★ raise included (D-0961). Goal 3 holds by their rarity, not by risk.
 4. **The gambling items are their own kinds, used on tickets** before the reveal, maybe on relics (D-0960, D-0961). A ticket keeps its pre-rolled result; gambling on it deletes that result and rolls a new one (D-0960).
