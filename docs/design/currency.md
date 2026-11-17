@@ -16,8 +16,11 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 1. **Every currency item has a star, its rarity** (D-0963), whatever it works on. On a star-raising item the star is the highest it can raise a skill to (FT-010, designer 2026-11-17): a 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
 2. **For now the spine counts about two items a run that raise a skill to 4★** (D-0950); 4★ recruits stay special and most workers aim at 3 to 3.5★ (D-0951).
 3. **Items that raise a merc are always risk-free**, at every rarity, the 4★ raise included (D-0961). Goal 3 holds by their rarity, not by risk.
-4. **The gambling items are their own kinds, used on tickets** before the reveal, maybe on relics (D-0960, D-0961). A ticket keeps its pre-rolled result; gambling on it deletes that result and rolls a new one (D-0960).
+4. **The gambling items are their own kinds, used on unrevealed tickets**, maybe on relics (D-0960, D-0961, D-0964). Using one deletes the ticket's pre-rolled result, if any. That ticket is never pre-rolled again: it rolls when the player opens it, behind a loading screen (D-0964).
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
+6. **Items are used instantly, with no building**, on any target wherever the unit is (D-0964).
+7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
+8. **No item drops anywhere for now** (D-0964). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
 ## Item ideas (brainstorm, D-0962, D-0963: no values, drops or sources yet)
 **Unit items work on mercs, captives and thralls alike; ticket items work on every ticket: recruit, captive and Material** (D-0963).
