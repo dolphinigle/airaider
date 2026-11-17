@@ -97,5 +97,31 @@ Later rounds on the merged tree (the Inn's leans and squad 3 by upgrade, D-0939/
 
 The builder's own E-0367 had its branch 3-5 rungs under its base at week 120 (seeds 1-3); the confirm below includes it.
 
-### 3. Confirm
+### 3. Confirm (fin3 = ec70a11cf; 6 x 120 and seed 1 x 240, both companies, against main 31817ee21)
+
+The merged tree carries the builder's D-0939 / D-0940 (its E-0367: 3-5 rungs under its base at week 120 on seeds 1-3).
+
+| line (6 x 120 unless said) | main, default | this branch, default | main, thrall company | this branch, thrall company |
+|---|---|---|---|---|
+| rungs at 60 / 120 (mean) | 22 / 34 | 19 / 34 | 15 / 28 | 20 / 31 |
+| Morale-walled (mean of seeds) | 17% | 8% | 34% | 15% |
+| at the Morale gate, bands 1-30 / 31-60 / 61-90 / 91-120 | 29 / 37 / 47 / 43% | 20 / 30 / 26 / 25% | 44 / 52 / 76 / 69% | 27 / 38 / 41 / 49% |
+| mean Morale at 60 / 120 (median) | 21 / 37 | 32 / 75 | 16 / 25 | 26 / 70 |
+| hard's shown odds, weeks 41-60 (mean) | 74% | 58% | 80% | 63% |
+| hard's board odds, weeks 41-80 | 67% | 65% | - | 61% |
+| deaths (6 games) | 4 | 3 | 3 | 2 |
+| gold at 60 / 120 (median) | 1,505 / 2,124 | 3,008 / 4,482 | 2,303 / 2,368 | 2,254 / 5,506 |
+| gold held at the band end, weeks of income (wk 91-120) | 1.3 | 1.7 | - | - |
+| the Market's goods, of gold spent (wk 91-120) | 32% | 33% | 30% | 29% |
+| upper Morale goods made at home | 45% | 43% | 34% | 48% |
+| weeks with thralls unhandled (6 games) | 43 | 75 | 285 | 253 |
+| ration weeks out, wood / linen (median a seed) | 13 / 5 | 3 / 2 | 13 / 7 | 1 / 1 |
+| dismissals a run | 12 | 15 | - | 7 |
+| captives won over (6 games) | 1 | 4 | - | 0 |
+| first 4★ prize recruit (rung 36) | weeks 106-118 on 3 of 6 | weeks 114, 119 on 2 of 6 | - | - |
+| stuck or errors | 0 | 0 | 0 | 0 |
+
+Spine reads (default, weeks 91-120): mean merc Lv 11.2, spine 4.8 WP; a production hand works 1.9 WP (39% of the spine); Effectiveness production hands +24%, all workers +34%; the Job skill's mean star 1.5 production, 1.9 all workers. By game, the hand's WP and the rungs go together (`wpmerc.mjs`: the best hands' seeds 4, 1 at 34-35 rungs; seed 3 at 1.8 WP on 30).
+
+Seed 2 (default) ends at 28 rungs with gold -200 at week 120 and 33 dismissals; its board odds read 4% for every card from week 104 while its squads still win (112 of 117). Unchanged by the last two habit fixes; traced in `fighters.ts` (below, if it ran).
 

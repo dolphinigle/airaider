@@ -390,9 +390,13 @@ In order of size. The direction is what the budget suggests. The balancer decide
 
 Smaller: tiers 1 and 2 draw 12% under their budget; early quest pay is under (medium 4.1 at Lv 1); a tier-4 toggle on one worker pays back in 150 weeks; requests are 1-3% of gold; the thrall company is 5 rungs behind at week 120; tier 2's prices are cheap for their place; a thrall's tier-1 dreads cost 80% of a merc's basket.
 
+**E-0368 (2026-11-17) moved:** the draws additive with spending bars and a flat Morale price under a climbing level table (D-0934); every good worth its frame x 1.1 a processing step (D-0935); quest pay 0.035 a level, a smaller stall, boosts 100 g, gold levels 60 g, the building relic 3% a point, hard 3.2 and nightmare 3.5 (D-0943). Still off after its confirm: the upper Morale goods are 43-48% home-made (the stall's stock alone did not move it; next, a markup well above 3 on the upper tiers, then late gold); weeks with thralls unhandled (253 of 720 in the thrall company); no boost bought; late linen on one thrall seed.
+
 ## 6. Targets by system
 
 Each row: what to aim at, today's read and the first lever. Today is E-0362's confirm bench (6 x 120 and seed 1 x 240, the default company unless said). A window with a decision or an experiment beside it has been used on a bench. The others are this guide's starting points. A miss is fine when the record says why.
+
+**E-0368's confirm (6 x 120, default / thrall company; the tables below still show E-0362's reads):** rungs at 60 / 120 19 / 34 and 20 / 31; Morale-walled 8% and 15%; at the gate 20-30% and 27-49%; hard's shown odds in weeks 41-60 58% and 63%; deaths 3 and 2; gold held 1.7 weeks of income at week 120; the Market's goods 33% of gold; upper Morale goods 43% and 48% home-made; thralls unhandled 75 and 253 of 720 weeks; captives won over 4 and 0; the first 4★ prize recruit (rung 36) at weeks 114-119 on 2 of 6 default games.
 
 ### Combat odds
 

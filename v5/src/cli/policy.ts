@@ -863,7 +863,8 @@ function unknownsAct(s: GameState): Act | null {
     if (hire) return { at, cmd: hire.cmd };
     // D-0813: over the manpower limit a room adds nobody: dismiss for a better one or pass (a full house, as a player would)
     const room = fitsMine(s, 'merc') ? roomAct(s) : null;
-    const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
+    // E-0368: never a fighter while fighters are short (seed 2 hired and dismissed 33 Lv 1 fighters in turn, its squad down to 2-3 fit)
+    const short = fighterShort(s), weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x) && !(short && x.battle.length)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // short of fit fighters, a fighter is worth more than any home hand (no squad, no quest gold)
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
     const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + HABITS.jobStarBonus * jobUpgrade(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
