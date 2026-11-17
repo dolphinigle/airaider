@@ -75,7 +75,7 @@ Cut:
 ## Decided by D-0970
 - **Name:** Consumables, in the Inventory. "Currency" is not a player-facing word for them.
 - **The Warehouse's key event:** the week after it first stands, one free consumable (like Market Day). No gift at build.
-- **Rarity:** 4★ is the rarest regular tier; 5★ is Legendary and extremely rare. The 5★ skill raise is the Mirror of Kalandra tier, most games never see one. Each consumable shows a rarity word, Common to Legendary (Claude's words: 1★ Common, 2★ Uncommon, 3★ Rare, 4★ Epic, 5★ Legendary).
+- **Rarity:** 4★ is the rarest regular tier; 5★ is Legendary and extremely rare. The 5★ skill raise is the Mirror of Kalandra tier, most games never see one. Each consumable shows a rarity word. **The star and the rarity are separate (D-0971):** the star is the power, the word is how seldom it drops, set by star and form (a generic raise is far rarer than a specific one of the same star). Claude's proposed words: Common, Uncommon, Rare, Epic, Legendary, Mythic (in the artifact).
 - **Never a chore:** rare and valuable enough that using one is a moment.
 - **Sources:** hard and nightmare quests, the request board, Prestige tier rewards, events, the staffed Market.
 - **UI:** any plain screen (prototype). Images later with OpenAI once the list is full; placeholders or a few Batch sheets of 9 tiles until then.
