@@ -6,6 +6,12 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## The quest rework, the new goods and D-0996: BUILT on branch `code/quests`, waiting for the coordinator's merge, then the balancer (2026-11-18)
+
+- **Built (D-0997, Claude's readings; E-0370 the bench):** the three new goods ported from the goods page (bombs at the Workshop, poison at the Alchemy Lab, magic scrolls at the Laboratory, now tier 3; the Mine's Blasting, the Laboratory's three toggles, the Torture Chamber's Venom); the War Room's board ladder (three easy, Medium Quests, tier 2, Hard Quests at tier 2, the nightmare), easy cards of two; the Arsenal (staffless, unlocks for gold and goods, E divides the items' goods); battle items packed per merc on the quest board, their upkeep drawn from the week's stock, greyed when short; every item's effect in the fight; the nightmare's four elite mods and their softeners; pay and enemy budgets re-set for the pack; consumable values, hard and nightmare drops, the 13 rarity colours on frames, stars and Unknowns (text UI: the word). Text UI: the board's Pack lines and `it<n>k<k>`; GUI: the item picker under each squad slot, the Arsenal card. The auto-player builds the Arsenal, unlocks items, packs by the shown odds and skips what the stock cannot cover.
+- **For the balancer (D-0997 Consequences):** items need T3 goods while the medium card opens early (few packs before week 60-100); the right pack lifts odds 10-15 points, short of the targets' 10% -> 85%.
+- **Not built:** the death spiral (FT-009), threat quests and event rewards (FT-013), the attack item's second bar on the fight stage, the auto-player buying item goods at the Market.
+
 ## The Inventory layer: BUILT on branch `code/inventory`, waiting for merge and the designer's playtest (2026-11-18)
 
 - **D-0976** (designer): the Warehouse and every approved consumable; for now consumables come only from the Prestige ladder, its gold and goods rungs replaced, placed by rarity. **D-0994** (Claude): a small rung draws by rarity weight, the reachable tiers rising with the rung (Legendary from rung 30). **D-0995** (Claude): the build's readings.
