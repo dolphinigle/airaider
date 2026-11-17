@@ -1,0 +1,118 @@
+A. goods by tier: value, and each recipe (inputs + own work = cost; added per WP of work = (value - inputs) / own work)
+T	good	frame	value	recipe @ source	inputs	share	own	cost	added/WP	flag	uses
+1	flax	1	1	gathered @ Farm	0	1	1	1	1		-> rope, -> parchment, -> linen
+1	herbs	1	1	gathered @ Hunter's Lodge	0	1	1	1	1		Medicine T1, Keep T1, -> salve, -> potion, -> roast, -> tea
+1	linen	1	1	flax @ Tailor	0.5	0.5	0.5	1	1	FLOOR, inputs x0.5	Clothing T1, Keep T1, Museum toggle, Guild Hall toggle, Market toggle, -> basic clothes, -> fine clothes, -> bandages
+1	vegetables	1	1	gathered @ Farm	0	1	1	1	1		Food T1, Keep T1, Zoo toggle, -> milk, -> wool, -> meat, -> hides, -> meal
+1	water	1	1	gathered @ Work Yard	0	1	1	1	1		Drink T1, Keep T1, Garden toggle, Farm toggle, Alchemy Lab toggle, -> gruel, -> frost essence
+1	wood	1	1	gathered @ Work Yard	0	1	1	1	1		Hygiene T1, Keep T3, Discipline T1, Kitchen toggle, Inn toggle, -> woodenware, -> planks, -> iron, build cost T1, build cost T2
+2	bandages	2	2	linen @ Tailor	1	1	1	2	1		Medicine T2, Keep T2, Colosseum toggle, -> medicines
+2	basic clothes	2	2	linen @ Tailor	1	1	1	2	1		Clothing T2, Keep T2
+2	basic clothes	2	2	leather @ Tailor	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Clothing T2, Keep T2
+2	boots	2	2	leather+rope @ Tailor	1.5	0.38	0.5	2	1	FLOOR, inputs x0.38	Clothing T2, Keep T3, Work Yard toggle
+2	coal	2	2	gathered @ Mine	0	1	2	2	1		Hygiene T2, Alchemy Lab toggle, -> iron, -> steel, -> glassware, -> ink
+2	fish	2	2	gathered @ Hunter's Lodge	0	1	2	2	1		Food T2, -> oil, -> meal
+2	flowers	2	2	gathered @ Farm	0	1	2	2	1		-> honey, -> oil, -> soap, -> dye, -> fragrance
+2	fruit	2	2	gathered @ Farm	0	1	2	2	1		Food T2, -> juice, -> wine
+2	games	2	2	planks @ Workshop	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Entertainment T2, Keep T4, Salon toggle
+2	grain	2	2	gathered @ Farm	0	1	2	2	1		-> milk, -> wool, -> meat, -> hides, -> bread, -> beer, -> gruel
+2	gruel	2	2	grain+water @ Kitchen	1.5	0.5	0.5	2	1	FLOOR, inputs x0.5	Keep T2, Pasture toggle
+2	gruel	2	2	mushrooms+water @ Kitchen	1.5	0.5	0.5	2	1	FLOOR, inputs x0.5	Keep T2, Pasture toggle
+2	hides	2	2	vegetables @ Pasture	1	1	1	2	1		-> parchment, -> leather
+2	hides	2	2	grain @ Pasture	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	-> parchment, -> leather
+2	hides	2	2	gathered @ Hunter's Lodge	0	1	2	2	1		-> parchment, -> leather
+2	juice	2	2	fruit @ Kitchen	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Drink T2, Keep T3, -> liqueur, -> tea
+2	leather	2	2	hides @ Tailor	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Clothing T2, Discipline T2, -> basic clothes, -> boots, -> gloves, -> belts and clasps, -> fine clothes, -> fine boots
+2	milk	2	2	vegetables @ Pasture	1	1	1	2	1		Drink T2, -> cheese
+2	milk	2	2	grain @ Pasture	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Drink T2, -> cheese
+2	mushrooms	2	2	gathered @ Hunter's Lodge	0	1	2	2	1		Food T2, -> dye, -> meal, -> roast, -> beer, -> gruel
+2	oil	2	2	flowers @ Alchemy Lab	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Hygiene T2, Library toggle, Armory toggle, Mine toggle, -> soap, -> salve, -> ink, -> spirit essence
+2	oil	2	2	fish @ Alchemy Lab	1.5	0.75	0.5	2	1	FLOOR, inputs x0.75	Hygiene T2, Library toggle, Armory toggle, Mine toggle, -> soap, -> salve, -> ink, -> spirit essence
+2	planks	2	2	wood @ Workshop	1	1	1	2	1		Medicine T2, -> practice weapons, -> games, -> iron tools, -> steel tools, build cost T3
+2	rope	2	2	flax @ Workshop	1	1	1	2	1		Discipline T2, Hunter's Lodge toggle, Work Yard toggle, Training Pit toggle, -> practice weapons, -> boots, -> belts and clasps, -> cages
+2	salve	2	2	herbs+oil @ Alchemy Lab	1.5	0.5	0.5	2	1	FLOOR, inputs x0.5	Medicine T2, -> medicines
+2	soap	2	2	oil+flowers @ Alchemy Lab	1.5	0.38	0.5	2	1	FLOOR, inputs x0.38	Hygiene T2, Keep T2, Armory toggle, Museum toggle, Tailor toggle
+2	stone	2	2	gathered @ Mine	0	1	2	2	1		Discipline T2, Smithy toggle, -> salt, -> fire essence, build cost T3
+2	woodenware	2	2	wood @ Workshop	1	1	1	2	1		Drink T2, Keep T3
+3	beer	4	4	grain+pottery @ Kitchen	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Drink T3, Keep T4, Guild Hall toggle, Inn toggle, -> spirits
+3	beer	4	4	mushrooms+pottery @ Kitchen	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Drink T3, Keep T4, Guild Hall toggle, Inn toggle, -> spirits
+3	belts and clasps	4	4	leather+iron+rope @ Tailor	3.5	0.44	0.5	4	1	FLOOR, inputs x0.44	Clothing T3, Armory toggle, -> fine boots
+3	bread	4	4	grain+salt @ Kitchen	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Food T3, Keep T3, -> feast, -> sweets
+3	cages	4	4	iron+rope @ Smithy	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Discipline T3, Hunter's Lodge toggle, Training Pit toggle, -> beasts
+3	cheese	4	4	milk+salt @ Kitchen	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Food T3, Keep T4, -> feast, -> sweets
+3	clay	4	4	gathered @ Work Yard	0	1	4	4	1		-> pottery, build cost T4
+3	cloak	4	4	wool @ Tailor	3.5	0.88	0.5	4	1	FLOOR, inputs x0.88	Clothing T3, Keep T4
+3	fertilizer	4	4	gathered @ Pasture	0	1	4	4	1		Garden toggle, Farm toggle, -> strong fertilizer
+3	glassware	4	4	sand+coal @ Smithy	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Drink T4, Museum toggle, Alchemy Lab toggle, Market toggle, -> potion, -> fragrance, -> lightning essence
+3	gloves	4	4	leather+wool @ Tailor	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Clothing T3, Hunter's Lodge toggle, Smithy toggle
+3	honey	4	4	flowers @ Pasture	2	1	2	4	1		-> liqueur, -> sweets, -> tea
+3	iron	4	4	iron ore+wood @ Smithy	3.5	0.7	0.5	4	1	FLOOR, inputs x0.7	-> belts and clasps, -> steel, -> iron tools, -> cages, -> lightning essence, build cost T4
+3	iron	4	4	iron ore+coal @ Smithy	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	-> belts and clasps, -> steel, -> iron tools, -> cages, -> lightning essence, build cost T4
+3	iron ore	4	4	gathered @ Mine	0	1	4	4	1		-> iron
+3	iron tools	4	4	iron+planks @ Smithy	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Medicine T3, Discipline T3, Mine toggle, Workshop toggle, Kitchen toggle, Market toggle
+3	meal	4	4	vegetables+meat+fish @ Kitchen	3.5	0.5	0.5	4	1	FLOOR, inputs x0.5	Food T3, Keep T4, -> feast
+3	meal	4	4	vegetables+mushrooms+fish @ Kitchen	3.5	0.7	0.5	4	1	FLOOR, inputs x0.7	Food T3, Keep T4, -> feast
+3	meal	4	4	vegetables+meat+mushrooms @ Kitchen	3.5	0.5	0.5	4	1	FLOOR, inputs x0.5	Food T3, Keep T4, -> feast
+3	meat	4	4	vegetables @ Pasture	1	1	3	4	1		Discipline T3, Zoo toggle, -> beasts, -> meal, -> roast
+3	meat	4	4	grain @ Pasture	2	1	2	4	1		Discipline T3, Zoo toggle, -> beasts, -> meal, -> roast
+3	meat	4	4	gathered @ Hunter's Lodge	0	1	4	4	1		Discipline T3, Zoo toggle, -> beasts, -> meal, -> roast
+3	parchment	4	4	hides @ Workshop	2	1	2	4	1		Entertainment T3, Library toggle, Workshop toggle, Tailor toggle, Training Ground toggle
+3	parchment	4	4	flax @ Workshop	1	1	3	4	1		Entertainment T3, Library toggle, Workshop toggle, Tailor toggle, Training Ground toggle
+3	potion	4	4	herbs+spirits+glassware @ Alchemy Lab	3.5	0.39	0.5	4	1	FLOOR, inputs x0.39	Medicine T3, Keep T4, -> frost essence
+3	pottery	4	4	clay @ Workshop	3.5	0.88	0.5	4	1	FLOOR, inputs x0.88	Hygiene T3, -> beer, -> wine
+3	practice weapons	4	4	planks+rope @ Workshop	3.5	0.88	0.5	4	1	FLOOR, inputs x0.88	Discipline T3, Colosseum toggle, Training Ground toggle
+3	salt	4	4	stone @ Workshop	2	1	2	4	1		Hygiene T3, Pasture toggle, -> dye, -> roast, -> bread, -> cheese
+3	sand	4	4	gathered @ Work Yard	0	1	4	4	1		-> glassware
+3	spirits	4	4	beer @ Alchemy Lab	3.5	0.88	0.5	4	1	FLOOR, inputs x0.88	Medicine T3, -> potion, -> fragrance, -> medicines, -> liqueur, -> fire essence
+3	spirits	4	4	wine @ Alchemy Lab	3.5	0.88	0.5	4	1	FLOOR, inputs x0.88	Medicine T3, -> potion, -> fragrance, -> medicines, -> liqueur, -> fire essence
+3	steel	4	4	iron+coal @ Smithy	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	-> steel tools
+3	steel tools	4	4	steel+planks @ Smithy	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Medicine T4, Discipline T4, Mine toggle, Workshop toggle, Tailor toggle, Training Ground toggle
+3	tea	4	4	herbs+juice @ Kitchen	3	1	1	4	1		Drink T3
+3	tea	4	4	herbs+honey @ Kitchen	3.5	0.7	0.5	4	1	FLOOR, inputs x0.7	Drink T3
+3	wine	4	4	fruit+pottery @ Kitchen	3.5	0.58	0.5	4	1	FLOOR, inputs x0.58	Drink T3, Salon toggle, -> spirits
+3	wool	4	4	vegetables @ Pasture	1	1	3	4	1		Hygiene T3, -> cloak, -> gloves, -> fine clothes
+3	wool	4	4	grain @ Pasture	2	1	2	4	1		Hygiene T3, -> cloak, -> gloves, -> fine clothes
+4	beasts	8	8	cages+meat @ Pasture	7.5	0.94	0.5	8	1	FLOOR, inputs x0.94	Discipline T4, Colosseum toggle, Zoo toggle, Training Pit toggle, -> dark essence
+4	dark essence	8	8	beasts+ink @ Laboratory	7.5	0.47	0.5	8	1	FLOOR, inputs x0.47	Discipline T4
+4	dye	8	8	flowers+salt @ Alchemy Lab	6	1	2	8	1		Hygiene T4, -> fine clothes, -> fine boots, -> jewelry, -> sweets
+4	dye	8	8	mushrooms+salt @ Alchemy Lab	6	1	2	8	1		Hygiene T4, -> fine clothes, -> fine boots, -> jewelry, -> sweets
+4	feast	8	8	meal+bread+cheese @ Kitchen	7.5	0.63	0.5	8	1	FLOOR, inputs x0.63	Food T4, Inn toggle
+4	fine boots	8	8	leather+belts and clasps+dye @ Tailor	7.5	0.54	0.5	8	1	FLOOR, inputs x0.54	Clothing T4, Work Yard toggle
+4	fine clothes	8	8	linen+dye+gems+leather @ Tailor	7.5	0.39	0.5	8	1	FLOOR, inputs x0.39	Clothing T4
+4	fine clothes	8	8	wool+dye+gems @ Tailor	7.5	0.38	0.5	8	1	FLOOR, inputs x0.38	Clothing T4
+4	fire essence	8	8	spirits+stone @ Laboratory	6	1	2	8	1		Hygiene T4, Smithy toggle
+4	fragrance	8	8	flowers+spirits+glassware @ Alchemy Lab	7.5	0.75	0.5	8	1	FLOOR, inputs x0.75	Hygiene T4, Salon toggle
+4	frost essence	8	8	potion+water @ Laboratory	5	1	3	8	1		Drink T4, Kitchen toggle
+4	gems	8	8	gathered @ Mine	0	1	8	8	1		-> fine clothes, -> jewelry
+4	ink	8	8	coal+oil @ Alchemy Lab	4	1	4	8	1		Entertainment T4, Library toggle, -> dark essence
+4	jewelry	8	8	gems+dye @ Smithy	7.5	0.47	0.5	8	1	FLOOR, inputs x0.47	Clothing T4
+4	lightning essence	8	8	iron+glassware @ Laboratory	7.5	0.94	0.5	8	1	FLOOR, inputs x0.94	Entertainment T4, -> strong fertilizer
+4	liqueur	8	8	spirits+juice+honey @ Alchemy Lab	7.5	0.75	0.5	8	1	FLOOR, inputs x0.75	Drink T4
+4	medicines	8	8	bandages+salve+spirits @ Alchemy Lab	7.5	0.94	0.5	8	1	FLOOR, inputs x0.94	Medicine T4
+4	roast	8	8	meat+salt+herbs+mushrooms @ Kitchen	7.5	0.68	0.5	8	1	FLOOR, inputs x0.68	Food T4, Discipline T4
+4	spirit essence	8	8	sweets+oil @ Shrine	7.5	0.75	0.5	8	1	FLOOR, inputs x0.75	Medicine T4, Pasture toggle
+4	strong fertilizer	8	8	lightning essence+fertilizer @ Laboratory	7.5	0.63	0.5	8	1	FLOOR, inputs x0.63	Garden toggle, Farm toggle
+4	sweets	8	8	honey+bread+cheese+dye @ Kitchen	7.5	0.38	0.5	8	1	FLOOR, inputs x0.38	Food T4, Guild Hall toggle, -> spirit essence
+
+B. the moved goods: what opens them and what one tile adds (a skill-4 worker is about 2 WP a week; a tile takes at most 1)
+salt @ Workshop	T3	4 / 200 / 6	9 / 650 / 18	1	26
+meat @ Pasture	T3	4 / 200 / 6	9 / 650 / 18	1	26
+meat @ Hunter's Lodge	T3	4 / 200 / 6 + 3 meat	9 / 650 / 18	1	38
+parchment @ Workshop	T3	4 / 200 / 6	9 / 650 / 18	1	26
+mushrooms @ Hunter's Lodge	T2	2 / 60 / 1.5 + 3 mushrooms	3 / 150 / 3	1	13.5
+clay @ Work Yard	T3	4 / 200 / 6 + 3 clay	9 / 650 / 18	1	38
+fish @ Hunter's Lodge	T2	2 / 60 / 1.5 + 3 fish	3 / 150 / 3	1	13.5
+iron ore @ Mine	T3	4 / 200 / 6 + 3 iron ore	9 / 650 / 18	1	38
+pottery @ Workshop	T3	4 / 200 / 6	9 / 650 / 18	0	-
+wool @ Pasture	T3	4 / 200 / 6	9 / 650 / 18	1	26
+bread @ Kitchen	T3	4 / 200 / 6	9 / 650 / 18	-4	-6.5
+cheese @ Kitchen	T3	4 / 200 / 6	9 / 650 / 18	-4	-6.5
+roast @ Kitchen	T4	6 / 600 / 18	19 / 2250 / 66	-6	-13
+gloves @ Tailor	T3	4 / 200 / 6	9 / 650 / 18	-4	-6.5
+fragrance @ Alchemy Lab	T4	6 / 600 / 18	19 / 2250 / 66	-4	-19.5
+
+C. tier means of goodValue (all goods; the consumed need/dread item goods) against itemWp [ 1, 1.5, 3.5, 7 ]
+T1: frame 1 · mean value of its 6 goods 1 · of its consumed item goods 1 · itemWp 1 · at the floor on every recipe (1): linen
+T2: frame 2 · mean value of its 22 goods 2 · of its consumed item goods 2 · itemWp 1.5 · at the floor on every recipe (8): games, leather, boots, oil, soap, salve, juice, gruel
+T3: frame 4 · mean value of its 28 goods 4 · of its consumed item goods 3.67 · itemWp 3.5 · at the floor on every recipe (18): practice weapons, pottery, cloak, gloves, belts and clasps, iron, steel, iron tools, steel tools, glassware, cages, spirits, potion, meal, bread, cheese, beer, wine
+T4: frame 8 · mean value of its 19 goods 8 · of its consumed item goods 6.92 · itemWp 7 · at the floor on every recipe (14): beasts, fine clothes, fine boots, jewelry, fragrance, medicines, liqueur, feast, roast, sweets, spirit essence, lightning essence, dark essence, strong fertilizer

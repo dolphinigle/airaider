@@ -77,6 +77,7 @@ interface WeekSeen {
   size: number;            // BT-003: the board's squad size that week
   odds: Partial<Record<Difficulty, { win: number; downs: number }>>; // BT-003: the shown odds of each card for the squad a player would send, when the week began
   world: { med: number; band: number } | null; // D-0521 (E-0177): the board's medium level (the world level) and the board squad's fighting level, when the week began
+  homeMorale: number; boughtMorale: number; // E-0363 (D-0916): the upper Morale goods (tier-2+ need and dread items) made at home and bought at the Market this week, in WP
   homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
   forge: ForgeSeen[];      // D-0427, BT-010: each relic forged this week
   forged: number;          // relics forged so far (cumulative), the gold spent on forging so far, relics placed so far (tally place)
@@ -175,6 +176,8 @@ interface RationsSeen { food: number; drink: number; winterLeft: number; out: Re
 interface SeedRun { unlocks: { beds: number | null; forge: number | null; equip: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
 const wpOf = goodValue; // D-0800: goods in WP at the one value the engine prices them at
+/** E-0363 (D-0916): the goods the Morale and dread tiers above tier 1 draw (the upper Morale goods: made at home or bought). */
+const MORALE_GOODS = new Set([...NEEDS, 'Keep', 'Discipline'].flatMap(n => needItems(n).filter(i => i.tier >= 2).flatMap(i => i.goods)));
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
 const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -248,7 +251,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
   let woundedGoer = false;
   const unlocks: SeedRun['unlocks'] = { beds: null, forge: null, equip: null }; // E-0353: the week each unlock was first open (D-0799 beds and equipped slot; D-0802 the Forge built)
-  let spend: Record<string, number> = {}, tix: WeekSeen['tix'] = [0, 0, 0, 0], injuries = 0;
+  let spend: Record<string, number> = {}, tix: WeekSeen['tix'] = [0, 0, 0, 0], injuries = 0, boughtMorale = 0;
   const waresSeen = new Set<string>();
   const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
@@ -270,6 +273,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     // E-0353: the gold a non-resolving step spent, by what spent it; a ticket bought; injuries; the stall's Unknowns as they show
     if (r.state.history.length === s.history.length && r.state.gold < s.gold) spend[cat] = (spend[cat] ?? 0) + s.gold - r.state.gold;
     if (bw?.ticket && r.events.some(e => e.t === 'market')) tix[bw.premium ? 3 : 2]++;
+    if (bw && !bw.ticket && bw.good && MORALE_GOODS.has(bw.good) && r.state.gold < s.gold) boughtMorale += ((r.state.stock[bw.good] ?? 0) - (s.stock[bw.good] ?? 0)) * wpOf(bw.good); // E-0363
     for (const e of r.events) if (e.t === 'injury' && !e.healed && e.short == null) injuries++;
     for (const w of r.state.quest.market) if (w.ticket && !waresSeen.has(w.id)) { waresSeen.add(w.id); tix[w.premium ? 1 : 0]++; }
     // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
@@ -354,6 +358,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const fightersWalled = fighters.length ? walled.filter(m => m.battle.length).length / fighters.length : 0;
       const requests = log.contracts?.gold ?? 0;
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
+      const homeMorale = Object.entries(s.base.made).reduce((a, [, m]) => a + Object.entries(m).reduce((b, [g, n]) => b + (MORALE_GOODS.has(g) ? n * wpOf(g) : 0), 0), 0); // E-0363
       placed += log.tally.place ?? 0;
       pens.upgraded += log.tally.enthrall ?? 0;
       pens.wonOver += log.tally.winOver ?? 0; // D-0857
@@ -392,8 +397,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const decayWp = Object.entries(dec?.goods ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const last8 = [...seen.slice(-7).map(x => x.goldIn), goldIn];
       seen.push({ man: manSeen(s), spend, incomeAvg: last8.reduce((a, x) => a + x, 0) / last8.length, tix, mkt: !s.base.buildings.Market ? 0 : (s.base.output.Market ?? 0) > 0 ? 2 : 1, roles, top, decayGold: dec?.gold ?? 0, decayWp, vaults: decayLevels(s), injuries,
-        gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
-      checks = []; passed = 0; odds = {}; world = null; forges = []; spend = {}; tix = [0, 0, 0, 0]; injuries = 0;
+        gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, homeMorale, boughtMorale, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      checks = []; passed = 0; odds = {}; world = null; forges = []; spend = {}; tix = [0, 0, 0, 0]; injuries = 0; boughtMorale = 0;
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
@@ -721,7 +726,7 @@ function dumpRuns(runs: SeedRun[], file: string): void {
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
-      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, /* E-0357 */ va: w.vaults, inj: w.injuries,
+      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, hm: Math.round(w.homeMorale * 100) / 100, bm: Math.round(w.boughtMorale * 100) / 100, /* E-0357, E-0363 */ va: w.vaults, inj: w.injuries,
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, mp: [w.man.used, w.man.limit, +w.man.full, +w.man.blocked, w.man.thralls, w.man.masters], /* E-0355 */ gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
   }))));
 }
