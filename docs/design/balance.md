@@ -63,6 +63,7 @@ Smaller, for the coordinator: the bench should print two spine reads so no pass 
 | A runaway income source is a bug | One avenue out-earning the rest by a growing factor is fixed at the source. |
 | Pressure scales with size | The manpower soft cap, wages and baskets that rise with level, the world level that follows the rungs. |
 | Everything owned has a recurring cost | Wages, baskets, a toggle's input, Prestige held by every research and upgrade. A thing with no upkeep is suspect. |
+| Each good a citizen uses is its own upkeep | Each item a unit gets draws its own tier's X; turning one on never lowers another (D-0927, D-0928) |
 
 **The hard rules.** These few are not the balancer's to bend. Everything else on this page is a guideline.
 

@@ -13,7 +13,7 @@ import { BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPc
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, workerWp } from '../engine/base';
-import { goodValue, isDread, itemDrawShare, needItems } from '../engine/base/tree';
+import { goodValue, isDread, isProduction, itemDrawShare, needItems } from '../engine/base/tree';
 import { freeCells, freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
@@ -113,6 +113,9 @@ interface WeekSeen {
   decayWp: number;
   vaults: number;
   injuries: number;        // injuries taken this week (a heal short of its fee is none)
+  // E-0365 (balance.md s5 "Reading the bench by the spine"): production hands (worker places in production buildings), their work and the
+  // Effectiveness they stand in (summed over hands, building eff - 1), every worker's Effectiveness the same way, and the mean merc level
+  spine: { ph: number; pw: number; pe: number; wh: number; we: number; lv: number };
 }
 type Role = 'home' | 'quest' | 'idle';
 const ROLES: Role[] = ['home', 'quest', 'idle'];
@@ -386,6 +389,13 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       for (const [b, st] of Object.entries(s.base.buildings)) st.jobs.forEach((j, k) => { if (JOBS[b]?.[k]?.kind === 'worker') for (const id of j.workers) workers.set(id, [b, k]); });
       const roles = Object.fromEntries(ROLES.map(k => [k, [0, 0, 0, 0]])) as WeekSeen['roles'];
       let top: WeekSeen['top'] = null;
+      const spineSeen = { ph: 0, pw: 0, pe: 0, wh: 0, we: 0, lv: s.roster.mercs.length ? log.levelSum / s.roster.mercs.length : 0 };
+      for (const [b, st] of Object.entries(s.base.buildings)) {
+        const wk = s.base.wp[b], n = st.jobs.reduce((a, j, k) => a + (JOBS[b]?.[k]?.kind === 'worker' ? j.workers.length : 0), 0);
+        if (!wk || !n) continue;
+        spineSeen.wh += n; spineSeen.we += n * (wk.eff - 1);
+        if (isProduction(b)) { spineSeen.ph += n; spineSeen.pw += wk.work; spineSeen.pe += n * (wk.eff - 1); }
+      }
       for (const m of s.roster.mercs) {
         const role: Role = units.went[m.id] === log.week ? 'quest' : workers.has(m.id) ? 'home' : 'idle', [bwp, bpts] = basketOf(s, m), row = roles[role];
         row[0] += bwp; row[1] += bpts; row[2]++; row[3] += wage(m);
@@ -396,7 +406,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const dec = s.report?.decay; if (dec?.gold) spend.decay = dec.gold;
       const decayWp = Object.entries(dec?.goods ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const last8 = [...seen.slice(-7).map(x => x.goldIn), goldIn];
-      seen.push({ man: manSeen(s), spend, incomeAvg: last8.reduce((a, x) => a + x, 0) / last8.length, tix, mkt: !s.base.buildings.Market ? 0 : (s.base.output.Market ?? 0) > 0 ? 2 : 1, roles, top, decayGold: dec?.gold ?? 0, decayWp, vaults: decayLevels(s), injuries,
+      seen.push({ spine: spineSeen, man: manSeen(s), spend, incomeAvg: last8.reduce((a, x) => a + x, 0) / last8.length, tix, mkt: !s.base.buildings.Market ? 0 : (s.base.output.Market ?? 0) > 0 ? 2 : 1, roles, top, decayGold: dec?.gold ?? 0, decayWp, vaults: decayLevels(s), injuries,
         gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, homeMorale, boughtMorale, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; world = null; forges = []; spend = {}; tix = [0, 0, 0, 0]; injuries = 0; boughtMorale = 0;
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
@@ -726,10 +736,14 @@ function dumpRuns(runs: SeedRun[], file: string): void {
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
-      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, hm: Math.round(w.homeMorale * 100) / 100, bm: Math.round(w.boughtMorale * 100) / 100, /* E-0357, E-0363 */ va: w.vaults, inj: w.injuries,
+      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, hm: Math.round(w.homeMorale * 100) / 100, bm: Math.round(w.boughtMorale * 100) / 100, /* E-0357, E-0363 */ va: w.vaults, inj: w.injuries, sr: w.spine, /* E-0365 */
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, mp: [w.man.used, w.man.limit, +w.man.full, +w.man.blocked, w.man.thralls, w.man.masters], /* E-0355 */ gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
   }))));
 }
+
+/** E-0364's spine by merc level (balance.md section 5, Lv 1 to 20), read at a fractional level by straight lines. */
+const SPINE = [1.10, 1.49, 1.49, 1.87, 2.25, 2.64, 2.64, 3.03, 3.41, 4.31, 4.75, 4.75, 4.75, 4.75, 5.32, 5.32, 5.81, 5.81, 6.23, 6.23];
+function spineAt(lv: number): number { const l = Math.min(20, Math.max(1, lv)), i = Math.floor(l) - 1, f = l - Math.floor(l); return SPINE[i]! + (i < 19 ? f * (SPINE[i + 1]! - SPINE[i]!) : 0); }
 
 /**
  * E-0353 (D-0800 points 4 to 6), D-0927 (each item its own X): the Morale cost curve from the data and P alone: one merc with every item
@@ -797,6 +811,13 @@ function econTable(runs: SeedRun[], weeks: number): string {
     const tops = x.map(w => w.top).filter((t): t is [number, number] => !!t), tw = median(tops.map(t => t[0])), tg = median(tops.map(t => t[1]));
     const raw = x.reduce((a, w) => a + w.rawWp, 0), un = x.reduce((a, w) => a + w.unusedWp, 0), gu = x.reduce((a, w) => a + w.gateUnused, 0);
     out.push(`${lab(bd)} ${ROLES.map(k => { const nn = Math.max(1, sum(k, 2)); return `${k} ${r1(sum(k, 0) / nn)} WP ${Math.round(sum(k, 1) / nn)} pts ${Math.round(sum(k, 3) / nn)} g (${pct(sum(k, 2) / Math.max(1, mercs))})`; }).join(' · ')} · top worker ${r1(tw)} WP ${Math.round(tg)} g (net of T4 basket ${r1(tw - tg / P.base.wpToGold - t4)}) · unused ${pct(un / Math.max(1e-9, raw))} (gate ${pct(gu / Math.max(1e-9, raw))})`);
+  }
+  // E-0365: the guide's two spine reads (balance.md s5): a production hand's work against the spine at the mean merc level, and the
+  // Effectiveness production hands and all workers stand in (the spine holds +10 / +25 / +40 / +50% by level band)
+  out.push('spine reads: mean merc level, the spine there (WP), a production hand\'s work (WP; of the spine) · Effectiveness production hands / all workers stand in');
+  for (const bd of bands) {
+    const x = ws(bd), t = (k: keyof WeekSeen['spine']): number => x.reduce((a, w) => a + (w.spine?.[k] ?? 0), 0), lv = t('lv') / Math.max(1, x.length), sp = spineAt(lv), pw = t('pw') / Math.max(1, t('ph'));
+    out.push(`${lab(bd)} Lv ${r1(lv)} · spine ${r1(sp)} · production hand ${r1(pw)} WP (${pct(pw / sp)}) · Effectiveness +${pct(t('pe') / Math.max(1, t('ph')))} / +${pct(t('we') / Math.max(1, t('wh')))}`);
   }
   out.push('the Market: Unknowns seen and bought (plain, premium) over all seed-weeks; weeks with a Market, with a Trader at work · deaths and injuries per 100 weeks · Morale-walled share');
   for (const bd of bands) {
