@@ -222,7 +222,8 @@ code { font-family: var(--mono); font-size: 13px; }
   <ul class="rules">
     <li class="des"><b>Items per quest:</b> medium asks for one battle item, hard for two, the nightmare for three and a good merc combination (the designer's notes and starting idea).</li>
     <li class="pro"><b>The upgrades are the War Room's,</b> as Hard Quests and Nightmare Quests are today (D-0804). The "later" step between Upgrade 1 and 2 is a War Room tier step, not a click. The stage prices and timing are the balancer's.</li>
-    <li class="pro"><b>One easy quest stays on the board at every stage.</b> It is the fallback for a company that fell behind (section 8).</li>
+    <li class="pro"><b>One easy quest stays on the board at every stage.</b> It is the fallback for a company that fell behind (section 9).</li>
+    <li class="dec"><b>An easy quest is won most of the time carrying nothing, and asks a squad of at most two</b> (D-0984). Squads of Three applies to the medium quest and harder. Its reward and enemy budgets are set for two mercs carrying nothing.</li>
     <li class="pro"><b>The standing nightmare keeps its rules</b> (D-0804, D-0828): it stands up to 4 weeks and is one try. That gives the player time to stock the goods for three items.</li>
   </ul>
 </section>
@@ -346,9 +347,9 @@ code { font-family: var(--mono); font-size: 13px; }
   <table>
     <thead><tr><th>Tier</th><th>Item</th><th>Who</th><th>Uses <span class="tag pro">proposal</span></th><th>Does, for the carrier</th></tr></thead>
     <tbody>
-      <tr><td class="tr">T1</td><td class="nm">Bandages</td><td>anyone</td><td class="gd">linen</td><td>heals 15% more of its max HP after each fight</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>anyone</td><td class="gd">stone</td><td>+10% damage all quest</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">leather</td><td>+10% max HP all quest</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Bandages</td><td>anyone</td><td class="gd">honey</td><td>heals 20% more of its max HP after each fight</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>anyone</td><td class="gd">sand</td><td>+25% damage all quest</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">wool</td><td>+25% max HP all quest</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Map</td><td>anyone</td><td class="gd">parchment</td><td>+30% on any check it takes</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Healing draught</td><td>anyone</td><td class="gd">potion</td><td>once a quest, when it drops below 50% HP, heals 50% of its max HP</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Smelling salts</td><td>anyone</td><td class="gd">salt</td><td>once a quest, when it goes down, it stands up at 30% HP and takes no injury</td></tr>
@@ -359,30 +360,37 @@ code { font-family: var(--mono); font-size: 13px; }
   <h3>T3: one group a class</h3>
   <div class="fams">
     <div class="fam"><div class="fh"><h3>Bombs</h3><span class="chip">Ranged</span></div>
-      <p>Five, unlocked together. Each is an extra attack on its own timer: <span class="chip gold">every 6 s, its element at every foe, 35% of its Ranged hit</span>. The Ranged merc picks the element the quest's family is weak to.</p>
-      <table><tbody><tr><td>Fire Bomb</td><td class="gd">oil</td></tr><tr><td>Frost Bomb</td><td class="gd">salt</td></tr><tr><td>Lightning Bomb</td><td class="gd">iron</td></tr><tr><td>Spirit Bomb</td><td class="gd">herbs</td></tr><tr><td>Chaos Bomb</td><td class="gd">mushrooms</td></tr></tbody></table></div>
+      <p>Five, unlocked together. Each is an extra attack on its own timer in its element, sized to add <b>about 20%</b> to the carrier's damage (D-0983). The Ranged merc picks the element the quest's family is weak to.</p>
+      <table><tbody><tr><td>Fire · Frost · Lightning · Spirit · Chaos Bomb</td><td class="gd">bombs <span class="tag pro">new good</span></td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Scrolls</h3><span class="chip">Magic</span></div>
-      <p>Two, unlocked together. An extra attack in the element of the caster's main attack.</p>
-      <table><tbody><tr><td>Explosion (swarms)</td><td><span class="chip gold">every 8 s, every foe, 40% of its Magic hit</span></td></tr><tr><td>Arcana (bosses)</td><td><span class="chip gold">every 6 s, the strongest foe, 80% of its Magic hit</span></td></tr><tr><td>both use</td><td class="gd">parchment</td></tr></tbody></table></div>
+      <p>Two, unlocked together. An extra attack in the element of the caster's main attack, sized to add <b>about 20%</b> to its damage (D-0983): Explosion spread over every foe (swarms), Arcana on the strongest foe (bosses).</p>
+      <table><tbody><tr><td>Explosion · Arcana</td><td class="gd">parchment <span class="tag pro">no new good</span></td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Coatings</h3><span class="chip">Melee</span></div>
-      <p>Extra damage to the foes that resist a Melee merc, and their trick stops. <span class="chip gold">+40% to such a foe; the trick stops 4 s after each hit</span></p>
-      <table><tbody><tr><td>Venom (Regenerating: stops healing)</td><td class="gd">mushrooms</td></tr><tr><td>Paralysis (Evasive: stops dodging)</td><td class="gd">herbs</td></tr><tr><td>Barbs (Thorns: stops the thorns) <span class="tag pro">proposal</span></td><td class="gd">iron</td></tr></tbody></table></div>
+      <p><b>+30% damage</b> against the fitting foes, and their mechanic is off for the entire fight (D-0983). Claude's reading: off from the carrier's first hit on that foe.</p>
+      <table><tbody><tr><td>Venom (Regenerating: no healing)</td><td class="gd">toxins <span class="tag pro">new good</span></td></tr><tr><td>Paralysis (Evasive: no dodging)</td><td class="gd">toxins <span class="tag pro">new good</span></td></tr><tr><td>Barbs (Thorns: no thorns)</td><td class="gd">iron</td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Charms</h3><span class="chip">Spirit, the buffer</span></div>
-      <p>Carried by the squad's buffer, a Spirit merc (Claude's reading of "the buffer"). <span class="chip gold">+20% damage</span> to its squadmates of one class: the Melee at the front, the Magic in the middle, the Ranged at the back.</p>
+      <p>Carried by the squad's buffer, a Spirit merc (D-0983: "Charms good"). <span class="chip gold">+20% damage</span> to its squadmates of one class: the Melee at the front, the Magic in the middle, the Ranged at the back.</p>
       <table><tbody><tr><td>Charm of the Blade (Melee)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Arcane (Magic)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Bow (Ranged)</td><td class="gd">belts and clasps</td></tr></tbody></table></div>
   </div>
-  <p class="note">With Spirit carrying the Charms, every class has one T3 group, so every merc in a squad of three has something to carry. The third Coating, Barbs, is Claude's reading of the "..." in the Coatings; drop it if two are enough.</p>
+  <p class="note">With Spirit carrying the Charms, every class has one T3 group, so every merc in a squad of three has something to carry.</p>
+  <div class="panel"><h3>Goods: every item uses a T3 good <span class="tag dec">D-0983</span> <span class="tag pro">goods proposed</span></h3>
+  <ul class="rules">
+    <li class="pro"><b>Existing T3 goods where they fit:</b> Bandages use honey (a honey dressing), Whetstone sand (a sandstone), Padded jack wool (quilted), Map parchment, Healing draught potion, Smelling salts salt, Scrolls parchment, Barbs iron, Charms belts and clasps.</li>
+    <li class="pro"><b>New good: bombs</b> (T3), made at the Alchemy Lab from pottery and coal: black powder in a clay pot. All five Bombs use it, and so does Blinding smoke (D-0983).</li>
+    <li class="pro"><b>New good: toxins</b> (T3), made at the Alchemy Lab from mushrooms and herbs. Venom and Paralysis use it.</li>
+    <li class="pro"><b>No Book good:</b> Scrolls use parchment, as the Map does. A Book is worth adding only if you want the Scrolls to draw on a good of their own.</li>
+  </ul></div>
 
   <h3>T4: the elite mods and their softeners <span class="tag dec">D-0982</span></h3>
   <p>Only nightmare quests deal elite mods (D-0981). An elite mod is never fully mitigated: the softener cuts it down, and the mod stays the main reason the nightmare is scary.</p>
   <div class="scroll">
   <table>
-    <thead><tr><th>Elite mod</th><th>The foes</th><th>Softener</th><th>Who</th><th>Softened to</th><th>Uses <span class="tag pro">proposal</span></th></tr></thead>
+    <thead><tr><th>Elite mod</th><th>The foes</th><th>Softener</th><th>Who</th><th>Softened to</th><th>Uses <span class="tag dec">D-0983</span></th></tr></thead>
     <tbody>
-      <tr><td class="nm">Undying</td><td>rise again at 100% HP</td><td class="nm">Undeath ward</td><td>Magic</td><td>rise again at 30% HP</td><td class="gd">spirit essence + salt</td></tr>
-      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Armorpiercer</td><td>Melee</td><td>take 30% less</td><td class="gd">lightning essence + steel</td></tr>
-      <tr><td class="nm">Frenzied</td><td>attack twice as fast</td><td class="nm">Calming incense</td><td>Spirit</td><td>attack 30% faster</td><td class="gd">frost essence + fragrance</td></tr>
-      <tr><td class="nm">Herculean</td><td>deal double damage</td><td class="nm">Smoke</td><td>Ranged</td><td>deal 30% more</td><td class="gd">dark essence + coal</td></tr>
+      <tr><td class="nm">Undying</td><td>rise again at 100% HP</td><td class="nm">Undeath ward</td><td>Magic</td><td>rise again at 30% HP</td><td class="gd">spirit essence + salt <span class="tag pro">proposal: a salt circle</span></td></tr>
+      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Armormelter</td><td>Melee</td><td>take 30% less</td><td class="gd">fire essence + steel tools</td></tr>
+      <tr><td class="nm">Frenzied</td><td>attack twice as fast</td><td class="nm">Chilling incense</td><td>Spirit</td><td>attack 30% faster</td><td class="gd">frost essence + fragrance</td></tr>
+      <tr><td class="nm">Herculean</td><td>deal double damage</td><td class="nm">Blinding smoke</td><td>Ranged</td><td>deal 30% more</td><td class="gd">dark essence + bombs</td></tr>
     </tbody>
   </table>
   </div>
@@ -390,7 +398,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="pro"><b>A softener works for the whole squad while its carrier stands.</b> The mods act on the foes, so the softening does too; if the carrier goes down, the mod comes back in full until the carrier is up again. Keeping that merc alive becomes part of the plan, and the T2 items help.</li>
     <li class="pro"><b>A nightmare deals one elite mod,</b> shown in red on its card with the softener and the class it needs. It stands up to 4 weeks (D-0804): time to unlock the softener, stock its two goods, and find a merc of the class.</li>
     <li class="pro"><b>Two goods split the item's price:</b> half the item's share of the quest's pay in the essence, half in the other good, both × 1 / E.</li>
-    <li class="pro"><b>Fire essence is left free</b> for the balancer to swap in where a pair runs short.</li>
+    <li class="pro"><b>Lightning essence is the one left free,</b> for the balancer to swap in where a pair runs short.</li>
   </ul>
 </section>
 
@@ -453,8 +461,9 @@ code { font-family: var(--mono); font-size: 13px; }
     <li><b>Answered (D-0977):</b> one slot per merc, the item works for its carrier, attack items run on their own cooldown from the carrier's skill and class; medium 1, hard 2, nightmare 3 right items set the reward budgets; how often an item fires depends on the item.</li>
     <li><b>Answered (D-0978):</b> the Arsenal unlocks the items by gold-and-goods upgrades; its effectiveness divides their goods; no duplicates, one identity per tier.</li>
     <li><b>Answered (D-0981):</b> T1 between fights or general buffs, T2 reactive, T3 damage types, T4 counters to the nightmare's elite mods.</li>
-    <li><b>Answered (D-0982):</b> the item list, the four elite mods and their class softeners.</li>
-    <li><b>Review the proposal in section 7:</b> the goods for each item, the numbers, the Charms carried by Spirit, the third Coating (Barbs), and a softener working for the whole squad while its carrier stands.</li>
+    <li><b>Answered (D-0982, D-0983, D-0984):</b> the item list and numbers, the elite mods and their softeners, every item on a T3 good; easy quests won carrying nothing, at a squad of two.</li>
+    <li><b>The goods (section 7):</b> the two new goods (bombs, toxins), Scrolls on parchment with no Book, Undeath ward on spirit essence and salt.</li>
+    <li><b>A softener works for the whole squad while its carrier stands:</b> does that read right?</li>
     <li><b>The item list:</b> which to keep, cut or add, tier by tier.</li>
     <li><b>Easy quests carry nothing?</b> The proposal keeps the easy fallback free of goods.</li>
     <li><b>The cost rule:</b> one share of the quest's pay per item, in that item's good (about 12% each to start). Is that the shape you meant?</li>
