@@ -133,6 +133,22 @@ In the currency brainstorm (design/currency.md, D-0965) the designer kept items 
 - The buffs and the weekly events (design/events.md: good and bad one-week conditions shown at the start of the week) should be on the same wavelength, so they are designed together.
 - To design then: the list of buffs, how long they last, how they show beside the week's events, and their stars (D-0963: every item has one).
 
+## FT-017 — Scenarios: a setting and a company theme for each game, replacing per-building theming
+
+**Status:** future todo, not designed · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
+
+The designer, 2026-11-17, verbatim: "also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
+
+- A scenario is a setting (an abandoned prison) plus a company theme (a military company). It is picked at the start of a game, for replayability.
+- The rooms are named after the scenario's keywords: the Kitchen becomes a field kitchen.
+- The setting shapes the game. In the prison, the Prestige rewards are mostly captive tickets, since the prisoners are found still alive.
+- The AI can generate settings as well as the handmade ones.
+- To design then:
+  - what a scenario may change besides names and the Prestige rewards (starting buildings, quests, recruits' leans, the art);
+  - how many handmade scenarios to ship;
+  - how an AI-made one stays balanced;
+  - how the player picks one.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
