@@ -1,4 +1,5 @@
-// D-0761 option A, D-0785: the mercs' recorded voices (E-0293: one set per archetype and gender, public/audio/voice/<set>/<clip>.ogg).
+// D-0761 option A, D-0785, D-0954: the recorded voices (E-0365: one set per archetype and gender, and per thrall temperament and gender,
+// public/audio/voice/<set>/<clip>.ogg; one realtime call per clip).
 // Each set has two job lines, two quest lines, two thanks and six wordless sounds. The four face sounds follow the face shown
 // (D-0565's moods: neutral → base, happy → happy, serious → angry, shocked → surprised); the fight plays attack and hurt. What a
 // clip says can differ from the written line (the designer: "its just for ambience/atmosphere"). Looks only: no game state is read

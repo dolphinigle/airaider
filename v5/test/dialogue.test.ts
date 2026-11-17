@@ -227,7 +227,7 @@ describe('D-0358 sparse dialogue', () => {
       expect((p.schema as { properties: Record<string, unknown> }).properties.archetypes).toEqual({ type: 'array', items: { type: 'string', enum: r.archetypes.map(a => a.name) }, minItems: 1, maxItems: 2 });
     }
   });
-  it('D-0785: the recruit call picks the voice set, one of the six, after the Persona; the merc keeps it; voiceSetOf names an E-0293 set for every archetype and gender', () => {
+  it('D-0785: the recruit call picks the voice set, one of the six, after the Persona; the merc keeps it; voiceSetOf names a set for every archetype and gender, a thrall one by its temperament (E-0365)', () => {
     for (let seed = 1; seed <= 3; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
       const p = recruitPrompt(r), props = Object.keys((p.schema as { properties: Record<string, unknown> }).properties);
@@ -240,6 +240,8 @@ describe('D-0358 sparse dialogue', () => {
     expect(voiceSetOf({ archetypes: ['ice queen', 'tsundere'], traits: g('woman') })).toBe('ice-queen--woman');
     expect(voiceSetOf({ voice: 'knight in shining armor', archetypes: ['nerd'], traits: g('man') })).toBe('knight-in-shining-armor--man');
     expect(voiceSetOf({ traits: g('man') })).toBeNull();
+    expect(voiceSetOf({ archetypes: ['tsundere'], traits: g('woman'), thrall: true })).toBe('thrall-defiant--woman'); // E-0365: by temperament
+    expect(voiceSetOf({ voice: 'chuunibyou villain', traits: g('man'), thrall: true })).toBe('thrall-dramatic--man');
     for (const a of ARCHETYPES) for (const gd of a.gender === 'any' ? ['man', 'woman'] : [a.gender]) expect(voiceSetOf({ voice: a.words?.[gd] ?? a.name, traits: g(gd) })).toMatch(/^[a-z0-9-]+--(man|woman)$/);
   });
   it('E-0215 round 5: each recruit call shows two gold greetings and one gold card line, from Personas sharing no archetype with its six, hashed (the same on a rerun), varied', () => {

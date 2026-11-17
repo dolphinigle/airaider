@@ -6,7 +6,7 @@ import data from '../data/archetypes.json';
 import { hash } from '../util';
 import type { Merc } from '../types';
 
-export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[]; talk?: string }
+export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[]; talk?: string; temperament: string }
 /** A dealt archetype: its name for this unit (the gendered word where it has one), its meaning, the trait whose pool dealt it and how it
  *  talks (E-0215 round 5: an authored cue, since the cheap model cannot invent an archetype's manner). */
 export interface DealtArchetype { name: string; what: string; trait: string; talk: string }
@@ -54,11 +54,14 @@ export const archetypeName = (word: string): string | undefined => {
   const w = word.toLowerCase();
   return ARCHETYPES.find(a => a.name === w || Object.values(a.words ?? {}).includes(w))?.name;
 };
-/** D-0761, D-0785: a unit's voice set (E-0293's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its first
- *  archetype; null without either. Looks only: the GUI plays the set's clips. */
-export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'>): string | null {
+const hyphen = (n: string): string => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** D-0761, D-0785, D-0954: a unit's voice set (E-0365's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its
+ *  first archetype; a thrall the set of that archetype's thrall temperament (`thrall-<temperament>--<gender>`, D-0861); null without
+ *  either. Looks only: the GUI plays the set's clips. */
+export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { thrall?: boolean }): string | null {
   const g = m.traits.find(t => t.kind === 'gender')?.name, a = archetypeName(m.voice ?? m.archetypes?.[0] ?? '');
-  return a && (g === 'man' || g === 'woman') ? `${a.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}--${g}` : null;
+  if (!a || (g !== 'man' && g !== 'woman')) return null;
+  return m.thrall ? `thrall-${hyphen(ARCHETYPES.find(x => x.name === a)!.temperament)}--${g}` : `${hyphen(a)}--${g}`;
 }
 
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */

@@ -2084,16 +2084,16 @@
  {
   "id": "psycho--woman",
   "voice": "sage",
-  "direction": "an unhinged psycho adult woman: giggly and far too cheerful, laughing at the wrong moments, gleeful and thrilled by violence",
+  "direction": "an unhinged psycho adult woman: giggly and far too cheerful, laughing at the wrong moments, gleeful and thrilled by chaos and danger",
   "style": [
    "giggly"
   ],
   "job": [
-   "Break stuff?",
+   "Ooh, fun?",
    "Ooh, really?!"
   ],
   "quest": [
-   "Yay, blood!",
+   "A fight? Yay!",
    "Let's play!"
   ],
   "thanks": [
@@ -2109,9 +2109,9 @@
    "attack": "Yaha!"
   },
   "cues": [
-   "gleeful, rising on 'BREAK'",
+   "gleeful, rising on 'FUN', a giggle in it",
    "thrilled, the pitch shooting up",
-   "gleeful and cheerful, stressing 'BLOOD'",
+   "gleeful and cheerful, squealing 'YAY'",
    "far too happy, sing-song",
    "delighted and eager, the pitch shooting up",
    "a giggle, then gleeful thanks",

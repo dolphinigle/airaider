@@ -1,6 +1,7 @@
 // E-0365: voice a set item by item: one realtime call per line or sound, the set's voice and direction in every call, no cutter.
-//   RT_MODEL=gpt-realtime-2.1-mini|gpt-realtime-2.1 node run.mjs [ids...]   (env CONC=6 calls at once, REDO=1 redo done items)
-// Input: E-0293's sets-men.json + sets-women.json (same voice, direction, lines and cues as the shipped one-take sets).
+//   RT_MODEL=gpt-realtime-2.1-mini|gpt-realtime-2.1 node run.mjs [ids...]   (env CONC=6 calls at once, REDO=1 redo done items; no ids = every set)
+// Input: the redo's sets (this folder: sets-men, sets-women, thralls-men, thralls-women; writer-brief.md); OLD=1 reads E-0293's sets (rounds 1).
+// Out of the redo: raw/redo/<id>/<key>.wav + .json.
 // Each call: a fresh session, instructions = direction + that item's cue, user message = the item alone. The clip is trimmed to its
 // voiced stretch (same lead-in and tail as E-0293's cutter). Out: raw/<model>/<id>/<key>.wav, raw/<model>/<id>.json; cost.json.
 import fs from 'node:fs';
@@ -10,7 +11,8 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const src = path.resolve(here, '../E-0293-voice-sets-251-archetype-and-gender-sets-on-openai-realtime-');
 const KEY = process.env.OPENAI_API_KEY || fs.readFileSync(path.resolve(here, '../../.env'), 'utf8').match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
-const SETS = [...JSON.parse(fs.readFileSync(path.join(src, 'sets-men.json'), 'utf8')), ...JSON.parse(fs.readFileSync(path.join(src, 'sets-women.json'), 'utf8'))];
+const OLD = !!process.env.OLD, SETS = (OLD ? ['sets-men.json', 'sets-women.json'].map(f => path.join(src, f))
+  : ['sets-men.json', 'sets-women.json', 'thralls-men.json', 'thralls-women.json'].map(f => path.join(here, f))).flatMap(f => JSON.parse(fs.readFileSync(f, 'utf8')));
 const KEYS = ['job-1', 'job-2', 'quest-1', 'quest-2', 'thanks-1', 'thanks-2', 'base', 'happy', 'angry', 'surprised', 'hurt', 'attack'];
 const MODEL = process.env.RT_MODEL || 'gpt-realtime-2.1-mini';
 // $ per 1M, the same rates E-0293 used (the full model's text rates assumed from gpt-audio-1.5)
@@ -18,7 +20,7 @@ const RATE = 24000, PRICE = MODEL === 'gpt-realtime-2.1' ? { textIn: 2.5, textOu
 const items = s => [...s.job, ...s.quest, ...s.thanks, ...['base', 'happy', 'angry', 'surprised', 'hurt', 'attack'].map(k => s.sounds[k])];
 const system = (s, i) => `You are a voice actor recording one game line. Voice ${s.direction}. Always an adult voice. Normal, even speaking volume, never whispering. `
   + 'Say only the line the user gives, exactly as written, once: nothing before it, nothing after it, no comments. '
-  + (i >= 6 ? 'It is a short wordless sound, acted, not read as a word. ' : '')
+  + (i >= 6 ? (OLD ? 'It is a short wordless sound, acted, not read as a word. ' : 'It is a short sound, acted, not read as a word. ') : '')
   + `How to act it (never read this aloud): ${s.cues[i]}.`;
 
 function wav(pcm) {
@@ -62,8 +64,8 @@ function trim(pcm) { // the voiced stretch, 0.06 s lead-in and 0.15 s tail (E-02
 }
 const norm = t => t.toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
 
-const want = process.argv.slice(2), todo = SETS.filter(s => want.includes(s.id));
-const tag = MODEL === 'gpt-realtime-2.1' ? 'full' : 'mini', dirOf = s => path.join(here, 'raw', tag, s.id);
+const want = process.argv.slice(2), todo = want.length ? SETS.filter(s => want.includes(s.id)) : SETS;
+const tag = OLD ? (MODEL === 'gpt-realtime-2.1' ? 'full' : 'mini') : 'redo', dirOf = s => path.join(here, 'raw', tag, s.id);
 const jobs = todo.flatMap(s => KEYS.map((k, i) => ({ s, i, k }))).filter(j => process.env.REDO || !fs.existsSync(path.join(dirOf(j.s), `${j.k}.json`)));
 const costFile = path.join(here, 'cost.json'), ledger = fs.existsSync(costFile) ? JSON.parse(fs.readFileSync(costFile, 'utf8')) : [];
 let next = 0;

@@ -9,7 +9,8 @@
     "Wrathful",
     "Deceitful"
    ],
-   "talk": "soft and kind, never raises their voice; fusses over your cuts and chills"
+   "talk": "soft and kind, never raises their voice; fusses over your cuts and chills",
+   "temperament": "Devoted"
   },
   {
    "name": "innocent",
@@ -20,7 +21,8 @@
     "Deceitful",
     "Cruel"
    ],
-   "talk": "sweet and trusting, simple questions; believes whatever you tell them"
+   "talk": "sweet and trusting, simple questions; believes whatever you tell them",
+   "temperament": "Docile"
   },
   {
    "name": "gentle giant",
@@ -30,7 +32,8 @@
     "Cruel",
     "Wrathful"
    ],
-   "talk": "slow, soft and careful; worries about bumping into things or people"
+   "talk": "slow, soft and careful; worries about bumping into things or people",
+   "temperament": "Docile"
   },
   {
    "name": "team mom/dad",
@@ -44,7 +47,8 @@
     "Cruel",
     "Lazy"
    ],
-   "talk": "fussing; keeps after your meals, your sleep and your posture"
+   "talk": "fussing; keeps after your meals, your sleep and your posture",
+   "temperament": "Enduring"
   },
   {
    "name": "onee-san",
@@ -54,7 +58,8 @@
     "Craven",
     "Fickle"
    ],
-   "talk": "easy and teasing, calls you \"sweetie\"; fixes your collar"
+   "talk": "easy and teasing, calls you \"sweetie\"; fixes your collar",
+   "temperament": "Unruffled"
   },
   {
    "name": "big brother",
@@ -65,7 +70,8 @@
     "Deceitful",
     "Cruel"
    ],
-   "talk": "friendly and easy, calls you \"buddy\"; gives you a bit of advice"
+   "talk": "friendly and easy, calls you \"buddy\"; gives you a bit of advice",
+   "temperament": "Enduring"
   },
   {
    "name": "daddy",
@@ -75,7 +81,8 @@
     "Fickle",
     "Craven"
    ],
-   "talk": "warm and loud, calls you \"kiddo\"; checks you are sleeping and eating"
+   "talk": "warm and loud, calls you \"kiddo\"; checks you are sleeping and eating",
+   "temperament": "Enduring"
   },
   {
    "name": "nice guy",
@@ -86,7 +93,8 @@
     "Deceitful",
     "Greedy"
    ],
-   "talk": "warm and helpful; offers to fix or carry things before you ask"
+   "talk": "warm and helpful; offers to fix or carry things before you ask",
+   "temperament": "Devoted"
   },
   {
    "name": "yamato nadeshiko",
@@ -97,7 +105,8 @@
     "Reckless",
     "Wrathful"
    ],
-   "talk": "gentle and polite, small bows; quietly sees to your comfort"
+   "talk": "gentle and polite, small bows; quietly sees to your comfort",
+   "temperament": "Devoted"
   },
   {
    "name": "gentleman",
@@ -106,7 +115,8 @@
    "clashes": [
     "Reckless"
    ],
-   "talk": "courteous and cheerful, \"good day\"; takes a polite interest in your health"
+   "talk": "courteous and cheerful, \"good day\"; takes a polite interest in your health",
+   "temperament": "Captured noble"
   },
   {
    "name": "workaholic",
@@ -115,7 +125,8 @@
    "clashes": [
     "Lazy"
    ],
-   "talk": "brisk and earnest; restless without work, always wants more of it"
+   "talk": "brisk and earnest; restless without work, always wants more of it",
+   "temperament": "Earnest worker"
   },
   {
    "name": "earnest rookie",
@@ -125,7 +136,8 @@
     "Lazy",
     "Cynical"
    ],
-   "talk": "eager, a bit loud; keen to prove themselves"
+   "talk": "eager, a bit loud; keen to prove themselves",
+   "temperament": "Earnest worker"
   },
   {
    "name": "idealist",
@@ -135,7 +147,8 @@
     "Cynical",
     "Cruel"
    ],
-   "talk": "bright and hopeful; sure people are good, even the bandits"
+   "talk": "bright and hopeful; sure people are good, even the bandits",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "loyal retainer",
@@ -145,7 +158,8 @@
     "Fickle",
     "Deceitful"
    ],
-   "talk": "solemn and formal, bows; treats you as their lord"
+   "talk": "solemn and formal, bows; treats you as their lord",
+   "temperament": "Devoted"
   },
   {
    "name": "hot-blooded",
@@ -155,7 +169,8 @@
     "Craven",
     "Calm"
    ],
-   "talk": "loud and fired up; makes big promises at the top of their voice"
+   "talk": "loud and fired up; makes big promises at the top of their voice",
+   "temperament": "Defiant"
   },
   {
    "name": "knight in shining armor",
@@ -166,7 +181,8 @@
     "Deceitful",
     "Cruel"
    ],
-   "talk": "noble and earnest; looks out for the weak and anyone in danger"
+   "talk": "noble and earnest; looks out for the weak and anyone in danger",
+   "temperament": "Defiant"
   },
   {
    "name": "nerd",
@@ -176,7 +192,8 @@
     "Cynical",
     "Proud"
    ],
-   "talk": "excited, talks fast; gushes about their one favourite thing"
+   "talk": "excited, talks fast; gushes about their one favourite thing",
+   "temperament": "Earnest worker"
   },
   {
    "name": "dandere",
@@ -186,7 +203,8 @@
     "Gregarious",
     "Proud"
    ],
-   "talk": "very quiet, starts with \"...\"; better with animals than people"
+   "talk": "very quiet, starts with \"...\"; better with animals than people",
+   "temperament": "Shy"
   },
   {
    "name": "shrinking violet",
@@ -197,7 +215,8 @@
     "Gregarious",
     "Reckless"
    ],
-   "talk": "hesitant, \"um\", trails off; unsure they are any use"
+   "talk": "hesitant, \"um\", trails off; unsure they are any use",
+   "temperament": "Shy"
   },
   {
    "name": "hajidere",
@@ -207,7 +226,8 @@
     "Lustful",
     "Proud"
    ],
-   "talk": "friendly, then red and stammering; flustered when you are kind"
+   "talk": "friendly, then red and stammering; flustered when you are kind",
+   "temperament": "Shy"
   },
   {
    "name": "recluse",
@@ -216,7 +236,8 @@
    "clashes": [
     "Gregarious"
    ],
-   "talk": "awkward and mumbling; wants to get back to their own tent"
+   "talk": "awkward and mumbling; wants to get back to their own tent",
+   "temperament": "Shy"
   },
   {
    "name": "klutz",
@@ -226,7 +247,8 @@
     "Calm",
     "Proud"
    ],
-   "talk": "flustered, says sorry a lot; just dropped or tripped on something"
+   "talk": "flustered, says sorry a lot; just dropped or tripped on something",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "doormat",
@@ -237,7 +259,8 @@
     "Stubborn",
     "Cruel"
    ],
-   "talk": "quick to agree, \"sure, okay\"; says yes to anything asked"
+   "talk": "quick to agree, \"sure, okay\"; says yes to anything asked",
+   "temperament": "Docile"
   },
   {
    "name": "genki",
@@ -248,7 +271,8 @@
     "Calm",
     "Lazy"
    ],
-   "talk": "loud, fast and bouncy; wants to do everything right now"
+   "talk": "loud, fast and bouncy; wants to do everything right now",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "deredere",
@@ -259,7 +283,8 @@
     "Cynical",
     "Quiet"
    ],
-   "talk": "warm and open, lots of exclamations; happy to meet you, asks about you"
+   "talk": "warm and open, lots of exclamations; happy to meet you, asks about you",
+   "temperament": "Devoted"
   },
   {
    "name": "airhead",
@@ -268,7 +293,8 @@
    "clashes": [
     "Deceitful"
    ],
-   "talk": "dreamy, \"huh?\"; loses track mid-sentence, notices clouds and birds"
+   "talk": "dreamy, \"huh?\"; loses track mid-sentence, notices clouds and birds",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "gyaru",
@@ -278,7 +304,8 @@
     "Quiet",
     "Chaste"
    ],
-   "talk": "breezy, \"like\", stretched words (\"Heyyy\"); bored easily"
+   "talk": "breezy, \"like\", stretched words (\"Heyyy\"); bored easily",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "boisterous bruiser",
@@ -288,7 +315,8 @@
     "Quiet",
     "Craven"
    ],
-   "talk": "big laugh, loud, \"Ha!\"; wants a drink and a friendly scrap"
+   "talk": "big laugh, loud, \"Ha!\"; wants a drink and a friendly scrap",
+   "temperament": "Defiant"
   },
   {
    "name": "himbo",
@@ -299,7 +327,8 @@
     "Cruel",
     "Cynical"
    ],
-   "talk": "earnest and simple; says the obvious, not much else to add"
+   "talk": "earnest and simple; says the obvious, not much else to add",
+   "temperament": "Docile"
   },
   {
    "name": "foodie",
@@ -308,7 +337,8 @@
    "clashes": [
     "Temperate"
    ],
-   "talk": "judges the food; sure they cook better than you"
+   "talk": "judges the food; sure they cook better than you",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "showman",
@@ -318,7 +348,8 @@
     "Quiet",
     "Humble"
    ],
-   "talk": "loud and theatrical, bows; plays to whoever might be watching"
+   "talk": "loud and theatrical, bows; plays to whoever might be watching",
+   "temperament": "Dramatic"
   },
   {
    "name": "tomboy",
@@ -328,7 +359,8 @@
     "Craven",
     "Deceitful"
    ],
-   "talk": "blunt and sporty; turns everything into a contest"
+   "talk": "blunt and sporty; turns everything into a contest",
+   "temperament": "Defiant"
   },
   {
    "name": "tsundere",
@@ -338,7 +370,8 @@
     "Humble",
     "Calm"
    ],
-   "talk": "snappy, then flustered; helps you, then says it was nothing"
+   "talk": "snappy, then flustered; helps you, then says it was nothing",
+   "temperament": "Defiant"
   },
   {
    "name": "ojou-sama",
@@ -347,7 +380,8 @@
    "clashes": [
     "Humble"
    ],
-   "talk": "proper and commanding, laughs \"Ohoho\"; gives orders like you are her staff"
+   "talk": "proper and commanding, laughs \"Ohoho\"; gives orders like you are her staff",
+   "temperament": "Captured noble"
   },
   {
    "name": "himedere",
@@ -357,7 +391,8 @@
     "Humble",
     "Diligent"
    ],
-   "talk": "whiny and spoiled; expects to be waited on"
+   "talk": "whiny and spoiled; expects to be waited on",
+   "temperament": "Captured noble"
   },
   {
    "name": "kamidere",
@@ -367,7 +402,8 @@
     "Humble",
     "Craven"
    ],
-   "talk": "slow and certain, like a ruler; expects thanks for joining"
+   "talk": "slow and certain, like a ruler; expects thanks for joining",
+   "temperament": "Captured noble"
   },
   {
    "name": "narcissist",
@@ -376,7 +412,8 @@
    "clashes": [
     "Humble"
    ],
-   "talk": "admires themselves out loud; fishes for compliments on their hair"
+   "talk": "admires themselves out loud; fishes for compliments on their hair",
+   "temperament": "Captured noble"
   },
   {
    "name": "aloof prince",
@@ -386,7 +423,8 @@
     "Humble",
     "Gregarious"
    ],
-   "talk": "calm, polite and formal; polite small talk, never anything personal"
+   "talk": "calm, polite and formal; polite small talk, never anything personal",
+   "temperament": "Captured noble"
   },
   {
    "name": "proud warrior",
@@ -396,7 +434,8 @@
     "Craven",
     "Deceitful"
    ],
-   "talk": "proud and formal; cares about worthy foes and fair credit"
+   "talk": "proud and formal; cares about worthy foes and fair credit",
+   "temperament": "Defiant"
   },
   {
    "name": "know-it-all",
@@ -405,7 +444,8 @@
    "clashes": [
     "Humble"
    ],
-   "talk": "lecturing, \"actually\"; corrects the small things you say"
+   "talk": "lecturing, \"actually\"; corrects the small things you say",
+   "temperament": "Earnest worker"
   },
   {
    "name": "kuudere",
@@ -416,7 +456,8 @@
     "Fickle",
     "Wrathful"
    ],
-   "talk": "flat and brief, no greeting; wants this over with and to be left alone"
+   "talk": "flat and brief, no greeting; wants this over with and to be left alone",
+   "temperament": "Cold"
   },
   {
    "name": "ice queen",
@@ -426,7 +467,8 @@
     "Gregarious",
     "Reckless"
    ],
-   "talk": "cold and clipped, \"I see.\"; keeps you at a distance, no chat"
+   "talk": "cold and clipped, \"I see.\"; keeps you at a distance, no chat",
+   "temperament": "Cold"
   },
   {
    "name": "lone wolf",
@@ -435,7 +477,8 @@
    "clashes": [
     "Gregarious"
    ],
-   "talk": "short and guarded; keeps to themselves, trusts no one quickly"
+   "talk": "short and guarded; keeps to themselves, trusts no one quickly",
+   "temperament": "Cold"
   },
   {
    "name": "mysterious",
@@ -445,7 +488,8 @@
     "Gregarious",
     "Reckless"
    ],
-   "talk": "soft-spoken, says little; answers a question with a short question"
+   "talk": "soft-spoken, says little; answers a question with a short question",
+   "temperament": "Cold"
   },
   {
    "name": "cool guy",
@@ -455,7 +499,8 @@
     "Craven",
     "Wrathful"
    ],
-   "talk": "unhurried and relaxed, \"sure\"; shrugs, nothing impresses them"
+   "talk": "unhurried and relaxed, \"sure\"; shrugs, nothing impresses them",
+   "temperament": "Unruffled"
   },
   {
    "name": "paranoid",
@@ -464,7 +509,8 @@
    "clashes": [
     "Gregarious"
    ],
-   "talk": "low and suspicious; distrusts kindness and new faces"
+   "talk": "low and suspicious; distrusts kindness and new faces",
+   "temperament": "Fearful"
   },
   {
    "name": "jerk",
@@ -473,7 +519,8 @@
    "clashes": [
     "Deceitful"
    ],
-   "talk": "rude and quick; points out what is wrong with you first"
+   "talk": "rude and quick; points out what is wrong with you first",
+   "temperament": "Resentful"
   },
   {
    "name": "grump",
@@ -483,7 +530,8 @@
     "Fickle",
     "Deceitful"
    ],
-   "talk": "gruff, grumbles \"bah\"; complains about the noise and the cold"
+   "talk": "gruff, grumbles \"bah\"; complains about the noise and the cold",
+   "temperament": "Resentful"
   },
   {
    "name": "smug tease",
@@ -493,7 +541,8 @@
     "Humble",
     "Quiet"
    ],
-   "talk": "sassy and smug, smirks; teases to make you squirm"
+   "talk": "sassy and smug, smirks; teases to make you squirm",
+   "temperament": "Charmer"
   },
   {
    "name": "hinedere",
@@ -503,7 +552,8 @@
     "Humble",
     "Zealous"
    ],
-   "talk": "looks down on everyone, \"Hm.\"; finds things beneath them"
+   "talk": "looks down on everyone, \"Hm.\"; finds things beneath them",
+   "temperament": "Resentful"
   },
   {
    "name": "blunt",
@@ -512,7 +562,8 @@
    "clashes": [
     "Deceitful"
    ],
-   "talk": "plain and direct; says exactly what they think of you, no softening"
+   "talk": "plain and direct; says exactly what they think of you, no softening",
+   "temperament": "Resentful"
   },
   {
    "name": "snob",
@@ -522,7 +573,8 @@
     "Humble",
     "Kind"
    ],
-   "talk": "sniffy and short; judges people by their birth and family"
+   "talk": "sniffy and short; judges people by their birth and family",
+   "temperament": "Captured noble"
   },
   {
    "name": "bad boy",
@@ -532,7 +584,8 @@
     "Humble",
     "Craven"
    ],
-   "talk": "cocky, grins; scorns rules and anyone who follows them"
+   "talk": "cocky, grins; scorns rules and anyone who follows them",
+   "temperament": "Defiant"
   },
   {
    "name": "bully",
@@ -542,7 +595,8 @@
     "Kind",
     "Humble"
    ],
-   "talk": "pushy and rough; sneers at anyone who looks soft"
+   "talk": "pushy and rough; sneers at anyone who looks soft",
+   "temperament": "Resentful"
   },
   {
    "name": "sourpuss",
@@ -551,7 +605,8 @@
    "clashes": [
     "Gregarious"
    ],
-   "talk": "sour, never pleased; finds the fault in any good news"
+   "talk": "sour, never pleased; finds the fault in any good news",
+   "temperament": "Resentful"
   },
   {
    "name": "queen bee",
@@ -561,7 +616,8 @@
     "Humble",
     "Quiet"
    ],
-   "talk": "poised and smiling, a little cutting; sizes up your clothes and friends"
+   "talk": "poised and smiling, a little cutting; sizes up your clothes and friends",
+   "temperament": "Captured noble"
   },
   {
    "name": "sadist",
@@ -570,7 +626,8 @@
    "clashes": [
     "Kind"
    ],
-   "talk": "pleasant and calm; enjoys other people's small mishaps"
+   "talk": "pleasant and calm; enjoys other people's small mishaps",
+   "temperament": "Menacing"
   },
   {
    "name": "yandere",
@@ -580,7 +637,8 @@
     "Fickle",
     "Cynical"
    ],
-   "talk": "sweet and clingy; jealous of anyone else near you"
+   "talk": "sweet and clingy; jealous of anyone else near you",
+   "temperament": "Obsessive"
   },
   {
    "name": "psycho",
@@ -590,7 +648,8 @@
     "Calm",
     "Kind"
    ],
-   "talk": "giggly and too cheerful; a bit too keen to break things"
+   "talk": "giggly and too cheerful; a bit too keen to break things",
+   "temperament": "Menacing"
   },
   {
    "name": "blood knight",
@@ -599,7 +658,8 @@
    "clashes": [
     "Craven"
    ],
-   "talk": "cheerful about fighting; bored by anything that isn't a fight"
+   "talk": "cheerful about fighting; bored by anything that isn't a fight",
+   "temperament": "Menacing"
   },
   {
    "name": "masochist",
@@ -609,7 +669,8 @@
     "Craven",
     "Chaste"
    ],
-   "talk": "cheery about pain; shows off bruises, wants the rough work"
+   "talk": "cheery about pain; shows off bruises, wants the rough work",
+   "temperament": "Masochistic"
   },
   {
    "name": "affably evil",
@@ -619,7 +680,8 @@
     "Kind",
     "Wrathful"
    ],
-   "talk": "warm and very polite; kindly offers to handle any troublemakers"
+   "talk": "warm and very polite; kindly offers to handle any troublemakers",
+   "temperament": "Menacing"
   },
   {
    "name": "vengeful",
@@ -629,7 +691,8 @@
     "Kind",
     "Fickle"
    ],
-   "talk": "quiet and hard; remembers who wronged whom, keeps score"
+   "talk": "quiet and hard; remembers who wronged whom, keeps score",
+   "temperament": "Menacing"
   },
   {
    "name": "control freak",
@@ -639,7 +702,8 @@
     "Lazy",
     "Humble"
    ],
-   "talk": "fussy and bossy; rearranges your things, wants everything planned"
+   "talk": "fussy and bossy; rearranges your things, wants everything planned",
+   "temperament": "Earnest worker"
   },
   {
    "name": "trickster",
@@ -648,7 +712,8 @@
    "clashes": [
     "Honest"
    ],
-   "talk": "playful and sly, giggles; hints they have pulled a little prank"
+   "talk": "playful and sly, giggles; hints they have pulled a little prank",
+   "temperament": "Schemer"
   },
   {
    "name": "schemer",
@@ -658,7 +723,8 @@
     "Honest",
     "Reckless"
    ],
-   "talk": "genial and patient; quietly learns who holds power here"
+   "talk": "genial and patient; quietly learns who holds power here",
+   "temperament": "Schemer"
   },
   {
    "name": "manipulator",
@@ -668,7 +734,8 @@
     "Honest",
     "Reckless"
    ],
-   "talk": "smooth and agreeable; says what you want to hear, then asks a favour"
+   "talk": "smooth and agreeable; says what you want to hear, then asks a favour",
+   "temperament": "Schemer"
   },
   {
    "name": "smug",
@@ -678,7 +745,8 @@
     "Humble",
     "Honest"
    ],
-   "talk": "pleased with themselves, chuckles; sure they are smarter than you"
+   "talk": "pleased with themselves, chuckles; sure they are smarter than you",
+   "temperament": "Schemer"
   },
   {
    "name": "rogue",
@@ -687,7 +755,8 @@
    "clashes": [
     "Cruel"
    ],
-   "talk": "easy charm, a wink; eyes anything of value"
+   "talk": "easy charm, a wink; eyes anything of value",
+   "temperament": "Schemer"
   },
   {
    "name": "flatterer",
@@ -697,7 +766,8 @@
     "Proud",
     "Honest"
    ],
-   "talk": "fawning and agreeable; praises every choice you make"
+   "talk": "fawning and agreeable; praises every choice you make",
+   "temperament": "Schemer"
   },
   {
    "name": "two-faced",
@@ -706,7 +776,8 @@
    "clashes": [
     "Honest"
    ],
-   "talk": "sweet to your face; fishes for gossip about the others"
+   "talk": "sweet to your face; fishes for gossip about the others",
+   "temperament": "Schemer"
   },
   {
    "name": "smooth talker",
@@ -716,7 +787,8 @@
     "Quiet",
     "Honest"
    ],
-   "talk": "smooth and friendly, calls you \"friend\"; always offering a deal"
+   "talk": "smooth and friendly, calls you \"friend\"; always offering a deal",
+   "temperament": "Charmer"
   },
   {
    "name": "heartless sellsword",
@@ -726,7 +798,8 @@
     "Zealous",
     "Kind"
    ],
-   "talk": "cold and dry; names the price, wants it up front"
+   "talk": "cold and dry; names the price, wants it up front",
+   "temperament": "Resigned"
   },
   {
    "name": "mercenary professional",
@@ -735,7 +808,8 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "calm and matter-of-fact; all business: the job and the terms"
+   "talk": "calm and matter-of-fact; all business: the job and the terms",
+   "temperament": "Resigned"
   },
   {
    "name": "miser",
@@ -744,7 +818,8 @@
    "clashes": [
     "Reckless"
    ],
-   "talk": "short and sharp; counts every coin, hates waste"
+   "talk": "short and sharp; counts every coin, hates waste",
+   "temperament": "Resigned"
   },
   {
    "name": "kanedere",
@@ -754,7 +829,8 @@
     "Temperate",
     "Humble"
    ],
-   "talk": "sweet when money is near; sizes up your purse"
+   "talk": "sweet when money is near; sizes up your purse",
+   "temperament": "Charmer"
   },
   {
    "name": "freeloader",
@@ -763,7 +839,8 @@
    "clashes": [
     "Diligent"
    ],
-   "talk": "easygoing; always after something for nothing"
+   "talk": "easygoing; always after something for nothing",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "opportunist",
@@ -773,7 +850,8 @@
     "Stubborn",
     "Zealous"
    ],
-   "talk": "friendly but calculating, calls you \"Chief\"; sides with whoever is ahead"
+   "talk": "friendly but calculating, calls you \"Chief\"; sides with whoever is ahead",
+   "temperament": "Schemer"
   },
   {
    "name": "slacker",
@@ -783,7 +861,8 @@
     "Diligent",
     "Zealous"
    ],
-   "talk": "lazy drawl, yawns; dodges work wherever they can"
+   "talk": "lazy drawl, yawns; dodges work wherever they can",
+   "temperament": "Unruffled"
   },
   {
    "name": "laid-back",
@@ -793,7 +872,8 @@
     "Wrathful",
     "Zealous"
    ],
-   "talk": "relaxed, \"no rush\"; tells you to slow down and take it easy"
+   "talk": "relaxed, \"no rush\"; tells you to slow down and take it easy",
+   "temperament": "Unruffled"
   },
   {
    "name": "nemuidere",
@@ -804,7 +884,8 @@
     "Diligent",
     "Wrathful"
    ],
-   "talk": "slow and sleepy, trails off; always half asleep"
+   "talk": "slow and sleepy, trails off; always half asleep",
+   "temperament": "Unruffled"
   },
   {
    "name": "drunkard",
@@ -813,7 +894,8 @@
    "clashes": [
     "Temperate"
    ],
-   "talk": "merry and a bit slurred; never far from a drink"
+   "talk": "merry and a bit slurred; never far from a drink",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "zealot",
@@ -823,7 +905,8 @@
     "Cynical",
     "Fickle"
    ],
-   "talk": "fervent; brings their god into everything"
+   "talk": "fervent; brings their god into everything",
+   "temperament": "Serene"
   },
   {
    "name": "knight templar",
@@ -833,7 +916,8 @@
     "Cynical",
     "Fickle"
    ],
-   "talk": "stern and certain; sees everyone as righteous or wicked"
+   "talk": "stern and certain; sees everyone as righteous or wicked",
+   "temperament": "Menacing"
   },
   {
    "name": "crusader",
@@ -843,7 +927,8 @@
     "Craven",
     "Cynical"
    ],
-   "talk": "rousing and devout; blesses the weapons, eager for the holy fight"
+   "talk": "rousing and devout; blesses the weapons, eager for the holy fight",
+   "temperament": "Defiant"
   },
   {
    "name": "saint",
@@ -853,7 +938,8 @@
     "Cruel",
     "Wrathful"
    ],
-   "talk": "gentle and calm; truly cares how you are"
+   "talk": "gentle and calm; truly cares how you are",
+   "temperament": "Serene"
   },
   {
    "name": "obsessive",
@@ -863,7 +949,8 @@
     "Fickle",
     "Lazy"
    ],
-   "talk": "intense, keeps coming back to one thing; asks if you have any"
+   "talk": "intense, keeps coming back to one thing; asks if you have any",
+   "temperament": "Obsessive"
   },
   {
    "name": "honor-bound",
@@ -873,7 +960,8 @@
     "Deceitful",
     "Fickle"
    ],
-   "talk": "stiff and formal; holds everyone to their word"
+   "talk": "stiff and formal; holds everyone to their word",
+   "temperament": "Enduring"
   },
   {
    "name": "superstitious",
@@ -882,7 +970,8 @@
    "clashes": [
     "Cynical"
    ],
-   "talk": "worried, knocks on wood; points out unlucky signs"
+   "talk": "worried, knocks on wood; points out unlucky signs",
+   "temperament": "Serene"
   },
   {
    "name": "coward",
@@ -891,7 +980,8 @@
    "clashes": [
     "Brave"
    ],
-   "talk": "nervous and quick; always looking for the way out"
+   "talk": "nervous and quick; always looking for the way out",
+   "temperament": "Fearful"
   },
   {
    "name": "nervous wreck",
@@ -902,7 +992,8 @@
     "Reckless",
     "Brave"
    ],
-   "talk": "jittery, rushes words; jumps at every noise"
+   "talk": "jittery, rushes words; jumps at every noise",
+   "temperament": "Fearful"
   },
   {
    "name": "braggart",
@@ -912,7 +1003,8 @@
     "Humble",
     "Quiet"
    ],
-   "talk": "big plain claims about themselves; sure the company needs them"
+   "talk": "big plain claims about themselves; sure the company needs them",
+   "temperament": "Dramatic"
   },
   {
    "name": "paper tiger",
@@ -922,7 +1014,8 @@
     "Calm",
     "Brave"
    ],
-   "talk": "loud and threatening, backs down fast if pushed; wants you to think they're tough"
+   "talk": "loud and threatening, backs down fast if pushed; wants you to think they're tough",
+   "temperament": "Fearful"
   },
   {
    "name": "cloudcuckoolander",
@@ -931,7 +1024,8 @@
    "clashes": [
     "Cynical"
    ],
-   "talk": "cheerful and off-topic; talks about whatever they are looking at"
+   "talk": "cheerful and off-topic; talks about whatever they are looking at",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "chuunibyou",
@@ -941,7 +1035,8 @@
     "Cynical",
     "Humble"
    ],
-   "talk": "grand, gives themselves a title in simple words; then says something ordinary"
+   "talk": "grand, gives themselves a title in simple words; then says something ordinary",
+   "temperament": "Dramatic"
   },
   {
    "name": "chuunibyou hero",
@@ -951,7 +1046,8 @@
     "Cynical",
     "Craven"
    ],
-   "talk": "loud and heroic, names their own special move in simple words; then says something ordinary"
+   "talk": "loud and heroic, names their own special move in simple words; then says something ordinary",
+   "temperament": "Dramatic"
   },
   {
    "name": "chuunibyou villain",
@@ -961,7 +1057,8 @@
     "Cynical",
     "Humble"
    ],
-   "talk": "a sinister 'kukuku' laugh, calls themselves a dark lord in simple words; then says something ordinary"
+   "talk": "a sinister 'kukuku' laugh, calls themselves a dark lord in simple words; then says something ordinary",
+   "temperament": "Dramatic"
   },
   {
    "name": "mad scientist",
@@ -970,7 +1067,8 @@
    "clashes": [
     "Lazy"
    ],
-   "talk": "excited, cackles; itching to experiment on whatever is nearby"
+   "talk": "excited, cackles; itching to experiment on whatever is nearby",
+   "temperament": "Earnest worker"
   },
   {
    "name": "wild barbarian",
@@ -980,7 +1078,8 @@
     "Calm",
     "Craven"
    ],
-   "talk": "loud short bursts, grunts; hungry for meat, hates sitting still"
+   "talk": "loud short bursts, grunts; hungry for meat, hates sitting still",
+   "temperament": "Menacing"
   },
   {
    "name": "delinquent",
@@ -990,7 +1089,8 @@
     "Calm",
     "Craven"
    ],
-   "talk": "slouching, \"yeah\"; will not do extra work"
+   "talk": "slouching, \"yeah\"; will not do extra work",
+   "temperament": "Defiant"
   },
   {
    "name": "loose cannon",
@@ -1000,7 +1100,8 @@
     "Patient",
     "Calm"
    ],
-   "talk": "talks fast, cuts you off; no patience for waiting"
+   "talk": "talks fast, cuts you off; no patience for waiting",
+   "temperament": "Menacing"
   },
   {
    "name": "mood swinger",
@@ -1010,7 +1111,8 @@
     "Calm",
     "Patient"
    ],
-   "talk": "laughing, then sulking; everything is the best or the worst"
+   "talk": "laughing, then sulking; everything is the best or the worst",
+   "temperament": "Dramatic"
   },
   {
    "name": "gambler",
@@ -1020,7 +1122,8 @@
     "Patient",
     "Temperate"
    ],
-   "talk": "quick grin, restless; will bet on anything"
+   "talk": "quick grin, restless; will bet on anything",
+   "temperament": "Schemer"
   },
   {
    "name": "dumb muscle",
@@ -1030,7 +1133,8 @@
     "Deceitful",
     "Patient"
    ],
-   "talk": "short, simple words; offers to lift or smash whatever is in the way"
+   "talk": "short, simple words; offers to lift or smash whatever is in the way",
+   "temperament": "Docile"
   },
   {
    "name": "lecher",
@@ -1039,7 +1143,8 @@
    "clashes": [
     "Chaste"
    ],
-   "talk": "openly admiring, a bit too keen; compliments your arms and your looks"
+   "talk": "openly admiring, a bit too keen; compliments your arms and your looks",
+   "temperament": "Charmer"
   },
   {
    "name": "lusty",
@@ -1049,7 +1154,8 @@
     "Chaste",
     "Quiet"
    ],
-   "talk": "loud and frank, laughs a lot; talks about good food and drink"
+   "talk": "loud and frank, laughs a lot; talks about good food and drink",
+   "temperament": "Charmer"
   },
   {
    "name": "casanova",
@@ -1059,7 +1165,8 @@
     "Chaste",
     "Quiet"
    ],
-   "talk": "smooth and confident, calls you \"love\"; sweet-talks you, then eyes someone else"
+   "talk": "smooth and confident, calls you \"love\"; sweet-talks you, then eyes someone else",
+   "temperament": "Charmer"
   },
   {
    "name": "femme fatale",
@@ -1069,7 +1176,8 @@
     "Chaste",
     "Honest"
    ],
-   "talk": "slow and smooth, calls you \"darling\"; weighs what you can give her"
+   "talk": "slow and smooth, calls you \"darling\"; weighs what you can give her",
+   "temperament": "Charmer"
   },
   {
    "name": "yottadere",
@@ -1079,7 +1187,8 @@
     "Temperate",
     "Chaste"
    ],
-   "talk": "tipsy and giggly, calls you \"honey\"; always wants one more drink"
+   "talk": "tipsy and giggly, calls you \"honey\"; always wants one more drink",
+   "temperament": "Charmer"
   },
   {
    "name": "kekkondere",
@@ -1088,7 +1197,8 @@
    "clashes": [
     "Cynical"
    ],
-   "talk": "dreamy and eager; already imagining the two of you together"
+   "talk": "dreamy and eager; already imagining the two of you together",
+   "temperament": "Devoted"
   },
   {
    "name": "shameless flirt",
@@ -1098,7 +1208,8 @@
     "Chaste",
     "Quiet"
    ],
-   "talk": "playful, winks, calls you \"cutie\"; teases just to make you blush"
+   "talk": "playful, winks, calls you \"cutie\"; teases just to make you blush",
+   "temperament": "Charmer"
   },
   {
    "name": "secret pervert",
@@ -1107,7 +1218,8 @@
    "clashes": [
     "Chaste"
    ],
-   "talk": "prim and polite; blushes and changes the subject too fast"
+   "talk": "prim and polite; blushes and changes the subject too fast",
+   "temperament": "Charmer"
   },
   {
    "name": "cynic",
@@ -1116,7 +1228,8 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "dry and doubtful; expects every offer to hide a trick"
+   "talk": "dry and doubtful; expects every offer to hide a trick",
+   "temperament": "Resigned"
   },
   {
    "name": "deadpan snarker",
@@ -1125,7 +1238,8 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "flat and dry; says \"great\" when something goes wrong"
+   "talk": "flat and dry; says \"great\" when something goes wrong",
+   "temperament": "Resigned"
   },
   {
    "name": "curmudgeon",
@@ -1134,7 +1248,8 @@
    "clashes": [
     "Fickle"
    ],
-   "talk": "crotchety and long-winded; sure things used to be better"
+   "talk": "crotchety and long-winded; sure things used to be better",
+   "temperament": "Resigned"
   },
   {
    "name": "shundere",
@@ -1144,7 +1259,8 @@
     "Gregarious",
     "Reckless"
    ],
-   "talk": "low voice, sighs a lot; expects small things to go a bit wrong"
+   "talk": "low voice, sighs a lot; expects small things to go a bit wrong",
+   "temperament": "Resentful"
   },
   {
    "name": "tough survivor",
@@ -1153,7 +1269,8 @@
    "clashes": [
     "Craven"
    ],
-   "talk": "short, dry and unbothered; gets by on very little"
+   "talk": "short, dry and unbothered; gets by on very little",
+   "temperament": "Enduring"
   },
   {
    "name": "stepford smiler",
@@ -1163,7 +1280,8 @@
     "Wrathful",
     "Honest"
    ],
-   "talk": "very bright and a bit too fast; insists all is well"
+   "talk": "very bright and a bit too fast; insists all is well",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "death seeker",
@@ -1172,7 +1290,8 @@
    "clashes": [
     "Craven"
    ],
-   "talk": "calm and flat, careless about danger; volunteers for the worst job"
+   "talk": "calm and flat, careless about danger; volunteers for the worst job",
+   "temperament": "Resigned"
   },
   {
    "name": "the stoic",
@@ -1183,7 +1302,8 @@
     "Wrathful",
     "Gregarious"
    ],
-   "talk": "few slow, serious words; reports facts, never says how they feel"
+   "talk": "few slow, serious words; reports facts, never says how they feel",
+   "temperament": "Enduring"
   },
   {
    "name": "consummate professional",
@@ -1193,7 +1313,8 @@
     "Reckless",
     "Lazy"
    ],
-   "talk": "precise and calm, no chatter; says what is done and what is next"
+   "talk": "precise and calm, no chatter; says what is done and what is next",
+   "temperament": "Earnest worker"
   },
   {
    "name": "disciplinarian",
@@ -1203,7 +1324,8 @@
     "Lazy",
     "Fickle"
    ],
-   "talk": "clipped; points out mess, lateness and slouching"
+   "talk": "clipped; points out mess, lateness and slouching",
+   "temperament": "Earnest worker"
   },
   {
    "name": "perfectionist",
@@ -1213,7 +1335,8 @@
     "Lazy",
     "Reckless"
    ],
-   "talk": "picky, sighs; points out what is slightly off and fixes it"
+   "talk": "picky, sighs; points out what is slightly off and fixes it",
+   "temperament": "Earnest worker"
   },
   {
    "name": "zen master",
@@ -1224,7 +1347,8 @@
     "Reckless",
     "Greedy"
    ],
-   "talk": "slow and calm; at peace, and wants you calm too"
+   "talk": "slow and calm; at peace, and wants you calm too",
+   "temperament": "Serene"
   },
   {
    "name": "silent protector",
@@ -1233,7 +1357,8 @@
    "clashes": [
     "Craven"
    ],
-   "talk": "quiet and watchful; notices who is hurt or missing"
+   "talk": "quiet and watchful; notices who is hurt or missing",
+   "temperament": "Enduring"
   },
   {
    "name": "the reliable one",
@@ -1244,14 +1369,16 @@
     "Reckless",
     "Lazy"
    ],
-   "talk": "steady and level; just gets on with what needs doing"
+   "talk": "steady and level; just gets on with what needs doing",
+   "temperament": "Enduring"
   },
   {
    "name": "genius",
    "what": "Gifted and sharp, sure of it, and usually a step ahead of everyone.",
    "gender": "any",
    "clashes": [],
-   "talk": "quick and confident, a bit impatient; has already worked it out"
+   "talk": "quick and confident, a bit impatient; has already worked it out",
+   "temperament": "Earnest worker"
   },
   {
    "name": "rookie",
@@ -1260,7 +1387,8 @@
    "clashes": [
     "Cynical"
    ],
-   "talk": "nervous and green; new to everything, full of basic questions"
+   "talk": "nervous and green; new to everything, full of basic questions",
+   "temperament": "Earnest worker"
   },
   {
    "name": "tease",
@@ -1269,7 +1397,8 @@
    "clashes": [
     "Quiet"
    ],
-   "talk": "friendly, laughs easily; pokes gentle fun at you"
+   "talk": "friendly, laughs easily; pokes gentle fun at you",
+   "temperament": "Unruffled"
   },
   {
    "name": "spoiled rich",
@@ -1279,7 +1408,8 @@
     "Humble",
     "Temperate"
    ],
-   "talk": "breezy and careless; surprised things cost money, used to servants"
+   "talk": "breezy and careless; surprised things cost money, used to servants",
+   "temperament": "Captured noble"
   },
   {
    "name": "jaded",
@@ -1288,7 +1418,8 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "tired and flat; nothing surprises them anymore"
+   "talk": "tired and flat; nothing surprises them anymore",
+   "temperament": "Resigned"
   },
   {
    "name": "inudere",
@@ -1299,7 +1430,8 @@
     "Deceitful",
     "Quiet"
    ],
-   "talk": "eager and bouncy; hungry for praise"
+   "talk": "eager and bouncy; hungry for praise",
+   "temperament": "Masochistic"
   },
   {
    "name": "spendthrift",
@@ -1309,7 +1441,8 @@
     "Temperate",
     "Patient"
    ],
-   "talk": "chatty and excited; talks about what they just bought"
+   "talk": "chatty and excited; talks about what they just bought",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "glutton",
@@ -1319,7 +1452,8 @@
     "Temperate",
     "Chaste"
    ],
-   "talk": "always hungry, talks with food in mouth"
+   "talk": "always hungry, talks with food in mouth",
+   "temperament": "Cheerful survivor"
   },
   {
    "name": "by-the-book",
@@ -1330,7 +1464,8 @@
     "Reckless",
     "Deceitful"
    ],
-   "talk": "stiff and proper, \"sir\"; lives by orders and the rules"
+   "talk": "stiff and proper, \"sir\"; lives by orders and the rules",
+   "temperament": "Docile"
   },
   {
    "name": "thrill-seeker",
@@ -1340,7 +1475,8 @@
     "Craven",
     "Lazy"
    ],
-   "talk": "restless and bright; chases danger for the fun of it"
+   "talk": "restless and bright; chases danger for the fun of it",
+   "temperament": "Cheerful survivor"
   }
  ],
  "byTrait": {
