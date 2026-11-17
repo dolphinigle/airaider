@@ -22,43 +22,51 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
 8. **No item drops anywhere for now** (D-0964). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
-## Item ideas (brainstorm, D-0962, D-0963, D-0965, D-0966: no values, drops or sources yet)
-**Unit items work on mercs, captives and thralls alike; ticket items work on every ticket: recruit, captive and Material** (D-0963).
+## The approved items (D-0962, D-0963, D-0965, D-0966, D-0967: no values, drops or sources yet)
+Every item has a star (D-0963). Unit items work on mercs, captives and thralls alike. Ticket items work on every ticket: recruit, captive and Material (D-0963).
 
-Kept:
-1. **Raise a skill's star** up to the item's rarity, in four forms:
+**Unit items**
+1. **Raise a skill's star**, up to the item's star:
    - specific: one named skill;
    - generic: any skill the player picks (very rare);
-   - random: a random skill, and nothing happens if that skill is already at or above the item's star;
-   - volatile: 50% raise, 50% lower, in a specific and a generic form.
+   - random: nothing happens if the skill is already at or above the item's star;
+   - volatile: 50% up, 50% down, in specific or generic form.
 2. **Add a skill**:
-   - with a condition: a combat skill if the merc has none; a non-combat skill if it has fewer than 3;
-   - its star is rolled on its own, and the rarer version leans toward more stars;
+   - conditional: a combat skill if the unit has none, a non-combat skill if it has fewer than 3;
+   - the added skill's star is rolled on its own, and the rarer version leans toward more stars;
    - very rare (Regal, Exalted);
-   - volatile (even rarer): adds a skill and removes a random one, on any merc.
-3. **XP for a skill**, in specific, generic and random forms: the item holds an amount of XP set by its star (a faceter's lens). The soft cap makes it safe.
-4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★). Its steering variant rerolls the ticket with a lean (D-0963).
-5. **Reroll a ticket's stars, keeping its skills** (Divine), with a rarity. Its pair rerolls the skills and keeps the stars.
-6. **Reroll gender**, **reroll race**: tickets only (an existing character is never rerolled); cosmetic, common and cheap.
-7. **A relic recombinator** (Path of Exile). It is the only relic item, and its result gets a new name (D-0965).
-8. **A healing potion**, which heals an injury (D-0964, D-0965).
-9. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials (D-0965).
-10. **An attribute trade** (D-0966): +1 to one attribute and −1 to another. The odds tend to flatten the unit's attributes, but by luck it can skew them further.
-11. **A tome of experience** (D-0966): XP for the unit's own level.
-12. **Exalt a ticket** (D-0966): adds a random lean, up to a maximum number of leans, and has a rarity.
+   - volatile (even rarer): adds one skill and removes a random one, on any unit.
+3. **XP for a skill** (specific, generic, random). The item's star sets the XP it holds (a faceter's lens). The soft cap makes it safe.
+4. **Tome of experience**: XP for the unit's own level.
+5. **Attribute trade**: +1 to one attribute and −1 to another. The odds tend to flatten the attributes, but by luck it can skew them further.
+6. **Healing potion**: heals an injury.
+7. **Reroll an attack**: rerolls all of a fighter's attack mods with the usual odds (a higher star gives more mods), so the count can rise or fall. The attack gets a new name (D-0967).
+8. **Annul a skill** (Orb of Annulment): removes a random skill. It is high risk and very rare (D-0967).
 
-Items also come as **shards**, fragments that make up a whole item (D-0966).
+The volatile forms and Annul are chosen risks on a unit. The plain forms stay risk-free (D-0961, D-0962).
 
-The volatile forms of 1 and 2 are chosen risks on a merc; the plain forms stay risk-free (D-0961, D-0962).
+**Ticket items** (a ticket used on loses its pre-roll and rolls at its opening, D-0964)
 
-Elsewhere: timed base buffs are postponed to FT-016, to be designed with the weekly events; battle tonics, which change a quest's outcome, are FT-015 (D-0965).
+9. **Heavy reroll** (Chaos), with a star floor (e.g. at least 4★). Its steering variant rerolls with a lean.
+10. **Reroll the stars and keep the skills** (Divine), and its pair: **reroll the skills and keep the stars**.
+11. **Exalt a ticket**: adds a random lean, up to a maximum number of leans.
+12. **Reroll gender**, **reroll race**: cosmetic, common and cheap.
+13. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials.
 
-Cut for now:
+**Relic items**
+
+14. **Relic recombinator** (Path of Exile). Its result gets a new name. A relic is never rerolled (D-0965).
+
+**Shards**: any item can also come as fragments that make up a whole item (D-0966).
+
+Elsewhere: battle tonics, the items a unit carries on a quest, are FT-015. Timed base buffs, designed with the weekly events, are FT-016 (D-0965).
+
+Cut:
 - add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate (D-0962);
-- raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics and rerolling its Type included), the Craftsmanship polish (D-0965).
-- the ticket recombinator, the writ of freedom (a captive ticket into a recruit), Blessed for Materials, salvaging a relic, the exchange recipe (D-0966).
+- raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics and its Type included), the Craftsmanship polish (D-0965);
+- the ticket recombinator, the writ of freedom, Blessed for Materials, salvaging a relic, the exchange recipe (D-0966);
+- the death ward, raising a ticket's level, rerolling a slot's Type (D-0967).
 
 ## Open (not decided)
-- More item ideas (the brainstorm goes on).
-- What each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
+- Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
