@@ -361,13 +361,13 @@ code { font-family: var(--mono); font-size: 13px; }
   <div class="fams">
     <div class="fam"><div class="fh"><h3>Bombs</h3><span class="chip">Ranged</span></div>
       <p>Five, unlocked together. Each is an extra attack on its own timer in its element, sized to add <b>about 20%</b> to the carrier's damage (D-0983). The Ranged merc picks the element the quest's family is weak to.</p>
-      <table><tbody><tr><td>Fire · Frost · Lightning · Spirit · Chaos Bomb</td><td class="gd">bombs <span class="tag pro">new good</span></td></tr></tbody></table></div>
+      <table><tbody><tr><td>Fire · Frost · Lightning · Spirit · Chaos Bomb</td><td class="gd">bombs <span class="tag dec">new good</span></td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Scrolls</h3><span class="chip">Magic</span></div>
       <p>Two, unlocked together. An extra attack in the element of the caster's main attack, sized to add <b>about 20%</b> to its damage (D-0983): Explosion spread over every foe (swarms), Arcana on the strongest foe (bosses).</p>
-      <table><tbody><tr><td>Explosion · Arcana</td><td class="gd">parchment <span class="tag pro">no new good</span></td></tr></tbody></table></div>
+      <table><tbody><tr><td>Explosion · Arcana</td><td class="gd">magic scrolls <span class="tag dec">new good</span></td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Coatings</h3><span class="chip">Melee</span></div>
       <p><b>+30% damage</b> against the fitting foes, and their mechanic is off for the entire fight (D-0983). Claude's reading: off from the carrier's first hit on that foe.</p>
-      <table><tbody><tr><td>Venom (Regenerating: no healing)</td><td class="gd">toxins <span class="tag pro">new good</span></td></tr><tr><td>Paralysis (Evasive: no dodging)</td><td class="gd">toxins <span class="tag pro">new good</span></td></tr><tr><td>Barbs (Thorns: no thorns)</td><td class="gd">iron</td></tr></tbody></table></div>
+      <table><tbody><tr><td>Venom (Regenerating: no healing)</td><td class="gd">poison <span class="tag dec">new good</span></td></tr><tr><td>Paralysis (Evasive: no dodging)</td><td class="gd">poison <span class="tag dec">new good</span></td></tr><tr><td>Barbs (Thorns: no thorns)</td><td class="gd">iron</td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Charms</h3><span class="chip">Spirit, the buffer</span></div>
       <p>Carried by the squad's buffer, a Spirit merc (D-0983: "Charms good"). <span class="chip gold">+20% damage</span> to its squadmates of one class: the Melee at the front, the Magic in the middle, the Ranged at the back.</p>
       <table><tbody><tr><td>Charm of the Blade (Melee)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Arcane (Magic)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Bow (Ranged)</td><td class="gd">belts and clasps</td></tr></tbody></table></div>
@@ -375,20 +375,26 @@ code { font-family: var(--mono); font-size: 13px; }
   <p class="note">With Spirit carrying the Charms, every class has one T3 group, so every merc in a squad of three has something to carry.</p>
   <div class="panel"><h3>Goods: every item uses a T3 good <span class="tag dec">D-0983</span> <span class="tag pro">goods proposed</span></h3>
   <ul class="rules">
-    <li class="pro"><b>Existing T3 goods where they fit:</b> Bandages use honey (a honey dressing), Whetstone sand (a sandstone), Padded jack wool (quilted), Map parchment, Healing draught potion, Smelling salts salt, Scrolls parchment, Barbs iron, Charms belts and clasps.</li>
-    <li class="pro"><b>New good: bombs</b> (T3), made at the Alchemy Lab from pottery and coal: black powder in a clay pot. All five Bombs use it, and so does Blinding smoke (D-0983).</li>
-    <li class="pro"><b>New good: toxins</b> (T3), made at the Alchemy Lab from mushrooms and herbs. Venom and Paralysis use it.</li>
-    <li class="pro"><b>No Book good:</b> Scrolls use parchment, as the Map does. A Book is worth adding only if you want the Scrolls to draw on a good of their own.</li>
+    <li class="pro"><b>Existing T3 goods where they fit:</b> Bandages use honey (a honey dressing), Whetstone sand (a sandstone), Padded jack wool (quilted), Map parchment, Healing draught potion, Smelling salts salt, Barbs iron, Charms belts and clasps.</li>
+    <li class="dec"><b>Three new T3 goods: bombs, magic scrolls and poison</b> (D-0985). Where each is made <span class="tag pro">proposal</span>:</li>
+  </ul>
+  <table><thead><tr><th>New good</th><th>Made at</th><th>From</th><th>Used by</th></tr></thead><tbody>
+    <tr><td class="nm">bombs</td><td>Alchemy Lab</td><td class="gd">pottery + coal</td><td>the five Bombs, Blinding smoke</td></tr>
+    <tr><td class="nm">poison</td><td>Alchemy Lab</td><td class="gd">mushrooms + herbs</td><td>Venom, Paralysis, Coating: Corrosive</td></tr>
+    <tr><td class="nm">magic scrolls</td><td>Alchemy Lab</td><td class="gd">parchment + spirits</td><td>Explosion, Arcana, the Turn undead scroll</td></tr>
+  </tbody></table>
+  <ul class="rules">
+    <li class="pro"><b>Magic scrolls at the Alchemy Lab, not the Laboratory:</b> the Laboratory (the Magic building) fits better, but it is built at tier 4, so Magic's T3 group would come a tier after the other classes'. The Alchemy Lab makes all three new goods, by recipe upgrades like its others.</li>
   </ul></div>
 
   <h3>T4: the elite mods and their softeners <span class="tag dec">D-0982</span></h3>
   <p>Only nightmare quests deal elite mods (D-0981). An elite mod is never fully mitigated: the softener cuts it down, and the mod stays the main reason the nightmare is scary.</p>
   <div class="scroll">
   <table>
-    <thead><tr><th>Elite mod</th><th>The foes</th><th>Softener</th><th>Who</th><th>Softened to</th><th>Uses <span class="tag dec">D-0983</span></th></tr></thead>
+    <thead><tr><th>Elite mod</th><th>The foes</th><th>Softener</th><th>Who</th><th>Softened to</th><th>Uses <span class="tag dec">D-0983, D-0985</span></th></tr></thead>
     <tbody>
-      <tr><td class="nm">Undying</td><td>rise again at 100% HP</td><td class="nm">Undeath ward</td><td>Magic</td><td>rise again at 30% HP</td><td class="gd">spirit essence + salt <span class="tag pro">proposal: a salt circle</span></td></tr>
-      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Armormelter</td><td>Melee</td><td>take 30% less</td><td class="gd">fire essence + steel tools</td></tr>
+      <tr><td class="nm">Undying</td><td>rise again at 100% HP</td><td class="nm">Turn undead scroll</td><td>Magic</td><td>rise again at 30% HP</td><td class="gd">spirit essence + magic scrolls</td></tr>
+      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Coating: Corrosive</td><td>Melee</td><td>take 30% less</td><td class="gd">fire essence <span class="tag pro">proposal</span> + poison</td></tr>
       <tr><td class="nm">Frenzied</td><td>attack twice as fast</td><td class="nm">Chilling incense</td><td>Spirit</td><td>attack 30% faster</td><td class="gd">frost essence + fragrance</td></tr>
       <tr><td class="nm">Herculean</td><td>deal double damage</td><td class="nm">Blinding smoke</td><td>Ranged</td><td>deal 30% more</td><td class="gd">dark essence + bombs</td></tr>
     </tbody>
@@ -398,7 +404,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="pro"><b>A softener works for the whole squad while its carrier stands.</b> The mods act on the foes, so the softening does too; if the carrier goes down, the mod comes back in full until the carrier is up again. Keeping that merc alive becomes part of the plan, and the T2 items help.</li>
     <li class="pro"><b>A nightmare deals one elite mod,</b> shown in red on its card with the softener and the class it needs. It stands up to 4 weeks (D-0804): time to unlock the softener, stock its two goods, and find a merc of the class.</li>
     <li class="pro"><b>Two goods split the item's price:</b> half the item's share of the quest's pay in the essence, half in the other good, both × 1 / E.</li>
-    <li class="pro"><b>Lightning essence is the one left free,</b> for the balancer to swap in where a pair runs short.</li>
+    <li class="pro"><b>Corrosive uses fire essence:</b> a burning acid, which keeps the "melter" idea of the Armormelter it replaces (D-0985). Lightning essence is then the one left free.</li>
   </ul>
 </section>
 
@@ -462,7 +468,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li><b>Answered (D-0978):</b> the Arsenal unlocks the items by gold-and-goods upgrades; its effectiveness divides their goods; no duplicates, one identity per tier.</li>
     <li><b>Answered (D-0981):</b> T1 between fights or general buffs, T2 reactive, T3 damage types, T4 counters to the nightmare's elite mods.</li>
     <li><b>Answered (D-0982, D-0983, D-0984):</b> the item list and numbers, the elite mods and their softeners, every item on a T3 good; easy quests won carrying nothing, at a squad of two.</li>
-    <li><b>The goods (section 7):</b> the two new goods (bombs, toxins), Scrolls on parchment with no Book, Undeath ward on spirit essence and salt.</li>
+    <li><b>The goods (section 7):</b> where the three new goods are made (all at the Alchemy Lab), and fire essence for Coating: Corrosive.</li>
     <li><b>A softener works for the whole squad while its carrier stands:</b> does that read right?</li>
     <li><b>The item list:</b> which to keep, cut or add, tier by tier.</li>
     <li><b>Easy quests carry nothing?</b> The proposal keeps the easy fallback free of goods.</li>
