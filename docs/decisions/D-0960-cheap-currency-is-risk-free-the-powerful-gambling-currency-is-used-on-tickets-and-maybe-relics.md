@@ -26,7 +26,11 @@ and then:
 2. **The cheap currencies are risk-free.** An example is one that raises a skill to at most 2.5★.
 3. **The gambling currencies are used on tickets** (Unknowns), before the reveal, **and maybe on relics** (and the Materials they are forged from). Nothing on a merc the player already owns can be bricked by them.
 
+On the ticket rework, verbatim:
+
+> i think its fine to keep the old preroll version -- the pre-rolled stuff just gets deleted if you gamble on the ticket
+
 ## Consequences
 
-- The ticket's result, rolled ahead today, must be re-rolled when a gambling currency is used on it (engine work, Claude's).
+- **Tickets keep their pre-rolled result** (D-0720's preload). Using a gambling currency on a ticket deletes its pre-rolled result, and a new one is rolled with the currency's effect.
 - Open: relics are a "maybe" (forge.md rule 8's Material currencies would be that gamble); whether the rare risk-free kinds (such as D-0950's raise to 4★) are used on a merc directly.
