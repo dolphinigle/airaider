@@ -189,7 +189,7 @@ export const P = {
     // gold, both compounding ("a +5% effectiveness at increasingly astronomical prices"); every number a placeholder for the balancer
     boost: {
       pct: 0.05,             // D-0549 ("e.g., a +5% effectiveness"): each copy adds this to that good's Effectiveness at that building (tiles.ts boostMods)
-      gold: 100,             // the first copy's gold ... E-0368 (balance.md s5 off-budget 4: no boost bought in any 240-week bench, payback 193-390 weeks): 400 -> 100
+      gold: 150,             // E-0371 (BT-008): 100 -> 150, as the gold levels (a sink, its payback is not the point); the first copy's gold ... E-0368 (balance.md s5 off-budget 4: no boost bought in any 240-week bench, payback 193-390 weeks): 400 -> 100
       goldGrowth: 1.5,       // ... each next copy this many times the last ("effectivenss shoudl ALSO cost stupid gold as end game gold sink")
       prestige: 5,           // the first copy's Prestige held ...
       prestigeGrowth: 1.25,  // ... each next copy this many times the last (tree.ts boostCost)
@@ -199,8 +199,8 @@ export const P = {
     // (research-screen.md "Engine tree changes": $120, then x1.25 a level, +5% a level)
     goldBranch: {
       pct: 0.05,             // each level +5% of the building's output (added to its mods, rules.ts buildingMods)
-      baseGold: 60,          // the first level's gold; E-0368 (balance.md s5 off-budget 4: payback 58-117 weeks): 120 -> 60, a late gold sink
-      growth: 1.15,          // each next level costs this many times the last; E-0355: 1.25 -> 1.15 (with gold levels bought from idle gold at last, x1.25 ran their price past the idle gold by week 180)
+      baseGold: 150,         // E-0371 (BT-008, the designer 2026-11-18: "they should ramp up much higher, theri intent is GOLD SINK"): 60 -> 150, growth 1.15 -> 1.5 (150, 225, 338, 506, 759 ...); the first level's gold; E-0368 (balance.md s5 off-budget 4: payback 58-117 weeks): 120 -> 60, a late gold sink
+      growth: 1.5,           // each next level costs this many times the last; E-0355: 1.25 -> 1.15 (with gold levels bought from idle gold at last, x1.25 ran their price past the idle gold by week 180)
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
     slotCopyGrowth: 1.8,     // D-0554 (budget: a building's last slot copies about 1-2 weeks of late income; was 1.5); D-0549 ("tile unlock cost and worker unlock cost should both have their price going up increasingly"): each further slot copy costs this many times the last, compounding (was balance.md's linear +50% a copy, slotCopyStep 0.5); placeholder for the balancer
@@ -600,7 +600,7 @@ export const P = {
     // weeks 41-80 read 79-83% at 3.0 (window 50-62%), nightmare 51-58% (aim 27-42% to week 120); 0.1 is about 10 points of a plain squad's odds (E-0220)
     // E-0370 (the quest rework, D-0991): medium 2.3 -> 3.0 and hard 3.2 -> 3.4, so the right pack is what carries a squad (packed odds medium 83%,
     // hard about 59% on the calibration states; empty 72% / 47%); nightmare 3.5 -> 3.0 (its elite mod is the threat now: empty 15%, packed 35%)
-    enemyBudget: { easy: 1.9, medium: 3.0, hard: 3.4, nightmare: 3.0 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    enemyBudget: { easy: 1.9, medium: 3.9, hard: 3.3, nightmare: 3.0 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
@@ -707,11 +707,11 @@ innRows: [
     critMult: 2,
     noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves); D-0575 kept: it bridges
                              //   the gap between a merc's hits and cooldowns stay (Withering Blast's 6 s at 4 s: Magic on Regenerating 24% → 16%)
-    evasiveCut: 0.75,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
-    evasiveEvery: 4,
-    thornsShare: 0.4,        // E-0207: 40% of a foe hit per touching hit (was 0.1 with many fast hits; one attack a merc made Thorns nothing)
-    regenPerSec: 0.045,      // combat.md Open details sketch: 3% max HP a second; D-0575: 4.5% (foe max HP × 2/3, merc damage the same: the same bite)
-    typeWeak: 1.5, typeResist: 0.5, typeImmune: 0, // D-0295/D-0315 sketch
+    evasiveCut: 0.9,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
+    evasiveEvery: 2.5,
+    thornsShare: 1,        // E-0207: 40% of a foe hit per touching hit (was 0.1 with many fast hits; one attack a merc made Thorns nothing)
+    regenPerSec: 0.09,      // combat.md Open details sketch: 3% max HP a second; D-0575: 4.5% (foe max HP × 2/3, merc damage the same: the same bite)
+    typeWeak: 1.5, typeResist: 0.7, typeImmune: 0.35, // D-0295/D-0315 sketch
     swarmFoes: 5,            // D-0295
     foeTimer: 3,             // balance.md, D-0561 item 7: each foe hits on a 3 s timer
     bossTimer: 4,            //   the boss on 4 s
@@ -838,7 +838,7 @@ innRows: [
     // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod on a quest multiplies its foes' HP and damage by this,
     // measured on the sim with the auto-player's squads (modwin.ts) so each mod's quests win about alike
     // (r7 at 1 each, sim, fights only: hard Swarm 76%, Single target 37%, all 55%; medium Swarm 95%, Regenerating 57%, all 80%)
-    modThreat: { Swarm: 1.18, 'Single target': 0.95, Evasive: 1, Thorns: 1, Regenerating: 0.9 } as Record<string, number>,
+    modThreat: { Swarm: 1.5, 'Single target': 0.86, Evasive: 0.96, Thorns: 1.09, Regenerating: 0.745 } as Record<string, number>,
     // E-0043 r8a: the shown odds (board, run screen, auto-player) play the real fight out this many times with HP carried
     // (fight/index.ts playOut; local seeds, never s.rng), stopping at the first count (or half the runs) when every run so far won or every
     // one lost; the analytic estimate below under-read a fight's HP cost 1.3–2.3× (E-0042) and its bins sat up to 20 points off
@@ -889,7 +889,7 @@ innRows: [
     tierStep: 0.1,           // D-0978 ("formula is same with effectiveness of warhoues"): E = 1 + this a tier step; every item's goods x 1/E
     // D-0991 (Claude's proposal, the artifact section 4): an item's upkeep is this share of the quest's pay (its budget) in its good's
     // value (units = share x pay / the good's unit value in gold), x 1/E; a two-good item splits it half and half
-    share: 0.12,
+    share: 0.1,              // E-0371: 0.12 -> 0.1: a pack is mostly three items, and bought at the Market (2x) a 0.12 pack took 72% of the pay in gold
     easySlots: false,        // D-0991 (Claude's proposal, the artifact section 11): an easy quest has no item slots
     bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
     whetstone: 0.25,         // D-0983: +25% damage all quest

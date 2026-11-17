@@ -13,7 +13,7 @@
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
-  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
+  ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
@@ -806,7 +806,11 @@ export function restockMarket(s: GameState): Ware[] {
   // E-0039 r5: from Market T2, also the goods of the built need buildings' items up to its tier, so gold buys Morale without a
   // production chain (playtest 4: gold piled from week 20 while tier-2 items waited on a Farm or a Workshop)
   const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= ro.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
-  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
+  // E-0371 (the Quest Rework artifact section 4: "The Market sells goods, so gold can still pack a quest"): the goods of the battle items the
+  // Arsenal has unlocked stand on the stall too, so a company that does not make them can buy a quest's pack at the markup
+  const ars = s.base.buildings[P.items.building], arsAct = ars ? activeNodes(s, ars) : {};
+  const itemGoods = BATTLE_ITEMS.filter(d => (arsAct[`special:${d.unlock}`] ?? 0) > 0).flatMap(d => d.goods);
+  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods, ...itemGoods])];
   // D-0329 ("SMALL amount of items"): without a Trader only the low-tier standing goods sell, in the smallest bundle; the Trader
   // opens the rest and the tier's bundle
   for (const g of standing) {

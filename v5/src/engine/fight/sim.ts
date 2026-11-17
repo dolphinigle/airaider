@@ -48,7 +48,11 @@ const hpText = (hp: number, max: number): string => `${Math.max(0, Math.round(hp
 export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boolean } = {}): FightResult {
   // quiet (E-0043 r8a): no events, for the odds' sims; the fight itself plays the same
   const F = P.fight, dt = F.dt, events: FightEvent[] = [], quiet = !!opts.quiet;
-  const mods = new Set(input.mods), I = P.items;
+  // D-0983 ("the foe's mechanic is off for the entire fight"; E-0371, Claude's reading, was: off on each foe from the carrier's first
+  // hit): a coating carried into the fight turns its mod off on every foe for the whole fight; its +30% still reads the card's mods
+  const I = P.items, cardMods = new Set(input.mods);
+  const coated = new Set(input.mercs.filter(m => m.hp > 0 && m.item && BATTLE_ITEM[m.item]?.effect === 'coating').map(m => BATTLE_ITEM[m.item!]!.mod!));
+  const mods = new Set(input.mods.filter(x => !coated.has(x as 'Regenerating')));
   // D-0982, D-0990: the nightmare's elite mod, at its full or softened strength (P.items.elite [full, softened])
   const elite = input.elite ? I.elite[input.elite]![input.soft ? 1 : 0]! : 0;
   const ironclad = input.elite === 'Ironclad' ? 1 - elite : 1, frenzy = input.elite === 'Frenzied' ? elite : 1, herc = input.elite === 'Herculean' ? elite : 1;
@@ -182,7 +186,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     if (R.rage && !counter) { hit *= 1 + R.rage * (1 - u.hp / u.m.maxHp); if (!quiet && u.hp < u.m.maxHp - EPS) tags.push('furious'); }
     let mult = 1 + fl.bonus;
     const coat = u.it?.effect === 'coating' ? u.it : undefined; // D-0983: +30% against the fitting foes, their mechanic off once hit
-    if (coat && mods.has(coat.mod!)) { mult += P.items.coating; tags.push(u.it!.name); }
+    if (coat && cardMods.has(coat.mod!)) { mult += P.items.coating; tags.push(u.it!.name); }
     if (fl.charging && t < M.chargeSeconds) { mult += M.charging; tags.push('Charging'); }
     if (fl.slowStart) { mult += t < M.chargeSeconds ? -M.slowStart : M.slowStart; tags.push('Slow Start'); }
     if (fl.focused && lone) { mult += M.focused; tags.push('Focused'); }
