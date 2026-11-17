@@ -807,4 +807,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0928](D-0928-need-draws-are-additive-the-designer-confirms-d-0927.md) | Need draws are additive, an item at a time (the designer confirms D-0927) | accepted | designer | 2026-11-17 |
 | [D-0929](D-0929-tier-up-upgrades-a-lower-item-draws-at-the-higher-tier-s-x-for-matching-morale.md) | Tier-up upgrades let a need's lower-tier items draw at a higher tier's X for matching Morale (give them MORE, the Song of Syx way) | accepted | designer | 2026-11-17 |
 | [D-0930](D-0930-goods-from-longer-chains-get-a-small-wp-premium-a-step.md) | Goods made through more production steps get a small WP premium a step, still on budget | accepted | designer | 2026-11-17 |
+| [D-0931](D-0931-each-good-s-spending-level-is-a-plus-minus-bar-on-the-needs-screen.md) | Each good's spending level is a +/- bar on the Needs screen (Song of Syx style); the tier-up upgrade unlocks the levels | accepted | designer | 2026-11-17 |
 <!-- index:end -->
