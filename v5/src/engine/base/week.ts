@@ -322,9 +322,10 @@ export function levelCap(s: GameState, need: string): number {
   return 1;
 }
 /** D-0931: a good's spending level in a need: its item's own tier, raised as the player set it (Needs screen), never past the cap. */
-export function goodLevel(s: GameState, need: string, good: string, own: number): number {
-  const set = s.base.levels?.[`${need}|${good}`] ?? own;
-  return Math.max(own, Math.min(set, levelCap(s, need)));
+export function goodLevel(s: GameState, need: string, good: string, own: number, cap?: number): number {
+  const set = s.base.levels?.[`${need}|${good}`];
+  if (set == null || set <= own) return own; // the usual case: no read of the building
+  return Math.max(own, Math.min(set, cap ?? levelCap(s, need)));
 }
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
  *  access to (an empty one: in a Food or Drink basket shareOut takes it out while the need has a good in stock, D-0531, else
