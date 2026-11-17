@@ -65,3 +65,15 @@ Yes. The dealt-field tables plus pose writers carrying the merc image lessons dr
 - **Ideas for future thrall runs** (the designer, 2026-11-17, verbatim: "ok acceptalbe. just put this in ideas for future runs: chains looping around shoulders through armpit (not sure what to call this). yoke doesnt work actualy maybe redo the yoke ones with this? with batch ofc. then all done."):
   - **Shoulder loops:** a chain looped round each shoulder and through each armpit, crossing at a ring between the shoulder blades. It joins the heavy signature pool. The four yoke rows were redrawn with it in run heavy3: 4 splashes and 4 sheets on Batch, 0 failed, $0.11, all four cut.
   - **The yoke is out:** it does not draw well.
+- **New restraint tests (t7, direct, $0.44),** from the designer's picks out of Claude's list (verbatim: "(3) is a very good idea, basically chains connecting collar to writs but held high. try it, pick few 2-3. (4) good idea too, pick 2-3. (8) men only yea, tell them to make it emphasize the muscles maybe. try 1-2"). Each new piece replaced a similar one:
+  - **collar-high,** the wrists chained up to the collar: dragonkin-man/roguery, southerner-man/artistry, wolfkin-woman/athletics.
+  - **cross-chain,** one chain over a shoulder and under the other armpit: southerner-man/alchemy, wolfkin-man/alchemy, orc-woman/magic.
+  - **rope-wrap,** men only, the muscles swelling between the coils: westerner-man/artistry, dragonkin-man/leadership.
+
+  Claude's first read of the splashes:
+  - collar-high reads clearly, with the hands up at the collar.
+  - cross-chain is clear on bare chests and faint over the orc woman's robe.
+  - rope-wrap went over the westerner's shirt, which hides the muscles. It belongs on bare-chested men.
+
+  These eight are not in the game until the designer passes them.
+

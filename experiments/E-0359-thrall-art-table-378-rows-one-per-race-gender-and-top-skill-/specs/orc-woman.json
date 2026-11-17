@@ -153,7 +153,7 @@
   "body": "a curvy, strong adult build: a full bust, a narrow waist, wide hips, deep forest-green orc skin",
   "face": "deep forest-green orc skin, long midnight-blue hair in a thick plait, steady pale-gold eyes, a strong hooked nose, a firm mouth, strong lower tusks, a mature face",
   "details": "a copper ring through one ear, kept from her old life",
-  "clothes": "a long-sleeved faded grey dress to the ankle, belted with a cloth strip, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a single gladiator's strap of thick rawhide slung diagonally across over her top from the left shoulder to the right hip, with a plain iron ring at the shoulder, and iron manacles at the wrists joined by a short chain",
+  "clothes": "a long-sleeved faded grey dress to the ankle, belted with a cloth strip, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain slung over her left shoulder, down across her chest, under her right armpit and round her back, joined at a plain iron ring on her left shoulder blade, and iron manacles at the wrists joined by a short chain",
   "gear": "a flask of glowing green reagent",
   "colors": [
    "grey",
@@ -165,7 +165,7 @@
   "persona": "Enduring",
   "temperament": "Enduring",
   "weight": "heavy",
-  "splash": "pivoting on one bare foot, both manacled hands thrusting the glowing green flask out to the side, green fire licking from its mouth, the diagonal rawhide strap across her dress, the hide collar low, a calm steady look at the viewer",
+  "splash": "pivoting on one bare foot, both manacled hands thrusting the glowing green flask out to the side, green fire licking along the heavy chain across her chest from shoulder to armpit, the hide collar low, a calm steady look at the viewer",
   "faces": {
    "neutral": "a calm, steady look, the hooked nose set",
    "happy": "a slow, quiet smile, the tusks just showing",
@@ -173,26 +173,26 @@
    "shocked": "the pale-gold eyes wide, the brows up, a sweat drop on the brow"
   },
   "sheet": {
-   "idle": "feet apart, swaying a little, both manacled hands cradling the glowing flask at her waist, the diagonal rawhide strap across her dress, the hide collar low, a calm steady look past the tusks to the right",
-   "windup": "feet apart, body turned, both manacled hands drawing the flask up upright beside her right shoulder, green fire curling from its mouth, the diagonal rawhide strap taut, the hide collar low, the tusks set",
-   "attack": "feet apart, the front knee bent, both manacled hands thrusting the flask out to the right, a roaring stream of green fire ending inside the box, the wrist chain taut, the hide collar low, the diagonal rawhide strap on",
-   "hurt": "knocked back a step, both manacled hands clutching the flask to her chest, a grunt through gritted tusks, the diagonal rawhide strap still on, the sleeves torn, the hide collar low, the dress stays on and whole over the bust and hips",
-   "victory": "feet apart, both manacled hands lifting the flask to her lips and blowing out its green flame like a candle, the diagonal rawhide strap on, the hide collar low, a slow quiet smile round the tusks",
-   "serious": "feet planted apart, the flask held level before her chest in both manacled hands, green fire flickering over the wrist chain, the diagonal rawhide strap on, the hide collar low, a hard level stare past the tusks to the right",
-   "leisure": "feet apart, weight on one hip, a little green flame dancing on one fingertip above the flask in her manacled hands, the diagonal rawhide strap on, the hide collar low, a faint private smile",
+   "idle": "feet apart, swaying a little, both manacled hands cradling the glowing flask at her waist, the heavy chain across her chest from shoulder to armpit, the hide collar low, a calm steady look past the tusks to the right",
+   "windup": "feet apart, body turned, both manacled hands drawing the flask up upright beside her right shoulder, green fire curling from its mouth, the heavy chain across her chest from shoulder to armpit, the tusks set",
+   "attack": "feet apart, the front knee bent, both manacled hands thrusting the flask out to the right, a roaring stream of green fire ending inside the box, the wrist chain taut, the heavy chain across her chest swinging",
+   "hurt": "knocked back a step, both manacled hands clutching the flask to her chest, a grunt through gritted tusks, the heavy chain across her chest still on, the sleeves torn, the hide collar low, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, both manacled hands lifting the flask to her lips and blowing out its green flame like a candle, the heavy chain across her chest from shoulder to armpit, a slow quiet smile round the tusks",
+   "serious": "feet planted apart, the flask held level before her chest in both manacled hands, green fire flickering over the wrist chain, the heavy chain across her chest from shoulder to armpit, a hard level stare past the tusks to the right",
+   "leisure": "feet apart, weight on one hip, a little green flame dancing on one fingertip above the flask in her manacled hands, the heavy chain across her chest from shoulder to armpit, a faint private smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, both manacled hands round the flask in her lap, the wrist chain slack, the diagonal rawhide strap across her dress, the tusks showing, the hide collar low",
+    "pose": "sitting with her legs folded to one side, both manacled hands round the flask in her lap, the wrist chain slack, the heavy chain across her chest from shoulder to armpit, the hide collar low, the tusks showing",
     "a": "eyes closed, warming her hands at its glow",
     "b": "a long tired breath, the head tilted back"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "feet apart, bending to pour a thin stream of glowing reagent from the flask in both manacled hands into one small clay pot at her feet, the diagonal rawhide strap on, the hide collar low",
+    "pose": "alchemy lab, feet apart, bending to pour a thin stream of glowing reagent from the flask in both manacled hands into one small clay pot at her feet, the heavy chain across her chest from shoulder to armpit",
     "a": "the flask tipped in both manacled hands, a thin green stream into the small clay pot at her feet",
     "b": "the flask righted in both manacled hands, a green puff rising from the small clay pot at her feet, a slow nod"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both manacled hands cradling the glowing flask at her waist, the diagonal rawhide strap on, the hide collar low, the tusks showing",
-   "walkB": "passing: walking to the right, the legs together, the near knee lifted, both manacled hands cradling the glowing flask at her waist, the diagonal rawhide strap on, the hide collar low, the tusks showing"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both manacled hands cradling the glowing flask at her waist, the heavy chain across her chest from shoulder to armpit, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, both manacled hands cradling the glowing flask at her waist, the heavy chain across her chest from shoulder to armpit, the hide collar low"
   },
   "_sheet": {
    "id": "orc-woman/magic",
@@ -209,7 +209,7 @@
    "before": "threw fire for a warband in three wars and walked out of the last one in chains",
    "rags_cut": "covered",
    "pieces": [
-    "harness-diag",
+    "cross-chain",
     "manacles-chained"
    ],
    "collar": {
@@ -219,9 +219,9 @@
    }
   },
   "_redo": {
-   "main": "harness-diag",
+   "main": "cross-chain",
    "pieces": [
-    "harness-diag",
+    "cross-chain",
     "manacles-chained"
    ],
    "loincloth": false,

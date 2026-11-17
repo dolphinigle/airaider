@@ -20070,5 +20070,341 @@
   },
   "syncPrice": 0.0364,
   "cost": 0.0182
+ },
+ {
+  "at": "2026-11-17T05:54:16.929Z",
+  "run": "t7",
+  "tag": "splash-southerner-man/alchemy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1021,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1021
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1460
+  },
+  "cost": 0.01827
+ },
+ {
+  "at": "2026-11-17T05:54:17.527Z",
+  "run": "t7",
+  "tag": "splash-southerner-man/artistry",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1021,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1021
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1460
+  },
+  "cost": 0.01827
+ },
+ {
+  "at": "2026-11-17T05:54:17.561Z",
+  "run": "t7",
+  "tag": "splash-wolfkin-woman/athletics",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1055,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1055
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1494
+  },
+  "cost": 0.01844
+ },
+ {
+  "at": "2026-11-17T05:54:19.605Z",
+  "run": "t7",
+  "tag": "splash-dragonkin-man/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1150,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1150
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1589
+  },
+  "cost": 0.01892
+ },
+ {
+  "at": "2026-11-17T05:54:20.750Z",
+  "run": "t7",
+  "tag": "splash-wolfkin-man/alchemy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1044,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1044
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1483
+  },
+  "cost": 0.01839
+ },
+ {
+  "at": "2026-11-17T05:54:20.948Z",
+  "run": "t7",
+  "tag": "splash-dragonkin-man/roguery",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1053,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1053
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1492
+  },
+  "cost": 0.01843
+ },
+ {
+  "at": "2026-11-17T05:54:21.525Z",
+  "run": "t7",
+  "tag": "splash-orc-woman/magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1003,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1003
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1442
+  },
+  "cost": 0.01818
+ },
+ {
+  "at": "2026-11-17T05:54:23.418Z",
+  "run": "t7",
+  "tag": "splash-westerner-man/artistry",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1039,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1039
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1478
+  },
+  "cost": 0.01836
+ },
+ {
+  "at": "2026-11-17T05:54:41.487Z",
+  "run": "t7",
+  "tag": "sheet-southerner-man/alchemy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3999,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2143
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4377
+  },
+  "cost": 0.0369
+ },
+ {
+  "at": "2026-11-17T05:54:43.102Z",
+  "run": "t7",
+  "tag": "sheet-southerner-man/artistry",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3980,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2124
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4358
+  },
+  "cost": 0.03681
+ },
+ {
+  "at": "2026-11-17T05:54:43.698Z",
+  "run": "t7",
+  "tag": "sheet-wolfkin-woman/athletics",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4045,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2189
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4423
+  },
+  "cost": 0.03713
+ },
+ {
+  "at": "2026-11-17T05:54:44.459Z",
+  "run": "t7",
+  "tag": "sheet-dragonkin-man/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4093,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2237
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4471
+  },
+  "cost": 0.03737
+ },
+ {
+  "at": "2026-11-17T05:54:47.666Z",
+  "run": "t7",
+  "tag": "sheet-westerner-man/artistry",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3969,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2113
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4347
+  },
+  "cost": 0.03675
+ },
+ {
+  "at": "2026-11-17T05:54:48.211Z",
+  "run": "t7",
+  "tag": "sheet-orc-woman/magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3954,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2098
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4332
+  },
+  "cost": 0.03668
+ },
+ {
+  "at": "2026-11-17T05:54:48.397Z",
+  "run": "t7",
+  "tag": "sheet-wolfkin-man/alchemy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4054,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2198
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4432
+  },
+  "cost": 0.03718
+ },
+ {
+  "at": "2026-11-17T05:54:50.291Z",
+  "run": "t7",
+  "tag": "sheet-dragonkin-man/roguery",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4037,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2181
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4415
+  },
+  "cost": 0.03709
  }
 ]

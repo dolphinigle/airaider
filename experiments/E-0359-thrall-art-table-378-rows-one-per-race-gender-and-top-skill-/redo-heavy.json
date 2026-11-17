@@ -44,9 +44,9 @@
   "moved_up": null
  },
  "dragonkin-man/leadership": {
-  "main": "torso-chain",
+  "main": "rope-wrap",
   "pieces": [
-   "torso-chain",
+   "rope-wrap",
    "hide-cuffs-tied",
    "fetters"
   ],
@@ -68,9 +68,9 @@
   "moved_up": "middle"
  },
  "dragonkin-man/roguery": {
-  "main": "collar-to-wrists",
+  "main": "collar-high",
   "pieces": [
-   "collar-to-wrists",
+   "collar-high",
    "fetters"
   ],
   "loincloth": false,
@@ -244,9 +244,9 @@
   "moved_up": null
  },
  "southerner-man/artistry": {
-  "main": "collar-to-wrists",
+  "main": "collar-high",
   "pieces": [
-   "collar-to-wrists",
+   "collar-high",
    "fetters"
   ],
   "loincloth": false,
@@ -275,9 +275,9 @@
   "moved_up": "middle"
  },
  "southerner-man/alchemy": {
-  "main": "harness-diag",
+  "main": "cross-chain",
   "pieces": [
-   "harness-diag",
+   "cross-chain",
    "manacles-chained",
    "fetters"
   ],
@@ -343,9 +343,9 @@
   "moved_up": null
  },
  "westerner-man/artistry": {
-  "main": "torso-chain",
+  "main": "rope-wrap",
   "pieces": [
-   "torso-chain",
+   "rope-wrap",
    "manacles-chained"
   ],
   "loincloth": false,
@@ -377,9 +377,9 @@
   "moved_up": null
  },
  "wolfkin-man/alchemy": {
-  "main": "harness-diag",
+  "main": "cross-chain",
   "pieces": [
-   "harness-diag",
+   "cross-chain",
    "fetters"
   ],
   "loincloth": true,
@@ -528,9 +528,9 @@
   "moved_up": null
  },
  "orc-woman/magic": {
-  "main": "harness-diag",
+  "main": "cross-chain",
   "pieces": [
-   "harness-diag",
+   "cross-chain",
    "manacles-chained"
   ],
   "loincloth": false,
@@ -614,9 +614,9 @@
   "moved_up": null
  },
  "wolfkin-woman/athletics": {
-  "main": "collar-to-wrists",
+  "main": "collar-high",
   "pieces": [
-   "collar-to-wrists",
+   "collar-high",
    "fetters"
   ],
   "loincloth": false,

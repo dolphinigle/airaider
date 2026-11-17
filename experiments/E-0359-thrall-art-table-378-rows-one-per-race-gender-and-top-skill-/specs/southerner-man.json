@@ -786,7 +786,7 @@
   "body": "a heavy musclegut build: a thick chest, a round solid belly, thick arms and heavy legs, sun-tanned skin on his thick chest and round belly under the wraps",
   "face": "a Berber desert face: wild shoulder-length black curls, a full rough black beard, sun-tanned skin, fierce dark eyes under heavy brows, a broad aquiline nose, a mature face",
   "details": "a faded emerald tassel tied in his curls, kept from his old life",
-  "clothes": "strips of oatmeal linen wrapped snug across his chest and belly and tied at the side, snug ash-brown trousers, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above his chest, and iron fetters at both ankles joined by a short chain",
+  "clothes": "strips of oatmeal linen wrapped snug across his chest and belly and tied at the side, snug ash-brown trousers, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists, each wrist chained by its own short chain up to the side of the collar, so both hands are held up high beside his collarbones, and iron fetters at both ankles joined by a short chain",
   "gear": "a battered wooden oud with two strings left",
   "colors": [
    "oatmeal",
@@ -798,7 +798,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "stamping one bare foot forward as far as the short ankle chain allows, both manacled fists strumming the battered oud hard at his chest, the collar chain taut down to the wrist chain, roaring a rebel song at the viewer",
+  "splash": "stamping one bare foot forward as far as the short ankle chain allows, the battered oud hugged high against his chest, both manacled hands chained up beside his collarbones to the iron collar and strumming hard, roaring a rebel song at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare under heavy brows",
    "happy": "a mocking, defiant sneer, the beard jutting, never a friendly smile",
@@ -806,26 +806,26 @@
    "shocked": "startled outrage: the eyes bulging, the brows furious, the mouth open mid-shout"
   },
   "sheet": {
-   "idle": "feet a short pace apart on the short ankle chain, leaning forward, the battered oud upright against his belly in both manacled fists, the collar chain taut down to the wrists, glaring to the right",
-   "windup": "feet a short pace apart on the short ankle chain, body twisted left, the oud drawn back across his belly to the left hip in both manacled fists, the collar chain taut, teeth gritted",
-   "attack": "feet a short pace apart on the short ankle chain, the front knee bent, a furious chest-height swing of the oud out to the right in both manacled fists, the collar chain snapping taut, the strings twanging at full reach",
-   "hurt": "knocked back a short step on the ankle chain, the oud hugged to his chest in both manacled fists, the collar chain swinging, a snarl in his black beard, the chest wraps burst open, the trousers torn at the knees",
-   "victory": "feet a short pace apart on the short ankle chain, the battered oud shaken at chest height in both manacled fists, the collar chain jangling down to the wrist chain, roaring a mocking rebel song",
-   "serious": "feet planted a short pace apart on the ankle chain, straining both manacled fists down and apart, the collar chain and wrist chain drawn taut, the oud clamped under his left arm, a furious snarl to the right",
-   "leisure": "feet a short pace apart on the short ankle chain, the head bowed low to the manacled hands at his chest, retying the emerald tassel in his curls, the collar chain slack, the oud under his arm, a scowl",
+   "idle": "feet a short pace apart on the short ankle chain, leaning forward, the battered oud hugged high to his chest, both manacled hands chained up beside his collarbones to the iron collar, glaring to the right",
+   "windup": "feet a short pace apart on the short ankle chain, the shoulders twisted back to the left, the oud clamped high to his chest, both manacled hands chained up beside his collarbones, the teeth gritted",
+   "attack": "feet a short pace apart on the short ankle chain, the front knee bent, a bull's shoulder charge to the right, the oud clamped high against his chest, both manacled hands chained up beside his collarbones, the short collar chains snapping taut",
+   "hurt": "knocked back a short step on the ankle chain, both manacled hands yanked up against the short chains to his iron collar, the oud clamped to his chest, a snarl in his black beard, the chest wraps burst open, the trousers torn at the knees",
+   "victory": "feet a short pace apart on the short ankle chain, the chest thrown out, both manacled hands chained up beside his collarbones rattling their short chains to the iron collar, the oud high against his chest, roaring a mocking rebel song",
+   "serious": "feet planted a short pace apart on the short ankle chain, both manacled fists straining outward against the short chains to his iron collar, the oud clamped under his left arm, a furious snarl to the right",
+   "leisure": "feet a short pace apart on the short ankle chain, the head bowed to both manacled hands chained up beside his collarbones, retying the emerald tassel in his curls, the oud under his left arm, a scowl",
    "rest": {
-    "pose": "sitting on the ground with the knees drawn up, the oud upright against his shoulder, both manacled wrists resting on his knees, the collar chain slack down to them, the short ankle chain between his feet",
+    "pose": "sitting on the ground with the knees drawn up, the oud upright against his shoulder, both manacled hands chained up beside his collarbones to the iron collar, the short ankle chain between his feet",
     "a": "humming under his breath, scowling at the ground",
     "b": "the head tipped back against the oud's neck, eyes shut"
    },
    "work": {
     "trade": "Artistry",
-    "pose": "feet a short pace apart on the short ankle chain, playing the battered oud at his chest, the left manacled hand on its neck, the right strumming, the collar chain swinging to the wrist chain, singing out",
-    "a": "the manacled right hand lifted over the two strings at his chest, the collar chain slack, the mouth open in song",
-    "b": "the manacled right hand struck across the oud's strings, the collar chain taut, the head thrown back in song"
+    "pose": "common room, feet a short pace apart on the short ankle chain, the battered oud held high against his chest, both manacled hands chained up beside his collarbones, plucking its two strings, singing out",
+    "a": "the manacled right hand lifted over the two strings at his collarbone, the oud high on his chest, the mouth open in song",
+    "b": "the manacled right hand struck across the oud's two strings, the short collar chain taut, the oud high on his chest, the head thrown back in song"
    },
-   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the back foot on its toes, the oud upright against his belly in both manacled fists, the collar chain swaying",
-   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the oud upright against his belly in both manacled fists, the collar chain swaying"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the back foot on its toes, the oud hugged high to his chest, both manacled hands chained up beside his collarbones",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the oud hugged high to his chest, both manacled hands chained up beside his collarbones"
   },
   "_sheet": {
    "id": "southerner-man/artistry",
@@ -842,7 +842,7 @@
    "before": "played the oud and sang rebel songs in caravan camps until a governor wanted him silenced",
    "rags_cut": "fitted",
    "pieces": [
-    "collar-to-wrists",
+    "collar-high",
     "fetters"
    ],
    "collar": {
@@ -852,9 +852,9 @@
    }
   },
   "_redo": {
-   "main": "collar-to-wrists",
+   "main": "collar-high",
    "pieces": [
-    "collar-to-wrists",
+    "collar-high",
     "fetters"
    ],
    "loincloth": false,
@@ -1469,7 +1469,7 @@
   "body": "a lean-muscled hunk build: broad shoulders, a firm chest, a trim waist, strong arms and long legs, light olive skin on his shoulders and arms",
   "face": "a Mediterranean face: short cropped dark-brown hair, a neat short beard, light olive skin, relaxed hazel eyes, a straight nose, thin lips, a mature face",
   "details": "a lemon-yellow silk kerchief knotted round his wrist, kept from his old life",
-  "clothes": "his chest bare, fitted grey trousers to the ankle belted tight with a cloth sash, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a single gladiator's strap of heavy iron chain slung diagonally across his bare chest from the left shoulder to the right hip, with a plain iron ring at the shoulder, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "his chest bare, fitted grey trousers to the ankle belted tight with a cloth sash, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a heavy iron chain slung over his left shoulder, down across his chest, under his right armpit and round his back, joined at a plain iron ring on his left shoulder blade, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a glass flask of rosewater in one hand",
   "colors": [
    "ash linen",
@@ -1481,7 +1481,7 @@
   "persona": "Unruffled",
   "temperament": "Unruffled",
   "weight": "heavy",
-  "splash": "leaning back on one heel on the short ankle chain, both manacled hands swirling the rosewater flask in a lazy arc, pink scented mist round the diagonal chain strap, the iron collar low, a lazy half-smile at the viewer",
+  "splash": "leaning back on one heel on the short ankle chain, both manacled hands swirling the rosewater flask, pink mist curling round the heavy chain across his bare chest from shoulder to armpit, the iron collar low, a lazy half-smile at the viewer",
   "faces": {
    "neutral": "a relaxed, amused look",
    "happy": "a lazy, knowing smile, the eyes half shut",
@@ -1489,26 +1489,26 @@
    "shocked": "one eyebrow raised high, the half-smile frozen in place"
   },
   "sheet": {
-   "idle": "feet a short pace apart on the short ankle chain, weight on one hip, swirling the rosewater flask in both manacled hands at his chest, the diagonal chain strap on, the iron collar low, a lazy smile to the right",
-   "windup": "feet a short pace apart on the short ankle chain, the flask drawn up beside his right shoulder in both manacled hands, a thumb on the stopper, the diagonal chain strap across his chest, the iron collar low, an amused look",
-   "attack": "feet close on the short ankle chain, a lazy two-handed flick of the open flask to the right, the wrist chain taut, a stinging pink mist spraying out at full reach, the diagonal chain strap on, the iron collar low",
-   "hurt": "knocked back a short step on the ankle chain, the flask hugged to his chest in both manacled hands, the chain strap and iron collar still on, a grimace in his short beard, the sash torn loose, the trousers torn",
-   "victory": "feet a short pace apart on the short ankle chain, sniffing the unstoppered flask held in both manacled hands, eyes shut, the diagonal chain strap across his chest, the iron collar low, a lazy knowing smile",
-   "serious": "feet close on the short ankle chain, the flask held up at eye height in both manacled hands, the wrist chain hanging, the diagonal chain strap on, the iron collar low, a cool level look to the right",
-   "leisure": "feet a short pace apart on the short ankle chain, dabbing rosewater behind one ear, the other manacled hand along on the wrist chain, the diagonal chain strap across his chest, the iron collar low, eyes half shut",
+   "idle": "feet a short pace apart on the short ankle chain, swirling the rosewater flask in both manacled hands at his waist, the heavy chain across his bare chest from shoulder to armpit, the iron collar low, a lazy smile to the right",
+   "windup": "feet a short pace apart on the short ankle chain, the flask drawn up beside his right shoulder in both manacled hands, a thumb on the stopper, the heavy chain across his chest from shoulder to armpit, an amused look",
+   "attack": "feet close on the short ankle chain, a lazy two-handed flick of the open flask to the right, the wrist chain taut, a stinging pink mist spraying out at full reach, the heavy chain across his bare chest swinging",
+   "hurt": "knocked back a short step on the ankle chain, the flask hugged to his chest in both manacled hands, the heavy chain across his chest and the iron collar still on, a grimace in his short beard, the sash torn loose, the trousers torn",
+   "victory": "feet a short pace apart on the short ankle chain, sniffing the unstoppered flask in both manacled hands, eyes shut, the heavy chain across his bare chest from shoulder to armpit, the iron collar low, a lazy knowing smile",
+   "serious": "feet close on the short ankle chain, the flask held up at eye height in both manacled hands, the wrist chain hanging, the heavy chain across his chest from shoulder to armpit, a cool level look to the right",
+   "leisure": "feet a short pace apart on the short ankle chain, dabbing rosewater behind one ear, the other manacled hand along on the wrist chain, the heavy chain across his bare chest from shoulder to armpit, eyes half shut",
    "rest": {
-    "pose": "sitting on the ground with his legs out and the ankle chain slack, leaning back, both manacled hands cradling the flask in his lap, the diagonal chain strap across his chest, the iron collar low",
+    "pose": "sitting on the ground with his legs out and the ankle chain slack, leaning back, both manacled hands cradling the flask in his lap, the heavy chain across his bare chest from shoulder to armpit, the iron collar low",
     "a": "eyes shut, the face tipped up",
     "b": "a lazy yawn, the wrist chain clinking"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "feet a short pace apart on the short ankle chain, pouring rosewater from the flask into one small vial, both manacled hands close together, the diagonal chain strap across his chest, the iron collar low",
+    "pose": "alchemy lab, feet a short pace apart on the short ankle chain, pouring rosewater from the flask into one small vial, both manacled hands close together, the heavy chain across his chest from shoulder to armpit",
     "a": "the flask tipped in his right hand, rosewater running into the small vial in his left, the wrist chain slack",
     "b": "the small vial stoppered and held up beside the flask, both manacled hands together, the wrist chain hanging"
    },
-   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the flask in both manacled hands at his chest, the diagonal chain strap across his chest, the iron collar low",
-   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the flask in both manacled hands at his chest, the iron collar low, the diagonal chain strap across his chest"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the flask in both manacled hands at his chest, the heavy chain across his bare chest from shoulder to armpit, the iron collar low",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the flask in both manacled hands at his chest, the heavy chain across his bare chest from shoulder to armpit"
   },
   "_sheet": {
    "id": "southerner-man/alchemy",
@@ -1525,7 +1525,7 @@
    "before": "distilled lemon and rose waters in a harbour shop and never once hurried a batch",
    "rags_cut": "fitted",
    "pieces": [
-    "harness-diag",
+    "cross-chain",
     "manacles-chained",
     "fetters"
    ],
@@ -1536,9 +1536,9 @@
    }
   },
   "_redo": {
-   "main": "harness-diag",
+   "main": "cross-chain",
    "pieces": [
-    "harness-diag",
+    "cross-chain",
     "manacles-chained",
     "fetters"
    ],
