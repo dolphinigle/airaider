@@ -55,7 +55,7 @@ Copy the dealt row and add these fields:
   - A collar dealt `chain: hanging` has a short length of chain hanging from it. `chain: broken` has a snapped chain hanging from it.
   - Name no other part of the neck or throat.
   - `light` carries no chain at all.
-  - Never write gags, blindfolds, leashes held by someone, studs, spikes, gloss, cages, brands, bruises, welts or wounds. Props such as a chain to the floor belong to sheet poses, never the splash.
+  - Write hide, never leather. No blood or fresh wounds (moderation blocks them); healed scars are fine. SFW means no genitals showing (D-0907); harness, leash chains and stocks are allowed (D-0913). Props such as a chain to the floor belong to sheet poses, never the splash.
 - `keepsake`: one small thing kept from the old life, in its old colour. Name the colour: a faded indigo headband, a red thread bracelet, a brass button on a cord. It is the one coloured thing on an undyed person. No two rows of a table share one.
 - `job_piece`: the one light thing they carry for their work as a thrall: a ladle, a pick, a sack of grain, a ledger and quill, a bundle of firewood. It sits in one hand or one arm, and nothing rides on the shoulder unless it is the trade's load (a sack or a stone block on one shoulder is fine, as in E-0358). Combat-class rows carry a harmless stand-in for the old skill:
   - **Melee:** a wooden practice sword, or a training dummy's padded arm.

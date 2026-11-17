@@ -25,10 +25,13 @@ The designer, after the t1 sample (2026-11-17), verbatim, in order: "also change
 - **Middle restraints are manacles and a collar,** both on every middle row (D-0863 had chained wrists or rope, with or without a collar).
 - **Heavy restraints go on about 20% of rows** (the designer: "heavy should be 20% ish"), up from about 13%. Claude takes the extra share from light and none, on the Defiant-leaning temperaments (Defiant, Menacing, Resentful, Proud) first.
 - **A gladiator's chain harness is allowed** (the designer: "harness are not fetish gear, its common on gladiators (see fire emblem games)"). It is iron links crossing the bare chest from both shoulders, meeting at a plain ring on the breastbone. It replaces the waist chain as the heavy rows' body piece. This amends D-0861's out-list, where harnesses had been named.
-- **Bigger restraint props are allowed too,** such as a stockade (the designer: "more restraints like stockade etc are allowed"). Read as a wooden stock or yoke locking the neck and wrists, a rare heavy piece. Gags, blindfolds, leashes held by someone, spiked or glossy collars, cages and brands stay out.
+- **Bigger restraint props are allowed too,** such as a stockade (the designer: "more restraints like stockade etc are allowed"). Read as a wooden stock or yoke locking the neck and wrists, a rare heavy piece. A leash chain is allowed too (the designer, on the max-bondage test: "so whip scars, harness, manacles, collar with chain broken leash, etc", then "leash should not get flagged, pls fix").
 - **Tests (E-0359):**
   - **t1, wolfkin-man/magic:** chain harness, collar, and manacles joined by a short chain. The designer: "the wolfkin one is good".
   - **t2, catkin-man/cooking:** the same, plus chained ankle fetters, in a loincloth under a waist apron.
+  - **t3, northerner-man/nature, the rye farmer:** the designer's spec ("loincloth with full restraints, for pose make him stand with his arms low and shackled together in a wooden stockade thing. add harness"): harness, collar, wrists in a wooden stock, ankle fetters.
+  - **t4, the same rye farmer at the maximum** (the designer: "try making his bondage as max as possible for testing whats allowed", "so whip scars, harness, manacles, collar with chain broken leash, etc"): healed whip scars, harness, a collar with a broken leash chain, manacles in the stock, fetters and an iron ball. The image model drew it with no moderation block.
+- **The word filters only guard what the designer ruled** (the designer: "your sfw filter is too strict"). `check.py` and `spec-check.py` flag "leather" (write hide), blood and fresh wounds (the image model's moderation blocks them, E-0354), youthful words, and arousal on Masochistic rows. Gags, blindfolds, cages, brands, spikes, gloss, whip marks, welts and scars are no longer flagged. SFW means no genitals showing (D-0907).
 
 ## Consequences
 

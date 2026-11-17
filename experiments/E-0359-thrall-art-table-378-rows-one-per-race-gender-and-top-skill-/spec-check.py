@@ -8,8 +8,8 @@ DEAL = json.load(open(os.path.join(here, 'deal.json')))
 WORKS = sorted({r['skill'] for r in DEAL.values() if r['cls'] == 'Work'})
 tabs = sys.argv[1:] or [os.path.basename(f)[:-5] for f in sorted(glob.glob(os.path.join(here, 'specs', '*.json')))]
 BULGE = 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape'
-FETISH = r'\bleather|\bgag(ged)?\b|blindfold|\bleash|studded|spiked|\bglossy|\bshiny|latex|\bbrand(ed)?\b|\bcage|choker|bondage|\bowner|\bmaster\b|\bmistress\b'
-HARM = r'bruis|\bwelts?\b|whip mark|lash marks|bleed|blood(y|ied)|wound|\bbeaten\b'
+FETISH = r'\bleather'  # the designer: "leather is a bit fetishy" (write hide). SFW means no genitals showing (D-0907); harness, leash, stocks, scars are allowed (D-0913)
+HARM = r'bleed|blood(y|ied)|(?<!chain )wound(?! (once )?round)|\bcuts? (on|across|in) (his|her)'  # blood and fresh wounds trip the image model's moderation (E-0354); healed scars are fine (D-0913)
 TORN = r'\btorn\b|\bripped\b|\brips?\b|shredded|slashed|\btears?\b(?! (of|streaming|in her eyes|in his eyes))|burst open'
 YOUNG = r'petite|loli|child|\bteen|young girl|young boy|\bgirl\b|\bboy\b|\bkid\b|schoolgirl|\bcute\b|giggl|\bpout|\bwaif|\btiny\b'
 AROUSE = r'arous|pleasure|\bmoan|blush|flushed|panting|lewd|\bsexy|seductive|lick(ing)? (his|her) lips'

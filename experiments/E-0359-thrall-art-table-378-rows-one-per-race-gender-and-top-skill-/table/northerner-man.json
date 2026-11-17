@@ -230,18 +230,21 @@
   "body_hair": "light",
   "weight": "heavy",
   "pieces": [
+   "a gladiator's chain harness",
+   "a collar with a broken leash chain",
+   "iron manacles, the wrists bound in a heavy wooden stock",
    "iron fetters at both ankles joined by a short chain",
-   "a heavy wooden block locked round one ankle"
+   "an iron ball on a chain at one ankle"
   ],
-  "collar": "none",
+  "collar": "iron",
   "name": "Slavic rye-farmer thrall",
   "before": "a rye farmer who led his village with pitchforks against the raiders, and lost",
   "personality": "hot-blooded, stubborn, a fighter for his own",
   "expression": "a furious glare, the teeth gritted",
   "look": "a Slavic face: a cropped strawberry-blond crown, a short rough strawberry-blond beard, ruddy freckled skin, fierce sea-green eyes, wide flat cheekbones, a square jaw with a cleft",
   "body_note": "huge ruddy fair chest and arms, a light dusting of strawberry-blond hair on the chest",
-  "rags": "short sackcloth trousers rolled to the knee and tied with twine, his chest bare, bare muddy feet",
-  "restraints": "iron fetters at both ankles joined by a short chain, and a heavy wooden block locked round one ankle",
+  "rags": "a plain sackcloth loincloth hanging to mid-thigh, tied at the waist with twine, his chest bare, bare muddy feet",
+  "restraints": "a gladiator's chain harness of plain iron links crossing his bare chest in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, heavy iron manacles on both wrists, the wrists bound side by side in a heavy wooden stock, a thick plank of plain dark wood locked shut with iron hinges, held low in front of his hips, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at his right ankle",
   "keepsake": "a sprig of dried cornflowers, still blue, tucked behind one ear",
   "job_piece": "a sack of seed grain on one shoulder",
   "colors": [
@@ -258,7 +261,8 @@
     "#4a6fc0"
    ]
   ],
-  "height_cm": 187
+  "height_cm": 187,
+  "gear": "a small sack of seed grain slung on a rope across his back"
  },
  {
   "id": "northerner-man/athletics",
