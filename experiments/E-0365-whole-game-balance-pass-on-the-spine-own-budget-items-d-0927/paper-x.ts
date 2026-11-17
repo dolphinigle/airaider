@@ -34,7 +34,7 @@ function xTable(X: number[]): void {
     console.log(`| T${t} | ${r(X[t - 1]!, 3)} | ${on.filter(i => i.good && i.tier === t).length} | ${r(w)} | ${p} | ${r((w - prevW) / (p - prevP), 4)} | ${pct(w / SPINE_ANCHOR[t - 1]!)} | ${r(wpSplit(on, NEEDS))} | ${r(tw)} | ${pct(tw / w)} | ${r(wpSplit(tOn, DREADS, 2))} |`);
     prevW = w; prevP = p;
   }
-  console.log('\nMorale per WP by step (D-0932; a merc item; a dread item gives twice the points for the same WP):\n');
+  console.log('\nMorale per WP by step (D-0936: the price is flat; a dread item gives twice the points for the same WP):\n');
   console.log('| from its own tier | at its tier: WP, points, points a WP | step to T2: extra WP, points a WP | to T3 | to T4 |');
   console.log('|---|---|---|---|---|');
   for (let own = 1; own <= 4; own++) {
@@ -69,10 +69,18 @@ for (const g of goods) {
 }
 console.log(`\nRecipes dearer than their good: ${over}.`);
 
-console.log('\n### Prestige by step (D-0933): what each further rung asks\n');
-console.log('| rung | Prestige held it asks | the step from the rung below | of a Prestige hand at Lv 10 / 15 (spine 4.31 / 5.32 x 31 Prestige a WP) | research cost then (Morale / Prestige section, n-th node) |');
-console.log('|---|---|---|---|---|');
+const SPINE = [1.10, 1.49, 1.49, 1.87, 2.25, 2.64, 2.64, 3.03, 3.41, 4.31, 4.75, 4.75, 4.75, 4.75, 5.32, 5.32, 5.81, 5.81, 6.23, 6.23];
+console.log('\n### Morale by level (D-0936): the Morale a level needs and the WP a merc-week of goods that buys it at the flat price\n');
+const c = P.morale.itemWp[0]!;
+console.log(`A point costs ${c} WP a merc-week at every tier and step. The goods' WP below ignores service points and relics (they lower it).\n`);
+console.log('| Lv | Morale needed | the step from the level below | x the Lv 4 step | WP a merc-week of goods | share of its spine |');
+console.log('|---|---|---|---|---|---|');
+const f = P.morale.forLevel, s4 = f[4]! - f[3]!;
+for (let L = 2; L <= 20; L++) { const st = f[L]! - f[L - 1]!; console.log(`| ${L} | ${f[L]} | +${r(st, 1)} | ${r(st / s4, 1)} | ${r(c * f[L]!)} | ${pct((c * f[L]!) / SPINE[L - 1]!)} |`); }
+console.log(`\n### Prestige by rung (D-0936): the price of a Prestige point is flat (1 WP of a Prestige hand's work holds ${P.prestige.buildingPerW}); each further rung asks more\n`);
+console.log('| rung | Prestige held it asks | the step from the rung below | WP a week of Prestige work that holds it | Prestige hands at Lv 10 / 15 (spine 4.31 / 5.32) | the step in hands at Lv 10 |');
+console.log('|---|---|---|---|---|---|');
 for (const k of [1, 5, 10, 20, 30, 40, 50, 60]) {
   const h = rungAt(k), step = h - rungAt(k - 1), n = Math.min(6, Math.floor(k / 8));
-  console.log(`| ${k} | ${Math.round(h)} | +${Math.round(step)} | ${r(step / (4.31 * P.prestige.buildingPerW))} / ${r(step / (5.32 * P.prestige.buildingPerW))} hands | ${5 + n} / ${5 + 5 * n} |`);
+  console.log(`| ${k} | ${Math.round(h)} | +${Math.round(step)} | ${r(h / P.prestige.buildingPerW, 1)} | ${r(h / (4.31 * P.prestige.buildingPerW), 1)} / ${r(h / (5.32 * P.prestige.buildingPerW), 1)} | ${r(step / (4.31 * P.prestige.buildingPerW))} |`); void n;
 }

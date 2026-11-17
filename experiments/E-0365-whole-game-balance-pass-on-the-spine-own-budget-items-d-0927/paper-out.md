@@ -1,111 +1,111 @@
 
-### X = 0.019 / 0.042 / 0.069 / 0.101 WP a week an item
+### X = 0.018 / 0.036 / 0.054 / 0.072 WP a week an item
 
 | tier | X | goods items (merc) | merc basket, every need to T | points | step WP a point | share of anchor spine | split basket (main) | thrall dreads to T | thrall ÷ merc | split thrall (main) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T1 | 0.019 | 5 | 0.10 | 6 | 0.0158 | 3% | 0.75 | 0.10 | 100% | 0.60 |
-| T2 | 0.042 | 16 | 0.77 | 40 | 0.0198 | 16% | 1.26 | 0.39 | 51% | 0.78 |
-| T3 | 0.069 | 16 | 1.87 | 91 | 0.0216 | 32% | 2.09 | 1.01 | 54% | 1.35 |
-| T4 | 0.101 | 17 | 3.59 | 163 | 0.0238 | 58% | 3.49 | 2.02 | 56% | 2.26 |
+| T1 | 0.018 | 5 | 0.09 | 6 | 0.0150 | 3% | 0.75 | 0.09 | 100% | 0.60 |
+| T2 | 0.036 | 16 | 0.67 | 40 | 0.0169 | 14% | 1.26 | 0.34 | 51% | 0.78 |
+| T3 | 0.054 | 16 | 1.53 | 91 | 0.0169 | 26% | 2.09 | 0.83 | 54% | 1.35 |
+| T4 | 0.072 | 17 | 2.75 | 163 | 0.0170 | 44% | 3.49 | 1.55 | 56% | 2.26 |
 
-Morale per WP by step (D-0932; a merc item; a dread item gives twice the points for the same WP):
+Morale per WP by step (D-0936: the price is flat; a dread item gives twice the points for the same WP):
 
 | from its own tier | at its tier: WP, points, points a WP | step to T2: extra WP, points a WP | to T3 | to T4 |
 |---|---|---|---|---|
-| T1 | 0.019, 1, 52.6 | +0.023, 43.5 | +0.027, 37.0 | +0.032, 31.3 |
-| T2 | 0.042, 2, 47.6 | - | +0.027, 37.0 | +0.032, 31.3 |
-| T3 | 0.069, 3, 43.5 | - | - | +0.032, 31.3 |
-| T4 | 0.101, 4, 39.6 | - | - | - |
+| T1 | 0.018, 1, 55.6 | +0.018, 55.6 | +0.018, 55.6 | +0.018, 55.6 |
+| T2 | 0.036, 2, 55.6 | - | +0.018, 55.6 | +0.018, 55.6 |
+| T3 | 0.054, 3, 55.6 | - | - | +0.018, 55.6 |
+| T4 | 0.072, 4, 55.6 | - | - | - |
 
 ### Max spending: every good of a need at tier 4 (D-0929 point 4)
 
 | need | good (own tier) | WP a unit-week | units a unit-week | points |
 |---|---|---|---|---|
-| Hygiene | wood (T1) | 0.101 | 0.101 | 4 |
-| Hygiene | soap (T2) | 0.101 | 0.042 | 4 |
-| Hygiene | coal (T2) | 0.101 | 0.051 | 4 |
-| Hygiene | oil (T2) | 0.101 | 0.046 | 4 |
-| Hygiene | wool (T3) | 0.101 | 0.023 | 4 |
-| Hygiene | salt (T3) | 0.101 | 0.023 | 4 |
-| Hygiene | pottery (T3) | 0.101 | 0.023 | 4 |
-| Hygiene | fire essence (T4) | 0.101 | 0.009 | 4 |
-| Hygiene | dye (T4) | 0.101 | 0.010 | 4 |
-| Hygiene | fragrance (T4) | 0.101 | 0.009 | 4 |
-| Food | vegetables (T1) | 0.101 | 0.101 | 4 |
-| Food | fish (T2) | 0.101 | 0.051 | 4 |
-| Food | fruit (T2) | 0.101 | 0.051 | 4 |
-| Food | mushrooms (T2) | 0.101 | 0.051 | 4 |
-| Food | meal (T3) | 0.101 | 0.021 | 4 |
-| Food | bread (T3) | 0.101 | 0.021 | 4 |
-| Food | cheese (T3) | 0.101 | 0.021 | 4 |
-| Food | sweets (T4) | 0.101 | 0.009 | 4 |
-| Food | feast (T4) | 0.101 | 0.009 | 4 |
-| Food | roast (T4) | 0.101 | 0.010 | 4 |
-| Drink | water (T1) | 0.101 | 0.101 | 4 |
-| Drink | milk (T2) | 0.101 | 0.046 | 4 |
-| Drink | juice (T2) | 0.101 | 0.046 | 4 |
-| Drink | woodenware (T2) | 0.101 | 0.046 | 4 |
-| Drink | beer (T3) | 0.101 | 0.021 | 4 |
-| Drink | wine (T3) | 0.101 | 0.021 | 4 |
-| Drink | tea (T3) | 0.101 | 0.021 | 4 |
-| Drink | liqueur (T4) | 0.101 | 0.009 | 4 |
-| Drink | glassware (T4) | 0.101 | 0.023 | 4 |
-| Drink | frost essence (T4) | 0.101 | 0.008 | 4 |
-| Clothing | linen (T1) | 0.101 | 0.092 | 4 |
-| Clothing | basic clothes (T2) | 0.101 | 0.038 | 4 |
-| Clothing | boots (T2) | 0.101 | 0.038 | 4 |
-| Clothing | leather (T2) | 0.101 | 0.042 | 4 |
-| Clothing | belts and clasps (T3) | 0.101 | 0.019 | 4 |
-| Clothing | cloak (T3) | 0.101 | 0.021 | 4 |
-| Clothing | gloves (T3) | 0.101 | 0.019 | 4 |
-| Clothing | fine clothes (T4) | 0.101 | 0.009 | 4 |
-| Clothing | jewelry (T4) | 0.101 | 0.009 | 4 |
-| Clothing | fine boots (T4) | 0.101 | 0.009 | 4 |
-| Medicine | herbs (T1) | 0.101 | 0.101 | 4 |
-| Medicine | bandages (T2) | 0.101 | 0.042 | 4 |
-| Medicine | salve (T2) | 0.101 | 0.042 | 4 |
-| Medicine | planks (T2) | 0.101 | 0.046 | 4 |
-| Medicine | potion (T3) | 0.101 | 0.017 | 4 |
-| Medicine | iron tools (T3) | 0.101 | 0.021 | 4 |
-| Medicine | spirits (T3) | 0.101 | 0.019 | 4 |
-| Medicine | medicines (T4) | 0.101 | 0.009 | 4 |
-| Medicine | spirit essence (T4) | 0.101 | 0.009 | 4 |
-| Medicine | steel tools (T4) | 0.101 | 0.019 | 4 |
-| Entertainment | games (T2) | 0.101 | 0.042 | 4 |
-| Entertainment | parchment (T3) | 0.101 | 0.021 | 4 |
-| Entertainment | lightning essence (T4) | 0.101 | 0.010 | 4 |
-| Entertainment | ink (T4) | 0.101 | 0.010 | 4 |
-| Keep | vegetables (T1) | 0.101 | 0.101 | 8 |
-| Keep | herbs (T1) | 0.101 | 0.101 | 8 |
-| Keep | linen (T1) | 0.101 | 0.092 | 8 |
-| Keep | gruel (T2) | 0.101 | 0.046 | 8 |
-| Keep | basic clothes (T2) | 0.101 | 0.038 | 8 |
-| Keep | soap (T2) | 0.101 | 0.042 | 8 |
-| Keep | bandages (T2) | 0.101 | 0.042 | 8 |
-| Keep | bread (T3) | 0.101 | 0.021 | 8 |
-| Keep | juice (T3) | 0.101 | 0.046 | 8 |
-| Keep | boots (T3) | 0.101 | 0.038 | 8 |
-| Keep | woodenware (T3) | 0.101 | 0.046 | 8 |
-| Keep | wood (T3) | 0.101 | 0.101 | 8 |
-| Keep | meal (T4) | 0.101 | 0.021 | 8 |
-| Keep | cloak (T4) | 0.101 | 0.021 | 8 |
-| Keep | cheese (T4) | 0.101 | 0.021 | 8 |
-| Keep | potion (T4) | 0.101 | 0.017 | 8 |
-| Keep | beer (T4) | 0.101 | 0.021 | 8 |
-| Keep | games (T4) | 0.101 | 0.042 | 8 |
-| Discipline | wood (T1) | 0.101 | 0.101 | 8 |
-| Discipline | water (T1) | 0.101 | 0.101 | 8 |
-| Discipline | rope (T2) | 0.101 | 0.046 | 8 |
-| Discipline | leather (T2) | 0.101 | 0.042 | 8 |
-| Discipline | stone (T2) | 0.101 | 0.051 | 8 |
-| Discipline | meat (T3) | 0.101 | 0.023 | 8 |
-| Discipline | iron tools (T3) | 0.101 | 0.021 | 8 |
-| Discipline | practice weapons (T3) | 0.101 | 0.021 | 8 |
-| Discipline | cages (T3) | 0.101 | 0.021 | 8 |
-| Discipline | dark essence (T4) | 0.101 | 0.009 | 8 |
-| Discipline | steel tools (T4) | 0.101 | 0.019 | 8 |
-| Discipline | beasts (T4) | 0.101 | 0.009 | 8 |
-| Discipline | roast (T4) | 0.101 | 0.010 | 8 |
+| Hygiene | wood (T1) | 0.072 | 0.072 | 4 |
+| Hygiene | soap (T2) | 0.072 | 0.030 | 4 |
+| Hygiene | coal (T2) | 0.072 | 0.036 | 4 |
+| Hygiene | oil (T2) | 0.072 | 0.033 | 4 |
+| Hygiene | wool (T3) | 0.072 | 0.016 | 4 |
+| Hygiene | salt (T3) | 0.072 | 0.016 | 4 |
+| Hygiene | pottery (T3) | 0.072 | 0.016 | 4 |
+| Hygiene | fire essence (T4) | 0.072 | 0.006 | 4 |
+| Hygiene | dye (T4) | 0.072 | 0.007 | 4 |
+| Hygiene | fragrance (T4) | 0.072 | 0.006 | 4 |
+| Food | vegetables (T1) | 0.072 | 0.072 | 4 |
+| Food | fish (T2) | 0.072 | 0.036 | 4 |
+| Food | fruit (T2) | 0.072 | 0.036 | 4 |
+| Food | mushrooms (T2) | 0.072 | 0.036 | 4 |
+| Food | meal (T3) | 0.072 | 0.015 | 4 |
+| Food | bread (T3) | 0.072 | 0.015 | 4 |
+| Food | cheese (T3) | 0.072 | 0.015 | 4 |
+| Food | sweets (T4) | 0.072 | 0.007 | 4 |
+| Food | feast (T4) | 0.072 | 0.007 | 4 |
+| Food | roast (T4) | 0.072 | 0.007 | 4 |
+| Drink | water (T1) | 0.072 | 0.072 | 4 |
+| Drink | milk (T2) | 0.072 | 0.033 | 4 |
+| Drink | juice (T2) | 0.072 | 0.033 | 4 |
+| Drink | woodenware (T2) | 0.072 | 0.033 | 4 |
+| Drink | beer (T3) | 0.072 | 0.015 | 4 |
+| Drink | wine (T3) | 0.072 | 0.015 | 4 |
+| Drink | tea (T3) | 0.072 | 0.015 | 4 |
+| Drink | liqueur (T4) | 0.072 | 0.006 | 4 |
+| Drink | glassware (T4) | 0.072 | 0.016 | 4 |
+| Drink | frost essence (T4) | 0.072 | 0.006 | 4 |
+| Clothing | linen (T1) | 0.072 | 0.065 | 4 |
+| Clothing | basic clothes (T2) | 0.072 | 0.027 | 4 |
+| Clothing | boots (T2) | 0.072 | 0.027 | 4 |
+| Clothing | leather (T2) | 0.072 | 0.030 | 4 |
+| Clothing | belts and clasps (T3) | 0.072 | 0.014 | 4 |
+| Clothing | cloak (T3) | 0.072 | 0.015 | 4 |
+| Clothing | gloves (T3) | 0.072 | 0.014 | 4 |
+| Clothing | fine clothes (T4) | 0.072 | 0.007 | 4 |
+| Clothing | jewelry (T4) | 0.072 | 0.007 | 4 |
+| Clothing | fine boots (T4) | 0.072 | 0.006 | 4 |
+| Medicine | herbs (T1) | 0.072 | 0.072 | 4 |
+| Medicine | bandages (T2) | 0.072 | 0.030 | 4 |
+| Medicine | salve (T2) | 0.072 | 0.030 | 4 |
+| Medicine | planks (T2) | 0.072 | 0.033 | 4 |
+| Medicine | potion (T3) | 0.072 | 0.012 | 4 |
+| Medicine | iron tools (T3) | 0.072 | 0.015 | 4 |
+| Medicine | spirits (T3) | 0.072 | 0.014 | 4 |
+| Medicine | medicines (T4) | 0.072 | 0.006 | 4 |
+| Medicine | spirit essence (T4) | 0.072 | 0.006 | 4 |
+| Medicine | steel tools (T4) | 0.072 | 0.014 | 4 |
+| Entertainment | games (T2) | 0.072 | 0.030 | 4 |
+| Entertainment | parchment (T3) | 0.072 | 0.015 | 4 |
+| Entertainment | lightning essence (T4) | 0.072 | 0.007 | 4 |
+| Entertainment | ink (T4) | 0.072 | 0.007 | 4 |
+| Keep | vegetables (T1) | 0.072 | 0.072 | 8 |
+| Keep | herbs (T1) | 0.072 | 0.072 | 8 |
+| Keep | linen (T1) | 0.072 | 0.065 | 8 |
+| Keep | gruel (T2) | 0.072 | 0.033 | 8 |
+| Keep | basic clothes (T2) | 0.072 | 0.027 | 8 |
+| Keep | soap (T2) | 0.072 | 0.030 | 8 |
+| Keep | bandages (T2) | 0.072 | 0.030 | 8 |
+| Keep | bread (T3) | 0.072 | 0.015 | 8 |
+| Keep | juice (T3) | 0.072 | 0.033 | 8 |
+| Keep | boots (T3) | 0.072 | 0.027 | 8 |
+| Keep | woodenware (T3) | 0.072 | 0.033 | 8 |
+| Keep | wood (T3) | 0.072 | 0.072 | 8 |
+| Keep | meal (T4) | 0.072 | 0.015 | 8 |
+| Keep | cloak (T4) | 0.072 | 0.015 | 8 |
+| Keep | cheese (T4) | 0.072 | 0.015 | 8 |
+| Keep | potion (T4) | 0.072 | 0.012 | 8 |
+| Keep | beer (T4) | 0.072 | 0.015 | 8 |
+| Keep | games (T4) | 0.072 | 0.030 | 8 |
+| Discipline | wood (T1) | 0.072 | 0.072 | 8 |
+| Discipline | water (T1) | 0.072 | 0.072 | 8 |
+| Discipline | rope (T2) | 0.072 | 0.033 | 8 |
+| Discipline | leather (T2) | 0.072 | 0.030 | 8 |
+| Discipline | stone (T2) | 0.072 | 0.036 | 8 |
+| Discipline | meat (T3) | 0.072 | 0.016 | 8 |
+| Discipline | iron tools (T3) | 0.072 | 0.015 | 8 |
+| Discipline | practice weapons (T3) | 0.072 | 0.015 | 8 |
+| Discipline | cages (T3) | 0.072 | 0.015 | 8 |
+| Discipline | dark essence (T4) | 0.072 | 0.006 | 8 |
+| Discipline | steel tools (T4) | 0.072 | 0.014 | 8 |
+| Discipline | beasts (T4) | 0.072 | 0.007 | 8 |
+| Discipline | roast (T4) | 0.072 | 0.007 | 8 |
 
 ### The chain premium (D-0930): value = frame x (1 + 0.1)^depth
 
@@ -189,15 +189,41 @@ Morale per WP by step (D-0932; a merc item; a dread item gives twice the points 
 
 Recipes dearer than their good: 0.
 
-### Prestige by step (D-0933): what each further rung asks
+### Morale by level (D-0936): the Morale a level needs and the WP a merc-week of goods that buys it at the flat price
 
-| rung | Prestige held it asks | the step from the rung below | of a Prestige hand at Lv 10 / 15 (spine 4.31 / 5.32 x 31 Prestige a WP) | research cost then (Morale / Prestige section, n-th node) |
-|---|---|---|---|---|
-| 1 | 61 | +28 | 0.21 / 0.17 hands | 5 / 5 |
-| 5 | 117 | +16 | 0.12 / 0.10 hands | 5 / 5 |
-| 10 | 209 | +20 | 0.15 / 0.12 hands | 6 / 10 |
-| 20 | 469 | +30 | 0.22 / 0.18 hands | 7 / 15 |
-| 30 | 829 | +40 | 0.30 / 0.24 hands | 8 / 20 |
-| 40 | 1289 | +50 | 0.37 / 0.30 hands | 10 / 30 |
-| 50 | 1849 | +60 | 0.45 / 0.36 hands | 11 / 35 |
-| 60 | 2509 | +70 | 0.52 / 0.42 hands | 11 / 35 |
+A point costs 0.018 WP a merc-week at every tier and step. The goods' WP below ignores service points and relics (they lower it).
+
+| Lv | Morale needed | the step from the level below | x the Lv 4 step | WP a merc-week of goods | share of its spine |
+|---|---|---|---|---|---|
+| 2 | 0 | +0.0 | 0.0 | 0.00 | 0% |
+| 3 | 1.5 | +1.5 | 1.5 | 0.03 | 2% |
+| 4 | 2.5 | +1.0 | 1.0 | 0.04 | 2% |
+| 5 | 3 | +0.5 | 0.5 | 0.05 | 2% |
+| 6 | 3.5 | +0.5 | 0.5 | 0.06 | 2% |
+| 7 | 4.1 | +0.6 | 0.6 | 0.07 | 3% |
+| 8 | 5.6 | +1.5 | 1.5 | 0.10 | 3% |
+| 9 | 7.6 | +2.0 | 2.0 | 0.14 | 4% |
+| 10 | 10.3 | +2.7 | 2.7 | 0.19 | 4% |
+| 11 | 13.9 | +3.6 | 3.6 | 0.25 | 5% |
+| 12 | 18.9 | +5.0 | 5.0 | 0.34 | 7% |
+| 13 | 25.7 | +6.8 | 6.8 | 0.46 | 10% |
+| 14 | 35 | +9.3 | 9.3 | 0.63 | 13% |
+| 15 | 47.5 | +12.5 | 12.5 | 0.85 | 16% |
+| 16 | 64.5 | +17.0 | 17.0 | 1.16 | 22% |
+| 17 | 87.7 | +23.2 | 23.2 | 1.58 | 27% |
+| 18 | 119 | +31.3 | 31.3 | 2.14 | 37% |
+| 19 | 162 | +43.0 | 43.0 | 2.92 | 47% |
+| 20 | 220 | +58.0 | 58.0 | 3.96 | 64% |
+
+### Prestige by rung (D-0936): the price of a Prestige point is flat (1 WP of a Prestige hand's work holds 31); each further rung asks more
+
+| rung | Prestige held it asks | the step from the rung below | WP a week of Prestige work that holds it | Prestige hands at Lv 10 / 15 (spine 4.31 / 5.32) | the step in hands at Lv 10 |
+|---|---|---|---|---|---|
+| 1 | 60 | +27 | 1.9 | 0.4 / 0.4 | 0.20 |
+| 5 | 117 | +17 | 3.8 | 0.9 / 0.7 | 0.13 |
+| 10 | 219 | +23 | 7.1 | 1.6 / 1.3 | 0.17 |
+| 20 | 529 | +37 | 17.1 | 4.0 / 3.2 | 0.28 |
+| 30 | 979 | +51 | 31.6 | 7.3 / 5.9 | 0.38 |
+| 40 | 1569 | +65 | 50.6 | 11.7 / 9.5 | 0.49 |
+| 50 | 2299 | +79 | 74.2 | 17.2 / 13.9 | 0.59 |
+| 60 | 3169 | +93 | 102.2 | 23.7 / 19.2 | 0.70 |

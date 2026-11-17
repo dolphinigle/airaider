@@ -259,12 +259,10 @@ export const P = {
     // basket (5.68 -> 3.46 WP a merc-week) is what a top home worker makes net of wage at week 211-240 (6.1 WP, 26 g)
     // D-0927, D-0928 (E-0365 paper-x.ts): itemWp is X, the WP a week ONE item draws (units = X / goodValue), whatever else is on; was a
     // share of the split basket (basketQ 0.15 x 1 / 1.5 / 3.5 / 7 over the items on). D-0929, D-0931: a good raised to tier T draws X[T]
-    // and gives tier T's points, so X must rise with the tier; D-0932, D-0933: Morale grows less than linearly, so a point's cost rises:
-    // X[T] = c x T x 1.1^(T-1), c 0.019 (WP a point 0.019 / 0.021 / 0.023 / 0.025; each step up's extra WP 0.023 / 0.027 / 0.032 for one
-    // more point). Every need to tier 1 / 2 / 3 / 4: 0.10 / 0.77 / 1.87 / 3.58 WP a merc-week (main 0.75 / 1.26 / 2.09 / 3.49): tiers 3 and
-    // 4 as before, tier 4 a luxury quest gold carries (balance.md rec. 4; the 40% pattern would need a tier-4 point a third of a tier-3
-    // one), tiers 1 and 2 cheaper, the price of a rising point cost under D-0300's anchors (the tier-1 point is the cheapest)
-    itemWp: [0.019, 0.042, 0.069, 0.101],
+    // and gives tier T's points. D-0936: a Morale point's price is fixed, X[T] = c x T, c 0.018 (the climb lives in forLevel below):
+    // every need to tier 1 / 2 / 3 / 4 is 0.09 / 0.67 / 1.53 / 2.75 WP a merc-week (main 0.75 / 1.26 / 2.09 / 3.49; 44% of Lv 20's spine,
+    // near the guide's 40% pattern), every good raised to tier 4 (for Lv 20) 3.9
+    itemWp: [0.018, 0.036, 0.054, 0.072],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
@@ -280,7 +278,11 @@ export const P = {
     // E-0102 (BT-002): Lv 10-13 steps 11 / 18 / 26 / 36 -> 12 / 21 / 30 / 41 and Lv 15-17 58 / 71 / 84 -> 60 / 73 / 87 (the Morale-walled share sat at 8-9% of mercs with the Farm fix, the line is 10-40%; anchors Lv 9, 14, 18 stay)
     // Lv 10-13 / 15-17 most of the way back toward E-0039 r3's 12 / 18 / 25 / 34 (8 / 14 / 21 / 31 left the Morale-walled share at 7-9% of mercs, the line is 10-40%); the anchors (Lv 9, 14, 18, 20) stay
     // D-0526 (E-0183, Fable's lever): Lv 10-13 12 / 21 / 30 / 41 -> 18 / 27 / 35 / 42 (the Morale gate sat at 15-20% in weeks 31-90, aim 25-40; Morale supported ~3 levels over the mean level); anchors Lv 9 and 14 stay
-    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4, 4.5, 5, 18, 27, 35, 42, 44, 60, 73, 87, 95, 125, 165],
+    // D-0936 (E-0365): the requirement climbs instead of the price: from Lv 7 each level needs about 1.36x the last (Lv 9 7.6, Lv 14 35,
+    // Lv 18 119, Lv 20 220; the Lv 19 -> 20 step, 58, is 100x the Lv 4 -> 5 one); every need through tier 1 / 2 / 3 / 4 with its service
+    // supports about Lv 9 / 14 / 17 / 19 (D-0300's anchors, the top a level lower), and Lv 20 needs goods raised on their bars (D-0931).
+    // Lv 3-6 keep BT-002's 1.5 / 2.5 / 3 / 3.5. Was 4 / 4.5 / 5 at Lv 7-9, 18 / 27 / 35 / 42 / 44 at Lv 10-14, 60 / 73 / 87 / 95 / 125 / 165
+    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4.1, 5.6, 7.6, 10.3, 13.9, 18.9, 25.7, 35, 47.5, 64.5, 87.7, 119, 162, 220],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
@@ -319,7 +321,9 @@ export const P = {
     // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
     // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
     ladder: {
-      first: 33, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // E-0260 (D-0665, D-0666): 30 -> 33, above a lone Library's starting Scribe (31 x work 1.0-1.02 in week 1) and reached as the Scribe's work grows (weeks 2 to 4 at 35 in round r3). BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      // D-0936 (E-0365): linear 11 -> 10, quad 0.5 -> 0.7: a Prestige point's price stays (buildingPerW 31), each further rung's step climbs
+      // faster (Prestige held at rung 20 +13%, 40 +22%, 60 +26%; a rung's step 27 at rung 1, 93 at rung 60, was 70)
+      first: 33, linear: 10, quad: 0.7, afterFirst: 16, round: 1, firstStar: 3, // E-0260 (D-0665, D-0666): 30 -> 33, above a lone Library's starting Scribe (31 x work 1.0-1.02 in week 1) and reached as the Scribe's work grows (weeks 2 to 4 at 35 in round r3). BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
