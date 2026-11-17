@@ -1824,7 +1824,11 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || bs.tier < placeTier(b); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
-  if (n.id === SQUAD3_NODE) return s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length >= 3 ? HABITS.squad3Want : 0;
+  // D-0940: Squads of three once three fighters are fit to go, and the War Room's tier-2 step that opens it (E-0367: at the 70 of the
+  // way-to-Nightmare rule the step waited 30-70 weeks behind other buys with gold piling)
+  const squad3 = !bs.nodes[SQUAD3_NODE] && s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length >= 3;
+  if (n.id === SQUAD3_NODE) return squad3 ? HABITS.squad3Want : 0;
+  if (b === 'War Room' && kind === 'tier' && n.id === `t${treeOf(b).find(x => x.id === SQUAD3_NODE)?.tier}` && squad3) return HABITS.squad3Want;
   // D-0804: the War Room's steps to tier 3 are the way to the Nightmare quests upgrade: wanted a little below it once Hard quests stands
   if (b === 'War Room' && kind === 'tier' && (n.id === 't2' || n.id === 't3') && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
   if (AVENUE_OF[b]) { const v = avenueNode(s, b, kind, staffed); if (v != null) return v; } // the gold avenues' upgrades are the player's spec (D-0409)

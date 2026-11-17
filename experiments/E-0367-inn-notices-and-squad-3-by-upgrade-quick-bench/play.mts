@@ -27,7 +27,7 @@ for (let seed = 1; seed <= seeds; seed++) {
     const h = s.history.length;
     if ((h === 60 || h === 120) && !at[h]) at[h] = { r: rungsPaid(s), g: s.gold };
   }
-  const q = s.history.filter((w: S) => w.quest), won = q.filter((w: S) => w.quest.outcome === 'won').length;
+  const q = s.history.filter((w: S) => w.quest), won = q.filter((w: S) => w.quest.outcome === 'win').length;
   const has = got.filter(x => x.star > 1).length, mean = got.length ? got.reduce((a, x) => a + x.star, 0) / got.length : NaN;
   const meanHas = has ? got.filter(x => x.star > 1).reduce((a, x) => a + x.star, 0) / has : NaN;
   rows.push([`seed ${seed}`, `squad3 wk ${sq3 ?? '-'}`, `notice wk ${bought['special:Wanted notice'] ?? '-'}`, `Squads-of-three wk ${bought['special:Squads of three'] ?? '-'}`,

@@ -22,7 +22,7 @@ D-0940: squad 3 opens by a War Room upgrade the player clicks, not by the third 
    - Size 3 = `squad3Open(s)` (the upgrade bought and running, as `hardOpen`) and at least three mercs with a battle skill, at any level.
    - The size is never above the roster.
 3. **`nextSquadStep`** returns `{ size, line, short }` in words for both UIs. Before the upgrade, `line` names it ("with the War Room's Squads of Three upgrade (War Room tier 2)") and adds a missing third fighter. Once bought, it says a 3rd fighter is wanted.
-4. **Auto-player:** `HABITS.squad3Want` 84 (between Nightmare 80 and Hard 88) once three fighters are fit to go (at most `maxInjuriesToGo` injuries), else 0. The War Room's tier-2 step is already wanted at 70 once Hard Quests stands.
+4. **Auto-player:** `HABITS.squad3Want` 84 (between Nightmare 80 and Hard 88) once three fighters are fit to go (at most `maxInjuriesToGo` injuries), else 0. The War Room's tier-2 step scores the same while the upgrade is not bought. In E-0367's first run the step sat at the way-to-Nightmare rule's 70, and seed 3 waited until week 85 with 8-9 fighters and gold piling.
 
 ## Consequences
 
