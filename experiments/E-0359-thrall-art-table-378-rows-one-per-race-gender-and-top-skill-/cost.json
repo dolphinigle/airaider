@@ -19894,5 +19894,181 @@
   },
   "syncPrice": 0.03679,
   "cost": 0.0184
+ },
+ {
+  "at": "2026-11-17T05:36:33.806Z",
+  "run": "heavy3",
+  "tag": "dragonkin-man__smithing-splash",
+  "quality": "medium",
+  "batch": "batch_6afbe6eab23c81908ae121cdcd2da1c6",
+  "usage": {
+   "input_tokens": 1105,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1105
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1544
+  },
+  "syncPrice": 0.01869,
+  "cost": 0.00935
+ },
+ {
+  "at": "2026-11-17T05:36:33.812Z",
+  "run": "heavy3",
+  "tag": "northerner-man__cooking-splash",
+  "quality": "medium",
+  "batch": "batch_6afbe6eab23c81908ae121cdcd2da1c6",
+  "usage": {
+   "input_tokens": 1123,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1123
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1562
+  },
+  "syncPrice": 0.01878,
+  "cost": 0.00939
+ },
+ {
+  "at": "2026-11-17T05:36:33.818Z",
+  "run": "heavy3",
+  "tag": "westerner-man__magic-splash",
+  "quality": "medium",
+  "batch": "batch_6afbe6eab23c81908ae121cdcd2da1c6",
+  "usage": {
+   "input_tokens": 1003,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1003
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1442
+  },
+  "syncPrice": 0.01818,
+  "cost": 0.00909
+ },
+ {
+  "at": "2026-11-17T05:36:33.822Z",
+  "run": "heavy3",
+  "tag": "easterner-woman__leadership-splash",
+  "quality": "medium",
+  "batch": "batch_6afbe6eab23c81908ae121cdcd2da1c6",
+  "usage": {
+   "input_tokens": 1020,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1020
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1459
+  },
+  "syncPrice": 0.01827,
+  "cost": 0.00914
+ },
+ {
+  "at": "2026-11-17T05:40:50.907Z",
+  "run": "heavy3",
+  "tag": "dragonkin-man__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afbe7eb180c8190b3bcdc295447a656",
+  "usage": {
+   "input_tokens": 4070,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2214
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4448
+  },
+  "syncPrice": 0.03726,
+  "cost": 0.01863
+ },
+ {
+  "at": "2026-11-17T05:40:50.921Z",
+  "run": "heavy3",
+  "tag": "northerner-man__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afbe7eb180c8190b3bcdc295447a656",
+  "usage": {
+   "input_tokens": 4133,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2277
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4511
+  },
+  "syncPrice": 0.03757,
+  "cost": 0.01879
+ },
+ {
+  "at": "2026-11-17T05:40:50.934Z",
+  "run": "heavy3",
+  "tag": "westerner-man__magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afbe7eb180c8190b3bcdc295447a656",
+  "usage": {
+   "input_tokens": 3903,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2047
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4281
+  },
+  "syncPrice": 0.03642,
+  "cost": 0.01821
+ },
+ {
+  "at": "2026-11-17T05:40:50.948Z",
+  "run": "heavy3",
+  "tag": "easterner-woman__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afbe7eb180c8190b3bcdc295447a656",
+  "usage": {
+   "input_tokens": 3899,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2043
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4277
+  },
+  "syncPrice": 0.0364,
+  "cost": 0.0182
  }
 ]
