@@ -88,5 +88,14 @@ Morale per WP is 55.6 points at every tier and every step of a good's bar. At ma
 
 The x2 to x5 rounds ran with recipe inputs overdrawn (fixed in d5cee321b), so their home-production lines read low.
 
+Later rounds on the merged tree (the Inn's leans and squad 3 by upgrade, D-0939/D-0940, merged at 50fc584fe):
+
+| round | what | rungs 60 / 120 (mean) | Morale-walled | at the gate | hard shown wk 41-60 | gold at 120 | home share | notes |
+|---|---|---|---|---|---|---|---|---|
+| fin 9691d33ae | x5's numbers in params, hard 3.2, nightmare 3.5, Lv 10-17 Morale +15%, inputs at their share, the habit fixes, the Wanted notice naming a weak Job | 20 / 31 | 11% | 19-42% | 51% | 2,554 | 52% | seed 1 stalled on Prestige (21 rungs at 120, Prestige the wall 71%: the servings nodes held Prestige); seed 2 at 23 rungs, hard's odds 4%, the notice leaning every recruit to a work skill |
+| dg 35cd84be3 (seeds 1-2) | servings hold no Prestige | 19 / 32 | 7% | - | 46% | - | 43% | seed 1 22 / 35 (fixed); seed 2 15 / 28, hard 4%, gold -200 at 120 |
+
+The builder's own E-0367 had its branch 3-5 rungs under its base at week 120 (seeds 1-3); the confirm below includes it.
+
 ### 3. Confirm
 
