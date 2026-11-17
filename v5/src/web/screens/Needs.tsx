@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, SHORTAGE_RULE, goodLevel, levelCap, levelText, handling, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
+import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, goodLevel, levelCap, levelText, handling, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -177,7 +177,7 @@ function LevelBar({ s, need, good, cs, send }: { s: GameState; need: string; goo
   const up = findChoice(cs, 'level', x => x.need === need && x.good === good && (x.level as number) > l);
   const down = findChoice(cs, 'level', x => x.need === need && x.good === good && (x.level as number) < l);
   const steps = [1, 2, 3, 4].filter(t => t >= own);
-  const why = cap <= own ? `buy the ${NEED_BUILDING[need as keyof typeof NEED_BUILDING]}'s Tier ${own + 1} portions to raise it` : null;
+  const why = cap <= own ? `buy the ${NEED_BUILDING[need as keyof typeof NEED_BUILDING]}'s ${PORTIONS_NAME(own + 1)} to raise it` : null;
   return (
     <div className="nd-level" data-testid={`level-${good}`} {...tip([`${good}: tier ${l}`, levelText(need, good, l), up ? `+ ${levelText(need, good, l + 1)}` : why, down ? `− back to tier ${l - 1}` : null])}>
       <button type="button" className="nd-lv-btn" disabled={!down} aria-label={`lower ${good}`} onClick={down ? () => send(down) : undefined}>−</button>

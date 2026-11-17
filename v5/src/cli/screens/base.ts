@@ -13,7 +13,7 @@ import {
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
   supported,
 } from '../../engine/index';
-import { goodLevel, levelCap, levelText, slotScore, tileLabel } from '../../engine/base';
+import { PORTIONS_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 
@@ -286,7 +286,7 @@ const NEEDS_SCREEN: Render = s => {
       const l = goodLevel(s, tab, g, i.tier), bar = [1, 2, 3, 4].map(t => (t < i.tier ? ' ' : t <= l ? '#' : t <= cap ? '+' : '.')).join('');
       return `  ${g} [${bar}] tier ${l}: ${levelText(tab, g, l)}`;
     }));
-    if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : 'buy Tier 2 portions to raise'}):`, ...rows);
+    if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : `buy ${PORTIONS_NAME(2)} to raise`}):`, ...rows);
   }
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
   out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');

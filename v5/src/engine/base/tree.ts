@@ -187,13 +187,15 @@ function buildTree(name: string): NodeDef[] {
     out.push(n);
   }
   // D-0929, D-0931: a need's (dread's) tier-N portions, clicked to unlock: its goods' spending levels go up to tier N (the Needs screen's bars)
-  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: `Tier ${t} portions`, kind: 'special', tier: t, parent: tierParent(t), max: 1 });
+  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   return out;
 }
 /** D-0929, D-0931: the node that lets a need's goods be raised to tier t (2-4). */
 export const LIFT_NODE = (t: number): string => `special:portions${t}`;
+/** The portions node's name in both UIs (the wording rules name steps, never "Tier"): Second / Fine / Lavish servings for tier 2 / 3 / 4. */
+export const PORTIONS_NAME = (t: number): string => `${['Second', 'Fine', 'Lavish'][t - 2] ?? 'Lavish'} servings`;
 /** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
 export const DECAY_NODE = 'special:decay';
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);

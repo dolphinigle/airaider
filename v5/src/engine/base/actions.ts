@@ -21,7 +21,7 @@ import { AUTO_NODE, BEDS_NODE, WARD_NODE, FORGE, NEED_OF, RELIC_NODE, autoNodeCo
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, itemPoints } from './wp';
-import { isDread, itemDrawShare } from './tree';
+import { PORTIONS_NAME, isDread, itemDrawShare } from './tree';
 import { NEED_BUILDING } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
@@ -838,7 +838,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const it = needItems(cmd.need).find(i => i.goods.includes(cmd.good) && i.tier > 0);
       if (!it) return err(ev, `${cmd.good} is not one of ${cmd.need}'s goods.`);
       const cap = levelCap(s, cmd.need);
-      if (cmd.level < it.tier || cmd.level > Math.max(it.tier, cap)) return err(ev, `${cmd.good} can go from tier ${it.tier} to ${Math.max(it.tier, cap)} (${cap < 4 ? `buy the ${NEED_BUILDING[cmd.need as keyof typeof NEED_BUILDING]}'s Tier ${Math.max(it.tier, cap) + 1} portions for more` : 'the top'}).`);
+      if (cmd.level < it.tier || cmd.level > Math.max(it.tier, cap)) return err(ev, `${cmd.good} can go from tier ${it.tier} to ${Math.max(it.tier, cap)} (${cap < 4 ? `buy the ${NEED_BUILDING[cmd.need as keyof typeof NEED_BUILDING]}'s ${PORTIONS_NAME(Math.max(it.tier, cap) + 1)} for more` : 'the top'}).`);
       const key = `${cmd.need}|${cmd.good}`, levels = (s.base.levels ??= {});
       if (cmd.level === it.tier) delete levels[key]; else levels[key] = cmd.level;
       return info(ev, `${cmd.need}: ${cmd.good} now tier ${cmd.level}: ${levelText(cmd.need, cmd.good, cmd.level)}.`);

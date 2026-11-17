@@ -61,7 +61,6 @@ export const HABITS = {
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
   jobStarBonus: 2,        // E-0365 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
-  placeStar: 1,           // E-0365 (D-0937): a Job's hand is chosen by its skill level plus this a star (a 3★ hand outgrows a 1★ one; E-0364 measured gatherers at 1.2★ all game)
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
@@ -105,6 +104,8 @@ export const HABITS = {
   unmadeWeeks: 8,         // ... a material nobody makes yet reckoned this many weeks off
   questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
+  targetLowerGap: 5,      // E-0365: ... and by more than this many units (a small target flipped with the goal)
+  forgeTypeMargin: 1,     // E-0365: a forge's ordered Type changes only for a Forger this many levels better
   brokerSlot: 58,         // the Contracts Office's Broker (he raises the pay, D-0508) ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
   loanSlot: 50,           // B2 (E-0111): a Merc loan takes a hand whose wanted slot ranks under this (staffing counts such a hand as spare)
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
@@ -1084,8 +1085,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
       const lvl = (u: Merc): number => (sl.building === FORGE ? effLevel(u, forgeSkill(s, u)) : j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
       // best skill first; thralls take shared Jobs first, freeing mercs
-      const starOf = (u: Merc): number => (j.skill && sl.building !== FORGE ? u.skills[j.skill as SkillName]?.star ?? 0 : 0); // E-0365 (D-0937): the hand that grows furthest
-      free.sort((a, b) => lvl(b) + HABITS.placeStar * starOf(b) - lvl(a) - HABITS.placeStar * starOf(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
+      free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
       prio.set(free[0]!.id, sl.prio);
     });
@@ -1635,17 +1635,6 @@ function enoughBase(s: GameState, g: string): number {
   const used = useOf(s, g);
   return Math.ceil(Math.max(HABITS.stockWeeks * used, nowGoods(s).has(g) ? HABITS.materialStock : 0, wantedGoods(s).has(g) ? HABITS.itemStock : 0, winterNeed(s, g), 1)); // D-0426: the winter stockpile
 }
-/** E-0365: how often the auto-player has changed a thing this plan week (a forge Type, a make-until target), keyed `seed:week:what`; a guard
- *  against 2-cycles between habits that read each other (E-0365 x5 seed 1 week 96: the forge's Type flipped Literature <-> Tool with the
- *  staffing it ranks by, and the Mine's iron ore target 1 <-> 4, for 5,000 picks). */
-const CHANGES = new Map<string, number>();
-const changedOften = (s: GameState, what: string, most: number): boolean => {
-  const k = `${s.seed}:${s.week}:${what}`, n = CHANGES.get(k) ?? 0;
-  if (CHANGES.size > 5000) CHANGES.clear();
-  if (n >= most) return true;
-  CHANGES.set(k, n + 1);
-  return false;
-};
 function targetsAct(s: GameState): Act | null {
   for (const b of Object.values(s.base.buildings)) {
     if (!b.tiles.length) continue;
@@ -1653,7 +1642,8 @@ function targetsAct(s: GameState): Act | null {
     for (const g of unlockedGoods(s, b)) { // a dimmed tier's goods can't take a target
       const cur = b.targets?.[g], n = enoughOf(s, g);
       // re-set when it should make more, or when the target is well above what is enough (a goal bought, use fallen)
-      if ((cur == null || n > cur || n < HABITS.targetSlack * cur) && !changedOften(s, `target:${b.name}:${g}`, 2)) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };
+      // E-0365: lowered only by more than targetLowerGap units too (x5 seed 1 week 96: iron ore 1 <-> 4 with the goal, for 5,000 picks)
+      if (cur == null || n > cur || (n < HABITS.targetSlack * cur && cur - n > HABITS.targetLowerGap)) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };
     }
   }
   return null;
@@ -1735,7 +1725,9 @@ function forgeAct(s: GameState): Act | null {
     return on ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
   }
   if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
-  if (d.type !== type && !changedOften(s, 'forgeType', 1)) return listed(s, at, { t: 'forgeDraft', ...d, type });
+  // E-0365: the Type a Forger is ordered for changes only for a Forger a level better (the type and the staffing read each other: x5 seed 1
+  // week 96 flipped Literature <-> Tool for 5,000 picks)
+  if (d.type !== type && bestForger(s, type, home).level >= bestForger(s, d.type as RelicType, home).level + HABITS.forgeTypeMargin) return listed(s, at, { t: 'forgeDraft', ...d, type });
   if (d.skill !== skill || d.stars !== 1) return listed(s, at, { t: 'forgeDraft', ...d, skill, stars: 1 });
   return null;
 }

@@ -1,4 +1,5 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
+import { itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
 import { openBeds } from './unlock-helpers';
 import { choices, newGame, step } from '../src/engine';
@@ -221,8 +222,8 @@ describe('E-0039 playtest r5 fixes', () => {
     const end = (st: GameState) => choices(st).find(c => c.id === 'end')!;
     s.stock.vegetables = 100;
     expect(end(s).label).not.toContain('SHORT');
-    s.stock.vegetables = 0.1;
-    expect(end(s).label).toMatch(/SHORT for the needs: vegetables 0\.1 of [\d.]+/);
+    s.stock.vegetables = 0.5 * s.roster.mercs.length * itemDrawShare('vegetables', 1); // E-0365 (D-0927): half the mercs' draw
+    expect(end(s).label).toMatch(/SHORT for the needs: vegetables [\d.]+ of [\d.]+/);
     expect((end(s).preview as { short: { good: string }[] }).short.map(x => x.good)).toEqual(['vegetables']);
   });
 
@@ -310,17 +311,18 @@ describe('E-0042 playtest round 6 fixes', () => {
     const end = () => choices(s).find(c => c.id === 'end')!;
     s.stock.vegetables = 5;
     expect(end().label).not.toContain('SHORT');
-    s.base.flows.vegetables = { made: 0, used: 4.9, drawn: 4.9 }; // a Pasture ate it last week
-    expect(end().label).toMatch(/vegetables 0\.1 of [\d.]+ \(after recipes take 4\.9\)/);
-    // no cascade: with Fruit served and fruit short, vegetables still draw only their half share (round 6 moved the whole basket)
+    const draw = s.roster.mercs.length * itemDrawShare('vegetables', 1), ate = 5 - draw / 2; // E-0365 (D-0927): half the draw left
+    s.base.flows.vegetables = { made: 0, used: ate, drawn: ate }; // a Pasture ate it last week
+    expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+ \(after recipes take [\d.]+\)/);
+    // no cascade: with Fruit served and fruit short, vegetables still draw only their own X (D-0927: each item its own; fruit out moves nothing)
     s.base.flows = {};
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }]);
-    const need = s.roster.mercs.length * 0.15;
-    s.stock.vegetables = need * 0.75; s.stock.fruit = 0.05; // enough for vegetables' half share, not for the whole basket
+    const need = s.roster.mercs.length * itemDrawShare('vegetables', 1);
+    s.stock.vegetables = need * 1.05; s.stock.fruit = 0.001; // enough for vegetables' own draw, not for fruit's
     const short = (): string[] => (end().preview as { short: { good: string }[] }).short.map(x => x.good);
     expect(short()).toEqual(['fruit']);
-    s.stock.fruit = 0; // D-0531: fruit out leaves the basket, so vegetables take the whole share
-    expect(short()).toEqual(['vegetables']);
+    s.stock.fruit = 0; // D-0531: fruit out leaves the basket; the vegetables' draw does not grow
+    expect(short()).toEqual([]);
   });
 
   it('End week shows a second decimal when a short good and its need round to the same tenth', async () => {
@@ -330,8 +332,8 @@ describe('E-0042 playtest round 6 fixes', () => {
     const m = s.roster.mercs[0]!;
     (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
     run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
-    const need = s.roster.mercs.length * 0.15;
-    s.stock.vegetables = need - 0.02;
+    const need = s.roster.mercs.length * itemDrawShare('vegetables', 1); // E-0365 (D-0927)
+    s.stock.vegetables = need - 0.002;
     const v = needsShort(s).find(x => x.good === 'vegetables')!;
     expect(v.have).toBeLessThan(v.need);
   });
@@ -376,7 +378,7 @@ describe('E-0043 playtest round 8 fixes', () => {
     const s = newGame({ seed: 108 });
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 9);
     s.base.output['Mess Hall'] = 1; // staffed: serving Food
-    s.stock.vegetables = 0.1; // far short of the mercs' baskets
+    s.stock.vegetables = 0.01; // far short of the mercs' draws
     s.screen = { name: 'needs' };
     const out = renderScreen(s, []);
     expect(out).toMatch(/Warning: short this week: vegetables/);
