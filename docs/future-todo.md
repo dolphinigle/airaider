@@ -58,7 +58,9 @@ The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how th
 
 ## FT-010 — A very rare endgame item that raises a skill's star
 
-**Status:** future todo, not designed · **Reported:** 2026-11-14 · **When:** the end game, later
+**Status:** NEXT TO DESIGN (the designer, 2026-11-17: "we should start designing") · **Reported:** 2026-11-14 · **When:** design now, alongside the balance pass
+
+**2026-11-17, the designer, verbatim:** "ok put todo: we should start designing the "increase star rarity" endgame items. we can GIVE OUT some of these items as pretige rewards". The context: Morale's price is fixed and the level requirement climbs steeply (D-0936); a worker's Job skill stops at its star cap (D-0298), so better workers are the midgame and late-game lever (D-0937). These items are the other way up: raising the star of a merc the player already has, which fits "units are grown, not replaced" (D-0468). Some come as **Prestige rewards** (a rung of the Prestige ladder hands one out), the rest are rare drops. Design them with FT-012 (the orbs) as one family. The balancer then counts them in the spine's rising worker star.
 
 The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, verbatim: "YOU CAN RAISE STARS???? ISNT THAT BROKEN?" and "it should be via a very very rare item in endgame that we havent implemented isnt it?" (D-0632). What exists: the star-up code (`v5/src/engine/roster/starup.ts`, half a star a step to 5 stars) switched off by `P.starUp.on`; the earlier v3/v4 ideas of a star-up item (D-0029, D-0037 in the archive). To design then: what the item is, how rare, where it drops, and whether it raises half a star or sets a star.
 
