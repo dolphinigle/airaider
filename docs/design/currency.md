@@ -3,10 +3,14 @@ Rare items that grow a merc the player already has (raise a skill's star, add a 
 
 Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](mercs.md); the Material currencies (Reforge, Lift, Add) in [forge.md](forge.md) rule 8; the spine's worker star (D-0937, D-0950, D-0951) in [balance.md](balance.md); Prestige rewards in [prestige.md](prestige.md).
 
-## Goals (D-0952)
+## Goals (D-0952, D-0953)
 1. **A late-game chase**, like Path of Exile's Divine Orbs or RimWorld's rare genes: lots of them, each rare.
 2. **A midgame bridge:** some are handed out as Prestige rewards in the midgame.
 3. **Crafting the perfect merc is never easy**, so new recruits and captives stay exciting.
+4. **Grow the mercs you choose, from a limited supply** (Fire Emblem Heroes): never everyone.
+5. **Using one is a gamble** (Path of Exile) **that never bricks a merc.** How is open: relics only, or tickets only (which would rework the pre-rolled ticket result) were the designer's two ways.
+6. **Some kinds common, some rare** (Path of Exile): "raise a skill to 2★" fairly common, "raise a skill to 4★" insanely rare.
+7. **Many kinds of item**, multiplied for example one per skill (that skill's XP, that skill's star, and so on).
 
 ## Rules
 1. **An item's rarity is the highest star it can raise a skill to** (FT-010, designer 2026-11-17): a 3★ item raises a skill no higher than 3★, a 5★ item to 5★.

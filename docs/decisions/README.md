@@ -818,4 +818,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0950](D-0950-the-spine-may-count-about-two-star-items-to-4-star-a-run.md) | For now the spine may count about two items a run that raise a skill to 4★ (FT-010) | accepted | designer | 2026-11-17 |
 | [D-0951](D-0951-4-star-recruits-stay-special-the-competent-worker-is-3-to-3-5-stars.md) | 4★ recruits stay special; a competent base's Job workers aim at 3 to 3.5★ | accepted | designer | 2026-11-17 |
 | [D-0952](D-0952-the-currency-items-are-a-rare-late-game-chase-a-midgame-prestige-bridge-and-never-craft-the-perfect-merc.md) | The currency items are a rare late-game chase, a midgame Prestige bridge, and never an easy way to craft the perfect merc | accepted | designer | 2026-11-17 |
+| [D-0953](D-0953-currency-grows-the-mercs-you-choose-from-a-limited-supply-a-gamble-that-never-bricks-a-merc-many-kinds-common-to-insanely-rare.md) | Currency grows the mercs you choose from a limited supply; using it is a gamble that must not brick a merc; many kinds, from common to insanely rare | accepted | designer | 2026-11-17 |
 <!-- index:end -->
