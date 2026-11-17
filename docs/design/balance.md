@@ -22,7 +22,7 @@ The WP spine works as briefed for anything a merc's own week pays for: baskets, 
 
 1. **Gold gets its own ledger** (departs from D-0922 point 1, "every budget is a share of it"). Home work makes goods and quests make gold. The only bridges are the Market (2 x) and the Supply (1.5 x), and both are small. A gold price read in merc-weeks of home work says a tier-4 step costs 33 merc-weeks, when it costs under half a week of quest gold. So this guide sets quest pay as a multiple of the spine, and every wage and gold price as a share of the squad's weekly pay. Gold is one step removed from the spine, not cut loose from it.
 2. **Prices and Effectiveness totals hang off a building's tier, not a merc's level row** (departs from D-0923, "every budget hangs off a level row"). A company pays for a building, and buildings run a tier or two ahead of the mercs (Morale buildings stand at tier 4 by week 45 to 60, when the mean merc is Lv 7 or 8). Each tier is tied to the levels it serves (its middle level is "a tier-N merc"), so the level stays the axis.
-3. **Resolved (D-0937, D-0938): the competent spine finds better workers.** The designer: "yes so midgame/late you need to find better workers is part of the design" and "balancer should not assume skills capped at 12. players with agency will try to get 4* or higher units suitable for the jobs / its why Inn is important." The competent column's Job skill is 2★ to Lv 9, 3★ at Lv 10-14, 4★ at Lv 15-18 and 5★ at Lv 19-20 (caps 9 / 13 / 17 / 20), each grown by home work: 3.79 / 5.63 / 7.77 / 8.85 WP at Lv 9 / 14 / 18 / 20 (E-0365 `paper-x.ts`). The 2★ worker never replaced is the floor: 3.79 / 4.75 / 5.81 / 6.23. Goods for the level plus the wage take 82% of the competent Lv 20 spine and 117% of the floor's, so the gap is what the climbing Morale table (D-0936) rewards. Skill Star-up stays off (D-0632); D-0950 lets the budget assume about 2 items that raise a skill to 4★ in a run (FT-010, not built). The auto-player hires a recruit for the Job stars it brings and places a Job's hand by star as well as level (E-0365).
+3. **Resolved (D-0937, D-0951; D-0941, D-0942): the competent spine finds better workers.** The designer: "yes so midgame/late you need to find better workers is part of the design" and "pls rmb that 4* recruits should still feel special -- if you make them too common it defeats. i think the goal is 3-3.5 stars" ("for "most" workers"). The competent column's Job skill is 2★ to Lv 9, 3★ at Lv 10-14 and 3.5★ from Lv 15 (caps 9 / 13 / 15), a few key Jobs at 4★ (the rare 4★ recruit and about two items a run, D-0950), each grown by home work: 3.79 / 5.63 / 7.77 / 8.85 WP at Lv 9 / 14 / 18 / 20 (E-0365 `paper-x.ts`; a home-grown skill stands near three quarters of the level, so 3.5★ and 4★ read the same to Lv 20). The 2★ worker never replaced is the floor: 3.79 / 4.75 / 5.81 / 6.23. Goods for the level plus the wage take 99% of the competent Lv 20 spine and 141% of the floor's: the gap is what the climbing Morale table (D-0936) rewards. Skill Star-up stays off (D-0632). The auto-player hires a recruit for the Job stars it brings and places a Job's hand by star as well as level.
 4. **Tier 4 does not fit the pattern, and that may be right.** Tiers 1 to 3 cost a merc 22 / 26 / 36% of its output in goods. Tier 4 costs 56%, and with its wage a Lv 19-20 home merc costs more than it makes. Either tier 4 is a luxury that quest gold carries (then the Market's large share late is meant), or its draw comes down. The balancer can do either; which one is a design call.
 5. **Three targets are not WP budgets and should not be forced into one:** combat odds, the pacing lines (progress every week, the gap to the next goal, the Morale-walled share) and the pressure principle. They are tuned on the bench against windows (sections 4 and 6).
 
@@ -185,16 +185,16 @@ spine = W(the Job skill the level implies) x (1 + the band's expected Effectiven
 | 7 | 4.1 | 1 | 25 | 5 | 2.40 | +10% | **2.64** | 8 | 30% | 40 / 17 |
 | 8 | 5.6 | 1 | 34 | 6 | 2.75 | +10% | **3.03** | 10 | 33% | 60 / 20 |
 | **9** | 7.6 | 1 | 45 | 7 | 3.10 | +10% | **3.41** | 11 | 32% | 85 / 27 |
-| 10 | 10.3 | 2 | 58 | 8 | 3.45 | +25% | **4.31** | 13 | 30% | 115 / 50 |
-| 11 | 13.9 | 2 | 72 | 9 | 3.80 | +25% | **4.75** | 14 | 29% | 150 / 80 |
-| 12 | 18.9 | 2 | 88 | 9 | 3.80 | +25% | **4.75** | 16 | 34% | 165 / 90 |
-| 13 | 25.7 | 2 | 107 | 9 | 3.80 | +25% | **4.75** | 18 | 38% | 180 / 100 |
-| **14** | 35 | 2 | 127 | 9 | 3.80 | +25% | **4.75** | 20 | 42% | 200 / 115 |
-| 15 | 47.5 | 3 | 150 | 9 | 3.80 | +40% | **5.32** | 22 | 41% | 225 / 150 |
-| 16 | 64.5 | 3 | 175 | 9 | 3.80 | +40% | **5.32** | 24 | 45% | after 240 / 165 |
-| 17 | 87.7 | 3 | 202 | 10 | 4.15 | +40% | **5.81** | 26 | 45% | - / 180 |
-| **18** | 119 | 3 | 232 | 10 | 4.15 | +40% | **5.81** | 28 | 48% | - / 210 |
-| 19 | 162 | 4 | 263 | 10 | 4.15 | +50% | **6.23** | 30 | 48% | - / 240 |
+| 10 | 14 | 2 | 58 | 8 | 3.45 | +25% | **4.31** | 13 | 30% | 115 / 50 |
+| 11 | 20 | 2 | 72 | 9 | 3.80 | +25% | **4.75** | 14 | 29% | 150 / 80 |
+| 12 | 27 | 2 | 88 | 9 | 3.80 | +25% | **4.75** | 16 | 34% | 165 / 90 |
+| 13 | 35 | 2 | 107 | 9 | 3.80 | +25% | **4.75** | 18 | 38% | 180 / 100 |
+| **14** | 45 | 2 | 127 | 9 | 3.80 | +25% | **4.75** | 20 | 42% | 200 / 115 |
+| 15 | 58 | 3 | 150 | 9 | 3.80 | +40% | **5.32** | 22 | 41% | 225 / 150 |
+| 16 | 75 | 3 | 175 | 9 | 3.80 | +40% | **5.32** | 24 | 45% | after 240 / 165 |
+| 17 | 95 | 3 | 202 | 10 | 4.15 | +40% | **5.81** | 26 | 45% | - / 180 |
+| **18** | 120 | 3 | 232 | 10 | 4.15 | +40% | **5.81** | 28 | 48% | - / 210 |
+| 19 | 160 | 4 | 263 | 10 | 4.15 | +50% | **6.23** | 30 | 48% | - / 240 |
 | **20** | 220 | 4 | 298 | 10 | 4.15 | +50% | **6.23** | 33 | 53% | - / - |
 
 - **The tier band** is the Morale tier a level needs: every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 (D-0300; the anchors in bold). "A tier-N merc" below is the band's middle level: Lv 5 / 12 / 16 / 20, spine 2.25 / 4.75 / 5.32 / 6.23.
@@ -237,24 +237,24 @@ The two late bands (+40%, +50%) have no played read yet. The next 240-week bench
 
 ### Budgets, each against the spine
 
-**Consumption: X per tier (D-0921 point 1; additive draws D-0927, D-0928; spending bars D-0929, D-0931; a rising point cost D-0932, D-0933). Side: a cost, out of the spine.**
+**Consumption: X per tier (D-0921 point 1; additive draws D-0927, D-0928; spending bars D-0929, D-0931; a flat price and a climbing requirement D-0936). Side: a cost, out of the spine.**
 
-Each item a unit gets draws its tier's X a week whatever else is on; a good raised on its spending bar to tier T draws X[T] and gives tier T's points. So X rises with the tier, and a point costs more at each step. E-0365's `paper-x.ts` prints these tables (D-0934).
+Each item a unit gets draws its tier's X a week whatever else is on; a good raised on its spending bar to tier T draws X[T] and gives tier T's points. A Morale point costs the same at every tier and step: X[T] = 0.025 x T (D-0934). E-0365's `paper-x.ts` prints these tables.
 
-| Tier | X (WP an item-week) | WP a point | A step up to this tier: extra WP, points a WP | Every need to this tier (WP a merc-week) | Points | Share of the anchor level's spine | Main before (split basket) |
-|---|---|---|---|---|---|---|---|
-| 1 | 0.019 | 0.019 | - | 0.10 | 6 | 3% | 0.75 (22%) |
-| 2 | 0.042 | 0.021 | +0.023, 43.5 | 0.77 | 40 | 16% | 1.26 (26%) |
-| 3 | 0.069 | 0.023 | +0.027, 37.0 | 1.87 | 91 | 32% | 2.09 (36%) |
-| 4 | 0.101 | 0.025 | +0.032, 31.3 | 3.59 | 163 | 58% | 3.49 (56%) |
+| Tier | X (WP an item-week) | Every need to this tier (WP a merc-week) | Points | Share of the anchor level's spine | Main before (split basket) |
+|---|---|---|---|---|---|
+| 1 | 0.025 | 0.13 | 6 | 4% | 0.75 (22%) |
+| 2 | 0.05 | 0.93 | 40 | 19% | 1.26 (26%) |
+| 3 | 0.075 | 2.13 | 91 | 37% | 2.09 (36%) |
+| 4 | 0.1 | 3.83 | 163 | 61% | 3.49 (56%) |
 
-- X[T] = 0.019 x T x 1.1^(T-1): one knob (0.019) and one curve (10% a tier). Morale a WP falls at every step: 52.6 for a tier-1 item, 47.6 / 43.5 / 39.6 for a new tier-2 / 3 / 4 item, and 43.5 / 37.0 / 31.3 for each step up a good's bar.
-- **At max spending** (every good of a need raised to tier 4) each good draws 0.101 WP and gives 4 points (a dread 8): equal WP and equal Morale (D-0929 point 4).
-- **The old budget (25 / 30 / 35 / 40% of the anchor level's spine) does not fit a rising point cost** under D-0300's anchors: the tiers add 6 / 34 / 51 / 72 points, so a flat or rising point cost puts most of the cost at tiers 3 and 4. Tiers 3 and 4 hold main's cost; tier 4 is the mild luxury quest gold carries (recommendation 4, chosen); tiers 1 and 2 are far cheaper than before.
+- **At max spending** (every good of a need raised to tier 4) each good draws 0.1 WP and gives 4 points (a dread 8): equal WP and equal Morale (D-0929 point 4).
+- **The climb is in `forLevel`** (section 7's table; D-0936): Lv 9 7.6, Lv 14 45, Lv 18 120, Lv 20 220; the Lv 19 to 20 step is 120x the Lv 4 to 5 one. The goods a level needs, with the wage, take 38 / 66 / 100 / 141% of the floor spine at Lv 9 / 14 / 18 / 20 and 38 / 56 / 75 / 99% of the competent one (rec. 3): a well-run base reaches Lv 20 on its own work, a sloppy one needs quest gold past Lv 17.
+- **The old budget (25 / 30 / 35 / 40% of the anchor level's spine)** does not fit a flat price under the climbing table: tiers 1 and 2 are cheaper than before and tier 4 is the luxury quest gold carries (recommendation 4, chosen); tier 3 is on.
 - **The opening's clock** (D-0452) is kept by smaller starting stocks: vegetables and water 0.25, linen 0.5.
 - **Every merc draws every item that is on, whatever its level.** E-0365's bench prints the measured basket by role.
-- **Thralls draw alike:** a dread item draws X (no double draw since D-0927); Terror counts it twice (`dreadFactor`). Both dreads to tier 1 / 2 / 3 / 4: 0.10 / 0.39 / 1.01 / 2.02 WP a thrall, 51-56% of a merc's from tier 2 (D-0299: two thirds).
-- **Prestige (D-0933):** each rung asks 11.5 + k more Prestige held, 0.21 of a Lv 10 Prestige hand at rung 1 and 0.52 at rung 60, and each research costs more than the last: Prestige grows dearer by the rung, with no gain-side curve (D-0934 point 6).
+- **Thralls draw alike:** a dread item draws X (no double draw since D-0927); Terror counts it twice (`dreadFactor`). Both dreads to tier 1 / 2 / 3 / 4: 0.13 / 0.47 / 1.15 / 2.15 WP a thrall, 51-56% of a merc's from tier 2 (D-0299: two thirds).
+- **Prestige (D-0936):** a flat price (31 Prestige held a WP of a Prestige hand's work); the ladder 33 + 10k + 0.7k² (+16) climbs faster than before (rung 60 asks 26% more; a rung's step 27 at rung 1, 93 at rung 60).
 
 **Production Effectiveness (D-0921 point 2). Side: the expected total is in the spine; only a building's distance from it is budgeted here.**
 
@@ -529,16 +529,16 @@ All sketches; the decision named is the one each number serves. These are the en
 | 7 | 3.10 | 8 | 152 | 4.1 (was 4) |
 | 8 | 3.45 | 10 | 188 | 5.6 (was 4.5) |
 | **9** | 3.80 | 11 | 228 | **7.6** (was 5) |
-| 10 | 4.15 | 13 | 272 | 10.3 (was 18) |
-| 11 | 4.50 | 14 | 320 | 13.9 (was 27) |
-| 12 | 4.85 | 16 | 372 | 18.9 (was 35) |
-| 13 | 5.20 | 18 | 428 | 25.7 (was 42) |
-| **14** | 5.55 | 20 | 488 | **35** (was 44) |
-| 15 | 5.90 | 22 | 552 | 47.5 (was 60) |
-| 16 | 6.25 | 24 | 620 | 64.5 (was 73) |
-| 17 | 6.60 | 26 | 692 | 87.7 (was 87) |
-| **18** | 6.95 | 28 | 768 | **119** (was 95) |
-| 19 | 7.30 | 30 | 848 | 162 (was 125) |
+| 10 | 4.15 | 13 | 272 | 14 (was 18) |
+| 11 | 4.50 | 14 | 320 | 20 (was 27) |
+| 12 | 4.85 | 16 | 372 | 27 (was 35) |
+| 13 | 5.20 | 18 | 428 | 35 (was 42) |
+| **14** | 5.55 | 20 | 488 | **45** (was 44) |
+| 15 | 5.90 | 22 | 552 | 58 (was 60) |
+| 16 | 6.25 | 24 | 620 | 75 (was 73) |
+| 17 | 6.60 | 26 | 692 | 95 (was 87) |
+| **18** | 6.95 | 28 | 768 | **120** (was 95) |
+| 19 | 7.30 | 30 | 848 | 160 (was 125) |
 | **20** | 7.65 | 33 | – | **220** (was 165) |
 
 - **XP formula:** 20 + 10(L − 1) + 2(L − 1)², and every step from Lv 2 up costs 15% more (D-0711: XP ran ahead of Morale from week 21; Lv 1 to 2 stays 20); 7,251 XP from Lv 1 to 20 (was 6,308). **Merc XP a week:** home work 15 (E-0102: was 10) × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 30, was 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 30 / 45 / 68 (easy / medium / hard; E-0102 ×1.5, was 20 / 30 / 45) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).

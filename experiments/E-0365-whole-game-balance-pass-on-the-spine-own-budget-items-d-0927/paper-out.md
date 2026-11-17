@@ -189,21 +189,21 @@ Morale per WP by step (D-0936: the price is flat; a dread item gives twice the p
 
 Recipes dearer than their good: 0.
 
-### The spine with better workers (D-0937, D-0938): the competent column against the 2★ floor
+### The spine with better workers (D-0937, D-0951): the competent column against the 2★ floor
 
-| Lv | floor: 2★ skill, spine | competent: star, skill, spine | goods for the level + wage, of the floor spine | of the competent spine |
-|---|---|---|---|---|
-| 5 | 5, 2.64 | 2★, 5, 2.64 | 26% | 26% |
-| 9 | 8, 3.79 | 2★, 8, 3.79 | 34% | 34% |
-| 10 | 8, 4.31 | 3★, 8, 4.31 | 38% | 38% |
-| 12 | 9, 4.75 | 3★, 10, 5.19 | 48% | 44% |
-| 14 | 9, 4.75 | 3★, 11, 5.63 | 66% | 56% |
-| 15 | 9, 5.32 | 4★, 12, 6.79 | 69% | 54% |
-| 16 | 10, 5.81 | 4★, 13, 7.28 | 74% | 59% |
-| 17 | 10, 5.81 | 4★, 13, 7.28 | 86% | 68% |
-| 18 | 10, 5.81 | 4★, 14, 7.77 | 100% | 75% |
-| 19 | 10, 6.23 | 5★, 15, 8.85 | 112% | 79% |
-| 20 | 10, 6.23 | 5★, 15, 8.85 | 141% | 99% |
+| Lv | floor: 2★ skill, spine | competent: star, skill, spine | a key Job at 4★: skill, spine | goods for the level + wage, of the floor spine | of the competent spine |
+|---|---|---|---|---|---|
+| 5 | 5, 2.64 | 2★, 5, 2.64 | - | 26% | 26% |
+| 9 | 8, 3.79 | 2★, 8, 3.79 | - | 34% | 34% |
+| 10 | 8, 4.31 | 3★, 8, 4.31 | - | 38% | 38% |
+| 12 | 9, 4.75 | 3★, 10, 5.19 | - | 48% | 44% |
+| 14 | 9, 4.75 | 3★, 11, 5.63 | - | 66% | 56% |
+| 15 | 9, 5.32 | 3.5★, 12, 6.79 | 12, 6.79 | 69% | 54% |
+| 16 | 10, 5.81 | 3.5★, 13, 7.28 | 13, 7.28 | 74% | 59% |
+| 17 | 10, 5.81 | 3.5★, 13, 7.28 | 13, 7.28 | 86% | 68% |
+| 18 | 10, 5.81 | 3.5★, 14, 7.77 | 14, 7.77 | 100% | 75% |
+| 19 | 10, 6.23 | 3.5★, 15, 8.85 | 15, 8.85 | 112% | 79% |
+| 20 | 10, 6.23 | 3.5★, 15, 8.85 | 15, 8.85 | 141% | 99% |
 
 ### Morale by level (D-0936): the Morale a level needs and the WP a merc-week of goods that buys it at the flat price
 

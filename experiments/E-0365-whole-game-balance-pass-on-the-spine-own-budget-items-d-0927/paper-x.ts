@@ -69,8 +69,8 @@ for (const g of goods) {
 }
 console.log(`\nRecipes dearer than their good: ${over}.`);
 
-// D-0937, D-0938 (E-0365): the competent spine: the Job skill's star rises as the player finds better workers (2★ to Lv 9, 3★ Lv 10-14,
-// 4★ Lv 15-18, 5★ Lv 19-20), each grown by home work from Lv 1 (E-0364's model, engine XP rules); the 2★ worker never replaced is the floor
+// D-0937, D-0951 (E-0365): the competent spine: the Job skill's star rises as the player finds better workers (2★ to Lv 9, 3★ Lv 10-14,
+// 3.5★ from Lv 15 for most workers; a key Job's 4★ beside it), each grown by home work from Lv 1 (E-0364's model, engine XP rules); the 2★ worker never replaced is the floor
 const starCap = (star: number): number => (star >= 5 ? P.roster.maxLevel : Math.max(P.roster.starCap.floor, Math.round(P.roster.starCap.perStar * star + P.roster.starCap.plus)));
 const rate = (star: number, lv: number): number => { const past = lv - starCap(star); return past >= 0 ? P.roster.pastCapXp[Math.min(past, P.roster.pastCapXp.length - 1)]! : 1; };
 function grow(star: number): number[] {
@@ -84,17 +84,18 @@ function grow(star: number): number[] {
   }
   return out;
 }
-const G2 = grow(2), byStar = new Map([2, 3, 4, 5].map(st => [st, grow(st)]));
-const competentStar = (L: number): number => (L <= 9 ? 2 : L <= 14 ? 3 : L <= 18 ? 4 : 5);
+const G2 = grow(2), byStar = new Map([2, 3, 3.5, 4, 5].map(st => [st, grow(st)]));
+const competentStar = (L: number): number => (L <= 9 ? 2 : L <= 14 ? 3 : 3.5); // D-0951: most workers 3-3.5★; a few key Jobs 4★ (keyCol)
 const Wsk = (k: number): number => P.base.wpBase + P.base.wpPerLevel * (k - 1);
 const EFF = (L: number): number => 1 + (L <= 9 ? 0.10 : L <= 14 ? 0.25 : L <= 18 ? 0.40 : 0.50);
 const spineFloor = (L: number): number => Wsk(G2[L]!) * EFF(L), spineGood = (L: number): number => Wsk(byStar.get(competentStar(L))![L]!) * EFF(L);
-console.log('\n### The spine with better workers (D-0937, D-0938): the competent column against the 2★ floor\n');
-console.log('| Lv | floor: 2★ skill, spine | competent: star, skill, spine | goods for the level + wage, of the floor spine | of the competent spine |');
-console.log('|---|---|---|---|---|');
+console.log('\n### The spine with better workers (D-0937, D-0951): the competent column against the 2★ floor\n');
+console.log('| Lv | floor: 2★ skill, spine | competent: star, skill, spine | a key Job at 4★: skill, spine | goods for the level + wage, of the floor spine | of the competent spine |');
+console.log('|---|---|---|---|---|---|');
 for (const L of [5, 9, 10, 12, 14, 15, 16, 17, 18, 19, 20]) {
   const st = competentStar(L), up = P.morale.itemWp[0]! * P.morale.forLevel[L]! + Math.round(P.roster.wagePerW * Wsk(L) * (1 + P.roster.wagePerLevel * (L - 1))) / P.base.wpToGold;
-  console.log(`| ${L} | ${G2[L]}, ${r(spineFloor(L))} | ${st}★, ${byStar.get(st)![L]}, ${r(spineGood(L))} | ${pct(up / spineFloor(L))} | ${pct(up / spineGood(L))} |`);
+  const k4 = byStar.get(4)![L]!;
+  console.log(`| ${L} | ${G2[L]}, ${r(spineFloor(L))} | ${st}★, ${byStar.get(st)![L]}, ${r(spineGood(L))} | ${L >= 15 ? `${k4}, ${r(Wsk(k4) * EFF(L))}` : '-'} | ${pct(up / spineFloor(L))} | ${pct(up / spineGood(L))} |`);
 }
 const SPINE = [1.10, 1.49, 1.49, 1.87, 2.25, 2.64, 2.64, 3.03, 3.41, 4.31, 4.75, 4.75, 4.75, 4.75, 5.32, 5.32, 5.81, 5.81, 6.23, 6.23];
 console.log('\n### Morale by level (D-0936): the Morale a level needs and the WP a merc-week of goods that buys it at the flat price\n');
