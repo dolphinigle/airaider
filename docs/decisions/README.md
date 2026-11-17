@@ -809,4 +809,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0930](D-0930-goods-from-longer-chains-get-a-small-wp-premium-a-step.md) | Goods made through more production steps get a small WP premium a step, still on budget | accepted | designer | 2026-11-17 |
 | [D-0931](D-0931-each-good-s-spending-level-is-a-plus-minus-bar-on-the-needs-screen.md) | Each good's spending level is a +/- bar on the Needs screen (Song of Syx style); the tier-up upgrade unlocks the levels | accepted | designer | 2026-11-17 |
 | [D-0932](D-0932-morale-from-spending-grows-less-than-linearly.md) | Morale from spending grows less than linearly; each step up buys less Morale per WP | accepted | designer | 2026-11-17 |
+| [D-0933](D-0933-morale-needs-and-prestige-also-grow-non-linearly.md) | The non-linear rule holds for the Morale needs and for Prestige too | accepted | designer | 2026-11-17 |
 <!-- index:end -->
