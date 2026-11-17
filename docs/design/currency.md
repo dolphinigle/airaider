@@ -1,4 +1,6 @@
 # Currency items
+
+> **The key decision document for the Inventory system is the artifact "Inventory System": https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd** (the designer, 2026-11-17: "the artifact shoudl be the key decision document for the INVENTORY system. currency is part of them"). It marks each rule decided, proposal or open. This page mirrors what is decided; proposals live there until the designer rules.
 Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Being designed with the designer from 2026-11-17; nothing is built yet.
 
 Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](mercs.md); the Material currencies (Reforge, Lift, Add) in [forge.md](forge.md) rule 8; the spine's worker star (D-0937, D-0950, D-0951) in [balance.md](balance.md); Prestige rewards in [prestige.md](prestige.md).
