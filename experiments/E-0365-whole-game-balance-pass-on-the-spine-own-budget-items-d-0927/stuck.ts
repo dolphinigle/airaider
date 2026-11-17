@@ -14,7 +14,7 @@ while (s.week <= from + 1 && n < (from + 2) * P.week.maxStepsPerWeek) {
   if (!c) { console.log('no pick at week', s.week, s.phase, s.screen); break; }
   if (s.week !== wk) { wk = s.week; n = 0; }
   n++;
-  if (s.week >= from && (n <= 60 || n % 500 === 0)) console.log(`wk ${s.week} #${n} ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} -> ${c.id} ${c.label.slice(0, 140)}`);
+  if (s.week >= from && (n <= 5 || (n > 1000 && n <= 1050))) console.log(`wk ${s.week} #${n} ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} -> ${c.id} ${c.label.slice(0, 140)}`);
   if (n > P.week.maxStepsPerWeek) { console.log('STUCK'); break; }
   s = step(s, c.cmd).state;
 }

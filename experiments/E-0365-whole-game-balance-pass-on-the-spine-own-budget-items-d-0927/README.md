@@ -77,5 +77,16 @@ Morale per WP is 55.6 points at every tier and every step of a good's bar. At ma
 | sweets, feast, fine clothes | 4 | 3 | 8 | 10.65 | +33% |
 | medicines, spirit essence | 4 | 4 | 8 | 11.71 | +46% |
 
-### 2. Benches
+### 2. Judging rounds (6 x 120, the default company; `sum.mjs`)
+
+| round | what | rungs 60 / 120 (mean) | Morale-walled | at the gate (bands) | Morale at 120 | hard shown, wk 41-60 | gold at 120 | Morale goods made at home | notes |
+|---|---|---|---|---|---|---|---|---|---|
+| main 31817ee21 | baseline | 22 / 34 | 17% | 29-47% | 37 | 74% | 2,124 | 45% | unhandled thralls 43 wk; thrall company 15 / 28, unhandled 285 wk |
+| x2 1782bfdb4 | additive draws at X 0.019 x T x 1.1^(T-1), the bars, the value frame and premium, main's forLevel | 21 / 41 | 11% | 21-35% | 75 | 73% | 4,455 | 45% | Morale cheap; gold income up with the rungs |
+| x3 2024aeaf8 | D-0936: X 0.018 x T, the 1.36x forLevel, ladder 10k + 0.7k², hard 3.0 | 23 / 39 | 8% | 17-22% | 87 | 83% | 5,513 | 33% | Morale did not bind; hard's odds rose with the squads |
+| x5 56b35531d | X 0.025 x T, a mid-heavier forLevel, hard 3.0, the stall 5/6/8/10, quest pay 0.035 a level, boosts 100 g, gold levels 60 g, relic 3% | 20 / 35 | 9% | 21-24% | 85 | 83% | 2,899 | 47% | seed 1 stuck at week 96 (plan/building); flax and iron ore went negative: the value frame's patch drew recipe inputs at a whole unit in `applyTiles` |
+
+The x2 to x5 rounds ran with recipe inputs overdrawn (fixed in d5cee321b), so their home-production lines read low.
+
+### 3. Confirm
 

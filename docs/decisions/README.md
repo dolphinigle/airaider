@@ -819,6 +819,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0940](D-0940-three-person-quests-open-by-a-war-room-upgrade.md) | Three-person quests open by a War Room upgrade, not by a third fighter reaching Lv 6 | accepted | designer | 2026-11-17 |
 | [D-0941](D-0941-the-competent-spine-finds-better-workers-the-auto-player-hir.md) | The competent spine finds better workers; the auto-player hires for Job stars and places by star | accepted | claude | 2026-11-17 |
 | [D-0942](D-0942-the-competent-spine-on-3-to-3-5-star-workers-a-key-job-at-4-.md) | The competent spine on 3 to 3.5 star workers, a key Job at 4 star; supersedes D-0941 point 1 | accepted | claude | 2026-11-17 |
+| [D-0943](D-0943-balance-round-numbers-hard-3-2-nightmare-3-5-quest-pay-0-035.md) | "Balance round numbers: hard 3.2, nightmare 3.5, quest pay 0.035 a level, a smaller stall, cheaper boosts and gold levels, the relic 3% a point" | accepted | claude | 2026-11-17 |
 | [D-0950](D-0950-the-spine-may-count-about-two-star-items-to-4-star-a-run.md) | For now the spine may count about two items a run that raise a skill to 4★ (FT-010) | accepted | designer | 2026-11-17 |
 | [D-0951](D-0951-4-star-recruits-stay-special-the-competent-worker-is-3-to-3-5-stars.md) | 4★ recruits stay special; a competent base's Job workers aim at 3 to 3.5★ | accepted | designer | 2026-11-17 |
 <!-- index:end -->

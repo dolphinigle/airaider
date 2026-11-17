@@ -1635,6 +1635,17 @@ function enoughBase(s: GameState, g: string): number {
   const used = useOf(s, g);
   return Math.ceil(Math.max(HABITS.stockWeeks * used, nowGoods(s).has(g) ? HABITS.materialStock : 0, wantedGoods(s).has(g) ? HABITS.itemStock : 0, winterNeed(s, g), 1)); // D-0426: the winter stockpile
 }
+/** E-0365: how often the auto-player has changed a thing this plan week (a forge Type, a make-until target), keyed `seed:week:what`; a guard
+ *  against 2-cycles between habits that read each other (E-0365 x5 seed 1 week 96: the forge's Type flipped Literature <-> Tool with the
+ *  staffing it ranks by, and the Mine's iron ore target 1 <-> 4, for 5,000 picks). */
+const CHANGES = new Map<string, number>();
+const changedOften = (s: GameState, what: string, most: number): boolean => {
+  const k = `${s.seed}:${s.week}:${what}`, n = CHANGES.get(k) ?? 0;
+  if (CHANGES.size > 5000) CHANGES.clear();
+  if (n >= most) return true;
+  CHANGES.set(k, n + 1);
+  return false;
+};
 function targetsAct(s: GameState): Act | null {
   for (const b of Object.values(s.base.buildings)) {
     if (!b.tiles.length) continue;
@@ -1642,7 +1653,7 @@ function targetsAct(s: GameState): Act | null {
     for (const g of unlockedGoods(s, b)) { // a dimmed tier's goods can't take a target
       const cur = b.targets?.[g], n = enoughOf(s, g);
       // re-set when it should make more, or when the target is well above what is enough (a goal bought, use fallen)
-      if (cur == null || n > cur || n < HABITS.targetSlack * cur) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };
+      if ((cur == null || n > cur || n < HABITS.targetSlack * cur) && !changedOften(s, `target:${b.name}:${g}`, 2)) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };
     }
   }
   return null;
@@ -1724,7 +1735,7 @@ function forgeAct(s: GameState): Act | null {
     return on ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
   }
   if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
-  if (d.type !== type) return listed(s, at, { t: 'forgeDraft', ...d, type });
+  if (d.type !== type && !changedOften(s, 'forgeType', 1)) return listed(s, at, { t: 'forgeDraft', ...d, type });
   if (d.skill !== skill || d.stars !== 1) return listed(s, at, { t: 'forgeDraft', ...d, skill, stars: 1 });
   return null;
 }
