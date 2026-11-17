@@ -24,7 +24,7 @@ Each number carries its reason in `v5/src/engine/params.ts`:
 4. **Gold sinks: a boost's first copy 400 -> 100 gold, a gold level's 120 -> 60** (off-budget 4: they paid back in 193-390 and 58-117 weeks; no boost was bought in a 240-week bench).
 5. **The building relic +1% -> +3% a slot-score point, cap +15%** (off-budget 5: it added 0-1% in play).
 6. **`forLevel` Lv 10-17 about 15% higher** (16 / 23 / 31 / 40 / 50 / 63 / 78 / 97): at the gate 21-24% and Morale-walled 9% sat under their windows (D-0934's table otherwise).
-7. **Habits:** the thrall company counts at most one Thrall master past those at work before it breaks another thrall (main: 285 of 720 weeks with thralls unhandled); a forge's ordered Type changes only for a Forger a level better, and a make-until target is lowered only by more than 5 units (a 2-cycle between them and the staffing stuck x5's seed 1 at week 96 for 5,000 picks).
+7. **Habits:** the thrall company counts at most one Thrall master past those at work before it breaks another thrall (main: 285 of 720 weeks with thralls unhandled); a forge's ordered Type changes only for a Forger a level better, and a make-until target is lowered only by more than 5 units (a 2-cycle between them and the staffing stuck x5's seed 1 at week 96 for 5,000 picks); the weakest merc dismissed for a recruit is never a fighter while fighters are short (seed 2 hired and let go 33 Lv 1 fighters in turn after the Inn's leans).
 
 ## Consequences
 
