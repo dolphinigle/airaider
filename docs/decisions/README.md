@@ -815,4 +815,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0938](D-0938-a-competent-player-seeks-4-star-or-better-workers-the-inn-is-the-lever.md) | A competent player seeks 4★ or better workers for its Jobs; the spine does not stop the skill near 12, and the Inn is the lever | accepted | designer | 2026-11-17 |
 | [D-0939](D-0939-the-inn-wanted-notice-is-a-lean-with-no-penalty-race-and-gender-leans-later.md) | The Inn's Wanted notice makes the recruit lean to the named skill with no penalty; later Inn upgrades add free race and gender leans | accepted | designer | 2026-11-17 |
 | [D-0940](D-0940-three-person-quests-open-by-a-war-room-upgrade.md) | Three-person quests open by a War Room upgrade, not by a third fighter reaching Lv 6 | accepted | designer | 2026-11-17 |
+| [D-0950](D-0950-the-spine-may-count-about-two-star-items-to-4-star-a-run.md) | For now the spine may count about two items a run that raise a skill to 4★ (FT-010) | accepted | designer | 2026-11-17 |
 <!-- index:end -->
