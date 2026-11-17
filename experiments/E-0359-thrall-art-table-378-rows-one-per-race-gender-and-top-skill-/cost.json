@@ -17134,5 +17134,47 @@
   },
   "syncPrice": 0.03613,
   "cost": 0.01806
+ },
+ {
+  "at": "2026-11-17T01:59:12.306Z",
+  "run": "t1",
+  "tag": "splash-wolfkin-man/magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1076,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1076
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1515
+  },
+  "cost": 0.01855
+ },
+ {
+  "at": "2026-11-17T01:59:38.936Z",
+  "run": "t1",
+  "tag": "sheet-wolfkin-man/magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4009,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2153
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4387
+  },
+  "cost": 0.03695
  }
 ]

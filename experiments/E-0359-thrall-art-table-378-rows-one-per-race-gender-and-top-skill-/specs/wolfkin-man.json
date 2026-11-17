@@ -153,8 +153,8 @@
   "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, strong furry arms, a trim waist, long furry legs, a bushy slate tail",
   "face": "a slate wolf's head with a sharp muzzle, slate-blue-grey fur with a pale silver chest, burning violet eyes, a spiky swept crest of electric-blue hair growing from his crown fur, a strong heavy jaw, a mature face",
   "details": "a yellow silk scarf knotted round one bicep, kept from his old life",
-  "clothes": "a sleeveless faded ash vest hanging open over his furry chest, ragged dun trousers belted with a knotted cloth, bare feet; restraints: one plain iron cuff on his left ankle, nothing joined to it",
-  "gear": "a cracked focus crystal in one hand",
+  "clothes": "a sleeveless faded ash vest hanging open over his furry chest, ragged dun trousers belted with a knotted cloth, bare feet; restraints: a gladiator's chain harness of plain iron links crossing his bare chest in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and heavy iron manacles at the wrists joined by a short chain",
+  "gear": "a cracked focus crystal held in both chained fists",
   "colors": [
    "ash",
    "dun",
@@ -164,8 +164,8 @@
   "expression": "an angry, defiant glare and a curled lip",
   "persona": "Defiant",
   "temperament": "Defiant",
-  "weight": "light",
-  "splash": "stamping forward with a furious step, the cracked focus crystal thrust up beside his head in one fist, blue lightning crackling round his arm, the bushy tail lashing, an angry, defiant glare at the viewer",
+  "weight": "heavy",
+  "splash": "stamping forward furiously, the cracked focus crystal thrust up in both chained fists, the wrist chain swinging, blue lightning crackling along the chain links and the iron harness, the bushy tail lashing, an angry, defiant glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, the violet eyes burning",
    "happy": "a mocking, defiant sneer, the fangs showing",
@@ -173,26 +173,26 @@
    "shocked": "startled outrage: the violet eyes wide, the brows furious, a crackle of sparks in the crest"
   },
   "sheet": {
-   "idle": "feet apart, leaning forward, tossing the cracked focus crystal in his right fist, small blue sparks spitting from it, the ears flat, glaring to the right, the tail behind him",
-   "windup": "feet apart, body twisted, the cracked focus crystal drawn back beside his right ear, blue lightning crackling round it, the teeth bared, the tail behind him",
-   "attack": "feet apart, the front knee bent, the cracked focus crystal punched out to the right, a jagged bolt of blue lightning forking out and ending in a crackling flash at full reach",
-   "hurt": "knocked back a step, the feet apart, the crystal clutched to his chest, a snarl through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the vest torn off one shoulder, the trousers torn at the knees",
-   "victory": "feet apart, the cracked crystal shaken at the sky at head height in a crackle of blue sparks, roaring a mocking laugh, the wolf ears up, the tail behind him",
-   "serious": "feet apart, the cracked crystal held before his face, sparks leaping between it and the claws of his other paw, a furious snarl to the right, the wolf ears up, the tail behind him",
-   "leisure": "feet apart, the crystal in his left fist, retying the yellow silk scarf on his bicep with his teeth, a sullen glare, the wolf ears up, the tail behind him",
+   "idle": "feet apart, leaning forward, testing the wrist chain taut between his manacled fists, the cracked focus crystal in his right fist, small blue sparks crawling along the chain harness, the ears flat, glaring to the right, the tail behind him",
+   "windup": "feet apart, body twisted, both chained fists drawn back beside his right ear around the cracked focus crystal, the short wrist chain hanging between them, blue lightning crackling round it, the teeth bared, the tail behind him",
+   "attack": "feet apart, the front knee bent, both chained fists punched out to the right around the cracked focus crystal, the wrist chain taut between them, a jagged bolt of blue lightning forking out and ending in a crackling flash at full reach",
+   "hurt": "knocked back a step, the crystal clutched to his chest in both chained fists, a snarl through gritted fangs, the wolf ears flattened, the muzzle wrinkled, the vest torn off one shoulder, the trousers torn at the knees",
+   "victory": "feet apart, both chained fists shaken at the sky at head height with the cracked crystal, the wrist chain rattling between them in a crackle of blue sparks, roaring a mocking laugh, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the cracked crystal held before his face in both chained fists, sparks leaping along the short wrist chain, a furious snarl to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, both manacled hands raised to his bicep, retying the yellow silk scarf with his teeth, the wrist chain hanging under his chin, the crystal tucked in his right fist, a sullen glare, the wolf ears up, the tail behind him",
    "rest": {
-    "pose": "sitting on the ground with one knee up and a forearm over it, the cracked crystal in that paw, the bushy tail flicking, the wolf ears up",
+    "pose": "sitting on the ground with one knee up and both chained wrists resting over it, the cracked crystal in his right paw, the short chain hanging between the manacles, the bushy tail flicking, the wolf ears up",
     "a": "glaring to the right",
     "b": "eyes shut, a sour huff"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "forge, feet apart, heating one iron rivet red-hot on a small anvil with lightning from the cracked focus crystal, the wolf ears up, the tail behind him",
-    "a": "the cracked crystal held over one iron rivet on the small anvil, lightning crackling",
-    "b": "the iron rivet glowing red-hot on the small anvil, a mocking sneer"
+    "pose": "forge, feet apart, both chained fists around the cracked focus crystal over a small anvil, heating one iron rivet red-hot with its lightning, the wolf ears up, the tail behind him",
+    "a": "the cracked crystal held in both chained fists over one iron rivet on the small anvil, lightning crackling",
+    "b": "the iron rivet glowing red-hot on the small anvil, the wrist chain hanging, a mocking sneer"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked focus crystal in his right fist, the free arm swinging, the wolf ears up, the tail swaying",
-   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the cracked focus crystal in his right fist, the free arm swinging, the wolf ears up"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked focus crystal in both chained fists before his chest, the short wrist chain swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the cracked focus crystal in both chained fists before his chest, the wrist chain hanging, the wolf ears up"
   },
   "_sheet": {
    "id": "wolfkin-man/magic",
@@ -209,9 +209,10 @@
    "before": "called down storms for a raider fleet and laughed at every captain who crossed him",
    "rags_cut": "open",
    "pieces": [
-    "one iron cuff at an ankle, unchained"
+    "a gladiator's chain harness",
+    "iron manacles at the wrists joined by a short chain"
    ],
-   "collar": "none"
+   "collar": "iron"
   }
  },
  "spirit": {

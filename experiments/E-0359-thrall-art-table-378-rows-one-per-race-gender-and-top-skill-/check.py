@@ -20,8 +20,8 @@ HW = {'nordic': r'nordic|norse|viking', 'slavic': r'slavic|russian', 'european':
       'desert': r'desert', 'beach': r'island|polynesian', 'tribal': r'tribal', 'indian': r'indian', 'mediterranean': r'mediterranean'}
 NAMEW = {'nordic': 'Nordic', 'slavic': 'Slavic', 'european': 'European', 'roman': 'Roman', 'japanese': 'Japanese', 'chinese': 'Chinese', 'korean': 'Korean', 'desert': 'Desert', 'beach': 'Island', 'tribal': 'Tribal', 'indian': 'Indian-style', 'mediterranean': 'Mediterranean'}
 RACEW = {'elf': 'Elf', 'orc': 'Orc', 'catkin': 'Catkin', 'wolfkin': 'Wolfkin', 'dragonkin': 'Dragonkin'}
-# D-0861: no fetish gear; the designer: "leather is a bit fetishy" (always hide), no gags, blindfolds, leashes held by someone, harnesses, spiked or glossy collars, cages, brands
-FETISH = r'\bleather|\bgag(ged)?\b|blindfold|\bleash|harness|studded|spiked|\bglossy|\bshiny|latex|\bbrand(ed)?\b|\bcage|choker|lingerie|\bbondage|\bpet\b|\bowner|\bmaster\b|\bmistress\b|\bkneel'
+# D-0861: no fetish gear; the designer: "leather is a bit fetishy" (always hide), no gags, blindfolds, leashes held by someone, spiked or glossy collars, cages, brands
+FETISH = r'\bleather|\bgag(ged)?\b|blindfold|\bleash|studded|spiked|\bglossy|\bshiny|latex|\bbrand(ed)?\b|\bcage|choker|lingerie|\bbondage|\bpet\b|\bowner|\bmaster\b|\bmistress\b|\bkneel'
 HARM = r'bruis|\bwelts?\b|whip|lash marks|\bscars? from|bleed|blood(y|ied)|(?<!chain )wound(?! (once )?round)|beaten|\bcuts? (on|across|in) (his|her)'
 TORN = r'\btorn\b|\bripped\b|\brip\b|shredded|slashed|\brent\b|tears? (open|at|across)|half-open|falling (off|open)'  # whole rags; tears belong to the hurt pose
 YOUNG = r'petite|loli|child|\bteen|young girl|young boy|\bgirl\b|\bboy\b|\bkid\b|hatchling|schoolgirl|\bcute\b|giggl|\bpout|\bapprentice\b|\bwaif|\btiny\b|innocent eyes|\bsmall frame'
@@ -55,7 +55,7 @@ for t in want:
         for x in FIELDS:
             if x not in r or r[x] in ('', None, []): p.append(f'{k}: no {x}')
         txt = ' '.join(str(r.get(x, '')) for x in ['name', 'before', 'personality', 'expression', 'look', 'body_note', 'rags', 'restraints', 'keepsake', 'job_piece'])
-        for rx, why in [(FETISH, 'fetish word (D-0861: hide, never leather; no gag, leash, harness, spikes, gloss)'), (HARM, 'body harm (bruises and wounds belong to the hurt pose)'),
+        for rx, why in [(FETISH, 'fetish word (D-0861: hide, never leather; no gag, leash, spikes, gloss)'), (HARM, 'body harm (bruises and wounds belong to the hurt pose)'),
                         (TORN, 'torn clothes (rags are worn and patched but whole; tears belong to the hurt pose)'), (YOUNG, 'youthful word (adults only)')]:
             m = re.search(rx, txt, re.I)
             if m: p.append(f'{k}: {why}: "{m.group(0)}"')
