@@ -60,6 +60,7 @@ export const HABITS = {
   minScore: 20,           // a purchase scored below this is never wanted
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
+  seekFighterSpare: 3,    // E-0368: ... and only with this many fit fighters past the squad
   seekStar: 3,            // E-0368 (D-0937, D-0951): the Wanted notice names a Job skill whose best holder is under this star
   jobStarBonus: 2,        // E-0368 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
@@ -1539,6 +1540,9 @@ function seekWanted(s: GameState): string | null {
   }
   // E-0368 (D-0937, D-0939: the notice is a free lean): else the Job a better hand would raise most, the built worker Job whose best holder
   // has the lowest star while it is under HABITS.seekStar (the bench saw the notice bought late and almost never naming a skill)
+  // ... only while the squad has spare fighters (a work lean on every recruit starved seed 2's squad: hard's odds 4%, gold in debt)
+  const fit = s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length;
+  if (fit < squadSize(s) + HABITS.seekFighterSpare) return null;
   let best: { k: string; star: number } | null = null;
   for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) {
     if (j.kind !== 'worker' || !j.skill || isBattleSkill(j.skill)) continue;
