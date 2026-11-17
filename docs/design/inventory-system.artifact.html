@@ -1,0 +1,571 @@
+<title>Inventory System</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column. Every rule carries a status tag (decided / proposal / open); the item catalogue is a ledger, name rail left and mechanics right. */
+:root {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --ink: #1b2230;
+  --muted: #5b6474;
+  --line: #d9dde4;
+  --gold: #a8740d;
+  --gold-soft: #f6ead0;
+  --safe: #1f7a5a;
+  --safe-soft: #dcefe6;
+  --risk: #b23a2e;
+  --risk-soft: #f6dedb;
+  --info: #3c5a99;
+  --info-soft: #e1e8f6;
+  --r1: #7b8494; --r2: #3f8f4f; --r3: #3a6fc4; --r4: #8a4fc0; --r5: #c08a12; --r6: #c2185b; --r7: #d1432f; --t1: #7b8494; --t2: #7f9a6c; --t3: #3a9248; --t4: #178f84; --t5: #3a6fc4; --t6: #5559cf; --t7: #8a4fc0; --t8: #b0449f; --t9: #c9780f; --t10: #d25a1f; --t11: #c8283f; --t12: #a3123a; --t13: #1b2230;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --r1: #a3abb8; --r2: #6cc27c; --r3: #74a3f0; --r4: #b98ae8; --r5: #e9b648; --r6: #f06292; --r7: #ff7a5c; --t1: #a3abb8; --t2: #a8c493; --t3: #6cc27c; --t4: #4cc7b8; --t5: #74a3f0; --t6: #8d90f2; --t7: #b98ae8; --t8: #e07fcc; --t9: #f0a640; --t10: #f5844e; --t11: #f2637a; --t12: #ff4d7d; --t13: #e6e9ef; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --r1: #a3abb8; --r2: #6cc27c; --r3: #74a3f0; --r4: #b98ae8; --r5: #e9b648; --r6: #f06292; --r7: #ff7a5c; --t1: #a3abb8; --t2: #a8c493; --t3: #6cc27c; --t4: #4cc7b8; --t5: #74a3f0; --t6: #8d90f2; --t7: #b98ae8; --t8: #e07fcc; --t9: #f0a640; --t10: #f5844e; --t11: #f2637a; --t12: #ff4d7d; --t13: #e6e9ef; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 940px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: .01em; }
+h1 { font-size: 46px; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 29px; font-weight: 600; }
+h3 { font-size: 21px; font-weight: 600; }
+p { margin: 0; max-width: 70ch; }
+a { color: var(--info); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--info); outline-offset: 3px; border-radius: 4px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+header { display: flex; flex-direction: column; gap: 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-block: 10px; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+.tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 2px; }
+.tag.dec { color: var(--safe); background: var(--safe-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.open { color: var(--info); background: var(--info-soft); }
+.chip { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 12px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--panel); white-space: nowrap; }
+.chip.safe { color: var(--safe); background: var(--safe-soft); border-color: transparent; }
+.chip.risk { color: var(--risk); background: var(--risk-soft); border-color: transparent; }
+.chip.gold { color: var(--gold); background: var(--gold-soft); border-color: transparent; }
+.rar { display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono); font-size: 12px; padding: 2px 8px; border-radius: 6px; border: 1.5px solid var(--c); color: var(--c); white-space: nowrap; }
+.rar.r1 { --c: var(--t1); } .rar.r2 { --c: var(--t3); } .rar.r3 { --c: var(--t5); } .rar.r4 { --c: var(--t7); } .rar.r5 { --c: var(--t9); } .rar.r6 { --c: var(--t11); } .rar.r7 { --c: var(--ink); color: var(--bg); background: var(--ink); border-color: var(--t1); }
+.rar.p1 { --c: var(--t2); } .rar.p2 { --c: var(--t4); } .rar.p3 { --c: var(--t6); } .rar.p4 { --c: var(--t8); } .rar.p5 { --c: var(--t10); } .rar.p6 { --c: var(--t12); }
+.sw { display: inline-block; width: 28px; height: 14px; border-radius: 4px; background: var(--c); vertical-align: -2px; }
+.rars { display: flex; flex-wrap: wrap; gap: 6px; }
+
+section { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 78ch; }
+.rules li.dec { border-left-color: var(--safe); }
+.rules li.pro { border-left-color: var(--gold); }
+.rules li.open { border-left-color: var(--info); }
+.rules b { font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+
+/* kinds of things */
+.kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.kind { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.kind.new { border: 2px solid var(--gold); }
+.kind h3 { font-size: 19px; }
+.kind p { font-size: 13px; color: var(--muted); }
+.kind .where { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink); }
+
+/* star scale */
+.scroll { overflow-x: auto; }
+.ribbon { display: grid; grid-template-columns: repeat(9, minmax(70px, 1fr)); border: 1px solid var(--line); border-radius: 10px; background: var(--panel); min-width: 630px; }
+.ribbon div { padding: 10px 6px 8px; text-align: center; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; border-top: 4px solid var(--c); border-radius: 0; }
+.ribbon div:first-child { border-top-left-radius: 10px; }
+.ribbon div:last-child { border-right: 0; border-top-right-radius: 10px; }
+.ribbon .s { font-family: var(--mono); color: var(--c); font-size: 15px; font-weight: 500; }
+.ribbon .c { font-family: var(--mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* mock of the inventory */
+.inv { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.slot { background: var(--bg); border: 2px solid var(--c); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px; position: relative; min-height: 104px; }
+.slot .nm { font-size: 13px; font-weight: 600; line-height: 1.25; }
+.slot .st { font-family: var(--mono); font-size: 12px; color: var(--c); }
+.slot .ct { position: absolute; top: 6px; right: 8px; font-family: var(--mono); font-size: 13px; font-weight: 500; }
+.slot .bar { height: 5px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: auto; }
+.slot .bar i { display: block; height: 100%; background: var(--c); }
+.slot .sh { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.group-label { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; counter-reset: step; }
+.flow div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+.flow div::before { counter-increment: step; content: "Step " counter(step); font-family: var(--mono); font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.flow b { font-weight: 600; }
+
+/* item entries */
+.item { display: grid; grid-template-columns: 200px 1fr; gap: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+.item .rail { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.num { font-family: var(--mono); font-size: 13px; color: var(--gold); }
+.item .body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.kv { display: grid; grid-template-columns: 96px 1fr; gap: 6px 14px; font-size: 14px; margin: 0; }
+.kv dt { font-family: var(--mono); font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; padding-top: 2px; }
+.kv dd { margin: 0; min-width: 0; }
+.kv ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; }
+table { border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: 5px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+th { font-family: var(--mono); font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+td.st { font-family: var(--mono); color: var(--gold); }
+.ask { border-left: 3px solid var(--info); background: var(--info-soft); padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 14px; }
+.ask b { color: var(--info); }
+
+.questions ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+.questions li { max-width: 78ch; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 600; }
+details ul { margin: 10px 0 0; padding-left: 18px; font-size: 14px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 4px; }
+code { font-family: var(--mono); font-size: 13px; }
+
+@media (max-width: 680px) {
+  h1 { font-size: 38px; }
+  .item { grid-template-columns: 1fr; gap: 14px; padding: 16px; }
+  .kv { grid-template-columns: 1fr; gap: 2px 0; }
+  .kv dd { margin-bottom: 8px; }
+}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">airaider v5 · key decision document · FT-010 / FT-012 · 2026-11-17</span>
+  <h1>Inventory System</h1>
+  <p class="lede">The Inventory holds Consumables: rare, valuable things used up in one click, to grow a unit the player already has or to gamble on a ticket or a Material before it is opened. They are rare enough that using one is never a chore (D-0970). Consumables and the Inventory are the last layer of features built in v5 (D-0968).</p>
+  <div class="legend">
+    <span class="tag dec">decided</span> the designer has ruled
+    <span class="tag pro">proposal</span> Claude's draft, for the designer to review
+    <span class="tag open">open</span> not decided yet
+  </div>
+  <nav aria-label="Sections">
+    <a href="#kinds">What lives where</a>
+    <a href="#warehouse">The Warehouse</a>
+    <a href="#inventory">The Inventory</a>
+    <a href="#using">Using one</a>
+    <a href="#stars">Star and rarity</a>
+    <a href="#getting">Sources</a>
+    <a href="#unit">Unit consumables</a>
+    <a href="#ticket">Ticket consumables</a>
+    <a href="#material">Material consumables</a>
+    <a href="#relic">Relic combining</a>
+    <a href="#questions">Open questions</a>
+  </nav>
+</header>
+
+<section id="kinds">
+  <div class="sec-head">
+    <span class="eyebrow">1 · Scope</span>
+    <h2>What lives where</h2>
+  </div>
+  <p>The stock holds five kinds of things. Consumables are the new one, and the only kind that goes in the Inventory. <span class="tag dec">decided · D-0970</span> The name is <b>Consumables</b>, kept in the <b>Inventory</b>. "Items" would clash with relics (a merc has an equipped relic slot), and "currency" with gold and Prestige. The word also covers what comes later: battle tonics (FT-015) and timed base buffs (FT-016) are used up too.</p>
+  <div class="kinds">
+    <div class="kind"><span class="where">Stock · Goods</span><h3>Goods</h3><p>Bulk counts that flow weekly and decay.</p></div>
+    <div class="kind"><span class="where">Stock · Relics</span><h3>Relics</h3><p>Placed in Type-gated slots. Combined at the Warehouse.</p></div>
+    <div class="kind"><span class="where">Stock · Materials</span><h3>Materials</h3><p>Unfinished relics, forged at the Forge.</p></div>
+    <div class="kind"><span class="where">Unknowns</span><h3>Tickets</h3><p>Recruit, captive and Material tickets, opened to reveal.</p></div>
+    <div class="kind new"><span class="where">Inventory · new</span><h3>Consumables</h3><p>Used by click on a unit, a ticket or a Material, and used up.</p></div>
+  </div>
+</section>
+
+<section id="warehouse">
+  <div class="sec-head">
+    <span class="eyebrow">2 · The building</span>
+    <h2>The Warehouse <span class="tag dec">decided · D-0968</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>A new building with no Job and no staff.</b> It works from the week it is built.</li>
+    <li class="dec"><b>Building it opens the Inventory.</b> Before it is built, the Inventory can't be opened and consumables can't be used.</li>
+    <li class="dec"><b>Its key event:</b> the week after the Warehouse first stands, an event gives one free consumable, as Market Day does for the Market. It happens once a game (D-0970).</li>
+    <li class="dec"><b>Its effectiveness divides every decay rate:</b> rate × 1 / E, with E = 100% by default. Each tier step adds 10%, so E is 1.3 at tier 4.</li>
+    <li class="dec"><b>Guild Vaults moves here from the Market.</b> It is the repeatable decay research, and each level adds 10% to E.</li>
+    <li class="dec"><b>The plain decay rates rise slightly to compensate.</b> Claude's first numbers: ×1.15 (gold 2% → 2.3%, goods 0.5% → 0.575%, perishable 3% → 3.45%). A tier-2 Warehouse brings them back to today's.</li>
+    <li class="dec"><b>The combinator</b> is a tier-3 upgrade. It combines two relics unpredictably (see <a href="#relic">Relic combining</a>).</li>
+    <li class="pro"><b>Where it opens:</b> a root research node in the Prestige tab, like the Forge, with the tier-2 build price. The key event's consumable is one Uncommon, and its notice explains the Inventory.</li>
+  </ul>
+</section>
+
+<section id="inventory">
+  <div class="sec-head">
+    <span class="eyebrow">3 · The screen</span>
+    <h2>The Inventory</h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Any plain screen will do for the prototype</b> (D-0970). The layout isn't a design question now.</li>
+    <li class="dec"><b>Images later.</b> Each consumable gets a picture from OpenAI once the full list exists. Until then, placeholders, or a few OpenAI Batch calls at 9 tiles a sheet (D-0970).</li>
+    <li class="pro"><b>Until the Warehouse stands,</b> the Inventory button shows a lock and "Build a Warehouse to open the Inventory" (unlock by clicking, D-0799).</li>
+    <li class="pro"><b>Consumables stack:</b> the same kind, form and star share one tile with a count. Each tile shows its rarity word and colour.</li>
+    <li class="dec"><b>Consumables can't be sold,</b> for now (D-0972).</li>
+    <li class="pro"><b>No cap, no decay.</b> The stock has no size limit (D-0301), and only goods and gold decay.</li>
+    <li class="pro"><b>Text UI parity:</b> <code>inv</code> lists the Inventory, and <code>use &lt;n&gt; on &lt;target&gt;</code> uses one.</li>
+  </ul>
+</section>
+
+<section id="using">
+  <div class="sec-head">
+    <span class="eyebrow">4 · The action</span>
+    <h2>Using a consumable</h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Instant, with no building,</b> on any valid target wherever the unit is (D-0964).</li>
+    <li class="dec"><b>A ticket a consumable is used on loses its pre-roll.</b> It rolls when the player opens it, behind a loading screen (D-0964).</li>
+    <li class="dec"><b>Raising a unit is always risk-free.</b> The volatile forms and Annul are risks the player chooses (D-0961).</li>
+    <li class="dec"><b>Limited supply is the only limit.</b> Any number can be used on one unit (D-0961).</li>
+    <li class="pro"><b>Any time during planning,</b> from the Inventory, or from a unit's or a ticket's card ("Use a consumable", listing only what fits).</li>
+    <li class="pro"><b>No undo and no reload trick.</b> A use's dice come from the game's seed and the use's count, so reloading gives the same result.</li>
+    <li class="pro"><b>Consumables that need the AI</b> (Add a skill in its martial form, Reroll an attack) show a short loading screen at use. With the AI off, the engine picks.</li>
+    <li class="pro"><b>A random form that hits nothing is still used up,</b> and the result says so.</li>
+  </ul>
+  <div class="flow">
+    <div><b>Pick the consumable</b> in the Inventory, or on a target's card.</div>
+    <div><b>Pick the target.</b> Valid targets are lit; the others are dimmed with the reason ("already 4★").</div>
+    <div><b>See the odds.</b> The outcomes as numbers, e.g. "50% +1★ · 50% −½★".</div>
+    <div><b>Confirm.</b> It is used up.</div>
+    <div><b>Reveal.</b> A popup shows the change on the card. A ticket shows "rolls when opened".</div>
+  </div>
+</section>
+
+<section id="stars">
+  <div class="sec-head">
+    <span class="eyebrow">5 · Rarity</span>
+    <h2>Star and rarity</h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Star and rarity are separate</b> (D-0971). The star is the consumable's power (on a raise, the highest star it lifts a skill to). The rarity word is how seldom it drops. A generic raise is far rarer than a specific one of the same star.</li>
+    <li class="dec"><b>Each consumable's rarities are set by the designer</b> (D-0972), listed on each entry below.</li>
+    <li class="dec"><b>A consumable whose power doesn't scale has no star,</b> only a rarity word: the attribute trade, the healing potion, rerolling an attack, Annul, the gender and race rerolls (D-0972).</li>
+    <li class="dec"><b>Seven words, six "+" tiers between them:</b> Common, Uncommon, Rare, Epic, Legendary, Mythic, then Mythic++ at the top (D-0975, was X-Mythic), with Common+ to Mythic+ in between (D-0974).</li>
+    <li class="dec"><b>4★ is the rarest regular star, 5★ extremely rare</b> (D-0970). The 5★ generic raise is Mythic++: the Mirror of Kalandra tier that most games never see, so new recruits stay exciting.</li>
+    <li class="dec"><b>Rare enough that using one is never a chore</b> (D-0970).</li>
+    <li class="dec"><b>Shards only for the more valuable consumables</b> (D-0968).</li>
+    <li class="dec"><b>Half stars, and rarity in between</b> (D-0973). Consumables come in half stars too, and a half star drops at the "+" tier between its neighbours: a 2½★ specific raise is Rare+ (D-0974). The entries below list whole stars; each half star sits between them. The counts are smoothed over the in-between tiers with the same total.</li>
+    <li class="pro"><b>Shards for Epic and above.</b> Ten shards make one, joined automatically (the count is the balancer's).</li>
+  </ul>
+  <p><span class="tag dec">D-0974</span> <b>The tiers in between are the lower word plus "+"</b> (the designer): Common+, Uncommon+, Rare+, Epic+, Legendary+, Mythic+. That makes thirteen tiers. The words are shown next to each consumable in game and translated. <span class="tag pro">proposal</span> Colours run grey, green, blue, purple, orange and crimson, with each "+" tier halfway to the next. Mythic++ is gold with a crimson sheen.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Tier</th><th>Colour</th><th></th></tr></thead>
+    <tbody><tr><td><span class="rar r1">Common</span></td><td><span class="sw" style="--c: var(--t1)"></span></td><td>grey</td></tr><tr><td><span class="rar p1">Common+</span></td><td><span class="sw" style="--c: var(--t2)"></span></td><td>sage (grey to green)</td></tr><tr><td><span class="rar r2">Uncommon</span></td><td><span class="sw" style="--c: var(--t3)"></span></td><td>green</td></tr><tr><td><span class="rar p2">Uncommon+</span></td><td><span class="sw" style="--c: var(--t4)"></span></td><td>teal</td></tr><tr><td><span class="rar r3">Rare</span></td><td><span class="sw" style="--c: var(--t5)"></span></td><td>blue</td></tr><tr><td><span class="rar p3">Rare+</span></td><td><span class="sw" style="--c: var(--t6)"></span></td><td>indigo</td></tr><tr><td><span class="rar r4">Epic</span></td><td><span class="sw" style="--c: var(--t7)"></span></td><td>purple</td></tr><tr><td><span class="rar p4">Epic+</span></td><td><span class="sw" style="--c: var(--t8)"></span></td><td>orchid</td></tr><tr><td><span class="rar r5">Legendary</span></td><td><span class="sw" style="--c: var(--t9)"></span></td><td>orange</td></tr><tr><td><span class="rar p5">Legendary+</span></td><td><span class="sw" style="--c: var(--t10)"></span></td><td>red-orange</td></tr><tr><td><span class="rar r6">Mythic</span></td><td><span class="sw" style="--c: var(--t11)"></span></td><td>crimson</td></tr><tr><td><span class="rar p6">Mythic+</span></td><td><span class="sw" style="--c: var(--t12)"></span></td><td>ruby</td></tr><tr><td><span class="rar r7">Mythic++</span></td><td><span class="sw" style="--c: var(--t13)"></span></td><td>the inverse of Common: a solid ink chip with light text (a solid light chip in dark mode)</td></tr></tbody>
+  </table></div>
+  <div class="scroll"><table>
+    <thead><tr><th>Rarity</th><th>A 240-week game hands out</th><th>Examples</th><th>Shards</th></tr></thead>
+    <tbody>
+      <tr><td><span class="rar r1">Common</span></td><td>39 to 77</td><td>skill XP 1★, tome 1★, reroll gender</td><td>no</td></tr>
+      <tr><td><span class="rar p1">Common+</span></td><td>23 to 46</td><td>skill XP 1½★, tome 1½★</td><td>no</td></tr>
+      <tr><td><span class="rar r2">Uncommon</span></td><td>13 to 27</td><td>2★ random raise, Exalt 1★</td><td>no</td></tr>
+      <tr><td><span class="rar p2">Uncommon+</span></td><td>10 to 20</td><td>2½★ random raise, Exalt 1½★</td><td>no</td></tr>
+      <tr><td><span class="rar r3">Rare</span></td><td>8 to 15</td><td>2★ specific raise, healing potion (one injury), Add a skill 1★</td><td>no</td></tr>
+      <tr><td><span class="rar p3">Rare+</span></td><td>4 to 11</td><td>2½★ specific raise, Add a skill 1½★</td><td>no</td></tr>
+      <tr><td><span class="rar r4">Epic</span></td><td>2 to 8</td><td>3★ specific raise, attribute trade, reroll an attack, Annul</td><td>yes</td></tr>
+      <tr><td><span class="rar p4">Epic+</span></td><td>1 to 3</td><td>3½★ specific raise</td><td>yes</td></tr>
+      <tr><td><span class="rar r5">Legendary</span></td><td>about 1 (½ to 1½)</td><td>4★ specific raise, 3★ generic raise</td><td>yes</td></tr>
+      <tr><td><span class="rar p5">Legendary+</span></td><td>1 game in 6 to 14</td><td>4½★ specific raise</td><td>yes</td></tr>
+      <tr><td><span class="rar r6">Mythic</span></td><td>1 game in 45 to 90</td><td>5★ specific raise, 4★ generic raise, Add a skill 4★</td><td>yes</td></tr>
+      <tr><td><span class="rar p6">Mythic+</span></td><td>1 game in 75 to 125</td><td>4½★ generic raise</td><td>yes</td></tr>
+      <tr><td><span class="rar r7">Mythic++</span></td><td>1 game in 125 to 170</td><td>5★ generic raise, Add a skill 5★</td><td>yes</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The designer's counts (D-0972), smoothed over the in-between tiers (D-0973): each "+" tier takes half its finds from each side, so every word's band and the total, about 100 to 210 a game, stay as set. Mythic++'s count is Claude's. The balancer tunes all of it; the spine's two 4★ raises a run (D-0950) now sit at the Legendary end, so it needs a look.</p>
+</section>
+
+<section id="getting">
+  <div class="sec-head">
+    <span class="eyebrow">6 · Supply</span>
+    <h2>Sources</h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Five sources</b> (D-0970): hard and nightmare quests, the request board (the Contracts Office), Prestige tier rewards, events, and the staffed Market.</li>
+    <li class="dec"><b>Some are a midgame bridge</b>, handed out as Prestige rewards (D-0952). The rest are the late-game chase.</li>
+    <li class="dec"><b>The Warehouse's key event</b> gives one free consumable, once a game (D-0970).</li>
+    <li class="pro"><b>A consumable won before the Warehouse stands is kept,</b> and its notice says "kept until you build a Warehouse".</li>
+    <li class="pro"><b>The auto-player uses consumables</b> the way a sensible player would (raise the best worker's Job skill, heal the injured), so the bench can balance them.</li>
+  </ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Source</th><th>How it gives one (proposal)</th><th>Rarities</th></tr></thead>
+    <tbody>
+      <tr><td>Hard quests</td><td>sometimes one in the reward</td><td><div class="rars"><span class="rar r1">Common</span><span class="rar r2">Uncommon</span><span class="rar r3">Rare</span></div></td></tr>
+      <tr><td>Nightmare quests</td><td>often one in the reward</td><td><div class="rars"><span class="rar r2">Uncommon</span><span class="rar r3">Rare</span><span class="rar r4">Epic</span><span class="rar r5">Legendary</span><span class="rar r6">Mythic</span></div></td></tr>
+      <tr><td>Request board</td><td>an offer that pays a consumable; better ones at higher office tiers</td><td><div class="rars"><span class="rar r2">Uncommon</span><span class="rar r3">Rare</span><span class="rar r4">Epic</span></div></td></tr>
+      <tr><td>Prestige tier rewards</td><td>set rungs give a named consumable: the midgame bridge</td><td><div class="rars"><span class="rar r3">Rare</span><span class="rar r4">Epic</span><span class="rar r5">Legendary</span><span class="rar r6">Mythic</span></div></td></tr>
+      <tr><td>Events</td><td>a good event finds one</td><td><div class="rars"><span class="rar r1">Common</span><span class="rar r2">Uncommon</span><span class="rar r3">Rare</span></div></td></tr>
+      <tr><td>Staffed Market</td><td>now and then one on the stall, at a high gold price</td><td><div class="rars"><span class="rar r1">Common</span><span class="rar r2">Uncommon</span><span class="rar r3">Rare</span></div></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Legendary and above come only from nightmare quests and late Prestige rungs, at tiny odds.</p>
+</section>
+
+<section id="unit">
+  <div class="sec-head">
+    <span class="eyebrow">7 · Catalogue · mercs, captives and thralls</span>
+    <h2>Unit consumables <span class="tag pro">proposal</span></h2>
+  </div>
+  <p class="note">The list is decided (D-0967). How each star works is Claude's proposal; each one's rarities are the designer's (D-0972).</p>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">01</span>
+      <h3>Raise a skill's star</h3>
+      <div class="chips"><span class="chip safe">risk-free</span><span class="chip risk">volatile form</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars">random <span class="rar r2">2★ Uncommon</span><span class="rar r3">3★ Rare</span><span class="rar r4">4★ Epic</span><span class="rar r5">5★ Legendary</span> · specific and volatile <span class="rar r3">2★ Rare</span><span class="rar r4">3★ Epic</span><span class="rar r5">4★ Legendary</span><span class="rar r6">5★ Mythic</span> · generic <span class="rar r5">3★ Legendary</span><span class="rar r6">4★ Mythic</span><span class="rar r7">5★ Mythic++</span></div></dd>
+        <dt>Star</dt><dd>The highest star it raises a skill to.</dd>
+        <dt>Each use</dt><dd><b>+½★</b> (D-0973), up to its star. A 4★ raise takes a 3½★ skill to 4★; from 3★ it takes two. It can't be used on a skill already at or above its star.</dd>
+        <dt>Keeps</dt><dd>The skill's level and XP. Its soft cap rises with the new star, as Star-up did. A fighting skill keeps its mods; no. 7 rerolls them at the new star's odds.</dd>
+        <dt>Forms</dt><dd><ul>
+          <li><b>Specific:</b> one per skill (e.g. Raise Cooking), 21 kinds; the most often found.</li>
+          <li><b>Generic:</b> the player picks the skill.</li>
+          <li><b>Random:</b> a random held skill; nothing happens if that skill is already at or above its star.</li>
+          <li><b>Volatile:</b> 50% +½★ (up to its star), 50% −½★, never below the skill's minimum star (D-0973). Comes as specific or generic.</li>
+        </ul></dd>
+      </dl>
+      
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">02</span>
+      <h3>Add a skill</h3>
+      <div class="chips"><span class="chip safe">conditional</span><span class="chip risk">volatile form</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars">craft and martial <span class="rar r3">1★ Rare</span><span class="rar r4">2★ Epic</span><span class="rar r5">3★ Legendary</span><span class="rar r6">4★ Mythic</span><span class="rar r7">5★ Mythic++</span> · volatile <span class="rar r5">2★ Legendary</span><span class="rar r6">3★ Mythic</span><span class="rar r7">4★ Mythic++</span></div></dd>
+        <dt>Star</dt><dd>The floor of the new skill's star. It rolls on the recruit curve with every star below the floor removed, so a 3★ one gives 3★ or better (mostly 3★). A 1★ one rolls the whole curve.</dd>
+        <dt>New skill</dt><dd>Starts at level 1 and respects the skill's minimum star (Magic and Spirit need 2★, Alchemy 3★).</dd>
+        <dt>Forms</dt><dd><ul>
+          <li><b>Martial:</b> only for a unit with no combat skill. It adds a random class. The engine deals the move and mods, the AI picks and names them, and the new skill becomes the unit's class, replacing the improvised attack.</li>
+          <li><b>Craft:</b> only for a unit with fewer than 3 specific skills. It adds a random specific skill the unit doesn't hold. The common skills (Nature, Athletics, Mining) don't count toward the 3.</li>
+          <li><b>Volatile:</b> any unit, no conditions; even rarer. It adds a random skill and removes a random other starred skill, never a common one. If the fighting skill goes, the other combat skill becomes the class, or the improvised attack returns.</li>
+        </ul></dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">03</span>
+      <h3>Skill XP</h3>
+      <div class="chips"><span class="chip safe">risk-free</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars">specific <span class="rar r1">1★ Common</span><span class="rar r2">2★ Uncommon</span><span class="rar r3">3★ Rare</span><span class="rar r4">4★ Epic</span><span class="rar r5">5★ Legendary</span> · random <span class="rar r1">1★ Common</span><span class="rar r1">2★ Common</span><span class="rar r2">3★ Uncommon</span><span class="rar r3">4★ Rare</span><span class="rar r5">5★ Legendary</span> · generic <span class="rar r2">1★ Uncommon</span><span class="rar r3">2★ Rare</span><span class="rar r4">3★ Epic</span><span class="rar r5">4★ Legendary</span><span class="rar r6">5★ Mythic</span></div></dd>
+        <dt>Star</dt><dd>How much skill XP it holds. XP past the star cap is cut steeply (−80%, then −98%), so pouring it into a capped skill wastes it. The soft cap keeps it safe.</dd>
+        <dt>Forms</dt><dd>Specific, generic or random, as no. 1. Works on captives too.</dd>
+      </dl>
+      <div class="scroll"><table>
+        <thead><tr><th>Star</th><th>XP held</th><th>For scale</th></tr></thead>
+        <tbody>
+          <tr><td class="st">1★</td><td>200</td><td>about a level at 9 to 10; 20 weeks of Job work</td></tr>
+          <tr><td class="st">2★</td><td>450</td><td>about one level at 13 to 14</td></tr>
+          <tr><td class="st">3★</td><td>1,000</td><td>about two levels at 15 to 17</td></tr>
+          <tr><td class="st">4★</td><td>2,200</td><td>about three levels late</td></tr>
+          <tr><td class="st">5★</td><td>5,000</td><td>a late skill several levels up, within its cap</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Raised from the first draft so each one is worth a click (D-0970). First numbers; the balancer sets the real ones.</p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">04</span>
+      <h3>Tome of experience</h3>
+      <div class="chips"><span class="chip safe">risk-free</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r1">1★ Common</span><span class="rar r2">2★ Uncommon</span><span class="rar r3">3★ Rare</span><span class="rar r4">4★ Epic</span><span class="rar r5">5★ Legendary</span></div></dd>
+        <dt>Star</dt><dd>XP for the unit's own level, using the same table as no. 3.</dd>
+        <dt>Works on</dt><dd>Mercs and thralls. Not captives, which have no level.</dd>
+        <dt>Limit</dt><dd>Levelling stays gated by Morale. On a merc held back by Morale, everything past the one level of overflow the XP bar holds is wasted.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">05</span>
+      <h3>Attribute trade</h3>
+      <div class="chips"><span class="chip risk">a trade</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r4">Epic</span> no star</div></dd>
+        <dt>Each use</dt><dd>+1 to one attribute and −1 to another, within 5 to 15. Both are random: the raised one leans toward the unit's lowest attribute and the lowered one toward its highest, so it usually evens the unit out, but with luck it skews the unit further (D-0966).</dd>
+        <dt>Star</dt><dd>None. One Epic consumable (D-0972).</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">06</span>
+      <h3>Healing potion</h3>
+      <div class="chips"><span class="chip safe">risk-free</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r3">Rare</span> one injury · <span class="rar r4">Epic</span> all injuries</div></dd>
+        <dt>Rare</dt><dd>Heals one injury the player picks.</dd>
+        <dt>Epic</dt><dd>Heals all of the unit's injuries.</dd>
+        <dt>Star</dt><dd>None (D-0972).</dd>
+        <dt>Why</dt><dd>An injury is −4 to an attribute and a 4th one kills, so the potion is death insurance. The Infirmary heals one injury a week.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">07</span>
+      <h3>Reroll an attack</h3>
+      <div class="chips"><span class="chip risk">gamble</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r4">Epic</span> no star</div></dd>
+        <dt>Star</dt><dd>None. One Epic consumable that works on any attack (D-0972).</dd>
+        <dt>Each use</dt><dd>The whole attack is redone, with a new AI call (D-0973): the engine deals three moves from the class's pool and a mod offer at the odds for the skill's current star, so the mod count can go up or down, and the AI picks the move, the mods and the attack's new name.</dd>
+        <dt>Works on</dt><dd>Mercs and thralls, including improvised attacks. Not captives, which don't fight.</dd>
+      </dl>
+      <div class="scroll"><table>
+        <thead><tr><th>Skill star</th><th>1★</th><th>2★</th><th>3★</th><th>4★</th><th>5★</th></tr></thead>
+        <tbody><tr><td>mods (odds)</td><td>0 / 1 at 50 / 50</td><td>1 / 2 / 3 at 60 / 35 / 5</td><td>2 / 3 / 4 at 55 / 40 / 5</td><td>3 / 4 / 5 at 60 / 39 / 1</td><td>4 / 5 at 90 / 10</td></tr></tbody>
+      </table></div>
+      
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">08</span>
+      <h3>Annul a skill</h3>
+      <div class="chips"><span class="chip risk">high risk</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r4">Epic</span> no star</div></dd>
+        <dt>Each use</dt><dd>Removes a random starred skill. The common skills are never removed.</dd>
+        <dt>Star</dt><dd>None (D-0972).</dd>
+        <dt>Fighter</dt><dd>If it removes the fighting skill, the class falls back as in no. 2's volatile form.</dd>
+        <dt>Combo</dt><dd>Annul a skill, then add a new one with the craft form (Path of Exile style).</dd>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<section id="ticket">
+  <div class="sec-head">
+    <span class="eyebrow">8 · Catalogue · recruit, captive and Material tickets</span>
+    <h2>Ticket consumables <span class="tag pro">proposal</span></h2>
+  </div>
+  <p class="note"><span class="tag dec">D-0972</span> The heavy reroll (Chaos) and the star or skill rerolls (Divine) are <b>not planned</b> for now.</p>
+  <p>A ticket is its leans: each lean is a group (skill, trait, race, gender; Type or quality on a Material), maybe a star, and a strength (Guaranteed 100%, Likely 85%, Probably 75%, Maybe 40%). The ticket's quality, 1 to 5, sets its lean budget: how many leans it has (at most 4) and how strong they are. Each ticket consumable changes the leans on the ticket, so the player sees the new chips at once; the result itself rolls when the ticket is opened.</p>
+
+  
+
+  
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">11</span>
+      <h3>Exalt a ticket</h3>
+      <div class="chips"><span class="chip safe">adds only</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r2">1★ Uncommon</span><span class="rar r3">2★ Rare</span><span class="rar r4">3★ Epic</span><span class="rar r5">4★ Legendary</span><span class="rar r6">5★ Mythic</span></div></dd>
+        <dt>Each use</dt><dd>Adds one random lean and keeps the rest. It can't be used on a ticket that already holds the maximum of 4 leans (D-0966: "a limit of maximum x lean").</dd>
+        <dt>Star</dt><dd>The new lean's strength and star: Maybe at 1★ and 2★, Probably at 3★ and 4★, Guaranteed at 5★. A skill lean's star rolls from that star up (a 1★ one rolls the whole curve).</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="rail">
+      <span class="num">12</span>
+      <h3>Reroll gender, reroll race</h3>
+      <div class="chips"><span class="chip">cosmetic</span></div>
+    </div>
+    <div class="body">
+      <dl class="kv">
+        <dt>Rarity</dt><dd><div class="rars"><span class="rar r1">Common</span> no star</div></dd>
+        <dt>Each use</dt><dd>Sets the ticket's gender (or race) lean to a random other value, at Guaranteed. A ticket with no such lean gets one. The chip shows the result right away.</dd>
+        <dt>Works on</dt><dd>Recruit and captive tickets only. Common and cheap (D-0963); never shards. No star.</dd>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<section id="material">
+  <div class="sec-head">
+    <span class="eyebrow">9 · Catalogue · Materials before forging</span>
+    <h2>Material consumables <span class="tag dec">postponed · D-0972</span></h2>
+  </div>
+  <p>Reforge, Lift and Add (forge.md rule 8) are postponed. Exalt a ticket (no. 11) still works on Material tickets before they are opened.</p>
+</section>
+
+<section id="relic">
+  <div class="sec-head">
+    <span class="eyebrow">10 · At the Warehouse</span>
+    <h2>Relic combining <span class="tag dec">decided · D-0968</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>The Warehouse's tier-3 combinator replaces the relic recombinator consumable</b> (confirmed). It uses no consumables. A relic is never rerolled (D-0965).</li>
+    <li class="dec"><b>It costs gold, in proportion to the two relics' average value</b> (D-0972).</li>
+    <li class="dec"><b>Place two loose relics on it and end the week.</b> They combine unpredictably into one new relic with a new name, and both are used up.</li>
+    <li class="dec"><b>The roll</b> (Claude's, approved, D-0972): the Type of one of the two, at random. Craftsmanship rolled between the two relics' values. 2 to 4 qualities and 0 to 2 traits, drawn at random from the two relics' pool.</li>
+    <li class="pro"><b>Timing:</b> at most one combine a week, as the week resolves. Its dice come from their own stream, and its AI name is asked at the End week click, like the Forge. The gold is paid as the combine happens.</li>
+    <li class="pro"><b>Places:</b> two places of its own, apart from the Warehouse's ordinary relic slot.</li>
+  </ul>
+</section>
+
+<section id="questions" class="questions">
+  <div class="sec-head">
+    <span class="eyebrow">11 · For the designer</span>
+    <h2>Open questions</h2>
+  </div>
+  <ol>
+    <li><b>Mythic++'s count:</b> about 1 game in 125 to 170 (Claude's). Right?</li>
+  </ol>
+</section>
+
+<details>
+  <summary>Elsewhere and cut</summary>
+  <ul>
+    <li><b>Elsewhere:</b> battle tonics, the consumables a unit carries on a quest, are FT-015, designed with FT-009's quest difficulty rework. Timed base buffs are FT-016, designed with the weekly events.</li>
+    <li><b>Cut (D-0962):</b> add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate.</li>
+    <li><b>Cut (D-0965):</b> raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (and its Type), the Craftsmanship polish.</li>
+    <li><b>Cut (D-0966):</b> the ticket recombinator, the writ of freedom, Blessed for Materials, salvaging a relic, the exchange recipe.</li>
+    <li><b>Cut (D-0967):</b> the death ward, raising a ticket's level, rerolling a slot's Type.</li>
+  </ul>
+</details>
+
+<footer>
+  <span>Goals (D-0952, D-0953): a late-game chase with lots of rare kinds; a midgame bridge through Prestige rewards; never an easy perfect merc, so new recruits stay exciting; a limited supply, so the player chooses whom to grow; gambles that never brick a merc.</span>
+  <span>Repo mirror: <code>docs/design/currency.md</code>. Decisions: D-0952, D-0953, D-0960 to D-0975.</span>
+</footer>
+
+</div>
