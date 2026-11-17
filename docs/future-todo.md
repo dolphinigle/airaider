@@ -58,9 +58,9 @@ The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how th
 
 ## FT-010 — A very rare endgame item that raises a skill's star
 
-**Status:** future todo, not designed, not now · **Reported:** 2026-11-14 · **When:** the end game, later
+**Status:** being designed from 2026-11-17 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-14
 
-**The design process, when it starts:**
+**The design process:**
 1. **The items have a rarity of their own, and it is the highest star they can raise a skill to.** The designer, 2026-11-17, verbatim: "these currency items must have rarity too indiciating max rarity it can raise the skill into". A 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
 2. Then design what each use raises (half a star or a whole one), which skills it works on, and whether the cap rises with the star (D-0298: 4 levels a star plus 1).
 3. Then where they come from: **some are given out as Prestige rewards** (the designer, 2026-11-17, verbatim: "we can GIVE OUT some of these items as pretige rewards"), the rest are rare drops. Decide how many of each rarity a game hands out.
@@ -84,7 +84,7 @@ The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, ve
 
 ## FT-012 — "Orb of augmentation" and the like: rare items that add a skill to a merc
 
-**Status:** future todo, not designed · **Reported:** 2026-11-16 · **When:** after v5, or at its very end
+**Status:** being designed from 2026-11-17 with FT-010 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-16
 
 The designer, 2026-11-16, verbatim: "add a future todo after or end of v5: "orb of augmentation" and the likes, e.g., "give a merc without combat skill a randomc obmat skill" or "give a merc with less than 3 non combat skill a non combat skill"."
 

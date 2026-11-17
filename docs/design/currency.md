@@ -1,0 +1,19 @@
+# Currency items
+Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Being designed with the designer from 2026-11-17; nothing is built yet.
+
+Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](mercs.md); the Material currencies (Reforge, Lift, Add) in [forge.md](forge.md) rule 8; the spine's worker star (D-0937, D-0950, D-0951) in [balance.md](balance.md); Prestige rewards in [prestige.md](prestige.md).
+
+## Goals (D-0952)
+1. **A late-game chase**, like Path of Exile's Divine Orbs or RimWorld's rare genes: lots of them, each rare.
+2. **A midgame bridge:** some are handed out as Prestige rewards in the midgame.
+3. **Crafting the perfect merc is never easy**, so new recruits and captives stay exciting.
+
+## Rules
+1. **An item's rarity is the highest star it can raise a skill to** (FT-010, designer 2026-11-17): a 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
+2. **For now the spine counts about two items a run that raise a skill to 4★** (D-0950); 4★ recruits stay special and most workers aim at 3 to 3.5★ (D-0951).
+
+## Open (not decided)
+- What each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
+- The list of items and their conditions (FT-012), random or chosen outcomes.
+- Where they come from and how many of each rarity a game hands out (FT-010 step 3).
+- Whether the forge's Material currencies stay in this family.
