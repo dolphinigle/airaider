@@ -81,14 +81,14 @@ D.cats.forEach((cat, ci) => {
     e.append(cols); s.append(e);
   }
 });
-{
+if (D.ara.length) {
   const s = section('ara', 'Onee-san "Ara, ara~" fix', 'Your note: each "ara" goes high-low, high-low, never low-high. All of these use the onee-san set\'s own voice (marin) and direction. The two new cue wordings have two takes each.');
   for (const a of D.ara) {
     const e = document.createElement('div'); e.className = 'entry'; e.innerHTML = `<h3>${esc(a.name)}</h3><p class="dir">${esc(a.cue)}</p>`;
     const col = document.createElement('div'); col.className = 'col woman'; col.append(itemRow(a.clips, a.lines.map(esc))); e.append(col); s.append(e);
   }
 }
-{
+if (D.grid.length) {
   const s = section('grid', 'Extra: one shared line set, 28 qualities', 'Run before your note, so every quality reads the same three items. It is kept here as a side-by-side check of what each word does to the voice. "plain" is the baseline.');
   const w = document.createElement('div'); w.className = 'grid';
   w.innerHTML = `<table><thead><tr><th>Quality</th><th>Man · cedar</th><th>Woman · coral</th></tr></thead><tbody></tbody></table>`;

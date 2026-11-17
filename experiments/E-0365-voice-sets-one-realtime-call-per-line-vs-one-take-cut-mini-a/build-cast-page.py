@@ -12,7 +12,8 @@ def clip(p):
     b = array.array('h', (max(-32768, min(32767, int(x * g))) for x in a))
     r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-b:a', '64k', '-f', 'mp3', '-'], input=b.tobytes(), capture_output=True, check=True)
     return {'src': 'data:audio/mpeg;base64,' + base64.b64encode(r.stdout).decode(), 's': round(len(a) / 24000, 1)}
-C = json.load(open(os.path.join(here, 'cast.json')))
+CAST = os.environ.get('CAST', 'cast.json'); OUT = 'cast' if CAST == 'cast.json' else CAST[:-5]
+C = json.load(open(os.path.join(here, CAST)))
 cats = []
 for cat in C['categories']:
     rows = []
@@ -21,7 +22,7 @@ for cat in C['categories']:
         for v, g in C['voices']:
             d = (e.get(g, {}).get('direction') or e['direction']).replace('G', f'an adult {g}', 1)
             items = e.get(g, {}).get('items') or e['items']
-            row['cols'].append({'voice': v, 'g': g, 'direction': d, 'items': [{'line': l, 'cue': c, **(clip(f'{here}/raw/cast/{slug(e["tag"])}--{v}/{n}.wav') or {})} for n, (l, c) in enumerate(items)]})
+            row['cols'].append({'voice': v, 'g': g, 'direction': d, 'items': [{'line': l, 'cue': c, **(clip(f'{here}/raw/{OUT}/{slug(e["tag"])}--{v}/{n}.wav') or {})} for n, (l, c) in enumerate(items)]})
         rows.append(row)
     cats.append({'name': cat['name'], 'rows': rows})
 # the ara fix: the shipped one-take clip, the first per-item cue, then the two new cue wordings (two takes each)
@@ -38,6 +39,8 @@ grid = []
 Q = re.findall(r"\['([a-z-]+)', '(baseline|retest|new|accent|thrall)', '(.*?)'\]", sm)
 for tag, group, words in Q:
     grid.append({'tag': tag, 'group': group, 'words': words, 'cols': [[clip(f'{here}/raw/sampler/{tag}--{v}/{n}.wav') for n in range(3)] for v in ['cedar', 'coral']]})
+if OUT != 'cast': ara, grid = [], []
 tpl = open(os.path.join(here, 'cast-template.html')).read()
+if os.environ.get('TITLE'): tpl = tpl.replace('One Voice, Many Characters', os.environ['TITLE'])
 open(sys.argv[1], 'w').write(tpl.replace('/*DATA*/', json.dumps({'cats': cats, 'ara': ara, 'grid': grid, 'gridLines': ["Fine. I'll do it.", "Me? Alright, let's go.", 'Heh heh.']})))
 print('ok', os.path.getsize(sys.argv[1]) // 1024, 'KB')

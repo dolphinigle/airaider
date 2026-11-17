@@ -6,7 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { voice, cost, trim, wav } from './sampler.mjs';
 
-const here = path.dirname(fileURLToPath(import.meta.url)), C = JSON.parse(fs.readFileSync(path.join(here, 'cast.json'), 'utf8'));
+const here = path.dirname(fileURLToPath(import.meta.url)), CAST = process.env.CAST || 'cast.json', C = JSON.parse(fs.readFileSync(path.join(here, CAST), 'utf8'));
+const OUT = CAST === 'cast.json' ? 'cast' : CAST.replace(/\.json$/, '');
 export const slug = t => t.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase();
 export const castFor = (e, g) => ({ direction: (e[g]?.direction || e.direction).replace(/^G/, `an adult ${g}`), items: e[g]?.items || e.items });
 const jobs = [];
@@ -18,7 +19,7 @@ for (const cat of C.categories) for (const e of cat.entries) for (const [v, g] o
       + (n >= 2 ? 'It is a short sound, acted, not read as a word. ' : '') + `How to act it (never read this aloud): ${cue}.` }));
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const out = path.join(here, 'raw', 'cast'), todo = jobs.filter(j => process.env.REDO || !fs.existsSync(path.join(out, j.dir, `${j.n}.json`)));
+  const out = path.join(here, 'raw', OUT), todo = jobs.filter(j => process.env.REDO || !fs.existsSync(path.join(out, j.dir, `${j.n}.json`)));
   const costFile = path.join(here, 'cost.json'), ledger = JSON.parse(fs.readFileSync(costFile, 'utf8'));
   let next = 0, spent = 0;
   const worker = async () => {
@@ -28,7 +29,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
         const v = await voice(j), usd = cost(v.usage), clip = trim(v.pcm); spent += usd;
         fs.writeFileSync(path.join(dir, `${j.n}.wav`), wav(clip));
         fs.writeFileSync(path.join(dir, `${j.n}.json`), JSON.stringify({ line: j.line, said: v.text, secs: +(clip.length / 48000).toFixed(2), usd, sys: j.sys }, null, 1));
-        ledger.push({ when: new Date().toISOString(), model: 'gpt-realtime-2.1', id: `cast/${j.dir}`, key: String(j.n), usd });
+        ledger.push({ when: new Date().toISOString(), model: 'gpt-realtime-2.1', id: `${OUT}/${j.dir}`, key: String(j.n), usd });
       } catch (e) { console.log(`${j.dir}/${j.n}`.padEnd(30), 'FAILED', String(e.message).replace(/sk-[A-Za-z0-9_-]*/g, 'sk-***')); }
     }
   };
