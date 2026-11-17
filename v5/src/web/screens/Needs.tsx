@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, SHORTAGE_RULE, handling, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
+import { NEED_GLYPH, P, SHORTAGE_RULE, goodLevel, levelCap, levelText, handling, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -147,6 +147,7 @@ function GoodRow({ s, need, good, cs, act, toast, send }: { s: GameState; need: 
         <Chip icon={<GoodIcon good={good} />} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${on.length} of ${units.length} draw it`, SHORTAGE_RULE]} />
         <span className="nd-gname">{good}</span>
         <Tabs items={items} value={value} onChange={pick} />
+        <LevelBar s={s} need={need} good={good} cs={cs} send={send} />
       </div>
       {value === 'custom' && (
         <div className="nd-strip">
@@ -164,6 +165,25 @@ function GoodRow({ s, need, good, cs, act, toast, send }: { s: GameState; need: 
         </div>
       )}
     </div>
+  );
+}
+
+/** D-0931: a good's spending level, as in Song of Syx: − and + beside a bar of steps from its own tier to 4 (filled: set; open: the
+ *  portions node lets it rise; dim: locked). Each step draws that tier's portion and gives that tier's points. */
+function LevelBar({ s, need, good, cs, send }: { s: GameState; need: string; good: string } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const own = needItems(need).find(i => i.goods.includes(good))?.tier ?? 1, cap = levelCap(s, need);
+  if (own >= 4) return null;
+  const l = goodLevel(s, need, good, own);
+  const up = findChoice(cs, 'level', x => x.need === need && x.good === good && (x.level as number) > l);
+  const down = findChoice(cs, 'level', x => x.need === need && x.good === good && (x.level as number) < l);
+  const steps = [1, 2, 3, 4].filter(t => t >= own);
+  const why = cap <= own ? `buy the ${NEED_BUILDING[need as keyof typeof NEED_BUILDING]}'s Tier ${own + 1} portions to raise it` : null;
+  return (
+    <span className="nd-level" data-testid={`level-${good}`} {...tip([`${good}: tier ${l}`, levelText(need, good, l), up ? `+ ${levelText(need, good, l + 1)}` : why, down ? `− back to tier ${l - 1}` : null])}>
+      <button type="button" className="nd-lv-btn" disabled={!down} aria-label={`lower ${good}`} onClick={down ? () => send(down) : undefined}>−</button>
+      {steps.map(t => <span key={t} className={`nd-lv-step${t <= l ? ' on' : t <= cap ? ' open' : ' locked'}`}>{t}</span>)}
+      <button type="button" className="nd-lv-btn" disabled={!up} aria-label={`raise ${good}`} onClick={up ? () => send(up) : undefined}>+</button>
+    </span>
   );
 }
 

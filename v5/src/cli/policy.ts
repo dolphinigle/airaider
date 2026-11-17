@@ -18,6 +18,7 @@
 
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
+import { isDread } from '../engine/base/tree';
 import {
   P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
@@ -29,9 +30,9 @@ import {
   healFee, innSeekOpen, innSeekable, placeTier, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, YARD, ORDER_SKILL, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
-import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
+import { goodLevel, levelCap, hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -50,6 +51,9 @@ export const HABITS = {
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
   traderTicketSlot: 40,   // E-0353: the Trader's place ranks here while a ticket would have a place and gold (above a hand that would idle at 35)
   premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
+  levelWeeks: 6,           // D-0931 (E-0365): a good's spending level goes up a step while Morale walls a unit and the stock holds this many weeks of the raised draw; down when under levelLow weeks
+  levelLow: 2,
+  liftWant: 70,            // D-0929: a portions node while a unit is Morale-walled (else 25)
   urgentWeeks: 2,         // a maker of the goal's goods keeps making a used good only while it has under this many weeks of use
   traderWeeks: 4,         // a goal short of goods puts a Trader to work once gold covers its gold plus this many weeks of wages
   prestigeMargin: 0.03,   // keeps this share of Prestige held free (goers take no Prestige Job, so dips are small)
@@ -255,18 +259,18 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
         for (const x of picks) {
           if (!isConsumed(x.g)) continue; // a durable is not eaten
           const cur = out.get(x.g) ?? { need, draw: 0 };
-          cur.draw += itemDrawShare(x.g, x.tier); // D-0791, D-0927: each item its own X
+          cur.draw += itemDrawShare(x.g, served ? goodLevel(s, need, x.g, x.tier) : x.tier); // D-0791, D-0927: each item its own X; D-0931 at its level
           out.set(x.g, cur);
         }
       }
     }
-    // E-0362 (D-0903): the thralls draw their dreads' tier-1 basics too (wood, water, vegetables, herbs, linen), each item dreadDraw x X
+    // E-0362 (D-0903): the thralls draw their dreads' tier-1 basics too (wood, water, vegetables, herbs, linen), each item its X
     // (D-0927); counted here, a player keeps the wood its thralls haul (wood ran out 13-14 weeks a game in E-0361)
     if (s.roster.thralls.length && HABITS.thrallRation) for (const need of ['Keep', 'Discipline']) {
       const items = needItems(need).filter(i => i.tier === 1 && i.goods.length);
       for (const i of items) {
         const g = i.goods[0]!, cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += s.roster.thralls.length * P.morale.dreadDraw * itemDrawShare(g, 1);
+        cur.draw += s.roster.thralls.length * itemDrawShare(g, 1);
         out.set(g, cur);
       }
     }
@@ -514,7 +518,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1351,13 +1355,33 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
-      const draw = itemDrawShare(g, items.find(i => i.goods.includes(g))!.tier); // D-0791, D-0927
+      const draw = itemDrawShare(g, goodLevel(s, need, g, items.find(i => i.goods.includes(g))!.tier)); // D-0791, D-0927, D-0931
       const keep = Math.floor(((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / draw + 1e-9);
       if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
     }
   }
   return off;
+}
+
+/**
+ * D-0931 (E-0365): a sensible player raises a good's spending level one step while some of the units it feeds are Morale-walled
+ * (XP full, Morale short) and the stock (plus last week's making) covers HABITS.levelWeeks of the raised draw, and lowers it again
+ * when the stock falls under HABITS.levelLow weeks of the current draw.
+ */
+function levelAct(s: GameState): Act | null {
+  for (const need of [...NEEDS, ...DREADS] as string[]) {
+    const units = isDread(need) ? s.roster.thralls : s.roster.mercs;
+    if (!units.length || levelCap(s, need) <= 1) continue;
+    const walled = units.some(m => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity));
+    for (const i of servedItems(s, need)) for (const g of i.goods) {
+      const l = goodLevel(s, need, g, i.tier), have = (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0), n = units.length;
+      const at = { screen: 'needs' as const, id: need };
+      if (l > i.tier && have < HABITS.levelLow * n * itemDrawShare(g, l)) { const a = listed(s, at, { t: 'level', need, good: g, level: l - 1 }); if (a) return a; }
+      if (walled && l < levelCap(s, need) && have >= HABITS.levelWeeks * n * itemDrawShare(g, l + 1)) { const a = listed(s, at, { t: 'level', need, good: g, level: l + 1 }); if (a) return a; }
+    }
+  }
+  return null;
 }
 
 function accessAct(s: GameState): Act | null {
@@ -1406,7 +1430,7 @@ const RESERVE_NEEDS = ['Food', 'Drink', 'Medicine'] as const;
 /** The weekly draw of `good` by a need's items (every merc on it; D-0791's units). */
 function needDraw(s: GameState, need: string, good: string): number {
   const items = drawnItems(s, need).filter(i => i.goods.length), n = s.roster.mercs.length; // E-0353: as the engine draws (a dark building: the ration)
-  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + (n / i.goods.length) * itemDrawShare(good, i.tier), 0); // D-0927
+  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + (n / i.goods.length) * itemDrawShare(good, goodLevel(s, need, good, i.tier)), 0); // D-0927, D-0931
 }
 /**
  * E-0350 (D-0792): a Morale item outside Food and Drink (Wash Day on water, the Herbal bath on herbs) whose good the Food, Drink or
@@ -1848,6 +1872,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
+      if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity)) ? HABITS.liftWant : 25; } // D-0929
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {

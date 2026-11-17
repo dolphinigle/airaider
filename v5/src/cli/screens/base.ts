@@ -2,7 +2,7 @@
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
-import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
+import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
@@ -13,7 +13,7 @@ import {
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
   supported,
 } from '../../engine/index';
-import { slotScore, tileLabel } from '../../engine/base';
+import { goodLevel, levelCap, levelText, slotScore, tileLabel } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 
@@ -280,6 +280,14 @@ const NEEDS_SCREEN: Render = s => {
   if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${handling(s).text}`); // D-0812 point 3
   const warn = shortWarning(s);
   if (warn) out.push(warn);
+  // D-0931: each served good's spending level, a bar from its own tier to 4 (# set, + open to raise, . locked until a portions node)
+  if (tab && s.base.buildings[NEED_BUILDING[tab as keyof typeof NEED_BUILDING]]) {
+    const cap = levelCap(s, tab), rows = servedItems(s, tab).flatMap(i => i.goods.map(g => {
+      const l = goodLevel(s, tab, g, i.tier), bar = [1, 2, 3, 4].map(t => (t < i.tier ? ' ' : t <= l ? '#' : t <= cap ? '+' : '.')).join('');
+      return `  ${g} [${bar}] tier ${l}: ${levelText(tab, g, l)}`;
+    }));
+    if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : 'buy Tier 2 portions to raise'}):`, ...rows);
+  }
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
   out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');
   for (const m of units) {

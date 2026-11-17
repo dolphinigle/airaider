@@ -119,7 +119,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     const s = newGame({ seed: 4 }), m = s.roster.mercs.pop()!;
     m.thrall = true; s.roster.thralls.push(m);
     for (const g of Object.values(RATION_GOOD)) s.stock[g] = 100;
-    const before = { ...s.stock }, q = P.morale.dreadDraw; // D-0927: each dread item its own X, whatever sits beside it (wood no longer halves for water)
+    const before = { ...s.stock }, q = 1; // D-0927: each dread item its own X, whatever sits beside it (wood no longer halves for water)
     const thrall: Record<string, number> = { water: q, vegetables: q, herbs: q, linen: q, wood: q };
     consumeNeeds(s, []);
     for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
@@ -327,12 +327,13 @@ describe('D-0451: the Medicine shortage', () => {
 describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens, the text header)', () => {
   it('every good in stock with this week\'s forecast, the weeks it lasts, low when it runs out within P.food.lowWeeks; the groups sum their goods', () => {
     const s = newGame({ seed: 1 });
-    s.stock.water = 0.6; // 3 starters draw 0.45 a week: a week left
+    const left = 1.5 * s.roster.mercs.length * itemDrawShare('water', 1); // E-0365: a week and a half of the starters' Drink ration (D-0927's X)
+    s.stock.water = left;
     const e = previewWeek(s), v = stockView(s, e);
     for (const g of Object.keys(s.stock).filter(g => s.stock[g]! > 0.05)) expect(v.goods.some(x => x.good === g), g).toBe(true);
     const water = v.goods.find(x => x.good === 'water')!;
     expect(water.net).toBeCloseTo(e.goods.find(x => x.good === 'water')!.net, 9);
-    expect(water.weeks).toBe(Math.floor(0.6 / -water.net + 1e-9));
+    expect(water.weeks).toBe(Math.floor(left / -water.net + 1e-9));
     expect(water.low).toBe(true);
     expect(water.madeAt).toContain('Work Yard');
     expect(v.goods.find(x => x.good === 'wood')!.low).toBe(false);

@@ -20,7 +20,9 @@ export type { FedShares } from './week';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 
+export { levelText } from './actions';
 export { SPARE_PLOTS, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unplacePreview, unstaffedNeeds } from './actions';
+export { goodLevel, levelCap } from './week';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
 export { buildingWp, weekTiles, toggleUnits, toggleWork, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, itemPoints, ofWord, figText, type Raise } from './wp';
@@ -36,7 +38,8 @@ export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, 
 export type { JobWho } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
-export { AUTO_NODE, BEDS_NODE, WARD_NODE, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
+export { LIFT_NODE, chainDepth } from './tree';
+export { AUTO_NODE, BEDS_NODE, WARD_NODE, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputShare, NEED_OF } from './tree';
 export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening

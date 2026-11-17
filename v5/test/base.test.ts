@@ -10,7 +10,7 @@ import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/en
 import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
-import { itemDrawShare } from '../src/engine/base/tree';
+import { chainDepth, inputShare, itemDrawShare } from '../src/engine/base/tree';
 import { starOdds } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
@@ -525,7 +525,7 @@ describe('Morale and Terror (B21–B26)', () => {
       expect(r.ev.some(e => e.t === 'shortage' && e.good === 'mushrooms' && /25%/.test(e.text))).toBe(true);
     });
   });
-  it('B26: thralls have no needs; Terror comes from Keep and Discipline; a dread item draws dreadDraw x its X (D-0927)', () => {
+  it('B26: thralls have no needs; Terror comes from Keep and Discipline; a dread item draws its X like a merc\'s (D-0927)', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);
     c.thrall = true;
     s.roster.thralls.push(c);
@@ -535,7 +535,7 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(Object.keys(c.needs)).toEqual(['Keep']); // D-0903: the Discipline's wood is drawn as a ration with no Torture Chamber, no Terror
     // D-0877, D-0918: the Keep's tier 1 is vegetables, herbs and linen; herbs and linen are out, so one of the three items scores
     expect(c.morale).toBeCloseTo(1 * P.morale.dreadFactor * P.morale.itemPoints[0]! + buildingOutput(s, "Captives' Yard"));
-    expect(100 - s.stock.water!).toBeCloseTo((P.morale.dreadDraw + s.roster.mercs.length) * itemDrawShare('water', 1)); // D-0918, D-0927: the Discipline's water (its own X, beside wood) and the mercs' Drink ration (D-0451)
+    expect(100 - s.stock.water!).toBeCloseTo((1 + s.roster.mercs.length) * itemDrawShare('water', 1)); // D-0918, D-0927: the Discipline's water (its own X, beside wood) and the mercs' Drink ration (D-0451)
     expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood'], ['water']]); // D-0877, D-0918
   });
   it('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
@@ -977,10 +977,11 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
 });
 
 describe('goods (B19, B20, B31)', () => {
-  it('a good\'s value is computed from its recipe and roughly follows the tier frame', () => {
-    expect(goodValue('vegetables')).toBe(P.base.goodValueWp[0]);
-    expect(goodValue('linen')).toBeCloseTo(Math.max(P.base.goodValueWp[0]!, goodValue('flax') + P.base.minUnitWork));
-    expect(goodValue('feast')).toBeGreaterThanOrEqual(P.base.goodValueWp[3]!);
+  it('D-0915, D-0930: a good\'s value is its tier frame x the chain premium a processing step', () => {
+    expect(goodValue('vegetables')).toBe(P.base.goodValueWp[0]); // gathered from nothing: depth 0
+    expect(chainDepth('linen')).toBe(1); // flax -> linen
+    expect(goodValue('linen')).toBeCloseTo(P.base.goodValueWp[0]! * (1 + P.base.chainPremium));
+    expect(goodValue('feast')).toBeGreaterThan(P.base.goodValueWp[3]!);
   });
   it('B19: goods never sell for gold; the Market prices a goods ware at the markup', () => {
     const s = rich();
@@ -999,19 +1000,16 @@ describe('goods (B19, B20, B31)', () => {
 });
 
 describe('D-0800: one value for every price, the cheapest recipe, toggles charged on the work used', () => {
-  // the cheapest making cost, found independently: own work (what a tile pays) + the cheapest recipe at any source, by search
-  const minCost = (g: string, path: string[] = []): number => {
-    if (path.includes(g)) return Infinity; // a recipe cycle never makes a good cheaper
-    let best = Infinity;
-    for (const src of GOODS[g]!.sources) for (const r of src.recipes.length ? src.recipes : [[]]) best = Math.min(best, r.reduce((a, x) => a + minCost(x, [...path, g]), 0) + unitWork(g, r)); // D-0894: each recipe its own work
-    return best;
-  };
-  it('a good\'s value is its cheapest way to make it, for every good (E-0351\'s "cheaper recipe" column is empty)', () => {
-    for (const g of Object.keys(GOODS)) expect(goodValue(g), g).toBeCloseTo(minCost(g), 9);
-    // the goods whose first recipe was dearer than another source (E-0352 point 5), [value, the first recipe's own work]; D-0894: a
-    // gathered source pays the whole frame, so the Hunter's Lodge's meat and hides no longer undercut the Pasture's (E-0361)
-    const moved: Record<string, [number, number]> = { meat: [4, 3], hides: [2, 1], parchment: [4, 2], leather: [2.5, 0.5], boots: [5, 0.5], games: [2.5, 0.5], meal: [5.5, 0.5], feast: [19, 0.5], 'fine boots': [21.5, 0.5], 'fine clothes': [20.5, 0.5], 'belts and clasps': [10.5, 0.5], beasts: [12.5, 0.5], 'dark essence': [21, 0.5] };
-    for (const [g, [v, w]] of Object.entries(moved)) { expect(goodValue(g), g).toBeCloseTo(v, 9); expect(unitWork(g), g).toBeCloseTo(w, 9); }
+  // E-0365 (D-0915, D-0930): a recipe's cost at value prices (its inputs at inputShare plus its own work); the dearest recipe of a good
+  const recipeAt = (g: string, r: string[], v: (x: string) => number): number => r.reduce((a, x) => a + v(x), 0) * inputShare(g, r) + unitWork(g, r);
+  const dearest = (g: string): number => Math.max(...GOODS[g]!.sources.flatMap(src => (src.recipes.length ? src.recipes : [[]]).map(r => recipeAt(g, r, goodValue))));
+  it('D-0915, D-0930: every recipe costs its good\'s frame at frame prices, and no recipe costs more than its good at value prices', () => {
+    const frame = (x: string): number => P.base.goodValueWp[GOODS[x]!.tier - 1]!;
+    for (const g of Object.keys(GOODS)) {
+      for (const src of GOODS[g]!.sources) for (const r of src.recipes) expect(recipeAt(g, r, frame), `${g} <- ${r.join('+')}`).toBeCloseTo(frame(g), 9);
+      expect(dearest(g), g).toBeLessThanOrEqual(goodValue(g) + 1e-9);
+      expect(goodValue(g), g).toBeCloseTo(frame(g) * (1 + P.base.chainPremium) ** chainDepth(g), 9);
+    }
   });
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();
@@ -1021,7 +1019,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     for (let i = 0; i < 5; i++) for (const w of restockMarket(s)) if (w.kind === 'goods' && !FOOD_GOODS.has(w.good!)) {
       seen.add(w.good!);
       expect(w.price, w.good!).toBe(Math.round(P.quest.marketMarkup * w.qty * goodValue(w.good!) * P.base.wpToGold));
-      expect(w.price / w.qty / P.base.wpToGold / minCost(w.good!), w.good!).toBeGreaterThan(P.quest.marketMarkup * 0.97);
+      expect(w.price / w.qty / P.base.wpToGold / dearest(w.good!), w.good!).toBeGreaterThan(P.quest.marketMarkup * 0.97);
     }
     expect(seen.size).toBeGreaterThan(5);
   });

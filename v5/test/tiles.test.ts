@@ -2,7 +2,7 @@
 // shared inputs, winter), the prices (tiles and worker slots compound), buyTile and paint, and the plan the week runs.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, nodeCost, step, tileView, treeOf } from '../src/engine';
-import { applyBaseCommand, autoPaint, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
+import { applyBaseCommand, autoPaint, inputShare, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 
 /** A planning game with plenty of gold, the stock as given, and a Kitchen with gruel, juice and bread unlocked (tier 3). */
@@ -55,9 +55,10 @@ describe('D-0549: the tile plan', () => {
     b.tiles = ['gruel/grain+water', 'bread', 'juice'];
     s.stock.fruit = 5; s.stock.salt = 5; // D-0877: bread is grain + salt
     const p = planTiles(s, b, { goods: b.tiles, workers: W(3), eff: 1 });
-    const g = p.tiles[0]!, y = tileYield('gruel', 1);
+    const g = p.tiles[0]!, y = tileYield('gruel', 1), sh = inputShare('gruel', ['grain', 'water']); // D-0915 (E-0365): a gruel draws sh of each input
+    expect(sh).toBeLessThan(1);
     expect(g.state).toBe('part'); expect(g.needs).toEqual(['grain']);
-    expect(g.share).toBeCloseTo(0.3 / y); expect(g.units).toBeCloseTo(0.3);
+    expect(g.share).toBeCloseTo(0.3 / sh / y); expect(g.units).toBeCloseTo(0.3 / sh);
     expect(p.tiles[1]).toMatchObject({ state: 'skip', why: 'input', needs: ['grain'] });
     expect(p.tiles[2]!.state).toBe('worked'); // the work moved on to the juice station
     expect(p.drawn.grain).toBeCloseTo(0.3);

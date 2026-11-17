@@ -123,6 +123,7 @@ export interface BaseState {
   autoTiles?: boolean;     // D-0549: the one Auto tiles research (gold only): each production building gets its Manual/Auto switch
   prestige: PrestigeState;
   noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
+  levels?: Record<string, number>; // D-0931: each need's (dread's) good's spending level, company-wide, keyed `need|good` (absent: the item's own tier)
   flows: Record<string, { made: number; used: number; drawn?: number }>; // last week's production and use per good (Stock screen, D-0308); drawn: recipes and toggles
   /**
    * Last week's output per building (E × workforce × efficiency, base.md "Work points"; a no-Job building: E alone), set by
@@ -158,6 +159,7 @@ export type BaseCommand =
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
+  | { t: 'level'; need: string; good: string; level: number } // D-0931: a good's spending level on the Needs screen (its tier's X and Morale)
   | { t: 'innSeek'; skill: string | null }                    // D-0669, D-0690: the Inn's Wanted notice names a skill (null: off), once bought
   | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a tile key (D-0871: the good, or "oil/fish" for one of its recipes), or empty it (null); free in the plan phase, outside choices (any tile, any key: checked by base)
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good

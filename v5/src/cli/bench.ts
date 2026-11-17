@@ -12,7 +12,7 @@
 import { BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, equipOpen, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
-import { NEED_OF, workerWp } from '../engine/base';
+import { NEED_OF, goodLevel, workerWp } from '../engine/base';
 import { goodValue, isDread, isProduction, itemDrawShare, needItems } from '../engine/base/tree';
 import { freeCells, freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
@@ -146,11 +146,12 @@ function basketOf(s: GameState, m: Merc): [number, number] {
     const items = served ? servedItems(s, need) : needItems(need).filter(i => i.tier === 1 && i.goods.length);
     const goods: [number, string][] = [];
     for (const i of items) {
-      if (served) pts += P.morale.itemPoints[i.tier - 1]!;
-      if (!i.goods.length) continue;
+      if (!i.goods.length) { if (served) pts += P.morale.itemPoints[i.tier - 1]!; continue; }
       const ok = served ? i.goods.filter(g => hasAccess(s, m.id, g)) : [i.goods[0]!];
       const g = ok.find(x => (s.stock[x] ?? 0) > 1e-9) ?? ok[0];
-      if (g) goods.push([i.tier, g]);
+      const t = g && served ? goodLevel(s, need, g, i.tier) : i.tier; // D-0931: drawn and scored at its spending level
+      if (served && g) pts += P.morale.itemPoints[t - 1]!;
+      if (g) goods.push([t, g]);
     }
     for (const [t, g] of goods) wp += itemDrawShare(g, t) * goodValue(g); // D-0927: each item its own X
   }

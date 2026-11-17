@@ -20,7 +20,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleW
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
-import { FORGE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -313,6 +313,19 @@ export function servedItems(s: GameState, need: string, allOn = false): ReturnTy
   const act = activeNodes(s, b);
   return needItems(need).filter(i => !i.node || (act[i.node] && (allOn || b.toggles[i.node] !== false)));
 }
+/** D-0929, D-0931: the highest tier a need's goods may be raised to (its bought, lit portions node), 1 with none. */
+export function levelCap(s: GameState, need: string): number {
+  const b = s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]];
+  if (!b) return 1;
+  const act = activeNodes(s, b);
+  for (let t = 4; t >= 2; t--) if (act[LIFT_NODE(t)]) return t;
+  return 1;
+}
+/** D-0931: a good's spending level in a need: its item's own tier, raised as the player set it (Needs screen), never past the cap. */
+export function goodLevel(s: GameState, need: string, good: string, own: number): number {
+  const set = s.base.levels?.[`${need}|${good}`] ?? own;
+  return Math.max(own, Math.min(set, levelCap(s, need)));
+}
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
  *  access to (an empty one: in a Food or Drink basket shareOut takes it out while the need has a good in stock, D-0531, else
  *  it stays and counts for nothing this week); null if it has access to none. */
@@ -390,18 +403,18 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           const eff = i.node ? (ne[i.node] ?? 1) : 1;
           if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
           const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
-          if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
+          if (g) items.push({ tier: goodLevel(s, need, g, i.tier), good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
         }
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, mult: (u.thrall ? P.morale.dreadDraw : 1) * eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, mult: eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
 }
 /** Units of each good a basket asks for: D-0927, each goods item the unit gets draws its own tier's X WP a week over the good's value
- *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (a thrall's dreadDraw, Fat or Skinny, Need Drain). */
+ *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (Fat or Skinny, Need Drain); a thrall's dread items alike. */
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};

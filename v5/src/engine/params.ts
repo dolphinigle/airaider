@@ -17,7 +17,10 @@ export const P = {
     // D-0480 (E-0151, B5): wood 16 to 22 and herbs 3 to 4.5: on seeds 1-40 x 12 wood still hit 0 in weeks 1-8 on 16 of 40 (the Hunter's
     // Lodge, the Market and every tier-1 build wait on 2 WP of it) and Medicine was out 73 weeks (39 unhealed); with both 19 (9) and
     // wood-walled 5 of 40, first rung unchanged (weeks 2-4 on 33 of 40, never week 1)
-    stock: { wood: 22, vegetables: 1.8, water: 1.8, herbs: 4.5, linen: 3 } as Record<string, number>,
+    // E-0365 (D-0927, D-0932): the tier-1 X fell 0.15 -> 0.019 (a point's cost rises with the tier, so the tier-1 point is the cheapest);
+    // vegetables, water and linen 1.8 / 1.8 / 3 -> 0.25 / 0.25 / 0.5 keep D-0452's clock (about 4 weeks of the starters' Food and Drink
+    // rations); wood (the builds) and herbs (the wounded) stay
+    stock: { wood: 22, vegetables: 0.25, water: 0.25, herbs: 4.5, linen: 0.5 } as Record<string, number>,
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
@@ -160,6 +163,10 @@ export const P = {
     lazyMod: -0.1,           // D-0298: Lazy −10% home output
     wantedTraitMod: 0.1,     // base.md Open details / balance.md: a wanted trait +10%
     toggleInputShare: 0.5,   // base.md Open details / balance.md: a toggle's inputs are worth half the extra output it adds
+    // D-0930 (E-0365): a good's value rises this share a processing step in its longest chain (goodValue = frame x (1 + p)^depth); the
+    // designer: "they are theoretically "harder" to produce so worth a bit more but still balanced"; each step of work then adds
+    // 1.1 WP of value a WP, never less than 1 (D-0915)
+    chainPremium: 0.1,
     minUnitWork: 0.5,        // sketch (base.md Open details "Unit work"): a unit's own work = tier value − its inputs' value, at least this
     durableRate: 1,          // E-0353 (D-0806): 0.25 -> 1: a durable draws its tier's budget like any item, so switching one on never lowers the basket (at 0.25 seven durables cut it 0.022 to 0.052 WP)
     durableGoods: ['woodenware', 'pottery', 'glassware', 'iron tools', 'steel tools'], // balance.md / base.md Open details
@@ -250,16 +257,14 @@ export const P = {
     // E-0353 (D-0806, D-0800 point 4): 1 / 2.5 / 5.5 / 14 -> 1 / 1.5 / 3.5 / 7 inside the split basket, so a Morale point's weekly cost rises
     // from tier 2 to tier 4 (0.031 / 0.024 / 0.039 WP a point with every item to the tier on -> 0.014 / 0.017 / 0.020) and the full tier-4
     // basket (5.68 -> 3.46 WP a merc-week) is what a top home worker makes net of wage at week 211-240 (6.1 WP, 26 g)
-    // D-0927 (E-0365 paper-x.ts): itemWp is now X itself, the WP a week ONE item draws (units = X / goodValue), whatever else is on; was
-    // a share of the split basket (basketQ 0.15 x 1 / 1.5 / 3.5 / 7 over the items on). Re-derived on paper from the spine (balance.md s5):
-    // T1 0.15 holds the five rations (0.75 WP, 22% of Lv 9's spine, the opening as benched); T2 0.032 lifts the full tier-2 basket to 1.26
-    // (27% of Lv 14's spine, was 12% under its 30%); T3 0.051 keeps tier 3 on its budget (2.08, 36%); T4 0.07 brings the full tier-4 basket
-    // 3.49 -> 3.27 (56% -> 52% of Lv 20's spine) toward the 40% pattern while a Morale point's step still rises 0.0151 / 0.0160 / 0.0165
-    // WP (D-0806): the pattern's 40% would need a tier-4 point at a third of a tier-3 one, so tier 4 stays a mild luxury quest gold carries
-    itemWp: [0.15, 0.032, 0.051, 0.07],
-    // D-0927: a thrall's dread item draws this many X (the split doubled a dread basket, dreadFactor 2 over the items on). 0.8 keeps a thrall's
-    // tier-1 and tier-2 dreads at main's 0.60 / 0.78 WP (80% / 62% of a merc's; tier 3 / 4 55% / 52%, D-0299's two thirds); Terror keeps dreadFactor
-    dreadDraw: 0.8,
+    // D-0927, D-0928 (E-0365 paper-x.ts): itemWp is X, the WP a week ONE item draws (units = X / goodValue), whatever else is on; was a
+    // share of the split basket (basketQ 0.15 x 1 / 1.5 / 3.5 / 7 over the items on). D-0929, D-0931: a good raised to tier T draws X[T]
+    // and gives tier T's points, so X must rise with the tier; D-0932, D-0933: Morale grows less than linearly, so a point's cost rises:
+    // X[T] = c x T x 1.1^(T-1), c 0.019 (WP a point 0.019 / 0.021 / 0.023 / 0.025; each step up's extra WP 0.023 / 0.027 / 0.032 for one
+    // more point). Every need to tier 1 / 2 / 3 / 4: 0.10 / 0.77 / 1.87 / 3.58 WP a merc-week (main 0.75 / 1.26 / 2.09 / 3.49): tiers 3 and
+    // 4 as before, tier 4 a luxury quest gold carries (balance.md rec. 4; the 40% pattern would need a tier-4 point a third of a tier-3
+    // one), tiers 1 and 2 cheaper, the price of a rising point cost under D-0300's anchors (the tier-1 point is the cheapest)
+    itemWp: [0.019, 0.042, 0.069, 0.101],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
