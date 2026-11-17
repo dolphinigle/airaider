@@ -66,6 +66,12 @@ The designer, after the t1 sample (2026-11-17), verbatim, in order: "also change
     - A snug jockstrap-style loincloth: 4 men. The harness worn over the shirt: 3 men.
   - `redeal-heavy.py` (seed 9131) makes the deal and writes `redo-heavy.json`. Opus pose writers rewrite those 57 rows' poses, and the three approved tests (t1, t2, t6) stay as drawn.
 - **The yoke is out; shoulder loops replace it** (the designer: "chains looping around shoulders through armpit (not sure what to call this). yoke doesnt work actualy maybe redo the yoke ones with this? with batch ofc."). A chain looped round each shoulder and under each armpit, crossing at a ring between the shoulder blades, plus chained manacles. The four yoke rows were redrawn with it in run heavy3, and it stays in the heavy pool for future runs. The designer on the result (verbatim): "armpit chain is very very sexy, good job. do record." Weight it up in the next thrall run.
+- **Three more heavy pieces (t7)**, from Claude's list:
+  - collar-high: the wrists chained up to the sides of the collar, the hands held high;
+  - cross-chain: one chain over a shoulder and under the other armpit;
+  - rope-wrap: men only, on a bare chest, the muscles swelling between the coils.
+
+  The designer: "meh good enough. put them in." All three join the heavy pool. Eight rows carry them in the game.
 - **The word filters only guard what the designer ruled** (the designer: "your sfw filter is too strict"). `check.py` and `spec-check.py` flag "leather" (write hide), blood and fresh wounds (the image model's moderation blocks them, E-0354), youthful words, and arousal on Masochistic rows. Gags, blindfolds, cages, brands, spikes, gloss, whip marks, welts and scars are no longer flagged. SFW means no genitals showing (D-0907).
 
 ## Consequences

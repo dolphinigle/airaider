@@ -75,5 +75,5 @@ Yes. The dealt-field tables plus pose writers carrying the merc image lessons dr
   - cross-chain is clear on bare chests and faint over the orc woman's robe.
   - rope-wrap went over the westerner's shirt, which hides the muscles. It belongs on bare-chested men.
 
-  These eight are not in the game until the designer passes them.
+  The designer: "meh good enough. put them in." All eight are cut into the game. The Southern musician's attack touches the canvas edge, a minor flaw.
 
