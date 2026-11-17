@@ -944,6 +944,26 @@
    "talk": "grand, gives themselves a title in simple words; then says something ordinary"
   },
   {
+   "name": "chuunibyou hero",
+   "what": "Sure they are the chosen hero of legend; strikes poses, names their weapon and shouts the name of every move.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Craven"
+   ],
+   "talk": "loud and heroic, names their own special move in simple words; then says something ordinary"
+  },
+  {
+   "name": "chuunibyou villain",
+   "what": "Plays a self-styled dark lord with a sinister laugh and a cursed eye; harmless and soft underneath.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Humble"
+   ],
+   "talk": "a sinister 'kukuku' laugh, calls themselves a dark lord in simple words; then says something ordinary"
+  },
+  {
    "name": "mad scientist",
    "what": "Brilliant, obsessive and reckless; would blow up the camp for a breakthrough.",
    "gender": "any",
@@ -1336,7 +1356,8 @@
    "ojou-sama",
    "cool guy",
    "crusader",
-   "tough survivor"
+   "tough survivor",
+   "chuunibyou hero"
   ],
   "Craven": [
    "shrinking violet",
@@ -1406,7 +1427,8 @@
    "hinedere",
    "chuunibyou",
    "ice queen",
-   "perfectionist"
+   "perfectionist",
+   "chuunibyou villain"
   ],
   "Patient": [
    "daddy",
@@ -1491,7 +1513,8 @@
    "knight templar",
    "kamidere",
    "manipulator",
-   "heartless sellsword"
+   "heartless sellsword",
+   "chuunibyou villain"
   ],
   "Stubborn": [
    "loyal retainer",
@@ -1532,7 +1555,8 @@
    "nerd",
    "kamidere",
    "kekkondere",
-   "mad scientist"
+   "mad scientist",
+   "chuunibyou hero"
   ],
   "Cynical": [
    "paranoid",

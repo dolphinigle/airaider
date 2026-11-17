@@ -6,7 +6,7 @@ status: done
 type: lab
 question: Does voicing a set one realtime call per line or sound (no cutter) beat one take chopped, on price and on sound, on mini and full?
 verdict: "Per item costs the same as one take (mini $0.011, full $0.035 a set), needs no cutter and no whole-set retakes; full said 96 of 96 items clean, mini 94 of 96 (each fixed by a $0.001 one-item re-roll); the designer: per entry is DEFINITELY better, raspy etc clearer; redo all on full"
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0954, D-0955]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -51,3 +51,7 @@ The designer (verbatim): "our previous experiment of making them trying to sound
 **The designer on round 3 (verbatim):** "great: genki, kuudere, raspy. temperament in general great too. age doesnt work. try: over the top for chuunibyou. try deep/light voice instrucitons. try brooding / expanding on kuudere, kuudere is excellent sounds like differnet person". So: archetype directions with explicit cues carry (genki, kuudere best), raspy carries per item on both voices, the temperament words work, age words do not.
 
 - **Round 4** (`cast4.json`, `CAST=cast4.json node cast.mjs`): chuunibyou made over the top (two wordings), deep and light voice instructions (very deep, deep, light, very light), and the kuudere family (brooding, melancholic, icy, aloof noble, stoic soldier, mysterious, world-weary), and (the designer: "also add a sweet, slow talker, fast talker") sweet, slow talker and fast talker (the auctioneer wording); the round-3 chuunibyou and kuudere as references; same cedar and coral, own lines and cues. 144 calls, $0.46. Page (`CAST=cast4.json TITLE="Voice Cast Round Four" python3 build-cast-page.py`): https://claude.ai/artifact/KXovroD6XoBcL9dSD7Wb6Z
+
+**The designer on round 4 (verbatim):** "chunibyou vs max are about the same, depends on the dialogue. but yea both good. i think you want two-three versions of chuunibyou personality (pls add to archetype list): the chuunibyou villain and the chuunibyou hero. very deep works, deep dont. very light works. i think just have very deep, normal, very light. ok i think the archetype-based one is best. eg icy, aloof noble all sounds different. fast talker doesnt work, try: sure-sure-on-it-gotcha-done maybe." Recorded as D-0954 (method and toolbox) and D-0955 (the two archetypes, in the game's deal).
+
+- **Round 5** (`cast5.json`): the fast talker with hyphen-joined lines in three wordings (round-4 direction; "one breath"; longer lines), and voices for the new chuunibyou hero and villain. 40 calls, $0.17. Page: https://claude.ai/artifact/XfjuCGvpbeggvPKCFw1ZPB

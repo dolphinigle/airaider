@@ -1961,6 +1961,44 @@
    ]
   },
   {
+   "name": "chuunibyou hero",
+   "aliases": [
+    "chosen one of legend"
+   ],
+   "what": "Sure they are the chosen hero of legend; strikes poses, names their weapon and shouts the name of every move.",
+   "family": "chaotic",
+   "gender": "any",
+   "source": "https://en.wikipedia.org/wiki/Ch%C5%ABniby%C5%8D",
+   "inArtTable": false,
+   "fits": [
+    "Brave",
+    "Zealous"
+   ],
+   "clashes": [
+    "Cynical",
+    "Craven"
+   ]
+  },
+  {
+   "name": "chuunibyou villain",
+   "aliases": [
+    "self-styled dark lord"
+   ],
+   "what": "Plays a self-styled dark lord with a sinister laugh and a cursed eye; harmless and soft underneath.",
+   "family": "chaotic",
+   "gender": "any",
+   "source": "https://en.wikipedia.org/wiki/Ch%C5%ABniby%C5%8D",
+   "inArtTable": false,
+   "fits": [
+    "Proud",
+    "Cruel"
+   ],
+   "clashes": [
+    "Cynical",
+    "Humble"
+   ]
+  },
+  {
    "name": "mad scientist",
    "aliases": [
     "genius scientist",
@@ -2756,7 +2794,8 @@
    "ojou-sama",
    "cool guy",
    "crusader",
-   "tough survivor"
+   "tough survivor",
+   "chuunibyou hero"
   ],
   "Craven": [
    "shrinking violet",
@@ -2826,7 +2865,8 @@
    "hinedere",
    "chuunibyou",
    "ice queen",
-   "perfectionist"
+   "perfectionist",
+   "chuunibyou villain"
   ],
   "Patient": [
    "daddy",
@@ -2911,7 +2951,8 @@
    "knight templar",
    "kamidere",
    "manipulator",
-   "heartless sellsword"
+   "heartless sellsword",
+   "chuunibyou villain"
   ],
   "Stubborn": [
    "loyal retainer",
@@ -2952,7 +2993,8 @@
    "nerd",
    "kamidere",
    "kekkondere",
-   "mad scientist"
+   "mad scientist",
+   "chuunibyou hero"
   ],
   "Cynical": [
    "paranoid",

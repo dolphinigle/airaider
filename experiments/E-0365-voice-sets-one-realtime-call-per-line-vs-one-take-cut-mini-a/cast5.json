@@ -1,0 +1,135 @@
+{
+ "voices": [
+  [
+   "cedar",
+   "man"
+  ],
+  [
+   "coral",
+   "woman"
+  ]
+ ],
+ "note": "Round 5 (the designer on round 4: fast talker doesnt work, try 'sure-sure-on-it-gotcha-done'; add chuunibyou hero and villain). Same format as cast.json.",
+ "categories": [
+  {
+   "name": "Fast talker, hyphen-joined lines",
+   "entries": [
+    {
+     "tag": "fast A: hyphens, round-4 direction",
+     "direction": "G who talks REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed with no pauses, breathless and rapid-fire",
+     "items": [
+      [
+       "Sure-sure-on-it-gotcha-done!",
+       "rapid-fire, the whole line as one word, no gaps"
+      ],
+      [
+       "Me?-great-let's-go-let's-go!",
+       "breathless, racing, one word, no gaps"
+      ],
+      [
+       "Hahaha!",
+       "a quick, rattling laugh"
+      ],
+      [
+       "Ow-ow-ow!",
+       "a fast, rattled-off string of ows"
+      ]
+     ]
+    },
+    {
+     "tag": "fast B: hyphens, one breath",
+     "direction": "G who talks in one quick breath: every line said as a single fast word, the syllables tumbling over each other, never a pause",
+     "items": [
+      [
+       "Sure-sure-on-it-gotcha-done!",
+       "one quick breath, tumbling, no gaps at all"
+      ],
+      [
+       "Me?-great-let's-go-let's-go!",
+       "one quick excited breath, tumbling out"
+      ],
+      [
+       "Hahaha!",
+       "a quick, breathy laugh"
+      ],
+      [
+       "Ow-ow-ow!",
+       "a quick ow-ow-ow, all in one breath"
+      ]
+     ]
+    },
+    {
+     "tag": "fast C: hyphens, longer lines",
+     "direction": "G who talks REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed with no pauses, breathless and rapid-fire",
+     "items": [
+      [
+       "Sure-sure-on-it-gotcha-done-easy-peasy!",
+       "rapid-fire, the whole line as one word, no gaps"
+      ],
+      [
+       "Me?-great-yes-let's-go-let's-go-come-on!",
+       "breathless, racing, one word, no gaps"
+      ],
+      [
+       "Hahaha!",
+       "a quick, rattling laugh"
+      ],
+      [
+       "Ow-ow-ow!",
+       "a fast, rattled-off string of ows"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chuunibyou hero and villain (new archetypes)",
+   "entries": [
+    {
+     "tag": "chuunibyou hero",
+     "direction": "G, a chuunibyou hero: sure they are the chosen hero of legend, wildly OVER THE TOP, shouting the name of every move like an anime protagonist, heroic, loud and earnest",
+     "items": [
+      [
+       "The chosen one answers!",
+       "heroic and booming, rising to a triumphant shout"
+      ],
+      [
+       "Behold, my destiny!",
+       "grand and earnest, arms flung wide, absolutely serious"
+      ],
+      [
+       "Hahaha! Yes!",
+       "a big, heroic, triumphant laugh"
+      ],
+      [
+       "Not yet! I won't fall!",
+       "gasping, then defiant, a hero refusing to lose"
+      ]
+     ]
+    },
+    {
+     "tag": "chuunibyou villain",
+     "direction": "G, a chuunibyou villain: a self-styled dark lord, hammy, sneering and grandiose, wildly OVER THE TOP, savouring every syllable like a cartoon evil overlord",
+     "items": [
+      [
+       "Kukuku... very well.",
+       "a slow, sinister 'kukuku' chuckle, then a grand, condescending acceptance"
+      ],
+      [
+       "The darkness answers!",
+       "hissing 'darkness', then a booming, triumphant finish"
+      ],
+      [
+       "Fuhahaha! HAHAHA!",
+       "a villain laugh that builds into a huge, maniacal cackle"
+      ],
+      [
+       "Impossible?!",
+       "shocked, wounded, over-dramatic outrage, voice cracking on the high note"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
