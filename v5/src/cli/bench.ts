@@ -601,6 +601,11 @@ function questTable(runs: SeedRun[]): string {
     const qs = runs.flatMap(r => r.weeks.map(w => w.log.quest).filter(q => q?.difficulty === d));
     const by = (o: string): number => qs.filter(q => q!.outcome === o).length;
     out.push(`${d.padEnd(6)} ${String(qs.length).padStart(4)} taken · win ${pct(by('win') / Math.max(1, qs.length))} · pulled back ${by('retreat')} · wipe ${by('wipe')} · failed check ${by('failed')}`);
+    // D-0993 (E-0370): the same quests split by the pack: none, some, and as many right items (answering the card) as the difficulty asks
+    if (d !== 'easy') {
+      const need = d === 'medium' ? 1 : d === 'hard' ? 2 : 3, won = (xs: typeof qs): string => `${xs.length} won ${pct(xs.filter(q => q!.outcome === 'win').length / Math.max(1, xs.length))}`;
+      out.push(`       packed nothing ${won(qs.filter(q => !q!.items))} · packed some ${won(qs.filter(q => q!.items))} · ${need}+ right items ${won(qs.filter(q => (q!.right ?? 0) >= need))}`);
+    }
   }
   // BT-003: what the board offered, by difficulty (the shown odds for the squad a player would send), not only what was taken
   for (const [label, from, to] of [['wk 1-10', 0, 10], ['wk 11-25', 10, 25], ['wk 26-40', 25, 40], ['wk 41-80', 40, 80], ['wk 81-120', 80, 120], ['wk 121+', 120, 400]] as [string, number, number][]) {
@@ -608,7 +613,8 @@ function questTable(runs: SeedRun[]): string {
     for (const d of ['easy', 'medium', 'hard', 'nightmare'] as Difficulty[]) {
       const os = runs.flatMap(r => r.weeks.slice(from, to).map(w => w.odds[d]).filter((o): o is { win: number; downs: number } => !!o)), n = Math.max(1, os.length);
       const share = (lo: number, hi: number): string => pct(os.filter(o => o.win >= lo && o.win < hi).length / n);
-      lines.push(`${d} ${r1(os.reduce((a, o) => a + o.win, 0) / n * 100)}% mean (>=90% ${share(0.9, 2)}, 60-90 ${share(0.6, 0.9)}, 30-60 ${share(0.3, 0.6)}, <30 ${share(0, 0.3)}; downs ${r1(os.reduce((a, o) => a + o.downs, 0) / n)})`);
+      const em = os.filter(o => (o as { empty?: number }).empty != null), packed = os.filter(o => ((o as { items?: number }).items ?? 0) > 0);
+      lines.push(`${d} ${r1(os.reduce((a, o) => a + o.win, 0) / n * 100)}% mean (>=90% ${share(0.9, 2)}, 60-90 ${share(0.6, 0.9)}, 30-60 ${share(0.3, 0.6)}, <30 ${share(0, 0.3)}; downs ${r1(os.reduce((a, o) => a + o.downs, 0) / n)}${em.length ? `; empty ${r1(em.reduce((a, o) => a + (o as { empty?: number }).empty!, 0) / em.length * 100)}%, packed on ${pct(packed.length / n)}` : ''})`);
     }
     out.push(`board odds ${label}: ${lines.join(' · ')}`);
   }
