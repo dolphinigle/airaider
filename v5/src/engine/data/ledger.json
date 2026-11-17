@@ -530,6 +530,25 @@
    ]
   },
   {
+   "name": "bombs",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "pottery",
+       "coal"
+      ]
+     ],
+     "note": "clay pots packed with coal dust: the Mine's Blasting, and the bomb battle items",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "linen",
    "tier": 1,
    "raw": false,
@@ -1067,6 +1086,29 @@
    ]
   },
   {
+   "name": "poison",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "spirits"
+      ],
+      [
+       "mushrooms",
+       "spirits"
+      ]
+     ],
+     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, and the coatings",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "meal",
    "tier": 3,
    "raw": false,
@@ -1328,6 +1370,25 @@
       ]
      ],
      "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "magic scrolls",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Laboratory",
+     "gathered": false,
+     "recipes": [
+      [
+       "parchment",
+       "potion"
+      ]
+     ],
+     "note": "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items",
      "flagged": false
     }
    ]
@@ -1735,6 +1796,17 @@
      ],
      "note": "fired jugs, jars and dishes",
      "flagged": false
+    },
+    {
+     "name": "bombs",
+     "recipes": [
+      [
+       "pottery",
+       "coal"
+      ]
+     ],
+     "note": "clay pots packed with coal dust: the Mine's Blasting, and the bomb battle items",
+     "flagged": false
     }
    ]
   },
@@ -2073,6 +2145,21 @@
      ],
      "note": "carbon ink",
      "flagged": false
+    },
+    {
+     "name": "poison",
+     "recipes": [
+      [
+       "flowers",
+       "spirits"
+      ],
+      [
+       "mushrooms",
+       "spirits"
+      ]
+     ],
+     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, and the coatings",
+     "flagged": false
     }
    ]
   },
@@ -2251,6 +2338,17 @@
    "building": "Laboratory",
    "skill": "Magic (the one Magic building)",
    "goods": [
+    {
+     "name": "magic scrolls",
+     "recipes": [
+      [
+       "parchment",
+       "potion"
+      ]
+     ],
+     "note": "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items",
+     "flagged": false
+    },
     {
      "name": "lightning essence",
      "recipes": [
@@ -2911,9 +3009,9 @@
    },
    {
     "tier": 3,
-    "label": "Practice weapons",
+    "label": "Venom",
     "goods": [
-     "practice weapons"
+     "poison"
     ]
    },
    {
@@ -3150,7 +3248,7 @@
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles: the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes spirit essence."
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles: the Laboratory (any Magic merc) comes at tier 3 and makes magic scrolls, then the four element essences and strong fertilizer as tier-4 recipe upgrades, with three toggles; the Shrine (any Spirit merc) makes spirit essence, no toggles."
   },
   {
    "name": "Morale",
@@ -3863,10 +3961,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Iron Tools",
+     "name": "Blasting",
      "tier": 3,
      "consumes": [
-      "iron tools"
+      "bombs"
      ]
     },
     {
@@ -3879,7 +3977,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Blasting (bombs) replaced the Iron Tools toggle."
   },
   {
    "category": "Workshops",
@@ -3941,6 +4039,12 @@
      "name": "salt",
      "tier": 3,
      "good": "salt"
+    },
+    {
+     "kind": "yield",
+     "name": "bombs",
+     "tier": 3,
+     "good": "bombs"
     },
     {
      "kind": "toggle",
@@ -4232,6 +4336,12 @@
      "good": "fragrance"
     },
     {
+     "kind": "yield",
+     "name": "poison",
+     "tier": 3,
+     "good": "poison"
+    },
+    {
      "kind": "toggle",
      "name": "Clean Water",
      "tier": 2,
@@ -4402,11 +4512,17 @@
    ],
    "base": {
     "goods": [
-     "lightning essence"
+     "magic scrolls"
     ],
-    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles. Any Magic merc, whatever its element, makes every element's essence here."
+    "text": "Comes at tier 3 in the research order. Any Magic merc, whatever its element, makes every element's essence here."
    },
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "lightning essence",
+     "tier": 4,
+     "good": "lightning essence"
+    },
     {
      "kind": "yield",
      "name": "frost essence",
@@ -4430,10 +4546,34 @@
      "name": "strong fertilizer",
      "tier": 4,
      "good": "strong fertilizer"
+    },
+    {
+     "kind": "toggle",
+     "name": "Reagents",
+     "tier": 3,
+     "consumes": [
+      "potion"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Spellbooks",
+     "tier": 3,
+     "consumes": [
+      "magic scrolls"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Focus Crystals",
+     "tier": 4,
+     "consumes": [
+      "gems"
+     ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": the Laboratory's toggles (had none)."
   },
   {
    "category": "Morale",
@@ -5279,10 +5419,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Practice weapons",
+     "name": "Venom",
      "tier": 3,
      "consumes": [
-      "practice weapons"
+      "poison"
      ]
     },
     {
@@ -5336,12 +5476,12 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board: easy and medium quests each week. Output raises the quality of quests offered (richer quests), not their number; the Hard quests upgrade adds the weekly hard quest, the Squads of three upgrade opens quests for three, the Nightmare quests upgrade a standing nightmare quest. No consumption."
+    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the Medium quests upgrade turns one easy card into a medium, the tier-2 step makes it one easy and two medium, the Hard quests upgrade turns a medium into the weekly hard quest, the Squads of three upgrade opens quests for three (never the easy one), the Nightmare quests upgrade a standing nightmare quest. No consumption."
    },
    "upgrades": [
     {
      "kind": "special",
-     "name": "Hard quests",
+     "name": "Medium quests",
      "tier": 1
     },
     {
@@ -5356,12 +5496,101 @@
     },
     {
      "kind": "special",
+     "name": "Hard quests",
+     "tier": 2
+    },
+    {
+     "kind": "special",
      "name": "Nightmare quests",
      "tier": 3
     }
    ],
    "prestigeBonus": "",
    "note": "Scouting by region is after v5."
+  },
+  {
+   "category": "Quest and other",
+   "name": "Arsenal",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": "No Job and no staff; it works from the week it is built and unlocks the battle items a merc packs on a medium or harder quest. Each upgrade unlocks one item (a whole class group at tier 3), for gold and goods, never Prestige. Its effectiveness divides every packed item's goods (x 1/E, the Warehouse's formula): E is 1 + 10% a tier step. Battle items are not goods: their upkeep comes out of the week's stock."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Bandages",
+     "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Whetstone",
+     "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Padded jack",
+     "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Map",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Healing draught",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Smelling salts",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Bombs",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Scrolls",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Coatings",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Charms",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Turn undead scroll",
+     "tier": 4
+    },
+    {
+     "kind": "special",
+     "name": "Coating: Corrosive",
+     "tier": 4
+    },
+    {
+     "kind": "special",
+     "name": "Chilling incense",
+     "tier": 4
+    },
+    {
+     "kind": "special",
+     "name": "Blinding smoke",
+     "tier": 4
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Its research sits under the War Room."
   },
   {
    "category": "Quest and other",

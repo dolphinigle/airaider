@@ -177,7 +177,7 @@
      "parents": [
       "Smithy"
      ],
-     "subtitle": "Element essences (Magic) · T4",
+     "subtitle": "Magic scrolls, essences (Magic) · T3",
      "start": false
     },
     {
@@ -296,6 +296,14 @@
       "War Room"
      ],
      "subtitle": "Buy Unknowns, goods",
+     "start": false
+    },
+    {
+     "id": "Arsenal",
+     "parents": [
+      "War Room"
+     ],
+     "subtitle": "Battle items for quests",
      "start": false
     },
     {
