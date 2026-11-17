@@ -7,7 +7,7 @@ type: sim                 # sim | playtest | lab | judge | research
 question: After the goods build (D-0871 to D-0904, E-0361) and the Warden (D-0857, D-0902, E-0360), which habits and numbers bring the thralls' masters, salt and the upper Morale tiers, wood, home production and the Prestige ladder back to E-0357's shape, and does the whole game still pass its usual lines on both playstyles?
 verdict: The new goods table is on budget on paper (no item, toggle or price off; one recipe, the meal from meat, costs more than the meal); the work was habits - the Thrall master planned from the first captive under the Warden cuts weeks with thralls unhandled 45 to 17 (default, 6 x 120) at level rungs (21/33 vs 22/34), salt stays unmade because the Market serves those tiers and a chain habit cost the ladder; hard's odds 63-70% stay above the window with 2.8 kept
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
-commit: code/rebalance-2026-11-17 (final habits at 4cb2f1fe0 + the hard-budget revert); baseline c0 = main c3aa8d1d3
+commit: code/rebalance-2026-11-17 ff40031d4 (benches on the same engine and habits; baseline c0 = main c3aa8d1d3)
 ---
 
 ## Question
