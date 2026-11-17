@@ -825,4 +825,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0955](D-0955-the-archetype-list-gains-chuunibyou-hero-and-chuunibyou-vill.md) | The archetype list gains chuunibyou hero and chuunibyou villain beside chuunibyou | accepted | designer | 2026-11-17 |
 | [D-0960](D-0960-cheap-currency-is-risk-free-the-powerful-gambling-currency-is-used-on-tickets-and-maybe-relics.md) | Cheap currency is risk-free; the powerful currency is the gamble, and the gambling kinds are used on tickets | accepted | designer | 2026-11-17 |
 | [D-0961](D-0961-items-that-raise-a-merc-are-always-risk-free-gambling-items-are-their-own-kinds-supply-is-the-only-limit.md) | Items that raise a merc are always risk-free, the 4★ raise included; the gambling items are their own kinds; limited supply is the only limit | accepted | designer | 2026-11-17 |
+| [D-0962](D-0962-the-currency-item-brainstorm-list-kept-and-cut-classes-no-values-yet.md) | The currency item brainstorm: which Path of Exile classes are kept, their variants, and which are cut (no values or drops yet) | accepted | designer | 2026-11-17 |
 <!-- index:end -->

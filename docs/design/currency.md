@@ -19,8 +19,30 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 4. **The gambling items are their own kinds, used on tickets** before the reveal, maybe on relics (D-0960, D-0961). A ticket keeps its pre-rolled result; gambling on it deletes that result and rolls a new one (D-0960).
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 
+## Item ideas (brainstorm, D-0962: no values, drops or sources yet)
+Kept:
+1. **Raise a skill's star** up to the item's rarity, in three forms:
+   - generic: any skill (very rare);
+   - specific: one named skill;
+   - volatile: 50% raise, 50% lower.
+2. **Add a skill**:
+   - with a condition: a combat skill if the merc has none; a non-combat skill if it has fewer than 3;
+   - its star is rolled on its own, and the rarer version leans toward more stars;
+   - very rare (Regal, Exalted);
+   - volatile (even rarer): adds a skill and removes a random one, on any merc.
+3. **XP for one skill**, one kind per skill: the item holds an amount of XP set by its star (a faceter's lens). The soft cap makes it safe.
+4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★).
+5. **Reroll a ticket's stars, keeping its skills** (Divine), with a rarity. Its pair rerolls the skills and keeps the stars.
+6. **Reroll gender**, **reroll race**: cosmetic, common and cheap.
+7. **Reroll a relic's Type** (Chromatic): very rare.
+8. **A relic recombinator** (Path of Exile).
+
+The volatile forms of 1 and 2 are chosen risks on a merc; the plain forms stay risk-free (D-0961, D-0962).
+
+Cut for now: add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate.
+
 ## Open (not decided)
-- The item classes, listed against Path of Exile's currency (next).
+- More item ideas (the brainstorm goes on).
 - What each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
 - Relics as a gambling place (D-0960's "maybe"), with the forge's Material currencies.
