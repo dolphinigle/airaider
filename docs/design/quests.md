@@ -1,4 +1,6 @@
 # Quests, tickets and Materials
+
+> **The quest rework (designed and accepted 2026-11-18, D-0991; not built yet): the key decision document is the artifact "Quest Rework", https://claude.ai/artifact/R8vjg8Nqgz79xNqdFC8QYB** (source `docs/design/quest-rework.artifact.html`). From the medium quest up each merc carries a battle item paid in goods, unlocked at the new Arsenal; nightmare quests deal elite mods softened by class items; the board grows by War Room upgrades (D-0977 to D-0991). Until it is built, this page describes the game as it plays.
 The weekly board of three quests, the value budget and its rewards, the run, injuries, tickets (Unknowns) and their one reveal, Materials (forged in forge.md), and the Market.
 
 Every number on this page is a starting sketch that testing may change (D-0321). Week order: [loop.md](loop.md). Fights, foes, HP and abilities: [combat.md](combat.md). The merc card, injuries as traits, the pickers for mercs and Materials, relics and slots: [mercs.md](mercs.md). Forging Materials into relics: [forge.md](forge.md). Buildings, Jobs, effectiveness and goods: [base.md](base.md). The AI calls for the card, the run and the reveals: [ui-ai.md](ui-ai.md). Research that unlocks the Market: [prestige.md](prestige.md).
