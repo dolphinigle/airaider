@@ -354,6 +354,7 @@ Rules:
 - **Two seeds x 60 cannot judge an auto-player habit: rungs at 60 swing 3-5 on a seed with any change in the opening (E-0201 saw a quarter).** Judge habits on 6 x 120 against the same baseline run (E-0362)
 - **Budgeting on W(merc level) overstates home output.** A worked Job skill runs at 0.6-0.8 of the merc's level and a 2-star skill stops at 9-10, so a Lv 20 home merc makes 4.15 WP bare, not 7.65; production hands work at 0.5-0.65 of even that, and with its wage a Lv 19-20 home merc on the full tier-4 basket costs more than it makes. (E-0364)
 - **Age words, plain deep or light, and fast speech do not move gpt-realtime-2.1's voices.** Only the pitch extremes (very deep, very light) work; fast talking failed in every wording tried (auctioneer, one breath, hyphen-joined lines) (E-0365)
+- **Slow speech is out of the voice toolbox: the designer heard the slow talker as "really bad" on the per-item full run (it had sounded excellent in E-0293's one take); calm and lazy characters get a deep, warm voice at a normal pace instead.** (E-0365)
 ## Open
 
 - **Does a party coin autobattle make quests more fun?** Proxies say it beats plain coin tests: setup choices swing fights 0-95%, the best order changes by foe, close wins happen (E-0003). But nobody has played one as a player; win rates are not fun. Needs a playable, displayed fight the designer judges. (E-0001, E-0002, E-0003, D-0004)

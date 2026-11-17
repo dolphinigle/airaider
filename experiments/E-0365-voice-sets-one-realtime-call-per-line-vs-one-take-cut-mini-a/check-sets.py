@@ -17,12 +17,12 @@ THEATRICAL = {'chuunibyou', 'chuunibyou hero', 'chuunibyou villain', 'showman', 
 MEN = {'ash', 'echo', 'cedar'}; WOM = {'coral', 'marin', 'sage'}
 ACC = {'cockney': 'cockney', 'southern': 'southern', 'scottish': 'scottish', 'australian': 'australian', 'russian': 'russian', 'uk': 'british|english',
        'posh-uk': 'posh|aristocratic british|upper-class british'}
-WORDY = {'slow': 'slow', 'raspy': 'rasp', 'smoker': 'smok', 'very-deep': 'very deep', 'very-light': 'very light', 'giggly': 'giggl', 'sultry': 'sultry',
+WORDY = {'deep-warm': r'deep,? (and )?warm|warm,? (and )?deep', 'raspy': 'rasp', 'smoker': 'smok', 'very-deep': 'very deep', 'very-light': 'very light', 'giggly': 'giggl', 'sultry': 'sultry',
          'sleepy': 'sleep|drows', 'deadpan': 'deadpan|monoton|flat', 'nervous': 'nervous|jitter|anxious', 'haughty': 'haught|superior|disdain', 'sweet': 'sweet'}
 STY = set(ACC) | set(WORDY)
 BAN = (r"\b(kid|kids|kiddo|child|children|childlike|teen|teenage|loli|little girl|little boy|schoolgirl|schoolboy|underage|young|old|elderly|aged|hoarse|scream|screams"
        r"|screaming|irish|new york|french|italian|german|texan|booming|reedy|bright|husky|nasal|smoky|breathy|whisper|whispers|whispering|whispered|quiet|quietly|hush"
-       r"|hushed|mumble|mumbled|mumbling|fast|rapid|rapid-fire|auctioneer|double speed|long pause|deep voice|light voice)\b")
+       r"|hushed|mumble|mumbled|mumbling|fast|rapid|rapid-fire|auctioneer|double speed|long pause|slow|slowly|slower|light voice)\b")
 ORD = r'\b(stay|careful|keep up|behind me|follow|formation|move out|watch out|stick close|hurry|on me|eyes open|heads up|go go)\b'
 RACE = r'\b(orc|orcs|elf|elves|elven|human|cat|catkin|wolf|wolfkin|dragon|dragonkin|kin|fur|furry|tail|tails|ears|scales)\b'
 words = lambda t: len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'~-]*", t))
@@ -42,8 +42,7 @@ for f in files:
         if 'adult' not in d.lower(): P.append('no "adult" in direction')
         if not 15 <= words(d) <= 35: P.append(f'direction {words(d)} words')
         if kind == 'thrall' and s.get('temperament') != name: P.append(f'temperament {s.get("temperament")!r}')
-        keys = ['job', 'thanks'] if kind == 'thrall' else ['job', 'quest', 'thanks']
-        if kind == 'thrall' and 'quest' in s: P.append('thrall set has quest')
+        keys = ['job', 'quest', 'thanks']
         for k in keys:
             L = s.get(k, [])
             if len(L) != 2: P.append(f'{k} has {len(L)}')

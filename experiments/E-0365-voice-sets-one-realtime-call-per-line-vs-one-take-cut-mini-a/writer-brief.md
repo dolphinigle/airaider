@@ -5,7 +5,7 @@ You write **voice sets** for airaider, a turn-based mercenary squad game, anime-
 There are two kinds of set:
 
 - **Merc sets** (255): one per personality archetype and gender, `<archetype-hyphenated>--<man|woman>`, e.g. `tsundere--woman`. A merc whose archetype and gender match plays it.
-- **Thrall sets** (40): one per thrall temperament and gender, `thrall-<temperament-hyphenated>--<man|woman>`, e.g. `thrall-captured-noble--man`. Thralls are captives broken into bound workers in cells: they work Jobs and can get a relic in their cell, but never go on quests.
+- **Thrall sets** (40): one per thrall temperament and gender, `thrall-<temperament-hyphenated>--<man|woman>`, e.g. `thrall-captured-noble--man`. Thralls are captives broken into bound workers in cells: they work Jobs, can get a relic in their cell, and (the designer) use exactly the same format as merc sets.
 
 ## Your input
 
@@ -26,7 +26,7 @@ Merc set:
  "cues": ["12 cues, one per item in order: job 1, job 2, quest 1, quest 2, thanks 1, thanks 2, base, happy, angry, surprised, hurt, attack"]}
 ```
 
-Thrall set: the same, with `"temperament": "Defiant"` after the id, **no `quest`**, and 10 cues (job 1, job 2, thanks 1, thanks 2, then the six sounds).
+Thrall set: **exactly the same format** (the designer: "thrall sets should be exactly the same with merc sets. we dont hwant to ahve separate formats"): the same fields, job x2, quest x2, thanks x2, six sounds and 12 cues, plus `"temperament": "Defiant"` after the id. Their quest lines are the thrall's reply to being picked to go out.
 
 ## The rules
 
@@ -34,11 +34,11 @@ Thrall set: the same, with `"temperament": "Defiant"` after the id, **no `quest`
 
 **The toolbox** (the designer's ear; extras, most sets use none or one or two, and each needs its tag in `style` and its wording in the direction):
 - Accents: `cockney` (excellent), `southern` (drawl, very good), `scottish`, `australian`, `russian`, `uk` (standard British), `posh-uk` (posh British, for nobles). About a third of the sets, at most about 20 sets per accent, fitted to the character; the character is the joke, never the accent.
-- `slow`: "speaking very slowly, drawing out every word" (excellent).
+- `deep-warm`: "a deep, warm voice" (the designer, 2026-11-17: slow speech "was really bad. i think instead just make them sound deep and wamr"). Use it where a set was slow, calm, lazy, gentle, sleepy or laid-back, and for warm, steady characters generally. Never ask for slow speech.
 - `raspy`: a raspy voice, now on men AND women. `smoker`: men only, "as if smoking a cigarette while talking: low, dry and lazy, a smoker's rasp".
 - `very-deep` ("a VERY deep voice, as low as the voice can go, a dark bass rumble") and `very-light` ("a VERY light voice, as high as it comfortably goes while staying adult, thin and floaty"). Only the extremes work; leave the rest at normal pitch.
 - Temperament words, which work well: `giggly`, `sultry`, `sleepy`, `deadpan`, `nervous`, `haughty`, `sweet`. Tag one when the direction leans on it.
-- Never use: fast or rapid speech of any kind (it never works), age words (old, young, elderly, in their sixties), plain "deep" or "light" voice, hoarse, screaming, booming, bright, husky, nasal, smoky, breathy, Irish, New York, French, Italian, German, Texan.
+- Never use: slow speech or drawing words out (really bad), fast or rapid speech of any kind (it never works), age words (old, young, elderly, in their sixties), plain "deep" or "light" voice, hoarse, screaming, booming, bright, husky, nasal, smoky, breathy, Irish, New York, French, Italian, German, Texan.
 
 **Lines: job, quest, thanks are QUIPS.** The designer, verbatim: "these are supposed to be quips not full sentences. so longest is like 3-4 words (eg chuunibyou ones CAN) but most should be 1-2. QUIPS!"
 - **Most lines are 1 or 2 words**: "Sure.", "On it.", "Roger.", "Ugh.", "Fine...", "Yes!", "Me?", "Finally!", "Thanks!", "For me?", "Hmph. Fine.", "Ara, ara~". A stutter counts as one word ("W-whatever!").
@@ -52,7 +52,7 @@ Thrall set: the same, with `"temperament": "Defiant"` after the id, **no `quest`
 - **The cue says what the mouth and breath do**, then the feeling: breath in or out, through the nose, the teeth or an open mouth, lips closed or open, where the pitch goes, how short. Lab examples: hurt "Hk!": "a quick breath sucked in hard through clenched teeth, cut off by a click at the back of the throat; no vowel, no word, hurt but holding it in". angry "Tch.": "one dry click of the tongue against the back of the teeth, a short hiss of air after it; not the letters, annoyed". base "Hm?": "a hum with the lips closed, the pitch rising at the end like a question; curious". attack "Hngh!": "a tight grunt squeezed out from the gut, teeth clenched, the breath held then forced out".
 - Flavour them to the character (an ojou-sama laughs "Ohohoho!", a kuudere's happy is a small "Hm.", a chuunibyou villain's "Kukuku..."), and keep them wordless: no real words except "Oh".
 
-**cues** (4 to 18 words each): HOW to perform that one item, concrete and exaggerated enough to hear: what to shout, stretch, stutter, where the voice cracks, rises or drops, the emotion. CAPS for the word to hit hardest is fine. **Keep every clip short:** a line should play in about 1 to 2 seconds, a sound under 1 second. So no long pauses, no "a long pause before", no "drawn out" on more than one word, no laugh after the line unless the laugh is the line. Slow sets are slow on few words, not long.
+**cues** (4 to 18 words each): HOW to perform that one item, concrete and exaggerated enough to hear: what to shout, stretch, stutter, where the voice cracks, rises or drops, the emotion. CAPS for the word to hit hardest is fine. **Keep every clip short:** a line should play in about 1 to 2 seconds, a sound under 1 second. So no long pauses, no "a long pause before", no "drawn out" on more than one word, no laugh after the line unless the laugh is the line. Nobody speaks slowly: calm and lazy characters are deep and warm instead, at a normal pace.
 
 **voice**: men from `ash`, `echo`, `cedar`; women from `coral`, `marin`, `sage` (median pitch ash 113 Hz, echo 116, cedar 140; marin 189, coral 197, sage 222). Fit it to the character and spread each gender's sets about evenly over its three voices; thrall sets spread over the three as well.
 
