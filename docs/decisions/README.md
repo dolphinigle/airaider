@@ -801,4 +801,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0922](D-0922-one-spine-expected-wp-per-merc-week-by-week-and-tier-drives-every-budget.md) | One spine, the expected WP a merc produces a week by week and tier, drives every budget, quest rewards included; a Fable agent rewrites the budget guide | accepted | designer | 2026-11-17 |
 | [D-0923](D-0923-the-spine-is-keyed-by-merc-level-not-by-week.md) | The budget spine is keyed by merc level, not by week | accepted | designer | 2026-11-17 |
 | [D-0924](D-0924-the-spine-includes-expected-effectiveness-each-multiplier-counted-once.md) | The spine includes a merc's expected work effectiveness; every multiplier is counted in one place only | accepted | designer | 2026-11-17 |
+| [D-0925](D-0925-balance-md-is-the-main-balancing-guide-budgets-are-a-tool-and-guidelines.md) | balance.md is the main balancing guide; the WP budget is one tool in it, the briefed frame is guidelines, and better ways are recommended | accepted | designer | 2026-11-17 |
 <!-- index:end -->
