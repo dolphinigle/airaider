@@ -1,0 +1,268 @@
+// The quest rework (D-0991, the Quest Rework artifact), the new goods (D-0989, D-0992, D-0993) and consumable drops (D-0996):
+// the goods and their buildings, the Arsenal, packing on the quest screen with the upkeep from the week's stock, the items in the
+// fight, the nightmare's elite mods, the board's ladder, easy quests of two, the drops and the rarity scale.
+import { describe, expect, it } from 'vitest';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, dropItem, itemTier, itemValue, newGame, starRarity, starTier, step } from '../src/engine/index';
+import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
+import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
+import { buildTier, goodValue, nodeCost, nodeDef, treeOf } from '../src/engine/base/tree';
+import { makeBuilding } from '../src/engine/base';
+import { runFight } from '../src/engine/fight/sim';
+import { fightLine, questMaxHp, softens } from '../src/engine/fight';
+import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
+import { arsenalE, canPack, itemCost, itemOptions, packCost, unlockedItems } from '../src/engine/quest/items';
+import { checkChance } from '../src/engine/quest/run';
+import { seedRng } from '../src/engine/rng';
+import { openHard, openMedium, openNightmare } from './unlock-helpers';
+
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+const diffs = (s: GameState): string[] => s.quest.board.map(q => q.difficulty);
+/** A built Arsenal at `tier` with every listed upgrade bought. */
+function arsenal(s: GameState, tier: number, unlocks: string[]): GameState {
+  const b = (s.base.buildings[P.items.building] ??= makeBuilding(P.items.building, 90));
+  b.tier = tier as 1 | 2 | 3 | 4;
+  for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;
+  for (const u of unlocks) b.nodes[`special:${u}`] = 1;
+  return s;
+}
+/** A medium board with its quest picked and the first two mercs in the squad. */
+function picked(seed = 5): { s: GameState; q: Quest } {
+  let s = openMedium(newGame({ seed }));
+  s.quest.board = makeBoard(s);
+  const q = s.quest.board.find(x => x.difficulty === 'medium')!;
+  q.size = 2; // a squad of two (week 1's squad size is one)
+  s = go(s, { t: 'selectQuest', quest: q.id });
+  for (const m of s.roster.mercs.slice(0, q.size)) s = go(s, { t: 'squad', unit: m.id, op: 'add' });
+  return { s, q: s.quest.board.find(x => x.id === q.id)! };
+}
+const plainMerc = (id: string, o: Partial<FightMerc> = {}): FightMerc => ({
+  id, name: id, hp: 100, maxHp: 100, cls: 'Melee', move: 'quick-strikes', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], dodge: 0, damageTaken: 1, crit: 0, ...o,
+});
+const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 200, maxHp: 200, hit: 5, timer: 3, boss: false, ...o });
+const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, star: 1, mercs: [plainMerc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, immune: false, ...o });
+
+describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () => {
+  it('bombs (Workshop, pottery + coal), poison (Alchemy Lab, flowers or mushrooms + spirits), magic scrolls (Laboratory, parchment + potion) are tier-3 goods with values on the frame', () => {
+    expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Workshop', recipes: [['pottery', 'coal']] }] });
+    expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['flowers', 'spirits'], ['mushrooms', 'spirits']] }] });
+    expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['parchment', 'potion']] }] });
+    for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g)).toBeGreaterThan(P.base.goodValueWp[2]!); // the T3 frame plus its chain premium
+  });
+  it('the Laboratory comes at tier 3 and starts with magic scrolls; the essences and strong fertilizer stay tier-4 recipes; its toggles Reagents, Spellbooks, Focus Crystals', () => {
+    const lab = BUILDINGS.Laboratory!;
+    expect(buildTier('Laboratory')).toBe(3);
+    expect(lab.base.goods).toEqual(['magic scrolls']);
+    expect(lab.upgrades.filter(u => u.kind === 'yield').every(u => u.tier === 4)).toBe(true);
+    expect(lab.upgrades.filter(u => u.kind === 'toggle').map(u => [u.name, u.tier, u.kind === 'toggle' ? u.consumes : []])).toEqual([['Reagents', 3, ['potion']], ['Spellbooks', 3, ['magic scrolls']], ['Focus Crystals', 4, ['gems']]]);
+  });
+  it('the Mine has Blasting (bombs, T3) in place of Iron Tools; the Torture Chamber has Venom (poison) in place of Practice weapons in Discipline tier 3', () => {
+    const mine = BUILDINGS.Mine!.upgrades.filter(u => u.kind === 'toggle').map(u => u.name);
+    expect(mine).toEqual(['Lamps', 'Blasting', 'Steel Tools']);
+    expect(BUILDINGS.Mine!.upgrades.find(u => u.name === 'Blasting')).toMatchObject({ tier: 3, consumes: ['bombs'] });
+    const d3 = LEDGER.dreads.Discipline!.filter(i => i.tier === 3).map(i => i.label);
+    expect(d3).toContain('Venom');
+    expect(d3).not.toContain('Practice weapons');
+  });
+});
+
+describe('D-0978: the Arsenal', () => {
+  it('is staffless; its effectiveness is 1 + 10% a tier step; its unlocks cost gold and goods, never Prestige', () => {
+    const s = newGame({ seed: 2 });
+    expect(arsenalE(s)).toBe(1);
+    arsenal(s, 3, []);
+    expect(arsenalE(s)).toBeCloseTo(1.2);
+    expect(LEDGER.buildings.find(b => b.name === 'Arsenal')!.jobs).toEqual([]);
+    for (const n of treeOf('Arsenal').filter(x => x.kind === 'special')) expect(nodeCost('Arsenal', n, 0)).toMatchObject({ prestige: 0 });
+    expect(nodeCost('Arsenal', nodeDef('Arsenal', 'special:Bombs')!, 0).gold).toBeGreaterThan(0);
+  });
+  it('one upgrade a T1, T2 or T4 item, one a whole T3 group; only bought upgrades unlock', () => {
+    const s = arsenal(newGame({ seed: 2 }), 3, ['Bandages', 'Bombs']);
+    expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'bomb-fire', 'bomb-frost', 'bomb-lightning', 'bomb-spirit', 'bomb-chaos']);
+  });
+  it('its E divides each item\'s goods (x 1/E), as the Warehouse\'s does', () => {
+    const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { budget: 1000 } as Quest, d = BATTLE_ITEM.bandages!;
+    const one = itemCost(s, q, d).honey!;
+    expect(one).toBeCloseTo(Math.ceil((P.items.share * 1000) / (goodValue('honey') * P.base.wpToGold) * 10) / 10);
+    arsenal(s, 4, []);
+    expect(itemCost(s, q, d).honey!).toBeLessThan(one);
+    // a T4 softener splits its share between its essence and its other good
+    expect(Object.keys(itemCost(s, q, BATTLE_ITEM.corrosive!))).toEqual(['fire essence', 'poison']);
+  });
+});
+
+describe('D-0993: battle items are picked on the quest screen; their upkeep comes out of the week\'s stock', () => {
+  it('an easy quest has no item slots; a medium one lists a squad merc\'s pickable items', () => {
+    const { s, q } = picked();
+    arsenal(s, 1, ['Bandages']);
+    s.stock.honey = 50;
+    const n = s.roster.mercs.findIndex(m => m.id === s.quest.plan.squad[0]) + 1;
+    expect(choices(s).map(c => c.id)).toContain(`it${n}k1`);
+    expect(itemOptions(s, s.quest.plan.squad[0]!)[0]).toMatchObject({ id: 'bandages', ok: true });
+    const e = makeBoard(s).find(x => x.difficulty === 'easy')!;
+    s.quest.plan = { quest: e.id, squad: [] };
+    s.quest.board.push(e);
+    expect(choices(s).some(c => c.id.startsWith('it'))).toBe(false);
+    expect(q.difficulty).toBe('medium');
+  });
+  it('an item the stock cannot cover is not listed and reads why (greyed); the pack counts the other mercs\' picks first', () => {
+    let { s, q } = picked();
+    arsenal(s, 1, ['Bandages']);
+    const [a, b] = s.quest.plan.squad as [string, string];
+    const need = itemCost(s, q, BATTLE_ITEM.bandages!).honey!;
+    s.stock.honey = need * 1.5; // one pack's worth, not two
+    expect(canPack(s, q, a, BATTLE_ITEM.bandages!).ok).toBe(true);
+    s = go(s, { t: 'packItem', unit: a, item: 'bandages' });
+    const o = itemOptions(s, b).find(x => x.id === 'bandages')!;
+    expect(o.ok).toBe(false);
+    expect(o.why).toMatch(/needs .* honey, you have/);
+    expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.unit === b && c.cmd.item === 'bandages')).toBe(false);
+    expect(step(s, { t: 'packItem', unit: b, item: 'bandages' }).events.some(e => e.t === 'error')).toBe(true);
+  });
+  it('the week the quest is sent, the pack\'s upkeep is drawn from the stock (shown in the forecast first)', () => {
+    let { s, q } = picked();
+    arsenal(s, 1, ['Bandages']);
+    s.stock.honey = 40;
+    const a = s.quest.plan.squad[0]!;
+    s = go(s, { t: 'packItem', unit: a, item: 'bandages' }, { t: 'confirmPlan' });
+    const cost = packCost(s, q, { [a]: 'bandages' }).honey!;
+    s = go(s, { t: 'endWeek' });
+    expect(s.quest.run!.items).toEqual({ [a]: 'bandages' });
+    expect(s.quest.run!.upkeep).toEqual({ honey: cost });
+    s = go(s, { t: 'goAll' });
+    expect(s.base.flowLines?.some(l => l.good === 'honey' && l.who === 'Arsenal' && Math.abs(l.amount + cost) < 1e-9)).toBe(true);
+    expect(s.stock.honey).toBeCloseTo(40 - cost - (40 - cost) * P.base.decay.goods, 5);
+  });
+  it('a merc added again picks its last item while the goods last', () => {
+    let { s } = picked();
+    arsenal(s, 1, ['Whetstone']);
+    s.stock.sand = 99;
+    const a = s.quest.plan.squad[0]!;
+    s = go(s, { t: 'packItem', unit: a, item: 'whetstone' });
+    s.quest.lastItems = { [a]: 'whetstone' };
+    s = go(s, { t: 'squad', unit: a, op: 'remove' });
+    expect(s.quest.plan.items?.[a]).toBeUndefined();
+    s = go(s, { t: 'squad', unit: a, op: 'add' });
+    expect(s.quest.plan.items?.[a]).toBe('whetstone');
+  });
+  it('class items go to their class only; a merc with no combat skill carries anyone-items only', () => {
+    const { s } = picked();
+    arsenal(s, 3, ['Bandages', 'Bombs', 'Coatings']);
+    for (const g of ['honey', 'bombs', 'poison', 'iron']) s.stock[g] = 999;
+    for (const id of s.quest.plan.squad) {
+      const m = s.roster.mercs.find(x => x.id === id)!, cls = m.battle[0]?.skill;
+      for (const o of itemOptions(s, id)) expect(o.who === 'any' || o.who === cls).toBe(true);
+    }
+  });
+});
+
+describe('D-0983: the items in the fight', () => {
+  const mercOf = (s: GameState): Merc => s.roster.mercs[0]!;
+  it('the Whetstone adds 25% to its carrier\'s hit; the Padded jack 25% max HP; a Charm lifts its class\'s squadmates, not its carrier', () => {
+    const s = newGame({ seed: 3 }), m = mercOf(s), hp = { [m.id]: 50 };
+    const bare = fightLine(s, [m], hp)[0]!;
+    expect(fightLine(s, [m], hp, { [m.id]: 'whetstone' })[0]!.hit).toBeCloseTo(bare.hit * 1.25);
+    expect(fightLine(s, [m], hp, { [m.id]: 'jack' })[0]!.maxHp).toBe(questMaxHp(m, 'jack'));
+    expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * 1.25));
+    const other = s.roster.mercs[1]!, cls = bare.cls, charm = BATTLE_ITEMS.find(d => d.effect === 'charm' && d.charm === cls)!;
+    const line = fightLine(s, [m, other], { [m.id]: 50, [other.id]: 50 }, { [other.id]: charm.id });
+    expect(line[0]!.hit).toBeCloseTo(bare.hit * 1.2);
+  });
+  it('the Map adds 30% to the check its carrier takes', () => {
+    const m = newGame({ seed: 3 }).roster.mercs[0]!;
+    expect(checkChance(m, 'Lore', 30, 'map')).toBeCloseTo(Math.min(0.95, checkChance(m, 'Lore', 30) + 0.3));
+  });
+  it('Smelling salts stand the carrier up once at 30% HP, no injury; the Healing draught heals 50% once below 50%', () => {
+    const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });
+    const salts = runFight(fight({ mercs: [plainMerc('a', { item: 'salts' })], foes: [big] }), seedRng(1));
+    expect(salts.events.some(e => e.t === 'heal' && /Smelling salts/.test(e.text))).toBe(true);
+    expect(salts.mercs[0]!.spent).toBe(true);
+    const spentAlready = runFight(fight({ mercs: [plainMerc('a', { item: 'salts', spent: true })], foes: [big] }), seedRng(1));
+    expect(spentAlready.events.some(e => e.t === 'heal' && /Smelling salts/.test(e.text))).toBe(false);
+    const dr = runFight(fight({ mercs: [plainMerc('a', { item: 'draught' })], foes: [foe('f', { hp: 5000, maxHp: 5000, hit: 20, timer: 1 })] }), seedRng(1), {});
+    expect(dr.events.some(e => e.t === 'heal' && /Healing draught/.test(e.text))).toBe(true);
+  });
+  it('a Bomb fires on its own timer, in its element, at every foe; a Scroll: Arcana hits the strongest foe', () => {
+    const r = runFight(fight({ mercs: [plainMerc('a', { cls: 'Ranged', item: 'bomb-fire' })], foes: [foe('f1'), foe('f2'), foe('f3')], weak: 'Fire' }), seedRng(2));
+    const shot = r.events.find(e => e.t === 'act' && e.kind === 'item');
+    expect(shot && shot.t === 'act' && shot.type).toBe('Fire');
+    expect(shot && shot.t === 'act' && shot.hits.length).toBe(3);
+    const ar = runFight(fight({ mercs: [plainMerc('a', { cls: 'Magic', type: 'Frost', item: 'arcana' })], foes: [foe('f1'), foe('boss', { hp: 900, maxHp: 900, boss: true })] }), seedRng(2));
+    const a = ar.events.find(e => e.t === 'act' && e.kind === 'item');
+    expect(a && a.t === 'act' && a.hits.map(h => h.to)).toEqual(['boss']);
+  });
+  it('Coating: Venom stops a regenerating foe it hit from healing for the fight; +30% damage against it', () => {
+    const regen = (item?: string) => runFight(fight({ mercs: [plainMerc('a', item ? { item } : {})], foes: [foe('f', { hp: 600, maxHp: 600, hit: 1 })], mods: ['Regenerating'] }), seedRng(4));
+    const bare = regen(), venom = regen('venom');
+    expect(bare.events.some(e => e.t === 'heal' && e.unit === 'f')).toBe(true);
+    expect(venom.events.filter(e => e.t === 'heal' && e.unit === 'f').length).toBeLessThan(bare.events.filter(e => e.t === 'heal' && e.unit === 'f').length);
+    expect(venom.seconds).toBeLessThan(bare.seconds);
+  });
+});
+
+describe('D-0982, D-0990: the nightmare\'s elite mods', () => {
+  it('every nightmare deals one elite mod; no other quest does', () => {
+    const s = openNightmare(newGame({ seed: 7 }));
+    const b = makeBoard(s);
+    expect(ELITE_MODS).toContain(b.find(q => q.difficulty === 'nightmare')!.elite);
+    expect(b.filter(q => q.difficulty !== 'nightmare').every(q => !q.elite)).toBe(true);
+  });
+  it('Ironclad cuts the damage foes take, Undying foes rise again, Frenzied and Herculean hit harder; a softener (any squad carrier) softens it', () => {
+    const one = (o: Partial<FightInput>) => runFight(fight({ foes: [foe('f', { hp: 400, maxHp: 400, hit: 1 })], ...o }), seedRng(5));
+    const plain = one({});
+    expect(one({ elite: 'Ironclad' }).seconds).toBeGreaterThan(plain.seconds);
+    expect(one({ elite: 'Ironclad', soft: true }).seconds).toBeLessThan(one({ elite: 'Ironclad' }).seconds);
+    expect(one({ elite: 'Undying' }).events.some(e => e.t === 'heal' && /rises again/.test(e.text))).toBe(true);
+    const hits = (o: Partial<FightInput>) => runFight(fight({ mercs: [plainMerc('a', { hp: 1e7, maxHp: 1e7 })], foes: [foe('f', { hp: 3000, maxHp: 3000, hit: 2 })], ...o }), seedRng(5)).mercs[0]!.taken;
+    expect(hits({ elite: 'Herculean' })).toBeGreaterThan(hits({}));
+    expect(hits({ elite: 'Frenzied' })).toBeGreaterThan(hits({}));
+    expect(softens({ elite: 'Undying' }, { x: 'turn-undead' })).toBe(true);
+    expect(softens({ elite: 'Undying' }, { x: 'corrosive' })).toBe(false);
+  });
+});
+
+describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy quests ask two', () => {
+  it('three easy; Medium quests: easy, easy, medium; War Room tier 2: easy, medium, medium; Hard quests: easy, medium, hard', () => {
+    const s = newGame({ seed: 4 });
+    expect(diffs(s)).toEqual(['easy', 'easy', 'easy']);
+    openMedium(s);
+    expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium']);
+    s.base.buildings['War Room']!.tier = 2; s.base.buildings['War Room']!.nodes.t2 = 1;
+    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'medium']);
+    openHard(s);
+    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'hard']);
+  });
+  it('an easy card asks a squad of at most two; the others the squad size', () => {
+    expect(cardSize('easy', 3)).toBe(2);
+    expect(cardSize('medium', 3)).toBe(3);
+    expect(cardSize('easy', 1)).toBe(1);
+  });
+});
+
+describe('D-0996: consumable drops, values and the rarity scale', () => {
+  it('hard quests drop a consumable about one in four, nightmares one in two; Uncommon or better, mostly Uncommon', () => {
+    const tiers: number[] = [];
+    const r = seedRng(11);
+    for (let i = 0; i < 2000; i++) tiers.push(itemTier(dropItem(r)));
+    expect(Math.min(...tiers)).toBeGreaterThanOrEqual(2);
+    const share = (t: number) => tiers.filter(x => x === t).length / tiers.length;
+    expect(share(2)).toBeGreaterThan(0.5);
+    expect(share(4)).toBeGreaterThan(0.08);
+    expect(tiers.filter(x => x >= 8).length / tiers.length).toBeLessThan(0.02);
+    expect(P.items.consumableDrop).toMatchObject({ hard: 0.25, nightmare: 0.5 });
+    const s = openNightmare(newGame({ seed: 7 }));
+    let hard = 0, night = 0, n = 0;
+    for (let k = 0; k < 60; k++) { s.rng = seedRng(k); const b = makeBoard(s); n++; if (b.find(q => q.difficulty === 'hard')?.itemDrop) hard++; if (b.find(q => q.difficulty === 'nightmare')?.itemDrop) night++; }
+    expect(hard / n).toBeGreaterThan(0.1); expect(hard / n).toBeLessThan(0.45);
+    expect(night / n).toBeGreaterThan(0.3); expect(night / n).toBeLessThan(0.7);
+    expect(makeBoard(s).filter(q => q.difficulty === 'easy' || q.difficulty === 'medium').every(q => !q.itemDrop)).toBe(true);
+  });
+  it('a consumable\'s value in WP rises with its rarity tier', () => {
+    const a = itemValue({ kind: 'tome', star: 1 }), b = itemValue({ kind: 'tome', star: 3 });
+    expect(b).toBeGreaterThan(a);
+    expect(a).toBeCloseTo(P.inventory.valueWp, 5);
+  });
+  it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
+    expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);
+    expect(starTier(2.5)).toBe(3);
+  });
+});

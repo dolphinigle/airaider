@@ -7,6 +7,7 @@ import { OLD_SKILL_CLASS, isWorkSkill, isBattleSkill, type SkillName } from './c
 
 export * from './content';
 export * from './icons';
+export * from './battleItems';
 
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 

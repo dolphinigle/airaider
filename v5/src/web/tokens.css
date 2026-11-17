@@ -105,3 +105,17 @@
 }
 /* a dark surface (top bar, docks, overlays): its own ink and track */
 .on-dark { --ink: var(--dark-ink); --muted: var(--dark-muted); --sunk: var(--dark-track); color: var(--dark-ink); }
+
+/* D-0970, D-0974, D-0975, D-0996: the 13 rarity colours, Common to Mythic++ (the Inventory artifact's, approved), used throughout the GUI:
+   a consumable's chip, a merc's frame and an Unknown's border by the rarity of its star (1★ Common .. 5★ Legendary, a half star the "+"
+   tier between), a star row's fill. `.rc-<colour>` sets --rc only (no fill), for frames and borders. */
+:root {
+  --rar-grey: #6b6760; --rar-sage: #66775a; --rar-green: #2f7a3a; --rar-teal: #1f7a74; --rar-blue: #2560a8; --rar-indigo: #4b45a6;
+  --rar-purple: #7a3fa6; --rar-orchid: #a2388f; --rar-orange: #b85c0d; --rar-red-orange: #c2410c; --rar-crimson: #b3122e; --rar-ruby: #9b1150;
+}
+.rc-grey { --rc: var(--rar-grey); } .rc-sage { --rc: var(--rar-sage); } .rc-green { --rc: var(--rar-green); } .rc-teal { --rc: var(--rar-teal); }
+.rc-blue { --rc: var(--rar-blue); } .rc-indigo { --rc: var(--rar-indigo); } .rc-purple { --rc: var(--rar-purple); } .rc-orchid { --rc: var(--rar-orchid); }
+.rc-orange { --rc: var(--rar-orange); } .rc-red-orange { --rc: var(--rar-red-orange); } .rc-crimson { --rc: var(--rar-crimson); } .rc-ruby { --rc: var(--rar-ruby); }
+.rc-inverse { --rc: var(--ink); }
+/* D-0996: an Unknown's border in the rarity colour of its star (the shelf, the Market's face-down card, the Reward's card) */
+.un-tk[class*=" rc-"], .rw-ticket[class*=" rc-"], .mk-back[class*=" rc-"] { border: 2px solid var(--rc); }

@@ -4,7 +4,7 @@
 
 import { P, levelValue, workW } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
 import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, TicketKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
@@ -12,17 +12,34 @@ import { power } from '../fight';
 import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
 import { activeNodes, buildingOutput, goodValue, nodeEffs, ownGoods, rungsPaid, tierWeight, treeOf } from '../base';
 import { questStamp } from '../events/read';
+import { dropItem } from '../inventory';
 import { checkChance } from './run';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'nightmare'];
 /** D-0804: the War Room's two board upgrades (data: docs/production-chains.html, the War Room's card). */
 export const HARD_NODE = 'special:Hard quests';
+/** D-0991 (the Quest Rework's ladder): the War Room's upgrade that brings medium quests onto the board. */
+export const MEDIUM_NODE = 'special:Medium quests';
 export const NIGHTMARE_NODE = 'special:Nightmare quests';
 /** D-0940: the War Room's upgrade that opens quests for three. */
 export const SQUAD3_NODE = 'special:Squads of three';
 const warRoomRuns = (s: GameState, id: string): boolean => { const b = s.base.buildings['War Room']; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
 /** D-0804: the weekly board holds the hard quest while the Hard quests upgrade is bought and running (D-0801 item 3). */
 export const hardOpen = (s: GameState): boolean => warRoomRuns(s, HARD_NODE);
+/** D-0991: the board holds medium quests while the Medium quests upgrade is bought and running. */
+export const mediumOpen = (s: GameState): boolean => warRoomRuns(s, MEDIUM_NODE);
+/**
+ * D-0991 (the artifact section 2): the weekly board's three cards by the War Room's upgrades. Start: three easy. Medium quests:
+ * two easy and a medium; at War Room tier 2, one easy and two medium. Hard quests: the last card is the hard one. One easy
+ * card stays at every stage (the fallback for a company that fell behind).
+ */
+export function weeklyDiffs(s: GameState): Difficulty[] {
+  const out: Difficulty[] = ['easy', 'easy', 'easy'], tier = s.base.buildings['War Room']?.tier ?? 0;
+  const medium = mediumOpen(s) ? (tier >= 2 ? 2 : 1) : 0;
+  for (let i = 0; i < medium; i++) out[2 - i] = 'medium';
+  if (hardOpen(s)) out[2] = 'hard';
+  return out;
+}
 /** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
 /** D-0940: squads of three open while the Squads of three upgrade is bought and running. */
@@ -44,6 +61,8 @@ export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'
  * fighter (merc level, battle skill held) reaches its row's level. D-0940: size 3 once the War Room's Squads of three upgrade runs
  * and the roster holds three fighters (no level asked).
  */
+/** D-0984: an easy quest asks a squad of at most two, whatever the War Room's upgrades. */
+export const cardSize = (d: Difficulty, size: 1 | 2 | 3): 1 | 2 | 3 => (d === 'easy' ? (Math.min(2, size) as 1 | 2) : size);
 const fighterLevels = (s: GameState): number[] => s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
 export function squadSize(s: GameState): 1 | 2 | 3 {
   const lv = fighterLevels(s);
@@ -147,10 +166,11 @@ export function worldLevel(s: GameState, size: number): number {
  * squad's fighting level now, and the rungs until the world rises (projected from worldFromRungs; null while the clamp holds it).
  */
 export function worldView(s: GameState): { threat: number; full: number; band: number; risesIn: number | null; line: string } | null {
-  const med = s.quest.board.find(q => q.difficulty === 'medium');
+  // D-0991: a board of three easy cards reads the threat off an easy card (its offset taken back)
+  const med = s.quest.board.find(q => q.difficulty === 'medium') ?? s.quest.board.find(q => q.difficulty === 'hard') ?? s.quest.board.find(q => q.difficulty === 'easy');
   if (!med) return null;
   // `threat` the level the board's quests are made at; `full` the world level before D-0750's easing (they differ after skipped weeks)
-  const threat = med.level - (P.quest.levelOffset.medium ?? 0), full = threat + (med.eased ?? 0), rungs = rungsPaid(s), weeks = s.quest.skipped ?? 0;
+  const threat = Math.max(1, med.level - (P.quest.levelOffset[med.difficulty] ?? 0)), full = threat + (med.eased ?? 0), rungs = rungsPaid(s), weeks = s.quest.skipped ?? 0;
   let risesIn: number | null = null;
   if (worldFromRungs(rungs) === full) { let n = 1; while (worldFromRungs(rungs + n) <= full && n < 100) n++; risesIn = n; }
   const band = squadLevel(s, med.size);
@@ -296,6 +316,9 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     id, difficulty, level, star, size, family, weak, resist, immune, mods, nodes, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
+  if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
+  // D-0996: a hard quest drops a consumable about one time in four, a nightmare one in two (on a win, on top of the pay)
+  if (chance(r, P.items.consumableDrop[difficulty] ?? 0)) quest.itemDrop = dropItem(r);
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
   // ui-ai.md: the quest card call picks from these (engine/text/ai.ts); D-0721: the skills a quest-ending check may take, so a swap re-checks it
   quest.deal = questDeal(s, quest, deal, skills, pairs, skills.filter(k => cd.best(k) >= q.gateMinChance));
@@ -369,7 +392,8 @@ function standingNightmare(s: GameState, last: Run | null): Quest | null {
 export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const size = squadSize(s), world = worldLevel(s, size), starP = starOdds(s), squad = boardSquad(s, size);
   const level = Math.max(1, world - (s.quest.skipped ?? 0)); // D-0750: one level off a week with no quest sent, never below Lv 1
-  const weekly = DIFFS.filter(d => d === 'easy' || d === 'medium' || (d === 'hard' && hardOpen(s))).map(d => makeQuest(s, d, size, level, starP, squad));
+  const two = boardSquad(s, cardSize('easy', size));
+  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, size), level, starP, d === 'easy' ? two : squad)); // D-0991, D-0984
   if (level < world) for (const q of weekly) q.eased = world - level;
   const standing = standingNightmare(s, last);
   const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, starP, squad) : null;
@@ -388,12 +412,15 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
  * Read helper (both boards, D-0804): the board's places the War Room's upgrades open, while not on this week's board: the hard
  * quest and the nightmare, each with the upgrade that opens it in words (`next`: bought, it comes with next week's board).
  */
-export interface LockedPlace { difficulty: 'hard' | 'nightmare'; title: string; line: string; next: boolean }
+export interface LockedPlace { difficulty: 'medium' | 'hard' | 'nightmare'; title: string; line: string; next: boolean }
 export function lockedPlaces(s: GameState): LockedPlace[] {
   const out: LockedPlace[] = [], on = (d: Difficulty): boolean => s.quest.board.some(q => q.difficulty === d);
+  if (!on('medium') && !on('hard')) out.push(mediumOpen(s)
+    ? { difficulty: 'medium', title: 'Medium quest', line: "Medium Quests bought: a medium quest comes with next week's board", next: true }
+    : { difficulty: 'medium', title: 'Medium quest', line: "Opens with the War Room's Medium Quests upgrade. Medium and harder quests pay more and take battle items (the Arsenal)", next: false });
   if (!on('hard')) out.push(hardOpen(s)
     ? { difficulty: 'hard', title: 'Hard quest', line: 'Hard Quests bought: a hard quest comes with next week\'s board', next: true }
-    : { difficulty: 'hard', title: 'Hard quest', line: "Opens with the War Room's Hard Quests upgrade", next: false });
+    : { difficulty: 'hard', title: 'Hard quest', line: "Opens with the War Room's Hard Quests upgrade (War Room tier 2)", next: false });
   if (!on('nightmare')) out.push(nightmareOpen(s)
     ? { difficulty: 'nightmare', title: 'Nightmare quest', line: "Nightmare Quests bought: a nightmare quest comes with next week's board", next: true }
     : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier 3). It stays up to ${P.quest.nightmareWeeks} weeks and is replaced once a squad is sent`, next: false });

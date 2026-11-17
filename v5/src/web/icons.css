@@ -86,3 +86,6 @@
 /* D-0551: a good's transparent icon, sized to the text (or the emoji) it stands in for */
 .gi { display: inline-block; width: 1.3em; height: 1.3em; object-fit: contain; vertical-align: -0.3em; -webkit-user-drag: none; user-select: none; }
 .gi-emo { font-family: "Game Emoji", var(--body); }
+
+/* D-0996: a star row filled in the rarity colour of its star (icons.tsx adds rc-<colour>), its dark edge a shade of it */
+.sr[class*=" rc-"] { --sc: var(--rc); --sd: color-mix(in srgb, var(--rc) 55%, #000); }

@@ -159,6 +159,23 @@ export function drawItem(r: RngState, hi: number, lo = 0): Item {
   if (f.skill || (f.either && chance(r, 0.5))) return { ...e, skill: pick(r, skillsFor(e)) };
   return { ...e };
 }
+/**
+ * D-0996 (Claude's starting weights): a quest's consumable drop: its rarity tier by P.items.dropWeights from Uncommon (tier 2) up,
+ * "Legendary and above" (tiers 8 to 12) sharing P.items.dropTop by the Inventory's tierWeight; then an entry of that tier.
+ */
+export function dropItem(r: RngState): Item {
+  const w = P.items.dropWeights, top = RARITY.map((_, i) => i).filter(i => i >= 8), topSum = top.reduce((a, i) => a + (P.inventory.tierWeight[i] ?? 0), 0);
+  const tiers = RARITY.map((_, i) => i).filter(i => i >= 2 && ENTRIES[i]!.length);
+  const t = weighted(r, tiers, i => (i < 8 ? w[i - 2] ?? 0 : (P.items.dropTop * (P.inventory.tierWeight[i] ?? 0)) / topSum));
+  return drawItem(r, t, t);
+}
+/** D-0996 (Claude's preliminary values): a consumable's value in WP by its rarity tier (P.inventory.valueWp x valueGrowth^tier). */
+export const itemValue = (it: Item): number => Math.round(P.inventory.valueWp * Math.pow(P.inventory.valueGrowth, itemTier(it)) * 10) / 10;
+/** D-0996: the rarity tier of a star (D-0970's words by star: 1★ Common .. 5★ Legendary, a half star at the "+" tier between). */
+export const starTier = (star: number): number => Math.max(0, Math.min(RARITY.length - 1, Math.round((star - 1) * 2)));
+export const starRarity = (star: number): string => RARITY[starTier(star)]!;
+export const starColor = (star: number): string => RARITY_COLOR[starTier(star)]!;
+
 /** D-0976 (Claude's, D-0994): the tiers rung k can pay: up to floor(capBase + capPerRung x k). */
 export const rungCap = (k: number): number => Math.min(RARITY.length - 1, Math.floor(P.inventory.capBase + P.inventory.capPerRung * k + 1e-9));
 /** D-0976: rung k's consumable, drawn from the rung's own stream (the game's seed and k): the next rung shows what it pays, and s.rng draws nothing. */

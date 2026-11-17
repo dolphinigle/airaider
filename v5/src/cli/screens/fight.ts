@@ -3,7 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (the one attack's hit, cooldown, type). Reads engine helpers only.
 
 import type { GameState, Merc, Quest } from '../../engine/types';
-import { estimateQuest, fightMerc, fighterView, gateChance, matchups, maxHp, nextFight, oddsText, power, restClear, shownSquad } from '../../engine/index';
+import { estimateQuest, fightMerc, fighterView, gateChance, matchups, maxHp, nextFight, oddsText, packOf, power, restClear, shownSquad } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -21,9 +21,11 @@ export const chipText = (s: GameState, m: Merc, q: Quest): string =>
 
 export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> = {
   board: s => s.quest.board.map((q, i) => {
-    const squad = shownSquad(s, q), e = estimateQuest(s, q, squad), gate = gateChance(s, q, squad);
+    // D-0993: the ring counts the pack (the plan's items on this quest), and the empty pack beside it
+    const squad = shownSquad(s, q), items = packOf(s, q), e = estimateQuest(s, q, squad, undefined, items), gate = gateChance(s, q, squad);
     const ends = gate < 1 ? ` · passes the checks that end it ${pct(gate)}` : '';
-    return `Odds Q${i + 1} (${squad.map(id => unitName(s, id)).join(', ') || 'nobody'}): ${e.note}${ends}; per fight ${e.fights.map(f => `${oddsText(f)} ${f.note}`).join(' · ')}`;
+    const empty = items && Object.keys(items).length ? ` (packed; ${pct(estimateQuest(s, q, squad).win)} with nothing packed)` : '';
+    return `Odds Q${i + 1} (${squad.map(id => unitName(s, id)).join(', ') || 'nobody'}): ${e.note}${empty}${ends}; per fight ${e.fights.map(f => `${oddsText(f)} ${f.note}`).join(' · ')}`;
   }),
   run: s => {
     const f = nextFight(s);

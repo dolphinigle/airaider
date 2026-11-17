@@ -16,7 +16,7 @@ import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
-import { bankRun, nextWeekQuest, startRun } from '../quest';
+import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
@@ -70,7 +70,7 @@ export function projectHome(s: GameState): HomeProjection {
   liftDims(projected, away);
   const ranEff: Record<string, number> = {};
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
-  const lines = runHomeWork(projected, away, ev), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
+  const lines = runHomeWork(projected, away, ev, away.length ? planUpkeep(s) : undefined), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
   forgeWeek(projected, lines, ev); // D-0802: the Forge's relic, its gold paid (the copy's own dice stream: nothing reaches s)
   combineWeek(projected, ev); // D-0968: the Warehouse's combine, its gold paid (its own dice stream)
   wardWeek(projected, away, lines, ev); // D-0857: the Warden's week on its captive (a conversion joins before the needs and wages)
@@ -286,7 +286,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305); no medicine in stock: no HP heals (D-0451)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
-  const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
+  const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
   const ev3 = ev.length, forgeLines = forgeWeek(s, work, ev); // 3c. D-0802: the Forge makes its relic from this week's work (its own dice stream)
   const forged = ev.slice(ev3).find((e): e is Extract<GameEvent, { t: 'forge' }> => e.t === 'forge');
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
@@ -579,7 +579,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages, treatment: r.treatment ?? 0,
-    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold } : null, // D-0600: gold, the rich quest's yardstick
+    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold, ...(run.items ? { items: Object.keys(run.items).length, right: run.right ?? 0 } : {}), ...(run.quest.elite ? { elite: run.quest.elite } : {}) } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
     ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + (s.contracts.taken.captive ?? 0) > 0 ? { contracts: { ...s.contracts.taken } } : {}),

@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft,
+  attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
@@ -32,7 +32,7 @@ function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; r
   const mat = t.kind === 'material';
   const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${ticketFrom(t)}, week ${t.week}`, ticketFlavor(t)];
   return (
-    <div className={`un-tk${rare ? ' rare' : ''}`} data-testid="shelf-ticket" data-kind={t.kind} data-rare={rare ? '1' : '0'}>
+    <div className={`un-tk rc-${starColor(t.star)}${rare ? ' rare' : ''}`} data-testid="shelf-ticket" data-kind={t.kind} data-rare={rare ? '1' : '0'}>
       <span className="un-no">#{no}</span>
       {rare && <span className="un-rare"><Badge kind="new" tip={['Rare find']} /></span>}
       <span className="un-kind" role="img" aria-label={pullKindName(t.kind)} {...tip(lines)}>{KIND_ICON[t.kind] ?? '❔'}</span>

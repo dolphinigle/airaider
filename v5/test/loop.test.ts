@@ -39,7 +39,7 @@ describe('loop.md checklist: the week', () => {
     let s = newGame({ seed: 3 }), guard = 0;
     while (s.week <= 20 && guard++ < 3000) {
       expect(['plan', 'run', 'reward', 'report']).toContain(s.phase);
-      if (s.phase === 'plan' && s.screen.name === 'board') expect(s.quest.board.map(q => q.difficulty).join(' ')).toMatch(/^easy medium( hard)?( nightmare)?$/); // D-0804
+      if (s.phase === 'plan' && s.screen.name === 'board') expect(s.quest.board.map(q => q.difficulty).join(' ')).toMatch(/^easy (easy|medium) (easy|medium|hard)( nightmare)?$/); // D-0804, D-0991: one easy card always, then the War Room's ladder
       const c = autoPick(s, choices(s));
       expect(c, `a choice on ${s.phase}/${s.screen.name} week ${s.week}`).toBeDefined();
       s = step(s, c!.cmd).state;

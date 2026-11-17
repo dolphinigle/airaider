@@ -97,7 +97,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters keep the thralls in line here. Their dread is Terror.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
     items: {
-      'Hauling wood': 'Hauling Wood', Rope: 'Rope Binds', 'Breaking stone': 'Breaking Stone', Meat: 'Raw Meat', Leather: 'Leather Straps', 'Iron tools': 'Iron Irons', 'Practice weapons': 'Practice Blades', Cages: 'Hanging Cages',
+      'Hauling wood': 'Hauling Wood', Rope: 'Rope Binds', 'Breaking stone': 'Breaking Stone', Meat: 'Raw Meat', Leather: 'Leather Straps', 'Iron tools': 'Iron Irons', Venom: 'Venom Needles', Cages: 'Hanging Cages',
       'Dark essence': 'Dark Rites', 'Steel tools': 'Steel Irons', Beasts: 'The Pit Beasts', 'Roast reward': 'Roast Reward',
     },
   },
@@ -130,7 +130,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Mine: {
     icon: '⛏️', role: 'Miners dig coal here, and later stone, iron ore and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
     steps: [s('Quarry', 'Open cuts in the hillside.'), s('Deep Mine', 'Timbered tunnels and a winch.'), s('Mountain Hold', 'Halls carved into the stone.')],
-    items: { Lamps: 'Miner Lamps', 'Iron Tools': 'Iron Picks', 'Steel Tools': 'Steel Picks' },
+    items: { Lamps: 'Miner Lamps', Blasting: 'Blasting Charges', 'Steel Tools': 'Steel Picks' }, // D-0993: Blasting (bombs) replaced Iron Tools
   },
   // ---------------------------------------------------------------- Production: Workshops
   Workshop: {
@@ -163,8 +163,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
   },
   Laboratory: {
-    icon: '⚡', role: 'Mages draw the element essences here: lightning first, then frost, fire and dark.', // D-0574: the one Magic building
+    icon: '⚡', role: 'Mages ink magic scrolls here, and later draw the element essences: lightning, frost, fire and dark.', // D-0574: the one Magic building; D-0992: magic scrolls first, tier 3
     build: 'Copper rods on the roof.', gold: 'Finer Coils', verb: 'makes',
+    items: { Reagents: 'Reagents', Spellbooks: 'Spellbooks', 'Focus Crystals': 'Focus Crystals' }, // D-0993
     steps: [s('Workbench', 'Wires, jars and burnt fingers.'), s('Spark Hall', 'The air smells of storms.'), s('Storm Engine', 'It hums all night.')],
   },
   // ---------------------------------------------------------------- Prestige
@@ -212,9 +213,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'War Room': {
     icon: '🗺️', gold: 'Better Maps', role: 'Plan quests here. Its work brings harder, richer quests.', build: 'A table and a map.',
     steps: [s('Map Room', 'Pins, string and tired scouts.'), s('Strategy Hall', 'A sand table of the whole region.'), s('High Command', 'Messengers come and go all day.')],
-    card: 'Richer quests', items: { 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Squads of three': 'Squads of Three', 'Nightmare quests': 'Nightmare Quests' },
-    // D-0804: the two upgrades that add cards to the board; D-0940: the one that opens quests for three
-    specials: { 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "adds a hard quest to every week's board", 'Squads of three': 'opens quests for a squad of three, once you have three fighters', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks: one try, a new one once a squad is sent' },
+    card: 'Richer quests', items: { 'Medium quests': 'Medium Quests', 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Squads of three': 'Squads of Three', 'Nightmare quests': 'Nightmare Quests' },
+    // D-0804, D-0991 (the Quest Rework's ladder): the upgrades that add cards to the board; D-0940: the one that opens quests for three
+    specials: { 'Medium quests': "turns one of the week's easy quests into a medium one (two at tier 2)", 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "turns a medium quest into the week's hard quest", 'Squads of three': 'opens medium and harder quests for a squad of three, once you have three fighters', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks: one try, a new one once a squad is sent' },
   },
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
@@ -245,6 +246,17 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Storehouse', 'Racks, crates and a lock.'), s('Depot', 'Clerks count every barrel.'), s('Guild Warehouse', 'Sealed vaults and sworn keepers.')],
     card: 'Slows decay · opens the Inventory', items: { Combinator: 'Combinator', 'Guild Vaults': 'Guild Vaults' },
     specials: { Combinator: 'two loose relics become one new relic as the week ends, for gold', 'Guild Vaults': 'stock and gold decay slower: the Warehouse counts 10% more a level (up to 8 levels)' }, // D-0968
+  },
+  Arsenal: { // D-0978, D-0991: the staffless building of the battle items
+    icon: '🛡️', gold: 'Oiled Racks', role: 'Unlocks the battle items your mercs pack for medium and harder quests.', build: 'A rack of kit by the gate.',
+    steps: [s('Kit Room', 'Bandages, maps and a whetstone on a peg.'), s('Quartermastery', 'Bombs in sand, scrolls in tubes.'), s('Grand Arsenal', 'Something for every horror out there.')],
+    card: 'Battle items for quests',
+    specials: {
+      Bandages: 'unlocks Bandages (honey): more healing after each fight', Whetstone: 'unlocks the Whetstone (sand): more damage all quest', 'Padded jack': 'unlocks the Padded jack (wool): more max HP all quest',
+      Map: 'unlocks the Map (parchment): better odds on a check', 'Healing draught': 'unlocks the Healing draught (potion): a heal when hurt', 'Smelling salts': 'unlocks Smelling salts (salt): stand up once with no injury',
+      Bombs: 'unlocks the five Bombs (bombs), for Ranged mercs', Scrolls: 'unlocks Scroll: Explosion and Scroll: Arcana (magic scrolls), for Magic mercs', Coatings: 'unlocks Coating: Venom, Paralysis (poison) and Barbs (iron), for Melee mercs', Charms: 'unlocks the three Charms (belts and clasps), for Spirit mercs',
+      'Turn undead scroll': 'unlocks the Turn undead scroll against Undying (Magic)', 'Coating: Corrosive': 'unlocks Coating: Corrosive against Ironclad (Melee)', 'Chilling incense': 'unlocks Chilling incense against Frenzied (Spirit)', 'Blinding smoke': 'unlocks Blinding smoke against Herculean (Ranged)',
+    },
   },
   'Contracts Office': {
     icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',

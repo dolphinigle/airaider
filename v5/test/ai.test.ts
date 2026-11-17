@@ -57,7 +57,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('a new game asks for every starter and every board quest; one request per artifact', () => {
     const s = newGame({ seed: 4 }), kinds = aiRequests(s).map(r => r.kind);
     expect(kinds.filter(k => k === 'recruit').length).toBe(3);
-    expect(kinds.filter(k => k === 'quest').length).toBe(2); // D-0804: easy and medium as built
+    expect(kinds.filter(k => k === 'quest').length).toBe(3); // D-0991: three easy cards as built
     expect(new Set(aiRequests(s).map(r => r.id)).size).toBe(aiRequests(s).length);
     for (const q of s.quest.board) expect(q.deal?.mods.length).toBeGreaterThan(0);
     for (const m of s.roster.mercs) expect(m.deal).toBeTruthy();

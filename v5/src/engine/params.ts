@@ -218,10 +218,10 @@ export const P = {
         wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
         "Hunter's Lodge:hides": 3, fish: 4, mushrooms: 3,                               // Hunter's Lodge (D-0871: mushrooms, tier 2, as the Lodge's hides; the builder's, the balancer's to move)
         'iron ore': 4, gems: 8,                                                         // Mine
-        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
+        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5, bombs: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
         leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor (D-0888: gloves as belts and clasps)
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
-        soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, fragrance: 8, medicines: 9, // Alchemy Lab (D-0885: fragrance as the potion, its shape)
+        soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, fragrance: 8, medicines: 9, poison: 6, // Alchemy Lab (D-0885: fragrance as the potion, its shape; D-0989: poison the builder's, as spirits + 1)
         bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, roast: 8, feast: 10, // Kitchen (D-0895: roast as sweets)
         'strong fertilizer': 7,                                                         // Laboratory
       } as Record<string, number>,
@@ -237,7 +237,8 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Smithy: 3, Shrine: 4, Laboratory: 4, Forge: 3, Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+      Smithy: 3, Shrine: 4, Laboratory: 3, Forge: 3, // D-0992: the Laboratory comes at tier 3 (was 4)
+      Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
@@ -554,7 +555,9 @@ export const P = {
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
-    budgetDifficulty: { easy: 2.5, medium: 4.5, hard: 7.5, nightmare: 11 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
+    // E-0370 (D-0991, the artifact section 8: "the pay rises to cover the pack"): medium 4.5 -> 5, hard 7.5 -> 9.3, nightmare 11 -> 15, each the old pay x (1 + P.items.share x
+    // the right items it asks: 1 / 2 / 3), so a packed quest nets what it paid before; easy unchanged (it carries nothing, D-0984)
+    budgetDifficulty: { easy: 2.5, medium: 5, hard: 9.3, nightmare: 15 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
     budgetLevelCap: 15,
     budgetPerLevel: 0.035,   // E-0368 (balance.md s5 off-budget 3: medium pay 4.1 spines at Lv 1, 8.7 at Lv 14; idle gold after week 120 43-70%): 0.05 -> 0.035, toward a flat multiple; E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.4,      // B2 (D-0477, BT-009, P8; E-0136, E-0138, E-0139): was 0.15; a War Room star is a richer quest (quests.md "Board quality"): a 2★ quest pays about 2x a 1★ late, so the War Room's tiers are a wanted gold sink
@@ -595,7 +598,9 @@ export const P = {
     // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
     // E-0368 (D-0917): hard 2.8 -> 3.2, nightmare 3.3 -> 3.5: with the flat Morale price the squads level faster and hard's shown odds in
     // weeks 41-80 read 79-83% at 3.0 (window 50-62%), nightmare 51-58% (aim 27-42% to week 120); 0.1 is about 10 points of a plain squad's odds (E-0220)
-    enemyBudget: { easy: 1.9, medium: 2.3, hard: 3.2, nightmare: 3.5 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    // E-0370 (the quest rework, D-0991): medium 2.3 -> 3.0 and hard 3.2 -> 3.4, so the right pack is what carries a squad (packed odds medium 83%,
+    // hard about 59% on the calibration states; empty 72% / 47%); nightmare 3.5 -> 3.0 (its elite mod is the threat now: empty 15%, packed 35%)
+    enemyBudget: { easy: 1.9, medium: 3.0, hard: 3.4, nightmare: 3.0 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
@@ -872,6 +877,40 @@ innRows: [
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
+    // D-0996 (Claude's preliminary values, the balancer's to refine): a consumable's value in WP by its rarity tier, valueWp x valueGrowth^tier
+    // (Common 4, Uncommon 12, Rare 38, Epic 115, Legendary 352 WP): the quest budget's own unit, so drops can be priced into rewards
+    valueWp: 4, valueGrowth: 1.75,
+  },
+
+  // ------------------------------------------------------------ battle items and the Arsenal (D-0977 to D-0993; the Quest Rework artifact)
+  // Every number a starting value for the balancer (D-0993 item 6). Effects in fight/sim.ts and quest/run.ts; the list in data/battleItems.ts.
+  items: {
+    building: 'Arsenal',     // D-0978: the staffless building that unlocks them
+    tierStep: 0.1,           // D-0978 ("formula is same with effectiveness of warhoues"): E = 1 + this a tier step; every item's goods x 1/E
+    // D-0991 (Claude's proposal, the artifact section 4): an item's upkeep is this share of the quest's pay (its budget) in its good's
+    // value (units = share x pay / the good's unit value in gold), x 1/E; a two-good item splits it half and half
+    share: 0.12,
+    easySlots: false,        // D-0991 (Claude's proposal, the artifact section 11): an easy quest has no item slots
+    bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
+    whetstone: 0.25,         // D-0983: +25% damage all quest
+    jack: 0.25,              // D-0983: +25% max HP all quest
+    map: 0.3,                // D-0982: +30% on a check it takes (added to the odds, clamped as checks are)
+    draughtBelow: 0.5, draughtHeal: 0.5, // D-0982: once a quest, below 50% HP, heals 50% of max HP
+    saltsHp: 0.3,            // the artifact: once a quest, at 0 HP it stands up at 30% HP and takes no injury
+    // D-0983: a Bomb or a Scroll adds about 20% to its carrier's damage. Each fires every `cd` s (its first at cd x P.fight.opening);
+    // a hit = share x the carrier's damage a second on one target (hit / cooldown) x cd. Bombs and Explosion hit every foe (perFoe each,
+    // so a swarm pays most: Ranged single-target at 3 foes about +24%); Arcana hits the strongest foe (the boss) for `arcana`
+    itemCd: 6, bombPerFoe: 0.08, explosionPerFoe: 0.2, arcana: 0.6,
+    coating: 0.3,            // D-0983: +30% damage against the fitting foes (the quest has the mod); the foe it hits loses the mechanic for the fight
+    charm: 0.2,              // D-0983 (Claude's x, the artifact): +20% damage to the squad's mercs of the charm's class
+    // D-0982: the elite mods, [full, softened]: Undying rises at this share of max HP; Ironclad takes this share less damage; Frenzied
+    // attacks this many times as fast; Herculean hits this many times as hard
+    elite: { Undying: [1, 0.3], Ironclad: [0.6, 0.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,
+    // D-0996 (Claude's): a hard quest drops a consumable this often, a nightmare this often (on a win, on top of the pay)
+    consumableDrop: { hard: 0.25, nightmare: 0.5 } as Record<string, number>,
+    // D-0996 (Claude's, the record's starting weights): a drop's rarity tier weights, Uncommon (2) to Epic+ (7); "Legendary and above"
+    // (tiers 8 to 12) share the last weight by the Inventory's tierWeight
+    dropWeights: [60, 15, 13, 6, 4, 1.5] as number[], dropTop: 0.5,
   },
 
   // ------------------------------------------------------------ AI (stage 6)

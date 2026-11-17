@@ -104,7 +104,7 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     c.skills.Cooking ??= { star: 1, level: 4, xp: 0 }; c.skills.Cooking.level = 4; c.skills.Athletics!.level = 4;
     const cook = c.skills.Cooking.xp;
     weeklyXp(s, [], true, []);
-    expect(c.xp).toBe(Math.round(P.roster.questXp.medium! * (1 + P.roster.questXpPerLevel * (q.level - 1))));
+    expect(c.xp).toBe(Math.round(P.roster.questXp[q.difficulty]! * (1 + P.roster.questXpPerLevel * (q.level - 1))));
     expect(c.skills.Athletics!.xp).toBe(P.roster.skillXpCheck);
     expect(c.skills.Cooking.xp - cook).toBe(P.roster.skillXpFight); // D-0561 item 11: a no-skill merc's best skill, trained at the fight's rate
   });

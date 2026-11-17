@@ -2,6 +2,8 @@
 // Rules: docs/design/quests.md; fights: combat.md.
 
 import type { BattleMod, DamageType, Family, SkillName } from '../data/content';
+import type { EliteMod } from '../data/battleItems';
+import type { Item } from './inventory';
 import type { Star, Ticket } from './roster';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
@@ -44,6 +46,8 @@ export interface Quest {
   foeMult?: number;        // foes' HP and damage factor (Foul Weather 1.25, Blood Moon 1.4, Hero's Welcome 0.85)
   foeExtra?: number;       // extra foes in every fight (Blood Moon 1), at the same strength each
   goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
+  elite?: EliteMod;        // D-0982: a nightmare quest's one elite mod (softened by its T4 item, never removed)
+  itemDrop?: Item;         // D-0996: a hard or nightmare quest's consumable, banked on a win (on top of the pay)
 }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
@@ -90,7 +94,10 @@ export interface Foreseen {
 }
 
 /** The week's pick: the quest and its squad in order (front first). quest null = no quest (skip). */
-export interface Plan { quest: string | null; squad: string[] }
+export interface Plan {
+  quest: string | null; squad: string[];
+  items?: Record<string, string>; // D-0993: the battle item each merc packs (merc id -> data/battleItems id); absent or none: an empty slot
+}
 
 export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed'; // 'retreat': a fight ran past the hard stop and the squad pulled back (D-0561 item 6; D-0730: never the player's)
 
@@ -106,7 +113,7 @@ export interface Run {
   squad: string[];         // ids in order; the front is the first living one (D-0296)
   at: number;              // next node index
   hp: Record<string, number>; // HP carries between fights (D-0293); a downed merc comes back at 1 (D-0305)
-  banked: { gold: number; goods: Record<string, number>; tickets: Ticket[] };
+  banked: { gold: number; goods: Record<string, number>; tickets: Ticket[]; items?: Item[] }; // items: D-0996, a consumable won
   fightsWon: number;
   injuries: Record<string, string[]>; // injuries taken this run, by merc
   deaths: string[];
@@ -119,6 +126,11 @@ export interface Run {
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
+  items?: Record<string, string>; // D-0977, D-0993: the battle items packed at departure (merc id -> item id), their upkeep paid that week
+  upkeep?: Record<string, number>; // the goods those items took (good -> units), drawn as the week resolves
+  spent?: Record<string, boolean>; // a once-a-quest item (Healing draught, Smelling salts) used up, by merc
+  soft?: boolean;          // D-0990: the squad packed the elite mod's softener: it is softened for the whole squad all quest
+  right?: number;          // how many packed items answer a trait of the card at departure (the bench's with/without right items)
 }
 
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
@@ -145,6 +157,7 @@ export interface QuestState {
   market: Ware[];          // the week's stall (~7 wares, D-0320)
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
+  lastItems?: Record<string, string>; // the artifact section 3: each merc's last packed item, picked again while the goods last
 }
 
 // ------------------------------------------------------------ commands (engine/quest)
@@ -152,6 +165,7 @@ export interface QuestState {
 export type QuestCommand =
   | { t: 'selectQuest'; quest: string }                         // board: pick a card (then the squad)
   | { t: 'squad'; unit: string; op: 'add' | 'remove' | 'up' }   // squad picker, in order
+  | { t: 'packItem'; unit: string; item: string | null }        // D-0993: a squad merc's battle item (null: the empty slot)
   | { t: 'fillSquad' }
   | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid

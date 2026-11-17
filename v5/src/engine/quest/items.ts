@@ -1,0 +1,179 @@
+// engine/quest/items: battle items on the quest screen (D-0977, D-0978, D-0979, D-0990, D-0991, D-0993; the Quest Rework artifact).
+// The Arsenal (a staffless building) unlocks them by its upgrades; on a medium or harder quest each merc going may pack one item
+// it can carry. Battle items are not goods (D-0993): a packed item's upkeep, a share of the quest's pay in its goods, x 1/E of the
+// Arsenal, comes out of the week's stock as the week resolves (base runHomeWork's first draw), and an item the stock cannot
+// cover cannot be picked. Pure reads plus the packItem command; the fight effects are fight/sim.ts and quest/run.ts.
+
+import { P } from '../params';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, typeLabel, type BattleItemDef } from '../data';
+import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
+import { err, findMerc } from '../util';
+import { attackOf } from '../roster';
+import { activeNodes, activeTier, goodValue } from '../base';
+import { madeAt } from '../stock';
+
+const EPS = 1e-9;
+
+/** The Arsenal stands. */
+export const arsenalOpen = (s: GameState): boolean => !!s.base.buildings[P.items.building];
+/** D-0978: the Arsenal's effectiveness E: 1 + P.items.tierStep a tier step (a dark step counts as not reached); 1 without one. */
+export function arsenalE(s: GameState): number {
+  const b = s.base.buildings[P.items.building];
+  return b ? 1 + P.items.tierStep * (activeTier(activeNodes(s, b)) - 1) : 1;
+}
+/** The Arsenal upgrades bought (their special labels): each unlocks its item or group. */
+function unlockedLabels(s: GameState): Set<string> {
+  const b = s.base.buildings[P.items.building];
+  if (!b) return new Set();
+  const act = activeNodes(s, b);
+  return new Set(Object.keys(act).filter(id => (act[id] ?? 0) > 0 && id.startsWith('special:')).map(id => id.slice('special:'.length)));
+}
+/** D-0978: the battle items the Arsenal has unlocked, in catalogue order. */
+export const unlockedItems = (s: GameState): BattleItemDef[] => { const on = unlockedLabels(s); return BATTLE_ITEMS.filter(x => on.has(x.unlock)); };
+/** D-0991 (Claude's proposal): an easy quest has no item slots. */
+export const itemSlots = (q: Pick<Quest, 'difficulty'>): boolean => q.difficulty !== 'easy' || P.items.easySlots;
+/** The class a merc carries for (its fighting class); a merc with no combat skill carries anyone-items only (the artifact). */
+export const carryClass = (m: Merc): string | null => (m.battle.length ? attackOf(m)?.skill ?? null : null);
+export const canCarry = (m: Merc, d: BattleItemDef): boolean => d.who === 'any' || carryClass(m) === d.who;
+
+/** A good's unit value in gold (D-0302: the WP to make it, at the peg). */
+const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
+const up1 = (x: number): number => Math.ceil(x * 10 - EPS) / 10; // stock is decimal (D-0301); a cost rounds up to a tenth
+
+/**
+ * D-0991 (Claude's proposal, the artifact section 4): an item's upkeep on this quest, good -> units: P.items.share x the quest's pay
+ * (its value budget) in its good's value, a two-good T4 item half in each (D-0982 item 5), x 1/E of the Arsenal (D-0978).
+ */
+export function itemCost(s: GameState, q: Pick<Quest, 'budget'>, d: BattleItemDef): Record<string, number> {
+  const e = arsenalE(s), each = (P.items.share * q.budget) / d.goods.length;
+  return Object.fromEntries(d.goods.map(g => [g, Math.max(0.1, up1(each / unitGold(g) / e))]));
+}
+/** The goods a pack takes, summed (good -> units). */
+export function packCost(s: GameState, q: Quest, items: Record<string, string> | undefined): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const id of Object.values(items ?? {})) { const d = BATTLE_ITEM[id]; if (d) for (const [g, n] of Object.entries(itemCost(s, q, d))) out[g] = up1((out[g] ?? 0) + n); }
+  return out;
+}
+/** The plan's pack and its upkeep while its squad is full (the projection's draw); null with no quest planned. */
+export function planUpkeep(s: GameState): Record<string, number> | undefined {
+  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
+  return q && plan.squad.length === q.size && plan.items && Object.keys(plan.items).length ? packCost(s, q, plan.items) : undefined;
+}
+export const packText = (c: Record<string, number>): string => Object.entries(c).map(([g, n]) => `${n} ${g}`).join(' + ');
+
+/**
+ * Can `unit` pack `d` on the planned quest? D-0993: unlocked, a slot (not easy), its class, and the stock covering its upkeep with
+ * the rest of the pack's (the other mercs' items) taken first. `why` says what stops it (greyed in both UIs).
+ */
+export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, items = s.quest.plan.items ?? {}): { ok: boolean; why: string; cost: Record<string, number> } {
+  const cost = itemCost(s, q, d), m = findMerc(s, unit);
+  if (!itemSlots(q)) return { ok: false, why: 'easy quests carry no items', cost };
+  if (!unlockedItems(s).includes(d)) return { ok: false, why: arsenalOpen(s) ? `unlock it at the Arsenal (${d.unlock})` : 'build the Arsenal', cost };
+  if (!m || !canCarry(m, d)) return { ok: false, why: `${d.who} mercs only`, cost };
+  const others = packCost(s, q, Object.fromEntries(Object.entries(items).filter(([u]) => u !== unit)));
+  const short = Object.entries(cost).filter(([g, n]) => (s.stock[g] ?? 0) - (others[g] ?? 0) < n - EPS);
+  if (short.length) return { ok: false, why: short.map(([g, n]) => `needs ${n} ${g}, you have ${Math.round(Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) * 10) / 10}${madeAt(g) ? ` (from ${madeAt(g)})` : ''}`).join('; '), cost };
+  return { ok: true, why: '', cost };
+}
+
+/**
+ * The artifact section 5 ("the right item"): the card's traits an item answers, as chips both UIs show (D-0467: data, not text).
+ * The family's Weak (a matching Bomb), the battle mods (Swarm, Single target, Evasive, Regenerating, Thorns), a long quest, a risky
+ * check, a merc on its last injury, a squad with mercs of a Charm's class, and the nightmare's elite mod.
+ */
+export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string): string[] {
+  const out: string[] = [], has = (m: string): boolean => (q.mods as string[]).includes(m);
+  const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.fail.kind === 'fail');
+  switch (d.effect) {
+    case 'bomb': if (q.weak === d.type) out.push(`Weak: ${typeLabel(d.type)}`); if (has('Swarm')) out.push('Swarm'); break;
+    case 'explosion': if (has('Swarm')) out.push('Swarm'); break;
+    case 'arcana': case 'whetstone': if (has('Single target')) out.push('Single target'); break;
+    case 'coating': if (has(d.mod!)) out.push(d.mod!); break;
+    case 'bandages': case 'jack': if (fights >= 3) out.push('long quest'); break;
+    case 'draught': if (fights >= 3) out.push('long quest'); if (has('Single target')) out.push('Single target'); break;
+    case 'map': if (gate) out.push('risky check'); break;
+    case 'salts': { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) out.push('next injury kills'); break; }
+    case 'charm': if (s.quest.plan.squad.some(id => id !== unit && findMerc(s, id) && carryClass(findMerc(s, id)!) === d.charm)) out.push(`${d.charm} squadmates`); break;
+    case 'soften': if (q.elite === d.elite) out.push(q.elite!); break;
+  }
+  return out;
+}
+
+/** One row of a merc's item picker (both UIs): every item the Arsenal unlocked that it could carry, pickable or greyed with why. */
+export interface ItemOption { id: string; k: number; name: string; tier: number; who: string; text: string; cost: Record<string, number>; costText: string; ok: boolean; why: string; answers: string[]; picked: boolean }
+export function itemOptions(s: GameState, unit: string): ItemOption[] {
+  const q = s.quest.board.find(x => x.id === s.quest.plan.quest), m = findMerc(s, unit);
+  if (!q || !m || !itemSlots(q)) return [];
+  const picked = s.quest.plan.items?.[unit];
+  return unlockedItems(s).filter(d => canCarry(m, d)).map(d => {
+    const p = canPack(s, q, unit, d);
+    return { id: d.id, k: BATTLE_ITEMS.indexOf(d) + 1, name: d.name, tier: d.tier, who: d.who, text: d.text, cost: p.cost, costText: packText(p.cost), ok: p.ok || picked === d.id, why: picked === d.id ? '' : p.why, answers: answers(s, q, d, unit), picked: picked === d.id };
+  });
+}
+
+/** D-0982: the quest card's elite mod line (red on the card): the mod, what it does, its softener and the class that carries it. */
+export function eliteLine(q: Pick<Quest, 'elite'>): { mod: string; text: string; softener: string; who: string } | null {
+  if (!q.elite) return null;
+  const d = BATTLE_ITEMS.find(x => x.elite === q.elite)!;
+  return { mod: q.elite, text: ELITE_TEXT[q.elite], softener: d.name, who: d.who };
+}
+
+/** The plan's items, kept to the squad and what still packs (a merc left, a good ran out): what departs (startRun). */
+export function packAtDeparture(s: GameState, q: Quest, ev: GameEvent[]): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const id of s.quest.plan.squad) {
+    const item = s.quest.plan.items?.[id], d = item ? BATTLE_ITEM[item] : undefined;
+    if (!d) continue;
+    if (canPack(s, q, id, d, out).ok) out[id] = item!;
+    else ev.push({ t: 'info', text: `${findMerc(s, id)?.name ?? id} leaves the ${d.name} home: ${canPack(s, q, id, d, out).why}.` });
+  }
+  return out;
+}
+
+/** The picks the choices list on the board: a squad merc's pickable items (it<roster n>k<item k>) and its clear (it<n>x). */
+export function itemChoices(s: GameState, q: Quest): Choice[] {
+  const out: Choice[] = [];
+  if (!itemSlots(q)) return out;
+  const items = s.quest.plan.items ?? {};
+  for (const id of s.quest.plan.squad) {
+    const m = findMerc(s, id), n = s.roster.mercs.findIndex(x => x.id === id) + 1;
+    if (!m) continue;
+    for (const d of unlockedItems(s)) {
+      if (items[id] === d.id || !canCarry(m, d)) continue;
+      const p = canPack(s, q, id, d);
+      if (p.ok) out.push({ id: `it${n}k${BATTLE_ITEMS.indexOf(d) + 1}`, label: `${m.name} packs ${d.name} (${packText(p.cost)}): ${d.text}`, group: 'items', cmd: { t: 'packItem', unit: id, item: d.id }, preview: { cost: p.cost } });
+    }
+    if (items[id]) out.push({ id: `it${n}x`, label: `${m.name} packs nothing (leave the ${BATTLE_ITEM[items[id]!]?.name ?? 'item'} home)`, group: 'items', cmd: { t: 'packItem', unit: id, item: null } });
+  }
+  return out;
+}
+
+/** The packItem command (already checked against the choices). */
+export function applyPack(s: GameState, unit: string, item: string | null, ev: GameEvent[]): void {
+  const plan = s.quest.plan, items = { ...(plan.items ?? {}) };
+  if (item == null) delete items[unit];
+  else {
+    const q = s.quest.board.find(x => x.id === plan.quest), d = BATTLE_ITEM[item];
+    if (!q || !d || !canPack(s, q, unit, d).ok) return err(ev, 'That item cannot be packed.');
+    items[unit] = item;
+  }
+  plan.items = items;
+}
+
+/** The artifact section 3: a merc added to the squad picks its last item again while it still packs. */
+export function repack(s: GameState, unit: string): void {
+  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest), last = s.quest.lastItems?.[unit], d = last ? BATTLE_ITEM[last] : undefined;
+  if (q && d && canPack(s, q, unit, d).ok) plan.items = { ...(plan.items ?? {}), [unit]: last! };
+}
+/** Keep the plan's items to its squad and quest (a merc removed, an easy quest picked). */
+export function trimPack(s: GameState): void {
+  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
+  if (!plan.items) return;
+  if (!q || !itemSlots(q)) { delete plan.items; return; }
+  plan.items = Object.fromEntries(Object.entries(plan.items).filter(([u]) => plan.squad.includes(u)));
+}
+
+/** For the text UI and bench lines: "Kael: Fire Bomb (11 bombs)". */
+export function packLines(s: GameState, q: Quest, items: Record<string, string> | undefined): string[] {
+  return Object.entries(items ?? {}).map(([u, i]) => `${findMerc(s, u)?.name ?? u}: ${BATTLE_ITEM[i]?.name ?? i} (${packText(itemCost(s, q, BATTLE_ITEM[i]!))})`);
+}

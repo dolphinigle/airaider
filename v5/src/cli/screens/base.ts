@@ -2,7 +2,7 @@
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
-import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS } from '../../engine/data';
+import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
@@ -17,7 +17,7 @@ import { PORTIONS_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel } f
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
-import { inventoryLine } from '../../engine/index';
+import { inventoryLine, arsenalE, unlockedItems } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
@@ -141,6 +141,18 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   return out;
 }
 
+/** D-0978: the Arsenal card's own lines: its effectiveness on the items' goods, the items unlocked, and what the next upgrades unlock. */
+function arsenalLines(s: GameState): string[] {
+  const e = arsenalE(s), on = unlockedItems(s), rest = BATTLE_ITEMS.filter(d => !on.includes(d));
+  const groups = [...new Set(rest.map(d => `${d.unlock} (tier ${d.tier})`))];
+  return [
+    `  Effectiveness ${pct(e)}: every packed battle item takes × 1/${Math.round(e * 100) / 100} of its goods (each tier step +${pct(P.items.tierStep)})`,
+    `  Unlocked: ${on.length ? on.map(d => `${d.name} (${d.who === 'any' ? 'anyone' : d.who}; ${d.goods.join(' + ')})`).join(', ') : 'nothing yet'}`,
+    ...(groups.length ? [`  Still to unlock (Research, gold and goods, no Prestige): ${groups.join(', ')}`] : []),
+    '  Pack items on the quest board (medium and harder quests): one a merc, its goods taken from this week\'s stock.',
+  ];
+}
+
 const BUILDING: Render = s => {
   const b = s.base.buildings[s.screen.id ?? ''], def = BUILDINGS[s.screen.id ?? ''];
   if (!b || !def) return [`${s.screen.id}: not built`];
@@ -149,7 +161,8 @@ const BUILDING: Render = s => {
   const out = [
     `${b.name} (${def.category}) ${pips(b.tier)}${tier < b.tier ? ` (runs at ${pips(tier)})` : ''}${b.eff < 1 ? ` · efficiency ${pct(b.eff)}` : ''}${k.workText ? ` · ${k.workText} this week (${r1(s.base.output[b.name] ?? 0)} last week)` : ''}`,
     ...(note ? [`  ${note}`] : []),
-    ...warehouseLines(s), // D-0968: the Warehouse's decay and combinator
+    ...(b.name === P.inventory.building ? warehouseLines(s) : []), // D-0968: the Warehouse's decay and combinator
+    ...(b.name === P.items.building ? arsenalLines(s) : []), // D-0978: the Arsenal's effectiveness and its items
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
     ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
     ...(workDoes(s, b.name) ?? []).map(l => `  ${l}`), // what a service building's work buys (the Inn, the Market)

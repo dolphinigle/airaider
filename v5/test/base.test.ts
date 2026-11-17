@@ -78,7 +78,7 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
   it('B1: all 39 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(38); // D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+    expect(LEDGER.buildings).toHaveLength(39); // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 3, 'thrall']); // D-0866
@@ -87,7 +87,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(job('Infirmary', 1).kind).toBe('patient');
     expect([job('Laboratory').name, job('Laboratory').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
-    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['frost essence', 'fire essence', 'dark essence', 'strong fertilizer']);
+    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer']); // D-0992: magic scrolls first, every essence a tier-4 recipe
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
     for (const b of ['War Room', 'Dormitory', 'Captive Quarters']) expect(JOBS[b]).toEqual([]);
     expect(JOBS["Captives' Yard"]!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive

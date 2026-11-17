@@ -3,6 +3,7 @@
 
 import type { BattleMod, BattleSkill, DamageType, SkillName } from '../data/content';
 import type { AbilityMod } from './roster';
+import type { EliteMod } from '../data/battleItems';
 
 /**
  * A merc as the fight sees it (D-0556, D-0561): one attack on one timer, everything precomputed from the merc (level, attribute
@@ -26,6 +27,8 @@ export interface FightMerc {
   dodge: number;           // 0..1 from mods and traits (base 0)
   damageTaken: number;     // multiplier from the class's Tough, the move and the Guarded mod (1 = none)
   crit: number;            // crit chance
+  item?: string;           // D-0977: the battle item it carries (data/battleItems id); its hit, max HP and charm already counted in
+  spent?: boolean;         // its once-a-quest item (draught, salts) was used in an earlier fight
 }
 
 export interface Foe { id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean }
@@ -40,6 +43,8 @@ export interface FightInput {
   resist: DamageType | null;
   immune: boolean;
   boss?: boolean;          // a boss fight: the clock starts later (D-0561 item 6)
+  elite?: EliteMod;        // D-0982: the nightmare's elite mod
+  soft?: boolean;          // D-0990: softened by the squad's T4 item
 }
 
 export type FightOutcome = 'win' | 'wipe' | 'stall';
@@ -52,7 +57,7 @@ export interface FightResult {
   won: boolean;
   seconds: number;
   events: FightEvent[];    // every action as one event (D-0315, D-0561 item 14); none with quiet
-  mercs: (FightStat & { hp: number; downed: boolean })[]; // after the fight; downed = reached 0 HP (the quest adds the injury)
+  mercs: (FightStat & { hp: number; downed: boolean; spent?: boolean })[]; // after the fight; downed = reached 0 HP (the quest adds the injury); spent: its once-a-quest item fired this fight
   skillUse: Record<string, string[]>; // the skill each merc fought with, by merc id
 }
 
@@ -98,7 +103,7 @@ export type FightEvent =
   | { t: 'fightStart'; at: number; units: FightUnit[]; clockAt: number; text: string }
   // one action: `unit` attacked (a counter: struck back when hit) with `move`; `next` its attack bar's new ready time; `tags` the
   // action's own rules ('all', 'two', 'weakest', 'rage', a mod); text: the one log line (D-0556 item 8: a reason tag when a rule fired)
-  | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
+  | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter' | 'item'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
   // a heal outside an action: a Regenerating foe's (once a second), or D-0324's patch-up after a won fight (quest/run.ts)
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }

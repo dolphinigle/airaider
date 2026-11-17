@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { P, endWeekSummary, newGame, step, worldView } from '../src/engine';
 import type { Command, GameState } from '../src/engine/types';
 import { makeBoard } from '../src/engine/quest';
+import { openMedium } from './unlock-helpers';
 
 const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
 const skip = (s: GameState): GameState => go(s, { t: 'skipQuest' }, { t: 'endWeek' });
@@ -12,7 +13,7 @@ const world = (q: GameState['quest']['board'][number]): number => q.level - (P.q
 
 describe('D-0750: skipping the quest eases the threat', () => {
   it('counts the weeks in a row with no quest sent; the prepared board is one level lower a week, back at full threat once a quest is sent', () => {
-    let s = newGame({ seed: 9 });
+    let s = openMedium(newGame({ seed: 9 }));
     s.quest.skipped = 0;
     for (const m of s.roster.mercs) m.level = 5; // a world above Lv 1, so there is room to ease
     s = skip(s);
@@ -32,14 +33,14 @@ describe('D-0750: skipping the quest eases the threat', () => {
   });
 
   it('never below Lv 1', () => {
-    const s = newGame({ seed: 9 });
+    const s = openMedium(newGame({ seed: 9 }));
     s.quest.skipped = 50;
     const b = makeBoard(s);
     expect(med(b).level).toBe(Math.max(1, 1 + (P.quest.levelOffset.medium ?? 0)));
   });
 
   it('the End week summary says it when no quest is sent, and not when one is', () => {
-    const s = newGame({ seed: 9 });
+    const s = openMedium(newGame({ seed: 9 }));
     expect(endWeekSummary(s).easeTo).toBeGreaterThanOrEqual(1);
     const sent = go(s, { t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' });
     expect(endWeekSummary(sent).easeTo).toBeNull();

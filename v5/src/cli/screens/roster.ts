@@ -6,7 +6,7 @@ import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, handling, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, equipOpensAt, forgeStep, ticketFrom, relicSlotState,
+  healFeeText, equipOpensAt, forgeStep, ticketFrom, relicSlotState, starRarity,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -130,7 +130,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
     // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a Material's is inherent
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} (${starRarity(t.star)}) · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
     if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
     const step = ro.tickets.some(t => t.kind === 'material') ? forgeStep(s) : null; // D-0798 item 4: the Material's next step
     if (step) out.push(`  ${step.go === 'unknowns' ? 'A Material Unknown waits: identify it (its rv choice below), then forge it at the Smithy (from the base: forge).' : `${step.text} (${step.cli})`}`);

@@ -160,3 +160,8 @@
 .bs-seekbtns { margin-left: auto; display: inline-flex; gap: var(--s1); }
 /* the Patient picker: the injury and its treatment fee, written before the pick */
 .jb-pinj { flex-basis: 100%; font: 600 var(--t-sm) var(--body); color: var(--ink); }
+/* D-0978: the Arsenal's unlocked items */
+.ar-panel { padding: var(--s3); }
+.ar-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); gap: var(--s2); margin: var(--s1) 0; }
+.ar-item { display: grid; gap: 2px; padding: var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); color: var(--ink); font-size: var(--t-sm); }
+.ar-who { font-weight: 600; } .ar-goods { display: inline-flex; align-items: center; gap: 4px; }

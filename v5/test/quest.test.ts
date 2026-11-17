@@ -42,10 +42,10 @@ function withRun(s: GameState, quest: Quest, squad: string[]): GameState {
 const levelUp = (s: GameState, level: number): void => { for (const m of s.roster.mercs) { m.level = level; for (const k of Object.values(m.skills)) if (k) k.level = level; m.moraleLevel = level; } };
 
 describe('the board (quests.md "The board")', () => {
-  it('1. offers easy and medium quests (D-0804: the hard with the War Room\'s Hard quests upgrade), rerolled every week', () => {
+  it('1. offers three easy quests as built (D-0991: the medium and the hard with the War Room\'s upgrades), rerolled every week', () => {
     let s = newGame({ seed: 4 });
     const first = s.quest.board.map(q => q.id);
-    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium']);
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'easy', 'easy']);
     s = doId(doId(openHard(s), 'skip'), 'end');
     s = doId(s, 'next');
     expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
@@ -87,7 +87,7 @@ describe('the quest card (quests.md "The quest card")', () => {
   it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const s = newGame({ seed });
-      expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(2); // D-0804: easy and medium as built; stage 6: each card asks for its AI text; with the AI off nobody answers
+      expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(3); // D-0991: three easy cards as built; stage 6: each card asks for its AI text; with the AI off nobody answers
       for (const q of s.quest.board) {
         expect(q.title && q.hook && q.bossName).toBeTruthy();
         expect(q.foeNames.length).toBeGreaterThanOrEqual(2);
@@ -160,7 +160,10 @@ describe('the value budget (quests.md "The value budget")', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = openHard(newGame({ seed: 9 })); // D-0804: the hard card on
       levelUp(s, level);
+      const odds = P.quest.warRoomStarPerTier;
+      P.quest.warRoomStarPerTier = 0; // D-0991: Hard quests sits at the War Room's tier 2; its step's star odds off here (equal stars)
       const [e, m, h] = makeBoard(s);
+      P.quest.warRoomStarPerTier = odds;
       expect([e!.star, m!.star, h!.star]).toEqual([1, 1, 1]); // no War Room output above 1 yet
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
@@ -170,7 +173,7 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
       expect(questBudget(h!.size, 'nightmare', h!.level, 1)).toBeGreaterThan(questBudget(h!.size, 'hard', h!.level, 1)); // D-0804: the nightmare the richest, at hard's level
     }
-    expect(P.quest.enemyBudget.nightmare!).toBeGreaterThan(P.quest.enemyBudget.hard!);
+    expect(P.quest.enemyBudget.nightmare!).toBeGreaterThan(P.quest.enemyBudget.easy!); // E-0370: the nightmare's threat is its elite mod (D-0982), its budget under hard's
   });
 });
 

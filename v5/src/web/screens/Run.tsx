@@ -571,7 +571,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
           }
           case 'act': { // D-0561 item 14: one action, its hits and its help
             const counter = e.kind === 'counter', foeAct = e.side === 'foe';
-            if (!counter) patch(e.unit, () => ({ t0: e.at, t1: Math.max(e.at + 0.1, e.next) })); // the attack bar restarts
+            if (e.kind === 'attack') patch(e.unit, () => ({ t0: e.at, t1: Math.max(e.at + 0.1, e.next) })); // the attack bar restarts (D-0977: an item's shot is on its own timer)
             // Evasive's guard (the engine's rule, read back): up on every foe at the start and every few seconds; a plain hit spends
             // it (tagged), a sure hit (Ranged, Accurate) goes through and leaves it up, a splash never meets it
             if (evasive && !foeAct) {

@@ -9,7 +9,7 @@
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { P, TYPE_GLYPH, awayIds, placeTier, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview } from '../../engine/index';
+import { P, TYPE_GLYPH, awayIds, placeTier, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -28,7 +28,7 @@ type Send = ScreenProps['send'];
  *  (D-0602: read without a hover; the small fan of waiting tickets shows the icon alone). */
 function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star' | 'level'>; size?: 'sm' | 'md' }) {
   return (
-    <span className={`mk-back ${size}`} aria-hidden="true">
+    <span className={`mk-back ${size} rc-${starColor(t.star)}`} aria-hidden="true">
       <span className="mk-bkind">{KIND_ICON[t.kind] ?? '❔'}</span>
       <TicketStar kind={t.kind} star={t.star} size="xs" />
       {size === 'md' && <span className="mk-blv" data-testid="ticket-lv">Lv {t.level}</span>}

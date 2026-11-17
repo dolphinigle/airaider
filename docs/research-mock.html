@@ -129,13 +129,13 @@ const RESEARCH = {
     ["Pasture", "Farm", "Milk · T2"],
     ["Alchemy Lab", "Farm", "Oil from flowers · T2"],
     ["Work Yard", null, "Wood, water · start", true],
-    ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides · T1"], ["Smithy", "Work Yard", "Iron, steel, tools · T3"], ["Laboratory", "Smithy", "Element essences (Magic) · T4"],
+    ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides · T1"], ["Smithy", "Work Yard", "Iron, steel, tools · T3"], ["Laboratory", "Smithy", "Magic scrolls, essences (Magic) · T3"],
     ["Workshop", "Work Yard", "Woodenware, planks · T2"], ["Mine", "Work Yard", "Coal, stone, ore · T2"]] },
   Prestige: { note: "Opened by building the Library. Pick by playstyle; each costs more than the last, whichever it is.", ramp: true, nodes: [
     ["Library", null, "Opens research · build first", true], ["Garden", "Library", "Gardener"], ["Guild Hall", "Library", "Quests completed"], ["Museum", "Library", "Relics in use"],
     ["Armory", "Library", "Equipped relics"], ["Salon", "Library", "Courtiers"], ["Zoo", "Library", "Keeper"], ["Colosseum", "Library", "Thrall gladiators"], ["Forge", null, "Relics from Materials · one Forger"], ["Warehouse", null, "Slows decay · opens the Inventory"]] },
   Quest: { note: "Quest buildings are KISS: effectiveness raises quality.", nodes: [
-    ["War Room", null, "Quest board · start", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Inn", null, "Recruits · T1"], ["Training Ground", "Inn", "Merc XP"],
+    ["War Room", null, "Quest board · start", true], ["Market", "War Room", "Buy Unknowns, goods"], ["Arsenal", "War Room", "Battle items for quests"], ["Inn", null, "Recruits · T1"], ["Training Ground", "Inn", "Merc XP"],
     ["Contracts Office", null, "Weekly offers · Broker"]] },
 };
 // building tree node: [id, parent, label, subtitle, kind, cost, extra]; kind: build | tier | yield | toggle | slot(repeat) | eff | relic

@@ -248,7 +248,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       if (n.id === DECAY_NODE) return priced(c.other![n.tier - 1]!, n.tier, Math.pow(P.base.decaySlow.growth, copies), pr.otherNode[n.tier - 1]! + copies);
       // E-0368 (D-0929, D-0931): the servings nodes cost goods and gold, no Prestige (their price is the balancer's): held Prestige on 24 such
       // nodes dimmed a seed's other upgrades into a Prestige stall (the confirm's seed 1: 21 rungs at week 120, Prestige the wall 71% of weeks)
-      const cost = priced(c.other![n.tier - 1]!, n.tier, 1, /^special:portions\d$/.test(n.id) ? 0 : pr.otherNode[n.tier - 1]!);
+      // D-0978: the Arsenal's item unlocks cost gold and goods only, never Prestige ("no prestige cost, just gold and goods")
+      const cost = priced(c.other![n.tier - 1]!, n.tier, 1, /^special:portions\d$/.test(n.id) || building === P.items.building ? 0 : pr.otherNode[n.tier - 1]!);
       // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
@@ -285,7 +286,7 @@ export function boostCost(good: string, copies: number): Cost {
 // ------------------------------------------------------------ the gold branch elsewhere (D-0491)
 
 /** D-0491: a building with gold levels: neither production (its per-good boosts are its gold branch) nor housing (no effectiveness). */
-export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name) && name !== P.inventory.building; // D-0968: the Warehouse has no output for a gold level to raise
+export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name) && name !== P.inventory.building && name !== P.items.building; // D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
 /** D-0491: the next gold level's cost: gold only (never Prestige or goods), P.base.goldBranch's first price, each next ×growth. */
 export function goldLevelCost(levels: number): Cost {
   const g = P.base.goldBranch;
