@@ -143,6 +143,8 @@ The designer, 2026-11-17, verbatim: "also add a todo (after v5 or at the end of 
 - The rooms are named after the scenario's keywords: the Kitchen becomes a field kitchen.
 - The setting shapes the game. In the prison, the Prestige rewards are mostly captive tickets, since the prisoners are found still alive.
 - The AI can generate settings as well as the handmade ones.
+- **Theming is company-wide** (the designer: "we want to keep theming, just that the teming will be company wide"). The company theme themes every building. Per-building theming is removed (D-0969).
+- **Once this is designed, the player can re-theme the company** (the designer: "after we design that system, we also want to allow player to re-theme their company").
 - To design then:
   - what a scenario may change besides names and the Prestige rewards (starting buildings, quests, recruits' leans, the art);
   - how many handmade scenarios to ship;

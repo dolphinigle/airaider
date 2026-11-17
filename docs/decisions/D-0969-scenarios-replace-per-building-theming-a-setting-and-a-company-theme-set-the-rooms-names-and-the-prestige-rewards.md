@@ -23,9 +23,18 @@ The designer, 2026-11-17, verbatim:
 
 > also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too
 
+
+The designer's follow-ups, the same day, verbatim:
+
+> yes you can remove the per building theming.
+
+> but we want to keep theming, just that the teming will be company wide
+
+> (after we design that system, we also want to allow player to re-theme their company)
+
 ## Decision
 
-1. **Per-building theming is retired.** Scenarios replace it.
+1. **Per-building theming is retired, theming itself stays: it becomes company-wide.** The scenario's company theme drives the same fields (Job title and flavor, wanted traits, the slot's Style) for every building. Once that system is designed, the player can also re-theme the company.
 2. **Scenarios are a to-do, FT-017,** for the end of v5 or after. A scenario is a setting (an abandoned prison, say) plus a company theme (a military company, say). Its purpose is replayability.
 3. **The rooms take their names from the scenario's keywords.** For example, the Kitchen becomes a field kitchen.
 4. **The setting shapes the Prestige rewards.** In an abandoned prison they are mostly captive tickets, since prisoners are found alive inside.
@@ -34,4 +43,4 @@ The designer, 2026-11-17, verbatim:
 ## Consequences
 
 - [docs/future-todo.md](../future-todo.md) FT-017 holds the to-do.
-- Per-building theming is still in the code: the building card's theme menu, Renovation, and the AI's building-theme call. Claude's lean is to remove it in a later build as a small cut. Without the theme, a relic slot's wanted Style is dealt by the engine, as it already is with the AI off. When to remove it is the designer's call: now, or when scenarios are built.
+- **Removed now** (the designer: "yes you can remove"): the per-building entry points only, which are the building card's theme menu, the CLI `theme` command and the player's per-building theme action. The theme machinery stays for the company-wide theme: the AI theme call, the fields it sets, the wanted-trait mod and the slot's Style want.
