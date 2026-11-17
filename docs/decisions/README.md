@@ -811,4 +811,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0932](D-0932-morale-from-spending-grows-less-than-linearly.md) | Morale from spending grows less than linearly; each step up buys less Morale per WP | superseded → D-0936 | designer | 2026-11-17 |
 | [D-0933](D-0933-morale-needs-and-prestige-also-grow-non-linearly.md) | The non-linear rule holds for the Morale needs and for Prestige too | superseded → D-0936 | designer | 2026-11-17 |
 | [D-0936](D-0936-morale-price-fixed-the-level-requirement-climbs-instead.md) | A Morale point costs the same WP at every tier; the Morale a level needs climbs steeply instead | accepted | designer | 2026-11-17 |
+| [D-0937](D-0937-finding-better-workers-is-the-midgame-and-late-game-lever.md) | Finding better workers is part of the design in the midgame and late game; the spine budgets for it | accepted | designer | 2026-11-17 |
 <!-- index:end -->
