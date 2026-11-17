@@ -93,6 +93,9 @@ Cut:
 - **Half stars return;** a half-star consumable drops at the tier between its neighbours (e.g. Rare/Epic); counts smoothed so the 240-week total stays the same (table in D-0973).
 - **X-Mythic** is the final name.
 
+## Decided by D-0974
+- **The in-between tiers are the lower word plus "+":** Common+, Uncommon+, Rare+, Epic+, Legendary+, Mythic+ (thirteen tiers). The words are shown next to each consumable in game and translated. Colours: Claude's proposal in the artifact.
+
 ## Open (not decided)
 - Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
