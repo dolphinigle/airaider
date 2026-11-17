@@ -1,11 +1,11 @@
 ---
 id: D-0830
 title: The split basket stays, with the benched tier budgets; no own-budget rule
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-16
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0927  # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0352, E-0353]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

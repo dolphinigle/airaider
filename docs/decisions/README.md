@@ -706,7 +706,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0827](D-0827-the-four-human-races-have-no-attribute-shift.md) | The four human races have no attribute shift | accepted | claude | 2026-11-16 |
 | [D-0828](D-0828-the-nightmare-quest-is-replaced-after-any-attempt.md) | The nightmare quest is replaced after any attempt, won or lost | accepted | designer | 2026-11-16 |
 | [D-0829](D-0829-guild-vaults-are-a-late-game-thing-decay-is-only-slight-time-pressure.md) | Guild Vaults are a late-game thing; decay is only slight time pressure | accepted | designer | 2026-11-16 |
-| [D-0830](D-0830-the-split-basket-stays-with-the-benched-tier-budgets.md) | The split basket stays, with the benched tier budgets; no own-budget rule | accepted | claude | 2026-11-16 |
+| [D-0830](D-0830-the-split-basket-stays-with-the-benched-tier-budgets.md) | The split basket stays, with the benched tier budgets; no own-budget rule | superseded → D-0927 | claude | 2026-11-16 |
 | [D-0831](D-0831-manpower-limits-as-built.md) | "Manpower limits as built: two decimals shown, the blocked line names the rung that fits, cells soft-capped like rooms, master places ranked 90" | accepted | claude | 2026-11-16 |
 | [D-0832](D-0832-the-western-human-s-mask-is-european-or-roman-human.md) | The Western human's mask is "European or Roman human" (no "Latin") | superseded → D-0833 | designer | 2026-11-16 |
 | [D-0833](D-0833-the-western-human-s-mask-is-european-or-greco-roman-human.md) | The Western human's mask is "European or Greco-Roman human" | accepted | designer | 2026-11-16 |
@@ -803,4 +803,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0924](D-0924-the-spine-includes-expected-effectiveness-each-multiplier-counted-once.md) | The spine includes a merc's expected work effectiveness; every multiplier is counted in one place only | accepted | designer | 2026-11-17 |
 | [D-0925](D-0925-balance-md-is-the-main-balancing-guide-budgets-are-a-tool-and-guidelines.md) | balance.md is the main balancing guide; the WP budget is one tool in it, the briefed frame is guidelines, and better ways are recommended | accepted | designer | 2026-11-17 |
 | [D-0926](D-0926-merge-e-0363-the-water-move-and-home-share-counters-patches-held.md) | Merge E-0363's tested part (the water move, the home-share counters); the value-frame and win-over patches are held for the next balancer | accepted | claude | 2026-11-17 |
+| [D-0927](D-0927-each-item-draws-its-own-tier-budget-whatever-else-is-on-the-split-basket-goes.md) | Each item draws its own tier's WP budget a week, whatever else is on; the split basket goes (mercs and thralls alike) | accepted | claude | 2026-11-17 |
 <!-- index:end -->
