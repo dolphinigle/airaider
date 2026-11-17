@@ -6,6 +6,13 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## The Inventory layer: BUILT on branch `code/inventory`, waiting for merge and the designer's playtest (2026-11-18)
+
+- **D-0976** (designer): the Warehouse and every approved consumable; for now consumables come only from the Prestige ladder, its gold and goods rungs replaced, placed by rarity. **D-0977** (Claude): a small rung draws by rarity weight, the reachable tiers rising with the rung (Legendary from rung 30). **D-0978** (Claude): the build's readings.
+- Built: `v5/src/engine/inventory/` (catalogue, 13 rarity tiers, targets with odds, uses, the combinator), the Warehouse (decay × 1/E, Guild Vaults moved from the Market, the key event's Uncommon gift), the GUI Inventory screen and Warehouse card, the text UI (`cli inv`, `cli use <n> on <k>`), the auto-player's habits, `test/inventory.test.ts`. Design pages: currency.md "Built", prestige.md "The ladder", base.md, events.md.
+- Not built: shards, the Material consumables, Chaos/Divine, selling, use from a unit's card, consumable images.
+- Bench: E-0369.
+
 ## Unit art: human races and thralls, wiring into the game (2026-11-17; the art session's thread)
 
 - **E-0354, the four human races:** 408 mercs drawn on the Batch API. 99 must-redos were re-rolled in run redo1 and 2 broken ones in redo2. The designer set the redraw bar: a missing bulge alone is never a redraw (**D-0905**); SFW means genitals showing, nothing else (**D-0907**); childlike means a loli or shota read only, and clean-shaven or young adult is fine. Galleries: full https://claude.ai/artifact/VXyVUQwEMaFvG5ZHAK3cMr, redo https://claude.ai/artifact/2EKSiE3w3ueLFXycREKkKa. Cut into `v5/public/img/units/<race>-<gender>/` with `EXP=E-0354 python3 scripts/cut-unit-v3.py full redo1 redo2`: 407 ok; elf-man/unorthodox-melee failed (13 boxes) and keeps its E-0213 cut. The old shared `human-man`/`human-woman` art and keys are removed.

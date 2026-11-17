@@ -68,6 +68,7 @@ export const HABITS = {
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
   warehouseIdle: 25,
+  warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
   combineWant: 50,        // D-0968: the Warehouse's steps to the Combinator and the Combinator itself while two loose relics fit no open slot
   attrSpread: 40,         // D-0966: the attribute trade on a unit whose highest and lowest rolled attributes stand this far apart (tenths)
   keepMaterials: 2,       // unforged materials kept; the rest sell
@@ -1837,7 +1838,7 @@ function warehouseNodeScore(s: GameState, kind: string, n: { id?: string }, cost
   const pays = cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0;
   const ct = treeOf(P.inventory.building).find(x => x.id === COMBINE_NODE)?.tier ?? 3;
   if (n.id === COMBINE_NODE) return combineWanted(s) ? HABITS.combineWant : 0;
-  if (kind === 'tier') return Math.max(pays, combineWanted(s) && Number((n.id ?? 't9').slice(1)) <= ct ? HABITS.combineWant : 0);
+  if (kind === 'tier') return Math.max(pays, n.id === 't2' ? HABITS.warehouseStep : 0, combineWanted(s) && Number((n.id ?? 't9').slice(1)) <= ct ? HABITS.combineWant : 0); // D-0968: tier 2 undoes the x1.15 on decay
   return pays;
 }
 /** D-0968: two loose relics no open slot takes (the ones the player would sell). */
