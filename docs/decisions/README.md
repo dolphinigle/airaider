@@ -797,4 +797,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0918](D-0918-water-moves-from-the-keep-s-tier-1-to-the-discipline-s.md) | Water moves from the thralls' Keep tier 1 to the Discipline tier 1 ("Hauling water") | accepted | designer | 2026-11-17 |
 | [D-0919](D-0919-a-particularly-good-captive-is-won-over-even-at-the-manpower-limit.md) | A particularly good captive is won over even at the manpower limit, the weakest merc let go for it | accepted | designer | 2026-11-17 |
 | [D-0920](D-0920-the-tier-budget-frame-is-a-guideline-not-a-hard-rule.md) | The tier budget (goods framed 1 / 2 / 4 / 8 WP by tier) is a guideline, not a hard rule | accepted | designer | 2026-11-17 |
+| [D-0921](D-0921-balance-is-budgeted-in-wp-a-week-per-unit-by-tier-guiderails-everywhere.md) | Balance is budgeted in WP a week per unit, by tier; production effectiveness by tier too; budgets are guiderails so there is no wrong way to play | accepted | designer | 2026-11-17 |
+| [D-0922](D-0922-one-spine-expected-wp-per-merc-week-by-week-and-tier-drives-every-budget.md) | One spine, the expected WP a merc produces a week by week and tier, drives every budget, quest rewards included; a Fable agent rewrites the budget guide | accepted | designer | 2026-11-17 |
 <!-- index:end -->
