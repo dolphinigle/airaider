@@ -32,6 +32,27 @@ D-0861 to D-0865 set the thrall look on 23 samples (E-0358); the game needs one 
 - **Engine:** `artKey` gives a captive or thrall its thrall key. A held unit keeps the art it was made with when it is freed or converted (D-0911).
 - **No per-image check,** per the designer. The gallery (`page-gallery.py`, published as "Thrall Art Full Set") is where the designer picks re-rolls.
 
+- **Heavy redo (D-0913).** The designer read the full set and asked for heavier, more varied restraints, with fewer balls and ankle chains.
+  - **Tests t1 to t6:** six direct samples, $0.34. t1 wolfkin storm-caller and t2 catkin cook in harness, collar and manacles. t3 to t6 rye farmer, up to the maximum: wooden stock, collar with a broken leash chain, harness, fetters, ball, whip scars, a jockstrap loincloth. The designer approved t1, t2 and t6.
+  - **Re-deal:** `redeal-heavy.py` re-dealt heavy to 60 rows (16%): 38 men, 22 women. Each row gets one signature piece:
+
+    | Signature piece | Rows |
+    |---|---|
+    | Harness, in 3 cuts | 15 (2 women) |
+    | Collar chained to the wrists | 11 |
+    | Wrist stock | 7 |
+    | Neck-and-wrist stock | 6 |
+    | Torso chain | 6 |
+    | Bracers | 5 |
+    | Yoke | 4 |
+    | Wrist bar | 3 |
+
+    Fetters fell from every heavy row to 40%, and the ball to 9%.
+  - **Poses:** three Opus writers re-posed the 57 new rows (`heavy-brief.md`) to 0 `spec-check.py` errors. `spec-check.py` now fails any box that does not name the signature piece.
+  - **Re-deal bug, fixed:** the script rebuilt `clothes` from the table rags. That dropped the earlier writers' covers and bulge phrases, and put the harness on a "bare chest" under shirts. Fixed after the writers' reports.
+  - **Run heavy2:** 57 splashes and 57 sheets on the Batch API, 0 failed, $1.57. The sheet download dropped on a network timeout and a second poll saved the sheets.
+  - **Cut:** `EXP=E-0359 PREFIX=thrall- python3 scripts/cut-unit-v3.py heavy2 t1 t2 t6` cut all 60 cleanly (1,140 frames). No per-image check. The gallery "Heavy Thralls Redo" is up for the designer's picks.
+
 ## Verdict
 
 Yes. The dealt-field tables plus pose writers carrying the merc image lessons drew all 378 thralls in one Batch pass for about $10.8, and every one is wired into the game. Thralls skip the per-image check (rarely seen), so any defects wait on the designer's picks. Defiant poses stay on the originals (D-0910).
