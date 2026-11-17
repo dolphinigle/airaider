@@ -802,4 +802,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0923](D-0923-the-spine-is-keyed-by-merc-level-not-by-week.md) | The budget spine is keyed by merc level, not by week | accepted | designer | 2026-11-17 |
 | [D-0924](D-0924-the-spine-includes-expected-effectiveness-each-multiplier-counted-once.md) | The spine includes a merc's expected work effectiveness; every multiplier is counted in one place only | accepted | designer | 2026-11-17 |
 | [D-0925](D-0925-balance-md-is-the-main-balancing-guide-budgets-are-a-tool-and-guidelines.md) | balance.md is the main balancing guide; the WP budget is one tool in it, the briefed frame is guidelines, and better ways are recommended | accepted | designer | 2026-11-17 |
+| [D-0926](D-0926-merge-e-0363-the-water-move-and-home-share-counters-patches-held.md) | Merge E-0363's tested part (the water move, the home-share counters); the value-frame and win-over patches are held for the next balancer | accepted | claude | 2026-11-17 |
 <!-- index:end -->
