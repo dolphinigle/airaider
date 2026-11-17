@@ -280,15 +280,15 @@ A goer's share of a 1★ quest's budget, in spines of a merc at the world level:
 
 | World Lv | Easy | Medium | Hard | Nightmare |
 |---|---|---|---|---|
-| 1 | 2.3 | 4.1 | 9.7 | 14.2 |
-| 5 | 2.6 | 5.8 | 11.4 | 16.8 |
-| 10 | 3.1 | 6.3 | 11.7 | 17.2 |
-| 14 | 4.4 | 8.7 | 15.8 | 23.2 |
-| 20 | 4.5 | 8.3 | 14.2 | 20.9 |
+| 1 | 2.3 | 4.1 | 9.5 | 14.0 |
+| 5 | 2.5 | 5.5 | 10.7 | 15.8 |
+| 10 | 2.8 | 5.7 | 10.6 | 15.5 |
+| 14 | 3.9 | 7.6 | 13.9 | 20.4 |
+| 20 | 3.9 | 7.1 | 12.1 | 17.7 |
 | **Budget** | **3** | **6** | **12** | **18** |
 
 - The budget is today's mid-game, held flat: a quest week is worth the same number of home weeks at every level.
-- Today the multiple doubles from Lv 1 to Lv 14, because the level term (x1.0 to x1.95) outruns the spine. Early pay is under the budget (medium 4.1) and late pay 40% over it (8.3-8.7).
+- E-0368 (D-0943): `budgetPerLevel` 0.05 -> 0.035: medium reads 4.1 at Lv 1 and 7.1-7.6 from Lv 14 (was 8.3-8.7), the level term x1.0 to x1.67. Against the competent spine (rec. 3) the late multiple is lower still (medium 5.0 at Lv 20).
 - A flat multiple wants `budgetPerLevel` near 0.03 (medium then reads 4.1 to 7.3). Leave it if late quests are meant to pull ahead, and then give the late gold something to buy.
 - **Hard against medium:** hard pays 1.85 times medium on the same board. At today's shown odds (66% against 89%) its expected pay is 37% higher. At the window's 56% it is 16% higher, the "a little" E-0039 asked for.
 - Measured gold a week is 1.3 / 1.9 / 2.1 / 2.7 medium quests at weeks 20 / 120 / 180 / 240: hard cards, stars and the nightmare stack on the multiple.
