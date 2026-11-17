@@ -20,7 +20,8 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 6. **Items are used instantly, with no building**, on any target wherever the unit is (D-0964).
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
-8. **No item drops anywhere for now** (D-0964). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
+8. **No item drops anywhere for now** (D-0964).
+9. **The inventory opens with the Warehouse** (D-0968): before it stands, items cannot be seen or used. Items and the inventory are the last layer of features built (D-0968). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
 ## The approved items (D-0962, D-0963, D-0965, D-0966, D-0967: no values, drops or sources yet)
 Every item has a star (D-0963). Unit items work on mercs, captives and thralls alike. Ticket items work on every ticket: recruit, captive and Material (D-0963).
@@ -55,9 +56,9 @@ The volatile forms and Annul are chosen risks on a unit. The plain forms stay ri
 
 **Relic items**
 
-14. **Relic recombinator** (Path of Exile). Its result gets a new name. A relic is never rerolled (D-0965).
+14. **Relic recombinator** (Path of Exile). Its result gets a new name. A relic is never rerolled (D-0965). Claude's reading of D-0968, to confirm: this is now the Warehouse's combinator upgrade (place two relics, end the week), not a currency item.
 
-**Shards**: any item can also come as fragments that make up a whole item (D-0966).
+**Shards**: the more valuable items can also come as fragments that make up a whole item (D-0966); cheap ones, such as the healing potion, never do (D-0968).
 
 Elsewhere: battle tonics, the items a unit carries on a quest, are FT-015. Timed base buffs, designed with the weekly events, are FT-016 (D-0965).
 

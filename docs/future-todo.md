@@ -58,7 +58,7 @@ The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how th
 
 ## FT-010 — A very rare endgame item that raises a skill's star
 
-**Status:** being designed from 2026-11-17 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-14
+**Status:** being designed from 2026-11-17 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-14  · **When built:** the last layer of features (D-0968)
 
 **The design process:**
 1. **The items have a rarity of their own, and it is the highest star they can raise a skill to.** The designer, 2026-11-17, verbatim: "these currency items must have rarity too indiciating max rarity it can raise the skill into". A 3★ item raises a skill no higher than 3★, a 5★ item to 5★.

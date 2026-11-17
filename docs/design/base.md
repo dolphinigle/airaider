@@ -60,6 +60,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Quest | Training Ground | Trainer slots (Leadership, up to 3; mercs only, D-0845), each with attached Student places (1, upgrade "Student place 2" makes 2) (D-0405, D-0414; built) | XP for students |
 | Quest | Training Pit | Trainer (Intimidation, 1; mercs only, D-0845) + Trainee (thralls only, 2) | XP for trainees; skill lessons for captives (D-0428) |
 | Quest | Market | Trader (Negotiation, 1; mercs only, D-0845; the place opens at tier 2, D-0780) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
+| Quest and other | Warehouse | none (no staff; D-0968, not built) | its Effectiveness divides every decay rate (× 1 / E); +10% a tier step; Guild Vaults moves here; the relic combinator at T3; opens the inventory |
 | Quest and other | Forge | Forger (the skill the ordered Type reads, 1, never more; D-0802, D-0803) | one Material place; a relic as the week ends; no toggles, one named upgrade a tier ([forge.md](forge.md)) |
 
 Sources: D-0300 (Jobs, slots, groups), D-0303 (card), D-0305 (Patient Job, Market goods), D-0307 (Library).
@@ -124,6 +125,7 @@ The designer: "add song of syx style of resource "decay", including gold (inflat
 - **Rates** (`P.base.decay`, the balancer's): goods 1% a week, perishable goods 3%, gold 1%. Perishable is a flag on the good (`PERISHABLE` in production-chains.html → ledger.json): vegetables, grain, fruit, milk, meat, fish, bread, meal, cheese, sweets, feast, gruel, juice, beer, wine, tea, liqueur. Water, the vessels, herbs, honey and spirits keep at the plain rate.
 - **The research:** Guild Vaults, one repeatable node at the Market's tier 4 (`P.base.decaySlow`): each level slows every rate by 10% (rates × (1 − 0.1 × levels)), eight levels (−80%). Level k costs the tier-4 other node × 1.5^(k−1) in goods and gold and its Prestige + (k − 1): ◆6 / 600 g at the first, ◆13 / 10,252 g at the eighth.
 - **In the open:** the goods breakdown (D-0740) shows each good's "−0.4 Decay (3% a week, perishable)" line from the projection, so the End week preview's after and net and the "lasts N weeks" read true; the Base report shows one line, "decayed: 2.1 vegetables, 0.4 wood · inflation −12 gold", and the gold tile's sub-line and tip "inflation −N"; the text UI prints the same line. The report's goods row and the End week popup list only goods made, used or brought home (a good that only decays is on the decay line).
+- **The Warehouse (D-0968, designed, not built; the last layer of features, with the items):** a staffless building whose Effectiveness E divides every rate (rate × 1 / E; 1.0 unbuilt or bare), +10% a tier step; Guild Vaults moves from the Market to it, each level +10% to E; the plain rates rise ×1.15 to compensate (the balancer's). Until built, the research above stands.
 - **The prepared week** (D-0721) resolves on the copy with the same step, so its key holds.
 
 ## Work points and output
