@@ -17302,5 +17302,89 @@
    "total_tokens": 4567
   },
   "cost": 0.03785
+ },
+ {
+  "at": "2026-11-17T02:08:21.012Z",
+  "run": "t5",
+  "tag": "splash-northerner-man/nature",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1150,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1150
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1589
+  },
+  "cost": 0.01892
+ },
+ {
+  "at": "2026-11-17T02:08:45.567Z",
+  "run": "t5",
+  "tag": "sheet-northerner-man/nature",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4140,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2284
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4518
+  },
+  "cost": 0.03761
+ },
+ {
+  "at": "2026-11-17T02:09:36.443Z",
+  "run": "t6",
+  "tag": "splash-northerner-man/nature",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1196,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1196
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1635
+  },
+  "cost": 0.01915
+ },
+ {
+  "at": "2026-11-17T02:10:00.701Z",
+  "run": "t6",
+  "tag": "sheet-northerner-man/nature",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4159,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2303
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4537
+  },
+  "cost": 0.0377
  }
 ]
