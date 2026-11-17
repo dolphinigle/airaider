@@ -854,4 +854,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0983](D-0983-battle-item-numbers-every-item-uses-a-t3-good-and-the-t4-softeners-renamed.md) | Battle-item numbers; every item uses a T3 good (new goods proposed first); the T4 softeners renamed with their goods | accepted | designer | 2026-11-18 |
 | [D-0984](D-0984-easy-quests-are-won-most-of-the-time-carrying-nothing-and-stay-at-a-squad-of-two.md) | Easy quests are won most of the time carrying nothing, and stay at a squad of two | accepted | designer | 2026-11-18 |
 | [D-0985](D-0985-three-new-goods-bombs-magic-scrolls-poison-turn-undead-scroll-and-coating-corrosive-replace-two-t4-softeners.md) | "Three new goods: bombs, magic scrolls, poison; the Turn undead scroll and Coating: Corrosive replace two T4 softeners" | accepted | designer | 2026-11-18 |
+| [D-0986](D-0986-balance-targets-a-medium-quest-sent-with-no-items-wins-about-10-percent-a-hard-one-about-0.md) | "Balance targets: a medium quest sent with no items wins about 10%, a hard one about 0%" | accepted | designer | 2026-11-18 |
 <!-- index:end -->
