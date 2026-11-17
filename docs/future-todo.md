@@ -52,7 +52,7 @@ The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO wh
 
 ## FT-009 — Rework how quest difficulty is determined
 
-**Status:** future todo, not designed · **Reported:** 2026-11-14 · **When:** the final stages of v5, or after; not now
+**Status:** future todo, not designed · **Reported:** 2026-11-14 · **When:** the final stages of v5, or after; not now · **Designed together with FT-015** (battle tonics; designer 2026-11-17)
 
 The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how the difficulty is determined. right now its based on threat level, which means its possible to go into death spiral etc. not now, at final stages of v5 or after." What exists: the board's quest level comes from the world level, the land's threat, which grows with the base's progress (Prestige rungs paid) and not with the squad, held within a band around the board squad's fighting level (`docs/design/quests.md`, D-0507, D-0520, D-0521). The worry: a company that falls behind its threat level (losses, deaths, a weak squad) keeps meeting quests it cannot win, which costs it more, a death spiral. To design then: what difficulty should follow instead of, or beside, the threat level.
 
@@ -115,7 +115,7 @@ The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx wa
 
 ## FT-015 — Battle tonics: items a unit carries on a quest, to change its outcome and give the player agency
 
-**Status:** future todo, not designed · **Reported:** 2026-11-17 · **Kept apart from the currency brainstorm** (designer)
+**Status:** future todo, not designed · **Reported:** 2026-11-17 · **Kept apart from the currency brainstorm** (designer) · **When:** together with FT-009, the quest difficulty rework, not with the currency items (the designer, 2026-11-17, verbatim: "no FT15 is together with FT9. FT16 is separate.")
 
 While the currency items were being brainstormed (design/currency.md), I proposed a battle tonic: a consumable used on a merc before the squad leaves that buffs it for that one quest, for example more Power, or getting back up once from 0 HP. The designer, 2026-11-17, verbatim: "battle tonic is extremely good idea, it can be used to alter quest outcomes. pls put this idea somewhere, but not part of this brainstorming. but excellent idea, fixes a core issue with quests where player has no agency."
 
@@ -125,7 +125,7 @@ While the currency items were being brainstormed (design/currency.md), I propose
 
 ## FT-016 — Timed base buffs as currency items, designed with the weekly events
 
-**Status:** postponed, not designed · **Reported:** 2026-11-17 · **When:** within v5, together with the events system
+**Status:** postponed, not designed · **Reported:** 2026-11-17 · **When:** within v5, together with the events system; separate from the currency items' last layer (designer 2026-11-17)
 
 In the currency brainstorm (design/currency.md, D-0965) the designer kept items for the base, but as timed buffs: "base ones are good but should instead give a base "buff" for one week (need designing). e.g, buff "+20%" workyard effectiveness for 3 weeks." Then, verbatim: "base ones need thinking and designing later together with the "events" system, should be on the same wavelength. so just postpone but put in the v5 todolist."
 

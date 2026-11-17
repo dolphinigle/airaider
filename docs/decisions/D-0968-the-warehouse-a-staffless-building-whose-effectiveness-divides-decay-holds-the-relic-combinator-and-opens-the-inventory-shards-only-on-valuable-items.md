@@ -54,6 +54,7 @@ And on when to build it:
 ## Consequences
 
 - [docs/design/base.md](../design/base.md) gains the Warehouse row and its decay rule. [docs/design/currency.md](../design/currency.md) gets the shards correction and the combinator in place of item 14.
+- **The designer's follow-up, verbatim:** "no FT15 is together with FT9. FT16 is separate." So the battle tonics (FT-015) go with the quest difficulty rework (FT-009), and the timed base buffs (FT-016) stay with the events. Neither is part of the items' last layer.
 - **Items and the inventory are the last layer of features added** (the designer: "because of its far reaching effect"). The currency items, the inventory menu and the Warehouse that opens it are built after the other v5 features on the to-do list.
 - Open (Claude's details, unless the designer rules):
   - where the Warehouse's research sits and its build price (lean: a root node in the Prestige tab like the Forge, the tier-2 build price);
