@@ -790,4 +790,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0911](D-0911-a-captive-or-thrall-keeps-its-thrall-image-for-good-also-whe.md) | A captive or thrall keeps its thrall image for good, also when converted to a merc | accepted | designer | 2026-11-16 |
 | [D-0912](D-0912-the-goods-build-s-choices-recipe-tile-keys-cheaper-first-thrall-ration.md) | The goods build's choices: recipe tile keys, cheaper first, unit work per recipe, the thrall ration, the new goods' gates | accepted | claude | 2026-11-17 |
 | [D-0913](D-0913-thrall-restraints-upgraded-middle-is-manacles-and-a-collar-h.md) | Thrall restraints upgraded: middle is manacles and a collar, heavy is more common, and a gladiator chain harness is allowed | accepted | designer | 2026-11-17 |
+| [D-0914](D-0914-e-0362-rebalance-masters-planned-from-the-first-captive-goods-on-budget.md) | E-0362 rebalance: masters planned from the first captive under the Warden; the new goods table is on budget unchanged; numbers kept | accepted | claude | 2026-11-17 |
 <!-- index:end -->
