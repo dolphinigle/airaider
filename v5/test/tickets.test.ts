@@ -58,8 +58,8 @@ describe('D-0464 item 1, D-0466 item 3: the one fixed curve and the floor', () =
 
 describe('D-0466 item 2: strengths', () => {
   it('Guaranteed always applies, Probably about 75%, Maybe about 40% (P.tickets.strength)', () => {
-    expect(P.tickets.strength).toEqual({ guaranteed: 1, probably: 0.75, maybe: 0.4 });
-    const r = seedRng(11), n = 8000, hit = { guaranteed: 0, probably: 0, maybe: 0 };
+    expect(P.tickets.strength).toEqual({ guaranteed: 1, likely: 0.85, probably: 0.75, maybe: 0.4 }); // D-0946: Likely, given only
+    const r = seedRng(11), n = 8000, hit = { guaranteed: 0, likely: 0, probably: 0, maybe: 0 };
     for (let i = 0; i < n; i++) for (const l of rollLeans(r, (['guaranteed', 'probably', 'maybe'] as const).map(strength => ({ group: 'Trait', kind: 'gender', name: 'man', strength })))) if (l.hit) hit[l.strength]++;
     expect(hit.guaranteed).toBe(n);
     expect(Math.abs(hit.probably / n - 0.75)).toBeLessThan(0.02);

@@ -15,16 +15,16 @@ import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } f
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
+  SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
-import { STAR_NUM, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
+import { STAR_NUM, STRENGTH_WORD, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
 
 export * from './forge';
 export * from './captives';
@@ -515,8 +515,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const count = weighted(r, p.starredCount, x => x[1])[0];                                                   // 2
   const slots = Math.max(1, count - nBattle, lw.length), freeN = slots - lw.length;                         // non-battle slots, the leans' first (D-0585: a slot each combat skill)
   const restN = Math.max(0, freeN - 1);                                                                      // wild + combat slot
-  const exact = (k: SkillName): boolean => hit.some(l => l.group === 'Skill' && l.name === k && l.exact); // D-0712: the Wanted notice's skill
-  const leanStars = [...lw, ...lb].map(k => { const st = rollCurve(r, leanFloor(k)); return exact(k) ? leanFloor(k) : st; }); // D-0466 item 3: a floor (the draw kept, so the dice order stands)
+  const leanStars = [...lw, ...lb].map(k => rollCurve(r, leanFloor(k)));                                     // D-0466 item 3: a floor
   const workStars = Array.from({ length: freeN }, () => rollCurve(r));                                       // 3
   const battleStars = Array.from({ length: nBattle - lb.length }, () => rollCurve(r));
   const taken: SkillName[] = [...lw, ...lb];
@@ -707,30 +706,53 @@ export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1)
 
 /** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree). */
 export const INN_SEEK_NODE = 'special:Wanted notice';
+/** D-0939 item 3 (D-0946): the Inn's later upgrades that let the notice also name a race and a gender. */
+export const INN_RACE_NODE = 'special:Race notice';
+export const INN_GENDER_NODE = 'special:Gender notice';
+const innRuns = (s: GameState, id: string): boolean => { const b = s.base.buildings.Inn; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
 /** The Inn's Wanted notice is bought and running (Prestige not dark). */
-export const innSeekOpen = (s: GameState): boolean => { const b = s.base.buildings.Inn; return !!b && (activeNodes(s, b)[INN_SEEK_NODE] ?? 0) > 0; };
-/** D-0712: a skill the Wanted notice can name: its minimum star below P.quest.innSeekBelow (the notice's recruit holds it at that star). */
-export const innSeekable = (k: SkillName): boolean => minStar(k) < P.quest.innSeekBelow;
-/** The skill the Inn is looking for this week, or null (off, the notice not bought or dark, or a skill it cannot name). */
-export const innSeek = (s: GameState): SkillName | null => {
-  const k = innSeekOpen(s) ? s.base.buildings.Inn!.seek as SkillName | undefined : undefined;
-  return k && innSeekable(k) ? k : null;
-};
-/** The steps the Inn's odds are read at: its work's, P.quest.innSeekRows lower while it looks for a skill, never below the first row. */
-export const innDealSteps = (s: GameState, steps = innSteps(s)): number => (innSeek(s) ? Math.max(0, steps - P.quest.innSeekRows) : steps);
+export const innSeekOpen = (s: GameState): boolean => innRuns(s, INN_SEEK_NODE);
+export const innRaceOpen = (s: GameState): boolean => innRuns(s, INN_RACE_NODE);
+export const innGenderOpen = (s: GameState): boolean => innRuns(s, INN_GENDER_NODE);
+/** What the Inn looks for this week, each null while off (its upgrade not bought or dark, or nothing named). */
+export const innSeek = (s: GameState): SkillName | null => (innSeekOpen(s) ? (s.base.buildings.Inn!.seek as SkillName | undefined) ?? null : null);
+export const innRace = (s: GameState): Race | null => (innRaceOpen(s) ? (s.base.buildings.Inn!.seekRace as Race | undefined) ?? null : null);
+export const innGender = (s: GameState): string | null => (innGenderOpen(s) ? s.base.buildings.Inn!.seekGender ?? null : null);
 /**
- * The Inn's recruit ticket (D-0300; D-0669, D-0690): the quality from its odds row, the leans dealt from it. While it looks for a
- * skill the row is read P.quest.innSeekRows lower and the ticket carries a Guaranteed lean on that skill at EXACTLY its minimum star
- * (D-0712, E-0290 option B: a dealt lean on it gives way, and the curve never raises it), so the recruit always holds the skill at
- * its lowest star. The ticket is made at the End week click on the prepared week (D-0721), so the star is fixed there, in the lean.
+ * D-0939: the leans the Inn's notices put on every Inn recruit's ticket, free (the odds and the dealt leans as with none): the named
+ * skill at P.quest.innSeekStrength from its lowest star up (any skill lean's floor), the named race and gender at their strengths.
  */
-export function innTicket(s: GameState): Ticket {
-  const seek = innSeek(s);
-  if (!seek) return newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
-  const quality = rowStar(s, innDealSteps(s)), dealt = dealUnitLeans(s.rng, quality);
-  const lean: Lean = { group: 'Skill', name: seek, star: minStar(seek), strength: 'guaranteed', exact: true };
-  return newTicket(s, 'recruit', quality, 1, 'inn', [lean], dealt);
+export function innLeans(s: GameState): Lean[] {
+  const k = innSeek(s), race = innRace(s), gender = innGender(s), q = P.quest;
+  return [
+    ...(k ? [{ group: 'Skill', name: k, star: minStar(k), strength: q.innSeekStrength } as Lean] : []),
+    ...(race ? [{ group: 'Trait', kind: 'race', name: race, strength: q.innRaceStrength } as Lean] : []),
+    ...(gender ? [{ group: 'Trait', kind: 'gender', name: gender, strength: q.innGenderStrength } as Lean] : []),
+  ];
 }
+/** D-0939: a gender as the notices name it ("women", "men"). */
+export const gendersWord = (g: string): string => (g === 'woman' ? 'women' : g === 'man' ? 'men' : g);
+/** D-0939: what the Inn looks for, in words ("Doctor, Wolfkin, women"; '' for nothing): the week's report line. */
+export const innLookFor = (s: GameState): string => {
+  const k = innSeek(s), race = innRace(s), g = innGender(s);
+  return [k, race && raceLabel(race), g && gendersWord(g)].filter(Boolean).join(', ');
+};
+/** D-0939: a notice lean's odds in words ("75% of the time (Probably)"). */
+export const timesText = (k: Strength): string => `${Math.round((P.tickets.strength[k] ?? 0) * 100)}% of the time (${STRENGTH_WORD[k]})`;
+/** D-0939: one line a bought notice, what it looks for and its lean's odds (both UIs' Inn lines and How it adds up). */
+export function innLooks(s: GameState): string[] {
+  const q = P.quest, k = innSeek(s), race = innRace(s), g = innGender(s), out: string[] = [];
+  if (innSeekOpen(s)) out.push(k ? `Wanted notice: looking for ${k}. A recruit has it ${timesText(q.innSeekStrength)}, at no cost to the odds.` : `Wanted notice: not looking for a skill. Name one and a recruit has it ${timesText(q.innSeekStrength)}, at no cost to the odds.`);
+  if (innRaceOpen(s)) out.push(race ? `Race notice: looking for ${raceLabel(race)}. A recruit is one ${timesText(q.innRaceStrength)}, free.` : 'Race notice: not looking for a race.');
+  if (innGenderOpen(s)) out.push(g ? `Gender notice: looking for ${gendersWord(g)}. A recruit is one ${timesText(q.innGenderStrength)}, free.` : 'Gender notice: not looking for a gender.');
+  return out;
+}
+/**
+ * The Inn's recruit ticket (D-0300; D-0939): the quality from its odds row at its full work, the leans dealt from it, and the notices'
+ * leans on top (a dealt lean on the same skill, race or gender gives way, newTicket). The ticket is made at the End week click on the
+ * prepared week (D-0721), so its leans are fixed there.
+ */
+export const innTicket = (s: GameState): Ticket => newTicket(s, 'recruit', innFloorStar(s), 1, 'inn', innLeans(s));
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
   const row = starRow(steps, rows);

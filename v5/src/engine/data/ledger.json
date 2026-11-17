@@ -5336,7 +5336,7 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board: easy and medium quests each week. Output raises the quality of quests offered (richer quests), not their number; the Hard quests upgrade adds the weekly hard quest, the Nightmare quests upgrade a standing nightmare quest. No consumption."
+    "text": "Quest board: easy and medium quests each week. Output raises the quality of quests offered (richer quests), not their number; the Hard quests upgrade adds the weekly hard quest, the Squads of three upgrade opens quests for three, the Nightmare quests upgrade a standing nightmare quest. No consumption."
    },
    "upgrades": [
     {
@@ -5347,6 +5347,11 @@
     {
      "kind": "special",
      "name": "Reward targeting (pick gold, relic, captive or material)",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Squads of three",
      "tier": 2
     },
     {
@@ -5379,6 +5384,16 @@
      "kind": "special",
      "name": "Wanted notice",
      "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Race notice",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Gender notice",
+     "tier": 2
     },
     {
      "kind": "toggle",

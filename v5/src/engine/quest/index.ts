@@ -21,8 +21,8 @@ import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
 import type { Quest, QuestEstimate } from '../types';
 
-export type { LockedPlace } from './board';
-export { easedNext, hardOpen, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, weeksLeft, HARD_NODE, NIGHTMARE_NODE, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
+export type { LockedPlace, SquadStep } from './board';
+export { easedNext, hardOpen, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
@@ -201,7 +201,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their quality star (roster's rows; the lean budget), not their count
   if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
     for (let i = 0; i < P.quest.innRecruits; i++) {
-      const t = innTicket(s), seek = innSeek(s); // D-0669, D-0690: a named skill comes with every recruit, at worse odds
+      const t = innTicket(s), seek = innSeek(s); // D-0939: the notices' leans on every recruit, free
       s.roster.tickets.push(t);
       prepareUnit(s, t); // D-0721 part 3: the recruit rolled now (at the End week click when the week is prepared), its AI calls asked
       tally(s, 'unknown');

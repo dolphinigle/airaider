@@ -226,8 +226,8 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
       <span className="qb-slots">
         {Array.from({ length: q.size }, (_, i) => <SquadSlot key={i} s={s} q={q} i={i} cs={cs} send={send} goes={goes} />)}
         {next && next.size > q.size && <span className="qb-slot locked">
-          <Slot state="locked" size="md" testid="squad-locked" tip={['Locked', `a Lv ${next.level} fighter opens this slot`, `your ${next.size === 2 ? '2nd' : '3rd'} best fighter is Lv ${next.best}`]} />
-          <span className="qb-lockwhy">Lv {next.level} fighter opens this</span>
+          <Slot state="locked" size="md" testid="squad-locked" tip={['Locked', `Squad size ${next.size} ${next.line}`]} />
+          <span className="qb-lockwhy">{next.short}</span>
         </span>}
       </span>
       <span className="qb-sum">

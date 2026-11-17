@@ -39,7 +39,7 @@
 .sk .sklv { font: 600 .78rem var(--mono); margin-left: 2px; }
 .sks { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .sv { width: 20px; height: 20px; flex: none; display: block; }
-.sv.S-G { color: var(--sG); } .sv.S-P { color: var(--sP); } .sv.S-M { color: var(--sM); }
+.sv.S-G { color: var(--sG); } .sv.S-L { color: var(--sP); } .sv.S-P { color: var(--sP); } .sv.S-M { color: var(--sM); }
 .sv .ck { stroke: var(--svCk); }
 .sb { display: inline-flex; vertical-align: middle; }
 .mk { width: 16px; height: 16px; flex: none; display: block; }

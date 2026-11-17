@@ -212,9 +212,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'War Room': {
     icon: '🗺️', gold: 'Better Maps', role: 'Plan quests here. Its work brings harder, richer quests.', build: 'A table and a map.',
     steps: [s('Map Room', 'Pins, string and tired scouts.'), s('Strategy Hall', 'A sand table of the whole region.'), s('High Command', 'Messengers come and go all day.')],
-    card: 'Richer quests', items: { 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Nightmare quests': 'Nightmare Quests' },
-    // D-0804: the two upgrades that add cards to the board
-    specials: { 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "adds a hard quest to every week's board", 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks: one try, a new one once a squad is sent' },
+    card: 'Richer quests', items: { 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Squads of three': 'Squads of Three', 'Nightmare quests': 'Nightmare Quests' },
+    // D-0804: the two upgrades that add cards to the board; D-0940: the one that opens quests for three
+    specials: { 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "adds a hard quest to every week's board", 'Squads of three': 'opens quests for a squad of three, once you have three fighters', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks: one try, a new one once a squad is sent' },
   },
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
@@ -225,7 +225,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Inn: {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
     steps: [s('Roadside Inn', 'A sign, a stable, a warm meal.'), s('Coaching Inn', 'Coaches stop here every day.'), s('Grand Hostel', 'Every sword for hire passes through.')],
-    card: 'Finds recruits', items: { 'Wanted notice': 'Wanted Notice', Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
+    card: 'Finds recruits', items: { 'Wanted notice': 'Wanted Notice', 'Race notice': 'Race Notice', 'Gender notice': 'Gender Notice', Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
   },
   'Training Ground': {
     icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',

@@ -9,7 +9,7 @@ import { P } from '../params';
 import { NEED_OF, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, overLost, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, overLost, innLookFor, innLooks, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payFactor, payRule } from '../contracts';
@@ -575,7 +575,7 @@ const starNum = (v: number): string => `${Math.floor(v)}${v % 1 ? '½' : ''}★`
  */
 export function innResult(s: GameState): { came: GameState['roster']['tickets']; seek?: string; line: string } | null {
   if (!s.base.buildings.Inn || !s.prep) return null;
-  const came = s.prep.tickets.filter(t => t.from === 'inn'), seek = innSeekOpen(s) ? innSeek(s) : undefined;
+  const came = s.prep.tickets.filter(t => t.from === 'inn'), seek = innLookFor(s); // D-0939: what the notices look for
   if (came.length) return { came, seek: seek || undefined, line: `The Inn${seek ? ` (looking for ${seek})` : ''} brought ${came.length === 1 ? 'a stranger' : `${came.length} strangers`}: meet them next week.` };
   return { came, line: buildingOutput(s, 'Inn') > 0 ? 'The Inn: nobody came this week (the road was quiet).' : 'The Inn: nobody came. It needs someone working in it.' };
 }
@@ -626,13 +626,12 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
     : `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText(s)}`; // D-0795
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
-  // D-0669, D-0690: the Wanted notice's price in the open, beside the odds without it, before it is switched on and while it is
-  const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the star odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;
+  // D-0939: what the notices look for, each a free lean on every recruit (the odds above stand)
+  const looks = grows ? innLooks(s) : [];
   return [
     what,
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
-    // D-0712: and the named skill comes at its lowest star
-    ...(seek === undefined ? [] : seek ? [`Looking for ${seek}: every recruit comes with it at its lowest star (${starNum(minStar(seek))}), and ${lower}.`] : [`Looking for a skill (the Wanted notice): the named skill comes at its lowest star, and ${lower}.`]),
+    ...looks,
     // D-0780: while the Trader place is closed, when it opens
     ...(!grows && (s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells the small stock of goods, and an Unknown turns up only rarely.`] : []),
     ...(idle ? [`With a Trader at work the odds read the Inn's table: at work 1: ${starRow(0).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ')}.`] : [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`]),

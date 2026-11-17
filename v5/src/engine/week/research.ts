@@ -21,7 +21,7 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { starOdds } from '../quest/board';
 import { OFFICE, officeText, payFactor } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, innDealSteps, marketTable, rowMeanStar } from '../roster/index';
+import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, innSteps, marketTable, rowMeanStar, timesText } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -94,7 +94,7 @@ function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
   switch (name) {
     case 'War Room': return Math.round(starOdds(p) * 100);
-    case 'Inn': return r1(rowMeanStar(innDealSteps(p))); // D-0690: read lower while the Wanted notice names a skill
+    case 'Inn': return r1(rowMeanStar(innSteps(p)));
     case 'Market': { const t = marketTable(p); return r1(rowMeanStar(t.steps, t.rows)); } // D-0770
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
@@ -355,8 +355,11 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const extra = nm.specials?.[n.label] ? ` · ${nm.specials[n.label]}` : '';
         return { effect: e('base', `need:${n.item}`, pts, 'points', goods.length ? (durable ? 'lasts' : 'stock') : null), line: `${raisesText(rs)} ${unit}${cond}${extra}` };
       }
-      // D-0690: the Wanted notice's line carries its price (P.quest.innSeekRows)
-      if (n.id === INN_SEEK_NODE && name === 'Inn') return { effect: e('special', 'building', 0, ''), line: `name a skill: every recruit comes with it at its lowest star, the star odds read ${P.quest.innSeekRows} work lower while it is on` };
+      // D-0939: the Inn's notices, each a free lean on every recruit at its strength
+      if (name === 'Inn' && (n.id === INN_SEEK_NODE || n.id === INN_RACE_NODE || n.id === INN_GENDER_NODE)) {
+        const [what, k] = n.id === INN_SEEK_NODE ? ['a skill', P.quest.innSeekStrength] : n.id === INN_RACE_NODE ? ['a race', P.quest.innRaceStrength] : ['a gender', P.quest.innGenderStrength];
+        return { effect: e('special', 'building', 0, ''), line: `name ${what}: a recruit has it ${timesText(k)}, free` };
+      }
       // D-0803: a Forge upgrade raises its work for good, no goods drawn
       if (isForgeUpgrade(name, n)) return { effect: e('eff', 'building', Math.round(P.forge.upgradeMod * 100), '%'), line: `${raisesText(rs)}, for good (no goods drawn)` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
