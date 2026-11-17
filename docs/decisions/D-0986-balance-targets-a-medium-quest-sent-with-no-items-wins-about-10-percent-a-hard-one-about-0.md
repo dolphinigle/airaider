@@ -1,11 +1,11 @@
 ---
 id: D-0986
 title: "Balance targets: a medium quest sent with no items wins about 10%, a hard one about 0%"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-18
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0987          # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
