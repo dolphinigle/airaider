@@ -43,7 +43,7 @@ describe('D-0818: the four human peoples', () => {
     for (const r of HUMAN_RACES) expect(hs.filter(x => x === r).length / hs.length, r).toBeGreaterThan(0.17);
   });
 
-  it('D-0821: one name table: the game name shown, the mask sent to the AI and mapped back; the art key stays "human"', () => {
+  it('D-0821: one name table: the game name shown, the mask sent to the AI and mapped back; each human race has its own art key (E-0354)', () => {
     expect(HUMAN_RACES.map(raceLabel)).toEqual(['Northern human', 'Western human', 'Eastern human', 'Southern human']);
     expect(raceLabel('wolfkin')).toBe('Wolfkin');
     expect(raceForAi('easterner')).toBe('East Asian human');
@@ -55,7 +55,7 @@ describe('D-0818: the four human peoples', () => {
     const s = newGame({ seed: 5 }), m = newMerc(s, { leans: [{ group: 'Trait', kind: 'race', name: 'easterner', strength: 'guaranteed' }, { group: 'Skill', name: 'Cooking', star: 2, strength: 'guaranteed' }] });
     expect(raceOf(m)).toBe('easterner');
     expect(whoText(m)).toContain('Eastern human');
-    expect(artKey(m)).toMatch(/^human-(man|woman)\//);
+    expect(artKey(m)).toMatch(/^easterner-(man|woman)\//); // E-0354: each human race has its own sheets
     expect(styleFits('Beast form', 'southerner')).toBe(true);
     expect(styleFits('Natural weapons', 'northerner')).toBe(false);
   });

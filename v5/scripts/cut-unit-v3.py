@@ -5,13 +5,16 @@
 # on 501 px, feet on GROUND, the torso on the narrow canvas's centre. The GUI shows v3 frames at one scale (look.ts V3_K) and the
 # merc's height comes from the picture itself. The template's yellow head line, when the model copied it, is keyed out.
 #   python3 scripts/cut-unit-v3.py <run> [<run> ...] [-- <race>-<gender>/<key> ...]   (from v5/; runs = E-0213 raw/<run>, later ones win)
+#   EXP=E-0354 ... cuts another experiment's set (the four human races); EXP=E-0359 PREFIX=thrall- cuts the thrall set (D-0861) under
+#   "<race>-<gender>/thrall-<key>" (keys melee, ranged, magic, spirit and the work skills).
 import glob, importlib.util, json, os, sys
 import numpy as np
 from PIL import Image
 from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__)); V5 = os.path.dirname(HERE); EXP = os.path.join(os.path.dirname(V5), 'experiments')
-E13 = os.path.join(EXP, next(d for d in os.listdir(EXP) if d.startswith('E-0213-')))
+E13 = os.path.join(EXP, next(d for d in os.listdir(EXP) if d.startswith(os.environ.get('EXP', 'E-0213') + '-')))
+PREFIX = os.environ.get('PREFIX', '')
 OUT = os.environ.get('OUT_DIR') or os.path.join(V5, 'public', 'img', 'units'); META = os.environ.get('META') or os.path.join(V5, 'src', 'web', 'unit-art.json')
 spec = importlib.util.spec_from_file_location('old', os.path.join(HERE, 'cut-unit-sheets.py')); old = importlib.util.module_from_spec(spec); spec.loader.exec_module(old)
 NAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack']
@@ -155,15 +158,15 @@ if __name__ == '__main__':
         raw = os.path.join(E13, 'raw', run)
         for p in glob.glob(os.path.join(raw, '*-sheet.png')):
             f = os.path.basename(p)[:-len('-sheet.png')]
-            if os.path.exists(os.path.join(raw, f + '-splash.png')): src[f.replace('__', '/')] = raw
+            if os.path.exists(os.path.join(raw, f + '-splash.png')): src[f.replace('__', '/' + PREFIX)] = (raw, f)
     specs = {}
     for f in glob.glob(os.path.join(E13, 'specs', '*.json')):
         t = os.path.basename(f)[:-5]
         for k, v in json.load(open(f)).items():
-            if not k.startswith('_'): specs[f'{t}/{k}'] = v
+            if not k.startswith('_'): specs[f'{t}/{PREFIX}{k}'] = v
     meta = json.load(open(META)); v3 = meta.get('v3', {})
     for key in sorted(only or src):
-        raw = src[key]; f = key.replace('/', '__'); sp = specs[key]
+        raw, f = src[key]; sp = specs[key]
         try: rep = cut(key, os.path.join(raw, f + '-splash.png'), os.path.join(raw, f + '-sheet.png'))
         except SystemExit as e: print(key, 'FAILED', e); continue
         v3[key] = {'cm': sp['height_cm'], **({'posture': sp['posture']} if sp.get('posture') else {})}

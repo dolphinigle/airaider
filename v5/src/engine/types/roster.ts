@@ -44,6 +44,9 @@ export interface Merc {
   id: string;
   name: string;
   thrall: boolean;
+  /** D-0911: a captive's or thrall's art key, fixed when the unit is made ("<race>-<gender>/thrall-<skill>"); it keeps that image for good,
+   *  also when it converts to a merc (the designer: "captives that get CONVERTED to merc doesnt get heir image changes. images are generated once"). */
+  art?: string;
   captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
   pitSkill?: SkillName;    // D-0428: a captive's Training Pit lesson, the one skill it learns (absent: none); the Pit's Trainer output becomes skill XP
   // D-0464 item 2: no stored star. A unit's star is its best skill star, a derived readout for display and flavor only (roster's unitStar)

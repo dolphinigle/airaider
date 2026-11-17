@@ -186,7 +186,7 @@ function findingProblems(ids, exps) {
 // Relative links in our own Markdown (not the frozen archive, not code blocks) must point at real files.
 function linkProblems() {
   const problems = [];
-  const files = execSync('git ls-files --cached --others --exclude-standard -- "*.md"', { cwd: ROOT, encoding: 'utf8' })
+  const files = execSync('git ls-files --cached --others --exclude-standard -- "*.md"', { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 })
     .split('\n').filter(f => f && !f.startsWith('docs/archive/') && !f.startsWith('.claude/worktrees/'));
   for (const f of files) {
     const text = fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '');
@@ -206,7 +206,7 @@ function mapProblems() {
   for (const e of fs.readdirSync(path.join(ROOT, 'docs'), { withFileTypes: true }))
     if (e.isDirectory() && !docsMap.includes(`${e.name}/`)) problems.push(`docs/${e.name}/ is not on the map in docs/README.md`);
   const rootMap = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
-  const files = execSync('git ls-files --cached --others --exclude-standard', { cwd: ROOT, encoding: 'utf8' }).split('\n');
+  const files = execSync('git ls-files --cached --others --exclude-standard', { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 }).split('\n');
   const tops = new Set(files.filter(f => f.includes('/') && !f.startsWith('.')).map(f => f.split('/')[0]));
   for (const d of tops) if (!rootMap.includes(`${d}/`)) problems.push(`${d}/ is not listed in README.md`);
   return problems;

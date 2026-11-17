@@ -558,6 +558,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const arch = unitArchetypes(s.seed, m)[0];
   if (arch) { m.persona = fallbackPersona([arch]); m.archetypes = [arch.name]; }
   m.hp = maxHp(m);
+  if (held) { const k = artKey(m); if (k) m.art = k; } // D-0911: a held unit's image is fixed now and kept, also if it converts to a merc
   return m;
 }
 
@@ -957,8 +958,8 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 }
 /** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
-/** D-0818: the four human peoples share the human sheets (a people's own art would plug in here). */
-const ART_RACE: Record<Race, string> = { northerner: 'human', westerner: 'human', easterner: 'human', southerner: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
+/** D-0818, E-0354: each of the four human races has its own sheets. */
+const ART_RACE: Record<Race, string> = { northerner: 'northerner', westerner: 'westerner', easterner: 'easterner', southerner: 'southerner', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
 /**
  * D-0561 item 13, D-0576: a combat skill's art slug is its fight style's row key in the E-0208 unit art table (E-0213 cut it); Unorthodox has
  * one row per class, and the Spirit class's Nature is "spirit-nature" (the work skill Nature keeps "nature").
@@ -974,15 +975,18 @@ const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'bow
 /** D-0580: Natural weapons and Beast form are one table row each, dealt by race; a merc holding the other race group's style shows its own. */
 const styleArt = (style: string | undefined, cls: string, race: string): string | undefined =>
   style === 'Unorthodox' ? `unorthodox-${cls.toLowerCase()}`
-    : style === 'Natural weapons' || style === 'Beast form' ? (['human', 'elf', 'orc'].includes(race) ? 'beast-form' : 'natural-weapons')
+    : style === 'Natural weapons' || style === 'Beast form' ? (['northerner', 'westerner', 'easterner', 'southerner', 'elf', 'orc'].includes(race) ? 'beast-form' : 'natural-weapons')
       : STYLE_ART[style ?? ''];
 const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
  * that has art (ART_PENDING left out); a combat skill's by its style trait (D-0561 item 13, D-0584); null while its race, gender or skills are
  * not known (the GUI keeps the silhouette). */
-export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['battle'] }): string | null {
+export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['battle'], art?: string, thrall?: boolean, captive?: boolean }): string | null {
+  if (m.art) return m.art; // D-0911: a held unit's art is fixed when it is made
   const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
   if (!race || !gender || !top) return null;
+  // D-0861: a captive or thrall shows the thrall set, one sheet per race, gender and top skill, a combat skill by its class only
+  if (m.thrall || m.captive) return `${race}-${gender}/thrall-${isBattleSkill(top) ? (m.battle?.[0]?.skill ?? top).toLowerCase() : slug(top)}`;
   const b = isBattleSkill(top) ? m.battle?.[0] : undefined, cls = b?.skill ?? top; // D-0585: a second combat skill never picks the art: the fighting one does
   const art = isBattleSkill(top) ? styleArt(styleOf(m)?.name, cls, race) ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
   return `${race}-${gender}/${art}`;

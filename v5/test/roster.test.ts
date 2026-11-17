@@ -633,10 +633,10 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed-heavy');
     expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Ranged: st(2) }, fighter('Ranged', 'Bow')))).toBe('elf-man/animal-handling');
     expect(artKey(unit('catfolk', 'woman', { Melee: st(2) }, fighter('Melee', 'Weapon and shield')))).toBe('catkin-woman/weapon-and-shield'); // the folder name
-    expect(artKey(unit('westerner', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/beast-form');
-    expect(artKey(unit('westerner', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/firearm');
-    expect(artKey(unit('westerner', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/elemental-magic');
-    expect(artKey(unit('westerner', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
+    expect(artKey(unit('westerner', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('westerner-man/beast-form');
+    expect(artKey(unit('westerner', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('westerner-man/firearm');
+    expect(artKey(unit('westerner', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('westerner-woman/elemental-magic');
+    expect(artKey(unit('westerner', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('westerner-woman/dark-magic');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Animal companion')))).toBe('orc-man/animal-companion');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/fae');
     expect(artKey(unit('elf', 'woman', { Spirit: st(2) }, fighter('Spirit', 'Nature')))).toBe('elf-woman/spirit-nature');
@@ -652,9 +652,10 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(topSkill({ skills: { Nature: st(1), Athletics: st(1), Mining: st(1) } })).toBe('Nature');
     expect(topSkill({ skills: { Alchemy: st(2.5), Cooking: st(2.5), Mining: st(1) } })).toBe('Cooking');
   });
-  it('M27: a thrall uses its own sheet; a unit with no skills known has none', () => {
+  it('M27, D-0861, D-0911: a thrall uses the thrall set (combat by class only) and keeps that image when it converts; a unit with no skills known has none', () => {
     const cap = many(20, 2, true);
-    for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
+    for (const c of cap) expect(artKey(c)).toMatch(/^(northerner|westerner|easterner|southerner|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/thrall-(melee|ranged|magic|spirit|[a-z-]+)$/);
+    for (const c of cap) { const k = artKey(c); const freed = { ...c, thrall: false, captive: false }; expect(artKey(freed)).toBe(k); } // the image is fixed (c.art)
     expect(artKey(unit('westerner', 'man', {}))).toBeNull();
   });
   it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; each shows its own row', () => {
