@@ -796,4 +796,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0917](D-0917-bench-a-harder-hard-quest.md) | Bench a harder hard quest (its shown odds sit above the window) | accepted | designer | 2026-11-17 |
 | [D-0918](D-0918-water-moves-from-the-keep-s-tier-1-to-the-discipline-s.md) | Water moves from the thralls' Keep tier 1 to the Discipline tier 1 ("Hauling water") | accepted | designer | 2026-11-17 |
 | [D-0919](D-0919-a-particularly-good-captive-is-won-over-even-at-the-manpower-limit.md) | A particularly good captive is won over even at the manpower limit, the weakest merc let go for it | accepted | designer | 2026-11-17 |
+| [D-0920](D-0920-the-tier-budget-frame-is-a-guideline-not-a-hard-rule.md) | The tier budget (goods framed 1 / 2 / 4 / 8 WP by tier) is a guideline, not a hard rule | accepted | designer | 2026-11-17 |
 <!-- index:end -->
