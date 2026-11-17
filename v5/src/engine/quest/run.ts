@@ -6,7 +6,10 @@ import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
-import { fightMerc, makeFoes, runFight, startHp } from '../fight';
+import { fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
+import { BATTLE_ITEM } from '../data';
+import { giveItem, itemLabel } from '../inventory';
+import { answers, packAtDeparture, packCost } from './items';
 import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakNode } from './dialogue';
@@ -27,9 +30,9 @@ export function goldMult(mercs: Merc[]): number {
  * quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (level ÷ quest level − 1),
  * clamped 5–95%.
  */
-export function checkChance(m: Merc, skill: SkillName, questLevel: number): number {
-  const q = P.quest;
-  return clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!);
+export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string): number {
+  const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? P.items.map : 0; // D-0982: the Map, +30% on a check its carrier takes
+  return clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1) + map, q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
 /** D-0305, D-0308, D-0324: the engine sends the squad's merc with the highest D-0325 level (the best odds at any quest level), then squad order. */
@@ -44,11 +47,15 @@ export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d
 export function startRun(s: GameState, ev: GameEvent[]): GameState {
   const quest = s.quest.board.find(x => x.id === s.quest.plan.quest)!;
   const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
+  // D-0993: the pack departs as planned while the stock still covers it; its upkeep is drawn as the week resolves (runHomeWork)
+  const items = packAtDeparture(s, quest, ev), upkeep = packCost(s, quest, items);
   s.quest.run = {
-    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!)])), // D-0406: Dread Fog starts the squad at half HP
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id])])), // D-0406: Dread Fog starts the squad at half HP
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [],
+    ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).length).length } : {}),
   };
-  const text = `The squad sets out: ${quest.title}.`;
+  if (Object.keys(items).length) s.quest.lastItems = { ...(s.quest.lastItems ?? {}), ...items }; // the artifact: each merc remembers its last item
+  const text = `The squad sets out: ${quest.title}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
@@ -95,12 +102,13 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   if (node.kind !== 'fight') return;
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
-  const mercs = alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes = makeFoes(q, idx, s.rng);
-  const res = runFight({ level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, mercs, foes }, s.rng);
+  const mercs = fightLine(s, alive, run.hp, run.items, run.spent), foes = makeFoes(q, idx, s.rng); // D-0977: each merc's item counted
+  const res = runFight({ level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, ...(q.elite ? { elite: q.elite, soft: !!run.soft } : {}), mercs, foes }, s.rng);
   ev.push(...res.events);
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
   for (const m of res.mercs) {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
+    if (m.spent) (run.spent ??= {})[m.id] = true; // a once-a-quest item used up
     if (!m.downed) continue;
     const name = findMerc(s, m.id)?.name ?? m.id, from = ev.length, died = injure(s, m.id, ev);
     const inj = ev.slice(from).find(e => e.t === 'injury');
@@ -117,9 +125,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     // whole HP (E-0039 playtest r5: the run line read 235.75 HP); shown as a heal event (GUI) and a run log line (both UIs)
     const end = res.events.at(-1)?.at ?? 0, healed: string[] = [];
     for (const m of living(s, run)) {
-      const was = run.hp[m.id] ?? 1, hp = Math.min(maxHp(m), was + Math.round(P.fight.healAfterFight * maxHp(m)));
+      const it = run.items?.[m.id], mx = questMaxHp(m, it), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it) * mx)); // D-0983: the Bandages, the Padded jack
       run.hp[m.id] = hp;
-      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${maxHp(m)}).` }); healed.push(`${m.name} +${hp - was} HP`); }
+      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).` }); healed.push(`${m.name} +${hp - was} HP`); }
     }
     run.fightsWon++;
     run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won
@@ -163,7 +171,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   if (node.kind !== 'check') return;
   const m = checker(living(s, run), node.skill);
   if (!m) { run.result = 'wipe'; return; }
-  const p = checkChance(m, node.skill, run.quest.level), passed = chance(s.rng, p);
+  const p = checkChance(m, node.skill, run.quest.level, run.items?.[m.id]), passed = chance(s.rng, p);
   (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
   const out = passed ? node.pass : node.fail;
   let what: string;
@@ -195,7 +203,11 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   if (node.kind === 'fight') { playFight(s, run, idx, ev); speakAfter(s, run, idx, ev); }
   else playCheck(s, run, idx, ev);
   run.at++;
-  if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';
+  if (!run.result && run.at >= run.quest.nodes.length) {
+    run.result = 'win';
+    // D-0996: a hard or nightmare quest's consumable comes home with a win
+    if (run.quest.itemDrop) { (run.banked.items ??= []).push(run.quest.itemDrop); const text = `Found: ${itemLabel(run.quest.itemDrop)}.`; run.log.push(text); ev.push({ t: 'info', text }); }
+  }
   // quests.md Open details (Claude's reading, E-0039 r4): a wipe keeps what was banked, gold and drops; the
   // injuries are the price (v4's 20% gold and lost drops made one bad fight cost the whole week)
   if ((run.result as Run['result']) === 'wipe') run.log.push('The squad is wiped out.');
@@ -218,9 +230,10 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
   for (const t of run.banked.tickets) prepareUnit(s, t); // D-0721: rolled at departure already; nothing new
+  for (const it of run.banked.items ?? []) giveItem(s, it); // D-0996: the quest's consumable
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
-  ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });
+  ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}${(run.banked.items ?? []).map(i => `, ${itemLabel(i)}`).join('')}.` });
   // D-0426 item 4: a rare Unknown come home (a material one, a high-star recruit or captive) gets its moment (the Reward screen shows it too)
   for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
 }

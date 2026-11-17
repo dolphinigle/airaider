@@ -46,7 +46,7 @@ export { unlockedGoods };
  * Toggles run only if the stock covers their input (D-0308); production makes ticked goods lowest stock first (D-0300);
  * each Patient heals one injury a week for its fee (D-0671). Sets base.flows (made) and base.output. `away`: the squad (slots idle, D-0320).
  */
-export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): WorkLine[] {
+export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upkeep?: Record<string, number>): WorkLine[] {
   const away = [...away0, ...loanedOut(s).filter(u => !away0.includes(u))]; // D-0405: the mercs on a Merc loan are away too (their Job slots idle)
   const ctx = wpCtx(s, away0), gone = ctx.gone, lines: WorkLine[] = []; // ctx.taught: a taught student's home Job idles this week (D-0405)
   s.base.flows = {};
@@ -56,6 +56,13 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
   s.base.made = {};
   s.base.starved = {};
   s.base.masters = 0; // D-0812 point 3: the Thrall masters at work this week (needScore's handled share)
+  // D-0993: the battle items packed this week draw their upkeep first, from the stock the week's consumption draws on (Claude's
+  // reading: the week the quest is sent); the pick was checked against the stock, so it is short only if the stock fell since
+  for (const [g, n] of Object.entries(upkeep ?? {})) {
+    const x = Math.min(n, s.stock[g] ?? 0);
+    s.stock[g] = (s.stock[g] ?? 0) - x; flow(s, g, 'used', x);
+    flowLine(s, g, -x, P.items.building, 'battle items for the quest');
+  }
   for (const name of WORK_ORDER) {
     const b = s.base.buildings[name];
     if (!b) continue;

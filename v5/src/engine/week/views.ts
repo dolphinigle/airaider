@@ -14,6 +14,7 @@ import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payFactor, payRule } from '../contracts';
 import { starOdds } from '../quest/board';
+import { arsenalE } from '../quest/items';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
@@ -470,6 +471,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     value = last = b.rooms.filter(r => r.occupant).length;
   }
   if (name === P.inventory.building) { icon = '📦'; value = last = Math.round(warehouseE(s) * 100) / 100; } // D-0968: its key number is its effectiveness on decay (no work)
+  if (name === P.items.building) { icon = '🛡️'; value = last = Math.round(arsenalE(s) * 100) / 100; } // D-0978: its key number is its effectiveness on the items' goods (no work)
   const idle = jobs.length > 0 && working === 0;
   const short = serves === false ? need : null;
   const blocked = kind === 'goods' ? blockedGoods(p.projected, name) : [];
@@ -485,7 +487,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, workText: kind === 'housing' || name === P.inventory.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, workText: kind === 'housing' || name === P.inventory.building || name === P.items.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**

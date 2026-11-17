@@ -19,21 +19,29 @@ import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
+import { applyPack, itemChoices, repack, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
-export { easedNext, hardOpen, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { easedNext, hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
+export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption } from './items';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
 /** `level` is the goer's skill with its attribute counted ("1 (1.1 with INT 11)", D-0324, D-0325): the line both UIs show by the odds. */
-export function checkPreview(s: GameState, quest: Quest, squad: string[]): { skill: string; unit: string | null; name: string; level: string; chance: number; failsQuest: boolean }[] {
+export function checkPreview(s: GameState, quest: Quest, squad: string[], items = packOf(s, quest)): { skill: string; unit: string | null; name: string; level: string; chance: number; failsQuest: boolean }[] {
   const ms = squad.map(id => findMerc(s, id)!).filter(Boolean);
   return quest.nodes.flatMap(n => {
     if (n.kind !== 'check') return [];
     const m = checker(ms, n.skill);
-    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level) : 0, failsQuest: n.fail.kind === 'fail' }];
+    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level, items?.[m.id]) : 0, failsQuest: n.fail.kind === 'fail' }];
   });
+}
+
+/** D-0993: the pack a quest's odds read: the run's while it is on that quest, else the plan's while the plan is for it. */
+export function packOf(s: GameState, quest: Quest): Record<string, string> | undefined {
+  if (s.quest.run?.quest.id === quest.id) return s.quest.run.items;
+  return s.quest.plan.quest === quest.id ? s.quest.plan.items : undefined;
 }
 
 /** Read helper (board odds, both UIs): the squad a quest's odds are shown for: the plan's when it is for this quest, else the
@@ -114,6 +122,7 @@ export function questChoices(s: GameState): Choice[] {
           out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}/${maxHp(m)}${m.wound ? ' wounded: no medicine' : ''}, injuries ${m.injuries.length}/${P.roster.maxInjuries})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length, hp: m.hp, maxHp: maxHp(m) } });
         }
       }
+      out.push(...itemChoices(s, sel)); // D-0993: each squad merc's battle item, picked on the quest screen
     }
     out.push({ id: 'skip', label: 'No quest this week: everyone works', cmd: { t: 'skipQuest' } });
   }
@@ -155,24 +164,27 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
   switch (cmd.t) {
     case 'selectQuest': {
       const size = q.board.find(x => x.id === cmd.quest)?.size ?? 0;
-      q.plan = { quest: cmd.quest, squad: plan.squad.slice(0, size) }; // the squad picked so far carries over, cut to the new size
+      q.plan = { quest: cmd.quest, squad: plan.squad.slice(0, size), ...(plan.items ? { items: plan.items } : {}) }; // the squad picked so far carries over, cut to the new size
+      trimPack(s); // D-0993: its items with it (none on an easy quest)
+      for (const id of q.plan.squad) if (!q.plan.items?.[id]) repack(s, id);
       return;
     }
     case 'squad': {
       const at = plan.squad.indexOf(cmd.unit);
-      if (cmd.op === 'add' && at < 0) { plan.squad.push(cmd.unit); bark(s, findMerc(s, cmd.unit), 'quest', ev); } // D-0625
-      if (cmd.op === 'remove' && at >= 0) plan.squad.splice(at, 1);
+      if (cmd.op === 'add' && at < 0) { plan.squad.push(cmd.unit); repack(s, cmd.unit); bark(s, findMerc(s, cmd.unit), 'quest', ev); } // D-0625; the artifact: its last item again
+      if (cmd.op === 'remove' && at >= 0) { plan.squad.splice(at, 1); trimPack(s); }
       if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
       return;
     }
     case 'fillSquad': {
       const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
       const free = autoOrder(s, goers(s).filter(m => !plan.squad.includes(m.id))); // as the board's odds pick (shownSquad)
-      while (plan.squad.length < size && free.length) plan.squad.push(free.shift()!.id);
+      while (plan.squad.length < size && free.length) { const id = free.shift()!.id; plan.squad.push(id); repack(s, id); }
       return;
     }
+    case 'packItem': applyPack(s, cmd.unit, cmd.item, ev); return;
     case 'confirmPlan': s.screen = { name: 'base' }; return;
-    case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away
+    case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away (no pack)
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
     case 'target': {

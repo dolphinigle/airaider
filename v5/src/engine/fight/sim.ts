@@ -5,7 +5,7 @@
 
 import { P } from '../params';
 import { chance, float, type RngState } from '../rng';
-import { typeLabel, type DamageType } from '../data';
+import { BATTLE_ITEM, typeLabel, type BattleItemDef, type DamageType } from '../data';
 import type { FightEvent, FightHelp, FightHit, FightInput, FightMerc, FightOutcome, FightResult, FightStat, FightUnit, Foe } from '../types';
 import { rulesFor, type Rules } from './classes';
 
@@ -18,8 +18,10 @@ interface ModFlags {
   keen: number; cleave: number;
   focused: boolean; slayer: boolean; accurate: boolean; warded: boolean; wounding: boolean; charging: boolean; slowStart: boolean;
 }
-interface MercRt { m: FightMerc; r: Rules; fl: ModFlags; hp: number; out: boolean; downed: boolean; next: number; ward: number; wardBy: MercRt | null; dealt: number; taken: number; healed: number }
-interface FoeRt { f: Foe; hp: number; out: boolean; next: number; noHealUntil: number; shield: boolean; healAcc: number }
+// D-0977: `it` the battle item it carries; `itemNext` an attack item's next shot; `spent` its once-a-quest item used (now or before)
+interface MercRt { m: FightMerc; r: Rules; fl: ModFlags; hp: number; out: boolean; downed: boolean; next: number; ward: number; wardBy: MercRt | null; dealt: number; taken: number; healed: number; it?: BattleItemDef; itemNext: number; spent: boolean; usedNow: boolean }
+// D-0983: a coating turns a foe's mechanic off once the carrier hits it (noShield, noThorns; Venom sets noHealUntil for good); D-0982: `rose` an Undying foe that rose once
+interface FoeRt { f: Foe; hp: number; out: boolean; next: number; noHealUntil: number; shield: boolean; healAcc: number; noShield?: boolean; noThorns?: boolean; rose?: boolean }
 
 function modFlags(m: FightMerc): ModFlags {
   const M = P.fight.mods, has = (n: string): boolean => m.mods.some(x => x.mod === n);
@@ -46,16 +48,25 @@ const hpText = (hp: number, max: number): string => `${Math.max(0, Math.round(hp
 export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boolean } = {}): FightResult {
   // quiet (E-0043 r8a): no events, for the odds' sims; the fight itself plays the same
   const F = P.fight, dt = F.dt, events: FightEvent[] = [], quiet = !!opts.quiet;
-  const mods = new Set(input.mods);
-  const mercs: MercRt[] = input.mercs.map(m => ({
-    m, r: rulesFor(m), fl: modFlags(m), hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false,
-    next: m.cooldown * F.opening, // a merc's first attack comes after its cooldown × P.fight.opening (D-0575: two thirds)
-    ward: 0, wardBy: null, dealt: 0, taken: 0, healed: 0,
-  }));
+  const mods = new Set(input.mods), I = P.items;
+  // D-0982, D-0990: the nightmare's elite mod, at its full or softened strength (P.items.elite [full, softened])
+  const elite = input.elite ? I.elite[input.elite]![input.soft ? 1 : 0]! : 0;
+  const ironclad = input.elite === 'Ironclad' ? 1 - elite : 1, frenzy = input.elite === 'Frenzied' ? elite : 1, herc = input.elite === 'Herculean' ? elite : 1;
+  const mercs: MercRt[] = input.mercs.map(m => {
+    const it = m.item ? BATTLE_ITEM[m.item] : undefined;
+    return {
+      m, r: rulesFor(m), fl: modFlags(m), hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false,
+      next: m.cooldown * F.opening, // a merc's first attack comes after its cooldown × P.fight.opening (D-0575: two thirds)
+      ward: 0, wardBy: null, dealt: 0, taken: 0, healed: 0,
+      ...(it ? { it } : {}), itemNext: I.itemCd * F.opening, spent: !!m.spent, usedNow: false, // D-0983: an attack item's first shot after its cd × the opening
+    };
+  });
+  const shoots = (u: MercRt): boolean => !!u.it && (u.it.effect === 'bomb' || u.it.effect === 'explosion' || u.it.effect === 'arcana');
   // combat.md Open details "Form" (E-0043 r8b): the foes' form this fight, a factor on every foe hit, log-uniform
   const form = Math.exp(F.formSpread * Math.sqrt(3) * (2 * float(rng) - 1));
   // D-0315: each foe's first timer starts at a random offset, so its first hit lands within its timer × P.fight.opening, then on its timer
-  const foes: FoeRt[] = input.foes.map(f => ({ f: form === 1 ? f : { ...f, hit: f.hit * form }, hp: f.hp, out: f.hp <= 0, next: f.timer * F.opening * (1 - float(rng)), noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0 }));
+  // D-0982: Frenzied foes attack on a shorter timer, Herculean ones hit harder
+  const foes: FoeRt[] = input.foes.map(f => { const g = form === 1 && frenzy === 1 && herc === 1 ? f : { ...f, hit: f.hit * form * herc, timer: f.timer / frenzy }; return { f: g, hp: f.hp, out: f.hp <= 0, next: g.timer * F.opening * (1 - float(rng)), noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0 }; });
   const lone = foes.length === 1; // Focused counts only in fights that started with one foe
   const boss = input.foes.some(f => f.boss), clockAt = boss ? F.clockBoss : F.clockAt;
   const up = (x: { out: boolean }): boolean => !x.out;
@@ -82,12 +93,31 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   // a unit's fall: out at once, its 'down' event held until the action that felled it is logged (flush)
   const downs: FightEvent[] = [];
   function downFoe(t: number, fo: FoeRt): void {
+    // D-0982: an Undying foe rises once, at its share of max HP (softened: P.items.elite)
+    if (input.elite === 'Undying' && !fo.rose) {
+      fo.rose = true; fo.hp = Math.max(1, fo.f.maxHp * elite);
+      quiet || downs.push({ t: 'heal', at: r1(t), unit: fo.f.id, amount: Math.round(fo.hp), hp: Math.round(fo.hp), text: `${ts(t)} ${fo.f.name} rises again (Undying).` });
+      return;
+    }
     fo.out = true; fo.hp = 0;
     quiet || downs.push({ t: 'down', at: r1(t), unit: fo.f.id, side: 'foe', text: `${ts(t)} ${fo.f.name} falls.` });
   }
   function downMerc(t: number, u: MercRt): void { // D-0305: 0 HP is out of the fight (the quest adds the injury)
+    // the artifact (Smelling salts): once a quest, it stands up at its share of max HP and takes no injury
+    if (u.it?.effect === 'salts' && !u.spent) {
+      u.spent = true; u.usedNow = true; u.hp = u.m.maxHp * P.items.saltsHp;
+      quiet || downs.push({ t: 'heal', at: r1(t), unit: u.m.id, amount: Math.round(u.hp), hp: Math.round(u.hp), text: `${ts(t)} ${u.m.name} gets up (Smelling salts): ${hpText(u.hp, u.m.maxHp)}.` });
+      return;
+    }
     u.hp = 0; u.out = true; u.downed = true;
     quiet || downs.push({ t: 'down', at: r1(t), unit: u.m.id, side: 'merc', text: `${ts(t)} ${u.m.name} is down.` });
+  }
+  /** D-0982: the Healing draught: once a quest, a carrier hurt below its line heals its share of max HP. */
+  function draught(t: number, u: MercRt): void {
+    if (u.it?.effect !== 'draught' || u.spent || u.out || u.hp >= u.m.maxHp * P.items.draughtBelow) return;
+    const h = Math.min(u.m.maxHp - u.hp, u.m.maxHp * P.items.draughtHeal);
+    u.spent = true; u.usedNow = true; u.hp += h;
+    quiet || downs.push({ t: 'heal', at: r1(t), unit: u.m.id, amount: Math.round(h), hp: Math.round(u.hp), text: `${ts(t)} ${u.m.name} drinks a Healing draught: +${num(h)} (${hpText(u.hp, u.m.maxHp)}).` });
   }
   const flush = (): void => { if (downs.length) { events.push(...downs); downs.length = 0; } };
 
@@ -95,9 +125,9 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
    * Damage to a foe: its type, then Evasive's cut on the next hit (a sure hit ignores it and leaves the shield up; a splash
    * never meets it). Overkill is not counted. Returns the hit for the event.
    */
-  function hurtFoe(t: number, u: MercRt, fo: FoeRt, raw: number, sure: boolean, tags: string[], splash = false): FightHit {
-    let dmg = raw * typeMult(u.m.type);
-    if (!quiet) { const tt = typeTag(u.m.type); if (tt) tags.push(tt); }
+  function hurtFoe(t: number, u: MercRt, fo: FoeRt, raw: number, sure: boolean, tags: string[], splash = false, type: DamageType = u.m.type): FightHit {
+    let dmg = raw * typeMult(type) * ironclad; // D-0982: Ironclad foes take less
+    if (!quiet) { const tt = typeTag(type); if (tt) tags.push(tt); if (ironclad < 1) tags.push(`ironclad −${Math.round((1 - ironclad) * 100)}%`); }
     if (fo.shield && !splash) {
       if (!sure) { dmg *= 1 - F.evasiveCut; fo.shield = false; quiet || tags.push(`evasive −${Math.round(F.evasiveCut * 100)}%`); }
       else if (u.fl.accurate && !u.r.sure && !quiet) tags.push('Accurate');
@@ -126,11 +156,11 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
 
   /** Thorns (D-0295, D-0315): a hit that touches a Thorns foe hurts its attacker, a share of the foe's hit; Warded takes none. */
   function thorns(t: number, u: MercRt, fo: FoeRt, hits: FightHit[], actTags: string[]): void {
-    if (!mods.has('Thorns') || !u.r.touch || u.out) return;
+    if (!mods.has('Thorns') || !u.r.touch || u.out || fo.noThorns) return; // D-0983: Coating: Barbs turned this foe's thorns off
     if (u.fl.warded) { if (!actTags.includes('Warded')) actTags.push('Warded'); return; }
     const h = hurtMerc(u, F.thornsShare * fo.f.hit * clock(t) * u.m.damageTaken, ['thorns'], false);
     hits.push(h);
-    if (h.down) downMerc(t, u);
+    if (h.down) downMerc(t, u); else draught(t, u);
   }
 
   /** The text line of one action (D-0556 item 8: one line an action, a reason tag where a rule fired). */
@@ -151,6 +181,8 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     let hit = u.m.hit * (R.front ? 1 + (mercs.find(up) === u ? R.front : -R.front) : 1);
     if (R.rage && !counter) { hit *= 1 + R.rage * (1 - u.hp / u.m.maxHp); if (!quiet && u.hp < u.m.maxHp - EPS) tags.push('furious'); }
     let mult = 1 + fl.bonus;
+    const coat = u.it?.effect === 'coating' ? u.it : undefined; // D-0983: +30% against the fitting foes, their mechanic off once hit
+    if (coat && mods.has(coat.mod!)) { mult += P.items.coating; tags.push(u.it!.name); }
     if (fl.charging && t < M.chargeSeconds) { mult += M.charging; tags.push('Charging'); }
     if (fl.slowStart) { mult += t < M.chargeSeconds ? -M.slowStart : M.slowStart; tags.push('Slow Start'); }
     if (fl.focused && lone) { mult += M.focused; tags.push('Focused'); }
@@ -163,6 +195,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       if (slay) extra.push('Slayer');
       const h = hurtFoe(t, u, fo, raw * (mult + slay), sure, quiet ? extra : [...(crit ? ['crit'] : []), ...extra], splash);
       if (h.down) downFoe(t, fo);
+      if (coat && !fo.out) { if (coat.mod === 'Regenerating') fo.noHealUntil = Infinity; else if (coat.mod === 'Evasive') { fo.noShield = true; fo.shield = false; } else fo.noThorns = true; }
       return h;
     };
     // the targets: a counter the foe that hit it; every foe (Magic); the front two (Double Shot); the weakest (Finishing Shot); else the front foe
@@ -221,10 +254,25 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       if (u.m.damageTaken < 1 - EPS && !quiet) tags.push(u.r.tough ? `tough −${Math.round((1 - u.m.damageTaken) * 100)}%` : `guarded −${Math.round((1 - u.m.damageTaken) * 100)}%`);
       h = hurtMerc(u, fo.f.hit * c * u.m.damageTaken, tags, true);
     }
-    if (h.down) downMerc(t, u);
+    if (h.down) downMerc(t, u); else draught(t, u);
     if (!quiet) { events.push({ t: 'act', at: r1(t), unit: fo.f.id, side: 'foe', kind: 'attack', move: 'attack', hits: [h], help: [], next: r1(fo.next + fo.f.timer), tags: [], text: line(t, fo.f.name, 'attack', [h], [], []) }); flush(); }
     // Counter Strike (D-0556 item 13a): struck, it strikes back at the foe that hit it, a share of its hit
     if (!u.out && !fo.out && u.r.counter && !h.dodged) act(t, u, { share: u.r.counter, at: fo });
+  }
+
+  /** D-0977, D-0983: an attack item's shot on its own timer, from its carrier's damage a second (a Bomb in its element, a Scroll in the caster's). */
+  function shoot(t: number, u: MercRt): void {
+    const fs = livingFoes(), it = u.it!;
+    if (!fs.length) return;
+    const dps = u.m.hit / u.m.cooldown, I = P.items, hits: FightHit[] = [];
+    const type = it.effect === 'bomb' ? it.type! : u.m.type;
+    const targets = it.effect === 'arcana' ? [fs.slice().sort((a, b) => b.hp - a.hp)[0]!] : fs;
+    const raw = dps * I.itemCd * (it.effect === 'bomb' ? I.bombPerFoe : it.effect === 'explosion' ? I.explosionPerFoe : I.arcana);
+    for (const fo of targets) { if (fo.out) continue; const h = hurtFoe(t, u, fo, raw, true, [], true, type); hits.push(h); if (h.down) downFoe(t, fo); }
+    if (!quiet) {
+      events.push({ t: 'act', at: r1(t), unit: u.m.id, side: 'merc', kind: 'item', move: it.name, cls: u.m.cls, type, hits, help: [], next: r1(u.next), tags: [it.name], text: line(t, u.m.name, it.name, hits, [], []) });
+      flush();
+    }
   }
 
   let outcome: FightOutcome | null = null, t = 0, clocked = false;
@@ -236,7 +284,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   const skip = !mods.has('Regenerating');
   const quietUntil = (k: number): number => {
     let x = Infinity;
-    for (const u of mercs) if (!u.out) x = Math.min(x, u.next);
+    for (const u of mercs) if (!u.out) x = Math.min(x, u.next, shoots(u) ? u.itemNext : Infinity);
     for (const fo of foes) if (!fo.out) x = Math.min(x, fo.next);
     let next = Math.max(k + 1, Math.floor((x - EPS) / dt) - 1);
     if (mods.has('Evasive')) next = Math.min(next, (Math.floor(k / renew) + 1) * renew);
@@ -246,7 +294,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   for (let k = 1; k <= ticks && !outcome; k++) {
     t = k * dt;
     if (!clocked && k >= clockTick) { clocked = true; quiet || events.push({ t: 'clock', at: r1(t), rate: F.clockRate, text: `${ts(t)} The clock: the foes enrage, their hits grow ${Math.round(F.clockRate * 100)}% a second.` }); }
-    if (mods.has('Evasive') && k % renew === 0) for (const fo of foes) if (!fo.out) fo.shield = true; // renewed every 4 s
+    if (mods.has('Evasive') && k % renew === 0) for (const fo of foes) if (!fo.out && !fo.noShield) fo.shield = true; // renewed every 4 s (not after Paralysis)
     if (mods.has('Regenerating')) for (const fo of foes) { // foes heal over time, none under no-heal (D-0294, D-0315)
       if (fo.out || fo.noHealUntil > t + EPS) continue;
       const heal = Math.min(fo.f.maxHp - fo.hp, F.regenPerSec * fo.f.maxHp * dt);
@@ -265,6 +313,13 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       if (!livingMercs().length) { outcome = 'wipe'; break; }
     }
     if (outcome) break;
+    for (const u of mercs) { // D-0977: the attack items, each on its own timer ("the one time rule ... should depend on the items")
+      if (u.out || !shoots(u) || t < u.itemNext - EPS) continue;
+      u.itemNext = t + P.items.itemCd;
+      shoot(t, u);
+      if (!livingFoes().length) { outcome = 'win'; break; }
+    }
+    if (outcome) break;
     for (const fo of foes) {
       if (fo.out || t < fo.next - EPS) continue;
       attack(t, fo);
@@ -281,7 +336,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   events.push({ t: 'fightEnd', at: r1(t), outcome, stats, text: `${ts(t)} ${endText}.${table}` });
   return {
     outcome, won: outcome === 'win', seconds: r1(t), events,
-    mercs: mercs.map((u, i) => ({ ...stats[i]!, hp: u.downed ? 0 : Math.max(u.out ? 0 : 1, Math.round(u.hp)), downed: u.downed })),
+    mercs: mercs.map((u, i) => ({ ...stats[i]!, hp: u.downed ? 0 : Math.max(u.out ? 0 : 1, Math.round(u.hp)), downed: u.downed, ...(u.usedNow ? { spent: true } : {}) })),
     skillUse: Object.fromEntries(mercs.map(u => [u.m.id, [u.m.skill]])),
   };
 }

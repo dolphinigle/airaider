@@ -203,7 +203,7 @@ export interface WeekLog {
   stockUnits: number;      // total units in stock after the week
   wages: number;           // gold paid this week (piles: gold above 20 weeks of wages)
   treatment?: number;      // D-0662: treatment fees paid this week
-  quest: { difficulty: string; level: number; outcome: string; gold?: number } | null; // gold: what the quest paid home (D-0600: a rich quest beats the last few)
+  quest: { difficulty: string; level: number; outcome: string; gold?: number; items?: number; right?: number; elite?: string } | null; // gold: what the quest paid home (D-0600: a rich quest beats the last few); items, right: the pack and how many of it answered the card (D-0993); elite: a nightmare's mod
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it

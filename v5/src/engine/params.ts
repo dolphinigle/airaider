@@ -873,6 +873,40 @@ innRows: [
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
+    // D-0996 (Claude's preliminary values, the balancer's to refine): a consumable's value in WP by its rarity tier, valueWp x valueGrowth^tier
+    // (Common 4, Uncommon 12, Rare 38, Epic 115, Legendary 352 WP): the quest budget's own unit, so drops can be priced into rewards
+    valueWp: 4, valueGrowth: 1.75,
+  },
+
+  // ------------------------------------------------------------ battle items and the Arsenal (D-0977 to D-0993; the Quest Rework artifact)
+  // Every number a starting value for the balancer (D-0993 item 6). Effects in fight/sim.ts and quest/run.ts; the list in data/battleItems.ts.
+  items: {
+    building: 'Arsenal',     // D-0978: the staffless building that unlocks them
+    tierStep: 0.1,           // D-0978 ("formula is same with effectiveness of warhoues"): E = 1 + this a tier step; every item's goods x 1/E
+    // D-0991 (Claude's proposal, the artifact section 4): an item's upkeep is this share of the quest's pay (its budget) in its good's
+    // value (units = share x pay / the good's unit value in gold), x 1/E; a two-good item splits it half and half
+    share: 0.12,
+    easySlots: false,        // D-0991 (Claude's proposal, the artifact section 11): an easy quest has no item slots
+    bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
+    whetstone: 0.25,         // D-0983: +25% damage all quest
+    jack: 0.25,              // D-0983: +25% max HP all quest
+    map: 0.3,                // D-0982: +30% on a check it takes (added to the odds, clamped as checks are)
+    draughtBelow: 0.5, draughtHeal: 0.5, // D-0982: once a quest, below 50% HP, heals 50% of max HP
+    saltsHp: 0.3,            // the artifact: once a quest, at 0 HP it stands up at 30% HP and takes no injury
+    // D-0983: a Bomb or a Scroll adds about 20% to its carrier's damage. Each fires every `cd` s (its first at cd x P.fight.opening);
+    // a hit = share x the carrier's damage a second on one target (hit / cooldown) x cd. Bombs and Explosion hit every foe (perFoe each,
+    // so a swarm pays most: Ranged single-target at 3 foes about +24%); Arcana hits the strongest foe (the boss) for `arcana`
+    itemCd: 6, bombPerFoe: 0.08, explosionPerFoe: 0.2, arcana: 0.6,
+    coating: 0.3,            // D-0983: +30% damage against the fitting foes (the quest has the mod); the foe it hits loses the mechanic for the fight
+    charm: 0.2,              // D-0983 (Claude's x, the artifact): +20% damage to the squad's mercs of the charm's class
+    // D-0982: the elite mods, [full, softened]: Undying rises at this share of max HP; Ironclad takes this share less damage; Frenzied
+    // attacks this many times as fast; Herculean hits this many times as hard
+    elite: { Undying: [1, 0.3], Ironclad: [0.6, 0.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,
+    // D-0996 (Claude's): a hard quest drops a consumable this often, a nightmare this often (on a win, on top of the pay)
+    consumableDrop: { hard: 0.25, nightmare: 0.5 } as Record<string, number>,
+    // D-0996 (Claude's, the record's starting weights): a drop's rarity tier weights, Uncommon (2) to Epic+ (7); "Legendary and above"
+    // (tiers 8 to 12) share the last weight by the Inventory's tierWeight
+    dropWeights: [60, 15, 13, 6, 4, 1.5] as number[], dropTop: 0.5,
   },
 
   // ------------------------------------------------------------ AI (stage 6)

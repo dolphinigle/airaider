@@ -8,7 +8,7 @@
 
 import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
-import { CLASS_RULE, MOVES, typeLabel, type BattleSkill, type DamageType } from '../data';
+import { BATTLE_ITEM, CLASS_RULE, MOVES, typeLabel, type BattleSkill, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
 import { abilityLevel, attackOf, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
@@ -50,6 +50,31 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
     damageTaken: (1 - (R.tough ?? 0)) * (has('Guarded') ? 1 - M.guarded : 1),
     crit: F.critChance + (hasTrait(m, 'Sharp-eyed') ? T.sharpCrit : 0),
   };
+}
+
+// ------------------------------------------------------------ battle items in the fight's input (D-0977, D-0983)
+
+/** D-0983: a merc's max HP on a quest with its item (the Padded jack's +25%). */
+export const questMaxHp = (m: Merc, item?: string): number => Math.round(maxHp(m) * (item && BATTLE_ITEM[item]?.effect === 'jack' ? 1 + P.items.jack : 1));
+/** D-0983: the share of max HP a merc heals after a won fight: D-0324's, plus the Bandages'. */
+export const healShare = (item?: string): number => P.fight.healAfterFight + (item && BATTLE_ITEM[item]?.effect === 'bandages' ? P.items.bandages : 0);
+/** D-0990: does the squad's pack soften the quest's elite mod (its T4 item carried by anyone in the squad: the whole squad, all quest)? */
+export const softens = (q: Pick<Quest, 'elite'>, items: Record<string, string> | undefined): boolean =>
+  !!q.elite && Object.values(items ?? {}).some(i => BATTLE_ITEM[i]?.elite === q.elite);
+
+/**
+ * The fight line with each merc's battle item counted (D-0977: an item works for its carrier): its fightMerc at `hp`, the
+ * Whetstone's damage and the Padded jack's max HP in, a Charm's lift on the line's mercs of its class (the carrier never lifts
+ * itself), the item and whether its once-a-quest use is spent. The sim plays the rest (draught, salts, attack items, coatings).
+ */
+export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, items?: Record<string, string>, spent?: Record<string, boolean>): FightMerc[] {
+  const charms = ms.flatMap(m => { const d = BATTLE_ITEM[items?.[m.id] ?? '']; return d?.effect === 'charm' ? [{ by: m.id, cls: d.charm! }] : []; });
+  return ms.map(m => {
+    const item = items?.[m.id], def = item ? BATTLE_ITEM[item] : undefined, fm = fightMerc(s, m, hp[m.id] ?? 1);
+    const lift = charms.filter(c => c.by !== m.id && c.cls === fm.cls).length * P.items.charm, whet = def?.effect === 'whetstone' ? P.items.whetstone : 0;
+    if (!def && !lift) return fm;
+    return { ...fm, ...(def ? { maxHp: questMaxHp(m, item), item } : {}), hit: fm.hit * (1 + whet + lift), ...(spent?.[m.id] ? { spent: true } : {}) };
+  });
 }
 
 /** D-0583: a merc's damage change at a place in the squad (the front or behind), as a signed share: Melee +0.1 at the front. */
@@ -148,7 +173,10 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
 export function estimateFight(input: FightInput): FightEstimate {
   const F = P.fight, M = F.mods, mods = new Set(input.mods);
   const mercs = input.mercs.filter(m => m.hp > 0), foes = input.foes.filter(f => f.hp > 0), n = foes.length;
-  const foeHp = foes.reduce((a, f) => a + f.hp, 0), squadHp = mercs.reduce((a, m) => a + m.hp, 0);
+  // D-0982: the elite mod, roughly: Undying adds its rise to the foes' HP, Ironclad cuts the squad's damage, Frenzied and Herculean grow the foes' damage
+  const el = input.elite ? P.items.elite[input.elite]![input.soft ? 1 : 0]! : 0;
+  const rise = input.elite === 'Undying' ? 1 + el : 1, clad = input.elite === 'Ironclad' ? 1 - el : 1, fury = input.elite === 'Frenzied' || input.elite === 'Herculean' ? el : 1;
+  const foeHp = foes.reduce((a, f) => a + f.hp, 0) * rise, squadHp = mercs.reduce((a, m) => a + m.hp, 0);
   const avgAlive = (n + 1) / 2, bossShare = foeHp ? foes.filter(f => f.boss).reduce((a, f) => a + f.hp, 0) / foeHp : 0;
   const typeMult = (t: DamageType | null): number => (!t ? 1 : t === input.weak ? F.typeWeak : t === input.resist ? (input.immune ? F.typeImmune : F.typeResist) : 1);
   const all = mercs.map(m => ({ m, R: rulesFor(m), has: (x: string) => m.mods.some(y => y.mod === x) }));
@@ -176,7 +204,7 @@ export function estimateFight(input: FightInput): FightEstimate {
     const sure = !!R.sure || has('Accurate');
     const counter = R.counter && m === mercs[0] ? R.counter * m.cooldown * foeRate : 0; // Counter Strike: a share of its hit each time it is hit in front
     const rate = (m.hit / m.cooldown) * (1 + rallyOf(m)) * mult * typeMult(m.type) * (1 + (R.front ? (m === lead ? R.front : -R.front) : 0));
-    return sum + rate * ((1 + counter) * (sure ? 1 : 1 - cutFront) + back * (sure ? 1 : 1 - cutBack) + splash);
+    return sum + clad * rate * ((1 + counter) * (sure ? 1 : 1 - cutFront) + back * (sure ? 1 : 1 - cutBack) + splash);
   }, 0);
   // Regenerating: a hurt foe heals 3%/s of its max HP unless it cannot heal (Withering Blast, Wounding); the hurt ones are the
   // front foe plus those the reach past the front keeps hurt
@@ -196,7 +224,7 @@ export function estimateFight(input: FightInput): FightEstimate {
   // the foes: damage a second (falling as foes die), the front merc's dodge and damage taken (Tough, Guarded), the pushes;
   // Spirit's heals and wards give some back; the clock grows the hits past its start; Thorns on every touching hit
   const front = mercs[0], boss = foes.some(f => f.boss), clockAt = boss ? F.clockBoss : F.clockAt;
-  const foeDps0 = foes.reduce((a, f) => a + f.hit / f.timer, 0) * (n ? (n + 1) / (2 * n) : 0);
+  const foeDps0 = fury * foes.reduce((a, f) => a + f.hit / f.timer, 0) * (n ? (n + 1) / (2 * n) : 0);
   const avgTaken = mercs.length ? mercs.reduce((a, m) => a + m.damageTaken * (1 - m.dodge), 0) / mercs.length : 1;
   const frontTaken = front ? front.damageTaken * (1 - front.dodge) : 1, taken = 0.6 * frontTaken + 0.4 * avgTaken;
   const pushed = n ? Math.min(0.5, all.reduce((a, x) => a + (x.R.push ? (x.R.push / x.m.cooldown) * (x.R.all ? 1 : 1 / n) : 0), 0)) : 0; // a push removes push ÷ timer of one foe's attack
@@ -225,9 +253,10 @@ export function estimateFight(input: FightInput): FightEstimate {
   return { power: Math.round(power), foePower: Math.round(foePower), ratio: Math.round(ratio * 100) / 100, win: Math.round(win * 100) / 100, seconds: Math.round(seconds * 10) / 10, hpLost: Math.round(hpLost), note };
 }
 /** The HP a merc starts a quest with: its HP now, less D-0406's Dread Fog (a share of its max HP, never below 1). */
-export function startHp(s: GameState, m: Merc): number {
-  const hp = m.hp || maxHp(m), share = startHpShare(s);
-  return share >= 1 ? hp : Math.max(1, Math.min(hp, Math.round(maxHp(m) * share)));
+export function startHp(s: GameState, m: Merc, item?: string): number {
+  const hp0 = m.hp || maxHp(m), share = startHpShare(s);
+  const hp = share >= 1 ? hp0 : Math.max(1, Math.min(hp0, Math.round(maxHp(m) * share)));
+  return item && BATTLE_ITEM[item]?.effect === 'jack' ? Math.round(hp * (1 + P.items.jack)) : hp; // D-0983: the Padded jack's +25% from the start
 }
 
 /**
@@ -285,11 +314,13 @@ const ODDS = new Map<string, QuestEstimate>();
  * the gate odds beside these). The rng is local, seeded from the quest and node, never s.rng; the same seeds for every squad,
  * so squads compare on the same luck. Memoized on everything it reads, so a UI may call it every render.
  */
-function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>, from: number, runs: number): QuestEstimate {
+function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>, from: number, runs: number, items?: Record<string, string>, spent0?: Record<string, boolean>): QuestEstimate {
   const nodes = q.nodes.map((n, i) => (i >= from && n.kind === 'fight' ? i : -1)).filter(i => i >= 0);
-  const base = Object.fromEntries(ms.map(m => [m.id, fightMerc(s, m, 1)]));
-  const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.weak, q.resist, q.immune, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
-    P.fight, P.quest.enemyBudget, P.quest.bossShare, P.quest.sizeThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
+  // D-0977: each merc's line entry with its item counted (the Charms read the whole squad); `spent` its once-a-quest item used already
+  const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0), base = Object.fromEntries(line0.map(f => [f.id, f]));
+  const soft = softens(q, items);
+  const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.weak, q.resist, q.immune, q.elite, soft, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
+    P.fight, P.items, P.quest.enemyBudget, P.quest.bossShare, P.quest.sizeThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));
@@ -299,25 +330,28 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   for (let k = 0; k < runs && ms.length && nodes.length; k++) {
     if (k === Math.min(F.oddsFirstRuns, Math.ceil(runs / 2)) && (wins === 0 || wins === k)) break; // every run so far won, or every one lost: settled
     const rng = seedRng((seed0 + Math.imul(k + 1, 0x9e3779b9)) >>> 0);
-    const hp = { ...hp0 }, inj: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, m.injuries.length]));
+    const hp = { ...hp0 }, inj: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, m.injuries.length])), spent: Record<string, boolean> = { ...spent0 };
     let line = ms, cleared = true, d = 0, died = false;
     for (let j = 0; j < nodes.length && cleared; j++) {
       const pj = per[j]!;
       pj.reached++;
-      const input: FightInput = { level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, mercs: line.map(m => ({ ...base[m.id]!, hp: hp[m.id]! })), foes: foes[j]! };
+      // a Charm lifts only the line it stands in, so a fallen carrier's charm goes with it (fightLine on the living line)
+      const lineNow = line.length === ms.length ? line.map(m => base[m.id]!) : fightLine(s, line, hp, items, spent);
+      const input: FightInput = { level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, ...(q.elite ? { elite: q.elite, soft } : {}), mercs: lineNow.map(f => ({ ...f, hp: hp[f.id]!, ...(spent[f.id] ? { spent: true } : {}) })), foes: foes[j]! };
       pj.quick ??= estimateFight(input);
       const r = runFight(input, rng, { quiet: true });
       pj.seconds += r.seconds;
       for (const x of r.mercs) {
         pj.lost += hp[x.id]! - (x.downed ? 0 : x.hp);
         hp[x.id] = x.downed ? 1 : x.hp; // D-0305: back at 1 HP in the next fight
+        if (x.spent) spent[x.id] = true;
         if (!x.downed) continue;
         d++;
         if (++inj[x.id]! > P.roster.maxInjuries) { line = line.filter(m => m.id !== x.id); died = true; } // D-0305: the 4th injury kills
       }
       if (!r.won) { cleared = false; if (r.outcome === 'stall') pj.stalls++; break; }
       pj.won++;
-      for (const m of line) hp[m.id] = Math.min(maxHp(m), hp[m.id]! + Math.round(F.healAfterFight * maxHp(m))); // D-0324
+      for (const m of line) { const mx = questMaxHp(m, items?.[m.id]); hp[m.id] = Math.min(mx, hp[m.id]! + Math.round(healShare(items?.[m.id]) * mx)); } // D-0324; D-0983: the Bandages, the Padded jack
     }
     done++; wins += cleared ? 1 : 0; downs += d; hurt += d ? 1 : 0; dies += died ? 1 : 0;
   }
@@ -346,9 +380,9 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
  * A quest's shown odds for `squad` (merc ids in order) at their HP now: the board, the squad picker and the auto-player
  * (playOut from the first node). `runs` defaults to P.fight.oddsRuns.
  */
-export function estimateQuest(s: GameState, q: Quest, squad: string[], runs = P.fight.oddsRuns): QuestEstimate {
+export function estimateQuest(s: GameState, q: Quest, squad: string[], runs = P.fight.oddsRuns, items?: Record<string, string>): QuestEstimate {
   const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
-  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, startHp(s, m)])), 0, runs);
+  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, startHp(s, m, items?.[m.id])])), 0, runs, items);
 }
 
 /**
@@ -370,5 +404,5 @@ export function restOfRun(s: GameState): QuestEstimate | null {
   const run = s.quest.run, q = run?.quest;
   if (!run || !q || run.result || !q.nodes.some((n, i) => i >= run.at && n.kind === 'fight')) return null;
   const ms = run.squad.filter(id => !run.deaths.includes(id)).map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
-  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, run.hp[m.id] ?? 1])), run.at, P.fight.oddsRuns);
+  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, run.hp[m.id] ?? 1])), run.at, P.fight.oddsRuns, run.items, run.spent);
 }
