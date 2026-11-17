@@ -542,7 +542,7 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(moraleLevelFor(0)).toBe(2);
     expect(moraleLevelFor(-2)).toBe(1);
     expect(moraleLevelFor(7.6)).toBe(9); // D-0936 (E-0365): the climbing requirement
-    expect(moraleLevelFor(34.9)).toBe(13);
+    expect(moraleLevelFor(44.9)).toBe(13);
     expect(moraleLevelFor(219)).toBe(19);
     expect(moraleLevelFor(220)).toBe(20);
   });

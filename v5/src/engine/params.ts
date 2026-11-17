@@ -259,10 +259,10 @@ export const P = {
     // basket (5.68 -> 3.46 WP a merc-week) is what a top home worker makes net of wage at week 211-240 (6.1 WP, 26 g)
     // D-0927, D-0928 (E-0365 paper-x.ts): itemWp is X, the WP a week ONE item draws (units = X / goodValue), whatever else is on; was a
     // share of the split basket (basketQ 0.15 x 1 / 1.5 / 3.5 / 7 over the items on). D-0929, D-0931: a good raised to tier T draws X[T]
-    // and gives tier T's points. D-0936: a Morale point's price is fixed, X[T] = c x T, c 0.018 (the climb lives in forLevel below):
-    // every need to tier 1 / 2 / 3 / 4 is 0.09 / 0.67 / 1.53 / 2.75 WP a merc-week (main 0.75 / 1.26 / 2.09 / 3.49; 44% of Lv 20's spine,
-    // near the guide's 40% pattern), every good raised to tier 4 (for Lv 20) 3.9
-    itemWp: [0.018, 0.036, 0.054, 0.072],
+    // and gives tier T's points. D-0936: a Morale point's price is fixed, X[T] = c x T (the climb lives in forLevel below). E-0365 x3:
+    // at c 0.018 Morale was too cheap to bind (mean Morale 87 at week 120 against 14 for the mean merc's Lv 11; Morale-walled 8%, at the
+    // gate 17-22%, both under their windows) -> c 0.025: every need to tier 1 / 2 / 3 / 4 is 0.13 / 0.93 / 2.13 / 3.83 WP a merc-week
+    itemWp: [0.025, 0.05, 0.075, 0.1],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
@@ -282,7 +282,9 @@ export const P = {
     // Lv 18 119, Lv 20 220; the Lv 19 -> 20 step, 58, is 100x the Lv 4 -> 5 one); every need through tier 1 / 2 / 3 / 4 with its service
     // supports about Lv 9 / 14 / 17 / 19 (D-0300's anchors, the top a level lower), and Lv 20 needs goods raised on their bars (D-0931).
     // Lv 3-6 keep BT-002's 1.5 / 2.5 / 3 / 3.5. Was 4 / 4.5 / 5 at Lv 7-9, 18 / 27 / 35 / 42 / 44 at Lv 10-14, 60 / 73 / 87 / 95 / 125 / 165
-    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4.1, 5.6, 7.6, 10.3, 13.9, 18.9, 25.7, 35, 47.5, 64.5, 87.7, 119, 162, 220],
+    // E-0365 x3: the 1.36x-a-level curve left Lv 10-15 too cheap (Morale 31 / 87 at weeks 60 / 120 for a mean Lv 8 / 11): the middle
+    // rises toward main's and past it, the top keeps 220 (the Lv 19 -> 20 step, 60, is 120x the Lv 4 -> 5 one and 9x the Lv 9 -> 10 one)
+    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4.1, 5.6, 7.6, 14, 20, 27, 35, 45, 58, 75, 95, 120, 160, 220],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
