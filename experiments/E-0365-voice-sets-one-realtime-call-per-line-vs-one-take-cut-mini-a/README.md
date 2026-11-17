@@ -5,7 +5,7 @@ date: 2026-11-17
 status: done
 type: lab
 question: Does voicing a set one realtime call per line or sound (no cutter) beat one take chopped, on price and on sound, on mini and full?
-verdict: "Per item costs the same as one take (mini $0.011, full $0.035 a set), needs no cutter and no whole-set retakes; full said 96 of 96 items clean, mini 94 of 96 (each fixed by a $0.001 one-item re-roll); sound quality is the designer's ear (listening page)"
+verdict: "Per item costs the same as one take (mini $0.011, full $0.035 a set), needs no cutter and no whole-set retakes; full said 96 of 96 items clean, mini 94 of 96 (each fixed by a $0.001 one-item re-roll); the designer: per entry is DEFINITELY better, raspy etc clearer; redo all on full"
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -37,3 +37,5 @@ The designer (verbatim): "previously for dialogue we ask ai to generate verythin
 ## Verdict
 
 On price and reliability, per item wins: same cost, no cutter, item-level re-rolls, and the full model got all 96 items clean, including the four sets the cutter never fixed. Mini is a third of the price but went off-script twice in 96 (once it chatted back). Sound quality waits on the designer's listen.
+
+**The designer's verdict (2026-11-17, verbatim):** "ok per entry is DEFINITELY better. in particular, things like raspy etc is a lot clearer here. ok lets redo them with full, and probably we want to also add voices for thralls too." Next: review the style toolbox now that the qualities carry (the designer asked for the list and suggestions first), then the 251-set redo per item on full, then thrall voices.
