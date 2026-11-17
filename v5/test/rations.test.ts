@@ -115,12 +115,12 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     consumeNeeds(s, []);
     expect(s.roster.mercs[0]!.needs.Food ?? 0).toBeGreaterThan(bare);
   });
-  it('D-0903: thralls draw the five basics as a ration (the Keep\'s water, vegetables, herbs and linen, the Discipline\'s wood), no Terror; captives in the pens draw nothing', () => {
+  it('D-0903, D-0918: thralls draw the five basics as a ration (the Keep\'s vegetables, herbs and linen, the Discipline\'s wood and water), no Terror; captives in the pens draw nothing', () => {
     const s = newGame({ seed: 4 }), m = s.roster.mercs.pop()!;
     m.thrall = true; s.roster.thralls.push(m);
     for (const g of Object.values(RATION_GOOD)) s.stock[g] = 100;
     const before = { ...s.stock }, q = P.morale.basketQ * P.morale.dreadFactor;
-    const thrall: Record<string, number> = { water: q / 4, vegetables: q / 4, herbs: q / 4, linen: q / 4, wood: q };
+    const thrall: Record<string, number> = { water: q / 2, vegetables: q / 3, herbs: q / 3, linen: q / 3, wood: q / 2 };
     consumeNeeds(s, []);
     for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
       const g = RATION_GOOD[need]!;

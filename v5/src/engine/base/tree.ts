@@ -26,37 +26,45 @@ export const isDread = (need: string): boolean => need === 'Keep' || need === 'D
 /** The first-listed recipe at a good's first source; [] for a good gathered from nothing. */
 const firstRecipe = (good: string): string[] => GOODS[good]?.sources[0]?.recipes[0] ?? [];
 
-/** E-0363 (D-0915): a good's tier frame (P.base.goodValueWp), its value. */
-const frameOf = (good: string): number => P.base.goodValueWp[(GOODS[good]?.tier ?? 1) - 1]!;
+/** The frame's reading of a good's worth: its first recipe's inputs at this reading + that recipe's own work (≈ the tier frame).
+ *  Only unitWork reads it, to back a recipe's own work out of the frame; every price reads goodValue (D-0800). */
+const framedValue = (good: string): number => firstRecipe(good).reduce((a, x) => a + framedValue(x), 0) + unitWork(good, firstRecipe(good));
 
 /**
  * A unit's own work in WP (D-0302: "a unit costs its own work in WP"), what a tile running `recipe` pays a unit. D-0894: the good's
- * tier frame (P.base.goodValueWp) less THAT recipe's inputs (at their frames), at least P.base.minUnitWork; a source gathered
+ * tier frame (P.base.goodValueWp) less THAT recipe's inputs (their frame reading), at least P.base.minUnitWork; a source gathered
  * from nothing (`[]`) pays the whole frame. `recipe` absent: the good's first recipe at its first source (a reading with no tile).
  */
 export function unitWork(good: string, recipe: string[] = firstRecipe(good)): number {
-  if (!GOODS[good]) return 1;
-  return Math.max(P.base.minUnitWork, frameOf(good) - recipe.reduce((a, x) => a + frameOf(x), 0));
+  const g = GOODS[good];
+  if (!g) return 1;
+  const inputs = recipe.reduce((a, x) => a + framedValue(x), 0);
+  return Math.max(P.base.minUnitWork, P.base.goodValueWp[g.tier - 1]! - inputs);
 }
 
+let VALUES: Map<string, number> | undefined, VALUES_OF: number[] = []; // the frame and minimum it was computed on (a bench --set may change them)
 /**
- * E-0363 (D-0915): the units of EACH input a unit of `good` draws on `recipe`: 1 while the inputs and the own work fit the tier frame,
- * less where they would pass it, so every recipe costs exactly its good's frame (inputs x share + own work). E-0362's paper table had
- * 46 of 75 goods' values over their frames (bread 6.5 at a tier-3 frame of 4, sweets 25.5 at 8) and seven recipes dearer than their
- * good (the meal from meat 7.5 for a 5.5 meal): with the share no recipe loses work and the frame is every good's value again.
- */
-export function inputShare(good: string, recipe: string[] = firstRecipe(good)): number {
-  const inputs = recipe.reduce((a, x) => a + frameOf(x), 0);
-  return inputs > 0 ? Math.min(1, (frameOf(good) - unitWork(good, recipe)) / inputs) : 1;
-}
-
-/**
- * D-0302, D-0800, E-0363 (D-0915): a good's value in WP is its tier frame (P.base.goodValueWp 1 / 2 / 4 / 8). Every recipe makes it for
- * exactly that (its inputs at inputShare plus its own work), so the cheapest way and every other way cost the same. Every price in WP
- * or gold reads it.
+ * D-0302, D-0800: a good's value is the WP to make it the cheapest way: over every source's recipes (a gathered source's recipe is
+ * nothing), the inputs plus that recipe's own work (D-0894), the lowest. Computed, never set, once for every good: costs relaxed to a
+ * fixed point, so a recipe cycle never lowers a value (every own work is above 0). Every price in WP or gold reads it.
  */
 export function goodValue(good: string): number {
-  return frameOf(good);
+  const f = P.base.goodValueWp;
+  if (!VALUES || f[0] !== VALUES_OF[0] || f[1] !== VALUES_OF[1] || f[2] !== VALUES_OF[2] || f[3] !== VALUES_OF[3] || P.base.minUnitWork !== VALUES_OF[4]) {
+    VALUES_OF = [...f, P.base.minUnitWork];
+    const v = new Map<string, number>(Object.keys(GOODS).map(g => [g, Infinity]));
+    for (let changed = true; changed;) {
+      changed = false;
+      for (const [g, def] of Object.entries(GOODS)) {
+        let next = Infinity;
+        for (const src of def.sources) for (const r of src.recipes.length ? src.recipes : [[]]) next = Math.min(next, r.reduce((a, x) => a + (v.get(x) ?? Infinity), 0) + unitWork(g, r));
+        if (next < v.get(g)! - 1e-12) { v.set(g, next); changed = true; }
+      }
+    }
+    for (const [g, x] of v) if (!Number.isFinite(x)) v.set(g, framedValue(g)); // no source reaches it from nothing: the frame
+    VALUES = v;
+  }
+  return VALUES.get(good) ?? framedValue(good);
 }
 
 /**

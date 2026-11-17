@@ -138,7 +138,6 @@ export const HABITS = {
   innForMasters: true,    // E-0362: the Inn is researched (95) while the masters are short (its Wanted notice names Intimidation)
   buildableOnly: true,    // E-0362: "finish what it started" counts only researched buildings whose research is not dimmed
   thrallRation: true,     // E-0362: rationDraws counts the thralls' five basics (D-0903)
-  winOverMargin: 4,       // E-0363 (D-0919): at the limit a captive is won over when its score beats the weakest merc's by this (twice replaceMargin)
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
   foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot and the ration makers (rationSlot)
@@ -1258,22 +1257,9 @@ function squadNeeds(s: GameState): Set<string> {
 function wardOrders(s: GameState): WardOrder[] {
   const out: WardOrder[] = [], recent = [...s.roster.mercs].sort((a, b) => b.joined - a.joined).slice(0, HABITS.winOverRecent);
   const bar = recent.length ? recent.reduce((a, m) => a + unitStar(m), 0) / recent.length : 0;
-  const capped = HABITS.thralls === 'many' && s.roster.mercs.length >= HABITS.manyMercs;
-  if (freeRooms(s) > 0 && fitsMine(s, 'merc') && !capped && s.roster.pens.some(c => unitStar(c) > bar)) out.push('win');
-  // E-0363 (D-0919): at the limit (or the rooms full) a particularly good captive is still won over; the weakest merc goes when it converts
-  else if (!capped && s.roster.pens.some(c => winAtLimit(s, c))) out.push('win');
+  if (freeRooms(s) > 0 && fitsMine(s, 'merc') && !(HABITS.thralls === 'many' && s.roster.mercs.length >= HABITS.manyMercs) && s.roster.pens.some(c => unitStar(c) > bar)) out.push('win');
   if (s.base.buildings['Captive Quarters'] && freeCells(s) > 0 && fitsMine(s, 'thrall') && thrallHandled(s)) out.push('break');
   return out;
-}
-/** E-0363 (D-0919): the merc a won-over captive would replace at the limit (not on the squad, not a kept starter, not the Warden), the weakest. */
-function winOverOut(s: GameState): Merc | undefined {
-  const w = s.roster.ward;
-  return [...s.roster.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x) && x.id !== w?.warden).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
-}
-/** E-0363 (D-0919): a captive notably better than the company's weakest merc (by HABITS.winOverMargin), worth winning over at the limit. */
-function winAtLimit(s: GameState, c: Merc): boolean {
-  const out = winOverOut(s);
-  return !!out && unitStar(c) > unitStar(out) && mercScore(c) > keepScore(s, out) + HABITS.winOverMargin;
 }
 /** D-0857: the captive to seat and its order for Warden `m` (the best within HABITS.wardWeeks: the fewest weeks, then the best captive), or null. */
 function wardPick(s: GameState, m: Merc | undefined): { captive: Merc; order: WardOrder; left: number } | null {
@@ -1283,7 +1269,7 @@ function wardPick(s: GameState, m: Merc | undefined): { captive: Merc; order: Wa
   for (const order of orders) {
     const recent = [...s.roster.mercs].sort((a, b) => b.joined - a.joined).slice(0, HABITS.winOverRecent), bar = recent.length ? recent.reduce((a, x) => a + unitStar(x), 0) / recent.length : 0;
     for (const c of s.roster.pens) {
-      if (wanted.has(c.id) || (order === 'win' && (unitStar(c) <= bar || (!(freeRooms(s) > 0 && fitsMine(s, 'merc')) && !winAtLimit(s, c))))) continue;
+      if (wanted.has(c.id) || (order === 'win' && unitStar(c) <= bar)) continue;
       const f = wardForecast(s, c, order, m);
       if (f.left == null || f.left > HABITS.wardWeeks) continue;
       const v = (order === 'win' ? captiveScore(c) : thrallScore(c)) - f.left; // a better unit, sooner
@@ -1320,14 +1306,6 @@ function pensAct(s: GameState): Act | null {
   if (s.roster.thralls.length && manpowerOver(s) > 0 && mastersShort(s) && freePens(s) > 0) {
     const worst = [...s.roster.thralls].sort((a, b) => thrallScore(a) - thrallScore(b) || a.level - b.level)[0]!;
     const a = listed(s, at, { t: 'toPens', unit: worst.id });
-    if (a) return a;
-  }
-  // E-0363 (D-0919): a captive won over and waiting for a Dormitory room: buy one within the limit, else the weakest merc goes
-  const wd = wardOf(s);
-  if (wd && wd.order === 'win' && wd.progress >= 1 - 1e-9 && freeRooms(s) <= 0) {
-    const room = fitsMine(s, 'merc') ? roomAct(s) : null;
-    if (room) return room;
-    const out = winOverOut(s), a = out && listed(s, { screen: 'merc', id: out.id }, { t: 'dismiss', unit: out.id });
     if (a) return a;
   }
   if (!pens.length) return null;

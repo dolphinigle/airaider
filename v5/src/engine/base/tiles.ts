@@ -9,7 +9,7 @@ import { BUILDINGS, GOODS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
-import { buildTier, goodValue, isProduction, treeOf, unitWork, inputShare } from './tree';
+import { buildTier, goodValue, isProduction, treeOf, unitWork } from './tree';
 
 const EPS = 1e-9;
 
@@ -44,7 +44,7 @@ export function tileRecipe(building: string, key: string): string[] | null {
 /** A tile key as both UIs name it: "oil ← fish" (a good with several recipes here), else the good. */
 export const tileLabel = (key: string): string => (key.includes('/') ? `${tileGood(key)} ← ${key.slice(key.indexOf('/') + 1).split('+').join(' + ')}` : key);
 /** D-0871 (Claude's reading of "the cheaper first"): a recipe's cost here, its inputs' value plus its own work (D-0894). */
-export const recipeCost = (good: string, recipe: string[]): number => recipe.reduce((a, x) => a + goodValue(x), 0) * inputShare(good, recipe) + unitWork(good, recipe); // E-0363: the frame on every recipe
+export const recipeCost = (good: string, recipe: string[]): number => recipe.reduce((a, x) => a + goodValue(x), 0) + unitWork(good, recipe);
 /** A good's tile keys at a building, the cheapest recipe first (ledger order on a tie). */
 export const keysCheapFirst = (building: string, good: string): string[] =>
   tileKeys(building, good).map((k, i) => ({ k, i, c: recipeCost(good, tileRecipe(building, k) ?? []) })).sort((a, z) => a.c - z.c || a.i - z.i).map(x => x.k);
@@ -152,11 +152,10 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
     const pf = tileYield(g, x.eff, x.boost?.[g], recipe), cap = Math.min(1, rem);
     const room = tgt == null ? Infinity : (tgt - have) / pf;
-    const sh = inputShare(g, recipe); // E-0363 (D-0915): the units of each input a unit draws
-    const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh)));
+    const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / pf));
     const fill = Math.max(0, Math.min(cap, room, roomIn)), units = fill * pf;
     const state: TileRow['state'] = fill >= 1 - EPS ? 'worked' : room <= fill + EPS && room < cap - EPS ? 'target' : 'part';
-    const needs = state === 'part' && roomIn <= fill + EPS && roomIn < cap - EPS ? recipe.filter(i => (stock[i] ?? 0) / (pf * sh) <= fill + EPS) : undefined;
+    const needs = state === 'part' && roomIn <= fill + EPS && roomIn < cap - EPS ? recipe.filter(i => (stock[i] ?? 0) / pf <= fill + EPS) : undefined;
     const workers: string[] = [];
     let need = fill;
     for (const o of able) { // the lowest-qualified first (gates nest, so this keeps the most work for the gated tiles after)
@@ -168,7 +167,7 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     rest -= fill;
     stock[g] = have + units;
     made[g] = (made[g] ?? 0) + units;
-    for (const i of recipe) { stock[i] = (stock[i] ?? 0) - units * sh; drawn[i] = (drawn[i] ?? 0) + units * sh; }
+    for (const i of recipe) { stock[i] = (stock[i] ?? 0) - units; drawn[i] = (drawn[i] ?? 0) + units; }
     return { ...r, state, share: fill, units, recipe, workers, ...(needs?.length ? { needs } : {}) };
   });
   return { tiles: rows, raw, used: raw - rest, unused: Math.max(0, rest), idle, made, drawn, spare: Object.fromEntries(ws.filter(o => o.left > 1e-6).map(o => [o.w.id, o.left])), auto: !!x.auto };
@@ -196,13 +195,12 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
     reach++;
     const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
     const pf = tileYield(g, x.eff, x.boost?.[g], recipe), tgt = targets[g];
-    const sh = inputShare(g, recipe);
-    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh))));
+    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
     let need = fill;
     for (const o of ws) if (need > 1e-9 && meetsGate(o.w, tileGate(b.name, g))) { const take = Math.min(o.left, need); o.left -= take; need -= take; }
     rest -= fill;
     stock[g] = (stock[g] ?? 0) + fill * pf;
-    for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf * sh;
+    for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf;
     return key;
   });
   return { tiles, reach };

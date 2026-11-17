@@ -1,0 +1,195 @@
+diff --git a/v5/src/engine/base/index.ts b/v5/src/engine/base/index.ts
+index 1dac02aef..ddc9ec9eb 100644
+--- a/v5/src/engine/base/index.ts
++++ b/v5/src/engine/base/index.ts
+@@ -36,7 +36,7 @@ export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight,
+ export type { JobWho } from './rules';
+ export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
+ export type { LessonStatus } from './training';
+-export { AUTO_NODE, BEDS_NODE, WARD_NODE, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
++export { AUTO_NODE, BEDS_NODE, WARD_NODE, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputShare, NEED_OF } from './tree';
+ export type { Cost } from './tree';
+ 
+ // ------------------------------------------------------------ the opening
+diff --git a/v5/src/engine/base/tiles.ts b/v5/src/engine/base/tiles.ts
+index 2f12aa003..fb4f6e0b1 100644
+--- a/v5/src/engine/base/tiles.ts
++++ b/v5/src/engine/base/tiles.ts
+@@ -9,7 +9,7 @@ import { BUILDINGS, GOODS } from '../data';
+ import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
+ import { haltsGood } from '../calendar';
+ import { activeNodes } from './rules';
+-import { buildTier, goodValue, isProduction, treeOf, unitWork } from './tree';
++import { buildTier, goodValue, isProduction, treeOf, unitWork, inputShare } from './tree';
+ 
+ const EPS = 1e-9;
+ 
+@@ -44,7 +44,7 @@ export function tileRecipe(building: string, key: string): string[] | null {
+ /** A tile key as both UIs name it: "oil ← fish" (a good with several recipes here), else the good. */
+ export const tileLabel = (key: string): string => (key.includes('/') ? `${tileGood(key)} ← ${key.slice(key.indexOf('/') + 1).split('+').join(' + ')}` : key);
+ /** D-0871 (Claude's reading of "the cheaper first"): a recipe's cost here, its inputs' value plus its own work (D-0894). */
+-export const recipeCost = (good: string, recipe: string[]): number => recipe.reduce((a, x) => a + goodValue(x), 0) + unitWork(good, recipe);
++export const recipeCost = (good: string, recipe: string[]): number => recipe.reduce((a, x) => a + goodValue(x), 0) * inputShare(good, recipe) + unitWork(good, recipe); // E-0363: the frame on every recipe
+ /** A good's tile keys at a building, the cheapest recipe first (ledger order on a tie). */
+ export const keysCheapFirst = (building: string, good: string): string[] =>
+   tileKeys(building, good).map((k, i) => ({ k, i, c: recipeCost(good, tileRecipe(building, k) ?? []) })).sort((a, z) => a.c - z.c || a.i - z.i).map(x => x.k);
+@@ -152,10 +152,11 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
+     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
+     const pf = tileYield(g, x.eff, x.boost?.[g], recipe), cap = Math.min(1, rem);
+     const room = tgt == null ? Infinity : (tgt - have) / pf;
+-    const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / pf));
++    const sh = inputShare(g, recipe); // E-0363 (D-0915): the units of each input a unit draws
++    const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh)));
+     const fill = Math.max(0, Math.min(cap, room, roomIn)), units = fill * pf;
+     const state: TileRow['state'] = fill >= 1 - EPS ? 'worked' : room <= fill + EPS && room < cap - EPS ? 'target' : 'part';
+-    const needs = state === 'part' && roomIn <= fill + EPS && roomIn < cap - EPS ? recipe.filter(i => (stock[i] ?? 0) / pf <= fill + EPS) : undefined;
++    const needs = state === 'part' && roomIn <= fill + EPS && roomIn < cap - EPS ? recipe.filter(i => (stock[i] ?? 0) / (pf * sh) <= fill + EPS) : undefined;
+     const workers: string[] = [];
+     let need = fill;
+     for (const o of able) { // the lowest-qualified first (gates nest, so this keeps the most work for the gated tiles after)
+@@ -167,7 +168,7 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
+     rest -= fill;
+     stock[g] = have + units;
+     made[g] = (made[g] ?? 0) + units;
+-    for (const i of recipe) { stock[i] = (stock[i] ?? 0) - units; drawn[i] = (drawn[i] ?? 0) + units; }
++    for (const i of recipe) { stock[i] = (stock[i] ?? 0) - units * sh; drawn[i] = (drawn[i] ?? 0) + units * sh; }
+     return { ...r, state, share: fill, units, recipe, workers, ...(needs?.length ? { needs } : {}) };
+   });
+   return { tiles: rows, raw, used: raw - rest, unused: Math.max(0, rest), idle, made, drawn, spare: Object.fromEntries(ws.filter(o => o.left > 1e-6).map(o => [o.w.id, o.left])), auto: !!x.auto };
+@@ -195,12 +196,13 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
+     reach++;
+     const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
+     const pf = tileYield(g, x.eff, x.boost?.[g], recipe), tgt = targets[g];
+-    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
++    const sh = inputShare(g, recipe);
++    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh))));
+     let need = fill;
+     for (const o of ws) if (need > 1e-9 && meetsGate(o.w, tileGate(b.name, g))) { const take = Math.min(o.left, need); o.left -= take; need -= take; }
+     rest -= fill;
+     stock[g] = (stock[g] ?? 0) + fill * pf;
+-    for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf;
++    for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf * sh;
+     return key;
+   });
+   return { tiles, reach };
+diff --git a/v5/src/engine/base/tree.ts b/v5/src/engine/base/tree.ts
+index 9ea0424a4..3203ea415 100644
+--- a/v5/src/engine/base/tree.ts
++++ b/v5/src/engine/base/tree.ts
+@@ -26,45 +26,37 @@ export const isDread = (need: string): boolean => need === 'Keep' || need === 'D
+ /** The first-listed recipe at a good's first source; [] for a good gathered from nothing. */
+ const firstRecipe = (good: string): string[] => GOODS[good]?.sources[0]?.recipes[0] ?? [];
+ 
+-/** The frame's reading of a good's worth: its first recipe's inputs at this reading + that recipe's own work (≈ the tier frame).
+- *  Only unitWork reads it, to back a recipe's own work out of the frame; every price reads goodValue (D-0800). */
+-const framedValue = (good: string): number => firstRecipe(good).reduce((a, x) => a + framedValue(x), 0) + unitWork(good, firstRecipe(good));
++/** E-0363 (D-0915): a good's tier frame (P.base.goodValueWp), its value. */
++const frameOf = (good: string): number => P.base.goodValueWp[(GOODS[good]?.tier ?? 1) - 1]!;
+ 
+ /**
+  * A unit's own work in WP (D-0302: "a unit costs its own work in WP"), what a tile running `recipe` pays a unit. D-0894: the good's
+- * tier frame (P.base.goodValueWp) less THAT recipe's inputs (their frame reading), at least P.base.minUnitWork; a source gathered
++ * tier frame (P.base.goodValueWp) less THAT recipe's inputs (at their frames), at least P.base.minUnitWork; a source gathered
+  * from nothing (`[]`) pays the whole frame. `recipe` absent: the good's first recipe at its first source (a reading with no tile).
+  */
+ export function unitWork(good: string, recipe: string[] = firstRecipe(good)): number {
+-  const g = GOODS[good];
+-  if (!g) return 1;
+-  const inputs = recipe.reduce((a, x) => a + framedValue(x), 0);
+-  return Math.max(P.base.minUnitWork, P.base.goodValueWp[g.tier - 1]! - inputs);
++  if (!GOODS[good]) return 1;
++  return Math.max(P.base.minUnitWork, frameOf(good) - recipe.reduce((a, x) => a + frameOf(x), 0));
+ }
+ 
+-let VALUES: Map<string, number> | undefined, VALUES_OF: number[] = []; // the frame and minimum it was computed on (a bench --set may change them)
+ /**
+- * D-0302, D-0800: a good's value is the WP to make it the cheapest way: over every source's recipes (a gathered source's recipe is
+- * nothing), the inputs plus that recipe's own work (D-0894), the lowest. Computed, never set, once for every good: costs relaxed to a
+- * fixed point, so a recipe cycle never lowers a value (every own work is above 0). Every price in WP or gold reads it.
++ * E-0363 (D-0915): the units of EACH input a unit of `good` draws on `recipe`: 1 while the inputs and the own work fit the tier frame,
++ * less where they would pass it, so every recipe costs exactly its good's frame (inputs x share + own work). E-0362's paper table had
++ * 46 of 75 goods' values over their frames (bread 6.5 at a tier-3 frame of 4, sweets 25.5 at 8) and seven recipes dearer than their
++ * good (the meal from meat 7.5 for a 5.5 meal): with the share no recipe loses work and the frame is every good's value again.
++ */
++export function inputShare(good: string, recipe: string[] = firstRecipe(good)): number {
++  const inputs = recipe.reduce((a, x) => a + frameOf(x), 0);
++  return inputs > 0 ? Math.min(1, (frameOf(good) - unitWork(good, recipe)) / inputs) : 1;
++}
++
++/**
++ * D-0302, D-0800, E-0363 (D-0915): a good's value in WP is its tier frame (P.base.goodValueWp 1 / 2 / 4 / 8). Every recipe makes it for
++ * exactly that (its inputs at inputShare plus its own work), so the cheapest way and every other way cost the same. Every price in WP
++ * or gold reads it.
+  */
+ export function goodValue(good: string): number {
+-  const f = P.base.goodValueWp;
+-  if (!VALUES || f[0] !== VALUES_OF[0] || f[1] !== VALUES_OF[1] || f[2] !== VALUES_OF[2] || f[3] !== VALUES_OF[3] || P.base.minUnitWork !== VALUES_OF[4]) {
+-    VALUES_OF = [...f, P.base.minUnitWork];
+-    const v = new Map<string, number>(Object.keys(GOODS).map(g => [g, Infinity]));
+-    for (let changed = true; changed;) {
+-      changed = false;
+-      for (const [g, def] of Object.entries(GOODS)) {
+-        let next = Infinity;
+-        for (const src of def.sources) for (const r of src.recipes.length ? src.recipes : [[]]) next = Math.min(next, r.reduce((a, x) => a + (v.get(x) ?? Infinity), 0) + unitWork(g, r));
+-        if (next < v.get(g)! - 1e-12) { v.set(g, next); changed = true; }
+-      }
+-    }
+-    for (const [g, x] of v) if (!Number.isFinite(x)) v.set(g, framedValue(g)); // no source reaches it from nothing: the frame
+-    VALUES = v;
+-  }
+-  return VALUES.get(good) ?? framedValue(good);
++  return frameOf(good);
+ }
+ 
+ /**
+diff --git a/v5/src/engine/week/research.ts b/v5/src/engine/week/research.ts
+index 5f3a58e50..61b301390 100644
+--- a/v5/src/engine/week/research.ts
++++ b/v5/src/engine/week/research.ts
+@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
+ import type { BuildingState, Command, GameState } from '../types';
+ import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
+ import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
+-import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
++import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
+ import { isConsumed } from '../base/week';
+ import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
+ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
+@@ -124,7 +124,7 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
+   let all = 0;
+   for (const k of new Set(keys)) {
+     const rc = tileRecipe(name, k) ?? [], n = keys.filter(x => x === k).length;
+-    all += Math.min(rc.length ? Math.min(...rc.map(x => s.stock[x] ?? 0)) : Infinity, (n * share * per) / unitWork(good, rc));
++    all += Math.min(rc.length ? Math.min(...rc.map(x => s.stock[x] ?? 0)) / inputShare(good, rc) : Infinity, (n * share * per) / unitWork(good, rc)); // E-0363: inputs at their share
+   }
+   return { units: Math.max(made, all), atTarget: all > made + 0.05 };
+ }
+diff --git a/v5/src/engine/week/views.ts b/v5/src/engine/week/views.ts
+index b60b2a795..d98c55416 100644
+--- a/v5/src/engine/week/views.ts
++++ b/v5/src/engine/week/views.ts
+@@ -8,7 +8,7 @@ import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPa
+ import { P } from '../params';
+ import { NEED_OF, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+ import { jobsOf, materialWp, placeTier } from '../base/rules';
+-import { goodValue, isPrestigeBuilding } from '../base/tree';
++import { goodValue, inputShare, isPrestigeBuilding } from '../base/tree';
+ import { applyRosterCommand, canLevelUp, overLost, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+ import { power } from '../fight';
+ import { loanedOut } from '../contracts/read';
+@@ -409,13 +409,13 @@ export function tileView(s: GameState, name: string): TileView | null {
+     const picks = keysCheapFirst(name, g).map((key): TilePick => {
+       const rc = tileRecipe(name, key) ?? [];
+       return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
+-        ratio: rc.length ? `${rc.map(x => `1 ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met };
++        ratio: rc.length ? `${rc.map(x => `${figText(inputShare(g, rc))} ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met }; // E-0363: each input at its share
+     });
+     return {
+       gate, gateText, met, picks,
+       good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: picks[0]!.perTile,
+       stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: inputsOf(recipesAt(name, g).flat()),
+-      ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `1 ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
++      ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `${figText(inputShare(g, r))} ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
+     };
+   });
+   const away = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => p.gone.has(id));

@@ -8,7 +8,7 @@ import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPa
 import { P } from '../params';
 import { NEED_OF, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
-import { goodValue, inputShare, isPrestigeBuilding } from '../base/tree';
+import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, overLost, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
@@ -409,13 +409,13 @@ export function tileView(s: GameState, name: string): TileView | null {
     const picks = keysCheapFirst(name, g).map((key): TilePick => {
       const rc = tileRecipe(name, key) ?? [];
       return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
-        ratio: rc.length ? `${rc.map(x => `${figText(inputShare(g, rc))} ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met }; // E-0363: each input at its share
+        ratio: rc.length ? `${rc.map(x => `1 ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met };
     });
     return {
       gate, gateText, met, picks,
       good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: picks[0]!.perTile,
       stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: inputsOf(recipesAt(name, g).flat()),
-      ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `${figText(inputShare(g, r))} ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
+      ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `1 ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
     };
   });
   const away = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => p.gone.has(id));
