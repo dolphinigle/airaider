@@ -2734,13 +2734,6 @@
   "Keep": [
    {
     "tier": 1,
-    "label": "Water",
-    "goods": [
-     "water"
-    ]
-   },
-   {
-    "tier": 1,
     "label": "Vegetables",
     "goods": [
      "vegetables"
@@ -2872,6 +2865,13 @@
     "label": "Hauling wood",
     "goods": [
      "wood"
+    ]
+   },
+   {
+    "tier": 1,
+    "label": "Hauling water",
+    "goods": [
+     "water"
     ]
    },
    {
@@ -5081,7 +5081,6 @@
    ],
    "base": {
     "goods": [
-     "water",
      "vegetables",
      "herbs",
      "linen"
@@ -5232,7 +5231,8 @@
    ],
    "base": {
     "goods": [
-     "wood"
+     "wood",
+     "water"
     ],
     "text": "Discipline from tier 1 · Merc workers. Heavy on workers, light on goods."
    },

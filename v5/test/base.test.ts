@@ -534,11 +534,11 @@ describe('Morale and Terror (B21–B26)', () => {
     s.stock.water = 100; s.stock.vegetables = 100; s.stock.herbs = 0; s.stock.linen = 0;
     week(s);
     expect(Object.keys(c.needs)).toEqual(['Keep']); // D-0903: the Discipline's wood is drawn as a ration with no Torture Chamber, no Terror
-    // D-0877: the Keep's tier 1 is water, vegetables, herbs and linen; herbs and linen are out, so two of the four items score
-    expect(c.morale).toBeCloseTo(2 * P.morale.dreadFactor * P.morale.itemPoints[0]! + buildingOutput(s, "Captives' Yard"));
-    expect(100 - s.stock.water!).toBeCloseTo((P.morale.basketQ * P.morale.dreadFactor) / 4 + s.roster.mercs.length * P.morale.basketQ); // the Keep's water (a quarter of its basket) and the mercs' Drink ration (D-0451)
+    // D-0877, D-0918: the Keep's tier 1 is vegetables, herbs and linen; herbs and linen are out, so one of the three items scores
+    expect(c.morale).toBeCloseTo(1 * P.morale.dreadFactor * P.morale.itemPoints[0]! + buildingOutput(s, "Captives' Yard"));
+    expect(100 - s.stock.water!).toBeCloseTo((P.morale.basketQ * P.morale.dreadFactor) / 2 + s.roster.mercs.length * P.morale.basketQ); // D-0918: the Discipline's water (half its ration, beside wood) and the mercs' Drink ration (D-0451)
     expect(2 * P.morale.dreadFactor / 6).toBeCloseTo(2 / 3); // two dreads at 2Q against six needs at Q
-    expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood']]); // D-0877
+    expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood'], ['water']]); // D-0877, D-0918
   });
   it('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
     expect(moraleLevelFor(0)).toBe(2);
