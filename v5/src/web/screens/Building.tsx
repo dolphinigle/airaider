@@ -24,6 +24,8 @@ import { RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
 import { SkillIcon } from '../SkillIcon';
+import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE } from '../../engine/index';
+import './inventory.css';
 
 type Send = ScreenProps['send'];
 
@@ -226,7 +228,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'innRace', 'innGender'];
+const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'innRace', 'innGender'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -308,6 +310,25 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
   );
 }
 
+const pct = (x: number): string => `${Math.round(x * 1000) / 10}%`;
+/** D-0968: the Warehouse: its effectiveness on decay, the Inventory line and the combinator (its relics, gold, why not, and its listed wc / wcx choices). */
+function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const e = warehouseE(s), cv = combineView(s), on = cs.filter(c => c.cmd.t === 'combine' && (c.cmd as { on: boolean }).on), off = cs.filter(c => c.cmd.t === 'combine' && !(c.cmd as { on: boolean }).on);
+  return (
+    <div data-testid="warehouse">
+      <p className="note">Effectiveness <b>{pct(e)}</b>: every decay rate × 1/{Math.round(e * 100) / 100} (gold {pct(P.base.decay.gold / e)}, goods {pct(decayRate(s, 'wood'))}, perishable {pct(P.base.decay.perishable / e)} a week).</p>
+      <p className="note">🎒 {inventoryLine(s)}</p>
+      <h4 className="uh">Combinator</h4>
+      {!combinatorOpen(s) ? <p className="note">A tier-3 upgrade (Research): two loose relics combine into one new relic as the week ends, for gold.</p> : <>
+        <p className="note" data-testid="combine-state">{cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, Craftsmanship ${starText(x.craftsmanship)})`).join(' + ') : 'Empty.'}
+          {cv.cost != null && ` → combines as the week ends for ${cv.cost} gold.`}{cv.why && ` (${cv.why})`}</p>
+        {off.length > 0 && <div className="wh-row">{off.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
+        {on.length > 0 && <div className="wh-row">{on.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
+      </>}
+    </div>
+  );
+}
+
 /** 🌳 Upgrades: the card's `research` choice, opening Research on this building; the count of what it can buy now as a Badge. */
 function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const go = byId(cs, 'research');
@@ -327,7 +348,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
       <div className="bs-hero">
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
         <Panel className="bs-headline">
-          <KeyNumber s={s} name={name} cs={cs} />
+          {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
           {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles name={name} cs={cs} send={send} />{relic}</div>}
         </Panel>
       </div>

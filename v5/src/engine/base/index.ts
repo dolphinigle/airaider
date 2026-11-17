@@ -31,7 +31,7 @@ export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './o
 export { claimRungs, equipOpen, equipOpensAt, firstRelicRung, limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './ladder';
 export { TORTURE, handledShare, handling, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, unhandledWarning } from './manpower';
 export type { Handling, ManKind, ManpowerView } from './manpower';
-export { decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
+export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';
 export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, canWork, jobWho, whoRefused, whoRefusedText, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, forgeSkill, forgeType, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';

@@ -18,6 +18,7 @@ import type { GameEvent, GameState, Ticket } from '../types';
 import { buildingOutput, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
 import { drawKind, innFloorStar, newTicket, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { tally } from '../util';
+import { giftItem, giveItem, itemLabel } from '../inventory';
 import { isHalt } from '../calendar';
 import { EVENTS, EVENT_BY_ID, KEY_EVENTS, type EventDef, type EventKey } from './data';
 
@@ -91,6 +92,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     case 'freeRecruit': { const n = d.times ?? 1, got = give(n); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; }
     case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
     case 'freeUnknown': return `Free Unknown: ${free(newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market'))} (see Unknowns).`;
+    case 'freeItem': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
     case 'freeGoods': {
       const own = [...ownGoods(s)], g = own.length ? pick(s.rng, own) : 'wood', qty = Math.max(1, Math.round(E.freeGoodsWp / Math.max(0.5, goodValue(g))));
       s.stock[g] = (s.stock[g] ?? 0) + qty;

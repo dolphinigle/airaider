@@ -247,6 +247,7 @@ Rules:
 - **One realtime call per voice line or sound costs the same as one take cut and needs no cutter.** Mini $0.011 and full $0.035 a set (audio output dominates; no gaps offsets the repeated instructions); full said 96 of 96 items clean including four sets E-0293's cutter never fixed, mini 94 of 96 (it once chatted back), each fixed by a one-item re-roll; the designer: "per entry is DEFINITELY better", qualities like raspy carry clearer (E-0365)
 - **Archetype-led directions with per-item cues make one stock voice play different people.** On the same cedar and coral, genki, kuudere, icy and aloof noble read as different characters to the designer; temperament words (giggly, sultry, sleepy, deadpan, nervous, haughty) and raspy on both genders carry per item (E-0365)
 - **Wordless voice sounds need letters to voice: a sayable sound text ("Hk!", "Tch.", "Hngh!") with a cue for what the mouth and breath do; bare "...!" gives the model nothing to say, and a stage direction alone sometimes comes back as stage text ("*sharp inhale*").** The designer: "ok all good. do this way then." (E-0365)
+- **The ladder's consumable rungs (D-0976, D-0994) cost no stall: without its gold and goods rungs the auto-player still climbed 36-37 rungs by week 120 on seeds 2-3 (main 30-31); gold held ~40% lower late, the walls moved to goods.** One seed-1 trajectory stalled at 21 rungs, not repeated by either change alone. (E-0369)
 
 ## Doesn't work
 

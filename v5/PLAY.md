@@ -32,6 +32,7 @@ The rules are the same in every mode. **🧾** beside the dropdown opens the AI 
 - **Morale** caps how far a merc can level up. Needs served at home (Food, Drink and the rest) set it.
 - **Prestige** from the Prestige buildings pays for research and upgrades. A shortfall dims the newest upgrades first.
 - **Unknowns:** Strangers, captives, relics and materials, revealed on a click. Better recruits are the point.
+- **Consumables** (D-0976): the Prestige ladder's small rungs pay one each, rarer ones on later rungs. Build the **Warehouse** (a Prestige-tab root) to open the **Inventory**, pick one and its target there; it also slows decay, and its tier-3 Combinator merges two loose relics. Text UI: `cli inv`, `cli inv <n>`, `cli use <n> on <k>`.
 - **The Market** sells a small stock with no Trader. A Trader at work opens the full stall and the premium tickets, which are where late gold goes.
 
 ## Feedback

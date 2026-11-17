@@ -26,12 +26,12 @@ describe('D-0363: no Prestige for a standing base', () => {
 });
 
 describe('D-0367: the Prestige ladder', () => {
-  it('rungs rise with held; the first is a 3★ recruit Unknown, then gold and goods with a prize every fourth rung (D-0426 item 4)', () => {
+  it('rungs rise with held; the first is a 3★ recruit Unknown, then consumables (D-0976) with a prize every fourth rung (D-0426 item 4)', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
     expect(ks[0]).toMatchObject({ at: 33, kind: 'recruit', star: 3 }); // E-0260: rung 0 at 33 (D-0478, E-0143: 30, was 32)
     expect(ks[1]!.at - ks[0]!.at).toBeGreaterThanOrEqual(P.prestige.ladder.afterFirst); // E-0102: rung 1 sits beyond the second Prestige source's lump
-    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
+    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'captive']);
     expect(ks[29]!.at).toBeGreaterThan(500);
   });
 
@@ -43,7 +43,7 @@ describe('D-0367: the Prestige ladder', () => {
     expect(pay(s)).toEqual([]);
   });
 
-  it('crossing a rung pays it once: a ticket from "prestige", or gold, or goods (wood at a tier-1 base); a fall in held takes nothing back and re-crossing pays nothing', () => {
+  it('crossing a rung pays it once: a ticket from "prestige", or a consumable (D-0976); a fall in held takes nothing back and re-crossing pays nothing', () => {
     const s = newGame({ seed: 1 });
     s.base.prestige.held = rung(0).at;
     expect(pay(s)).toHaveLength(1);
@@ -58,12 +58,13 @@ describe('D-0367: the Prestige ladder', () => {
     expect(pay(s)).toEqual([]);
     expect(s.gold).toBe(gold);
     s.base.prestige.held = rung(1).at;
+    const want = rungFor(s, 1).item!;
     expect(pay(s)).toHaveLength(1);
-    expect(s.gold).toBe(gold + rung(1).amount);
+    expect(s.gold).toBe(gold); // no gold rung any more
+    expect(s.inv!.stacks.map(x => x.kind)).toContain(want.kind);
     s.base.prestige.held = rung(2).at;
-    const wood = s.stock.wood ?? 0;
     pay(s);
-    expect(s.stock.wood).toBe(wood + rungFor(s, 2).amount);
+    expect(s.inv!.stacks.reduce((a, x) => a + x.n, 0)).toBe(2);
   });
 
   it('one big jump pays every rung it crosses, in order', () => {

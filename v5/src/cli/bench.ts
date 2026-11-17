@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, equipOpen, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
+import { RARITY, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, equipOpen, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
@@ -653,6 +653,12 @@ function forgeTable(runs: SeedRun[]): string {
  * once the Smithy stands) and the first one's week, the captive Unknowns gained after the pens stood (common) and before (must be
  * none), and the rare-find moments by where (drop, reveal, prize) and kind.
  */
+/** D-0976: each seed's consumables won by rarity tier (Common .. Mythic++), how many were used and whether the Warehouse stands. */
+function inventoryTable(runs: SeedRun[]): string {
+  const row = (got: number[]): string => RARITY.map((w, i) => (got[i] ? `${w} ${got[i]}` : '')).filter(Boolean).join(', ') || 'none';
+  const all = RARITY.map((_, i) => runs.reduce((a, r) => a + (r.final.inv?.got[i] ?? 0), 0));
+  return [...runs.map(r => { const v = r.final.inv; return `seed ${r.seed}: won ${v?.got.reduce((a, b) => a + b, 0) ?? 0} (${row(v?.got ?? [])}) · used ${v?.used ?? 0} · held ${(v?.stacks ?? []).reduce((a, x) => a + x.n, 0)} · Warehouse ${r.final.base.buildings[P.inventory.building] ? 'built' : 'not built'}`; }), `all seeds: ${row(all)}`].join('\n');
+}
 function findsTable(runs: SeedRun[]): string {
   const src = (x: Record<string, number> | undefined): string => (x ? Object.entries(x).map(([k, v]) => `${k} ${v}`).join(', ') : '0');
   const n = (x: Record<string, number> | undefined): number => Object.values(x ?? {}).reduce((a, b) => a + b, 0);
@@ -898,6 +904,8 @@ function report(runs: SeedRun[], weeks: number): void {
   console.log(pensTable(runs));
   console.log('\nFinds (D-0426 item 4: rare gated drops, the Prestige prizes):');
   console.log(findsTable(runs));
+  console.log('\nThe Inventory (D-0976, D-0994: consumables paid by the ladder and the key event, by rarity; used):');
+  console.log(inventoryTable(runs));
   console.log('\nGold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):');
   console.log(avenueTable(runs, weeks));
   console.log('\nThe economy by band (E-0353, D-0800 points 4 to 6):');

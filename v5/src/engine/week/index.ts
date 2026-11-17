@@ -25,6 +25,7 @@ import { allUnits, clone, err, hash, idNum } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
+import { combineWeek, inventoryOpen } from '../inventory';
 
 export { weekPlan } from './plan';
 export { prepPending } from './prep';
@@ -71,6 +72,7 @@ export function projectHome(s: GameState): HomeProjection {
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
   const lines = runHomeWork(projected, away, ev), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
   forgeWeek(projected, lines, ev); // D-0802: the Forge's relic, its gold paid (the copy's own dice stream: nothing reaches s)
+  combineWeek(projected, ev); // D-0968: the Warehouse's combine, its gold paid (its own dice stream)
   wardWeek(projected, away, lines, ev); // D-0857: the Warden's week on its captive (a conversion joins before the needs and wages)
   recountPrestige(projected, ev);
   const fed = noFed();
@@ -138,9 +140,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -164,7 +166,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -250,6 +252,11 @@ function prepareWeek(s: GameState, c: GameState, away: string[]): void {
       s.roster.forgeAhead = { relic: r.id, name: r.name, text: r.text };
       s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${r.id}` && !s.ai.requests.some(x => x.id === q.id)));
     }
+    const cb = c.report?.combined, cr = cb && c.roster.relics.find(x => x.id === cb.relic); // D-0968: the combinator's relic, named the same way
+    if (cr) {
+      (s.inv ??= { stacks: [], uses: 0, got: [] }).combineAhead = { relic: cr.id, name: cr.name, text: cr.text };
+      s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${cr.id}` && !s.ai.requests.some(x => x.id === q.id)));
+    }
   }
   const mark = prepMark(c), ev: GameEvent[] = [];
   syncWorn(c);
@@ -282,6 +289,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
   const ev3 = ev.length, forgeLines = forgeWeek(s, work, ev); // 3c. D-0802: the Forge makes its relic from this week's work (its own dice stream)
   const forged = ev.slice(ev3).find((e): e is Extract<GameEvent, { t: 'forge' }> => e.t === 'forge');
+  const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
+  const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
   const wardLines = wardWeek(s, away, work, ev);  // 3d. D-0857: the Warden works its captive; at full progress it converts into a free cell or room
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
   const fed = noFed();
@@ -316,7 +325,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     forged: forged ? { relic: forged.relic, expected: forged.expected, work: forged.work, need: forged.need, gold: forged.gold, by: forged.by } : null, // D-0802: the relic the Forge made, for the reveal
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;

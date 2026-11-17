@@ -126,7 +126,7 @@ export function keyPending(s: GameState): EventBanner | undefined {
 export function KeyEventPopup({ s, b, cs, send, onDone }: { s: GameState; b: EventBanner; cs: Choice[]; send: ScreenProps['send']; onDone: () => void }) {
   const go = goChoice(b, cs);
   const close = () => { saveKeySeen(keyId(s, b.id)); onDone(); };
-  const where = b.target.screen === 'unknowns' ? 'To Unknowns ▸' : b.target.screen === 'market' ? 'To the Market ▸' : 'Go ▸';
+  const where = b.target.screen === 'unknowns' ? 'To Unknowns ▸' : b.target.screen === 'market' ? 'To the Market ▸' : b.target.screen === 'inventory' ? 'To the Inventory ▸' : 'Go ▸';
   return (
     <RewardPopup open onClose={close} onButton={go ? () => { close(); send(go); } : undefined} testid="key-popup" sound="success" loud
       title={b.title} art={<span aria-hidden="true">{eventIcon(b)}</span>} headline={b.chips.map(c => `${c.icon} ${c.text}`).join('  ·  ')}

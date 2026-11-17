@@ -1,12 +1,13 @@
 // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more.
 // decay is percentage happens at each week"): each week, as the week resolves (loop.md step 7e, after the making, use, wages and the
 // quest's pay), every good in stock loses its rate × the stock and the gold held loses floor(rate × gold). A debt does not decay.
-// The Market's tier-4 research (DECAY_NODE, P.base.decaySlow) slows every rate by perLevel a level.
+// D-0968: the Warehouse's effectiveness E divides every rate (rate x 1 / E): E = 1 + P.inventory.tierStep a tier step + perLevel a
+// level of its repeatable tier-4 research, Guild Vaults (DECAY_NODE, P.base.decaySlow; moved here from the Market). No Warehouse: E = 1.
 
 import { P } from '../params';
 import { GOODS } from '../data';
 import type { FlowLine, GameState } from '../types';
-import { activeNodes } from './rules';
+import { activeNodes, activeTier } from './rules';
 import { DECAY_NODE } from './tree';
 
 /** The decay research's active levels (its Prestige entries dimmed take theirs off). */
@@ -14,8 +15,13 @@ export function decayLevels(s: GameState): number {
   const b = s.base.buildings[P.base.decaySlow.building];
   return b ? Math.min(P.base.decaySlow.levels, activeNodes(s, b)[DECAY_NODE] ?? 0) : 0;
 }
-/** The research's factor on every rate: 1 − perLevel × levels, never below 0. */
-export const decayFactor = (s: GameState): number => Math.max(0, 1 - P.base.decaySlow.perLevel * decayLevels(s));
+/** D-0968: the Warehouse's effectiveness E: 1 + tierStep a tier step (a dark step counts as not reached) + perLevel a Guild Vaults level; 1 without one. */
+export function warehouseE(s: GameState): number {
+  const b = s.base.buildings[P.inventory.building];
+  return b ? 1 + P.inventory.tierStep * (activeTier(activeNodes(s, b)) - 1) + P.base.decaySlow.perLevel * decayLevels(s) : 1;
+}
+/** D-0968 point 3: the factor on every rate: 1 / E. */
+export const decayFactor = (s: GameState): number => 1 / warehouseE(s);
 /** A good's weekly decay rate now (perishable goods decay faster). */
 export const decayRate = (s: GameState, good: string): number => (GOODS[good]?.perishable ? P.base.decay.perishable : P.base.decay.goods) * decayFactor(s);
 /** What a stock of `qty` loses this week. */

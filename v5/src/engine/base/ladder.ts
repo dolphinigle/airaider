@@ -1,23 +1,24 @@
 // engine/base/ladder: the Prestige ladder (D-0363, D-0364, D-0366, D-0367; D-0426 item 4, the carrot ladder): the visible goal. Each
 // rung is a Prestige HELD level; reaching it pays a one-time reward. Rung 0 pays a 3★ recruit Unknown (the opening's bait, D-0366);
-// after it small frequent rungs (gold, goods) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
+// after it small frequent rungs (D-0976: a consumable each, drawn by rarity; was gold and goods) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
 // at 3★ and rising (D-0426: "the big prizes (a 3-star+ ticket, a relic) land at known milestones; quests give the small frequent
 // rewards"; no Material, D-0366: materials stay a later chase, D-0443). Held is never accumulated and a rung is paid once (the
 // claimed count only grows), so a fall in held takes nothing back. The numbers (spacing, quantities, stars, the cycle) are the balancer's: P.prestige.ladder; the cycle is prestige.md's.
 
 import { P } from '../params';
-import { goodValue } from './tree';
 import type { GameEvent, GameState, RungPaid } from '../types';
 import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { tally } from '../util';
 import { starText } from '../text';
+import { giveItem, inventoryOpen, itemLabel, rungItem } from '../inventory';
+import type { Item } from '../types';
 
-export type RungKind = 'recruit' | 'captive' | 'relic' | 'gold' | 'goods';
+export type RungKind = 'recruit' | 'captive' | 'relic' | 'item';
 export interface Rung {
   index: number; at: number; kind: RungKind;
-  amount: number;          // gold, or goods units (WP before rungFor names the good)
-  star: number;            // a ticket's quality (a unit's promised lean star), a relic's Material star; 0 for gold and goods
-  good?: string;           // the goods rung's good
+  amount: number;          // 1
+  star: number;            // a ticket's quality (a unit's promised lean star), a relic's Material star; 0 for a consumable
+  item?: Item;             // D-0976: the consumable rung's consumable (rungFor draws it: rungItem)
   prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
   text: string;            // what it pays, for the screens and the report
   note?: string;           // why it pays this now (a gated prize's fallback), shown with the next rung only
@@ -37,13 +38,12 @@ function prizesBefore(k: number): number {
 
 const ticketText = (kind: string, star: number): string => `a ${starNum(star)} ${kind} Unknown`;
 
-/** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the goods. */
+/** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {
   const L = P.prestige.ladder, at = rungAt(k), index = k;
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   const slot = L.cycle[(k - 1) % L.cycle.length]!;
-  if (slot === 'gold') { const n = L.gold[0] + L.gold[1] * k; return { index, at, kind: 'gold', amount: n, star: 0, prize: false, text: `${n} gold` }; }
-  if (slot === 'goods') { const n = L.goods[0] + L.goods[1] * k; return { index, at, kind: 'goods', amount: n, star: 0, good: 'wood', prize: false, text: `${n} wood` }; }
+  if (slot === 'item') return { index, at, kind: 'item', amount: 1, star: 0, prize: false, text: 'a consumable' };
   const n = prizesBefore(k), kind = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
   // D-0799: the first relic prize opens every merc's own relic slot, and says so
@@ -65,18 +65,15 @@ export const equipOpensAt = (): number => rungAt(Math.max(0, firstRelicRung()));
 
 /**
  * Rung k as it pays in this game now. D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
- * Yard stands a captive prize pays a recruit Unknown at its star. A goods rung pays its WP in the build
- * material of the base's next cost rung (P.base.costMaterials at its top tier: wood, then planks or stone, then iron or clay,
- * whichever it holds less of), whole units at the good's value (goodValue, D-0800).
+ * Yard stands a captive prize pays a recruit Unknown at its star. D-0976: a consumable rung names its consumable (rungItem: drawn
+ * by rarity from the rung's own stream, so the next rung shows what it pays).
  */
 export function rungFor(s: GameState, k: number): Rung {
   const r = rung(k);
   if (r.kind === 'captive' && !pensOpen(s)) return { ...r, kind: 'recruit', text: ticketText('recruit', r.star), note: 'a captive one once the pens stand' };
-  if (r.kind === 'goods') {
-    const mats = P.base.costMaterials, top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
-    const opts = mats[Math.min(mats.length - 1, top)]!, good = [...opts].sort((a, b) => (s.stock[a] ?? 0) - (s.stock[b] ?? 0))[0]!;
-    const qty = Math.max(1, Math.round(r.amount / goodValue(good))); // D-0800: its WP at the one value
-    return { ...r, amount: qty, good, text: `${qty} ${good}` };
+  if (r.kind === 'item') {
+    const item = rungItem(s, k);
+    return { ...r, item, text: itemLabel(item), ...(inventoryOpen(s) ? {} : { note: 'kept until you build a Warehouse' }) };
   }
   return r;
 }
@@ -127,10 +124,12 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   while (rungAt(k) <= p.held && k < 200) {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
-    const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, ...(r.good ? { good: r.good } : {}), limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
-    if (r.kind === 'gold') s.gold += r.amount;
-    else if (r.kind === 'goods') s.stock[r.good!] = (s.stock[r.good!] ?? 0) + r.amount;
-    else if (r.kind === 'relic') {
+    const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
+    if (r.kind === 'item') {
+      giveItem(s, r.item!);
+      where = inventoryOpen(s) ? ' (see Inventory)' : ' (kept until you build a Warehouse)';
+      paid.detail = inventoryOpen(s) ? 'use it from the Inventory' : 'kept until you build a Warehouse';
+    } else if (r.kind === 'relic') {
       // D-0799: the relic that opens the mercs' own slots is dealt a Type one of them asks for, so it has a place to go
       const x = prizeRelic(s, r.star, medianLevel(s), k === firstRelicRung() ? s.roster.mercs.flatMap(m => m.equipAsk) : undefined);
       where = ` (see Stock): ${x.name}, a ${x.type}, Craftsmanship ${starText(x.craftsmanship)}`;
