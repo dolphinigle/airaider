@@ -147,8 +147,8 @@ function GoodRow({ s, need, good, cs, act, toast, send }: { s: GameState; need: 
         <Chip icon={<GoodIcon good={good} />} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${on.length} of ${units.length} draw it`, SHORTAGE_RULE]} />
         <span className="nd-gname">{good}</span>
         <Tabs items={items} value={value} onChange={pick} />
-        <LevelBar s={s} need={need} good={good} cs={cs} send={send} />
       </div>
+      <LevelBar s={s} need={need} good={good} cs={cs} send={send} />
       {value === 'custom' && (
         <div className="nd-strip">
           {units.map(m => {
@@ -179,11 +179,12 @@ function LevelBar({ s, need, good, cs, send }: { s: GameState; need: string; goo
   const steps = [1, 2, 3, 4].filter(t => t >= own);
   const why = cap <= own ? `buy the ${NEED_BUILDING[need as keyof typeof NEED_BUILDING]}'s Tier ${own + 1} portions to raise it` : null;
   return (
-    <span className="nd-level" data-testid={`level-${good}`} {...tip([`${good}: tier ${l}`, levelText(need, good, l), up ? `+ ${levelText(need, good, l + 1)}` : why, down ? `− back to tier ${l - 1}` : null])}>
+    <div className="nd-level" data-testid={`level-${good}`} {...tip([`${good}: tier ${l}`, levelText(need, good, l), up ? `+ ${levelText(need, good, l + 1)}` : why, down ? `− back to tier ${l - 1}` : null])}>
       <button type="button" className="nd-lv-btn" disabled={!down} aria-label={`lower ${good}`} onClick={down ? () => send(down) : undefined}>−</button>
       {steps.map(t => <span key={t} className={`nd-lv-step${t <= l ? ' on' : t <= cap ? ' open' : ' locked'}`}>{t}</span>)}
       <button type="button" className="nd-lv-btn" disabled={!up} aria-label={`raise ${good}`} onClick={up ? () => send(up) : undefined}>+</button>
-    </span>
+      <span className="nd-lv-text">tier {l}: {levelText(need, good, l)}</span>
+    </div>
   );
 }
 
