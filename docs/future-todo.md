@@ -95,7 +95,7 @@ The designer, 2026-11-16, verbatim: "add to idea pool (not impl): quets can also
 
 ## FT-014 — Give units MORE of a good for more Morale (the Song of Syx way)
 
-**Status:** todo, not to be implemented yet · **Reported:** 2026-11-17 · **When:** after the additive-draw balance pass (D-0927, D-0928)
+**Status:** BEING BUILT as D-0929 (the designer: "actually you should build it") · **Reported:** 2026-11-17
 
 The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx way: you CAN give them MORE. e.g, in song of syx, food needs can be increased later on to get more "morale""
 
