@@ -1,0 +1,861 @@
+[
+ {
+  "id": "thrall-defiant--man",
+  "temperament": "Defiant",
+  "voice": "ash",
+  "direction": "a defiant thrall adult man: a strong Cockney accent, a raspy snarl, furious and unbroken, every word spat through gritted teeth, mocking his captors, never giving in",
+  "style": [
+   "cockney",
+   "raspy"
+  ],
+  "job": [
+   "Tch. Fine.",
+   "Make me."
+  ],
+  "quest": [
+   "Out? Finally.",
+   "Whatever."
+  ],
+  "thanks": [
+   "Don't care.",
+   "Hmph. Whatever."
+  ],
+  "sounds": {
+   "base": "Tch.",
+   "happy": "Heh.",
+   "angry": "Grr!",
+   "surprised": "Hah?!",
+   "hurt": "Hk!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "a sneer on 'Tch', then a furious, grudging 'Fine'",
+   "a mocking dare, low and raspy",
+   "sullen, a sneer on 'Finally'",
+   "a scornful shrug, gritted teeth",
+   "a scornful snap, refusing to be grateful",
+   "a huff, then a sullen grumble",
+   "one dry click of the tongue off the teeth, a hiss after; sullen",
+   "one mocking puff out the nose, the lips curled in a sneer",
+   "a growl rolled at the back of the throat, teeth bared; furious",
+   "a startled 'hah', the breath snatched in; outraged",
+   "a breath sucked in hard through clenched teeth, cut off by a click; no cry",
+   "a tight grunt squeezed from the gut, teeth clenched, the breath forced out"
+  ]
+ },
+ {
+  "id": "thrall-menacing--man",
+  "temperament": "Menacing",
+  "voice": "echo",
+  "direction": "a menacing thrall adult man: a VERY deep voice, as low as the voice can go, calm and chilling, a cold smile in every word, never raising his voice",
+  "style": [
+   "very-deep"
+  ],
+  "job": [
+   "Mm. Fine.",
+   "Of course."
+  ],
+  "quest": [
+   "Out? Good.",
+   "Lead on."
+  ],
+  "thanks": [
+   "How thoughtful.",
+   "I'll remember."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh heh.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Hn.",
+   "attack": "Hah."
+  },
+  "cues": [
+   "calm, a chill under it",
+   "pleasant, a cold smile in it",
+   "a low, pleased menace",
+   "calm, a cold smile",
+   "pleasant on top, chilling underneath",
+   "calm, a cold threat in it",
+   "a low hum with the lips closed, deep in the chest; watchful",
+   "two low puffs of a laugh out the nose, a smile that stays cold",
+   "a cold click of the tongue, no hiss; menace held back",
+   "a calm, round 'oh', the pitch barely lifting",
+   "one breath let out through the nose, the jaw set; unbothered",
+   "one cold breath snapped out of the mouth, effortless"
+  ]
+ },
+ {
+  "id": "thrall-shy--man",
+  "temperament": "Shy",
+  "voice": "cedar",
+  "direction": "a shy thrall adult man: nervous and bashful, gentle words, blushing and stumbling, a small shy warmth whenever anyone is kind to him",
+  "style": [
+   "nervous"
+  ],
+  "job": [
+   "O-okay...",
+   "I'll try."
+  ],
+  "quest": [
+   "M-me?",
+   "Okay..."
+  ],
+  "thanks": [
+   "F-for me?",
+   "Thank you..."
+  ],
+  "sounds": {
+   "base": "Um?",
+   "happy": "Ehe.",
+   "angry": "Nn.",
+   "surprised": "Ah!",
+   "hurt": "Hk!",
+   "attack": "Nnh!"
+  },
+  "cues": [
+   "a shy stutter, gentle and unsure",
+   "bashful, a small brave promise",
+   "startled, the voice catching",
+   "shy, a small willing yes",
+   "flustered, the pitch climbing",
+   "shy and warm, the voice going tender",
+   "a timid hum through a barely open mouth, rising like a question",
+   "a bashful giggle, two small puffs through a closed smile",
+   "a short hum through the nose, lips pressed; upset but holding it in",
+   "a startled gasp on an open 'ah', the breath caught high",
+   "a breath sucked in through clenched teeth, cut off short",
+   "a nervous effort grunt through closed lips, eyes scrunched"
+  ]
+ },
+ {
+  "id": "thrall-devoted--man",
+  "temperament": "Devoted",
+  "voice": "echo",
+  "direction": "a devoted thrall adult man: warm, sweet and eager, glowing at every word from you, glad to serve, a happy catch in his voice when praised",
+  "style": [
+   "sweet"
+  ],
+  "job": [
+   "Yes, gladly!",
+   "For you!"
+  ],
+  "quest": [
+   "With you?",
+   "Gladly!"
+  ],
+  "thanks": [
+   "Thank you!",
+   "I'll treasure it."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ehehe.",
+   "angry": "Mm...",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "warm and eager, glowing",
+   "devoted, a happy lift",
+   "thrilled, the voice lifting on 'you'",
+   "eager and sweet, glowing on 'Gladly'",
+   "a happy catch in the voice, glowing",
+   "sweet and sincere, warm on 'treasure'",
+   "a warm hum with the lips closed, rising; attentive",
+   "a glowing giggle in short puffs through a smile",
+   "a worried hum through closed lips, more hurt than angry",
+   "an open 'oh', the breath caught, a hand to the chest",
+   "a sharp gasp of pain on an open mouth, bravely cut short",
+   "a brisk effort grunt, the breath pushed out, eager to help"
+  ]
+ },
+ {
+  "id": "thrall-docile--man",
+  "temperament": "Docile",
+  "voice": "ash",
+  "direction": "a docile thrall adult man: a strong Southern accent, a deep, warm voice, gentle, simple and eager to please, always waiting to be told what to do",
+  "style": [
+   "southern",
+   "deep-warm"
+  ],
+  "job": [
+   "Okay.",
+   "Sure thing."
+  ],
+  "quest": [
+   "Me? Okay.",
+   "Where to?"
+  ],
+  "thanks": [
+   "Oh. Thanks.",
+   "For me?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh heh.",
+   "angry": "Hrm?",
+   "surprised": "Huh?",
+   "hurt": "Oof.",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "gentle, an easy yes",
+   "eager to please, warm",
+   "surprised, then a simple yes",
+   "eager, waiting to be told",
+   "surprised, then a warm thanks",
+   "simple wonder, warm and amazed",
+   "a gentle hum with the lips closed, rising; waiting",
+   "a big simple laugh, two puffs from the chest",
+   "a puzzled grumble in the throat, lips closed, rising",
+   "a blinking 'huh', mouth open, the pitch flicking up",
+   "the breath knocked out through an open mouth; more surprised than hurt",
+   "a big simple heave, teeth clenched, the breath forced out"
+  ]
+ },
+ {
+  "id": "thrall-obsessive--man",
+  "temperament": "Obsessive",
+  "voice": "cedar",
+  "direction": "an obsessive thrall adult man: sweet, clingy and too intense, a fixed adoring smile in his voice, the sweetness going flat and cold at any rival",
+  "style": [
+   "sweet"
+  ],
+  "job": [
+   "For you.",
+   "Anything."
+  ],
+  "quest": [
+   "With you?",
+   "Just us?"
+  ],
+  "thanks": [
+   "Only for me?",
+   "Forever."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe.",
+   "angry": "Hm.",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "sweet and adoring, too intense",
+   "eager, a fixed devotion",
+   "thrilled and sweet, rising on 'you'",
+   "hopeful, then a flat, cold edge",
+   "adoring, a fixed intensity",
+   "sweet, an unsettling devotion in it",
+   "a sweet hum with the lips closed, rising; eyes never leaving you",
+   "a rapturous giggle in puffs through a too-wide smile",
+   "a sudden flat hum, lips closed, the sweetness gone cold",
+   "a sweet, startled 'oh', then nothing",
+   "a sharp gasp of pain from an open mouth",
+   "one sharp breath snapped out, cold"
+  ]
+ },
+ {
+  "id": "thrall-captured-noble--man",
+  "temperament": "Captured noble",
+  "voice": "echo",
+  "direction": "a captured noble thrall adult man: a posh British accent, haughty and offended, chin raised, every word dripping disdain at this indignity, clinging to his rank",
+  "style": [
+   "posh-uk",
+   "haughty"
+  ],
+  "job": [
+   "If I must.",
+   "How degrading."
+  ],
+  "quest": [
+   "Out? At last.",
+   "Hardly fitting."
+  ],
+  "thanks": [
+   "Hm. Adequate.",
+   "Finally, taste."
+  ],
+  "sounds": {
+   "base": "Hmph.",
+   "happy": "Ohoho.",
+   "angry": "Tsk!",
+   "surprised": "Oh?!",
+   "hurt": "Ngh.",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "haughty, a disdainful sigh",
+   "offended, crisp and posh",
+   "superior relief, chin raised",
+   "disdainful and crisp, chin raised",
+   "grudging, superior, a sniff first",
+   "a thin, superior approval",
+   "a sniffy huff out the nose, lips shut; offended",
+   "a posh, superior laugh of round open sounds",
+   "a disgusted click of the tongue off the teeth",
+   "an affronted 'oh', mouth open, the pitch jumping",
+   "a restrained grunt behind closed teeth, too proud to cry out",
+   "a crisp, disdainful shout on one breath"
+  ]
+ },
+ {
+  "id": "thrall-unruffled--man",
+  "temperament": "Unruffled",
+  "voice": "ash",
+  "direction": "an unruffled thrall adult man: a strong Australian accent, a deep, warm voice, calm and amused, a half-smile in every word, nothing about the cell bothers him",
+  "style": [
+   "australian",
+   "deep-warm"
+  ],
+  "job": [
+   "Sure.",
+   "No worries."
+  ],
+  "quest": [
+   "Day out?",
+   "Righto."
+  ],
+  "thanks": [
+   "Ta.",
+   "Nice."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Heh.",
+   "angry": "Tsk.",
+   "surprised": "Huh.",
+   "hurt": "Tch!",
+   "attack": "Hup."
+  },
+  "cues": [
+   "calm, a lazy shrug",
+   "amused and easy, a lazy smile",
+   "amused, a half-smile on 'out'",
+   "calm and easy, an amused nod",
+   "relaxed, an amused nod",
+   "calm, a lazy smile",
+   "a relaxed hum with the lips closed, level",
+   "a lazy, amused puff out the nose",
+   "a mild click of the tongue, barely bothered",
+   "a flat 'huh', one eyebrow raised",
+   "a clipped click and hiss through the teeth, staying calm",
+   "an easy effort grunt, the breath out short"
+  ]
+ },
+ {
+  "id": "thrall-cheerful-survivor--man",
+  "temperament": "Cheerful survivor",
+  "voice": "cedar",
+  "direction": "a cheerful survivor thrall adult man: sunny, upbeat and plucky, laughing it all off, grinning through every word, always finding something to be glad about",
+  "style": [],
+  "job": [
+   "Sure thing!",
+   "Easy!"
+  ],
+  "quest": [
+   "Outside?! Yes!",
+   "Let's go!"
+  ],
+  "thanks": [
+   "Yay! Thanks!",
+   "Ooh, nice!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Mmh!",
+   "surprised": "Oh!",
+   "hurt": "Ow!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "upbeat and plucky, grinning",
+   "cheerful, laughing it off",
+   "thrilled, the voice leaping up",
+   "sunny and eager, a grin in it",
+   "a cheering 'Yay!', then a happy thanks",
+   "delighted, a grin in it",
+   "a cheerful hum with the lips closed, rising",
+   "a big laughing burst, open mouth, the eyes squeezed shut",
+   "a puffed-cheek pout hummed through closed lips",
+   "a round-mouthed 'oh', the pitch hopping up",
+   "a short yelp, laughed off at once",
+   "a plucky rising shout on one breath"
+  ]
+ },
+ {
+  "id": "thrall-charmer--man",
+  "temperament": "Charmer",
+  "voice": "echo",
+  "direction": "a charmer thrall adult man: warm, sultry and sly, a wink in every word, flirting with his keeper as if the chains were a game",
+  "style": [
+   "sultry"
+  ],
+  "job": [
+   "Anything, love.",
+   "Mm, sure."
+  ],
+  "quest": [
+   "Taking me out?",
+   "Gladly."
+  ],
+  "thanks": [
+   "Spoiling me?",
+   "Ooh, sweet."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Heh heh.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Ngh!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "sultry, a wink on 'love'",
+   "warm and sly, a hum before 'sure'",
+   "flirty, a sly lift on 'out'",
+   "sultry, a smile in it",
+   "playful, a wink in it",
+   "warm and pleased, a wink in it",
+   "a low, warm hum with the lips closed, curling up",
+   "a sly chuckle in two puffs out the nose",
+   "a pouting click of the tongue",
+   "a sly, intrigued 'oh', rising",
+   "a short grunt behind closed teeth",
+   "a smooth exhale, one puff"
+  ]
+ },
+ {
+  "id": "thrall-schemer--man",
+  "temperament": "Schemer",
+  "voice": "cedar",
+  "direction": "a schemer thrall adult man: a strong Cockney accent, sly and agreeable, a knowing smirk, always weighing what he can get out of it",
+  "style": [
+   "cockney"
+  ],
+  "job": [
+   "Course, guv.",
+   "Happy to."
+  ],
+  "quest": [
+   "Out? Lovely.",
+   "Right you are."
+  ],
+  "thanks": [
+   "Ooh, useful.",
+   "Noted."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh heh.",
+   "angry": "Tch.",
+   "surprised": "Oh!",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "agreeable, a smirk in it",
+   "sly, weighing it up",
+   "sly delight, warm on 'Lovely'",
+   "agreeable on top, calculating underneath",
+   "sly and pleased, weighing it up",
+   "a knowing smirk in one word",
+   "a sly hum with the lips closed, rising",
+   "a smug chuckle in puffs through a grin",
+   "a cold click of the tongue",
+   "a caught-out 'oh', the pitch jumping",
+   "a short yelp from an open mouth",
+   "a nimble effort grunt"
+  ]
+ },
+ {
+  "id": "thrall-enduring--man",
+  "temperament": "Enduring",
+  "voice": "ash",
+  "direction": "an enduring thrall adult man: a strong Scottish accent, calm, tired and steady, few words, carrying the weight without complaint, a deep warmth under it",
+  "style": [
+   "scottish"
+  ],
+  "job": [
+   "Aye.",
+   "I'll manage."
+  ],
+  "quest": [
+   "Aye, ready.",
+   "Fine by me."
+  ],
+  "thanks": [
+   "Aye. Thanks.",
+   "Good."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Hrm.",
+   "surprised": "Oh?",
+   "hurt": "Ngh.",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "steady, tired, one word",
+   "calm, no complaint, steady",
+   "steady and level, a nod in it",
+   "tired but willing, a small shrug",
+   "a calm warmth, low and sincere",
+   "steady, one warm word",
+   "a calm hum low in the chest, lips closed",
+   "a tired, warm puff of a laugh out the nose",
+   "a hard grunt in the throat, the jaw set",
+   "a short open 'oh', the brows up",
+   "a grunt behind closed teeth, enduring it",
+   "a steady heave, teeth clenched, the breath forced out"
+  ]
+ },
+ {
+  "id": "thrall-resigned--man",
+  "temperament": "Resigned",
+  "voice": "echo",
+  "direction": "a resigned thrall adult man: as if smoking a cigarette while talking: low, dry and lazy, a smoker's rasp, tired and beyond caring, a weary sigh in every word",
+  "style": [
+   "smoker"
+  ],
+  "job": [
+   "Fine.",
+   "Whatever."
+  ],
+  "quest": [
+   "Sure. Why not.",
+   "Again?"
+  ],
+  "thanks": [
+   "Huh. Thanks.",
+   "Sure."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Heh.",
+   "angry": "Hm.",
+   "surprised": "Huh.",
+   "hurt": "Ugh.",
+   "attack": "Hngh."
+  },
+  "cues": [
+   "a weary sigh, beyond caring",
+   "tired and flat, a weary shrug",
+   "weary, a tired shrug",
+   "a tired sigh, then flat",
+   "mild surprise, then a dry thanks",
+   "tired, a faint half-smile",
+   "a weary hum with the lips closed, low",
+   "a faint, tired puff out the nose",
+   "a weary hum, the pitch sinking",
+   "a tired 'huh', barely rising",
+   "a tired grunt from the throat",
+   "a tired grunt, teeth set"
+  ]
+ },
+ {
+  "id": "thrall-earnest-worker--man",
+  "temperament": "Earnest worker",
+  "voice": "cedar",
+  "direction": "an earnest worker thrall adult man: a British accent, keen and diligent, proud of good work even in chains, crisp and willing, eager for the next task",
+  "style": [
+   "uk"
+  ],
+  "job": [
+   "Right away!",
+   "Gladly!"
+  ],
+  "quest": [
+   "Ready!",
+   "Out? Splendid!"
+  ],
+  "thanks": [
+   "Oh! Thanks!",
+   "Splendid tool!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hehe!",
+   "angry": "Tsk!",
+   "surprised": "Ah!",
+   "hurt": "Ngh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "keen and crisp, eager",
+   "willing and proud, a keen lift",
+   "eager and crisp, a keen snap",
+   "keen, a lift on 'Splendid'",
+   "surprised, then honest thanks",
+   "proud, an honest grin",
+   "an attentive hum with the lips closed, rising",
+   "a proud, honest giggle through a grin",
+   "a click of the tongue at a mistake",
+   "a startled 'ah', mouth open",
+   "a grunt through clenched teeth, working through it",
+   "a keen effort grunt, the breath out short"
+  ]
+ },
+ {
+  "id": "thrall-serene--man",
+  "temperament": "Serene",
+  "voice": "ash",
+  "direction": "a serene thrall adult man: a deep, warm voice, calm and gentle, at peace even in the cell, a soft smile you can hear",
+  "style": [
+   "deep-warm"
+  ],
+  "job": [
+   "Very well.",
+   "Of course."
+  ],
+  "quest": [
+   "I'll come.",
+   "So be it."
+  ],
+  "thanks": [
+   "Thank you.",
+   "How kind."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Hm hm.",
+   "angry": "Hm.",
+   "surprised": "Oh.",
+   "hurt": "Hm!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "calm and gentle, a warm nod",
+   "serene, a smile in it",
+   "calm and at peace",
+   "gentle acceptance, at peace",
+   "warm and serene, a soft smile",
+   "gentle and touched, warm on 'kind'",
+   "a calm hum with the lips closed, low and steady",
+   "two warm hums through a gentle smile",
+   "a grave hum, the pitch dipping",
+   "a calm, round 'oh', the eyes opening",
+   "a short hum through closed lips, untroubled",
+   "a calm, sharp breath, one puff"
+  ]
+ },
+ {
+  "id": "thrall-dramatic--man",
+  "temperament": "Dramatic",
+  "voice": "cedar",
+  "direction": "a dramatic thrall adult man: wildly theatrical, sighing and swooning, playing his captivity like a tragic stage role, gasping at every small thing",
+  "style": [],
+  "job": [
+   "Oh, the cruelty!",
+   "Fine... I suffer."
+  ],
+  "quest": [
+   "Freedom! At last!",
+   "The world awaits!"
+  ],
+  "thanks": [
+   "A gift! For me?!",
+   "How marvelous!"
+  ],
+  "sounds": {
+   "base": "Haah.",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Ah!",
+   "hurt": "Agh!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "a tragic sigh, swooning",
+   "theatrical, a long-suffering sigh",
+   "theatrical joy, arms flung wide",
+   "grand and sweeping, arms flung wide",
+   "a theatrical gasp, the pitch soaring",
+   "dazzled, swooning on 'marvelous'",
+   "a dramatic sigh blown out through an open mouth",
+   "a dazzling stage laugh, mouth open",
+   "a tragic, offended huff out the nose",
+   "a theatrical gasp, a hand to the cheek",
+   "an overacted cry from an open mouth",
+   "a theatrical shout on one breath"
+  ]
+ },
+ {
+  "id": "thrall-cold--man",
+  "temperament": "Cold",
+  "voice": "echo",
+  "direction": "a cold thrall adult man: a strong Russian accent, deadpan and blank, very few words, no warmth at all, unreadable, every line cut short",
+  "style": [
+   "russian",
+   "deadpan"
+  ],
+  "job": [
+   "Fine.",
+   "Understood."
+  ],
+  "quest": [
+   "Out. Fine.",
+   "Lead."
+  ],
+  "thanks": [
+   "Noted.",
+   "Thanks."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Mm.",
+   "angry": "Tch.",
+   "surprised": "Oh.",
+   "hurt": "Kh.",
+   "attack": "Hn!"
+  },
+  "cues": [
+   "flat and cold, one clipped word",
+   "blank, no emotion at all",
+   "flat, a cold beat between the words",
+   "cold, one curt word",
+   "deadpan, one flat word",
+   "flat and clipped, barely warm",
+   "one cold, flat hum with the lips closed, no rise",
+   "a tiny closed-lip hum, barely there",
+   "a cold, curt click of the tongue",
+   "a flat, short 'oh', the breath barely caught",
+   "a clipped grunt caught at the back of the throat",
+   "a short, sharp breath forced out the nose"
+  ]
+ },
+ {
+  "id": "thrall-fearful--man",
+  "temperament": "Fearful",
+  "voice": "cedar",
+  "direction": "a fearful thrall adult man: nervous and shaky, flinching at every word, stammering, the voice wobbling, desperate not to be punished",
+  "style": [
+   "nervous"
+  ],
+  "job": [
+   "Y-yes!",
+   "R-right away!"
+  ],
+  "quest": [
+   "M-me? Out?",
+   "O-okay..."
+  ],
+  "thanks": [
+   "F-for me?",
+   "Th-thank you!"
+  ],
+  "sounds": {
+   "base": "Eh?",
+   "happy": "Phew.",
+   "angry": "Nn...",
+   "surprised": "Eep!",
+   "hurt": "Aah!",
+   "attack": "Nnh!"
+  },
+  "cues": [
+   "a frightened stammer, eager to obey",
+   "shaky, rushing to please",
+   "frightened, the voice cracking",
+   "a shaky, wobbling yes",
+   "stammering in disbelief, the voice wobbling",
+   "shaky, relieved thanks, the voice cracking",
+   "a jumpy 'eh', the pitch flicking up; uneasy",
+   "a relieved breath blown out through rounded lips",
+   "a frightened whine through closed lips, swallowed",
+   "a high squeak, the breath sucked in sharply",
+   "a panicked open cry, the voice cracking",
+   "a shaky effort grunt through closed lips, eyes shut"
+  ]
+ },
+ {
+  "id": "thrall-resentful--man",
+  "temperament": "Resentful",
+  "voice": "ash",
+  "direction": "a resentful thrall adult man: sullen and bitter, a raspy grumble, every word through his teeth, keeping score of every insult",
+  "style": [
+   "raspy"
+  ],
+  "job": [
+   "Fine. Whatever.",
+   "Of course."
+  ],
+  "quest": [
+   "Need me now?",
+   "Fine."
+  ],
+  "thanks": [
+   "Hmph. Thanks.",
+   "Now you care?"
+  ],
+  "sounds": {
+   "base": "Hmph.",
+   "happy": "Heh.",
+   "angry": "Grr...",
+   "surprised": "Huh?!",
+   "hurt": "Hk!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "sullen, a raspy grumble",
+   "bitter sarcasm through his teeth",
+   "bitter, a sneer on 'need'",
+   "sullen and grudging, through the teeth",
+   "a huff, then a grudging thanks",
+   "bitter and raspy, a sneer on 'care'",
+   "a sullen huff through the nose, lips shut",
+   "a grudging, crooked puff of a laugh out the nose",
+   "a low, bitter growl in the throat, teeth gritted",
+   "a startled 'huh' under lowered brows",
+   "a breath sucked in hard through clenched teeth, cut off",
+   "a bitter grunt, teeth clenched, the breath forced out"
+  ]
+ },
+ {
+  "id": "thrall-masochistic--man",
+  "temperament": "Masochistic",
+  "voice": "echo",
+  "direction": "a masochistic thrall adult man: cheery and eager, gasping with delight at hard work and harsh treatment, a grin you can hear, relishing every strain",
+  "style": [],
+  "job": [
+   "Ah... more work?",
+   "Heavier, please!"
+  ],
+  "quest": [
+   "Rough out there?",
+   "Yes, please!"
+  ],
+  "thanks": [
+   "Ooh, it bites?",
+   "Rough? Good!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Ooh!",
+   "hurt": "Haah!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "a delighted gasp, hopeful",
+   "eager and cheery, delighted on 'Heavier'",
+   "hopeful, a grin in it",
+   "eager, almost panting with delight",
+   "thrilled, a gasp on 'Ooh'",
+   "delighted, relishing 'Good!' with a grin",
+   "an eager hum with the lips closed, rising",
+   "a broad, cheery laugh, open mouth",
+   "a pouting huff through the nose",
+   "a startled round 'ooh', then a grin",
+   "a gasp of pain on an open 'hah', relishing it",
+   "a fierce grunt, teeth clenched, enjoying the strain"
+  ]
+ }
+]

@@ -22,7 +22,7 @@ WORDY = {'deep-warm': r'deep,? (and )?warm|warm,? (and )?deep', 'raspy': 'rasp',
 STY = set(ACC) | set(WORDY)
 BAN = (r"\b(kid|kids|kiddo|child|children|childlike|teen|teenage|loli|little girl|little boy|schoolgirl|schoolboy|underage|young|old|elderly|aged|hoarse|scream|screams"
        r"|screaming|irish|new york|french|italian|german|texan|booming|reedy|bright|husky|nasal|smoky|breathy|whisper|whispers|whispering|whispered|quiet|quietly|hush"
-       r"|hushed|mumble|mumbled|mumbling|fast|rapid|rapid-fire|auctioneer|double speed|long pause|slow|slowly|slower|light voice)\b")
+       r"|hushed|mumble|mumbled|mumbling|fast|rapid|rapid-fire|auctioneer|double speed|long pause|slow|slowly|slower)\b|(?<!very )\blight voice\b")
 ORD = r'\b(stay|careful|keep up|behind me|follow|formation|move out|watch out|stick close|hurry|on me|eyes open|heads up|go go)\b'
 RACE = r'\b(orc|orcs|elf|elves|elven|human|cat|catkin|wolf|wolfkin|dragon|dragonkin|kin|fur|furry|tail|tails|ears|scales)\b'
 words = lambda t: len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'~-]*", t))
