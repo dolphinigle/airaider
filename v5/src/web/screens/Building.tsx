@@ -335,18 +335,26 @@ function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) 
  * the quest board.
  */
 function Arsenal({ s }: { s: GameState }) {
-  const e = arsenalE(s), on = unlockedItems(s), rest = [...new Set(BATTLE_ITEMS.filter(d => !on.includes(d)).map(d => `${d.unlock} (tier ${d.tier})`))];
+  const e = arsenalE(s), on = unlockedItems(s);
   return (
     <div data-testid="arsenal">
       <p className="note">Effectiveness <b>{pct(e)}</b>: every packed battle item takes × 1/{Math.round(e * 100) / 100} of its goods (+{pct(P.items.tierStep)} a tier step).</p>
-      <p className="note">🎒 Pack items on the quest board: one a merc on medium and harder quests; its goods come out of this week's stock.</p>
-      <h4 className="uh">Unlocked</h4>
-      {on.length ? <div className="ar-items">{on.map(d => (
-        <span key={d.id} className="ar-item" data-testid="arsenal-item" {...tip([d.name, d.text])}>
-          <b>{d.name}</b><span className="ar-who">{d.who === 'any' ? 'anyone' : d.who}</span><span className="ar-goods">{d.goods.map(g => <GoodIcon key={g} good={g} />)} {d.goods.join(' + ')}</span><span className="ar-text">{d.text}</span>
-        </span>))}</div> : <p className="note">Nothing yet: buy an upgrade on Research.</p>}
-      {rest.length > 0 && <p className="note">Still to unlock: {rest.join(', ')}.</p>}
+      <p className="note">🎒 {on.length} of {BATTLE_ITEMS.length} battle items unlocked. Pack them on the quest board: one a merc on medium and harder quests; its goods come out of this week's stock.</p>
     </div>
+  );
+}
+/** D-0978: the Arsenal's items under its card: each unlocked one (who carries it, its goods, what it does), then what is still to unlock. */
+function ArsenalItems({ s }: { s: GameState }) {
+  const on = unlockedItems(s), rest = [...new Set(BATTLE_ITEMS.filter(d => !on.includes(d)).map(d => `${d.unlock} (tier ${d.tier})`))];
+  return (
+    <Panel className="ar-panel">
+      <h4 className="uh">Unlocked battle items</h4>
+      {on.length ? <div className="ar-items">{on.map(d => (
+        <span key={d.id} className="ar-item" data-testid="arsenal-item">
+          <b>{d.name}</b><span className="ar-who">{d.who === 'any' ? 'anyone' : d.who}</span><span className="ar-goods">{d.goods.map(g => <GoodIcon key={g} good={g} />)} {d.goods.join(' + ')}</span><span className="ar-text">{d.text}</span>
+        </span>))}</div> : <p className="note">Nothing yet: buy an upgrade on Research (gold and goods, no Prestige).</p>}
+      {rest.length > 0 && <p className="note">Still to unlock: {rest.join(', ')}.</p>}
+    </Panel>
   );
 }
 
@@ -373,6 +381,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
           {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles name={name} cs={cs} send={send} />{relic}</div>}
         </Panel>
       </div>
+      {name === P.items.building && <ArsenalItems s={s} />}
       <div className="bs-body">
         {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /></Panel>}
         {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}

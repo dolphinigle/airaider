@@ -31,6 +31,13 @@ const shot = async name => { const f = join(OUT, `items-${name}.png`); await pag
 await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(SAVE, 'utf8'));
 await page.reload();
+const cont = async () => {
+  await page.locator('button:has-text("Continue")').first().click();
+  await page.waitForTimeout(600);
+  const begin = page.locator('.k-modal-layer button:has-text("Begin the week")'); // the week's event banner
+  if (await begin.count()) { await begin.first().click(); await page.waitForTimeout(300); }
+};
+await cont();
 await page.waitForSelector('[data-testid="squad-bar"]');
 check(await page.locator('[data-testid="item-picker"]').count() > 0, 'each squad slot carries an item picker');
 await page.locator('[data-testid="item-open"]').first().click();
@@ -44,9 +51,9 @@ await shot('board-picker');
 // pick a lit item for the second merc and see it packed
 const second = page.locator('[data-testid="item-open"]').nth(1);
 if (await second.count()) {
-  await page.keyboard.press('Escape');
+  await page.locator('[data-testid="item-open"]').first().click(); // close the first merc's list
   await second.click();
-  const lit = page.locator('[data-testid="item-list"] [data-testid="item-opt"]:not([disabled])').first();
+  const lit = page.locator('[data-testid="item-picker"]').nth(1).locator('[data-testid="item-opt"]:not([disabled])').first();
   const name = (await lit.locator('.qb-iname').innerText()).trim();
   await lit.click();
   await page.waitForTimeout(150);
@@ -62,12 +69,16 @@ check(rc.length > 0 && rc.every(Boolean), `every portrait frame takes a rarity c
 // the Arsenal's card
 await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'building', id: 'Arsenal', from: 'base' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
+await cont();
 await page.waitForSelector('[data-testid="arsenal"]');
 check(await page.locator('[data-testid="arsenal-item"]').count() > 5, 'the Arsenal card lists its unlocked items');
+const aw = await page.evaluate(() => document.documentElement.scrollWidth);
+check(aw <= 1366 + 1, `the Arsenal card fits the width (${aw})`);
 await shot('arsenal');
 // the Unknowns shelf: rarity borders on tickets
 await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'roster', from: 'base' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
+await cont();
 await page.waitForTimeout(400);
 await shot('roster');
 const docW = await page.evaluate(() => document.documentElement.scrollWidth);

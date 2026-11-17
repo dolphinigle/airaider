@@ -197,12 +197,12 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
         🎒 {def ? def.name : 'Pack an item'} {open ? '▴' : '▾'}
       </button>
       {open && <span className="qb-itemlist" data-testid="item-list">
-        {cur && <button type="button" className="qb-iopt" data-testid="item-clear" disabled={!pickOf(null)} onClick={() => { const c = pickOf(null); if (c) send(c); }}>✖ Pack nothing</button>}
+        {cur && <button type="button" className="qb-iopt" data-testid="item-clear" disabled={!pickOf(null)} onClick={() => { const c = pickOf(null); if (c) { send(c); setOpen(false); } }}>✖ Pack nothing</button>}
         {opts.map(o => {
           const c = pickOf(o), odds = o.ok && !o.picked ? estimateQuest(s, q, sq, undefined, { ...items, [id]: o.id }).win : null;
           return (
             <button type="button" key={o.id} className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
-              onClick={() => c && send(c)} {...tip([o.name, o.text, `uses ${o.costText}`])}>
+              onClick={() => { if (c) { send(c); setOpen(false); } }} {...tip([o.name, o.text, `uses ${o.costText}`])}>
               <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
               <span className="qb-icost">{o.costText}{odds != null ? ` → ${pct(odds)}` : ''}</span>
               {o.answers.length > 0 && <span className="qb-ians">answers {o.answers.join(', ')}</span>}
