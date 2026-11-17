@@ -34,7 +34,7 @@ Kept:
    - very rare (Regal, Exalted);
    - volatile (even rarer): adds a skill and removes a random one, on any merc.
 3. **XP for a skill**, in specific, generic and random forms: the item holds an amount of XP set by its star (a faceter's lens). The soft cap makes it safe.
-4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★).
+4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★). Its steering variant rerolls the ticket with a lean (D-0963).
 5. **Reroll a ticket's stars, keeping its skills** (Divine), with a rarity. Its pair rerolls the skills and keeps the stars.
 6. **Reroll gender**, **reroll race**: tickets only (an existing character is never rerolled); cosmetic, common and cheap.
 7. **Reroll a relic's Type** (Chromatic): very rare.

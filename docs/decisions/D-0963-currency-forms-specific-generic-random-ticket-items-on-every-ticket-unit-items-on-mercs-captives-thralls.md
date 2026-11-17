@@ -16,6 +16,10 @@ D-0962 listed the brainstorm's items. I asked whether rerolling race and gender 
 
 > volatile should be specific and generic. actually add another generic that raises RANDOM skill (if it hits a skill that exceeds its maximum star it does nothing). xp for one skill same should have generic, random, and a specific skill one. the reroll gender etc is only for ticket, doesnt make sense to reroll an existing character. the things that work for ticket should also work for material tickets captive tickets etc. the ones for "merc" should work for both merc, captives, thralls.
 
+Then, on my question whether steering a ticket (adding a lean or raising its strength) is in, verbatim:
+
+> steering ticket is the chaos orb variant
+
 Still a brainstorm: no values, drops or sources (D-0962).
 
 ## Decision
@@ -29,6 +33,7 @@ Still a brainstorm: no values, drops or sources (D-0962).
 3. **Rerolling gender or race works on tickets only.** It makes no sense to reroll a character who already exists.
 4. **The items for tickets work on every kind of ticket:** recruit, captive and Material tickets alike.
 5. **The items for units work on mercs, captives and thralls alike.**
+6. **Steering a ticket is a variant of the heavy reroll** (the Chaos Orb, D-0962 item 4). The ticket is rerolled with a steer, such as a lean, rather than having a lean added to its pre-rolled result.
 
 ## Consequences
 
