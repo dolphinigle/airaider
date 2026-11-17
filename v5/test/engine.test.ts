@@ -28,7 +28,7 @@ function walk(seed: number, weeks: number, visit: (s: GameState) => void): GameS
 }
 
 describe('new game (loop.md "The opening")', () => {
-  it('starts on the board with 3 mercs, the first a fighter, the starting buildings and a 2-quest board (D-0804)', () => {
+  it('starts on the board with 3 mercs, the first a fighter, the starting buildings and a board of three easy quests (D-0991)', () => {
     const s = newGame({ seed: 7 });
     expect(s.phase).toBe('plan');
     expect(s.screen.name).toBe('board');
@@ -37,7 +37,7 @@ describe('new game (loop.md "The opening")', () => {
     expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
     expect(s.base.research).toContain('Library');
     expect(s.base.buildings.Library).toBeUndefined();
-    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium']); // D-0804: the hard quest is a War Room upgrade
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'easy', 'easy']); // D-0991: medium, hard and nightmare are War Room upgrades
   });
   it('round-trips through JSON', () => {
     const s = newGame({ seed: 3 });
@@ -98,7 +98,7 @@ describe('the weekly path (D-0320)', () => {
     expect(s.history).toHaveLength(1);
     s = by(s, 'next'); expect(s.screen.name).toBe('board');
     expect(s.week).toBe(2);
-    expect(s.quest.board).toHaveLength(2); // D-0804: easy and medium until the War Room's Hard quests upgrade
+    expect(s.quest.board).toHaveLength(3); // D-0991: three cards a week
   });
   it('quest: board → base → run → reward → report → board', () => {
     let s = newGame({ seed: 2 });
@@ -151,8 +151,8 @@ describe('params follow docs/design/balance.md', () => {
   });
   it('quest budgets per goer at 1★ match the table', () => {
     expect(questBudget(1, 'easy', 1, 1)).toBe(25);
-    expect(questBudget(1, 'medium', 9, 1)).toBe(219); // BT-003 (E-0101): medium 4.5 (213 at 4); E-0368: budgetPerLevel 0.035 (239 at 0.05)
-    expect(questBudget(1, 'hard', 20, 1)).toBe(737); // E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5; E-0368: 0.035 a level (863 at 0.05)
+    expect(questBudget(1, 'medium', 9, 1)).toBe(243); // E-0370: medium 5 (219 at 4.5); BT-003 (E-0101): medium 4.5 (213 at 4); E-0368: budgetPerLevel 0.035 (239 at 0.05)
+    expect(questBudget(1, 'hard', 20, 1)).toBe(Math.round(737 * 9.3 / 7.5)); // E-0370: hard 9.3 (737 at 7.5); E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5; E-0368: 0.035 a level (863 at 0.05)
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat

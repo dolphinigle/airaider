@@ -1,10 +1,7 @@
 /* D-0970, D-0974, D-0975: the Inventory's tiles and the 13 rarity colour tokens (the artifact's colours, approved). Each chip is a
    tinted fill with a dark text of its hue on the parchment surfaces, readable at small size; Common is a grey outline chip and
    Mythic++ its inverse, a solid ink chip with light text. */
-:root {
-  --rar-grey: #6b6760; --rar-sage: #66775a; --rar-green: #2f7a3a; --rar-teal: #1f7a74; --rar-blue: #2560a8; --rar-indigo: #4b45a6;
-  --rar-purple: #7a3fa6; --rar-orchid: #a2388f; --rar-orange: #b85c0d; --rar-red-orange: #c2410c; --rar-crimson: #b3122e; --rar-ruby: #9b1150;
-}
+/* the --rar-* colour tokens live in tokens.css (D-0996: used throughout the GUI) */
 .rar { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 1.4; white-space: nowrap;
   border: 1.5px solid var(--rc); color: var(--rc); background: color-mix(in srgb, var(--rc) 13%, var(--panel)); }
 .rar-grey { --rc: var(--rar-grey); background: var(--panel); }

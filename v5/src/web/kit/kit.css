@@ -323,6 +323,9 @@ body:has(.trayp) .k-toasts { right: calc(max(0px, (100vw - 1600px) / 2) + var(--
 .k-pc.half .k-pc-face { border-color: transparent;
   background: linear-gradient(var(--sunk), var(--sunk)) padding-box, repeating-linear-gradient(45deg, var(--tier) 0 6px, var(--tier-n) 6px 12px) border-box; }
 .k-pc.tier5 .k-pc-face { box-shadow: 0 0 0 1px var(--tier-d), 0 0 8px 1px color-mix(in srgb, var(--tier) 60%, transparent); }
+/* D-0996: the frame in the rarity colour of the unit's star (portrait.tsx adds rc-<colour>); Legendary and up glow */
+.k-pc[class*=" rc-"] .k-pc-face { border-color: var(--rc); box-shadow: 0 0 0 1px color-mix(in srgb, var(--rc) 55%, #000), var(--sh1); }
+.k-pc.glow .k-pc-face { box-shadow: 0 0 0 1px color-mix(in srgb, var(--rc) 55%, #000), 0 0 8px 1px color-mix(in srgb, var(--rc) 60%, transparent); }
 .k-pc-img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: calc(var(--r) - 3px); -webkit-user-drag: none; user-select: none; }
 .k-pc-ini { display: grid; place-items: center; width: 100%; height: 100%; font: 700 var(--t-md) var(--display); color: var(--muted); }
 .k-pc-ini { font-size: var(--t-xl); }

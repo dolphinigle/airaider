@@ -4,7 +4,7 @@
 
 import { createContext, useContext, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { Choice, Merc } from '../../engine/types';
-import { skillGlyph, starCap, supported, unitStar, type LevelGate } from '../../engine/index';
+import { skillGlyph, starCap, starColor, starTier, supported, unitStar, type LevelGate } from '../../engine/index';
 import type { SkillName } from '../../engine/data/content';
 import { initials, mercImg } from '../look';
 import { StarRow, tierOf } from '../icons';
@@ -114,8 +114,9 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
   const cap = size === 'xs' ? 1 : 2, bs = badges ?? [], more = bs.length - cap;
   // a half star's frame is half its own star's colour and half the next star's (the designer: "dont use the same for four star and
   // four and a half... for the half just make their border half purple half gold")
-  const half = tier < 5 && star - Math.floor(star + 1e-9) > 0.25;
-  const cls = `k-pc ${size} tier${tier}${half ? ' half' : ''}${selected ? ' sel' : ''}${dim ? ' dim' : ''}`;
+  // D-0996 (the designer: "use the rarity coloring system ... throughout the game, eg for coloring a merc border"): the frame takes the
+  // rarity colour of its star, a half star the "+" tier's own colour (it replaces the striped half-star frame)
+  const cls = `k-pc ${size} tier${tier} rc-${starColor(star)}${starTier(star) >= 8 ? ' glow' : ''}${selected ? ' sel' : ''}${dim ? ' dim' : ''}`;
   const card = useContext(UnitCardContext), inAction = useContext(InAction);
   const cardOpen = !!c && c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === m.id; // the popup stands in for the full card's door
   const own = cardOpen && card ? undefined : c && send ? () => send(c) : onClick;

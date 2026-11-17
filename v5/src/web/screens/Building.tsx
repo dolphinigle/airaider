@@ -24,7 +24,7 @@ import { RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
 import { SkillIcon } from '../SkillIcon';
-import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE } from '../../engine/index';
+import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS } from '../../engine/index';
 import './inventory.css';
 
 type Send = ScreenProps['send'];
@@ -329,6 +329,27 @@ function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) 
   );
 }
 
+/**
+ * D-0978: the Arsenal's card: its effectiveness on the items' goods, the battle items it unlocked (who carries each, its goods, what it
+ * does) and the upgrades still to buy by tier. Its upgrades are bought on Research (gold and goods, no Prestige); items are packed on
+ * the quest board.
+ */
+function Arsenal({ s }: { s: GameState }) {
+  const e = arsenalE(s), on = unlockedItems(s), rest = [...new Set(BATTLE_ITEMS.filter(d => !on.includes(d)).map(d => `${d.unlock} (tier ${d.tier})`))];
+  return (
+    <div data-testid="arsenal">
+      <p className="note">Effectiveness <b>{pct(e)}</b>: every packed battle item takes × 1/{Math.round(e * 100) / 100} of its goods (+{pct(P.items.tierStep)} a tier step).</p>
+      <p className="note">🎒 Pack items on the quest board: one a merc on medium and harder quests; its goods come out of this week's stock.</p>
+      <h4 className="uh">Unlocked</h4>
+      {on.length ? <div className="ar-items">{on.map(d => (
+        <span key={d.id} className="ar-item" data-testid="arsenal-item" {...tip([d.name, d.text])}>
+          <b>{d.name}</b><span className="ar-who">{d.who === 'any' ? 'anyone' : d.who}</span><span className="ar-goods">{d.goods.map(g => <GoodIcon key={g} good={g} />)} {d.goods.join(' + ')}</span><span className="ar-text">{d.text}</span>
+        </span>))}</div> : <p className="note">Nothing yet: buy an upgrade on Research.</p>}
+      {rest.length > 0 && <p className="note">Still to unlock: {rest.join(', ')}.</p>}
+    </div>
+  );
+}
+
 /** 🌳 Upgrades: the card's `research` choice, opening Research on this building; the count of what it can buy now as a Badge. */
 function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const go = byId(cs, 'research');
@@ -348,7 +369,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
       <div className="bs-hero">
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
         <Panel className="bs-headline">
-          {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
+          {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
           {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles name={name} cs={cs} send={send} />{relic}</div>}
         </Panel>
       </div>

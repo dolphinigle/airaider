@@ -10,7 +10,7 @@ import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
 import type { JobDef } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons,
+  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
@@ -36,7 +36,7 @@ export type StarSize = 'xs' | 'sm' | 'md' | 'lg';
 /** A row of star shapes: one a whole star, a half-filled star for a half; colour and size by tier (1 bronze, 2 green, 3 blue, 4 purple, 5 gold). `tip` false: decorative (the chip around it carries the tooltip). */
 export function StarRow({ n, size = 'sm', tip, focus = false }: { n: number; size?: StarSize; tip?: string[] | false; focus?: boolean }) {
   if (!n) return null;
-  const whole = Math.floor(n + 1e-9), half = n - whole > 0.25, cls = `sr ${size} t${tierOf(n)}`;
+  const whole = Math.floor(n + 1e-9), half = n - whole > 0.25, cls = `sr ${size} t${tierOf(n)} rc-${starColor(n)}`; // D-0996: the fill in its star's rarity colour
   const body = <>{Array.from({ length: whole }, (_, i) => <Star key={i} />)}{half && <span className="hs"><Star empty /><span><Star /></span></span>}</>;
   if (tip === false) return <span className={cls} aria-hidden="true">{body}</span>;
   return <span className={cls} {...tipProps(tip ?? [starNum(n)], focus)}>{body}</span>;

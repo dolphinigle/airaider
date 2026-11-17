@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
+import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
@@ -29,7 +29,7 @@ const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.
 function TicketCard({ t, c, send, rare }: { t: Ticket; c?: Choice; send: ScreenProps['send']; rare?: boolean }) {
   const mat = t.kind === 'material';
   return (
-    <div className={`rw-ticket${c ? '' : ' opened'}${rare ? ' rare' : ''}`} data-testid="ticket-card" {...tip([c?.label ?? 'Opened', `Lv ${t.level}`])}>
+    <div className={`rw-ticket rc-${starColor(t.star)}${c ? '' : ' opened'}${rare ? ' rare' : ''}`} data-testid="ticket-card" {...tip([c?.label ?? 'Opened', `Lv ${t.level}`])}>
       {rare && <span className="rw-tbadge"><Badge kind="new" tip={['Rare find']} /></span>}
       <span className="rw-tkind" aria-hidden="true">{KIND_ICON[t.kind] ?? '❔'}</span>
       {mat ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}

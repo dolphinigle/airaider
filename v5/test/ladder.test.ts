@@ -117,7 +117,7 @@ describe('BT-003: the odds read as sims, and a small squad meets stronger foes',
     expect(one / (three / 3)).toBeCloseTo(P.quest.sizeThreat[0]! / P.quest.sizeThreat[2]!, 1);
     expect(P.quest.sizeThreat[0]!).toBeGreaterThanOrEqual(P.quest.sizeThreat[2]!); // E-0207: a solo merc's foes no longer stronger a member (one attack since D-0556)
   });
-  it('the board pays for risk: budget 2.5 / 4.5 / 7.5 by difficulty', () => {
-    expect(P.quest.budgetDifficulty).toEqual({ easy: 2.5, medium: 4.5, hard: 7.5, nightmare: 11 }); // D-0804: the nightmare the richest
+  it('the board pays for risk: budget 2.5 / 5 / 9.3 by difficulty', () => {
+    expect(P.quest.budgetDifficulty).toEqual({ easy: 2.5, medium: 5, hard: 9.3, nightmare: 15 }); // E-0370: the pay covers the pack; D-0804: the nightmare the richest
   });
 });

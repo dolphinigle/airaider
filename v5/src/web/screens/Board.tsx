@@ -11,6 +11,7 @@ import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
+  BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, packOf, rarityColor, type ItemOption,
 } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -73,7 +74,7 @@ const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fa
 
 /** The quest's path as round nodes: each fight ringed with its odds, each check with its goer's odds, 🎁 on a drop node. */
 function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
-  const est = estimateQuest(s, q, sq), checks = checkPreview(s, q, sq);
+  const est = estimateQuest(s, q, sq, undefined, packOf(s, q)), checks = checkPreview(s, q, sq); // D-0993: the ring counts the pack
   let f = 0, c = 0;
   return (
     <span className="qb-path" data-testid="path">
@@ -104,7 +105,8 @@ function FoeArt({ q }: { q: Quest }) {
 
 /** A contract poster: the difficulty band, the foe art with Weak / Resist and the mods, the title and hook, the path, the payout. */
 function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picked: boolean; c?: Choice; send: Send; wide?: boolean }) {
-  const sq = squadFor(s, q), est = estimateQuest(s, q, sq), drops = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
+  const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), drops = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
+  const el = eliteLine(q);
   const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
   const body = <>
     <span className="qb-band">
@@ -125,6 +127,9 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
       {q.stands != null && <Stays s={s} q={q} />}
+      {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · softened by {el.softener} ({el.who})</span>}
+      {q.itemDrop && <span className="qb-cdrop" data-testid="consumable-drop"><span className={`rar rar-${rarityColor(q.itemDrop)}`}>{itemLabel(q.itemDrop)}</span> on a win</span>}
+      <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}` : '🎒 no items (easy)'}</span>
     </span>
     <Path s={s} q={q} sq={sq} />
     <span className="qb-foot">
@@ -150,7 +155,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
 
 /** A shrunk poster while another quest is picked: its skulls, title, gold and win; a press picks it. */
 function QuestTab({ s, q, c, send }: { s: GameState; q: Quest; c?: Choice; send: Send }) {
-  const sq = squadFor(s, q), est = estimateQuest(s, q, sq), gate = gateChance(s, q, sq);
+  const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
   return (
     <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} disabled={!c} onClick={() => c && send(c)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><Skulls d={q.difficulty} level={q.level} /></span>
@@ -172,7 +177,43 @@ function Act({ c, send, kind, testid, why, tipLines, children }: { c?: Choice; s
 // ------------------------------------------------------------ the squad panel
 
 /** The commands the board draws itself (posters, the squad panel); every other listed choice stays in Rest. */
-const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest'];
+const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest', 'packItem'];
+
+/**
+ * D-0993 (the artifact section 3): a squad merc's battle item, under its slot. The packed item (or the empty slot) as a button; open,
+ * every item the Arsenal unlocked that it can carry: its goods, the card traits it answers, the win odds it would read (the ring counts
+ * the pack), greyed with the reason when it cannot be packed (the stock short, written out, not on hover). Every pick is a listed choice.
+ */
+function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string; cs: Choice[]; send: Send }) {
+  const [open, setOpen] = useState(false);
+  const opts = itemOptions(s, id), cur = s.quest.plan.items?.[id], def = cur ? BATTLE_ITEM[cur] : undefined;
+  if (!itemSlots(q)) return null;
+  if (!opts.length) return <span className="qb-item none" data-testid="item-none">{arsenalOpen(s) ? '🎒 nothing it can carry' : '🎒 build the Arsenal'}</span>;
+  const pickOf = (o: ItemOption | null): Choice | undefined => findChoice(cs, 'packItem', c => c.unit === id && c.item === (o ? o.id : null));
+  const sq = s.quest.plan.squad, items = s.quest.plan.items ?? {};
+  return (
+    <span className="qb-item" data-testid="item-picker">
+      <button type="button" className={`qb-itembtn${def ? ' on' : ''}`} data-testid="item-open" onClick={() => setOpen(!open)}>
+        🎒 {def ? def.name : 'Pack an item'} {open ? '▴' : '▾'}
+      </button>
+      {open && <span className="qb-itemlist" data-testid="item-list">
+        {cur && <button type="button" className="qb-iopt" data-testid="item-clear" disabled={!pickOf(null)} onClick={() => { const c = pickOf(null); if (c) send(c); }}>✖ Pack nothing</button>}
+        {opts.map(o => {
+          const c = pickOf(o), odds = o.ok && !o.picked ? estimateQuest(s, q, sq, undefined, { ...items, [id]: o.id }).win : null;
+          return (
+            <button type="button" key={o.id} className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
+              onClick={() => c && send(c)} {...tip([o.name, o.text, `uses ${o.costText}`])}>
+              <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
+              <span className="qb-icost">{o.costText}{odds != null ? ` → ${pct(odds)}` : ''}</span>
+              {o.answers.length > 0 && <span className="qb-ians">answers {o.answers.join(', ')}</span>}
+              {o.why && <span className="qb-iwhy">{o.why}</span>}
+            </button>
+          );
+        })}
+      </span>}
+    </span>
+  );
+}
 
 /** One squad slot: the face (a drop target for a tray card, D-0700; it drags to another slot or back to the tray; a click takes it
  *  out), the name, ⚔ Power, the merc's fit to the quest (Weak / Resist, each check skill's level) and its place passive. */
@@ -197,6 +238,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
         tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
       {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
       <span className="qb-sname">{m ? m.name.split(' ')[0] : i === 0 ? 'Front' : `Slot ${i + 1}`}</span>
+      {m && <ItemPicker s={s} q={q} id={m.id} cs={cs} send={send} />}
       {m && <span className="qb-fit">
         <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />
         {m.wound ? <span className="qb-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
@@ -214,7 +256,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
 /** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
 function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill'), skip = byId(cs, 'skip');
-  const est = plan.squad.length ? estimateQuest(s, q, plan.squad) : null;
+  const est = plan.squad.length ? estimateQuest(s, q, plan.squad, undefined, packOf(s, q)) : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; brink?: string[]; away?: ReturnType<typeof awayCost> } | undefined;
   const away = pv?.away ?? (plan.squad.length ? awayCost(s, plan.squad) : null);
   const mult = plan.squad.length ? (pv?.goldMult ?? goldMult(plan.squad.map(id => mercOf(s, id)).filter((m): m is Merc => !!m))) : null;
