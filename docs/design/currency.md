@@ -8,7 +8,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 2. **A midgame bridge:** some are handed out as Prestige rewards in the midgame.
 3. **Crafting the perfect merc is never easy**, so new recruits and captives stay exciting.
 4. **Grow the mercs you choose, from a limited supply** (Fire Emblem Heroes): never everyone.
-5. **Using one is a gamble** (Path of Exile) **that never bricks a merc.** How is open: relics only, or tickets only (which would rework the pre-rolled ticket result) were the designer's two ways.
+5. **Using a powerful one is a gamble** (Path of Exile) **that never bricks a merc** (D-0960): the gambling kinds are used on tickets before their reveal, and maybe on relics; the cheap kinds (e.g. raise a skill to at most 2.5★) are risk-free.
 6. **Some kinds common, some rare** (Path of Exile): "raise a skill to 2★" fairly common, "raise a skill to 4★" insanely rare.
 7. **Many kinds of item**, multiplied for example one per skill (that skill's XP, that skill's star, and so on).
 
