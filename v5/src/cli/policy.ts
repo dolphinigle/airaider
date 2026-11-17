@@ -60,6 +60,8 @@ export const HABITS = {
   minScore: 20,           // a purchase scored below this is never wanted
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
+  jobStarBonus: 2,        // E-0365 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
+  placeStar: 1,           // E-0365 (D-0937): a Job's hand is chosen by its skill level plus this a star (a 3★ hand outgrows a 1★ one; E-0364 measured gatherers at 1.2★ all game)
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
@@ -468,6 +470,19 @@ function fighterShort(s: GameState): boolean {
   return fit < squadSize(s) + 1;
 }
 
+/** E-0365 (D-0937): the stars a recruit brings above the best holder of each built building's worker Job skill, summed over the skills. */
+function jobUpgrade(s: GameState, m: Merc): number {
+  const seen = new Set<string>(), units = allUnits(s);
+  let n = 0;
+  for (const b of jobBuildings(s)) for (const j of JOBS[b] ?? []) {
+    if (j.kind !== 'worker' || !j.skill || seen.has(j.skill)) continue;
+    seen.add(j.skill);
+    const star = (u: Merc): number => (u.skills[j.skill as SkillName]?.star ?? 0);
+    n += Math.max(0, star(m) - Math.max(0, ...units.map(star)));
+  }
+  return n;
+}
+
 /** Built buildings' Jobs nobody on the roster can take that this Stranger could (a recruit who fills a gap). */
 function gapsFilled(s: GameState, m: Merc): number {
   let n = 0;
@@ -847,7 +862,7 @@ function unknownsAct(s: GameState): Act | null {
     const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // short of fit fighters, a fighter is worth more than any home hand (no squad, no quest gold)
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
-    const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
+    const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + HABITS.jobStarBonus * jobUpgrade(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
     // a room for a recruit while the base has Jobs waiting for hands (or the roster is small), or for a better one
     // E-0362: or for a Thrall master while the masters are short (thralls on the way): seed 2's thrall company passed
     // five Intimidation recruits in weeks 32-53 with its rooms full and 4 thralls on one master
@@ -1069,7 +1084,8 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
       const lvl = (u: Merc): number => (sl.building === FORGE ? effLevel(u, forgeSkill(s, u)) : j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
       // best skill first; thralls take shared Jobs first, freeing mercs
-      free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
+      const starOf = (u: Merc): number => (j.skill && sl.building !== FORGE ? u.skills[j.skill as SkillName]?.star ?? 0 : 0); // E-0365 (D-0937): the hand that grows furthest
+      free.sort((a, b) => lvl(b) + HABITS.placeStar * starOf(b) - lvl(a) - HABITS.placeStar * starOf(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
       prio.set(free[0]!.id, sl.prio);
     });

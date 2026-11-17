@@ -28,5 +28,51 @@ Worktree `/home/irvan/airaider-bal3`, branch `code/balance-2026-11-17b` from mai
 
 ## Result
 
-### 1. D-0927 on paper: X per tier
+### 1. Paper first (D-0927 to D-0936, D-0915): `paper-x.ts`, full output `paper-out.md`
+
+The brief grew while the pass ran: additive draws (D-0927, D-0928), a spending bar per good (D-0929, D-0931), a rising point cost (D-0932, D-0933), then a flat price with the climb in the requirement (D-0936, superseding D-0932/D-0933), and the chain premium (D-0930). The build follows the last word.
+
+**X per tier (D-0936: a flat price, X[T] = 0.018 x T).** Every need to tier T on, a merc:
+
+| tier | X (WP an item-week) | every need to T (WP) | points | share of the anchor level's spine | main (split basket) | thrall, both dreads to T (WP) |
+|---|---|---|---|---|---|---|
+| 1 | 0.018 | 0.09 | 6 | 3% | 0.75 | 0.09 |
+| 2 | 0.036 | 0.67 | 40 | 14% | 1.26 | 0.34 |
+| 3 | 0.054 | 1.53 | 91 | 26% | 2.09 | 0.83 |
+| 4 | 0.072 | 2.75 | 163 | 44% | 3.49 | 1.55 |
+
+Morale per WP is 55.6 points at every tier and every step of a good's bar. At max spending (every good of a need raised to tier 4) each good draws 0.072 WP a unit-week and gives 4 points (a dread 8): equal WP and equal Morale for every good (D-0929 point 4; the per-good table is in `paper-out.md`).
+
+**Morale by level (D-0936): the requirement climbs.** `forLevel` from Lv 7 rises about 1.36x a level; WP a merc-week at the flat price, before service points:
+
+| Lv | 3 | 5 | 7 | 9 | 10 | 12 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Morale needed | 1.5 | 3 | 4.1 | 7.6 | 10.3 | 18.9 | 35 | 47.5 | 64.5 | 87.7 | 119 | 162 | 220 |
+| main | 1.5 | 3 | 4 | 5 | 18 | 35 | 44 | 60 | 73 | 87 | 95 | 125 | 165 |
+| step x the Lv 4-5 step | 3 | 1 | 1.2 | 4 | 5.4 | 10 | 18.6 | 25 | 34 | 46 | 63 | 86 | 116 |
+| WP a merc-week | 0.03 | 0.05 | 0.07 | 0.14 | 0.19 | 0.34 | 0.63 | 0.85 | 1.16 | 1.58 | 2.14 | 2.92 | 3.96 |
+| of its spine | 2% | 2% | 3% | 4% | 4% | 7% | 13% | 16% | 22% | 27% | 37% | 47% | 64% |
+
+**Prestige by rung (D-0936): a flat price (31 Prestige a WP of a Prestige hand's work), the steps climb.** Ladder 33 + 10k + 0.7k² (+16), was 11k + 0.5k²:
+
+| rung | 1 | 5 | 10 | 20 | 30 | 40 | 50 | 60 |
+|---|---|---|---|---|---|---|---|---|
+| Prestige held | 60 | 117 | 219 | 529 | 979 | 1,569 | 2,299 | 3,169 |
+| the step | 27 | 17 | 23 | 37 | 51 | 65 | 79 | 93 |
+| WP a week that holds it | 1.9 | 3.8 | 7.1 | 17.1 | 31.6 | 50.6 | 74.2 | 102.2 |
+| Prestige hands at Lv 10 | 0.4 | 0.9 | 1.6 | 4.0 | 7.3 | 11.7 | 17.2 | 23.7 |
+
+**The value frame and the chain premium (D-0915, D-0930).** Every good is worth its tier frame x 1.1 a processing step of its longest chain; every recipe costs its good's frame at frame prices (inputs over the frame drawn at `inputShare`), so the dearest recipe of each of the 75 goods costs at most its value (none over; 7 recipes were dearer than their good before E-0363's fix). Examples:
+
+| good | tier | depth | frame (the work in it) | value | premium |
+|---|---|---|---|---|---|
+| vegetables, wood, herbs | 1 | 0 | 1 | 1.00 | 0 |
+| linen | 1 | 1 | 1 | 1.10 | +10% |
+| salt, hides, woodenware | 2-3 | 1 | 2 / 4 | 2.20 / 4.40 | +10% |
+| bread, meal, cheese, tea | 3 | 2 | 4 | 4.84 | +21% |
+| boots, basic clothes | 2 | 3 | 2 | 2.66 | +33% |
+| sweets, feast, fine clothes | 4 | 3 | 8 | 10.65 | +33% |
+| medicines, spirit essence | 4 | 4 | 8 | 11.71 | +46% |
+
+### 2. Benches
 

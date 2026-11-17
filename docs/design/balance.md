@@ -22,7 +22,7 @@ The WP spine works as briefed for anything a merc's own week pays for: baskets, 
 
 1. **Gold gets its own ledger** (departs from D-0922 point 1, "every budget is a share of it"). Home work makes goods and quests make gold. The only bridges are the Market (2 x) and the Supply (1.5 x), and both are small. A gold price read in merc-weeks of home work says a tier-4 step costs 33 merc-weeks, when it costs under half a week of quest gold. So this guide sets quest pay as a multiple of the spine, and every wage and gold price as a share of the squad's weekly pay. Gold is one step removed from the spine, not cut loose from it.
 2. **Prices and Effectiveness totals hang off a building's tier, not a merc's level row** (departs from D-0923, "every budget hangs off a level row"). A company pays for a building, and buildings run a tier or two ahead of the mercs (Morale buildings stand at tier 4 by week 45 to 60, when the mean merc is Lv 7 or 8). Each tier is tied to the levels it serves (its middle level is "a tier-N merc"), so the level stays the axis.
-3. **The spine's skill is a 2★ Job skill grown by home work, not W(level)** (a reading of D-0923 and D-0924). The old table's W by level was a ceiling: it took a Job skill equal to the merc's level, which no unit has without training. A worked 2★ skill stops near 9 or 10, so past Lv 12 a merc's home output grows only through its buildings: 4.75 WP at Lv 12, 6.23 at Lv 20, where the old column read 7.65 bare. **The question for the designer: should a veteran's Job skill keep up with its level?** If yes, the lever is skill XP for work or the star caps, and every late budget loosens.
+3. **The spine's skill is a 2★ Job skill grown by home work, not W(level)** (a reading of D-0923 and D-0924). A worked 2★ skill stops near 9 or 10, so past Lv 12 a merc's home output grows only through its buildings: 4.75 WP at Lv 12, 6.23 at Lv 20. **E-0365 (2026-11-17):** the coordinator asked to budget a competent veteran on Skill Star-up; D-0632 (the designer) switched Star-up off ("it should be via a very very rare item in endgame"), so the spine keeps the 2★ skill as the competent base and the question goes back to the designer: a veteran's skill keeps up only if Star-up (or the rare item, FT-010) comes back. Meanwhile the levers that do raise WP per merc are placement, Effectiveness, tiles and chains (section 5, "What raises WP per merc").
 4. **Tier 4 does not fit the pattern, and that may be right.** Tiers 1 to 3 cost a merc 22 / 26 / 36% of its output in goods. Tier 4 costs 56%, and with its wage a Lv 19-20 home merc costs more than it makes. Either tier 4 is a luxury that quest gold carries (then the Market's large share late is meant), or its draw comes down. The balancer can do either; which one is a design call.
 5. **Three targets are not WP budgets and should not be forced into one:** combat odds, the pacing lines (progress every week, the gap to the next goal, the Morale-walled share) and the pressure principle. They are tuned on the bench against windows (sections 4 and 6).
 
@@ -52,6 +52,7 @@ Smaller, for the coordinator: the bench should print two spine reads so no pass 
 10. Trust the RNG: recruits are never boosted; the junk rate rises by itself.
 11. Pen and paper first, then code.
 12. One data file; numbers settle only after tests.
+13. **Morale and Prestige have a flat price and a climbing requirement (D-0936)**, so the way up the levels is more WP per merc. The designer, 2026-11-17, verbatim: "yup. so "optimization" just means you can get more WP per merc". A well-run base (better buildings, Effectiveness, skills, tiles, longer chains) reaches the top levels; a sloppy one stalls lower; the gap comes from WP per merc, not from luck (section 5, "What raises WP per merc").
 
 **Song of Syx** (D-0397, the designer: "song of syx balance principles is the key guiding principle of our game"; the research is `experiments/E-0087-*/notes/G-balance-principles.md`). What each one means here:
 
@@ -200,6 +201,25 @@ spine = W(the Job skill the level implies) x (1 + the band's expected Effectiven
 - **Home weeks** is a merc that only works at home with Morale never short. A merc that quests every week levels about four times as fast (Lv 9 in 13 weeks, Lv 14 in 34), and Morale is then its gate.
 - **The bench week** is a side note for reading a bench (E-0362 and `played.ts`), not an axis: the mean merc is Lv 5 at week 20, Lv 8 at 60, Lv 10 at 115 and Lv 15 near 225.
 - **W(Lv), the old column** (1.0 at Lv 1 to 7.65 at Lv 20), is the ceiling: a merc whose Job skill equals its level. Only training or a high-star skill gets there. By star, the skill at Lv 14 / 20 is 6 / 6 at 1★, 9 / 10 at 2★, 11 / 13 at 3★ and 11 / 15 at 5★.
+
+### What raises WP per merc (D-0936: the way up the levels)
+
+With a flat price for Morale and Prestige and a climbing requirement, a company climbs by making more WP per merc. The levers and their size, on a worker at the spine (E-0365):
+
+| Lever | Size | Note |
+|---|---|---|
+| The Job skill | W = 1 + 0.35 x (skill - 1): skill 5 to 9 is +1.4 WP (+58%); a 3★ skill against a 2★ at Lv 20 (13 against 10) +1.05 WP (+25%) | keep a merc on one Job; place the high-star skills |
+| The attribute | 5% of the skill level a point over 10 | placement |
+| Worker traits | Diligent or a wanted trait +10% each (Lazy -10%) | placement |
+| Tier steps | +5% each, +15% by tier 4 | Prestige and goods |
+| Output toggles fed | +25% each on the work its tiles take, for input worth half of it: +12.5% net, up to 3 by tier 4 | feeding them is the chain |
+| Gold levels (non-production) and boosts (production) | +5% a level or copy | gold sinks |
+| The building relic | up to +15% | the Forge |
+| Tiles | work no tile takes is lost (13-23% of production work in E-0365's benches) | buy tiles, paint them |
+| Chains | +10% value a processing step (D-0930): a hand's WP on a deeper good is worth more | the chain's buildings and hands |
+| Prestige held | a shortfall dims the newest upgrades | keep Prestige ahead of use |
+
+A sloppy base loses the toggles (no inputs), the tiles (work idle), the skills (Jobs swapped) and the steps: about half its WP per merc, which E-0364 measured on the auto-player's production hands (0.5-0.65 of the spine's base).
 
 ### Reading the bench by the spine
 

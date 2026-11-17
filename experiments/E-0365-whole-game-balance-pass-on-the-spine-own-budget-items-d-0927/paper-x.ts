@@ -73,10 +73,11 @@ const SPINE = [1.10, 1.49, 1.49, 1.87, 2.25, 2.64, 2.64, 3.03, 3.41, 4.31, 4.75,
 console.log('\n### Morale by level (D-0936): the Morale a level needs and the WP a merc-week of goods that buys it at the flat price\n');
 const c = P.morale.itemWp[0]!;
 console.log(`A point costs ${c} WP a merc-week at every tier and step. The goods' WP below ignores service points and relics (they lower it).\n`);
-console.log('| Lv | Morale needed | the step from the level below | x the Lv 4 step | WP a merc-week of goods | share of its spine |');
-console.log('|---|---|---|---|---|---|');
+console.log('| Lv | Morale needed | the step from the level below | x the Lv 4 step | WP a merc-week of goods | share of its spine | with its wage (gold ÷ 10), of its spine |');
+console.log('|---|---|---|---|---|---|---|');
 const f = P.morale.forLevel, s4 = f[4]! - f[3]!;
-for (let L = 2; L <= 20; L++) { const st = f[L]! - f[L - 1]!; console.log(`| ${L} | ${f[L]} | +${r(st, 1)} | ${r(st / s4, 1)} | ${r(c * f[L]!)} | ${pct((c * f[L]!) / SPINE[L - 1]!)} |`); }
+const wageOf = (L: number): number => Math.round(P.roster.wagePerW * (P.base.wpBase + P.base.wpPerLevel * (L - 1)) * (1 + P.roster.wagePerLevel * (L - 1))) / P.base.wpToGold;
+for (let L = 2; L <= 20; L++) { const st = f[L]! - f[L - 1]!; console.log(`| ${L} | ${f[L]} | +${r(st, 1)} | ${r(st / s4, 1)} | ${r(c * f[L]!)} | ${pct((c * f[L]!) / SPINE[L - 1]!)} | ${pct((c * f[L]! + wageOf(L)) / SPINE[L - 1]!)} |`); }
 console.log(`\n### Prestige by rung (D-0936): the price of a Prestige point is flat (1 WP of a Prestige hand's work holds ${P.prestige.buildingPerW}); each further rung asks more\n`);
 console.log('| rung | Prestige held it asks | the step from the rung below | WP a week of Prestige work that holds it | Prestige hands at Lv 10 / 15 (spine 4.31 / 5.32) | the step in hands at Lv 10 |');
 console.log('|---|---|---|---|---|---|');

@@ -115,7 +115,7 @@ interface WeekSeen {
   injuries: number;        // injuries taken this week (a heal short of its fee is none)
   // E-0365 (balance.md s5 "Reading the bench by the spine"): production hands (worker places in production buildings), their work and the
   // Effectiveness they stand in (summed over hands, building eff - 1), every worker's Effectiveness the same way, and the mean merc level
-  spine: { ph: number; pw: number; pe: number; wh: number; we: number; lv: number };
+  spine: { ph: number; pw: number; pe: number; wh: number; we: number; lv: number; ps: number; ws: number }; // ps, ws: the Job skill's star summed (production hands, all workers; D-0937)
 }
 type Role = 'home' | 'quest' | 'idle';
 const ROLES: Role[] = ['home', 'quest', 'idle'];
@@ -391,12 +391,13 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       for (const [b, st] of Object.entries(s.base.buildings)) st.jobs.forEach((j, k) => { if (JOBS[b]?.[k]?.kind === 'worker') for (const id of j.workers) workers.set(id, [b, k]); });
       const roles = Object.fromEntries(ROLES.map(k => [k, [0, 0, 0, 0]])) as WeekSeen['roles'];
       let top: WeekSeen['top'] = null;
-      const spineSeen = { ph: 0, pw: 0, pe: 0, wh: 0, we: 0, lv: s.roster.mercs.length ? log.levelSum / s.roster.mercs.length : 0 };
+      const spineSeen = { ph: 0, pw: 0, pe: 0, wh: 0, we: 0, ps: 0, ws: 0, lv: s.roster.mercs.length ? log.levelSum / s.roster.mercs.length : 0 };
       for (const [b, st] of Object.entries(s.base.buildings)) {
         const wk = s.base.wp[b], n = st.jobs.reduce((a, j, k) => a + (JOBS[b]?.[k]?.kind === 'worker' ? j.workers.length : 0), 0);
         if (!wk || !n) continue;
-        spineSeen.wh += n; spineSeen.we += n * (wk.eff - 1);
-        if (isProduction(b)) { spineSeen.ph += n; spineSeen.pw += wk.work; spineSeen.pe += n * (wk.eff - 1); }
+        const sk = JOBS[b]?.find(j => j.kind === 'worker')?.skill, stars = st.jobs.reduce((a, j, k) => a + (JOBS[b]?.[k]?.kind === 'worker' ? j.workers.reduce((c, id) => c + ((sk && [...s.roster.mercs, ...s.roster.thralls].find(u => u.id === id)?.skills[sk as never] as { star?: number } | undefined)?.star ?? 0), 0) : 0), 0);
+        spineSeen.wh += n; spineSeen.we += n * (wk.eff - 1); spineSeen.ws += stars;
+        if (isProduction(b)) { spineSeen.ph += n; spineSeen.pw += wk.work; spineSeen.pe += n * (wk.eff - 1); spineSeen.ps += stars; }
       }
       for (const m of s.roster.mercs) {
         const role: Role = units.went[m.id] === log.week ? 'quest' : workers.has(m.id) ? 'home' : 'idle', [bwp, bpts] = basketOf(s, m), row = roles[role];
@@ -816,10 +817,10 @@ function econTable(runs: SeedRun[], weeks: number): string {
   }
   // E-0365: the guide's two spine reads (balance.md s5): a production hand's work against the spine at the mean merc level, and the
   // Effectiveness production hands and all workers stand in (the spine holds +10 / +25 / +40 / +50% by level band)
-  out.push('spine reads: mean merc level, the spine there (WP), a production hand\'s work (WP; of the spine) · Effectiveness production hands / all workers stand in');
+  out.push('spine reads: mean merc level, the spine there (WP), a production hand\'s work (WP; of the spine) · Effectiveness production hands / all workers stand in · their Job skill\'s star (D-0937)');
   for (const bd of bands) {
     const x = ws(bd), t = (k: keyof WeekSeen['spine']): number => x.reduce((a, w) => a + (w.spine?.[k] ?? 0), 0), lv = t('lv') / Math.max(1, x.length), sp = spineAt(lv), pw = t('pw') / Math.max(1, t('ph'));
-    out.push(`${lab(bd)} Lv ${r1(lv)} · spine ${r1(sp)} · production hand ${r1(pw)} WP (${pct(pw / sp)}) · Effectiveness ${sgnPct(t('pe') / Math.max(1, t('ph')))} / ${sgnPct(t('we') / Math.max(1, t('wh')))}`);
+    out.push(`${lab(bd)} Lv ${r1(lv)} · spine ${r1(sp)} · production hand ${r1(pw)} WP (${pct(pw / sp)}) · Effectiveness ${sgnPct(t('pe') / Math.max(1, t('ph')))} / ${sgnPct(t('we') / Math.max(1, t('wh')))} · Job skill star ${r1(t('ps') / Math.max(1, t('ph')))} / ${r1(t('ws') / Math.max(1, t('wh')))}`);
   }
   out.push('the Market: Unknowns seen and bought (plain, premium) over all seed-weeks; weeks with a Market, with a Trader at work · deaths and injuries per 100 weeks · Morale-walled share');
   for (const bd of bands) {
