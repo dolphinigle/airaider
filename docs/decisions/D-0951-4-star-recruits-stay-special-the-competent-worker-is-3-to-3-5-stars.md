@@ -16,9 +16,13 @@ D-0938 (the designer: "balancer should not assume skills capped at 12. players w
 
 > pls rmb that 4* recruits should still feel special -- if you make them too common it defeats. i think the goal is 3-3.5 stars
 
+Then, verbatim:
+
+> for "most" workers
+
 ## Decision
 
-1. **A competent base's Job workers aim at 3 to 3.5★** in the Job they work, late in the game. The spine budgets that, not 4★ to 5★ across the board.
+1. **Most of a competent base's Job workers aim at 3 to 3.5★** in the Job they work, late in the game. The spine budgets that, not 4★ to 5★ across the board.
 2. **4★ recruits stay special:** rare enough that finding one is an event. The Inn's odds are not raised to make them common.
 3. **A few workers reach 4★:** the rare 4★ recruit, and the about 2 items a run that raise a skill to 4★ (D-0950), used on the Jobs that matter most.
 4. Kept from D-0938: the spine does not stop the Job skill near 12 (a 3★ skill's cap is 13, 3.5★'s 15, 4★'s 17, D-0298); the Inn (with the Wanted notice's lean, D-0939) is the main way to find better workers; the 2★ worker never replaced stays the floor (D-0937).
