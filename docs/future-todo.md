@@ -56,6 +56,19 @@ The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO wh
 
 The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how the difficulty is determined. right now its based on threat level, which means its possible to go into death spiral etc. not now, at final stages of v5 or after." What exists: the board's quest level comes from the world level, the land's threat, which grows with the base's progress (Prestige rungs paid) and not with the squad, held within a band around the board squad's fighting level (`docs/design/quests.md`, D-0507, D-0520, D-0521). The worry: a company that falls behind its threat level (losses, deaths, a weak squad) keeps meeting quests it cannot win, which costs it more, a death spiral. To design then: what difficulty should follow instead of, or beside, the threat level.
 
+**The designer's notes for the quest rework (2026-11-18, verbatim; notes only, not designed):** "pls also add notes for quest rewaordk later. basically: initially only easy quests (three easy) are shown. an upgrade later unlocks medium, makit it 2 easy 1 medium. later 1 easy 2 mediu, another upgrade 1 easy 1 medium 1 hard. then the nightmare difficulty. medium requires "battle item" that we'll expand later, hard requires MULTIPLE battle items, while ngithamre requires both good battle items and a good merc. just put as notes for now"
+
+- **The board grows by upgrades.**
+  - At the start it shows three easy quests.
+  - An upgrade opens medium: 2 easy and 1 medium.
+  - Later the board shows 1 easy and 2 medium.
+  - Another upgrade shows 1 easy, 1 medium and 1 hard.
+  - Then the nightmare difficulty.
+- **What each difficulty asks for:**
+  - medium asks for a battle item (FT-015's battle tonics, to be expanded);
+  - hard asks for several battle items;
+  - nightmare asks for good battle items and a good merc.
+
 ## FT-010 — A very rare endgame item that raises a skill's star
 
 **Status:** being designed from 2026-11-17 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-14  · **When built:** the last layer of features (D-0968)

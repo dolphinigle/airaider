@@ -80,6 +80,13 @@ Cut:
 - **Sources:** hard and nightmare quests, the request board, Prestige tier rewards, events, the staffed Market.
 - **UI:** any plain screen (prototype). Images later with OpenAI once the list is full; placeholders or a few Batch sheets of 9 tiles until then.
 
+## Decided by D-0972
+- **Seven rarity words** to X-Mythic (working name). **Each consumable's rarities** are the designer's (tables in D-0972 and the artifact).
+- **No star where power doesn't scale:** attribute trade (Epic), healing potion (Rare / Epic), reroll an attack (Epic); narrows D-0963.
+- **Counts a game:** Common 50-100, Uncommon 30-60, Rare 15-30, Epic 5-15, Legendary 1-3, Mythic 1 in 20 games.
+- **Not planned:** the heavy reroll and the ticket star/skill rerolls. **Postponed:** Reforge, Lift, Add.
+- **The relic combinator** uses no consumables; it costs gold in proportion to the two relics' average value. **No selling** for now.
+
 ## Open (not decided)
 - Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
