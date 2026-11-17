@@ -64,7 +64,7 @@ export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Keep: '🥣', Discipline: '⛓️' };
 /** The resources (ui-language.md "Resource hues"), a building's work, housing's rooms and cells, and the Prestige ladder's prizes. */
 export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', terror: '⛓', xp: '✦', work: '⚒️', room: '🛏️', cell: '⛓️', materials: '🧱' } as const;
-export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', gold: '🪙' };
+export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', gold: '🪙', item: '🧪' }; // D-0976: a consumable rung
 
 /** The icon tile's group (its border colour and shape in the GUI): skill (blue circle), battle (red circle), trait (rose rounded square), found quality (teal square), Material Type (brass dashed square), base star (gold double ring). */
 export type IconShape = 'skill' | 'battle' | 'trait' | 'quality' | 'type' | 'base' | 'who' | 'none';

@@ -10,7 +10,7 @@ export type EventEffect =
   | { kind: 'output'; building: string; dir: 1 | -1; tier: 'mild' | 'strong' } // a production building's goods ×(1 ± P.events[tier]); work output is exempt
   | { kind: 'drain'; need: string }          // the need's baskets draw ×P.events.drainMult
   | { kind: 'free'; need: string }           // the need is met free: every item ON, no stock drawn, this week only
-  | { kind: 'freeRecruit' } | { kind: 'freeGoods' } | { kind: 'freeUnknown' }
+  | { kind: 'freeRecruit' } | { kind: 'freeGoods' } | { kind: 'freeUnknown' } | { kind: 'freeItem' } // D-0970: the Warehouse's key event's consumable
   | { kind: 'foulWeather' } | { kind: 'bloodMoon' } | { kind: 'dreadFog' } // Quest Danger
   | { kind: 'omens' } | { kind: 'hero' }    // Quest Boon
   | { kind: 'washedRoad' } | { kind: 'merchant' } | { kind: 'caravan' } | { kind: 'quietRoad' }; // Market and Inn (D-0672: the Visiting Surgeon went with the heal work it doubled)
@@ -100,6 +100,10 @@ export const KEY_EVENTS: readonly KeyEventDef[] = [
     flavor: 'Word of a new Inn travels the roads, and two sellswords are first through the door, asking no fee to be met.' },
   { id: 'key.market', title: 'Market Day', good: true, key: 'marketGood', target: 'market', milestone: { built: 'Market' }, effect: { kind: 'merchant' },
     flavor: 'The new Market opens with a fair: a visiting merchant sets up a stall for the week, no Trader needed.' },
+  // D-0970 (the designer: "when it open should instead spawn an event next week like market that give a free consumable"): one
+  // Uncommon consumable (the artifact), once a game; its line explains the Inventory
+  { id: 'key.warehouse', title: 'The Warehouse Opens', good: true, key: 'freeUnknown', target: 'free:item', milestone: { built: 'Warehouse' }, effect: { kind: 'freeItem' },
+    flavor: 'The new Warehouse opens its doors, and a trader leaves a gift on its first shelf. The Inventory holds your consumables now: rare things used up in one click to grow a unit you have, or to steer an Unknown before it is opened. Pick one in the Inventory, then its target.' },
 ];
 
 export const EVENT_BY_ID: Readonly<Record<string, EventDef>> = Object.fromEntries([...EVENTS, ...KEY_EVENTS].map(e => [e.id, e]));

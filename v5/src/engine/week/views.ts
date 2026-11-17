@@ -513,7 +513,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
   const pp = projectWeek(s).projected.base.prestige, paid = rungsPaid(s), inUse = prestigeInUse(s), rungs: PrestigeRung[] = [];
   for (let k = Math.max(0, paid - 1); k <= paid + 2; k++) {
     const r = rungFor(s, k);
-    rungs.push({ index: k, at: r.at, kind: r.kind, icon: r.kind === 'goods' ? goodGlyph(r.good ?? '') : RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: r.note ? `${r.text} (${r.note})` : r.text, prize: r.prize, paid: k < paid, limit: limitAfter(k) });
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: r.note ? `${r.text} (${r.note})` : r.text, prize: r.prize, paid: k < paid, limit: limitAfter(k) });
   }
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,

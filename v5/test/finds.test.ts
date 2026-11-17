@@ -77,20 +77,20 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(33 + 10 * k + 0.7 * k * k + 16));
   });
 
-  it('small rungs (gold, goods) between prizes; the prizes cycle relic, captive, recruit (no Material, D-0443) at 3★ and rise by ½★ a round, capped', () => {
+  it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit (no Material, D-0443) at 3★ and rise by ½★ a round, capped', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: 3, prize: true });
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'captive']);
     const prizes = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     expect(prizes.slice(0, 6).map(r => r.kind)).toEqual(['relic', 'captive', 'recruit', 'relic', 'captive', 'recruit']);
     expect(prizes.some(r => (r.kind as string) === 'material')).toBe(false); // D-0366: materials stay a later chase
     expect(prizes.slice(0, 3).every(r => r.star === L.prizeStar)).toBe(true);
     expect(prizes.slice(3, 6).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true);
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
-    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'gold' || r.kind === 'goods')).toBe(true);
+    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item')).toBe(true);
   });
 
-  it('a gated prize pays its fallback: a captive a recruit with no pens; no prize is a Material even with the Smithy; goods follow the base\'s cost rung', () => {
+  it('a gated prize pays its fallback: a captive a recruit with no pens; no prize is a Material even with the Smithy; a small rung names its consumable', () => {
     const s = newGame({ seed: 1 }), cap = 8;
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
     expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
@@ -99,9 +99,8 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     t.base.buildings[YARD] = makeBuilding(YARD, 10);
     expect(rungFor(t, cap).kind).toBe('captive');
     for (let k = 0; k < 60; k++) expect(rungFor(t, k).kind).not.toBe('material');
-    expect(rungFor(s, 2)).toMatchObject({ kind: 'goods', good: 'wood', amount: rung(2).amount }); // T1 base: wood, 1 WP a unit
-    t.base.buildings['Work Yard']!.tier = 2;
-    expect(['planks', 'stone']).toContain(rungFor(t, 2).good);
+    expect(rungFor(s, 2)).toMatchObject({ kind: 'item', note: 'kept until you build a Warehouse' }); // D-0976
+    expect(rungFor(s, 2).item).toEqual(rungFor(t, 2).item); // the rung's own stream: the same consumable whatever the base
   });
 
   it('a relic prize is a finished relic in a Type an empty slot asks, with its find moment; a ticket prize comes from "prestige" at the prize star', () => {

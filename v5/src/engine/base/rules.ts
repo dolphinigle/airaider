@@ -129,7 +129,7 @@ export const relicSlotsOpen = (s: GameState): boolean =>
  */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
   if (slot.kind === 'equip') return equipOpen(s) && s.roster.mercs.some(m => m.id === slot.unit);
-  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && relicSlotsOpen(s);
+  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && slot.building !== P.inventory.building && relicSlotsOpen(s); // D-0968: the Warehouse has no relic slot (its combinator's two places are its own)
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
 }

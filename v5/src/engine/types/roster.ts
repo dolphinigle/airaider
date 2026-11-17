@@ -36,6 +36,7 @@ export interface BattleSkillState {
   mods: AbilityMod[];
   name: string;            // the move's shown name (plain generic; the AI renames it)
   type?: DamageType;       // D-0562: a Magic merc's element, the fight call's pick of the two dealt (the first until it lands; Chaos is shown as Dark)
+  open?: boolean;          // D-0973: a consumable redid this attack: the AI's picks (move, mods, name) stay open until its abilities reply lands
   deal?: { moves: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt moves, mod offer and count, styles (the first is the engine's pick), a Magic merc's two elements (the AI picks)
 }
 

@@ -578,7 +578,8 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   if (!m) return;
   const b = req.uses ? (m.battle.length ? undefined : m.improvised) : m.battle.find(x => x.skill === req.skill), st = req.uses ? undefined : styleOf(m);
   if (!b?.deal || b.skill !== req.skill || (!st && !req.uses)) return;
-  const open = picksOpen(s, m), deal = b.deal;
+  const open = picksOpen(s, m) || !!b.open, deal = b.deal; // D-0973: a consumable's redone attack keeps its picks open until this reply
+  delete b.open;
   const chosen = deal.moves.find(id => MOVES[id]?.name === ok.move);
   if (open && chosen) { b.move = chosen; b.name = MOVES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
@@ -600,7 +601,7 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
  */
 function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : s.roster.relics.find(x => x.id === req.ref);
-  const ahead = req.kind === 'forge' && !g && s.roster.forgeAhead?.relic === req.ref ? s.roster.forgeAhead : null;
+  const ahead = req.kind !== 'forge' || g ? null : s.roster.forgeAhead?.relic === req.ref ? s.roster.forgeAhead : s.inv?.combineAhead?.relic === req.ref ? s.inv.combineAhead : null; // D-0968: or the combinator's
   if (ahead) { // D-0720, D-0802: the relic the Forge is making this week (the copy's, asked at the End week click): its text waits for it
     if (typeof ok.name === 'string') ahead.name = ok.name;
     if (typeof ok.line === 'string') ahead.text = ok.line;
@@ -656,7 +657,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
-    case 'forge': return s.roster.relics.some(x => x.id === r.ref) || s.roster.forgeAhead?.relic === r.ref; // D-0802: the relic being made this week
+    case 'forge': return s.roster.relics.some(x => x.id === r.ref) || s.roster.forgeAhead?.relic === r.ref || s.inv?.combineAhead?.relic === r.ref; // D-0802: the relic being made this week
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
     case 'report': return s.report?.week === Number(r.ref);
   }

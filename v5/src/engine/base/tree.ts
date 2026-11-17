@@ -285,7 +285,7 @@ export function boostCost(good: string, copies: number): Cost {
 // ------------------------------------------------------------ the gold branch elsewhere (D-0491)
 
 /** D-0491: a building with gold levels: neither production (its per-good boosts are its gold branch) nor housing (no effectiveness). */
-export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name);
+export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name) && name !== P.inventory.building; // D-0968: the Warehouse has no output for a gold level to raise
 /** D-0491: the next gold level's cost: gold only (never Prestige or goods), P.base.goldBranch's first price, each next ×growth. */
 export function goldLevelCost(levels: number): Cost {
   const g = P.base.goldBranch;

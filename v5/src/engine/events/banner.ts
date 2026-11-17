@@ -16,7 +16,7 @@ export interface EventBanner {
   title: string;
   flavor: string;
   effects: string[];
-  target: { building?: string; need?: string; goods?: string[]; screen?: 'market' | 'unknowns' | 'board' | 'stock' };
+  target: { building?: string; need?: string; goods?: string[]; screen?: 'market' | 'unknowns' | 'board' | 'stock' | 'inventory' };
   /** The effects as icon chips for the GUI ('⚔️ Foes +25%', '🌾 Farm +10%', '🍺 ×2 use', '📅 1 wk'), from the same event data as `effects`. */
   chips: EventChip[];
 }
@@ -53,6 +53,7 @@ function lines(s: GameState, d: EventDef, note?: string): Pick<EventBanner, 'eff
     case 'freeRecruit': case 'freeUnknown': return { effects: [note ?? 'A free Unknown arrives.'], target: { screen: 'unknowns' } };
     case 'caravan': return { effects: [note ?? 'A free recruit Stranger arrives.'], target: { screen: 'unknowns' } };
     case 'freeGoods': return { effects: [note ?? 'A free bundle of goods arrives.'], target: { screen: 'stock' } };
+    case 'freeItem': return { effects: [note ?? 'A free consumable arrives.'], target: { screen: 'inventory' } }; // D-0970
     case 'foulWeather': case 'bloodMoon': case 'dreadFog': {
       const effect = e.kind === 'foulWeather' ? `Quest foes +${pct(E.foulWeather)} stronger this week (the board and its odds already count it).`
         : e.kind === 'bloodMoon' ? `Quest foes +${pct(E.bloodMoon)} stronger and ${E.bloodMoonExtraFoes} extra foe in every fight this week (the board and its odds already count it).`
@@ -103,6 +104,7 @@ function chips(s: GameState, d: EventDef, note?: string): EventChip[] {
     case 'freeRecruit': { const n = d.times ?? 1; return [c(UNKNOWN, `+${n} recruit${n === 1 ? '' : 's'}`)]; }
     case 'caravan': return [c(UNKNOWN, `+${E.caravanTickets} recruit`)];
     case 'freeUnknown': return [c(UNKNOWN, '+1 Unknown')];
+    case 'freeItem': return [c('🧪', '+1 consumable')]; // D-0970
     case 'freeGoods': {
       const m = /^(\d+) (.+) added to the stock\.$/.exec(note ?? ''); // the note dealNow wrote: "<qty> <good> added to the stock."
       return [m ? c(goodGlyph(m[2]!), `+${m[1]} ${m[2]}`) : c('📦', '+goods')];

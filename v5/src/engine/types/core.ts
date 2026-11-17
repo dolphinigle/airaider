@@ -10,6 +10,7 @@ import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
 import type { ContractsCommand, ContractsEvent, ContractsState } from './contracts';
+import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -19,7 +20,7 @@ import type { ContractsCommand, ContractsEvent, ContractsState } from './contrac
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens';
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory';
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427, D-0802): the Forge building's screen (its Forger, Material place and order). `pens` (D-0428): the captives in the Captives' Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
@@ -53,6 +54,7 @@ export interface GameState {
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
   raised?: { building: string; built: boolean }[]; // D-0600: this week's buildings built (or raised a tier), for the report's dialogue only; reset each week
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
+  inv?: InventoryState;    // D-0970, D-0976: the consumables held (the Inventory, opened by the Warehouse) and the combinator (engine/inventory)
   prep?: PrepWeek;         // D-0720, D-0721: next week, prepared at the End week click and hidden until the report is left (week/prep.ts)
 }
 
@@ -91,7 +93,7 @@ export type WeekCommand =
   | { t: 'continue' };                             // reward → report → next week's board
 
 /** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
-export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand;
+export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | InventoryCommand;
 export type CommandTag = Command['t'];
 
 /** One legal action: a complete command plus what the player must see before picking it (D-0323). */
@@ -109,7 +111,7 @@ export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; 
 export type BarkOn = 'job' | 'quest' | 'gift';
 /** D-0625, D-0626: the merc's line at the moment of that action (flavor only: no rule reads it) */
 export interface BarkEvent { t: 'bark'; unit: string; on: BarkOn; line: string; text: string }
-export type GameEvent = BarkEvent | CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
+export type GameEvent = BarkEvent | CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent | InventoryEvent;
 export interface StepResult { state: GameState; events: GameEvent[] }
 
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
@@ -138,6 +140,7 @@ export interface WeekReport {
   notes?: ReportNote[];                  // D-0600: the week's speakers: up to two held mercs first (D-0607), then the 2–3 most notable things, each with its speaker (flavor only, D-0467)
   heldMore?: string[];                   // D-0607: the held mercs past the two who speak (unit ids): one compact red line under the dialogue
   skillUps?: ReportSkillUp[];            // D-0543: each skill a merc or thrall raised this week (from the week's skillUp events)
+  combined?: { relic: string } | null;   // D-0968: the relic the Warehouse combined this week (the foresee copy's AI name, week/index.ts prepareWeek)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */
@@ -170,7 +173,7 @@ export interface ReportXp {
  * other: boost (base: an output boost copy, D-0453; not counted as progress by the bench: an endless buy) · dismiss, death, leave (roster: a merc left over Food or Drink, D-0426, D-0449), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
-export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'winOver' | 'toPens' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract' | 'boost' | 'starUp';
+export type TallyKey = 'item' | 'use' | 'combine' | 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'winOver' | 'toPens' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract' | 'boost' | 'starUp';
 export type Tally = Partial<Record<TallyKey, number>>;
 
 export interface WeekLog {

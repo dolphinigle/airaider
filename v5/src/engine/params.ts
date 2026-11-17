@@ -147,11 +147,12 @@ export const P = {
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
     // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
-    decay: { gold: 0.02, goods: 0.005, perishable: 0.03 }, // D-0850 (the designer: "actually make it to 3% perishable, 2% gold, 0.5% non perishable."; a trial); E-0350 (D-0792): 1% / 1% / 3% -> 0.75% / 0.25% / 1%: at the first values goods decay took 30% of the goods made in wk 1-30 and hard's shown odds fell 34.5% against 53.7% with no decay (the Morale goods it ate)
+    decay: { gold: 0.023, goods: 0.00575, perishable: 0.0345 }, // D-0968 point 5: x1.15 to compensate for the Warehouse (a bare one holds them; tier 2 brings back 2% / 0.5% / 3%). D-0850 was D-0850 (the designer: "actually make it to 3% perishable, 2% gold, 0.5% non perishable."; a trial); E-0350 (D-0792): 1% / 1% / 3% -> 0.75% / 0.25% / 1%: at the first values goods decay took 30% of the goods made in wk 1-30 and hard's shown odds fell 34.5% against 53.7% with no decay (the Morale goods it ate)
     // D-0790 ("a repeatble -10% decay up to max 80% or something (but its endgame!!!!)"): one repeatable node at the Market's tier 4, each
     // level slows all decay by `perLevel` (rates × (1 − perLevel × levels)); level k (from 0) costs the tier-4 other node's goods and gold ×
     // growth^k and its Prestige + k
-    decaySlow: { building: 'Market', label: 'Guild Vaults', perLevel: 0.1, levels: 8, growth: 1.5 },
+    // D-0968 point 6: Guild Vaults moves to the Warehouse; each level adds perLevel to the Warehouse's effectiveness E (every rate x 1/E)
+    decaySlow: { building: 'Warehouse', label: 'Guild Vaults', perLevel: 0.1, levels: 8, growth: 1.5 },
     needStanding: 1,         // D-0760, D-0771: a Morale building's work with nobody in it, every tier (one starter worker's work: W at skill 1); a worker adds on top
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
     tierStepMod: 0.05,       // D-0643 (E-0230): each tier step T2–T4, small (was 0.15; D-0639 first set 0; the designer's "you can still add small eff (eg +5%)")
@@ -236,7 +237,7 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Smithy: 3, Shrine: 4, Laboratory: 4, Forge: 3, // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+      Smithy: 3, Shrine: 4, Laboratory: 4, Forge: 3, Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
@@ -327,11 +328,9 @@ export const P = {
       // D-0936 (E-0368): linear 11 -> 10, quad 0.5 -> 0.7: a Prestige point's price stays (buildingPerW 31), each further rung's step climbs
       // faster (Prestige held at rung 20 +13%, 40 +22%, 60 +26%; a rung's step 27 at rung 1, 93 at rung 60, was 70)
       first: 33, linear: 10, quad: 0.7, afterFirst: 16, round: 1, firstStar: 3, // E-0260 (D-0665, D-0666): 30 -> 33, above a lone Library's starting Scribe (31 x work 1.0-1.02 in week 1) and reached as the Scribe's work grows (weeks 2 to 4 at 35 in round r3). BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
-      cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
+      cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
-      gold: [20, 6] as [number, number],   // gold at rung k: a + b k
-      goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
     // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
@@ -849,6 +848,30 @@ innRows: [
       'squad 1': [1.15, 1.17], 'squad 2': [1.09, 1.15], 'squad 3': [1.1, 1.41],
       Swarm: [0.97, 0.93], 'Single target': [0.99, 1.03], Evasive: [1.07, 0.96], Thorns: [1, 0.91], Regenerating: [1.07, 0.98],
     } as Record<string, [number, number]>,
+  },
+
+  // ------------------------------------------------------------ the Inventory: consumables and the Warehouse (D-0968, D-0970 to D-0976; docs/design/currency.md)
+  inventory: {
+    building: 'Warehouse',   // D-0968: its building; built, it opens the Inventory
+    tierStep: 0.1,           // D-0968 point 4: each tier step adds this to the Warehouse's effectiveness E (1.3 at tier 4)
+    // D-0973 (the artifact's smoothed counts a 240-week game, the midpoints): each rarity tier's weight in a draw, Common to Mythic++
+    // (Common 39-77, Common+ 23-46, Uncommon 13-27, Uncommon+ 10-20, Rare 8-15, Rare+ 4-11, Epic 2-8, Epic+ 1-3, Legendary about 1,
+    // Legendary+ 1 game in 6-14, Mythic 1 in 45-90, Mythic+ 1 in 75-125, Mythic++ 1 in 125-170)
+    tierWeight: [58, 34.5, 20, 15, 11.5, 7.5, 5, 2, 1, 0.1, 0.0148, 0.01, 0.0068],
+    // D-0976 (Claude's, the record D-0977): the ladder's rung k draws among the tiers up to floor(capBase + capPerRung x k): Uncommon at
+    // rung 1, Rare from rung 10, Epic from 20, Legendary from 30, Mythic from 40, Mythic++ from 50 (the late rungs, at tiny odds)
+    capBase: 2, capPerRung: 0.2,
+    giftTier: 2,             // D-0970 (the artifact): the Warehouse's key event gives one Uncommon consumable
+    xp: [200, 450, 1000, 2200, 5000], // the artifact (approved): Skill XP and the tome's XP held at 1★ to 5★; a half star the geometric mean of its neighbours
+    maxLeans: 4,             // D-0966: Exalt adds a lean only to a ticket under this many
+    // the artifact (approved): Exalt's new lean's strength by its star (whole part): Maybe at 1-2★, Probably at 3-4★, Guaranteed at 5★
+    exaltStrength: ['maybe', 'maybe', 'probably', 'probably', 'guaranteed'] as ('maybe' | 'probably' | 'guaranteed')[],
+    craftMax: 3,             // the artifact (approved): Add a skill's craft form only for a unit with fewer than this many specific skills (the common skills not counted)
+    volatileUp: 0.5,         // D-0973: the volatile raise's chance of +1/2 star (else -1/2 star, never below the skill's minimum)
+    attrLean: 2,             // the artifact (D-0966): the attribute trade's lean: the raised attribute weighted (16 - value)^attrLean, the lowered (value - 4)^attrLean, so it usually evens the unit out
+    combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
+    combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
+    combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
   },
 
   // ------------------------------------------------------------ AI (stage 6)

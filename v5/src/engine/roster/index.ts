@@ -1034,7 +1034,7 @@ export const relicSummary = (x: Relic): string =>
 // ------------------------------------------------------------ levels and XP
 
 /** D-0298: the click. The bar holds at most one bar (D-0390), so little is left over; skills at the old level that wait on it level now. */
-function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
+export function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   m.xp -= xpToNext(m);
   m.level++;
   m.hp = restHp(m); // between quests HP is max (D-0305), less a carried wound (D-0451)

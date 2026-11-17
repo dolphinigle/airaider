@@ -1024,15 +1024,6 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     }
     expect(seen.size).toBeGreaterThan(5);
   });
-  it('the Prestige ladder\'s goods rung pays its WP at the material\'s value', () => {
-    const s = rich();
-    let n = 0;
-    for (const top of [1, 3] as const) {
-      s.base.buildings.Farm!.tier = top; // wood at a tier-1 base, then a deeper material
-      for (let k = 0; k < 40; k++) { const r = rungFor(s, k); if (r.kind === 'goods') { n++; expect(r.amount, r.good).toBe(Math.max(1, Math.round(rung(k).amount / goodValue(r.good!)))); } }
-    }
-    expect(n).toBeGreaterThan(0);
-  });
   it('a production toggle is charged on the work its tiles take: 2 WP for 1 at 1 and 2 tiles, under and over the cap', () => {
     const cases: { tiles: number; levels: number[]; lazy?: boolean }[] = [
       { tiles: 1, levels: [1], lazy: true }, // 0.9 work on 1 tile: under

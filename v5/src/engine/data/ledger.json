@@ -5629,6 +5629,25 @@
    ],
    "prestigeBonus": "",
    "note": "Its research is its own root, in the Prestige lane beside the Relic slots."
+  },
+  {
+   "category": "Quest and other",
+   "name": "Warehouse",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": ": no Job and no staff; it works from the week it is built and opens the Inventory (the consumables). Its effectiveness divides every decay rate (rate x 1/E): E is 1 + 10% a tier step + 10% a Guild Vaults level (its repeatable tier-4 research, moved here from the Market). The tier-3 Combinator holds two loose relics and combines them into one new relic as the week ends, for gold."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Combinator",
+     "tier": 3
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Its research is its own root, in the Prestige lane beside the Forge."
   }
  ]
 }
