@@ -1,0 +1,104 @@
+<title>One Voice, Many Characters</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #f4f2ee; --panel: #ffffff; --fg: #1d1b20; --muted: #69646f; --line: #dedad3;
+  --man: #1f5f8a; --woman: #a3376a; --accent: #4a3fa8;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif; --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #16151a; --panel: #201e25; --fg: #ece9f1; --muted: #a29dab; --line: #35313c;
+  --man: #7cc0ee; --woman: #f19ac2; --accent: #aea4ff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #16151a; --panel: #201e25; --fg: #ece9f1; --muted: #a29dab; --line: #35313c;
+  --man: #7cc0ee; --woman: #f19ac2; --accent: #aea4ff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.5 var(--body); margin: 0; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 22px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(26px, 4vw, 36px); } h2 { font-size: 22px; } h3 { font-size: 17px; }
+.lede { max-width: 70ch; color: var(--muted); margin: 8px 0 0; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; position: sticky; top: env(safe-area-inset-top, 0px); background: var(--bg); padding: 8px 0; z-index: 2; border-bottom: 1px solid var(--line); }
+nav a { color: var(--accent); }
+section { display: grid; gap: 12px; }
+.entry { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 10px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.col { border-left: 4px solid var(--c); padding-left: 10px; display: grid; gap: 6px; min-width: 0; }
+.col.man { --c: var(--man); } .col.woman { --c: var(--woman); }
+.who { font-weight: 600; color: var(--c); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+.dir { color: var(--muted); font-size: 13px; margin: 0; }
+.items { display: flex; flex-wrap: wrap; gap: 6px; }
+button { font: 600 13px var(--body); border-radius: 6px; border: 1px solid var(--c, var(--accent)); color: var(--c, var(--accent)); background: transparent; padding: 4px 10px; cursor: pointer; text-align: left; }
+button:hover, button.on { background: var(--c, var(--accent)); color: var(--panel); }
+button:focus-visible { outline: 2px solid var(--c, var(--accent)); outline-offset: 2px; }
+button small { font-weight: 400; opacity: .8; }
+button.all { border-style: dashed; }
+.grid { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 720px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+th, td { text-align: left; padding: 6px 8px; border-top: 1px solid var(--line); vertical-align: top; font-size: 13px; }
+th { color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; font-size: 12px; border-top: 0; }
+td .items { gap: 4px; } td.q b { display: block; font-size: 14px; } td.q span { color: var(--muted); }
+.tag { display: inline-block; font-size: 11px; border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; color: var(--muted); margin-left: 6px; font-weight: 600; }
+</style>
+<div class="wrap">
+<header>
+  <h1>One Voice, Many Characters</h1>
+  <p class="lede">Every clip on this page uses the same two voices: <b>cedar</b> for the man and <b>coral</b> for the woman. Only the direction and the per-item cues change. Each item is its own call on the full model (gpt-realtime-2.1), and each entry gets lines written to fit it. Every clip is peak-normalised to the same level. Dashed buttons play the four items in a row.</p>
+</header>
+<nav id="nav"></nav>
+<div id="root" style="display:grid;gap:26px"></div>
+</div>
+<script>
+const D = /*DATA*/;
+let audio = null, on = [], queue = [];
+function clear() { on.forEach(b => b.classList.remove('on')); on = []; }
+function stop() { if (audio) audio.pause(); audio = null; queue = []; clear(); }
+function play(src, btn, then) { if (audio) audio.pause(); clear(); audio = new Audio(src); if (btn) { btn.classList.add('on'); on.push(btn); }
+  audio.onended = () => { clear(); if (then) setTimeout(then, 300); }; audio.play().catch(() => {}); }
+function chain(list, allBtn) { stop(); queue = list.slice(); const step = () => { const n = queue.shift(); if (!n) return; play(n.src, n.btn, step); allBtn.classList.add('on'); on.push(allBtn); }; step(); }
+function btn(c, label, extra) { const b = document.createElement('button'); b.innerHTML = label + (c ? ` <small>${c.s.toFixed(1)} s</small>` : ' <small>missing</small>');
+  if (c) b.onclick = () => { stop(); play(c.src, b); }; else b.disabled = true; if (extra) b.className = extra; return b; }
+function itemRow(clips, labels) { const box = document.createElement('div'); box.className = 'items'; const list = [];
+  clips.forEach((c, i) => { const b = btn(c, labels[i]); box.append(b); if (c) list.push({ src: c.src, btn: b }); });
+  const all = document.createElement('button'); all.className = 'all'; all.textContent = '▶ all'; all.onclick = () => chain(list, all); box.prepend(all); return box; }
+const root = document.getElementById('root'), nav = document.getElementById('nav');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function section(id, title, lede) { const s = document.createElement('section'); s.id = id; s.innerHTML = `<div><h2>${title}</h2>${lede ? `<p class="lede">${lede}</p>` : ''}</div>`; root.append(s);
+  const a = document.createElement('a'); a.href = '#' + id; a.textContent = title; nav.append(a); return s; }
+D.cats.forEach((cat, ci) => {
+  const s = section('c' + ci, cat.name);
+  for (const r of cat.rows) {
+    const e = document.createElement('div'); e.className = 'entry'; e.innerHTML = `<h3>${esc(r.tag)}</h3>`;
+    const cols = document.createElement('div'); cols.className = 'cols';
+    for (const c of r.cols) {
+      const col = document.createElement('div'); col.className = 'col ' + c.g;
+      col.innerHTML = `<div class="who">${c.g} · ${c.voice}</div><p class="dir">${esc(c.direction)}</p>`;
+      const row = itemRow(c.items.map(i => i.src ? i : null), c.items.map(i => esc(i.line)));
+      c.items.forEach((it, k) => { row.children[k + 1].title = it.cue; });
+      col.append(row); cols.append(col);
+    }
+    e.append(cols); s.append(e);
+  }
+});
+{
+  const s = section('ara', 'Onee-san "Ara, ara~" fix', 'Your note: each "ara" goes high-low, high-low, never low-high. All of these use the onee-san set\'s own voice (marin) and direction. The two new cue wordings have two takes each.');
+  for (const a of D.ara) {
+    const e = document.createElement('div'); e.className = 'entry'; e.innerHTML = `<h3>${esc(a.name)}</h3><p class="dir">${esc(a.cue)}</p>`;
+    const col = document.createElement('div'); col.className = 'col woman'; col.append(itemRow(a.clips, a.lines.map(esc))); e.append(col); s.append(e);
+  }
+}
+{
+  const s = section('grid', 'Extra: one shared line set, 28 qualities', 'Run before your note, so every quality reads the same three items. It is kept here as a side-by-side check of what each word does to the voice. "plain" is the baseline.');
+  const w = document.createElement('div'); w.className = 'grid';
+  w.innerHTML = `<table><thead><tr><th>Quality</th><th>Man · cedar</th><th>Woman · coral</th></tr></thead><tbody></tbody></table>`;
+  const tb = w.querySelector('tbody');
+  for (const g of D.grid) {
+    const tr = document.createElement('tr'); tr.innerHTML = `<td class="q"><b>${esc(g.tag)}<span class="tag">${g.group}</span></b><span>${esc(g.words)}</span></td>`;
+    g.cols.forEach((clips, i) => { const td = document.createElement('td'); const col = document.createElement('div'); col.className = 'col ' + (i ? 'woman' : 'man'); col.style.borderLeft = '0'; col.style.paddingLeft = '0';
+      col.append(itemRow(clips, D.gridLines.map(esc))); td.append(col); tr.append(td); });
+    tb.append(tr);
+  }
+  s.append(w);
+}
+</script>
