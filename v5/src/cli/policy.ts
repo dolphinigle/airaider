@@ -60,6 +60,7 @@ export const HABITS = {
   minScore: 20,           // a purchase scored below this is never wanted
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
+  seekStar: 3,            // E-0368 (D-0937, D-0951): the Wanted notice names a Job skill whose best holder is under this star
   jobStarBonus: 2,        // E-0368 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
@@ -1532,9 +1533,19 @@ function seekWanted(s: GameState): string | null {
     } finally { wardDepth--; }
   }
   for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && !units.some(u => canWork(u, j))) return j.skill;
-  if (!fighterShort(s)) return null;
-  const held = (k: string): number => s.roster.mercs.filter(m => m.battle.some(x => x.skill === k)).length;
-  return (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).reduce((a, k) => (held(k) < held(a) ? k : a));
+  if (fighterShort(s)) {
+    const held = (k: string): number => s.roster.mercs.filter(m => m.battle.some(x => x.skill === k)).length;
+    return (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).reduce((a, k) => (held(k) < held(a) ? k : a));
+  }
+  // E-0368 (D-0937, D-0939: the notice is a free lean): else the Job a better hand would raise most, the built worker Job whose best holder
+  // has the lowest star while it is under HABITS.seekStar (the bench saw the notice bought late and almost never naming a skill)
+  let best: { k: string; star: number } | null = null;
+  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) {
+    if (j.kind !== 'worker' || !j.skill || isBattleSkill(j.skill)) continue;
+    const star = Math.max(0, ...units.map(u => u.skills[j.skill as SkillName]?.star ?? 0));
+    if (star < HABITS.seekStar && (!best || star < best.star)) best = { k: j.skill, star };
+  }
+  return best?.k ?? null;
 }
 /** Name (or switch off) the Inn's Wanted notice to match seekWanted, once it is bought. */
 function seekAct(s: GameState): Act | null {
