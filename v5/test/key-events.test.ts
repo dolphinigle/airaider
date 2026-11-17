@@ -21,7 +21,7 @@ const ordinary = (s: GameState): string[] => s.events.active.map(a => a.id).filt
 
 describe('D-0603: key events', () => {
   it('the table: each row has a milestone and is never in the weekly draw', () => {
-    expect(KEY_EVENTS.map(k => k.id)).toEqual(['key.inn', 'key.market']);
+    expect(KEY_EVENTS.map(k => k.id)).toEqual(['key.inn', 'key.market', 'key.warehouse']); // D-0970: the Warehouse's
     for (const k of KEY_EVENTS) expect(EVENT_BY_ID[k.id]).toBe(k);
   });
 

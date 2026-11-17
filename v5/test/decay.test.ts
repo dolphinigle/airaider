@@ -27,19 +27,19 @@ describe('D-0790: weekly decay', () => {
     expect(s.stock.wood).toBeCloseTo(50 - dw); expect(s.stock.vegetables).toBeCloseTo(20 - dv); expect(s.gold).toBe(450 - dg);
   });
 
-  it('the Market\'s tier-4 research slows every rate 10% a level, 8 levels at most', () => {
-    const s = newGame({ seed: 5 }), b = makeBuilding('Market', 20);
-    s.base.buildings.Market = b;
+  it('D-0968: the Warehouse\'s tier steps and Guild Vaults levels each add 10% to its effectiveness E, every rate x 1/E', () => {
+    const s = newGame({ seed: 5 }), b = makeBuilding('Warehouse', 20);
+    expect(decayFactor(s)).toBe(1); // no Warehouse
+    s.base.buildings.Warehouse = b;
+    expect(decayFactor(s)).toBe(1); // a bare one
     for (const t of ['t2', 't3', 't4']) b.nodes[t] = 1;
     b.tier = 4;
-    expect(decayFactor(s)).toBe(1);
+    expect(decayFactor(s)).toBeCloseTo(1 / 1.3);
     b.nodes[DECAY_NODE] = 3;
-    expect(decayFactor(s)).toBeCloseTo(0.7);
-    expect(goodDecay(s, 'wood', 100)).toBeCloseTo(100 * P.base.decay.goods * 0.7);
-    b.nodes[DECAY_NODE] = 8;
-    expect(decayFactor(s)).toBeCloseTo(0.2);
-    b.nodes.t4 = 0; // the node sits under tier 4: without it, no level counts
-    expect(decayFactor(s)).toBe(1);
+    expect(decayFactor(s)).toBeCloseTo(1 / 1.6);
+    expect(goodDecay(s, 'wood', 100)).toBeCloseTo(100 * P.base.decay.goods / 1.6);
+    b.nodes.t4 = 0; // the node sits under tier 4: without it, no level counts (and tier 3 is the top step)
+    expect(decayFactor(s)).toBeCloseTo(1 / 1.2);
   });
 
   it('the report counts the week\'s decay inside its net and gold; the prepared week still matches its key', () => {

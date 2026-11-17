@@ -78,7 +78,7 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
   it('B1: all 39 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(37); // D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+    expect(LEDGER.buildings).toHaveLength(38); // D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 3, 'thrall']); // D-0866
@@ -788,7 +788,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
-    expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Forge', 'Inn', 'Library', 'War Room', 'Work Yard']); // D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
+    expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Forge', 'Inn', 'Library', 'War Room', 'Warehouse', 'Work Yard']); // D-0968: the Warehouse too; D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
   it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, nothing (D-0666); staffed, per W × output (D-0665)', () => {

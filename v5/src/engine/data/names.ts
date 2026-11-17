@@ -219,8 +219,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
     steps: [s('Bazaar', 'Stalls in a row.'), s('Trading Post', 'Wagons from three kingdoms.'), s('Merchant Quarter', 'Gold changes hands by the hour.')],
-    card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Display Cases': 'Display Cases' },
-    specials: { 'Guild Vaults': 'stock and gold decay 10% slower (a level, up to 8 levels)' }, // D-0790: the decay research (P.base.decaySlow)
+    card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Display Cases': 'Display Cases' }, // D-0968: Guild Vaults moved to the Warehouse
   },
   Inn: {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
@@ -239,6 +238,13 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🔨', gold: 'Steadier Hands', role: 'One Forger turns a Material into a relic as the week ends, by the craft the relic Type needs.', build: 'A long bench, a hearth and good light.',
     steps: [s('Workroom', 'Tools of every trade on the walls.'), s('Atelier', 'Apprentices hand over what is needed.'), s('Masterworks', 'Patrons come to watch the work.')],
     card: 'Relics from Materials · one Forger', items: { "Master's Bench": "Master's Bench", 'Pattern Library': 'Pattern Library', 'Grand Atelier': 'Grand Atelier' },
+  },
+  // D-0968: the Warehouse, no staff: its tiers raise the effectiveness that slows decay; the Combinator at tier 3, Guild Vaults at tier 4
+  Warehouse: {
+    icon: '📦', gold: 'Tighter Lids', role: 'Keeps the stock and the gold from wasting away, and opens the Inventory.', build: 'A long shed with dry shelves.',
+    steps: [s('Storehouse', 'Racks, crates and a lock.'), s('Depot', 'Clerks count every barrel.'), s('Guild Warehouse', 'Sealed vaults and sworn keepers.')],
+    card: 'Slows decay · opens the Inventory', items: { Combinator: 'Combinator', 'Guild Vaults': 'Guild Vaults' },
+    specials: { Combinator: 'two loose relics become one new relic as the week ends, for gold', 'Guild Vaults': '+10% Warehouse effectiveness: every decay slower (a level, up to 8 levels)' }, // D-0968
   },
   'Contracts Office': {
     icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',

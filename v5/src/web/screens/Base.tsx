@@ -10,7 +10,7 @@ import type { BuildingState, Choice, Command, GameEvent, GameState } from '../..
 import { BUILDINGS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
@@ -20,12 +20,13 @@ import { useTrayDrag } from '../tray/drag';
 import type { ScreenProps } from './props';
 import { focusResearch } from '../researchView';
 import './base-grid.css';
+import './inventory.css';
 import { SkillIcon } from '../SkillIcon';
 
 /** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
  *  the Library's cell opens its own card. */
 const DOORS: [string, string, string][] = [
-  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'],
+  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'],
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
@@ -310,9 +311,11 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
       <div className="bwrap">
         <nav className="bdoors" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
-            badge={d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : undefined} /></span>)}
+            badge={d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : undefined} /></span>)}
+          {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
         </nav>
         <div className="bmain">
+          {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
           <div className="bmap" data-testid="map">
             {map.map(p => {
               const b = p.building ? s.base.buildings[p.building] : undefined;

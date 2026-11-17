@@ -6,7 +6,7 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputShare, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, overLost, innLookFor, innLooks, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -469,6 +469,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     icon = name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell;
     value = last = b.rooms.filter(r => r.occupant).length;
   }
+  if (name === P.inventory.building) { icon = '📦'; value = last = Math.round(warehouseE(s) * 100) / 100; } // D-0968: its key number is its effectiveness on decay (no work)
   const idle = jobs.length > 0 && working === 0;
   const short = serves === false ? need : null;
   const blocked = kind === 'goods' ? blockedGoods(p.projected, name) : [];
@@ -484,7 +485,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, workText: kind === 'housing' ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, workText: kind === 'housing' || name === P.inventory.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**

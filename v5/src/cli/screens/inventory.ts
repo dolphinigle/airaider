@@ -17,7 +17,7 @@ export const INVENTORY: Render = s => {
   return [
     `${inventoryLine(s)} · open: ${n}. ${itemName(it)} ×${it.n} [${rarityWord(it)}]`,
     `  ${rows[n - 1]!.text}`,
-    '  Targets (lit: use it; dimmed: why not):',
+    ts.length ? '  Targets (lit: use it; dimmed: why not):' : '  Nothing to use it on now.',
     ...ts.map((t, k) => (t.ok ? `   ${String(k + 1).padStart(2)}. ${t.label}: ${t.odds}` : `    -  ${t.label}: ${t.why}`)),
     `  \`cli use ${n} on <k>\`, or the [iu<k>] choices below.`,
   ];
