@@ -1,0 +1,407 @@
+{
+ "voices": [
+  [
+   "cedar",
+   "man"
+  ],
+  [
+   "coral",
+   "woman"
+  ]
+ ],
+ "allSounds": true,
+ "note": "Round 6, the grunt lab (designer: for things like ...! you need to give voice direction, what are they supposed to say; experiment with the grunts first to learn the rules). Six slots x two sounds x four ways to write them, the same plain direction, cedar and coral.",
+ "methods": [
+  [
+   "bare",
+   "bare punctuation + emotion cue (the old way when there is no sound to spell)"
+  ],
+  [
+   "spelled",
+   "sayable sound text + emotion cue (the current set writing)"
+  ],
+  [
+   "spelled + mouth",
+   "sayable sound text + a cue for what the mouth and breath do"
+  ],
+  [
+   "described",
+   "no text: a stage direction, the model makes the sound"
+  ]
+ ],
+ "categories": [
+  {
+   "name": "Hurt",
+   "entries": [
+    {
+     "tag": "hurt · bare",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "...!",
+       "a small, sharp intake of breath, hurt but holding it in"
+      ],
+      [
+       "...!!",
+       "a pain grunt, hit hard"
+      ]
+     ]
+    },
+    {
+     "tag": "hurt · spelled",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hk!",
+       "a small, sharp intake of breath, hurt but holding it in"
+      ],
+      [
+       "Ngh!",
+       "a pain grunt, hit hard"
+      ]
+     ]
+    },
+    {
+     "tag": "hurt · spelled + mouth",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hk!",
+       "a quick breath sucked IN hard through clenched teeth, cut off by a click at the back of the throat on the 'k'; no vowel, no word"
+      ],
+      [
+       "Ngh!",
+       "a grunt pushed OUT from the gut with the mouth shut, a tight 'ng' buzzing in the nose, cut off hard; no vowel, no word"
+      ]
+     ]
+    },
+    {
+     "tag": "hurt · described",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "[a small, sharp gasp of pain sucked in through clenched teeth, held in]",
+       "a small, sharp gasp of pain sucked in through clenched teeth, held in"
+      ],
+      [
+       "[a tight, closed-mouth grunt of pain, as if punched in the stomach]",
+       "a tight, closed-mouth grunt of pain, as if punched in the stomach"
+      ]
+     ],
+     "mode": "described"
+    }
+   ]
+  },
+  {
+   "name": "Angry",
+   "entries": [
+    {
+     "tag": "angry · bare",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "...",
+       "annoyed, a sharp click of irritation"
+      ],
+      [
+       "...",
+       "a proud, dismissive huff"
+      ]
+     ]
+    },
+    {
+     "tag": "angry · spelled",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Tch.",
+       "annoyed, a sharp click of irritation"
+      ],
+      [
+       "Hmph.",
+       "a proud, dismissive huff"
+      ]
+     ]
+    },
+    {
+     "tag": "angry · spelled + mouth",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Tch.",
+       "one dry click of the tongue against the back of the teeth, a short 'ch' hiss of air after it; not the letters T-C-H, no vowel"
+      ],
+      [
+       "Hmph.",
+       "one short puff of air OUT through the nose with the lips pressed shut, a little 'mm' hum riding on it; no vowel, no word"
+      ]
+     ]
+    },
+    {
+     "tag": "angry · described",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "[one annoyed click of the tongue against the teeth]",
+       "one annoyed click of the tongue against the teeth"
+      ],
+      [
+       "[a short, dismissive huff out through the nose, lips pressed shut]",
+       "a short, dismissive huff out through the nose, lips pressed shut"
+      ]
+     ],
+     "mode": "described"
+    }
+   ]
+  },
+  {
+   "name": "Base",
+   "entries": [
+    {
+     "tag": "base · bare",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "...?",
+       "a curious little hum, asking"
+      ],
+      [
+       "...",
+       "a flat, thoughtful hum"
+      ]
+     ]
+    },
+    {
+     "tag": "base · spelled",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hm?",
+       "a curious little hum, asking"
+      ],
+      [
+       "Hm.",
+       "a flat, thoughtful hum"
+      ]
+     ]
+    },
+    {
+     "tag": "base · spelled + mouth",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hm?",
+       "a hum with the lips closed, 'mm', the pitch rising at the end like a question; mouth never opens"
+      ],
+      [
+       "Hm.",
+       "a short hum with the lips closed, 'mm', on one level note, then stop; mouth never opens"
+      ]
+     ]
+    },
+    {
+     "tag": "base · described",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "[a curious closed-mouth hum that rises like a question]",
+       "a curious closed-mouth hum that rises like a question"
+      ],
+      [
+       "[a short, flat, thoughtful closed-mouth hum]",
+       "a short, flat, thoughtful closed-mouth hum"
+      ]
+     ],
+     "mode": "described"
+    }
+   ]
+  },
+  {
+   "name": "Happy",
+   "entries": [
+    {
+     "tag": "happy · bare",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "...",
+       "a short, amused laugh"
+      ],
+      [
+       "...~",
+       "a light, pleased giggle"
+      ]
+     ]
+    },
+    {
+     "tag": "happy · spelled",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Heh.",
+       "a short, amused laugh"
+      ],
+      [
+       "Hehe~",
+       "a light, pleased giggle"
+      ]
+     ]
+    },
+    {
+     "tag": "happy · spelled + mouth",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Heh.",
+       "one short laugh puffed out through the nose and the back of the throat, the mouth barely open, a breathy 'h' then a tiny 'eh'"
+      ],
+      [
+       "Hehe~",
+       "two quick, light bursts of breath on 'he', 'he', a smile pulling the mouth wide, the second one trailing up"
+      ]
+     ]
+    },
+    {
+     "tag": "happy · described",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "[one short amused laugh through the nose]",
+       "one short amused laugh through the nose"
+      ],
+      [
+       "[a light, pleased little two-beat giggle]",
+       "a light, pleased little two-beat giggle"
+      ]
+     ],
+     "mode": "described"
+    }
+   ]
+  },
+  {
+   "name": "Surprised",
+   "entries": [
+    {
+     "tag": "surprised · bare",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "...!",
+       "a startled gasp"
+      ],
+      [
+       "...?!",
+       "shocked disbelief"
+      ]
+     ]
+    },
+    {
+     "tag": "surprised · spelled",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hah!",
+       "a startled gasp"
+      ],
+      [
+       "Eh?!",
+       "shocked disbelief"
+      ]
+     ]
+    },
+    {
+     "tag": "surprised · spelled + mouth",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hah!",
+       "a sudden breath sucked IN with the mouth snapping open, the voice catching high on 'ah', very short"
+      ],
+      [
+       "Eh?!",
+       "an open-mouthed 'eh' pushed out short and high, the pitch jumping UP at the end"
+      ]
+     ]
+    },
+    {
+     "tag": "surprised · described",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "[a sudden, startled gasp, breath sucked in]",
+       "a sudden, startled gasp, breath sucked in"
+      ],
+      [
+       "[a short, shocked, high questioning sound of disbelief]",
+       "a short, shocked, high questioning sound of disbelief"
+      ]
+     ],
+     "mode": "described"
+    }
+   ]
+  },
+  {
+   "name": "Attack",
+   "entries": [
+    {
+     "tag": "attack · bare",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "...!",
+       "a battle cry on a swing"
+      ],
+      [
+       "...!",
+       "a strained effort grunt"
+      ]
+     ]
+    },
+    {
+     "tag": "attack · spelled",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hyah!",
+       "a battle cry on a swing"
+      ],
+      [
+       "Hngh!",
+       "a strained effort grunt"
+      ]
+     ]
+    },
+    {
+     "tag": "attack · spelled + mouth",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "Hyah!",
+       "a sharp shout from the belly as the arm swings: a hard 'hy' breath, then an open 'ah' cut short; loud and clipped"
+      ],
+      [
+       "Hngh!",
+       "a tight grunt squeezed out from the gut with the teeth clenched, the breath held then forced out, a buzzing 'ng'; no vowel"
+      ]
+     ]
+    },
+    {
+     "tag": "attack · described",
+     "direction": "G, a seasoned mercenary: steady and natural, an ordinary grown-up speaking voice",
+     "items": [
+      [
+       "[a sharp, short battle cry as they swing a sword]",
+       "a sharp, short battle cry as they swing a sword"
+      ],
+      [
+       "[a strained, teeth-clenched effort grunt, lifting something very heavy]",
+       "a strained, teeth-clenched effort grunt, lifting something very heavy"
+      ]
+     ],
+     "mode": "described"
+    }
+   ]
+  }
+ ],
+ "lede": "The grunt lab. Every clip is one call on the full model, with the same two voices (<b>cedar</b>, <b>coral</b>) and the same plain direction. Each slot has two sounds, written four ways: <b>bare</b> is punctuation only (\"...!\") with an emotion cue. <b>spelled</b> is sayable sound text (\"Hk!\") with an emotion cue, the way the sets are written now. <b>spelled + mouth</b> is the same text with a cue for what the mouth and breath do. <b>described</b> has no text, only a stage direction; its buttons show the model's own transcript of the sound it chose. Hover a button to see its cue. Each clip is peak-normalised, and the dashed buttons play both sounds in a row."
+}

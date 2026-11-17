@@ -58,6 +58,8 @@ The designer (verbatim): "our previous experiment of making them trying to sound
 
 **The designer on round 5 (verbatim):** "ok remove the fast talker, never worked." Fast speech is out of the toolbox entirely: the redo drops the `very-fast` tag (13 sets in E-0293) and its wording.
 
+- **Round 6, the grunt lab** (`cast6.json`, `CAST=cast6.json node cast.mjs`): six slots (hurt, angry, base, happy, surprised, attack), two sounds each, each written four ways on cedar and coral with one plain direction: **bare** punctuation ("...!") with an emotion cue; **spelled** sayable sound text ("Hk!", "Tch.", "Hngh!") with an emotion cue (how the sets are written now); **spelled + mouth**, the same text with a cue for what the mouth and breath do; **described**, no text, only a bracketed stage direction (its own system prompt: make only that sound, no words). 96 calls, $0.20. Page: https://claude.ai/artifact/KFboTaWGEYuhnsgANFvR1M. In described mode the model's transcript shows what it chose: mostly the obvious spelling ("Hmph.", "Hngh!", "Mm?"), but twice it wrote stage text ("*sharp inhale*", "*Gasp*") and once a word ("—huh?!"); bare "..." was once voiced as "Hmph." and once as "Mmm.". Waiting on the designer's ear.
+
 ## Findings (recap, 2026-11-17)
 
 - One call per item beats one take cut: same price, no cutter, item-level re-rolls, qualities like raspy carry clearer (the designer).

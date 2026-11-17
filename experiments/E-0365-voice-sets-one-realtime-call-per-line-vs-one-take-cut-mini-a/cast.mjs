@@ -14,9 +14,12 @@ const jobs = [];
 for (const cat of C.categories) for (const e of cat.entries) for (const [v, g] of C.voices) {
   const { direction, items } = castFor(e, g);
   items.forEach(([line, cue], n) => jobs.push({ dir: `${slug(e.tag)}--${v}`, n, voice: v, line,
-    sys: `You are a voice actor recording one game line. Voice ${direction}. Always an adult voice. Normal, even speaking volume, never whispering. `
-      + 'Say only the line the user gives, exactly as written, once: nothing before it, nothing after it, no comments. '
-      + (n >= 2 ? 'It is a short sound, acted, not read as a word. ' : '') + `How to act it (never read this aloud): ${cue}.` }));
+    sys: e.mode === 'described'
+      ? `You are a voice actor recording one wordless game sound. Voice ${direction}. Always an adult voice. Normal, even volume, never whispering. `
+        + 'The user gives a stage direction in square brackets. Make only that sound, once: no words at all, never read the direction aloud, nothing before or after it.'
+      : `You are a voice actor recording one game line. Voice ${direction}. Always an adult voice. Normal, even speaking volume, never whispering. `
+        + 'Say only the line the user gives, exactly as written, once: nothing before it, nothing after it, no comments. '
+        + (C.allSounds || n >= 2 ? 'It is a short sound, acted, not read as a word. ' : '') + `How to act it (never read this aloud): ${cue}.` }));
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = path.join(here, 'raw', OUT), todo = jobs.filter(j => process.env.REDO || !fs.existsSync(path.join(out, j.dir, `${j.n}.json`)));

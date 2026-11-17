@@ -22,7 +22,10 @@ for cat in C['categories']:
         for v, g in C['voices']:
             d = (e.get(g, {}).get('direction') or e['direction']).replace('G', f'an adult {g}', 1)
             items = e.get(g, {}).get('items') or e['items']
-            row['cols'].append({'voice': v, 'g': g, 'direction': d, 'items': [{'line': l, 'cue': c, **(clip(f'{here}/raw/{OUT}/{slug(e["tag"])}--{v}/{n}.wav') or {})} for n, (l, c) in enumerate(items)]})
+            base = f'{here}/raw/{OUT}/{slug(e["tag"])}--{v}'
+            said = lambda n: json.load(open(f'{base}/{n}.json'))['said'] if os.path.exists(f'{base}/{n}.json') else '?'
+            # a described sound has no text: label it with the model's own transcript of what it made
+            row['cols'].append({'voice': v, 'g': g, 'direction': d, 'items': [{'line': f'→ {said(n)}' if e.get('mode') == 'described' else l, 'cue': c, **(clip(f'{base}/{n}.wav') or {})} for n, (l, c) in enumerate(items)]})
         rows.append(row)
     cats.append({'name': cat['name'], 'rows': rows})
 # the ara fix: the shipped one-take clip, the first per-item cue, then the two new cue wordings (two takes each)
@@ -42,5 +45,6 @@ for tag, group, words in Q:
 if OUT != 'cast': ara, grid = [], []
 tpl = open(os.path.join(here, 'cast-template.html')).read()
 if os.environ.get('TITLE'): tpl = tpl.replace('One Voice, Many Characters', os.environ['TITLE'])
+if C.get('lede'): tpl = re.sub(r'(<p class="lede">).*?(</p>)', lambda m: m.group(1) + C['lede'] + m.group(2), tpl, count=1, flags=re.S)
 open(sys.argv[1], 'w').write(tpl.replace('/*DATA*/', json.dumps({'cats': cats, 'ara': ara, 'grid': grid, 'gridLines': ["Fine. I'll do it.", "Me? Alright, let's go.", 'Heh heh.']})))
 print('ok', os.path.getsize(sys.argv[1]) // 1024, 'KB')
