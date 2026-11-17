@@ -56,7 +56,7 @@ The volatile forms and Annul are chosen risks on a unit. The plain forms stay ri
 
 **Relic items**
 
-14. **Relic recombinator** (Path of Exile). Its result gets a new name. A relic is never rerolled (D-0965). Claude's reading of D-0968, to confirm: this is now the Warehouse's combinator upgrade (place two relics, end the week), not a currency item.
+14. **Relic recombinator** (Path of Exile). Its result gets a new name. A relic is never rerolled (D-0965). Per D-0968 (confirmed), this is the Warehouse's combinator upgrade (place two relics, end the week), not a currency item.
 
 **Shards**: the more valuable items can also come as fragments that make up a whole item (D-0966); cheap ones, such as the healing potion, never do (D-0968).
 

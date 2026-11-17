@@ -38,7 +38,7 @@ And on when to build it:
 8. **Building the Warehouse unlocks the inventory menu.** Before it is built, the inventory cannot be opened or used.
 
 **Claude's readings,** to confirm with the designer:
-- **The combinator replaces the relic recombinator** (currency item 14, D-0967). Relics combine at the Warehouse, so no currency item is needed.
+- **The combinator replaces the relic recombinator** (currency item 14, D-0967). Relics combine at the Warehouse, so no currency item is needed. *Confirmed by the designer the same day: "yes your reading on theme is correct", in answer to this item.*
 - **"The inventory"** means the menu that holds the currency items. Goods, Relics, Materials and Unknowns keep their screens. An item received before the Warehouse stands is kept but cannot be seen or used.
 - **The combinator's two places are their own,** apart from the Warehouse's ordinary relic slot (D-0427: one relic slot per building).
 
