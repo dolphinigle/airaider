@@ -5,7 +5,7 @@ date: 2026-11-17
 status: done
 type: lab
 question: Does voicing a set one realtime call per line or sound (no cutter) beat one take chopped, on price and on sound, on mini and full?
-verdict: "Per item costs the same as one take (mini $0.011, full $0.035 a set), needs no cutter and no whole-set retakes; full said 96 of 96 items clean, mini 94 of 96 (each fixed by a $0.001 one-item re-roll); the designer: per entry is DEFINITELY better, raspy etc clearer; redo all on full"
+verdict: "Per item beats one take cut (same price, no cutter, item re-rolls; full 96 of 96 clean); archetype-led directions make one voice play different people; extremes of pitch, temperament words and raspy work; age, plain deep/light and fast speech do not (D-0954)"
 decisions: [D-0954, D-0955]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -55,3 +55,13 @@ The designer (verbatim): "our previous experiment of making them trying to sound
 **The designer on round 4 (verbatim):** "chunibyou vs max are about the same, depends on the dialogue. but yea both good. i think you want two-three versions of chuunibyou personality (pls add to archetype list): the chuunibyou villain and the chuunibyou hero. very deep works, deep dont. very light works. i think just have very deep, normal, very light. ok i think the archetype-based one is best. eg icy, aloof noble all sounds different. fast talker doesnt work, try: sure-sure-on-it-gotcha-done maybe." Recorded as D-0954 (method and toolbox) and D-0955 (the two archetypes, in the game's deal).
 
 - **Round 5** (`cast5.json`): the fast talker with hyphen-joined lines in three wordings (round-4 direction; "one breath"; longer lines), and voices for the new chuunibyou hero and villain. 40 calls, $0.17. Page: https://claude.ai/artifact/XfjuCGvpbeggvPKCFw1ZPB
+
+**The designer on round 5 (verbatim):** "ok remove the fast talker, never worked." Fast speech is out of the toolbox entirely: the redo drops the `very-fast` tag (13 sets in E-0293) and its wording.
+
+## Findings (recap, 2026-11-17)
+
+- One call per item beats one take cut: same price, no cutter, item-level re-rolls, qualities like raspy carry clearer (the designer).
+- Full over mini: full clean 96 of 96, mini 94 of 96 (it once chatted back).
+- Archetype-led directions with per-item cues make one stock voice play different people (genki, kuudere, icy, aloof noble best); temperament words work; raspy works on both genders.
+- Pitch: only the extremes move (very deep, very light); plain deep and light, and age words, do nothing audible.
+- Fast speech never works on gpt-realtime-2.1, in any wording (auctioneer, one breath, hyphen-joined lines).
