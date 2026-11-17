@@ -244,7 +244,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '📦', gold: 'Tighter Lids', role: 'Keeps the stock and the gold from wasting away, and opens the Inventory.', build: 'A long shed with dry shelves.',
     steps: [s('Storehouse', 'Racks, crates and a lock.'), s('Depot', 'Clerks count every barrel.'), s('Guild Warehouse', 'Sealed vaults and sworn keepers.')],
     card: 'Slows decay · opens the Inventory', items: { Combinator: 'Combinator', 'Guild Vaults': 'Guild Vaults' },
-    specials: { Combinator: 'two loose relics become one new relic as the week ends, for gold', 'Guild Vaults': '+10% Warehouse effectiveness: every decay slower (a level, up to 8 levels)' }, // D-0968
+    specials: { Combinator: 'two loose relics become one new relic as the week ends, for gold', 'Guild Vaults': 'stock and gold decay slower: the Warehouse counts 10% more a level (up to 8 levels)' }, // D-0968
   },
   'Contracts Office': {
     icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
