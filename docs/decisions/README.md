@@ -643,7 +643,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0690](D-0690-the-inn-s-wanted-notice-as-built.md) | The Inn's Wanted notice as built: a Guaranteed skill lean, the odds read 2 work lower | accepted | claude | 2026-11-15 |
 | [D-0700](D-0700-the-unit-tray-the-ui-rework-s-plan-ft-011.md) | The unit tray: the UI rework's plan (FT-011) | accepted | claude | 2026-11-15 |
 | [D-0711](D-0711-merc-xp-slower-from-level-2-each-step-costs-15-more.md) | Merc XP slower from level 2: each step costs 15% more | accepted | designer | 2026-11-15 |
-| [D-0712](D-0712-the-wanted-notice-s-price-the-named-skill-at-its-minimum-star.md) | The Wanted notice's price: the named skill comes at its minimum star | accepted | designer | 2026-11-15 |
+| [D-0712](D-0712-the-wanted-notice-s-price-the-named-skill-at-its-minimum-star.md) | The Wanted notice's price: the named skill comes at its minimum star | superseded → D-0939 | designer | 2026-11-15 |
 | [D-0720](D-0720-preload-what-is-already-decided-is-computed-and-written-ahead.md) | Preload: what is already decided is computed and written ahead, behind the scenes | accepted | designer | 2026-11-15 |
 | [D-0721](D-0721-preload-in-v5-the-next-week-prepared-at-end-week-facts-freeze-when-shown.md) | Preload in v5: the next week is prepared on the foresee copy at End week; facts freeze when shown | accepted | claude | 2026-11-15 |
 | [D-0722](D-0722-preload-build-the-prepared-week-stands-while-the-week-resolves-to-the-copys-key.md) | Preload build: the prepared week stands while the real week resolves to the copy's key; step 8 draws from the week's own stream | accepted | claude | 2026-11-15 |
@@ -814,4 +814,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0935](D-0935-value-frame-and-chain-premium-every-good-worth-its-tier-fram.md) | Value frame and chain premium: every good worth its tier frame x 1.1 a processing step, a recipe over its frame draws a share of its inputs | accepted | claude | 2026-11-17 |
 | [D-0936](D-0936-morale-price-fixed-the-level-requirement-climbs-instead.md) | A Morale point costs the same WP at every tier; the Morale a level needs climbs steeply instead | accepted | designer | 2026-11-17 |
 | [D-0937](D-0937-finding-better-workers-is-the-midgame-and-late-game-lever.md) | Finding better workers is part of the design in the midgame and late game; the spine budgets for it | accepted | designer | 2026-11-17 |
+| [D-0938](D-0938-a-competent-player-seeks-4-star-or-better-workers-the-inn-is-the-lever.md) | A competent player seeks 4★ or better workers for its Jobs; the spine does not stop the skill near 12, and the Inn is the lever | accepted | designer | 2026-11-17 |
+| [D-0939](D-0939-the-inn-wanted-notice-is-a-lean-with-no-penalty-race-and-gender-leans-later.md) | The Inn's Wanted notice makes the recruit lean to the named skill with no penalty; later Inn upgrades add free race and gender leans | accepted | designer | 2026-11-17 |
+| [D-0940](D-0940-three-person-quests-open-by-a-war-room-upgrade.md) | Three-person quests open by a War Room upgrade, not by a third fighter reaching Lv 6 | accepted | designer | 2026-11-17 |
 <!-- index:end -->
