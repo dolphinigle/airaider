@@ -2,12 +2,12 @@
 id: E-0368
 title: Whole-game balance pass on the spine: own-budget items (D-0927), value frame, home goods, hard 3.0, win-over, late gold
 date: 2026-11-17
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With each item drawing its own tier's X (D-0927), every recipe worth its good (D-0915), home goods the norm (D-0916), a harder hard (D-0917) and winning over at the limit (D-0919), and the guide's off-budget places worked on, does the whole game play well enough on both companies for the designer to playtest?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+verdict: Playable on both companies against main on 6 x 120 (rungs 20/34 against 22/34; the thrall company 19/31 against 15/28); home goods 43-44% home-made, thralls unhandled 232 of 720 weeks and Morale-walled 9% stay off their windows, each with its next lever
+decisions: [D-0934, D-0935, D-0941, D-0942, D-0943]
+commit: d46e9228b
 ---
 
 ## Question
@@ -97,31 +97,43 @@ Later rounds on the merged tree (the Inn's leans and squad 3 by upgrade, D-0939/
 
 The builder's own E-0367 had its branch 3-5 rungs under its base at week 120 (seeds 1-3); the confirm below includes it.
 
-### 3. Confirm (fin3 = ec70a11cf; 6 x 120 and seed 1 x 240, both companies, against main 31817ee21)
+### 3. Confirm (fin4 = d46e9228b; 6 x 120 and seed 1 x 240, both companies, against main 31817ee21)
 
 The merged tree carries the builder's D-0939 / D-0940 (its E-0367: 3-5 rungs under its base at week 120 on seeds 1-3).
 
 | line (6 x 120 unless said) | main, default | this branch, default | main, thrall company | this branch, thrall company |
 |---|---|---|---|---|
-| rungs at 60 / 120 (mean) | 22 / 34 | 19 / 34 | 15 / 28 | 20 / 31 |
-| Morale-walled (mean of seeds) | 17% | 8% | 34% | 15% |
-| at the Morale gate, bands 1-30 / 31-60 / 61-90 / 91-120 | 29 / 37 / 47 / 43% | 20 / 30 / 26 / 25% | 44 / 52 / 76 / 69% | 27 / 38 / 41 / 49% |
-| mean Morale at 60 / 120 (median) | 21 / 37 | 32 / 75 | 16 / 25 | 26 / 70 |
-| hard's shown odds, weeks 41-60 (mean) | 74% | 58% | 80% | 63% |
-| hard's board odds, weeks 41-80 | 67% | 65% | - | 61% |
+| rungs at 60 / 120 (mean) | 22 / 34 | 20 / 34 | 15 / 28 | 19 / 31 |
+| Morale-walled (mean of seeds) | 17% | 9% | 34% | 15% |
+| at the Morale gate, bands 1-30 / 31-60 / 61-90 / 91-120 | 29 / 37 / 47 / 43% | 20 / 29 / 27 / 27% | 44 / 52 / 76 / 69% | 27 / 39 / 41 / 43% |
+| mean Morale at 60 / 120 (median) | 21 / 37 | 32 / 85 | 16 / 25 | 26 / 80 |
+| hard's shown odds, weeks 41-60 (mean) | 74% | 64% | 80% | 57% |
+| hard's board odds, weeks 41-80 | 67% | 66% | - | 65% |
 | deaths (6 games) | 4 | 3 | 3 | 2 |
-| gold at 60 / 120 (median) | 1,505 / 2,124 | 3,008 / 4,482 | 2,303 / 2,368 | 2,254 / 5,506 |
-| gold held at the band end, weeks of income (wk 91-120) | 1.3 | 1.7 | - | - |
-| the Market's goods, of gold spent (wk 91-120) | 32% | 33% | 30% | 29% |
-| upper Morale goods made at home | 45% | 43% | 34% | 48% |
-| weeks with thralls unhandled (6 games) | 43 | 75 | 285 | 253 |
-| ration weeks out, wood / linen (median a seed) | 13 / 5 | 3 / 2 | 13 / 7 | 1 / 1 |
-| dismissals a run | 12 | 15 | - | 7 |
+| gold at 60 / 120 (median) | 1,505 / 2,124 | 3,280 / 4,565 | 2,303 / 2,368 | 2,003 / 6,721 |
+| gold held at the band end, weeks of income (wk 91-120) | 1.3 | 1.8 | - | - |
+| the Market's goods, of gold spent (wk 91-120) | 32% | 32% | 30% | 32% |
+| upper Morale goods made at home | 45% | 43% | 34% | 44% |
+| weeks with thralls unhandled (6 games) | 43 | 81 | 285 | 232 |
+| ration weeks out, wood / linen (median a seed) | 13 / 5 | 3 / 2 | 13 / 7 | 2 / 1 (seed 6: linen out 47 weeks) |
+| dismissals a run | 12 | 11.5 | - | 8.7 |
 | captives won over (6 games) | 1 | 4 | - | 0 |
 | first 4★ prize recruit (rung 36) | weeks 106-118 on 3 of 6 | weeks 114, 119 on 2 of 6 | - | - |
 | stuck or errors | 0 | 0 | 0 | 0 |
 
 Spine reads (default, weeks 91-120): mean merc Lv 11.2, spine 4.8 WP; a production hand works 1.9 WP (39% of the spine); Effectiveness production hands +24%, all workers +34%; the Job skill's mean star 1.5 production, 1.9 all workers. By game, the hand's WP and the rungs go together (`wpmerc.mjs`: the best hands' seeds 4, 1 at 34-35 rungs; seed 3 at 1.8 WP on 30).
 
-Seed 2 (default) ends at 28 rungs with gold -200 at week 120 and 33 dismissals; its board odds read 4% for every card from week 104 while its squads still win (112 of 117). Unchanged by the last two habit fixes; traced in `fighters.ts` (below, if it ran).
+Seed 2 (default) on fin3 (ec70a11cf) ended at 28 rungs with gold -200 at week 120: `fighters.ts` showed the auto-player hiring and dismissing 33 Lv 1 fighters in turn after the Inn's leans, fit fighters at 2-4 of 16-19 mercs, every card at 4% from week 104. Sparing fighters while they are short (d46e9228b) took seed 2 to 31 rungs, gold 5,384 and 11 dismissals; no other seed moved.
 
+
+## Verdict
+
+Playable on both companies by the guide's done-test, with three lines still off their windows. The pass built the designer's new consumption rules (additive draws, per-good spending bars, a flat Morale price and a climbing level table, D-0927 to D-0936), the value frame with a chain premium (D-0915, D-0930), the competent spine with better workers (D-0937 to D-0951), and the guide's off-budget numbers (D-0943). Against main on 6 x 120 the default company holds its rungs (20 / 34 against 22 / 34) and the thrall company gains (19 / 31 against 15 / 28, now 91% of the default's at week 120); Morale walls a little less (9% and 15%), hard sits at 64% and 57% shown, no game sticks or errs. Four fixes came out of the rounds: recipe inputs drawn at their share (E-0363's patch), servings that hold no Prestige, the habit 2-cycle guards, and sparing fighters while they are short.
+
+Still off, with the next lever: (1) the upper Morale goods are 43-44% home-made (D-0916 wants most): a markup well above 3 on tiers 3-4, then late gold; (2) weeks with thralls unhandled, 232 of 720 in the thrall company: `thrallsPerMaster` 4 -> 5, or the masters' hiring; (3) Morale-walled 9% in the default company and at the gate 20-29%, a little under their windows: `forLevel` Lv 10-14 another 10-15%, or the price 0.025 -> 0.03. No boost is bought at 100 gold; the late gold goes to gold levels and the Market.
+
+## Next
+
+1. The designer plays a NEW GAME (saves do not carry over).
+2. The three levers above, in order, on the next quick bench.
+3. For the designer (D-0934 point 6): if a Prestige point itself should cost more as Prestige grows, the lever is a falling `buildingPerW` by building tier.
