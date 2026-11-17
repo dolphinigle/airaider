@@ -185,6 +185,7 @@ const MORALE_GOODS = new Set([...NEEDS, 'Keep', 'Discipline'].flatMap(n => needI
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
 const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
+const sgnPct = (x: number): string => `${x >= 0 ? '+' : ''}${pct(x)}`; // E-0365: a signed share (a dimmed building stands under +0%)
 
 /** The goal's gap in weeks (balance.md §2): for each currency it lacks, shortfall ÷ average net income over the last 4 weeks; the largest. */
 function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
@@ -818,7 +819,7 @@ function econTable(runs: SeedRun[], weeks: number): string {
   out.push('spine reads: mean merc level, the spine there (WP), a production hand\'s work (WP; of the spine) · Effectiveness production hands / all workers stand in');
   for (const bd of bands) {
     const x = ws(bd), t = (k: keyof WeekSeen['spine']): number => x.reduce((a, w) => a + (w.spine?.[k] ?? 0), 0), lv = t('lv') / Math.max(1, x.length), sp = spineAt(lv), pw = t('pw') / Math.max(1, t('ph'));
-    out.push(`${lab(bd)} Lv ${r1(lv)} · spine ${r1(sp)} · production hand ${r1(pw)} WP (${pct(pw / sp)}) · Effectiveness +${pct(t('pe') / Math.max(1, t('ph')))} / +${pct(t('we') / Math.max(1, t('wh')))}`);
+    out.push(`${lab(bd)} Lv ${r1(lv)} · spine ${r1(sp)} · production hand ${r1(pw)} WP (${pct(pw / sp)}) · Effectiveness ${sgnPct(t('pe') / Math.max(1, t('ph')))} / ${sgnPct(t('we') / Math.max(1, t('wh')))}`);
   }
   out.push('the Market: Unknowns seen and bought (plain, premium) over all seed-weeks; weeks with a Market, with a Trader at work · deaths and injuries per 100 weeks · Morale-walled share');
   for (const bd of bands) {
