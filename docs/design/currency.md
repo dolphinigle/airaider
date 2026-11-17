@@ -94,7 +94,7 @@ Cut:
 - **X-Mythic** is the final name.
 
 ## Decided by D-0974
-- **The in-between tiers are the lower word plus "+":** Common+, Uncommon+, Rare+, Epic+, Legendary+, Mythic+ (thirteen tiers). The words are shown next to each consumable in game and translated. Colours: Claude's proposal in the artifact.
+- **The in-between tiers are the lower word plus "+":** Common+, Uncommon+, Rare+, Epic+, Legendary+, Mythic+ (thirteen tiers). **The top tier is Mythic++** (D-0975, was X-Mythic), in the inverse of Common's colour. The words are shown next to each consumable in game and translated. Colours: Claude's proposal in the artifact.
 
 ## Open (not decided)
 - Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
