@@ -20,13 +20,18 @@ E-0359 drew all 378 thralls with the D-0863/D-0864 restraint mix: about 31% none
 
 ## Decision
 
+The designer, after the t1 sample (2026-11-17), verbatim, in order: "also change  catkin man cooking to restraint heavy, clothing to just loincloth with apron, and heavy restraint with harness etc. the wolfkin one is good.", "heavy should be 20% ish.", "more restraints like stockade etc are allowed."
+
 - **Middle restraints are manacles and a collar,** both on every middle row (D-0863 had chained wrists or rope, with or without a collar).
-- **Heavy restraints are more common.** The designer gave no number. Claude's draft for the next table: lift heavy from about 13% to about 25% of rows, taking the share from light and none on the Defiant-leaning temperaments (Defiant, Menacing, Resentful, Proud) first. Tune it on samples.
-- **A gladiator's chain harness is allowed** (the designer: "harness are not fetish gear, its common on gladiators (see fire emblem games)"). It is iron links crossing the bare chest from both shoulders, meeting at a plain ring on the breastbone. It replaces the waist chain as the heavy rows' body piece. This amends D-0861's out-list, where harnesses had been named. Gags, blindfolds, leashes held by someone, spiked or glossy collars, cages and brands stay out.
-- **The test is wolfkin-man/magic (E-0359 run t1),** moved from light to the maximum: chain harness, collar, and manacles joined by a short chain. Every pose keeps both hands on the chain.
+- **Heavy restraints go on about 20% of rows** (the designer: "heavy should be 20% ish"), up from about 13%. Claude takes the extra share from light and none, on the Defiant-leaning temperaments (Defiant, Menacing, Resentful, Proud) first.
+- **A gladiator's chain harness is allowed** (the designer: "harness are not fetish gear, its common on gladiators (see fire emblem games)"). It is iron links crossing the bare chest from both shoulders, meeting at a plain ring on the breastbone. It replaces the waist chain as the heavy rows' body piece. This amends D-0861's out-list, where harnesses had been named.
+- **Bigger restraint props are allowed too,** such as a stockade (the designer: "more restraints like stockade etc are allowed"). Read as a wooden stock or yoke locking the neck and wrists, a rare heavy piece. Gags, blindfolds, leashes held by someone, spiked or glossy collars, cages and brands stay out.
+- **Tests (E-0359):**
+  - **t1, wolfkin-man/magic:** chain harness, collar, and manacles joined by a short chain. The designer: "the wolfkin one is good".
+  - **t2, catkin-man/cooking:** the same, plus chained ankle fetters, in a loincloth under a waist apron.
 
 ## Consequences
 
 - `check.py`, `spec-check.py` and `brief.md` no longer ban the word harness.
 - The next thrall table re-deals restraints by the new middle and heavy pieces and shares. The 378 images in the game keep their art until a re-run.
-- The heavy share numbers wait on the designer's read of the t1 sample.
+- A wooden stock or yoke holds both hands at the neck, so its poses need their own wording (no swinging tool). Write those rows with care.

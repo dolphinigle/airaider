@@ -17176,5 +17176,47 @@
    "total_tokens": 4387
   },
   "cost": 0.03695
+ },
+ {
+  "at": "2026-11-17T02:01:38.761Z",
+  "run": "t2",
+  "tag": "splash-catkin-man/cooking",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1122,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1122
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1561
+  },
+  "cost": 0.01878
+ },
+ {
+  "at": "2026-11-17T02:02:03.379Z",
+  "run": "t2",
+  "tag": "sheet-catkin-man/cooking",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 4052,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2196
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4430
+  },
+  "cost": 0.03717
  }
 ]
