@@ -121,6 +121,8 @@ The merged tree carries the builder's D-0939 / D-0940 (its E-0367: 3-5 rungs und
 | first 4★ prize recruit (rung 36) | weeks 106-118 on 3 of 6 | weeks 114, 119 on 2 of 6 | - | - |
 | stuck or errors | 0 | 0 | 0 | 0 |
 
+**Seed 1 x 240, the default company:** rungs 23 / 38 / 53 at weeks 60 / 120 / 240 on main, 22 / 35 / 50 here; Morale-walled 10% and 6%; the upper Morale goods 54% and 61% home-made over the game; gold held at a band's end 1.0-4.3 weeks of income on main and 0.9-2.6 here; the idle-gold metric (over 2,000 with the goal not short of gold) 56% and 83% of weeks after 120, while the gold is spent (3,143 a week against 3,007 coming in at weeks 211-240; the Market's goods 62% of it); the first 4★ prize recruit at week 112 on main and 130 here.
+
 Spine reads (default, weeks 91-120): mean merc Lv 11.2, spine 4.8 WP; a production hand works 1.9 WP (39% of the spine); Effectiveness production hands +24%, all workers +34%; the Job skill's mean star 1.5 production, 1.9 all workers. By game, the hand's WP and the rungs go together (`wpmerc.mjs`: the best hands' seeds 4, 1 at 34-35 rungs; seed 3 at 1.8 WP on 30).
 
 Seed 2 (default) on fin3 (ec70a11cf) ended at 28 rungs with gold -200 at week 120: `fighters.ts` showed the auto-player hiring and dismissing 33 Lv 1 fighters in turn after the Inn's leans, fit fighters at 2-4 of 16-19 mercs, every card at 4% from week 104. Sparing fighters while they are short (d46e9228b) took seed 2 to 31 rungs, gold 5,384 and 11 dismissals; no other seed moved.
