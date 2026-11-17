@@ -2,11 +2,11 @@
 id: E-0359
 title: Thrall art table: 378 rows, one per race, gender and top skill (D-0861)
 date: 2026-11-16
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can the 378 thrall rows keep the merc tables' race looks, appeal and archetype mix while every restraint, collar and temperament follows D-0861 to D-0865?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-0870]             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Yes: 378 thralls drawn on Batch ($10.16; $10.81 all runs), 0 failed, all cut and keyed into the game; no per-image check, re-rolls on the designer's picks # one line, filled in when done: the answer
+decisions: [D-0870, D-0905, D-0907, D-0908, D-0909, D-0910, D-0911]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -22,11 +22,19 @@ D-0861 to D-0865 set the thrall look on 23 samples (E-0358); the game needs one 
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+- **Tables:** 18 tables, 378 rows, all pass `check.py` (dealt bundles, wording, no merc copy).
+- **Specs:** 378 specs, 0 `spec-check.py` errors. The pose writers got the E-0354 image-check lessons (`pose-brief.md`).
+- **Samples (s1):** 8 direct samples, about $0.43. The designer judged them "acceptable".
+- **Defiant redraws:** two rounds, s2 (struggle against a wall chain, D-0908) and s3 (angry while restrained, D-0909), about $0.11 each. The designer rejected both ("doesnt work"), and the poses went back to the originals (D-0910).
+- **Full run:** 378 splashes and 378 sheets on the Batch API, 0 failed, $10.16 (about 30 min for splashes, 50 min for sheets).
+- **All runs:** $10.81 in total (`cost.json`).
+- **Cut into the game:** all 378 cut with `EXP=E-0359 PREFIX=thrall- python3 scripts/cut-unit-v3.py full` (from v5/), 19 frames each, 7,182 files. They are keyed `<race>-<gender>/thrall-<skill>` in `v5/src/web/unit-art.json`.
+- **Engine:** `artKey` gives a captive or thrall its thrall key. A held unit keeps the art it was made with when it is freed or converted (D-0911).
+- **No per-image check,** per the designer. The gallery (`page-gallery.py`, published as "Thrall Art Full Set") is where the designer picks re-rolls.
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Yes. The dealt-field tables plus pose writers carrying the merc image lessons drew all 378 thralls in one Batch pass for about $10.8, and every one is wired into the game. Thralls skip the per-image check (rarely seen), so any defects wait on the designer's picks. Defiant poses stay on the originals (D-0910).
 
 ## Next
 

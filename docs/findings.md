@@ -237,6 +237,7 @@ Rules:
 - **Rank a choice by the hands the wanted Jobs leave free, not the best hand on the base.** The forge ordered the Type of a crafter held on a Prestige Job and the Forger worked at skill 0 (met 24%); ranking by free hands and exempting the one-week Forger place from the sole-hand keep met 74%. Same class: the pens counted every Intimidation hand and upgraded thralls no master took (E-0357)
 - **One tile per recipe makes recipe choice visible and lets a gathered source pay its tier frame.** With the work per recipe (frame less its own inputs), the Hunter's Lodge's meat costs 4 WP a unit against the Pasture's 3 or 2 with feed, with no per-building number (E-0361)
 - **Blood magic drew past moderation once the spec dropped every cut: glowing crimson light or needles off an open palm, the knife held away from the body, no lancet, wound, bandage or blood from the skin.** Both blood mages' sheets had been blocked three times (self-harm, violence); reworded, both splashes and sheets drew on the first call (E-0354)
+- **A full unit-art set goes straight to Batch once the spec writers carry the last run's image-check lessons.** The 378 thralls drew with 0 failed batch lines for $10.16, using dealt-field tables, 8 direct samples and the E-0354 lessons in the pose brief (E-0359)
 
 ## Doesn't work
 
@@ -340,6 +341,7 @@ Rules:
 - **A hard manpower limit of 6 + 0.5 a rung freezes the opening: 6 mercs for a median 13 weeks from week 3, and a seed slow to its second rung cannot add the hand that would earn it (8-15 rungs by week 60 on 3 of 12 seeds); at 8 + 0.4 rooms wall the opening instead and the limit binds from about week 20** (E-0355)
 - **A template line naming the facial hair or the shorts does not hold them in the sprite hurt box; the pose words decide.** After the shared sprite prompt named each man's jaw and facial hair for every box, 6 of 30 childlike re-rolls still dropped the moustache or drew a boy's wince where the hurt line asked for a yelp, a squeezed-eye wince or gritted teeth; 'shorts reaching to mid-thigh' under an open, sheer or slit skirt still drew briefs on 5 of about 25. Write the face and the cover into the pose line itself (a grimace under his moustache, eyes open) and prefer closed skirts, leggings or trousers to shorts under open ones (E-0354)
 - **Opus image checkers over-flag clean-shaven or youthful adult men as childlike.** 6 of 17 E-0354 redo1 still-redos were adult faces by the designer's eye ('definitely adult looking not shotas'); the check bar is now a child read, not a youthful one (E-0354)
+- **Struggle and angry-restrained poses for Defiant thralls did not draw well.** A wall chain pulled taut and an angry face in restraints were each tried once; the designer rejected both, and the poses went back to the originals (D-0910) (E-0359)
 ## Open
 
 - **Does a party coin autobattle make quests more fun?** Proxies say it beats plain coin tests: setup choices swing fights 0-95%, the best order changes by foe, close wins happen (E-0003). But nobody has played one as a player; win rates are not fun. Needs a playable, displayed fight the designer judges. (E-0001, E-0002, E-0003, D-0004)
