@@ -1,5 +1,5 @@
 ---
-id: E-0365
+id: E-0368
 title: Whole-game balance pass on the spine: own-budget items (D-0927), value frame, home goods, hard 3.0, win-over, late gold
 date: 2026-11-17
 status: running           # planned | running | done | abandoned
@@ -22,7 +22,7 @@ What would change our minds: a step that costs the ladder (rungs at 120 down by 
 
 Worktree `/home/irvan/airaider-bal3`, branch `code/balance-2026-11-17b` from main 31817ee21. AI off, no OpenAI key. Every bench runs on a frozen copy (`snap.sh`) under the heavy lock, `--jobs 3`.
 
-- `paper-x.ts` (output `paper-out.md`): every paper table, from P and the data: X per tier and the full baskets, Morale per WP by step, max spending per good, the chain premium and every recipe against its good's value, Morale by level (with the wage, against the spine), Prestige by rung. `cd v5 && npx tsx ../experiments/E-0365-*/paper-x.ts`.
+- `paper-x.ts` (output `paper-out.md`): every paper table, from P and the data: X per tier and the full baskets, Morale per WP by step, max spending per good, the chain premium and every recipe against its good's value, Morale by level (with the wage, against the spine), Prestige by rung. `cd v5 && npx tsx ../experiments/E-0368-*/paper-x.ts`.
 - `sum.mjs` (one line per game and the medians: rungs, walled, Morale, hard's odds, gold, deaths, thralls and masters, home share), `wpmerc.mjs` (per game, a production hand's work and Effectiveness against the Morale and rungs reached: the D-0936 check).
 - The bench now prints the guide's spine reads (a production hand's work against the spine at the mean level, the Effectiveness production hands and all workers stand in, their Job skill's star).
 - `v5/test/gui/levels.mjs`: the Needs screen's spending bars on port 5199, AI off.

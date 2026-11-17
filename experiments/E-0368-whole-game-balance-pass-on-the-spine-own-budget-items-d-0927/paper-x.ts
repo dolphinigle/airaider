@@ -1,5 +1,5 @@
-// E-0365 (D-0927 to D-0933): the paper tables before any bench, from P and the ported data (no game played).
-//   cd v5 && npx tsx ../experiments/E-0365-*/paper-x.ts [x1,x2,x3,x4 ...]   (candidates beside the X in P)
+// E-0368 (D-0927 to D-0933): the paper tables before any bench, from P and the ported data (no game played).
+//   cd v5 && npx tsx ../experiments/E-0368-*/paper-x.ts [x1,x2,x3,x4 ...]   (candidates beside the X in P)
 // 1. X per tier: a merc's basket with every need to tier T on, points, the step cost of a point, the share of the anchor level's spine,
 //    a thrall's dreads; the split basket's numbers (main) beside it.
 // 2. Morale per WP by step (D-0932): a good at its own tier, then each step up its spending bar.
@@ -69,7 +69,7 @@ for (const g of goods) {
 }
 console.log(`\nRecipes dearer than their good: ${over}.`);
 
-// D-0937, D-0951 (E-0365): the competent spine: the Job skill's star rises as the player finds better workers (2★ to Lv 9, 3★ Lv 10-14,
+// D-0937, D-0951 (E-0368): the competent spine: the Job skill's star rises as the player finds better workers (2★ to Lv 9, 3★ Lv 10-14,
 // 3.5★ from Lv 15 for most workers; a key Job's 4★ beside it), each grown by home work from Lv 1 (E-0364's model, engine XP rules); the 2★ worker never replaced is the floor
 const starCap = (star: number): number => (star >= 5 ? P.roster.maxLevel : Math.max(P.roster.starCap.floor, Math.round(P.roster.starCap.perStar * star + P.roster.starCap.plus)));
 const rate = (star: number, lv: number): number => { const past = lv - starCap(star); return past >= 0 ? P.roster.pastCapXp[Math.min(past, P.roster.pastCapXp.length - 1)]! : 1; };

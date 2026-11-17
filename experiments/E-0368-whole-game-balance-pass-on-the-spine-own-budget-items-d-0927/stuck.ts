@@ -1,5 +1,5 @@
-// E-0365: why a bench game stops ("did not end after N picks"): plays a seed with the auto-player and, from week `from`, prints the
-// picks of the stuck week (the first 60 and a sample of the loop).  cd v5 && npx tsx ../experiments/E-0365-*/stuck.ts --seed 1 --from 96 [--set k=v,...]
+// E-0368: why a bench game stops ("did not end after N picks"): plays a seed with the auto-player and, from week `from`, prints the
+// picks of the stuck week (the first 60 and a sample of the loop).  cd v5 && npx tsx ../experiments/E-0368-*/stuck.ts --seed 1 --from 96 [--set k=v,...]
 import { P } from '../../v5/src/engine/params';
 import { choices, newGame, step } from '../../v5/src/engine/index';
 import { applySets } from '../../v5/src/cli/bench';

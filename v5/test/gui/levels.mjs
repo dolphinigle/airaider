@@ -1,4 +1,4 @@
-// GUI check (E-0365, D-0931): a good's spending level on the Needs screen: − and + beside a bar of steps. Loads a CLI save (any
+// GUI check (E-0368, D-0931): a good's spending level on the Needs screen: − and + beside a bar of steps. Loads a CLI save (any
 // auto-played week with a need's portions node bought), opens the Food tab, screenshots the drawer, presses + on the first open bar.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/levels.mjs --save <cli save.json> [--out <dir>] [--need Food]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a missing bar.

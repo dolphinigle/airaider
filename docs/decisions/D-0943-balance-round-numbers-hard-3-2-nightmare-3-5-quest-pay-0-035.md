@@ -6,13 +6,13 @@ date: 2026-11-17
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: [E-0365]
+evidence: [E-0368]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
 ## Context
 
-The guide's off-budget places (balance.md section 5) and D-0916 / D-0917, judged on E-0365's 6 x 120 rounds after the Morale and value changes (D-0934, D-0935). Numbers and habits are the balancer's (D-0645, D-0915).
+The guide's off-budget places (balance.md section 5) and D-0916 / D-0917, judged on E-0368's 6 x 120 rounds after the Morale and value changes (D-0934, D-0935). Numbers and habits are the balancer's (D-0645, D-0915).
 
 ## Decision
 
@@ -24,8 +24,8 @@ Each number carries its reason in `v5/src/engine/params.ts`:
 4. **Gold sinks: a boost's first copy 400 -> 100 gold, a gold level's 120 -> 60** (off-budget 4: they paid back in 193-390 and 58-117 weeks; no boost was bought in a 240-week bench).
 5. **The building relic +1% -> +3% a slot-score point, cap +15%** (off-budget 5: it added 0-1% in play).
 6. **`forLevel` Lv 10-17 about 15% higher** (16 / 23 / 31 / 40 / 50 / 63 / 78 / 97): at the gate 21-24% and Morale-walled 9% sat under their windows (D-0934's table otherwise).
-7. **Habits:** the thrall company counts at most one Thrall master past those at work before it breaks another thrall (main: 285 of 720 weeks with thralls unhandled); a forge Type is changed once and a make-until target twice a plan week (a 2-cycle between them and the staffing stuck x5's seed 1 at week 96).
+7. **Habits:** the thrall company counts at most one Thrall master past those at work before it breaks another thrall (main: 285 of 720 weeks with thralls unhandled); a forge's ordered Type changes only for a Forger a level better, and a make-until target is lowered only by more than 5 units (a 2-cycle between them and the staffing stuck x5's seed 1 at week 96 for 5,000 picks).
 
 ## Consequences
 
-- The confirm bench (E-0365) reads each line against main 31817ee21.
+- The confirm bench (E-0368) reads each line against main 31817ee21.

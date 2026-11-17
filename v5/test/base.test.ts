@@ -314,7 +314,7 @@ describe('work and production (B9–B14, B28)', () => {
     week(s);
     const made = s.base.flows.linen!.made;
     expect(made).toBeGreaterThan(0);
-    expect(s.base.flows.flax!.used).toBeCloseTo(made * inputShare('linen', ['flax'])); // D-0915 (E-0365): an input at the recipe's share
+    expect(s.base.flows.flax!.used).toBeCloseTo(made * inputShare('linen', ['flax'])); // D-0915 (E-0368): an input at the recipe's share
   });
   it('B13: a raw gatherable\'s yield upgrade of tier 2 or above costs some of that good; a workshop recipe and a tier-1 good do not (D-0644)', () => {
     const grain = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:grain')!, 0);
@@ -541,7 +541,7 @@ describe('Morale and Terror (B21–B26)', () => {
   it('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
     expect(moraleLevelFor(0)).toBe(2);
     expect(moraleLevelFor(-2)).toBe(1);
-    expect(moraleLevelFor(7.6)).toBe(9); // D-0936 (E-0365): the climbing requirement
+    expect(moraleLevelFor(7.6)).toBe(9); // D-0936 (E-0368): the climbing requirement
     expect(moraleLevelFor(49.9)).toBe(13);
     expect(moraleLevelFor(219)).toBe(19);
     expect(moraleLevelFor(220)).toBe(20);
@@ -1001,7 +1001,7 @@ describe('goods (B19, B20, B31)', () => {
 });
 
 describe('D-0800: one value for every price, the cheapest recipe, toggles charged on the work used', () => {
-  // E-0365 (D-0915, D-0930): a recipe's cost at value prices (its inputs at inputShare plus its own work); the dearest recipe of a good
+  // E-0368 (D-0915, D-0930): a recipe's cost at value prices (its inputs at inputShare plus its own work); the dearest recipe of a good
   const recipeAt = (g: string, r: string[], v: (x: string) => number): number => r.reduce((a, x) => a + v(x), 0) * inputShare(g, r) + unitWork(g, r);
   const dearest = (g: string): number => Math.max(...GOODS[g]!.sources.flatMap(src => (src.recipes.length ? src.recipes : [[]]).map(r => recipeAt(g, r, goodValue))));
   it('D-0915, D-0930: every recipe costs its good\'s frame at frame prices, and no recipe costs more than its good at value prices', () => {

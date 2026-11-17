@@ -51,7 +51,7 @@ export const HABITS = {
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
   traderTicketSlot: 40,   // E-0353: the Trader's place ranks here while a ticket would have a place and gold (above a hand that would idle at 35)
   premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
-  levelWeeks: 6,           // D-0931 (E-0365): a good's spending level goes up a step while Morale walls a unit and the stock holds this many weeks of the raised draw; down when under levelLow weeks
+  levelWeeks: 6,           // D-0931 (E-0368): a good's spending level goes up a step while Morale walls a unit and the stock holds this many weeks of the raised draw; down when under levelLow weeks
   levelLow: 2,
   liftWant: 70,            // D-0929: a portions node while a unit is Morale-walled (else 25)
   urgentWeeks: 2,         // a maker of the goal's goods keeps making a used good only while it has under this many weeks of use
@@ -60,7 +60,7 @@ export const HABITS = {
   minScore: 20,           // a purchase scored below this is never wanted
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
-  jobStarBonus: 2,        // E-0365 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
+  jobStarBonus: 2,        // E-0368 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
@@ -104,8 +104,8 @@ export const HABITS = {
   unmadeWeeks: 8,         // ... a material nobody makes yet reckoned this many weeks off
   questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
-  targetLowerGap: 5,      // E-0365: ... and by more than this many units (a small target flipped with the goal)
-  forgeTypeMargin: 1,     // E-0365: a forge's ordered Type changes only for a Forger this many levels better
+  targetLowerGap: 5,      // E-0368: ... and by more than this many units (a small target flipped with the goal)
+  forgeTypeMargin: 1,     // E-0368: a forge's ordered Type changes only for a Forger this many levels better
   brokerSlot: 58,         // the Contracts Office's Broker (he raises the pay, D-0508) ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
   loanSlot: 50,           // B2 (E-0111): a Merc loan takes a hand whose wanted slot ranks under this (staffing counts such a hand as spare)
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
@@ -471,7 +471,7 @@ function fighterShort(s: GameState): boolean {
   return fit < squadSize(s) + 1;
 }
 
-/** E-0365 (D-0937): the stars a recruit brings above the best holder of each built building's worker Job skill, summed over the skills. */
+/** E-0368 (D-0937): the stars a recruit brings above the best holder of each built building's worker Job skill, summed over the skills. */
 function jobUpgrade(s: GameState, m: Merc): number {
   const seen = new Set<string>(), units = allUnits(s);
   let n = 0;
@@ -1258,7 +1258,7 @@ function thrallHandled(s: GameState): boolean {
   const can = tj ? s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && canWork(m, tj)) : [];
   const on = can.filter(m => jobs.want.get(m.id) === key).length, rank = (m: Merc): number => jobs.prio.get(m.id) ?? 0;
   const more = can.filter(m => jobs.want.get(m.id) !== key && rank(m) <= masterRank()).length;
-  // E-0365: at most one master past those on the place now (counting every ranked hand let the thrall company break an 11th thrall on 2
+  // E-0368: at most one master past those on the place now (counting every ranked hand let the thrall company break an 11th thrall on 2
   // masters: weeks with thralls unhandled 285 of 720 on main, the guide's "8 to 10 thralls on one master")
   const masters = on + Math.min(1, more + (!on && can.some(m => rank(m) > masterRank() && rank(m) <= HABITS.masterSlot) ? 1 : 0));
   // E-0355: and only while the Thrall master places can take them (each handles thrallsPerMaster); before the Torture Chamber stands, one
@@ -1405,7 +1405,7 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
 }
 
 /**
- * D-0931 (E-0365): a sensible player raises a good's spending level one step while some of the units it feeds are Morale-walled
+ * D-0931 (E-0368): a sensible player raises a good's spending level one step while some of the units it feeds are Morale-walled
  * (XP full, Morale short) and the stock (plus last week's making) covers HABITS.levelWeeks of the raised draw, and lowers it again
  * when the stock falls under HABITS.levelLow weeks of the current draw.
  */
@@ -1642,7 +1642,7 @@ function targetsAct(s: GameState): Act | null {
     for (const g of unlockedGoods(s, b)) { // a dimmed tier's goods can't take a target
       const cur = b.targets?.[g], n = enoughOf(s, g);
       // re-set when it should make more, or when the target is well above what is enough (a goal bought, use fallen)
-      // E-0365: lowered only by more than targetLowerGap units too (x5 seed 1 week 96: iron ore 1 <-> 4 with the goal, for 5,000 picks)
+      // E-0368: lowered only by more than targetLowerGap units too (x5 seed 1 week 96: iron ore 1 <-> 4 with the goal, for 5,000 picks)
       if (cur == null || n > cur || (n < HABITS.targetSlack * cur && cur - n > HABITS.targetLowerGap)) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };
     }
   }
@@ -1725,7 +1725,7 @@ function forgeAct(s: GameState): Act | null {
     return on ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
   }
   if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
-  // E-0365: the Type a Forger is ordered for changes only for a Forger a level better (the type and the staffing read each other: x5 seed 1
+  // E-0368: the Type a Forger is ordered for changes only for a Forger a level better (the type and the staffing read each other: x5 seed 1
   // week 96 flipped Literature <-> Tool for 5,000 picks)
   if (d.type !== type && bestForger(s, type, home).level >= bestForger(s, d.type as RelicType, home).level + HABITS.forgeTypeMargin) return listed(s, at, { t: 'forgeDraft', ...d, type });
   if (d.skill !== skill || d.stars !== 1) return listed(s, at, { t: 'forgeDraft', ...d, skill, stars: 1 });

@@ -72,7 +72,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
 });
 
 describe('D-0426 item 4: the Prestige carrot ladder', () => {
-  it('rung timing keeps the 33 + 10k + 0.7k² (+16 from rung 1) curve (D-0936, E-0365: was 11k + 0.5k²; E-0260: rung 0 at 33)', () => {
+  it('rung timing keeps the 33 + 10k + 0.7k² (+16 from rung 1) curve (D-0936, E-0368: was 11k + 0.5k²; E-0260: rung 0 at 33)', () => {
     expect(rungAt(0)).toBe(33);
     for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(33 + 10 * k + 0.7 * k * k + 16));
   });

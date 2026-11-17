@@ -107,7 +107,7 @@ row('BUDGET', ...E_TIER.slice(1).map(x => `+${pct(x)}`));
 console.log('\n## 3. Consumption: X per tier (D-0921 point 1) as a share of the spine\n');
 head('tier', 'X: one item alone in its need, merc (WP a week)', 'share of a tier-N merc\'s spine (its middle level)', 'X thrall (a dread item alone)', 'every need to this tier, a merc (WP a week)', 'Morale points it gives', 'Morale the anchor level needs', 'share of the anchor level\'s spine', 'both dreads to this tier, a thrall (WP)', 'share of the same spine');
 const basket = (need: string, t: number): { wp: number; pts: number } => {
-  // D-0927 (E-0365): each item draws its own tier's X (a thrall's dread item alike); Terror points keep dreadFactor
+  // D-0927 (E-0368): each item draws its own tier's X (a thrall's dread item alike); Terror points keep dreadFactor
   const its = needItems(need).filter(i => i.tier <= t), goods = its.filter(i => i.goods.length), f = isDread(need) ? P.morale.dreadFactor : 1;
   const wp = goods.reduce((a, i) => a + itemDrawShare(i.goods[0]!, i.tier) * goodValue(i.goods[0]!), 0);
   return { wp, pts: its.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f, 0) };

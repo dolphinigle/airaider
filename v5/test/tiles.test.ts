@@ -55,7 +55,7 @@ describe('D-0549: the tile plan', () => {
     b.tiles = ['gruel/grain+water', 'bread', 'juice'];
     s.stock.fruit = 5; s.stock.salt = 5; // D-0877: bread is grain + salt
     const p = planTiles(s, b, { goods: b.tiles, workers: W(3), eff: 1 });
-    const g = p.tiles[0]!, y = tileYield('gruel', 1), sh = inputShare('gruel', ['grain', 'water']); // D-0915 (E-0365): a gruel draws sh of each input
+    const g = p.tiles[0]!, y = tileYield('gruel', 1), sh = inputShare('gruel', ['grain', 'water']); // D-0915 (E-0368): a gruel draws sh of each input
     expect(sh).toBeLessThan(1);
     expect(g.state).toBe('part'); expect(g.needs).toEqual(['grain']);
     expect(g.share).toBeCloseTo(0.3 / sh / y); expect(g.units).toBeCloseTo(0.3 / sh);

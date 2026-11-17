@@ -327,7 +327,7 @@ describe('D-0451: the Medicine shortage', () => {
 describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens, the text header)', () => {
   it('every good in stock with this week\'s forecast, the weeks it lasts, low when it runs out within P.food.lowWeeks; the groups sum their goods', () => {
     const s = newGame({ seed: 1 });
-    const left = 1.5 * s.roster.mercs.length * itemDrawShare('water', 1); // E-0365: a week and a half of the starters' Drink ration (D-0927's X)
+    const left = 1.5 * s.roster.mercs.length * itemDrawShare('water', 1); // E-0368: a week and a half of the starters' Drink ration (D-0927's X)
     s.stock.water = left;
     const e = previewWeek(s), v = stockView(s, e);
     for (const g of Object.keys(s.stock).filter(g => s.stock[g]! > 0.05)) expect(v.goods.some(x => x.good === g), g).toBe(true);

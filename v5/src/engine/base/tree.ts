@@ -62,7 +62,7 @@ export function goodValue(good: string): number {
 
 let DEPTH: Map<string, number> | undefined;
 /**
- * D-0930 (E-0365): a good's chain depth, the processing steps in its longest way to be made: 0 for a good gathered from nothing,
+ * D-0930 (E-0368): a good's chain depth, the processing steps in its longest way to be made: 0 for a good gathered from nothing,
  * else 1 + its deepest input (over every source's recipes; the longest, so no recipe's inputs ever carry more premium than its good,
  * D-0915). A recipe cycle counts its back edge as 0.
  */

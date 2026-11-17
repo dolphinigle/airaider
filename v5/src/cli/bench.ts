@@ -113,7 +113,7 @@ interface WeekSeen {
   decayWp: number;
   vaults: number;
   injuries: number;        // injuries taken this week (a heal short of its fee is none)
-  // E-0365 (balance.md s5 "Reading the bench by the spine"): production hands (worker places in production buildings), their work and the
+  // E-0368 (balance.md s5 "Reading the bench by the spine"): production hands (worker places in production buildings), their work and the
   // Effectiveness they stand in (summed over hands, building eff - 1), every worker's Effectiveness the same way, and the mean merc level
   spine: { ph: number; pw: number; pe: number; wh: number; we: number; lv: number; ps: number; ws: number }; // ps, ws: the Job skill's star summed (production hands, all workers; D-0937)
 }
@@ -185,7 +185,7 @@ const MORALE_GOODS = new Set([...NEEDS, 'Keep', 'Discipline'].flatMap(n => needI
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
 const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
-const sgnPct = (x: number): string => `${x >= 0 ? '+' : ''}${pct(x)}`; // E-0365: a signed share (a dimmed building stands under +0%)
+const sgnPct = (x: number): string => `${x >= 0 ? '+' : ''}${pct(x)}`; // E-0368: a signed share (a dimmed building stands under +0%)
 
 /** The goal's gap in weeks (balance.md §2): for each currency it lacks, shortfall ÷ average net income over the last 4 weeks; the largest. */
 function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
@@ -739,7 +739,7 @@ function dumpRuns(runs: SeedRun[], file: string): void {
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
-      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, hm: Math.round(w.homeMorale * 100) / 100, bm: Math.round(w.boughtMorale * 100) / 100, /* E-0357, E-0363 */ va: w.vaults, inj: w.injuries, sr: w.spine, /* E-0365 */
+      sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, hm: Math.round(w.homeMorale * 100) / 100, bm: Math.round(w.boughtMorale * 100) / 100, /* E-0357, E-0363 */ va: w.vaults, inj: w.injuries, sr: w.spine, /* E-0368 */
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, mp: [w.man.used, w.man.limit, +w.man.full, +w.man.blocked, w.man.thralls, w.man.masters], /* E-0355 */ gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
   }))));
 }
@@ -815,7 +815,7 @@ function econTable(runs: SeedRun[], weeks: number): string {
     const raw = x.reduce((a, w) => a + w.rawWp, 0), un = x.reduce((a, w) => a + w.unusedWp, 0), gu = x.reduce((a, w) => a + w.gateUnused, 0);
     out.push(`${lab(bd)} ${ROLES.map(k => { const nn = Math.max(1, sum(k, 2)); return `${k} ${r1(sum(k, 0) / nn)} WP ${Math.round(sum(k, 1) / nn)} pts ${Math.round(sum(k, 3) / nn)} g (${pct(sum(k, 2) / Math.max(1, mercs))})`; }).join(' · ')} · top worker ${r1(tw)} WP ${Math.round(tg)} g (net of T4 basket ${r1(tw - tg / P.base.wpToGold - t4)}) · unused ${pct(un / Math.max(1e-9, raw))} (gate ${pct(gu / Math.max(1e-9, raw))})`);
   }
-  // E-0365: the guide's two spine reads (balance.md s5): a production hand's work against the spine at the mean merc level, and the
+  // E-0368: the guide's two spine reads (balance.md s5): a production hand's work against the spine at the mean merc level, and the
   // Effectiveness production hands and all workers stand in (the spine holds +10 / +25 / +40 / +50% by level band)
   out.push('spine reads: mean merc level, the spine there (WP), a production hand\'s work (WP; of the spine) · Effectiveness production hands / all workers stand in · their Job skill\'s star (D-0937)');
   for (const bd of bands) {

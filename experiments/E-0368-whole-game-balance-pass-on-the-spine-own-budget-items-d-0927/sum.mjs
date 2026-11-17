@@ -1,4 +1,4 @@
-// E-0365 (copied from E-0363, mean rungs added): one line per game from a bench run's dump and text (raw/<label>-<seeds>-<weeks>.json / .txt):
+// E-0368 (copied from E-0363, mean rungs added): one line per game from a bench run's dump and text (raw/<label>-<seeds>-<weeks>.json / .txt):
 //   rungs at 60 / 120 / 240, Morale-walled (all mercs, fighters) from the text, mean Morale at 60 / 120, hard's shown odds wk 41-60,
 //   gold at 60 / 120, deaths, thralls/masters at 60 / 120, weeks with thralls unhandled (thralls > masters x 4), goods decayed over
 //   goods made (wk 1-60, 61-120), home WP made wk 1-60, ration weeks out (wood, linen) from the text, quests won.

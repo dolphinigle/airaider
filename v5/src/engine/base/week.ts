@@ -122,7 +122,7 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
       for (const x of r.needs ?? []) flowLine(s, x, 0, b.name, `used to make ${r.good}`, `${r.good} not made: not enough ${(r.needs ?? []).join(' or ')}`);
     }
     if (r.units <= EPS) continue;
-    const used = r.units * inputShare(r.good, r.recipe); // D-0915 (E-0365): each input at the recipe's share, as the plan counted it
+    const used = r.units * inputShare(r.good, r.recipe); // D-0915 (E-0368): each input at the recipe's share, as the plan counted it
     for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - used; flow(s, x, 'drawn', used); flowLine(s, x, -used, b.name, `used to make ${r.good}`); }
     s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
     flow(s, r.good, 'made', r.units);

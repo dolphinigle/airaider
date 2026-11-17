@@ -1,5 +1,5 @@
-// E-0365 (the designer: a 4★ recruit ticket on the ladder): the first rung whose prize is a 4★ recruit, and the week each game paid it
-// (rungsPaid counts rungs 0..k, so rung k is paid when the dump's r reaches k + 1).   cd v5 && npx tsx ../experiments/E-0365-*/prize4.ts raw/<label>-<n>-<w> ...
+// E-0368 (the designer: a 4★ recruit ticket on the ladder): the first rung whose prize is a 4★ recruit, and the week each game paid it
+// (rungsPaid counts rungs 0..k, so rung k is paid when the dump's r reaches k + 1).   cd v5 && npx tsx ../experiments/E-0368-*/prize4.ts raw/<label>-<n>-<w> ...
 import { readFileSync } from 'node:fs';
 import { rung } from '../../v5/src/engine/base/ladder';
 const k4 = Array.from({ length: 200 }, (_, k) => k).find(k => { const x = rung(k); return x.prize && x.kind === 'recruit' && x.star >= 4; })!;

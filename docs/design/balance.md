@@ -22,7 +22,7 @@ The WP spine works as briefed for anything a merc's own week pays for: baskets, 
 
 1. **Gold gets its own ledger** (departs from D-0922 point 1, "every budget is a share of it"). Home work makes goods and quests make gold. The only bridges are the Market (2 x) and the Supply (1.5 x), and both are small. A gold price read in merc-weeks of home work says a tier-4 step costs 33 merc-weeks, when it costs under half a week of quest gold. So this guide sets quest pay as a multiple of the spine, and every wage and gold price as a share of the squad's weekly pay. Gold is one step removed from the spine, not cut loose from it.
 2. **Prices and Effectiveness totals hang off a building's tier, not a merc's level row** (departs from D-0923, "every budget hangs off a level row"). A company pays for a building, and buildings run a tier or two ahead of the mercs (Morale buildings stand at tier 4 by week 45 to 60, when the mean merc is Lv 7 or 8). Each tier is tied to the levels it serves (its middle level is "a tier-N merc"), so the level stays the axis.
-3. **Resolved (D-0937, D-0951; D-0941, D-0942): the competent spine finds better workers.** The designer: "yes so midgame/late you need to find better workers is part of the design" and "pls rmb that 4* recruits should still feel special -- if you make them too common it defeats. i think the goal is 3-3.5 stars" ("for "most" workers"). The competent column's Job skill is 2★ to Lv 9, 3★ at Lv 10-14 and 3.5★ from Lv 15 (caps 9 / 13 / 15), a few key Jobs at 4★ (the rare 4★ recruit and about two items a run, D-0950), each grown by home work: 3.79 / 5.63 / 7.77 / 8.85 WP at Lv 9 / 14 / 18 / 20 (E-0365 `paper-x.ts`; a home-grown skill stands near three quarters of the level, so 3.5★ and 4★ read the same to Lv 20). The 2★ worker never replaced is the floor: 3.79 / 4.75 / 5.81 / 6.23. Goods for the level plus the wage take 99% of the competent Lv 20 spine and 141% of the floor's: the gap is what the climbing Morale table (D-0936) rewards. Skill Star-up stays off (D-0632). The auto-player hires a recruit for the Job stars it brings (D-0941).
+3. **Resolved (D-0937, D-0951; D-0941, D-0942): the competent spine finds better workers.** The designer: "yes so midgame/late you need to find better workers is part of the design" and "pls rmb that 4* recruits should still feel special -- if you make them too common it defeats. i think the goal is 3-3.5 stars" ("for "most" workers"). The competent column's Job skill is 2★ to Lv 9, 3★ at Lv 10-14 and 3.5★ from Lv 15 (caps 9 / 13 / 15), a few key Jobs at 4★ (the rare 4★ recruit and about two items a run, D-0950), each grown by home work: 3.79 / 5.63 / 7.77 / 8.85 WP at Lv 9 / 14 / 18 / 20 (E-0368 `paper-x.ts`; a home-grown skill stands near three quarters of the level, so 3.5★ and 4★ read the same to Lv 20). The 2★ worker never replaced is the floor: 3.79 / 4.75 / 5.81 / 6.23. Goods for the level plus the wage take 99% of the competent Lv 20 spine and 141% of the floor's: the gap is what the climbing Morale table (D-0936) rewards. Skill Star-up stays off (D-0632). The auto-player hires a recruit for the Job stars it brings (D-0941).
 4. **Tier 4 does not fit the pattern, and that may be right.** Tiers 1 to 3 cost a merc 22 / 26 / 36% of its output in goods. Tier 4 costs 56%, and with its wage a Lv 19-20 home merc costs more than it makes. Either tier 4 is a luxury that quest gold carries (then the Market's large share late is meant), or its draw comes down. The balancer can do either; which one is a design call.
 5. **Three targets are not WP budgets and should not be forced into one:** combat odds, the pacing lines (progress every week, the gap to the next goal, the Morale-walled share) and the pressure principle. They are tuned on the bench against windows (sections 4 and 6).
 
@@ -204,7 +204,7 @@ spine = W(the Job skill the level implies) x (1 + the band's expected Effectiven
 
 ### What raises WP per merc (D-0936: the way up the levels)
 
-With a flat price for Morale and Prestige and a climbing requirement, a company climbs by making more WP per merc. The levers and their size, on a worker at the spine (E-0365):
+With a flat price for Morale and Prestige and a climbing requirement, a company climbs by making more WP per merc. The levers and their size, on a worker at the spine (E-0368):
 
 | Lever | Size | Note |
 |---|---|---|
@@ -215,7 +215,7 @@ With a flat price for Morale and Prestige and a climbing requirement, a company 
 | Output toggles fed | +25% each on the work its tiles take, for input worth half of it: +12.5% net, up to 3 by tier 4 | feeding them is the chain |
 | Gold levels (non-production) and boosts (production) | +5% a level or copy | gold sinks |
 | The building relic | up to +15% | the Forge |
-| Tiles | work no tile takes is lost (13-23% of production work in E-0365's benches) | buy tiles, paint them |
+| Tiles | work no tile takes is lost (13-23% of production work in E-0368's benches) | buy tiles, paint them |
 | Chains | +10% value a processing step (D-0930): a hand's WP on a deeper good is worth more | the chain's buildings and hands |
 | Prestige held | a shortfall dims the newest upgrades | keep Prestige ahead of use |
 
@@ -239,7 +239,7 @@ The two late bands (+40%, +50%) have no played read yet. The next 240-week bench
 
 **Consumption: X per tier (D-0921 point 1; additive draws D-0927, D-0928; spending bars D-0929, D-0931; a flat price and a climbing requirement D-0936). Side: a cost, out of the spine.**
 
-Each item a unit gets draws its tier's X a week whatever else is on; a good raised on its spending bar to tier T draws X[T] and gives tier T's points. A Morale point costs the same at every tier and step: X[T] = 0.025 x T (D-0934). E-0365's `paper-x.ts` prints these tables.
+Each item a unit gets draws its tier's X a week whatever else is on; a good raised on its spending bar to tier T draws X[T] and gives tier T's points. A Morale point costs the same at every tier and step: X[T] = 0.025 x T (D-0934). E-0368's `paper-x.ts` prints these tables.
 
 | Tier | X (WP an item-week) | Every need to this tier (WP a merc-week) | Points | Share of the anchor level's spine | Main before (split basket) |
 |---|---|---|---|---|---|
@@ -252,7 +252,7 @@ Each item a unit gets draws its tier's X a week whatever else is on; a good rais
 - **The climb is in `forLevel`** (section 7's table; D-0936): Lv 9 7.6, Lv 14 45, Lv 18 120, Lv 20 220; the Lv 19 to 20 step is 120x the Lv 4 to 5 one. The goods a level needs, with the wage, take 38 / 66 / 100 / 141% of the floor spine at Lv 9 / 14 / 18 / 20 and 38 / 56 / 75 / 99% of the competent one (rec. 3): a well-run base reaches Lv 20 on its own work, a sloppy one needs quest gold past Lv 17.
 - **The old budget (25 / 30 / 35 / 40% of the anchor level's spine)** does not fit a flat price under the climbing table: tiers 1 and 2 are cheaper than before and tier 4 is the luxury quest gold carries (recommendation 4, chosen); tier 3 is on.
 - **The opening's clock** (D-0452) is kept by smaller starting stocks: vegetables and water 0.25, linen 0.5.
-- **Every merc draws every item that is on, whatever its level.** E-0365's bench prints the measured basket by role.
+- **Every merc draws every item that is on, whatever its level.** E-0368's bench prints the measured basket by role.
 - **Thralls draw alike:** a dread item draws X (no double draw since D-0927); Terror counts it twice (`dreadFactor`). Both dreads to tier 1 / 2 / 3 / 4: 0.13 / 0.47 / 1.15 / 2.15 WP a thrall, 51-56% of a merc's from tier 2 (D-0299: two thirds).
 - **Prestige (D-0936):** a flat price (31 Prestige held a WP of a Prestige hand's work); the ladder 33 + 10k + 0.7k² (+16) climbs faster than before (rung 60 asks 26% more; a rung's step 27 at rung 1, 93 at rung 60).
 
@@ -518,7 +518,7 @@ All sketches; the decision named is the one each number serves. These are the en
 
 ### Mercs: XP, Morale, wages (D-0291, D-0298, D-0300)
 
-| Lv | W if the Job skill equals the level (the ceiling; section 5 has the expected skill) | Wage (gold/wk) | XP to next | Morale to reach this Lv (D-0936, E-0365: the requirement climbs) |
+| Lv | W if the Job skill equals the level (the ceiling; section 5 has the expected skill) | Wage (gold/wk) | XP to next | Morale to reach this Lv (D-0936, E-0368: the requirement climbs) |
 |---|---|---|---|---|
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |

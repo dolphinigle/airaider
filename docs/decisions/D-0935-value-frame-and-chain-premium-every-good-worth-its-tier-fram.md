@@ -6,7 +6,7 @@ date: 2026-11-17
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: [E-0365, E-0363]
+evidence: [E-0368, E-0363]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
@@ -17,7 +17,7 @@ D-0915: no recipe may cost more than its good is worth (the meal from meat cost 
 ## Decision
 
 1. **E-0363's patch is built**: a recipe's own work is its good's frame less its inputs at their frames (at least 0.5), and where the inputs would pass the frame each is drawn at `inputShare` so the recipe costs exactly the frame at frame prices.
-2. **`goodValue` = frame x (1 + `P.base.chainPremium`)^depth**, `chainPremium` 0.1, depth the processing steps of the good's longest chain (0 for a good gathered from nothing). The longest chain, so no recipe's inputs ever carry more premium than its good: every recipe costs at most its good at value prices (the dearest recipe of each of the 75 goods: none over; E-0365's paper table).
+2. **`goodValue` = frame x (1 + `P.base.chainPremium`)^depth**, `chainPremium` 0.1, depth the processing steps of the good's longest chain (0 for a good gathered from nothing). The longest chain, so no recipe's inputs ever carry more premium than its good: every recipe costs at most its good at value prices (the dearest recipe of each of the 75 goods: none over; E-0368's paper table).
 3. It is counted once: the spine and every budget read `goodValue`; draws are X ÷ value, so a deeper good is drawn in fewer units for the same WP.
 
 ## Consequences

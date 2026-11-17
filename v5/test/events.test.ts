@@ -246,7 +246,7 @@ describe('D-0406: Need Drain and Need Met Free', () => {
     expect(feed('need.drink.drain').used).toBeCloseTo(base.used); // another need: no change
   });
   it('Need Drain: a short good is shared out, so a drained week with a thin stock lowers the need\'s score', () => {
-    const thin = feed(null, 0.02), drained = feed('need.food.drain', 0.02); // E-0365: thin against the X a merc draws (D-0927)
+    const thin = feed(null, 0.02), drained = feed('need.food.drain', 0.02); // E-0368: thin against the X a merc draws (D-0927)
     expect(drained.food).toBeLessThan(thin.food);
   });
   it('Need Met Free: uses no stock, even at zero stock, and scores like a fully stocked week', () => {

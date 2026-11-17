@@ -1,4 +1,4 @@
-// E-0365 (D-0936, the designer: "optimization just means you can get more WP per merc"): per game, weeks 91-120 (or the last 30),
+// E-0368 (D-0936, the designer: "optimization just means you can get more WP per merc"): per game, weeks 91-120 (or the last 30),
 // a production hand's work and the Effectiveness its workers stand in (the bench's spine reads) against the levels reached: is the
 // top of the ladder reached by the games that make more WP per merc?   node wpmerc.mjs raw/<label>-<seeds>-<weeks> ...
 import { readFileSync } from 'node:fs';
