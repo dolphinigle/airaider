@@ -26,45 +26,62 @@ export const isDread = (need: string): boolean => need === 'Keep' || need === 'D
 /** The first-listed recipe at a good's first source; [] for a good gathered from nothing. */
 const firstRecipe = (good: string): string[] => GOODS[good]?.sources[0]?.recipes[0] ?? [];
 
-/** The frame's reading of a good's worth: its first recipe's inputs at this reading + that recipe's own work (≈ the tier frame).
- *  Only unitWork reads it, to back a recipe's own work out of the frame; every price reads goodValue (D-0800). */
-const framedValue = (good: string): number => firstRecipe(good).reduce((a, x) => a + framedValue(x), 0) + unitWork(good, firstRecipe(good));
+/** E-0363 (D-0915): a good's tier frame (P.base.goodValueWp), its value. */
+const frameOf = (good: string): number => P.base.goodValueWp[(GOODS[good]?.tier ?? 1) - 1]!;
 
 /**
  * A unit's own work in WP (D-0302: "a unit costs its own work in WP"), what a tile running `recipe` pays a unit. D-0894: the good's
- * tier frame (P.base.goodValueWp) less THAT recipe's inputs (their frame reading), at least P.base.minUnitWork; a source gathered
+ * tier frame (P.base.goodValueWp) less THAT recipe's inputs (at their frames), at least P.base.minUnitWork; a source gathered
  * from nothing (`[]`) pays the whole frame. `recipe` absent: the good's first recipe at its first source (a reading with no tile).
  */
 export function unitWork(good: string, recipe: string[] = firstRecipe(good)): number {
-  const g = GOODS[good];
-  if (!g) return 1;
-  const inputs = recipe.reduce((a, x) => a + framedValue(x), 0);
-  return Math.max(P.base.minUnitWork, P.base.goodValueWp[g.tier - 1]! - inputs);
+  if (!GOODS[good]) return 1;
+  return Math.max(P.base.minUnitWork, frameOf(good) - recipe.reduce((a, x) => a + frameOf(x), 0));
 }
 
-let VALUES: Map<string, number> | undefined, VALUES_OF: number[] = []; // the frame and minimum it was computed on (a bench --set may change them)
 /**
- * D-0302, D-0800: a good's value is the WP to make it the cheapest way: over every source's recipes (a gathered source's recipe is
- * nothing), the inputs plus that recipe's own work (D-0894), the lowest. Computed, never set, once for every good: costs relaxed to a
- * fixed point, so a recipe cycle never lowers a value (every own work is above 0). Every price in WP or gold reads it.
+ * E-0363 (D-0915): the units of EACH input a unit of `good` draws on `recipe`: 1 while the inputs and the own work fit the tier frame,
+ * less where they would pass it, so every recipe costs exactly its good's frame (inputs x share + own work). E-0362's paper table had
+ * 46 of 75 goods' values over their frames (bread 6.5 at a tier-3 frame of 4, sweets 25.5 at 8) and seven recipes dearer than their
+ * good (the meal from meat 7.5 for a 5.5 meal): with the share no recipe loses work and the frame is every good's value again.
+ */
+export function inputShare(good: string, recipe: string[] = firstRecipe(good)): number {
+  const inputs = recipe.reduce((a, x) => a + frameOf(x), 0);
+  return inputs > 0 ? Math.min(1, (frameOf(good) - unitWork(good, recipe)) / inputs) : 1;
+}
+
+/**
+ * D-0302, D-0800, E-0363 (D-0915), D-0930: a good's value in WP is its tier frame (P.base.goodValueWp 1 / 2 / 4 / 8) x (1 +
+ * P.base.chainPremium) a processing step in its longest chain (chainDepth). Every recipe makes it for its frame at frame prices (its
+ * inputs at inputShare plus its own work), so a step adds its premium of value and no recipe costs more than its good. Every price
+ * in WP or gold reads it.
  */
 export function goodValue(good: string): number {
-  const f = P.base.goodValueWp;
-  if (!VALUES || f[0] !== VALUES_OF[0] || f[1] !== VALUES_OF[1] || f[2] !== VALUES_OF[2] || f[3] !== VALUES_OF[3] || P.base.minUnitWork !== VALUES_OF[4]) {
-    VALUES_OF = [...f, P.base.minUnitWork];
-    const v = new Map<string, number>(Object.keys(GOODS).map(g => [g, Infinity]));
-    for (let changed = true; changed;) {
-      changed = false;
-      for (const [g, def] of Object.entries(GOODS)) {
-        let next = Infinity;
-        for (const src of def.sources) for (const r of src.recipes.length ? src.recipes : [[]]) next = Math.min(next, r.reduce((a, x) => a + (v.get(x) ?? Infinity), 0) + unitWork(g, r));
-        if (next < v.get(g)! - 1e-12) { v.set(g, next); changed = true; }
-      }
-    }
-    for (const [g, x] of v) if (!Number.isFinite(x)) v.set(g, framedValue(g)); // no source reaches it from nothing: the frame
-    VALUES = v;
+  return frameOf(good) * (1 + P.base.chainPremium) ** chainDepth(good);
+}
+
+let DEPTH: Map<string, number> | undefined;
+/**
+ * D-0930 (E-0368): a good's chain depth, the processing steps in its longest way to be made: 0 for a good gathered from nothing,
+ * else 1 + its deepest input (over every source's recipes; the longest, so no recipe's inputs ever carry more premium than its good,
+ * D-0915). A recipe cycle counts its back edge as 0.
+ */
+export function chainDepth(good: string): number {
+  if (!DEPTH) {
+    const d = new Map<string, number>(), on = new Set<string>();
+    const walk = (g: string): number => {
+      if (d.has(g)) return d.get(g)!;
+      if (on.has(g)) return 0;
+      on.add(g);
+      let x = 0;
+      for (const src of GOODS[g]?.sources ?? []) for (const r of src.recipes) if (r.length) x = Math.max(x, 1 + Math.max(...r.map(walk)));
+      on.delete(g); d.set(g, x);
+      return x;
+    };
+    for (const g of Object.keys(GOODS)) walk(g);
+    DEPTH = d;
   }
-  return VALUES.get(good) ?? framedValue(good);
+  return DEPTH.get(good) ?? 0;
 }
 
 /**
@@ -169,10 +186,16 @@ function buildTree(name: string): NodeDef[] {
     if (need && needItems(need).some(i => i.node === n.id)) n.item = need;
     out.push(n);
   }
+  // D-0929, D-0931: a need's (dread's) tier-N portions, clicked to unlock: its goods' spending levels go up to tier N (the Needs screen's bars)
+  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   return out;
 }
+/** D-0929, D-0931: the node that lets a need's goods be raised to tier t (2-4). */
+export const LIFT_NODE = (t: number): string => `special:portions${t}`;
+/** The portions node's name in both UIs (the wording rules name steps, never "Tier"): Second / Fine / Lavish servings for tier 2 / 3 / 4. */
+export const PORTIONS_NAME = (t: number): string => `${['Second', 'Fine', 'Lavish'][t - 2] ?? 'Lavish'} servings`;
 /** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
 export const DECAY_NODE = 'special:decay';
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
@@ -223,7 +246,9 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     default: {
       // D-0790: the decay research: each level the tier-4 other node's price × growth^level, its Prestige + level
       if (n.id === DECAY_NODE) return priced(c.other![n.tier - 1]!, n.tier, Math.pow(P.base.decaySlow.growth, copies), pr.otherNode[n.tier - 1]! + copies);
-      const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);
+      // E-0368 (D-0929, D-0931): the servings nodes cost goods and gold, no Prestige (their price is the balancer's): held Prestige on 24 such
+      // nodes dimmed a seed's other upgrades into a Prestige stall (the confirm's seed 1: 21 rungs at week 120, Prestige the wall 71% of weeks)
+      const cost = priced(c.other![n.tier - 1]!, n.tier, 1, /^special:portions\d$/.test(n.id) ? 0 : pr.otherNode[n.tier - 1]!);
       // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;

@@ -134,3 +134,13 @@ button.lv-go { cursor: pointer; }
 .lv-gbtn { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .nd-up { margin-bottom: var(--s2); }
 .pr-standing { font-weight: 700; } /* D-0629: the company's standing */
+
+/* D-0931: a good's spending level bar */
+.nd-level { display: flex; align-items: center; gap: 3px; margin: 4px 0 2px; flex-wrap: wrap; }
+.nd-lv-text { margin-left: 6px; font-size: 12px; color: var(--muted); }
+.nd-lv-btn { width: 24px; height: 24px; border-radius: 4px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font-weight: 700; cursor: pointer; }
+.nd-lv-btn:disabled { opacity: 0.35; cursor: default; }
+.nd-lv-step { min-width: 18px; height: 18px; border-radius: 3px; font-size: 11px; line-height: 18px; text-align: center; border: 1px solid var(--line); color: var(--ink); }
+.nd-lv-step.on { background: var(--morale); color: #fff; border-color: transparent; }
+.nd-lv-step.open { background: transparent; }
+.nd-lv-step.locked { opacity: 0.35; }

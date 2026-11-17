@@ -22,7 +22,7 @@ The WP spine works as briefed for anything a merc's own week pays for: baskets, 
 
 1. **Gold gets its own ledger** (departs from D-0922 point 1, "every budget is a share of it"). Home work makes goods and quests make gold. The only bridges are the Market (2 x) and the Supply (1.5 x), and both are small. A gold price read in merc-weeks of home work says a tier-4 step costs 33 merc-weeks, when it costs under half a week of quest gold. So this guide sets quest pay as a multiple of the spine, and every wage and gold price as a share of the squad's weekly pay. Gold is one step removed from the spine, not cut loose from it.
 2. **Prices and Effectiveness totals hang off a building's tier, not a merc's level row** (departs from D-0923, "every budget hangs off a level row"). A company pays for a building, and buildings run a tier or two ahead of the mercs (Morale buildings stand at tier 4 by week 45 to 60, when the mean merc is Lv 7 or 8). Each tier is tied to the levels it serves (its middle level is "a tier-N merc"), so the level stays the axis.
-3. **The spine's skill is a 2★ Job skill grown by home work, not W(level)** (a reading of D-0923 and D-0924). The old table's W by level was a ceiling: it took a Job skill equal to the merc's level, which no unit has without training. A worked 2★ skill stops near 9 or 10, so past Lv 12 a merc's home output grows only through its buildings: 4.75 WP at Lv 12, 6.23 at Lv 20, where the old column read 7.65 bare. **The question for the designer: should a veteran's Job skill keep up with its level?** If yes, the lever is skill XP for work or the star caps, and every late budget loosens.
+3. **Resolved (D-0937, D-0951; D-0941, D-0942): the competent spine finds better workers.** The designer: "yes so midgame/late you need to find better workers is part of the design" and "pls rmb that 4* recruits should still feel special -- if you make them too common it defeats. i think the goal is 3-3.5 stars" ("for "most" workers"). The competent column's Job skill is 2★ to Lv 9, 3★ at Lv 10-14 and 3.5★ from Lv 15 (caps 9 / 13 / 15), a few key Jobs at 4★ (the rare 4★ recruit and about two items a run, D-0950), each grown by home work: 3.79 / 5.63 / 7.77 / 8.85 WP at Lv 9 / 14 / 18 / 20 (E-0368 `paper-x.ts`; a home-grown skill stands near three quarters of the level, so 3.5★ and 4★ read the same to Lv 20). The 2★ worker never replaced is the floor: 3.79 / 4.75 / 5.81 / 6.23. Goods for the level plus the wage take 99% of the competent Lv 20 spine and 141% of the floor's: the gap is what the climbing Morale table (D-0936) rewards. Skill Star-up stays off (D-0632). The auto-player hires a recruit for the Job stars it brings (D-0941).
 4. **Tier 4 does not fit the pattern, and that may be right.** Tiers 1 to 3 cost a merc 22 / 26 / 36% of its output in goods. Tier 4 costs 56%, and with its wage a Lv 19-20 home merc costs more than it makes. Either tier 4 is a luxury that quest gold carries (then the Market's large share late is meant), or its draw comes down. The balancer can do either; which one is a design call.
 5. **Three targets are not WP budgets and should not be forced into one:** combat odds, the pacing lines (progress every week, the gap to the next goal, the Morale-walled share) and the pressure principle. They are tuned on the bench against windows (sections 4 and 6).
 
@@ -52,6 +52,7 @@ Smaller, for the coordinator: the bench should print two spine reads so no pass 
 10. Trust the RNG: recruits are never boosted; the junk rate rises by itself.
 11. Pen and paper first, then code.
 12. One data file; numbers settle only after tests.
+13. **Morale and Prestige have a flat price and a climbing requirement (D-0936)**, so the way up the levels is more WP per merc. The designer, 2026-11-17, verbatim: "yup. so "optimization" just means you can get more WP per merc". A well-run base (better buildings, Effectiveness, skills, tiles, longer chains) reaches the top levels; a sloppy one stalls lower; the gap comes from WP per merc, not from luck (section 5, "What raises WP per merc").
 
 **Song of Syx** (D-0397, the designer: "song of syx balance principles is the key guiding principle of our game"; the research is `experiments/E-0087-*/notes/G-balance-principles.md`). What each one means here:
 
@@ -63,6 +64,7 @@ Smaller, for the coordinator: the bench should print two spine reads so no pass 
 | A runaway income source is a bug | One avenue out-earning the rest by a growing factor is fixed at the source. |
 | Pressure scales with size | The manpower soft cap, wages and baskets that rise with level, the world level that follows the rungs. |
 | Everything owned has a recurring cost | Wages, baskets, a toggle's input, Prestige held by every research and upgrade. A thing with no upkeep is suspect. |
+| Each good a citizen uses is its own upkeep | Each item a unit gets draws its own tier's X; turning one on never lowers another (D-0927, D-0928) |
 
 **The hard rules.** These few are not the balancer's to bend. Everything else on this page is a guideline.
 
@@ -172,7 +174,7 @@ Each multiplier is counted in one place. A table below says which side it is on.
 
 spine = W(the Job skill the level implies) x (1 + the band's expected Effectiveness).
 
-| Lv | Morale needed | Tier band | Home weeks to reach | Job skill implied | W(skill) | Expected Effectiveness | **Spine (WP a week)** | Wage (gold) | Wage ÷ spine | Bench week: mean merc / top merc |
+| Lv | Morale needed (D-0936) | Tier band | Home weeks to reach | Job skill implied | W(skill) | Expected Effectiveness | **Spine (WP a week)** | Wage (gold) | Wage ÷ spine | Bench week: mean merc / top merc |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0 | 1 | 0 | 1 | 1.00 | +10% | **1.10** | 2 | 18% | 1 / 1 |
 | 2 | 0 | 1 | 2 | 2 | 1.35 | +10% | **1.49** | 3 | 20% | 5 / 5 |
@@ -180,25 +182,44 @@ spine = W(the Job skill the level implies) x (1 + the band's expected Effectiven
 | 4 | 2.5 | 1 | 8 | 3 | 1.70 | +10% | **1.87** | 5 | 27% | 15 / 10 |
 | 5 | 3 | 1 | 12 | 4 | 2.05 | +10% | **2.25** | 6 | 27% | 20 / 12 |
 | 6 | 3.5 | 1 | 18 | 5 | 2.40 | +10% | **2.64** | 7 | 27% | 27 / 15 |
-| 7 | 4 | 1 | 25 | 5 | 2.40 | +10% | **2.64** | 8 | 30% | 40 / 17 |
-| 8 | 4.5 | 1 | 34 | 6 | 2.75 | +10% | **3.03** | 10 | 33% | 60 / 20 |
-| **9** | 5 | 1 | 45 | 7 | 3.10 | +10% | **3.41** | 11 | 32% | 85 / 27 |
-| 10 | 18 | 2 | 58 | 8 | 3.45 | +25% | **4.31** | 13 | 30% | 115 / 50 |
-| 11 | 27 | 2 | 72 | 9 | 3.80 | +25% | **4.75** | 14 | 29% | 150 / 80 |
-| 12 | 35 | 2 | 88 | 9 | 3.80 | +25% | **4.75** | 16 | 34% | 165 / 90 |
-| 13 | 42 | 2 | 107 | 9 | 3.80 | +25% | **4.75** | 18 | 38% | 180 / 100 |
-| **14** | 44 | 2 | 127 | 9 | 3.80 | +25% | **4.75** | 20 | 42% | 200 / 115 |
-| 15 | 60 | 3 | 150 | 9 | 3.80 | +40% | **5.32** | 22 | 41% | 225 / 150 |
-| 16 | 73 | 3 | 175 | 9 | 3.80 | +40% | **5.32** | 24 | 45% | after 240 / 165 |
-| 17 | 87 | 3 | 202 | 10 | 4.15 | +40% | **5.81** | 26 | 45% | - / 180 |
-| **18** | 95 | 3 | 232 | 10 | 4.15 | +40% | **5.81** | 28 | 48% | - / 210 |
-| 19 | 125 | 4 | 263 | 10 | 4.15 | +50% | **6.23** | 30 | 48% | - / 240 |
-| **20** | 165 | 4 | 298 | 10 | 4.15 | +50% | **6.23** | 33 | 53% | - / - |
+| 7 | 4.1 | 1 | 25 | 5 | 2.40 | +10% | **2.64** | 8 | 30% | 40 / 17 |
+| 8 | 5.6 | 1 | 34 | 6 | 2.75 | +10% | **3.03** | 10 | 33% | 60 / 20 |
+| **9** | 7.6 | 1 | 45 | 7 | 3.10 | +10% | **3.41** | 11 | 32% | 85 / 27 |
+| 10 | 14 | 2 | 58 | 8 | 3.45 | +25% | **4.31** | 13 | 30% | 115 / 50 |
+| 11 | 20 | 2 | 72 | 9 | 3.80 | +25% | **4.75** | 14 | 29% | 150 / 80 |
+| 12 | 27 | 2 | 88 | 9 | 3.80 | +25% | **4.75** | 16 | 34% | 165 / 90 |
+| 13 | 35 | 2 | 107 | 9 | 3.80 | +25% | **4.75** | 18 | 38% | 180 / 100 |
+| **14** | 45 | 2 | 127 | 9 | 3.80 | +25% | **4.75** | 20 | 42% | 200 / 115 |
+| 15 | 58 | 3 | 150 | 9 | 3.80 | +40% | **5.32** | 22 | 41% | 225 / 150 |
+| 16 | 75 | 3 | 175 | 9 | 3.80 | +40% | **5.32** | 24 | 45% | after 240 / 165 |
+| 17 | 95 | 3 | 202 | 10 | 4.15 | +40% | **5.81** | 26 | 45% | - / 180 |
+| **18** | 120 | 3 | 232 | 10 | 4.15 | +40% | **5.81** | 28 | 48% | - / 210 |
+| 19 | 160 | 4 | 263 | 10 | 4.15 | +50% | **6.23** | 30 | 48% | - / 240 |
+| **20** | 220 | 4 | 298 | 10 | 4.15 | +50% | **6.23** | 33 | 53% | - / - |
 
 - **The tier band** is the Morale tier a level needs: every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 (D-0300; the anchors in bold). "A tier-N merc" below is the band's middle level: Lv 5 / 12 / 16 / 20, spine 2.25 / 4.75 / 5.32 / 6.23.
 - **Home weeks** is a merc that only works at home with Morale never short. A merc that quests every week levels about four times as fast (Lv 9 in 13 weeks, Lv 14 in 34), and Morale is then its gate.
 - **The bench week** is a side note for reading a bench (E-0362 and `played.ts`), not an axis: the mean merc is Lv 5 at week 20, Lv 8 at 60, Lv 10 at 115 and Lv 15 near 225.
 - **W(Lv), the old column** (1.0 at Lv 1 to 7.65 at Lv 20), is the ceiling: a merc whose Job skill equals its level. Only training or a high-star skill gets there. By star, the skill at Lv 14 / 20 is 6 / 6 at 1★, 9 / 10 at 2★, 11 / 13 at 3★ and 11 / 15 at 5★.
+
+### What raises WP per merc (D-0936: the way up the levels)
+
+With a flat price for Morale and Prestige and a climbing requirement, a company climbs by making more WP per merc. The levers and their size, on a worker at the spine (E-0368):
+
+| Lever | Size | Note |
+|---|---|---|
+| The Job skill | W = 1 + 0.35 x (skill - 1): skill 5 to 9 is +1.4 WP (+58%); a 3★ skill against a 2★ at Lv 20 (13 against 10) +1.05 WP (+25%) | keep a merc on one Job; place the high-star skills |
+| The attribute | 5% of the skill level a point over 10 | placement |
+| Worker traits | Diligent or a wanted trait +10% each (Lazy -10%) | placement |
+| Tier steps | +5% each, +15% by tier 4 | Prestige and goods |
+| Output toggles fed | +25% each on the work its tiles take, for input worth half of it: +12.5% net, up to 3 by tier 4 | feeding them is the chain |
+| Gold levels (non-production) and boosts (production) | +5% a level or copy | gold sinks |
+| The building relic | up to +15% | the Forge |
+| Tiles | work no tile takes is lost (13-23% of production work in E-0368's benches) | buy tiles, paint them |
+| Chains | +10% value a processing step (D-0930): a hand's WP on a deeper good is worth more | the chain's buildings and hands |
+| Prestige held | a shortfall dims the newest upgrades | keep Prestige ahead of use |
+
+A sloppy base loses the toggles (no inputs), the tiles (work idle), the skills (Jobs swapped) and the steps: about half its WP per merc, which E-0364 measured on the auto-player's production hands (0.5-0.65 of the spine's base).
 
 ### Reading the bench by the spine
 
@@ -216,20 +237,24 @@ The two late bands (+40%, +50%) have no played read yet. The next 240-week bench
 
 ### Budgets, each against the spine
 
-**Consumption: X per tier (D-0921 point 1). Side: a cost, out of the spine.**
+**Consumption: X per tier (D-0921 point 1; additive draws D-0927, D-0928; spending bars D-0929, D-0931; a flat price and a climbing requirement D-0936). Side: a cost, out of the spine.**
 
-| Tier | X: one item alone in its need (WP a merc-week) | Share of a tier-N merc's spine | Every need to this tier (WP a merc-week) | Budget: share of the anchor level's spine | Budget (WP) | Today's share | Gap |
-|---|---|---|---|---|---|---|---|
-| 1 | 0.150 | 6.7% | 0.75 | 25% | 0.85 | 22% | 12% under |
-| 2 | 0.225 | 4.7% | 1.26 | 30% | 1.43 | 26% | 12% under |
-| 3 | 0.525 | 9.9% | 2.09 | 35% | 2.03 | 36% | on |
-| 4 | 1.050 | 16.9% | 3.49 | 40% | 2.49 | 56% | **40% over** |
+Each item a unit gets draws its tier's X a week whatever else is on; a good raised on its spending bar to tier T draws X[T] and gives tier T's points. A Morale point costs the same at every tier and step: X[T] = 0.025 x T (D-0934). E-0368's `paper-x.ts` prints these tables.
 
-- X is `P.morale.basketQ` x `itemWp` of the tier. A good is drawn X ÷ its value: wood (1 WP) at 0.15 a week alone, a tier-2 good worth 2 WP at 0.11.
-- The budget rises five points a tier so a Morale point costs more as the base grows (D-0806, principle 5). Tiers 1 to 3 fit it. Tier 4 does not.
-- **Upkeep in full:** basket and wage together take 54-69% of a merc's spine from Lv 5 to 14, 81-84% at tier 3 and **104-109% at Lv 19-20**. A top-level home merc on a 2★ skill costs more than it makes.
-- **Every merc draws every item that is on, whatever its level.** The measured basket is 0.8 / 1.0 / 1.6 / 2.4 WP a merc in weeks 1-30 / 31-60 / 61-90 / 91-120 and 3.0-3.5 after: 35-40% of the mean merc's spine early and **56-72% from week 91**, twice the anchor-level budget.
-- **Thralls:** a dread item alone draws 2X. Both dreads to tier 1 / 2 / 3 / 4 cost 0.60 / 0.78 / 1.35 / 2.26 WP a thrall, 80 / 62 / 65 / 65% of a merc's basket (D-0299's sketch is two thirds; tier 1 is over since the five basics, D-0903).
+| Tier | X (WP an item-week) | Every need to this tier (WP a merc-week) | Points | Share of the anchor level's spine | Main before (split basket) |
+|---|---|---|---|---|---|
+| 1 | 0.025 | 0.13 | 6 | 4% | 0.75 (22%) |
+| 2 | 0.05 | 0.93 | 40 | 19% | 1.26 (26%) |
+| 3 | 0.075 | 2.13 | 91 | 37% | 2.09 (36%) |
+| 4 | 0.1 | 3.83 | 163 | 61% | 3.49 (56%) |
+
+- **At max spending** (every good of a need raised to tier 4) each good draws 0.1 WP and gives 4 points (a dread 8): equal WP and equal Morale (D-0929 point 4).
+- **The climb is in `forLevel`** (section 7's table; D-0936): Lv 9 7.6, Lv 14 45, Lv 18 120, Lv 20 220; the Lv 19 to 20 step is 120x the Lv 4 to 5 one. The goods a level needs, with the wage, take 38 / 66 / 100 / 141% of the floor spine at Lv 9 / 14 / 18 / 20 and 38 / 56 / 75 / 99% of the competent one (rec. 3): a well-run base reaches Lv 20 on its own work, a sloppy one needs quest gold past Lv 17.
+- **The old budget (25 / 30 / 35 / 40% of the anchor level's spine)** does not fit a flat price under the climbing table: tiers 1 and 2 are cheaper than before and tier 4 is the luxury quest gold carries (recommendation 4, chosen); tier 3 is on.
+- **The opening's clock** (D-0452) is kept by smaller starting stocks: vegetables and water 0.25, linen 0.5.
+- **Every merc draws every item that is on, whatever its level.** E-0368's bench prints the measured basket by role.
+- **Thralls draw alike:** a dread item draws X (no double draw since D-0927); Terror counts it twice (`dreadFactor`). Both dreads to tier 1 / 2 / 3 / 4: 0.13 / 0.47 / 1.15 / 2.15 WP a thrall, 51-56% of a merc's from tier 2 (D-0299: two thirds).
+- **Prestige (D-0936):** a flat price (31 Prestige held a WP of a Prestige hand's work); the ladder 33 + 10k + 0.7k² (+16) climbs faster than before (rung 60 asks 26% more; a rung's step 27 at rung 1, 93 at rung 60).
 
 **Production Effectiveness (D-0921 point 2). Side: the expected total is in the spine; only a building's distance from it is budgeted here.**
 
@@ -255,15 +280,15 @@ A goer's share of a 1★ quest's budget, in spines of a merc at the world level:
 
 | World Lv | Easy | Medium | Hard | Nightmare |
 |---|---|---|---|---|
-| 1 | 2.3 | 4.1 | 9.7 | 14.2 |
-| 5 | 2.6 | 5.8 | 11.4 | 16.8 |
-| 10 | 3.1 | 6.3 | 11.7 | 17.2 |
-| 14 | 4.4 | 8.7 | 15.8 | 23.2 |
-| 20 | 4.5 | 8.3 | 14.2 | 20.9 |
+| 1 | 2.3 | 4.1 | 9.5 | 14.0 |
+| 5 | 2.5 | 5.5 | 10.7 | 15.8 |
+| 10 | 2.8 | 5.7 | 10.6 | 15.5 |
+| 14 | 3.9 | 7.6 | 13.9 | 20.4 |
+| 20 | 3.9 | 7.1 | 12.1 | 17.7 |
 | **Budget** | **3** | **6** | **12** | **18** |
 
 - The budget is today's mid-game, held flat: a quest week is worth the same number of home weeks at every level.
-- Today the multiple doubles from Lv 1 to Lv 14, because the level term (x1.0 to x1.95) outruns the spine. Early pay is under the budget (medium 4.1) and late pay 40% over it (8.3-8.7).
+- E-0368 (D-0943): `budgetPerLevel` 0.05 -> 0.035: medium reads 4.1 at Lv 1 and 7.1-7.6 from Lv 14 (was 8.3-8.7), the level term x1.0 to x1.67. Against the competent spine (rec. 3) the late multiple is lower still (medium 5.0 at Lv 20).
 - A flat multiple wants `budgetPerLevel` near 0.03 (medium then reads 4.1 to 7.3). Leave it if late quests are meant to pull ahead, and then give the late gold something to buy.
 - **Hard against medium:** hard pays 1.85 times medium on the same board. At today's shown odds (66% against 89%) its expected pay is 37% higher. At the window's 56% it is 16% higher, the "a little" E-0039 asked for.
 - Measured gold a week is 1.3 / 1.9 / 2.1 / 2.7 medium quests at weeks 20 / 120 / 180 / 240: hard cards, stars and the nightmare stack on the multiple.
@@ -365,9 +390,13 @@ In order of size. The direction is what the budget suggests. The balancer decide
 
 Smaller: tiers 1 and 2 draw 12% under their budget; early quest pay is under (medium 4.1 at Lv 1); a tier-4 toggle on one worker pays back in 150 weeks; requests are 1-3% of gold; the thrall company is 5 rungs behind at week 120; tier 2's prices are cheap for their place; a thrall's tier-1 dreads cost 80% of a merc's basket.
 
+**E-0368 (2026-11-17) moved:** the draws additive with spending bars and a flat Morale price under a climbing level table (D-0934); every good worth its frame x 1.1 a processing step (D-0935); quest pay 0.035 a level, a smaller stall, boosts 100 g, gold levels 60 g, the building relic 3% a point, hard 3.2 and nightmare 3.5 (D-0943). Still off after its confirm: the upper Morale goods are 43-48% home-made (the stall's stock alone did not move it; next, a markup well above 3 on the upper tiers, then late gold); weeks with thralls unhandled (253 of 720 in the thrall company); no boost bought; late linen on one thrall seed.
+
 ## 6. Targets by system
 
 Each row: what to aim at, today's read and the first lever. Today is E-0362's confirm bench (6 x 120 and seed 1 x 240, the default company unless said). A window with a decision or an experiment beside it has been used on a bench. The others are this guide's starting points. A miss is fine when the record says why.
+
+**E-0368's confirm (6 x 120, default / thrall company; the tables below still show E-0362's reads):** rungs at 60 / 120 19 / 34 and 20 / 31; Morale-walled 8% and 15%; at the gate 20-30% and 27-49%; hard's shown odds in weeks 41-60 58% and 63%; deaths 3 and 2; gold held 1.7 weeks of income at week 120; the Market's goods 33% of gold; upper Morale goods 43% and 48% home-made; thralls unhandled 75 and 253 of 720 weeks; captives won over 4 and 0; the first 4★ prize recruit (rung 36) at weeks 114-119 on 2 of 6 default games.
 
 ### Combat odds
 
@@ -433,7 +462,7 @@ The cards are bimodal (a hard card is a sure win or out of reach more often than
 | The anchors (D-0300) | every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 | 6 / 40 / 91 / 163 points against 5 / 44 / 95 / 165 needed, service on top | `itemPoints`, `servicePerWp` |
 | Every tier is reached, in order | tier 4's goods drawn before week 120 | first drawn: T2 weeks 13-66, T3 44-83, T4 75-84 (seed 1) | the tier's purchases, not its goods |
 | A Morale point costs more at each tier (D-0806) | the step WP a point rises from tier 2 to 4 | 0.015 / 0.016 / 0.019 | `itemWp` |
-| Upkeep against output | section 5, "Consumption" | | `itemWp`, `basketQ` |
+| Upkeep against output | section 5, "Consumption" | | `itemWp` |
 | No merc leaves over Food or Drink | 0 on every seed | 0 | the ration habits first |
 | A thrall's upkeep | about two thirds of a merc's (D-0299) | 0.60 / 0.78 / 1.35 / 2.26 WP against 0.75 / 1.26 / 2.09 / 3.49 | `dreadFactor` |
 
@@ -476,8 +505,8 @@ All sketches; the decision named is the one each number serves. These are the en
 | Tunable | Value |
 |---|---|
 | **Peg** | **1 WP = 10 gold** |
-| Good value (`goodValue`, D-0302, D-0800) | the WP to make it the cheapest way: its own work + the cheapest recipe's inputs over every source (meat 1 WP hunted, boots 4, potion 15.5); every price in WP or gold reads it: the Market (2 × value), the Supply, the ladder's goods rung, item and toggle draws, build materials |
-| Tier frame T1 / T2 / T3 / T4 (`goodValueWp`) | 1 / 2 / 4 / 8 WP: sets a good's own work only (the frame − its first recipe's inputs, at least 0.5 WP: what a tile pays a unit), never a price |
+| Good value (`goodValue`, D-0915, D-0930, D-0935) | its tier frame x 1.1 a processing step in its longest chain (`P.base.chainPremium`; vegetables 1, linen 1.1, bread 4.84, sweets 10.65, medicines 11.7); every recipe costs its good's frame at frame prices (a recipe whose inputs would pass the frame draws `inputShare` of each), so no recipe costs more than its good; every price in WP or gold reads it: the Market (2 × value), the Supply, the ladder's goods rung, item and toggle draws, build materials |
+| Tier frame T1 / T2 / T3 / T4 (`goodValueWp`) | 1 / 2 / 4 / 8 WP: a good's worth before its chain premium; a recipe's own work is the frame less its inputs' frames (at least 0.5 WP) |
 | Durable goods (woodenware, pottery, glassware, iron and steel tools) | drawn at 1/4 the basket rate |
 
 ### Work output (D-0302, D-0303)
@@ -493,28 +522,28 @@ All sketches; the decision named is the one each number serves. These are the en
 
 ### Mercs: XP, Morale, wages (D-0291, D-0298, D-0300)
 
-| Lv | W if the Job skill equals the level (the ceiling; section 5 has the expected skill) | Wage (gold/wk) | XP to next | Morale to reach this Lv |
+| Lv | W if the Job skill equals the level (the ceiling; section 5 has the expected skill) | Wage (gold/wk) | XP to next | Morale to reach this Lv (D-0936, E-0368: the requirement climbs) |
 |---|---|---|---|---|
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |
-| 3 | 1.70 | 4 | 48 | 1.5 |
-| 4 | 2.05 | 5 | 68 | 2.5 |
-| 5 | 2.40 | 6 | 92 | 3 |
-| 6 | 2.75 | 7 | 120 | 3.5 |
-| 7 | 3.10 | 8 | 152 | 4 |
-| 8 | 3.45 | 10 | 188 | 4.5 |
-| **9** | 3.80 | 11 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 13 | 272 | 18 |
-| 11 | 4.50 | 14 | 320 | 27 |
-| 12 | 4.85 | 16 | 372 | 35 |
-| 13 | 5.20 | 18 | 428 | 42 |
-| **14** | 5.55 | 20 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 22 | 552 | 60 |
-| 16 | 6.25 | 24 | 620 | 73 |
-| 17 | 6.60 | 26 | 692 | 87 |
-| **18** | 6.95 | 28 | 768 | **95** (through T3 ≈ 90 + service) |
-| 19 | 7.30 | 30 | 848 | 125 |
-| **20** | 7.65 | 33 | – | **165** (through T4 ≈ 158 + service) |
+| 3 | 1.70 | 4 | 48 | 1.5 (was 1.5) |
+| 4 | 2.05 | 5 | 68 | 2.5 (was 2.5) |
+| 5 | 2.40 | 6 | 92 | 3 (was 3) |
+| 6 | 2.75 | 7 | 120 | 3.5 (was 3.5) |
+| 7 | 3.10 | 8 | 152 | 4.1 (was 4) |
+| 8 | 3.45 | 10 | 188 | 5.6 (was 4.5) |
+| **9** | 3.80 | 11 | 228 | **7.6** (was 5) |
+| 10 | 4.15 | 13 | 272 | 14 (was 18) |
+| 11 | 4.50 | 14 | 320 | 20 (was 27) |
+| 12 | 4.85 | 16 | 372 | 27 (was 35) |
+| 13 | 5.20 | 18 | 428 | 35 (was 42) |
+| **14** | 5.55 | 20 | 488 | **45** (was 44) |
+| 15 | 5.90 | 22 | 552 | 58 (was 60) |
+| 16 | 6.25 | 24 | 620 | 75 (was 73) |
+| 17 | 6.60 | 26 | 692 | 95 (was 87) |
+| **18** | 6.95 | 28 | 768 | **120** (was 95) |
+| 19 | 7.30 | 30 | 848 | 160 (was 125) |
+| **20** | 7.65 | 33 | – | **220** (was 165) |
 
 - **XP formula:** 20 + 10(L − 1) + 2(L − 1)², and every step from Lv 2 up costs 15% more (D-0711: XP ran ahead of Morale from week 21; Lv 1 to 2 stays 20); 7,251 XP from Lv 1 to 20 (was 6,308). **Merc XP a week:** home work 15 (E-0102: was 10) × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 30, was 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 30 / 45 / 68 (easy / medium / hard; E-0102 ×1.5, was 20 / 30 / 45) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
 - **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).
@@ -530,10 +559,9 @@ All sketches; the decision named is the one each number serves. These are the en
 
 | Tunable | Value |
 |---|---|
-| Basket Q (per need, per merc, per week) | **0.15 units**, split across the goods that merc gets; a short good is shared out by the part the stock covers and keeps its share (E-0043 round 8b); in Food and Drink a good with none in stock leaves the basket and its share goes to the need's other goods (D-0531) |
-| An item's draw (D-0791, D-0789, D-0806) | its basket share × **`itemWp` 1 / 1.5 / 3.5 / 7 WP** by the item's tier (D-0806, E-0353; was 1 / 2.5 / 5.5 / 14: inside the split basket a Morale point's weekly cost now rises 0.014 / 0.017 / 0.020 WP from tier 2 to 4, was 0.031 / 0.024 / 0.039; every item to tier T on, a merc draws 0.75 / 1.26 / 2.07 / 3.46 WP a week, was 0.75 / 1.85 / 3.01 / 5.68; upkeep by level monotone; the full tier-4 basket under a top home worker's work net of wage, 6.1 WP and 26 gold at weeks 211-240; the bench prints the curve) ÷ its good's value (`goodValue`, the chain cost toggles divide by): every item of a tier costs the same WP of goods for its points, a cheap good drawn in bulk (Washing 0.375 water alone in a basket, was 0.15), a dear one sparingly (Boots 0.075, was 0.15); durables at the same budget since D-0806 (`durableRate` 1; at 1/4 seven durables lowered their basket when switched on); the tier-1 ration the same (linen 0.10). The budget is the mean value of each tier's item goods, so total demand held within 4% (E-0350) |
-| Basket by need tier served (all items) | before D-0791 a unit averaged 1 / 1.75 / 2.7 / 4.3 WP at T1 / T2 / T3 / T4 (the sketch; measured on the ledger 1.08 / 2.48 / 5.35 / 13.95); since D-0791 an item's share costs exactly its tier's `itemWp` |
-| Thrall dread basket | 2Q per dread (Keep, Discipline) = 4Q, two thirds of a merc's 6Q; captives in the pens draw none (D-0428) |
+| An item's draw (D-0927, D-0928, D-0934) | **X = `itemWp` 0.019 / 0.042 / 0.069 / 0.101 WP a week** by the tier it draws at (its own, or the tier its spending bar is raised to, D-0931), whatever else is on, in units X ÷ its good's value (`goodValue`, D-0791). `basketQ` and the split basket (D-0302, D-0830) are gone. A short good is shared out by the part the stock covers (E-0043 round 8b); a Food or Drink good with none in stock is skipped (D-0531) |
+| Spending levels (D-0929, D-0931) | each need's (dread's) Tier 2 / 3 / 4 portions node lets its goods' bars rise to that tier; a good at tier T draws X[T] and gives T points (a dread 2T) |
+| Thrall dread items | each draws X like a merc's item (D-0927); about 55% of a merc's draw from tier 2; captives in the pens draw none (D-0428) |
 | Terror | each served dread item gives 2 × its tier; Discipline adds the Thrall masters' service, the whole score x the handled share min(1, masters x 4 / thralls) (D-0812 point 3, D-0816); Keep adds the Yard's effectiveness |
 | Terror needed per level | the Morale column above |
 

@@ -151,8 +151,8 @@ describe('params follow docs/design/balance.md', () => {
   });
   it('quest budgets per goer at 1★ match the table', () => {
     expect(questBudget(1, 'easy', 1, 1)).toBe(25);
-    expect(questBudget(1, 'medium', 9, 1)).toBe(239); // BT-003 (E-0101): medium 4.5 (213 at 4)
-    expect(questBudget(1, 'hard', 20, 1)).toBe(863); // E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5
+    expect(questBudget(1, 'medium', 9, 1)).toBe(219); // BT-003 (E-0101): medium 4.5 (213 at 4); E-0368: budgetPerLevel 0.035 (239 at 0.05)
+    expect(questBudget(1, 'hard', 20, 1)).toBe(737); // E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5; E-0368: 0.035 a level (863 at 0.05)
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat

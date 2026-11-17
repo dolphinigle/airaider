@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
@@ -124,7 +124,7 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   let all = 0;
   for (const k of new Set(keys)) {
     const rc = tileRecipe(name, k) ?? [], n = keys.filter(x => x === k).length;
-    all += Math.min(rc.length ? Math.min(...rc.map(x => s.stock[x] ?? 0)) : Infinity, (n * share * per) / unitWork(good, rc));
+    all += Math.min(rc.length ? Math.min(...rc.map(x => s.stock[x] ?? 0)) / inputShare(good, rc) : Infinity, (n * share * per) / unitWork(good, rc)); // E-0363: inputs at their share
   }
   return { units: Math.max(made, all), atTarget: all > made + 0.05 };
 }
@@ -317,10 +317,10 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
   const e = (lever: REffect['lever'], scope: string, amount: number, unit: string, cond: REffect['cond'] = null, opens: string[] = []): REffect => ({ lever: rs[0]?.part ?? lever, scope, amount, unit, cond, opens, raises: rs });
   switch (n.kind) {
     case 'tier': {
-      const opens = tree.filter(x => x.parent === n.id && x.kind !== 'tier');
+      const opens = tree.filter(x => x.parent === n.id && x.kind !== 'tier'), lift = opens.filter(x => /^special:portions\d$/.test(x.id)); // D-0931: the servings node is named apart
       const items = need ? needItems(need).filter(i => i.tier === n.tier && i.node && !opens.some(o => o.id === i.node)) : [];
-      const names = [...opens.map(o => nodeName(name, o)), ...items.map(i => namesOf(name).items?.[i.label] ?? i.label)];
-      const opened = names.length === 0 ? '' : names.length <= 2 ? `opens ${names.join(', ')}` : `opens ${names.length} ${nm.noun ?? 'upgrades'}`;
+      const names = [...opens.filter(o => !lift.includes(o)).map(o => nodeName(name, o)), ...items.map(i => namesOf(name).items?.[i.label] ?? i.label)];
+      const opened = [names.length === 0 ? '' : names.length <= 2 ? `opens ${names.join(', ')}` : `opens ${names.length} ${nm.noun ?? 'upgrades'}`, ...lift.map(o => nodeName(name, o))].filter(Boolean).join(', ');
       if (isHousing(name)) {
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
         return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
@@ -362,6 +362,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       }
       // D-0803: a Forge upgrade raises its work for good, no goods drawn
       if (isForgeUpgrade(name, n)) return { effect: e('eff', 'building', Math.round(P.forge.upgradeMod * 100), '%'), line: `${raisesText(rs)}, for good (no goods drawn)` };
+      // D-0929, D-0931: the portions node raises how far each good's spending bar goes on the Needs screen
+      if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${NEED_OF[name]} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       const pct = Math.round(P.base.toggleMod * 100);
       return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)}` };

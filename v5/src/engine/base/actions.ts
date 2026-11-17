@@ -19,7 +19,10 @@ import {
 import { bark } from '../quest/dialogue';
 import { AUTO_NODE, BEDS_NODE, WARD_NODE, FORGE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
-import { accessLock, hasAccess, healFeeText, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
+import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
+import { figText, itemPoints } from './wp';
+import { PORTIONS_NAME, isDread, itemDrawShare } from './tree';
+import { NEED_BUILDING } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 
@@ -552,6 +555,10 @@ function housingChoices(s: GameState, name: string): Choice[] {
   return [...out, ...relicChoices(s, slots)];
 }
 
+/** D-0931: what a good draws and gives at a spending level, for both UIs: "0.03 fish a merc-week for 3 points". */
+export const levelText = (need: string, good: string, level: number): string =>
+  `${figText(itemDrawShare(good, level))} ${good} a ${isDread(need) ? 'thrall' : 'merc'}-week for ${itemPoints(need, level)} points`;
+
 /**
  * The Needs screen: one tab per need and dread (acc<Need>); inside a tab, a checkbox per unit per good (acc<n>, D-0300): the
  * served goods, or before the building a basic need's ration good (rationItems, D-0451). D-0450: a merc's last good of a basic
@@ -568,7 +575,15 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
     if (on && accessLock(s, m.id, g)) continue;
     acc.push({ id: '', label: `${on ? 'Untick' : 'Tick'} ${g} for ${m.name}`, group: 'access', cmd: { t: 'access', unit: m.id, good: g, on: !on } });
   }
-  return [...out, ...numbered(acc, 'acc')];
+  // D-0931: each good's spending level, − and + (lvd<n>, lvu<n>), once the need's portions node lets it rise past its own tier
+  const cap = levelCap(s, tab), lv: Choice[] = [], lvd: Choice[] = [];
+  for (const i of servedItems(s, tab)) for (const g of i.goods) {
+    if (cap <= i.tier) continue;
+    const l = goodLevel(s, tab, g, i.tier);
+    if (l < cap) lv.push({ id: '', label: `Raise ${g} (${tab}) to tier ${l + 1}: ${levelText(tab, g, l + 1)} (now ${levelText(tab, g, l)})`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l + 1 } });
+    if (l > i.tier) lvd.push({ id: '', label: `Lower ${g} (${tab}) to tier ${l - 1}`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l - 1 } });
+  }
+  return [...out, ...numbered(acc, 'acc'), ...numbered(lv, 'lvu'), ...numbered(lvd, 'lvd')];
 }
 
 // ------------------------------------------------------------ commands
@@ -842,6 +857,15 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       return info(ev, `${m?.name ?? cmd.unit} has no Job.`);
     }
     case 'lesson': case 'endLesson': return applyLessonCommand(s, cmd, ev);
+    case 'level': { // D-0931: a good's spending level, between its item's own tier and the need's portions cap
+      const it = needItems(cmd.need).find(i => i.goods.includes(cmd.good) && i.tier > 0);
+      if (!it) return err(ev, `${cmd.good} is not one of ${cmd.need}'s goods.`);
+      const cap = levelCap(s, cmd.need);
+      if (cmd.level < it.tier || cmd.level > Math.max(it.tier, cap)) return err(ev, `${cmd.good} can go from tier ${it.tier} to ${Math.max(it.tier, cap)} (${cap < 4 ? `buy the ${NEED_BUILDING[cmd.need as keyof typeof NEED_BUILDING]}'s ${PORTIONS_NAME(Math.max(it.tier, cap) + 1)} for more` : 'the top'}).`);
+      const key = `${cmd.need}|${cmd.good}`, levels = (s.base.levels ??= {});
+      if (cmd.level === it.tier) delete levels[key]; else levels[key] = cmd.level;
+      return info(ev, `${cmd.need}: ${cmd.good} now tier ${cmd.level}: ${levelText(cmd.need, cmd.good, cmd.level)}.`);
+    }
     case 'access': {
       const locked = cmd.on ? null : accessLock(s, cmd.unit, cmd.good); // D-0450: the last good of a basic need stays on
       if (locked) return err(ev, `Can't untick ${cmd.good}: ${locked}.`);

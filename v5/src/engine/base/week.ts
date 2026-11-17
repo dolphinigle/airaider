@@ -20,7 +20,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleW
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
-import { FORGE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, inputShare, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -108,7 +108,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
 
 /**
  * D-0549: make what the week's tile plan says (tiles.ts planTiles, run against this stock by buildingWp): each tile's units in, its
- * recipe's inputs out (one unit each a unit made); the boosts are in the plan's units. `starved`: each good a tile skipped for short
+ * recipe's inputs out (inputShare of a unit each a unit made, D-0915); the boosts are in the plan's units. `starved`: each good a tile skipped for short
  * inputs, with the inputs short. On Auto, the planner's paint stays on the tiles.
  */
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {
@@ -122,7 +122,8 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
       for (const x of r.needs ?? []) flowLine(s, x, 0, b.name, `used to make ${r.good}`, `${r.good} not made: not enough ${(r.needs ?? []).join(' or ')}`);
     }
     if (r.units <= EPS) continue;
-    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - r.units; flow(s, x, 'drawn', r.units); flowLine(s, x, -r.units, b.name, `used to make ${r.good}`); }
+    const used = r.units * inputShare(r.good, r.recipe); // D-0915 (E-0368): each input at the recipe's share, as the plan counted it
+    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - used; flow(s, x, 'drawn', used); flowLine(s, x, -used, b.name, `used to make ${r.good}`); }
     s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
     flow(s, r.good, 'made', r.units);
     add(made, r.good, r.units);
@@ -313,6 +314,20 @@ export function servedItems(s: GameState, need: string, allOn = false): ReturnTy
   const act = activeNodes(s, b);
   return needItems(need).filter(i => !i.node || (act[i.node] && (allOn || b.toggles[i.node] !== false)));
 }
+/** D-0929, D-0931: the highest tier a need's goods may be raised to (its bought, lit portions node), 1 with none. */
+export function levelCap(s: GameState, need: string): number {
+  const b = s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]];
+  if (!b) return 1;
+  const act = activeNodes(s, b);
+  for (let t = 4; t >= 2; t--) if (act[LIFT_NODE(t)]) return t;
+  return 1;
+}
+/** D-0931: a good's spending level in a need: its item's own tier, raised as the player set it (Needs screen), never past the cap. */
+export function goodLevel(s: GameState, need: string, good: string, own: number, cap?: number): number {
+  const set = s.base.levels?.[`${need}|${good}`];
+  if (set == null || set <= own) return own; // the usual case: no read of the building
+  return Math.max(own, Math.min(set, cap ?? levelCap(s, need)));
+}
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
  *  access to (an empty one: in a Food or Drink basket shareOut takes it out while the need has a good in stock, D-0531, else
  *  it stays and counts for nothing this week); null if it has access to none. */
@@ -365,10 +380,10 @@ export function hasAccess(s: GameState, unit: string, good: string): boolean {
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number; free?: boolean; ration?: boolean }
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; mult: number; free?: boolean; ration?: boolean }
 
 /**
- * Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short
+ * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
  * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
  * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment only through its building. D-0903: a thrall
  * draws its two dreads' tier-1 goods (the five basics: Keep's water, vegetables, herbs and linen, Discipline's wood) the same way,
@@ -390,26 +405,27 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           const eff = i.node ? (ne[i.node] ?? 1) : 1;
           if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
           const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
-          if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
+          if (g) items.push({ tier: goodLevel(s, need, g, i.tier), good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
         }
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.thrall ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, mult: eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
 }
-/** Units of each good a basket asks for: Q split evenly across the goods items the unit gets, each share x its tier's WP budget over the good's value (D-0791, itemDrawShare; durables at 1/4 of that). */
+/** Units of each good a basket asks for: D-0927, each goods item the unit gets draws its own tier's X WP a week over the good's value
+ *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (Fat or Skinny, Need Drain); a thrall's dread items alike. */
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
-  const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
-  for (const i of goods) add(out, i.good!, (b.q / goods.length) * itemDrawShare(i.good!, i.tier));
+  const out: Record<string, number> = {};
+  for (const i of b.items) if (i.good) add(out, i.good, b.mult * itemDrawShare(i.good, i.tier));
   return out;
 }
 
 /** The shortage rule in words for both UIs (shareOut below; E-0043 playtest r8: the screens still said "served to nobody"). */
-export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share); a Food or Drink good with none in stock is not eaten, and the need\'s other goods take its share';
+export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share); a Food or Drink good with none in stock is skipped, and the merc is fed by the need\'s other goods';
 
 /**
  * base.md Open details "Shortage" (Claude's reading, E-0043 r8b): a good the stock can't cover for everyone is shared out:
@@ -417,10 +433,9 @@ export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for i
  * short good never moves its share onto the need's other goods (E-0042: meat short pushed the whole Food basket onto 1.3
  * vegetables, both went to nobody, and Morale fell 11.7 → 4.1). D-0531: in a Food or Drink basket (the leave needs, whose share is
  * the fed measure) an item whose good has none in stock is not eaten: it leaves the basket for the week while a consumed good of the
- * basket is in stock, so its share goes to the need's other goods (it scores nothing, as before); a basket whose consumed goods are
- * all out keeps them (the need is out). The Morale-only needs keep the out item's share where it is: their score is per item, so a
- * moved share would only draw the stocked goods down faster (E-0192 round 1: late Morale −25%). Returns each good's covered part
- * (1 = enough) and the demand.
+ * basket is in stock, so the merc's fed share is read on the goods it can eat (it scores nothing, as before; since D-0927 each item
+ * draws its own X, so nothing moves onto the other goods); a basket whose consumed goods are all out keeps them (the need is out).
+ * The Morale-only needs keep the out item where it is. Returns each good's covered part (1 = enough) and the demand.
  */
 function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { cover: Record<string, number>; demand: Record<string, number> } {
   const out = (g: string | null): boolean => !!g && have(g) <= EPS;

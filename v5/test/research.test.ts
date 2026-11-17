@@ -82,7 +82,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
   it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while mushrooms is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
     const s = rich(), mess = buildingTree(s, 'Mess Hall'), farm = buildingTree(s, 'Farm');
     const find = (t: ReturnType<typeof buildingTree>, key: string): RNode => treeNodes(t).find(n => n.key === key)!;
-    expect(find(mess, 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 3 dishes`);
+    expect(find(mess, 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 3 dishes, Second servings`);
     expect(find(mess, 'toggle:Mushrooms')).toMatchObject({ name: 'Fried Mushrooms', line: '+2 base Food a merc while mushrooms is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock', raises: [{ part: 'base', of: 'Food', amount: 2, unit: 'points' }] } });
     expect(find(buildingTree(s, 'Tavern'), 'toggle:Woodenware').line).toBe('+2 base Drink a merc · woodenware lasts'); // D-0872: woodenware left Food, a durable in Drink
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
