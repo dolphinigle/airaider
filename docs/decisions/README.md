@@ -810,4 +810,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0931](D-0931-each-good-s-spending-level-is-a-plus-minus-bar-on-the-needs-screen.md) | Each good's spending level is a +/- bar on the Needs screen (Song of Syx style); the tier-up upgrade unlocks the levels | accepted | designer | 2026-11-17 |
 | [D-0932](D-0932-morale-from-spending-grows-less-than-linearly.md) | Morale from spending grows less than linearly; each step up buys less Morale per WP | accepted | designer | 2026-11-17 |
 | [D-0933](D-0933-morale-needs-and-prestige-also-grow-non-linearly.md) | The non-linear rule holds for the Morale needs and for Prestige too | accepted | designer | 2026-11-17 |
+| [D-0934](D-0934-numbers-for-additive-draws-and-spending-levels-x-per-tier-on.md) | Numbers for additive draws and spending levels: X per tier on a rising point cost, thralls alike, a ration clock kept, Tier N portions nodes | accepted | claude | 2026-11-17 |
+| [D-0935](D-0935-value-frame-and-chain-premium-every-good-worth-its-tier-fram.md) | Value frame and chain premium: every good worth its tier frame x 1.1 a processing step, a recipe over its frame draws a share of its inputs | accepted | claude | 2026-11-17 |
 <!-- index:end -->

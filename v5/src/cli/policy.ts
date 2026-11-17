@@ -1242,7 +1242,9 @@ function thrallHandled(s: GameState): boolean {
   const can = tj ? s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && canWork(m, tj)) : [];
   const on = can.filter(m => jobs.want.get(m.id) === key).length, rank = (m: Merc): number => jobs.prio.get(m.id) ?? 0;
   const more = can.filter(m => jobs.want.get(m.id) !== key && rank(m) <= masterRank()).length;
-  const masters = on + more + (!on && can.some(m => rank(m) > masterRank() && rank(m) <= HABITS.masterSlot) ? 1 : 0);
+  // E-0365: at most one master past those on the place now (counting every ranked hand let the thrall company break an 11th thrall on 2
+  // masters: weeks with thralls unhandled 285 of 720 on main, the guide's "8 to 10 thralls on one master")
+  const masters = on + Math.min(1, more + (!on && can.some(m => rank(m) > masterRank() && rank(m) <= HABITS.masterSlot) ? 1 : 0));
   // E-0355: and only while the Thrall master places can take them (each handles thrallsPerMaster); before the Torture Chamber stands, one
   // master's worth (it is researched once a thrall stands): without it the auto-player kept 8-10 thralls on one master or none
   const places = s.base.buildings[TORTURE] ? Math.min(masters, s.base.buildings[TORTURE]!.jobs[0]?.slots ?? 0) : 1;

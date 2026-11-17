@@ -217,20 +217,24 @@ The two late bands (+40%, +50%) have no played read yet. The next 240-week bench
 
 ### Budgets, each against the spine
 
-**Consumption: X per tier (D-0921 point 1). Side: a cost, out of the spine.**
+**Consumption: X per tier (D-0921 point 1; additive draws D-0927, D-0928; spending bars D-0929, D-0931; a rising point cost D-0932, D-0933). Side: a cost, out of the spine.**
 
-| Tier | X: one item alone in its need (WP a merc-week) | Share of a tier-N merc's spine | Every need to this tier (WP a merc-week) | Budget: share of the anchor level's spine | Budget (WP) | Today's share | Gap |
+Each item a unit gets draws its tier's X a week whatever else is on; a good raised on its spending bar to tier T draws X[T] and gives tier T's points. So X rises with the tier, and a point costs more at each step. E-0365's `paper-x.ts` prints these tables (D-0934).
+
+| Tier | X (WP an item-week) | WP a point | A step up to this tier: extra WP, points a WP | Every need to this tier (WP a merc-week) | Points | Share of the anchor level's spine | Main before (split basket) |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.150 | 6.7% | 0.75 | 25% | 0.85 | 22% | 12% under |
-| 2 | 0.225 | 4.7% | 1.26 | 30% | 1.43 | 26% | 12% under |
-| 3 | 0.525 | 9.9% | 2.09 | 35% | 2.03 | 36% | on |
-| 4 | 1.050 | 16.9% | 3.49 | 40% | 2.49 | 56% | **40% over** |
+| 1 | 0.019 | 0.019 | - | 0.10 | 6 | 3% | 0.75 (22%) |
+| 2 | 0.042 | 0.021 | +0.023, 43.5 | 0.77 | 40 | 16% | 1.26 (26%) |
+| 3 | 0.069 | 0.023 | +0.027, 37.0 | 1.87 | 91 | 32% | 2.09 (36%) |
+| 4 | 0.101 | 0.025 | +0.032, 31.3 | 3.59 | 163 | 58% | 3.49 (56%) |
 
-- X is `P.morale.basketQ` x `itemWp` of the tier. A good is drawn X ÷ its value: wood (1 WP) at 0.15 a week alone, a tier-2 good worth 2 WP at 0.11.
-- The budget rises five points a tier so a Morale point costs more as the base grows (D-0806, principle 5). Tiers 1 to 3 fit it. Tier 4 does not.
-- **Upkeep in full:** basket and wage together take 54-69% of a merc's spine from Lv 5 to 14, 81-84% at tier 3 and **104-109% at Lv 19-20**. A top-level home merc on a 2★ skill costs more than it makes.
-- **Every merc draws every item that is on, whatever its level.** The measured basket is 0.8 / 1.0 / 1.6 / 2.4 WP a merc in weeks 1-30 / 31-60 / 61-90 / 91-120 and 3.0-3.5 after: 35-40% of the mean merc's spine early and **56-72% from week 91**, twice the anchor-level budget.
-- **Thralls:** a dread item alone draws 2X. Both dreads to tier 1 / 2 / 3 / 4 cost 0.60 / 0.78 / 1.35 / 2.26 WP a thrall, 80 / 62 / 65 / 65% of a merc's basket (D-0299's sketch is two thirds; tier 1 is over since the five basics, D-0903).
+- X[T] = 0.019 x T x 1.1^(T-1): one knob (0.019) and one curve (10% a tier). Morale a WP falls at every step: 52.6 for a tier-1 item, 47.6 / 43.5 / 39.6 for a new tier-2 / 3 / 4 item, and 43.5 / 37.0 / 31.3 for each step up a good's bar.
+- **At max spending** (every good of a need raised to tier 4) each good draws 0.101 WP and gives 4 points (a dread 8): equal WP and equal Morale (D-0929 point 4).
+- **The old budget (25 / 30 / 35 / 40% of the anchor level's spine) does not fit a rising point cost** under D-0300's anchors: the tiers add 6 / 34 / 51 / 72 points, so a flat or rising point cost puts most of the cost at tiers 3 and 4. Tiers 3 and 4 hold main's cost; tier 4 is the mild luxury quest gold carries (recommendation 4, chosen); tiers 1 and 2 are far cheaper than before.
+- **The opening's clock** (D-0452) is kept by smaller starting stocks: vegetables and water 0.25, linen 0.5.
+- **Every merc draws every item that is on, whatever its level.** E-0365's bench prints the measured basket by role.
+- **Thralls draw alike:** a dread item draws X (no double draw since D-0927); Terror counts it twice (`dreadFactor`). Both dreads to tier 1 / 2 / 3 / 4: 0.10 / 0.39 / 1.01 / 2.02 WP a thrall, 51-56% of a merc's from tier 2 (D-0299: two thirds).
+- **Prestige (D-0933):** each rung asks 11.5 + k more Prestige held, 0.21 of a Lv 10 Prestige hand at rung 1 and 0.52 at rung 60, and each research costs more than the last: Prestige grows dearer by the rung, with no gain-side curve (D-0934 point 6).
 
 **Production Effectiveness (D-0921 point 2). Side: the expected total is in the spine; only a building's distance from it is budgeted here.**
 
@@ -434,7 +438,7 @@ The cards are bimodal (a hard card is a sure win or out of reach more often than
 | The anchors (D-0300) | every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 | 6 / 40 / 91 / 163 points against 5 / 44 / 95 / 165 needed, service on top | `itemPoints`, `servicePerWp` |
 | Every tier is reached, in order | tier 4's goods drawn before week 120 | first drawn: T2 weeks 13-66, T3 44-83, T4 75-84 (seed 1) | the tier's purchases, not its goods |
 | A Morale point costs more at each tier (D-0806) | the step WP a point rises from tier 2 to 4 | 0.015 / 0.016 / 0.019 | `itemWp` |
-| Upkeep against output | section 5, "Consumption" | | `itemWp`, `basketQ` |
+| Upkeep against output | section 5, "Consumption" | | `itemWp` |
 | No merc leaves over Food or Drink | 0 on every seed | 0 | the ration habits first |
 | A thrall's upkeep | about two thirds of a merc's (D-0299) | 0.60 / 0.78 / 1.35 / 2.26 WP against 0.75 / 1.26 / 2.09 / 3.49 | `dreadFactor` |
 
@@ -477,8 +481,8 @@ All sketches; the decision named is the one each number serves. These are the en
 | Tunable | Value |
 |---|---|
 | **Peg** | **1 WP = 10 gold** |
-| Good value (`goodValue`, D-0302, D-0800) | the WP to make it the cheapest way: its own work + the cheapest recipe's inputs over every source (meat 1 WP hunted, boots 4, potion 15.5); every price in WP or gold reads it: the Market (2 × value), the Supply, the ladder's goods rung, item and toggle draws, build materials |
-| Tier frame T1 / T2 / T3 / T4 (`goodValueWp`) | 1 / 2 / 4 / 8 WP: sets a good's own work only (the frame − its first recipe's inputs, at least 0.5 WP: what a tile pays a unit), never a price |
+| Good value (`goodValue`, D-0915, D-0930, D-0935) | its tier frame x 1.1 a processing step in its longest chain (`P.base.chainPremium`; vegetables 1, linen 1.1, bread 4.84, sweets 10.65, medicines 11.7); every recipe costs its good's frame at frame prices (a recipe whose inputs would pass the frame draws `inputShare` of each), so no recipe costs more than its good; every price in WP or gold reads it: the Market (2 × value), the Supply, the ladder's goods rung, item and toggle draws, build materials |
+| Tier frame T1 / T2 / T3 / T4 (`goodValueWp`) | 1 / 2 / 4 / 8 WP: a good's worth before its chain premium; a recipe's own work is the frame less its inputs' frames (at least 0.5 WP) |
 | Durable goods (woodenware, pottery, glassware, iron and steel tools) | drawn at 1/4 the basket rate |
 
 ### Work output (D-0302, D-0303)
@@ -531,10 +535,9 @@ All sketches; the decision named is the one each number serves. These are the en
 
 | Tunable | Value |
 |---|---|
-| Basket Q (per need, per merc, per week) | **0.15 units**, split across the goods that merc gets; a short good is shared out by the part the stock covers and keeps its share (E-0043 round 8b); in Food and Drink a good with none in stock leaves the basket and its share goes to the need's other goods (D-0531) |
-| An item's draw (D-0791, D-0789, D-0806) | its basket share × **`itemWp` 1 / 1.5 / 3.5 / 7 WP** by the item's tier (D-0806, E-0353; was 1 / 2.5 / 5.5 / 14: inside the split basket a Morale point's weekly cost now rises 0.014 / 0.017 / 0.020 WP from tier 2 to 4, was 0.031 / 0.024 / 0.039; every item to tier T on, a merc draws 0.75 / 1.26 / 2.07 / 3.46 WP a week, was 0.75 / 1.85 / 3.01 / 5.68; upkeep by level monotone; the full tier-4 basket under a top home worker's work net of wage, 6.1 WP and 26 gold at weeks 211-240; the bench prints the curve) ÷ its good's value (`goodValue`, the chain cost toggles divide by): every item of a tier costs the same WP of goods for its points, a cheap good drawn in bulk (Washing 0.375 water alone in a basket, was 0.15), a dear one sparingly (Boots 0.075, was 0.15); durables at the same budget since D-0806 (`durableRate` 1; at 1/4 seven durables lowered their basket when switched on); the tier-1 ration the same (linen 0.10). The budget is the mean value of each tier's item goods, so total demand held within 4% (E-0350) |
-| Basket by need tier served (all items) | before D-0791 a unit averaged 1 / 1.75 / 2.7 / 4.3 WP at T1 / T2 / T3 / T4 (the sketch; measured on the ledger 1.08 / 2.48 / 5.35 / 13.95); since D-0791 an item's share costs exactly its tier's `itemWp` |
-| Thrall dread basket | 2Q per dread (Keep, Discipline) = 4Q, two thirds of a merc's 6Q; captives in the pens draw none (D-0428) |
+| An item's draw (D-0927, D-0928, D-0934) | **X = `itemWp` 0.019 / 0.042 / 0.069 / 0.101 WP a week** by the tier it draws at (its own, or the tier its spending bar is raised to, D-0931), whatever else is on, in units X ÷ its good's value (`goodValue`, D-0791). `basketQ` and the split basket (D-0302, D-0830) are gone. A short good is shared out by the part the stock covers (E-0043 round 8b); a Food or Drink good with none in stock is skipped (D-0531) |
+| Spending levels (D-0929, D-0931) | each need's (dread's) Tier 2 / 3 / 4 portions node lets its goods' bars rise to that tier; a good at tier T draws X[T] and gives T points (a dread 2T) |
+| Thrall dread items | each draws X like a merc's item (D-0927); about 55% of a merc's draw from tier 2; captives in the pens draw none (D-0428) |
 | Terror | each served dread item gives 2 × its tier; Discipline adds the Thrall masters' service, the whole score x the handled share min(1, masters x 4 / thralls) (D-0812 point 3, D-0816); Keep adds the Yard's effectiveness |
 | Terror needed per level | the Morale column above |
 
