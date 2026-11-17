@@ -19,21 +19,24 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 4. **The gambling items are their own kinds, used on tickets** before the reveal, maybe on relics (D-0960, D-0961). A ticket keeps its pre-rolled result; gambling on it deletes that result and rolls a new one (D-0960).
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 
-## Item ideas (brainstorm, D-0962: no values, drops or sources yet)
+## Item ideas (brainstorm, D-0962, D-0963: no values, drops or sources yet)
+**Unit items work on mercs, captives and thralls alike; ticket items work on every ticket: recruit, captive and Material** (D-0963).
+
 Kept:
-1. **Raise a skill's star** up to the item's rarity, in three forms:
-   - generic: any skill (very rare);
+1. **Raise a skill's star** up to the item's rarity, in four forms:
    - specific: one named skill;
-   - volatile: 50% raise, 50% lower.
+   - generic: any skill the player picks (very rare);
+   - random: a random skill, and nothing happens if that skill is already at or above the item's star;
+   - volatile: 50% raise, 50% lower, in a specific and a generic form.
 2. **Add a skill**:
    - with a condition: a combat skill if the merc has none; a non-combat skill if it has fewer than 3;
    - its star is rolled on its own, and the rarer version leans toward more stars;
    - very rare (Regal, Exalted);
    - volatile (even rarer): adds a skill and removes a random one, on any merc.
-3. **XP for one skill**, one kind per skill: the item holds an amount of XP set by its star (a faceter's lens). The soft cap makes it safe.
+3. **XP for a skill**, in specific, generic and random forms: the item holds an amount of XP set by its star (a faceter's lens). The soft cap makes it safe.
 4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★).
 5. **Reroll a ticket's stars, keeping its skills** (Divine), with a rarity. Its pair rerolls the skills and keeps the stars.
-6. **Reroll gender**, **reroll race**: cosmetic, common and cheap.
+6. **Reroll gender**, **reroll race**: tickets only (an existing character is never rerolled); cosmetic, common and cheap.
 7. **Reroll a relic's Type** (Chromatic): very rare.
 8. **A relic recombinator** (Path of Exile).
 
