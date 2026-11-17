@@ -69,5 +69,5 @@ branch `code/quests`; none is a design ruling, and the balancer may move every n
   - With D-0983's sizes the right pack adds about 10-15 points of odds on average: a quest's odds sit near 0% or near 100% for a given
     squad, so an item moves only the cards near the edge. The targets' 10% -> 85% swing needs bigger item effects or a narrower spread
     between cards (the squad's matchups, the family's Weak and Resist).
-- Not built: the shown odds beside each item in the GUI are computed when its picker opens (no cost while closed); the attack item's
-  second bar under the merc's attack bar on the fight stage; the death spiral (FT-009) and threat quests (FT-013), still with the designer.
+- The GUI computes each item's odds only while its picker is open. Not built: the attack item's second bar under the merc's attack bar
+  on the fight stage; the auto-player buying item goods at the Market; the death spiral (FT-009) and threat quests (FT-013), still with the designer.
