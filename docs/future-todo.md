@@ -93,6 +93,16 @@ The designer, 2026-11-16, verbatim: "add to idea pool (not impl): quets can also
 - **Some quests punish being ignored**: a quest left on the board unsent triggers a bad event.
 - Both give the board a reason to choose beyond pay and odds, which is what the designer finds missing in quests ("i dont get the "meaningful choice" i was hoping to get there, but we need to design this together"). Bring them to that session with the standing nightmare quest (D-0804) and the earlier idea of events that involve certain mercs.
 
+## FT-014 — Give units MORE of a good for more Morale (the Song of Syx way)
+
+**Status:** todo, not to be implemented yet · **Reported:** 2026-11-17 · **When:** after the additive-draw balance pass (D-0927, D-0928)
+
+The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx way: you CAN give them MORE. e.g, in song of syx, food needs can be increased later on to get more "morale""
+
+- In Song of Syx, the player can raise how much of a need's good a citizen gets (a bigger food ration, for example), and that gives more happiness for more upkeep.
+- Here it would mean a unit may draw more than one share of an item it gets: more units of the good a week for more Morale. With additive draws (D-0928), the cost is simply that item's X again.
+- To design then: whether "more" is a per-item step (x1, x2) or a per-need setting; which needs allow it (food first); how much Morale each step gives; whether it unlocks later by a named upgrade (D-0799, unlock by clicking); how it shows in both UIs. Balance it against the spine (balance.md section 5) like any other draw.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
