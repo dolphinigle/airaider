@@ -215,6 +215,13 @@ describe('D-0552: skill gates and the greedy assignment', () => {
       expect(autoPaint(s, b, { workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1, goods: ['juice', 'gruel'] }).tiles).toEqual(['gruel/grain+water', 'gruel/grain+water']);
     });
   });
+  it('E-0362: a gated tile with nobody working the building idles for want of hands, not for the gate', () => {
+    gated({ juice: 3 }, () => {
+      const s = game({ fruit: 50 }), b = s.base.buildings.Kitchen!;
+      b.tiles = ['juice'];
+      expect(planTiles(s, b, { goods: b.tiles, workers: [], eff: 1 }).tiles[0]).toMatchObject({ state: 'idle', gate: 3 });
+    });
+  });
   it('with no gates (an empty map) every worker fills every tile in slot order, as D-0549 pooled it', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
     b.tiles = ['wood', 'wood', 'wood'];
