@@ -1,0 +1,220 @@
+=== params ===
+{
+  basketQ: 0.15,
+  itemWp: [ 1, 1.5, 3.5, 7 ],
+  itemPoints: [ 1, 2, 3, 4 ],
+  dreadFactor: 2,
+  durableRate: 1,
+  durableGoods: [ 'woodenware', 'pottery', 'glassware', 'iron tools', 'steel tools' ],
+  goodValueWp: [ 1, 2, 4, 8 ],
+  toggleMod: 0.25,
+  toggleInputShare: 0.5,
+  needStanding: 1,
+  buildingPerW: 31,
+  servicePerWp: 0.4
+}
+
+=== 1/3. need and dread items (draw = basket share x itemDrawShare; "alone" = the only goods item on; "full" = every goods item of the need on) ===
+need	building	item	T	good	gT	value	frame	minCost	dur	units alone	units full	WP alone	budget	pts	pts/WP alone	x tier median	flags
+Food	Mess Hall	Raw vegetables	1	vegetables	1	1.00	1.00	1.00		0.150	0.015	0.150	0.150	1	6.67	1.00	
+Food	Mess Hall	Fish	2	fish	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Food	Mess Hall	Fruit	2	fruit	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Food	Mess Hall	Mushrooms	2	mushrooms	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Food	Mess Hall	Meal	3	meal	3	5.50	4.00	5.50		0.095	0.010	0.525	0.525	3	5.71	1.00	
+Food	Mess Hall	Bread	3	bread	3	6.50	4.00	6.50		0.081	0.008	0.525	0.525	3	5.71	1.00	value 1.63x frame
+Food	Mess Hall	Cheese	3	cheese	3	6.50	4.00	6.50		0.081	0.008	0.525	0.525	3	5.71	1.00	value 1.63x frame
+Food	Mess Hall	Sweets	4	sweets	4	25.50	8.00	25.50		0.041	0.004	1.050	1.050	4	3.81	1.00	value 3.19x frame
+Food	Mess Hall	Feast	4	feast	4	19.00	8.00	19.00		0.055	0.006	1.050	1.050	4	3.81	1.00	value 2.38x frame
+Food	Mess Hall	Roast	4	roast	4	11.50	8.00	10.50		0.091	0.009	1.050	1.050	4	3.81	1.00	cheaper recipe: 10.50 vs value 11.50
+Drink	Tavern	Water	1	water	1	1.00	1.00	1.00		0.150	0.015	0.150	0.150	1	6.67	1.00	
+Drink	Tavern	Milk	2	milk	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Drink	Tavern	Juice	2	juice	2	2.50	2.00	2.50		0.090	0.009	0.225	0.225	2	8.89	1.00	
+Drink	Tavern	Woodenware	2	woodenware	2	2.00	2.00	2.00	D	0.112	0.011	0.225	0.225	2	8.89	1.00	
+Drink	Tavern	Beer	3	beer	3	7.00	4.00	7.00		0.075	0.007	0.525	0.525	3	5.71	1.00	value 1.75x frame
+Drink	Tavern	Wine	3	wine	3	7.00	4.00	7.00		0.075	0.007	0.525	0.525	3	5.71	1.00	value 1.75x frame
+Drink	Tavern	Tea	3	tea	3	4.00	4.00	4.00		0.131	0.013	0.525	0.525	3	5.71	1.00	
+Drink	Tavern	Liqueur	4	liqueur	4	14.50	8.00	14.50		0.072	0.007	1.050	1.050	4	3.81	1.00	value 1.81x frame
+Drink	Tavern	Glassware	4	glassware	3	6.50	4.00	6.50	D	0.162	0.016	1.050	1.050	4	3.81	1.00	value 1.63x frame
+Drink	Tavern	Iced drinks	4	frost essence	4	17.00	8.00	17.00		0.062	0.006	1.050	1.050	4	3.81	1.00	value 2.13x frame
+Hygiene	Bathhouse	Hot bath	1	wood	1	1.00	1.00	1.00		0.150	0.015	0.150	0.150	1	6.67	1.00	
+Hygiene	Bathhouse	Soap	2	soap	2	5.00	2.00	5.00		0.045	0.004	0.225	0.225	2	8.89	1.00	value 2.50x frame
+Hygiene	Bathhouse	Very hot bath	2	coal	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Hygiene	Bathhouse	Bath oil	2	oil	2	2.50	2.00	2.50		0.090	0.009	0.225	0.225	2	8.89	1.00	
+Hygiene	Bathhouse	Towels	3	wool	3	4.00	4.00	4.00		0.131	0.013	0.525	0.525	3	5.71	1.00	
+Hygiene	Bathhouse	Bath salts	3	salt	3	4.00	4.00	4.00		0.131	0.013	0.525	0.525	3	5.71	1.00	
+Hygiene	Bathhouse	Wash basins	3	pottery	3	4.50	4.00	4.50	D	0.117	0.012	0.525	0.525	3	5.71	1.00	
+Hygiene	Bathhouse	Steam room	4	fire essence	4	10.00	8.00	10.00		0.105	0.010	1.050	1.050	4	3.81	1.00	
+Hygiene	Bathhouse	Hair dye	4	dye	4	8.00	8.00	8.00		0.131	0.013	1.050	1.050	4	3.81	1.00	
+Hygiene	Bathhouse	Perfume	4	fragrance	4	16.50	8.00	16.50		0.064	0.006	1.050	1.050	4	3.81	1.00	value 2.06x frame
+Clothing	Laundry	Linen	1	linen	1	1.50	1.00	1.50		0.100	0.010	0.150	0.150	1	6.67	1.00	
+Clothing	Laundry	Basic clothes	2	basic clothes	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Clothing	Laundry	Boots	2	boots	2	5.00	2.00	4.00		0.045	0.004	0.225	0.225	2	8.89	1.00	value 2.50x frame; cheaper recipe: 4.00 vs value 5.00
+Clothing	Laundry	Leather	2	leather	2	2.50	2.00	1.50		0.090	0.009	0.225	0.225	2	8.89	1.00	cheaper recipe: 1.50 vs value 2.50
+Clothing	Laundry	Belts and clasps	3	belts and clasps	3	10.50	4.00	9.50		0.050	0.005	0.525	0.525	3	5.71	1.00	value 2.63x frame; cheaper recipe: 9.50 vs value 10.50
+Clothing	Laundry	Cloak	3	cloak	3	4.50	4.00	4.50		0.117	0.012	0.525	0.525	3	5.71	1.00	
+Clothing	Laundry	Gloves	3	gloves	3	7.00	4.00	6.00		0.075	0.007	0.525	0.525	3	5.71	1.00	value 1.75x frame; cheaper recipe: 6.00 vs value 7.00
+Clothing	Laundry	Fine clothes	4	fine clothes	4	20.50	8.00	19.50		0.051	0.005	1.050	1.050	4	3.81	1.00	value 2.56x frame; cheaper recipe: 19.50 vs value 20.50
+Clothing	Laundry	Jewelry	4	jewelry	4	16.50	8.00	16.50		0.064	0.006	1.050	1.050	4	3.81	1.00	value 2.06x frame
+Clothing	Laundry	Fine boots	4	fine boots	4	21.50	8.00	19.50		0.049	0.005	1.050	1.050	4	3.81	1.00	value 2.69x frame; cheaper recipe: 19.50 vs value 21.50
+Medicine	Infirmary	Herbs	1	herbs	1	1.00	1.00	1.00		0.150	0.015	0.150	0.150	1	6.67	1.00	
+Medicine	Infirmary	Bandages	2	bandages	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Medicine	Infirmary	Salve	2	salve	2	4.00	2.00	4.00		0.056	0.006	0.225	0.225	2	8.89	1.00	value 2.00x frame
+Medicine	Infirmary	Splints	2	planks	2	2.00	2.00	2.00		0.112	0.011	0.225	0.225	2	8.89	1.00	
+Medicine	Infirmary	Potions	3	potion	3	15.50	4.00	15.50		0.034	0.003	0.525	0.525	3	5.71	1.00	value 3.88x frame
+Medicine	Infirmary	Surgery	3	iron tools	3	8.00	4.00	8.00	D	0.066	0.007	0.525	0.525	3	5.71	1.00	value 2.00x frame
+Medicine	Infirmary	Spirits	3	spirits	3	7.50	4.00	7.50		0.070	0.007	0.525	0.525	3	5.71	1.00	value 1.88x frame
+Medicine	Infirmary	Medicines	4	medicines	4	14.00	8.00	14.00		0.075	0.007	1.050	1.050	4	3.81	1.00	value 1.75x frame
+Medicine	Infirmary	Spirit essence	4	spirit essence	4	28.50	8.00	28.50		0.037	0.004	1.050	1.050	4	3.81	1.00	value 3.56x frame
+Medicine	Infirmary	Prosthetics	4	steel tools	3	10.50	4.00	10.50	D	0.100	0.010	1.050	1.050	4	3.81	1.00	value 2.63x frame
+Entertainment	Common Room	Common Room	1	(none)						0	0	0	0	1	inf		no goods: free points
+Entertainment	Common Room	Den	2	(none)						0	0	0	0	2	inf		no goods: free points
+Entertainment	Common Room	Games	2	games	2	2.50	2.00	2.50		0.090	0.022	0.225	0.225	2	8.89	1.00	
+Entertainment	Common Room	Brawling Cage	3	(none)						0	0	0	0	3	inf		no goods: free points
+Entertainment	Common Room	Reading	3	parchment	3	4.00	4.00	3.00		0.131	0.033	0.525	0.525	3	5.71	1.00	cheaper recipe: 3.00 vs value 4.00
+Entertainment	Common Room	Theatre	4	(none)						0	0	0	0	4	inf		no goods: free points
+Entertainment	Common Room	Magicians	4	lightning essence	4	12.50	8.00	12.50		0.084	0.021	1.050	1.050	4	3.81	1.00	value 1.56x frame
+Entertainment	Common Room	Painting	4	ink	4	8.00	8.00	8.00		0.131	0.033	1.050	1.050	4	3.81	1.00	
+Keep	Captives' Yard	Water	1	water	1	1.00	1.00	1.00		0.300	0.016	0.300	0.300	2	6.67	1.00	
+Keep	Captives' Yard	Vegetables	1	vegetables	1	1.00	1.00	1.00		0.300	0.016	0.300	0.300	2	6.67	1.00	
+Keep	Captives' Yard	Herbs	1	herbs	1	1.00	1.00	1.00		0.300	0.016	0.300	0.300	2	6.67	1.00	
+Keep	Captives' Yard	Linen	1	linen	1	1.50	1.00	1.50		0.200	0.011	0.300	0.300	2	6.67	1.00	
+Keep	Captives' Yard	Gruel	2	gruel	2	3.50	2.00	3.50		0.129	0.007	0.450	0.450	4	8.89	1.00	value 1.75x frame
+Keep	Captives' Yard	Basic clothes	2	basic clothes	2	2.00	2.00	2.00		0.225	0.012	0.450	0.450	4	8.89	1.00	
+Keep	Captives' Yard	Soap	2	soap	2	5.00	2.00	5.00		0.090	0.005	0.450	0.450	4	8.89	1.00	value 2.50x frame
+Keep	Captives' Yard	Bandages	2	bandages	2	2.00	2.00	2.00		0.225	0.012	0.450	0.450	4	8.89	1.00	
+Keep	Captives' Yard	Bread	3	bread	3	6.50	4.00	6.50		0.162	0.009	1.050	1.050	6	5.71	1.00	value 1.63x frame
+Keep	Captives' Yard	Juice	3	juice	2	2.50	2.00	2.50		0.420	0.022	1.050	1.050	6	5.71	1.00	
+Keep	Captives' Yard	Boots	3	boots	2	5.00	2.00	4.00		0.210	0.011	1.050	1.050	6	5.71	1.00	value 2.50x frame; cheaper recipe: 4.00 vs value 5.00
+Keep	Captives' Yard	Woodenware	3	woodenware	2	2.00	2.00	2.00	D	0.525	0.028	1.050	1.050	6	5.71	1.00	
+Keep	Captives' Yard	Yard bath	3	wood	1	1.00	1.00	1.00		1.050	0.055	1.050	1.050	6	5.71	1.00	good tier 1 << item tier
+Keep	Captives' Yard	Meal	4	meal	3	5.50	4.00	5.50		0.382	0.020	2.100	2.100	8	3.81	1.00	
+Keep	Captives' Yard	Cloak	4	cloak	3	4.50	4.00	4.50		0.467	0.025	2.100	2.100	8	3.81	1.00	
+Keep	Captives' Yard	Cheese	4	cheese	3	6.50	4.00	6.50		0.323	0.017	2.100	2.100	8	3.81	1.00	value 1.63x frame
+Keep	Captives' Yard	Potions	4	potion	3	15.50	4.00	15.50		0.135	0.007	2.100	2.100	8	3.81	1.00	value 3.88x frame
+Keep	Captives' Yard	Beer	4	beer	3	7.00	4.00	7.00		0.300	0.016	2.100	2.100	8	3.81	1.00	value 1.75x frame
+Keep	Captives' Yard	Games	4	games	2	2.50	2.00	2.50		0.840	0.044	2.100	2.100	8	3.81	1.00	good tier 2 << item tier
+Discipline	Torture Chamber	Hauling wood	1	wood	1	1.00	1.00	1.00		0.300	0.025	0.300	0.300	2	6.67	1.00	
+Discipline	Torture Chamber	Rope	2	rope	2	2.00	2.00	2.00		0.225	0.019	0.450	0.450	4	8.89	1.00	
+Discipline	Torture Chamber	Leather	2	leather	2	2.50	2.00	1.50		0.180	0.015	0.450	0.450	4	8.89	1.00	cheaper recipe: 1.50 vs value 2.50
+Discipline	Torture Chamber	Breaking stone	2	stone	2	2.00	2.00	2.00		0.225	0.019	0.450	0.450	4	8.89	1.00	
+Discipline	Torture Chamber	Meat	3	meat	3	4.00	4.00	3.00		0.263	0.022	1.050	1.050	6	5.71	1.00	cheaper recipe: 3.00 vs value 4.00
+Discipline	Torture Chamber	Iron tools	3	iron tools	3	8.00	4.00	8.00	D	0.131	0.011	1.050	1.050	6	5.71	1.00	value 2.00x frame
+Discipline	Torture Chamber	Practice weapons	3	practice weapons	3	4.50	4.00	4.50		0.233	0.019	1.050	1.050	6	5.71	1.00	
+Discipline	Torture Chamber	Cages	3	cages	3	8.00	4.00	8.00		0.131	0.011	1.050	1.050	6	5.71	1.00	value 2.00x frame
+Discipline	Torture Chamber	Dark essence	4	dark essence	4	21.00	8.00	20.00		0.100	0.008	2.100	2.100	8	3.81	1.00	value 2.63x frame; cheaper recipe: 20.00 vs value 21.00
+Discipline	Torture Chamber	Steel tools	4	steel tools	3	10.50	4.00	10.50	D	0.200	0.017	2.100	2.100	8	3.81	1.00	value 2.63x frame
+Discipline	Torture Chamber	Beasts	4	beasts	4	12.50	8.00	11.50		0.168	0.014	2.100	2.100	8	3.81	1.00	value 1.56x frame; cheaper recipe: 11.50 vs value 12.50
+Discipline	Torture Chamber	Roast reward	4	roast	4	11.50	8.00	10.50		0.183	0.015	2.100	2.100	8	3.81	1.00	cheaper recipe: 10.50 vs value 11.50
+
+tier median pts/WP (alone, all goods items incl. durables): {
+  '1': 6.666666666666667,
+  '2': 8.88888888888889,
+  '3': 5.714285714285714,
+  '4': 3.8095238095238093
+}
+T1: consumables pts/WP min 6.67 max 6.67; durables none
+T2: consumables pts/WP min 8.89 max 8.89; durables 8.89-8.89
+T3: consumables pts/WP min 5.71 max 5.71; durables 5.71-5.71
+T4: consumables pts/WP min 3.81 max 3.81; durables 3.81-3.81
+
+=== 5. itemWp vs tier means of item goods values (consumed only) ===
+needs 1.10 / 2.67 / 6.68 / 16.23
+needs+dreads 1.10 / 2.68 / 5.95 / 13.75
+points per WP alone by tier (consumable): 6.67 / 8.89 / 5.71 / 3.81 | ratio to T1: 1.00 / 1.33 / 0.86 / 0.57
+cost ratio itemWp / T1: 1.00 / 1.50 / 3.50 / 7.00 | points ratio: 1.00 / 2.00 / 3.00 / 4.00
+
+full basket per merc-week (every goods item to tier T on; points from goods items only):
+  Food: T1 1 items 0.150 WP 1 pts (6.67/WP) | T2 4 items 0.206 WP 7 pts (33.94/WP) | T3 7 items 0.343 WP 16 pts (46.67/WP) | T4 10 items 0.555 WP 28 pts (50.45/WP)
+  Drink: T1 1 items 0.150 WP 1 pts (6.67/WP) | T2 4 items 0.206 WP 7 pts (33.94/WP) | T3 7 items 0.343 WP 16 pts (46.67/WP) | T4 10 items 0.555 WP 28 pts (50.45/WP)
+  Hygiene: T1 1 items 0.150 WP 1 pts (6.67/WP) | T2 4 items 0.206 WP 7 pts (33.94/WP) | T3 7 items 0.343 WP 16 pts (46.67/WP) | T4 10 items 0.555 WP 28 pts (50.45/WP)
+  Clothing: T1 1 items 0.150 WP 1 pts (6.67/WP) | T2 4 items 0.206 WP 7 pts (33.94/WP) | T3 7 items 0.343 WP 16 pts (46.67/WP) | T4 10 items 0.555 WP 28 pts (50.45/WP)
+  Medicine: T1 1 items 0.150 WP 1 pts (6.67/WP) | T2 4 items 0.206 WP 7 pts (33.94/WP) | T3 7 items 0.343 WP 16 pts (46.67/WP) | T4 10 items 0.555 WP 28 pts (50.45/WP)
+  Entertainment: T1 - | T2 1 items 0.225 WP 2 pts (8.89/WP) | T3 2 items 0.375 WP 5 pts (13.33/WP) | T4 4 items 0.713 WP 13 pts (18.25/WP)
+  Keep: T1 4 items 0.300 WP 8 pts (26.67/WP) | T2 8 items 0.375 WP 24 pts (64.00/WP) | T3 13 items 0.635 WP 54 pts (85.09/WP) | T4 19 items 1.097 WP 102 pts (92.95/WP)
+  Discipline: T1 1 items 0.300 WP 2 pts (6.67/WP) | T2 4 items 0.412 WP 14 pts (33.94/WP) | T3 8 items 0.731 WP 38 pts (51.97/WP) | T4 12 items 1.188 WP 70 pts (58.95/WP)
+
+within-need duplicate goods:
+multi-good items: []
+need/dread-building toggles without an item: []
+ration goods (tier-1, basic needs): [
+  'Food: vegetables value 1 draw 0.150 (1 tier-1 goods items)',
+  'Drink: water value 1 draw 0.150 (1 tier-1 goods items)',
+  'Hygiene: wood value 1 draw 0.150 (1 tier-1 goods items)',
+  'Clothing: linen value 1.5 draw 0.100 (1 tier-1 goods items)',
+  'Medicine: herbs value 1 draw 0.150 (1 tier-1 goods items)'
+]
+
+=== 2. output toggles (production, Prestige, other). units/wk = 0.5 x raw x 0.25 x eff / value; cost WP = units x value; gain = base x 0.25 x eff ===
+a worker at skill 4: W = 2.05; eff (Prestige-short) 1, node eff 1, tiles not capping
+building	cat	toggle	T	good	gT	value	minCost	dur	units/wk @1/2/4	cost WP @1/2/4	gain WP @1/2/4	gain/cost	gain in kind @2	flags
+Library	Prestige	Lamplight	2	oil	2	2.50	2.50		0.102/0.205/0.410	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Library	Prestige	Copying	3	parchment	3	4.00	3.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	cheaper recipe 3.00
+Library	Prestige	Annals	4	ink	4	8.00	8.00		0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Colosseum	Prestige	Cutmen	2	bandages	2	2.00	2.00		0.128/0.256/0.512	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Colosseum	Prestige	Armed Bouts	3	practice weapons	3	4.50	4.50		0.057/0.114/0.228	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Colosseum	Prestige	Beast Fights	4	beasts	4	12.50	11.50		0.020/0.041/0.082	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 1.56x frame; cheaper recipe 11.50
+Salon	Prestige	Gaming Tables	2	games	2	2.50	2.50		0.102/0.205/0.410	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Salon	Prestige	Wine Service	3	wine	3	7.00	7.00		0.037/0.073/0.146	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 1.75x frame
+Salon	Prestige	Perfumed Rooms	4	fragrance	4	16.50	16.50		0.016/0.031/0.062	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 2.06x frame
+Armory	Prestige	Oiling	2	oil	2	2.50	2.50		0.102/0.205/0.410	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Armory	Prestige	Scouring	3	soap	2	5.00	5.00		0.051/0.102/0.205	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 2.50x frame
+Armory	Prestige	Refitting	4	belts and clasps	3	10.50	9.50		0.024/0.049/0.098	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 2.63x frame; cheaper recipe 9.50
+Museum	Prestige	Draping	2	linen	1	1.50	1.50		0.171/0.342/0.683	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Museum	Prestige	Preserving	3	soap	2	5.00	5.00		0.051/0.102/0.205	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 2.50x frame
+Museum	Prestige	Vitrines	4	glassware	3	6.50	6.50	D	0.039/0.079/0.158	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 1.63x frame; durable: toggle pays full value (items pay 1/4)
+Garden	Prestige	Running Water	2	water	1	1.00	1.00		0.256/0.512/1.025	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Garden	Prestige	Fertilizing	3	fertilizer	3	4.00	4.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Garden	Prestige	Rich Soil	4	strong fertilizer	4	17.00	17.00		0.015/0.030/0.060	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 2.13x frame
+Zoo	Prestige	Grazing	2	vegetables	1	1.00	1.00		0.256/0.512/1.025	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Zoo	Prestige	Feeding	3	meat	3	4.00	3.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	cheaper recipe 3.00
+Zoo	Prestige	New Stock	4	beasts	4	12.50	11.50		0.020/0.041/0.082	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 1.56x frame; cheaper recipe 11.50
+Guild Hall	Prestige	Carpets	2	linen	1	1.50	1.50		0.171/0.342/0.683	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	
+Guild Hall	Prestige	Guest Ale	3	beer	3	7.00	7.00		0.037/0.073/0.146	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 1.75x frame
+Guild Hall	Prestige	Sweetmeats	4	sweets	4	25.50	25.50		0.010/0.020/0.040	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+31.8 Prestige held	value 3.19x frame
+Farm	Gatherers	Watering	2	water	1	1.00	1.00		0.256/0.512/1.025	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Farm	Gatherers	Fertilizing	3	fertilizer	3	4.00	4.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Farm	Gatherers	Rich Soil	4	strong fertilizer	4	17.00	17.00		0.015/0.030/0.060	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.13x frame
+Pasture	Gatherers	Animal Treats	2	gruel	2	3.50	3.50		0.073/0.146/0.293	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 1.75x frame
+Pasture	Gatherers	Salt Lick	4	salt	3	4.00	4.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Pasture	Gatherers	Blessed Herd	4	spirit essence	4	28.50	28.50		0.009/0.018/0.036	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 3.56x frame
+Hunter's Lodge	Gatherers	Snares	2	rope	2	2.00	2.00		0.128/0.256/0.512	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Hunter's Lodge	Gatherers	Hunting Gloves	3	gloves	3	7.00	6.00		0.037/0.073/0.146	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 1.75x frame; cheaper recipe 6.00
+Hunter's Lodge	Gatherers	Cage Traps	3	cages	3	8.00	8.00		0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.00x frame
+Work Yard	Gatherers	Rope Slings	2	rope	2	2.00	2.00		0.128/0.256/0.512	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Work Yard	Gatherers	Work Boots	3	boots	2	5.00	4.00		0.051/0.102/0.205	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.50x frame; cheaper recipe 4.00
+Work Yard	Gatherers	Hobnailed Boots	4	fine boots	4	21.50	19.50		0.012/0.024/0.048	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.69x frame; cheaper recipe 19.50
+Mine	Gatherers	Lamps	2	oil	2	2.50	2.50		0.102/0.205/0.410	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Mine	Gatherers	Iron Tools	3	iron tools	3	8.00	8.00	D	0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.00x frame; durable: toggle pays full value (items pay 1/4)
+Mine	Gatherers	Steel Tools	4	steel tools	3	10.50	10.50	D	0.024/0.049/0.098	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.63x frame; durable: toggle pays full value (items pay 1/4)
+Workshop	Workshops	Blueprints	3	parchment	3	4.00	3.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	cheaper recipe 3.00
+Workshop	Workshops	Iron Tools	3	iron tools	3	8.00	8.00	D	0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.00x frame; durable: toggle pays full value (items pay 1/4)
+Workshop	Workshops	Steel Tools	4	steel tools	3	10.50	10.50	D	0.024/0.049/0.098	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.63x frame; durable: toggle pays full value (items pay 1/4)
+Tailor	Workshops	Patterns	3	parchment	3	4.00	3.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	cheaper recipe 3.00
+Tailor	Workshops	Fulling	3	soap	2	5.00	5.00		0.051/0.102/0.205	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.50x frame
+Tailor	Workshops	Steel Needles	4	steel tools	3	10.50	10.50	D	0.024/0.049/0.098	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.63x frame; durable: toggle pays full value (items pay 1/4)
+Smithy	Workshops	Smith's Gloves	3	gloves	3	7.00	6.00		0.037/0.073/0.146	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 1.75x frame; cheaper recipe 6.00
+Smithy	Workshops	Whetstones	4	stone	2	2.00	2.00		0.128/0.256/0.512	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Smithy	Workshops	Fire Forge	4	fire essence	4	10.00	10.00		0.026/0.051/0.102	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Alchemy Lab	Workshops	Clean Water	2	water	1	1.00	1.00		0.256/0.512/1.025	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Alchemy Lab	Workshops	Coal Burner	3	coal	2	2.00	2.00		0.128/0.256/0.512	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Alchemy Lab	Workshops	Glassware	4	glassware	3	6.50	6.50	D	0.039/0.079/0.158	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 1.63x frame; durable: toggle pays full value (items pay 1/4)
+Kitchen	Workshops	Firewood	2	wood	1	1.00	1.00		0.256/0.512/1.025	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	
+Kitchen	Workshops	Iron Pots	3	iron tools	3	8.00	8.00	D	0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.00x frame; durable: toggle pays full value (items pay 1/4)
+Kitchen	Workshops	Ice Cellar	4	frost essence	4	17.00	17.00		0.015/0.030/0.060	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 WP of goods	value 2.13x frame
+Inn	Quest and other	Hearth	2	wood	1	1.00	1.00		0.256/0.512/1.025	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Inn)	
+Inn	Quest and other	Guest Ale	3	beer	3	7.00	7.00		0.037/0.073/0.146	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Inn)	value 1.75x frame
+Inn	Quest and other	Fine Rooms	4	feast	4	19.00	19.00		0.013/0.027/0.054	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Inn)	value 2.38x frame
+Training Ground	Quest and other	Manuals	3	parchment	3	4.00	3.00		0.064/0.128/0.256	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Training Ground)	cheaper recipe 3.00
+Training Ground	Quest and other	Armed Drills	3	practice weapons	3	4.50	4.50		0.057/0.114/0.228	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Training Ground)	
+Training Ground	Quest and other	Steel Drills	4	steel tools	3	10.50	10.50	D	0.024/0.049/0.098	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Training Ground)	value 2.63x frame; durable: toggle pays full value (items pay 1/4)
+Training Pit	Quest and other	Ropes	2	rope	2	2.00	2.00		0.128/0.256/0.512	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Training Pit)	
+Training Pit	Quest and other	Cage Fights	3	cages	3	8.00	8.00		0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Training Pit)	value 2.00x frame
+Training Pit	Quest and other	Beast Bouts	4	beasts	4	12.50	11.50		0.020/0.041/0.082	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Training Pit)	value 1.56x frame; cheaper recipe 11.50
+Market	Quest and other	Awnings	2	linen	1	1.50	1.50		0.171/0.342/0.683	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Market)	
+Market	Quest and other	Scales	3	iron tools	3	8.00	8.00	D	0.032/0.064/0.128	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Market)	value 2.00x frame; durable: toggle pays full value (items pay 1/4)
+Market	Quest and other	Display Cases	4	glassware	3	6.50	6.50	D	0.039/0.079/0.158	0.256/0.512/1.025	0.512/1.025/2.050	2.00	+1.02 output WP (Market)	value 1.63x frame; durable: toggle pays full value (items pay 1/4)
+
+=== 4. goods whose goodValue != tier frame (policy goodValueOf / bench wpOf use the frame) ===
+cost materials: wood value 1.00 frame 1.00, planks value 2.00 frame 2.00, stone value 2.00 frame 2.00, iron value 5.50 frame 4.00, clay value 4.00 frame 4.00
+43 of 75 goods differ: beasts 12.50/8.00, practice weapons 4.50/4.00, games 2.50/2.00, pottery 4.50/4.00, linen 1.50/1.00, leather 2.50/2.00, boots 5.00/2.00, cloak 4.50/4.00, gloves 7.00/4.00, belts and clasps 10.50/4.00, fine clothes 20.50/8.00, fine boots 21.50/8.00, iron 5.50/4.00, steel 8.00/4.00, jewelry 16.50/8.00, iron tools 8.00/4.00, steel tools 10.50/4.00, glassware 6.50/4.00, cages 8.00/4.00, oil 2.50/2.00, soap 5.00/2.00, salve 4.00/2.00, spirits 7.50/4.00, potion 15.50/4.00, fragrance 16.50/8.00, medicines 14.00/8.00, liqueur 14.50/8.00, meal 5.50/4.00, feast 19.00/8.00, roast 11.50/8.00, bread 6.50/4.00, cheese 6.50/4.00, sweets 25.50/8.00, juice 2.50/2.00, beer 7.00/4.00, wine 7.00/4.00, gruel 3.50/2.00, spirit essence 28.50/8.00, lightning essence 12.50/8.00, frost essence 17.00/8.00, fire essence 10.00/8.00, dark essence 21.00/8.00, strong fertilizer 17.00/8.00
+goods with a cheaper alternative recipe than goodValue: meat 3.00<4.00, hides 1.00<2.00, beasts 11.50<12.50, parchment 3.00<4.00, leather 1.50<2.50, boots 4.00<5.00, gloves 6.00<7.00, belts and clasps 9.50<10.50, fine clothes 19.50<20.50, fine boots 19.50<21.50, roast 10.50<11.50, dark essence 20.00<21.00
