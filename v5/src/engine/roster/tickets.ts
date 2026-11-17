@@ -16,9 +16,11 @@ import {
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
 
-export const STRENGTHS: readonly Strength[] = ['guaranteed', 'probably', 'maybe'];
+export const STRENGTHS: readonly Strength[] = ['guaranteed', 'likely', 'probably', 'maybe'];
+/** The strengths a ticket's budget deals, in the order of a budget row's `strength` weights (D-0946: Likely is given only). */
+const DEALT: readonly Strength[] = ['guaranteed', 'probably', 'maybe'];
 /** D-0466 item 2: the word a lean's chip shows. */
-export const STRENGTH_WORD: Record<Strength, string> = { guaranteed: 'Guaranteed', probably: 'Probably', maybe: 'Maybe' };
+export const STRENGTH_WORD: Record<Strength, string> = { guaranteed: 'Guaranteed', likely: 'Likely', probably: 'Probably', maybe: 'Maybe' };
 /** D-0466 item 2: the chance a lean applies (P.tickets.strength). */
 export const leanChance = (l: Pick<Lean, 'strength'>): number => P.tickets.strength[l.strength] ?? 0;
 
@@ -58,7 +60,7 @@ const unitRow = (quality: number): Budget | null => (quality < 1.5 ? null : P.ti
 /** D-0466 item 4: a Material ticket's budget row from its inherent star's whole part. */
 const materialRow = (star: number): Budget => P.tickets.materialBudget[Math.max(1, Math.min(P.tickets.materialBudget.length, Math.floor(star))) - 1]!;
 
-const rollStrength = (r: RngState, row: Budget): Strength => weighted(r, STRENGTHS, k => row.strength[STRENGTHS.indexOf(k)] ?? 0);
+const rollStrength = (r: RngState, row: Budget): Strength => weighted(r, DEALT, k => row.strength[DEALT.indexOf(k)] ?? 0);
 /** A lean's star in its row's range, weight P.tickets.leanStarDecay^steps from the range's low end. */
 function leanStar(r: RngState, row: Budget): number {
   const [lo, hi] = row.star, stars: number[] = [];

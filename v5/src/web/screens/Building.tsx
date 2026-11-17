@@ -9,8 +9,8 @@
 import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
-import { BUILDINGS } from '../../engine/data';
-import { OFFICE, P, PIT, RESOURCE_GLYPH, TORTURE, YARD, handling, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes
+import { BUILDINGS, raceLabel } from '../../engine/data';
+import { OFFICE, P, PIT, RESOURCE_GLYPH, TORTURE, YARD, handling, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, timesText
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -139,25 +139,47 @@ function HuntFor({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
 }
 
 /**
- * D-0669, D-0690: the Inn's Wanted notice, once bought: the skill it looks for in the open (or "not looking"), its price, and a
- * picker of every skill (the sk choices, SkillIcon and name) with Stop (skx). The odds with and without it are in How it adds up.
+ * D-0669, D-0690, D-0939: the Inn's notices, once bought: what each looks for in the open (a skill, a race, a gender; or "any"), and
+ * a picker for each (the sk / rc / gd choices, icon and name) with Stop (skx / rcx / gdx). Each named one is a free lean on every recruit.
  */
-function WantedNotice({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+const NOTICES = [
+  { t: 'innSeek', key: 'skill', title: 'Skill', stop: 'skx', strength: () => P.quest.innSeekStrength },
+  { t: 'innRace', key: 'race', title: 'Race', stop: 'rcx', strength: () => P.quest.innRaceStrength },
+  { t: 'innGender', key: 'gender', title: 'Gender', stop: 'gdx', strength: () => P.quest.innGenderStrength },
+] as const;
+function noticeIcon(key: string, v: string) {
+  return key === 'skill' ? <SkillIcon skill={v} /> : <span aria-hidden="true">{leanIcon({ group: 'Trait', kind: key as 'race' | 'gender', name: v })}</span>;
+}
+const noticeName = (key: string, v: string): string => (key === 'skill' ? v : key === 'race' ? raceLabel(v) : gendersWord(v).charAt(0).toUpperCase() + gendersWord(v).slice(1));
+function NoticeRow({ s, cs, send, n }: { s: GameState; cs: Choice[]; send: Send; n: (typeof NOTICES)[number] }) {
   const [at, setAt] = useState<HTMLElement | null>(null);
-  const picks = cs.filter(c => c.cmd.t === 'innSeek' && (c.cmd as { skill: string | null }).skill), stop = byId(cs, 'skx');
+  const picks = cs.filter(c => c.cmd.t === n.t && (c.cmd as Record<string, unknown>)[n.key]), stop = byId(cs, n.stop);
   if (!picks.length && !stop) return null;
-  const seek = s.base.buildings.Inn?.seek ?? null;
+  const b = s.base.buildings.Inn, now = (n.key === 'skill' ? b?.seek : n.key === 'race' ? b?.seekRace : b?.seekGender) ?? null;
   return (
-    <Panel title="Wanted notice" icon="📜" testid="inn-seek"
-      right={<><button type="button" className="btn small go" data-testid="inn-seek-pick" onClick={e => setAt(e.currentTarget)}>{seek ? 'Change ▸' : 'Name a skill ▸'}</button>{stop && <ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn>}</>}>
-      <p className="bs-seekline" data-testid="inn-seek-now">{seek ? <>Looking for <SkillIcon skill={seek} /> <b>{seek}</b>: every recruit comes with it, at its lowest star.</> : 'Not looking for a skill: recruits come with any skills.'}</p>
-      <p className="note">The price: while a skill is named, the named skill comes at its lowest star and the star odds read {P.quest.innSeekRows} work lower (How it adds up shows both). Skills that start at 3★ or more cannot be named.</p>
-      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title="Look for" testid="inn-seek-pop">
+    <div className="bs-seekline" data-testid={`inn-seek-${n.key}`}>
+      <span className="bs-seekwhat">{n.title}:</span>
+      {now ? <b className="bs-seeknow">{noticeIcon(n.key, now)} {noticeName(n.key, now)} <span className="bs-seekodds">{Math.round(P.tickets.strength[n.strength()] * 100)}%</span></b> : <span className="bs-seeknow off">any</span>}
+      <span className="bs-seekbtns">
+        <button type="button" className="btn small go" data-testid={`inn-seek-pick-${n.key}`} onClick={e => setAt(e.currentTarget)}>{now ? 'Change ▸' : `Name a ${n.title.toLowerCase()} ▸`}</button>
+        {stop && <ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn>}
+      </span>
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={`Look for a ${n.title.toLowerCase()}`} testid={`inn-seek-pop-${n.key}`}>
         <div className="jb-picks bs-seekpicks">{picks.map(c => {
-          const k = (c.cmd as { skill: string }).skill;
-          return <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}><SkillIcon skill={k} /><span className="jb-pname">{k}</span></button>;
+          const v = (c.cmd as Record<string, unknown>)[n.key] as string;
+          return <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}>{noticeIcon(n.key, v)}<span className="jb-pname">{noticeName(n.key, v)}</span></button>;
         })}</div>
       </Popover>
+    </div>
+  );
+}
+function WantedNotice({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const open = NOTICES.filter(n => cs.some(c => c.cmd.t === n.t));
+  if (!open.length) return null;
+  return (
+    <Panel title="Wanted notice" icon="📜" testid="inn-seek">
+      {open.map(n => <NoticeRow key={n.t} s={s} cs={cs} send={send} n={n} />)}
+      <p className="note" data-testid="inn-seek-now">Name one and each recruit is likely to have it: {open.map(n => `${n.title.toLowerCase()} ${timesText(n.strength())}`).join(', ')}. Free: the star odds stay as they are.</p>
     </Panel>
   );
 }
@@ -204,7 +226,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek'];
+const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'innRace', 'innGender'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {

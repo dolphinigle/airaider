@@ -112,12 +112,13 @@ export type TicketKind = 'recruit' | 'captive' | 'material';
 export type FindKind = TicketKind | 'relic';
 export type FindAt = 'drop' | 'reveal' | 'prize';
 
-/** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Probably 75%, Maybe 40%). */
-export type Strength = 'guaranteed' | 'probably' | 'maybe';
+/** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Likely 85%, Probably 75%, Maybe 40%). D-0946: Likely is
+ *  given only (the Inn's Race and Gender notices), never dealt. */
+export type Strength = 'guaranteed' | 'likely' | 'probably' | 'maybe';
 /** D-0466 item 1: a lean's group: Skill (a unit's with a star; a Material's without), Trait (any non-skill: race, gender, body, a Material's Type), and a Material's found qualities (starred). */
 export type LeanGroup = 'Skill' | 'Trait' | 'Element' | 'Style' | 'Attribute';
 /** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
-export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type'; exact?: true } // exact (D-0712: the Wanted notice's skill): the skill lands on `star` exactly, the curve never raises it
+export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type' }
 /** A unit's lean after its reveal (D-0466 item 3): `hit` its strength roll; `got` the star a skill lean's skill landed on (absent: not held). */
 export interface LeanResult extends Lean { hit: boolean; got?: Star }
 

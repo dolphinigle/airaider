@@ -20,13 +20,13 @@ import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic
 import type { NodeDef } from '../engine/base/tree';
 import {
   P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, innSeekOpen, innSeekable, placeTier, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
+  healFee, innSeekOpen, INN_SEEK_NODE, placeTier, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, YARD, ORDER_SKILL, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
@@ -65,6 +65,7 @@ export const HABITS = {
   bedsWant: 85,           // D-0799: the Infirmary's Patient beds upgrade, an early buy (the beds heal injuries)
   hardWant: 88,           // D-0804: the War Room's Hard quests upgrade, an early buy (the hard quest is won about 93% and pays the most a week)
   nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (a fourth, richest card)
+  squad3Want: 84,         // D-0940: the War Room's Squads of three upgrade, once three fighters are fit to go (a third seat on every card: more pay)
   nightmareLastWin: 0.4,  // E-0355 (D-0828: one try): in the nightmare's last week on the board the squad goes at these odds (it is lost unsent anyway); before it, at minWin like any card
   // E-0355 (D-0810, D-0812: both playstyles must work): 'some' plays as before; 'none' never builds the Captive Quarters (no pens, no
   // thralls); 'many' is a thrall company: the Quarters, the pens and the Torture Chamber early, cells before rooms, mercs held at manyMercs
@@ -1458,17 +1459,16 @@ function seekWanted(s: GameState): string | null {
   const units = [...allUnits(s), ...s.roster.met];
   // E-0355: masters short (one Intimidation merc for 8 thralls, the thrall company with 0-1 masters): the notice names their skill
   const mj = JOBS[TORTURE]?.[0]?.skill;
-  if (mj && mastersShort(s) && innSeekable(mj as SkillName) && !s.roster.met.some(m => !m.captive && canWork(m, JOBS[TORTURE]![0]!))) return mj;
+  if (mj && mastersShort(s) && !s.roster.met.some(m => !m.captive && canWork(m, JOBS[TORTURE]![0]!))) return mj;
   // D-0857: captives wait in the pens and no hand converts one within the habit's weeks: the notice names the wanted order's skill
   if (!wardDepth && wardOpen(s) && s.roster.pens.length && !wardOf(s)) {
     wardDepth++;
     try {
       const order = wardOrders(s)[0], k = order && ORDER_SKILL[order];
-      if (k && innSeekable(k) && !wardPick(s, wardHand(s)) && !s.roster.met.some(m => !m.captive && m.skills[k])) return k;
+      if (k && !wardPick(s, wardHand(s)) && !s.roster.met.some(m => !m.captive && m.skills[k])) return k;
     } finally { wardDepth--; }
   }
-  // D-0712: never a skill the notice cannot name (a 3★-minimum one)
-  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && innSeekable(j.skill as SkillName) && !units.some(u => canWork(u, j))) return j.skill;
+  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && !units.some(u => canWork(u, j))) return j.skill;
   if (!fighterShort(s)) return null;
   const held = (k: string): number => s.roster.mercs.filter(m => m.battle.some(x => x.skill === k)).length;
   return (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).reduce((a, k) => (held(k) < held(a) ? k : a));
@@ -1824,6 +1824,11 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || bs.tier < placeTier(b); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
+  // D-0940: Squads of three once three fighters are fit to go, and the War Room's tier-2 step that opens it (E-0367: at the 70 of the
+  // way-to-Nightmare rule the step waited 30-70 weeks behind other buys with gold piling)
+  const squad3 = !bs.nodes[SQUAD3_NODE] && s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length >= 3;
+  if (n.id === SQUAD3_NODE) return squad3 ? HABITS.squad3Want : 0;
+  if (b === 'War Room' && kind === 'tier' && n.id === `t${treeOf(b).find(x => x.id === SQUAD3_NODE)?.tier}` && squad3) return HABITS.squad3Want;
   // D-0804: the War Room's steps to tier 3 are the way to the Nightmare quests upgrade: wanted a little below it once Hard quests stands
   if (b === 'War Room' && kind === 'tier' && (n.id === 't2' || n.id === 't3') && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
   if (AVENUE_OF[b]) { const v = avenueNode(s, b, kind, staffed); if (v != null) return v; } // the gold avenues' upgrades are the player's spec (D-0409)
@@ -1849,7 +1854,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
-      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
+      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,

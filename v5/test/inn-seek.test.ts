@@ -1,13 +1,13 @@
-// D-0669, D-0690, D-0712: the Inn's Wanted notice (its tier-1 upgrade): name a skill, every recruit comes with it at its lowest star,
-// the odds read lower; a skill that starts at 3★ or more cannot be named.
+// D-0669, D-0690, D-0939: the Inn's Wanted notice (its tier-1 upgrade): name any skill and every recruit's ticket leans to it, free
+// (the odds at the Inn's full work); the tier-2 Race and Gender notices add a free race and gender lean.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step, workDoes } from '../src/engine';
 import type { GameState } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { makeBuilding, nodeCost, treeOf } from '../src/engine/base';
-import { ALL_SKILLS, type SkillName } from '../src/engine/data';
+import { ALL_SKILLS, GENDERS, RACES } from '../src/engine/data';
 import { minStar } from '../src/engine/roster/tickets';
-import { INN_SEEK_NODE, innDealSteps, innSeek, innSeekable, innSteps, rowMeanStar, starRow } from '../src/engine/roster';
+import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, innLeans, innRace, innSeek, innTicket, newMerc } from '../src/engine/roster';
 import { nextWeekQuest } from '../src/engine/quest';
 
 /** A game with an Inn at work 5 (steps 4), the Wanted notice bought or not, on the Inn's screen. */
@@ -20,77 +20,71 @@ function inn(bought: boolean, seek?: string): GameState {
   s.screen = { name: 'building', id: 'Inn' };
   return s;
 }
-const seekIds = (s: GameState): string[] => choices(s).filter(c => c.cmd.t === 'innSeek').map(c => c.id);
+const ids = (s: GameState, t: string): string[] => choices(s).filter(c => c.cmd.t === t).map(c => c.id);
+/** The Inn's next recruit ticket and the recruit rolled with it (D-0721), on a fresh rng. */
+function recruit(s: GameState, seed: number) {
+  s.rng = newGame({ seed }).rng;
+  nextWeekQuest(s, []);
+  const t = s.roster.tickets.at(-1)!;
+  return { t, m: s.roster.hidden![t.id]! };
+}
 
-describe('the Inn\'s Wanted notice (D-0669, D-0690)', () => {
-  it('is a tier-1 node of the Inn, priced as every first upgrade (Prestige, goods and gold of the tier-1 "other" row)', () => {
+describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
+  it('is a tier-1 node of the Inn, priced as every first upgrade; the Race and Gender notices tier-2 nodes', () => {
     const n = treeOf('Inn').find(x => x.id === INN_SEEK_NODE)!;
-    expect(n).toBeTruthy();
     expect(n.tier).toBe(1);
     expect(n.parent).toBe('b');
     const c = nodeCost('Inn', n, 0);
     expect(c.prestige).toBe(P.prestige.otherNode[0]);
     expect(c.gold).toBe(P.base.cost.other![0]![1]);
-  });
-
-  it('its commands are listed only once it is bought: every skill it can name, then Stop once one is named', () => {
-    expect(seekIds(inn(false))).toEqual([]);
-    const s = inn(true), named = ALL_SKILLS.filter(innSeekable);
-    expect(named.length).toBe(ALL_SKILLS.length - 1); // D-0712: Alchemy (3★ minimum) is the one left out
-    expect(innSeekable('Alchemy')).toBe(false);
-    expect(seekIds(s).length).toBe(named.length);
-    expect(choices(s).some(x => x.cmd.t === 'innSeek' && (x.cmd as { skill: string }).skill === 'Alchemy')).toBe(false);
-    expect(step(s, { t: 'innSeek', skill: 'Alchemy' }).events.some(e => e.t === 'error')).toBe(true);
-    expect(innSeek(inn(true, 'Alchemy'))).toBeNull(); // a save that named it: the notice looks for nothing
-    expect(seekIds(s)).not.toContain('skx');
-    const c = choices(s).find(x => x.cmd.t === 'innSeek' && (x.cmd as { skill: string }).skill === 'Doctor')!;
-    const r = step(s, c.cmd);
-    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
-    expect(r.state.base.buildings.Inn!.seek).toBe('Doctor');
-    expect(innSeek(r.state)).toBe('Doctor');
-    expect(seekIds(r.state)).toContain('skx');
-    expect(seekIds(r.state).length).toBe(named.length); // the named one drops out, Stop comes in
-    const off = step(r.state, { t: 'innSeek', skill: null }).state;
-    expect(off.base.buildings.Inn!.seek).toBeUndefined();
-    expect(step(inn(false), { t: 'innSeek', skill: 'Doctor' }).events.some(e => e.t === 'error')).toBe(true);
-  });
-
-  it('reads the odds P.quest.innSeekRows work lower while a skill is named, never below the first row', () => {
-    expect(innDealSteps(inn(true))).toBe(innSteps(inn(true)));            // bought, nothing named: the open table
-    expect(innDealSteps(inn(true, 'Doctor'))).toBe(innSteps(inn(true)) - P.quest.innSeekRows);
-    expect(innDealSteps(inn(false, 'Doctor'))).toBe(innSteps(inn(false))); // a stale name without the node does nothing
-    const low = inn(true, 'Doctor');
-    low.base.output.Inn = 1.5;
-    expect(innDealSteps(low)).toBe(0);
-    expect(rowMeanStar(innDealSteps(inn(true, 'Doctor')))).toBeLessThan(rowMeanStar(innSteps(inn(true))));
-    // both odds rows in the open, on the Inn's work lines
-    const lines = workDoes(inn(true, 'Doctor'), 'Inn')!.join('\n');
-    expect(lines).toContain('Looking for Doctor');
-    expect(lines).toContain(`read ${P.quest.innSeekRows} work lower`);
-    expect(lines).toContain('every recruit comes with it at its lowest star (2★)'); // D-0712, in the open
-    expect(workDoes(inn(true), 'Inn')!.join('\n')).toContain('the named skill comes at its lowest star');
-    expect(workDoes(inn(true), 'Inn')!.join('\n')).toContain('Looking for a skill');
-    expect(workDoes(inn(false), 'Inn')!.join('\n')).not.toContain('Looking for');
-    expect(starRow(0)[0]).toBeGreaterThan(starRow(2)[0]!);
-  });
-
-  it('D-0712: every recruit it brings holds the named skill at EXACTLY its minimum star, fixed when the ticket is made (its recruit rolled then)', () => {
-    let other = 0;
-    for (const skill of ['Doctor', 'Magic', 'Melee', 'Cooking', 'Nature', 'Lore']) {
-      for (let i = 0; i < 25; i++) {
-        const s = inn(true, skill);
-        s.rng = newGame({ seed: 500 + i }).rng;
-        nextWeekQuest(s, []);
-        const t = s.roster.tickets.at(-1)!;
-        expect(t.from).toBe('inn');
-        const leans = t.leans.filter(l => l.group === 'Skill' && l.name === skill);
-        expect(leans).toEqual([{ group: 'Skill', name: skill, star: minStar(skill as SkillName), strength: 'guaranteed', exact: true }]); // a dealt lean on it gave way
-        const m = s.roster.hidden![t.id]!; // D-0721: the recruit, rolled with the ticket
-        expect(m.skills[skill as SkillName]?.star).toBe(minStar(skill as SkillName));
-        other += Object.entries(m.skills).filter(([k, x]) => k !== skill && (x?.star ?? 1) > 1.5).length;
-      }
+    for (const id of [INN_RACE_NODE, INN_GENDER_NODE]) {
+      const x = treeOf('Inn').find(y => y.id === id)!;
+      expect(x.tier).toBe(2);
+      expect(nodeCost('Inn', x, 0).prestige).toBe(P.prestige.otherNode[1]);
     }
-    expect(other).toBeGreaterThan(0); // the other skills still roll on the curve
+  });
+
+  it('its commands are listed only once it is bought: every skill (3★-minimum ones too), then Stop once one is named', () => {
+    expect(ids(inn(false), 'innSeek')).toEqual([]);
+    const s = inn(true);
+    expect(ids(s, 'innSeek').length).toBe(ALL_SKILLS.length);
+    expect(ids(s, 'innSeek')).not.toContain('skx');
+    const r0 = step(s, { t: 'innSeek', skill: 'Alchemy' }); // D-0939 item 2: a 3★-minimum skill can be named
+    expect(r0.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(innSeek(r0.state)).toBe('Alchemy');
+    const r = step(s, { t: 'innSeek', skill: 'Doctor' });
+    expect(r.state.base.buildings.Inn!.seek).toBe('Doctor');
+    expect(ids(r.state, 'innSeek')).toContain('skx');
+    expect(ids(r.state, 'innSeek').length).toBe(ALL_SKILLS.length); // the named one drops out, Stop comes in
+    expect(step(r.state, { t: 'innSeek', skill: null }).state.base.buildings.Inn!.seek).toBeUndefined();
+    expect(step(inn(false), { t: 'innSeek', skill: 'Doctor' }).events.some(e => e.t === 'error')).toBe(true);
+    expect(step(s, { t: 'innSeek', skill: 'Juggling' }).events.some(e => e.t === 'error')).toBe(true);
+  });
+
+  it('no price: the odds line and the ticket\'s quality are the same with a skill named; the lines say what it looks for', () => {
+    const lines = workDoes(inn(true, 'Doctor'), 'Inn')!;
+    expect(lines[1]).toBe(workDoes(inn(true), 'Inn')![1]); // the odds row at the Inn's full work
+    expect(lines.join('\n')).toContain('looking for Doctor');
+    expect(workDoes(inn(true), 'Inn')!.join('\n')).toContain('not looking for a skill');
+    expect(workDoes(inn(false), 'Inn')!.join('\n')).not.toContain('Wanted notice');
+    // the same rng: the named skill's lean added on top of the very leans dealt without it (a dealt lean on the skill gives way)
+    const a = recruit(inn(true, 'Doctor'), 77).t, b = recruit(inn(true), 77).t;
+    expect(a.leans.filter(l => l.name !== 'Doctor')).toEqual(b.leans.filter(l => l.name !== 'Doctor'));
+    expect(a.leans).toContainEqual({ group: 'Skill', name: 'Doctor', star: minStar('Doctor'), strength: P.quest.innSeekStrength });
+  });
+
+  it('D-0939 item 1: the named skill is a lean, not a guarantee: it misses sometimes and rolls its star from its lowest star up', () => {
+    let has = 0, miss = 0, above = 0;
+    const n = 120;
+    const s = inn(true, 'Cooking'); // one rng stream (fresh games' rngs on nearby seeds draw alike)
+    for (let i = 0; i < n; i++) {
+      const m = newMerc(s, { leans: innTicket(s).leans });
+      const k = m.skills.Cooking;
+      if (k && k.star > 1) { has++; if (k.star > minStar('Cooking')) above++; expect(k.star).toBeGreaterThanOrEqual(minStar('Cooking')); } else miss++;
+    }
+    expect(miss).toBeGreaterThan(0);
+    expect(has / n).toBeGreaterThan(0.6); // Probably (75%), plus the times the deal brings it anyway
+    expect(above).toBeGreaterThan(0);     // the curve raises it (no exact lowest star)
   });
 
   it('off (bought, nothing named) deals exactly the ticket the Inn dealt before', () => {
@@ -101,3 +95,65 @@ describe('the Inn\'s Wanted notice (D-0669, D-0690)', () => {
     expect(clone(a.rng)).toEqual(clone(b.rng));
   });
 });
+
+describe('D-0939 item 3: the Race and Gender notices', () => {
+  const both = (): GameState => {
+    const s = inn(false);
+    s.base.buildings.Inn!.nodes.t2 = 1; // a tier-2 node runs under its tier step
+    s.base.buildings.Inn!.nodes[INN_RACE_NODE] = 1;
+    s.base.buildings.Inn!.nodes[INN_GENDER_NODE] = 1;
+    return s;
+  };
+
+  it('are listed only with their upgrade, each naming a real race or gender, independently of the skill notice', () => {
+    expect(ids(inn(true), 'innRace')).toEqual([]);
+    expect(ids(inn(true), 'innGender')).toEqual([]);
+    expect(step(inn(true), { t: 'innRace', race: 'wolfkin' }).events.some(e => e.t === 'error')).toBe(true);
+    const s = both();
+    expect(ids(s, 'innSeek')).toEqual([]); // the skill notice not bought
+    expect(ids(s, 'innRace').length).toBe(RACES.length);
+    expect(ids(s, 'innGender').length).toBe(GENDERS.length);
+    expect(step(s, { t: 'innRace', race: 'goblin' }).events.some(e => e.t === 'error')).toBe(true);
+    expect(step(s, { t: 'innGender', gender: 'robot' }).events.some(e => e.t === 'error')).toBe(true);
+    let r = step(s, { t: 'innRace', race: 'wolfkin' }).state;
+    r = step(r, { t: 'innGender', gender: 'woman' }).state;
+    expect(innRace(r)).toBe('wolfkin');
+    expect(ids(r, 'innRace')).toContain('rcx');
+    expect(ids(r, 'innGender')).toContain('gdx');
+    expect(innLeans(r)).toEqual([
+      { group: 'Trait', kind: 'race', name: 'wolfkin', strength: P.quest.innRaceStrength },
+      { group: 'Trait', kind: 'gender', name: 'woman', strength: P.quest.innGenderStrength },
+    ]);
+    expect(workDoes(r, 'Inn')!.join('\n')).toContain('looking for Wolfkin');
+    expect(workDoes(r, 'Inn')!.join('\n')).toContain('looking for women');
+    const off = step(step(r, { t: 'innRace', race: null }).state, { t: 'innGender', gender: null }).state;
+    expect(innLeans(off)).toEqual([]);
+  });
+
+  it('a named race or gender applies only while its upgrade runs, and steers most recruits', () => {
+    const stale = inn(true);
+    stale.base.buildings.Inn!.seekRace = 'wolfkin';
+    expect(innLeans(stale)).toEqual([]); // named on a save without the upgrade: nothing
+    let wolf = 0, women = 0;
+    const n = 160;
+    const s = both();
+    s.base.buildings.Inn!.seekRace = 'wolfkin';
+    s.base.buildings.Inn!.seekGender = 'woman';
+    for (let i = 0; i < n; i++) {
+      const m = newMerc(s, { leans: innTicket(s).leans });
+      if (m.traits.some(t => t.kind === 'race' && t.name === 'wolfkin')) wolf++;
+      if (m.traits.some(t => t.kind === 'gender' && t.name === 'woman')) women++;
+    }
+    expect(wolf / n).toBeGreaterThan(0.6);
+    expect(women / n).toBeGreaterThan(0.7);
+    expect(wolf).toBeLessThan(n); // a lean, not a guarantee
+  });
+
+  it('cost nothing: the leans dealt with them are the ones dealt without (bar a dealt race or gender lean, which gives way)', () => {
+    const a = both(), b = inn(false);
+    a.base.buildings.Inn!.seekRace = 'elf';
+    const ta = recruit(a, 31).t, tb = recruit(b, 31).t;
+    expect(ta.leans.filter(l => l.kind !== 'race')).toEqual(tb.leans.filter(l => l.kind !== 'race'));
+  });
+});
+
