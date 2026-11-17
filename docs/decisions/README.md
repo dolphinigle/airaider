@@ -799,4 +799,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0920](D-0920-the-tier-budget-frame-is-a-guideline-not-a-hard-rule.md) | The tier budget (goods framed 1 / 2 / 4 / 8 WP by tier) is a guideline, not a hard rule | accepted | designer | 2026-11-17 |
 | [D-0921](D-0921-balance-is-budgeted-in-wp-a-week-per-unit-by-tier-guiderails-everywhere.md) | Balance is budgeted in WP a week per unit, by tier; production effectiveness by tier too; budgets are guiderails so there is no wrong way to play | accepted | designer | 2026-11-17 |
 | [D-0922](D-0922-one-spine-expected-wp-per-merc-week-by-week-and-tier-drives-every-budget.md) | One spine, the expected WP a merc produces a week by week and tier, drives every budget, quest rewards included; a Fable agent rewrites the budget guide | accepted | designer | 2026-11-17 |
+| [D-0923](D-0923-the-spine-is-keyed-by-merc-level-not-by-week.md) | The budget spine is keyed by merc level, not by week | accepted | designer | 2026-11-17 |
 <!-- index:end -->
