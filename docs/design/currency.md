@@ -15,9 +15,12 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 ## Rules
 1. **An item's rarity is the highest star it can raise a skill to** (FT-010, designer 2026-11-17): a 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
 2. **For now the spine counts about two items a run that raise a skill to 4★** (D-0950); 4★ recruits stay special and most workers aim at 3 to 3.5★ (D-0951).
+3. **Items that raise a merc are always risk-free**, at every rarity, the 4★ raise included (D-0961). Goal 3 holds by their rarity, not by risk.
+4. **The gambling items are their own kinds, used on tickets** before the reveal, maybe on relics (D-0960, D-0961). A ticket keeps its pre-rolled result; gambling on it deletes that result and rolls a new one (D-0960).
+5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 
 ## Open (not decided)
+- The item classes, listed against Path of Exile's currency (next).
 - What each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
-- The list of items and their conditions (FT-012), random or chosen outcomes.
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
-- Whether the forge's Material currencies stay in this family.
+- Relics as a gambling place (D-0960's "maybe"), with the forge's Material currencies.
