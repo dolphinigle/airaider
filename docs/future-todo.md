@@ -113,14 +113,15 @@ The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx wa
 - **The designer's shape (2026-11-17, verbatim):** "so for example, balancing wise the "wp cost per merc" for each tiered goods is per tier right? (eg say 0.1 wp for t1, 1 wp for t2, ...) -- when you unlock T2, there should be an upgrade that allows you to increase wood spending to T2 amount, which increases the morale amount apporpriately". So the steps follow the tiers. Once a need's T2 is unlocked, an upgrade lets a T1 item (wood, say) draw at T2's X, and that item then gives Morale to match. The same holds at T3 and T4. Claude's reading: Morale to match means about what a T2 item gives at that X.
 - To design then: whether "more" is a per-item step (x1, x2) or a per-need setting; which needs allow it (food first); how much Morale each step gives; whether it unlocks later by a named upgrade (D-0799, unlock by clicking); how it shows in both UIs. Balance it against the spine (balance.md section 5) like any other draw.
 
-## FT-015 — Battle tonics: consumables that change a quest's outcome, giving the player agency over quests
+## FT-015 — Battle tonics: items a unit carries on a quest, to change its outcome and give the player agency
 
 **Status:** future todo, not designed · **Reported:** 2026-11-17 · **Kept apart from the currency brainstorm** (designer)
 
 While the currency items were being brainstormed (design/currency.md), I proposed a battle tonic: a consumable used on a merc before the squad leaves that buffs it for that one quest, for example more Power, or getting back up once from 0 HP. The designer, 2026-11-17, verbatim: "battle tonic is extremely good idea, it can be used to alter quest outcomes. pls put this idea somewhere, but not part of this brainstorming. but excellent idea, fixes a core issue with quests where player has no agency."
 
+- **The concept (designer, 2026-11-17, verbatim):** "battle tonics concept is, when you assign units to quests, you can let them carry ITEMS. these are those class of items." So when the player assigns units to a quest, each can carry items, and battle tonics are the class of items carried.
 - **The core issue it fixes:** the quest is an autobattle the player only watches. After picking the quest and the squad, the player has no say in how it goes. Tonics let the player spend something to tip a quest they care about.
-- To design then: what tonics exist (Power, a second wind, against a quest's twist or foe class), how they show on the win ring (`estimateQuest`, which simulates the real fight), where they come from and what they cost, and whether the auto-player uses them. Combat: [design/combat.md](design/combat.md); quests: [design/quests.md](design/quests.md).
+- To design then: how many items a unit carries, when they are used in the fight; what tonics exist (Power, a second wind, against a quest's twist or foe class), how they show on the win ring (`estimateQuest`, which simulates the real fight), where they come from and what they cost, and whether the auto-player uses them. Combat: [design/combat.md](design/combat.md); quests: [design/quests.md](design/quests.md).
 
 ## FT-016 — Timed base buffs as currency items, designed with the weekly events
 
