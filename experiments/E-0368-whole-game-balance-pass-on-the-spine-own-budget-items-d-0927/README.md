@@ -123,7 +123,7 @@ The merged tree carries the builder's D-0939 / D-0940 (its E-0367: 3-5 rungs und
 
 **Seed 1 x 240, the default company:** rungs 23 / 38 / 53 at weeks 60 / 120 / 240 on main, 22 / 35 / 50 here; Morale-walled 10% and 6%; the upper Morale goods 54% and 61% home-made over the game; gold held at a band's end 1.0-4.3 weeks of income on main and 0.9-2.6 here; the idle-gold metric (over 2,000 with the goal not short of gold) 56% and 83% of weeks after 120, while the gold is spent (3,143 a week against 3,007 coming in at weeks 211-240; the Market's goods 62% of it); the first 4★ prize recruit at week 112 on main and 130 here.
 
-**Seed 1 x 240, the thrall company:** rungs 20 / 34 / 53 at weeks 60 / 120 / 240 (main's thrall run below, when it lands); Morale-walled 17%; gold held 2.5-3.5 weeks of income late; the idle-gold metric 90% of weeks after 120; weeks with thralls unhandled 9 of 240.
+**Seed 1 x 240, the thrall company:** rungs 21 / 34 / 46 at weeks 60 / 120 / 240 on main, 20 / 34 / 53 here; Morale-walled 26% and 17%; weeks with thralls unhandled 78 and 9 of 240; the idle-gold metric 33% and 90% of weeks after 120 (gold held 2.5-3.5 weeks of income late here); deaths 2 and 0.
 
 Spine reads (default, weeks 91-120): mean merc Lv 11.2, spine 4.8 WP; a production hand works 1.9 WP (39% of the spine); Effectiveness production hands +24%, all workers +34%; the Job skill's mean star 1.5 production, 1.9 all workers. By game, the hand's WP and the rungs go together (`wpmerc.mjs`: the best hands' seeds 4, 1 at 34-35 rungs; seed 3 at 1.8 WP on 30).
 
