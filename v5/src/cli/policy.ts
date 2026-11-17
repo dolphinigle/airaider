@@ -47,7 +47,7 @@ export const HABITS = {
   // against 0: `npm run -s cli -- bench --seeds 6 --weeks 60 --set HABITS.overManpower=1`, or the experiment's compare.ts.
   overManpower: 0,
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
-  injuryCost: 0.5,        // a merc downed costs this × the easy quest's budget in the quest's value
+  injuryCost: 0.4,        // a merc downed costs this × the easy quest's budget in the quest's value (E-0371: 0.5 -> 0.4 with easy's pay 2.5 -> 3.2, the same gold a down)
   deathCost: 0,           // B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
   maxInjuriesToGo: 1,     // a merc with more injuries than this stays home
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
@@ -2641,7 +2641,7 @@ function marketAct(s: GameState): Act | null {
     if (c.cmd.t !== 'buyWare') continue;
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
     // E-0371 (the artifact: "gold can still pack a quest"): the goods of the items this board's packs would take, up to two packs' worth
-    if (w.good && (s.stock[w.good] ?? 0) < (packNeed.get(w.good) ?? 0) && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
+    if (w.good && (s.stock[w.good] ?? 0) < (packNeed.get(w.good) ?? 0) && s.gold - price >= goldReserve(s)) return { at, cmd: c.cmd }; // ahead of the goal's saving: a pack turns a lost card into a won one
     if (w.good && lacks.has(w.good) && s.gold - price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
     // this bought ~110 g of goods a week while Tier 4 steps waited on gold); D-0458 (D-0456 item 1): a good only a ration whose

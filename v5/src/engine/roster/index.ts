@@ -810,13 +810,15 @@ export function restockMarket(s: GameState): Ware[] {
   // Arsenal has unlocked stand on the stall too, so a company that does not make them can buy a quest's pack at the markup
   const ars = s.base.buildings[P.items.building], arsAct = ars ? activeNodes(s, ars) : {};
   const itemGoods = BATTLE_ITEMS.filter(d => (arsAct[`special:${d.unlock}`] ?? 0) > 0).flatMap(d => d.goods);
-  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods, ...itemGoods])];
+  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
   // D-0329 ("SMALL amount of items"): without a Trader only the low-tier standing goods sell, in the smallest bundle; the Trader
   // opens the rest and the tier's bundle
   for (const g of standing) {
     const small = (GOODS[g]?.tier ?? 1) <= ro.marketSmallGoodTier;
     out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty), needsTrader: !small, small: small && qty > smallQty ? { qty: smallQty, price: goodsPrice(g, smallQty) } : null }));
   }
+  // E-0371: an unlocked item's good not already standing: a pack's small bundle (P.roster.marketItemQty), no Trader needed
+  for (const g of [...new Set(itemGoods)].filter(x => !standing.includes(x))) { standing.push(g); out.push(ware({ kind: 'goods', ticket: null, good: g, qty: ro.marketItemQty, price: goodsPrice(g, ro.marketItemQty), needsTrader: false })); }
   const worked = buildingOutput(s, 'Market') > 0, odds = ro.marketTicket;
   // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
   const ticketAt = chance(r, worked ? traderTicketChance(mt) : odds.none) ? P.start.marketWares - 1 : -1; // D-0811: by the Market's tier with a Trader

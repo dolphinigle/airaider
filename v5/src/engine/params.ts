@@ -47,10 +47,10 @@ export const P = {
     // worth in WP, the kinds it deals. Replaces D-0405's flat three offers a week of every kind with a 4-12 WP bundle (the Fourth and
     // Fifth offer upgrades are gone: the tier steps carry the count). Placeholders for the balancer.
     byTier: [
-      { offers: 1, goodTier: 1, supplyWp: [2, 4], kinds: ['supply'] },
-      { offers: 2, goodTier: 2, supplyWp: [3, 8], kinds: ['supply', 'loan', 'captive'] }, // E-0240: the Captive buyer at T2 (at T3 the auto-player never reached it in 120 weeks: 65 captives sold to buyers -> 0)
-      { offers: 3, goodTier: 3, supplyWp: [4, 12], kinds: ['supply', 'loan', 'relic', 'captive'] },
-      { offers: 5, goodTier: 4, supplyWp: [6, 16], kinds: ['supply', 'loan', 'relic', 'captive'] },
+      { offers: 1, goodTier: 1, supplyWp: [4, 8], kinds: ['supply'] }, // E-0371 (D-0993 item 7: the office a real gold road): every Supply bundle x2 (was 2-4 / 3-8 / 4-12 / 6-16 WP)
+      { offers: 2, goodTier: 2, supplyWp: [6, 16], kinds: ['supply', 'loan', 'captive'] }, // E-0240: the Captive buyer at T2 (at T3 the auto-player never reached it in 120 weeks: 65 captives sold to buyers -> 0)
+      { offers: 3, goodTier: 3, supplyWp: [8, 24], kinds: ['supply', 'loan', 'relic', 'captive'] },
+      { offers: 5, goodTier: 4, supplyWp: [12, 32], kinds: ['supply', 'loan', 'relic', 'captive'] },
     ] as { offers: number; goodTier: number; supplyWp: [number, number]; kinds: string[] }[],
     kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds its tier allows (byTier), drawn at random (a Captive buyer only once the pens stand); D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // the Broker's output (WP, last week's) scales what the offers pay: x (1 + payPerWp * (output - 1)), capped at payCap
@@ -60,7 +60,7 @@ export const P = {
     supplyMult: 1.5,         // D-0405: between the good's value (1) and the Market's price (P.quest.marketMarkup, 2)
     maxMult: 1.9,            // no Supply or Relic buyer pays more than this x its value or floor, however high the Broker's output: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
     // Merc loan (D-0405): a merc with the named BASE skill >= level, away the whole week; fee = W(level) x wpToGold x loanFeeMult x pay factor
-    loanFeeMult: 1.5,        // sketch: a gold-only person-week pays more than a person-week of home work (D-0391 rule 3)
+    loanFeeMult: 3,          // E-0371 (D-0993 item 7): 1.5 -> 3, a loaned merc's week near a medium goer's share (no risk, no pack); sketch: a gold-only person-week pays more than a person-week of home work (D-0391 rule 3)
     loanXp: 20,              // sketch: skill XP the loaned merc gains in the skill used (twice a week of work, P.roster.skillXpWork)
     loanOver: 0.35,          // sketch: the chance an ask is one level above the dealt merc's BASE level (possibly unfillable)
     // Relic buyer (D-0405): a relic of the named Type at the star or better, a fixed price = relicMult x the Market floor at the ask
@@ -417,6 +417,7 @@ export const P = {
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
     marketGoodsQty: 5,       // sketch: units in one goods ware
+    marketItemQty: 2,        // E-0371 (the Quest Rework artifact: "gold can still pack a quest"): units in each standing ware of an unlocked battle item's good (about two packs of a medium quest), no Trader needed
     marketStandingQty: [5, 6, 8, 10], // E-0368 (D-0916: home goods the norm; the guide's first lever, the stall's stock): was 5 / 8 / 12 / 16 by Market tier // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
     marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
@@ -557,7 +558,7 @@ export const P = {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
     // E-0370 (D-0991, the artifact section 8: "the pay rises to cover the pack"): medium 4.5 -> 5, hard 7.5 -> 9.3, nightmare 11 -> 15, each the old pay x (1 + P.items.share x
     // the right items it asks: 1 / 2 / 3), so a packed quest nets what it paid before; easy unchanged (it carries nothing, D-0984)
-    budgetDifficulty: { easy: 2.5, medium: 5, hard: 9.3, nightmare: 15 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
+    budgetDifficulty: { easy: 3.2, medium: 5, hard: 9.3, nightmare: 15 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
     budgetLevelCap: 15,
     budgetPerLevel: 0.035,   // E-0368 (balance.md s5 off-budget 3: medium pay 4.1 spines at Lv 1, 8.7 at Lv 14; idle gold after week 120 43-70%): 0.05 -> 0.035, toward a flat multiple; E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.4,      // B2 (D-0477, BT-009, P8; E-0136, E-0138, E-0139): was 0.15; a War Room star is a richer quest (quests.md "Board quality"): a 2★ quest pays about 2x a 1★ late, so the War Room's tiers are a wanted gold sink
@@ -577,7 +578,7 @@ export const P = {
     // the clamp is asymmetric: the easy card never sits above the squad's level)
     worldBase: 5,            // D-0522 (E-0177 r3): Fable's 4 left the world under the competent squad in weeks 31-120 (cards a level easy, the hard sure 63-70% of takes, quest pay 123-127% of the squad-set board's); at 5 pay is 102-107% in weeks 31-120, the hard share 31-48%
     worldPerRung: 0.2,
-    worldClampDown: 2,
+    worldClampDown: 1,       // E-0371: 2 -> 1: with the rungs behind the squad late (25 at week 120) every card sat two levels under it and read 93-96% in weeks 81-120, so no pack mattered
     worldClampUp: 1,
     // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
     levelOffset: { easy: -1, medium: 0, hard: 1, nightmare: 1 } as Record<string, number>, // D-0804: the nightmare at hard's offset, on the world level of the week it was dealt (never eased, D-0750); its foe budget makes it harder
@@ -600,7 +601,7 @@ export const P = {
     // weeks 41-80 read 79-83% at 3.0 (window 50-62%), nightmare 51-58% (aim 27-42% to week 120); 0.1 is about 10 points of a plain squad's odds (E-0220)
     // E-0370 (the quest rework, D-0991): medium 2.3 -> 3.0 and hard 3.2 -> 3.4, so the right pack is what carries a squad (packed odds medium 83%,
     // hard about 59% on the calibration states; empty 72% / 47%); nightmare 3.5 -> 3.0 (its elite mod is the threat now: empty 15%, packed 35%)
-    enemyBudget: { easy: 1.9, medium: 3.9, hard: 3.3, nightmare: 3.0 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    enemyBudget: { easy: 1.7, medium: 3.4, hard: 3.3, nightmare: 2.9 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
@@ -889,7 +890,7 @@ innRows: [
     tierStep: 0.1,           // D-0978 ("formula is same with effectiveness of warhoues"): E = 1 + this a tier step; every item's goods x 1/E
     // D-0991 (Claude's proposal, the artifact section 4): an item's upkeep is this share of the quest's pay (its budget) in its good's
     // value (units = share x pay / the good's unit value in gold), x 1/E; a two-good item splits it half and half
-    share: 0.1,              // E-0371: 0.12 -> 0.1: a pack is mostly three items, and bought at the Market (2x) a 0.12 pack took 72% of the pay in gold
+    share: 0.08,             // E-0371: 0.12 -> 0.08: a pack is mostly three items, and bought at the Market (2x) a 0.12 pack took 72% of the pay in gold
     easySlots: false,        // D-0991 (Claude's proposal, the artifact section 11): an easy quest has no item slots
     bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
     whetstone: 0.25,         // D-0983: +25% damage all quest
