@@ -22,7 +22,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
 8. **No item drops anywhere for now** (D-0964). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
-## Item ideas (brainstorm, D-0962, D-0963, D-0965: no values, drops or sources yet)
+## Item ideas (brainstorm, D-0962, D-0963, D-0965, D-0966: no values, drops or sources yet)
 **Unit items work on mercs, captives and thralls alike; ticket items work on every ticket: recruit, captive and Material** (D-0963).
 
 Kept:
@@ -43,6 +43,11 @@ Kept:
 7. **A relic recombinator** (Path of Exile). It is the only relic item, and its result gets a new name (D-0965).
 8. **A healing potion**, which heals an injury (D-0964, D-0965).
 9. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials (D-0965).
+10. **An attribute trade** (D-0966): +1 to one attribute and −1 to another. The odds tend to flatten the unit's attributes, but by luck it can skew them further.
+11. **A tome of experience** (D-0966): XP for the unit's own level.
+12. **Exalt a ticket** (D-0966): adds a random lean, up to a maximum number of leans, and has a rarity.
+
+Items also come as **shards**, fragments that make up a whole item (D-0966).
 
 The volatile forms of 1 and 2 are chosen risks on a merc; the plain forms stay risk-free (D-0961, D-0962).
 
@@ -51,6 +56,7 @@ Elsewhere: timed base buffs are postponed to FT-016, to be designed with the wee
 Cut for now:
 - add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate (D-0962);
 - raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics and rerolling its Type included), the Craftsmanship polish (D-0965).
+- the ticket recombinator, the writ of freedom (a captive ticket into a recruit), Blessed for Materials, salvaging a relic, the exchange recipe (D-0966).
 
 ## Open (not decided)
 - More item ideas (the brainstorm goes on).
