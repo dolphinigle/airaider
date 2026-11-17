@@ -87,6 +87,12 @@ Cut:
 - **Not planned:** the heavy reroll and the ticket star/skill rerolls. **Postponed:** Reforge, Lift, Add.
 - **The relic combinator** uses no consumables; it costs gold in proportion to the two relics' average value. **No selling** for now.
 
+## Decided by D-0973
+- **A raise adds ½★ a use;** the volatile raise is 50% +½★ / 50% −½★.
+- **Rerolling an attack redoes the AI call** (move, mods and name).
+- **Half stars return;** a half-star consumable drops at the tier between its neighbours (e.g. Rare/Epic); counts smoothed so the 240-week total stays the same (table in D-0973).
+- **X-Mythic** is the final name.
+
 ## Open (not decided)
 - Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
