@@ -813,4 +813,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0934](D-0934-numbers-for-additive-draws-and-spending-levels-x-per-tier-on.md) | Numbers for additive draws and spending levels: a flat Morale price X = 0.018 x tier, a climbing Morale table and Prestige ladder, thralls alike, a ration clock kept, Tier N portions nodes | accepted | claude | 2026-11-17 |
 | [D-0935](D-0935-value-frame-and-chain-premium-every-good-worth-its-tier-fram.md) | Value frame and chain premium: every good worth its tier frame x 1.1 a processing step, a recipe over its frame draws a share of its inputs | accepted | claude | 2026-11-17 |
 | [D-0936](D-0936-morale-price-fixed-the-level-requirement-climbs-instead.md) | A Morale point costs the same WP at every tier; the Morale a level needs climbs steeply instead | accepted | designer | 2026-11-17 |
+| [D-0937](D-0937-finding-better-workers-is-the-midgame-and-late-game-lever.md) | Finding better workers is part of the design in the midgame and late game; the spine budgets for it | accepted | designer | 2026-11-17 |
 <!-- index:end -->
