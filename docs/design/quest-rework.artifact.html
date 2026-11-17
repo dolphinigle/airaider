@@ -1,0 +1,399 @@
+<title>Quest Rework</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column, the Inventory System document's look. Every rule carries a status tag; the battle items are a ledger keyed by the quest trait they answer. */
+:root {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --ink: #1b2230;
+  --muted: #5b6474;
+  --line: #d9dde4;
+  --gold: #a8740d;
+  --gold-soft: #f6ead0;
+  --safe: #1f7a5a;
+  --safe-soft: #dcefe6;
+  --risk: #b23a2e;
+  --risk-soft: #f6dedb;
+  --info: #3c5a99;
+  --info-soft: #e1e8f6;
+  --des: #7a3fb0;
+  --des-soft: #efe3fa;
+  --easy: #3f8f4f; --med: #c08a12; --hard: #d1432f; --night: #8a1c3c;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --des: #c59af0; --des-soft: #2e2140;
+  --easy: #6cc27c; --med: #e9b648; --hard: #ff7a5c; --night: #f2637a; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --des: #c59af0; --des-soft: #2e2140;
+  --easy: #6cc27c; --med: #e9b648; --hard: #ff7a5c; --night: #f2637a; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 940px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: .01em; }
+h1 { font-size: 46px; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 29px; font-weight: 600; }
+h3 { font-size: 21px; font-weight: 600; }
+p { margin: 0; max-width: 70ch; }
+a { color: var(--info); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--info); outline-offset: 3px; border-radius: 4px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+header { display: flex; flex-direction: column; gap: 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-block: 10px; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+.tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 2px; }
+.tag.dec { color: var(--safe); background: var(--safe-soft); }
+.tag.des { color: var(--des); background: var(--des-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.open { color: var(--info); background: var(--info-soft); }
+.chip { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 12px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--panel); white-space: nowrap; }
+.chip.safe { color: var(--safe); background: var(--safe-soft); border-color: transparent; }
+.chip.risk { color: var(--risk); background: var(--risk-soft); border-color: transparent; }
+.chip.gold { color: var(--gold); background: var(--gold-soft); border-color: transparent; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+section { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 78ch; }
+.rules li.dec { border-left-color: var(--safe); }
+.rules li.des { border-left-color: var(--des); }
+.rules li.pro { border-left-color: var(--gold); }
+.rules li.open { border-left-color: var(--info); }
+.rules b { font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--des); background: var(--des-soft); border-radius: 0 10px 10px 0; font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+blockquote cite { font-style: normal; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--des); }
+
+/* the board ladder */
+.ladder { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.stage { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.stage .k { font-family: var(--mono); font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.stage .cards { display: flex; gap: 4px; flex-wrap: wrap; }
+.qc { width: 22px; height: 30px; border-radius: 4px; border: 2px solid var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); }
+.qc.e { --c: var(--easy); } .qc.m { --c: var(--med); } .qc.h { --c: var(--hard); } .qc.n { --c: var(--night); border-style: double; border-width: 4px; }
+.stage .how { font-size: 13px; }
+.dkey { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); align-items: center; }
+.dkey span { display: inline-flex; align-items: center; gap: 6px; }
+.dkey .qc { width: 14px; height: 18px; }
+@media (max-width: 760px) { .ladder { grid-template-columns: 1fr 1fr; } }
+
+/* quest card mock */
+.mock { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; background: var(--panel); border: 2px solid var(--hard); border-radius: 14px; padding: 18px 20px; }
+.mock .head { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.mock .title { font-family: var(--display); font-size: 24px; font-weight: 600; }
+.mock .meta { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.pack { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pslot { border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; background: var(--bg); }
+.pslot.filled { border-style: solid; border-color: var(--safe); }
+.pslot .nm { font-weight: 600; font-size: 14px; }
+.pslot .ln { font-size: 13px; color: var(--muted); }
+.pslot .cost { font-family: var(--mono); font-size: 12px; }
+.odds { display: flex; align-items: baseline; gap: 10px; font-family: var(--mono); font-size: 13px; }
+.odds b { font-family: var(--display); font-size: 30px; font-weight: 700; }
+.odds .from { color: var(--risk); } .odds .to { color: var(--safe); }
+@media (max-width: 680px) { .mock { grid-template-columns: 1fr; } }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; width: 100%; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font-family: var(--mono); font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; }
+td.nm { font-weight: 600; white-space: nowrap; }
+td.gd { font-family: var(--mono); white-space: nowrap; }
+td.tr { font-family: var(--mono); color: var(--gold); white-space: nowrap; }
+tr.des td.nm::after { content: " ◆"; color: var(--des); }
+.ask { border-left: 3px solid var(--info); background: var(--info-soft); padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 14px; }
+.ask b { color: var(--info); }
+.formula { font-family: var(--mono); font-size: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; overflow-x: auto; }
+
+.questions ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; }
+.questions li { max-width: 78ch; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 600; }
+details ul { margin: 10px 0 0; padding-left: 18px; font-size: 14px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 4px; }
+code { font-family: var(--mono); font-size: 13px; }
+@media (max-width: 680px) { h1 { font-size: 38px; } }
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">airaider v5 · key decision document · FT-009 / FT-015 / FT-013 · 2026-11-18</span>
+  <h1>Quest Rework</h1>
+  <p class="lede">From the medium quest up, the squad packs battle items: "when X, do Y" effects that tilt the autobattle. They are paid in goods from the stock, so the base feeds the quests and there is no inventory to manage. The right pack depends on the quest, so reading the card and choosing the pack is the choice the board lacks today (D-0789).</p>
+  <div class="legend">
+    <span class="tag dec">decided</span> the designer has ruled
+    <span class="tag des">designer's idea</span> the designer's own direction, not yet a ruling
+    <span class="tag pro">proposal</span> Claude's draft, for the designer to review
+    <span class="tag open">open</span> not decided yet
+  </div>
+  <nav aria-label="Sections">
+    <a href="#why">Why</a>
+    <a href="#board">The board</a>
+    <a href="#pack">Packing items</a>
+    <a href="#cost">Paid in goods</a>
+    <a href="#match">The right item</a>
+    <a href="#items">Item list</a>
+    <a href="#balance">Balance targets</a>
+    <a href="#spiral">The death spiral</a>
+    <a href="#threats">Threats and events</a>
+    <a href="#questions">Open questions</a>
+  </nav>
+</header>
+
+<section id="why">
+  <div class="sec-head">
+    <span class="eyebrow">1 · The problem</span>
+    <h2>Why rework quests</h2>
+  </div>
+  <ul class="rules">
+    <li><b>No meaningful choice.</b> The pick is "the best pay I win at 60% or more". The designer, 2026-11-16: "the weakest part i think is in quests now, i dont get the "meaningful choice" i was hoping to get there" (D-0789).</li>
+    <li><b>No agency.</b> After the quest and the squad are picked, the player only watches (FT-015).</li>
+    <li><b>The death spiral.</b> The board follows the land's threat, which grows with Prestige paid. A company that falls behind keeps meeting quests it cannot win (FT-009). The skip-ease rule (D-0750) is today's safeguard.</li>
+  </ul>
+  <blockquote>
+    <cite>The designer, 2026-11-18, verbatim</cite>
+    <span>"we want, starting from medium quests, to make players bring a "combat item" with them. This can be healing draught, shuriken, basically things with effect of "when x, do y" to tilt the battle in their favor. the balancer should later balance itself so without this item, the quests likely fail, and with GOOD item selection and ok merc they can pass it. To minimize micro management, these items should take from GOODS instead, and the amount it take scales with (threat level? but scales with the reward and i think reward scales with threat level times number of mercs?). for hard quests you want two items, for nightmare you want three items AND good mercs combinations. For example, we can make the healight draught costs POTIONs. what do you think?"</span>
+    <span>"player are encouraged to bring the "correct" items depending on the fight. for example, if the enemies are weak to fire, they might want to bring the Fire Bomb. things like that?"</span>
+  </blockquote>
+  <details>
+    <summary>How other games do it</summary>
+    <ul>
+      <li><b>Darkest Dungeon:</b> provisions bought before each run (torches, food, bandages, holy water, shovels). The right provisions depend on the dungeon: holy water and the like open some curios.</li>
+      <li><b>Monster Hunter:</b> you bring potions, traps and buffs. The monster's weakness tells you which element to bring.</li>
+      <li><b>XCOM:</b> 1 to 2 utility items per soldier (a medkit, a grenade). Ignored abduction sites panic.</li>
+      <li><b>Slay the Spire:</b> 3 potion slots used at the moment of need. Optional elites pay better.</li>
+      <li><b>Path of Exile maps:</b> map tiers open through the Atlas. You spend currency to make a map harder and richer.</li>
+      <li><b>Song of Syx:</b> the army's gear is made at home from the city's goods, and supply feeds the campaign.</li>
+      <li><b>Battle Brothers, XCOM:</b> the world hardens with time, a known spiral. Games without a spiral let the player pick the difficulty, with an easy option sized to them (Darkest Dungeon, Monster Hunter, Hades).</li>
+    </ul>
+  </details>
+</section>
+
+<section id="board">
+  <div class="sec-head">
+    <span class="eyebrow">2 · What the board offers</span>
+    <h2>The board grows by upgrades <span class="tag des">designer's idea · FT-009 notes</span></h2>
+  </div>
+  <div class="dkey"><span><i class="qc e"></i>easy · no item</span><span><i class="qc m"></i>medium · 1 item</span><span><i class="qc h"></i>hard · 2 items</span><span><i class="qc n"></i>nightmare · 3 items + good mercs</span></div>
+  <div class="ladder">
+    <div class="stage"><span class="k">Start</span><div class="cards"><i class="qc e"></i><i class="qc e"></i><i class="qc e"></i></div><span class="how">Three easy quests.</span></div>
+    <div class="stage"><span class="k">Upgrade 1</span><div class="cards"><i class="qc e"></i><i class="qc e"></i><i class="qc m"></i></div><span class="how">Medium opens.</span></div>
+    <div class="stage"><span class="k">Later</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc m"></i></div><span class="how">One easy, two medium.</span></div>
+    <div class="stage"><span class="k">Upgrade 2</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc h"></i></div><span class="how">Hard opens.</span></div>
+    <div class="stage"><span class="k">Upgrade 3</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc h"></i><i class="qc n"></i></div><span class="how">The nightmare.</span></div>
+  </div>
+  <ul class="rules">
+    <li class="des"><b>Items per quest:</b> medium asks for one battle item, hard for two, the nightmare for three and a good merc combination (the designer's notes and starting idea).</li>
+    <li class="pro"><b>The upgrades are the War Room's,</b> as Hard Quests and Nightmare Quests are today (D-0804). The "later" step between Upgrade 1 and 2 is a War Room tier step, not a click. The stage prices and timing are the balancer's.</li>
+    <li class="pro"><b>One easy quest stays on the board at every stage.</b> It is the fallback for a company that fell behind (section 8).</li>
+    <li class="pro"><b>The standing nightmare keeps its rules</b> (D-0804, D-0828): it stands up to 4 weeks and is one try. That gives the player time to stock the goods for three items.</li>
+  </ul>
+</section>
+
+<section id="pack">
+  <div class="sec-head">
+    <span class="eyebrow">3 · On the quest card</span>
+    <h2>Packing battle items</h2>
+  </div>
+  <ul class="rules">
+    <li class="des"><b>A battle item is "when X, do Y" for one fight rule,</b> such as the healing draught: the first time a merc drops below 50% HP, it heals (FT-015). Its job is to tilt the autobattle.</li>
+    <li class="pro"><b>The items belong to the quest, not to a merc.</b> The card has a slot per item: medium 1, hard 2, nightmare 3. An item fires for whichever merc meets its trigger first. This keeps the pick to one choice per slot, not a loadout per merc.</li>
+    <li class="pro"><b>Each item fires once per fight,</b> so it matters in every fight of the quest. It is paid once, when the squad leaves.</li>
+    <li class="pro"><b>Packing is optional.</b> A quest can be sent with empty slots, and the odds show what that costs (the designer: "without this item, the quests likely fail"). Easy quests have no slot.</li>
+    <li class="pro"><b>The win ring counts the pack.</b> The ring already simulates the real fight (<code>estimateQuest</code>), so it simulates the packed items too. The item picker shows each item's odds beside its name ("Fire Bomb → 84%"). The player sees what each item buys without trial and error.</li>
+    <li class="pro"><b>The card remembers the last pack</b> where the items still fit, so a quest like last week's asks nothing new.</li>
+    <li class="pro"><b>Effects scale in percentages,</b> such as "heals 40% of max HP" or "deals 30% of each foe's HP". The designer's "heal 100 hp" becomes a share, so an item stays worth carrying from Lv 3 to Lv 25.</li>
+  </ul>
+
+  <span class="eyebrow">Example card (illustrative numbers)</span>
+  <div class="mock" role="img" aria-label="Example hard quest card with two packed items: odds rise from 31% to 82%">
+    <div class="head">
+      <span class="title">The Ashen Crypt</span>
+      <span class="meta">HARD · Lv 9 · ★★ · squad of 3 · 3 fights + 1 check</span>
+      <div class="chips"><span class="chip">Undead</span><span class="chip safe">Weak: Fire</span><span class="chip risk">Resist: Frost</span><span class="chip gold">Swarm</span><span class="chip gold">Regenerating</span></div>
+      <p class="note">Pays 420 gold, a recruit Stranger and 12 planks. The two traits and the weakness are what the pack should answer.</p>
+      <div class="odds"><span>Win</span><b class="from">31%</b><span>empty →</span><b class="to">82%</b><span>packed</span></div>
+    </div>
+    <div class="pack">
+      <div class="pslot filled"><span class="nm">Fire Bomb</span><span class="ln">Fight start: Fire to every foe. Answers Weak: Fire and Swarm.</span><span class="cost">−11 oil · you have 30</span></div>
+      <div class="pslot filled"><span class="nm">Wound Venom</span><span class="ln">Your hits stop foe healing for 4 s. Answers Regenerating.</span><span class="cost">−9 mushrooms · you have 14</span></div>
+      <p class="note">Swap the Venom for a Healing Draught and the ring reads 58%: it keeps the squad up, but the crypt's foes still heal.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cost">
+  <div class="sec-head">
+    <span class="eyebrow">4 · The price</span>
+    <h2>Paid in goods</h2>
+  </div>
+  <ul class="rules">
+    <li class="des"><b>Items take goods from the stock,</b> not an inventory, to keep micromanagement low. The healing draught costs potions (the designer).</li>
+    <li class="des"><b>The amount scales with the quest's reward.</b> The designer asked whether the reward scales with threat level times the number of mercs. <b>It does</b>, in the engine (<code>quest/board.ts</code>): the pay is squad size × the difficulty's factor × the level's work value × the star.</li>
+    <li class="pro"><b>So an item costs a share of the quest's pay, in its own good:</b></li>
+  </ul>
+  <div class="formula">units of the good = item share × quest pay ÷ the good's value a unit</div>
+  <ul class="rules">
+    <li class="pro"><b>One share for every item</b> (a starting number for the balancer: 12% of the pay an item, so a nightmare's three items take about a third of its pay). A better item is not dearer. It is better because its good is harder to make and opens later, the Song of Syx way.</li>
+    <li class="pro"><b>Short of the good, the item is greyed</b> with the shortfall ("needs 11 oil, you have 4"). The Market sells goods, so gold can still pack a quest.</li>
+    <li class="pro"><b>An item is offered once its good is made or stocked.</b> It is named in the picker until then, with the building that makes its good ("Wound Venom: the Hunter's Lodge's mushrooms"), so the picker also points at what to build next.</li>
+    <li class="pro"><b>Goods get a new use.</b> Oil, mushrooms, iron and the essences now also buy quest odds, which answers some of the piles that today sit unused.</li>
+  </ul>
+</section>
+
+<section id="match">
+  <div class="sec-head">
+    <span class="eyebrow">5 · The choice</span>
+    <h2>The right item for the quest <span class="tag des">designer's idea</span></h2>
+  </div>
+  <p>Every trait on the card has items that answer it, so the right pack changes from quest to quest. This is the designer's Fire Bomb example made into a rule: read the card, then pack for it.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>On the card</th><th>What it does to the squad</th><th>Items that answer it</th></tr></thead>
+    <tbody>
+      <tr><td class="nm">Weak: Fire (Undead)</td><td>Fire hits deal +50%</td><td>Fire Bomb</td></tr>
+      <tr><td class="nm">Weak: Frost (Beast)</td><td>Frost hits deal +50%</td><td>Frost Flask, Snare (before frost essence)</td></tr>
+      <tr><td class="nm">Weak: Lightning (Construct)</td><td>Lightning hits deal +50%</td><td>Storm Jar, Rust Salts (before lightning essence)</td></tr>
+      <tr><td class="nm">Weak: Dark (Humanoid)</td><td>Dark hits deal +50%</td><td>Hex Bag, Smoke Bomb (before dark essence)</td></tr>
+      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Fire Bomb, Caltrops</td></tr>
+      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Shuriken, Sling Stones, Snare</td></tr>
+      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>Sling Stones, Shuriken (sure hits)</td></tr>
+      <tr><td class="nm">Regenerating</td><td>foes heal 4.5% a second</td><td>Wound Venom</td></tr>
+      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Thorn Wraps</td></tr>
+      <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Field Bandage, Healing Draught, Elixir, Warding Salve</td></tr>
+      <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Guide's Map</td></tr>
+      <tr><td class="nm">A merc may die (3 injuries)</td><td>the 4th injury kills</td><td>Smelling Salts</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>The card marks the answers.</b> In the picker, an item that answers one of the card's traits carries that trait's chip ("answers Swarm"), and its odds show the gain. Both UIs show it as data (D-0467), and the text UI lists the items with their odds.</li>
+    <li class="pro"><b>Medium and harder quests always deal at least one trait an item answers</b> beyond the family weakness, so there is a right pick. The balancer checks that no single item is the best answer to most cards.</li>
+  </ul>
+</section>
+
+<section id="items">
+  <div class="sec-head">
+    <span class="eyebrow">6 · The catalogue</span>
+    <h2>A first item list <span class="tag pro">proposal</span></h2>
+  </div>
+  <p>Sixteen items over the four goods tiers, so the first medium quests have cheap answers. ◆ marks the designer's own examples. Every number is a starting point for the balancer.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Item</th><th>Costs</th><th>Tier</th><th>When</th><th>Does</th></tr></thead>
+    <tbody>
+      <tr><td class="nm">Field Bandage</td><td class="gd">bandages</td><td class="tr">T2</td><td>a merc first drops below 50% HP</td><td>heals it 25% of max HP</td></tr>
+      <tr><td class="nm">Warding Salve</td><td class="gd">salve</td><td class="tr">T2</td><td>the fight starts</td><td>the front merc gets a ward of 20% of its max HP</td></tr>
+      <tr><td class="nm">Fire Bomb</td><td class="gd">oil</td><td class="tr">T2</td><td>the fight starts</td><td>Fire hit to every foe, 20% of a foe's HP (more on Weak: Fire)</td></tr>
+      <tr><td class="nm">Smoke Bomb</td><td class="gd">coal</td><td class="tr">T2</td><td>the fight starts</td><td>every foe's first two hits miss</td></tr>
+      <tr><td class="nm">Sling Stones</td><td class="gd">stone</td><td class="tr">T2</td><td>every 3 s</td><td>a sure hit on the front foe, 4% of its HP (never cut by Evasive)</td></tr>
+      <tr><td class="nm">Wound Venom</td><td class="gd">mushrooms</td><td class="tr">T2</td><td>a merc hits a foe</td><td>that foe can't heal for 4 s</td></tr>
+      <tr><td class="nm">Snare</td><td class="gd">rope</td><td class="tr">T2</td><td>the fight starts</td><td>the strongest foe's timer stops for 4 s</td></tr>
+      <tr><td class="nm">Thorn Wraps</td><td class="gd">leather</td><td class="tr">T2</td><td>a Thorns hit lands on a merc</td><td>it hurts 75% less</td></tr>
+      <tr class="des"><td class="nm">Healing Draught</td><td class="gd">potion</td><td class="tr">T3</td><td>a merc first drops below 50% HP</td><td>heals it 50% of max HP</td></tr>
+      <tr class="des"><td class="nm">Shuriken</td><td class="gd">iron</td><td class="tr">T3</td><td>every 2 s</td><td>a sure hit on the foe with the least HP, 4% of its max HP</td></tr>
+      <tr><td class="nm">Caltrops</td><td class="gd">iron tools</td><td class="tr">T3</td><td>a foe attacks</td><td>it takes 3% of its max HP</td></tr>
+      <tr><td class="nm">Rust Salts</td><td class="gd">salt</td><td class="tr">T3</td><td>the fight starts</td><td>Construct foes lose 20% max HP; others 5%</td></tr>
+      <tr><td class="nm">Smelling Salts</td><td class="gd">spirits</td><td class="tr">T3</td><td>the first merc goes down</td><td>it stands up at 30% HP and takes no injury</td></tr>
+      <tr><td class="nm">Guide's Map</td><td class="gd">parchment</td><td class="tr">T3</td><td>a check is rolled</td><td>+20% to pass</td></tr>
+      <tr><td class="nm">Elixir</td><td class="gd">medicines</td><td class="tr">T4</td><td>a merc first drops below 30% HP</td><td>the whole squad heals 40% of max HP</td></tr>
+      <tr><td class="nm">Frost Flask · Storm Jar · Hex Bag · Holy Water</td><td class="gd">frost · lightning · dark · spirit essence</td><td class="tr">T4</td><td>the fight starts</td><td>a hit of that element to every foe, 30% of a foe's HP (more on Weak)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Goods tiers come from the ledger: oil, salve, bandages, coal, stone, rope, leather and mushrooms are T2; potion, iron, iron tools, salt, spirits and parchment T3; medicines and the five essences T4. The medium quest opens early, so the first items use T2 goods.</p>
+</section>
+
+<section id="balance">
+  <div class="sec-head">
+    <span class="eyebrow">7 · For the balancer</span>
+    <h2>Balance targets <span class="tag des">designer's idea</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="des"><b>Without items, the quests likely fail. With a good pick and an ok merc, they pass.</b> For the nightmare, three items and a good merc combination.</li>
+    <li class="pro"><b>Starting targets</b>, measured on the competent auto-player's squad, the ring's odds:</li>
+  </ul>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Difficulty</th><th>Slots</th><th>Empty</th><th>Wrong items</th><th>Right items</th><th>Right items + a matched squad</th></tr></thead>
+    <tbody>
+      <tr><td class="nm">Easy</td><td>0</td><td>~95%</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td class="nm">Medium</td><td>1</td><td>~35%</td><td>~60%</td><td>~85%</td><td>~92%</td></tr>
+      <tr><td class="nm">Hard</td><td>2</td><td>~10%</td><td>~40%</td><td>~70%</td><td>~85%</td></tr>
+      <tr><td class="nm">Nightmare</td><td>3</td><td>~0%</td><td>~15%</td><td>~45%</td><td>~75%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>The pay rises to cover the pack.</b> A packed quest's pay, less the goods it used, still beats the easy quest. Otherwise packing is a tax, not a choice.</li>
+    <li class="pro"><b>The auto-player packs</b> the best set it can afford, by the ring, the way a sensible player would.</li>
+  </ul>
+</section>
+
+<section id="spiral">
+  <div class="sec-head">
+    <span class="eyebrow">8 · FT-009</span>
+    <h2>The death spiral <span class="tag open">open</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>Easy follows the squad; the harder tiers follow the world.</b> The easy quest is sized to the squad the player has (about 95%), so a company that lost its best mercs still earns while it rebuilds. Medium, hard and nightmare are set by Prestige paid, as today, and the items are how a squad keeps up with them.</li>
+    <li class="pro"><b>Then the skip-ease rule (D-0750) and the band clamp could go,</b> or stay as a backstop. That's the designer's call: D-0750 is the designer's safeguard.</li>
+  </ul>
+  <p class="ask"><b>Asked in the last loop, not answered yet:</b> does the split work, easy by the squad and the rest by the world?</p>
+</section>
+
+<section id="threats">
+  <div class="sec-head">
+    <span class="eyebrow">9 · FT-013</span>
+    <h2>Threats and event rewards <span class="tag open">open · idea pool</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="open"><b>A quest that rewards an event:</b> win "the grateful village" and the Farm makes +50% next week (the weekly events, events.md).</li>
+    <li class="open"><b>A threat quest punishes being ignored:</b> leave "wolves at the pasture" on the board and next week the Pasture loses half its output.</li>
+    <li class="open">Both give the board a reason to choose beyond pay. They could come in this rework or later.</li>
+  </ul>
+</section>
+
+<section id="questions" class="questions">
+  <div class="sec-head">
+    <span class="eyebrow">10 · For the designer</span>
+    <h2>Open questions</h2>
+  </div>
+  <ol>
+    <li><b>Items per quest or per merc?</b> Your "two items for hard" reads as slots on the quest card, with an item firing for whichever merc needs it. Per merc would mean a pack for each unit.</li>
+    <li><b>Once per fight or once per quest?</b> The proposal is once per fight, paid once.</li>
+    <li><b>The cost rule:</b> one share of the quest's pay per item, in that item's good (about 12% each to start). Is that the shape you meant?</li>
+    <li><b>The item list:</b> which of the sixteen to keep, cut or rename, and any you want added.</li>
+    <li><b>The death spiral:</b> easy sized to the squad, the rest to the world (section 8)?</li>
+    <li><b>Threat quests and event rewards:</b> now with this rework, or later?</li>
+  </ol>
+</section>
+
+<footer>
+  <span>Sources: docs/future-todo.md FT-009, FT-013, FT-015; docs/design/quests.md; docs/design/combat.md; docs/design/events.md; the goods ledger (v5/src/engine/data/ledger.json); the quest pay formula (v5/src/engine/quest/board.ts).</span>
+  <span>Kept in the repo as docs/design/quest-rework.artifact.html.</span>
+</footer>
+
+</div>
