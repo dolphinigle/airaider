@@ -122,6 +122,13 @@ td.nm { font-weight: 600; white-space: nowrap; }
 td.gd { font-family: var(--mono); white-space: nowrap; }
 td.tr { font-family: var(--mono); color: var(--gold); white-space: nowrap; }
 tr.des td.nm::after { content: " ◆"; color: var(--des); }
+.fams { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 10px; }
+.fam { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.fam.des { border: 2px solid var(--des); }
+.fam .fh { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.fam p { font-size: 13px; color: var(--muted); }
+.fam p b { color: var(--ink); font-weight: 600; }
+.fam table td { padding: 4px 6px; }
 .ask { border-left: 3px solid var(--info); background: var(--info-soft); padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 14px; }
 .ask b { color: var(--info); }
 .formula { font-family: var(--mono); font-size: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; overflow-x: auto; }
@@ -154,7 +161,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <a href="#pack">Packing items</a>
     <a href="#cost">Paid in goods</a>
     <a href="#match">The right item</a>
-    <a href="#items">Item list</a>
+    <a href="#items">Item families</a>
     <a href="#balance">Balance targets</a>
     <a href="#spiral">The death spiral</a>
     <a href="#threats">Threats and events</a>
@@ -219,13 +226,13 @@ code { font-family: var(--mono); font-size: 13px; }
   </div>
   <ul class="rules">
     <li class="des"><b>A battle item is "when X, do Y" for one fight rule,</b> such as the healing draught: the first time a merc drops below 50% HP, it heals (FT-015). Its job is to tilt the autobattle.</li>
-    <li class="des"><b>One item slot per merc on the quest, and the item works for the merc who carries it</b> (the designer, v1 review). The healing draught heals its carrier when the carrier drops below 50%.</li>
-    <li class="des"><b>Some items are a new attack with a cooldown, from the carrier's own skill, for one class only.</b> The Fire Bomb: Ranged mercs only, a Fire attack on its own timer, its hit from the carrier's Ranged skill. So the item grows with the merc who carries it.</li>
+    <li class="dec"><b>One item slot per merc on the quest, and the item works for the merc who carries it</b> (D-0977). The healing draught heals its carrier when the carrier drops below 50%.</li>
+    <li class="dec"><b>Some items are a new attack with a cooldown, from the carrier's own skill, for one class only</b> (D-0977). The Fire Bomb: Ranged mercs only, a Fire attack on its own timer, its hit from the carrier's Ranged skill. So the item grows with the merc who carries it.</li>
     <li class="pro"><b>Each item has a "who": a class, or anyone.</b> Bombs and throwing weapons are Ranged; blade coatings are Melee; scrolls are Magic; incense and holy water are Spirit; draughts, bandages and salves are for anyone. The right pack now depends on who goes too, which is the nightmare's "good mercs combinations".</li>
-    <li class="pro"><b>"Medium 1, hard 2, nightmare 3" becomes the balance target:</b> how many mercs must carry the right item to pass. A medium squad of two passes with one right item, a hard squad with two, and the nightmare needs all three of a squad of three, with the right classes.</li>
+    <li class="dec"><b>Medium 1, hard 2, nightmare 3 is how many of the squad must carry the right item to pass,</b> and the balancer budgets each difficulty's rewards on those numbers (D-0977). The nightmare also needs a good merc combination.</li>
     <li class="pro"><b>The slots open from the medium quest;</b> easy quests carry nothing, so the easy fallback stays free.</li>
-    <li class="pro"><b>A triggered item fires once per fight; an attack item keeps its cooldown all fight.</b> Both are paid once, when the squad leaves.</li>
-    <li class="pro"><b>An attack item is a second timer on the merc,</b> which amends "one attack and one timer per unit" (D-0556 item 2) for carriers only. The fight stage shows it as a small second bar under the merc's attack bar.</li>
+    <li class="dec"><b>How often an item fires, and whether it adds a timer, depends on the item</b> (D-0977: "the one time rule is idiotic anyways, it should depend on the items"). The one-attack, one-timer rule (D-0556 item 2) gives way where an item says so. Every item is paid once, when the squad leaves.</li>
+    <li class="pro"><b>The fight stage shows an attack item as a small second bar</b> under the merc's attack bar.</li>
     <li class="pro"><b>Packing is optional.</b> A merc can go with an empty slot, and the odds show what that costs (the designer: "without this item, the quests likely fail").</li>
     <li class="pro"><b>A merc with no combat skill</b> (an improviser, D-0631) carries anyone-items only.</li>
     <li class="pro"><b>The win ring counts the pack.</b> The ring already simulates the real fight (<code>estimateQuest</code>), so it simulates the packed items too. The item picker shows each item's odds beside its name ("Fire Bomb → 84%"). The player sees what each item buys without trial and error.</li>
@@ -243,7 +250,7 @@ code { font-family: var(--mono); font-size: 13px; }
       <div class="odds"><span>Win</span><b class="from">31%</b><span>empty →</span><b class="to">82%</b><span>packed</span></div>
     </div>
     <div class="pack">
-      <div class="pslot filled"><span class="nm">Dara (Melee, front) · Wound Venom</span><span class="ln">Her hits stop foe healing for 4 s. Answers Regenerating.</span><span class="cost">−9 mushrooms · you have 14</span></div>
+      <div class="pslot filled"><span class="nm">Dara (Melee, front) · Venom</span><span class="ln">Her hits stop foe healing for 4 s. Answers Regenerating.</span><span class="cost">−9 mushrooms · you have 14</span></div>
       <div class="pslot filled"><span class="nm">Kael (Ranged) · Fire Bomb</span><span class="ln">Every 6 s, a Fire hit to every foe from his Ranged skill. Answers Weak: Fire and Swarm.</span><span class="cost">−11 oil · you have 30</span></div>
       <div class="pslot"><span class="nm">Mira (Spirit) · empty</span><span class="ln">Incense would read 87%: +25% to her heals over three long fights.</span><span class="cost">−6 herbs · you have 40</span></div>
       <p class="note">Give Kael a Healing Draught instead and the ring reads 58%: he stays up, but the swarm stays big.</p>
@@ -280,18 +287,18 @@ code { font-family: var(--mono); font-size: 13px; }
   <table>
     <thead><tr><th>On the card</th><th>What it does to the squad</th><th>Items that answer it (who carries)</th></tr></thead>
     <tbody>
-      <tr><td class="nm">Weak: Fire (Undead)</td><td>Fire hits deal +50%</td><td>Fire Bomb (Ranged), Fire Oil (Melee)</td></tr>
-      <tr><td class="nm">Weak: Frost (Beast)</td><td>Frost hits deal +50%</td><td>Frost Flask (Ranged), Snare (anyone, before frost essence)</td></tr>
-      <tr><td class="nm">Weak: Lightning (Construct)</td><td>Lightning hits deal +50%; Construct resists Physical</td><td>Storm Jar (Ranged), Scroll of Sparks (Magic), Rust Salts (Melee)</td></tr>
-      <tr><td class="nm">Weak: Dark (Humanoid)</td><td>Dark hits deal +50%</td><td>Hex Bag (Ranged), Smoke Bomb (anyone, before dark essence)</td></tr>
-      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Fire Bomb (Ranged), Shuriken (Ranged), Scroll of Sparks (Magic)</td></tr>
-      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Snare (anyone), Fire Oil (Melee)</td></tr>
-      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>a Ranged merc (never cut), Shuriken (Ranged)</td></tr>
-      <tr><td class="nm">Regenerating</td><td>foes heal 4.5% a second</td><td>Wound Venom (Melee)</td></tr>
-      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Thorn Wraps (Melee)</td></tr>
-      <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Field Bandage, Healing Draught, Elixir, Warding Salve (anyone), Incense (Spirit)</td></tr>
-      <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Guide's Map (the merc who takes the check)</td></tr>
-      <tr><td class="nm">A merc may die (3 injuries)</td><td>the 4th injury kills</td><td>Smelling Salts (on that merc)</td></tr>
+      <tr><td class="nm">Weak: Fire (Undead)</td><td>Fire hits deal +50%</td><td>Fire Bomb (Ranged), Fire oil (Melee), Fire essence (any fighter)</td></tr>
+      <tr><td class="nm">Weak: Frost (Beast)</td><td>Frost hits deal +50%</td><td>Frost essence (any fighter), Snare (anyone, before the essences)</td></tr>
+      <tr><td class="nm">Weak: Lightning (Construct)</td><td>Lightning hits deal +50%; Construct resists Physical</td><td>Lightning essence (any fighter), Scroll of sparks (Magic), Rust salts (Melee)</td></tr>
+      <tr><td class="nm">Weak: Dark (Humanoid)</td><td>Dark hits deal +50%</td><td>Dark essence (any fighter), Smoke bomb (Ranged, before the essences)</td></tr>
+      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Bombs (Ranged), Scrolls (Magic), Caltrops (anyone)</td></tr>
+      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Throwing weapons (Ranged), Snare, Cage net (anyone), Combat potions (anyone)</td></tr>
+      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>a Ranged merc (never cut), Throwing weapons (Ranged, sure hits)</td></tr>
+      <tr><td class="nm">Regenerating</td><td>foes heal 4.5% a second</td><td>Venom (Melee)</td></tr>
+      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Healing potions (anyone), Incense (Spirit)</td></tr>
+      <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Healing potions (anyone), Incense (Spirit)</td></tr>
+      <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Expedition kit (the merc who takes the check)</td></tr>
+      <tr><td class="nm">A merc may die (3 injuries)</td><td>the 4th injury kills</td><td>Last stand (on that merc)</td></tr>
     </tbody>
   </table>
   </div>
@@ -304,35 +311,49 @@ code { font-family: var(--mono); font-size: 13px; }
 <section id="items">
   <div class="sec-head">
     <span class="eyebrow">6 · The catalogue</span>
-    <h2>A first item list <span class="tag pro">proposal</span></h2>
+    <h2>Item families <span class="tag pro">brainstorm</span></h2>
   </div>
-  <p>Each item works for its carrier. Attack items fire on their own timer, from the carrier's own skill; triggered items fire once a fight. The list covers all four goods tiers, so the first medium quests have cheap answers. ◆ marks the designer's own examples. Every number is a starting point for the balancer.</p>
-  <div class="scroll">
-  <table>
-    <thead><tr><th>Item</th><th>Who</th><th>Costs</th><th>Tier</th><th>When</th><th>Does, for the carrier</th></tr></thead>
-    <tbody>
-      <tr><td class="nm">Incense</td><td>Spirit</td><td class="gd">herbs</td><td class="tr">T1</td><td>all fight</td><td>its heals and wards +25%</td></tr>
-      <tr><td class="nm">Field Bandage</td><td>anyone</td><td class="gd">bandages</td><td class="tr">T2</td><td>it first drops below 50% HP</td><td>heals 25% of its max HP</td></tr>
-      <tr><td class="nm">Warding Salve</td><td>anyone</td><td class="gd">salve</td><td class="tr">T2</td><td>the fight starts</td><td>a ward of 20% of its max HP</td></tr>
-      <tr><td class="nm">Smoke Bomb</td><td>anyone</td><td class="gd">coal</td><td class="tr">T2</td><td>the fight starts</td><td>the first two foe hits on it miss</td></tr>
-      <tr><td class="nm">Snare</td><td>anyone</td><td class="gd">rope</td><td class="tr">T2</td><td>the fight starts</td><td>the strongest foe's timer stops for 4 s</td></tr>
-      <tr class="des"><td class="nm">Fire Bomb</td><td>Ranged</td><td class="gd">oil</td><td class="tr">T2</td><td>every 6 s, its own timer</td><td>a Fire hit to every foe, 40% of its Ranged hit</td></tr>
-      <tr><td class="nm">Fire Oil</td><td>Melee</td><td class="gd">oil</td><td class="tr">T2</td><td>all fight</td><td>its hits deal Fire</td></tr>
-      <tr><td class="nm">Wound Venom</td><td>Melee</td><td class="gd">mushrooms</td><td class="tr">T2</td><td>it hits a foe</td><td>that foe can't heal for 4 s</td></tr>
-      <tr><td class="nm">Thorn Wraps</td><td>Melee</td><td class="gd">leather</td><td class="tr">T2</td><td>Thorns hurts it</td><td>75% less</td></tr>
-      <tr class="des"><td class="nm">Healing Draught</td><td>anyone</td><td class="gd">potion</td><td class="tr">T3</td><td>it first drops below 50% HP</td><td>heals 50% of its max HP</td></tr>
-      <tr class="des"><td class="nm">Shuriken</td><td>Ranged</td><td class="gd">iron</td><td class="tr">T3</td><td>every 3 s, its own timer</td><td>a quick hit on the foe with the least HP, 35% of its Ranged hit</td></tr>
-      <tr><td class="nm">Rust Salts</td><td>Melee</td><td class="gd">salt</td><td class="tr">T3</td><td>all fight</td><td>its hits deal Lightning</td></tr>
-      <tr><td class="nm">Scroll of Sparks</td><td>Magic</td><td class="gd">parchment</td><td class="tr">T3</td><td>every 6 s, its own timer</td><td>a Lightning hit to every foe, 40% of its Magic hit</td></tr>
-      <tr><td class="nm">Smelling Salts</td><td>anyone</td><td class="gd">spirits</td><td class="tr">T3</td><td>it goes down, once a quest</td><td>stands up at 30% HP and takes no injury</td></tr>
-      <tr><td class="nm">Guide's Map</td><td>anyone</td><td class="gd">parchment</td><td class="tr">T3</td><td>it takes a check</td><td>+20% to pass</td></tr>
-      <tr><td class="nm">Elixir</td><td>anyone</td><td class="gd">medicines</td><td class="tr">T4</td><td>it first drops below 30% HP</td><td>heals 70% of its max HP, the rest of the squad 20%</td></tr>
-      <tr><td class="nm">Frost Flask · Storm Jar · Hex Bag</td><td>Ranged</td><td class="gd">frost · lightning · dark essence</td><td class="tr">T4</td><td>every 6 s, its own timer</td><td>like the Fire Bomb, in that element, 55% of its Ranged hit</td></tr>
-      <tr><td class="nm">Holy Water</td><td>Spirit</td><td class="gd">spirit essence</td><td class="tr">T4</td><td>every 6 s, its own timer</td><td>a Spirit hit to every foe and a 10% heal to the squad</td></tr>
-    </tbody>
-  </table>
+  <p>A family is one kind of item for one job, with a ladder of tiers. A higher tier is a stronger item of the same kind, made from a harder good, so the family grows with the base. The designer named three families (throwing weapons, healing potions, combat potions) and the essences as the endgame's elemental damage. The rest are Claude's ideas. ◆ marks the designer's.</p>
+  <ul class="rules">
+    <li class="pro"><b>Items are labels on goods the base already makes,</b> the way the need tables are ("Hot bath ← wood", "Steam room ← fire essence"). No new production chains: the base's goods get a second use. New goods only where no good fits (the combat potions may need them).</li>
+    <li class="pro"><b>The same share of the quest's pay at every tier,</b> so the top tier the player can make is the one to bring. The choice is the family (what the quest needs) and the carrier (who can use it); the tier is progression.</li>
+  </ul>
+  <div class="fams">
+    <div class="fam des"><div class="fh"><h3>Throwing weapons ◆</h3><span class="chip">Ranged</span></div>
+      <p>A second quick attack on its own timer, from the carrier's Ranged skill, at one foe, always a sure hit. <b>Answers</b> the boss, Single target, Evasive.</p>
+      <table><tbody><tr><td class="tr">T1</td><td>Darts</td><td class="gd">wood</td></tr><tr><td class="tr">T2</td><td>Sling stones</td><td class="gd">stone</td></tr><tr><td class="tr">T3</td><td>Throwing knives</td><td class="gd">iron</td></tr><tr><td class="tr">T3+</td><td>Shuriken ◆</td><td class="gd">steel</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Bombs</h3><span class="chip">Ranged</span></div>
+      <p>A slow attack on its own timer that hits every foe. <b>Answers</b> Swarm.</p>
+      <table><tbody><tr><td class="tr">T2</td><td>Fire Bomb ◆ (Fire)</td><td class="gd">oil</td></tr><tr><td class="tr">T2</td><td>Smoke bomb (foes miss their next hit)</td><td class="gd">coal</td></tr><tr><td class="tr">T3</td><td>Powder keg (a big blast)</td><td class="gd">salt</td></tr></tbody></table></div>
+    <div class="fam des"><div class="fh"><h3>Healing potions ◆</h3><span class="chip">anyone</span></div>
+      <p>Used when the carrier drops below 50% HP. <b>Answers</b> long quests, Thorns, a weak front.</p>
+      <table><tbody><tr><td class="tr">T1</td><td>Herb poultice</td><td class="gd">herbs</td></tr><tr><td class="tr">T2</td><td>Field bandage</td><td class="gd">bandages</td></tr><tr><td class="tr">T3</td><td>Healing draught ◆</td><td class="gd">potion</td></tr><tr><td class="tr">T4</td><td>Elixir</td><td class="gd">medicines</td></tr></tbody></table></div>
+    <div class="fam des"><div class="fh"><h3>Combat potions ◆</h3><span class="chip">anyone</span></div>
+      <p>Drunk at the fight's start, a buff for the whole fight: harder hits, a faster timer, or a tougher skin. <b>Answers</b> a fight the squad is short on, the clock, a big boss.</p>
+      <table><tbody><tr><td class="tr">T3</td><td>Liquid courage (+damage)</td><td class="gd">spirits</td></tr><tr><td class="tr">T3</td><td>Focus tea (a faster timer)</td><td class="gd">tea</td></tr><tr><td class="tr">T3</td><td>Stoneskin (+Tough)</td><td class="gd">salt, or a new good</td></tr><tr><td class="tr">T4</td><td>Berserker's draught</td><td class="gd">liqueur</td></tr></tbody></table></div>
+    <div class="fam des"><div class="fh"><h3>Essences ◆</h3><span class="chip">any fighter</span></div>
+      <p>The endgame's elemental damage: the carrier's hits deal extra damage of the essence's element. <b>Answers</b> Weak: X, and a family that resists the carrier's own type.</p>
+      <table><tbody><tr><td class="tr">T4</td><td>Fire · Frost · Lightning · Dark · Spirit</td><td class="gd">the essences</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Blade oils</h3><span class="chip">Melee</span></div>
+      <p>Coats the carrier's weapon: its hits do something more. <b>Answers</b> Regenerating, Weak: Fire, Constructs.</p>
+      <table><tbody><tr><td class="tr">T2</td><td>Fire oil (hits deal Fire)</td><td class="gd">oil</td></tr><tr><td class="tr">T2</td><td>Venom (foes it hits can't heal)</td><td class="gd">mushrooms</td></tr><tr><td class="tr">T3</td><td>Rust salts (hits deal Lightning)</td><td class="gd">salt</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Scrolls</h3><span class="chip">Magic</span></div>
+      <p>A second spell on its own timer, from the carrier's Magic skill. Magic's throwing weapon. <b>Answers</b> Swarm and a weakness the carrier's own element misses.</p>
+      <table><tbody><tr><td class="tr">T3</td><td>Scroll of sparks</td><td class="gd">parchment</td></tr><tr><td class="tr">T4</td><td>Inked sigil (stronger)</td><td class="gd">ink</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Incense and relics</h3><span class="chip">Spirit</span></div>
+      <p>Strengthens the carrier's heals and wards. <b>Answers</b> long quests, Thorns.</p>
+      <table><tbody><tr><td class="tr">T1</td><td>Incense</td><td class="gd">herbs</td></tr><tr><td class="tr">T4</td><td>Holy water (also hits every foe)</td><td class="gd">spirit essence</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Traps and nets</h3><span class="chip">anyone</span></div>
+      <p>Holds or hurts the foes. <b>Answers</b> the boss, Single target, Swarm.</p>
+      <table><tbody><tr><td class="tr">T2</td><td>Snare (the strongest foe's timer stops)</td><td class="gd">rope</td></tr><tr><td class="tr">T3</td><td>Caltrops (each foe attack hurts it)</td><td class="gd">iron tools</td></tr><tr><td class="tr">T3</td><td>Cage net (the boss held longer)</td><td class="gd">cages</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Expedition kit</h3><span class="chip">the check-taker</span></div>
+      <p>Helps the merc who takes a check. <b>Answers</b> a risky check.</p>
+      <table><tbody><tr><td class="tr">T2</td><td>Climbing rope (Athletics checks)</td><td class="gd">rope</td></tr><tr><td class="tr">T3</td><td>Guide's map (every check)</td><td class="gd">parchment</td></tr><tr><td class="tr">T3</td><td>Lockpicks (Thievery checks)</td><td class="gd">iron tools</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Last stand</h3><span class="chip">anyone</span></div>
+      <p>Once a quest, when the carrier goes down. <b>Answers</b> a merc with 3 injuries, the one you can't lose.</p>
+      <table><tbody><tr><td class="tr">T3</td><td>Smelling salts (stands up at 30% HP, no injury)</td><td class="gd">spirits</td></tr><tr><td class="tr">T4</td><td>Phoenix feather (stands up at full HP)</td><td class="gd">fire essence</td></tr></tbody></table></div>
   </div>
-  <p class="note">Goods tiers come from the ledger: herbs T1; oil, salve, bandages, coal, rope, leather and mushrooms T2; potion, iron, salt, spirits and parchment T3; medicines and the essences T4. The medium quest opens early, so the first items use T1 and T2 goods. Every class has at least one item by T3.</p>
+  <p class="note">Goods tiers come from the ledger: wood, herbs T1; stone, oil, coal, bandages, mushrooms, rope T2; iron, steel, salt, potion, spirits, tea, parchment, iron tools, cages T3; medicines, liqueur, ink and the essences T4. Every class has a family by T3, and every quest trait has an answer by T2 or T3.</p>
 </section>
 
 <section id="balance">
@@ -391,12 +412,11 @@ code { font-family: var(--mono); font-size: 13px; }
     <h2>Open questions</h2>
   </div>
   <ol>
-    <li><b>Answered (v2):</b> one slot per merc, the item works for its carrier, attack items run on their own cooldown from the carrier's skill and class (the designer).</li>
-    <li><b>"Medium 1, hard 2, nightmare 3" as the balance target:</b> how many of the squad must carry the right item to pass, not a slot count. Does that keep your intent?</li>
+    <li><b>Answered (D-0977):</b> one slot per merc, the item works for its carrier, attack items run on their own cooldown from the carrier's skill and class; medium 1, hard 2, nightmare 3 right items set the reward budgets; how often an item fires depends on the item.</li>
+    <li><b>Item families (section 6):</b> are the items labels on goods the base already makes, the way the need tables are ("Hot bath ← wood"), or new goods with their own recipes? Which families stay?</li>
     <li><b>Easy quests carry nothing?</b> The proposal keeps the easy fallback free of goods.</li>
     <li><b>The cost rule:</b> one share of the quest's pay per item, in that item's good (about 12% each to start). Is that the shape you meant?</li>
-    <li><b>The item list:</b> which of the eighteen to keep, cut or rename, and any you want added.</li>
-    <li><b>The death spiral:</b> easy sized to the squad, the rest to the world (section 8)?</li>
+        <li><b>The death spiral:</b> easy sized to the squad, the rest to the world (section 8)?</li>
     <li><b>Threat quests and event rewards:</b> now with this rework, or later?</li>
   </ol>
 </section>

@@ -100,6 +100,8 @@ Designer, verbatim:
 
 > i think we just need to make a lot of upgrades much more epxnsieve, especiallyt he infinitely repeatable ones, as gold sinks.
 
+**Playtest note for the next balance session (designer, 2026-11-18, verbatim):** "i see they make some of the "repeatable" research options really cheap and affordable early game. they should ramp up much higher, theri intent is GOLD SINK. for example, i just upgraded war room, costing 60g. next tier only costs 69??? isnt that too op for a "free" passive effect?" What the designer bought is a building's gold level (+5% of its output a level): `P.base` level `baseGold` 60, `growth` 1.15 (E-0368 cut 120 → 60, E-0355 cut 1.25 → 1.15), so the second level costs 69. Ramp the repeatable gold levels far more steeply, so they stay a gold sink rather than a cheap early passive.
+
 Raise one-time upgrade and building costs and make the repeatable ones (worker slots, effectiveness, the output boosts that replace the Refinement track, D-0453) steeply but gently rising so gold always has a next use. Keep the next purchase about 4–8 weeks of that tier's surplus away (D-0302), index price to ambition (tier, shared counter), not to the bank, and avoid steep exponentials (E-0013 C2). Check gold piles late (E-0027, E-0044). No numbers changed.
 
 ### BT-009 — Gold avenues: spec into quests or requests
