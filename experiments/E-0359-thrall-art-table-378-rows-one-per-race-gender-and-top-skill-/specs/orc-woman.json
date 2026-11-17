@@ -153,7 +153,7 @@
   "body": "a curvy, strong adult build: a full bust, a narrow waist, wide hips, deep forest-green orc skin",
   "face": "deep forest-green orc skin, long midnight-blue hair in a thick plait, steady pale-gold eyes, a strong hooked nose, a firm mouth, strong lower tusks, a mature face",
   "details": "a copper ring through one ear, kept from her old life",
-  "clothes": "a long-sleeved faded grey dress to the ankle, belted with a cloth strip, bare feet; restraints: heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a long-sleeved faded grey dress to the ankle, belted with a cloth strip, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a single gladiator's strap of thick rawhide slung diagonally across over her top from the left shoulder to the right hip, with a plain iron ring at the shoulder, and iron manacles at the wrists joined by a short chain",
   "gear": "a flask of glowing green reagent",
   "colors": [
    "grey",
@@ -165,7 +165,7 @@
   "persona": "Enduring",
   "temperament": "Enduring",
   "weight": "heavy",
-  "splash": "pivoting on one fettered foot as the ankle chain allows, both chained hands thrusting the flask of glowing green reagent out to the side, green fire licking from its mouth, the plait swinging, a calm steady look past her tusks",
+  "splash": "pivoting on one bare foot, both manacled hands thrusting the glowing green flask out to the side, green fire licking from its mouth, the diagonal rawhide strap across her dress, the hide collar low, a calm steady look at the viewer",
   "faces": {
    "neutral": "a calm, steady look, the hooked nose set",
    "happy": "a slow, quiet smile, the tusks just showing",
@@ -173,26 +173,26 @@
    "shocked": "the pale-gold eyes wide, the brows up, a sweat drop on the brow"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, swaying a little, both chained hands cradling the flask of glowing green reagent at her waist, a calm steady look past the tusks to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, body turned, both chained hands drawing the flask up upright beside her right shoulder, green fire curling from its mouth, the tusks set",
-   "attack": "feet a short pace apart as the ankle chain allows, both chained hands thrusting the flask out to the right, a roaring stream of green fire ending inside the box, the wrist chain taut, the tusks set",
-   "hurt": "hit from the right, knocked back as the ankle chain allows, both chained hands clutching the flask to her chest, a grunt through gritted tusks, the lower hem torn, the dress stays on and whole over the bust and hips",
-   "victory": "feet a short pace apart as the ankle chain allows, both chained hands lifting the flask to her lips and blowing out its green flame like a candle, a slow quiet smile round the tusks",
-   "serious": "feet a short pace apart as the ankle chain allows, the flask held level before her chest in both chained hands, green fire flickering over the manacles, a hard level stare past the tusks to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, both chained hands toying with a little green flame dancing on one fingertip above the flask, a faint private smile round the tusks",
+   "idle": "feet apart, swaying a little, both manacled hands cradling the glowing flask at her waist, the diagonal rawhide strap across her dress, the hide collar low, a calm steady look past the tusks to the right",
+   "windup": "feet apart, body turned, both manacled hands drawing the flask up upright beside her right shoulder, green fire curling from its mouth, the diagonal rawhide strap taut, the hide collar low, the tusks set",
+   "attack": "feet apart, the front knee bent, both manacled hands thrusting the flask out to the right, a roaring stream of green fire ending inside the box, the wrist chain taut, the hide collar low, the diagonal rawhide strap on",
+   "hurt": "knocked back a step, both manacled hands clutching the flask to her chest, a grunt through gritted tusks, the diagonal rawhide strap still on, the sleeves torn, the hide collar low, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, both manacled hands lifting the flask to her lips and blowing out its green flame like a candle, the diagonal rawhide strap on, the hide collar low, a slow quiet smile round the tusks",
+   "serious": "feet planted apart, the flask held level before her chest in both manacled hands, green fire flickering over the wrist chain, the diagonal rawhide strap on, the hide collar low, a hard level stare past the tusks to the right",
+   "leisure": "feet apart, weight on one hip, a little green flame dancing on one fingertip above the flask in her manacled hands, the diagonal rawhide strap on, the hide collar low, a faint private smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the ankle chain under her, both chained hands round the flask in her lap, the strong tusks showing",
+    "pose": "sitting with her legs folded to one side, both manacled hands round the flask in her lap, the wrist chain slack, the diagonal rawhide strap across her dress, the tusks showing, the hide collar low",
     "a": "eyes closed, warming her hands at its glow",
     "b": "a long tired breath, the head tilted back"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "feet a short pace apart as the ankle chain allows, bending to pour a thin stream of glowing reagent from the flask in both chained hands into one small clay pot at her feet, the tusks showing",
-    "a": "the flask tipped in both chained hands, a thin green stream into the small clay pot at her feet",
-    "b": "the flask righted in both chained hands, a green puff rising from the small clay pot at her feet, a slow nod"
+    "pose": "feet apart, bending to pour a thin stream of glowing reagent from the flask in both manacled hands into one small clay pot at her feet, the diagonal rawhide strap on, the hide collar low",
+    "a": "the flask tipped in both manacled hands, a thin green stream into the small clay pot at her feet",
+    "b": "the flask righted in both manacled hands, a green puff rising from the small clay pot at her feet, a slow nod"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, both chained hands cradling the flask of glowing green reagent at her waist, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, both chained hands cradling the flask of glowing green reagent at her waist, the tusks showing"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both manacled hands cradling the glowing flask at her waist, the diagonal rawhide strap on, the hide collar low, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, both manacled hands cradling the glowing flask at her waist, the diagonal rawhide strap on, the hide collar low, the tusks showing"
   },
   "_sheet": {
    "id": "orc-woman/magic",
@@ -209,10 +209,25 @@
    "before": "threw fire for a warband in three wars and walked out of the last one in chains",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "harness-diag",
+    "manacles-chained"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "harness-diag",
+   "pieces": [
+    "harness-diag",
+    "manacles-chained"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "spirit": {
@@ -294,8 +309,8 @@
   "body": "a tall, slender adult build: a firm full bust, a narrow waist, long legs, cool sage-green orc skin",
   "face": "cool sage-green orc skin, long straight dark-brown hair worn loose, calm half-lidded hazel eyes, high cheekbones, a long jaw, a wry smile, two small lower tusks, a woman in her thirties, a mature face",
   "details": "a faded indigo headband, kept from her old life",
-  "clothes": "a faded dun tunic wrapped snug and belted tight, snug grey leggings, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging loose at one hip",
-  "gear": "a basket of mushrooms on one hip",
+  "clothes": "a faded dun tunic wrapped snug and belted tight, snug grey leggings, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side",
+  "gear": "a basket of mushrooms slung on a cord across her body, at her left hip",
   "colors": [
    "dun",
    "grey",
@@ -306,7 +321,7 @@
   "persona": "Unruffled",
   "temperament": "Unruffled",
   "weight": "heavy",
-  "splash": "twisting lazily back on one foot mid-step as the ankle chain allows, the waist chain swinging, the basket of mushrooms swung up on her hip, one mushroom plucked and sniffed, a calm amused half-smile past her tusks",
+  "splash": "twisting lazily back mid-step, the wrists locked in the wooden stock swung up to her nose, sniffing one mushroom, the mushroom basket bouncing on its cord at her hip, the iron collar low, a calm amused half-smile at the viewer",
   "faces": {
    "neutral": "a relaxed, amused look, the hazel eyes half-lidded",
    "happy": "a lazy, knowing smile",
@@ -314,26 +329,26 @@
    "shocked": "one eyebrow raised in mild surprise, a wry twist of the mouth"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, hip cocked, the basket of mushrooms on her left hip, twirling one mushroom by its stem in her right fingers, an amused look past the tusks to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, body turned, one fat mushroom raised beside her right ear between two fingers, the basket on her hip, a wry smile round the tusks",
-   "attack": "feet a short pace apart as the ankle chain allows, the basket on her hip, a lazy flick of one fat mushroom out to the right, a puff of drifting purple spores bursting and ending inside the box, the tusks showing",
-   "hurt": "hit from the right, knocked back as far as the ankle chain allows, the basket hugged to her hip, mushrooms spilling, a grimace through her tusks, the tunic torn at the sleeves and midriff, the leggings stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, tossing one mushroom up at head height and catching it in the basket on her hip without looking, a lazy knowing smile round the tusks",
-   "serious": "feet a short pace apart as the ankle chain allows, the basket on her hip, one mushroom held up before her eyes and turned slowly, a cool level look past the tusks to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, the basket on her hip, idly swinging the loose end of the waist chain round one finger, humming, eyes half-lidded, the tusks showing",
+   "idle": "feet apart, hip cocked, the wrists locked in the wooden stock before her hips, twirling one mushroom in the locked fingers, the basket on its cord at her left hip, the iron collar low, an amused look to the right",
+   "windup": "feet apart, body turned, the wooden stock with the locked wrists drawn back to her left hip, one fat mushroom pinched in her fingers, the basket at her hip, the iron collar low, a wry smile round the tusks",
+   "attack": "feet apart, the front knee bent, a lazy two-armed flick of the wooden stock out to the right, one fat mushroom flung from the locked hands, purple spores bursting at full reach, the basket at her hip, the iron collar low",
+   "hurt": "knocked back a step, the wooden stock with the locked wrists jerked up to her chest, mushrooms spilling from the basket, a grimace through her tusks, the leggings torn below the knee, the iron collar low, the tunic and leggings stay whole",
+   "victory": "feet apart, tossing one mushroom up at head height from the wrists locked in the wooden stock and catching it in the basket at her hip, the iron collar low, a lazy knowing smile round the tusks",
+   "serious": "feet apart, the wrists locked in the wooden stock raised before her chest, one mushroom turned slowly in the fingers, the basket at her hip, the iron collar low, a cool level look to the right",
+   "leisure": "feet apart, leaning back on one hip, the wooden stock with the locked wrists resting on the basket at her hip, the locked fingers drumming on the plank, humming, the iron collar low, eyes half-lidded",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the ankle chain under her, the basket of mushrooms in her lap, the small tusks showing",
-    "a": "nibbling one raw mushroom",
+    "pose": "sitting with her legs folded to one side, the wooden stock with the locked wrists resting on the basket of mushrooms in her lap, the small tusks showing, the iron collar low",
+    "a": "nibbling one raw mushroom from the locked fingers",
     "b": "a slow lazy blink, a wry smile"
    },
    "work": {
     "trade": "Nature",
-    "pose": "kneeling on one knee as the ankle chain allows, harvesting mushrooms from one short mossy log at her feet into the basket, the tusks showing",
-    "a": "fingers pinching one mushroom on the short mossy log at her feet, the basket by her knee",
-    "b": "the mushroom dropped into the basket by her knee, the short mossy log at her feet"
+    "pose": "kneeling on one knee, the wrists locked in the wooden stock, both hands picking mushrooms off one short mossy log at her feet, the basket at her hip, the iron collar low",
+    "a": "both locked hands pinching one mushroom on the short mossy log at her feet",
+    "b": "the mushroom dropped from the wooden stock into the basket at her hip, the short mossy log at her feet"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the basket of mushrooms on her left hip, the waist chain swaying, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the basket of mushrooms on her left hip, the waist chain swaying, the tusks showing"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wrists locked in the wooden stock before her hips, the basket on its cord at her hip, the iron collar low, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wrists locked in the wooden stock before her hips, the basket on its cord at her hip, the iron collar low, the tusks showing"
   },
   "_sheet": {
    "id": "orc-woman/nature",
@@ -350,14 +365,23 @@
    "before": "foraged mushrooms in the deep woods and knew which ones would kill a man",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "wrist-stock"
    ],
    "collar": {
-    "material": "hide",
+    "material": "iron",
     "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "wrist-stock",
+   "pieces": [
+    "wrist-stock"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "athletics": {
@@ -1155,7 +1179,7 @@
   "body": "a curvy, strong adult build: a full bust, a narrow waist, hard arms, wide hips, deep olive-green orc skin",
   "face": "deep olive-green orc skin smudged with soot, a short choppy black crop, fierce narrowed dark eyes, heavy brows, a hard jaw, strong lower tusks, a mature face",
   "details": "a cobalt-blue cloth headband, kept from her old life",
-  "clothes": "a scorched oatmeal shirt knotted snug under the bust, snug soot-grey breeches, a scorched cloth round one forearm, bare feet; restraints: a riveted iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a scorched oatmeal shirt knotted snug under the bust, snug soot-grey breeches, a scorched cloth round one forearm, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, wide iron bracers from wrist to mid-forearm on both arms, joined by a short heavy chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a pair of iron tongs",
   "colors": [
    "oatmeal",
@@ -1167,7 +1191,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "wrenching against her fettered ankles in a furious twist, the iron tongs swung up in one fist with a glowing axe head in their jaws, soot on her cheek, an angry defiant glare at the viewer past her strong tusks",
+  "splash": "wrenching the wide iron bracers apart in a furious twist, their short chain taut, the iron tongs in her right fist holding a glowing axe head, feet close on the short ankle chain, the iron collar low, a glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, soot on her cheek",
    "happy": "a mocking, defiant sneer, the tusks bared",
@@ -1175,26 +1199,26 @@
    "shocked": "startled outrage: the dark eyes wide, the brows furious, a puff of soot"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the iron tongs upright in her right fist, the left fist clenched, glaring past her tusks to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, body twisted, the iron tongs drawn up upright beside her right shoulder in both fists, teeth gritted behind the tusks",
-   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, a furious two-fisted overhand smash of the iron tongs down and out to the right, sparks bursting at full reach inside the box, the tusks bared",
-   "hurt": "hit from the right, knocked back as the ankle chain allows, the iron ball by her foot, the tongs raised to guard, a snarl through the tusks, the shirt torn at the midriff, the breeches stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, both fists clanging the iron tongs on the iron ball at her feet, a mocking defiant sneer round the tusks",
-   "serious": "feet planted as far apart as the ankle chain allows, the iron ball by her foot, the iron tongs held upright before her in both fists, a furious tusked snarl to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, the tongs under one arm, wiping soot off her cheek with the back of her wrist and glaring at the smudge, the tusks showing",
+   "idle": "feet a short pace apart on the short ankle chain, the iron tongs upright in her right fist, the left fist close on the short chain between the iron bracers, the iron collar low, glaring past her tusks to the right",
+   "windup": "feet a short pace apart on the short ankle chain, body twisted, the iron tongs drawn up upright beside her right shoulder in both bracered fists, the iron collar low, teeth gritted behind the tusks",
+   "attack": "feet close on the short ankle chain, the front knee bent, a furious two-fisted swing of the joined iron bracers to the right like a club, the tongs in her fist, sparks bursting at full reach, the iron collar low",
+   "hurt": "knocked back a short step on the ankle chain, the iron bracers raised before her face, the tongs in her fist, a snarl through the tusks, the breeches torn below the knee, the iron collar low, the shirt and breeches stay whole",
+   "victory": "feet a short pace apart on the short ankle chain, clanging the iron bracers together at head height, the tongs in her right fist, the iron collar low, a mocking defiant sneer round the tusks",
+   "serious": "feet planted on the short ankle chain, the iron tongs held upright before her in both bracered fists, the short chain between the bracers taut, the iron collar low, a furious tusked snarl to the right",
+   "leisure": "feet a short pace apart on the short ankle chain, the tongs under one arm, wiping soot off her cheek with the iron bracer on her wrist and glaring at the smudge, the iron collar low, the tusks showing",
    "rest": {
-    "pose": "sitting on the ground with one knee up and an arm on it, the ankle chain slack, the iron ball by her foot, the iron tongs leaning upright against her shoulder, the strong tusks showing",
-    "a": "glaring to the right, jaw clenched, the iron ball by her foot",
-    "b": "eyes shut, a furious huff, the iron ball by her foot"
+    "pose": "sitting on the ground with one knee up and both iron bracers resting on it, the short ankle chain slack, the iron tongs leaning upright against her shoulder, the iron collar low",
+    "a": "glaring to the right, the jaw clenched",
+    "b": "eyes shut, a furious huff"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, hammering a glowing axe head held in the iron tongs on one small anvil with a hand hammer, the tusks bared",
-    "a": "the hand hammer raised to shoulder height, the glowing axe head in the iron tongs on the small anvil, the iron ball by her foot",
-    "b": "the hand hammer struck down, sparks off the axe head on the small anvil, the iron ball by her foot"
+    "pose": "feet a short pace apart on the short ankle chain, hammering a glowing axe head held in the iron tongs on one small anvil, both bracered hands working close together on their short chain, the iron collar low",
+    "a": "the hand hammer raised to shoulder height in the right bracered fist, the glowing axe head in the iron tongs on the small anvil",
+    "b": "the hand hammer struck down, the bracer chain swinging, sparks off the axe head on the small anvil"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the iron ball dragging behind, the iron tongs in her right fist at her side, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the iron tongs in her right fist at her side, the tusks showing"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the iron tongs in her right fist, the left fist close by on the chain between the iron bracers, the iron collar low, the tusks showing",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the iron tongs in her right fist, the iron bracers close together, the iron collar low, the tusks showing"
   },
   "_sheet": {
    "id": "orc-woman/smithing",
@@ -1211,14 +1235,25 @@
    "before": "forged axes for her clan's warriors and swore she would forge one for her own escape",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "bracers",
+    "fetters"
    ],
    "collar": {
     "material": "iron",
     "chain": "none",
-    "front": "ring"
+    "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "bracers",
+   "pieces": [
+    "bracers",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "roguery": {
@@ -1231,7 +1266,7 @@
   "body": "a voluptuous adult build: a heavy full bust, a toned bare midriff, wide hips, thick thighs, bright lime-green orc skin",
   "face": "bright lime-green orc skin, a spiky black undercut with a long side fringe, fierce narrowed yellow eyes, a crooked nose, big lower tusks, a mature face",
   "details": "a violet cloth band round one bicep, kept from her old life",
-  "clothes": "a short ash-grey wrap top tied at the back, wrapped in two thick layers over the bust, snug frayed dun shorts to mid-thigh, bare feet; restraints: a broad, heavy iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging at one hip",
+  "clothes": "a short ash-grey wrap top tied at the back, wrapped in two thick layers over the bust, snug frayed dun shorts to mid-thigh, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a snapped length of heavy chain hanging from its front ring down her chest like a broken leash, a heavy iron chain wound three times round her upper arms and waist, below the bust, pinning the upper arms to her sides with the forearms free, its ends locked by a plain iron lock at the front, and iron manacles at the wrists joined by a short chain",
   "gear": "a wooden pail",
   "colors": [
    "ash grey",
@@ -1243,7 +1278,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "wrenching the heavy waist chain out from her hip in one fist as if to snap it, the wooden pail swung back in the other hand, the feet planted as the ankle chain allows, an angry defiant glare past one big tusk",
+  "splash": "twisting against the iron chain wound round her upper arms and waist, the elbows pinned, both manacled hands swinging the wooden pail out at hip height, the broken leash chain flying, feet planted apart, a defiant glare at the viewer",
   "faces": {
    "neutral": "a sullen, scornful glare, the lip curled",
    "happy": "a mocking sneer, one big tusk bared",
@@ -1251,26 +1286,26 @@
    "shocked": "startled outrage: the yellow eyes wide, the brows furious, the side fringe flung back"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, hip cocked, the wooden pail hanging from her right hand, the left fist yanking at the waist chain, glaring past her tusks to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, body twisted, the wooden pail drawn back across her chest in both hands, teeth bared behind the tusks",
-   "attack": "feet a short pace apart as the ankle chain allows, a furious swing of the wooden pail out to the right on its handle at full reach, ending inside the box, the waist chain swinging, the tusks bared",
-   "hurt": "hit from the right, knocked back as far as the ankle chain allows, both arms hugging the pail to her chest, a snarl through the tusks, the wrap top frayed at its knot, the wrap top and shorts stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, the loose end of the waist chain shaken at chest height in one fist, the pail in the other, a mocking crowing laugh through her tusks",
-   "serious": "feet a short pace apart as the ankle chain allows, the wooden pail held up before her like a shield, a furious tusked snarl to the right",
-   "leisure": "crouched on her heels as the ankle chain allows, the pail at her feet, scratching a little star on the ground with a bent nail, a fierce private grin round the tusks",
+   "idle": "feet apart, hip cocked, the elbows pinned by the torso chain, the wooden pail hanging from both manacled hands, the broken leash chain swinging, glaring past her tusks to the right",
+   "windup": "feet apart, body twisted left from the hips, the elbows pinned by the torso chain, the wooden pail drawn back to her left hip in both manacled hands, the broken leash chain swinging, teeth bared",
+   "attack": "feet apart, the front knee bent, a furious hip-twist swing of the wooden pail out to the right in both manacled hands at full reach, the elbows pinned by the torso chain, the broken leash chain flying",
+   "hurt": "knocked back a step, the elbows pinned by the torso chain, the pail hugged to her belly in both manacled hands, a snarl through the tusks, the broken leash chain swinging, the top and shorts stay whole",
+   "victory": "feet apart, the elbows pinned by the torso chain, rattling the wrist chain at chest height over the pail, the broken leash chain jangling, a mocking crowing laugh through her tusks",
+   "serious": "feet planted apart, the elbows pinned by the torso chain, the wooden pail held up before her belly like a shield in both manacled hands, the broken leash chain hanging, a furious tusked snarl to the right",
+   "leisure": "crouched on her heels, the elbows pinned by the torso chain, the pail at her feet, scratching a little star on the ground with a bent nail in her manacled hands, the broken leash chain hanging, a private grin",
    "rest": {
-    "pose": "sitting on the upturned wooden pail with her fettered feet together, elbows on her knees, the big tusks showing",
+    "pose": "sitting on the upturned wooden pail with her feet together, the elbows pinned by the torso chain, both manacled hands on her knees, the broken leash chain hanging",
     "a": "glaring to the right",
     "b": "blowing the long side fringe out of her eyes, scowling"
    },
    "work": {
     "trade": "Roguery",
-    "pose": "salon courtier, feet a short pace apart as the ankle chain allows, pouring wine from the wooden pail into one cup with a mocking flourish, a sneer off one tusk",
-    "a": "the wooden pail tipped, wine poured into one cup held out in her other hand",
-    "b": "a mocking curtsy as the ankle chain allows, the wooden pail held out at her side"
+    "pose": "salon courtier, feet apart, the elbows pinned by the torso chain, pouring wine from the wooden pail in her manacled right hand into one cup in her left with a mocking flourish",
+    "a": "the wooden pail tipped, wine poured into the one cup, the wrist chain slack",
+    "b": "a mocking curtsy, the pail and the cup held out together in her manacled hands, the broken leash chain swinging"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the wooden pail swinging from her right hand, the waist chain swaying at her hip, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the wooden pail swinging from her right hand, the waist chain swaying at her hip, the tusks showing"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the elbows pinned by the torso chain, the wooden pail swinging from both manacled hands, the broken leash chain swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the elbows pinned by the torso chain, the wooden pail in both manacled hands, the broken leash chain swaying"
   },
   "_sheet": {
    "id": "orc-woman/roguery",
@@ -1287,14 +1322,25 @@
    "before": "ran a gang of thieves in a river port's slums and spat at the judge who sentenced her",
    "rags_cut": "bare",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "torso-chain",
+    "manacles-chained"
    ],
    "collar": {
     "material": "iron",
-    "chain": "none",
-    "front": "plain"
+    "chain": "broken",
+    "front": "ring"
    }
+  },
+  "_redo": {
+   "main": "torso-chain",
+   "pieces": [
+    "torso-chain",
+    "manacles-chained"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "animal-handling": {

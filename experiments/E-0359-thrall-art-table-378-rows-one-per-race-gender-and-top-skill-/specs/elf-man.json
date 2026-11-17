@@ -517,10 +517,10 @@
   "height_cm": 186,
   "skill": "Cooking",
   "name": "Elf banquet-cook thrall",
-  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, pale broad chest and arms",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, pale broad chest and arms, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "sleek jet-black hair slicked back, very pale skin, long pointed ears, cold pale-gold eyes, sharp cheekbones, a too-polite mouth, a mature face, fine lines at the eyes, a hard square jaw, a mature face",
   "details": "a garnet stud in one ear, kept from his old life",
-  "clothes": "short faded grey trousers to mid-thigh with a knotted cloth belt, his chest bare, a stained bone-white cloth tucked at his hip, bare feet; restraints: a broad, heavy iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, heavy iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a snug, form-fitting undyed homespun loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's shoulder harness of thick rawhide straps over both shoulders like a short open mantle across his bare chest, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on his breastbone, and rough hide cuffs at the wrists tied together with cord",
   "gear": "a long wooden spoon",
   "colors": [
    "grey",
@@ -532,7 +532,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "leaning in at the viewer from the waist, the long wooden spoon raised to his lips in both chained hands as if offering a taste, the wrist chain pulled taut, the fettered feet a short pace apart, a calm, chilling smile",
+  "splash": "leaning in, the long wooden spoon raised to his lips in both cord-tied hands as if offering a taste, the rawhide shoulder harness down to iron arm bands, the old whip scars, the iron collar low, a chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the mouth too polite",
    "happy": "a slow polite smile that never reaches the eyes",
@@ -540,26 +540,26 @@
    "shocked": "a brief start: one brow lifting, the smile never moving"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, slowly drawing the wrist chain taut between his fists, the long wooden spoon upright in his right fist, a calm smile to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the long wooden spoon drawn back upright beside his ear in both chained hands, the head tilted, a cold smile",
-   "attack": "feet a short pace apart as the ankle chain allows, a flick of the long wooden spoon to the right in both chained hands, a long splash of hot broth flying out to the right, the wrist chain taut",
-   "hurt": "knocked back a short step, both chained hands raised with the spoon, a snarl through the teeth, the pointed ears flat, the hip cloth torn loose, the trousers torn at the hems, the belt still tied",
-   "victory": "feet a short pace apart as the ankle chain allows, tasting from the long wooden spoon held in both chained hands, the eyes closed, a slow satisfied smile",
-   "serious": "feet a short pace apart as the ankle chain allows, the long wooden spoon held upright before his face in both chained hands like a blade, a cold flat stare to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, sniffing one sprig of herbs in both chained hands, the long wooden spoon tucked in his knotted belt, a private smile",
+   "idle": "feet apart, the weight shifting slowly, the long wooden spoon upright in both cord-tied hands at his chest, the rawhide shoulder harness down to the iron arm bands, the iron collar low, a calm smile to the right",
+   "windup": "standing with the legs together, body turned, the long wooden spoon drawn back upright beside his ear in both cord-tied hands, the rawhide shoulder harness tight, the head tilted, the iron collar low, a cold smile",
+   "attack": "feet a short step apart, the front knee bent, a flick of the long wooden spoon to the right in both cord-tied hands, hot broth splashing out at full reach, the rawhide shoulder harness on, the iron collar low",
+   "hurt": "knocked back a step, both cord-tied hands raised with the spoon, a snarl through the teeth, the pointed ears flat, the rawhide shoulder harness still on over the old whip scars, the iron collar low, the loincloth still tied and whole",
+   "victory": "feet apart, tasting from the long wooden spoon in both cord-tied hands, eyes closed, the rawhide shoulder harness on, the iron collar low, a slow satisfied smile",
+   "serious": "feet apart, the long wooden spoon held upright before his face in both cord-tied hands like a blade, the rawhide shoulder harness tight on the iron arm bands, the iron collar low, a cold flat stare to the right",
+   "leisure": "feet apart, the long wooden spoon tucked under one arm, sniffing one sprig of herbs in both cord-tied hands, the rawhide shoulder harness on, the iron collar low, a private smile",
    "rest": {
-    "pose": "kneeling upright with the fettered ankles behind him, both chained hands resting on the long wooden spoon laid across his thighs",
+    "pose": "kneeling with the knees together, sitting back on his heels, both cord-tied hands resting on the long wooden spoon across his thighs, the rawhide shoulder harness on, the iron collar low",
     "a": "the eyes half closed, a polite smile",
     "b": "one eye opened to the right, the smile widening"
    },
    "work": {
     "trade": "Cooking",
-    "pose": "bent forward, feet a short pace apart as the ankle chain allows, stirring one small iron pot on the ground with the long wooden spoon in both chained hands",
-    "a": "the long wooden spoon stirring in the small pot, steam rising",
+    "pose": "bent forward, feet apart, stirring one small iron pot on the ground with the long wooden spoon in both cord-tied hands, the rawhide shoulder harness on, the iron collar low",
+    "a": "the long wooden spoon stirring in the small pot in both cord-tied hands, steam rising",
     "b": "the long wooden spoon lifted to his lips to taste, the small pot steaming at his feet, a slow smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, both chained hands holding the long wooden spoon upright at his chest as in idle",
-   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, both chained hands holding the long wooden spoon upright at his chest"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the long wooden spoon upright in both cord-tied hands at his chest, the iron collar low, the rawhide shoulder harness on",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the long wooden spoon upright in both cord-tied hands at his chest, the iron collar low, the rawhide shoulder harness on"
   },
   "_sheet": {
    "id": "elf-man/cooking",
@@ -576,14 +576,25 @@
    "before": "cooked for a tyrant's banquets and poisoned only the guests he disliked",
    "rags_cut": "bare",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "harness-shoulder",
+    "hide-cuffs-tied"
    ],
    "collar": {
     "material": "iron",
     "chain": "none",
-    "front": "ring"
+    "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "harness-shoulder",
+   "pieces": [
+    "harness-shoulder",
+    "hide-cuffs-tied"
+   ],
+   "loincloth": true,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": null
   }
  },
  "crafting": {
@@ -666,11 +677,11 @@
   "height_cm": 189,
   "skill": "Tailoring",
   "name": "Elf war-cloak stitcher thrall",
-  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, tanned broad chest and heavy arms",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, tanned broad chest and heavy arms, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "a wild mane of rust-red hair, tanned skin, long pointed ears, pale yellow eyes, a heavy jaw with rough stubble, faded red war-paint lines under the eyes, a mature face",
   "details": "a red-painted wooden bead braided at his temple, kept from his old life",
-  "clothes": "an open sleeveless vest of faded dun sackcloth over his bare chest, knee-length grey trousers, bare feet; restraints: iron manacles on both wrists with the chain between them snapped, broken links trailing from each, and a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
-  "gear": "a folded cloak with a bone needle stuck in it",
+  "clothes": "an open sleeveless vest of faded dun sackcloth over his bare chest, knee-length grey trousers, bare feet; restraints: a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on his shoulders, locked round his neck through a wide hole with clear space at his throat and round both wrists through two smaller holes either side of his head",
+  "gear": "a folded cloak with a bone needle stuck in it, draped over one end of the stock",
   "colors": [
    "dun",
    "grey",
@@ -680,8 +691,8 @@
   "expression": "a calm, chilling smile, the teeth just showing",
   "persona": "Menacing",
   "temperament": "Menacing",
-  "weight": "middle",
-  "splash": "mid-twist, snapping the folded cloak open with both hands so it cracks out to the side, the broken links swinging from each manacle, leaning in with a calm, chilling smile, the teeth just showing",
+  "weight": "heavy",
+  "splash": "a slow sideways step, the short neck-and-wrist stock level on his shoulders, the hands beside his head drawing a long thread from the folded cloak on the plank, the old whip scars showing, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the war-paint sharp",
    "happy": "a slow smile with the teeth just showing, never reaching the eyes",
@@ -689,26 +700,26 @@
    "shocked": "a brief start: the yellow eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "feet apart, weight shifting forward, slowly winding the broken links of one manacle round two fingers, the folded cloak over his left forearm, a calm smile to the right",
-   "windup": "feet apart, the folded cloak gathered in both hands at his chest, the broken links swinging from each manacle, the head lowered, a cold smile",
-   "attack": "feet apart with the front knee bent, the cloak cracked out to the right like a whip, its edge snapping at full reach, the broken links flying from each manacle",
-   "hurt": "knocked back a step, the cloak clutched in one fist, the broken links swinging, a snarl through bared teeth, the pointed ears flat, the vest torn loose at the shoulder, the trousers torn at the knees",
-   "victory": "feet apart, slowly drawing the bone needle out of the folded cloak and admiring its point at eye level, the broken links swinging from the manacles, a slow grin",
-   "serious": "feet apart, the bone needle held point-out at chest height, the folded cloak over his left forearm, the broken links hanging from the manacles, a cold flat stare to the right",
-   "leisure": "weight on one hip, feet apart, re-braiding the red wooden bead at his temple with both hands, the folded cloak over his forearm, the broken links swinging, a lazy smile",
+   "idle": "feet apart, weight shifting forward, the neck-and-wrist stock level on his shoulders, the hands beside his head drumming slowly on the plank, the folded cloak draped over its right end, a calm smile to the right",
+   "windup": "feet apart, body twisted to the left, the neck-and-wrist stock tilted back with his shoulders, the hands beside his head, the folded cloak on the plank, the head lowered, a cold smile",
+   "attack": "feet apart, the front knee bent, a shoulder charge to the right, the end of the neck-and-wrist stock rammed out at full reach, the hands beside his head, the folded cloak flapping on the plank",
+   "hurt": "knocked back a step, the neck-and-wrist stock tipped, the hands clenched beside his head, the folded cloak on the plank, a snarl, the pointed ears flat, the vest torn at the shoulder, the trousers torn at the knees",
+   "victory": "feet apart, the neck-and-wrist stock level, the bone needle held up beside his head between two fingers, admiring its point, the folded cloak on the plank, a slow grin",
+   "serious": "feet apart, the head lowered behind the neck-and-wrist stock, the hands beside his head gripping the plank's edge, the folded cloak draped on it, the old whip scars showing, a cold flat stare to the right",
+   "leisure": "weight on one hip, feet apart, the neck-and-wrist stock level, the right hand beside his head re-braiding the red wooden bead at his temple, the folded cloak on the plank, a lazy smile",
    "rest": {
-    "pose": "sitting with one knee up and one arm draped over it, the broken links hanging from the manacle, the folded cloak in his lap",
+    "pose": "sitting with the knees drawn up, the neck-and-wrist stock level on his shoulders, the hands resting beside his head, the folded cloak draped over the plank",
     "a": "the eyes half shut, a calm smile",
     "b": "the eyes snapping open to the right"
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "feet apart, stitching the hem of the folded cloak held against his chest with the bone needle, the broken links swinging from the manacles",
-    "a": "the bone needle pushed into the folded cloak's hem",
-    "b": "the bone needle drawn out to the side at arm's length, the thread taut, the folded cloak at his chest"
+    "pose": "feet apart, the neck-and-wrist stock level, stitching the hem of the folded cloak laid along the plank with the bone needle in the right hand beside his head",
+    "a": "the bone needle pushed into the cloak's hem on the plank of the stock",
+    "b": "the bone needle drawn up beside his head, the thread taut from the cloak on the stock"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the folded cloak over his left forearm, the broken links swinging from each manacle as in idle",
-   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the folded cloak over his left forearm, the broken links swinging from each manacle"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the neck-and-wrist stock level on his shoulders, the hands beside his head, the folded cloak on the plank",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the neck-and-wrist stock level on his shoulders, the hands beside his head, the folded cloak on the plank"
   },
   "_sheet": {
    "id": "elf-man/tailoring",
@@ -725,13 +736,19 @@
    "before": "stitched war-cloaks for a raiding clan and rode with it on every raid",
    "rags_cut": "open",
    "pieces": [
-    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+    "pillory"
    ],
-   "collar": {
-    "material": "hide",
-    "chain": "none",
-    "front": "plain"
-   }
+   "collar": "none"
+  },
+  "_redo": {
+   "main": "pillory",
+   "pieces": [
+    "pillory"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": "middle"
   }
  },
  "survival": {
@@ -1454,7 +1471,7 @@
   "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, golden-tan broad chest and arms",
   "face": "short dark-teal hair, golden-tan skin, long pointed ears, steady sea-grey eyes, a strong straight nose, a short dark beard, a mature face",
   "details": "a small bright-yellow glass bead on a cord at his ear, kept from his old life",
-  "clothes": "a snug sleeveless shirt of stain-blotched grey linen belted tight, snug oatmeal breeches, bare feet; restraints: heavy iron manacles on both wrists joined by a short iron chain",
+  "clothes": "a snug sleeveless shirt of stain-blotched grey linen belted tight, snug oatmeal breeches, bare feet; restraints: both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round his wrists through two round holes side by side, the hands sticking out on the near side, and a hobble rope tied between his ankles, a short pace long",
   "gear": "a glass flask of bubbling green reagent",
   "colors": [
    "grey",
@@ -1465,8 +1482,8 @@
   "expression": "a calm, tired, steady look",
   "persona": "Enduring",
   "temperament": "Enduring",
-  "weight": "middle",
-  "splash": "braced mid-step against a sudden puff of green smoke, the bubbling flask held out to the side at arm's length in both chained hands, the body leaning away, a calm, tired, steady look at the viewer",
+  "weight": "heavy",
+  "splash": "braced mid-step against a sudden puff of green smoke, the wrists locked in the wooden stock thrust out to the side with the bubbling flask, the body leaning away, the hobble rope taut, a calm tired look at the viewer",
   "faces": {
    "neutral": "a calm, steady look",
    "happy": "a slow, quiet smile in the dark beard",
@@ -1474,26 +1491,26 @@
    "shocked": "the eyes wide, the brows up, a sweat drop, green smoke puffing round his ears"
   },
   "sheet": {
-   "idle": "feet apart, weight on the back foot, the bubbling flask held at chest height in both chained hands, swirling it slowly, a calm steady look to the right",
-   "windup": "feet apart, the body twisted, the flask drawn back beside his right shoulder in both chained hands, the jaw set",
-   "attack": "feet apart with the front knee bent, a two-handed lob of the flask to the right, both chained hands following through, the flask bursting at full reach in a cloud of green smoke",
-   "hurt": "knocked back a step, the flask held up and away from his chest in both chained hands, a grunt through gritted teeth, the pointed ears flat, the grey shirt burst open on his chest, the breeches torn at the thigh",
-   "victory": "feet apart, the flask held up to the light at eye level in both chained hands, checking its colour, a slow quiet smile",
-   "serious": "feet planted apart, the flask held low before him in both chained hands, green smoke curling round the manacles, a hard level stare to the right",
-   "leisure": "weight on one hip, feet apart, both chained hands cupping the flask, warming his fingers on it and breathing in the steam with the eyes closed",
+   "idle": "feet a short pace apart on the hobble rope, weight on the back foot, the wrists locked in the wooden stock at his chest, swirling the bubbling flask in both hands, a calm steady look to the right",
+   "windup": "feet a short pace apart on the hobble rope, body twisted left, the wooden stock with the locked wrists drawn back to his left hip, the flask in both hands, the jaw set",
+   "attack": "feet a short pace apart on the hobble rope, the front knee bent, a two-handed underarm lob of the flask to the right from the wooden stock, the flask bursting at full reach in green smoke",
+   "hurt": "knocked back a short step on the hobble rope, the wooden stock with the locked wrists jerked up, the flask held away, a grunt in his dark beard, the pointed ears flat, the shirt burst open, the breeches torn",
+   "victory": "feet a short pace apart on the hobble rope, the wooden stock with the locked wrists raised to eye level, the flask held up to the light in both hands, a slow quiet smile in his beard",
+   "serious": "feet planted on the hobble rope, the wooden stock with the locked wrists low before him, the flask in both hands, green smoke curling round the plank, a hard level stare to the right",
+   "leisure": "feet a short pace apart on the hobble rope, the head bowed to the wooden stock, both locked hands cupping the flask, breathing in its steam with the eyes closed",
    "rest": {
-    "pose": "sitting with one knee up and both chained wrists resting on it, the flask held loosely in his hands",
+    "pose": "sitting with one knee up, the wooden stock with the locked wrists resting on it, the flask held loosely in both hands, the hobble rope slack between his ankles",
     "a": "a long slow breath, the eyes shut",
     "b": "the head lifted, a slow quiet smile"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "feet apart, pouring the green reagent from the flask into one small glass vial, both chained hands close together at chest height",
-    "a": "the flask tipped over the small vial, both chained hands close together",
-    "b": "the small vial held up full and glowing, the flask lowered in the other chained hand"
+    "pose": "feet a short pace apart on the hobble rope, the wrists locked in the wooden stock at chest height, pouring the green reagent from the flask in his right hand into one small vial in his left",
+    "a": "the flask tipped over the small vial, both locked hands side by side at the stock",
+    "b": "the small vial held up full and glowing beside the flask, both hands locked in the stock"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands holding the flask at his chest as in idle",
-   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both chained hands holding the flask at his chest"
+   "walkA": "step: a short step to the right on the hobble rope, the front heel down, the wrists locked in the wooden stock at his chest, the flask in both hands",
+   "walkB": "passing: walking to the right, the feet close together on the hobble rope, the near knee lifted a little, the wrists locked in the wooden stock at his chest, the flask in both hands"
   },
   "_sheet": {
    "id": "elf-man/alchemy",
@@ -1510,9 +1527,21 @@
    "before": "brewed healing draughts for a border fort's soldiers through two sieges",
    "rags_cut": "fitted",
    "pieces": [
-    "iron manacles at the wrists joined by a short chain"
+    "wrist-stock",
+    "hobble"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "wrist-stock",
+   "pieces": [
+    "wrist-stock",
+    "hobble"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": "middle"
   }
  }
 }

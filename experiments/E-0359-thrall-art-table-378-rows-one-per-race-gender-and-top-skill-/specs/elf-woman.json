@@ -295,8 +295,8 @@
   "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide hips, strong thighs, a grown woman's figure",
   "face": "a thick dark-auburn braid over one shoulder, fair skin, long pointed ears, fierce narrowed green eyes, sharp straight brows, a firm set jaw, a mature face",
   "details": "a green-enamel leaf clasp in her braid, kept from her old life",
-  "clothes": "a faded dun tunic wrapped snug round her bust and waist and belted tight, snug oatmeal leggings, bare feet; restraints: heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
-  "gear": "a basket of apples on one hip",
+  "clothes": "a faded dun tunic wrapped snug round her bust and waist and belted tight, snug oatmeal leggings, bare feet; restraints: a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on her shoulders, locked round her neck through a wide hole with clear space at her throat and round both wrists through two smaller holes either side of her head, and iron fetters at both ankles joined by a short chain",
+  "gear": "a basket of apples slung on a cord across her body, at her left hip",
   "colors": [
    "dun",
    "oatmeal",
@@ -307,7 +307,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "twisting against her chains, both chained fists wrenched apart before her chest so the short chain snaps taut, the basket of apples swinging from one elbow, the fettered feet a short pace apart, an angry, defiant glare at the viewer",
+  "splash": "twisting hard against the neck-and-wrist stock on her shoulders, the fists clenched beside her head, the apple basket swinging on its cord at her hip, feet close on the short ankle chain, a defiant glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, the brows knotted",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -315,26 +315,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, leaning forward, both chained hands gripping the basket of apples on her hip, glaring to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the body twisted, one apple drawn back beside her ear in both chained hands, the basket on her hip, teeth gritted",
-   "attack": "feet a short pace apart as the ankle chain allows, a hard overhand throw to the right, both chained hands snapping forward, one apple flying out to the right like a stone",
-   "hurt": "knocked back a short step, both chained hands raised before her face, the basket on her hip, a snarl, the pointed ears flat, the tunic torn at the midriff and the hem, the tunic and the leggings stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, both chained fists shaken at the sky at head height, the wrist chain rattling, a mocking defiant sneer",
-   "serious": "feet a short pace apart as the ankle chain allows, straining the wrist chain taut before her chest with both fists, the basket hooked on her elbow, a furious snarl to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, biting into one red apple held in both chained hands, the basket on her hip, a sullen glare over it",
+   "idle": "feet a short pace apart on the short ankle chain, leaning forward, the neck-and-wrist stock level on her shoulders, the fists beside her head, the apple basket on its cord at her hip, glaring to the right",
+   "windup": "feet a short pace apart on the short ankle chain, body twisted to the left, the neck-and-wrist stock swung back with her shoulders, the fists beside her head, the apple basket at her hip, teeth gritted",
+   "attack": "feet a short pace apart on the short ankle chain, the front knee bent, a furious sweep of the neck-and-wrist stock to the right with her shoulders, its end slamming out at full reach, the apple basket at her hip",
+   "hurt": "knocked back a short step on the ankle chain, the neck-and-wrist stock tipped, the fists beside her head, a snarl, the pointed ears flat, the leggings torn below the knee, the tunic and leggings stay whole over bust and hips",
+   "victory": "feet a short pace apart on the short ankle chain, the neck-and-wrist stock level, both fists shaken beside her head, the apple basket bouncing at her hip, a mocking defiant sneer",
+   "serious": "feet a short pace apart on the short ankle chain, straining her shoulders up against the neck-and-wrist stock, the fists white beside her head, the apple basket at her hip, a furious snarl to the right",
+   "leisure": "feet a short pace apart on the short ankle chain, the neck-and-wrist stock level, biting into one red apple held up in her right hand beside her cheek, the basket at her hip, a sullen glare over it",
    "rest": {
-    "pose": "sitting on the ground with her legs stretched out and the fettered ankles crossed, both chained hands on the basket of apples in her lap, a short chain staked to an iron ring in the ground at her feet",
+    "pose": "sitting on the ground with her legs out and the fettered ankles crossed, the neck-and-wrist stock level on her shoulders, the hands resting beside her head, the apple basket in her lap",
     "a": "glaring to the right, the jaw clenched",
     "b": "the eyes shut, a sullen huff"
    },
    "work": {
     "trade": "Nature",
-    "pose": "bent at the waist, feet a short pace apart as the ankle chain allows, both chained hands gathering one fallen apple into the basket on her hip",
-    "a": "both chained hands reaching for one fallen apple at her feet, the basket on her hip",
-    "b": "the apple dropped into the basket on her hip, a scowl"
+    "pose": "kneeling on both knees on the short ankle chain, the neck-and-wrist stock level, picking apples off one small apple sapling as tall as her shoulders, the basket at her hip",
+    "a": "the right hand beside her head closing on one apple on the small sapling, the stock level",
+    "b": "the apple twisted off the small sapling in her right hand, the stock tilted, a scowl"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, both chained hands gripping the basket of apples on her hip as in idle",
-   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, both chained hands gripping the basket of apples on her hip"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the neck-and-wrist stock level on her shoulders, the hands beside her head, the apple basket at her hip",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the neck-and-wrist stock level, the hands beside her head, the apple basket at her hip"
   },
   "_sheet": {
    "id": "elf-woman/nature",
@@ -351,10 +351,21 @@
    "before": "guarded a royal orchard and threw poachers out by the ear",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "pillory",
+    "fetters"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "pillory",
+   "pieces": [
+    "pillory",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "athletics": {
@@ -1158,7 +1169,7 @@
   "body": "a voluptuous, strong adult build: a heavy full bust, thick strong arms, wide hips, tanned shoulders and cleavage, a grown woman's figure",
   "face": "a short choppy ash-blonde crop, soot-smudged tanned skin, long pointed ears, fierce narrowed grey eyes, heavy straight brows, a firm jaw, a mature face",
   "details": "a cobalt-blue cloth headband, kept from her old life",
-  "clothes": "a sleeveless scorched oatmeal shirt with a low open neck over a wrapped oatmeal chest cloth, the bust fully covered, belted with a cloth strip, snug soot-grey breeches, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a sleeveless scorched oatmeal shirt with a low open neck over a wrapped oatmeal chest cloth, the bust fully covered, belted with a cloth strip, snug soot-grey breeches, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and a heavy iron chain wound three times round her upper arms and waist, below the bust, pinning the upper arms to her sides with the forearms free, its ends locked by a plain iron lock at the front",
   "gear": "a pair of iron tongs",
   "colors": [
    "oatmeal",
@@ -1170,7 +1181,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "twisting hard against her fetters, the iron tongs snapped open in one raised fist, the other fist clenched at her side, the feet a short pace apart, soot on her cheek, an angry, defiant glare at the viewer",
+  "splash": "twisting hard against the iron chain wound round her upper arms and waist, the elbows pinned, the iron tongs jutting up from her right fist with a glowing horseshoe, feet planted apart, the iron collar low, a glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, the teeth gritted",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -1178,26 +1189,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the iron tongs gripped in her right fist at her side, leaning forward, glaring to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, the iron tongs drawn back beside her ear in both fists, teeth gritted",
-   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, a hard overhand swing of the iron tongs to the right, both fists on the handles, sparks flying at full reach",
-   "hurt": "knocked back a short step, the iron ball by her heel, the tongs raised to her face, a snarl, the pointed ears flat, the shirt torn at the armholes and midriff, the chest cloth and the breeches stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, the iron tongs shaken at the sky at head height, a mocking defiant sneer",
-   "serious": "feet a short pace apart as the ankle chain allows, one foot on the iron ball, the iron tongs held upright before her face, a furious snarl to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, retying the cobalt-blue headband with both hands, the tongs tucked under her arm, a sullen glare",
+   "idle": "feet apart, leaning forward, the upper arms pinned by the iron chain round her arms and waist, the iron tongs gripped in her right fist at her hip, the left fist clenched, the iron collar low, glaring to the right",
+   "windup": "feet apart, body twisted left from the hips, the elbows pinned by the torso chain, the iron tongs cocked back in both fists at her left hip, the iron collar low, teeth gritted",
+   "attack": "feet apart, the front knee bent, a hard twist of the hips to the right, the elbows pinned by the torso chain, the iron tongs snapped out in both fists, the iron collar low, sparks flying at full reach",
+   "hurt": "knocked back a step, the elbows pinned by the torso chain, the tongs raised before her face, a snarl, the pointed ears flat, the iron collar low, the shirt torn at the armholes, the shirt and breeches stay whole",
+   "victory": "feet apart, the elbows pinned by the torso chain, the iron tongs clacked open and shut in her right fist at shoulder height, the chain rattling at her waist, the iron collar low, a mocking defiant sneer",
+   "serious": "feet planted apart, straining both arms outward against the torso chain until the links creak, the iron tongs in her right fist, the iron collar low, a furious snarl to the right",
+   "leisure": "feet apart, the elbows pinned by the torso chain, ducking her head to her hands to retie the cobalt-blue headband, the tongs tucked under her arm against the chain, the iron collar low, a sullen glare",
    "rest": {
-    "pose": "sitting on the iron ball with her legs stretched out and the fettered ankles crossed, the tongs across her knees, the arms folded",
+    "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, the elbows pinned by the torso chain, the iron tongs across her thighs, both forearms resting on them, the iron collar low",
     "a": "glaring to the right, the jaw clenched",
     "b": "the eyes shut, a sullen huff through the nose"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "feet a short pace apart as the ankle chain allows, quenching one glowing horseshoe held in the iron tongs in one small bucket at her feet, the iron ball by her heel",
-    "a": "one glowing horseshoe held up in the iron tongs over the small bucket, the iron ball by her heel",
-    "b": "the horseshoe plunged into the small bucket in a burst of steam, the iron ball by her heel"
+    "pose": "feet apart, bent at the hips, the elbows pinned by the torso chain, quenching one glowing horseshoe held in the iron tongs in one small bucket at her feet, the iron collar low",
+    "a": "one glowing horseshoe held up in the iron tongs over the small bucket, the torso chain tight",
+    "b": "the horseshoe plunged into the small bucket in a burst of steam, the torso chain tight"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging on the ground behind the back heel, the iron tongs in her right fist as in idle",
-   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the iron ball dragging on the ground behind the back heel, the iron tongs in her right fist"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the elbows pinned by the torso chain, the iron tongs in her right fist at her hip, the iron collar low, the forearm swinging a little",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the elbows pinned by the torso chain, the iron collar low, the iron tongs in her right fist at her hip"
   },
   "_sheet": {
    "id": "elf-woman/smithing",
@@ -1214,14 +1225,23 @@
    "before": "hammered mail for a forest legion and refused to forge for its conquerors",
    "rags_cut": "open",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "torso-chain"
    ],
    "collar": {
-    "material": "hide",
+    "material": "iron",
     "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "torso-chain",
+   "pieces": [
+    "torso-chain"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "roguery": {

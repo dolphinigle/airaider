@@ -153,7 +153,7 @@
   "body": "a curvy adult build: a full bust, a narrow waist, round hips, fair skin on her bare shoulders and the top of her cleavage",
   "face": "a Slavic face: wide high cheekbones, a small sharp nose, sly half-lidded green eyes, a crooked knowing mouth, a beauty mark, long wavy copper hair with a few thin braids, fair skin, fine lines at the eyes, a mature face",
   "details": "a violet glass bead on a thread in her hair, kept from her old life",
-  "clothes": "a low-necked sleeveless oatmeal linen dress with a deep neckline showing cleavage, the bust fully covered, belted with a strip of sacking, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a low-necked sleeveless oatmeal linen dress with a deep neckline showing cleavage, the bust fully covered, belted with a strip of sacking, bare feet; restraints: both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side, and iron fetters at both ankles joined by a short chain",
   "gear": "a flask of faintly glowing green reagent",
   "colors": [
    "oatmeal",
@@ -165,7 +165,7 @@
   "persona": "Schemer",
   "temperament": "Schemer",
   "weight": "heavy",
-  "splash": "turning in a sly half-turn as the ankle chain allows, swirling the flask of glowing green reagent up beside her face so it throws green light across her smirk, the other hand beckoning with one finger, the waist chain swinging, a sly knowing smirk at the viewer",
+  "splash": "a sly half-turn, feet a short pace apart on the ankle chain, the wrists locked in the wooden stock raised to her chin, the flask of glowing green reagent in her fingers lighting her face green, a sly knowing smirk at the viewer",
   "faces": {
    "neutral": "a cool, sly little smile, the green eyes narrowed",
    "happy": "a smug, satisfied grin, the beauty mark lifting",
@@ -173,26 +173,26 @@
    "shocked": "caught out: the eyes wide, a sweat drop, a sheepish grin"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the weight on one hip, swirling the flask of green reagent at her hip, a sly smirk to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the flask drawn up beside her shoulder, the stopper thumbed loose, green smoke curling from it",
-   "attack": "the feet a short pace apart as the ankle chain allows, a flick of the flask to the right, a hissing spray of glowing green reagent arcing out to the right and bursting in a puff of green smoke",
-   "hurt": "knocked back a short step as the ankle chain allows, the flask clutched to her chest in her right hand, the left arm out, a hiss through gritted teeth, the dress torn at the hem below the knee, the dress stays on and whole over the bust",
-   "victory": "the feet a short pace apart as the ankle chain allows, the flask tossed up at head height and caught, the other hand on her hip, a smug grin",
-   "serious": "the feet a short pace apart as the ankle chain allows, the flask held up to one eye, studying the green glow, a cold calculating stare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the flask tucked in her waist chain, counting three stolen copper coins on her palm with a smug smile",
+   "idle": "feet a short pace apart on the ankle chain, the hips swaying, the wrists locked in the wooden stock before her waist, swirling the flask of green reagent in her right hand, a sly look to the right",
+   "windup": "feet a short pace apart on the ankle chain, the body twisted, the wooden stock with her locked wrists drawn back beside her left shoulder, the flask of green reagent in her fingers, a smirk",
+   "attack": "feet a short pace apart on the ankle chain, a flicking swing of the wooden stock to the right, the flask in her locked hands spraying an arc of glowing green reagent out to the right that bursts in a puff of green smoke",
+   "hurt": "knocked back a short step on the ankle chain, the wrists locked in the wooden stock pulled up to her chest, the flask in her fingers, a hiss, the dress hem torn below the knee, the dress stays on and whole over the bust and hips",
+   "victory": "feet a short pace apart on the ankle chain, one hip cocked, the wrists locked in the wooden stock raised to her chest, the flask jiggled in her fingers, a smug satisfied grin",
+   "serious": "feet a short pace apart on the ankle chain, leaning in, the wooden stock with her locked wrists held at her chest, the flask tipped over its edge ready to pour, a cold calculating stare to the right",
+   "leisure": "feet a short pace apart on the ankle chain, the wooden stock with her locked wrists before her waist, counting three stolen copper coins on her right palm, the flask in her left hand, a smug smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the ankle chain run through an iron ring staked in the ground by her feet, the flask in her lap",
+    "pose": "sitting with her legs folded to one side, the short ankle chain by her feet, the wooden stock with her locked wrists resting in her lap, the flask in her fingers",
     "a": "sly eyes on the right",
-    "b": "a lazy yawn behind one hand"
+    "b": "a lazy yawn, the eyes shut"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "the feet a short pace apart as the ankle chain allows, mixing a potion, shaking the flask of green reagent and pouring a dose into one small vial",
-    "a": "the flask shaken beside her ear, the green fizzing, the small vial in her other hand",
-    "b": "the flask tipped, one green drop falling into the small vial"
+    "pose": "feet a short pace apart on the ankle chain, the wrists locked side by side in the wooden stock, the flask in her right hand tipped over one small vial in her left, pouring a dose",
+    "a": "the flask shaken in her locked right hand, the small vial in her left, green fizzing",
+    "b": "the flask tipped, one green drop falling into the small vial, the stock steady"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the flask of green reagent swirled at her hip as in idle, the waist chain swinging",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the flask of green reagent at her hip, the waist chain hanging"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the wrists locked in the wooden stock before her waist, the flask of green reagent in her fingers",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the wrists locked in the wooden stock, the flask in her fingers"
   },
   "_sheet": {
    "id": "northerner-woman/magic",
@@ -209,14 +209,21 @@
    "before": "a hedge-witch who sold charms, cures and the odd curse from a hut at the forest edge",
    "rags_cut": "open",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "wrist-stock",
+    "fetters"
    ],
-   "collar": {
-    "material": "iron",
-    "chain": "none",
-    "front": "plain"
-   }
+   "collar": "none"
+  },
+  "_redo": {
+   "main": "wrist-stock",
+   "pieces": [
+    "wrist-stock",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "spirit": {
@@ -229,7 +236,7 @@
   "body": "a tall athletic adult build: strong shoulders, a firm bust, a toned waist, powerful legs, fair skin on her muscular arms and shoulders",
   "face": "a Nordic face: a long straight nose, high broad cheekbones, a hard square jaw, narrowed sea-grey eyes, thick straight brows, white-blond hair shaved at the sides with a long top braid, fair skin, a mature face",
   "details": "an orange-painted river pebble on a cord at her wrist, kept from her old life",
-  "clothes": "a sleeveless grey wool tunic and leggings wrapped snug to her body with strips of undyed cloth, a short wool shawl knotted at the hip; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a sleeveless grey wool tunic and leggings wrapped snug to her body with strips of undyed cloth, a short wool shawl knotted at the hip; restraints: a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on her shoulders, locked round her neck through a wide hole with clear space at her throat and round both wrists through two smaller holes either side of her head, and a heavy wooden block locked round one ankle",
   "gear": "a little stone shrine lamp",
   "colors": [
    "grey",
@@ -241,7 +248,7 @@
   "persona": "Resentful",
   "temperament": "Resentful",
   "weight": "heavy",
-  "splash": "twisting away mid-turn as if refusing an order, the little stone shrine lamp hugged at her hip, the other hand flung out in dismissal, the long top braid whipping round, the iron ball at her ankle, a seething scowl back over her shoulder at the viewer",
+  "splash": "twisting away mid-turn as if refusing an order, feet apart, the short wooden neck-and-wrist stock level on her shoulders, the shrine lamp flaring pale blue in her right hand by her head, the wooden block on her right ankle, a seething scowl at the viewer",
   "faces": {
    "neutral": "a sullen, resentful glower, the sea-grey eyes narrowed",
    "happy": "a grudging, crooked half-smile",
@@ -249,26 +256,26 @@
    "shocked": "the eyes wide under lowered brows, the mouth open"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the shrine lamp in her right hand at her hip, the arms stiff, a scowl to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by her heel, the shrine lamp drawn up before her chest in both hands, its flame swelling",
-   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by her back heel, a blunt shove of the shrine lamp to the right, a gout of pale blue spirit-flame bursting out to the right at full reach",
-   "hurt": "knocked back a short step, the iron ball by her foot, the shrine lamp clutched to her chest, the left arm up, a snarl, the tunic hem and the leggings torn at the knees, the tunic stays on and whole over the bust and hips",
-   "victory": "the feet a short pace apart as the ankle chain allows, one foot propped on the iron ball, the shrine lamp at her hip, the other fist on her hip, a grudging crooked half-smile",
-   "serious": "feet as far apart as the ankle chain allows, the iron ball by her foot, the shrine lamp held up before her face, a furious glare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by her foot, the shrine lamp at her hip, rubbing the orange pebble on its cord at her wrist with her thumb, the scowl softening for a moment",
+   "idle": "feet apart, the wooden block on her right ankle, the weight on one hip, the wooden neck-and-wrist stock level on her shoulders, the shrine lamp glowing in her right hand beside her head, a sullen glower to the right",
+   "windup": "feet apart, the wooden block on her right ankle, the shoulders turned back to the left, the wooden neck-and-wrist stock tilted with them, the shrine lamp in her right hand beside her head, the teeth gritted",
+   "attack": "feet apart, the front knee bent, the wooden block on her right ankle, a hard sweep of the wooden neck-and-wrist stock to the right, pale blue spirit-flame bursting from the shrine lamp in her right hand out to the right",
+   "hurt": "knocked back a step, dragging the wooden block on her right ankle, the wooden neck-and-wrist stock tipped, the shrine lamp in her right hand, a snarl, the shawl torn, the leggings torn below the knee, the tunic stays on and whole over the bust and hips",
+   "victory": "feet apart, the wooden block on her right ankle stamped down, the wooden neck-and-wrist stock level on her shoulders, the shrine lamp blazing in her right hand beside her head, a grudging crooked half-smile",
+   "serious": "feet planted apart, knees bent, the wooden block on her right ankle, shoving her shoulders up into the wooden neck-and-wrist stock, the shrine lamp burning pale blue in her right hand, a furious glare to the right",
+   "leisure": "feet apart, the wooden block on her right ankle, the wooden neck-and-wrist stock level on her shoulders, turning her left wrist in its hole to look at the orange pebble on its cord, the shrine lamp in her right hand, the scowl softening",
    "rest": {
-    "pose": "sitting on the ground with her legs out crossed at the ankle, the iron ball by her feet, the shrine lamp in her lap, the arms folded",
+    "pose": "sitting on the ground with her legs out crossed at the ankle, the wooden block on her right ankle, the wooden neck-and-wrist stock level on her shoulders, the hands beside her head, the shrine lamp in her right hand",
     "a": "a sullen glower to the right",
     "b": "a huff, the eyes rolled"
    },
    "work": {
-    "trade": "Doctor",
-    "pose": "the feet a short pace apart as the ankle chain allows, the iron ball by her foot, making salve for the infirmary, warming one small clay pot over the flame of the shrine lamp",
-    "a": "the small clay pot held over the flame of the shrine lamp",
-    "b": "the warm salve stirred in the small pot with a stick, the shrine lamp below it"
+    "trade": "Leadership",
+    "pose": "training ground, calling the drill, feet apart, the wooden block on her right ankle, the wooden neck-and-wrist stock level on her shoulders, the shrine lamp held up in her right hand as a signal",
+    "a": "the mouth open barking the count, the shrine lamp in her right hand, the block planted",
+    "b": "the blocked foot stamped down on the beat, the shrine lamp tipped in her right hand, a glare"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the iron ball dragging on the ground behind on its chain, the shrine lamp in her right hand at her hip as in idle",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the shrine lamp in her right hand at her hip"
+   "walkA": "step: a heavy step to the right, the front heel down, dragging the wooden block on her right ankle, the wooden neck-and-wrist stock level on her shoulders, the shrine lamp in her right hand",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden block on her right ankle, the wooden neck-and-wrist stock level, the shrine lamp in her right hand"
   },
   "_sheet": {
    "id": "northerner-woman/spirit",
@@ -285,10 +292,21 @@
    "before": "the keeper of a hill ring of standing stones, who chased off anyone who left the offerings wrong",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "pillory",
+    "block"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "pillory",
+   "pieces": [
+    "pillory",
+    "block"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "nature": {
@@ -804,7 +822,7 @@
   "body": "a lithe curvy adult build: a full bust, a narrow waist, round hips, long legs, fair skin on her bare midriff, arms and long legs",
   "face": "a Slavic face: wide high cheekbones, a straight short nose, blazing green eyes under furious brows, a full mouth, a wild mane of flame-red hair, fair skin, fine lines at the eyes, a mature face",
   "details": "small red glass beads braided into her hair, kept from her old life",
-  "clothes": "a short ash-grey linen wrap top wrapped firmly over the bust and a short sackcloth skirt over snug sackcloth shorts to mid-thigh, her midriff and legs bare, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a short ash-grey linen wrap top wrapped firmly over the bust and a short sackcloth skirt over snug sackcloth shorts to mid-thigh, her midriff and legs bare, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side, and a hobble rope tied between her ankles, a short pace long",
   "gear": "an unlit fire-dancer's baton",
   "colors": [
    "ash grey",
@@ -816,7 +834,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "spinning on one bare foot as the ankle chain allows, whipping the unlit baton round in a furious arc, the broken links swinging out from her wrists, the flame-red mane flying, an angry, defiant glare at the viewer",
+  "splash": "spinning on one bare foot as far as the hobble rope allows, the wooden stock with her locked wrists swung round in a furious arc, the unlit baton sweeping with it, the flame-red mane flying, the iron collar low, a defiant glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, the full mouth hard",
    "happy": "a mocking, defiant sneer",
@@ -824,26 +842,26 @@
    "shocked": "startled outrage, the green eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the unlit baton held upright in her right fist, the broken links swinging from her wrists, glaring to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the baton twirled up beside her right shoulder, the broken links swinging",
-   "attack": "the feet a short pace apart as the ankle chain allows, a whirling baton strike to the right, the broken wrist chain lashing out, a ring of flame flaring from the baton's tip as it sweeps out to the right at full reach",
-   "hurt": "knocked back a short step, the baton clutched to her chest in her right fist, the left arm up, a snarl, the wrap top frayed at its loose ends, the skirt hem torn, the wrap top and shorts stay on and whole",
-   "victory": "the feet a short pace apart as the ankle chain allows, the broken links shaken at the sky with one fist at head height, the baton in her other fist, a mocking sneer",
-   "serious": "feet as far apart as the ankle chain allows, the baton held upright before her, the broken links hanging from her wrists, a furious snarl to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, a few slow dance steps alone with the eyes shut, the baton turning in her fingers, the broken links swaying",
+   "idle": "feet a short pace apart on the hobble rope, the hips swaying, the wrists locked in the wooden stock before her waist, the unlit baton spun upright in her fingers, the iron collar low, glaring to the right",
+   "windup": "feet a short pace apart on the hobble rope, the body twisted, the wooden stock with her locked wrists drawn back beside her left shoulder, the unlit baton gripped in both hands, the teeth gritted",
+   "attack": "feet a short pace apart on the hobble rope, a whirling swing of the wooden stock to the right, the baton in her locked hands sweeping out at full reach, a ring of flame flaring from its tip as it sweeps to the right",
+   "hurt": "knocked back a short step on the hobble rope, the wooden stock with her locked wrists pulled up to her chest, the baton in her fingers, a snarl, the wrap top's loose end torn and flapping, the wrap top and skirt stay on and whole over the bust and hips",
+   "victory": "feet a short pace apart on the hobble rope, the wrists locked in the wooden stock shaken at chest height, the baton in her fingers, the flame-red mane tossed, the iron collar low, a mocking defiant sneer",
+   "serious": "feet a short pace apart on the hobble rope, knees bent, straining the wrists against the wooden stock until it creaks, the baton clenched in her fist, a furious snarl to the right",
+   "leisure": "feet a short pace apart on the hobble rope, a few slow dance steps alone with the eyes shut, the wooden stock with her locked wrists swaying at her waist, the baton turning in her fingers, the iron collar low",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the ankle chain staked to an iron ring by her feet, the baton upright against her shoulder",
+    "pose": "sitting with her legs folded to one side, the hobble rope between her ankles, the wooden stock with her locked wrists resting in her lap, the baton across it",
     "a": "glaring to the right",
-    "b": "tugging at the broken links on one wrist, the jaw clenched"
+    "b": "blowing a red strand off her face, the jaw clenched"
    },
    "work": {
     "trade": "Artistry",
-    "pose": "the feet a short pace apart as the ankle chain allows, performing a sullen baton twirl, the broken links swinging",
-    "a": "the baton spun upright beside her shoulder",
-    "b": "the baton passed behind her back to her other hand, a glare"
+    "pose": "common room, a sullen fire-dance, feet a short pace apart on the hobble rope, twirling the unlit baton in the fingers of her locked hands, the wooden stock swaying with her hips",
+    "a": "the baton spun upright at her chest, the wooden stock at her waist",
+    "b": "the wooden stock swung to her right hip, the baton trailing, a glare"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the unlit baton upright in her right fist as in idle, the broken links swinging from her wrists",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the unlit baton upright in her right fist, the broken links hanging from her wrists"
+   "walkA": "step: a short step to the right on the hobble rope, the front heel down, the wrists locked in the wooden stock before her waist, the unlit baton in her fingers, the iron collar low",
+   "walkB": "passing: walking to the right, the feet close together on the hobble rope, the near knee lifted a little, the wrists locked in the wooden stock, the unlit baton in her fingers"
   },
   "_sheet": {
    "id": "northerner-woman/artistry",
@@ -860,14 +878,25 @@
    "before": "a fire-dancer who spun burning batons at the solstice fairs and spat at the lord who tried to buy her",
    "rags_cut": "bare",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+    "wrist-stock",
+    "hobble"
    ],
    "collar": {
-    "material": "hide",
+    "material": "iron",
     "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "wrist-stock",
+   "pieces": [
+    "wrist-stock",
+    "hobble"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "negotiation": {
@@ -951,7 +980,7 @@
   "body": "a strong curvy adult build: a full bust, a narrow waist, round hips, strong arms, fair freckled skin on her shoulders and the cleavage at the open neck",
   "face": "a Nordic face: a strong hooked nose, wide high cheekbones, a hard jaw, fierce ice-grey eyes, short wild copper-red hair, fair skin with freckles, fine lines at the eyes, a mature face",
   "details": "a sea-blue enamel arm ring, kept from her old life",
-  "clothes": "a sleeveless sackcloth shirt with a low open neckline, the bust fully covered, loose dun trousers wrapped at the calves, bare feet; restraints: a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a sleeveless sackcloth shirt with a low open neckline, the bust fully covered, loose dun trousers wrapped at the calves, bare feet; restraints: both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round her wrists through two round holes side by side, the hands sticking out on the near side",
   "gear": "a work-gang tally board",
   "colors": [
    "sackcloth",
@@ -963,7 +992,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "half-turned mid-shout, swinging the tally board out to point to the side like a captain's blade, one foot stamped forward as the ankle chain allows, the waist chain swinging, a furious snarl at the viewer",
+  "splash": "half-turned mid-shout, one foot stamped forward, the feet apart, swinging the wooden stock with her locked wrists out to the side like a captain's blade, the tally board gripped in both hands, the short copper-red hair flying, a furious snarl at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -971,26 +1000,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious, the freckled nose wrinkled"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the tally board held upright under one arm, the other fist on her hip, a snarl to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the tally board drawn back beside her right shoulder in both hands",
-   "attack": "the feet a short pace apart as the ankle chain allows, a hard two-handed swat of the tally board out to the right, the board cracking out at full reach, the waist chain swinging",
-   "hurt": "knocked back a short step, the tally board held up before her chest, the other arm out, a snarl through gritted teeth, the trouser legs torn at the knees, the shirt and trousers stay on and whole over the bust and hips",
-   "victory": "the feet a short pace apart as the ankle chain allows, the tally board shaken at the sky in one fist at head height, roaring a captain's war cry",
-   "serious": "feet as far apart as the ankle chain allows, the arms folded over the tally board, glaring to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the tally board under her arm, twisting the sea-blue arm ring round her arm, the eyes far off to the right as if at sea",
+   "idle": "feet apart, leaning forward, wrenching at the wooden stock that locks her wrists before her hips, the tally board hanging from her fingers, glaring to the right",
+   "windup": "feet apart, the body twisted, the wooden stock with her locked wrists drawn back to her left shoulder, the tally board in both hands, the teeth gritted",
+   "attack": "feet planted apart, the front knee bent, a hard two-armed swing to the right, the wooden stock with her locked wrists and the tally board in them cracking out at full reach like a club",
+   "hurt": "knocked back a step, the wooden stock with her locked wrists pulled up before her chest, the tally board in her fingers, a snarl, the trouser legs torn below the knees, the shirt and trousers stay on and whole over the bust and hips",
+   "victory": "feet apart, the chin up, the wooden stock with her locked wrists shaken at chest height, the tally board in her fingers, a mocking roar of a laugh",
+   "serious": "feet planted apart, the wrists locked in the wooden stock thrust forward, the tally board pointed to the right like a blade, a furious snarl to the right",
+   "leisure": "feet apart, rocking on her heels as if on a deck, the wooden stock with her locked wrists before her waist, the tally board in her fingers, the eyes far off to the right as if at sea",
    "rest": {
-    "pose": "sitting cross-legged with the tally board across her knees, her chin in her fist",
+    "pose": "sitting cross-legged, the wooden stock with her locked wrists resting on her knees, the tally board across it",
     "a": "glaring to the right",
     "b": "a scornful huff"
    },
    "work": {
     "trade": "Leadership",
-    "pose": "the feet a short pace apart as the ankle chain allows, calling the drill on the training ground, barking orders and pointing with the tally board",
-    "a": "the tally board pointed out to the right, the mouth open barking",
-    "b": "the tally board slapped against her palm, a glare"
+    "pose": "training ground, feet apart, calling the drill, barking orders and pointing to the right with the tally board in her locked hands, the wooden stock swung out",
+    "a": "the tally board pointed out to the right, the mouth open barking, the wooden stock out",
+    "b": "the tally board slapped on the edge of the wooden stock on the beat, a glare"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the tally board held upright under one arm as in idle, the waist chain swinging",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the tally board upright under one arm, the waist chain hanging"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wrists locked in the wooden stock before her hips, the tally board in her fingers",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wrists locked in the wooden stock, the tally board in her fingers"
   },
   "_sheet": {
    "id": "northerner-woman/leadership",
@@ -1007,10 +1036,19 @@
    "before": "a longship captain who led her own crew on twenty raids before a bigger crew caught her",
    "rags_cut": "open",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "wrist-stock"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "wrist-stock",
+   "pieces": [
+    "wrist-stock"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "intimidation": {

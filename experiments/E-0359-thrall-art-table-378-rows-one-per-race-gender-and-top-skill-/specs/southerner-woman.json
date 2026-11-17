@@ -9,7 +9,7 @@
   "body": "a slender, lithe adult build: a modest bust, a slim waist, long legs, warm brown skin on her lean arms, shoulders and cleavage",
   "face": "a Polynesian islander face: long straight black hair to the hips, warm brown skin, cold narrow dark eyes, sharp high cheekbones, a broad soft nose, a thin calm mouth, a mature face",
   "details": "a black pearl on a cord at one ear, kept from her old life",
-  "clothes": "a sleeveless faded sand linen tunic with a deep low neckline, cut low, the bust fully covered, belted with a knotted cloth, frayed at the knee, over snug sand shorts to mid-thigh, bare feet; restraints: iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging loose at one hip",
+  "clothes": "a sleeveless faded sand linen tunic with a deep low neckline, cut low, the bust fully covered, belted with a knotted cloth, frayed at the knee, over snug sand shorts to mid-thigh, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a snapped length of heavy chain hanging from its front ring down her chest like a broken leash, a gladiator's shoulder harness of thick rawhide straps over both shoulders like a short open mantle across over her top, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on her breastbone, and iron manacles at the wrists joined by a short chain",
   "gear": "a padded training-dummy arm held under one arm",
   "colors": [
    "sand",
@@ -21,7 +21,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "leaning in with a slow smile, slapping the padded training-dummy arm into her open palm, one bare foot sliding forward until the ankle chain pulls taut, the waist chain swaying at her hip",
+  "splash": "leaning in mid-turn, slapping the padded dummy arm into her chained palm, the rawhide shoulder harness over her tunic down to iron arm bands, the broken leash chain swaying, one bare foot sliding forward, a chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the narrow eyes still",
    "happy": "a slow smile that never reaches the eyes",
@@ -29,26 +29,26 @@
    "shocked": "a brief start: the narrow eyes widened a hair, the mouth still calm"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the padded dummy arm held upright in her right hand, tapping it slowly into her left palm, a chilling smile to the right",
-   "windup": "feet a short pace apart, body coiled, the padded dummy arm drawn up upright beside her right shoulder in both hands, the waist chain swinging, a cold smile",
-   "attack": "feet a short pace apart as the ankle chain allows, a whip-fast backhand swing of the padded dummy arm to the right, the waist chain flaring out, the blow landing at full reach",
-   "hurt": "knocked back a short step as the ankle chain allows, the dummy arm held to her chest, a cold hiss, the tunic hem torn below mid-thigh, the tunic and the shorts stay on and whole",
-   "victory": "feet a short pace apart, the dummy arm held upright in her right hand, the left hand drawing the waist chain slowly through her fingers, a slow cold smile",
-   "serious": "feet planted as far apart as the ankle chain allows, the dummy arm held upright before her in both hands, a cold flat stare to the right",
-   "leisure": "feet a short pace apart, the dummy arm under one arm, rolling the black pearl at her ear between two fingers, a small private smile",
+   "idle": "feet apart, weight swaying onto the front foot, the padded dummy arm upright in her manacled right hand, tapping it into the chained left palm, the rawhide shoulder harness on, the broken leash chain swaying, smiling to the right",
+   "windup": "feet apart, body coiled, the padded dummy arm drawn up upright beside her right shoulder in both manacled hands, the rawhide shoulder harness tight, the broken leash chain swinging, a cold smile",
+   "attack": "feet apart, the front knee bent, a whip-fast two-handed backhand of the padded dummy arm out to the right, the wrist chain taut, the broken leash chain flaring, the rawhide shoulder harness on, the blow landing at full reach",
+   "hurt": "knocked back a step, the dummy arm clutched to her chest in both manacled hands, a cold hiss, the rawhide shoulder harness and broken leash chain still on, the hem torn below the knee, the tunic stays whole",
+   "victory": "feet apart, the dummy arm under her left arm, slowly winding the wrist chain round her fingers, the rawhide shoulder harness on, the broken leash chain hanging, a slow cold smile",
+   "serious": "feet planted apart, the padded dummy arm held upright before her in both manacled hands, the rawhide shoulder harness tight on the iron arm bands, the broken leash chain hanging, a cold flat stare to the right",
+   "leisure": "feet apart, the dummy arm under one arm, both manacled hands raised to roll the black pearl at her ear, the wrist chain under her chin, the rawhide shoulder harness on, the broken leash chain hanging, a private smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the dummy arm across her lap, the ankle chain slack",
-    "a": "smoothing her long hair over one shoulder",
+    "pose": "sitting with her legs folded to one side, the padded dummy arm across her lap, both manacled hands on it, the rawhide shoulder harness on, the broken leash chain resting on her tunic",
+    "a": "smoothing her long hair over one shoulder with both chained hands",
     "b": "the eyes slid to the right, a slow smile"
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "feet a short pace apart as the ankle chain allows, as a training-pit trainer, showing a strike on the padded dummy arm held upright",
-    "a": "the padded dummy arm held up in her left hand, the right fist drawn back",
-    "b": "the right fist driven into the padded dummy arm, a cold smile"
+    "pose": "feet apart, as a training-pit trainer, the padded dummy arm propped upright under her left arm, showing a strike on it, the rawhide shoulder harness on, the broken leash chain swinging",
+    "a": "the padded dummy arm under her left arm, both manacled fists drawn back together",
+    "b": "both manacled fists driven into the padded dummy arm, the wrist chain taut, a cold smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the left foot forward, the back foot on its toes, the padded dummy arm held upright in her right hand, the waist chain swaying",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little as that foot passes forward, the ankle chain slack, the padded dummy arm held upright in her right hand, the waist chain swaying"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the padded dummy arm upright in her manacled right hand, the rawhide shoulder harness on, the broken leash chain swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the padded dummy arm upright in her manacled right hand, the rawhide shoulder harness on, the broken leash chain swaying"
   },
   "_sheet": {
    "id": "southerner-woman/melee",
@@ -65,10 +65,25 @@
    "before": "fought shark-tooth duels in island arenas and left her rivals limping for the crowd",
    "rags_cut": "open",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "harness-shoulder",
+    "manacles-chained"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "broken",
+    "front": "ring"
+   }
+  },
+  "_redo": {
+   "main": "harness-shoulder",
+   "pieces": [
+    "harness-shoulder",
+    "manacles-chained"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "ranged": {
@@ -856,7 +871,7 @@
   "body": "a voluptuous adult build: a full bust, a narrow waist, wide hips, full thighs, warm olive skin on her arms and full shoulders",
   "face": "a Mediterranean face: short choppy black curls pushed off the brow, warm olive skin, fierce hazel eyes, heavy arched brows, a slightly crooked nose, a wide hard mouth, a strong jaw, a mature face",
   "details": "a bright coral-red bead bracelet, kept from her old life",
-  "clothes": "a faded bone linen shirt with the sleeves rolled, knotted snug under the bust, snug grey breeches to the knee, bare feet; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a faded bone linen shirt with the sleeves rolled, knotted snug under the bust, snug grey breeches to the knee, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, and iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above her chest",
   "gear": "a wooden tally board and a stick of chalk",
   "colors": [
    "bone",
@@ -868,7 +883,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "leaning forward until the ankle chain pulls taut, jabbing the stick of chalk at the viewer mid-shout, the wooden tally board swung out in the other hand, an angry defiant glare, the teeth bared",
+  "splash": "leaning forward mid-shout, the chalk jabbed at the viewer in her manacled right fist at chest height, the tally board under her left arm, the collar chain taut down to the wrist chain, an angry glare, the teeth bared",
   "faces": {
    "neutral": "a sullen, angry glare under heavy brows",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -876,26 +891,26 @@
    "shocked": "startled outrage: the hazel eyes wide, the brows furious, the mouth open mid-shout"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, the tally board under her left arm, rapping the chalk against it, glaring to the right",
-   "windup": "feet a short pace apart, the iron ball by her heel, the tally board drawn up upright beside her right shoulder in both hands, teeth gritted",
-   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, a furious two-handed swing of the tally board to the right, chalk dust flying out at full reach",
-   "hurt": "knocked back a short step as the ankle chain allows, the iron ball by her heel, the tally board up before her face, a snarl, the sleeves and shins torn, the shirt and breeches stay on and whole",
-   "victory": "feet a short pace apart, the iron ball by her heel, shaking the tally board at the sky at head height, shouting in triumph",
-   "serious": "feet planted as far apart as the ankle chain allows, the iron ball by her heel, the tally board clutched to her chest, a furious glare to the right",
-   "leisure": "feet a short pace apart, the iron ball by her heel, the tally board under one arm, twisting the coral-red bead bracelet round her wrist, a sullen scowl",
+   "idle": "feet apart, weight thrown onto one hip, the tally board under her left arm, rapping the chalk on it with the manacled right hand, the collar chain taut down to the wrists, glaring to the right",
+   "windup": "feet apart, body twisted left, the wooden tally board drawn back to her left hip in both manacled hands, the collar chain taut, teeth gritted",
+   "attack": "feet apart, the front knee bent, a furious chest-height swing of the tally board out to the right in both manacled hands, the collar chain snapping taut, chalk dust flying out at full reach",
+   "hurt": "knocked back a step, the tally board hugged to her chest in both manacled hands, the collar chain swinging, a snarl, the rolled sleeves torn, the shirt and breeches stay on and whole over the bust and hips",
+   "victory": "feet apart, the tally board shaken at chest height in both manacled hands, the collar chain rattling taut to the wrist chain, shouting in triumph, a mocking sneer",
+   "serious": "feet planted apart, the tally board clutched to her chest in both manacled hands, the collar chain taut to the wrist chain, a furious glare to the right",
+   "leisure": "feet apart, the tally board under one arm, twisting the coral-red bead bracelet round her wrist at her waist, the collar chain slack down to the wrist chain, a sullen scowl",
    "rest": {
-    "pose": "sitting on the ground with her knees up, the ankle chain slack, the iron ball beside her foot, the tally board on her knees",
+    "pose": "sitting on the ground with her legs folded to one side, the tally board in her lap, both manacled hands on it, the collar chain slack down to them",
     "a": "glaring to the right, the jaw clenched",
-    "b": "kicking at the iron ball with one heel, a huff"
+    "b": "chalking one tally stroke, a huff"
    },
    "work": {
     "trade": "Negotiation",
-    "pose": "feet a short pace apart, the iron ball by her heel, chalking plain tally strokes on the board held up in her left hand",
-    "a": "the chalk stroked down the tally board, the iron ball by her heel",
-    "b": "the tally board slapped with a palm, a hard bargaining glare, the iron ball by her heel"
+    "pose": "feet apart, the tally board held at her waist in the manacled left hand, chalking plain tally strokes on it with the right, the collar chain slack to the wrist chain",
+    "a": "the chalk stroked down the tally board at her waist, the collar chain slack",
+    "b": "the tally board slapped with a manacled palm, the collar chain taut, a hard bargaining glare"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the left foot forward, the back foot on its toes, the iron ball dragging behind, the tally board under her arm",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little as that foot passes forward, the ankle chain slack, the iron ball dragging behind, the tally board under her arm"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the tally board under her left arm, both manacled hands at her waist, the collar chain swaying to the wrist chain",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the tally board under her left arm, both manacled hands at her waist, the collar chain swaying to the wrist chain"
   },
   "_sheet": {
    "id": "southerner-woman/negotiation",
@@ -912,10 +927,23 @@
    "before": "bought whole catches off the boats and shouted down every merchant on the quay",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "collar-to-wrists"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  },
+  "_redo": {
+   "main": "collar-to-wrists",
+   "pieces": [
+    "collar-to-wrists"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "leadership": {

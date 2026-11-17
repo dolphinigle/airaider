@@ -936,7 +936,7 @@
   "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan strong arms and shoulders, light tan skin",
   "face": "a Korean face: fierce single-lidded eyes, heavy angled brows, a short nose, a snarling mouth, a square jaw, black hair in a ragged short crop, light tan skin, a mature face",
   "details": "a red cloth armband from her old band, kept from her old life",
-  "clothes": "a sleeveless dun hemp top over a wrapped hemp chest cloth, and trousers wrapped snug with grey cloth strips, wrapped forearms; restraints: a hinged iron collar, its front smooth and plain all the way round, a snapped length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a sleeveless dun hemp top over a wrapped hemp chest cloth, and trousers wrapped snug with grey cloth strips, wrapped forearms; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and a short heavy wooden yoke, no wider than her shoulders, resting across them behind her neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach her chest",
   "gear": "a work-gang tally board",
   "colors": [
    "dun",
@@ -948,7 +948,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "throwing her fists apart mid-stride so the snapped wrist chains whip out from her manacles, the ankle chain pulled taut, the tally board clenched in one fist, a furious snarl at the viewer, the teeth gritted",
+  "splash": "striding forward mid-shout, the feet apart, the short wooden yoke across her shoulders, both wrists chained to its ends, the tally board clenched at her chest in both fists, the shoulders wrenched against the yoke, the iron collar low, a furious snarl at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -956,26 +956,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, leaning forward, the tally board in her right fist, the snapped chain links swinging from both manacles, a scowling glare to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the body twisted, the tally board drawn back beside her ear, the broken links swinging from her manacles",
-   "attack": "the feet a short pace apart as the ankle chain allows, a whipping backhand to the right, the snapped wrist chain lashed out at full reach, the tally board in her other fist",
-   "hurt": "knocked back a short step as the ankle chain allows, the tally board up before her face, a snarl, the top torn at the hem, the forearm wraps frayed, the chest cloth and trousers stay on and whole, the broken links swinging",
-   "victory": "the feet a short pace apart as the ankle chain allows, both fists shaken at the sky at head height, the snapped chains rattling from her manacles, the tally board in one fist, a mocking roar",
-   "serious": "the feet a short pace apart as the ankle chain allows, the tally board gripped like a club, the broken links swinging from her manacles, a furious snarl to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, retying the red cloth armband with her teeth and one hand, the tally board under her arm, the broken links dangling, a sullen glare",
+   "idle": "feet apart, rolling the shoulders under the short wooden yoke, both wrists chained to its ends, the tally board held at her chest, the iron collar low, glaring to the right",
+   "windup": "feet apart, the shoulders twisted back to the left, the wooden yoke turned with them, the tally board gripped at her chest in both chained hands, the teeth gritted",
+   "attack": "feet planted apart, the front knee bent, a hard twist of the shoulders to the right, the end of the wooden yoke swinging out like a club at full reach, the tally board in her chained hands at her chest",
+   "hurt": "knocked back a step, the wooden yoke tilted on her shoulders, the tally board hugged to her chest in both chained hands, a snarl, the forearm wraps frayed, the trouser legs torn below the knee, the top and trousers stay on and whole over the bust and hips",
+   "victory": "feet apart, the shoulders heaved up under the wooden yoke, the wrist chains rattling, the tally board shaken at her chest, a mocking defiant sneer",
+   "serious": "feet planted apart, knees bent, the head lowered, braced under the wooden yoke, the tally board held at her chest in both chained hands like a shield, a furious snarl to the right",
+   "leisure": "feet apart, glancing down at the red cloth armband on her arm, the glare softened for a moment, the tally board at her chest in both hands chained to the wooden yoke",
    "rest": {
-    "pose": "sitting with one knee up, the ankle chain run through an iron ring staked by her feet, the tally board on her knee, one fist on it, its broken links hanging",
+    "pose": "sitting with one knee up, the wooden yoke on her shoulders, the tally board on her knee under her chained hands",
     "a": "glaring to the right",
     "b": "a sullen huff, the eyes shut"
    },
    "work": {
     "trade": "Leadership",
-    "pose": "the feet a short pace apart as the ankle chain allows, calling the work gang, slapping the tally board with her free hand and pointing to the right, the broken links swinging",
-    "a": "the tally board raised at shoulder height, the mouth open in a shout, the chain links swinging",
-    "b": "one notch scored on the tally board with her thumbnail, a fierce nod, the links hanging"
+    "pose": "calling the work gang, feet apart, slapping the tally board at her chest with one chained hand and barking to the right, the wooden yoke on her shoulders",
+    "a": "the tally board at her chest, the mouth open in a shout, the yoke on her shoulders",
+    "b": "one notch scored on the tally board with her thumbnail, a fierce nod, the wrist chains hanging"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the tally board in her right fist as in idle, the snapped chain links swinging from both manacles",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the tally board in her right fist, the snapped chain links hanging from her manacles"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden yoke on her shoulders, the tally board at her chest in her chained hands",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden yoke level on her shoulders, the tally board at her chest in her chained hands"
   },
   "_sheet": {
    "id": "easterner-woman/leadership",
@@ -992,14 +992,23 @@
    "before": "the leader of a rebel band in the hills, who raided tax convoys until her own men sold her",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+    "yoke"
    ],
    "collar": {
     "material": "iron",
-    "chain": "broken",
+    "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "yoke",
+   "pieces": [
+    "yoke"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "intimidation": {
@@ -1290,7 +1299,7 @@
   "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan strong arms and legs, light tan skin",
   "face": "a Japanese face: narrow angry single-lidded eyes, heavy straight brows, a short straight nose, a stubborn scowl, a firm jaw, long black hair in a thick braid, light tan skin, a mature face",
   "details": "an indigo cloth band in her braid, kept from her old life",
-  "clothes": "a dun hemp top over a wrapped hemp chest cloth, and short trousers to mid-thigh wrapped snug with cloth strips, wrapped shins, straw sandals; restraints: a hinged iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a dun hemp top over a wrapped hemp chest cloth, and short trousers to mid-thigh wrapped snug with cloth strips, wrapped shins, straw sandals; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles at both wrists locked to the two ends of a rigid iron bar, holding the wrists a forearm apart, and iron fetters at both ankles joined by a short chain",
   "gear": "a bundle of hay under one arm",
   "colors": [
    "dun",
@@ -1302,7 +1311,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "yanking against the heavy waist chain mid-step with the bundle of hay crushed under one arm, the ankle chain pulled taut, the other fist raised, the braid whipping, an angry defiant glare at the viewer",
+  "splash": "yanking her wrists against the iron bar mid-step, the feet a short pace apart on the ankle chain, the bundle of hay crushed under her left arm, the long braid whipping, the hide collar low, an angry defiant glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -1310,26 +1319,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, leaning forward, the bundle of hay under her left arm, the right fist clenched, the waist chain swinging, a scowling glare to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the body twisted, the hay bundle drawn back across her body in both arms",
-   "attack": "the feet a short pace apart as the ankle chain allows, the hay bundle hurled out to the right in both hands, a cloud of hay bursting out to the right, the waist chain swinging",
-   "hurt": "knocked back a short step as the ankle chain allows, the hay bundle hugged to her chest, a snarl, the top torn at the sleeves and midriff, the shin wraps torn, the chest cloth and short trousers stay on and whole",
-   "victory": "the feet a short pace apart as the ankle chain allows, one fist shaken at head height, the hay bundle under her other arm, a mocking sneer, the waist chain rattling",
-   "serious": "the feet a short pace apart as the ankle chain allows, both fists hauling the waist chain taut at her hips, the hay bundle at her feet, a furious snarl to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the hay bundle under her arm, stroking the indigo cloth band in her braid, a scowl",
+   "idle": "feet a short pace apart on the ankle chain, leaning forward, both fists on the iron bar between her wrists, the bundle of hay under her left arm, glaring to the right",
+   "windup": "feet a short pace apart on the ankle chain, the body twisted, the bundle of hay gripped in both fists and drawn back beside her left shoulder, the iron bar between the wrists, the teeth gritted",
+   "attack": "feet a short pace apart on the ankle chain, the bundle of hay hurled out to the right in both fists, the iron bar between the wrists, a cloud of hay bursting out to the right at full reach",
+   "hurt": "knocked back a short step on the ankle chain, the hay bundle hugged to her chest, both fists on the iron bar, a snarl, the sleeves torn, the shin wraps torn, the top and short trousers stay on and whole over the bust and hips",
+   "victory": "feet a short pace apart on the ankle chain, both fists shaken at chest height with the iron bar rattling, the hay bundle under her arm, a mocking defiant sneer",
+   "serious": "feet a short pace apart on the ankle chain, knees bent, wrenching the wrists apart against the iron bar, the hay bundle under her arm, a furious snarl to the right",
+   "leisure": "feet a short pace apart on the ankle chain, the hay bundle under her arm, both fists on the iron bar raised to stroke the indigo cloth band in her braid, the scowl softening",
    "rest": {
-    "pose": "sitting on the hay bundle with the knees together, the ankle chain run through an iron ring staked by her feet, the elbows on her knees",
+    "pose": "sitting on the hay bundle with the knees together, the short ankle chain by her feet, the elbows on her knees, both hands hanging with the iron bar between the wrists",
     "a": "glaring to the right",
     "b": "a sullen huff, the eyes shut"
    },
    "work": {
     "trade": "Animal Handling",
-    "pose": "the feet a short pace apart as the ankle chain allows, holding a fistful of hay from the bundle down to one young goat at her feet, grumbling",
+    "pose": "pasture, feet a short pace apart on the ankle chain, holding a fistful of hay down to one knee-high goat at her feet, both hands on the iron bar, the bundle under her arm, grumbling",
     "a": "a fistful of hay held down to the goat, the bundle under her arm",
-    "b": "the goat chewing, her hand scratching its ears, a scowl, the bundle under her arm"
+    "b": "the goat chewing, her hands scratching its ears, a scowl, the bundle under her arm"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the bundle of hay under her left arm as in idle, the waist chain swinging",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the bundle of hay under her left arm, the waist chain hanging"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, both fists on the iron bar, the hay bundle under her left arm",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the iron bar between the wrists, the hay bundle under her arm"
   },
   "_sheet": {
    "id": "easterner-woman/animal-handling",
@@ -1346,14 +1355,25 @@
    "before": "a pack-horse driver on the mountain post road, who swore at her horses and would have died for them",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "bar",
+    "fetters"
    ],
    "collar": {
-    "material": "iron",
+    "material": "hide",
     "chain": "none",
-    "front": "ring"
+    "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "bar",
+   "pieces": [
+    "bar",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "doctor": {

@@ -149,7 +149,7 @@
   "body": "a heavy musclegut adult build: a broad strong chest, a big round belly, massive arms and thick legs, big fair-skinned arms and a heavy round belly",
   "face": "a European face: short thick black hair with a grey streak, a heavy black beard, fair skin, steady dark-grey eyes, a broad high-bridged nose, deep-set eyes, a mature face",
   "details": "a midnight-blue mage's cord tied round one wrist, kept from his old life",
-  "clothes": "a sleeveless oatmeal shirt wrapped snug round his belly with a broad sacking sash, its ends tucked in, close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, foot-wraps; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a sleeveless oatmeal shirt wrapped snug round his belly with a broad sacking sash, its ends tucked in, close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, foot-wraps; restraints: a short heavy wooden yoke, no wider than his shoulders, resting across them behind his neck, each wrist cuffed in iron to one end by a short chain long enough for the hands to reach his chest",
   "gear": "a cracked focus crystal",
   "colors": [
    "oatmeal",
@@ -161,7 +161,7 @@
   "persona": "Enduring",
   "temperament": "Enduring",
   "weight": "heavy",
-  "splash": "planting his feet as wide as the ankle chain allows, the hips square, thrusting the cracked focus crystal up beside his head, a dome of blue ward-light bursting out round him, a calm steady look at the viewer",
+  "splash": "planting his feet wide, the hips square, both wrists chained to the ends of the short wooden yoke on his shoulders, the cracked focus crystal thrust out at chest height, a dome of blue ward-light bursting out round him, a calm steady look at the viewer",
   "faces": {
    "neutral": "a calm, steady look, the jaw set under the heavy beard",
    "happy": "a slow, quiet smile in the black beard",
@@ -169,26 +169,26 @@
    "shocked": "frozen stiff, the eyes wide, a sweat drop running into the beard"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by his left foot, rocking on his heels, the cracked focus crystal glowing faint blue in his right hand, a steady look to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by his left foot, the body turned, the cracked focus crystal drawn in to his chest in both hands, blue light gathering round his fists",
-   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by his heel, the cracked crystal thrust out to the right in both hands, a wall of blue ward-light shoving out to the right",
-   "hurt": "knocked back a short step, the iron ball by his heel, the crystal clutched to his chest, the left arm up, a grunt through gritted teeth, the shirt burst open, the breeches torn at the knee, the sash still tied",
-   "victory": "the feet a short pace apart as the ankle chain allows, the iron ball by his foot, the cracked crystal held up at shoulder height glowing steady, the other hand patting his round belly, a slow quiet smile",
-   "serious": "the feet a short pace apart as the ankle chain allows, the iron ball by his foot, the cracked crystal held before his face in both fists, a faint blue ward shimmering round him, a hard level stare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by his foot, the crystal tucked in the side of his sash, winding the midnight-blue cord at his wrist round one thick finger, a faraway look",
+   "idle": "feet apart, the shoulders squared under the short wooden yoke, both wrists chained to its ends, the cracked focus crystal held at his chest in both hands, a faint blue glow, a calm steady look to the right",
+   "windup": "feet apart, the shoulders twisted back to the left, the wooden yoke turned with them, the cracked crystal drawn in to his chest in both chained hands, blue light gathering, the jaw set",
+   "attack": "feet planted apart, the front knee bent, a twist of the shoulders to the right, the end of the wooden yoke swinging out, the cracked crystal thrust out at chest height in both chained hands, a wall of blue ward-light shoving out to the right",
+   "hurt": "knocked back a step, the wooden yoke tilted on his shoulders, the cracked crystal clutched to his chest in both chained hands, a grimace in the heavy black beard, the oatmeal shirt burst open on his chest, the breeches torn at the knee",
+   "victory": "feet apart, the shoulders squared under the wooden yoke, the cracked crystal held up at chest height in both chained hands, glowing a steady blue, a slow quiet smile in the black beard",
+   "serious": "feet planted apart, knees bent, braced under the wooden yoke, both chained hands round the cracked crystal at his chest, hard blue ward-light rippling round him, a hard level stare to the right",
+   "leisure": "feet apart, the cracked crystal tucked in the side of his sash, winding the midnight-blue cord at his wrist round one thick finger, both wrists chained to the wooden yoke, a faraway look",
    "rest": {
-    "pose": "sitting on the iron ball with the knees together, the cracked focus crystal held in his lap in both hands, the shoulders slumped",
-    "a": "head down, a long tired breath",
+    "pose": "sitting on the ground with the knees together, the wooden yoke on his shoulders, the cracked focus crystal held at his chest in both chained hands, the shoulders slumped",
+    "a": "the head down, a long tired breath",
     "b": "the head lifted, the crystal glowing faintly, a slow quiet smile"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "the feet a short pace apart as the ankle chain allows, the iron ball by his foot, charging one stoppered glass flask in his left hand with blue light from the cracked focus crystal in his right",
-    "a": "the crystal held over the flask, the liquid in the flask dark, the iron ball by his foot",
-    "b": "the flask raised to his eye, the liquid in it glowing blue, the crystal at his chest, the iron ball by his foot"
+    "pose": "feet apart, charging one stoppered glass flask with blue light, the flask in his left hand and the cracked focus crystal in his right at his chest, both wrists chained to the wooden yoke",
+    "a": "the crystal held over the flask at his chest, the liquid in the flask dark",
+    "b": "the flask raised to his chin, the liquid glowing blue, the crystal beside it"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the iron ball dragging behind, the cracked focus crystal in his right hand",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the cracked focus crystal at chest height in his right hand"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked crystal at his chest in both hands chained to the wooden yoke",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden yoke level on his shoulders, the cracked crystal at his chest in both chained hands"
   },
   "_sheet": {
    "id": "westerner-man/magic",
@@ -205,10 +205,19 @@
    "before": "a city's ward-mage who held its walls' spells through a long siege, until the gate fell instead",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "yoke"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "yoke",
+   "pieces": [
+    "yoke"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "spirit": {
@@ -218,10 +227,10 @@
   "height_cm": 187,
   "skill": "Spirit",
   "name": "European crossroads-shrine brawler thrall",
-  "body": "a big bear adult build: a broad heavy chest, a solid round belly, massive arms and thick legs, huge fair-skinned chest and belly bare in the open vest",
+  "body": "a big bear adult build: a broad heavy chest, a solid round belly, massive arms and thick legs, huge fair-skinned chest and belly bare in the open vest, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "a European face: messy dark-brown hair, a thick dark stubble beard, fair skin, fierce green eyes, a broken high-bridged nose, deep-set eyes under heavy brows, a mature face",
   "details": "a faded orange silk scarf tied round his bicep, kept from his old life",
-  "clothes": "an open sleeveless sackcloth vest over his bare chest, loose grey trousers tied with twine, bare feet; restraints: iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "an open sleeveless sackcloth vest over his bare chest, loose grey trousers tied with twine, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles at both wrists locked to the two ends of a rigid iron bar, holding the wrists a forearm apart, and a heavy wooden block locked round one ankle",
   "gear": "a bundle of dried herbs",
   "colors": [
    "sackcloth",
@@ -233,7 +242,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "lurching forward mid-step as the ankle chain snaps taut, swinging his chained fists up to shake the bundle of dried herbs like a threat, the open vest flapping, a mocking defiant sneer at the viewer",
+  "splash": "lurching forward a heavy step, dragging the wooden block on his right ankle, both fists on the iron bar shaking the bundle of dried herbs at chest height like a threat, the open vest flapping over the old whip scars, a mocking sneer at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare under heavy brows",
    "happy": "a mocking, defiant sneer, never a friendly smile",
@@ -241,26 +250,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, hunched forward like a brawler, both chained fists raised before his chest, the bundle of dried herbs gripped in his right fist, a sullen glare to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the body twisted to the left, both chained fists drawn up together beside his left shoulder at head height, the herb bundle in his fist, teeth gritted",
-   "attack": "the feet a short pace apart as the ankle chain allows, a two-fisted swinging blow to the right, both chained fists hurled out at full reach, the wrist chain taut, a burst of dry herb dust flying out to the right",
-   "hurt": "knocked back a short step as the ankle chain allows, both chained fists up before his face, a snarl, the vest torn off one shoulder, the orange scarf torn loose, the trouser legs torn, the twine belt still tied",
-   "victory": "the feet a short pace apart as the ankle chain allows, both chained fists shaken at head height so the wrist chain rattles, the herb bundle in one fist, a mocking roar of laughter",
-   "serious": "the feet a short pace apart as the ankle chain allows, straining both chained fists apart before his chest until the wrist chain is taut, the herb bundle crushed in his fist, a furious snarl to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, sniffing one dried sprig pulled from the herb bundle in his chained hands, the brows still knitted in a scowl",
+   "idle": "feet apart, the wooden block on his right ankle, leaning forward, wrenching the wrists against the iron bar, the bundle of dried herbs gripped in his right fist, the hide collar low, glaring to the right",
+   "windup": "feet apart, the wooden block on his right ankle, the body twisted, both fists drawn back beside his left shoulder with the iron bar between the wrists, the herb bundle in his right fist, the teeth bared",
+   "attack": "feet planted apart, the wooden block on his right ankle, a two-fisted swinging blow to the right, the iron bar between his wrists clubbing out at full reach, a burst of dry herb dust flying out to the right",
+   "hurt": "knocked back a step, dragging the wooden block on his right ankle, both fists up before his chest on the iron bar, the herbs crushed in one fist, a snarl in the stubble beard, the vest torn off one shoulder, the trousers torn",
+   "victory": "feet apart, the wooden block on his right ankle, both fists shaken at head height with the iron bar rattling between them, the herb bundle in one fist, the old whip scars on his shoulders, a mocking roar of a laugh",
+   "serious": "feet apart, knees bent, the wooden block on his right ankle, straining the wrists apart against the iron bar until the manacles creak, the herb bundle in his right fist, a furious snarl to the right",
+   "leisure": "feet apart, the wooden block on his right ankle, sniffing one dried sprig from the herb bundle held up in both fists on the iron bar, the hide collar low, the brows still knitted in a scowl",
    "rest": {
-    "pose": "sitting with one knee up and the fettered ankles together, the ankle chain run through an iron ring staked in the ground by his feet, the chained wrists on his knee, the herb bundle in his fist",
+    "pose": "sitting with one knee up, the wooden block on his right ankle, both wrists on the knee with the iron bar across them, the herb bundle in his fist, the hide collar low",
     "a": "glaring to the right, the jaw clenched",
     "b": "the head tipped back, a sullen huff through the nose"
    },
    "work": {
     "trade": "Doctor",
-    "pose": "the feet a short pace apart as the ankle chain allows, the herb bundle tucked in the twine at his hip, grinding dried herbs in one small stone mortar held in the crook of his arm, the pestle in both chained hands",
-    "a": "the pestle raised in both chained hands, the stone mortar in the crook of his arm, a scowl",
-    "b": "the pestle ground into the stone mortar in both chained hands, herb dust puffing"
+    "pose": "infirmary, kneeling on one knee, the wooden block on his right ankle, grinding dried herbs in one small stone mortar by his knee, the pestle in both fists with the iron bar between the wrists",
+    "a": "the pestle raised in both fists over the stone mortar by his knee, a scowl",
+    "b": "the pestle ground into the stone mortar, herb dust puffing, the iron bar across the wrists"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, both chained fists together before his chest as in idle, the herb bundle in his right fist",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, both chained fists together before his chest, the herb bundle in his fist"
+   "walkA": "step: a heavy step to the right, the front heel down, dragging the wooden block on his right ankle, both fists low on the iron bar, the herb bundle in his right fist",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden block on his right ankle, both fists low on the iron bar, the herb bundle in his right fist"
   },
   "_sheet": {
    "id": "westerner-man/spirit",
@@ -277,10 +286,25 @@
    "before": "the keeper of a crossroads shrine, who tended its candles and threw thieves off the offerings with his fists",
    "rags_cut": "open",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "bar",
+    "block"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "bar",
+   "pieces": [
+    "bar",
+    "block"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": null
   }
  },
  "nature": {
@@ -293,7 +317,7 @@
   "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, fair skin of his strong arms and shoulders",
   "face": "a Roman face: shaggy black curls to the jaw, a thick black stubble, fair skin, dark brooding eyes under heavy brows, a straight Greek nose, a sullen mouth, a mature face",
   "details": "a pomegranate-red clay bead on a cord, kept from his old life",
-  "clothes": "a long-sleeved faded oatmeal tunic to the knee, patched, belted with a sacking strip, rough sandals; restraints: iron manacles on both wrists joined by a short chain",
+  "clothes": "a long-sleeved faded oatmeal tunic to the knee, patched, belted with a sacking strip, rough sandals; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a heavy iron chain wound three times round his upper arms and chest, pinning the upper arms to his sides with the forearms free, its ends locked by a plain iron lock at the front, and rough hide cuffs at the wrists tied together with cord",
   "gear": "a basket of apples on one hip",
   "colors": [
    "oatmeal",
@@ -304,8 +328,8 @@
   "expression": "a seething, resentful scowl",
   "persona": "Resentful",
   "temperament": "Resentful",
-  "weight": "middle",
-  "splash": "hurling one apple from the basket on his hip in a sideways throw, the chained hands following through together, the tunic swinging, a seething resentful scowl at the viewer",
+  "weight": "heavy",
+  "splash": "twisting at the hips into a sideways throw, feet apart, flinging one apple from the basket at his left hip with both tied hands from the elbows, the iron chain wound round his upper arms and chest, the hide cuffs corded, a seething scowl at the viewer",
   "faces": {
    "neutral": "a sullen, resentful glower under the black curls",
    "happy": "a grudging, crooked half-smile",
@@ -313,26 +337,26 @@
    "shocked": "the eyes wide under lowered brows, the mouth open"
   },
   "sheet": {
-   "idle": "feet apart, the weight sunk on one hip under the basket of apples, both chained hands gripping its rim, a sullen glower to the right",
-   "windup": "feet apart, the body turned, one apple drawn back beside his ear in both chained hands, the basket hugged to his hip with his elbow",
-   "attack": "feet planted apart with the front knee bent, both chained hands snapping forward, one apple hurled out hard to the right, the basket on his hip",
-   "hurt": "knocked back a step with the feet apart, the basket hugged to his hip, both chained hands on its rim, apples tumbling, a grimace through gritted teeth, the tunic burst open on his chest, the hem torn, the sacking belt still tied",
-   "victory": "feet apart, biting into one apple held up in both chained hands, the basket on his hip, a grudging crooked half-smile",
-   "serious": "feet planted apart, the basket of apples on his hip, both chained hands crushing one apple until the juice runs, a furious glare to the right",
-   "leisure": "leaning on one leg, the basket of apples on his hip, both chained hands turning the pomegranate-red clay bead on its cord, a brooding look",
+   "idle": "feet apart, the weight on one hip, the basket of apples at his left hip under both tied hands, the iron chain wound round his upper arms and chest, the hide cuffs corded together, the hide collar low, a sullen glower to the right",
+   "windup": "feet apart, the hips twisted back to the left, one apple drawn back at his left hip in both tied hands, the elbows pinned by the iron chain round his chest, the basket on his hip, the teeth gritted",
+   "attack": "feet planted apart, the front knee bent, the hips snapping round to the right, both tied hands flicking forward from the elbows, one apple hurled out hard to the right, the iron chain round his arms and chest, the basket on his hip",
+   "hurt": "knocked back a step, the basket hugged to his belly in both tied hands, the iron chain still round his arms and chest, a snarl through gritted teeth in the black stubble, the tunic burst open on his chest under the chain, the sleeves torn",
+   "victory": "feet apart, one red apple held up at chest height in both tied hands and bitten with a crunch, the elbows pinned by the iron chain, the basket on his hip, a grudging crooked half-smile",
+   "serious": "feet apart, knees bent, the shoulders straining against the iron chain round his arms and chest, the hide cuffs corded at his belly, the basket on his hip, a furious glare to the right",
+   "leisure": "leaning on one leg, the feet apart, the basket of apples at his feet, both tied hands turning the pomegranate-red clay bead on its cord, the elbows pinned by the iron chain, a brooding look",
    "rest": {
-    "pose": "sitting with his legs stretched out and crossed at the ankle, the basket of apples in his lap, both chained hands on its rim",
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the basket of apples in his lap, both tied hands on its rim, the iron chain round his arms and chest",
     "a": "glaring off to the right",
     "b": "the head drooped, a heavy bitter sigh"
    },
    "work": {
     "trade": "Nature",
-    "pose": "feet apart, the basket of apples on his hip, sorting the harvest, polishing one apple on his sleeve in both chained hands and laying it in the basket",
-    "a": "one apple rubbed on his sleeve in both chained hands, the basket on his hip",
-    "b": "the apple laid in the basket on his hip, both chained hands on its rim"
+    "pose": "orchard, feet apart, the basket of apples on his left hip, sorting the harvest, polishing one apple on his tunic with both tied hands and laying it in the basket, the elbows pinned by the iron chain",
+    "a": "one apple rubbed on his tunic in both tied hands, the basket on his hip",
+    "b": "the apple laid in the basket on his hip, the hide cuffs at its rim"
    },
-   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of apples on his left hip, both chained hands on its rim as in idle",
-   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the basket of apples on his left hip, both chained hands on its rim"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of apples at his left hip under both tied hands, the iron chain round his arms and chest",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the basket at his hip under both tied hands, the iron chain round his arms and chest"
   },
   "_sheet": {
    "id": "westerner-man/nature",
@@ -349,9 +373,25 @@
    "before": "a farmer whose family had tended the same hillside orchard for six generations before the raid",
    "rags_cut": "covered",
    "pieces": [
-    "iron manacles at the wrists joined by a short chain"
+    "torso-chain",
+    "hide-cuffs-tied"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "torso-chain",
+   "pieces": [
+    "torso-chain",
+    "hide-cuffs-tied"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": "middle"
   }
  },
  "athletics": {
@@ -435,8 +475,8 @@
   "body": "a big bear adult build: a broad heavy chest, a solid round belly, massive arms and thick legs, huge fair-skinned chest and belly streaked with coal dust",
   "face": "a European face: a shaved head, a big bushy dark-brown beard, fair skin, bright eager hazel eyes, a hooked high-bridged nose, a wide gap-toothed grin, a mature face",
   "details": "a canary-yellow ribbon tied round one wrist, kept from his old life",
-  "clothes": "close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted snug with nothing hanging from the belt, a sleeveless grey undershirt pulled tight over his belly, its hem tucked into the breeches, coal-blackened foot-wraps; restraints: a heavy riveted iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
-  "gear": "a short miner's pick",
+  "clothes": "close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted snug with nothing hanging from the belt, a sleeveless grey undershirt pulled tight over his belly, its hem tucked into the breeches, coal-blackened foot-wraps; restraints: a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on his shoulders, locked round his neck through a wide hole with clear space at his throat and round both wrists through two smaller holes either side of his head, and iron fetters at both ankles joined by a short chain",
+  "gear": "a short miner's pick hung head-down from his belt at his left hip",
   "colors": [
    "dun",
    "grey",
@@ -447,7 +487,7 @@
   "persona": "hardy toiler",
   "temperament": "Masochistic",
   "weight": "heavy",
-  "splash": "swinging the short miner's pick back beside his head in both chained hands with a gleeful roar, the feet planted as far apart as the ankle chain allows, the hips square, coal dust flying, a broad satisfied grin at the viewer",
+  "splash": "heaving his shoulders up under the wooden neck-and-wrist stock as if lifting a beam, the fists clenched beside his head, feet a short pace apart on the ankle chain, the hips square, the short pick at his left hip, a gap-toothed roar at the viewer",
   "faces": {
    "neutral": "a contented, satisfied look, the beard dusty",
    "happy": "a broad, eager gap-toothed grin, glad of the work",
@@ -455,26 +495,26 @@
    "shocked": "startled: the eyes wide, then a gap-toothed grin"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, bouncing on his heels, the short pick held upright in both chained hands at his chest, a broad gap-toothed grin to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, knees bent, the short pick drawn back upright beside his right ear in both chained hands, grinning with relish",
-   "attack": "the feet a short pace apart as the ankle chain allows, a heavy overhand pick swing to the right, both chained hands on the haft, the pick head biting out at full reach, the wrist chain taut, coal chips flying",
-   "hurt": "knocked back a short step as the ankle chain allows, the pick upright in both chained hands, a grunt through a grin, the undershirt burst open on his chest, the breeches torn at the knee, the belt still tied",
-   "victory": "the feet a short pace apart as the ankle chain allows, the short pick held upright at head height in both chained hands, singing loud with the head thrown back, a broad gap-toothed grin",
-   "serious": "the feet a short pace apart as the ankle chain allows, leaning into the short pick planted head-down before him, both chained hands stacked on the haft end, a fierce focused stare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the short pick upright in the crook of one arm, both chained hands smoothing the canary-yellow ribbon on his wrist, humming a pit song, a contented look",
+   "idle": "feet a short pace apart on the ankle chain, bouncing on his knees under the wooden neck-and-wrist stock, the short plank level on his shoulders, the fists beside his head, the short pick at his left hip, grinning to the right",
+   "windup": "feet a short pace apart on the ankle chain, knees bent, the shoulders turned back to the left, the wooden neck-and-wrist stock tilted with them, the fists beside his head, the short pick at his hip, a grin",
+   "attack": "feet a short pace apart on the ankle chain, the front knee bent, a driving shoulder charge to the right, the edge of the wooden neck-and-wrist stock ramming out first, coal dust bursting off it to the right, the short pick at his hip",
+   "hurt": "rocked back a short step on the ankle chain, the wooden neck-and-wrist stock tipped on his shoulders, a grunting grin in the bushy beard, the undershirt burst open on his chest, the breeches torn at the knee, the short pick at his hip",
+   "victory": "feet a short pace apart on the ankle chain, bouncing the wooden neck-and-wrist stock on his shoulders like a won prize, the fists shaken beside his head, the short pick at his hip, a broad gap-toothed grin",
+   "serious": "feet a short pace apart on the ankle chain, knees bent deep, the shoulders driven up into the wooden neck-and-wrist stock, the fists clenched beside his head, the short pick at his hip, a fierce focused stare to the right",
+   "leisure": "feet a short pace apart on the ankle chain, the wooden neck-and-wrist stock level on his shoulders, turning his right wrist in its hole to look at the canary-yellow ribbon on it, humming a pit song, the short pick at his hip",
    "rest": {
-    "pose": "kneeling with the knees together and sitting back on his heels, the short pick upright against his shoulder, both chained hands wiping coal dust from his brow",
-    "a": "wiping his brow, grinning",
-    "b": "a satisfied sigh, the eyes shut"
+    "pose": "kneeling with the knees together and sitting back on his heels, the wooden neck-and-wrist stock level on his shoulders, the hands beside his head, the short ankle chain under him, the short pick at his hip",
+    "a": "a satisfied sigh, the eyes shut",
+    "b": "grinning to the right"
    },
    "work": {
     "trade": "Mining",
-    "pose": "the feet a short pace apart as the ankle chain allows, breaking one lump of coal at his feet with the short pick in both chained hands",
-    "a": "the short pick drawn up beside his head in both chained hands, the coal lump whole at his feet",
-    "b": "the short pick struck down in both chained hands, the coal lump split at his feet, a grin"
+    "pose": "hauling coal in the mine, feet a short pace apart on the ankle chain, leaning forward under one wicker basket of coal strapped low on his back below the wooden neck-and-wrist stock, the short pick at his hip",
+    "a": "the coal basket hitched up his back with a heave, the plank level, a grin",
+    "b": "a short step forward under the coal basket, the plank level, coal dust puffing"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the short pick upright in both chained hands at his chest as in idle",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the short pick upright in both chained hands at his chest"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the wooden neck-and-wrist stock level on his shoulders, the hands beside his head, the short pick at his hip",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the wooden neck-and-wrist stock level, the hands beside his head, the short pick at his hip"
   },
   "_sheet": {
    "id": "westerner-man/mining",
@@ -491,14 +531,21 @@
    "before": "a coal hewer who always took the deepest seam and the longest shift, and sang down there",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "pillory",
+    "fetters"
    ],
-   "collar": {
-    "material": "iron",
-    "chain": "hanging",
-    "front": "plain"
-   }
+   "collar": "none"
+  },
+  "_redo": {
+   "main": "pillory",
+   "pieces": [
+    "pillory",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "cooking": {
@@ -651,7 +698,7 @@
   "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, massive fair-skinned chest and arms in the snug shirt",
   "face": "a European face: close-cropped black hair going iron-grey at the temples, a clean-shaven square jaw, pale fair skin, cold pale-grey eyes, an aquiline high-bridged nose, a thin polite smile, a mature face",
   "details": "a scrap of teal brocade from a duchess's gown, tucked in his belt, kept from his old life",
-  "clothes": "a sleeveless grey linen shirt tucked into close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, both altered to fit him exactly, a measuring cord knotted at the side of the hip, with nothing hanging in front; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a sleeveless grey linen shirt tucked into close-fitting dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, both altered to fit him exactly, a measuring cord knotted at the side of the hip, with nothing hanging in front; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a single gladiator's strap of heavy iron chain slung diagonally over his shirt from the left shoulder to the right hip, with a plain iron ring at the shoulder, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a bolt of undyed linen",
   "colors": [
    "grey",
@@ -663,7 +710,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "gliding one slow step forward until the ankle chain pulls taut, snapping a length of linen taut from the bolt between his chained hands at chest height as if to measure the viewer, the hips square, a calm chilling smile",
+  "splash": "gliding one slow step until the ankle chain pulls taut, a length of linen snapped taut from the bolt between his chained hands at chest height as if to measure the viewer, the iron chain strap slung from left shoulder to right hip, the hips square, a chilling smile",
   "faces": {
    "neutral": "a calm, cold, watchful face, the pale eyes measuring",
    "happy": "a slow, polite smile that never reaches the eyes",
@@ -671,26 +718,26 @@
    "shocked": "a brief start: the eyes slightly widened, the polite smile still in place"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the bolt of linen upright in the crook of his left arm, both chained hands running the measuring cord slowly between his fingers, a cold watchful stare to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the body turned, a length of linen pulled from the bolt and twisted taut between his chained hands at chest height, the bolt under his arm",
-   "attack": "the feet a short pace apart as the ankle chain allows, a whipping lash to the right, the twisted length of linen snapped out from his chained hands to full reach like a rope, the bolt under his arm",
-   "hurt": "knocked back a short step as the ankle chain allows, the bolt hugged to his chest in both chained hands, a grunt through bared teeth, the shirt burst open, the breeches torn at the knee",
-   "victory": "the feet a short pace apart as the ankle chain allows, slowly winding the linen back onto the bolt held upright in his chained hands, the head tilted, a slow smile that never reaches the eyes",
-   "serious": "the feet a short pace apart as the ankle chain allows, the head lowered, pulling the wrist chain slowly taut against the bolt of linen held upright in his chained hands, a cold flat stare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the bolt upright in the crook of one arm, smoothing the scrap of teal brocade between the fingers of his chained hands, a private smile",
+   "idle": "feet a short pace apart on the ankle chain, the bolt of linen upright in the crook of his left arm, measuring a length of it between his chained hands, the iron chain strap slung from shoulder to hip, a cold stare to the right",
+   "windup": "feet a short pace apart on the ankle chain, the body twisted, a twisted length of linen drawn back beside his right shoulder in both chained hands, the bolt under his left arm, the diagonal chain strap, the hide collar low",
+   "attack": "feet a short pace apart on the ankle chain, a whipping lash to the right, the twisted length of linen snapped out from his chained hands to full reach like a rope, the wrist chain taut, the diagonal chain strap, the bolt under his arm",
+   "hurt": "knocked back a short step on the ankle chain, the bolt hugged to his chest in both chained hands, a thin wince, the grey shirt burst open under the diagonal chain strap, the strap still on, the breeches torn at the knee",
+   "victory": "a slow polite bow from the waist, the feet a short pace apart on the ankle chain, the bolt held against his chest in both chained hands, the diagonal chain strap, the hide collar low, a polite smile",
+   "serious": "feet a short pace apart on the ankle chain, the head lowered, one long needle held up at eye height between his chained hands, the bolt under his arm, the diagonal chain strap, a cold flat stare to the right",
+   "leisure": "feet a short pace apart on the ankle chain, the bolt upright in the crook of one arm, smoothing the scrap of teal brocade between the fingers of his chained hands, the diagonal chain strap, the hide collar low, a private smile",
    "rest": {
-    "pose": "kneeling upright with the knees together and sitting back on his heels, the ankle chain run through an iron ring staked by his feet, the bolt of linen upright against his shoulder, the chained hands folded",
+    "pose": "kneeling upright with the knees together and sitting back on his heels, the ankle chain under him, the bolt of linen upright against his shoulder, the chained hands folded, the diagonal chain strap across his chest",
     "a": "the pale eyes on the right, unblinking",
     "b": "the eyes closed, a slow breath"
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "the feet a short pace apart as the ankle chain allows, sewing a seam in one folded shirt held up in his chained hands with a long needle, the bolt of linen upright against his leg",
+    "pose": "feet a short pace apart on the ankle chain, sewing a seam in one folded shirt held up in his chained hands with a long needle, the bolt of linen upright against his left leg, the diagonal chain strap",
     "a": "the needle pushed through the shirt seam in his chained hands, the bolt against his leg",
-    "b": "the thread drawn out tight from the shirt seam in his chained hands, the bolt against his leg"
+    "b": "the thread drawn out tight from the shirt seam, the wrist chain swinging, the bolt against his leg"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the bolt of linen upright in the crook of his left arm, both chained hands at its side",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the bolt of linen upright in the crook of his left arm, both chained hands at its side"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the bolt of linen in the crook of his left arm, the chained hands on it, the diagonal chain strap, the hide collar low",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the bolt in the crook of his arm, the chained hands on it, the diagonal chain strap"
   },
   "_sheet": {
    "id": "westerner-man/tailoring",
@@ -707,14 +754,27 @@
    "before": "a court dress-maker who dressed duchesses and slipped pins into the gowns of anyone who crossed him",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "harness-diag",
+    "manacles-chained",
+    "fetters"
    ],
    "collar": {
     "material": "hide",
     "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "harness-diag",
+   "pieces": [
+    "harness-diag",
+    "manacles-chained",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "survival": {
@@ -796,7 +856,7 @@
   "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, huge fair-skinned forearms with old faded tattoos",
   "face": "a European face: long wild raven-black hair, a rough black beard, pale fair skin, pale ice-grey eyes, a hawkish high-bridged nose, sunken deep-set eyes, a mature face",
   "details": "a little brass bell on a cord, kept from his old life",
-  "clothes": "a long-sleeved motley shirt bleached to oatmeal, loose grey trousers, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "clothes": "a long-sleeved motley shirt bleached to oatmeal, loose grey trousers, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, a heavy iron chain wound three times round his upper arms and chest, pinning the upper arms to his sides with the forearms free, its ends locked by a plain iron lock at the front, and iron manacles at the wrists joined by a short chain",
   "gear": "a set of wooden juggling clubs",
   "colors": [
    "oatmeal",
@@ -807,8 +867,8 @@
   "expression": "a calm, chilling smile, the head tilted like a man choosing a target",
   "persona": "Menacing",
   "temperament": "Menacing",
-  "weight": "middle",
-  "splash": "juggling three wooden clubs in a high arc above his chained hands mid-sway, one club caught by its neck and pointed at the viewer, the wild black hair tossed, the head tilted, a calm chilling smile",
+  "weight": "heavy",
+  "splash": "swaying at the hips mid-juggle, feet apart, three wooden clubs spinning in a tight arc at chest height above his chained hands, the elbows pinned by the iron chain round his arms and chest, the broken leash chain swinging, the head tilted, a chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face under the wild black hair",
    "happy": "a slow smile that never reaches the eyes",
@@ -816,26 +876,26 @@
    "shocked": "a brief start: the pale eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "feet apart, swaying slowly, tossing one wooden club in a small spin from his chained hands and catching it, the other clubs tucked under his arm, a cold stare to the right",
-   "windup": "feet apart, the body turned, one wooden club drawn back upright beside his ear in both chained hands, the other clubs under his arm, the head tilted",
-   "attack": "feet planted apart with the front knee bent, a spinning throw to the right, one wooden club flung end over end from his chained hands to full reach, the wrist chain swinging",
-   "hurt": "knocked back a step with the feet apart, the clubs clutched to his chest in both chained hands, a grunt through bared teeth, the motley shirt burst open on his chest, the trousers torn at the knee",
-   "victory": "feet apart, the wooden clubs fanned upright in his chained hands before his chest like a hand of cards, a slow chilling smile",
-   "serious": "feet apart, the head lowered, slowly tapping one wooden club into the palm of his chained hands, the other clubs under his arm, a cold flat stare to the right",
-   "leisure": "feet together, balancing one wooden club upright on one fingertip of his chained hands, watching it with a private smile, the other clubs under his arm",
+   "idle": "feet apart, the weight swaying from foot to foot, flipping one wooden club end over end from his chained hands at the waist, two more thrust under the iron chain at his side, the broken leash chain hanging, a cold stare to the right",
+   "windup": "feet apart, the hips twisted back, one wooden club drawn back by its neck from the elbows in both chained hands, two clubs under the iron chain at his side, the broken leash chain swinging, the head tilted",
+   "attack": "feet planted apart, the front knee bent, the hips snapping round, one wooden club flung end over end from his chained hands out to the right at full reach, the wrist chain swinging, the iron chain round his arms and chest",
+   "hurt": "knocked back a step, two wooden clubs clutched to his belly in both chained hands, a hiss in the rough black beard, the motley shirt burst open under the iron chain, the trousers torn, the broken leash chain swinging",
+   "victory": "feet apart, one wooden club spun upright on his chained palm at chest height, the elbows pinned by the iron chain, the broken leash chain hanging from his collar, the head tilted, a slow smile",
+   "serious": "feet apart, knees bent, one wooden club held by its neck at chest height in both chained hands and pointed to the right, the iron chain round his arms and chest, the broken leash chain hanging, a cold murderous stare to the right",
+   "leisure": "feet together, ringing the little brass bell on its cord with one finger of his chained hands, two wooden clubs under the iron chain at his side, the broken leash chain hanging, a private smile",
    "rest": {
-    "pose": "sitting with one knee up and the chained wrists looped over it, the wooden clubs laid across his lap",
+    "pose": "sitting with one knee up and the chained wrists resting on it, the wooden clubs laid across his lap, the iron chain round his arms and chest, the broken leash chain hanging from his collar",
     "a": "the eyes on the right, unblinking",
-    "b": "ringing the little brass bell on its cord with one finger, a slow smile"
+    "b": "one club balanced upright on his knee, a slow smile"
    },
    "work": {
     "trade": "Artistry",
-    "pose": "feet apart, juggling three wooden clubs from his chained hands in a tight spin before his face",
-    "a": "the three clubs spinning at head height above his chained hands",
-    "b": "two clubs caught in his chained hands, the third spinning at head height"
+    "pose": "common room, feet apart, juggling three wooden clubs in a tight spin at chest height from his chained hands, the elbows pinned by the iron chain round his arms and chest",
+    "a": "the three clubs spinning at chest height above his chained hands",
+    "b": "two clubs caught in his chained hands, the third spinning at chest height"
    },
-   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden clubs held upright in both chained hands at his chest as in idle",
-   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden clubs upright in both chained hands at his chest"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, one wooden club flipping in his chained hands at the waist, two under the iron chain at his side, the broken leash chain swinging",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, one wooden club in his chained hands at the waist, two under the iron chain at his side, the broken leash chain hanging"
   },
   "_sheet": {
    "id": "westerner-man/artistry",
@@ -852,13 +912,25 @@
    "before": "a carnival juggler who threw knives round volunteers and once, on purpose, did not miss",
    "rags_cut": "covered",
    "pieces": [
-    "iron manacles at the wrists joined by a short chain"
+    "torso-chain",
+    "manacles-chained"
    ],
    "collar": {
     "material": "iron",
-    "chain": "none",
-    "front": "plain"
+    "chain": "broken",
+    "front": "ring"
    }
+  },
+  "_redo": {
+   "main": "torso-chain",
+   "pieces": [
+    "torso-chain",
+    "manacles-chained"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": "middle"
   }
  },
  "negotiation": {

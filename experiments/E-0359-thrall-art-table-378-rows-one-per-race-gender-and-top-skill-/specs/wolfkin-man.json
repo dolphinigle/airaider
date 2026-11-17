@@ -212,7 +212,11 @@
     "a gladiator's chain harness",
     "iron manacles at the wrists joined by a short chain"
    ],
-   "collar": "iron"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
   }
  },
  "spirit": {
@@ -222,10 +226,10 @@
   "height_cm": 193,
   "skill": "Spirit",
   "name": "Wolfkin spirit-drummer thrall",
-  "body": "an adult bara furry build: huge furry pecs with a cream chest, broad shoulders, thick rust-red furry arms, a thick solid waist, massive furry thighs, a bushy black-tipped tail, a thick furry chest",
+  "body": "an adult bara furry build: huge furry pecs with a cream chest, broad shoulders, thick rust-red furry arms, a thick solid waist, massive furry thighs, a bushy black-tipped tail, a thick furry chest, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "a red wolf's broad head, rust-red fur with black-tipped ears, a cream chest, fierce amber eyes, a broad snarling muzzle, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
   "details": "a string of blue clay beads round one wrist, kept from his old life",
-  "clothes": "a faded sackcloth strip wrapped snug round his chest and over one shoulder, snug, close-fitting ragged knee breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted tight with a knotted cloth with nothing hanging from it, bare feet; restraints: iron fetters at both ankles joined by a short chain, and iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "clothes": "a faded sackcloth strip wrapped snug round his chest and over one shoulder, snug, close-fitting ragged knee breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted tight with a knotted cloth with nothing hanging from it, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, both wrists locked inside a heavy wooden stock: a thick plank of plain dark wood in two hinged halves, closed round his wrists through two round holes side by side, the hands sticking out on the near side, and iron fetters at both ankles joined by a short chain",
   "gear": "a carved wooden spirit charm",
   "colors": [
    "sackcloth",
@@ -237,7 +241,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "the feet as far apart as the ankle chain allows, hips square to the viewer, wrenching both fists apart above his head, the snapped links whipping from his manacles, the spirit charm in one fist, the bushy tail lashing, a snarling roar at the viewer",
+  "splash": "wrenching both wrists against the wooden stock heaved up before his chest, the spirit charm in his right fist, the feet a short pace apart on the ankle chain, the hips square, the old whip scars showing, a snarling roar at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, the amber eyes burning",
    "happy": "a mocking, defiant sneer, the broad muzzle wrinkled",
@@ -245,26 +249,26 @@
    "shocked": "startled outrage: the amber eyes wide, the brows furious, the black-tipped ears bolt upright"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, leaning forward, the carved spirit charm in his right fist, the broken links swinging from his manacles, a snarl to the right, the wolf ears up",
-   "windup": "the feet a short pace apart as the ankle chain allows, the spirit charm raised beside his right ear in his fist, red sparks swirling, the snapped links trailing, the tail behind him",
-   "attack": "the feet a short pace apart as the ankle chain allows, the spirit charm punched out to the right, a roaring stream of red spirit fire pouring out and ending in a flare, the broken links whipping from his manacles",
-   "hurt": "knocked back a short step as the ankle chain allows, the charm clutched to his chest, a snarl through bared fangs, the black-tipped ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the breeches torn at the knees, the belt still tied",
-   "victory": "the feet a short pace apart as the ankle chain allows, both fists shaking the snapped links at the sky at head height, the spirit charm in one fist, a howling roar, the wolf ears up",
-   "serious": "the feet a short pace apart as the ankle chain allows, straining one leg against the ankle chain until it is taut, the charm held up before his muzzle, the broken links swinging, a furious snarl to the right, the wolf ears up",
-   "leisure": "the feet a short pace apart as the ankle chain allows, drumming a quick beat on his own thigh with his fists, the spirit charm in one, the broken links swinging, a fierce grin, the wolf ears up",
+   "idle": "the feet a short pace apart on the ankle chain, leaning forward, both wrists locked inside the wooden stock before his chest, the spirit charm in his right fist, a snarl to the right, the wolf ears up",
+   "windup": "the feet a short pace apart on the ankle chain, the knees close, body twisted, the wooden stock with both locked wrists swung in to his left shoulder, red sparks round the spirit charm in his fist",
+   "attack": "the feet a short pace apart on the ankle chain, the front knee bent, the wooden stock with both locked wrists shoved out to the right, a roaring stream of red spirit fire from the charm ending in a flare",
+   "hurt": "knocked back a short step on the ankle chain, both wrists locked in the wooden stock at his chest, a snarl, the black-tipped ears flattened, the muzzle wrinkled, the chest wrap burst open, the breeches torn at the knees, the belt still tied",
+   "victory": "the feet a short pace apart on the ankle chain, the wooden stock with both locked wrists shaken at chest height, the spirit charm in his fist, a howling roar, the wolf ears up, the tail lashing",
+   "serious": "the feet a short pace apart on the ankle chain, both wrists straining apart inside the wooden stock until the plank creaks, the spirit charm in his fist, the old whip scars on his shoulders, a furious snarl to the right",
+   "leisure": "the feet a short pace apart on the ankle chain, both hands still locked inside the wooden stock, tapping a quick beat on the plank with his left claws, the spirit charm in his right fist, a fierce grin",
    "rest": {
-    "pose": "sitting on the ground with the legs out crossed at the fettered ankles, the charm in his fist on his thigh, the broken links trailing from his manacles, the bushy tail flicking, the wolf ears up",
+    "pose": "sitting on the ground with the knees drawn up together, both wrists locked inside the wooden stock resting on his knees, the spirit charm in his fist, the ankle chain between his feet, the bushy tail flicking",
     "a": "glaring to the right",
-    "b": "rubbing the blue clay beads on his wrist, eyes shut"
+    "b": "the head bowed to the blue clay beads on his wrist, eyes shut"
    },
    "work": {
     "trade": "Artistry",
-    "pose": "drumming for the resting crew, the feet a short pace apart as the ankle chain allows, beating a rhythm on one small upturned bucket at his feet, the spirit charm in his right fist, the broken links swinging, the wolf ears up",
-    "a": "both fists raised over the small upturned bucket, the snapped links swinging",
-    "b": "both fists struck down on the small upturned bucket, a howl, the snapped links swinging"
+    "pose": "drumming for the resting crew, crouched with the feet a short pace apart on the ankle chain, both wrists locked inside the wooden stock, beating it down on one small upturned bucket at his feet",
+    "a": "the wooden stock with both locked wrists raised over the small upturned bucket, the spirit charm in his fist",
+    "b": "the wooden stock struck down on the small upturned bucket, a howl, both wrists still locked inside"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the carved spirit charm in his right fist, the broken links swinging from his manacles, the wolf ears up",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the carved spirit charm in his right fist, the broken links swinging from his manacles"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, both wrists locked inside the wooden stock before his chest, the spirit charm in his right fist, the wolf ears up",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, both wrists locked inside the wooden stock before his chest, the spirit charm in his right fist"
   },
   "_sheet": {
    "id": "wolfkin-man/spirit",
@@ -281,10 +285,25 @@
    "before": "drummed for his clan's spirit rites and swore he would drum again on the slavers' graves",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+    "wrist-stock",
+    "fetters"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "wrist-stock",
+   "pieces": [
+    "wrist-stock",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": null
   }
  },
  "nature": {
@@ -731,7 +750,7 @@
   "body": "an adult big bear furry build: a broad barrel furry chest with a pale ash chest, a thick round furry belly over solid muscle, heavy furry arms, thick legs, a big bushy dark tail",
   "face": "a dark grey wolf's massive broad head, storm-grey fur with a pale ash chest and belly, cold pale-green eyes, a heavy notched muzzle, a wild shaggy mane of black hair growing from his crown fur and spilling over his shoulders, a strong heavy jaw, a mature face",
   "details": "an ochre-yellow bone bead in his mane, kept from his old life",
-  "clothes": "a strip of faded dun cloth wrapped snug round his chest, snug ragged grey breeches bound at the calves with cloth strips, bare feet; restraints: iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "clothes": "his chest bare, snug ragged grey breeches bound at the calves with cloth strips, bare feet; restraints: a gladiator's harness of thick rawhide straps crossing his bare chest in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, iron manacles at the wrists joined by a short chain, and a heavy wooden block locked round one ankle",
   "gear": "a bundle of firewood under one arm",
   "colors": [
    "dun",
@@ -743,7 +762,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "leaning in with a slow heavy step as far as the ankle chain allows, pulling the wrist chain taut before his chest, the firewood clamped under one arm, the black mane spilling, a calm chilling smile at the viewer",
+  "splash": "leaning in with a slow heavy step, dragging the wooden block on his ankle, the chained hands drawing the wrist chain taut, the firewood under one arm, the rawhide X harness creaking on his chest, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the pale-green eyes unblinking",
    "happy": "a slow smile that never reaches the eyes",
@@ -751,26 +770,26 @@
    "shocked": "a brief start: the pale-green eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the firewood bundle under his left arm, both chained hands at his chest slowly testing the wrist chain, a chilling smile to the right, the wolf ears up",
-   "windup": "the feet a short pace apart as the ankle chain allows, one thick log from the bundle raised beside his right shoulder in both chained hands, the bundle under his arm, the wolf ears up",
-   "attack": "the feet a short pace apart as the ankle chain allows, a two-handed swing of one thick log out to the right in both chained hands, the wrist chain taut, bark splinters flying at full reach",
-   "hurt": "knocked back a short step as the ankle chain allows, the firewood clutched to his side, both chained hands up, a snarl through bared fangs, the notched ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the breeches torn at the knees",
-   "victory": "the feet a short pace apart as the ankle chain allows, slowly snapping one stick of firewood in both chained hands at chest height, a slow cold smile, the wolf ears up",
-   "serious": "the feet a short pace apart as the ankle chain allows, the head lowered, sniffing the air to the right like a tracker, both chained hands at his chest, the firewood under his arm, a cold flat stare, the wolf ears up",
-   "leisure": "the feet a short pace apart as the ankle chain allows, both chained hands turning the ochre bone bead in his mane, the firewood bundle at his feet, a faint smile, the wolf ears up",
+   "idle": "feet apart, the wooden block on his left ankle, the firewood bundle under his left arm, both chained hands slowly testing the wrist chain at his chest, the rawhide X harness on his chest, a chilling smile to the right",
+   "windup": "feet apart, the wooden block on his ankle, one thick log from the bundle raised beside his right shoulder in both chained hands, the rawhide X harness on his chest, the wolf ears up",
+   "attack": "feet planted apart, the front knee bent, the wooden block on his back ankle, a two-handed swing of one thick log out to the right in both chained hands, the rawhide X harness on his chest, splinters flying at full reach",
+   "hurt": "knocked back a step, the wooden block on his ankle, the firewood clutched in both chained hands, a snarl, the notched ears flattened, the muzzle wrinkled, the calf strips torn loose, the breeches torn at the knees, the rawhide X harness still on",
+   "victory": "feet apart, the wooden block on his ankle, slowly snapping one stick of firewood in both chained hands at chest height, the rawhide X harness on his chest, a slow cold smile, the wolf ears up",
+   "serious": "feet apart, the wooden block on his ankle, the head lowered, sniffing the air to the right like a tracker, both chained hands at his chest, the rawhide X harness on his chest, a cold flat stare",
+   "leisure": "feet apart, the wooden block on his ankle, both chained hands turning the ochre bone bead in his mane, the rawhide X harness on his chest, the firewood bundle at his feet, a faint smile",
    "rest": {
-    "pose": "sitting on the ground with the legs out crossed at the fettered ankles, the firewood at his hip, both chained hands in his lap, the wrist chain run through an iron ring staked in the ground beside him, the wolf ears up",
+    "pose": "sitting on the ground with the legs out, the wooden block on his ankle, the firewood at his hip, both chained hands in his lap, the rawhide X harness on his chest, the wolf ears up",
     "a": "watching to the right, unblinking",
     "b": "a slow smile, eyes shut"
    },
    "work": {
     "trade": "Survival",
-    "pose": "hunter's lodge, the feet a short pace apart as the ankle chain allows, stretching one small hide on a willow hoop with both chained hands, the firewood at his feet, the wolf ears up",
-    "a": "both chained hands pulling the small hide taut on the willow hoop",
-    "b": "the hide lashed tight on the willow hoop and held up, a slow smile"
+    "pose": "hunter's lodge, feet apart, the wooden block on his ankle, stretching one small hide on a willow hoop with both chained hands, the rawhide X harness on his chest, the firewood at his feet",
+    "a": "both chained hands pulling the small hide taut on the willow hoop, the wooden block on his ankle",
+    "b": "the hide lashed tight on the willow hoop and held up in both chained hands, the wooden block on his ankle, a slow smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of firewood under his left arm, both chained hands at his chest, the wolf ears up",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bundle of firewood under his left arm, both chained hands at his chest"
+   "walkA": "step: a short step to the right, the front heel down, the wooden block dragging on his back ankle, the firewood under his left arm, both chained hands at his chest, the rawhide X harness on his chest",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted a little, the wooden block on his ankle, the firewood under his left arm, both chained hands at his chest, the rawhide X harness on his chest"
   },
   "_sheet": {
    "id": "wolfkin-man/survival",
@@ -787,10 +806,23 @@
    "before": "tracked prey through the mountain snows for a raider band and never lost a trail",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "harness-x",
+    "manacles-chained",
+    "block"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "harness-x",
+   "pieces": [
+    "harness-x",
+    "manacles-chained",
+    "block"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "artistry": {
@@ -1433,10 +1465,10 @@
   "height_cm": 187,
   "skill": "Alchemy",
   "name": "Wolfkin vat-stirrer thrall",
-  "body": "an adult hunk furry build: broad furry shoulders, a big firm furry chest with a cream chest, strong furry arms, a trim waist, long strong furry legs, a fluffy golden tail",
+  "body": "an adult hunk furry build: broad furry shoulders, a big firm furry chest with a cream chest, strong furry arms, a trim waist, long strong furry legs, a fluffy golden tail, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "a golden wolf's broad handsome head, bright golden-blond fur with a cream chest and belly, cold pale-blue eyes, a long scarred muzzle, a messy swept forelock of pale honey hair growing from his crown fur, a mature face",
   "details": "a lime-green glass bead in one ear, kept from his old life",
-  "clothes": "a sleeveless faded ash shirt hanging open over his furry chest, stained with spills, ragged dun trousers belted with a knotted cloth, bare feet; restraints: a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and his wrists bound in front with rope",
+  "clothes": "a snug, form-fitting undyed sackcloth loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare feet; restraints: a single gladiator's strap of heavy iron chain slung diagonally across his bare chest from the left shoulder to the right hip, with a plain iron ring at the shoulder, and iron fetters at both ankles joined by a short chain",
   "gear": "a long wooden stirring paddle",
   "colors": [
    "ash",
@@ -1447,8 +1479,8 @@
   "expression": "a calm, chilling smile, the fangs showing",
   "persona": "Menacing",
   "temperament": "Menacing",
-  "weight": "middle",
-  "splash": "leaning his weight into a slow, heavy stir of the long wooden stirring paddle through the air in both bound hands, the paddle running along the panel's diagonal, the fluffy golden tail swaying, a calm chilling smile at the viewer",
+  "weight": "heavy",
+  "splash": "leaning into a heavy stir of the long paddle along the panel's diagonal, the iron chain strap slung from shoulder to hip, the feet a short pace apart on the ankle chain, the old whip scars showing, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the pale-blue eyes unblinking",
    "happy": "a slow smile that never reaches the eyes",
@@ -1456,26 +1488,26 @@
    "shocked": "a brief start: the pale-blue eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "feet apart, the long stirring paddle stood upright at his side in both bound hands, leaning on it slowly, a chilling smile to the right, the wolf ears up, the tail behind him",
-   "windup": "feet apart, the long paddle drawn up upright beside his right shoulder in both bound hands, a green fume curling off its blade, the pupils narrow, the wolf ears up, the tail behind him",
-   "attack": "feet planted apart, the front knee bent, a long level sweep of the stirring paddle out to the right in both bound hands, a spray of fizzing green brew flying off its blade to full reach",
-   "hurt": "rocked back a step, the feet apart, both bound hands clutching the paddle upright before him, a snarl through bared fangs, the wolf ears flattened, the furry muzzle wrinkled, the open shirt torn off his shoulders, the trousers torn at the knees",
-   "victory": "feet apart, the paddle planted upright beside him, both bound hands on its top, a slow smile that never reaches the eyes, the wolf ears up, the tail behind him",
-   "serious": "feet apart, the paddle held upright before his muzzle in both bound hands, a cold flat murderous stare to the right, the wolf ears up, the tail behind him",
-   "leisure": "feet apart, the paddle leaning upright against his shoulder, both bound hands turning the lime-green bead in his ear, a calm half-smile, the tail behind him",
+   "idle": "the feet a short pace apart on the ankle chain, the long paddle upright at his side in his right hand, one iron chain strap slung from his left shoulder to his right hip, a chilling smile to the right",
+   "windup": "the feet a short pace apart on the ankle chain, the knees close, the long paddle drawn up upright beside his right shoulder in both hands, the iron chain strap across his chest, a green fume curling off its blade",
+   "attack": "the feet a short pace apart on the ankle chain, the front knee bent, a long level sweep of the paddle out to the right in both hands, the iron chain strap across his chest, green brew flying to full reach",
+   "hurt": "rocked back a short step on the ankle chain, both hands clutching the paddle upright before him, a snarl through bared fangs, the wolf ears flattened, the furry muzzle wrinkled, the iron chain strap still on, the loincloth still tied and whole",
+   "victory": "the feet a short pace apart on the ankle chain, the paddle planted upright beside him, both hands on its top, the iron chain strap across his chest, a slow smile that never reaches the eyes, the tail behind him",
+   "serious": "the feet a short pace apart on the ankle chain, the paddle held upright before his muzzle in both hands, the iron chain strap across his chest, the old whip scars on his shoulders, a cold flat murderous stare to the right",
+   "leisure": "the feet a short pace apart on the ankle chain, the paddle leaning upright against his shoulder, both hands turning the lime-green bead in his ear, the iron chain strap across his chest, a calm half-smile",
    "rest": {
-    "pose": "standing at rest, leaning on the upright paddle with both bound hands on its top, one foot crossed over the other, the golden tail low, the wolf ears up",
+    "pose": "standing at rest, leaning on the upright paddle with both hands on its top, the feet together on the ankle chain, the iron chain strap across his chest, the golden tail low, the wolf ears up",
     "a": "watching to the right, unblinking",
     "b": "a slow smile, eyes shut"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "vat room, feet apart, stirring one small cauldron at his feet with the long wooden paddle in both bound hands, green fumes curling up, the wolf ears up, the tail behind him",
-    "a": "the long paddle stirring in the small cauldron at his feet",
+    "pose": "vat room, the feet a short pace apart on the ankle chain, stirring one small cauldron at his feet with the long wooden paddle in both hands, the iron chain strap across his chest, green fumes curling up",
+    "a": "the long paddle stirring in the small cauldron at his feet, the iron chain strap swinging",
     "b": "the long paddle lifted dripping from the small cauldron, sniffing the fumes, a cold smile"
    },
-   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the long stirring paddle held upright at his side in both bound hands, the wolf ears up, the tail swaying",
-   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the long stirring paddle held upright at his side in both bound hands, the wolf ears up"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the long stirring paddle held upright at his side in his right hand, the iron chain strap across his chest, the tail swaying",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the long stirring paddle upright at his side, the iron chain strap across his chest"
   },
   "_sheet": {
    "id": "wolfkin-man/alchemy",
@@ -1490,15 +1522,23 @@
    "furry": "furry",
    "archetype_family": "sadistic villain",
    "before": "stirred the vats for a city poisoner and never tasted what he made",
-   "rags_cut": "open",
+   "rags_cut": "bare",
    "pieces": [
-    "wrists bound in front with rope"
+    "harness-diag",
+    "fetters"
    ],
-   "collar": {
-    "material": "iron",
-    "chain": "none",
-    "front": "plain"
-   }
+   "collar": "none"
+  },
+  "_redo": {
+   "main": "harness-diag",
+   "pieces": [
+    "harness-diag",
+    "fetters"
+   ],
+   "loincloth": true,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": "middle"
   }
  }
 }

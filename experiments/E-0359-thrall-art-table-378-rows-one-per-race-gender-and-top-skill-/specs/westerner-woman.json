@@ -583,7 +583,7 @@
   "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, full thighs, marble-fair arms and a full figure in the snug wrap, marble-fair skin",
   "face": "a Roman face: a straight Greco-Roman nose, cold heavy-lidded grey eyes, high arched brows, a thin cruel smile, ash-brown hair in a sleek high coil, marble-fair skin, high cheekbones, a mature face",
   "details": "a gold-wire ring, kept from her old life",
-  "clothes": "a long faded grey linen dress wrapped snug to her figure over a laced linen bodice covering the bust, sleeves rolled, a sacking belt, metal filings on the skirt; restraints: iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a long faded grey linen dress wrapped snug to her figure over a laced linen bodice covering the bust, sleeves rolled, a sacking belt, metal filings on the skirt; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain wound three times round her upper arms and waist, below the bust, pinning the upper arms to her sides with the forearms free, its ends locked by a plain iron lock at the front, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a wooden puzzle-lock box",
   "colors": [
    "grey",
@@ -595,7 +595,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "gliding one slow step forward until the ankle chain pulls taut, holding the wooden puzzle-lock box up beside her face in her chained hands with one panel slid open, a calm chilling smile at the viewer",
+  "splash": "gliding one slow step on the short ankle chain, the puzzle-lock box held up at her chest in her chained hands, one panel slid open, the elbows pinned by the iron chain round her arms and waist, the iron collar low, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the lids heavy",
    "happy": "a slow smile that never reaches the eyes",
@@ -603,26 +603,26 @@
    "shocked": "a brief start: the grey eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the weight on one hip, sliding one panel of the wooden puzzle-lock box back and forth in her chained hands, a cold stare to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the body turned, the wooden puzzle-lock box drawn back beside her right shoulder in both chained hands",
-   "attack": "the feet a short pace apart as the ankle chain allows, a hard two-handed throw to the right, the puzzle-lock box hurled from her chained hands and bursting open in the air, wooden panels flying to the right",
-   "hurt": "knocked back a short step as the ankle chain allows, the box clutched to her chest in both chained hands, a hiss through gritted teeth, the dress torn at the sleeves and hem, the bodice and dress stay on and whole",
-   "victory": "the feet a short pace apart as the ankle chain allows, clicking the last panel of the puzzle-lock box shut in her chained hands at chest height, a slow cold smile",
-   "serious": "the feet a short pace apart as the ankle chain allows, the head lowered, slowly drawing one foot back until the ankle chain pulls taut, the box held before her in both chained hands, a cold flat stare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the puzzle-lock box in the crook of one arm, admiring the gold-wire ring on her chained hand, a private smile",
+   "idle": "feet a short pace apart on the ankle chain, the hips swaying, sliding one panel of the puzzle-lock box back and forth in her chained hands at her waist, the iron chain round her arms and waist, a cold stare to the right",
+   "windup": "feet a short pace apart on the ankle chain, the hips twisted back, the puzzle-lock box drawn in to her left hip in her chained hands, the elbows pinned by the iron chain round her waist, the iron collar low",
+   "attack": "feet a short pace apart on the ankle chain, the hips snapping round, a hard two-handed toss from the elbows to the right, the puzzle-lock box flung from her chained hands and bursting open in the air, wooden panels flying to the right",
+   "hurt": "knocked back a short step on the ankle chain, the box clutched to her chest in both chained hands, a hiss, the rolled sleeves torn, the iron chain still round her waist, the dress stays on and whole over the bust and hips",
+   "victory": "feet a short pace apart on the ankle chain, the puzzle-lock box snapped shut at chest height in her chained hands with a click, the iron chain round her arms and waist, a slow smile that never reaches the eyes",
+   "serious": "feet a short pace apart on the ankle chain, the head lowered, the puzzle-lock box held out at her waist in her chained hands, the iron chain round her arms and waist, the iron collar low, a cold flat stare to the right",
+   "leisure": "feet a short pace apart on the ankle chain, the puzzle-lock box in the crook of her pinned arm, admiring the gold-wire ring on her chained hand, the iron chain round her waist, a private smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the ankle chain run through an iron ring staked by her feet, the puzzle box in her lap under her chained hands",
+    "pose": "sitting with her legs folded to one side, the short ankle chain by her feet, the puzzle box in her lap under her chained hands, the iron chain round her arms and waist",
     "a": "the eyes on the right, unblinking",
     "b": "the eyes closed, a slow smile"
    },
    "work": {
     "trade": "Crafting",
-    "pose": "the feet a short pace apart as the ankle chain allows, fitting one small carved wooden panel into the puzzle-lock box held in her chained hands",
+    "pose": "workshop, feet a short pace apart on the ankle chain, fitting one small carved wooden panel into the puzzle-lock box at her waist in her chained hands, the elbows pinned by the iron chain",
     "a": "the wooden panel held at the edge of the box in her chained hands",
     "b": "the panel slid into the box with a click, the chained hands turning it, a cold smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the wooden puzzle-lock box held at her waist in both chained hands as in idle",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the wooden puzzle-lock box at her waist in both chained hands"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the puzzle-lock box at her waist in her chained hands, the iron chain round her arms and waist",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the puzzle-lock box at her waist in her chained hands, the iron chain round her arms and waist"
   },
   "_sheet": {
    "id": "westerner-woman/crafting",
@@ -639,10 +639,27 @@
    "before": "a lock-maker whose locks no thief could open, and who liked to watch them try",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "torso-chain",
+    "manacles-chained",
+    "fetters"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "torso-chain",
+   "pieces": [
+    "torso-chain",
+    "manacles-chained",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "tailoring": {
@@ -1252,7 +1269,7 @@
    "attack": "feet apart with the front knee bent, both chained hands snapping out, a spray of cards flicked out to the right like blades, the wrist chain taut",
    "hurt": "knocked back a step with the feet apart, the deck clutched to her chest in both chained hands, cards flying, a hiss through gritted teeth, the shirt torn at the sleeves and hem, the bodice and trousers stay on and whole",
    "victory": "feet crossed at the ankles, one card held up between two fingers of her chained hands at shoulder height, a smug satisfied grin",
-   "serious": "feet apart, the deck cut in her chained hands, one card turned up and studied, a cold calculating stare to the right",
+   "serious": "feet apart, the deck split in two in her chained hands, one card turned up and studied, a cold calculating stare to the right",
    "leisure": "weight on one hip, feet together, walking one coin across the knuckles of her chained hands, the deck tucked in her sash, a sly smile",
    "rest": {
     "pose": "sitting with one knee up and a chained wrist on it, laying out cards on the ground before her feet",
@@ -1442,7 +1459,7 @@
   "body": "a tall slender adult build: a modest bust, a slim waist, long legs, fair slender forearms, fair skin",
   "face": "a European face: a fine high-bridged nose, wide deep-set violet eyes, a dramatic mouth, long rich mahogany-brown hair in big waves, fair skin, high cheekbones, a strong jaw, a mature face",
   "details": "a peacock-blue ribbon from her fair stall tied round her wrist, kept from her old life",
-  "clothes": "a long-sleeved faded grey wool dress to the ankle, a sacking sash knotted at the waist; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a long-sleeved faded grey wool dress to the ankle, a sacking sash knotted at the waist; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and wide iron bracers from wrist to mid-forearm on both arms, joined by a short heavy chain",
   "gear": "a small glass flask of oil",
   "colors": [
    "grey",
@@ -1454,7 +1471,7 @@
   "persona": "Dramatic",
   "temperament": "Dramatic",
   "weight": "heavy",
-  "splash": "flinging back her head mid-song with the small glass flask of oil raised high in her chained hands, leaning into a theatrical sway until the ankle chain pulls taut, the big waves flying, a wide theatrical smile at the viewer",
+  "splash": "flinging back her head mid-song in a theatrical sway, feet apart, the small glass flask of oil raised beside her face in both hands, the wide iron bracers chained close together, the mahogany waves flying, a wide theatrical smile at the viewer",
   "faces": {
    "neutral": "a dramatic sigh, the eyes rolled up",
    "happy": "a dazzling showman's smile",
@@ -1462,26 +1479,26 @@
    "shocked": "a theatrical gasp, a hand to the cheek, the eyes turned to big white circles"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, swaying, the small glass flask of oil held up at chest height in both chained hands like a jewel, a theatrical smile to the right",
-   "windup": "the feet a short pace apart as the ankle chain allows, the body turned, the flask drawn back beside her right shoulder in both chained hands",
-   "attack": "the feet a short pace apart as the ankle chain allows, the flask lobbed to the right from her chained hands, bursting in a shimmering pink cloud of perfume to the right",
-   "hurt": "knocked back a short step as the ankle chain allows, the flask clutched to her chest in both chained hands, a theatrical grimace, the dress torn at the sleeves and hem, the dress stays on and whole",
-   "victory": "the feet a short pace apart as the ankle chain allows, a deep theatrical curtsy with the flask held up at shoulder height in her chained hands, a dazzling smile",
-   "serious": "the feet a short pace apart as the ankle chain allows, the flask clutched to her heart in both chained hands, a tragic furrowed scowl to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, kissing the peacock-blue ribbon at her wrist, the flask in her chained hands, the eyes rolled up dreamily",
+   "idle": "feet crossed at the ankle, swaying, the small flask cradled at her heart in both hands, the wide iron bracers chained together, gazing to the right with a dramatic sigh",
+   "windup": "feet apart, the body arched back, the small flask drawn back beside her right ear in both hands, the wide iron bracers chained together, the eyes narrowed with flair",
+   "attack": "feet apart, the front knee bent, the small flask lobbed to the right from both hands, the wide iron bracers swinging out on their short chain, the flask bursting in a shimmering pink cloud of perfume to the right",
+   "hurt": "knocked back a step, both forearms raised before her face with the wide iron bracers chained together, the flask in her fingers, a theatrical grimace, the sleeves torn, the dress torn below the knee, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, a deep theatrical curtsy, the small flask presented at her chest in both hands, the wide iron bracers chained together, a dazzling showman's smile",
+   "serious": "feet apart, knees bent, the small flask held up before her face in both hands, the wide iron bracers chained together, a tragic furrowed scowl to the right",
+   "leisure": "feet apart, the weight on one hip, kissing the peacock-blue ribbon at her wrist above the iron bracer, the flask in her fingers, the bracers chained together, the eyes rolled up dreamily",
    "rest": {
-    "pose": "kneeling with the knees together, swooning back onto her heels, the flask held in her chained hands at her heart",
+    "pose": "kneeling with the knees together, swooning back onto her heels, the flask held at her heart in both hands, the wide iron bracers chained together, the hide collar low",
     "a": "a dramatic sigh, the eyes rolled up",
     "b": "one eye peeking to the right"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "the feet a short pace apart as the ankle chain allows, pouring scented oil from one small clay jar into the glass flask held in her chained hands",
-    "a": "the clay jar tipped over the flask in her chained hands",
-    "b": "the flask stoppered and swirled in her chained hands, a dramatic sniff"
+    "pose": "feet apart, pouring scented oil from one small clay jar into the glass flask, the jar in one hand and the flask in the other, the wide iron bracers chained close together",
+    "a": "the clay jar tipped over the flask, the iron bracers together",
+    "b": "the flask stoppered and swirled, the bracers chained together, a dramatic sniff"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the small glass flask held at her chest in both chained hands as in idle",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the small glass flask at her chest in both chained hands"
+   "walkA": "step: mid-stride to the right with a sway, the front heel down, the back foot on its toes, the small flask at her chest in both hands, the wide iron bracers chained together",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small flask at her chest in both hands, the wide iron bracers chained together"
   },
   "_sheet": {
    "id": "westerner-woman/alchemy",
@@ -1498,14 +1515,23 @@
    "before": "a potion seller who was the toast of the city fairs, with a song for every bottle",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "bracers"
    ],
    "collar": {
     "material": "hide",
     "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "bracers",
+   "pieces": [
+    "bracers"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  }
 }

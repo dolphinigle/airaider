@@ -713,7 +713,7 @@
   "body": "a big bear adult build: a broad heavy chest, a solid round belly, massive arms and thick legs, huge light-tan chest and belly, light tan weathered skin",
   "face": "a Japanese face: a shaggy black mane, a thick black beard, light tan weathered skin, sly narrow eyes, a broad nose, a crooked smile, a mature face",
   "details": "a bone toggle stained ochre-yellow at his belt, kept from his old life",
-  "clothes": "a sleeveless dun hemp jacket and trousers wrapped snug with undyed cloth strips, wrapped shins, straw boots; restraints: iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "clothes": "a sleeveless dun hemp jacket and trousers wrapped snug with undyed cloth strips, wrapped shins, straw boots; restraints: wide iron bracers from wrist to mid-forearm on both arms, joined by a short heavy chain",
   "gear": "a sack of gathered herbs over one shoulder",
   "colors": [
    "dun",
@@ -725,7 +725,7 @@
   "persona": "Schemer",
   "temperament": "Schemer",
   "weight": "heavy",
-  "splash": "sidling into one sly step until the ankle chain pulls taut, the sack of herbs swung over one shoulder in his chained hands, peeking round it with a sly knowing smirk at the viewer",
+  "splash": "sidling one sly step to the side, the feet apart, the sack of herbs swung over his left shoulder in both fists, the wide iron bracers on his forearms chained close together, peeking round the sack with a sly knowing smirk at the viewer",
   "faces": {
    "neutral": "a cool, sly little smile under the thick beard",
    "happy": "a smug, satisfied grin",
@@ -733,26 +733,26 @@
    "shocked": "caught out: the eyes wide, a sweat drop in the mane"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the sack of herbs on his right shoulder in both chained hands, its top no higher than his head, the eyes sliding to the right with a sly smirk",
-   "windup": "the feet a short pace apart as the ankle chain allows, knees bent, the herb sack swung down across his body in both chained hands",
-   "attack": "the feet a short pace apart as the ankle chain allows, the herb sack swung out hard to the right in both chained hands, a burst of leaves and pollen flying out to the right",
-   "hurt": "knocked back a short step as the ankle chain allows, the sack hugged to his chest in both chained hands, a grunt through gritted teeth, the jacket torn open on his chest, the trousers torn at the knee",
-   "victory": "the feet a short pace apart as the ankle chain allows, one coin palmed from the herb sack and flashed between two fingers of his chained hands at chest height, a smug grin",
-   "serious": "the feet a short pace apart as the ankle chain allows, crouched low with the sack at his feet, both chained hands on it, a cold calculating stare to the right",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the sack at his feet against his shin, rubbing the ochre bone toggle at his belt with his chained hands, a sly hum",
+   "idle": "feet apart, rocking on his heels, the sack of herbs over his left shoulder, both fists on its neck, the wide iron bracers chained together on his forearms, a sly look to the right",
+   "windup": "feet apart, the body twisted, both forearms drawn back across his chest with the wide iron bracers chained together, the sack of herbs dropped behind his left foot, a sly smirk",
+   "attack": "feet planted apart, the front knee bent, a two-armed backhand swing to the right, the wide iron bracers clubbing out together at full reach on their short chain, the sack of herbs at his left foot",
+   "hurt": "knocked back a step, both forearms raised before his face with the wide iron bracers chained together, the sack of herbs at his foot, a wince in the thick black beard, the hemp jacket burst open on his chest, the trouser wraps torn",
+   "victory": "feet apart, the sack of herbs over his shoulder, palming one stolen coin between his fingers above the wide iron bracers chained together, a smug satisfied grin",
+   "serious": "crouched low, the feet apart, both forearms raised before his chest with the wide iron bracers chained together like a shield, the sack of herbs at his foot, a cold calculating stare to the right",
+   "leisure": "crouched on his heels, the feet apart, the sack of herbs against his shin, rubbing the ochre bone toggle at his belt with both hands, the wide iron bracers chained together, a sly hum",
    "rest": {
-    "pose": "sitting on the herb sack with one knee up, the ankle chain run through an iron ring staked by his feet, the chained wrists on his knee",
+    "pose": "sitting on the herb sack with one knee up, both forearms on the knee with the wide iron bracers chained together, one herb stalk in his mouth",
     "a": "a sly look to the right",
-    "b": "chewing one herb stalk, smirking"
+    "b": "chewing the herb stalk, smirking"
    },
    "work": {
     "trade": "Survival",
-    "pose": "the feet a short pace apart as the ankle chain allows, bent at the knees, pulling one wild root from the ground at his feet with his chained hands, the sack of herbs open by his foot",
-    "a": "both chained hands gripping the root stalk, the sack by his foot",
-    "b": "the root pulled free in his chained hands and dropped in the sack by his foot, a smirk"
+    "pose": "feet apart, bent at the knees, pulling one wild root from the ground at his feet with both hands, the wide iron bracers chained together, the sack of herbs open by his foot",
+    "a": "both hands gripping the root stalk, the iron bracers together, the sack by his foot",
+    "b": "the root pulled free and dropped in the sack by his foot, the bracers chained together, a smirk"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the sack of herbs on his right shoulder in both chained hands as in idle",
-   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the sack of herbs on his right shoulder in both chained hands"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the sack of herbs over his left shoulder in both fists, the wide iron bracers chained together",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the sack of herbs over his left shoulder in both fists, the wide iron bracers chained together"
   },
   "_sheet": {
    "id": "easterner-man/survival",
@@ -769,10 +769,19 @@
    "before": "a poacher who hunted a lord's mountain forests for twenty years and was never caught there",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "bracers"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "bracers",
+   "pieces": [
+    "bracers"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "artistry": {

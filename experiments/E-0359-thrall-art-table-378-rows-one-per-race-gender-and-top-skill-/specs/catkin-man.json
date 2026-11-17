@@ -566,7 +566,11 @@
     "iron manacles at the wrists joined by a short chain",
     "iron fetters at both ankles joined by a short chain"
    ],
-   "collar": "iron"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
   }
  },
  "crafting": {
@@ -720,10 +724,10 @@
   "height_cm": 184,
   "skill": "Survival",
   "name": "Catkin fur-trapper thrall",
-  "body": "an adult hunk furry build: broad furry shoulders, a deep furry chest with a pale buff chest, strong striped furry arms, a solid waist, strong furry legs, a thick black-ringed blunt tail",
+  "body": "an adult hunk furry build: broad furry shoulders, a deep furry chest with a pale buff chest, strong striped furry arms, a solid waist, strong furry legs, a thick black-ringed blunt tail, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "a Scottish wildcat's broad blunt head, thick grey-brown fur with dark tabby stripes, a pale buff chin and chest, cold pale-green eyes, a thin calm mouth, a notched ear, short dense fur over his crown, no head hair, a strong heavy jaw, a mature face",
   "details": "a blue jay feather knotted into the fur by one ear, kept from his old life",
-  "clothes": "a long-sleeved faded dun smock to the thigh, belted with a knotted cloth, ragged ash trousers, cloth foot wraps; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist",
+  "clothes": "his chest bare, ragged ash trousers belted with a knotted cloth, cloth foot wraps; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's harness of plain iron links crossing his bare chest in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, and iron fetters at both ankles joined by a short chain",
   "gear": "a bundle of kindling under one arm",
   "colors": [
    "dun",
@@ -735,7 +739,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "stalking sideways in a low crouch as far as the ankle chain allows, one stick of kindling twirled slowly between his claws, the bundle under his other arm, the ringed tail flicking, a calm chilling smile at the viewer",
+  "splash": "stalking sideways in a low crouch on the short ankle chain, one stick of kindling twirled between his claws, the bundle under his other arm, the iron X harness on his chest, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the pupils narrow",
    "happy": "a slow smile that never reaches the pale-green eyes",
@@ -743,26 +747,26 @@
    "shocked": "a brief start: the pale-green eyes slightly widened, the thin mouth still calm"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, swaying slowly, the bundle of kindling under his left arm, his right claws testing one link of the waist chain, a chilling smile to the right, the cat ears up",
-   "windup": "the feet a short pace apart as the ankle chain allows, one stick of kindling drawn from the bundle and raised beside his ear like a stake, the bundle under his left arm, the pupils narrow",
-   "attack": "the feet a short pace apart as the ankle chain allows, the bundle under his left arm, hurling one sharp stick of kindling to the right like a dart, the stick flying straight to full reach",
-   "hurt": "knocked back a short step as the ankle chain allows, the bundle of kindling clutched to his side, a snarl through bared fangs, the notched ears flattened, the furry muzzle wrinkled, the smock burst open on his furry chest, the trousers torn at the knees, the waist chain still on",
-   "victory": "the feet a short pace apart as the ankle chain allows, slowly snapping one stick of kindling in his claws at chest height, the bundle under his arm, a slow cold smile, the cat ears up",
-   "serious": "the feet a short pace apart as the ankle chain allows, crouched low like a stalking cat, the bundle of kindling under his arm, the claws of his free paw spread, a cold flat stare to the right, the cat ears up",
-   "leisure": "the feet a short pace apart as the ankle chain allows, stroking the blue jay feather by his ear with one claw, the bundle of kindling under his other arm, the eyes half shut, a faint smile",
+   "idle": "the feet a short pace apart on the ankle chain, swaying slowly, the kindling under his left arm, his right claws running along the iron X harness, a chilling smile to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, one stick of kindling raised beside his ear like a stake, the bundle under his left arm, the iron X harness on his chest, the pupils narrow",
+   "attack": "the feet a short pace apart as the ankle chain allows, the bundle under his left arm, the iron X harness on his chest, hurling one sharp stick of kindling to the right like a dart, flying straight to full reach",
+   "hurt": "knocked back a short step on the ankle chain, the kindling clutched to his side, a snarl, the notched ears flattened, the muzzle wrinkled, the knotted belt torn loose, the trousers torn at the knees, the iron X harness still on, the old whip scars showing",
+   "victory": "the feet a short pace apart on the ankle chain, slowly snapping one stick of kindling at chest height, the bundle under his arm, the iron X harness on his chest, a slow cold smile",
+   "serious": "the feet a short pace apart as the ankle chain allows, crouched low like a stalking cat, the bundle under his arm, the free paw's claws spread, the iron X harness on his chest, a cold flat stare to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, stroking the blue jay feather by his ear with one claw, the bundle under his other arm, the iron X harness on his chest, the eyes half shut, a faint smile",
    "rest": {
-    "pose": "sitting on the ground with one knee up and an arm over it, the fettered ankles together, the waist chain loose, the kindling bundle by his hip, the ringed tail curled, the cat ears up",
+    "pose": "sitting on the ground with one knee up and an arm over it, the fettered ankles together, the iron X harness on his chest, the kindling bundle by his hip, the ringed tail curled, the cat ears up",
     "a": "watching to the right, unblinking",
     "b": "eyes shut, a slow smile"
    },
    "work": {
     "trade": "Survival",
-    "pose": "hunter's lodge, crouched with the feet a short pace apart as the ankle chain allows, setting one cord snare loop on a wooden peg at his feet, the bundle of kindling under his arm, the cat ears up",
-    "a": "both paws spreading the cord snare loop over the wooden peg",
-    "b": "the cord snare loop pulled tight on the wooden peg, a slow cold smile"
+    "pose": "hunter's lodge, crouched with the feet a short pace apart as the ankle chain allows, setting one cord snare loop on a wooden peg at his feet, the kindling under his arm, the iron X harness on his chest",
+    "a": "both paws spreading the cord snare loop over the wooden peg, the kindling under his arm",
+    "b": "the cord snare loop pulled tight on the wooden peg, the kindling under his arm, a slow cold smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of kindling under his left arm, the waist chain hanging loose, the cat ears up",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bundle of kindling under his left arm, the waist chain hanging loose"
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of kindling under his left arm, the iron X harness on his chest, the cat ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bundle of kindling under his left arm, the iron X harness on his chest"
   },
   "_sheet": {
    "id": "catkin-man/survival",
@@ -779,14 +783,25 @@
    "before": "ran a trapline in the deep woods and was said to enjoy the snare more than the pelt",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "harness-x",
+    "fetters"
    ],
    "collar": {
-    "material": "hide",
+    "material": "iron",
     "chain": "none",
     "front": "plain"
    }
+  },
+  "_redo": {
+   "main": "harness-x",
+   "pieces": [
+    "harness-x",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": null
   }
  },
  "artistry": {
@@ -945,7 +960,7 @@
   "body": "an adult bara furry build: huge furry pecs with a dark grey chest, broad heavy shoulders, thick furry arms, a thick waist, heavy furry thighs, a long black tail greying at the tip, a thick furry chest",
   "face": "a heavy-jowled black tomcat's head, coarse black fur greying at the muzzle and brows, a dark grey chest, tired gold eyes under heavy lids, long grey-streaked black hair growing from his crown fur and tied back at the nape, a mature older face, a strong heavy jaw",
   "details": "a dark red carnelian ring on one finger, kept from his old life",
-  "clothes": "a long-sleeved faded grey wool tunic to the knee, belted with a knotted cloth, ragged trousers, bare paws; restraints: iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "clothes": "a long-sleeved faded grey wool tunic to the knee, belted with a knotted cloth, ragged trousers, bare paws; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and wide iron bracers from wrist to mid-forearm on both arms, joined by a short heavy chain",
   "gear": "a slate with the day's work tallies",
   "colors": [
    "faded grey",
@@ -957,7 +972,7 @@
   "persona": "Resigned",
   "temperament": "Resigned",
   "weight": "heavy",
-  "splash": "dragging himself into a weary step forward, the ankle chain taut, both chained hands lifting the slate beside his head to call the day's work, the black tail low, a tired, resigned half-smile at the viewer, one brow raised",
+  "splash": "trudging forward in a weary step, the heavy iron bracers dragging his forearms low, the slate lifted at chest height in both hands, the bracer chain swinging, the tail low, a tired, resigned half-smile at the viewer",
   "faces": {
    "neutral": "a quiet, tired look under heavy lids",
    "happy": "a faint, tired smile under the greying whiskers",
@@ -965,26 +980,26 @@
    "shocked": "a tired flinch, the gold eyes wide, the ears flicked back"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the shoulders slumped, swaying, the slate held at his waist in both chained hands, the long tail low, a tired look to the right, the cat ears up",
-   "windup": "the feet a short pace apart as the ankle chain allows, the slate drawn up beside his right shoulder in both chained hands, the wrist chain between them, a weary sigh, the cat ears up",
-   "attack": "the feet a short pace apart as the ankle chain allows, a weary two-handed swing of the slate out to the right in both chained hands, the slate cracking out flat at full reach, the wrist chain taut",
-   "hurt": "knocked back a short step as the ankle chain allows, the slate clutched to his chest in both chained hands, a grunt through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees",
-   "victory": "the feet a short pace apart as the ankle chain allows, the slate tipped up at chest height in both chained hands, a dry faint smile, one brow raised, the tail tip flicking, the cat ears up",
-   "serious": "the feet a short pace apart as the ankle chain allows, the slate held up before him in both chained hands, peering at the tally strokes over it, a weary frown to the right, the cat ears up",
-   "leisure": "the feet a short pace apart as the ankle chain allows, both chained hands turning the dark red carnelian ring on his finger, the slate tucked under one arm, a faint wistful smile, the cat ears up",
+   "idle": "feet apart, the shoulders slumped, swaying, the slate at his waist in both hands, the heavy iron bracers on his forearms, the bracer chain hanging, a tired look to the right, the cat ears up",
+   "windup": "feet apart, the body turned, the slate tucked in his belt, both iron-bracered forearms drawn in beside his left shoulder, the bracer chain taut, a weary sigh, the cat ears up",
+   "attack": "feet planted apart, the front knee bent, the slate tucked in his belt, the heavy iron bracers swung together out to the right like a club, the bracer chain taut, a clang at full reach",
+   "hurt": "knocked back a step, the heavy iron bracers raised together before his face, the slate in his belt, a grunt through gritted fangs, the cat ears flattened, the muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn",
+   "victory": "feet apart, the slate tipped up at chest height in both hands, the heavy iron bracers on his forearms, a dry faint smile, one brow raised, the tail tip flicking, the cat ears up",
+   "serious": "feet apart, the slate held up before him in both hands, the heavy iron bracers on his forearms, peering at the tally strokes over it, a weary frown to the right, the cat ears up",
+   "leisure": "feet apart, the slate tucked in his belt, both hands turning the dark red carnelian ring on his finger, the heavy iron bracers knocking together, a faint wistful smile, the cat ears up",
    "rest": {
-    "pose": "sitting slumped on the ground with the legs out crossed at the fettered ankles, the slate in his lap under both chained hands, the long tail curled over his feet, the cat ears up",
-    "a": "rubbing his brow with both chained hands, eyes shut",
+    "pose": "sitting slumped on the ground with the legs out crossed at the ankle, the slate in his lap, both forearms in their heavy iron bracers resting on it, the long tail curled over his feet, the cat ears up",
+    "a": "rubbing his brow with both bracered hands, eyes shut",
     "b": "a long tired sigh through the grey muzzle"
    },
    "work": {
     "trade": "Leadership",
-    "pose": "work-crew steward, the feet a short pace apart as the ankle chain allows, the slate held in both chained hands, tapping it with a claw and calling the next task to the right, the cat ears up",
-    "a": "a claw tapping the tally strokes on the slate, the mouth open in a call",
-    "b": "the slate lowered in both chained hands, a claw pointed to the right"
+    "pose": "work-crew steward, feet apart, the slate held in both hands, the heavy iron bracers on his forearms, tapping it with a claw and calling the next task to the right, the cat ears up",
+    "a": "a claw tapping the tally strokes on the slate, the bracer chain swaying, the mouth open in a call",
+    "b": "the slate lowered in both hands, the bracer chain swaying, a claw pointed to the right"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the slate held at his waist in both chained hands, the cat ears up",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the slate held at his waist in both chained hands"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the slate at his waist in both hands, the heavy iron bracers on his forearms, the cat ears up",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the slate at his waist in both hands, the heavy iron bracers on his forearms, the bracer chain swaying"
   },
   "_sheet": {
    "id": "catkin-man/leadership",
@@ -1001,10 +1016,23 @@
    "before": "ran a market town as its reeve until the town sold him to settle its debts",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "bracers"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "bracers",
+   "pieces": [
+    "bracers"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "intimidation": {
@@ -1154,10 +1182,10 @@
   "height_cm": 192,
   "skill": "Smithing",
   "name": "Catkin war-smith thrall",
-  "body": "an adult big bear furry build: a huge soft-muscled striped furry chest with a white chest and belly, heavy shoulders, massive furry arms, a big round furry belly, thick legs, a long thick striped tail",
+  "body": "an adult big bear furry build: a huge soft-muscled striped furry chest with a white chest and belly, heavy shoulders, massive furry arms, a big round furry belly, thick legs, a long thick striped tail, old pale whip scars, long healed, criss-crossing his shoulders and upper arms",
   "face": "a tiger's huge broad head, deep amber fur with black stripes, a white muzzle, chest and belly, cold pale-gold eyes, a long black mane of hair growing from his crown fur and falling down his back, a mature face, a strong heavy jaw",
   "details": "a sea-green glass bead knotted in his mane, kept from his old life",
-  "clothes": "a sleeveless scorched ash vest hanging open over his furry chest, a scorched strip of apron cloth tied at the hip, ragged dun trousers, bare paws; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a snug, form-fitting undyed linen loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare paws; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, a gladiator's harness of plain iron links crossing his bare chest in an X from both shoulders, joined at a plain iron ring on his breastbone and running round his back, iron manacles at the wrists joined by a short chain, and one iron cuff at the left ankle with a long broken chain trailing behind on the ground",
   "gear": "a pair of iron tongs",
   "colors": [
    "ash",
@@ -1169,7 +1197,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "rolling his heavy shoulders in a slow, powerful stretch as far as the ankle chain allows, the iron tongs opened wide beside his head, the claws of his free paw spread, the black mane swinging, a calm chilling smile at the viewer",
+  "splash": "rolling his shoulders against the iron X harness, the old whip scars showing, the iron tongs raised in both chained paws, the broken leash chain swinging, a long chain trailing from his left ankle, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the pale-gold eyes unblinking",
    "happy": "a slow smile that never reaches the eyes, the fangs just showing",
@@ -1177,26 +1205,26 @@
    "shocked": "a brief start: the pale-gold eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by his left foot, rolling his heavy shoulders, the iron tongs clacking slowly in his right paw, a chilling smile to the right, the cat ears up",
-   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by his heel, the iron tongs drawn back upright beside his right shoulder, the free paw's claws spread, the pupils narrow, the cat ears up",
-   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by his back heel, the iron tongs swung out to the right at full reach and snapping shut, a spray of hot sparks off their tips",
-   "hurt": "knocked back a short step as the ankle chain allows, the iron ball by his foot, the tongs clutched to his chest, a snarl through bared fangs, the round ears flattened, the furry muzzle wrinkled, the vest torn off one shoulder, the apron strip torn, the trousers torn at the knees",
-   "victory": "the feet a short pace apart as the ankle chain allows, one foot resting on the iron ball, the iron tongs clacked twice at head height, a slow smile that never reaches the eyes, the cat ears up",
-   "serious": "the feet a short pace apart as the ankle chain allows, slowly straining one leg against the iron ball until its chain is taut, the tongs held up before his chest, a cold flat stare to the right, the cat ears up",
-   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by his foot, threading the sea-green bead back into his mane with both paws, the tongs tucked in his belt, a calm half smile, the cat ears up",
+   "idle": "feet apart, rolling his heavy shoulders under the iron X harness, the iron tongs clacking slowly in both chained paws, the broken leash chain on his chest, the long chain trailing from his left ankle, a chilling smile to the right",
+   "windup": "the knees close, body twisted, the iron tongs drawn back upright beside his right shoulder in both chained paws, the iron X harness on his chest, the broken leash chain swinging, the ankle chain trailing behind",
+   "attack": "feet planted apart, the front knee bent, the iron tongs swung out to the right at full reach in both chained paws, snapping shut in a spray of sparks, the iron X harness on his chest, the ankle chain trailing",
+   "hurt": "knocked back a step, the tongs clutched to his chest in both chained paws, a snarl, the round ears flattened, the muzzle wrinkled, the iron X harness still on, the loincloth still tied and whole, the ankle chain trailing",
+   "victory": "feet apart, one foot planted on the trailing ankle chain, the iron tongs clacked twice at head height in both chained paws, the iron X harness on his chest, the broken leash chain swinging, a slow smile that never reaches the eyes",
+   "serious": "feet apart, slowly drawing the wrist chain taut between both paws, the iron tongs in one, the iron X harness on his chest, the old whip scars on his shoulders, the ankle chain trailing, a cold flat stare to the right",
+   "leisure": "feet apart, threading the sea-green bead back into his mane with both chained paws, the iron tongs tucked into the iron X harness, the broken leash chain on his chest, the ankle chain trailing, a calm half smile",
    "rest": {
-    "pose": "sitting cross-legged, the iron ball by his knee, the iron tongs across his lap, the striped tail curled round, the cat ears up",
+    "pose": "sitting on the ground with the knees drawn up together, the iron tongs across his knees under both chained paws, the iron X harness on his chest, the broken leash chain in his lap, the ankle chain trailing, the striped tail curled round",
     "a": "watching to the right, unblinking",
     "b": "a slow yawn showing every fang"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "forge, the feet a short pace apart as the ankle chain allows, the iron ball by his foot, dipping one glowing iron bar held in the iron tongs into a small bucket of water at his feet, the cat ears up",
-    "a": "one glowing iron bar held in the iron tongs over the small bucket of water",
-    "b": "the iron bar plunged into the small bucket in a burst of steam, a slow smile"
+    "pose": "forge, feet apart, one glowing iron bar held in the iron tongs in both chained paws over a small bucket of water at his feet, the iron X harness on his chest, the ankle chain trailing",
+    "a": "one glowing iron bar in the iron tongs over the small bucket of water, both chained paws steady",
+    "b": "the iron bar plunged into the small bucket in a burst of steam, the iron tongs in both chained paws, a slow smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging behind, the iron tongs held in his right paw at his side, the cat ears up",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball behind, the iron tongs held in his right paw at his side"
+   "walkA": "step: mid-stride to the right, the front heel down, the iron tongs in both chained paws at his chest, the iron X harness on his chest, the broken leash chain swinging, the long chain trailing from his left ankle",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the iron tongs in both chained paws at his chest, the iron X harness on his chest, the long chain trailing behind his left ankle"
   },
   "_sheet": {
    "id": "catkin-man/smithing",
@@ -1211,12 +1239,29 @@
    "furry": "furry",
    "archetype_family": "wild barbarian",
    "before": "forged axes for a raider chief and tested every edge himself",
-   "rags_cut": "open",
+   "rags_cut": "bare",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "harness-x",
+    "manacles-chained",
+    "trailing"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "broken",
+    "front": "ring"
+   }
+  },
+  "_redo": {
+   "main": "harness-x",
+   "pieces": [
+    "harness-x",
+    "manacles-chained",
+    "trailing"
+   ],
+   "loincloth": true,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": null
   }
  },
  "roguery": {

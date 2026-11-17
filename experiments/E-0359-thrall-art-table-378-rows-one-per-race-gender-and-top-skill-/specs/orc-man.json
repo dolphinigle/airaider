@@ -9,7 +9,7 @@
   "body": "a mature, heavyset adult build: broad, heavy dark olive-green chest and arms, a thick waist, strong legs",
   "face": "weathered dark olive-green orc skin, long grey-streaked black hair tied in a warrior's tail, a short grey-black beard, furious amber eyes under a heavy brow, two thick chipped tusks, a mature older face",
   "details": "a faded purple champion's sash tied round one bicep, kept from his old life",
-  "clothes": "an open sleeveless vest of faded dun sackcloth over his chest, knee-length grey trousers belted with a knotted cloth, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a snug, form-fitting undyed homespun loincloth worn like a jockstrap, a close pouch in front and cut high over the hips, tied at the hips with twine, nothing hanging in front, his chest bare, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a snapped length of heavy chain hanging from its front ring down his chest like a broken leash, a single gladiator's strap of thick rawhide slung diagonally across his bare chest from the left shoulder to the right hip, with a plain iron ring at the shoulder, iron manacles at the wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a wooden practice sword",
   "colors": [
    "dun",
@@ -21,7 +21,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "feet set as wide as the ankle chain allows, wrenching his body round in a furious twist, the wooden practice sword whipped back in one fist like a real blade, the free fist clenched, tusks bared in a glare at the viewer",
+  "splash": "wrenching round in a furious twist, feet close on the short ankle chain, the practice sword whipped back in both manacled fists, the diagonal rawhide strap on his chest, the broken leash chain swinging, a tusked glare at the viewer",
   "faces": {
    "neutral": "a sullen glare under the heavy brow, the tusks set",
    "happy": "a mocking sneer off one chipped tusk, never friendly",
@@ -29,26 +29,26 @@
    "shocked": "startled outrage: the amber eyes wide, the brows slammed down, the grey-black beard bristling round the tusks"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by his left foot, rolling his heavy shoulders, the wooden practice sword upright in his right fist, the tusks bared in a glare to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by his left foot, body coiled, the wooden practice sword drawn up upright beside his right shoulder in both fists, teeth gritted behind the tusks",
-   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by his heel, a furious two-handed arena slash, the wooden practice sword swept level out to the right at full reach, the tusks bared, ending inside the box",
-   "hurt": "hit from the right, rocked back as the ankle chain allows, the iron ball by his foot, the practice sword raised to guard, a snarl through gritted tusks, the vest burst open on his chest, the trousers torn at the knees",
-   "victory": "stamping his fettered foot so the ankle chain rattles, the iron ball by his heel, the wooden practice sword jabbed up at head height, roaring a champion's mocking challenge through his tusks",
-   "serious": "feet a short pace apart as the ankle chain allows, the iron ball by his foot, the wooden practice sword planted point-down with both fists on the pommel, leaning in, a furious tusked snarl to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by his foot, the practice sword tucked under one arm, rubbing the faded purple sash on his bicep with his thumb, a grim proud smile round the tusks",
+   "idle": "feet a short pace apart on the short ankle chain, rolling his heavy shoulders under the diagonal rawhide strap, the wooden practice sword upright in his manacled right fist, the broken leash chain swinging, a tusked glare to the right",
+   "windup": "the feet close together on the short ankle chain, the knees close, body coiled, the practice sword drawn up upright beside his right shoulder in both manacled fists, the rawhide strap taut, the broken leash chain swinging, teeth gritted",
+   "attack": "feet close on the short ankle chain, the front knee bent, a furious two-handed slash, the practice sword swept level out to the right at full reach, the wrist chain taut, the diagonal strap on, the broken leash chain flying",
+   "hurt": "rocked back a short step on the ankle chain, the practice sword raised in both manacled fists, a snarl through the tusks in his grey-black beard, the rawhide strap and broken leash chain still on, the loincloth still tied and whole",
+   "victory": "stamping one fettered foot so the short ankle chain rattles, the practice sword jabbed up at head height in both manacled fists, the diagonal rawhide strap on, the broken leash chain swinging, a mocking tusked roar",
+   "serious": "feet close on the short ankle chain, the practice sword planted point-down with both manacled fists on the pommel, leaning in, the diagonal rawhide strap tight, the broken leash chain hanging, a tusked snarl to the right",
+   "leisure": "feet close on the short ankle chain, the practice sword under one arm, both manacled hands rubbing the faded purple sash on his bicep, the rawhide strap on, the broken leash chain hanging, a grim proud smile",
    "rest": {
-    "pose": "sitting on the ground, back hunched, one knee up with a forearm over it, the iron ball by his foot, the wooden practice sword leaning upright against his shoulder, the tusks set",
-    "a": "rubbing his fettered ankle, glaring to the right, the iron ball by his foot",
-    "b": "eyes shut, a long angry breath through the tusks, the iron ball by his foot"
+    "pose": "sitting on the ground with the knees drawn up together, both manacled wrists over them, the practice sword leaning upright against his shoulder, the short ankle chain between his feet, the diagonal rawhide strap on",
+    "a": "glaring to the right, the broken leash chain hanging",
+    "b": "eyes shut, a long angry breath through the tusks"
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "training-pit drill, feet a short pace apart as the ankle chain allows, the iron ball by his foot, slapping the wooden practice sword on his palm and barking orders to the right through his tusks",
-    "a": "the wooden practice sword raised upright at his chest, mouth open in a tusked bark, the iron ball by his foot",
-    "b": "the wooden practice sword slapped down flat onto his open palm, a hard glare, the iron ball by his foot"
+    "pose": "training-pit drill, feet a short pace apart on the short ankle chain, slapping the practice sword on his chained palm and barking orders to the right, the diagonal rawhide strap on",
+    "a": "the practice sword raised upright at his chest in both manacled fists, a tusked bark",
+    "b": "the practice sword slapped down flat onto his chained left palm, the broken leash chain swinging, a hard glare"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the iron ball dragging behind, the wooden practice sword upright in his right fist, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the wooden practice sword upright in his right fist, the tusks showing"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the practice sword upright in his manacled right fist, the diagonal rawhide strap on, the broken leash chain swaying",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the practice sword upright in his manacled right fist, the diagonal rawhide strap on, the broken leash chain swaying"
   },
   "_sheet": {
    "id": "orc-man/melee",
@@ -63,16 +63,29 @@
    "furry": "none",
    "archetype_family": "hot-blooded hero",
    "before": "fought as a free arena champion for six seasons, until his clan was sold out from under him",
-   "rags_cut": "open",
+   "rags_cut": "bare",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "harness-diag",
+    "manacles-chained",
+    "fetters"
    ],
    "collar": {
-    "material": "hide",
-    "chain": "none",
-    "front": "plain"
+    "material": "iron",
+    "chain": "broken",
+    "front": "ring"
    }
+  },
+  "_redo": {
+   "main": "harness-diag",
+   "pieces": [
+    "harness-diag",
+    "manacles-chained",
+    "fetters"
+   ],
+   "loincloth": true,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "ranged": {
@@ -229,7 +242,7 @@
   "body": "a lean, broad hunk build: a broad chest, a tight waist, strong arms, deep pine-green chest and arms",
   "face": "deep pine-green orc skin, a shaved scalp painted with faded white lines, a long black braided beard, pale unblinking grey eyes, two long tusks, a mature face",
   "details": "a hammered copper ring through one ear, kept from his old life",
-  "clothes": "a faded dun cloth wrapped snug round his chest and belted tight, snug grey breeches, bare feet; restraints: iron fetters at both ankles joined by a short chain, and a heavy iron chain round his waist like a belt",
+  "clothes": "his chest bare, snug grey breeches belted tight with a cloth sash, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, a gladiator's shoulder harness of plain iron links over both shoulders like a short open mantle across his bare chest, its straps running down to plain iron bands round both upper arms, joined at a plain iron ring on his breastbone, rough hide cuffs at the wrists tied together with cord, and iron fetters at both ankles joined by a short chain",
   "gear": "a carved spirit charm of bone",
   "colors": [
    "dun",
@@ -241,7 +254,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "leaning in sideways with a slow step as the ankle chain allows, the heavy waist chain pulled taut in one fist, the bone charm swinging slowly from its cord in the other hand, a calm chilling smile between the long tusks",
+  "splash": "leaning in sideways on a slow step, feet close on the short ankle chain, the bone charm swinging from his cord-tied hands, the iron shoulder harness down to the arm bands, the hide collar low, a chilling tusked smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, unblinking stare, the long tusks still",
    "happy": "a slow smile that never reaches the pale eyes",
@@ -249,26 +262,26 @@
    "shocked": "a brief start: the pale eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, swaying slowly, the carved bone charm swinging from its cord in his right hand, the left hand testing the waist chain, a chilling tusked smile to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the carved bone charm held up before his face in his right hand, pale bone-white mist curling from it round his tusks, eyes fixed",
-   "attack": "feet a short pace apart as the ankle chain allows, the carved bone charm flung out to the right on its cord, pale bone-white mist pouring from it and ending in a cold burst inside the box, the tusks bared",
-   "hurt": "hit from the right, swaying back as far as the ankle chain allows, both hands clutching the bone charm to his chest, a hiss through gritted tusks, the chest wrap burst open, the breeches torn at the knees",
-   "victory": "feet a short pace apart as the ankle chain allows, slowly running the heavy waist chain through his fingers, the bone charm hung from his other hand, a slow smile between the tusks that never reaches the eyes",
-   "serious": "feet a short pace apart as the ankle chain allows, head lowered, the carved bone charm held out at arm's length to the right at chest height, a cold flat stare over it, the tusks bared",
-   "leisure": "squatting low on his heels, the ankle chain slack, casting three small knucklebones from his palm onto the ground before him and reading them, the bone charm on its cord round his wrist, the tusks showing",
+   "idle": "feet close on the short ankle chain, swaying slowly, the bone charm swinging from its cord in both cord-tied hands, the iron shoulder harness down to the arm bands, the hide collar low, a chilling tusked smile to the right",
+   "windup": "feet a short pace apart on the short ankle chain, the bone charm held up before his face in both cord-tied hands, pale mist curling round the iron shoulder harness and his tusks, the hide collar low, the eyes fixed",
+   "attack": "feet close on the short ankle chain, both cord-tied hands flinging the bone charm out to the right on its cord, pale mist pouring from it in a cold burst at full reach, the hide collar low, the iron shoulder harness on",
+   "hurt": "swaying back a short step on the ankle chain, both cord-tied hands clutching the bone charm to his chest, a hiss through the tusks in his braided beard, the iron harness and hide collar still on, the sash torn loose, the breeches torn at the knees",
+   "victory": "feet a short pace apart on the short ankle chain, slowly rolling the bone charm between his cord-tied hands, the iron shoulder harness on, the hide collar low, a slow smile between the tusks that never reaches the eyes",
+   "serious": "feet close on the short ankle chain, head lowered, the bone charm held out at chest height in both cord-tied hands, the iron shoulder harness on, the hide collar low, a cold flat stare to the right",
+   "leisure": "squatting low on his heels, the ankle chain slack, casting three small knucklebones from his cord-tied hands onto the ground, the bone charm on its cord round his wrist, the iron shoulder harness on, the hide collar low, the tusks showing",
    "rest": {
-    "pose": "kneeling and sitting back on his heels, the ankle chain under him, the carved bone charm held in both hands on his thighs, the tusks showing",
+    "pose": "kneeling and sitting back on his heels, the short ankle chain under him, the bone charm held in both cord-tied hands on his thighs, the iron shoulder harness on, the tusks showing, the hide collar low",
     "a": "eyes closed, lips moving in a murmur",
     "b": "pale eyes opened to the right, a slow smile"
    },
    "work": {
     "trade": "Lore",
-    "pose": "feet a short pace apart as the ankle chain allows, curating the carved bone spirit charm as a relic, rubbing it clean with a scrap of cloth, the tusks showing",
-    "a": "the bone charm rubbed with the cloth scrap at his chest",
-    "b": "the bone charm held up at eye height and turned to the light, the cloth scrap in his other hand, a slow smile"
+    "pose": "feet a short pace apart on the short ankle chain, curating the carved bone charm as a relic, rubbing it clean with a cloth scrap in both cord-tied hands, the iron shoulder harness on, the hide collar low",
+    "a": "the bone charm rubbed with the cloth scrap at his chest, both cord-tied hands together",
+    "b": "the bone charm held up at eye height in both cord-tied hands and turned to the light, a slow smile"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the bone charm swinging from its cord in his right hand, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bone charm swinging from its cord in his right hand, the tusks showing"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the bone charm swinging from its cord in both cord-tied hands, the iron shoulder harness on, the hide collar low, the tusks showing",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the bone charm in both cord-tied hands, the iron shoulder harness on, the hide collar low, the tusks showing"
   },
   "_sheet": {
    "id": "orc-man/spirit",
@@ -285,10 +298,27 @@
    "before": "read bones for a raiding warband and named who would fall in each raid",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy chain wound once round the waist"
+    "harness-shoulder",
+    "hide-cuffs-tied",
+    "fetters"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  },
+  "_redo": {
+   "main": "harness-shoulder",
+   "pieces": [
+    "harness-shoulder",
+    "hide-cuffs-tied",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "nature": {
@@ -725,8 +755,8 @@
   "body": "a heavy musclegut build: a broad chest, thick khaki-green arms and a round belly, sturdy legs",
   "face": "weathered khaki-green orc skin, short grey-streaked hair, a grizzled grey beard, tired squinting brown eyes, two yellowed tusks, deep lines, a mature older face",
   "details": "a faded blue knitted cap, kept from his old life",
-  "clothes": "a long-sleeved knee-length tunic of faded grey wool belted with a cloth strip, rough foot wraps; restraints: heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
-  "gear": "a bundle of firewood against one hip",
+  "clothes": "a long-sleeved knee-length tunic of faded grey wool belted with a cloth strip, rough foot wraps; restraints: a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on his shoulders, locked round his neck through a wide hole with clear space at his throat and round both wrists through two smaller holes either side of his head, and iron fetters at both ankles joined by a short chain, and an iron ball on a chain at his right ankle",
+  "gear": "a bundle of firewood roped on his back",
   "colors": [
    "grey wool",
    "foot-wrap tan",
@@ -737,7 +767,7 @@
   "persona": "Resigned",
   "temperament": "Resigned",
   "weight": "heavy",
-  "splash": "hunched mid-step to the side as far as the ankle chain allows, both chained hands hitching the bundle of firewood up onto his hip, the wrist chain swinging, a tired resigned half-smile at the viewer round the yellowed tusks",
+  "splash": "hunched mid-step to the side on the short ankle chain, the neck-and-wrist stock level on his shoulders, the hands limp beside his head, the firewood roped on his back, the iron ball by his foot, a tired half-smile at the viewer",
   "faces": {
    "neutral": "a quiet, tired look under the knitted cap",
    "happy": "a faint, tired smile in the grizzled beard",
@@ -745,26 +775,26 @@
    "shocked": "a tired flinch: the squinting eyes jolted wide, the grizzled beard bristling"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, shifting his weight, both chained hands hitching the bundle of firewood up against his left hip, a tired look over the yellowed tusks to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, body turned, the firewood bundle at his feet, one stick raised upright beside his right shoulder in both chained hands, the tusks set",
-   "attack": "feet a short pace apart as the ankle chain allows, the firewood bundle at his feet, both chained hands hurling one firewood stick end over end to the right, ending inside the box, the wrist chain taut, the tusks set",
-   "hurt": "hit from the right, rocked back a short step as the ankle chain allows, both chained hands hugging the firewood bundle to his belly, a weary grunt through the yellowed tusks, the wool tunic burst open at the chest, the sleeves torn",
-   "victory": "feet a short pace apart as the ankle chain allows, rolling his stiff neck, both chained hands on the firewood bundle at his hip, a faint tired smile round the tusks",
-   "serious": "feet a short pace apart as the ankle chain allows, one firewood stick held upright before him in both chained hands like a club, the bundle at his feet, a weary frown over the tusks to the right",
-   "leisure": "squatting on his heels as the ankle chain allows, the firewood bundle against his hip, both chained hands tugging the faded blue knitted cap down over his ears, eyes closed in comfort, the tusks showing",
+   "idle": "feet a short pace apart on the short ankle chain, shifting his weight under the neck-and-wrist stock, the hands beside his head, the firewood on his back, the iron ball by his right foot, a tired look to the right",
+   "windup": "feet a short pace apart on the short ankle chain, body turned left, the shoulders and the neck-and-wrist stock drawn back, the hands beside his head, the firewood on his back, the iron ball by his right foot",
+   "attack": "feet close on the short ankle chain, the front knee bent, a weary shoulder ram to the right, the end of the neck-and-wrist stock thumping out at full reach, the firewood on his back, the iron ball by his foot",
+   "hurt": "rocked back a short step on the ankle chain, the neck-and-wrist stock tipped, the hands beside his head, the iron ball by his foot, a weary grunt in his grizzled beard round the tusks, the wool tunic burst open",
+   "victory": "feet a short pace apart on the short ankle chain, rolling his stiff neck in the neck-and-wrist stock, the hands beside his head, the firewood on his back, the iron ball by his right foot, a faint tired smile",
+   "serious": "feet a short pace apart on the short ankle chain, head lowered behind the neck-and-wrist stock, the hands gripping the plank, the firewood on his back, the iron ball by his right foot, a weary frown to the right",
+   "leisure": "feet a short pace apart on the short ankle chain, the neck-and-wrist stock level, the right hand beside his head tugging the faded blue knitted cap over his ear, the iron ball by his right foot, eyes closed",
    "rest": {
-    "pose": "sitting on the firewood bundle with his fettered feet together, both chained wrists resting on his knees, the yellowed tusks showing",
-    "a": "head bowed, a long tired breath",
+    "pose": "sitting on the ground with his fettered feet together, the neck-and-wrist stock level on his shoulders, the hands resting beside his head, the firewood bundle behind him, the iron ball by his right foot",
+    "a": "the head bowed onto the plank, a long tired breath",
     "b": "glancing up to the right, a faint tired smile"
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee as the ankle chain allows, a small fox pelt over his thigh, both chained hands scraping it with a flat stick from the firewood bundle, the tusks set",
-    "a": "the flat stick pressed to the fox pelt at the top of his thigh, the firewood bundle at his side",
-    "b": "the flat stick drawn down the fox pelt to his knee, the firewood bundle at his side"
+    "pose": "feet a short pace apart on the short ankle chain, the neck-and-wrist stock level, the firewood on his back, a small fox pelt draped over the plank, scraping it with a flat stick in his right hand, the iron ball by his right foot",
+    "a": "the flat stick pressed to the fox pelt at the end of the stock, the iron ball by his foot",
+    "b": "the flat stick drawn along the fox pelt on the stock, a tired sigh, the iron ball by his foot"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, both chained hands holding the bundle of firewood against his left hip, the tusks showing",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, both chained hands holding the bundle of firewood against his left hip, the tusks showing"
+   "walkA": "step: a short step to the right on the short ankle chain, the front heel down, the neck-and-wrist stock level, the hands beside his head, the firewood on his back, the iron ball dragging behind",
+   "walkB": "passing: walking to the right, the feet close together on the short ankle chain, the near knee lifted a little, the neck-and-wrist stock level, the firewood on his back, the iron ball dragging behind"
   },
   "_sheet": {
    "id": "orc-man/survival",
@@ -781,10 +811,21 @@
    "before": "trapped furs on the cold frontier and sold them to the men who later sold him",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "pillory",
+    "fetters-ball"
    ],
    "collar": "none"
+  },
+  "_redo": {
+   "main": "pillory",
+   "pieces": [
+    "pillory",
+    "fetters-ball"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "artistry": {

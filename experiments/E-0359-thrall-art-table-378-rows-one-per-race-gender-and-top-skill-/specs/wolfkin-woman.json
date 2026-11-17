@@ -364,8 +364,8 @@
   "body": "an adult curvy, strong build: strong shoulders, powerful arms, a full bust, wide hips, thick strong thighs, a bushy russet wolf tail, ruddy sun-browned skin on her bare arms and legs, human skin with no fur",
   "face": "a human face with no fur, a thick dark-auburn braid, ruddy sun-browned skin, smouldering brown eyes under heavy brows, a broad nose, a hard set mouth, russet wolf ears, a mature face, high cheekbones, a firm jaw",
   "details": "a faded blue barge pennant tied round one forearm, kept from her old life",
-  "clothes": "a long faded dun tunic dress with the long sleeves pushed up, belted with a knotted cloth, the hem frayed at the shin, bare feet; restraints: iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
-  "gear": "a sack of river stones on one shoulder",
+  "clothes": "a long faded dun tunic dress with the long sleeves pushed up, belted with a knotted cloth, the hem frayed at the shin, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above her chest, and iron fetters at both ankles joined by a short chain",
+  "gear": "a sack of river stones hugged to her chest",
   "colors": [
    "dun",
    "ash",
@@ -376,7 +376,7 @@
   "persona": "Resentful",
   "temperament": "Resentful",
   "weight": "heavy",
-  "splash": "swinging the sack of river stones down off her shoulder in a furious two-handed heave, the chain between her manacles snapped taut and the ankle chain stretched, the russet tail lashing, a seething, resentful scowl at the viewer",
+  "splash": "swinging the sack of stones round from her hip in a furious heave, the chained hands low, the collar chain snapped taut, the feet a short pace apart on the ankle chain, the tail lashing, a resentful scowl at the viewer",
   "faces": {
    "neutral": "a sullen, resentful glower under heavy brows",
    "happy": "a grudging, crooked half-smile",
@@ -384,26 +384,26 @@
    "shocked": "the brown eyes wide under lowered brows, the mouth open, the russet ears pinned back"
   },
   "sheet": {
-   "idle": "the feet a short pace apart as the ankle chain allows, the sack of stones stood on end against her shoulder in both chained hands, its top below her head, a sullen glower to the right, the wolf ears up",
-   "windup": "the feet a short pace apart as the ankle chain allows, the sack swung across her body to her left hip in both chained hands, teeth gritted, the wolf ears up",
-   "attack": "the feet a short pace apart as the ankle chain allows, a two-handed swing of the sack of stones to the right in both chained hands, the sack slamming out to full reach and spilling stones",
-   "hurt": "knocked back a short step as the ankle chain allows, the sack hugged to her chest in both chained hands, a snarl through gritted teeth, the wolf ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
-   "victory": "the feet a short pace apart as the ankle chain allows, the sack dropped with a thud, both chained fists on her hips, a grudging crooked half-smile, the wolf ears up",
-   "serious": "the feet a short pace apart as the ankle chain allows, straining the wrist chain taut before her chest, the sack at her feet, a furious glare to the right, the wolf ears up",
-   "leisure": "the feet a short pace apart as the ankle chain allows, both chained hands knotting the faded blue pennant tighter on her forearm, the sack at her feet, a sour look, the wolf ears up",
+   "idle": "the feet a short pace apart on the ankle chain, the sack of stones hugged to her chest in both chained hands, the collar chain taut, a sullen glower to the right, the wolf ears up",
+   "windup": "the feet a short pace apart on the ankle chain, the sack swung across her body to her left hip in both chained hands, the collar chain taut, teeth gritted, the wolf ears up",
+   "attack": "the feet a short pace apart on the ankle chain, a two-handed swing of the sack of stones out to the right at chest height in both chained hands, the collar chain taut, stones spilling at full reach",
+   "hurt": "knocked back a short step on the ankle chain, the sack hugged in both chained hands, the collar chain taut, a snarl, the wolf ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "the feet a short pace apart on the ankle chain, the sack dropped at her feet with a thud, both chained fists on her hips, the collar chain taut, a grudging crooked half-smile, the wolf ears up",
+   "serious": "the feet a short pace apart on the ankle chain, straining both chained fists down against the collar chain, the sack at her feet, a furious glare to the right, the wolf ears up",
+   "leisure": "the feet a short pace apart on the ankle chain, both chained hands knotting the faded blue pennant tighter on her forearm, the collar chain slack, the sack at her feet, a sour look, the wolf ears up",
    "rest": {
-    "pose": "sitting on the sack of stones, the fettered ankles together, the chained hands between her knees, the tunic dress over her legs, the russet tail lashing, the wolf ears up",
+    "pose": "sitting on the sack of stones, the fettered ankles together, the chained hands between her knees, the collar chain slack, the tunic dress over her legs, the russet tail lashing, the wolf ears up",
     "a": "glaring to the right",
     "b": "a sour huff, eyes shut"
    },
    "work": {
     "trade": "Athletics",
-    "pose": "work yard, the feet a short pace apart as the ankle chain allows, shovelling sand from one small heap with a short spade in both chained hands, the sack of stones at her feet, the wolf ears up",
-    "a": "the short spade driven into the small sand heap",
-    "b": "the short spade lifted from the small sand heap, sand flung to the right, a scowl"
+    "pose": "work yard, the feet a short pace apart on the ankle chain, shovelling sand from one small heap with a short spade in both chained hands, the collar chain taut, the sack of stones at her feet",
+    "a": "the short spade driven into the small sand heap in both chained hands, the collar chain taut",
+    "b": "the short spade lifted from the small sand heap at chest height in both chained hands, sand flung to the right, a scowl"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the sack of stones on end against her shoulder in both chained hands, the wolf ears up",
-   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the sack of stones on end against her shoulder in both chained hands"
+   "walkA": "step: a short step to the right on the ankle chain, the front heel down, the sack of stones at her chest in both chained hands, the collar chain taut, the wolf ears up",
+   "walkB": "passing: walking to the right, the feet close together on the ankle chain, the near knee lifted a little, the sack of stones at her chest in both chained hands, the collar chain swaying"
   },
   "_sheet": {
    "id": "wolfkin-woman/athletics",
@@ -420,10 +420,25 @@
    "before": "pulled an oar on the river barges for ten years and hated every captain she rowed for",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "collar-to-wrists",
+    "fetters"
    ],
-   "collar": "none"
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  },
+  "_redo": {
+   "main": "collar-to-wrists",
+   "pieces": [
+    "collar-to-wrists",
+    "fetters"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "mining": {

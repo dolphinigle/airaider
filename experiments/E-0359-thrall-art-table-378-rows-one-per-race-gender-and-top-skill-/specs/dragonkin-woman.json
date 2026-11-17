@@ -75,11 +75,11 @@
   "height_cm": 172,
   "skill": "Ranged",
   "name": "Dragonkin sky-archer thrall",
-  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, strong legs, a long red-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, strong legs, a long red-scaled dragon tail, smooth human skin, a grown woman's figure, old pale whip scars, long healed, criss-crossing her shoulders and upper arms",
   "face": "a human face, long cherry-red hair in one high braided tail, fair skin, fierce green eyes with slit pupils, sharp drawn brows, high cheekbones, a stubborn mouth, short swept-back black horns, a mature face",
   "details": "a faded blue watchtower pennant tied round one horn, kept from her old life",
-  "clothes": "a short wrap top of faded dun cloth knotted at the front, short ragged sackcloth shorts, her midriff and legs bare, bare feet; restraints: a broad hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
-  "gear": "a bundle of arrow shafts to fletch",
+  "clothes": "a short wrap top of faded dun cloth knotted at the front, short ragged sackcloth shorts, her midriff and legs bare, bare feet; restraints: a heavy wooden neck-and-wrist stock: one thick plank of plain dark wood in two hinged halves resting on her shoulders, locked round her neck through a wide hole with clear space at her throat and round both wrists through two smaller holes either side of her head",
+  "gear": "a bundle of arrow shafts to fletch, strapped across her back",
   "colors": [
    "dun",
    "sackcloth",
@@ -90,7 +90,7 @@
   "persona": "Defiant",
   "temperament": "Defiant",
   "weight": "heavy",
-  "splash": "wrenching one arrow shaft in half between both chained fists, the wrist chain snapping taut, the broken collar links swinging, the fettered feet a short pace apart, the fangs bared in an angry, defiant glare at the viewer",
+  "splash": "feet planted apart, heaving her shoulders against the neck-and-wrist stock, the plank a hand wider than her shoulders, both locked hands fisted beside her head, the arrow shafts on her back, the old whip scars showing, an angry glare at the viewer",
   "faces": {
    "neutral": "a sullen, angry glare, the slit pupils narrow",
    "happy": "a mocking, defiant sneer, the fangs showing, never a friendly smile",
@@ -98,26 +98,26 @@
    "shocked": "startled outrage, the eyes wide and the brows furious"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the bundle of arrow shafts under her left arm, both chained fists clenched before her, the tail lashing, glaring to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, one arrow shaft drawn back beside her ear in both chained hands like a javelin, the tail braced",
-   "attack": "feet a short pace apart as the ankle chain allows, a hard javelin throw of one arrow shaft to the right, both chained hands snapping forward, the shaft flying straight out at full reach",
-   "hurt": "knocked back a short step, both chained hands raised before her face, a snarl, the horns and tail held, the wrap top frayed at its knot, the shorts frayed at the hems, the wrap top and the shorts stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, both chained fists shaken at the sky at head height, the broken collar links rattling, a mocking defiant sneer",
-   "serious": "feet a short pace apart as the ankle chain allows, straining the wrist chain taut across the bundle of shafts at her chest, a furious snarl to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, retying the blue pennant on her horn with both chained hands, the shafts under her arm, a sullen glare",
+   "idle": "feet apart, the neck-and-wrist stock level on her shoulders, both hands locked beside her head and clenched into fists, the arrow shafts strapped on her back, glaring to the right, the tail lashing",
+   "windup": "feet apart, the body twisted left, the neck-and-wrist stock tipped back on her shoulders, both locked hands fisted beside her head, the arrow shafts on her back, the tail braced, fangs bared",
+   "attack": "feet apart, the front knee bent, a furious shoulder ram to the right, the neck-and-wrist stock driven ahead of her like a battering plank, both locked hands fisted beside her head, splinters flying at full reach",
+   "hurt": "knocked back a step, the neck-and-wrist stock tipped on her shoulders, both locked hands splayed, a snarl, the horns and tail held, the wrap top and shorts frayed at the hems, the wrap top and the shorts stay on and whole",
+   "victory": "feet apart, both locked hands shaken in fists beside her head, rattling the neck-and-wrist stock on her shoulders, the arrow shafts on her back, a mocking defiant sneer, the tail up",
+   "serious": "feet apart, straining her shoulders up against the neck-and-wrist stock till the plank creaks, both locked hands fisted beside her head, the old whip scars on her shoulders, a furious snarl to the right",
+   "leisure": "feet apart, the neck-and-wrist stock level on her shoulders, the head tipped to rub the blue pennant on her horn against her locked right hand, the arrow shafts on her back, a sullen glare",
    "rest": {
-    "pose": "sitting on the ground with her legs stretched out and the fettered ankles crossed, the bundle of shafts across her lap, both chained hands on it",
+    "pose": "sitting on the ground with the legs stretched out and crossed at the ankle, the neck-and-wrist stock level on her shoulders, both locked hands limp beside her head, the arrow shafts on her back",
     "a": "glaring to the right, the jaw clenched",
     "b": "the eyes shut, a sullen huff"
    },
    "work": {
     "trade": "Crafting",
-    "pose": "feet a short pace apart as the ankle chain allows, whittling one arrow shaft straight with a small knife in both chained hands",
-    "a": "the small knife drawing a curl down the arrow shaft in both chained hands",
-    "b": "the arrow shaft held up to one eye in both chained hands, a scowl"
+    "pose": "fletching, feet apart, the neck-and-wrist stock level on her shoulders, one arrow shaft held upright in her locked right hand beside her head, binding a grey feather to it, the thread in her teeth",
+    "a": "the arrow shaft upright in her locked right hand, the grey feather held to it, the thread pulled in her teeth",
+    "b": "the fletched arrow shaft turned in her locked right hand, the thread bitten off, a scowl"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of arrow shafts under her left arm, both chained hands before her as in idle",
-   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the bundle of arrow shafts under her left arm, both chained hands before her"
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the neck-and-wrist stock level on her shoulders, both hands locked beside her head, the arrow shafts on her back, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the neck-and-wrist stock level on her shoulders, both hands locked beside her head, the arrow shafts on her back"
   },
   "_sheet": {
    "id": "dragonkin-woman/ranged",
@@ -134,14 +134,19 @@
    "before": "shot for a mountain hold from its watchtowers and swore at the captain who surrendered it",
    "rags_cut": "bare",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "iron manacles at the wrists joined by a short chain"
+    "pillory"
    ],
-   "collar": {
-    "material": "iron",
-    "chain": "broken",
-    "front": "plain"
-   }
+   "collar": "none"
+  },
+  "_redo": {
+   "main": "pillory",
+   "pieces": [
+    "pillory"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": true,
+   "moved_up": null
   }
  },
  "magic": {
@@ -154,7 +159,7 @@
   "body": "an athletic adult build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long black-scaled dragon tail, smooth human skin, a grown woman's figure",
   "face": "a human face, long straight jet-black hair with an ember-orange underlayer, very pale skin, cold orange eyes with slit pupils, a thin calm smile, long black horns curving back, a mature face",
   "details": "a gold ring on one finger, kept from her old life",
-  "clothes": "a faded charcoal-grey linen shirt wrapped snug with long sleeves, belted tight with a knotted cloth, snug ragged breeches, bare feet; restraints: a thick riveted iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a faded charcoal-grey linen shirt wrapped snug with long sleeves, belted tight with a knotted cloth, snug ragged breeches, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above her chest, and a hobble rope tied between her ankles, a short pace long",
   "gear": "a flask of glowing reagent",
   "colors": [
    "charcoal grey",
@@ -166,7 +171,7 @@
   "persona": "Menacing",
   "temperament": "Menacing",
   "weight": "heavy",
-  "splash": "drawing a slow ribbon of ember-orange flame out of the glowing flask with one fingertip, the body turned in a slow twist, the black tail curling, the broken collar links swinging, a calm, chilling smile at the viewer",
+  "splash": "turning in a slow twist on the hobble rope, drawing a ribbon of ember-orange flame from the glowing flask at her chest with one fingertip, the collar chain taut to her chained wrists, the tail curling, a calm chilling smile at the viewer",
   "faces": {
    "neutral": "a calm, cold, watchful face, the slit pupils narrow",
    "happy": "a slow smile that never reaches the eyes",
@@ -174,26 +179,26 @@
    "shocked": "a brief start: the orange eyes slightly widened, the mouth still calm"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the glowing flask held up beside her face, swirling it slowly, a calm smile to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, the flask drawn in to her chest, flame gathering at her lips, the eyes narrowed",
-   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, a slow breath of ember-orange fire blown across the open flask, a stream of flame rolling out to the right",
-   "hurt": "knocked back a short step, the iron ball by her heel, the flask held away from her chest, the eyes narrowed, the horns and tail held, the shirt torn at the long sleeves, the shirt and the breeches stay on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, sipping from the glowing flask, a thin calm smile, smoke curling from her lips",
-   "serious": "feet a short pace apart as the ankle chain allows, one bare foot resting on the iron ball, the flask held before her, flame curling round her fingers, a cold flat stare to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, one fingertip lit like a candle and watched as it burns, the flask in her other hand",
+   "idle": "the feet a short pace apart on the hobble rope, the glowing flask swirled slowly at her chest in both chained hands, the collar chain taut, a calm smile to the right, the tail curling",
+   "windup": "the feet a short pace apart on the hobble rope, the flask drawn in to her chest in both chained hands, the collar chain taut, flame gathering at her lips, the eyes narrowed",
+   "attack": "the feet a short pace apart on the hobble rope, the open flask at her chest in both chained hands, the collar chain taut, a slow breath of ember-orange fire rolling out over it in a long stream to the right",
+   "hurt": "knocked back a short step on the hobble rope, the flask held away in both chained hands, the collar chain taut, the eyes narrowed, the horns and tail held, the long sleeves torn, the shirt and the breeches stay on and whole",
+   "victory": "the feet a short pace apart on the hobble rope, the head bowed to sip from the glowing flask at her chest in both chained hands, the collar chain slack, a thin calm smile, smoke curling from her lips",
+   "serious": "the feet a short pace apart on the hobble rope, the flask held before her chest in both chained hands, flame curling slowly round the wrist chain, the collar chain taut, a cold flat stare to the right",
+   "leisure": "the feet a short pace apart on the hobble rope, one fingertip lit like a candle and watched as it burns, the flask in her other chained hand at her chest, the collar chain slack, a faint smile",
    "rest": {
-    "pose": "sitting on the iron ball with her legs crossed at the ankle, the flask in her lap in both hands, the black tail curled round her feet",
+    "pose": "sitting with her legs crossed at the ankle and the hobble rope between them, the flask in her lap in both chained hands, the collar chain slack, the black tail curled round her feet",
     "a": "the eyes closed, perfectly still",
     "b": "the eyes opening slowly to the right, a faint smile"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, heating the flask of glowing reagent over a small flame on her palm",
-    "a": "the flask held over a small flame on her palm, the iron ball by her heel",
-    "b": "the reagent in the flask glowing bright, the flame snuffed, the iron ball by her heel"
+    "pose": "the feet a short pace apart on the hobble rope, heating the flask of glowing reagent over a small flame on her chained palm at chest height, the collar chain taut",
+    "a": "the flask held over a small flame on her chained palm at her chest, the collar chain taut",
+    "b": "the reagent in the flask glowing bright, the flame snuffed, both chained hands at her chest"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging on the ground behind the back heel, the glowing flask held up beside her face as in idle",
-   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the iron ball dragging on the ground behind the back heel, the glowing flask held up beside her face"
+   "walkA": "step: a short step to the right on the hobble rope, the front heel down, the glowing flask in both chained hands at her chest, the collar chain swaying, the tail swaying",
+   "walkB": "passing: walking to the right, the feet close together on the hobble rope, the near knee lifted a little, the glowing flask in both chained hands at her chest, the collar chain swaying"
   },
   "_sheet": {
    "id": "dragonkin-woman/magic",
@@ -210,14 +215,25 @@
    "before": "burned villages for a warlord and smiled as she did it",
    "rags_cut": "fitted",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "an iron ball on a chain at one ankle"
+    "collar-to-wrists",
+    "hobble"
    ],
    "collar": {
     "material": "iron",
-    "chain": "broken",
-    "front": "plain"
+    "chain": "none",
+    "front": "ring"
    }
+  },
+  "_redo": {
+   "main": "collar-to-wrists",
+   "pieces": [
+    "collar-to-wrists",
+    "hobble"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "spirit": {
@@ -301,7 +317,7 @@
   "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick moss-green-scaled dragon tail, smooth human skin, a grown woman's figure",
   "face": "a human face, long wavy moss-green hair falling past her hips, fair skin, bright magenta eyes with slit pupils, a dramatic arched brow, short branching antler-like horns, a mature face",
   "details": "a dried crimson rose tucked behind one horn, kept from her old life",
-  "clothes": "a long faded oatmeal linen dress with long sleeves, belted with a knotted cloth, the hem frayed, bare feet; restraints: a rawhide cord collar, knotted and worn tan, hanging loose and low like a necklace on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy wooden block locked round one ankle",
+  "clothes": "a long faded oatmeal linen dress with long sleeves, belted with a knotted cloth, the hem frayed, bare feet; restraints: a broad flat iron collar with a plain iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron manacles at the wrists joined by a short chain, and a second chain running from the collar's front ring down to the middle of the wrist chain, so the hands cannot rise above her chest, and a heavy wooden block locked round one ankle",
   "gear": "a small clay watering pot",
   "colors": [
    "oatmeal",
@@ -309,38 +325,38 @@
    "crimson rose"
   ],
   "personality": "grand, theatrical, sure she is destined for more",
-  "expression": "a wide, theatrical smile, one hand at her brow",
+  "expression": "a wide, theatrical smile, the eyes bright",
   "persona": "Dramatic",
   "temperament": "Dramatic",
   "weight": "heavy",
-  "splash": "flinging one arm up in a grand pose, the small clay watering pot held aloft like a queen's sceptre, the long moss-green hair tossed back, the dress swirling, the fettered feet a short pace apart, a wide, theatrical smile at the viewer",
+  "splash": "swooning back in a grand theatrical half-turn, the watering pot clasped to her chest in both chained hands, the collar chain taut, the dress swirling, the wooden block on her ankle, the hair tossed back, a wide theatrical smile at the viewer",
   "faces": {
    "neutral": "a dramatic sigh, the eyes rolled up, one brow arched",
    "happy": "a dazzling queenly smile",
    "serious": "a tragic, furrowed scowl",
-   "shocked": "a theatrical gasp, the back of one hand to her brow"
+   "shocked": "a theatrical gasp, the eyes rolled up, the mouth a wide round O"
   },
   "sheet": {
-   "idle": "feet a short pace apart as the ankle chain allows, the wooden block on her left ankle, the watering pot at her hip, the other hand at her brow, a theatrical smile to the right",
-   "windup": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, the watering pot drawn back beside her right shoulder, the chin raised",
-   "attack": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, a grand sweep of the watering pot to the right, a long arc of water and rose petals flying out to the right",
-   "hurt": "knocked back a short step, the wooden block on her ankle, the horns and tail held, the dress torn at the long sleeves and the hem below the knee, the dress stays on and whole",
-   "victory": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, a deep queenly curtsy with the watering pot held out, a dazzling smile",
-   "serious": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, the watering pot held before her chest like a royal orb, a tragic scowl to the right",
-   "leisure": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, swooning over the dried crimson rose from behind her horn, the watering pot on her hip",
+   "idle": "the feet a short pace apart, the wooden block on her left ankle, the watering pot at her chest in both chained hands, the collar chain taut, the chin raised, a theatrical smile to the right",
+   "windup": "the feet a short pace apart, the wooden block on her ankle, the watering pot drawn in to her left hip in both chained hands, the collar chain taut, the chin raised",
+   "attack": "the feet a short pace apart, the wooden block on her ankle, a grand sweep of the watering pot out to the right in both chained hands, the collar chain taut, water and rose petals flying to the right",
+   "hurt": "knocked back a short step, the wooden block on her ankle, the watering pot in both chained hands, the collar chain taut, the horns and tail held, the long sleeves and the hem below the knee torn, the dress stays on and whole",
+   "victory": "the feet a short pace apart, the wooden block on her ankle, a deep queenly curtsy, the watering pot offered out at chest height in both chained hands, the collar chain taut, a dazzling smile",
+   "serious": "the feet a short pace apart, the wooden block on her ankle, the watering pot held at her chest like a royal orb in both chained hands, the collar chain taut, a tragic scowl to the right",
+   "leisure": "the feet a short pace apart, the wooden block on her ankle, admiring her reflection in the water of the pot held in both chained hands, the head tilted to show off the rose behind her horn",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the wooden block on her ankle, the watering pot in her lap, fanning herself with one hand",
-    "a": "fanning, a dramatic sigh",
+    "pose": "sitting with her legs folded to one side under the dress, the wooden block on her ankle, the watering pot in her lap in both chained hands, the collar chain slack",
+    "a": "a dramatic sigh, the eyes rolled up",
     "b": "a sideways glance to the right, the chin raised"
    },
    "work": {
     "trade": "Nature",
-    "pose": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, watering one potted rose at her feet with the small clay watering pot",
-    "a": "the watering pot tipped over the potted rose at her feet",
-    "b": "the watering pot raised, the potted rose dripping, a proud smile, the wooden block on her ankle"
+    "pose": "flower garden, the feet a short pace apart, the wooden block on her ankle, watering one potted rose at her feet from the small clay watering pot in both chained hands, the collar chain taut",
+    "a": "the watering pot tipped over the potted rose at her feet in both chained hands, the wooden block on her ankle",
+    "b": "the watering pot lifted to her chest in both chained hands, the potted rose dripping, a proud smile, the wooden block on her ankle"
    },
-   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the wooden ankle block scraping along at the back foot, the small clay watering pot at her hip as in idle, the tail swaying",
-   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the wooden ankle block scraping along at the back foot, the small clay watering pot at her hip, the tail swaying"
+   "walkA": "step: a short step to the right, the front heel down, the wooden ankle block dragging at the back foot, the small clay watering pot at her chest in both chained hands, the collar chain swaying, the tail swaying",
+   "walkB": "passing: walking to the right, the feet close together, the near knee lifted a little, the wooden ankle block on the back foot, the watering pot at her chest in both chained hands, the collar chain swaying"
   },
   "_sheet": {
    "id": "dragonkin-woman/nature",
@@ -357,14 +373,25 @@
    "before": "tended a lord's rose garden and announced herself the Thorn Queen to anyone who would listen",
    "rags_cut": "covered",
    "pieces": [
-    "iron fetters at both ankles joined by a short chain",
-    "a heavy wooden block locked round one ankle"
+    "collar-to-wrists",
+    "block"
    ],
    "collar": {
-    "material": "hide",
+    "material": "iron",
     "chain": "none",
-    "front": "plain"
+    "front": "ring"
    }
+  },
+  "_redo": {
+   "main": "collar-to-wrists",
+   "pieces": [
+    "collar-to-wrists",
+    "block"
+   ],
+   "loincloth": false,
+   "over_shirt": false,
+   "scars": false,
+   "moved_up": null
   }
  },
  "athletics": {
