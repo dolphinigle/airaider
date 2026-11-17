@@ -66,7 +66,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
     out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
     const step = nextSquadStep(s);
-    if (step) out.push(`Next squad size: ${step.size} once a ${step.size === 2 ? '2nd' : '3rd'} fighter reaches Lv ${step.level} (now Lv ${step.best})`);
+    if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // D-0940: squad 3 by the War Room's upgrade
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
     out.push('Squad picker:', ...s.roster.mercs.map((m, i) => `${mercLine(s, m, i + 1)}${sel && chipText(s, m, sel) ? `\n     on ${sel.title}: ${chipText(s, m, sel)}` : ''}`)); // D-0561 item 9: the matchup chips
     return out;

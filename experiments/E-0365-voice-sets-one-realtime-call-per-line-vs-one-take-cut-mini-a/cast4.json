@@ -1,0 +1,431 @@
+{
+ "voices": [
+  [
+   "cedar",
+   "man"
+  ],
+  [
+   "coral",
+   "woman"
+  ]
+ ],
+ "note": "Round 4 (the designer on round 3: genki, kuudere, raspy and the temperaments great; age doesnt work; try over the top chuunibyou, deep/light voice, brooding and more on kuudere). Same format as cast.json.",
+ "categories": [
+  {
+   "name": "Chuunibyou, over the top",
+   "entries": [
+    {
+     "tag": "chuunibyou (round 3, for reference)",
+     "direction": "G, a chuunibyou: a self-styled dark hero, theatrical and grand, posing with every word, completely over the top",
+     "items": [
+      [
+       "My power awakens!",
+       "grand and dramatic, rising to a shout on 'awakens'"
+      ],
+      [
+       "Fate calls me!",
+       "solemn, then triumphant, a hero's proclamation"
+      ],
+      [
+       "Fuhahaha!",
+       "an evil villain laugh, building louder"
+      ],
+      [
+       "Guh! My arm!",
+       "dramatic pain, as if a cursed arm throbs"
+      ]
+     ]
+    },
+    {
+     "tag": "chuunibyou, maximum",
+     "direction": "G, a chuunibyou at MAXIMUM: an anime dark lord in their own head, wildly OVER THE TOP, every word a booming proclamation to the heavens, hamming it up like the final boss of a stage play",
+     "items": [
+      [
+       "My power AWAKENS!",
+       "start low and menacing, then EXPLODE into a full shout on 'AWAKENS', trembling with power"
+      ],
+      [
+       "Fate itself calls me!",
+       "a grand, sweeping proclamation, dragging out 'Fate', triumphant and absurdly serious"
+      ],
+      [
+       "Fu... fuhahaha! HAHAHA!",
+       "a villain laugh that starts as a low chuckle and builds into a huge, maniacal, echoing cackle"
+      ],
+      [
+       "GUH! My cursed arm!",
+       "wildly dramatic agony, gasping, as if a demon is breaking out of the arm"
+      ]
+     ]
+    },
+    {
+     "tag": "chuunibyou, villain monologue",
+     "direction": "G, a chuunibyou playing an anime villain: hammy, sneering and grandiose, savouring every syllable, rolling the words like a cartoon evil overlord",
+     "items": [
+      [
+       "Kukuku... very well.",
+       "a slow, sinister 'kukuku' chuckle, then a grand, condescending acceptance"
+      ],
+      [
+       "The darkness answers!",
+       "hissing 'darkness', then a booming, triumphant finish"
+      ],
+      [
+       "Kuhahaha!",
+       "a sneering, rolling villain cackle, getting louder and wilder"
+      ],
+      [
+       "Impossible?!",
+       "shocked, wounded, over-dramatic outrage, voice cracking on the high note"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Deep and light",
+   "entries": [
+    {
+     "tag": "very deep",
+     "direction": "G with a VERY deep voice: as low as the voice can go, a dark bass rumble from the bottom of the chest",
+     "items": [
+      [
+       "Sure. I'll do it.",
+       "as low as possible, slow and calm"
+      ],
+      [
+       "Me? Alright.",
+       "low and steady, a deep easy yes"
+      ],
+      [
+       "Heh.",
+       "a very low, deep chuckle"
+      ],
+      [
+       "Ugh!",
+       "a deep grunt of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "deep",
+     "direction": "G with a deep voice: lower than usual, warm and full",
+     "items": [
+      [
+       "Sure. I'll do it.",
+       "low and calm"
+      ],
+      [
+       "Me? Alright.",
+       "a low, easy yes"
+      ],
+      [
+       "Heh.",
+       "a low chuckle"
+      ],
+      [
+       "Ugh!",
+       "a low grunt of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "light",
+     "direction": "G with a light voice: higher than usual, bright and airy",
+     "items": [
+      [
+       "Sure. I'll do it.",
+       "light and bright, an easy yes"
+      ],
+      [
+       "Me? Alright.",
+       "a light, lifted yes"
+      ],
+      [
+       "Heh.",
+       "a light little laugh"
+      ],
+      [
+       "Ugh!",
+       "a light cry of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "very light",
+     "direction": "G with a VERY light voice: as high as the voice can comfortably go while staying an adult, thin, bright and floaty",
+     "items": [
+      [
+       "Sure. I'll do it.",
+       "high and bright, floating"
+      ],
+      [
+       "Me? Alright.",
+       "high and light, a lifted yes"
+      ],
+      [
+       "Heh.",
+       "a high, airy little laugh"
+      ],
+      [
+       "Ugh!",
+       "a high, thin cry of pain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kuudere family",
+   "entries": [
+    {
+     "tag": "kuudere (round 3, for reference)",
+     "direction": "G, a kuudere: cool, quiet and emotionless, every word low and level, the faintest warmth hidden deep down",
+     "items": [
+      [
+       "Understood.",
+       "flat and calm, no emotion at all"
+      ],
+      [
+       "...Very well.",
+       "a small pause, then cool acceptance, a hint of warmth on 'well'"
+      ],
+      [
+       "Hm.",
+       "a single, flat hum"
+      ],
+      [
+       "...!",
+       "a small, controlled sharp intake of breath, hurt but unmoved"
+      ]
+     ]
+    },
+    {
+     "tag": "brooding",
+     "direction": "G, brooding: dark, heavy and inward, lost in grim thoughts, every word weighed down, low and slow",
+     "items": [
+      [
+       "...If I must.",
+       "a heavy pause, then a dark, reluctant mutter"
+      ],
+      [
+       "Me. Of course.",
+       "grim and bitter, as if fate always picks them"
+      ],
+      [
+       "Hmph.",
+       "a dark, humourless breath through the nose"
+      ],
+      [
+       "Tch...",
+       "pain swallowed, a low, bitter hiss"
+      ]
+     ]
+    },
+    {
+     "tag": "melancholic",
+     "direction": "G, melancholic: soft, sad and wistful, a quiet sorrow in every word, sighing, at a normal volume",
+     "items": [
+      [
+       "Alright... I'll go.",
+       "a sad, gentle sigh, resigned"
+      ],
+      [
+       "Me...? Okay.",
+       "a wistful pause, a small sad smile"
+      ],
+      [
+       "Haah...",
+       "a long, sorrowful sigh"
+      ],
+      [
+       "Ah...",
+       "a soft, sad gasp of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "icy",
+     "direction": "G, icy cold: sharp, crisp and freezing, every word clipped and precise, utterly unimpressed",
+     "items": [
+      [
+       "Fine.",
+       "crisp, cold and final"
+      ],
+      [
+       "You chose well.",
+       "cool and superior, each word cut like ice"
+      ],
+      [
+       "Hmph.",
+       "a cold, dismissive breath"
+      ],
+      [
+       "Hk!",
+       "a sharp, cold intake of breath, refusing to show pain"
+      ]
+     ]
+    },
+    {
+     "tag": "aloof noble",
+     "direction": "G, an aloof noble: distant and refined, slow and elegant, polite but miles away",
+     "items": [
+      [
+       "As you wish.",
+       "elegant and distant, unbothered"
+      ],
+      [
+       "I suppose I shall.",
+       "refined, faintly bored, a slow graceful yes"
+      ],
+      [
+       "Hm hm.",
+       "a quiet, refined little laugh"
+      ],
+      [
+       "Mm!",
+       "a restrained, dignified wince"
+      ]
+     ]
+    },
+    {
+     "tag": "stoic soldier",
+     "direction": "G, a stoic soldier: calm, firm and economical, no wasted words, steady as stone",
+     "items": [
+      [
+       "Understood.",
+       "firm and level, a soldier's acknowledgement"
+      ],
+      [
+       "Ready.",
+       "short, steady, completely calm"
+      ],
+      [
+       "Hm.",
+       "a short, firm hum of approval"
+      ],
+      [
+       "Hngh.",
+       "a short grunt, pain held down"
+      ]
+     ]
+    },
+    {
+     "tag": "mysterious",
+     "direction": "G, mysterious: low, calm and knowing, as if hiding a secret, a faint enigmatic smile, at a normal volume",
+     "items": [
+      [
+       "Interesting...",
+       "low and knowing, a slow enigmatic drawl"
+      ],
+      [
+       "So, it begins.",
+       "calm and cryptic, as if they foresaw it"
+      ],
+      [
+       "Fufu...",
+       "a quiet, secretive little laugh"
+      ],
+      [
+       "Hm...!",
+       "a soft, surprised breath, quickly hidden"
+      ]
+     ]
+    },
+    {
+     "tag": "world-weary",
+     "direction": "G, world-weary: tired of everything, flat and dry, seen it all a hundred times, a long-suffering sigh in every word",
+     "items": [
+      [
+       "Sure. Why not.",
+       "dry, flat and tired, a shrug in the voice"
+      ],
+      [
+       "Again? ...Fine.",
+       "a long-suffering sigh, then a flat yes"
+      ],
+      [
+       "Heh.",
+       "a dry, joyless half-laugh"
+      ],
+      [
+       "Ugh.",
+       "a tired, flat grunt of pain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sweet, slow and fast",
+   "entries": [
+    {
+     "tag": "sweet",
+     "direction": "G, sweet: warm, soft and kind, a gentle smile in every word, honey in the voice",
+     "items": [
+      [
+       "Of course! Happy to.",
+       "warm and sweet, a glowing smile"
+      ],
+      [
+       "Me? Oh, how lovely.",
+       "touched and delighted, soft and sweet"
+      ],
+      [
+       "Hehe~",
+       "a sweet, warm little giggle"
+      ],
+      [
+       "Oh! Ow...",
+       "a soft, sweet little cry of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "slow talker",
+     "direction": "G who speaks very slowly, drawing out every word, long easy pauses between them, never in a hurry",
+     "items": [
+      [
+       "Sure... I'll get to it.",
+       "very slow, stretching every word, unhurried"
+      ],
+      [
+       "Me...? Well... alright then.",
+       "slow and drawn out, long pauses at the dots"
+      ],
+      [
+       "Heh... heh...",
+       "a slow, lazy laugh"
+      ],
+      [
+       "Ooow...",
+       "a long, slow, drawn-out ow"
+      ]
+     ]
+    },
+    {
+     "tag": "fast talker",
+     "direction": "G who talks REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed with no pauses, breathless and rapid-fire",
+     "items": [
+      [
+       "Sure-sure, on it, gotcha, done!",
+       "rapid-fire at double speed, all the words crammed together"
+      ],
+      [
+       "Me? Great, let's go, let's go!",
+       "breathless, racing through the words, no pauses at all"
+      ],
+      [
+       "Hahaha!",
+       "a quick, rattling laugh"
+      ],
+      [
+       "Ow-ow-ow!",
+       "a fast, rattled-off string of ows"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

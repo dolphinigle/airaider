@@ -4,10 +4,10 @@
 // ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
-import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
+import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, isLocked, dealAsk, openForge, effLevel, effLevelText, equipText, innSeekable, minStar, traitMorale } from '../roster';
+import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, gendersWord, isLocked, dealAsk, openForge, effLevel, effLevelText, equipText, minStar, timesText, traitMorale } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -414,12 +414,22 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     const on = b.toggles[n.id] !== false;
     out.push({ id: `tog${i + 1}`, label: `Switch ${n.label} ${on ? 'off' : 'on'}`, group: 'toggle', cmd: { t: 'toggle', building: b.name, toggle: n.id, on: !on } });
   });
-  // D-0669, D-0690: the Inn's Wanted notice, once bought: name one skill (sk<n>, by its place in ALL_SKILLS) or stop looking (skx)
+  // D-0669, D-0690, D-0939: the Inn's Wanted notice, once bought: name one skill (sk<n>, by its place in ALL_SKILLS) or stop looking (skx);
+  // the Race and Gender notices the same way (rc<n> by RACES, rcx; gd<n> by GENDERS, gdx). Each a free lean on every recruit
   if (b.name === 'Inn' && act[INN_SEEK_NODE]) {
-    const rows = P.quest.innSeekRows;
-    if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek} (the star odds come back ${rows} work up)`, group: 'seek', cmd: { t: 'innSeek', skill: null } });
-    // D-0712: a skill whose minimum star is P.quest.innSeekBelow or more is not offered
-    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek && innSeekable(k)) out.push({ id: `sk${i + 1}`, label: `Look for ${k} recruits (every recruit comes with ${k} at its lowest star, ${Math.floor(minStar(k))}${minStar(k) % 1 ? '½' : ''}★; the star odds read ${rows} work lower)`, group: 'seek', cmd: { t: 'innSeek', skill: k } }); });
+    const odds = timesText(P.quest.innSeekStrength);
+    if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'innSeek', skill: null } });
+    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} recruits (a recruit has ${k} ${odds}, free)`, group: 'seek', cmd: { t: 'innSeek', skill: k } }); });
+  }
+  if (b.name === 'Inn' && act[INN_RACE_NODE]) {
+    const odds = timesText(P.quest.innRaceStrength);
+    if (b.seekRace) out.push({ id: 'rcx', label: `Stop looking for ${raceLabel(b.seekRace)}`, group: 'seek', cmd: { t: 'innRace', race: null } });
+    RACES.forEach((r, i) => { if (r !== b.seekRace) out.push({ id: `rc${i + 1}`, label: `Look for ${raceLabel(r)} recruits (a recruit is one ${odds}, free)`, group: 'seek', cmd: { t: 'innRace', race: r } }); });
+  }
+  if (b.name === 'Inn' && act[INN_GENDER_NODE]) {
+    const odds = timesText(P.quest.innGenderStrength);
+    if (b.seekGender) out.push({ id: 'gdx', label: `Stop looking for ${gendersWord(b.seekGender)}`, group: 'seek', cmd: { t: 'innGender', gender: null } });
+    GENDERS.forEach((g, i) => { if (g !== b.seekGender) out.push({ id: `gd${i + 1}`, label: `Look for ${gendersWord(g)} (a recruit is one ${odds}, free)`, group: 'seek', cmd: { t: 'innGender', gender: g } }); });
   }
   if (isProduction(b.name)) {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
@@ -759,13 +769,26 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       b.toggles[cmd.toggle] = cmd.on;
       return info(ev, `${b.name}: ${treeOf(b.name).find(n => n.id === cmd.toggle)?.label} ${cmd.on ? 'on' : 'off'}.`);
     }
-    case 'innSeek': { // D-0669, D-0690
+    case 'innSeek': { // D-0669, D-0690, D-0939
       const b = s.base.buildings.Inn;
       if (!b || !activeNodes(s, b)[INN_SEEK_NODE]) return err(ev, 'The Inn has no Wanted notice.');
       if (cmd.skill !== null && !(ALL_SKILLS as readonly string[]).includes(cmd.skill)) return err(ev, `No skill ${cmd.skill}.`);
-      if (cmd.skill !== null && !innSeekable(cmd.skill as SkillName)) return err(ev, `The Wanted notice cannot name ${cmd.skill} (its lowest star is ${P.quest.innSeekBelow}★ or more).`); // D-0712
       if (cmd.skill) b.seek = cmd.skill; else delete b.seek;
-      return info(ev, cmd.skill ? `Inn: looking for ${cmd.skill} recruits (each comes with it at its lowest star; the star odds read ${P.quest.innSeekRows} work lower).` : 'Inn: no longer looking for a skill.');
+      return info(ev, cmd.skill ? `Inn: looking for ${cmd.skill} recruits (a recruit has it ${timesText(P.quest.innSeekStrength)}).` : 'Inn: no longer looking for a skill.');
+    }
+    case 'innRace': { // D-0939
+      const b = s.base.buildings.Inn;
+      if (!b || !activeNodes(s, b)[INN_RACE_NODE]) return err(ev, 'The Inn has no Race notice.');
+      if (cmd.race !== null && !(RACES as readonly string[]).includes(cmd.race)) return err(ev, `No race ${cmd.race}.`);
+      if (cmd.race) b.seekRace = cmd.race; else delete b.seekRace;
+      return info(ev, cmd.race ? `Inn: looking for ${raceLabel(cmd.race)} recruits (a recruit is one ${timesText(P.quest.innRaceStrength)}).` : 'Inn: no longer looking for a race.');
+    }
+    case 'innGender': { // D-0939
+      const b = s.base.buildings.Inn;
+      if (!b || !activeNodes(s, b)[INN_GENDER_NODE]) return err(ev, 'The Inn has no Gender notice.');
+      if (cmd.gender !== null && !(GENDERS as readonly string[]).includes(cmd.gender)) return err(ev, `No gender ${cmd.gender}.`);
+      if (cmd.gender) b.seekGender = cmd.gender; else delete b.seekGender;
+      return info(ev, cmd.gender ? `Inn: looking for ${gendersWord(cmd.gender)} (a recruit is one ${timesText(P.quest.innGenderStrength)}).` : 'Inn: no longer looking for a gender.');
     }
     case 'place': { // D-0317 (show only): a building to a plot; a building already there takes the moved one's plot
       const b = s.base.buildings[cmd.building];

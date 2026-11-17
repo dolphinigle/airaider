@@ -1,0 +1,633 @@
+{
+ "voices": [
+  [
+   "cedar",
+   "man"
+  ],
+  [
+   "coral",
+   "woman"
+  ]
+ ],
+ "note": "Round 3 (the designer): can the SAME two voices sound like different people? 6 entries a category, each with its own lines and per-item cues; G = 'an adult man' or 'an adult woman'. Items: two lines, a laugh or hum, a hurt or attack sound. 'man'/'woman' keys override per gender.",
+ "categories": [
+  {
+   "name": "Baseline",
+   "entries": [
+    {
+     "tag": "plain",
+     "direction": "G, speaking naturally, relaxed and friendly",
+     "items": [
+      [
+       "Sure, I'll do it.",
+       "an easy, friendly yes to a job"
+      ],
+      [
+       "Me? Okay.",
+       "picked for a quest, mildly surprised, willing"
+      ],
+      [
+       "Heh.",
+       "a short friendly laugh"
+      ],
+      [
+       "Ugh!",
+       "a grunt of pain, hit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "By archetype",
+   "entries": [
+    {
+     "tag": "onee-san / onii-san",
+     "woman": {
+      "direction": "G, an onee-san: a teasing, mature big-sister type, slow, sweet and amused, a little seductive, always in control",
+      "items": [
+       [
+        "Ara, ara~",
+        "two falling notes: each 'ara' starts high on 'A' and drops low on 'ra' (high-low, high-low), never rising; slow and teasing"
+       ],
+       [
+        "Me? How sweet~",
+        "amused and delighted, a slow purr on 'sweet'"
+       ],
+       [
+        "Fufu.",
+        "a soft, knowing little laugh through the nose"
+       ],
+       [
+        "Ah!",
+        "a surprised gasp of pain, composed again at once"
+       ]
+      ]
+     },
+     "man": {
+      "direction": "G, an onii-san: a teasing, laid-back big-brother type, warm, amused and easy, always looking out for you",
+      "items": [
+       [
+        "Heh, sure thing.",
+        "easy and warm, an amused grin in the voice"
+       ],
+       [
+        "Me? Alright, kiddo.",
+        "fond and teasing, a mock sigh, then glad"
+       ],
+       [
+        "Heh heh.",
+        "a warm, easygoing chuckle"
+       ],
+       [
+        "Ngh!",
+        "a pained grunt, shrugged off"
+       ]
+      ]
+     }
+    },
+    {
+     "tag": "genki",
+     "direction": "G, a genki: bursting with energy, LOUD and excited, the voice jumping high on every word",
+     "items": [
+      [
+       "Yes! On it!",
+       "EXCITED, shout 'Yes!' at full energy"
+      ],
+      [
+       "Me?! Yay!",
+       "a squeal of delight, voice leaping up on 'Yay!'"
+      ],
+      [
+       "Ahaha!",
+       "a big, bright, bouncy laugh"
+      ],
+      [
+       "Owie!",
+       "a yelp, cute and bouncing right back"
+      ]
+     ]
+    },
+    {
+     "tag": "tsundere",
+     "direction": "G, a tsundere: prickly and huffy on the outside, flustered underneath, the voice cracking when embarrassed",
+     "items": [
+      [
+       "Hmph. Fine.",
+       "huffy and grudging, looking away, a sharp 'Hmph'"
+      ],
+      [
+       "W-why me?!",
+       "flustered, stuttering the 'W-', voice cracking upward, too loud"
+      ],
+      [
+       "Tch.",
+       "an annoyed click of the tongue"
+      ],
+      [
+       "Ngh!",
+       "a pained grunt bitten off, too proud to cry out"
+      ]
+     ]
+    },
+    {
+     "tag": "kuudere",
+     "direction": "G, a kuudere: cool, quiet and emotionless, every word low and level, the faintest warmth hidden deep down",
+     "items": [
+      [
+       "Understood.",
+       "flat and calm, no emotion at all"
+      ],
+      [
+       "...Very well.",
+       "a small pause, then cool acceptance, a hint of warmth on 'well'"
+      ],
+      [
+       "Hm.",
+       "a single, flat hum"
+      ],
+      [
+       "...!",
+       "a small, controlled sharp intake of breath, hurt but unmoved"
+      ]
+     ]
+    },
+    {
+     "tag": "chuunibyou",
+     "direction": "G, a chuunibyou: a self-styled dark hero, theatrical and grand, posing with every word, completely over the top",
+     "items": [
+      [
+       "My power awakens!",
+       "grand and dramatic, rising to a shout on 'awakens'"
+      ],
+      [
+       "Fate calls me!",
+       "solemn, then triumphant, a hero's proclamation"
+      ],
+      [
+       "Fuhahaha!",
+       "an evil villain laugh, building louder"
+      ],
+      [
+       "Guh! My arm!",
+       "dramatic pain, as if a cursed arm throbs"
+      ]
+     ]
+    },
+    {
+     "tag": "yandere",
+     "direction": "G, a yandere: sweet and adoring on the surface, obsessive and unhinged underneath, the sweetness turning eerie",
+     "items": [
+      [
+       "Anything for you~",
+       "sweet and adoring, almost too sweet"
+      ],
+      [
+       "Just us? Yay~",
+       "delighted, a creepy happy edge on 'Yay'"
+      ],
+      [
+       "Ehehe...",
+       "a soft giggle that slides into something unhinged"
+      ],
+      [
+       "Ah...",
+       "a gasp of pain that turns into a pleased little sigh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "By voice way",
+   "entries": [
+    {
+     "tag": "smoky",
+     "direction": "G with a smoky voice: dark, low and velvety, like a late-night jazz singer",
+     "items": [
+      [
+       "Sure thing, honey.",
+       "slow and velvety, a lazy smile"
+      ],
+      [
+       "Me? Why not.",
+       "a low, amused shrug"
+      ],
+      [
+       "Mm-hm.",
+       "a low, amused hum"
+      ],
+      [
+       "Hnn!",
+       "a low grunt of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "husky",
+     "direction": "G with a husky voice: low, warm and rough around the edges",
+     "items": [
+      [
+       "Yeah, I got it.",
+       "warm and low, easy confidence"
+      ],
+      [
+       "Count me in.",
+       "a low, rough, ready yes"
+      ],
+      [
+       "Heh.",
+       "a low, rough chuckle"
+      ],
+      [
+       "Agh!",
+       "a rough cry of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "raspy",
+     "direction": "G with a raspy voice: dry, scratchy and rough like sandpaper",
+     "items": [
+      [
+       "Alright. Fine.",
+       "dry and scratchy, a tired grumble"
+      ],
+      [
+       "Me? Huh.",
+       "a scratchy, surprised grunt, then a shrug"
+      ],
+      [
+       "Heh heh heh.",
+       "a dry, raspy cackle"
+      ],
+      [
+       "Rrgh!",
+       "a scratchy, strained grunt of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "gravelly",
+     "direction": "G with a deep, gravelly voice, rumbling up from the chest like rocks grinding",
+     "items": [
+      [
+       "Mm. Done.",
+       "a low rumble, few words"
+      ],
+      [
+       "Let's go.",
+       "deep and grinding, a slow, heavy yes"
+      ],
+      [
+       "Hrrm.",
+       "a low, rumbling hum"
+      ],
+      [
+       "Hrraagh!",
+       "a deep, grinding battle roar"
+      ]
+     ]
+    },
+    {
+     "tag": "breathy",
+     "direction": "G with a soft, breathy voice, air in every word, but at a full, normal volume, never whispering",
+     "items": [
+      [
+       "Oh... okay.",
+       "soft and airy, a gentle yes"
+      ],
+      [
+       "Really? Me?",
+       "a breathy, surprised little lift"
+      ],
+      [
+       "Hah...",
+       "a soft, airy sigh of relief"
+      ],
+      [
+       "Ah!",
+       "a breathy gasp of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "booming",
+     "direction": "G with a huge booming voice, chest-deep and resonant, filling a great hall",
+     "items": [
+      [
+       "HA! Done!",
+       "loud and hearty, a big laugh on 'HA'"
+      ],
+      [
+       "Finally!",
+       "booming, thrilled, arms thrown wide"
+      ],
+      [
+       "HAHAHA!",
+       "a huge, hearty belly laugh"
+      ],
+      [
+       "RAAH!",
+       "a booming war cry"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "By temperament",
+   "entries": [
+    {
+     "tag": "giggly",
+     "direction": "G, giggly: bubbling over with little giggles, laughing through the words",
+     "items": [
+      [
+       "Hehe, okay!",
+       "a giggle, then a happy yes"
+      ],
+      [
+       "Me? Hehe, sure!",
+       "giggling with delight, can't stop"
+      ],
+      [
+       "Teehee!",
+       "a bright, mischievous giggle"
+      ],
+      [
+       "Eep!",
+       "a startled squeak, then a nervous giggle"
+      ]
+     ]
+    },
+    {
+     "tag": "sultry",
+     "direction": "G, sultry: slow, low and velvety, every word a teasing, intimate murmur at a normal volume",
+     "items": [
+      [
+       "Mm... for you?",
+       "slow and teasing, a knowing smile"
+      ],
+      [
+       "Lead the way.",
+       "low and inviting, drawn out"
+      ],
+      [
+       "Mmm.",
+       "a slow, pleased hum"
+      ],
+      [
+       "Ah...!",
+       "a low gasp of pain, almost a sigh"
+      ]
+     ]
+    },
+    {
+     "tag": "sleepy",
+     "direction": "G, sleepy and drowsy: yawning into the words, slow and mumbly but still clear",
+     "items": [
+      [
+       "Mm... fine...",
+       "barely awake, the words sliding out"
+      ],
+      [
+       "Hwaah... okay.",
+       "a big yawn on 'Hwaah', then a sleepy yes"
+      ],
+      [
+       "Fwaah...",
+       "a long, wide yawn"
+      ],
+      [
+       "Ow... huh?",
+       "a slow, delayed, confused ow"
+      ]
+     ]
+    },
+    {
+     "tag": "deadpan",
+     "direction": "G, dead flat monotone: bored, no pitch movement at all, every word on the same note",
+     "items": [
+      [
+       "Great. Work.",
+       "flat and bored, not a flicker of emotion"
+      ],
+      [
+       "Oh. Joy.",
+       "flat sarcasm, the same note on both words"
+      ],
+      [
+       "Ha. Ha.",
+       "a flat, fake laugh, each 'Ha' the same"
+      ],
+      [
+       "Ow.",
+       "a flat, bored ow"
+      ]
+     ]
+    },
+    {
+     "tag": "nervous",
+     "direction": "G, shaky and nervous: the voice trembling and wobbling, at a normal volume",
+     "items": [
+      [
+       "O-okay... I'll try.",
+       "trembling, stuttering the 'O-', voice wobbling"
+      ],
+      [
+       "M-me?!",
+       "a panicked squeak, voice cracking"
+      ],
+      [
+       "Eheh...",
+       "a weak, nervous laugh"
+      ],
+      [
+       "Eek!",
+       "a frightened yelp"
+      ]
+     ]
+    },
+    {
+     "tag": "haughty",
+     "direction": "G, haughty and superior: nose in the air, every word dripping with disdain",
+     "items": [
+      [
+       "If I must.",
+       "a bored, put-upon sigh, utterly above it"
+      ],
+      [
+       "Naturally.",
+       "smug and superior, as if it's obvious"
+      ],
+      [
+       "Ohohoho!",
+       "a high, proud, noble laugh"
+      ],
+      [
+       "How dare—!",
+       "outraged and wounded pride, cut off"
+      ]
+     ],
+     "man": {
+      "items": [
+       [
+        "If I must.",
+        "a bored, put-upon sigh, utterly above it"
+       ],
+       [
+        "Naturally.",
+        "smug and superior, as if it's obvious"
+       ],
+       [
+        "Hah.",
+        "a short, scornful laugh down the nose"
+       ],
+       [
+        "How dare—!",
+        "outraged and wounded pride, cut off"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "By age",
+   "entries": [
+    {
+     "tag": "age 20",
+     "direction": "G of about twenty: a fresh young adult voice, light, quick and eager (an adult, never childlike)",
+     "items": [
+      [
+       "Yeah! Got it!",
+       "quick and eager, a bright young yes"
+      ],
+      [
+       "Me? Sweet!",
+       "thrilled, a young grin in the voice"
+      ],
+      [
+       "Haha!",
+       "a quick, light laugh"
+      ],
+      [
+       "Ow, ow!",
+       "a quick young yelp"
+      ]
+     ]
+    },
+    {
+     "tag": "age 30",
+     "direction": "G of about thirty: a grown, confident voice in its prime, full and steady",
+     "items": [
+      [
+       "Sure. On it.",
+       "steady, capable, an easy yes"
+      ],
+      [
+       "Count me in.",
+       "confident and ready"
+      ],
+      [
+       "Heh.",
+       "a short, easy laugh"
+      ],
+      [
+       "Agh!",
+       "a firm cry of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "age 45",
+     "direction": "G of about forty-five: a middle-aged voice, deeper and settled, a little worn, seen it all",
+     "items": [
+      [
+       "Alright, I'll handle it.",
+       "settled and practical, no fuss"
+      ],
+      [
+       "Me again? Fine.",
+       "a tired, knowing sigh, then a yes"
+      ],
+      [
+       "Heh heh.",
+       "a low, knowing chuckle"
+      ],
+      [
+       "Oof!",
+       "a heavy grunt of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "age 60",
+     "direction": "G of about sixty: an older voice, weathered and slower, a little gravel in it",
+     "items": [
+      [
+       "Mm. I'll see to it.",
+       "slow and weathered, unhurried"
+      ],
+      [
+       "At my age? Well...",
+       "a wry, creaky sigh, then a game yes"
+      ],
+      [
+       "Hah hah.",
+       "a dry, older laugh"
+      ],
+      [
+       "Ooh, my back!",
+       "an old person's groan of pain"
+      ]
+     ]
+    },
+    {
+     "tag": "age 75",
+     "direction": "G of about seventy-five: an old voice, thin and a little creaky, wavering on long sounds",
+     "items": [
+      [
+       "Yes, yes, I'll do it.",
+       "an old, patient, wavering voice"
+      ],
+      [
+       "Me? Oh my.",
+       "surprised and a little tickled, the voice wavering"
+      ],
+      [
+       "Hohoho.",
+       "a soft, creaky old laugh"
+      ],
+      [
+       "Oh! Oh dear.",
+       "a thin, startled old cry"
+      ]
+     ]
+    },
+    {
+     "tag": "age 90",
+     "direction": "G of about ninety: very old and frail, thin, breathy and trembling, but every word clear at a normal volume",
+     "items": [
+      [
+       "Eh? Oh... alright.",
+       "hard of hearing, slow and trembling"
+      ],
+      [
+       "Me...? Heh, very well.",
+       "frail and amused, slow"
+      ],
+      [
+       "Heh-heh-heh.",
+       "a wheezy, trembling old cackle"
+      ],
+      [
+       "Ohh...",
+       "a frail, shaky groan"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

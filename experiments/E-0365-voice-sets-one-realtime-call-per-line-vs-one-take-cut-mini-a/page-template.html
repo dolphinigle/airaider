@@ -1,0 +1,97 @@
+<title>Voice Take Comparison</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #f4f2ee; --panel: #ffffff; --fg: #1d1b20; --muted: #69646f; --line: #dedad3; --soft: #f0ede7;
+  --take: #8a5a12; --mini: #1f6b5c; --full: #4a3fa8; --warn: #b3261e;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif; --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #16151a; --panel: #201e25; --fg: #ece9f1; --muted: #a29dab; --line: #35313c; --soft: #2a2730;
+  --take: #e6b46a; --mini: #6fd0bb; --full: #aea4ff; --warn: #ff8a80; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #16151a; --panel: #201e25; --fg: #ece9f1; --muted: #a29dab; --line: #35313c; --soft: #2a2730;
+  --take: #e6b46a; --mini: #6fd0bb; --full: #aea4ff; --warn: #ff8a80; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.5 var(--body); margin: 0; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 24px; }
+h1, h2 { font-family: var(--display); margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(26px, 4vw, 36px); } h2 { font-size: 20px; }
+.lede { max-width: 68ch; color: var(--muted); margin: 8px 0 0; }
+.price { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.price div { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 8px; padding: 10px 12px; }
+.price b { font-family: var(--display); font-size: 22px; display: block; }
+.price span { color: var(--muted); font-size: 13px; }
+.set { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 10px; min-width: 0; }
+.meta { margin: 0; color: var(--muted); font-size: 14px; }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 0 8px; border-radius: 999px; border: 1px solid var(--line); margin-left: 4px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; }
+th, td { text-align: left; padding: 5px 6px; border-top: 1px solid var(--line); vertical-align: middle; }
+th { font: 600 12px var(--body); color: var(--muted); letter-spacing: .04em; text-transform: uppercase; border-top: 0; }
+td.line { font-weight: 600; } td.line small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
+td.k { color: var(--muted); font-size: 12px; white-space: nowrap; }
+button { font: 600 13px var(--body); border-radius: 6px; border: 1px solid var(--c); color: var(--c); background: transparent; padding: 4px 10px; cursor: pointer; white-space: nowrap; }
+button:hover, button.on { background: var(--c); color: var(--panel); }
+button:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+button[disabled] { opacity: .35; cursor: default; background: transparent; color: var(--c); }
+.c-take { --c: var(--take); } .c-mini { --c: var(--mini); } .c-full { --c: var(--full); }
+.bad { color: var(--warn); font-size: 11px; display: block; }
+.all { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+</style>
+<div class="wrap">
+<header>
+  <h1>Voice Take Comparison</h1>
+  <p class="lede">Eight voice sets, each voiced three ways with the same voice, direction, lines and cues. <b>One take, cut</b> is what ships now (E-0293): all 12 items in one take on the full model, chopped by word timings and silence. <b>Per item</b> makes one call per line or sound, so nothing is chopped. It was run on the mini and the full model. Four of the sets are ones the chopper never got clean (blood knight, flatterer, masochist, nerd); in the game their flagged clips stay silent. All three are peak-normalised per set the same way.</p>
+</header>
+<section class="price" aria-label="Price per set">
+  <div class="c-take" style="--c: var(--take)"><b>$0.036 a take</b><span>One take, full. Sets needed 1.3 takes on average to pass the cutter: 251 sets cost $12.23. (Mini one take: $0.010.)</span></div>
+  <div style="--c: var(--mini)"><b>$0.011 a set</b><span>Per item, mini: 12 calls. 2 of 96 items went wrong (one answered the line as a question, one ran 10 s); each re-roll was one item, $0.001. 251 sets: about $2.80.</span></div>
+  <div style="--c: var(--full)"><b>$0.035 a set</b><span>Per item, full: 12 calls. 96 of 96 items said word for word, none too long. 251 sets: about $8.70, with no retakes.</span></div>
+</section>
+<div id="sets"></div>
+</div>
+<script>
+const DATA = /*DATA*/;
+const M = [['take', 'One take, cut'], ['mini', 'Per item, mini'], ['full', 'Per item, full']];
+const nice = id => { const [a, g] = id.split('--'); return a.replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) + ' · ' + g; };
+let audio = null, queue = [], btnOn = null;
+function stop() { if (audio) { audio.pause(); audio = null; } queue = []; if (btnOn) btnOn.classList.remove('on'); btnOn = null; }
+function play(src, btn, then) {
+  if (audio) { audio.pause(); } if (btnOn) btnOn.classList.remove('on');
+  audio = new Audio(src); btnOn = btn; if (btn) btn.classList.add('on');
+  audio.onended = () => { if (btn) btn.classList.remove('on'); if (then) setTimeout(then, 350); };
+  audio.play().catch(() => {});
+}
+function playAll(list, btn) {
+  stop(); queue = list.slice();
+  const step = () => { const n = queue.shift(); if (!n) { btn.classList.remove('on'); return; } btn.classList.add('on'); play(n.src, n.btn, step); btn.classList.add('on'); };
+  step();
+}
+const root = document.getElementById('sets');
+for (const s of DATA) {
+  const el = document.createElement('section'); el.className = 'set'; el.id = s.id;
+  const tags = [s.voice, ...s.style].map(t => `<span class="tag">${t}</span>`).join('');
+  el.innerHTML = `<div><h2>${nice(s.id)}${tags}</h2><p class="meta">${s.direction}</p>${s.flags.length ? `<p class="meta"><span class="bad" style="display:inline">Cutter flags on the shipped take: ${s.flags.join('; ')}</span></p>` : ''}</div>
+    <div class="all">Play all 12:</div><div class="scroll"><table><thead><tr><th>Item</th><th>Line and cue</th>${M.map(([m, t]) => `<th>${t}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
+  const tb = el.querySelector('tbody'), lists = { take: [], mini: [], full: [] };
+  for (const it of s.items) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="k">${it.key}</td><td class="line">${it.text}<small>${it.cue}</small></td>`;
+    for (const [m] of M) {
+      const td = document.createElement('td'), b = document.createElement('button'); b.className = 'c-' + m;
+      if (it[m]) { b.textContent = `▶ ${it[m + 's'].toFixed(1)} s`; b.onclick = () => { stop(); play(it[m], b); }; lists[m].push({ src: it[m], btn: b }); }
+      else { b.textContent = 'missing'; b.disabled = true; }
+      td.append(b);
+      if (m === 'take' && (it.takeBad || !it[m])) td.insertAdjacentHTML('beforeend', '<span class="bad">flagged: silent in game</span>');
+      tr.append(td);
+    }
+    tb.append(tr);
+  }
+  const bar = el.querySelector('.all');
+  for (const [m, t] of M) { const b = document.createElement('button'); b.className = 'c-' + m; b.textContent = t; b.onclick = () => playAll(lists[m], b); bar.append(b); }
+  const sb = document.createElement('button'); sb.textContent = 'Stop'; sb.style.setProperty('--c', 'var(--muted)'); sb.onclick = stop; bar.append(sb);
+  root.append(el);
+}
+</script>

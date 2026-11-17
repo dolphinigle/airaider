@@ -10,7 +10,7 @@ import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
 import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
-import { activeNodes, buildingOutput, goodValue, nodeEffs, ownGoods, rungsPaid, tierWeight } from '../base';
+import { activeNodes, buildingOutput, goodValue, nodeEffs, ownGoods, rungsPaid, tierWeight, treeOf } from '../base';
 import { questStamp } from '../events/read';
 import { checkChance } from './run';
 
@@ -18,11 +18,15 @@ export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'nightmare'];
 /** D-0804: the War Room's two board upgrades (data: docs/production-chains.html, the War Room's card). */
 export const HARD_NODE = 'special:Hard quests';
 export const NIGHTMARE_NODE = 'special:Nightmare quests';
+/** D-0940: the War Room's upgrade that opens quests for three. */
+export const SQUAD3_NODE = 'special:Squads of three';
 const warRoomRuns = (s: GameState, id: string): boolean => { const b = s.base.buildings['War Room']; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
 /** D-0804: the weekly board holds the hard quest while the Hard quests upgrade is bought and running (D-0801 item 3). */
 export const hardOpen = (s: GameState): boolean => warRoomRuns(s, HARD_NODE);
 /** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
+/** D-0940: squads of three open while the Squads of three upgrade is bought and running. */
+export const squad3Open = (s: GameState): boolean => warRoomRuns(s, SQUAD3_NODE);
 /** The hard quest's shape (three fights, the Immune roll, the Long quest matchup): the hard and the nightmare (D-0804). */
 export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nightmare';
 /** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
@@ -36,25 +40,33 @@ export type DropKind = 'gold' | TicketKind | 'goods';
 export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'];
 
 /**
- * Squad size by the game's progress, 1 → 2 → 3 (D-0293), never above the roster. balance.md (E-0039 r4): size n once the
- * n-th best fighter (merc level, battle skill held) reaches its row's level, so a step comes when the extra fighter can
- * fight (r3: off the top merc's level, squad 3 came with a third fighter at Lv 2–5 and the board's foes tripled).
+ * Squad size by the game's progress, 1 → 2 → 3 (D-0293), never above the roster. balance.md (E-0039 r4): size 2 once the 2nd best
+ * fighter (merc level, battle skill held) reaches its row's level. D-0940: size 3 once the War Room's Squads of three upgrade runs
+ * and the roster holds three fighters (no level asked).
  */
+const fighterLevels = (s: GameState): number[] => s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
 export function squadSize(s: GameState): 1 | 2 | 3 {
-  const lv = s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
+  const lv = fighterLevels(s);
   let size = 1;
   for (const [level, n] of P.quest.squadSize) if ((lv[n - 1] ?? (n === 1 ? 1 : 0)) >= level) size = n;
+  if (squad3Open(s) && lv.length >= 3) size = 3;
   return Math.max(1, Math.min(3, size, s.roster.mercs.length)) as 1 | 2 | 3;
 }
 
+/** The next squad-size step in words for both UIs: `line` follows "Next squad size: N", `short` labels the locked seat. */
+export interface SquadStep { size: number; line: string; short: string }
 /** Read helper (board): the next squad-size step and how far the roster is from it, so the player sees the goal
- *  (E-0039 playtest r5: squad 3 came at "the 3rd best fighter at Lv 6" with nothing on screen saying so). */
-export function nextSquadStep(s: GameState): { size: number; level: number; best: number } | null {
-  const step = P.quest.squadSize.find(([, n]) => n > squadSize(s));
-  if (!step) return null;
-  const [level, n] = step;
-  const lv = s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
-  return { size: n, level, best: lv[n - 1] ?? 0 };
+ *  (E-0039 playtest r5: a step came with nothing on screen saying so). D-0940: squad 3's step is the War Room's upgrade. */
+export function nextSquadStep(s: GameState): SquadStep | null {
+  const size = squadSize(s), lv = fighterLevels(s);
+  const row = P.quest.squadSize.find(([, n]) => n > size);
+  if (row) { const [level, n] = row; return { size: n, line: `once a ${n === 2 ? '2nd' : `${n}th`} fighter reaches Lv ${level} (now Lv ${lv[n - 1] ?? 0})`, short: `Lv ${level} fighter opens this` }; }
+  if (size >= 3) return null;
+  if (!squad3Open(s)) {
+    const tier = treeOf('War Room').find(x => x.id === SQUAD3_NODE)?.tier ?? 2;
+    return { size: 3, line: `with the War Room's Squads of Three upgrade (War Room tier ${tier})${lv.length < 3 ? ` and a 3rd fighter (you have ${lv.length})` : ''}`, short: 'Squads of Three opens this' };
+  }
+  return { size: 3, line: `once a 3rd fighter joins (you have ${lv.length})`, short: 'a 3rd fighter opens this' };
 }
 
 /**

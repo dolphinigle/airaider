@@ -509,7 +509,7 @@ export const P = {
   tickets: {
     curveQ: 0.4,             // D-0464 item 1: the one fixed curve: a star from 1½★ (a found quality: 1★) to 5★ in half steps, weight q^steps, tilted by nothing
     // D-0466 item 2: a lean's strength, the chance it applies (shown by word on the chip)
-    strength: { guaranteed: 1, probably: 0.75, maybe: 0.4 } as Record<'guaranteed' | 'probably' | 'maybe', number>,
+    strength: { guaranteed: 1, likely: 0.85, probably: 0.75, maybe: 0.4 } as Record<'guaranteed' | 'likely' | 'probably' | 'maybe', number>, // D-0946: Likely, given only (the designer: "race ande gender leaning should be bigger, eg 85%")
     // D-0466 items 2, 7 (E-0127 mock tiers): a unit ticket's lean budget by its quality (the board's, Inn's, Market's or drop's star roll:
     // tier = its whole star, a quality of 1 is a plain ticket with no leans): lean count [n, weight], strength weights, lean star range [lo, hi]
     unitBudget: [
@@ -561,7 +561,8 @@ export const P = {
     budgetPerStar: 0.4,      // B2 (D-0477, BT-009, P8; E-0136, E-0138, E-0139): was 0.15; a War Room star is a richer quest (quests.md "Board quality"): a 2★ quest pays about 2x a 1★ late, so the War Room's tiers are a wanted gold sink
     // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
     // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
-    squadSize: [[1, 1], [2, 2], [6, 3]] as [number, number][],
+    // D-0940: squad 3 is no level row: it opens with the War Room's Squads of three upgrade and a third fighter (board.ts squadSize)
+    squadSize: [[1, 1], [2, 2]] as [number, number][],
     dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
     // D-0604 (designer: "harder quests should have LESS combat nodes"): fights 3 / 2 / 2, checks 1 / 2 / 1, the boss in the last fight (was
     // 2 / 3 / 4 fights and 1 / 2 / 2 checks, the quests.md sketch, D-0305); every quest keeps two fights so the retreat between them stays
@@ -673,8 +674,11 @@ innRows: [
     marketNoTrader: [90, 8, 2] as number[],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's quality-star row rises one a point of its output above 1
-    innSeekRows: 2,          // D-0669, D-0690 (E-0270): while the Inn looks for a skill its star odds read this many points of work lower (never below the first row)
-    innSeekBelow: 3,         // D-0712 (E-0290 option B): only a skill whose minimum star is below this can be named on the Wanted notice (Alchemy's 3★ cannot)
+    // D-0939 (D-0946): the Inn's Wanted notice puts a lean of this strength on every Inn recruit's ticket, no price (the odds at the Inn's
+    // full work, the skill rolled from its lowest star up as any skill lean); the Race and Gender notices each a free lean of their own
+    innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
+    innRaceStrength: 'likely' as 'guaranteed' | 'likely' | 'probably' | 'maybe',   // D-0946 (the designer: 85%)
+    innGenderStrength: 'likely' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
     marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
   },

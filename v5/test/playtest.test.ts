@@ -202,11 +202,33 @@ describe('E-0039 playtest r5 fixes', () => {
     const s = newGame({ seed: 5 });
     const step1 = nextSquadStep(s)!;
     expect(step1.size).toBe(squadSize(s) + 1);
-    expect(P.quest.squadSize.some(([lv, n]) => lv === step1.level && n === step1.size)).toBe(true);
+    expect(step1.line).toContain(`Lv ${P.quest.squadSize.find(([, n]) => n === step1.size)![0]}`);
     for (const m of s.roster.mercs) if (m.battle.length) m.level = 20;
     while (s.roster.mercs.filter(m => m.battle.length).length < 3) s.roster.mercs.push({ ...s.roster.mercs.find(m => m.battle.length)!, id: `m${900 + s.roster.mercs.length}` });
+    // D-0940: three Lv 20 fighters are not enough: squad 3 waits on the War Room's Squads of three upgrade, and the board says so
+    expect(squadSize(s)).toBe(2);
+    expect(nextSquadStep(s)!.line).toContain('Squads of Three');
+    const { makeBuilding } = await import('../src/engine/base');
+    const { SQUAD3_NODE } = await import('../src/engine');
+    s.base.buildings['War Room'] = makeBuilding('War Room', 2);
+    Object.assign(s.base.buildings['War Room'].nodes, { t2: 1, [SQUAD3_NODE]: 1 }); // a tier-2 node runs under its tier step
     expect(squadSize(s)).toBe(3);
     expect(nextSquadStep(s)).toBeNull();
+  });
+
+  it('D-0940: squad 3 needs the War Room upgrade and three fighters (any level), never more than the roster', async () => {
+    const { nextSquadStep, squadSize, SQUAD3_NODE } = await import('../src/engine');
+    const { makeBuilding } = await import('../src/engine/base');
+    const s = newGame({ seed: 5 });
+    s.base.buildings['War Room'] = makeBuilding('War Room', 2);
+    Object.assign(s.base.buildings['War Room'].nodes, { t2: 1, [SQUAD3_NODE]: 1 }); // a tier-2 node runs under its tier step
+    const fighter = s.roster.mercs.find(m => m.battle.length)!;
+    s.roster.mercs = [fighter, { ...fighter, id: 'm901' }];
+    expect(squadSize(s)).toBeLessThan(3); // two fighters: no squad 3 with the upgrade
+    expect(nextSquadStep(s)!.line).toMatch(/3rd fighter|Lv/);
+    s.roster.mercs.push({ ...fighter, id: 'm902', level: 1 });
+    for (const m of s.roster.mercs) m.level = 1;
+    expect(squadSize(s)).toBe(3); // three Lv 1 fighters and the upgrade: squad 3
   });
 
   it('End week warns when a need good in stock is below what the need baskets draw (the need goes unserved otherwise)', () => {
