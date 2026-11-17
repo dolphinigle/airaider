@@ -22,7 +22,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
 8. **No item drops anywhere for now** (D-0964). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
-## Item ideas (brainstorm, D-0962, D-0963: no values, drops or sources yet)
+## Item ideas (brainstorm, D-0962, D-0963, D-0965: no values, drops or sources yet)
 **Unit items work on mercs, captives and thralls alike; ticket items work on every ticket: recruit, captive and Material** (D-0963).
 
 Kept:
@@ -40,15 +40,21 @@ Kept:
 4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★). Its steering variant rerolls the ticket with a lean (D-0963).
 5. **Reroll a ticket's stars, keeping its skills** (Divine), with a rarity. Its pair rerolls the skills and keeps the stars.
 6. **Reroll gender**, **reroll race**: tickets only (an existing character is never rerolled); cosmetic, common and cheap.
-7. **Reroll a relic's Type** (Chromatic): very rare.
-8. **A relic recombinator** (Path of Exile).
+7. **Reroll a Type** (Chromatic): very rare. A relic is never rerolled (D-0965), so this works on a Material ticket's Type leans; that reading is still to be confirmed.
+8. **A relic recombinator** (Path of Exile). It is the only relic item, and its result gets a new name (D-0965).
+9. **A healing potion**, which heals an injury (D-0964, D-0965).
+10. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials (D-0965).
 
 The volatile forms of 1 and 2 are chosen risks on a merc; the plain forms stay risk-free (D-0961, D-0962).
 
-Cut for now: add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate.
+Elsewhere: timed base buffs are postponed to FT-016, to be designed with the weekly events; battle tonics, which change a quest's outcome, are FT-015 (D-0965).
+
+Cut for now:
+- add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate (D-0962);
+- raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics included), the Craftsmanship polish (D-0965).
 
 ## Open (not decided)
 - More item ideas (the brainstorm goes on).
 - What each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
-- Relics as a gambling place (D-0960's "maybe"), with the forge's Material currencies.
+- Whether rerolling a Type moves to Material tickets (D-0965).

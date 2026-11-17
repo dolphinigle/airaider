@@ -113,6 +113,25 @@ The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx wa
 - **The designer's shape (2026-11-17, verbatim):** "so for example, balancing wise the "wp cost per merc" for each tiered goods is per tier right? (eg say 0.1 wp for t1, 1 wp for t2, ...) -- when you unlock T2, there should be an upgrade that allows you to increase wood spending to T2 amount, which increases the morale amount apporpriately". So the steps follow the tiers. Once a need's T2 is unlocked, an upgrade lets a T1 item (wood, say) draw at T2's X, and that item then gives Morale to match. The same holds at T3 and T4. Claude's reading: Morale to match means about what a T2 item gives at that X.
 - To design then: whether "more" is a per-item step (x1, x2) or a per-need setting; which needs allow it (food first); how much Morale each step gives; whether it unlocks later by a named upgrade (D-0799, unlock by clicking); how it shows in both UIs. Balance it against the spine (balance.md section 5) like any other draw.
 
+## FT-015 — Battle tonics: consumables that change a quest's outcome, giving the player agency over quests
+
+**Status:** future todo, not designed · **Reported:** 2026-11-17 · **Kept apart from the currency brainstorm** (designer)
+
+While the currency items were being brainstormed (design/currency.md), I proposed a battle tonic: a consumable used on a merc before the squad leaves that buffs it for that one quest, for example more Power, or getting back up once from 0 HP. The designer, 2026-11-17, verbatim: "battle tonic is extremely good idea, it can be used to alter quest outcomes. pls put this idea somewhere, but not part of this brainstorming. but excellent idea, fixes a core issue with quests where player has no agency."
+
+- **The core issue it fixes:** the quest is an autobattle the player only watches. After picking the quest and the squad, the player has no say in how it goes. Tonics let the player spend something to tip a quest they care about.
+- To design then: what tonics exist (Power, a second wind, against a quest's twist or foe class), how they show on the win ring (`estimateQuest`, which simulates the real fight), where they come from and what they cost, and whether the auto-player uses them. Combat: [design/combat.md](design/combat.md); quests: [design/quests.md](design/quests.md).
+
+## FT-016 — Timed base buffs as currency items, designed with the weekly events
+
+**Status:** postponed, not designed · **Reported:** 2026-11-17 · **When:** within v5, together with the events system
+
+In the currency brainstorm (design/currency.md, D-0965) the designer kept items for the base, but as timed buffs: "base ones are good but should instead give a base "buff" for one week (need designing). e.g, buff "+20%" workyard effectiveness for 3 weeks." Then, verbatim: "base ones need thinking and designing later together with the "events" system, should be on the same wavelength. so just postpone but put in the v5 todolist."
+
+- An item gives the base a buff for some weeks, such as +20% Effectiveness at one building for 3 weeks.
+- The buffs and the weekly events (design/events.md: good and bad one-week conditions shown at the start of the week) should be on the same wavelength, so they are designed together.
+- To design then: the list of buffs, how long they last, how they show beside the week's events, and their stars (D-0963: every item has one).
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
