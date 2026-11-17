@@ -40,10 +40,9 @@ Kept:
 4. **Heavy reroll of a ticket** (Chaos), with a rarity floor (e.g. at least 4★). Its steering variant rerolls the ticket with a lean (D-0963).
 5. **Reroll a ticket's stars, keeping its skills** (Divine), with a rarity. Its pair rerolls the skills and keeps the stars.
 6. **Reroll gender**, **reroll race**: tickets only (an existing character is never rerolled); cosmetic, common and cheap.
-7. **Reroll a Type** (Chromatic): very rare. A relic is never rerolled (D-0965), so this works on a Material ticket's Type leans; that reading is still to be confirmed.
-8. **A relic recombinator** (Path of Exile). It is the only relic item, and its result gets a new name (D-0965).
-9. **A healing potion**, which heals an injury (D-0964, D-0965).
-10. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials (D-0965).
+7. **A relic recombinator** (Path of Exile). It is the only relic item, and its result gets a new name (D-0965).
+8. **A healing potion**, which heals an injury (D-0964, D-0965).
+9. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials (D-0965).
 
 The volatile forms of 1 and 2 are chosen risks on a merc; the plain forms stay risk-free (D-0961, D-0962).
 
@@ -51,10 +50,9 @@ Elsewhere: timed base buffs are postponed to FT-016, to be designed with the wee
 
 Cut for now:
 - add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate (D-0962);
-- raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics included), the Craftsmanship polish (D-0965).
+- raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics and rerolling its Type included), the Craftsmanship polish (D-0965).
 
 ## Open (not decided)
 - More item ideas (the brainstorm goes on).
 - What each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
 - Where they come from and how many of each rarity a game hands out (FT-010 step 3).
-- Whether rerolling a Type moves to Material tickets (D-0965).

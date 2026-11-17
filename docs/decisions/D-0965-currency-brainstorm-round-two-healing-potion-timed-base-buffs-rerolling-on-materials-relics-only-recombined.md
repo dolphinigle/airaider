@@ -46,5 +46,5 @@ Still a brainstorm: no values, drops or sources (D-0962, D-0964).
 
 ## Consequences
 
-- D-0962 item 7 (reroll a relic's Type) falls under point 4. My reading: it moves to Materials, as a reroll of a Material ticket's Type leans before it is forged. This is to be confirmed with the designer.
+- D-0962 item 7 (reroll a relic's Type) is cut. I asked whether it moves to Material tickets; the designer, verbatim: "reroll a relic type should be removed."
 - [docs/design/currency.md](../design/currency.md)'s brainstorm list is updated; FT-015 and FT-016 are in [docs/future-todo.md](../future-todo.md).
