@@ -65,3 +65,11 @@ The designer (verbatim): "our previous experiment of making them trying to sound
 - Archetype-led directions with per-item cues make one stock voice play different people (genki, kuudere, icy, aloof noble best); temperament words work; raspy works on both genders.
 - Pitch: only the extremes move (very deep, very light); plain deep and light, and age words, do nothing audible.
 - Fast speech never works on gpt-realtime-2.1, in any wording (auctioneer, one breath, hyphen-joined lines).
+
+**The designer before the redo (2026-11-17, verbatim):** "archetype x gender is good. temperament x gender also good. But ehe existing dialogues some doenst reallyw ork. for example, for thins like ...! etc i think you need to give voice direction, like what are they supposed to say here? actually i think you should xperiment a little first with the grunts so you know the rules. before that /compact first. ALSO some of the dialogues have to be rewritten, especially the ones that are longer than 5s? these are supposed to be quips not full sentences. so longest is like 3-4 words (eg chuunibyou ones CAN) but most should be 1-2. QUIPS!"
+
+**Next, in order:**
+1. A grunt lab (round 6): how to write and cue the six wordless sounds so the model voices a real sound. A bare "...!" or "Hm." gives it nothing to say: the item text must be a sayable sound ("Hngh!", "Hah!", "Tch.") and the cue must say what the mouth does (a sharp gasp through the teeth, a grunt from the chest). Find the rules, write them into the writer brief.
+2. Rewrite the lines as QUIPS: most 1 to 2 words, at most 3 to 4 (chuunibyou and other theatrical archetypes may); every clip from E-0293 over about 5 s gets rewritten; lines are a merc's quick reply, not a sentence.
+3. Writers revise all 255 sets (archetype x gender, D-0761, incl. chuunibyou hero and villain, D-0955) to archetype-led directions and the D-0954 toolbox (no fast speech).
+4. The per-item run on full (about $9), port, then 40 thrall sets (temperament x gender, about $1.40; the designer: "temperament x gender of course").
