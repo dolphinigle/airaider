@@ -45,7 +45,7 @@ export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { FindView, ForgePreview, ForgeStep, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
-export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph } from './data';
+export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph, BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, ELITE_TEXT, type BattleItemDef, type EliteMod } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, qualityGlyph, raceLabel, skillGlyph, traitGlyph } from './data';
 export type { IconShape } from './data';
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './base';
@@ -64,7 +64,7 @@ export type { BoostView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
-export { checkChance, checkPreview, gateChance, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, worldView, hardOpen, nightmareOpen, squad3Open, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
+export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, worldView, hardOpen, nightmareOpen, squad3Open, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
 export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesFor, rulesOf, traitWants } from './fight';
 export type { FighterView, Matchup } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, mercRing, needNotes, prepPending, prestigeBreakdown, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';

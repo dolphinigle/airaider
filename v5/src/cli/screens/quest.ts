@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 import { chipText } from './fight';
@@ -34,10 +34,32 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `     mods: ${q.mods.join(', ') || 'none'} · gold ${questGold(q)} · budget ${q.budget}`,
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
+    ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) softens it for the whole squad`] : []), // D-0982
+    ...(q.itemDrop ? [`     on a win: a consumable, ${itemLabel(q.itemDrop)}`] : []), // D-0996
+    `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}` : 'none (an easy quest)'}`, // D-0991
   ];
   if (picked) {
     const pv = checkPreview(s, q, s.quest.plan.squad);
     if (pv.length && s.quest.plan.squad.length) out.push(`     checks: ${pv.map(c => `${c.skill}: ${c.name} at ${c.level} → ${pct(c.chance)}${c.failsQuest ? ' (fail ends it)' : ''}`).join(' · ')}`);
+  }
+  return out;
+}
+
+/**
+ * D-0993 (the artifact section 3): each squad merc's battle item and its options, with the odds each would read (the ring counts the
+ * pack) and why one cannot be picked (greyed in the GUI). Pick with it<n>k<k>, clear with it<n>x.
+ */
+function packView(s: GameState, q: Quest): string[] {
+  const plan = s.quest.plan, squad = plan.squad.length === q.size ? plan.squad : shownSquad(s, q), items = packOf(s, q) ?? {};
+  const out = [`Pack (one battle item a merc; its goods come out of this week's stock): ${Object.keys(items).length ? `odds packed ${pct(estimateQuest(s, q, squad, undefined, items).win)}, nothing packed ${pct(estimateQuest(s, q, squad).win)}` : `nothing packed: ${pct(estimateQuest(s, q, squad).win)}`}`];
+  for (const id of plan.squad) {
+    const name = s.roster.mercs.find(m => m.id === id)?.name ?? id, opts = itemOptions(s, id), cur = items[id];
+    if (!opts.length) { out.push(`  ${name}: ${arsenalOpen(s) ? 'no item it can carry is unlocked' : 'no items (build the Arsenal)'}`); continue; }
+    out.push(`  ${name}: ${cur ? `${BATTLE_ITEM[cur]?.name} packed` : 'empty slot'}`);
+    for (const o of opts) {
+      const odds = o.ok ? ` → ${pct(estimateQuest(s, q, squad, undefined, { ...items, [id]: o.id }).win)}` : '';
+      out.push(`     ${o.picked ? '*' : '-'} ${o.name} (${o.who === 'any' ? 'anyone' : o.who}) ${o.costText}${odds}${o.answers.length ? ` · answers ${o.answers.join(', ')}` : ''}${o.why ? ` · CAN'T: ${o.why}` : ''} · ${o.text}`);
+    }
   }
   return out;
 }
@@ -65,6 +87,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     for (const l of lockedPlaces(s)) out.push(`  ${l.next ? 'NEXT WEEK' : 'LOCKED'} ${l.title}: ${l.line}`); // D-0804: the places the War Room's upgrades open
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
     out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
+    if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // D-0940: squad 3 by the War Room's upgrade
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
@@ -78,7 +101,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} ${starText(run.quest.star)} · ${line}`,
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
-      `Banked: ${run.banked.gold} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.map(t => `, ${ticketShown(t)}`).join('')}`,
+      `Banked: ${run.banked.gold} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.map(t => `, ${ticketShown(t)}`).join('')}${(run.banked.items ?? []).map(x => `, ${itemLabel(x)}`).join('')}`,
+      ...(run.items ? [`Packed: ${Object.entries(run.items).map(([u, i]) => `${unitName(s, u)} ${BATTLE_ITEM[i]?.name}${run.spent?.[u] ? ' (used)' : ''}`).join(' · ')}${run.quest.elite ? ` · ${run.quest.elite} ${run.soft ? 'softened' : 'in full'}` : ''} · upkeep ${packText(run.upkeep ?? {})}`] : run.quest.elite ? [`Elite: ${run.quest.elite} in full (no softener packed)`] : []),
       ...run.log.slice(-8).map(l => '  ' + l),
       ...nextCheck(s),
     ];
@@ -88,7 +112,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (!run) return ['(no quest)'];
     const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
     return [
-      `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns`,
+      `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...checksLine(s),
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
       ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
