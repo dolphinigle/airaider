@@ -314,7 +314,7 @@ describe('work and production (B9–B14, B28)', () => {
     week(s);
     const made = s.base.flows.linen!.made;
     expect(made).toBeGreaterThan(0);
-    expect(s.base.flows.flax!.used).toBeCloseTo(made);
+    expect(s.base.flows.flax!.used).toBeCloseTo(made * inputShare('linen', ['flax'])); // D-0915 (E-0365): an input at the recipe's share
   });
   it('B13: a raw gatherable\'s yield upgrade of tier 2 or above costs some of that good; a workshop recipe and a tier-1 good do not (D-0644)', () => {
     const grain = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:grain')!, 0);
@@ -542,7 +542,7 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(moraleLevelFor(0)).toBe(2);
     expect(moraleLevelFor(-2)).toBe(1);
     expect(moraleLevelFor(7.6)).toBe(9); // D-0936 (E-0365): the climbing requirement
-    expect(moraleLevelFor(44.9)).toBe(13);
+    expect(moraleLevelFor(49.9)).toBe(13);
     expect(moraleLevelFor(219)).toBe(19);
     expect(moraleLevelFor(220)).toBe(20);
   });

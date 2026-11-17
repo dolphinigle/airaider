@@ -156,7 +156,7 @@ export const P = {
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
     tierStepMod: 0.05,       // D-0643 (E-0230): each tier step T2–T4, small (was 0.15; D-0639 first set 0; the designer's "you can still add small eff (eg +5%)")
     toggleMod: 0.25,         // D-0639 (E-0230): each running toggle (was 0.08; the designer's "eg 25%" so running one is worth the good it eats)
-    relicModPerPoint: 0.01,  // balance.md: relic +1% a slot-score point
+    relicModPerPoint: 0.03,  // E-0365 (balance.md s5 off-budget 5: the building relic added 0-1% in play): +3% a slot-score point (was 0.01), so a placed relic counts toward the +40/+50% late bands
     relicModCap: 0.15,       //   capped at +15%
     // worker mods (D-0298, D-0302, D-0320): they add up
     diligentMod: 0.1,        // D-0298: Diligent +10% home output
@@ -188,7 +188,7 @@ export const P = {
     // gold, both compounding ("a +5% effectiveness at increasingly astronomical prices"); every number a placeholder for the balancer
     boost: {
       pct: 0.05,             // D-0549 ("e.g., a +5% effectiveness"): each copy adds this to that good's Effectiveness at that building (tiles.ts boostMods)
-      gold: 400,             // the first copy's gold ...
+      gold: 100,             // the first copy's gold ... E-0365 (balance.md s5 off-budget 4: no boost bought in any 240-week bench, payback 193-390 weeks): 400 -> 100
       goldGrowth: 1.5,       // ... each next copy this many times the last ("effectivenss shoudl ALSO cost stupid gold as end game gold sink")
       prestige: 5,           // the first copy's Prestige held ...
       prestigeGrowth: 1.25,  // ... each next copy this many times the last (tree.ts boostCost)
@@ -198,7 +198,7 @@ export const P = {
     // (research-screen.md "Engine tree changes": $120, then x1.25 a level, +5% a level)
     goldBranch: {
       pct: 0.05,             // each level +5% of the building's output (added to its mods, rules.ts buildingMods)
-      baseGold: 120,         // the first level's gold
+      baseGold: 60,          // the first level's gold; E-0365 (balance.md s5 off-budget 4: payback 58-117 weeks): 120 -> 60, a late gold sink
       growth: 1.15,          // each next level costs this many times the last; E-0355: 1.25 -> 1.15 (with gold levels bought from idle gold at last, x1.25 ran their price past the idle gold by week 180)
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
@@ -284,7 +284,8 @@ export const P = {
     // Lv 3-6 keep BT-002's 1.5 / 2.5 / 3 / 3.5. Was 4 / 4.5 / 5 at Lv 7-9, 18 / 27 / 35 / 42 / 44 at Lv 10-14, 60 / 73 / 87 / 95 / 125 / 165
     // E-0365 x3: the 1.36x-a-level curve left Lv 10-15 too cheap (Morale 31 / 87 at weeks 60 / 120 for a mean Lv 8 / 11): the middle
     // rises toward main's and past it, the top keeps 220 (the Lv 19 -> 20 step, 60, is 120x the Lv 4 -> 5 one and 9x the Lv 9 -> 10 one)
-    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4.1, 5.6, 7.6, 14, 20, 27, 35, 45, 58, 75, 95, 120, 160, 220],
+    // E-0365 x5: at the gate 21-24% and Morale-walled 9% (windows 25-40%, 10-40%): Lv 10-17 up about 15%
+    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4.1, 5.6, 7.6, 16, 23, 31, 40, 50, 63, 78, 97, 120, 160, 220],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
@@ -416,7 +417,7 @@ export const P = {
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
     marketGoodsQty: 5,       // sketch: units in one goods ware
-    marketStandingQty: [5, 8, 12, 16], // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
+    marketStandingQty: [5, 6, 8, 10], // E-0365 (D-0916: home goods the norm; the guide's first lever, the stall's stock): was 5 / 8 / 12 / 16 by Market tier // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
     marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
     // D-0795 (designer: "make market RARELY sell tickets, especially when unstaffed"): the week's wares are goods; at most one of them
@@ -556,7 +557,7 @@ export const P = {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
     budgetDifficulty: { easy: 2.5, medium: 4.5, hard: 7.5, nightmare: 11 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
     budgetLevelCap: 15,
-    budgetPerLevel: 0.05,    // E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
+    budgetPerLevel: 0.035,   // E-0365 (balance.md s5 off-budget 3: medium pay 4.1 spines at Lv 1, 8.7 at Lv 14; idle gold after week 120 43-70%): 0.05 -> 0.035, toward a flat multiple; E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.4,      // B2 (D-0477, BT-009, P8; E-0136, E-0138, E-0139): was 0.15; a War Room star is a richer quest (quests.md "Board quality"): a 2★ quest pays about 2x a 1★ late, so the War Room's tiers are a wanted gold sink
     // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
     // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
@@ -592,7 +593,9 @@ export const P = {
     // share, so easy's two fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three
     // at 2.4 each two thirds of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120); medium's
     // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
-    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.8, nightmare: 3.3 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    // E-0365 (D-0917): hard 2.8 -> 3.2, nightmare 3.3 -> 3.5: with the flat Morale price the squads level faster and hard's shown odds in
+    // weeks 41-80 read 79-83% at 3.0 (window 50-62%), nightmare 51-58% (aim 27-42% to week 120); 0.1 is about 10 points of a plain squad's odds (E-0220)
+    enemyBudget: { easy: 1.9, medium: 2.3, hard: 3.2, nightmare: 3.5 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player

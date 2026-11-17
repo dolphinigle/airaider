@@ -20,7 +20,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleW
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
-import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, inputShare, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -108,7 +108,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
 
 /**
  * D-0549: make what the week's tile plan says (tiles.ts planTiles, run against this stock by buildingWp): each tile's units in, its
- * recipe's inputs out (one unit each a unit made); the boosts are in the plan's units. `starved`: each good a tile skipped for short
+ * recipe's inputs out (inputShare of a unit each a unit made, D-0915); the boosts are in the plan's units. `starved`: each good a tile skipped for short
  * inputs, with the inputs short. On Auto, the planner's paint stays on the tiles.
  */
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {
@@ -122,7 +122,8 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
       for (const x of r.needs ?? []) flowLine(s, x, 0, b.name, `used to make ${r.good}`, `${r.good} not made: not enough ${(r.needs ?? []).join(' or ')}`);
     }
     if (r.units <= EPS) continue;
-    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - r.units; flow(s, x, 'drawn', r.units); flowLine(s, x, -r.units, b.name, `used to make ${r.good}`); }
+    const used = r.units * inputShare(r.good, r.recipe); // D-0915 (E-0365): each input at the recipe's share, as the plan counted it
+    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - used; flow(s, x, 'drawn', used); flowLine(s, x, -used, b.name, `used to make ${r.good}`); }
     s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
     flow(s, r.good, 'made', r.units);
     add(made, r.good, r.units);
