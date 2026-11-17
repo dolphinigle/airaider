@@ -1,4 +1,6 @@
-# Currency items
+# Consumables (the Inventory)
+
+File name kept as currency.md because accepted records link to it. The player-facing name is **Consumables**, kept in the **Inventory** (D-0970).
 
 > **The key decision document for the Inventory system is the artifact "Inventory System": https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd** (the designer, 2026-11-17: "the artifact shoudl be the key decision document for the INVENTORY system. currency is part of them"). It marks each rule decided, proposal or open. This page mirrors what is decided; proposals live there until the designer rules.
 Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Being designed with the designer from 2026-11-17; nothing is built yet.
@@ -69,6 +71,14 @@ Cut:
 - raising Morale, the Warden's draught, rerolling the quest board, the lucky coin, the ward charm, rerolling a relic (Divine for relics and its Type included), the Craftsmanship polish (D-0965);
 - the ticket recombinator, the writ of freedom, Blessed for Materials, salvaging a relic, the exchange recipe (D-0966);
 - the death ward, raising a ticket's level, rerolling a slot's Type (D-0967).
+
+## Decided by D-0970
+- **Name:** Consumables, in the Inventory. "Currency" is not a player-facing word for them.
+- **The Warehouse's key event:** the week after it first stands, one free consumable (like Market Day). No gift at build.
+- **Rarity:** 4★ is the rarest regular tier; 5★ is Legendary and extremely rare. The 5★ skill raise is the Mirror of Kalandra tier, most games never see one. Each consumable shows a rarity word, Common to Legendary (Claude's words: 1★ Common, 2★ Uncommon, 3★ Rare, 4★ Epic, 5★ Legendary).
+- **Never a chore:** rare and valuable enough that using one is a moment.
+- **Sources:** hard and nightmare quests, the request board, Prestige tier rewards, events, the staffed Market.
+- **UI:** any plain screen (prototype). Images later with OpenAI once the list is full; placeholders or a few Batch sheets of 9 tiles until then.
 
 ## Open (not decided)
 - Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
