@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, newGame, pullCards, pullOrRevealText, step } from '../engine/index';
+import { P, choices, inventoryView, newGame, pullCards, pullOrRevealText, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
@@ -30,6 +30,8 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
        cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
+       cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
+       cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
@@ -211,6 +213,24 @@ async function main(): Promise<void> {
       const r = step(s, { t: 'place', building: building ?? '', plot: Number(plot) - 1 });
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'inv': case 'use': { // D-0970, D-0976: the Inventory (text parity with the GUI's tiles and target picker): the same open and use choices
+      s = load(path);
+      const n = Number(rest[0]), k = cmd === 'use' ? Number(rest[rest[1] === 'on' ? 2 : 1]) : NaN;
+      if (s.screen.name !== 'inventory') { const t = await openByName(s, 'inventory', (x, c) => play(x, c, false)); if (!t) { save(path, s); console.log(`! The Inventory can't open from ${s.phase}/${s.screen.name}${s.phase === 'plan' ? ' (build a Warehouse first)' : ''}.`); return; } s = t; }
+      if (Number.isFinite(n) && n > 0) {
+        const row = inventoryView(s)[n - 1];
+        if (!row) { save(path, s); console.log(`! No consumable ${n} (\`cli inv\` lists them).`); return; }
+        if (s.screen.id !== row.key) s = await play(s, { id: 'iv', label: `Open ${row.name}`, cmd: { t: 'open', screen: 'inventory', id: row.key } }, false);
+        if (cmd === 'use') {
+          const c = textChoices(s).find(x => x.id === `iu${k}`);
+          if (!c) { save(path, s); console.log(`! Target ${rest[2] ?? '?'} can't take it now (\`cli inv ${n}\` lists the lit targets).`); return; }
+          s = await play(s, c);
+        }
+      }
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));
       return;

@@ -18,6 +18,8 @@
 
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
+import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, itemTargets, unitOf, type UseTarget } from '../engine/index';
+import type { Stack } from '../engine/types';
 import { isDread } from '../engine/base/tree';
 import {
   P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
@@ -64,6 +66,10 @@ export const HABITS = {
   seekStar: 3,            // E-0368 (D-0937, D-0951): the Wanted notice names a Job skill whose best holder is under this star
   jobStarBonus: 2,        // E-0368 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
+  warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
+  warehouseIdle: 25,
+  combineWant: 50,        // D-0968: the Warehouse's steps to the Combinator and the Combinator itself while two loose relics fit no open slot
+  attrSpread: 40,         // D-0966: the attribute trade on a unit whose highest and lowest rolled attributes stand this far apart (tenths)
   keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
   forgeWant: 30,          // D-0427, D-0802: the forge (Materials drop only once it is open): the Forge's research and build score this much more
@@ -538,7 +544,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? combineAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1760,7 +1766,7 @@ function sellAct(s: GameState): Act | null {
     const c = [...cs].filter(x => !(x.cmd.t === 'sell' && placed.has(x.cmd.id))).sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)))[0];
     if (c) return { at, cmd: c.cmd };
   }
-  const loose = ro.relics.filter(r => !r.slot).sort((a, b) => a.star - b.star);
+  const loose = ro.relics.filter(r => !r.slot && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => a.star - b.star); // D-0968: not one on the combinator
   if (loose.length > HABITS.keepRelics) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
   const mats = [...ro.materials].sort((a, b) => a.star - b.star);
   // BT-011: a player who never forges sells every Material
@@ -1822,6 +1828,80 @@ function starvesNeed(s: GameState, building: string): boolean {
 /** An all-in avenue (weight at the focus line) is researched sooner. */
 const focusBonus = (b: string): number => (avenueWeight(b) >= HABITS.avenueFocus ? HABITS.avenueFocusBonus : 0);
 
+/**
+ * D-0968: the Warehouse's nodes: a tier step or a Guild Vaults level while what it saves a week (its +10% effectiveness on decay, read
+ * as the Vaults' saving) pays it back within HABITS.vaultPaybackWeeks; the steps to the Combinator and the Combinator while two loose
+ * relics fit no open slot (they would sell otherwise).
+ */
+function warehouseNodeScore(s: GameState, kind: string, n: { id?: string }, cost: number): number {
+  const pays = cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0;
+  const ct = treeOf(P.inventory.building).find(x => x.id === COMBINE_NODE)?.tier ?? 3;
+  if (n.id === COMBINE_NODE) return combineWanted(s) ? HABITS.combineWant : 0;
+  if (kind === 'tier') return Math.max(pays, combineWanted(s) && Number((n.id ?? 't9').slice(1)) <= ct ? HABITS.combineWant : 0);
+  return pays;
+}
+/** D-0968: two loose relics no open slot takes (the ones the player would sell). */
+const unplaceable = (s: GameState): Relic[] => s.roster.relics.filter(r => !r.slot && !slotFits(s, r).some(f => f.fits && (!f.cur || (f.score ?? 0) > (f.now ?? 0))));
+const combineWanted = (s: GameState): boolean => !HABITS.ignoreOptional && unplaceable(s).length >= 2;
+/** D-0968: put the two best unplaceable loose relics on the combinator when the gold covers it with two reserves left. */
+function combineAct(s: GameState): Act | null {
+  if (!combinatorOpen(s)) return null;
+  const at: Target = { screen: 'building', id: P.inventory.building }, on = s.inv?.combine ?? [];
+  const xs = unplaceable(s).filter(r => !on.includes(r.id)).sort((a, b) => b.craftsmanship - a.craftsmanship);
+  const mine = s.roster.relics.filter(r => on.includes(r.id));
+  if (on.length >= 2 || !xs.length || mine.length + xs.length < 2) return null;
+  const pair = [...mine, ...xs].slice(0, 2) as [Relic, Relic];
+  if (s.gold - combineCost(pair[0], pair[1]) < goldReserve(s) * 2) return null;
+  return listed(s, at, { t: 'combine', relic: xs[0]!.id, on: true });
+}
+
+// ------------------------------------------------------------ consumables (D-0976: the auto-player uses them as a sensible player would)
+
+/** The skill a unit works its Job at (null: no Job, or a Job with no skill). */
+const jobSkill = (s: GameState, m: Merc): string | null => { const j = jobOf(s, m.id); return j ? JOBS[j.building]?.[j.job]?.skill ?? null : null; };
+/** How much a skill matters to a unit: its fighting skill or its Job's skill most, then by level. */
+const skillUse = (s: GameState, m: Merc, k: string): number => (m.battle[0]?.skill === k ? 3 : jobSkill(s, m) === k ? 3 : 0) + (m.skills[k as never] ? (m.skills[k as never] as { level: number }).level / 20 : 0) + (m.thrall || m.captive ? 0 : 0.5);
+const levelGain = (t: UseTarget): number => { const x = /(\d+) → (\d+)/.exec(t.odds); return x ? Number(x[2]) - Number(x[1]) : 0; };
+/**
+ * A sensible player's pick for one stack (null: keep it for later): raise or feed the skill a unit fights or works with; a tome on a
+ * merc Morale is not holding back; heal the badly hurt; Exalt the best recruit Unknown; Add a skill where it fills a hole; redo a
+ * weak attack; trade attributes on a lopsided unit; the gambles only where they cannot lose (a volatile raise on a skill at its
+ * minimum, a volatile Add on a unit with no starred skill). Annul and the cosmetic rerolls are kept (taste, not balance).
+ */
+function itemPick(s: GameState, it: Stack, ts: UseTarget[]): UseTarget | null {
+  const ok = ts.filter(t => t.ok), unit = (t: UseTarget): Merc | undefined => (t.target.unit ? unitOf(s, t.target.unit) : undefined);
+  const best = (xs: UseTarget[], f: (t: UseTarget) => number): UseTarget | null => xs.length ? xs.reduce((a, b) => (f(b) > f(a) ? b : a)) : null;
+  switch (it.kind) {
+    case 'raise':
+      if (it.form === 'volatile') return best(ok.filter(t => /no change/.test(t.odds)), t => skillUse(s, unit(t)!, t.target.skill!));
+      if (it.form === 'random') return best(ok.filter(t => !unit(t)!.thrall && /: (\d+) of (\d+)/.test(t.odds) && Number(/(\d+) of (\d+)/.exec(t.odds)![1]) * 2 >= Number(/(\d+) of (\d+)/.exec(t.odds)![2])), t => unit(t)!.level);
+      return best(ok.filter(t => skillUse(s, unit(t)!, t.target.skill!) >= 3), t => skillUse(s, unit(t)!, t.target.skill!));
+    case 'skillXp':
+      if (it.form === 'random') return best(ok.filter(t => !unit(t)!.captive), t => unit(t)!.level);
+      return best(ok.filter(t => levelGain(t) > 0 && skillUse(s, unit(t)!, t.target.skill!) >= 3), t => levelGain(t) * 10 + skillUse(s, unit(t)!, t.target.skill!));
+    case 'tome': return best(ok.filter(t => levelGain(t) > 0 && !unit(t)!.thrall), t => levelGain(t) * 10 + unit(t)!.level);
+    case 'heal': return best(ok.filter(t => (unit(t)?.injuries.length ?? 0) >= 2), t => unit(t)!.injuries.length * 10 + unit(t)!.level);
+    case 'exalt': return best(ok.filter(t => s.roster.tickets.find(x => x.id === t.target.ticket)?.kind !== 'material'), t => s.roster.tickets.find(x => x.id === t.target.ticket)?.star ?? 0);
+    case 'addSkill':
+      if (it.form === 'volatile') return best(ok.filter(t => !/removes one of [A-Z]/.test(t.odds)), t => unit(t)!.level);
+      return best(ok.filter(t => !unit(t)!.thrall), t => unit(t)!.level);
+    case 'rerollAttack': return best(ok.filter(t => { const m = unit(t)!, b = m.battle[0]; return !!b && !m.thrall && b.mods.length < modal(m.skills[b.skill]?.star ?? 1); }), t => unit(t)!.level);
+    case 'attrTrade': return best(ok.filter(t => { const m = unit(t)!, v = Object.values(m.attrs); return !m.captive && Math.max(...v) - Math.min(...v) >= HABITS.attrSpread; }), t => unit(t)!.level);
+    default: return null;
+  }
+}
+/** The mod count most often dealt at a skill star (P.fight.modOdds). */
+const modal = (star: number): number => { const o = P.fight.modOdds[star] ?? P.fight.modOdds[Math.floor(star)] ?? [100]; return o.indexOf(Math.max(...o)); };
+/** D-0976: use the rarest consumable that has a sensible target now (one use a pick; the Inventory's screen, its stack opened). */
+function itemAct(s: GameState): Act | null {
+  if (!inventoryOpen(s) || HABITS.ignoreOptional) return null;
+  for (const it of [...(s.inv?.stacks ?? [])].filter(x => x.n > 0)) {
+    const key = itemKey(it), t = itemPick(s, it, itemTargets(s, key));
+    if (t) { const a = listed(s, { screen: 'inventory', id: key }, { t: 'useItem', key, ...t.target }); if (a) return a; }
+  }
+  return null;
+}
+
 function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: number): number {
   const sec = Object.values(BUILDINGS).find(b => b.name === id)?.category ?? '';
   const injured = s.roster.mercs.some(m => m.injuries.length);
@@ -1845,6 +1925,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // E-0355 (D-0808: Materials drop only once it stands): the Forge once two Prestige buildings stand (+ forgeWant): at the default 10 and
   // the no-hands cut it was researched on 1 of 6 seeds by week 120
   else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;
+  else if (id === P.inventory.building) v = (s.inv?.stacks ?? []).some(x => x.n > 0) ? HABITS.warehouseWant : HABITS.warehouseIdle; // D-0976: it opens the consumables the ladder paid
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
@@ -1904,6 +1985,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
   // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
   const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || bs.tier < placeTier(b); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
+  if (b === P.inventory.building) return warehouseNodeScore(s, kind, n, cost); // D-0968
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
   // D-0940: Squads of three once three fighters are fit to go, and the War Room's tier-2 step that opens it (E-0367: at the 70 of the

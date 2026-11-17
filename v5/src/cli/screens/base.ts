@@ -16,6 +16,8 @@ import {
 import { PORTIONS_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
+import { INVENTORY, warehouseLines } from './inventory';
+import { inventoryLine } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
@@ -87,6 +89,7 @@ const BASE: Render = s => {
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
   const free = basePlots(s).filter(p => !p.building).map(p => p.plot + 1);
+  out.push(inventoryLine(s)); // D-0968, D-0970: the Inventory, or the lock until the Warehouse stands
   out.push(`Free plots: ${free.join(', ')} (cli move <building> <plot>: show only, a plot changes no number)`);
   const bl = buildable(s);
   // E-0039 playtest r2: an unaffordable build said nothing of what it lacked (its choice just stayed off the list)
@@ -146,6 +149,7 @@ const BUILDING: Render = s => {
   const out = [
     `${b.name} (${def.category}) ${pips(b.tier)}${tier < b.tier ? ` (runs at ${pips(tier)})` : ''}${b.eff < 1 ? ` · efficiency ${pct(b.eff)}` : ''}${k.workText ? ` · ${k.workText} this week (${r1(s.base.output[b.name] ?? 0)} last week)` : ''}`,
     ...(note ? [`  ${note}`] : []),
+    ...warehouseLines(s), // D-0968: the Warehouse's decay and combinator
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
     ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
     ...(workDoes(s, b.name) ?? []).map(l => `  ${l}`), // what a service building's work buys (the Inn, the Market)
@@ -345,5 +349,5 @@ const PRESTIGE: Render = s => {
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),
-  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE,
+  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY,
 };

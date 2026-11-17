@@ -140,7 +140,7 @@ export function xpOf(star: number): number {
   return Math.round(Math.sqrt(lo * hi));
 }
 /** Exalt's new lean's strength by its star (P.inventory.exaltStrength by the whole part). */
-const exaltStrength = (star: number): Strength => P.inventory.exaltStrength[Math.min(4, Math.max(1, Math.floor(star))) - 1]!;
+const exaltStrength = (star: number): Strength => P.inventory.exaltStrength[Math.min(5, Math.max(1, Math.floor(star))) - 1]!;
 
 // ------------------------------------------------------------ state and draws
 

@@ -3,7 +3,7 @@
 File name kept as currency.md because accepted records link to it. The player-facing name is **Consumables**, kept in the **Inventory** (D-0970).
 
 > **The key decision document for the Inventory system is the artifact "Inventory System": https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd** (the designer, 2026-11-17: "the artifact shoudl be the key decision document for the INVENTORY system. currency is part of them"). It marks each rule decided, proposal or open. This page mirrors what is decided; proposals live there until the designer rules.
-Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Being designed with the designer from 2026-11-17; nothing is built yet.
+Rare items that grow a merc the player already has (raise a skill's star, add a skill): the goals, then the items as they are designed (FT-010, FT-012, forge.md rule 8). Designed with the designer from 2026-11-17; **built 2026-11-18 (D-0976, D-0977, D-0978): see "Built" below.**
 
 Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](mercs.md); the Material currencies (Reforge, Lift, Add) in [forge.md](forge.md) rule 8; the spine's worker star (D-0937, D-0950, D-0951) in [balance.md](balance.md); Prestige rewards in [prestige.md](prestige.md).
 
@@ -24,7 +24,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 6. **Items are used instantly, with no building**, on any target wherever the unit is (D-0964).
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
-8. **No item drops anywhere for now** (D-0964).
+8. **No item drops anywhere for now** (D-0964). **D-0976: for now they come only from the Prestige ladder** (its small rungs, D-0977) and the Warehouse's key event.
 9. **The inventory opens with the Warehouse** (D-0968): before it stands, items cannot be seen or used. Items and the inventory are the last layer of features built (D-0968). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
 ## The approved items (D-0962, D-0963, D-0965, D-0966, D-0967: no values, drops or sources yet)
@@ -96,6 +96,22 @@ Cut:
 ## Decided by D-0974
 - **The in-between tiers are the lower word plus "+":** Common+, Uncommon+, Rare+, Epic+, Legendary+, Mythic+ (thirteen tiers). **The top tier is Mythic++** (D-0975, was X-Mythic), in the inverse of Common's colour. The words are shown next to each consumable in game and translated. Colours: Claude's proposal in the artifact.
 
+## Built (D-0976, D-0977, D-0978; `v5/src/engine/inventory/`, `P.inventory`)
+
+- **The Warehouse** (D-0968): a staffless building (no Job, no relic slot, no gold levels), in the Quest and other group, its research a root in the Prestige tab, built at the tier-2 price. It works the week it stands: E = 1 + 10% a tier step + 10% a Guild Vaults level (its repeatable tier-4 research) divides every decay rate ([base.md](base.md) "Decay"). **Building it opens the Inventory**; until then the base shows "Inventory 🔒 Build a Warehouse to open the Inventory" and a consumable won is kept ("kept until you build a Warehouse").
+- **Its key event,** The Warehouse Opens, the week after it first stands: one free Uncommon consumable, its line explaining the Inventory ([events.md](events.md)).
+- **Sources: the Prestige ladder only** (D-0976): its three small rungs of each cycle pay one consumable each, drawn by rarity, the rarer tiers only on later rungs (D-0977; [prestige.md](prestige.md) "The ladder"). The next rung names its consumable and rarity in both UIs.
+- **Every approved consumable** with D-0972's rarities and D-0973's half stars (a half star at the "+" tier between its neighbours). The thirteen words Common to Mythic++ and their colours (D-0974, D-0975) show on every tile.
+  - **Raise a skill's star:** +½★ a use, up to its star, level and XP kept; specific (one per skill), generic (the player picks the skill), random (a random held skill, nothing if it is at or above the star), volatile (specific or generic, 50% +½★ / 50% −½★, never below the skill's minimum). Mercs and thralls.
+  - **Add a skill** (craft, martial, volatile): the new skill at level 1, its star on the recruit curve from the item's star up (1★: the whole curve), at least the skill's minimum. Craft: a random specific skill, for a unit with fewer than 3. Martial: a random class for a unit with no combat skill; it fights with it (its attack dealt, the AI picks and names it). Volatile: any unit; adds one and removes a random other starred skill.
+  - **Skill XP** (specific, random, generic; 200 / 450 / 1,000 / 2,200 / 5,000 XP at 1★ to 5★, a half star between) through the skill's own rules (the star cap cuts it steeply); captives too. **Tome of experience:** the same XP for the unit's own level, each level taken while Morale allows; mercs and thralls.
+  - **Attribute trade** (+1 / −1, leaning to even the unit out), **healing potion** (Rare: one injury the player picks; Epic: all), **reroll an attack** (a new move, mods at the skill's star odds, a new name; the AI's picks redone), **Annul a skill** (a random starred skill; the class falls back), **Exalt an Unknown** (one random lean, up to 4; Maybe at 1–2★, Probably at 3–4★, Guaranteed at 5★), **reroll gender**, **reroll race** (a Guaranteed other value). An Unknown used on loses its pre-roll and rolls when opened (D-0964).
+  - **Using one:** while planning, from the Inventory: pick the consumable, see its targets (the valid ones lit with their odds, the others dimmed with the reason), confirm, see the change. Its dice are the stream of the game's seed and the use's count, so a reload gives the same result. Text UI: `cli inv`, `cli inv <n>`, `cli use <n> on <k>`.
+- **The Warehouse's combinator** (D-0968, D-0972): its tier-3 Combinator upgrade holds two loose relics on two places of its own; as the week resolves (after the Forge) they combine into one new relic: the Type of one at random, Craftsmanship between the two, 2–4 qualities and 0–2 traits from their pool, its star the two stars' mean (down to a half star), its level the higher. It costs 0.5 × the two relics' average sale value in gold (`P.inventory.combineGold`), at most one a week, its own dice stream; its AI name is asked at the End week click like the Forge's.
+- **The auto-player** builds the Warehouse once the ladder has paid a consumable and uses them as a sensible player would (raise a skill a unit fights or works with, feed XP where it levels, a tome on a merc Morale does not hold back, heal a merc with two injuries, Exalt the best recruit Unknown, a gamble only where it cannot lose); Annul and the cosmetic rerolls stay for the player's taste.
+
+**Not built:** shards (no drop source yet: nothing to split; D-0968's rule waits for the drops), the Material consumables (postponed, D-0972), Chaos and Divine (not planned), selling (none, D-0972), "Use a consumable" from a unit's or an Unknown's own card (the Inventory screen holds every use, KISS), a loading screen for the AI consumables (the engine's pick shows at once; the AI's name lands when it answers), the consumable images (placeholders, D-0970).
+
 ## Open (not decided)
-- Next (FT-010 step 2): what each use raises (half a star or a whole one), which skills it works on, whether the cap rises with the star (FT-010 step 2).
-- Where they come from and how many of each rarity a game hands out (FT-010 step 3).
+- The other sources (quests, the request board, events, the staffed Market, D-0970) and the counts a game they bring with the ladder (D-0972's targets).
+- Shards, once consumables drop.
