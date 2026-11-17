@@ -474,7 +474,7 @@ function fighterShort(s: GameState): boolean {
   return fit < squadSize(s) + 1;
 }
 
-/** E-0368 (D-0937): the stars a recruit brings above the best holder of each built building's worker Job skill, summed over the skills. */
+/** E-0368 (D-0937): the stars a recruit brings above the best holder of a built building's worker Job skill: the best one, at most 1. */
 function jobUpgrade(s: GameState, m: Merc): number {
   const seen = new Set<string>(), units = allUnits(s);
   let n = 0;
@@ -482,9 +482,9 @@ function jobUpgrade(s: GameState, m: Merc): number {
     if (j.kind !== 'worker' || !j.skill || seen.has(j.skill)) continue;
     seen.add(j.skill);
     const star = (u: Merc): number => (u.skills[j.skill as SkillName]?.star ?? 0);
-    n += Math.max(0, star(m) - Math.max(0, ...units.map(star)));
-  }
-  return n;
+    n = Math.max(n, star(m) - Math.max(0, ...units.map(star))); // E-0368: the best single gain, not the sum (summed over a big base's Jobs it
+  }                                                                // churned seed 2: 33 dismissals, its fighters gone, every card at 4% by week 110)
+  return Math.min(n, 1);
 }
 
 /** Built buildings' Jobs nobody on the roster can take that this Stranger could (a recruit who fills a gap). */
