@@ -243,7 +243,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="pro"><b>The fight stage shows an attack item as a small second bar</b> under the merc's attack bar.</li>
     <li class="pro"><b>Packing is optional.</b> A merc can go with an empty slot, and the odds show what that costs (the designer: "without this item, the quests likely fail").</li>
     <li class="pro"><b>A merc with no combat skill</b> (an improviser, D-0631) carries anyone-items only.</li>
-    <li class="pro"><b>The win ring counts the pack.</b> The ring already simulates the real fight (<code>estimateQuest</code>), so it simulates the packed items too. The item picker shows each item's odds beside its name ("Shuriken → 84%"). The player sees what each item buys without trial and error.</li>
+    <li class="pro"><b>The win ring counts the pack.</b> The ring already simulates the real fight (<code>estimateQuest</code>), so it simulates the packed items too. The item picker shows each item's odds beside its name ("Fire Bomb → 84%"). The player sees what each item buys without trial and error.</li>
     <li class="pro"><b>Each merc remembers its last item</b> while the goods last, so a squad that goes out again asks nothing new.</li>
     <li class="pro"><b>Effects scale in percentages,</b> such as "heals 40% of max HP" or "deals 30% of each foe's HP". The designer's "heal 100 hp" becomes a share, so an item stays worth carrying from Lv 3 to Lv 25.</li>
   </ul>
@@ -258,9 +258,9 @@ code { font-family: var(--mono); font-size: 13px; }
       <div class="odds"><span>Win</span><b class="from">31%</b><span>empty →</span><b class="to">82%</b><span>packed</span></div>
     </div>
     <div class="pack">
-      <div class="pslot filled"><span class="nm">Dara (Melee, front) · Venom</span><span class="ln">Every 5 s her next hit poisons: that foe can't heal. Answers Regenerating.</span><span class="cost">−9 mushrooms · you have 14</span></div>
-      <div class="pslot filled"><span class="nm">Kael (Ranged) · Powder bomb</span><span class="ln">Every 7 s, a blast to every foe from his Ranged skill. Answers Swarm.</span><span class="cost">−11 salt · you have 30</span></div>
-      <div class="pslot"><span class="nm">Mira (Spirit) · empty</span><span class="ln">Bandages would read 87%: 15% more healing after each of three long fights.</span><span class="cost">−6 linen · you have 40</span></div>
+      <div class="pslot filled"><span class="nm">Dara (Melee, front) · Coating: Venom</span><span class="ln">+40% to the regenerating foes, and each one she hits stops healing. Answers Regenerating.</span><span class="cost">−9 mushrooms · you have 14</span></div>
+      <div class="pslot filled"><span class="nm">Kael (Ranged) · Fire Bomb</span><span class="ln">Every 6 s, Fire at every foe from his Ranged skill. Answers Weak: Fire and Swarm.</span><span class="cost">−11 oil · you have 30</span></div>
+      <div class="pslot"><span class="nm">Mira (Spirit) · empty</span><span class="ln">Charm of the Bow would read 87%: +20% to Kael's damage. Bandages, 85%.</span><span class="cost">−4 belts and clasps · you have 9</span></div>
       <p class="note">Give Kael a Healing draught instead and the ring reads 58%: he stays up, but the swarm stays big.</p>
     </div>
   </div>
@@ -281,7 +281,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="pro"><b>One share for every item</b> (a starting number for the balancer: 12% of the pay an item, so a nightmare's three items take about a third of its pay), before the Arsenal's 1 / E.</li>
     <li class="pro"><b>Short of the good, the item is greyed</b> with the shortfall ("needs 11 oil, you have 4"). The Market sells goods, so gold can still pack a quest.</li>
     <li class="dec"><b>An item is offered once the Arsenal's upgrade unlocks it</b> (D-0978), and its goods use is × 1 / E of the Arsenal.</li>
-    <li class="pro"><b>The picker shows a missing good</b> with the building that makes it ("Venom: the Hunter's Lodge's mushrooms"), so it also points at what to build next.</li>
+    <li class="pro"><b>The picker shows a missing good</b> with the building that makes it ("Coating: Venom: the Hunter's Lodge's mushrooms"), so it also points at what to build next.</li>
     <li class="pro"><b>Goods get a new use.</b> Oil, mushrooms, iron and the essences now also buy quest odds, which answers some of the piles that today sit unused.</li>
   </ul>
 </section>
@@ -296,19 +296,17 @@ code { font-family: var(--mono); font-size: 13px; }
   <table>
     <thead><tr><th>On the card</th><th>What it does to the squad</th><th>Items that answer it (who carries)</th></tr></thead>
     <tbody>
-      <tr><td class="nm">Weak: Fire (Undead)</td><td>Fire hits deal +50%</td><td>Fire Bomb, Fire essence (T3)</td></tr>
-      <tr><td class="nm">Weak: Frost (Beast)</td><td>Frost hits deal +50%</td><td>Frost essence (T3)</td></tr>
-      <tr><td class="nm">Weak: Lightning (Construct)</td><td>Lightning hits deal +50%; Construct resists Physical</td><td>Lightning essence, Flash powder (T3)</td></tr>
-      <tr><td class="nm">Weak: Dark (Humanoid)</td><td>Dark hits deal +50%</td><td>Dark essence (T3)</td></tr>
-      <tr><td class="nm">An elite mod (nightmare)</td><td>see section 7</td><td>its counter (T4)</td></tr>
-      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Fire Bomb, Powder bomb (Ranged), a Magic merc</td></tr>
-      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Shuriken (Ranged), Warding charm, Whetstone</td></tr>
-      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>Flash powder, Shuriken, a Ranged merc (never cut)</td></tr>
-      <tr><td class="nm">Regenerating</td><td>foes heal 4.5% a second</td><td>Venom (Melee)</td></tr>
-      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Thorn wraps (Melee), a Ranged or Magic merc</td></tr>
-      <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Bandages, Trail rations, Healing draught</td></tr>
-      <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Scout's map (the merc who takes the check)</td></tr>
+      <tr><td class="nm">Weak: Fire / Frost / Lightning / Dark (the family)</td><td>that element deals +50%</td><td>the matching Bomb (Ranged), a Magic merc of that element</td></tr>
+      <tr><td class="nm">An elite mod (nightmare)</td><td>see section 7</td><td>its softener (T4), carried by its class</td></tr>
+      <tr><td class="nm">Swarm</td><td>5 foes a fight</td><td>Scroll: Explosion (Magic), the Bombs (Ranged)</td></tr>
+      <tr><td class="nm">Single target, the boss</td><td>1 big foe</td><td>Scroll: Arcana (Magic), Whetstone, Healing draught</td></tr>
+      <tr><td class="nm">Evasive</td><td>the next hit on each foe deals 75% less</td><td>Coating: Paralysis (Melee), a Ranged merc (never cut)</td></tr>
+      <tr><td class="nm">Regenerating</td><td>foes heal 4.5% a second</td><td>Coating: Venom (Melee)</td></tr>
+      <tr><td class="nm">Thorns</td><td>touching hits hurt the attacker</td><td>Coating: Barbs (Melee), a Ranged or Magic merc</td></tr>
+      <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Bandages, Padded jack, Healing draught</td></tr>
+      <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Map (the merc who takes the check)</td></tr>
       <tr><td class="nm">A merc may die (3 injuries)</td><td>the 4th injury kills</td><td>Smelling salts (on that merc)</td></tr>
+      <tr><td class="nm">A squad strong in one class</td><td>—</td><td>the Charm of that class (Spirit)</td></tr>
     </tbody>
   </table>
   </div>
@@ -336,64 +334,63 @@ code { font-family: var(--mono); font-size: 13px; }
 <section id="items">
   <div class="sec-head">
     <span class="eyebrow">7 · The catalogue</span>
-    <h2>One identity per tier <span class="tag dec">decided · D-0981</span></h2>
+    <h2>The item list <span class="tag dec">decided · D-0982</span></h2>
   </div>
   <ul class="rules">
-    <li class="dec"><b>No duplicates, and a clear identity per tier</b> (D-0978). A later tier never brings a stronger copy of an earlier item, so the T1 items stay worth their slot at the end of the game.</li>
+    <li class="dec"><b>No duplicates, one identity per tier</b> (D-0978, D-0981): T1 between fights or general buffs, T2 reactive, T3 damage types, T4 softening the nightmare's elite mods.</li>
+    <li class="dec"><b>The items and their effects are the designer's</b> (D-0982). The goods, the numbers marked <span class="chip gold">proposal</span> and the readings are Claude's, for review.</li>
+    <li class="pro"><b>One Arsenal upgrade unlocks one T1, T2 or T4 item, or one whole T3 group.</b> T1 and T2 unlock together in practice (D-0981).</li>
   </ul>
-  <div class="tiers">
-    <div class="tierc dec"><span class="tk">T1</span><h3>Between fights, general buffs</h3><p>Recovery after a fight, or a buff for the whole quest.</p></div>
-    <div class="tierc dec"><span class="tk">T2</span><h3>Reactive</h3><p>Fires in the fight when something happens to the carrier. T1 and T2 unlock together in practice.</p></div>
-    <div class="tierc dec"><span class="tk">T3</span><h3>Damage types</h3><p>Area attacks, elemental damage, poison: a new way for the carrier to deal damage. They answer the battle mods and the family's Weak as a matter of course.</p></div>
-    <div class="tierc dec"><span class="tk">T4</span><h3>Elite counters</h3><p>Each answers one elite mod of the nightmare quests.</p></div>
-  </div>
 
   <div class="scroll">
   <table>
-    <thead><tr><th>Tier</th><th>Item</th><th>Who</th><th>Uses</th><th>Does, for the carrier</th><th>Good on</th></tr></thead>
+    <thead><tr><th>Tier</th><th>Item</th><th>Who</th><th>Uses <span class="tag pro">proposal</span></th><th>Does, for the carrier</th></tr></thead>
     <tbody>
-      <tr class="des"><td class="tr">T1</td><td class="nm">Bandages ◆</td><td>anyone</td><td class="gd">linen</td><td>heals 15% more of its max HP after each fight</td><td>long quests</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Trail rations</td><td>anyone</td><td class="gd">vegetables</td><td>after going down, it starts the next fight at 40% HP, not 1 HP</td><td>a fragile front</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>Melee, Ranged</td><td class="gd">stone</td><td>+10% damage all quest</td><td>any fight</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">leather</td><td>+10% Tough all quest</td><td>the front</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Scout's map</td><td>anyone</td><td class="gd">linen</td><td>+20% on any check it takes</td><td>a risky check</td></tr>
-      <tr class="des"><td class="tr">T2</td><td class="nm">Healing draught ◆</td><td>anyone</td><td class="gd">potion</td><td>below 50% HP, heals 50% of its max HP, once a fight</td><td>a strong boss</td></tr>
-      <tr><td class="tr">T2</td><td class="nm">Smoke bomb</td><td>anyone</td><td class="gd">coal</td><td>the first time it drops below 50% HP, the next two foe hits on it miss</td><td>the front under fire</td></tr>
-      <tr><td class="tr">T2</td><td class="nm">Warding charm</td><td>anyone</td><td class="gd">leather</td><td>the first big hit of each fight (over 20% of its HP) is halved</td><td>a hard-hitting boss</td></tr>
-      <tr><td class="tr">T2</td><td class="nm">Thorn wraps</td><td>Melee</td><td class="gd">rope</td><td>a Thorns hit on it is turned back on the foe</td><td>Thorns</td></tr>
-      <tr><td class="tr">T2</td><td class="nm">Smelling salts</td><td>anyone</td><td class="gd">spirits</td><td>once a quest, when it goes down, it stands up at 30% HP and takes no injury</td><td>a merc on 3 injuries</td></tr>
-      <tr class="des"><td class="tr">T3</td><td class="nm">Fire Bomb ◆</td><td>Ranged</td><td class="gd">oil</td><td>every 7 s, a Fire blast to every foe, from its Ranged skill</td><td>Swarm, Weak: Fire</td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Powder bomb</td><td>Ranged</td><td class="gd">salt</td><td>every 7 s, a Physical blast to every foe, from its Ranged skill</td><td>Swarm</td></tr>
-      <tr class="des"><td class="tr">T3</td><td class="nm">Shuriken ◆</td><td>Ranged</td><td class="gd">iron</td><td>every 3 s, a quick sure hit on the foe with the least HP</td><td>Single target, Evasive</td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Venom</td><td>Melee</td><td class="gd">mushrooms</td><td>its hits poison: damage over 4 s, and the foe can't heal</td><td>Regenerating</td></tr>
-      <tr><td class="tr">T3</td><td class="nm">Flash powder</td><td>anyone</td><td class="gd">glassware</td><td>every 8 s, a Lightning flash that strips every foe's Evasive shield</td><td>Evasive</td></tr>
-      <tr class="des"><td class="tr">T3</td><td class="nm">Fire · Frost · Lightning · Dark · Spirit essence ◆</td><td>any fighter</td><td class="gd">that essence</td><td>its hits deal +40% as that element</td><td>Weak: that element</td></tr>
-      <tr><td class="tr">T4</td><td class="nm">Sealing ink</td><td>any fighter</td><td class="gd">ink</td><td>a foe it hits last can't rise</td><td><b>Undying</b></td></tr>
-      <tr><td class="tr">T4</td><td class="nm">Sleep incense</td><td>anyone</td><td class="gd">fragrance</td><td>every 6 s, the foes' frenzy resets</td><td><b>Frenzied</b></td></tr>
-      <tr><td class="tr">T4</td><td class="nm">Rending acid</td><td>Melee, Ranged</td><td class="gd">dye</td><td>its hits ignore Ironclad</td><td><b>Ironclad</b></td></tr>
-      <tr><td class="tr">T4</td><td class="nm">Null gem</td><td>any fighter</td><td class="gd">gems</td><td>its hits break a foe's ward</td><td><b>Warded</b></td></tr>
-      <tr><td class="tr">T4</td><td class="nm">Blessed amulet</td><td>anyone</td><td class="gd">jewelry</td><td>the curse can't touch it, and its heals reach the squad through the curse</td><td><b>Cursed</b></td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Bandages</td><td>anyone</td><td class="gd">linen</td><td>heals 15% more of its max HP after each fight</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>anyone</td><td class="gd">stone</td><td>+10% damage all quest</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">leather</td><td>+10% max HP all quest</td></tr>
+      <tr><td class="tr">T2</td><td class="nm">Map</td><td>anyone</td><td class="gd">parchment</td><td>+30% on any check it takes</td></tr>
+      <tr><td class="tr">T2</td><td class="nm">Healing draught</td><td>anyone</td><td class="gd">potion</td><td>once a quest, when it drops below 50% HP, heals 50% of its max HP</td></tr>
+      <tr><td class="tr">T2</td><td class="nm">Smelling salts</td><td>anyone</td><td class="gd">salt</td><td>once a quest, when it goes down, it stands up at 30% HP and takes no injury</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">The essences moved to T3, where the designer put elemental damage; the T4 counters are new items made from T4 goods. Fire and Lightning have an early answer at T3 (the Fire Bomb on oil, the Flash powder on glassware); the other elements wait for the Laboratory's essences. An item's goods can be of any tier, so one that uses potion waits for the Alchemy Lab's potion. Numbers are starting points for the balancer.</p>
 
-  <h3>Elite foe mods <span class="tag dec">nightmare quests · D-0981</span></h3>
+  <h3>T3: one group a class</h3>
+  <div class="fams">
+    <div class="fam"><div class="fh"><h3>Bombs</h3><span class="chip">Ranged</span></div>
+      <p>Five, unlocked together. Each is an extra attack on its own timer: <span class="chip gold">every 6 s, its element at every foe, 35% of its Ranged hit</span>. The Ranged merc picks the element the quest's family is weak to.</p>
+      <table><tbody><tr><td>Fire Bomb</td><td class="gd">oil</td></tr><tr><td>Frost Bomb</td><td class="gd">salt</td></tr><tr><td>Lightning Bomb</td><td class="gd">iron</td></tr><tr><td>Spirit Bomb</td><td class="gd">herbs</td></tr><tr><td>Chaos Bomb</td><td class="gd">mushrooms</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Scrolls</h3><span class="chip">Magic</span></div>
+      <p>Two, unlocked together. An extra attack in the element of the caster's main attack.</p>
+      <table><tbody><tr><td>Explosion (swarms)</td><td><span class="chip gold">every 8 s, every foe, 40% of its Magic hit</span></td></tr><tr><td>Arcana (bosses)</td><td><span class="chip gold">every 6 s, the strongest foe, 80% of its Magic hit</span></td></tr><tr><td>both use</td><td class="gd">parchment</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Coatings</h3><span class="chip">Melee</span></div>
+      <p>Extra damage to the foes that resist a Melee merc, and their trick stops. <span class="chip gold">+40% to such a foe; the trick stops 4 s after each hit</span></p>
+      <table><tbody><tr><td>Venom (Regenerating: stops healing)</td><td class="gd">mushrooms</td></tr><tr><td>Paralysis (Evasive: stops dodging)</td><td class="gd">herbs</td></tr><tr><td>Barbs (Thorns: stops the thorns) <span class="tag pro">proposal</span></td><td class="gd">iron</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Charms</h3><span class="chip">Spirit, the buffer</span></div>
+      <p>Carried by the squad's buffer, a Spirit merc (Claude's reading of "the buffer"). <span class="chip gold">+20% damage</span> to its squadmates of one class: the Melee at the front, the Magic in the middle, the Ranged at the back.</p>
+      <table><tbody><tr><td>Charm of the Blade (Melee)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Arcane (Magic)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Bow (Ranged)</td><td class="gd">belts and clasps</td></tr></tbody></table></div>
+  </div>
+  <p class="note">With Spirit carrying the Charms, every class has one T3 group, so every merc in a squad of three has something to carry. The third Coating, Barbs, is Claude's reading of the "..." in the Coatings; drop it if two are enough.</p>
+
+  <h3>T4: the elite mods and their softeners <span class="tag dec">D-0982</span></h3>
+  <p>Only nightmare quests deal elite mods (D-0981). An elite mod is never fully mitigated: the softener cuts it down, and the mod stays the main reason the nightmare is scary.</p>
   <div class="scroll">
   <table>
-    <thead><tr><th>Elite mod</th><th>The foes</th><th>Countered by</th></tr></thead>
+    <thead><tr><th>Elite mod</th><th>The foes</th><th>Softener</th><th>Who</th><th>Softened to</th><th>Uses <span class="tag pro">proposal</span></th></tr></thead>
     <tbody>
-      <tr><td class="nm">Undying</td><td>each foe rises once at 30% HP</td><td>Sealing ink</td></tr>
-      <tr><td class="nm">Frenzied</td><td>the foes' timers run faster as the fight goes on</td><td>Sleep incense</td></tr>
-      <tr><td class="nm">Ironclad</td><td>every hit deals 60% less</td><td>Rending acid</td></tr>
-      <tr><td class="nm">Warded</td><td>the foes ward each other every 5 s</td><td>Null gem</td></tr>
-      <tr><td class="nm">Cursed</td><td>the squad can't heal</td><td>Blessed amulet</td></tr>
+      <tr><td class="nm">Undying</td><td>rise again at 100% HP</td><td class="nm">Undeath ward</td><td>Magic</td><td>rise again at 30% HP</td><td class="gd">spirit essence + salt</td></tr>
+      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Armorpiercer</td><td>Melee</td><td>take 30% less</td><td class="gd">lightning essence + steel</td></tr>
+      <tr><td class="nm">Frenzied</td><td>attack twice as fast</td><td class="nm">Calming incense</td><td>Spirit</td><td>attack 30% faster</td><td class="gd">frost essence + fragrance</td></tr>
+      <tr><td class="nm">Herculean</td><td>deal double damage</td><td class="nm">Smoke</td><td>Ranged</td><td>deal 30% more</td><td class="gd">dark essence + coal</td></tr>
     </tbody>
   </table>
   </div>
   <ul class="rules">
-    <li class="pro"><b>A nightmare deals one elite mod; it is shown in red on its card with its counter named.</b> It stands up to 4 weeks (D-0804), time to unlock or stock the counter.</li>
-    <li class="open"><b>Does the hard quest ever deal an elite mod?</b> D-0981 says nightmare maps; the proposal keeps them to the nightmare.</li>
+    <li class="pro"><b>A softener works for the whole squad while its carrier stands.</b> The mods act on the foes, so the softening does too; if the carrier goes down, the mod comes back in full until the carrier is up again. Keeping that merc alive becomes part of the plan, and the T2 items help.</li>
+    <li class="pro"><b>A nightmare deals one elite mod,</b> shown in red on its card with the softener and the class it needs. It stands up to 4 weeks (D-0804): time to unlock the softener, stock its two goods, and find a merc of the class.</li>
+    <li class="pro"><b>Two goods split the item's price:</b> half the item's share of the quest's pay in the essence, half in the other good, both × 1 / E.</li>
+    <li class="pro"><b>Fire essence is left free</b> for the balancer to swap in where a pair runs short.</li>
   </ul>
 </section>
 
@@ -456,7 +453,8 @@ code { font-family: var(--mono); font-size: 13px; }
     <li><b>Answered (D-0977):</b> one slot per merc, the item works for its carrier, attack items run on their own cooldown from the carrier's skill and class; medium 1, hard 2, nightmare 3 right items set the reward budgets; how often an item fires depends on the item.</li>
     <li><b>Answered (D-0978):</b> the Arsenal unlocks the items by gold-and-goods upgrades; its effectiveness divides their goods; no duplicates, one identity per tier.</li>
     <li><b>Answered (D-0981):</b> T1 between fights or general buffs, T2 reactive, T3 damage types, T4 counters to the nightmare's elite mods.</li>
-    <li><b>Hard quests and elite mods:</b> nightmare only, or the hard quest too, late?</li>
+    <li><b>Answered (D-0982):</b> the item list, the four elite mods and their class softeners.</li>
+    <li><b>Review the proposal in section 7:</b> the goods for each item, the numbers, the Charms carried by Spirit, the third Coating (Barbs), and a softener working for the whole squad while its carrier stands.</li>
     <li><b>The item list:</b> which to keep, cut or add, tier by tier.</li>
     <li><b>Easy quests carry nothing?</b> The proposal keeps the easy fallback free of goods.</li>
     <li><b>The cost rule:</b> one share of the quest's pay per item, in that item's good (about 12% each to start). Is that the shape you meant?</li>
