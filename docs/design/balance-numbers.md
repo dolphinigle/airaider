@@ -64,7 +64,7 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | Toggles ("switched-on goods") | +25% each running (`base.toggleMod`) | the building | none at T1; T2+ (about one a tier) | about 3: +75% | its good drawn weekly (2× the good's value) |
 | Building relic | +3% a slot-score point (`base.relicModPerPoint`); to change (designer: "15% cap for relic is kidan low.", "i think it should scale not linearly with the stars"): Claude's set for pass 1, +1% × score², so 3 points +9%, 5 +25%, 7 +49% | the building | one T2 upgrade opens every slot | +15% today (`base.relicModCap`); pass 1: about +60% | the relic |
 | Gold levels | +5% a level (`base.goldBranch.pct`) | the building: today every building but production, housing, the Warehouse and the Arsenal (D-0491); with boosts removed, production buildings too (D-1018) | from Build | none (Prestige buildings 5 a step) | gold, ×1.5 a level |
-| ~~Boosts~~ | being removed (designer: "i think we want to remove boosts?"; D-1018): gold levels do the same job for the whole building | — | — | — | — |
+| ~~Boosts~~ | being removed (designer: "i think we want to remove boosts?"; D-1018); then: "they should be unified. i think they were wrongly communicated. there should be two sinks, one pure gold, one gold AND prestige. how do you propose to split them?" (the split: Claude proposing) | — | — | — | — |
 | Forge upgrades | +25% each (`forge.upgradeMod`) | the Forge only | one a tier | 4 | bought for good |
 | Worker traits | Diligent +10%, Lazy −10%, a wanted trait +10% | that worker's work | recruits | per worker | none |
 | Warehouse | +10% a step, Guild Vaults +10% a level (8) | divides decay, not output | its build | — | Prestige + gold |
