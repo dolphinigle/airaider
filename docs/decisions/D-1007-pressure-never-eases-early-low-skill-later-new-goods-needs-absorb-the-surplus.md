@@ -32,12 +32,14 @@ Claude then read "the previous version" as the build before the quest rework and
 
 > balancer needs to adjust things to compensate, e.g., right now each additional skill give 0.3 extra wp. they can adjust this if needed
 
+> the numbers arent the target, the target is scarcity.
+
 ## Decision
 
 1. **Early pressure comes from low skill:** Level 1 mercs work at low effectiveness and earn low WP, so the needs bite from the start.
 2. **Growth eases it on its own:** mercs grow more skilful, effectiveness rises, more goods are produced.
 3. **Struggling early is good, as long as progress is still made.**
-4. **The reference feel is the earlier, bigger need draws,** where the player always needed the extra water and the like: about **1.0 food a week for 5 mercs** (about 0.2 a merc-week), against today's 0.2 for 6.
+4. **The reference feel is the earlier, bigger need draws,** where the player always needed the extra water and the like: the designer recalls about 1.0 food a week for 5 mercs, against today's 0.2 for 6. **That number is a reference, not the target: the target is scarcity.**
 6. **The balancer compensates elsewhere** so the economy can carry the bigger draws, for example the WP each additional skill gives (now 0.3), adjusted if needed.
 5. **New goods needs absorb the surplus:** the extra output is funnelled into new goods needs (building toggles, Morale toggles and the like), so **the pressure should ideally never ease.**
 
