@@ -38,6 +38,8 @@ The first set (Claude, 2026-11-18, in the walkthrough): increment 1.0 WP a level
 
 **The WP to gold rate** (designer, 2026-11-18: "you must decide what is the conversion rate from WP -> gold. 10? 100?"): every gold number = its WP × the rate. Claude's set: 10 (a Lv 1 merc's week is 10 gold, the endgame company's about 12,600: readable at both ends; a unit's size keeps small goods in whole gold).
 
+**The production bonus a step** (designer, 2026-11-18: "eg 5%/10%"): a made good's value = (its inputs + its work) × (1 + the bonus). Claude's set: 5% (linen 2.1). A higher-tier raw good's base value may be raised (the balancer's).
+
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
