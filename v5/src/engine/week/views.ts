@@ -607,7 +607,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
     return [ // D-1019, D-1035
       "The office's Effectiveness raises what every offer pays over its worth; the tier sets how many are offered.",
       `${payRule(s)}.`,
-      `The Broker's work is paid as gold, ${P.base.wpToGold} a point of work. ${staffed ? `Last week's work ${figText(buildingOutput(s, name))}: ${brokerGold(s)} gold.` : 'No Broker: no gold from work.'}`,
+      `The Broker's work is paid as gold, ${P.base.wpToGold} a point of work. ${staffed ? `Last week's work ${figText(buildingOutput(s, name))}: ${brokerGold(s)} gold.` : 'Nobody works here: no gold from work.'}`,
     ];
   }
   if (name === 'War Room') {

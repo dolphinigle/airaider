@@ -37,9 +37,9 @@ describe('D-0367: the Prestige ladder', () => {
 
   it('a start holds below the first rung (the baseline never pays it) and the top bar names the goal', () => {
     const s = newGame({ seed: 1 });
-    expect(nextRung(s)).toMatchObject({ at: 33, left: 33 }); // E-0260 (D-0478)
+    expect(nextRung(s)).toMatchObject({ at: rung(0).at, left: rung(0).at });
     expect(rungsPaid(s)).toBe(0);
-    expect(topBar(s).goal).toMatchObject({ at: 33 });
+    expect(topBar(s).goal).toMatchObject({ at: rung(0).at });
     expect(pay(s)).toEqual([]);
   });
 

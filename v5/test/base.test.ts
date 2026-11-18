@@ -10,7 +10,7 @@ import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/en
 import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
-import { chainDepth, inputShare, itemDrawShare } from '../src/engine/base/tree';
+import { chainDepth, inputShare, itemDrawShare, stallGold } from '../src/engine/base/tree';
 import { questBudget, questWp } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
@@ -343,7 +343,7 @@ describe('work and production (B9–B14, B28)', () => {
     t.stock.grain = 1;
     run(t, { t: 'buy', building: 'Farm', node: 'yield:grain' });
     expect(t.stock.grain).toBe(0);
-    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * P.quest.marketMarkup * goodValue('grain') * P.base.wpToGold));
+    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * stallGold('grain')));
   });
   it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
     const s = newGame({ seed: 3 });
@@ -1022,7 +1022,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     const seen = new Set<string>();
     for (let i = 0; i < 5; i++) for (const w of restockMarket(s)) if (w.kind === 'goods' && !FOOD_GOODS.has(w.good!)) {
       seen.add(w.good!);
-      expect(w.price, w.good!).toBe(Math.round(P.quest.marketMarkup * w.qty * goodValue(w.good!) * P.base.wpToGold));
+      expect(w.price, w.good!).toBe(Math.round(w.qty * stallGold(w.good!))); // D-1025: the markup by the good's tier
       expect(w.price / w.qty / P.base.wpToGold / dearest(w.good!), w.good!).toBeGreaterThan(P.quest.marketMarkup * 0.97);
     }
     expect(seen.size).toBeGreaterThan(5);

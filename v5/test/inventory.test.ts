@@ -67,7 +67,7 @@ describe('the ladder pays consumables (D-0976, D-0994)', () => {
     expect([1, 2, 3, 4].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic']);
     const r = rungFor(s, 1);
     expect(r.item).toEqual(rungItem(s, 1));
-    expect(r.text).toMatch(/\((Common|Uncommon)\+?\)$/);
+    expect(r.text).toMatch(/\((Common|Uncommon)\+?, \d+ gold\)$/); // its gold value on the label
     expect(rungItem(newGame({ seed: 4 }), 7)).toEqual(rungItem(s, 7)); // the seed and the rung decide it
   });
   it('a rung draws only tiers up to its cap; the cap climbs with the rung', () => {

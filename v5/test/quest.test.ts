@@ -243,15 +243,15 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
   });
 
-  it('9. War Room output never changes the quest count (D-0804: its two upgrades do); higher output gives a higher mean budget', () => {
+  it('9. the War Room\'s Effectiveness never changes the quest count (D-0804: its two upgrades do); it raises every budget by its share (D-1019)', () => {
     const s = newGame({ seed: 15 });
     levelUp(s, 6);
     const mean = (out: number): number => {
-      const bs = boards(s, 150, x => { x.base.output['War Room'] = out; });
+      const bs = boards(s, 150, x => { x.base.wp['War Room'] = { base: 1, eff: out, wp: out, work: 0, parts: [] }; });
       for (const b of bs) expect(b).toHaveLength(3);
       return bs.flat().reduce((a, q) => a + q.budget, 0) / (bs.length * 3);
     };
-    expect(mean(1.6)).toBeGreaterThan(mean(1) * 1.05);
+    expect(mean(1.6) / mean(1)).toBeCloseTo(1.6, 1);
   });
 });
 
