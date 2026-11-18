@@ -35,7 +35,11 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
   MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
   POINTS_PER_WP: 10,                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
-  RATION_WEEKS: 4,                                           // D-0452's runway: the opening rations last this long with nothing made
+  RATION_WEEKS: 4,                                           // D-0452's runway: the opening stock holds this many weeks of the starters' rations, and of their Lv 1 Morale WP
+  // moved, write phase: a ration was 0.2 WP a need (the five took a Lv 1 merc's whole week). The first text-UI game stalled at Lv 1:
+  // the Lv 1 row is 1 WP of consumption, all of it the Morale that reaches Lv 2, so rations on top doubled it and nobody could level.
+  // A ration is outside the table: a token draw, the old tier-1 item's size (D-0934's clock)
+  RATION_WP: 0.025,
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
 

@@ -72,7 +72,7 @@ export function derive(C) {
   // the Morale a level needs: a merc at L consumes the level below's row (designer: "player consuption will be at the level one below it")
   mo.forLevel = [0, 0, ...LEVELS.slice(1).map(L => Math.round(T.POINTS_PER_WP * row(L - 1).moraleMerc))];
   mo.staffService = rows.map(r => r.staffMerc * T.POINTS_PER_WP);
-  mo.rationWp = r2(P(1) / 5);                                                       // the five basic needs' rations take a Lv 1 merc's whole week (designer's first lesson)
+  mo.rationWp = T.RATION_WP;                                                        // a ration is a token draw outside the table (the Lv 1 row's 1 WP is all Morale)
   mo.unmet = Object.fromEntries(Object.entries(T.UNMET_ITEMS).map(([k, v]) => [k, Math.round(v * T.POINTS_PER_WP * mo.inc[0])]));
   mo.oldPoint = Math.round(mo.forLevel[11] / (C.P.morale.forLevel[11] > 60 ? mo.forLevel[11] : 23));  // an old Morale point in today's (the scale's change at Lv 11, where 23 old points stood); 1 once applied
   mo.oldPoint = Math.round(mo.forLevel[11] / 23);
@@ -172,7 +172,10 @@ export function derive(C) {
   };
 
   // ---------------------------------------------------------- 7. XP: a merc levels at the pace of the purchases
-  const xpWeek = L => { const r = row(L); return (r.squad * T.QUEST_XP[r.wq.d] * (1 + T.QUEST_XP_PER_LEVEL * (L - 1)) + (r.m - r.squad) * T.WORK_XP * (1 + T.WORK_XP_PER_LEVEL * (L - 1))) / r.m; };
+  // XP to next = weeks at the level x the XP a HOME WORKER earns a week: the workers are the company (the squad's quest XP levels it faster,
+  // and Morale holds it to the same levels). moved, write phase: it was the company's average with the weekly quest's XP in it, so at
+  // Lv 1 (a squad of 1 in 3, medium quests still locked) the workers took 8 weeks over a level the table gives 5
+  const xpWeek = L => T.WORK_XP * (1 + T.WORK_XP_PER_LEVEL * (L - 1));
   D.xpToNext = [0, ...LEVELS.slice(0, -1).map(L => Math.round(D.weeks[L - 1] * xpWeek(L)))];
   D.skillXpToNext = [0, ...LEVELS.slice(0, -1).map(L => Math.round(D.weeks[L - 1] * T.SKILL_XP_WORK))];
 
@@ -209,12 +212,13 @@ export function derive(C) {
 
   // ---------------------------------------------------------- 10. the opening: the Lv 1-2 shortfall and the rations
   const shortWp = sum([1, 2].map(L => D.weeks[L - 1] * Math.max(0, D.priceWp[0] * T.PURCHASES[0] - row(L).progress)));
-  // the rations: the starters' Morale WP for RATION_WEEKS, split as a Lv 1 merc draws it with the first need building (the Mess Hall)
-  // up: its tier-1 item of vegetables and a ration of the other four
-  const rationWp = T.STARTERS * P(1) * T.RATION_WEEKS, ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'];
-  const weight = g => (g === 'vegetables' ? mo.inc[0] : mo.rationWp), weights = sum(ration.map(weight));
-  D.start = { shortWp, rationWp, gold: Math.round((shortWp * (1 - T.GOODS_SHARE) * T.WP_TO_GOLD) / 5) * 5,
-    stock: Object.fromEntries(ration.map(g => [g, r1((rationWp * weight(g)) / weights / val(g) + (g === 'wood' ? (shortWp * T.GOODS_SHARE) / val('wood') : 0))])) };
+  // the opening stock: RATION_WEEKS of the starters' rations in each ration good, and the Lv 1 Morale bridge in the first need building's
+  // good (the Mess Hall's vegetables): at Lv 1 a merc's whole week goes to the Morale that reaches Lv 2, and the first item draws more
+  // than a Lv 1 company makes. The bridge = the item for the company (the Lv 1 and Lv 2 rows' mean manpower) over Lv 1's weeks, less
+  // what the Lv 1 row's producers make (designer: "the level 1/2 part should be smoothed out by starting stock/gold")
+  const moraleWp = (((row(1).m + row(2).m) / 2) * mo.inc[0] - row(1).producers * P(1)) * D.weeks[0], ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'], rationEach = T.STARTERS * mo.rationWp * T.RATION_WEEKS;
+  D.start = { shortWp, moraleWp, rationEach, gold: Math.round((shortWp * (1 - T.GOODS_SHARE) * T.WP_TO_GOLD) / 5) * 5,
+    stock: Object.fromEntries(ration.map(g => [g, r1((rationEach + (g === 'vegetables' ? moraleWp : 0) + (g === 'wood' ? shortWp * T.GOODS_SHARE : 0)) / val(g))])) };
   mo.fedShare = r2(mo.rationWp / mo.inc[0]); // a merc is fed when it eats a ration's worth of its Food (Drink) item, so a need building never starves a merc its ration fed
 
   // ---------------------------------------------------------- 11. the Contracts Office, from the peg (pinned at each tier's middle level)

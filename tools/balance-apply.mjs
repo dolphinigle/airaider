@@ -25,7 +25,7 @@ const price = D.cost.row.map(([wp, gold]) => [wp, gold]), h = D.prestige.purchas
 const ops = [
   // ---- the opening
   { path: 'start.gold', value: D.start.gold, cite: `${doc('opening')}: the Lv 1-2 purchase shortfall's gold part` },
-  { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: ${T.RATION_WEEKS} weeks of rations (${D.morale.rationWp} WP a merc a need), the wood with the shortfall's goods part` },
+  { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: ${T.RATION_WEEKS} weeks of rations and of the starters' Lv 1 Morale WP (vegetables), the wood with the shortfall's goods part` },
   // ---- base: work, mods, prices
   { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + 1.0 x (skill - 1), the key table's increment` },
   { path: 'base.needStanding', value: 0, cite: `${doc('morale')}: Morale IS the WP spent on it, so an empty Morale building gives none` },
@@ -53,7 +53,7 @@ const ops = [
   { path: 'morale.pointsPerWp', value: T.POINTS_PER_WP, cite: `${doc('morale')}: Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served` },
   { path: 'morale.levelWp', value: D.morale.inc.map(r3), cite: `${doc('morale')}: the WP a merc-week an item draws for each spending level from its own tier up (a tier-1 good at level 3 draws the first three)` },
   { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: the same for a thrall's dread items (a thrall's Terror WP = a merc's Morale WP, a quarter of a master's week in it)` },
-  { path: 'morale.rationWp', value: D.morale.rationWp, cite: `${doc('opening')}: a ration's draw: the five basic needs take a Lv 1 merc's whole week` },
+  { path: 'morale.rationWp', value: D.morale.rationWp, cite: `${doc('opening')}: a ration's draw, a token clock outside the table` },
   { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: a tier-1 item's Morale (Hygiene and Clothing half)` },
   { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 11's Morale for a ${T.RELIC_STAR[11]}★ relic` },
   { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('morale')}: the Morale to reach level L = 10 x a merc's Morale WP on the row below` },
@@ -68,7 +68,7 @@ const ops = [
   { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
   // ---- mercs
   { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
-  { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a merc earns a week (the squad's quest XP and the rest's work XP)` },
+  { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week` },
   { path: 'roster.skillXpToNext', value: D.skillXpToNext, cite: `${doc('time')}: weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level` },
   { path: 'roster.wagePerW', value: D.misc.wagePerW, cite: `${doc('misc')}: wages about ${Math.round(T.WAGE_SHARE * 100)}% of progress at the T2 middle level` },
   { path: 'roster.wagePerLevel', value: 0, cite: `${doc('misc')}: the wage follows base work alone` },

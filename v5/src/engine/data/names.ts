@@ -139,7 +139,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Work Yard': {
     icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand and clay.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
     steps: [s('Timber Sheds', 'Dry wood stacks faster.'), s('Lumber Camp', 'Saw pits and a log slide.'), s('Great Lumber Yard', "Cranes, carts and a foreman's bell.")],
-    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Rope Slings': 'Rope Slings', 'Work Boots': 'Work Boots', 'Hobnailed Boots': 'Hobnailed Boots' },
+    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Rope Slings': 'Rope Slings', 'Work Gloves': 'Work Gloves', 'Hobnailed Boots': 'Hobnailed Boots' },
   },
   Mine: {
     icon: '⛏️', role: 'Miners dig coal here, and later stone, iron ore and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
@@ -150,22 +150,22 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Workshop: {
     icon: '🪚', role: 'Carpenters make woodenware here, and later rope, planks and more.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
     steps: [s('Joinery', 'Planes, chisels and a glue pot.'), s('Craft Hall', 'Every trade under one roof.'), s('Guild Works', 'Masters and apprentices by the dozen.')],
-    items: { 'Leather Aprons': 'Leather Aprons', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
+    items: { Blueprints: 'Blueprints', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
   },
   Tailor: {
     icon: '🧵', role: 'Tailors weave linen here, and later clothes, boots and bandages.', build: 'A loom by the window.', gold: 'Finer Thread', verb: 'makes',
     steps: [s('Weaver Shop', 'Two looms and a spinning wheel.'), s('Clothier', 'Cutting tables and bolts of cloth.'), s('Couturier', 'Silk, velvet and a waiting list.')],
-    items: { Patterns: 'Patterns', Fulling: 'Fulling', 'Steel Needles': 'Steel Needles' },
+    items: { Fulling: 'Fulling', 'Iron Needles': 'Iron Needles', 'Steel Needles': 'Steel Needles' },
   },
   Smithy: {
     icon: '⚒️', role: 'Smiths make iron, steel and tools here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
     steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
-    card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
+    card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Casting Molds': 'Casting Molds', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Apothecary', 'Mortars, pestles and dried herbs.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
-    items: { 'Clean Water': 'Clean Water', 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts' },
+    items: { 'Clean Water': 'Clean Water', Crucibles: 'Crucibles', Catalysts: 'Catalysts' },
   },
   Kitchen: {
     icon: '🍳', role: 'Cooks make gruel here, and later bread, cheese, meals and drink.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',
@@ -187,7 +187,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Library: {
     icon: '📚', gold: 'Gilded Shelves', role: "Scribes keep the company's records. Your first Prestige, and it opens research.", build: 'Shelves, a desk, a lamp.',
     steps: [s('Reading Room', 'Chairs, a fire, quiet.'), s('Scriptorium', 'Desks in rows; the scratch of pens.'), s('Grand Archive', 'Every deed of the company, shelved.')],
-    card: 'Opens research and Prestige', items: { Lamplight: 'Oil Lamps', Copying: 'Copy Desks', Annals: 'The Annals' },
+    card: 'Opens research and Prestige', items: { Copying: 'Copy Desks', 'Arcane Archive': 'Arcane Archive', Annals: 'The Annals' },
   },
   Garden: {
     icon: '🌷', gold: 'Trimmed Hedges', role: 'Gardeners tend a garden visitors admire.', build: 'A bed of flowers.',
@@ -202,12 +202,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Museum: {
     icon: '🏺', gold: 'Better Lighting', role: 'Curators show off your relics to visitors.', build: 'A glass case and a plinth.',
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
-    items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', Vitrines: 'Glass Vitrines' }, // D-1009: Talismans (charms) replaced Preserving (soap)
+    items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', 'Jewel Cases': 'Jewel Cases' }, // D-1009: Talismans (charms) replaced Preserving (soap)
   },
   Armory: {
     icon: '🛡️', gold: 'Oiled Racks', role: 'A Quartermaster keeps a hall of arms that impresses guests.', build: 'Racks on the wall.',
     steps: [s('Arms Room', 'Shields in rows.'), s('Weapon Hall', 'Every blade polished to a mirror.'), s('Hall of Trophies', "Captured banners and a dragon's skull.")],
-    items: { Oiling: 'Oiled Blades', Scouring: 'Scouring', Refitting: 'Refitting' },
+    items: { Oiling: 'Oiled Blades', Refitting: 'Refitting', 'Parade Dress': 'Parade Dress' },
   },
   Salon: {
     icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',
@@ -235,7 +235,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
     steps: [s('Bazaar', 'Stalls in a row.'), s('Trading Post', 'Wagons from three kingdoms.'), s('Merchant Quarter', 'Gold changes hands by the hour.')],
-    card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Display Cases': 'Display Cases' }, // D-0968: Guild Vaults moved to the Warehouse
+    card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Dyed Banners': 'Dyed Banners' }, // D-0968: Guild Vaults moved to the Warehouse
   },
   Inn: {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
@@ -245,7 +245,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Training Ground': {
     icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',
     steps: [s('Drill Yard', 'Lines painted in the dust.'), s('Fencing School', 'Masters with long memories.'), s('War Academy', 'Veterans teach the next war.')],
-    card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', 'Training Dummies': 'Training Dummies', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
+    card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
     specials: { 'Student place 2': '+1 student place' },
   },
   // D-0802, D-0803: the Forge holds every craft (a smith, a tailor, a cook, a scholar works there by the ordered Type); no toggles:

@@ -37,6 +37,8 @@ The toggles, as accepted:
 
 ## Consequences
 
+- **D-1043 amends this record** (the same day): parchment is a tier-2 good, so Blueprints and Manuals are the Workshop's and the Training Ground's tier-2 toggles (Leather Aprons and Training Dummies are not added); the Tailor's tier-3 toggle is Iron Needles; the Smithy's Whetstones became Casting Molds on clay. The table above is as first accepted.
+
 - `docs/production-chains.html` is changed and ported to `v5/src/engine/data/ledger.json` (`npm run port-data`). The toggle draws in balance-numbers.md are re-derived.
 - The Production Chains artifact is republished from the page after the merge.
 - A save that holds a dropped toggle's node is not migrated (no save compatibility before the first release).

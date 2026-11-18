@@ -413,8 +413,8 @@
    ]
   },
   "parchment": {
-   "value": 1.05,
-   "size": 0.5,
+   "value": 2.1,
+   "size": 1,
    "sources": [
     {
      "building": "Workshop",
@@ -422,9 +422,9 @@
       "hides"
      ],
      "inputs": {
-      "hides": 0.5
+      "hides": 1
      },
-     "work": 0.5
+     "work": 1
     },
     {
      "building": "Workshop",
@@ -432,9 +432,9 @@
       "flax"
      ],
      "inputs": {
-      "flax": 0.5
+      "flax": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
@@ -1383,8 +1383,8 @@
    ]
   },
   "magic scrolls": {
-   "value": 15.074,
-   "size": 1,
+   "value": 1.884,
+   "size": 0.125,
    "sources": [
     {
      "building": "Laboratory",
@@ -1393,10 +1393,10 @@
       "potion"
      ],
      "inputs": {
-      "parchment": 2,
-      "potion": 8
+      "parchment": 0.125,
+      "potion": 1
      },
-     "work": 1
+     "work": 0.125
     }
    ]
   },

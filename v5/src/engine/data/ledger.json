@@ -446,14 +446,14 @@
        "planks"
       ]
      ],
-     "note": "dice (the card recipe from parchment went with parchment's tier 3)",
+     "note": "dice (the card recipe from parchment went when parchment was tier 3; parchment is tier 2 again, the card recipe stays out)",
      "flagged": false
     }
    ]
   },
   {
    "name": "parchment",
-   "tier": 3,
+   "tier": 2,
    "raw": false,
    "sources": [
     {
@@ -806,7 +806,7 @@
   },
   {
    "name": "steel tools",
-   "tier": 3,
+   "tier": 4,
    "raw": false,
    "sources": [
     {
@@ -1740,7 +1740,7 @@
        "planks"
       ]
      ],
-     "note": "dice (the card recipe from parchment went with parchment's tier 3)",
+     "note": "dice (the card recipe from parchment went when parchment was tier 3; parchment is tier 2 again, the card recipe stays out)",
      "flagged": false
     },
     {
@@ -2801,7 +2801,7 @@
     "tier": 3,
     "label": "Reading",
     "goods": [
-     "parchment"
+     "magic scrolls"
     ]
    },
    {
@@ -3066,16 +3066,16 @@
   "Library": [
    {
     "tier": 2,
-    "label": "Lamplight",
+    "label": "Copying",
     "goods": [
-     "oil"
+     "parchment"
     ]
    },
    {
     "tier": 3,
-    "label": "Copying",
+    "label": "Arcane Archive",
     "goods": [
-     "parchment"
+     "magic scrolls"
     ]
    },
    {
@@ -3142,16 +3142,16 @@
    },
    {
     "tier": 3,
-    "label": "Scouring",
+    "label": "Refitting",
     "goods": [
-     "soap"
+     "belts and clasps"
     ]
    },
    {
     "tier": 4,
-    "label": "Refitting",
+    "label": "Parade Dress",
     "goods": [
-     "belts and clasps"
+     "fine clothes"
     ]
    }
   ],
@@ -3172,9 +3172,9 @@
    },
    {
     "tier": 4,
-    "label": "Vitrines",
+    "label": "Jewel Cases",
     "goods": [
-     "glassware"
+     "jewelry"
     ]
    }
   ],
@@ -3294,18 +3294,18 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Lamplight",
+     "name": "Copying",
      "tier": 2,
      "consumes": [
-      "oil"
+      "parchment"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Copying",
+     "name": "Arcane Archive",
      "tier": 3,
      "consumes": [
-      "parchment"
+      "magic scrolls"
      ]
     },
     {
@@ -3318,7 +3318,7 @@
     }
    ],
    "prestigeBonus": "Prestige spent",
-   "note": ""
+   "note": ": Copying (parchment, now tier 2) moved to tier 2 and replaced Lamplight (oil); Arcane Archive (magic scrolls) is the tier-3 toggle."
   },
   {
    "category": "Prestige",
@@ -3437,23 +3437,23 @@
     },
     {
      "kind": "toggle",
-     "name": "Scouring",
+     "name": "Refitting",
      "tier": 3,
      "consumes": [
-      "soap"
+      "belts and clasps"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Refitting",
+     "name": "Parade Dress",
      "tier": 4,
      "consumes": [
-      "belts and clasps"
+      "fine clothes"
      ]
     }
    ],
    "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped",
-   "note": ""
+   "note": ": a toggle draws a good of its own tier. Refitting moved to tier 3 and replaced Scouring (soap); Parade Dress (fine clothes) is new."
   },
   {
    "category": "Prestige",
@@ -3490,15 +3490,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Vitrines",
+     "name": "Jewel Cases",
      "tier": 4,
      "consumes": [
-      "glassware"
+      "jewelry"
      ]
     }
    ],
    "prestigeBonus": "average quality of relics in use (an empty slot counts as zero)",
-   "note": ": Talismans (charms) replaced Preserving (soap, the Armory's Scouring good too)."
+   "note": ": Talismans (charms) replaced Preserving (soap).: Jewel Cases (jewelry) replaced Vitrines (glassware, a tier-3 good)."
   },
   {
    "category": "Prestige",
@@ -3895,10 +3895,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Work Boots",
+     "name": "Work Gloves",
      "tier": 3,
      "consumes": [
-      "boots"
+      "gloves"
      ]
     },
     {
@@ -3911,7 +3911,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Work Gloves (gloves) replaced Work Boots (boots, a tier-2 good)."
   },
   {
    "category": "Gatherers",
@@ -3976,7 +3976,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Blasting (bombs) replaced the Iron Tools toggle."
+   "note": ": Blasting (bombs) replaced the Iron Tools toggle.: steel tools are a tier-4 good."
   },
   {
    "category": "Workshops",
@@ -4018,7 +4018,7 @@
     {
      "kind": "yield",
      "name": "parchment",
-     "tier": 3,
+     "tier": 2,
      "good": "parchment"
     },
     {
@@ -4047,10 +4047,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Leather Aprons",
+     "name": "Blueprints",
      "tier": 2,
      "consumes": [
-      "leather"
+      "parchment"
      ]
     },
     {
@@ -4071,7 +4071,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": one toggle a tier; Leather Aprons (leather) at tier 2 replaced Blueprints."
+   "note": ",: one toggle a tier; Blueprints moved to tier 2 with parchment (Leather Aprons is not added)."
   },
   {
    "category": "Workshops",
@@ -4156,10 +4156,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Patterns",
+     "name": "Iron Needles",
      "tier": 3,
      "consumes": [
-      "parchment"
+      "iron tools"
      ]
     },
     {
@@ -4172,7 +4172,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Fulling (soap) is a tier-2 toggle.: Iron Needles (iron tools) replaced Patterns (parchment, now a tier-2 good)."
   },
   {
    "category": "Workshops",
@@ -4212,7 +4212,7 @@
     {
      "kind": "yield",
      "name": "steel tools",
-     "tier": 3,
+     "tier": 4,
      "good": "steel tools"
     },
     {
@@ -4243,10 +4243,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Whetstones",
+     "name": "Casting Molds",
      "tier": 3,
      "consumes": [
-      "stone"
+      "clay"
      ]
     },
     {
@@ -4259,7 +4259,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Whetstones (stone) is a tier-3 toggle."
+   "note": ",: Casting Molds (clay) replaced Whetstones (stone, a tier-2 good misplaced here)."
   },
   {
    "category": "Workshops",
@@ -4350,23 +4350,23 @@
     },
     {
      "kind": "toggle",
-     "name": "Coal Burner",
+     "name": "Crucibles",
      "tier": 3,
      "consumes": [
-      "coal"
+      "pottery"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Glassware",
+     "name": "Catalysts",
      "tier": 4,
      "consumes": [
-      "glassware"
+      "dark essence"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Crucibles (pottery) replaced Coal Burner (coal, a tier-2 good); Catalysts (dark essence) replaced Glassware (a tier-3 good)."
   },
   {
    "category": "Workshops",
@@ -5139,7 +5139,7 @@
      "name": "Reading",
      "tier": 3,
      "consumes": [
-      "parchment"
+      "magic scrolls"
      ]
     },
     {
@@ -5754,10 +5754,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Training Dummies",
+     "name": "Manuals",
      "tier": 2,
      "consumes": [
-      "planks"
+      "parchment"
      ]
     },
     {
@@ -5778,7 +5778,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ",: one toggle a tier; Manuals moved to tier 2 with parchment (Training Dummies is not added)."
   },
   {
    "category": "Quest and other",
@@ -5871,15 +5871,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Display Cases",
+     "name": "Dyed Banners",
      "tier": 4,
      "consumes": [
-      "glassware"
+      "dye"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Dyed Banners (dye) replaced Display Cases (glassware, a tier-3 good)."
   },
   {
    "category": "Quest and other",

@@ -76,8 +76,9 @@ export const BLOCKS = {
   opening: D => { const s = D.start; return md(['', 'Value', 'How'], [
     ['Purchase shortfall at Lv 1 and 2', `${f(s.shortWp)} WP`, `two T1 purchases a week (${f(D.priceWp[0] * T.PURCHASES[0])} WP) less the progress there (${f(D.rows[0].progress)} and ${f(D.rows[1].progress)}), over ${f(D.weeks[0])} + ${f(D.weeks[1])} weeks`],
     ['Starting gold', s.gold, `the shortfall's gold part (${pct(1 - T.GOODS_SHARE)})`],
-    ['Opening rations', `${f(s.rationWp)} WP`, `${T.STARTERS} starters x 1 WP x ${T.RATION_WEEKS} weeks, split as a Lv 1 merc draws it with the Mess Hall up (its vegetables item, a ration of the other four); a ration draws ${D.morale.rationWp} WP a merc a week`],
-    ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'the rations at each good\'s value; the wood also holds the shortfall\'s goods part'],
+    ['The Lv 1 Morale bridge', `${f(s.moraleWp)} WP of vegetables`, `the first item (${f(D.morale.inc[0], 2)} WP a merc week) for the company over Lv 1's ${f(D.weeks[0])} weeks, less what its ${f(D.rows[0].producers)} producers make: a Lv 1 merc's whole week is the Morale that reaches Lv 2`],
+    ['Opening rations', `${f(s.rationEach, 2)} WP of each ration good`, `${T.STARTERS} starters x ${T.RATION_WEEKS} weeks; a ration draws ${D.morale.rationWp} WP a merc a week (a token clock, outside the table)`],
+    ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'the rations and the bridge at each good\'s value; the wood also holds the shortfall\'s goods part'],
     ['Manpower limit at the start', D.prestige.manpowerBase, 'the Lv 1 row; rung 0 adds ' + D.prestige.rungs[0][1]],
     ['Rooms', D.roomCaps.join(' / '), 'at build, then each tier\'s cap: the manpower row at Lv 2 and at each peak'],
   ]); },
