@@ -139,7 +139,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Work Yard': {
     icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand and clay.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
     steps: [s('Timber Sheds', 'Dry wood stacks faster.'), s('Lumber Camp', 'Saw pits and a log slide.'), s('Great Lumber Yard', "Cranes, carts and a foreman's bell.")],
-    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Rope Slings': 'Rope Slings', 'Work Gloves': 'Work Gloves', 'Hobnailed Boots': 'Hobnailed Boots' },
+    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Work Boots': 'Work Boots', 'Work Gloves': 'Work Gloves', 'Hobnailed Boots': 'Hobnailed Boots' },
   },
   Mine: {
     icon: '⛏️', role: 'Miners dig coal here, and later stone, iron ore and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
@@ -165,7 +165,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Apothecary', 'Mortars, pestles and dried herbs.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
-    items: { 'Clean Water': 'Clean Water', Crucibles: 'Crucibles', Catalysts: 'Catalysts' },
+    items: { 'Coal Burner': 'Coal Burner', Crucibles: 'Crucibles', Catalysts: 'Catalysts' },
   },
   Kitchen: {
     icon: '🍳', role: 'Cooks make gruel here, and later bread, cheese, meals and drink.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',
@@ -207,7 +207,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Armory: {
     icon: '🛡️', gold: 'Oiled Racks', role: 'A Quartermaster keeps a hall of arms that impresses guests.', build: 'Racks on the wall.',
     steps: [s('Arms Room', 'Shields in rows.'), s('Weapon Hall', 'Every blade polished to a mirror.'), s('Hall of Trophies', "Captured banners and a dragon's skull.")],
-    items: { Oiling: 'Oiled Blades', Refitting: 'Refitting', 'Parade Dress': 'Parade Dress' },
+    items: { Oiling: 'Oiled Blades', Refitting: 'Refitting', Tempering: 'Tempering' },
   },
   Salon: {
     icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',

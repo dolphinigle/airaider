@@ -3149,9 +3149,9 @@
    },
    {
     "tier": 4,
-    "label": "Parade Dress",
+    "label": "Tempering",
     "goods": [
-     "fine clothes"
+     "fire essence"
     ]
    }
   ],
@@ -3445,15 +3445,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Parade Dress",
+     "name": "Tempering",
      "tier": 4,
      "consumes": [
-      "fine clothes"
+      "fire essence"
      ]
     }
    ],
    "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped",
-   "note": ": a toggle draws a good of its own tier. Refitting moved to tier 3 and replaced Scouring (soap); Parade Dress (fine clothes) is new."
+   "note": ": a toggle draws a good of its own tier. Refitting moved to tier 3 and replaced Scouring (soap); Tempering (fire essence) is the tier-4 toggle."
   },
   {
    "category": "Prestige",
@@ -3887,10 +3887,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Rope Slings",
+     "name": "Work Boots",
      "tier": 2,
      "consumes": [
-      "rope"
+      "boots"
      ]
     },
     {
@@ -3911,7 +3911,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Work Gloves (gloves) replaced Work Boots (boots, a tier-2 good)."
+   "note": ": Work Boots (boots) moved down to tier 2 and replaced Rope Slings (rope); Work Gloves (gloves) is the tier-3 toggle."
   },
   {
    "category": "Gatherers",
@@ -4342,10 +4342,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Clean Water",
+     "name": "Coal Burner",
      "tier": 2,
      "consumes": [
-      "water"
+      "coal"
      ]
     },
     {
@@ -4366,7 +4366,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Crucibles (pottery) replaced Coal Burner (coal, a tier-2 good); Catalysts (dark essence) replaced Glassware (a tier-3 good)."
+   "note": ": Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Crucibles (pottery) is the tier-3 toggle; Catalysts (dark essence) replaced Glassware (a tier-3 good)."
   },
   {
    "category": "Workshops",
