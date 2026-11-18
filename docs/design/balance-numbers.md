@@ -26,6 +26,8 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 
 **The proportion between the consumption types** at each level (designer, 2026-11-18): Lv 1 is 100% Morale; wages and decay are ignored as minor. Two types: Morale/Terror (Morale for mercs, Terror for thralls, one type) and Prestige. _To set._
 
+**Target completeness** per tier and per type (Morale, Prestige): the share of a tier's kinds done to advance; a kind's budget = the type's consumption WP ÷ (completeness × kinds). _To set._
+
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
