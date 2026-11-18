@@ -6,13 +6,13 @@
 const INCREMENT = 1.0;                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
 const EFF = { 1: 0, 2: 0, 6: 0.2, 11: 0.5, 16: 1.0, 21: 2.25 };  // target Effectiveness at the rows, linear between (designer's try)
 const MORALE_SHARE = { 1: 1, 2: 0.75, 6: 0.8, 11: 0.7, 16: 0.65, 21: 0.6 }; // the rest is Prestige
-const MANPOWER = L => Math.round(3 + 27 * ((L - 1) / 20) ** 0.85);   // 3 starters to 30 at Lv 21 (designer: "30 is the right cap"), smooth, a little front-loaded
+const MANPOWER = L => Math.round(lerp({ 1: 3, 2: 5, 6: 11, 11: 18, 16: 25, 21: 30 }, L)); // designer: 30 the cap at Lv 21, 25 at Lv 16
 const SQUAD = L => (L === 1 ? 1 : L < 12 ? 2 : 3);                 // 3 from T3 (Lv 12), the War Room's Squads of three
 const MORALE_STAFF = L => Math.round(lerp({ 1: 0, 7: 0, 11: 2, 16: 4, 21: 6 }, L)); // a bought upgrade from T2 (designer); 7 places
 const TIER_START = [1, 7, 12, 17];                                // T1-T4; a threshold row (6, 11, 16, 21) is its tier's PEAK (designer)
 const KINDS = 6;                                                  // the needs
 const PRESTIGE_BUILDINGS = 8, PRESTIGE_PLACES = 12;                 // 12 places: 9 for mercs + the Colosseum's 3 thralls-only Gladiators
-const PRESTIGE_STAFF = { 1: 0, 2: 1, 6: 2, 11: 4, 16: 5, 21: 7 };  // staff, linear between; the rest of Prestige WP is its toggles' goods
+const PRESTIGE_STAFF = { 1: 0, 2: 1, 6: 2, 11: 3, 16: 4, 21: 5 };  // staff, linear between; the rest of Prestige WP is its toggles' goods
 // a kind's goods cost a merc a week at one unit a week: the typical need good of the tier by the goods formula
 // (gathered 1 WP; made = (inputs + 1) x 1.05); T1 Entertainment has no goods (5 paid kinds)
 const KIND_COST = [5 * 1.2, KINDS * 2.2, KINDS * 3.8, KINDS * 6.0];
