@@ -36,6 +36,10 @@ Claude then recorded the Spirit blessings on charms as its reading. The designer
 
 > yes spirit essence should use charms. i think just put in museum, nowhere else.
 
+Claude asked whether "nowhere else" also takes the Spirit blessings off charms. The designer (verbatim):
+
+> yes spirit blessing consuming charm is apprporiate.
+
 ## Decision
 
 1. **Charms:** a new good, tier 3, made in the **Shrine** from **woodenware + herbs**.
@@ -43,11 +47,11 @@ Claude then recorded the Spirit blessings on charms as its reading. The designer
 3. **The Shrine's toggles:** **Votive Candles** (honey, tier 3), **Libations** (wine, tier 3), **Incense** (fragrance, tier 4).
 4. **The Museum's tier-3 toggle is Talismans (charms),** replacing Preserving (soap). **No other building, need or dread uses charms.**
 5. **The Pasture's Salt Lick is a tier-3 toggle** (was tier 4; salt is tier 3, D-0874).
-6. **Charms are a battle-item good** (the "obvious battle item use").
+6. **Charms are a battle-item good** (the "obvious battle item use"): **the four Spirit blessings (D-1003) consume charms** in place of belts and clasps (designer-confirmed).
 7. **Order:** after the mod build merges, build charms into the game, then the balance pass (D-1007) balances charms with its other tasks.
 
 ## Consequences
 
-- Claude's readings: item 6, the four Spirit blessings (D-1003) take charms in place of belts and clasps (a battle item, outside "nowhere else"); spirit essence takes charms in place of sweets, keeping oil (idea 6 as offered).
+- Claude's reading: spirit essence takes charms in place of sweets, keeping oil (idea 6 as offered).
 - The goods page (`docs/production-chains.html`, artifact v160) carries the recipe, the tier, the Shrine card, the Museum and Pasture toggles; D-0574's "Shrine, no toggles" gives way, as it did for the Laboratory (D-0993).
 - The other uses Claude offered are not taken.
