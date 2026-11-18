@@ -456,10 +456,10 @@ With a flat price for Morale and Prestige and a climbing requirement, a company 
 | The Job skill | `base.wpPerLevel` a skill level; a higher-star skill keeps climbing past a 2★ cap | keep a merc on one Job; place the high-star skills; find better workers |
 | The attribute | `roster.skillAttr` of the skill level a point over 10 | placement |
 | Worker traits | `base.diligentMod`, `base.wantedTraitMod` (`base.lazyMod` against) | placement |
-| Tier steps | `base.tierStepMod` each | Prestige and goods |
-| Output toggles fed | `base.toggleMod` each on the work its tiles take, for input worth `base.toggleInputShare` of it | feeding them is the chain |
+| Tier steps | `base.tierStepMod` each, tier 1's Fittings upgrade too (D-1041) | Prestige and goods |
+| Output toggles fed | `base.toggleShown` × its step's `base.toggleNet` each on the work its tiles take, for input worth the net of that work (D-1023, D-1024) | feeding them is the chain |
 | Gold levels (a production building's per good) | `base.goldBranch.pct` a level | the endless sink (D-1018) |
-| The building relic | `base.relicModPerPoint` a slot-score point, capped at `base.relicModCap` | the Forge |
+| The building relic | `base.relicModCoef` × its slot score ^ `base.relicModPower`, no cap (D-1022, D-1041) | the Forge |
 | Tiles | work no tile takes is lost | buy tiles, paint them |
 | Chains | `base.chainPremium` more value a processing step (D-0930): a hand's WP on a deeper good is worth more | the chain's buildings and hands |
 | Prestige held | a shortfall dims the newest upgrades | keep Prestige ahead of use |
@@ -654,7 +654,7 @@ How the numbers a balancer tunes act, by their `params.ts` names; the decision n
 **Value and work** (D-0302, D-0303, D-0800, D-0915, D-0930, D-0935)
 - 1 WP = `base.wpToGold` gold. A good's value (`goodValue`) is its tier frame (`base.goodValueWp`) × (1 + `base.chainPremium`) a processing step in its longest chain; every recipe costs its good's frame at frame prices, so no recipe costs more than its good, and its own work is at least `base.minUnitWork`. Every price in WP or gold reads `goodValue`.
 - W(skill) = `base.wpBase` + `base.wpPerLevel` × (skill − 1), at the skill level its attribute makes it (× (1 + `roster.skillAttr` × (attribute − 10)), D-0346; INT `roster.intSkill` a point, D-0334).
-- Building mods (section 5's lever table; D-0639, D-0643) add up, then multiply the workers' sum; worker mods add up. A toggle's input is goods worth `base.toggleInputShare` of the output it adds (D-0800). Service points are building output × `morale.servicePerWp`. A Morale building's place opens at `base.placeTier`; empty, it works `base.needStanding` (D-0760, D-0771, D-0780).
+- Building mods (section 5's lever table; D-0639, D-0643) add up, then multiply the workers' sum; worker mods add up. A toggle's input is goods worth its step's net (`base.toggleNet`) of the base work it is charged on, half the output it adds (D-0800, D-1024). Service points are building output × `morale.servicePerWp`. A Morale building's place opens at `base.placeTier`; empty, it works `base.needStanding` (D-0760, D-0771, D-0780).
 
 **Mercs** (D-0298, D-0300, D-0526, D-0711, D-0936)
 - XP to the next level `roster.xpToNext` (D-0711). Merc XP a week: home `workXp` × (1 + `workXpPerLevel` × (L − 1)); Trainee `traineeXp`; a goer `questXp` × (1 + `questXpPerLevel` × (quest level − 1)). Skill XP: `skillXpWork` a week, `skillXpFight` a fight, `skillXpCheck` a check; the bar holds one level (`xpBank`, D-0390).
