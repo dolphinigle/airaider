@@ -335,7 +335,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0326](D-0326-a-retreat-pressed-mid-fight-cuts-the-fight-at-that-second.md) | A Retreat pressed mid-fight cuts the fight at that second | accepted | designer | 2026-11-02 |
 | [D-0327](D-0327-v5-unit-art-is-a-fixed-set-one-sheet-per-race-gender-and-top.md) | v5 unit art is a fixed set: one sheet per race, gender and top skill plus foe sheets, made once and shipped | accepted | designer | 2026-11-02 |
 | [D-0328](D-0328-battle-skills-keep-combat-s-d-0298-attribute-effects-d-0325-.md) | Battle skills keep combat's D-0298 attribute effects; D-0325's universal attribute scale stays off battle | accepted | designer | 2026-11-02 |
-| [D-0329](D-0329-the-market-sells-a-small-stock-without-a-trader-premium-tick.md) | The Market sells a small stock without a Trader; premium tickets at the Trader are the late gold sink | accepted | designer | 2026-11-03 |
+| [D-0329](D-0329-the-market-sells-a-small-stock-without-a-trader-premium-tick.md) | The Market sells a small stock without a Trader; premium tickets at the Trader are the late gold sink | accepted, amended by D-1025 | designer | 2026-11-03 |
 | [D-0330](D-0330-a-dimmed-upgrade-scales-only-what-it-unlocked-not-its-whole-.md) | A dimmed upgrade scales only what it unlocked, not its whole building | accepted | claude | 2026-11-03 |
 | [D-0331](D-0331-one-4-star-starter-every-merc-has-exactly-two-battle-skills-.md) | One 4★ starter; every merc has exactly two battle skills, weak generic ones filling the gaps | accepted | designer | 2026-11-03 |
 | [D-0332](D-0332-battle-skills-have-an-attribute-and-sit-in-the-skills-list-t.md) | Battle skills have an attribute and sit in the skills list; the attribute scales the ability like any skill | accepted | designer | 2026-11-03 |
@@ -792,7 +792,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0913](D-0913-thrall-restraints-upgraded-middle-is-manacles-and-a-collar-h.md) | Thrall restraints upgraded: middle is manacles and a collar, heavy is more common, and a gladiator chain harness is allowed | accepted | designer | 2026-11-17 |
 | [D-0914](D-0914-e-0362-rebalance-masters-planned-from-the-first-captive-goods-on-budget.md) | E-0362 rebalance: masters planned from the first captive under the Warden; the new goods table is on budget unchanged; numbers kept | accepted | claude | 2026-11-17 |
 | [D-0915](D-0915-the-balancer-fixes-a-recipe-that-costs-more-than-its-good-is-worth.md) | The balancer fixes a recipe that costs more than its good is worth (the meal from meat first), by numbers | accepted | designer | 2026-11-17 |
-| [D-0916](D-0916-making-goods-at-home-is-the-norm-the-market-is-the-dear-path.md) | Making goods at home is the norm; buying them at the Market is the dear path | accepted | designer | 2026-11-17 |
+| [D-0916](D-0916-making-goods-at-home-is-the-norm-the-market-is-the-dear-path.md) | Making goods at home is the norm; buying them at the Market is the dear path | accepted, amended by D-1025 | designer | 2026-11-17 |
 | [D-0917](D-0917-bench-a-harder-hard-quest.md) | Bench a harder hard quest (its shown odds sit above the window) | accepted | designer | 2026-11-17 |
 | [D-0918](D-0918-water-moves-from-the-keep-s-tier-1-to-the-discipline-s.md) | Water moves from the thralls' Keep tier 1 to the Discipline tier 1 ("Hauling water") | accepted | designer | 2026-11-17 |
 | [D-0919](D-0919-a-particularly-good-captive-is-won-over-even-at-the-manpower-limit.md) | A particularly good captive is won over even at the manpower limit, the weakest merc let go for it | accepted | designer | 2026-11-17 |
@@ -890,4 +890,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1022](D-1022-no-equipped-relic-slots-the-room-and-cell-relic-fold-morale-and-the-skill-and-attribute-bonus.md) | No equipped relic slots; the room and cell relic fold both bonuses, Morale (Terror) and the skill and attribute bonus | accepted | designer | 2026-11-18 |
 | [D-1023](D-1023-a-toggle-has-a-spending-level-bar-like-the-goods-gold-levels-add-10-each.md) | A toggle has a −/+ spending level like the Needs goods, each step locked behind an upgrade; a gold level adds +10% | accepted, amended by D-1024 | designer | 2026-11-18 |
 | [D-1024](D-1024-a-toggle-shows-twice-its-net-effectiveness-and-draws-half-of-it-on-base-wp.md) | A toggle shows twice its net Effectiveness and draws goods worth half of that, on the building's base WP | accepted | designer | 2026-11-18 |
+| [D-1025](D-1025-the-market-s-goods-markup-by-tier-2-3-4-5x.md) | The Market's goods markup by tier, 2 / 3 / 4 / 5x | accepted | designer | 2026-11-19 |
 <!-- index:end -->

@@ -657,7 +657,7 @@ How the numbers a balancer tunes act, by their `params.ts` names; the decision n
 - Checks (D-0324, D-0346): pass = `checkAt` + `checkSlope` × (level ÷ quest level − 1), clamped; a pass adds `checkReward` of the budget, a fail cuts `checkStake` of that; the deal never asks a skill nobody holds. A wipe keeps what was banked. A star raises the budget, not the foes (D-0518).
 - Unknown value R(★, L) = `quest.unknownValue` base × perHalfStar^(half stars above 1★) × (1 + perLevel × (L − 1)); every sell price reads it (D-0464, D-0472).
 
-**The Market** (D-0329, D-0795, D-0800, D-0916): buys at `quest.marketMarkup` × value, so it never sells under the making cost; standing goods in bundles of `roster.marketStandingQty` by tier (D-0916's first lever); without a Trader only a small stock sells; premium tickets at `quest.premiumMarkup` × value (the late gold sink).
+**The Market** (D-0329, D-0795, D-0800, D-0916): buys goods at value × 2 / 3 / 4 / 5 by tier (D-1025, the designer: "do 2/3/4/5 for t1, t2, t3, t4 instead of 2/4/6/8") and Unknowns at `quest.marketMarkup` 2 × value, so it never sells under the making cost; standing goods in bundles of `roster.marketStandingQty` by tier (D-0916's first lever); without a Trader only a small stock sells; premium tickets at `quest.premiumMarkup` × value (the late gold sink).
 
 **Decay** (D-0790, D-0850, D-0968): `base.decay` of goods, perishable goods and gold held is lost a week, the designer's trial rates raised for the Warehouse, whose Effectiveness divides them; Guild Vaults (`base.decaySlow`, at the Warehouse) is an endgame relief. A stock settles where the weekly surplus equals the rate × the stock; a flat decay bites hardest early (findings).
 
