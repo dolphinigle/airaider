@@ -17,15 +17,22 @@ const PRESTIGE_STAFF = { 1: 0, 2: 1, 6: 2, 11: 3, 16: 6, 21: 9 };  // staff, lin
 // OPEN at its first level to PEAK at its peak level (6 / 11 / 16 / 21); a done kind's budget is derived from it
 const MORALE_OPEN = 0.25, MORALE_PEAK = 0.75;
 const TIER_PEAK = [6, 11, 16, 21];
+// ---- buildings with no toggles (designer 2026-11-19: "morale buildings should not have toggles, and instead, just calc their mathing accordingly") ----
+// a Morale building's Effectiveness = the row's target less the toggles' share: tier steps + relics (+ gold levels in T4)
+const STEPS = { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.4 }, TOGGLES = { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 }; // the split (balance-numbers.md)
+const MORALE_EFF = L => lerp(EFF, L) - lerp(TOGGLES, L);
+// the Arsenal (P.items.tierStep 0.1 a tier step, every item's goods x 1/E; designer: "make sure quest result calculation takes into account arsenal "discounts" on items")
+const ARSENAL_E = L => 1 + lerp(STEPS, L); // its tier steps, one a tier like any building (+10% each, the same as the split's steps)
 // ---- progress (designer: "WP pays for progress from quest surplus and other "side incomes", e.g., request boards, relic requests") ----
 // quest budget = (mercs x the merc WP at the threat's level + the balanced pack's items) x the difficulty's multiplier (balance.md 3.3)
-const QUEST = { // multiplier, the balanced pack's items in merc WP (T1/T2 1/3, T3 1, T4 3)
-  Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1]], Nightmare: [2.5, [1 / 3, 1, 3]],
+const QUEST = { // multiplier, the balanced pack's items in merc WP before the Arsenal's discount (T1/T2 1/3, T3 1.3, T4 4.2)
+  Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1.3]], Nightmare: [2.5, [1 / 3, 1.3, 4.2]],
+  // T3 1 -> 1.3 and T4 3 -> 4.2 (x the Arsenal's E at Lv 16 / 21), so the Arsenal's discount leaves the reward where it was (designer: "if it makes quest reward too low you can increase the T3/T4 WP cost multiplier")
 };
 const ODDS = { Easy: 0.95, Medium: 0.8, Hard: 0.7, Nightmare: 0.6 }; // win odds with the balanced pack (section 6; a loss pays 0 here, KISS); nightmare 45 -> 60 (designer: "nightmare odds should be fixed is all")
 const QUEST_FROM = { Easy: 1, Medium: 1, Hard: 3, Nightmare: 4 };   // the tier whose balanced pack can be made (a T3 item from T3, T4 from T4)
 // one quest a week: the sensible player runs the one with the best expected surplus among those it can pack for
-const PURCHASES = [2, 1, 1 / 2, 1 / 3]; // T1-T4 purchases a week (designer: T1/T2 "one or two", T3 "(1/2) or (1/3)"); a purchase's total price = progress WP / this
+const PURCHASES = [1, 1, 1, 1 / 2]; // T1-T4 purchases a week (designer 2026-11-19: "change game length to 1 / 1 / 1 / (1/2)"; was 2 / 1 / 1/2 / 1/3); a purchase's total price = progress WP / this
 // designer: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same"
 const SIDE_PEG = 1 / 2;      // designer: "for now peg side income to be half or a third of quest surplus." (and "side income should NEVER exceed quest surplus.")
 const PROGRESS_SHARE = 0.25; // target progress WP a week as a share of the company's week; a target only: the table shows the multiplier that would reach it
@@ -35,16 +42,17 @@ function lerp(rows, L) {
   for (let i = 0; i < ks.length - 1; i++) if (L >= ks[i] && L <= ks[i + 1]) return rows[ks[i]] + ((rows[ks[i + 1]] - rows[ks[i]]) * (L - ks[i])) / (ks[i + 1] - ks[i]);
   return rows[ks.at(-1)];
 }
-const P = L => (1 + INCREMENT * (L - 1)) * (1 + lerp(EFF, L));
+const BASE = L => 1 + INCREMENT * (L - 1);
+const P = L => BASE(L) * (1 + lerp(EFF, L));
 const f = (x, d = 1) => (Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : x.toFixed(d));
 const pct = x => `${Math.round(x * 100)}%`;
 // a quest's surplus for progress: the budget above what it spends (the squad's own week + the pack's items, both inside production = consumption)
 function quest(d, L) {
-  const p = P(L), n = SQUAD(L), [mult, items] = QUEST[d], it = items.reduce((a, x) => a + x * p, 0), spent = n * p + it, budget = spent * mult;
+  const p = P(L), n = SQUAD(L), [mult, items] = QUEST[d], it = items.reduce((a, x) => a + x * p, 0) / ARSENAL_E(L), spent = n * p + it, budget = spent * mult;
   return { p, n, mult, it, spent, budget, win: budget - spent, expected: ODDS[d] * budget - spent };
 }
 
-const head = ['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share', 'Morale WP', 'Prestige WP',
+const head = ['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share', 'Morale WP', 'Morale buildings\' Effectiveness', 'Morale staff WP (at it)', 'Prestige WP',
   'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness (target)', 'Morale kinds done', 'Goods budget a done kind a merc week', 'Staff WP a done kind a merc week',
   'Weekly quest', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes (½ the quest surplus)', 'Progress WP a week', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP)', 'Price of a purchase (gold)', 'Multiplier the target needs'];
 console.log(`| ${head.join(' | ')} |\n|${head.map(() => '---').join('|')}|`);
@@ -55,10 +63,11 @@ for (let L = 1; L <= 21; L++) {
   const pGoods = prestige - pStaff * p, producers = m - pStaff - mStaff - squad; // producers make the Morale and Prestige goods; the squad's quest WP buys the rest
   const pDone = pStaff <= PRESTIGE_BUILDINGS ? `${f(pStaff)} of ${PRESTIGE_BUILDINGS} = ${pct(pStaff / PRESTIGE_BUILDINGS)}` : `all ${PRESTIGE_BUILDINGS} + ${f(pStaff - PRESTIGE_BUILDINGS)} of ${PRESTIGE_PLACES - PRESTIGE_BUILDINGS} second Gladiator place`;
   const t0 = TIER_START[tier - 1], c = MORALE_OPEN + ((MORALE_PEAK - MORALE_OPEN) * (L - t0)) / (TIER_PEAK[tier - 1] - t0);
-  const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = (mStaff * p) / m / done;
+  const mEff = MORALE_EFF(L), mStaffWp = mStaff * BASE(L) * (1 + mEff); // a Morale staff works at the Morale buildings' Effectiveness; the goods come from producers at the full row
+  const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = mStaffWp / m / done;
   const wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a)), q = quest(wq, L), side = SIDE_PEG * q.expected,
     needMult = (PROGRESS_SHARE / (1 + SIDE_PEG) * company + q.spent) / (ODDS[wq] * q.spent), progress = q.expected + side; // needMult: the weekly quest's multiplier that would give the target share
-  const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), f(prestige),
+  const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), pct(mEff), f(mStaffWp), f(prestige),
     f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2),
     wq, f(q.win), f(q.expected), f(side), f(progress), pct(progress / company), f(PURCHASES[tier - 1], 2), f(progress / PURCHASES[tier - 1]), Math.round((progress / PURCHASES[tier - 1]) * 10), `${f(needMult, 2)}x (has ${q.mult}x)`];
   console.log(`| ${row.join(' | ')} |`);
