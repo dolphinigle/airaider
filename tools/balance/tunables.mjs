@@ -31,7 +31,6 @@ export const T = {
 
   // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
   MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
-  MORALE_OPEN: 0.25,                                         // the share at a tier's first level (a check column only; the sizes are pinned at the peak)
   POINTS_PER_WP: 10,                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
   RATION_WEEKS: 4,                                           // D-0452's runway: the opening rations last this long with nothing made
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
@@ -53,7 +52,6 @@ export const T = {
   QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1], odds: 0.8, from: 1 },
     hard: { mult: 2.25, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 2.5, pack: [1, 3, 4], odds: 0.6, from: 4 } }, // pack: the balanced pack's item tiers; from: the tier it can be packed
   ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
-  ARSENAL_STEP: 0.1,                                         // the Arsenal's E = 1 + this a tier step (D-0978)
 
   // ---- time and progress (designer)
   PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier
@@ -77,16 +75,17 @@ export const T = {
   RELIC_STAR: { 11: 3, 16: 4, 21: 5 },                       // the expected relic star at a tier's peak
   ROOM_RELIC_HOLDERS: { 11: 0.25, 16: 0.5, 21: 0.75 },       // the share of workers whose room relic matches their Job skill
   ROOM_SKILL_PER_STAR: 0.4,                                  // D-1022: +0.4 working level a star
+  UNKNOWN_STAR: [1, 3, 4, 5],                                // the star whose Unknown is worth one purchase of the tier (T1 the commonest ticket, then the expected relic star)
   UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,
 
   // ---- minor consumptions the table ignores, kept small in the engine (designer: "wages and decay are also minor can ignore")
+  HEAL_WEEKS: 0.5,                                           // an injury's treatment costs this share of a merc's week (it is inside the quest's pay)
   WAGE_SHARE: 0.1,                                           // wages take about this share of progress at the T2 middle level
   // ---- XP (the engine's weekly XP numbers stay; XP to next is derived from the weeks a level)
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, QUEST_XP: { easy: 30, medium: 45, hard: 68, nightmare: 100 }, QUEST_XP_PER_LEVEL: 0.1, SKILL_XP_WORK: 10,
-  TRAIN_AT: 9,                                               // a Trainer teaches at the pace of work at this level (the T2 middle, where the Training Ground opens); its Effectiveness makes it faster
   OLD_WP_PER_LEVEL: 0.35,                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,

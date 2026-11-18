@@ -27,6 +27,9 @@ export const BLOCKS = {
   office: D => md(['Office tier', 'Priced at Lv', 'Side incomes a week (WP)', 'Offers a week', 'Surplus an offer, S (WP)', 'Supply bundle (WP), paid 1.5x', 'Loan fee (x the merc\'s base work)', 'Relic / Captive buyer (x the floor)', 'The row\'s Effectiveness', 'Its W for toggles (side income at 0%)'],
     D.office.map(o => [`T${o.tier}`, o.L, f(o.side), o.offers, f(o.S), `${o.supplyWp[0]}-${o.supplyWp[1]}`, o.tier < 2 ? '-' : `${o.loanFeeMult}x`, o.tier < 2 ? '-' : `${o.buyerMult}x`, pct(o.targetEff), o.officeW])),
 
+  units: D => md(['Lv', 'Merc WP', 'Morale share', '**Morale a merc (WP a week)**', 'shown', 'Manpower', '**Prestige held (company WP)**', 'shown', 'Prestige a merc (WP)'],
+    [1, ...T.TIER_PEAK].map(L => { const r = D.rows[L - 1]; return [L, f(r.p, 2), pct(r.share), `**${f(r.moraleMerc, 1)}**`, Math.round(r.moraleMerc * T.POINTS_PER_WP), r.m, `**${f(r.prestige, 1)}**`, Math.round(r.prestige * T.POINTS_PER_WP), f(r.prestige / r.m, 1)]; })),
+
   morale: D => { const m = D.morale, t = D.thralls; return [
     md(['Tier', 'Peak Lv', 'Goods a merc needs at the peak (WP a week)', 'The tier\'s full Morale goods (WP a merc week)', 'Options (goods items to the tier + its rooms)', '**One option\'s draw (WP a merc week)**', 'Its Morale (shown)', 'Thralls: goods at the peak', 'Dread options', '**One dread option\'s draw**', 'Its Terror'],
       [0, 1, 2, 3].map(i => [`T${i + 1}`, T.TIER_PEAK[i], f(D.rows[T.TIER_PEAK[i] - 1].goodsMerc, 2), f(m.max[i], 2), `${m.options[i].goods} + ${m.options[i].rooms}`, f(m.inc[i], 3), f(m.inc[i] * T.POINTS_PER_WP), f(t.goodsAtPeak[i], 2), t.options[i].goods, f(t.inc[i], 3), f(t.inc[i] * T.POINTS_PER_WP)])),
@@ -73,7 +76,7 @@ export const BLOCKS = {
   opening: D => { const s = D.start; return md(['', 'Value', 'How'], [
     ['Purchase shortfall at Lv 1 and 2', `${f(s.shortWp)} WP`, `two T1 purchases a week (${f(D.priceWp[0] * T.PURCHASES[0])} WP) less the progress there (${f(D.rows[0].progress)} and ${f(D.rows[1].progress)}), over ${f(D.weeks[0])} + ${f(D.weeks[1])} weeks`],
     ['Starting gold', s.gold, `the shortfall's gold part (${pct(1 - T.GOODS_SHARE)})`],
-    ['Opening rations', `${f(s.rationWp)} WP`, `${T.STARTERS} starters x 1 WP x ${T.RATION_WEEKS} weeks, a fifth in each ration good; a ration draws ${D.morale.rationWp} WP a merc a week`],
+    ['Opening rations', `${f(s.rationWp)} WP`, `${T.STARTERS} starters x 1 WP x ${T.RATION_WEEKS} weeks, split as a Lv 1 merc draws it with the Mess Hall up (its vegetables item, a ration of the other four); a ration draws ${D.morale.rationWp} WP a merc a week`],
     ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'the rations at each good\'s value; the wood also holds the shortfall\'s goods part'],
     ['Manpower limit at the start', D.prestige.manpowerBase, 'the Lv 1 row; rung 0 adds ' + D.prestige.rungs[0][1]],
     ['Rooms', D.roomCaps.join(' / '), 'at build, then each tier\'s cap: the manpower row at Lv 2 and at each peak'],
@@ -82,8 +85,10 @@ export const BLOCKS = {
   misc: D => { const m = D.misc, u = D.unknown; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
     ['A tile', `${D.tileGold} gold, each next x the engine's growth`, `the tiles a level asks (one a producer) cost one T1 purchase at Lv ${T.TIER_MID[0]}: ${D.tiles.map(t => `Lv ${t.L} ${t.tile} g a tile, ${f(t.purchases)} purchases a level`).join('; ')}`],
-    ['An Unknown\'s worth', `${u.base} x ${u.perHalfStar}^(half stars over 1★) x (1 + ${u.perLevel} a level) gold`, `one purchase of its tier: 3★ at Lv 9 ${Math.round(u.at(3, 9))}, 4★ at Lv 14 ${Math.round(u.at(4, 14))}, 5★ at Lv 19 ${Math.round(u.at(5, 19))}`],
-    ['Training', `${m.trainXpPerWp} skill XP a point of the Trainer's output; ${m.traineeXp} merc XP a point of the Pit's`, `the pace of work at Lv ${T.TRAIN_AT}`],
+    ['An Unknown\'s worth', `${u.base} x ${u.perHalfStar}^(half stars over 1★) x (1 + ${u.perLevel} a level) gold`, `about one purchase of its tier (least squares): ${T.UNKNOWN_STAR.map((st, i) => `${st}★ at Lv ${T.TIER_MID[i]} ${Math.round(u.at(st, T.TIER_MID[i]))} (${D.priceGold[i]})`).join(', ')}`],
+    ['Training', `${m.trainXpPerWp} skill XP a point of the Trainer's output; ${m.traineeXp} merc XP a point of the Pit's`, `a Trainer's week buys what a purchase buys: a T2 tier step pays back in ${f(m.trainPayback)} weeks, so a skill level is worth that many weeks of its +1 base WP`],
+    ['An injury\'s treatment', `${m.healFee.perLevel} gold a level`, `${pct(T.HEAL_WEEKS)} of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay`],
+    ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'a ration\'s worth: a need building never starves a merc its ration fed'],
     ['The Inn\'s row', `+1 a ${f(1 / m.innRowPerOutput, 1)} points of output`, 'the old pace by level (base WP rose from 0.35 to 1 a level)'],
     ['The Forge\'s need', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
     ['Old Morale points (traits, a Blessed relic)', `x${m.traitScale}`, 'the scale\'s change at Lv 11'],
@@ -92,6 +97,8 @@ export const BLOCKS = {
     ['The world level', `1 + ${m.worldPerRung} a rung, never under the squad's level`, 'the rungs of the whole game spread over the levels'],
     ['Bonus scales', `Library ${m.bonusK.Library}, Garden ${m.bonusK.Garden}`, 'the stat at Lv 12: Prestige held, goods made a week'],
   ]); },
+
+  tunables: () => md(['Tunable (tools/balance/tunables.mjs)', 'Value'], Object.entries(T).filter(([, v]) => typeof v !== 'function').map(([k, v]) => [`\`${k}\``, JSON.stringify(v).replace(/\|/g, '/').replace(/"/g, '').replace(/,/g, ', ').replace(/(\d\.\d{3})\d+/g, '$1')])),
 
   indicators: D => (D.indicators.length ? D.indicators.map(i => `- **${i.key}**: ${i.text} (tunable: ${i.fix})`).join('\n') : '_None: every check passes._') + `\n\nLeft open, a rule and not a number:\n${D.open.map(x => `- ${x}`).join('\n')}`,
 };

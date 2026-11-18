@@ -297,7 +297,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0288](D-0288-quest-reward-tickets-carry-a-teaser-line.md) | Quest reward tickets carry a teaser line | rejected | designer | 2026-11-18 |
 | [D-0289](D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md) | v5 prototype: Loop Hero-style autobattles for squad picking per quest | accepted | designer | 2026-10-28 |
 | [D-0290](D-0290-v4-prototyping-is-done-v5-starts-as-a-turn-based-rimworld.md) | v4 prototyping is done; v5 starts as a turn-based RimWorld | accepted | designer | 2026-10-30 |
-| [D-0291](D-0291-v5-base-food-and-comfort-needs-buildings-built-then-upgraded.md) | v5 base: food and comfort needs, buildings built then upgraded and slotted | accepted, amended by D-0308 | designer | 2026-10-30 |
+| [D-0291](D-0291-v5-base-food-and-comfort-needs-buildings-built-then-upgraded.md) | v5 base: food and comfort needs, buildings built then upgraded and slotted | accepted, amended by D-0308, D-1031 | designer | 2026-10-30 |
 | [D-0292](D-0292-v5-prestige-maintained-research-points-unlock-buildings-as-i.md) | v5 Prestige: maintained research points unlock buildings, as in Song of Syx | accepted | designer | 2026-10-30 |
 | [D-0293](D-0293-v5-combat-each-combat-skill-gives-one-ability-two-equipped-f.md) | v5 combat: each combat skill gives one ability, two equipped, fired on cooldown | accepted | designer | 2026-10-30 |
 | [D-0294](D-0294-v5-ability-mods-same-count-per-merc-by-star-about-10-each-in.md) | v5 ability mods: same count per merc by star, about +10% each, in categories | accepted | designer | 2026-10-30 |
@@ -810,7 +810,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0931](D-0931-each-good-s-spending-level-is-a-plus-minus-bar-on-the-needs-screen.md) | Each good's spending level is a +/- bar on the Needs screen (Song of Syx style); the tier-up upgrade unlocks the levels | accepted | designer | 2026-11-17 |
 | [D-0932](D-0932-morale-from-spending-grows-less-than-linearly.md) | Morale from spending grows less than linearly; each step up buys less Morale per WP | superseded → D-0936 | designer | 2026-11-17 |
 | [D-0933](D-0933-morale-needs-and-prestige-also-grow-non-linearly.md) | The non-linear rule holds for the Morale needs and for Prestige too | superseded → D-0936 | designer | 2026-11-17 |
-| [D-0934](D-0934-numbers-for-additive-draws-and-spending-levels-x-per-tier-on.md) | Numbers for additive draws and spending levels: a flat Morale price X = 0.025 x tier, a climbing Morale table and Prestige ladder, thralls alike, a ration clock kept, Tier N portions nodes | accepted | claude | 2026-11-17 |
+| [D-0934](D-0934-numbers-for-additive-draws-and-spending-levels-x-per-tier-on.md) | Numbers for additive draws and spending levels: a flat Morale price X = 0.025 x tier, a climbing Morale table and Prestige ladder, thralls alike, a ration clock kept, Tier N portions nodes | accepted, amended by D-1031 | claude | 2026-11-17 |
 | [D-0935](D-0935-value-frame-and-chain-premium-every-good-worth-its-tier-fram.md) | Value frame and chain premium: every good worth its tier frame x 1.1 a processing step, a recipe over its frame draws a share of its inputs | accepted | claude | 2026-11-17 |
 | [D-0936](D-0936-morale-price-fixed-the-level-requirement-climbs-instead.md) | A Morale point costs the same WP at every tier; the Morale a level needs climbs steeply instead | accepted | designer | 2026-11-17 |
 | [D-0937](D-0937-finding-better-workers-is-the-midgame-and-late-game-lever.md) | Finding better workers is part of the design in the midgame and late game; the spine budgets for it | accepted | designer | 2026-11-17 |
@@ -894,4 +894,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1026](D-1026-the-war-room-and-the-contracts-office-get-a-toggle-a-tier.md) | The War Room and the Contracts Office get a toggle a tier; the War Room's are quest supplies | accepted | designer | 2026-11-19 |
 | [D-1027](D-1027-the-ladder-s-first-relic-prize-is-a-relic-later-ones-a-material.md) | The Prestige ladder's first relic prize is a relic; the later ones are a Material | accepted | designer | 2026-11-19 |
 | [D-1028](D-1028-the-ladder-s-first-two-unit-tickets-are-recruits.md) | The Prestige ladder's first two unit tickets are recruits | accepted | designer | 2026-11-19 |
+| [D-1031](D-1031-balance-pass-1-readings-need-items-are-not-purchases-the-lev.md) | "Balance pass 1 readings: need items are not purchases, the level cap is 21, the Morale share is derived, unit sizes by a floor" | accepted | claude | 2026-11-19 |
 <!-- index:end -->

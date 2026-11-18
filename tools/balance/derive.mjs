@@ -205,10 +205,13 @@ export function derive(C) {
 
   // ---------------------------------------------------------- 10. the opening: the Lv 1-2 shortfall and the rations
   const shortWp = sum([1, 2].map(L => D.weeks[L - 1] * Math.max(0, D.priceWp[0] * T.PURCHASES[0] - row(L).progress)));
-  const rationWp = T.STARTERS * P(1) * T.RATION_WEEKS, each = rationWp / 5;
-  const ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'];
+  // the rations: the starters' Morale WP for RATION_WEEKS, split as a Lv 1 merc draws it with the first need building (the Mess Hall)
+  // up: its tier-1 item of vegetables and a ration of the other four
+  const rationWp = T.STARTERS * P(1) * T.RATION_WEEKS, ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'];
+  const weight = g => (g === 'vegetables' ? mo.inc[0] : mo.rationWp), weights = sum(ration.map(weight));
   D.start = { shortWp, rationWp, gold: Math.round((shortWp * (1 - T.GOODS_SHARE) * T.WP_TO_GOLD) / 5) * 5,
-    stock: Object.fromEntries(ration.map(g => [g, r1(each / val(g) + (g === 'wood' ? (shortWp * T.GOODS_SHARE) / val('wood') : 0))])) };
+    stock: Object.fromEntries(ration.map(g => [g, r1((rationWp * weight(g)) / weights / val(g) + (g === 'wood' ? (shortWp * T.GOODS_SHARE) / val('wood') : 0))])) };
+  mo.fedShare = r2(mo.rationWp / mo.inc[0]); // a merc is fed when it eats a ration's worth of its Food (Drink) item, so a need building never starves a merc its ration fed
 
   // ---------------------------------------------------------- 11. the Contracts Office, from the peg (pinned at each tier's middle level)
   D.office = D.mid.map((r, i) => {
@@ -243,7 +246,11 @@ export function derive(C) {
   const mid2 = row(T.TIER_MID[1]);
   D.misc = {
     wagePerW: r2((T.WAGE_SHARE * mid2.progress * T.WP_TO_GOLD) / (mid2.m * mid2.base)),
-    trainXpPerWp: r2(T.SKILL_XP_WORK / P(T.TRAIN_AT)), traineeXp: r2((T.WORK_XP * (1 + T.WORK_XP_PER_LEVEL * (T.TRAIN_AT - 1))) / P(T.TRAIN_AT)),
+    // training is progression: a Trainer's week buys what a purchase buys. A T2 tier step on a one-worker building pays back in
+    // price / (step x base WP) weeks; a skill level (+1 base WP at the row's Effectiveness) is worth that many weeks of its gain
+    trainPayback: D.priceWp[1] / (T.STEPS[6] * mid2.base),
+    trainXpPerWp: r1(D.skillXpToNext[mid2.L] / ((D.priceWp[1] / (T.STEPS[6] * mid2.base)) * (1 + mid2.eff))), traineeXp: r1(D.xpToNext[mid2.L] / ((D.priceWp[1] / (T.STEPS[6] * mid2.base)) * (1 + mid2.eff))),
+    healFee: { base: 0, perLevel: r1(T.HEAL_WEEKS * (1 + mid2.eff) * T.WP_TO_GOLD) }, // an injury's treatment: this share of a merc's week at the T2 middle level's Effectiveness, by level
     innRowPerOutput: T.OLD_WP_PER_LEVEL,
     forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * (C.P.forge.tierStepMod ?? 0.05) + 3 * C.P.forge.upgradeMod); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
     bonusK: { Library: Math.round(pr.held[11]), Garden: Math.round(row(12).producers * row(12).p) }, // the stat about Lv 12: Prestige in use, goods made a week
@@ -251,11 +258,13 @@ export function derive(C) {
     traitScale: mo.oldPoint,
   };
   for (const r of rows) { const wages = (r.m * Math.round(D.misc.wagePerW * r.base)) / T.WP_TO_GOLD; r.wages = wages; if (wages > 0.2 * r.progress) bad('wages', `Lv ${r.L}: wages ${r1(wages)} WP a week are ${Math.round((100 * wages) / r.progress)}% of progress`, 'WAGE_SHARE'); }
-  { // an Unknown's worth: one purchase of its tier for the expected star at the tier's middle level (T2 3★, T3 4★, T4 5★); base x step^(half stars) x (1 + 15% a level)
-    const pts = [[3, 1], [4, 2], [5, 3]].map(([star, i]) => [2 * (star - 1), Math.log(D.priceGold[i] / (1 + T.UNKNOWN_PER_LEVEL * (T.TIER_MID[i] - 1)))]);
-    const mx = sum(pts.map(p => p[0])) / 3, my = sum(pts.map(p => p[1])) / 3, slope = sum(pts.map(p => (p[0] - mx) * (p[1] - my))) / sum(pts.map(p => (p[0] - mx) ** 2));
+  { // an Unknown's worth: one purchase of its tier for the star expected there (T1 1★, T2 3★, T3 4★, T4 5★) at the tier's middle level;
+    // base x step^(half stars over 1★) x (1 + 15% a level), least squares in logs
+    const pts = T.UNKNOWN_STAR.map((star, i) => [2 * (star - 1), Math.log(D.priceGold[i] / (1 + T.UNKNOWN_PER_LEVEL * (T.TIER_MID[i] - 1)))]), n = pts.length;
+    const mx = sum(pts.map(p => p[0])) / n, my = sum(pts.map(p => p[1])) / n, slope = sum(pts.map(p => (p[0] - mx) * (p[1] - my))) / sum(pts.map(p => (p[0] - mx) ** 2));
     D.unknown = { base: r1(Math.exp(my - slope * mx)), perHalfStar: r2(Math.exp(slope)), perLevel: T.UNKNOWN_PER_LEVEL };
     D.unknown.at = (star, L) => D.unknown.base * D.unknown.perHalfStar ** (2 * (star - 1)) * (1 + T.UNKNOWN_PER_LEVEL * (L - 1));
+    T.UNKNOWN_STAR.forEach((star, i) => { const got = D.unknown.at(star, T.TIER_MID[i]) / D.priceGold[i]; if (got > 2 || got < 0.5) bad('unknown', `a ${star}★ Unknown at Lv ${T.TIER_MID[i]} is worth ${r1(got)} T${i + 1} purchases`, 'UNKNOWN_STAR'); });
   }
   // the tiles a level asks against a purchase (a producer's base WP rises 1 a level; tile k of a one-worker building is bought about Lv k + 3)
   D.tiles = T.TIER_MID.map((L, i) => { const k = Math.max(0, L - C.P.base.tile.start - 1), one = D.tileGold * C.P.base.tile.growth ** k; return { L, tile: Math.round(one), level: Math.round(one * row(L).producers), purchases: (one * row(L).producers) / D.priceGold[i] }; });
