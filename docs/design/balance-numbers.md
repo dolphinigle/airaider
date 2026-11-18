@@ -60,6 +60,15 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | 21 | T4 | 125.1 | 5 | 25.0 | 12-32 | 2.14x (over the 1.9 cap) | 50.0 | 1.37 | +25.0 |
 
 - **Purchases a week** (designer: "you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week""): 2 / 1 / ½ / ⅓ in T1-T4 (tunable); a purchase's total price (gold + goods, a research option plus its building) = progress WP a week ÷ purchases a week at its unlock level.
+- **One price a tier, at its middle level** (designer, verbatim: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3."): every purchase of a tier costs the progress WP a week ÷ purchases a week at the tier's middle level (T1 runs Lv 1-6, so Lv 3, the designer's pick; T2 Lv 9; T3 Lv 14; T4 Lv 19). Example: the Mess Hall's research + build (T1) = 3.3 WP = 33 gold total (today 2 wood + 25 gold = 45).
+
+| Tier | Priced at Lv | Progress WP a week | Purchases a week | Price of a purchase (WP) | (gold) |
+|---|---|---|---|---|---|
+| T1 | 3 | 6.6 | 2 | 3.3 | 33 |
+| T2 | 9 | 26.1 | 1 | 26.1 | 261 |
+| T3 | 14 | 101.4 | 0.50 | 202.9 | 2029 |
+| T4 | 19 | 287.4 | 0.33 | 862.1 | 8621 |
+
 - **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)", then "16: 26/3/12/5/6"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 5 / 6 at Lv 16 (manpower 26) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 26 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 3 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators).
 
 **Which numbers are tunable** (designer, 2026-11-18: "also please clarify which numbers are tunable wand whicn are not"). Fixed numbers are the game's design: a pass never moves them. Tunable numbers are the balancer's, including the ones the designer set in the walkthrough. Derived numbers are never set by hand; a wrong one moves a tunable.

@@ -87,3 +87,13 @@ for (const L of [1, 2, 6, 7, 11, 12, 16, 17, 21]) {
   const side = SIDE_PEG * quest(wq, L).expected, S = side / o.offers, mid = (o.bundle[0] + o.bundle[1]) / 2, mult = 1 + S / mid;
   console.log(`| ${L} | T${tier} | ${f(side)} | ${o.offers} | ${f(S)} | ${o.bundle.join('-')} | ${f(mult, 2)}x${mult > MAX_MULT ? ' (over the 1.9 cap)' : ''} | ${f(S / 0.5)} | ${tier < 2 ? '-' : f(1 + S / P(L), 2)} | ${tier < 2 ? '-' : `+${f(S)}`} |`);
 }
+
+// ---- purchase prices by tier (designer: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3.") ----
+// one price a tier: progress WP a week / purchases a week at the tier's middle level (T1 runs Lv 1-6: Lv 3, the designer's pick; T2 7-11: 9; T3 12-16: 14; T4 17-21: 19)
+const MID = [3, 9, 14, 19];
+console.log('\n| Tier | Priced at Lv | Progress WP a week | Purchases a week | Price of a purchase (WP) | (gold) |\n|---|---|---|---|---|---|');
+MID.forEach((L, i) => {
+  const tier = i + 1, wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a));
+  const progress = (1 + SIDE_PEG) * quest(wq, L).expected, price = progress / PURCHASES[i];
+  console.log(`| T${tier} | ${L} | ${f(progress)} | ${f(PURCHASES[i], 2)} | ${f(price)} | ${Math.round(price * 10)} |`);
+});
