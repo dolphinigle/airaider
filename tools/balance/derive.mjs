@@ -34,11 +34,18 @@ function keyRow(L) {
   const mEff = eff - tog, mStaffWp = mStaff * base * (1 + mEff);   // Morale buildings have no toggles: the row less the toggles' share
   const pStaffWp = pStaff * p, pGoods = pStaff * base * tog;        // a toggle's goods are its net x W (D-1024), turned into Prestige
   const prestige = pStaffWp + pGoods;
-  const mGoods = (squad + producers) * p - pGoods;                  // the producers' goods and the squad's quest WP, less the Prestige toggles' goods
-  const morale = mGoods + mStaffWp, company = morale + prestige;    // consumption = production: the row sums by construction
   const wq = weeklyQuest(L), side = T.SIDE_PEG * wq.expected, progress = wq.expected + side, per = T.PURCHASES[tier - 1];
+  // Gold turns into goods only at the Market, at its tier's markup k (D-1025). moved, step 1 playable check (E-0376): the squad's quest WP
+  // was counted as Morale goods one for one, and the purchases' goods part (GOODS_SHARE of the progress) as paid in gold one for one; a
+  // T1 company has neither (a Lv 1-3 game stalled with its Scribe's and its quester's Morale unmade). Now: the producers' goods pay the
+  // purchases' goods part, and the gold left past the purchases' gold part (the squad's WP back, and the goods part's gold) buys goods
+  // at k. markup = what the stall keeps; at k = 1 this is the old row. Morale + Prestige + markup = the company's WP: the row still sums.
+  const k = T.GOODS_MARKUP[tier - 1], goodsPart = progress * T.GOODS_SHARE;
+  const mGoods = producers * p - pGoods + squad * p / k - goodsPart * (1 - 1 / k);
+  const markup = (squad * p + goodsPart) * (1 - 1 / k);
+  const morale = mGoods + mStaffWp, company = morale + prestige + markup;
   const needMult = ((T.PROGRESS_SHARE / (1 + T.SIDE_PEG)) * company + wq.spent) / (wq.odds * wq.spent);
-  return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, pStaff, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, mGoods, morale, company,
+  return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, pStaff, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, mGoods, morale, markup, company,
     share: morale / company, moraleMerc: morale / m, goodsMerc: mGoods / m, staffMerc: mStaffWp / m, wq, side, progress, per, price: progress / per, needMult };
 }
 
@@ -70,7 +77,9 @@ export function derive(C) {
   Object.assign(mo, sizes(mo.options, T.TIER_PEAK.map(L => row(L).goodsMerc)));
   mo.inc.forEach((x, i) => { if (!(x > 0)) bad('morale', `T${i + 1}: the peak's goods (${r2(row(T.TIER_PEAK[i]).goodsMerc)} WP a merc) do not pass the lower tiers' maximum, so the tier's items would draw nothing`, 'MORALE_PEAK or the staff rows'); });
   // the Morale a level needs: a merc at L consumes the level below's row (designer: "player consuption will be at the level one below it")
-  mo.forLevel = [0, 0, ...LEVELS.slice(1).map(L => Math.round(T.POINTS_PER_WP * row(L - 1).moraleMerc))];
+  // x MORALE_EFFICIENCY (step 1 playable check, E-0376): the row's Morale WP a merc is a whole company at full efficiency, so a need of
+  // exactly that left a level reachable only by a perfect week (a recruit at Lv 1, a gloomy trait, an idle place froze every bar)
+  mo.forLevel = [0, 0, ...LEVELS.slice(1).map(L => Math.round(T.POINTS_PER_WP * T.MORALE_EFFICIENCY * row(L - 1).moraleMerc))];
   mo.staffService = rows.map(r => r.staffMerc * T.POINTS_PER_WP);
   mo.rationWp = T.RATION_WP;                                                        // a ration is a token draw outside the table (the Lv 1 row's 1 WP is all Morale)
   mo.unmet = Object.fromEntries(Object.entries(T.UNMET_ITEMS).map(([k, v]) => [k, Math.round(v * T.POINTS_PER_WP * mo.inc[0])]));
@@ -231,7 +240,12 @@ export function derive(C) {
   // than a Lv 1 company makes. The bridge = the item for the company (the Lv 1 and Lv 2 rows' mean manpower) over Lv 1's weeks, less
   // what the Lv 1 row's producers make (designer: "the level 1/2 part should be smoothed out by starting stock/gold")
   const moraleWp = (((row(1).m + row(2).m) / 2) * mo.inc[0] - row(1).producers * P(1)) * D.weeks[0], ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'], rationEach = row(2).m * mo.rationWp * (D.weeks[0] + D.weeks[1]); // the rations of Lv 2's company over the weeks of Lv 1 and Lv 2
-  D.start = { shortWp, moraleWp, rationEach, gold: Math.round((shortWp * (1 - T.GOODS_SHARE) * T.WP_TO_GOLD) / 5) * 5,
+  // the first winter (step 1 playable check, E-0376): the halt stops the Farm for 3 weeks and a merc leaves after 3 weeks short of Food,
+  // while a T1 company cannot bank food (the Mess Hall serves the whole stock each week: its item draws more than a T1 company makes).
+  // One fed week in the halt breaks the streak: the opening gold carries one Food bundle at the winter stall (the T1 bundle x vegetables'
+  // stall price x the winter price), for the player to keep for the halt (the rule is the designer's: E-0376's question)
+  const winterGold = C.P.roster.marketStandingQty[0] * val('vegetables') * T.GOODS_MARKUP[0] * T.WP_TO_GOLD * C.P.calendar.winterFoodMult;
+  D.start = { shortWp, moraleWp, rationEach, winterGold, gold: Math.round((shortWp * (1 - T.GOODS_SHARE) * T.WP_TO_GOLD + winterGold) / 5) * 5,
     stock: Object.fromEntries(ration.map(g => [g, r1((rationEach + (g === 'vegetables' ? moraleWp : 0) + (g === 'wood' ? shortWp * T.GOODS_SHARE : 0)) / val(g))])) };
   mo.fedShare = r2(mo.rationWp / mo.inc[0]); // a merc is fed when it eats a ration's worth of its Food (Drink) item, so a need building never starves a merc its ration fed
 

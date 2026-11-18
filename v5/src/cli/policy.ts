@@ -22,7 +22,7 @@ import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, item
 import { MEDIUM_NODE, answers, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
-import { isDread } from '../engine/base/tree';
+import { isDread, stallGold } from '../engine/base/tree';
 import {
   P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
@@ -138,6 +138,11 @@ export const HABITS = {
   // makers (rationSlot 100): without it the newest buys dim, the water yield among them, so the maker it lights makes nothing (seed 3 after
   // D-0466's new rolls: two home hands went to the Farm and the Work Yard, the Library stood empty, held fell to 1 and three mercs left over Drink)
   prestigeHoldSlot: 101,
+  // E-0376: ... and a hold whose loss would leave held under half of in use ranks above every short ration maker (rationShortSlot 102):
+  // at held 0 every need building's research dims, so the farm a hand would work feeds nobody (seeds 3 and 7: the only Scribe went
+  // to the Farm in week 5, held fell to 0, Morale to -25 and a merc left)
+  prestigeCrashSlot: 103, crashShare: 0.5,
+  marketOutWant: 92,      // E-0376: the Market's research ranks here while a basic need's good is out and gold idles (above the Morale and Prestige research)
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
   staffBeforePrestige: true, // E-0350 R6 (D-0794): no further Prestige building's research or build while one stands with an empty worker place or in use would pass held with this week's squad away; a dip frees the newest unstaffed Prestige building's research first, the Dormitory last
@@ -253,7 +258,20 @@ const feesDue = (s: GameState): number => {
   const beds = inf && k >= 0 ? inf.jobs[k]?.workers ?? [] : [];
   return s.roster.mercs.reduce((a, m) => a + (m.injuries.length && beds.includes(m.id) ? healFee(m) : 0), 0);
 };
-export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s));
+export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s)) + winterKeep(s);
+/**
+ * E-0376: the first winter's Food bundle (the opening gold carries it, balance-numbers.md "opening"): from the forecast until the halt
+ * ends, while the halted food in stock cannot feed one week, a player keeps one T1 food bundle's winter price; one fed week in the halt
+ * breaks the 3-week hunger streak (seeds 3 and 7 lost their Scribe in week 10: the gold had gone on water and builds).
+ */
+function winterKeep(s: GameState): number {
+  const h = nextHalt(s);
+  if (!isHalt(s) && !(h && h.inWeeks <= P.calendar.forecastWeeks)) return 0;
+  const foods = [...foodDraws(s)].filter(([g]) => halted(g));
+  if (!foods.length || foods.every(([g, d]) => (s.stock[g] ?? 0) >= d)) return 0;
+  const g = foods.sort((a, b) => stallGold(a[0]) - stallGold(b[0]))[0]![0];
+  return Math.round(P.roster.marketStandingQty[0]! * stallGold(g) * P.calendar.winterFoodMult);
+}
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 
 // ------------------------------------------------------------ D-0426: Food and the winter halt (a player who reads the forecast)
@@ -645,8 +663,17 @@ function takesMakers(s: GameState, squad: string[]): boolean {
   if (!pinch.size) return false;
   const makers = new Set([...pinch].flatMap(g => (GOODS[g]?.sources ?? []).map(x => x.building).filter(b => s.base.buildings[b])));
   const gone = new Set([...squad, ...loanedOut(s)]);
-  return allUnits(s).filter(u => !gone.has(u.id)).length < makers.size;
+  // E-0376: the Prestige holds keep their hands too (a Scribe does not farm): the makers need hands past them
+  return allUnits(s).filter(u => !gone.has(u.id)).length < makers.size + neededPrestige(s).size;
 }
+/** E-0376: the built makers of the Food and Drink goods drawn with none in stock: each needs a hand home this week (made goods are eaten the same week). */
+function outMakers(s: GameState): number {
+  const out = new Set<string>();
+  for (const [g] of leaveDraws(s)) if ((s.stock[g] ?? 0) < 0.05) { const b = (GOODS[g]?.sources ?? []).map(x => x.building).find(x => s.base.buildings[x]); if (b) out.add(b); }
+  return out.size;
+}
+/** E-0376: the hands at home with this squad (and the mercs on loan) away. */
+const homeHands = (s: GameState, squad: string[]): number => { const gone = new Set([...squad, ...loanedOut(s)]); return allUnits(s).filter(u => !gone.has(u.id)).length; };
 function takesServers(s: GameState, squad: string[]): boolean {
   const server = JOBS['Mess Hall']?.find(j => j.kind === 'worker');
   if (!server || !s.base.buildings['Mess Hall']) return false;
@@ -669,6 +696,17 @@ function prestigeKeepers(s: GameState): Set<string> {
     if (category(b.name) !== 'Prestige') continue;
     const k = (JOBS[b.name] ?? []).findIndex(j => j.kind === 'worker'), ws = k >= 0 ? b.jobs[k]?.workers ?? [] : [];
     if (ws.length === 1 && awayCost(s, ws).prestige > Math.max(0, free)) out.add(ws[0]!);
+  }
+  return out;
+}
+
+/** E-0376: the workers of the Prestige buildings whose hands leaving would drop held under half of in use (crashHold), or any while the base is dimmed already. */
+function crashKeepers(s: GameState): Set<string> {
+  const out = new Set<string>(), dim = prestigeFree(s) < 0;
+  for (const b of Object.values(s.base.buildings)) {
+    if (category(b.name) !== 'Prestige' || !(dim || crashHold(s, b.name))) continue;
+    const k = (JOBS[b.name] ?? []).findIndex(j => j.kind === 'worker');
+    for (const w of k >= 0 ? b.jobs[k]?.workers ?? [] : []) out.add(w);
   }
   return out;
 }
@@ -758,6 +796,13 @@ export function chooseQuest(s: GameState): Chosen | null {
       // E-0355 (D-0828): a nightmare in its last week is lost unsent, so it goes at lower odds then (before, the usual line: wait for them)
       const line = q.difficulty === 'nightmare' && q.stands === s.week ? HABITS.nightmareLastWin : HABITS.minWin;
       if (win < (risky ? HABITS.riskyWin : line) || (risky && e.downs >= 0.5)) continue;
+      // E-0376: a squad that leaves too few hands for the Prestige holds and a maker of each Food or Drink good already out stays home
+      // (seed 3, week 5: three mercs, a squad of two, the Scribe alone at home, the vegetables out and every merc at Morale -12: an
+      // unmet need costs a whole tier-1 item)
+      if (homeHands(s, e.squad) < neededPrestige(s).size + outMakers(s)) continue;
+      // E-0376: never the only worker of a Prestige building whose absence dims the base (bestSquad sends one only when the squad cannot
+      // fill without it; seed 2 then sent its Scribe every week, held fell to 0 and every need building went dark)
+      if (e.squad.some(id => crashKeepers(s).has(id))) continue;
       const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q)) - HABITS.itemCostShare * cost - e.downs * HABITS.injuryCost * easy - e.dies * HABITS.deathCost * easy - e.dim * HABITS.awayDimCost * q.budget;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win, items: pk.items, value };
       break; // the safer squad, when it qualifies
@@ -994,7 +1039,10 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
     // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
     // BT-001 (E-0101): with no Prestige for a standing building, a Prestige building that holds up what is in use outranks the need servers
     // (a dimmed base serves nobody; one Cook-Scribe sent to the Mess Hall left the Library empty, held fell to 0 and nothing ever restarted)
-    return neededPrestige(s).has(b) ? HABITS.prestigeHoldSlot : x.prestigeWall ? 94 : 70;
+    // E-0376: a hold whose loss would dim most of what is in use (the company's only Scribe) outranks the short ration makers too:
+    // with held at 0 the Mess Hall's and the Tavern's research dim and nobody is fed whoever farms (seeds 3 and 7, weeks 5-6)
+    if (neededPrestige(s).has(b)) return crashHold(s, b) ? HABITS.prestigeCrashSlot : HABITS.prestigeHoldSlot;
+    return x.prestigeWall ? 94 : 70;
   }
   if (cat === 'Gatherers' || cat === 'Workshops') {
     // ticked or not (see servableNeeds); D-0426: in a halt week a halt building's food goods are not made, so its hands go where work counts (rotate around the calendar)
@@ -1034,6 +1082,11 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
  * covered. Testing each alone let all of them look spare at once: E-0039 r3 saw five go unstaffed together and held swing
  * 600 ↔ 1,300 every other week. Staffed or not, the same buildings come out, so the pick holds still week to week.
  */
+/** E-0376: would this Prestige building's hands leaving drop held under HABITS.crashShare of the Prestige in use? */
+function crashHold(s: GameState, b: string): boolean {
+  const pr = s.base.prestige, inUse = pr.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
+  return inUse > 0 && pr.held - (pr.sources[b] || P.prestige.buildingPerW) < HABITS.crashShare * inUse;
+}
 const NEEDED_PR = new WeakMap<GameState, Set<string>>();
 function neededPrestige(s: GameState): Set<string> {
   return memo(NEEDED_PR, s, () => {
@@ -1102,7 +1155,12 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   }
   // D-0451: the rations are drawn from week 1, building or not: each ration good's maker ranks just below its need's slot while it runs low
   for (const [g, d] of rationDraws(s)) {
-    const short = HABITS.rationShortSlot[d.need], p = short && rationWeeks(s, d.need) < 2 * rationBuyFor(s, d.need) ? short : HABITS.rationSlot[d.need] ?? 0;
+    // E-0376: two short rations rank by their cover, the one that runs out first ahead (seed 5: water at 2.7 weeks kept the only hand
+    // while the vegetables stood at 0; a tie went to the building listed first)
+    // ... and a food the halt stops gathering ranks first the week before it (the water can be drawn in winter, the vegetables cannot: seed 3
+    // left its Farm empty the week before the first winter and its Scribe left over Food in week 10)
+    const wk = rationWeeks(s, d.need), short = HABITS.rationShortSlot[d.need], pre = halted(g) && !isHalt(s) && (nextHalt(s)?.inWeeks ?? 99) <= 1 ? 0.5 : 0;
+    const p = short && wk < 2 * rationBuyFor(s, d.need) ? short - Math.min(wk, 4) / 10 + pre : HABITS.rationSlot[d.need] ?? 0;
     feeds.set(g, Math.max(feeds.get(g) ?? 0, p));
   }
   const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, rationCost: rationCostGoods(s), prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
@@ -2101,7 +2159,9 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // thralls: hands with no wage and no room (balance.md: wanted once a need reaches tier 2; sooner when the rooms are full)
   else if (id === 'Captive Quarters' && HABITS.thralls !== 'some') v = HABITS.thralls === 'none' ? 0 : s.roster.mercs.length >= 4 ? 85 : 0; // E-0355: the playstyles
   else if (id === 'Captive Quarters') v = freeRooms(s) <= 0 && s.roster.mercs.length >= 6 ? 75 : Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
-  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? 45 : 20;
+  // E-0376: a basic need's good out with gold idle: the stall sells it (seeds 3 and 7 sat on 100-400 gold with the linen, water or
+  // vegetables out and the Clothing penalty on every merc for weeks, the Market never researched)
+  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) ? HABITS.marketOutWant : 45) : 20;
   // E-0355 (D-0808: Materials drop only once it stands): the Forge once two Prestige buildings stand (+ forgeWant): at the default 10 and
   // the no-hands cut it was researched on 1 of 6 seeds by week 120
   else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;
@@ -2729,7 +2789,9 @@ function rationAct(s: GameState): Act | null {
     .flatMap(c => [c.ration, (c.kind === 'research' || c.kind === 'build') && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building) ? 'Food' : undefined])); // the Farm also carries Clothing (flax)
   // B5 (E-0148): the need that runs out soonest first (seed 101 spent its gold on a Food bundle while Drink was the one short this week)
   const cover = (g: string, draw: number): number => ((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / Math.max(1e-9, draw);
-  for (const [g, { need, draw }] of [...draws].sort((a, b) => cover(a[0], a[1].draw) - cover(b[0], b[1].draw))) {
+  // E-0376: in a halt the halted food first (the stall is its only source; Drink still has its maker)
+  const first = (g: string): number => (isHalt(s) && halted(g) ? 0 : 1);
+  for (const [g, { need, draw }] of [...draws].sort((a, b) => first(a[0]) - first(b[0]) || cover(a[0], a[1].draw) - cover(b[0], b[1].draw))) {
     if (makerNow.has(need)) continue;
     const made = isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0;
     const weeks = rationBuyFor(s, need);
@@ -2737,7 +2799,7 @@ function rationAct(s: GameState): Act | null {
     const want = Math.max(draw * weeks, need === 'Food' ? winterNeed(s, g) * (isHalt(s) ? 1 : 0.5) : 0); // before the halt the base makes most of it; in it the stall is the only source
     if ((s.stock[g] ?? 0) + made >= want || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;
     const c = peek(s, at).find(x => x.cmd.t === 'buyWare' && s.quest.market.find(w => w.id === (x.cmd as { ware: string }).ware)?.good === g);
-    const keep = goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2);
+    const keep = need === 'Food' && isHalt(s) && halted(g) ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
     if (!c || s.gold - Number(c.preview?.price ?? 0) < keep) continue;
     // B5 (E-0148): before paying the stall, the Jobs settle (a new maker's hand) and this week's making is read as the Week plan
     // projects it (last week's making knows nothing of a maker built this week)

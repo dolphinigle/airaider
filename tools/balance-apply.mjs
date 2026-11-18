@@ -58,7 +58,8 @@ const ops = [
   { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: a tier-1 item's Morale (Hygiene and Clothing half)` },
   { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 11's Morale for a ${T.RELIC_STAR[11]}★ relic` },
   { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('morale')}: the Morale to reach level L = 10 x a merc's Morale WP on the row below` },
-  { path: 'morale.traitMorale', value: Object.fromEntries(Object.entries(P0.morale.traitMorale).map(([k, v]) => [k, Math.abs(v) < D.misc.traitScale ? v * D.misc.traitScale : v])), cite: `${doc('misc')}: old Morale points x${D.misc.traitScale}` },
+  // the old points are tunables (T.OLD_MORALE_POINTS): rescaling the values in params (written at an earlier scale) froze them at x5 once forLevel moved
+  { path: 'morale.traitMorale', value: Object.fromEntries(Object.entries(T.OLD_MORALE_POINTS.traits).map(([k, v]) => [k, v * D.misc.traitScale])), cite: `${doc('misc')}: old Morale points x${D.misc.traitScale}` },
   // ---- Prestige
   { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
   { path: 'prestige.buildingMaxW', value: r2(D.prestige.buildingMax / T.POINTS_PER_WP), cite: `${doc('prestige')}: a staffed Prestige building's work at Lv ${T.MAX_LEVEL} with every source (the unique bonus's scale)`, from: A },
@@ -79,13 +80,14 @@ const ops = [
   { path: 'training.xpPerWp', value: D.misc.trainXpPerWp, cite: `${doc('misc')}: skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys` },
   { path: 'captives.xpPerWp', value: D.misc.trainXpPerWp, cite: `${doc('misc')}: as the Training Ground` },
   { path: 'forge.need', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade, at base WP 1 a level` },
-  { path: 'forge.traits.Blessed', value: { ...P0.forge.traits.Blessed, morale: P0.forge.traits.Blessed.morale < D.misc.traitScale ? P0.forge.traits.Blessed.morale * D.misc.traitScale : P0.forge.traits.Blessed.morale }, cite: `${doc('misc')}: old Morale points x${D.misc.traitScale}` },
+  { path: 'forge.traits.Blessed', value: { ...P0.forge.traits.Blessed, morale: T.OLD_MORALE_POINTS.blessed * D.misc.traitScale }, cite: `${doc('misc')}: old Morale points x${D.misc.traitScale}` },
   // ---- quests, the office, the Market
   { path: 'quest.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: the key table's increment`, from: A },
   { path: 'quest.mult', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.mult])), cite: `${doc('quests')}: the difficulty's multiplier`, from: A },
   { path: 'quest.pack', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.pack])), cite: `${doc('quests')}: the balanced pack's item tiers`, from: A },
   { path: 'quest.itemWp', value: T.ITEM_WP, cite: `${doc('items')}: a battle item's goods in a merc's WP by tier, before the Arsenal's discount`, from: A },
   { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025: the Market's goods markup by tier`, from: A },
+  { path: 'quest.squadSize', value: Object.entries(T.SQUAD_FIGHTER_LEVEL).map(([n, L]) => [L, Number(n)]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches this level (the fighter runs ahead of the company's row)`, from: A },
   { path: 'quest.unknownValue', value: { base: D.unknown.base, perHalfStar: D.unknown.perHalfStar, perLevel: D.unknown.perLevel }, cite: `${doc('misc')}: an Unknown's worth, about one purchase of its tier for the star expected there (1★ T1, 3★ T2, 4★ T3, 5★ T4)` },
   { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `${doc('misc')}: the Inn's row keeps its pace by level at base WP 1 a level` },
   { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level = 1 + worldPerRung x rungs, never under the squad's level` },

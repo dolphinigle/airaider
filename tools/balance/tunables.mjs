@@ -23,18 +23,32 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ---- manpower and its split (designer: 26 at Lv 16 = 3 / 12 / 5 / 6, 33 at Lv 21 = 3 / 14 / 7 / 9; the rest Claude's)
   MANPOWER: { 1: 3, 2: 5, 6: 11, 11: 18, 16: 26, 21: 33 },
   SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
+  // the engine's squad step (P.quest.squadSize): squad n once the n-th best FIGHTER reaches this level. Added, step 1 playable check
+  // (E-0376; was a 2nd fighter at Lv 2, set in E-0039): the row's squad of 2 comes with Lv 2's manpower of 5 (the squad, the Scribe and
+  // a maker each of Food and Drink), but a fighter levels on quest XP (45 a medium quest against 15 a week of work), so its Lv 2 came with
+  // 3 or 4 mercs: two went, one stayed with the Scribe and the vegetables or the water ran out every other week (seeds 3 and 7). A
+  // fighter's Lv 3 comes about when the company's manpower reaches 5 (Claude's)
+  SQUAD_FIGHTER_LEVEL: { 1: 1, 2: 3 },
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
   // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
   // places, so the share is now DERIVED from them (below) and the Lv 11 staff move to 4 for a smooth 2 / 4 / 6 / 9.
-  PRESTIGE_STAFF: { 1: 0, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // 9 places (D-1017)
+  // moved, step 1 playable check (E-0376): Lv 1 0 -> 1. The game opens with the Library and its Scribe (every research needs it; held
+  // is 10 in week 1), so the Lv 1 row has one Prestige staff, not a third producer.
+  PRESTIGE_STAFF: { 1: 1, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // 9 places (D-1017)
   PRESTIGE_BUILDINGS: 8,
   // MORALE_SHARE was a tunable (100 / 75 / 80 / 70 / 65 / 60%): deleted, pass 1. Prestige WP = what its staff and toggles make; Morale
   // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
 
   // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
   MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
-  POINTS_PER_WP: 10,                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
+  // added, step 1 playable check (E-0376): the share of the row's Morale WP a merc a level asks (Claude's). At 100% the need was the
+  // company's whole make at perfect play: a merc with a -5 trait, a recruit joining at Lv 1, a week the squad took a maker, any of them
+  // froze the bars (seeds 3 and 7 sat at Lv 1-2 for ten weeks). A competent player makes about 80% of the row.
+  MORALE_EFFICIENCY: 0.8,
+  POINTS_PER_WP: 10,
+  // the traits' and the Blessed relic's Morale in old points (D-0298, D-0427), written x the old point's size today (derive misc.traitScale)
+  OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 }, blessed: 1 },                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
   // RATION_WEEKS (4, D-0452's runway) was a tunable: deleted, write phase. The opening rations now last the weeks of Lv 1 and Lv 2 (the
   // levels the starting stock smooths, designer). In the first hand-played game the linen ran out in week 3 and the unmet Clothing
   // penalty (half a tier-1 item) held every worker under Lv 2's Morale, while Lv 1's Prestige cannot yet hold a Tailor and its flax.
