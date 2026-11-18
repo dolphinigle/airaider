@@ -255,7 +255,7 @@ const MAKE = [
   ["Kitchen", "Cooking · food", [
     ["meal", [["vegetables", "meat", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "meat", "mushrooms"]], "D-0871: vegetables and two of meat, fish and mushrooms"], ["feast", [["meal", "bread", "cheese"]]], ["roast", [["meat", "salt", "herbs", "mushrooms"]], "D-0896: roast with herbs and mushrooms"],
     ["bread", [["grain", "salt"]], "Bakery upgrade; salted (D-0877)"], ["cheese", [["milk", "salt"]], "salted (D-0875)"], ["sweets", [["honey", "bread", "cheese", "dye"]], "dye colors the icing"],
-    ["juice", [["fruit"]]], ["tea", [["herbs", "juice"], ["herbs", "honey"]], "fruit or honey tea (D-0871: the milk tea is gone)"],
+    ["juice", [["fruit"]]], ["tea", [["herbs", "flowers", "honey", "pottery"]], "a blended flower tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (D-1043; was herbs with juice or honey, tier 3)"],
     ["beer", [["grain", "pottery"], ["mushrooms", "pottery"]], "Brewery upgrade; pottery is the jar; or mushroom beer (D-0871)"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
     ["gruel", [["grain", "water"], ["mushrooms", "water"]], "or mushroom gruel (D-0872)"]]],
   ["Shrine", "Spirit", [["charms", [["woodenware", "herbs"]], "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings (D-1009)"], ["spirit essence", [["charms", "oil"]], "D-1009: charms steeped in oil (was sweets + oil)"]]],
@@ -268,7 +268,7 @@ const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 
 const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 3, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
-  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 2, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 4, "glassware": 3, "cages": 3, "bombs": 3, "poison": 3, "magic scrolls": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
+  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 2, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 4, "glassware": 3, "cages": 3, "bombs": 3, "poison": 3, "magic scrolls": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 4, "beer": 3, "wine": 3,
   "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "roast": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "charms": 3, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
@@ -284,8 +284,8 @@ const NEEDS = {
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
     4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["Roast", ["roast"]]]},
   Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]]],
-    3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Tea", ["tea"]]],
-    4: [["Liqueur", ["liqueur"]], ["Glassware", ["glassware"]], ["Iced drinks", ["frost essence"]]]},
+    3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Glassware", ["glassware"]]],
+    4: [["Liqueur", ["liqueur"]], ["Tea", ["tea"]], ["Iced drinks", ["frost essence"]]]},
   Clothing: {1: [["Linen", ["linen"]]], 2: [["Basic clothes", ["basic clothes"]], ["Boots", ["boots"]], ["Leather", ["leather"]]],
     3: [["Belts and clasps", ["belts and clasps"]], ["Cloak", ["cloak"]], ["Gloves", ["gloves"]]],
     4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
@@ -367,7 +367,7 @@ const BUILDINGS = [
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["y", "poison", 3], ["t", "Coal Burner", 2, ["coal"]], ["t", "Crucibles", 3, ["pottery"]], ["t", "Catalysts", 4, ["dark essence"]]], "", "D-1043: Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Crucibles (pottery) is the tier-3 toggle; Catalysts (dark essence) replaced Glassware (a tier-3 good)."],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
-      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
+      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 4], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
     ["Shrine", "settled", job("Priest", "Spirit", 0), ["charms"], "Comes at tier 3 in the research order (D-1009).", [["y", "spirit essence", 4], ["t", "Votive Candles", 3, ["honey"]], ["t", "Libations", 3, ["wine"]], ["t", "Incense", 4, ["fragrance"]]], "", "D-1009: charms and the Shrine's toggles (D-0574 had none)."],
     ["Laboratory", "settled", job("Mage", "Magic", 0), ["magic scrolls"], "Comes at tier 3 in the research order (D-0992). Any Magic merc, whatever its element, makes every element's essence here.", [["y", "lightning essence", 4], ["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4], ["t", "Reagents", 3, ["potion"]], ["t", "Spellbooks", 3, ["magic scrolls"]], ["t", "Focus Crystals", 4, ["gems"]]], "", "D-0993: the Laboratory's toggles (D-0574 had none)."],
   ]],
