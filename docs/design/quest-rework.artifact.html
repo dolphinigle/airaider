@@ -261,7 +261,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <div class="pack">
       <div class="pslot filled"><span class="nm">Dara (Melee, front) · Coating: Venom</span><span class="ln">+40% to the regenerating foes, and each one she hits stops healing. Answers Regenerating.</span><span class="cost">−9 mushrooms · you have 14</span></div>
       <div class="pslot filled"><span class="nm">Kael (Ranged) · Fire Bomb</span><span class="ln">Every 6 s, Fire at every foe from his Ranged skill. Answers Weak: Fire and Swarm.</span><span class="cost">−11 oil · you have 30</span></div>
-      <div class="pslot"><span class="nm">Mira (Spirit) · empty</span><span class="ln">Charm of the Bow would read 87%: +20% to Kael's damage. Bandages, 85%.</span><span class="cost">−4 belts and clasps · you have 9</span></div>
+      <div class="pslot"><span class="nm">Mira (Spirit) · empty</span><span class="ln">Purifying incense would read 87%: no poison, +20% to Kael's damage. Bandages, 85%.</span><span class="cost">−4 belts and clasps · you have 9</span></div>
       <p class="note">Give Kael a Healing draught instead and the ring reads 58%: he stays up, but the swarm stays big.</p>
     </div>
   </div>
@@ -307,7 +307,7 @@ code { font-family: var(--mono); font-size: 13px; }
       <tr><td class="nm">A long quest (3 fights), Dread Fog</td><td>HP runs down</td><td>Bandages, Padded jack, Healing draught</td></tr>
       <tr><td class="nm">A risky check</td><td>a fail shrinks or ends the quest</td><td>Map (the merc who takes the check)</td></tr>
       <tr><td class="nm">A merc may die (3 injuries)</td><td>the 4th injury kills</td><td>Smelling salts (on that merc)</td></tr>
-      <tr><td class="nm">A squad strong in one class</td><td>—</td><td>the Charm of that class (Spirit)</td></tr>
+      <tr><td class="nm">A squad strong in one class</td><td>—</td><td>the blessing that buffs that class (Spirit)</td></tr>
     </tbody>
   </table>
   </div>
@@ -335,7 +335,7 @@ code { font-family: var(--mono); font-size: 13px; }
 <section id="items">
   <div class="sec-head">
     <span class="eyebrow">7 · The catalogue</span>
-    <h2>The item list <span class="tag dec">decided · D-0982</span></h2>
+    <h2>The item list <span class="tag dec">decided · D-0982, D-1000 to D-1003</span></h2>
   </div>
   <ul class="rules">
     <li class="dec"><b>No duplicates, one identity per tier</b> (D-0978, D-0981): T1 between fights or general buffs, T2 reactive, T3 damage types, T4 softening the nightmare's elite mods.</li>
@@ -357,31 +357,56 @@ code { font-family: var(--mono); font-size: 13px; }
   </table>
   </div>
 
-  <h3>T3: one group a class</h3>
+  <h3>The quest mods, with stars <span class="tag dec">D-1000, D-1001</span></h3>
+  <p>Every mod has a star, and its bite grows steeply with it. Stars follow difficulty <span class="tag pro">reading</span>: easy 1★, medium 2★, hard 3★, nightmare 4★, half a star of spread. Each mod has one <b>direct</b> counter that switches it off, and indirect help from other items. The quest screen tags a packable item "counters" or "helps".</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Mod</th><th>The foes</th><th>1★ / 2★ / 3★ / 4★ / 5★</th><th>Direct counter</th><th>Indirect help</th></tr></thead>
+    <tbody>
+      <tr><td class="nm">Regenerating</td><td>heal % of max HP a second</td><td>5 / 10 / 20 / 40 / 80</td><td>Spirit: Withering rite</td><td>Arcana's burst</td></tr>
+      <tr><td class="nm">Vampiric</td><td>heal % of the damage they deal</td><td>10 / 20 / 40 / 80 / 160 <span class="tag pro">proposal</span></td><td>Melee: Venom</td><td></td></tr>
+      <tr><td class="nm">Evasive</td><td>the next hit cut by %, back every s</td><td>40 / 60 / 80 / 90 / 95 · 5 / 4 / 3 / 2 / 1 s <span class="tag pro">proposal</span></td><td>Melee: Paralytic Poison</td><td>bombs and scrolls are never dodged</td></tr>
+      <tr><td class="nm">Thorns</td><td>reflect % of melee and ranged hits</td><td>50 / 100 / 200 / 400 / 800</td><td>Melee: Corrosive Poison</td><td>bombs and scrolls touch nothing</td></tr>
+      <tr><td class="nm">Mirrored</td><td>reflect % of magic and spirit hits</td><td>50 / 100 / 200 / 400 / 800</td><td>Spirit: Null ward</td><td>a Melee or Ranged squad doesn't care</td></tr>
+      <tr><td class="nm">Volatile</td><td>a slain foe bursts on the front line, % of its max HP</td><td>10 / 20 / 40 / 80 / 160 <span class="tag pro">proposal</span></td><td>Melee: Numbing Poison</td><td>Padded jack; Ranged and Magic kill from the back</td></tr>
+      <tr><td class="nm">Ethereal</td><td>take % less physical damage</td><td>30 / 50 / 70 / 85 / 95 <span class="tag pro">proposal</span></td><td>Melee: Soulbane Poison</td><td>magic and spirit damage</td></tr>
+      <tr><td class="nm">Venomous</td><td>hits poison a merc, % of max HP a second</td><td>2 / 4 / 8 / 16 / 32</td><td>Spirit: Purifying incense</td><td>Healing draught, Bandages</td></tr>
+      <tr><td class="nm">Ambush</td><td>the squad at half speed for the first s</td><td>3 / 5 / 8 / 12 / 20 <span class="tag pro">proposal</span></td><td>Spirit: Vigil charm</td><td>Padded jack, Smelling salts</td></tr>
+      <tr><td class="nm">Swarm</td><td>five foes, the first a Guardian with × a normal foe's HP</td><td>2 / 3 / 5 / 8 / 12 <span class="tag pro">proposal</span></td><td>Ranged bombs, Magic Explosion (hit every foe)</td><td>class skills that hit the weakest or the front two; Arcana wastes itself on the Guardian</td></tr>
+      <tr><td class="nm">Resist (an element)</td><td>damage taken from it</td><td>×0.7 / 0.5 / 0.3 / 0.1 / 0.01</td><td>Ranged: a bomb they don't resist</td><td></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Unstarred:</b> Weakness, a flat ×2 (D-1000); Single target; the boss; the nightmare's elite mods. <b>Swarm stays at five foes</b> and is no difficulty lever. Warded was cut (D-1001).</li>
+    <li class="dec"><b>Easy quests may carry items</b> (D-1001): nothing forbids it; they are easy, so the player rarely bothers.</li>
+  </ul>
+
+  <h3>T3: one group a class <span class="tag dec">D-1001, D-1003</span></h3>
   <div class="fams">
     <div class="fam"><div class="fh"><h3>Bombs</h3><span class="chip">Ranged</span></div>
-      <p>Five, unlocked together. Each is an extra attack on its own timer in its element, sized to add <b>about 20%</b> to the carrier's damage (D-0983). The Ranged merc picks the element the quest's family is weak to.</p>
-      <table><tbody><tr><td>Fire · Frost · Lightning · Spirit · Chaos Bomb</td><td class="gd">bombs <span class="tag dec">new good</span></td></tr></tbody></table></div>
+      <p>Five, unlocked together. An extra attack on its own timer in its element that <b>hits every foe</b>, past the Swarm's Guardian. Pick the element they are weak to (×2), not one they resist. Never dodged; touches no thorns.</p>
+      <table><tbody><tr><td>Fire · Frost · Lightning · Spirit · Chaos Bomb</td><td class="gd">bombs</td></tr></tbody></table></div>
     <div class="fam"><div class="fh"><h3>Scrolls</h3><span class="chip">Magic</span></div>
-      <p>Two, unlocked together. An extra attack in the element of the caster's main attack, sized to add <b>about 20%</b> to its damage (D-0983): Explosion spread over every foe (swarms), Arcana on the strongest foe (bosses).</p>
-      <table><tbody><tr><td>Explosion · Arcana</td><td class="gd">magic scrolls <span class="tag dec">new good</span></td></tr></tbody></table></div>
-    <div class="fam"><div class="fh"><h3>Coatings</h3><span class="chip">Melee</span></div>
-      <p><b>+30% damage</b> against the fitting foes, and their mechanic is off for the entire fight (D-0983). Claude's reading: off from the carrier's first hit on that foe.</p>
-      <table><tbody><tr><td>Venom (Regenerating: no healing)</td><td class="gd">poison <span class="tag dec">new good</span></td></tr><tr><td>Paralysis (Evasive: no dodging)</td><td class="gd">poison <span class="tag dec">new good</span></td></tr><tr><td>Barbs (Thorns: no thorns)</td><td class="gd">iron</td></tr></tbody></table></div>
-    <div class="fam"><div class="fh"><h3>Charms</h3><span class="chip">Spirit, the buffer</span></div>
-      <p>Carried by the squad's buffer, a Spirit merc (D-0983: "Charms good"). <span class="chip gold">+20% damage</span> to its squadmates of one class: the Melee at the front, the Magic in the middle, the Ranged at the back.</p>
-      <table><tbody><tr><td>Charm of the Blade (Melee)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Arcane (Magic)</td><td class="gd">belts and clasps</td></tr><tr><td>Charm of the Bow (Ranged)</td><td class="gd">belts and clasps</td></tr></tbody></table></div>
+      <p>Two, unlocked together, in the caster's element: <b>Explosion</b> hits every foe (the Swarm); <b>Arcana</b>, one big hit on the foe with the most HP (the boss, a single target; the Guardian, wastefully).</p>
+      <table><tbody><tr><td>Explosion · Arcana</td><td class="gd">magic scrolls</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Poisons</h3><span class="chip">Melee</span></div>
+      <p>The carrier's hits inflict a debuff on the foe they land on: extra damage of an element each second, and that foe's mod is off while it lasts (D-1001). Foe by foe, so they reach only the foes the carrier hits.</p>
+      <table><tbody><tr><td>Venom: chaos; can't drink life (Vampiric)</td><td class="gd">poison</td></tr><tr><td>Paralytic Poison: lightning; can't evade (Evasive)</td><td class="gd">poison</td></tr><tr><td>Corrosive Poison: fire; no thorns (Thorns)</td><td class="gd">poison</td></tr><tr><td>Numbing Poison: frost; no burst (Volatile)</td><td class="gd">poison</td></tr><tr><td>Soulbane Poison: spirit; turns solid (Ethereal)</td><td class="gd">poison</td></tr></tbody></table></div>
+    <div class="fam"><div class="fh"><h3>Blessings</h3><span class="chip">Spirit</span></div>
+      <p>Quest-wide buffs, for the whole squad all quest even when the carrier is down: a counter and a buff each (D-1001, D-1003). They replace the Charms.</p>
+      <table><tbody><tr><td>Withering rite: foes can't regenerate; +10% max HP</td><td class="gd">belts and clasps</td></tr><tr><td>Purifying incense: no poison; +20% melee and ranged damage</td><td class="gd">belts and clasps</td></tr><tr><td>Vigil charm: no Ambush slow; +10% attack speed</td><td class="gd">belts and clasps</td></tr><tr><td>Null ward: no magic reflection; +20% magic and spirit damage</td><td class="gd">belts and clasps</td></tr></tbody></table></div>
   </div>
-  <p class="note">With Spirit carrying the Charms, every class has one T3 group, so every merc in a squad of three has something to carry.</p>
+  <p class="note">Melee and Spirit split the direct counters; Ranged and Magic answer the Swarm and the elements, and help indirectly elsewhere; T1 and T2 help against Venomous, Volatile and Ambush, so the early items stay useful late. The poisons' and blessings' sizes are Claude's, for the balancer; their goods are as before (D-1003).</p>
   <div class="panel"><h3>Goods: every item uses a T3 good <span class="tag dec">D-0983</span> <span class="tag pro">goods proposed</span></h3>
   <ul class="rules">
-    <li class="pro"><b>Existing T3 goods where they fit:</b> Bandages use honey (a honey dressing), Whetstone sand (a sandstone), Padded jack wool (quilted), Map parchment, Healing draught potion, Smelling salts salt, Barbs iron, Charms belts and clasps.</li>
+    <li class="pro"><b>Existing T3 goods where they fit:</b> Bandages use honey (a honey dressing), Whetstone sand (a sandstone), Padded jack wool (quilted), Map parchment, Healing draught potion, Smelling salts salt; the poisons poison and the blessings belts and clasps, the same goods as the coatings and Charms before (D-1003).</li>
     <li class="dec"><b>Three new T3 goods: bombs, magic scrolls and poison</b> (D-0985). Where each is made <span class="tag pro">proposal</span>:</li>
   </ul>
   <table><thead><tr><th>New good</th><th>Made at</th><th>From</th><th>Used by</th></tr></thead><tbody>
     <tr><td class="nm">bombs <span class="tag dec">D-0989</span></td><td>Workshop</td><td class="gd">pottery + coal</td><td>the five Bombs, Blinding smoke</td></tr>
     <tr><td class="nm">magic scrolls <span class="tag dec">D-0989</span></td><td>Laboratory</td><td class="gd">parchment + potion</td><td>Explosion, Arcana, the Turn undead scroll</td></tr>
-    <tr><td class="nm">poison <span class="tag dec">D-0989</span></td><td>Alchemy Lab <span class="tag pro">reading</span></td><td class="gd">flowers + spirits, or mushrooms + spirits</td><td>Venom, Paralysis, Coating: Corrosive</td></tr>
+    <tr><td class="nm">poison <span class="tag dec">D-0989</span></td><td>Alchemy Lab <span class="tag pro">reading</span></td><td class="gd">flowers + spirits, or mushrooms + spirits</td><td>the five poisons, Coating: Melting</td></tr>
   </tbody></table>
   <ul class="rules">
     <li class="dec"><b>Bombs at the Workshop, to spread the load; magic scrolls at the Laboratory from parchment and potion; poison from flowers or mushrooms with spirits</b> (D-0989). The Scrolls and the Turn undead scroll come once the Laboratory stands.</li>
@@ -394,7 +419,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <thead><tr><th>Elite mod</th><th>The foes</th><th>Softener</th><th>Who</th><th>Softened to</th><th>Uses <span class="tag dec">D-0983, D-0985</span></th></tr></thead>
     <tbody>
       <tr><td class="nm">Undying</td><td>rise again at 100% HP</td><td class="nm">Turn undead scroll</td><td>Magic</td><td>rise again at 30% HP</td><td class="gd">spirit essence + magic scrolls</td></tr>
-      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Coating: Corrosive</td><td>Melee</td><td>take 30% less</td><td class="gd">fire essence + poison</td></tr>
+      <tr><td class="nm">Ironclad</td><td>take 60% less damage</td><td class="nm">Coating: Melting</td><td>Melee</td><td>take 30% less</td><td class="gd">fire essence + poison</td></tr>
       <tr><td class="nm">Frenzied</td><td>attack twice as fast</td><td class="nm">Chilling incense</td><td>Spirit</td><td>attack 30% faster</td><td class="gd">frost essence + fragrance</td></tr>
       <tr><td class="nm">Herculean</td><td>deal double damage</td><td class="nm">Blinding smoke</td><td>Ranged</td><td>deal 30% more</td><td class="gd">dark essence + bombs</td></tr>
     </tbody>
@@ -404,7 +429,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="dec"><b>A softener works for the whole squad for the entire quest, even when its carrier is down</b> (D-0990). The carrier's class is what the nightmare asks for; keeping it alive is not.</li>
     <li class="pro"><b>A nightmare deals one elite mod,</b> shown in red on its card with the softener and the class it needs. It stands up to 4 weeks (D-0804): time to unlock the softener, stock its two goods, and find a merc of the class.</li>
     <li class="pro"><b>Two goods split the item's price:</b> half the item's share of the quest's pay in the essence, half in the other good, both × 1 / E.</li>
-    <li class="dec"><b>Corrosive uses fire essence</b> (D-0990), a burning acid. Lightning essence has no battle-item use.</li>
+    <li class="dec"><b>Melting uses fire essence</b> (D-0990, named Coating: Corrosive then; renamed so it does not clash with Corrosive Poison, D-1003), a burning acid. Lightning essence has no battle-item use.</li>
   </ul>
 </section>
 
