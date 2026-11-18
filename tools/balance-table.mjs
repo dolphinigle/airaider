@@ -22,7 +22,7 @@ const TIER_PEAK = [6, 11, 16, 21];
 const QUEST = { // multiplier, the balanced pack's items in merc WP (T1/T2 1/3, T3 1, T4 3)
   Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1]], Nightmare: [2.5, [1 / 3, 1, 3]],
 };
-const ODDS = { Easy: 0.95, Medium: 0.8, Hard: 0.7, Nightmare: 0.45 }; // win odds with the balanced pack (section 6; a loss pays 0 here, KISS)
+const ODDS = { Easy: 0.95, Medium: 0.8, Hard: 0.7, Nightmare: 0.6 }; // win odds with the balanced pack (section 6; a loss pays 0 here, KISS); nightmare 45 -> 60 (designer: "nightmare odds should be fixed is all")
 const QUEST_FROM = { Easy: 1, Medium: 1, Hard: 3, Nightmare: 4 };   // the tier whose balanced pack can be made (a T3 item from T3, T4 from T4)
 // one quest a week: the sensible player runs the one with the best expected surplus among those it can pack for
 const PURCHASES = [2, 1, 1 / 2, 1 / 3]; // T1-T4 purchases a week (designer: T1/T2 "one or two", T3 "(1/2) or (1/3)"); a purchase's total price = progress WP / this
