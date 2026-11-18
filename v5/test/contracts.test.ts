@@ -50,7 +50,7 @@ describe('D-0405, D-0409: the office, the Broker Job and the research gate', () 
     expect(BUILDINGS[OFFICE]).toBeDefined();
     expect(JOBS[OFFICE]!.map(j => [j.name, j.skill, j.max])).toEqual([['Broker', 'Negotiation', 2]]);
     expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies', 'Fittings']); // D-1026: its toggles' step upgrades; the tier-1 step
-    expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Hospitality', 'Client wine', 'Gifts of jewelry']); // D-1026
+    expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Hospitality', 'Client wine', 'Tea service']); // D-1026
     expect(buildCost(OFFICE).gold).toBe(P.base.cost.build![0]![1]);
     const node = RESEARCH_NODES[OFFICE]!;
     expect(node.section).toBe('Quest');

@@ -143,7 +143,7 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
   const outs = (name: string): [string, number, string[]][] => treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => [n.label, n.tier, n.consumes ?? []]);
   it('the six toggles, each drawing a good of its own tier', () => {
     expect(outs('War Room')).toEqual([['Climbing gear', 2, ['rope']], ['Blade poison', 3, ['poison']], ['Field medicine', 4, ['medicines']]]);
-    expect(outs('Contracts Office')).toEqual([['Hospitality', 2, ['juice']], ['Client wine', 3, ['wine']], ['Gifts of jewelry', 4, ['jewelry']]]);
+    expect(outs('Contracts Office')).toEqual([['Hospitality', 2, ['juice']], ['Client wine', 3, ['wine']], ['Tea service', 4, ['tea']]]);
   });
   it('Morale and Captive buildings, the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     for (const [name, def] of Object.entries(BUILDINGS)) {

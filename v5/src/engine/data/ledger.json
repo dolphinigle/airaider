@@ -1254,12 +1254,12 @@
      "recipes": [
       [
        "herbs",
-       "flowers",
        "honey",
+       "milk",
        "pottery"
       ]
      ],
-     "note": "a blended flower tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
+     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     }
    ]
@@ -2241,12 +2241,12 @@
      "recipes": [
       [
        "herbs",
-       "flowers",
        "honey",
+       "milk",
        "pottery"
       ]
      ],
-     "note": "a blended flower tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
+     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     },
     {
@@ -4346,10 +4346,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Crucibles",
+     "name": "Glassware",
      "tier": 3,
      "consumes": [
-      "pottery"
+      "glassware"
      ]
     },
     {
@@ -4362,7 +4362,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Crucibles (pottery) is the tier-3 toggle; Catalysts (dark essence) replaced Glassware (a tier-3 good)."
+   "note": ": Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Glassware (glassware) moved down to tier 3; Catalysts (dark essence) is the tier-4 toggle."
   },
   {
    "category": "Workshops",
@@ -4453,10 +4453,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Iron Pots",
+     "name": "Crockery",
      "tier": 3,
      "consumes": [
-      "iron tools"
+      "pottery"
      ]
     },
     {
@@ -4469,7 +4469,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Crockery (pottery) replaced Iron Pots (iron tools)."
   },
   {
    "category": "Workshops",
@@ -5912,10 +5912,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Gifts of jewelry",
+     "name": "Tea service",
      "tier": 4,
      "consumes": [
-      "jewelry"
+      "tea"
      ]
     }
    ],

@@ -165,12 +165,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Apothecary', 'Mortars, pestles and dried herbs.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
-    items: { 'Coal Burner': 'Coal Burner', Crucibles: 'Crucibles', Catalysts: 'Catalysts' },
+    items: { 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts', Catalysts: 'Catalysts' },
   },
   Kitchen: {
     icon: '🍳', role: 'Cooks make gruel here, and later bread, cheese, meals and drink.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',
     steps: [s('Bakehouse', 'An oven that never cools.'), s('Brewhouse', 'Vats of ale beside the ovens.'), s('Banquet Kitchen', 'Spits, ovens and a head cook.')],
-    items: { Firewood: 'Firewood', 'Iron Pots': 'Iron Pots', 'Ice Cellar': 'Ice Cellar' },
+    items: { Firewood: 'Firewood', Crockery: 'Crockery', 'Ice Cellar': 'Ice Cellar' },
   },
   Shrine: {
     icon: '⛩️', role: 'Priests carve charms here, and later steep spirit essence.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'makes', // D-1009: charms first, tier 3

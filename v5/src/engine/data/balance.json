@@ -1239,21 +1239,21 @@
    ]
   },
   "tea": {
-   "value": 1.89,
+   "value": 2.179,
    "size": 0.25,
    "sources": [
     {
      "building": "Kitchen",
      "recipe": [
       "herbs",
-      "flowers",
       "honey",
+      "milk",
       "pottery"
      ],
      "inputs": {
       "herbs": 0.25,
-      "flowers": 0.25,
       "honey": 0.25,
+      "milk": 0.5,
       "pottery": 0.25
      },
      "work": 0.25
