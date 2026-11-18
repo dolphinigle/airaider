@@ -5,7 +5,7 @@ status: accepted
 date: 2026-11-19
 decided-by: designer
 supersedes: []
-amends: [D-1042, D-0901]
+amends: [D-1042, D-0901, D-1026]
 superseded-by:
 evidence: []
 sources: []
@@ -37,7 +37,8 @@ The designer, verbatim, in order:
    - **Tailor:** T2 Fulling (soap) · T3 Iron Needles (iron tools), replacing Patterns (parchment) · T4 Steel Needles (steel tools).
    - **Smithy:** T2 Casting Molds (clay) · T3 Smith's Gloves (gloves) · T4 Fire Forge (fire essence), and **clay is a tier-2 good**. Claude told the designer the Smithy opens in tier 3 and never had a tier-2 toggle (its ledger had Smith's Gloves at tier 3, Whetstones (stone) and Fire Forge at tier 4), and proposed Casting Molds (clay) as a second tier-3 toggle; the designer, verbatim: "drop clay to T2 then." Claude's reading: clay moves to tier 2 and its toggle with it, so the Smithy has one toggle a tier like the others and holds its tier-2 toggle from the day it is built. The designer earlier on stone there: "smithy is deifnitely misplaced stone, fix it."
    - **Confirmed after that** (the designer, verbatim: "steeel tools should be T4 yea" and "museum switching to jewelry is good. alchemy lab dark essence good. market dye good."): steel tools are a tier-4 good (nothing is made from them, so the Mine's, Workshop's, Tailor's and Training Ground's tier-4 steel toggles, the Infirmary's Prosthetics and the Torture Chamber's Steel tools all fit); the Museum's T4 Jewel Cases (jewelry) replaces Vitrines (glassware); the Market's T4 Dyed Banners (dye) replaces Display Cases (glassware). Glassware stays tier 3: potion, a tier-3 good, is made from it.
-7. **The Tavern's Glassware item moves to tier 3, and tea becomes a tier-4 good.** Claude suggested making glassware tier 4 (potion bottled in pottery) or a new tier-4 drink; the designer, verbatim: "glassware is a bit too simple for T4. i think we can move glassware to drink T3, and make tea into a T4 instead and make its recipe harder." So Drink reads T3 Beer, Wine, Glassware and T4 Liqueur, Tea, Iced drinks. Tea's recipe (Claude's pick, the designer's to change): herbs + flowers + honey + pottery at the Kitchen, one recipe (it was herbs with juice or honey).
+7. **The Tavern's Glassware item moves to tier 3, and tea becomes a tier-4 good.** Claude suggested making glassware tier 4 (potion bottled in pottery) or a new tier-4 drink; the designer, verbatim: "glassware is a bit too simple for T4. i think we can move glassware to drink T3, and make tea into a T4 instead and make its recipe harder." So Drink reads T3 Beer, Wine, Glassware and T4 Liqueur, Tea, Iced drinks. Tea's recipe, the designer's: herbs + honey + milk + pottery at the Kitchen, one recipe (it was herbs with juice or honey).
+8. **The Contracts Office's tier-4 toggle draws tea** (named Tea service by Claude), replacing Gifts of jewelry (D-1026). The designer, verbatim: "contract office T4 should use tea. recipe: herb + honey + milk + pottery"
 
 ## Consequences
 
