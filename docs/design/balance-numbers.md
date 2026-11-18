@@ -21,6 +21,8 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 16 | T4 | | _to set_ | |
 | 21 | Endgame | | _to set_ | |
 
+**The key tunable: how much progression the game gives** (production − consumption at each threshold; designer, 2026-11-18: "the keyt unable here is how much progression do we want to give"). _To set._
+
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
