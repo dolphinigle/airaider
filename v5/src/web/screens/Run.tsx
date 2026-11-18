@@ -695,7 +695,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
   return (
     <section className="screen run">
       <div className="r-top" data-testid="run-top">
-        <span className="r-title" {...tip(about)}><h2>{q.title}</h2><Stars n={q.star} size="xs" /></span>
+        <span className="r-title" {...tip(about)}><h2>{q.title}</h2></span>
         <PathBar s={view} run={run} at={nodeNow} ended={ended} />
         <span className="r-ctl">
           <span data-testid="run-speed"><Tabs items={speeds} value={String(prefs.speed)} onChange={k => setPrefs(p => ({ ...p, speed: Number(k) as 1 | 2 | 4 }))} /></span>

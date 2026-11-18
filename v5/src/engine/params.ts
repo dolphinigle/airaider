@@ -43,38 +43,38 @@ export const P = {
   contracts: {
     // D-0644 (designer: "contract office should initially offer requests for basic things only cheaply, like wood etc, and onlhy offer 1
     // contract per week. as u upgrade the office it can offer more quests per week and offer more valuable requests."): what the office
-    // offers at the tier it runs at (index 0 = T1, as built): requests a week, the top tier of a good a Supply asks, a Supply bundle's
-    // worth in WP, the kinds it deals. Replaces D-0405's flat three offers a week of every kind with a 4-12 WP bundle (the Fourth and
-    // Fifth offer upgrades are gone: the tier steps carry the count). Placeholders for the balancer.
+    // offers at the tier it runs at (index 0 = T1, as built): requests a week, the top tier of a good a Supply asks, the kinds it deals
+    // (the Fourth and Fifth offer upgrades are gone: the tier steps carry the count). D-1019: a Supply's bundle is sized from surplusWp.
     byTier: [
-      { offers: 1, goodTier: 1, supplyWp: [4, 8], kinds: ['supply'] }, // E-0371 (D-0993 item 7: the office a real gold road): every Supply bundle x2 (was 2-4 / 3-8 / 4-12 / 6-16 WP)
-      { offers: 2, goodTier: 2, supplyWp: [6, 16], kinds: ['supply', 'loan', 'captive'] }, // E-0240: the Captive buyer at T2 (at T3 the auto-player never reached it in 120 weeks: 65 captives sold to buyers -> 0)
-      { offers: 3, goodTier: 3, supplyWp: [8, 24], kinds: ['supply', 'loan', 'relic', 'captive'] },
-      { offers: 5, goodTier: 4, supplyWp: [12, 32], kinds: ['supply', 'loan', 'relic', 'captive'] },
-    ] as { offers: number; goodTier: number; supplyWp: [number, number]; kinds: string[] }[],
+      { offers: 1, goodTier: 1, kinds: ['supply'] },
+      { offers: 2, goodTier: 2, kinds: ['supply', 'loan', 'captive'] }, // E-0240: the Captive buyer at T2 (at T3 the auto-player never reached it in 120 weeks: 65 captives sold to buyers -> 0)
+      { offers: 3, goodTier: 3, kinds: ['supply', 'loan', 'relic', 'captive'] },
+      { offers: 5, goodTier: 4, kinds: ['supply', 'loan', 'relic', 'captive'] },
+    ] as { offers: number; goodTier: number; kinds: string[] }[],
     kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds its tier allows (byTier), drawn at random (a Captive buyer only once the pens stand); D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
-    // the Broker's output (WP, last week's) scales what the offers pay: x (1 + payPerWp * (output - 1)), capped at payCap
-    payPerWp: 0.08,          // sketch: +8% pay per WP of Broker output above 1 (a Negotiation 8 Broker alone is about +25%)
-    payCap: 1.5,             // sketch: the pay factor never passes this
-    // Supply (D-0405): pays supplyMult x the good's value (above value, below the Market's marketMarkup x); finite, one bundle each
-    supplyMult: 1.5,         // D-0405: between the good's value (1) and the Market's price (P.quest.marketMarkup, 2)
-    maxMult: 1.9,            // no Supply or Relic buyer pays more than this x its value or floor, however high the Broker's output: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
-    // Merc loan (D-0405): a merc with the named BASE skill >= level, away the whole week; fee = W(level) x wpToGold x loanFeeMult x pay factor
-    loanFeeMult: 3,          // E-0371 (D-0993 item 7): 1.5 -> 3, a loaned merc's week near a medium goer's share (no risk, no pack); sketch: a gold-only person-week pays more than a person-week of home work (D-0391 rule 3)
+    // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
+    // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
+    // WP by the board's threat level, Lv 1 to 21 (the last repeats above), for an office at its level's tier and target Effectiveness:
+    surplusWp: [0.4, 1.4, 2.1, 2.9, 3.7, 4.6, 2.8, 3.5, 4.1, 4.9, 5.6, 8.7, 10.2, 11.7, 13.4, 15.2, 15.5, 18, 20.6, 23.4, 26.3] as number[], // tools/balance-table.mjs: the side incomes / the tier's offers (1 / 2 / 3 / 5)
+    // D-1019: the office's Effectiveness scales S: x (1 + its Effectiveness) / (1 + the level's target). The target is the key table's
+    // Effectiveness row, [level, target], linear between (balance-numbers.md "Root targets": 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21)
+    effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]] as [number, number][],
+    // Supply (D-0405, D-1025 point 3): pays supplyMult x the good's value, under every tier's Market price; its bundle is worth S / (supplyMult - 1) WP, so its surplus is S
+    supplyMult: 1.5,         // D-0405, the office table "Supply bundle at 1.5x": between the good's value (1) and the Market's price (P.quest.goodsMarkup, 2x and up)
+    maxMult: 1.9,            // D-1025 point 3: no Relic or Captive buyer pays more than this x its floor, whatever S: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
+    // Merc loan (D-0405, D-1019): a merc with the named BASE skill >= level, away the whole week; fee = the merc's week (W(level) x (1 + the level's target Effectiveness)) + S, at the peg
     loanXp: 20,              // sketch: skill XP the loaned merc gains in the skill used (twice a week of work, P.roster.skillXpWork)
     loanOver: 0.35,          // sketch: the chance an ask is one level above the dealt merc's BASE level (possibly unfillable)
-    // Relic buyer (D-0405): a relic of the named Type at the star or better, a fixed price = relicMult x the Market floor at the ask
-    relicMult: 1.5,          // D-0405: fixed price above the floor (P.quest.unknownValue)
+    // Relic buyer (D-0405, D-1019): a relic of the named Type at the star or better, a fixed price = the Market floor at the ask (P.quest.unknownValue) + S
     relicOwnShare: 0.6,      // sketch: the chance the asked Type is one the player holds a relic of (else any Type; "mostly unfillable is fine")
     // Captive buyer (D-0428 item 6, requests.md; BT-011): dealt only once the pens stand (kindWeights.captive is skipped before);
-    // a fixed price = captiveMult x the captive floor at the ask (R(star, level) x (1 + captives.sell.perSkill x (ask level - 1)))
-    captiveMult: 1.5,        // D-0428: the relic buyer's pricing frame (D-0405, D-0418), placeholder
+    // a fixed price = the captive floor at the ask (R(star, level) x (1 + captives.sell.perSkill x (ask level - 1))) + S (D-1019)
     captiveOwnShare: 0.6,    // sketch: the chance the ask is built from a captive in the pens (one of its skills, its own condition); else a common skill any captive holds
     captiveUp: [0, 2] as [number, number], // sketch: an ask from a held captive sits this many levels above its BASE level (0: fillable now; above: train toward it), held to what the Pit reaches in time (captiveWeeks)
     captiveCommon: [2, 4] as [number, number], // sketch: an ask on a common skill (every captive holds it at 1★, star cap 5) at a level in this range, held to what the Pit reaches in time (captiveWeeks)
     captiveWeeks: 5,         // D-0435 (D-0428 item 6: an ask a captive can be trained toward; BT-011): a Captive buyer stays on the board this many weeks (the week dealt included); the ask is held to the level the Pit, at its pace when dealt, teaches in the weeks before the last
     captiveCond: 0.35,       // sketch: the chance the ask adds a gender, a race or one of the captive's traits (the harder offer, requests.md)
-    captiveCondMult: 1.2,    // sketch: a condition raises the price by this (held under maxMult with the rest)
+    captiveCondMult: 1.2,    // sketch: a condition raises the premium S by this (held under maxMult with the rest)
   },
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
@@ -312,19 +312,31 @@ export const P = {
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
     // D-0665, D-0666 (E-0260): a Prestige building's ◆ = buildingPerW × its work (the workers' work × its Effectiveness) + its unique
     // bonus; no division by the Job's places, no flat part a tier (was buildingPerTier 14.5, D-0606), nothing unstaffed (was standingBase 0.1, D-0500)
-    buildingPerW: 31,        // Prestige a point of work. E-0260: 26 -> 31 for the removed tier part (at 26 rungs by week 60 fell to 21, a seed stalled at 15; at 34 the healthy seeds ran over the pace). E-0039 r1: was 12; BT-001, E-0101: 26, then ÷ the Job's max places
-    buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
-    // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
-    // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`. D-0426 item 4 (the carrot ladder, prestige.md "The ladder"): small
-    // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
-    // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
+    buildingPerW: 10,        // balance-numbers.md "Engine units": Prestige a point of work. Prestige IS WP, stored as shown, x10 like gold (1 WP = 10 gold = 10 Prestige); was 31 (E-0260). The one rate the Prestige side reads
+    buildingMaxW: 7.1,       // balance.md: a maxed, well-staffed Prestige building's work in WP (220 Prestige at the old 31 a WP); the unique bonus is a share of it x buildingPerW
+    // D-0367, D-0426 item 4 (prestige.md "The ladder"): the ladder, the opening's visible goal, an OUTSIDE BONUS (balance.md section 0: "just
+    // scale it so the player keeps getting rewarded every few weeks"): a rung about every 3 weeks, its prizes outside the quest budget and
+    // the progress pool. Rung 0 pays a `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`: small rungs a consumable
+    // each, every `prize` place one of the big prizes in `prizes` order. No gold or goods rungs.
     ladder: {
-      // D-0936 (E-0368): linear 11 -> 10, quad 0.5 -> 0.7: a Prestige point's price stays (buildingPerW 31), each further rung's step climbs
-      // faster (Prestige held at rung 20 +13%, 40 +22%, 60 +26%; a rung's step 27 at rung 1, 93 at rung 60, was 70)
-      first: 33, linear: 10, quad: 0.7, afterFirst: 16, round: 1, firstStar: 3, // E-0260 (D-0665, D-0666): 30 -> 33, above a lone Library's starting Scribe (31 x work 1.0-1.02 in week 1) and reached as the Scribe's work grows (weeks 2 to 4 at 35 in round r3). BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      // The rungs, one row each from rung 0: [the Prestige held it needs, the manpower it adds to the limit] (D-0815). The balancer fills it
+      // (balance-numbers.md: a rung's step = the Prestige held gained in about 3 weeks; its manpower = the manpower row's growth / the rungs
+      // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
+      // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
+      rungs: [
+        [11, 0.4], [19, 0.4], [23, 0.4], [27, 0.4], [32, 0.4], [38, 0.4], [43, 0.4], [49, 0.4], [56, 0.4], [63, 0.4], [71, 0.4], [79, 0.4],
+        [87, 0.4], [96, 0.4], [105, 0.4], [115, 0.4], [125, 0.4], [136, 0.4], [147, 0.4], [159, 0.4], [171, 0.4], [183, 0.4], [196, 0.4], [209, 0.4],
+        [223, 0.4], [238, 0.4], [252, 0.4], [267, 0.4], [283, 0.4], [299, 0.4], [316, 0.4], [333, 0.4], [350, 0.4], [368, 0.4], [386, 0.4], [405, 0.4],
+        [425, 0.4], [444, 0.4], [465, 0.4], [485, 0.4], [506, 0.4], [528, 0.4], [550, 0.4], [572, 0.4], [595, 0.4], [618, 0.4], [642, 0.4], [666, 0.4],
+        [691, 0.4], [716, 0.4], [742, 0.4], [768, 0.4], [794, 0.4], [821, 0.4], [848, 0.4], [876, 0.4], [905, 0.4], [933, 0.4], [963, 0.4], [992, 0.4],
+      ] as [number, number][],
+      firstStar: 3,
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
-      prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
-      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
+      // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027: the first relic prize is a relic, the later ones a Material at the
+      // prize's star (a relic while no Forge stands). A captive pays a recruit while no pens stand (D-0428)
+      prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
+      recruitTickets: 2,     // D-1028 ("first two tickets should be both recruits"): the first this many unit tickets the ladder pays are recruits, rung 0's counted (so the first captive prize is a recruit)
+      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
     // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
@@ -338,12 +350,13 @@ export const P = {
       prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
       otherBase: 2, otherPerDepth: 2, otherPerBought: 1, // Captives, Production, Quest: 2 + 2 × depth + nodes bought there
     },
-    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + perRung x the ladder's rungs paid (never falls); the balancer's:
-    // D-0847 (E-0355): 8 + 0.4 a rung (was 6 + 0.5): rooms pace the opening, the limit the mid-game.
+    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
+    // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;
+    // 8 is D-0847's, E-0355: rooms pace the opening, the limit the mid-game).
     // D-0839, D-0840: a soft cap: while over it, every merc's Morale and every thrall's Terror supports ceil(points over x overLevels) levels fewer (floor Lv 1).
     // overLevels 6 (E-0356: on this tree, at 5 a company kept one point over was not the worse game on every golden seed by week 60; at 8 it
     // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
-    manpower: { base: 8, perRung: 0.4, overLevels: 6 },
+    manpower: { base: 8, overLevels: 6 },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
     slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige)
@@ -548,13 +561,13 @@ export const P = {
 
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
-    // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
-    // E-0370 (D-0991, the artifact section 8: "the pay rises to cover the pack"): medium 4.5 -> 5, hard 7.5 -> 9.3, nightmare 11 -> 15, each the old pay x (1 + P.items.share x
-    // the right items it asks: 1 / 2 / 3), so a packed quest nets what it paid before; easy unchanged (it carries nothing, D-0984)
-    budgetDifficulty: { easy: 3.2, medium: 5, hard: 9.3, nightmare: 15 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
-    budgetLevelCap: 15,
-    budgetPerLevel: 0.035,   // E-0368 (balance.md s5 off-budget 3: medium pay 4.1 spines at Lv 1, 8.7 at Lv 14; idle gold after week 120 43-70%): 0.05 -> 0.035, toward a flat multiple; E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
-    budgetPerStar: 0.4,      // B2 (D-0477, BT-009, P8; E-0136, E-0138, E-0139): was 0.15; a War Room star is a richer quest (quests.md "Board quality"): a 2★ quest pays about 2x a 1★ late, so the War Room's tiers are a wanted gold sink
+    // D-1019 (balance-numbers.md "Quest reward budgets"; balance.md section 3 step 3 "Quest reward balancing"): a quest's reward budget (WP) =
+    // (mercs × a merc's WP + the difficulty's balanced pack's items ÷ the Arsenal's E) × the difficulty's multiplier, × base.wpToGold; a merc's
+    // WP = BASE WP at the quest's level (base.wpBase + wpPerLevel × (L − 1)) × (1 + the War Room's Effectiveness). The shown rewards fill it.
+    wpPerLevel: 1.0,         // the key table's increment: BASE WP = 1 + 1.0 × (L − 1); the balancer aligns base.wpPerLevel to it (then the two are one number)
+    mult: { easy: 1.75, medium: 2, hard: 2.25, nightmare: 2.5 } as Record<string, number>, // the one quest table (balance.md section 6): the difficulty's multiplier
+    pack: { easy: [], medium: [1], hard: [1, 1, 3], nightmare: [1, 3, 4] } as Record<string, number[]>, // the balanced pack, each item's tier: easy none; medium one T1; hard two T1 and one T3; nightmare one T1/T2, one T3, one T4
+    itemWp: [1 / 3, 1 / 3, 1.3, 4.2] as number[], // a battle item's goods in a merc's WP by its tier, T1 to T4, before the Arsenal's discount (designer: T3 1× and T4 3×, raised for the discount); the budget's pack and a packed item's upkeep (quest/items itemCost) both read it
     // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
     // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
     // D-0940: squad 3 is no level row: it opens with the War Room's Squads of three upgrade and a third fighter (board.ts squadSize)
@@ -616,13 +629,10 @@ export const P = {
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
     unknownKinds: { recruit: 30, captive: 20, material: 20 } as Record<string, number>, // E-0355: material 15 -> 20 (at 15: 16-30 Materials per 100 weeks after the Forge, median about 22, under D-0808's 25-50; at 20 about 23-30, 51-59 in 240-week games) // D-0808 (the designer: "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."): material 2 -> 15, a starting value
-    dropHalfStar: { base: 0.25, perStar: 0.3, second: 0.15 }, // balance.md: floor 1★; +½★ at 25% + 30% a quest star above 1; another at 15% a quest star. B2 (D-0477, P4; E-0138, E-0139): was perStar 0.1, second 0.05; the quest star is the drop roll's only rise over the game, so it carries it (tickets 2★+ late 0% to 4%, 1.5★+ 3% to 14%)
+    dropHalfStar: { base: 0.25, second: 0.15 }, // balance.md: a drop is 1★; +½★ at `base`, another +½★ at `second` (D-1019: no quest star raises it)
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
     thrallSell: { mult: 1, perLevel: 0.15 }, // D-0428 (was captiveSell): balance.md: a thrall sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early thrall, then a captive, sold for 4 quests' gold)
-    warRoomStarPerTier: 0.2, // balance.md: quest star 1★; each War Room tier step adds +20% odds for a star (2★, 3★). B2 (D-0477; E-0136, E-0139): was 0.15
-    warRoomEffPerStep: 0.15, // D-0639: the War Room's Effectiveness above 1 (gold levels, a relic) counts one tier step's odds per this much (the old tierStepMod, so a gold level stays a third of a step)
-    starFoeFactor: 1.0,      // D-0507 item 3, D-0518 (E-0172): a War Room star makes a card richer only (its budget, budgetPerStar), never its foes harder, so a quest spec is never punished for starring. Was 1.05: balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     // D-1000, D-1006 (Claude's reading of "half a star of spread"): each starred mod's star on a card (and its Resist's), drawn evenly
@@ -680,7 +690,8 @@ innRows: [
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
     innRaceStrength: 'likely' as 'guaranteed' | 'likely' | 'probably' | 'maybe',   // D-0946 (the designer: 85%)
     innGenderStrength: 'likely' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
-    marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
+    marketMarkup: 2,         // balance.md, D-1025 point 2: an Unknown on the stall costs 2 × its value
+    goodsMarkup: [2, 3, 4, 5] as number[], // D-1025: a good's stall price = its value × this by the good's tier, T1 to T4 (every goods price that reads the stall: base/tree stallGold)
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
   },
 
@@ -888,9 +899,31 @@ innRows: [
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
-    // D-0996 (Claude's preliminary values, the balancer's to refine): a consumable's value in WP by its rarity tier, valueWp x valueGrowth^tier
-    // (Common 4, Uncommon 12, Rare 38, Epic 115, Legendary 352 WP): the quest budget's own unit, so drops can be priced into rewards
-    valueWp: 4, valueGrowth: 1.75,
+    // balance.md section 0 step 6 (designer: "just attach the gold value in the item ui so i can tell u if its too high/low"): each
+    // consumable's gold value, shown on the item in both UIs (inventory itemGold). By kind (and form): one number, or one a whole star (a
+    // half star the geometric mean of its neighbours). Starting values: D-0996's WP value by rarity tier (4 x 1.75^tier) x 10 gold, to two
+    // figures (Common 40, Uncommon 120, Rare 380, Epic 1,100, Legendary 3,500, Mythic 11,000, Mythic++ 33,000); the balancer refines each
+    gold: {
+      'raise:random': { 2: 120, 3: 380, 4: 1100, 5: 3500 },
+      'raise:specific': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      'raise:volatile': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      'raise:generic': { 3: 3500, 4: 11000, 5: 33000 },
+      'addSkill:craft': { 1: 380, 2: 1100, 3: 3500, 4: 11000, 5: 33000 },
+      'addSkill:martial': { 1: 380, 2: 1100, 3: 3500, 4: 11000, 5: 33000 },
+      'addSkill:volatile': { 2: 3500, 3: 11000, 4: 33000 },
+      'skillXp:specific': { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
+      'skillXp:random': { 1: 40, 2: 40, 3: 120, 4: 380, 5: 3500 },
+      'skillXp:generic': { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      tome: { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
+      exalt: { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      attrTrade: 1100,
+      'heal:one': 380,
+      'heal:all': 1100,
+      rerollAttack: 1100,
+      annul: 1100,
+      rerollGender: 40,
+      rerollRace: 40,
+    } as Record<string, number | Record<number, number>>,
   },
 
   // ------------------------------------------------------------ battle items and the Arsenal (D-0977 to D-0993; the Quest Rework artifact)
@@ -898,9 +931,7 @@ innRows: [
   items: {
     building: 'Arsenal',     // D-0978: the staffless building that unlocks them
     tierStep: 0.1,           // D-0978 ("formula is same with effectiveness of warhoues"): E = 1 + this a tier step; every item's goods x 1/E
-    // D-0991 (Claude's proposal, the artifact section 4): an item's upkeep is this share of the quest's pay (its budget) in its good's
-    // value (units = share x pay / the good's unit value in gold), x 1/E; a two-good item splits it half and half
-    share: 0.08,             // E-0371: 0.12 -> 0.08: a pack is mostly three items, and bought at the Market (2x) a 0.12 pack took 72% of the pay in gold
+    // D-1019, D-1035: an item's upkeep is its tier's share of a merc's WP on the quest (P.quest.itemWp) in its good's value, x 1/E; a two-good item splits it half and half
     easySlots: true,         // D-1001: easy quests may carry items (nothing forbids it; they are easy, so the player rarely bothers)
     bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
     whetstone: 0.25,         // D-0983: +25% damage all quest

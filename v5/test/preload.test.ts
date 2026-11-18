@@ -1,7 +1,7 @@
 // D-0720, D-0721 (design/preload.md): next week is prepared at the End week click and adopted on leaving the report; game facts
 // freeze when a thing is shown; a ticket's recruit exists before the reveal. AI off throughout (fake replies only).
 import { describe, expect, it } from 'vitest';
-import { aiRequests, choices, estimateQuest, newGame, shownSquad, step } from '../src/engine/index';
+import { P, aiRequests, choices, estimateQuest, newGame, shownSquad, step } from '../src/engine/index';
 import type { Command, GameState, QuestReq, RecruitReq, Ticket } from '../src/engine/types';
 import { prepareUnit } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
@@ -160,7 +160,10 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
 
   it('the squad departs carrying the quest\'s Unknowns: their recruits are rolled then and are the ones met on the Reward screen', () => {
     for (let seed = 1; seed <= 12; seed++) {
+      const easy = P.quest.mult.easy!;
+      P.quest.mult.easy = 4 * easy; // D-1019: a week-1 easy card's budget (about 18 gold) holds no Unknown; this test wants a card with a unit drop
       const s = depart(seed), run = s.quest.run!;
+      P.quest.mult.easy = easy;
       const ts = run.quest.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind !== 'material' ? [n.drop.ticket] : []));
       if (!ts.length) continue;
       for (const t of ts) expect(s.roster.hidden?.[t.id]).toBeTruthy();

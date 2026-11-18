@@ -4,9 +4,9 @@
 // and a have/need gauge, a skill level, a relic Type and stars, a captive's skill and condition), what it pays, and how to fill it:
 // Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel), the matching relics or captives as tiles
 // (a ghost slot of the ask when none match); a Captive buyer's weeks left as ⏳ pips; ✕ declines. Every number is the engine's
-// (the offer's stamped terms, payFactor, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
+// (the offer's stamped terms, officePay, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
 
-import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, officeLines, loanCandidates, payFactor, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
+import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, officeLines, loanCandidates, officePay, brokerGold, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
 import type { SkillName } from '../../engine/data';
 import type { Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -124,7 +124,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
 /** The head: the Broker (portrait, 🤝 level), the pay factor, this week's takings as stamps and their gold. */
 function Head({ s }: { s: GameState }) {
   const b = s.base.buildings[OFFICE]!, c = s.contracts, brokers = (b.jobs[0]?.workers ?? []).map(id => unitOf(s, id)).filter((m): m is NonNullable<typeof m> => !!m);
-  const out = s.base.output[OFFICE] ?? 0, pay = payFactor(s), icon = <SkillIcon skill="Negotiation" />;
+  const out = s.base.output[OFFICE] ?? 0, pay = officePay(s), icon = <SkillIcon skill="Negotiation" />;
   const taken = (['supply', 'loan', 'relic', 'captive'] as const).filter(k => (c.taken[k] ?? 0) > 0);
   return (
     <span className="ct-head">
@@ -134,8 +134,8 @@ function Head({ s }: { s: GameState }) {
           <Chip size="sm" icon={icon} n={`Lv ${baseLevel(m, 'Negotiation')}`} tip={['Negotiation', effLevelText(m, 'Negotiation')]} />
         </span>
       ))}
-      <Chip size="sm" n={`pay ×${pay.toFixed(2)}`} tone={pay > 1 ? 'ok' : 'plain'}
-        tip={brokers.length ? ['Pay', `the Broker's work last week ${r1(out)}`, payRule(), `${boardSize(s)} notices a week`] : ['Pay', 'a Broker adds pay', payRule(), `${boardSize(s)} notices a week`]} />
+      <Chip size="sm" n={`+${pay.gold} gold an offer`} tone={pay.eff >= pay.target ? 'ok' : 'plain'}
+        tip={['Pay', payRule(s), brokers.length ? `the Broker's work last week ${r1(out)}: ${brokerGold(s)} gold` : 'a Broker turns work into gold', `${boardSize(s)} notices a week`]} />
       {taken.length > 0 && <span className="ct-stamps" data-testid="taken">
         {taken.map(k => <span key={k} className="ct-stamp" {...tip([`${KIND[k].name} taken`, `${c.taken[k]} this week`])}>{KIND[k].icon}{c.taken[k] > 1 ? `×${c.taken[k]}` : ''}</span>)}
         {c.taken.gold > 0 && gold(c.taken.gold, ['Taken this week', `${c.taken.gold} gold`])}

@@ -59,6 +59,9 @@ export function inputShare(good: string, recipe: string[] = firstRecipe(good)): 
 export function goodValue(good: string): number {
   return frameOf(good) * (1 + P.base.chainPremium) ** chainDepth(good);
 }
+/** D-1025: a good's Market price a unit in gold: its value × its tier's P.quest.goodsMarkup (2 / 3 / 4 / 5×), at the peg. Every goods
+ *  price that reads the stall uses it (the stall, the research card's Market price, a short cost's seed). */
+export const stallGold = (good: string): number => (P.quest.goodsMarkup[(GOODS[good]?.tier ?? 1) - 1] ?? P.quest.goodsMarkup[0]!) * goodValue(good) * P.base.wpToGold;
 
 let DEPTH: Map<string, number> | undefined;
 /**

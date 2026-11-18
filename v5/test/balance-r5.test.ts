@@ -46,7 +46,7 @@ describe('E-0039 r5: checks', () => {
 
   it('a goods bundle is at most the goods share of the medium\'s budget, whatever the difficulty', () => {
     for (const q of qs) for (const n of q.nodes) if (n.drop?.kind === 'goods' && !q.targeted)
-      expect(n.drop.value).toBeLessThanOrEqual(P.quest.goodsBudgetShare * questBudget(q.size, 'medium', q.level, q.star) + 0.5); // the value is rounded
+      expect(n.drop.value).toBeLessThanOrEqual(P.quest.goodsBudgetShare * questBudget(s, q.size, 'medium', q.wp) + 0.5); // the value is rounded
   });
 });
 

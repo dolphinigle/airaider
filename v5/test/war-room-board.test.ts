@@ -2,7 +2,7 @@
 // upgrade adds the hard quest, its Nightmare quests upgrade a standing nightmare quest (dealt once, kept until a squad is sent on it
 // or its weeks end: one try, D-0828).
 import { describe, expect, it } from 'vitest';
-import { aiRequests, lockedPlaces, newGame, P, questBudget, step, weeksLeft } from '../src/engine/index';
+import { aiRequests, lockedPlaces, newGame, P, questBudget, questWp, step, weeksLeft } from '../src/engine/index';
 import type { Command, GameState, Quest, Run } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { makeBoard, worldLevel, squadSize } from '../src/engine/quest/board';
@@ -18,7 +18,7 @@ const skip = (s: GameState): GameState => go(s, { t: 'skipQuest' }, { t: 'endWee
 /** a new game with the War Room's nightmare open from week 1's board on */
 const nightGame = (seed: number): GameState => { const s = openNightmare(newGame({ seed })); s.quest.board = makeBoard(s); return s; };
 /** the card's facts, the AI's text aside */
-const facts = (q: Quest) => [q.id, q.difficulty, q.level, q.star, q.size, q.family, q.weak, q.resist, q.immune, q.mods, q.nodes, q.budget, q.stands];
+const facts = (q: Quest) => [q.id, q.difficulty, q.level, q.size, q.family, q.weak, q.resist, q.immune, q.mods, q.nodes, q.budget, q.stands];
 /** the run that just ended on `q`: `at` nodes played, the result */
 const ended = (q: Quest, result: Run['result'], at: number): Run => ({
   quest: clone(q), squad: [], at, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result, paid: null, checks: [],
@@ -69,8 +69,9 @@ describe('D-0804: the standing nightmare', () => {
     expect(n.nodes.filter(x => x.kind === 'fight')).toHaveLength(P.quest.length.hard!.fights);
     expect(n.nodes.filter(x => x.kind === 'check')).toHaveLength(P.quest.length.hard!.checks);
     expect(n.stands).toBe(s.week + P.quest.nightmareWeeks - 1);
-    expect(questBudget(n.size, 'nightmare', n.level, n.star)).toBeGreaterThan(questBudget(n.size, 'hard', n.level, n.star));
-    expect(n.budget).toBe(questBudget(n.size, 'nightmare', n.level, n.star));
+    expect(questBudget(s, n.size, 'nightmare', n.wp)).toBeGreaterThan(questBudget(s, n.size, 'hard', n.wp));
+    expect(n.budget).toBe(questBudget(s, n.size, 'nightmare', n.wp));
+    expect(n.wp).toBeCloseTo(questWp(s, n.level)); // D-1019: the merc WP the card was dealt at
   });
 
   it('stands unchanged week after week, its weeks left counting down, and is replaced once it has stood its weeks', () => {

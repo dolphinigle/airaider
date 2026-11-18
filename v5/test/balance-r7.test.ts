@@ -68,7 +68,7 @@ describe('E-0039 r7: even-threat battle mods and the Regenerating stall', () => 
   it('the estimate reads a stall when the squad cannot outpace a lone foe\'s regeneration', () => {
     const squad = boardSquad(s, q0.size).map(m => fightMerc(s, m, maxHp(m)));
     const foes = makeFoes({ ...q0, mods: ['Regenerating'] }, 0).map(f => ({ ...f, hp: f.hp * 100, maxHp: f.maxHp * 100 }));
-    const e = estimateFight({ level: q0.level, star: q0.star, mods: ['Regenerating'], weak: null, resist: null, immune: false, mercs: squad, foes });
+    const e = estimateFight({ level: q0.level, mods: ['Regenerating'], weak: null, resist: null, immune: false, mercs: squad, foes });
     expect(e.note).toBe('stalls');
     expect(e.win).toBe(0);
   });

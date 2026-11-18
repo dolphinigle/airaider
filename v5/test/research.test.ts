@@ -150,6 +150,8 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     const scribe = s.roster.mercs.find(m => m.id !== server.id && canWork(m, JOBS.Library![0]!))!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== scribe.id);
     run(s, { t: 'assign', unit: scribe.id, building: 'Library', job: 0 });
+    const lore = scribe.skills[JOBS.Library![0]!.skill as keyof typeof scribe.skills]!;
+    lore.level = 9; lore.star = 5; scribe.level = 9; scribe.morale = 1e9; scribe.moraleLevel = 9; // a seasoned Scribe: Prestige is 10 a point of work (balance-numbers.md "Engine units"), so a Lv 1 one no longer holds this buy
     const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Mushrooms')!;
     expect(meat.state).toBe('ready');
     expect(meat.note).toBeNull();

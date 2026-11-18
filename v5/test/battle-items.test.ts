@@ -2,7 +2,7 @@
 // the goods and their buildings, the Arsenal, packing on the quest screen with the upkeep from the week's stock, the items in the
 // fight, the nightmare's elite mods, the board's ladder, easy quests of two, the drops and the rarity scale.
 import { describe, expect, it } from 'vitest';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, dropItem, itemTier, itemValue, newGame, starRarity, starTier, step } from '../src/engine/index';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, dropItem, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
 import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
 import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
@@ -40,7 +40,7 @@ const plainMerc = (id: string, o: Partial<FightMerc> = {}): FightMerc => ({
   id, name: id, hp: 100, maxHp: 100, cls: 'Melee', move: 'quick-strikes', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], dodge: 0, damageTaken: 1, crit: 0, ...o,
 });
 const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 200, maxHp: 200, hit: 5, timer: 3, boss: false, ...o });
-const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, star: 1, mercs: [plainMerc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, immune: false, ...o });
+const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [plainMerc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, immune: false, ...o });
 
 describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () => {
   it('bombs (Workshop, pottery + coal), poison (Alchemy Lab, flowers or mushrooms + spirits), magic scrolls (Laboratory, parchment + potion) are tier-3 goods with values on the frame', () => {
@@ -128,9 +128,9 @@ describe('D-0978: the Arsenal', () => {
     expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'bomb-fire', 'bomb-frost', 'bomb-lightning', 'bomb-spirit', 'bomb-chaos']);
   });
   it('its E divides each item\'s goods (x 1/E), as the Warehouse\'s does', () => {
-    const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { budget: 1000 } as Quest, d = BATTLE_ITEM.bandages!;
+    const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { wp: 10 } as Quest, d = BATTLE_ITEM.bandages!; // D-1019: an item's upkeep is its tier's share of a merc's WP on the card
     const one = itemCost(s, q, d).herbs!; // D-1006: Bandages take herbs
-    expect(one).toBeCloseTo(Math.ceil((P.items.share * 1000) / (goodValue('herbs') * P.base.wpToGold) * 10) / 10);
+    expect(one).toBeCloseTo(Math.ceil((P.quest.itemWp[d.tier - 1]! * 10) / goodValue('herbs') * 10) / 10);
     arsenal(s, 4, []);
     expect(itemCost(s, q, d).herbs!).toBeLessThan(one);
     // a T4 softener splits its share between its essence and its other good (D-1003: Coating: Melting)
@@ -294,10 +294,13 @@ describe('D-0996: consumable drops, values and the rarity scale', () => {
     expect(night / n).toBeGreaterThan(0.3); expect(night / n).toBeLessThan(0.7);
     expect(makeBoard(s).filter(q => q.difficulty === 'easy' || q.difficulty === 'medium').every(q => !q.itemDrop)).toBe(true);
   });
-  it('a consumable\'s value in WP rises with its rarity tier', () => {
-    const a = itemValue({ kind: 'tome', star: 1 }), b = itemValue({ kind: 'tome', star: 3 });
-    expect(b).toBeGreaterThan(a);
-    expect(a).toBeCloseTo(P.inventory.valueWp, 5);
+  it('a consumable\'s gold value is its own number in the data (a half star between its neighbours), shown on its label', () => {
+    const row = P.inventory.gold.tome as Record<number, number>;
+    const a = itemGold({ kind: 'tome', star: 1 }), b = itemGold({ kind: 'tome', star: 3 }), half = itemGold({ kind: 'tome', star: 2.5 });
+    expect(a).toBe(row[1]); expect(b).toBe(row[3]);
+    expect(half).toBe(Math.round(Math.sqrt(row[2]! * row[3]!)));
+    expect(itemGold({ kind: 'heal', form: 'one' })).toBe(P.inventory.gold['heal:one']);
+    expect(itemLabel({ kind: 'tome', star: 3 })).toBe(`Tome of experience 3★ (Rare, ${row[3]} gold)`);
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

@@ -17,7 +17,7 @@ const merc = (id: string, o: Partial<FightMerc> = {}): FightMerc => ({
   id, name: id, hp: 1000, maxHp: 1000, cls: 'Melee', move: 'quick-strikes', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], dodge: 0, damageTaken: 1, crit: 0, ...o,
 });
 const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 500, maxHp: 500, hit: 5, timer: 3, boss: false, ...o });
-const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, star: 1, mercs: [merc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, ...o });
+const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [merc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, ...o });
 const run = (o: Partial<FightInput>, seed = 3): FightResult => runFight(fight(o), seedRng(seed));
 const healOf = (r: FightResult, id = 'f'): number => r.events.filter(e => e.t === 'heal' && e.unit === id).reduce((a, e) => a + (e.t === 'heal' ? e.amount : 0), 0);
 const hurtOf = (r: FightResult, id: string, cause?: RegExp): number => r.events.filter(e => e.t === 'hurt' && e.unit === id && (!cause || cause.test(e.cause))).reduce((a, e) => a + (e.t === 'hurt' ? e.amount : 0), 0);

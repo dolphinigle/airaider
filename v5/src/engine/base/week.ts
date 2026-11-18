@@ -252,7 +252,7 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
     const work = pr.buildingPerW * out; // D-0665, D-0666: each point of work counts the same, whatever the places; no flat part a tier
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
     // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
-    const bonus = x != null && k ? Math.min(work, pr.bonusShare * pr.buildingMax * (x / (x + k)) * b.eff) : 0;
+    const bonus = x != null && k ? Math.min(work, pr.bonusShare * pr.buildingMaxW * pr.buildingPerW * (x / (x + k)) * b.eff) : 0;
     src[b.name] = work + bonus;
     details[b.name] = [
       { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work },

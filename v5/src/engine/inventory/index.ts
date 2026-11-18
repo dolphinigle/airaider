@@ -105,8 +105,8 @@ export function itemName(it: Item): string {
     case 'rerollRace': return 'Reroll race';
   }
 }
-/** Its name with its rarity word, as the ladder and the notices name it: "Raise Cooking 3★ (Epic)". */
-export const itemLabel = (it: Item): string => `${itemName(it)} (${rarityWord(it)})`;
+/** Its name with its rarity word and its gold value, as the ladder, the quest card and the notices name it: "Raise Cooking 3★ (Epic, 1100 gold)". */
+export const itemLabel = (it: Item): string => `${itemName(it)} (${rarityWord(it)}, ${itemGold(it)} gold)`;
 /** What it does, one line (the artifact's readings, approved). */
 export function itemText(it: Item): string {
   const x = it.star ?? 1, xp = xpOf(x);
@@ -169,8 +169,16 @@ export function dropItem(r: RngState): Item {
   const t = weighted(r, tiers, i => (i < 8 ? w[i - 2] ?? 0 : (P.items.dropTop * (P.inventory.tierWeight[i] ?? 0)) / topSum));
   return drawItem(r, t, t);
 }
-/** D-0996 (Claude's preliminary values): a consumable's value in WP by its rarity tier (P.inventory.valueWp x valueGrowth^tier). */
-export const itemValue = (it: Item): number => Math.round(P.inventory.valueWp * Math.pow(P.inventory.valueGrowth, itemTier(it)) * 10) / 10;
+/**
+ * A consumable's gold value (P.inventory.gold: one number each, by kind and form, a whole star's; a half star the geometric mean of
+ * its neighbours, a star outside the row its nearest). Both UIs show it on the item (balance.md section 0 step 6).
+ */
+export function itemGold(it: Item): number {
+  const row = P.inventory.gold[it.form ? `${it.kind}:${it.form}` : it.kind];
+  if (row == null || typeof row === 'number') return row ?? 0;
+  const ks = Object.keys(row).map(Number), at = (x: number): number => row[Math.max(Math.min(...ks), Math.min(Math.max(...ks), x))]!, st = it.star ?? 1;
+  return Math.round(Math.sqrt(at(Math.floor(st)) * at(Math.ceil(st))));
+}
 /** D-0996: the rarity tier of a star (D-0970's words by star: 1★ Common .. 5★ Legendary, a half star at the "+" tier between). */
 export const starTier = (star: number): number => Math.max(0, Math.min(RARITY.length - 1, Math.round((star - 1) * 2)));
 export const starRarity = (star: number): string => RARITY[starTier(star)]!;
@@ -193,12 +201,12 @@ export function giveItem(s: GameState, it: Item): void {
 
 // ------------------------------------------------------------ the Inventory's rows (both UIs)
 
-export interface InvRow { key: string; n: number; item: Item; name: string; star: number | null; tier: number; word: string; color: string; text: string; targets: number }
+export interface InvRow { key: string; n: number; item: Item; name: string; star: number | null; tier: number; word: string; color: string; gold: number; text: string; targets: number }
 /** Every stack, rarest first, then by name: the tiles (GUI) and the `inv` list (CLI); `targets` the valid targets now. */
 export function inventoryView(s: GameState): InvRow[] {
   return (s.inv?.stacks ?? []).filter(x => x.n > 0).map(x => {
     const item: Item = { kind: x.kind, ...(x.form ? { form: x.form } : {}), ...(x.star != null ? { star: x.star } : {}), ...(x.skill ? { skill: x.skill } : {}) };
-    return { key: itemKey(item), n: x.n, item, name: itemName(item), star: item.star ?? null, tier: itemTier(item), word: rarityWord(item), color: rarityColor(item), text: itemText(item), targets: itemTargets(s, itemKey(item)).filter(t => t.ok).length };
+    return { key: itemKey(item), n: x.n, item, name: itemName(item), star: item.star ?? null, tier: itemTier(item), word: rarityWord(item), color: rarityColor(item), gold: itemGold(item), text: itemText(item), targets: itemTargets(s, itemKey(item)).filter(t => t.ok).length };
   }).sort((a, b) => b.tier - a.tier || a.name.localeCompare(b.name));
 }
 export const stackOf = (s: GameState, key: string): Stack | undefined => (s.inv?.stacks ?? []).find(x => x.n > 0 && itemKey(x) === key);

@@ -11,11 +11,11 @@ const pct = (x: number): string => `${Math.round(x * 1000) / 10}%`;
 export const INVENTORY: Render = s => {
   if (!inventoryOpen(s)) return [inventoryLine(s)];
   const rows = inventoryView(s), key = s.screen.id, it = key ? stackOf(s, key) : undefined;
-  const list = rows.map((r, i) => `${String(i + 1).padStart(3)}. [${r.word}] ${r.name} ×${r.n}${r.key === key ? '  ◀ open' : ''} · ${r.targets ? `${r.targets} target${r.targets === 1 ? '' : 's'}` : 'no valid target now'}\n       ${r.text}`);
+  const list = rows.map((r, i) => `${String(i + 1).padStart(3)}. [${r.word}] ${r.name} ×${r.n}${r.key === key ? '  ◀ open' : ''} · worth ${r.gold} gold · ${r.targets ? `${r.targets} target${r.targets === 1 ? '' : 's'}` : 'no valid target now'}\n       ${r.text}`);
   if (!it) return [`${inventoryLine(s)} (rarest first; \`cli inv <n>\` opens one, \`cli use <n> on <k>\` uses it on its target k)`, ...(list.length ? list : ['  (empty: the Prestige ladder\'s small rungs pay consumables)'])];
   const n = rows.findIndex(r => r.key === key) + 1, ts = itemTargets(s, key!);
   return [
-    `${inventoryLine(s)} · open: ${n}. ${itemName(it)} ×${it.n} [${rarityWord(it)}]`,
+    `${inventoryLine(s)} · open: ${n}. ${itemName(it)} ×${it.n} [${rarityWord(it)}] · worth ${rows[n - 1]!.gold} gold`,
     `  ${rows[n - 1]!.text}`,
     ts.length ? '  Targets (lit: use it; dimmed: why not):' : '  Nothing to use it on now.',
     ...ts.map((t, k) => (t.ok ? `   ${String(k + 1).padStart(2)}. ${t.label}: ${t.odds}` : `    -  ${t.label}: ${t.why}`)),

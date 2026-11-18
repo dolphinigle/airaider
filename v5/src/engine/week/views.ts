@@ -6,14 +6,13 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputShare, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, overLost, innLookFor, innLooks, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
-import { payFactor, payRule } from '../contracts';
-import { starOdds } from '../quest/board';
+import { brokerGold, payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
@@ -502,7 +501,7 @@ function blockedGoods(projected: GameState, name: string): BuildingKey['blocked'
 
 // ------------------------------------------------------------ Prestige on its bar to the next rung (ui-language.md section 6)
 
-export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; limit: number } // limit: the manpower limit once paid (D-0815)
+export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; manpower: number; limit: number } // manpower: what it adds to the limit; limit: the manpower limit once paid (D-0815)
 export interface PrestigeBar {
   open: boolean;              // libraryOpen: Prestige is shown at all
   held: number; inUse: number; free: number;
@@ -516,7 +515,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
   const pp = projectWeek(s).projected.base.prestige, paid = rungsPaid(s), inUse = prestigeInUse(s), rungs: PrestigeRung[] = [];
   for (let k = Math.max(0, paid - 1); k <= paid + 2; k++) {
     const r = rungFor(s, k);
-    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: r.note ? `${r.text} (${r.note})` : r.text, prize: r.prize, paid: k < paid, limit: limitAfter(k) });
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: r.note ? `${r.text} (${r.note})` : r.text, prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k) });
   }
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
@@ -604,18 +603,17 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name === 'Contracts Office') {
-    const staffed = !!s.base.buildings[name]?.jobs[0]?.workers.length, pay = payFactor(s);
-    return [
-      "The Broker's work raises what every contract pays, never how many are offered (the tier sets that).",
-      `Pay ${payRule()}. ${staffed ? `Last week's work ${figText(buildingOutput(s, name))}: pay ×${pay.toFixed(2)}.` : 'A Broker adds pay: with none, pay stays ×1.00.'}`,
+    const staffed = !!s.base.buildings[name]?.jobs[0]?.workers.length;
+    return [ // D-1019, D-1035
+      "The office's Effectiveness raises what every offer pays over its worth; the tier sets how many are offered.",
+      `${payRule(s)}.`,
+      `The Broker's work is paid as gold, ${P.base.wpToGold} a point of work. ${staffed ? `Last week's work ${figText(buildingOutput(s, name))}: ${brokerGold(s)} gold.` : 'Nobody works here: no gold from work.'}`,
     ];
   }
   if (name === 'War Room') {
-    const o = starOdds(s);
-    return [
-      'The War Room raises the star of the quests on the board, never their number. A higher star pays more and finds better.',
-      `Each tier step adds ${pc0(P.quest.warRoomStarPerTier)} odds of a 2★ quest, and the same odds again of 3★; its other Effectiveness counts a step for every ${pc0(P.quest.warRoomEffPerStep)}.`,
-      `Now: ${pc0(o)} of a quest being 2★ or better, ${pc0(o * o)} of 3★.`,
+    return [ // D-1019
+      "The War Room's Effectiveness raises what every quest pays, never how many are offered.",
+      `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
     ];
   }
   if (name !== 'Inn' && name !== 'Market') return null;

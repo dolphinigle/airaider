@@ -1,8 +1,8 @@
-// engine/quest/board: the weekly board (easy and medium; the hard and a standing nightmare with the War Room's upgrades, D-0804), the value budget and its drops, War Room board quality and
+// engine/quest/board: the weekly board (easy and medium; the hard and a standing nightmare with the War Room's upgrades, D-0804), the value budget (D-1019) and its drops, and
 // targeting. Design: docs/design/quests.md ("The board", "The quest card", "The value budget", "The War Room", Open details);
 // numbers: balance.md "Quests".
 
-import { P, levelValue, workW } from '../params';
+import { P, levelValue } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, GOODS, STARRED_MODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName, type StarredMod } from '../data';
 import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, TicketKind } from '../types';
@@ -10,10 +10,11 @@ import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
 import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
-import { activeNodes, buildingOutput, goodValue, nodeEffs, ownGoods, rungsPaid, tierWeight, treeOf } from '../base';
+import { activeNodes, buildingEff, goodValue, ownGoods, rungsPaid, treeOf } from '../base';
 import { questStamp } from '../events/read';
 import { dropItem } from '../inventory';
 import { checkChance } from './run';
+import { arsenalE } from './items';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'nightmare'];
 /** D-0804: the War Room's two board upgrades (data: docs/production-chains.html, the War Room's card). */
@@ -89,13 +90,18 @@ export function nextSquadStep(s: GameState): SquadStep | null {
 }
 
 /**
- * A quest's value budget in gold (D-0305; balance.md "Quests"): size × difficulty × W(min(L, 15)) × (1 + 0.04(L − 1)) ×
- * (1 + 0.15(★ − 1)) WP, at the peg. A quest pays 2.5–5 weeks of its squad's bare home work.
+ * D-1019: a merc's WP on a quest of `level`: BASE WP at that level (P.base.wpBase + P.quest.wpPerLevel a level above 1) × (1 + the
+ * War Room's Effectiveness: the War Room is the squad's building). A company that neglects the War Room earns quests at base WP.
  */
-export function questBudget(size: number, difficulty: Difficulty, level: number, star: number): number {
-  const q = P.quest;
-  const wp = size * (q.budgetDifficulty[difficulty] ?? 1) * workW(Math.min(level, q.budgetLevelCap)) * (1 + q.budgetPerLevel * (level - 1)) * (1 + q.budgetPerStar * (star - 1));
-  return Math.round(wp * P.base.wpToGold);
+export const questWp = (s: GameState, level: number): number => (P.base.wpBase + P.quest.wpPerLevel * (level - 1)) * (1 + buildingEff(s, 'War Room'));
+/** D-1019: the difficulty's balanced pack in merc WP (P.quest.pack's tiers at P.quest.itemWp), before the Arsenal's discount. */
+export const packWp = (difficulty: Difficulty): number => (P.quest.pack[difficulty] ?? []).reduce((a, tier) => a + (P.quest.itemWp[tier - 1] ?? 0), 0);
+/**
+ * A quest's value budget in gold (D-0305, D-1019; balance-numbers.md "Quest reward budgets"): (mercs × a merc's WP + the balanced
+ * pack's items ÷ the Arsenal's E) × the difficulty's multiplier, at the peg. `wp`: the merc's WP (questWp; a dealt card's own, Quest.wp).
+ */
+export function questBudget(s: GameState, size: number, difficulty: Difficulty, wp: number): number {
+  return Math.round((size * wp + (packWp(difficulty) * wp) / arsenalE(s)) * (P.quest.mult[difficulty] ?? 1) * P.base.wpToGold);
 }
 
 /**
@@ -184,20 +190,6 @@ export function easedNext(s: GameState): number {
   return Math.max(1, worldLevel(s, squadSize(s)) - (s.quest.skipped ?? 0) - 1);
 }
 
-/**
- * Board quality (D-0300, D-0305; quests.md Open details "Board quality via the star"; balance.md): a quest is 1★; each War Room
- * tier step run (at its node's efficiency) gives P.quest.warRoomStarPerTier odds of 2★, and the same odds again of 3★. D-0639: the
- * step is read off the tier, not Effectiveness; the War Room's other Effectiveness above 1 (gold levels, a relic: its output less
- * the steps' own small mod) counts a step per P.quest.warRoomEffPerStep, as before.
- */
-export function starOdds(s: GameState): number {
-  const b = s.base.buildings['War Room'];
-  if (!b) return 0;
-  const tier = (tierWeight(activeNodes(s, b), nodeEffs(s, b)) - 1) * b.eff;
-  const steps = tier + Math.max(0, buildingOutput(s, 'War Room') - 1 - P.base.tierStepMod * tier) / P.quest.warRoomEffPerStep;
-  return Math.min(1, P.quest.warRoomStarPerTier * Math.max(0, steps));
-}
-
 /** D-0305: targeting is War Room T2. */
 export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War Room']?.tier ?? 0) >= 2;
 
@@ -212,17 +204,17 @@ const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
 /** A goods bundle's budget value: its home value at the goods discount (D-0305: a quest pays 2× in goods). */
 const goodsValue = (good: string, qty: number): number => Math.round(qty * unitGold(good) * P.quest.goodsDiscount);
 
-/** A drop's quality star (balance.md; D-0466: its lean budget): 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. */
-function dropStar(s: GameState, questStar: number): number {
+/** A drop's quality star (balance.md; D-0466: its lean budget): 1★, +½★ at P.quest.dropHalfStar.base, another +½★ at its second. */
+function dropStar(s: GameState): number {
   const d = P.quest.dropHalfStar;
-  if (!chance(s.rng, d.base + d.perStar * (questStar - 1))) return 1;
-  return chance(s.rng, d.second * questStar) ? 2 : 1.5;
+  if (!chance(s.rng, d.base)) return 1;
+  return chance(s.rng, d.second) ? 2 : 1.5;
 }
 
 /** An Unknown drop of `kind` (its value from its leans, D-0466), a plain one (no leans) if it overdraws `left`; null if even a plain one doesn't fit. */
 function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Drop | null {
   if (plainTicketValue(kind, q.level) > left) return null;
-  let ticket = newTicket(s, kind, dropStar(s, q.star), q.level, 'quest');
+  let ticket = newTicket(s, kind, dropStar(s), q.level, 'quest');
   if (ticketValue(ticket) > left) ticket = newTicket(s, kind, 1, q.level, 'quest', [], false);
   return { kind: 'ticket', ticket, value: ticketValue(ticket) };
 }
@@ -230,7 +222,7 @@ function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Dro
 /** A plain goods drop (balance.md): P.quest.goodsBudgetShare of the budget, counted at the discount; whole units; null if none fit. */
 function goodsDrop(s: GameState, q: Quest, left: number, goods: string[]): Drop | null {
   // E-0039 r5: sized off the medium's budget at the quest's level, so a hard's extra drop is not three times the bulk goods
-  const share = Math.min(left, P.quest.goodsBudgetShare * questBudget(q.size, 'medium', q.level, q.star));
+  const share = Math.min(left, P.quest.goodsBudgetShare * questBudget(s, q.size, 'medium', q.wp));
   const fits = goods.filter(g => Math.floor(share / (unitGold(g) * P.quest.goodsDiscount)) >= 1);
   if (!fits.length) return null;
   // E-0039 r2 (quests.md Open details "Goods drops"): most bundles are goods the base uses or builds with
@@ -263,11 +255,10 @@ function dropKind(s: GameState, tilt: readonly string[]): DropKind {
   return weighted(s.rng, ['gold', ...kinds, 'goods'] as DropKind[], k => base(k) * (k !== 'gold' && tilt.includes(k) ? q.targetTilt : 1));
 }
 
-/** One quest's skeleton: level, star, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
-function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, starP: number, squad: Merc[]): Quest {
+/** One quest's skeleton: level, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
+function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[]): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel + (q.levelOffset[difficulty] ?? 0));
-  const star = 1 + (chance(r, starP) ? 1 + (chance(r, starP) ? 1 : 0) : 0);
   // D-0310: the family fixes Weak and Resist; Unknown takes a pair from a deal of about 3 or none (fallback: the engine's pick)
   const family = pick(r, FAMILIES) as Family;
   let weak: DamageType | null, resist: DamageType | null;
@@ -296,7 +287,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
   shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < len.checks) after[g]!++; });
   if (len.checks > gaps) after[gaps - 1]! += len.checks - gaps;
-  const budget = questBudget(size, difficulty, level, star);
+  const wp = questWp(s, level), budget = questBudget(s, size, difficulty, wp);
   const nodes: QuestNode[] = [];
   for (let i = 0; i < len.fights; i++) {
     const foes = mods.includes('Swarm') ? P.fight.swarmFoes : mods.includes('Single target') ? 1 : int(r, q.foeCount[0]!, q.foeCount[1]!);
@@ -316,7 +307,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
   for (const m of [...deal, 'Resist'] as string[]) if ((STARRED_MODS as readonly string[]).includes(m)) stars[m as StarredMod] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, star, size, family, weak, resist, immune, mods, stars, nodes, budget,
+    id, difficulty, level, size, family, weak, resist, immune, mods, stars, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
@@ -387,19 +378,19 @@ function standingNightmare(s: GameState, last: Run | null): Quest | null {
 
 /**
  * Roll the week's board (D-0305, D-0804): easy and medium, the hard with the War Room's Hard quests upgrade, at the world level
- * (D-0521: the base's Prestige rungs, clamped to the board squad's fighting level), War Room output (the star) and the target as it
+ * (D-0521: the base's Prestige rungs, clamped to the board squad's fighting level), the War Room's Effectiveness (the budget, D-1019) and the target as it
  * stands now. A standing nightmare (standingNightmare) is carried as it is, its facts and AI card untouched; with none and the
  * Nightmare quests upgrade running a new one is dealt at this week's world level (never eased, D-0750) and stands
  * P.quest.nightmareWeeks weeks. `last`: the run of the week that just ended (null on the first board, or with no quest sent).
  */
 export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
-  const size = squadSize(s), world = worldLevel(s, size), starP = starOdds(s), squad = boardSquad(s, size);
+  const size = squadSize(s), world = worldLevel(s, size), squad = boardSquad(s, size);
   const level = Math.max(1, world - (s.quest.skipped ?? 0)); // D-0750: one level off a week with no quest sent, never below Lv 1
   const two = boardSquad(s, cardSize('easy', size));
-  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, size), level, starP, d === 'easy' ? two : squad)); // D-0991, D-0984
+  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, size), level, d === 'easy' ? two : squad)); // D-0991, D-0984
   if (level < world) for (const q of weekly) q.eased = world - level;
   const standing = standingNightmare(s, last);
-  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, starP, squad) : null;
+  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, squad) : null;
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const wanted = wantedDrop(s, made);

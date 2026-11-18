@@ -55,7 +55,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
       for (const w of restockMarket(s)) if (w.ticket) expect(w.ticket.kind).not.toBe('captive');
       for (const q of makeBoard(s)) for (const n of q.nodes) if (n.drop?.kind === 'ticket') expect(n.drop.ticket.kind).not.toBe('captive');
     }
-    const k = Array.from({ length: 12 }, (_, i) => i).find(i => rung(i).kind === 'captive')!;
+    const k = Array.from({ length: 24 }, (_, i) => i).find(i => rung(i).kind === 'captive')!; // D-1028: the first captive prize is a recruit, so the second
     expect(rungFor(s, k)).toMatchObject({ kind: 'recruit', star: rung(k).star }); // D-0426 item 4: a prize keeps its star
     const t = clone(s);
     t.base.prestige.rungs = k; t.base.prestige.held = rung(k).at;
@@ -222,8 +222,9 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     expect(asks.some(o => o.cond)).toBe(true);
     const floor = floorOf(2, 4, 3); // D-0464 item 2: a worth of 2 R(1★)s (its skills' stars)
     expect(floor).toBe(P.captives.sell.mult * unknownValue(1, 4) * 2 * (1 + P.captives.sell.perSkill * 2));
-    expect(captiveBuyerPrice(floor, false, 1)).toBe(Math.round(floor * P.contracts.captiveMult));
-    expect(captiveBuyerPrice(floor, true, 1)).toBeGreaterThan(captiveBuyerPrice(floor, false, 1));
+    expect(captiveBuyerPrice(floor, false, 10)).toBe(Math.round(floor + 10)); // D-1019: the floor + the surplus S (gold)
+    expect(captiveBuyerPrice(floor, true, 10)).toBeGreaterThan(captiveBuyerPrice(floor, false, 10));
+    expect(captiveBuyerPrice(floor, false, 1e6)).toBe(Math.round(floor * P.contracts.maxMult)); // D-1025 point 3: held under the Market's price
   });
 
   it('D-0428 item 6: a buyer pays every captive that fills it above its own floor: a 2★ captive on a common skill, a trained best skill above the ask', () => {

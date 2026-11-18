@@ -112,7 +112,7 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
     pb.open ? `held ${num(pb.held)} · in use ${num(pb.inUse)} · free ${num(pb.free)}` : `held ${num(pb.held)} · the Library puts it to use`,
     live && `after this week ${num(pb.held)} → ${num(projected)}`,
     ...(live ? pb.dims : []).map(x => `${x.label} at ${Math.round(x.eff * 100)}%`),
-    `At ◆${g.at}: ${g.reward}${g.prize ? ' 🎁' : ''}, ${manpowerWords()} (to ${mpText(g.limit)})`,
+    `At ◆${g.at}: ${g.reward}${g.prize ? ' 🎁' : ''}, ${manpowerWords(g.manpower)} (to ${mpText(g.limit)})`,
     g.next && `🎁 prize ◆${g.next.at}: ${g.next.reward}`,
   ];
   const body = <>

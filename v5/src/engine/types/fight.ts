@@ -35,7 +35,6 @@ export interface Foe { id: string; name: string; hp: number; maxHp: number; hit:
 
 export interface FightInput {
   level: number;           // the quest level (foe table row)
-  star: number;            // the quest star (foe strength factor)
   mercs: FightMerc[];      // in squad order; the front is the first living one
   foes: Foe[];             // in line order
   mods: BattleMod[];       // the quest's battle mods

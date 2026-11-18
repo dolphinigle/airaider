@@ -4,8 +4,8 @@ import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
-import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
-import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanedOut, payFactor, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
+import { buildCost, buildingWp, evictUnit, lessonFor, makeBuilding, runHomeWork, stallGold, treeOf } from '../src/engine/base';
+import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanedOut, brokerGold, effTarget, officePay, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
 import { baseLevel, unknownValue } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
@@ -114,7 +114,7 @@ describe('D-0405: the weekly board', () => {
     dealBoard(s, []);
     expect(s.contracts.closed).toBe('');
     expect(s.contracts.offers).toHaveLength(3);
-    expect(payFactor(s)).toBe(1);
+    expect(officePay(s).eff).toBeCloseTo(buildingWp(s, OFFICE).eff - 1); // its tier steps' Effectiveness, with nobody in it
     // the same through the week start, and the moment the office is built
     s.phase = 'report'; s.screen = { name: 'report' };
     startNextWeek(s, []);
@@ -129,20 +129,22 @@ describe('D-0405: the weekly board', () => {
     expect(built.state.contracts.week).toBe(built.state.week);
   });
 
-  it('a Broker\'s output raises the pay of the offers dealt, never above the cap; unstaffed is the base', () => {
-    const base = office(7, false).s, staffed = office(7, false).s, huge = office(7, false).s;
-    base.base.buildings[OFFICE]!.jobs[0]!.workers = [];
-    staffed.base.output[OFFICE] = 4; huge.base.output[OFFICE] = 500;
-    for (const x of [base, staffed, huge]) dealBoard(x, []);
-    expect(payFactor(base)).toBe(1);
-    expect(payFactor(staffed)).toBeCloseTo(1 + P.contracts.payPerWp * 3);
-    expect(payFactor(huge)).toBe(P.contracts.payCap);
-    const gold = (x: GameState): number => x.contracts.offers.reduce((a, o) => a + (o.kind === 'supply' ? o.price / o.qty : o.kind === 'loan' ? o.fee : o.price), 0);
-    expect(gold(staffed)).toBeGreaterThan(gold(base));
-    expect(gold(huge)).toBeGreaterThanOrEqual(gold(staffed));
-    // unstaffed or maxed, no Supply reaches the Market's price
-    for (const x of [base, huge]) for (const o of x.contracts.offers) if (o.kind === 'supply') {
-      expect(o.price / o.qty).toBeLessThan(P.quest.marketMarkup * goldValue(o.good)); // D-0800: the Market's price on the one value
+  it('D-1019: the office\'s Effectiveness scales every offer\'s surplus against the level\'s target; the Broker\'s output does not', () => {
+    const base = office(7, false).s, staffed = office(7, false).s, rich = office(7, false).s;
+    staffed.base.output[OFFICE] = 500;
+    rich.base.wp[OFFICE] = { base: 1, eff: 3, wp: 3, work: 1, parts: [] }; // Effectiveness +200% last week
+    for (const x of [base, staffed, rich]) dealBoard(x, []);
+    const p = officePay(base), S = P.contracts.surplusWp[p.level - 1]!;
+    expect(p.wp).toBeCloseTo((S * (1 + p.eff)) / (1 + effTarget(p.level)));
+    expect(p.gold).toBe(Math.round(p.wp * P.base.wpToGold));
+    expect(officePay(rich).wp).toBeCloseTo((S * 3) / (1 + effTarget(p.level)));
+    const gold = (x: GameState): number => x.contracts.offers.reduce((a, o) => a + (o.kind === 'loan' ? o.fee : o.price), 0);
+    expect(gold(staffed)).toBe(gold(base));
+    expect(gold(rich)).toBeGreaterThan(gold(base));
+    // whatever the Effectiveness, a Supply pays supplyMult x the good's value, under the Market's price
+    for (const x of [base, rich]) for (const o of x.contracts.offers) if (o.kind === 'supply') {
+      expect(o.price / o.qty).toBeCloseTo(P.contracts.supplyMult * goldValue(o.good), 0);
+      expect(o.price / o.qty).toBeLessThan(stallGold(o.good)); // D-1025: the Market's price by the good's tier
     }
   });
 
@@ -185,45 +187,38 @@ describe('D-0405: the weekly board', () => {
     const show = (x: GameState): string => renderScreen(x, choices(x));
     const t = show({ ...s, screen: { name: 'contracts' } });
     expect(t).toMatch(/Now \(T1\): 1 request a week · Supply of goods up to tier 1/);
-    expect(t).toMatch(/Tier 2 gives: 2 requests a week · Supply of goods up to tier 2 .* · Merc loans/);
+    expect(t).toMatch(/Tier 2 gives: 2 requests a week · Supply of goods up to tier 2 · Merc loans/);
     const card = show({ ...s, screen: { name: 'building', id: OFFICE } });
     expect(card).toMatch(/Tier 2 gives:/);
     tier(s, 4);
     expect(show({ ...s, screen: { name: 'contracts' } })).not.toMatch(/Tier 5/);
   });
 
-  it('the Broker\'s output scales the pay, up to a cap', () => {
+  it('D-1019, D-1035: the Broker\'s work is paid as gold at the peg when the week resolves; the pay rule is in words', () => {
     const { s } = office();
-    s.base.output[OFFICE] = 1;
-    expect(payFactor(s)).toBe(1);
     s.base.output[OFFICE] = 4;
-    expect(payFactor(s)).toBeCloseTo(1 + P.contracts.payPerWp * 3);
-    s.base.output[OFFICE] = 500;
-    expect(payFactor(s)).toBe(P.contracts.payCap);
-    expect(payRule()).toBe(`×(1 + ${Math.round(P.contracts.payPerWp * 100)}% a work above 1), at most ×${P.contracts.payCap}`);
-    // a better Broker deals richer offers from the same seed
-    const lo = office(7, false).s, hi = office(7, false).s;
-    lo.base.output[OFFICE] = 1; hi.base.output[OFFICE] = 6;
-    dealBoard(lo, []); dealBoard(hi, []);
-    const gold = (x: GameState): number => x.contracts.offers.reduce((a, o) => a + (o.kind === 'supply' ? o.price / o.qty : o.kind === 'loan' ? o.fee : o.price), 0);
-    expect(gold(hi)).toBeGreaterThan(gold(lo));
+    expect(brokerGold(s)).toBe(4 * P.base.wpToGold);
+    const gold0 = s.gold, lines = resolveContracts(s, []);
+    expect(s.gold).toBe(gold0 + 4 * P.base.wpToGold);
+    expect(s.contracts.taken.gold).toBe(4 * P.base.wpToGold);
+    expect(lines).toContain(`Contracts: the Broker's work brought in ${4 * P.base.wpToGold} gold.`);
+    s.base.output[OFFICE] = 0;
+    expect(brokerGold(s)).toBe(0);
+    expect(payRule(s)).toBe(`Every offer pays what it takes + ${officePay(s).gold} gold: the surplus at Threat Lv ${officePay(s).level} × (1 + the office's Effectiveness ${Math.round(officePay(s).eff * 100)}%) ÷ (1 + the level's target ${Math.round(effTarget(officePay(s).level) * 100)}%)`);
   });
 
-  it('a Supply pays above the good\'s value and below the Market\'s price, for every good at any Broker output', () => {
-    const { s } = office();
-    for (const g of Object.keys(GOODS)) for (const out of [1, 5, 500]) {
-      s.base.output[OFFICE] = out;
-      const unit = supplyUnit(g, payFactor(s)), value = goldValue(g), market = P.quest.marketMarkup * goldValue(g);
-      expect(unit, `${g} at output ${out}`).toBeGreaterThan(value);
-      expect(unit, `${g} at output ${out}`).toBeLessThan(market);
+  it('a Supply pays above the good\'s value and below the Market\'s price, for every good (D-1025: the stall\'s markup by tier)', () => {
+    for (const g of Object.keys(GOODS)) {
+      const unit = supplyUnit(g), value = goldValue(g), market = stallGold(g);
+      expect(market).toBeCloseTo(P.quest.goodsMarkup[GOODS[g]!.tier - 1]! * value);
+      expect(unit, g).toBeGreaterThan(value);
+      expect(unit, g).toBeLessThan(market);
     }
   });
 
   it('a Relic buyer pays above the Market floor at the ask, and never as much as the Market charges for the same', () => {
-    const { s } = office();
-    for (const star of [1, 2.5, 4]) for (const out of [1, 500]) {
-      s.base.output[OFFICE] = out;
-      const price = relicPrice(star, 5, payFactor(s));
+    for (const star of [1, 2.5, 4]) for (const surplus of [5, 1e6]) { // D-1019: the floor + the surplus S, held under maxMult
+      const price = relicPrice(star, 5, surplus);
       expect(price).toBeGreaterThan(unknownValue(star, 5));
       expect(price).toBeLessThan(P.quest.marketMarkup * unknownValue(star, 5));
     }
@@ -309,11 +304,11 @@ describe('D-0405: Merc loan', () => {
     const w = week(t);
     const after = w.roster.mercs.find(m => m.id === a.id)!;
     expect(w.report!.work.some(l => l.unit === a.id)).toBe(false);
-    expect(w.gold).toBe(g0 + 40 - w.report!.wages - (w.report!.decay?.gold ?? 0)); // D-0790: the week's gold decay (D-0850's 2% takes 1 of ~95)
+    expect(w.gold).toBe(g0 + 40 + brokerGold(w) - w.report!.wages - (w.report!.decay?.gold ?? 0)); // D-1019: the Broker's work, paid as gold; // D-0790: the week's gold decay (D-0850's 2% takes 1 of ~95)
     void after;
     expect(w.contracts.offers[0]).toMatchObject({ status: 'done' });
     expect(w.report!.lines.some(l => /Contracts: .* worked Cooking/.test(l))).toBe(true);
-    expect(w.history.at(-1)!.contracts).toMatchObject({ loan: 1, gold: 40 });
+    expect(w.history.at(-1)!.contracts).toMatchObject({ loan: 1, gold: 40 + brokerGold(w) });
     expect(w.tally.contract).toBe(1);
   });
 
@@ -321,6 +316,7 @@ describe('D-0405: Merc loan', () => {
     const { s, a } = office();
     a.skills.Cooking = { star: 4, level: 3, xp: 0 };
     board(s, { ...loan({ level: 2, fee: 40, xp: 20 }), status: 'accepted', unit: a.id });
+    s.base.output[OFFICE] = 0; // no Broker's work this week (its gold is its own test)
     const g0 = s.gold, ev: GameEvent[] = [];
     const lines = resolveContracts(s, ev);
     expect(s.gold).toBe(g0 + 40);
@@ -331,6 +327,7 @@ describe('D-0405: Merc loan', () => {
     const t = office().s, m = t.roster.mercs[1]!;
     m.skills.Cooking = { star: 4, level: 5, xp: 0 }; m.morale = 0; m.moraleLevel = 1;
     board(t, { ...loan({ level: 2 }), status: 'accepted', unit: m.id });
+    t.base.output[OFFICE] = 0;
     const g1 = t.gold;
     resolveContracts(t, []);
     expect(t.gold).toBe(g1 + 40);
@@ -384,6 +381,7 @@ describe('D-0405: Merc loan', () => {
     const { s, a } = office();
     a.skills.Cooking = { star: 3, level: 3, xp: 0 };
     board(s, { ...loan(), status: 'accepted', unit: 'nobody' });
+    s.base.output[OFFICE] = 0;
     const g0 = s.gold, ev: GameEvent[] = [];
     resolveContracts(s, ev);
     expect(s.gold).toBe(g0);
@@ -434,7 +432,7 @@ describe('D-0405: the week report, history and screens', () => {
     t = play(t, pick(t, c => c.id === 'ca1'));
     const w = week(t);
     expect(w.report!.lines.some(l => /Contracts: Delivered 10 wood/.test(l))).toBe(true);
-    expect(w.history.at(-1)!.contracts).toEqual({ supply: 1, loan: 0, relic: 0, captive: 0, gold: 22 });
+    expect(w.history.at(-1)!.contracts).toEqual({ supply: 1, loan: 0, relic: 0, captive: 0, gold: 22 + brokerGold(w) }); // D-1019: the Broker's gold is in the takings
     expect(w.history.at(-1)!.tally.contract).toBe(1);
   });
 
@@ -444,10 +442,10 @@ describe('D-0405: the week report, history and screens', () => {
     const text = renderScreen(t, choices(t));
     expect(text).toMatch(/Contracts Office T3/);
     expect(text).toMatch(/Broker .*Negotiation/);
-    expect(text).toMatch(/pay x1\.\d\d/);
+    expect(text).toMatch(/every offer pays \+\d+ gold over its worth \(Effectiveness \+\d+%, on target at \+\d+% for Threat Lv \d+\)/);
     s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
     const bare = renderScreen(open(s, 'contracts'), choices(open(s, 'contracts')));
-    expect(bare).toMatch(/a Broker adds pay/);
+    expect(bare).toMatch(/a Broker turns work into gold/);
     expect(bare).not.toMatch(/No Broker|did no work|No board/);
     for (let i = 1; i <= 3; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan|Relic buyer)`));
   });

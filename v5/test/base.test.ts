@@ -10,8 +10,8 @@ import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/en
 import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
-import { chainDepth, inputShare, itemDrawShare } from '../src/engine/base/tree';
-import { starOdds } from '../src/engine/quest/board';
+import { chainDepth, inputShare, itemDrawShare, stallGold } from '../src/engine/base/tree';
+import { questBudget, questWp } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
@@ -168,13 +168,16 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(2);
     expect(refused(s, { t: 'buy', building: 'Common Room', node: 'slot0' })).toBe(true);
   });
-  it('D-0639: a War Room tier step raises the 2★ odds off the tier; its small Effectiveness is not counted again', () => {
+  it('D-1019: a War Room tier step raises the quest budget through its Effectiveness (a merc\'s WP on a quest = BASE WP at its level x (1 + it))', () => {
     const s = rich();
-    expect(starOdds(s)).toBe(0);
+    expect(questWp(s, 5)).toBeCloseTo(P.base.wpBase + P.quest.wpPerLevel * 4);
+    const before = questBudget(s, 2, 'easy', questWp(s, 5));
     run(s, { t: 'buy', building: 'War Room', node: 't2' });
     week(s);
-    expect(buildingOutput(s, 'War Room')).toBeCloseTo(1 + P.base.tierStepMod);
-    expect(starOdds(s)).toBeCloseTo(P.quest.warRoomStarPerTier);
+    const eff = buildingOutput(s, 'War Room') - 1;
+    expect(eff).toBeGreaterThan(0);
+    expect(questWp(s, 5)).toBeCloseTo((P.base.wpBase + P.quest.wpPerLevel * 4) * (1 + eff));
+    expect(questBudget(s, 2, 'easy', questWp(s, 5))).toBeGreaterThan(before);
   });
   it('B7, B8: a Job building without a worker makes nothing; the War Room, Dormitory and Yard run without one', () => {
     const s = rich();
@@ -340,7 +343,7 @@ describe('work and production (B9–B14, B28)', () => {
     t.stock.grain = 1;
     run(t, { t: 'buy', building: 'Farm', node: 'yield:grain' });
     expect(t.stock.grain).toBe(0);
-    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * P.quest.marketMarkup * goodValue('grain') * P.base.wpToGold));
+    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * stallGold('grain')));
   });
   it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
     const s = newGame({ seed: 3 });
@@ -849,7 +852,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     week(s);
     const main = P.prestige.buildingPerW * s.base.output.Library!;
     expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
-    expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
+    expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMaxW * P.prestige.buildingPerW);
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25: every placed relic adds Prestige; moving a relic adds none by itself', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming
@@ -1019,7 +1022,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     const seen = new Set<string>();
     for (let i = 0; i < 5; i++) for (const w of restockMarket(s)) if (w.kind === 'goods' && !FOOD_GOODS.has(w.good!)) {
       seen.add(w.good!);
-      expect(w.price, w.good!).toBe(Math.round(P.quest.marketMarkup * w.qty * goodValue(w.good!) * P.base.wpToGold));
+      expect(w.price, w.good!).toBe(Math.round(w.qty * stallGold(w.good!))); // D-1025: the markup by the good's tier
       expect(w.price / w.qty / P.base.wpToGold / dearest(w.good!), w.good!).toBeGreaterThan(P.quest.marketMarkup * 0.97);
     }
     expect(seen.size).toBeGreaterThan(5);
