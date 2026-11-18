@@ -26,16 +26,23 @@ BT-015: the need draws are too small (a 6-merc squad eats 0.2 vegetables a week)
 
 > liek building toggles or morale toggles etc.
 
+Claude then read "the previous version" as the build before the quest rework and guessed the quest changes had eased it another way. The designer, verbatim:
+
+> no, the main change was that previously the mercs draw a lot higher needs, instead of this measly 0.2 food per week. previously it was like 1.0 food per week for 5 mercs or something
+
+> balancer needs to adjust things to compensate, e.g., right now each additional skill give 0.3 extra wp. they can adjust this if needed
+
 ## Decision
 
 1. **Early pressure comes from low skill:** Level 1 mercs work at low effectiveness and earn low WP, so the needs bite from the start.
 2. **Growth eases it on its own:** mercs grow more skilful, effectiveness rises, more goods are produced.
 3. **Struggling early is good, as long as progress is still made.**
-4. **The reference feel is the build before the quest changes,** where the player always needed the extra water and the like.
+4. **The reference feel is the earlier, bigger need draws,** where the player always needed the extra water and the like: about **1.0 food a week for 5 mercs** (about 0.2 a merc-week), against today's 0.2 for 6.
+6. **The balancer compensates elsewhere** so the economy can carry the bigger draws, for example the WP each additional skill gives (now 0.3), adjusted if needed.
 5. **New goods needs absorb the surplus:** the extra output is funnelled into new goods needs (building toggles, Morale toggles and the like), so **the pressure should ideally never ease.**
 
 ## Consequences
 
 - The balance pass after the mod build (D-1000 to D-1006) tunes to this: need draws felt in units from week 1 (BT-015), and each tier's new needs and toggles priced so that the growing output stays spoken for.
-- Claude's reading of "the previous version": main at f3368974e (the Inventory merge, the last build before the quest rework 22e464b8a and its balance pass ffb503e70). The balancer compares early-game cover (water, rations, shortfalls in weeks 1-30) between that build and the new one, finds what the quest changes eased (pay, upkeep, drops, the Market's item goods) and puts the pressure back.
+- The big draws went with D-0936 (E-0368: a Morale point's price fixed at itemWp = c x tier, c = 0.025 WP), not the quest rework; before it the rations drew about 0.15-0.2 a merc-week (D-0452). Restoring them means raising the draws in units, then re-tuning Morale's price, the Morale-walled window and the WP sources (skill WP and the like) so a run still progresses.
 - The bench should report pressure across the run (stock cover in weeks, needs short), not only at the start.
