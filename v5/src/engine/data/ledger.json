@@ -292,7 +292,7 @@
   },
   {
    "name": "clay",
-   "tier": 2,
+   "tier": 3,
    "raw": true,
    "sources": [
     {
@@ -2398,7 +2398,7 @@
   "planks": 2,
   "stone": 2,
   "iron": 3,
-  "clay": 2,
+  "clay": 3,
   "steel": 4,
   "glassware": 4
  },
@@ -3878,7 +3878,7 @@
     {
      "kind": "yield",
      "name": "clay",
-     "tier": 2,
+     "tier": 3,
      "good": "clay"
     },
     {
@@ -4231,10 +4231,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Casting Molds",
+     "name": "Coal Hearth",
      "tier": 2,
      "consumes": [
-      "clay"
+      "coal"
      ]
     },
     {
@@ -4255,7 +4255,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ",: one toggle a tier. Casting Molds (clay, now a tier-2 good) replaced Whetstones (stone); the Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."
+   "note": ",: one toggle a tier. Coal Hearth (coal) replaced Whetstones (stone); clay stays a tier-3 good, a tier-3 building material (the designer). The Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."
   },
   {
    "category": "Workshops",

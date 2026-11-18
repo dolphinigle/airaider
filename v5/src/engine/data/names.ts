@@ -160,7 +160,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Smithy: {
     icon: '⚒️', role: 'Smiths make iron, steel and tools here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
     steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
-    card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Casting Molds': 'Casting Molds', 'Fire Forge': 'Fire Forge' },
+    card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Coal Hearth': 'Coal Hearth', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',

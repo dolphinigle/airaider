@@ -64,7 +64,9 @@ All tables are in docs/design/balance-numbers.md "Derived numbers" (`node tools/
 - One Prestige price a tier (`prestige.purchase`) for research (by build tier), tier steps, upgrades and capped slots; no ramps.
 - An unlimited slot's copies open a tier each; no copy growth.
 
-`node tools/balance-apply.mjs --prune` wrote 65 keys and deleted the old ones. Purchases in the tree: 74 / 175 / 193 / 166 (608). Derived, not a target: Lv 20 about week 477, Lv 21 about week 609.
+`node tools/balance-apply.mjs --prune` wrote 65 keys and deleted the old ones. Purchases in the tree: 74 / 174 / 194 / 166 (608). Derived, not a target: Lv 20 about week 477, Lv 21 about week 610.
+
+**The goods that moved were re-derived end to end** after the last port (parchment tier 2, steel tools tier 4, tea tier 4 on herbs + honey + milk + pottery, clay tier 3, glassware a tier-3 Drink item; the toggles of D-1043 points 1 to 11): `data/balance.json` is rewritten whole on every run, so no value is carried over. Checked by hand against the ledger: parchment 2.1 WP (unit 1), steel tools 8.93 (a durable), tea 2.18 at a quarter unit (standard 8.72), clay 1, glassware 3.15; their toggles' draws and the Map's and the scrolls' goods follow. `--check` lists no indicator.
 
 **Found by playing the text UI, and fixed in the math** (balance-numbers.md "Tunables moved in pass 1"):
 1. Nobody left Lv 1: rations (0.2 WP a need) sat on top of the Lv 1 row's 1 WP. A ration is now a token draw (0.025).
@@ -73,13 +75,14 @@ All tables are in docs/design/balance-numbers.md "Derived numbers" (`node tools/
 4. Prestige was the wall: 4 purchases and 14 Prestige for 15 weeks. A tier's Prestige price is now what its tightest level can hold (T1 3 → 2).
 5. The opening stock carries the Lv 1 Morale bridge (13.8 vegetables): the first item for the company over Lv 1's weeks, less what its producers make.
 
-**The text-UI games** (seeds 7 and 3, the auto-player's single game, 14 to 16 weeks each, scratch saves):
+**The text-UI games** (seeds 7, 3 and 5, the auto-player's single game, 12 to 16 weeks each, scratch saves; a smoke test, never a tuning tool):
 - Weeks 1 to 5 now run as the table says: six or seven purchases by week 3 (two a week), rung 0 in week 1, medium quests from week 3 (27 gold at Lv 1 against the table's 27), Morale 10 to 35 with the Mess Hall and the Tavern up, the quester Lv 2 in week 3 and Lv 3 by week 5.
-- **The auto-player still stalls from week 5 or 6.** It keeps one Farmer (the Lv 1 row has both producers on the first item's good), so the vegetables run out the week before the workers' XP is full; it builds the Tavern with no water coming in; on seed 7 it sent its Scribe on the quest, Prestige fell to 0 and every building dimmed; a merc leaves in the first winter. These are habits tuned to the old economy (a tier-1 item drew 0.025 WP; it now draws 1.2), not numbers: section 2 of balance.md.
+- **Seed 5 runs through:** all three starters Lv 2 by week 5 and Lv 3 by week 12, 12 purchases and 12 buildings by week 10, Prestige 27 to 35, through the first winter.
+- **On seeds 7 and 3 the auto-player still stalls from week 5 or 6.** It keeps one Farmer (the Lv 1 row has both producers on the first item's good), so the vegetables run out the week before the workers' XP is full; it builds the Tavern with no water coming in; on seed 7 it sent its Scribe on the quest, Prestige fell to 0 and every building dimmed; a merc leaves in the first winter. These are habits tuned to the old economy (a tier-1 item drew 0.025 WP; it now draws 1.2), not numbers: section 2 of balance.md.
 - **A hand-driven game on the final numbers** (seed 7: the auto-player's first two weeks, then the same Jobs kept, the founder sent on the first quest each week): the quester is Lv 2 in week 3 and Lv 3 in week 6; the first worker reaches Lv 2 in week 6, the others stand at full XP with Morale 5 to 10 against the 10 Lv 2 asks (a merc with a gloomy trait needs a second item). Vegetables run out in week 6 with one Farmer. So progress is made by hand, tightly.
 - Prestige prices are on the ×10 scale (T1 2, research and upgrades alike); the first rung asks 12.
 
-**Checks:** typecheck clean. Suite: 953 passed, 66 skipped, golden regenerated. The 66 skipped tests pin the old numbers, the old opening or the old toggles (`it.skip`, to be rewritten or deleted after the playtest); none was deleted.
+**Checks:** typecheck clean. Suite: 959 passed, 66 skipped (78 files), with the golden file regenerated on the final numbers. The 66 skipped tests pin the old numbers, the old opening or the old toggles (`it.skip`, to be rewritten or deleted after the playtest); none was deleted.
 
 ## Verdict
 

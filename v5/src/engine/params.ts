@@ -35,7 +35,7 @@ export const P = {
   training: {
     places: 1,               // D-0405: student places a staffed trainer opens
     placesUpgraded: 2,       // D-0405: with the Training Ground's "Student place 2" upgrade (a throughput upgrade: each student gets the trainer's full output)
-    xpPerWp: 7.6, // balance-numbers.md "misc": skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys; was 7.5
+    xpPerWp: 7.5, // balance-numbers.md "misc": skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys; was 7.6
     previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
   },
 
@@ -83,7 +83,7 @@ export const P = {
     pensPerTier: 4,          //   ... + 4 a Yard tier above 1 (Claude's reading: the pens belong to the Yard)
     sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(1★, its Unknown's level) x unitWorth (its skills' stars, D-0472 item 6) x (1 + 0.15 x (best BASE skill - 1)); a captive Unknown's value x mult
     pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
-    xpPerWp: 7.6, // balance-numbers.md "misc": as the Training Ground; was 7.5
+    xpPerWp: 7.5, // balance-numbers.md "misc": as the Training Ground; was 7.6
     thrallsPerMaster: 4,     // D-0812 point 3, D-0814, D-0816: one Thrall master at work handles this many thralls; with fewer, every thrall's Discipline score x masters x 4 / thralls (the balancer's; keep thrallHousing + 1 / this at about 1)
     // D-0857, D-0859: the Captives' Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
     // the Forge's need table by the captive's unit star (P.forge.need, a half star midway); the balancer's numbers
@@ -193,7 +193,7 @@ export const P = {
       slot: [[1, 22], [5.5, 111], [35, 707], [206.5, 4126]], // balance-numbers.md "prices": one price a tier; was [[1, 10], [1, 40], [4, 120], [9, 300]]
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
-    costMaterials: [['wood'], ['wood'], ['planks', 'stone', 'clay'], ['iron']] as string[][], // balance-numbers.md "prices": a tier's price is paid in the build materials one tier below (the goods ledger's guide; D-1043: clay is tier 2); was [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']]
+    costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][], // balance-numbers.md "prices": a tier's price is paid in the build materials one tier below (the goods ledger's guide; D-1043: clay is tier 2); was [['wood'], ['wood'], ['planks', 'stone', 'clay'], ['iron']]
     // D-0491, D-0549, D-1018: the gold level, the one endless sink (the designer: "they are the same. its just, for non production
     // buildings, in addition to the gold cost, it ALSO costs prestige"): +pct a level, gold compounding; on a production building one
     // per good it makes (+pct to that good's tiles, gold only; the code's "boost", tiles.ts boostMods), on every other building but
@@ -334,26 +334,26 @@ export const P = {
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
       rungs: [
         [12, 1.22], [24, 1.1], [35, 0.92], [49, 0.91], [64, 0.91], [83, 0.91], [104, 0.92], [127, 0.91], [167, 0.86], [209, 0.77],
-        [224, 0.23], [240, 0.22], [256, 0.22], [272, 0.23], [287, 0.22], [303, 0.23], [323, 0.23], [343, 0.22], [363, 0.22], [383, 0.23],
-        [403, 0.22], [423, 0.23], [446, 0.22], [471, 0.23], [496, 0.22], [520, 0.23], [545, 0.22], [570, 0.23], [597, 0.23], [627, 0.22],
-        [657, 0.23], [687, 0.22], [717, 0.23], [747, 0.22], [781, 0.23], [825, 0.26], [869, 0.26], [914, 0.25], [958, 0.26], [1002, 0.26],
-        [1046, 0.25], [1079, 0.16], [1111, 0.15], [1143, 0.16], [1176, 0.16], [1208, 0.15], [1241, 0.16], [1273, 0.15], [1305, 0.16], [1338, 0.15],
-        [1370, 0.16], [1407, 0.15], [1446, 0.16], [1484, 0.15], [1523, 0.16], [1562, 0.16], [1600, 0.15], [1639, 0.16], [1677, 0.15], [1716, 0.16],
-        [1755, 0.15], [1796, 0.16], [1841, 0.15], [1887, 0.16], [1932, 0.15], [1977, 0.16], [2023, 0.15], [2068, 0.16], [2113, 0.16], [2159, 0.15],
-        [2204, 0.16], [2250, 0.15], [2303, 0.16], [2355, 0.15], [2408, 0.16], [2461, 0.15], [2513, 0.16], [2566, 0.15], [2618, 0.16], [2671, 0.16],
-        [2723, 0.15], [2776, 0.16], [2859, 0.14], [2947, 0.13], [3035, 0.14], [3123, 0.13], [3211, 0.14], [3300, 0.14], [3388, 0.13], [3476, 0.14],
-        [3564, 0.13], [3652, 0.14], [3718, 0.1], [3767, 0.06], [3816, 0.06], [3865, 0.06], [3913, 0.07], [3962, 0.06], [4011, 0.06], [4059, 0.07],
-        [4108, 0.06], [4157, 0.06], [4205, 0.07], [4254, 0.06], [4303, 0.06], [4352, 0.07], [4400, 0.06], [4449, 0.06], [4498, 0.07], [4546, 0.06],
-        [4595, 0.06], [4644, 0.07], [4692, 0.06], [4741, 0.06], [4793, 0.07], [4850, 0.06], [4907, 0.06], [4964, 0.07], [5022, 0.06], [5079, 0.06],
-        [5136, 0.07], [5193, 0.06], [5250, 0.06], [5307, 0.07], [5364, 0.06], [5421, 0.06], [5478, 0.07], [5535, 0.06], [5592, 0.06], [5649, 0.07],
-        [5706, 0.06], [5763, 0.06], [5820, 0.07], [5877, 0.06], [5934, 0.06], [5991, 0.07], [6051, 0.06], [6117, 0.06], [6183, 0.06], [6249, 0.07],
-        [6315, 0.06], [6381, 0.06], [6447, 0.07], [6513, 0.06], [6579, 0.06], [6645, 0.07], [6711, 0.06], [6777, 0.06], [6843, 0.07], [6909, 0.06],
-        [6975, 0.06], [7041, 0.07], [7107, 0.06], [7173, 0.06], [7239, 0.07], [7305, 0.06], [7371, 0.06], [7437, 0.07], [7499, 0.05], [7536, 0.04],
-        [7574, 0.03], [7612, 0.03], [7650, 0.03], [7688, 0.03], [7726, 0.03], [7763, 0.04], [7801, 0.03], [7839, 0.03], [7877, 0.03], [7915, 0.03],
-        [7952, 0.03], [7990, 0.04], [8028, 0.03], [8066, 0.03], [8104, 0.03], [8141, 0.03], [8179, 0.03], [8217, 0.04], [8255, 0.03], [8293, 0.03],
-        [8330, 0.03], [8368, 0.03], [8406, 0.03], [8444, 0.04], [8482, 0.03], [8520, 0.03], [8557, 0.03], [8595, 0.03], [8633, 0.03], [8671, 0.04],
-        [8709, 0.03], [8746, 0.03], [8784, 0.03], [8822, 0.03], [8860, 0.03], [8898, 0.04], [8935, 0.03], [8973, 0.03], [9011, 0.03], [9049, 0.03],
-        [9087, 0.03], [9124, 0.03], [9162, 0.04], [9200, 0],
+        [225, 0.23], [240, 0.22], [256, 0.23], [272, 0.23], [288, 0.22], [304, 0.23], [324, 0.22], [344, 0.23], [364, 0.23], [384, 0.22],
+        [404, 0.23], [424, 0.23], [448, 0.22], [473, 0.23], [498, 0.22], [523, 0.23], [548, 0.23], [573, 0.22], [601, 0.23], [631, 0.23],
+        [661, 0.22], [691, 0.23], [721, 0.22], [751, 0.23], [787, 0.24], [832, 0.26], [876, 0.26], [921, 0.26], [965, 0.25], [1010, 0.26],
+        [1052, 0.24], [1084, 0.16], [1116, 0.15], [1149, 0.15], [1181, 0.16], [1213, 0.15], [1245, 0.16], [1278, 0.15], [1310, 0.16], [1342, 0.15],
+        [1374, 0.16], [1412, 0.15], [1450, 0.16], [1489, 0.15], [1527, 0.16], [1565, 0.15], [1604, 0.16], [1642, 0.15], [1681, 0.15], [1719, 0.16],
+        [1757, 0.15], [1799, 0.16], [1844, 0.15], [1889, 0.16], [1934, 0.15], [1980, 0.16], [2025, 0.15], [2070, 0.16], [2115, 0.15], [2160, 0.16],
+        [2205, 0.15], [2251, 0.15], [2303, 0.16], [2356, 0.15], [2408, 0.16], [2460, 0.15], [2513, 0.16], [2565, 0.15], [2617, 0.16], [2670, 0.15],
+        [2722, 0.16], [2774, 0.15], [2855, 0.14], [2943, 0.14], [3031, 0.13], [3118, 0.14], [3206, 0.13], [3294, 0.14], [3382, 0.13], [3469, 0.14],
+        [3557, 0.13], [3645, 0.14], [3714, 0.1], [3763, 0.06], [3812, 0.07], [3860, 0.06], [3909, 0.06], [3958, 0.07], [4006, 0.06], [4055, 0.06],
+        [4104, 0.07], [4152, 0.06], [4201, 0.06], [4250, 0.07], [4299, 0.06], [4347, 0.06], [4396, 0.07], [4445, 0.06], [4493, 0.06], [4542, 0.06],
+        [4591, 0.07], [4639, 0.06], [4688, 0.06], [4737, 0.07], [4788, 0.06], [4845, 0.06], [4902, 0.07], [4959, 0.06], [5016, 0.06], [5073, 0.07],
+        [5131, 0.06], [5188, 0.06], [5245, 0.07], [5302, 0.06], [5359, 0.06], [5416, 0.07], [5473, 0.06], [5530, 0.06], [5587, 0.07], [5644, 0.06],
+        [5701, 0.06], [5758, 0.07], [5815, 0.06], [5872, 0.06], [5929, 0.07], [5986, 0.06], [6045, 0.06], [6111, 0.07], [6177, 0.06], [6243, 0.06],
+        [6309, 0.07], [6375, 0.06], [6441, 0.06], [6507, 0.07], [6573, 0.06], [6639, 0.06], [6705, 0.07], [6771, 0.06], [6837, 0.06], [6903, 0.06],
+        [6969, 0.07], [7035, 0.06], [7101, 0.06], [7167, 0.07], [7233, 0.06], [7299, 0.06], [7365, 0.07], [7431, 0.06], [7495, 0.06], [7533, 0.03],
+        [7571, 0.04], [7609, 0.03], [7647, 0.03], [7684, 0.03], [7722, 0.03], [7760, 0.03], [7798, 0.04], [7836, 0.03], [7873, 0.03], [7911, 0.03],
+        [7949, 0.03], [7987, 0.03], [8025, 0.03], [8062, 0.04], [8100, 0.03], [8138, 0.03], [8176, 0.03], [8214, 0.03], [8252, 0.03], [8289, 0.04],
+        [8327, 0.03], [8365, 0.03], [8403, 0.03], [8441, 0.03], [8478, 0.03], [8516, 0.04], [8554, 0.03], [8592, 0.03], [8630, 0.03], [8667, 0.03],
+        [8705, 0.03], [8743, 0.04], [8781, 0.03], [8819, 0.03], [8856, 0.03], [8894, 0.03], [8932, 0.03], [8970, 0.04], [9008, 0.03], [9046, 0.03],
+        [9083, 0.03], [9121, 0.03], [9159, 0.03], [9197, 0.01], [9235, 0],
       ] as [number, number][],
       firstStar: 3,
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
@@ -387,10 +387,10 @@ export const P = {
     metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)², x 1.15 from Lv 2 (D-0711); 7,251 from Lv 1 to 20 (was 6,308)
     // D-0711 (designer: "lower XP numbers across board after level 2 a bit"): every step from Lv 2 up costs 15% more than the formula (Lv 1 to 2 stays 20)
-    xpToNext: [0, 74, 78, 81, 85, 89, 93, 364, 378, 392, 406, 420, 718, 741, 764, 787, 811, 1793, 1843, 1892, 3884], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week
+    xpToNext: [0, 74, 78, 81, 85, 89, 93, 362, 376, 390, 404, 418, 722, 745, 768, 792, 815, 1793, 1843, 1892, 3884], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week
     workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
-    traineeXp: 15.9, // balance-numbers.md "misc": merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys; was 15.7
+    traineeXp: 15.8, // balance-numbers.md "misc": merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys; was 15.9
     questXp: { easy: 30, medium: 45, hard: 68, nightmare: 100 } as Record<string, number>, // D-0804: nightmare 100 (a starting number: the medium-to-hard step x1.5 again) // E-0102: x1.5 (was 20 / 30 / 45); balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
     xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
@@ -399,7 +399,7 @@ export const P = {
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
-    skillXpToNext: [0, 49, 49, 49, 49, 49, 49, 187, 187, 187, 187, 187, 309, 309, 309, 309, 309, 664, 664, 664, 1328], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
+    skillXpToNext: [0, 49, 49, 49, 49, 49, 49, 186, 186, 186, 186, 186, 310, 310, 310, 310, 310, 664, 664, 664, 1328], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
     skillXpWork: 10,         // sketch: a worker's Job skill XP a week
     skillXpFight: 10,        // sketch: the fighting skill per fight (E-0039 r1: was 4); D-0561 item 11: the class skill, or a no-skill merc's best skill
     skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)

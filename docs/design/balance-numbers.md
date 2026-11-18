@@ -22,21 +22,21 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 4 | T1 | 5% | 4.20 | 1.13 | 8 | 33.6 | 81% | 27.3 | 5% | 0 | 6.3 | 0 | 2 | 4.5 | 0 | 1.5 | 1.5 of 8 = 19% | 3.41 | 25 | Medium | 9.7 | 5.8 | 2.9 | 8.7 | 26% | 2 | 4.4 | 44 | 1.97x (has 2x) | 4.9 | 15 |
 | 5 | T1 | 8% | 5.38 | 1.17 | 10 | 53.8 | 83% | 44.3 | 8% | 0 | 9.4 | 0 | 2 | 6.3 | 0 | 1.8 | 1.8 of 8 = 22% | 4.43 | 34 | Medium | 12.4 | 7.4 | 3.7 | 11.2 | 21% | 2 | 5.6 | 56 | 2.15x (has 2x) | 4.9 | 20 |
 | 6 | T1 | 10% | 6.60 | 1.23 | 11 | 72.6 | 82% | 59.4 | 10% | 0 | 13.2 | 0 | 2 | 7 | 0 | 2 | 2 of 8 = 25% | 5.40 | 44 | Medium | 15.2 | 9.1 | 4.6 | 13.7 | 19% | 2 | 6.8 | 68 | 2.25x (has 2x) | 4.9 | 25 |
-| 7 | T2 | 18% | 8.26 | 1.66 | 12 | 99.1 | 79% | 78.5 | 13% | 0 | 20.7 | 0.8 | 2 | 7.6 | 0 | 2.4 | 2.4 of 8 = 30% | 6.54 | 54 | Medium | 19.0 | 11.4 | 5.7 | 17.1 | 17% | 1.50 | 11.4 | 114 | 2.34x (has 2x) | 18.7 | 30 |
-| 8 | T2 | 26% | 10.08 | 1.82 | 14 | 140.3 | 78% | 109.9 | 16% | 9.3 | 30.5 | 2.2 | 2 | 8.2 | 1 | 2.8 | 2.8 of 8 = 35% | 7.85 | 65 | Medium | 23.1 | 13.9 | 6.9 | 20.8 | 15% | 1.50 | 13.9 | 139 | 2.52x (has 2x) | 18.7 | 48 |
-| 9 | T2 | 34% | 12.06 | 1.98 | 15 | 179.6 | 76% | 136.6 | 19% | 10.7 | 42.9 | 4.3 | 2 | 8.8 | 1 | 3.2 | 3.2 of 8 = 40% | 9.11 | 78 | Medium | 27.6 | 16.6 | 8.3 | 24.8 | 14% | 1.50 | 16.6 | 166 | 2.61x (has 2x) | 18.7 | 67 |
-| 10 | T2 | 42% | 14.20 | 2.14 | 17 | 237.4 | 75% | 179.1 | 22% | 24.4 | 58.3 | 7.2 | 2 | 9.4 | 2 | 3.6 | 3.6 of 8 = 45% | 10.53 | 91 | Medium | 32.4 | 19.4 | 9.7 | 29.2 | 12% | 1.50 | 19.4 | 194 | 2.78x (has 2x) | 18.7 | 86 |
-| 11 | T2 | 50% | 16.50 | 2.30 | 18 | 291.5 | 74% | 214.5 | 25% | 27.5 | 77 | 11 | 2 | 10 | 2 | 4 | 4 of 8 = 50% | 11.92 | 105 | Medium | 37.6 | 22.6 | 11.3 | 33.8 | 12% | 1.50 | 22.6 | 226 | 2.87x (has 2x) | 18.7 | 104 |
-| 12 | T3 | 64% | 19.68 | 3.18 | 20 | 381.4 | 73% | 276.8 | 30% | 46.8 | 104.5 | 18.0 | 3 | 9.6 | 3 | 4.4 | 4.4 of 8 = 55% | 13.84 | 119 | Hard | 113.5 | 52.2 | 26.1 | 78.3 | 21% | 1 | 78.3 | 783 | 2.43x (has 2.25x) | 30.9 | 123 |
-| 13 | T3 | 78% | 23.14 | 3.46 | 21 | 469.2 | 71% | 331.3 | 35% | 52.7 | 137.9 | 26.8 | 3 | 10.2 | 3 | 4.8 | 4.8 of 8 = 60% | 15.77 | 138 | Hard | 132.7 | 61.0 | 30.5 | 91.5 | 20% | 1 | 91.5 | 915 | 2.48x (has 2.25x) | 30.9 | 154 |
-| 14 | T3 | 92% | 26.88 | 3.74 | 23 | 589.1 | 70% | 411.5 | 40% | 78.4 | 177.6 | 37.9 | 3 | 10.8 | 4 | 5.2 | 5.2 of 8 = 65% | 17.89 | 158 | Hard | 153.2 | 70.5 | 35.2 | 105.7 | 18% | 1 | 105.7 | 1057 | 2.57x (has 2.25x) | 30.9 | 185 |
-| 15 | T3 | 106% | 30.90 | 4.02 | 24 | 705 | 68% | 480.7 | 45% | 87 | 224.3 | 51.2 | 3 | 11.4 | 4 | 5.6 | 5.6 of 8 = 70% | 20.03 | 179 | Hard | 175.2 | 80.6 | 40.3 | 120.9 | 17% | 1 | 120.9 | 1209 | 2.63x (has 2.25x) | 30.9 | 216 |
-| 16 | T3 | 120% | 35.20 | 4.30 | 26 | 859.2 | 68% | 580.8 | 50% | 120 | 278.4 | 67.2 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | 22.34 | 200 | Hard | 198.6 | 91.3 | 45.7 | 137.0 | 16% | 1 | 137.0 | 1370 | 2.72x (has 2.25x) | 30.9 | 246 |
-| 17 | T4 | 146% | 41.82 | 6.62 | 27 | 1058.6 | 65% | 689.5 | 63% | 138.5 | 369.1 | 93.1 | 3 | 12.4 | 5 | 6.6 | 6.6 of 8 = 83% | 25.54 | 223 | Nightmare | 465.4 | 155.1 | 77.6 | 232.7 | 22% | 0.50 | 465.4 | 4654 | 2.61x (has 2.5x) | 66.4 | 277 |
+| 7 | T2 | 18% | 8.26 | 1.66 | 12 | 99.1 | 79% | 78.5 | 13% | 0 | 20.7 | 0.8 | 2 | 7.6 | 0 | 2.4 | 2.4 of 8 = 30% | 6.54 | 54 | Medium | 19.0 | 11.4 | 5.7 | 17.1 | 17% | 1.50 | 11.4 | 114 | 2.34x (has 2x) | 18.6 | 30 |
+| 8 | T2 | 26% | 10.08 | 1.82 | 14 | 140.3 | 78% | 109.9 | 16% | 9.3 | 30.5 | 2.2 | 2 | 8.2 | 1 | 2.8 | 2.8 of 8 = 35% | 7.85 | 65 | Medium | 23.1 | 13.9 | 6.9 | 20.8 | 15% | 1.50 | 13.9 | 139 | 2.52x (has 2x) | 18.6 | 48 |
+| 9 | T2 | 34% | 12.06 | 1.98 | 15 | 179.6 | 76% | 136.6 | 19% | 10.7 | 42.9 | 4.3 | 2 | 8.8 | 1 | 3.2 | 3.2 of 8 = 40% | 9.11 | 78 | Medium | 27.6 | 16.6 | 8.3 | 24.8 | 14% | 1.50 | 16.6 | 166 | 2.61x (has 2x) | 18.6 | 67 |
+| 10 | T2 | 42% | 14.20 | 2.14 | 17 | 237.4 | 75% | 179.1 | 22% | 24.4 | 58.3 | 7.2 | 2 | 9.4 | 2 | 3.6 | 3.6 of 8 = 45% | 10.53 | 91 | Medium | 32.4 | 19.4 | 9.7 | 29.2 | 12% | 1.50 | 19.4 | 194 | 2.78x (has 2x) | 18.6 | 85 |
+| 11 | T2 | 50% | 16.50 | 2.30 | 18 | 291.5 | 74% | 214.5 | 25% | 27.5 | 77 | 11 | 2 | 10 | 2 | 4 | 4 of 8 = 50% | 11.92 | 105 | Medium | 37.6 | 22.6 | 11.3 | 33.8 | 12% | 1.50 | 22.6 | 226 | 2.87x (has 2x) | 18.6 | 104 |
+| 12 | T3 | 64% | 19.68 | 3.18 | 20 | 381.4 | 73% | 276.8 | 30% | 46.8 | 104.5 | 18.0 | 3 | 9.6 | 3 | 4.4 | 4.4 of 8 = 55% | 13.84 | 119 | Hard | 113.5 | 52.2 | 26.1 | 78.3 | 21% | 1 | 78.3 | 783 | 2.43x (has 2.25x) | 31.0 | 122 |
+| 13 | T3 | 78% | 23.14 | 3.46 | 21 | 469.2 | 71% | 331.3 | 35% | 52.7 | 137.9 | 26.8 | 3 | 10.2 | 3 | 4.8 | 4.8 of 8 = 60% | 15.77 | 138 | Hard | 132.7 | 61.0 | 30.5 | 91.5 | 20% | 1 | 91.5 | 915 | 2.48x (has 2.25x) | 31.0 | 153 |
+| 14 | T3 | 92% | 26.88 | 3.74 | 23 | 589.1 | 70% | 411.5 | 40% | 78.4 | 177.6 | 37.9 | 3 | 10.8 | 4 | 5.2 | 5.2 of 8 = 65% | 17.89 | 158 | Hard | 153.2 | 70.5 | 35.2 | 105.7 | 18% | 1 | 105.7 | 1057 | 2.57x (has 2.25x) | 31.0 | 184 |
+| 15 | T3 | 106% | 30.90 | 4.02 | 24 | 705 | 68% | 480.7 | 45% | 87 | 224.3 | 51.2 | 3 | 11.4 | 4 | 5.6 | 5.6 of 8 = 70% | 20.03 | 179 | Hard | 175.2 | 80.6 | 40.3 | 120.9 | 17% | 1 | 120.9 | 1209 | 2.63x (has 2.25x) | 31.0 | 216 |
+| 16 | T3 | 120% | 35.20 | 4.30 | 26 | 859.2 | 68% | 580.8 | 50% | 120 | 278.4 | 67.2 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | 22.34 | 200 | Hard | 198.6 | 91.3 | 45.7 | 137.0 | 16% | 1 | 137.0 | 1370 | 2.72x (has 2.25x) | 31.0 | 247 |
+| 17 | T4 | 146% | 41.82 | 6.62 | 27 | 1058.6 | 65% | 689.5 | 63% | 138.5 | 369.1 | 93.1 | 3 | 12.4 | 5 | 6.6 | 6.6 of 8 = 83% | 25.54 | 223 | Nightmare | 465.4 | 155.1 | 77.6 | 232.7 | 22% | 0.50 | 465.4 | 4654 | 2.61x (has 2.5x) | 66.4 | 278 |
 | 18 | T4 | 172% | 48.96 | 7.14 | 29 | 1316.2 | 64% | 839.2 | 76% | 190.1 | 476.9 | 124.4 | 3 | 12.8 | 6 | 7.2 | 7.2 of 8 = 90% | 28.94 | 255 | Nightmare | 540.0 | 180.0 | 90.0 | 270.0 | 21% | 0.50 | 540.0 | 5400 | 2.68x (has 2.5x) | 66.4 | 344 |
 | 19 | T4 | 198% | 56.62 | 7.66 | 30 | 1574.3 | 62% | 971.2 | 89% | 215.5 | 603.2 | 161.5 | 3 | 13.2 | 6 | 7.8 | 7.8 of 8 = 98% | 32.37 | 289 | Nightmare | 619.1 | 206.4 | 103.2 | 309.5 | 20% | 0.50 | 619.1 | 6191 | 2.73x (has 2.5x) | 66.4 | 410 |
 | 20 | T4 | 224% | 64.80 | 8.18 | 32 | 1902.8 | 61% | 1153.5 | 102% | 282.8 | 749.3 | 205.0 | 3 | 13.6 | 7 | 8.4 | all 8 + 0.4 second Gladiator place | 36.05 | 324 | Nightmare | 702.5 | 234.2 | 117.1 | 351.2 | 18% | 0.50 | 702.5 | 7025 | 2.80x (has 2.5x) | 132.8 | 477 |
-| 21 | T4 | 250% | 73.50 | 8.70 | 33 | 2227.1 | 59% | 1310.4 | 115% | 316.1 | 916.6 | 255.2 | 3 | 14 | 7 | 9 | all 8 + 1 second Gladiator place | 39.71 | 360 | Nightmare | 790.1 | 263.4 | 131.7 | 395.1 | 18% | 0.50 | 790.1 | 7901 | 2.84x (has 2.5x) | 0 | 609 |
+| 21 | T4 | 250% | 73.50 | 8.70 | 33 | 2227.1 | 59% | 1310.4 | 115% | 316.1 | 916.6 | 255.2 | 3 | 14 | 7 | 9 | all 8 + 1 second Gladiator place | 39.71 | 360 | Nightmare | 790.1 | 263.4 | 131.7 | 395.1 | 18% | 0.50 | 790.1 | 7901 | 2.84x (has 2.5x) | 0 | 610 |
 <!-- balance:key-table:end -->
 
 Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a good baseline. pls save and record." It is the balancer's starting table; its targets stay the balancer's to move):
@@ -66,8 +66,8 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 |---|---|---|---|---|---|---|---|---|---|
 | T1 | 3 | 6.4 | 2 | 3.2 | 32 | 1 | 22 | 1 wood | 2 |
 | T2 | 9 | 24.8 | 1.50 | 16.6 | 166 | 5.5 | 111 | 5.5 wood | 7 |
-| T3 | 14 | 105.7 | 1 | 105.7 | 1057 | 35 | 707 | 16.7 planks or 35 stone or 35 clay | 18 |
-| T4 | 19 | 309.5 | 0.50 | 619.1 | 6191 | 206.5 | 4126 | 65.6 iron | 50 |
+| T3 | 14 | 105.7 | 1 | 105.7 | 1057 | 35 | 707 | 16.7 planks or 35 stone | 18 |
+| T4 | 19 | 309.5 | 0.50 | 619.1 | 6191 | 206.5 | 4126 | 65.6 iron or 206.5 clay | 50 |
 <!-- balance:prices:end -->
 
 - **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)", then "16: 26/3/12/5/6"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 5 / 6 at Lv 16 (manpower 26) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 26 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 4 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators; Lv 11 moved 3 → 4 in pass 1, "Tunables moved").
@@ -227,7 +227,7 @@ Everything below is generated by `node tools/balance-table.mjs --doc` (the deriv
 - **The opening:** the Lv 1-2 purchase shortfall in gold and wood; the rations of Lv 1 and Lv 2's weeks; and the Lv 1 Morale bridge in vegetables (the first item for the company over Lv 1's weeks, less what its producers make: at Lv 1 a merc's whole week is the Morale that reaches Lv 2).
 - **Minor numbers** (the "Other numbers" block): wages, tiles, an Unknown's worth, training, an injury's treatment, the Inn's row, the Forge's need, the old Morale points.
 - **The level cap is 21** (was 20; D-1031, D-1032): the T4 peak row is a level a merc reaches by grinding past the soft cap of 20.
-- **A price's materials** are the build materials the goods ledger lists one tier below (D-1043: clay is tier 2).
+- **A price's materials** are the build materials the goods ledger's guide lists one tier below (read from the ledger on every run).
 
 ### Indicators
 
@@ -263,16 +263,16 @@ Left open, a rule and not a number:
 | Tier | Purchases in the tree | Build | Tier | Toggle | Special | Slot | Yield | Room | Relic | of them need items and servings | Holding Prestige | Bought (80%) | Purchases a week | Weeks in the tier | Weeks a level | ΔPrestige over the tier | **Prestige a purchase holds** |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | T1 | 74 | 20 | 0 | 0 | 41 | 5 | 2 | 6 | 0 | 0 | 61 | 59.2 | 2 | 29.6 | 4.9 | 132 | 2 (2.36 at Lv 2, its tightest level) |
-| T2 | 175 | 12 | 39 | 24 | 17 | 20 | 19 | 9 | 2 | 33 | 139 | 140 | 1.50 | 93.3 | 18.7 | 638 | 7 (7.28 at Lv 9, its tightest level) |
-| T3 | 193 | 4 | 39 | 28 | 31 | 21 | 26 | 9 | 0 | 35 | 153 | 154.4 | 1 | 154.4 | 30.9 | 2014 | 18 (18.39 at Lv 13, its tightest level) |
-| T4 | 166 | 0 | 39 | 26 | 35 | 0 | 21 | 8 | 0 | 37 | 145 | 132.8 | 0.50 | 265.6 | 66.4 | 6382.5 | 50 (50.73 at Lv 19, its tightest level) |
+| T2 | 174 | 12 | 39 | 24 | 17 | 20 | 18 | 9 | 2 | 33 | 138 | 139.2 | 1.50 | 92.8 | 18.6 | 638 | 7 (7.33 at Lv 9, its tightest level) |
+| T3 | 194 | 4 | 39 | 28 | 31 | 21 | 27 | 9 | 0 | 35 | 154 | 155.2 | 1 | 155.2 | 31.0 | 2014 | 18 (18.38 at Lv 13, its tightest level) |
+| T4 | 166 | 0 | 39 | 26 | 35 | 0 | 21 | 8 | 0 | 37 | 145 | 132.8 | 0.50 | 265.6 | 66.4 | 6382.5 | 50 (50.63 at Lv 19, its tightest level) |
 
-608 purchases in all. Derived, not a target: Lv 20 is reached about week 477, Lv 21 (the grind, x2 Lv 20's weeks) about week 609.
+608 purchases in all. Derived, not a target: Lv 20 is reached about week 477, Lv 21 (the grind, x2 Lv 20's weeks) about week 610.
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Merc XP to next | 74 | 78 | 81 | 85 | 89 | 93 | 364 | 378 | 392 | 406 | 420 | 718 | 741 | 764 | 787 | 811 | 1793 | 1843 | 1892 | 3884 |
-| Skill XP to next | 49 | 49 | 49 | 49 | 49 | 49 | 187 | 187 | 187 | 187 | 187 | 309 | 309 | 309 | 309 | 309 | 664 | 664 | 664 | 1328 |
+| Merc XP to next | 74 | 78 | 81 | 85 | 89 | 93 | 362 | 376 | 390 | 404 | 418 | 722 | 745 | 768 | 792 | 815 | 1793 | 1843 | 1892 | 3884 |
+| Skill XP to next | 49 | 49 | 49 | 49 | 49 | 49 | 186 | 186 | 186 | 186 | 186 | 310 | 310 | 310 | 310 | 310 | 664 | 664 | 664 | 1328 |
 <!-- balance:time:end -->
 
 ### Prestige and the rungs
@@ -283,14 +283,14 @@ Left open, a rule and not a number:
 | Prestige held (shown) | 132 | 770 | 2784 | 9167 |
 | A purchase of the tier holds | 2 | 7 | 18 | 50 |
 
-| Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 203 |
+| Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 204 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 612 |
-| Prestige held it needs | 12 | 24 | 35 | 49 | 64 | 83 | 209 | 287 | 383 | 627 | 1002 | 1716 | 2671 | 4059 | 9200 |
-| Manpower it adds | 1.22 | 1.1 | 0.92 | 0.91 | 0.91 | 0.91 | 0.77 | 0.22 | 0.23 | 0.22 | 0.26 | 0.16 | 0.16 | 0.07 | 0 |
-| Manpower limit after it | 4.2 | 5.3 | 6.2 | 7.2 | 8.1 | 9.0 | 12.4 | 13.6 | 14.7 | 16.9 | 19.4 | 22.6 | 25.7 | 27.9 | 33 |
+| Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 615 |
+| Prestige held it needs | 12 | 24 | 35 | 49 | 64 | 83 | 209 | 288 | 384 | 631 | 1010 | 1719 | 2670 | 4055 | 9235 |
+| Manpower it adds | 1.22 | 1.1 | 0.92 | 0.91 | 0.91 | 0.91 | 0.77 | 0.22 | 0.22 | 0.23 | 0.26 | 0.16 | 0.15 | 0.06 | 0 |
+| Manpower limit after it | 4.2 | 5.3 | 6.2 | 7.2 | 8.1 | 9.0 | 12.4 | 13.6 | 14.7 | 17.0 | 19.4 | 22.6 | 25.7 | 27.9 | 33 |
 
-204 rungs in all; the manpower limit starts at 3 and ends at 33. A maxed Prestige building holds 1018 (the unique bonus's scale).
+205 rungs in all; the manpower limit starts at 3 and ends at 33. A maxed Prestige building holds 1018 (the unique bonus's scale).
 <!-- balance:prestige:end -->
 
 ### Effectiveness sources
@@ -333,7 +333,7 @@ Left open, a rule and not a number:
 | Wage | 0.18 gold a point of base work | 10% of progress at the T2 middle level; the table ignores wages |
 | A tile | 9 gold, each next x the engine's growth | the tiles a level asks (one a producer) cost one T1 purchase at Lv 3: Lv 3 9 g a tile, 1.1 purchases a level; Lv 9 27 g a tile, 1.4 purchases a level; Lv 14 67 g a tile, 0.7 purchases a level; Lv 19 166 g a tile, 0.4 purchases a level |
 | An Unknown's worth | 17.5 x 1.68^(half stars over 1★) x (1 + 0.15 a level) gold | about one purchase of its tier (least squares): 1★ at Lv 3 23 (32), 3★ at Lv 9 307 (166), 4★ at Lv 14 1161 (1057), 5★ at Lv 19 4109 (6191) |
-| Training | 7.6 skill XP a point of the Trainer's output; 15.9 merc XP a point of the Pit's | a Trainer's week buys what a purchase buys: a T2 tier step pays back in 18.4 weeks, so a skill level is worth that many weeks of its +1 base WP |
+| Training | 7.5 skill XP a point of the Trainer's output; 15.8 merc XP a point of the Pit's | a Trainer's week buys what a purchase buys: a T2 tier step pays back in 18.4 weeks, so a skill level is worth that many weeks of its +1 base WP |
 | An injury's treatment | 6.7 gold a level | 50% of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay |
 | Fed | 2% of the Food (Drink) item | a ration's worth: a need building never starves a merc its ration fed |
 | The Inn's row | +1 a 2.9 points of output | the old pace by level (base WP rose from 0.35 to 1 a level) |
@@ -368,7 +368,7 @@ Left open, a rule and not a number:
 | wood | T1 | 1 | 1 | 1 | 10 | T1 (build material) | 1.20 | Work Yard: gathered → 1 |
 | water | T1 | 1 | 1 | 1 | 10 | T1 | 1.20 | Work Yard: gathered → 1 |
 | sand | T3 | 1 | 1 | 1 | 10 | - | - | Work Yard: gathered → 1 |
-| clay | T2 | 1 | 1 | 1 | 10 | - | - | Work Yard: gathered → 1 |
+| clay | T3 | 1 | 1 | 1 | 10 | - | - | Work Yard: gathered → 1 |
 | iron ore | T3 | 1 | 1 | 1 | 10 | - | - | Mine: gathered → 1 |
 | gems | T4 | 1 | 1 | 1 | 10 | T4 | 0.24 | Mine: gathered → 1 |
 | coal | T2 | 1 | 1 | 1 | 10 | T2 | 0.18 | Mine: gathered → 1 |
@@ -514,7 +514,7 @@ Left open, a rule and not a number:
 | Tailor | Fulling | T2 | soap (T2) | 9 | 2.09 | 4.55 | 7.94 |
 | Tailor | Iron Needles | T3 | iron tools (T3) | 14 | - | 0.75 | 1.30 |
 | Tailor | Steel Needles | T4 | steel tools (T4) | 19 | - | - | 0.96 |
-| Smithy | Casting Molds | T2 | clay (T2) | 9 | 2.25 | 4.90 | 8.55 |
+| Smithy | Coal Hearth | T2 | coal (T2) | 9 | 2.25 | 4.90 | 8.55 |
 | Smithy | Smith's Gloves | T3 | gloves (T3) | 14 | - | 3.59 | 6.26 |
 | Smithy | Fire Forge | T4 | fire essence (T4) | 19 | - | - | 4.30 |
 | Alchemy Lab | Coal Burner | T2 | coal (T2) | 9 | 2.25 | 4.90 | 8.55 |
