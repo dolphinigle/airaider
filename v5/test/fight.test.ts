@@ -176,12 +176,14 @@ describe('D-0556 item 1: the classes', () => {
     for (const m of ['quick-shots', 'blast', 'mending-strike']) expect(taken(m).amount, m).toBeCloseTo(10, 1);
   });
 
-  it('Ranged is never dodged: Evasive\'s 75% cut takes a plain hit, never a Ranged one, and renews every 4 s', () => {
+  it('Ranged is never dodged: Evasive\'s cut takes a plain hit, never a Ranged one, and renews on its clock (E-0371: 90% every 2.5 s)', () => {
     const first = (m: FightMerc) => acts(run(fin([m], [foe('x', 1e6, 0.01)], { mods: ['Evasive'], upTo: 9 })).events, 'a');
     const melee = first(fm('a', 'cleaving-strike')), full = fm('a', 'cleaving-strike').hit;
-    expect(melee[0]!.hits[0]!.amount).toBeCloseTo(full * (1 - P.fight.evasiveCut), 1); // 2.4 s: the shield's first hit
-    expect(melee[1]!.hits[0]!.amount).toBeCloseTo(full * (1 - P.fight.evasiveCut), 1); // 4.8 s: the shield renewed at 4 s
-    expect(melee[2]!.hits[0]!.amount).toBeCloseTo(full, 1);                              // 7.2 s: spent, not yet renewed
+    // a 2.4 s Melee swing at 1.6 / 4.0 / 6.4 s: each meets a shield (renewed at 2.5 and 5.0 s)
+    for (const k of [0, 1, 2]) expect(melee[k]!.hits[0]!.amount).toBeCloseTo(full * (1 - P.fight.evasiveCut), 1);
+    // a fast striker spends the shield and lands the next hit before the renewal
+    const quick = first(fm('a', 'quick-strikes')), qfull = fm('a', 'quick-strikes').hit;
+    expect(quick.some(a => Math.abs(a.hits[0]!.amount - qfull) < 0.2)).toBe(true);
     expect(melee.some(a => a.hits[0]!.tags.some(t => t.startsWith('evasive')))).toBe(true);
     for (const a of first(fm('a', 'quick-shots'))) expect(a.hits[0]!.amount).toBeCloseTo(Math.round(fm('a', 'quick-shots').hit * 10) / 10, 1); // shown to a tenth (29.25 → 29.3)
     // Accurate makes a plain hit sure
@@ -199,18 +201,18 @@ describe('D-0556 item 1: the classes', () => {
     expect(thorns(fm('a', 'guarded-strike', { mods: [{ mod: 'Warded' }] }))).toEqual([]);
   });
 
-  it('types: Magic deals its element (Weak ×1.5, Resist ×0.5, Immune 0); D-0633: Spirit\'s hit is Spirit, weak / resisted as the others; foe hits are untyped', () => {
+  it('types: Magic deals its element (Weak ×1.5, Resist ×0.7, Immune ×0.35, E-0371); D-0633: Spirit\'s hit is Spirit, weak / resisted as the others; foe hits are untyped', () => {
     const first = (m: FightMerc, o: Partial<FightInput>) => acts(run(fin([m], [foe('x', 1e6, 7)], { ...o, upTo: 6 })).events, 'a')[0]!.hits[0]!.amount;
     const mage = fm('a', 'blast', { type: 'Frost' }), base = mage.hit;
     expect(first(mage, { weak: 'Frost' })).toBeCloseTo(base * P.fight.typeWeak, 1);
     expect(first(mage, { resist: 'Frost' })).toBeCloseTo(base * P.fight.typeResist, 1);
-    expect(first(mage, { resist: 'Frost', immune: true })).toBe(0);
+    expect(first(mage, { resist: 'Frost', immune: true })).toBeCloseTo(Math.round(base * P.fight.typeImmune * 10) / 10, 1); // shown to a tenth
     expect(first(mage, { resist: 'Physical' })).toBeCloseTo(base, 1);
     const spirit = fm('a', 'warding-strike');
     expect(spirit.type).toBe('Spirit');
     expect(first(spirit, { weak: 'Spirit' })).toBeCloseTo(spirit.hit * P.fight.typeWeak, 1);
     expect(first(spirit, { resist: 'Spirit' })).toBeCloseTo(spirit.hit * P.fight.typeResist, 1);
-    expect(first(spirit, { resist: 'Spirit', immune: true })).toBe(0);
+    expect(first(spirit, { resist: 'Spirit', immune: true })).toBeCloseTo(Math.round(spirit.hit * P.fight.typeImmune * 10) / 10, 1);
     for (const t of ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos'] as DamageType[]) {
       expect(first(spirit, { weak: t })).toBeCloseTo(spirit.hit, 1);
       expect(first(spirit, { resist: t, immune: true })).toBeCloseTo(spirit.hit, 1);

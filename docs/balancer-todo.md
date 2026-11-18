@@ -94,7 +94,7 @@ Measure real/effective HP/support loss alongside unchanged real-level wage, earl
 
 ### BT-008 — Make upgrades much more expensive, especially repeatable ones
 
-**Priority:** core · **Status:** E-0353 (3 x 240): still no boost bought in 240 weeks; production work no tile takes rises to 33% by weeks 211-240 (tiles 85-120 gold a week bought). Earlier: the endless gold-only track is BUILT as D-0453's per-good output boosts (unlimited Jobs' slots Prestige-free, D-0455). Balance pass (2026-11-10): the curve kept (D-0476, E-0137: +20% a copy additive, x1.25 a copy from the tier base 80 / 160 / 320 / 640 gold, no cap; buying boosts from the goal's gold cost rungs); players buy few (1-6 copies a seed, 0-1% of home spend, E-0160). Cheaper boosts (growth 1.15) and twice the Market's Tier 3/4 stock did not cut late idle gold (16% to 13% and 12% after week 120, E-0140 to E-0142); dearer Tier 3/4 steps made gold a deep wall (E-0112). The late sink is a designer question in NOW.md · **Reported:** 2026-11-06
+**Priority:** core · **Status:** E-0371 (D-0999, the designer's 2026-11-18 note): gold levels 60 g x1.15 -> 150 g x1.5 (150, 225, 338, 506, 759, 1,139 ...), output boosts 100 -> 150 g x1.5; they are sinks for idle gold now, not investments. Earlier, E-0353 (3 x 240): still no boost bought in 240 weeks; production work no tile takes rises to 33% by weeks 211-240 (tiles 85-120 gold a week bought). Earlier: the endless gold-only track is BUILT as D-0453's per-good output boosts (unlimited Jobs' slots Prestige-free, D-0455). Balance pass (2026-11-10): the curve kept (D-0476, E-0137: +20% a copy additive, x1.25 a copy from the tier base 80 / 160 / 320 / 640 gold, no cap; buying boosts from the goal's gold cost rungs); players buy few (1-6 copies a seed, 0-1% of home spend, E-0160). Cheaper boosts (growth 1.15) and twice the Market's Tier 3/4 stock did not cut late idle gold (16% to 13% and 12% after week 120, E-0140 to E-0142); dearer Tier 3/4 steps made gold a deep wall (E-0112). The late sink is a designer question in NOW.md · **Reported:** 2026-11-06
 
 Designer, verbatim:
 
@@ -129,6 +129,17 @@ Designer, verbatim: "pens free with cap yes but definitely needs to be built fir
 Acceptance test: an auto-player that never builds pens and never forges must still reach every Prestige rung, later than one that uses both. Tune: the pen cap per tier, the upgrade fee, the captive buyer's premium and rate, the skill price slope (R x (1 + 0.15 x (best BASE skill - 1)) is the start), the Pit work-point rate and seat count, and the cell count (the few). Check whether training captives beats just selling them (D-0428 "hollow" worry), and keep BT-010's no-hoarding test for the pens.
 
 Tooling (built, stage S5, D-0438): `bench --ignore` plays the player who ignores both (`HABITS.ignoreOptional`); the bench prints the rungs paid and the week each was first paid per seed, and the pens' signals (captives held, Pit lesson XP, sold, sold to a buyer, upgraded, captive tickets bought at the Market, gold net of those tickets). Smoke E-0104 (untuned, seeds 1 to 3, 60 weeks): rungs by week 60 are 31 / 28 / 29 ignoring against 38 / 36 / 37 normal. Pit lessons barely run (30 skill XP over three seeds), because upgrades empty the pens and few rosters hold Intimidation. S7 (D-0442) adds the drop side: quest drop slots pay gold 30% / goods 25% / an Unknown 45% (`P.quest.goldDropShare`), Unknown kinds recruit 30 / captive 20 / Material 2, the ladder's prize cycle and stars (`P.prestige.ladder`), the rare-find thresholds (`P.finds`); the bench prints a Finds section (Unknowns gained by kind and source, Materials found against the Smithy's week, captives before and after the pens, the find moments).
+
+### BT-014 — Quest odds: the empty column against the targets (open for the designer, E-0371)
+
+**Priority:** high · **Status:** open, waits on the designer · **Reported:** 2026-11-18 (the balancer)
+
+The artifact's targets (empty ~10% on medium and hard, D-0987; right items ~85 / 70%) cannot both be met with D-0983's item sizes: for one
+squad the cards' spread (squad composition against the card's mods and family; sd 0.25-0.3 in log enemy budget after E-0371's even-threat
+refit) is wider than the whole pack's lift (+0.25 medium, +0.35 hard; a wrong pack +0.12). At the budget where an empty squad wins 10%, the
+right pack wins about 35-45%. E-0371 keeps the packed odds playable (the numbers there) and leaves empty at about 30-50%. Doubling every item's
+effect measured +0.32 / +0.42: not enough alone. The levers are design calls: bigger item effects, or less card variety against a squad
+(fewer mods a card, mods every class can answer), or accepting empty near a third.
 
 ## Balance-pass context
 

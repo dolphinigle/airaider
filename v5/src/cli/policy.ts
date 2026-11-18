@@ -19,7 +19,7 @@
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, itemTargets, unitOf, type UseTarget } from '../engine/index';
-import { MEDIUM_NODE, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
+import { MEDIUM_NODE, answers, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread } from '../engine/base/tree';
@@ -47,8 +47,8 @@ export const HABITS = {
   // against 0: `npm run -s cli -- bench --seeds 6 --weeks 60 --set HABITS.overManpower=1`, or the experiment's compare.ts.
   overManpower: 0,
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
-  injuryCost: 0.5,        // a merc downed costs this × the easy quest's budget in the quest's value
-  deathCost: 0,           // B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
+  injuryCost: 0.4,        // a merc downed costs this × the easy quest's budget in the quest's value (E-0371: 0.5 -> 0.4 with easy's pay 2.5 -> 3.2, the same gold a down)
+  deathCost: 8,           // E-0371: 0 -> 8 (packed hard quests killed 1.9 mercs per 100 weeks on held-out seeds and 7 in seed 3 x 240, 1 of 3 starters left; a grown merc is worth far more than 8 easy quests, D-0468); B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
   maxInjuriesToGo: 1,     // a merc with more injuries than this stays home
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
@@ -86,6 +86,7 @@ export const HABITS = {
   itemYieldWant: 62,      // D-0993: a yield (or recipe) of a battle item's good
   itemMinGain: 0.03,      // D-0993: an item is packed when it raises the quest's odds this much ...
   itemCostShare: 0.5,     // ... and the odds it adds, times the pay, cover this share of the goods' value it takes (goods often sit idle)
+  itemPacks: 2,           // E-0371: the packs' worth of each carried item's goods kept in stock, bought at the Market when short
   nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (a fourth, richest card)
   squad3Want: 84,         // D-0940: the War Room's Squads of three upgrade, once three fighters are fit to go (a third seat on every card: more pay)
   nightmareLastWin: 0.4,  // E-0355 (D-0828: one try): in the nightmare's last week on the board the squad goes at these odds (it is lost unsent anyway); before it, at minWin like any card
@@ -668,7 +669,7 @@ function prestigeKeepers(s: GameState): Set<string> {
   return out;
 }
 
-export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number } | null {
+export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number; alts?: string[][] } | null {
   const home = HABITS.keepPrestigeWorker ? prestigeKeepers(s) : new Set<string>(), all = fitFighters(s, risky);
   const kept = all.filter(m => !home.has(m.id)), fills = pickSquad(s, q.size, risky).filter(id => !home.has(id));
   // the kept-home workers stay home unless the squad cannot be filled without them
@@ -709,11 +710,13 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     quick.push(orders.map(o => o.map(m => m.id)).map(squad => value(squad, quickQuest(s, q, squad))).sort((a, b) => b.v - a.v)[0]!);
   }
   let best: Pick | null = null;
-  for (const p of quick.sort((a, b) => b.v - a.v).slice(0, HABITS.squadFinalists)) {
+  const finalists = quick.sort((a, b) => b.v - a.v).slice(0, HABITS.squadFinalists);
+  for (const p of finalists) {
     const e = value(p.squad, estimateQuest(s, q, p.squad, HABITS.finalistRuns));
     if (!best || e.v > best.v + 1e-9) best = e;
   }
-  return best;
+  // E-0371: the other finalists, so the pack can pick the squad too (a squad that carries the card's answers can beat the best empty one)
+  return best && { ...best, alts: finalists.map(p => p.squad).filter(x => x.join() !== best!.squad.join()) };
 }
 
 type Chosen = { quest: string; squad: string[]; win: number; items: Record<string, string> };
@@ -742,7 +745,10 @@ export function chooseQuest(s: GameState): Chosen | null {
       const e = bestSquad(s, q, risky);
       if (!e) continue;
       // D-0993: the pack for that squad (the shown odds count it), its goods' value off the quest's worth
-      const pk = packFor(s, q, e.squad), gain = pk.win - pk.empty, win = Math.min(1, e.win + gain);
+      let pk = packFor(s, q, e.squad);
+      // E-0371: a finalist squad whose pack reads better goes instead (its empty odds and home costs are close, by the quick ranking)
+      if (itemSlots(q)) for (const alt of e.alts ?? []) { const p2 = packFor(s, q, alt); if (p2.win > pk.win + HABITS.itemMinGain) { pk = p2; e.squad = alt; e.win = p2.empty; } }
+      const gain = pk.win - pk.empty, win = Math.min(1, e.win + gain);
       const cost = Object.entries(pk.items).reduce((a, [, i]) => a + Object.entries(itemCost(s, q, BATTLE_ITEMS.find(d => d.id === i)!)).reduce((b, [g, n]) => b + n * goodValueOf(g) * P.base.wpToGold, 0), 0);
       if (!risky) seen[q.difficulty] = { win, downs: e.downs, empty: e.win, items: Object.keys(pk.items).length };
       // E-0355 (D-0828): a nightmare in its last week is lost unsent, so it goes at lower odds then (before, the usual line: wait for them)
@@ -1865,7 +1871,7 @@ function arsenalNodeScore(s: GameState, kind: string, n: { id?: string; tier?: n
   const cls = fighterClasses(s), label = (id: string): string => id.slice('special:'.length);
   const wantedUnlock = (l: string): boolean => {
     const ds = BATTLE_ITEMS.filter(d => d.unlock === l);
-    return ds.some(d => (d.who === 'any' || cls.has(d.who)) && (d.tier < 4 || nightmareOpen(s)) && d.goods.every(g => makes(s, g) || (GOODS[g]?.sources ?? []).some(x => s.base.buildings[x.building])));
+    return ds.some(d => (d.who === 'any' || cls.has(d.who)) && (d.tier < 4 || nightmareOpen(s)) && d.goods.every(g => makes(s, g) || !!s.base.buildings.Market || (GOODS[g]?.sources ?? []).some(x => s.base.buildings[x.building]))); // E-0371: the Market stocks an unlocked item's goods
   };
   if (kind === 'special' && n.id) return wantedUnlock(label(n.id)) ? HABITS.itemUnlockWant : 0;
   if (kind === 'tier') {
@@ -1907,28 +1913,67 @@ function itemTries(s: GameState, q: GameState['quest']['board'][number], m: Merc
 }
 
 /**
- * D-0993: the pack a sensible player brings: merc by merc, the item that raises the shown odds most (the ring counts the pack), kept when
- * it adds HABITS.itemMinGain and its odds times the pay cover HABITS.itemCostShare of the goods it takes; an item the stock cannot cover is
- * skipped (canPack). A nightmare's softener goes first (D-0990: it works for the whole squad).
+ * D-0993: the pack a sensible player brings, read on the ring (the shown odds count the pack). E-0371: the whole pack, not merc by
+ * merc: a nightmare's softener first (D-0990: it works for the whole squad), then every other merc's best item with the rest packed
+ * (two passes of swaps, so two answers that only win together are found; a lone item on a card at 2% moves nothing), then each item
+ * kept only while its own share of the odds adds HABITS.itemMinGain and, times the pay, covers HABITS.itemCostShare of its goods'
+ * value. An item the stock cannot cover after the rest of the pack is skipped (canPack).
  */
 export function packFor(s: GameState, q: GameState['quest']['board'][number], squad: string[]): { items: Record<string, string>; win: number; empty: number } {
   const runs = HABITS.finalistRuns, empty = estimateQuest(s, q, squad, runs).win;
   if (!itemSlots(q) || !arsenalOpen(s) || !unlockedItems(s).length) return { items: {}, win: empty, empty };
-  const items: Record<string, string> = {};
-  let win = empty;
   const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
+  const odds = (items: Record<string, string>): number => estimateQuest(s, q, squad, runs, items).win;
+  const items: Record<string, string> = {};
   const soft = q.elite ? ms.find(m => unlockedItems(s).some(d => d.elite === q.elite && canCarry(m, d) && canPack(s, q, m.id, d, items).ok)) : undefined;
-  const order = soft ? [soft, ...ms.filter(m => m !== soft)] : ms;
-  for (const m of order) {
-    let best: { id: string; win: number } | null = null;
-    for (const d of itemTries(s, q, m, squad)) {
-      if (!canPack(s, q, m.id, d, items).ok) continue;
-      const w = estimateQuest(s, q, squad, runs, { ...items, [m.id]: d.id }).win;
-      const gold = Object.entries(itemCost(s, q, d)).reduce((a, [g, n]) => a + n * goodValueOf(g) * P.base.wpToGold, 0);
-      const forced = d.effect === 'soften' && m === soft; // the softener is the nightmare's ask
-      if ((forced || (w - win >= HABITS.itemMinGain && (w - win) * q.budget >= HABITS.itemCostShare * gold)) && (!best || w > best.win)) best = { id: d.id, win: w };
+  if (soft) items[soft.id] = unlockedItems(s).find(d => d.elite === q.elite && canCarry(soft, d))!.id;
+  // the starts a player tries first: the softener alone, every merc an item that answers the card (else a general one), every merc a
+  // general one; the swaps begin from the best of them
+  const fill = (pick: (m: Merc, tries: BattleItemDef[]) => BattleItemDef | undefined): Record<string, string> => {
+    const out = { ...items };
+    for (const m of ms) {
+      if (m === soft) continue;
+      const d = pick(m, itemTries(s, q, m, squad).filter(x => canPack(s, q, m.id, x, out).ok));
+      if (d) out[m.id] = d.id;
     }
-    if (best) { items[m.id] = best.id; win = best.win; }
+    return out;
+  };
+  const general = ['whetstone', 'jack', 'draught', 'bandages'];
+  const starts = [{ ...items },
+    fill((m, ts) => ts.find(x => x.effect !== 'soften' && answers(s, q, x, m.id).length) ?? ts.find(x => general.includes(x.id))),
+    fill((_m, ts) => general.map(g => ts.find(x => x.id === g)).find(Boolean))];
+  let win = -1;
+  for (const st of starts) { const w = Object.keys(st).length ? odds(st) : empty; if (w > win) { win = w; for (const k of Object.keys(items)) delete items[k]; Object.assign(items, st); } }
+  for (let pass = 0; pass < 2; pass++) {
+    let moved = false;
+    for (const m of ms) {
+      if (m === soft) continue;
+      const rest = { ...items }; delete rest[m.id];
+      let best = { id: items[m.id] ?? null as string | null, win };
+      for (const d of [null, ...itemTries(s, q, m, squad)]) {
+        if ((d?.id ?? null) === (items[m.id] ?? null)) continue;
+        if (d && !canPack(s, q, m.id, d, rest).ok) continue;
+        const w = odds(d ? { ...rest, [m.id]: d.id } : rest);
+        if (w > best.win + 1e-9) best = { id: d?.id ?? null, win: w };
+      }
+      if (best.id !== (items[m.id] ?? null)) { moved = true; if (best.id) items[m.id] = best.id; else delete items[m.id]; win = best.win; }
+    }
+    if (!moved) break;
+  }
+  // the pay gate, item by item on its own share: the weakest item goes first while it does not pay its goods
+  for (;;) {
+    let worst: { id: string; win: number; short: number } | null = null;
+    for (const m of ms) {
+      const it = items[m.id];
+      if (!it || m === soft) continue;
+      const rest = { ...items }; delete rest[m.id];
+      const w = odds(rest), gain = win - w;
+      const gold = Object.entries(itemCost(s, q, BATTLE_ITEMS.find(d => d.id === it)!)).reduce((a, [g, n]) => a + n * goodValueOf(g) * P.base.wpToGold, 0);
+      const short = Math.min(gain - HABITS.itemMinGain, gain * q.budget - HABITS.itemCostShare * gold);
+      if (short < 0 && (!worst || short < worst.short)) worst = { id: m.id, win: w, short };
+    }
+    if (!worst) break;
+    delete items[worst.id]; win = worst.win;
   }
   return { items, win, empty };
 }
@@ -2031,7 +2076,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // the no-hands cut it was researched on 1 of 6 seeds by week 120
   else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;
   else if (id === P.inventory.building) v = (s.inv?.stacks ?? []).some(x => x.n > 0) ? HABITS.warehouseWant : HABITS.warehouseIdle; // D-0976: it opens the consumables the ladder paid
-  else if (id === P.items.building) v = mediumOpen(s) ? HABITS.arsenalWant : 0; // D-0978, D-0979: the soft push of the medium card's low odds
+  else if (id === P.items.building) v = s.base.buildings['War Room'] ? HABITS.arsenalWant : 0; // D-0978, D-0979; E-0371: a planner builds it before the medium card it packs for
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
@@ -2093,7 +2138,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || bs.tier < placeTier(b); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
   if (b === P.inventory.building) return warehouseNodeScore(s, kind, n, cost); // D-0968
   if (b === P.items.building) return arsenalNodeScore(s, kind, n); // D-0978
-  if (n.id === MEDIUM_NODE) return HABITS.mediumWant; // D-0991: the board's medium card
+  if (n.id === MEDIUM_NODE) return unlockedItems(s).length ? HABITS.mediumWant : 20; // D-0991: the board's medium card; E-0371: once an item can be packed (sent empty it is mostly lost, and it takes an easy card's place)
   // D-0991: Hard quests sits at the War Room's tier 2: the step there is the way to it once Medium quests stands
   if (b === 'War Room' && kind === 'tier' && n.id === 't2' && (bs.nodes[MEDIUM_NODE] ?? 0) > 0 && !bs.nodes[HARD_NODE]) return HABITS.hardWant - 10;
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
@@ -2568,6 +2613,21 @@ function materialTicketAct(s: GameState): Act | null {
   const w = s.quest.market.find(x => !x.sold && !x.premium && x.ticket?.kind === 'material');
   return w && s.gold - w.price >= 2 * goldReserve(s) ? listed(s, { screen: 'market' }, { t: 'buyWare', ware: w.id }) : null;
 }
+/**
+ * E-0371: the goods a player keeps for battle items: for each item a roster fighter can carry (a softener only for a nightmare on the
+ * board), twice its upkeep on the board's dearest medium or harder card (HABITS.itemPacks packs' worth).
+ */
+function itemGoodsNeed(s: GameState): Map<string, number> {
+  const out = new Map<string, number>(), qs = s.quest.board.filter(q => itemSlots(q));
+  if (!qs.length || !arsenalOpen(s)) return out;
+  const fighters = fitFighters(s, true);
+  for (const d of unlockedItems(s)) {
+    if (!fighters.some(m => canCarry(m, d))) continue;
+    if (d.effect === 'soften' && !qs.some(q => q.elite === d.elite)) continue;
+    for (const q of qs) for (const [g, n] of Object.entries(itemCost(s, q, d))) out.set(g, Math.max(out.get(g) ?? 0, HABITS.itemPacks * n));
+  }
+  return out;
+}
 function marketAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'buyWare');
   if (!cs.length) return null;
@@ -2576,9 +2636,12 @@ function marketAct(s: GameState): Act | null {
   const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
   const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, useOf(s, g));
+  const packNeed = itemGoodsNeed(s);
   for (const c of cs) {
     if (c.cmd.t !== 'buyWare') continue;
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
+    // E-0371 (the artifact: "gold can still pack a quest"): the goods of the items this board's packs would take, up to two packs' worth
+    if (w.good && (s.stock[w.good] ?? 0) < (packNeed.get(w.good) ?? 0) && s.gold - price >= goldReserve(s)) return { at, cmd: c.cmd }; // ahead of the goal's saving: a pack turns a lost card into a won one
     if (w.good && lacks.has(w.good) && s.gold - price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
     // this bought ~110 g of goods a week while Tier 4 steps waited on gold); D-0458 (D-0456 item 1): a good only a ration whose

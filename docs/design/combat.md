@@ -118,17 +118,17 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 
 ## Battle mods (the quest's traits)
 
-Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). Each scales its quest's foe HP and damage by a measured factor (Swarm 1.18, Single target 0.95, Regenerating 0.9, the rest 1; E-0039 round 7).
+Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). Each scales its quest's foe HP and damage by a measured factor (D-0998, E-0371's even-threat fit on the break-even budget: Swarm 1.5, Single target 0.86, Evasive 0.96, Thorns 1.09, Regenerating 0.745; was Swarm 1.18, Single target 0.95, Regenerating 0.9, the rest 1, E-0039 round 7). The mechanics are harsh so the answer matters (an unanswered mod costs a squad about a third of its break-even budget on a hard card) and the threat factor gives it back to the foes' size.
 
 | Battle mod | The foes | Wants (D-0556 item 7) |
 |---|---|---|
 | Swarm | 5 foes, the fight's strength split five ways | Magic (hits every foe) |
 | Single target | 1 foe holding the whole strength | Melee and Ranged |
-| Evasive | the next hit on each foe deals 75% less, renewed every 4 s | Ranged (never dodged); slow hits suffer |
-| Thorns | each touching hit hurts its attacker 40% of the foe's hit | hurts Melee and no-skill mercs |
-| Regenerating | foes heal 4.5% of max HP a second (D-0575, was 3%) | focused hits; Withering Blast and Wounding stop it |
+| Evasive | the next hit on each foe deals 90% less, renewed every 2.5 s (D-0998; was 75% every 4 s) | Ranged (never dodged); slow hits suffer; Coating: Paralysis |
+| Thorns | each touching hit hurts its attacker 100% of the foe's hit (D-0998; was 40%) | hurts Melee and no-skill mercs; Coating: Barbs |
+| Regenerating | foes heal 9% of max HP a second (D-0998; was 4.5%, D-0575) | focused hits; Withering Blast, Wounding and Coating: Venom stop it |
 | Boss | one bigger foe in the quest's last fight | none needed; Slayer helps |
-| Weak / Resistant / Immune to X | from the family (below) | deal X / avoid X |
+| Weak / Resistant / Immune to X | from the family (below): x1.5 / x0.7 / x0.35 (D-0998; resist and immune were x0.5 / x0) | deal X / avoid X |
 
 - **Matchup chips** (D-0561 item 9): one pure engine function (`matchups`) reads the fields the fight reads (class rule, move, mods, damage type) and says good or bad with a reason for a merc on a quest; both UIs show them in the squad picker, and the quest card says which classes each trait wants (`traitWants`). A chip exists only where a fight rule does; a hard quest gives Spirit's healing moves a "long quest" chip.
 - **Most fights have 2–4 foes;** Swarm makes 5, Single target 1 (D-0295, D-0310).
@@ -188,9 +188,9 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 - **Cooldown and hit:** the hit uses the move's data cooldown; Quick, Heavy and Tall change only the actual cooldown (Heavy's +65% goes on the hit). Mod bonuses add (Potent, conversion, Heavy, Charging, Slow Start, Focused, Slayer), then crit and the type multiply; Furious Strike's growth and the place passive (D-0583) multiply the hit before them; Spirit's help is a share of the hit before mods and crit. Claude's reading (build).
 - **Tough and Guarded** multiply into the damage a merc takes, from a foe's hit and from Thorns. A ward soaks a foe's hit after them, never Thorns. Claude's reading (build).
 - **Counter Strike** answers each foe hit it takes and does not dodge (a dodged hit is no strike back); the counter has no crit and no help, and it touches (Thorns). Claude's reading (build).
-- **Evasive in play:** every foe starts shielded, the shields renew on a fight-wide 4 s clock; a sure hit leaves the shield up; the Cleaving mod's splash never meets it. Claude's reading (build).
-- **Thorns:** each touching hit (a Melee swing, its cleave, a counter, a no-skill hit) deals its attacker 40% of the struck foe's hit, grown by the clock, cut by Tough and Guarded; Warded takes none (E-0207: 0.1 with one attack a merc made Thorns nothing). Claude's reading (build).
-- **Regenerating:** foes heal 4.5% max HP a second unless under a no-heal (Withering Blast 6 s, Wounding 3 s). Claude's reading.
+- **Evasive in play:** every foe starts shielded, the shields renew on a fight-wide 2.5 s clock (D-0998); a sure hit leaves the shield up; the Cleaving mod's splash never meets it. Claude's reading (build).
+- **Thorns:** each touching hit (a Melee swing, its cleave, a counter, a no-skill hit) deals its attacker 100% of the struck foe's hit (D-0998; was 40%), grown by the clock, cut by Tough and Guarded; Warded takes none (E-0207: 0.1 with one attack a merc made Thorns nothing). Claude's reading (build).
+- **Regenerating:** foes heal 9% max HP a second (D-0998) unless under a no-heal (Withering Blast 6 s, Wounding 3 s). Claude's reading.
 - **D-0575's pace (fights at two thirds):** both sides hit 1.5× as hard against the other side's HP (the foe scales); every number counted in seconds of a fight keeps its place (the opening, the clock's start and rate, Regenerating's rate, Charging's and Slow Start's opening) and Spirit's help × 1.5; the foes' hits then came back to 2.9 (from 3.0) on the quick bench (the foes' hits grew against merc HP); D-0582 set them to 3.0 again. Kept: cooldowns, timers, pushes, rallies and Evasive's 4 s renewal (they count against cooldowns, which stay), the no-heal times (they bridge the gap between a merc's hits: Withering Blast's 6 s at 4 s took Magic on Regenerating from 24% to 16% won, E-0207), Thorns (a share of a foe hit, so it grew with the hits) and the 240 s hard stop (a safety). Claude's reading (build), E-0207 "D-0575 pace".
 - **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family; the boss stands in for one foe in the quest's last fight, at a place in the line hashed from its quest. Claude's reading (build).
 - **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.

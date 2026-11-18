@@ -150,7 +150,7 @@ describe('params follow docs/design/balance.md', () => {
     expect(P.roster.xpToNext.reduce((a, b) => a + b, 0)).toBe(7251); // D-0711: x 1.15 from Lv 2 (was 6,308)
   });
   it('quest budgets per goer at 1★ match the table', () => {
-    expect(questBudget(1, 'easy', 1, 1)).toBe(25);
+    expect(questBudget(1, 'easy', 1, 1)).toBe(32); // E-0371: easy 3.2 (25 at 2.5)
     expect(questBudget(1, 'medium', 9, 1)).toBe(243); // E-0370: medium 5 (219 at 4.5); BT-003 (E-0101): medium 4.5 (213 at 4); E-0368: budgetPerLevel 0.035 (239 at 0.05)
     expect(questBudget(1, 'hard', 20, 1)).toBe(Math.round(737 * 9.3 / 7.5)); // E-0370: hard 9.3 (737 at 7.5); E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5; E-0368: 0.035 a level (863 at 0.05)
   });
