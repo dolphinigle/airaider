@@ -169,6 +169,8 @@ The bench's auto-player (`HABITS` in `v5/src/cli/policy.ts`) stands for a player
         - **Captives, relics and drops are valued in gold, and gold in WP,** so a drop's value is deducted from the reward of the quest that drops it.
         - **Research is progress** (a one-time cost).
         - **The WP to gold rate is a key tunable.** The designer, verbatim: "a key tunable is that you must decide what is the conversion rate from WP -> gold. 10? 100?" The balancer decides it; every gold number is a WP number times it.
+      - **Balancing goods' WP value** (the designer teaching, 2026-11-18). A good is worth the WP of its inputs plus the work that makes it; recipe inputs ride inside the good, never counted again.
+        - **Every recipe is equally effective; no "cheapest recipe".** The designer, verbatim: "cheapest recipe notion shouldnt exist. all recipes should be equally effective. if the ingredients are cheaper, then it should "produce less"." A good has one WP value whatever recipe makes it; a recipe with cheaper ingredients yields fewer units for the same work, so every recipe turns the same work into the same WP. (Supersedes the "cheapest source" reading of D-0800.)
 
    4. **The balancer sets the targets itself.** The designer, verbatim:
       > "no proposing target to me isnt the way to balance. instead, its what you should do. Ok here are key things that we want to setup as initial targets. Things like market price, supply request gold, quest gold, are LATER, they should be derived by how valuable gold is. same with wages. you are still missing the concept."
