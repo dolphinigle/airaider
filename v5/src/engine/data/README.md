@@ -42,3 +42,7 @@ Tiers are 1–4 everywhere (tier 5 is after v5). Goods are named by their lowerc
   - `costText`: the page's cost; `cost`: parsed `{gold, prestige, goods: {good: n}}`, or `null` when there is none (Build) or it is a placeholder (`"goods + gold"`).
   - Prestige (D-0307): every node past Build uses Prestige. `prestigeBase` set: it uses that much Prestige (tier 6, slot 2, other 3; +1 per copy already bought for a slot) and `cost` is its materials and gold. `prestigeBase` null with `prestige: true`: the Prestige is in `cost.prestige` (Dormitory nodes), rising by `step` per copy.
   - `owned`: the mock's starting state; `count`: copies the mock starts with (slots). `max`: copies allowed (1 for a plain node; `null` = unlimited). `step`: price rise per copy. `note`: the page's note.
+
+## balance.json ← tools/balance (generated)
+
+Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/balance/derive.mjs`; docs/design/balance-numbers.md "Goods"). **Never edit by hand**: move a tunable in `tools/balance/tunables.mjs` and re-run. `goods[name]`: `value` (WP a unit), `size` (the unit against the standard one) and `sources[]`, one per recipe: `{building, recipe, inputs: {good: units a unit made}, work}` (WP of work a unit). `base/tree.ts` reads it (`goodValue`, `unitWork`, `inputUnits`).

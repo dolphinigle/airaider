@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031]
+decisions: [D-1031, D-1032, D-1042]
 commit:
 ---
 
@@ -53,6 +53,33 @@ All tables are in docs/design/balance-numbers.md "Derived numbers" (`node tools/
 `node tools/balance-table.mjs --check` lists no indicator. Left open (rules, not numbers): the star cap holds a Job skill under the merc's level for low-star workers; four no-upkeep Entertainment rooms give Morale with no WP; a Prestige building's unique bonus sits outside the table.
 
 **The apply script** was only dry-run (`node tools/balance-apply.mjs --dry-run`), on this tree and on both builders' worktrees: on this tree 50 keys change and 6 are new; on each builder's tree its own keys are found and written, the other builder's are reported missing. On builder B's tree (a tier-1 step, the toggle steps, six toggles) the purchases are 74 / 136 / 162 / 127 and the game runs about 435 weeks (358 on main's tree).
+
+### Step 1 write (the balancer, 2026-11-19): the numbers are in the game
+
+**Rulings carried** (D-1032): goods unlocks are one-time purchases and are counted; game length is not a target; the soft cap stays 20 and Lv 21 is a grind (twice Lv 20's weeks). The goods ledger changed under the pass (D-1042, D-1043: toggles one a tier and of their own tier, parchment and clay tier 2, steel tools and tea tier 4); each change was ported (`npm run port-data`) and re-derived.
+
+**Engine reads built** (each replaces a formula, which is deleted):
+- `data/balance.json` (generated): a good's value, a recipe's work, each input's units (`base/tree.ts` goodValue, unitWork, inputUnits; the tier frame and chain premium are gone).
+- Morale and Terror: an item draws its spending level's WP from its own tier up and gives 10 points a WP (`itemWp`, `itemPoints`); a ration is a token draw; staff service is split over the units served.
+- One Prestige price a tier (`prestige.purchase`) for research (by build tier), tier steps, upgrades and capped slots; no ramps.
+- An unlimited slot's copies open a tier each; no copy growth.
+
+`node tools/balance-apply.mjs --prune` wrote 65 keys and deleted the old ones. Purchases in the tree: 74 / 175 / 193 / 166 (608). Derived, not a target: Lv 20 about week 477, Lv 21 about week 609.
+
+**Found by playing the text UI, and fixed in the math** (balance-numbers.md "Tunables moved in pass 1"):
+1. Nobody left Lv 1: rations (0.2 WP a need) sat on top of the Lv 1 row's 1 WP. A ration is now a token draw (0.025).
+2. The linen ran out in week 3 and the unmet penalty held workers under Lv 2: the opening rations now last Lv 1 and Lv 2's weeks.
+3. Workers took 8 weeks over Lv 1 (XP was paced on the company's average with quest XP in it): XP to next is weeks × a home worker's XP.
+4. Prestige was the wall: 4 purchases and 14 Prestige for 15 weeks. A tier's Prestige price is now what its tightest level can hold (T1 3 → 2).
+5. The opening stock carries the Lv 1 Morale bridge (13.8 vegetables): the first item for the company over Lv 1's weeks, less what its producers make.
+
+**The text-UI games** (seeds 7 and 3, the auto-player's single game, 14 to 16 weeks each, scratch saves):
+- Weeks 1 to 5 now run as the table says: six or seven purchases by week 3 (two a week), rung 0 in week 1, medium quests from week 3 (27 gold at Lv 1 against the table's 27), Morale 10 to 35 with the Mess Hall and the Tavern up, the quester Lv 2 in week 3 and Lv 3 by week 5.
+- **The auto-player still stalls from week 5 or 6.** It keeps one Farmer (the Lv 1 row has both producers on the first item's good), so the vegetables run out the week before the workers' XP is full; it builds the Tavern with no water coming in; on seed 7 it sent its Scribe on the quest, Prestige fell to 0 and every building dimmed; a merc leaves in the first winter. These are habits tuned to the old economy (a tier-1 item drew 0.025 WP; it now draws 1.2), not numbers: section 2 of balance.md.
+- **A hand-driven game on the final numbers** (seed 7: the auto-player's first two weeks, then the same Jobs kept, the founder sent on the first quest each week): the quester is Lv 2 in week 3 and Lv 3 in week 6; the first worker reaches Lv 2 in week 6, the others stand at full XP with Morale 5 to 10 against the 10 Lv 2 asks (a merc with a gloomy trait needs a second item). Vegetables run out in week 6 with one Farmer. So progress is made by hand, tightly.
+- Prestige prices are on the ×10 scale (T1 2, research and upgrades alike); the first rung asks 12.
+
+**Checks:** typecheck clean. Suite: 953 passed, 66 skipped, golden regenerated. The 66 skipped tests pin the old numbers, the old opening or the old toggles (`it.skip`, to be rewritten or deleted after the playtest); none was deleted.
 
 ## Verdict
 
