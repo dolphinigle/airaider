@@ -544,9 +544,9 @@ const STATUS = {settled: ["Ruled", "ok"], draft: ["Claude's draft", "draft"], pa
 const allB = BUILDINGS.flatMap(g => g[2]);
 const bpane = document.getElementById("tab-buildings");
 const count = s => allB.filter(b => b[1] === s).length;
-const bviol = [];
+const bviol = [], blow = [];
 bpane.append(el("div", "stats", `<span><b>${allB.length}</b> buildings</span>` + Object.entries(STATUS).map(([s, [l]]) => `<span><b>${count(s)}</b> ${l.toLowerCase()}</span>`).join("")));
-bpane.append(el("p", "gnote", "Each building is a card (D-0303). <b>Build</b> unlocks its Job (the first slot comes with the building; every further slot is an upgrade, up to the max; unlimited Jobs can buy slots from the start) and its base output. <b>Every other unlock is its own upgrade</b>, at the tier it opens: yields and recipes, toggles (consume a good weekly for more output; none at tier 1; a tier-N toggle uses goods of tier N or lower) and special effects. Each building also has one effectiveness-only upgrade per tier, not listed (the balancer sets amounts and costs). <b>Relics:</b> one slot per building, opened for all by one upgrade at tier 2; one per merc room and captive cell; Type and qualities are wants. <b>Theme</b> sets the Job's title, flavor, wanted traits and relic Style. Tier 5 is after v5. Click a good to trace it in the Goods tab."));
+bpane.append(el("p", "gnote", "Each building is a card (D-0303). <b>Build</b> unlocks its Job (the first slot comes with the building; every further slot is an upgrade, up to the max; unlimited Jobs can buy slots from the start) and its base output. <b>Every other unlock is its own upgrade</b>, at the tier it opens: yields and recipes, toggles (consume a good weekly for more output; none at tier 1; one a tier from tier 2; a tier-N toggle draws a good of tier N, D-1043) and special effects. Each building also has one effectiveness-only upgrade per tier, not listed (the balancer sets amounts and costs). <b>Relics:</b> one slot per building, opened for all by one upgrade at tier 2; one per merc room and captive cell; Type and qualities are wants. <b>Theme</b> sets the Job's title, flavor, wanted traits and relic Style. Tier 5 is after v5. Click a good to trace it in the Goods tab."));
 const goodChip = g => { if (!goods.has(g)) missing.add(g); return chip(g); };
 BUILDINGS.forEach(([group, gnote, list]) => {
   const s = el("section"); s.style.cssText = "display:grid;gap:10px"; s.append(el("h2", "", esc(group)), el("p", "gnote", esc(gnote)));
@@ -561,7 +561,7 @@ BUILDINGS.forEach(([group, gnote, list]) => {
       const r = el("div", "trow"); r.append(el("span", "tn", "T" + t)); const cs = el("div", "chips");
       here.forEach(u => {
         if (u[0] === "y") cs.append(goodChip(u[1]));
-        else if (u[0] === "t") { cs.append(el("span", "tag", "⟳ " + esc(u[1]))); u[3].forEach(g => { cs.append(goodChip(g)); if (goods.has(g)) { const gt = GOOD_TIER[g]; if (gt != null && gt > t) bviol.push(`${name} T${t} ${u[1]}: ${g} is T${gt}`); } }); }
+        else if (u[0] === "t") { cs.append(el("span", "tag", "⟳ " + esc(u[1]))); u[3].forEach(g => { cs.append(goodChip(g)); if (goods.has(g)) { const gt = GOOD_TIER[g]; if (gt != null && gt > t) bviol.push(`${name} T${t} ${u[1]}: ${g} is T${gt}`); if (gt != null && gt < t && !["Morale", "Captives"].includes(group)) blow.push(`${name} T${t} ${u[1]} (${g}, T${gt})`); } }); }
         else cs.append(el("span", "tag", esc(u[1])));
       });
       r.append(cs); c.append(r);
@@ -573,7 +573,8 @@ BUILDINGS.forEach(([group, gnote, list]) => {
   s.append(grid); bpane.append(s);
 });
 const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
-[{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: every toggle consumes goods of its own tier or lower."},
+[{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: no toggle consumes a good of a later tier."},
+ {ok: !blow.length, text: blow.length ? "A toggle draws a good below its own tier (D-1043 wants its own tier; the tier-1 goods on tier-2 toggles are left for now, since toggles start at tier 2): " + blow.join("; ") + "." : "Every toggle draws a good of its own tier (D-1043)."},
  {ok: !allB.some(b => b[1] === "partial" || b[1] === "todo"), text: "To design as cards: " + (allB.filter(b => b[1] === "partial" || b[1] === "todo").map(b => b[0]).join(", ") || "none") + "."},
  {text: "Claude's drafts awaiting the designer's review: " + (allB.filter(b => b[1] === "draft").map(b => b[0]).join(", ") || "none") + "."},
  {ok: true, text: "Tier 5 (postgame) waits until after v5 for every building and need (designer)."}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
