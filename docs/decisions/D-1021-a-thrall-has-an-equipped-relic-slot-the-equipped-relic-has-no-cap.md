@@ -1,12 +1,12 @@
 ---
 id: D-1021
 title: A thrall has an equipped relic slot, like a merc's; the equipped relic's bonuses have no cap
-status: accepted
+status: superseded
 date: 2026-11-18
 decided-by: designer
 supersedes: []
 amends: [D-0427, D-0428, D-0431, D-0457]
-superseded-by:
+superseded-by: D-1022
 evidence: []
 sources: []
 ---

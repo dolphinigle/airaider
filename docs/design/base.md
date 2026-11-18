@@ -95,7 +95,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 ### Relic slots
 
-- **Exactly one relic slot per building,** Prestige included; housing has its slots instead: a merc has a room relic slot (Morale) and one equipped relic slot, and each thrall's cell has one, and each thrall one equipped slot like a merc's (D-0427, D-0428, D-1021). The equipped slot opens for every merc with the Prestige ladder's first relic prize (D-0799; [forge.md](forge.md)). Each slot is gated to a Type; Style and qualities are wants that raise its bonus (D-0300, D-0303, D-0427).
+- **Exactly one relic slot per building,** Prestige included; housing has its slots instead: a merc's room has one relic slot and each thrall's cell has one, giving Morale (Terror) and the skill and attribute bonus folded together; no equipped slot (D-0427, D-0428, D-1022; [forge.md](forge.md)). Each slot is gated to a Type; Style and qualities are wants that raise its bonus (D-0300, D-0303, D-0427).
 - **One upgrade, bought at tier 2, opens the slot in every building;** the room-relic and cell-relic upgrades open the room and cell slots (D-0300).
 - **Relics are trinkets:** a small building mod, never what makes a building run. Placed by hand (D-0300, D-0302). Relic rules: [mercs.md](mercs.md).
 
@@ -270,7 +270,7 @@ None.
 12. Making a unit consumes its recipe's inputs; a good whose inputs are missing is not made (D-0300, D-0302).
 13. A raw gatherable's yield upgrade costs some of that good; workshop recipes and starting goods do not (D-0305, D-0308).
 14. A toggle consumes only goods of its tier or lower, exists only from tier 2, and does not run in a week the stock can't cover it (D-0300, D-0308).
-15. Every building outside housing has exactly one relic slot, opened for all buildings by one upgrade; every room has a room relic slot, every cell has one, opened by its housing upgrade, and every merc has one equipped relic slot (D-0300, D-0427).
+15. Every building outside housing has exactly one relic slot, opened for all buildings by one upgrade; every room has a room relic slot, every cell has one, opened by its housing upgrade; no equipped slot (D-0300, D-0427, D-1022).
 16. A relic fits a relic slot only if its Type is one the slot asks for (D-0427).
 17. A building theme changes only the Job's title, flavor, wanted traits and the relic Style wanted; skill, slot count and output are unchanged (D-0303, D-0308).
 18. The Market sells a small stock without a Trader and its full stall with one, and selling works without one (D-0300, D-0329); its Trader place opens at tier 2 (D-0780).
