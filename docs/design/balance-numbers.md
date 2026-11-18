@@ -64,7 +64,7 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | Toggles ("switched-on goods") | +25% each running (`base.toggleMod`) | the building | none at T1; T2+ (about one a tier) | about 3: +75% | its good drawn weekly (2× the good's value) |
 | Building relic | +3% a slot-score point (`base.relicModPerPoint`); to change (designer: "15% cap for relic is kidan low.", "i think it should scale not linearly with the stars"): Claude's set for pass 1, +1% × score², so 3 points +9%, 5 +25%, 7 +49% | the building | one T2 upgrade opens every slot | +15% today (`base.relicModCap`); pass 1: about +60% | the relic |
 | Gold levels | +5% a level (`base.goldBranch.pct`) | the building | from Build | none (Prestige buildings 5 a step) | gold, ×1.5 a level |
-| Boosts | +5% a copy (`base.boost.pct`) | one good's tiles at one building | with the Library's research | none | Prestige held ×1.25 + gold ×1.5 a copy |
+| ~~Boosts~~ | being removed (designer: "i think we want to remove boosts?"; D-1018): gold levels do the same job for the whole building | — | — | — | — |
 | Forge upgrades | +25% each (`forge.upgradeMod`) | the Forge only | one a tier | 4 | bought for good |
 | Worker traits | Diligent +10%, Lazy −10%, a wanted trait +10% | that worker's work | recruits | per worker | none |
 | Warehouse | +10% a step, Guild Vaults +10% a level (8) | divides decay, not output | its build | — | Prestige + gold |
@@ -76,16 +76,16 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 
 **The target split over the sources** (Claude's first set, a typical production building; each row sums to the key table's target):
 
-| Lv | Target | Tier steps | Toggles | Relic | Gold levels | Boosts | Traits |
-|---|---|---|---|---|---|---|---|
-| 1 | 0% | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2 | 0% | 0 | 0 | 0 | 0 | 0 | 0 |
-| 6 | 20% | 0 | 0 | 0 | 10 | 5 | 5 |
-| 11 | 50% | 5 | 25 | 5 | 10 | 5 | 0 |
-| 16 | 100% | 10 | 50 | 20 | 10 | 5 | 5 |
-| 21 | 225% | 15 | 75 | 45 | 35 | 45 | 10 |
+| Lv | Target | Tier steps | Toggles | Relic | Gold levels | Traits |
+|---|---|---|---|---|---|---|
+| 1 | 0% | 0 | 0 | 0 | 0 | 0 |
+| 2 | 0% | 0 | 0 | 0 | 0 | 0 |
+| 6 | 20% | 0 | 0 | 0 | 15 | 5 |
+| 11 | 50% | 5 | 25 | 5 | 15 | 0 |
+| 16 | 100% | 10 | 50 | 20 | 15 | 5 |
+| 21 | 225% | 15 | 75 | 45 | 80 | 10 |
 
-What it shows: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from the gold sinks (gold levels, boosts) and traits; at Lv 21 the capped sources give 135% with the steeper relic, so 90% must come from the endless gold sinks (110% with the old +15% cap). Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
+What it shows: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from gold levels and traits; at Lv 21 the capped sources give 135% with the steeper relic, so 80% must come from gold levels, the one endless gold sink (16 levels at +5%). Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
