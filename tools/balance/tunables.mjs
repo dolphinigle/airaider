@@ -1,0 +1,93 @@
+// The balance's TUNABLES: the head of the derivation (docs/design/balance.md section 3 step 3, balance-numbers.md "Which numbers are
+// tunable"). Tune a number HERE, never a derived one; `node tools/balance-table.mjs` re-derives everything and lists the indicators.
+// Each line says who set it. "moved" notes are the paper tuning of balance pass 1 (E-0376).
+
+export const T = {
+  // ---- the production table (designer's walkthrough, 2026-11-18)
+  INCREMENT: 1.0,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
+  EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250)
+  // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
+  STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.4 },        // tier steps, +10% each T1-T4
+  TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET (one at 25, two at 35, three at 45; D-1023, D-1024)
+  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.2, 21: 0.45 },       // relics, building + room
+  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.3 },                     // gold levels, T4 only, three at +10%
+  TOGGLE_NET: [0.25, 0.35, 0.45],                            // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net
+  TOGGLE_SHOWN: 2,
+  GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
+  TIER_START: [1, 7, 12, 17], TIER_PEAK: [6, 11, 16, 21], TIER_MID: [3, 9, 14, 19], // fixed: a threshold row is its tier's PEAK; prices are pinned at the middle (designer: "pick elvel 3")
+  MAX_LEVEL: 21,                                             // the T4 peak row is a level a merc reaches (the engine's roster.maxLevel moves 20 -> 21, D-1029)
+
+  // ---- manpower and its split (designer: 26 at Lv 16 = 3 / 12 / 5 / 6, 33 at Lv 21 = 3 / 14 / 7 / 9; the rest Claude's)
+  MANPOWER: { 1: 3, 2: 5, 6: 11, 11: 18, 16: 26, 21: 33 },
+  SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
+  MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
+  // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
+  // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
+  // places, so the share is now DERIVED from them (below) and the Lv 11 staff move to 4 for a smooth 2 / 4 / 6 / 9.
+  PRESTIGE_STAFF: { 1: 0, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // 9 places (D-1017)
+  PRESTIGE_BUILDINGS: 8,
+  // MORALE_SHARE was a tunable (100 / 75 / 80 / 70 / 65 / 60%): deleted, pass 1. Prestige WP = what its staff and toggles make; Morale
+  // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
+
+  // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
+  MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
+  MORALE_OPEN: 0.25,                                         // the share at a tier's first level (a check column only; the sizes are pinned at the peak)
+  POINTS_PER_WP: 10,                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
+  RATION_WEEKS: 4,                                           // D-0452's runway: the opening rations last this long with nothing made
+  UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
+  ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
+
+  // ---- goods (designer: 1 wood = 1 WP; "(inputs + work) x (1 + bonus)"; every recipe equally effective)
+  PRODUCTION_BONUS: 0.05,
+  RAW_VALUE: {},                                             // a raw good's base value in WP where it is not 1 (none needed: no indicator asked for one)
+  // The linen rule (designer: a draw far off means the unit is too big; "make a unit smaller: its makers yield more units a WP, recipes
+  // ask more units"): a consumed need good's unit is halved until one merc-week of its own tier's item draws more than DRAW_MIN units.
+  // Durables (bowls, tools) and build materials keep the natural unit: they are worn, not eaten, and build prices stay readable.
+  // moved, pass 1: 0.5 -> 0.1. A tier's kind budget is split over 23 to 58 options, so one item draws about 0.2 WP a merc-week; at 0.5
+  // ("about one a merc-week") a feast became 1/64 of a standard one, its recipe 0.016 honey, and a T4 battle item 490 spirit essence.
+  // At 0.1 the units are 1, 1/2, 1/4 or 1/8, a merc draws 0.1 to 0.2 a week (the company of 15 to 33 a few units) and an item 15 to 60.
+  DRAW_MIN: 0.1,
+  SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
+
+  // ---- quests (designer's one quest table)
+  QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1], odds: 0.8, from: 1 },
+    hard: { mult: 2.25, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 2.5, pack: [1, 3, 4], odds: 0.6, from: 4 } }, // pack: the balanced pack's item tiers; from: the tier it can be packed
+  ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
+  ARSENAL_STEP: 0.1,                                         // the Arsenal's E = 1 + this a tier step (D-0978)
+
+  // ---- time and progress (designer)
+  PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier
+  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's expected surplus
+  PROGRESS_SHARE: 0.25,                                      // a check target only
+  BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)
+  GOODS_SHARE: 1 / 3,                                        // the goods part of a purchase's price (designer's example: "33 gold can be 20 gold + 1 wood"); Claude's
+  UNLIMITED_COUNT: 3,                                        // an unlimited slot is counted this many times in the purchases (one a tier from where it opens)
+  WP_TO_GOLD: 10,
+
+  // ---- the Contracts Office (Claude's)
+  OFFERS: [1, 2, 3, 5], SUPPLY_MULT: 1.5, SUPPLY_SPREAD: 1 / 3, // offers a week by tier; a Supply bundle is the derived size x (1 -/+ the spread)
+
+  // ---- the Market (designer, D-1025)
+  GOODS_MARKUP: [2, 3, 4, 5],
+
+  // ---- the Prestige ladder (designer: an outside bonus, "rewarded every few weeks")
+  RUNG_WEEKS: 3,
+
+  // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
+  RELIC_STAR: { 11: 3, 16: 4, 21: 5 },                       // the expected relic star at a tier's peak
+  ROOM_RELIC_HOLDERS: { 11: 0.25, 16: 0.5, 21: 0.75 },       // the share of workers whose room relic matches their Job skill
+  ROOM_SKILL_PER_STAR: 0.4,                                  // D-1022: +0.4 working level a star
+  UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
+
+  // ---- thralls (pegged to mercs; D-0812)
+  THRALLS_PER_MASTER: 4,
+
+  // ---- minor consumptions the table ignores, kept small in the engine (designer: "wages and decay are also minor can ignore")
+  WAGE_SHARE: 0.1,                                           // wages take about this share of progress at the T2 middle level
+  // ---- XP (the engine's weekly XP numbers stay; XP to next is derived from the weeks a level)
+  WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, QUEST_XP: { easy: 30, medium: 45, hard: 68, nightmare: 100 }, QUEST_XP_PER_LEVEL: 0.1, SKILL_XP_WORK: 10,
+  TRAIN_AT: 9,                                               // a Trainer teaches at the pace of work at this level (the T2 middle, where the Training Ground opens); its Effectiveness makes it faster
+  OLD_WP_PER_LEVEL: 0.35,                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
+  // ---- the opening
+  START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
+};
