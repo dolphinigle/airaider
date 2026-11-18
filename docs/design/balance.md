@@ -49,6 +49,21 @@ Written 2026-11-18 at the end of the walkthrough the designer led, for a FRESH s
 6. **Consumables:** a gold value on each, shown in the item UI in both UIs.
 7. At most one optional bench; the suite under the heavy lock; merge through `airaider-fix`; tell the designer it is ready to playtest on a NEW GAME. Pass 2 after the playtest (only to "alright" and "playable").
 
+**Also settled for the ladder:** the first relic prize is a relic, later ones a Material (D-1027); the first two unit tickets are recruits (D-1028); no gold or goods rungs.
+
+**The key artifacts** (the designer, 2026-11-19: "the keya ritfacts should be listed osomewhere so you knwo what are the key ones", "eg the goods artifact", "among the ones you opened, only inventory and production chains are key"), each with its repo source:
+- **Airaider Production Chains**, the goods ledger (every good, its tier, where it is made, its recipes, who consumes it): claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq, source `docs/production-chains.html`.
+- **Inventory System** (consumables, rarity tiers, drops): claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd, source `docs/design/inventory-system.artifact.html`.
+The repo copy is the source of truth; republish an artifact from it when a ruling changes it (the Artifact tool, same URL).
+
+**Working with the designer** (rules a fresh session may not have in its memory):
+- Record every ruling the designer gives verbatim, in its home (this page, balance-numbers.md, a decision record) and commit it; only the designer accepts design decisions.
+- While the designer teaches, record each line, answer in a line or two, and wait; no tables or code facts unasked.
+- Before starting a balancer or a pass, list every number that has no written method and bring each to the designer as an open design question; never park one as "tunable, still to set".
+- Never ask what the table computes; set derived numbers yourself.
+- The auto-player is a sensible human: fix a dumb habit, never bend numbers around it (section 2).
+- Prototype core game only, KISS: one number over a rule, delete over add; no save compatibility.
+
 **How to run it:** an experiment record first (the records skill); a branch and worktree of its own (e.g. `code/balance-1`), never edits in the live checkout; WIP commits early; one heavy process at a time under `flock /tmp/airaider-heavy.lock`, at most `--jobs 2`; builders and balancers on Opus; decisions only the designer accepts (record the designer's words verbatim); the machine rules in `AGENTS.md` (the ports, the GUI port 5199 with the AI blocked, no OpenAI calls, never `pkill -f`, never `v5/saves`).
 
 **Contents**
