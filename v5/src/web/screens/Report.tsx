@@ -31,6 +31,7 @@ import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './results.css';
 import { SkillIcon } from '../SkillIcon';
+import { SkillXpBlock } from './SkillXpBlock';
 
 /** The week's quest, as it ended (the engine's run result). */
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'retreated', wipe: 'wiped out', failed: 'failed' };
@@ -511,6 +512,7 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
       {decayed && <p className="note small" data-testid="report-decay">🕸 {decayed}</p>}
       <Alerts s={s} />
       <XpStrip s={s} />
+      <SkillXpBlock s={s} title="Skill XP this week" did={id => { const x = r.xp?.[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; }} /> {/* D-1020 */}
       <Talk s={s} />
       <WeekStrip s={s} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}

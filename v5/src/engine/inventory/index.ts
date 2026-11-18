@@ -481,7 +481,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
     case 'skillXp': {
       const xp = xpOf(x), k = tg.skill ?? pick(r, held(m!));
       const before = m!.skills[k]!.level;
-      gainSkillXp(m!, k, xp, ev);
+      gainSkillXp(m!, k, xp, ev, 'item');
       const after = m!.skills[k]!.level;
       return `${m!.name}'s ${k} takes ${xp} XP: ${after > before ? `level ${before} → ${after}` : `still ${after}`}`;
     }

@@ -357,7 +357,7 @@ export function resolveContracts(s: GameState, ev: GameEvent[]): string[] {
     if (!m) { o.result = `The loan to ${o.client} fell through: nobody went.`; continue; }
     const before = baseLevel(m, o.skill as SkillName);
     s.gold += o.fee;
-    gainSkillXp(m, o.skill as SkillName, o.xp, ev);
+    gainSkillXp(m, o.skill as SkillName, o.xp, ev, 'loan');
     o.result = `${m.name} worked ${o.skill} for ${o.client}: ${o.fee} gold and ${o.xp} XP${baseLevel(m, o.skill as SkillName) > before ? ` (${o.skill} reaches ${baseLevel(m, o.skill as SkillName)})` : ''}.`;
     take(s, 'loan', o.fee);
     ev.push({ t: 'contract', offer: o.id, kind: 'loan', gold: o.fee, text: o.result });

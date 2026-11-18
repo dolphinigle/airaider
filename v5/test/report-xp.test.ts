@@ -3,7 +3,9 @@
 // (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
 // on a replay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, jobOf, newGame, reportTalk, rungsPaid, skillCap, standingAt, step, weekNotes, xpToNext } from '../src/engine';
+import { P, choices, jobOf, newGame, reportTalk, rungsPaid, skillCap, skillXpGroups, skillXpText, skillXpView, standingAt, step, supportLevel, weekNotes, xpToNext } from '../src/engine';
+import { gainSkillXp, weeklyXp } from '../src/engine/roster';
+import type { SkillName } from '../src/engine/data';
 import { reportPrompt } from '../src/ai/prompts/report';
 import { reportRequest } from '../src/engine/text';
 import { seasonAt } from '../src/engine/calendar';
@@ -12,7 +14,7 @@ import { renderScreen, textChoices } from '../src/cli/screen';
 import { resolveWeek } from '../src/engine/week';
 import { clone } from '../src/engine/util';
 import { makeBuilding } from '../src/engine/base';
-import type { GameState } from '../src/engine/types';
+import type { GameEvent, GameState, Merc } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
 /** The auto-player plays until the base of week `week`, End week not yet pressed. */
@@ -99,8 +101,8 @@ describe('report skill level-ups (D-0543)', () => {
     expect(s.report!.notes!.find(n => n.unit === m.id)?.kind).toBe('skill');
     s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
-    expect(text).toContain(`${m.name}: ${skill} 1 → 2`);
-    expect(text).toContain(`Skill level-ups: ${s.report!.skillUps!.length}`);
+    expect(text).toMatch(new RegExp(`${m.name} \\(worked: [^)]*\\): .*${skill} \\+[\\d.]+ \\(work\\) ▲ Lv 1 → 2`)); // D-1020: the Skill XP block marks it
+    expect(text).toContain(`SKILL XP this week (▲ ${s.report!.skillUps!.length} skill level-up`);
   });
 
   it('a skill Morale holds does not level and is not in the report', () => {
@@ -261,5 +263,66 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(step).toHaveLength(P.ai.bigSpeakers);
     expect(step[0]!.why).toBe(`saw the company climb a step, still ${standingAt(7).name}, ${standingAt(7).height}`);
     expect(rungsPaid(s)).toBe(7);
+  });
+});
+
+// D-1020 (the designer: "the quest finished UI sand end week should VERY CLEARLY show which skills gain XP"): every skill XP gain is
+// an event with its source; the report sums them per unit and skill; a gain that comes to nothing says why, in the player's words
+describe('skill XP by source (D-1020)', () => {
+  const s0 = planAt(3);
+  const ofKind = <T extends GameEvent['t']>(ev: GameEvent[], t: T) => ev.filter((e): e is Extract<GameEvent, { t: T }> => e.t === t);
+
+  it('a quest trains only the fight skill and the check skill, each named with its source', () => {
+    const s = clone(s0), m = s.roster.mercs[0]!, fight = m.battle[0]!.skill as SkillName;
+    const work = (Object.keys(m.skills) as SkillName[]).find(k => k !== fight)!;
+    m.level = 10; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
+    s.quest.run = { squad: [m.id], deaths: [], result: 'win', at: 3, quest: { difficulty: 'easy', level: 1, nodes: [{}, {}, {}] }, skillUse: { [m.id]: [fight, fight, work] } } as unknown as typeof s.quest.run;
+    const ev: GameEvent[] = [];
+    weeklyXp(s, [], true, ev);
+    const mine = ofKind(ev, 'skillXp').filter(e => e.unit === m.id);
+    expect(mine.map(e => [e.skill, e.why])).toEqual([[fight, 'fight'], [fight, 'fight'], [work, 'check']]);
+    expect(mine.every(e => e.gained > 0)).toBe(true);
+  });
+
+  it('the report sums a unit\'s gains per skill, with the sources, and the CLI and the view say it', () => {
+    const s = clone(s0);
+    for (const m of s.roster.mercs) { m.xp = 0; for (const v of Object.values(m.skills)) v!.xp = 0; }
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50;
+    resolveWeek(s, [], []);
+    const rows = s.report!.skillXp!, worked = s.report!.work.filter(w => rows.some(r => r.unit === w.unit));
+    expect(worked.length).toBeGreaterThan(0);
+    for (const r of rows) expect(Object.keys(r.why).every(k => ['work', 'lesson'].includes(k))).toBe(true); // no quest: work and lessons only
+    const g = skillXpGroups(s)[0]!, line = skillXpText(g.rows[0]!);
+    expect(line).toMatch(/^\S.* (\+[\d.]+|no XP) \((work|lesson)\)/);
+    s.phase = 'report'; s.screen = { name: 'report' };
+    const text = renderScreen(s, textChoices(s));
+    expect(text).toContain('✦ SKILL XP this week');
+    expect(text).toContain(`${g.name} (`);
+  });
+
+  it('a gain that comes to nothing says why: a frozen skill, a full bar at the unit\'s level; never "at cap"', () => {
+    const s = clone(s0), [a, b] = s.roster.mercs as [Merc, Merc], k = (Object.keys(a.skills) as SkillName[])[0]!, kb = (Object.keys(b.skills) as SkillName[])[0]!;
+    a.level = 12; a.morale = 0; a.skills[k]!.level = 11; a.skills[k]!.xp = 0;   // above what Morale supports: no XP (D-0390)
+    b.level = 2; b.morale = 99; b.skills[kb]!.level = 2; b.skills[kb]!.xp = P.roster.skillXpToNext[2]! * P.roster.xpBank; // at the unit's level, the bar full
+    const ev: GameEvent[] = [];
+    gainSkillXp(a, k, 10, ev, 'work'); gainSkillXp(b, kb, 10, ev, 'fight');
+    const [ea, eb] = ofKind(ev, 'skillXp');
+    expect(ea).toMatchObject({ gained: 0, why: 'work' });
+    expect(ea!.stop).toMatch(/^Morale supports Lv \d+$/);
+    expect(eb).toMatchObject({ gained: 0, stop: `bar full, waits for ${b.name}'s Lv 3` });
+    const v = skillXpView({ unit: a.id, skill: k, gained: 0, from: 11, level: 11, xp: 0, need: 60, why: { work: 1 }, stop: ea!.stop });
+    expect(skillXpText(v)).toMatch(new RegExp(`^${k} no XP \\(work\\) \\[Morale supports Lv \\d+\\]$`));
+    for (const e of ofKind(ev, 'skillXp')) expect(e.text).not.toMatch(/at cap/);
+  });
+
+  it('past the star cap the gain is slowed, not stopped', () => {
+    const s = clone(s0), m = s.roster.mercs[0]!, k = (Object.keys(m.skills) as SkillName[])[0]!, sk = m.skills[k]!;
+    m.level = 20; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    sk.star = 1; sk.level = 10; sk.xp = 0;
+    const ev: GameEvent[] = [];
+    gainSkillXp(m, k, 10, ev, 'work');
+    const e = ofKind(ev, 'skillXp')[0]!;
+    if (supportLevel(m) > 10) { expect(e.slowed).toBe(true); expect(e.gained).toBeGreaterThan(0); expect(e.gained).toBeLessThan(10); expect(e.stop).toBeUndefined(); }
   });
 });

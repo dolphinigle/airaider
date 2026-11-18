@@ -4,7 +4,7 @@
 // them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
-import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
+import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
@@ -686,3 +686,41 @@ export function goodsCardText(c: GoodsCard): string {
   const parts = [...c.made, ...c.used].map(line);
   return `${c.good} ${n1(c.stock)}: ${parts.join(' ') || (c.short.length ? 'none to draw' : 'nothing made or used')} ${c.netText}${c.short.length ? ` · SHORT: ${c.short.map(l => `${l.short} (${l.who})`).join('; ')}` : ''}`;
 }
+
+// ------------------------------------------------------------ D-1020: the skills each unit trained (quest-finished and end-week screens)
+
+/** D-1020: a skill XP source's icon and words (one, many). */
+export const XP_WHY: Record<SkillXpWhy, { icon: string; one: string; many: string }> = {
+  fight: { icon: '⚔', one: 'fight', many: 'fights' }, check: { icon: '🎲', one: 'check', many: 'checks' }, work: { icon: '🔨', one: 'work', many: 'work' },
+  lesson: { icon: '🎓', one: 'lesson', many: 'lessons' }, loan: { icon: '🤝', one: 'loan', many: 'loans' }, item: { icon: '🧪', one: 'item', many: 'items' }, pit: { icon: '🎯', one: 'Pit lesson', many: 'Pit lessons' },
+};
+/** D-1020: one skill's week as the screens say it: the gain ('+10' or 'no XP'), the sources ('2 fights, check'), the level-up, the bar, the note. */
+export interface SkillXpView {
+  skill: string; gain: string; got: boolean; why: { k: SkillXpWhy; icon: string; text: string }[]; whyText: string;
+  up: { from: number; to: number } | null; xp: number; need: number | null; note: string | null; warn: boolean;
+}
+export interface SkillXpGroup { unit: string; name: string; rows: SkillXpView[] }
+export function skillXpView(r: ReportSkillXp): SkillXpView {
+  const got = r.gained >= 0.05, up = r.level > r.from ? { from: r.from, to: r.level } : null;
+  const why = (Object.keys(r.why) as SkillXpWhy[]).map(k => { const n = r.why[k]!, w = XP_WHY[k]; return { k, icon: w.icon, text: n > 1 ? `${n} ${w.many}` : w.one }; });
+  const note = [r.stop, r.slowed && got ? 'slowed past its ★ cap' : null].filter(Boolean).join('; ') || null; // the gain already says 'no XP'
+  return {
+    skill: r.skill, gain: got ? `+${round1(r.gained)}` : up ? '' : 'no XP', got, why, whyText: why.map(w => w.text).join(', ') || (up ? 'XP it had banked' : ''),
+    up, xp: r.xp, need: r.need, note, warn: !!r.stop,
+  };
+}
+/** D-1020: the report's skill XP grouped by unit (mercs, then thralls, in roster order), `only` those units (the quest's squad). */
+export function skillXpGroups(s: GameState, only?: readonly string[]): SkillXpGroup[] {
+  const rows = s.report?.skillXp ?? [];
+  return [...s.roster.mercs, ...s.roster.thralls].filter(m => !only || only.includes(m.id)).flatMap(m => {
+    const mine = rows.filter(x => x.unit === m.id);
+    return mine.length ? [{ unit: m.id, name: m.name, rows: mine.map(skillXpView) }] : [];
+  });
+}
+/** D-1020: one skill's week in a line: 'Two-Handed +10 (2 fights) ▲ Lv 4 → 5, 12/60'; 'Athletics no XP (fight) [Morale supports Lv 5]'. */
+export function skillXpText(v: SkillXpView): string {
+  const bar = v.need == null ? '' : `, ${Math.round(v.xp)}/${v.need}`;
+  return `${v.skill}${v.gain ? ` ${v.gain}` : ''}${v.whyText ? ` (${v.whyText})` : ''}${v.up ? ` ▲ Lv ${v.up.from} → ${v.up.to}` : ''}${v.got || v.up ? bar : ''}${v.note ? ` [${v.note}]` : ''}`;
+}
+/** D-1020: the rule in one line, for the quest-finished screen. */
+export const QUEST_XP_RULE = 'A quest trains only what it used: each fight, the skill each fighter attacks with; each check, its skill for the one who took it.';

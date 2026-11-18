@@ -2,8 +2,8 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord } from '../../engine/index';
-import { mercLine, unitName, type Render } from './common';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE } from '../../engine/index';
+import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { metLines } from './roster';
 import { chipText } from './fight';
 
@@ -127,9 +127,10 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...checksLine(s),
+      ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad.filter(id => !run.deaths.includes(id))) : []), // D-1020
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
       ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
-      ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${run.skillUse[id]?.length ? ` · used ${[...new Set(run.skillUse[id])].join(', ')}` : ''}${(() => { const m = s.roster.mercs.find(x => x.id === id), n = m && !run.deaths.includes(id) ? levelNote(s, m) : null; return n?.state ? ` · ${n.state === 'ready' ? 'LEVEL UP READY' : n.line.toUpperCase()}` : ''; })()}${rewardComment(s, run, id) ? ` · “${rewardComment(s, run, id)}”` : ''}`),
+      ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${(() => { const m = s.roster.mercs.find(x => x.id === id), n = m && !run.deaths.includes(id) ? levelNote(s, m) : null; return n?.state ? ` · ${n.state === 'ready' ? 'LEVEL UP READY' : n.line.toUpperCase()}` : ''; })()}${rewardComment(s, run, id) ? ` · “${rewardComment(s, run, id)}”` : ''}`),
       ...run.log.map(l => '  · ' + l),
       ...metLines(s),
     ];

@@ -482,7 +482,7 @@ export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[];
 /** Events that make no text toast: the fight's beats, the pull's reveal, the ones drawn as typed toasts below, and the week's
  * bookkeeping the rail and the screens already show. */
 const NO_TEXT = new Set<GameEvent['t']>(['used', 'fightStart', 'act', 'heal', 'clock', 'down', 'fightEnd', 'screen', 'reveal', 'speech', 'bark', 'week', 'find', 'produced', 'consumed',
-  'shortage', 'injury', 'levelUp', 'xp', 'morale', 'wage', 'sell', 'contract', 'questEnd', 'notice']);
+  'shortage', 'injury', 'levelUp', 'xp', 'skillXp', 'morale', 'wage', 'sell', 'contract', 'questEnd', 'notice']); // D-1020: skillXp is the screens' Skill XP block
 const EVENT_ICON: Partial<Record<GameEvent['t'], string>> = {
   built: '🏗️', upgraded: '⬆️', researched: '📚', disabled: '⏸️', enabled: '▶️', prestige: '◆', hire: '🤝', keep: '🤝', pass: '👋', dismiss: '👋',
   death: '☠️', leave: '🚪', enthrall: '⛓️', winOver: '🤝', toPens: '↩️', forge: '⚒️', skillUp: '✦', starUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',

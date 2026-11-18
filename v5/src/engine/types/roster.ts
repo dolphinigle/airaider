@@ -3,7 +3,7 @@
 
 import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicTrait, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { RelicSlotRef, Want } from './base';
-import type { BarkOn } from './core';
+import type { BarkOn, SkillXpWhy } from './core';
 
 /** 1–5 in half steps (D-0298). */
 export type Star = number;
@@ -238,5 +238,9 @@ export type RosterEvent =
   // D-0802: the Forge made a relic as the week resolved (`work` the Forge's work that week, `need` the Material's, `gold` paid, `by` the Forger)
   | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; work: number; need: number; gold: number; aimed: boolean; by: string; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
+  // D-1020: every skill XP gain, and every gain that came to nothing: `gained` the XP the bar took (after the soft star-cap cut),
+  // the skill's level and bar after (`need` null at the top level), `why` the source, `slowed` past the star cap (a soft cut),
+  // `stop` the D-0390 stop in the player's words ("waits for Brenna's Lv 7", "Morale supports Lv 5"); the report sums them
+  | { t: 'skillXp'; unit: string; skill: string; gained: number; level: number; xp: number; need: number | null; why?: SkillXpWhy; slowed?: boolean; stop?: string; text: string }
   | { t: 'starUp'; unit: string; skill: SkillName; from: Star; to: Star; gold: number; text: string } // D-0474: a Skill Star-up bought (its gold, for the bench)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string; gold: number; text: string };

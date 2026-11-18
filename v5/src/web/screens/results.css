@@ -205,3 +205,30 @@
 .wr-say.warn .wr-why { color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
 .wr-say.warn .face.big { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); }
 .wr-heldmore { justify-self: start; padding: var(--s2) var(--s3); border: 2px solid var(--bad); border-radius: var(--r); background: var(--bad-soft); color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
+
+/* ---------------------------------------------------------------- D-1020: Skill XP (Reward and Base report) */
+.sx.k-panel { display: grid; gap: var(--s2); border: 2px solid var(--xp); }
+.sx .k-ptitle { font: 700 var(--t-lg) var(--display); }
+.sx-rule { margin: 0; font: 600 var(--t-sm)/1.35 var(--body); color: var(--muted); }
+.sx-row { display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: var(--s2) var(--s3); align-items: start; padding: var(--s2) 0; border-top: 1px solid var(--edge); }
+.sx-who { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--s2); cursor: pointer; min-width: 0; }
+.sx-who > :first-child { flex: none; }
+.sx-wn { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.sx-wn b { font: 600 var(--t-md) var(--display); }
+.sx-did { font: 600 var(--t-xs, 11px)/1.3 var(--body); color: var(--muted); }
+.sx-skills { display: flex; flex-wrap: wrap; gap: var(--s2); min-width: 0; }
+.sx-pill { display: grid; gap: 2px; padding: var(--s1) var(--s2); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); min-width: 0; }
+.sx-pill.up { border-color: var(--ok); box-shadow: 0 0 0 1px var(--ok); }
+.sx-pill.none { background: var(--sunk); }
+.sx-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); }
+.sx-ic { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.sx-name { font: 700 var(--t-md) var(--body); color: var(--ink); }
+.sx-gain { font: 800 var(--t-lg) var(--body); color: var(--ok); }
+.sx-gain.none { font-size: var(--t-md); color: var(--muted); }
+.sx-why { display: inline-flex; align-items: center; gap: 2px; padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--sunk); font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.sx-bar { display: flex; align-items: center; gap: var(--s2); }
+.sx-bar .k-gauge { flex: 1; min-width: 60px; }
+.sx-num { font: 600 var(--t-xs, 11px) var(--mono, var(--body)); color: var(--muted); }
+.sx-note { font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.sx-note.warn { color: var(--warn); }
+@media (max-width: 640px) { .sx-row { grid-template-columns: 1fr; } }

@@ -59,7 +59,8 @@ const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.i
 /** E-0039 playtest: a fight's every action runs to ~60 lines; by default print its start, the clock, who falls and the result table (`--fights full`: every action). */
 let FULL_FIGHTS = false;
 const BLOW = new Set(['act', 'heal']); // D-0561 item 14: one line an action, with its reason tags (`--fights full`)
-const printEvent = (e: GameEvent): void => { if (!FULL_FIGHTS && BLOW.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
+const QUIET = new Set(['skillXp']); // D-1020: each gain is summed on the quest-finished and report screens' SKILL XP block
+const printEvent = (e: GameEvent): void => { if ((!FULL_FIGHTS && BLOW.has(e.t)) || QUIET.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
 /**
  * One choice, then the AI's answers (--ai). X2 review: a reveal's result prints after the AI has settled, from the settled state,
  * as the GUI reads its cards live by ref, so a renamed Stranger or a repicked skill shows as it landed.
