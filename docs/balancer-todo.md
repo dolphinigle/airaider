@@ -177,7 +177,7 @@ Claude's reading: the consumables are the valued drops of D-0996 (hard quests dr
 
 ### BT-019 — Questions to re-ask from fresh numbers in the facts-first balance session (from NOW.md, 2026-11-18 cleanup)
 
-**Priority:** the balance walkthrough with the designer · **Status:** open.
+**Priority:** the balance walkthrough with the designer · **Status:** CLOSED 2026-11-18 by the designer, verbatim: "close all of them, its not relevant to our lesson in teaching you balancing."
 
 The old board (2026-11-08 to 11-10) held these as designer questions, on numbers since re-run many times. Re-read each from today's tree and ask only what the derivation leaves open: the Training Pit (Intimidation), the Training Ground (Leadership), the Broker (Negotiation), Medicine counting Splints and Surgery, the Clothing and Hygiene ration clock, the list of idle buildings, and a late Material prize.
 

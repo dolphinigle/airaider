@@ -156,7 +156,7 @@ The bench's auto-player (`HABITS` in `v5/src/cli/policy.ts`) stands for a player
    Then the designer, verbatim:
    > "yes derivation is correct. Set targets, then derive the rest. T4 at 11 too. T5 (endgame, not done) is at 21. i think 0.7 is too high, we want 0.5, so readjust. with this "target based, derivation later", do propose the targets first properly. rest should be derived."
 
-   So a pass first sets its own TARGETS (the level each tier's needs start, the Effectiveness there, the WP of a tier-1 and a tier-2 good, the share left for progress), and every other number is derived from them. ("T4 at 11 too" is open: Claude reads it as Lv 16; section 8.)
+   So a pass first sets its own TARGETS (the level each tier's needs start, the Effectiveness there, the WP of a tier-1 and a tier-2 good, the share left for progress), and every other number is derived from them.
 
    **Paper scripts** (section 4) check the tree against the budget: list where a number leaves its budget and decide which gaps are meant. No recipe may cost more than its good is worth (D-0915).
 4. **Habits.** Trace a seed for dumb play before any number moves (section 2).
@@ -535,7 +535,4 @@ How the numbers a balancer tunes act, by their `params.ts` names; the decision n
 
 ## 8. Open with the designer
 
-1. **The tier start levels.** The 2026-11-18 lesson sets the level each tier's needs START (T2 ~Lv 6, T3 ~Lv 11, "T4 at 11 too", T5 Lv 21), while D-0300's anchors (every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20) still shape the spine's bands, `forLevel` and the Morale targets. "T4 at 11 too" is unread: Claude reads it as Lv 16. The walkthrough settles both.
-2. **The draw per good.** The lesson's root targets (0.2 WP a tier-1 good, 0.5 a tier-2 good) replace today's X per tier (`morale.itemWp`, X[T] = c × T, D-0934, D-0936) once a pass derives them; at 0.2 and 0.5 a Morale point is no longer the same price at tiers 1 and 2.
-3. **The gold side.** The gold budgets of section 5 (quest pay as a multiple of the spine, wages and prices as shares of quest pay) predate the lesson that gold is derived later from gold's value; a pass replaces them by derivation.
-4. **Wages:** D-0526 aims at 25-30% of quest pay; section 5's gold ledger budgets 20-25% of the gold a week.
+Nothing open. The earlier items (the tier start levels against D-0300, the draw per good against D-0936, the gold-side budgets, the wages share) were closed by the designer on 2026-11-18, verbatim: "close all of them, its not relevant to our lesson in teaching you balancing." A pass derives these from the method in section 3.
