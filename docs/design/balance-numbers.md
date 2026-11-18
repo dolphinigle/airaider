@@ -17,28 +17,28 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | T1 | 0% | 1 | 0 | 3 | 3 | 100% | 3 | 0 | 0 | 1 | 2 | 0 | 0 | 0 of 8 = 0% | lower tiers 100%, T1 25% | 1.5 of 6 | 0.67 | 0 | Medium | 1.3 | 0.8 | 0.4 | 1.2 | 40% | 2 | 0.6 | 6 | 1.72x (has 2x) |
 | 2 | T1 | 0% | 2 | 1 | 5 | 10 | 75% | 7.5 | 2.5 | 0.5 | 2 | 2 | 0 | 1 | 1 of 8 = 13% | lower tiers 100%, T1 35% | 2.1 of 6 | 0.71 | 0 | Medium | 4.7 | 2.8 | 1.4 | 4.2 | 42% | 2 | 2.1 | 21 | 1.70x (has 2x) |
-| 3 | T1 | 5% | 3.15 | 1.15 | 7 | 22.1 | 76% | 16.8 | 5.2 | 1.3 | 2 | 3.8 | 0 | 1.3 | 1.3 of 8 = 16% | lower tiers 100%, T1 45% | 2.7 of 6 | 0.89 | 0 | Medium | 7.4 | 4.4 | 2.2 | 6.6 | 30% | 2 | 3.3 | 33 | 1.88x (has 2x) |
-| 4 | T1 | 10% | 4.40 | 1.25 | 8 | 35.2 | 78% | 27.3 | 7.9 | 1.3 | 2 | 4.5 | 0 | 1.5 | 1.5 of 8 = 19% | lower tiers 100%, T1 55% | 3.3 of 6 | 1.03 | 0 | Medium | 10.3 | 6.2 | 3.1 | 9.2 | 26% | 2 | 4.6 | 46 | 1.96x (has 2x) |
-| 5 | T1 | 15% | 5.75 | 1.35 | 10 | 57.5 | 79% | 45.3 | 12.2 | 2.2 | 2 | 6.3 | 0 | 1.8 | 1.8 of 8 = 22% | lower tiers 100%, T1 65% | 3.9 of 6 | 1.16 | 0 | Medium | 13.4 | 8.1 | 4.0 | 12.1 | 21% | 2 | 6.0 | 60 | 2.14x (has 2x) |
-| 6 | T1 | 20% | 7.20 | 1.45 | 11 | 79.2 | 80% | 63.4 | 15.8 | 1.4 | 2 | 7 | 0 | 2 | 2 of 8 = 25% | lower tiers 100%, T1 75% | 4.5 of 6 | 1.28 | 0 | Medium | 16.8 | 10.1 | 5.0 | 15.1 | 19% | 2 | 7.6 | 76 | 2.23x (has 2x) |
-| 7 | T2 | 26% | 8.82 | 1.62 | 12 | 105.8 | 78% | 82.6 | 23.3 | 3.9 | 2 | 7.8 | 0 | 2.2 | 2.2 of 8 = 28% | lower tiers 100%, T2 25% | 7.5 of 12 | 0.92 | 0 | Medium | 20.6 | 12.3 | 6.2 | 18.5 | 18% | 1 | 18.5 | 185 | 2.32x (has 2x) |
-| 8 | T2 | 32% | 10.56 | 1.74 | 14 | 147.8 | 76% | 112.4 | 35.5 | 10.1 | 2 | 8.6 | 1 | 2.4 | 2.4 of 8 = 30% | lower tiers 100%, T2 38% | 8.3 of 12 | 0.88 | 0.09 | Medium | 24.6 | 14.8 | 7.4 | 22.2 | 15% | 1 | 22.2 | 222 | 2.50x (has 2x) |
-| 9 | T2 | 38% | 12.42 | 1.86 | 15 | 186.3 | 74% | 137.9 | 48.4 | 16.1 | 2 | 9.4 | 1 | 2.6 | 2.6 of 8 = 33% | lower tiers 100%, T2 50% | 9 of 12 | 0.93 | 0.09 | Medium | 29.0 | 17.4 | 8.7 | 26.1 | 14% | 1 | 26.1 | 261 | 2.59x (has 2x) |
-| 10 | T2 | 44% | 14.40 | 1.98 | 17 | 244.8 | 72% | 176.3 | 68.5 | 28.2 | 2 | 10.2 | 2 | 2.8 | 2.8 of 8 = 35% | lower tiers 100%, T2 63% | 9.8 of 12 | 0.89 | 0.17 | Medium | 33.6 | 20.2 | 10.1 | 30.2 | 12% | 1 | 30.2 | 302 | 2.77x (has 2x) |
-| 11 | T2 | 50% | 16.50 | 2.10 | 18 | 297 | 70% | 207.9 | 89.1 | 39.6 | 2 | 11 | 2 | 3 | 3 of 8 = 38% | lower tiers 100%, T2 75% | 10.5 of 12 | 0.93 | 0.17 | Medium | 38.5 | 23.1 | 11.6 | 34.7 | 12% | 1 | 34.7 | 347 | 2.86x (has 2x) |
-| 12 | T3 | 60% | 19.20 | 2.70 | 20 | 384 | 69% | 265.0 | 119.0 | 49.9 | 3 | 10.4 | 3 | 3.6 | 3.6 of 8 = 45% | lower tiers 100%, T3 25% | 13.5 of 18 | 0.77 | 0.21 | Hard | 112 | 51.5 | 25.8 | 77.3 | 20% | 0.50 | 154.6 | 1546 | 2.45x (has 2.25x) |
-| 13 | T3 | 70% | 22.10 | 2.90 | 21 | 464.1 | 68% | 315.6 | 148.5 | 55.7 | 3 | 10.8 | 3 | 4.2 | 4.2 of 8 = 53% | lower tiers 100%, T3 38% | 14.3 of 18 | 0.83 | 0.22 | Hard | 128.9 | 59.3 | 29.7 | 89.0 | 19% | 0.50 | 177.9 | 1779 | 2.50x (has 2.25x) |
-| 14 | T3 | 80% | 25.20 | 3.10 | 23 | 579.6 | 67% | 388.3 | 191.3 | 70.3 | 3 | 11.2 | 4 | 4.8 | 4.8 of 8 = 60% | lower tiers 100%, T3 50% | 15 of 18 | 0.83 | 0.29 | Hard | 147 | 67.6 | 33.8 | 101.4 | 17% | 0.50 | 202.9 | 2029 | 2.60x (has 2.25x) |
-| 15 | T3 | 90% | 28.50 | 3.30 | 24 | 684 | 66% | 451.4 | 232.6 | 78.7 | 3 | 11.6 | 4 | 5.4 | 5.4 of 8 = 68% | lower tiers 100%, T3 63% | 15.8 of 18 | 0.89 | 0.30 | Hard | 166.3 | 76.5 | 38.2 | 114.7 | 17% | 0.50 | 229.4 | 2294 | 2.65x (has 2.25x) |
-| 16 | T3 | 100% | 32 | 3.50 | 26 | 832 | 65% | 540.8 | 291.2 | 99.2 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | lower tiers 100%, T3 75% | 16.5 of 18 | 0.89 | 0.37 | Hard | 186.7 | 85.9 | 42.9 | 128.8 | 15% | 0.50 | 257.6 | 2576 | 2.76x (has 2.25x) |
-| 17 | T4 | 125% | 38.25 | 6.25 | 27 | 1032.8 | 64% | 661.0 | 371.8 | 119.3 | 3 | 12.4 | 5 | 6.6 | 6.6 of 8 = 83% | lower tiers 100%, T4 25% | 19.5 of 24 | 0.89 | 0.36 | Nightmare | 420.8 | 140.3 | 70.1 | 210.4 | 20% | 0.33 | 631.1 | 6311 | 2.69x (has 2.5x) |
-| 18 | T4 | 150% | 45 | 6.75 | 29 | 1305 | 63% | 822.1 | 482.9 | 158.9 | 3 | 12.8 | 6 | 7.2 | 7.2 of 8 = 90% | lower tiers 100%, T4 38% | 20.3 of 24 | 0.94 | 0.46 | Nightmare | 495 | 165 | 82.5 | 247.5 | 19% | 0.33 | 742.5 | 7425 | 2.77x (has 2.5x) |
-| 19 | T4 | 175% | 52.25 | 7.25 | 30 | 1567.5 | 62% | 971.9 | 595.6 | 188.1 | 3 | 13.2 | 6 | 7.8 | 7.8 of 8 = 98% | lower tiers 100%, T4 50% | 21 of 24 | 1.04 | 0.50 | Nightmare | 574.7 | 191.6 | 95.8 | 287.4 | 18% | 0.33 | 862.1 | 8621 | 2.80x (has 2.5x) |
-| 20 | T4 | 200% | 60 | 7.75 | 32 | 1920 | 61% | 1171.2 | 748.8 | 244.8 | 3 | 13.6 | 7 | 8.4 | all 8 + 0.4 of 1 second Gladiator place | lower tiers 100%, T4 63% | 21.8 of 24 | 1.08 | 0.60 | Nightmare | 660 | 220 | 110 | 330 | 17% | 0.33 | 990 | 9900 | 2.88x (has 2.5x) |
-| 21 | T4 | 225% | 68.25 | 8.25 | 33 | 2252.3 | 60% | 1351.3 | 900.9 | 286.7 | 3 | 14 | 7 | 9 | all 8 + 1 of 1 second Gladiator place | lower tiers 100%, T4 75% | 22.5 of 24 | 1.18 | 0.64 | Nightmare | 750.8 | 250.3 | 125.1 | 375.4 | 17% | 0.33 | 1126.1 | 11261 | 2.92x (has 2.5x) |
+| 3 | T1 | 3% | 3.07 | 1.07 | 7 | 21.5 | 76% | 16.4 | 5.1 | 1.3 | 2 | 3.8 | 0 | 1.3 | 1.3 of 8 = 16% | lower tiers 100%, T1 45% | 2.7 of 6 | 0.87 | 0 | Medium | 7.2 | 4.3 | 2.2 | 6.5 | 30% | 2 | 3.2 | 32 | 1.88x (has 2x) |
+| 4 | T1 | 5% | 4.20 | 1.13 | 8 | 33.6 | 78% | 26.0 | 7.6 | 1.3 | 2 | 4.5 | 0 | 1.5 | 1.5 of 8 = 19% | lower tiers 100%, T1 55% | 3.3 of 6 | 0.99 | 0 | Medium | 9.8 | 5.9 | 2.9 | 8.8 | 26% | 2 | 4.4 | 44 | 1.96x (has 2x) |
+| 5 | T1 | 8% | 5.38 | 1.17 | 10 | 53.8 | 79% | 42.3 | 11.4 | 2.0 | 2 | 6.3 | 0 | 1.8 | 1.8 of 8 = 22% | lower tiers 100%, T1 65% | 3.9 of 6 | 1.09 | 0 | Medium | 12.5 | 7.5 | 3.8 | 11.3 | 21% | 2 | 5.6 | 56 | 2.14x (has 2x) |
+| 6 | T1 | 10% | 6.60 | 1.23 | 11 | 72.6 | 80% | 58.1 | 14.5 | 1.3 | 2 | 7 | 0 | 2 | 2 of 8 = 25% | lower tiers 100%, T1 75% | 4.5 of 6 | 1.17 | 0 | Medium | 15.4 | 9.2 | 4.6 | 13.9 | 19% | 2 | 6.9 | 69 | 2.23x (has 2x) |
+| 7 | T2 | 18% | 8.26 | 1.66 | 12 | 99.1 | 78% | 77.3 | 21.8 | 3.6 | 2 | 7.8 | 0 | 2.2 | 2.2 of 8 = 28% | lower tiers 100%, T2 25% | 7.5 of 12 | 0.86 | 0 | Medium | 19.3 | 11.6 | 5.8 | 17.3 | 18% | 1 | 17.3 | 173 | 2.32x (has 2x) |
+| 8 | T2 | 26% | 10.08 | 1.82 | 14 | 141.1 | 76% | 107.3 | 33.9 | 9.7 | 2 | 8.6 | 1 | 2.4 | 2.4 of 8 = 30% | lower tiers 100%, T2 38% | 8.3 of 12 | 0.84 | 0.09 | Medium | 23.5 | 14.1 | 7.1 | 21.2 | 15% | 1 | 21.2 | 212 | 2.50x (has 2x) |
+| 9 | T2 | 34% | 12.06 | 1.98 | 15 | 180.9 | 74% | 133.9 | 47.0 | 15.7 | 2 | 9.4 | 1 | 2.6 | 2.6 of 8 = 33% | lower tiers 100%, T2 50% | 9 of 12 | 0.90 | 0.09 | Medium | 28.1 | 16.9 | 8.4 | 25.3 | 14% | 1 | 25.3 | 253 | 2.59x (has 2x) |
+| 10 | T2 | 42% | 14.20 | 2.14 | 17 | 241.4 | 72% | 173.8 | 67.6 | 27.8 | 2 | 10.2 | 2 | 2.8 | 2.8 of 8 = 35% | lower tiers 100%, T2 63% | 9.8 of 12 | 0.88 | 0.17 | Medium | 33.1 | 19.9 | 9.9 | 29.8 | 12% | 1 | 29.8 | 298 | 2.77x (has 2x) |
+| 11 | T2 | 50% | 16.50 | 2.30 | 18 | 297 | 70% | 207.9 | 89.1 | 39.6 | 2 | 11 | 2 | 3 | 3 of 8 = 38% | lower tiers 100%, T2 75% | 10.5 of 12 | 0.93 | 0.17 | Medium | 38.5 | 23.1 | 11.6 | 34.7 | 12% | 1 | 34.7 | 347 | 2.86x (has 2x) |
+| 12 | T3 | 64% | 19.68 | 3.18 | 20 | 393.6 | 69% | 271.6 | 122.0 | 51.2 | 3 | 10.4 | 3 | 3.6 | 3.6 of 8 = 45% | lower tiers 100%, T3 25% | 13.5 of 18 | 0.79 | 0.22 | Hard | 114.8 | 52.8 | 26.4 | 79.2 | 20% | 0.50 | 158.4 | 1584 | 2.45x (has 2.25x) |
+| 13 | T3 | 78% | 23.14 | 3.46 | 21 | 485.9 | 68% | 330.4 | 155.5 | 58.3 | 3 | 10.8 | 3 | 4.2 | 4.2 of 8 = 53% | lower tiers 100%, T3 38% | 14.3 of 18 | 0.87 | 0.23 | Hard | 135.0 | 62.1 | 31.0 | 93.1 | 19% | 0.50 | 186.3 | 1863 | 2.50x (has 2.25x) |
+| 14 | T3 | 92% | 26.88 | 3.74 | 23 | 618.2 | 67% | 414.2 | 204.0 | 75.0 | 3 | 11.2 | 4 | 4.8 | 4.8 of 8 = 60% | lower tiers 100%, T3 50% | 15 of 18 | 0.89 | 0.31 | Hard | 156.8 | 72.1 | 36.1 | 108.2 | 17% | 0.50 | 216.4 | 2164 | 2.60x (has 2.25x) |
+| 15 | T3 | 106% | 30.90 | 4.02 | 24 | 741.6 | 66% | 489.5 | 252.1 | 85.3 | 3 | 11.6 | 4 | 5.4 | 5.4 of 8 = 68% | lower tiers 100%, T3 63% | 15.8 of 18 | 0.97 | 0.33 | Hard | 180.3 | 82.9 | 41.5 | 124.4 | 17% | 0.50 | 248.7 | 2487 | 2.65x (has 2.25x) |
+| 16 | T3 | 120% | 35.20 | 4.30 | 26 | 915.2 | 65% | 594.9 | 320.3 | 109.1 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | lower tiers 100%, T3 75% | 16.5 of 18 | 0.98 | 0.41 | Hard | 205.3 | 94.5 | 47.2 | 141.7 | 15% | 0.50 | 283.4 | 2834 | 2.76x (has 2.25x) |
+| 17 | T4 | 146% | 41.82 | 6.62 | 27 | 1129.1 | 64% | 722.6 | 406.5 | 130.5 | 3 | 12.4 | 5 | 6.6 | 6.6 of 8 = 83% | lower tiers 100%, T4 25% | 19.5 of 24 | 0.98 | 0.40 | Nightmare | 460.0 | 153.3 | 76.7 | 230.0 | 20% | 0.33 | 690.0 | 6900 | 2.69x (has 2.5x) |
+| 18 | T4 | 172% | 48.96 | 7.14 | 29 | 1419.8 | 63% | 894.5 | 525.3 | 172.8 | 3 | 12.8 | 6 | 7.2 | 7.2 of 8 = 90% | lower tiers 100%, T4 38% | 20.3 of 24 | 1.02 | 0.50 | Nightmare | 538.6 | 179.5 | 89.8 | 269.3 | 19% | 0.33 | 807.8 | 8078 | 2.77x (has 2.5x) |
+| 19 | T4 | 198% | 56.62 | 7.66 | 30 | 1698.6 | 62% | 1053.1 | 645.5 | 203.8 | 3 | 13.2 | 6 | 7.8 | 7.8 of 8 = 98% | lower tiers 100%, T4 50% | 21 of 24 | 1.13 | 0.54 | Nightmare | 622.8 | 207.6 | 103.8 | 311.4 | 18% | 0.33 | 934.2 | 9342 | 2.80x (has 2.5x) |
+| 20 | T4 | 224% | 64.80 | 8.18 | 32 | 2073.6 | 61% | 1264.9 | 808.7 | 264.4 | 3 | 13.6 | 7 | 8.4 | all 8 + 0.4 of 1 second Gladiator place | lower tiers 100%, T4 63% | 21.8 of 24 | 1.17 | 0.65 | Nightmare | 712.8 | 237.6 | 118.8 | 356.4 | 17% | 0.33 | 1069.2 | 10692 | 2.88x (has 2.5x) |
+| 21 | T4 | 250% | 73.50 | 8.70 | 33 | 2425.5 | 60% | 1455.3 | 970.2 | 308.7 | 3 | 14 | 7 | 9 | all 8 + 1 of 1 second Gladiator place | lower tiers 100%, T4 75% | 22.5 of 24 | 1.27 | 0.69 | Nightmare | 808.5 | 269.5 | 134.8 | 404.3 | 17% | 0.33 | 1212.8 | 12128 | 2.92x (has 2.5x) |
 
 Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a good baseline. pls save and record." It is the balancer's starting table; its targets stay the balancer's to move):
-- **Effectiveness** at the rows: 0 / 0 / 20% / 50% / 100% / 225% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between (the designer's try: "try this: 0, 0, 20, 50, 100, 225"; before it Claude had 70 / 125 / 200% at 11+ after the designer's "the effectiveness seems too low at 11+, since we have relics etc"). The steep 16-21 slope makes the T4 levels the biggest progression (6.25 WP a merc at Lv 17, 8.25 at Lv 21).
+- **Effectiveness** at the rows: 0 / 0 / 10% / 50% / 120% / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between (designer, 2026-11-18, with its split by source: "(1) 6 target should be changed to 10 ... 16: eff should be increased to 120 ... 21: 250 target eff"; the split is below, "The target split over the sources"; before it the designer's try "try this: 0, 0, 20, 50, 100, 225"; before it Claude had 70 / 125 / 200% at 11+ after the designer's "the effectiveness seems too low at 11+, since we have relics etc"). The steep 16-21 slope makes the T4 levels the biggest progression (6.62 WP a merc at Lv 17, 8.70 at Lv 21).
 - **A threshold row is its tier's PEAK** (designer: "6 is basically stil "T1", its Peak of T1"): T2 opens at Lv 7, T3 at 12, T4 at 17; the squad of 3 comes with T3 (Lv 12).
 - **Allocation:** the squad is 1 at Lv 1, 2 from Lv 2, 3 from Lv 11 (the War Room's Squads of three). No Morale staff until the bought worker-place upgrade (designer: 0 at Lv 6), then 2 / 4 / 6 at Lv 11 / 16 / 21 (of the 7 places). The service Jobs (Recruiter, Trainer, Broker, Trader) are progression and sit outside the split, in the gap.
 - **Prestige staff are capped by the places:** 9 since D-1017 (one a building, the Colosseum 2 thralls-only Gladiators; was 12). The rest of the Prestige WP is the goods its toggles draw, made by the producers. Prestige completeness = Prestige staff ÷ the 8 buildings. Producers = manpower − staff − squad; there are 12 production buildings (5 gatherers, 7 workshops), and a worker fills one building's tiles at one WP a tile.
@@ -51,23 +51,23 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | T1 | 0.4 | 1 | 0.4 | 4-8 | 1.07x | 0.8 | - | - |
 | 2 | T1 | 1.4 | 1 | 1.4 | 4-8 | 1.23x | 2.8 | - | - |
-| 6 | T1 | 5.0 | 1 | 5.0 | 4-8 | 1.84x | 10.1 | - | - |
-| 7 | T2 | 6.2 | 2 | 3.1 | 6-16 | 1.28x | 6.2 | 1.35 | +3.1 |
+| 6 | T1 | 4.6 | 1 | 4.6 | 4-8 | 1.77x | 9.2 | - | - |
+| 7 | T2 | 5.8 | 2 | 2.9 | 6-16 | 1.26x | 5.8 | 1.35 | +2.9 |
 | 11 | T2 | 11.6 | 2 | 5.8 | 6-16 | 1.52x | 11.6 | 1.35 | +5.8 |
-| 12 | T3 | 25.8 | 3 | 8.6 | 8-24 | 1.54x | 17.2 | 1.45 | +8.6 |
-| 16 | T3 | 42.9 | 3 | 14.3 | 8-24 | 1.89x | 28.6 | 1.45 | +14.3 |
-| 17 | T4 | 70.1 | 5 | 14.0 | 12-32 | 1.64x | 28.1 | 1.37 | +14.0 |
-| 21 | T4 | 125.1 | 5 | 25.0 | 12-32 | 2.14x (over the 1.9 cap) | 50.0 | 1.37 | +25.0 |
+| 12 | T3 | 26.4 | 3 | 8.8 | 8-24 | 1.55x | 17.6 | 1.45 | +8.8 |
+| 16 | T3 | 47.2 | 3 | 15.7 | 8-24 | 1.98x (over the 1.9 cap) | 31.5 | 1.45 | +15.7 |
+| 17 | T4 | 76.7 | 5 | 15.3 | 12-32 | 1.70x | 30.7 | 1.37 | +15.3 |
+| 21 | T4 | 134.8 | 5 | 26.9 | 12-32 | 2.22x (over the 1.9 cap) | 53.9 | 1.37 | +26.9 |
 
 - **Purchases a week** (designer: "you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week""): 2 / 1 / ½ / ⅓ in T1-T4 (tunable); a purchase's total price (gold + goods, a research option plus its building) = progress WP a week ÷ purchases a week at its unlock level.
-- **One price a tier, at its middle level** (designer, verbatim: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3."): every purchase of a tier costs the progress WP a week ÷ purchases a week at the tier's middle level (T1 runs Lv 1-6, so Lv 3, the designer's pick; T2 Lv 9; T3 Lv 14; T4 Lv 19). Example: the Mess Hall's research + build (T1) = 3.3 WP = 33 gold total (today 2 wood + 25 gold = 45). The price INCLUDES the goods (designer, verbatim: "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)"): the gold part is the price less the goods at their values.
+- **One price a tier, at its middle level** (designer, verbatim: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3."): every purchase of a tier costs the progress WP a week ÷ purchases a week at the tier's middle level (T1 runs Lv 1-6, so Lv 3, the designer's pick; T2 Lv 9; T3 Lv 14; T4 Lv 19). Example: the Mess Hall's research + build (T1) = 3.2 WP = 32 gold total (today 2 wood + 25 gold = 45). The price INCLUDES the goods (designer, verbatim: "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)"): the gold part is the price less the goods at their values.
 
 | Tier | Priced at Lv | Progress WP a week | Purchases a week | Price of a purchase (WP) | (gold) |
 |---|---|---|---|---|---|
-| T1 | 3 | 6.6 | 2 | 3.3 | 33 |
-| T2 | 9 | 26.1 | 1 | 26.1 | 261 |
-| T3 | 14 | 101.4 | 0.50 | 202.9 | 2029 |
-| T4 | 19 | 287.4 | 0.33 | 862.1 | 8621 |
+| T1 | 3 | 6.5 | 2 | 3.2 | 32 |
+| T2 | 9 | 25.3 | 1 | 25.3 | 253 |
+| T3 | 14 | 108.2 | 0.50 | 216.4 | 2164 |
+| T4 | 19 | 311.4 | 0.33 | 934.2 | 9342 |
 
 - **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)", then "16: 26/3/12/5/6"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 5 / 6 at Lv 16 (manpower 26) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 26 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 3 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators).
 
@@ -76,7 +76,7 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | | Numbers |
 |---|---|
 | **Fixed** (design) | Lv 1 makes 1 WP at 0% Effectiveness, its progression 0 and its consumption 100% Morale; consumption = production at every level; the threshold rows 1 / 6 / 11 / 16 / 21, each the peak of its tier (T2 opens Lv 7); the 6 Morale kinds; the places (7 Morale, 9 Prestige, 12 production buildings, unlimited production slots); the squad's sizes (1, 2, 3 with the War Room's upgrade); which goods, recipes, toggles and Effectiveness sources exist and their tiers; 1 wood = 1 WP |
-| **Tunable, set by the designer** | the quest multiplier and the balanced pack by difficulty (the one quest table, balance.md section 6 "Combat odds"), multipliers 1.75 / 2 / 2.25 / 2.5×; the battle items' budgets in merc WP (T1/T2 ⅓, T3 1×, T4 3×); Effectiveness 0 / 0 / 20 / 50 / 100 / 225% at the rows; manpower 26 at Lv 16 and 33 at Lv 21; the splits squad / producers / Morale staff / Prestige staff 3 / 12 / 5 / 6 at Lv 16 and 3 / 14 / 7 / 9 at Lv 21; 12 producers at least by Lv 16 |
+| **Tunable, set by the designer** | the quest multiplier and the balanced pack by difficulty (the one quest table, balance.md section 6 "Combat odds"), multipliers 1.75 / 2 / 2.25 / 2.5×; the battle items' budgets in merc WP (T1/T2 ⅓, T3 1×, T4 3×); Effectiveness 0 / 0 / 10 / 50 / 120 / 250% at the rows and its split by source; manpower 26 at Lv 16 and 33 at Lv 21; the splits squad / producers / Morale staff / Prestige staff 3 / 12 / 5 / 6 at Lv 16 and 3 / 14 / 7 / 9 at Lv 21; 12 producers at least by Lv 16 |
 | **Tunable, set by Claude** | the WP increment a level (1.0); the Morale share at the rows (100 / 75 / 80 / 70 / 65 / 60%); manpower at Lv 2 / 6 / 11; the staff targets at the other rows; Morale completeness (lower tiers 100%, the current tier 25% → 75%); the production bonus a step (5%); the WP to gold rate (10); a good's unit size and higher-tier raw base values; each Effectiveness source's size, cap and price, and the split of the target over them; the level each unlock is first bought at |
 | **Tunable, still to set** | progression speed (weeks a level, which prices every one-time cost); the quest success, failure and injury rates (combat balance, Claude's); combat balance; goods' values (each unit size, a higher-tier raw good's base value, the production bonus); consumables' gold values (shown in the item UI for the designer's calls) |
 | **Derived** | base WP and merc WP; progression a merc (the gap); company WP, Morale WP, Prestige WP; producers; Prestige completeness; a done kind's budget, goods and staff; every good's value and draw; every gold price (WP × the rate); every one-time cost (weeks of progression) |
@@ -85,13 +85,13 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 
 | Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items' share | Of the company's week | Win odds | Surplus on a win | Surplus expected |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Easy | 6 | 7.20 | 2 | 14.4 | - | 1.75x | 25.2 | 252 | 0% | 32% | 95% | 10.8 | 9.5 |
-| Medium | 6 | 7.20 | 2 | 14.4 | 2.4 | 2x | 33.6 | 336 | 14% | 42% | 80% | 16.8 | 10.1 |
+| Easy | 6 | 6.60 | 2 | 13.2 | - | 1.75x | 23.1 | 231 | 0% | 32% | 95% | 9.9 | 8.7 |
+| Medium | 6 | 6.60 | 2 | 13.2 | 2.2 | 2x | 30.8 | 308 | 14% | 42% | 80% | 15.4 | 9.2 |
 | Medium | 11 | 16.50 | 2 | 33 | 5.5 | 2x | 77 | 770 | 14% | 26% | 80% | 38.5 | 23.1 |
-| Hard | 12 | 19.20 | 3 | 57.6 | 32 | 2.25x | 201.6 | 2016 | 36% | 53% | 70% | 112 | 51.5 |
-| Hard | 16 | 32 | 3 | 96 | 53.3 | 2.25x | 336 | 3360 | 36% | 40% | 70% | 186.7 | 85.9 |
-| Nightmare | 17 | 38.25 | 3 | 114.8 | 165.8 | 2.5x | 701.3 | 7013 | 59% | 68% | 60% | 420.8 | 140.3 |
-| Nightmare | 21 | 68.25 | 3 | 204.8 | 295.8 | 2.5x | 1251.3 | 12513 | 59% | 56% | 60% | 750.8 | 250.3 |
+| Hard | 12 | 19.68 | 3 | 59.0 | 32.8 | 2.25x | 206.6 | 2066 | 36% | 53% | 70% | 114.8 | 52.8 |
+| Hard | 16 | 35.20 | 3 | 105.6 | 58.7 | 2.25x | 369.6 | 3696 | 36% | 40% | 70% | 205.3 | 94.5 |
+| Nightmare | 17 | 41.82 | 3 | 125.5 | 181.2 | 2.5x | 766.7 | 7667 | 59% | 68% | 60% | 460.0 | 153.3 |
+| Nightmare | 21 | 73.50 | 3 | 220.5 | 318.5 | 2.5x | 1347.5 | 13475 | 59% | 56% | 60% | 808.5 | 269.5 |
 
 **Every source of Effectiveness** (designer, 2026-11-18: "what are ALL sources of effectiveness", "it should be tabled out too"). A building's Effectiveness E = 1 + its mods (base.md "Effectiveness E"; `buildingModParts` in `v5/src/engine/base/rules.ts`); sizes are today's `params.ts` values, the balancer's to move.
 
@@ -113,15 +113,21 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 
 **Effectiveness: what is fixed and what is tunable** (designer: "for tunable im asking about this effetiveness thing"). Fixed: which sources exist, what each applies to (the building, one good, a worker, decay) and what kind of cost it takes (Prestige held, goods drawn, gold, a relic). Tunable (the balancer's): each source's size a unit (a step's %, a toggle's %, the relic's curve, a gold level's %, a trait's %), its cap, its price and the price's growth, the level it unlocks at, how many toggles a tier a building has, and the split of each row's target over the sources below. Derived: a building's Effectiveness from what is bought and running.
 
-**The target split over the sources** (Claude's first set, a typical production building, now with the 2026-11-18 rulings applied: gold levels only in T4, traits out, the relic split into the building's and the worker's room relic, D-1022). The gap is what is still unassigned:
+**The target split over the sources** (the designer, 2026-11-18, verbatim: "(1) 6 target should be changed to 10. THe gain should be 10 from tier step (i.e., by level 6 you are expected buy the first tier of the ugprade but none of the T2 upgrade things yet). 11: 20 from tier steps, 25 from toggles, 5 from relics (just combine both relics). 16: eff should be increased to 120. 30 from tier steps, 70 from toggles, 20 from relics (both merc and room) -- note on toggles, similar to morale consumption goods, the lower tier consumption goods can be UPGRADED to consume more and grant more. this 70 is from that, so the 25 when upgraded becomes 35, and theres two of them. 21: 250 target eff. 40 from steps, 135 from toggles, 45 from relics, 30 from gold levels -- same, the toggleable becomes 45 per item and theres three so 135. -- we changed the target eff so youll have to redo the core WP table."). A typical production building at its tier's peak, in %:
 
-| Lv | Target | Tier steps | Toggles | Building relic | Room relic | Gold levels | Sum | Gap |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 6 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 20 |
-| 11 | 50 | 5 | 25 | 5 | 0 | 0 | 35 | 15 |
-| 16 | 100 | 10 | 50 | 20 | 0 | 0 | 80 | 20 |
-| 21 | 225 | 15 | 75 | 45 | 0 | 80 | 215 | 10 |
+| Lv | Target | Tier steps | Toggles | Relics (building + room) | Gold levels |
+|---|---|---|---|---|---|
+| 1 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 10 | 10 | 0 | 0 | 0 |
+| 11 | 50 | 20 | 25 (one at 25) | 5 | 0 |
+| 16 | 120 | 30 | 70 (two at 35) | 20 | 0 |
+| 21 | 250 | 40 | 135 (three at 45) | 45 | 30 |
+
+What follows from it:
+- **Tier steps: +10% each, T1 to T4** (the T1 upgrade is bought by Lv 6; a step a tier, four in all, +40%).
+- **Toggles: one opens a tier from T2, and every running toggle is upgraded with each tier**, drawing more of its good and granting more: +25% in T2, +35% in T3, +45% in T4 (like the Morale goods' upgrades).
+- **Relics: the building's and the worker's room relic together**, 5 / 20 / 45% at Lv 11 / 16 / 21. None at Lv 6, so the relic slots open in T2 (derived, as the designer ruled: "relic slot opening in tier should be DERIVED from the effectiveness table.").
+- **Gold levels: 30% at Lv 21**, six levels at +5% over T4.
 
 **The room relic's worth in %** (derived: a Job skill's working level +0.4 a star on a base WP of about L, so +0.4 × stars ÷ L; one matching Skill quality):
 
@@ -134,7 +140,7 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 
 **When the relic slots open is derived from this table** (designer, verbatim: "relic slot opening in tier should be DERIVED from the effectiveness table."): a slot opens at the tier whose row needs its share.
 
-**Ruled:** gold levels open only in T4 (designer, verbatim: "(1) gold levels should only appear in T4."), so the Lv 6 / 11 / 16 rows' gold-level column goes to 0, to be re-split. Traits are out of the split (designer, verbatim: "traits should not be in the table."): a per-worker ±, never counted toward a target. The relic column is two slots (designer, verbatim: "so this effectivenss from relic comes from two places: building relic and merc equip relic."): the building's and the worker's room or cell relic, which now holds the equipped bonus (D-1022). What it showed: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from gold levels and traits; at Lv 21 the capped sources give 135% with the steeper relic, so 80% must come from the endless levels (gold levels; 16 levels at +5%). Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
+**Ruled:** gold levels open only in T4 (designer, verbatim: "(1) gold levels should only appear in T4."), so the Lv 6 / 11 / 16 rows' gold-level column goes to 0, to be re-split. Traits are out of the split (designer, verbatim: "traits should not be in the table."): a per-worker ±, never counted toward a target. The relic column is two slots (designer, verbatim: "so this effectivenss from relic comes from two places: building relic and merc equip relic."): the building's and the worker's room or cell relic, which now holds the equipped bonus (D-1022). The designer's split above replaces Claude's first set.
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
