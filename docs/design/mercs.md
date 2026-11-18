@@ -145,7 +145,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 
 ### Relics on the merc
 - **A merc has a room relic slot (raises Morale) and one equipped relic slot,** both Type-gated; the AI picks the Types (D-0427). The equipped slot opens with the Prestige ladder's first relic prize (D-0799). Slot rules: Relic slots and the rating, below.
-- **An Attribute quality on the equipped relic applies to that merc** (D-0427): +0.5 to that attribute a star, cap +2, kept in tenths (D-0457, placeholder). What a Skill quality on it does is open ([forge.md](forge.md)).
+- **An Attribute quality on the equipped relic applies to that merc** (D-0427): +0.5 to that attribute a star, no cap (D-1021), kept in tenths (D-0457, placeholder). What a Skill quality on it does is open ([forge.md](forge.md)).
 - **A thrall's cell has one relic slot** (D-0300, D-0427, D-0428).
 
 ## Recruiting and dismissing
