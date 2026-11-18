@@ -1,7 +1,7 @@
 // The fight's input and output. A fight is a pure function of its input and the rng (combat.md "Simulation"): the quest
 // module builds the input from the run, runs it, and applies the result (HP, injuries, skill use) itself.
 
-import type { BattleMod, BattleSkill, DamageType, SkillName } from '../data/content';
+import type { BattleMod, BattleSkill, DamageType, SkillName, StarredMod } from '../data/content';
 import type { AbilityMod } from './roster';
 import type { EliteMod } from '../data/battleItems';
 
@@ -27,11 +27,11 @@ export interface FightMerc {
   dodge: number;           // 0..1 from mods and traits (base 0)
   damageTaken: number;     // multiplier from the class's Tough, the move and the Guarded mod (1 = none)
   crit: number;            // crit chance
-  item?: string;           // D-0977: the battle item it carries (data/battleItems id); its hit, max HP and charm already counted in
+  item?: string;           // D-0977: the battle item it carries (data/battleItems id); its hit, max HP and the blessings' buffs already counted in
   spent?: boolean;         // its once-a-quest item (draught, salts) was used in an earlier fight
 }
 
-export interface Foe { id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean }
+export interface Foe { id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean; guard?: boolean } // guard: D-1001, the Swarm's Guardian
 
 export interface FightInput {
   level: number;           // the quest level (foe table row)
@@ -41,7 +41,9 @@ export interface FightInput {
   mods: BattleMod[];       // the quest's battle mods
   weak: DamageType | null;
   resist: DamageType | null;
-  immune: boolean;
+  immune?: boolean;        // unused since D-1000 (Immune folds into Resist's stars)
+  stars?: Partial<Record<StarredMod, number>>; // D-1000: each starred mod's star (absent: 1★)
+  bless?: string[];        // D-1003: the squad's Spirit blessings (item ids), quest-wide even with the carrier down: their mods are off
   boss?: boolean;          // a boss fight: the clock starts later (D-0561 item 6)
   elite?: EliteMod;        // D-0982: the nightmare's elite mod
   soft?: boolean;          // D-0990: softened by the squad's T4 item
@@ -106,6 +108,8 @@ export type FightEvent =
   | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter' | 'item'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
   // a heal outside an action: a Regenerating foe's (once a second), or D-0324's patch-up after a won fight (quest/run.ts)
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
+  // D-1001: damage outside an action: a Melee poison's tick on a foe, a Venomous foe's poison on a merc, a Volatile foe's burst (cause: what did it)
+  | { t: 'hurt'; at: number; unit: string; side: 'merc' | 'foe'; amount: number; hp: number; cause: string; text: string }
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }
   // the clock starts: from now every foe hit grows (D-0561 item 6)
   | { t: 'clock'; at: number; rate: number; text: string }

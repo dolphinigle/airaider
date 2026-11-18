@@ -6,7 +6,7 @@ import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
-import { fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
+import { fightInput, fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
 import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
 import { answers, packAtDeparture, packCost } from './items';
@@ -50,9 +50,9 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
   // D-0993: the pack departs as planned while the stock still covers it; its upkeep is drawn as the week resolves (runHomeWork)
   const items = packAtDeparture(s, quest, ev), upkeep = packCost(s, quest, items);
   s.quest.run = {
-    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id])])), // D-0406: Dread Fog starts the squad at half HP
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id], items)])), // D-0406: Dread Fog starts the squad at half HP
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [],
-    ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).length).length } : {}),
+    ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
   if (Object.keys(items).length) s.quest.lastItems = { ...(s.quest.lastItems ?? {}), ...items }; // the artifact: each merc remembers its last item
   const text = `The squad sets out: ${quest.title}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
@@ -103,7 +103,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
   const mercs = fightLine(s, alive, run.hp, run.items, run.spent), foes = makeFoes(q, idx, s.rng); // D-0977: each merc's item counted
-  const res = runFight({ level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, ...(q.elite ? { elite: q.elite, soft: !!run.soft } : {}), mercs, foes }, s.rng);
+  const res = runFight(fightInput(q, mercs, foes, run.items, !!run.soft), s.rng);
   ev.push(...res.events);
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
   for (const m of res.mercs) {
@@ -125,7 +125,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     // whole HP (E-0039 playtest r5: the run line read 235.75 HP); shown as a heal event (GUI) and a run log line (both UIs)
     const end = res.events.at(-1)?.at ?? 0, healed: string[] = [];
     for (const m of living(s, run)) {
-      const it = run.items?.[m.id], mx = questMaxHp(m, it), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it) * mx)); // D-0983: the Bandages, the Padded jack
+      const it = run.items?.[m.id], mx = questMaxHp(m, it, run.items), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it) * mx)); // D-0983: the Bandages, the Padded jack
       run.hp[m.id] = hp;
       if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).` }); healed.push(`${m.name} +${hp - was} HP`); }
     }

@@ -632,7 +632,10 @@ export const P = {
     starFoeFactor: 1.0,      // D-0507 item 3, D-0518 (E-0172): a War Room star makes a card richer only (its budget, budgetPerStar), never its foes harder, so a quest spec is never punished for starring. Was 1.05: balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
-    immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune
+    // D-1000, D-1006 (Claude's reading of "half a star of spread"): each starred mod's star on a card (and its Resist's), drawn evenly
+    // from its difficulty's list: easy 1★, medium 1 to 1½★, hard 3★ and nightmare 4★ with half a star either way. D-1000: Immune folds
+    // into Resist's top stars (no Immune roll)
+    modStar: { easy: [1], medium: [1, 1.5], hard: [2.5, 3, 3.5], nightmare: [3.5, 4, 4.5] } as Record<string, number[]>,
     // D-0324: checks ignore the skill's stars; the skill's attribute counts through the D-0325 level (roster.skillAttr).
     // quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (that level ÷ quest
     // level − 1), 5–95%: at the quest level 70%, with a good attribute (12–13) 83–90%; half the level 38%; no skill 5%
@@ -708,12 +711,24 @@ innRows: [
     critMult: 2,
     noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves); D-0575 kept: it bridges
                              //   the gap between a merc's hits and cooldowns stay (Withering Blast's 6 s at 4 s: Magic on Regenerating 24% → 16%)
-    evasiveCut: 0.9,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
-    evasiveEvery: 2.5,
-    thornsShare: 1,        // E-0207: 40% of a foe hit per touching hit (was 0.1 with many fast hits; one attack a merc made Thorns nothing)
-    regenPerSec: 0.09,      // combat.md Open details sketch: 3% max HP a second; D-0575: 4.5% (foe max HP × 2/3, merc damage the same: the same bite)
-    typeWeak: 1.5, typeResist: 0.7, typeImmune: 0.35, // D-0295/D-0315 sketch
-    swarmFoes: 5,            // D-0295
+    // D-1000, D-1001, D-1003: every starred mod's bite at 1★ to 5★ (a half star reads halfway, starAt); the star is on the card (Quest.stars).
+    // Regenerating: a foe heals this share of its max HP a second (was a flat 9%). Vampiric: a foe heals this share of the damage its hit
+    // deals. Evasive: the next hit on a foe cut by `cut`, back every `every` s (was 90% every 2.5 s). Thorns: a Melee or Ranged hit on a foe
+    // hurts its attacker this share of the foe's hit (was 1, Melee only); Mirrored: the same for Magic and Spirit hits. Volatile: a slain
+    // foe bursts on the front merc for this share of its max HP. Ethereal: physical damage taken cut by this share. Venomous: a foe's hit
+    // poisons the merc for this share of its max HP a second (P.fight.venomSeconds). Ambush: the squad at half speed for the first s.
+    // Swarm: its first foe is a Guardian with this many times a normal foe's HP (the other four as before). Resist: the resisted
+    // element's damage x this (D-1000: Immune folds into the top stars).
+    modStars: {
+      Regenerating: [0.05, 0.1, 0.2, 0.4, 0.8], Vampiric: [0.1, 0.2, 0.4, 0.8, 1.6],
+      'Evasive cut': [0.4, 0.6, 0.8, 0.9, 0.95], 'Evasive every': [5, 4, 3, 2, 1],
+      Thorns: [0.5, 1, 2, 4, 8], Mirrored: [0.5, 1, 2, 4, 8], Volatile: [0.1, 0.2, 0.4, 0.8, 1.6], Ethereal: [0.3, 0.5, 0.7, 0.85, 0.95],
+      Venomous: [0.02, 0.04, 0.08, 0.16, 0.32], Ambush: [3, 5, 8, 12, 20], Swarm: [2, 3, 5, 8, 12], Resist: [0.7, 0.5, 0.3, 0.1, 0.01],
+    } as Record<string, number[]>,
+    venomSeconds: 3,         // D-1001 (Claude's): a Venomous foe's poison on a merc lasts this long after its last hit (a foe's timer)
+    ambushSpeed: 0.5,        // D-1001: "mercs 1/2 slower for the first x seconds"
+    typeWeak: 2,             // D-1000: Weakness is a flat x2 (was 1.5); Resist reads its star (modStars.Resist)
+    swarmFoes: 5,            // D-0295; D-1000: Swarm stays at most 5 foes
     foeTimer: 3,             // balance.md, D-0561 item 7: each foe hits on a 3 s timer
     bossTimer: 4,            //   the boss on 4 s
     bossShares: 2,           // balance.md: a boss takes two shares of the fight's totals
@@ -839,7 +854,7 @@ innRows: [
     // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod on a quest multiplies its foes' HP and damage by this,
     // measured on the sim with the auto-player's squads (modwin.ts) so each mod's quests win about alike
     // (r7 at 1 each, sim, fights only: hard Swarm 76%, Single target 37%, all 55%; medium Swarm 95%, Regenerating 57%, all 80%)
-    modThreat: { Swarm: 1.5, 'Single target': 0.86, Evasive: 0.96, Thorns: 1.09, Regenerating: 0.745 } as Record<string, number>,
+    modThreat: { 'Single target': 0.86 } as Record<string, number>,
     // E-0043 r8a: the shown odds (board, run screen, auto-player) play the real fight out this many times with HP carried
     // (fight/index.ts playOut; local seeds, never s.rng), stopping at the first count (or half the runs) when every run so far won or every
     // one lost; the analytic estimate below under-read a fight's HP cost 1.3–2.3× (E-0042) and its bins sat up to 20 points off
@@ -891,7 +906,7 @@ innRows: [
     // D-0991 (Claude's proposal, the artifact section 4): an item's upkeep is this share of the quest's pay (its budget) in its good's
     // value (units = share x pay / the good's unit value in gold), x 1/E; a two-good item splits it half and half
     share: 0.08,             // E-0371: 0.12 -> 0.08: a pack is mostly three items, and bought at the Market (2x) a 0.12 pack took 72% of the pay in gold
-    easySlots: false,        // D-0991 (Claude's proposal, the artifact section 11): an easy quest has no item slots
+    easySlots: true,         // D-1001: easy quests may carry items (nothing forbids it; they are easy, so the player rarely bothers)
     bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
     whetstone: 0.25,         // D-0983: +25% damage all quest
     jack: 0.25,              // D-0983: +25% max HP all quest
@@ -902,8 +917,12 @@ innRows: [
     // a hit = share x the carrier's damage a second on one target (hit / cooldown) x cd. Bombs and Explosion hit every foe (perFoe each,
     // so a swarm pays most: Ranged single-target at 3 foes about +24%); Arcana hits the strongest foe (the boss) for `arcana`
     itemCd: 6, bombPerFoe: 0.08, explosionPerFoe: 0.2, arcana: 0.6,
-    coating: 0.3,            // D-0983: +30% damage against the fitting foes (the quest has the mod); the foe it hits loses the mechanic for the fight
-    charm: 0.2,              // D-0983 (Claude's x, the artifact): +20% damage to the squad's mercs of the charm's class
+    // D-1001 (Claude's numbers, to the balancer): a Melee poison's debuff on the foe its carrier hits: `poisonDps` x the carrier's hit a
+    // second in the poison's element, for `poisonSeconds` after the last hit (refreshed by each hit), and that foe's mod off meanwhile
+    poisonDps: 0.2, poisonSeconds: 5,
+    // D-1003: the Spirit blessings, quest-wide for the whole squad (even with the carrier down): Withering rite +10% max HP, Purifying
+    // incense +20% Melee and Ranged damage, Vigil charm +10% attack speed, Null ward +20% Magic and Spirit damage
+    blessHp: 0.1, blessPhysical: 0.2, blessSpeed: 0.1, blessMagic: 0.2,
     // D-0982: the elite mods, [full, softened]: Undying rises at this share of max HP; Ironclad takes this share less damage; Frenzied
     // attacks this many times as fast; Herculean hits this many times as hard
     elite: { Undying: [1, 0.3], Ironclad: [0.6, 0.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,

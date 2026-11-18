@@ -155,9 +155,12 @@ export const FAMILY_TYPES: Record<Exclude<Family, 'Unknown'>, { weak: DamageType
   Beast: { weak: 'Frost', resist: 'Lightning' }, Humanoid: { weak: 'Chaos', resist: 'Fire' },
 };
 
-/** D-0295: the battle mods a quest carries (the family's Weak/Resist/Immune sit on the quest separately). */
-export const BATTLE_MODS = ['Swarm', 'Single target', 'Evasive', 'Thorns', 'Regenerating', 'Boss'] as const;
+/** D-0295, D-1000, D-1001: the battle mods a quest carries (the family's Weak/Resist sit on the quest separately; Warded was cut). */
+export const BATTLE_MODS = ['Swarm', 'Single target', 'Evasive', 'Thorns', 'Regenerating', 'Vampiric', 'Venomous', 'Ambush', 'Volatile', 'Mirrored', 'Ethereal', 'Boss'] as const;
 export type BattleMod = (typeof BATTLE_MODS)[number];
+/** D-1000, D-1001: the mods with a star (1-5, half stars between), plus the family's Resist; Single target, the boss and Weakness (a flat x2) have none. */
+export const STARRED_MODS = ['Swarm', 'Evasive', 'Thorns', 'Regenerating', 'Vampiric', 'Venomous', 'Ambush', 'Volatile', 'Mirrored', 'Ethereal', 'Resist'] as const;
+export type StarredMod = (typeof STARRED_MODS)[number];
 
 /** D-0294 (D-0556 version 3: Leech deleted): the mods on a fighter's one attack. 'to X' conversions are written `{ mod: 'to', type }`. */
 export const ABILITY_MODS = ['Potent', 'Keen', 'Quick', 'Heavy', 'Charging', 'Slow Start', 'Guarded', 'Evasive', 'Cleaving', 'Focused', 'Accurate', 'Warded', 'Wounding', 'Slayer'] as const;

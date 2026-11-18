@@ -4,7 +4,7 @@
 
 import { P, levelValue, workW } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, GOODS, STARRED_MODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName, type StarredMod } from '../data';
 import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, TicketKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
@@ -278,7 +278,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     const p = pick(r, pairs);
     [weak, resist] = p ?? [null, null];
   } else ({ weak, resist } = FAMILY_TYPES[family]);
-  const immune = longQuest(difficulty) && resist !== null && chance(r, q.immuneChance); // D-0310: rare, hard quests (D-0804: and the nightmare)
+  const immune = false; // D-1000: Immune folds into Resist's top stars (no Immune roll)
   // D-0295, D-0310: battle mods picked from a deal of about 4; the boss is in every last fight, so it is not dealt;
   // the pairs in P.quest.modApart never share a quest (Swarm / Single target set the foe count; r5: the stall pairs).
   const deal = shuffle(r, BATTLE_MODS.filter(m => m !== 'Boss')).slice(0, q.modDeal);
@@ -312,8 +312,11 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
       nodes.push({ kind: 'check', skill, pass: { kind: 'grow', amount }, fail, drop: null });
     }
   }
+  // D-1000: a star for every dealt starred mod (an AI swap from the deal keeps one) and the Resist, from the difficulty's list
+  const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
+  for (const m of [...deal, 'Resist'] as string[]) if ((STARRED_MODS as readonly string[]).includes(m)) stars[m as StarredMod] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, star, size, family, weak, resist, immune, mods, nodes, budget,
+    id, difficulty, level, star, size, family, weak, resist, immune, mods, stars, nodes, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
@@ -415,15 +418,16 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
 export interface LockedPlace { difficulty: 'medium' | 'hard' | 'nightmare'; title: string; line: string; next: boolean }
 export function lockedPlaces(s: GameState): LockedPlace[] {
   const out: LockedPlace[] = [], on = (d: Difficulty): boolean => s.quest.board.some(q => q.difficulty === d);
+  const tierOf = (id: string): number => treeOf('War Room').find(x => x.id === id)?.tier ?? 1; // D-1006: the ladder's tiers, from the goods page
   if (!on('medium') && !on('hard')) out.push(mediumOpen(s)
     ? { difficulty: 'medium', title: 'Medium quest', line: "Medium Quests bought: a medium quest comes with next week's board", next: true }
-    : { difficulty: 'medium', title: 'Medium quest', line: "Opens with the War Room's Medium Quests upgrade. Medium and harder quests pay more and take battle items (the Arsenal)", next: false });
+    : { difficulty: 'medium', title: 'Medium quest', line: "Opens with the War Room's Medium Quests upgrade. Medium and harder quests pay more; battle items (the Arsenal) ease them", next: false });
   if (!on('hard')) out.push(hardOpen(s)
     ? { difficulty: 'hard', title: 'Hard quest', line: 'Hard Quests bought: a hard quest comes with next week\'s board', next: true }
-    : { difficulty: 'hard', title: 'Hard quest', line: "Opens with the War Room's Hard Quests upgrade (War Room tier 2)", next: false });
+    : { difficulty: 'hard', title: 'Hard quest', line: `Opens with the War Room's Hard Quests upgrade (War Room tier ${tierOf(HARD_NODE)})`, next: false });
   if (!on('nightmare')) out.push(nightmareOpen(s)
     ? { difficulty: 'nightmare', title: 'Nightmare quest', line: "Nightmare Quests bought: a nightmare quest comes with next week's board", next: true }
-    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier 3). It stays up to ${P.quest.nightmareWeeks} weeks and is replaced once a squad is sent`, next: false });
+    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier ${tierOf(NIGHTMARE_NODE)}). It stays up to ${P.quest.nightmareWeeks} weeks and is replaced once a squad is sent`, next: false });
   return out;
 }
 
