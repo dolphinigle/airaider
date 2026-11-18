@@ -95,7 +95,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 ### Relic slots
 
-- **Exactly one relic slot per building,** Prestige included; housing has its slots instead: a merc has a room relic slot (Morale) and one equipped relic slot, and each thrall's cell has one (D-0427, D-0428). The equipped slot opens for every merc with the Prestige ladder's first relic prize (D-0799; [forge.md](forge.md)). Each slot is gated to a Type; Style and qualities are wants that raise its bonus (D-0300, D-0303, D-0427).
+- **Exactly one relic slot per building,** Prestige included; housing has its slots instead: a merc has a room relic slot (Morale) and one equipped relic slot, and each thrall's cell has one, and each thrall one equipped slot like a merc's (D-0427, D-0428, D-1021). The equipped slot opens for every merc with the Prestige ladder's first relic prize (D-0799; [forge.md](forge.md)). Each slot is gated to a Type; Style and qualities are wants that raise its bonus (D-0300, D-0303, D-0427).
 - **One upgrade, bought at tier 2, opens the slot in every building;** the room-relic and cell-relic upgrades open the room and cell slots (D-0300).
 - **Relics are trinkets:** a small building mod, never what makes a building run. Placed by hand (D-0300, D-0302). Relic rules: [mercs.md](mercs.md).
 

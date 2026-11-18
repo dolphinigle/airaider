@@ -213,7 +213,7 @@ Every relic has the same shape (D-0299, D-0427):
 - **A Material is identified with the same picker as mercs** (D-0299, D-0304): the engine rolls the count of found qualities (1 to 2) and each one's star (on the one fixed curve from 1★, a found-quality lean that applied a floor, capped by its level; D-0464, D-0466); one is completely random; the AI picks the rest from an engine deal and names it from the ticket's text. Without the AI, the engine's deal stands. A Material never holds a Skill quality; the forge adds it (D-0427).
 
 ### Relic slots and the rating
-- **Where:** one relic slot per building and one per thrall's cell (D-0428); a merc has two, a room relic slot (raises Morale) and one equipped relic slot (D-0300, D-0303, D-0427). When each opens: [base.md](base.md).
+- **Where:** one relic slot per building, one per thrall's cell (D-0428) and one equipped slot per thrall, like a merc's (D-1021); a merc has two, a room relic slot (raises Morale) and one equipped relic slot (D-0300, D-0303, D-0427). When each opens: [base.md](base.md).
 - **Slots are Type-gated** (D-0427): each asks for exactly one Type (D-0589), shown as that Type's picture, picked by the engine or the AI (with the AI off, the engine deals it), and takes only a relic of that Type.
 - **Score = Craftsmanship stars + the stars of every wanted quality the relic has,** plus trait bonuses; more is better, nothing caps at a grade (D-0299, D-0300, D-0427).
 - **What a slot wants** (D-0299, D-0303, D-0427): a Type to fit (a gate, not a want), then wants that raise the score:
@@ -284,7 +284,7 @@ None.
 13. A background has no gameplay effect beyond the skill deal (D-0298).
 14. A merc at 0 HP takes 1 injury; each injury is −4 to one attribute until the Infirmary heals it; the 4th injury kills (D-0298, D-0305).
 14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built).
-15. A merc has a room relic slot and one equipped relic slot, both Type-gated; a thrall's cell has one relic slot (D-0300, D-0427, D-0428).
+15. A merc has a room relic slot and one equipped relic slot, both Type-gated; a thrall's cell has one relic slot, and a thrall has one equipped relic slot like a merc's (D-0300, D-0427, D-0428, D-1021).
 16. An Attribute quality on a merc's equipped relic applies to that merc, a fractional amount a star kept in tenths (D-0427, D-0457).
 17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive broken into a thrall (won over into a merc) converts only into a free cell (room), waiting locked until one is free (D-0300, D-0428, D-0857); the overall manpower limit blocks neither a hire nor a conversion, but while the company is over it everyone's Morale (Terror) supports fewer levels (D-0813, D-0815, D-0839, D-0840).
 18. Dismissing removes the merc for good; no action sells a merc (D-0291, D-0301).
