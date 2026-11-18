@@ -147,7 +147,7 @@ effect measured +0.32 / +0.42: not enough alone. The levers are design calls: bi
 
 Designer, verbatim: "balance feedback: ratio usage seems to be really low? is that intentional? eg for 6 mercs only using 0.2 vegetables?"
 
-Then (verbatim): "yea this should be fixed. early game pressure still needs to be there, probably the numbers are bad." Claude's target for the pass: a merc eats about half a unit of its ration good a week, one gatherer on a basic good feeds about 4-5 mercs, the other needs scaled alike.
+Then (verbatim): "yea this should be fixed. early game pressure still needs to be there, probably the numbers are bad." Then, 2026-11-18 (verbatim): "go ahead and do the quest changes, then balance, with the focus of returning the early game pressure we had before. we want pressure throughout game if possible." Claude's target for the pass: a merc eats about half a unit of its ration good a week, one gatherer on a basic good feeds about 4-5 mercs, the other needs scaled alike.
 
 Cause (Claude): not a design goal. D-0936 (E-0368) fixed a Morale point's price at itemWp = c x tier with c = 0.025 WP, so a tier-1 item (the ration included) draws 0.025 WP a merc-week, about 0.03 vegetables; the rations started at 0.15 a merc-week (D-0452, basketQ). Food stopped being the early clock D-0452 meant it to be, and the needs stopped being a real goods sink. Fix in the next pass: raise the draws in units (c, or a separate ration size) so a merc eats a felt amount and a gatherer feeds a handful of mercs, then re-check Morale's price and the Morale-walled window.
 
