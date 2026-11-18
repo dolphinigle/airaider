@@ -4,7 +4,7 @@
 import type { BattleMod, DamageType, Family, SkillName, StarredMod } from '../data/content';
 import type { EliteMod } from '../data/battleItems';
 import type { Item } from './inventory';
-import type { Star, Ticket } from './roster';
+import type { Ticket } from './roster';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
@@ -25,7 +25,6 @@ export interface Quest {
   id: string;
   difficulty: Difficulty;
   level: number;
-  star: Star;
   size: 1 | 2 | 3;         // squad size, set on the card (D-0293)
   family: Family;
   weak: DamageType | null;
@@ -34,7 +33,8 @@ export interface Quest {
   mods: BattleMod[];       // the fights' battle mods (D-0295)
   stars?: Partial<Record<StarredMod, number>>; // D-1000: each starred mod's star (every dealt mod's, so an AI swap keeps one) and the Resist's
   nodes: QuestNode[];      // the line, in order; the last fight holds the boss (D-0305)
-  budget: number;          // value budget (D-0305): drops + gold add up to it as generated
+  wp: number;              // D-1019: a merc's WP the card was dealt at (BASE WP at its level × (1 + the War Room's Effectiveness)): its budget and its items' upkeep read it
+  budget: number;          // value budget (D-0305, D-1019): drops + gold add up to it as generated
   title: string;
   hook: string;
   foeNames: string[];      // 2–3 foe names (AI or fallback, D-0310)

@@ -21,7 +21,7 @@ import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
-import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
+import { awayIds, brokerGold, dealBoard, loanedOut, resolveContracts } from '../contracts';
 import { allUnits, clone, err, findUnit, hash, idNum } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
@@ -79,6 +79,7 @@ export function projectHome(s: GameState): HomeProjection {
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
+  projected.gold += brokerGold(projected); // D-1019, D-1035: the Broker's work, paid as gold (resolveContracts)
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
   return { projected, away, fed, wages, treatment, treatShort, ranEff, decay };

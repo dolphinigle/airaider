@@ -42,7 +42,7 @@ import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName } from '../base';
+import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -781,7 +781,7 @@ export function marketTable(s: GameState, up = 0): { steps: number; rows: number
  * the base's highest tier + 1, most of them goods the base uses or builds with) and the standing goods. D-0795: by chance one of the
  * week's wares is instead a plain Unknown of any kind at the roster's median level (P.roster.marketTicket.none when no Trader worked
  * the stall this week, .trader when one did: worked is read as the star row reads it, the Market's output), and each Market tier's
- * premium shows by chance (.premium), only when a Trader worked it. Every price is P.quest.marketMarkup × value (premium:
+ * premium shows by chance (.premium), only when a Trader worked it. A good's price is its tier's P.quest.goodsMarkup × value (D-1025), an Unknown's P.quest.marketMarkup × value (premium:
  * P.quest.premiumMarkup), so a bought Unknown always costs more than it sells for (D-0300). An Unknown on the stall sells to whoever
  * looks; the small stock (needsTrader false) is the goods among the first P.roster.marketSmallWares wares and the standing goods up
  * to P.roster.marketSmallGoodTier at the smallest bundle (D-0329).
@@ -797,7 +797,7 @@ export function restockMarket(s: GameState): Ware[] {
   // D-0795: an Unknown on the stall can be bought by whoever looks (the Trader's part is that one turns up)
   const ticketWare = (t: Ticket, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader: false });
   // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked; D-0800: on goodValue, the one value
-  const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * goodValue(g) * P.base.wpToGold * marketMult(s, g));
+  const goodsPrice = (g: string, qty: number): number => Math.round(qty * stallGold(g) * marketMult(s, g)); // D-1025: the tier's markup
   const out: Ware[] = [];
   // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
   // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use

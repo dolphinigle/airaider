@@ -111,7 +111,6 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
   const body = <>
     <span className="qb-band">
       <Skulls d={q.difficulty} level={q.level} />
-      <StarRow n={q.star} size="xs" tip={[`Quest star ${starNum(q.star)}`, `Level ${q.level}`]} />
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
     </span>
     <span className="qb-art">

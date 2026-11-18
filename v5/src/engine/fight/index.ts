@@ -92,7 +92,7 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
 export function fightInput(q: Quest, mercs: FightMerc[], foes: Foe[], items?: Record<string, string>, soft?: boolean): FightInput {
   const bless = blessingsOf(items);
   return {
-    level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, ...(q.stars ? { stars: q.stars } : {}), ...(bless.length ? { bless } : {}),
+    level: q.level, mods: q.mods, weak: q.weak, resist: q.resist, ...(q.stars ? { stars: q.stars } : {}), ...(bless.length ? { bless } : {}),
     ...(q.elite ? { elite: q.elite, soft: soft ?? softens(q, items) } : {}), mercs, foes,
   };
 }
@@ -166,7 +166,7 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   // D-0604: and by its share of the quest's enemy budget (fightShare), which carries the difficulty
   const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), fightShare(q, boss)) * (P.quest.sizeThreat[q.size - 1] ?? 1) * (q.foeMult ?? 1); // BT-003: a small squad's foes are stronger per member (the founder alone out-fights the table); D-0406: Foul Weather, Blood Moon, Hero's Welcome
   const shares = count + (boss ? F.bossShares - 1 : 0);
-  const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1) * threat * (shares / (shares - extra)); // D-0406: the extra foes add to the totals
+  const row = levelRow(q.level), g = q.size * threat * (shares / (shares - extra)); // D-0406: the extra foes add to the totals
   const names = q.foeNames.length ? q.foeNames : ['Foe'];
   const plain = Array.from({ length: count - (boss ? 1 : 0) }, (_, i) => names[i % names.length]!);
   // D-0295 ("boss doesnt necessarily sit at the back it depends on the boss"): the boss's place in the line comes from its
@@ -358,8 +358,8 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   // D-0977: each merc's line entry with its item counted (D-1003: the blessings read the whole pack); `spent` its once-a-quest item used already
   const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0), base = Object.fromEntries(line0.map(f => [f.id, f]));
   const soft = softens(q, items), bless = blessingsOf(items);
-  const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, bless, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
-    P.fight, P.items, P.quest.enemyBudget, P.quest.bossShare, P.quest.sizeThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
+  const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, bless, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
+    P.fight, P.items, P.quest.enemyBudget, P.quest.bossShare, P.quest.sizeThreat, P.roster.maxInjuries]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));

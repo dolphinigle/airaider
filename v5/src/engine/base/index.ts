@@ -39,7 +39,7 @@ export type { JobWho } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { LIFT_NODE, PORTIONS_NAME, chainDepth } from './tree';
-export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputShare, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputShare, NEED_OF } from './tree';
 export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening
@@ -87,6 +87,13 @@ export function buildingOutput(s: GameState, name: string): number {
   if (!b) return 0;
   return s.base.output[name] ?? (hasWorkerJob(name) ? 0 : buildingWp(s, name).wp); // D-0857: the Yard's Warden is not its output's worker
 }
+
+/**
+ * D-1019: a building's Effectiveness above 1 (0.25 = +25%) as its last week ran it (base.wp; before its first week, as it stands
+ * now), never under 0. The quest budget reads the War Room's (quest/board questWp), the Contracts Office's offers the office's.
+ */
+export const buildingEff = (s: GameState, name: string): number =>
+  s.base.buildings[name] ? Math.max(0, (s.base.wp[name] ?? buildingWp(s, name)).eff - 1) : 0;
 
 /** Put a unit in the first free room or cell (hire / keep). */
 /**

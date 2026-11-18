@@ -7,7 +7,7 @@ import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicT
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
-import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 import { equipOpen } from './ladder';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -323,7 +323,7 @@ export const materialWp = (s: GameState, mats: string[]): number => mats.reduce(
 export function seedGold(s: GameState, c: Cost): number {
   if (!c.seed) return 0;
   const missing = Math.max(0, c.seed.units - (s.stock[c.seed.good] ?? 0));
-  return missing > 1e-9 ? Math.ceil(missing * P.quest.marketMarkup * goodValue(c.seed.good) * P.base.wpToGold) : 0;
+  return missing > 1e-9 ? Math.ceil(missing * stallGold(c.seed.good)) : 0;
 }
 /** What a cost is short of: Prestige, gold (the seed's Market price included), goods (materials); [] if affordable. */
 export function shortOf(s: GameState, c: Cost): string[] {

@@ -14,12 +14,12 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
+import { buildingEff } from '../base/index';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
-import { starOdds } from '../quest/board';
-import { OFFICE, officeText, payFactor } from '../contracts/index';
+import { OFFICE, brokerGold, officeText } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
 import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, innSteps, marketTable, rowMeanStar, timesText } from '../roster/index';
 import { choices, step } from '../index';
@@ -67,16 +67,16 @@ export const stepName = (name: string, tier: number): string => (tier <= 1 ? nam
 
 export type KeyKind = 'need' | 'goods' | 'prestige' | 'housing' | 'service';
 /** What a building's one key number is, in its own unit (research-screen.md "The WP gauge"): a need a merc, goods a week, the ◆ it
- *  holds, rooms or cells, and for a Quests building what its work raises (the board's 2★ odds, a recruit's or an Unknown's mean
- *  star, a lesson's XP, the contracts' pay). Never "work" or "WP". */
+ *  holds, rooms or cells, and for a Quests building what its work raises (quest pay, a recruit's or an Unknown's mean
+ *  star, a lesson's XP, the Broker's gold). Never "work" or "WP". */
 export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: string }
 const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
-  'War Room': { label: '2★ quest odds', icon: '⭐', unit: '%' },
+  'War Room': { label: 'quest pay', icon: '🪙', unit: '% more' }, // D-1019: its Effectiveness raises the reward budget
   Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
   Market: { label: 'Unknowns ★', icon: '⭐', unit: 'on average' },
   'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
   'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
-  'Contracts Office': { label: 'contract pay', icon: '🪙', unit: '% more' },
+  'Contracts Office': { label: 'Broker gold', icon: '🪙', unit: 'a week' }, // D-1019, D-1035: the Broker's work, paid as gold
 };
 export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
@@ -93,7 +93,7 @@ const multWord = ofWord;
 function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
   switch (name) {
-    case 'War Room': return Math.round(starOdds(p) * 100);
+    case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
     case 'Inn': return r1(rowMeanStar(innSteps(p)));
     case 'Market': { const t = marketTable(p); return r1(rowMeanStar(t.steps, t.rows)); } // D-0770
     case 'Training Ground': {
@@ -101,7 +101,7 @@ function serviceValue(s: GameState, name: string): number {
       return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m), 0) / ts.length) : 0;
     }
     case 'Training Pit': return pitXp(s);
-    case 'Contracts Office': return Math.round((payFactor(p) - 1) * 100);
+    case 'Contracts Office': return brokerGold(p);
     default: return buildingKey(s, name).value;
   }
 }
@@ -235,7 +235,7 @@ export function sourceOf(s: GameState, good: string): { makers: { building: stri
   const g = GOODS[good], pm = projectedState(s).base.made;
   const makers = (g?.sources ?? []).map(x => ({ building: x.building, built: !!s.base.buildings[x.building] }));
   const made = makers.some(m => (pm[m.building]?.[good] ?? 0) > EPS);
-  return { makers, market: Math.ceil(P.quest.marketMarkup * goodValue(good) * P.base.wpToGold), made };
+  return { makers, market: Math.ceil(stallGold(good)), made };
 }
 /** The amber "no <good> yet" note and its sources for a node that consumes goods none of which is in stock or made this week. */
 function goodsNote(s: GameState, goods: string[]): { note: string | null; sources: string[] } {
@@ -327,10 +327,10 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
         return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
       }
-      // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (the War Room's 2★ odds, what it opens). D-0666: no ◆ by itself
+      // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
       const parts = [raisesText(rs)];
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
-      if (name === 'War Room') parts.push(`+${Math.round(P.quest.warRoomStarPerTier * 100)}% 2★ quest odds`);
+      if (name === 'War Room') parts.push('quests pay more with its Effectiveness'); // D-1019
       if (opened) parts.push(opened);
       return { effect: e('eff', 'building', Math.round(P.base.tierStepMod * 100), '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };
     }
@@ -719,7 +719,7 @@ function lend(s: GameState, c: Cost | null): GameState {
   if (!c) return s;
   let t = s;
   const sg = c.seed ? Math.max(0, c.seed.units - (s.stock[c.seed.good] ?? 0)) : 0;
-  const goldGap = c.gold - s.gold + (sg > EPS ? Math.ceil(sg * P.quest.marketMarkup * goodValue(c.seed!.good) * P.base.wpToGold) : 0);
+  const goldGap = c.gold - s.gold + (sg > EPS ? Math.ceil(sg * stallGold(c.seed!.good)) : 0);
   if (goldGap > 0) t = { ...t, gold: s.gold + goldGap };
   const wpGap = c.wp - materialWp(s, c.materials);
   if (wpGap > EPS && c.materials.length) { const g = c.materials[0]!; t = { ...t, stock: { ...t.stock, [g]: (t.stock[g] ?? 0) + wpGap / goodValue(g) + EPS } }; }

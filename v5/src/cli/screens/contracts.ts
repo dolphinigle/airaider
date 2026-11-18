@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText, endWeekSummary,
+  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, brokerGold, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText, endWeekSummary,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -14,7 +14,7 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
   const head = `  ${n}. ${KIND[o.kind]}`;
   const state = o.status === 'done' ? ` · DONE: ${o.result ?? ''}` : o.status === 'declined' ? ' · declined' : '';
   if (o.kind === 'supply') {
-    const have = s.stock[o.good] ?? 0, per = Math.round(supplyUnit(o.good, payFactor(s)));
+    const have = s.stock[o.good] ?? 0, per = Math.round(supplyUnit(o.good));
     return [`${head}: ${o.text} (about ${per} gold a unit; you have ${r1(have)}${o.status === 'open' ? have + 1e-9 >= o.qty ? ': ca' + n + ' delivers' : `: short ${r1(o.qty - have)}` : ''})${state}`];
   }
   if (o.kind === 'loan') {
@@ -36,9 +36,9 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
 const CONTRACTS: Render = s => {
   const b = s.base.buildings[OFFICE];
   if (!b) return [closedReason(s)];
-  const c = s.contracts, broker = b.jobs[0]?.workers.map(id => s.roster.mercs.find(m => m.id === id)).filter(Boolean) ?? [];
+  const c = s.contracts, broker = b.jobs[0]?.workers.map(id => s.roster.mercs.find(m => m.id === id)).filter(Boolean) ?? [], pay = officePay(s);
   const out = [
-    `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Broker ${broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : '(none: a Broker adds pay)'} · pay x${payFactor(s).toFixed(2)}${broker.length ? ` (output last week ${r1(s.base.output[OFFICE] ?? 0)} WP, +${Math.round(P.contracts.payPerWp * 100)}% a WP above 1, cap x${P.contracts.payCap})` : ''} · ${boardSize(s)} offers a week`,
+    `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Broker ${broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : '(none: a Broker turns work into gold)'} · every offer pays +${pay.gold} gold over its worth (Effectiveness +${Math.round(pay.eff * 100)}%, on target at +${Math.round(pay.target * 100)}% for Threat Lv ${pay.level})${broker.length ? ` · Broker's work last week ${r1(s.base.output[OFFICE] ?? 0)} WP: ${brokerGold(s)} gold` : ''} · ${boardSize(s)} offers a week`,
     ...officeLines(s).map(l => `  ${l}`), // D-0644: what the office deals at its tier, and what the next tier step gives
     ...(workDoes(s, OFFICE) ?? []).map(l => `  ${l}`), // what the Broker's work buys, in the open (D-0664)
     `Supply, Relic and Captive buyer deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week; a Captive buyer stands until its last week (${P.contracts.captiveWeeks} weeks), so a captive can train toward it at the Training Pit.`,

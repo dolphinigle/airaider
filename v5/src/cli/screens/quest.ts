@@ -32,7 +32,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
   const rs = q.resist ? modStar(q, 'Resist') : 0;
   const type = q.weak || q.resist ? ` · ${q.weak ? `weak ${typeLabel(q.weak)} (x${P.fight.typeWeak})` : ''}${q.weak && q.resist ? ', ' : ''}${q.resist ? `resists ${typeLabel(q.resist)} ${starWord(rs)} (${modText('Resist', rs)})` : ''}` : ' · no weak/resist';
   const out = [
-    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} ${starText(q.star)} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
+    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
     ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
     `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
     `     mods: ${modChips(q).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''} (${c.text})`).join(' · ') || 'none'} · gold ${questGold(q)} · budget ${q.budget}`,
@@ -112,7 +112,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const line = run.quest.nodes.map((n, i) => `${i === run.at ? '▶' : i < run.at ? '✓' : ' '}${n.kind === 'fight' ? (n.boss ? 'BOSS' : 'F') : `C:${n.skill}`}${n.drop ? '*' : ''}`).join(' ');
     return [
       tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
-      `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} ${starText(run.quest.star)} · ${line}`,
+      `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
       `Mods: ${modChips(run.quest).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''}`).join(' · ') || 'none'}`,
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
       ...(run.items ? [`Packed: ${Object.entries(run.items).map(([u, i]) => `${unitName(s, u)} ${BATTLE_ITEM[i]?.name}${run.spent?.[u] ? ' (used)' : ''}`).join(' · ')}${run.quest.elite ? ` · ${run.quest.elite} ${run.soft ? 'softened' : 'in full'}` : ''} · upkeep ${packText(run.upkeep ?? {})}`] : run.quest.elite ? [`Elite: ${run.quest.elite} in full (no softener packed)`] : []),
@@ -139,7 +139,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const m = s.quest.market, b = s.base.buildings.Market;
     const trader = traderAtWork(s), closed = !!b && b.tier < placeTier('Market'), away = !trader && !closed && (b?.jobs[0]?.workers.length ?? 0) > 0;
     // D-0329, D-0795: without a Trader the small stock of goods sells; the Trader opens the full goods stall; an Unknown that shows sells to anyone
-    const out = [merchantStall(s) ? `Travelling Merchant's stall (event: every ware sells with no Trader${b ? '' : ', no Market built'}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : b ? `Market stall (${trader ? 'Trader at work: the full stall' : `${away ? 'the Trader is away on the quest' : closed ? `no Trader place until Tier ${placeTier('Market')}` : 'no Trader'}: the small stock of goods`}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : 'No Market built: selling only.'];
+    const out = [merchantStall(s) ? `Travelling Merchant's stall (event: every ware sells with no Trader${b ? '' : ', no Market built'}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×, premium ${P.quest.premiumMarkup}×` : b ? `Market stall (${trader ? 'Trader at work: the full stall' : `${away ? 'the Trader is away on the quest' : closed ? `no Trader place until Tier ${placeTier('Market')}` : 'no Trader'}: the small stock of goods`}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×, premium ${P.quest.premiumMarkup}×` : 'No Market built: selling only.'];
     if (b || merchantStall(s)) out.push(marketTicketText(s));
     if (isHalt(s)) out.push(`Winter: food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {

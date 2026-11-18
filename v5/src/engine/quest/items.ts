@@ -1,6 +1,6 @@
 // engine/quest/items: battle items on the quest screen (D-0977, D-0978, D-0979, D-0990, D-0991, D-0993; the Quest Rework artifact).
 // The Arsenal (a staffless building) unlocks them by its upgrades; on a medium or harder quest each merc going may pack one item
-// it can carry. Battle items are not goods (D-0993): a packed item's upkeep, a share of the quest's pay in its goods, x 1/E of the
+// it can carry. Battle items are not goods (D-0993): a packed item's upkeep, its tier's share of a merc's WP in its goods (D-1019), x 1/E of the
 // Arsenal, comes out of the week's stock as the week resolves (base runHomeWork's first draw), and an item the stock cannot
 // cover cannot be picked. Pure reads plus the packItem command; the fight effects are fight/sim.ts and quest/run.ts.
 
@@ -42,11 +42,12 @@ const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
 const up1 = (x: number): number => Math.ceil(x * 10 - EPS) / 10; // stock is decimal (D-0301); a cost rounds up to a tenth
 
 /**
- * D-0991 (Claude's proposal, the artifact section 4): an item's upkeep on this quest, good -> units: P.items.share x the quest's pay
- * (its value budget) in its good's value, a two-good T4 item half in each (D-0982 item 5), x 1/E of the Arsenal (D-0978).
+ * D-1019, D-1035 (balance-numbers.md "Quest reward budgets"): an item's upkeep on this quest, good -> units: its tier's share of a
+ * merc's WP on the card (P.quest.itemWp x Quest.wp, the same number the budget's balanced pack is priced at) in its good's value,
+ * a two-good T4 item half in each (D-0982 item 5), x 1/E of the Arsenal (D-0978).
  */
-export function itemCost(s: GameState, q: Pick<Quest, 'budget'>, d: BattleItemDef): Record<string, number> {
-  const e = arsenalE(s), each = (P.items.share * q.budget) / d.goods.length;
+export function itemCost(s: GameState, q: Pick<Quest, 'wp'>, d: BattleItemDef): Record<string, number> {
+  const e = arsenalE(s), each = ((P.quest.itemWp[d.tier - 1] ?? 0) * q.wp * P.base.wpToGold) / d.goods.length;
   return Object.fromEntries(d.goods.map(g => [g, Math.max(0.1, up1(each / unitGold(g) / e))]));
 }
 /** The goods a pack takes, summed (good -> units). */
