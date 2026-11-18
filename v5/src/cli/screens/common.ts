@@ -2,13 +2,21 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isBattleSkill } from '../../engine/data';
-import { P, supported, attackOf, jobWho, lockText, bestSkill, canLevelUp, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, xpToNext, starRarity } from '../../engine/index';
+import { P, supported, attackOf, jobWho, lockText, bestSkill, canLevelUp, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, xpToNext, starRarity, skillXpGroups, skillXpText } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
 export type Render = (s: GameState, view?: string[]) => string[];
 
 export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+/**
+ * D-1020: the 'SKILL XP' block (quest-finished and end-week screens, as the GUI's): a line per unit that trained a skill or tried to,
+ * each skill with its gain, its sources, a level-up and its bar; `only` those units, `did` what each did this week.
+ */
+export function skillXpLines(s: GameState, head: string, only?: readonly string[], did?: (id: string) => string): string[] {
+  const groups = skillXpGroups(s, only);
+  return [`  ✦ ${head}`, ...(groups.length ? groups.map(g => `    ${g.name}${did ? ` (${did(g.unit)})` : ''}: ${g.rows.map(skillXpText).join(' · ')}`) : ['    no skill trained'])];
+}
 export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id)?.name ?? id;
 
 

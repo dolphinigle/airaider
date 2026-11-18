@@ -123,7 +123,7 @@ export function trainCaptives(s: GameState, ev: GameEvent[]): string[] {
   if (out <= 0) return [`Training Pit: no Trainer at work, ${seated.length} captive lesson${seated.length === 1 ? '' : 's'} paused.`];
   return seated.map(c => {
     const k = c.pitSkill!, sk = c.skills[k]!, before = sk.level, xp = Math.round(out * P.captives.xpPerWp);
-    gainSkillXp(c, k, xp, ev);
+    gainSkillXp(c, k, xp, ev, 'pit');
     ev.push({ t: 'xp', unit: c.id, amount: xp, skill: k, text: `${c.name} (captive) +${xp} ${k} XP at the ${PIT}.` });
     return `Training Pit: ${c.name} (captive) ${k} +${xp} XP${sk.level > before ? ` (${k} reaches ${sk.level})` : ` (${round1(sk.xp)}/${P.roster.skillXpToNext[sk.level] ?? '-'})`}.`;
   });

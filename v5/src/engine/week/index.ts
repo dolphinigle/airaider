@@ -8,11 +8,12 @@
 //   phase 'run'    go / go all (quest module; D-0730: no Retreat); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, decayWeek, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
+import type { SkillName } from '../data/content';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
@@ -21,7 +22,7 @@ import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
 import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
-import { allUnits, clone, err, hash, idNum } from '../util';
+import { allUnits, clone, err, findUnit, hash, idNum } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
@@ -314,6 +315,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const net: Record<string, number> = {}; // the designer (2026-11-09): the report's overall plus and minus of each good
   for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) { const d = (s.stock[g] ?? 0) - (stock0[g] ?? 0); if (Math.abs(d) > 1e-9) net[g] = d; }
   const skillUps = reportSkillUps(s, ev.slice(ev0)); // D-0543: the skills raised this week (work, lessons, quest use, loans)
+  const skillXp = reportSkillXp(s, ev.slice(ev0), skillUps); // D-1020: every skill trained this week, its source and its bar
   const report: WeekReport = {
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
@@ -323,6 +325,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
     skillUps,
+    skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     forged: forged ? { relic: forged.relic, expected: forged.expected, work: forged.work, need: forged.need, gold: forged.gold, by: forged.by } : null, // D-0802: the relic the Forge made, for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
@@ -358,6 +361,39 @@ function reportSkillUps(s: GameState, evs: GameEvent[]): ReportSkillUp[] {
     if (e.t !== 'skillUp' || !ids.has(e.unit)) continue;
     const o = out.find(x => x.unit === e.unit && x.skill === e.skill);
     if (o) o.to = Math.max(o.to, e.level); else out.push({ unit: e.unit, skill: e.skill, from: e.level - 1, to: e.level });
+  }
+  return out;
+}
+
+/**
+ * D-1020: the week's skillXp events summed per unit and skill (mercs and thralls; a captive's Pit lessons are the report's Pit
+ * lines): the XP the bar took, how many of each source, the level before (from the week's skill level-ups) and after, the bar after,
+ * and the last stop. A skill that levelled with no XP this week (support caught up, D-0390) gets its row too.
+ */
+function reportSkillXp(s: GameState, evs: GameEvent[], ups: ReportSkillUp[]): ReportSkillXp[] {
+  const ids = new Set(allUnits(s).map(m => m.id)), out: ReportSkillXp[] = [];
+  const row = (unit: string, skill: string): ReportSkillXp => {
+    let o = out.find(x => x.unit === unit && x.skill === skill);
+    if (!o) out.push(o = { unit, skill, gained: 0, from: 0, level: 0, xp: 0, need: null, why: {} });
+    return o;
+  };
+  for (const e of evs) {
+    if (e.t !== 'skillXp' || !ids.has(e.unit)) continue;
+    const o = row(e.unit, e.skill);
+    o.gained += e.gained;
+    o.level = e.level; o.from = o.from || e.level; o.xp = e.xp; o.need = e.need;
+    if (e.why) o.why[e.why] = (o.why[e.why] ?? 0) + 1;
+    if (e.slowed) o.slowed = true;
+    if (e.stop) o.stop = e.stop; else delete o.stop;
+  }
+  for (const u of ups) if (findUnit(s, u.unit)?.skills[u.skill as SkillName]) row(u.unit, u.skill).from = u.from;
+  // the bar as the week left it (a level-up at the week's end, D-0544, moves a held bar on): a stop that no longer holds is dropped
+  for (const o of out) {
+    const m = findUnit(s, o.unit), sk = m?.skills[o.skill as SkillName];
+    if (!m || !sk) continue;
+    const bar = skillBar(m, o.skill as SkillName);
+    Object.assign(o, { level: sk.level, xp: bar.xp, need: bar.need });
+    if (o.stop && !bar.full && !bar.frozen && sk.level < P.roster.maxLevel) delete o.stop;
   }
   return out;
 }

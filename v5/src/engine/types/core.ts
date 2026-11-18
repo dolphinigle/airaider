@@ -140,11 +140,23 @@ export interface WeekReport {
   notes?: ReportNote[];                  // D-0600: the week's speakers: up to two held mercs first (D-0607), then the 2–3 most notable things, each with its speaker (flavor only, D-0467)
   heldMore?: string[];                   // D-0607: the held mercs past the two who speak (unit ids): one compact red line under the dialogue
   skillUps?: ReportSkillUp[];            // D-0543: each skill a merc or thrall raised this week (from the week's skillUp events)
+  skillXp?: ReportSkillXp[];             // D-1020: each skill a merc or thrall trained this week, or tried to (from the week's skillXp events)
   combined?: { relic: string } | null;   // D-0968: the relic the Warehouse combined this week (the foresee copy's AI name, week/index.ts prepareWeek)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */
 export interface ReportSkillUp { unit: string; skill: string; from: number; to: number }
+/** D-1020: where a skill's XP came from. */
+export type SkillXpWhy = 'fight' | 'check' | 'work' | 'lesson' | 'loan' | 'item' | 'pit';
+/**
+ * D-1020: one skill's XP this week for one unit, summed from the week's skillXp events: the XP the bar took, the sources (how many
+ * fights, checks, work weeks, lessons), the level before and after (a level-up when they differ, skillUps included) and the bar after;
+ * `slowed` some of it came past the soft star cap; `stop` the D-0390 stop that kept some or all of it ("waits for Brenna's Lv 7").
+ */
+export interface ReportSkillXp {
+  unit: string; skill: string; gained: number; from: number; level: number; xp: number; need: number | null;
+  why: Partial<Record<SkillXpWhy, number>>; slowed?: boolean; stop?: string;
+}
 
 /** D-0540: what a unit did this week, the key of its report comment. */
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';

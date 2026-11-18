@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor } from '../../engine/index';
+import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
@@ -20,6 +20,7 @@ import type { ScreenProps } from './props';
 import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, useUnitCard, type BadgeSpec } from '../kit';
 import './results.css';
 import { SkillIcon } from '../SkillIcon';
+import { SkillXpBlock } from './SkillXpBlock';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
 const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
@@ -183,6 +184,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
           icon={<span className="find-icon">{KIND_ICON[x.ticket.kind]}<Badge kind="new" tip={['Rare find', `Lv ${x.ticket.level}`]} /></span>} title={x.headline} />
       ))}
       <Checks s={s} />
+      <SkillXpBlock s={s} only={run.squad.filter(id => !run.deaths.includes(id))} rule={QUEST_XP_RULE} /> {/* D-1020 */}
       {/* each living merc's short comment (the designer, 2026-11-09): the run call's line, else the stock line */}
       {(() => {
         const notes = run.squad.filter(id => !run.deaths.includes(id)).map(id => s.roster.mercs.find(x => x.id === id)).filter((m): m is Merc => !!m).map(m => ({ m, n: levelNote(s, m) }));

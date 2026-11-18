@@ -885,4 +885,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1017](D-1017-prestige-job-places-scribe-1-courtier-1-gladiator-2-nine-in-.md) | "Prestige Job places: Scribe 1, Courtier 1, Gladiator 2, nine in all" | accepted | designer | 2026-11-18 |
 | [D-1018](D-1018-gold-levels-are-one-endless-sink-per-good-on-production-gold.md) | "Gold levels are one endless sink: per good on production, gold only; per building elsewhere, also holding Prestige" | accepted | designer | 2026-11-18 |
 | [D-1019](D-1019-war-room-and-contracts-office-effectiveness-raise-the-reward-budget-quest-stars-retired.md) | The War Room's and the Contracts Office's Effectiveness raise their reward budgets; quest stars are retired | accepted | designer | 2026-11-18 |
+| [D-1020](D-1020-the-quest-finished-and-end-week-screens-show-every-skill-xp-.md) | The quest-finished and end-week screens show every skill XP gain, its source, and why a gain came to nothing | accepted | designer | 2026-11-18 |
 <!-- index:end -->

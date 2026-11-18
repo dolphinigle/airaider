@@ -5,7 +5,7 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
-import { r1, unitName, type Render } from './screens/common';
+import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';
 import { ROSTER_SCREENS } from './screens/roster';
@@ -99,9 +99,10 @@ function xpLines(s: GameState): string[] {
   });
   // D-0544: the automatic level-ups, one line each
   const lvRows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = xp[m.id]?.leveled; return lv ? [`  ⤒ ${m.name}: level ${lv.from} → ${lv.to}`] : []; });
-  // D-0543: the week's skill level-ups, one line each
-  const upRows = ups.length ? [`  Skill level-ups: ${ups.length}`, ...ups.map(u => `    ${unitName(s, u.unit)}: ${u.skill} ${u.from} → ${u.to}`)] : [];
-  return rows.length || upRows.length ? [`  XP this week:${lvRows.length ? ` ⤒ ${lvRows.length} levelled up` : ''}`, ...lvRows, ...rows, ...upRows] : [];
+  // D-1020 (D-0543's level-ups marked in it): every skill trained this week, by unit, with what the unit did
+  const did = (id: string): string => { const x = xp[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; };
+  const skillRows = r.skillXp?.length ? skillXpLines(s, `SKILL XP this week${ups.length ? ` (▲ ${ups.length} skill level-up${ups.length === 1 ? '' : 's'})` : ''}:`, undefined, did) : [];
+  return [...(rows.length || lvRows.length ? [`  XP this week:${lvRows.length ? ` ⤒ ${lvRows.length} levelled up` : ''}`, ...lvRows, ...rows] : []), ...skillRows];
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {

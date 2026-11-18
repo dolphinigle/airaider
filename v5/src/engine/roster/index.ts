@@ -19,7 +19,7 @@ import {
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
@@ -1122,23 +1122,43 @@ export function lessonWeeks(m: Merc, skill: SkillName, goal: number, xpPerWeek: 
  * next, then ×0.002 (D-0298 sketch), so a skill gets one, rarely two, levels past its star. D-0390: the bar holds one level's
  * worth at the skill's top and takes no more; a skill above what Morale supports gains nothing until support catches up.
  */
-export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameEvent[]): void {
+export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameEvent[], why?: SkillXpWhy): void {
   const sk = m.skills[skill];
-  if (!sk || amount <= 0 || sk.level >= P.roster.maxLevel) return;
-  const top = skillTop(m);
-  if (sk.level > top) return; // D-0390: earned above support: no XP accrues
+  if (amount <= 0) return;
+  // D-1020: a check taken in a skill the unit does not hold trains nothing; said, so the player sees why
+  if (!sk) { ev.push({ t: 'skillXp', unit: m.id, skill, gained: 0, level: 0, xp: 0, need: null, ...(why ? { why } : {}), stop: 'not learned', text: `${m.name}'s ${skill} no XP: not learned.` }); return; }
+  const top = skillTop(m), max = P.roster.maxLevel;
+  // D-1020: every gain is an event, the ones that come to nothing too, with the stop in the player's words
+  let got = 0, slowed = false;
+  const say = (stop?: string): void => {
+    const need = sk.level >= max ? null : skillXpNeed(sk.level), bar = need == null ? `Lv ${sk.level}` : `Lv ${sk.level}, ${Math.round(sk.xp)}/${need}`;
+    ev.push({ t: 'skillXp', unit: m.id, skill, gained: got, level: sk.level, xp: sk.xp, need, ...(why ? { why } : {}), ...(slowed ? { slowed } : {}), ...(stop ? { stop } : {}),
+      text: `${m.name}'s ${skill} ${got > 0 ? `+${round1(got)} XP` : 'no XP'} (${bar})${slowed ? ', slowed past its ★ cap' : ''}${stop ? `: ${stop}` : ''}.` });
+  };
+  const stopWhy = (): string => (top >= m.level ? (m.level >= max ? `Lv ${max} is the most` : `waits for ${m.name}'s Lv ${m.level + 1}`) : `${m.thrall ? 'Terror' : 'Morale'} supports Lv ${top}`);
+  if (sk.level >= max) return say(`Lv ${max} is the most`);
+  if (sk.level > top) return say(stopWhy()); // D-0390: earned above support: no XP accrues
   const rate = (lv: number): number => skillRate(sk.star, lv);
   // each level's XP is taken at that level's rate, so a carry never crosses the star cap at the full rate
   let raw = amount;
   while (raw > 0 && sk.level < top) {
     const c = rate(sk.level), need = skillXpNeed(sk.level) - sk.xp;
-    if (raw * c < need) { sk.xp += raw * c; return; }
+    if (c < 1) slowed = true;
+    if (raw * c < need) { sk.xp += raw * c; got += raw * c; return say(); }
     raw -= need / c;
+    got += need;
     sk.xp = 0;
     sk.level++;
     ev.push({ t: 'skillUp', unit: m.id, skill, level: sk.level, text: `${m.name}'s ${skill} reaches ${sk.level}.` });
   }
-  if (raw > 0) sk.xp = Math.min(sk.xp + raw * rate(sk.level), skillXpNeed(sk.level) * P.roster.xpBank); // D-0390: at its top it holds one level's XP
+  if (raw > 0) {
+    const was = sk.xp, room = skillXpNeed(sk.level) * P.roster.xpBank;
+    if (rate(sk.level) < 1) slowed = true;
+    sk.xp = Math.min(sk.xp + raw * rate(sk.level), room); // D-0390: at its top it holds one level's XP
+    got += sk.xp - was;
+    return say(sk.xp >= room - 1e-9 ? `bar full, ${stopWhy()}` : undefined);
+  }
+  say();
 }
 
 // ------------------------------------------------------------ choices and commands
@@ -1324,7 +1344,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     // would give (D-0389: students earn the character XP the bar permits).
     if (w.note === 'lesson' && w.skill && m.skills[w.skill as SkillName]) {
       const k = w.skill as SkillName;
-      gainSkillXp(m, k, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, k, w.target ?? P.roster.maxLevel)), ev);
+      gainSkillXp(m, k, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, k, w.target ?? P.roster.maxLevel)), ev, 'lesson');
       add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1)));
       continue;
     }
@@ -1336,7 +1356,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     }
     add(m.id, p.workXp * (1 + p.workXpPerLevel * (m.level - 1))); // balance.md: rises with level, as quest XP does (E-0039 r2)
     const k = job?.skill ?? (w.building === FORGE && w.skill && m.skills[w.skill as SkillName] ? w.skill as SkillName : null); // D-0802: the Forger's ordered Type's skill
-    if (k) gainSkillXp(m, k, p.skillXpWork, ev);
+    if (k) gainSkillXp(m, k, p.skillXpWork, ev, 'work');
   }
   const run = s.quest.run;
   if (questRan && run) {
@@ -1347,7 +1367,8 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
       const m = s.roster.mercs.find(x => x.id === id);
       if (m) for (const u of used) {
         const k = u.replace(/^fight:/, '');
-        gainSkillXp(m, k as SkillName, isBattleSkill(k) || k !== u ? p.skillXpFight : p.skillXpCheck, ev);
+        const fight = isBattleSkill(k) || k !== u;
+        gainSkillXp(m, k as SkillName, fight ? p.skillXpFight : p.skillXpCheck, ev, fight ? 'fight' : 'check');
       }
     }
   }
