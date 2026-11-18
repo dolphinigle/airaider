@@ -3,7 +3,42 @@ How this game gets balanced, end to end: the goals, the player model, the order 
 
 **Everything here is a guideline unless section 1 lists it as a hard rule.** A budget, a share, a tier's frame or a target is where a number starts. The balancer moves or breaks one when play needs it and writes down why (D-0920, D-0921, D-0925). **No code value is typed on this page:** a formula names its `params.ts` key (`P.section.name`), and today's values are generated into [balance-numbers.md](balance-numbers.md) "In the code today". That page also holds the root targets a pass sets and the numbers derived from them.
 
+## 0. Start here: balancing the game (the handover for every "balance the game" session)
+
+Written 2026-11-18 at the end of the walkthrough the designer led, for a FRESH session (the designer: "im going to turn you over to a FRESH SESSION to do the balancing. do handover properly too, for this handover and any future "blanace the game" calls."). Read this section, then the rest in the order below, before touching a number.
+
+**Read, in order:**
+1. This section.
+2. Section 3 step 3 in full: the method, every lesson in the designer's own words, and "A pass, step by step, with the tuning loop". Its first item, THE KEY, sums up every lesson.
+3. [balance-numbers.md](balance-numbers.md) "Root targets": the key table (every level 1-21), its notes (the rulings that shaped it), which numbers are fixed / tunable / derived, every Effectiveness source and its split, the quest reward budgets.
+4. `tools/balance-table.mjs`: the tunables at its head, the derivation below; `node tools/balance-table.mjs` prints the tables pasted into balance-numbers.md.
+5. Section 6 "Combat odds": the one quest table (multiplier, balanced pack, win rates by pack).
+6. `docs/NOW.md`, [balancer-todo.md](../balancer-todo.md) and `AGENTS.md` (the working and machine rules).
+
+**The rules that matter most** (each is in section 3 step 3 in the designer's words):
+- **MATH AND DERIVE, never "playtest and get a feel".** Every number comes from the key table and the tunables by calculation.
+- **Tune a TUNABLE, never a derived number,** in both loops: on paper (derive → check the indicators → move the most correct tunable → derive again) and in the fast simulation (a miss against the targets → the most correct tunable; a miss no tunable explains → a missing formula or variable: fix the math).
+- **The indicator** is a slot that misses its budget, a number completely off, a row that does not sum, an unlock its level cannot afford. **The fix** is the MOST CORRECT number, traced through the chain, never the easiest.
+- **NO BENCHMARKING until the numbers are in decent shape:** math only, then fast math-based simulation (20+ rounds, under a second each), then at most ONE bench, optional.
+- **Never ask the designer what the table computes** (Morale to level, the Prestige rungs, thrall numbers: thralls are pegged to mercs). Set the targets yourself; the designer judges play, not numbers.
+- **A playtest smooths rough edges and checks the formulas;** a big issue in play is a broken formula: find where the math broke and fix it.
+- **A new feature is not balanced until it has its place in the key table:** say what it is in WP terms (production: a share of the manpower split; consumption: a Morale or Prestige kind, changing the kinds and completeness; progression: a one-time cost in weeks of progression; an Effectiveness source: a share of a row's target; an exchange: not consumption; a quest reward or drop: inside the quest budget) and give it its row before its numbers. Things that are not WP (combat odds, variance, events, information) get their own targets, as combat odds have, and only their payoffs count in WP. (Designer, on Claude's proposal of this rule: "Ok. save and record.")
+
+**What went wrong before** (so it is not repeated): benches and the auto-player used as the tuning tool (4 variants in 40 minutes); a "paper budget" that only measured numbers already picked; targets proposed to the designer instead of set; gold multiples set by hand; guides (the 1/2/4/8 frame) treated as facts and off-budget recipes left as designer questions; passes budgeted by round count and 120-week runs while searching; no key table (no manpower, no Morale / Prestige split, per merc vs per company mixed); goods valued by the cheapest recipe and recipe inputs counted twice; the easiest number fixed instead of the most correct; completeness derived from guessed values instead of set; staff assumed beyond the real places; questions asked that the table answers.
+
+**Balance pass 1, the work now** (quick and rough, so the designer can playtest on a NEW GAME):
+1. Extend `tools/balance-table.mjs` to derive the rest from the tunables: each Morale kind's goods budget (tiered-up goods sharing the upper tier's budget, counted once) → unit sizes and recipe amounts; goods' values ((inputs + work) × (1 + the 5% production bonus), every recipe equally effective, cheaper inputs yield fewer units); battle items' values from the quest budget's shares (T1/T2 ⅓, T3 1×, T4 3× a merc's WP at the tier's level); Morale points to supported level; each Prestige rung's price and manpower (from the manpower curve); every Effectiveness source's size, cap, price and unlock level (each unlock at the level it is first bought, priced to be just affordable there; the relic's bonus steeper than linear with a higher cap, balance-numbers.md); progression speed (weeks a level, your tunable) → every one-time cost; the quest reward budgets; gold at 10 a WP.
+2. Tune on paper to no indicator left.
+3. Write the derived numbers into `v5/src/engine/params.ts` and the data, each citing its row; delete what they replace (`base.goodValueWp`, `base.chainPremium`, the old spine).
+4. Simulate fast (reuse the stopped pass's simulator, `code/balance-quick` 8765fea16 in `/home/irvan/airaider-balq`, E-0374 `sim.ts`, `paper.ts`, `probe.ts`; its numbers are not reused) and tune.
+5. Combat balance, on the same principles and yours to work out (the designer: "the combat part / battle item u should do it yourself later / figure out the concepts like this yourself"): the enemy budgets and mods so each difficulty hits its target odds with its balanced pack (section 6); the open misses from E-0372 are in `docs/NOW.md` "Next".
+6. Consumables: a gold value on each, shown in the item UI in both UIs, so the designer can call them too high or too low in play.
+7. At most one optional bench; the suite under the heavy lock; merge through `airaider-fix`; tell the designer it is ready to playtest on a NEW GAME. Then pass 2 after the playtest (only to "alright" and "playable").
+
+**How to run it:** an experiment record first (the records skill); a branch and worktree of its own (e.g. `code/balance-1`), never edits in the live checkout; WIP commits early; one heavy process at a time under `flock /tmp/airaider-heavy.lock`, at most `--jobs 2`; builders and balancers on Opus; decisions only the designer accepts (record the designer's words verbatim); the machine rules in `AGENTS.md` (the ports, the GUI port 5199 with the AI blocked, no OpenAI calls, never `pkill -f`, never `v5/saves`).
+
 **Contents**
+0. Start here: the handover for every balancing session
 1. Goals and feel: what a balanced game feels like, the principles, the hard rules
 2. The player model: the auto-player is a sensible human
 3. A pass, in order: the method (derive on paper, simulate fast, verify slow), judging a change, when a pass is done
