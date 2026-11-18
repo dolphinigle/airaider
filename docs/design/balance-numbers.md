@@ -21,27 +21,28 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 4 | T1 | 10% | 4.40 | 1.25 | 7 | 30.8 | 78% | 23.9 | 6.9 | 2 | 3.4 | 0 | 1.6 | 1.6 of 8 = 20% | 57% of 6 kinds |
 | 5 | T1 | 15% | 5.75 | 1.35 | 8 | 46 | 79% | 36.2 | 9.8 | 2 | 4.3 | 0 | 1.7 | 1.7 of 8 = 21% | 75% of 6 kinds |
 | 6 | T2 | 20% | 7.20 | 1.45 | 10 | 72 | 80% | 57.6 | 14.4 | 2 | 6 | 0 | 2 | 2 of 8 = 25% | 30% of 12 kinds |
-| 7 | T2 | 26% | 8.82 | 1.62 | 11 | 97.0 | 78% | 75.7 | 21.3 | 2 | 6.6 | 0 | 2.4 | 2.4 of 8 = 30% | 36% of 12 kinds |
-| 8 | T2 | 32% | 10.56 | 1.74 | 12 | 126.7 | 76% | 96.3 | 30.4 | 2 | 6.1 | 1 | 2.9 | 2.9 of 8 = 36% | 42% of 12 kinds |
-| 9 | T2 | 38% | 12.42 | 1.86 | 14 | 173.9 | 74% | 128.7 | 45.2 | 2 | 7.4 | 1 | 3.6 | 3.6 of 8 = 46% | 48% of 12 kinds |
-| 10 | T2 | 44% | 14.40 | 1.98 | 15 | 216 | 72% | 155.5 | 60.5 | 2 | 6.8 | 2 | 4.2 | 4.2 of 8 = 53% | 54% of 12 kinds |
-| 11 | T3 | 50% | 16.50 | 2.10 | 17 | 280.5 | 70% | 196.3 | 84.2 | 3 | 6.9 | 2 | 5.1 | 5.1 of 8 = 64% | 27% of 18 kinds |
-| 12 | T3 | 55% | 18.60 | 2.10 | 18 | 334.8 | 69% | 231.0 | 103.8 | 3 | 6.4 | 3 | 5.6 | 5.6 of 8 = 70% | 31% of 18 kinds |
-| 13 | T3 | 60% | 20.80 | 2.20 | 19 | 395.2 | 68% | 268.7 | 126.5 | 3 | 6.9 | 3 | 6.1 | 6.1 of 8 = 76% | 34% of 18 kinds |
-| 14 | T3 | 65% | 23.10 | 2.30 | 21 | 485.1 | 67% | 325.0 | 160.1 | 3 | 7.1 | 4 | 6.9 | 6.9 of 8 = 87% | 37% of 18 kinds |
-| 15 | T3 | 70% | 25.50 | 2.40 | 22 | 561 | 66% | 370.3 | 190.7 | 3 | 7.5 | 4 | 7.5 | 7.5 of 8 = 94% | 40% of 18 kinds |
-| 16 | T4 | 75% | 28 | 2.50 | 23 | 644 | 65% | 418.6 | 225.4 | 3 | 7.0 | 5 | 8.0 | all 8 + 0.0 of 5 second places | 23% of 24 kinds |
-| 17 | T4 | 80% | 30.60 | 2.60 | 25 | 765 | 64% | 489.6 | 275.4 | 3 | 8 | 5 | 9 | all 8 + 1 of 5 second places | 25% of 24 kinds |
-| 18 | T4 | 85% | 33.30 | 2.70 | 26 | 865.8 | 63% | 545.5 | 320.3 | 3 | 7.4 | 6 | 9.6 | all 8 + 1.6 of 5 second places | 27% of 24 kinds |
-| 19 | T4 | 90% | 36.10 | 2.80 | 27 | 974.7 | 62% | 604.3 | 370.4 | 3 | 7.7 | 6 | 10.3 | all 8 + 2.3 of 5 second places | 29% of 24 kinds |
-| 20 | T4 | 95% | 39 | 2.90 | 29 | 1131 | 61% | 689.9 | 441.1 | 3 | 7.7 | 7 | 11.3 | all 8 + 3.3 of 5 second places | 31% of 24 kinds |
-| 21 | T4 | 100% | 42 | 3 | 30 | 1260 | 60% | 756 | 504 | 3 | 8 | 7 | 12 | all 8 + 4 of 5 second places | 32% of 24 kinds |
+| 7 | T2 | 30% | 9.10 | 1.90 | 11 | 100.1 | 78% | 78.1 | 22.0 | 2 | 6.6 | 0 | 2.4 | 2.4 of 8 = 30% | 37% of 12 kinds |
+| 8 | T2 | 40% | 11.20 | 2.10 | 12 | 134.4 | 76% | 102.1 | 32.3 | 2 | 6.1 | 1 | 2.9 | 2.9 of 8 = 36% | 44% of 12 kinds |
+| 9 | T2 | 50% | 13.50 | 2.30 | 14 | 189 | 74% | 139.9 | 49.1 | 2 | 7.4 | 1 | 3.6 | 3.6 of 8 = 46% | 52% of 12 kinds |
+| 10 | T2 | 60% | 16 | 2.50 | 15 | 240 | 72% | 172.8 | 67.2 | 2 | 6.8 | 2 | 4.2 | 4.2 of 8 = 53% | 60% of 12 kinds |
+| 11 | T3 | 70% | 18.70 | 2.70 | 17 | 317.9 | 70% | 222.5 | 95.4 | 3 | 6.9 | 2 | 5.1 | 5.1 of 8 = 64% | 31% of 18 kinds |
+| 12 | T3 | 81% | 21.72 | 3.02 | 18 | 391.0 | 69% | 269.8 | 121.2 | 3 | 6.4 | 3 | 5.6 | 5.6 of 8 = 70% | 36% of 18 kinds |
+| 13 | T3 | 92% | 24.96 | 3.24 | 19 | 474.2 | 68% | 322.5 | 151.8 | 3 | 6.9 | 3 | 6.1 | 6.1 of 8 = 76% | 40% of 18 kinds |
+| 14 | T3 | 103% | 28.42 | 3.46 | 21 | 596.8 | 67% | 399.9 | 197.0 | 3 | 7.1 | 4 | 6.9 | 6.9 of 8 = 87% | 45% of 18 kinds |
+| 15 | T3 | 114% | 32.10 | 3.68 | 22 | 706.2 | 66% | 466.1 | 240.1 | 3 | 7.5 | 4 | 7.5 | 7.5 of 8 = 94% | 50% of 18 kinds |
+| 16 | T4 | 125% | 36 | 3.90 | 23 | 828 | 65% | 538.2 | 289.8 | 3 | 7.0 | 5 | 8.0 | all 8 + 0.0 of 5 second places | 30% of 24 kinds |
+| 17 | T4 | 140% | 40.80 | 4.80 | 25 | 1020 | 64% | 652.8 | 367.2 | 3 | 8 | 5 | 9 | all 8 + 1 of 5 second places | 33% of 24 kinds |
+| 18 | T4 | 155% | 45.90 | 5.10 | 26 | 1193.4 | 63% | 751.8 | 441.6 | 3 | 7.4 | 6 | 9.6 | all 8 + 1.6 of 5 second places | 37% of 24 kinds |
+| 19 | T4 | 170% | 51.30 | 5.40 | 27 | 1385.1 | 62% | 858.8 | 526.3 | 3 | 7.7 | 6 | 10.3 | all 8 + 2.3 of 5 second places | 41% of 24 kinds |
+| 20 | T4 | 185% | 57 | 5.70 | 29 | 1653 | 61% | 1008.3 | 644.7 | 3 | 7.7 | 7 | 11.3 | all 8 + 3.3 of 5 second places | 45% of 24 kinds |
+| 21 | T4 | 200% | 63 | 6 | 30 | 1890 | 60% | 1134 | 756 | 3 | 8 | 7 | 12 | all 8 + 4 of 5 second places | 48% of 24 kinds |
 
 Notes on the table (Claude's first full set, 2026-11-18; the designer asked for a complete starting table for the balancer):
+- **Effectiveness** at the rows: 0 / 0 / 20% / 70% / 125% / 200% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between. Raised from 50% / 75% / 100% at 11+ (the designer, verbatim: "the effectiveness seems too low at 11+, since we have relics etc"): the tier steps, each tier's Effectiveness-only upgrade, the relic slots and the toggles stack late.
 - **Allocation:** the squad is 1 at Lv 1, 2 from Lv 2, 3 from Lv 11 (the War Room's Squads of three). No Morale staff until the bought worker-place upgrade (designer: 0 at Lv 6), then rising to the 7 places by Lv 20. The service Jobs (Recruiter, Trainer, Broker, Trader) are progression and sit outside the split, in the gap.
 - **Prestige completeness** = Prestige staff ÷ the 8 Prestige buildings (13 places, 3 of them thralls-only Gladiators).
 - **Morale completeness** = the Morale WP a merc ÷ the cost of every open kind (6 a tier) at one unit a merc week: a kind costs its tier's typical need good by the goods formula, about 1.2 / 2.2 / 3.8 / 6.0 WP at T1-T4 (T1 Entertainment has no goods). Staff WP counts toward it like goods.
-- **What it shows, for the balancer:** Morale completeness ends each tier at 40-75% and is lower at each tier (T1 75%, T2 54%, T3 40%, T4 32%), while Prestige fills all 8 buildings by Lv 16 and needs 12 of 13 places by Lv 21. Either the Morale share should fall less late or the T3/T4 kind costs are too high; the most correct fix is the balancer's.
+- **What it shows, for the balancer:** Morale completeness sits near 30% at Lv 11 and 16 and reaches 48% at Lv 21, while Prestige fills all 8 buildings by Lv 16 and needs 12 of 13 places by Lv 21; the balancer weighs the Morale share late against the T3/T4 kind costs (the most correct fix is its call).
 - Manpower is the smooth 3 + 1.35 × (level − 1), rounded (Lv 11 reads 17, not the threshold sketch's 16).
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.

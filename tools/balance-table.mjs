@@ -4,7 +4,7 @@
 
 // ---- root targets (the balancer's; balance.md section 3 step 3) ----
 const INCREMENT = 1.0;                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
-const EFF = { 1: 0, 2: 0, 6: 0.2, 11: 0.5, 16: 0.75, 21: 1.0 };   // target Effectiveness at the rows, linear between
+const EFF = { 1: 0, 2: 0, 6: 0.2, 11: 0.7, 16: 1.25, 21: 2.0 };  // target Effectiveness at the rows, linear between (raised 11+: relics etc., designer)
 const MORALE_SHARE = { 1: 1, 2: 0.75, 6: 0.8, 11: 0.7, 16: 0.65, 21: 0.6 }; // the rest is Prestige
 const MANPOWER = L => Math.round(3 + 1.35 * (L - 1));              // 3 starters to 30 at Lv 21, smooth (designer)
 const SQUAD = L => (L === 1 ? 1 : L < 11 ? 2 : 3);                 // 3 from the War Room's Squads of three
