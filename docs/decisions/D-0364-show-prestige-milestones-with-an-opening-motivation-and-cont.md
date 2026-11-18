@@ -1,11 +1,11 @@
 ---
 id: D-0364
 title: Prestige milestone progression and rewards for v5
-status: proposed
-date: 2026-11-05
+status: superseded
+date: 2026-11-18
 decided-by: designer
 supersedes: [D-0362]
-superseded-by:
+superseded-by: D-0366      
 evidence: []
 sources: []
 ---
@@ -41,3 +41,7 @@ Opening story and contextual guidance are explicitly after v5 (D-0365). Weekly r
 ## Follow-through / status
 
 Proposal only; no new feature code, thresholds, rewards or saves changed. After the requested weekly-event/UI discussion, implement the authorized Prestige track and any agreed event scope, then fast-balance Prestige/research, Morale, quest difficulty and shorter readable normal fights with the requested Loop Hero pacing check. Then return to designer playtesting. No long bench, model calls, research or simulation run for this proposal.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): the designer's response (D-0365) reworked the draft into the accepted D-0366.

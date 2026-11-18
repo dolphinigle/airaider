@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # amends D-0458 items 6 and 7 and its "Old saves" paragraph
+amends: [D-0458]       # backfilled 2026-11-18 from the text
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0125]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]

@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-03
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # amends D-0296 ("Removed for now: Berserk …"); D-0296 stands otherwise
+amends: [D-0296]       # backfilled 2026-11-18 from the text
 superseded-by:
 evidence: []
 sources: []

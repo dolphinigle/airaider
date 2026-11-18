@@ -1,8 +1,8 @@
 ---
 id: D-0396
 title: Unify relics and gear as typed Pieces made from Kind-tagged Materials
-status: proposed
-date: 2026-11-06
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -85,3 +85,7 @@ Crafting furniture, tools and decor now feeds the existing relic slots and Prest
 ## Consequences
 
 If accepted: D-0395's Kind tag and order board stand and gain Piece Types as order nouns; D-0299 and D-0304 are amended; mercs.md and quests.md are rewritten; the Showcase (postponed) displays Pieces; no code until accepted.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0403 and the relic forge (forge.md); D-0419: "D-0396 Piece stats are not built".

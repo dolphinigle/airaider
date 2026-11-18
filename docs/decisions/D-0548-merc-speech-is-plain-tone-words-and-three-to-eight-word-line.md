@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-12
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # amends D-0343 (the persona instruction and samples), relaxes E-0077's one-sentence check, swaps the E-0075/E-0077 quip pair
+amends: [D-0343]       # backfilled 2026-11-18 from the text
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0195]        # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]

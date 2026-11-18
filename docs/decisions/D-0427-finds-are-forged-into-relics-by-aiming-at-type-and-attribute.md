@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-07
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # on acceptance: D-0300's 2026-11-01 "any relic fits any slot", D-0299's "relics have no effects" and subtypes, D-0304's Gear/kit parts; amends D-0425 and D-0426 item 4
+amends: [D-0425, D-0426]       # backfilled 2026-11-18 from the text
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]

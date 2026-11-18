@@ -2,7 +2,7 @@
 
 The Contracts Office's weekly board: offers from four kinds, Supply, Merc loan, Relic buyer and Captive buyer, as many and as rich as the office's tier allows (D-0644). **Accepted by D-0405 and D-0428; built (D-0418, 2026-11-07; the Captive buyer in stage S4, readings D-0434).** Older request drafts (D-0362 to D-0389) are history except where cited.
 
-## Offers (D-0405, D-0389, D-0391, D-0428)
+## Offers (D-0405, D-0389, D-0428)
 
 | Kind | You supply | You spend | You get |
 |---|---|---|---|

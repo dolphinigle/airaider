@@ -12,16 +12,17 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 ## Records: where everything goes
 **Record as you go, unprompted. The designer should never have to ask.** The full how-to is `.claude/skills/records/SKILL.md` (read it once; it applies to you too, reading "Claude" as yourself and "the hook" as running `rec.mjs session` / `check` by hand). The map is `docs/README.md`:
 - experiments (any test, sim, bench round, playtest, lab) → `experiments/E-NNNN-slug/` (README.md is the record, with scripts and samples; `raw/` is gitignored)
-- decisions → `docs/decisions/D-NNNN-slug.md` (immutable once accepted; supersede, never edit)
+- decisions → `docs/decisions/D-NNNN-slug.md` (immutable once accepted; `supersedes` to replace one whole, `amends` to change part of one, never edit it)
 - lessons (works / doesn't / open) → `docs/findings.md`: **cross-check every new idea against it** before proposing or trying it
-- current spec → `docs/design/` · status → `docs/NOW.md` · outside material → `docs/reference/`
+- current spec → `docs/design/` (no build status in it) · balance targets and numbers → `docs/design/balance-numbers.md` (code values generated from `params.ts`, never typed) · status → `docs/NOW.md` · outside material and agent reviews → `docs/reference/`
 - v1–v4 docs → `docs/archive/` (frozen, NOT v5 design): reuse an idea only through a v5 decision with `sources:`.
 - `node tools/rec.mjs decision|experiment "Title"` numbers new records; `node tools/rec.mjs finding works|fails|open "Claim. Detail" E-NNNN` adds a lesson; `node tools/rec.mjs index && node tools/rec.mjs check` before every commit (the pre-commit hook runs `check`; on a fresh clone: `git config core.hooksPath tools/githooks`).
 - **"Save" or "record" from the designer** means curate the thing in its home (rewrite the current version in place, move what failed to an archive section), never blind-append a log.
 - **Designer rulings are quoted verbatim** in the decision or record, typos included.
 - **design/ can lag the decisions.** When a design page and an accepted decision disagree, the decision wins; fix the page in the same commit.
 - **Decision authority:** design (what the game does) is `decided-by: designer` and stays `proposed` until the designer says yes. Engine and tooling choices are yours: `decided-by: codex`, accepted at once.
-- **End of session:** rewrite `docs/NOW.md` (what's done, what's in flight, the next step, what waits on the designer), run `rec.mjs check`, commit.
+- **NOW.md is REWRITTEN, never appended (D-1014):** live state only, four sections (In flight / Next / Waiting on the designer / Branches and worktrees), under 10 KB; `check` enforces it. Done work leaves the board (its record is the D/E/commit). Deferred ideas → `future-todo.md`, balance feedback → `balancer-todo.md`, working rules → here.
+- **End of session:** rewrite `docs/NOW.md` by that rule, run `rec.mjs check`, commit.
 
 ## Working with the designer
 - **Be terse.** Short answers, no preamble, no recap.
@@ -37,9 +38,18 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Prompts are for CHEAP models, so they are SIMPLE (D-0278; the designer again, 2026-11-14, verbatim: "in general prompts should be SIMPLE. if you over put things in prompt for CHEAP AI MODELS you are doing it wrong." "rmb we are using CHEAP AI MODELS" and "the key thing is cheap ai models need clear concise instruction. long complex bad").** A general rule for every prompt in the game: short, plain, few fields, few examples. Adding a rule, field, list or example means merging or cutting another first. When output misses, look first for what to REMOVE, or for one short dealt input, before adding instructions. Give the prompt's word count with every prompt change.
 - **Prompt work:** before judging any AI output, render every touched prompt in full (`npm run -s cli -- prompts`, every variant a call has) and have a zero-context reader explain each input and output field; what it can't explain is a bug. One AI call per artifact: re-rolls, rewrite passes and AI-verifies-AI gates were measured net-negative in the runtime path (judges belong in offline labs). Blind judge rounds only confirm a direction the designer already likes.
 - **Art specs:** reread the earlier runs' prompt lessons (E-0041 README, findings.md) before writing any.
-- **Compaction or handover:** when the designer says "ready to compact" (or a session must end mid-task), write the live state to `docs/NOW.md` (task in flight, open questions, next step, files and IDs in play), commit, then reply "ready". On resuming, re-read NOW.md and the files it names before acting.
+- **Compaction or handover:** when the designer says "ready to compact" (or a session must end mid-task), rewrite NOW.md's `In flight` section with the live state (task, open questions, next step, files and IDs in play; never a new "state at the Nth compact" section), commit, then reply "ready". On resuming, re-read NOW.md and the files it names before acting.
 - Throwaway prototype: design-learning per hour beats robustness. Fun before balance.
 - **The pressure principle (designer, 2026-11-10):** like RimWorld and Song of Syx, the player is never really comfortable: there is always something to do, to want, to fix. A balance pass that ends with the player idle, rich or safe has failed, whatever the pass lines say.
+
+## Working habits (moved from the old status board, 2026-11-18)
+- **Answer the designer's message first, in a line, then build.**
+- **Never edit the live checkout during a playtest.** Inline fixes and merges go through `/home/irvan/airaider-fix` (`fix/inline`): `git merge main`, `git merge --no-ff <branch>`, `npx tsc --noEmit -p .` in v5, the suite under the heavy lock, commit, then `git merge --ff-only fix/inline` on main.
+- **A builder merges main before its final suite and golden check.**
+- **A scratch Vite needs its own `cacheDir`** (a `mergeConfig` file in `v5/.tmp/`), because a worktree's `node_modules` is a symlink to main's.
+- **With a parallel session in the checkout:** list `docs/decisions` and `experiments` in every worktree before taking an id, renumber on a clash, and never stash or commit its files.
+- **Merge conflicts in records:** for `decisions/README.md`, `git checkout --ours`, then `rec.mjs index`; for NOW.md, rewrite the board from both sides.
+- **Never SendMessage a running workflow agent**: it starts a second copy.
 
 ## Who thinks, who builds (designer, 2026-11-10)
 - **The coordinator (the main Claude session) only coordinates**: it holds the goal, briefs agents, checks their returns against the goal, records, merges and talks to the designer. It does not do the thinking work or the bulk implementation itself.

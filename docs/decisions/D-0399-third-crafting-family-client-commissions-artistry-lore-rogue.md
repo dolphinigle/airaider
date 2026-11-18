@@ -1,8 +1,8 @@
 ---
 id: D-0399
 title: Third crafting family: client Commissions (Artistry, Lore, Roguery) with Chronicle Motifs, a visible brief, the Ledger and a Roguery Tells sheet with Heat
-status: proposed          # proposed | accepted | rejected | superseded
-date: 2026-11-06
+status: rejected          # proposed | accepted | rejected | superseded
+date: 2026-11-18
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
@@ -97,3 +97,7 @@ Last of the three families: Pieces family first, then the ratio benches, then Co
 ## Consequences
 
 If accepted: D-0398's build order gains a third slice; the Performance skill is renamed Artistry in mercs.md and base.md; Roguery gains a job beyond the Salon; no code until the paper prototype.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0403 and the relic forge (forge.md, D-0419).

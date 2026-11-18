@@ -4,7 +4,8 @@ title: The decision, as a short statement
 status: proposed          # proposed | accepted | rejected | superseded
 date: YYYY-MM-DD          # the day it got its current status
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
-supersedes: []            # e.g. [D-0003]
+supersedes: []            # e.g. [D-0003]: replaces it whole (set its status: superseded and superseded-by)
+amends: []                # e.g. [D-0003]: changes part of it; the index shows "amended by" on it, its own file is never edited
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]

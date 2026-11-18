@@ -1,8 +1,8 @@
 ---
 id: D-0286
 title: Cut attributes: three staggered skills, one card pick of two each level, traits replace stats
-status: proposed          # proposed | accepted | rejected | superseded
-date: 2026-10-27
+status: rejected          # proposed | accepted | rejected | superseded
+date: 2026-11-18
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
@@ -187,3 +187,7 @@ Claude offered a split by how a merc wins (STR how hard you hit, INT how well yo
 2. ~~Checks~~: attribute + skill level (ruling 3).
 3. ~~Trait pairs for the stats' jobs~~: attributes stay; traits get mathed out and grow (ruling 10).
 4. ~~What race does once its +1 / −1 is gone~~: **race keeps its +1 / −1** (designer, 2026-10-27: "race can keep the +1/-1 with this").
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): closed with v4 by D-0290 ("v4's ... still-proposed records (D-0286, D-0287, D-0288) close with v4 unless a v5 decision brings them back"); no v5 decision brought it back.

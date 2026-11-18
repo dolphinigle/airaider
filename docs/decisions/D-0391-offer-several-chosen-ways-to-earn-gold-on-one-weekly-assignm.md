@@ -1,11 +1,11 @@
 ---
 id: D-0391
 title: Offer several chosen ways to earn gold on one weekly assignment board
-status: proposed
-date: 2026-11-06
+status: superseded
+date: 2026-11-18
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0405      
 evidence: [E-0027, E-0028, E-0044]
 sources: []
 ---
@@ -104,3 +104,7 @@ Settled by your message: goods sell through requests, every path may run at once
 ## Consequences
 
 If accepted: design/requests.md is reframed as the Contracts Office board for Contracting and Trading; design/loop.md and base.md gain the path model and the goods-demand exception; BT-006 is the balance home. No code or tuning until accepted.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0405, which took over the board and kept its goods orders (rule 4); the rest of the gold paths are set by the accepted records after it (requests.md, loop.md).

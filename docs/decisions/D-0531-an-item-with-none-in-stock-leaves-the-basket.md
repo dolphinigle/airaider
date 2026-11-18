@@ -1,11 +1,11 @@
 ---
 id: D-0531
 title: A Food or Drink item whose good has none in stock leaves the basket for the week (its share goes to the need's other goods), and the auto-player's last Food/Drink untick habit is deleted
-status: proposed
-date: 2026-11-11
+status: superseded
+date: 2026-11-18
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0805      
 evidence: [E-0192, E-0164, E-0189]
 sources: []
 ---
@@ -55,3 +55,7 @@ The auto-player hid the trap with a habit in `wantedAccess` (`v5/src/cli/policy.
 - **Pages:** base.md "Shortage", balance.md (Basket Q), mercs.md (the ladder, Claude's readings).
 - **Tests:** base.test.ts (the D-0531 block: four Food items with only vegetables feed every merc whole; all out is out; Morale points; the stock draw adds up) and playtest.test.ts (End week: a thin fruit keeps its share; an out fruit hands it to vegetables).
 - **For the designer:** this answers the open question in D-0510 and D-0530 ("should an empty Food or Drink item leave the basket?") the way E-0164's Next suggested. It is a game rule, so it stays `proposed` until the designer says yes.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): its rule (an out good leaves the basket, the share goes to the need's other goods) was accepted inside D-0805.

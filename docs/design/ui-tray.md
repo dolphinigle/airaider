@@ -1,6 +1,6 @@
 # The unit tray (FT-011, D-0700)
 
-> The plan for the UI rework the designer asked for on 2026-11-15. Planned by a Fable brief that read the real screens; built by Opus in phases. Status by phase is in `docs/NOW.md`.
+> The plan for the UI rework the designer asked for on 2026-11-15. Planned by a Fable brief that read the real screens; built by Opus in phases. What each phase built is in the decisions it cites.
 
 **The designer, verbatim:** "pls add major UI rework to todolist tonight: things like rimworld, sultan game, keeps the mercs list as a "always there" (either top or bottom). i think we want similar to sultan game where we keep all mercs/thralls as cards at the bottom of the screen, filterable by idle etc. Assignments can just drag the cards to the slots eg for quests and job assignment"
 

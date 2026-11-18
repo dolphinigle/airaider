@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-01
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
+amends: [D-0291, D-0301]       # backfilled 2026-11-18 from the text
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []
 sources: [archive/v4/design/mercs.md]

@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-03
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # amends D-0300's "buying needs the Trader" (D-0300 stands otherwise)
+amends: [D-0300]       # backfilled 2026-11-18 from the text
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0043]        # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]

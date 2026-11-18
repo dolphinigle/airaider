@@ -1,8 +1,8 @@
 ---
 id: D-0395
 title: Make crafting a money loop of typed materials, patron orders and a ladder, with the craft act as one part
-status: proposed
-date: 2026-11-06
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -101,3 +101,7 @@ About 12 kinds, each with a home division and a printed skill gate (K, Scheme 1;
 ## Consequences
 
 If accepted: design/quests.md (material tickets gain a Kind, quest families get drop kinds) and base.md (divisions own kinds) change; design/requests.md gains the division-split order board and generation rules; D-0304's "no subtype" is amended for materials only; the three-band orders and standing need a balance pass. No code until accepted.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0403 and the relic forge (forge.md, D-0419).

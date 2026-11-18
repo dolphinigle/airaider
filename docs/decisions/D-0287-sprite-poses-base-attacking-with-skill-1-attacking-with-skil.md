@@ -1,8 +1,8 @@
 ---
 id: D-0287
 title: "Sprite poses: base, attacking with skill 1, attacking with skill 2, damaged, buffing"
-status: proposed          # proposed | accepted | rejected | superseded
-date: 2026-10-28
+status: rejected          # proposed | accepted | rejected | superseded
+date: 2026-11-18
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
@@ -25,3 +25,7 @@ v4's sprites have three poses: base, attacking, damaged (D-0199 → D-0210). D-0
 - Extends D-0250 (which named buffing first and left the rest open).
 - Sprites follow a merc's two skills, so a set is made per merc look plus skill pair, not per merc look alone. The art cost per merc goes from 3 images to 5 (7 at the ideal). The Grand Plan's art cluster (13) prices it.
 - Foe sprite poses are not covered here.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): closed with v4 by D-0290; no v5 decision brought it back.

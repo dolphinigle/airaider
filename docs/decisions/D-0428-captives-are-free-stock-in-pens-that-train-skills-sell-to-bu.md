@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-07
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0404]      # on acceptance: D-0404 (the shelved split) and D-0389's Docile, Prisoner Orders and induction parts; amends D-0427 rule 12 and D-0405 (the board)
+amends: [D-0427]       # backfilled 2026-11-18 from the text
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0028, E-0042, E-0103]
 sources: []

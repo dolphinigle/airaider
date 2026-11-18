@@ -1,8 +1,8 @@
 ---
 id: D-0398
 title: Give each crafting division its own thing: reroll Edits and fusion for Pieces, ratio bench for Alchemy, and a four-card quest board
-status: proposed
-date: 2026-11-06
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -154,3 +154,7 @@ Quests stay the starting path (D-0392); the crafting-time decision stays postpon
 ## Consequences
 
 If accepted: D-0394 is superseded for the acts (its Repeat best rule stays); D-0393's reroll-ladder drop is reversed in favour of the Edits; D-0395's order book gets W's rules; design/quests.md (board, tickets, forging), mercs.md (Pieces, slots) and requests.md change; D-0389 section 7 (War Room leanings) is replaced by Q's learnable tables and postings. No code until accepted.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0403 and the relic forge (forge.md, D-0419).

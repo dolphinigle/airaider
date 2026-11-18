@@ -13,7 +13,8 @@ The map is `docs/README.md`. In short:
 | a ruling or a choice, with its reason | `docs/decisions/D-NNNN-slug.md` |
 | how a system works now | `docs/design/<system>.md` (cites decisions) |
 | a lesson: what worked, what didn't, what's open | `docs/findings.md` (one cited bullet) |
-| phase, next steps, what waits on the designer | `docs/NOW.md` |
+| the balance's targets, derived numbers, today's code values | `docs/design/balance-numbers.md` (values generated from params.ts) |
+| phase, in flight, next, what waits on the designer, live branches | `docs/NOW.md` (live only, 4 sections, < 10 KB) |
 | outside material (games, research, samples) | `docs/reference/` |
 | v1–v3 | `docs/archive/` (frozen, never edit) |
 
@@ -40,7 +41,7 @@ Show the designer samples and results as you go (small loops). The record is wri
 3. Status and authority:
    - **Design** (what the game does): only the designer accepts. Write it as `proposed`, show it, and set `accepted` once they say so. Use `decided-by: designer`.
    - **Implementation** (how the engine does it): Claude may accept it. Use `decided-by: claude`. Don't ask the designer to rule on engine matters.
-4. If it replaces an older decision: add `supersedes: [D-…]` to the new one. In the old one, set `status: superseded` and `superseded-by`. That is the only edit an accepted record ever gets.
+4. If it replaces an older decision whole: add `supersedes: [D-…]` to the new one. In the old one, set `status: superseded` and `superseded-by`. That is the only edit an accepted record ever gets. If it changes only **part** of an older one, add `amends: [D-…]` to the new one and leave the old file alone: the index shows "amended by" on it, so a reader of the old record finds the change.
 5. In the **same commit**, update the design/ page it touches and NOW.md.
 6. `node tools/rec.mjs check`, then commit: `decision: D-NNNN <title>`.
 
@@ -61,9 +62,21 @@ The docs keep themselves current through `tools/rec.mjs`. The indexes for decisi
 5. A structural change is a decision: write one (`decided-by: claude` for layout and tooling) that amends or supersedes D-0001.
 6. `node tools/rec.mjs index && node tools/rec.mjs check`, then commit.
 
+## The status board (docs/NOW.md, D-1014)
+
+NOW.md is **rewritten, never appended**: live state only, in exactly four sections (`In flight`, `Next`, `Waiting on the designer`, `Branches and worktrees`), under 10 KB. `rec.mjs check` fails on any other section or on the size, and the pre-commit and Stop hooks run it.
+- What is done **leaves** the board: its record is the decision, the experiment or the commit. Never keep a "built, waiting for merge" line after the merge.
+- Deferred ideas go to `docs/future-todo.md`, balance feedback to `docs/balancer-todo.md`, working rules to `AGENTS.md`, numbers to `docs/design/balance-numbers.md`. Designer words on the board are verbatim, and they move with their item.
+- **At a /compact or handover, rewrite `In flight`** (task, open questions, next step, files and ids in play). Never add a "state at the Nth compact" section.
+- Over the cap means something done or deferred is still on it: move it, don't trim the words of live items.
+
+## Numbers in design pages
+
+Never hand-copy a value from `params.ts` into a page. Quote it with a generated block: `<!-- params:start base.wpPerLevel base.wpToGold -->` and `<!-- params:end -->`. `rec.mjs index` fills the table, and `check` fails when it is stale or names a missing key.
+
 ## End of session
 
-Rewrite `docs/NOW.md`: phase, next steps, open (proposed) decisions waiting on the designer. Run `node tools/rec.mjs check`, then commit.
+Rewrite `docs/NOW.md` by the rules above. Run `node tools/rec.mjs check`, then commit.
 
 ## Git (D-0003)
 

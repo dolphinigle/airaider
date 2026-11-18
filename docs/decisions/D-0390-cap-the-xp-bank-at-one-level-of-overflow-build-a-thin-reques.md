@@ -5,6 +5,7 @@ status: accepted
 date: 2026-11-06
 decided-by: designer
 supersedes: []
+amends: [D-0389]       # backfilled 2026-11-18 from the text
 superseded-by:
 evidence: []
 sources: []

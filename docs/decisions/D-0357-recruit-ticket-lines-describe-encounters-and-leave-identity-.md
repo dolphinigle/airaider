@@ -1,8 +1,8 @@
 ---
 id: D-0357
 title: Ticket lines naturally describe how Unknowns turn up in the quest
-status: proposed
-date: 2026-11-04
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -49,3 +49,7 @@ No replacement prompt approved or implemented. Retain the intent: natural, examp
 Current sequence, traced in code: engine skeleton/rewards → one quest-card AI call (picks, foe/boss names, title, one-line hook, ticket lines) → validation/application → separate departure/run call (title/hook, foe names, node kinds/check skills) → engine reveal roll and another reveal AI call. The run call does not receive ticket text or its node linkage, and the recruit prompt does not consume `found` despite its request carrying it. There is no established discovery scene carried across these calls.
 
 Designer also requested a dialogue/speech-pattern sample pass before runtime changes (D-0358). Address these connections while designing that direction; do not assume that merely removing identity words solves the ticket requirement.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): left open since 2026-11-04 (D-0390, D-0404 deferred it); ticket lines follow the accepted ui-ai.md rules.

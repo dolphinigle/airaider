@@ -1,8 +1,8 @@
 ---
 id: D-0394
 title: Craft each division by a short decision act with a one-click repeat, not a recipe button
-status: proposed
-date: 2026-11-06
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -64,3 +64,7 @@ D-0393's Workbench "preview, then confirm" becomes "play the act, then repeat". 
 ## Consequences
 
 If accepted: D-0393 section 1 is replaced as above; design/quests.md (forging) and base.md (workshops) get the acts; the text UI gets a flow per act with Repeat best. Risks (from the research): solvers make the best sequence obvious, so inputs must stay dealt; the same act across divisions feels samey; text screens must stay under about 6 choices a turn; a large XP gap between played and repeated crafts would force the player to play everything, so keep it small. Open for play, not research: does the fusion bench feel good with boring loot, is the pot fun or arithmetic homework (hand-play five dishes), can a player tell two crafters' pieces apart. No code until accepted.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0403 and the relic forge (forge.md, D-0419).

@@ -169,9 +169,21 @@ Designer, verbatim: "for the full balance pass later, make it so market can very
 
 Claude's reading: the consumables are the valued drops of D-0996 (hard quests drop one about 1 in 4, nightmare 1 in 2, mostly Uncommon). The Market's stock may very rarely include one, and only in a week the Market has a worker; its price follows the Market's markup (BT-016) on the consumable's value. The odds, rarity and price are the balancer's; it is a small rule (the stock roll gains one rare slot), so it comes with its own focused test.
 
+### BT-018 — The auto-player keeps unskilled mercs out of its squad pool (from NOW.md, 2026-11-18 cleanup)
+
+**Priority:** pass 2 · **Status:** open.
+
+`fitFighters` (`v5/src/engine/policy.ts`, about line 575) skips a merc with no combat skill; a sensible player compares the candidates by Power instead (the auto-player stands for a competent human: fix the habit, never bend numbers around it). Leftover proposals from the same old board: "XP full" shown on the squad picker (or banked XP), and the Market's tier-1 build in gold only.
+
+### BT-019 — Questions to re-ask from fresh numbers in the facts-first balance session (from NOW.md, 2026-11-18 cleanup)
+
+**Priority:** the balance walkthrough with the designer · **Status:** open.
+
+The old board (2026-11-08 to 11-10) held these as designer questions, on numbers since re-run many times. Re-read each from today's tree and ask only what the derivation leaves open: the Training Pit (Intimidation), the Training Ground (Leadership), the Broker (Negotiation), Medicine counting Splints and Surgery, the Clothing and Hygiene ration clock, the list of idle buildings, and a late Material prize.
+
 ## Balance-pass context
 
-The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
+Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
 
 ### BT-013 — Mercs should hold a few more skills now that each skill rolls its own star (designer, 2026-11-09)
 Designer: "with the new 'each skill is rolled for star separtely' i think you want each merc to have a bit more skills. maybe +1 to everything." Today a merc has on average 3.38 starred slots (`P.roster.starredCount` [2,5] [3,55] [4,37] [5,2.7] [6,0.29] [7,0.01], D-0345; 1-2 battle skills share one slot, `battleCount` 50/10/40) plus every common skill at 1★. Claude's reading of "+1 to everything": shift the starred count up one (3 to 7 slots, average about 4.4), leave the battle count and the star curve (D-0464) alone. It is the balancer's call whether that or a smaller step (+0.5 average) plays right: more skills make every unit stronger and cheaper to Star-up toward, so check quest difficulty (foes follow the squad), the first rung, Skill Star-up's price, the roster's idle skills (a skill nobody uses is dead weight) and BT-012 (units stay worth keeping). Run it as its own bench step after the current B5 round, not mixed into it.

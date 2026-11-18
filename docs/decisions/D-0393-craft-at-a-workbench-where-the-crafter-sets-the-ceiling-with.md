@@ -1,8 +1,8 @@
 ---
 id: D-0393
 title: Craft at a workbench where the crafter sets the ceiling, with a trader calendar and crafting costs as the repeatable gold sink
-status: proposed
-date: 2026-11-06
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -110,3 +110,7 @@ Quests stay the starting path (D-0392).
 ## Consequences
 
 If accepted: design/quests.md (forging) and base.md (workshops, Market, upgrades) gain the Workbench, divisions, split board, trader calendar and Refinement; D-0391's Smithing and Showcase drafts are superseded; the showcase waits until after slice 2. BT-008 holds the upgrade-cost rebalance. The Smithy needs a Smith Job. Numbers (WP per project, fees, slots, odds, prices, refinement curve) are balancer tunables. No code until accepted.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): overtaken by D-0403 and the relic forge (forge.md, D-0419): the workbench crafting design was not built.

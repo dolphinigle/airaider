@@ -1,8 +1,8 @@
 ---
 id: D-0373
 title: Draft the weekly request catalogue across goods services and captive buyers
-status: proposed
-date: 2026-11-05
+status: rejected
+date: 2026-11-18
 decided-by: designer
 supersedes: []
 superseded-by:
@@ -102,3 +102,7 @@ Home jobs supply steady production/services; requests supply limited attractive 
 ## Next
 
 Await request-catalogue feedback, curate it, then draft events **in a separate loop**, main UI mock after that. No code, prompts, model calls, UI mock or balance simulation this turn. D-0368 owns the broader proposal; accepted constraints remain D-0372.
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): paused detail work (D-0376, D-0379) never resumed; the Contracts Office board (requests.md, D-0405) is the spec.

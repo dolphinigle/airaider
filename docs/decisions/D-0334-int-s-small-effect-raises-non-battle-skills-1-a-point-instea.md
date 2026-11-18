@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-03
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # amends D-0298's "INT ±1% merc XP a point"
+amends: [D-0298]       # backfilled 2026-11-18 from the text
 superseded-by:
 evidence: []
 sources: []

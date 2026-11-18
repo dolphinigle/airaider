@@ -5,6 +5,7 @@ status: accepted
 date: 2026-11-11
 decided-by: claude
 supersedes: []
+amends: [D-0510]       # backfilled 2026-11-18 from the text
 superseded-by:
 evidence: [E-0189, E-0183, E-0164]
 sources: []

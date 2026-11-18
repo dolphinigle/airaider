@@ -12,7 +12,7 @@ sources: []
 
 ## Context
 
-The Fable pressure design ([design/pressure-design-2026-11-10.md](../design/pressure-design-2026-11-10.md)) put five rules to the designer, whose goal is "like in RimWorld and Song of Syx the player is never really comfortable, there is always things to do". The designer first steered (2026-11-10): "the morale thing seems to be a balancing thing? same with goods needs?" (so Morale slack and met goods needs are tuned with numbers first). Then answered, verbatim:
+The Fable pressure design ([design/pressure-design-2026-11-10.md](../reference/pressure-design-2026-11-10.md)) put five rules to the designer, whose goal is "like in RimWorld and Song of Syx the player is never really comfortable, there is always things to do". The designer first steered (2026-11-10): "the morale thing seems to be a balancing thing? same with goods needs?" (so Morale slack and met goods needs are tuned with numbers first). Then answered, verbatim:
 
 > world level sounds good. provisions sounds annoying, really annoying for players to keep track of. We already have the requests system for this dot we? (3) i dont understand just decide yourself. just rmb to keep game fun
 
@@ -24,4 +24,4 @@ The Fable pressure design ([design/pressure-design-2026-11-10.md](../design/pres
 
 ## Consequences
 
-Quests, balance and the board change: a new build task after the WP refactor ([pressure design](../design/pressure-design-2026-11-10.md) section E steps 5 and 10). Quest odds stop being flat at 84 to 93% across the game; the first draft of the formula is Fable's, the replay mock decides its size.
+Quests, balance and the board change: a new build task after the WP refactor ([pressure design](../reference/pressure-design-2026-11-10.md) section E steps 5 and 10). Quest odds stop being flat at 84 to 93% across the game; the first draft of the formula is Fable's, the replay mock decides its size.

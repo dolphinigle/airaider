@@ -21,6 +21,13 @@ const TYPES = ['sim', 'playtest', 'lab', 'judge', 'research'];
 const FINDINGS = path.join(ROOT, 'docs/findings.md');
 const SECTIONS = { works: 'Works', fails: "Doesn't work", open: 'Open' };
 
+// docs/NOW.md is the status board: live state only, in fixed sections, under a size cap (designer, 2026-11-18: it had grown to
+// 364 KB by appending a section at every session and /compact; "the now.md should have a rule so you dont have to keep fixing it").
+const NOW = path.join(ROOT, 'docs/NOW.md');
+const NOW_CAP = 10_000;
+const NOW_SECTIONS = ['In flight', 'Next', 'Waiting on the designer', 'Branches and worktrees'];
+const PARAMS = path.join(ROOT, 'v5/src/engine/params.ts');
+
 const today = () => new Date().toISOString().slice(0, 10);
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
@@ -87,9 +94,14 @@ function table(kind) {
   const rs = records(kind);
   if (!rs.length) return '_None yet._';
   if (kind === 'D') {
+    // A later record that changes part of an earlier one names it in `amends:`; the earlier one shows "amended by" here,
+    // so its own (immutable) file needs no edit.
+    const amendedBy = {};
+    for (const { fm } of rs) for (const a of fm?.amends || []) (amendedBy[a] ||= []).push(fm.id);
     const rows = rs.map(({ link, fm }) => {
       let st = fm.status;
       if (fm['superseded-by']) st += ` → ${fm['superseded-by']}`;
+      if (amendedBy[fm.id]) st += `, amended by ${amendedBy[fm.id].join(', ')}`;
       return `| [${fm.id}](${link}) | ${cell(fm.title)} | ${st} | ${fm['decided-by']} | ${fm.date} |`;
     });
     return ['| ID | Decision | Status | By | Date |', '|---|---|---|---|---|', ...rows].join('\n');
@@ -130,11 +142,74 @@ function rendered({ file, build }) {
   return { file, text, next };
 }
 
+// Today's values from params.ts, quoted into a design page so it never holds a hand-copied number:
+//   <!-- params:start base.wpBase base.wpPerLevel -->   (rec.mjs index fills the table)   <!-- params:end -->
+// A key is `section.name`: the line `    name: value, // comment` inside `  section: {` of params.ts.
+function paramValue(src, key) {
+  const [sec, name] = key.split('.');
+  const lines = src.split('\n');
+  const start = lines.findIndex(l => l.startsWith(`  ${sec}: {`));
+  if (start < 0 || !name) return null;
+  for (let i = start + 1; i < lines.length && !/^ {2}\}/.test(lines[i]); i++) {
+    const m = lines[i].match(new RegExp(`^ {4}${name}:\\s*(.*?),?\\s*(?://\\s*(.*))?$`));
+    if (m) return { value: m[1], note: m[2] || '' };
+  }
+  return null;
+}
+
+function paramBlocks(text) {
+  const src = fs.readFileSync(PARAMS, 'utf8');
+  const problems = [];
+  const next = text.replace(/<!-- params:start ([^>]*?) -->[\s\S]*?<!-- params:end -->/g, (_, keys) => {
+    const rows = keys.trim().split(/\s+/).map(k => {
+      const p = paramValue(src, k);
+      if (!p) { problems.push(`params key ${k} not found in v5/src/engine/params.ts`); return `| \`${k}\` | ? | not found |`; }
+      return `| \`${k}\` | \`${cell(p.value)}\` | ${cell(p.note)} |`;
+    });
+    return `<!-- params:start ${keys.trim()} -->\n| params.ts | Value | Its comment |\n|---|---|---|\n${rows.join('\n')}\n<!-- params:end -->`;
+  });
+  return { next, problems };
+}
+
+const designPages = () => fs.readdirSync(path.join(ROOT, 'docs/design')).filter(f => f.endsWith('.md')).map(f => path.join(ROOT, 'docs/design', f));
+
 function index() {
   for (const ix of INDEXES) {
     const { file, text, next } = rendered(ix);
     if (next !== text) fs.writeFileSync(file, next);
   }
+  for (const f of designPages()) {
+    const text = fs.readFileSync(f, 'utf8');
+    const { next } = paramBlocks(text);
+    if (next !== text) fs.writeFileSync(f, next);
+  }
+}
+
+// The status board's rule, enforced: fixed sections, live state only, under the cap.
+function nowProblems() {
+  const text = fs.readFileSync(NOW, 'utf8');
+  const problems = [];
+  if (Buffer.byteLength(text) > NOW_CAP)
+    problems.push(`docs/NOW.md is ${Buffer.byteLength(text)} bytes, over its ${NOW_CAP} cap: drop what is done (its record is the decision, experiment or commit), move deferred ideas to future-todo.md and balance feedback to balancer-todo.md`);
+  const heads = [...text.matchAll(/^## (.*)$/gm)].map(m => m[1].trim());
+  for (const h of heads) if (!NOW_SECTIONS.includes(h)) problems.push(`docs/NOW.md: section "## ${h}" is not one of: ${NOW_SECTIONS.join(' / ')} (rewrite the board, never add a section per session)`);
+  for (const s of NOW_SECTIONS) if (!heads.includes(s)) problems.push(`docs/NOW.md: missing section "## ${s}"`);
+  return problems;
+}
+
+// A design page is the current spec: its summary line must not carry build status (a branch), which goes stale; status is NOW.md's.
+function designProblems() {
+  const problems = [];
+  for (const f of designPages()) {
+    const text = fs.readFileSync(f, 'utf8');
+    const lines = text.split('\n');
+    const summary = lines.slice(lines.findIndex(l => l.startsWith('# ')) + 1).find(l => l.trim() && !/^(#|\||```|---|<!--)/.test(l)) || '';
+    if (/`code\/|\bon branch\b/.test(summary)) problems.push(`${path.relative(ROOT, f)}: the summary line names a branch; build status belongs in NOW.md`);
+    const { next, problems: pp } = paramBlocks(text);
+    problems.push(...pp.map(p => `${path.relative(ROOT, f)}: ${p}`));
+    if (next !== text) problems.push(`${path.relative(ROOT, f)}: params table is stale (run: node tools/rec.mjs index)`);
+  }
+  return problems;
 }
 
 // The findings ledger: what works, what doesn't, what's still open. Each lesson is one bullet citing its evidence.
@@ -236,7 +311,7 @@ function check() {
   for (const kind of ['D', 'E']) {
     for (const { file, fm } of records(kind)) {
       if (!fm) continue;
-      const refs = [...(fm.supersedes || []), ...(fm.evidence || []), ...(fm.decisions || []), fm['superseded-by']].filter(Boolean);
+      const refs = [...(fm.supersedes || []), ...(fm.amends || []), ...(fm.evidence || []), ...(fm.decisions || []), fm['superseded-by']].filter(Boolean);
       for (const r of refs) if (!ids.has(r)) problems.push(`${file}: refers to unknown ${r}`);
       for (const s of fm.sources || []) {
         const p = s.split(/\s/)[0];
@@ -249,6 +324,8 @@ function check() {
     if (next !== text) problems.push(`${path.relative(ROOT, file)}: index is stale (run: node tools/rec.mjs index)`);
   }
   problems.push(...findingProblems(ids, records('E')));
+  problems.push(...nowProblems());
+  problems.push(...designProblems());
   problems.push(...linkProblems());
   problems.push(...mapProblems());
   if (problems.length) { console.log(problems.join('\n')); process.exit(1); }
@@ -256,11 +333,14 @@ function check() {
 }
 
 // SessionStart hook: print the status board, the lessons so far, and the recording rule into Claude's context.
+// Only each lesson's bold claim is printed (the ledger's index); the detail and citations are read in docs/findings.md when a claim touches the work.
 function session() {
-  const now = fs.readFileSync(path.join(ROOT, 'docs/NOW.md'), 'utf8');
-  const lessons = Object.entries(findings()).map(([name, b]) => `${name}:\n${b.join('\n') || '- (none yet)'}`).join('\n');
-  console.log(`${now}\n---\nLessons so far (docs/findings.md):\n${lessons}\n---\nRecord as you go, unprompted (records skill): open an experiment record BEFORE any test/sim/playtest/lab, ` +
-    `write its result + verdict when it ends, put every lesson (works / doesn't / open) in docs/findings.md, write a decision record for every ruling, keep docs/NOW.md current, commit records as they change.`);
+  const now = fs.readFileSync(NOW, 'utf8');
+  const claim = b => (b.match(/^- \*\*(.*?)\*\*/)?.[1] ?? b.slice(2, 140)).trim();
+  const lessons = Object.entries(findings()).map(([name, b]) => `${name}:\n${b.map(x => `- ${claim(x)}`).join('\n') || '- (none yet)'}`).join('\n');
+  console.log(`${now}\n---\nLessons so far (docs/findings.md, claims only; read the bullet there for detail and evidence):\n${lessons}\n---\nRecord as you go, unprompted (records skill): open an experiment record BEFORE any test/sim/playtest/lab, ` +
+    `write its result + verdict when it ends, put every lesson (works / doesn't / open) in docs/findings.md, write a decision record for every ruling, ` +
+    `REWRITE docs/NOW.md (live state only, its four sections, under ${NOW_CAP / 1000} KB; check enforces it), commit records as they change.`);
 }
 
 // Stop hook: nudge once per stop if records fail the check or sit uncommitted.

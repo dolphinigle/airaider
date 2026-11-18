@@ -5,6 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-03
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # amends D-0325 ("the 14 battle skills have no attribute") and D-0331 (a weak ability's level leaves out the attribute factor)
+amends: [D-0325]       # backfilled 2026-11-18 from the text
 superseded-by:
 evidence: []
 sources: []

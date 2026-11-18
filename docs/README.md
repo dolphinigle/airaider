@@ -7,10 +7,11 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | What the game is for: pillars, the feel, the fun | [vision.md](vision.md) | prose | rewritten, but only to match a decision |
 | Designer playtest balance feedback waiting for a later pass | [balancer-todo.md](balancer-todo.md) | curated TODO with verbatim feedback | updated as feedback arrives; no implicit approval to change balance |
 | Deferred gameplay ideas such as request boards, achievements and weekly events | [future-todo.md](future-todo.md) | curated future TODO | recorded ideas only; require a design ruling before implementation |
-| Where we are right now: phase, next steps, what waits on the designer | [NOW.md](NOW.md) | short list | rewritten every session |
+| Where we are right now: phase, what is in flight, next steps, what waits on the designer, live branches | [NOW.md](NOW.md) | live state only, four fixed sections, under 10 KB (`check` enforces it, D-1014) | **rewritten, never appended**: done work leaves (its record is the D/E/commit) |
 | The road to Steam Early Access: phases, gates, the ordered decision backlog | [grand-plan.md](grand-plan.md) | plan | updated when a gate passes or a cluster closes |
-| A choice that was made, and why (design ruling, process rule, architecture) | [decisions/](decisions/README.md) `D-NNNN-slug.md` | decision record | **immutable** once accepted; replaced by a new record that supersedes it |
-| How a system works today (the spec the code is built from) | [design/](design/README.md) `<system>.md` | spec | rewritten; every rule cites the decision behind it |
+| A choice that was made, and why (design ruling, process rule, architecture) | [decisions/](decisions/README.md) `D-NNNN-slug.md` | decision record | **immutable** once accepted; replaced whole by a new record that `supersedes` it, or changed in part by one that `amends` it (the index then shows "amended by") |
+| How a system works today (the spec the code is built from) | [design/](design/README.md) `<system>.md` | spec | rewritten; every rule cites the decision behind it; no build status (branches) in it |
+| The balance's numbers: root targets, the numbers derived from them, today's code values | [design/balance-numbers.md](design/balance-numbers.md) (the method: [balance.md](design/balance.md)) | targets + derivation; code values generated from `params.ts`, never typed | rewritten each balance pass |
 | A UI mock the designer approved, for a builder to copy (source, assets, build script) | [mocks/](mocks/production-tiles/README.md) `<feature>/` | mock | kept as the reference until the feature ships |
 | A test, sim, playtest, prompt lab, judge round or research sweep | [../experiments/](../experiments/README.md) `E-NNNN-slug/` | experiment record + its files | append-only once done |
 | What worked, what didn't, what's still open (lessons across tests) | [findings.md](findings.md) | one cited bullet per lesson | rewritten as evidence changes; every finished experiment must be cited |
@@ -18,7 +19,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | The research screen mock: the Prestige research tree and each building's own tree (built from D-0292, D-0300, D-0303, D-0307; a mock, not the spec) | [research-mock.html](research-mock.html), published at claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep | interactive page | rewritten with each research ruling |
 | The v5 acceptance digest: each proposed v5 decision reduced to what it rules now, and Claude's unruled drafts as numbered questions (2026-11-01) | [v5-digest.html](v5-digest.html), published at claude.ai/artifact/PsMSRta6oMkZbay5sbBHrA | interactive page | replaced once the designer has ruled |
 | The UI mock: v5's 15 screens and the weekly path (D-0320), the GUI's visual target; its images (mock heroes, foes, building sheets) are in [img/](img/) | [ui-mock.html](ui-mock.html), published at claude.ai/artifact/Go5S8KKqys9GzEgaSt8gAv | interactive page | the repo copy is the source; republish with its `img/` files |
-| Outside material: other games, research, sample texts we study | [reference/](reference/README.md) | notes + sources | add freely |
+| Outside material (other games, research, sample texts we study) and agents' read-only reviews | [reference/](reference/README.md) | notes + sources | add freely |
 | Anything from v1–v4 (marked ARCHIVED, not v5 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v5 decision with `sources:` |
 
 ## The flow
@@ -30,6 +31,12 @@ question ──► experiment (E) ──► result ──► designer ruling ─
 - An experiment never changes the design by itself. Its record ends with a verdict and, if it needs one, a **proposed** decision.
 - Only the designer accepts design decisions. Claude may accept implementation decisions (how the engine does it) on its own and records them the same way (`decided-by: claude`).
 - When a decision is accepted, the design doc it touches is updated **in the same commit**.
+
+## Finding the latest on a topic
+
+1. `design/<system>.md` is the current spec; for balance numbers, `design/balance-numbers.md`.
+2. To check a rule, open the decision it cites. In the [decisions index](decisions/README.md), its Status shows `superseded → D-…` (follow it) and `amended by D-…` (read those too).
+3. `grep -l <topic> docs/decisions/*.md`, newest id first, for anything the spec does not cover yet.
 
 ## Precedence
 

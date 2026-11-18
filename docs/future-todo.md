@@ -10,7 +10,7 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 ## FT-002 — Achievement-like objectives
 
-**Status:** placement under discussion in D-0364; recommendation is after v5 · **Reported:** 2026-11-05
+**Status:** placement was discussed in D-0364 (superseded by D-0366); recommendation is after v5 · **Reported:** 2026-11-05
 
 Objectives such as hiring a mercenary could supply extra direction and rewards. Record this broader system for later; the current Prestige ladder/integration proposal is [D-0364](decisions/D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md), not approval to build a full achievement system now.
 
@@ -42,7 +42,7 @@ Add factions later; requests could come from named factions and connect to relat
 
 **Status:** future todo, not designed, not approved for building · **Reported:** 2026-11-14
 
-The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc relationship". Nothing more was said about its shape. Related ideas already on record and not built: events that involve certain mercs (NOW.md, idea only); the quest and end-of-week dialogue already lets mercs answer and name each other (D-0358, D-0590). The design (what a relationship is, what it changes, how it is shown) is the designer's to open.
+The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc relationship". Nothing more was said about its shape. Related ideas already on record and not built: events that involve certain mercs (FT-018, idea only); the quest and end-of-week dialogue already lets mercs answer and name each other (D-0358, D-0590). The design (what a relationship is, what it changes, how it is shown) is the designer's to open.
 
 ## FT-008 — Body type as a trait
 
@@ -134,7 +134,7 @@ While the currency items were being brainstormed (design/currency.md), I propose
 
 - **The concept (designer, 2026-11-17, verbatim):** "battle tonics concept is, when you assign units to quests, you can let them carry ITEMS. these are those class of items." So when the player assigns units to a quest, each can carry items, and battle tonics are the class of items carried. Each carried item works by a trigger in the fight. The designer's example, verbatim: "for example, you can design an item "healing draguht": first time a merc went down to less than 50% hp, heal 100 hp." So the healing draught triggers the first time its merc drops below 50% HP, and heals 100 HP.
 - **The core issue it fixes:** the quest is an autobattle the player only watches. After picking the quest and the squad, the player has no say in how it goes. Tonics let the player spend something to tip a quest they care about.
-- **The designer's starting idea for the quest rework (2026-11-18, verbatim; being designed in the Quest Rework artifact, see NOW.md):** "ok quest: create an artifact for this. my starting idea: we want, starting from medium quests, to make players bring a "combat item" with them. This can be healing draught, shuriken, basically things with effect of "when x, do y" to tilt the battle in their favor. the balancer should later balance itself so without this item, the quests likely fail, and with GOOD item selection and ok merc they can pass it. To minimize micro management, these items should take from GOODS instead, and the amount it take scales with (threat level? but scales with the reward and i think reward scales with threat level times number of mercs?). for hard quests you want two items, for nightmare you want three items AND good mercs combinations. For example, we can make the healight draught costs POTIONs. what do you think?" Then: "player are encouraged to bring the "correct" items depending on the fight. for example, if the enemies are weak to fire, they might want to bring the Fire Bomb. things like that?" Then, on the artifact's v1: "ok i think there should be an item slot per merc going to quest. the item they carry apply to them. for example, fire bomb can be adding a new [cooldown] attack based on their ranged skills, on ranged units only, dealing fire damage. healing draught is when they < 50% use  it, etc. what do you think?"
+- **The designer's starting idea for the quest rework (2026-11-18, verbatim; designed and built as the Quest Rework, quests.md):** "ok quest: create an artifact for this. my starting idea: we want, starting from medium quests, to make players bring a "combat item" with them. This can be healing draught, shuriken, basically things with effect of "when x, do y" to tilt the battle in their favor. the balancer should later balance itself so without this item, the quests likely fail, and with GOOD item selection and ok merc they can pass it. To minimize micro management, these items should take from GOODS instead, and the amount it take scales with (threat level? but scales with the reward and i think reward scales with threat level times number of mercs?). for hard quests you want two items, for nightmare you want three items AND good mercs combinations. For example, we can make the healight draught costs POTIONs. what do you think?" Then: "player are encouraged to bring the "correct" items depending on the fight. for example, if the enemies are weak to fire, they might want to bring the Fire Bomb. things like that?" Then, on the artifact's v1: "ok i think there should be an item slot per merc going to quest. the item they carry apply to them. for example, fire bomb can be adding a new [cooldown] attack based on their ranged skills, on ranged units only, dealing fire damage. healing draught is when they < 50% use  it, etc. what do you think?"
 - To design then: how many items a unit carries, when they are used in the fight; what tonics exist (Power, a second wind, against a quest's twist or foe class), how they show on the win ring (`estimateQuest`, which simulates the real fight), where they come from and what they cost, and whether the auto-player uses them. Combat: [design/combat.md](design/combat.md); quests: [design/quests.md](design/quests.md).
 
 ## FT-016 — Timed base buffs as currency items, designed with the weekly events
@@ -166,6 +166,20 @@ The designer, 2026-11-17, verbatim: "also add a todo (after v5 or at the end of 
   - how many handmade scenarios to ship;
   - how an AI-made one stays balanced;
   - how the player picks one.
+
+## FT-018 — Events that involve certain mercs, and merc comments on the week's event
+
+**Status:** idea, not designed · **Reported:** 2026-11-11 (moved here from NOW.md in the 2026-11-18 cleanup; FT-007 pointed at it)
+
+The designer, verbatim: "IDEA (dont implement yet): some event should involve certain mercs. ALSO when generating comments / dialogues from mercs for end of week, should also generate merc commenting on the event in the same and put the comment at the start of week screen"
+
+## FT-019 — Shelved art and pictures
+
+**Status:** shelved · **Reported:** 2026-11-12 to 2026-11-15 (moved here from NOW.md in the 2026-11-18 cleanup)
+
+- The Forge's building picture, the designer, verbatim: "forge picture shelved same as contract office until we get 4 buidllins".
+- The Pasture's feed pictures (D-0904), the designer, verbatim: "in the image generation they just get different image depending on what they eat for flavor image, but later."
+- Claude's idea: the Forge spends an essence to set a relic's Element.
 
 ## Source and priority
 

@@ -1,8 +1,8 @@
 ---
 id: D-0288
 title: Quest reward tickets carry a teaser line
-status: proposed          # proposed | accepted | rejected | superseded
-date: 2026-10-28
+status: rejected          # proposed | accepted | rejected | superseded
+date: 2026-11-18
 decided-by: designer      # designer (design: what the game does) | claude (implementation: how the engine does it)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
@@ -27,3 +27,7 @@ Idea, not ruled for building:
 - The pull keeps its star roll and ladder (D-0274), but what the line names stops being random.
 - One more short AI text on quest creation (D-0278: short and simple), or an engine template from the recruit's skills.
 - Open: whether material tickets get lines too ("a dwarven anvil"); how much the line reveals (a skill, or only a hint).
+
+## Closed (2026-11-18)
+
+Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): closed with v4 by D-0290; no v5 decision brought it back.
