@@ -15,7 +15,9 @@
 
 .inv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; margin: 8px 0; }
 .inv-tile { display: grid; grid-template-columns: 34px 1fr; grid-template-rows: auto auto auto; gap: 2px 8px; align-items: center; text-align: left;
-  padding: 8px; border-radius: var(--r, 8px); background: var(--panel); border: 1.5px solid var(--line); border-left: 5px solid var(--rc, var(--line)); color: var(--ink); cursor: pointer; }
+  padding: 8px; border-radius: var(--r, 8px); background: var(--panel); border: 2.5px solid var(--rc, var(--line)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--rc, var(--line)) 55%, #000); color: var(--ink); cursor: pointer; }
+/* D-0996: a full frame in the item's rarity colour, as the mercs' portraits; Legendary and up glow */
+.inv-tile:is(.rar-edge-orange, .rar-edge-red-orange, .rar-edge-crimson, .rar-edge-ruby, .rar-edge-inverse) { box-shadow: 0 0 0 1px color-mix(in srgb, var(--rc) 55%, #000), 0 0 8px 1px color-mix(in srgb, var(--rc) 60%, transparent); }
 .inv-tile:hover:not(:disabled) { background: var(--card); }
 .inv-tile.open { outline: 2px solid var(--ink); }
 .inv-tile .inv-ic { grid-row: 1 / span 3; font-size: 26px; text-align: center; }
