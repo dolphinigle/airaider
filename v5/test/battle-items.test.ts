@@ -86,7 +86,7 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(LEDGER.prestige.Museum!.find(r => r.tier === 3)).toMatchObject({ label: 'Talismans', goods: ['charms'] });
     expect(toggles('Pasture').find(x => x[0] === 'Salt Lick')).toEqual(['Salt Lick', 3, ['salt']]);
   });
-  it('charms go to the Museum\'s Talismans, spirit essence and the four Spirit blessings only: no need, dread or other building', () => {
+  it('charms go to the Museum\'s Talismans, the Common Room\'s Fortune Telling (D-1015), spirit essence and the four Spirit blessings only', () => {
     const blessings = BATTLE_ITEMS.filter(d => d.effect === 'blessing');
     expect(blessings).toHaveLength(4);
     for (const d of blessings) expect(d).toMatchObject({ who: 'Spirit', goods: ['charms'], unlock: 'Blessings' });
@@ -94,8 +94,8 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(BATTLE_ITEMS.some(d => d.goods.includes('belts and clasps'))).toBe(false);
     expect(BUILDING_NAMES_DATA.Arsenal!.specials!.Blessings).toContain('(charms)'); // D-1010: the Arsenal's lines are read off the items
     const rows = [...Object.values(LEDGER.needs), ...Object.values(LEDGER.dreads)].flat();
-    expect(rows.filter(r => r.goods.includes('charms'))).toEqual([]);
-    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : [])))).toEqual(['Museum:Talismans']);
+    expect(rows.filter(r => r.goods.includes('charms')).map(r => r.label)).toEqual(['Fortune Telling']); // D-1015: Entertainment tier 3
+    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : []))).sort()).toEqual(['Common Room:Fortune Telling', 'Museum:Talismans']);
     expect(LEDGER.goods.filter(g => g.sources.some(x => x.recipes.some(r => r.includes('charms')))).map(g => g.name)).toEqual(['spirit essence']);
   });
   it('a Spirit merc packs a blessing from charms once the Arsenal\'s Blessings stand', () => {

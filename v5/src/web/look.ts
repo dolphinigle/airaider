@@ -154,8 +154,8 @@ export const unitById = (s: GameState, id: string): Merc | undefined => [...s.ro
 /** Every tiled building's pictures (its goods, plus 'empty' and, a building that halts its food in winter, 'winter'). */
 const TILE_ART: Record<string, string[]> = {
   Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
-  Pasture: ['milk', 'meat', 'hides', 'wool', 'honey', 'fertilizer', 'beasts', 'empty', 'winter'],
-  "Hunter's Lodge": ['herbs', 'meat', 'hides', 'fish', 'empty', 'winter'],
+  Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'empty', 'winter'],
+  "Hunter's Lodge": ['herbs', 'hides', 'fish', 'empty', 'winter'],
   'Work Yard': ['wood', 'water', 'sand', 'empty'],
   Mine: ['coal', 'stone', 'iron ore', 'gems', 'empty'],
   Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'empty'],

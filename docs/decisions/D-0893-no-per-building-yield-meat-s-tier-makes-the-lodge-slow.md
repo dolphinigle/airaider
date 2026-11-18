@@ -1,11 +1,11 @@
 ---
 id: D-0893
 title: No per-building yield for the Lodge's meat; meat's tier-3 value makes the Lodge slow by itself
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded        # proposed | accepted | rejected | superseded
 date: 2026-11-17
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0892]      # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-1015     # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

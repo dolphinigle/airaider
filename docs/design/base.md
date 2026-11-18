@@ -49,7 +49,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Morale | Tavern | Barkeep (Lore, 1) | Drink: water |
 | Morale | Laundry | Launderer (Tailoring, 1) | Clothing: linen |
 | Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2; none until its tier-1 Patient beds upgrade, D-0799) | Medicine: herbs; a bed heals one injury a week for its fee |
-| Morale | Common Room | Entertainer (Artistry, 4) | Entertainment: the Common Room |
+| Morale | Common Room | Entertainer (Artistry, 2; D-1015) | Entertainment: the Common Room |
 | Morale | Dormitory | none | 5 rooms |
 | Captives | Captive Quarters | none | 5 cells, one thrall each (D-0428; the dorms' table, D-0852, E-0357) |
 | Captives | Captives' Yard | Warden (Intimidation to break, Negotiation to win over, 1; mercs only) + Captive (one captive from the pens; captives only); both none until its tier-1 Interrogation Room upgrade (D-0857) | Keep: water, with nobody in it; the pens, 4 captives (sketch, +4 a tier; Claude's reading, D-0428) |
@@ -111,7 +111,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Three kinds of things, plus the roster:** goods (bulk counts, no quality, flowing weekly), currency (quest-only, spent by click), items (Materials and relics) (D-0301, D-0427).
 - **71 goods,** each with a tier in `GOOD_TIER`: 6 at T1, 23 at T2, 24 at T3, 18 at T4. A good's tier is the lowest tier at which a need, dread or toggle uses it, directly or through what it makes. Tiers are a balance frame: the player never sees a tier gate on a good. No recipe takes a later-tier input (D-0300, D-0301).
 - **Workshops make goods only;** Materials come from drops and become relics at the Forge, a building of its own with no tie to the Smithy (its research a root in the Prestige tab, its build bringing one Material, D-0797, D-0802, D-0803; [forge.md](forge.md), D-0301, D-0427).
-- **A good can have several recipes** (a meal is any three of vegetables, meat, fish and fruit), and several buildings can make it (meat from the Pasture and the Hunter's Lodge) (D-0300).
+- **A good can have several recipes** (a meal is any three of vegetables, meat, fish and fruit), and several buildings can make it (D-0300; since D-1015 meat comes only from the Pasture and hides only from the Hunter's Lodge).
 - **Goods never sell for gold.** The Market sells them at a markup; quests drop them (D-0301, D-0305).
 - **No storage cap and no spoilage** (D-0301).
 - **Durable goods** (vessels and tools) are consumed weekly at a lower rate, standing in for wear (D-0301).
@@ -241,7 +241,7 @@ The designer: "add song of syx style of resource "decay", including gold (inflat
 - **Unmet penalties:** Food −2 (at zero Food Morale, the ration alone included), Drink −2, Hygiene −1, Clothing −1 (none of their goods drawn), `P.morale.unmetPenalty` (sketch; D-0307, D-0456 item 2, D-0546).
 - **Material rung:** a tier-N build or upgrade is paid in the ladder's tier N−1 materials (T1 and T2 in wood, T3 in planks or stone, T4 in iron or clay), so no material needs itself to unlock; amounts in [balance.md](balance.md) (Claude's reading of D-0300, D-0302; E-0038).
 - **Unit work** (build): a unit's own work (what a tile pays a unit, whatever recipe it runs) is its tier frame minus its first recipe's inputs at the frame, at least 0.5 WP (sketch) (Claude's reading of D-0302).
-- **A good's value** is the WP to make it the cheapest way: its own work + the cheapest recipe's inputs over every source, gathered or made (D-0302: "the WP to make it"; D-0800: meat 1 WP from the Hunter's Lodge, not 2 from the Pasture's feed). Every price in WP or gold reads it: the Market's goods (2 ×), the Supply, the ladder's goods rung, item and toggle draws, build materials; the tier frame is never a price (D-0800).
+- **A good's value** is the WP to make it the cheapest way: its own work + the cheapest recipe's inputs over every source, gathered or made (D-0302: "the WP to make it"; D-0800: the cheapest source over every building that makes it). Every price in WP or gold reads it: the Market's goods (2 ×), the Supply, the ladder's goods rung, item and toggle draws, build materials; the tier frame is never a price (D-0800).
 - **Node cost tier** (build): a slot, room or cell copy is priced at the higher of the tier it opens at and the building's Build tier; a tier step is bought from the tier below (Claude's reading of D-0303, D-0307).
 - **Need-item toggles** (build): a need or dread good bought as a toggle adds no output mod; switching it off stops serving it (Claude's reading of D-0300).
 - **Service needs an item** (build): a unit scores a need's service points only if it gets one of that need's items, or the need has none yet (Discipline at tier 1: service only) (Claude's reading of D-0300).

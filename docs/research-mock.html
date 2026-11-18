@@ -120,7 +120,7 @@ const RESEARCH = {
   Morale: { note: "The Dormitory comes first; it opens all six needs, equal like the Prestige buildings: any order, each costing more than the last, whichever it is. Researching a need unlocks its core building. Unrelated to Production: a need's goods may come from a building you haven't researched yet.", ramp: true, nodes: [
     ["Dormitory", null, "Merc rooms · start", true],
     ["Mess Hall", "Dormitory", "Food · vegetables"], ["Tavern", "Dormitory", "Drink · water"], ["Bathhouse", "Dormitory", "Hygiene · hot bath (wood)"],
-    ["Laundry", "Dormitory", "Clothing · linen"], ["Infirmary", "Dormitory", "Medicine · herbs · Patients"], ["Common Room", "Dormitory", "Entertainment · workers"]] },
+    ["Laundry", "Dormitory", "Clothing · linen"], ["Infirmary", "Dormitory", "Medicine · herbs · Patients"], ["Common Room", "Dormitory", "Entertainment · 2 Entertainers"]] },
   Captives: { note: "Housing and the thralls' dreads; thralls come around tier 2 (D-0428). The two dreads are parallel.", nodes: [
     ["Captive Quarters", null, "Thrall cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captive Quarters", "Discipline dread"], ["Training Pit", "Captive Quarters", "Thrall XP"]] },
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
@@ -129,7 +129,7 @@ const RESEARCH = {
     ["Pasture", "Farm", "Milk · T2"],
     ["Alchemy Lab", "Farm", "Oil from flowers · T2"],
     ["Work Yard", null, "Wood, water · start", true],
-    ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides · T1"], ["Smithy", "Work Yard", "Iron, steel, tools · T3"], ["Laboratory", "Smithy", "Magic scrolls, essences (Magic) · T3"],
+    ["Hunter's Lodge", "Work Yard", "Herbs, hides, fish · T1"], ["Smithy", "Work Yard", "Iron, steel, tools · T3"], ["Laboratory", "Smithy", "Magic scrolls, essences (Magic) · T3"],
     ["Workshop", "Work Yard", "Woodenware, planks · T2"], ["Mine", "Work Yard", "Coal, stone, ore · T2"]] },
   Prestige: { note: "Opened by building the Library. Pick by playstyle; each costs more than the last, whichever it is.", ramp: true, nodes: [
     ["Library", null, "Opens research · build first", true], ["Garden", "Library", "Gardener"], ["Guild Hall", "Library", "Quests completed"], ["Museum", "Library", "Relics in use"],

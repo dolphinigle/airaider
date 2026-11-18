@@ -138,7 +138,7 @@
   {
    "name": "meat",
    "tier": 3,
-   "raw": true,
+   "raw": false,
    "perishable": true,
    "sources": [
     {
@@ -152,42 +152,7 @@
        "grain"
       ]
      ],
-     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
-     "flagged": false
-    },
-    {
-     "building": "Hunter's Lodge",
-     "gathered": true,
-     "recipes": [],
-     "note": "tier 3 with no feed: a Lodge tile pays the whole tier-3 work a unit, the Pasture's less (its feed carries the rest)",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "hides",
-   "tier": 2,
-   "raw": true,
-   "sources": [
-    {
-     "building": "Pasture",
-     "gathered": true,
-     "recipes": [
-      [
-       "vegetables"
-      ],
-      [
-       "grain"
-      ]
-     ],
-     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
-     "flagged": false
-    },
-    {
-     "building": "Hunter's Lodge",
-     "gathered": true,
-     "recipes": [],
-     "note": "",
+     "note": "Pasture only: fed vegetables or grain",
      "flagged": false
     }
    ]
@@ -221,6 +186,20 @@
       ]
      ],
      "note": "live animals, kept in cages and fed meat",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "hides",
+   "tier": 2,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [],
+     "note": "Hunter's Lodge only",
      "flagged": false
     }
    ]
@@ -1595,20 +1574,7 @@
        "grain"
       ]
      ],
-     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
-     "flagged": false
-    },
-    {
-     "name": "hides",
-     "recipes": [
-      [
-       "vegetables"
-      ],
-      [
-       "grain"
-      ]
-     ],
-     "note": "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it",
+     "note": "Pasture only: fed vegetables or grain",
      "flagged": false
     },
     {
@@ -1635,15 +1601,9 @@
    "skill": "Survival",
    "goods": [
     {
-     "name": "meat",
-     "recipes": [],
-     "note": "tier 3 with no feed: a Lodge tile pays the whole tier-3 work a unit, the Pasture's less (its feed carries the rest)",
-     "flagged": false
-    },
-    {
      "name": "hides",
      "recipes": [],
-     "note": "",
+     "note": "Hunter's Lodge only",
      "flagged": false
     },
     {
@@ -2826,6 +2786,13 @@
     ]
    },
    {
+    "tier": 2,
+    "label": "Drums",
+    "goods": [
+     "hides"
+    ]
+   },
+   {
     "tier": 3,
     "label": "Brawling Cage",
     "goods": []
@@ -2835,6 +2802,13 @@
     "label": "Reading",
     "goods": [
      "parchment"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Fortune Telling",
+    "goods": [
+     "charms"
     ]
    },
    {
@@ -2854,6 +2828,13 @@
     "label": "Painting",
     "goods": [
      "ink"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Gem Lights",
+    "goods": [
+     "gems"
     ]
    }
   ]
@@ -3752,12 +3733,6 @@
     },
     {
      "kind": "yield",
-     "name": "hides",
-     "tier": 2,
-     "good": "hides"
-    },
-    {
-     "kind": "yield",
      "name": "wool",
      "tier": 3,
      "good": "wool"
@@ -3827,12 +3802,6 @@
     "text": "Unlocks around tier 1."
    },
    "upgrades": [
-    {
-     "kind": "yield",
-     "name": "meat",
-     "tier": 3,
-     "good": "meat"
-    },
     {
      "kind": "yield",
      "name": "hides",
@@ -5130,13 +5099,13 @@
     {
      "name": "Entertainer",
      "skill": "Artistry",
-     "slots": 4,
+     "slots": 2,
      "note": ""
     }
    ],
    "base": {
     "goods": [],
-    "text": "Entertainment from tier 1 · Common Room · Heavy on workers, light on goods."
+    "text": "Entertainment from tier 1 · Common Room · Two Entertainer slots."
    },
    "upgrades": [
     {
@@ -5153,6 +5122,14 @@
      ]
     },
     {
+     "kind": "toggle",
+     "name": "Drums",
+     "tier": 2,
+     "consumes": [
+      "hides"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Brawling Cage",
      "tier": 3
@@ -5163,6 +5140,14 @@
      "tier": 3,
      "consumes": [
       "parchment"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fortune Telling",
+     "tier": 3,
+     "consumes": [
+      "charms"
      ]
     },
     {
@@ -5184,6 +5169,14 @@
      "tier": 4,
      "consumes": [
       "ink"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Gem Lights",
+     "tier": 4,
+     "consumes": [
+      "gems"
      ]
     }
    ],

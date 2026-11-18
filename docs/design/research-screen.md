@@ -201,7 +201,7 @@ The tree has **one row per step**. The step tile (big, with its picture) sits on
 | (meat) ROAST MEAT . on the menu      |
 | +2 Food a merc while meat in stock   |
 | Food  1.4 -> 3.4   Morale 4.1 -> 6.1 |
-| ! you make 0 meat [Hunter's Lodge]   |
+| ! you make 0 meat [Pasture]          |
 | ◆2 wd1.5 $60       [ BUY ]           |
 +--------------------------------------+
 ```
@@ -253,7 +253,7 @@ One template for every node of all 39 trees, in three sizes:
 - the flavour line: one italic sentence, never a fact;
 - the gauge breakdown (base: Raw vegetables +1.0, Server Yara +0.4; effectiveness: Long Tables +15%);
 - each chip's have/need;
-- where a missing good comes from ("you make 0 meat: Hunter's Lodge, Pasture; Market $4 each");
+- where a missing good comes from ("you make 0 meat: Pasture; Market $4 each");
 - "about 1 week at +84 a week" on a short gold chip.
 
 Game words inside a tip (Prestige, Morale, work) open their own one-line tip (Civ VII).
@@ -341,7 +341,7 @@ With an "I want more" chip on, matching nodes and buildings keep full colour and
 3. Costs are icon chips in real units (WP divided by the good's value): "◆2  wd 1.5  $60", "pl or st 7.5". Never "WP of", "25 g", "have 0" in a sentence, or a "no ◆" badge: a gold-only price simply has no ◆ chip.
 4. A starting good is a goods chip ("wa 3"). If you are short, the Market top-up is added to the gold on the Buy button ("BUY ◆1 wd1 $39"), and the hover says "$15 + $24 for the missing 1.2 water". The word "seed" is gone.
 5. Prestige is "tied up", never spent. It is one gauge ("42 free of 184"), the chip tip says "ties up ◆2 while it runs; switch it off to free it", and the upkeep drawer holds the list.
-6. A gate names a thing the player knows: "after Long Tables", "build the Library first", "you make 0 meat: Hunter's Lodge or Market".
+6. A gate names a thing the player knows: "after Long Tables", "build the Library first", "you make 0 meat: Pasture or Market".
 7. Places are counted as totals, the same number everywhere ("places 2 -> 3", "8 of 12 beds"). A building with one Job never repeats the Job name.
 8. Extras are named as the dish, comfort, gear or supply ("Roast Meat", "Herbal Soak", "Iron Axes", "Oil Lamps"). The good appears as an icon, never as "Meat uses meat".
 9. Status words are plain, with an icon: "switched off: short of ◆", "working at 70% (short of ◆)", "no meat yet", "ready to build", "counts at End week".
@@ -385,7 +385,7 @@ The balancer may change any of them (D-0491, D-0492, BT-014). Names and flavour 
 | Feast Hall | (pot) Glazed Crockery | "+4 Food a merc · crockery lasts" | ◆6, ir 3.3 or cl 4.5, $600 |
 | Gold | **Hearty Portions** (oo) | "Food +5% a level: +1.4 -> +1.5 a merc" | $120, then x1.25 a level (placeholder, new node) |
 
-*e.g.* preview, Roast Meat picked with meat in stock: Food a merc +1.4 -> +3.4 · Morale a merc 4.1 -> 6.1 · 2 mercs reach their next level · counts at End week. With no meat made: the amber "no meat yet" badge, and the panel links to the Hunter's Lodge and the Market.
+*e.g.* preview, Roast Meat picked with meat in stock: Food a merc +1.4 -> +3.4 · Morale a merc 4.1 -> 6.1 · 2 mercs reach their next level · counts at End week. With no meat made: the amber "no meat yet" badge, and the panel links to the Pasture and the Market.
 
 (Claude's reading: D-0492 says Morale effectiveness is "rare and difficult". So the gold branch on a Morale building is dear and small, and the balancer may shrink the steps' +15%. The screen shows whatever the engine returns.)
 
@@ -560,7 +560,7 @@ Food a merc +1.4 [#######:::......] (Raw vegetables +1.0, Server Yara +0.4) · 2
 [v] Mess Hall
     [v] 🥕 Raw vegetables: +1 Food a merc
 [v] Long Tables: +15% Food
-    [^] 1. 🍖 Roast Meat: +2 Food a merc · ◆2 🪵 1.5 🪙 60 · ! you make 0 meat (Hunter's Lodge, Market)  [ru25n5]
+    [^] 1. 🍖 Roast Meat: +2 Food a merc · ◆2 🪵 1.5 🪙 60 · ! you make 0 meat (Pasture, Market)  [ru25n5]
     [^] 2. 🐟 Fish Fry: +2 Food a merc · ◆2 🪵 1.5 🪙 60                                            [ru25n6]
     [^] 3. 🍎 Fruit Bowls: +2 Food a merc · ◆2 🪵 1.5 🪙 60                                         [ru25n7]
     [v] 🥣 Wooden Bowls: +2 Food a merc (bowls last)
@@ -578,7 +578,7 @@ look 1
 "Smoke and fat bring them to the table early."
 Mercs also eat meat: +2 Food a merc while meat is in stock
 Food a merc: now [#######.........] 1.4 → after [#######:::::::..] 3.4 · Morale a merc 4.1 → 6.1 · 2 mercs reach their next level · counts at End week
-Needs: [v] Long Tables · ! meat: you make 0 a week (Hunter's Lodge, Pasture; Market 🪙4 each)
+Needs: [v] Long Tables · ! meat: you make 0 a week (Pasture; Market 🪙4 each)
 Costs: ties up ◆2 (42 free) · 🪵 wood 1.5 (have 14) · 🪙 60 (have 571)
 Choices: 1 buy Roast Meat · 2 back
 ```

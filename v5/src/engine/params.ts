@@ -215,8 +215,8 @@ export const P = {
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
       minSkill: {
         flax: 2, flowers: 4, fruit: 4,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks; D-0791 (E-0350): fruit 6 -> 4, the Mess Hall's and Tavern's tier-2 good)
-        wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
-        "Hunter's Lodge:hides": 3, fish: 4, mushrooms: 3,                               // Hunter's Lodge (D-0871: mushrooms, tier 2, as the Lodge's hides; the builder's, the balancer's to move)
+        wool: 3, honey: 6, beasts: 8,                                                   // Pasture
+        hides: 3, fish: 4, mushrooms: 3,                               // Hunter's Lodge (D-0871: mushrooms, tier 2, as the Lodge's hides; the builder's, the balancer's to move)
         'iron ore': 4, gems: 8,                                                         // Mine
         rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5, bombs: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
         leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor (D-0888: gloves as belts and clasps)

@@ -162,10 +162,10 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
       run(s, { t: 'buy', building: 'Farm', node: slot.id });
     }
     expect(s.base.buildings.Farm!.jobs[0]!.slots).toBe(7);
-    build(s, 'Common Room'); // Entertainer max 4: slots 2, 3, 4 at T1, T2, T3
-    for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Common Room', node: t });
-    for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Common Room', node: 'slot0' });
-    expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(4);
+    build(s, 'Common Room'); // D-1015: Entertainer max 2, the second slot at T2
+    run(s, { t: 'buy', building: 'Common Room', node: 't2' });
+    run(s, { t: 'buy', building: 'Common Room', node: 'slot0' });
+    expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(2);
     expect(refused(s, { t: 'buy', building: 'Common Room', node: 'slot0' })).toBe(true);
   });
   it('D-0639: a War Room tier step raises the 2★ odds off the tier; its small Effectiveness is not counted again', () => {
@@ -742,14 +742,14 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P11: disabling a tier darkens the slot copies that opened at it', () => {
     const s = rich();
-    build(s, 'Common Room'); // Entertainer slots 2, 3, 4 at T1, T2, T3
-    for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Common Room', node: t });
-    for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Common Room', node: 'slot0' });
-    const cr = s.base.buildings['Common Room']!;
+    build(s, 'Captive Quarters'); build(s, 'Torture Chamber'); // Thrall master slots 2, 3, 4 at T1, T2, T3 (the Common Room has one slot copy since D-1015)
+    for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Torture Chamber', node: t });
+    for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Torture Chamber', node: 'slot0' });
+    const cr = s.base.buildings['Torture Chamber']!;
     expect(activeNodes(s, cr).slot0).toBe(3);
-    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Common Room' && e.node === 't3')!.id });
+    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Torture Chamber' && e.node === 't3')!.id });
     expect(activeNodes(s, cr).slot0).toBe(2);
-    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Common Room' && e.node === 't2')!.id });
+    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Torture Chamber' && e.node === 't2')!.id });
     expect(activeNodes(s, cr).slot0).toBe(1);
   });
   it('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {

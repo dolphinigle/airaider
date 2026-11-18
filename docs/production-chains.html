@@ -222,8 +222,8 @@ const GATHER = [
     ["vegetables"], ["grain"], ["flax"],
     ["fruit", "orchard"],
     ["flowers"]]],
-  ["Pasture", "Animal Handling", [["milk", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["wool", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["honey", "beehives", false, [["flowers"]]], ["meat", "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it", false, [["vegetables"], ["grain"]]], ["hides", "Pasture: fed vegetables or grain; the Hunter's Lodge hunts it", false, [["vegetables"], ["grain"]]], ["fertilizer"], ["beasts", "live animals, kept in cages and fed meat", false, [["cages", "meat"]]]]],
-  ["Hunter's Lodge", "Survival", [["meat", "tier 3 with no feed: a Lodge tile pays the whole tier-3 work a unit, the Pasture's less (its feed carries the rest) (D-0893)"], ["hides"], ["herbs", "herb gathering upgrade (the Herb Gatherer folded in)"], ["fish", "fishing upgrade (the Fishery folded in)"], ["mushrooms", "D-0871: new; food, perishable"]]],
+  ["Pasture", "Animal Handling", [["milk", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["wool", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["honey", "beehives", false, [["flowers"]]], ["meat", "Pasture only: fed vegetables or grain (D-1015)", false, [["vegetables"], ["grain"]]], ["fertilizer"], ["beasts", "live animals, kept in cages and fed meat", false, [["cages", "meat"]]]]],
+  ["Hunter's Lodge", "Survival", [["hides", "Hunter's Lodge only (D-1015)"], ["herbs", "herb gathering upgrade (the Herb Gatherer folded in)"], ["fish", "fishing upgrade (the Fishery folded in)"], ["mushrooms", "D-0871: new; food, perishable"]]],
   ["Work Yard", "Athletics · Woodcutter + Well", [["wood"], ["water"], ["sand"], ["clay", "D-0873: dug beside the sand pit (was the Workshop's, from stone)"]]],
   ["Mine", "Mining · Quarry merged in", [["iron ore"], ["gems"], ["coal", "replaces charcoal"], ["stone", "was hot stones"]]],
 ];
@@ -292,8 +292,8 @@ const NEEDS = {
   Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["planks"]]],
     3: [["Potions", ["potion"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
     4: [["Medicines", ["medicines"]], ["Spirit essence", ["spirit essence"]], ["Prosthetics", ["steel tools"]]]},
-  Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]]], 3: [["Brawling Cage", []], ["Reading", ["parchment"]]],
-    4: [["Theatre", []], ["Magicians", ["lightning essence"]], ["Painting", ["ink"]]]},
+  Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]], ["Drums", ["hides"]]], 3: [["Brawling Cage", []], ["Reading", ["parchment"]], ["Fortune Telling", ["charms"]]],
+    4: [["Theatre", []], ["Magicians", ["lightning essence"]], ["Painting", ["ink"]], ["Gem Lights", ["gems"]]]},
 };
 const TERROR = {
   // D-0877, D-0918: mercs and thralls share the five tier-1 basics (linen, herbs, water, vegetables, wood): the Keep's vegetables, herbs and linen, the Discipline's wood and water.
@@ -349,9 +349,9 @@ const BUILDINGS = [
     ["Farm", "settled", job("Farmer", "Nature", 0), ["vegetables"], "Unlocks around tier 1.",
       [["y", "flax", 1], ["y", "grain", 2], ["y", "fruit", 2], ["y", "flowers", 2], ["t", "Watering", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["strong fertilizer"]]], "", ""],
     ["Pasture", "settled", job("Herder", "Animal Handling", 0), ["milk"], "Unlocks around tier 2.",
-      [["y", "meat", 3], ["y", "hides", 2], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 3, ["salt"]], ["t", "Blessed Herd", 4, ["spirit essence"]]], "", "Honey from flowers; beasts from cages + meat. D-1009: Salt Lick at tier 3, with salt (D-0874)."],
+      [["y", "meat", 3], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 3, ["salt"]], ["t", "Blessed Herd", 4, ["spirit essence"]]], "", "Honey from flowers; beasts from cages + meat. D-1009: Salt Lick at tier 3, with salt (D-0874)."],
     ["Hunter's Lodge", "settled", job("Hunter", "Survival", 0), ["herbs"], "Unlocks around tier 1.",
-      [["y", "meat", 3], ["y", "hides", 2], ["y", "fish", 2], ["y", "mushrooms", 2], ["t", "Snares", 2, ["rope"]], ["t", "Hunting Gloves", 3, ["gloves"]], ["t", "Cage Traps", 3, ["cages"]]], "", ""],
+      [["y", "hides", 2], ["y", "fish", 2], ["y", "mushrooms", 2], ["t", "Snares", 2, ["rope"]], ["t", "Hunting Gloves", 3, ["gloves"]], ["t", "Cage Traps", 3, ["cages"]]], "", ""],
     ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
       [["y", "water", 1], ["y", "sand", 3], ["y", "clay", 3], ["t", "Rope Slings", 2, ["rope"]], ["t", "Work Boots", 3, ["boots"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", ""],
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
@@ -377,7 +377,7 @@ const BUILDINGS = [
     needCard("Tavern", "Drink", job("Barkeep", "Lore", 1)),
     needCard("Laundry", "Clothing", job("Launderer", "Tailoring", 1)),
     needCard("Infirmary", "Medicine", [job("Doctor", "Doctor", 1), job("Patient", "any injured merc", 2)], "The Doctor serves Medicine; the Patient beds are a tier-1 upgrade (D-0799): a bed heals one injury a week for its treatment fee (D-0671).", [["s", "Patient beds", 1]]),
-    needCard("Common Room", "Entertainment", job("Entertainer", "Artistry", 4), "Heavy on workers, light on goods."),
+    needCard("Common Room", "Entertainment", job("Entertainer", "Artistry", 2), "Two Entertainer slots (D-1015)."),
     ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 5 rooms. Each room is an upgrade that adds 1 to the fort's max mercs; a room holds no Prestige.", [["s", "Rooms up to 10", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 15", 2], ["s", "Rooms up to 20", 3], ["s", "Rooms up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25, the same as the cells; past the top a room still buys at a steep price."],
   ]],
   ["Captives", "The thralls' dreads (D-0299) and housing (D-0428: the shipped captive is the thrall). Each dread has one core building at tier 1 and is double a merc need; thralls come around tier 2.", [

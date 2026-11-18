@@ -89,7 +89,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Common Room': {
     icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
     steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Fight Club', 'A ring of rope and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
-    items: { 'Common Room': 'Fireside Songs', Den: 'The Den', Games: 'Dice and Cards', 'Brawling Cage': 'Brawling Cage', Reading: 'Reading Corner', Theatre: 'Theatre Nights', Magicians: 'Magic Shows', Painting: 'Painting' },
+    items: { 'Common Room': 'Fireside Songs', Den: 'The Den', Games: 'Dice and Cards', 'Brawling Cage': 'Brawling Cage', Reading: 'Reading Corner', Theatre: 'Theatre Nights', Magicians: 'Magic Shows', Painting: 'Painting', Drums: 'Drum Circle', 'Fortune Telling': 'Fortune Telling', 'Gem Lights': 'Gem Lights' },
     specials: { Den: 'a back room for the rowdy ones', 'Brawling Cage': 'a ring for bare-knuckle bouts', Theatre: 'a stage for the company\'s players' },
   },
   // ---------------------------------------------------------------- Captives
@@ -127,12 +127,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Watering: 'Watering', Fertilizing: 'Manure Carts', 'Rich Soil': 'Rich Soil' },
   },
   Pasture: {
-    icon: '🐄', role: 'Herders raise milk here, and later meat, hides, wool and beasts.', build: 'Fence a meadow.', noun: 'herds', gold: 'Fatter Herds', verb: 'raises',
+    icon: '🐄', role: 'Herders raise milk here, and later meat, wool and beasts.', build: 'Fence a meadow.', noun: 'herds', gold: 'Fatter Herds', verb: 'raises',
     steps: [s('Paddock', 'A shelter for the herd.'), s('Ranch', 'Barns, a dairy, a smokehouse.'), s('Grand Ranch', 'Herds that darken the hills.')],
     items: { 'Animal Treats': 'Animal Treats', 'Salt Lick': 'Salt Lick', 'Blessed Herd': 'Blessed Herd' },
   },
   "Hunter's Lodge": {
-    icon: '🏹', role: 'Hunters gather herbs here, and later mushrooms, meat, hides and fish.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
+    icon: '🏹', role: 'Hunters gather herbs here, and later mushrooms, hides and fish.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
     steps: [s('Trapper Camp', 'Snares on every trail.'), s('Hunting Lodge', 'Antlers over the door.'), s("Ranger's Hall", 'The woods have no secrets left.')],
     items: { Snares: 'Snares', 'Hunting Gloves': 'Hunting Gloves', 'Cage Traps': 'Cage Traps' },
   },
