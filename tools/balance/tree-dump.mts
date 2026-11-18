@@ -1,0 +1,21 @@
+// Dumps the engine's own content tables as JSON on stdout (run by tools/balance/content.mjs through tsx), so the derivation covers
+// every real good, recipe, building, research option and upgrade, and new entries are picked up on a re-run.
+// BAL_V5 points it at another checkout's v5 (a builder's worktree), read-only.
+import { resolve } from 'node:path';
+const eng = resolve(process.env.BAL_V5 ?? resolve(import.meta.dirname, '../../v5'), 'src/engine');
+const { P } = await import(`${eng}/params.ts`);
+const D = await import(`${eng}/data/index.ts`);
+const T = await import(`${eng}/base/tree.ts`);
+const { LEDGER, JOBS, RESEARCH, NEED_BUILDING } = D;
+
+const buildings = LEDGER.buildings.map((b: any) => ({
+  name: b.name, category: b.category, buildTier: T.buildTier(b.name), production: T.isProduction(b.name), housing: T.isHousing(b.name),
+  prestige: T.isPrestigeBuilding(b.name), need: T.NEED_OF[b.name] ?? null, goldBranch: T.hasGoldBranch(b.name), baseGoods: b.base.goods,
+  jobs: (JOBS[b.name] ?? []).map((j: any, k: number) => ({ name: j.name, skill: j.skill, max: j.max, who: j.who, kind: j.kind, base: T.baseSlots(b.name, k) })),
+  nodes: T.treeOf(b.name).map((n: any) => ({ ...n, cost0: T.nodeCost(b.name, n, 0) })),
+  build: T.buildCost(b.name),
+}));
+process.stdout.write(JSON.stringify({
+  P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
+  battleItems: D.BATTLE_ITEMS ?? [],
+}));

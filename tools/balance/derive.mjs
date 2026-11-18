@@ -141,7 +141,7 @@ export function derive(C) {
     if (!starts.has(b.name)) add(b.name, 'research + build', b.buildTier, 'build', true); // the research holds the Prestige, the Build takes the price
     for (const n of b.nodes) {
       // a need's (dread's) items and servings are consumption, not purchases: their price is the goods they draw each week, so they
-      // unlock free and hold no Prestige (D-1029; the designer's count of the tree's purchases left them out). Counted apart.
+      // unlock free and hold no Prestige (D-1031; the designer's count of the tree's purchases left them out). Counted apart.
       if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', false); continue; }
       const holds = b.name !== C.P.items.building; // the Arsenal's items hold none (D-0978)
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
@@ -182,9 +182,16 @@ export function derive(C) {
   pr.purchase.forEach((x, i) => { if (i && x <= pr.purchase[i - 1]) bad('prestige', `a T${i + 1} purchase holds ${x} Prestige, not more than a T${i} one`, 'PRESTIGE_STAFF'); });
   pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + lerp(T.TOGGLES, T.MAX_LEVEL)));
   pr.rungs = [];
-  for (let k = 0, lastAt = 0, lastM = T.MANPOWER[1]; T.RUNG_WEEKS * (k + 1) <= D.length; k++) {
-    const t = T.RUNG_WEEKS * (k + 1), at = Math.max(lastAt + 1, Math.round(onTime(r => r.prestige * T.POINTS_PER_WP, t))), m = Math.min(T.MANPOWER[T.MAX_LEVEL], onTime(r => r.mRaw, t));
-    pr.rungs.push([at, r2(m - lastM)]); lastAt = at; lastM = lastM + r2(m - lastM);
+  { // a rung every RUNG_WEEKS on the table's timeline, to the week the last level is reached; the engine repeats the last row for ever,
+    // so the table ends on a row that adds no manpower (the limit stops at the last row's manpower)
+    const cap = T.MANPOWER[T.MAX_LEVEL], end = D.reach[T.MAX_LEVEL - 1];
+    let lastAt = 0, lastM = T.MANPOWER[1], step = 1;
+    for (let k = 0; T.RUNG_WEEKS * (k + 1) <= end; k++) {
+      const t = T.RUNG_WEEKS * (k + 1), at = Math.max(lastAt + 1, Math.round(onTime(r => r.prestige * T.POINTS_PER_WP, t))), add = r2(Math.min(cap, onTime(r => r.mRaw, t)) - lastM);
+      pr.rungs.push([at, add]); step = at - lastAt; lastAt = at; lastM = r2(lastM + add);
+    }
+    if (cap - lastM > 0.005) { pr.rungs.push([lastAt + step, r2(cap - lastM)]); lastAt += step; }
+    pr.rungs.push([lastAt + step, 0]);
   }
   pr.manpowerBase = T.MANPOWER[1];
 
@@ -209,6 +216,9 @@ export function derive(C) {
     return { tier: i + 1, L: r.L, side: r.side, offers: T.OFFERS[i], S, supplyWp: [r1(bundle * (1 - T.SUPPLY_SPREAD)), r1(bundle * (1 + T.SUPPLY_SPREAD))], loanFeeMult: r2((r.p + S) / r.base), buyerMult: r2(1 + S / D.priceWp[i]), targetEff: r3(r.eff), officeW: r1(r.side / (1 + r.eff)) };
   });
 
+  D.surplusWp = rows.map(r => r1(r.side / T.OFFERS[r.tier - 1])); // S an offer at every level (the engine reads it at the board's threat level, D-1035)
+  D.effTarget = Object.keys(T.EFF).map(Number).sort((a, b) => a - b).map(L => [L, T.EFF[L]]);
+
   // ---------------------------------------------------------- 12. Effectiveness sources
   const ef = (D.eff = { tierStep: T.STEPS[6], toggleNet: T.TOGGLE_NET, toggleShown: T.TOGGLE_SHOWN, goldLevelPct: T.GOLD_LEVEL_PCT });
   ef.split = T.TIER_PEAK.map(L => ({ L, target: EFF(L), steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L) }));
@@ -221,12 +231,13 @@ export function derive(C) {
     for (const r of ef.relic) { r.fit = ef.relicCoef * r.star ** ef.relicPower; if (Math.abs(r.fit - r.building) > Math.max(0.01, 0.35 * r.building)) bad('relic', `Lv ${r.L}: the curve gives a ${r.star}★ building relic ${Math.round(r.fit * 100)}%, its share is ${Math.round(r.building * 100)}%`, 'RELIC_STAR or ROOM_RELIC_HOLDERS'); }
   }
   ef.relicSlotsOpen = tierOf(Number(Object.keys(T.RELICS).find(L => T.RELICS[L] > 0))); // the tier whose row first needs the relics' share
-  // every output toggle in the tree: what one worker's building draws a week at the toggle's first step, at its tier's middle level
+  // every output toggle in the tree: what one worker's building draws a week at each step, at that step's tier's middle level. A step is
+  // a tier (T2 / T3 / T4: net 25 / 35 / 45%); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade
   ef.toggles = C.buildings.flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item).map(n => {
-    const L = T.TIER_MID[n.tier - 1], W = b.name === 'Contracts Office' ? D.office[n.tier - 1].officeW : b.name === 'War Room' ? T.SQUAD(L) * BASE(L) : BASE(L), g = n.consumes[0];
-    return { building: b.name, name: n.label, tier: n.tier, good: g, goodTier: goods[g]?.tier, W, units: T.TOGGLE_NET.map((net, k) => (n.tier + k <= 4 ? r2((net * BASE(T.TIER_MID[n.tier + k - 1]) * (W / BASE(L))) / val(g)) : null)) };
+    const W = L => (b.name === 'Contracts Office' ? D.office[tierOf(L) - 1].officeW : b.name === 'War Room' ? T.SQUAD(L) * BASE(L) : BASE(L)), g = n.consumes[0];
+    return { building: b.name, name: n.label, tier: n.tier, good: g, goodTier: goods[g]?.tier, W: W(T.TIER_MID[n.tier - 1]), units: [2, 3, 4].map(step => (step >= n.tier ? r2((T.TOGGLE_NET[step - 2] * W(T.TIER_MID[step - 1])) / val(g)) : null)) };
   }));
-  for (const t of ef.toggles) if (!(t.units[0] >= 0.2 && t.units[0] <= 60)) bad('toggle', `${t.building}'s ${t.name} draws ${t.units[0]} ${t.good} a week on one worker`, `${t.good}'s unit size`);
+  for (const t of ef.toggles) { const u = t.units.find(x => x != null); if (!(u >= 0.2 && u <= 60)) bad('toggle', `${t.building}'s ${t.name} draws ${u} ${t.good} a week on one worker`, `${t.good}'s unit size`); }
 
   // ---------------------------------------------------------- 13. what else reads a point of work or an old Morale point
   const mid2 = row(T.TIER_MID[1]);
