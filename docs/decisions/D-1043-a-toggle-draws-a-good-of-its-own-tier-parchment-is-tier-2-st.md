@@ -29,19 +29,17 @@ The designer, verbatim, in order:
 3. **The Library:** T2 Copying (parchment) replaces Lamplight (oil); T3 draws magic scrolls (named Arcane Archive by Claude); T4 Annals (ink) stays.
 4. **The Common Room's Reading draws magic scrolls,** not parchment.
 5. **With parchment at tier 2** (Claude's table, shown to the designer, who corrected only the Library and the Common Room in it): the Workshop's T2 toggle is Blueprints (parchment), so Leather Aprons is not added; the Training Ground's T2 toggle is Manuals (parchment), so Training Dummies is not added.
-6. **The other wrong-tier toggles** (Claude's proposals, shown to the designer as a table and taken as accepted with "update this thing too"; the designer may overrule any of them):
-   - **Steel tools are a tier-4 good.** Nothing is made from them, so the Mine's, Workshop's, Tailor's and Training Ground's tier-4 steel toggles need no change. The Infirmary's Prosthetics and the Torture Chamber's Steel tools (both tier-4 items) fit too.
-   - **Armory:** T3 Refitting (belts and clasps), moved down, replaces Scouring (soap); T4 Parade Dress (fine clothes), new.
-   - **Work Yard:** T3 Work Gloves (gloves) replaces Work Boots (boots).
-   - **Alchemy Lab:** T3 Crucibles (pottery) replaces Coal Burner (coal); T4 Catalysts (dark essence) replaces Glassware.
-   - **Tailor:** T3 Iron Needles (iron tools) replaces Patterns (parchment).
-   - **Smithy:** T3 Casting Molds (clay) replaces Whetstones (stone). The designer on stone there: "smithy is deifnitely misplaced stone, fix it."
-   - **Museum:** T4 Jewel Cases (jewelry) replaces Vitrines (glassware).
-   - **Market:** T4 Dyed Banners (dye) replaces Display Cases (glassware).
-   - Glassware stays a tier-3 good: potion, a tier-3 good, is made from it.
-7. **Left as they are** (Claude's recommendation, not yet ruled): the nine tier-2 toggles that draw a tier-1 good (linen, water, vegetables, wood). Toggles start at tier 2, so a tier-1 good has no toggle tier of its own. The Tavern's tier-4 Glassware item still draws a tier-3 good.
+6. **The other wrong-tier toggles.** Claude proposed a fix for each; the designer then ruled, verbatim: "T1 as T2 is fine. for the rest: armory should change soap to belts and clasps, and the T4 armory should be fire essence. work yard boots should be moved down to T2 replacing rope, and changed to glovse for T3. alchemy lab your proposal is good. , the T2 water should be swapped to T2 coal. tailor change to iron tools good. huh for smithy dont we have stone as T2 and gloves as T3?"
+   - **A tier-2 toggle on a tier-1 good is fine** (linen, water, vegetables, wood).
+   - **Armory:** T2 Oiling (oil) · T3 Refitting (belts and clasps), replacing Scouring (soap) · T4 fire essence (named Tempering by Claude).
+   - **Work Yard:** T2 Work Boots (boots), moved down, replacing Rope Slings (rope) · T3 Work Gloves (gloves) · T4 Hobnailed Boots (fine boots).
+   - **Alchemy Lab:** T2 Coal Burner (coal), replacing Clean Water (water) · T3 Crucibles (pottery) · T4 Catalysts (dark essence).
+   - **Tailor:** T2 Fulling (soap) · T3 Iron Needles (iron tools), replacing Patterns (parchment) · T4 Steel Needles (steel tools).
+   - **Smithy:** open. The Smithy opens in tier 3, so it has no tier-2 toggle; its ledger had Smith's Gloves at tier 3 and Whetstones (stone) at tier 4. For now: T3 Smith's Gloves (gloves) · T3 Casting Molds (clay), Claude's proposal · T4 Fire Forge (fire essence). The designer earlier: "smithy is deifnitely misplaced stone, fix it."
+   - **Claude's proposals the designer has not spoken to** (shown in the same table; they stand unless overruled): steel tools are a tier-4 good (nothing is made from them, so the Mine's, Workshop's, Tailor's and Training Ground's tier-4 steel toggles, the Infirmary's Prosthetics and the Torture Chamber's Steel tools all fit); the Museum's T4 Jewel Cases (jewelry) replaces Vitrines (glassware); the Market's T4 Dyed Banners (dye) replaces Display Cases (glassware). Glassware stays tier 3: potion, a tier-3 good, is made from it.
+7. **Still below its tier:** the Tavern's tier-4 Glassware item draws a tier-3 good (a need item, not a toggle).
 
 ## Consequences
 
 - `docs/production-chains.html` carries all of it; `v5/src/engine/data/ledger.json` is ported from it and the toggle draws and goods' values are re-derived (E-0376). The Production Chains artifact is republished.
-- Oil loses the Library, soap the Armory, boots the Work Yard, coal the Alchemy Lab, stone the Smithy, glassware three tier-4 toggles; each keeps other consumers.
+- Oil loses the Library, soap the Armory, rope the Work Yard, water the Alchemy Lab, stone the Smithy, glassware three tier-4 toggles; each keeps other consumers.
