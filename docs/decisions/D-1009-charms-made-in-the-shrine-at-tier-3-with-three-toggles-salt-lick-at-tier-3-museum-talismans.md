@@ -32,18 +32,22 @@ Claude listed the Pasture (toggles T2 Animal Treats on gruel, T4 Salt Lick on sa
 
 > ok do that, then fix the goods artifact / decisions by adding charms. then once done do put in the game implement, and balancer should also balance this new goods with the other balancer tasks we have for them. once you have all this understood, ready for /compact
 
+Claude then recorded the Spirit blessings on charms as its reading. The designer (verbatim):
+
+> yes spirit essence should use charms. i think just put in museum, nowhere else.
+
 ## Decision
 
 1. **Charms:** a new good, tier 3, made in the **Shrine** from **woodenware + herbs**.
-2. **The Shrine comes at tier 3** (was tier 4); charms are its base good, spirit essence (sweets + oil) a tier-4 recipe upgrade.
+2. **The Shrine comes at tier 3** (was tier 4); charms are its base good, spirit essence a tier-4 recipe upgrade **made from charms + oil** (was sweets + oil).
 3. **The Shrine's toggles:** **Votive Candles** (honey, tier 3), **Libations** (wine, tier 3), **Incense** (fragrance, tier 4).
-4. **The Museum's tier-3 toggle is Talismans (charms),** replacing Preserving (soap).
+4. **The Museum's tier-3 toggle is Talismans (charms),** replacing Preserving (soap). **No other building, need or dread uses charms.**
 5. **The Pasture's Salt Lick is a tier-3 toggle** (was tier 4; salt is tier 3, D-0874).
 6. **Charms are a battle-item good** (the "obvious battle item use").
 7. **Order:** after the mod build merges, build charms into the game, then the balance pass (D-1007) balances charms with its other tasks.
 
 ## Consequences
 
-- Claude's reading of item 6: the four Spirit blessings (D-1003) take charms in place of belts and clasps.
+- Claude's readings: item 6, the four Spirit blessings (D-1003) take charms in place of belts and clasps (a battle item, outside "nowhere else"); spirit essence takes charms in place of sweets, keeping oil (idea 6 as offered).
 - The goods page (`docs/production-chains.html`, artifact v160) carries the recipe, the tier, the Shrine card, the Museum and Pasture toggles; D-0574's "Shrine, no toggles" gives way, as it did for the Laboratory (D-0993).
 - The other uses Claude offered are not taken.
