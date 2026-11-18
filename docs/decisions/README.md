@@ -900,5 +900,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1040](D-1040-a-toggle-s-step-is-a-tier-one-supplies-upgrade-a-tier-lifts-.md) | A toggle's step is a tier; one supplies upgrade a tier lifts a building's toggles; the War Room's and the office's W | accepted | claude | 2026-11-19 |
 | [D-1041](D-1041-the-tier-1-step-is-a-named-upgrade-the-forge-keeps-its-own-t.md) | The tier-1 step is a named upgrade; the Forge keeps its own tier step; the building relic's curve; gold levels gate on the building's tier | accepted | claude | 2026-11-19 |
 | [D-1042](D-1042-five-buildings-get-one-toggle-a-tier.md) | "The Hunter's Lodge, Workshop, Tailor, Smithy and Training Ground toggles: one a tier" | accepted, amended by D-1043 | designer | 2026-11-19 |
-| [D-1043](D-1043-a-toggle-draws-a-good-of-its-own-tier-parchment-is-tier-2-st.md) | "A toggle draws a good of its own tier; parchment and clay are tier 2, steel tools tier 4" | accepted | designer | 2026-11-19 |
+| [D-1043](D-1043-a-toggle-draws-a-good-of-its-own-tier-parchment-is-tier-2-st.md) | "A toggle draws a good of its own tier; parchment is tier 2, steel tools tier 4" | accepted | designer | 2026-11-19 |
 <!-- index:end -->

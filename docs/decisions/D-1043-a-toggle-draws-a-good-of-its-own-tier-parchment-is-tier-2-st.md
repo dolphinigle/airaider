@@ -1,6 +1,6 @@
 ---
 id: D-1043
-title: "A toggle draws a good of its own tier; parchment and clay are tier 2, steel tools tier 4"
+title: "A toggle draws a good of its own tier; parchment is tier 2, steel tools tier 4"
 status: accepted
 date: 2026-11-19
 decided-by: designer
@@ -43,6 +43,9 @@ The designer, verbatim, in order:
 9. **The Alchemy Lab's tier-3 toggle draws glassware, and the Kitchen's tier-3 toggle draws pottery.** The designer, verbatim: "change alchemy lab pottery T3 to glassware btw., and put pottery in kitchen T3 instead". So the Alchemy Lab reads T2 Coal Burner (coal) · T3 Glassware (glassware) · T4 Catalysts (dark essence), and the Kitchen T2 Firewood (wood) · T3 Crockery (pottery, named by Claude), replacing Iron Pots (iron tools) · T4 Ice Cellar (frost essence). This replaces point 6's Crucibles.
 
 10. **The Captives' Yard's items stay a tier behind** (thralls get the mercs' goods a tier late: its T3 items draw tier-2 and tier-1 goods, its T4 items tier-3 and tier-2). The designer, verbatim: "captive yard is fine."
+
+11. **Clay stays a tier-3 good; the Smithy's tier-2 toggle draws coal.** The designer, verbatim: "ALSO i changed my mind: clay should remain Tier 3 because its a BUILDING MATERIAL meant for t3 building material. instead make smithing T2 into coal." This replaces point 6's clay at tier 2 and Casting Molds: the Smithy reads T2 Coal Hearth (coal, named by Claude) · T3 Smith's Gloves (gloves) · T4 Fire Forge (fire essence). Clay is a tier-3 building material again.
+
 
 ## Consequences
 
