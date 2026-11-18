@@ -60,7 +60,7 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | 21 | T4 | 125.1 | 5 | 25.0 | 12-32 | 2.14x (over the 1.9 cap) | 50.0 | 1.37 | +25.0 |
 
 - **Purchases a week** (designer: "you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week""): 2 / 1 / ½ / ⅓ in T1-T4 (tunable); a purchase's total price (gold + goods, a research option plus its building) = progress WP a week ÷ purchases a week at its unlock level.
-- **One price a tier, at its middle level** (designer, verbatim: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3."): every purchase of a tier costs the progress WP a week ÷ purchases a week at the tier's middle level (T1 runs Lv 1-6, so Lv 3, the designer's pick; T2 Lv 9; T3 Lv 14; T4 Lv 19). Example: the Mess Hall's research + build (T1) = 3.3 WP = 33 gold total (today 2 wood + 25 gold = 45).
+- **One price a tier, at its middle level** (designer, verbatim: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3."): every purchase of a tier costs the progress WP a week ÷ purchases a week at the tier's middle level (T1 runs Lv 1-6, so Lv 3, the designer's pick; T2 Lv 9; T3 Lv 14; T4 Lv 19). Example: the Mess Hall's research + build (T1) = 3.3 WP = 33 gold total (today 2 wood + 25 gold = 45). The price INCLUDES the goods (designer, verbatim: "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)"): the gold part is the price less the goods at their values.
 
 | Tier | Priced at Lv | Progress WP a week | Purchases a week | Price of a purchase (WP) | (gold) |
 |---|---|---|---|---|---|
