@@ -1,6 +1,6 @@
 // engine/base/manpower: the three limits on the company's size (D-0813) and the Thrall masters' handling (D-0812 point 3, D-0814, D-0816).
 // 1. Mercs: the Dormitory's rooms. 2. Thralls: the Captive Quarters' cells. 3. Overall manpower: mercs + P.base.thrallHousing x thralls
-// against P.prestige.manpower.base + perRung x the Prestige ladder's rungs paid (D-0815; rungs are paid once, so it never falls).
+// against P.prestige.manpower.base + the manpower of the Prestige ladder's rungs paid (D-0815, ladder's manpowerAt; rungs are paid once, so it never falls).
 // Captives in the pens count for none. Rooms and cells block a join; the overall limit is a soft cap (D-0839, D-0840): nothing is
 // blocked, but while the company is over it every merc's Morale and every thrall's Terror supports ceil(points over x
 // P.prestige.manpower.overLevels) levels fewer, floor Lv 1, from the moment it goes over to the moment it is back within (syncOver
@@ -10,7 +10,7 @@
 
 import { P } from '../params';
 import type { GameState } from '../types';
-import { rungAt, rungsPaid } from './ladder';
+import { manpowerAt, rungAt, rungsPaid } from './ladder';
 import { staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
 import { housingFull } from './actions';
@@ -23,7 +23,7 @@ export const mpText = (x: number): string => String(Math.round(x * 100) / 100);
 /** What one more merc or thrall takes of the overall limit. */
 export const manpowerTake = (kind: ManKind): number => (kind === 'merc' ? 1 : P.base.thrallHousing);
 /** The overall limit at `rungs` rungs paid (default: the game's now). */
-export const manpowerLimit = (s: GameState, rungs = rungsPaid(s)): number => P.prestige.manpower.base + P.prestige.manpower.perRung * rungs;
+export const manpowerLimit = (s: GameState, rungs = rungsPaid(s)): number => manpowerAt(rungs);
 /** Manpower used: mercs + thrallHousing x thralls (captives in the pens take none). */
 export const manpowerUsed = (s: GameState): number => s.roster.mercs.length + P.base.thrallHousing * s.roster.thralls.length;
 /** Does one more merc (thrall) fit under the overall limit? (Nothing is blocked by it, D-0839: the warning and the auto-player read this.) */

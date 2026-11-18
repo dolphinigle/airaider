@@ -27,7 +27,7 @@ function Tile({ r, c, open, send }: { r: InvRow; c?: Choice; open: boolean; send
     <button type="button" className={`inv-tile rar-edge-${r.color}${open ? ' open' : ''}`} data-testid="inv-tile" disabled={!c && !open} onClick={() => c && send(c)}>
       <span className="inv-ic" aria-hidden="true">{ITEM_ICON[r.item.kind] ?? '❔'}</span>
       <span className="inv-name">{r.name}</span>
-      <span className="inv-meta"><RarityChip word={r.word} color={r.color} /><b className="inv-n">×{r.n}</b></span>
+      <span className="inv-meta"><RarityChip word={r.word} color={r.color} /><span className="inv-gold" data-testid="inv-gold">🪙 {r.gold}</span><b className="inv-n">×{r.n}</b></span>
       <span className="inv-tg">{r.targets ? `${r.targets} target${r.targets === 1 ? '' : 's'}` : 'no valid target now'}</span>
     </button>
   );
@@ -69,7 +69,7 @@ export function Inventory({ s, cs, send, act, toast }: ScreenProps) {
           <div className="inv-ohead">
             <span className="inv-ic big" aria-hidden="true">{ITEM_ICON[row.item.kind] ?? '❔'}</span>
             <div>
-              <h3 className="inv-oname">{row.name} <RarityChip word={row.word} color={row.color} /> <b>×{row.n}</b></h3>
+              <h3 className="inv-oname">{row.name} <RarityChip word={row.word} color={row.color} /> <span className="inv-gold" data-testid="inv-gold">🪙 {row.gold} gold</span> <b>×{row.n}</b></h3>
               <p className="inv-otext">{row.text}</p>
             </div>
             {list && <button type="button" className="btn small" onClick={() => send(list)}>All consumables</button>}

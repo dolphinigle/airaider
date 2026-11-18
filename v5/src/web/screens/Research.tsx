@@ -365,7 +365,7 @@ export function Research({ s, cs, send }: ScreenProps) {
                 segments={[{ n: Math.min(pb.inUse, pb.held), hatch: true, tone: 'prestige', tip: ['in use'] }, { n: Math.max(0, pb.free), tone: 'prestige' }]} tone="prestige" size="sm" />
             </button>
           ) : <Chip icon="◆" text="build the Library" size="md" tone="prestige" tip={['Prestige', 'The Library opens research and Prestige']} />}
-          <Chip icon="🎁" n={`◆${pb.next.at}`} text={pb.next.reward} size="sm" tip={['Next prize', `at ◆${pb.next.at}: ${pb.next.reward}`, `${manpowerWords()} (to ${mpText(pb.next.limit)})`, `${pb.next.left} to go`]} />
+          <Chip icon="🎁" n={`◆${pb.next.at}`} text={pb.next.reward} size="sm" tip={['Next prize', `at ◆${pb.next.at}: ${pb.next.reward}`, `${manpowerWords(pb.next.manpower)} (to ${mpText(pb.next.limit)})`, `${pb.next.left} to go`]} />
           <button type="button" className={`btn small rs-maptg${view.map ? ' on' : ''}`} aria-pressed={view.map} data-testid="rs-maptoggle" onClick={toggleMap} {...tip(['Research map', 'M'], { named: true })}>🗺️ Map</button>
         </div>
       } />

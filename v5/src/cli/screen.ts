@@ -23,7 +23,7 @@ export { mercLine } from './screens/common';
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige, plan = s.phase === 'plan';
   const pres = p ? `Prestige ${p.held} (${p.inUse} in use, ${p.held - p.inUse} free)${plan ? ` → ${prestigeBar(s).projected}` : ''}` : 'Prestige closed (build the Library)';
-  const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords()} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
+  const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords(b.goal.manpower)} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
   const lv = levelSummary(s).ready.length, mp = manpowerView(s); // D-0813, D-0815: manpower used against the limit
   return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
 }

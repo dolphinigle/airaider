@@ -312,19 +312,31 @@ export const P = {
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
     // D-0665, D-0666 (E-0260): a Prestige building's ◆ = buildingPerW × its work (the workers' work × its Effectiveness) + its unique
     // bonus; no division by the Job's places, no flat part a tier (was buildingPerTier 14.5, D-0606), nothing unstaffed (was standingBase 0.1, D-0500)
-    buildingPerW: 31,        // Prestige a point of work. E-0260: 26 -> 31 for the removed tier part (at 26 rungs by week 60 fell to 21, a seed stalled at 15; at 34 the healthy seeds ran over the pace). E-0039 r1: was 12; BT-001, E-0101: 26, then ÷ the Job's max places
-    buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
-    // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
-    // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`. D-0426 item 4 (the carrot ladder, prestige.md "The ladder"): small
-    // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
-    // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
+    buildingPerW: 10,        // balance-numbers.md "Engine units": Prestige a point of work. Prestige IS WP, stored as shown, x10 like gold (1 WP = 10 gold = 10 Prestige); was 31 (E-0260). The one rate the Prestige side reads
+    buildingMaxW: 7.1,       // balance.md: a maxed, well-staffed Prestige building's work in WP (220 Prestige at the old 31 a WP); the unique bonus is a share of it x buildingPerW
+    // D-0367, D-0426 item 4 (prestige.md "The ladder"): the ladder, the opening's visible goal, an OUTSIDE BONUS (balance.md section 0: "just
+    // scale it so the player keeps getting rewarded every few weeks"): a rung about every 3 weeks, its prizes outside the quest budget and
+    // the progress pool. Rung 0 pays a `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`: small rungs a consumable
+    // each, every `prize` place one of the big prizes in `prizes` order. No gold or goods rungs.
     ladder: {
-      // D-0936 (E-0368): linear 11 -> 10, quad 0.5 -> 0.7: a Prestige point's price stays (buildingPerW 31), each further rung's step climbs
-      // faster (Prestige held at rung 20 +13%, 40 +22%, 60 +26%; a rung's step 27 at rung 1, 93 at rung 60, was 70)
-      first: 33, linear: 10, quad: 0.7, afterFirst: 16, round: 1, firstStar: 3, // E-0260 (D-0665, D-0666): 30 -> 33, above a lone Library's starting Scribe (31 x work 1.0-1.02 in week 1) and reached as the Scribe's work grows (weeks 2 to 4 at 35 in round r3). BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      // The rungs, one row each from rung 0: [the Prestige held it needs, the manpower it adds to the limit] (D-0815). The balancer fills it
+      // (balance-numbers.md: a rung's step = the Prestige held gained in about 3 weeks; its manpower = the manpower row's growth / the rungs
+      // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
+      // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
+      rungs: [
+        [11, 0.4], [19, 0.4], [23, 0.4], [27, 0.4], [32, 0.4], [38, 0.4], [43, 0.4], [49, 0.4], [56, 0.4], [63, 0.4], [71, 0.4], [79, 0.4],
+        [87, 0.4], [96, 0.4], [105, 0.4], [115, 0.4], [125, 0.4], [136, 0.4], [147, 0.4], [159, 0.4], [171, 0.4], [183, 0.4], [196, 0.4], [209, 0.4],
+        [223, 0.4], [238, 0.4], [252, 0.4], [267, 0.4], [283, 0.4], [299, 0.4], [316, 0.4], [333, 0.4], [350, 0.4], [368, 0.4], [386, 0.4], [405, 0.4],
+        [425, 0.4], [444, 0.4], [465, 0.4], [485, 0.4], [506, 0.4], [528, 0.4], [550, 0.4], [572, 0.4], [595, 0.4], [618, 0.4], [642, 0.4], [666, 0.4],
+        [691, 0.4], [716, 0.4], [742, 0.4], [768, 0.4], [794, 0.4], [821, 0.4], [848, 0.4], [876, 0.4], [905, 0.4], [933, 0.4], [963, 0.4], [992, 0.4],
+      ] as [number, number][],
+      firstStar: 3,
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
-      prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
-      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
+      // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027: the first relic prize is a relic, the later ones a Material at the
+      // prize's star (a relic while no Forge stands). A captive pays a recruit while no pens stand (D-0428)
+      prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
+      recruitTickets: 2,     // D-1028 ("first two tickets should be both recruits"): the first this many unit tickets the ladder pays are recruits, rung 0's counted (so the first captive prize is a recruit)
+      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
     // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
@@ -338,12 +350,13 @@ export const P = {
       prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
       otherBase: 2, otherPerDepth: 2, otherPerBought: 1, // Captives, Production, Quest: 2 + 2 × depth + nodes bought there
     },
-    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + perRung x the ladder's rungs paid (never falls); the balancer's:
-    // D-0847 (E-0355): 8 + 0.4 a rung (was 6 + 0.5): rooms pace the opening, the limit the mid-game.
+    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
+    // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;
+    // 8 is D-0847's, E-0355: rooms pace the opening, the limit the mid-game).
     // D-0839, D-0840: a soft cap: while over it, every merc's Morale and every thrall's Terror supports ceil(points over x overLevels) levels fewer (floor Lv 1).
     // overLevels 6 (E-0356: on this tree, at 5 a company kept one point over was not the worse game on every golden seed by week 60; at 8 it
     // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
-    manpower: { base: 8, perRung: 0.4, overLevels: 6 },
+    manpower: { base: 8, overLevels: 6 },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
     slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige)
@@ -886,9 +899,31 @@ innRows: [
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
-    // D-0996 (Claude's preliminary values, the balancer's to refine): a consumable's value in WP by its rarity tier, valueWp x valueGrowth^tier
-    // (Common 4, Uncommon 12, Rare 38, Epic 115, Legendary 352 WP): the quest budget's own unit, so drops can be priced into rewards
-    valueWp: 4, valueGrowth: 1.75,
+    // balance.md section 0 step 6 (designer: "just attach the gold value in the item ui so i can tell u if its too high/low"): each
+    // consumable's gold value, shown on the item in both UIs (inventory itemGold). By kind (and form): one number, or one a whole star (a
+    // half star the geometric mean of its neighbours). Starting values: D-0996's WP value by rarity tier (4 x 1.75^tier) x 10 gold, to two
+    // figures (Common 40, Uncommon 120, Rare 380, Epic 1,100, Legendary 3,500, Mythic 11,000, Mythic++ 33,000); the balancer refines each
+    gold: {
+      'raise:random': { 2: 120, 3: 380, 4: 1100, 5: 3500 },
+      'raise:specific': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      'raise:volatile': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      'raise:generic': { 3: 3500, 4: 11000, 5: 33000 },
+      'addSkill:craft': { 1: 380, 2: 1100, 3: 3500, 4: 11000, 5: 33000 },
+      'addSkill:martial': { 1: 380, 2: 1100, 3: 3500, 4: 11000, 5: 33000 },
+      'addSkill:volatile': { 2: 3500, 3: 11000, 4: 33000 },
+      'skillXp:specific': { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
+      'skillXp:random': { 1: 40, 2: 40, 3: 120, 4: 380, 5: 3500 },
+      'skillXp:generic': { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      tome: { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
+      exalt: { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
+      attrTrade: 1100,
+      'heal:one': 380,
+      'heal:all': 1100,
+      rerollAttack: 1100,
+      annul: 1100,
+      rerollGender: 40,
+      rerollRace: 40,
+    } as Record<string, number | Record<number, number>>,
   },
 
   // ------------------------------------------------------------ battle items and the Arsenal (D-0977 to D-0993; the Quest Rework artifact)

@@ -351,7 +351,7 @@ const PRESTIGE: Render = s => {
     `Standing: ${standingOf(s).name}, ${standingOf(s).height}`, // D-0629
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
     // D-0815: the ladder's rungs around the next, each with what it adds to the manpower limit (the GUI's rung marks)
-    `Ladder: ${prestigeBar(s).rungs.map(r => `◆${r.at} ${r.reward}, ${manpowerWords()} (to ${mpText(r.limit)})${r.paid ? ' [paid]' : ''}`).join(' · ')}`,
+    `Ladder: ${prestigeBar(s).rungs.map(r => `◆${r.at} ${r.reward}, ${manpowerWords(r.manpower)} (to ${mpText(r.limit)})${r.paid ? ' [paid]' : ''}`).join(' · ')}`,
     `${manpowerView(s).text} (${manpowerView(s).breakdown})`,
     ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
     'Source: held now → expected after this week',

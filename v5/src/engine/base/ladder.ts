@@ -2,33 +2,42 @@
 // rung is a Prestige HELD level; reaching it pays a one-time reward. Rung 0 pays a 3★ recruit Unknown (the opening's bait, D-0366);
 // after it small frequent rungs (D-0976: a consumable each, drawn by rarity; was gold and goods) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
 // at 3★ and rising (D-0426: "the big prizes (a 3-star+ ticket, a relic) land at known milestones; quests give the small frequent
-// rewards"; no Material, D-0366: materials stay a later chase, D-0443). Held is never accumulated and a rung is paid once (the
-// claimed count only grows), so a fall in held takes nothing back. The numbers (spacing, quantities, stars, the cycle) are the balancer's: P.prestige.ladder; the cycle is prestige.md's.
+// rewards"). D-1027: the first relic prize is a relic, the later ones a Material; D-1028: the first two unit tickets are recruits.
+// Held is never accumulated and a rung is paid once (the claimed count only grows), so a fall in held takes nothing back. The rungs
+// (the Prestige each needs, the manpower it adds) are a table the balancer fills: P.prestige.ladder.rungs; the cycle is prestige.md's.
 
 import { P } from '../params';
 import type { GameEvent, GameState, RungPaid } from '../types';
-import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
+import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketKinds, ticketShown } from '../roster';
 import { tally } from '../util';
 import { starText } from '../text';
 import { giveItem, inventoryOpen, itemLabel, rungItem } from '../inventory';
 import type { Item } from '../types';
 
-export type RungKind = 'recruit' | 'captive' | 'relic' | 'item';
+export type RungKind = 'recruit' | 'captive' | 'relic' | 'material' | 'item';
 export interface Rung {
   index: number; at: number; kind: RungKind;
   amount: number;          // 1
-  star: number;            // a ticket's quality (a unit's promised lean star), a relic's Material star; 0 for a consumable
+  star: number;            // a ticket's quality (a unit's promised lean star), a relic's or a Material's star; 0 for a consumable
   item?: Item;             // D-0976: the consumable rung's consumable (rungFor draws it: rungItem)
   prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
   text: string;            // what it pays, for the screens and the report
   note?: string;           // why it pays this now (a gated prize's fallback), shown with the next rung only
 }
 
-/** Rung k's Prestige level: first + linear k + quad k² (+ afterFirst from rung 1), rounded. */
+/** Rung k's Prestige level, from the table (P.prestige.ladder.rungs); past its last row the last step repeats. */
 export const rungAt = (k: number): number => {
-  const L = P.prestige.ladder;
-  return k === 0 ? L.first : Math.max(1, Math.round((L.first + L.linear * k + L.quad * k * k + L.afterFirst) / L.round) * L.round);
+  const t = P.prestige.ladder.rungs, n = t.length, last = t[n - 1]![0];
+  return k < n ? t[k]![0] : last + (k - n + 1) * Math.max(1, last - (t[n - 2]?.[0] ?? 0));
 };
+/** D-0815: the manpower rung k adds to the limit, from the table (the last row's past it). */
+export const rungManpower = (k: number): number => { const t = P.prestige.ladder.rungs; return t[Math.min(k, t.length - 1)]![1]; };
+/** D-0815: the overall manpower limit with `rungs` rungs paid: P.prestige.manpower.base + each paid rung's manpower. */
+export function manpowerAt(rungs: number): number {
+  let x = P.prestige.manpower.base;
+  for (let k = 0; k < rungs; k++) x += rungManpower(k);
+  return Math.round(x * 100) / 100;
+}
 
 /** How many prize rungs come before rung k (k ≥ 1) in the cycle: the next prize's place in P.prestige.ladder.prizes. */
 function prizesBefore(k: number): number {
@@ -44,11 +53,15 @@ export function rung(k: number): Rung {
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   const slot = L.cycle[(k - 1) % L.cycle.length]!;
   if (slot === 'item') return { index, at, kind: 'item', amount: 1, star: 0, prize: false, text: 'a consumable' };
-  const n = prizesBefore(k), kind = L.prizes[n % L.prizes.length]!;
+  const n = prizesBefore(k), dealt = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
+  // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the cycle deals
+  const tickets = 1 + Array.from({ length: n }, (_, i) => L.prizes[i % L.prizes.length]!).filter(x => x !== 'relic').length;
+  // D-1027: the first relic prize is a relic, every later one a Material at the prize's star
+  const kind: RungKind = dealt === 'relic' ? (k === firstRelicRung() ? 'relic' : 'material') : tickets < L.recruitTickets ? 'recruit' : dealt;
   // D-0799: the first relic prize opens every merc's own relic slot, and says so
-  const opens = kind === 'relic' && k === firstRelicRung() ? ' (it opens every merc\'s own relic slot)' : '';
-  return { index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic${opens}` : ticketText(kind, star) };
+  const opens = kind === 'relic' ? ' (it opens every merc\'s own relic slot)' : '';
+  return { index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic${opens}` : ticketText(kind === 'material' ? 'Material' : kind, star) };
 }
 
 /** D-0799: the first ladder rung that pays a relic (the first prize rung whose prize is a relic); -1 if the ladder pays none. */
@@ -65,12 +78,14 @@ export const equipOpensAt = (): number => rungAt(Math.max(0, firstRelicRung()));
 
 /**
  * Rung k as it pays in this game now. D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
- * Yard stands a captive prize pays a recruit Unknown at its star. D-0976: a consumable rung names its consumable (rungItem: drawn
+ * Yard stands a captive prize pays a recruit Unknown at its star. D-1027: a Material needs the Forge, so while none stands a
+ * Material prize pays a relic at its star. D-0976: a consumable rung names its consumable (rungItem: drawn
  * by rarity from the rung's own stream, so the next rung shows what it pays).
  */
 export function rungFor(s: GameState, k: number): Rung {
   const r = rung(k);
   if (r.kind === 'captive' && !pensOpen(s)) return { ...r, kind: 'recruit', text: ticketText('recruit', r.star), note: 'a captive one once the pens stand' };
+  if (r.kind === 'material' && !ticketKinds(s).includes('material')) return { ...r, kind: 'relic', text: `a ${starNum(r.star)} relic`, note: 'a Material once the Forge stands' };
   if (r.kind === 'item') {
     const item = rungItem(s, k);
     return { ...r, item, text: itemLabel(item), ...(inventoryOpen(s) ? {} : { note: 'kept until you build a Warehouse' }) };
@@ -98,16 +113,16 @@ export function standingAt(rungs: number): Standing {
 export const standingOf = (s: GameState): Standing => standingAt(rungsPaid(s));
 
 export interface RungView { at: number; reward: string; left: number; prize: boolean; manpower: number; limit: number } // D-0815: what it adds to the manpower limit, and the limit after it
-/** D-0815: the overall manpower limit once rung k (0-based) is paid: base + perRung x (k + 1). */
-export const limitAfter = (k: number): number => P.prestige.manpower.base + P.prestige.manpower.perRung * (k + 1);
-/** D-0815: the words a rung's line carries beside its prize: "+0.4 manpower limit". */
-export const manpowerWords = (): string => `+${Math.round(P.prestige.manpower.perRung * 100) / 100} manpower limit`;
+/** D-0815: the overall manpower limit once rung k (0-based) is paid. */
+export const limitAfter = (k: number): number => manpowerAt(k + 1);
+/** D-0815: the words a rung's line carries beside its prize: "+0.4 manpower limit" (`manpower`: what the rung adds, RungView.manpower). */
+export const manpowerWords = (manpower: number): string => `+${Math.round(manpower * 100) / 100} manpower limit`;
 /**
  * The next rung and how far held is from it, and (D-0426 item 4) the next big prize when the next rung is a small one: the top
  * bar and the header (both UIs) show what each pays.
  */
 export function nextRung(s: GameState): RungView & { held: number; next: RungView | null } {
-  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: r.note ? `${r.text} (${r.note})` : r.text, left: Math.max(0, r.at - held), prize: r.prize, manpower: P.prestige.manpower.perRung, limit: limitAfter(r.index) });
+  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: r.note ? `${r.text} (${r.note})` : r.text, left: Math.max(0, r.at - held), prize: r.prize, manpower: rungManpower(r.index), limit: limitAfter(r.index) });
   const r = rungFor(s, k);
   let j = k + 1;
   while (!r.prize && !rung(j).prize && j < k + 50) j++;
@@ -137,8 +152,8 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type} (Craftsmanship ${starText(x.craftsmanship)}): place it from Stock.`);
     } else {
       // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
-      // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's
-      const t = newTicket(s, r.kind, r.star, medianLevel(s), 'prestige', [promiseLean(s.rng, r.star)]);
+      // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's. D-1027: a Material carries no lean (as the Market's)
+      const t = newTicket(s, r.kind, r.star, medianLevel(s), 'prestige', r.kind === 'material' ? [] : [promiseLean(s.rng, r.star)]);
       s.roster.tickets.push(t);
       prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
       tally(s, 'unknown');

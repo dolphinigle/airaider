@@ -122,7 +122,7 @@ const GOAL_WORDS: Record<string, Goal> = Object.fromEntries(GOALS.map(g => [g.go
 export const RESEARCH_SCREEN: Render = (s, viewArg) => {
   const words = (viewArg ?? []).map(w => w.toLowerCase()), text = words.join(' ');
   const tb = topBar(s), lib = libraryOpen(s), held = s.base.prestige.held, free = held - prestigeInUse(s);
-  const head = `RESEARCH · 🪙 ${s.gold} · ${lib ? `◆ ${free} free of ${held}` : '◆ closed (build the Library)'} · next prize at ◆${tb.goal.at}: ${tb.goal.reward}, ${manpowerWords()} (${tb.goal.left} to go)`;
+  const head = `RESEARCH · 🪙 ${s.gold} · ${lib ? `◆ ${free} free of ${held}` : '◆ closed (build the Library)'} · next prize at ◆${tb.goal.at}: ${tb.goal.reward}, ${manpowerWords(tb.goal.manpower)} (${tb.goal.left} to go)`;
   const out: string[] = [head];
   const name = Object.keys(BUILDINGS).find(b => b.toLowerCase() === text);
   if (name) return [...out, ...treeLines(s, buildingTree(s, name))];
