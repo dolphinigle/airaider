@@ -875,4 +875,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1004](D-1004-medium-quests-unlock-at-war-room-tier-2-early-gold-from-easy-quests.md) | The Medium quests upgrade moves to War Room tier 2; early gold comes mainly from easy quests | superseded → D-1006 | designer | 2026-11-18 |
 | [D-1005](D-1005-medium-quests-are-doable-without-items-but-injure-the-counters-are-for-hard-quests.md) | Medium quests are doable without items but often injure; basic items ease them; the counters are for hard quests | accepted | designer | 2026-11-18 |
 | [D-1006](D-1006-medium-at-war-room-tier-1-cheap-t1-goods-hard-tier-3-nightmare-tier-4-the-new-quest-targets.md) | Medium quests at War Room tier 1, Hard at tier 3, Nightmare at tier 4; the T1 items on herbs, hides and stone; the new quest odds targets; build then rebalance | accepted | designer | 2026-11-18 |
+| [D-1007](D-1007-pressure-never-eases-early-low-skill-later-new-goods-needs-absorb-the-surplus.md) | Pressure never eases; early it comes from low skill and low WP, later the growing output is funnelled into new goods needs | accepted | designer | 2026-11-18 |
 <!-- index:end -->
