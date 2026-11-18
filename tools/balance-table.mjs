@@ -42,3 +42,15 @@ for (let L = 1; L <= 21; L++) {
     f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2)];
   console.log(`| ${row.join(' | ')} |`);
 }
+
+// ---- quest reward budgets (balance.md section 3 step 3 "Quest reward balancing"; the one quest table, section 6) ----
+// budget = (mercs x the merc WP at the threat's level + the balanced pack's items) x the difficulty's multiplier
+const QUEST = { // multiplier, the balanced pack's items in merc WP (T1/T2 1/3, T3 1, T4 3)
+  Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1]], Nightmare: [2.5, [1 / 3, 1, 3]],
+};
+const QUEST_ROWS = [['Easy', 6], ['Medium', 6], ['Medium', 11], ['Hard', 12], ['Hard', 16], ['Nightmare', 17], ['Nightmare', 21]];
+console.log('\n| Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items\' share | Of the company\'s week |\n|---|---|---|---|---|---|---|---|---|---|---|');
+for (const [d, L] of QUEST_ROWS) {
+  const p = P(L), n = SQUAD(L), [mult, items] = QUEST[d], it = items.reduce((a, x) => a + x * p, 0), budget = (n * p + it) * mult;
+  console.log(`| ${d} | ${L} | ${f(p, 2)} | ${n} | ${f(n * p)} | ${it ? f(it) : '-'} | ${mult}x | ${f(budget)} | ${Math.round(budget * 10)} | ${pct(it / (n * p + it))} | ${pct(budget / (MANPOWER(L) * p))} |`);
+}
