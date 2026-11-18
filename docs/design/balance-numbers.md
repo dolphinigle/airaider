@@ -9,7 +9,19 @@ Rules:
 
 ## Root targets
 
-_To be set in the balance walkthrough with the designer (2026-11-18). Each row: the target, its value, and why._
+_Being set in the balance walkthrough with the designer (2026-11-18); the method is balance.md section 3 step 3. Each row: the target, its value, and why._
+
+**The production table** (balance.md section 3 step 3.3): merc WP a week = (1 + increment × (level − 1)) × (1 + target Effectiveness), rows only at the thresholds.
+
+| Level | Tier | Base WP (derived) | Target Effectiveness (tunable) | Merc WP a week (derived) |
+|---|---|---|---|---|
+| 1 | T1 | 1 (fixed) | 0% (fixed) | 1 |
+| 6 | T2 | _from the increment_ | _to set_ | |
+| 11 | T3 | | _to set_ | |
+| 16 | T4 | | _to set_ | |
+| 21 | Endgame | | _to set_ | |
+
+Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
 
