@@ -41,7 +41,7 @@ const chips = page.locator('[data-testid="mod-chip"]');
 check(await chips.count() > 0, `the cards show mod chips (${await chips.count()})`);
 const stars = await page.locator('[data-testid="mod-chip"] .sr').evaluateAll(es => es.map(e => [...e.classList].find(c => c.startsWith('rc-')) ?? ''));
 check(stars.length > 0 && stars.every(Boolean), `every starred chip has a rarity-coloured star row (${[...new Set(stars)].join(', ')})`);
-check(new Set(stars).size > 1, 'the hard card\'s stars read another rarity than the easy card\'s');
+check(new Set(stars).size > 1, 'stars of two rarities show (1★ grey, 1½★ sage)');
 await shot('board');
 // the picker: counters and helps tags for the card's mods (Ambush, Evasive)
 await page.locator('[data-testid="item-open"]').first().click();
@@ -65,13 +65,17 @@ await page.locator('button:has-text("End week")').first().click();
 await page.locator('[data-testid="ew-confirm"]').click();
 await page.waitForSelector('[data-testid="run-loot"]', { timeout: 30000 });
 check(/Gained so far/i.test(await page.locator('[data-testid="run-loot"]').innerText()), 'the run screen shows "Gained so far"');
-await page.waitForFunction(() => Number((document.querySelector('[data-testid="run-loot-gold"]')?.textContent ?? '0').replace(/\D+/g, '')) > 0, null, { timeout: 120000 });
+await page.waitForFunction(() => Number((document.querySelector('[data-testid="run-loot-gold"]')?.textContent ?? '0').match(/\d+/)?.[0] ?? 0) > 0, null, { timeout: 120000 });
 await page.waitForTimeout(900); // the count-up settles
-const gold = Number((await page.locator('[data-testid="run-loot-gold"]').innerText()).replace(/\D+/g, ''));
+const gold = Number((await page.locator('[data-testid="run-loot-gold"]').innerText()).match(/\d+/)?.[0] ?? 0);
 check(gold > 0, `the tally's gold ticked up after the first fight (${gold})`);
 const size = await page.locator('[data-testid="run-loot-gold"]').evaluate(e => parseFloat(getComputedStyle(e).fontSize));
 check(size >= 30, `the gold is big (${size}px)`);
 await shot('run-tally', false);
+// a drop lands in the tally as the run banks it (the card's drops sit on its nodes)
+const drop = await page.waitForSelector('[data-testid="run-loot"] .r-ld', { timeout: 120000 }).then(() => true, () => false);
+check(drop, 'a drop shows in the tally once banked');
+if (drop) { await page.waitForTimeout(500); await shot('run-tally-drop', false); }
 check(!errors.length, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 process.exit(failed || errors.length ? 1 : 0);

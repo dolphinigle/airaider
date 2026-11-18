@@ -412,7 +412,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
 
     /** the ground scrolls and the new foes or prop slide in from the right; what was there leaves to the left */
     const travel = async (incoming: Actor[]): Promise<void> => {
-      setActors(as => [...as.filter(a => a.side === 'merc').map(a => ({ ...a, pose: 'walk' as Pose })), ...as.filter(a => a.side !== 'merc').map(a => ({ ...a, leaving: true, x: a.x - 90 })), ...incoming.map(a => ({ ...a, x: a.x + 60 }))]);
+      setActors(as => [...as.filter(a => a.side === 'merc').map(a => ({ ...a, pose: 'walk' as Pose })), ...as.filter(a => a.side !== 'merc').map(a => ({ ...a, id: a.leaving ? a.id : `${a.id}~out`, leaving: true, x: a.x - 90 })), ...incoming.map(a => ({ ...a, x: a.x + 60 }))]);
       setWalking(true);
       await new Promise(r => requestAnimationFrame(() => r(null)));
       setGround(g => g - 320);

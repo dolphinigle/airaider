@@ -1,5 +1,5 @@
 ---
-id: D-1007
+id: D-1008
 title: The quest mods and counters as built: Claude's readings
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-18          # the day it got its current status

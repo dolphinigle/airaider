@@ -118,7 +118,7 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 
 ## Battle mods (the quest's traits)
 
-Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). **D-1000, D-1001: every starred mod has a star** (1 to 5, by difficulty: easy 1★, medium 1 to 1½★, hard 3★, nightmare 4★, half a star of spread; `P.quest.modStar`), its bite growing steeply with it (`P.fight.modStars`, the Quest Rework artifact v18 section 7). Each mod has a direct counter that switches it off (a Melee poison on the foe its carrier hits, or a Spirit blessing quest-wide) and indirect help from other items (quests.md "Battle items"). A few mods still scale their quest's foe HP and damage (`P.fight.modThreat`: Single target 0.86, Volatile 0.6, Venomous 0.75, E-0372). Readings: D-1007.
+Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). **D-1000, D-1001: every starred mod has a star** (1 to 5, by difficulty: easy 1★, medium 1 to 1½★, hard 3★, nightmare 4★, half a star of spread; `P.quest.modStar`), its bite growing steeply with it (`P.fight.modStars`, the Quest Rework artifact v18 section 7). Each mod has a direct counter that switches it off (a Melee poison on the foe its carrier hits, or a Spirit blessing quest-wide) and indirect help from other items (quests.md "Battle items"). A few mods still scale their quest's foe HP and damage (`P.fight.modThreat`: Single target 0.86, Volatile 0.6, Venomous 0.75, E-0372). Readings: D-1008.
 
 | Battle mod | The foes, 1★ / 2★ / 3★ / 4★ / 5★ | Counter (helps) |
 |---|---|---|
