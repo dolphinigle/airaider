@@ -2181,6 +2181,8 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   if (b === 'War Room' && kind === 'tier' && n.id === `t${treeOf(b).find(x => x.id === SQUAD3_NODE)?.tier}` && squad3) return HABITS.squad3Want;
   // D-0804, D-1006: the War Room's steps to the Nightmare quests upgrade's tier: wanted a little below it once Hard quests stands
   if (b === 'War Room' && kind === 'tier' && stepTo <= wrTier(NIGHTMARE_NODE) && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
+  // D-1023: the supplies upgrade once a switched-on good of the building could rise a step (its good in stock or made at home); before the avenues' rule, so the War Room's and the office's wait for a toggle too
+  if (n.id === TOGGLE_LIFT(3) || n.id === TOGGLE_LIFT(4)) { const act = activeNodes(s, bs); return staffed && treeOf(b).some(t => t.kind === 'toggle' && !t.item && act[t.id] && bs.toggles[t.id] !== false && (t.consumes ?? []).some(g => (s.stock[g] ?? 0) > 2 || makes(s, g))) ? HABITS.toggleWant : 0; }
   if (AVENUE_OF[b]) { const v = avenueNode(s, b, kind, staffed); if (v != null) return v; } // the gold avenues' upgrades are the player's spec (D-0409)
   // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
   // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)
@@ -2206,8 +2208,6 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
       if (n.id === STEP1_NODE) return staffed ? HABITS.step1Want : 0; // the tier-1 step: +10% of a building somebody works
-      // D-1023: the supplies upgrade once a switched-on good of the building could rise a step (its good in stock or made at home)
-      if (n.id === TOGGLE_LIFT(3) || n.id === TOGGLE_LIFT(4)) { const act = activeNodes(s, bs); return staffed && treeOf(b).some(t => t.kind === 'toggle' && !t.item && act[t.id] && bs.toggles[t.id] !== false && (t.consumes ?? []).some(g => (s.stock[g] ?? 0) > 2 || makes(s, g))) ? HABITS.toggleWant : 0; }
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity)) ? HABITS.liftWant : 25; } // D-0929
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
