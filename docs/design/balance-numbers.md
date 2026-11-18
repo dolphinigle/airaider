@@ -63,15 +63,14 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | Tier steps | +5% each (`base.tierStepMod`) | the building | T2, T3, T4 steps (Lv 7, 12, 17) | 3 steps: +15% | Prestige held + goods + gold |
 | Toggles ("switched-on goods") | +25% each running (`base.toggleMod`) | the building | none at T1; T2+ (about one a tier) | about 3: +75% | its good drawn weekly (2× the good's value) |
 | Building relic | +3% a slot-score point (`base.relicModPerPoint`); to change (designer: "15% cap for relic is kidan low.", "i think it should scale not linearly with the stars"): Claude's set for pass 1, +1% × score², so 3 points +9%, 5 +25%, 7 +49% | the building | one T2 upgrade opens every slot | +15% today (`base.relicModCap`); pass 1: about +60% | the relic |
-| Gold levels (production) | +5% a level for ONE good's tiles at that building (`base.boost.pct`; was the "boost") | one good at a gatherer or workshop | with the Library's research | none | gold only, ×1.5 a level (D-1018) |
-| Prestige levels (non-production) | +5% a level of the building (`base.goldBranch.pct`) | Prestige, Morale and quest buildings (not production, housing, the Warehouse, the Arsenal) | from Build | none (Prestige buildings 5 a step) | gold ×1.5 a level + Prestige held, growing about linearly (D-1018) |
+| Gold levels (one system) | +5% a level: on a production building for ONE good's tiles (e.g. wood; was the "boost"), on any other building with output for the building | every building with output (not housing, the Warehouse, the Arsenal) | production: with the Library's research; others: from Build | none (Prestige buildings 5 a step) | gold ×1.5 a level everywhere; a non-production building's ALSO costs Prestige held, growing about linearly (D-1018) |
 | Forge upgrades | +25% each (`forge.upgradeMod`) | the Forge only | one a tier | 4 | bought for good |
 | Worker traits | Diligent +10%, Lazy −10%, a wanted trait +10% | that worker's work | recruits | per worker | none |
 | Warehouse | +10% a step, Guild Vaults +10% a level (8) | divides decay, not output | its build | — | Prestige + gold |
 | Passing | the Output event (`outputMult`); Prestige short dims (a penalty) | a building, a week | events / a Prestige shortfall | — | — |
 
 
-The two endless sinks (the designer, verbatim: "nah i think do this: gold levels remain as before: effectivenss to a single production off aa building (eg +5% for wood). prestige is used for non production building, like for other prestige buildings or morale buildings. the prestige one still cost gold ofc and like any endless stuff they should still increase exponentially (the gold cost, prestige cost increase should be flatter/linear ish)."; before it: "i think we want to remove boosts?", "they should be unified. i think they were wrongly communicated. there should be two sinks, one pure gold, one gold AND prestige."): gold only on a production good; gold and Prestige on a non-production building.
+The two endless sinks (the designer, verbatim: "nah i think do this: gold levels remain as before: effectivenss to a single production off aa building (eg +5% for wood). prestige is used for non production building, like for other prestige buildings or morale buildings. the prestige one still cost gold ofc and like any endless stuff they should still increase exponentially (the gold cost, prestige cost increase should be flatter/linear ish)."; before it: "i think we want to remove boosts?", "they should be unified. i think they were wrongly communicated. there should be two sinks, one pure gold, one gold AND prestige."), then "so what i want to say is, they are the same. its just, for non production buildings, in addition to the gold cost, it ALSO costs prestige"): ONE system, gold levels; on a non-production building its cost also holds Prestige.
 
 Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it caps the level W reads), training.
 
@@ -79,7 +78,7 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 
 **The target split over the sources** (Claude's first set, a typical production building; each row sums to the key table's target):
 
-| Lv | Target | Tier steps | Toggles | Relic | Gold / Prestige levels | Traits |
+| Lv | Target | Tier steps | Toggles | Relic | Gold levels | Traits |
 |---|---|---|---|---|---|---|
 | 1 | 0% | 0 | 0 | 0 | 0 | 0 |
 | 2 | 0% | 0 | 0 | 0 | 0 | 0 |
@@ -88,7 +87,7 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 | 16 | 100% | 10 | 50 | 20 | 15 | 5 |
 | 21 | 225% | 15 | 75 | 45 | 80 | 10 |
 
-What it shows: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from gold levels and traits; at Lv 21 the capped sources give 135% with the steeper relic, so 80% must come from the endless levels (gold levels on a production good, Prestige levels elsewhere; 16 levels at +5%). Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
+What it shows: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from gold levels and traits; at Lv 21 the capped sources give 135% with the steeper relic, so 80% must come from the endless levels (gold levels; 16 levels at +5%). Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
