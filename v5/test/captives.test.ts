@@ -222,8 +222,9 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     expect(asks.some(o => o.cond)).toBe(true);
     const floor = floorOf(2, 4, 3); // D-0464 item 2: a worth of 2 R(1★)s (its skills' stars)
     expect(floor).toBe(P.captives.sell.mult * unknownValue(1, 4) * 2 * (1 + P.captives.sell.perSkill * 2));
-    expect(captiveBuyerPrice(floor, false, 1)).toBe(Math.round(floor * P.contracts.captiveMult));
-    expect(captiveBuyerPrice(floor, true, 1)).toBeGreaterThan(captiveBuyerPrice(floor, false, 1));
+    expect(captiveBuyerPrice(floor, false, 10)).toBe(Math.round(floor + 10)); // D-1019: the floor + the surplus S (gold)
+    expect(captiveBuyerPrice(floor, true, 10)).toBeGreaterThan(captiveBuyerPrice(floor, false, 10));
+    expect(captiveBuyerPrice(floor, false, 1e6)).toBe(Math.round(floor * P.contracts.maxMult)); // D-1025 point 3: held under the Market's price
   });
 
   it('D-0428 item 6: a buyer pays every captive that fills it above its own floor: a 2★ captive on a common skill, a trained best skill above the ask', () => {

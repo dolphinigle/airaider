@@ -93,7 +93,6 @@ describe('the quest card (quests.md "The quest card")', () => {
         expect(q.foeNames.length).toBeGreaterThanOrEqual(2);
         expect(q.foeNames.length).toBeLessThanOrEqual(3);
         expect([1, 2, 3]).toContain(q.size);
-        expect(q.star).toBeGreaterThanOrEqual(1);
         expect(q.mods.length).toBeGreaterThanOrEqual(1);
         expect(q.mods).not.toContain('Boss');
         expect(q.mods.includes('Swarm') && q.mods.includes('Single target')).toBe(false);
@@ -124,7 +123,7 @@ describe('the quest card (quests.md "The quest card")', () => {
       expect(fightShare(q, true)).toBeCloseTo(P.quest.bossShare * fightShare(q, false), 9);
     }
     expect(fightShare(hard, false)).toBeGreaterThan(0.95 * fightShare(easy, false)); // D-0792 (E-0350): hard 2.75 over three fights: a normal fight takes about an easy one's share (0.86), at a card two levels higher
-    const same = { ...hard, level: easy.level, size: easy.size, star: easy.star, mods: [], foeMult: 1, foeExtra: 0 }; // the same plain fight on each
+    const same = { ...hard, level: easy.level, size: easy.size, mods: [], foeMult: 1, foeExtra: 0 }; // the same plain fight on each
     const at = (q: Quest) => q.nodes.findIndex(n => n.kind === 'fight' && !n.boss);
     const hp = (q: Quest) => makeFoes(q, at(q)).reduce((a, f) => a + f.hp, 0); // a normal fight's foe HP (its total, whatever the foe count)
     expect(hp(same)).toBeGreaterThan(0.95 * hp({ ...easy, mods: [], foeMult: 1, foeExtra: 0 })); // D-0792: at the same level a hard normal fight is about an easy one (1% under at 2.75)
@@ -156,22 +155,18 @@ describe('the value budget (quests.md "The value budget")', () => {
     expect(goods).toBeGreaterThan(0);
   });
 
-  it('5. at equal star a harder quest has a larger budget and a larger enemy budget; only hard has three fights (D-0644)', () => {
+  it('5. a harder quest has a larger budget and a larger enemy budget; only hard has three fights (D-0644)', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = openHard(newGame({ seed: 9 })); // D-0804: the hard card on
       levelUp(s, level);
-      const odds = P.quest.warRoomStarPerTier;
-      P.quest.warRoomStarPerTier = 0; // D-0991: Hard quests sits at the War Room's tier 2; its step's star odds off here (equal stars)
       const [e, m, h] = makeBoard(s);
-      P.quest.warRoomStarPerTier = odds;
-      expect([e!.star, m!.star, h!.star]).toEqual([1, 1, 1]); // no War Room output above 1 yet
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
       expect([fights(e!), fights(m!), fights(h!)]).toEqual([2, 2, 3]); // D-0644: medium two fights, three reserved for hard
       expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
       expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
-      expect(questBudget(h!.size, 'nightmare', h!.level, 1)).toBeGreaterThan(questBudget(h!.size, 'hard', h!.level, 1)); // D-0804: the nightmare the richest, at hard's level
+      expect(questBudget(s, h!.size, 'nightmare', h!.wp)).toBeGreaterThan(questBudget(s, h!.size, 'hard', h!.wp)); // D-0804: the nightmare the richest, at hard's level
     }
     expect(P.quest.enemyBudget.nightmare!).toBeGreaterThan(P.quest.enemyBudget.easy!); // E-0370: the nightmare's threat is its elite mod (D-0982), its budget under hard's
   });

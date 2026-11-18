@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, questBudget, step, wage, workW } from '../src/engine';
+import { choices, newGame, P, questBudget, questWp, step, wage, workW } from '../src/engine';
 import { fightShare, makeFoes } from '../src/engine/fight';
 import { sameCmd } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
@@ -149,10 +149,13 @@ describe('params follow docs/design/balance.md', () => {
     expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 11, 20, 33]); // balance.md: 2 × W × (1 + 0.06(L − 1)) (D-0526)
     expect(P.roster.xpToNext.reduce((a, b) => a + b, 0)).toBe(7251); // D-0711: x 1.15 from Lv 2 (was 6,308)
   });
-  it('quest budgets per goer at 1★ match the table', () => {
-    expect(questBudget(1, 'easy', 1, 1)).toBe(32); // E-0371: easy 3.2 (25 at 2.5)
-    expect(questBudget(1, 'medium', 9, 1)).toBe(243); // E-0370: medium 5 (219 at 4.5); BT-003 (E-0101): medium 4.5 (213 at 4); E-0368: budgetPerLevel 0.035 (239 at 0.05)
-    expect(questBudget(1, 'hard', 20, 1)).toBe(Math.round(737 * 9.3 / 7.5)); // E-0370: hard 9.3 (737 at 7.5); E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5; E-0368: 0.035 a level (863 at 0.05)
+  it('D-1019: quest budgets follow (mercs x merc WP + the balanced pack / the Arsenal\'s E) x the multiplier, at the peg', () => {
+    const s = newGame({ seed: 1 }), q = P.quest, wp = (L: number): number => P.base.wpBase + q.wpPerLevel * (L - 1); // no War Room Effectiveness, no Arsenal
+    expect(questWp(s, 6)).toBeCloseTo(wp(6));
+    expect(questBudget(s, 1, 'easy', questWp(s, 1))).toBe(Math.round(wp(1) * q.mult.easy! * P.base.wpToGold)); // easy: no pack
+    expect(questBudget(s, 2, 'medium', questWp(s, 6))).toBe(Math.round((2 * wp(6) + q.itemWp[0]! * wp(6)) * q.mult.medium! * P.base.wpToGold)); // one T1 item
+    expect(questBudget(s, 3, 'hard', questWp(s, 12))).toBe(Math.round((3 + 2 * q.itemWp[0]! + q.itemWp[2]!) * wp(12) * q.mult.hard! * P.base.wpToGold)); // two T1, one T3
+    expect(questBudget(s, 3, 'nightmare', questWp(s, 17))).toBe(Math.round((3 + q.itemWp[0]! + q.itemWp[2]! + q.itemWp[3]!) * wp(17) * q.mult.nightmare! * P.base.wpToGold)); // one T1/T2, one T3, one T4
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat

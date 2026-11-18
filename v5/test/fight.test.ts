@@ -33,7 +33,7 @@ function fm(id: string, move: string, o: Partial<FightMerc> = {}): FightMerc {
 const foe = (id: string, hp = 1e6, hit = 1, timer = 3, boss = false): Foe => ({ id, name: id, hp, maxHp: hp, hit, timer, boss });
 /** `upTo`: the test reads only the events up to that second (the fight itself plays to its end: no input cuts it, D-0730) */
 type TestInput = FightInput & { upTo?: number };
-const fin = (mercs: FightMerc[], foes: Foe[], o: Partial<TestInput> = {}): TestInput => ({ level: 1, star: 1, mercs, foes, mods: [], weak: null, resist: null, immune: false, ...o });
+const fin = (mercs: FightMerc[], foes: Foe[], o: Partial<TestInput> = {}): TestInput => ({ level: 1, mercs, foes, mods: [], weak: null, resist: null, immune: false, ...o });
 const run = (i: TestInput, seed = 1) => {
   const { upTo, ...input } = i, r = runFight(input, seedRng(seed));
   return upTo === undefined ? r : { ...r, events: r.events.filter(e => !('at' in e) || (e.at as number) <= upTo) };
@@ -475,9 +475,9 @@ describe('combat.md: foes and battle mods', () => {
 
   it('C22: normal foes share HP, hit and timer from the level table × the foe scales (D-0561 item 7); the boss has bigger ones', () => {
     const q = newGame({ seed: 9 }).quest.board[1]!;
-    q.size = 2; q.star = 2; q.level = 8; q.difficulty = 'easy'; q.mods = [];
+    q.size = 2; q.level = 8; q.difficulty = 'easy'; q.mods = [];
     q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
-    const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor * P.quest.sizeThreat[1]!;
+    const row = P.fight.table[7]!, g = 2 * P.quest.sizeThreat[1]!;
     const plain = makeFoes(q, 0);
     expect(new Set(plain.map(f => `${f.hp}/${f.hit}/${f.timer}`)).size).toBe(1);
     const share = fightShare(q, false); // D-0604: the fight's share of the quest's enemy budget

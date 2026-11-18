@@ -53,7 +53,7 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
     s.base.prestige.rungs = 4;
     expect(manpowerLimit(s)).toBeCloseTo(9.6);
     const g = nextRung(s);
-    expect(g).toMatchObject({ manpower: P.prestige.manpower.perRung, limit: 10 });
+    expect(g).toMatchObject({ manpower: P.prestige.ladder.rungs[4]![1], limit: 10 });
     s.base.prestige.held = rungAt(4);
     const ev: GameEvent[] = [], lines = claimRungs(s, ev);
     expect(lines[0]).toMatch(/The manpower limit rises to 10\./);

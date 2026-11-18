@@ -6,7 +6,7 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds, openHard } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
-import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
+import { claimRungs, limitAfter, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, rungManpower, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import { bankRun } from '../src/engine/quest/run';
 import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, restockMarket, ticketKinds } from '../src/engine/roster';
@@ -72,33 +72,40 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
 });
 
 describe('D-0426 item 4: the Prestige carrot ladder', () => {
-  it('rung timing keeps the 33 + 10k + 0.7k² (+16 from rung 1) curve (D-0936, E-0368: was 11k + 0.5k²; E-0260: rung 0 at 33)', () => {
-    expect(rungAt(0)).toBe(33);
-    for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(33 + 10 * k + 0.7 * k * k + 16));
+  it('the rungs come from the table (P.prestige.ladder.rungs: the Prestige each needs, the manpower it adds); past its end the last step repeats', () => {
+    const t = P.prestige.ladder.rungs, n = t.length, step = t[n - 1]![0] - t[n - 2]![0];
+    for (let k = 0; k < n; k++) { expect(rungAt(k)).toBe(t[k]![0]); expect(rungManpower(k)).toBe(t[k]![1]); }
+    for (let k = 1; k < n; k++) expect(rungAt(k)).toBeGreaterThan(rungAt(k - 1));
+    expect(rungAt(n)).toBe(t[n - 1]![0] + step);
+    expect(rungAt(n + 4)).toBe(t[n - 1]![0] + 5 * step);
+    expect(rungManpower(n + 4)).toBe(t[n - 1]![1]);
+    expect(limitAfter(1)).toBeCloseTo(P.prestige.manpower.base + t[0]![1] + t[1]![1]);
   });
 
-  it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit (no Material, D-0443) at 3★ and rise by ½★ a round, capped', () => {
+  it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027: the later relic prizes are Materials; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: 3, prize: true });
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'captive']);
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']);
     const prizes = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
-    expect(prizes.slice(0, 6).map(r => r.kind)).toEqual(['relic', 'captive', 'recruit', 'relic', 'captive', 'recruit']);
-    expect(prizes.some(r => (r.kind as string) === 'material')).toBe(false); // D-0366: materials stay a later chase
+    expect(prizes.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'recruit', 'material', 'captive', 'recruit', 'material', 'captive', 'recruit']);
+    expect(prizes.filter(r => r.kind === 'relic')).toHaveLength(1); // D-1027: only the first relic prize is a finished relic
     expect(prizes.slice(0, 3).every(r => r.star === L.prizeStar)).toBe(true);
     expect(prizes.slice(3, 6).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true);
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
     expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item')).toBe(true);
   });
 
-  it('a gated prize pays its fallback: a captive a recruit with no pens; no prize is a Material even with the Smithy; a small rung names its consumable', () => {
-    const s = newGame({ seed: 1 }), cap = 8;
+  it('a gated prize pays its fallback: a captive a recruit with no pens, a Material a relic with no Forge (D-1027); a small rung names its consumable', () => {
+    const s = newGame({ seed: 1 }), cap = 20, mat = 16; // the second captive prize (D-1028: the first is a recruit) and the second relic prize
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
     expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
     t.base.buildings.Forge = forgeBuilding(9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);
     expect(rungFor(t, cap).kind).toBe('captive');
-    for (let k = 0; k < 60; k++) expect(rungFor(t, k).kind).not.toBe('material');
+    expect(rung(mat)).toMatchObject({ kind: 'material', text: 'a 3½★ Material Unknown' });
+    expect(rungFor(s, mat)).toMatchObject({ kind: 'relic', text: 'a 3½★ relic', note: 'a Material once the Forge stands' });
+    expect(rungFor(t, mat).kind).toBe('material');
     expect(rungFor(s, 2)).toMatchObject({ kind: 'item', note: 'kept until you build a Warehouse' }); // D-0976
     expect(rungFor(s, 2).item).toEqual(rungFor(t, 2).item); // the rung's own stream: the same consumable whatever the base
   });
@@ -131,7 +138,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     const g = topBar(s).goal;
     expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rungFor(s, 2).text} (kept until you build a Warehouse)` }); // D-0976, D-0994
     expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: "a 3★ relic (it opens every merc's own relic slot)" }); // D-0799
-    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text} (kept until you build a Warehouse), +0.4 manpower limit (to ${P.prestige.manpower.base + P.prestige.manpower.perRung * 3}) · prize at ◆${rungAt(4)}: a 3★ relic (it opens every merc's own relic slot)`);
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text} (kept until you build a Warehouse), +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic (it opens every merc's own relic slot)`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
   });

@@ -11,7 +11,7 @@ import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
 import { chainDepth, inputShare, itemDrawShare } from '../src/engine/base/tree';
-import { starOdds } from '../src/engine/quest/board';
+import { questBudget, questWp } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
@@ -168,13 +168,16 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(2);
     expect(refused(s, { t: 'buy', building: 'Common Room', node: 'slot0' })).toBe(true);
   });
-  it('D-0639: a War Room tier step raises the 2★ odds off the tier; its small Effectiveness is not counted again', () => {
+  it('D-1019: a War Room tier step raises the quest budget through its Effectiveness (a merc\'s WP on a quest = BASE WP at its level x (1 + it))', () => {
     const s = rich();
-    expect(starOdds(s)).toBe(0);
+    expect(questWp(s, 5)).toBeCloseTo(P.base.wpBase + P.quest.wpPerLevel * 4);
+    const before = questBudget(s, 2, 'easy', questWp(s, 5));
     run(s, { t: 'buy', building: 'War Room', node: 't2' });
     week(s);
-    expect(buildingOutput(s, 'War Room')).toBeCloseTo(1 + P.base.tierStepMod);
-    expect(starOdds(s)).toBeCloseTo(P.quest.warRoomStarPerTier);
+    const eff = buildingOutput(s, 'War Room') - 1;
+    expect(eff).toBeGreaterThan(0);
+    expect(questWp(s, 5)).toBeCloseTo((P.base.wpBase + P.quest.wpPerLevel * 4) * (1 + eff));
+    expect(questBudget(s, 2, 'easy', questWp(s, 5))).toBeGreaterThan(before);
   });
   it('B7, B8: a Job building without a worker makes nothing; the War Room, Dormitory and Yard run without one', () => {
     const s = rich();
@@ -849,7 +852,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     week(s);
     const main = P.prestige.buildingPerW * s.base.output.Library!;
     expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
-    expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
+    expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMaxW * P.prestige.buildingPerW);
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25: every placed relic adds Prestige; moving a relic adds none by itself', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming
