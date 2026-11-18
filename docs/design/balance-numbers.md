@@ -37,7 +37,7 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 20 | T4 | 200% | 60 | 7.75 | 32 | 1920 | 61% | 1171.2 | 748.8 | 244.8 | 3 | 13.6 | 7 | 8.4 | all 8 + 0.4 of 1 second Gladiator place | lower tiers 100%, T4 63% | 21.8 of 24 | 1.08 | 0.60 |
 | 21 | T4 | 225% | 68.25 | 8.25 | 33 | 2252.3 | 60% | 1351.3 | 900.9 | 286.7 | 3 | 14 | 7 | 9 | all 8 + 1 of 1 second Gladiator place | lower tiers 100%, T4 75% | 22.5 of 24 | 1.18 | 0.64 |
 
-Notes on the table (Claude's first full set, 2026-11-18; the designer asked for a complete starting table for the balancer):
+Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a good baseline. pls save and record." It is the balancer's starting table; its targets stay the balancer's to move):
 - **Effectiveness** at the rows: 0 / 0 / 20% / 50% / 100% / 225% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between (the designer's try: "try this: 0, 0, 20, 50, 100, 225"; before it Claude had 70 / 125 / 200% at 11+ after the designer's "the effectiveness seems too low at 11+, since we have relics etc"). The steep 16-21 slope makes the T4 levels the biggest progression (6.25 WP a merc at Lv 17, 8.25 at Lv 21).
 - **A threshold row is its tier's PEAK** (designer: "6 is basically stil "T1", its Peak of T1"): T2 opens at Lv 7, T3 at 12, T4 at 17; the squad of 3 comes with T3 (Lv 12).
 - **Allocation:** the squad is 1 at Lv 1, 2 from Lv 2, 3 from Lv 11 (the War Room's Squads of three). No Morale staff until the bought worker-place upgrade (designer: 0 at Lv 6), then 2 / 4 / 6 at Lv 11 / 16 / 21 (of the 7 places). The service Jobs (Recruiter, Trainer, Broker, Trader) are progression and sit outside the split, in the gap.
