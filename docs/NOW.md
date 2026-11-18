@@ -32,4 +32,5 @@ Claude's own small debts (not the designer's): with Prestige held below Prestige
 - `code/balance-quick` (`/home/irvan/airaider-balq`): the stopped pass 1, WIP 8765fea16; its simulator is reused, its numbers are not.
 - `code/quest-lines` (`/home/irvan/airaider-talk`, b51613b00; D-0751, D-0752, E-0330): built, not merged; main has moved far, so it likely needs a rebuild rather than a merge.
 - `fix/inline` (`/home/irvan/airaider-fix`): the merge worktree.
-- Housekeeping, on the designer's go: about 20 other worktrees hold merged branches and can be removed; `stash@{0}` (night-2026-11-07) is old.
+- `/home/irvan/airaider-v3` (detached): the v3 reference checkout.
+- Cleaned 2026-11-18: 19 merged worktrees and 67 merged branches removed; the old stash kept as tag `archive/stash-night-2026-11-07`; the abandoned v3/v4 scratch diffs of `.claude/worktrees/` saved in `/home/irvan/airaider-old-worktree-patches/`.
