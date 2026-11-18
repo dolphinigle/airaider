@@ -87,7 +87,7 @@ describe('D-0857: seating, progress and converting', () => {
     expect(s.tally.enthrall).toBe(1);
   });
 
-  it('win over makes a Lv 1 merc in a Dormitory room with a wage, a room and an equipped slot', () => {
+  it('win over makes a Lv 1 merc in a Dormitory room with a wage and a room slot Type', () => {
     let { s, c } = yard(1, 8);
     s = play(s, seat(s, c, 'win'));
     for (let i = 0; i < 20 && findCaptive(s, c.id); i++) { s = week(s).s; s.phase = 'plan'; }
@@ -95,7 +95,8 @@ describe('D-0857: seating, progress and converting', () => {
     expect(m).toMatchObject({ thrall: false, level: 1 });
     expect(m.captive).toBeUndefined();
     expect(wage(m)).toBeGreaterThan(0);
-    expect(m.equipAsk.length).toBe(1);
+    expect(m.roomAsk.length).toBe(1);
+    expect(P.slots.askTypes.room).toContain(m.roomAsk[0]);
     expect(s.base.buildings.Dormitory!.rooms.some(r => r.occupant === m.id)).toBe(true);
     expect(s.tally.winOver).toBe(1);
   });

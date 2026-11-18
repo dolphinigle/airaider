@@ -114,16 +114,14 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     expect(lines.join(' ')).toMatch(/fed again/);
     expect(s.roster.mercs).toContain(m);
   });
-  it('the 3rd short week in a row the merc leaves: off the roster, its Job and equipped relic freed, gone as hunger (no death), tallied leave', () => {
+  it('the 3rd short week in a row the merc leaves: off the roster, its Job freed, gone as hunger (no death), tallied leave', () => {
     const s = fedBase(), m = s.roster.mercs.find(x => !s.base.buildings['Mess Hall']!.jobs[0]!.workers.includes(x.id))!;
     s.base.buildings['Work Yard']!.jobs[0]!.workers = [m.id];
-    s.roster.relics.push({ id: 'r900', name: 'Test Ring', type: 'Jewelry', star: 1, level: 1, craftsmanship: 1, qualities: [], traits: [], slot: { kind: 'equip', unit: m.id }, text: '' } as never);
     m.hunger = 2;
     const ev: GameEvent[] = [], fed = foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === m.id ? 0 : 1])));
     const lines = hungerWeek(s, fed, ev);
     expect(s.roster.mercs.some(x => x.id === m.id)).toBe(false);
     expect(s.base.buildings['Work Yard']!.jobs[0]!.workers).not.toContain(m.id);
-    expect(s.roster.relics.find(r => r.id === 'r900')!.slot).toBeNull();
     expect(s.roster.fallen.at(-1)).toMatchObject({ id: m.id, cause: 'hunger' });
     expect(s.tally.leave).toBe(1);
     expect(s.tally.death).toBeUndefined();

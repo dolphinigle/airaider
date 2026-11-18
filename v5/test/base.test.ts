@@ -9,7 +9,8 @@ import {
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
 import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
-import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
+import { applyEff, buildingMods, entryEffs, relicMod } from '../src/engine/base/rules';
+import { toggleShown } from '../src/engine/base/wp';
 import { chainDepth, inputShare, itemDrawShare } from '../src/engine/base/tree';
 import { starOdds } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
@@ -369,9 +370,11 @@ describe('work and production (B9–B14, B28)', () => {
     const off = s.base.output.Farm!;
     s.stock.water = 10;
     week(s);
-    expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + P.base.toggleMod) / (1 + P.base.tierStepMod));
-    // drawn: the toggle's part (the Drink ration takes the rest of `used`), on the work the Farm's tiles take (D-0800)
-    expect(s.base.flows.water!.drawn).toBeCloseTo((P.base.toggleInputShare * Math.min(workW(5), s.base.buildings.Farm!.tiles.filter(Boolean).length) * P.base.toggleMod) / goodValue('water'));
+    // D-1024: the toggle adds the Effectiveness it shows (twice its net: +50% at its first step) ...
+    expect(toggleShown(2)).toBeCloseTo(0.5);
+    expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + toggleShown(2)) / (1 + P.base.tierStepMod));
+    // ... and draws goods worth its net of the base work, never x the Effectiveness (the Drink ration takes the rest of `used`), on the work the Farm's tiles take (D-0800)
+    expect(s.base.flows.water!.drawn).toBeCloseTo((P.base.toggleNet[0]! * Math.min(workW(5), s.base.buildings.Farm!.tiles.filter(Boolean).length)) / goodValue('water'));
   });
   it('B28: grid position never changes a number', () => {
     const play = (flip: boolean): GameState => {
@@ -589,7 +592,10 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     const bare = s.base.output.Farm!;
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     week(s);
-    expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + P.base.relicModCap) / (1 + P.base.tierStepMod));
+    // D-1022: steeper than linear in the slot score, no cap (score 40: Craftsmanship alone)
+    expect(relicMod(40)).toBeCloseTo(P.base.relicModCoef * 40 ** P.base.relicModPower);
+    expect(relicMod(4) / relicMod(2)).toBeGreaterThan(2);
+    expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + relicMod(40)) / (1 + P.base.tierStepMod));
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
     const room = s.base.buildings.Dormitory!.rooms.findIndex(r => r.occupant === m.id);
@@ -1044,12 +1050,12 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
       const at = (on: boolean): GameState => { const t = clone(s); t.base.buildings.Farm!.toggles['toggle:Watering'] = on; week(t); return t; };
       const off = at(false), on = at(true);
       const gain = on.base.output.Farm! - off.base.output.Farm!, cost = on.base.flows.water!.drawn! * goodValue('water');
-      expect(gain / cost, JSON.stringify(c)).toBeCloseTo(1 / P.base.toggleInputShare, 9);
-      expect(on.base.flows.water!.drawn!).toBeCloseTo(toggleUnits(farm, 'water', used), 9);
+      expect(gain / cost, JSON.stringify(c)).toBeCloseTo(P.base.toggleShown, 9); // D-0302, D-1024: it pays 2x its input
+      expect(on.base.flows.water!.drawn!).toBeCloseTo(toggleUnits('water', used, 2), 9);
       expect(on.base.wp.Farm!.toggleWork).toBeCloseTo(used, 9); // what the auto-player's toggleDraws reads
       // the goods made say the same: the extra vegetables at their own work
       const madeGain = (on.base.flows.vegetables!.made - off.base.flows.vegetables!.made) * unitWork('vegetables');
-      expect(madeGain / cost, JSON.stringify(c)).toBeCloseTo(1 / P.base.toggleInputShare, 9);
+      expect(madeGain / cost, JSON.stringify(c)).toBeCloseTo(P.base.toggleShown, 9);
     }
   });
   it('a toggle on a building without tiles keeps its charge on the workers\' work', () => {

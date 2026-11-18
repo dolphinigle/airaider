@@ -1,7 +1,7 @@
-// D-0797, D-0798, D-0799, D-0802: features open by a click: the Forge's build (with its guaranteed Material and its notice), the Infirmary's Patient beds, and the mercs' own relic slot with the Prestige ladder's first relic prize.
+// D-0797, D-0798, D-0799, D-0802: features open by a click: the Forge's build (with its guaranteed Material and its notice), the Infirmary's Patient beds. D-1022: the Prestige ladder's first relic prize opens no slot (the equipped slot is gone).
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
-import { BEDS_NODE, activeNodes, treeOf, activeSlots, claimRungs, equipOpen, firstRelicRung, makeBuilding, openSlots, rung, rungAt } from '../src/engine/base';
+import { BEDS_NODE, activeNodes, treeOf, activeSlots, claimRungs, firstRelicRung, makeBuilding, openSlots, rung, rungAt } from '../src/engine/base';
 import { forgeOpen, ticketKinds } from '../src/engine/roster';
 import { eventLine, renderScreen } from '../src/cli/screen';
 import { RESEARCH_NODES } from '../src/engine/data';
@@ -91,23 +91,22 @@ describe('D-0799 item 3: the Infirmary heals only with its Patient beds upgrade'
   });
 });
 
-describe('D-0799 item 1: the mercs\' own relic slot opens with the first relic prize', () => {
-  it('closed at the start; the rung that pays the first relic opens it, says so, and deals a Type a merc asks for', () => {
+describe('D-1022 point 5: the first relic prize opens no slot', () => {
+  it('a unit has no slot of its own, before or after the prize; the prize is a relic in a Type some room asks for', () => {
     const s = rich();
     const k = firstRelicRung();
     expect(k).toBeGreaterThan(0);
     expect(rung(k).kind).toBe('relic');
-    expect(rung(k).text).toContain("opens every merc's own relic slot");
-    expect(equipOpen(s)).toBe(false);
-    expect(openSlots(s).some(x => x.kind === 'equip')).toBe(false);
-    expect(renderScreen({ ...s, screen: { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' } }, [])).toContain('not open yet: opens with the Prestige prize');
+    expect(rung(k).text).not.toContain('slot');
+    expect(openSlots(s).every(x => x.kind === 'building' || x.kind === 'room' || x.kind === 'cell')).toBe(true);
+    expect(renderScreen({ ...s, screen: { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' } }, [])).not.toContain('Equipped relic');
+    const before = openSlots(s).length;
     s.base.prestige.rungs = k;
     s.base.prestige.held = rungAt(k);
     const ev: GameEvent[] = [];
     claimRungs(s, ev);
-    expect(equipOpen(s)).toBe(true);
-    expect(openSlots(s).filter(x => x.kind === 'equip').length).toBe(s.roster.mercs.length);
+    expect(openSlots(s).length).toBe(before);
     const relic = s.roster.relics.at(-1)!;
-    expect(s.roster.mercs.flatMap(m => m.equipAsk)).toContain(relic.type);
+    expect(s.roster.mercs.flatMap(m => m.roomAsk)).toContain(relic.type);
   });
 });

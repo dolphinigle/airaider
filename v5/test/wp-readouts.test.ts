@@ -69,7 +69,7 @@ describe('Research effect lines say what a node raises, from data (D-0503)', () 
     const g2 = treeNodes(gar).find(n => n.key === 't2')!.line;
     expect(g2).toContain(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness`);
     expect(g2).not.toMatch(/◆|base work/); // D-0666: no ◆ and no standing base a step
-    expect(treeNodes(gar).find(n => n.key === 'toggle:Running Water')!.line).toBe(`uses water: +${Math.round(P.base.toggleMod * 100)}% Prestige effectiveness`);
+    expect(treeNodes(gar).find(n => n.key === 'toggle:Running Water')!.line).toBe('uses water: +50% Prestige effectiveness · its goods worth 25% of the base work'); // D-1024: twice its net, and what its goods are worth
     for (const b of ['Mess Hall', 'Garden']) {
       const text = renderScreen(s, textChoices(s), [b]);
       for (const n of treeNodes(buildingTree(s, b)).filter(x => x.effect.raises.length && x.branch !== 'gold')) expect(text, `${b} ${n.key}`).toContain(n.line);

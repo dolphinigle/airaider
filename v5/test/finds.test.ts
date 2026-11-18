@@ -106,9 +106,9 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('a relic prize is a finished relic in a Type an empty slot asks, with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
     const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
     s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
-    const relics = s.roster.relics.length, asks = s.roster.mercs.flatMap(m => m.equipAsk); // D-0799: the first relic prize opens the mercs' own slots, in a Type one asks
+    const relics = s.roster.relics.length, asks = s.roster.mercs.flatMap(m => m.roomAsk); // D-1022 point 5: the first relic prize opens no slot; it comes in a Type some room or cell asks
     const lines = claimRungs(s, ev);
-    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(it opens every merc's own relic slot\) \(see Stock\): /); // D-0799
+    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(see Stock\): /);
     expect(s.roster.relics).toHaveLength(relics + 1);
     const x = s.roster.relics.at(-1)!;
     expect(x.star).toBe(3);

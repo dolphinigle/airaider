@@ -432,7 +432,7 @@ describe('D-0427, D-0802 item 9: the auto-player forges by listed steps, the scr
     const made = forgeGame(3, { leans: [T('Tool'), T('Literature')] }), g = made.g;
     let s = made.s;
     staff(s, null);
-    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; m.equipAsk = []; m.roomAsk = []; m.level = 9; m.moraleLevel = 9; }
+    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; m.roomAsk = []; m.level = 9; m.moraleLevel = 9; }
     for (const b of Object.values(s.base.buildings)) b.relicAsk = []; // no empty slot asks a Type: the best-staffed Type lean wins (a dealt ask would steer it)
     let staffed = false;
     for (let i = 0; i < 600 && s.roster.materials.some(x => x.id === g.id); i++) {
@@ -545,7 +545,7 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
     expect(u.roster.relics.find(r => r.id === 'r501')!.slot).toBeNull();
     expect(choices(u).some(c => c.cmd.t === 'unplaceRelic')).toBe(false); // take-outs stay on the slot's own screen
   });
-  it('slotFits: fitting slots first with score and gain, an equipped slot by its effect, an empty room asks nothing; draftRelic names only the aimed Skill', () => {
+  it('slotFits: fitting slots first with score and gain, an empty room asks nothing; draftRelic names only the aimed Skill', () => {
     const { s, g, ask } = slotGame();
     const r: Relic = { id: 'r600', name: 'R', type: ask as Relic['type'], star: 2, level: 6, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' };
     const fs = slotFits(s, r);
@@ -554,7 +554,6 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
     const wy = fs.find(f => f.slot.kind === 'building' && f.slot.building === 'Work Yard')!;
     expect(wy).toMatchObject({ fits: true, score: 2, now: 0, gain: 2, cur: null });
     for (const f of fs) expect(f.ask.length).toBeGreaterThan(0);
-    for (const f of fs.filter(x => x.slot.kind === 'equip')) expect(f.score).toBeNull();
     const aimed = draftRelic(s, { ...firstDraft(g), skill: skillLeans(g)[0]!.name, stars: 1 })!, plain = draftRelic(s, firstDraft(g))!;
     expect(aimed.qualities.filter(q => q.group === 'Skill').map(q => q.value)).toEqual([skillLeans(g)[0]!.name]);
     expect(plain.qualities.some(q => q.group === 'Skill')).toBe(false);
