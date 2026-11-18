@@ -71,3 +71,19 @@ for (const [d, L] of QUEST_ROWS) {
   const q = quest(d, L);
   console.log(`| ${d} | ${L} | ${f(q.p, 2)} | ${q.n} | ${f(q.n * q.p)} | ${q.it ? f(q.it) : '-'} | ${q.mult}x | ${f(q.budget)} | ${Math.round(q.budget * 10)} | ${pct(q.it / q.spent)} | ${pct(q.budget / (MANPOWER(L) * q.p))} | ${pct(ODDS[d])} | ${f(q.win)} | ${f(q.expected)} |`);
 }
+
+// ---- side incomes -> the Contracts Office's prices (designer: "this "peg" number (eg say the peg is 1.5x of quests) should be how you derive
+// what is the multiplier for good request prices, mercenary borrowing prices, etc.") ----
+// side incomes a week = SIDE_PEG x the weekly quest's expected surplus; split evenly over the office's offers that week (all filled), so each
+// offer's surplus S = side / offers; an offer pays what it takes (the goods' WP, the loaned merc's week, the item's floor) + S
+const OFFICE = [ // P.contracts.byTier today: offers a week and the Supply bundle (WP) by the office's tier, run at the company's tier
+  { offers: 1, bundle: [4, 8], kinds: 'Supply' }, { offers: 2, bundle: [6, 16], kinds: 'Supply, Loan, Captive' },
+  { offers: 3, bundle: [8, 24], kinds: 'Supply, Loan, Relic, Captive' }, { offers: 5, bundle: [12, 32], kinds: 'Supply, Loan, Relic, Captive' },
+];
+const MAX_MULT = 1.9; // P.contracts.maxMult: under the Market's 2x, so buying at the Market to sell here never pays
+console.log('\n| Level | Tier | Side incomes a week | Offers a week | Surplus an offer (S) | Supply bundle today (WP) | Supply price multiplier | Supply bundle at 1.5x (WP) | Loan fee (merc weeks) | Relic / Captive buyer: premium over the floor (WP) |\n|---|---|---|---|---|---|---|---|---|---|');
+for (const L of [1, 2, 6, 7, 11, 12, 16, 17, 21]) {
+  const tier = TIER_START.filter(t => L >= t).length, o = OFFICE[tier - 1], wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a));
+  const side = SIDE_PEG * quest(wq, L).expected, S = side / o.offers, mid = (o.bundle[0] + o.bundle[1]) / 2, mult = 1 + S / mid;
+  console.log(`| ${L} | T${tier} | ${f(side)} | ${o.offers} | ${f(S)} | ${o.bundle.join('-')} | ${f(mult, 2)}x${mult > MAX_MULT ? ' (over the 1.9 cap)' : ''} | ${f(S / 0.5)} | ${tier < 2 ? '-' : f(1 + S / P(L), 2)} | ${tier < 2 ? '-' : `+${f(S)}`} |`);
+}
