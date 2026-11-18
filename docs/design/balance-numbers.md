@@ -22,6 +22,8 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 16 | T4 | 16 | 75% | 28.0 | 2.5 | 23 | 644 | 65% | 418.6 | 225.4 | 8 |
 | 21 | Endgame | 21 | 100% | 42.0 | 3.0 | 30 (designer) | 1260 | 60% | 756 | 504 | 12 |
 
+**Only the threshold rows so far: the first step.** A pass completes the table for every level 1 to 21 (designer: "you HAVE to make this table more complete (i.e., list everything)").
+
 The first set (Claude, 2026-11-18, in the walkthrough): increment 1.0 WP a level; Effectiveness rising evenly between rows; Lv 21's manpower 30 is the designer's, and the manpower climbs at an even pace to it (designer: "the manpower should be smoother"), about 1.35 a level, rounded. Prestige and the need buildings' staff are company totals; the need goods inside Morale are per merc.
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
