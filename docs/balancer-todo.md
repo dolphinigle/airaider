@@ -159,6 +159,14 @@ The Shrine is never built: E-0373 found the auto-player buys its charms at the M
 
 Today one flat `P.quest.marketMarkup: 2` (a good's value x 2, D-0800). The proposal: the markup by the good's tier, 2x at T1, 4x at T2, rising on (Claude's start: 6x T3, 8x T4; the balancer may read "etc" as doubling if the bench wants it). Read with it: the Supply and Relic caps sit under the markup (`P.contracts.maxMult` 1.9, "buying at the Market to sell here never pays"), the auto-player's buy-or-make choice, Market-stocked item goods (E-0371), and the Shrine/charms, Talismans and tier-3/4 toggles going unused.
 
+### BT-017 — The Market very rarely sells a consumable, only while staffed (designer, 2026-11-18)
+
+**Priority:** pass 2 (the full balance pass after the playtest) · **Status:** open.
+
+Designer, verbatim: "for the full balance pass later, make it so market can very rarerly sell consumables too when staffed only."
+
+Claude's reading: the consumables are the valued drops of D-0996 (hard quests drop one about 1 in 4, nightmare 1 in 2, mostly Uncommon). The Market's stock may very rarely include one, and only in a week the Market has a worker; its price follows the Market's markup (BT-016) on the consumable's value. The odds, rarity and price are the balancer's; it is a small rule (the stock roll gains one rare slot), so it comes with its own focused test.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
