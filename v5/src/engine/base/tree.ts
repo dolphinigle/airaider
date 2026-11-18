@@ -170,6 +170,8 @@ function buildTree(name: string): NodeDef[] {
     return out;
   }
   for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
+  // D-1016: a Morale building's worker place is a named upgrade at its place tier (D-0799: unlock by clicking), priced as that tier's other nodes
+  if (hasPlaceNode(name)) { const t = P.base.placeTier[name]!; out.push({ id: PLACE_NODE, label: placeName(name), kind: 'special', tier: t, parent: tierParent(t), max: 1 }); }
   (JOBS[name] ?? []).forEach((j, k) => {
     const initial = baseSlots(name, k);
     if (j.max === initial) return;
@@ -308,6 +310,15 @@ export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind'>): bool
 export const BEDS_NODE = 'special:Patient beds';
 /** D-0857 (D-0799: a named upgrade the player clicks): the Captives' Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */
 export const WARD_NODE = 'special:Interrogation Room';
+/** D-1016 (amends D-0760, D-0771): a Morale building's named upgrade at its place tier (P.base.placeTier) that opens its worker place
+ *  (rules' activeSlots; none before it; a bought copy of the place only after it). The Market's Trader place still opens with its tier step (D-0780). */
+export const PLACE_NODE = 'special:place';
+export const hasPlaceNode = (name: string): boolean => !!NEED_OF[name] && !isDread(NEED_OF[name]!) && (P.base.placeTier[name] ?? 1) > 1;
+/** The place upgrade's name: the worker Job's "Server place", "Doctor place". */
+export const placeName = (name: string): string => `${JOBS[name]?.find(j => j.kind === 'worker')?.name ?? 'Worker'} place`;
+/** D-1016, D-0780: the building's worker place is shut: a Morale building before its place upgrade is bought, the Market below its Trader tier. */
+export const placeShut = (b: { name: string; tier: number; nodes: Record<string, number> }): boolean =>
+  hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);
 /** D-0857: the Captives' Yard (its pens, its Keep, and the Warden's pair once the Interrogation Room is bought). */
 export const YARD_NAME = "Captives' Yard";
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */

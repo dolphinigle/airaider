@@ -1,21 +1,22 @@
-// D-0760, D-0771: a Morale building's worker place opens at its tier (P.base.placeTier); below it the building serves with
-// nobody in it at P.base.needStanding work and shows no place; at the tier the place opens and a worker adds work on top.
+// D-0760, D-0771, D-1016: a Morale building's worker place opens with its place upgrade (PLACE_NODE, a named upgrade at its place tier,
+// P.base.placeTier); before it the building serves with nobody in it at P.base.needStanding work and shows no place; with it the place
+// opens and a worker adds work on top. Buying the tier step alone opens no place.
 import { describe, expect, it } from 'vitest';
-import { P, activeNodes, activeSlots, choices, newGame, workDoes } from '../src/engine';
+import { P, activeNodes, activeSlots, choices, newGame, nodeState, workDoes } from '../src/engine';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
-import { BEDS_NODE, applyBaseCommand, makeBuilding, needServing } from '../src/engine/base';
+import { BEDS_NODE, PLACE_NODE, applyBaseCommand, makeBuilding, needServing, nodeCost, placeName, treeOf } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
 import { canBuyWare, innSteps, marketTable, restockMarket, starRow, traderAtWork } from '../src/engine/roster';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
-/** a game with `name` standing at `tier` (its tier steps bought, the worker place as the engine stores it), its screen open */
-function withBuilding(name: string, tier: number): GameState {
+/** a game with `name` standing at `tier` (its tier steps bought; with `place`, its place upgrade too, the place as the engine stores it), its screen open */
+function withBuilding(name: string, tier: number, place = false): GameState {
   const s = newGame({ seed: 12 });
   const b = makeBuilding(name, 20);
   for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;
   b.tier = tier as typeof b.tier;
-  if (tier >= (P.base.placeTier[name] ?? 1)) b.jobs.forEach((j, k) => { if (j.slots === 0 && k === 0) j.slots = 1; });
+  if (place) { b.nodes[PLACE_NODE] = 1; b.jobs[0]!.slots = 1; }
   s.base.buildings[name] = b;
   const skill = JOBS[name]![0]!.skill as SkillName; // somebody can take the Job
   for (const m of s.roster.mercs) m.skills[skill] ??= { star: 1.5, level: 1, xp: 0 };
@@ -23,24 +24,46 @@ function withBuilding(name: string, tier: number): GameState {
   return s;
 }
 const assigns = (s: GameState, name: string, job = 0) => choices(s).filter(c => c.cmd.t === 'assign' && c.cmd.building === name && c.cmd.job === job);
+/** plenty of everything to buy with, the Library standing */
+function rich(s: GameState): GameState {
+  s.gold = 1e6; s.base.prestige.held = 1e4;
+  s.base.buildings.Library ??= makeBuilding('Library', 21);
+  for (const g of Object.keys(s.stock)) s.stock[g] = 1e4;
+  for (const g of ['wood', 'stone', 'planks', 'bricks', 'tools', 'iron']) s.stock[g] = 1e4;
+  return s;
+}
 
-describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
-  it('below the tier: no place, nothing to assign, and it serves its need at the standing work with nobody in it', () => {
+describe('D-1016: a Morale building\'s worker place is an upgrade at its place tier', () => {
+  it('without the upgrade (at the place tier or below): no place, nothing to assign, and it serves its need at the standing work with nobody in it', () => {
     for (const name of NEEDS) {
       const tier = P.base.placeTier[name]!;
       expect(tier).toBeGreaterThan(1);
-      const s = withBuilding(name, tier - 1), b = s.base.buildings[name]!;
-      if (tier - 1 === 1) expect(makeBuilding(name, 1).jobs[0]!.slots).toBe(0);
-      expect(activeSlots(activeNodes(s, b), 0, name)).toBe(0);
-      expect(assigns(s, name)).toEqual([]);
-      expect(buildingWp(s, name).base).toBeCloseTo(P.base.needStanding, 6);
+      for (const t of [tier - 1, tier]) {
+        const s = withBuilding(name, t), b = s.base.buildings[name]!;
+        if (t === 1) expect(makeBuilding(name, 1).jobs[0]!.slots).toBe(0);
+        expect(activeSlots(activeNodes(s, b), 0, name)).toBe(0);
+        expect(assigns(s, name)).toEqual([]);
+        expect(buildingWp(s, name).base).toBeCloseTo(P.base.needStanding, 6);
+      }
     }
     expect(needServing(withBuilding('Mess Hall', 1), 'Food')).toBe(true); // no "has no worker"
   });
 
-  it('at the tier: the place opens, a worker can be assigned, and adds work on top of the standing work', () => {
+  it('the upgrade sits at the place tier, named for the Job, priced as that tier\'s other nodes (it holds Prestige)', () => {
     for (const name of NEEDS) {
-      const s = withBuilding(name, P.base.placeTier[name]!), b = s.base.buildings[name]!;
+      const n = treeOf(name).find(x => x.id === PLACE_NODE)!;
+      expect(n.tier).toBe(P.base.placeTier[name]);
+      expect(n.label).toBe(placeName(name));
+      expect(nodeCost(name, n, 0).prestige).toBe(P.prestige.otherNode[n.tier - 1]);
+    }
+    expect(placeName('Mess Hall')).toBe('Server place');
+    expect(treeOf('Market').some(x => x.id === PLACE_NODE)).toBe(false); // D-0780: the Trader opens with the Market's tier step
+    expect(treeOf('Torture Chamber').some(x => x.id === PLACE_NODE)).toBe(false);
+  });
+
+  it('with the upgrade: the place opens, a worker can be assigned, and adds work on top of the standing work', () => {
+    for (const name of NEEDS) {
+      const s = withBuilding(name, P.base.placeTier[name]!, true), b = s.base.buildings[name]!;
       expect(activeSlots(activeNodes(s, b), 0, name)).toBe(1);
       const a = assigns(s, name);
       expect(a.length).toBeGreaterThan(0);
@@ -59,17 +82,20 @@ describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
     expect(activeSlots(activeNodes(t, t.base.buildings['Torture Chamber']!), 0, 'Torture Chamber')).toBe(1);
   });
 
-
-  it('buying the tier step opens the stored place', () => {
-    const s = withBuilding('Mess Hall', 1);
-    s.gold = 1e6; s.base.prestige.held = 1e4;
-    s.base.buildings.Library ??= makeBuilding('Library', 21);
-    for (const g of Object.keys(s.stock)) s.stock[g] = 1e4;
-    for (const g of ['wood', 'stone', 'planks', 'bricks', 'tools', 'iron']) s.stock[g] = 1e4;
-    const ev: GameEvent[] = [];
+  it('the tier step opens no place; the upgrade does; the Common Room\'s second Entertainer place is bought after it', () => {
+    const s = rich(withBuilding('Mess Hall', 1)), ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'buy', building: 'Mess Hall', node: 't2' }, ev);
+    expect(s.base.buildings['Mess Hall']!.jobs[0]!.slots).toBe(0);
+    applyBaseCommand(s, { t: 'buy', building: 'Mess Hall', node: PLACE_NODE }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     expect(s.base.buildings['Mess Hall']!.jobs[0]!.slots).toBe(1);
+    const c = rich(withBuilding('Common Room', 2)), cr = c.base.buildings['Common Room']!, slot = treeOf('Common Room').find(x => x.id === 'slot0')!;
+    expect(nodeState(c, cr, slot).blocked).toBe(`needs ${placeName('Common Room')}`);
+    applyBaseCommand(c, { t: 'buy', building: 'Common Room', node: PLACE_NODE }, ev);
+    expect(nodeState(c, cr, slot).blocked).toBeNull();
+    applyBaseCommand(c, { t: 'buy', building: 'Common Room', node: 'slot0' }, ev);
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    expect(activeSlots(activeNodes(c, cr), 0, 'Common Room')).toBe(2);
   });
 });
 

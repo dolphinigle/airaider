@@ -7,7 +7,7 @@ import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicT
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
-import { BEDS_NODE, WARD_NODE, FORGE, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 import { equipOpen } from './ladder';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -110,11 +110,12 @@ export function activeTier(act: Record<string, number>): number {
 const tierOf = (act: Record<string, number>): number => 1 + ['t2', 't3', 't4'].filter(t => (act[t] ?? 0) > 0).length;
 /** D-0760: the tier at which a building's worker places open (P.base.placeTier; 1 for every other building). */
 export const placeTier = (building: string): number => P.base.placeTier[building] ?? 1;
-/** A Job's usable places: its base place and the bought ones; D-0760: a Morale building's worker places none below placeTier;
+/** A Job's usable places: its base place and the bought ones; D-1016 (amends D-0760): a Morale building's worker places none before its
+ *  place upgrade runs (PLACE_NODE), D-0780: the Market's Trader none below its place tier;
  *  D-0799: the Patient beds none before the Patient beds upgrade runs; D-0857: the Warden none before the Interrogation Room runs. */
 export const activeSlots = (act: Record<string, number>, job: number, building: string): number => {
   const kind = JOBS[building]?.[job]?.kind;
-  if ((kind === 'worker' && tierOf(act) < placeTier(building)) || (kind === 'patient' && !act[BEDS_NODE]) || (kind === 'warden' && !act[WARD_NODE])) return 0;
+  if ((kind === 'worker' && (hasPlaceNode(building) ? !act[PLACE_NODE] : tierOf(act) < placeTier(building))) || (kind === 'patient' && !act[BEDS_NODE]) || (kind === 'warden' && !act[WARD_NODE])) return 0;
   return baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 };
 

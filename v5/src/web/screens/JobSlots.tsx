@@ -11,7 +11,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { activeNodes, activeSlots, awayIds, placeTier, effLevelText, healFee, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
+import { activeNodes, activeSlots, awayIds, placeTier, placeName, placeShut, effLevelText, healFee, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
 import { findChoice, unitById } from '../look';
 import { StarRow, JobWhoIcons } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
@@ -136,13 +136,16 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
           {...tip([`${hidden} more`, ...hiddenW.map(id => unitById(s, id)?.name ?? id), hiddenF ? `${hiddenF} free` : null])}>+{hidden}</button>}
         {fold && more && <button type="button" className="jb-more" onClick={() => setMore(false)} {...tip(['Fold'])}>−</button>}
         {Array.from({ length: dark }, (_, i) => <Slot key={`d${i}`} state="locked" size={size} label="Slot dark" tip={darkTip(s, b, k)} testid="job-dark" />)}
-        {js.slots === 0 && js.workers.length === 0 && !(j.kind === 'worker' && b.tier < placeTier(b.name)) && <Slot state="locked" size={size} label={j.kind === 'patient' ? 'Patient beds: an upgrade' : j.kind === 'warden' ? 'Warden: the Interrogation Room' : j.name} tip={[j.name, j.note, j.kind === 'patient' ? 'The Patient Beds upgrade opens the beds: 🌳 Upgrades' : j.kind === 'warden' ? 'The Interrogation Room upgrade opens the Warden place: 🌳 Upgrades' : 'The slot is an upgrade: 🌳 Upgrades']} />}
+        {js.slots === 0 && js.workers.length === 0 && !(j.kind === 'worker' && placeShut(b)) && <Slot state="locked" size={size} label={j.kind === 'patient' ? 'Patient beds: an upgrade' : j.kind === 'warden' ? 'Warden: the Interrogation Room' : j.name} tip={[j.name, j.note, j.kind === 'patient' ? 'The Patient Beds upgrade opens the beds: 🌳 Upgrades' : j.kind === 'warden' ? 'The Interrogation Room upgrade opens the Warden place: 🌳 Upgrades' : 'The slot is an upgrade: 🌳 Upgrades']} />}
         {j.kind === 'warden' && js.slots === 0 && js.workers.length === 0 && <span className="note" data-testid="warden-locked">🔒 No Warden until the Interrogation Room upgrade</span>}
         {j.kind === 'patient' && js.slots === 0 && js.workers.length === 0 && <span className="note" data-testid="beds-locked">🔒 No beds until the Patient Beds upgrade</span>}
-        {j.kind === 'worker' && b.tier < placeTier(b.name) && js.workers.length === 0 && <>
+        {j.kind === 'worker' && placeShut(b) && js.workers.length === 0 && (b.name === 'Market' ? <>
           <Slot state="locked" size={size} label={`${j.name} at Tier ${placeTier(b.name)}`} tip={[j.name, `The ${j.name} place opens at Tier ${placeTier(b.name)}`, 'until then it serves with nobody in it']} />
           <span className="note" data-testid="place-locked">🔒 The {j.name} place opens at Tier {placeTier(b.name)}: until then it serves with nobody in it</span>
-        </>}
+        </> : <>{/* D-1016: a Morale building's worker place is an upgrade */}
+          <Slot state="locked" size={size} label={`${placeName(b.name)}: an upgrade`} tip={[j.name, `The ${placeName(b.name)} upgrade opens the place${b.tier < placeTier(b.name) ? ` (at Tier ${placeTier(b.name)})` : ''}: 🌳 Upgrades`, 'until then it serves with nobody in it']} />
+          <span className="note" data-testid="place-locked">🔒 No {j.name} until the {placeName(b.name)} upgrade{b.tier < placeTier(b.name) ? ` (at Tier ${placeTier(b.name)})` : ''}: until then it serves with nobody in it</span>
+        </>)}
       </span>
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={multi ? j.name : 'Assign'} testid="assign-pop">
         <p className="jb-pwho" data-testid="assign-who"><JobWhoIcons j={j} small /> {who.text.charAt(0).toUpperCase() + who.text.slice(1)}</p>

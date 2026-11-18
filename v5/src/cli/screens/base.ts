@@ -4,7 +4,7 @@
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
+  P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents, wardLines,
@@ -48,10 +48,10 @@ function jobsLine(s: GameState, b: BuildingState): string {
   const gone = away(s), one = singleJob(b);
   return b.jobs.map((j, k) => {
     const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone)), tag = `${one ? '' : `${def.name} `}(${jobWho(def).text}) `;
-    // D-0760: a Morale building below its opening tier has no worker place; it serves with nobody in it
-    if (def.kind === 'worker' && b.tier < placeTier(b.name) && !j.workers.length) return b.name === 'Market' // D-0780
+    // D-1016: a Morale building has no worker place before its place upgrade (at its place tier); it serves with nobody in it
+    if (def.kind === 'worker' && placeShut(b) && !j.workers.length) return b.name === 'Market' // D-0780
       ? `${tag}no Trader place until Tier ${placeTier(b.name)} (the stall sells the small stock of goods; Strangers turn up rarely, more often with a Trader)`
-      : `${tag}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
+      : `${tag}no place until the ${placeName(b.name)} upgrade${b.tier < placeTier(b.name) ? ` (Tier ${placeTier(b.name)})` : ''}; it serves with nobody in it`;
     if (def.kind === 'patient' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no bed until the Patient Beds upgrade`; // D-0799
     if (def.kind === 'warden' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no place until the Interrogation Room upgrade`; // D-0857
     return `${tag}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;

@@ -31,12 +31,12 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, innSeekOpen, INN_SEEK_NODE, placeTier, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
+  healFee, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, YARD, ORDER_SKILL, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { goodLevel, levelCap, hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
+import { baseSlots, goodLevel, levelCap, hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -159,6 +159,7 @@ export const HABITS = {
   masterPlaceWant: 85,    // E-0357: a Thrall master place is bought at this score once the places are full with captives waiting (was 70: a Prestige-short thrall company bought every tier step first and stayed at 4 thralls on one place to week 60)
   keepCaptiveStar: 0,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it). B3 (D-0448, E-0116): 2 -> 0, free pens hold every captive until a better one needs the room (captiveReplace): weeks ending with captives in the pens 0-48 -> 26-108 of ~100, Pit XP 519 -> 5247, Captive buyers filled 49 -> 109
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
+  placeWant: 80,          // D-1016: a Morale building's place upgrade (its worker place) once the staffing would fill it (the need tier step's 80: the place came with it before)
   wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
   wardWeeks: 6,           // D-0857, D-0902: a captive is seated when its forecast is this many weeks or fewer: 6 is the slope's longest (20%), so any captive not refused (E-0360: no company holds Intimidation, the first Warden works at skill 1)
@@ -1072,6 +1073,22 @@ const staffedBuildings = (s: GameState): Set<string> => {
   if (!r) { r = new Set([...baseline(s).want.values()].map(k => k.split("#")[0]!)); if (!wardDepth) STAFFED.set(s, r); }
   return r;
 };
+
+const PLACE_WANTED = new WeakMap<GameState, Map<string, boolean>>();
+/** D-1016: would the staffing put a hand in a Morale building's worker place if its place upgrade stood (a trial staffing with it bought)? */
+function placeWanted(s: GameState, b: string): boolean {
+  let m = PLACE_WANTED.get(s);
+  if (!m) { m = new Map(); if (!wardDepth) PLACE_WANTED.set(s, m); }
+  let r = m.get(b);
+  if (r == null) {
+    const bs = s.base.buildings[b]!, k = JOBS[b]?.findIndex(j => j.kind === 'worker') ?? -1;
+    if (k < 0) return false;
+    const trial: GameState = { ...s, base: { ...s.base, buildings: { ...s.base.buildings, [b]: { ...bs, nodes: { ...bs.nodes, [PLACE_NODE]: 1 }, jobs: bs.jobs.map((j, i) => (i === k ? { ...j, slots: j.slots + baseSlots(b, k) } : j)) } } } };
+    r = [...staffing(trial, []).want.values()].includes(`${b}#${k}`);
+    m.set(b, r);
+  }
+  return r;
+}
 
 function staffing(s: GameState, goals: Candidate[]): Staffing {
   const top = goals[0], lock = wardOf(s);
@@ -2143,9 +2160,9 @@ function vaultSaving(s: GameState): number {
 }
 function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0, cost = gold): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!;
-  // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
-  // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
-  const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || bs.tier < placeTier(b); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
+  // D-0760 (E-0340), D-0780, D-1016: a building with its worker place shut (a Morale building serving with nobody in it before its place
+  // upgrade, the Market's small stall below its tier) counts as staffed: it is not scored as a dead building's
+  const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || placeShut(bs); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
   if (b === P.inventory.building) return warehouseNodeScore(s, kind, n, cost); // D-0968
   if (b === P.items.building) return arsenalNodeScore(s, kind, n); // D-0978
   if (n.id === MEDIUM_NODE) return HABITS.mediumWant; // D-0991; D-1005, D-1006: the board's medium card at tier 1, doable empty (the basic items ease its injuries)
@@ -2184,6 +2201,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
+      if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity)) ? HABITS.liftWant : 25; } // D-0929
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
