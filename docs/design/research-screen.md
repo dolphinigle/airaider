@@ -351,7 +351,7 @@ With an "I want more" chip on, matching nodes and buildings keep full colour and
 
 ## Worked examples
 
-Prices are today's engine numbers (tree.ts nodeCost, buildCost, boostCost; params.ts). Materials are in real units: wood 1, planks 2, stone 2, iron 5.5, clay 4 WP each. Effect sizes are today's mods:
+Prices are today's engine numbers (tree.ts nodeCost, buildCost, goldLevelCost; params.ts). Materials are in real units: wood 1, planks 2, stone 2, iron 5.5, clay 4 WP each. Effect sizes are today's mods:
 - a step +5% (tierStepMod; D-0643, was +15%: the worked examples below still show the old +15%);
 - a running extra on a production or Prestige building +25% (toggleMod, D-0639; was +8%);
 - a Morale item adds its tier in points (itemPoints 1/2/3/4);
@@ -436,11 +436,11 @@ The balancer may change any of them (D-0491, D-0492, BT-014). Names and flavour 
 | Lumber Camp | (boot) Work Boots | "uses boots: +8% yard work" (D-0789: was Iron Axes on iron tools) | ◆4, pl or st 3, $200 |
 | Step | **Great Lumber Yard** ("Cranes, carts and a foreman's bell.") | "+15% yard work · opens Hobnailed Boots" | ◆10, ir 8.7 or cl 12, $1,600 |
 | Great Lumber Yard | (boot) Hobnailed Boots | "uses fine boots: +8% yard work" | ◆6, ir 3.3 or cl 4.5, $600 |
-| Gold | **Sharper Axes** (oo) | "wood +20% a level: 4.7 -> 5.6 a week" | $80, $100, $125, $156 … (x1.25) |
-| Gold | **Deeper Well** (oo), after Dig a Well | "water +20% a level" | $80, $100, $125 … |
-| Gold | **Finer Sieves** (oo), after Sand Pit | "sand +20% a level" | $320, $400, $500 … |
+| Gold | **Sharper Axes: wood** (oo) | "+5% wood effectiveness a level: 4.7 -> 4.9 a week" | 150 g, then x1.5 a level, gold only (D-1018) |
+| Gold | **Sharper Axes: water** (oo), after Dig a Well | "+5% water effectiveness a level" | the same |
+| Gold | **Sharper Axes: sand** (oo), after Sand Pit | "+5% sand effectiveness a level" | the same |
 
-These are today's D-0453 per-good boosts, with unchanged numbers. (Claude's reading: D-0491's single gold branch holds one card per good on a production building, which keeps D-0453's "PER RESOURCE for even more sinks".)
+These are the gold levels (D-1018: one system): on a production building one card per good, gold only, which keeps D-0453's "PER RESOURCE for even more sinks"; every other building's gold row holds one card for the building, whose cost also holds Prestige (◆5, +◆2 a level).
 
 ### Library (Prestige lane; researched at the start, built first)
 
@@ -488,12 +488,12 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 - key number: kind (goods a week / need a merc / ◆ held / quest stars / recruit stars / beds or cells) and its label;
 - three step names and their flavour lines; the extras noun (menu, comforts, gear, supplies, finds);
 - for each ledger upgrade (toggle, yield, special): a player name, an icon, an optional flavour line, and a hand-written effect line for **specials only**;
-- the gold branch name(s): one per good on production buildings, one for every other building;
+- the gold level name(s): one per good on production buildings, one for every other building;
 - for need buildings, the verb (eat, drink, wash).
 
 **Per node: derived by the engine, not hand-written.**
 - `branch` (build / step / extra / place / gold) and `row` (the step index), so both UIs lay out the tree without guessing (from Building Bench).
-- `effect`: `{ lever: 'base' | 'eff' | 'opens' | 'place', scope: 'building' | 'good:<g>' | 'need:<n>' | 'prestige' | 'quest', amount, unit, cond: 'stock' | 'worker' | null, opens: nodeId[] }`. It is computed from the kind plus params: tierStepMod, toggleMod, itemPoints by tier, buildingPerTier, slot counts, boost pct.
+- `effect`: `{ lever: 'base' | 'eff' | 'opens' | 'place', scope: 'building' | 'good:<g>' | 'need:<n>' | 'prestige' | 'quest', amount, unit, cond: 'stock' | 'worker' | null, opens: nodeId[] }`. It is computed from the kind plus params: tierStepMod, toggleMod, itemPoints by tier, buildingPerTier, slot counts, the gold level's pct.
 - `goals`: the "I want more" tags (Morale, Prestige, Goods, Recruits, Quests), taken from NEED_OF, the lane and the effect scope.
 
 **How an effect line is made: one template per kind, filled from `effect` plus the names data.**
@@ -505,7 +505,7 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 | extra elsewhere | `uses {good}: +{toggleMod}% {key} effectiveness` | "uses boots: +25% output effectiveness" |
 | yield | `also {verb} {good}` | "also draws water" |
 | place / bed / cell | `+1 place ({n} -> {n+1})`, with the Job name only when there are several Jobs | "+1 place (2 -> 3)" |
-| gold, production | `+{pct}% {good} effectiveness a level: {now} -> {next} a week` | "+20% wood effectiveness a level: 4.7 -> 5.6 a week" |
+| gold, production | `+{pct}% {good} effectiveness a level: {now} -> {next} a week` | "+5% wood effectiveness a level: 4.7 -> 4.9 a week" |
 | gold, other | `+{pct}% {key} effectiveness a level` | "+5% Food effectiveness a level" |
 | research card | from the research node's subtitle and NEED_OF | "Opens Hygiene" |
 | special | the hand-written line | "choose what quests pay" |
@@ -521,7 +521,7 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 
 **Engine tree changes (D-0491):**
 - remove the `eff` node;
-- add a `gold` node kind: on production buildings, one per boostGoods entry (reusing boostCost and boostFactor); on every other building, one node priced by new placeholder params `P.base.goldBranch { pct, baseGold, growth }`.
+- add a `gold` node kind: on production buildings, one per boostGoods entry; on every other building, one node; both priced by `P.base.goldBranch { pct, baseGold, growth, prestige, prestigeStep }` (tree.ts goldLevelCost: the Prestige part off production only, D-1018).
 - Choice ids keep their numbers: the eff index is retired, not reused.
 - A save migration drops eff copies and frees their Prestige.
 
@@ -609,7 +609,7 @@ Choices: 1 buy Roast Meat · 2 back
    - the Base tile's mini gauge and ^N badge; the building card's role line, gauge and Upgrades button (its upgrade list removed);
    - the phone layout at a 720 px break;
    - a GUI script on 5199 with AI off (the week.mjs header).
-4. **Names for all 39** (about 450 strings), reviewed by the designer in play. The balancer then sets the gold branch's numbers on non-production buildings. The Build pick-a-spot mode lands with the Base-grid stage and Research hands over to it.
+4. **Names for all 39** (about 450 strings), reviewed by the designer in play. The balancer then sets the gold levels' numbers. The Build pick-a-spot mode lands with the Base-grid stage and Research hands over to it.
 
 Size (rough): engine helpers and view models about 500 lines, GUI about 1,000 lines of TSX plus 350 of CSS, CLI about 300, names data about 600 lines, tests about 300. Research.tsx (389 lines) and outline.ts (141) are replaced.
 

@@ -297,7 +297,7 @@ One number runs under every budget: **the WP a merc of each level is expected to
 **spine(Lv) = W(the Job skill the level implies) × (1 + the band's expected Effectiveness)** (D-0923, D-0924), with W(skill) = `base.wpBase` + `base.wpPerLevel` × (skill − 1). The spine's set inputs are the Job skill's star and the expected Effectiveness by band; both are starting points.
 
 - **The tier band** is the Morale tier a level needs: every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 (D-0300's anchors). "A tier-N merc" below is the band's middle level: Lv 5 / 12 / 16 / 20. (The 2026-11-18 lesson sets new tier start levels; section 8.)
-- **The expected Effectiveness by level band:** +10% / +25% / +40% / +50% for tier bands 1 to 4 (tier steps 5 / 10 / 15 / 15, toggles 5 / 10 / 15 / 20, gold levels or boosts 0 / 5 / 5 / 10, the relic 0 / 0 / 5 / 5). A merc works about half a tier ahead of its own band, because buildings are bought ahead of levels.
+- **The expected Effectiveness by level band:** +10% / +25% / +40% / +50% for tier bands 1 to 4 (tier steps 5 / 10 / 15 / 15, toggles 5 / 10 / 15 / 20, gold levels 0 / 5 / 5 / 10, the relic 0 / 0 / 5 / 5). A merc works about half a tier ahead of its own band, because buildings are bought ahead of levels.
 - **A merc that only works at home** levels at the home XP rate with Morale never short; one that quests every week levels about four times as fast, and Morale is then its gate.
 - **W(Lv), a merc whose Job skill equals its level, is the ceiling.** Only training or a high-star skill gets there; a home-grown skill stands near three quarters of the level (findings, E-0368). Budgeting on W(merc level) overstates home output (findings).
 
@@ -318,7 +318,7 @@ Each multiplier is counted in one place.
 | Base work W(skill) | **in** | The Job skill a level implies: worked since the merc joined (`roster.skillXpWork` a week against the merc XP); never past the merc's level; slowed at its star's cap |
 | Attribute and INT on the skill | **in, at x1** | An average 10. A good placement is the player's gain |
 | Worker mods (Diligent, Lazy, a wanted trait) | **in, at 0** | They average out |
-| Building Effectiveness: tier steps, toggles fed, gold levels or boosts, the building's relic | **in** | The level band's expected total |
+| Building Effectiveness: tier steps, toggles fed, gold levels, the building's relic | **in** | The level band's expected total |
 | Morale | **in, as a condition** | The row assumes Morale supports the level. It is a gate, not a multiplier |
 | Tiles | out | The spine assumes every WP finds a tile. Work no tile takes is a gap (section 6, goods) |
 | Prestige dimming, the manpower overage, events | out | Deviations |
@@ -339,7 +339,7 @@ With a flat price for Morale and Prestige and a climbing requirement, a company 
 | Worker traits | `base.diligentMod`, `base.wantedTraitMod` (`base.lazyMod` against) | placement |
 | Tier steps | `base.tierStepMod` each | Prestige and goods |
 | Output toggles fed | `base.toggleMod` each on the work its tiles take, for input worth `base.toggleInputShare` of it | feeding them is the chain |
-| Gold levels (non-production) and boosts (production) | `base.goldBranch.pct`, `base.boost.pct` a level or copy | gold sinks |
+| Gold levels (a production building's per good) | `base.goldBranch.pct` a level | the endless sink (D-1018) |
 | The building relic | `base.relicModPerPoint` a slot-score point, capped at `base.relicModCap` | the Forge |
 | Tiles | work no tile takes is lost | buy tiles, paint them |
 | Chains | `base.chainPremium` more value a processing step (D-0930): a hand's WP on a deeper good is worth more | the chain's buildings and hands |
@@ -368,7 +368,7 @@ The gold-side budgets below (quest pay, wages, gold shares, prices) are the work
 |---|---|---|---|---|
 | Budget: a building's expected total at its tier | +0% | +15% | +30% | +45% |
 | of it the tier steps (`base.tierStepMod` each) | 0 | 1 step | 2 steps | 3 steps |
-| left for goods fed, gold levels or boosts, and the relic | the rest | | | |
+| left for goods fed, gold levels and the relic | the rest | | | |
 
 The cards (which building has which toggle at which tier) are the designer's; the balancer's levers are the percentages. The six Morale buildings have no toggle by design (wp-model.md); gold levels are their only other source. `spine.ts` lists the buildings off this budget.
 
@@ -390,7 +390,7 @@ The cards (which building has which toggle at which tier) are the designer's; th
 | Builds and upgrades | 40% |
 | The Market's goods | 15% |
 | Healing, the Forge, tickets | 10% |
-| Late sinks: gold levels, boosts, tiles, the Warehouse's Guild Vaults, premium tickets | 10-15% |
+| Late sinks: gold levels, tiles, the Warehouse's Guild Vaults, premium tickets | 10-15% |
 
 D-0526 aims wages at 25-30% of quest pay (section 8 lists the mismatch with the 20-25% share here).
 
@@ -401,10 +401,10 @@ D-0526 aims wages at 25-30% of quest pay (section 8 lists the mismatch with the 
 - Each tier costs about three times the last in merc-weeks.
 
 **Payback: ways to buy more output (Song of Syx: the same ceiling for every industry). Side: what each adds is measured on the spine's base work.**
-- **Budget: 5 to 25 weeks, longer at later tiers,** for a worker slot, a bought tile, an output toggle, a gold level and a boost alike. Price every +% as WP of goods to compare like with like.
-- A gold level is only sold on buildings that make no goods (Prestige, Morale and quest buildings); on a Prestige building a WP is `prestige.buildingPerW` Prestige held. A boost is the production buildings' own branch.
+- **Budget: 5 to 25 weeks, longer at later tiers,** for a worker slot, a bought tile, an output toggle and a gold level alike. Price every +% as WP of goods to compare like with like.
+- A gold level is one system (D-1018): per good on a production building, gold only; per building elsewhere (Prestige, Morale and quest buildings), where it also holds Prestige; on a Prestige building a WP is `prestige.buildingPerW` Prestige held.
 - A tier step by itself is a gate, priced for what it opens, not by its payback.
-- Gold levels and boosts are the late sink; their payback is not the point (BT-008).
+- Gold levels are the late sink; their payback is not the point (BT-008).
 
 **The Market, requests, healing, the Forge. Side: gold** (formulas in section 7). Read each in spine terms: the Market's markup against a goer's week (one hard quest's gold buys several merc-weeks of home goods, so only a large markup makes quest gold the worse way to get goods); a Supply as a home hand's week of goods sold; a Merc loan near a medium goer's week (E-0371); healing 5-12% of quest pay; a forge about 1% of gold; a 1★ Unknown about a merc-week at every level; the Forge's need met at 1★ by a low Forger in a bare Forge and at 5★ only by a skill-15 Forger in a whole Forge (D-0802, D-0803).
 
@@ -556,7 +556,7 @@ How the numbers a balancer tunes act, by their `params.ts` names; the decision n
 - `base.cost` by node tier: [WP of materials, gold] for Build, tier step, other node and slot. A building's Build tier is its intro tier (`base.buildTier` the exceptions; the Market 1, the early bridge from gold to goods). Materials pay one rung below (`base.costMaterials`). Moving a cost between goods and gold moves the wall the same way (E-0039).
 - Copies: a slot × `slotCopyGrowth` (compounding), a room + `roomCopyStep`, past the cap × `extraRoomGrowth` (D-0809). A yield's seed `seedUnits` from tier `seedFromTier` (D-0644).
 - Tiles: `base.tile.start` when built (D-0555: "three is weird"), a bought tile `tile.gold` by Build tier × `tile.growth`; goods' tiles need a Job skill (`tile.minSkill`; a skill requirement reads the BASE learned level, D-0369).
-- Boosts (D-0549: the end-game sink) and gold levels (D-0491; BT-008, the designer: "they should ramp up much higher, theri intent is GOLD SINK"): `base.boost`, `base.goldBranch`, compounding.
+- Gold levels (D-0491, D-0549, D-1018: the end-game sink; BT-008, the designer: "they should ramp up much higher, theri intent is GOLD SINK"): `base.goldBranch`, the gold compounding, off production also Prestige held, about linear.
 
 **Housing and manpower** (D-0813, D-0839, D-0840, D-0843, D-0847, D-0854)
 - Rooms and cells `base.dormRooms`, `base.cells`; too many hands is answered by lowering the limit, never the rooms (D-0854). The limit: mercs + `base.thrallHousing` × thralls against `prestige.manpower` base + perRung × rungs; over it every unit supports ceil(points over × `overLevels`) levels fewer. Move `thrallsPerMaster` with `thrallHousing` keeping D-0843's anchor (a master and his thralls take one place fewer than the thralls).
