@@ -43,9 +43,9 @@ const poison = (id: string, name: string, type: DamageType, mod: BattleMod, off:
   id, name, tier: 3, who: 'Melee', goods: ['poison'], unlock: 'Poisons', effect: 'poison', type, mod,
   text: `its hits poison the foe: ${type === 'Chaos' ? 'Dark' : type} damage a second and ${off} while it lasts`,
 });
-/** D-1003: a Spirit blessing: quest-wide, the whole squad, even with its carrier down: a counter and a buff. */
+/** D-1003: a Spirit blessing: quest-wide, the whole squad, even with its carrier down: a counter and a buff. D-1009: on charms (was belts and clasps). */
 const blessing = (id: string, name: string, mod: BattleMod, text: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Spirit', goods: ['belts and clasps'], unlock: 'Blessings', effect: 'blessing', mod, text: `the whole squad, all quest: ${text}`,
+  id, name, tier: 3, who: 'Spirit', goods: ['charms'], unlock: 'Blessings', effect: 'blessing', mod, text: `the whole squad, all quest: ${text}`,
 });
 
 export const BATTLE_ITEMS: BattleItemDef[] = [

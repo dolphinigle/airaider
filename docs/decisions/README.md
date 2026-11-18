@@ -878,4 +878,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1007](D-1007-pressure-never-eases-early-low-skill-later-new-goods-needs-absorb-the-surplus.md) | Pressure never eases; early it comes from low skill and low WP, later the growing output is funnelled into new goods needs | accepted | designer | 2026-11-18 |
 | [D-1008](D-1008-the-quest-mods-and-counters-as-built-claude-s-readings.md) | The quest mods and counters as built: Claude's readings | accepted | claude | 2026-11-18 |
 | [D-1009](D-1009-charms-made-in-the-shrine-at-tier-3-with-three-toggles-salt-lick-at-tier-3-museum-talismans.md) | Charms, a tier-3 good made in the Shrine from woodenware and herbs; the Shrine at tier 3 with three toggles; the Museum's Talismans; Salt Lick at tier 3 | accepted | designer | 2026-11-18 |
+| [D-1010](D-1010-charms-build-readings-the-shrine-stays-under-the-kitchen-in-.md) | Charms build readings: the Shrine stays under the Kitchen in research, charms take no tile skill gate, the Arsenal's upgrade lines are read off the battle items | accepted | claude | 2026-11-18 |
 <!-- index:end -->

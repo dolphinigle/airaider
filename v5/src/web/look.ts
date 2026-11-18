@@ -22,7 +22,7 @@ const GOOD_ICON: Record<string, string> = {
   steel: '🔩', jewelry: '💍', 'iron tools': '🔨', 'steel tools': '🛠️', glassware: '🥂', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🫙',
   spirits: '🥃', potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃',
   tea: '🍵', beer: '🍺', wine: '🍷', gruel: '🥣', 'frost essence': '🔵', 'spirit essence': '💫', 'dark essence': '🟣', 'fire essence': '🔴',
-  'lightning essence': '🟡', 'strong fertilizer': '🧫', bombs: '💣', poison: '☠️', 'magic scrolls': '📃', // D-0985
+  'lightning essence': '🟡', 'strong fertilizer': '🧫', bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-1009
 };
 export const goodIcon = (g: string): string => GOOD_ICON[g] ?? '📦';
 export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '🪨' };

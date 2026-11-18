@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, dropItem, itemTier, itemValue, newGame, starRarity, starTier, step } from '../src/engine/index';
 import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
 import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
+import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
 import { buildTier, goodValue, nodeCost, nodeDef, treeOf } from '../src/engine/base/tree';
 import { makeBuilding } from '../src/engine/base';
 import { runFight } from '../src/engine/fight/sim';
@@ -62,6 +63,53 @@ describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () 
     const d3 = LEDGER.dreads.Discipline!.filter(i => i.tier === 3).map(i => i.label);
     expect(d3).toContain('Venom');
     expect(d3).not.toContain('Practice weapons');
+  });
+});
+
+describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
+  const toggles = (b: string): [string, number, string[]][] => BUILDINGS[b]!.upgrades.flatMap(u => (u.kind === 'toggle' ? [[u.name, u.tier, u.consumes] as [string, number, string[]]] : []));
+  it('charms are a tier-3 good made in the Shrine from woodenware + herbs, valued on the T3 frame; spirit essence is made from charms + oil', () => {
+    expect(GOODS.charms).toMatchObject({ tier: 3, raw: false, sources: [{ building: 'Shrine', recipes: [['woodenware', 'herbs']] }] });
+    expect(goodValue('charms')).toBeGreaterThan(P.base.goodValueWp[2]!);
+    expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['charms', 'oil']] }] });
+  });
+  it('the Shrine comes at tier 3 with charms; spirit essence a tier-4 recipe; its toggles Votive Candles, Libations, Incense', () => {
+    const shrine = BUILDINGS.Shrine!;
+    expect(buildTier('Shrine')).toBe(3);
+    expect(shrine.base.goods).toEqual(['charms']);
+    expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['spirit essence', 4]]);
+    expect(toggles('Shrine')).toEqual([['Votive Candles', 3, ['honey']], ['Libations', 3, ['wine']], ['Incense', 4, ['fragrance']]]);
+    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Votive Candles', 3], ['Libations', 3], ['Incense', 4]]);
+  });
+  it('the Museum\'s tier-3 toggle is Talismans (charms); the Pasture\'s Salt Lick is tier 3', () => {
+    expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);
+    expect(LEDGER.prestige.Museum!.find(r => r.tier === 3)).toMatchObject({ label: 'Talismans', goods: ['charms'] });
+    expect(toggles('Pasture').find(x => x[0] === 'Salt Lick')).toEqual(['Salt Lick', 3, ['salt']]);
+  });
+  it('charms go to the Museum\'s Talismans, spirit essence and the four Spirit blessings only: no need, dread or other building', () => {
+    const blessings = BATTLE_ITEMS.filter(d => d.effect === 'blessing');
+    expect(blessings).toHaveLength(4);
+    for (const d of blessings) expect(d).toMatchObject({ who: 'Spirit', goods: ['charms'], unlock: 'Blessings' });
+    expect(BATTLE_ITEMS.filter(d => d.goods.includes('charms')).map(d => d.id)).toEqual(blessings.map(d => d.id));
+    expect(BATTLE_ITEMS.some(d => d.goods.includes('belts and clasps'))).toBe(false);
+    expect(BUILDING_NAMES_DATA.Arsenal!.specials!.Blessings).toContain('(charms)'); // D-1010: the Arsenal's lines are read off the items
+    const rows = [...Object.values(LEDGER.needs), ...Object.values(LEDGER.dreads)].flat();
+    expect(rows.filter(r => r.goods.includes('charms'))).toEqual([]);
+    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : [])))).toEqual(['Museum:Talismans']);
+    expect(LEDGER.goods.filter(g => g.sources.some(x => x.recipes.some(r => r.includes('charms')))).map(g => g.name)).toEqual(['spirit essence']);
+  });
+  it('a Spirit merc packs a blessing from charms once the Arsenal\'s Blessings stand', () => {
+    const { s, q } = picked();
+    arsenal(s, 3, ['Blessings']);
+    const m = s.roster.mercs.find(x => s.quest.plan.squad.includes(x.id))!;
+    m.battle = [{ ...(m.battle[0] ?? { level: 5 }), skill: 'Spirit' } as Merc['battle'][number]];
+    const vigil = BATTLE_ITEM.vigil!;
+    s.stock.charms = 0;
+    expect(canPack(s, q, m.id, vigil)).toMatchObject({ ok: false });
+    expect(canPack(s, q, m.id, vigil).why).toContain('charms');
+    s.stock.charms = 99;
+    expect(canPack(s, q, m.id, vigil)).toMatchObject({ ok: true });
+    expect(Object.keys(canPack(s, q, m.id, vigil).cost)).toEqual(['charms']);
   });
 });
 
@@ -147,7 +195,7 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
   it('class items go to their class only; a merc with no combat skill carries anyone-items only', () => {
     const { s } = picked();
     arsenal(s, 3, ['Bandages', 'Bombs', 'Poisons', 'Blessings']);
-    for (const g of ['herbs', 'bombs', 'poison', 'belts and clasps']) s.stock[g] = 999;
+    for (const g of ['herbs', 'bombs', 'poison', 'charms']) s.stock[g] = 999;
     for (const id of s.quest.plan.squad) {
       const m = s.roster.mercs.find(x => x.id === id)!, cls = m.battle[0]?.skill;
       for (const o of itemOptions(s, id)) expect(o.who === 'any' || o.who === cls).toBe(true);
