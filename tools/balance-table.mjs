@@ -13,9 +13,10 @@ const TIER_START = [1, 7, 12, 17];                                // T1-T4; a th
 const KINDS = 6;                                                  // the needs
 const PRESTIGE_BUILDINGS = 8, PRESTIGE_PLACES = 9;                  // 9 places, one a building, the Colosseum 2 (thralls-only Gladiators; designer D-1017)
 const PRESTIGE_STAFF = { 1: 0, 2: 1, 6: 2, 11: 3, 16: 6, 21: 9 };  // staff, linear between; the rest of Prestige WP is its toggles' goods
-// a kind's goods cost a merc a week at one unit a week: the typical need good of the tier by the goods formula
-// (gathered 1 WP; made = (inputs + 1) x 1.05); T1 Entertainment has no goods (5 paid kinds)
-const KIND_COST = [5 * 1.2, KINDS * 2.2, KINDS * 3.8, KINDS * 6.0];
+// Morale completeness is a TARGET (designer's method): the lower tiers fully done, the current tier's kinds rising from
+// OPEN at its first level to PEAK at its peak level (6 / 11 / 16 / 21); a done kind's budget is derived from it
+const MORALE_OPEN = 0.25, MORALE_PEAK = 0.75;
+const TIER_PEAK = [6, 11, 16, 21];
 
 function lerp(rows, L) {
   const ks = Object.keys(rows).map(Number).sort((a, b) => a - b);
@@ -27,7 +28,7 @@ const f = (x, d = 1) => (Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(
 const pct = x => `${Math.round(x * 100)}%`;
 
 const head = ['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share', 'Morale WP', 'Prestige WP',
-  'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness'];
+  'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness (target)', 'Morale kinds done', 'Goods budget a done kind a merc week', 'Staff WP a done kind a merc week'];
 console.log(`| ${head.join(' | ')} |\n|${head.map(() => '---').join('|')}|`);
 for (let L = 1; L <= 21; L++) {
   const tier = TIER_START.filter(s => L >= s).length, m = MANPOWER(L), p = P(L), share = lerp(MORALE_SHARE, L);
@@ -35,8 +36,9 @@ for (let L = 1; L <= 21; L++) {
   const pStaff = Math.min((1 - share) * m, lerp(PRESTIGE_STAFF, L)), mStaff = MORALE_STAFF(L), squad = SQUAD(L);
   const pGoods = prestige - pStaff * p, producers = m - pStaff - mStaff - squad; // producers make the Morale and Prestige goods; the squad's quest WP buys the rest
   const pDone = pStaff <= PRESTIGE_BUILDINGS ? `${f(pStaff)} of ${PRESTIGE_BUILDINGS} = ${pct(pStaff / PRESTIGE_BUILDINGS)}` : `all ${PRESTIGE_BUILDINGS} + ${f(pStaff - PRESTIGE_BUILDINGS)} of ${PRESTIGE_PLACES - PRESTIGE_BUILDINGS} second Gladiator place`;
-  const open = KIND_COST.slice(0, tier).reduce((a, b) => a + b, 0), mDone = (morale / m) / open;
+  const t0 = TIER_START[tier - 1], c = MORALE_OPEN + ((MORALE_PEAK - MORALE_OPEN) * (L - t0)) / (TIER_PEAK[tier - 1] - t0);
+  const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = (mStaff * p) / m / done;
   const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), f(prestige),
-    f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `${pct(mDone)} of ${tier * KINDS} kinds`];
+    f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2)];
   console.log(`| ${row.join(' | ')} |`);
 }
