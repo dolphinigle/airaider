@@ -17,6 +17,14 @@ const PRESTIGE_STAFF = { 1: 0, 2: 1, 6: 2, 11: 3, 16: 6, 21: 9 };  // staff, lin
 // OPEN at its first level to PEAK at its peak level (6 / 11 / 16 / 21); a done kind's budget is derived from it
 const MORALE_OPEN = 0.25, MORALE_PEAK = 0.75;
 const TIER_PEAK = [6, 11, 16, 21];
+// ---- progress (designer: "WP pays for progress from quest surplus and other "side incomes", e.g., request boards, relic requests") ----
+// quest budget = (mercs x the merc WP at the threat's level + the balanced pack's items) x the difficulty's multiplier (balance.md 3.3)
+const QUEST = { // multiplier, the balanced pack's items in merc WP (T1/T2 1/3, T3 1, T4 3)
+  Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1]], Nightmare: [2.5, [1 / 3, 1, 3]],
+};
+const ODDS = { Easy: 0.95, Medium: 0.8, Hard: 0.7, Nightmare: 0.45 }; // win odds with the balanced pack (section 6; a loss pays 0 here, KISS)
+const WEEKLY_QUEST = ['Medium', 'Medium', 'Hard', 'Nightmare'];     // T1-T4: the hardest whose balanced pack can be made (T3 item from T3, T4 from T4); one quest a week
+const SIDE_SHARE = 0.05; // PLACEHOLDER, to design: the side incomes' surplus (request board, relic requests) as a share of the company's week
 
 function lerp(rows, L) {
   const ks = Object.keys(rows).map(Number).sort((a, b) => a - b);
@@ -26,9 +34,15 @@ function lerp(rows, L) {
 const P = L => (1 + INCREMENT * (L - 1)) * (1 + lerp(EFF, L));
 const f = (x, d = 1) => (Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : x.toFixed(d));
 const pct = x => `${Math.round(x * 100)}%`;
+// a quest's surplus for progress: the budget above what it spends (the squad's own week + the pack's items, both inside production = consumption)
+function quest(d, L) {
+  const p = P(L), n = SQUAD(L), [mult, items] = QUEST[d], it = items.reduce((a, x) => a + x * p, 0), spent = n * p + it, budget = spent * mult;
+  return { p, n, mult, it, spent, budget, win: budget - spent, expected: ODDS[d] * budget - spent };
+}
 
 const head = ['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share', 'Morale WP', 'Prestige WP',
-  'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness (target)', 'Morale kinds done', 'Goods budget a done kind a merc week', 'Staff WP a done kind a merc week'];
+  'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness (target)', 'Morale kinds done', 'Goods budget a done kind a merc week', 'Staff WP a done kind a merc week',
+  'Weekly quest', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes (placeholder)', 'Progress WP a week', 'Progress / company WP'];
 console.log(`| ${head.join(' | ')} |\n|${head.map(() => '---').join('|')}|`);
 for (let L = 1; L <= 21; L++) {
   const tier = TIER_START.filter(s => L >= s).length, m = MANPOWER(L), p = P(L), share = lerp(MORALE_SHARE, L);
@@ -38,19 +52,17 @@ for (let L = 1; L <= 21; L++) {
   const pDone = pStaff <= PRESTIGE_BUILDINGS ? `${f(pStaff)} of ${PRESTIGE_BUILDINGS} = ${pct(pStaff / PRESTIGE_BUILDINGS)}` : `all ${PRESTIGE_BUILDINGS} + ${f(pStaff - PRESTIGE_BUILDINGS)} of ${PRESTIGE_PLACES - PRESTIGE_BUILDINGS} second Gladiator place`;
   const t0 = TIER_START[tier - 1], c = MORALE_OPEN + ((MORALE_PEAK - MORALE_OPEN) * (L - t0)) / (TIER_PEAK[tier - 1] - t0);
   const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = (mStaff * p) / m / done;
+  const wq = WEEKLY_QUEST[tier - 1], q = quest(wq, L), side = SIDE_SHARE * company, progress = q.expected + side;
   const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), f(prestige),
-    f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2)];
+    f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2),
+    wq, f(q.win), f(q.expected), f(side), f(progress), pct(progress / company)];
   console.log(`| ${row.join(' | ')} |`);
 }
 
-// ---- quest reward budgets (balance.md section 3 step 3 "Quest reward balancing"; the one quest table, section 6) ----
-// budget = (mercs x the merc WP at the threat's level + the balanced pack's items) x the difficulty's multiplier
-const QUEST = { // multiplier, the balanced pack's items in merc WP (T1/T2 1/3, T3 1, T4 3)
-  Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1]], Nightmare: [2.5, [1 / 3, 1, 3]],
-};
+// ---- quest reward budgets and surplus by difficulty (balance.md section 3 step 3 "Quest reward balancing"; the one quest table, section 6) ----
 const QUEST_ROWS = [['Easy', 6], ['Medium', 6], ['Medium', 11], ['Hard', 12], ['Hard', 16], ['Nightmare', 17], ['Nightmare', 21]];
-console.log('\n| Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items\' share | Of the company\'s week |\n|---|---|---|---|---|---|---|---|---|---|---|');
+console.log('\n| Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items\' share | Of the company\'s week | Win odds | Surplus on a win | Surplus expected |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|');
 for (const [d, L] of QUEST_ROWS) {
-  const p = P(L), n = SQUAD(L), [mult, items] = QUEST[d], it = items.reduce((a, x) => a + x * p, 0), budget = (n * p + it) * mult;
-  console.log(`| ${d} | ${L} | ${f(p, 2)} | ${n} | ${f(n * p)} | ${it ? f(it) : '-'} | ${mult}x | ${f(budget)} | ${Math.round(budget * 10)} | ${pct(it / (n * p + it))} | ${pct(budget / (MANPOWER(L) * p))} |`);
+  const q = quest(d, L);
+  console.log(`| ${d} | ${L} | ${f(q.p, 2)} | ${q.n} | ${f(q.n * q.p)} | ${q.it ? f(q.it) : '-'} | ${q.mult}x | ${f(q.budget)} | ${Math.round(q.budget * 10)} | ${pct(q.it / q.spent)} | ${pct(q.budget / (MANPOWER(L) * q.p))} | ${pct(ODDS[d])} | ${f(q.win)} | ${f(q.expected)} |`);
 }
