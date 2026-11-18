@@ -125,9 +125,9 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 
 What follows from it:
 - **Tier steps: +10% each, T1 to T4** (the T1 upgrade is bought by Lv 6; a step a tier, four in all, +40%).
-- **Toggles: one opens a tier from T2, and every running toggle is upgraded with each tier**, drawing more of its good and granting more: +25% in T2, +35% in T3, +45% in T4 (like the Morale goods' upgrades).
+- **Toggles: one opens a tier from T2, and every running toggle is upgraded with each tier**, drawing more of its good and granting more: +25% in T2, +35% in T3, +45% in T4. The upgrade is the Needs goods' −/+ spending level, each step locked behind an upgrade (D-1023; designer, verbatim: "the upgrade for running toggle should use the same UI / system as the goods, i.e., a "+" "-" for each, and each is locked behind an upgrade.").
 - **Relics: the building's and the worker's room relic together**, 5 / 20 / 45% at Lv 11 / 16 / 21. None at Lv 6, so the relic slots open in T2 (derived, as the designer ruled: "relic slot opening in tier should be DERIVED from the effectiveness table.").
-- **Gold levels: 30% at Lv 21**, six levels at +5% over T4.
+- **Gold levels: 30% at Lv 21**, three levels at +10% over T4 (D-1023; designer, verbatim: "gold upgrades should be +10% each.").
 
 **The room relic's worth in %** (derived: a Job skill's working level +0.4 a star on a base WP of about L, so +0.4 × stars ÷ L; one matching Skill quality):
 
