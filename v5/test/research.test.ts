@@ -87,9 +87,10 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(find(buildingTree(s, 'Tavern'), 'toggle:Woodenware').line).toBe('+2 base Drink a merc · woodenware lasts'); // D-0872: woodenware left Food, a durable in Drink
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax · Needs Nature 2') // D-0552: a gated good says so;
-    expect(find(farm, 'gold:vegetables').line).toMatch(/^\+5% vegetables effectiveness a level/);
-    expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: '+5% Food effectiveness a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
-    expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: '+5% Prestige effectiveness a level · up to Lv 5 at Library', max: 5 });
+    expect(find(farm, 'gold:vegetables').line).toMatch(/^\+10% vegetables effectiveness a level/);
+    expect(find(farm, 'gold:vegetables')).toMatchObject({ state: 'locked', gate: 'after Great Estate' }); // gold levels open only in tier 4: after the top step
+    expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: '+10% Food effectiveness a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
+    expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: '+10% Prestige effectiveness a level · up to Lv 5 at Library', max: 5 });
     expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
     expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
     for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
@@ -179,6 +180,7 @@ describe('no source, and a goods building at its make-until target', () => {
   });
   it('at its target a goods building still shows what it can make, flagged at target; its gold level previews a real gain', () => {
     const s = rich();
+    { const f = s.base.buildings.Farm!; Object.assign(f.nodes, { t2: 1, t3: 1, t4: 1 }); f.tier = 4; } // gold levels open only in tier 4
     const farmer = s.roster.mercs.find(m => canWork(m, JOBS.Farm![0]!))!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== farmer.id);
     run(s, { t: 'assign', unit: farmer.id, building: 'Farm', job: 0 });

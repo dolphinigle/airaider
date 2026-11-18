@@ -16,7 +16,7 @@ import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } f
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
-import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleNet, toggleText, type Raise } from '../base/wp';
+import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { starOdds } from '../quest/board';
 import { OFFICE, officeText, payFactor } from '../contracts/index';
@@ -371,10 +371,10 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       // the tier-1 step: a tier step's Effectiveness, for good
       if (n.id === STEP1_NODE) return { effect: e('eff', 'building', rs[0]!.amount, '%'), line: raisesText(rs) };
       // D-1023, D-1024: the supplies node raises how far each switched-on good's bar goes on the building's card
-      if (n.id === TOGGLE_LIFT(n.tier)) return { effect: e('special', 'building', 0, ''), line: `each switched-on good's bar on the ${name}'s card goes up to step ${n.tier}: ${toggleText({ consumes: ['goods'] }, n.tier)}` };
+      if (n.id === TOGGLE_LIFT(n.tier)) return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `each switched-on good's bar on the ${name}'s card goes up to step ${n.tier}: ${raisesText(rs)} each, its goods then worth ${toggleCostText(n.tier)}` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       // D-1024: a toggle shows twice its net and says what its goods are worth (its own tier's step; the supplies upgrades raise it)
-      return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)} · its goods worth ${Math.round(toggleNet(n.tier) * 100)}% of the base work` };
+      return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `uses ${list(n.consumes ?? [])} worth ${toggleCostText(n.tier)}: ${raisesText(rs)}` };
     }
   }
 }

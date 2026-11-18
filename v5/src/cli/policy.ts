@@ -1516,6 +1516,8 @@ function toggleAct(s: GameState): Act | null {
       const on = b.toggles[n.id] !== false, l = toggleLevel(b, n, act), at = { screen: 'building' as const, id: name };
       const other = (g: string): number => { const f = s.base.flows[g]; return HABITS.urgentWeeks * Math.max((f?.used ?? 0) - (f?.drawn ?? 0), rationDraws(s).get(g)?.draw ?? 0); };
       const covered = n.consumes.some(g => (s.stock[g] ?? 0) >= other(g) + toggleUnits(g, work, l));
+      // a step the stock cannot cover comes down before the toggle goes off
+      if (!covered && l > n.tier) { const a = listed(s, at, { t: 'toggleLevel', building: name, toggle: n.id, level: l - 1 }); if (a) return a; }
       if (on !== covered) { const a = listed(s, at, { t: 'toggle', building: name, toggle: n.id, on: covered }); if (a) return a; continue; }
       if (!on || work <= 0) continue;
       const have = (g: string): number => (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0) - other(g);

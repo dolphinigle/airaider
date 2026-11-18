@@ -52,9 +52,11 @@ export const toggleShown = (level: number): number => P.base.toggleShown * toggl
 /** D-1024, D-0800: the units of `good` one switched-on output toggle at step `level` draws a week: goods worth its net × the building's
  *  base work `work` (toggleWork; never × its Effectiveness or efficiency), at the good's value. The week, the projection and the auto-player read it. */
 export const toggleUnits = (good: string, work: number, level: number): number => (toggleNet(level) * work) / goodValue(good);
-/** D-1024: a step in words for both UIs: "+50% effectiveness, costs water worth 25% of its base work". */
+/** D-1024: what a step's goods are worth, in words: "25% of its work before effectiveness" (the building's base WP; the screens never say "WP"). */
+export const toggleCostText = (level: number): string => `${Math.round(toggleNet(level) * 100)}% of its work before effectiveness`;
+/** D-1024: a step in words for both UIs: "+50% effectiveness, costs water worth 25% of its work before effectiveness". */
 export const toggleText = (n: Pick<NodeDef, 'consumes'>, level: number): string =>
-  `+${Math.round(toggleShown(level) * 100)}% effectiveness, costs ${(n.consumes ?? []).join(' or ') || 'goods'} worth ${Math.round(toggleNet(level) * 100)}% of its base work`;
+  `+${Math.round(toggleShown(level) * 100)}% effectiveness, costs ${(n.consumes ?? []).join(' or ') || 'goods'} worth ${toggleCostText(level)}`;
 
 /** The toggles that would run if the week started now on `work` (no side effects; runHomeWork draws the stock one by one instead): their shown Effectiveness summed, each at its node's efficiency. */
 function projectedRun(s: GameState, b: BuildingState, act: Record<string, number>, work: number): number {
@@ -181,7 +183,8 @@ export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, 
  * What a tree node raises, in ONE place (the Research effect lines and the text UI read it; nothing is hand-labelled):
  * - tier step (the tier-1 step too): Effectiveness +tierStepMod (every building but housing; the Forge its own);
  * - output toggle (consumes goods): the Effectiveness its own tier's step shows (D-1024); need or dread item: Base +item points (the goods consumed feed Base);
- * - slot, room, relic, yield, special: nothing (a place, an unlock).
+ * - the supplies upgrade (D-1023): the Effectiveness one more step adds to a switched-on good;
+ * - slot, room, relic, yield, other specials: nothing (a place, an unlock).
  */
 export function raisesOf(name: string, n: NodeDef): Raise[] {
   const of = ofWord(name);
@@ -190,6 +193,8 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
     return [effRaise(of, Math.round((name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * 100))];
   }
   if (n.id === STEP1_NODE) return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
+  // D-1023: a supplies upgrade lets each switched-on good rise a step: what one step adds to what it shows
+  if (n.id === TOGGLE_LIFT(n.tier)) return [effRaise(of, Math.round((toggleShown(n.tier) - toggleShown(n.tier - 1)) * 100))];
   if (isForgeUpgrade(name, n)) return [effRaise(of, Math.round(P.forge.upgradeMod * 100))]; // D-0803: the Forge's named upgrades
   if (n.kind === 'toggle' || n.kind === 'special') {
     if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }

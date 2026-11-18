@@ -4,7 +4,8 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { aiRequests, choices, newGame, P, step } from '../src/engine';
-import { RELIC_NODE, makeBuilding, runHomeWork, slotFits, workerMods } from '../src/engine/base';
+import { RELIC_NODE, makeBuilding, runHomeWork, slotFits, treeOf, workerMods } from '../src/engine/base';
+import { clone } from '../src/engine/util';
 import { makeBoard } from '../src/engine/quest';
 import {
   bestForger, dealMaterialLeans, skillLeans, typeLeans, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, forgeNeed, forgeNote, forgePreview, forgeRaises, forgeStarCap, forgeWeek, forgeWork, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
@@ -191,18 +192,18 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     b.nodes.t2 = 1; b.nodes["special:Master's Bench"] = 1;
     s.base.prestige.entries.push({ id: 'pe901', kind: 'upgrade', building: 'Forge', node: 't2', label: 'Forge: Tier 2', cost: 0, disabled: false, eff: 1, week: 1 },
       { id: 'pe902', kind: 'upgrade', building: 'Forge', node: "special:Master's Bench", label: "Forge: Master's Bench", cost: 0, disabled: false, eff: 1, week: 1 });
-    expect(forgeWork(s).work).toBeCloseTo(w0 * (1 + P.base.tierStepMod + P.forge.upgradeMod), 6);
+    expect(forgeWork(s).work).toBeCloseTo(w0 * (1 + P.forge.tierStepMod + P.forge.upgradeMod), 6); // the Forge keeps its own tier step
     const stock = JSON.stringify(s.stock);
     forgeIt(s, firstDraft(g));
     expect(JSON.stringify(s.stock)).toBe(stock);
   });
   it('the starting need table: 1★ met by a skill-3 Forger in a bare Forge, 5★ only with every step and upgrade at a high skill', () => {
     const W = (k: number): number => P.base.wpBase + P.base.wpPerLevel * (k - 1);
-    const full = 1 + 3 * P.base.tierStepMod + 3 * P.forge.upgradeMod;
+    const full = 1 + 3 * P.forge.tierStepMod + 3 * P.forge.upgradeMod;
     expect(W(3)).toBeGreaterThanOrEqual(P.forge.need[0]! - 1e-9);
     expect(W(15) * full).toBeGreaterThanOrEqual(P.forge.need[4]!);
     expect(W(15) * (full - P.forge.upgradeMod)).toBeLessThan(P.forge.need[4]!);
-    expect(W(15) * (full - P.base.tierStepMod)).toBeLessThan(P.forge.need[4]!);
+    expect(W(15) * (full - P.forge.tierStepMod)).toBeLessThan(P.forge.need[4]!);
     expect(W(20)).toBeLessThan(P.forge.need[4]!);
   });
   it('names the best unit for a Type at its working level in the Type\'s skills', () => {
@@ -214,13 +215,17 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     expect(bestForger(s, 'Provision')).toMatchObject({ unit: m.id, name: m.name, skill: 'Alchemy' });
     expect(bestForger(s, 'Provision').level).toBeGreaterThan(0);
   });
-  it('lists what would raise the Forge\'s work: its tier steps and named upgrades not bought, a gold level', () => {
+  it('lists what would raise the Forge\'s work: its tier steps and named upgrades not bought, a gold level once it stands at tier 4', () => {
     const { s, g } = forgeGame(1);
     s.roster.draft = firstDraft(g);
     const rs = forgeRaises(s);
     expect(rs.filter(r => r.state === 'not bought').map(r => r.label)).toEqual(expect.arrayContaining(['Tier 2 (Workroom)', "Master's Bench (tier 2)", 'Grand Atelier (tier 4)']));
-    expect(rs.some(r => r.label === 'A gold level')).toBe(true);
+    expect(rs.some(r => r.label === 'A gold level')).toBe(false); // gold levels open only in tier 4
+    expect(treeOf('Forge').some(n => n.id === 'special:step1')).toBe(false); // the Forge keeps its own Effectiveness: no tier-1 step
     for (const r of rs) expect(r.work).toBeGreaterThan(forgeWork(s).work);
+    const t = clone(s), fb = t.base.buildings.Forge!;
+    Object.assign(fb.nodes, { t2: 1, t3: 1, t4: 1 }); fb.tier = 4;
+    expect(forgeRaises(t).some(r => r.label === 'A gold level' && r.pct === P.base.goldBranch.pct)).toBe(true);
     expect(forgeLines(s).join('\n')).toMatch(/What would raise the Forge's work/);
   });
 });

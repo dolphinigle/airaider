@@ -47,7 +47,8 @@ describe('D-0802, D-0797, D-0798: the Forge is its own building', () => {
     expect(n.lines.join(' ')).toContain('A Material arrived with it');
     expect(n.lines.join(' ')).toContain('Any craft works here');
     expect(n.lines.join(' ')).not.toMatch(/Smithy/);
-    expect(n.lines.join(' ')).toContain("Each merc's own relic slot: opens with the Prestige prize");
+    expect(n.lines.join(' ')).not.toMatch(/own relic slot|Equipped/); // D-1022: no equipped slot
+    expect(n.lines.join(' ')).toContain('Dormitory room slots');
     expect(n.lines.join(' ')).toContain('Keepsake Shelves');
     expect(eventLine(n)).toContain('THE FORGE IS BUILT'); // the text UI prints the block
     expect(r.events.some(e => e.t === 'info' && e.text.includes('A Material arrived'))).toBe(true); // the news line

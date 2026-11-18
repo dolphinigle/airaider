@@ -1,7 +1,7 @@
 // D-0453, D-1018: every good a production building makes has an endless, gold-only gold level there (the code's "boost"); every other
 // building but housing has one gold level for the building that ALSO holds Prestige (D-0491, D-1018); Research holds every purchase.
 // D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research outline and its views, the outline's read helpers (D-0462).
-import { describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
 import { applyBaseCommand, runHomeWork } from '../src/engine/base';
 import { activeNodes, applyEff, buildingMods } from '../src/engine/base/rules';
@@ -36,7 +36,36 @@ function made(s: GameState): Record<string, Record<string, number>> {
   return t.base.made;
 }
 
-describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +5% Effectiveness for gold only', () => {
+// Gold levels open only once a building stands at tier 4 (P.base.goldBranch.fromTier; the designer: "gold levels should only appear in
+// T4."). The tests below exercise a level's mechanics on tier-1 buildings, so the gate is lowered for this file; the first test is the gate's.
+const FROM_TIER = P.base.goldBranch.fromTier;
+describe('gold levels open only in tier 4', () => {
+  it('a building below tier 4 offers no gold level, on a good or on the building; at tier 4 both are offered, +10% a level, the first at a tier-4 purchase', () => {
+    expect(FROM_TIER).toBe(4);
+    P.base.goldBranch.fromTier = FROM_TIER; // this test alone runs at the real gate
+    expect(P.base.goldBranch.pct).toBeCloseTo(0.1); // D-1023
+    const s = base();
+    s.base.prestige.held = 1e6;
+    const gold = (x: GameState): string[] => choices(research(x)).filter(c => c.cmd.t === 'boost' || c.cmd.t === 'goldLevel').map(c => c.id);
+    expect(gold(s)).toEqual([]);
+    expect(boostView(s).filter(v => v.building === 'Work Yard').every(v => v.blocked === 'opens at T4')).toBe(true);
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'boost', building: 'Work Yard', good: 'wood' }, ev);
+    applyBaseCommand(s, { t: 'goldLevel', building: 'War Room' }, ev);
+    expect(ev.filter(e => e.t === 'error')).toHaveLength(2);
+    for (const name of ['Work Yard', 'War Room']) { const b = s.base.buildings[name]!; Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1 }); b.tier = 4; }
+    expect(gold(s).length).toBeGreaterThanOrEqual(2);
+    expect(boostCost('wood', 0).gold).toBe(P.base.goldBranch.baseGold);
+    expect(boostCost('wood', 1).gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth));
+    run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
+    run(s, { t: 'goldLevel', building: 'War Room' });
+    P.base.goldBranch.fromTier = 1;
+  });
+});
+beforeAll(() => { P.base.goldBranch.fromTier = 1; });
+afterAll(() => { P.base.goldBranch.fromTier = FROM_TIER; });
+
+describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10% Effectiveness for gold only', () => {
   it('cost gold only, compounding a level, never Prestige or goods, with no cap; no Prestige entry', () => {
     for (let k = 0; k < 40; k++) {
       const c = boostCost('wood', k);
@@ -218,6 +247,7 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
   });
   it('a Prestige building is capped at P.base.goldBranch.prestigeCap levels a named step; its next step raises the cap; others have none', () => {
     const s = base(), cap = P.base.goldBranch.prestigeCap;
+    s.base.prestige.held = 1e6; // each level holds Prestige (the tier-4 price and up)
     for (let k = 0; k < cap; k++) run(s, { t: 'goldLevel', building: 'Library' });
     const ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'goldLevel', building: 'Library' }, ev);
@@ -273,15 +303,16 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
   it('`show research <building>`: the tree by named steps (never "Tier"), each node\'s state marker, effect line, cost and id, the gold row', () => {
     const s = late(), one = show(s, ['work', 'yard']);
     expect(one).toMatch(/WORK YARD · Work Yard · Laborers cut wood here/);
-    expect(one).toMatch(/^\[\^\] Timber Sheds: \+5% output effectiveness · opens Rope Slings · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
+    expect(one).toMatch(/^\[\^\] Timber Sheds: \+10% output effectiveness · opens Rope Slings · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
+    expect(one).toMatch(/^ {4}\[\^\] ✨ Fittings: \+10% output effectiveness · .*\[ru\d+n\d+\]$/m); // the tier-1 step, in the Build row
     expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
     expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
     expect(one).toMatch(/^Gold levels, again and again$/m);
-    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: \+5% wood effectiveness a level: ([1-9][\d.]*) → [1-9][\d.]* a week · 🪙 150 \[bo\d+g1\]$/m);
+    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: \+10% wood effectiveness a level: ([1-9][\d.]*) → [1-9][\d.]* a week · 🪙 \d+ \[bo\d+g1\]$/m);
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
     expect(mess).toMatch(/^ {4}\[#\] .+ Fried Mushrooms: \+2 base Food a merc while mushrooms is in stock · ! no mushrooms yet \(Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
-    expect(mess).toMatch(/^\[#\] Stone Hall: \+5% Food effectiveness · opens 3 dishes, Fine servings · after Long Tables$/m);
+    expect(mess).toMatch(/^\[#\] Stone Hall: \+10% Food effectiveness · opens 3 dishes, Fine servings · after Long Tables$/m);
   });
 
   it('`look <id>` prints the side panel in its order: name, effect, the before and after, needs, costs, the buy; map, want and upkeep views; a bad word errs', () => {
