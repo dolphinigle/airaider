@@ -128,6 +128,8 @@ What follows from it:
 - **Toggles: one opens a tier from T2, and every running toggle is upgraded with each tier**, drawing more of its good and granting more: +25% in T2, +35% in T3, +45% in T4. The upgrade is the Needs goods' −/+ spending level, each step locked behind an upgrade (D-1023; designer, verbatim: "the upgrade for running toggle should use the same UI / system as the goods, i.e., a "+" "-" for each, and each is locked behind an upgrade.").
 - **Relics: the building's and the worker's room relic together**, 5 / 20 / 45% at Lv 11 / 16 / 21. None at Lv 6, so the relic slots open in T2 (derived, as the designer ruled: "relic slot opening in tier should be DERIVED from the effectiveness table.").
 - **Gold levels: 30% at Lv 21**, three levels at +10% over T4 (D-1023; designer, verbatim: "gold upgrades should be +10% each.").
+- **A toggle's draw is derived** (Claude, from D-0302's "pays 2× its input's value" and D-1023's steps): a toggle at x% adds x × the building's base WP (its staffed workers' W) a week, so it draws goods worth x × W ÷ 2 a week, in units = that ÷ the good's value. A step up (+10%) draws 0.05 × W more. Its input scales with the building's output (D-0302).
+- **Prestige held is derived the same way** (Claude): the Prestige a company holds at a level = its Prestige WP × a Prestige-per-WP rate (a unit choice like the 10 gold a WP); each purchase's Prestige share = that ÷ the purchases bought by that level (from purchases a week); the rungs are the Prestige held at each level.
 
 **The room relic's worth in %** (derived: a Job skill's working level +0.4 a star on a base WP of about L, so +0.4 × stars ÷ L; one matching Skill quality):
 
