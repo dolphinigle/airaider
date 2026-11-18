@@ -24,7 +24,7 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
-**The proportion between the consumption types** at each level (designer, 2026-11-18): Lv 1 is 100% Morale; wages and decay are ignored as minor. _To set._
+**The proportion between the consumption types** at each level (designer, 2026-11-18): Lv 1 is 100% Morale; wages and decay are ignored as minor. Two types: Morale/Terror (Morale for mercs, Terror for thralls, one type) and Prestige. _To set._
 
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
