@@ -38,7 +38,7 @@ export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, 
 export type { JobWho } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
-export { LIFT_NODE, PORTIONS_NAME, STEP1_NODE, TOGGLE_LIFT, SUPPLIES_NAME, hasStep1, chainDepth } from './tree';
+export { LIFT_NODE, PORTIONS_NAME, STEP1_NODE, TOGGLE_LIFT, SUPPLIES_NAME, hasStep1 } from './tree';
 export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputShare, NEED_OF } from './tree';
 export type { Cost } from './tree';
 

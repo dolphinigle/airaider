@@ -497,7 +497,7 @@ export function needNotes(s: GameState, need: string, unmet: string[] = []): str
   const out: string[] = [], g = RATION_GOOD[need];
   if (g && !serves) {
     const have = s.stock[g] ?? 0;
-    out.push(`RATION ONLY: each merc draws ${Math.round(itemDrawShare(g, 1) * 1000) / 1000} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
+    out.push(`RATION ONLY: each merc draws ${Math.round(rationDraw(g) * 1000) / 1000} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
   } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
   if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
   else if (need === 'Medicine' && medicineOut(s)) out.push('NO MEDICINE: the wounded stay wounded');

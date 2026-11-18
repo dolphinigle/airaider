@@ -140,10 +140,11 @@ export function derive(C) {
   for (const b of C.buildings) {
     if (!starts.has(b.name)) add(b.name, 'research + build', b.buildTier, 'build', true); // the research holds the Prestige, the Build takes the price
     for (const n of b.nodes) {
-      // a need's (dread's) items and servings are consumption, not purchases: their price is the goods they draw each week, so they
-      // unlock free and hold no Prestige (D-1031; the designer's count of the tree's purchases left them out). Counted apart.
-      if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', false); continue; }
-      const holds = b.name !== C.P.items.building; // the Arsenal's items hold none (D-0978)
+      // a need's (dread's) items and servings are one-time purchases like any other (the designer, 2026-11-19: "the goods should be one
+      // time purchases right?"); counted in their own column. A node holds Prestige where the engine's own cost says so (items yes,
+      // servings and the Arsenal's items no: D-0934, D-0978)
+      const holds = (n.cost0?.prestige ?? 0) > 0;
+      if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', holds); continue; }
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
       if (n.max == null) { for (let k = 0; k < T.UNLIMITED_COUNT; k++) add(b.name, `${n.label} ${k + 2}`, Math.max(k + 1, b.buildTier), 'slot', false); continue; } // an unlimited slot holds no Prestige (D-0455)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;
@@ -152,12 +153,15 @@ export function derive(C) {
   }
   add('Research', 'Relic slots', 2, 'special', true); add('Research', 'Auto tiles', 2, 'special', false);
   D.buys = buys;
-  D.count = [1, 2, 3, 4].map(t => ({ all: buys.filter(x => x.tier === t && x.kind !== 'need').length, holding: buys.filter(x => x.tier === t && x.holds).length, need: buys.filter(x => x.tier === t && x.kind === 'need').length,
+  D.count = [1, 2, 3, 4].map(t => ({ all: buys.filter(x => x.tier === t).length, holding: buys.filter(x => x.tier === t && x.holds).length, need: buys.filter(x => x.tier === t && x.kind === 'need').length,
     kinds: Object.fromEntries([...new Set(buys.map(x => x.kind))].map(k => [k, buys.filter(x => x.tier === t && x.kind === k).length])) }));
 
   // ---------------------------------------------------------- 6. time: weeks a level from the purchases a tier opens, spread evenly over its levels
-  const tierLevels = t => LEVELS.filter(L => tierOf(L) === t);
-  D.weeks = LEVELS.map(L => { const t = tierOf(L); return (D.count[t - 1].all * T.BOUGHT) / tierLevels(t).length / T.PURCHASES[t - 1]; });
+  // The soft cap (designer: "level soft cap should remain 20. 21 is achievable with grind"): a tier's purchases are spread over its
+  // levels up to SOFT_CAP; the step from SOFT_CAP to the last level takes GRIND times the soft cap's weeks; the last level has no end.
+  const tierLevels = t => LEVELS.filter(L => tierOf(L) === t && L <= T.SOFT_CAP);
+  D.pace = LEVELS.map(L => { const t = tierOf(L); return L > T.SOFT_CAP ? 0 : (D.count[t - 1].all * T.BOUGHT) / tierLevels(t).length / T.PURCHASES[t - 1]; });
+  D.weeks = D.pace.map((w, i) => (i + 1 === T.SOFT_CAP ? w * T.GRIND : w));
   D.reach = LEVELS.map((L, i) => sum(D.weeks.slice(0, i))); // the week a level is reached
   D.length = sum(D.weeks);
   const onTime = (f, t) => { // a row's column read at a week: linear between the weeks the levels are reached

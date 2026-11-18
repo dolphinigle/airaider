@@ -20,7 +20,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, toggleLevel, toggleS
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
-import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, inputShare, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -117,7 +117,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
 
 /**
  * D-0549: make what the week's tile plan says (tiles.ts planTiles, run against this stock by buildingWp): each tile's units in, its
- * recipe's inputs out (inputShare of a unit each a unit made, D-0915); the boosts are in the plan's units. `starved`: each good a tile skipped for short
+ * recipe's inputs out (inputUnits of each a unit made, data/balance.json); the boosts are in the plan's units. `starved`: each good a tile skipped for short
  * inputs, with the inputs short. On Auto, the planner's paint stays on the tiles.
  */
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {
@@ -131,8 +131,7 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
       for (const x of r.needs ?? []) flowLine(s, x, 0, b.name, `used to make ${r.good}`, `${r.good} not made: not enough ${(r.needs ?? []).join(' or ')}`);
     }
     if (r.units <= EPS) continue;
-    const used = r.units * inputShare(r.good, r.recipe); // D-0915 (E-0368): each input at the recipe's share, as the plan counted it
-    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - used; flow(s, x, 'drawn', used); flowLine(s, x, -used, b.name, `used to make ${r.good}`); }
+    for (const x of r.recipe) { const used = r.units * inputUnits(r.good, r.recipe, x); s.stock[x] = (s.stock[x] ?? 0) - used; flow(s, x, 'drawn', used); flowLine(s, x, -used, b.name, `used to make ${r.good}`); }
     s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
     flow(s, r.good, 'made', r.units);
     add(made, r.good, r.units);
@@ -389,7 +388,7 @@ export function hasAccess(s: GameState, unit: string, good: string): boolean {
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; mult: number; free?: boolean; ration?: boolean }
+interface Basket { unit: Merc; need: string; items: { tier: number; own: number; good: string | null; cover: number; eff: number }[]; mult: number; free?: boolean; ration?: boolean }
 
 /**
  * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
@@ -412,11 +411,11 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
         const ne = nodeEffs(s, nb!);
         for (const i of servedItems(s, need, free)) {
           const eff = i.node ? (ne[i.node] ?? 1) : 1;
-          if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
+          if (!i.goods.length) { items.push({ tier: i.tier, own: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
           const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
-          if (g) items.push({ tier: goodLevel(s, need, g, i.tier), good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
+          if (g) items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
         }
-      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, good: i.goods[0]!, cover: 1, eff: 1 });
+      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
       out.push({ unit: u, need, items, mult: eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
@@ -429,7 +428,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
-  for (const i of b.items) if (i.good) add(out, i.good, b.mult * itemDrawShare(i.good, i.tier));
+  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good) : itemDrawShare(b.need, i.good, i.tier, i.own))); // a ration draws P.morale.rationWp, an item its spending level's WP
   return out;
 }
 
@@ -549,8 +548,7 @@ function fedShare(b: Basket): number {
 function needScore(s: GameState, b: Basket): number {
   const name = Object.keys(NEED_OF).find(x => NEED_OF[x] === b.need)!, bld = s.base.buildings[name]!;
   if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
-  const f = isDread(b.need) ? P.morale.dreadFactor : 1;
-  const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
+  const points = b.items.reduce((a, i) => a + itemPoints(b.need, i.tier, i.own) * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
   // D-0812 point 3, D-0814, D-0816: Discipline at the share of the thralls this week's Thrall masters handle (the goods are drawn as before)
   const handled = b.need === 'Discipline' ? handledShare(s.base.masters ?? mastersAtWork(s, []), s.roster.thralls.length) : 1;
   return Math.round((points + servicePoints(s, name)) * handled * 100) / 100;

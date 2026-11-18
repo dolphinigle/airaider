@@ -20,8 +20,8 @@ import { bark } from '../quest/dialogue';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
-import { figText, itemPoints, toggleCap, toggleLevel, toggleText } from './wp';
-import { PORTIONS_NAME, isDread, itemDrawShare } from './tree';
+import { figText, toggleCap, toggleLevel, toggleText } from './wp';
+import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
 import { NEED_BUILDING } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
@@ -42,13 +42,9 @@ export const libraryOpen = (s: GameState): boolean => !!s.base.buildings.Library
 /** Buildings research has unlocked and that are not built yet (+ Build lists these, D-0317, D-0320). */
 export const buildable = (s: GameState): string[] => s.base.research.filter(n => BUILDINGS[n] && !s.base.buildings[n]);
 
-/** D-0307 / balance.md: research costs Prestige only; Morale and Prestige ramp by nodes bought there, the rest by depth + bought. */
-export function researchCost(s: GameState, id: string): number {
-  const sec = RESEARCH_NODES[id]?.section, r = P.prestige.research;
-  const bought = s.base.prestige.entries.filter(e => e.kind === 'research' && RESEARCH_NODES[e.building]?.section === sec).length;
-  if (sec === 'Morale') return r.moraleBase + r.moraleStep * bought;
-  if (sec === 'Prestige') return r.prestigeBase + r.prestigeStep * bought;
-  return r.otherBase + r.otherPerDepth * researchDepth(id) + r.otherPerBought * bought;
+/** D-0307: research costs Prestige only: one Prestige price a tier (P.prestige.purchase, balance-numbers.md "Time"), read at the building's build tier. */
+export function researchCost(_s: GameState, id: string): number {
+  return P.prestige.purchase[nodeBuildTier(id) - 1] ?? 0;
 }
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
 export function researchOpen(s: GameState): { id: string; section: string; ready: boolean; cost: number }[] {
@@ -564,8 +560,10 @@ function housingChoices(s: GameState, name: string): Choice[] {
 }
 
 /** D-0931: what a good draws and gives at a spending level, for both UIs: "0.03 fish a merc-week for 3 points". */
-export const levelText = (need: string, good: string, level: number): string =>
-  `${figText(itemDrawShare(good, level))} ${good} a ${isDread(need) ? 'thrall' : 'merc'}-week for ${itemPoints(need, level)} points`;
+export const levelText = (need: string, good: string, level: number): string => {
+  const own = needItems(need).find(i => i.goods.includes(good))?.tier ?? level;
+  return `${figText(itemDrawShare(need, good, level, own))} ${good} a ${isDread(need) ? 'thrall' : 'merc'}-week for ${figText(itemPoints(need, level, own))} points`;
+};
 
 /**
  * The Needs screen: one tab per need and dread (acc<Need>); inside a tab, a checkbox per unit per good (acc<n>, D-0300): the

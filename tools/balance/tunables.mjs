@@ -15,7 +15,10 @@ export const T = {
   TOGGLE_SHOWN: 2,
   GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
   TIER_START: [1, 7, 12, 17], TIER_PEAK: [6, 11, 16, 21], TIER_MID: [3, 9, 14, 19], // fixed: a threshold row is its tier's PEAK; prices are pinned at the middle (designer: "pick elvel 3")
-  MAX_LEVEL: 21,                                             // the T4 peak row is a level a merc reaches (the engine's roster.maxLevel moves 20 -> 21, D-1031)
+MAX_LEVEL: 21,                                             // the T4 peak row is a level a merc reaches (roster.maxLevel 20 -> 21, D-1031)
+  // designer, 2026-11-19: "level soft cap should remain 20. 21 is achievable with grind": levels to 20 come at the derived pace; the
+  // step from 20 to 21 takes GRIND times Lv 20's weeks (Claude's: 2, the simplest multiple; the tier's purchases are done by Lv 20)
+  SOFT_CAP: 20, GRIND: 2,
 
   // ---- manpower and its split (designer: 26 at Lv 16 = 3 / 12 / 5 / 6, 33 at Lv 21 = 3 / 14 / 7 / 9; the rest Claude's)
   MANPOWER: { 1: 3, 2: 5, 6: 11, 11: 18, 16: 26, 21: 33 },

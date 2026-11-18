@@ -44,10 +44,10 @@ export const BLOCKS = {
   items: D => md(['Battle item', 'Tier', 'Its budget (merc WP)', 'Pinned at Lv', '**Value (WP)**', 'Gold', 'Goods a quest, before the Arsenal\'s discount'],
     D.items.list.map(d => [d.name, `T${d.tier}`, f(T.ITEM_WP[d.tier - 1], 2), T.TIER_MID[d.tier - 1], f(d.wp, 2), Math.round(d.wp * T.WP_TO_GOLD), Object.entries(d.units).map(([g, n]) => `${n} ${g}`).join(' + ')])),
 
-  time: D => { const kinds = Object.keys(D.count[0].kinds).filter(k => k !== 'need'); return [
-    md(['Tier', 'Purchases in the tree', ...kinds.map(cap), 'Need items and servings (free, not counted)', 'Holding Prestige', `Bought (${pct(T.BOUGHT)})`, 'Purchases a week', 'Weeks in the tier', 'Weeks a level', 'ΔPrestige over the tier', '**Prestige a purchase holds**'],
+  time: D => { const kinds = Object.keys(D.count[0].kinds).filter(k => k !== 'need'), total = D.count.reduce((a, c) => a + c.all, 0); return [
+    md(['Tier', 'Purchases in the tree', ...kinds.map(cap), 'of them need items and servings', 'Holding Prestige', `Bought (${pct(T.BOUGHT)})`, 'Purchases a week', 'Weeks in the tier', 'Weeks a level', 'ΔPrestige over the tier', '**Prestige a purchase holds**'],
       D.count.map((c, i) => [`T${i + 1}`, c.all, ...kinds.map(k => c.kinds[k]), c.need, c.holding, f(c.all * T.BOUGHT), f(T.PURCHASES[i], 2), f((c.all * T.BOUGHT) / T.PURCHASES[i]), f(D.weeks[T.TIER_MID[i] - 1]), f(D.prestige.delta[i]), `${D.prestige.purchase[i]} (${f(D.prestige.purchaseRaw[i], 2)})`])),
-    `\nThe game runs about **${Math.round(D.length)} weeks** to the end of Lv ${T.MAX_LEVEL}.\n`,
+    `\n${total} purchases in all. Derived, not a target: Lv ${T.SOFT_CAP} is reached about week ${Math.round(D.reach[T.SOFT_CAP - 1])}, Lv ${T.MAX_LEVEL} (the grind, x${T.GRIND} Lv ${T.SOFT_CAP}'s weeks) about week ${Math.round(D.reach[T.MAX_LEVEL - 1])}.\n`,
     md(['Level', ...D.rows.slice(0, -1).map(r => r.L)], [['Merc XP to next', ...D.xpToNext.slice(1)], ['Skill XP to next', ...D.skillXpToNext.slice(1)]]),
   ].join('\n'); },
 

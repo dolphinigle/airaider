@@ -124,7 +124,7 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   let all = 0;
   for (const k of new Set(keys)) {
     const rc = tileRecipe(name, k) ?? [], n = keys.filter(x => x === k).length;
-    all += Math.min(rc.length ? Math.min(...rc.map(x => s.stock[x] ?? 0)) / inputShare(good, rc) : Infinity, (n * share * per) / unitWork(good, rc)); // E-0363: inputs at their share
+    all += Math.min(rc.length ? Math.min(...rc.map(x => (s.stock[x] ?? 0) / inputUnits(good, rc, x))) : Infinity, (n * share * per) / unitWork(good, rc)); // E-0363: inputs at their share
   }
   return { units: Math.max(made, all), atTarget: all > made + 0.05 };
 }
@@ -381,7 +381,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
 
 /** A tier-1 need item (comes with Build), as a node of the Build row: owned once built. */
 function itemNode(s: GameState, name: string, label: string, goods: string[], tier: number, built: boolean): RNode {
-  const need = NEED_OF[name]!, pts = (P.morale.itemPoints[tier - 1] ?? 0) * (isDread(need) ? P.morale.dreadFactor : 1);
+  const need = NEED_OF[name]!, pts = itemPoints(need, tier);
   const durable = goods.length > 0 && goods.every(g => !isConsumed(g)), unit = isDread(need) ? 'a thrall' : 'a merc';
   const cond = !goods.length ? '' : durable ? ` · ${goods[0]} lasts` : ` while ${list(goods)} ${goods.length > 1 ? 'are' : 'is'} in stock`;
   const gn = built ? goodsNote(s, goods) : { note: null, sources: [] };
