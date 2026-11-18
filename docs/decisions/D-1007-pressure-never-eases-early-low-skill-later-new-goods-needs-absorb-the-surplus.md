@@ -24,13 +24,15 @@ BT-015: the need draws are too small (a 6-merc squad eats 0.2 vegetables a week)
 
 > where i always need the extra water etc
 
+> liek building toggles or morale toggles etc.
+
 ## Decision
 
 1. **Early pressure comes from low skill:** Level 1 mercs work at low effectiveness and earn low WP, so the needs bite from the start.
 2. **Growth eases it on its own:** mercs grow more skilful, effectiveness rises, more goods are produced.
 3. **Struggling early is good, as long as progress is still made.**
 4. **The reference feel is the build before the quest changes,** where the player always needed the extra water and the like.
-5. **New goods needs absorb the surplus:** the extra output is funnelled into new goods needs (building toggles and the like), so **the pressure should ideally never ease.**
+5. **New goods needs absorb the surplus:** the extra output is funnelled into new goods needs (building toggles, Morale toggles and the like), so **the pressure should ideally never ease.**
 
 ## Consequences
 
