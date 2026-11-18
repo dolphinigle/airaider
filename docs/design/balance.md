@@ -17,6 +17,17 @@ Pass history lives in the experiment records: E-0038 (the paper walk), E-0039, E
 
 ## 1. Goals and feel
 
+**The goal** (the designer, 2026-11-18, opening the balance walkthrough), verbatim:
+
+> "Goal is for game to feel balanced: progress is made, nothing feels too cheap, and the fun in close calls or shortages."
+
+Three parts, and they pull against each other: progress wants things affordable, the other two want them tight. A pass is balanced where all three hold at once.
+- **Progress is made:** every week the player gains something, if only materials toward a bigger buy.
+- **Nothing feels too cheap:** every purchase costs something the player feels at the stage it is meant for. A buy made without a second thought is too cheap.
+- **The fun is in close calls and shortages:** running short and winning narrowly are the game, not failures, as long as progress goes on.
+
+Everything below in this section spells these out.
+
 **What a balanced game feels like.**
 - **There is no wrong way to play** (D-0921). Every option on a screen is roughly as attractive as its neighbours: a company that quests hard, one that makes its goods, one built on thralls, one that pushes Prestige first. A path may be slower. It is never dead (D-0428: captives and the Forge are semi-optional).
 - **The player is never comfortable** (the pressure principle, designer 2026-11-10, AGENTS.md). There is always something to do, to want, to fix. A pass that ends with the player idle, rich or safe has failed, whatever its lines say.
