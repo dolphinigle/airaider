@@ -211,11 +211,11 @@ describe('D-0491: no Effectiveness node; the gold branch on every building that 
 
 describe('D-0455: the slot of an unlimited Job costs no Prestige', () => {
   it('costs goods and gold only, holds no entry and never dims; a capped slot keeps its Prestige', () => {
-    const laborer = treeOf('Work Yard').find(n => n.kind === 'slot')!, scribe = treeOf('Library').find(n => n.kind === 'slot')!;
+    const laborer = treeOf('Work Yard').find(n => n.kind === 'slot')!, gladiator = treeOf('Colosseum').find(n => n.kind === 'slot')!; // D-1017: the Library has one Scribe place, so the capped slot is the Colosseum's
     expect(laborer.max).toBeNull();
     for (let k = 0; k < 6; k++) { expect(nodeCost('Work Yard', laborer, k).prestige).toBe(0); expect(nodeCost('Work Yard', laborer, k).gold).toBeGreaterThan(0); }
-    expect(scribe.max).not.toBeNull();
-    expect(nodeCost('Library', scribe, 0).prestige).toBeGreaterThan(0);
+    expect(gladiator.max).not.toBeNull();
+    expect(nodeCost('Colosseum', gladiator, 0).prestige).toBeGreaterThan(0);
     const s = base(), n = s.base.prestige.entries.length;
     run(s, { t: 'buy', building: 'Work Yard', node: laborer.id });
     run(s, { t: 'buy', building: 'Work Yard', node: laborer.id });

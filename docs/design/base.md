@@ -24,9 +24,9 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 
 | Group | Building | Job (skill, max slots) | Build gives |
 |---|---|---|---|
-| Prestige | Library | Scribe (Lore, 2) | Prestige and research open once built, even unstaffed |
-| Prestige | Colosseum | Gladiator (Melee, 3; thralls only, D-0428; Melee since D-0866, the first Job on a battle skill: any thrall may take it, one without Melee works at the unskilled floor) | |
-| Prestige | Salon | Courtier (Roguery, 2) | |
+| Prestige | Library | Scribe (Lore, 1; D-1017) | Prestige and research open once built, even unstaffed |
+| Prestige | Colosseum | Gladiator (Melee, 2, slot 2 at T2, D-1017; thralls only, D-0428; Melee since D-0866, the first Job on a battle skill: any thrall may take it, one without Melee works at the unskilled floor) | |
+| Prestige | Salon | Courtier (Roguery, 1; D-1017) | |
 | Prestige | Armory | Quartermaster (Smithing, 1) | |
 | Prestige | Museum | Curator (Lore, 1) | |
 | Prestige | Garden | Gardener (Nature, 1) | |
@@ -78,7 +78,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 ### Jobs and worker slots
 
-- **One Job per building, one skill.** The card shows the maximum: "Scribe (Lore) (max 2)" (D-0300, D-0303).
+- **One Job per building, one skill.** The card shows the maximum: "Gladiator (Melee) (max 2)" (D-0300, D-0303; the Scribe is max 1 since D-1017).
 - **The first slot comes with the building; every further slot is bought as an upgrade.** The Inn includes its first and only Recruiter slot when built at T1 (D-0349). A capped Job notes the tier a late slot opens at ("slot 2 at T3"); an unlimited Job buys slots from the start, each costlier (D-0303, D-0300).
 - **Gatherers and workshops have unlimited slots;** every other building has a set maximum, and Morale Jobs are never unlimited (D-0300).
 - **A production building with a Job does nothing unstaffed** (zero Base WP without workers). The War Room, Dormitory, Captive Quarters and Captives' Yard have no worker Job and run without one (the Yard's Warden works its captive, not the Keep, D-0857); a Prestige building with nobody working has no work and holds no Prestige (D-0666; D-0500's standing base is gone), and the Library opens Prestige and research unstaffed (D-0300, D-0303). A Morale building keeps its base value unstaffed (D-0490), and stands for `P.base.needStanding` work with nobody in it (D-0760, D-0771). The Terror dreads' buildings keep the staffed gate (D-0498).

@@ -309,7 +309,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0300](D-0300-v5-buildings-the-building-set-grouped-by-function-with-produ.md) | v5 buildings: the building set, grouped by function, with production tiers | accepted, amended by D-0324, D-0329, D-0453, D-1015 | designer | 2026-10-31 |
 | [D-0301](D-0301-v5-goods-the-inventory-kinds-only-relics-and-captives-sell-f.md) | v5 goods: the inventory kinds; only relics and captives sell for gold | accepted, amended by D-0308 | designer | 2026-11-01 |
 | [D-0302](D-0302-goods-balance-model-work-points-split-baskets-and-rules-for-.md) | "Goods balance model: work points, split baskets, and rules for building tiers" | accepted, amended by D-0639 | designer | 2026-11-01 |
-| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | accepted | designer | 2026-11-01 |
+| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | accepted, amended by D-1017 | designer | 2026-11-01 |
 | [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | accepted | designer | 2026-11-01 |
 | [D-0305](D-0305-v5-quests-a-value-budget-paid-as-gold-unknowns-and-goods-war.md) | v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties | accepted | designer | 2026-11-01 |
 | [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | accepted | designer | 2026-11-01 |
@@ -882,4 +882,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1014](D-1014-the-status-board-is-capped-and-sectioned-amendments-are-inde.md) | The status board is capped and sectioned, amendments are indexed, balance numbers have one generated home | accepted | claude | 2026-11-18 |
 | [D-1015](D-1015-meat-only-from-the-pasture-hides-only-from-the-hunter-s-lodg.md) | Meat only from the Pasture, hides only from the Hunter's Lodge, two Entertainer slots in the Common Room, and three new Entertainment toggles (hides, charms, gems) | accepted | designer | 2026-11-18 |
 | [D-1016](D-1016-a-morale-building-s-worker-place-is-a-named-upgrade-at-its-p.md) | A Morale building's worker place is a named upgrade at its place tier | accepted | designer | 2026-11-18 |
+| [D-1017](D-1017-prestige-job-places-scribe-1-courtier-1-gladiator-2-nine-in-.md) | "Prestige Job places: Scribe 1, Courtier 1, Gladiator 2, nine in all" | accepted | designer | 2026-11-18 |
 <!-- index:end -->

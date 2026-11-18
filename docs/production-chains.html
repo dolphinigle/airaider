@@ -328,11 +328,11 @@ const needCard = (name, need, j, text, extra) => { const tiers = NEEDS[need] || 
     [...(extra || []), ...[2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t]))], "", ""]; };
 const BUILDINGS = [
   ["Prestige", "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige.", [
-    ["Library", "settled", job("Scribe", "Lore", 2, "slot 2 at T3"), [], "Unlocks Prestige and the research tree once built, even unstaffed.",
+    ["Library", "settled", job("Scribe", "Lore", 1), [], "Unlocks Prestige and the research tree once built, even unstaffed.",
       [["t", "Lamplight", 2, ["oil"]], ["t", "Copying", 3, ["parchment"]], ["t", "Annals", 4, ["ink"]]], "Prestige spent", ""],
-    ["Colosseum", "settled", job("Gladiator", "Melee; thralls only", 3, "slot 2 at T2, slot 3 at T3"), [], "",
+    ["Colosseum", "settled", job("Gladiator", "Melee; thralls only", 2, "slot 2 at T2"), [], "",
       [["t", "Cutmen", 2, ["bandages"]], ["t", "Armed Bouts", 3, ["practice weapons"]], ["t", "Beast Fights", 4, ["beasts"]]], "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)", ""],
-    ["Salon", "settled", job("Courtier", "Roguery", 2, "slot 2 at T3"), [], "",
+    ["Salon", "settled", job("Courtier", "Roguery", 1), [], "",
       [["t", "Gaming Tables", 2, ["games"]], ["t", "Wine Service", 3, ["wine"]], ["t", "Perfumed Rooms", 4, ["fragrance"]]], "none yet (found in v5 play)", ""],
     ["Armory", "settled", job("Quartermaster", "Smithing", 1), [], "",
       [["t", "Oiling", 2, ["oil"]], ["t", "Scouring", 3, ["soap"]], ["t", "Refitting", 4, ["belts and clasps"]]], "average Craftsmanship of the relics the mercs have equipped (D-0427)", ""],
