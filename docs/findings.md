@@ -149,6 +149,9 @@ Rules:
 - **Concentrating the skill-slot roll on three and four slots cuts skill clutter.** (E-0059)
 - **Verify a requested starting portrait through the engine's artKey, not only traits and stars.** (E-0049, E-0059, E-0060, D-0327)
 - **Codex subscription calls can reuse the game's structured prompts through codex exec.** Proves transport, not prose quality. (E-0050, D-0336)
+- **Moving a build cost between goods and gold moves the wall, it does not remove it.** Goods walled 50-80% of blocked weeks; moving the wood into gold made gold the wall in 53-84%. (E-0039)
+- **The Market at build tier 1 is the early bridge from gold to goods.** Before it, wood walled weeks 5-13 while 472 g sat idle. (E-0042)
+- **Read a squad's fighting level as its mean strength, not its mean level.** A Lv 6 third fighter pulled the board from Lv 9 to Lv 7. (E-0039)
 
 ## Doesn't work
 
@@ -225,6 +228,8 @@ Rules:
 - **A battle item cannot carry a card while the cards' spread for one squad is wider than the pack's lift.** (E-0371)
 - **Voice direction moves only pitch extremes; age words and fast or slow speech fail.** The designer heard the slow talker as "really bad"; calm characters get a deep, warm voice at a normal pace. (E-0365)
 - **The realtime voice model refuses gleeful-violence lines.** Say chaos or danger and keep gore words out. (E-0365)
+- **Dealing a skill check nobody holds is a hidden tax.** The random fill made 5% checks a recurring 48-84 g cost; deal only skills the company has. (E-0043)
+- **Battle-skill XP at 4 a fight leaves battle skills about 5 levels behind merc levels.** (E-0039)
 
 ## Open
 
