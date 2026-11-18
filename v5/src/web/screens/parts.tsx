@@ -6,7 +6,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
+import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, goodIcon, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -101,7 +101,7 @@ function Fit({ r, wants }: { r: Relic; wants: Want[] }) {
 function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: RelicSlotRef; send: Send; done: () => void }) {
   const cmd = c.cmd as { relic: string }, r = s.roster.relics.find(x => x.id === cmd.relic);
   const pv = c.preview as { score?: number | null; gain?: number | null } | undefined, dims = dimsOf(c);
-  const m = slot.kind === 'equip' ? s.roster.mercs.find(x => x.id === slot.unit) : undefined;
+  const m = slot.kind === 'building' ? undefined : slotUnit(s, slot); // D-1022: a room's (cell's) relic works on the unit living there
   return (
     <button type="button" className="rs-pick" data-testid="relic-pick" {...tip([c.label, ...(dims.length ? [`dims next week: ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`] : [])], { named: true })} onClick={() => { done(); send(c); }}>
       <TypeIcon type={r?.type} className="rs-pic" />
@@ -109,14 +109,14 @@ function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: R
       {r && <StarRow n={r.craftsmanship} size="xs" tip={false} />}
       {pv?.score != null && <Chip size="sm" icon="🎯" n={pv.score} tip={['Fit', `${r1(pv.score)}`, r ? `holds ${slotFit(r, slotWants(s, slot)).hits} of ${slotWants(s, slot).length} wants` : null]} />}
       {pv?.gain != null && pv.gain !== 0 && <Chip size="sm" delta={pv.gain} tip={['Gain over the relic there now', `${pv.gain > 0 ? '+' : ''}${r1(pv.gain)}`]} />}
-      {slot.kind === 'equip' && r && <span className="rs-eff">{equipText(r, m)}</span>}
+      {m && r && <span className="rs-eff">{roomEffectText(r, m)}</span>}
       {dims.length > 0 && <Badge kind="lowEff" tip={['Dims next week', ...dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`)]} />}
     </button>
   );
 }
 
 /**
- * A relic socket (building, room, cell or a merc's equipped slot, D-0300, D-0427; ui-language.md "RelicSocket"): a Slot with the
+ * A relic socket (building, room or cell, D-0300, D-0427, D-1022; ui-language.md "RelicSocket"): a Slot with the
  * placed relic's Type picture and Craftsmanship stars, or the asked Type's picture faint when empty, fainter under the lock (D-0589); the wants as icons in the tip; the fit
  * as ✓ or a mini Gauge; place and swap from a Popover of the listed choices with their fit and gain chips; take out as × (the listed
  * choice). A closed slot shows nothing, or with `closed` a locked Slot with the reason in its tip.
@@ -130,13 +130,14 @@ export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: C
   const r = relicIn(s, slot), wants = slotWants(s, slot);
   const place = cs.filter(c => c.cmd.t === 'placeRelic' && sameSlot(c.cmd.slot, slot));
   const take = cs.find(c => c.cmd.t === 'unplaceRelic' && r && c.cmd.relic === r.id);
-  const m = slot.kind === 'equip' ? s.roster.mercs.find(x => x.id === slot.unit) : undefined;
+  const m = slot.kind === 'building' ? undefined : slotUnit(s, slot); // D-1022: a room's (cell's) relic works on the unit living there
   const score = r ? slotFit(r, wants).score : 0, unfit = unfitText(s, slot);
   const lines = [
     r ? `${TYPE_GLYPH[r.type] ?? '🏺'} ${r.name}` : 'Empty relic slot',
     `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ') || askText(s, slot)}`,
     wants.length ? `wants ${wants.map(w => `${qualityGlyph(w.group, w.value)} ${w.value}`).join(' ')}` : null,
-    r ? (slot.kind === 'equip' ? equipText(r, m) : `fit ${r1(score)}`) : null,
+    r ? `fit ${r1(score)}` : null,
+    r && m ? roomEffectText(r, m) : null,
     place.length ? (r ? 'Tap to swap' : 'Tap to place') : !r ? 'No loose relic fits' : null,
   ];
   const open = place.length ? (e: { currentTarget: HTMLElement }) => setAt(e.currentTarget) : undefined;
@@ -145,7 +146,7 @@ export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: C
       {r
         ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.craftsmanship} size="xs" tip={false} /></span></Slot>
         : <Slot state={place.length ? 'empty' : 'ghost'} size="sm" icon={askPic} label={lines[0]!} tip={lines} onClick={open} />}
-      {r && slot.kind !== 'equip' && <Fit r={r} wants={wants} />}
+      {r && <Fit r={r} wants={wants} />}
       {take && <button type="button" className="rs-x" aria-label={`Take ${r!.name} out`} {...tip([take.label], { named: true })} onClick={() => send(take)}>×</button>}
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={r ? 'Swap' : 'Place'} testid="relic-pop">
         <div className="rs-picks">{place.map(c => <PlaceRow key={c.id} s={s} c={c} slot={slot} send={send} done={() => setAt(null)} />)}</div>
@@ -168,7 +169,7 @@ export const ATTR_ICON: Record<string, string> = ATTR_GLYPH;
 export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack speed', CON: 'HP', INT: 'non-battle skills', CHA: 'quest gold' };
 
 export const unitOf = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
-export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : r.slot.kind === 'equip' ? slotName(s, r.slot) : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);
+export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);
 
 // ------------------------------------------------------------ Materials, relics and where a relic fits (D-0427, D-0426 item 5)
 
@@ -227,8 +228,7 @@ function WantChips({ s, f, r }: { s: GameState; f: SlotFit; r: Relic }) {
   return <div className="qchips">{ws.map((w, i) => <span key={i} className={`chip${held[i] ? ' hit' : ''}`}>{w.group}: {w.value}</span>)}</div>;
 }
 /**
- * D-0426 item 5: every open slot as seen from one relic: its asked Type, what is there now, the score (or, for an equipped slot,
- * what it does) and the gain; with `cs`, a Place / Swap button per fitting slot (the engine's listed placeRelic choice). The
+ * D-0426 item 5: every open slot as seen from one relic: its asked Type, what is there now, the score and the gain; with `cs`, a Place / Swap button per fitting slot (the engine's listed placeRelic choice). The
  * slots of the wrong Type fold away under one line. `expected`: a draft's expected relic (no buttons; forge.md "where it would fit").
  */
 export function FitList({ s, r, cs, send, expected }: { s: GameState; r: Relic; cs?: Choice[]; send?: Send; expected?: boolean }) {
@@ -242,9 +242,9 @@ export function FitList({ s, r, cs, send, expected }: { s: GameState; r: Relic; 
           <div key={i} className="fitrow">
             <div className="row spread">
               <span><b>{f.name}</b> <span className="note small">takes {f.ask.join(' or ')}</span></span>
-              <span className="mono fitscore">{f.score != null ? `${f.score}${f.cur ? ` (${f.gain! >= 0 ? '+' : ''}${f.gain})` : ''}` : 'equip'}</span>
+              <span className="mono fitscore">{`${f.score}${f.cur ? ` (${f.gain >= 0 ? '+' : ''}${f.gain})` : ''}`}</span>
             </div>
-            <span className="note small">{expected ? 'expected: ' : ''}{f.effect}{f.cur ? ` · now ${f.cur.name}${f.now != null ? `, score ${f.now}` : `: ${f.curEffect}`}` : ' · empty'}</span>
+            <span className="note small">{expected ? 'expected: ' : ''}{f.effect}{f.cur ? ` · now ${f.cur.name}, score ${f.now}` : ' · empty'}</span>
             <WantChips s={s} f={f} r={r} />
             {cs && send && <div className="row end"><ChoiceBtn c={c} send={send} kind={`small${f.cur ? '' : ' go'}`} why="Not listed now">{f.cur ? `Swap out ${f.cur.name}` : 'Place here'}</ChoiceBtn></div>}
           </div>

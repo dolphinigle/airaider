@@ -188,7 +188,7 @@ const BUILDING: Render = s => {
     for (const n of outs) {
       const l = toggleLevel(b, n, act), g = n.consumes?.find(x => (s.stock[x] ?? 0) > 0) ?? n.consumes?.[0];
       const bar = [2, 3, 4].filter(t => t >= n.tier).map(t => (t <= l ? '#' : t <= cap ? '+' : '.')).join('');
-      const ids = cs.filter(c => (c.cmd.t === 'toggle' || c.cmd.t === 'toggleLevel') && c.cmd.toggle === n.id).map(c => `${c.id}${c.cmd.t === 'toggle' ? ' switch' : c.cmd.level > l ? ' +' : ' -'}`).join(', ');
+      const ids = cs.filter(c => (c.cmd.t === 'toggle' || c.cmd.t === 'toggleLevel') && c.cmd.toggle === n.id).map(c => `${c.id}${c.cmd.t === 'toggleLevel' ? (c.cmd.level > l ? ' +' : ' -') : ' switch'}`).join(', ');
       out.push(`  Toggle ${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'} · step ${l} [${bar}] ${toggleText(n, l)}${g ? ` (${r1(toggleUnits(g, work, l))} ${g} a week now)` : ''}${ids ? ` [${ids}]` : ''}`);
     }
     const next = [3, 4].find(t => t > cap && outs.some(n => n.tier < t));

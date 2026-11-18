@@ -2,7 +2,7 @@
 // for every source). The splash column (sticky; the poses play as an idle animation, the strip on tap); the sheet: the level Badge,
 // who icons and the ⚔ Power emblem (a captive: its 💰 price); the level block (XP, Morale toward the next level with its target
 // tick and this week's ghost, Level up or the missing piece); vitals; five attribute tiles; the attack tile (class, move, mods, style);
-// one bar a skill with its ⬆ star-up; traits and injuries as an icon grid; the room (cell) and equipped relic sockets; Dismiss and
+// one bar a skill with its ⬆ star-up; traits and injuries as an icon grid; the room (cell) relic socket; Dismiss and
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
 // (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
@@ -12,7 +12,7 @@ import { ATTRS, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT
 import {
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, equipOpen, equipOpensAt, relicSlotState, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, relicSlotState, type StarUpRow,
   captiveWardNote, lockText,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
@@ -311,11 +311,7 @@ function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
 function Relics({ s, cs, send, m }: Cs & { m: Merc }) {
   return (
     <div className="mc-relics">
-      <span className="mc-rel" {...tip([m.thrall ? 'Cell relic' : 'Room relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`])}><span className="mc-gl" aria-hidden="true">{m.thrall ? '⛓️' : '🛏️'}</span><RoomSocket s={s} cs={cs} send={send} m={m} /></span>
-      {!m.thrall && <span className="mc-rel" {...tip(['Equipped relic', 'its Skill and Attribute qualities work on the merc'])}><span className="mc-gl" aria-hidden="true">🎒</span>{equipOpen(s)
-        ? <RelicSocket s={s} cs={cs} send={send} slot={{ kind: 'equip', unit: m.id }} closed />
-        : <span className="rsock" data-testid="equip-locked"><Slot state="locked" size="sm" label="Own relic slot" tip={['Own relic slot', `Opens with the Prestige prize at ${equipOpensAt()} Prestige held`]}><TypeIcon type={m.equipAsk[0]} className="k-slot-pic" /></Slot>
-          <span className="note">🔒 Opens with the Prestige prize at ◆{equipOpensAt()}</span></span>}</span>}
+      <span className="mc-rel" {...tip([m.thrall ? 'Cell relic' : 'Room relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`, `its Skill and Attribute qualities work on ${m.name}`])}><span className="mc-gl" aria-hidden="true">{m.thrall ? '⛓️' : '🛏️'}</span><RoomSocket s={s} cs={cs} send={send} m={m} /></span>
     </div>
   );
 }

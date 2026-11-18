@@ -5530,7 +5530,7 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder: the tier-1 Medium quests upgrade turns one easy card into a medium (two easy, one medium), the tier-2 step makes it one easy and two medium, the tier-3 Hard quests upgrade turns a medium into the weekly hard quest (easy, medium, hard), the Squads of three upgrade opens quests for three (never the easy one), the tier-4 Nightmare quests upgrade a standing nightmare quest. No consumption."
+    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder: the tier-1 Medium quests upgrade turns one easy card into a medium (two easy, one medium), the tier-2 step makes it one easy and two medium, the tier-3 Hard quests upgrade turns a medium into the weekly hard quest (easy, medium, hard), the Squads of three upgrade opens quests for three (never the easy one), the tier-4 Nightmare quests upgrade a standing nightmare quest. Its toggles draw quest supplies, on its squad's base work."
    },
    "upgrades": [
     {
@@ -5557,10 +5557,34 @@
      "kind": "special",
      "name": "Nightmare quests",
      "tier": 4
+    },
+    {
+     "kind": "toggle",
+     "name": "Climbing gear",
+     "tier": 2,
+     "consumes": [
+      "rope"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Blade poison",
+     "tier": 3,
+     "consumes": [
+      "poison"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Field medicine",
+     "tier": 4,
+     "consumes": [
+      "medicines"
+     ]
     }
    ],
    "prestigeBonus": "",
-   "note": "Scouting by region is after v5."
+   "note": "Scouting by region is after v5. Its toggles are quest supplies."
   },
   {
    "category": "Quest and other",
@@ -5873,7 +5897,32 @@
     "goods": [],
     "text": "A board of offers a week: Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP), Relic buyer and Captive buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds. The Broker's work points raise what the offers pay (research it in the Library tree; every upgrade holds Prestige)."
    },
-   "upgrades": [],
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Hospitality",
+     "tier": 2,
+     "consumes": [
+      "juice"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Client wine",
+     "tier": 3,
+     "consumes": [
+      "wine"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Gifts of jewelry",
+     "tier": 4,
+     "consumes": [
+      "jewelry"
+     ]
+    }
+   ],
    "prestigeBonus": "",
    "note": "Offers are dealt at the start of a week, with or without a Broker; the Broker raises the pay."
   },

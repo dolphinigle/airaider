@@ -23,8 +23,9 @@ import { GoodIcon } from '../GoodIcon';
 import { RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
+import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
 import { SkillIcon } from '../SkillIcon';
-import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS } from '../../engine/index';
+import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork } from '../../engine/index';
 import './inventory.css';
 
 type Send = ScreenProps['send'];
@@ -108,14 +109,31 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
   );
 }
 
-/** The building's toggles as icon switches (the tree's toggle nodes; a good it uses is its icon). */
-function Toggles({ name, cs, send }: { name: string; cs: Choice[]; send: Send }) {
-  const ts = cs.filter(c => c.cmd.t === 'toggle');
-  if (!ts.length) return null;
+/** The building's toggles as icon switches (the tree's toggle nodes; a good it uses is its icon). D-1023, D-1024: an output toggle has
+ *  its step bar beside it, the Needs screen's − and + (needs.css .nd-level): each step shows the Effectiveness it adds (twice its net)
+ *  and draws goods worth its net of the base work; a step past the cap is locked behind the building's supplies upgrade. */
+function Toggles({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
+  const ts = cs.filter(c => c.cmd.t === 'toggle'), b = s.base.buildings[name];
+  if (!ts.length || !b) return null;
+  const act = activeNodes(s, b), cap = toggleCap(act), work = toggleWork(s, name);
   return <span className="bs-toggles">{ts.map(c => {
     const cmd = c.cmd as { toggle: string; on: boolean }, n = treeOf(name).find(x => x.id === cmd.toggle);
     const icon = n?.consumes?.length ? <GoodIcon good={n.consumes[0]!} /> : '⚙️';
-    return <Toggle key={c.id} on={!cmd.on} icon={icon} c={c} send={send} tip={[n?.label ?? cmd.toggle, n?.consumes?.length ? `uses ${n.consumes.join(' or ')}` : null, c.label]} />;
+    const sw = <Toggle key={c.id} on={!cmd.on} icon={icon} c={c} send={send} tip={[n?.label ?? cmd.toggle, n?.consumes?.length ? `uses ${n.consumes.join(' or ')}` : null, c.label]} />;
+    if (!n || n.item) return sw;
+    const l = toggleLevel(b, n, act), g = n.consumes?.[0];
+    const up = findChoice(cs, 'toggleLevel', x => x.toggle === n.id && (x.level as number) > l), down = findChoice(cs, 'toggleLevel', x => x.toggle === n.id && (x.level as number) < l);
+    const why = !up && l < 4 ? `buy ${SUPPLIES_NAME(l + 1)} on Research to raise it` : null;
+    return (
+      <span key={c.id} className="bs-tstep" data-testid={`tstep-${n.label}`} {...tip([n.label, toggleText(n, l), g ? `${num(toggleUnits(g, work, l))} ${g} a week now` : null, up ? `+ ${toggleText(n, l + 1)}` : why, down ? `− ${toggleText(n, l - 1)}` : null])}>
+        {sw}
+        <span className="nd-level">
+          {n.tier < 4 && <button type="button" className="nd-lv-btn" disabled={!down} aria-label={`lower ${n.label}`} onClick={down ? () => send(down) : undefined}>−</button>}
+          {[2, 3, 4].filter(t => t >= n.tier).map(t => <span key={t} className={`nd-lv-step bs-tpct${t <= l ? ' on' : t <= cap ? ' open' : ' locked'}`}>+{Math.round(toggleShown(t) * 100)}%</span>)}
+          {n.tier < 4 && <button type="button" className="nd-lv-btn" disabled={!up} aria-label={`raise ${n.label}`} onClick={up ? () => send(up) : undefined}>+</button>}
+        </span>
+      </span>
+    );
   })}</span>;
 }
 
@@ -378,7 +396,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
         <Panel className="bs-headline">
           {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
-          {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles name={name} cs={cs} send={send} />{relic}</div>}
+          {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles s={s} name={name} cs={cs} send={send} />{relic}</div>}
         </Panel>
       </div>
       {name === P.items.building && <ArsenalItems s={s} />}

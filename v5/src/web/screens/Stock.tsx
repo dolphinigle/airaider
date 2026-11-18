@@ -5,12 +5,12 @@
 // icon chips, trait chips with their effect in the tip, a footer of where it sits); a loose relic glows and shows its best fitting
 // slots (slotFits) as thumbnails with fit, gain and the projected Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). Materials: the same
 // cards (the level found at in the tip) and ⚒ Forge when that choice is listed. The left bar's Goods rows open it lit on a good
-// (`focusStock`, D-0484). Numbers are the engine's: goodsBreakdown, previewWeek, slotFits, slotFit, equipText, projectDims.
+// (`focusStock`, D-0484). Numbers are the engine's: goodsBreakdown, previewWeek, slotFits, slotFit, roomEffectText, projectDims.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { TYPE_GLYPH, equipText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotUnit, slotWants, traitText, type GoodsCard, type SlotFit } from '../../engine/index';
+import { TYPE_GLYPH, roomEffectText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotUnit, slotWants, traitText, type GoodsCard, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -95,7 +95,7 @@ function Goods({ s, focus }: { s: GameState; focus: string | null }) {
 /** Who or what holds a slot: the building's picture, the merc's face, a room's or cell's occupant (else its bed or chain). */
 function SlotThumb({ s, slot }: { s: GameState; slot: RelicSlotRef }) {
   if (slot.kind === 'building') return <BuildingThumb s={s} name={slot.building} />;
-  const id = slot.kind === 'equip' ? slot.unit : s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
+  const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
   const m = id ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id) : undefined;
   return m ? <PortraitCard m={m} size="xs" level={false} name={false} tip={[]} />
     : <span className="st-thumb sm st-thic" aria-hidden="true">{slot.kind === 'room' ? '🛏' : '⛓'}</span>;
@@ -168,8 +168,8 @@ function Fits({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; send: 
 function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; send: Send }) {
   const wants = r.slot ? slotWants(s, r.slot) : [], held = r.slot ? slotFit(r, wants).held : [];
   const hit = (i: number): boolean => wants.some((w, k) => held[k] && w.group === r.qualities[i]!.group && w.value === r.qualities[i]!.value);
-  const m = r.slot?.kind === 'equip' ? s.roster.mercs.find(x => x.id === (r.slot as { unit: string }).unit) : undefined;
-  const where = r.slot ? [slotName(s, r.slot), r.slot.kind === 'equip' ? equipText(r, m) : `fit ${num(slotFit(r, wants).score)}`] : [];
+  // D-1022: in a room or cell its Skill and Attribute qualities work on the unit living there
+  const where = r.slot ? [slotName(s, r.slot), `fit ${num(slotFit(r, wants).score)}`, r.slot.kind !== 'building' && slotUnit(s, r.slot) ? roomEffectText(r, slotUnit(s, r.slot)) : null] : [];
   return (
     <article className={`st-card${r.slot ? '' : ' loose'}`} data-testid="relic-card">
       <div className="st-top">
@@ -186,7 +186,7 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
       <footer className="st-foot">
         {r.slot
           ? <span className="st-where" data-testid="relic-where" {...tip(where)}><span className="st-pin" aria-hidden="true">📌</span><SlotThumb s={s} slot={r.slot} />
-            {r.slot.kind !== 'equip' && <Chip size="sm" icon="🎯" n={slotFit(r, wants).score} />}</span>
+            <Chip size="sm" icon="🎯" n={slotFit(r, wants).score} /></span>
           : <Fits s={s} r={r} cs={cs} send={send} />}
       </footer>
     </article>

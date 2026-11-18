@@ -39,7 +39,7 @@ export const SAMPLE = {
 /** A made-up unit for the portrait looks: a name, a race and gender and one skill (the face art's key), a level. Never a real save. */
 const unit = (id: string, name: string, race: string, gender: string, skill: string, star: number, level: number, thrall = false): Merc => ({
   id, name, thrall, level, xp: 0, hp: 30, attrs: {}, skills: { [skill]: { star, level, xp: 0 } }, battle: [],
-  traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }], injuries: [], morale: 20, needs: {}, moraleLevel: level, wants: [], roomAsk: [], equipAsk: [],
+  traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }], injuries: [], morale: 20, needs: {}, moraleLevel: level, wants: [], roomAsk: [],
   backstory: '', joined: 1, ticket: null, dropLevel: 1,
 }) as unknown as Merc;
 
