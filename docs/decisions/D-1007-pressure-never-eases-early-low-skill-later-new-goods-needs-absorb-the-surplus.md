@@ -38,11 +38,13 @@ Claude offered the measures (stock cover in weeks kept short, shortfalls, forced
 
 > the "stock stay short" to clarify is "stock short WHEN nobody is producing".
 
+> progress metric isnt necessarily prestige, can be new upgrades bought, etc. do take care to distinguish the ones meant for late game (eg repeatable gold purchases) and ones for mid games (eg upgrading to next tier buldignf for slight efficiency boost)
+
 ## Decision
 
 1. **Early pressure comes from low skill:** Level 1 mercs work at low effectiveness and earn low WP, so the needs bite from the start.
 2. **Growth eases it on its own:** mercs grow more skilful, effectiveness rises, more goods are produced.
-3. **Struggling early is good, as long as progress is still made.**
+3. **Struggling early is good, as long as progress is still made.** Progress is not only Prestige: new upgrades bought and the like count. Each purchase is judged against the stage it is meant for: late-game ones (e.g. repeatable gold purchases) and mid-game ones (e.g. a building's next tier for a slight efficiency boost) are kept apart.
 4. **The reference feel is the earlier, bigger need draws,** where the player always needed the extra water and the like: the designer recalls about 1.0 food a week for 5 mercs, against today's 0.2 for 6. **That number is a reference, not the target: the target is scarcity.**
 6. **The balancer compensates elsewhere** so the economy can carry the bigger draws, for example the WP each additional skill gives (now 0.3), adjusted if needed.
 5. **New goods needs absorb the surplus:** the extra output is funnelled into new goods needs (building toggles, Morale toggles and the like), so **the pressure should ideally never ease.**
