@@ -148,6 +148,7 @@ The bench's auto-player (`HABITS` in `v5/src/cli/policy.ts`) stands for a player
         - **A kind's budget** = the type's consumption WP ÷ (completeness × the number of kinds). Morale: 10 WP at 50% over 7 kinds = 10 ÷ 3.5 ≈ 3 WP a kind.
         - **Inside a kind, the budget is split between what the tier offers there:** its consumables and its workers.
         - **A worker that alone makes more than its kind's budget is a balancing failure:** raise the budget, remove the worker, or remove the consumables.
+      - **Prestige is per company, not per merc.** The designer, verbatim (after Claude's worked Prestige-toggle example, which took the Prestige share per merc and multiplied by 20 mercs): "now i think there is a KEY gap here for prestige. Prestige is NOT consumption per week per merc. its PER company." So Morale is a per-merc consumption (every merc draws its needs), while Prestige is one company-wide consumption (the Prestige buildings' staff and toggles serve the whole company), and it is not scaled by the headcount.
 
    4. **The balancer sets the targets itself.** The designer, verbatim:
       > "no proposing target to me isnt the way to balance. instead, its what you should do. Ok here are key things that we want to setup as initial targets. Things like market price, supply request gold, quest gold, are LATER, they should be derived by how valuable gold is. same with wages. you are still missing the concept."
