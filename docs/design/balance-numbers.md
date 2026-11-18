@@ -16,13 +16,13 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | Level | Tier | Base WP (derived) | Target Effectiveness (tunable) | Merc WP a week (derived) | Progression a merc, the gap to the level below (derived) | Expected manpower (tunable) | Company WP = consumption (derived) | Morale share (tunable) | Morale WP | Prestige WP | Prestige in workers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | T1 | 1 (fixed) | 0% (fixed) | 1.0 | 0 | 3 (the starters) | 3 | 100% (fixed) | 3 | 0 | 0 |
-| 2 | T1 | 2 | 0% | 2.0 | 1.0 | 5 | 10 | 80% | 8 | 2 | 1 |
+| 2 | T1 | 2 | 0% | 2.0 | 1.0 | 4 | 8 | 75% | 6 | 2 | 1 |
 | 6 | T2 | 6 | 20% | 7.2 | 1.45 | 10 | 72 | 80% | 57.6 | 14.4 | 2 |
-| 11 | T3 | 11 | 50% | 16.5 | 2.1 | 15 | 247.5 | 70% | 173.3 | 74.3 | 4.5 |
-| 16 | T4 | 16 | 75% | 28.0 | 2.5 | 20 | 560 | 65% | 364 | 196 | 7 |
+| 11 | T3 | 11 | 50% | 16.5 | 2.1 | 16 | 264 | 70% | 184.8 | 79.2 | 4.8 |
+| 16 | T4 | 16 | 75% | 28.0 | 2.5 | 23 | 644 | 65% | 418.6 | 225.4 | 8 |
 | 21 | Endgame | 21 | 100% | 42.0 | 3.0 | 30 (designer) | 1260 | 60% | 756 | 504 | 12 |
 
-The first set (Claude, 2026-11-18, in the walkthrough): increment 1.0 WP a level; Effectiveness rising evenly between rows; Lv 21's manpower 30 is the designer's. Prestige and the need buildings' staff are company totals; the need goods inside Morale are per merc.
+The first set (Claude, 2026-11-18, in the walkthrough): increment 1.0 WP a level; Effectiveness rising evenly between rows; Lv 21's manpower 30 is the designer's, and the manpower climbs at an even pace to it (designer: "the manpower should be smoother"), about 1.35 a level, rounded. Prestige and the need buildings' staff are company totals; the need goods inside Morale are per merc.
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
