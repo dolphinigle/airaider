@@ -2161,7 +2161,8 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Captive Quarters') v = freeRooms(s) <= 0 && s.roster.mercs.length >= 6 ? 75 : Object.entries(NEED_OF).some(([b, n]) => !['Keep', 'Discipline'].includes(n) && (s.base.buildings[b]?.tier ?? 0) >= 2) ? 50 : 0;
   // E-0376: a basic need's good out with gold idle: the stall sells it (seeds 3 and 7 sat on 100-400 gold with the linen, water or
   // vegetables out and the Clothing penalty on every merc for weeks, the Market never researched)
-  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) ? HABITS.marketOutWant : 45) : 20;
+  // ... or a halt is forecast (the stall sells food all winter: seed 10 had no Market, 150 gold and a merc leaving over Food in week 11)
+  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) || winterKeep(s) > 0 ? HABITS.marketOutWant : 45) : 20;
   // E-0355 (D-0808: Materials drop only once it stands): the Forge once two Prestige buildings stand (+ forgeWant): at the default 10 and
   // the no-hands cut it was researched on 1 of 6 seeds by week 120
   else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;

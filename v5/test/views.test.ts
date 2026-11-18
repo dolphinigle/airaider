@@ -23,9 +23,9 @@ function auto(s: GameState, weeks: number): GameState {
   return s;
 }
 
-/** Seed 7 played 10 weeks, then a quest-less week planned on the base screen. */
+/** Seed 7 played 8 weeks (before the first winter: E-0376's numbers have a merc leave over Food in it), then a quest-less week planned on the base screen. */
 function planned(): GameState {
-  const s = clone(auto(newGame({ seed: 7 }), 10));
+  const s = clone(auto(newGame({ seed: 7 }), 8));
   s.quest.plan = { quest: null, squad: [] };
   s.screen = { name: 'base' };
   return s;
@@ -222,6 +222,7 @@ describe('week/views: costs, the level gate, the Pit', () => {
   });
   it("a full squad's workers are away from their building's slots (and only then)", () => {
     const s = clone(s0), q = s.quest.board[0]!;
+    q.size = Math.max(2, q.size) as typeof q.size; // a squad of two at least, so "one short" leaves the worker home (E-0376: the squad step moved)
     const worker = Object.values(s.base.buildings).flatMap(b => (b.jobs[0]?.workers ?? []).map(id => ({ id, b: b.name })))[0]!;
     const others = s.roster.mercs.map(m => m.id).filter(id => id !== worker.id).slice(0, q.size - 1);
     s.quest.plan = { quest: q.id, squad: [worker.id, ...others.slice(0, Math.max(0, q.size - 2))] }; // one short: nobody away

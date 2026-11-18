@@ -8,6 +8,7 @@ import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
 import { buildTier, goodValue, nodeCost, nodeDef, treeOf } from '../src/engine/base/tree';
 import { makeBuilding } from '../src/engine/base';
+import balanceJson from '../src/engine/data/balance.json';
 import { runFight } from '../src/engine/fight/sim';
 import { fightLine, questMaxHp, softens } from '../src/engine/fight';
 import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
@@ -47,7 +48,8 @@ describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () 
     expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Workshop', recipes: [['pottery', 'coal']] }] });
     expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['flowers', 'spirits'], ['mushrooms', 'spirits']] }] });
     expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['parchment', 'potion']] }] });
-    for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g)).toBeGreaterThan(1); // more than a gathered unit: its inputs and work (data/balance.json)
+    // more than a gathered unit at its standard unit (value a unit / unit size): its inputs and work (data/balance.json; E-0376 shrank the units)
+    for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g) / (balanceJson.goods as Record<string, { size: number }>)[g]!.size).toBeGreaterThan(1);
   });
   it('the Laboratory comes at tier 3 and starts with magic scrolls; the essences and strong fertilizer stay tier-4 recipes; its toggles Reagents, Spellbooks, Focus Crystals', () => {
     const lab = BUILDINGS.Laboratory!;
