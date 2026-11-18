@@ -20,7 +20,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
-       cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything
+       cli show research [<building>|look <id>|want <goal>|map|upkeep]   Research: Ready now and the lanes, a building's tree, one node, I want more, the map, the Prestige upkeep
        cli do <id or number...>              apply choices in a row, then show (End week asks first: 'do end' shows the week's summary, 'do end yes' ends it)
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json] [--quick|--full] [--jobs N] [--baseline <commit>]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011); --quick seeds 1-2 x 60 wk and seed 1 x 120 (the prototype default; --seeds/--from/--weeks ignored), --full 8 x 120 (on request); --jobs seeds in parallel (default min(3, cores-1)); --baseline the same bench of another commit, cached (bench.ts header)
@@ -117,7 +117,7 @@ async function main(): Promise<void> {
     case 'show': {
       s = load(path);
       const name = rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
-      // D-0462 item 8: `show research <group|building|boosts …|all>`: a render filter for the text view, not engine state
+      // D-0462 item 8: `show research <building|look|want|map|upkeep>`: a render filter for the text view, not engine state
       const view = name === 'research' && rest.length > 1 ? rest.slice(1) : undefined;
       if (name && name !== s.screen.name) {
         const t = await openByName(s, name, (x, c) => play(x, c, false));

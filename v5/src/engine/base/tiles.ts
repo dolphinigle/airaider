@@ -77,19 +77,10 @@ export function tileTotals(s: GameState): { tiles: number; gold: number } {
 /** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302) for the tile's recipe (D-0894;
  *  absent: the good's first recipe); `eff` the building's (with the week's scale), `boost` the good's own boost Effectiveness on the same scale (D-0549). */
 export const tileYield = (good: string, eff: number, boost = 0, recipe?: string[]): number => (eff + boost) / unitWork(good, recipe);
-/**
- * D-0549: each good's boost Effectiveness at a building: pct × its copies, each copy at its Prestige entry's efficiency (held like every
- * Prestige cost, D-0292: a shortfall dims the newest boost first; a disabled copy adds nothing). Added to the building's Effectiveness
- * for that good's tiles only.
- */
-export function boostMods(s: GameState, b: BuildingState): Record<string, number> {
-  const out: Record<string, number> = {};
-  for (const e of s.base.prestige.entries) {
-    if (e.kind !== 'boost' || e.building !== b.name || e.disabled || !e.node) continue;
-    const g = e.node.slice('boost:'.length).split('#')[0]!;
-    out[g] = (out[g] ?? 0) + P.base.boost.pct * e.eff;
-  }
-  return out;
+/** D-0549, D-1018: each good's gold-level Effectiveness at a building: pct × its levels (gold only, so never dimmed). Added to the
+ *  building's Effectiveness for that good's tiles only. */
+export function boostMods(_s: GameState, b: BuildingState): Record<string, number> {
+  return Object.fromEntries(Object.entries(b.boosts ?? {}).map(([g, n]) => [g, P.base.boost.pct * n]));
 }
 
 /** D-0549: the Auto tiles research is offered once any production building stands at tier 2 (and is not bought yet). */

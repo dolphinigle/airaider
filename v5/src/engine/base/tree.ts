@@ -261,13 +261,13 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   }
 }
 
-// ------------------------------------------------------------ output boosts (D-0453; base.md "Output boosts")
+// ------------------------------------------------------------ production gold levels (the code's "boosts"; D-0453, D-1018; base.md "Gold levels")
 
 const BOOST_GOODS = new Map<string, string[]>();
 /**
  * D-0453: every good a production building can make (its starting goods, then its yields in tree order), each with its own endless
- * output boost there. Data only, built once (callers treat it as read-only); a boost is offered only while the good is unlocked
- * (week.ts unlockedGoods). The place in this list is the boost's choice id number (bo<building>g<n>).
+ * gold level there (D-1018). Data only, built once (callers treat it as read-only); a level is offered only while the good is unlocked
+ * (week.ts unlockedGoods). The place in this list is the level's choice id number (bo<building>g<n>).
  */
 export function boostGoods(name: string): string[] {
   let g = BOOST_GOODS.get(name);
@@ -277,24 +277,25 @@ export function boostGoods(name: string): string[] {
   }
   return g;
 }
-/** D-0549: a good's boost Effectiveness at a building after `copies` copies at full efficiency: pct a copy (tiles.ts boostMods dims them). */
+/** D-0549, D-1018: a good's gold-level Effectiveness at a building after `copies` levels: pct a level (never dimmed: gold only). */
 export const boostPct = (copies: number): number => P.base.boost.pct * Math.max(0, copies);
-/** D-0549: the next copy's cost: Prestige (held) and gold, both compounding a copy; never goods; no cap. */
+/** D-0549, D-1018: the next gold level's cost on a production good: gold only, compounding a level; never Prestige or goods; no cap. */
 export function boostCost(good: string, copies: number): Cost {
   const bc = P.base.boost;
-  return { prestige: Math.round(bc.prestige * Math.pow(bc.prestigeGrowth, copies)), gold: Math.round(bc.gold * Math.pow(bc.goldGrowth, copies)), wp: 0, materials: [], seed: null, tier: GOODS[good]?.tier ?? 1 };
+  return { prestige: 0, gold: Math.round(bc.gold * Math.pow(bc.goldGrowth, copies)), wp: 0, materials: [], seed: null, tier: GOODS[good]?.tier ?? 1 };
 }
 
-// ------------------------------------------------------------ the gold branch elsewhere (D-0491)
+// ------------------------------------------------------------ the Prestige levels elsewhere (D-0491, D-1018)
 
-/** D-0491: a building with gold levels: neither production (its per-good boosts are its gold branch) nor housing (no effectiveness). */
+/** D-0491, D-1018: a building with Prestige levels: neither production (its per-good gold levels are its branch) nor housing (no effectiveness). */
 export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name) && name !== P.inventory.building && name !== P.items.building; // D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
-/** D-0491: the next gold level's cost: gold only (never Prestige or goods), P.base.goldBranch's first price, each next ×growth. */
+/** D-0491, D-1018: the next Prestige level's cost: gold (P.base.goldBranch's first price, each next ×growth) and Prestige held (its
+ *  first, each next +prestigeStep: linear); never goods. */
 export function goldLevelCost(levels: number): Cost {
   const g = P.base.goldBranch;
-  return { prestige: 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], seed: null, tier: 1 };
+  return { prestige: g.prestige + g.prestigeStep * Math.max(0, levels), gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], seed: null, tier: 1 };
 }
-/** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
+/** The cap on a building's Prestige levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
  *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */
 export const goldLevelCap = (name: string, tier: number): number | null => (isPrestigeBuilding(name) ? P.base.goldBranch.prestigeCap * Math.max(1, tier) : null);
 

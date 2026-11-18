@@ -184,12 +184,12 @@ export const HABITS = {
   rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
   minHpToGo: 0.5,         // D-0451: a merc with a carried wound below this share of its max HP stays home (unless on a risky pick)
-  // D-0453: the endless gold-only output boosts are the gold sink: bought from gold the goal does not need, the fastest payback first
+  // D-0453, D-1018: a production good's endless gold levels (the code's boosts) are the gold sink: bought from gold the goal does not need, the fastest payback first
   boostPaybackWeeks: 30,  // buys a boost only while it pays back (at last week's production) within this many weeks (E-0355: 80 bought none either in 240 weeks: late output of 6-8 WP a building pays a 400 g copy back in 100+ weeks)
   boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
   vaultPaybackWeeks: 60,  // E-0357 (D-0850: decay 2% gold, 0.5% goods, 3% perishable): a Guild Vaults level is wanted (vaultWant) while what it saves a week (a tenth of the base decay of the gold held and the stock, at the peg) pays its gold and goods back within this many weeks (a level is permanent and the game runs ~240 weeks; at 40 none paid back by week 120: 600 gold + 18 WP against ~15 gold a week saved at 7,000 gold held)
   vaultWant: 70,
-  goldLevels: true,       // E-0355 (D-0491): gold levels on staffed Prestige and need buildings from gold the goal does not need (goldLevelAct; never bought before)
+  goldLevels: true,       // E-0355 (D-0491, D-1018): Prestige levels on staffed Prestige and need buildings from gold the goal does not need and Prestige to spare (goldLevelAct)
   tileUnused: 0.5,        // D-0549: buys a tile where this much of the week's work goes unused (and one more tile would take work)
   // D-0474 (D-0308, D-0468): Skill Star-up, the units' sink: a used skill (its Job's, a fighter's battle skill) the star holds back
   starUpCapGap: 2,        // raises a used skill's star once its BASE level is within this many levels of its star cap
@@ -2565,7 +2565,7 @@ function buyAct(s: GameState): Act | null {
  * step first, the Job's skill on a tie. The gold kept: the gold reserve, the ration base's, a pinch's next source's and
  * HABITS.starUpKeepWeeks of wages, and the top goal's: always for a skill short of its cap (spare gold only), only while the player
  * saves for that goal (short of gold) for a skill at its cap (the star stops it now: bought like a goal). Goods: the top goal's own
- * materials stay (its WP on top of the step's), and a pinch's next source keeps its goods. Before the boosts: they pay back gold,
+ * materials stay (its WP on top of the step's), and a pinch's next source keeps its goods. Before the gold levels: they pay back gold,
  * this grows the units (D-0468).
  */
 function starUpAct(s: GameState): Act | null {
@@ -2585,31 +2585,30 @@ function starUpAct(s: GameState): Act | null {
   return best ? listed(s, { screen: 'merc', id: best.m.id }, { t: 'starUp', unit: best.m.id, skill: best.r.skill }) : null;
 }
 
-// ------------------------------------------------------------ the gold sink: output boosts (D-0453)
+// ------------------------------------------------------------ the gold sinks: production gold levels (D-0453, D-1018) and Prestige levels (D-0491)
 
 /**
- * D-0453: with gold the goal does not need (past the top goal's gold, the gold reserve, the ration base's gold and
- * HABITS.boostKeepWeeks of wages), buys the output boost that pays back fastest at last week's production, within
- * HABITS.boostPaybackWeeks. After every other buy (the Market's included), so it only sinks what is left.
+ * D-0453, D-1018: with gold the goal does not need (past the top goal's gold, the gold reserve, the ration base's gold and
+ * HABITS.boostKeepWeeks of wages), buys the production gold level (gold only) that pays back fastest at last week's production,
+ * within HABITS.boostPaybackWeeks. After every other buy (the Market's included), so it only sinks what is left.
  */
 function boostAct(s: GameState): Act | null {
   const at: Target = { screen: 'research' }, cs = peek(s, at).filter(c => c.cmd.t === 'boost');
   if (!cs.length) return null;
   const top = candidates(s)[0];
   const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.boostKeepWeeks * weeklyWages(s);
-  // D-0549: a boost holds Prestige too: only Prestige to spare (past the top goal's and the margin a player keeps free, so it never dims the base)
-  const spare = prestigeFree(s) - (top?.prestige ?? 0) - HABITS.prestigeMargin * s.base.prestige.held;
-  const best = cs.map(c => ({ c, gold: Number(c.preview?.gold ?? 0), pr: Number(c.preview?.prestige ?? 0), pb: c.preview?.payback as number | null | undefined }))
-    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep && x.pr <= spare)
+  const best = cs.map(c => ({ c, gold: Number(c.preview?.gold ?? 0), pb: c.preview?.payback as number | null | undefined }))
+    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep)
     .sort((a, b) => a.pb! - b.pb! || a.gold - b.gold)[0];
   return best ? { at, cmd: best.c.cmd } : null;
 }
 
 /**
- * E-0355 (D-0491): gold levels (+5% a building's output a level, gold only, 120 g then x1.25; a Prestige building's capped at 5 a named
- * step) were never bought in 240 weeks while gold idled on half the late seed-weeks. With gold the goal does not need (as boostAct keeps),
- * a player buys the cheapest level on a staffed Prestige building (31 x its work is Prestige held: rungs, so manpower) or a staffed need
- * building (its service is Morale), after the boosts.
+ * E-0355 (D-0491): gold levels (+5% a building's output a level; a Prestige building's capped at 5 a named step) were never bought in
+ * 240 weeks while gold idled on half the late seed-weeks. With gold the goal does not need (as boostAct keeps), a player buys the
+ * cheapest level on a staffed Prestige building (31 x its work is Prestige held: rungs, so manpower) or a staffed need building (its
+ * service is Morale), after the production gold levels. D-1018: a level holds Prestige too, so only with Prestige to spare (past the top
+ * goal's and the margin a player keeps free, as every Prestige-held buy: it never dims the base).
  */
 function goldLevelAct(s: GameState): Act | null {
   const at: Target = { screen: 'research' }, cs = peek(s, at).filter(c => c.cmd.t === 'goldLevel');
@@ -2618,8 +2617,9 @@ function goldLevelAct(s: GameState): Act | null {
   // idle gold only (past pileWeeks of wages, as the Market's spare-gold stock buys): bought from any gold past the goal's, levels took
   // 90-140 gold a week in weeks 1-60 from the Market's goods and rungs did not rise (E-0355 round 1)
   const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.pileWeeks * weeklyWages(s);
-  const best = cs.map(c => ({ c, b: c.cmd.t === 'goldLevel' ? c.cmd.building : '', gold: Number(c.preview?.gold ?? 0) }))
-    .filter(x => staffed.has(x.b) && (category(x.b) === 'Prestige' || !!NEED_OF[x.b]) && s.gold - x.gold >= keep)
+  const spare = prestigeFree(s) - (top?.prestige ?? 0) - HABITS.prestigeMargin * s.base.prestige.held;
+  const best = cs.map(c => ({ c, b: c.cmd.t === 'goldLevel' ? c.cmd.building : '', gold: Number(c.preview?.gold ?? 0), pr: Number(c.preview?.prestige ?? 0) }))
+    .filter(x => staffed.has(x.b) && (category(x.b) === 'Prestige' || !!NEED_OF[x.b]) && s.gold - x.gold >= keep && x.pr <= spare)
     .sort((a, b) => a.gold - b.gold || a.b.localeCompare(b.b))[0];
   return best ? { at, cmd: best.c.cmd } : null;
 }

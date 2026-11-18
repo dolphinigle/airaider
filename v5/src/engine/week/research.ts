@@ -1,6 +1,6 @@
 // engine/week/research.ts: the Research screen's view models (docs/design/research-screen.md; D-0491, D-0492, D-0453). Pure reads:
 // no rule of their own, no s.rng draw, the state never changed. Both UIs draw them line for line:
-// - buildingTree: one building's tree in rows (Build, then each named step, then the gold-only repeatable branch), every node with
+// - buildingTree: one building's tree in rows (Build, then each named step, then the repeatable gold row), every node with
 //   its roleplaying name (data/names.ts), one effect line made from the tree and params, its state, its cost chips and its choice id;
 // - researchMap: the five research lanes, each building's card; readyList: what can be bought now; needsBar: the six needs;
 // - previewBuy: a buy's before and after, from the engine itself (the state stepped by the buy's command, then the End-week
@@ -272,7 +272,8 @@ export interface RTree {
   stepName: string;        // its current step's name
   key: KeyInfo & { value: number; atTarget: boolean }; // atTarget: a goods building its make-until target stops this week
   rows: RRow[];            // Build, then each named step (a step's extras in its row)
-  gold: RNode[];           // the gold-only repeatable branch (production buildings: one per good; others but housing: one, D-0491)
+  gold: RNode[];           // the repeatable gold row (production buildings: a gold level per good, gold only; others but housing: one Prestige level, gold and ◆, D-0491, D-1018)
+  goldTitle: string;       // its heading in both UIs: 'Gold levels, again and again' or 'Prestige levels, again and again' (D-1018: one name per sink)
   ready: number;           // nodes that can be bought now
   parent: string | null;   // its research parent
   children: string[];      // the buildings its research opens
@@ -480,7 +481,7 @@ function makeTree(s: GameState, name: string): RTree {
     else rows[v.row]!.nodes.push(v);
   });
 
-  // the gold row: one card per good the building can make (D-0453's endless boosts; D-0491's gold-only repeatable branch)
+  // the gold row: a production building's one gold level per good it can make (D-0453, D-1018: gold only); any other's Prestige levels (D-0491, D-1018)
   const bv = new Map(boostView(s).filter(x => x.building === name).map(x => [x.good, x]));
   const gold = boostGoods(name).map((good, k): RNode => {
     const v = bv.get(good), pct = Math.round(P.base.boost.pct * 100);
@@ -504,13 +505,13 @@ function makeTree(s: GameState, name: string): RTree {
     return n;
   });
 
-  // D-0491: every other building but housing has one gold node: +pct to its output a level, gold only; a Prestige building's levels
-  // are capped a named step (goldLevelCap)
+  // D-0491, D-1018: every other building but housing has one Prestige-level node: +pct to its output a level, gold and Prestige held;
+  // a Prestige building's levels are capped a named step (goldLevelCap)
   if (hasGoldBranch(name)) {
     const v = goldLevelView(s).find(x => x.building === name), pct = Math.round(P.base.goldBranch.pct * 100);
     const capNow = b ? goldLevelCap(name, b.tier) : goldLevelCap(name, 1);
     const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
-    const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [], raises: [lr] }, line });
+    const n = base('goldlv', 'gold', 4, nm.gold ?? 'Prestige levels', '◆', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [], raises: [lr] }, line });
     n.repeat = true; n.max = capNow; n.cmd = { t: 'goldLevel', building: name };
     if (!v) { n.cost = goldLevelCost(0); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
     else {
@@ -521,7 +522,7 @@ function makeTree(s: GameState, name: string): RTree {
         const next = (b?.tier ?? 1) + 1;
         if (next > 4) { n.state = 'owned'; n.cost = null; n.chips = []; }
         else { n.gate = `after ${stepName(name, next)}`; n.why = [`${stepName(name, next)} first`]; }
-      } else if (/^short of gold/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
+      } else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
       else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
     }
     gold.push(n);
@@ -531,7 +532,7 @@ function makeTree(s: GameState, name: string): RTree {
   const tier = b?.tier ?? 0, k = keyInfo(name);
   return {
     building: name, lane: laneOf(name), icon: nm.icon, role: nm.role, state: st, tier, stepName: stepName(name, Math.max(1, tier)),
-    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!) } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
+    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!) } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold, goldTitle: isProduction(name) ? 'Gold levels, again and again' : 'Prestige levels, again and again',
     ready: all.filter(n => n.state === 'ready').length, parent: parentRes[0] ?? null,
     children: RESEARCH.sections.flatMap(sec => sec.nodes.filter(x => x.parents.includes(name)).map(x => x.id)),
     gate: st === 'locked' ? `after ${lockedGate ?? 'its parent'}` : null,

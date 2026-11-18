@@ -39,11 +39,11 @@ export interface BuildingState {
   tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one tile key (D-0871: one recipe; tiles.ts tileKey: the good, or "oil/fish" where it has several recipes here) or empty (null); [] for every other building
   auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
-  boosts?: Record<string, number>;  // D-0453, D-0549: boosts bought here, by good → copies (endless; each holds a Prestige entry); tiles.ts boostMods
+  boosts?: Record<string, number>;  // D-0453, D-0549, D-1018: production gold levels bought here, by good → levels (endless; gold only); tiles.ts boostMods
   seek?: string;           // D-0669, D-0690, D-0939: the Inn only: the skill its Wanted notice names (every recruit it brings leans to it); absent: off
   seekRace?: string;       // D-0939: the Inn only: the race its Race notice names (a free lean on every recruit); absent: off
   seekGender?: string;     // D-0939: the Inn only: the gender its Gender notice names (a free lean on every recruit); absent: off
-  goldLevels?: number;     // D-0491: gold-branch levels bought here (a building that is neither production nor housing; gold only; absent: none); rules.ts buildingMods
+  goldLevels?: number;     // D-0491, D-1018: Prestige levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the one Type its slot takes (D-0589), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
@@ -55,7 +55,7 @@ export interface BuildingState {
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
 export interface PrestigeEntry {
   id: string;
-  kind: 'research' | 'upgrade' | 'boost'; // D-0549: a boost copy holds its Prestige too (node 'boost:<good>#<copy>')
+  kind: 'research' | 'upgrade' | 'level'; // D-1018: a Prestige level holds its Prestige (node 'level#<n>')
   building: string;        // the researched building, or the building whose tree the node is in ('' for the global relic-slot node)
   node: string | null;     // upgrade: the tree node id (and copy, e.g. 'slot#2')
   label: string;
@@ -156,8 +156,8 @@ export interface FlowLine { good: string; amount: number; who: string; how: stri
 export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
   | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; D-0455: an unlimited Job's slot no Prestige)
-  | { t: 'boost'; building: string; good: string }             // D-0453: one more copy of a good's output boost at a building: gold only
-  | { t: 'goldLevel'; building: string }                      // D-0491: one more level of a building's gold branch (not production, not housing): gold only
+  | { t: 'boost'; building: string; good: string }             // D-0453, D-1018: one more gold level for a good at a production building: gold only
+  | { t: 'goldLevel'; building: string }                      // D-0491, D-1018: one more Prestige level at a building (not production, not housing): gold and Prestige held
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300

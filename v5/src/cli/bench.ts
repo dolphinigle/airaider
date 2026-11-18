@@ -91,7 +91,7 @@ interface WeekSeen {
   madeGoods: string[];     // D-0552: the goods home work made this week
   unusedWp: number;
   rawWp: number;
-  boosts: number;          // D-0453: output boost copies bought so far (cumulative) and the gold they cost (the gold sink)
+  boosts: number;          // D-0453, D-1018: production gold levels bought so far (cumulative) and the gold they cost (the gold sink)
   boostGold: number;
   starUps: number;         // D-0474 (BT-012): Skill Star-ups bought so far (cumulative) and the gold they cost
   starUpGold: number;
@@ -482,14 +482,14 @@ function rationsTable(runs: SeedRun[]): string {
 }
 
 /**
- * D-0453 (BT-005, BT-008): the output boosts as the gold sink, per seed: copies bought, the gold they cost against all gold spent at
- * home, the first boost's week, and each boosted good's output factor at the end (good@building ×factor), so the balancer sees the sink.
+ * D-0453, D-1018 (BT-005, BT-008): the production gold levels as the gold sink, per seed: levels bought, the gold they cost against all
+ * gold spent at home, the first level's week, and each good's level bonus at the end (good@building +pct), so the balancer sees the sink.
  */
 function boostsTable(runs: SeedRun[]): string {
   return runs.map(r => {
     const t = boostTotals(r.final), spent = r.weeks.reduce((a, w) => a + w.goldSpent, 0), first = r.weeks.find(w => w.boosts > 0)?.week;
     const mult = Object.values(r.final.base.buildings).flatMap(b => Object.entries(b.boosts ?? {}).map(([g, n]) => `${g}@${b.name} +${Math.round(boostPct(n) * 100)}%`));
-    return `seed ${r.seed}: ${t.copies} boosts, ${t.gold} g (${pct(t.gold / Math.max(1, spent))} of gold spent at home) · first week ${first ?? '-'} · end factors ${mult.join(', ') || 'none'}`;
+    return `seed ${r.seed}: ${t.copies} gold levels, ${t.gold} g (${pct(t.gold / Math.max(1, spent))} of gold spent at home) · first week ${first ?? '-'} · end factors ${mult.join(', ') || 'none'}`;
   }).join('\n');
 }
 
@@ -898,7 +898,7 @@ function report(runs: SeedRun[], weeks: number): void {
   console.log(pressureTable(runs, weeks));
   console.log('\nRations (D-0449 to D-0452):');
   console.log(rationsTable(runs));
-  console.log('\nOutput boosts (D-0453: the gold sink, BT-005, BT-008):');
+  console.log('\nProduction gold levels (D-0453, D-1018: the gold sink, BT-005, BT-008):');
   console.log(boostsTable(runs));
   console.log('\nUnits are grown, not replaced (D-0468, BT-012; Skill Star-up, D-0474):');
   console.log(unitsTable(runs));

@@ -300,7 +300,7 @@ export function forgeRaises(s: GameState): ForgeRaise[] {
     const label = n.kind === 'tier' ? `Tier ${n.tier}${step ? ` (${step})` : ''}` : `${names?.items?.[n.label] ?? n.label} (tier ${n.tier})`;
     out.push({ label, state: b.nodes[n.id] ? 'switched off' : 'not bought', pct, work: at(pct) });
   }
-  out.push({ label: 'A gold level', state: 'next level', pct: P.base.goldBranch.pct, work: at(P.base.goldBranch.pct) });
+  out.push({ label: 'A Prestige level', state: 'next level', pct: P.base.goldBranch.pct, work: at(P.base.goldBranch.pct) });
   if (relicSlotsOpen(s) && !relicIn(s, { kind: 'building', building: FORGE })) out.push({ label: "A relic in the Forge's relic slot", state: 'empty', pct: P.base.relicModCap, work: at(P.base.relicModCap) });
   return out;
 }
