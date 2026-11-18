@@ -151,6 +151,8 @@ Then (verbatim): "yea this should be fixed. early game pressure still needs to b
 
 Cause (Claude): not a design goal. D-0936 (E-0368) fixed a Morale point's price at itemWp = c x tier with c = 0.025 WP, so a tier-1 item (the ration included) draws 0.025 WP a merc-week, about 0.03 vegetables; the rations started at 0.15 a merc-week (D-0452, basketQ). Food stopped being the early clock D-0452 meant it to be, and the needs stopped being a real goods sink. Fix in the next pass: raise the draws in units (c, or a separate ration size) so a merc eats a felt amount and a gatherer feeds a handful of mercs, then re-check Morale's price and the Morale-walled window.
 
+Pass 1 method, the designer 2026-11-18 (verbatim): "u need to fix balancer so it can run tests "quicker". wtf you mean it only tries 4 differnt things across 40m? dont they pen and paper it first?" · "for example, i'd try value of 0.5 per wp" · "then i adjust the T1 to T4 WP per goods for those" · "like 0.1, 0.2, 0.5, 1.0". So: `base.wpPerLevel` 0.35 -> 0.5 and `itemWp` T1..T4 [0.025, 0.05, 0.075, 0.1] -> [0.1, 0.2, 0.5, 1.0] as the starting point, papered first, confirmed with short runs (E-0374).
+
 ### BT-016 — The Market's markup scales by tier, so home-made tier-3/4 goods pay (designer proposal, 2026-11-18)
 
 **Priority:** pass 1 · **Status:** open, in balance pass 1 (E-0374). Designer, verbatim: "quick pass can do this too with apper math" (paper math, folded into a normal bench round).
