@@ -45,7 +45,7 @@ await page.waitForSelector('[data-testid="item-list"]');
 const opts = page.locator('[data-testid="item-opt"]');
 check(await opts.count() > 0, `the picker lists the unlocked items (${await opts.count()})`);
 const greyed = page.locator('[data-testid="item-opt"][data-item="bandages"]');
-check(await greyed.count() === 1 && await greyed.isDisabled() && /needs .* honey/.test(await greyed.innerText()), 'Bandages greyed, the honey shortfall written on it');
+check(await greyed.count() === 1 && await greyed.isDisabled() && /needs .* herbs/.test(await greyed.innerText()), 'Bandages greyed, the herbs shortfall written on it');
 check(/→ \d+%/.test(await page.locator('[data-testid="item-list"]').innerText()), 'a pickable item shows the odds it would read');
 await shot('board-picker');
 // pick a lit item for the second merc and see it packed

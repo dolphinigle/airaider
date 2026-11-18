@@ -20,6 +20,9 @@ export const FAMILY: Record<string, string> = {
 export const BATTLE_MOD: Record<string, string> = {
   Swarm: 'many weak foes', 'Single target': 'one big foe', Evasive: 'foes that are hard to hit', Thorns: 'foes that hurt whoever hits them',
   Regenerating: 'foes that heal', Boss: 'a boss',
+  // D-1001: the new mods
+  Vampiric: 'foes that drink life', Venomous: 'foes with poisoned hits', Ambush: 'foes that strike first', Volatile: 'foes that burst when slain',
+  Mirrored: 'foes that reflect spells', Ethereal: 'ghostly foes',
 };
 /** D-0298: what each non-battle skill is about, so a check or a pick reads as a scene */
 export const SKILL: Record<string, string> = {

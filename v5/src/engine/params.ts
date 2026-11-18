@@ -601,7 +601,7 @@ export const P = {
     // weeks 41-80 read 79-83% at 3.0 (window 50-62%), nightmare 51-58% (aim 27-42% to week 120); 0.1 is about 10 points of a plain squad's odds (E-0220)
     // E-0370 (the quest rework, D-0991): medium 2.3 -> 3.0 and hard 3.2 -> 3.4, so the right pack is what carries a squad (packed odds medium 83%,
     // hard about 59% on the calibration states; empty 72% / 47%); nightmare 3.5 -> 3.0 (its elite mod is the threat now: empty 15%, packed 35%)
-    enemyBudget: { easy: 1.7, medium: 3.4, hard: 3.3, nightmare: 2.9 } as Record<string, number>, // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    enemyBudget: { easy: 1.7, medium: 3.4, hard: 2.9, nightmare: 2.6 } as Record<string, number>, // E-0372 (the starred mods, D-1000): hard 3.3 -> 2.9, nightmare 2.9 -> 2.6, so the right counters read near the targets (hard 68%, nightmare 48%) // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
@@ -854,7 +854,9 @@ innRows: [
     // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod on a quest multiplies its foes' HP and damage by this,
     // measured on the sim with the auto-player's squads (modwin.ts) so each mod's quests win about alike
     // (r7 at 1 each, sim, fights only: hard Swarm 76%, Single target 37%, all 55%; medium Swarm 95%, Regenerating 57%, all 80%)
-    modThreat: { 'Single target': 0.86 } as Record<string, number>,
+    // E-0372 (D-1000, D-1001: the starred mods bite on their own now; the old fit, Swarm 1.5, Evasive 0.96, Thorns 1.09, Regenerating 0.745,
+    // is gone): Volatile and Venomous kill a packed squad before their counter engages (hard right 2% / 18% at 1), so their foes are smaller
+    modThreat: { 'Single target': 0.86, Volatile: 0.6, Venomous: 0.75 } as Record<string, number>,
     // E-0043 r8a: the shown odds (board, run screen, auto-player) play the real fight out this many times with HP carried
     // (fight/index.ts playOut; local seeds, never s.rng), stopping at the first count (or half the runs) when every run so far won or every
     // one lost; the analytic estimate below under-read a fight's HP cost 1.3–2.3× (E-0042) and its bins sat up to 20 points off
