@@ -33,7 +33,7 @@ Smaller, for the coordinator: the bench should print two spine reads so no pass 
 **What a balanced game feels like.**
 - **There is no wrong way to play** (D-0921). Every option on a screen is roughly as attractive as its neighbours: a company that quests hard, one that makes its goods, one built on thralls, one that pushes Prestige first. A path may be slower. It is never dead (D-0428: captives and the Forge are semi-optional).
 - **The player is never comfortable** (the pressure principle, designer 2026-11-10, AGENTS.md). There is always something to do, to want, to fix. A pass that ends with the player idle, rich or safe has failed, whatever its lines say.
-- **Progress every week, and the next goal in reach** (principles 2 and 3).
+- **Progress every week, and the next goal in reach** (principles 2 and 3). The key goal, designer 2026-11-18 (verbatim): "rmb the key goal: we want player to feel some kind of progress each week. whether its simple like buying a single upgrade, constructing a room, or just gathering material for a bigger upgrade". The simulation counts it per band through tier 4: weeks with an upgrade bought, a room built or raised, or the gap to the next bigger purchase visibly closed.
 - **Fun first, then balance.** This is a prototype of the core game: change one number before adding a rule, and delete before either.
 - **Players are not dumb** (designer 2026-11-09). Balance is for a player who reads the screens and plans (section 2).
 
