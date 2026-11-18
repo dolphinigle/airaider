@@ -32,7 +32,7 @@ const QUEST = { // multiplier, the balanced pack's items in merc WP before the A
 const ODDS = { Easy: 0.95, Medium: 0.8, Hard: 0.7, Nightmare: 0.6 }; // win odds with the balanced pack (section 6; a loss pays 0 here, KISS); nightmare 45 -> 60 (designer: "nightmare odds should be fixed is all")
 const QUEST_FROM = { Easy: 1, Medium: 1, Hard: 3, Nightmare: 4 };   // the tier whose balanced pack can be made (a T3 item from T3, T4 from T4)
 // one quest a week: the sensible player runs the one with the best expected surplus among those it can pack for
-const PURCHASES = [1, 1, 1, 1 / 2]; // T1-T4 purchases a week (designer 2026-11-19: "change game length to 1 / 1 / 1 / (1/2)"; was 2 / 1 / 1/2 / 1/3); a purchase's total price = progress WP / this
+const PURCHASES = [2, 1.5, 1, 1 / 2]; // T1-T4 purchases a week (designer 2026-11-19: "ok try 2 / 1.5 / 1 / 0.5."; before it "change game length to 1 / 1 / 1 / (1/2)", first 2 / 1 / 1/2 / 1/3); a purchase's total price = progress WP / this
 // designer: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same"
 const SIDE_PEG = 1 / 2;      // designer: "for now peg side income to be half or a third of quest surplus." (and "side income should NEVER exceed quest surplus.")
 const PROGRESS_SHARE = 0.25; // target progress WP a week as a share of the company's week; a target only: the table shows the multiplier that would reach it
