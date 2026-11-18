@@ -23,8 +23,12 @@ const QUEST = { // multiplier, the balanced pack's items in merc WP (T1/T2 1/3, 
   Easy: [1.75, []], Medium: [2, [1 / 3]], Hard: [2.25, [1 / 3, 1 / 3, 1]], Nightmare: [2.5, [1 / 3, 1, 3]],
 };
 const ODDS = { Easy: 0.95, Medium: 0.8, Hard: 0.7, Nightmare: 0.45 }; // win odds with the balanced pack (section 6; a loss pays 0 here, KISS)
-const WEEKLY_QUEST = ['Medium', 'Medium', 'Hard', 'Nightmare'];     // T1-T4: the hardest whose balanced pack can be made (T3 item from T3, T4 from T4); one quest a week
-const SIDE_SHARE = 0.05; // PLACEHOLDER, to design: the side incomes' surplus (request board, relic requests) as a share of the company's week
+const QUEST_FROM = { Easy: 1, Medium: 1, Hard: 3, Nightmare: 4 };   // the tier whose balanced pack can be made (a T3 item from T3, T4 from T4)
+// one quest a week: the sensible player runs the one with the best expected surplus among those it can pack for
+const PURCHASES = [2, 1, 1 / 2, 1 / 3]; // T1-T4 purchases a week (designer: T1/T2 "one or two", T3 "(1/2) or (1/3)"); a purchase's total price = progress WP / this
+// designer: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same"
+const PROGRESS_SHARE = 0.25; // target progress WP a week as a share of the company's week; the side incomes (request board, relic requests) are DERIVED
+                             // as the remainder after the weekly quest's expected surplus (the quests pay a squad of 2-3, the company grows to 33)
 
 function lerp(rows, L) {
   const ks = Object.keys(rows).map(Number).sort((a, b) => a - b);
@@ -42,7 +46,7 @@ function quest(d, L) {
 
 const head = ['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share', 'Morale WP', 'Prestige WP',
   'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness (target)', 'Morale kinds done', 'Goods budget a done kind a merc week', 'Staff WP a done kind a merc week',
-  'Weekly quest', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes (placeholder)', 'Progress WP a week', 'Progress / company WP'];
+  'Weekly quest', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes (derived)', 'Progress WP a week', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP)', 'Price of a purchase (gold)'];
 console.log(`| ${head.join(' | ')} |\n|${head.map(() => '---').join('|')}|`);
 for (let L = 1; L <= 21; L++) {
   const tier = TIER_START.filter(s => L >= s).length, m = MANPOWER(L), p = P(L), share = lerp(MORALE_SHARE, L);
@@ -52,10 +56,10 @@ for (let L = 1; L <= 21; L++) {
   const pDone = pStaff <= PRESTIGE_BUILDINGS ? `${f(pStaff)} of ${PRESTIGE_BUILDINGS} = ${pct(pStaff / PRESTIGE_BUILDINGS)}` : `all ${PRESTIGE_BUILDINGS} + ${f(pStaff - PRESTIGE_BUILDINGS)} of ${PRESTIGE_PLACES - PRESTIGE_BUILDINGS} second Gladiator place`;
   const t0 = TIER_START[tier - 1], c = MORALE_OPEN + ((MORALE_PEAK - MORALE_OPEN) * (L - t0)) / (TIER_PEAK[tier - 1] - t0);
   const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = (mStaff * p) / m / done;
-  const wq = WEEKLY_QUEST[tier - 1], q = quest(wq, L), side = SIDE_SHARE * company, progress = q.expected + side;
+  const wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a)), q = quest(wq, L), side = Math.max(0, PROGRESS_SHARE * company - q.expected), progress = q.expected + side;
   const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), f(prestige),
     f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2),
-    wq, f(q.win), f(q.expected), f(side), f(progress), pct(progress / company)];
+    wq, f(q.win), f(q.expected), f(side), f(progress), pct(progress / company), f(PURCHASES[tier - 1], 2), f(progress / PURCHASES[tier - 1]), Math.round((progress / PURCHASES[tier - 1]) * 10)];
   console.log(`| ${row.join(' | ')} |`);
 }
 
