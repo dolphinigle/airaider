@@ -34,6 +34,8 @@ The first set (Claude, 2026-11-18, in the walkthrough): increment 1.0 WP a level
 
 **The expected manpower at each level** (designer, 2026-11-18: "somewhere you have to multiply/divide it by the expected MANPOWER at that level"): Prestige and the need buildings' staff are company consumptions, the goods the needs draw a per-merc one; company WP = manpower × merc WP. _To set._
 
+**Progression speed** (designer, 2026-11-18): the weeks a merc spends at each level; it sets every fixed, one-time cost (a cost = weeks of progression). _To set._
+
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
