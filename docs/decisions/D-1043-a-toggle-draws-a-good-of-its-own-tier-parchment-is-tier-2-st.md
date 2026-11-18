@@ -1,6 +1,6 @@
 ---
 id: D-1043
-title: "A toggle draws a good of its own tier; parchment is tier 2, steel tools tier 4"
+title: "A toggle draws a good of its own tier; parchment and clay are tier 2, steel tools tier 4"
 status: accepted
 date: 2026-11-19
 decided-by: designer
@@ -35,7 +35,7 @@ The designer, verbatim, in order:
    - **Work Yard:** T2 Work Boots (boots), moved down, replacing Rope Slings (rope) · T3 Work Gloves (gloves) · T4 Hobnailed Boots (fine boots).
    - **Alchemy Lab:** T2 Coal Burner (coal), replacing Clean Water (water) · T3 Crucibles (pottery) · T4 Catalysts (dark essence).
    - **Tailor:** T2 Fulling (soap) · T3 Iron Needles (iron tools), replacing Patterns (parchment) · T4 Steel Needles (steel tools).
-   - **Smithy:** open. The Smithy opens in tier 3, so it has no tier-2 toggle; its ledger had Smith's Gloves at tier 3 and Whetstones (stone) at tier 4. For now: T3 Smith's Gloves (gloves) · T3 Casting Molds (clay), Claude's proposal · T4 Fire Forge (fire essence). The designer earlier: "smithy is deifnitely misplaced stone, fix it."
+   - **Smithy:** T2 Casting Molds (clay) · T3 Smith's Gloves (gloves) · T4 Fire Forge (fire essence), and **clay is a tier-2 good**. Claude told the designer the Smithy opens in tier 3 and never had a tier-2 toggle (its ledger had Smith's Gloves at tier 3, Whetstones (stone) and Fire Forge at tier 4), and proposed Casting Molds (clay) as a second tier-3 toggle; the designer, verbatim: "drop clay to T2 then." Claude's reading: clay moves to tier 2 and its toggle with it, so the Smithy has one toggle a tier like the others and holds its tier-2 toggle from the day it is built. The designer earlier on stone there: "smithy is deifnitely misplaced stone, fix it."
    - **Confirmed after that** (the designer, verbatim: "steeel tools should be T4 yea" and "museum switching to jewelry is good. alchemy lab dark essence good. market dye good."): steel tools are a tier-4 good (nothing is made from them, so the Mine's, Workshop's, Tailor's and Training Ground's tier-4 steel toggles, the Infirmary's Prosthetics and the Torture Chamber's Steel tools all fit); the Museum's T4 Jewel Cases (jewelry) replaces Vitrines (glassware); the Market's T4 Dyed Banners (dye) replaces Display Cases (glassware). Glassware stays tier 3: potion, a tier-3 good, is made from it.
 7. **Still below its tier:** the Tavern's tier-4 Glassware item draws a tier-3 good (a need item, not a toggle).
 

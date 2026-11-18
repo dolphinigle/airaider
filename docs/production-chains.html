@@ -261,14 +261,14 @@ const MAKE = [
   ["Shrine", "Spirit", [["charms", [["woodenware", "herbs"]], "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings (D-1009)"], ["spirit essence", [["charms", "oil"]], "D-1009: charms steeped in oil (was sweets + oil)"]]],
   ["Laboratory", "Magic (D-0574: the one Magic building)", [["magic scrolls", [["parchment", "potion"]], "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items (D-0989, D-0992)"], ["lightning essence", [["iron", "glassware"]]], ["frost essence", [["potion", "water"]]], ["fire essence", [["spirits", "stone"]]], ["dark essence", [["beasts", "ink"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
-// Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone T2 · iron, clay T3 · steel, glassware T4.
+// Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone, clay T2 · iron T3 · steel, glassware T4.
 // Not fixed: a building's upgrade can take any good that suits it (a Laboratory's upper tiers want glassware).
-const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 3, "steel": 4, "glassware": 4};
+const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 2, "steel": 4, "glassware": 4};
 // Each good's approximate tier: when it comes into play (its first use, directly or through what it makes). A balance frame only; tiers are not in the game (designer).
 const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 3, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
-  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 4, "glassware": 3, "cages": 3, "bombs": 3, "poison": 3, "magic scrolls": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
+  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 2, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 4, "glassware": 3, "cages": 3, "bombs": 3, "poison": 3, "magic scrolls": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
   "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "roast": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "charms": 3, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
@@ -353,7 +353,7 @@ const BUILDINGS = [
     ["Hunter's Lodge", "settled", job("Hunter", "Survival", 0), ["herbs"], "Unlocks around tier 1.",
       [["y", "hides", 2], ["y", "fish", 2], ["y", "mushrooms", 2], ["t", "Snares", 2, ["rope"]], ["t", "Cage Traps", 3, ["cages"]], ["t", "Hunting Hounds", 4, ["beasts"]]], "", "D-1042: one toggle a tier; Hunting Hounds (beasts) at tier 4 replaced Hunting Gloves."],
     ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
-      [["y", "water", 1], ["y", "sand", 3], ["y", "clay", 3], ["t", "Work Boots", 2, ["boots"]], ["t", "Work Gloves", 3, ["gloves"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", "D-1043: Work Boots (boots) moved down to tier 2 and replaced Rope Slings (rope); Work Gloves (gloves) is the tier-3 toggle."],
+      [["y", "water", 1], ["y", "sand", 3], ["y", "clay", 2], ["t", "Work Boots", 2, ["boots"]], ["t", "Work Gloves", 3, ["gloves"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", "D-1043: Work Boots (boots) moved down to tier 2 and replaced Rope Slings (rope); Work Gloves (gloves) is the tier-3 toggle."],
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
       [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Blasting", 3, ["bombs"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", "D-0993: Blasting (bombs) replaced the Iron Tools toggle. D-1043: steel tools are a tier-4 good."],
   ]],
@@ -363,7 +363,7 @@ const BUILDINGS = [
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "gloves", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Fulling", 2, ["soap"]], ["t", "Iron Needles", 3, ["iron tools"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", "D-1042: Fulling (soap) is a tier-2 toggle. D-1043: Iron Needles (iron tools) replaced Patterns (parchment, now a tier-2 good)."],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Metalwork unlocks around tier 3.",
-      [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 4], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Smith's Gloves", 3, ["gloves"]], ["t", "Casting Molds", 3, ["clay"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", "D-1042, D-1043: Casting Molds (clay) replaced Whetstones (stone, a tier-2 good misplaced here)."],
+      [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 4], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Casting Molds", 2, ["clay"]], ["t", "Smith's Gloves", 3, ["gloves"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", "D-1042, D-1043: one toggle a tier. Casting Molds (clay, now a tier-2 good) replaced Whetstones (stone); the Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["y", "poison", 3], ["t", "Coal Burner", 2, ["coal"]], ["t", "Crucibles", 3, ["pottery"]], ["t", "Catalysts", 4, ["dark essence"]]], "", "D-1043: Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Crucibles (pottery) is the tier-3 toggle; Catalysts (dark essence) replaced Glassware (a tier-3 good)."],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
