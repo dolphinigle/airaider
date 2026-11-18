@@ -237,7 +237,7 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Smithy: 3, Shrine: 4, Laboratory: 3, Forge: 3, // D-0992: the Laboratory comes at tier 3 (was 4)
+      Smithy: 3, Shrine: 3, Laboratory: 3, Forge: 3, // D-0992: the Laboratory comes at tier 3 (was 4); D-1009: the Shrine too (was 4), charms its base good
       Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost

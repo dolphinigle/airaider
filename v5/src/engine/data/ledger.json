@@ -1356,6 +1356,25 @@
    ]
   },
   {
+   "name": "charms",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Shrine",
+     "gathered": false,
+     "recipes": [
+      [
+       "woodenware",
+       "herbs"
+      ]
+     ],
+     "note": "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "spirit essence",
    "tier": 4,
    "raw": false,
@@ -1365,11 +1384,11 @@
      "gathered": false,
      "recipes": [
       [
-       "sweets",
+       "charms",
        "oil"
       ]
      ],
-     "note": "",
+     "note": ": charms steeped in oil (was sweets + oil)",
      "flagged": false
     }
    ]
@@ -2322,14 +2341,25 @@
    "skill": "Spirit",
    "goods": [
     {
+     "name": "charms",
+     "recipes": [
+      [
+       "woodenware",
+       "herbs"
+      ]
+     ],
+     "note": "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings",
+     "flagged": false
+    },
+    {
      "name": "spirit essence",
      "recipes": [
       [
-       "sweets",
+       "charms",
        "oil"
       ]
      ],
-     "note": "",
+     "note": ": charms steeped in oil (was sweets + oil)",
      "flagged": false
     }
    ]
@@ -3154,9 +3184,9 @@
    },
    {
     "tier": 3,
-    "label": "Preserving",
+    "label": "Talismans",
     "goods": [
-     "soap"
+     "charms"
     ]
    },
    {
@@ -3248,7 +3278,7 @@
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles: the Laboratory (any Magic merc) comes at tier 3 and makes magic scrolls, then the four element essences and strong fertilizer as tier-4 recipe upgrades, with three toggles; the Shrine (any Spirit merc) makes spirit essence, no toggles."
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles: the Laboratory (any Magic merc) comes at tier 3 and makes magic scrolls, then the four element essences and strong fertilizer as tier-4 recipe upgrades, with three toggles; the Shrine (any Spirit merc) comes at tier 3 too and makes charms, then spirit essence as a tier-4 recipe upgrade, with three toggles."
   },
   {
    "name": "Morale",
@@ -3471,10 +3501,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Preserving",
+     "name": "Talismans",
      "tier": 3,
      "consumes": [
-      "soap"
+      "charms"
      ]
     },
     {
@@ -3487,7 +3517,7 @@
     }
    ],
    "prestigeBonus": "average quality of relics in use (an empty slot counts as zero)",
-   "note": ""
+   "note": ": Talismans (charms) replaced Preserving (soap, the Armory's Scouring good too)."
   },
   {
    "category": "Prestige",
@@ -3761,7 +3791,7 @@
     {
      "kind": "toggle",
      "name": "Salt Lick",
-     "tier": 4,
+     "tier": 3,
      "consumes": [
       "salt"
      ]
@@ -3776,7 +3806,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Honey from flowers; beasts from cages + meat."
+   "note": "Honey from flowers; beasts from cages + meat.: Salt Lick at tier 3, with salt."
   },
   {
    "category": "Gatherers",
@@ -4490,13 +4520,44 @@
    ],
    "base": {
     "goods": [
-     "spirit essence"
+     "charms"
     ],
-    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+    "text": "Comes at tier 3 in the research order."
    },
-   "upgrades": [],
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "spirit essence",
+     "tier": 4,
+     "good": "spirit essence"
+    },
+    {
+     "kind": "toggle",
+     "name": "Votive Candles",
+     "tier": 3,
+     "consumes": [
+      "honey"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Libations",
+     "tier": 3,
+     "consumes": [
+      "wine"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Incense",
+     "tier": 4,
+     "consumes": [
+      "fragrance"
+     ]
+    }
+   ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": charms and the Shrine's toggles (had none)."
   },
   {
    "category": "Workshops",

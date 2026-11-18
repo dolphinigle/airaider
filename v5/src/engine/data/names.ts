@@ -3,6 +3,20 @@
 // names. Every number on a node is made by the engine (week/research.ts) from the tree and params, never written here. Drafts by
 // Claude for the designer to review in play.
 
+import { BATTLE_ITEMS, type BattleItemDef } from './battleItems';
+
+/** The Arsenal's upgrade lines (its card's special labels): each unlock's items and goods, read off battleItems.ts. */
+function arsenalLines(): Record<string, string> {
+  const out: Record<string, string> = {};
+  const groups = new Map<string, BattleItemDef[]>();
+  for (const x of BATTLE_ITEMS) groups.set(x.unlock, [...(groups.get(x.unlock) ?? []), x]);
+  for (const [label, xs] of groups) {
+    const x = xs[0]!, goods = [...new Set(xs.flatMap(i => i.goods))].join(', '), who = x.who === 'any' ? '' : `, for ${x.who} mercs`;
+    out[label] = xs.length === 1 ? `unlocks ${x.name} (${goods})${who}: ${x.text}` : `unlocks ${xs.map(i => i.name).join(', ')} (${goods})${who}`;
+  }
+  return out;
+}
+
 /** A named step (the building at tier 2, 3, 4) and its one-sentence flavour line (no facts in it). */
 export interface StepName { name: string; flavour: string }
 
@@ -159,8 +173,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Firewood: 'Firewood', 'Iron Pots': 'Iron Pots', 'Ice Cellar': 'Ice Cellar' },
   },
   Shrine: {
-    icon: '⛩️', role: 'Priests gather spirit essence here.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'gathers',
+    icon: '⛩️', role: 'Priests carve charms here, and later steep spirit essence.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'makes', // D-1009: charms first, tier 3
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
+    items: { 'Votive Candles': 'Votive Candles', Libations: 'Libations', Incense: 'Incense' }, // D-1009
   },
   Laboratory: {
     icon: '⚡', role: 'Mages ink magic scrolls here, and later draw the element essences: lightning, frost, fire and dark.', // D-0574: the one Magic building; D-0992: magic scrolls first, tier 3
@@ -187,7 +202,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Museum: {
     icon: '🏺', gold: 'Better Lighting', role: 'Curators show off your relics to visitors.', build: 'A glass case and a plinth.',
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
-    items: { Draping: 'Velvet Drapes', Preserving: 'Preserving', Vitrines: 'Glass Vitrines' },
+    items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', Vitrines: 'Glass Vitrines' }, // D-1009: Talismans (charms) replaced Preserving (soap)
   },
   Armory: {
     icon: '🛡️', gold: 'Oiled Racks', role: 'A Quartermaster keeps a hall of arms that impresses guests.', build: 'Racks on the wall.',
@@ -251,12 +266,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🛡️', gold: 'Oiled Racks', role: 'Unlocks the battle items your mercs pack for medium and harder quests.', build: 'A rack of kit by the gate.',
     steps: [s('Kit Room', 'Bandages, maps and a whetstone on a peg.'), s('Quartermastery', 'Bombs in sand, scrolls in tubes.'), s('Grand Arsenal', 'Something for every horror out there.')],
     card: 'Battle items for quests',
-    specials: {
-      Bandages: 'unlocks Bandages (honey): more healing after each fight', Whetstone: 'unlocks the Whetstone (sand): more damage all quest', 'Padded jack': 'unlocks the Padded jack (wool): more max HP all quest',
-      Map: 'unlocks the Map (parchment): better odds on a check', 'Healing draught': 'unlocks the Healing draught (potion): a heal when hurt', 'Smelling salts': 'unlocks Smelling salts (salt): stand up once with no injury',
-      Bombs: 'unlocks the five Bombs (bombs), for Ranged mercs', Scrolls: 'unlocks Scroll: Explosion and Scroll: Arcana (magic scrolls), for Magic mercs', Coatings: 'unlocks Coating: Venom, Paralysis (poison) and Barbs (iron), for Melee mercs', Charms: 'unlocks the three Charms (belts and clasps), for Spirit mercs',
-      'Turn undead scroll': 'unlocks the Turn undead scroll against Undying (Magic)', 'Coating: Corrosive': 'unlocks Coating: Corrosive against Ironclad (Melee)', 'Chilling incense': 'unlocks Chilling incense against Frenzied (Spirit)', 'Blinding smoke': 'unlocks Blinding smoke against Herculean (Ranged)',
-    },
+    specials: arsenalLines(), // D-1009: made from the items, so the goods named never drift from battleItems.ts
   },
   'Contracts Office': {
     icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',

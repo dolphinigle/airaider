@@ -267,8 +267,8 @@ Each item a unit gets draws its tier's X a week whatever else is on; a good rais
 
 By level band the spine holds +10 / +25 / +40 / +50%: steps 5 / 10 / 15 / 15, toggles 5 / 10 / 15 / 20, gold levels or boosts 0 / 5 / 5 / 10, the relic 0 / 0 / 5 / 5. A merc works about half a tier ahead of its own band, because buildings are bought ahead of levels.
 
-Off this budget today:
-- **No toggle at any tier:** the Shrine and the Laboratory (10 / 20 / 30 points short, with boosts the only other source), the six Morale buildings, the Torture Chamber and the Contracts Office (gold levels the only other source; for the Morale buildings this is meant, wp-model.md).
+Off this budget today (the Laboratory and the Shrine were on this list until their toggles, D-0993, D-1009):
+- **No toggle at any tier:** the six Morale buildings, the Torture Chamber and the Contracts Office (gold levels the only other source; for the Morale buildings this is meant, wp-model.md).
 - **No tier-2 toggle:** Workshop, Tailor, Smithy, Training Ground (10 points short at tier 2).
 - **Ahead:** the Hunter's Lodge has three toggles by tier 3 (+85%).
 - **The building relic adds nothing in play** (0 to +1% measured, cap +15%).
@@ -604,7 +604,7 @@ The Prestige ladder (D-0366, D-0367, E-0101): rung k at 33 + 11k + 0.5k² held, 
 
 From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50–80% of blocked weeks while gold piled to 7k–27k; raising gold as well made gold the wall). Round 7 cut tier 2's wood a further quarter (4 / 4 / 2 / 1.5 → 3 / 3 / 1.5 / 1; playtest 5: wood the wall all game while gold piled); moving that wood into gold instead made gold the wall in 53–84% of blocked weeks.
 
-- A building's node tier for Build is its intro tier: the tier of its starting good (Smithy 3, the Shrine and the Laboratory 4, D-0574); need, Prestige and quest buildings 1 (the Market too, since E-0043 round 8b: the early bridge from gold to goods; E-0042: tier-1 wood walled weeks 5–13 while 472 g sat idle until the Market), captive buildings, Training Ground, Training Pit and Colosseum 2.
+- A building's node tier for Build is its intro tier: the tier of its starting good (Smithy 3, the Laboratory and the Shrine 3, D-0992, D-1009; 4 under D-0574); need, Prestige and quest buildings 1 (the Market too, since E-0043 round 8b: the early bridge from gold to goods; E-0042: tier-1 wood walled weeks 5–13 while 472 g sat idle until the Market), captive buildings, Training Ground, Training Pit and Colosseum 2.
 - **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further worker slot copy ×1.8 (compounding, D-0549; D-0554 budget, was ×1.5), its goods too; room or cell copy +25%. A production tile 25 / 80 / 200 / 400 g by the building's Build tier, × 1.2 a tile bought (D-0549; D-0554 budget, was 20 g × 1.25 at every tier).
 - **Seed** for a raw gatherable's yield of a tier-2 or higher good: 3 units of the good (Market price if not in stock). A tier-1 good's yield (water, flax) takes none, so the first water never costs water (D-0644; `P.base.seedFromTier`).
 
