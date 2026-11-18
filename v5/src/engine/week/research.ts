@@ -330,7 +330,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
       const parts = [raisesText(rs)];
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
-      if (name === 'War Room') parts.push('quests pay more with its Effectiveness'); // D-1019
+      if (name === 'War Room') parts.push('quests pay more'); // D-1019: its Effectiveness raises the reward budget
       if (opened) parts.push(opened);
       return { effect: e('eff', 'building', Math.round(P.base.tierStepMod * 100), '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };
     }
