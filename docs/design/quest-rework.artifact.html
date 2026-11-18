@@ -211,16 +211,16 @@ code { font-family: var(--mono); font-size: 13px; }
     <span class="eyebrow">2 · What the board offers</span>
     <h2>The board grows by upgrades <span class="tag des">designer's idea · FT-009 notes</span></h2>
   </div>
-  <div class="dkey"><span><i class="qc e"></i>easy · no item</span><span><i class="qc m"></i>medium · 1 item</span><span><i class="qc h"></i>hard · 2 items</span><span><i class="qc n"></i>nightmare · 3 items + good mercs</span></div>
+  <div class="dkey"><span><i class="qc e"></i>easy · no item needed</span><span><i class="qc m"></i>medium · doable empty, basics cut injuries</span><span><i class="qc h"></i>hard · the counters</span><span><i class="qc n"></i>nightmare · counters + the softener + good mercs</span></div>
   <div class="ladder">
     <div class="stage"><span class="k">Start</span><div class="cards"><i class="qc e"></i><i class="qc e"></i><i class="qc e"></i></div><span class="how">Three easy quests.</span></div>
-    <div class="stage"><span class="k">Upgrade 1</span><div class="cards"><i class="qc e"></i><i class="qc e"></i><i class="qc m"></i></div><span class="how">Medium opens.</span></div>
-    <div class="stage"><span class="k">Later</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc m"></i></div><span class="how">One easy, two medium.</span></div>
-    <div class="stage"><span class="k">Upgrade 2</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc h"></i></div><span class="how">Hard opens.</span></div>
-    <div class="stage"><span class="k">Upgrade 3</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc h"></i><i class="qc n"></i></div><span class="how">The nightmare.</span></div>
+    <div class="stage"><span class="k">War Room T1</span><div class="cards"><i class="qc e"></i><i class="qc e"></i><i class="qc m"></i></div><span class="how">Medium quests opens.</span></div>
+    <div class="stage"><span class="k">War Room T2</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc m"></i></div><span class="how">One easy, two medium.</span></div>
+    <div class="stage"><span class="k">War Room T3</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc h"></i></div><span class="how">Hard quests opens.</span></div>
+    <div class="stage"><span class="k">War Room T4</span><div class="cards"><i class="qc e"></i><i class="qc m"></i><i class="qc h"></i><i class="qc n"></i></div><span class="how">Nightmare quests.</span></div>
   </div>
   <ul class="rules">
-    <li class="des"><b>Items per quest:</b> medium asks for one battle item, hard for two, the nightmare for three and a good merc combination (the designer's notes and starting idea).</li>
+    <li class="dec"><b>Medium is doable without items but often injures; the basic items ease it. The counters are for hard quests</b> (D-1005). <b>War Room ladder</b> (D-1006): T1 Medium quests, T2 a second medium, T3 Hard quests, T4 Nightmare quests, so each step meets the item tier it asks for.</li>
     <li class="pro"><b>The upgrades are the War Room's,</b> as Hard Quests and Nightmare Quests are today (D-0804). The "later" step between Upgrade 1 and 2 is a War Room tier step, not a click. The stage prices and timing are the balancer's.</li>
     <li class="pro"><b>One easy quest stays on the board at every stage.</b> It is the fallback for a company that fell behind (section 9).</li>
     <li class="dec"><b>An easy quest is won most of the time carrying nothing, and asks a squad of at most two</b> (D-0984). Squads of Three applies to the medium quest and harder. Its reward and enemy budgets are set for two mercs carrying nothing.</li>
@@ -347,9 +347,9 @@ code { font-family: var(--mono); font-size: 13px; }
   <table>
     <thead><tr><th>Tier</th><th>Item</th><th>Who</th><th>Uses <span class="tag pro">proposal</span></th><th>Does, for the carrier</th></tr></thead>
     <tbody>
-      <tr><td class="tr">T1</td><td class="nm">Bandages</td><td>anyone</td><td class="gd">honey</td><td>heals 20% more of its max HP after each fight</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>anyone</td><td class="gd">sand</td><td>+25% damage all quest</td></tr>
-      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">wool</td><td>+25% max HP all quest</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Bandages</td><td>anyone</td><td class="gd">herbs <span class="tag dec">D-1006</span></td><td>heals 20% more of its max HP after each fight</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Whetstone</td><td>anyone</td><td class="gd">stone <span class="tag dec">D-1006</span></td><td>+25% damage all quest</td></tr>
+      <tr><td class="tr">T1</td><td class="nm">Padded jack</td><td>anyone</td><td class="gd">hides <span class="tag dec">D-1006</span></td><td>+25% max HP all quest</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Map</td><td>anyone</td><td class="gd">parchment</td><td>+30% on any check it takes</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Healing draught</td><td>anyone</td><td class="gd">potion</td><td>once a quest, when it drops below 50% HP, heals 50% of its max HP</td></tr>
       <tr><td class="tr">T2</td><td class="nm">Smelling salts</td><td>anyone</td><td class="gd">salt</td><td>once a quest, when it goes down, it stands up at 30% HP and takes no injury</td></tr>
@@ -400,7 +400,7 @@ code { font-family: var(--mono); font-size: 13px; }
   <p class="note">Melee and Spirit split the direct counters; Ranged and Magic answer the Swarm and the elements, and help indirectly elsewhere; T1 and T2 help against Venomous, Volatile and Ambush, so the early items stay useful late. The poisons' and blessings' sizes are Claude's, for the balancer; their goods are as before (D-1003).</p>
   <div class="panel"><h3>Goods: every item uses a T3 good <span class="tag dec">D-0983</span> <span class="tag pro">goods proposed</span></h3>
   <ul class="rules">
-    <li class="pro"><b>Existing T3 goods where they fit:</b> Bandages use honey (a honey dressing), Whetstone sand (a sandstone), Padded jack wool (quilted), Map parchment, Healing draught potion, Smelling salts salt; the poisons poison and the blessings belts and clasps, the same goods as the coatings and Charms before (D-1003).</li>
+    <li class="pro"><b>Existing T3 goods where they fit:</b> the T1 items cheap goods (D-1006: Bandages herbs, Whetstone stone, Padded jack hides); Map parchment, Healing draught potion, Smelling salts salt; the poisons poison and the blessings belts and clasps, the same goods as the coatings and Charms before (D-1003).</li>
     <li class="dec"><b>Three new T3 goods: bombs, magic scrolls and poison</b> (D-0985). Where each is made <span class="tag pro">proposal</span>:</li>
   </ul>
   <table><thead><tr><th>New good</th><th>Made at</th><th>From</th><th>Used by</th></tr></thead><tbody>
@@ -439,22 +439,22 @@ code { font-family: var(--mono); font-size: 13px; }
     <h2>Balance targets <span class="tag des">designer's idea</span></h2>
   </div>
   <ul class="rules">
-    <li class="des"><b>Without items, the quests likely fail. With a good pick and an ok merc, they pass.</b> For the nightmare, three items and a good merc combination.</li>
-    <li class="pro"><b>Starting targets</b>, measured on the competent auto-player's squad, the ring's odds:</li>
+    <li class="dec"><b>Targets</b> (D-1005, D-1006), measured on the competent auto-player's squad, the ring's odds. Basics are the T1 and T2 items; wrong counters are T3 items that don't fit the mods; right counters answer each starred mod (on a nightmare with the T4 softener); a matched squad's classes and elements fit the mods.</li>
   </ul>
   <div class="scroll">
   <table>
-    <thead><tr><th>Difficulty</th><th>Right items needed</th><th>Empty</th><th>Wrong items</th><th>Right items</th><th>Right items + a matched squad</th></tr></thead>
+    <thead><tr><th>Difficulty</th><th>Mod stars</th><th>Empty</th><th>Basics</th><th>Wrong counters</th><th>Right counters</th><th>Right + matched squad</th></tr></thead>
     <tbody>
-      <tr><td class="nm">Easy</td><td>0</td><td>~95%</td><td>—</td><td>—</td><td>—</td></tr>
-      <tr><td class="nm">Medium</td><td>1</td><td><b>~10%</b> · D-0987</td><td>~50%</td><td>~85%</td><td>~92%</td></tr>
-      <tr><td class="nm">Hard</td><td>2</td><td><b>~10%</b> · D-0987</td><td>~30%</td><td>~70%</td><td>~85%</td></tr>
-      <tr><td class="nm">Nightmare</td><td>3</td><td>~0%</td><td>~15%</td><td>~45%</td><td>~75%</td></tr>
+      <tr><td class="nm">Easy</td><td>1★</td><td>~95%</td><td>~97%</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td class="nm">Medium</td><td>1–1½★</td><td><b>~50%</b> · D-1006</td><td>~80%</td><td>~80%</td><td>~85%</td><td>~92%</td></tr>
+      <tr><td class="nm">Hard</td><td>3★</td><td>~10%</td><td>~20%</td><td>~30%</td><td>~70%</td><td>~85%</td></tr>
+      <tr><td class="nm">Nightmare</td><td>4★ + elite</td><td>~0%</td><td>~5%</td><td>~15%</td><td>~45% (~20% without the softener)</td><td>~75%</td></tr>
     </tbody>
   </table>
   </div>
   <ul class="rules">
-    <li class="dec"><b>The empty 10% is the squad that happens to match the quest's mods completely</b> (D-0987); a squad that doesn't match loses empty-handed.</li>
+    <li class="pro"><b>Medium's cost is injuries:</b> about 2 mercs in 3 come back injured sent empty, about 1 in 4 with the basics; deaths rare.</li>
+    <li class="dec"><b>A hard quest won empty is the squad that happens to match its mods</b> (D-1005 keeps D-0987's 10% for hard).</li>
     <li class="pro"><b>The pay rises to cover the pack.</b> A packed quest's pay, less the goods it used, still beats the easy quest. Otherwise packing is a tax, not a choice.</li>
     <li class="pro"><b>The auto-player packs</b> the best set it can afford, by the ring, the way a sensible player would.</li>
   </ul>
