@@ -153,7 +153,7 @@ Cause (Claude): not a design goal. D-0936 (E-0368) fixed a Morale point's price 
 
 ### BT-016 — The Market's markup scales by tier, so home-made tier-3/4 goods pay (designer proposal, 2026-11-18)
 
-**Priority:** pass 2 (the longer balance pass after the playtest) · **Status:** open.
+**Priority:** pass 1 · **Status:** open, in balance pass 1 (E-0374). Designer, verbatim: "quick pass can do this too with apper math" (paper math, folded into a normal bench round).
 
 The Shrine is never built: E-0373 found the auto-player buys its charms at the Market (0 made at home in 120 weeks). Designer, verbatim: "building shrine is low priority" · "its underpowered as of now, its fine" · "the full balancer should probably do something about it though. my proposal: make the market markup scale by tier. eg 2x for T1 items, 4x for T2, etc".
 
