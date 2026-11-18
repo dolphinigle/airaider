@@ -17,8 +17,9 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, maxHp, modLabel, nextFight, restClear, styleOf } from '../../engine/index';
-import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
+import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
+import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, goodIcon, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
+import { StarRow } from '../icons';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
@@ -160,15 +161,22 @@ const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run
   );
 });
 
-/** The loot counter (top right of the stage): gold banked so far, ticking as each node banks it, and 🎁 the drops; the list in the tip. */
+/**
+ * D-1002: the rewards gained so far, big (top right of the stage): the gold banked counting up as each node banks it, then every drop
+ * as it lands: goods with their amount, each Unknown with its star row, each consumable in its rarity colour (D-0996).
+ */
 function Loot({ banked }: { banked: RunT['banked'] }) {
-  const goods = Object.entries(banked.goods), drops = goods.length + banked.tickets.length;
-  const lines = ['Loot so far', `🪙 ${banked.gold} gold`, ...goods.map(([g, q]) => `${q} ${g}`), ...banked.tickets.map(t => `${KIND_ICON[t.kind] ?? '❔'} ${t.star}★ ${t.kind} Unknown`)];
+  const goods = Object.entries(banked.goods), items = banked.items ?? [];
   return (
-    <span className="r-loot" data-testid="run-loot" role="img" {...tip(lines)}>
-      <span className="r-lt"><span className="r-ic">🪙</span><CountUp n={banked.gold} /></span>
-      {drops > 0 && <span className="r-lt"><span className="r-ic">🎁</span>{drops}</span>}
-    </span>
+    <div className="r-loot" data-testid="run-loot" role="status" aria-label="Gained so far">
+      <span className="r-lhead">Gained so far</span>
+      <span className="r-lgold" data-testid="run-loot-gold"><span className="r-ic" aria-hidden="true">🪙</span><CountUp n={banked.gold} /></span>
+      {(goods.length > 0 || banked.tickets.length > 0 || items.length > 0) && <span className="r-ldrops">
+        {goods.map(([g, q]) => <span key={g} className="r-ld" {...tip([g, `${q} units`])}><span className="r-ic" aria-hidden="true">{goodIcon(g)}</span>{q} {g}</span>)}
+        {banked.tickets.map(t => <span key={t.id} className="r-ld" {...tip([`${t.kind} Unknown`, `${t.star}★`])}><span className="r-ic" aria-hidden="true">{KIND_ICON[t.kind] ?? '❔'}</span><StarRow n={t.star} size="xs" tip={false} /> {t.kind}</span>)}
+        {items.map((x, i) => <span key={i} className={`r-ld rar rar-${rarityColor(x)}`} data-testid="run-loot-item">{itemLabel(x)}</span>)}
+      </span>}
+    </div>
   );
 }
 
@@ -252,7 +260,8 @@ function reasonTag(h: FightHit, first: boolean, counter: boolean, sure: boolean)
   if (first && has('immune')) return 'Immune';
   if (first && has('weak to')) return 'Weak!';
   if (first && has('resists')) return 'Resists';
-  if (has('evasive')) return `Evasive −${Math.round(P.fight.evasiveCut * 100)}%`;
+  if (has('evasive')) return `Evasive ${h.tags.find(t => t.startsWith('evasive'))!.slice('evasive '.length)}`; // D-1000: its cut by star
+  if (first && has('ethereal')) return 'Ethereal';
   if (sure) return 'Never dodged';
   if (has('ward')) return 'Ward';
   if (h.tags.includes('thorns')) return 'Thorns';
@@ -403,7 +412,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
 
     /** the ground scrolls and the new foes or prop slide in from the right; what was there leaves to the left */
     const travel = async (incoming: Actor[]): Promise<void> => {
-      setActors(as => [...as.filter(a => a.side === 'merc').map(a => ({ ...a, pose: 'walk' as Pose })), ...as.filter(a => a.side !== 'merc').map(a => ({ ...a, leaving: true, x: a.x - 90 })), ...incoming.map(a => ({ ...a, x: a.x + 60 }))]);
+      setActors(as => [...as.filter(a => a.side === 'merc').map(a => ({ ...a, pose: 'walk' as Pose })), ...as.filter(a => a.side !== 'merc').map(a => ({ ...a, id: a.leaving ? a.id : `${a.id}~out`, leaving: true, x: a.x - 90 })), ...incoming.map(a => ({ ...a, x: a.x + 60 }))]);
       setWalking(true);
       await new Promise(r => requestAnimationFrame(() => r(null)));
       setGround(g => g - 320);
@@ -539,7 +548,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
       }
       c.f0 = c.ms; // the fight's clock starts once the foes stand
       const bank = (): void => { const b = after_.quest.run?.banked; if (b) setLoot(b); }; // the loot counter ticks at the node's bank beat
-      const evasive = run.quest.mods.includes('Evasive'), every = P.fight.evasiveEvery;
+      const evasive = run.quest.mods.includes('Evasive'), every = modValue(run.quest, 'Evasive every', 'Evasive'); // D-1000: by star
       for (const [k, e] of events.entries()) {
         if (tk.dead) return;
         if ('at' in e && typeof e.at === 'number') await sleep(c.f0 + e.at * 1000 - c.ms); // on the fight's clock, which stands still in every beat's hold (D-0592)
@@ -593,6 +602,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
             break;
           }
           case 'heal': patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); if (fmt(e.amount)) pop(e.unit, `+${fmt(e.amount)}`, 'heal'); break;
+          case 'hurt': patch(e.unit, () => ({ hp: e.hp })); if (fmt(e.amount)) pop(e.unit, `−${fmt(e.amount)}`, 'bad'); break; // D-1001: a poison's tick, a Volatile burst
           case 'clock': setFight(f => (f ? { ...f, rate: e.rate } : f)); say(e.text, 'bad'); break;
           case 'down': { // the beat that killed it already showed the fall and its cue (D-0592); any other down falls now
             patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' }));

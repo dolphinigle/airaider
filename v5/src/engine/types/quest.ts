@@ -1,7 +1,7 @@
 // The quest side: the board, the plan (quest + squad), the run node by node, the War Room target and the Market.
 // Rules: docs/design/quests.md; fights: combat.md.
 
-import type { BattleMod, DamageType, Family, SkillName } from '../data/content';
+import type { BattleMod, DamageType, Family, SkillName, StarredMod } from '../data/content';
 import type { EliteMod } from '../data/battleItems';
 import type { Item } from './inventory';
 import type { Star, Ticket } from './roster';
@@ -30,8 +30,9 @@ export interface Quest {
   family: Family;
   weak: DamageType | null;
   resist: DamageType | null;
-  immune: boolean;         // the Resist is Immune (rare, hard and nightmare quests; D-0310)
+  immune: boolean;         // D-0310's Immune; D-1000: folded into Resist's top stars, so never dealt now (always false)
   mods: BattleMod[];       // the fights' battle mods (D-0295)
+  stars?: Partial<Record<StarredMod, number>>; // D-1000: each starred mod's star (every dealt mod's, so an AI swap keeps one) and the Resist's
   nodes: QuestNode[];      // the line, in order; the last fight holds the boss (D-0305)
   budget: number;          // value budget (D-0305): drops + gold add up to it as generated
   title: string;

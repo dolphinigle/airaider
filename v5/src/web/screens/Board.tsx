@@ -129,7 +129,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       {q.stands != null && <Stays s={s} q={q} />}
       {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · softened by {el.softener} ({el.who})</span>}
       {q.itemDrop && <span className="qb-cdrop" data-testid="consumable-drop"><span className={`rar rar-${rarityColor(q.itemDrop)}`}>{itemLabel(q.itemDrop)}</span> on a win</span>}
-      <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}` : '🎒 no items (easy)'}</span>
+      <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>
     </span>
     <Path s={s} q={q} sq={sq} />
     <span className="qb-foot">
@@ -181,7 +181,7 @@ const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest'
 
 /**
  * D-0993 (the artifact section 3): a squad merc's battle item, under its slot. The packed item (or the empty slot) as a button; open,
- * every item the Arsenal unlocked that it can carry: its goods, the card traits it answers, the win odds it would read (the ring counts
+ * every item the Arsenal unlocked that it can carry: its goods, the card's mods it counters or helps against (D-1001), the win odds it would read (the ring counts
  * the pack), greyed with the reason when it cannot be packed (the stock short, written out, not on hover). Every pick is a listed choice.
  */
 function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string; cs: Choice[]; send: Send }) {
@@ -205,7 +205,8 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
               onClick={() => { if (c) { send(c); setOpen(false); } }} {...tip([o.name, o.text, `uses ${o.costText}`])}>
               <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
               <span className="qb-icost">{o.costText}{odds != null ? ` → ${pct(odds)}` : ''}</span>
-              {o.answers.length > 0 && <span className="qb-ians">answers {o.answers.join(', ')}</span>}
+              {o.counters.length > 0 && <span className="qb-itag counters" data-testid="item-counters">counters {o.counters.join(', ')}</span>}
+              {o.helps.length > 0 && <span className="qb-itag helps" data-testid="item-helps">helps {o.helps.join(', ')}</span>}
               {o.why && <span className="qb-iwhy">{o.why}</span>}
             </button>
           );

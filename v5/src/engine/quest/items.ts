@@ -5,10 +5,11 @@
 // cover cannot be picked. Pure reads plus the packItem command; the fight effects are fight/sim.ts and quest/run.ts.
 
 import { P } from '../params';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, typeLabel, type BattleItemDef } from '../data';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, typeLabel, type BattleItemDef } from '../data';
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
 import { err, findMerc } from '../util';
 import { attackOf } from '../roster';
+import { attackType } from '../fight';
 import { activeNodes, activeTier, goodValue } from '../base';
 import { madeAt } from '../stock';
 
@@ -30,7 +31,7 @@ function unlockedLabels(s: GameState): Set<string> {
 }
 /** D-0978: the battle items the Arsenal has unlocked, in catalogue order. */
 export const unlockedItems = (s: GameState): BattleItemDef[] => { const on = unlockedLabels(s); return BATTLE_ITEMS.filter(x => on.has(x.unlock)); };
-/** D-0991 (Claude's proposal): an easy quest has no item slots. */
+/** D-0991, D-1001: every quest has item slots now (P.items.easySlots: easy quests may carry items). */
 export const itemSlots = (q: Pick<Quest, 'difficulty'>): boolean => q.difficulty !== 'easy' || P.items.easySlots;
 /** The class a merc carries for (its fighting class); a merc with no combat skill carries anyone-items only (the artifact). */
 export const carryClass = (m: Merc): string | null => (m.battle.length ? attackOf(m)?.skill ?? null : null);
@@ -67,7 +68,7 @@ export const packText = (c: Record<string, number>): string => Object.entries(c)
  */
 export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, items = s.quest.plan.items ?? {}): { ok: boolean; why: string; cost: Record<string, number> } {
   const cost = itemCost(s, q, d), m = findMerc(s, unit);
-  if (!itemSlots(q)) return { ok: false, why: 'easy quests carry no items', cost };
+  if (!itemSlots(q)) return { ok: false, why: 'this quest carries no items', cost };
   if (!unlockedItems(s).includes(d)) return { ok: false, why: arsenalOpen(s) ? `unlock it at the Arsenal (${d.unlock})` : 'build the Arsenal', cost };
   if (!m || !canCarry(m, d)) return { ok: false, why: `${d.who} mercs only`, cost };
   const others = packCost(s, q, Object.fromEntries(Object.entries(items).filter(([u]) => u !== unit)));
@@ -77,37 +78,42 @@ export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, 
 }
 
 /**
- * The artifact section 5 ("the right item"): the card's traits an item answers, as chips both UIs show (D-0467: data, not text).
- * The family's Weak (a matching Bomb), the battle mods (Swarm, Single target, Evasive, Regenerating, Thorns), a long quest, a risky
- * check, a merc on its last injury, a squad with mercs of a Charm's class, and the nightmare's elite mod.
+ * D-1001, D-1003 (the artifact section 7): what an item does for this card, as tags both UIs show (D-0467: data, not text).
+ * `counters`: the starred mods it switches off (a poison, a blessing; Swarm: a bomb or Explosion hits every foe past the Guardian;
+ * Resist: a bomb of another element while someone's own attack is resisted), the nightmare's elite mod for its softener; `helps`:
+ * the indirect help (MOD_ANSWERS), the Weak element's bomb, a long quest, a risky check, a merc on its last injury.
  */
-export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string): string[] {
-  const out: string[] = [], has = (m: string): boolean => (q.mods as string[]).includes(m);
-  const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.fail.kind === 'fail');
-  switch (d.effect) {
-    case 'bomb': if (q.weak === d.type) out.push(`Weak: ${typeLabel(d.type)}`); if (has('Swarm')) out.push('Swarm'); break;
-    case 'explosion': if (has('Swarm')) out.push('Swarm'); break;
-    case 'arcana': case 'whetstone': if (has('Single target')) out.push('Single target'); break;
-    case 'coating': if (has(d.mod!)) out.push(d.mod!); break;
-    case 'bandages': case 'jack': if (fights >= 3) out.push('long quest'); break;
-    case 'draught': if (fights >= 3) out.push('long quest'); if (has('Single target')) out.push('Single target'); break;
-    case 'map': if (gate) out.push('risky check'); break;
-    case 'salts': { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) out.push('next injury kills'); break; }
-    case 'charm': if (s.quest.plan.squad.some(id => id !== unit && findMerc(s, id) && carryClass(findMerc(s, id)!) === d.charm)) out.push(`${d.charm} squadmates`); break;
-    case 'soften': if (q.elite === d.elite) out.push(q.elite!); break;
+export interface ItemAnswers { counters: string[]; helps: string[] }
+export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string): ItemAnswers {
+  const counters: string[] = [], helps: string[] = [], key = (k: string): boolean => k === d.id || k === d.effect;
+  for (const mod of q.mods as string[]) {
+    const a = MOD_ANSWERS[mod];
+    if (!a) continue;
+    if (a.counters.some(key)) counters.push(mod);
+    else if (a.helps.some(key)) helps.push(mod);
   }
-  return out;
+  if (d.effect === 'bomb' && q.resist && d.type !== q.resist) {
+    const resisted = s.quest.plan.squad.some(id => { const m = findMerc(s, id); return !!m && m.battle.length > 0 && attackType(m) === q.resist; });
+    if (resisted) counters.push(`Resist: ${typeLabel(q.resist)}`);
+  }
+  if (d.effect === 'bomb' && q.weak === d.type) helps.push(`Weak: ${typeLabel(d.type)}`);
+  if (d.effect === 'soften' && q.elite === d.elite) counters.push(q.elite!);
+  const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.fail.kind === 'fail');
+  if ((d.effect === 'bandages' || d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
+  if (d.effect === 'map' && gate) helps.push('risky check');
+  if (d.effect === 'salts') { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next injury kills'); }
+  return { counters, helps };
 }
 
 /** One row of a merc's item picker (both UIs): every item the Arsenal unlocked that it could carry, pickable or greyed with why. */
-export interface ItemOption { id: string; k: number; name: string; tier: number; who: string; text: string; cost: Record<string, number>; costText: string; ok: boolean; why: string; answers: string[]; picked: boolean }
+export interface ItemOption { id: string; k: number; name: string; tier: number; who: string; text: string; cost: Record<string, number>; costText: string; ok: boolean; why: string; counters: string[]; helps: string[]; picked: boolean }
 export function itemOptions(s: GameState, unit: string): ItemOption[] {
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), m = findMerc(s, unit);
   if (!q || !m || !itemSlots(q)) return [];
   const picked = s.quest.plan.items?.[unit];
   return unlockedItems(s).filter(d => canCarry(m, d)).map(d => {
     const p = canPack(s, q, unit, d);
-    return { id: d.id, k: BATTLE_ITEMS.indexOf(d) + 1, name: d.name, tier: d.tier, who: d.who, text: d.text, cost: p.cost, costText: packText(p.cost), ok: p.ok || picked === d.id, why: picked === d.id ? '' : p.why, answers: answers(s, q, d, unit), picked: picked === d.id };
+    return { id: d.id, k: BATTLE_ITEMS.indexOf(d) + 1, name: d.name, tier: d.tier, who: d.who, text: d.text, cost: p.cost, costText: packText(p.cost), ok: p.ok || picked === d.id, why: picked === d.id ? '' : p.why, ...answers(s, q, d, unit), picked: picked === d.id };
   });
 }
 

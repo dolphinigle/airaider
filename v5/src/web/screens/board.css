@@ -49,6 +49,9 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-types { position: absolute; top: var(--s1); left: var(--s1); display: flex; gap: var(--s1); }
 .qb-mods { position: absolute; top: var(--s1); right: var(--s1); display: flex; gap: var(--s1); }
 .qb-types .k-chip, .qb-mods .k-chip { background: var(--panel); }
+/* D-1000: a mod chip with its star row under it, the stars in their rarity colour (D-0996) on a panel so they read on the foe art */
+.qb-modchip { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; }
+.qb-modchip .sr { padding: 0 2px; border-radius: var(--r-sm); background: var(--panel); }
 .qb-ribbon { position: absolute; right: var(--s1); bottom: var(--s1); display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-pill);
   background: var(--focus); border: 2px solid var(--dark); font-size: var(--i-md); font-family: "Game Emoji", var(--body); box-shadow: var(--sh1); }
 
@@ -155,5 +158,7 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-iopt.picked { border-color: var(--ok); }
 .qb-iopt.dim, .qb-iopt:disabled { background: var(--sunk, var(--panel)); cursor: default; }
 .qb-iname { font-weight: 700; }
-.qb-ians { color: var(--ok); font-weight: 600; }
+.qb-itag { justify-self: start; padding: 0 var(--s1); border-radius: var(--r-sm); font-weight: 700; }
+.qb-itag.counters { color: var(--ok); background: var(--ok-soft); } /* D-1001: switches one of the card's mods off */
+.qb-itag.helps { color: var(--ink); background: var(--hair); }      /* D-1001: indirect help against the card */
 .qb-iwhy { color: var(--bad); }

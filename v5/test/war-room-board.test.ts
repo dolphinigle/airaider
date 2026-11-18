@@ -30,13 +30,13 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
     expect(diffs(s)).toEqual(['easy', 'easy', 'easy']);
     expect(lockedPlaces(s).map(l => [l.difficulty, l.next])).toEqual([['medium', false], ['hard', false], ['nightmare', false]]);
     expect(lockedPlaces(s)[0]!.line).toMatch(/Medium Quests upgrade/);
-    expect(lockedPlaces(s)[1]!.line).toMatch(/Hard Quests upgrade \(War Room tier 2\)/);
-    expect(lockedPlaces(s)[2]!.line).toMatch(/Nightmare Quests upgrade \(War Room tier 3\)/);
+    expect(lockedPlaces(s)[1]!.line).toMatch(/Hard Quests upgrade \(War Room tier 3\)/);
+    expect(lockedPlaces(s)[2]!.line).toMatch(/Nightmare Quests upgrade \(War Room tier 4\)/);
     s = skip(s);
     expect(diffs(s)).toEqual(['easy', 'easy', 'easy']);
   });
 
-  it('with Medium quests bought the board holds easy, easy, medium; with Hard quests (tier 2) easy, medium, hard; the place reads "next week" until then', () => {
+  it('with Medium quests bought the board holds easy, easy, medium; with Hard quests (tier 3, D-1006) easy, medium, hard; the place reads "next week" until then', () => {
     let s = openMedium(newGame({ seed: 4 }));
     expect(lockedPlaces(s)[0]).toMatchObject({ difficulty: 'medium', next: true });
     s = skip(s);
@@ -48,11 +48,11 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
     expect(lockedPlaces(s).map(l => l.difficulty)).toEqual(['nightmare']);
   });
 
-  it('the upgrades are War Room nodes: Medium quests at the tier-1, Hard quests at the tier-2 and Nightmare quests at the tier-3 upgrade price', () => {
+  it('the upgrades are War Room nodes: Medium quests at the tier-1, Hard quests at the tier-3 and Nightmare quests at the tier-4 upgrade price (D-1006)', () => {
     const med = nodeDef('War Room', MEDIUM_NODE)!, hard = nodeDef('War Room', HARD_NODE)!, nm = nodeDef('War Room', NIGHTMARE_NODE)!;
-    expect([med.tier, hard.tier, nm.tier]).toEqual([1, 2, 3]);
+    expect([med.tier, hard.tier, nm.tier]).toEqual([1, 3, 4]);
     expect(nodeCost('War Room', med, 0)).toEqual(nodeCost('Infirmary', nodeDef('Infirmary', 'special:Patient beds')!, 0)); // D-0801: the tier-1 upgrade price
-    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.otherNode[2], gold: P.base.cost.other![2]![1] });
+    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.otherNode[3], gold: P.base.cost.other![3]![1] });
   });
 });
 

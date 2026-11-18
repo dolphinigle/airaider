@@ -1103,7 +1103,7 @@
        "spirits"
       ]
      ],
-     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, and the coatings",
+     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, the Melee poisons and Coating: Melting",
      "flagged": false
     }
    ]
@@ -2158,7 +2158,7 @@
        "spirits"
       ]
      ],
-     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, and the coatings",
+     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, the Melee poisons and Coating: Melting",
      "flagged": false
     }
    ]
@@ -5476,7 +5476,7 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the Medium quests upgrade turns one easy card into a medium, the tier-2 step makes it one easy and two medium, the Hard quests upgrade turns a medium into the weekly hard quest, the Squads of three upgrade opens quests for three (never the easy one), the Nightmare quests upgrade a standing nightmare quest. No consumption."
+    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder: the tier-1 Medium quests upgrade turns one easy card into a medium (two easy, one medium), the tier-2 step makes it one easy and two medium, the tier-3 Hard quests upgrade turns a medium into the weekly hard quest (easy, medium, hard), the Squads of three upgrade opens quests for three (never the easy one), the tier-4 Nightmare quests upgrade a standing nightmare quest. No consumption."
    },
    "upgrades": [
     {
@@ -5497,12 +5497,12 @@
     {
      "kind": "special",
      "name": "Hard quests",
-     "tier": 2
+     "tier": 3
     },
     {
      "kind": "special",
      "name": "Nightmare quests",
-     "tier": 3
+     "tier": 4
     }
    ],
    "prestigeBonus": "",
@@ -5560,12 +5560,12 @@
     },
     {
      "kind": "special",
-     "name": "Coatings",
+     "name": "Poisons",
      "tier": 3
     },
     {
      "kind": "special",
-     "name": "Charms",
+     "name": "Blessings",
      "tier": 3
     },
     {
@@ -5575,7 +5575,7 @@
     },
     {
      "kind": "special",
-     "name": "Coating: Corrosive",
+     "name": "Coating: Melting",
      "tier": 4
     },
     {

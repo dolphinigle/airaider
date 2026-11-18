@@ -3,20 +3,19 @@ You write character cards for a fantasy mercenary game. People talk plainly, as 
 
 === user
 A character's card: an elf man, once a sailor. How they were met: a chained smuggler from the river docks.
-Traits: Diligent.
+Traits: Sharp-eyed, Brave, Reckless, Deceitful.
 They already know Roguery (locks, traps and sneaking), Doctor (wounds and sickness).
-work: the two other skills that fit them best, from: Leadership (leading people), Mining (digging and rock), Athletics (climbing and running), Negotiation (talk and bargains).
-battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
-room: their room's style, from: Rustic, Elven, Martial.
+work: the other skill that fits them best, from: Negotiation (talk and bargains), Intimidation (threats).
+room: their room's style, from: Japanese, Elven, Ancient.
 background: their exact former trade in one or two words, a specific kind of sailor.
-name: a given name that fits them, starting with Ve.
+name: a given name that fits them, starting with Ti.
 Archetypes that fit them, and how each talks:
-- disciplinarian: clipped; points out mess, lateness and slouching
-- by-the-book: stiff and proper, "sir"; lives by orders and the rules
-- control freak: fussy and bossy; rearranges your things, wants everything planned
-- mad scientist: excited, cackles; itching to experiment on whatever is nearby
-- obsessive: intense, keeps coming back to one thing; asks if you have any
-- earnest rookie: eager, a bit loud; keen to prove themselves
+- tough survivor: short, dry and unbothered; gets by on very little
+- blood knight: cheerful about fighting; bored by anything that isn't a fight
+- bad boy: cocky, grins; scorns rules and anyone who follows them
+- death seeker: calm and flat, careless about danger; volunteers for the worst job
+- stepford smiler: very bright and a bit too fast; insists all is well
+- two-faced: sweet to your face; fishes for gossip about the others
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -32,7 +31,6 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "additionalProperties": false,
  "required": [
   "work",
-  "battle",
   "room",
   "background",
   "name",
@@ -49,22 +47,8 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "Leadership",
-     "Mining",
-     "Athletics",
-     "Negotiation"
-    ]
-   },
-   "minItems": 2,
-   "maxItems": 2
-  },
-  "battle": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Magic",
-     "Ranged"
+     "Negotiation",
+     "Intimidation"
     ]
    },
    "minItems": 1,
@@ -73,9 +57,9 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "room": {
    "type": "string",
    "enum": [
-    "Rustic",
+    "Japanese",
     "Elven",
-    "Martial"
+    "Ancient"
    ]
   },
   "background": {
@@ -89,12 +73,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "disciplinarian",
-     "by-the-book",
-     "control freak",
-     "mad scientist",
-     "obsessive",
-     "earnest rookie"
+     "tough survivor",
+     "blood knight",
+     "bad boy",
+     "death seeker",
+     "stepford smiler",
+     "two-faced"
     ]
    },
    "minItems": 1,
@@ -106,12 +90,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "voice": {
    "type": "string",
    "enum": [
-    "disciplinarian",
-    "by-the-book",
-    "control freak",
-    "mad scientist",
-    "obsessive",
-    "earnest rookie"
+    "tough survivor",
+    "blood knight",
+    "bad boy",
+    "death seeker",
+    "stepford smiler",
+    "two-faced"
    ]
   },
   "speech": {

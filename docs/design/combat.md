@@ -33,8 +33,8 @@ A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the firs
 
 | Class | Attribute | Its one attack | Built in | Place in the squad (D-0583) | Cooldown, %/s (E-0207) |
 |---|---|---|---|---|---|
-| Melee | STR | hits the front foe; touches (Thorns) | Tough: takes 20% less damage | +10% damage at the front, −10% behind | 2.4 s, 160 |
-| Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | −10% damage at the front, +10% behind | 1.5 s, 195 (D-0582, was 205) |
+| Melee | STR | hits the front foe; Thorns reflects it | Tough: takes 20% less damage | +10% damage at the front, −10% behind | 2.4 s, 160 |
+| Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); Thorns reflects it (D-1001) | −10% damage at the front, +10% behind | 1.5 s, 195 (D-0582, was 205) |
 | Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | none | 5 s, 110 to each foe |
 | Spirit | CHA | hits the front foe (Spirit damage, D-0633) | its move helps the squad; a Spirit merc is never healed or warded | none | 3.5 s, 110 |
 | No combat skill (D-0631) | its best skill's | an improvised attack: the class its best skill's attribute pairs with (STR Melee, DEX Ranged, INT Magic, CHA Spirit; CON, which no class pairs with, Melee), a move from that class's pool, at half effectiveness | its class's, at half | its class's | its class's |
@@ -114,21 +114,28 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 - **Melee and Ranged hits are Physical** (a conversion mod changes it; an improvised attack's type is its class's, D-0631). **A Magic merc's type is picked by the AI** from two dealt when the merc is made (D-0562: the designer, "for most attacks just make it so you ASK the ai to pick the damage element or something."), the engine's first until the call lands, and kept for life. **A Spirit hit is Spirit** (D-0633, the designer: "no damage type should just be ... physical, spirit, frost, lightning, fire, and dark"; replaces D-0561 item 5's untyped Spirit). Six types, `DAMAGE_TYPES`: Physical, Spirit, Frost, Lightning, Fire, Dark (Chaos in the engine). Spirit is weak / resisted / immune like the others: an Unknown quest's dealt pair may name it; the five fixed families keep their pairs, so against them Spirit is neutral. Magic's elements stay four. The Element quality of Materials and relics uses the same six names (D-0635). Only a foe's hit is untyped (never shown).
 - **Dodge, no accuracy:** a merc's dodge (Short, the Evasive mod; base 0) is rolled per foe hit it takes (D-0293). Foes have no dodge; Evasive is their version (D-0315).
 - **Crits:** 5% base (Sharp-eyed +5%, Keen +10%), ×2, rolled once an attack (D-0294).
-- **Type multipliers** (sketch): Weak +50% damage taken, Resistant −50%, Immune none (D-0295, D-0315).
+- **Type multipliers** (D-1000): Weak x2, Resist by its star (x0.7 at 1★ to x0.01 at 5★); no Immune.
 
 ## Battle mods (the quest's traits)
 
-Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). Each scales its quest's foe HP and damage by a measured factor (D-0998, E-0371's even-threat fit on the break-even budget: Swarm 1.5, Single target 0.86, Evasive 0.96, Thorns 1.09, Regenerating 0.745; was Swarm 1.18, Single target 0.95, Regenerating 0.9, the rest 1, E-0039 round 7). The mechanics are harsh so the answer matters (an unanswered mod costs a squad about a third of its break-even budget on a hard card) and the threat factor gives it back to the foes' size.
+Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). **D-1000, D-1001: every starred mod has a star** (1 to 5, by difficulty: easy 1★, medium 1 to 1½★, hard 3★, nightmare 4★, half a star of spread; `P.quest.modStar`), its bite growing steeply with it (`P.fight.modStars`, the Quest Rework artifact v18 section 7). Each mod has a direct counter that switches it off (a Melee poison on the foe its carrier hits, or a Spirit blessing quest-wide) and indirect help from other items (quests.md "Battle items"). A few mods still scale their quest's foe HP and damage (`P.fight.modThreat`: Single target 0.86, Volatile 0.6, Venomous 0.75, E-0372). Readings: D-1008.
 
-| Battle mod | The foes | Wants (D-0556 item 7) |
+| Battle mod | The foes, 1★ / 2★ / 3★ / 4★ / 5★ | Counter (helps) |
 |---|---|---|
-| Swarm | 5 foes, the fight's strength split five ways | Magic (hits every foe) |
-| Single target | 1 foe holding the whole strength | Melee and Ranged |
-| Evasive | the next hit on each foe deals 90% less, renewed every 2.5 s (D-0998; was 75% every 4 s) | Ranged (never dodged); slow hits suffer; Coating: Paralysis |
-| Thorns | each touching hit hurts its attacker 100% of the foe's hit (D-0998; was 40%) | hurts Melee and no-skill mercs; Coating: Barbs |
-| Regenerating | foes heal 9% of max HP a second (D-0998; was 4.5%, D-0575) | focused hits; Withering Blast, Wounding and Coating: Venom stop it |
+| Regenerating | heal 5 / 10 / 20 / 40 / 80% of max HP a second | Withering rite (Arcana; Withering Blast and Wounding stop it a while) |
+| Vampiric | heal 10 / 20 / 40 / 80 / 160% of the damage their hits deal | Venom |
+| Evasive | the next hit on each foe cut 40 / 60 / 80 / 90 / 95%, back every 5 / 4 / 3 / 2 / 1 s | Paralytic Poison (Ranged and item shots are never cut) |
+| Thorns | each Melee or Ranged hit hurts its attacker 50 / 100 / 200 / 400 / 800% of the foe's hit | Corrosive Poison (Magic, Spirit, item shots) |
+| Mirrored | the same for Magic and Spirit hits | Null ward (Melee and Ranged) |
+| Volatile | a slain foe bursts on the front merc for 10 / 20 / 40 / 80 / 160% of its max HP | Numbing Poison (Padded jack) |
+| Ethereal | take 30 / 50 / 70 / 85 / 95% less Physical damage | Soulbane Poison (elemental damage) |
+| Venomous | hits poison a merc for 2 / 4 / 8 / 16 / 32% of its max HP a second (3 s) | Purifying incense (Healing draught, Bandages) |
+| Ambush | the squad at half speed for the first 3 / 5 / 8 / 12 / 20 s | Vigil charm (Padded jack, Smelling salts) |
+| Swarm | 5 foes, the first a Guardian with 2 / 3 / 5 / 8 / 12x a foe's HP, the damage dealers behind it | the Bombs and Explosion hit every foe |
+| Single target | 1 foe holding the whole strength (no star) | Arcana, Whetstone, Healing draught |
 | Boss | one bigger foe in the quest's last fight | none needed; Slayer helps |
-| Weak / Resistant / Immune to X | from the family (below): x1.5 / x0.7 / x0.35 (D-0998; resist and immune were x0.5 / x0) | deal X / avoid X |
+| Weak to X | from the family: x2, no star (D-1000) | deal X; the X Bomb |
+| Resist X | from the family: x0.7 / 0.5 / 0.3 / 0.1 / 0.01 (Immune folds into the top stars) | avoid X; a bomb of another element |
 
 - **Matchup chips** (D-0561 item 9): one pure engine function (`matchups`) reads the fields the fight reads (class rule, move, mods, damage type) and says good or bad with a reason for a merc on a quest; both UIs show them in the squad picker, and the quest card says which classes each trait wants (`traitWants`). A chip exists only where a fight rule does; a hard quest gives Spirit's healing moves a "long quest" chip.
 - **Most fights have 2–4 foes;** Swarm makes 5, Single target 1 (D-0295, D-0310).
@@ -148,7 +155,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Humanoid | Chaos (Dark) | Fire |
 | Unknown | the engine deals about 3 balanced pairs or none; the AI picks one | |
 
-- **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
+- **No Immune roll** (D-1000): the Resist's star sets its cut, x0.1 and x0.01 at the top stars (was: some hard quests' Resist became Immune, D-0310).
 - **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
 - **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; the hits went to 2.9 for the overkill the bigger hits waste, then back to 3.0 in D-0582's pass after Spirit's help, the Magic prices and D-0583's place passive made play easier; were 0.55 and 2.0 on E-0207). **Each fight's foes take its share of the quest's enemy budget** (D-0604; quests.md "Length"): HP and hits × budget ÷ (normal fights + 1.2), the boss fight × 1.2 of that (`bossShare`; was the boss fight's HP × 1.4 with its hits kept, the coordinator's ruling on E-0207 for D-0556 item 8, and a per-fight `difficultyThreat`). Fewer fights on harder quests, so each hard fight is stronger.
 - **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
@@ -173,7 +180,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 The engine's events carry everything the stage draws, so no UI reads the engine again:
 - `fightStart`: every unit in its place (side, name, HP, max HP, its cooldown and when its first attack comes; a merc's class, move, type; a foe's boss flag) and the clock's start.
 - `act`: one action: the unit, its move, attack or counter, its class and type, every hit (target, amount, HP after, crit, dodged, down, the reason tags of the rules that fired: crit, tough, evasive, weak/resists/immune, ward, cleave, thorns, clock, a mod's name), its help (heals and wards with their size, attack bars pushed or rallied with the target's new ready time) and its own next ready time. Its `text` is the one log line.
-- `heal` (a Regenerating foe once a second; D-0324's patch-up after a won fight), `down`, `clock`, and `fightEnd` with the outcome and the result card: damage dealt, taken and healed (heals and ward soaked) per merc. The text UI prints the result as a table.
+- `heal` (a Regenerating foe once a second, a Vampiric foe's drink; D-0324's patch-up after a won fight), `hurt` (D-1001: a poison's tick on a foe, a Venomous poison on a merc, a Volatile burst; its `cause`), `down`, `clock`, and `fightEnd` with the outcome and the result card: damage dealt, taken and healed (heals and ward soaked) per merc. The text UI prints the result as a table.
 
 ## Not in v5
 

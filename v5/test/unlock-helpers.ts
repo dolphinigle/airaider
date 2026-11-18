@@ -18,14 +18,14 @@ export const bedsInfirmary = (pos: number): BuildingState => openBeds(makeBuildi
 /** D-0799 item 1: the mercs' own relic slots open, as if the ladder's first relic prize were paid. */
 export const openEquip = (s: GameState): GameState => { s.base.prestige.rungs = Math.max(s.base.prestige.rungs ?? 0, firstRelicRung() + 1); return s; };
 /** D-0804: the War Room's Hard quests upgrade bought (the weekly board holds the hard quest). */
-/** D-0991 (the Quest Rework's ladder): the War Room's Medium quests upgrade bought (two easy cards and a medium; at tier 2 one easy and two medium). */
+/** D-0991, D-1006 (the Quest Rework's ladder): the War Room's tier-1 Medium quests upgrade bought (two easy cards and a medium; at tier 2 one easy and two medium). */
 export const openMedium = (s: GameState): GameState => { const b = s.base.buildings['War Room']; if (b) b.nodes['special:Medium quests'] = 1; return s; };
-/** D-0991: Hard quests sits at the War Room's tier 2, after Medium quests: the board is easy, medium, hard. */
-export const openHard = (s: GameState): GameState => { const b = s.base.buildings['War Room']; if (b) { Object.assign(b.nodes, { t2: 1, 'special:Medium quests': 1, 'special:Hard quests': 1 }); b.tier = Math.max(b.tier, 2) as 2 | 3 | 4; } return s; };
-/** D-0804: the War Room at tier 3 with Hard quests and Nightmare quests bought (a standing nightmare is dealt). */
+/** D-1006: Hard quests sits at the War Room's tier 3, after Medium quests: the board is easy, medium, hard. */
+export const openHard = (s: GameState): GameState => { const b = s.base.buildings['War Room']; if (b) { Object.assign(b.nodes, { t2: 1, t3: 1, 'special:Medium quests': 1, 'special:Hard quests': 1 }); b.tier = Math.max(b.tier, 3) as 3 | 4; } return s; };
+/** D-0804, D-1006: the War Room at tier 4 with Hard quests and Nightmare quests bought (a standing nightmare is dealt). */
 export const openNightmare = (s: GameState): GameState => {
   const b = s.base.buildings['War Room'];
-  if (b) { Object.assign(b.nodes, { t2: 1, t3: 1, 'special:Medium quests': 1, 'special:Hard quests': 1, 'special:Nightmare quests': 1 }); b.tier = Math.max(b.tier, 3) as 3 | 4; }
+  if (b) { Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1, 'special:Medium quests': 1, 'special:Hard quests': 1, 'special:Nightmare quests': 1 }); b.tier = 4; }
   return s;
 };
 /** D-0991: a new game whose first board was dealt with Medium quests bought (easy, easy, medium). */

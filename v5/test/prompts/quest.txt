@@ -2,16 +2,16 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A quest card on the company's board. Foes: something nobody can name. Place: the north road. The card may mention lantern or teeth, as things found there.
+A quest card on the company's board. Foes: something nobody can name. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
 
-mods: the fight twist that fits best, from: Swarm (many weak foes), Single target (one big foe), Evasive (foes that are hard to hit), Regenerating (foes that heal).
-checks: the two skills the squad uses on the way, fitting the place, from: Nature (plants and weather), Crafting (making and mending).
-pair: what these strange foes are weak to and resist, from: "no weakness, no resistance", "weak to dark, resists lightning", "weak to fire, resists dark", "weak to physical, resists dark".
-foes: two different foe names, singular, one to three words each, as "Bone Hound".
-boss: the boss's name, one to three words, built on the word Prophet.
+mods: the fight twist that fits best, from: Mirrored (foes that reflect spells), Thorns (foes that hurt whoever hits them), Ambush (foes that strike first), Single target (one big foe).
+checks: the skill the squad uses on the way, fitting the place, from: Nature (plants and weather), Athletics (climbing and running), Leadership (leading people), Tailoring (cloth and sewing), Lore (old writing and riddles).
+pair: what these strange foes are weak to and resist, from: "no weakness, no resistance", "weak to fire, resists lightning", "weak to dark, resists frost", "weak to lightning, resists dark".
+foes: three different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Captain.
 title: the card's headline, two to four words naming the foes, the place or the prize.
-hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: avenge someone. As: "Hunt the wolf that drags off the miller's goats!"
-drops: a line for each find, in this order: a common recruit; a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: escort someone through. As: "Bandits infest a deep cave rumoured full of riches!"
+drops: a line for each find, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
 
 === schema
 {
@@ -33,10 +33,10 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
    "items": {
     "type": "string",
     "enum": [
-     "Swarm",
-     "Single target",
-     "Evasive",
-     "Regenerating"
+     "Mirrored",
+     "Thorns",
+     "Ambush",
+     "Single target"
     ]
    },
    "minItems": 1,
@@ -48,19 +48,22 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
     "type": "string",
     "enum": [
      "Nature",
-     "Crafting"
+     "Athletics",
+     "Leadership",
+     "Tailoring",
+     "Lore"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "pair": {
    "type": "string",
    "enum": [
     "no weakness, no resistance",
-    "weak to dark, resists lightning",
-    "weak to fire, resists dark",
-    "weak to physical, resists dark"
+    "weak to fire, resists lightning",
+    "weak to dark, resists frost",
+    "weak to lightning, resists dark"
    ]
   },
   "foes": {
@@ -68,8 +71,8 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
    "items": {
     "type": "string"
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 3,
+   "maxItems": 3
   },
   "boss": {
    "type": "string"
@@ -85,8 +88,8 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
    "items": {
     "type": "string"
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   }
  }
 }

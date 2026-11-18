@@ -59,11 +59,10 @@ describe('E-0039 r7: even-threat battle mods and the Regenerating stall', () => 
   const s = played(2, 20);
   const q0 = s.quest.board[1]!;
 
-  it('a mod scales the foes by its threat', () => {
+  it('a mod scales the foes by its threat (E-0372: Volatile)', () => {
     const hp = (q: Quest): number => makeFoes(q, 0).reduce((a, f) => a + f.hp, 0);
-    const plain = hp({ ...q0, mods: [] }), swarm = { ...q0, mods: ['Swarm'] } as Quest;
-    swarm.nodes = swarm.nodes.map(n => (n.kind === 'fight' ? { ...n, foes: q0.nodes[0]!.kind === 'fight' ? q0.nodes[0]!.foes : 3 } : n));
-    expect(hp(swarm) / plain).toBeCloseTo(P.fight.modThreat.Swarm!, 1);
+    const plain = hp({ ...q0, mods: [] }), vol = { ...q0, mods: ['Volatile'] } as Quest;
+    expect(hp(vol) / plain).toBeCloseTo(P.fight.modThreat.Volatile!, 1);
   });
 
   it('the estimate reads a stall when the squad cannot outpace a lone foe\'s regeneration', () => {
