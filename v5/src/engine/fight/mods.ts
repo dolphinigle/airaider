@@ -36,3 +36,12 @@ export function modText(mod: string, star: number): string {
     default: return '';
   }
 }
+
+/** D-1000: a card's mods as chips for both UIs, in card order: the mod, its star (null: unstarred, Single target) and its bite in words. */
+export interface ModChip { mod: string; star: number | null; text: string }
+export function modChips(q: Pick<Quest, 'mods' | 'stars'>): ModChip[] {
+  return q.mods.filter(m => m !== 'Boss').map(m => {
+    const starred = m !== 'Single target', star = starred ? modStar(q, m as StarredMod) : null;
+    return { mod: m, star, text: modText(m, star ?? 1) };
+  });
+}

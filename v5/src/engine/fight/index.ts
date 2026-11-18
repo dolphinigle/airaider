@@ -14,7 +14,7 @@ import { abilityLevel, attackOf, bestSkill, hasTrait, maxHp, styleOf, workingLev
 import { startHpShare } from '../events/read';
 import { rulesFor, rulesOf } from './classes';
 import { modStar, modValue, starValue } from './mods';
-export { modStar, modValue, modText, starValue } from './mods';
+export { modChips, modStar, modValue, modText, starValue, type ModChip } from './mods';
 
 import { runFight } from './sim';
 export { runFight } from './sim';

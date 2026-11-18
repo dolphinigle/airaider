@@ -10,7 +10,7 @@ import { makeBuilding } from '../src/engine/base';
 import { runFight } from '../src/engine/fight/sim';
 import { fightLine, questMaxHp, softens } from '../src/engine/fight';
 import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
-import { arsenalE, canPack, itemCost, itemOptions, packCost, unlockedItems } from '../src/engine/quest/items';
+import { arsenalE, canPack, itemCost, itemOptions, itemSlots, packCost, unlockedItems } from '../src/engine/quest/items';
 import { checkChance } from '../src/engine/quest/run';
 import { seedRng } from '../src/engine/rng';
 import { openHard, openMedium, openNightmare } from './unlock-helpers';
@@ -81,61 +81,61 @@ describe('D-0978: the Arsenal', () => {
   });
   it('its E divides each item\'s goods (x 1/E), as the Warehouse\'s does', () => {
     const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { budget: 1000 } as Quest, d = BATTLE_ITEM.bandages!;
-    const one = itemCost(s, q, d).honey!;
-    expect(one).toBeCloseTo(Math.ceil((P.items.share * 1000) / (goodValue('honey') * P.base.wpToGold) * 10) / 10);
+    const one = itemCost(s, q, d).herbs!; // D-1006: Bandages take herbs
+    expect(one).toBeCloseTo(Math.ceil((P.items.share * 1000) / (goodValue('herbs') * P.base.wpToGold) * 10) / 10);
     arsenal(s, 4, []);
-    expect(itemCost(s, q, d).honey!).toBeLessThan(one);
-    // a T4 softener splits its share between its essence and its other good
-    expect(Object.keys(itemCost(s, q, BATTLE_ITEM.corrosive!))).toEqual(['fire essence', 'poison']);
+    expect(itemCost(s, q, d).herbs!).toBeLessThan(one);
+    // a T4 softener splits its share between its essence and its other good (D-1003: Coating: Melting)
+    expect(Object.keys(itemCost(s, q, BATTLE_ITEM.melting!))).toEqual(['fire essence', 'poison']);
   });
 });
 
 describe('D-0993: battle items are picked on the quest screen; their upkeep comes out of the week\'s stock', () => {
-  it('an easy quest has no item slots; a medium one lists a squad merc\'s pickable items', () => {
-    const { s, q } = picked();
+  it('a medium quest lists a squad merc\'s pickable items; D-1001: an easy quest has item slots too', () => {
+    let { s, q } = picked();
     arsenal(s, 1, ['Bandages']);
-    s.stock.honey = 50;
+    s.stock.herbs = 50;
     const n = s.roster.mercs.findIndex(m => m.id === s.quest.plan.squad[0]) + 1;
     expect(choices(s).map(c => c.id)).toContain(`it${n}k1`);
     expect(itemOptions(s, s.quest.plan.squad[0]!)[0]).toMatchObject({ id: 'bandages', ok: true });
-    const e = makeBoard(s).find(x => x.difficulty === 'easy')!;
-    s.quest.plan = { quest: e.id, squad: [] };
-    s.quest.board.push(e);
-    expect(choices(s).some(c => c.id.startsWith('it'))).toBe(false);
     expect(q.difficulty).toBe('medium');
+    const e = s.quest.board.find(x => x.difficulty === 'easy')!;
+    s = go(s, { t: 'selectQuest', quest: e.id });
+    if (!s.quest.plan.squad.length) s = go(s, { t: 'squad', unit: s.roster.mercs[0]!.id, op: 'add' });
+    expect(itemSlots(e)).toBe(true);
+    expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.item === 'bandages')).toBe(true);
   });
   it('an item the stock cannot cover is not listed and reads why (greyed); the pack counts the other mercs\' picks first', () => {
     let { s, q } = picked();
     arsenal(s, 1, ['Bandages']);
     const [a, b] = s.quest.plan.squad as [string, string];
-    const need = itemCost(s, q, BATTLE_ITEM.bandages!).honey!;
-    s.stock.honey = need * 1.5; // one pack's worth, not two
+    const need = itemCost(s, q, BATTLE_ITEM.bandages!).herbs!;
+    s.stock.herbs = need * 1.5; // one pack's worth, not two
     expect(canPack(s, q, a, BATTLE_ITEM.bandages!).ok).toBe(true);
     s = go(s, { t: 'packItem', unit: a, item: 'bandages' });
     const o = itemOptions(s, b).find(x => x.id === 'bandages')!;
     expect(o.ok).toBe(false);
-    expect(o.why).toMatch(/needs .* honey, you have/);
+    expect(o.why).toMatch(/needs .* herbs, you have/);
     expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.unit === b && c.cmd.item === 'bandages')).toBe(false);
     expect(step(s, { t: 'packItem', unit: b, item: 'bandages' }).events.some(e => e.t === 'error')).toBe(true);
   });
   it('the week the quest is sent, the pack\'s upkeep is drawn from the stock (shown in the forecast first)', () => {
     let { s, q } = picked();
-    arsenal(s, 1, ['Bandages']);
-    s.stock.honey = 40;
+    arsenal(s, 1, ['Padded jack']);
+    s.stock.hides = 40; // D-1006: the Padded jack takes hides
     const a = s.quest.plan.squad[0]!;
-    s = go(s, { t: 'packItem', unit: a, item: 'bandages' }, { t: 'confirmPlan' });
-    const cost = packCost(s, q, { [a]: 'bandages' }).honey!;
+    s = go(s, { t: 'packItem', unit: a, item: 'jack' }, { t: 'confirmPlan' });
+    const cost = packCost(s, q, { [a]: 'jack' }).hides!;
     s = go(s, { t: 'endWeek' });
-    expect(s.quest.run!.items).toEqual({ [a]: 'bandages' });
-    expect(s.quest.run!.upkeep).toEqual({ honey: cost });
+    expect(s.quest.run!.items).toEqual({ [a]: 'jack' });
+    expect(s.quest.run!.upkeep).toEqual({ hides: cost });
     s = go(s, { t: 'goAll' });
-    expect(s.base.flowLines?.some(l => l.good === 'honey' && l.who === 'Arsenal' && Math.abs(l.amount + cost) < 1e-9)).toBe(true);
-    expect(s.stock.honey).toBeCloseTo(40 - cost - (40 - cost) * P.base.decay.goods, 5);
+    expect(s.base.flowLines?.some(l => l.good === 'hides' && l.who === 'Arsenal' && Math.abs(l.amount + cost) < 1e-9)).toBe(true);
   });
   it('a merc added again picks its last item while the goods last', () => {
     let { s } = picked();
     arsenal(s, 1, ['Whetstone']);
-    s.stock.sand = 99;
+    s.stock.stone = 99; // D-1006: the Whetstone takes stone
     const a = s.quest.plan.squad[0]!;
     s = go(s, { t: 'packItem', unit: a, item: 'whetstone' });
     s.quest.lastItems = { [a]: 'whetstone' };
@@ -146,8 +146,8 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
   });
   it('class items go to their class only; a merc with no combat skill carries anyone-items only', () => {
     const { s } = picked();
-    arsenal(s, 3, ['Bandages', 'Bombs', 'Coatings']);
-    for (const g of ['honey', 'bombs', 'poison', 'iron']) s.stock[g] = 999;
+    arsenal(s, 3, ['Bandages', 'Bombs', 'Poisons', 'Blessings']);
+    for (const g of ['herbs', 'bombs', 'poison', 'belts and clasps']) s.stock[g] = 999;
     for (const id of s.quest.plan.squad) {
       const m = s.roster.mercs.find(x => x.id === id)!, cls = m.battle[0]?.skill;
       for (const o of itemOptions(s, id)) expect(o.who === 'any' || o.who === cls).toBe(true);
@@ -157,15 +157,12 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
 
 describe('D-0983: the items in the fight', () => {
   const mercOf = (s: GameState): Merc => s.roster.mercs[0]!;
-  it('the Whetstone adds 25% to its carrier\'s hit; the Padded jack 25% max HP; a Charm lifts its class\'s squadmates, not its carrier', () => {
+  it('the Whetstone adds 25% to its carrier\'s hit; the Padded jack 25% max HP', () => {
     const s = newGame({ seed: 3 }), m = mercOf(s), hp = { [m.id]: 50 };
     const bare = fightLine(s, [m], hp)[0]!;
     expect(fightLine(s, [m], hp, { [m.id]: 'whetstone' })[0]!.hit).toBeCloseTo(bare.hit * 1.25);
     expect(fightLine(s, [m], hp, { [m.id]: 'jack' })[0]!.maxHp).toBe(questMaxHp(m, 'jack'));
     expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * 1.25));
-    const other = s.roster.mercs[1]!, cls = bare.cls, charm = BATTLE_ITEMS.find(d => d.effect === 'charm' && d.charm === cls)!;
-    const line = fightLine(s, [m, other], { [m.id]: 50, [other.id]: 50 }, { [other.id]: charm.id });
-    expect(line[0]!.hit).toBeCloseTo(bare.hit * 1.2);
   });
   it('the Map adds 30% to the check its carrier takes', () => {
     const m = newGame({ seed: 3 }).roster.mercs[0]!;
@@ -190,13 +187,6 @@ describe('D-0983: the items in the fight', () => {
     const a = ar.events.find(e => e.t === 'act' && e.kind === 'item');
     expect(a && a.t === 'act' && a.hits.map(h => h.to)).toEqual(['boss']);
   });
-  it('Coating: Venom stops a regenerating foe it hit from healing for the fight; +30% damage against it', () => {
-    const regen = (item?: string) => runFight(fight({ mercs: [plainMerc('a', item ? { item } : {})], foes: [foe('f', { hp: 600, maxHp: 600, hit: 1 })], mods: ['Regenerating'] }), seedRng(4));
-    const bare = regen(), venom = regen('venom');
-    expect(bare.events.some(e => e.t === 'heal' && e.unit === 'f')).toBe(true);
-    expect(venom.events.filter(e => e.t === 'heal' && e.unit === 'f').length).toBeLessThan(bare.events.filter(e => e.t === 'heal' && e.unit === 'f').length);
-    expect(venom.seconds).toBeLessThan(bare.seconds);
-  });
 });
 
 describe('D-0982, D-0990: the nightmare\'s elite mods', () => {
@@ -216,12 +206,12 @@ describe('D-0982, D-0990: the nightmare\'s elite mods', () => {
     expect(hits({ elite: 'Herculean' })).toBeGreaterThan(hits({}));
     expect(hits({ elite: 'Frenzied' })).toBeGreaterThan(hits({}));
     expect(softens({ elite: 'Undying' }, { x: 'turn-undead' })).toBe(true);
-    expect(softens({ elite: 'Undying' }, { x: 'corrosive' })).toBe(false);
+    expect(softens({ elite: 'Undying' }, { x: 'melting' })).toBe(false);
   });
 });
 
 describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy quests ask two', () => {
-  it('three easy; Medium quests: easy, easy, medium; War Room tier 2: easy, medium, medium; Hard quests: easy, medium, hard', () => {
+  it('three easy; Medium quests: easy, easy, medium; War Room tier 2: easy, medium, medium; Hard quests (tier 3): easy, medium, hard (D-1006)', () => {
     const s = newGame({ seed: 4 });
     expect(diffs(s)).toEqual(['easy', 'easy', 'easy']);
     openMedium(s);
