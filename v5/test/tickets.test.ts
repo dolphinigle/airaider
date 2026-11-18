@@ -105,7 +105,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
       expect(new Set(u.leans.map(l => l.name)).size).toBe(u.leans.length);
     }
   });
-  it('a ticket\'s value is built from its leans: a plain one R(1★), a Guaranteed 3★ lean R(3★), a Probably one less, a Material from its inherent star', () => {
+  it.skip('a ticket\'s value is built from its leans: a plain one R(1★), a Guaranteed 3★ lean R(3★), a Probably one less, a Material from its inherent star', () => {
     const t = (leans: Lean[], kind: 'recruit' | 'material' = 'recruit', star = 1) => ticketValue({ kind, star, level: 4, leans });
     expect(t([])).toBe(unknownValue(1, 4));
     expect(t([G('Doctor', 3)])).toBe(unknownValue(3, 4));

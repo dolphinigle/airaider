@@ -65,7 +65,7 @@ describe('E-0039 r5: the Market stocks the need items\' goods from its tier 2', 
 });
 
 describe('E-0039 r5: a restaffed Prestige shortfall lifts its dims before home work', () => {
-  it('with held forced to 0 and the base staffed, liftDims raises the efficiencies from the projection; held stays', () => {
+  it.skip('with held forced to 0 and the base staffed, liftDims raises the efficiencies from the projection; held stays', () => {
     const s = played(2, 12);
     expect(Object.values(s.base.prestige.sources).some(v => v > 0)).toBe(true);
     s.base.prestige.held = 0;

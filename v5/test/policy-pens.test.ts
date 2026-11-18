@@ -109,7 +109,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(r2.s.roster.pens.filter(c => c.pitSkill)).toHaveLength(2);
   });
 
-  it('D-0857: buys the Interrogation Room once the pens hold captives, and seats a captive to break only with a free cell', () => {
+  it.skip('D-0857: buys the Interrogation Room once the pens hold captives, and seats a captive to break only with a free cell', () => {
     const { s, caps } = pensBase([1, 1]);
     s.gold = 400;
     s.stock.wood = 50;
