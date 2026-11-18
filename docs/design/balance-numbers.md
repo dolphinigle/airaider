@@ -46,6 +46,35 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 - **What it shows, for the balancer:** a done kind's goods budget stays near 0.7-1.3 WP a merc a week all game, so a higher tier's dearer goods are drawn in fewer units; it dips when a tier opens (Lv 6 1.28 → Lv 7 0.92: six new kinds at 25% share the Morale), which the 25% opening share sets. Prestige staff reach all 9 places by Lv 21.
 - **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)", then "16: 26/3/12/5/6"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 5 / 6 at Lv 16 (manpower 26) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 26 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 3 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators).
 
+**Every source of Effectiveness** (designer, 2026-11-18: "what are ALL sources of effectiveness", "it should be tabled out too"). A building's Effectiveness E = 1 + its mods (base.md "Effectiveness E"; `buildingModParts` in `v5/src/engine/base/rules.ts`); sizes are today's `params.ts` values, the balancer's to move.
+
+| Source | Size today | Applies to | Opens | Cap | Costs |
+|---|---|---|---|---|---|
+| Tier steps | +5% each (`base.tierStepMod`) | the building | T2, T3, T4 steps (Lv 7, 12, 17) | 3 steps: +15% | Prestige held + goods + gold |
+| Toggles ("switched-on goods") | +25% each running (`base.toggleMod`) | the building | none at T1; T2+ (about one a tier) | about 3: +75% | its good drawn weekly (2× the good's value) |
+| Building relic | +3% a slot-score point (`base.relicModPerPoint`) | the building | one T2 upgrade opens every slot | +15% (`base.relicModCap`) | the relic |
+| Gold levels | +5% a level (`base.goldBranch.pct`) | the building | from Build | none (Prestige buildings 5 a step) | gold, ×1.5 a level |
+| Boosts | +5% a copy (`base.boost.pct`) | one good's tiles at one building | with the Library's research | none | Prestige held ×1.25 + gold ×1.5 a copy |
+| Forge upgrades | +25% each (`forge.upgradeMod`) | the Forge only | one a tier | 4 | bought for good |
+| Worker traits | Diligent +10%, Lazy −10%, a wanted trait +10% | that worker's work | recruits | per worker | none |
+| Warehouse | +10% a step, Guild Vaults +10% a level (8) | divides decay, not output | its build | — | Prestige + gold |
+| Passing | the Output event (`outputMult`); Prestige short dims (a penalty) | a building, a week | events / a Prestige shortfall | — | — |
+
+Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it caps the level W reads), training.
+
+**The target split over the sources** (Claude's first set, a typical production building; each row sums to the key table's target):
+
+| Lv | Target | Tier steps | Toggles | Relic | Gold levels | Boosts | Traits |
+|---|---|---|---|---|---|---|---|
+| 1 | 0% | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | 0% | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 20% | 0 | 0 | 0 | 10 | 5 | 5 |
+| 11 | 50% | 5 | 25 | 5 | 10 | 5 | 0 |
+| 16 | 100% | 10 | 50 | 10 | 15 | 10 | 5 |
+| 21 | 225% | 15 | 75 | 15 | 50 | 60 | 10 |
+
+What it shows: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from the gold sinks (gold levels, boosts) and traits; at Lv 21 the capped sources give 105%, so 110% must come from the endless gold sinks. Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
+
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
 **The proportion between the consumption types** at each level (designer, 2026-11-18): Lv 1 is 100% Morale; wages and decay are ignored as minor. Two types: Morale/Terror (Morale for mercs, Terror for thralls, one type) and Prestige. _To set._
