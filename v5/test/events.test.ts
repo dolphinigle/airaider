@@ -484,7 +484,7 @@ describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
     expect(line('out.farm.down.mild')).not.toMatch(/Answer:|Use it:/); // D-0597: no advice lines
   });
   it('the text UI shows the banner on the board and the base, the events on the report; none when none is in force', () => {
-    let s = newGame({ seed: 4 }), guard = 0;
+    let s = newGame({ seed: 1 }), guard = 0; // E-0376 (D-1022: no equipped slot is dealt, so every seed's dice moved): seed 4 has two events in force at week 3
     const text = (g: GameState): string => renderScreen(g, choices(g));
     expect(text(s)).not.toMatch(/\[GOOD\]|\[BAD\]/);
     while (s.week < 3 && guard++ < 3000) s = step(s, autoPick(s, choices(s))!.cmd).state;
