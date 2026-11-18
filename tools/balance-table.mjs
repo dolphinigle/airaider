@@ -59,12 +59,13 @@ console.log(`| ${head.join(' | ')} |\n|${head.map(() => '---').join('|')}|`);
 for (let L = 1; L <= 21; L++) {
   const tier = TIER_START.filter(s => L >= s).length, m = MANPOWER(L), p = P(L), share = lerp(MORALE_SHARE, L);
   const company = m * p, morale = company * share, prestige = company - morale;
-  const pStaff = Math.min((1 - share) * m, lerp(PRESTIGE_STAFF, L)), mStaff = MORALE_STAFF(L), squad = SQUAD(L);
+  // T1 has no toggles, so its Prestige is all staff work (no Prestige goods before T2)
+  const pStaff = tier === 1 ? prestige / p : Math.min((1 - share) * m, lerp(PRESTIGE_STAFF, L)), mStaff = MORALE_STAFF(L), squad = SQUAD(L);
   const pGoods = prestige - pStaff * p, producers = m - pStaff - mStaff - squad; // producers make the Morale and Prestige goods; the squad's quest WP buys the rest
   const pDone = pStaff <= PRESTIGE_BUILDINGS ? `${f(pStaff)} of ${PRESTIGE_BUILDINGS} = ${pct(pStaff / PRESTIGE_BUILDINGS)}` : `all ${PRESTIGE_BUILDINGS} + ${f(pStaff - PRESTIGE_BUILDINGS)} of ${PRESTIGE_PLACES - PRESTIGE_BUILDINGS} second Gladiator place`;
   const t0 = TIER_START[tier - 1], c = MORALE_OPEN + ((MORALE_PEAK - MORALE_OPEN) * (L - t0)) / (TIER_PEAK[tier - 1] - t0);
   const mEff = MORALE_EFF(L), mStaffWp = mStaff * BASE(L) * (1 + mEff); // a Morale staff works at the Morale buildings' Effectiveness; the goods come from producers at the full row
-  const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = mStaffWp / m / done;
+  const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaffWp) / m / done, staffBudget = mStaffWp / m / done; // the goods make up what the staff's lower-Effectiveness work leaves, so a row's Morale sums
   const wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a)), q = quest(wq, L), side = SIDE_PEG * q.expected,
     needMult = (PROGRESS_SHARE / (1 + SIDE_PEG) * company + q.spent) / (ODDS[wq] * q.spent), progress = q.expected + side; // needMult: the weekly quest's multiplier that would give the target share
   const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), pct(mEff), f(mStaffWp), f(prestige),
