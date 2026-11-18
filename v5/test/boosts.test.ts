@@ -255,7 +255,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
     expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
     expect(one).toMatch(/^Gold, again and again$/m);
-    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: \+5% wood effectiveness a level: ([1-9][\d.]*) → [1-9][\d.]* a week · ◆5 · 🪙 100 \[bo\d+g1\]$/m);
+    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: \+5% wood effectiveness a level: ([1-9][\d.]*) → [1-9][\d.]* a week · ◆5 · 🪙 150 \[bo\d+g1\]$/m);
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
     expect(mess).toMatch(/^ {4}\[#\] .+ Fried Mushrooms: \+2 base Food a merc while mushrooms is in stock · ! no mushrooms yet \(Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);

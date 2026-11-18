@@ -62,12 +62,12 @@ describe('the board (quests.md "The board")', () => {
     expect(s.report?.quest).toBeNull();
   });
 
-  it('levels are set from the world level (D-0521, D-0522: 5 + rungs / 5, clamped to the squad -2..+1; cards -1 / 0 / +1)', () => {
+  it('levels are set from the world level (D-0521, D-0522: 5 + rungs / 5, clamped to the squad -1..+1 (E-0371: was -2); cards -1 / 0 / +1)', () => {
     const s = openHard(newGame({ seed: 6 })); // D-0804: the hard card on
     levelUp(s, 8);
     for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 100 - attrTenths(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
     const levels = (rungs: number): number[] => { s.base.prestige.rungs = rungs; return makeBoard(s).map(q => q.level); };
-    expect(levels(0)).toEqual([5, 6, 7]);   // world 5, held at the squad - 2 (a strong squad on a poor base: a sure, poorer board)
+    expect(levels(0)).toEqual([6, 7, 8]);   // world 5, held at the squad - 1 (a strong squad on a poor base: a surer, poorer board)
     expect(levels(15)).toEqual([7, 8, 9]);  // world 8 inside the clamp
     expect(levels(20)).toEqual([8, 9, 10]); // world 9: the squad + 1, the top of the clamp (the easy card at the squad's level)
     expect(levels(40)).toEqual([8, 9, 10]); // world 13, held at the squad + 1
@@ -351,6 +351,7 @@ describe('a run (quests.md "A run")', () => {
     const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop)!.drop!;
     // two fights, the first holding a drop, then the rest
     q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 11, drop };
+    q.mods = []; q.level = 1; // E-0371: a fight the squad wins (the harsher mods can take this one)
     const x = withRun(s, q, [m.id]);
     advanceRun(x, []);
     const run = x.quest.run!;

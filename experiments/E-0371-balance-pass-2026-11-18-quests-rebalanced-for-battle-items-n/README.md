@@ -7,7 +7,7 @@ type: sim                 # sim | playtest | lab | judge | research
 question: Can quest odds by difficulty and pack (empty / wrong / right / right + matched) be brought to the Quest Rework's targets, with battle items actually packed in play, quests still the best gold road beside the Contracts Office and relic sales, and the repeatable gold levels a real sink?
 verdict: Playable and packing matters (a third of hard quests packed, right pack +25-50 points over empty, rungs at main's); the targets' empty ~10% is out of reach with D-0983's item sizes (39/35% medium/hard), an open design question (BT-014)
 decisions: [D-0998, D-0999]             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+commit: c494dfcf8 (benches; the final tree adds HABITS.deathCost 8, benched as 5b) 
 ---
 
 ## Question
@@ -133,6 +133,8 @@ manpower limit ahead (14.8 at week 30); after (main 22e464b8a and this tree): 8-
 week 40 (13/13.2), then 17 rungs from week 50 to 70 at the limit with 2-4k gold idle. The ladder's early gold and goods rungs paid for the
 Prestige buildings that carried the burst; without them the company reaches the manpower limit first, and the limit grows only 0.4 a rung,
 so no Prestige hand can be added: a Prestige/manpower lock. Held-out seeds 3-6 do not fall in (median 29.5 rungs against main's 28).
+
+**9. Suite and golden:** the WP golden's first difference is week 1's "done" snapshot on all six seeds (the easy quest's pay, 2.5 -> 3.2; none stuck), re-based; the full suite 976 tests: 975 passed, then the one rounding failure (a typed hit shown to a tenth) fixed and its file rerun green.
 
 ## Verdict
 

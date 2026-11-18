@@ -48,7 +48,7 @@ export const HABITS = {
   overManpower: 0,
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
   injuryCost: 0.4,        // a merc downed costs this × the easy quest's budget in the quest's value (E-0371: 0.5 -> 0.4 with easy's pay 2.5 -> 3.2, the same gold a down)
-  deathCost: 0,           // B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
+  deathCost: 8,           // E-0371: 0 -> 8 (packed hard quests killed 1.9 mercs per 100 weeks on held-out seeds and 7 in seed 3 x 240, 1 of 3 starters left; a grown merc is worth far more than 8 easy quests, D-0468); B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
   maxInjuriesToGo: 1,     // a merc with more injuries than this stays home
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
