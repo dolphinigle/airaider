@@ -40,6 +40,8 @@ The designer, verbatim, in order:
 7. **The Tavern's Glassware item moves to tier 3, and tea becomes a tier-4 good.** Claude suggested making glassware tier 4 (potion bottled in pottery) or a new tier-4 drink; the designer, verbatim: "glassware is a bit too simple for T4. i think we can move glassware to drink T3, and make tea into a T4 instead and make its recipe harder." So Drink reads T3 Beer, Wine, Glassware and T4 Liqueur, Tea, Iced drinks. Tea's recipe, the designer's: herbs + honey + milk + pottery at the Kitchen, one recipe (it was herbs with juice or honey).
 8. **The Contracts Office's tier-4 toggle draws tea** (named Tea service by Claude), replacing Gifts of jewelry (D-1026). The designer, verbatim: "contract office T4 should use tea. recipe: herb + honey + milk + pottery"
 
+9. **The Alchemy Lab's tier-3 toggle draws glassware, and the Kitchen's tier-3 toggle draws pottery.** The designer, verbatim: "change alchemy lab pottery T3 to glassware btw., and put pottery in kitchen T3 instead". So the Alchemy Lab reads T2 Coal Burner (coal) · T3 Glassware (glassware) · T4 Catalysts (dark essence), and the Kitchen T2 Firewood (wood) · T3 Crockery (pottery, named by Claude), replacing Iron Pots (iron tools) · T4 Ice Cellar (frost essence). This replaces point 6's Crucibles.
+
 ## Consequences
 
 - `docs/production-chains.html` carries all of it; `v5/src/engine/data/ledger.json` is ported from it and the toggle draws and goods' values are re-derived (E-0376). The Production Chains artifact is republished.
