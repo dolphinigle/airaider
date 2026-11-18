@@ -777,7 +777,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0898](D-0898-the-brawling-cage-needs-no-goods.md) | The Brawling Cage needs no goods again; the Entertainment need stays light on goods and heavy on workers | accepted | designer | 2026-11-17 |
 | [D-0899](D-0899-no-sparring-in-entertainment.md) | No Sparring (practice weapons) in the Entertainment need | accepted | designer | 2026-11-17 |
 | [D-0900](D-0900-wash-basins-use-pottery-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds wash basins, which use pottery | accepted | designer | 2026-11-17 |
-| [D-0901](D-0901-parchment-is-a-tier-3-good.md) | Parchment is a tier-3 good; games lose the parchment recipe and three parchment toggles move to tier 3 | accepted | designer | 2026-11-17 |
+| [D-0901](D-0901-parchment-is-a-tier-3-good.md) | Parchment is a tier-3 good; games lose the parchment recipe and three parchment toggles move to tier 3 | accepted, amended by D-1043 | designer | 2026-11-17 |
 | [D-0902](D-0902-the-warden-s-slope-softened-20-percent-takes-6-weeks.md) | The Warden's slope is softened; a 20% Warden takes 6 weeks, not 10 | accepted | designer | 2026-11-17 |
 | [D-0903](D-0903-thralls-draw-the-five-basics-as-an-always-on-ration.md) | Thralls draw the five tier-1 basics as an always-on weekly ration | accepted | designer | 2026-11-17 |
 | [D-0904](D-0904-the-pasture-s-feed-stays-two-recipes-per-good.md) | The Pasture's feed stays (vegetables or grain on each of its four goods); feed-flavored pictures later | accepted | designer | 2026-11-17 |
@@ -898,5 +898,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1035](D-1035-builder-readings-for-balance-pass-1-the-office-s-level-the-b.md) | Builder readings for balance pass 1: the office's level, the Broker's gold, item upkeep by tier, the rung table | accepted | claude | 2026-11-19 |
 | [D-1040](D-1040-a-toggle-s-step-is-a-tier-one-supplies-upgrade-a-tier-lifts-.md) | A toggle's step is a tier; one supplies upgrade a tier lifts a building's toggles; the War Room's and the office's W | accepted | claude | 2026-11-19 |
 | [D-1041](D-1041-the-tier-1-step-is-a-named-upgrade-the-forge-keeps-its-own-t.md) | The tier-1 step is a named upgrade; the Forge keeps its own tier step; the building relic's curve; gold levels gate on the building's tier | accepted | claude | 2026-11-19 |
-| [D-1042](D-1042-five-buildings-get-one-toggle-a-tier.md) | "The Hunter's Lodge, Workshop, Tailor, Smithy and Training Ground toggles: one a tier" | accepted | designer | 2026-11-19 |
+| [D-1042](D-1042-five-buildings-get-one-toggle-a-tier.md) | "The Hunter's Lodge, Workshop, Tailor, Smithy and Training Ground toggles: one a tier" | accepted, amended by D-1043 | designer | 2026-11-19 |
+| [D-1043](D-1043-a-toggle-draws-a-good-of-its-own-tier-parchment-is-tier-2-st.md) | "A toggle draws a good of its own tier; parchment is tier 2, steel tools tier 4" | accepted | designer | 2026-11-19 |
 <!-- index:end -->
