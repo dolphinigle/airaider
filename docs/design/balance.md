@@ -168,6 +168,7 @@ The bench's auto-player (`HABITS` in `v5/src/cli/policy.ts`) stands for a player
         - **Quests are a WP multiplier, the main driver of progress:** that is why production = consumption can hold throughout; the quests' surplus is what goes to progress.
         - **Captives, relics and drops are valued in gold, and gold in WP,** so a drop's value is deducted from the reward of the quest that drops it.
         - **Research is progress** (a one-time cost).
+        - **The WP to gold rate is a key tunable.** The designer, verbatim: "a key tunable is that you must decide what is the conversion rate from WP -> gold. 10? 100?" The balancer decides it; every gold number is a WP number times it.
 
    4. **The balancer sets the targets itself.** The designer, verbatim:
       > "no proposing target to me isnt the way to balance. instead, its what you should do. Ok here are key things that we want to setup as initial targets. Things like market price, supply request gold, quest gold, are LATER, they should be derived by how valuable gold is. same with wages. you are still missing the concept."

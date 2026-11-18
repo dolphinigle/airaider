@@ -36,6 +36,8 @@ The first set (Claude, 2026-11-18, in the walkthrough): increment 1.0 WP a level
 
 **Progression speed** (designer, 2026-11-18): the weeks a merc spends at each level; it sets every fixed, one-time cost (a cost = weeks of progression). _To set._
 
+**The WP to gold rate** (designer, 2026-11-18: "you must decide what is the conversion rate from WP -> gold. 10? 100?"): every gold number = its WP × the rate. Claude's set: 10 (a Lv 1 merc's week is 10 gold, the endgame company's about 12,600: readable at both ends; a unit's size keeps small goods in whole gold).
+
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
