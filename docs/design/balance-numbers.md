@@ -13,16 +13,16 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 
 **The production table** (balance.md section 3 step 3.3): merc WP a week = (1 + increment × (level − 1)) × (1 + target Effectiveness), rows only at the thresholds.
 
-| Level | Tier | Base WP (derived) | Target Effectiveness (tunable) | Merc WP a week (derived) | Progression WP (the key tunable) |
-|---|---|---|---|---|---|
-| 1 | T1 | 1 (fixed) | 0% (fixed) | 1 | 0 (fixed: the pressure from week 1) |
-| 2 | T1 | _from the increment_ | | | _to set: the pressure eased at once_ |
-| 6 | T2 | _from the increment_ | _to set_ | | _to set_ |
-| 11 | T3 | | _to set_ | | _to set_ |
-| 16 | T4 | | _to set_ | | _to set_ |
-| 21 | Endgame | | _to set_ | | _to set_ |
+| Level | Tier | Base WP (derived) | Target Effectiveness (tunable) | Merc WP a week = consumption at this level (derived) |
+|---|---|---|---|---|
+| 1 | T1 | 1 (fixed) | 0% (fixed) | 1 |
+| 2 | T1 | _from the increment_ | | |
+| 6 | T2 | _from the increment_ | _to set_ | |
+| 11 | T3 | | _to set_ | |
+| 16 | T4 | | _to set_ | |
+| 21 | Endgame | | _to set_ | |
 
-**The key tunable: how much progression the game gives** (production − consumption at each threshold; designer, 2026-11-18: "the keyt unable here is how much progression do we want to give"). _To set._
+**Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
