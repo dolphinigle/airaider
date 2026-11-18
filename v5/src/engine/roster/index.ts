@@ -52,7 +52,7 @@ export function newRoster(): RosterState {
 
 /**
  * D-0457: an attribute as it reads now, in whole tenths (a 10 is 100): rolled + race and trait shifts + injuries (D-0298, D-0305)
- * + the equipped relic's Attribute quality (D-0431), every part stored in tenths. `relic: false` leaves the relic out (the card's
+ * + its room's (cell's) relic's Attribute quality (D-1022), every part stored in tenths. `relic: false` leaves the relic out (the card's
  * "CON 11.3 (11.8 with the relic)").
  */
 export function attrTenths(m: Merc, a: Attr, relic = true): number {
@@ -66,7 +66,7 @@ export function attrTenths(m: Merc, a: Attr, relic = true): number {
  * skill factor 1 + 5% × (attribute − 10), the 1% a point effects); never saved.
  */
 export const attrFrom10 = (m: Merc, a: Attr): number => (attrTenths(m, a) - 100) / 10;
-/** D-0457: an attribute for the screens, one decimal: "11.3", or "11.3 (11.8 with the relic)" when the equipped relic moves it. */
+/** D-0457: an attribute for the screens, one decimal: "11.3", or "11.3 (11.8 with the relic)" when its room's relic moves it. */
 export function attrText(m: Merc, a: Attr): string {
   const own = attrTenths(m, a, false), all = attrTenths(m, a);
   return all !== own ? `${tenths(own)} (${tenths(all)} with the relic)` : tenths(own);
@@ -96,14 +96,14 @@ export function trainedLevel(m: Merc, skill: SkillName): number {
 }
 
 /**
- * Effective skill level = the trained level after its caps (D-0298), plus the equipped relic's Skill quality on a skill the merc
- * holds (D-0431, taking over the removed Gear's decimals; after the caps, as Gear's were). 0 if not held.
+ * Effective skill level = the trained level after its caps (D-0298), plus its room's (cell's) relic's Skill quality on a skill the
+ * unit holds (D-1022, was the equipped relic's; after the caps). 0 if not held.
  */
 export function skillLevel(m: Merc, skill: SkillName): number {
   const t = trainedLevel(m, skill);
   return t ? t + wornBonus(m, skill) : 0;
 }
-/** D-0431: what the equipped relic adds to a skill's level (0: nothing worn, or a skill the merc does not hold); D-0457: stored in tenths, read as levels. */
+/** D-1022: what its room's (cell's) relic adds to a skill's level (0: no relic there, or a skill the unit does not hold); D-0457: stored in tenths, read as levels. */
 export const wornBonus = (m: Merc, skill: SkillName): number => (trainedLevel(m, skill) ? (m.worn?.skills[skill] ?? 0) / 10 : 0);
 
 /** The attribute a skill reads: D-0298's pairs for work skills, D-0332's for battle skills. Every skill has one. */
@@ -424,42 +424,41 @@ function randomWant(r: RngState, held: readonly Want[] = []): Want | null {
 
 /**
  * D-0427 (forge.md rule 10), D-0431, D-0589: deal the one Type a relic slot asks for, from `r` (s.rng when the slot is made: a
- * building when built, a merc's room and equipped slots when the merc is made): one Type of the kind's list. Kept a list (one
- * entry; [] where there is no slot) so a save from before D-0589 with an "A or B" ask still loads.
+ * building when built, a unit's room or cell slot when the unit is made): one Type of the kind's list (a list of one entry).
  */
 export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): RelicType[] {
   return [pick(r, P.slots.askTypes[kind] as readonly RelicType[])];
 }
 
 /**
- * D-0431 (forge.md Open, Claude's lean), D-0457: what a relic does in a merc's equipped slot, in whole tenths: each Skill quality
+ * D-1022 (was the equipped relic's, D-0431), D-0457: what a room's (cell's) relic adds to its unit, in whole tenths: each Skill quality
  * raises that skill's working level P.slots.skillPerStarTenths a star (Combat: every non-magic battle skill; Magic: the five Magic
- * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; each capped (skillCapTenths, attrCapTenths).
- * Element and Style qualities do nothing there. A half star (1½★) rounds to the nearest tenth.
+ * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; no cap (D-1022).
+ * Element and Style qualities add nothing here. A half star (1½★) rounds to the nearest tenth.
  */
-export function equipEffect(relic: Relic): WornEffect {
+export function roomEffect(relic: Relic): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
   for (const q of relic.qualities) {
     if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
       const a = q.value as Attr;
-      out.attrs[a] = Math.min(k.attrCapTenths, (out.attrs[a] ?? 0) + Math.round(q.star * k.attrPerStarTenths));
+      out.attrs[a] = (out.attrs[a] ?? 0) + Math.round(q.star * k.attrPerStarTenths);
     }
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    for (const sk of skills) out.skills[sk] = Math.min(k.skillCapTenths, (out.skills[sk] ?? 0) + Math.round(q.star * k.skillPerStarTenths));
+    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + Math.round(q.star * k.skillPerStarTenths);
   }
   return out;
 }
 const isMagic = (b: string): boolean => b === 'Magic' || b === 'Spirit'; // D-0561 item 12: the Magic umbrella covers Magic and Spirit
-/** D-0431: an equipped relic's effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
-export function equipText(relic: Relic, m?: Merc): string {
-  const e = equipEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
+/** D-1022: a room's (cell's) relic's skill and attribute effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
+export function roomEffectText(relic: Relic, m?: Merc): string {
+  const e = roomEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
   const umbrella = new Set(q.map(x => x.value));
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(Math.min(P.slots.skillCapTenths, Math.round(x.star * P.slots.skillPerStarTenths)))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
+    ...q.map(x => `+${tenths(Math.round(x.star * P.slots.skillPerStarTenths))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';
@@ -499,7 +498,7 @@ function rollWants(r: RngState, race: Race): Want[] {
  * out the stars. A race, gender or body lean that applied sets that trait.
  */
 export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
-  // D-0428: a captive is made as a thrall-to-be (its `c` id, its cell's slot Type, no equipped slot), so the upgrade keeps it whole
+  // D-0428: a captive is made as a thrall-to-be (its `c` id, its cell's slot Type), so the upgrade keeps it whole
   const held = !!(opts.thrall || opts.captive);
   const r = opts.rng ?? s.rng, p = P.roster, id = opts.id ?? newId(s, held ? 'c' : 'm');
   const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
@@ -534,13 +533,13 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
   const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
-  // D-0427, D-0431: its room's (a thrall's cell's) slot Type and its equipped slot's, dealt last so the earlier draws keep their order
-  const roomAsk = dealAsk(r, held ? 'cell' : 'room'), equipAsk = held ? [] : dealAsk(r, 'equip');
+  // D-0427: its room's (a thrall's cell's) slot Type, dealt last so the earlier draws keep their order (D-1022: no equipped slot)
+  const roomAsk = dealAsk(r, held ? 'cell' : 'room');
 
   const m: Merc = {
     id, name: fallbackName(s, id, race, gender), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, traits: [...traits, ...combat.styles], injuries: [],
-    morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
+    morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
     ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),

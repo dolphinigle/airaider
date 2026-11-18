@@ -44,7 +44,7 @@ const leaveOrder = (a: Merc, b: Merc): number => worst(b) - worst(a) || a.level 
 /**
  * resolveWeek step 4b, after consumption: each merc's Food and Drink streaks from this week's shares (`fed`, from consumeNeeds),
  * then the mercs at P.food.leaveAt in either leave, P.food.leavePerWeek at most (leaveOrder), through the dismissal path (Job,
- * room, loans, lessons, equipped relic freed; roster.fallen cause 'hunger' or 'thirst', the need that reached the count, Food
+ * room, loans, lessons freed; roster.fallen cause 'hunger' or 'thirst', the need that reached the count, Food
  * first; tally 'leave', never a death). Returns the report lines.
  */
 export function hungerWeek(s: GameState, fed: FedShares, ev: GameEvent[]): string[] {

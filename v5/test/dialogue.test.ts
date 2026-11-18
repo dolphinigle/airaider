@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds, openEquip } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds, openRooms } from './unlock-helpers';
 import { aiRequests, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
@@ -356,8 +356,8 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     expect(recruitPrompt(req).user).toMatch(/^lines: what they say when given a job, sent on a quest, or given an item/m);
     expect(recruitPrompt({ ...req, captive: true }).user).not.toMatch(/^lines:/m);
   });
-  it('the three commands say the line as an event: a job slot, a squad pick and a relic placed on the merc', () => {
-    let s = openEquip(newGame({ seed: 9 })); // D-0799: the merc's own relic slot open
+  it('the three commands say the line as an event: a job slot, a squad pick and a relic placed in the merc\'s room', () => {
+    let s = openRooms(newGame({ seed: 9 })); // D-1022: the merc's room relic slot open
     s.screen = { name: 'jobs' };
     const job = choices(s).find(c => c.cmd.t === 'assign')!.cmd, m = s.roster.mercs.find(x => job.t === 'assign' && x.id === job.unit)!, name = m.name;
     let r = step(s, job);
@@ -365,11 +365,11 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     s = step({ ...r.state, screen: { name: 'board' } }, { t: 'selectQuest', quest: r.state.quest.board[0]!.id }).state;
     r = step(s, { t: 'squad', unit: m.id, op: 'add' });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[m.id, 'quest']]);
-    s = openEquip(newGame({ seed: 9 }));
+    s = openRooms(newGame({ seed: 9 }));
     const u = s.roster.mercs[0]!;
-    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.equipAsk[0]!, star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' });
+    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.roomAsk[0]!, star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' });
     s.screen = { name: 'merc', id: u.id, from: 'roster' };
-    r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'equip', unit: u.id } });
+    r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'room', index: s.base.buildings.Dormitory!.rooms.findIndex(x => x.occupant === u.id) } });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);
     expect(eventLine(said(r.events)[0]!)).toBe(`💬 ${u.name}: “${barkOf(s, u, 'gift')}”`);
   });

@@ -145,8 +145,8 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
 /**
  * A building's mini tree (D-0303, D-0307), from its ledger card. Order: parents before children.
  * - housing: tier steps (no effectiveness), the repeatable room/cell, the room-/cell-relic node (D-0300, D-0318);
- * - others: tier steps t2–t4 (each opens its tier's upgrades and adds a small effectiveness, D-0643), one repeatable slot node per Job,
- *   then each card yield/toggle/special at its tier. D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
+ * - others: tier steps t2–t4 (each opens its tier's upgrades and adds a tier step's effectiveness), one repeatable slot node per Job,
+ *   then each card yield/toggle/special at its tier, the supplies nodes (D-1023) and the tier-1 step (STEP1_NODE). D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
  *   buyId); the gold-only repeatable branch lives outside the tree (boosts on production buildings, gold levels elsewhere).
  */
 const TREES = new Map<string, NodeDef[]>();
@@ -195,8 +195,21 @@ function buildTree(name: string): NodeDef[] {
   if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
+  // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
+  for (let t = 3; t <= 4; t++) if (out.some(n => n.kind === 'toggle' && !n.item && n.tier < t)) out.push({ id: TOGGLE_LIFT(t), label: SUPPLIES_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
+  // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
+  if (hasStep1(name)) out.push({ id: STEP1_NODE, label: 'Fittings', kind: 'special', tier: 1, parent: 'b', max: 1 });
   return out;
 }
+/** The tier-1 step: an upgrade that adds a tier step's Effectiveness (P.base.tierStepMod) without raising the tier. Every building whose
+ *  Effectiveness is the building mods' (rules.ts buildingModParts): not housing (none), nor the Warehouse, the Arsenal or the Forge,
+ *  which keep their own (P.inventory.tierStep, P.items.tierStep, P.forge.tierStepMod). */
+export const STEP1_NODE = 'special:step1';
+export const hasStep1 = (name: string): boolean => !isHousing(name) && name !== FORGE && name !== P.inventory.building && name !== P.items.building;
+/** D-1023: the node that lets a building's switched-on goods be raised to tier t's step (3 or 4). */
+export const TOGGLE_LIFT = (t: number): string => `special:supplies${t}`;
+/** The supplies node's name in both UIs: Fine / Lavish supplies for tier 3 / 4 (as the Needs' servings). */
+export const SUPPLIES_NAME = (t: number): string => `${t >= 4 ? 'Lavish' : 'Fine'} supplies`;
 /** D-0929, D-0931: the node that lets a need's goods be raised to tier t (2-4). */
 export const LIFT_NODE = (t: number): string => `special:portions${t}`;
 /** The portions node's name in both UIs (the wording rules name steps, never "Tier"): Second / Fine / Lavish servings for tier 2 / 3 / 4. */
@@ -280,7 +293,7 @@ export function boostGoods(name: string): string[] {
   }
   return g;
 }
-/** D-0549, D-1018: a good's gold-level Effectiveness at a building after `copies` levels: pct a level (never dimmed: gold only). */
+/** D-0549, D-1018, D-1023: a good's gold-level Effectiveness at a building after `copies` levels: pct a level (never dimmed: gold only). */
 export const boostPct = (copies: number): number => P.base.goldBranch.pct * Math.max(0, copies);
 /** D-0549, D-1018: the next gold level's cost on a production good: goldLevelCost's gold, no Prestige; never goods; no cap. */
 export const boostCost = (good: string, copies: number): Cost => ({ ...goldLevelCost(copies, false), tier: GOODS[good]?.tier ?? 1 });
@@ -289,11 +302,11 @@ export const boostCost = (good: string, copies: number): Cost => ({ ...goldLevel
 
 /** D-0491, D-1018: a building with one gold level for the whole building: neither production (its gold levels are per good) nor housing (no effectiveness). */
 export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name) && name !== P.inventory.building && name !== P.items.building; // D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
-/** D-0491, D-1018: the next gold level's cost (one system): gold (P.base.goldBranch's first price, each next ×growth) and, on a
- *  non-production building (`prestige`), Prestige held too (its first, each next +prestigeStep: linear); never goods. */
+/** D-0491, D-1018: the next gold level's cost (one system): gold (P.base.goldBranch's first price, one tier-4 purchase, each next
+ *  ×growth) and, on a non-production building (`prestige`), Prestige held too (its first, each next +prestigeStep: linear); never goods. */
 export function goldLevelCost(levels: number, prestige = true): Cost {
   const g = P.base.goldBranch;
-  return { prestige: prestige ? g.prestige + g.prestigeStep * Math.max(0, levels) : 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], seed: null, tier: 1 };
+  return { prestige: prestige ? g.prestige + g.prestigeStep * Math.max(0, levels) : 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], seed: null, tier: g.fromTier };
 }
 /** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
  *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */

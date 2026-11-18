@@ -37,6 +37,10 @@
 .bs-goods { display: flex; flex-wrap: wrap; gap: var(--s1); }
 .bs-mods { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); justify-content: space-between; }
 .bs-toggles { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
+/* D-1023: an output toggle and its step bar (the bar is needs.css .nd-level; a step names the Effectiveness it shows) */
+.bs-tstep { display: inline-flex; align-items: center; gap: var(--s1); }
+.bs-tstep .nd-level { margin: 0; flex-wrap: nowrap; }
+.bs-tpct { padding: 0 6px; height: 24px; line-height: 24px; font-size: 13px; font-weight: 700; }
 
 /* the relic socket (parts.tsx RelicSocket) */
 .rsock { position: relative; display: inline-flex; align-items: center; gap: var(--s2); }

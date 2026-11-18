@@ -8,12 +8,12 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents, wardLines,
-  choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen, equipOpen, equipOpensAt,
+  choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
   supported,
 } from '../../engine/index';
-import { PORTIONS_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel } from '../../engine/base';
+import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
@@ -180,8 +180,20 @@ const BUILDING: Render = s => {
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
   if (b.name === TORTURE) out.push(`  ${handling(s).text} (one Thrall master, a merc, handles ${P.captives.thrallsPerMaster}; with fewer, every thrall's Discipline falls in proportion)`); // D-0812 point 3
   out.push(...tileLines(s, b, cs));
-  const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]);
-  if (toggles.length) out.push(`  Toggles: ${toggles.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
+  const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]), items = toggles.filter(n => n.item), outs = toggles.filter(n => !n.item);
+  if (items.length) out.push(`  Toggles: ${items.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
+  // D-1023, D-1024: an output toggle's step on a bar from its own tier to 4 (# set, + open to raise, . locked behind a supplies upgrade), as the Needs screen's goods
+  if (outs.length) {
+    const cap = toggleCap(act), work = toggleWork(s, b.name);
+    for (const n of outs) {
+      const l = toggleLevel(b, n, act), g = n.consumes?.find(x => (s.stock[x] ?? 0) > 0) ?? n.consumes?.[0];
+      const bar = [2, 3, 4].filter(t => t >= n.tier).map(t => (t <= l ? '#' : t <= cap ? '+' : '.')).join('');
+      const ids = cs.filter(c => (c.cmd.t === 'toggle' || c.cmd.t === 'toggleLevel') && c.cmd.toggle === n.id).map(c => `${c.id}${c.cmd.t === 'toggleLevel' ? (c.cmd.level > l ? ' +' : ' -') : ' switch'}`).join(', ');
+      out.push(`  Toggle ${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'} · step ${l} [${bar}] ${toggleText(n, l)}${g ? ` (${r1(toggleUnits(g, work, l))} ${g} a week now)` : ''}${ids ? ` [${ids}]` : ''}`);
+    }
+    const next = [3, 4].find(t => t > cap && outs.some(n => n.tier < t));
+    if (next) out.push(`    To raise a step: buy ${SUPPLIES_NAME(next)} on Research (tier ${next}).`);
+  }
   const slot = { kind: 'building', building: b.name } as const;
   if (slotOpen(s, slot)) {
     const r = relicIn(s, slot), wants = slotWants(s, slot);

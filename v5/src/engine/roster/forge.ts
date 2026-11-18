@@ -16,7 +16,7 @@ import { seedRng } from '../rng';
 import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
 import { climbStar, effLevel, levelStarCap } from './index';
 import { STAR_NUM, STRENGTH_WORD, ticketFlavor, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
-import { FORGE, activeNodes, activeSlots, buildCost, buildingWp, costText, equipOpen, equipOpensAt, figText, fitLines, forgeSkill, forgeType, isForgeUpgrade, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, slotName, treeOf, workerMods, workerW } from '../base';
+import { FORGE, activeNodes, activeSlots, activeTier, relicMod, buildCost, buildingWp, costText, figText, fitLines, forgeSkill, forgeType, isForgeUpgrade, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, slotName, treeOf, workerMods, workerW } from '../base';
 import { wpCtx } from '../base/wp';
 import { awayNow } from '../base/training';
 import { BUILDING_NAMES_DATA, RELIC_NAME } from '../data/names';
@@ -29,10 +29,8 @@ import { pensOpen } from './captives';
 export const forgeOpen = (s: GameState): boolean => !!s.base.buildings[FORGE];
 
 /** The kinds of relic slot, in the order the guide lists them. */
-export type SlotKindName = 'equip' | 'room' | 'building' | 'cell';
-const SLOT_KIND_LABEL: Record<SlotKindName, string> = {
-  equip: "Each merc's own relic slot", room: 'Dormitory room slots', building: 'Building slots', cell: 'Captive Quarters cell slots',
-};
+export type SlotKindName = 'room' | 'building' | 'cell';
+const SLOT_KIND_LABEL: Record<SlotKindName, string> = { room: 'Dormitory room slots', building: 'Building slots', cell: 'Captive Quarters cell slots' };
 
 /**
  * D-0798, D-0799: one kind of relic slot as it stands now, in plain words for both UIs: open, bought but dark, on offer now (and
@@ -40,9 +38,6 @@ const SLOT_KIND_LABEL: Record<SlotKindName, string> = {
  */
 export function relicSlotState(s: GameState, kind: SlotKindName): { open: boolean; label: string; state: string } {
   const names = BUILDING_NAMES_DATA, label = SLOT_KIND_LABEL[kind];
-  if (kind === 'equip') return equipOpen(s)
-    ? { open: true, label, state: 'open' }
-    : { open: false, label, state: `opens with the Prestige prize at ${equipOpensAt()} Prestige held (the first relic prize)` };
   if (kind === 'building') {
     if (relicSlotsOpen(s)) return { open: true, label, state: 'open' };
     if (s.base.relicSlots) return { open: false, label, state: `the ${RELIC_NAME.name} research is bought but switched off (turn it on under Prestige in use)` };
@@ -64,7 +59,7 @@ export function relicSlotState(s: GameState, kind: SlotKindName): { open: boolea
  * stands now (relicSlotState).
  */
 export function relicSlotGuide(s: GameState): string[] {
-  return (['equip', 'room', 'building', 'cell'] as const).map(k => { const x = relicSlotState(s, k); return `${x.label}: ${x.open ? 'open now' : x.state}.`; });
+  return (['room', 'building', 'cell'] as const).map(k => { const x = relicSlotState(s, k); return `${x.label}: ${x.open ? 'open now' : x.state}.`; });
 }
 
 /**
@@ -296,16 +291,18 @@ export function forgeRaises(s: GameState): ForgeRaise[] {
   const at = (pct: number): number => round1(fw.work + fw.base * pct * b.eff);
   for (const n of treeOf(FORGE)) {
     if (act[n.id] || (n.kind !== 'tier' && !isForgeUpgrade(FORGE, n))) continue;
-    const pct = n.kind === 'tier' ? P.base.tierStepMod : P.forge.upgradeMod, step = n.kind === 'tier' ? names?.steps[n.tier - 2]?.name : undefined;
+    const pct = n.kind === 'tier' ? P.forge.tierStepMod : P.forge.upgradeMod, step = n.kind === 'tier' ? names?.steps[n.tier - 2]?.name : undefined;
     const label = n.kind === 'tier' ? `Tier ${n.tier}${step ? ` (${step})` : ''}` : `${names?.items?.[n.label] ?? n.label} (tier ${n.tier})`;
     out.push({ label, state: b.nodes[n.id] ? 'switched off' : 'not bought', pct, work: at(pct) });
   }
-  out.push({ label: 'A gold level', state: 'next level', pct: P.base.goldBranch.pct, work: at(P.base.goldBranch.pct) });
-  if (relicSlotsOpen(s) && !relicIn(s, { kind: 'building', building: FORGE })) out.push({ label: "A relic in the Forge's relic slot", state: 'empty', pct: P.base.relicModCap, work: at(P.base.relicModCap) });
+  if (activeTier(act) >= P.base.goldBranch.fromTier) out.push({ label: 'A gold level', state: 'next level', pct: P.base.goldBranch.pct, work: at(P.base.goldBranch.pct) });
+  if (relicSlotsOpen(s) && !relicIn(s, { kind: 'building', building: FORGE })) out.push({ label: "A relic in the Forge's relic slot", state: 'empty', pct: relicMod(FORGE_RELIC_SCORE), work: at(relicMod(FORGE_RELIC_SCORE)) });
   return out;
 }
+/** The slot score the Forge's empty relic slot is quoted at (a relic's worth has no cap, D-1022: the line names the score). */
+const FORGE_RELIC_SCORE = 5;
 /** A raise in words: "Master's Bench (tier 2), not bought: +25%, work 2.1". */
-export const raiseLine = (r: ForgeRaise): string => `${r.label}, ${r.state}: +${Math.round(r.pct * 100)}%${r.state === 'empty' ? ' at most' : ''}, work ${figText(r.work)}`;
+export const raiseLine = (r: ForgeRaise): string => `${r.label}, ${r.state}: +${Math.round(r.pct * 100)}%${r.state === 'empty' ? ` at a slot score of ${FORGE_RELIC_SCORE}` : ''}, work ${figText(r.work)}`;
 
 /**
  * D-0426 item 5 (the E-0103 mock's "where it would fit"): the relic an order is expected to make, for the slot fits before End week:

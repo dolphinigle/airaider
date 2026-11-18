@@ -122,8 +122,8 @@ await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="roster"]');
 await page.locator('[data-testid="roster-card"] .k-pc.press').first().click();
-try { await page.waitForSelector('[data-tip^="Equipped relic"]', { timeout: 4000 }); } catch { fails.push('merc card: "Equipped relic" not shown'); } // the socket's tip
-if ((await page.locator('[data-testid="relic-socket"]').count()) < 2) fails.push('merc card: the room and equipped relic sockets are not both shown');
+try { await page.waitForSelector('[data-tip^="Room relic"]', { timeout: 4000 }); } catch { fails.push('merc card: "Room relic" not shown'); } // the socket's tip (D-1022: the one relic slot, its room's)
+if (await page.locator('[data-tip^="Equipped relic"]').count()) fails.push('merc card: an equipped relic socket is shown (D-1022 removed it)');
 await shot('merc-slots');
 
 // Unknowns (the Materials box) and the forge at phone width

@@ -11,7 +11,7 @@
 import type { Choice, GameState, Material, Merc, Relic, RelicSlotRef } from '../../engine/types';
 import { RELIC_SKILLS, RELIC_TYPES } from '../../engine/data';
 import {
-  FORGE, askedBy, buildCost, costText, draftRelic, equipText, figText, forgeLines, forgeNeed, forgeOpen, forgePreview, forgeRaises, forgeWork, lastForged, normDraft, qualityGlyph, raiseLine, relicSlotGuide,
+  FORGE, askedBy, buildCost, costText, draftRelic, figText, forgeLines, forgeNeed, forgeOpen, forgePreview, forgeRaises, forgeWork, lastForged, normDraft, qualityGlyph, raiseLine, relicSlotGuide,
   skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCostText, typeLeans, type ForgePreview, type SlotFit,
 } from '../../engine/index';
 import { KIND_ICON, buildingImg, byId, r1 } from '../look';
@@ -299,12 +299,11 @@ export function SlotGuide({ s }: { s: GameState }) {
 }
 
 const housingOf = (s: GameState, slot: RelicSlotRef): Merc | undefined => {
-  if (slot.kind === 'equip') return unitOf(s, slot.unit);
   if (slot.kind === 'building') return undefined;
   const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
   return id ? unitOf(s, id) : undefined;
 };
-const KIND_MARK: Record<RelicSlotRef['kind'], string> = { building: '', room: '🛏', cell: '⛓', equip: '🤚' };
+const KIND_MARK: Record<RelicSlotRef['kind'], string> = { building: '', room: '🛏', cell: '⛓' };
 
 /** The slots that take this relic's Type: faces and building pictures, lit when it holds every want, each with its gain; `live` (a forged loose relic): Place or Swap. */
 function Fits({ s, cs, send, r, live }: { s: GameState; cs: Choice[]; send: Send; r: Relic; live: boolean }) {
@@ -324,8 +323,8 @@ function FitTile({ s, f, r, c, live, send }: { s: GameState; f: SlotFit; r: Reli
   const lines = [
     f.name, `takes ${f.ask.join(' or ')}`,
     wants.length ? `wants ${wants.map((w, i) => `${fit.held[i] ? '✓' : '·'} ${w.value}`).join(' ')}` : null,
-    f.slot.kind === 'equip' ? equipText(r, m) : f.effect,
-    f.cur ? `now ${f.cur.name}${f.now != null ? `, fit ${f.now}` : ''}` : 'empty',
+    f.effect,
+    f.cur ? `now ${f.cur.name}, fit ${f.now}` : 'empty',
   ];
   return (
     <div className={`fg-fit${lit ? ' lit' : ''}`} data-testid="forge-fit">
@@ -337,9 +336,7 @@ function FitTile({ s, f, r, c, live, send }: { s: GameState; f: SlotFit; r: Reli
         {f.cur && <span className="fg-fcur" aria-hidden="true"><TypeIcon type={f.cur.type} /></span>}
       </span>
       {wants.length > 0 && <span className="fg-wants" aria-hidden="true">{wants.map((w, i) => <span key={i} className={fit.held[i] ? 'hit' : ''}>{qualityIcon(w.group, w.value, qualityGlyph(w.group, w.value))}</span>)}</span>}
-      {f.gain != null
-        ? <Chip size="sm" tone={f.gain > 0 ? 'ok' : f.gain < 0 ? 'bad' : 'plain'} icon="🎯" n={`${f.gain > 0 ? '+' : ''}${r1(f.gain)}`} tip={['Fit gain', f.cur ? `${f.now} → ${f.score}` : `${f.score} in an empty slot`, f.effect]} />
-        : <Chip size="sm" icon="🤚" tip={['Equipped', equipText(r, m)]} />}
+      <Chip size="sm" tone={f.gain > 0 ? 'ok' : f.gain < 0 ? 'bad' : 'plain'} icon="🎯" n={`${f.gain > 0 ? '+' : ''}${r1(f.gain)}`} tip={['Fit gain', f.cur ? `${f.now} → ${f.score}` : `${f.score} in an empty slot`, f.effect]} />
       {live && <span data-testid="fit-place"><ChoiceBtn c={c} send={send} kind={`small${f.cur ? '' : ' go'}`} why="Not listed now">{f.cur ? 'Swap' : 'Place'}</ChoiceBtn></span>}
     </div>
   );

@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { RARITY, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, equipOpen, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
+import { RARITY, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
@@ -177,7 +177,7 @@ interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n:
  * HP share at each quest's start (carried HP, D-0451), and the quests won, all and those that started with a wounded goer.
  */
 interface RationsSeen { food: number; drink: number; winterLeft: number; out: Record<string, number>; medOut: number; unhealed: number; starts: number[]; quests: number; wins: number; woundedStarts: number; woundedWins: number }
-interface SeedRun { unlocks: { beds: number | null; forge: number | null; equip: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
+interface SeedRun { unlocks: { beds: number | null; forge: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
 const wpOf = goodValue; // D-0800: goods in WP at the one value the engine prices them at
 /** E-0363 (D-0916): the goods the Morale and dread tiers above tier 1 draw (the upper Morale goods: made at home or bought). */
@@ -255,7 +255,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const winterFood: number[] = []; // D-0426
   const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
   let woundedGoer = false;
-  const unlocks: SeedRun['unlocks'] = { beds: null, forge: null, equip: null }; // E-0353: the week each unlock was first open (D-0799 beds and equipped slot; D-0802 the Forge built)
+  const unlocks: SeedRun['unlocks'] = { beds: null, forge: null }; // E-0353: the week each unlock was first open (D-0799 beds; D-0802 the Forge built)
   let spend: Record<string, number> = {}, tix: WeekSeen['tix'] = [0, 0, 0, 0], injuries = 0, boughtMorale = 0;
   const waresSeen = new Set<string>();
   const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
@@ -386,7 +386,6 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const inf = s.base.buildings.Infirmary;
       if (unlocks.beds == null && inf && activeNodes(s, inf)[BEDS_NODE]) unlocks.beds = log.week;
       if (unlocks.forge == null && forgeOpen(s)) unlocks.forge = log.week;
-      if (unlocks.equip == null && equipOpen(s)) unlocks.equip = log.week;
       const workers = new Map<string, [string, number]>();
       for (const [b, st] of Object.entries(s.base.buildings)) st.jobs.forEach((j, k) => { if (JOBS[b]?.[k]?.kind === 'worker') for (const id of j.workers) workers.set(id, [b, k]); });
       const roles = Object.fromEntries(ROLES.map(k => [k, [0, 0, 0, 0]])) as WeekSeen['roles'];
@@ -842,7 +841,7 @@ function econTable(runs: SeedRun[], weeks: number): string {
   }
   for (const r of runs) {
     const fs = r.weeks.flatMap(w => w.forge), last = r.weeks.at(-1);
-    out.push(`seed ${r.seed}: unlocks Patient beds wk ${r.unlocks.beds ?? '-'}, Forge open wk ${r.unlocks.forge ?? '-'}, equipped slot wk ${r.unlocks.equip ?? '-'} · relics forged ${fs.length} (aimed at a Skill ${fs.filter(f => f.aimed).length}), placed now ${last?.log.relicsPlaced ?? 0} · Vault levels ${last?.vaults ?? 0} (gold ${Math.round(r.weeks.reduce((a, w) => a + (w.spend.vaults ?? 0), 0))})`);
+    out.push(`seed ${r.seed}: unlocks Patient beds wk ${r.unlocks.beds ?? '-'}, Forge open wk ${r.unlocks.forge ?? '-'} · relics forged ${fs.length} (aimed at a Skill ${fs.filter(f => f.aimed).length}), placed now ${last?.log.relicsPlaced ?? 0} · Vault levels ${last?.vaults ?? 0} (gold ${Math.round(r.weeks.reduce((a, w) => a + (w.spend.vaults ?? 0), 0))})`);
   }
   return out.join('\n');
 }

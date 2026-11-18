@@ -16,7 +16,7 @@ import {
   slotWants, nodeEffs, forgeSkill, hasWorkerJob,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
-import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleWork, wpCtx } from './wp';
+import { buildingWp, outputToggles, servicePoints, staffOf, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
@@ -68,24 +68,26 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
     if (!b) continue;
     const act = activeNodes(s, b), jobs = jobsOf(name);
     const st = staffOf(s, b, ctx, act), { present, powers, raw } = st, wi = jobs.findIndex(j => j.kind === 'worker');
-    // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it;
-    // D-0800: charged on the work they add to (toggleWork: a production building's work its tiles take)
+    // toggles (D-1023, D-1024): each draws goods worth its step's net x the base work it is charged on, only when the stock covers it,
+    // and adds the Effectiveness its step shows; D-0800: charged on the work they add to (toggleWork: a production building's work its
+    // tiles take, another's its workers' work; D-1026: the War Room's squad's base WP, the Contracts Office's side income)
     let run = 0, charged = 0;
     const ne = nodeEffs(s, b);
-    if (raw > 0 && b.eff > 0 && outputToggles(s, b, act).length) charged = toggleWork(s, name, { ctx, act, staff: st });
+    if (b.eff > 0 && outputToggles(s, b, act).length) charged = toggleWork(s, name, { ctx, act, staff: st });
     if (charged > 0) {
       for (const t of outputToggles(s, b, act)) {
-        const good = t.consumes!.find(g => (s.stock[g] ?? 0) + EPS >= toggleUnits(b, g, charged));
+        const level = toggleLevel(b, t, act);
+        const good = t.consumes!.find(g => (s.stock[g] ?? 0) + EPS >= toggleUnits(g, charged, level));
         if (!good) {
           ev.push({ t: 'shortage', good: t.consumes!.join('/'), text: `${name}: ${t.label} did not run (not enough ${t.consumes!.join(' or ')}).` });
           for (const g of t.consumes!) flowLine(s, g, 0, name, `${t.label} switched on`, `${t.label} did not run: not enough ${t.consumes!.join(' or ')}`);
           continue;
         }
-        const units = toggleUnits(b, good, charged);
+        const units = toggleUnits(good, charged, level);
         s.stock[good] = (s.stock[good] ?? 0) - units;
         flow(s, good, 'drawn', units);
         flowLine(s, good, -units, name, `${t.label} switched on`);
-        run += ne[t.id] ?? 1; // D-0292: a toggle adds its mod at its node's efficiency
+        run += (ne[t.id] ?? 1) * toggleShown(level); // D-0292: a toggle adds its mod at its node's efficiency
       }
     }
     if (name === TORTURE) s.base.masters = present.filter(m => !m.thrall).length; // home mercs only (canWork keeps thralls out)
@@ -185,20 +187,20 @@ function heal(s: GameState, b: BuildingState, id: string, ev: GameEvent[]): Work
 /** A Prestige building's unique-bonus stat (prestige.md table; the Salon and Zoo have none in v5, D-0300). */
 function bonusStat(s: GameState, name: string): number | null {
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-  // prestige.md (D-0427, D-0428, Claude's reading): the Colosseum reads the Craftsmanship of the relics in the thralls' cells, an
-  // empty cell 0; the Armory that of the mercs' equipped relics, an empty equipped slot 0 (D-0431)
-  const cellCraft = (m: Merc): number => {
-    const i = s.base.buildings['Captive Quarters']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
-    const r = i >= 0 && slotOpen(s, { kind: 'cell', index: i }) ? relicIn(s, { kind: 'cell', index: i }) : undefined;
+  // prestige.md (D-0427, D-0428, D-1022, Claude's reading): the Colosseum reads the Craftsmanship of the relics in the thralls' cells,
+  // the Armory that of the relics in the mercs' rooms; a unit with no relic there counts 0
+  const homeCraft = (m: Merc): number => {
+    const kind = m.thrall ? 'cell' : 'room', i = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+    const r = i >= 0 && slotOpen(s, { kind, index: i }) ? relicIn(s, { kind, index: i }) : undefined;
     return r?.craftsmanship ?? 0;
   };
   switch (name) {
     case 'Library': return prestigeInUse(s); // prestige.md Open details: "Prestige spent" is Prestige in use
-    case 'Colosseum': return avg(s.roster.thralls.map(cellCraft));
-    case 'Armory': return avg(s.roster.mercs.map(m => relicIn(s, { kind: 'equip', unit: m.id })?.craftsmanship ?? 0));
-    case 'Museum': { // average quality of relics in use; an empty open slot counts 0; the equipped slots are the Armory's (D-0431)
+    case 'Colosseum': return avg(s.roster.thralls.map(homeCraft));
+    case 'Armory': return avg(s.roster.mercs.map(homeCraft));
+    case 'Museum': { // average quality of relics in use; an empty open slot counts 0
       const slots = openSlotCount(s);
-      return slots ? relicsInUse(s).filter(r => r.slot!.kind !== 'equip').reduce((a, r) => a + r.star, 0) / slots : 0;
+      return slots ? relicsInUse(s).reduce((a, r) => a + r.star, 0) / slots : 0;
     }
     case 'Garden': return Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * goodValue(g), 0);
     case 'Guild Hall': { // quests completed, this week's included (its history line is written after the recount)
@@ -241,7 +243,7 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
     ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
-      const where = slot.kind === 'building' ? slot.building : slot.kind === 'equip' ? `equipped by ${allUnits(s).find(u => u.id === slot.unit)?.name ?? 'a merc'}` : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
+      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
       return { id: r.id, name: `${r.name} · ${where}`, amount: (r.star * pr.perRelicStar + traitPrestige(r)) * slotEff(s, slot) };
     }),
   };

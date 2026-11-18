@@ -27,7 +27,7 @@ import {
   P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
+  rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -36,7 +36,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { baseSlots, goodLevel, levelCap, hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
+import { STEP1_NODE, TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -116,7 +116,8 @@ export const HABITS = {
   fighterNeedBonus: 10,   // keep score added to a fighter recruit while fit fighters are short of a squad
   roomWageWeeks: 5,       // a room or housing tier step costing more gold than this many weeks of wages is no longer a top buy
   itemStock: 5,           // units of a need item's good in stock that make its toggle a top buy
-  toggleWant: 45,         // D-0639: an output toggle on a staffed building whose good is in stock or made at home ranks here (+25% of its output: about a hand on a building of four; was 22, at +8%)
+  toggleWant: 45,         // D-0639: an output toggle on a staffed building whose good is in stock or made at home ranks here (D-1024: a net +25% of its base work at its first step); D-1023: so does the supplies upgrade that lets its steps rise
+  step1Want: 40,          // the tier-1 step (Fittings, +10% for a tier-1 price) on a staffed building: above a plain building's tier step (35), below a toggle
   wantedSlot: 60,         // a Job slot at this priority or above that no hand is left for makes housing a top buy
   materialStock: 20,      // spare gold buys a build material at the Market while the stock holds fewer units than this
   reachCost: 3,           // a goal's score falls this much for each week it is off (a player prefers what it can reach; E-0039 r4: 2 → 3)
@@ -324,7 +325,7 @@ function toggleDraws(s: GameState): Map<string, number> {
       for (const n of treeOf(name)) {
         if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id] || !b.toggles[n.id]) continue;
         const g = n.consumes.find(x => (s.stock[x] ?? 0) > 0) ?? n.consumes[0]!;
-        out.set(g, (out.get(g) ?? 0) + toggleUnits(b, g, work));
+        out.set(g, (out.get(g) ?? 0) + toggleUnits(g, work, toggleLevel(b, n, act)));
       }
     }
     return out;
@@ -1503,22 +1504,25 @@ function accessAct(s: GameState): Act | null {
  * D-0639: a player runs an output toggle while its good covers the rest of the base's use: the toggles run before the needs are
  * served (week.ts), so a toggle that eats a ration or a served good the stock is short of (water, linen, vegetables) switches off
  * until HABITS.urgentWeeks of that other use plus the toggle's own draw are in stock, and back on after.
+ * D-1023 point 5: its step is set as a Needs good's bar: up one while the stock (plus last week's making) covers that other use and
+ * HABITS.levelWeeks of the raised draw, down one when it falls under HABITS.levelLow weeks of the draw at its step.
  */
 function toggleAct(s: GameState): Act | null {
   for (const [name, b] of Object.entries(s.base.buildings)) {
-    const work = s.base.wp[name]?.toggleWork ?? 0, act = activeNodes(s, b);
+    const work = s.base.wp[name]?.toggleWork ?? 0, act = activeNodes(s, b), cap = toggleCap(act);
     for (const n of treeOf(name)) {
       if (n.kind === 'toggle' && n.item && act[n.id]) { const a = itemToggleAct(s, name, b, n); if (a) return a; continue; }
       if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id]) continue;
-      const on = b.toggles[n.id] !== false;
-      const covered = n.consumes.some(g => {
-        const f = s.base.flows[g], other = Math.max((f?.used ?? 0) - (f?.drawn ?? 0), rationDraws(s).get(g)?.draw ?? 0);
-        const own = toggleUnits(b, g, work);
-        return (s.stock[g] ?? 0) >= HABITS.urgentWeeks * other + own;
-      });
-      if (on === covered) continue;
-      const a = listed(s, { screen: 'building', id: name }, { t: 'toggle', building: name, toggle: n.id, on: covered });
-      if (a) return a;
+      const on = b.toggles[n.id] !== false, l = toggleLevel(b, n, act), at = { screen: 'building' as const, id: name };
+      const other = (g: string): number => { const f = s.base.flows[g]; return HABITS.urgentWeeks * Math.max((f?.used ?? 0) - (f?.drawn ?? 0), rationDraws(s).get(g)?.draw ?? 0); };
+      const covered = n.consumes.some(g => (s.stock[g] ?? 0) >= other(g) + toggleUnits(g, work, l));
+      // a step the stock cannot cover comes down before the toggle goes off
+      if (!covered && l > n.tier) { const a = listed(s, at, { t: 'toggleLevel', building: name, toggle: n.id, level: l - 1 }); if (a) return a; }
+      if (on !== covered) { const a = listed(s, at, { t: 'toggle', building: name, toggle: n.id, on: covered }); if (a) return a; continue; }
+      if (!on || work <= 0) continue;
+      const have = (g: string): number => (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0) - other(g);
+      if (l > n.tier && !n.consumes.some(g => have(g) >= HABITS.levelLow * toggleUnits(g, work, l))) { const a = listed(s, at, { t: 'toggleLevel', building: name, toggle: n.id, level: l - 1 }); if (a) return a; }
+      if (l < cap && n.consumes.some(g => have(g) >= HABITS.levelWeeks * toggleUnits(g, work, l + 1))) { const a = listed(s, at, { t: 'toggleLevel', building: name, toggle: n.id, level: l + 1 }); if (a) return a; }
     }
   }
   return null;
@@ -1723,10 +1727,10 @@ function targetsAct(s: GameState): Act | null {
 // ------------------------------------------------------------ relics, the forge, selling
 
 /**
- * Place the best loose relic in the open empty slot it scores best in (rooms, cells and the mercs' equipped slots too), from the
+ * Place the best loose relic in the open empty slot it scores best in (rooms and cells too), from the
  * Stock screen, which lists every placement at once (D-0426 item 5); D-0427: it lists only the slots a relic fits (its Type is
- * asked). An equipped slot scores by what the relic adds to that merc (its Skill qualities on skills the merc holds, its Attribute
- * qualities), as a room scores by its wants. With no empty slot, a swap that raises a scored slot by HABITS.swapGain or more
+ * asked). D-1022: a room or cell scores by its wants plus what the relic adds to the unit living there (its Skill qualities on
+ * skills the unit holds, its Attribute qualities). With no empty slot, a swap that raises a slot's score by HABITS.swapGain or more
  * (the old relic goes back to the stock; every swap raises the total, so swaps cannot loop).
  */
 function relicAct(s: GameState): Act | null {
@@ -1739,21 +1743,20 @@ function relicAct(s: GameState): Act | null {
     if (c.cmd.t !== 'placeRelic') continue;
     const cmd = c.cmd, r = loose.find(x => x.id === cmd.relic);
     if (!r) continue;
-    if (relicIn(s, cmd.slot)) { // a swap: scored slots only (no rotating equipped relics)
+    if (relicIn(s, cmd.slot)) { // a swap
       const gain = Number((c.preview as { gain?: number | null } | undefined)?.gain ?? 0);
-      if (cmd.slot.kind !== 'equip' && gain >= HABITS.swapGain && (!swap || gain > swap.gain)) swap = { act: { at, cmd }, gain };
+      if (gain >= HABITS.swapGain && (!swap || gain > swap.gain)) swap = { act: { at, cmd }, gain };
       continue;
     }
-    const score = r.star * 10 + (cmd.slot.kind === 'equip' ? r.craftsmanship + equipValue(s, r, cmd.slot.unit) : slotScore(r, slotWants(s, cmd.slot)));
+    const score = r.star * 10 + slotScore(r, slotWants(s, cmd.slot)) + roomValue(r, slotUnit(s, cmd.slot));
     if (!best || score > best.score) best = { act: { at, cmd }, score };
   }
   return best?.act ?? swap?.act ?? null;
 }
-/** What an equipped relic adds to a merc, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4); D-0457: the effect is in tenths. */
-function equipValue(s: GameState, r: Relic, unit: string): number {
-  const m = s.roster.mercs.find(x => x.id === unit);
+/** D-1022: what a room's (cell's) relic adds to the unit living there, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4); D-0457: the effect is in tenths. 0 for a building's slot. */
+function roomValue(r: Relic, m: Merc | undefined): number {
   if (!m) return 0;
-  const e = equipEffect(r);
+  const e = roomEffect(r);
   return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
@@ -2202,6 +2205,9 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
+      if (n.id === STEP1_NODE) return staffed ? HABITS.step1Want : 0; // the tier-1 step: +10% of a building somebody works
+      // D-1023: the supplies upgrade once a switched-on good of the building could rise a step (its good in stock or made at home)
+      if (n.id === TOGGLE_LIFT(3) || n.id === TOGGLE_LIFT(4)) { const act = activeNodes(s, bs); return staffed && treeOf(b).some(t => t.kind === 'toggle' && !t.item && act[t.id] && bs.toggles[t.id] !== false && (t.consumes ?? []).some(g => (s.stock[g] ?? 0) > 2 || makes(s, g))) ? HABITS.toggleWant : 0; }
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity)) ? HABITS.liftWant : 25; } // D-0929
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's

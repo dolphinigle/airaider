@@ -14,9 +14,9 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
-import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
+import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { OFFICE, brokerGold, officeText } from '../contracts/index';
@@ -319,7 +319,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
   const e = (lever: REffect['lever'], scope: string, amount: number, unit: string, cond: REffect['cond'] = null, opens: string[] = []): REffect => ({ lever: rs[0]?.part ?? lever, scope, amount, unit, cond, opens, raises: rs });
   switch (n.kind) {
     case 'tier': {
-      const opens = tree.filter(x => x.parent === n.id && x.kind !== 'tier'), lift = opens.filter(x => /^special:portions\d$/.test(x.id) || x.id === PLACE_NODE); // D-0931: the servings node is named apart; D-1016: so is the place upgrade
+      const opens = tree.filter(x => x.parent === n.id && x.kind !== 'tier'), lift = opens.filter(x => /^special:(portions|supplies)\d$/.test(x.id) || x.id === PLACE_NODE); // D-0931: the servings node is named apart; D-1016: so is the place upgrade
       const items = need ? needItems(need).filter(i => i.tier === n.tier && i.node && !opens.some(o => o.id === i.node)) : [];
       const names = [...opens.filter(o => !lift.includes(o)).map(o => nodeName(name, o)), ...items.map(i => namesOf(name).items?.[i.label] ?? i.label)];
       const opened = [names.length === 0 ? '' : names.length <= 2 ? `opens ${names.join(', ')}` : `opens ${names.length} ${nm.noun ?? 'upgrades'}`, ...lift.map(o => nodeName(name, o))].filter(Boolean).join(', ');
@@ -327,12 +327,12 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
         return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
       }
-      // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
+      // a step gives a tier step's Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
       const parts = [raisesText(rs)];
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
       if (name === 'War Room') parts.push('quests pay more'); // D-1019: its Effectiveness raises the reward budget
       if (opened) parts.push(opened);
-      return { effect: e('eff', 'building', Math.round(P.base.tierStepMod * 100), '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };
+      return { effect: e('eff', 'building', rs[0]?.amount ?? 0, '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };
     }
     case 'slot': {
       const now = placesNow(name, n, b), many = JOBS[name]!.length > 1, job = JOBS[name]![n.job!]!;
@@ -368,9 +368,13 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${NEED_OF[name]} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
       // D-1016: the place upgrade opens the worker place; the building already serves with nobody in it
       if (n.id === PLACE_NODE) return { effect: e('place', 'building', 1, 'places'), line: `opens the first worker place (it serves with nobody in it; a worker adds on top)` };
+      // the tier-1 step: a tier step's Effectiveness, for good
+      if (n.id === STEP1_NODE) return { effect: e('eff', 'building', rs[0]!.amount, '%'), line: raisesText(rs) };
+      // D-1023, D-1024: the supplies node raises how far each switched-on good's bar goes on the building's card
+      if (n.id === TOGGLE_LIFT(n.tier)) return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `each switched-on good's bar on the ${name}'s card goes up to step ${n.tier}: ${raisesText(rs)} each, its goods then worth ${toggleCostText(n.tier)}` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
-      const pct = Math.round(P.base.toggleMod * 100);
-      return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)}` };
+      // D-1024: a toggle shows twice its net and says what its goods are worth (its own tier's step; the supplies upgrades raise it)
+      return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `uses ${list(n.consumes ?? [])} worth ${toggleCostText(n.tier)}: ${raisesText(rs)}` };
     }
   }
 }
@@ -500,7 +504,7 @@ function makeTree(s: GameState, name: string): RTree {
     n.copies = v.copies; n.cost = v.cost; n.chips = costView(s, v.cost); n.idle = now <= EPS;
     if (!v.blocked) { n.state = 'ready'; n.choice = boostId(name, k); }
     else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
-    else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
+    else { n.gate = gateText(name, v.blocked); n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)]; } // the top step first (gold levels open at tier 4)
     return n;
   });
 
@@ -522,7 +526,7 @@ function makeTree(s: GameState, name: string): RTree {
         if (next > 4) { n.state = 'owned'; n.cost = null; n.chips = []; }
         else { n.gate = `after ${stepName(name, next)}`; n.why = [`${stepName(name, next)} first`]; }
       } else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
-      else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
+      else { n.gate = gateText(name, v.blocked); n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)]; } // the top step first (gold levels open at tier 4)
     }
     gold.push(n);
   }

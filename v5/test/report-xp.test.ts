@@ -19,7 +19,7 @@ import { autoPick } from '../src/cli/policy';
 
 /** The auto-player plays until the base of week `week`, End week not yet pressed. */
 function planAt(week: number): GameState {
-  let s = newGame({ seed: 1 }); // E-0372: seed 4 had three mercs by week 3 after the mod stars' dice; E-0370: the quest rework's three-easy opening left seed 2 at three mercs by week 3 (seed 1 Morale-walled at Lv 1) (E-0207's squad-1 factor moved seed 7's before)
+  let s = newGame({ seed: 6 }); // E-0376 (D-1022: a merc is dealt no equipped slot, so every seed's rolls moved): seed 1's worker stood under 0 Morale at week 3; E-0372: seed 4 had three mercs by week 3 after the mod stars' dice; E-0370: the quest rework's three-easy opening left seed 2 at three mercs by week 3 (seed 1 Morale-walled at Lv 1) (E-0207's squad-1 factor moved seed 7's before)
   for (let i = 0; i < 2000 && !(s.week === week && s.phase === 'plan' && s.screen.name === 'base'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
   return s;
 }

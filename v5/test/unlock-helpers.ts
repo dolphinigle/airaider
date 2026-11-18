@@ -1,6 +1,6 @@
 // D-0799, D-0802: the Forge is its own building and the Infirmary's beds open with an upgrade; tests that need either build it ready.
 // D-0804: the War Room's Hard quests and Nightmare quests upgrades.
-import { BEDS_NODE, firstRelicRung, makeBuilding } from '../src/engine/base';
+import { BEDS_NODE, makeBuilding } from '../src/engine/base';
 import { newGame } from '../src/engine/index';
 import { makeBoard } from '../src/engine/quest/board';
 import { JOBS } from '../src/engine/data';
@@ -15,8 +15,11 @@ export const openBeds = (b: BuildingState): BuildingState => {
 export const forgeBuilding = (pos: number): BuildingState => makeBuilding('Forge', pos);
 /** An Infirmary with its Patient beds bought. */
 export const bedsInfirmary = (pos: number): BuildingState => openBeds(makeBuilding('Infirmary', pos));
-/** D-0799 item 1: the mercs' own relic slots open, as if the ladder's first relic prize were paid. */
-export const openEquip = (s: GameState): GameState => { s.base.prestige.rungs = Math.max(s.base.prestige.rungs ?? 0, firstRelicRung() + 1); return s; };
+/** D-1022: the room and cell relic slots open (the housing at tier 2 with its relic upgrade bought), the unit's one relic slot. */
+export const openRooms = (s: GameState): GameState => {
+  for (const name of ['Dormitory', 'Captive Quarters']) { const b = s.base.buildings[name]; if (b) { Object.assign(b.nodes, { t2: 1, relic: 1 }); b.tier = Math.max(b.tier, 2) as BuildingState['tier']; } }
+  return s;
+};
 /** D-0804: the War Room's Hard quests upgrade bought (the weekly board holds the hard quest). */
 /** D-0991, D-1006 (the Quest Rework's ladder): the War Room's tier-1 Medium quests upgrade bought (two easy cards and a medium; at tier 2 one easy and two medium). */
 export const openMedium = (s: GameState): GameState => { const b = s.base.buildings['War Room']; if (b) b.nodes['special:Medium quests'] = 1; return s; };

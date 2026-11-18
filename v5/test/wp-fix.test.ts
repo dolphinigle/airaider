@@ -68,7 +68,7 @@ describe('the assign preview reads the tile\'s projection (review fix 1, 4)', ()
     expect((away.preview as Pv).to).toBeCloseTo(tile2, 1);
   });
 
-  it('a running toggle the stock covers counts in "to" as it does in the real week', () => withP(() => P.base, { toggleMod: 1 }, () => {
+  it('a running toggle the stock covers counts in "to" as it does in the real week', () => withP(() => P.base, { toggleNet: [0.5, 0.5, 0.5] }, () => {
     const s = rich();
     s.stock.water = 1e3;
     for (const node of ['t2', 'toggle:Watering']) { const c = choices(onCard(s, 'Farm')).find(x => x.cmd.t === 'buy' && x.cmd.node === node); if (c) run(s, c.cmd as BaseCommand); }
