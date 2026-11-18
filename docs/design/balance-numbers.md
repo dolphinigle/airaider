@@ -113,16 +113,26 @@ Not Effectiveness: the Job skill and the level (in the base WP, W), Morale (it c
 
 **Effectiveness: what is fixed and what is tunable** (designer: "for tunable im asking about this effetiveness thing"). Fixed: which sources exist, what each applies to (the building, one good, a worker, decay) and what kind of cost it takes (Prestige held, goods drawn, gold, a relic). Tunable (the balancer's): each source's size a unit (a step's %, a toggle's %, the relic's curve, a gold level's %, a trait's %), its cap, its price and the price's growth, the level it unlocks at, how many toggles a tier a building has, and the split of each row's target over the sources below. Derived: a building's Effectiveness from what is bought and running.
 
-**The target split over the sources** (Claude's first set, a typical production building; each row sums to the key table's target):
+**The target split over the sources** (Claude's first set, a typical production building, now with the 2026-11-18 rulings applied: gold levels only in T4, traits out, the relic split into the building's and the worker's room relic, D-1022). The gap is what is still unassigned:
 
-| Lv | Target | Tier steps | Toggles | Relic | Gold levels | Traits |
-|---|---|---|---|---|---|---|
-| 1 | 0% | 0 | 0 | 0 | 0 | 0 |
-| 2 | 0% | 0 | 0 | 0 | 0 | 0 |
-| 6 | 20% | 0 | 0 | 0 | 15 | 5 |
-| 11 | 50% | 5 | 25 | 5 | 15 | 0 |
-| 16 | 100% | 10 | 50 | 20 | 15 | 5 |
-| 21 | 225% | 15 | 75 | 45 | 80 | 10 |
+| Lv | Target | Tier steps | Toggles | Building relic | Room relic | Gold levels | Sum | Gap |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 20 |
+| 11 | 50 | 5 | 25 | 5 | 0 | 0 | 35 | 15 |
+| 16 | 100 | 10 | 50 | 20 | 0 | 0 | 80 | 20 |
+| 21 | 225 | 15 | 75 | 45 | 0 | 80 | 215 | 10 |
+
+**The room relic's worth in %** (derived: a Job skill's working level +0.4 a star on a base WP of about L, so +0.4 × stars ÷ L; one matching Skill quality):
+
+| Lv | 1★ | 3★ | 5★ |
+|---|---|---|---|
+| 6 | 7% | 20% | 33% |
+| 11 | 4% | 11% | 18% |
+| 16 | 2.5% | 7.5% | 12.5% |
+| 21 | 2% | 6% | 9.5% |
+
+**When the relic slots open is derived from this table** (designer, verbatim: "relic slot opening in tier should be DERIVED from the effectiveness table."): a slot opens at the tier whose row needs its share.
 
 **Ruled:** gold levels open only in T4 (designer, verbatim: "(1) gold levels should only appear in T4."), so the Lv 6 / 11 / 16 rows' gold-level column goes to 0, to be re-split. Traits are out of the split (designer, verbatim: "traits should not be in the table."): a per-worker ±, never counted toward a target. The relic column is two slots (designer, verbatim: "so this effectivenss from relic comes from two places: building relic and merc equip relic."): the building's and the worker's room or cell relic, which now holds the equipped bonus (D-1022). What it showed: at Lv 6 (the T1 peak) no tier step, toggle or relic is open yet, so its 20% comes only from gold levels and traits; at Lv 21 the capped sources give 135% with the steeper relic, so 80% must come from the endless levels (gold levels; 16 levels at +5%). Either is the balancer's to keep or to move (bigger or more toggles a tier, an earlier source in T1).
 
