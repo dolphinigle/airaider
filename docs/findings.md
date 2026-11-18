@@ -230,6 +230,7 @@ Rules:
 - **The realtime voice model refuses gleeful-violence lines.** Say chaos or danger and keep gore words out. (E-0365)
 - **Dealing a skill check nobody holds is a hidden tax.** The random fill made 5% checks a recurring 48-84 g cost; deal only skills the company has. (E-0043)
 - **Battle-skill XP at 4 a fight leaves battle skills about 5 levels behind merc levels.** (E-0039)
+- **A key row that counts the squad's quest WP as Morale goods one for one does not sum in play.** Gold becomes goods only at the Market's markup (2-5x) and a new game has no Market; with a level asking the row's whole Morale make, one imperfect week froze every bar (seeds 3 and 7 sat at Lv 1-2 for ten weeks). Count the markup as its own column and ask a level 80% of the row. (E-0376)
 
 ## Open
 

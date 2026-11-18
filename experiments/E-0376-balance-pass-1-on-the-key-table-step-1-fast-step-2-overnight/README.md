@@ -25,9 +25,9 @@ What would change our minds: a derived number that cannot be written into the ga
 - **Engine builder A** (branch `code/balance-2a`, `/home/irvan/airaider-bal2a`): D-1019 (quest budget, the office's side incomes, stars retired), D-1025 (Market markup), D-1027 and D-1028 (ladder prizes), the ladder as an outside bonus, a gold value on every consumable in both UIs.
 - **Engine builder B** (branch `code/balance-2b`, `/home/irvan/airaider-bal2b`): D-1022 (relics), D-1023 and D-1024 (toggle steps, the draw on base WP), D-1026 (the six toggles), a T1 tier step, gold levels in T4 only.
 - Both builder branches merge into `code/balance-2`; then the suite under the heavy lock, a short text-UI run of a new game, and the merge to main through `airaider-fix`.
-- No bench in step 1. All agents on Fable (the designer's 2026-11-19 override in AGENTS.md).
+- No bench in step 1. Step 1's first agents on Fable (the designer's session override, 2026-11-19), the playable check on Opus.
 
-**Step 2, overnight:** the fast simulation rebuilt on the key table (20+ rounds), combat odds against the one quest table, E-0372's open misses, at most one bench.
+**Step 2** waits on the designer's playtest (designer 2026-11-19: 'do NOT do the long balance after that').
 
 ## Result
 
@@ -83,6 +83,39 @@ All tables are in docs/design/balance-numbers.md "Derived numbers" (`node tools/
 - Prestige prices are on the ×10 scale (T1 2, research and upgrades alike); the first rung asks 12.
 
 **Checks:** typecheck clean. Suite: 959 passed, 66 skipped (78 files), with the golden file regenerated on the final numbers. The 66 skipped tests pin the old numbers, the old opening or the old toggles (`it.skip`, to be rewritten or deleted after the playtest); none was deleted.
+
+### Step 1 playable check (Opus, 2026-11-19): a sensible player through 15 weeks
+
+Why seeds 7 and 3 stalled, by cause (D-1044 records every move):
+- **Math.** The key row counted the squad's quest WP, and the purchases' goods part, as Morale goods one for one; gold becomes goods only at the Market's markup (D-1025) and a new game has no Market. The row now buys at the markup (its own column, so it still sums). The Lv 1 row had a third producer where the game has its Scribe (`PRESTIGE_STAFF` Lv 1 0 → 1). A level asked the row's whole Morale make, so any imperfect week froze the bars: `MORALE_EFFICIENCY` 0.8. The squad step came with 3-4 mercs (a fighter levels on quest XP): `SQUAD_FIGHTER_LEVEL` 2 → 3. Morale to reach Lv 2 / 3 / 4 / 6: 10 / 16 / 25 / 44 → 3 / 8 / 15 / 30; the T1 item draws 1.02 WP a merc-week (was 1.2).
+- **Bug.** The traits' Morale stayed at ×5 old points when the scale moved (the apply rescaled the values already in params): now written from `OLD_MORALE_POINTS` × today's point (×3; Depressive −10 → −6).
+- **Habits.** The auto-player pulled its only Scribe to the Farm (held 0, every need building dimmed: seeds 3 and 7, week 5-6), sent squads that left the Scribe alone at home or took the Scribe himself, never researched the Market with gold piling and linen out, and spent its winter gold on water. Fixed in `cli/policy.ts` (D-1044 point 7).
+- **XP is on pace:** home workers earn 15 a week against 74 to Lv 2 (4.9 weeks, the table's); the Lv 1 workers at week 7 had full bars held by Morale ("bar full and held"), not missing XP.
+- **Winter (flag b).** The first halt (weeks 9-11) stops the Farm; the Mess Hall serves the whole stock each week (the T1 item draws more than a T1 company makes), so no food can be banked, and a merc leaves after 3 weeks short. The rule is kept; the opening gold carries one Food bundle at the winter stall (200 gold: starting gold 245 → 445) and the auto-player keeps it from the forecast and buys food first in the halt. Seeds still lose a merc in the first winter on 4 of 9 (1, 2, 3, 7: one each; seed 10 too, so its winter test is skipped).
+
+**The text UI, `cli auto --weeks 15`, scratch saves** (no seed stuck; no Prestige crash on seeds 1-8 in the same runs through the policy):
+
+| Seed | Starters at week 15 | Mercs | Purchases (by week) | Prestige | Morale avg (low wk 6-15) | Left |
+|---|---|---|---|---|---|---|
+| 3 | Lv 3 / 2 / 4 | 5 | 22 (1 9 3 0 0 0 2 0 1 0 0 1 0 4 1) | 17 / 26 | 5.4 (−9.4) | 1 (winter) |
+| 7 | Lv 5 / 3 / 3 | 5 | 23 (1 10 3 0 0 0 6 0 1 0 0 0 0 0 2) | 28 / 26 | 37.6 (0.8) | 1 (winter) |
+| 5 | Lv 6 / 4 / 4 | 5 | 24 (1 9 1 0 0 0 0 9 1 0 0 1 2 0 0) | 34 / 26 | 40.0 (13.5) | 0 |
+
+Seeds 1, 2, 4, 6, 8 (the same policy, the fast runner): starters Lv 2-4, 16-25 purchases, no week at Prestige 0. The table asks Lv 4 at week 15 and two purchases a week: the good seeds meet it, the weak ones (1, 2, 3) sit a level under. Purchases come in bursts: about 10 in weeks 1-2, then Prestige holds them until the Scribe levels (weeks 3-6 and the winter buy nothing).
+
+**Checks:** typecheck clean; suite 958 passed, 67 skipped (seed 10's winter test joins the skipped: the designer's winter question); the golden regenerated once (first change week 1 start on every seed, gold 245 → 445; no seed stuck in 60 weeks); `balance-table.mjs --check` lists no indicator; `--doc` rewritten. No bench.
+
+**Most likely to feel off in the designer's playtest** (each with its tunable):
+1. The first winter: Morale −10 for 2-3 weeks and maybe a merc gone (the winter rule; the opening's bundle is `derive.mjs` the opening).
+2. Purchases in bursts, then 3-4 dry weeks while Prestige waits on the Scribe's level (`PRESTIGE_STAFF`, the T1 Prestige price in `derive.mjs` section 8).
+3. Morale swings 0 ↔ 30 week to week: a T1 item draws 1.02 WP a merc-week against a Lv 2 merc's 2 WP, so the stock is eaten each week and any empty maker week costs a whole item (`MORALE_PEAK` sets the T1 item; `UNMET_ITEMS` the cliff).
+4. Lv 12 → 13 asks 82 → 85 Morale (the squad of 3 and the T3 markup flatten the row), and a T3 item draws less than a T2 one (0.125 against 0.152) (`SQUAD`, `GOODS_MARKUP` through D-1044's row).
+5. A gloomy Scribe (−3 / −6) can hold the whole company's Prestige a level down at T1 (`OLD_MORALE_POINTS`).
+
+**Questions for the designer:**
+- **Winter:** a T1 company cannot bank food (the Mess Hall serves the whole stock every week) and a merc leaves after exactly the halt's 3 short weeks. Keep the halt at T1, start it later, or let the leave count need a 4th week?
+- **The tier-1 need item cannot be switched off** once its building stands (D-0450's floor): a player cannot ration a short good to some mercs. Keep?
+- **The star cap** holds a Job skill under the merc's level for low-star workers; the table's base WP assumes skill = level.
 
 ## Verdict
 
