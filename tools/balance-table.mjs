@@ -46,7 +46,7 @@ function quest(d, L) {
 
 const head = ['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share', 'Morale WP', 'Prestige WP',
   'Prestige goods WP', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale completeness (target)', 'Morale kinds done', 'Goods budget a done kind a merc week', 'Staff WP a done kind a merc week',
-  'Weekly quest', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes (derived)', 'Progress WP a week', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP)', 'Price of a purchase (gold)'];
+  'Weekly quest', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes (derived)', 'Progress WP a week', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP)', 'Price of a purchase (gold)', 'Multiplier the target needs'];
 console.log(`| ${head.join(' | ')} |\n|${head.map(() => '---').join('|')}|`);
 for (let L = 1; L <= 21; L++) {
   const tier = TIER_START.filter(s => L >= s).length, m = MANPOWER(L), p = P(L), share = lerp(MORALE_SHARE, L);
@@ -56,10 +56,11 @@ for (let L = 1; L <= 21; L++) {
   const pDone = pStaff <= PRESTIGE_BUILDINGS ? `${f(pStaff)} of ${PRESTIGE_BUILDINGS} = ${pct(pStaff / PRESTIGE_BUILDINGS)}` : `all ${PRESTIGE_BUILDINGS} + ${f(pStaff - PRESTIGE_BUILDINGS)} of ${PRESTIGE_PLACES - PRESTIGE_BUILDINGS} second Gladiator place`;
   const t0 = TIER_START[tier - 1], c = MORALE_OPEN + ((MORALE_PEAK - MORALE_OPEN) * (L - t0)) / (TIER_PEAK[tier - 1] - t0);
   const done = KINDS * (tier - 1) + KINDS * c, goodsBudget = (morale - mStaff * p) / m / done, staffBudget = (mStaff * p) / m / done;
-  const wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a)), q = quest(wq, L), side = Math.max(0, PROGRESS_SHARE * company - q.expected), progress = q.expected + side;
+  const wq = Object.keys(QUEST).filter(d => tier >= QUEST_FROM[d]).reduce((a, d) => (quest(d, L).expected > quest(a, L).expected ? d : a)), q = quest(wq, L), side = Math.min(q.expected, Math.max(0, PROGRESS_SHARE * company - q.expected)), // designer: "side income should NEVER exceed quest surplus"
+    needMult = (PROGRESS_SHARE / 2 * company + q.spent) / (ODDS[wq] * q.spent), progress = q.expected + side;
   const row = [L, `T${tier}`, pct(lerp(EFF, L)), f(p, 2), f(L === 1 ? 0 : p - P(L - 1), 2), m, f(company), pct(share), f(morale), f(prestige),
     f(pGoods), squad, f(producers), mStaff, f(pStaff), pDone, `lower tiers 100%, T${tier} ${pct(c)}`, `${f(done)} of ${tier * KINDS}`, f(goodsBudget, 2), f(staffBudget, 2),
-    wq, f(q.win), f(q.expected), f(side), f(progress), pct(progress / company), f(PURCHASES[tier - 1], 2), f(progress / PURCHASES[tier - 1]), Math.round((progress / PURCHASES[tier - 1]) * 10)];
+    wq, f(q.win), f(q.expected), f(side), f(progress), pct(progress / company), f(PURCHASES[tier - 1], 2), f(progress / PURCHASES[tier - 1]), Math.round((progress / PURCHASES[tier - 1]) * 10), `${f(needMult, 2)}x (has ${q.mult}x)`];
   console.log(`| ${row.join(' | ')} |`);
 }
 
