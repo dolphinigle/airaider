@@ -26,15 +26,15 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 9 | T2 | 38% | 12.42 | 1.86 | 15 | 186.3 | 74% | 137.9 | 48.4 | 16.1 | 2 | 9.4 | 1 | 2.6 | 2.6 of 8 = 33% | 48% of 12 kinds |
 | 10 | T2 | 44% | 14.40 | 1.98 | 17 | 244.8 | 72% | 176.3 | 68.5 | 28.2 | 2 | 10.2 | 2 | 2.8 | 2.8 of 8 = 35% | 54% of 12 kinds |
 | 11 | T2 | 50% | 16.50 | 2.10 | 18 | 297 | 70% | 207.9 | 89.1 | 39.6 | 2 | 11 | 2 | 3 | 3 of 8 = 38% | 60% of 12 kinds |
-| 12 | T3 | 60% | 19.20 | 2.70 | 19 | 364.8 | 69% | 251.7 | 113.1 | 44.0 | 3 | 10.4 | 2 | 3.6 | 3.6 of 8 = 45% | 32% of 18 kinds |
+| 12 | T3 | 60% | 19.20 | 2.70 | 20 | 384 | 69% | 265.0 | 119.0 | 49.9 | 3 | 10.4 | 3 | 3.6 | 3.6 of 8 = 45% | 32% of 18 kinds |
 | 13 | T3 | 70% | 22.10 | 2.90 | 21 | 464.1 | 68% | 315.6 | 148.5 | 55.7 | 3 | 10.8 | 3 | 4.2 | 4.2 of 8 = 53% | 36% of 18 kinds |
-| 14 | T3 | 80% | 25.20 | 3.10 | 22 | 554.4 | 67% | 371.4 | 183.0 | 62.0 | 3 | 11.2 | 3 | 4.8 | 4.8 of 8 = 60% | 40% of 18 kinds |
+| 14 | T3 | 80% | 25.20 | 3.10 | 23 | 579.6 | 67% | 388.3 | 191.3 | 70.3 | 3 | 11.2 | 4 | 4.8 | 4.8 of 8 = 60% | 40% of 18 kinds |
 | 15 | T3 | 90% | 28.50 | 3.30 | 24 | 684 | 66% | 451.4 | 232.6 | 78.7 | 3 | 11.6 | 4 | 5.4 | 5.4 of 8 = 68% | 45% of 18 kinds |
-| 16 | T3 | 100% | 32 | 3.50 | 25 | 800 | 65% | 520 | 280 | 88 | 3 | 12 | 4 | 6 | 6 of 8 = 75% | 50% of 18 kinds |
+| 16 | T3 | 100% | 32 | 3.50 | 26 | 832 | 65% | 540.8 | 291.2 | 99.2 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | 50% of 18 kinds |
 | 17 | T4 | 125% | 38.25 | 6.25 | 27 | 1032.8 | 64% | 661.0 | 371.8 | 119.3 | 3 | 12.4 | 5 | 6.6 | 6.6 of 8 = 83% | 31% of 24 kinds |
-| 18 | T4 | 150% | 45 | 6.75 | 28 | 1260 | 63% | 793.8 | 466.2 | 142.2 | 3 | 12.8 | 5 | 7.2 | 7.2 of 8 = 90% | 36% of 24 kinds |
+| 18 | T4 | 150% | 45 | 6.75 | 29 | 1305 | 63% | 822.1 | 482.9 | 158.9 | 3 | 12.8 | 6 | 7.2 | 7.2 of 8 = 90% | 36% of 24 kinds |
 | 19 | T4 | 175% | 52.25 | 7.25 | 30 | 1567.5 | 62% | 971.9 | 595.6 | 188.1 | 3 | 13.2 | 6 | 7.8 | 7.8 of 8 = 98% | 42% of 24 kinds |
-| 20 | T4 | 200% | 60 | 7.75 | 31 | 1860 | 61% | 1134.6 | 725.4 | 221.4 | 3 | 13.6 | 6 | 8.4 | all 8 + 0.4 of 1 second Gladiator place | 47% of 24 kinds |
+| 20 | T4 | 200% | 60 | 7.75 | 32 | 1920 | 61% | 1171.2 | 748.8 | 244.8 | 3 | 13.6 | 7 | 8.4 | all 8 + 0.4 of 1 second Gladiator place | 47% of 24 kinds |
 | 21 | T4 | 225% | 68.25 | 8.25 | 33 | 2252.3 | 60% | 1351.3 | 900.9 | 286.7 | 3 | 14 | 7 | 9 | all 8 + 1 of 1 second Gladiator place | 52% of 24 kinds |
 
 Notes on the table (Claude's first full set, 2026-11-18; the designer asked for a complete starting table for the balancer):
@@ -44,7 +44,7 @@ Notes on the table (Claude's first full set, 2026-11-18; the designer asked for 
 - **Prestige staff are capped by the places:** 9 since D-1017 (one a building, the Colosseum 2 thralls-only Gladiators; was 12). The rest of the Prestige WP is the goods its toggles draw, made by the producers. Prestige completeness = Prestige staff ÷ the 8 buildings. Producers = manpower − staff − squad; there are 12 production buildings (5 gatherers, 7 workshops), and a worker fills one building's tiles at one WP a tile.
 - **Morale completeness** = the Morale WP a merc ÷ the cost of every open kind (6 a tier) at one unit a merc week: a kind costs its tier's typical need good by the goods formula, about 1.2 / 2.2 / 3.8 / 6.0 WP at T1-T4 (T1 Entertainment has no goods). Staff WP counts toward it like goods.
 - **What it shows, for the balancer:** Morale completeness reaches 96% / 60% / 50% / 53% at the T1-T4 peaks and opens each tier near 31-36%, while Prestige staff reach all 9 places by Lv 21; the balancer weighs the Morale share late against the T3/T4 kind costs (the most correct fix is its call).
-- **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 4 / 6 at Lv 16 (manpower 25) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 25 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 4 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 3 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators).
+- **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)", then "16: 26/3/12/5/6"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 5 / 6 at Lv 16 (manpower 26) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 26 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 3 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators).
 
 **Consumption = production at each level; progression is the gap to the level below** (designer, 2026-11-18: "we DONT want progression share -- we want consumption = production on each level ... player consuption will be at the level one below it, and the "gap" will be their progression share"). A merc at level L makes P(L) and consumes P(L − 1); progression = P(L) − P(L − 1), set by the increment and the Effectiveness gained a level.
 

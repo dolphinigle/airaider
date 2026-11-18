@@ -6,9 +6,9 @@
 const INCREMENT = 1.0;                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
 const EFF = { 1: 0, 2: 0, 6: 0.2, 11: 0.5, 16: 1.0, 21: 2.25 };  // target Effectiveness at the rows, linear between (designer's try)
 const MORALE_SHARE = { 1: 1, 2: 0.75, 6: 0.8, 11: 0.7, 16: 0.65, 21: 0.6 }; // the rest is Prestige
-const MANPOWER = L => Math.round(lerp({ 1: 3, 2: 5, 6: 11, 11: 18, 16: 25, 21: 33 }, L)); // designer: 25 at Lv 16; 33 at Lv 21 (3 squad / 14 producers / 7 Morale / 9 Prestige)
+const MANPOWER = L => Math.round(lerp({ 1: 3, 2: 5, 6: 11, 11: 18, 16: 26, 21: 33 }, L)); // designer: 26 at Lv 16 (3 squad / 12 producers / 5 Morale / 6 Prestige); 33 at Lv 21 (3 squad / 14 producers / 7 Morale / 9 Prestige)
 const SQUAD = L => (L === 1 ? 1 : L < 12 ? 2 : 3);                 // 3 from T3 (Lv 12), the War Room's Squads of three
-const MORALE_STAFF = L => Math.round(lerp({ 1: 0, 7: 0, 11: 2, 16: 4, 21: 7 }, L)); // a bought upgrade from T2 (designer); 7 places
+const MORALE_STAFF = L => Math.round(lerp({ 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 }, L)); // a bought upgrade from T2 (designer); 7 places
 const TIER_START = [1, 7, 12, 17];                                // T1-T4; a threshold row (6, 11, 16, 21) is its tier's PEAK (designer)
 const KINDS = 6;                                                  // the needs
 const PRESTIGE_BUILDINGS = 8, PRESTIGE_PLACES = 9;                  // 9 places, one a building, the Colosseum 2 (thralls-only Gladiators; designer D-1017)
