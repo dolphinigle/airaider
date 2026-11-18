@@ -652,10 +652,10 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0740](D-0740-the-goods-breakdown.md) | The goods breakdown | accepted | claude | 2026-11-15 |
 | [D-0750](D-0750-skipping-the-quest-eases-the-threat-level-by-one-a-week.md) | Skipping the quest eases the threat level by one a week | accepted | designer | 2026-11-15 |
 | [D-0751](D-0751-quest-complete-and-held-level-lines-varied-and-in-character.md) | Quest-complete and held-level lines: varied and in character | accepted | designer | 2026-11-15 |
-| [D-0760](D-0760-a-morale-building-s-worker-place-opens-at-tier-2.md) | A Morale building's worker place opens at tier 2 | accepted | designer | 2026-11-15 |
+| [D-0760](D-0760-a-morale-building-s-worker-place-opens-at-tier-2.md) | A Morale building's worker place opens at tier 2 | accepted, amended by D-1016 | designer | 2026-11-15 |
 | [D-0761](D-0761-merc-voices-two-options-a-pre-made-voice-per-archetype-and-g.md) | Merc voices: two options, a pre-made voice per archetype and gender picked by the AI, or the API voicing only hired mercs | accepted | designer | 2026-11-16 |
 | [D-0770](D-0770-the-market-s-rarity-follows-the-inn-s-table.md) | The Market's rarity follows the Inn's table; with no Trader it stays as it is | accepted | designer | 2026-11-15 |
-| [D-0771](D-0771-morale-building-worker-places-open-at-tier-2-standing-work-1.md) | Morale buildings' worker places open at tier 2; they stand for 1 work with nobody in them | accepted | claude | 2026-11-16 |
+| [D-0771](D-0771-morale-building-worker-places-open-at-tier-2-standing-work-1.md) | Morale buildings' worker places open at tier 2; they stand for 1 work with nobody in them | accepted, amended by D-1016 | claude | 2026-11-16 |
 | [D-0780](D-0780-the-market-s-trader-place-opens-at-a-later-tier.md) | The Market's Trader place opens at a later tier | accepted | designer | 2026-11-15 |
 | [D-0781](D-0781-reused-voice-sets-use-full-gpt-realtime-2-1-on-demand-voices.md) | Reused voice sets use full gpt-realtime-2.1; on-demand voices use gpt-realtime-2.1-mini | accepted | designer | 2026-11-16 |
 | [D-0782](D-0782-every-prestige-rung-paid-is-a-big-occasion-in-the-report.md) | Every Prestige rung paid is a big occasion in the report | accepted | designer | 2026-11-16 |
@@ -881,4 +881,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1010](D-1010-charms-build-readings-the-shrine-stays-under-the-kitchen-in-.md) | Charms build readings: the Shrine stays under the Kitchen in research, charms take no tile skill gate, the Arsenal's upgrade lines are read off the battle items | accepted | claude | 2026-11-18 |
 | [D-1014](D-1014-the-status-board-is-capped-and-sectioned-amendments-are-inde.md) | The status board is capped and sectioned, amendments are indexed, balance numbers have one generated home | accepted | claude | 2026-11-18 |
 | [D-1015](D-1015-meat-only-from-the-pasture-hides-only-from-the-hunter-s-lodg.md) | Meat only from the Pasture, hides only from the Hunter's Lodge, two Entertainer slots in the Common Room, and three new Entertainment toggles (hides, charms, gems) | accepted | designer | 2026-11-18 |
+| [D-1016](D-1016-a-morale-building-s-worker-place-is-a-named-upgrade-at-its-p.md) | A Morale building's worker place is a named upgrade at its place tier | accepted | designer | 2026-11-18 |
 <!-- index:end -->
