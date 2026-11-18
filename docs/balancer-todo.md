@@ -151,6 +151,14 @@ Then (verbatim): "yea this should be fixed. early game pressure still needs to b
 
 Cause (Claude): not a design goal. D-0936 (E-0368) fixed a Morale point's price at itemWp = c x tier with c = 0.025 WP, so a tier-1 item (the ration included) draws 0.025 WP a merc-week, about 0.03 vegetables; the rations started at 0.15 a merc-week (D-0452, basketQ). Food stopped being the early clock D-0452 meant it to be, and the needs stopped being a real goods sink. Fix in the next pass: raise the draws in units (c, or a separate ration size) so a merc eats a felt amount and a gatherer feeds a handful of mercs, then re-check Morale's price and the Morale-walled window.
 
+### BT-016 — The Market's markup scales by tier, so home-made tier-3/4 goods pay (designer proposal, 2026-11-18)
+
+**Priority:** pass 2 (the longer balance pass after the playtest) · **Status:** open.
+
+The Shrine is never built: E-0373 found the auto-player buys its charms at the Market (0 made at home in 120 weeks). Designer, verbatim: "building shrine is low priority" · "its underpowered as of now, its fine" · "the full balancer should probably do something about it though. my proposal: make the market markup scale by tier. eg 2x for T1 items, 4x for T2, etc".
+
+Today one flat `P.quest.marketMarkup: 2` (a good's value x 2, D-0800). The proposal: the markup by the good's tier, 2x at T1, 4x at T2, rising on (Claude's start: 6x T3, 8x T4; the balancer may read "etc" as doubling if the bench wants it). Read with it: the Supply and Relic caps sit under the markup (`P.contracts.maxMult` 1.9, "buying at the Market to sell here never pays"), the auto-player's buy-or-make choice, Market-stocked item goods (E-0371), and the Shrine/charms, Talismans and tier-3/4 toggles going unused.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
