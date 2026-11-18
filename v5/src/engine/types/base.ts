@@ -36,6 +36,7 @@ export interface BuildingState {
   nodes: Record<string, number>; // upgrade-tree nodes bought → copies (node ids: base agent's, from the card and research.json trees)
   jobs: JobState[];
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
+  toggleLevels?: Record<string, number>; // D-1023: an output toggle's step as the player set it on its -/+ bar (a tier, 2-4; absent: its own tier); wp.ts toggleLevel reads it under the cap
   tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one tile key (D-0871: one recipe; tiles.ts tileKey: the good, or "oil/fish" where it has several recipes here) or empty (null); [] for every other building
   auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
@@ -161,6 +162,7 @@ export type BaseCommand =
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
+  | { t: 'toggleLevel'; building: string; toggle: string; level: number } // D-1023: an output toggle's step (a tier), between its own tier and the building's supplies cap
   | { t: 'level'; need: string; good: string; level: number } // D-0931: a good's spending level on the Needs screen (its tier's X and Morale)
   | { t: 'innSeek'; skill: string | null }                    // D-0669, D-0690: the Inn's Wanted notice names a skill (null: off), once bought
   | { t: 'innRace'; race: string | null }                     // D-0939: the Inn's Race notice names a race (null: off), once bought
@@ -179,8 +181,8 @@ export type BaseCommand =
   | { t: 'unplaceRelic'; relic: string }
   | { t: 'theme'; building: string; text: string };                // free text, AI only; outside choices() (ui-ai.md Open details)
 
-/** Where a relic sits. Housing has its slots in its rooms (D-0300); a merc's equipped relic slot is the merc's own (D-0427, D-0431). */
-export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number } | { kind: 'equip'; unit: string };
+/** Where a relic sits. Housing has its slots in its rooms (D-0300); a unit has no slot of its own (D-1022: no equipped slot). */
+export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number };
 
 /** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,
  * its kind and star, the good (goods), the relic's Type (relic) and where to find it now in words. */

@@ -21,7 +21,7 @@ export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seas
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotFit, slotScore, starCap,
+  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, roomEffect, roomEffectText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotFit, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeNeed, forgeNote, forgeRaises, forgeWork, forgerOf, needText, raiseLine, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
@@ -57,7 +57,7 @@ export type { JobWho } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, chainDepth, goodLevel, levelCap, levelText, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
-  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, equipOpen, equipOpensAt, autoNodeCost, autoNodeReady, autoOn,
+  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, autoNodeCost, autoNodeReady, autoOn,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
 export type { BoostView, SlotFit } from './base';
@@ -97,7 +97,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
-  build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', level: 'base', innSeek: 'base', innRace: 'base', innGender: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
+  build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', innRace: 'base', innGender: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', pitLesson: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
@@ -150,7 +150,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
     default: err(ev, `unrouted command ${cmd.t}`);
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
-  syncWorn(s); // D-0431: an equipped relic's effect follows Relic.slot (placed, taken out, sold, its merc gone)
+  syncWorn(s); // D-1022: a room's (cell's) relic's effect on its unit follows Relic.slot and who lives there (placed, taken out, sold, its unit gone)
   syncOver(s); // D-0840: the manpower overage's lost levels follow the roster and the limit at once (a hire, a dismissal, a rung paid)
   settle(s, ev);
   syncWorn(s);

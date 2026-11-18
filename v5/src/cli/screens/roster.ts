@@ -5,8 +5,8 @@ import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../e
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, handling, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, equipOpensAt, forgeStep, ticketFrom, relicSlotState, starRarity,
+  roomEffectText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
+  healFeeText, forgeStep, ticketFrom, relicSlotState, starRarity,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -100,19 +100,14 @@ function captiveCard(s: GameState, c: Merc): string[] {
   ];
 }
 
-/** D-0427, D-0431: the merc card's two relic slots (a thrall's one: its cell's): the Type each takes, the wants, the relic in it, what does not fit. */
+/** D-0427, D-1022: the unit card's one relic slot, its room's (a thrall's cell's): the Type it takes, the wants, the relic in it and what it gives, what does not fit. */
 function slotLines(s: GameState, m: Merc): string[] {
   const h = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const where = m.thrall ? 'Cell' : 'Room', out: string[] = [];
   const room: RelicSlotRef | null = i >= 0 ? { kind: m.thrall ? 'cell' : 'room', index: i } : null;
   const rr = room && relicIn(s, room);
-  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? `, not open yet: ${relicSlotState(s, m.thrall ? 'cell' : 'room').state}` : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))}` : 'empty'}`);
+  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? `, not open yet: ${relicSlotState(s, m.thrall ? 'cell' : 'room').state}` : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}, and its Skill and Attribute qualities work on ${m.name}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))} (${roomEffectText(rr, m)})` : 'empty'}`);
   if (room && slotOpen(s, room) && !rr && unfitText(s, room)) out.push(`    ${unfitText(s, room)}`);
-  if (!m.thrall) {
-    const eq: RelicSlotRef = { kind: 'equip', unit: m.id }, er = relicIn(s, eq);
-    out.push(`  Equipped relic slot (${slotOpen(s, eq) ? '' : `not open yet: opens with the Prestige prize at ${equipOpensAt()} Prestige held; `}its Skill and Attribute qualities work on ${m.name}): takes ${m.equipAsk.join(' or ')}: ${er ? `${er.name} ${starText(er.star)} ${er.type} (${equipText(er, m)})` : 'empty'}`); // D-0799
-    if (!er && unfitText(s, eq)) out.push(`    ${unfitText(s, eq)}`);
-  }
   return out;
 }
 

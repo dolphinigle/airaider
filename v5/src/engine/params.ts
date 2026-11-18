@@ -155,15 +155,28 @@ export const P = {
     decaySlow: { building: 'Warehouse', label: 'Guild Vaults', perLevel: 0.1, levels: 8, growth: 1.5 },
     needStanding: 1,         // D-0760, D-0771: a Morale building's work with nobody in it, every tier (one starter worker's work: W at skill 1); a worker adds on top
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
-    tierStepMod: 0.05,       // D-0643 (E-0230): each tier step T2–T4, small (was 0.15; D-0639 first set 0; the designer's "you can still add small eff (eg +5%)")
-    toggleMod: 0.25,         // D-0639 (E-0230): each running toggle (was 0.08; the designer's "eg 25%" so running one is worth the good it eats)
-    relicModPerPoint: 0.03,  // E-0368 (balance.md s5 off-budget 5: the building relic added 0-1% in play): +3% a slot-score point (was 0.01), so a placed relic counts toward the +40/+50% late bands
-    relicModCap: 0.15,       //   capped at +15%
+    // balance-numbers.md "The target split over the sources": a tier step +10% each, T1 to T4 (the T1 step is a building's Fittings
+    // upgrade, tree.ts STEP1_NODE; 10 / 20 / 30 / 40% by tier). Was 0.05 on T2-T4 (D-0643). The Forge keeps its own (P.forge.tierStepMod)
+    tierStepMod: 0.1,
+    // D-1023, D-1024: a running toggle's NET Effectiveness by its step's tier T2 / T3 / T4 (its own tier the lowest step, each step up
+    // +10%; one step a tier, raised with the -/+ bar once the building's supplies upgrade of that tier is bought, tree.ts TOGGLE_LIFT).
+    // It SHOWS and adds toggleShown x its net (+50 / 70 / 90%) and draws goods worth its net x the building's base WP a week
+    // (wp.ts toggleUnits), so it pays 2x its input (D-0302). Was toggleMod 0.25 and toggleInputShare 0.5 on WP x efficiency
+    toggleNet: [0.25, 0.35, 0.45],
+    toggleShown: 2,
+    // D-1026 (Claude's reading): the Contracts Office's W for its toggles' draw, its side income a week at 0 Effectiveness, by its tier
+    // T1-T4. From the key table (balance-numbers.md): the side incomes at the tier's middle level (Lv 3 / 9 / 14 / 19: 2.1 / 8.3 /
+    // 35.2 / 103.2 WP) / (1 + that row's Effectiveness). The balancer's to re-derive. The War Room's W is its squad's base WP (wp.ts squadW)
+    officeW: [2, 6.2, 18.3, 34.6],
+    // D-1022, balance-numbers.md "Every source of Effectiveness" (the designer: "it should scale not linearly with the stars", "15% cap
+    // for relic is kidan low."): a building relic adds relicModCoef x (its slot score ^ relicModPower), no cap. Placeholders for the
+    // balancer, who sizes both to the building relic's share of the split (2.3 / 15 / 38% at Lv 11 / 16 / 21): here 5 points give 38%
+    relicModCoef: 0.015,
+    relicModPower: 2,
     // worker mods (D-0298, D-0302, D-0320): they add up
     diligentMod: 0.1,        // D-0298: Diligent +10% home output
     lazyMod: -0.1,           // D-0298: Lazy −10% home output
     wantedTraitMod: 0.1,     // base.md Open details / balance.md: a wanted trait +10%
-    toggleInputShare: 0.5,   // base.md Open details / balance.md: a toggle's inputs are worth half the extra output it adds
     // D-0930 (E-0368): a good's value rises this share a processing step in its longest chain (goodValue = frame x (1 + p)^depth); the
     // designer: "they are theoretically "harder" to produce so worth a bit more but still balanced"; each step of work then adds
     // 1.1 WP of value a WP, never less than 1 (D-0915)
@@ -189,11 +202,12 @@ export const P = {
     // per good it makes (+pct to that good's tiles, gold only; the code's "boost", tiles.ts boostMods), on every other building but
     // housing one per building (+pct to its mods) that ALSO holds Prestige, about linear; placeholders for the balancer
     goldBranch: {
-      pct: 0.05,             // each level +5% (D-0549 "e.g., a +5% effectiveness"): a good's tiles (production) or the building's mods (rules.ts buildingMods)
-      baseGold: 150,         // E-0371 (BT-008, the designer 2026-11-18: "they should ramp up much higher, theri intent is GOLD SINK"): 60 -> 150, growth 1.15 -> 1.5 (150, 225, 338, 506, 759 ...); the first level's gold; E-0368 (balance.md s5 off-budget 4: payback 58-117 weeks): 120 -> 60, a late gold sink
-      growth: 1.5,           // each next level costs this many times the last (production too: was P.base.boost's 150 g x1.5, D-1018 merged them); E-0355: 1.25 -> 1.15 (with gold levels bought from idle gold at last, x1.25 ran their price past the idle gold by week 180)
-      prestige: 5,           // D-1018: a non-production building's first level's Prestige held (an entry: a shortfall dims the newest first, Disable/Enable) ...
-      prestigeStep: 2,       // ... each next level this much more, linear (D-1018: "prestige cost increase should be flatter/linear ish"; tree.ts goldLevelCost)
+      fromTier: 4,           // the designer, 2026-11-18: "(1) gold levels should only appear in T4.": a building's gold levels open once it stands at this tier
+      pct: 0.1,              // D-1023: each level +10% ("gold upgrades should be +10% each."; was +5%, D-0549): a good's tiles (production) or the building's mods (rules.ts buildingMods)
+      baseGold: 6191,        // balance-numbers.md "Gold levels, T4 only": the first level costs one T4 purchase (6,191 gold; was 150) ...
+      growth: 1.5,           // ... each next x1.5 (the designer's "increase exponentially"; production too, D-1018)
+      prestige: 78,          // balance-numbers.md "Gold levels": a non-production building's first level holds the T4 Prestige price (7.8 WP, shown 78; was 5; an entry: a shortfall dims the newest first, Disable/Enable) ...
+      prestigeStep: 39,      // ... each next +half of that, linear (D-1018: "prestige cost increase should be flatter/linear ish"; tree.ts goldLevelCost; was 2)
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
     slotCopyGrowth: 1.8,     // D-0554 (budget: a building's last slot copies about 1-2 weeks of late income; was 1.5); D-0549 ("tile unlock cost and worker unlock cost should both have their price going up increasingly"): each further slot copy costs this many times the last, compounding (was balance.md's linear +50% a copy, slotCopyStep 0.5); placeholder for the balancer
@@ -457,6 +471,7 @@ export const P = {
     // (W 1.7), 5★ only by a skill-15 Forger with every tier step and named upgrade bought (5.9 x 1.9 = 11.2); geometric between. The balancer's.
     need: [1.7, 2.7, 4.3, 6.9, 11],
     upgradeMod: 0.25,        // D-0803: each named Forge upgrade (one a tier, bought for good, no goods drawn) adds this to the Forge's mods
+    tierStepMod: 0.05,       // D-0643, kept (balance-numbers.md "Buildings with no toggles": the Forge keeps its own Effectiveness): each Forge tier step T2-T4; the need table above reads it. No T1 step
     shortCost: 0.3,          // forge.md rule 5, D-0802: the picks' cost x (1 + this x the share of the need the Forge is short); a third short = +0.1, one skill level short of the old threshold (E-0103 mock); over the need gives nothing (BT-010)
     spread: { base: 0.35, aimed: 0.1, perShort: 0.12 }, // forge.md rule 4 (E-0103 mock): the bell curve's sd in stars; an aimed Skill widens it, and the share short x perShort (a third short = the old +0.04 a level)
     floor: 0.5,              // E-0103 mock: Craftsmanship never falls below half a star, never above 5
@@ -466,7 +481,7 @@ export const P = {
     traitCount: [40, 45, 15], // forge.md rule 6: 0 / 1 / 2 unaimed traits (weights)
     // forge.md rule 6 (E-0103 mock): trait weights and mild effects. slot: slot-score points; prestige: Prestige while placed;
     // morale: Morale to its room's merc; sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
-    // equipped slot (D-0431 leaves it open: a fight-side change); it still counts as Sturdy's half point (Claude's reading)
+    // relic's bonus (a fight-side change, D-0431 leaves it open); it still counts as Sturdy's half point (Claude's reading)
     traits: {
       Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 1 },
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
@@ -475,23 +490,21 @@ export const P = {
     cost: { base: 30, perLevel: 0.15, perStar: 1.3, aimed: 1.5 },
   },
 
-  // ------------------------------------------------------------ Type-gated relic slots and the equipped relic (D-0427, forge.md rule 10; readings D-0431)
+  // ------------------------------------------------------------ Type-gated relic slots (D-0427, forge.md rule 10; readings D-0431; D-1022: no equipped slot)
   slots: {
     // D-0431 (Claude's reading), D-0589: a slot asks exactly one Type, dealt from its kind's list from s.rng when the building
-    // is built or the merc is made. Rooms take what furnishes a room, cells what holds a
-    // thrall (D-0299: "Cell relics (Restraint Type)"), the equipped slot what a merc carries; a building any but Restraint
+    // is built or the unit is made. Rooms take what furnishes a room, cells what holds a
+    // thrall (D-0299: "Cell relics (Restraint Type)"); a building any but Restraint
     askTypes: {
       building: ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Equipment', 'Provision'],
       room: ['Furniture', 'Decor', 'Literature', 'Baubles', 'Provision'],
       cell: ['Restraint', 'Furniture', 'Decor'],
-      equip: ['Equipment', 'Tool', 'Baubles', 'Literature'],
-    } as Record<'building' | 'room' | 'cell' | 'equip', readonly string[]>,
-    // forge.md Open (Claude's lean, D-0431): an equipped relic's Skill quality raises that skill's working level (a skill the merc
-    // holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star, capped; an Attribute quality raises
-    // that attribute by this a star, capped. Small and bounded (BT-010: one slot, no stacking; Gear was +0.6 a star).
-    // D-0457: whole tenths (skill +0.4 a star, cap +2; attribute +0.5 a star, cap +2, was D-0431's +1 a star, cap +3)
-    skillPerStarTenths: 4, skillCapTenths: 20,
-    attrPerStarTenths: 5, attrCapTenths: 20,
+    } as Record<'building' | 'room' | 'cell', readonly string[]>,
+    // D-1022 (was the equipped relic's, D-0431): a room's (cell's) relic's Skill quality raises that skill's working level on its
+    // unit (a skill it holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star; an Attribute quality
+    // raises that attribute by this a star. No cap (D-1022). D-0457: whole tenths (skill +0.4 a star, attribute +0.5 a star)
+    skillPerStarTenths: 4,
+    attrPerStarTenths: 5,
     // D-0432 (mercs.md: a building slot wants "its Job's skill, the Style its theme sets, and one random want"): the random
     // want's groups. Never Style: the theme sets the slot's Style, and a theme replaces it
     buildingWantGroups: ['Element', 'Skill', 'Attribute'] as readonly ('Element' | 'Skill' | 'Attribute')[],

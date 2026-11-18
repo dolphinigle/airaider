@@ -2,15 +2,15 @@
 // WP = Base WP × Effectiveness, returned by buildingWp. runHomeWork stores it (base.output, base.wp), the Prestige sources and the
 // Morale service points read it, buildingKey and both UIs show it, so the same figure appears everywhere.
 
-import { P } from '../params';
+import { P, workW } from '../params';
 import type { BuildingState, GameState, Merc, TilePlan, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
 import { skillLevel } from '../roster';
 import type { SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
-import { activeNodes, activeSlots, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
-import { FORGE, NEED_OF, goodValue, isDread, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
+import { activeNodes, activeSlots, activeTier, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
+import { FORGE, NEED_OF, STEP1_NODE, TOGGLE_LIFT, goodValue, isDread, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
 
@@ -38,18 +38,45 @@ export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = active
 export const outputToggles = (s: GameState, b: BuildingState, act: Record<string, number>): NodeDef[] =>
   treeOf(b.name).filter(n => n.kind === 'toggle' && !n.item && act[n.id] && b.toggles[n.id]);
 
-/** D-0800: the units of `good` one switched-on output toggle draws a week on `work` (toggleWork): input worth toggleInputShare of
- *  the extra output it adds (toggleMod × work × the building's efficiency), at the good's value. The week, the projection and the auto-player read it. */
-export const toggleUnits = (b: BuildingState, good: string, work: number): number => (P.base.toggleInputShare * work * P.base.toggleMod * b.eff) / goodValue(good);
+// ------------------------------------------------------------ a toggle's step (D-1023, D-1024)
 
-/** The toggles that would run if the week started now on `work` (no side effects; runHomeWork draws the stock one by one instead): their node efficiencies summed. */
+/** D-1023: the highest step a building's switched-on goods may be raised to: the tier of its bought, lit supplies upgrade (TOGGLE_LIFT); 0 with none (each stays at its own tier). */
+export const toggleCap = (act: Record<string, number>): number => (act[TOGGLE_LIFT(4)] ? 4 : act[TOGGLE_LIFT(3)] ? 3 : 0);
+/** D-1023: a toggle's step, a tier: its own tier (the lowest), raised as the player set it on its -/+ bar, never past the cap. */
+export const toggleLevel = (b: BuildingState, n: Pick<NodeDef, 'id' | 'tier'>, act: Record<string, number>): number =>
+  Math.max(n.tier, Math.min(b.toggleLevels?.[n.id] ?? n.tier, toggleCap(act)));
+/** D-1023: a step's NET Effectiveness (P.base.toggleNet by the step's tier, 2-4): what the split counts, and the share of the base work its goods are worth. */
+export const toggleNet = (level: number): number => P.base.toggleNet[Math.max(0, Math.min(P.base.toggleNet.length - 1, level - 2))]!;
+/** D-1024: the Effectiveness a step shows and adds: twice its net (P.base.toggleShown). */
+export const toggleShown = (level: number): number => P.base.toggleShown * toggleNet(level);
+/** D-1024, D-0800: the units of `good` one switched-on output toggle at step `level` draws a week: goods worth its net × the building's
+ *  base work `work` (toggleWork; never × its Effectiveness or efficiency), at the good's value. The week, the projection and the auto-player read it. */
+export const toggleUnits = (good: string, work: number, level: number): number => (toggleNet(level) * work) / goodValue(good);
+/** D-1024: a step in words for both UIs: "+50% effectiveness, costs water worth 25% of its base work". */
+export const toggleText = (n: Pick<NodeDef, 'consumes'>, level: number): string =>
+  `+${Math.round(toggleShown(level) * 100)}% effectiveness, costs ${(n.consumes ?? []).join(' or ') || 'goods'} worth ${Math.round(toggleNet(level) * 100)}% of its base work`;
+
+/** The toggles that would run if the week started now on `work` (no side effects; runHomeWork draws the stock one by one instead): their shown Effectiveness summed, each at its node's efficiency. */
 function projectedRun(s: GameState, b: BuildingState, act: Record<string, number>, work: number): number {
   if (work <= 0) return 0;
   const ne = nodeEffs(s, b);
   return outputToggles(s, b, act)
-    .filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= toggleUnits(b, g, work)))
-    .reduce((a, t) => a + (ne[t.id] ?? 1), 0);
+    .filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= toggleUnits(g, work, toggleLevel(b, t, act))))
+    .reduce((a, t) => a + (ne[t.id] ?? 1) * toggleShown(toggleLevel(b, t, act)), 0);
 }
+
+/** D-1026 (quest/board.ts SQUAD3_NODE; base cannot import quest): the War Room's upgrade that opens squads of three. */
+const SQUAD3 = 'special:Squads of three';
+const WAR_ROOM = 'War Room', OFFICE = 'Contracts Office';
+/** D-1026, D-1040: the War Room's W, its squad's base WP: the base work (workW at its level) of each of the company's best mercs by
+ *  level, as many as its squad holds (two; three once Squads of three runs). */
+export function squadW(s: GameState, act: Record<string, number>): number {
+  return s.roster.mercs.map(m => m.level).sort((a, b) => b - a).slice(0, act[SQUAD3] ? 3 : 2).reduce((a, l) => a + workW(l), 0);
+}
+/** D-1026: the W of the two buildings whose toggles are not charged on their workers' work: the War Room's squad's base WP, the
+ *  Contracts Office's side income at 0 Effectiveness by its tier (P.base.officeW); null for every other building. */
+const ownW = (s: GameState, name: string, act: Record<string, number>): number | null =>
+  (name === WAR_ROOM ? squadW(s, act) : name === OFFICE ? P.base.officeW[activeTier(act) - 1] ?? 0 : null);
 
 /** D-0549: a production building's tile plan at Effectiveness E (with the week's Prestige efficiency, Output event and boosts). */
 function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePlan {
@@ -59,14 +86,17 @@ function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePla
 }
 
 /**
- * D-0800 (E-0352 point 6): the work a building's output toggles are charged on, so a toggle adds toggleMod of the work it is paid on
- * and returns 1 / toggleInputShare for its input at any tile count: a production building's the work its tiles take (its tile
- * plan with no toggle running), any other building's the workers' work (a Prestige building's included).
+ * D-0800 (E-0352 point 6), D-1024: the base work W a building's output toggles are charged on, so a toggle adds its shown share of the
+ * work it is paid on and returns P.base.toggleShown for its input at any tile count: a production building's the work its tiles take
+ * (its tile plan with no toggle running), any other building's the workers' work (a Prestige building's included); D-1026: the War
+ * Room's and the Contracts Office's their own W (ownW).
  */
 export function toggleWork(s: GameState, name: string, o: Pick<WpOpts, 'ctx' | 'act' | 'staff'> = {}): number {
   const b = s.base.buildings[name];
   if (!b) return 0;
-  const act = o.act ?? activeNodes(s, b), st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
+  const act = o.act ?? activeNodes(s, b), own = ownW(s, name, act);
+  if (own != null) return own;
+  const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
   if (!isProduction(name) || !hasWorkerJob(name) || st.raw <= 0) return st.raw;
   return tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))).used;
 }
@@ -75,7 +105,7 @@ export interface WpOpts {
   ctx?: WpCtx;                      // who is away or taught (default: nobody)
   act?: Record<string, number>;     // the building's active nodes, if the caller has them
   staff?: Staff;                    // the building's workers, if the caller has them
-  run?: number;                     // the running toggles' node efficiencies, if the caller ran them (runHomeWork); default: those the stock covers now
+  run?: number;                     // the running toggles' shown Effectiveness summed, if the caller ran them (runHomeWork); default: those the stock covers now
 }
 
 /**
@@ -92,7 +122,7 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const tiled = isProduction(name) && hasJob;
   // D-0800: the toggles the stock covers on the work they are charged on (toggleWork); the plan with none running is that work
   const plan0 = tiled && st.raw > 0 && o.run == null && outputToggles(s, b, act).length ? tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))) : undefined;
-  const run = o.run ?? projectedRun(s, b, act, plan0 ? plan0.used : st.raw);
+  const run = o.run ?? projectedRun(s, b, act, plan0 ? plan0.used : ownW(s, name, act) ?? st.raw);
   const mods = buildingModParts(s, b, act, run);
   const E = 1 + sumMods(mods);
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))
@@ -149,20 +179,21 @@ export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, 
 
 /**
  * What a tree node raises, in ONE place (the Research effect lines and the text UI read it; nothing is hand-labelled):
- * - tier step: Effectiveness +tierStepMod, small (D-0643; every building but housing);
- * - output toggle (consumes goods): Effectiveness +toggleMod; need or dread item: Base +item points (the goods consumed feed Base);
+ * - tier step (the tier-1 step too): Effectiveness +tierStepMod (every building but housing; the Forge its own);
+ * - output toggle (consumes goods): the Effectiveness its own tier's step shows (D-1024); need or dread item: Base +item points (the goods consumed feed Base);
  * - slot, room, relic, yield, special: nothing (a place, an unlock).
  */
 export function raisesOf(name: string, n: NodeDef): Raise[] {
   const of = ofWord(name);
   if (n.kind === 'tier') {
     if (isHousing(name)) return [];
-    return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
+    return [effRaise(of, Math.round((name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * 100))];
   }
+  if (n.id === STEP1_NODE) return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
   if (isForgeUpgrade(name, n)) return [effRaise(of, Math.round(P.forge.upgradeMod * 100))]; // D-0803: the Forge's named upgrades
   if (n.kind === 'toggle' || n.kind === 'special') {
     if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }
-    return n.kind === 'toggle' ? [effRaise(of, Math.round(P.base.toggleMod * 100))] : [];
+    return n.kind === 'toggle' ? [effRaise(of, Math.round(toggleShown(n.tier) * 100))] : [];
   }
   return [];
 }

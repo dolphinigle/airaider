@@ -163,11 +163,7 @@ function convert(s: GameState, c: Merc, order: WardOrder, warden: Merc | undefin
   delete c.captive;
   delete c.pitSkill;
   Object.assign(c, { thrall, level: 1, xp: 0, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
-  if (!thrall) { // a merc's room and equipped slots (a captive was made with a cell's ask and no equipped slot); hashed, no s.rng draw
-    const r = seedRng(hash(`${s.seed}:winOver:${c.id}`));
-    c.roomAsk = dealAsk(r, 'room');
-    c.equipAsk = dealAsk(r, 'equip');
-  }
+  if (!thrall) c.roomAsk = dealAsk(seedRng(hash(`${s.seed}:winOver:${c.id}`)), 'room'); // a merc's room slot (a captive was made with a cell's ask); hashed, no s.rng draw
   c.hp = maxHp(c);
   (thrall ? ro.thralls : ro.mercs).push(c);
   const outRelic = houseUnit(s, c.id, thrall);

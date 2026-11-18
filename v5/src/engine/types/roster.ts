@@ -68,8 +68,7 @@ export interface Merc {
   over?: number;           // D-0840: the levels the company's manpower overage takes off what that score supports (a derived read of the roster and the limit kept by base's syncOver after every step; absent within the limit; never on a captive)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
   roomAsk: RelicType[];    // D-0427: the one Type its room's (a thrall's cell's) relic slot takes (D-0589); dealt when made (D-0431)
-  equipAsk: RelicType[];   // D-0427: the one Type its equipped relic slot takes (D-0589); [] for a thrall (no equipped slot)
-  worn?: WornEffect | null; // D-0431: what its equipped relic adds, a derived read of Relic.slot kept by base's syncWorn after every step
+  worn?: WornEffect | null; // D-1022: what its room's (a thrall's cell's) relic adds to its skills and attributes, a derived read of Relic.slot kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks
   barks?: Partial<Record<BarkOn, string[]>>; // D-0625, D-0626: two lines each for being given a job, sent on a quest, given a relic (the recruit call); absent or empty: the stock lines
@@ -90,11 +89,11 @@ export interface Merc {
 }
 
 /**
- * D-0431 (forge.md Open, Claude's lean): an equipped relic's effect on its merc: a Skill quality raises that skill's working level,
- * an Attribute quality that attribute (P.slots, small and capped). Derived from the relic placed in the merc's equipped slot; never
- * edited by hand (Relic.slot stays the one record of where a relic sits).
+ * D-1022 (was the equipped relic's, D-0431): the effect of a unit's room (cell) relic on it: a Skill quality raises that skill's
+ * working level, an Attribute quality that attribute (P.slots, no cap). Derived from the relic placed in its room's or cell's slot;
+ * never edited by hand (Relic.slot stays the one record of where a relic sits).
  */
-/** D-0431, D-0457: an equipped relic's effect, every value in whole tenths (a skill's level +0.4 is 4, an attribute's +0.5 is 5). */
+/** D-0457: the effect, every value in whole tenths (a skill's level +0.4 is 4, an attribute's +0.5 is 5). */
 export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>> }
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
