@@ -42,6 +42,8 @@ The designer, verbatim, in order:
 
 9. **The Alchemy Lab's tier-3 toggle draws glassware, and the Kitchen's tier-3 toggle draws pottery.** The designer, verbatim: "change alchemy lab pottery T3 to glassware btw., and put pottery in kitchen T3 instead". So the Alchemy Lab reads T2 Coal Burner (coal) · T3 Glassware (glassware) · T4 Catalysts (dark essence), and the Kitchen T2 Firewood (wood) · T3 Crockery (pottery, named by Claude), replacing Iron Pots (iron tools) · T4 Ice Cellar (frost essence). This replaces point 6's Crucibles.
 
+10. **The Captives' Yard's items stay a tier behind** (thralls get the mercs' goods a tier late: its T3 items draw tier-2 and tier-1 goods, its T4 items tier-3 and tier-2). The designer, verbatim: "captive yard is fine."
+
 ## Consequences
 
 - `docs/production-chains.html` carries all of it; `v5/src/engine/data/ledger.json` is ported from it and the toggle draws and goods' values are re-derived (E-0376). The Production Chains artifact is republished.
