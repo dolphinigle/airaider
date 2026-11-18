@@ -25,7 +25,7 @@ export { SPARE_PLOTS, applyBaseCommand, awayCost, baseChoices, basePlots, boostT
 export { goodLevel, levelCap } from './week';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
-export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, squadW, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, itemPoints, ofWord, figText, type Raise } from './wp';
+export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, squadW, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { claimRungs, firstRelicRung, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsPaid, standingAt, standingOf } from './ladder';
@@ -39,7 +39,7 @@ export type { JobWho } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { LIFT_NODE, PORTIONS_NAME, STEP1_NODE, TOGGLE_LIFT, SUPPLIES_NAME, hasStep1 } from './tree';
-export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputShare, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening

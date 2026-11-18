@@ -13,7 +13,7 @@ import { RARITY, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes,
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
-import { goodValue, isDread, isProduction, itemDrawShare, needItems } from '../engine/base/tree';
+import { goodValue, isDread, isProduction, itemDrawShare, itemPoints, rationDraw, needItems } from '../engine/base/tree';
 import { freeCells, freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
@@ -144,16 +144,16 @@ function basketOf(s: GameState, m: Merc): [number, number] {
     const served = needServing(s, need);
     if (!served && !(BASIC_NEEDS as readonly string[]).includes(need)) continue;
     const items = served ? servedItems(s, need) : needItems(need).filter(i => i.tier === 1 && i.goods.length);
-    const goods: [number, string][] = [];
+    const goods: [number, string, number][] = [];
     for (const i of items) {
-      if (!i.goods.length) { if (served) pts += P.morale.itemPoints[i.tier - 1]!; continue; }
+      if (!i.goods.length) { if (served) pts += itemPoints(need, i.tier); continue; }
       const ok = served ? i.goods.filter(g => hasAccess(s, m.id, g)) : [i.goods[0]!];
       const g = ok.find(x => (s.stock[x] ?? 0) > 1e-9) ?? ok[0];
       const t = g && served ? goodLevel(s, need, g, i.tier) : i.tier; // D-0931: drawn and scored at its spending level
-      if (served && g) pts += P.morale.itemPoints[t - 1]!;
-      if (g) goods.push([t, g]);
+      if (served && g) pts += itemPoints(need, t, i.tier);
+      if (g) goods.push([t, g, i.tier]);
     }
-    for (const [t, g] of goods) wp += itemDrawShare(g, t) * goodValue(g); // D-0927: each item its own X
+    for (const [t, g, own] of goods) wp += (served ? itemDrawShare(need, g, t, own) : rationDraw(g)) * goodValue(g); // each item its spending level's WP; a ration its own
   }
   return [wp, pts];
 }
@@ -767,7 +767,7 @@ function spineAt(lv: number): number { const l = Math.min(20, Math.max(1, lv)), 
 export function moraleCurve(): { tot: number[]; pts: number[]; step: number[]; upkeep: number[]; durables: [string, number][]; negative: string[] } {
   type It = { need: string; tier: number; label: string; dur: boolean; good: boolean };
   const all: It[] = NEEDS.flatMap(n => needItems(n).map(i => ({ need: n, tier: i.tier, label: i.label, good: !!i.goods.length, dur: !!i.goods[0] && P.base.durableGoods.includes(i.goods[0]) })));
-  const B = P.morale.itemWp, pp = P.morale.itemPoints;
+  const B = P.morale.levelWp, pp = B.map(x => x * P.morale.pointsPerWp); // each item at its own tier's level (no good raised)
   const needWp = (its: It[]): number => its.filter(i => i.good).reduce((a, i) => a + B[i.tier - 1]! * (i.dur ? P.base.durableRate : 1), 0);
   const wpOn = (on: It[]): number => NEEDS.reduce((a, n) => a + needWp(on.filter(i => i.need === n)), 0);
   const ptsOn = (on: It[]): number => on.reduce((a, i) => a + pp[i.tier - 1]!, 0);
@@ -814,7 +814,7 @@ function econTable(runs: SeedRun[], weeks: number): string {
     out.push(`${lab(bd)} ${SPEND.filter(k => k !== 'decay').map(k => `${k} ${Math.round(x.reduce((a, w) => a + (w.spend[k] ?? 0), 0) / n)}`).join(' · ')} = ${Math.round(tot)}`);
   }
   const c = moraleCurve(), t4 = c.tot[3]!;
-  out.push(`Morale cost curve (one merc, every item to tier T on; itemWp ${P.morale.itemWp.join('/')}, durableRate ${P.base.durableRate}): WP a week ${c.tot.map(x => x.toFixed(2)).join(' / ')} for ${c.pts.join(' / ')} points; step WP a point ${c.step.map(x => x.toFixed(4)).join(' / ')} (rising T2<T3<T4: ${c.step[1]! < c.step[2]! && c.step[2]! < c.step[3]! ? 'yes' : 'NO'})`);
+  out.push(`Morale cost curve (one merc, every item to tier T on; levelWp ${P.morale.levelWp.join('/')}, durableRate ${P.base.durableRate}): WP a week ${c.tot.map(x => x.toFixed(2)).join(' / ')} for ${c.pts.join(' / ')} points; step WP a point ${c.step.map(x => x.toFixed(4)).join(' / ')} (rising T2<T3<T4: ${c.step[1]! < c.step[2]! && c.step[2]! < c.step[3]! ? 'yes' : 'NO'})`);
   const up = c.upkeep.map((x, L) => [L, x] as [number, number]).filter(([L, x]) => L >= 2 && Number.isFinite(x));
   out.push(`  upkeep by level (goods WP a week, the cheapest items first): ${up.filter(([L]) => L >= 9).map(([L, x]) => `Lv${L} ${x.toFixed(2)}`).join(' ')} · monotone ${up.every(([, x], k) => !k || x >= up[k - 1]![1] - 1e-9) ? 'yes' : 'NO'} · items that lower the basket: ${c.negative.join(', ') || 'none'}`);
   out.push(`  durables switched on last in their tier: ${c.durables.map(([k, d]) => `${k} ${d >= 0 ? '+' : ''}${d.toFixed(3)}`).join(', ')}`);

@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputShare, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
@@ -627,7 +627,7 @@ export function researchMap(s: GameState): MapLane[] {
   const open = researchOpen(s);
   return LANES.map(l => {
     const sec = RESEARCH.sections.find(x => x.name === l.name)!;
-    const ramp = l.name === 'Morale' ? P.prestige.research.moraleStep : l.name === 'Prestige' ? P.prestige.research.prestigeStep : P.prestige.research.otherPerBought;
+    const ramp = 0; // one Prestige price a tier (P.prestige.purchase): no ramp by nodes bought
     const prices = open.filter(r => r.section === l.name && r.ready).map(r => r.cost);
     const cards = sec.nodes.map((nd): MapCard => {
       const t = buildingTree(s, nd.id), r = open.find(x => x.id === nd.id);

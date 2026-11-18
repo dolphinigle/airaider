@@ -39,8 +39,6 @@ const ops = [
   { path: 'base.cost.tierStep', value: price, cite: `${doc('prices')}: one price a tier (index 0: a tier-1 purchase)` },
   { path: 'base.cost.other', value: price, cite: `${doc('prices')}: one price a tier` },
   { path: 'base.cost.slot', value: price, cite: `${doc('prices')}: one price a tier` },
-  { path: 'base.slotCopyGrowth', value: 1, cite: `${doc('prices')}: a slot copy costs its tier's price, nothing on top (an unlimited slot's copies open a tier each, D-1031)` },
-  { path: 'base.roomCopyStep', value: 0, cite: `${doc('prices')}: a room costs its tier's price` },
   { path: 'base.goldBranch.fromTier', value: 4, cite: `${doc('effectiveness')}: gold levels open in T4 only`, from: B },
   { path: 'base.goldBranch.pct', value: D.eff.goldLevelPct, cite: `${doc('effectiveness')}: a gold level (D-1023)` },
   { path: 'base.goldBranch.baseGold', value: D.goldLevel.first, cite: `${doc('effectiveness')}: the first gold level costs one T4 purchase` },
@@ -57,7 +55,6 @@ const ops = [
   { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: the same for a thrall's dread items (a thrall's Terror WP = a merc's Morale WP, a quarter of a master's week in it)` },
   { path: 'morale.rationWp', value: D.morale.rationWp, cite: `${doc('opening')}: a ration's draw: the five basic needs take a Lv 1 merc's whole week` },
   { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: a tier-1 item's Morale (Hygiene and Clothing half)` },
-  { path: 'morale.dreadFactor', value: 1, cite: `${doc('morale')}: Terror is WP x10 as Morale is (the dread items' own sizes carry the difference)` },
   { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 11's Morale for a ${T.RELIC_STAR[11]}★ relic` },
   { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('morale')}: the Morale to reach level L = 10 x a merc's Morale WP on the row below` },
   { path: 'morale.traitMorale', value: Object.fromEntries(Object.entries(P0.morale.traitMorale).map(([k, v]) => [k, Math.abs(v) < D.misc.traitScale ? v * D.misc.traitScale : v])), cite: `${doc('misc')}: old Morale points x${D.misc.traitScale}` },
@@ -69,11 +66,6 @@ const ops = [
   { path: 'prestige.ladder.rungs', value: D.prestige.rungs, perLine: 10, cite: `${doc('prestige')}: a rung every ${T.RUNG_WEEKS} weeks on the table's timeline: [Prestige held, manpower added]`, from: A },
   { path: 'prestige.manpower.base', value: D.prestige.manpowerBase, cite: `${doc('prestige')}: the Lv 1 row's manpower`, from: A },
   { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
-  { path: 'prestige.tierStep', value: h, cite: `${doc('time')}: one Prestige price a tier` },
-  { path: 'prestige.otherNode', value: h, cite: `${doc('time')}: one Prestige price a tier` },
-  { path: 'prestige.slotBase', value: h[0], cite: `${doc('time')}: until a capped slot reads prestige.purchase by its tier` },
-  { path: 'prestige.relicSlotNode', value: h[1], cite: `${doc('time')}: a T2 purchase` },
-  { path: 'prestige.research', value: { moraleBase: h[0], moraleStep: 0, prestigeBase: h[0], prestigeStep: 0, otherBase: h[0], otherPerDepth: 0, otherPerBought: 0 }, cite: `${doc('time')}: a research holds its tier's Prestige price, no ramp (until it reads prestige.purchase by build tier: the T1 price)` },
   // ---- mercs
   { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
   { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a merc earns a week (the squad's quest XP and the rest's work XP)` },
@@ -109,20 +101,19 @@ const OLD = [
   ['base.toggleMod', 'base.toggleNet'], ['base.toggleInputShare', 'base.toggleNet (the draw is the net x W)'], ['base.relicModPerPoint', 'base.relicModCoef'], ['base.relicModCap', 'none (D-1022: no cap)'],
   ['morale.itemPoints', 'morale.levelWp x morale.pointsPerWp'], ['morale.itemWp', 'morale.levelWp'], ['morale.servicePerWp', 'morale.pointsPerWp, split over the units served'],
   ['prestige.buildingMax', 'prestige.buildingMaxW'], ['prestige.manpower.perRung', 'prestige.ladder.rungs'], ['prestige.ladder.first', 'prestige.ladder.rungs'], ['prestige.ladder.linear', 'prestige.ladder.rungs'], ['prestige.ladder.quad', 'prestige.ladder.rungs'], ['prestige.ladder.afterFirst', 'prestige.ladder.rungs'], ['prestige.ladder.round', 'prestige.ladder.rungs'],
-  ['prestige.slotBase', 'prestige.purchase'], ['prestige.research', 'prestige.purchase by build tier'],
+  ['prestige.slotBase', 'prestige.purchase'], ['prestige.research', 'prestige.purchase by build tier'], ['prestige.tierStep', 'prestige.purchase'], ['prestige.otherNode', 'prestige.purchase'], ['prestige.relicSlotNode', 'prestige.purchase'],
+  ['base.slotCopyGrowth', 'none: a copy costs its tier\'s price'], ['base.roomCopyStep', 'none: a room costs its tier\'s price'], ['morale.dreadFactor', 'morale.dreadLevelWp'],
   ['contracts.payPerWp', 'contracts.surplusWp'], ['contracts.payCap', 'contracts.surplusWp'], ['contracts.loanFeeMult', 'the merc\'s week + S'], ['contracts.relicMult', 'the floor + S'], ['contracts.captiveMult', 'the floor + S'],
   ['quest.budgetDifficulty', 'quest.mult'], ['quest.budgetLevelCap', 'none'], ['quest.budgetPerLevel', 'none'], ['quest.budgetPerStar', 'none (D-1019)'], ['quest.warRoomStarPerTier', 'none (D-1019)'], ['quest.warRoomEffPerStep', 'none (D-1019)'], ['quest.starFoeFactor', 'none (D-1019)'],
   ['items.share', 'quest.itemWp'], ['slots.skillCapTenths', 'none (D-1022)'], ['slots.attrCapTenths', 'none (D-1022)'], ['slots.askTypes.equip', 'none (D-1022)'],
 ];
-// what the engine must READ for the new keys to act (none is in a builder's brief: the write phase's own small edits)
+// the engine reads built with this pass (E-0376 write phase), for a later reader of the numbers
 const ENGINE_READS = [
-  'data/balance.json: tree.ts goodValue(g) = goods[g].value; unitWork(g, recipe) = that source\'s work; each input\'s units a unit = that source\'s inputs[input] (replaces the one inputShare a recipe: tiles.ts, week.ts, views.ts, research.ts)',
-  'morale.levelWp / dreadLevelWp / pointsPerWp: an item of own tier t at spending level T draws sum(levelWp[t-1 .. T-1]) WP of its good a unit-week and gives pointsPerWp x that (tree.ts itemDrawShare, week.ts points, wp.ts itemPoints); a no-goods room gives pointsPerWp x levelWp[its tier - 1]',
-  'morale.rationWp: a ration (a basic need with no building) draws rationWp / the good\'s value (week.ts draws)',
-  'morale.pointsPerWp for staff: a need building\'s service = its output x pointsPerWp / the units it serves (wp.ts servicePoints; replaces servicePerWp a merc)',
-  'prestige.purchase: a research holds purchase[buildTier - 1] (actions.ts research price); a capped slot copy holds purchase[its tier - 1]',
-  'an unlimited slot\'s copies open a tier each (tree.ts copyTiers [1, 2, 3, 4] for max == null), so slotCopyGrowth 1 is right',
-  'roster.maxLevel 21: check nothing assumes 20 (the XP and Morale arrays are written to 21)',
+  'data/balance.json: base/tree.ts goodValue, unitWork, inputUnits (a good\'s value, a recipe\'s work and each input\'s units a unit)',
+  'morale.levelWp / dreadLevelWp / pointsPerWp: base/tree.ts itemWp, itemDrawShare, itemPoints (an item of own tier t at level T draws the levels t..T)',
+  'morale.rationWp: base/tree.ts rationDraw; morale.pointsPerWp for staff: base/wp.ts servicePoints (split over the units served)',
+  'prestige.purchase: base/tree.ts nodeCost and base/actions.ts researchCost (by build tier)',
+  'an unlimited slot\'s copies open a tier each: base/tree.ts buildTree',
 ];
 
 const file = join(V5, 'src/engine/params.ts'), before = readFileSync(file, 'utf8');
@@ -143,14 +134,14 @@ const count = s => report.filter(r => r.state === s).length;
 console.log(`# balance-apply ${dry ? '(dry run)' : ''} on ${V5}`);
 console.log(`params.ts: ${count('set')} changed, ${count('new')} new keys, ${count('same')} already right, ${count('missing')} missing; ${D.indicators.length} indicators left`);
 for (const r of report.filter(x => x.state === 'missing')) console.log(`  MISSING ${r.path}: expected from ${r.from}; not written`);
-for (const r of report.filter(x => x.state === 'new')) console.log(`  NEW     ${r.path} (the engine does not read it until its read is built)`);
+for (const r of report.filter(x => x.state === 'new')) console.log(`  NEW     ${r.path} (a new key)`);
 for (const r of report.filter(x => x.state === 'set')) console.log(`  SET     ${r.path}: ${r.old.length > 70 ? `${r.old.slice(0, 67)}...` : r.old} -> ${JSON.stringify(r.value).slice(0, 90)}`);
 console.log(`data/balance.json: ${dataBefore == null ? 'new file' : dataBefore === dataText ? 'already right' : 'changed'} (${Object.keys(balance.goods).length} goods)`);
 const left = index(text).entries, still = OLD.filter(([p]) => left.has(p));
 console.log(`\nOld keys the numbers replace (${args.includes('--prune') ? `${pruned.removed.length} pruned` : 'delete once the engine stops reading them, or --prune'}):`);
 for (const [p, by] of OLD) console.log(`  ${pruned.removed.includes(p) ? 'pruned ' : still.some(s => s[0] === p) ? 'present' : 'gone   '} ${p} -> ${by}`);
 for (const [p, why] of pruned.kept) console.log(`  KEPT ${p}: ${why}`);
-console.log('\nEngine reads the new keys need:');
+console.log('\nWhere the engine reads the new keys:');
 for (const x of ENGINE_READS) console.log(`  - ${x}`);
 
 if (dry) {

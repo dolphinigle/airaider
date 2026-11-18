@@ -602,11 +602,13 @@ The game runs about **358 weeks** to the end of Lv 21.
 
 ## In the code today
 
-<!-- params:start base.wpBase base.wpPerLevel base.wpToGold base.goodValueWp -->
+<!-- params:start base.wpBase base.wpPerLevel base.wpToGold morale.pointsPerWp prestige.buildingPerW prestige.purchase -->
 | params.ts | Value | Its comment |
 |---|---|---|
 | `base.wpBase` | `1` | balance.md / D-0302: W = wpBase + wpPerLevel × (skill − 1) |
-| `base.wpPerLevel` | `0.35` | 1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20 |
+| `base.wpPerLevel` | `1` | balance-numbers.md "key-table": base WP = 1 + 1.0 x (skill - 1), the key table's increment; was 0.35 |
 | `base.wpToGold` | `10` | balance.md "Peg": 1 WP = 10 gold (D-0302, D-0321) |
-| `base.goodValueWp` | `[1, 2, 4, 8]` | balance.md: T1–T4 goods ≈ 1 / 2 / 4 / 8 WP (D-0302: value is computed from recipes; this is the frame) |
+| `morale.pointsPerWp` | `10` | balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served |
+| `prestige.buildingPerW` | `10` | balance-numbers.md "Engine units": Prestige a point of work. Prestige IS WP, stored as shown, x10 like gold (1 WP = 10 gold = 10 Prestige); was 31 (E-0260). The one rate the Prestige side reads |
+| `prestige.purchase` | `[3, 6, 16, 56]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier) |
 <!-- params:end -->

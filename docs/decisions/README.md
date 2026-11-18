@@ -309,7 +309,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0300](D-0300-v5-buildings-the-building-set-grouped-by-function-with-produ.md) | v5 buildings: the building set, grouped by function, with production tiers | accepted, amended by D-0324, D-0329, D-0453, D-1015, D-1023, D-1026 | designer | 2026-10-31 |
 | [D-0301](D-0301-v5-goods-the-inventory-kinds-only-relics-and-captives-sell-f.md) | v5 goods: the inventory kinds; only relics and captives sell for gold | accepted, amended by D-0308 | designer | 2026-11-01 |
 | [D-0302](D-0302-goods-balance-model-work-points-split-baskets-and-rules-for-.md) | "Goods balance model: work points, split baskets, and rules for building tiers" | accepted, amended by D-0639, D-1023, D-1024 | designer | 2026-11-01 |
-| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | accepted, amended by D-1017 | designer | 2026-11-01 |
+| [D-0303](D-0303-building-card-job-toggles-special-effects-tiers-are-effectiv.md) | "Building card: Job, toggles, special effects; tiers are effectiveness steps" | accepted, amended by D-1017, D-1042 | designer | 2026-11-01 |
 | [D-0304](D-0304-v5-tickets-and-gear-a-ticket-is-an-unknown-real-recruit-capt.md) | v5 tickets and gear: a ticket is an unknown real recruit, captive, relic or material; pulling reveals it | accepted | designer | 2026-11-01 |
 | [D-0305](D-0305-v5-quests-a-value-budget-paid-as-gold-unknowns-and-goods-war.md) | v5 quests: a value budget paid as gold, Unknowns and goods; War Room targeting; three difficulties | accepted | designer | 2026-11-01 |
 | [D-0306](D-0306-v5-ability-budget-every-battle-ability-is-worth-100-points-a.md) | v5 ability budget: every battle ability is worth 100%/s, priced from one table | accepted | designer | 2026-11-01 |
@@ -898,4 +898,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1035](D-1035-builder-readings-for-balance-pass-1-the-office-s-level-the-b.md) | Builder readings for balance pass 1: the office's level, the Broker's gold, item upkeep by tier, the rung table | accepted | claude | 2026-11-19 |
 | [D-1040](D-1040-a-toggle-s-step-is-a-tier-one-supplies-upgrade-a-tier-lifts-.md) | A toggle's step is a tier; one supplies upgrade a tier lifts a building's toggles; the War Room's and the office's W | accepted | claude | 2026-11-19 |
 | [D-1041](D-1041-the-tier-1-step-is-a-named-upgrade-the-forge-keeps-its-own-t.md) | The tier-1 step is a named upgrade; the Forge keeps its own tier step; the building relic's curve; gold levels gate on the building's tier | accepted | claude | 2026-11-19 |
+| [D-1042](D-1042-five-buildings-get-one-toggle-a-tier.md) | "The Hunter's Lodge, Workshop, Tailor, Smithy and Training Ground toggles: one a tier" | accepted | designer | 2026-11-19 |
 <!-- index:end -->

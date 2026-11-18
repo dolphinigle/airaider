@@ -134,7 +134,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   "Hunter's Lodge": {
     icon: '🏹', role: 'Hunters gather herbs here, and later mushrooms, hides and fish.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
     steps: [s('Trapper Camp', 'Snares on every trail.'), s('Hunting Lodge', 'Antlers over the door.'), s("Ranger's Hall", 'The woods have no secrets left.')],
-    items: { Snares: 'Snares', 'Hunting Gloves': 'Hunting Gloves', 'Cage Traps': 'Cage Traps' },
+    items: { Snares: 'Snares', 'Cage Traps': 'Cage Traps', 'Hunting Hounds': 'Hunting Hounds' },
   },
   'Work Yard': {
     icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand and clay.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
@@ -150,7 +150,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Workshop: {
     icon: '🪚', role: 'Carpenters make woodenware here, and later rope, planks and more.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
     steps: [s('Joinery', 'Planes, chisels and a glue pot.'), s('Craft Hall', 'Every trade under one roof.'), s('Guild Works', 'Masters and apprentices by the dozen.')],
-    items: { Blueprints: 'Blueprints', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
+    items: { 'Leather Aprons': 'Leather Aprons', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
   },
   Tailor: {
     icon: '🧵', role: 'Tailors weave linen here, and later clothes, boots and bandages.', build: 'A loom by the window.', gold: 'Finer Thread', verb: 'makes',
@@ -245,7 +245,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Training Ground': {
     icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',
     steps: [s('Drill Yard', 'Lines painted in the dust.'), s('Fencing School', 'Masters with long memories.'), s('War Academy', 'Veterans teach the next war.')],
-    card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
+    card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', 'Training Dummies': 'Training Dummies', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
     specials: { 'Student place 2': '+1 student place' },
   },
   // D-0802, D-0803: the Forge holds every craft (a smith, a tailor, a cook, a scholar works there by the ordered Type); no toggles:

@@ -38,6 +38,9 @@ const recipeRow = (good: string, recipe: string[]) => BALANCE[good]?.sources.fin
 export function goodValue(good: string): number {
   return BALANCE[good]?.value ?? 1;
 }
+/** D-1025: a good's Market price a unit in gold: its value × its tier's P.quest.goodsMarkup (2 / 3 / 4 / 5×), at the peg. Every goods
+ *  price that reads the stall uses it (the stall, the research card's Market price, a short cost's seed). */
+export const stallGold = (good: string): number => (P.quest.goodsMarkup[(GOODS[good]?.tier ?? 1) - 1] ?? P.quest.goodsMarkup[0]!) * goodValue(good) * P.base.wpToGold;
 /** A unit's own work in WP on `recipe` (data/balance.json): what a tile running it pays a unit; a unit gathered from nothing is its whole value. */
 export function unitWork(good: string, recipe: string[] = firstRecipe(good)): number {
   return recipeRow(good, recipe)?.work ?? goodValue(good);

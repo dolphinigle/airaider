@@ -141,10 +141,10 @@ export function derive(C) {
     if (!starts.has(b.name)) add(b.name, 'research + build', b.buildTier, 'build', true); // the research holds the Prestige, the Build takes the price
     for (const n of b.nodes) {
       // a need's (dread's) items and servings are one-time purchases like any other (the designer, 2026-11-19: "the goods should be one
-      // time purchases right?"); counted in their own column. A node holds Prestige where the engine's own cost says so (items yes,
+      // time purchases right?"); counted in their own column. They hold Prestige as the engine's nodeCost has it (items yes,
       // servings and the Arsenal's items no: D-0934, D-0978)
-      const holds = (n.cost0?.prestige ?? 0) > 0;
-      if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', holds); continue; }
+      if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', !!n.item); continue; }
+      const holds = b.name !== C.P.items.building; // the Arsenal's items hold none (D-0978)
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
       if (n.max == null) { for (let k = 0; k < T.UNLIMITED_COUNT; k++) add(b.name, `${n.label} ${k + 2}`, Math.max(k + 1, b.buildTier), 'slot', false); continue; } // an unlimited slot holds no Prestige (D-0455)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;

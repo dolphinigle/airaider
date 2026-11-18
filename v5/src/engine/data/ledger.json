@@ -3830,23 +3830,23 @@
     },
     {
      "kind": "toggle",
-     "name": "Hunting Gloves",
-     "tier": 3,
-     "consumes": [
-      "gloves"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Cage Traps",
      "tier": 3,
      "consumes": [
       "cages"
      ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Hunting Hounds",
+     "tier": 4,
+     "consumes": [
+      "beasts"
+     ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": one toggle a tier; Hunting Hounds (beasts) at tier 4 replaced Hunting Gloves."
   },
   {
    "category": "Gatherers",
@@ -4047,10 +4047,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Blueprints",
-     "tier": 3,
+     "name": "Leather Aprons",
+     "tier": 2,
      "consumes": [
-      "parchment"
+      "leather"
      ]
     },
     {
@@ -4071,7 +4071,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": one toggle a tier; Leather Aprons (leather) at tier 2 replaced Blueprints."
   },
   {
    "category": "Workshops",
@@ -4148,18 +4148,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Patterns",
-     "tier": 3,
+     "name": "Fulling",
+     "tier": 2,
      "consumes": [
-      "parchment"
+      "soap"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Fulling",
+     "name": "Patterns",
      "tier": 3,
      "consumes": [
-      "soap"
+      "parchment"
      ]
     },
     {
@@ -4244,7 +4244,7 @@
     {
      "kind": "toggle",
      "name": "Whetstones",
-     "tier": 4,
+     "tier": 3,
      "consumes": [
       "stone"
      ]
@@ -4259,7 +4259,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": ": Whetstones (stone) is a tier-3 toggle."
   },
   {
    "category": "Workshops",
@@ -5754,10 +5754,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Manuals",
-     "tier": 3,
+     "name": "Training Dummies",
+     "tier": 2,
      "consumes": [
-      "parchment"
+      "planks"
      ]
     },
     {

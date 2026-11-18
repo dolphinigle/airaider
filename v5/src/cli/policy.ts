@@ -36,7 +36,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { STEP1_NODE, TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
+import { STEP1_NODE, TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -286,7 +286,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
         for (const x of picks) {
           if (!isConsumed(x.g)) continue; // a durable is not eaten
           const cur = out.get(x.g) ?? { need, draw: 0 };
-          cur.draw += itemDrawShare(x.g, served ? goodLevel(s, need, x.g, x.tier) : x.tier); // D-0791, D-0927: each item its own X; D-0931 at its level
+          cur.draw += served ? itemDrawShare(need, x.g, goodLevel(s, need, x.g, x.tier), x.tier) : rationDraw(x.g); // D-0791, D-0927: each item its own X; D-0931 at its level
           out.set(x.g, cur);
         }
       }
@@ -297,7 +297,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
       const items = needItems(need).filter(i => i.tier === 1 && i.goods.length);
       for (const i of items) {
         const g = i.goods[0]!, cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += s.roster.thralls.length * itemDrawShare(g, 1);
+        cur.draw += s.roster.thralls.length * (needServing(s, need) ? itemDrawShare(need, g, 1) : rationDraw(g));
         out.set(g, cur);
       }
     }
@@ -1455,7 +1455,7 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
-      const draw = itemDrawShare(g, goodLevel(s, need, g, items.find(i => i.goods.includes(g))!.tier)); // D-0791, D-0927, D-0931
+      const own = items.find(i => i.goods.includes(g))!.tier, draw = itemDrawShare(need, g, goodLevel(s, need, g, own), own); // D-0791, D-0927, D-0931
       const keep = Math.floor(((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / draw + 1e-9);
       if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
@@ -1477,8 +1477,8 @@ function levelAct(s: GameState): Act | null {
     for (const i of servedItems(s, need)) for (const g of i.goods) {
       const l = goodLevel(s, need, g, i.tier), have = (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0), n = units.length;
       const at = { screen: 'needs' as const, id: need };
-      if (l > i.tier && have < HABITS.levelLow * n * itemDrawShare(g, l)) { const a = listed(s, at, { t: 'level', need, good: g, level: l - 1 }); if (a) return a; }
-      if (walled && l < levelCap(s, need) && have >= HABITS.levelWeeks * n * itemDrawShare(g, l + 1)) { const a = listed(s, at, { t: 'level', need, good: g, level: l + 1 }); if (a) return a; }
+      if (l > i.tier && have < HABITS.levelLow * n * itemDrawShare(need, g, l, i.tier)) { const a = listed(s, at, { t: 'level', need, good: g, level: l - 1 }); if (a) return a; }
+      if (walled && l < levelCap(s, need) && have >= HABITS.levelWeeks * n * itemDrawShare(need, g, l + 1, i.tier)) { const a = listed(s, at, { t: 'level', need, good: g, level: l + 1 }); if (a) return a; }
     }
   }
   return null;
@@ -1533,7 +1533,7 @@ const RESERVE_NEEDS = ['Food', 'Drink', 'Medicine'] as const;
 /** The weekly draw of `good` by a need's items (every merc on it; D-0791's units). */
 function needDraw(s: GameState, need: string, good: string): number {
   const items = drawnItems(s, need).filter(i => i.goods.length), n = s.roster.mercs.length; // E-0353: as the engine draws (a dark building: the ration)
-  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + (n / i.goods.length) * itemDrawShare(good, goodLevel(s, need, good, i.tier)), 0); // D-0927, D-0931
+  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + (n / i.goods.length) * itemDrawShare(need, good, goodLevel(s, need, good, i.tier), i.tier), 0); // D-0927, D-0931
 }
 /**
  * E-0350 (D-0792): a Morale item outside Food and Drink (Wash Day on water, the Herbal bath on herbs) whose good the Food, Drink or
@@ -1549,7 +1549,7 @@ function itemToggleAct(s: GameState, name: string, b: GameState['base']['buildin
   const on = b.toggles[n.id] !== false;
   const covered = goods.every(g => {
     const reserve = RESERVE_NEEDS.filter(r => r !== need).reduce((a, r) => a + needDraw(s, r, g), 0);
-    const own = s.roster.mercs.length * itemDrawShare(g, n.tier); // D-0927
+    const own = s.roster.mercs.length * itemDrawShare(need, g, n.tier); // D-0927
     return (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0) >= HABITS.urgentWeeks * reserve + own;
   });
   if (on === covered) return null;
