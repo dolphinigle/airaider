@@ -93,6 +93,16 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | Nightmare | 17 | 41.82 | 3 | 125.5 | 181.2 | 2.5x | 766.7 | 7667 | 59% | 68% | 60% | 460.0 | 153.3 |
 | Nightmare | 21 | 73.50 | 3 | 220.5 | 318.5 | 2.5x | 1347.5 | 13475 | 59% | 56% | 60% | 808.5 | 269.5 |
 
+**Morale and Prestige in WP, the starting point** (designer, 2026-11-19: "ok lets get a WP -> morale and WP -> prestige conversion now to use as starting point. pls table it in the usual 1/6/11/16/21."; 1 Morale = 1 Prestige = 1 WP, balance.md section 3 principle 6). Read off the key table: a merc's Morale = merc WP × the Morale share (what it consumes in goods and staff work a week to hold its level); the company's Prestige held = its Prestige WP (staff and toggles' goods). Engine today for comparison: `morale.forLevel` points (a point is 0.025 WP of goods) and 31 Prestige a WP.
+
+| Lv | Merc WP | Morale share | **Morale a merc (WP a week)** | Engine today: Morale for the level (points / their WP) | Manpower | **Prestige held (company WP)** | Prestige a merc (WP) | Engine today: 31 × that |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1.00 | 100% | **1.0** | 0 / 0 | 3 | **0** | 0 | 0 |
+| 6 | 6.60 | 80% | **5.3** | 3.5 / 0.09 | 11 | **14.5** | 1.3 | 450 |
+| 11 | 16.50 | 70% | **11.6** | 23 / 0.58 | 18 | **89.1** | 5.0 | 2,762 |
+| 16 | 35.20 | 65% | **22.9** | 78 / 1.95 | 26 | **320.3** | 12.3 | 9,929 |
+| 21 | 73.50 | 60% | **44.1** | (220 at Lv 20) / 5.5 | 33 | **970.2** | 29.4 | 30,076 |
+
 **Every source of Effectiveness** (designer, 2026-11-18: "what are ALL sources of effectiveness", "it should be tabled out too"). A building's Effectiveness E = 1 + its mods (base.md "Effectiveness E"; `buildingModParts` in `v5/src/engine/base/rules.ts`); sizes are today's `params.ts` values, the balancer's to move.
 
 | Source | Size today | Applies to | Opens | Cap | Costs |
