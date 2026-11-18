@@ -35,7 +35,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
   MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
   POINTS_PER_WP: 10,                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
-  RATION_WEEKS: 4,                                           // D-0452's runway: the opening stock holds this many weeks of the starters' rations, and of their Lv 1 Morale WP
+  // RATION_WEEKS (4, D-0452's runway) was a tunable: deleted, write phase. The opening rations now last the weeks of Lv 1 and Lv 2 (the
+  // levels the starting stock smooths, designer). In the first hand-played game the linen ran out in week 3 and the unmet Clothing
+  // penalty (half a tier-1 item) held every worker under Lv 2's Morale, while Lv 1's Prestige cannot yet hold a Tailor and its flax.
   // moved, write phase: a ration was 0.2 WP a need (the five took a Lv 1 merc's whole week). The first text-UI game stalled at Lv 1:
   // the Lv 1 row is 1 WP of consumption, all of it the Morale that reaches Lv 2, so rations on top doubled it and nobody could level.
   // A ration is outside the table: a token draw, the old tier-1 item's size (D-0934's clock)

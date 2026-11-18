@@ -3,7 +3,7 @@
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
 import { describe, expect, it } from 'vitest';
 import { P, RATION_GOOD, choices, estimateQuest, goodsView, hasAccess, medicineOut, moraleSources, needNotes, newGame, previewWeek, rationView, step, stockView, unmetMercs, weekPlan } from '../src/engine';
-import { accessLock, applyBaseCommand, consumeNeeds, itemDrawShare, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
+import { accessLock, applyBaseCommand, consumeNeeds, rationDraw, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
 import { MEDICINE_GOODS } from '../src/engine/stock';
 import { startHp } from '../src/engine/fight';
 import { homeComing, maxHp, newWeekRoster } from '../src/engine/roster';
@@ -36,7 +36,7 @@ describe('D-0452: the starting stock', () => {
     }
   });
   it('a clock: with no producer the starters\' rations run Food and Water out first, in a few weeks', () => {
-    const s = newGame({ seed: 1 }), draw = s.roster.mercs.length * itemDrawShare('water', 1); // D-0927: each ration item its own X
+    const s = newGame({ seed: 1 }), draw = s.roster.mercs.length * rationDraw('water'); // D-0927: each ration item its own X
     const weeks = (g: string): number => (s.stock[g] ?? 0) / draw;
     expect(weeks('vegetables')).toBeGreaterThanOrEqual(2);
     expect(weeks('vegetables')).toBeLessThanOrEqual(6);
@@ -62,7 +62,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     consumeNeeds(s, ev, fed);
     for (const need of BASIC_NEEDS) {
       const g = RATION_GOOD[need]!, eats = need === 'Food' ? s.roster.mercs.reduce((a, m) => a + 1 + m.traits.reduce((x, t) => x + (P.roster.traitFood[t.name] ?? 0), 0), 0) : n;
-      expect(before[g]! - s.stock[g]!).toBeCloseTo(eats * itemDrawShare(g, 1), 6); // D-0791, D-0927: a tier-1 good's X at its value
+      expect(before[g]! - s.stock[g]!).toBeCloseTo(eats * rationDraw(g), 6); // D-0791, D-0927: a tier-1 good's X at its value
     }
     expect(s.roster.mercs.every(m => Object.keys(m.needs).length === 0)).toBe(true); // a ration gives no Morale (D-0449 item 3)
     expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
@@ -124,7 +124,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     consumeNeeds(s, []);
     for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
       const g = RATION_GOOD[need]!;
-      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((s.roster.mercs.length + thrall[g]!) * itemDrawShare(g, 1), 6);
+      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((s.roster.mercs.length + thrall[g]!) * rationDraw(g), 6);
     }
     expect(m.needs).toEqual({});
   });
@@ -327,7 +327,7 @@ describe('D-0451: the Medicine shortage', () => {
 describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens, the text header)', () => {
   it('every good in stock with this week\'s forecast, the weeks it lasts, low when it runs out within P.food.lowWeeks; the groups sum their goods', () => {
     const s = newGame({ seed: 1 });
-    const left = 1.5 * s.roster.mercs.length * itemDrawShare('water', 1); // E-0368: a week and a half of the starters' Drink ration (D-0927's X)
+    const left = 1.5 * s.roster.mercs.length * rationDraw('water'); // E-0368: a week and a half of the starters' Drink ration (D-0927's X)
     s.stock.water = left;
     const e = previewWeek(s), v = stockView(s, e);
     for (const g of Object.keys(s.stock).filter(g => s.stock[g]! > 0.05)) expect(v.goods.some(x => x.good === g), g).toBe(true);

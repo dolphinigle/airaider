@@ -46,7 +46,7 @@ export const BLOCKS = {
 
   time: D => { const kinds = Object.keys(D.count[0].kinds).filter(k => k !== 'need'), total = D.count.reduce((a, c) => a + c.all, 0); return [
     md(['Tier', 'Purchases in the tree', ...kinds.map(cap), 'of them need items and servings', 'Holding Prestige', `Bought (${pct(T.BOUGHT)})`, 'Purchases a week', 'Weeks in the tier', 'Weeks a level', 'ΔPrestige over the tier', '**Prestige a purchase holds**'],
-      D.count.map((c, i) => [`T${i + 1}`, c.all, ...kinds.map(k => c.kinds[k]), c.need, c.holding, f(c.all * T.BOUGHT), f(T.PURCHASES[i], 2), f((c.all * T.BOUGHT) / T.PURCHASES[i]), f(D.weeks[T.TIER_MID[i] - 1]), f(D.prestige.delta[i]), `${D.prestige.purchase[i]} (${f(D.prestige.purchaseRaw[i], 2)})`])),
+      D.count.map((c, i) => [`T${i + 1}`, c.all, ...kinds.map(k => c.kinds[k]), c.need, c.holding, f(c.all * T.BOUGHT), f(T.PURCHASES[i], 2), f((c.all * T.BOUGHT) / T.PURCHASES[i]), f(D.weeks[T.TIER_MID[i] - 1]), f(D.prestige.delta[i]), `${D.prestige.purchase[i]} (${f(D.prestige.purchaseRaw[i], 2)} at Lv ${D.prestige.tight[i]}, its tightest level)`])),
     `\n${total} purchases in all. Derived, not a target: Lv ${T.SOFT_CAP} is reached about week ${Math.round(D.reach[T.SOFT_CAP - 1])}, Lv ${T.MAX_LEVEL} (the grind, x${T.GRIND} Lv ${T.SOFT_CAP}'s weeks) about week ${Math.round(D.reach[T.MAX_LEVEL - 1])}.\n`,
     md(['Level', ...D.rows.slice(0, -1).map(r => r.L)], [['Merc XP to next', ...D.xpToNext.slice(1)], ['Skill XP to next', ...D.skillXpToNext.slice(1)]]),
   ].join('\n'); },
@@ -77,7 +77,7 @@ export const BLOCKS = {
     ['Purchase shortfall at Lv 1 and 2', `${f(s.shortWp)} WP`, `two T1 purchases a week (${f(D.priceWp[0] * T.PURCHASES[0])} WP) less the progress there (${f(D.rows[0].progress)} and ${f(D.rows[1].progress)}), over ${f(D.weeks[0])} + ${f(D.weeks[1])} weeks`],
     ['Starting gold', s.gold, `the shortfall's gold part (${pct(1 - T.GOODS_SHARE)})`],
     ['The Lv 1 Morale bridge', `${f(s.moraleWp)} WP of vegetables`, `the first item (${f(D.morale.inc[0], 2)} WP a merc week) for the company over Lv 1's ${f(D.weeks[0])} weeks, less what its ${f(D.rows[0].producers)} producers make: a Lv 1 merc's whole week is the Morale that reaches Lv 2`],
-    ['Opening rations', `${f(s.rationEach, 2)} WP of each ration good`, `${T.STARTERS} starters x ${T.RATION_WEEKS} weeks; a ration draws ${D.morale.rationWp} WP a merc a week (a token clock, outside the table)`],
+    ['Opening rations', `${f(s.rationEach, 2)} WP of each ration good`, `Lv 2's company (${D.rows[1].m}) over the weeks of Lv 1 and Lv 2 (${f(D.weeks[0] + D.weeks[1])}); a ration draws ${D.morale.rationWp} WP a merc a week (a token clock, outside the table)`],
     ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'the rations and the bridge at each good\'s value; the wood also holds the shortfall\'s goods part'],
     ['Manpower limit at the start', D.prestige.manpowerBase, 'the Lv 1 row; rung 0 adds ' + D.prestige.rungs[0][1]],
     ['Rooms', D.roomCaps.join(' / '), 'at build, then each tier\'s cap: the manpower row at Lv 2 and at each peak'],

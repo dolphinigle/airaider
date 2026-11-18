@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
 import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
 import { applyBaseCommand, autoPaint, consumeNeeds, makeBuilding, planTiles, tileKeys, tileLabel, tileRecipe, tileYield, unitWork } from '../src/engine/base';
+import { goodValue } from '../src/engine/base/tree';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 
 const W = (...ps: number[]) => ps.map((power, i) => ({ id: `w${i + 1}`, power }));
@@ -72,7 +73,7 @@ describe('D-0871: one tile, one recipe', () => {
 
 describe('D-0894: a tile\'s unit work is the frame less its own recipe\'s inputs', () => {
   it('the Hunter\'s Lodge\'s meat (no inputs) pays the whole tier-3 frame; the Pasture\'s the frame less its feed', () => {
-    expect(unitWork('meat', [])).toBeCloseTo(P.base.goodValueWp[2]!);
+    expect(unitWork('meat', [])).toBeCloseTo(goodValue('meat'));
     expect(unitWork('meat', ['vegetables'])).toBeLessThan(unitWork('meat', []));
     expect(tileYield('meat', 1, 0, [])).toBeLessThan(tileYield('meat', 1, 0, ['vegetables']));
   });

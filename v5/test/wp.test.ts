@@ -79,12 +79,12 @@ describe('buildingWp: one function, base x effectiveness (D-0492, D-0499)', () =
     build(s, 'Mess Hall');
     week(s);
     expect(s.base.output['Mess Hall']).toBeGreaterThan(0); // the standing work, nobody in it
-    expect(servicePoints(s, 'Mess Hall')).toBeCloseTo(s.base.output['Mess Hall']! * P.morale.servicePerWp);
+    expect(servicePoints(s, 'Mess Hall')).toBeCloseTo((s.base.output['Mess Hall']! * P.morale.pointsPerWp) / s.roster.mercs.length);
     const b = s.base.buildings['Mess Hall']!; b.nodes.t2 = 1; b.tier = 2; b.nodes[PLACE_NODE] = 1; b.jobs[0]!.slots = 1; // D-1016: the place upgrade at tier 2 opens it
     const m = worker(s, 'Cooking', 5);
     run(s, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 });
     week(s);
-    expect(servicePoints(s, 'Mess Hall')).toBeCloseTo(s.base.output['Mess Hall']! * P.morale.servicePerWp);
+    expect(servicePoints(s, 'Mess Hall')).toBeCloseTo((s.base.output['Mess Hall']! * P.morale.pointsPerWp) / s.roster.mercs.length);
     expect(s.base.output['Mess Hall']).toBeCloseTo(buildingWp(s, 'Mess Hall').wp);
   });
 });

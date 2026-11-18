@@ -2,7 +2,7 @@
 // shared inputs, winter), the prices (tiles and worker slots compound), buyTile and paint, and the plan the week runs.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, nodeCost, step, tileView, treeOf } from '../src/engine';
-import { applyBaseCommand, autoPaint, inputShare, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
+import { applyBaseCommand, autoPaint, inputUnits, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 
 /** A planning game with plenty of gold, the stock as given, and a Kitchen with gruel, juice and bread unlocked (tier 3). */
@@ -55,7 +55,7 @@ describe('D-0549: the tile plan', () => {
     b.tiles = ['gruel/grain+water', 'bread', 'juice'];
     s.stock.fruit = 5; s.stock.salt = 5; // D-0877: bread is grain + salt
     const p = planTiles(s, b, { goods: b.tiles, workers: W(3), eff: 1 });
-    const g = p.tiles[0]!, y = tileYield('gruel', 1), sh = inputShare('gruel', ['grain', 'water']); // D-0915 (E-0368): a gruel draws sh of each input
+    const g = p.tiles[0]!, y = tileYield('gruel', 1), sh = inputUnits('gruel', ['grain', 'water'], 'grain'); // D-0915 (E-0368): a gruel draws sh of each input
     expect(sh).toBeLessThan(1);
     expect(g.state).toBe('part'); expect(g.needs).toEqual(['grain']);
     expect(g.share).toBeCloseTo(0.3 / sh / y); expect(g.units).toBeCloseTo(0.3 / sh);
@@ -95,7 +95,7 @@ describe('D-0549: the tile plan', () => {
 });
 
 describe('D-0549: prices, paint and buyTile', () => {
-  it('a tile costs its Build tier\'s gold x growth a tile bought (compounding, D-0554); a worker slot copy x slotCopyGrowth a copy', () => {
+  it('a tile costs its Build tier\'s gold x growth a tile bought (compounding, D-0554); a worker slot copy costs the price of the tier it opens at', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
     const prices: number[] = [];
     for (let k = 0; k < 4; k++) { prices.push(tilePrice(b)); expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(false); }
@@ -105,8 +105,7 @@ describe('D-0549: prices, paint and buyTile', () => {
     expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
     const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
     const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);
-    expect(c1.gold / c0.gold).toBeCloseTo(P.base.slotCopyGrowth, 1);
-    expect(c2.gold / c0.gold).toBeCloseTo(P.base.slotCopyGrowth ** 2, 1);
+    expect([c0.gold, c1.gold, c2.gold]).toEqual([0, 1, 2].map(t => P.base.cost.slot![t]![1])); // D-1031: an unlimited slot's copies open a tier each, each at its tier's price
   });
   it('a bought tile copies the last painted tile\'s good; short of gold it is refused', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;

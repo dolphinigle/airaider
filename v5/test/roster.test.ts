@@ -351,7 +351,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     const ev: GameEvent[] = [];
     runHomeWork(s, [], ev);
     consumeNeeds(s, ev);
-    const q = P.morale.itemWp[0]!; // D-0927: the vegetables item's X (vegetables at 1 WP)
+    const q = P.morale.levelWp[0]!; // the vegetables item's WP a merc-week (vegetables at 1 WP)
     expect(100 - s.stock.vegetables!).toBeCloseTo(q * (1 + 1.25 + 0.75));
     expect(b.needs.Food).toBeCloseTo(a.needs.Food!);
     expect(c.needs.Food).toBeCloseTo(a.needs.Food!);

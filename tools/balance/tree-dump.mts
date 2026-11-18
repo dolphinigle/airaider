@@ -15,6 +15,6 @@ const buildings = LEDGER.buildings.map((b: any) => ({
   nodes: T.treeOf(b.name), // the structure only: prices are what the derivation writes, so the dump never reads them
 }));
 process.stdout.write(JSON.stringify({
-  P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
+  P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
   battleItems: D.BATTLE_ITEMS ?? [],
 }));

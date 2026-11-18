@@ -35,12 +35,12 @@ describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
     expect(n.tier).toBe(1);
     expect(n.parent).toBe('b');
     const c = nodeCost('Inn', n, 0);
-    expect(c.prestige).toBe(P.prestige.otherNode[0]);
+    expect(c.prestige).toBe(P.prestige.purchase[0]);
     expect(c.gold).toBe(P.base.cost.other![0]![1]);
     for (const id of [INN_RACE_NODE, INN_GENDER_NODE]) {
       const x = treeOf('Inn').find(y => y.id === id)!;
       expect(x.tier).toBe(2);
-      expect(nodeCost('Inn', x, 0).prestige).toBe(P.prestige.otherNode[1]);
+      expect(nodeCost('Inn', x, 0).prestige).toBe(P.prestige.purchase[1]);
     }
   });
 

@@ -292,7 +292,7 @@
   },
   {
    "name": "clay",
-   "tier": 3,
+   "tier": 2,
    "raw": true,
    "sources": [
     {
@@ -1244,7 +1244,7 @@
   },
   {
    "name": "tea",
-   "tier": 3,
+   "tier": 4,
    "raw": false,
    "perishable": true,
    "sources": [
@@ -1254,14 +1254,12 @@
      "recipes": [
       [
        "herbs",
-       "juice"
-      ],
-      [
-       "herbs",
-       "honey"
+       "flowers",
+       "honey",
+       "pottery"
       ]
      ],
-     "note": "fruit or honey tea (the milk tea is gone)",
+     "note": "a blended flower tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     }
    ]
@@ -2243,14 +2241,12 @@
      "recipes": [
       [
        "herbs",
-       "juice"
-      ],
-      [
-       "herbs",
-       "honey"
+       "flowers",
+       "honey",
+       "pottery"
       ]
      ],
-     "note": "fruit or honey tea (the milk tea is gone)",
+     "note": "a blended flower tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     },
     {
@@ -2402,7 +2398,7 @@
   "planks": 2,
   "stone": 2,
   "iron": 3,
-  "clay": 3,
+  "clay": 2,
   "steel": 4,
   "glassware": 4
  },
@@ -2596,9 +2592,9 @@
    },
    {
     "tier": 3,
-    "label": "Tea",
+    "label": "Glassware",
     "goods": [
-     "tea"
+     "glassware"
     ]
    },
    {
@@ -2610,9 +2606,9 @@
    },
    {
     "tier": 4,
-    "label": "Glassware",
+    "label": "Tea",
     "goods": [
-     "glassware"
+     "tea"
     ]
    },
    {
@@ -3882,7 +3878,7 @@
     {
      "kind": "yield",
      "name": "clay",
-     "tier": 3,
+     "tier": 2,
      "good": "clay"
     },
     {
@@ -4235,18 +4231,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Smith's Gloves",
-     "tier": 3,
+     "name": "Casting Molds",
+     "tier": 2,
      "consumes": [
-      "gloves"
+      "clay"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Casting Molds",
+     "name": "Smith's Gloves",
      "tier": 3,
      "consumes": [
-      "clay"
+      "gloves"
      ]
     },
     {
@@ -4259,7 +4255,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ",: Casting Molds (clay) replaced Whetstones (stone, a tier-2 good misplaced here)."
+   "note": ",: one toggle a tier. Casting Molds (clay, now a tier-2 good) replaced Whetstones (stone); the Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."
   },
   {
    "category": "Workshops",
@@ -4414,7 +4410,7 @@
     {
      "kind": "yield",
      "name": "tea",
-     "tier": 3,
+     "tier": 4,
      "good": "tea"
     },
     {
@@ -4856,10 +4852,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Tea",
+     "name": "Glassware",
      "tier": 3,
      "consumes": [
-      "tea"
+      "glassware"
      ]
     },
     {
@@ -4872,10 +4868,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Glassware",
+     "name": "Tea",
      "tier": 4,
      "consumes": [
-      "glassware"
+      "tea"
      ]
     },
     {

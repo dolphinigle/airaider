@@ -52,7 +52,7 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
     const med = nodeDef('War Room', MEDIUM_NODE)!, hard = nodeDef('War Room', HARD_NODE)!, nm = nodeDef('War Room', NIGHTMARE_NODE)!;
     expect([med.tier, hard.tier, nm.tier]).toEqual([1, 3, 4]);
     expect(nodeCost('War Room', med, 0)).toEqual(nodeCost('Infirmary', nodeDef('Infirmary', 'special:Patient beds')!, 0)); // D-0801: the tier-1 upgrade price
-    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.otherNode[3], gold: P.base.cost.other![3]![1] });
+    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.purchase[3], gold: P.base.cost.other![3]![1] });
   });
 });
 

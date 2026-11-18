@@ -324,7 +324,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(look).toMatch(/^Costs: ◆3 \(free \d+\) · 🪙 150 \(have \d+\)/m);
     expect(look).toMatch(/^Buy: do ru\d+n2$/m);
     const map = show(s, ['map']);
-    expect(map).toMatch(new RegExp(`^🙂 MORALE · next research ◆\\d+, each one \\+${P.prestige.research.moraleStep}$`, 'm'));
+    expect(map).toMatch(new RegExp(`^🙂 MORALE · next research ◆\\d+, each one \\+0$`, 'm'));
     expect(map).toMatch(/└ \[v\] .+ Mess Hall · Food/);
     expect(map).toMatch(/Relic Shelves: every building holds a relic/);
     const want = show(s, ['want', 'morale']);

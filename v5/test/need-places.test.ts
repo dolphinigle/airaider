@@ -54,7 +54,7 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
       const n = treeOf(name).find(x => x.id === PLACE_NODE)!;
       expect(n.tier).toBe(P.base.placeTier[name]);
       expect(n.label).toBe(placeName(name));
-      expect(nodeCost(name, n, 0).prestige).toBe(P.prestige.otherNode[n.tier - 1]);
+      expect(nodeCost(name, n, 0).prestige).toBe(P.prestige.purchase[n.tier - 1]);
     }
     expect(placeName('Mess Hall')).toBe('Server place');
     expect(treeOf('Market').some(x => x.id === PLACE_NODE)).toBe(false); // D-0780: the Trader opens with the Market's tier step

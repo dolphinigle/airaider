@@ -250,7 +250,7 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
 describe('D-0809 point 3: past the top tier the rooms and cells go on, at the steep price', () => {
   for (const name of ['Dormitory', QUARTERS] as const) {
     it(`${name}: no max; the copy past the cap costs the rising price x ${P.base.extraRoomGrowth}, the next x ${P.base.extraRoomGrowth ** 2}; it can be bought`, () => {
-      const n = treeOf(name).find(x => x.kind === 'room')!, L = n.copyTiers!.length, step2 = P.base.roomCopyStep;
+      const n = treeOf(name).find(x => x.kind === 'room')!, L = n.copyTiers!.length, step2 = 0; // one price a tier: no rise a copy
       expect(n.max).toBeNull();
       const rise = (k: number): number => 1 + step2 * k;
       const w = (k: number): number => nodeCost(name, n, k).wp;

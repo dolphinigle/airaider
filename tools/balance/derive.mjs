@@ -91,7 +91,9 @@ export function derive(C) {
 
   // ---------------------------------------------------------- 3. goods: values, unit sizes, recipes
   const G = Object.fromEntries(C.goods.map(g => [g.name, g]));
-  const durable = new Set(C.P.base.durableGoods), material = new Set(C.P.base.costMaterials.flat());
+  // the materials a tier's price is paid in: the goods the ledger's build-materials guide lists one tier below (tier 1 and 2: the tier-1 material)
+  D.costMaterials = [1, 2, 3, 4].map(t => Object.keys(C.buildMaterials).filter(g => C.buildMaterials[g] === Math.max(1, t - 1)));
+  const durable = new Set(C.P.base.durableGoods), material = new Set(Object.keys(C.buildMaterials));
   const v0 = {}, walking = new Set();
   const std = g => { // the standard unit: a gathered unit is its work; a made unit (inputs + 1 work) x (1 + bonus) at its dearest recipe
     if (v0[g] != null) return v0[g];
@@ -184,8 +186,20 @@ export function derive(C) {
   pr.held = rows.map(r => r.prestige * T.POINTS_PER_WP);
   pr.atPeak = T.TIER_PEAK.map(L => pr.held[L - 1]);
   pr.delta = pr.atPeak.map((x, i) => x - (i ? pr.atPeak[i - 1] : 0));
-  pr.purchaseRaw = pr.delta.map((d, i) => d / (D.count[i].holding * T.BOUGHT));
-  pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.round(x)));
+  // One Prestige price a tier, at what the TIGHTEST level of the tier can hold (an unlock its level cannot afford is an indicator):
+  // the tier's Prestige-holding purchases are bought evenly over its levels (as the weeks are), and at the end of each level the
+  // Prestige held then, less what the lower tiers' purchases hold, must cover those bought so far. moved, write phase: it was the
+  // tier's whole gain / its purchases, which the early levels of a tier could not hold (Prestige grows late in a tier, purchases
+  // evenly): the first games stood at 4 purchases and 14 Prestige for 15 weeks.
+  pr.purchaseRaw = []; pr.tight = [];
+  for (let i = 0, lower = 0; i < 4; i++) {
+    const lv = tierLevels(i + 1), n = D.count[i].holding * T.BOUGHT;
+    const per = lv.map((L, k) => ({ L, x: (pr.held[Math.min(L, T.MAX_LEVEL - 1)] - lower) / ((n * (k + 1)) / lv.length) })); // held at the next level's start (pr.held[L] is row L + 1)
+    const t = per.reduce((a, b) => (b.x < a.x ? b : a));
+    pr.purchaseRaw.push(t.x); pr.tight.push(t.L);
+    lower += Math.max(1, Math.floor(t.x)) * n;
+  }
+  pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.floor(x)));
   pr.purchase.forEach((x, i) => { if (i && x <= pr.purchase[i - 1]) bad('prestige', `a T${i + 1} purchase holds ${x} Prestige, not more than a T${i} one`, 'PRESTIGE_STAFF'); });
   pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + lerp(T.TOGGLES, T.MAX_LEVEL)));
   pr.rungs = [];
@@ -205,18 +219,18 @@ export function derive(C) {
   // ---------------------------------------------------------- 9. prices: one a tier (goods included), by kind
   const priceRow = i => { const wp = D.priceWp[i], goodsWp = Math.max(0.5, Math.round(wp * T.GOODS_SHARE * 2) / 2); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; };
   D.cost = { row: [0, 1, 2, 3].map(priceRow) };
-  D.cost.materials = C.P.base.costMaterials.map((ms, i) => ms.map(g => ({ good: g, units: r1(D.cost.row[i][0] / val(g)) })));
+  D.cost.materials = D.costMaterials.map((ms, i) => ms.map(g => ({ good: g, units: r1(D.cost.row[i][0] / val(g)) })));
   const producersMid = row(T.TIER_MID[0]).producers;
   D.tileGold = Math.max(1, Math.round(D.priceGold[0] / producersMid)); // the tiles a level asks (one a producer: base WP rises 1 a level, a tile takes 1 WP) together cost one T1 purchase at the T1 middle; each next x the engine's growth
   D.goldLevel = { first: D.priceGold[3], growth: T.GOLD_LEVEL_GROWTH, prestige: pr.purchase[3], prestigeStep: Math.round(pr.purchase[3] / 2), threeCost: Math.round(D.priceGold[3] * (1 + T.GOLD_LEVEL_GROWTH + T.GOLD_LEVEL_GROWTH ** 2)) };
 
   // ---------------------------------------------------------- 10. the opening: the Lv 1-2 shortfall and the rations
   const shortWp = sum([1, 2].map(L => D.weeks[L - 1] * Math.max(0, D.priceWp[0] * T.PURCHASES[0] - row(L).progress)));
-  // the opening stock: RATION_WEEKS of the starters' rations in each ration good, and the Lv 1 Morale bridge in the first need building's
+  // the opening stock: the rations of Lv 1 and Lv 2's weeks in each ration good, and the Lv 1 Morale bridge in the first need building's
   // good (the Mess Hall's vegetables): at Lv 1 a merc's whole week goes to the Morale that reaches Lv 2, and the first item draws more
   // than a Lv 1 company makes. The bridge = the item for the company (the Lv 1 and Lv 2 rows' mean manpower) over Lv 1's weeks, less
   // what the Lv 1 row's producers make (designer: "the level 1/2 part should be smoothed out by starting stock/gold")
-  const moraleWp = (((row(1).m + row(2).m) / 2) * mo.inc[0] - row(1).producers * P(1)) * D.weeks[0], ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'], rationEach = T.STARTERS * mo.rationWp * T.RATION_WEEKS;
+  const moraleWp = (((row(1).m + row(2).m) / 2) * mo.inc[0] - row(1).producers * P(1)) * D.weeks[0], ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'], rationEach = row(2).m * mo.rationWp * (D.weeks[0] + D.weeks[1]); // the rations of Lv 2's company over the weeks of Lv 1 and Lv 2
   D.start = { shortWp, moraleWp, rationEach, gold: Math.round((shortWp * (1 - T.GOODS_SHARE) * T.WP_TO_GOLD) / 5) * 5,
     stock: Object.fromEntries(ration.map(g => [g, r1((rationEach + (g === 'vegetables' ? moraleWp : 0) + (g === 'wood' ? shortWp * T.GOODS_SHARE : 0)) / val(g))])) };
   mo.fedShare = r2(mo.rationWp / mo.inc[0]); // a merc is fed when it eats a ration's worth of its Food (Drink) item, so a need building never starves a merc its ration fed

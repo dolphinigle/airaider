@@ -25,7 +25,7 @@ const price = D.cost.row.map(([wp, gold]) => [wp, gold]), h = D.prestige.purchas
 const ops = [
   // ---- the opening
   { path: 'start.gold', value: D.start.gold, cite: `${doc('opening')}: the Lv 1-2 purchase shortfall's gold part` },
-  { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: ${T.RATION_WEEKS} weeks of rations and of the starters' Lv 1 Morale WP (vegetables), the wood with the shortfall's goods part` },
+  { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: the rations of Lv 1 and Lv 2's weeks, the Lv 1 Morale bridge (vegetables), the wood with the shortfall's goods part` },
   // ---- base: work, mods, prices
   { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + 1.0 x (skill - 1), the key table's increment` },
   { path: 'base.needStanding', value: 0, cite: `${doc('morale')}: Morale IS the WP spent on it, so an empty Morale building gives none` },
@@ -35,6 +35,7 @@ const ops = [
   { path: 'base.officeW', value: D.office.map(o => o.officeW), cite: `${doc('office')}: the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026)`, from: B },
   { path: 'base.relicModCoef', value: D.eff.relicCoef, cite: `${doc('effectiveness')}: the building relic's curve, coef x score^power, through its share at Lv 11 / 16 / 21`, from: B },
   { path: 'base.relicModPower', value: D.eff.relicPower, cite: `${doc('effectiveness')}: the building relic's curve`, from: B },
+  { path: 'base.costMaterials', value: D.costMaterials, cite: `${doc('prices')}: a tier's price is paid in the build materials one tier below (the goods ledger's guide; D-1043: clay is tier 2)` },
   { path: 'base.cost.build', value: price, cite: `${doc('prices')}: one price a tier, goods included ([WP of materials, gold])` },
   { path: 'base.cost.tierStep', value: price, cite: `${doc('prices')}: one price a tier (index 0: a tier-1 purchase)` },
   { path: 'base.cost.other', value: price, cite: `${doc('prices')}: one price a tier` },

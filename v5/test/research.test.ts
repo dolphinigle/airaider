@@ -205,7 +205,7 @@ describe('the map and the needs bar', () => {
     const s = rich(), m = researchMap(s);
     expect(m.map(l => l.label)).toEqual(['Morale', 'Captives', 'Production', 'Prestige', 'Quests']);
     expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
-    expect(m.find(l => l.name === 'Morale')!.ramp).toBe(P.prestige.research.moraleStep);
+    expect(m.find(l => l.name === 'Morale')!.ramp).toBe(0);
   });
   it('the needs bar has the six needs, a lowest, and the Morale now and after', () => {
     const nb = needsBar(rich());
