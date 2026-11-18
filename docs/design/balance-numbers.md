@@ -28,6 +28,8 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 
 **Target completeness** per tier and per type (Morale, Prestige): the share of a tier's kinds done to advance; a kind's budget = the type's consumption WP ÷ (completeness × kinds). _To set._
 
+**The expected manpower at each level** (designer, 2026-11-18: "somewhere you have to multiply/divide it by the expected MANPOWER at that level"): Prestige is a company consumption, Morale a per-merc one; company WP = manpower × merc WP. _To set._
+
 Tunables still to set: the WP increment a level; the target Effectiveness at Lv 6 / 11 / 16 / 21; the share of the last tier's upgrades done at each threshold (the designer's example: 80%).
 
 ## Derived numbers
