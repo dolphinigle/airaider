@@ -80,7 +80,7 @@ export const tileYield = (good: string, eff: number, boost = 0, recipe?: string[
 /** D-0549, D-1018: each good's gold-level Effectiveness at a building: pct × its levels (gold only, so never dimmed). Added to the
  *  building's Effectiveness for that good's tiles only. */
 export function boostMods(_s: GameState, b: BuildingState): Record<string, number> {
-  return Object.fromEntries(Object.entries(b.boosts ?? {}).map(([g, n]) => [g, P.base.boost.pct * n]));
+  return Object.fromEntries(Object.entries(b.boosts ?? {}).map(([g, n]) => [g, P.base.goldBranch.pct * n]));
 }
 
 /** D-0549: the Auto tiles research is offered once any production building stands at tier 2 (and is not bought yet). */

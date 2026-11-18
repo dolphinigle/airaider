@@ -59,7 +59,7 @@ function treeLines(s: GameState, t: RTree): string[] {
     else out.push(r.name);
     for (const n of r.nodes) out.push(`    ${nodeLine(n)}`);
   }
-  if (t.gold.length) { out.push(t.goldTitle); for (const n of t.gold) out.push(`    ${nodeLine(n)}`); }
+  if (t.gold.length) { out.push('Gold levels, again and again'); for (const n of t.gold) out.push(`    ${nodeLine(n)}`); }
   const card = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === t.building);
   out.push(`show research look <id> shows the before and after · do <id> buys it${card ? ` · its card: do ${card.id}` : ''}`);
   return out;
@@ -67,7 +67,7 @@ function treeLines(s: GameState, t: RTree): string[] {
 
 /** One node in full (the GUI's side panel, in its order): name and place, the effect, the preview, what it needs, costs, the buy. */
 function lookLines(s: GameState, n: RNode, t: RTree | null): string[] {
-  const where = t ? `${t.building}${n.row > 0 && n.branch !== 'step' && n.branch !== 'gold' ? ` · ${t.rows.find(r => r.tier === n.row + 1)?.name ?? ''}` : n.branch === 'gold' ? ` · ${t.goldTitle.split(',')[0]!}` : ''}` : 'Research';
+  const where = t ? `${t.building}${n.row > 0 && n.branch !== 'step' && n.branch !== 'gold' ? ` · ${t.rows.find(r => r.tier === n.row + 1)?.name ?? ''}` : n.branch === 'gold' ? ' · Gold levels' : ''}` : 'Research';
   const out = [`${n.icon} ${n.name.toUpperCase()} · ${where} · ${mark(n)}`];
   if (n.flavour) out.push(`"${n.flavour}"`);
   out.push(n.line);

@@ -184,23 +184,15 @@ export const P = {
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
-    // D-0549, D-1018: every good a production building makes has an endless gold level at that building (the code's "boost"), the
-    // production end-game sink: +pct Effectiveness for that good's tiles a level, GOLD ONLY (D-1018: "gold levels remain as before:
-    // effectivenss to a single production off aa building (eg +5% for wood)"), compounding; every number a placeholder for the balancer
-    boost: {
-      pct: 0.05,             // D-0549 ("e.g., a +5% effectiveness"): each copy adds this to that good's Effectiveness at that building (tiles.ts boostMods)
-      gold: 150,             // E-0371 (BT-008): 100 -> 150, as the gold levels (a sink, its payback is not the point); the first copy's gold ... E-0368 (balance.md s5 off-budget 4: no boost bought in any 240-week bench, payback 193-390 weeks): 400 -> 100
-      goldGrowth: 1.5,       // ... each next copy this many times the last ("effectivenss shoudl ALSO cost stupid gold as end game gold sink"; tree.ts boostCost). D-1018: no Prestige (was ◆5 x1.25 a copy)
-    },
-    // D-0491, D-1018: the Prestige level, the repeatable branch on every building that is not production (its per-good gold levels
-    // above are its branch) nor housing (no effectiveness): each level +pct to the building's mods, costing gold AND Prestige held
-    // (D-1018: "prestige is used for non production building ... the prestige one still cost gold ofc"); placeholders for the balancer
-    // (research-screen.md "Engine tree changes": $120, then x1.25 a level, +5% a level)
+    // D-0491, D-0549, D-1018: the gold level, the one endless sink (the designer: "they are the same. its just, for non production
+    // buildings, in addition to the gold cost, it ALSO costs prestige"): +pct a level, gold compounding; on a production building one
+    // per good it makes (+pct to that good's tiles, gold only; the code's "boost", tiles.ts boostMods), on every other building but
+    // housing one per building (+pct to its mods) that ALSO holds Prestige, about linear; placeholders for the balancer
     goldBranch: {
-      pct: 0.05,             // each level +5% of the building's output (added to its mods, rules.ts buildingMods)
+      pct: 0.05,             // each level +5% (D-0549 "e.g., a +5% effectiveness"): a good's tiles (production) or the building's mods (rules.ts buildingMods)
       baseGold: 150,         // E-0371 (BT-008, the designer 2026-11-18: "they should ramp up much higher, theri intent is GOLD SINK"): 60 -> 150, growth 1.15 -> 1.5 (150, 225, 338, 506, 759 ...); the first level's gold; E-0368 (balance.md s5 off-budget 4: payback 58-117 weeks): 120 -> 60, a late gold sink
-      growth: 1.5,           // each next level costs this many times the last; E-0355: 1.25 -> 1.15 (with gold levels bought from idle gold at last, x1.25 ran their price past the idle gold by week 180)
-      prestige: 5,           // D-1018: the first level's Prestige held (an entry: a shortfall dims the newest first, Disable/Enable) ...
+      growth: 1.5,           // each next level costs this many times the last (production too: was P.base.boost's 150 g x1.5, D-1018 merged them); E-0355: 1.25 -> 1.15 (with gold levels bought from idle gold at last, x1.25 ran their price past the idle gold by week 180)
+      prestige: 5,           // D-1018: a non-production building's first level's Prestige held (an entry: a shortfall dims the newest first, Disable/Enable) ...
       prestigeStep: 2,       // ... each next level this much more, linear (D-1018: "prestige cost increase should be flatter/linear ish"; tree.ts goldLevelCost)
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },

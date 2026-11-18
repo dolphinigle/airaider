@@ -212,15 +212,15 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 
 // ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
 
-/** Building mods (they add up, D-0302): the Prestige levels (D-0491, D-1018: each at its entry's efficiency), each tier step (small, D-0643), running toggles (`togglesRun`: their node efficiencies summed, the bulk), the relic (capped). */
+/** Building mods (they add up, D-0302): the gold levels (D-0491, D-1018: each at its Prestige entry's efficiency), each tier step (small, D-0643), running toggles (`togglesRun`: their node efficiencies summed, the bulk), the relic (capped). */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   return sumMods(buildingModParts(s, b, act, togglesRun));
 }
-/** D-1018: a building's Prestige levels, each counted at its entry's efficiency (held like every Prestige cost, D-0292: a shortfall
+/** D-1018: a building's gold levels, each counted at its entry's efficiency (held like every Prestige cost, D-0292: a shortfall
  *  dims the newest first; a disabled level adds nothing). */
 const levelEffs = (s: GameState, b: BuildingState): number =>
   s.base.prestige.entries.reduce((a, e) => a + (e.kind === 'level' && e.building === b.name && !e.disabled ? e.eff : 0), 0);
-/** The building mods one by one, in the order they add (Prestige levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts. */
+/** The building mods one by one, in the order they add (gold levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts. */
 export function buildingModParts(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): { label: string; value: number; source: string }[] {
   if (isHousing(b.name)) return []; // D-0300: housing has no effectiveness upgrades
   const relic = relicIn(s, { kind: 'building', building: b.name });
@@ -229,7 +229,7 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
   // D-0803: the Forge's named upgrades, bought for good (no goods drawn), each P.forge.upgradeMod at its node's efficiency
   const ups = treeOf(b.name).filter(n => isForgeUpgrade(b.name, n) && act[n.id]);
   return [
-    { label: 'Prestige levels', value: P.base.goldBranch.pct * levelEffs(s, b), source: `${b.goldLevels ?? 0} Prestige level${b.goldLevels === 1 ? '' : 's'}` },
+    { label: 'Gold levels', value: P.base.goldBranch.pct * levelEffs(s, b), source: `${b.goldLevels ?? 0} gold level${b.goldLevels === 1 ? '' : 's'}` },
     { label: 'Tier steps', value: P.base.tierStepMod * (tierWeight(act, ne) - 1), source: `tier ${activeTier(act)}` },
     ...(ups.length ? [{ label: 'Upgrades', value: ups.reduce((a, n) => a + P.forge.upgradeMod * (ne[n.id] ?? 1), 0), source: ups.map(n => n.label).join(', ') }] : []),
     { label: 'Switched-on goods', value: P.base.toggleMod * togglesRun, source: 'goods consumed for more output' },

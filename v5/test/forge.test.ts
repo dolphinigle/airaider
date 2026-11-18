@@ -219,7 +219,7 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     s.roster.draft = firstDraft(g);
     const rs = forgeRaises(s);
     expect(rs.filter(r => r.state === 'not bought').map(r => r.label)).toEqual(expect.arrayContaining(['Tier 2 (Workroom)', "Master's Bench (tier 2)", 'Grand Atelier (tier 4)']));
-    expect(rs.some(r => r.label === 'A Prestige level')).toBe(true);
+    expect(rs.some(r => r.label === 'A gold level')).toBe(true);
     for (const r of rs) expect(r.work).toBeGreaterThan(forgeWork(s).work);
     expect(forgeLines(s).join('\n')).toMatch(/What would raise the Forge's work/);
   });

@@ -185,8 +185,8 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     // D-0428 (ui-ai.md Pens): the pens also open from the Captives' Yard's card and from a captive's card (its way back)
     if (pensOpen(s) && ((sc === 'building' && s.screen.id === "Captives' Yard") || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
-    // D-0453 item 1: a building's card links to Research, where its upgrades and gold or Prestige levels are bought
-    if (sc === 'building' && s.base.buildings[s.screen.id ?? '']) out.push({ id: 'research', label: `Research (buy ${s.screen.id}'s upgrades and levels)`, group: 'open', cmd: { t: 'open', screen: 'research' } });
+    // D-0453 item 1: a building's card links to Research, where its upgrades and gold levels are bought
+    if (sc === 'building' && s.base.buildings[s.screen.id ?? '']) out.push({ id: 'research', label: `Research (buy ${s.screen.id}'s upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research' } });
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)

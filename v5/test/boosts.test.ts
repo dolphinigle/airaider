@@ -1,5 +1,5 @@
 // D-0453, D-1018: every good a production building makes has an endless, gold-only gold level there (the code's "boost"); every other
-// building but housing has Prestige levels (gold and Prestige held, D-0491, D-1018); Research holds every purchase.
+// building but housing has one gold level for the building that ALSO holds Prestige (D-0491, D-1018); Research holds every purchase.
 // D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research outline and its views, the outline's read helpers (D-0462).
 import { describe, expect, it } from 'vitest';
 import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
@@ -40,7 +40,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +5% 
   it('cost gold only, compounding a level, never Prestige or goods, with no cap; no Prestige entry', () => {
     for (let k = 0; k < 40; k++) {
       const c = boostCost('wood', k);
-      expect(c.gold).toBe(Math.round(P.base.boost.gold * P.base.boost.goldGrowth ** k));
+      expect(c.gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth ** k));
       expect(c.prestige).toBe(0);
       expect(c.wp).toBe(0); expect(c.materials).toEqual([]); expect(c.seed).toBeNull();
     }
@@ -54,7 +54,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +5% 
     expect(gold0 - s.gold).toBe(t.gold);
     expect(prestigeInUse(s)).toBe(inUse); // gold only: no Prestige held
     expect(s.base.prestige.entries).toHaveLength(entries);
-    expect(boostMods(s, s.base.buildings['Work Yard']!).wood).toBeCloseTo(6 * P.base.boost.pct);
+    expect(boostMods(s, s.base.buildings['Work Yard']!).wood).toBeCloseTo(6 * P.base.goldBranch.pct);
     expect(boostView(s).find(v => v.good === 'wood')!.factor).toBeCloseTo(boostPct(6));
   });
 
@@ -68,7 +68,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +5% 
     for (let k = 0; k < 3; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
     const after = made(s)['Work Yard']!, t1 = JSON.parse(JSON.stringify(s)) as GameState;
     runHomeWork(t1, [], []);
-    expect(after.wood).toBeCloseTo((before.wood! * (E + 3 * P.base.boost.pct)) / E);
+    expect(after.wood).toBeCloseTo((before.wood! * (E + 3 * P.base.goldBranch.pct)) / E);
     expect(after.water).toBeCloseTo(before.water!);
     expect(t1.base.output['Work Yard']).toBeCloseTo(t0.base.output['Work Yard']!); // the building's work points are untouched
   });
@@ -78,7 +78,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +5% 
     for (let k = 0; k < 2; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
     s.base.prestige.held = 0;
     applyEff(s);
-    expect(boostMods(s, wy).wood).toBeCloseTo(2 * P.base.boost.pct);
+    expect(boostMods(s, wy).wood).toBeCloseTo(2 * P.base.goldBranch.pct);
   });
 
   it('is offered only for a good the building makes now, only once the Library stands, and only with the gold', () => {
@@ -109,7 +109,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +5% 
     const c = choices(research(s)).find(x => x.cmd.t === 'boost' && (x.cmd as { good: string }).good === 'wood')!;
     expect(c.id).toMatch(/^bo\d+g1$/);
     expect(c.preview).toMatchObject({ gold: boostCost('wood', 0).gold, prestige: 0, copies: 0, factor: 0, next: boostPct(1) });
-    const gain = (units * P.base.boost.pct) / E * 1 * P.base.wpToGold; // wood's own work is 1 WP a unit
+    const gain = (units * P.base.goldBranch.pct) / E * 1 * P.base.wpToGold; // wood's own work is 1 WP a unit
     expect(c.preview!.payback).toBeCloseTo(boostCost('wood', 0).gold / gain, 0);
   });
 
@@ -167,7 +167,7 @@ describe('D-0453: Research holds every purchase (choice ids ru and bo)', () => {
 });
 const sameGood = (a: { cmd: unknown }, b: { cmd: unknown }): boolean => JSON.stringify(a.cmd) === JSON.stringify(b.cmd);
 
-describe('D-0491, D-1018: no Effectiveness node; Prestige levels on every building that is neither production nor housing', () => {
+describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gold and Prestige, on every building that is neither production nor housing', () => {
   it('no tree holds an Effectiveness node, and buy ids keep its retired place (ru<b>n2 is still the second step)', () => {
     for (const b of Object.keys(BUILDINGS)) expect(treeOf(b).some(n => n.id === 'eff'), b).toBe(false);
     const s = base();

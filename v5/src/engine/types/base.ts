@@ -43,7 +43,7 @@ export interface BuildingState {
   seek?: string;           // D-0669, D-0690, D-0939: the Inn only: the skill its Wanted notice names (every recruit it brings leans to it); absent: off
   seekRace?: string;       // D-0939: the Inn only: the race its Race notice names (a free lean on every recruit); absent: off
   seekGender?: string;     // D-0939: the Inn only: the gender its Gender notice names (a free lean on every recruit); absent: off
-  goldLevels?: number;     // D-0491, D-1018: Prestige levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
+  goldLevels?: number;     // D-0491, D-1018: building-wide gold levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the one Type its slot takes (D-0589), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
@@ -55,7 +55,7 @@ export interface BuildingState {
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
 export interface PrestigeEntry {
   id: string;
-  kind: 'research' | 'upgrade' | 'level'; // D-1018: a Prestige level holds its Prestige (node 'level#<n>')
+  kind: 'research' | 'upgrade' | 'level'; // D-1018: a non-production building's gold level holds its Prestige (node 'level#<n>')
   building: string;        // the researched building, or the building whose tree the node is in ('' for the global relic-slot node)
   node: string | null;     // upgrade: the tree node id (and copy, e.g. 'slot#2')
   label: string;
@@ -157,7 +157,7 @@ export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
   | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; D-0455: an unlimited Job's slot no Prestige)
   | { t: 'boost'; building: string; good: string }             // D-0453, D-1018: one more gold level for a good at a production building: gold only
-  | { t: 'goldLevel'; building: string }                      // D-0491, D-1018: one more Prestige level at a building (not production, not housing): gold and Prestige held
+  | { t: 'goldLevel'; building: string }                      // D-0491, D-1018: one more gold level at a building (not production, not housing): gold and Prestige held
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300

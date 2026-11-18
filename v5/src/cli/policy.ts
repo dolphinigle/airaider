@@ -189,7 +189,7 @@ export const HABITS = {
   boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
   vaultPaybackWeeks: 60,  // E-0357 (D-0850: decay 2% gold, 0.5% goods, 3% perishable): a Guild Vaults level is wanted (vaultWant) while what it saves a week (a tenth of the base decay of the gold held and the stock, at the peg) pays its gold and goods back within this many weeks (a level is permanent and the game runs ~240 weeks; at 40 none paid back by week 120: 600 gold + 18 WP against ~15 gold a week saved at 7,000 gold held)
   vaultWant: 70,
-  goldLevels: true,       // E-0355 (D-0491, D-1018): Prestige levels on staffed Prestige and need buildings from gold the goal does not need and Prestige to spare (goldLevelAct)
+  goldLevels: true,       // E-0355 (D-0491, D-1018): a building's gold levels on staffed Prestige and need buildings from gold the goal does not need and Prestige to spare (goldLevelAct)
   tileUnused: 0.5,        // D-0549: buys a tile where this much of the week's work goes unused (and one more tile would take work)
   // D-0474 (D-0308, D-0468): Skill Star-up, the units' sink: a used skill (its Job's, a fighter's battle skill) the star holds back
   starUpCapGap: 2,        // raises a used skill's star once its BASE level is within this many levels of its star cap
@@ -2585,7 +2585,7 @@ function starUpAct(s: GameState): Act | null {
   return best ? listed(s, { screen: 'merc', id: best.m.id }, { t: 'starUp', unit: best.m.id, skill: best.r.skill }) : null;
 }
 
-// ------------------------------------------------------------ the gold sinks: production gold levels (D-0453, D-1018) and Prestige levels (D-0491)
+// ------------------------------------------------------------ the gold sink: gold levels (D-0453, D-0491, D-1018)
 
 /**
  * D-0453, D-1018: with gold the goal does not need (past the top goal's gold, the gold reserve, the ration base's gold and

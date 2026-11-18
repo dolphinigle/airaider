@@ -103,7 +103,7 @@ function PreviewBox({ s, p, n }: { s: GameState; p: BuyPreview; n: RNode }) {
 function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Choice[]; send: Send; n: RNode | null; tree: RTree | null; open: (b: string) => void; away: boolean }) {
   if (!n) return <Panel className="rs-side" testid="rs-side"><p className="rs-empty">Pick anything to see what it does.</p></Panel>;
   const p = previewBuy(s, n), c = n.choice ? byId(cs, n.choice) : undefined;
-  const where = n.building ? [n.building, n.branch !== 'step' && n.row > 0 && n.branch !== 'gold' ? tree?.rows.find(r => r.tier === n.row + 1)?.name : n.branch === 'gold' ? tree?.goldTitle.split(',')[0] : null].filter(Boolean).join(' · ') : 'every building';
+  const where = n.building ? [n.building, n.branch !== 'step' && n.row > 0 && n.branch !== 'gold' ? tree?.rows.find(r => r.tier === n.row + 1)?.name : n.branch === 'gold' ? 'Gold levels' : null].filter(Boolean).join(' · ') : 'every building';
   const parentStep = tree && n.row > 0 && n.branch !== 'step' && n.branch !== 'gold' ? tree.rows.find(r => r.tier === n.row + 1)?.step : null;
   const verb = n.branch === 'research' ? 'Research' : n.branch === 'build' ? 'Build' : 'Buy';
   return (
@@ -174,7 +174,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
       ))}
       {t.gold.length > 0 && (
         <section className="rs-row gold" data-row="gold">
-          <h4 className="rs-gtitle">{t.goldTitle.startsWith('Gold') ? '🪙' : '◆'} {t.goldTitle}</h4>
+          <h4 className="rs-gtitle">🪙 Gold levels, again and again</h4>
           <div className="rs-extras">{t.gold.map(n => <NodeTile key={n.key} n={n} size="pill" on={pickKey === pickId(n)} pick={pick} goal={goal} />)}</div>
         </section>
       )}

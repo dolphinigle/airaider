@@ -1,5 +1,5 @@
 // engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research (D-0453: every
-// purchase: research, builds, every building's tree, the production gold levels and D-0491's Prestige levels, D-1018), building (its card and mini tree), jobs, dorm, cells,
+// purchase: research, builds, every building's tree, the gold levels: per good on production, per building elsewhere, D-0491, D-1018), building (its card and mini tree), jobs, dorm, cells,
 // needs (one tab per need), stock (read only). Ids: bd rs ru bo gb up tog tick as un acc rel unrel dis en (ARCHITECTURE.md "Choice
 // ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
@@ -108,7 +108,7 @@ export function boostView(s: GameState): BoostView[] {
     const E = b.eff > 1e-9 ? (w?.eff ?? 1) / b.eff : 1;
     all.forEach((good, k) => {
       if (!open.has(good)) return;
-      const copies = b.boosts?.[good] ?? 0, cost = boostCost(good, copies), mod = mods[good] ?? 0, pct = P.base.boost.pct;
+      const copies = b.boosts?.[good] ?? 0, cost = boostCost(good, copies), mod = mods[good] ?? 0, pct = P.base.goldBranch.pct;
       const rows = w?.tiles?.tiles.filter(r => r.good === good) ?? [];
       const made = rows.reduce((a, r) => a + r.units, 0), bound = rows.filter(r => r.state === 'worked' || (r.state === 'part' && !r.needs?.length)).reduce((a, r) => a + r.units, 0);
       const nextMade = made + (E + mod > 1e-9 ? (bound * pct) / (E + mod) : 0);
@@ -124,7 +124,7 @@ export function boostView(s: GameState): BoostView[] {
   }
   return out;
 }
-/** D-0491, D-1018: one building's Prestige levels (a building neither production nor housing: gold and Prestige held), as both UIs and the auto-player read it. */
+/** D-0491, D-1018: one building's gold levels (a building neither production nor housing: gold and Prestige held), as both UIs and the auto-player read it. */
 export interface GoldLevelView {
   building: string;
   levels: number;          // bought so far
@@ -133,7 +133,7 @@ export interface GoldLevelView {
   blocked: string | null;  // 'build the Library first' | 'capped' (its next named step raises the cap) | 'short of gold / Prestige (...)' | null
   id: string;              // its choice id on Research: gb<building's ledger place>
 }
-/** D-0491, D-1018: the Prestige levels of every built building that has them, in ledger order. */
+/** D-0491, D-1018: the building-wide gold levels of every built building that has them, in ledger order. */
 export function goldLevelView(s: GameState): GoldLevelView[] {
   const out: GoldLevelView[] = [];
   for (const name of BUILDING_NAMES) {
@@ -148,7 +148,7 @@ export function goldLevelView(s: GameState): GoldLevelView[] {
 }
 function goldLevelChoices(s: GameState): Choice[] {
   return goldLevelView(s).filter(v => !v.blocked).map(v => ({
-    id: v.id, label: `Prestige level ${v.levels + 1} at ${v.building} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ◆${v.cost.prestige} held + ${v.cost.gold} g)`,
+    id: v.id, label: `Gold level ${v.levels + 1} at ${v.building} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ◆${v.cost.prestige} held + ${v.cost.gold} g)`,
     group: 'boost', cmd: { t: 'goldLevel', building: v.building }, preview: { gold: v.cost.gold, prestige: v.cost.prestige, freeAfter: prestigeFree(s) - v.cost.prestige, levels: v.levels, cap: v.cap },
   }));
 }
@@ -735,16 +735,16 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       ev.push({ t: 'upgraded', building: b.name, node: `boost:${cmd.good}`, text: `${b.name}: ${cmd.good} +${Math.round(v.next * 100)}% effectiveness (gold level ${v.copies + 1}: ${v.cost.gold} g).` });
       return;
     }
-    case 'goldLevel': { // D-0491, D-1018: a Prestige level: gold and Prestige held (an entry: dims newest first, D-0292; Disable/Enable); a Prestige building capped a named step
+    case 'goldLevel': { // D-0491, D-1018: a building's gold level: gold and Prestige held (an entry: dims newest first, D-0292; Disable/Enable); a Prestige building capped a named step
       const b = s.base.buildings[cmd.building], v = goldLevelView(s).find(x => x.building === cmd.building);
-      if (!b || !v) return err(ev, `${cmd.building} has no Prestige levels.`);
-      if (v.blocked) return err(ev, `${cmd.building} Prestige level: ${v.blocked === 'capped' ? `capped at ${v.cap} until its next step` : v.blocked}.`);
+      if (!b || !v) return err(ev, `${cmd.building} has no gold levels.`);
+      if (v.blocked) return err(ev, `${cmd.building} gold level: ${v.blocked === 'capped' ? `capped at ${v.cap} until its next step` : v.blocked}.`);
       pay(s, v.cost);
       b.goldLevels = v.levels + 1;
-      newEntry(s, { kind: 'level', building: b.name, node: `level#${v.levels + 1}`, label: `${b.name}: Prestige level ${v.levels + 1}`, cost: v.cost.prestige });
+      newEntry(s, { kind: 'level', building: b.name, node: `level#${v.levels + 1}`, label: `${b.name}: gold level ${v.levels + 1}`, cost: v.cost.prestige });
       applyEff(s);
       tally(s, 'boost');
-      ev.push({ t: 'upgraded', building: b.name, node: 'gold', text: `${b.name}: Prestige level ${v.levels + 1} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ◆${v.cost.prestige} held, ${v.cost.gold} g).` });
+      ev.push({ t: 'upgraded', building: b.name, node: 'gold', text: `${b.name}: gold level ${v.levels + 1} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ◆${v.cost.prestige} held, ${v.cost.gold} g).` });
       return;
     }
     case 'disable': case 'enable': {
