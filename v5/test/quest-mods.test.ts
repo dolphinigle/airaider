@@ -81,9 +81,9 @@ describe('D-1000, D-1001: each mod bites by its star', () => {
     expect(hit({ type: 'Fire' }, 3)).toBeCloseTo(whole, 1);
   });
   it('Venomous: a foe\'s hit poisons the merc for its star\'s share of max HP a second', () => {
-    const tick = (star: number) => run({ mercs: [merc('a', { hit: 1 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6, hit: 1 })], mods: ['Venomous'], stars: { Venomous: star } }).events.find(e => e.t === 'hurt' && e.unit === 'a');
-    expect(tick(1)!.t === 'hurt' && tick(1)!.amount).toBeCloseTo(starValue('Venomous', 1) * 1000, 1);
-    expect(tick(3)!.t === 'hurt' && tick(3)!.amount).toBeCloseTo(starValue('Venomous', 3) * 1000, 1);
+    const tick = (star: number): number => { const e = run({ mercs: [merc('a', { hit: 1 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6, hit: 1 })], mods: ['Venomous'], stars: { Venomous: star } }).events.find(x => x.t === 'hurt' && x.unit === 'a'); return e?.t === 'hurt' ? e.amount : 0; };
+    expect(tick(1)).toBeCloseTo(starValue('Venomous', 1) * 1000, 1);
+    expect(tick(3)).toBeCloseTo(starValue('Venomous', 3) * 1000, 1);
   });
   it('Ambush: the squad acts at half speed for its star\'s seconds', () => {
     const firstAt = (star: number) => run({ mercs: [merc('a', { cooldown: 3 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })], mods: ['Ambush'], stars: { Ambush: star } }).events.find(e => e.t === 'act' && e.unit === 'a')!.at;

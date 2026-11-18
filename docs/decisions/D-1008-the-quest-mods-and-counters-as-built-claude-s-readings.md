@@ -45,6 +45,8 @@ the readings the build took, for the balancer and the designer to see. Nothing h
 11. **A new fight event** `hurt` (a poison's tick, a Venomous poison, a Volatile burst), so both UIs show damage outside an action.
 12. **First fit (E-0372):** `enemyBudget` hard 3.3 -> 2.9, nightmare 2.9 -> 2.6; `modThreat` Volatile 0.6, Venomous 0.75 (their packed
     hard cards read 2% / 18% at 1); the old modThreat fit for Swarm, Evasive, Thorns and Regenerating is dropped (the stars carry them).
+13. **The auto-player buys the counters:** with Hard quests open, the Arsenal's T3 groups and their tier step are wanted
+    `HABITS.counterWantBonus` (14) more (the round-1 bench left the Arsenal at tier 2 to week 96, so no counter was ever packed).
 
 ## Consequences
 

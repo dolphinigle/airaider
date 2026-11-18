@@ -19,7 +19,7 @@
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, itemTargets, unitOf, type UseTarget } from '../engine/index';
-import { MEDIUM_NODE, answers, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
+import { MEDIUM_NODE, answers, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread } from '../engine/base/tree';
@@ -103,6 +103,7 @@ export const HABITS = {
   squadPool: 6,           // the squad is the best combination of this many top fighters (by Power) for the quest
   squadFinalists: 2,      // ... the analytic estimate's best few, judged on the shown odds (E-0043 r8a)
   finalistRuns: 24,       // ... played out this many times each (the shown odds play P.fight.oddsRuns; a pick needs less)
+  counterWantBonus: 14,   // E-0372 (D-1005): with Hard quests open, the Arsenal's T3 groups (the counters) and their tier step are wanted this much more (the bench: the Arsenal sat at tier 2 to week 96)
   easyPackBelow: 0.85,    // D-1001: an easy quest gets a pack only when the squad sent empty reads under this (they are easy: a player rarely bothers)
   soleJobCost: 0.03,      // win chance it gives up to keep home a unit that alone can work a Job
   awayNeedCost: 0.12,     // win chance it gives up for each need the squad leaves unserved (awayCost: the Mess Hall's only hand on a quest costs everyone 2 Morale and a level, BT-002, E-0068)
@@ -1874,10 +1875,12 @@ function arsenalNodeScore(s: GameState, kind: string, n: { id?: string; tier?: n
     const ds = BATTLE_ITEMS.filter(d => d.unlock === l);
     return ds.some(d => (d.who === 'any' || cls.has(d.who)) && (d.tier < 4 || nightmareOpen(s)) && d.goods.every(g => makes(s, g) || !!s.base.buildings.Market || (GOODS[g]?.sources ?? []).some(x => s.base.buildings[x.building]))); // E-0371: the Market stocks an unlocked item's goods
   };
-  if (kind === 'special' && n.id) return wantedUnlock(label(n.id)) ? HABITS.itemUnlockWant : 0;
+  // D-1005: the counters (T3) are what a hard quest asks: with Hard quests on the board they come before the general buys
+  const want = (t: number): number => HABITS.itemUnlockWant + (t >= 3 && hardOpen(s) ? HABITS.counterWantBonus : 0);
+  if (kind === 'special' && n.id) return wantedUnlock(label(n.id)) ? want(treeOf(P.items.building).find(x => x.id === n.id)?.tier ?? 1) : 0;
   if (kind === 'tier') {
     const t = Number((n.id ?? 't9').slice(1)), b = s.base.buildings[P.items.building];
-    return treeOf(P.items.building).some(x => x.kind === 'special' && x.tier === t && !(b?.nodes[x.id]) && wantedUnlock(label(x.id))) ? HABITS.itemUnlockWant - 5 : 0;
+    return treeOf(P.items.building).some(x => x.kind === 'special' && x.tier === t && !(b?.nodes[x.id]) && wantedUnlock(label(x.id))) ? want(t) - 5 : 0;
   }
   return 0;
 }

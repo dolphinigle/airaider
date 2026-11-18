@@ -32,8 +32,49 @@ Branch `code/quest-mods` from main e3158c0a1, worktree `/home/irvan/airaider-mod
 
 ## Result
 
-(running)
+**1. The five columns (item-calib.ts, 12 states x 4 boards; won: empty / basics / wrong / right / matched; injured share of the squad empty / basics).**
+
+| setting | medium | hard | nightmare (no softener) |
+|---|---|---|---|
+| main's numbers (hard 3.3, nightmare 2.9), no finalist swap | 52 / 76 / 65 / 78 / 86 · inj 70% / 44% | 21 / 31 / 23 / 39 / 63 | 2 / 5 / 3 / 13 / 47 |
+| the same, the auto-player's finalist swap | 52 / 76 / 65 / 80 | 21 / 31 / 23 / 46 | 2 / 5 / 3 / 31 (18) |
+| hard 2.6, nightmare 2.3 | 52 / 76 / 65 / 80 | 37 / 43 / 40 / 66 | 27 / 34 / 29 / 64 (59) |
+| + modThreat Volatile 0.6, Venomous 0.75, Mirrored 0.8, Regenerating 0.8 | 57 / 79 / 68 / 85 | 56 / 66 / 61 / 86 | 33 / 38 / 36 / 72 (64) |
+| hard 2.2, nightmare 2.0, the same threats | 57 / 79 / 68 / 85 | 69 / 77 / 73 / 92 | 39 / 45 / 43 / 79 (68) |
+| **kept: hard 2.9, nightmare 2.6, Volatile 0.6, Venomous 0.75** | **56 / 78 / 68 / 83 / 90 · inj 65% / 40%** | **34 / 45 / 40 / 68 / 88** | **11 / 18 / 17 / 48 (39) / 55** |
+| target (artifact v18 s8) | ~50 / 80 / 80 / 85 / 92 · inj ~67% / ~25% | ~10 / 20 / 30 / 70 / 85 | ~0 / 5 / 15 / 45 (20) / 75 |
+
+Easy: 98% in every column (target ~95 / 97). Per mod on hard (kept setting, empty / right / matched): Ambush 45 / 84 / 98, Ethereal
+56 / 72 / 96, Evasive 43 / 68 / 82, Mirrored 2 / 48 / 87, Regenerating 22 / 51 / 80, Single target 81 / 92 / 97, Swarm 21 / 71 / 94,
+Thorns 24 / 46 / 76, Vampiric 47 / 64 / 81, Venomous 21 / 85 / 94, Volatile 6 / 79 / 97. The empty odds are bimodal (61% of hard cards
+under 20%, 30% over 80%): a squad whose classes the card's mods do not touch wins empty (Ranged on Evasive, Magic on Thorns or Ethereal).
+
+**2. Lowering foe strength lifts every column together.** Each step of the sweep moved empty and right alike: the right pack's lift on
+hard stays about 25 to 35 points (target 60). The same finding as E-0371's BT-014, now from the class match: the mods bite by class, so
+the cards' spread for one squad is wide, and a squad that cannot carry a mod's counter (four of the eleven are Spirit blessings) stays at 2%.
+
+**3. Quick bench, seeds 1-2 x 120, this tree (round 1) / main e3158c0a1:**
+
+| | this tree | main |
+|---|---|---|
+| rungs at 120 | 28, 31 | 28, 26 |
+| quest gold a week, wk 1-30 / 31-60 / 61-90 / 91-120 | 171 / 444 / 936 / 1,429 | 153 / 427 / 914 / 1,390 |
+| quests taken easy / medium / hard / nightmare | 55 / 146 / 39 / 0 | 124 / 53 / 62 / 1 |
+| won medium / hard | 95% / 97% | 92% / 92% |
+| medium packed / hard packed (items answering a mod) | 22 of 146 / 11 of 39 (0) | 22 of 53 / 30 of 62 (3 / 8) |
+| Hard quests bought (weeks), Nightmare | 87, 73; never | 57, 48; 93, never |
+| deaths a run · starters alive | 0.5 · 6/6 | 0 · 6/6 |
+| stall lines | none; gap<4 72% / 83% (NO, as main) | none; gap<4 NO |
+| speed, s per 100 weeks a seed | 386 | 407 |
+
+The auto-player took the medium card at tier 1 as D-1006 means, and hard came 20-30 weeks later (tier 3). It took hard cards only
+when its squad matched them (28 of 39 unpacked, won 100%) and packed no counter: a probe (seed 3, week 96) showed the Arsenal still at
+tier 2, its T3 groups never bought. Fix: `HABITS.counterWantBonus` 14 on the T3 unlocks and their tier step once Hard quests stand
+(D-1008 item 13). Round 2 (raw/bench2.txt) checks it.
 
 ## Verdict
 
-(running)
+The shape holds for medium (empty ~50, basics ~80, injuries 2 in 3 empty) and for the right and matched columns on hard and nightmare.
+The hard empty column sits high (34% against ~10%) and the right pack's lift is about half the targets' (the cards' class spread),
+and the nightmare's matched column is low (55 against 75). Both go to the balancer with the levers named: the counter-carrying classes
+(4 of 11 counters are Spirit's), the star tables (Volatile and Venomous are the outliers), the poisons' reach (one foe at a time).
