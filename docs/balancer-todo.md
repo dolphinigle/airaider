@@ -141,6 +141,14 @@ right pack wins about 35-45%. E-0371 keeps the packed odds playable (the numbers
 effect measured +0.32 / +0.42: not enough alone. The levers are design calls: bigger item effects, or less card variety against a squad
 (fewer mods a card, mods every class can answer), or accepting empty near a third.
 
+### BT-015 — Need draws are tiny in units: rations barely touch stock (playtest, 2026-11-18)
+
+**Priority:** core · **Status:** open, next balance pass.
+
+Designer, verbatim: "balance feedback: ratio usage seems to be really low? is that intentional? eg for 6 mercs only using 0.2 vegetables?"
+
+Cause (Claude): not a design goal. D-0936 (E-0368) fixed a Morale point's price at itemWp = c x tier with c = 0.025 WP, so a tier-1 item (the ration included) draws 0.025 WP a merc-week, about 0.03 vegetables; the rations started at 0.15 a merc-week (D-0452, basketQ). Food stopped being the early clock D-0452 meant it to be, and the needs stopped being a real goods sink. Fix in the next pass: raise the draws in units (c, or a separate ration size) so a merc eats a felt amount and a gatherer feeds a handful of mercs, then re-check Morale's price and the Morale-walled window.
+
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
