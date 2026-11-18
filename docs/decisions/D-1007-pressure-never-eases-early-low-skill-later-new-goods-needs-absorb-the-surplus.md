@@ -34,6 +34,10 @@ Claude then read "the previous version" as the build before the quest rework and
 
 > the numbers arent the target, the target is scarcity.
 
+Claude offered the measures (stock cover in weeks kept short, shortfalls, forced trade-offs, progress kept); the designer, verbatim:
+
+> the "stock stay short" to clarify is "stock short WHEN nobody is producing".
+
 ## Decision
 
 1. **Early pressure comes from low skill:** Level 1 mercs work at low effectiveness and earn low WP, so the needs bite from the start.
@@ -47,4 +51,4 @@ Claude then read "the previous version" as the build before the quest rework and
 
 - The balance pass after the mod build (D-1000 to D-1006) tunes to this: need draws felt in units from week 1 (BT-015), and each tier's new needs and toggles priced so that the growing output stays spoken for.
 - The big draws went with D-0936 (E-0368: a Morale point's price fixed at itemWp = c x tier, c = 0.025 WP), not the quest rework; before it the rations drew about 0.15-0.2 a merc-week (D-0452). Restoring them means raising the draws in units, then re-tuning Morale's price, the Morale-walled window and the WP sources (skill WP and the like) so a run still progresses.
-- The bench should report pressure across the run (stock cover in weeks, needs short), not only at the start.
+- The bench should report pressure across the run, not only at the start. **Scarcity is read as stock cover with production stopped:** the weeks the stock of each need would last if nobody produced it stays short, so the needs must keep workers on them; a player who staffs the needs is not meant to be always running out.
