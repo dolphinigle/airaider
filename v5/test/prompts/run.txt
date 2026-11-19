@@ -11,12 +11,12 @@ n1 (fight with a bandit captain): Lior: Stay close, Isolde.
 n2 (Crafting check): actor: Give me a moment with this winch.
 
 === user
-Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: bandits, raiders and cultists.
+Quest: Hunt in the sunken chapel. Undead foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: the undead.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n2: Crafting check; a fail costs reward, the quest goes on.
-n3: final fight, with the boss Warlord.
+n2: Athletics check; a fail costs reward, the quest goes on.
+n3: final fight, with the boss Lich.
 
 === schema
 {

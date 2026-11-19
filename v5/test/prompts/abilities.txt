@@ -2,18 +2,18 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Erik Berg, a mercenary: Nordic or Slavic human man.
-Personality: Fickle, Craven.
+Astrid Berg, a mercenary: Nordic or Slavic human woman.
+Personality: Deceitful, Stubborn.
 They fight as Magic: slow blasts that hit every foe.
 
-style: the flavour of their magic, from: Dark, Fire, Unorthodox.
+style: the flavour of their magic, from: Dark, Fire, Elemental.
 element: what their magic deals, from: Dark, Fire.
 weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
 move: the move that fits them best:
-- Staggering Blast: knocks every foe's attack bar back
 - Withering Blast: foes it hits cannot heal for a while
+- Blast: the biggest blast
 - Quick Blasts: half the blast, twice as often
-mods: the touch that shapes the move, from: Heavy (slow but huge), Focused (strong against a lone foe).
+mods: the touch that shapes the move, from: Quick (faster), Accurate (never misses).
 name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
 
 === schema
@@ -34,7 +34,7 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
    "enum": [
     "Dark",
     "Fire",
-    "Unorthodox"
+    "Elemental"
    ]
   },
   "element": {
@@ -50,8 +50,8 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "move": {
    "type": "string",
    "enum": [
-    "Staggering Blast",
     "Withering Blast",
+    "Blast",
     "Quick Blasts"
    ]
   },
@@ -60,8 +60,8 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
    "items": {
     "type": "string",
     "enum": [
-     "Heavy",
-     "Focused"
+     "Quick",
+     "Accurate"
     ]
    },
    "minItems": 1,

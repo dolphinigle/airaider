@@ -2,20 +2,21 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a Nordic or Slavic human woman, once a laborer. How they were met: a chained smuggler from the river docks.
-Traits: Clumsy, Deceitful, Fickle.
-They already know Roguery (locks, traps and sneaking).
-battle: the two ways of fighting that fit them best, from: Spirit (holy, nature or fae powers that strike and help), Ranged (bows, slings and thrown weapons), Magic (battle spells), Melee (close combat, with weapons or bare hands).
-room: their room's style, from: Tropical, Rustic, Tribal.
-background: their exact former trade in one or two words, a specific kind of laborer.
+A character's card: an orc man, once a noble. How they were met: a chained smuggler from the river docks.
+Traits: Dim, Skinny, Scarred, Gregarious, Cynical, Humble.
+They already know Roguery (locks, traps and sneaking), Animal Handling (calming beasts).
+work: the other skill that fits them best, from: Mining (digging and rock), Artistry (art, song and show).
+battle: the way of fighting that fits them best, from: Spirit (holy, nature or fae powers that strike and help), Melee (close combat, with weapons or bare hands).
+room: their room's style, from: Rustic, Martial, Tribal.
+background: their exact former trade in one or two words, a specific kind of noble.
 name: a given name that fits them, starting with Dre.
 Archetypes that fit them, and how each talks:
-- casanova: smooth and confident, calls you "love"; sweet-talks you, then eyes someone else
-- mysterious: soft-spoken, says little; answers a question with a short question
-- secret pervert: prim and polite; blushes and changes the subject too fast
-- opportunist: friendly but calculating, calls you "Chief"; sides with whoever is ahead
-- nervous wreck: jittery, rushes words; jumps at every noise
-- cloudcuckoolander: cheerful and off-topic; talks about whatever they are looking at
+- big brother: friendly and easy, calls you "buddy"; gives you a bit of advice
+- tease: friendly, laughs easily; pokes gentle fun at you
+- death seeker: calm and flat, careless about danger; volunteers for the worst job
+- mercenary professional: calm and matter-of-fact; all business: the job and the terms
+- flatterer: fawning and agreeable; praises every choice you make
+- nice guy: warm and helpful; offers to fix or carry things before you ask
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -30,6 +31,7 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "work",
   "battle",
   "room",
   "background",
@@ -42,25 +44,35 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "bio"
  ],
  "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Mining",
+     "Artistry"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
   "battle": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
      "Spirit",
-     "Ranged",
-     "Magic",
      "Melee"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "room": {
    "type": "string",
    "enum": [
-    "Tropical",
     "Rustic",
+    "Martial",
     "Tribal"
    ]
   },
@@ -75,12 +87,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "casanova",
-     "mysterious",
-     "secret pervert",
-     "opportunist",
-     "nervous wreck",
-     "cloudcuckoolander"
+     "big brother",
+     "tease",
+     "death seeker",
+     "mercenary professional",
+     "flatterer",
+     "nice guy"
     ]
    },
    "minItems": 1,
@@ -92,12 +104,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "voice": {
    "type": "string",
    "enum": [
-    "casanova",
-    "mysterious",
-    "secret pervert",
-    "opportunist",
-    "nervous wreck",
-    "cloudcuckoolander"
+    "big brother",
+    "tease",
+    "death seeker",
+    "mercenary professional",
+    "flatterer",
+    "nice guy"
    ]
   },
   "speech": {

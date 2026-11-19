@@ -2,10 +2,10 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A quest card on the company's board. Foes: bandits, raiders and cultists. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
+A quest card on the company's board. Foes: the undead. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
 
-mods: the fight twist that fits best, from: Mirrored (foes that reflect spells), Single target (one big foe), Venomous (foes with poisoned hits), Vampiric (foes that drink life).
-checks: the skill the squad uses on the way, fitting the place, from: Crafting (making and mending), Athletics (climbing and running), Nature (plants and weather), Cooking (food), Mining (digging and rock).
+mods: the fight twist that fits best, from: Vampiric (foes that drink life), Evasive (foes that are hard to hit), Mirrored (foes that reflect spells), Ambush (foes that strike first).
+checks: the skill the squad uses on the way, fitting the place, from: Athletics (climbing and running), Leadership (leading people), Nature (plants and weather), Smithing (metal and forges), Tailoring (cloth and sewing).
 foes: three different foe names, singular, one to three words each, as "Bone Hound".
 boss: the boss's name, one to three words, built on the word Captain.
 title: the card's headline, two to four words naming the foes, the place or the prize.
@@ -31,10 +31,10 @@ drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (w
    "items": {
     "type": "string",
     "enum": [
+     "Vampiric",
+     "Evasive",
      "Mirrored",
-     "Single target",
-     "Venomous",
-     "Vampiric"
+     "Ambush"
     ]
    },
    "minItems": 1,
@@ -45,11 +45,11 @@ drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (w
    "items": {
     "type": "string",
     "enum": [
-     "Crafting",
      "Athletics",
+     "Leadership",
      "Nature",
-     "Cooking",
-     "Mining"
+     "Smithing",
+     "Tailoring"
     ]
    },
    "minItems": 1,
