@@ -169,15 +169,39 @@ export function unknownValue(star: number, level: number): number {
 /** A star's worth above a plain 1★ in R's steps (R(★)/R(1★) − 1): a lean's and a skill's worth (D-0466 item 4, D-0464 item 2). */
 export const starWorth = (star: number): number => Math.pow(P.quest.unknownValue.perHalfStar, (star - 1) * 2) - 1;
 
+/** A quality-star row's mean star (% for 1 / 1½ / 2 ...★): Σ (1 + ½k) × odds ÷ Σ odds (roster's rowMeanStar on one row). */
+const meanOfRow = (row: readonly number[]): number => {
+  const w = row.reduce((a, x) => a + x, 0);
+  return w > 0 ? row.reduce((a, x, k) => a + (1 + 0.5 * k) * x, 0) / w : 1;
+};
 /**
- * D-0466 item 4 (Claude's reading): a ticket's value, built from its leans: R(base★, L) + R(1★, L) × Σ chance × worth (a starred
- * lean R(★)/R(1★) − 1, an unstarred one P.tickets.unstarredWorth). base★: a Material's inherent star, a unit's 1★. A captive
- * ticket's × P.captives.sell.mult (D-0428). The budget, the Market price and a sale read it.
+ * The designer (2026-11-20: "DERIVE recruit price -- it should be calculated from inn WP"): the Inn work at which the Inn's table
+ * (P.quest.innRows, one row a P.quest.innRowPerOutput of work above 1) has `star` as its expected (mean) star. Between two rows the
+ * mean moves linearly (starRow blends the odds linearly); past the last row the last row's step repeats (as starRow repeats it,
+ * D-0668). Below the first row's mean: work 1, the first row (starRow clamps the steps at 0, the Inn's lowest row).
+ */
+export function innWorkFor(star: number): number {
+  const rows = P.quest.innRows, means = rows.map(meanOfRow), last = means.length - 1;
+  let steps: number;
+  if (star <= means[0]! || last < 1) steps = 0;
+  else {
+    const i = means.findIndex((m, k) => k < last && star <= means[k + 1]!);
+    const k = i < 0 ? last - 1 : i, step = means[k + 1]! - means[k]!;
+    steps = k + (step > 0 ? (star - means[k]!) / step : 0);
+  }
+  return 1 + steps * P.quest.innRowPerOutput;
+}
+
+/**
+ * A ticket's value. A recruit's (the designer, 2026-11-20: its worth from the Inn's work) is the Inn work whose mean star is its
+ * star (innWorkFor) × P.base.wpToGold; a captive's, the recruit's peer, the same × P.captives.sell.mult (D-0428). A Material's
+ * (D-0466 item 4, Claude's reading): R(★, L) + R(1★, L) × Σ chance × worth (a starred lean R(★)/R(1★) − 1, an unstarred one
+ * P.tickets.unstarredWorth). The budget, the Market price and a sale read it.
  */
 export function ticketValue(t: Pick<Ticket, 'kind' | 'star' | 'level' | 'leans'>): number {
+  if (t.kind !== 'material') return Math.round(innWorkFor(t.star) * P.base.wpToGold * (t.kind === 'captive' ? P.captives.sell.mult : 1));
   const extra = (t.leans ?? []).reduce((a, l) => a + leanChance(l) * (l.star != null ? starWorth(l.star) : P.tickets.unstarredWorth), 0);
-  const base = t.kind === 'material' ? t.star : 1, v = unknownValue(base, t.level) + unknownValue(1, t.level) * extra;
-  return Math.round(v * (t.kind === 'captive' ? P.captives.sell.mult : 1));
+  return Math.round(unknownValue(t.star, t.level) + unknownValue(1, t.level) * extra);
 }
 /** A plain ticket's value (no leans, a Material at 1★): the least a drop of that kind can cost. */
 export const plainTicketValue = (kind: TicketKind, level: number): number => ticketValue({ kind, star: 1, level, leans: [] });

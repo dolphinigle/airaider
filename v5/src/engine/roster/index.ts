@@ -646,7 +646,9 @@ export function newTicket(s: GameState, kind: TicketKind, quality: number, level
   let nb = given.filter(isBattleLean).length;
   const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')) && (!isBattleLean(l) || nb++ < 1))];
   const star = kind === 'material' ? quality : unitTicketStar(leans), id = newId(s, 't');
-  return { id, kind, star, level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
+  // the designer (2026-11-20: "all recruits always start at level 1"): a recruit Unknown is Lv 1 from every source (the Inn, a drop,
+  // the Market, a prize, an event); the Training Ground's Level lesson raises a new merc. Captives and Materials keep the level asked
+  return { id, kind, star, level: kind === 'recruit' ? 1 : level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
 }
 
 /**
@@ -995,7 +997,8 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
  * failing that, at the reveal. s.rng never draws for it.
  */
 export function ticketUnit(s: GameState, t: Ticket): Merc {
-  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)) });
+  // the designer (2026-11-20): a recruit joins at Lv 1 (its skills at their starting level), whatever the ticket's level
+  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, level: 1, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)) });
 }
 
 /**
@@ -1123,6 +1126,32 @@ export function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   m.hp = maxHp(m); // between quests HP is max (D-0305)
   tally(s, 'levelUp');
   ev.push({ t: 'levelUp', unit: m.id, level: m.level, text: `${m.name} reaches level ${m.level}.` });
+  for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
+}
+
+/**
+ * The designer (2026-11-20: "it should raise the trainee level to the average of the trainee and trainer, minimum 1 level ... dont
+ * use base level, use effective level"): the level a week's Level lesson brings the student to: the mean of the two working levels
+ * (workingLevel: the level Morale supports and the manpower overage leaves), rounded up, at least its own level + 1; never past
+ * P.roster.maxLevel, the game's top level.
+ */
+/** The Training Ground lesson whose `skill` is this teaches a level, not a skill (Lesson.skill; the designer, 2026-11-20). */
+export const LEVEL_LESSON = 'Level';
+export const isLevelLesson = (l: { skill: string }): boolean => l.skill === LEVEL_LESSON;
+export const levelLessonTo = (student: Merc, trainer: Merc): number =>
+  Math.min(P.roster.maxLevel, Math.max(Math.ceil((workingLevel(student) + workingLevel(trainer)) / 2), student.level + 1));
+/**
+ * A Level lesson's week: the student is at `level` with an empty XP bar (the level reached, as a level-up does: HP to max, skills
+ * waiting on the level settle). Morale and the manpower overage still cap the level it works at (workingLevel).
+ */
+export function lessonLevelUp(s: GameState, m: Merc, level: number, ev: GameEvent[]): void {
+  const to = Math.min(P.roster.maxLevel, level), from = m.level;
+  if (to <= from) return;
+  m.level = to;
+  m.xp = 0;
+  m.hp = maxHp(m);
+  tally(s, 'levelUp', to - from);
+  ev.push({ t: 'levelUp', unit: m.id, level: m.level, text: `${m.name} reaches level ${m.level} (Level lesson, from ${from}).` });
   for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
 }
 
@@ -1405,6 +1434,12 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     // D-0405: a Training Ground lesson. The student's home Job idled; the skill takes P.training.xpPerWp per WP of the trainer's
     // output, but never past the lesson's goal (`w.target`, already held to the trainer's BASE level); merc XP as a week of work
     // would give (D-0389: students earn the character XP the bar permits).
+    // the designer (2026-11-20): a Level lesson's week sets the student's level (the line's target, levelLessonTo at the week's
+    // work) with an empty bar, so it earns no merc XP on top
+    if (w.note === 'lesson' && w.skill === LEVEL_LESSON) {
+      lessonLevelUp(s, m, w.target ?? m.level, ev);
+      continue;
+    }
     if (w.note === 'lesson' && w.skill && m.skills[w.skill as SkillName]) {
       const k = w.skill as SkillName;
       gainSkillXp(m, k, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, k, w.target ?? P.roster.maxLevel)), ev, 'lesson');

@@ -12,7 +12,7 @@ import { OFFICE, loansOf } from '../contracts/read';
 import { hungerPreview, idleUnits, previewWeek, unmetText } from './index';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
-import { forgeNote, lockText, maxHp, wardWarning } from '../roster';
+import { forgeNote, isLevelLesson, lockText, maxHp, wardWarning } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
 import { TORTURE, controlView, controlWarning, levelsLost, manpowerOver, overWarning } from '../base/manpower';
@@ -49,7 +49,7 @@ export function weekPlan(s: GameState): WeekPlan {
     const teaching = lessons.filter(x => x.lesson.trainer === m.id);
     if (teaching.length) return { ...base, kind: 'teach' as const, what: `teaching ${teaching.map(x => `${findUnit(s, x.lesson.student)?.name ?? '?'} ${x.lesson.skill}`).join(', ')}` };
     const learning = lessons.find(x => x.lesson.student === m.id);
-    if (learning) return { ...base, kind: 'study' as const, what: `studying ${learning.lesson.skill} Lv ${learning.st.level} → ${learning.lesson.target} under ${findUnit(s, learning.lesson.trainer)?.name ?? '?'}`, note: 'home Job idles' };
+    if (learning) return { ...base, kind: 'study' as const, what: `studying ${learning.lesson.skill} Lv ${learning.st.level} → ${isLevelLesson(learning.lesson) ? `${learning.st.goal} this week` : learning.lesson.target} under ${findUnit(s, learning.lesson.trainer)?.name ?? '?'}`, note: 'home Job idles' };
     const home = jobOf(s, m.id), b = home ? s.base.buildings[home.building] : undefined, def = home ? JOBS[home.building]?.[home.job] : undefined;
     if (home && b && def) {
       const usable = b.jobs[home.job]!.workers.indexOf(m.id) < activeSlots(activeNodes(s, b), home.job, b.name);

@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { LEVEL_LESSON, NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -55,6 +55,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
     return `in bed: ${inj.name} next (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left, one a week; ${healFeeText(s, m)})`; // D-0671
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
+  if (w?.note === 'lesson' && w.skill === LEVEL_LESSON) return 'Level lesson (its new level shows in the week\'s XP lines)'; // the designer, 2026-11-20
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;

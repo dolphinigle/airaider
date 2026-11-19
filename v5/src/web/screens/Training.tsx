@@ -11,7 +11,7 @@
 import { useEffect, useState } from 'react';
 import { ALL_SKILLS, JOBS, type SkillName } from '../../engine/data';
 import {
-  assignEffect, awayIds, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, skillAttrText, skillBar, teachable, trainersOf, weeksText,
+  LEVEL_LESSON, assignEffect, awayIds, baseLevel, canLevelLesson, effLevelText, isLevelLesson, lessonFor, lessonLine, lessonStatus, lessonsOf, levelLessonTo, levelRule, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, skillAttrText, skillBar, teachable, trainersOf, weeksText,
 } from '../../engine/index';
 import type { Choice, GameState, Lesson, Merc } from '../../engine/types';
 import { SKILL_ICON, buildingImg, byId, findChoice } from '../look';
@@ -33,6 +33,36 @@ const pvOf = (c: Choice): LessonPv => c.preview as LessonPv;
 
 /** A trainer's pace as the week plays it: the engine's lesson status for this trainer (its wp and xpWeek, read for any student). */
 const paceOf = (s: GameState, t: Merc) => lessonStatus(s, { student: '', trainer: t.id, skill: '', target: 0 });
+/** The Level lesson's icon (the merc level's 🚩, as the trainer's level chip). */
+const LEVEL_ICON = '🚩';
+/** A lesson's icon: the skill's, or the Level lesson's flag. */
+const LessonIcon = ({ skill }: { skill: string }) => (skill === LEVEL_LESSON ? <span className="gi-emo" aria-hidden="true">{LEVEL_ICON}</span> : <SkillIcon skill={skill} />);
+
+/** A Level lesson's seat: face, the flag, the level now to this week's jump; paused greys it with the reason; × stops, a tap changes. */
+function LevelSeat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTMLElement, trainer: string, c: Choice) => void }) {
+  const student = unitOf(s, l.student);
+  if (!student) return null;
+  const st = lessonStatus(s, l);
+  const stop = findChoice(cs, 'endLesson', c => c.student === student.id);
+  const change = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'training' && c.cmd.id === student.id);
+  const lines = [student.name, lessonLine(s, l).replace(/^[^:]+: /, ''), change ? 'Tap to change' : null];
+  return (
+    <span className={`tg-seat${st.teaching ? '' : ' paused'}`} data-seat={student.id} data-testid="seat">
+      <Slot state="filled" size="md" label={`${student.name}: Level`} tip={lines} onClick={change ? e => onChange(e.currentTarget, l.trainer, change) : undefined}>
+        <span className="tg-sbody">
+          <span className="tg-sface">
+            <PortraitCard m={student} size="sm" name={false} level={false} tip={lines} />
+            <span className="tg-skic" aria-hidden="true"><LessonIcon skill={LEVEL_LESSON} /></span>
+            {!st.teaching && <span className="tg-pause"><Badge kind="warn" tip={['Paused', st.reason]} /></span>}
+          </span>
+          <Gauge size="sm" tone="xp" value={st.level} max={Math.max(1, st.goal)} target={st.goal} label={`Lv ${st.level}→${st.goal}`}
+            tip={['Level lesson', `Lv ${st.level} → ${st.goal} this week`, levelRule]} />
+        </span>
+      </Slot>
+      {stop && <button type="button" className="tg-x" aria-label={`Stop ${student.name}'s lesson`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
+    </span>
+  );
+}
 
 /** One student seat: face, skill icon, the level-to-target gauge, the weeks; paused greys it with the reason; × stops, a tap changes. */
 function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTMLElement, trainer: string, c: Choice) => void }) {
@@ -70,12 +100,12 @@ function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTM
 /** The students a free seat could take (the tn choices), as faces; the trainer's own teachable skills under each. */
 function StudentPicker({ s, list, trainer, onPick }: { s: GameState; list: Choice[]; trainer?: Merc; onPick: (c: Choice) => void }) {
   const rows = list.map(c => ({ c, m: unitOf(s, (c.cmd as { id: string }).id) })).filter((x): x is { c: Choice; m: Merc } => !!x.m);
-  const mine = trainer ? rows.filter(x => teachable(x.m, trainer).length) : rows;
+  const mine = trainer ? rows.filter(x => teachable(x.m, trainer).length || canLevelLesson(x.m)) : rows;
   return (
     <div className="tg-faces">{(mine.length ? mine : rows).map(({ c, m }) => {
       const sks = trainer ? teachable(m, trainer) : [];
       return (
-        <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, ...sks.map(k => `${k} ${baseLevel(m, k)} → up to ${baseLevel(trainer!, k)}`)], { named: true })} onClick={() => onPick(c)}>
+        <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, trainer && canLevelLesson(m) ? `Level Lv ${m.level} → ${levelLessonTo(m, trainer)} this week` : null, ...sks.map(k => `${k} ${baseLevel(m, k)} → up to ${baseLevel(trainer!, k)}`)], { named: true })} onClick={() => onPick(c)}>
           <PortraitCard m={m} size="sm" />
           {sks.length > 0 && <span className="tg-fsk" aria-hidden="true">{sks.slice(0, 4).map(k => <SkillIcon key={k} skill={k} />)}</span>}
         </button>
@@ -103,13 +133,15 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
   }
   for (const list of bySkill.values()) list.sort((a, b) => pvOf(a).target - pvOf(b).target);
   const skills = (Object.keys(picked.skills) as SkillName[]).sort((a, b) => Number(bySkill.has(b)) - Number(bySkill.has(a)) || ALL_SKILLS.indexOf(a) - ALL_SKILLS.indexOf(b));
-  const first = cur && cur.trainer === tr && bySkill.has(cur.skill) ? cur.skill : skills.find(k => bySkill.has(k)) ?? null;
+  // the Level lesson's tile first (the designer: the Training Ground is the main way to level a new merc), then the skills
+  const lvl = bySkill.has(LEVEL_LESSON);
+  const first = cur && cur.trainer === tr && bySkill.has(cur.skill) ? cur.skill : lvl ? LEVEL_LESSON : skills.find(k => bySkill.has(k)) ?? null;
   const [want, setSkill] = useState<string | null>(first);
   const [pick, setPick] = useState<string | null>(null);
   const skill = want && bySkill.has(want) ? want : first;
   const list = skill ? bySkill.get(skill) ?? [] : [];
   const chosen = list.find(c => c.id === pick) ?? list.find(c => cur && cur.trainer === tr && cur.skill === skill && pvOf(c).target === cur.target) ?? list[list.length - 1];
-  const i = chosen ? list.indexOf(chosen) : -1, pv = chosen ? pvOf(chosen) : null;
+  const i = chosen ? list.indexOf(chosen) : -1, pv = chosen ? pvOf(chosen) : null, isLv = !!pv && pv.skill === LEVEL_LESSON;
   const t = pv ? unitOf(s, pv.trainer) : tr ? unitOf(s, tr) : undefined;
   const why = (k: SkillName): string => {
     const tm = tr ? unitOf(s, tr) : undefined;
@@ -125,7 +157,13 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
           <PortraitCard m={m} size="xs" name={false} level={false} />
         </button>
       ))}</div>}
-      <div className="tg-tiles">{skills.map(k => {
+      <div className="tg-tiles">{lvl && (
+        <button type="button" className={`tg-tile${skill === LEVEL_LESSON ? ' on' : ''}`} aria-pressed={skill === LEVEL_LESSON} data-testid="level-tile"
+          {...tip(['Level', `Lv ${picked.level}`, levelRule], { named: true })} onClick={() => { setSkill(LEVEL_LESSON); setPick(null); }}>
+          <span className="tg-tic" aria-hidden="true">{LEVEL_ICON}</span>
+          <b className="tg-tlv">{picked.level}</b>
+        </button>
+      )}{skills.map(k => {
         const lit = bySkill.has(k), on = k === skill;
         return (
           <button key={k} type="button" className={`tg-tile${on ? ' on' : ''}${lit ? '' : ' off'}`} aria-pressed={on} aria-disabled={!lit} data-testid="skill-tile"
@@ -137,7 +175,19 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
           </button>
         );
       })}</div>
-      {pv && chosen ? (
+      {pv && chosen && isLv ? (
+        <div className="tg-plan" data-testid="level-plan">
+          <span className="tg-target" {...tip(['Level lesson', `Lv ${pv.from} → ${pv.target} this week`, levelRule])}>
+            <span className="tg-tfrom"><LessonIcon skill={LEVEL_LESSON} /> Lv {pv.from} → {pv.target}</span>
+          </span>
+          <span className="tg-live">
+            {t && !row.length && <PortraitCard m={t} size="xs" tip={[t.name, 'teaches it']} />}
+            <Chip size="sm" icon="⏳" text="this week" tip={['A jump a week', `Lv ${pv.from} → ${pv.target} this week`, 'it runs until you stop it']} />
+            {pv.idles && <Chip size="sm" icon="💤" tone="warn" tip={['Home Job idles', pv.idles]} />}
+          </span>
+          <ChoiceBtn c={chosen} send={send} kind="go" title={chosen.label}>Teach</ChoiceBtn>
+        </div>
+      ) : pv && chosen ? (
         <div className="tg-plan">
           <span className="tg-target">
             <span className="tg-tfrom" aria-hidden="true"><SkillIcon skill={pv.skill} /> {pv.from} →</span>
@@ -195,7 +245,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
     }
   }, [pickedId, pin.el, pin.trainer]);
   const b = s.base.buildings[TRAINING];
-  const rules = [TRAINING, "A trainer teaches a skill the student holds, up to the trainer's own level in it.",
+  const rules = [TRAINING, "A trainer teaches a skill the student holds, up to the trainer's own level in it.", `Or a level: ${levelRule}.`,
     `${paceRule()}; the trainer's week is teaching and a taught student's home Job idles; a paused lesson costs nothing.`];
   const title = <>{TRAINING} <span className="tg-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
   if (!b) return <section className="screen tg"><ScreenHead title={title} cs={cs} send={send} /><p className="note">🔒 Build the {TRAINING}</p></section>;
@@ -207,7 +257,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
   const stale = lessonsOf(s).filter(l => !trainers.some(t => t.id === l.trainer));
   const research = (): void => toResearch(cs, act, TRAINING);
   const onChange = (el: HTMLElement, trainer: string, c: Choice): void => { setPin({ el, trainer }); send(c); };
-  const seats = (ls: Lesson[]) => ls.map(l => <Seat key={l.student} s={s} cs={cs} send={send} l={l} onChange={onChange} />);
+  const seats = (ls: Lesson[]) => ls.map(l => (isLevelLesson(l) ? <LevelSeat key={l.student} s={s} cs={cs} send={send} l={l} onChange={onChange} /> : <Seat key={l.student} s={s} cs={cs} send={send} l={l} onChange={onChange} />));
   return (
     <section className="screen tg" data-testid="training">
       <ScreenHead title={title} cs={cs} send={send} />

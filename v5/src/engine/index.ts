@@ -33,14 +33,14 @@ export {
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
   leanChipText, leanGroupLabel, leanIcon, leanLabel, leanShape, leanTip, strengthText, ticketFlavor,
   cardLines, pullCards, pullKindName, pullMetNote, pullOrRevealText, pullOrder, pullRarity, pullSummary, pullText, revealSteps, revealText, summaryLine, ticketNo, ticketStarText, traitsText, unitIcons, whoText,
-  typeCost, typeCostText, typeLean, typeLeans, unitStar, unitTicketStar, unitWorth,
+  typeCost, typeCostText, typeLean, typeLeans, unitStar, unitTicketStar, unitWorth, innWorkFor, LEVEL_LESSON, isLevelLesson, levelLessonTo,
   // D-0474 (roster/starup.ts): Skill Star-up's rows, cost and words for both UIs
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   metLastWeek, metWeeksLeft, // D-0605
   INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveSale, captiveSteps, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, innSteps, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
   attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, marketTicketText, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, overLost, xpToNext,
 } from './roster';
-export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
+export { TRAINING, activeLessons, canLevelLesson, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, levelRule, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { FindView, ForgePreview, ForgeStep, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';

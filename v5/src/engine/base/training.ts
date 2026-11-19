@@ -7,11 +7,15 @@
 // charges nothing (the student keeps working at home). Progress is the student's own skill XP, so the star soft cap, the
 // unit's cap and D-0390's one bar of overflow apply as they do for every skill. Thrall lessons are not built
 // (D-0404; D-0428 gives captives the Pit's skill lessons, a later stage): students are mercs. Ids: tr tn tc tx tt tp tov.
+// The Level lesson (the designer, 2026-11-20: "training ground should be the main way to level up new mercs"): Lesson.skill is
+// LEVEL_LESSON; each week it teaches, the student's merc level jumps to levelLessonTo (the mean of the two working levels, rounded
+// up, at least one level) with an empty bar. The same week as a skill lesson (the trainer's week is teaching, the home Job idles);
+// it runs while set, one jump a week, until the player ends it.
 
 import { P } from '../params';
 import { ALL_SKILLS, JOBS, type SkillName } from '../data';
 import type { BaseCommand, Choice, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
-import { baseLevel, isLocked, lessonWeeks, skillCap, skillCapWhy, skillXpToReach } from '../roster';
+import { LEVEL_LESSON, baseLevel, isLevelLesson, isLocked, lessonWeeks, levelLessonTo, skillCap, skillCapWhy, skillXpToReach, workingLevel } from '../roster';
 import { err, findUnit, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, jobsOf } from './rules';
@@ -87,12 +91,14 @@ export interface LessonStatus {
 
 /** One program as the week would play it. `away`: the ids on the quest (default: this plan's squad). */
 export function lessonStatus(s: GameState, l: Lesson, away: string[] = awayNow(s), withWeeks = true): LessonStatus {
-  const student = findUnit(s, l.student), trainer = findUnit(s, l.trainer), skill = l.skill as SkillName;
-  const level = student ? baseLevel(student, skill) : 0, trainerLevel = trainer ? baseLevel(trainer, skill) : 0, goal = Math.min(l.target, trainerLevel);
-  const b = s.base.buildings[TRAINING], wp = b && trainer ? trainerOutput(s, trainer) : 0, xpWeek = P.training.xpPerWp * wp;
-  const reach = student ? Math.min(goal, Math.max(level, skillCap(student))) : goal;
+  const student = findUnit(s, l.student), trainer = findUnit(s, l.trainer), skill = l.skill as SkillName, lv = isLevelLesson(l);
+  // a Level lesson: the student's merc level now, the trainer's working level, and this week's jump (levelLessonTo) as its goal
+  const level = student ? (lv ? student.level : baseLevel(student, skill)) : 0, trainerLevel = trainer ? (lv ? workingLevel(trainer) : baseLevel(trainer, skill)) : 0;
+  const goal = lv ? (student && trainer ? levelLessonTo(student, trainer) : level) : Math.min(l.target, trainerLevel);
+  const b = s.base.buildings[TRAINING], wp = b && trainer ? trainerOutput(s, trainer) : 0, xpWeek = lv ? 0 : P.training.xpPerWp * wp;
+  const reach = lv ? goal : student ? Math.min(goal, Math.max(level, skillCap(student))) : goal;
   const pause = (reason: string): LessonStatus => ({ teaching: false, reason, level, trainerLevel, goal, reach, wp, xpWeek, weeks: null });
-  if (!student || !student.skills[skill]) return pause('the student no longer holds the skill');
+  if (!student || (!lv && !student.skills[skill])) return pause('the student no longer holds the skill');
   if (!b) return pause('no Training Ground');
   if (b.eff <= 0) return pause('the Training Ground is dark (Prestige short)');
   if (!trainer || !trainersOf(s).some(t => t.id === trainer.id)) return pause(`trainer missing: ${trainer?.name ?? 'the trainer'} is not in a Trainer slot`);
@@ -106,6 +112,7 @@ export function lessonStatus(s: GameState, l: Lesson, away: string[] = awayNow(s
   if (away.includes(student.id)) return pause(`${student.name} is away ${loanedOut(s).includes(student.id) ? 'on loan' : 'on the quest'}`);
   if (isTrainer(s, student.id)) return pause(`${student.name} is a trainer: a trainer's week is teaching`);
   if (isPatient(s, student.id)) return pause(`${student.name} is resting in the Infirmary`);
+  if (lv) return student.level >= P.roster.maxLevel ? pause(`${student.name} is at the top level (Lv ${P.roster.maxLevel})`) : { teaching: true, reason: '', level, trainerLevel, goal, reach, wp, xpWeek, weeks: 1 };
   if (level >= l.target) return pause(`target reached (Lv ${l.target}): stop it or set a higher target`);
   if (trainerLevel <= level) return pause(`trainer too low: ${trainer.name} has ${skill} ${trainerLevel || 'none'}, ${student.name} is at ${level}`);
   if (level >= skillCap(student)) return pause(`skill capped at Lv ${skillCap(student)} (${skillCapWhy(student)})`);
@@ -125,6 +132,11 @@ export function weeksText(weeks: number | null): string {
   if (weeks > P.training.previewWeeks) return `${P.training.previewWeeks}+ weeks`;
   return weeks === 1 ? '1 week' : `${weeks} weeks`;
 }
+/** The Level lesson's rule in words, for the lines and tips. */
+export const levelRule = 'a week takes the student to the average of both working levels, rounded up, at least one level; it runs until stopped';
+/** A merc can take a Level lesson: not yet at the game's top level. */
+export const canLevelLesson = (m: Merc): boolean => m.level < P.roster.maxLevel;
+
 /** When the unit's own level or Morale stops a lesson short of its goal: " (then capped at Lv 2: Morale 0 supports Lv 2)". */
 export function capNote(student: Merc, goal: number): string {
   return skillCap(student) < goal ? ` (then capped at Lv ${skillCap(student)}: ${skillCapWhy(student)})` : '';
@@ -132,6 +144,10 @@ export function capNote(student: Merc, goal: number): string {
 /** A program as one line for the screens and the report. */
 export function lessonLine(s: GameState, l: Lesson): string {
   const student = findUnit(s, l.student), trainer = findUnit(s, l.trainer), st = lessonStatus(s, l);
+  if (isLevelLesson(l)) {
+    const lead = `${student?.name ?? l.student}: Level lesson from ${trainer?.name ?? l.trainer}`, idle = idlesText(s, l.student);
+    return st.teaching ? `${lead} · Lv ${st.level} → ${st.goal} this week${idle ? ` · ${idle}` : ''} · ${levelRule}` : `${lead} · Lv ${st.level} · PAUSED: ${st.reason}`;
+  }
   const head = `${student?.name ?? l.student}: ${l.skill} Lv ${st.level} → ${l.target} from ${trainer?.name ?? l.trainer}`, idle = idlesText(s, l.student);
   return st.teaching ? `${head} · +${round1(st.xpWeek)} XP a week${idle ? ` · ${idle}` : ''}${st.goal < l.target ? ` (stops at Lv ${st.goal}, the trainer's level)` : ''} · ${weeksText(st.weeks)} to Lv ${st.reach}${student ? capNote(student, st.goal) : ''}`
     : `${head} · PAUSED: ${st.reason}`;
@@ -155,6 +171,12 @@ export function lessonSummary(s: GameState, work: WorkLine[], away: string[]): s
   for (const l of lessonsOf(s)) {
     const student = findUnit(s, l.student), trainer = findUnit(s, l.trainer);
     if (!student) continue;
+    if (isLevelLesson(l)) {
+      const st = lessonStatus(s, l, away);
+      if (taught.has(l.student)) out.push(`Level lesson: ${student.name} reaches Lv ${student.level} under ${trainer?.name ?? '?'} (next week Lv ${student.level} → ${st.goal}; it runs until you stop it).`);
+      else if (!st.teaching) out.push(`Lesson paused: ${student.name}'s Level lesson from ${trainer?.name ?? '?'} (${st.reason}).`);
+      continue;
+    }
     const lvl = baseLevel(student, l.skill as SkillName);
     if (taught.has(l.student)) {
       if (lvl >= l.target) out.push(`Lesson done: ${student.name} reaches ${l.skill} ${lvl} (taught by ${trainer?.name ?? '?'}); the place is free once you stop it.`);
@@ -221,16 +243,26 @@ export function trainingChoices(s: GameState): Choice[] {
           });
         }
       }
+      // the Level lesson after the skills: this week's jump, shown as "Lv 1 → 6"
+      if (canLevelLesson(picked)) {
+        const to = levelLessonTo(picked, t), idles = idlesText(s, picked.id);
+        out.push({
+          id: `tp${unitNo(s, picked)}t${unitNo(s, t)}lv`, group: 'lesson',
+          label: `${t.name} teaches ${picked.name} Level: Lv ${picked.level} → ${to} this week, then a jump each week until stopped${idles ? `; ${idles}` : ''}`,
+          cmd: { t: 'lesson', student: picked.id, trainer: t.id, skill: LEVEL_LESSON, target: to },
+          preview: { skill: LEVEL_LESSON, from: picked.level, target: to, goal: to, reach: to, trainer: t.id, wp: round1(trainerOutput(s, t)), xpWeek: 0, weeks: 1, cap: '', idles },
+        });
+      }
     }
     return out;
   }
   for (const l of lessonsOf(s)) {
     const student = findUnit(s, l.student), trainer = findUnit(s, l.trainer);
-    if (!student?.skills[l.skill as SkillName] || student.thrall) continue;
+    if (!student || (!isLevelLesson(l) && !student.skills[l.skill as SkillName]) || student.thrall) continue;
     const n = unitNo(s, student);
     out.push({ id: `tx${n}`, label: `Stop ${student.name}'s ${l.skill} lesson`, group: 'lesson', cmd: { t: 'endLesson', student: l.student } });
     out.push({ id: `tc${n}`, label: `Change ${student.name}'s lesson (skill or trainer)`, group: 'open', cmd: { t: 'open', screen: 'training', id: student.id } });
-    if (trainer && trainersOf(s).some(t => t.id === trainer.id)) {
+    if (!isLevelLesson(l) && trainer && trainersOf(s).some(t => t.id === trainer.id)) {
       for (let L = baseLevel(student, l.skill as SkillName) + 1; L <= baseLevel(trainer, l.skill as SkillName); L++) {
         if (L === l.target) continue;
         const pv = previewOf(s, student, trainer, l.skill as SkillName, L);
@@ -239,7 +271,7 @@ export function trainingChoices(s: GameState): Choice[] {
     }
   }
   for (const m of studentsOf(s)) {
-    if (lessonFor(s, m.id) || !trainers.some(t => placesLeft(s, t.id) > 0 && teachable(m, t).length)) continue;
+    if (lessonFor(s, m.id) || !trainers.some(t => t.id !== m.id && placesLeft(s, t.id) > 0 && (canLevelLesson(m) || teachable(m, t).length))) continue;
     out.push({ id: `tn${unitNo(s, m)}`, label: `Choose a lesson for ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'training', id: m.id } });
   }
   return out;
@@ -258,6 +290,14 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
   if (!student) return err(ev, 'Only mercs can be students.');
   if (!trainer) return err(ev, 'That unit is not in a Trainer slot.');
   if (trainer.id === student.id || isTrainer(s, student.id)) return err(ev, 'A trainer cannot be a student, and nobody teaches themselves.');
+  if (isLevelLesson(cmd)) {
+    if (!canLevelLesson(student)) return err(ev, `${student.name} is at the top level (Lv ${P.roster.maxLevel}).`);
+    const cur = lessonFor(s, student.id);
+    if (cur?.trainer !== trainer.id && placesLeft(s, trainer.id) <= 0) return err(ev, `${trainer.name} has no free student place.`);
+    s.base.lessons = [...s.base.lessons.filter(l => l.student !== student.id), { student: student.id, trainer: trainer.id, skill: LEVEL_LESSON, target: 0 }];
+    if (s.screen.name === 'training' && s.screen.id) s.screen = { name: 'training', ...(s.screen.from ? { from: s.screen.from } : {}) };
+    return info(ev, `${trainer.name} will teach ${student.name} a level each week: Lv ${student.level} → ${levelLessonTo(student, trainer)} this week.`);
+  }
   if (!student.skills[skill]) return err(ev, `${student.name} does not hold ${skill}.`);
   if (cmd.target <= baseLevel(student, skill) || cmd.target > baseLevel(trainer, skill)) return err(ev, `${trainer.name} teaches ${skill} from Lv ${baseLevel(student, skill) + 1} up to Lv ${baseLevel(trainer, skill)}, their own level.`);
   const cur = lessonFor(s, student.id);

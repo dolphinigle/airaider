@@ -84,7 +84,7 @@ describe('D-0405: programs', () => {
   it('a trainer teaches only up to its own BASE level: no option and no command past it', () => {
     const { s, trainer, student } = ground();
     const s2 = play(s, pick(s, c => c.id === 'training')), s3 = play(s2, pick(s2, c => c.id === 'tn2'));
-    const targets = (x: GameState): number[] => choices(x).filter(c => c.cmd.t === 'lesson').map(c => (c.cmd as { target: number }).target);
+    const targets = (x: GameState): number[] => choices(x).filter(c => c.cmd.t === 'lesson' && c.cmd.skill === 'Cooking').map(c => (c.cmd as { target: number }).target);
     expect(targets(s3)).toEqual([5, 4, 3, 2]); // every target from the trainer's level down to the next level (the trainer's level first)
     expect(step(s3, { t: 'lesson', student: student.id, trainer: trainer.id, skill: 'Cooking', target: 6 }).events.some(e => e.t === 'error')).toBe(true);
     const lower = JSON.parse(JSON.stringify(s3)) as GameState;

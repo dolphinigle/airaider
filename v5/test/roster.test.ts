@@ -404,7 +404,8 @@ describe('quests.md checklist: tickets and the reveal', () => {
     for (const k of ['recruit', 'captive', 'material'] as const) {
       const t = newTicket(s, k, 1.5, 4, 'quest');
       // D-0466 item 4: a Material's star is inherent (its quality); a unit ticket's is computed from its leans
-      expect(t).toMatchObject({ kind: k, star: k === 'material' ? 1.5 : unitTicketStar(t.leans), level: 4 });
+      // the designer (2026-11-20): a recruit Unknown is always Lv 1; a captive and a Material keep the level asked
+      expect(t).toMatchObject({ kind: k, star: k === 'material' ? 1.5 : unitTicketStar(t.leans), level: k === 'recruit' ? 1 : 4 });
       expect(t.text.toLowerCase()).not.toContain('ticket');
     }
     // D-0304: the reveal never contradicts the line: a Stranger's fallback words never name a thing, an item's never a person
@@ -608,7 +609,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
         most = Math.max(most, p.length);
         for (const w of st) if (w.ticket) (w.premium ? prem : wares).push(w.ticket.star);
         for (const w of p) {
-          expect(w.ticket!.level).toBe(top); // the roster's top level (the wares: its median)
+          expect(w.ticket!.level).toBe(w.ticket!.kind === 'recruit' ? 1 : top); // the roster's top level (the wares: its median); a recruit Lv 1 (the designer, 2026-11-20)
           expect(w.ticket!.star).toBeGreaterThanOrEqual(1 + P.roster.premiumStarUp); // never the plain 1★ (exit check; a unit's promises its star, D-0466)
           expect(w.price).toBe(Math.round(P.quest.premiumMarkup * ticketValue(w.ticket!)));
           expect(w.price).toBeGreaterThan(P.quest.marketMarkup * ticketValue(w.ticket!));

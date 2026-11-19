@@ -14,11 +14,11 @@ import {
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
   supported, placeBuys, placeBuyName, ladderView,
 } from '../../engine/index';
-import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
+import { levelRule, PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
-import { inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown } from '../../engine/index';
+import { inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown, canLevelLesson } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
@@ -247,7 +247,8 @@ const TRAINING_SCREEN: Render = s => {
   const out = [`Training Ground ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · trainer slots ${b.jobs[0]?.workers.length ?? 0}/${b.jobs[0]?.slots ?? 0} · ${per} student place${per > 1 ? 's' : ''} per trainer · a trainer teaches a skill only up to the trainer's own BASE level; ${P.training.xpPerWp} XP a week per WP of the trainer's output (working the skill gives ${P.roster.skillXpWork})`];
   if (picked) {
     const have = Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k as never)}`).join(', ');
-    out.push(`Pick a lesson for ${picked.name} (holds ${have}); each option below is a trainer, a skill they know better than ${picked.name}, and a target from the next level up to the trainer's level (the trainer's level first; the target can be changed later with the Set target choices).`);
+    out.push(`Pick a lesson for ${picked.name} (Lv ${picked.level}, holds ${have}); each option below is a trainer, a skill they know better than ${picked.name}, and a target from the next level up to the trainer's level (the trainer's level first; the target can be changed later with the Set target choices).`);
+    if (canLevelLesson(picked)) out.push(`Or a Level lesson (Level: Lv ${picked.level} → N this week): ${levelRule}.`);
     const cur = lessonFor(s, picked.id);
     if (cur) out.push(`  now: ${lessonLine(s, cur)}`);
     return out;
@@ -261,7 +262,7 @@ const TRAINING_SCREEN: Render = s => {
   }
   const stale = lessonsOf(s).filter(l => !trainers.some(t => t.id === l.trainer));
   for (const l of stale) out.push(`  Unattached: ${lessonLine(s, l)}`);
-  const free = studentsOf(s).filter(m => !lessonFor(s, m.id) && trainers.some(t => placesLeft(s, t.id) > 0 && teachable(m, t).length));
+  const free = studentsOf(s).filter(m => !lessonFor(s, m.id) && trainers.some(t => placesLeft(s, t.id) > 0 && (canLevelLesson(m) || teachable(m, t).length)));
   if (free.length) out.push(`Could learn now: ${free.map(m => m.name).join(', ')}`);
   // what a Trainer assign costs before it is pressed: the Job it leaves and the projected Prestige (the GUI's trainer picker shows the same)
   const moves = choices(s).filter(c => c.cmd.t === 'assign' && c.cmd.building === 'Training Ground').flatMap(c => {
