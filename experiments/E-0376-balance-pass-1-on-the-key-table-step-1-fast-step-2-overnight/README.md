@@ -127,6 +127,16 @@ The designer caught pass 1's patches (the 0.025 ration "token", the vegetable br
 - **Checks:** typecheck clean; suite 951 passed, 71 skipped (the auto-player timing pins of the old opening); the golden regenerated (no seed stuck in 60 weeks); `--check` clean; `--doc` rewritten.
 - **Open:** the T2 walkthrough (Lv 7-11: items, the [+] spending level, toggles, tier upgrades, manpower 10-18 a level) is not built; the T2-T4 item slices (0.43 / 0.16 / 0.25 WP) are still sized by options per tier, so a T3 item draws less than a T1 one and Morale a merc jumps 2.31 -> 6.19 at Lv 7; the Lv 6 surplus (40%) and Prestige held over in use (207 / 115) at the T1 peak; a quester reaches Lv 2 after one easy quest (two would need Lv 1 quest XP halved); a room relic's 5★ is 12% at Lv 21.
 
+### Round 3 (Opus, 2026-11-19): T2 on paper, every tier's items by merc WP (D-1048)
+
+- **Quest XP** derived from a home worker's week (easy 15): a Lv 1 quester reaches Lv 2 after two quests, home workers in the same two weeks.
+- **Item sizes by tier** X_t = X1 × the middle rows' merc WP: 0.46 / 1.81 / 4.03 / 8.5 WP; past T1 a merc draws its row's home goods. Morale to reach Lv 6 / 7 / 8 / 11 / 16 / 21: 23 / 27 / 39 / 79 / 144 / 263 (no cliff at Lv 7).
+- **The room relic** on the building relic's star table (a 3★ 10%, a 5★ 23% of its merc's work at every level).
+- **Prices:** the progress pays the gold part (T1 33 gold + 1.5 wood). On paper the T1 peak's gold (769) is T2's early gold and the Prestige over T1's holdings is T2's headroom, so the tier-upgrade sink is withdrawn.
+- **The T2 walkthrough:** 18.9 weeks a level, manpower 10 → 18 by 5-7 rungs a level, purchases ~1.5 a week with a backlog of up to 8 early, gold spent as it comes (1,420 left at the T2 peak).
+- **Lv 2's Morale share** is 69%, not over 100%: four mercs drawing 1.38 WP against the row's 2 WP a merc. The designer's two targets (1.5 WP a merc at the start, over 100% at Lv 2) cannot both hold with Lv 2's merc WP at 2.0: a question for the designer.
+- **The confirming text-UI run** (seed 3, 15 weeks): levels 3 / 3 / 4 / 3 at week 15 (the walkthrough: Lv 4 at week 12.7), Morale 14 a merc, Prestige 39 / 26, gold 128, but 4 mercs against the walkthrough's 6: the run's manpower lags the rungs. Not patched; the next round reproduces it on paper.
+
 ## Verdict
 
 ## Next

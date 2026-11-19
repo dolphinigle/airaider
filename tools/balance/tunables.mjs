@@ -56,7 +56,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the designer (D-1046): "start with 0 linen and make it "normal" for when starting out to be missing out of linen needs" and "to smooth
   // out early game, i think i also want to make herbs by default have zero stock": the basic needs the opening holds no good for
   OPENING_OUT: ['Clothing', 'Medicine'],
-  WALK_PRODUCERS: ['Work Yard', 'Farm', "Hunter's Lodge"], // the walkthrough's T1 producers (D-1046: the early basic-needs producers); each buys its T1 -> T2 tier upgrade by the T1 peak
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
@@ -112,7 +111,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // Lv 1 lasts this many weeks (a quest a week), home workers included: the designer, "level 2 should be achieved after two quests not
   // three" and "lv 2 should be from week 2?" (D-1046). T1's other levels share the rest of the tier's weeks.
   LV1_QUESTS: 2,
-  WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, QUEST_XP: { easy: 30, medium: 45, hard: 68, nightmare: 100 }, QUEST_XP_PER_LEVEL: 0.1, SKILL_XP_WORK: 10,
+  WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   OLD_WP_PER_LEVEL: 0.35,                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,

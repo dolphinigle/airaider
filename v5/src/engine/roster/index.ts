@@ -435,7 +435,14 @@ export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): Relic
  * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; no cap (D-1022).
  * Element and Style qualities add nothing here. A half star (1½★) rounds to the nearest tenth.
  */
-export function roomEffect(relic: Relic): WornEffect {
+/** D-1046, D-1048: a room relic's working levels for one Skill quality of `star` on a merc at `level`: its building relic's Effectiveness at that
+ *  star (P.base.relicModByStar) x the merc's base WP, in tenths, so a 3★ room relic is about 10% of its merc's work at every level. */
+export const roomSkillTenths = (star: number, level: number): number => {
+  const t = P.base.relicModByStar, x = Math.max(0, star), i = Math.min(t.length - 2, Math.max(0, Math.floor(x) - 1));
+  const pct = x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
+  return Math.round(10 * pct * (1 + P.base.wpPerLevel * (Math.max(1, level) - 1)));
+};
+export function roomEffect(relic: Relic, level = 1): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
   for (const q of relic.qualities) {
     if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
@@ -445,19 +452,19 @@ export function roomEffect(relic: Relic): WornEffect {
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + Math.round(q.star * k.skillPerStarTenths);
+    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + roomSkillTenths(q.star, level);
   }
   return out;
 }
 const isMagic = (b: string): boolean => b === 'Magic' || b === 'Spirit'; // D-0561 item 12: the Magic umbrella covers Magic and Spirit
 /** D-1022: a room's (cell's) relic's skill and attribute effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
 export function roomEffectText(relic: Relic, m?: Merc): string {
-  const e = roomEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
+  const e = roomEffect(relic, m?.level ?? 1), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
   const umbrella = new Set(q.map(x => x.value));
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(Math.round(x.star * P.slots.skillPerStarTenths))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
+    ...q.map(x => `+${tenths(roomSkillTenths(x.star, m?.level ?? 1))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';

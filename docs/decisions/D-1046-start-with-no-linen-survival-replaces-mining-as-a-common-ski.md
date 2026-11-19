@@ -28,10 +28,10 @@ The designer, verbatim:
 - "the values seems fine... maybe id change gems base value to 4 (so that when mining it just produces less per tile)."
 - "effectiveness has this 0.000052 number thing worries me? that seems too crazy? wdym 3* is 2* but 5* is 43%??? thats insane? and no 1*??? in level 11 relic share 5* its like 1 star relic. 20% is like TWO three star relics, one in the building, one in the merc, each contributing 10%. same with 45%."
 
-1. **Lv 1 lasts two weeks** for the whole company (`LV1_QUESTS` 2): XP to Lv 2 = two weeks of a home worker's XP (30). A quester (30 XP an easy quest) gets there after one quest; two quests would need the quest XP at Lv 1 halved (Claude's `QUEST_XP`, flagged).
+1. **Lv 1 lasts two weeks** for the whole company (`LV1_QUESTS` 2): XP to Lv 2 = two weeks of a home worker's XP (30); a quest's XP is derived from a home worker's week (D-1048), so a quester gets there after two easy quests.
 2. **The opening stock has no linen and no herbs** (`OPENING_OUT`): Clothing is unmet and Medicine undrawn until the company makes them (the walkthrough counts them in the early thresholds, D-1045).
 2a. **Manpower 3 / 4 / 5 / 6 / 7 / 8 at Lv 1-6, 8 / 10 / 12 / 14 / 16 / 18 at Lv 6-11** (`MANPOWER`).
-2b. **The tier upgrades are T1's gold sink:** the T1 → T2 tier step costs the gold a T1 company holds at the peak over the walkthrough's producers' upgrades (410 gold), not the flat T1 price.
+2b. **The tier upgrades as T1's gold sink** were tried and withdrawn on paper (D-1048 point 6): T1's late gold is T2's early gold.
 3. **The common skills are Nature, Athletics and Survival;** Mining is a specific skill (the Inn's leans hire for it). The Work Yard, the Farm and the Hunter's Lodge take any merc.
 4. **Gems' base value is 4 WP** (`RAW_VALUE`).
 5. **The relic anchors** (`RELIC_ANCHORS`): the relics' share at Lv 11 (5%) is one 1★ relic; at Lv 16 (20%) two 3★ relics, one in the building and one in the merc's room, 10% each; at Lv 21 (45%) two relics, 22.5% each (Claude's reading: 5★). A building relic's Effectiveness by star is the smooth curve through them, every star giving something: 5 / 7 / 10 / 15 / 23% (1-5★), replacing 0.000052 × score^5.6. A room relic gives its merc +0.5 working level a star, about 10% at Lv 16 for a 3★.

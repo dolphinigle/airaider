@@ -1,7 +1,7 @@
 // D-0457: attributes and relic bonuses are stored as whole tenths (a 10 is 100); the display divides once, at the edge.
 import { describe, expect, it } from 'vitest';
 import { attrFrom10, attrTenths, attrText, choices, effLevel, newGame, P, skillLevel, step, unitSummary } from '../src/engine';
-import { roomEffect, levelWhy, newMerc, rollAttr } from '../src/engine/roster';
+import { roomEffect, roomSkillTenths, levelWhy, newMerc, rollAttr } from '../src/engine/roster';
 import { float, seedRng, weighted } from '../src/engine/rng';
 import { autoPick } from '../src/cli/policy';
 import { renderScreen } from '../src/cli/screen';
@@ -70,9 +70,9 @@ describe('D-0457: shifts, the relic and the formulas', () => {
     expect(P.roster.injuryAttrTenths).toBe(-40);
   });
   it('an Attribute quality adds 0.5 a star (5 tenths), a Skill quality 0.4 a star (4), with no cap (D-1022)', () => {
-    expect([P.slots.attrPerStarTenths, P.slots.skillPerStarTenths]).toEqual([5, 5]); // D-1046: a room relic's skill 0.5 a star (derived)
+    expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)
     const e = roomEffect(relic('r1', { qualities: [{ group: 'Attribute', value: 'DEX', star: 3 }, { group: 'Skill', value: 'Cooking', star: 3 }] }));
-    expect(e.attrs.DEX).toBe(15); expect(e.skills.Cooking).toBe(3 * P.slots.skillPerStarTenths);
+    expect(e.attrs.DEX).toBe(15); expect(e.skills.Cooking).toBe(roomSkillTenths(3, 1));
     expect(roomEffect(relic('r2', { qualities: [{ group: 'Attribute', value: 'DEX', star: 5 }] })).attrs.DEX).toBe(25);
     expect(roomEffect(relic('r3', { qualities: [{ group: 'Attribute', value: 'DEX', star: 1.5 }] })).attrs.DEX).toBe(8); // a half star rounds to a whole tenth
   });

@@ -29,6 +29,7 @@ if (flag('--trace')) {
   console.log('| Key (params.ts) | Value | Source (balance-numbers.md block: formula) |\n|---|---|---|');
   for (const o of ops) console.log(`| \`${o.path}\` | ${short(o.value).replace(/\|/g, '/')} | ${(o.cite ?? 'NO SOURCE').replace(/\|/g, '/')} |`);
   console.log(`| data/balance.json goods (${Object.keys(D.goods).length}) | value, unit size, each recipe's inputs and work | balance-numbers.md "goods": a gathered unit = 1 WP of work; a made unit = (dearest recipe's inputs + 1 work) x (1 + PRODUCTION_BONUS); a need good's unit halved until a merc-week of its tier's item draws over DRAW_MIN |`);
+  console.log(`| (the walkthrough's plan, no key) | WALK_ORDER ${JSON.stringify(T.WALK_ORDER)}, OPENING_OUT ${JSON.stringify(T.OPENING_OUT)} | the stated player model the T1 walkthrough buys by (a need building a level); the opening holds no linen, no herbs (D-1046) |`);
   console.log(`| data/balance.json itemValueWp | ${short(D.items.tierWp)} | balance-numbers.md "items": ITEM_WP x the merc WP at each tier's middle level |`);
 } else if (flag('--check')) {
   console.log(render(D, 'indicators'));

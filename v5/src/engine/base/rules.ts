@@ -180,7 +180,7 @@ export function syncWorn(s: GameState): void {
   for (const r of relicsInUse(s)) { const u = slotUnit(s, r.slot!); if (u) by.set(u.id, r); }
   for (const m of [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met]) {
     const r = by.get(m.id), before = maxHp(m);
-    if (r) m.worn = roomEffect(r);
+    if (r) m.worn = roomEffect(r, m.level);
     else if (m.worn) delete m.worn;
     // D-0432: HP follows a CON change by the max's change (D-0305: max between quests stays max), never above the max nor below 1
     const d = maxHp(m) - before;

@@ -1814,7 +1814,7 @@ function relicAct(s: GameState): Act | null {
 /** D-1022: what a room's (cell's) relic adds to the unit living there, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4); D-0457: the effect is in tenths. 0 for a building's slot. */
 function roomValue(r: Relic, m: Merc | undefined): number {
   if (!m) return 0;
-  const e = roomEffect(r);
+  const e = roomEffect(r, m.level);
   return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
