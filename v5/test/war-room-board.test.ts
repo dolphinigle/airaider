@@ -36,7 +36,7 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
     expect(diffs(s)).toEqual(['easy', 'easy', 'easy']);
   });
 
-  it('with Medium quests bought the board holds easy, easy, medium; with Hard quests (tier 3, D-1006) easy, medium, hard; the place reads "next week" until then', () => {
+  it('with Medium quests bought the board holds easy, easy, medium; with Hard quests (tier 3) easy, medium, medium, hard; the place reads "next week" until then', () => {
     let s = openMedium(newGame({ seed: 4 }));
     expect(lockedPlaces(s)[0]).toMatchObject({ difficulty: 'medium', next: true });
     s = skip(s);
@@ -44,7 +44,7 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
     s = openHard(s);
     expect(lockedPlaces(s)[0]).toMatchObject({ difficulty: 'hard', next: true });
     s = skip(s);
-    expect(diffs(s)).toEqual(['easy', 'medium', 'hard']);
+    expect(diffs(s)).toEqual(['easy', 'medium', 'medium', 'hard']);
     expect(lockedPlaces(s).map(l => l.difficulty)).toEqual(['nightmare']);
   });
 
@@ -57,11 +57,11 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
 });
 
 describe('D-0804: the standing nightmare', () => {
-  it.skip('is a fourth card, shaped like the hard quest, at the world level unmoved by skipped weeks, paid by the same budget formula (the richest)', () => {
+  it.skip('is a fifth card, shaped like the hard quest, at the world level unmoved by skipped weeks, paid by the same budget formula (the richest)', () => {
     const s = openNightmare(newGame({ seed: 9 }));
     s.quest.skipped = 2; // D-0750 eases the weekly cards, not the nightmare
     const b = makeBoard(s), n = b.find(q => q.difficulty === 'nightmare')!, h = b.find(q => q.difficulty === 'hard')!;
-    expect(b.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'nightmare']);
+    expect(b.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
     const world = worldLevel(s, squadSize(s));
     expect(n.level).toBe(Math.max(1, world + P.quest.levelOffset.nightmare!));
     expect(n.eased).toBeUndefined();

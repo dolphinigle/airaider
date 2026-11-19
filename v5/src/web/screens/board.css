@@ -6,6 +6,13 @@
 /* D-0804: as many columns as cards, and a narrower column for the locked places the War Room's upgrades open */
 .qb-posters.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .qb-posters.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* five cards (the Nightmare quests upgrade): three and two (the board's width caps near 1040px: five in a row would crush the cards) */
+.qb-posters.c5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* four or five cards: the locked places go in a row of their own under the cards, side by side */
+.qb-posters.c4 .qb-locks, .qb-posters.c5 .qb-locks { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+/* a narrow card wraps its consumable line, never pushes past its column */
+.qb-poster .qb-cdrop { flex-wrap: wrap; max-width: 100%; }
+.qb-poster .qb-cdrop .rar { white-space: normal; }
 .qb-posters .qb-poster:not(.wide) { grid-template-columns: minmax(0, 1fr); } /* the card's own column never wider than its grid cell */
 .qb-posters.c2.locks { grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(200px, .62fr); }
 .qb-posters.c3.locks { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(200px, .62fr); }
@@ -126,15 +133,18 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-dskill.weak { color: var(--muted); }
 .qb-dskill > span { color: var(--muted); font-size: var(--t-xs); }
 
+/* ---------------------------------------------------------------- narrower desktop: four cards in two rows of two */
+@media (max-width: 1360px) { .qb-posters.c4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* ---------------------------------------------------------------- phone */
 @media (max-width: 1100px) {
-  .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c5, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
   .qb-top { grid-template-columns: minmax(0, 1fr); }
-  .qb-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qb-tabs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); } /* two a row, one on a phone (up to four tabs with five cards) */
   .qb-qtab { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "gold ring" "title title"; }
 }
 @media (max-width: 700px) {
-  .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: minmax(0, 1fr); }
+  .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c5, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: minmax(0, 1fr); }
   .qb-art { height: min(150px, 40vh); }
   .qb-poster.wide { grid-template-columns: minmax(0, 1fr); }
   .qb-poster.wide .qb-art { grid-column: 1; grid-row: auto; height: 120px; min-height: 0; }

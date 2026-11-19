@@ -30,16 +30,17 @@ export const hardOpen = (s: GameState): boolean => warRoomRuns(s, HARD_NODE);
 /** D-0991: the board holds medium quests while the Medium quests upgrade is bought and running. */
 export const mediumOpen = (s: GameState): boolean => warRoomRuns(s, MEDIUM_NODE);
 /**
- * D-0991 (the artifact section 2): the weekly board's three cards by the War Room's upgrades. Start: three easy. Medium quests:
- * two easy and a medium; at War Room tier 2, one easy and two medium. Hard quests: the last card is the hard one. One easy
- * card stays at every stage (the fallback for a company that fell behind).
+ * D-0991, the War Room's ladder (designer 2026-11-20): the weekly cards by the War Room's tier and upgrades. Start: three easy.
+ * Medium quests (tier 1): two easy and a medium. From War Room tier 2 the board holds four weekly cards: two easy and two medium;
+ * Hard quests (tier 3): easy, medium, medium, hard; Nightmare quests (tier 4): easy, medium, hard, hard (the standing nightmare is the
+ * fifth card, makeBoard). One easy card stays at every stage (the fallback for a company that fell behind).
  */
 export function weeklyDiffs(s: GameState): Difficulty[] {
-  const out: Difficulty[] = ['easy', 'easy', 'easy'], tier = s.base.buildings['War Room']?.tier ?? 0;
-  const medium = mediumOpen(s) ? (tier >= 2 ? 2 : 1) : 0;
-  for (let i = 0; i < medium; i++) out[2 - i] = 'medium';
-  if (hardOpen(s)) out[2] = 'hard';
-  return out;
+  const tier = s.base.buildings['War Room']?.tier ?? 0;
+  const top: Difficulty[] = hardOpen(s) ? (nightmareOpen(s) ? ['medium', 'hard', 'hard'] : ['medium', 'medium', 'hard'])
+    : mediumOpen(s) ? (tier >= 2 ? ['medium', 'medium'] : ['medium']) : [];
+  const n = Math.max(tier >= 2 ? 4 : 3, top.length + 1);
+  return [...Array<Difficulty>(n - top.length).fill('easy'), ...top];
 }
 /** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);

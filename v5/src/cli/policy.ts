@@ -87,7 +87,7 @@ export const HABITS = {
   itemMinGain: 0.03,      // D-0993: an item is packed when it raises the quest's odds this much ...
   itemCostShare: 0.5,     // ... and the odds it adds, times the pay, cover this share of the goods' value it takes (goods often sit idle)
   itemPacks: 2,           // E-0371: the packs' worth of each carried item's goods kept in stock, bought at the Market when short
-  nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (a fourth, richest card)
+  nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (the richest card, and a second hard)
   squad3Want: 84,         // D-0940: the War Room's Squads of three upgrade, once three fighters are fit to go (a third seat on every card: more pay)
   nightmareLastWin: 0.4,  // E-0355 (D-0828: one try): in the nightmare's last week on the board the squad goes at these odds (it is lost unsent anyway); before it, at minWin like any card
   // E-0355 (D-0810, D-0812: both playstyles must work): 'some' plays as before; 'none' never builds the Prison (no pens, no
