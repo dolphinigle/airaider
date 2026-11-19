@@ -66,7 +66,7 @@ export function questText(s: GameState, q: Pick<Quest, 'id' | 'family' | 'diffic
 export const questPlace = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:p`, PLACES);
 
 const FOES: Record<string, { foes: string[]; boss: string[] }> = {
-  Humanoid: { foes: ['Bandit', 'Cutthroat', 'Deserter', 'Raider', 'Slaver'], boss: ['Bandit Chief', 'Warlord', 'Renegade Captain'] },
+  Humanoid: { foes: ['Bandit', 'Cutthroat', 'Deserter', 'Raider', 'Trafficker'], boss: ['Bandit Chief', 'Warlord', 'Renegade Captain'] },
   Beast: { foes: ['Wolf', 'Boar', 'Marsh Lizard', 'Carrion Bird', 'Cave Bear'], boss: ['Alpha Wolf', 'Old Tusker', 'Great Wyrm'] },
   Undead: { foes: ['Skeleton', 'Ghoul', 'Wight', 'Restless Dead', 'Bone Hound'], boss: ['Barrow King', 'Lich', 'Grave Lord'] },
   Construct: { foes: ['Clockwork Guard', 'Stone Sentinel', 'Iron Hound', 'Golem Shard', 'Brass Drone'], boss: ['Iron Colossus', 'Forge Golem', 'Warden Engine'] },

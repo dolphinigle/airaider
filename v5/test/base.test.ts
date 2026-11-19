@@ -94,7 +94,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
     for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard']) expect(JOBS[b]).toEqual([]);
     expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
-    expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Slaver', 'Negotiation', 1, 'merc']); // D-1068: the Inn for captives
+    expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Negotiation', 1, 'merc']); // D-1068: the Inn for captives
     expect(JOBS['Captive Yard']!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
     expect([job('Forge').name, job('Forge').skill, job('Forge').max, job('Forge').kind]).toEqual(['Forger', null, 1, 'worker']); // D-0802: any craft, the ordered Type's skill
   });

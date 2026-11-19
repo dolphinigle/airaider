@@ -5738,7 +5738,7 @@
    "status": "draft",
    "jobs": [
     {
-     "name": "Slaver",
+     "name": "Trafficker",
      "skill": "Negotiation; mercs only",
      "slots": 1,
      "note": ""
@@ -5746,7 +5746,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "The Inn for captives: built, it opens selling captives and the Contracts Office's Captive buyers. A Slaver at work puts one captive Stranger up for sale each week, its quality from the Slaver's output as the Inn's recruits; it costs what it would sell for (no markup). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%)."
+    "text": "The Inn for captives: built, it opens selling captives and the Contracts Office's Captive buyers. A Trafficker at work puts one captive Stranger up for sale each week, its quality from the Trafficker's output as the Inn's recruits; it costs what it would sell for (no markup). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%)."
    },
    "upgrades": [
     {

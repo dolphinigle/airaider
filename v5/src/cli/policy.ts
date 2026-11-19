@@ -164,7 +164,7 @@ export const HABITS = {
   ignoreOptional: false,  // BT-011 (D-0428 item 9): true plays a player who ignores the pens and the forge entirely (the bench's --ignore)
   pensWant: 55,
   captiveMarketWant: 45,  // D-1068: the Captive Market's research once the company keeps thralls (a sensible thrall company buys its captives)
-  slaverSlot: 60,         // D-1068: its Slaver, while the company wants another captive (wantsCaptive)           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
+  slaverSlot: 60,         // D-1068: its Trafficker, while the company wants another captive (wantsCaptive)           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
   pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
   masterSlot: 101.5,      // D-0812 point 3 (D-0816): the first Thrall master place (D-1063: as many as Control needs) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120); E-0357: 90 -> 101.5, above prestigeHoldSlot (the staffing's sole-hand rule still keeps a Prestige building's only possible worker on it)
@@ -1075,7 +1075,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
     return copy ? 10 : 35;
   }
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
-  if (b === CAPTIVE_MARKET) return !copy && wantsCaptive(s) ? HABITS.slaverSlot : 0; // D-1068: a Slaver only while another captive is wanted
+  if (b === CAPTIVE_MARKET) return !copy && wantsCaptive(s) ? HABITS.slaverSlot : 0; // D-1068: a Trafficker only while another captive is wanted
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
   // spare gold and a goal short of goods the small stock does not cover: the Trader turns the gold into the goods (D-0308: the
   // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed

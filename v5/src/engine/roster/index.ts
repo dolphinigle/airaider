@@ -815,11 +815,11 @@ export const innTicket = (s: GameState): Ticket => newTicket(s, 'recruit', innFl
 
 /** D-1068: the Captive Market stands: it opens selling captives and the Contracts Office's Captive buyers. */
 export const captiveMarketOpen = (s: GameState): boolean => !!s.base.buildings[CAPTIVE_MARKET];
-/** D-1068: the Captive Market's quality-star row steps, as the Inn's (its Slaver's output above 1, P.quest.innRowPerOutput a row). */
+/** D-1068: the Captive Market's quality-star row steps, as the Inn's (its Trafficker's output above 1, P.quest.innRowPerOutput a row). */
 export const captiveSteps = (s: GameState): number => (buildingOutput(s, CAPTIVE_MARKET) - 1) / P.quest.innRowPerOutput;
 /**
  * D-1068 (the designer: "its exactly like Inn, but instead of giving it for free ... put the candidate IN THE MARKET TO BUY, but at NO
- * MARKUP"): the week's captive candidate, as the Inn's recruit: a Lv 1 captive Unknown, its quality from the Slaver's output on the
+ * MARKUP"): the week's captive candidate, as the Inn's recruit: a Lv 1 captive Unknown, its quality from the Trafficker's output on the
  * Inn's rows, the Wanted notice's lean (the Kin notice's are newTicket's); offered at its sale value (ticketValue, what it sells for), so a
  * buy and a sale net nothing. Only once the pens stand (a captive needs a pen).
  */

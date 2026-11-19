@@ -22,21 +22,21 @@ _Being set in the balance walkthrough with the designer (2026-11-18); the method
 | 4 | T1 | 5% | 2.63 | 0.58 | 6 | 16.8 | 64% | 16% | 20% | 10.8 | 5% | 0 | 2.6 | 0 | 2 | 3 | 0 | 1 | 1 of 8 = 13% | 1.80 | 10 | Medium | 6.1 | 4.3 | 2.1 | 6.4 | 38% | 2 | 2.5 | 25 | 1.83x (has 2x) | 4.3 | 11 |
 | 5 | T1 | 8% | 3.22 | 0.60 | 7 | 23.8 | 66% | 14% | 20% | 15.8 | 8% | 0 | 3.2 | 0 | 2 | 4 | 0 | 1 | 1 of 8 = 13% | 2.25 | 15 | Medium | 7.4 | 5.2 | 2.6 | 7.8 | 33% | 2 | 2.5 | 25 | 1.92x (has 2x) | 4.3 | 15 |
 | 6 | T1 | 10% | 3.85 | 0.63 | 8 | 32.3 | 56% | 24% | 20% | 18.0 | 10% | 0 | 7.7 | 0 | 2 | 4 | 0 | 2 | 2 of 8 = 25% | 2.25 | 21 | Medium | 8.9 | 6.2 | 3.1 | 9.3 | 29% | 2 | 2.5 | 25 | 2.01x (has 2x) | 4.3 | 19 |
-| 7 | T2 | 18% | 4.72 | 0.87 | 10 | 49.0 | 80% | 20% | 0% | 39.2 | 13% | 0 | 9.8 | 0.4 | 2 | 6 | 0 | 2 | 2 of 8 = 25% | 3.92 | 27 | Medium | 10.8 | 7.6 | 3.8 | 11.4 | 23% | 1.50 | 10.7 | 107 | 2.19x (has 2x) | 21.8 | 24 |
-| 8 | T2 | 26% | 5.67 | 0.95 | 12 | 70.2 | 83% | 17% | 0% | 58.0 | 16% | 0 | 12.2 | 0.9 | 2 | 8 | 0 | 2 | 2 of 8 = 25% | 4.83 | 34 | Medium | 13.0 | 9.1 | 4.5 | 13.6 | 19% | 1.50 | 10.7 | 107 | 2.38x (has 2x) | 21.8 | 45 |
-| 9 | T2 | 34% | 6.70 | 1.03 | 14 | 96.4 | 85% | 15% | 0% | 81.5 | 19% | 0 | 14.9 | 1.5 | 2 | 10 | 0 | 2 | 2 of 8 = 25% | 5.82 | 41 | Medium | 15.3 | 10.7 | 5.4 | 16.1 | 17% | 1.50 | 10.7 | 107 | 2.56x (has 2x) | 21.8 | 67 |
-| 10 | T2 | 42% | 7.81 | 1.11 | 16 | 126.9 | 79% | 21% | 0% | 100.2 | 22% | 6.7 | 26.7 | 3.3 | 2 | 10 | 1 | 3 | 3 of 8 = 38% | 6.26 | 49 | Medium | 17.8 | 12.5 | 6.2 | 18.7 | 15% | 1.50 | 10.7 | 107 | 2.73x (has 2x) | 21.8 | 89 |
-| 11 | T2 | 50% | 9 | 1.19 | 18 | 162.5 | 74% | 26% | 0% | 120.5 | 25% | 15 | 42 | 6 | 2 | 10 | 2 | 4 | 4 of 8 = 50% | 6.69 | 57 | Medium | 20.5 | 14.4 | 7.2 | 21.5 | 13% | 1.50 | 10.7 | 107 | 2.90x (has 2x) | 21.8 | 111 |
-| 12 | T3 | 64% | 10.66 | 1.66 | 19 | 213.3 | 76% | 24% | 0% | 161.8 | 30% | 16.9 | 51.5 | 8.8 | 3 | 10 | 2 | 4 | 4 of 8 = 50% | 8.52 | 65 | Hard | 71.4 | 45.7 | 22.9 | 68.6 | 32% | 1 | 89.7 | 897 | 2.41x (has 2.25x) | 31.5 | 133 |
-| 13 | T3 | 78% | 12.46 | 1.80 | 20 | 260.3 | 76% | 24% | 0% | 198.4 | 35% | 18.9 | 61.9 | 12.0 | 3 | 11 | 2 | 4 | 4 of 8 = 50% | 9.92 | 75 | Hard | 82.1 | 52.5 | 26.3 | 78.8 | 30% | 1 | 89.7 | 897 | 2.46x (has 2.25x) | 31.5 | 164 |
-| 14 | T3 | 92% | 14.40 | 1.94 | 22 | 324.2 | 77% | 23% | 0% | 251.0 | 40% | 31.5 | 73.2 | 15.6 | 3 | 12 | 3 | 4 | 4 of 8 = 50% | 11.41 | 85 | Hard | 93.5 | 59.8 | 29.9 | 89.7 | 28% | 1 | 89.7 | 897 | 2.56x (has 2.25x) | 31.5 | 196 |
-| 15 | T3 | 106% | 16.48 | 2.08 | 24 | 397.3 | 73% | 27% | 0% | 290.5 | 45% | 46.4 | 106.8 | 24.4 | 3 | 12 | 4 | 5 | 5 of 8 = 63% | 12.10 | 96 | Hard | 105.5 | 67.5 | 33.8 | 101.3 | 25% | 1 | 89.7 | 897 | 2.65x (has 2.25x) | 31.5 | 227 |
-| 16 | T3 | 120% | 18.70 | 2.22 | 26 | 484.1 | 69% | 31% | 0% | 336.2 | 50% | 63.8 | 147.9 | 35.7 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | 12.93 | 107 | Hard | 124.3 | 79.5 | 39.8 | 119.3 | 25% | 1 | 89.7 | 897 | 2.72x (has 2.25x) | 31.5 | 259 |
-| 17 | T4 | 146% | 22.14 | 3.44 | 27 | 590.0 | 70% | 30% | 0% | 412.3 | 63% | 73.3 | 177.7 | 44.8 | 3 | 13 | 5 | 6 | 6 of 8 = 75% | 15.27 | 118 | Nightmare | 285.0 | 158.3 | 79.2 | 237.5 | 40% | 0.50 | 614.7 | 6147 | 2.58x (has 2.5x) | 70.6 | 291 |
-| 18 | T4 | 172% | 25.84 | 3.70 | 28 | 711.1 | 71% | 29% | 0% | 501.3 | 76% | 83.6 | 209.8 | 54.7 | 3 | 14 | 5 | 6 | 6 of 8 = 75% | 17.90 | 137 | Nightmare | 325.8 | 181.0 | 90.5 | 271.5 | 38% | 0.50 | 614.7 | 6147 | 2.63x (has 2.5x) | 70.6 | 361 |
-| 19 | T4 | 198% | 29.80 | 3.96 | 29 | 846.6 | 66% | 34% | 0% | 561.7 | 89% | 94.5 | 284.9 | 76.3 | 3 | 14 | 5 | 7 | 7 of 8 = 88% | 19.37 | 156 | Nightmare | 368.8 | 204.9 | 102.4 | 307.3 | 36% | 0.50 | 614.7 | 6147 | 2.68x (has 2.5x) | 70.6 | 432 |
-| 20 | T4 | 224% | 34.02 | 4.22 | 31 | 1018.6 | 63% | 37% | 0% | 644.0 | 102% | 127.3 | 374.6 | 102.5 | 3 | 14 | 6 | 8 | 8 of 8 = 100% | 20.77 | 175 | Nightmare | 413.9 | 229.9 | 115.0 | 344.9 | 34% | 0.50 | 614.7 | 6147 | 2.74x (has 2.5x) | 141.2 | 502 |
-| 21 | T4 | 250% | 38.50 | 4.48 | 33 | 1194.0 | 60% | 40% | 0% | 713.8 | 115% | 165.5 | 480.1 | 133.7 | 3 | 14 | 7 | 9 | all 8 + 1 second Gladiator place | 21.63 | 194 | Nightmare | 413.9 | 229.9 | 115.0 | 344.9 | 29% | 0.50 | 614.7 | 6147 | 2.87x (has 2.5x) | 0 | 644 |
+| 7 | T2 | 18% | 4.72 | 0.87 | 10 | 49.0 | 80% | 20% | 0% | 39.2 | 13% | 0 | 9.8 | 0.4 | 2 | 6 | 0 | 2 | 2 of 8 = 25% | 3.92 | 27 | Medium | 10.8 | 7.6 | 3.8 | 11.4 | 23% | 1.50 | 10.7 | 107 | 2.19x (has 2x) | 22.4 | 24 |
+| 8 | T2 | 26% | 5.67 | 0.95 | 12 | 70.2 | 83% | 17% | 0% | 58.0 | 16% | 0 | 12.2 | 0.9 | 2 | 8 | 0 | 2 | 2 of 8 = 25% | 4.83 | 34 | Medium | 13.0 | 9.1 | 4.5 | 13.6 | 19% | 1.50 | 10.7 | 107 | 2.38x (has 2x) | 22.4 | 46 |
+| 9 | T2 | 34% | 6.70 | 1.03 | 14 | 96.4 | 85% | 15% | 0% | 81.5 | 19% | 0 | 14.9 | 1.5 | 2 | 10 | 0 | 2 | 2 of 8 = 25% | 5.82 | 41 | Medium | 15.3 | 10.7 | 5.4 | 16.1 | 17% | 1.50 | 10.7 | 107 | 2.56x (has 2x) | 22.4 | 68 |
+| 10 | T2 | 42% | 7.81 | 1.11 | 16 | 126.9 | 79% | 21% | 0% | 100.2 | 22% | 6.7 | 26.7 | 3.3 | 2 | 10 | 1 | 3 | 3 of 8 = 38% | 6.26 | 49 | Medium | 17.8 | 12.5 | 6.2 | 18.7 | 15% | 1.50 | 10.7 | 107 | 2.73x (has 2x) | 22.4 | 91 |
+| 11 | T2 | 50% | 9 | 1.19 | 18 | 162.5 | 74% | 26% | 0% | 120.5 | 25% | 15 | 42 | 6 | 2 | 10 | 2 | 4 | 4 of 8 = 50% | 6.69 | 57 | Medium | 20.5 | 14.4 | 7.2 | 21.5 | 13% | 1.50 | 10.7 | 107 | 2.90x (has 2x) | 22.4 | 113 |
+| 12 | T3 | 64% | 10.66 | 1.66 | 19 | 213.3 | 76% | 24% | 0% | 161.8 | 30% | 16.9 | 51.5 | 8.8 | 3 | 10 | 2 | 4 | 4 of 8 = 50% | 8.52 | 65 | Hard | 71.4 | 45.7 | 22.9 | 68.6 | 32% | 1 | 89.7 | 897 | 2.41x (has 2.25x) | 32.4 | 136 |
+| 13 | T3 | 78% | 12.46 | 1.80 | 20 | 260.3 | 76% | 24% | 0% | 198.4 | 35% | 18.9 | 61.9 | 12.0 | 3 | 11 | 2 | 4 | 4 of 8 = 50% | 9.92 | 75 | Hard | 82.1 | 52.5 | 26.3 | 78.8 | 30% | 1 | 89.7 | 897 | 2.46x (has 2.25x) | 32.4 | 168 |
+| 14 | T3 | 92% | 14.40 | 1.94 | 22 | 324.2 | 77% | 23% | 0% | 251.0 | 40% | 31.5 | 73.2 | 15.6 | 3 | 12 | 3 | 4 | 4 of 8 = 50% | 11.41 | 85 | Hard | 93.5 | 59.8 | 29.9 | 89.7 | 28% | 1 | 89.7 | 897 | 2.56x (has 2.25x) | 32.4 | 200 |
+| 15 | T3 | 106% | 16.48 | 2.08 | 24 | 397.3 | 73% | 27% | 0% | 290.5 | 45% | 46.4 | 106.8 | 24.4 | 3 | 12 | 4 | 5 | 5 of 8 = 63% | 12.10 | 96 | Hard | 105.5 | 67.5 | 33.8 | 101.3 | 25% | 1 | 89.7 | 897 | 2.65x (has 2.25x) | 32.4 | 233 |
+| 16 | T3 | 120% | 18.70 | 2.22 | 26 | 484.1 | 69% | 31% | 0% | 336.2 | 50% | 63.8 | 147.9 | 35.7 | 3 | 12 | 5 | 6 | 6 of 8 = 75% | 12.93 | 107 | Hard | 124.3 | 79.5 | 39.8 | 119.3 | 25% | 1 | 89.7 | 897 | 2.72x (has 2.25x) | 32.4 | 265 |
+| 17 | T4 | 146% | 22.14 | 3.44 | 27 | 590.0 | 70% | 30% | 0% | 412.3 | 63% | 73.3 | 177.7 | 44.8 | 3 | 13 | 5 | 6 | 6 of 8 = 75% | 15.27 | 118 | Nightmare | 285.0 | 158.3 | 79.2 | 237.5 | 40% | 0.50 | 614.7 | 6147 | 2.58x (has 2.5x) | 72.6 | 298 |
+| 18 | T4 | 172% | 25.84 | 3.70 | 28 | 711.1 | 71% | 29% | 0% | 501.3 | 76% | 83.6 | 209.8 | 54.7 | 3 | 14 | 5 | 6 | 6 of 8 = 75% | 17.90 | 137 | Nightmare | 325.8 | 181.0 | 90.5 | 271.5 | 38% | 0.50 | 614.7 | 6147 | 2.63x (has 2.5x) | 72.6 | 370 |
+| 19 | T4 | 198% | 29.80 | 3.96 | 29 | 846.6 | 66% | 34% | 0% | 561.7 | 89% | 94.5 | 284.9 | 76.3 | 3 | 14 | 5 | 7 | 7 of 8 = 88% | 19.37 | 156 | Nightmare | 368.8 | 204.9 | 102.4 | 307.3 | 36% | 0.50 | 614.7 | 6147 | 2.68x (has 2.5x) | 72.6 | 443 |
+| 20 | T4 | 224% | 34.02 | 4.22 | 31 | 1018.6 | 63% | 37% | 0% | 644.0 | 102% | 127.3 | 374.6 | 102.5 | 3 | 14 | 6 | 8 | 8 of 8 = 100% | 20.77 | 175 | Nightmare | 413.9 | 229.9 | 115.0 | 344.9 | 34% | 0.50 | 614.7 | 6147 | 2.74x (has 2.5x) | 145.2 | 515 |
+| 21 | T4 | 250% | 38.50 | 4.48 | 33 | 1194.0 | 60% | 40% | 0% | 713.8 | 115% | 165.5 | 480.1 | 133.7 | 3 | 14 | 7 | 9 | all 8 + 1 second Gladiator place | 21.63 | 194 | Nightmare | 413.9 | 229.9 | 115.0 | 344.9 | 29% | 0.50 | 614.7 | 6147 | 2.87x (has 2.5x) | 0 | 661 |
 <!-- balance:key-table:end -->
 
 Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a good baseline. pls save and record." It is the balancer's starting table; its targets stay the balancer's to move):
@@ -279,9 +279,9 @@ Left open, a rule and not a number:
 <!-- balance:thralls:start -->
 | Tier | Opens (week) | Captives a week (one every N weeks) | Captives over the tier | Thralls held by its peak (all broken, an upper bound) | Dread items on to hold its first level | To climb past its peak (of the options) | Masters at the peak (toggles on): Defiance / a master's Control, whole | Their manpower | Thralls' net less the masters' upkeep (WP a week) | The same manpower in mercs | Gain (whole masters) | Gain at the exact masters (the peg) | Of the company's WP (whole) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T2 | 23.6 | 0.041 (24.2) | 4.5 | 4.5 | 6 | 15 of 18 | 0.97 → 1 | 3.3 | 9.4 | 7.2 | 2.2 | 2.5 | 1.3% |
-| T3 | 132.9 | 0.037 (26.7) | 5.9 | 10.4 | 14 | 25 of 30 | 1.98 → 2 | 7.2 | 54.1 | 40.2 | 13.9 | 14.5 | 2.9% |
-| T4 | 290.6 | 0.034 (29.1) | 12.1 | 22.6 | 25 | 37 of 42 (Lv 21, the cap) | 4.07 → 5 | 16.3 | 313.6 | 269.8 | 43.9 | 93.5 | 3.7% |
+| T2 | 23.6 | 0.04 (24.8) | 4.5 | 4.5 | 6 | 15 of 18 | 0.97 → 1 | 3.3 | 9.3 | 7.2 | 2.1 | 2.5 | 1.3% |
+| T3 | 135.8 | 0.036 (27.4) | 5.9 | 10.4 | 14 | 25 of 30 | 1.97 → 2 | 7.2 | 54 | 40.1 | 13.9 | 14.5 | 2.9% |
+| T4 | 297.5 | 0.034 (29.8) | 12.2 | 22.6 | 25 | 37 of 42 (Lv 21, the cap) | 4.08 → 5 | 16.3 | 314.7 | 270.2 | 44.5 | 93.7 | 3.7% |
 <!-- balance:thralls:end -->
 
 ### Time: purchases, weeks, XP, the Prestige a purchase holds
@@ -290,16 +290,16 @@ Left open, a rule and not a number:
 | Tier | Purchases in the tree | Build | Tier | Toggle | Special | Slot | Yield | Room | Relic | of them need items and servings | Holding Prestige | Bought (80%) | Purchases a week | Weeks in the tier | Weeks a level | ΔPrestige over the tier | **Prestige a purchase holds** |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | T1 | 55 | 20 | 0 | 0 | 27 | 2 | 2 | 4 | 0 | 0 | 47 | 44 | 2 | 22 | 4.3 | 77 | 1 (1.35 at Lv 4, its tightest level) |
-| T2 | 181 | 14 | 37 | 24 | 29 | 6 | 18 | 12 | 2 | 39 | 153 | 144.8 | 1.50 | 96.5 | 21.8 | 343 | 2 (2.28 at Lv 8, its tightest level) |
-| T3 | 192 | 4 | 45 | 30 | 36 | 2 | 27 | 9 | 0 | 39 | 169 | 153.6 | 1 | 153.6 | 31.5 | 1059 | 8 (8.31 at Lv 13, its tightest level) |
-| T4 | 175 | 0 | 41 | 27 | 36 | 2 | 21 | 8 | 0 | 40 | 151 | 140 | 0.50 | 280 | 70.6 | 3322.5 | 22 (22.76 at Lv 20, its tightest level) |
+| T2 | 186 | 15 | 38 | 25 | 31 | 6 | 18 | 12 | 2 | 39 | 156 | 148.8 | 1.50 | 99.2 | 22.4 | 343 | 2 (2.23 at Lv 8, its tightest level) |
+| T3 | 197 | 4 | 46 | 31 | 39 | 2 | 27 | 9 | 0 | 39 | 172 | 157.6 | 1 | 157.6 | 32.4 | 1059 | 8 (8.08 at Lv 13, its tightest level) |
+| T4 | 180 | 0 | 42 | 28 | 39 | 2 | 21 | 8 | 0 | 40 | 154 | 144 | 0.50 | 288 | 72.6 | 3322.5 | 22 (22.17 at Lv 20, its tightest level) |
 
-603 purchases in all. Derived, not a target: Lv 20 is reached about week 502, Lv 21 (the grind, x2 Lv 20's weeks) about week 644.
+618 purchases in all. Derived, not a target: Lv 20 is reached about week 515, Lv 21 (the grind, x2 Lv 20's weeks) about week 661.
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Merc XP to next | 30 | 68 | 71 | 75 | 78 | 81 | 426 | 442 | 459 | 475 | 492 | 733 | 757 | 781 | 804 | 828 | 1906 | 1959 | 2012 | 4131 |
-| Skill XP to next | 20 | 43 | 43 | 43 | 43 | 43 | 218 | 218 | 218 | 218 | 218 | 315 | 315 | 315 | 315 | 315 | 706 | 706 | 706 | 1412 |
+| Merc XP to next | 30 | 68 | 71 | 75 | 78 | 81 | 437 | 454 | 471 | 488 | 505 | 752 | 777 | 801 | 825 | 849 | 1961 | 2015 | 2070 | 4248 |
+| Skill XP to next | 20 | 43 | 43 | 43 | 43 | 43 | 224 | 224 | 224 | 224 | 224 | 324 | 324 | 324 | 324 | 324 | 726 | 726 | 726 | 1452 |
 <!-- balance:time:end -->
 
 ### Prestige and the rungs
@@ -310,14 +310,14 @@ Left open, a rule and not a number:
 | Prestige held (shown) | 77 | 420 | 1479 | 4802 |
 | A purchase of the tier holds | 1 | 2 | 8 | 22 |
 
-| Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 214 |
+| Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 220 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 645 |
-| Prestige held it needs | 15 | 16 | 20 | 26 | 32 | 33 | 105 | 121 | 140 | 273 | 458 | 674 | 1231 | 1819 | 4811 |
-| Manpower it adds | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 663 |
+| Prestige held it needs | 15 | 16 | 20 | 26 | 32 | 33 | 105 | 121 | 138 | 262 | 448 | 660 | 1159 | 1787 | 4818 |
+| Manpower it adds | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Manpower limit after it | 4 | 5 | 5 | 6 | 7 | 8 | 10 | 12 | 12 | 16 | 18 | 20 | 24 | 27 | 33 |
 
-215 rungs in all; the manpower limit starts at 3 and ends at 33. A maxed Prestige building holds 534 (the unique bonus's scale).
+221 rungs in all; the manpower limit starts at 3 and ends at 33. A maxed Prestige building holds 534 (the unique bonus's scale).
 <!-- balance:prestige:end -->
 
 ### Effectiveness sources
@@ -403,35 +403,35 @@ Left open, a rule and not a number:
 | 23 | 6 | Hunter's Lodge 3.85, Work Yard 7.70, Farm 3.85 | 4.12 | 5.32 | 0.86 | 3.30 | 1.83 |
 | 24 | 6 | Tailor (+ the Farm's flax) 3.85, Work Yard 3.85, Hunter's Lodge 3.85, Farm 3.85 | 5.79 | 5.27 | 0.82 | 4.97 | 3.69 |
 
-**The paper walkthrough of T2** (D-1048, D-1049): 21.8 weeks a level (T2's 181 purchases x 0.8 bought by the peak / 1.33 tree purchases a week (1.5 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 1.47 WP a tier-2 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 9) and catch up; the gold left at the peak (397) carries into T3's first buys.
+**The paper walkthrough of T2** (D-1048, D-1049): 22.4 weeks a level (T2's 186 purchases x 0.8 bought by the peak / 1.33 tree purchases a week (1.5 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 1.47 WP a tier-2 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 9) and catch up; the gold left at the peak (401) carries into T3's first buys.
 
 | Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7 | 23.6 | 21.8 | 10 → 12 (7; 10) | 2 / 0 / 2 / 6 | 23.4 (5.5) | 7.8 / 4.8 / 7.4 | 18% = 12% + 5% + 1% + 0% | 4.13 (1.3) | 80% / 20% / 0% | 39.4 → 34 | 249 → 0 | 122 / 77 |
-| 8 | 45.5 | 21.8 | 12 → 14 (7; 12) | 2 / 0 / 2 / 8 | 24.3 (10.2) | 7.8 / 4.8 / 7.4 | 26% = 14% + 10% + 2% + 0% | 4.83 (1.8) | 83% / 17% / 0% | 46.5 → 41 | 0 → 0 | 149 / 118 |
-| 9 | 67.3 | 21.8 | 14 → 16 (7; 14) | 2 / 0 / 2 / 10 | 29.0 (10.1) | 7.8 / 4.8 / 7.4 | 34% = 16% + 15% + 3% + 0% | 5.82 (2.4) | 85% / 15% / 0% | 56.4 → 49 | 0 → 0 | 267 / 167 |
-| 10 | 89.2 | 21.8 | 16 → 18 (8; 16) | 2 / 1 / 3 / 10 | 34.1 (5.0) | 7.8 / 4.8 / 7.4 | 42% = 18% + 20% + 4% + 0% | 5.84 (2.4) | 79% / 21% / 0% | 60.7 → 57 | 0 → 0 | 420 / 225 |
-| 11 | 111.0 | 21.8 | 18 → 19 (7; 18) | 2 / 2 / 4 / 10 | 34.0 (0) | 7.8 / 4.8 / 7.4 | 50% = 20% + 25% + 5% + 0% | 5.86 (2.5) | 74% / 26% / 0% | 65 → 65 | 0 → 397 | 515 / 282 |
+| 7 | 23.6 | 22.4 | 10 → 12 (7; 10) | 2 / 0 / 2 / 6 | 24.0 (5.8) | 7.8 / 5 / 7.6 | 18% = 12% + 5% + 1% + 0% | 4.13 (1.3) | 80% / 20% / 0% | 39.3 → 34 | 249 → 0 | 122 / 78 |
+| 8 | 46.1 | 22.4 | 12 → 14 (7; 12) | 2 / 0 / 2 / 8 | 25.0 (10.6) | 7.8 / 5 / 7.6 | 26% = 14% + 10% + 2% + 0% | 4.83 (1.8) | 83% / 17% / 0% | 46.5 → 41 | 0 → 0 | 149 / 120 |
+| 9 | 68.5 | 22.4 | 14 → 16 (8; 14) | 2 / 0 / 2 / 10 | 29.8 (10.5) | 7.8 / 5 / 7.6 | 34% = 16% + 15% + 3% + 0% | 5.82 (2.4) | 85% / 15% / 0% | 56.4 → 49 | 0 → 0 | 267 / 170 |
+| 10 | 90.9 | 22.4 | 16 → 18 (7; 16) | 2 / 1 / 3 / 10 | 35.0 (5.2) | 7.8 / 5 / 7.6 | 42% = 18% + 20% + 4% + 0% | 5.84 (2.4) | 79% / 21% / 0% | 60.7 → 57 | 0 → 0 | 420 / 229 |
+| 11 | 113.3 | 22.4 | 18 → 19 (8; 18) | 2 / 2 / 4 / 10 | 35.0 (0) | 7.8 / 5 / 7.6 | 50% = 20% + 25% + 5% + 0% | 5.86 (2.5) | 74% / 26% / 0% | 65 → 65 | 0 → 401 | 515 / 287 |
 
-**The paper walkthrough of T3** (D-1048, D-1049): 31.5 weeks a level (T3's 192 purchases x 0.8 bought by the peak / 0.97 tree purchases a week (1 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 3.16 WP a tier-3 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 14) and catch up; the gold left at the peak (2599) carries into T4's first buys.
-
-| Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12 | 132.9 | 31.5 | 19 → 20 (10; 19) | 3 / 2 / 4 / 10 | 24.1 (6.6) | 7.8 / 6 / 9 | 64% = 22% + 34% + 8% + 0% | 7.63 (1.7) | 76% / 24% / 0% | 77.2 → 75 | 397 → 0 | 619 / 452 |
-| 13 | 164.4 | 31.5 | 20 → 22 (11; 20) | 3 / 2 / 4 / 11 | 27.0 (10.3) | 7.8 / 6 / 9 | 78% = 24% + 43% + 11% + 0% | 8.98 (2.1) | 76% / 24% / 0% | 90.7 → 85 | 0 → 0 | 732 / 643 |
-| 14 | 195.9 | 31.5 | 22 → 24 (10; 22) | 3 / 3 / 4 / 12 | 30.8 (10.2) | 7.8 / 6 / 9 | 92% = 26% + 52% + 14% + 0% | 9.98 (2.4) | 77% / 23% / 0% | 105.4 → 96 | 0 → 0 | 1068 / 860 |
-| 15 | 227.5 | 31.5 | 24 → 26 (11; 24) | 3 / 4 / 5 / 12 | 34.8 (6.1) | 7.8 / 6 / 9 | 106% = 28% + 61% + 17% + 0% | 10.17 (2.5) | 73% / 27% / 0% | 112.2 → 107 | 0 → 0 | 1479 / 1105 |
-| 16 | 259.0 | 31.5 | 26 → 27 (10; 26) | 3 / 5 / 6 / 12 | 36.8 (0) | 7.8 / 6 / 9 | 120% = 30% + 70% + 20% + 0% | 10.48 (2.6) | 69% / 31% / 0% | 118.7 → 118 | 0 → 2599 | 1777 / 1364 |
-
-**The paper walkthrough of T4** (D-1048, D-1049): 70.6 weeks a level (T4's 175 purchases x 0.8 bought by the peak / 0.50 tree purchases a week (0.5 less the Unknown drops, D-1058) / 4 levels; Lv 20 twice (the grind), Lv 21 the cap); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 6.55 WP a tier-4 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 19) and catch up; the gold left at the peak (0) is the end game's: T4 gold levels.
+**The paper walkthrough of T3** (D-1048, D-1049): 32.4 weeks a level (T3's 197 purchases x 0.8 bought by the peak / 0.97 tree purchases a week (1 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 3.16 WP a tier-3 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 14) and catch up; the gold left at the peak (2659) carries into T4's first buys.
 
 | Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 17 | 290.6 | 70.6 | 27 → 28 (24; 27) | 3 / 5 / 6 / 13 | 27.8 (7.2) | 8 / 5.4 / 8.2 | 146% = 32% + 83% + 25% + 6% | 12.56 (1.6) | 70% / 30% / 0% | 141.8 → 137 | 2599 → 0 | 2098 / 1891 |
-| 18 | 361.2 | 70.6 | 28 → 29 (23; 28) | 3 / 5 / 6 / 14 | 31.0 (11.2) | 8 / 5.4 / 8.2 | 172% = 34% + 96% + 30% + 12% | 14.92 (1.9) | 71% / 29% / 0% | 167.2 → 156 | 0 → 0 | 2849 / 2480 |
-| 19 | 431.8 | 70.6 | 29 → 31 (24; 29) | 3 / 5 / 7 / 14 | 35.1 (11.1) | 8 / 5.4 / 8.2 | 198% = 36% + 109% + 35% + 18% | 16.11 (2.1) | 66% / 34% / 0% | 181.0 → 175 | 0 → 0 | 3746 / 3147 |
-| 20 | 502.4 | 141.2 | 31 → 33 (47; 31) | 3 / 6 / 8 / 14 | 78.9 (2.2) | 8 / 5.4 / 8.2 | 224% = 38% + 122% + 40% + 24% | 16.67 (2.2) | 63% / 37% / 0% | 194.6 → 194 | 0 → 0 | 4802 / 4644 |
-| 21 | 643.6 | 0 | 33 → 33 (0; 33) | 3 / 7 / 9 / 14 | 0 (2.2) | 8 / 5.4 / 8.2 | 250% = 40% + 135% + 45% + 30% | 16.61 (2.2) | 60% / 40% / 0% | 208 → cap | 0 → 0 | 4802 / 4644 |
+| 12 | 135.8 | 32.4 | 19 → 20 (11; 19) | 3 / 2 / 4 / 10 | 24.8 (6.8) | 7.8 / 6.2 / 9.2 | 64% = 22% + 34% + 8% + 0% | 7.63 (1.7) | 76% / 24% / 0% | 77.2 → 75 | 401 → 0 | 619 / 460 |
+| 13 | 168.1 | 32.4 | 20 → 22 (10; 20) | 3 / 2 / 4 / 11 | 27.7 (10.5) | 7.8 / 6.2 / 9.2 | 78% = 24% + 43% + 11% + 0% | 8.98 (2.1) | 76% / 24% / 0% | 90.7 → 85 | 0 → 0 | 732 / 654 |
+| 14 | 200.5 | 32.4 | 22 → 24 (11; 22) | 3 / 3 / 4 / 12 | 31.6 (10.4) | 7.8 / 6.2 / 9.2 | 92% = 26% + 52% + 14% + 0% | 9.98 (2.4) | 77% / 23% / 0% | 105.4 → 96 | 0 → 0 | 1068 / 875 |
+| 15 | 232.8 | 32.4 | 24 → 26 (11; 24) | 3 / 4 / 5 / 12 | 35.7 (6.2) | 7.8 / 6.2 / 9.2 | 106% = 28% + 61% + 17% + 0% | 10.17 (2.5) | 73% / 27% / 0% | 112.2 → 107 | 0 → 0 | 1479 / 1124 |
+| 16 | 265.2 | 32.4 | 26 → 27 (11; 26) | 3 / 5 / 6 / 12 | 37.7 (0) | 7.8 / 6.2 / 9.2 | 120% = 30% + 70% + 20% + 0% | 10.48 (2.6) | 69% / 31% / 0% | 118.7 → 118 | 0 → 2659 | 1777 / 1388 |
+
+**The paper walkthrough of T4** (D-1048, D-1049): 72.6 weeks a level (T4's 180 purchases x 0.8 bought by the peak / 0.50 tree purchases a week (0.5 less the Unknown drops, D-1058) / 4 levels; Lv 20 twice (the grind), Lv 21 the cap); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 6.55 WP a tier-4 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 19) and catch up; the gold left at the peak (0) is the end game's: T4 gold levels.
+
+| Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 17 | 297.5 | 72.6 | 27 → 28 (24; 27) | 3 / 5 / 6 / 13 | 28.6 (7.4) | 8 / 5.6 / 8.4 | 146% = 32% + 83% + 25% + 6% | 12.56 (1.6) | 70% / 30% / 0% | 141.8 → 137 | 2659 → 0 | 2098 / 1926 |
+| 18 | 370.2 | 72.6 | 28 → 29 (24; 28) | 3 / 5 / 6 / 14 | 31.9 (11.5) | 8 / 5.6 / 8.4 | 172% = 34% + 96% + 30% + 12% | 14.92 (1.9) | 71% / 29% / 0% | 167.2 → 156 | 0 → 0 | 2849 / 2526 |
+| 19 | 442.8 | 72.6 | 29 → 31 (24; 29) | 3 / 5 / 7 / 14 | 36.1 (11.4) | 8 / 5.6 / 8.4 | 198% = 36% + 109% + 35% + 18% | 16.11 (2.1) | 66% / 34% / 0% | 181.0 → 175 | 0 → 0 | 3746 / 3207 |
+| 20 | 515.4 | 145.2 | 31 → 33 (49; 31) | 3 / 6 / 8 / 14 | 81.1 (2.3) | 8 / 5.6 / 8.4 | 224% = 38% + 122% + 40% + 24% | 16.67 (2.2) | 63% / 37% / 0% | 194.6 → 194 | 0 → 0 | 4802 / 4733 |
+| 21 | 660.7 | 0 | 33 → 33 (0; 33) | 3 / 7 / 9 / 14 | 0 (2.3) | 8 / 5.6 / 8.4 | 250% = 40% + 135% + 45% + 30% | 16.61 (2.2) | 60% / 40% / 0% | 208 → cap | 0 → 0 | 4802 / 4733 |
 
 **The old numbers reproduce the stall:** every tier-1 item drew the peak's 1.2 WP from Lv 1 (a ration 0.025 on top) and Lv 2 asked 10 Morale. The game's Lv 1 is 3 mercs with one producer (a quester and a Scribe), so the company drew 3.6 WP of vegetables a week against 1 made: the 15 vegetables lasted 5.8 weeks, a home worker needed 4.9 weeks of XP, and once the stock was out the Mess Hall gave 3.3 Morale against 10: nobody past Lv 1-2 (seeds 3 and 7, weeks 5-6).
 <!-- balance:opening:end -->
@@ -444,7 +444,7 @@ Left open, a rule and not a number:
 | Wage | 0.23 gold a point of base work | 10% of progress at the T2 middle level; the table ignores wages |
 | A tile | 10 + 1 x k gold, k the tiles the building bought (D-1066) | a formality price: one building holding all the producers buys 12 tiles (186 g, 7.4 purchases) / 58 tiles (2233 g, 20.9 purchases) / 100 tiles (5950 g, 6.6 purchases) / 152 tiles (12996 g, 2.1 purchases) by Lv 6 / 11 / 16 / 21 |
 | An Unknown's worth | 32.3 x 1.66^(half stars over 1★) x (1 + 0.15 a level) gold | about one purchase of its tier (least squares): 1★ at Lv 3 42 (25), 1★ at Lv 9 71 (107), 3★ at Lv 14 724 (897), 5★ at Lv 19 6891 (6147) |
-| Training | 15.2 skill XP a point of the Trainer's output; 31.9 merc XP a point of the Pit's | a Trainer's week buys what a purchase buys: a T2 tier step pays back in 21.5 weeks, so a skill level is worth that many weeks of its +1 base WP |
+| Training | 15.6 skill XP a point of the Trainer's output; 32.8 merc XP a point of the Pit's | a Trainer's week buys what a purchase buys: a T2 tier step pays back in 21.5 weeks, so a skill level is worth that many weeks of its +1 base WP |
 | An injury's treatment | 3.4 gold a level | 50% of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay |
 | Fed | 20% of the Food (Drink) item | one basic need of the five; the T1 walkthrough's home cover is 100% (the opening stock), so a company playing the table is never short |
 | The Inn's row | +1 a 1 points of output | the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8" |
@@ -453,7 +453,7 @@ Left open, a rule and not a number:
 | A Blessed relic's Morale | 2.25 | half a tier-1 item's Morale (one old point at T1 size; a bonus, it blocks nobody) |
 | A room relic's Morale | 1.78 a slot-score point | 5% of Lv 16's Morale for its 3★ anchor relic |
 | An unmet basic need | Food -4.5, Drink -4.5, Hygiene -2.25, Clothing -2.25 | a tier-1 item's Morale at the T1 peak (Hygiene and Clothing half); the engine scales it by the merc's tier-1 item (t1Wp) |
-| The world level | 1 + 0.093 a rung, never under the squad's level | the rungs of the whole game spread over the levels |
+| The world level | 1 + 0.09 a rung, never under the squad's level | the rungs of the whole game spread over the levels |
 | Bonus scales | Library 515, Garden 107 | the stat at Lv 12: Prestige held, goods made a week |
 <!-- balance:misc:end -->
 
@@ -644,6 +644,9 @@ Left open, a rule and not a number:
 | Torture Chamber | Rawhide Whips | T2 | hides (T2) | 5 | 1.25 | 2.63 | 4.50 |
 | Torture Chamber | Chains | T3 | iron (T3) | 7.5 | - | 0.83 | 1.43 |
 | Torture Chamber | Binding Rites | T4 | spirit essence (T4) | 10 | - | - | 0.58 |
+| Captive Market | Rope Lines | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Captive Market | Cage Wagons | T3 | cages (T3) | 7.5 | - | 1.60 | 2.74 |
+| Captive Market | Buyers' Feast | T4 | feast (T4) | 10 | - | - | 0.27 |
 | War Room | Climbing gear | T2 | rope (T2) | 10 | 1.19 | 3.75 | 6.43 |
 | War Room | Blade poison | T3 | poison (T3) | 22.5 | - | 3.96 | 6.79 |
 | War Room | Field medicine | T4 | medicines (T4) | 30 | - | - | 0.91 |

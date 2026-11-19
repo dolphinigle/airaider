@@ -235,7 +235,7 @@ function CaptiveSale({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }
               <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
             </span>
           </div>
-        : <p className="note">{w?.sold ? 'Bought: it waits in Unknowns.' : 'Nobody for sale: a Slaver at work brings one captive a week (once the pens stand).'}</p>}
+        : <p className="note">{w?.sold ? 'Bought: it waits in Unknowns.' : 'Nobody for sale: a Trafficker at work brings one captive a week (once the pens stand).'}</p>}
       <p className="note">It costs what it would sell for: no markup.</p>
     </Panel>
   );

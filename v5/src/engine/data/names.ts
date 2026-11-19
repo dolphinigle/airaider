@@ -100,7 +100,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // D-1068: the Inn for captives (Claude's words, for the designer to review in play)
   'Captive Market': {
-    icon: '🏷️', gold: 'Louder Criers', role: 'A Slaver puts one captive up for sale each week. Built, captives can be sold.', build: 'A block, a bell and a ledger.',
+    icon: '🏷️', gold: 'Louder Criers', role: 'A Trafficker puts one captive up for sale each week. Built, captives can be sold.', build: 'A block, a bell and a ledger.',
     steps: [s('Slave Block', 'Buyers on one side, ropes on the other.'), s('Auction Yard', 'A crier, a gallery, a cage for the lots.'), s('Flesh Exchange', 'Caravans of the bound come from three borders.')],
     card: 'Captives for sale', items: { 'Wanted notice': 'Order Book', 'Kin notice': 'Catch List', 'Sharp notice': 'Keen Spotters', 'Exact notice': 'Master Hunters', 'Rope Lines': 'Rope Lines', 'Cage Wagons': 'Cage Wagons', "Buyers' Feast": "Buyers' Feast" },
   },

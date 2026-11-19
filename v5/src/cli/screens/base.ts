@@ -210,7 +210,7 @@ const BUILDING: Render = s => {
   }
   if (b.name === CAPTIVE_MARKET) { // D-1068: the week's candidate, no markup
     const w = s.quest.captiveSale;
-    out.push(w && !w.sold && w.ticket ? `  For sale this week: ${ticketShown(w.ticket)} · Lv ${w.ticket.level} · ${w.price} gold, what it sells for (cmb buys, cmp lets it go)` : w?.sold ? '  For sale this week: bought (it waits in Unknowns)' : '  For sale this week: nobody (a Slaver at work brings one captive a week, once the pens stand)');
+    out.push(w && !w.sold && w.ticket ? `  For sale this week: ${ticketShown(w.ticket)} · Lv ${w.ticket.level} · ${w.price} gold, what it sells for (cmb buys, cmp lets it go)` : w?.sold ? '  For sale this week: bought (it waits in Unknowns)' : '  For sale this week: nobody (a Trafficker at work brings one captive a week, once the pens stand)');
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428, D-1063: the pens are the Prison's

@@ -359,7 +359,7 @@ function deriveOnce(C) {
       // time purchases right?"); counted in their own column. They hold Prestige as the engine's nodeCost has it (items yes,
       // servings and the Arsenal's items no: D-0934, D-0978)
       if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', !!n.item); continue; }
-      const holds = b.name !== C.P.items.building; // the Arsenal's items hold none (D-0978)
+      const holds = b.name !== C.P.items.building && !/^special:(Kin|Sharp|Exact) notice$/.test(n.id); // the Arsenal's items hold none (D-0978); nor the cosmetic Kin notices (D-1068), as the engine's nodeCost
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
       if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;

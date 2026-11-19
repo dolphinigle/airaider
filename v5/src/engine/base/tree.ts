@@ -321,7 +321,7 @@ export const placeShut = (b: { name: string; tier: number; nodes: Record<string,
   hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);
 /** D-0857, D-1063: the Captive Yard (Wellbeing, and the Warden's pair once the Interrogation Room is bought; its pens moved to the Prison). */
 export const YARD_NAME = 'Captive Yard';
-/** D-1068: the Captive Market, the Inn for captives (a Slaver deals one captive for sale a week; it opens selling captives and the Captive buyers). */
+/** D-1068: the Captive Market, the Inn for captives (a Trafficker deals one captive for sale a week; it opens selling captives and the Captive buyers). */
 export const CAPTIVE_MARKET = 'Captive Market';
 /** D-1068 (the designer: "unlockable at T2 for ZERO prestige (its cosmetics)"): the Inn's and the Captive Market's Kin notices: race and
  *  gender leans (T2), then the 95% (T3) and 99% (T4) strengths. No Prestige; goods and gold at their tier's price. */

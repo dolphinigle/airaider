@@ -1,6 +1,6 @@
 // D-1068: the Captive Market, the Inn for captives: built (T2 price, under the Prison) it opens selling captives and the Contracts
-// Office's Captive buyers; a staffed Slaver puts one captive Stranger up for sale each week at what it sells for (no markup), its quality
-// from the Inn's rows at the Slaver's work; its Wanted and Kin notices mirror the Inn's for captives.
+// Office's Captive buyers; a staffed Trafficker puts one captive Stranger up for sale each week at what it sells for (no markup), its quality
+// from the Inn's rows at the Trafficker's work; its Wanted and Kin notices mirror the Inn's for captives.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
 import { CAPTIVE_MARKET, KIN_NODE, buildCost, buildTier, makeBuilding, treeOf, nodeCost } from '../src/engine/base';
@@ -30,12 +30,12 @@ const play = (s: GameState, id: string): GameState => {
 };
 
 describe('D-1068: the Captive Market', () => {
-  it('a Captives building under the Prison, built at the tier-2 price, with one mercs-only Slaver (Negotiation) and the Inn\'s notices', () => {
+  it('a Captives building under the Prison, built at the tier-2 price, with one mercs-only Trafficker (Negotiation) and the Inn\'s notices', () => {
     expect(BUILDINGS[CAPTIVE_MARKET]!.category).toBe('Captives');
     expect(RESEARCH_NODES[CAPTIVE_MARKET]!.parents).toEqual(['Prison']);
     expect(buildTier(CAPTIVE_MARKET)).toBe(2);
     expect(buildCost(CAPTIVE_MARKET).gold).toBe(P.base.cost.build![1]![1]);
-    expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Slaver', skill: 'Negotiation', max: 1, who: 'merc', kind: 'worker' }]);
+    expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Trafficker', skill: 'Negotiation', max: 1, who: 'merc', kind: 'worker' }]);
     const ids = treeOf(CAPTIVE_MARKET).map(n => n.id);
     for (const id of [INN_SEEK_NODE, KIN_NODE, 'special:Sharp notice', 'special:Exact notice']) expect(ids).toContain(id);
     expect(nodeCost(CAPTIVE_MARKET, treeOf(CAPTIVE_MARKET).find(n => n.id === KIN_NODE)!, 0).prestige).toBe(0);
@@ -72,7 +72,7 @@ describe('D-1068: the Captive Market', () => {
     expect(standingBuyers(t, t.week)).toEqual([]);
   });
 
-  it('a staffed Slaver puts one captive up for sale each week at its sale value; nothing unstaffed or without pens', () => {
+  it('a staffed Trafficker puts one captive up for sale each week at its sale value; nothing unstaffed or without pens', () => {
     expect(captiveSale(base(true, 0))).toBeNull();
     const np = base(true, 3);
     delete np.base.buildings.Prison;
@@ -102,7 +102,7 @@ describe('D-1068: the Captive Market', () => {
     expect(r.quest.captiveSale).toBeUndefined();
   });
 
-  it('more Slaver work, better captives (the Inn\'s rows), never more of them', () => {
+  it('more Trafficker work, better captives (the Inn\'s rows), never more of them', () => {
     const mean = (work: number): number => {
       const s = base(true, work, 5);
       let sum = 0;
