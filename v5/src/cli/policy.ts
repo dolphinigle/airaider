@@ -2348,6 +2348,9 @@ export function candidates(s: GameState): Candidate[] {
     // D-0426: Food short of the winter stockpile or eaten faster than made: another hand on its maker (a slot copy, the building), or the Market (food all winter)
     if (pinchSource(s, c)) { c.score += HABITS.wallPush; c.serves = true; }
     if (held && moraleBuy(s, c)) { c.score += HABITS.moraleWallPush; c.serves = true; }
+    // E-0376 round 5 gate: the board's Medium card is the row's weekly quest in T1-T2 (balance-numbers.md key table), so saving for another
+    // goal never holds its upgrade back (seed 3 quested easy for 15 weeks while its gold waited on other goals)
+    if (c.node === MEDIUM_NODE) c.serves = true;
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
     // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
     if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
@@ -2772,7 +2775,10 @@ function marketAct(s: GameState): Act | null {
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
     // E-0371 (the artifact: "gold can still pack a quest"): the goods of the items this board's packs would take, up to two packs' worth
     if (w.good && (s.stock[w.good] ?? 0) < (packNeed.get(w.good) ?? 0) && s.gold - price >= goldReserve(s)) return { at, cmd: c.cmd }; // ahead of the goal's saving: a pack turns a lost card into a won one
-    if (w.good && lacks.has(w.good) && s.gold - price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
+    // E-0376 round 5 gate: a build material the top goal lacks while the stock holds under one price's worth (wood at 0 held every T1 buy
+    // for 7 weeks while gold piled, seed 3) is bought with the gold past the reserve: the goal cannot be bought without it, so its gold waits
+    const out = !!w.good && (s.stock[w.good] ?? 0) * goodValueOf(w.good) < (goal?.wp ?? 0);
+    if (w.good && lacks.has(w.good) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) return { at, cmd: c.cmd };
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
     // this bought ~110 g of goods a week while Tier 4 steps waited on gold); D-0458 (D-0456 item 1): a good only a ration whose
     // shortage costs nothing draws (linen before the Laundry) is not a use (X1: the rule held only while the goal saved gold)
