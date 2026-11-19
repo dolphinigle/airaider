@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
@@ -375,8 +375,6 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
       // D-1016: the place upgrade opens the worker place; the building already serves with nobody in it
       if (n.id === PLACE_NODE) return { effect: e('place', 'building', 1, 'places'), line: `opens the first worker place (it serves with nobody in it; a worker adds on top)` };
-      // the tier-1 step: a tier step's Effectiveness, for good
-      if (n.id === STEP1_NODE) return { effect: e('eff', 'building', rs[0]!.amount, '%'), line: raisesText(rs) };
       // D-1023, D-1024: the supplies node raises how far each switched-on good's bar goes on the building's card
       if (n.id === TOGGLE_LIFT(n.tier)) return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `each switched-on good's bar on the ${name}'s card goes up to step ${n.tier}: ${raisesText(rs)} each, its goods then worth ${toggleCostText(n.tier)}` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };

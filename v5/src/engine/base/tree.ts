@@ -119,7 +119,7 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
  * A building's mini tree (D-0303, D-0307), from its ledger card. Order: parents before children.
  * - housing: tier steps (no effectiveness), the repeatable room/cell, the room-/cell-relic node (D-0300, D-0318);
  * - others: tier steps t2–t4 (each opens its tier's upgrades and adds a tier step's effectiveness), one repeatable slot node per Job,
- *   then each card yield/toggle/special at its tier, the supplies nodes (D-1023) and the tier-1 step (STEP1_NODE). D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
+ *   then each card yield/toggle/special at its tier and the supplies nodes (D-1023; D-1079: no tier-1 step, the T2 step is bought in T1). D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
  *   buyId); the gold-only repeatable branch lives outside the tree (boosts on production buildings, gold levels elsewhere).
  */
 const TREES = new Map<string, NodeDef[]>();
@@ -172,14 +172,11 @@ function buildTree(name: string): NodeDef[] {
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
   for (let t = 3; t <= 4; t++) if (out.some(n => n.kind === 'toggle' && !n.item && n.tier < t)) out.push({ id: TOGGLE_LIFT(t), label: SUPPLIES_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
-  if (hasStep1(name)) out.push({ id: STEP1_NODE, label: 'Fittings', kind: 'special', tier: 1, parent: 'b', max: 1 });
   return out;
 }
 /** The tier-1 step: an upgrade that adds a tier step's Effectiveness (P.base.tierStepMod) without raising the tier. Every building whose
  *  Effectiveness is the building mods' (rules.ts buildingModParts): not housing (none), nor the Warehouse, the Arsenal or the Forge,
  *  which keep their own (P.inventory.tierStep, P.items.tierStep, P.forge.tierStepMod). */
-export const STEP1_NODE = 'special:step1';
-export const hasStep1 = (name: string): boolean => !isHousing(name) && name !== FORGE && name !== P.inventory.building && name !== P.items.building;
 /** D-1023: the node that lets a building's switched-on goods be raised to tier t's step (3 or 4). */
 export const TOGGLE_LIFT = (t: number): string => `special:supplies${t}`;
 /** The supplies node's name in both UIs: Fine / Lavish supplies for tier 3 / 4 (as the Needs' servings). */
@@ -226,8 +223,10 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;
   const held = (tier: number): number => pr.purchase[tier - 1] ?? 0; // one Prestige price a tier (balance-numbers.md "Time")
   // E-0378 (the audit): a node is bought no earlier than its building stands, so it costs (and holds) its own tier's price or its building's
-  // build tier's, the later; the slot and room copies already did (a T2 building's Fittings cost the T1 price)
-  const nt = Math.max(n.tier, buildTier(building));
+  // build tier's, the later; the slot and room copies already did. D-1079 (the designer: "at T6, you should be doing all the T1 stuffs
+  // PLUS UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): a tier step is bought in the tier before
+  // its own (the T2 step is a T1 purchase) and costs that tier's price
+  const nt = Math.max(n.kind === 'tier' ? n.tier - 1 : n.tier, buildTier(building));
   switch (n.kind) {
     case 'tier': return priced(c.tierStep![nt - 1]!, nt, 1, held(nt));
     case 'slot': case 'room': {

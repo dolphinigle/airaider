@@ -3,7 +3,7 @@
 // Contracts Office's toggles (D-1026), and the buildings that have none.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step, workW } from '../src/engine';
-import { STEP1_NODE, SUPPLIES_NAME, TOGGLE_LIFT, applyBaseCommand, buildingWp, goodValue, hasStep1, runHomeWork, squadW, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, treeOf } from '../src/engine/base';
+import { SUPPLIES_NAME, TOGGLE_LIFT, applyBaseCommand, buildingWp, goodValue, runHomeWork, squadW, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, treeOf, nodeCost } from '../src/engine/base';
 import { activeNodes } from '../src/engine/base/rules';
 import { BUILDINGS } from '../src/engine/data';
 import { clone } from '../src/engine/util';
@@ -37,25 +37,20 @@ function rich(seed = 1): GameState {
 const buy = (s: GameState, building: string, ...nodes: string[]): void => { for (const node of nodes) run(s, { t: 'buy', building, node }); };
 const E = (s: GameState, name: string): number => buildingWp(s, name).eff;
 
-describe('tier steps: +10% each, T1 to T4', () => {
-  it('every building whose Effectiveness is its mods has the tier-1 step; housing, the Warehouse, the Arsenal and the Forge do not', () => {
-    for (const name of Object.keys(BUILDINGS)) expect(treeOf(name).some(n => n.id === STEP1_NODE), name).toBe(hasStep1(name));
-    for (const name of ['Dormitory', 'Prison', 'Warehouse', 'Arsenal', 'Forge']) expect(hasStep1(name), name).toBe(false);
-    for (const name of ['Farm', 'Mess Hall', 'War Room', 'Contracts Office', 'Library', 'Torture Chamber']) expect(hasStep1(name), name).toBe(true);
-    const n = treeOf('Farm').find(x => x.id === STEP1_NODE)!;
-    expect(n).toMatchObject({ kind: 'special', tier: 1, parent: 'b', max: 1 });
-    expect(treeOf('Farm').at(-1)!.id).toBe(STEP1_NODE); // last, so the other nodes keep their places (their choice ids)
-  });
-  it('the step is bought at tier 1 and adds a tier step; with the steps to tier 4 a building stands at +40%', () => {
+describe('tier steps: +10% each, T2 to T4, each bought in the tier before (D-1079)', () => {
+  it('no building has a tier-1 step; the T2 step costs the T1 price (a T2 building pays its own tier), and stepping to T4 stands at +30%', () => {
+    for (const name of Object.keys(BUILDINGS)) expect(treeOf(name).some(n => n.id === 'special:step1'), name).toBe(false);
+    const t2 = treeOf('Farm').find(n => n.id === 't2')!, t3 = treeOf('Farm').find(n => n.id === 't3')!;
+    expect(nodeCost('Farm', t2, 0).gold).toBe(Math.round(P.base.cost.tierStep![0]![1]));
+    expect(nodeCost('Farm', t3, 0).gold).toBe(Math.round(P.base.cost.tierStep![1]![1]));
     const s = rich();
     expect(P.base.tierStepMod).toBeCloseTo(0.1);
     expect(E(s, 'Farm')).toBeCloseTo(1);
-    buy(s, 'Farm', STEP1_NODE);
-    expect(s.base.buildings.Farm!.tier).toBe(1);
+    buy(s, 'Farm', 't2');
     expect(E(s, 'Farm')).toBeCloseTo(1.1);
-    buy(s, 'Farm', 't2', 't3', 't4');
-    expect(E(s, 'Farm')).toBeCloseTo(1.4);
-    expect(buildingWp(s, 'Farm').parts.find(p => p.label === 'Tier steps')!.value).toBeCloseTo(0.4);
+    buy(s, 'Farm', 't3', 't4');
+    expect(E(s, 'Farm')).toBeCloseTo(1.3);
+    expect(buildingWp(s, 'Farm').parts.find(p => p.label === 'Tier steps')!.value).toBeCloseTo(0.3);
   });
 });
 
@@ -114,15 +109,15 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
     expect(a.base.flows.water!.drawn).toBeCloseTo(toggleUnits('water', W, 2));
     const off = clone(s); off.base.buildings.Farm!.toggles['toggle:Watering'] = false;
     expect(a.base.output.Farm! - week(off).base.output.Farm!).toBeCloseTo(0.5 * W); // adds 2 × its net × W
-    // more Effectiveness (the tier-1 step, two more steps): the same draw
-    buy(s, 'Farm', STEP1_NODE, 't3', 't4');
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.4 + 0.5);
+    // more Effectiveness (two more steps): the same draw
+    buy(s, 'Farm', 't3', 't4');
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5);
     expect(week(s).base.flows.water!.drawn).toBeCloseTo((0.25 * W) / goodValue('water'));
     // the next step draws 35% of W and shows +70%
     buy(s, 'Farm', TOGGLE_LIFT(3));
     run(s, { t: 'toggleLevel', building: 'Farm', toggle: 'toggle:Watering', level: 3 });
     expect(week(s).base.flows.water!.drawn).toBeCloseTo((0.35 * W) / goodValue('water'));
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.4 + 0.7);
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.7);
   });
   it('the auto-player raises a step the stock covers and lowers it when the stock runs short', () => {
     let s = rich();

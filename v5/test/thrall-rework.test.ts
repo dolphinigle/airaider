@@ -77,7 +77,7 @@ describe('D-1063: the buildings', () => {
 
 describe('D-1063: Control and Defiance', () => {
   it('Defiance reads the earned level (the placeholder key-table row), never the Terror-capped one', () => {
-    for (const [L, d] of [[1, 1], [6, 3.85], [11, 9], [16, 18.7], [21, 38.5]] as const) expect(defianceOf({ level: L })).toBeCloseTo(d);
+    for (const [L, d] of [[1, 1], [6, 3.85], [11, 9], [16, 18.7], [21, 37.4]] as const) expect(defianceOf({ level: L })).toBeCloseTo(d);
     const s = game(), [t] = thralls(s, 1, 11);
     t!.moraleLevel = 2;
     expect(defianceSum(s)).toBeCloseTo(9);

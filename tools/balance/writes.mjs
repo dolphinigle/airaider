@@ -66,9 +66,9 @@ export function writes(D, C) {
     // ---- mercs
     { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
     { path: 'quest.goodsShare', value: D.questGoodsShare, cite: `${doc('quests')}: the 1x part of the expected pay in Morale goods: 1 / (mult x (odds + (1 - odds) x a loss's banked share)), D-1055` },
-    { path: 'roster.questXp', value: D.questXp, cite: `${doc('time')}: a quest's XP = a home worker's week x its multiplier / the easy one's (a quester reaches the next level after LEVEL_QUESTS quests where set: Lv 1 two easy, Lv 2 2.5, D-1046, D-1077)` },
+    { path: 'roster.questXp', value: D.questXp, cite: `${doc('time')}: a quest's XP = a home worker's week x its multiplier / the easy one's (Lv 1-3 last LEVEL_WEEKS 1, 2, 4 weeks, D-1079)` },
     { path: 'roster.questXpPerLevel', value: D.questXpPerLevel, cite: `${doc('time')}: as a home worker's XP (WORK_XP_PER_LEVEL)` },
-    { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week (Lv 1 and Lv 2 by LEVEL_QUESTS, D-1046, D-1077)` },
+    { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week (Lv 1-3 by LEVEL_WEEKS, D-1079)` },
     { path: 'roster.skillXpToNext', value: D.skillXpToNext, cite: `${doc('time')}: weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level` },
     { path: 'roster.wagePerW', value: D.misc.wagePerW, cite: `${doc('misc')}: wages about ${Math.round(T.WAGE_SHARE * 100)}% of progress at the T2 middle level` },
     { path: 'roster.wagePerLevel', value: 0, cite: `${doc('misc')}: the wage follows base work alone` },

@@ -49,7 +49,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
       s.base.buildings.Forge = forgeBuilding(9);
       s.base.buildings[YARD] = makeBuilding(YARD, 10);
       s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
-      const r = boardTickets(s, 40);
+      const r = boardTickets(s, 120);
       materials += r.tickets.filter(t => t.kind === 'material').length;
       captives += r.tickets.filter(t => t.kind === 'captive').length;
       all += r.tickets.length; slots += r.slots; gold += r.gold;

@@ -7,7 +7,7 @@ import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicT
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, roomEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
-import { BEDS_NODE, PLACE_NODE, STEP1_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -79,7 +79,7 @@ export function tierWeight(act: Record<string, number>, ne: Record<string, numbe
   return w;
 }
 /** The Effectiveness steps a building runs: its tier-1 step (STEP1_NODE, once bought) and the steps to tier 2-4, each at its node's efficiency (4 at tier 4 with all lit). */
-export const effSteps = (act: Record<string, number>, ne: Record<string, number>): number => tierWeight(act, ne) - 1 + (act[STEP1_NODE] ? ne[STEP1_NODE] ?? 1 : 0);
+export const effSteps = (act: Record<string, number>, ne: Record<string, number>): number => tierWeight(act, ne) - 1;
 
 /** Entries that would lose efficiency if held became `held` (the warning before a relic move or End week, D-0292, D-0308). */
 export function dimsAt(s: GameState, held: number): { label: string; eff: number }[] {
@@ -239,7 +239,7 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
   const ups = treeOf(b.name).filter(n => isForgeUpgrade(b.name, n) && act[n.id]);
   return [
     { label: 'Gold levels', value: P.base.goldBranch.pct * levelEffs(s, b), source: `${b.goldLevels ?? 0} gold level${b.goldLevels === 1 ? '' : 's'}` },
-    { label: 'Tier steps', value: (b.name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * effSteps(act, ne), source: `tier ${activeTier(act)}${act[STEP1_NODE] ? ' and its Fittings' : ''}` },
+    { label: 'Tier steps', value: (b.name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * effSteps(act, ne), source: `tier ${activeTier(act)}` },
     ...(ups.length ? [{ label: 'Upgrades', value: ups.reduce((a, n) => a + P.forge.upgradeMod * (ne[n.id] ?? 1), 0), source: ups.map(n => n.label).join(', ') }] : []),
     { label: 'Switched-on goods', value: togglesRun, source: 'goods consumed for more output' },
     { label: 'Relic', value: rel, source: relic ? relic.name : 'no relic' },

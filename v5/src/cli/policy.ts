@@ -36,7 +36,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { STEP1_NODE, TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
+import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -2314,7 +2314,6 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
-      if (n.id === STEP1_NODE) return staffed ? HABITS.step1Want : 0; // the tier-1 step: +10% of a building somebody works
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity)) ? HABITS.liftWant : 25; } // D-0929
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
@@ -2338,6 +2337,8 @@ export function candidates(s: GameState): Candidate[] {
   // a player weighs a goal by its worth and by how long it takes to reach (E-0039 r3: a top goal 20–30 weeks off while
   // nearer buys waited behind it is not how a player who wants progress chooses)
   const raw = rawCandidates(s), far = new Map<Candidate, number>();
+  // D-1079: a leave maker's or the Mess Hall's build is short of gold only below a week's wages (keepsGold's rule), not the reserve
+  for (const c of raw) if (c.short.includes('gold') && (c.kind === 'build' || c.kind === 'research' || !!c.ration) && (leaveMaker(s, c) || c.building === 'Mess Hall') && s.gold - c.gold >= weeklyWages(s)) c.short = c.short.filter(x => x !== 'gold');
   for (const c of raw) { far.set(c, HABITS.reachCost * Math.min(HABITS.reachCap, reachWeeks(s, c))); c.score -= far.get(c)!; }
   raw.sort((a, b) => b.score - a.score || a.gold - b.gold);
   const top0 = raw.find(c => c.score + far.get(c)! >= HABITS.minScore), wall = top0?.short ?? [];
@@ -2601,7 +2602,11 @@ export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] 
  * D-0471: every buy but a leave maker and the pinch's source also keeps the pinch's next source's gold (pinchGold).
  */
 function keepGold(s: GameState, c: Candidate): number {
-  if (c.kind === 'build' && c.building === 'Contracts Office') return 0; // E-0376 round 5: the income building comes before the leave makers' and the pinch's keep
+  // D-1079 (the paper's opening: the Library, then the Mess Hall at Lv 1; the starting stock covers the food until its makers): the Mess
+  // Hall's build spends freely, as a leave maker does; without it no merc's Morale supports Lv 2 (seed 3 at 50 starting gold built the
+  // Contracts Office and the water yield first, never leveled and lost its mercs by week 12)
+  if ((c.kind === 'build' || c.kind === 'research') && c.building === 'Mess Hall') return 0;
+  if (c.kind === 'build' && c.building === 'Contracts Office' && s.base.buildings['Mess Hall']) return 0; // E-0376 round 5: the income building comes before the leave makers' and the pinch's keep (once the Mess Hall stands)
   const fb = foodBaseGoal(s), foodBuild = (c.kind === 'build' || c.kind === 'research') && foodBaseDue(s).has(c.building);
   if (leaveMaker(s, c)) return 0;
   const next = leaveSource(s, c) ? 0 : pinchGold(s); // W1 review 3 (D-0471): the pinched ration's next source's gold
@@ -2612,7 +2617,10 @@ function keepGold(s: GameState, c: Candidate): number {
 const leaveMaker = (s: GameState, c: { kind: string; building: string; node?: string; ration?: string }): boolean =>
   (!!c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || ((c.kind === 'build' || c.kind === 'research') && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building));
 /** Does spending `gold` on this purchase leave the gold reserve and its keepGold? One rule for buyAct and rationAct's makerNow. */
-const keepsGold = (s: GameState, c: Candidate, gold: number): boolean => s.gold - gold >= goldReserve(s) + keepGold(s, c);
+// D-1079: what keeps a merc from leaving (a leave maker) and the Mess Hall keep only a week's wages, not the reserve's weeks and the winter
+// fund: at the paper's starting gold (50) the reserve held back the Farm until every merc had left over Food (seed 2, weeks 6-10)
+const keepsGold = (s: GameState, c: Candidate, gold: number): boolean =>
+  s.gold - gold >= ((leaveMaker(s, c) || c.building === 'Mess Hall') && (c.kind === 'build' || c.kind === 'research' || !!c.ration) ? weeklyWages(s) : goldReserve(s) + keepGold(s, c));
 /**
  * D-0426: the source a Food or Drink pinch (foodPinch) puts first: a slot copy of a pinched good's maker, or the Market (it sells
  * food all winter). One rule for the pinch's push in candidates() and the keep below.
@@ -2677,6 +2685,9 @@ function buyAct(s: GameState): Act | null {
   for (const c of cs) {
     if (c.short.length) continue;
     if ((c.gold > 0 && !keepsGold(s, c, c.gold)) || !keepsGoods(s, c)) continue;
+    // D-1079: a research holds Prestige until its building stands: a player researches what it can build now (its build's gold kept), not
+    // every root at once (seed 3 researched nine in week 2, its Prestige full, and the water yield waited to week 10)
+    if (c.kind === 'research' && category(c.building) !== 'Prestige' && !keepsGold(s, c, buildCost(c.building).gold)) continue;
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     const act = candidateAct(c);

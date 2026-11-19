@@ -364,7 +364,8 @@ function deriveOnce(C) {
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
       if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;
-      for (let k = 0; k < copies; k++) add(b.name, n.label, Math.max(n.copyTiers ? n.copyTiers[Math.min(k, n.copyTiers.length - 1)] : n.tier, n.kind === 'slot' ? b.buildTier : 0), n.kind, holds);
+      // D-1079: a tier step is bought in the tier before its own (the T2 step by Lv 6), as the engine's nodeCost prices it
+      for (let k = 0; k < copies; k++) add(b.name, n.label, Math.max(n.copyTiers ? n.copyTiers[Math.min(k, n.copyTiers.length - 1)] : n.kind === 'tier' ? n.tier - 1 : n.tier, n.kind === 'slot' ? b.buildTier : 0), n.kind, holds);
     }
   }
   // the worker places bought (D-1069; the designer's guide, balance.md section 3: "Producers are what the goods need, never what is left
@@ -393,10 +394,10 @@ function deriveOnce(C) {
   // levels up to SOFT_CAP; the step from SOFT_CAP to the last level takes GRIND times the soft cap's weeks; the last level has no end.
   const tierLevels = t => LEVELS.filter(L => tierOf(L) === t && L <= T.SOFT_CAP);
   D.pace = LEVELS.map(L => { const t = tierOf(L); return L > T.SOFT_CAP ? 0 : (D.count[t - 1].all * T.BOUGHT) / tierLevels(t).length / D.treePer[t - 1]; }); // D-1058: the tree's purchases at the tree rate
-  // D-1046 (the designer: "level 2 should be achieved after two quests not three", then "lv 2 should be from week 2?"): Lv 1 lasts
-  // LV1_QUESTS weeks for the whole company, home workers included (a quest a week); the tier's other levels share the rest of its weeks
-  // D-1077: a set level's weeks = its quests x the weekly quest's XP multiplier over the easy one's (a home worker's week is the easy quest's XP)
-  { const t1 = tierLevels(1), set = Object.fromEntries(Object.entries(T.LEVEL_QUESTS).map(([L, q]) => [L, q * (T.QUEST[weeklyQuest(+L).d].mult / T.QUEST.easy.mult)]));
+  // D-1079 (the designer: "1->2: one week. 2->3 two weeks. 3->4: four weeks"; was D-1046's two quests for Lv 1, D-1077's 2.5 for Lv 2):
+  // a set level lasts LEVEL_WEEKS for the whole company, home workers included; the tier's other levels share the rest of its weeks
+  // D-1079: a set level's weeks are the designer's (LEVEL_WEEKS)
+  { const t1 = tierLevels(1), set = T.LEVEL_WEEKS;
     const free = t1.filter(L => set[L] == null), rest = (t1.length * D.pace[0] - sum(Object.values(set))) / free.length;
     t1.forEach(L => { D.pace[L - 1] = set[L] ?? rest; }); }
   D.weeks = D.pace.map((w, i) => (i + 1 === T.SOFT_CAP ? w * T.GRIND : w));
@@ -458,9 +459,9 @@ function deriveOnce(C) {
   // and Morale holds it to the same levels). moved, write phase: it was the company's average with the weekly quest's XP in it, so at
   // Lv 1 (a squad of 1 in 3, medium quests still locked) the workers took 8 weeks over a level the table gives 5
   const xpWeek = L => T.WORK_XP * (1 + T.WORK_XP_PER_LEVEL * (L - 1));
-  D.xpToNext = [0, ...LEVELS.slice(0, -1).map(L => Math.round(D.weeks[L - 1] * xpWeek(L)))]; // Lv 1: LV1_QUESTS weeks of a home worker's XP (D-1046)
-  // a quest's XP = a home worker's week at the quest's level x its multiplier over the easy one's (D-1048): Lv 1 lasts LV1_QUESTS weeks for
-  // everyone, so a Lv 1 quester reaches Lv 2 after LV1_QUESTS easy quests (the designer: "level 2 should be achieved after two quests")
+  D.xpToNext = [0, ...LEVELS.slice(0, -1).map(L => Math.round(D.weeks[L - 1] * xpWeek(L)))]; // Lv 1-3: LEVEL_WEEKS of a home worker's XP (D-1079)
+  // a quest's XP = a home worker's week at the quest's level x its multiplier over the easy one's (D-1048): a Lv 1 quester reaches Lv 2
+  // after LEVEL_WEEKS[1] easy quests (D-1079: one)
   D.questXp = Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, r1((T.WORK_XP * q.mult) / T.QUEST.easy.mult)]));
   D.questXpPerLevel = T.WORK_XP_PER_LEVEL;
   // D-1049: a quest pays its 1x part (the squad's WP and its pack: 'spent') in goods, the surplus in gold: of the expected pay (odds x

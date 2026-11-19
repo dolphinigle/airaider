@@ -6,9 +6,12 @@ export const T = {
   // ---- the production table (designer's walkthrough, 2026-11-18)
   // the designer (D-1051): "a core issue i think is that the 1.0 multiplier on level is making issues everywhere. eg it made the T1-T6 morale table skews too much, etc., Id suggest redoing balancing by trying this: base WP is 1, each additional level adds 0.5?"
   INCREMENT: 0.5,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
-  EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250)
+  EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.4 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1079: Lv 21 240 until a T5 step, the tier steps stop at 30%: flagged)
   // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
-  STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.4 },        // tier steps, +10% each T1-T4
+  // D-1079 (the designer: "didnt i tell u the 10% boost should be from upgrading???", "at T6, you should be doing all the T1 stuffs PLUS
+  // UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): the step to T2 is bought in T1, to T3 in T2, to T4
+  // in T3 (no tier-1 step: the Fittings upgrade is gone)
+  STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.3 },        // tier steps, +10% each, T2-T4
   TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET (one at 25, two at 35, three at 45; D-1023, D-1024)
   RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.2, 21: 0.45 },       // relics, building + room
   GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.3 },                     // gold levels, T4 only, three at +10%
@@ -128,12 +131,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   HEAL_WEEKS: 0.5,                                           // an injury's treatment costs this share of a merc's week (it is inside the quest's pay)
   WAGE_SHARE: 0.1,                                           // wages take about this share of progress at the T2 middle level
   // ---- XP (the engine's weekly XP numbers stay; XP to next is derived from the weeks a level)
-  // A level's quests (a quest a week): the quester's quests to the next level; the level's weeks = its quests x the weekly quest's XP over
-  // a home worker's week. Lv 1: the designer, "level 2 should be achieved after two quests not three" and "lv 2 should be from week 2?"
-  // (D-1046). Lv 2: the designer, "level 2 -> 3 is too slow, i had several weeks without anything to buy. probably make it faster. 1 -> 2
-  // is one or two quests right? 2 -> should be two or three quests." (D-1077; 2.5, the middle, Claude's reading). T1's other levels share
-  // the rest of the tier's weeks.
-  LEVEL_QUESTS: { 1: 2, 2: 2.5 },
+  // A set level's weeks (designer): D-1079, "you need to make leveling to level 3 a lot faster. I suggest: 1->2: one week. 2->3 two weeks.
+  // 3->4: four weeks." (supersedes D-1046's two quests for Lv 1 and D-1077's 2.5 quests for Lv 2). T1's other levels share the rest of
+  // the tier's weeks.
+  LEVEL_WEEKS: { 1: 1, 2: 2, 3: 4 },
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,

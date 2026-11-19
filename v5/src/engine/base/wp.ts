@@ -10,7 +10,7 @@ import { needName, type SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
 import { activeNodes, activeSlots, activeTier, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
-import { FORGE, NEED_OF, STEP1_NODE, TOGGLE_LIFT, goodValue, isDread, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, itemPoints, needItems, treeOf, type NodeDef } from './tree';
+import { FORGE, NEED_OF, TOGGLE_LIFT, goodValue, isDread, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, itemPoints, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
 
@@ -198,7 +198,6 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
     if (isHousing(name)) return [];
     return [effRaise(of, Math.round((name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * 100))];
   }
-  if (n.id === STEP1_NODE) return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
   // D-1023: a supplies upgrade lets each switched-on good rise a step: what one step adds to what it shows
   if (n.id === TOGGLE_LIFT(n.tier)) return [effRaise(of, Math.round((toggleShown(n.tier) - toggleShown(n.tier - 1)) * 100))];
   if (isForgeUpgrade(name, n)) return [effRaise(of, Math.round(P.forge.upgradeMod * 100))]; // D-0803: the Forge's named upgrades
