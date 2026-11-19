@@ -83,7 +83,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 | Section | Tree |
 |---|---|
 | Morale | Dormitory ✓ → Mess Hall, Tavern, Bathhouse, Laundry, Infirmary, Common Room (the six needs, in any order) |
-| Captives | Captive Quarters (thrall cells) → Captives' Yard (the pens), Torture Chamber (in parallel), Training Pit (D-0428) |
+| Captives | Prison (thrall cells, the pens) → Torture Chamber (Control) → Captive Yard (Wellbeing, the Warden); Thrall Mess, Discipline Yard, Training Pit under the Prison (D-0428, D-1063) |
 | Production | Farm ✓ → Tailor, Kitchen (→ Shrine), Pasture, Alchemy Lab (D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory) |
 | Production | Work Yard ✓ → Hunter's Lodge, Smithy (→ Laboratory), Workshop, Mine |
 | Prestige | Library (unlocked, built first) → Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum |
@@ -101,7 +101,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 - **The Research layout (D-0462, from the E-0122 mock, approved by Claude on the designer's delegation, D-0454; built in stage U2):** one screen, no tabs, no zoom. A sticky toolbar (Prestige held · in use · free, gold, next week's projection, Open all / Close all / Hide bought); a collapsible outline: the relic-slot node, then the ledger's six groups (the "Prestige" group labelled "Prestige buildings"), each with "built · can buy" chips; in a group every building in research order, a same-group child indented under its parent; locked, short and disabled reasons inline; last a "Prestige in use" row with Disable/Enable. An open building shows, in order: its tree by tier (tier columns "Opened by Build" to "Opened by Tier 4" when the outline is wide, nested tiers when narrow; tiers a step away fold into "Opened by Tier N: k more node(s)"), then "Unlocks" with its child buildings. Text UI: `show research`, `show research <building>`, with the same buy ids. (Research-screen.md's layout, D-0491, replaced this outline; the gold levels sit in each building's gold row there, D-1018.)
 - **Build is the root** (goods and gold, no Prestige). **Every other node costs Prestige plus goods and gold:** tiers, yields, toggles, job slots, effectiveness (D-0307); an unlimited Job's slot and a production building's gold levels cost no Prestige (D-0455, D-0453, D-1018, built); any other building's gold level holds Prestige too (D-1018). Card contents and material costs: [base.md](base.md).
 - **Tier nodes chain** tier 2 → tier 3 → tier 4; each opens that tier's nodes (D-0303, D-0307).
-- **Repeatable nodes:** a Job-slot node is bought again and again up to its max, and shows its count (D-0307); a Dormitory room or a Captive Quarters cell has no max: past the top tier's cap each costs `P.base.extraRoomGrowth` (2) times more, compounding (D-0809 point 3).
+- **Repeatable nodes:** a Job-slot node is bought again and again up to its max, and shows its count (D-0307); a Dormitory room or a Prison cell has no max: past the top tier's cap each costs `P.base.extraRoomGrowth` (2) times more, compounding (D-0809 point 3).
 - **A node shows the cost of the next copy only,** never a running total (D-0307).
 - **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). An unlimited Job's slot costs no Prestige, only goods and gold, holds no entry and never dims (D-0455, built). The numbers: [balance.md](balance.md) "Prestige cost".
 
@@ -159,8 +159,8 @@ The section below describes the first Research mock (D-0307), whose tree data th
 - **Disabled parent research:** child research already bought stays on; a dark parent only darkens its own building (Claude's reading of D-0307).
 - **Library bonus stat:** "Prestige spent" is Prestige in use (Claude's reading of D-0300).
 - **Tier and relic nodes:** a tier node is that tier's effectiveness upgrade (the mock's separate Effectiveness node merges into it), and the relic-slot upgrade is one Research node, a root in the Production tab, open once any building reaches tier 2 ([base.md](base.md); Claude's reading of D-0300, D-0303).
-- **Dormitory and Captive Quarters trees:** rooms and cells are repeatable nodes, plus the room-relic or cell-relic node; costs as any upgrade ([base.md](base.md); Claude's reading of D-0300, D-0307, D-0318).
-- **Section gates:** every section is open from the start once the Library stands (Claude's reading of D-0307). Captive tickets appear only once the Captives' Yard and its pens are built (D-0428).
+- **Dormitory and Prison trees:** rooms and cells are repeatable nodes, plus the room-relic or cell-relic node; costs as any upgrade ([base.md](base.md); Claude's reading of D-0300, D-0307, D-0318).
+- **Section gates:** every section is open from the start once the Library stands (Claude's reading of D-0307). Captive tickets appear only once the Prison and its pens are built (D-0428, D-1063).
 - **Bonus cap** (build): a unique bonus never exceeds the building's own Prestige that week, so it is never the biggest source (Claude's reading of D-0300).
 - **Held is whole and lit** (build): held rounds down to a whole number; a disabled upgrade adds no small-source Prestige, and a relic counts only in an open slot (Claude's reading of D-0292, D-0307).
 - **Dark tiers and slot copies** (build): a repeatable node's copies that opened at a tier go dark while that tier step is disabled (Claude's reading of D-0307).

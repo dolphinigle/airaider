@@ -1,4 +1,4 @@
-// D-0428: captives are free stock in the pens (the Captives' Yard) that train one skill at the Training Pit, sell by their best
+// D-0428: captives are free stock in the pens (the Captive Yard) that train one skill at the Training Pit, sell by their best
 // BASE skill, fill a Contracts Office Captive buyer, or are broken or won over by the Yard's Warden (test/ward.test.ts). Captive Unknowns only
 // once the pens stand; no captive ever holds a Job; old saves load (a met captive Stranger becomes a captive).
 import { describe, expect, it } from 'vitest';
@@ -15,18 +15,19 @@ import { renderScreen } from '../src/cli/screen';
 import { clone, idNum } from '../src/engine/util';
 import type { CaptiveOffer, Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 
-const QUARTERS = 'Captive Quarters', OFFICE = 'Contracts Office';
+const QUARTERS = 'Prison', OFFICE = 'Contracts Office';
 const pick = (s: GameState, pred: (c: Choice) => boolean): Choice => { const c = choices(s).find(pred); if (!c) throw new Error('no such choice'); return c; };
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, ...(id ? { id } : {}), from: 'base' }; return x; };
 const text0 = (s: GameState): string => renderScreen(s, choices(s));
 const week = (s: GameState): { s: GameState; ev: GameEvent[] } => { const c = clone(s), ev: GameEvent[] = []; resolveWeek(c, [], ev); return { s: c, ev }; };
 
-/** A base with the Captives' Yard (the pens) built. */
+/** A base with the Captive Yard (the pens) built. */
 function yard(seed = 5): GameState {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
   s.base.buildings[YARD] = makeBuilding(YARD, 9);
+  s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
   return s;
 }
 /** A captive put straight into the pens (the reveal and keep path has its own test); `star` above 1: a Guaranteed Smithing lean at it (D-0466). */
@@ -61,11 +62,11 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     t.base.prestige.rungs = k; t.base.prestige.held = rung(k).at;
     claimRungs(t, []);
     expect(t.roster.tickets.at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });
-    const y = clone(t); y.base.buildings[YARD] = makeBuilding(YARD, 11);
+    const y = clone(t); y.base.buildings.Prison = makeBuilding('Prison', 11); // D-1063: the pens are the Prison's
     expect(rungFor(y, k).kind).toBe('captive');
   });
 
-  it('pens: captive Unknowns are dealt; the cap is 4 at the Yard\'s tier 1, +4 a tier', () => {
+  it('pens: captive Unknowns are dealt; the cap is 4 at the Prison\'s tier 1, +4 a tier (D-1063)', () => {
     const s = yard(3);
     s.base.buildings.Market = makeBuilding('Market', 10);
     expect(ticketKinds(s)).toContain('captive');
@@ -73,7 +74,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     for (let i = 0; i < 600; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind); // D-0795: an Unknown on the stall is rare
     expect(kinds.has('captive')).toBe(true);
     expect(penCap(s)).toBe(P.captives.pens);
-    s.base.buildings[YARD]!.tier = 2;
+    s.base.buildings.Prison!.tier = 2;
     expect(penCap(s)).toBe(P.captives.pens + P.captives.pensPerTier);
     expect(penCap(newGame({ seed: 3 }))).toBe(0);
   });
@@ -429,6 +430,7 @@ describe('D-0428: a captive\'s card opens from the pens (ui-ai.md Pens)', () => 
 describe('the read helpers both UIs show (housing cap, a buyer\'s weeks left)', () => {
   it('housingCap is the step\'s room or cell maximum (0 unbuilt); buyerWeeks counts this week in and stops at 0', () => {
     const s = yard();
+    delete s.base.buildings[QUARTERS]; // yard() builds the Prison for its pens (D-1063)
     expect(housingCap(s, QUARTERS)).toBe(0);
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
     expect(housingCap(s, QUARTERS)).toBe(P.base.cells[1]); // a built step-1 building: the step-1 maximum

@@ -122,7 +122,7 @@ States: `v` owned · `^` can buy now · `$` short (that chip is red) · `#` lock
 +----------------+---------------------------------------------------------+-----------------------------+
 ```
 
-The tree has **one row per step**. The step tile (big, with its picture) sits on the left, and the extras that step opens sit to its right as icon tiles. Rows run top to bottom: Build, then each named step. A long row (the Captives' Yard has 17 extras) wraps onto a second line under the same step, and is never folded into a count. Under the steps is the **gold, again and again** row. Worker places, beds and cells sit in the row of the step that opens them, as person, bed or cell tiles. On desktop the tree fits one screen. The same shape works on phone and in the text UI.
+The tree has **one row per step**. The step tile (big, with its picture) sits on the left, and the extras that step opens sit to its right as icon tiles. Rows run top to bottom: Build, then each named step. A long row (the Captive Yard has 17 extras) wraps onto a second line under the same step, and is never folded into a count. Under the steps is the **gold, again and again** row. Worker places, beds and cells sit in the row of the step that opens them, as person, bed or cell tiles. On desktop the tree fits one screen. The same shape works on phone and in the text UI.
 
 ### Desktop, map view (the research map: press Map at the top of the rail)
 
@@ -149,7 +149,7 @@ The tree has **one row per step**. The step tile (big, with its picture) sits on
 |                |                         '-- Alchemy Lab ^ oil ◆4
 |                | Work Yard v wood 4.7 ^3 -+-- Hunter's Lodge v, Mine ^, Workshop v
 |                |                          '-- Smithy ^ -- Laboratory #   |                             |
-|                | CAPTIVES  Captive Quarters ^ ◆2 -- Captives' Yard #, Torture Chamber #, Training Pit #
+|                | CAPTIVES  Prison ^ ◆2 -- Captive Yard #, Torture Chamber #, Training Pit #
 |                | QUESTS    War Room v -- Market ^ ◆4 . Inn v -- Training Ground ^ . Contracts Office ^
 +----------------+---------------------------------------------------------+-----------------------------+
 ```
@@ -547,7 +547,7 @@ BUILDINGS (research <name> opens its tree)
              next research ◆7, each one +3: Bathhouse, Laundry, Infirmary, Common Room
  Prestige    Library ◆26 ^1 · next research ◆10, each one +5: 7 to pick
  Production  Work Yard wood 4.7 a week ^3 · Farm vegetables 6 a week ^1 · 3 to research
- Captives    research Captive Quarters ◆2
+ Captives    research Prison ◆2
  Quests      War Room ^1 · Inn · Market ◆4
 More: research map · research upkeep
 Choices: 1-4 buy · 5-9 open a building · 10 map · 11 upkeep · 12 back

@@ -1,4 +1,4 @@
-// GUI check, the Pens (D-0428): loads a save with the Captives' Yard's pens holding three captives, the Training Pit with a Trainer,
+// GUI check, the Pens (D-0428): loads a save with the Prison's pens (D-1063) holding three captives, the Training Pit with a Trainer,
 // a free cell, the Contracts Office with a Captive buyer a captive fills, and a captive Stranger met (made with
 // `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-0857: a Warden seat and its unlock, a captive's card and back), the buyer
 // on the Contracts screen, the keep on Unknowns, the Yard's and the Pit's cards, then phone width; screenshots to --out (default test/screens/).
@@ -110,7 +110,7 @@ check(st.roster.pens.length === pens0 - 1, 'the met captive kept into a pen');
 await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons
-await click(".tile:has-text(\"Captives' Yard\") .bc-menu button"); // the cell opens the Pens; its ⋯ the card
+await click(".tile:has-text(\"Prison\") .bc-menu button"); // D-1063: the Prison's cell opens the cells; its ⋯ the card (its Pens panel)
 await page.waitForSelector('[data-testid="yard-pens"]');
 await shot('yard-card');
 await click('[data-testid="yard-pens"] button:has-text("Open")');

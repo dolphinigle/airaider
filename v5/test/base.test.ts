@@ -80,8 +80,8 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 39 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(39); // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+  it('B1: all 41 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(41); // D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 1]); // D-1017
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 2, 'thrall']); // D-0866; D-1017: 2
@@ -92,8 +92,9 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
     expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer']); // D-0992: magic scrolls first, every essence a tier-4 recipe
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
-    for (const b of ['War Room', 'Dormitory', 'Captive Quarters']) expect(JOBS[b]).toEqual([]);
-    expect(JOBS["Captives' Yard"]!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
+    for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard']) expect(JOBS[b]).toEqual([]);
+    expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
+    expect(JOBS['Captive Yard']!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
     expect([job('Forge').name, job('Forge').skill, job('Forge').max, job('Forge').kind]).toEqual(['Forger', null, 1, 'worker']); // D-0802: any craft, the ordered Type's skill
   });
   it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
@@ -189,10 +190,11 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.flows.vegetables?.made ?? 0).toBe(0); // (the Food ration still draws vegetables, D-0451)
     expect(buildingOutput(s, 'War Room')).toBe(1);
     expect(buildingOutput(s, 'Dormitory')).toBe(1);
-    build(s, 'Captive Quarters');
-    build(s, "Captives' Yard");
+    build(s, 'Prison');
+    research(s, 'Torture Chamber'); // D-1063: the Captive Yard comes after it
+    build(s, 'Captive Yard');
     week(s);
-    expect(buildingOutput(s, "Captives' Yard")).toBe(1);
+    expect(buildingOutput(s, 'Captive Yard')).toBe(1);
   });
   it('B8 / P2: the Library opens Prestige and research once built, unstaffed', () => {
     const s = newGame({ seed: 1 });
@@ -533,18 +535,17 @@ describe('Morale and Terror (B21–B26)', () => {
       expect(r.ev.some(e => e.t === 'shortage' && e.good === 'mushrooms' && /25%/.test(e.text))).toBe(true);
     });
   });
-  it('B26: thralls have no needs; Terror comes from Keep and Discipline; a dread item draws its X like a merc\'s (D-0927)', () => {
+  it('B26: thralls have no needs of their own; Terror comes from Food, Discipline and Wellbeing goods (D-1063); a dread item draws its X like a merc\'s (D-0927)', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);
     c.thrall = true;
     s.roster.thralls.push(c);
-    build(s, 'Captive Quarters'); build(s, "Captives' Yard"); build(s, 'Mess Hall');
-    s.stock.water = 100; s.stock.vegetables = 100; s.stock.herbs = 0; s.stock.linen = 0;
+    build(s, 'Prison'); research(s, 'Torture Chamber'); build(s, 'Captive Yard'); build(s, 'Mess Hall');
+    s.stock.water = 100; s.stock.vegetables = 100; s.stock.herbs = 0; s.stock.linen = 100;
     week(s);
-    expect(Object.keys(c.needs)).toEqual(['Keep']); // D-0903: the Discipline's wood is drawn as a ration with no Torture Chamber, no Terror
-    // D-0877, D-0918: the Keep's tier 1 is vegetables, herbs and linen; herbs and linen are out, so one of the three items scores
-    expect(c.morale).toBeCloseTo(itemPoints('Keep', 1) + buildingOutput(s, "Captives' Yard"));
-    expect(100 - s.stock.water!).toBeCloseTo((1 + s.roster.mercs.length) * rationDraw('water')); // D-0918, D-0927: the Discipline's water (its own X, beside wood) and the mercs' Drink ration (D-0451)
-    expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood'], ['water']]); // D-0877, D-0918
+    expect(Object.keys(c.needs)).toEqual(['Wellbeing']); // D-0903: Food's and Discipline's tier-1 goods are drawn as a ration with no Thrall Mess or Discipline Yard, no Terror
+    expect(c.needs.Wellbeing).toBeCloseTo(itemPoints('Wellbeing', 1)); // herbs out: one of the two items scores; no service (D-1063)
+    expect(100 - s.stock.water!).toBeCloseTo((1 + s.roster.mercs.length) * rationDraw('water')); // the thralls' Food water as a ration and the mercs' Drink ration (D-0451)
+    expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood'], ['flax']]); // D-1064
   });
   it.skip('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
     expect(moraleLevelFor(0)).toBe(2);
@@ -691,9 +692,9 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P3, P4: research costs only Prestige and builds nothing; a node needs its parent', () => {
     const s = rich(), gold = s.gold;
-    research(s, 'Captive Quarters');
+    research(s, 'Prison');
     expect(s.gold).toBe(gold);
-    expect(s.base.buildings['Captive Quarters']).toBeUndefined();
+    expect(s.base.buildings['Prison']).toBeUndefined();
     expect(refused(s, { t: 'research', building: 'Shrine' })).toBe(true); // needs the Kitchen
     research(s, 'Kitchen');
     research(s, 'Shrine');
@@ -755,7 +756,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P11: disabling a tier darkens the slot copies that opened at it', () => {
     const s = rich();
-    build(s, 'Captive Quarters'); build(s, 'Torture Chamber'); // Thrall master slots 2, 3, 4 at T1, T2, T3 (the Common Room has one slot copy since D-1015)
+    build(s, 'Prison'); build(s, 'Torture Chamber'); // Thrall master slots 2, 3, 4 at T1, T2, T3 (the Common Room has one slot copy since D-1015)
     for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Torture Chamber', node: t });
     for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Torture Chamber', node: 'slot0' });
     const cr = s.base.buildings['Torture Chamber']!;
@@ -788,19 +789,19 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     for (const n of ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room']) expect(parent(n)).toEqual(['Dormitory']);
     expect(parent('Shrine')).toEqual(['Kitchen']);
     expect(parent('Laboratory')).toEqual(['Smithy']);
-    expect(parent('Training Pit')).toEqual(['Captive Quarters']);
+    expect(parent('Training Pit')).toEqual(['Prison']);
     expect(parent('Training Ground')).toEqual(['Inn']);
     expect(parent('Colosseum')).toEqual(['Library']);
     // the whole section table (prestige.md "Section edges")
     const EDGES: Record<string, string[]> = {
-      'Captive Quarters': ['Captives\' Yard', 'Torture Chamber', 'Training Pit'],
+      Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
       Farm: ['Tailor', 'Kitchen', 'Pasture', 'Alchemy Lab'], Kitchen: ['Shrine'],
       'Work Yard': ['Hunter\'s Lodge', 'Smithy', 'Workshop', 'Mine'], Smithy: ['Laboratory'],
       Library: ['Garden', 'Guild Hall', 'Museum', 'Armory', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
-    expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Forge', 'Inn', 'Library', 'War Room', 'Warehouse', 'Work Yard']); // D-0968: the Warehouse too; D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
+    expect(roots).toEqual(['Contracts Office', 'Dormitory', 'Farm', 'Forge', 'Inn', 'Library', 'Prison', 'War Room', 'Warehouse', 'Work Yard']); // D-0968: the Warehouse too; D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
   it.skip('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, nothing (D-0666); staffed, per W × output (D-0665)', () => {

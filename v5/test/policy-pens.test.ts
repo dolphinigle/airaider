@@ -1,6 +1,6 @@
 // D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Captive buyer, trains toward
 // a buyer's ask at the Training Pit, upgrades a captive to a thrall when a cell is free and the fee is affordable) and its BT-011
-// switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captives' Yard's card and a captive's
+// switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captive Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
@@ -13,13 +13,14 @@ import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
 import type { CaptiveOffer, Command, GameState, Merc, Ware } from '../src/engine/types';
 
-const QUARTERS = 'Captive Quarters';
+const QUARTERS = 'Prison';
 
 /** A base on the base screen with the pens built and captives of these stars in them (every skill at BASE 1). */
 function pensBase(stars: number[], seed = 11): { s: GameState; caps: Merc[] } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 30;
   s.base.buildings[YARD] = makeBuilding(YARD, 9);
+  s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
   // D-0466: a star above 1 is a Guaranteed skill lean at it (its best skill star at least that); a 1★ one keeps only plain 1½★ skills
   // (D-0464: a unit's star is its best skill star)
   const caps = stars.map(star => newMerc(s, { captive: true, leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star, strength: 'guaranteed' }] : [], dropLevel: 3 }));
@@ -121,7 +122,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     w.battle = []; w.skills.Intimidation = { star: 3, level: 8, xp: 0 }; w.level = 10; w.morale = 1e9; w.moraleLevel = 10;
     const d = s.base.buildings.Dormitory!; // spare hands: the ration and food places take the starters first
     for (let i = 0; i < 4; i++) { const m = newMerc(s); s.roster.mercs.push(m); while (d.rooms.length <= s.roster.mercs.length) d.rooms.push({ variant: 0, occupant: null }); d.rooms.find(r => !r.occupant)!.occupant = m.id; }
-    expect(playUntil(clone(s), c => c.t === 'ward').cmd).toBeNull(); // no Captive Quarters: no thrall
+    expect(playUntil(clone(s), c => c.t === 'ward').cmd).toBeNull(); // no Prison: no thrall
     s.base.buildings[QUARTERS] ??= makeBuilding(QUARTERS, 13);
     const r = playUntil(s, c => c.t === 'ward');
     expect(r.cmd).toMatchObject({ t: 'ward', order: 'break' });
@@ -185,9 +186,9 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
 });
 
 describe('D-0428 S5: the Pens door and the captive reveal call', () => {
-  it('the pens open from the Captives\' Yard\'s card and from a captive\'s card', () => {
+  it('the pens open from the Prison\'s card and from a captive\'s card (D-1063)', () => {
     const { s, caps } = pensBase([2]);
-    const card = clone(s); card.screen = { name: 'building', id: YARD, from: 'base' };
+    const card = clone(s); card.screen = { name: 'building', id: QUARTERS, from: 'base' };
     expect(choices(card).find(c => c.id === 'pens')?.cmd).toEqual({ t: 'open', screen: 'pens' });
     const m = clone(s); m.screen = { name: 'merc', id: caps[0]!.id, from: 'base' };
     const t = step(m, choices(m).find(c => c.id === 'pens')!.cmd).state;

@@ -1,4 +1,4 @@
-// Writes a game with the Contracts Office built, a Broker at work and a dealt board, for test/gui/contracts.mjs; the Captives' Yard
+// Writes a game with the Contracts Office built, a Broker at work and a dealt board, for test/gui/contracts.mjs; the Captive Yard
 // stands with two captives in its pens (D-0428), so the board can hold a Captive buyer and the base lists the Pens door.
 import { writeFileSync } from 'node:fs';
 import { newGame } from '../../src/engine';
@@ -17,6 +17,7 @@ s.base.buildings[OFFICE]!.jobs[0]!.workers = [broker.id];
 s.base.output[OFFICE] = 2.4;
 s.stock = { wood: 60, planks: 12 };
 s.base.buildings[YARD] = makeBuilding(YARD, 10);
+s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
 for (const star of [1, 2]) s.roster.pens.push(newMerc(s, { captive: true, leans: (star > 1 ? [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }] : []), dropLevel: 3 }));
 dealBoard(s, []);
 writeFileSync(process.argv[2]!, JSON.stringify(s));

@@ -40,7 +40,7 @@ const E = (s: GameState, name: string): number => buildingWp(s, name).eff;
 describe('tier steps: +10% each, T1 to T4', () => {
   it('every building whose Effectiveness is its mods has the tier-1 step; housing, the Warehouse, the Arsenal and the Forge do not', () => {
     for (const name of Object.keys(BUILDINGS)) expect(treeOf(name).some(n => n.id === STEP1_NODE), name).toBe(hasStep1(name));
-    for (const name of ['Dormitory', 'Captive Quarters', 'Warehouse', 'Arsenal', 'Forge']) expect(hasStep1(name), name).toBe(false);
+    for (const name of ['Dormitory', 'Prison', 'Warehouse', 'Arsenal', 'Forge']) expect(hasStep1(name), name).toBe(false);
     for (const name of ['Farm', 'Mess Hall', 'War Room', 'Contracts Office', 'Library', 'Torture Chamber']) expect(hasStep1(name), name).toBe(true);
     const n = treeOf('Farm').find(x => x.id === STEP1_NODE)!;
     expect(n).toMatchObject({ kind: 'special', tier: 1, parent: 'b', max: 1 });
@@ -145,8 +145,9 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
     expect(outs('War Room')).toEqual([['Climbing gear', 2, ['rope']], ['Blade poison', 3, ['poison']], ['Field medicine', 4, ['medicines']]]);
     expect(outs('Contracts Office')).toEqual([['Hospitality', 2, ['juice']], ['Client wine', 3, ['wine']], ['Tea service', 4, ['tea']]]);
   });
-  it('Morale and Captive buildings, the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
+  it('Morale and Captive buildings (the Torture Chamber aside), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     for (const [name, def] of Object.entries(BUILDINGS)) {
+      if (name === 'Torture Chamber') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1064: Rawhide Whips, Chains, Binding Rites
       if (def.category === 'Morale' || def.category === 'Captives' || ['Arsenal', 'Forge', 'Warehouse'].includes(name)) expect(outs(name), name).toEqual([]);
       if (def.category === 'Gatherers' || def.category === 'Workshops') { expect(outs(name).length, name).toBeGreaterThan(0); expect(Math.min(...outs(name).map(x => x[1])), name).toBeGreaterThanOrEqual(2); }
     }

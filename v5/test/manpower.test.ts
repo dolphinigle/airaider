@@ -1,13 +1,13 @@
-// D-0813, D-0815, D-0843: three limits (mercs by the Dormitory's rooms, thralls by the Captive Quarters' cells, and the overall manpower
+// D-0813, D-0815, D-0843: three limits (mercs by the Dormitory's rooms, thralls by the Prison's cells, and the overall manpower
 // limit: mercs + 0.5 a thrall against 8 + 0.4 a Prestige rung paid (D-0847)); D-0839, D-0840: the overall limit is a soft cap: nothing is
 // blocked, and while over it every merc's Morale and thrall's Terror supports ceil(points over x overLevels) levels fewer;
-// D-0809 point 3: rooms and cells past the top tier's cap at a steep price, no hard cap; D-0812 point 3, D-0814, D-0816: one
-// Thrall master (a merc at work) handles 4 thralls, fewer cut Discipline in proportion.
+// D-0809 point 3: rooms and cells past the top tier's cap at a steep price, no hard cap. The Thrall masters' Control (D-1063,
+// superseding D-0816's headcount) is tested in thrall-rework.test.ts.
 import { describe, expect, it } from 'vitest';
 import { choices, estimateQuest, newGame, P, step, moraleSources, weekPlan } from '../src/engine';
 import { JOBS } from '../src/engine/data';
 import {
-  applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, handledShare, handling, houseUnit, joinBlock, levelsLost, levelsLostAt, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
+  applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, levelsLost, levelsLostAt, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
   manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, pastCapText, rungAt, runHomeWork, syncOver, treeOf,
 } from '../src/engine/base';
 import { YARD, canLevelUp, effLevel, newMerc, supportLevel, trainedLevel, workingLevel, xpBar, xpToNext } from '../src/engine/roster';
@@ -19,7 +19,7 @@ import { metLines } from '../src/cli/screens/roster';
 import { idNum } from '../src/engine/util';
 import type { Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 
-const QUARTERS = 'Captive Quarters', TC = 'Torture Chamber';
+const QUARTERS = 'Prison', TC = 'Torture Chamber';
 function game(seed = 3): GameState {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.gold = 1e5;
@@ -65,6 +65,7 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
     const s = game();
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
     s.base.buildings[YARD] = makeBuilding(YARD, 9);
+    s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
     mercs(s, 1);                                  // 3 starters + 1
     thralls(s, 3);
     s.roster.pens.push(newMerc(s, { captive: true }), newMerc(s, { captive: true }));
@@ -209,6 +210,7 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
     const s = game();
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
     s.base.buildings[YARD] = makeBuilding(YARD, 9);
+    s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
     mercs(s, 5);
     const [t] = thralls(s, 1);                    // 8.5 of 8: 3 levels
     strong(t!);
@@ -276,13 +278,7 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the st
   }
 });
 
-describe('D-0812 point 3, D-0816: one Thrall master handles 4 thralls', () => {
-  it('the handled share at 0, 1 and 2 masters against 3, 5 and 12 thralls', () => {
-    expect(P.captives.thrallsPerMaster).toBe(4);
-    const want: Record<string, number[]> = { 3: [0, 1, 1], 5: [0, 0.8, 1], 12: [0, 1 / 3, 2 / 3] };
-    for (const [t, row] of Object.entries(want)) row.forEach((v, masters) => expect(handledShare(masters, Number(t))).toBeCloseTo(v));
-    expect(handledShare(0, 0)).toBe(1);
-  });
+describe('Thrall masters and the mercs-only Jobs', () => {
   it('a thrall cannot be a Thrall master (canWork, the assign command)', () => {
     const s = game();
     s.base.buildings[TC] = makeBuilding(TC, 8);
@@ -307,32 +303,5 @@ describe('D-0812 point 3, D-0816: one Thrall master handles 4 thralls', () => {
     // the rest stay as they were: the Pit's Trainee thralls only, a plain worker Job open to both
     expect(JOBS['Training Pit']!.find(x => x.name === 'Trainee')!.who).toBe('thrall');
     expect(JOBS['Work Yard']![0]!.who).toBe('any');
-  });
-  it('the masters at work cut every thrall\'s Discipline in proportion; the screens and End week say it', () => {
-    const play = (per: number): { d: number; s: GameState } => {
-      const before = P.captives.thrallsPerMaster;
-      try {
-        P.captives.thrallsPerMaster = per;
-        const s = game();
-        s.base.buildings[TC] = makeBuilding(TC, 8);
-        const m = s.roster.mercs[0]!;
-        m.skills.Intimidation = { star: 3, level: 4, xp: 0 };
-        s.base.buildings[TC]!.jobs[0]!.workers = [m.id];
-        const ts = thralls(s, 12), ev: GameEvent[] = [];
-        runHomeWork(s, [], ev);
-        expect(s.base.masters).toBe(1);
-        consumeNeeds(s, ev);
-        return { d: ts[0]!.needs.Discipline ?? 0, s };
-      } finally { P.captives.thrallsPerMaster = before; }
-    };
-    const full = play(100), cut = play(4);
-    expect(full.d).toBeGreaterThan(0);
-    expect(cut.d).toBeCloseTo(Math.round(full.d / 3 * 100) / 100, 2);
-    const s = on(cut.s, 'weekplan');
-    expect(handling(s).text).toBe('1 Thrall master handles 4 of 12 thralls: Discipline at 33%');
-    expect(choices(s).some(c => /8 thralls unhandled: 1 Thrall master handles 4 of 12 thralls: Discipline at 33%\. Put 2 more mercs on the Torture Chamber/.test(c.label))).toBe(true);
-    // a master away on the quest does not count
-    s.quest.plan.squad = [s.roster.mercs[0]!.id];
-    expect(handling(s).masters).toBe(0);
   });
 });

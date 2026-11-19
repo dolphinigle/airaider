@@ -180,8 +180,8 @@ describe('the value budget (quests.md "The value budget")', () => {
 
 describe('the War Room (quests.md "The War Room")', () => {
   const t2 = (s: GameState): GameState => { const x = clone(s); x.base.buildings['War Room']!.tier = 2; return x; };
-  /** D-0428: captive Unknowns are dealt only once the pens (the Captives' Yard) stand. */
-  const pens = (s: GameState): GameState => { s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 20); return s; };
+  /** D-0428: captive Unknowns are dealt only once the pens (the Prison, D-1063) stand. */
+  const pens = (s: GameState): GameState => { s.base.buildings.Prison = makeBuilding('Prison', 20); return s; };
 
   it('7. targeting set this week changes only next week\'s board, where one quest carries the wanted drop inside its budget', () => {
     let s = t2(newGame({ seed: 11 }));

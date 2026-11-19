@@ -1,5 +1,5 @@
 // GUI check, every screen (stage 7, part 2): loads a mid-game save (the auto-player's, made with the CLI) and visits every
-// screen of docs/ui-mock.html: the base screens (Job board, Building cards, Dormitory, Captive Quarters, Roster, Merc card,
+// screen of docs/ui-mock.html: the base screens (Job board, Building cards, Dormitory, Prison, Roster, Merc card,
 // Unknowns, Needs and a need's tab, Stock's tabs, Market, Research's outline, a building and its card), then one week (board, run, reward, report).
 // Screenshots go to --out (default test/screens/, gitignored), named NN-screen.png; one phone-width pass at the end. The save the CLI
 // makes goes to --save (default <out>/gui-mid-<seed>-<weeks>.json), never saves/, and is reused when it already exists.
@@ -44,7 +44,7 @@ let n = 0;
 const shot = async (name, full = true) => { const f = join(OUT, `s${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
 const click = (sel, opts) => page.locator(sel).first().click(opts);
 const back = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
-const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Captive Quarters': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market', Research: 'research' };
+const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Prison': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market', Research: 'research' };
 const fails = [];
 const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) fails.push(what); };
 const POP = '[data-testid="unit-popup"]';
@@ -80,8 +80,8 @@ for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
   await back();
 }
 await door('Dormitory', '.grid.rooms'); await shot('dorm'); await back();
-if (await page.locator('[data-door="cells"]').count()) { await door('Captive Quarters', '.grid.rooms'); await shot('cells'); await back(); }
-if (await page.locator('[data-door="pens"]').count()) { await door('Pens', '.k-stitle:text-is("Pens")'); await shot('pens'); await back(); } // D-0428: once the Captives' Yard stands
+if (await page.locator('[data-door="cells"]').count()) { await door('Prison', '.grid.rooms'); await shot('cells'); await back(); }
+if (await page.locator('[data-door="pens"]').count()) { await door('Pens', '.k-stitle:text-is("Pens")'); await shot('pens'); await back(); } // D-0428, D-1063: once the Prison stands
 await door('Roster', '[data-testid="roster-cards"]'); await shot('roster');
 await popup('[data-testid="roster-card"] .k-pc.press', 'Roster');
 await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector(POP); await page.waitForTimeout(500); await shot('unit-popup', false);

@@ -15,7 +15,7 @@ import { clone } from '../src/engine/util';
 import { EVENT_BY_ID, dealNow } from '../src/engine/events/director';
 import type { GameEvent, GameState, Ticket } from '../src/engine/types';
 
-const YARD = "Captives' Yard";
+const YARD = 'Captive Yard';
 const finds = (ev: GameEvent[]) => ev.filter((e): e is Extract<GameEvent, { t: 'find' }> => e.t === 'find');
 const plan = (s: GameState, name: GameState['screen']['name'] = 'base'): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, from: 'base' }; return x; };
 /** Every ticket a board's plain drops deal (the War Room's wanted drop off), over `n` boards. */
@@ -48,6 +48,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
       const s = newGame({ seed });
       s.base.buildings.Forge = forgeBuilding(9);
       s.base.buildings[YARD] = makeBuilding(YARD, 10);
+      s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
       const r = boardTickets(s, 40);
       materials += r.tickets.filter(t => t.kind === 'material').length;
       captives += r.tickets.filter(t => t.kind === 'captive').length;
@@ -104,6 +105,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     const t = clone(s);
     t.base.buildings.Forge = forgeBuilding(9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);
+    t.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
     expect(rungFor(t, cap).kind).toBe('captive');
     expect(rung(mat)).toMatchObject({ kind: 'material', text: 'a 3½★ Material Unknown' });
     expect(rungFor(s, mat)).toMatchObject({ kind: 'relic', text: 'a 3½★ relic', note: 'a Material once the Forge stands' });

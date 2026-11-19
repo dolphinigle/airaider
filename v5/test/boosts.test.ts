@@ -365,7 +365,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
 });
 
 describe('the Research outline (D-0462, engine read helpers)', () => {
-  it('holds every building once, children after their same-group parent; a real late base\'s frame stays about 48 rows', () => {
+  it('holds every building once, children after their same-group parent; a real late base\'s frame stays about 50 rows', () => {
     const s = research(newGame({ seed: 1 })), groups = researchOutline(s), rows = groups.flatMap(g => g.rows);
     expect(rows).toHaveLength(Object.keys(BUILDINGS).length);
     for (const r of rows) if (r.parent) {
@@ -373,7 +373,7 @@ describe('the Research outline (D-0462, engine read helpers)', () => {
       expect(rows.findIndex(x => x.name === r.parent)).toBeLessThan(rows.findIndex(x => x.name === r.name));
       expect(r.depth).toBe(rows.find(x => x.name === r.parent)!.depth + 1);
     }
-    expect(1 + groups.length + rows.length + 1).toBeLessThanOrEqual(48); // relic, groups, buildings, in use
+    expect(1 + groups.length + rows.length + 1).toBeLessThanOrEqual(50); // relic, groups, buildings, in use (D-1063: the Thrall Mess and the Discipline Yard joined)
   });
   it('folds a tier whose step is not bought; a node\'s state is bought, buy, short or locked', () => {
     const s = base(), b = s.base.buildings['Work Yard']!;

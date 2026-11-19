@@ -1,4 +1,4 @@
-// D-0857, D-0859: the Captives' Yard's Warden breaks a captive into a thrall (Intimidation) or wins it over into a merc
+// D-0857, D-0859: the Captive Yard's Warden breaks a captive into a thrall (Intimidation) or wins it over into a merc
 // (Negotiation): Resistance from the Forge's need table by star (x1.5 to win over), weeks = 1 + 6.25 x (1 - share) (D-0902), refused under
 // a share of 0.2; the pair locks while it runs and an unlock resets the progress; converting needs a free cell or room; a thrall
 // goes back to the pens for free.
@@ -14,13 +14,13 @@ import { HABITS, autoPick } from '../src/cli/policy';
 import { clone, idNum } from '../src/engine/util';
 import type { Choice, Command, GameEvent, GameState, Merc } from '../src/engine/types';
 
-const QUARTERS = 'Captive Quarters';
+const QUARTERS = 'Prison';
 const pick = (s: GameState, pred: (c: Choice) => boolean): Choice => { const c = choices(s).find(pred); if (!c) throw new Error(`no such choice among ${choices(s).map(x => x.id).join(' ')}`); return c; };
 const play = (s: GameState, c: Choice | Command): GameState => { const r = step(s, 'cmd' in c ? c.cmd : c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, ...(id ? { id } : {}), from: 'base' }; return x; };
 const week = (s: GameState, away: string[] = []): { s: GameState; ev: GameEvent[] } => { const c = clone(s), ev: GameEvent[] = []; resolveWeek(c, away, ev); return { s: c, ev }; };
 
-/** A base with the Captives' Yard and its Interrogation Room bought, Captive Quarters with free cells, a Warden (mercs[0]) at
+/** A base with the Captive Yard and its Interrogation Room bought, Prison with free cells, a Warden (mercs[0]) at
  *  Intimidation and Negotiation `lv` in the place, and one captive of `star` in the pens. */
 function yard(star = 2, lv = 6, seed = 5): { s: GameState; w: Merc; c: Merc } {
   const s = newGame({ seed });

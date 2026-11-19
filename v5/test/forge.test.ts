@@ -110,7 +110,7 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
     expect(ticketKinds(s)).toEqual(['recruit']); // D-0802, D-0803: the Smithy has nothing to do with the forge
     s.base.buildings.Forge = forgeBuilding(12);
     expect(ticketKinds(s)).toEqual(['recruit', 'material']);
-    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: the pens open captive Unknowns
+    s.base.buildings.Prison = makeBuilding('Prison', 11); // D-0428, D-1063: the pens (the Prison's) open captive Unknowns
     expect(ticketKinds(s)).toEqual(['recruit', 'captive', 'material']);
     const kinds = new Set<string>();
     s.base.output.Market = 3; // a Trader worked the stall: more Unknowns, premiums too (D-0795)

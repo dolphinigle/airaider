@@ -181,12 +181,12 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
   });
   it('a thrall\'s cell relic gives it the same bonus (D-1022: "for a thrall, the cell relic")', () => {
     let s = openRooms(newGame({ seed: 9 }));
-    s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 20);
+    s.base.buildings['Prison'] = makeBuilding('Prison', 20);
     openRooms(s);
     const t = newMerc(s, { thrall: true });
     t.skills.Mining = { star: 2, level: 1, xp: 0 };
     s.roster.thralls.push(t);
-    s.base.buildings['Captive Quarters']!.rooms[0]!.occupant = t.id;
+    s.base.buildings['Prison']!.rooms[0]!.occupant = t.id;
     s.roster.relics.push(relic('r845', t.roomAsk[0]!, { qualities: [{ group: 'Skill', value: 'Mining', star: 2 }] }));
     s.screen = { name: 'stock' };
     s = run(s, { t: 'placeRelic', relic: 'r845', slot: { kind: 'cell', index: 0 } }).s;

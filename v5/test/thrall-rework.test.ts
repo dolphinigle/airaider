@@ -1,0 +1,190 @@
+// D-1063, D-1064: the thrall rework. The Prison houses the thralls' cells and the captives' pens; the Torture Chamber's Thrall masters
+// (unlimited places, its own toggles) give Control = P.captives.controlPerWp x their work; a thrall's Defiance reads its earned level;
+// short of Control every thrall's Terror x Control / Defiance; three thrall needs (Food, Discipline, Wellbeing) from goods only (no
+// master's service), each item one whole draw at its spending level; the cell relic mirrors the room relic; thralls never leave.
+import { describe, expect, it } from 'vitest';
+import { P, choices, newGame } from '../src/engine';
+import { DREADS, JOBS, NEED_BUILDING, RESEARCH_NODES, needName } from '../src/engine/data';
+import {
+  TORTURE, buildingWp, consumeNeeds, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, houseUnit, itemPoints, itemWp,
+  makeBuilding, needItems, nodeCost, noFed, roomRelicMorale, runHomeWork, servicePoints, setMorale, slotOpen, slotScore, slotWants, treeOf,
+} from '../src/engine/base';
+import { slotEff } from '../src/engine/base/rules';
+import { hungerWeek, newMerc, penCap, pensOpen } from '../src/engine/roster';
+import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
+
+function game(seed = 3): GameState {
+  const s = newGame({ seed });
+  s.phase = 'plan'; s.screen = { name: 'base' }; s.gold = 1e5;
+  return s;
+}
+function prison(s: GameState, cells = 12): void {
+  const b = (s.base.buildings.Prison ??= makeBuilding('Prison', 20));
+  while (b.rooms.length < cells) b.rooms.push({ variant: 0, occupant: null });
+}
+function thralls(s: GameState, n: number, level = 1): Merc[] {
+  prison(s, s.roster.thralls.length + n);
+  const out: Merc[] = [];
+  for (let i = 0; i < n; i++) { const t = newMerc(s, { thrall: true }); t.level = level; s.roster.thralls.push(t); houseUnit(s, t.id, true); out.push(t); }
+  return out;
+}
+/** A merc with Intimidation as the Torture Chamber's one Thrall master. */
+function master(s: GameState, level = 4): Merc {
+  const b = (s.base.buildings[TORTURE] ??= makeBuilding(TORTURE, 21));
+  const m = s.roster.mercs[0]!;
+  m.skills.Intimidation = { star: 3, level, xp: 0 };
+  b.jobs[0]!.workers = [m.id];
+  return m;
+}
+
+describe('D-1063: the buildings', () => {
+  it('the Prison is housing (cells) and holds the pens; the Captive Yard alone holds none', () => {
+    const s = game();
+    expect(pensOpen(s)).toBe(false);
+    s.base.buildings['Captive Yard'] = makeBuilding('Captive Yard', 20);
+    expect(penCap(s)).toBe(0);
+    s.base.buildings.Prison = makeBuilding('Prison', 21);
+    expect(pensOpen(s)).toBe(true);
+    expect(penCap(s)).toBe(P.captives.pens);
+    expect(s.base.buildings.Prison.rooms.length).toBe(P.base.cells[0]);
+    expect(JOBS.Prison).toEqual([]);
+  });
+  it('the thralls\' need buildings: the Thrall Mess and the Discipline Yard have no Job; the Captive Yard only its Warden', () => {
+    expect(DREADS).toEqual(['ThrallFood', 'Discipline', 'Wellbeing']);
+    expect([NEED_BUILDING.ThrallFood, NEED_BUILDING.Discipline, NEED_BUILDING.Wellbeing]).toEqual(['Thrall Mess', 'Discipline Yard', 'Captive Yard']);
+    expect(needName('ThrallFood')).toBe('Food');
+    expect(JOBS['Thrall Mess']).toEqual([]);
+    expect(JOBS['Discipline Yard']).toEqual([]);
+    expect(JOBS['Captive Yard']!.map(j => j.kind)).toEqual(['warden']);
+  });
+  it('research: Prison, then the Torture Chamber, then the Captive Yard; the Mess, the Discipline Yard and the Pit under the Prison', () => {
+    expect(RESEARCH_NODES.Prison!.parents).toEqual([]);
+    expect(RESEARCH_NODES[TORTURE]!.parents).toEqual(['Prison']);
+    expect(RESEARCH_NODES['Captive Yard']!.parents).toEqual([TORTURE]);
+    for (const b of ['Thrall Mess', 'Discipline Yard', 'Training Pit']) expect(RESEARCH_NODES[b]!.parents, b).toEqual(['Prison']);
+  });
+  it('the Torture Chamber: unlimited Thrall master places at goods and gold (no Prestige), mercs only; its three toggles a tier from T2', () => {
+    const slot = treeOf(TORTURE).find(n => n.kind === 'slot')!;
+    expect(slot.max).toBeNull();
+    expect(slot.label).toBe('Thrall master slot');
+    for (const k of [0, 1, 5]) expect(nodeCost(TORTURE, slot, k).prestige).toBe(0);
+    expect(JOBS[TORTURE]![0]).toMatchObject({ name: 'Thrall master', skill: 'Intimidation', who: 'merc', max: null });
+    const toggles = treeOf(TORTURE).filter(n => n.kind === 'toggle').map(n => [n.label, n.tier, n.consumes, n.item ?? null]);
+    expect(toggles).toEqual([['Rawhide Whips', 2, ['hides'], null], ['Chains', 3, ['iron'], null], ['Binding Rites', 4, ['spirit essence'], null]]);
+    expect(treeOf(TORTURE).some(n => n.id === 'special:supplies3')).toBe(true);
+  });
+});
+
+describe('D-1063: Control and Defiance', () => {
+  it('Defiance reads the earned level (the placeholder key-table row), never the Terror-capped one', () => {
+    for (const [L, d] of [[1, 1], [6, 3.85], [11, 9], [16, 18.7], [21, 38.5]] as const) expect(defianceOf({ level: L })).toBeCloseTo(d);
+    const s = game(), [t] = thralls(s, 1, 11);
+    t!.moraleLevel = 2;
+    expect(defianceSum(s)).toBeCloseTo(9);
+  });
+  it('the share: min(1, Control / Defiance), 1 with no thralls', () => {
+    expect(controlShare(23, 36)).toBeCloseTo(23 / 36);
+    expect(controlShare(50, 36)).toBe(1);
+    expect(controlShare(0, 0)).toBe(1);
+    expect(controlShare(0, 5)).toBe(0);
+  });
+  it('Control = controlPerWp x the masters\' work at the Torture Chamber\'s Effectiveness; a master away gives none', () => {
+    const s = game(), m = master(s), ev: GameEvent[] = [];
+    runHomeWork(s, [], ev);
+    const wp = s.base.output[TORTURE]!;
+    expect(wp).toBeGreaterThan(0);
+    expect(s.base.control).toBeCloseTo(P.captives.controlPerWp * wp);
+    expect(controlNow(s, [])).toBeCloseTo(P.captives.controlPerWp * buildingWp(s, TORTURE).wp);
+    runHomeWork(s, [m.id], ev);
+    expect(s.base.control).toBe(0);
+    expect(controlNow(s, [m.id])).toBe(0);
+  });
+  it('no Torture Chamber with thralls: Control 0, Terror 0', () => {
+    const s = game(), ts = thralls(s, 2, 6);
+    for (const t of ts) t.needs = { ThrallFood: 3, Discipline: 2 };
+    expect(controlNow(s)).toBe(0);
+    setMorale(s, []);
+    expect(ts.map(t => t.morale)).toEqual([0, 0]);
+    expect(controlView(s).text).toMatch(/^Control 0 \/ Defiance 7\.7: Terror at 0% \(no Torture Chamber/);
+  });
+  it('short of Control every thrall\'s Terror (its needs and cell relic) x Control / Defiance; the warning says how much more', () => {
+    const s = game(), ts = thralls(s, 4, 11); // Defiance 36
+    master(s);
+    for (const t of ts) t.needs = { ThrallFood: 4, Discipline: 3, Wellbeing: 3 };
+    s.base.control = 27;
+    setMorale(s, []);
+    for (const t of ts) expect(t.morale).toBeCloseTo(Math.round(10 * 0.75 * 100) / 100);
+    // with Control covering it, the whole Terror
+    s.base.control = 40;
+    setMorale(s, []);
+    for (const t of ts) expect(t.morale).toBe(10);
+    // the text both UIs show, and the plan warning (Control as planned: this one master's work)
+    const v = controlView(s, 23);
+    expect(v.text).toBe('Control 23 / Defiance 36: Terror at 64%');
+    const w = controlWarning(s);
+    expect(w).toMatch(/^Thralls under-held: Control [\d.]+ \/ Defiance 36: Terror at \d+%; [\d.]+ more Control needed\. About \d+ more Thrall masters? at your masters' [\d.]+ Control each/);
+    expect(choices(s).find(c => c.id === 'end')!.label).toContain('Thralls under-held');
+  });
+  it('mercs are untouched by the shortfall', () => {
+    const s = game();
+    thralls(s, 3, 16);
+    const m = s.roster.mercs[0]!;
+    m.needs = { Food: 5 }; m.unmet = [];
+    s.base.control = 1000;
+    setMorale(s, []);
+    const whole = m.morale;
+    s.base.control = 0;
+    setMorale(s, []);
+    expect(m.morale).toBe(whole);
+  });
+});
+
+describe('D-1063, D-1064: three thrall needs from goods only', () => {
+  it('2 / 4 / 4 / 4 items a need a tier, one good each, no good above its own tier', () => {
+    for (const need of DREADS) {
+      const items = needItems(need);
+      expect([1, 2, 3, 4].map(t => items.filter(i => i.tier === t).length), need).toEqual([2, 4, 4, 4]);
+      for (const i of items) expect(i.goods.length, `${need} ${i.label}`).toBe(1);
+    }
+    expect(needItems('ThrallFood').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['vegetables', 'water']);
+    expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['wood', 'flax']);
+    expect(needItems('Wellbeing').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['herbs', 'linen']);
+  });
+  it('a dread item draws one whole size at its spending level (as a merc item), not its tiers\' slices', () => {
+    for (let l = 1; l <= 4; l++) for (let own = 1; own <= l; own++) expect(itemWp('Discipline', l, own)).toBe(P.morale.dreadLevelWp[l - 1]);
+  });
+  it('no master\'s service: a thrall\'s need is its goods\' points alone', () => {
+    const s = game(), [t] = thralls(s, 1, 3);
+    master(s);
+    s.base.buildings['Thrall Mess'] = makeBuilding('Thrall Mess', 22);
+    s.stock.vegetables = 100; s.stock.water = 100;
+    const ev: GameEvent[] = [];
+    runHomeWork(s, [], ev);
+    consumeNeeds(s, ev);
+    expect(servicePoints(s, 'Thrall Mess')).toBe(0);
+    expect(t!.needs.ThrallFood).toBeCloseTo(2 * itemPoints('ThrallFood', 1), 2);
+    expect(t!.needs.Discipline).toBeUndefined(); // no Discipline Yard: a ration, no Terror
+  });
+  it('thralls never leave over an unmet need: hunger counts the mercs only', () => {
+    const s = game(), ts = thralls(s, 3);
+    for (let w = 0; w < P.food.leaveAt + 3; w++) hungerWeek(s, noFed(), []);
+    expect(s.roster.thralls.map(t => t.id)).toEqual(ts.map(t => t.id));
+  });
+});
+
+describe('D-1063: the cell relic mirrors the room relic', () => {
+  it('its score x cellRelicPerPoint, and Blessed adds its Terror', () => {
+    const s = game(), [t] = thralls(s, 1);
+    const b = s.base.buildings.Prison!;
+    b.tier = 2; b.nodes.t2 = 1; b.nodes.relic = 1;
+    const slot = { kind: 'cell', index: b.rooms.findIndex(r => r.occupant === t!.id) } as const;
+    expect(slotOpen(s, slot)).toBe(true);
+    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Restraint', star: 2, level: 3, craftsmanship: 2, qualities: [], traits: [], slot, text: '' };
+    s.roster.relics.push(r);
+    const plain = roomRelicMorale(s, t!);
+    expect(plain).toBeCloseTo(slotScore(r, slotWants(s, slot)) * P.morale.cellRelicPerPoint * slotEff(s, slot));
+    r.traits = ['Blessed'];
+    expect(roomRelicMorale(s, t!) - plain).toBeCloseTo((P.forge.traits.Blessed!.terror ?? 0) * slotEff(s, slot));
+    expect(P.forge.traits.Blessed!.terror).toBeGreaterThan(0);
+  });
+});

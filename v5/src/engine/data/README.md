@@ -14,14 +14,14 @@ Tiers are 1–4 everywhere (tier 5 is after v5). Goods are named by their lowerc
 | `gather[]`, `make[]` | GATHER, MAKE | the page's tables as-is: `{building, skill, goods: [{name, recipes, note, flagged}]}`. `skill` is the page's label text ("Mining · Quarry merged in"), not a clean skill id; the clean skill is on the building card's job. |
 | `buildMaterials` | BUILD_MATERIALS | `{good: tier}`: rough guide to which goods a tier's building costs use (designer). A different frame from `goods[].tier` (steel and glassware differ). |
 | `needs` | NEEDS | `{Hygiene: [{tier, label, goods}]…}`: the six merc Morale needs. Each row is one way to meet the need at that tier; `goods: []` = a room or service with no upkeep (Common Room, Den). |
-| `dreads` | TERROR | `{Keep, Discipline}`, same row shape: the thralls' dreads (D-0299, D-0428). Discipline T1 is empty. |
+| `dreads` | TERROR | `{Food, Discipline, Wellbeing}`, same row shape: the thralls' three needs (D-1063, D-1064). The engine (data/index.ts) re-keys Food as `ThrallFood`, apart from the mercs' Food need. |
 | `prestige` | PRESTIGE | `{Library: [{tier, label, goods}]…}`: each Prestige building's toggle per tier (T2–T4, one good each; T1 has none). |
 | `categories[]` | BUILDINGS groups | `{name, note}`: Prestige, Gatherers, Workshops, Morale, Captives, Quest and other. |
 | `buildings[]` | BUILDINGS cards (D-0303) | see below. |
 
 **Building card** `{category, name, status, jobs, base, upgrades, prestigeBonus, note}`:
 - `status`: `settled` (ruled) · `draft` (Claude's) · `partial` · `todo`.
-- `jobs[]`: `{name, skill, slots, note}`. `skill` is the worker skill, or a phrase for patient/trainee jobs (`"any injured merc"`, `"Melee; thralls only"`: D-0866, a battle skill, every thrall may work it). `slots`: the Job's max; `null` = unlimited (gatherers, workshops). `note`: when extra slots open (`"slot 2 at T3"`). The first slot comes with the building; each further slot is an upgrade. `[]` = no Job (Dormitory, Captive Quarters, Captives' Yard, War Room); two entries = a worker Job plus a Patient/Trainee Job (Infirmary, Training Ground, Training Pit).
+- `jobs[]`: `{name, skill, slots, note}`. `skill` is the worker skill, or a phrase for patient/trainee jobs (`"any injured merc"`, `"Melee; thralls only"`: D-0866, a battle skill, every thrall may work it). `slots`: the Job's max; `null` = unlimited (gatherers, workshops). `note`: when extra slots open (`"slot 2 at T3"`). The first slot comes with the building; each further slot is an upgrade. `[]` = no Job (Dormitory, Prison, Thrall Mess, Discipline Yard, War Room); two entries = a worker Job plus a Patient/Trainee Job (Infirmary, Training Ground, Training Pit).
 - `base`: `{goods, text}`: what Build gives (its base output goods; for need buildings the need's T1 goods) and the card's build text.
 - `upgrades[]`, each unlocked separately at its `tier`:
   - `{kind: "yield", name, tier, good}`: a new good it can make (gatherer yield or workshop recipe; the recipe itself is in `goods`).

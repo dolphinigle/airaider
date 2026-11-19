@@ -298,12 +298,12 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     s = by(s, 'rvall').s;
     expect(s.roster.met).toHaveLength(2);
     const rec = s.roster.met.find(m => !m.captive)!;
-    expect(listed(s, { t: 'keep' })).toBe(false); // no Captives' Yard (no pens) yet
+    expect(listed(s, { t: 'keep' })).toBe(false); // no Prison (no pens) yet
     s.base.buildings.Dormitory!.rooms = s.base.buildings.Dormitory!.rooms.slice(0, 3); // full: 3 mercs, 3 rooms
     expect(listed(s, { t: 'hire' })).toBe(false);
     expect(step(s, { t: 'hire', unit: rec.id }).events[0]!.t).toBe('error');
     s.base.buildings.Dormitory!.rooms.push({ variant: 0, occupant: null });
-    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 9);
+    s.base.buildings.Prison = makeBuilding('Prison', 9); // D-1063: the pens are the Prison's
     const hireId = choices(s).find(c => c.cmd.t === 'hire')!.id;
     s = by(s, hireId).s;
     expect(s.roster.mercs.map(m => m.id)).toContain(rec.id);
@@ -451,7 +451,7 @@ describe('the roster in a played game', () => {
   it('every roster choice on every screen is accepted (unknowns, merc, roster) and the state stays plain JSON', () => {
     let s = onScreen(game(4), 'unknowns');
     s.base.buildings.Forge = forgeBuilding(9);
-    s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 10);
+    s.base.buildings['Prison'] = makeBuilding('Prison', 10);
     s.gold = 500;
     for (const k of ['recruit', 'captive', 'material', 'material'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
     s = by(s, 'rvall').s;
@@ -483,7 +483,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const s = game();
     s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
     s.base.buildings.Forge = forgeBuilding(10); // D-0799: Materials only once the forge is open
-    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: captive Unknowns only once the pens stand
+    s.base.buildings.Prison = makeBuilding('Prison', 11); // D-0428, D-1063: captive Unknowns only once the pens (the Prison's) stand
     s.base.output.Market = 2; // a Trader worked the stall
     const kinds = new Set<string>();
     for (let i = 0; i < 400; i++) for (const w of restockMarket(s)) kinds.add(w.kind === 'goods' ? 'goods' : w.ticket!.kind);

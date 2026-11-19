@@ -1,4 +1,4 @@
-// Writes a game with the Captives' Yard (the pens) holding three captives, the Training Pit with a Trainer at work, Captive
+// Writes a game with the Prison (the pens, D-1063) holding three captives, the Training Pit with a Trainer at work, Captive
 // Quarters with a free cell, the Interrogation Room with a Warden (D-0857), the Contracts Office with a Broker and a dealt board holding a Captive buyer, a met captive Stranger
 // and gold, for test/gui/pens.mjs and CLI checks (D-0428): `npx tsx test/gui/pens-save.ts <path>`.
 import { writeFileSync } from 'node:fs';
@@ -12,12 +12,13 @@ const s = newGame({ seed: 11 });
 s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 400;
 const [trainer, broker] = s.roster.mercs as [Merc, Merc];
 s.base.buildings[YARD] = makeBuilding(YARD, 9);
+s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
 s.base.buildings[PIT] = makeBuilding(PIT, 9);
 trainer.skills.Intimidation = { star: 3, level: 4, xp: 0 };
 trainer.level = 6; trainer.morale = 60; trainer.moraleLevel = 6;
 s.base.buildings[PIT]!.jobs[0]!.workers = [trainer.id];
 s.base.output[PIT] = 2;
-if (!s.base.buildings['Captive Quarters']) s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 9);
+if (!s.base.buildings['Prison']) s.base.buildings['Prison'] = makeBuilding('Prison', 9);
 s.base.buildings[OFFICE] = makeBuilding(OFFICE, 9);
 broker.skills.Negotiation = { star: 3, level: 3, xp: 0 };
 s.base.buildings[OFFICE]!.jobs[0]!.workers = [broker.id];
