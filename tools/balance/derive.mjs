@@ -220,38 +220,54 @@ function deriveOnce(C) {
   const wageWp = L => Math.round(wagePerW * BASE(L)) / T.WP_TO_GOLD;
   th.k = T.THRALLS_PER_MASTER; th.h = C.P.base.thrallHousing; th.mp = 1 + th.k * th.h;
   th.wage = rows.map(r => wageWp(r.L));
-  th.U = rows.map(r => r.goodsMerc); // a merc's Morale goods (its staff's service is the staff's work, as the master's is the master's)
+  // D-1064 (the designer: "merc needs have entertainer slots right? did you put that into calculation?"): U = a merc's whole Morale upkeep
+  // past its wage, its Morale goods AND its Morale staff's service (a thrall has no service, D-1063, so its goods pay all of T)
+  th.U = rows.map(r => r.goodsMerc + r.staffMerc);
   th.T = rows.map((r, i) => T.THRALL_UPKEEP_SHARE * (th.U[i] + th.wage[i]));
   th.T.forEach((t, i) => { if (!(t > 0)) bad('thralls', `Lv ${i + 1}: a thrall's upkeep on the peg is ${r2(t)} WP`, 'THRALL_UPKEEP_SHARE'); });
+  th.T.forEach((t, i) => { if (i && rows[i].tier === rows[i - 1].tier && t < th.T[i - 1] - 1e-9) bad('thralls', `Lv ${i + 1}: a thrall's upkeep ${r2(t)} falls under Lv ${i}'s`, 'the staff rows'); });
   th.netRatio = th.k / th.mp; // the derived consequence: the group's net a point of manpower over the mercs'
-  // the master's Terror service a thrall (engine servicePoints: the Torture Chamber's work x pointsPerWp over the thralls it serves): a master's
-  // week at the Morale buildings' Effectiveness (the Torture Chamber has no output toggles, as the Morale staff's) over its k thralls, from
-  // the tier the Torture Chamber can be built (none before it: no Discipline is served)
-  th.tcTier = C.buildings.find(b => b.name === 'Torture Chamber')?.buildTier ?? 1;
-  th.service = rows.map(r => (r.tier >= th.tcTier ? (r.base * (1 + r.mEff)) / th.k : 0));
-  th.gets = rows.map((r, i) => th.T[i] + th.service[i]); // what a thrall gets a week in WP: its dread goods (T) + its master's service
+  // D-1063: the master serves no need (its service is retired); what a thrall gets a week is its dread goods, T
+  th.gets = th.T;
   th.goodsAtPeak = T.TIER_PEAK.map(L => th.T[L - 1]);
-  th.masterShare = T.TIER_MID.map(L => P(L) / th.k); // the master's week a thrall takes (shown)
-  // the dread items (D-1062). The merc's T1 item is the T1 middle row's goods / the needs drawn there; a merc's T1 draw is the walkthrough's X1
-  // a need at every T1 row. A thrall's T grows with W through T1 (its W / 4 term), so a dread item sized at the middle row holds less than T at
-  // Lv 5-6 (the room check below). A CHOICE (the reason: a thrall must be able to draw its whole upkeep at every row): the T1 dread item is T1's
-  // PEAK row's T / the dreads drawn there (all T1 dread options: herbs from Lv 3, linen from Lv 5 on the walkthrough), and a tier's item is
-  // that x P(peak_t) / P(peak_1), the merc items' scaling read at the same rows as its base
-  th.drawnAtPeak = th.options[0].goods;
-  th.x1 = th.T[T.TIER_PEAK[0] - 1] / th.drawnAtPeak;
-  th.inc = T.TIER_PEAK.map(L => th.x1 * (P(L) / P(T.TIER_PEAK[0])));
+  // Control and Defiance (D-1063). A thrall's Defiance = the key table's Merc WP at its earned level, P(L) (the designer: "thrall's POWER ...
+  // is basically the table's merc * effectiveness at that level"). Control = THRALLS_PER_MASTER x the masters' WP at the Torture Chamber's
+  // Effectiveness. On the row the Chamber has the row's sources (tier steps, a toggle a tier, relics, gold levels), and its toggles count as
+  // every toggled building's output does on paper (the Prestige staff's, keyRow): the master's row WP P(L) plus its toggles' goods, base x
+  // the row's toggle net, turned into Control. So a master at the row handles k thralls of its level with the toggles off and
+  // k (1 + E + tog) / (1 + E) with them on, paying base x tog in goods (the toggle's ordinary net gain).
+  th.defiance = rows.map(r => r2(r.p));
+  th.masterControl = rows.map(r => th.k * r.base * (1 + r.eff + lerp(T.TOGGLES, r.L))); // Control a master gives, its toggles on
+  th.perMaster = rows.map((r, i) => th.masterControl[i] / r.p);                         // thralls of its level a master handles
+  th.togGoods = rows.map(r => r.base * lerp(T.TOGGLES, r.L));
+  // the group (a master + perMaster thralls) a point of manpower, over a merc's net (W - its upkeep); 4/3 with the toggles off (D-1061)
+  th.groupRatio = rows.map((r, i) => { const G = th.U[i] + th.wage[i], k2 = th.perMaster[i], merc = r.p - G;
+    return ((k2 * r.p - G - th.togGoods[i] - k2 * th.T[i]) / (1 + k2 * th.h)) / merc; });
+  th.groupRatio.forEach((x, i) => { if (rows[i].p - th.U[i] - th.wage[i] > 0 && x < th.netRatio - 1e-9) bad('thralls', `Lv ${i + 1}: a master and its thralls net ${r3(x)} of the mercs a point of manpower, under the peg's ${r3(th.netRatio)}`, 'THRALLS_PER_MASTER or the toggles'); });
+  // the dread items (D-1064 point 2: "each item's slice is derived"). A dread item draws ONE size at its building's spending level, as a merc
+  // item does (D-1048; the engine reads morale.dreadLevelWp[t - 1] whole). The designer's counts (2 / 4 / 4 / 4 items a need, "we can just
+  // make them consume DOUBLE of it") are fewer than a merc item's draw needs, so the size is what fills the peg: every dread option to the
+  // tier on at the tier's peak draws the thrall's whole upkeep there, Y_t = T(peak_t) / the dread options to tier t
+  // and, D-1048's rule for the mercs' items (a higher tier's item never draws less than a lower one: raising a building's spending level
+  // never lowers what an item gives), the larger of that and the tier below's. With the designer's counts T2's fill (T(11) / 18) is 4% under
+  // T1's (T(6) / 6): a Lv 7 thrall on the six T1 items would fall to Lv 6 when its building is raised to level 2 (16.98 Terror against 17)
+  th.fill = T.TIER_PEAK.map((L, i) => th.T[L - 1] / th.options[i].goods);
+  th.inc = th.fill.reduce((a, x) => [...a, Math.max(x, a.at(-1) ?? 0)], []);
   th.max = th.options.map((o, i) => th.inc[i] * (o.goods + o.rooms));
-  // the room a thrall's dread items hold at a row (the engine's itemWp: a dread item of own tier o at spending level t draws dreadLevelWp's
-  // slices o..t), every dread option of the row's tier on at that tier: sum over k <= t of slice k x the options whose own tier is at most k
-  // (options.goods is already that cumulative count)
-  th.room = [1, 2, 3, 4].map(t => sum(th.options.slice(0, t).map((o, i) => th.inc[i] * o.goods)));
+  // a thrall's draw against the merc's per-option draw at the peak (a merc's Morale goods there / its options): D-1064 said "about 0.67 / 1.06 / 1.23 / 1.33"
+  th.vsMerc = T.TIER_PEAK.map((L, i) => th.inc[i] / (row(L).goodsMerc / (mo.options[i].goods + mo.options[i].rooms)));
+  // the room every dread option of the row's tier holds (all on at that tier's size): T at every row of the tier must fit
+  th.room = th.options.map((o, i) => th.inc[i] * o.goods);
   rows.forEach((r, i) => { if (th.T[i] > th.room[r.tier - 1] + 1e-9) bad('thralls', `Lv ${r.L}: a thrall's upkeep ${r2(th.T[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
-  th.inc.forEach((x, i) => { if (!(x > 0)) bad('thralls', `T${i + 1}: a dread item draws ${r3(x)} WP`, 'THRALLS_PER_MASTER'); });
-  // Terror to reach (D-1062): Morale's method on what a thrall gets, its dread goods and its master's service (as Morale's uses a merc's
-  // goods and its staff's service): the greatest convex minorant of 10 x gets on the row below, with Morale's three checks below
+  th.inc.forEach((x, i) => { if (!(x > 0)) bad('thralls', `T${i + 1}: a dread item draws ${r3(x)} WP`, 'the dread counts'); });
+  // Terror to reach (D-1062, D-1063): Morale's method on what a thrall gets, now its dread goods alone: the greatest convex minorant of
+  // 10 x T on the row below, with Morale's three checks below
   th.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * th.gets[L - 2])];
   th.forLevel = convexMinorant(th.getsAt);
   th.cellRelicPerPoint = r2((T.ROOM_RELIC_SHARE * th.forLevel[16]) / T.RELIC_ANCHORS[16].star); // a cell relic: Morale's room-relic rule on Terror's table
+  // a Blessed cell relic's Terror (the designer: "cell relic should be the same effect as merc relic, just replacing morale with terror"):
+  // the room relic's rule, an old point = half a tier-1 item, on the tier-1 dread item
+  th.oldPoint = r2((T.POINTS_PER_WP * th.inc[0]) / 2);
   // "a worker that alone makes more than its kind's budget is a balancing failure": one staff's service a merc against its need's goods
   for (const r of rows) if (r.mStaff) {
     const one = (r.base * (1 + r.mEff)) / r.m, kind = mo.max[r.tier - 1] / 6;
@@ -365,6 +381,29 @@ function deriveOnce(C) {
     D.unknownShare = [1, 2, 3, 4].map(t => { const q = quest(wkD(t), T.TIER_MID[t - 1]); return r3(Math.min(1 - C.P.quest.goodsDropShare, D.unknownNeed[t - 1] / Math.max(1e-9, (C.P.quest.drops[wkD(t)] ?? 1) * q.payF))); });
     D.unknownShare.forEach((x, i) => { if (x >= 1 - C.P.quest.goodsDropShare - 1e-9) bad('drops', `T${i + 1}: the Unknowns a week the rows need fill every non-goods drop slot`, 'MATERIAL_WEEKS'); });
     D.goldDropShare = D.unknownShare.map(x => r3(1 - C.P.quest.goodsDropShare - x)); }
+  // ---------------------------------------------------------- 6b. the thrall walkthrough (balance.md section 0: the paper walkthrough)
+  // What a company that builds the Prison when T2 opens meets, tier by tier, read from the rows (nothing here is written into the game):
+  // captives a week = the Unknowns a week x the captive kind's weight share (the pens stand, so the kind is dealt); every captive broken into
+  // a thrall at the company's level (an upper bound: a Warden may win one over as a merc); the dread items a thrall needs on to hold the
+  // tier's first level and to climb to the next tier (Terror to reach / 10 x the tier's item, the building at the tier's spending level);
+  // masters for the thralls at the peak (toggles on, Control / Defiance); and the thralls' net (W - T each, less the masters' own W taken
+  // from production and their upkeep) against the company's WP at the peak.
+  { const th = D.thralls, kw = C.P.quest.unknownKinds ?? {}, wSum = sum(Object.values(kw)), capShare = wSum ? (kw.captive ?? 0) / wSum : 0;
+    const tierWeeks = t => sum(LEVELS.filter(L => tierOf(L) === t).map(L => D.weeks[L - 1]));
+    let held = 0;
+    th.walk = [2, 3, 4].map(t => {
+      const L0 = T.TIER_START[t - 1], Lp = T.TIER_PEAK[t - 1], perWeek = D.unknownNeed[t - 1] * capShare, arrive = perWeek * tierWeeks(t);
+      held += arrive;
+      const item = T.POINTS_PER_WP * th.inc[t - 1], hold = Math.ceil(th.forLevel[L0] / item - 1e-9), climb = Math.ceil(th.forLevel[Math.min(T.MAX_LEVEL, Lp + 1)] / item - 1e-9);
+      const r = row(Lp), masters = Math.ceil(held / th.perMaster[Lp - 1] - 1e-9), G = th.U[Lp - 1] + th.wage[Lp - 1];
+      // against mercs on the same manpower (D-1061's comparison: a thrall takes thrallHousing of the limit, a master 1): the thralls net W - T
+      // each, the masters make nothing and eat G and their toggles' goods; the same manpower in mercs nets W - G a point
+      const gainAt = n => { const mp = held * th.h + n, net = held * (r.p - th.T[Lp - 1]) - n * (G + th.togGoods[Lp - 1]), mercs = mp * (r.p - G); return { mp, net, mercs, gain: net - mercs }; };
+      const exact = held / th.perMaster[Lp - 1], { mp, net, mercs } = gainAt(masters), pegGain = gainAt(exact).gain;
+      return { t, from: r1(D.reach[L0 - 1]), perWeek: r3(perWeek), every: r1(1 / Math.max(1e-9, perWeek)), arrive: r1(arrive), held: r1(held), hold, climb, options: th.options[t - 1].goods,
+        masters, exact: r2(exact), pegGain: r1(pegGain), mp: r1(mp), net: r1(net), mercs: r1(mercs), gain: r1(net - mercs), company: r1(r.company), share: (net - mercs) / r.company, G };
+    });
+    th.walk.forEach(w => { if (w.climb > w.options) bad('thralls', `T${w.t}: a thrall needs ${w.climb} dread items to climb to the next tier, over the ${w.options} options`, 'the dread sizes'); }); }
   const onTime = (f, t) => { // a row's column read at a week: linear between the weeks the levels are reached
     const pts = LEVELS.map(L => [D.reach[L - 1], f(row(L))]);
     for (let i = 0; i < pts.length - 1; i++) if (t <= pts[i + 1][0]) return pts[i][1] + ((pts[i + 1][1] - pts[i][1]) * Math.max(0, t - pts[i][0])) / (pts[i + 1][0] - pts[i][0]);
