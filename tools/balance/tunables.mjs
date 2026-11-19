@@ -56,6 +56,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the designer (D-1046): "start with 0 linen and make it "normal" for when starting out to be missing out of linen needs" and "to smooth
   // out early game, i think i also want to make herbs by default have zero stock": the basic needs the opening holds no good for
   OPENING_OUT: ['Clothing', 'Medicine'],
+  // the walkthrough's makers (its plan, D-1050): the Work Yard (water, wood) stands from the start; each basic need's maker comes with its need building
+  WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor' },
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)

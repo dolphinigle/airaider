@@ -796,10 +796,8 @@ export function chooseQuest(s: GameState): Chosen | null {
       // E-0355 (D-0828): a nightmare in its last week is lost unsent, so it goes at lower odds then (before, the usual line: wait for them)
       const line = q.difficulty === 'nightmare' && q.stands === s.week ? HABITS.nightmareLastWin : HABITS.minWin;
       if (win < (risky ? HABITS.riskyWin : line) || (risky && e.downs >= 0.5)) continue;
-      // E-0376: a squad that leaves too few hands for the Prestige holds and a maker of each Food or Drink good already out stays home
-      // (seed 3, week 5: three mercs, a squad of two, the Scribe alone at home, the vegetables out and every merc at Morale -12: an
-      // unmet need costs a whole tier-1 item)
-      if (homeHands(s, e.squad) < neededPrestige(s).size + outMakers(s)) continue;
+      // E-0376 round 4 (D-1050): a quest pays its 1x part in goods, so a sensible player quests every week with the squad the row assumes
+      // (the round-1 habit kept the makers home when a Food or Drink good was out: with no quest, no goods part and no gold, seed 3 starved)
       // E-0376: never the only worker of a Prestige building whose absence dims the base (bestSquad sends one only when the squad cannot
       // fill without it; seed 2 then sent its Scribe every week, held fell to 0 and every need building went dark)
       if (e.squad.some(id => crashKeepers(s).has(id))) continue;

@@ -20,7 +20,7 @@ export const P = {
     // E-0368 (D-0927, D-0932): the tier-1 X fell 0.15 -> 0.019 (a point's cost rises with the tier, so the tier-1 point is the cheapest);
     // vegetables, water and linen 1.8 / 1.8 / 3 -> 0.25 / 0.25 / 0.5 keep D-0452's clock (about 4 weeks of the starters' Food and Drink
     // rations); wood (the builds) and herbs (the wounded) stay
-    stock: { vegetables: 1.6, water: 1.6, wood: 28.8, herbs: 0, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": over Lv 1-2, the company's draw less its producers' goods (a fifth a ration good); the wood also holds the purchases' goods part
+    stock: { vegetables: 2.1, water: 6.8, wood: 36.9, herbs: 0, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": over Lv 1-2, the company's draw less its producers' goods (a fifth a ration good); the wood also holds the purchases' goods part
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)

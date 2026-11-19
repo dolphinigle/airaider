@@ -287,9 +287,22 @@ export function derive(C) {
   // the opening covers every T1 level's goods shortfall (the draw and the purchases' goods part over what its producers make; the Scribe the
   // game opens with off Lv 1's), so the walkthrough's home cover is 100% through T1; the purchases' goods part comes first (wood)
   const t1 = LEVELS.filter(L => tierOf(L) === 1);
-  const opening = t1.map(L => { const r = row(L), w = D.weeks[L - 1], made = (r.producers - openScribe(L)) * r.p - r.pGoods + r.squad * r.p, short = Math.max(0, r.m * mo.drawn[L - 1] + buyGoods - made);
-    return { L, w, made, short, wood: w * Math.min(short, buyGoods), goods: w * Math.max(0, short - buyGoods), net: w * (r.progress - buyGold) }; });
-  const woodWp = sum(opening.map(o => o.wood)), goodsWp = sum(opening.map(o => o.goods));
+  // D-1050: the goods by maker. Each basic need's good is made only once its maker stands (the walkthrough's plan, WALK_MAKERS: the Work
+  // Yard from the start, each need's maker with its need building in WALK_ORDER); the producers (the Scribe the game opens with off Lv 1's)
+  // split over the makers standing, a maker's work over its goods; the squad's quest pays its 1x part in goods at the expected odds,
+  // spread over the goods drawn by their draw; the purchases' goods part is wood. The opening holds each good's shortfall over T1.
+  const NEED_GOOD = { Food: 'vegetables', Drink: 'water', Hygiene: 'wood', Medicine: 'herbs', Clothing: 'linen' };
+  const opening = t1.map(L => { const r = row(L), w = D.weeks[L - 1], i = L - 1;
+    const drawn = T.BASIC_NEEDS && Object.keys(NEED_GOOD).filter(n => !mo.outNeeds[i].includes(n));
+    const standing = new Set([T.WALK_MAKERS.start, ...T.WALK_ORDER.slice(0, mo.served[i]).map(n => T.WALK_MAKERS[n]).filter(Boolean)]);
+    const hands = (r.producers - openScribe(L)) * r.p - r.pGoods, quest = r.squad * r.p, need = {}, made = {}, short = {};
+    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1 + (NEED_GOOD[n] === 'wood' ? buyGoods : 0);
+    const totNeed = sum(Object.values(need));
+    for (const n of drawn) { const g = NEED_GOOD[n], mk = T.WALK_MAKERS[n], goodsOfMk = drawn.filter(x => T.WALK_MAKERS[x] === mk).length;
+      made[g] = standing.has(mk) ? hands / standing.size / goodsOfMk : 0; short[g] = w * Math.max(0, need[g] - made[g] - quest * (need[g] / totNeed)); }
+    return { L, w, made: sum(Object.values(made)), short: sum(Object.values(short)) / w, byGood: short, standing: [...standing], net: w * (r.progress - buyGold) }; });
+  const byGood = Object.fromEntries(ration.map(g => [g, sum(opening.map(o => o.byGood[g] ?? 0))]));
+  const woodWp = byGood.wood, goodsWp = sum(Object.values(byGood)) - woodWp;
   // gold: enough for the lowest point of the T1 purchases' gold part against the progress (it never goes under 0)
   let cum = 0, low = 0; for (const o of opening) { cum += o.net; low = Math.min(low, cum); }
   const startGold = Math.ceil((-low * T.WP_TO_GOLD) / 5) * 5;
@@ -301,8 +314,7 @@ export function derive(C) {
   const t1Buys = sum(t1.map(L => D.weeks[L - 1] * T.PURCHASES[0])), presLeft = row(t1.at(-1) + 1).prestige * T.POINTS_PER_WP - t1Buys * pr.purchase[0] * D.count[0].holding / D.count[0].all;
   D.carry = { goldT1: leftT1, presT1: presLeft };
   D.start = { goldWp: startGold / T.WP_TO_GOLD, woodWp, goodsWp, openScribe: openScribe(1), gold: startGold, shortLevels: opening.filter(o => o.short > 0).map(o => o.L),
-    stock: Object.fromEntries(ration.map(g => { const none = T.OPENING_OUT.some(n => ({ Clothing: 'linen', Medicine: 'herbs', Food: 'vegetables', Drink: 'water', Hygiene: 'wood' })[n] === g);
-      return [g, none ? 0 : r1((goodsWp / (ration.length - T.OPENING_OUT.length) + (g === 'wood' ? woodWp : 0)) / val(g))]; })) }; // the out needs' goods: none
+    stock: Object.fromEntries(ration.map(g => [g, r1(byGood[g] / val(g))])) }; // each good's T1 shortfall (none for a good drawn only once its maker stands)
   for (const r of rows) if (r.tier === 1) mo.cover[r.L - 1] = 1;
   mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? mo.served[i] * X1 : r.goodsMerc) * mo.cover[i] - mo.unmetAt[i]);
   mo.forLevel = [0, 0, ...LEVELS.slice(1).map(L => Math.floor(T.POINTS_PER_WP * mo.gets[L - 2] + 1e-9))];
