@@ -28,7 +28,7 @@ function rich(seed = 1): GameState {
   const s = newGame({ seed });
   s.gold = 1e6;
   s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little)
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
@@ -399,7 +399,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const s = rich(), ms = s.roster.mercs.map(m => plain(m, { Cooking: 1 }));
     build(s, 'Mess Hall');
     run(s, { t: 'assign', unit: ms[0]!.id, building: 'Mess Hall', job: 0 });
-    s.stock.vegetables = 100; s.stock.linen = 100; s.stock.herbs = 100; // D-1046: the opening has no linen, no herbs
+    s.stock.vegetables = 100; s.stock.linen = 100; s.stock.herbs = 100; s.stock.water = 100; // D-1046: the opening has no linen, no herbs; D-1049: little water
     return { s, ms };
   }
   it('B21: mercs start with no needs; a need opens only through research of its core building', () => {
@@ -713,15 +713,15 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const cM = P.prestige.purchase[0]!, cT = cM; // one Prestige price a tier (balance-numbers.md "Time")
     research(s, 'Mess Hall'); research(s, 'Tavern');
     run(s, { t: 'build', building: 'Tavern' });
-    s.base.prestige.held = baseline + 2; // cM + cT - 2 short: Tavern to 0%, Mess Hall short the rest
+    s.base.prestige.held = baseline + cM / 2; // cT + cM / 2 short: Tavern to 0%, Mess Hall at half (D-1049: a T1 purchase may hold 1)
     applyEff(s);
     const [a, b] = s.base.prestige.entries.filter(e => ['Mess Hall', 'Tavern'].includes(e.building));
     expect(b!.eff).toBe(0);
-    expect(a!.eff).toBeCloseTo((cM - (cM + cT - 2 - cT)) / cM);
+    expect(a!.eff).toBeCloseTo(0.5);
     expect(s.base.buildings.Tavern!.eff).toBe(0);
-    s.base.prestige.held = baseline + cM + cT - 2; // 2 short on the Tavern
+    s.base.prestige.held = baseline + cM + cT / 2; // half the Tavern short
     applyEff(s);
-    expect(s.base.buildings.Tavern!.eff).toBeCloseTo((cT - 2) / cT);
+    expect(s.base.buildings.Tavern!.eff).toBeCloseTo(0.5);
     expect(s.base.prestige.entries[0]!.eff).toBe(1);
   });
   it('P8: 6 short on a 30 entry leaves it at 80%', () => {

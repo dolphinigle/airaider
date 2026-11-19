@@ -137,6 +137,12 @@ The designer caught pass 1's patches (the 0.025 ration "token", the vegetable br
 - **Lv 2's Morale share** is 69%, not over 100%: four mercs drawing 1.38 WP against the row's 2 WP a merc. The designer's two targets (1.5 WP a merc at the start, over 100% at Lv 2) cannot both hold with Lv 2's merc WP at 2.0: a question for the designer.
 - **The confirming text-UI run** (seed 3, 15 weeks): levels 3 / 3 / 4 / 3 at week 15 (the walkthrough: Lv 4 at week 12.7), Morale 14 a merc, Prestige 39 / 26, gold 128, but 4 mercs against the walkthrough's 6: the run's manpower lags the rungs. Not patched; the next round reproduces it on paper.
 
+### Round 4 (Opus, 2026-11-19): the quest's goods part, whole Prestige staff, the walkthrough through T4 (D-1049): NOT finished
+
+- **On paper:** quests pay their 1x part in goods (easy 60%, medium and hard 63%, nightmare 67% of the pay), so the rows past T1 keep the key table's Morale share (Lv 7 79%, Lv 11 74%, Lv 16 68%, Lv 21 59%); Prestige staff are whole people (the hiring lag: the row's 1.3-1.8 Scribes at Lv 3-5 put the rungs ahead of a one-Scribe company); the walkthrough runs Lv 1-21 (opening block), gold used every level and carried into each tier's first buys (769 / 1,420 / 3,116 at the T1 / T2 / T3 peaks).
+- **A failure the paper did not reproduce:** the auto-player's seed-3 fixture (test/goods-breakdown, 24 weeks) collapses: the opening stock (1.6 vegetables, 1.6 water, sized on the quest's goods and on production spread over every good) is eaten in week 1-2, no vegetables are made before the Farm stands and is staffed, Morale sits under 2, the bot keeps its makers home (no quest, so no goods part and no gold: 13 gold from week 3), and by week 25 every merc has left. The paper model is missing the goods by maker: each ration good's stock must last until its maker stands (the walkthrough's purchase order), and the quest's goods arrive only when a squad goes. Next: model the makers per good in the walkthrough, re-derive the opening, then the one confirming run.
+- **Tests:** 7 failures left (balance-r5, events banner, goods-breakdown x2, rations Morale, report-xp x2), fixtures on the auto-player's old opening; base.test fixtures updated to the derived numbers (the T1 Prestige price is 1). Golden not regenerated; no confirming run.
+
 ## Verdict
 
 ## Next
