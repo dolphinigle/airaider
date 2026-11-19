@@ -62,7 +62,7 @@ export const GOOD_GLYPH: Record<string, string> = {
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */
-export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Keep: '🥣', Discipline: '⛓️' };
+export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', ThrallFood: '🥣', Discipline: '⛓️', Wellbeing: '🩹' };
 /** The resources (ui-language.md "Resource hues"), a building's work, housing's rooms and cells, and the Prestige ladder's prizes. */
 export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', terror: '⛓', xp: '✦', work: '⚒️', room: '🛏️', cell: '⛓️', materials: '🧱' } as const;
 export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '💎', gold: '🪙', item: '🧪' }; // D-0976: a consumable rung

@@ -3,24 +3,24 @@
 // "Morale: the six needs", "Terror"), prestige.md ("Where Prestige comes from", "Spending, shortfall and Disable").
 
 import { P } from '../params';
-import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { overLost, supported, traitMorale, traitPrestige } from '../roster';
+import { overLost, supported, traitMorale, traitPrestige, traitTerror } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, nodeEffs, forgeSkill, hasWorkerJob,
+  slotWants, nodeEffs, forgeSkill,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
-import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
-import { FORGE, LIFT_NODE, NEED_OF, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { TORTURE, syncOver, weekControlShare } from './manpower';
+import { FORGE, LIFT_NODE, NEED_OF, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -55,7 +55,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
   s.base.wp = {};
   s.base.made = {};
   s.base.starved = {};
-  s.base.masters = 0; // D-0812 point 3: the Thrall masters at work this week (needScore's handled share)
+  s.base.control = 0; // D-1063: the Control the Torture Chamber's Thrall masters give this week (setMorale's share)
   // D-0993: the battle items packed this week draw their upkeep first, from the stock the week's consumption draws on (Claude's
   // reading: the week the quest is sent); the pick was checked against the stock, so it is short only if the stock fell since
   for (const [g, n] of Object.entries(upkeep ?? {})) {
@@ -90,8 +90,8 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
         run += (ne[t.id] ?? 1) * toggleShown(level); // D-0292: a toggle adds its mod at its node's efficiency
       }
     }
-    if (name === TORTURE) s.base.masters = present.filter(m => !m.thrall).length; // home mercs only (canWork keeps thralls out)
     const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
+    if (name === TORTURE) s.base.control = P.captives.controlPerWp * out; // D-1063: its Thrall masters' work (home mercs only) at its Effectiveness
     s.base.wp[name] = charged ? { ...w, toggleWork: charged } : w;
     s.base.output[name] = out;
     // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making
@@ -189,7 +189,7 @@ function bonusStat(s: GameState, name: string): number | null {
   // prestige.md (D-0427, D-0428, D-1022, Claude's reading): the Colosseum reads the Craftsmanship of the relics in the thralls' cells,
   // the Armory that of the relics in the mercs' rooms; a unit with no relic there counts 0
   const homeCraft = (m: Merc): number => {
-    const kind = m.thrall ? 'cell' : 'room', i = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+    const kind = m.thrall ? 'cell' : 'room', i = s.base.buildings[m.thrall ? PRISON : 'Dormitory']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
     const r = i >= 0 && slotOpen(s, { kind, index: i }) ? relicIn(s, { kind, index: i }) : undefined;
     return r?.craftsmanship ?? 0;
   };
@@ -242,7 +242,7 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
     ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
-      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
+      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : `${PRISON} cell`} ${slot.index + 1}`;
       return { id: r.id, name: `${r.name} · ${where}`, amount: (r.star * pr.perRelicStar + traitPrestige(r)) * slotEff(s, slot) };
     }),
   };
@@ -310,9 +310,7 @@ export function liftDims(s: GameState, away: string[]): void {
 export function needServing(s: GameState, need: string): boolean {
   const name = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!;
   const b = s.base.buildings[name];
-  if (!b || b.eff <= 0) return false;
-  // a dread's building (Terror, the thralls' side) keeps the D-0300 gate: staffed (the ruling is about the Morale buildings; the Captives' Yard has no Job)
-  return !(DREADS as readonly string[]).includes(need) || !hasWorkerJob(name) || (s.base.output[name] ?? 0) > 0; // D-0857: the Yard's Warden is not its Keep's worker
+  return !!b && b.eff > 0; // D-1063: the thralls' three need buildings have no worker Job either: built and lit, they serve
 }
 /** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). `allOn`: D-0406's Need Met Free, every owned item counts whatever its toggle says. */
 export function servedItems(s: GameState, need: string, allOn = false): ReturnType<typeof needItems> {
@@ -394,8 +392,9 @@ interface Basket { unit: Merc; need: string; items: { tier: number; own: number;
  * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
  * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
  * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment only through its building. D-0903: a thrall
- * draws its two dreads' tier-1 goods (the five basics: Keep's water, vegetables, herbs and linen, Discipline's wood) the same way,
- * always on: through the building's tier-1 items when it serves, else as a ration with no Terror.
+ * draws its three needs' tier-1 goods (D-1064: Food's vegetables and water, Discipline's wood and flax, Wellbeing's herbs and linen)
+ * the same way, always on: through the building's tier-1 items when it serves, else as a ration with no Terror. An unmet thrall
+ * need only lowers Terror: thralls never leave (D-1064 point 5; hunger.ts counts mercs only).
  */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
@@ -463,17 +462,10 @@ function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { co
  *  about to be shared out thin before the week runs (E-0039 playtest r5: upgrades took the wood and Hygiene went unwarned).
  *  As consumeNeeds: recipes draw first (last week's draw); `need` is the whole draw, `have` what is left for it. */
 export function needsShort(s: GameState): { good: string; have: number; need: number; recipes?: number }[] {
-  // this week's serving, as needServing: a Morale building that is up serves with or without a worker (D-0495; E-0351: the warning
-  // had still asked for one and understated the draw); a dread's building is up and staffed by someone home (last week's output
-  // is not known yet)
-  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
-  const staffed = (st: GameState, need: string): boolean => {
-    const b = st.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
-    if (!b || b.eff <= 0) return false;
-    return !(DREADS as readonly string[]).includes(need) || !hasWorkerJob(b.name) || b.jobs.some(j => j.workers.some(w => !away.has(w)));
-  };
+  // this week's serving, as needServing: a need building that is up serves with or without a worker (D-0495; E-0351: the warning
+  // had still asked for one and understated the draw; D-1063: the thralls' need buildings have no Job)
   const have = (g: string): number => Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0));
-  const { cover, demand } = shareOut(s, baskets(s, staffed), have);
+  const { cover, demand } = shareOut(s, baskets(s), have);
   const r1 = (x: number): number => Math.round(x * 10) / 10, r2 = (x: number): number => Math.round(x * 100) / 100;
   return Object.keys(cover).filter(g => cover[g]! < 1 - EPS).map(good => {
     const h = have(good), need = demand[good]!, d = r1(h) === r1(need) ? r2 : r1; // "0.9 of 0.9" read as enough (playtest round 6): a second decimal tells them apart
@@ -512,8 +504,8 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
   }
   for (const l of lines.values()) {
     const bname = NEED_BUILDING[l.need as keyof typeof NEED_BUILDING], who = plural(l.units, l.thrall ? 'thrall' : 'merc');
-    const how = `${l.need} for ${who}${l.wear ? ' (wears out slowly)' : ''}${l.who === 'Ration' ? (s.base.buildings[bname] ? `: the ${bname} is not serving` : `: no ${bname}`) : ''}`;
-    flowLine(s, l.good, l.amount, l.who, how, l.cover < 1 - EPS ? `${l.need} for ${who}: each got ${Math.round(l.cover * 100)}% of their share` : undefined);
+    const how = `${needName(l.need)} for ${who}${l.wear ? ' (wears out slowly)' : ''}${l.who === 'Ration' ? (s.base.buildings[bname] ? `: the ${bname} is not serving` : `: no ${bname}`) : ''}`;
+    flowLine(s, l.good, l.amount, l.who, how, l.cover < 1 - EPS ? `${needName(l.need)} for ${who}: each got ${Math.round(l.cover * 100)}% of their share` : undefined);
   }
   const used: Record<string, number> = {};
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) used[g] = f.used;
@@ -541,17 +533,15 @@ function fedShare(b: Basket): number {
 }
 
 /**
- * A unit's score in one need (base.md Open details "Item points", "Morale building output"): each item it gets gives its tier
- * (a dread: × P.morale.dreadFactor), scaled by the building's efficiency; plus service points (output ÷ 4; the Captives'
- * Yard adds its effectiveness E). Served only if it gets an item, or the need has none yet (Discipline at tier 1: service).
+ * A unit's score in one need (base.md Open details "Item points", "Morale building output"): each item it gets gives its points,
+ * scaled by the building's efficiency; plus a merc need's service points (its staff's work). D-1063: a thrall's need has no service
+ * (no worker serves it): its goods alone. Served only if it gets an item, or the need has none yet.
  */
 function needScore(s: GameState, b: Basket): number {
   const name = Object.keys(NEED_OF).find(x => NEED_OF[x] === b.need)!, bld = s.base.buildings[name]!;
   if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
   const points = b.items.reduce((a, i) => a + itemPoints(b.need, i.tier, i.own) * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
-  // D-0812 point 3, D-0814, D-0816: Discipline at the share of the thralls this week's Thrall masters handle (the goods are drawn as before)
-  const handled = b.need === 'Discipline' ? handledShare(s.base.masters ?? mastersAtWork(s, []), s.roster.thralls.length) : 1;
-  return Math.round((points + servicePoints(s, name)) * handled * 100) / 100;
+  return Math.round((points + (isDread(b.need) ? 0 : servicePoints(s, name))) * 100) / 100;
 }
 
 // ------------------------------------------------------------ step 5: Morale and Terror
@@ -563,15 +553,16 @@ export function moraleLevelFor(morale: number, table: number[] = P.morale.forLev
   return lv;
 }
 
-/** A room's (cell's) relic adds slot score ÷ 3 to its occupant (balance.md; mercs.md "What the score does"). */
+/** A room's (cell's) relic adds its slot score x the per-point rate to its occupant (balance.md; mercs.md "What the score does").
+ *  D-1063: the cell relic mirrors the room relic, Terror for Morale: P.morale.cellRelicPerPoint, and its traits (Blessed) add Terror. */
 export function roomRelicMorale(s: GameState, u: Merc): number {
-  const h = s.base.buildings[u.thrall ? 'Captive Quarters' : 'Dormitory'];
+  const h = s.base.buildings[u.thrall ? PRISON : 'Dormitory'];
   const i = h?.rooms.findIndex(r => r.occupant === u.id) ?? -1;
   if (i < 0) return 0;
   const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
-  // D-0292: × its node's efficiency; D-0427: Blessed adds its Morale in a merc's room
-  return r ? (slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'room' ? traitMorale(r) : 0)) * slotEff(s, slot) : 0;
+  // D-0292: × its node's efficiency; D-0427: Blessed adds its Morale in a merc's room (D-1063: its Terror in a thrall's cell)
+  return r ? (slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r))) * slotEff(s, slot) : 0;
 }
 
 /**
@@ -594,12 +585,13 @@ export const traitMoraleOf = (m: { traits: { name: string }[]; level: number }):
 export const unmetPenaltyOf = (need: string, _level?: number): number => P.morale.unmetPenalty[need] ?? 0;
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   syncOver(s); // D-0840: the week's leavers and rungs paid move the overage before the levels are read
+  const held = weekControlShare(s); // D-1063: the thralls' Terror at Control / their summed Defiance (at most 1)
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
     if (!m.thrall) {
       v += traitMoraleOf(m);
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
-    }
+    } else v *= held;
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table

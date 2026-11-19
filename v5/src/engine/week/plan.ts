@@ -15,7 +15,7 @@ import { P } from '../params';
 import { forgeNote, lockText, maxHp, wardWarning } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
-import { TORTURE, handling, levelsLost, manpowerOver, overWarning, unhandledWarning } from '../base/manpower';
+import { TORTURE, controlView, controlWarning, levelsLost, manpowerOver, overWarning } from '../base/manpower';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
 /** `building`/`job`: where a unit works or rests (its home Job), for the GUI's building badge (the same as `what` says). */
@@ -23,7 +23,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'forge' | 'handlers' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'forge' | 'control' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -76,12 +76,12 @@ export function weekPlan(s: GameState): WeekPlan {
     if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need), kind: need === 'Food' ? 'hungry' : 'thirsty', units: xs.map(h => h.unit), need });
   }
   const ward = wardWarning(s); // D-0857 point 7: the captive converts (or is done) with no free cell or room: it waits locked
-  if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: "Captives' Yard" });
+  if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: "Captive Yard" });
   const forge = forgeNote(s); // D-0802: a Material and no Forger, a Forger and no Material, too little gold: nothing made
   if (forge) warnings.push({ text: forge, fix: { screen: 'forge', label: 'Open the Forge' }, kind: 'forge', building: 'Forge' });
-  // D-0812 point 3: thralls left unhandled this week as planned (fewer Thrall masters home than they need): their Discipline falls
-  const unhandled = unhandledWarning(s);
-  if (unhandled) { const h = handling(s); warnings.push({ text: unhandled, fix: { screen: 'building', id: TORTURE, label: `Open ${TORTURE}` }, kind: 'handlers', building: TORTURE, n: h.handled, of: h.thralls }); }
+  // D-1063: the thralls' Defiance over Control this week as planned (too few Thrall masters home): every thrall's Terror falls to the share
+  const underHeld = controlWarning(s);
+  if (underHeld) { const v = controlView(s); warnings.push({ text: underHeld, fix: { screen: 'building', id: TORTURE, label: `Open ${TORTURE}` }, kind: 'control', building: TORTURE, n: Math.round(v.control * 10) / 10, of: Math.round(v.defiance * 10) / 10 }); }
   // D-0840: over the manpower limit: every unit supports fewer levels while it lasts (n: points over, of: the levels lost)
   const over = overWarning(s);
   if (over) warnings.push({ text: over, fix: { screen: 'prestige', label: 'Prestige' }, kind: 'manpower', n: manpowerOver(s), of: levelsLost(s) });

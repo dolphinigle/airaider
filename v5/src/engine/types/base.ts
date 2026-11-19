@@ -12,7 +12,7 @@ export interface JobState {
   workers: string[];       // standing: kept week to week; a worker away on the quest idles its slot (D-0320)
 }
 
-/** A Dormitory room or a Captive Quarters cell (D-0318). */
+/** A Dormitory room or a Prison cell (D-0318). */
 export interface RoomState {
   variant: number;         // which of the four room/cell images (D-0318); kept for life
   occupant: string | null; // merc (room) or thrall (cell) id; one per room (loop.md roster cap)
@@ -47,7 +47,7 @@ export interface BuildingState {
   goldLevels?: number;     // D-0491, D-1018: building-wide gold levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the one Type its slot takes (D-0589), dealt when built (D-0431); [] for housing (its slots are its rooms')
-  rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
+  rooms: RoomState[];      // Dormitory rooms or Prison cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
   pos: number;             // base grid plot, show only (D-0317): the place command moves it; it changes no number
@@ -142,8 +142,8 @@ export interface BaseState {
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
    * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
   starved?: Record<string, Record<string, string[]>>;
-  /** D-0812 point 3: the Thrall masters (home mercs) who worked the Torture Chamber last week, set by runHomeWork; the thralls' Discipline reads its handled share. */
-  masters?: number;
+  /** D-1063: the Control the Torture Chamber's Thrall masters gave this week (controlPerWp x its work points), set by runHomeWork; setMorale reads the thralls' share. */
+  control?: number;
   /** D-0740: last week's goods flows line by line (who made or used a good, and how), written wherever `flows` is, so a good's
    * lines sum to its made (+) and used (−); a line with `short` is something that went without (absent in an older save). */
   flowLines?: FlowLine[];

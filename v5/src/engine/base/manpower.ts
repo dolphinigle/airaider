@@ -1,20 +1,20 @@
-// engine/base/manpower: the three limits on the company's size (D-0813) and the Thrall masters' handling (D-0812 point 3, D-0814, D-0816).
-// 1. Mercs: the Dormitory's rooms. 2. Thralls: the Captive Quarters' cells. 3. Overall manpower: mercs + P.base.thrallHousing x thralls
+// engine/base/manpower: the three limits on the company's size (D-0813) and the Thrall masters' Control (D-1063).
+// 1. Mercs: the Dormitory's rooms. 2. Thralls: the Prison's cells. 3. Overall manpower: mercs + P.base.thrallHousing x thralls
 // against P.prestige.manpower.base + the manpower of the Prestige ladder's rungs paid (D-0815, ladder's manpowerAt; rungs are paid once, so it never falls).
 // Captives in the pens count for none. Rooms and cells block a join; the overall limit is a soft cap (D-0839, D-0840): nothing is
 // blocked, but while the company is over it every merc's Morale and every thrall's Terror supports ceil(points over x
 // P.prestige.manpower.overLevels) levels fewer, floor Lv 1, from the moment it goes over to the moment it is back within (syncOver
 // keeps it on the units after every step; roster's `supported` takes it off).
-// Handling: one Thrall master at work (home, a merc) handles P.captives.thrallsPerMaster thralls; with fewer, every thrall's
-// Discipline score is multiplied by masters x that / thralls.
+// D-1063: Control (the Torture Chamber's Thrall masters' work x P.captives.controlPerWp) against the thralls' summed Defiance (by earned
+// level); short, every thrall's Terror x Control / Defiance.
 
 import { P } from '../params';
-import type { GameState } from '../types';
+import type { GameState, Merc } from '../types';
 import { manpowerAt, rungAt, rungsPaid } from './ladder';
-import { staffOf, wpCtx } from './wp';
+import { buildingWp, figText, staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
 import { housingFull } from './actions';
-import { HOUSING, roomsPastCap, treeOf } from './tree';
+import { HOUSING, PRISON, roomsPastCap, treeOf } from './tree';
 
 export type ManKind = 'merc' | 'thrall';
 const EPS = 1e-9;
@@ -110,55 +110,71 @@ export function manpowerView(s: GameState): ManpowerView {
 
 /** The three limits and what is used, for the screens that sell a room or a cell (both UIs). */
 export function limitLines(s: GameState): string[] {
-  const d = s.base.buildings.Dormitory, q = s.base.buildings['Captive Quarters'], v = manpowerView(s);
+  const d = s.base.buildings.Dormitory, q = s.base.buildings[PRISON], v = manpowerView(s);
   return [
     `Mercs ${v.mercs} of ${d ? `${d.rooms.length} rooms` : 'no rooms (build the Dormitory)'}`,
-    `Thralls ${v.thralls} of ${q ? `${q.rooms.length} cells` : 'no cells (build the Captive Quarters)'}`,
+    `Thralls ${v.thralls} of ${q ? `${q.rooms.length} cells` : `no cells (build the ${PRISON})`}`,
     `Manpower ${mpText(v.used)} of ${mpText(v.limit)} (${v.breakdown}); the next Prestige rung (◆${v.next.at}) raises it to ${mpText(v.next.limit)}${v.cost ? `; over the limit: ${v.cost}` : ''}`,
   ];
 }
 
-// ------------------------------------------------------------ the Thrall masters' handling (D-0812 point 3, D-0814, D-0816)
+// ------------------------------------------------------------ Control and Defiance (D-1063; supersedes D-0816's headcount)
 
 export const TORTURE = 'Torture Chamber';
 /** The Thrall masters at work: mercs in the Torture Chamber's worker Job, home (not on the quest or a loan, not taught). `away`: the
  *  units away (default: this plan's squad and loans while planning, nobody otherwise). */
-export function mastersAtWork(s: GameState, away: string[] = s.phase === 'plan' ? awayIds(s) : []): number {
+export function mastersAtWork(s: GameState, away: string[] = s.phase === 'plan' ? awayIds(s) : []): Merc[] {
   const b = s.base.buildings[TORTURE];
-  return b ? staffOf(s, b, wpCtx(s, away)).present.filter(m => !m.thrall).length : 0;
+  return b ? staffOf(s, b, wpCtx(s, away)).present.filter(m => !m.thrall) : [];
 }
-/** The handled share: min(1, masters x thrallsPerMaster / thralls); 1 with no thrall. */
-export const handledShare = (masters: number, thralls: number): number => (thralls > 0 ? Math.min(1, (masters * P.captives.thrallsPerMaster) / thralls) : 1);
+/** D-1063: Control = P.captives.controlPerWp x the Torture Chamber's work points: its Thrall masters at work, at its Effectiveness
+ *  (tier steps, toggles the stock covers, relic, gold levels), as buildingWp counts any building. No Torture Chamber: 0. */
+export function controlNow(s: GameState, away: string[] = s.phase === 'plan' ? awayIds(s) : []): number {
+  return s.base.buildings[TORTURE] ? P.captives.controlPerWp * buildingWp(s, TORTURE, { ctx: wpCtx(s, away) }).wp : 0;
+}
+/** D-1063: a thrall's Defiance: P.captives.defiance at its EARNED level (never its Terror-capped one). */
+export const defianceOf = (m: Pick<Merc, 'level'>): number => {
+  const t = P.captives.defiance;
+  return t[Math.max(1, Math.min(t.length - 1, m.level))] ?? 0;
+};
+/** The thralls' summed Defiance. */
+export const defianceSum = (s: GameState): number => s.roster.thralls.reduce((a, m) => a + defianceOf(m), 0);
+/** D-1063: the share of their Terror the thralls keep: min(1, Control / their summed Defiance); 1 with no thralls. */
+export const controlShare = (control: number, defiance: number): number => (defiance > EPS ? Math.min(1, Math.max(0, control) / defiance) : 1);
+/** The share the week applies: the Control this week's home work stored (s.base.control), else Control now with nobody away. */
+export const weekControlShare = (s: GameState): number => controlShare(s.base.control ?? controlNow(s, []), defianceSum(s));
 
-export interface Handling { masters: number; thralls: number; handled: number; share: number; text: string }
-/** "2 Thrall masters handle 8 of 12 thralls: Discipline at 67%", both UIs (the Torture Chamber, the thralls' Terror list, End week). */
-export function handling(s: GameState, masters = mastersAtWork(s)): Handling {
-  const thralls = s.roster.thralls.length, handled = Math.min(thralls, masters * P.captives.thrallsPerMaster), share = handledShare(masters, thralls);
-  const who = `${masters} Thrall master${masters === 1 ? '' : 's'}`;
-  const text = !s.base.buildings[TORTURE] ? `No ${TORTURE}: ${thralls ? `the ${thralls} thrall${thralls === 1 ? ' gets' : 's get'} no Discipline` : 'no Discipline yet'} (its Thrall masters handle ${P.captives.thrallsPerMaster} thralls each)`
-    : !thralls ? `${who}, no thralls to handle (one handles ${P.captives.thrallsPerMaster})`
-    : `${who} handle${masters === 1 ? 's' : ''} ${handled} of ${thralls} thrall${thralls === 1 ? '' : 's'}: Discipline at ${Math.round(share * 100)}%`;
-  return { masters, thralls, handled, share, text };
+/** Control and Defiance now; Control from this week as planned (the masters home). */
+export interface ControlView { control: number; defiance: number; share: number; masters: number; thralls: number; built: boolean; text: string }
+/** "Control 23 / Defiance 36: Terror at 64%", both UIs (the Torture Chamber, the thralls' Terror list, End week, the plan warning). */
+export function controlView(s: GameState, control = controlNow(s)): ControlView {
+  const defiance = defianceSum(s), share = controlShare(control, defiance), thralls = s.roster.thralls.length, built = !!s.base.buildings[TORTURE];
+  const head = `Control ${figText(control)} / Defiance ${figText(defiance)}`;
+  const text = !thralls ? `${head}: no thralls to hold` : `${head}: Terror at ${Math.round(share * 100)}%${built ? '' : ` (no ${TORTURE}: its Thrall masters give Control)`}`;
+  return { control, defiance, share, masters: mastersAtWork(s).length, thralls, built, text };
 }
-/** End week's warning when thralls go unhandled this week as planned; '' when every thrall is handled. */
-export function unhandledWarning(s: GameState): string {
-  const h = handling(s);
-  if (h.share >= 1 - EPS || !s.base.buildings[TORTURE]) return ''; // no Torture Chamber: Discipline is not served at all (its own line)
-  const want = Math.ceil(h.thralls / P.captives.thrallsPerMaster);
-  return `${h.thralls - h.handled} thrall${h.thralls - h.handled === 1 ? '' : 's'} unhandled: ${h.text}. Put ${want - h.masters} more merc${want - h.masters === 1 ? '' : 's'} on the ${TORTURE} as Thrall master (one handles ${P.captives.thrallsPerMaster}).`;
+/** End week's (the plan's) warning while the thralls' Defiance is over Control this week as planned; '' when Control covers it. */
+export function controlWarning(s: GameState): string {
+  const v = controlView(s);
+  if (v.share >= 1 - EPS) return '';
+  const short = v.defiance - v.control;
+  const fix = !v.built ? `Build the ${TORTURE}: its Thrall masters give Control`
+    : !v.masters ? `Put a merc on the ${TORTURE} as Thrall master: each gives ${figText(P.captives.controlPerWp)} Control a point of its work`
+    : (() => { const each = v.control / v.masters, more = Math.ceil(short / each - EPS); return `About ${more} more Thrall master${more === 1 ? '' : 's'} at your masters' ${figText(each)} Control each (or raise the ${TORTURE}'s Effectiveness)`; })();
+  return `Thralls under-held: ${v.text}; ${figText(short)} more Control needed. ${fix}.`;
 }
 
 /** Why one more merc (a hire) or thrall (a captive's upgrade) cannot join now: no free room (cell); '' when it can. The overall
  *  limit blocks nothing (D-0839): its warning is manpowerWarn. Both UIs, the choices and the commands. */
 export function joinBlock(s: GameState, kind: ManKind): string {
-  const h = s.base.buildings[kind === 'merc' ? 'Dormitory' : 'Captive Quarters'];
+  const h = s.base.buildings[kind === 'merc' ? 'Dormitory' : PRISON];
   const free = (h?.rooms.length ?? 0) - (kind === 'merc' ? s.roster.mercs.length : s.roster.thralls.length);
   return free <= 0 ? housingFull(s, kind === 'merc' ? 'room' : 'cell') : '';
 }
 
-/** D-0809 point 3: the soft cap in words for the Dormitory (Captive Quarters) screens: '' while the next room (cell) is within the top
+/** D-0809 point 3: the soft cap in words for the Dormitory (Prison) screens: '' while the next room (cell) is within the top
  *  tier's cap; past it, how much dearer it is ("past the top tier's 17 rooms each costs 2x the last: this one x4"). */
-export function pastCapText(s: GameState, name: 'Dormitory' | 'Captive Quarters'): string {
+export function pastCapText(s: GameState, name: 'Dormitory' | typeof PRISON): string {
   const h = s.base.buildings[name], n = treeOf(name).find(x => x.kind === 'room');
   if (!h || !n) return '';
   const past = roomsPastCap(n, h.nodes[n.id] ?? 0), word = name === 'Dormitory' ? 'room' : 'cell', top = HOUSING[name]![4]!;

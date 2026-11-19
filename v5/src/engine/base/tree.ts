@@ -3,13 +3,15 @@
 // and unit work (D-0302), need and dread items (base.md "Morale", "Terror"). Pure; reads P and data only.
 
 import { P } from '../params';
-import { BUILDINGS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, type JobDef } from '../data';
+import { BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, type JobDef } from '../data';
 import balanceJson from '../data/balance.json';
 
 // ------------------------------------------------------------ groups
 
-export const HOUSING: Record<string, number[]> = { Dormitory: P.base.dormRooms, 'Captive Quarters': P.base.cells }; // D-0300
-export const isHousing = (name: string): boolean => name === 'Dormitory' || name === 'Captive Quarters';
+/** D-1063: the Prison (was the Prison) houses the thralls' cells and the captives' pens. */
+export const PRISON = 'Prison';
+export const HOUSING: Record<string, number[]> = { Dormitory: P.base.dormRooms, [PRISON]: P.base.cells }; // D-0300
+export const isHousing = (name: string): boolean => name === 'Dormitory' || name === PRISON;
 export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '');
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
 /** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */
@@ -20,7 +22,7 @@ export const WORK_ORDER: string[] = [
 
 /** The need (or dread) a core building serves (D-0300). */
 export const NEED_OF: Record<string, string> = Object.fromEntries(Object.entries(NEED_BUILDING).map(([n, b]) => [b, n]));
-export const isDread = (need: string): boolean => need === 'Keep' || need === 'Discipline';
+export const isDread = (need: string): boolean => (DREADS as readonly string[]).includes(need);
 
 // ------------------------------------------------------------ goods: value and unit work (D-0302)
 
@@ -50,18 +52,12 @@ export function inputUnits(good: string, recipe: string[], input: string): numbe
   return recipeRow(good, recipe)?.inputs[input] ?? 1;
 }
 
-/**
- * The WP a unit-week a need (dread) item draws at a spending level (balance-numbers.md "Morale and Terror"): one option's WP for each
- * level from its own tier up (P.morale.levelWp; a dread's P.morale.dreadLevelWp), so a tier-1 good raised to level 3 draws the first
- * three. Morale and Terror ARE that WP, shown x P.morale.pointsPerWp (itemPoints).
- */
-/** D-0927, D-0931, D-1048: an item's WP a unit-week at spending level `level`: a merc's need item draws its spending level's whole size
- *  (P.morale.levelWp[level - 1], one fixed size a tier, never less at a higher tier); a thrall's dread item the slices from its own tier up. */
-export function itemWp(need: string, level: number, own = level): number {
-  if (!isDread(need)) return P.morale.levelWp[level - 1] ?? 0;
-  let x = 0;
-  for (let k = Math.min(own, level); k <= level; k++) x += P.morale.dreadLevelWp[k - 1] ?? 0;
-  return x;
+/** D-0927, D-0931, D-1048: an item's WP a unit-week at spending level `level` (balance-numbers.md "Morale and Terror"): one whole size
+ *  a tier, never less at a higher tier: a merc's need item P.morale.levelWp[level - 1], a thrall's dread item P.morale.dreadLevelWp[level - 1]
+ *  (D-1064 point 2: each thrall item one draw at its tier, as the mercs'; was the slices from its own tier up). Morale and Terror ARE
+ *  that WP, shown x P.morale.pointsPerWp (itemPoints). `own` is kept for the callers (unused). */
+export function itemWp(need: string, level: number, _own = level): number {
+  return (isDread(need) ? P.morale.dreadLevelWp : P.morale.levelWp)[level - 1] ?? 0;
 }
 /** The units of a good an item draws a unit-week at a spending level: its WP (itemWp) over the good's value; a durable at P.base.durableRate of that. */
 export function itemDrawShare(need: string, good: string, level: number, own = level): number {
@@ -301,7 +297,7 @@ export const FORGE = 'Forge';
 export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind'>): boolean => building === FORGE && n.kind === 'special';
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
-/** D-0857 (D-0799: a named upgrade the player clicks): the Captives' Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */
+/** D-0857 (D-0799: a named upgrade the player clicks): the Captive Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */
 export const WARD_NODE = 'special:Interrogation Room';
 /** D-1016 (amends D-0760, D-0771): a Morale building's named upgrade at its place tier (P.base.placeTier) that opens its worker place
  *  (rules' activeSlots; none before it; a bought copy of the place only after it). The Market's Trader place still opens with its tier step (D-0780). */
@@ -312,8 +308,8 @@ export const placeName = (name: string): string => `${JOBS[name]?.find(j => j.ki
 /** D-1016, D-0780: the building's worker place is shut: a Morale building before its place upgrade is bought, the Market below its Trader tier. */
 export const placeShut = (b: { name: string; tier: number; nodes: Record<string, number> }): boolean =>
   hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);
-/** D-0857: the Captives' Yard (its pens, its Keep, and the Warden's pair once the Interrogation Room is bought). */
-export const YARD_NAME = "Captives' Yard";
+/** D-0857, D-1063: the Captive Yard (Wellbeing, and the Warden's pair once the Interrogation Room is bought; its pens moved to the Prison). */
+export const YARD_NAME = 'Captive Yard';
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });

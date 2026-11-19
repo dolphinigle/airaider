@@ -128,7 +128,7 @@ export const relicSlotsOpen = (s: GameState): boolean =>
 /** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
   if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && slot.building !== P.inventory.building && slot.building !== P.items.building && relicSlotsOpen(s); // D-0968: the Warehouse has no relic slot (its combinator's two places are its own)
-  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
+  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
 }
 export const sameSlot = (a: RelicSlotRef, b: RelicSlotRef): boolean => JSON.stringify(a) === JSON.stringify(b);
@@ -138,14 +138,14 @@ export const relicIn = (s: GameState, slot: RelicSlotRef): Relic | undefined => 
 /** The wants of a slot: a building's own, a room's or cell's from its occupant (D-0299). */
 export function slotWants(s: GameState, slot: RelicSlotRef): Want[] {
   if (slot.kind === 'building') return s.base.buildings[slot.building]?.relicWants ?? [];
-  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
+  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
   const occ = h?.rooms[slot.index]?.occupant;
   return (occ && allUnits(s).find(u => u.id === occ)?.wants) || [];
 }
 /** The unit whose room or cell the slot is (undefined: an empty room, or a building). */
 export function slotUnit(s: GameState, slot: RelicSlotRef): Merc | undefined {
   if (slot.kind === 'building') return undefined;
-  const occ = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
+  const occ = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison']?.rooms[slot.index]?.occupant;
   return occ ? allUnits(s).find(u => u.id === occ) : undefined;
 }
 /**
@@ -196,7 +196,7 @@ export { slotScore };
  */
 export function slotEff(s: GameState, slot: RelicSlotRef): number {
   if (!slotOpen(s, slot)) return 0;
-  const housing = slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters';
+  const housing = slot.kind === 'room' ? 'Dormitory' : 'Prison';
   const e = s.base.prestige.entries.find(x => (slot.kind === 'building' ? x.node === RELIC_NODE : x.building === housing && x.node === 'relic'));
   return e ? e.eff : 1;
 }
@@ -268,7 +268,7 @@ export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.ros
 /** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), and the Warden its order's skill (D-0857). */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef =>
   (building === FORGE && j.kind === 'worker' ? { ...j, skill: forgeSkill(s, m) } : j.kind === 'warden' ? { ...j, skill: wardSkill(s, m) } : j);
-/** Does the building have a worker Job (its output's)? D-0857: the Captives' Yard's Warden is not one: the Yard serves Keep with nobody in it. */
+/** Does the building have a worker Job (its output's)? D-0857: the Captive Yard's Warden is not one: the Yard serves Wellbeing with nobody in it. */
 export const hasWorkerJob = (name: string): boolean => (JOBS[name] ?? []).some(j => j.kind === 'worker');
 
 /**

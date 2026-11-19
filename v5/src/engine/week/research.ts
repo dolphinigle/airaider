@@ -8,7 +8,7 @@
 // - upkeep: the Prestige in use, newest first, with its switch off / on choices.
 
 import { P } from '../params';
-import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
+import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
@@ -18,6 +18,7 @@ import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, TOGGLE_LIFT, HOUSING, has
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
+import { controlNow } from '../base/manpower';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { OFFICE, brokerGold, officeText } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
@@ -53,7 +54,7 @@ export function goalsOf(name: string): Goal[] {
   if (need && !isDread(need)) return ['Morale'];
   if (isPrestigeBuilding(name)) return ['Prestige'];
   if (isProduction(name)) return ['Goods'];
-  if (name === 'Inn' || name === 'Dormitory' || name === 'Captive Quarters') return ['Recruits'];
+  if (name === 'Inn' || name === 'Dormitory' || name === 'Prison') return ['Recruits'];
   if (QUEST_BUILDINGS.includes(name)) return ['Quests'];
   return [];
 }
@@ -77,10 +78,11 @@ const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
   'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
   'Contracts Office': { label: 'Broker gold', icon: '🪙', unit: 'a week' }, // D-1019, D-1035: the Broker's work, paid as gold
+  'Torture Chamber': { label: 'Control', icon: '🔗', unit: 'over the thralls\' Defiance' }, // D-1063: its Thrall masters' work x P.captives.controlPerWp
 };
 export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
-  if (need) return { kind: 'need', label: need, icon: NEED_GLYPH[need] ?? RESOURCE_GLYPH.morale, unit: isDread(need) ? 'a thrall' : 'a merc' };
+  if (need) return { kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? RESOURCE_GLYPH.morale, unit: isDread(need) ? 'a thrall' : 'a merc' };
   if (isHousing(name)) return { kind: 'housing', label: name === 'Dormitory' ? 'rooms' : 'cells', icon: name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell, unit: '' };
   if (isProduction(name)) return { kind: 'goods', label: 'goods', icon: goodGlyph(BUILDINGS[name]?.base.goods[0] ?? ''), unit: 'a week' };
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
@@ -102,6 +104,7 @@ function serviceValue(s: GameState, name: string): number {
     }
     case 'Training Pit': return pitXp(s);
     case 'Contracts Office': return brokerGold(p);
+    case 'Torture Chamber': return r1(controlNow(s)); // D-1063: this week as planned (the masters home)
     default: return buildingKey(s, name).value;
   }
 }
@@ -365,7 +368,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       // D-0803: a Forge upgrade raises its work for good, no goods drawn
       if (isForgeUpgrade(name, n)) return { effect: e('eff', 'building', Math.round(P.forge.upgradeMod * 100), '%'), line: `${raisesText(rs)}, for good (no goods drawn)` };
       // D-0929, D-0931: the portions node raises how far each good's spending bar goes on the Needs screen
-      if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${NEED_OF[name]} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
+      if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
       // D-1016: the place upgrade opens the worker place; the building already serves with nobody in it
       if (n.id === PLACE_NODE) return { effect: e('place', 'building', 1, 'places'), line: `opens the first worker place (it serves with nobody in it; a worker adds on top)` };
       // the tier-1 step: a tier step's Effectiveness, for good

@@ -144,7 +144,7 @@ export function prestigeBreakdown(s: GameState) {
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
 const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -168,7 +168,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -185,8 +185,8 @@ export function weekChoices(s: GameState): Choice[] {
     }
     // D-0428 (ui-ai.md Pens): each captive's card opens from the pens (its id number: the list shrinks as captives leave)
     if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
-    // D-0428 (ui-ai.md Pens): the pens also open from the Captives' Yard's card and from a captive's card (its way back)
-    if (pensOpen(s) && ((sc === 'building' && s.screen.id === "Captives' Yard") || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
+    // D-0428 (ui-ai.md Pens), D-1063: the pens also open from the Prison's cells screen and card, and from a captive's card (its way back)
+    if (pensOpen(s) && ((sc === 'building' && s.screen.id === 'Prison') || sc === 'cells' || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
     // D-0453 item 1: a building's card links to Research, where its upgrades and gold levels are bought
     if (sc === 'building' && s.base.buildings[s.screen.id ?? '']) out.push({ id: 'research', label: `Research (buy ${s.screen.id}'s upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research' } });
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });

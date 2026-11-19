@@ -29,8 +29,8 @@ export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel,
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { claimRungs, firstRelicRung, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsPaid, standingAt, standingOf } from './ladder';
-export { TORTURE, handledShare, handling, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, unhandledWarning } from './manpower';
-export type { Handling, ManKind, ManpowerView } from './manpower';
+export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText } from './manpower';
+export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';
 export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, relicMod, canWork, jobWho, whoRefused, whoRefusedText, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, forgeSkill, forgeType, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
@@ -39,7 +39,7 @@ export type { JobWho } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { LIFT_NODE, PORTIONS_NAME, STEP1_NODE, TOGGLE_LIFT, SUPPLIES_NAME, hasStep1 } from './tree';
-export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening
@@ -68,9 +68,9 @@ export function jobOf(s: GameState, unit: string): { building: string; job: numb
 export const resting = (s: GameState, unit: string): boolean => { const j = jobOf(s, unit); return j?.building === 'Infirmary' && j.job > 0; };
 /** Free rooms (mercs) and cells (thralls): the roster caps (D-0300: each room +1 max mercs, each cell +1 max thralls, D-0428). */
 export const freeRooms = (s: GameState): number => (s.base.buildings.Dormitory?.rooms.length ?? 0) - s.roster.mercs.length;
-export const freeCells = (s: GameState): number => (s.base.buildings['Captive Quarters']?.rooms.length ?? 0) - s.roster.thralls.length;
-/** The most rooms (Dormitory) or cells (Captive Quarters) the building's research step allows (P.base.dormRooms / P.base.cells), for both UIs; 0 if not built. */
-export function housingCap(s: GameState, name: 'Dormitory' | 'Captive Quarters'): number {
+export const freeCells = (s: GameState): number => (s.base.buildings['Prison']?.rooms.length ?? 0) - s.roster.thralls.length;
+/** The most rooms (Dormitory) or cells (Prison) the building's research step allows (P.base.dormRooms / P.base.cells), for both UIs; 0 if not built. */
+export function housingCap(s: GameState, name: 'Dormitory' | 'Prison'): number {
   const h = s.base.buildings[name];
   if (!h) return 0;
   return (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))] ?? h.rooms.length;
@@ -101,7 +101,7 @@ export const buildingEff = (s: GameState, name: string): number =>
  * the newcomer's room asks for; otherwise it goes back to the stock (loose), and its name is returned for the caller's line.
  */
 export function houseUnit(s: GameState, unit: string, thrall: boolean): string | null {
-  const b = s.base.buildings[thrall ? 'Captive Quarters' : 'Dormitory'];
+  const b = s.base.buildings[thrall ? 'Prison' : 'Dormitory'];
   const i = b?.rooms.findIndex(r => !r.occupant) ?? -1;
   if (!b || i < 0) return null;
   b.rooms[i]!.occupant = unit;

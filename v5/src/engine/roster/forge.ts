@@ -30,7 +30,7 @@ export const forgeOpen = (s: GameState): boolean => !!s.base.buildings[FORGE];
 
 /** The kinds of relic slot, in the order the guide lists them. */
 export type SlotKindName = 'room' | 'building' | 'cell';
-const SLOT_KIND_LABEL: Record<SlotKindName, string> = { room: 'Dormitory room slots', building: 'Building slots', cell: 'Captive Quarters cell slots' };
+const SLOT_KIND_LABEL: Record<SlotKindName, string> = { room: 'Dormitory room slots', building: 'Building slots', cell: 'Prison cell slots' };
 
 /**
  * D-0798, D-0799: one kind of relic slot as it stands now, in plain words for both UIs: open, bought but dark, on offer now (and
@@ -44,7 +44,7 @@ export function relicSlotState(s: GameState, kind: SlotKindName): { open: boolea
     if (relicNodeReady(s)) return { open: false, label, state: `on offer now: the ${RELIC_NAME.name} research, on the Research screen` };
     return { open: false, label, state: `open with the ${RELIC_NAME.name} research, offered once any building reaches tier 2` };
   }
-  const name = kind === 'room' ? 'Dormitory' : 'Captive Quarters', b = s.base.buildings[name];
+  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name];
   const n = treeOf(name).find(x => x.kind === 'relic'), t = n?.tier ?? 2, step = names[name]?.steps[t - 2]?.name;
   const item = names[name]?.items?.[n?.label ?? ''] ?? n?.label ?? 'relic', its = `the ${name}${name.endsWith('s') ? "'" : "'s"} ${item} upgrade`;
   if (b && (activeNodes(s, b)[n?.id ?? 'relic'] ?? 0) > 0) return { open: true, label, state: 'open' };
@@ -98,7 +98,7 @@ export function forgeNotice(s: GameState, got: readonly Ticket[]): Extract<GameE
 
 /**
  * The Unknown kinds that can be dealt now (quest drops, the Market, a free Unknown): recruit always, a captive only once the
- * pens stand (D-0428: the Captives' Yard), a Material only once the forge stands (D-0426, D-0427: a base without a forge never
+ * pens stand (D-0428: the Captive Yard), a Material only once the forge stands (D-0426, D-0427: a base without a forge never
  * receives a Material). No relic kind (D-0427).
  */
 export const ticketKinds = (s: GameState): TicketKind[] => (['recruit', 'captive', 'material'] as TicketKind[]).filter(k => (k !== 'material' || forgeOpen(s)) && (k !== 'captive' || pensOpen(s)));
@@ -546,6 +546,8 @@ export const traitSlot = (r: Pick<Relic, 'traits'>): number => traitSum(r, 'slot
 export const traitPrestige = (r: Pick<Relic, 'traits'>): number => traitSum(r, 'prestige');
 /** Morale a room relic's traits add to its merc (Blessed). */
 export const traitMorale = (r: Pick<Relic, 'traits'>): number => traitSum(r, 'morale');
+/** D-1063: Terror a cell relic's traits add to its thrall: each trait's `terror`, else its `morale` (the cell relic mirrors the room relic). */
+export const traitTerror = (r: Pick<Relic, 'traits'>): number => (r.traits ?? []).reduce((a, t) => a + (P.forge.traits[t]?.terror ?? P.forge.traits[t]?.morale ?? 0), 0);
 /** The sale price factor from a relic's traits (Heirloom). */
 export const traitSell = (r: Pick<Relic, 'traits'>): number => (r.traits ?? []).reduce((a, t) => a * (P.forge.traits[t]?.sell ?? 1), 1);
 /** A relic's traits with their effects, for the screens: "Sturdy (+0.5 slot score)". */

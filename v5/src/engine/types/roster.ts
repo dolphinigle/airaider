@@ -175,7 +175,7 @@ export interface Relic {
 /** D-0802: the Material on the Forge and its order (forge.md rules 2–4): what the Forge makes as the week ends. `skill` null: unaimed (random, usually a Skill lean). */
 export interface ForgeDraft { material: string; type: RelicType; skill: string | null; stars: number }
 
-/** D-0857: the Warden's order on the captive in the Captives' Yard's Captive place: break it into a thrall (Intimidation) or win it over into a merc (Negotiation). */
+/** D-0857: the Warden's order on the captive in the Captive Yard's Captive place: break it into a thrall (Intimidation) or win it over into a merc (Negotiation). */
 export type WardOrder = 'break' | 'win';
 /** D-0857, D-0859: the Yard's pair at work: the captive in the Captive place (it stays in the pens), its order, the Warden locked with it,
  *  its progress (0 to 1; it converts at 1) and the weeks worked so far. Both stay locked until it converts or the player unlocks (progress lost). */
@@ -183,14 +183,14 @@ export interface Ward { captive: string; order: WardOrder; warden: string; progr
 
 export interface RosterState {
   mercs: Merc[];
-  thralls: Merc[];   // D-0428: the shipped captives, in Captive Quarters cells
-  pens: Merc[];      // D-0428: the captives, free stock in the Captives' Yard's pens (captive: true), up to the pen cap
+  thralls: Merc[];   // D-0428: the shipped captives, in Prison cells
+  pens: Merc[];      // D-0428: the captives, free stock in the Captive Yard's pens (captive: true), up to the pen cap
   tickets: Ticket[];       // Unknowns not yet revealed
   hidden?: Record<string, Merc>; // D-0721 part 3: a unit ticket's recruit, rolled before the reveal (its AI calls asked then), by ticket id; never shown
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
-  ward?: Ward | null;      // D-0857, D-0859: the Captives' Yard's Warden and captive locked at work (absent or null: the Captive place is empty)
+  ward?: Ward | null;      // D-0857, D-0859: the Captive Yard's Warden and captive locked at work (absent or null: the Captive place is empty)
   draft?: ForgeDraft | null; // D-0802: the Material on the Forge's Material place and its order, editable until End week (absent or null: the place is empty)
   forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the Forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared when a Material is put on the Forge
   forgeGift?: boolean;      // D-0797, D-0802: the Forge's first Material and notice came (once a game)

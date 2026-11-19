@@ -1,4 +1,4 @@
-// engine/roster/ward: the Captives' Yard's Warden and its Captive place (D-0857, D-0859; design/mercs.md "Captives and thralls").
+// engine/roster/ward: the Captive Yard's Warden and its Captive place (D-0857, D-0859; design/mercs.md "Captives and thralls").
 // The Yard's tier-1 Interrogation Room (WARD_NODE, a named upgrade the player clicks, D-0799) opens the Warden place (the Yard's
 // 'warden' Job, mercs only) and the Captive place beside it (s.roster.ward, as the Forge's Material place is s.roster.draft). The
 // captive stays in the pens. Its order is break (to a thrall; the Warden works at Intimidation) or win over (to a merc; Negotiation).
@@ -102,7 +102,7 @@ export function wardProgress(s: GameState, w: Ward = s.roster.ward!): { done: nu
 }
 /** The housing a conversion needs, '' when there is one free: a cell (break) or a Dormitory room (win over). */
 export function wardRoomShort(s: GameState, order: WardOrder): string {
-  if (order === 'break') return !s.base.buildings['Captive Quarters'] ? 'no Captive Quarters (build it: its cells hold thralls)' : freeCells(s) <= 0 ? 'no free cell (buy one at the Captive Quarters, or send a thrall back to the pens)' : '';
+  if (order === 'break') return !s.base.buildings['Prison'] ? 'no Prison (build it: its cells hold thralls)' : freeCells(s) <= 0 ? 'no free cell (buy one at the Prison, or send a thrall back to the pens)' : '';
   return freeRooms(s) <= 0 ? 'no free Dormitory room (buy one at the Dormitory)' : '';
 }
 /** Why the Warden cannot take a captive this week ('' when it can): it must stay home (D-0859). */
@@ -212,7 +212,7 @@ export function wardWeek(s: GameState, away: string[], work: WorkLine[], ev: Gam
 
 /** D-0857 point 1: a thrall back to the pens, free and at once: Lv and XP lost; its cell, Job, lessons and cell relic (to the stock) freed. */
 function toPens(s: GameState, t: Merc, ev: GameEvent[]): void {
-  const ro = s.roster, q = s.base.buildings['Captive Quarters'], cell = q?.rooms.findIndex(r => r.occupant === t.id) ?? -1;
+  const ro = s.roster, q = s.base.buildings['Prison'], cell = q?.rooms.findIndex(r => r.occupant === t.id) ?? -1;
   evictUnit(s, t.id);
   const relic = cell >= 0 ? ro.relics.find(r => r.slot?.kind === 'cell' && r.slot.index === cell) : undefined;
   if (relic) relic.slot = null;

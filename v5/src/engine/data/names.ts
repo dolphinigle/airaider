@@ -93,26 +93,39 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     specials: { Den: 'a back room for the rowdy ones', 'Brawling Cage': 'a ring for bare-knuckle bouts', Theatre: 'a stage for the company\'s players' },
   },
   // ---------------------------------------------------------------- Captives
-  'Captive Quarters': {
-    icon: '⛓️', role: 'Captives and thralls are kept here. Each cell holds one.', build: 'Bars on a cellar door.',
+  Prison: {
+    icon: '⛓️', role: 'Captives and thralls are kept here: the thralls in cells, the captives in the pens.', build: 'Bars on a cellar door.',
     steps: [s('Lockup', 'A row of cells and a jailer.'), s('Cell Block', 'Iron doors and a watch room.'), s('Stockade', 'Walls nobody climbs.')],
-    card: 'Cells for thralls', items: { 'Cell relics (each cell gets a relic slot)': 'Cell Charms' },
-  },
-  "Captives' Yard": {
-    icon: '🥣', gold: 'Tighter Watch', role: 'Thralls are kept fed and fit here. Their keep is their Terror.', build: 'A fence and a trough.', noun: 'rations',
-    steps: [s('Work Pen', 'A yard with a gate and a roof.'), s('Labour Camp', 'Huts, a kitchen, a bell.'), s('Thrall Village', 'They almost forget the walls.')],
-    items: {
-      Water: 'Water Trough', Vegetables: 'Turnip Sacks', Gruel: 'Gruel Pot', 'Basic clothes': 'Rough Smocks', Herbs: 'Herb Pouches', Linen: 'Linen Blankets', Soap: 'Lye Soap', Bandages: 'Bandages',
-      Bread: 'Black Bread', Juice: 'Fruit Juice', Boots: 'Clogs', Woodenware: 'Wooden Bowls', 'Yard bath': 'Yard Bath', Meal: 'Hot Meals', Cloak: 'Cloaks',
-      Cheese: 'Cheese Rinds', Potions: 'Tonics', Beer: 'Small Beer', Games: 'Dice',
-    },
+    card: 'Cells for thralls, pens for captives', items: { 'Cell relics (each cell gets a relic slot)': 'Cell Charms' },
   },
   'Torture Chamber': {
-    icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters keep the thralls in line here. Their dread is Terror.', build: 'A cold room under the keep.', noun: 'tools',
+    icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
+    items: { 'Rawhide Whips': 'Rawhide Whips', Chains: 'Chains', 'Binding Rites': 'Binding Rites' },
+  },
+  'Thrall Mess': {
+    icon: '🥣', gold: 'Fuller Troughs', role: 'Thralls eat here. What they eat is their Food Terror.', build: 'A trough and a ladle.', noun: 'rations',
+    steps: [s('Slop Hall', 'Benches bolted to the floor.'), s('Ration Hall', 'A cook, a bell, a queue.'), s('Feeding Hall', 'Hot food, and they know who gives it.')],
     items: {
-      'Hauling wood': 'Hauling Wood', Rope: 'Rope Binds', 'Breaking stone': 'Breaking Stone', Meat: 'Raw Meat', Leather: 'Leather Straps', 'Iron tools': 'Iron Irons', Venom: 'Venom Needles', Cages: 'Hanging Cages',
-      'Dark essence': 'Dark Rites', 'Steel tools': 'Steel Irons', Beasts: 'The Pit Beasts', 'Roast reward': 'Roast Reward',
+      Turnips: 'Turnip Sacks', Water: 'Water Trough', Gruel: 'Gruel Pot', Fish: 'Salt Fish', Milk: 'Skimmed Milk', 'Wooden bowls': 'Wooden Bowls',
+      Bread: 'Black Bread', 'Meat scraps': 'Meat Scraps', Cheese: 'Cheese Rinds', Beer: 'Small Beer',
+      'Roast reward': 'Roast Reward', Meal: 'Hot Meals', Glassware: 'Glass Cups', Wine: 'Watered Wine',
+    },
+  },
+  'Discipline Yard': {
+    icon: '🪓', gold: 'Longer Drills', role: 'Thralls are drilled and punished here. Their work under the lash is their Discipline Terror.', build: 'A post and a rope.', noun: 'drills',
+    steps: [s('Work Yard', 'Logs to haul and a man to watch.'), s('Drill Ground', 'Whistles, lines, and no talking.'), s('Iron Yard', 'Every thrall knows the sound of the gate.')],
+    items: {
+      'Hauling wood': 'Hauling Wood', 'Scutching flax': 'Scutching Flax', 'Rope binds': 'Rope Binds', 'Breaking stone': 'Breaking Stone', 'Hauling planks': 'Hauling Planks', 'Leather straps': 'Leather Straps',
+      Irons: 'Iron Irons', Venom: 'Venom Needles', Cages: 'Hanging Cages', Cudgels: 'Cudgels', 'Steel irons': 'Steel Irons', Beasts: 'The Pit Beasts', 'Dark rites': 'Dark Rites', Brands: 'Branding Irons',
+    },
+  },
+  'Captive Yard': {
+    icon: '🩹', gold: 'Tighter Watch', role: 'Thralls are kept clothed and patched up here, and captives are broken. Their care is their Wellbeing Terror.', build: 'A fence and a washtub.', noun: 'comforts',
+    steps: [s('Work Pen', 'A yard with a gate and a roof.'), s('Labour Camp', 'Huts, a washhouse, a bell.'), s('Thrall Village', 'They almost forget the walls.')],
+    items: {
+      Herbs: 'Herb Pouches', 'Linen rags': 'Linen Rags', 'Basic clothes': 'Rough Smocks', Soap: 'Lye Soap', Bandages: 'Bandages', Salve: 'Salve Pots',
+      'Wool blankets': 'Wool Blankets', Potions: 'Tonics', 'Chamber pots': 'Chamber Pots', Boots: 'Clogs', Medicines: 'Medicine Chest', 'Herbal tea': 'Herbal Tea', Cloak: 'Cloaks', Gloves: 'Work Gloves',
     },
   },
   'Training Pit': {

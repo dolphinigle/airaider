@@ -3,7 +3,7 @@
 
 import ledgerJson from './ledger.json';
 import researchJson from './research.json';
-import { OLD_SKILL_CLASS, isWorkSkill, isBattleSkill, type SkillName } from './content';
+import { DREADS, DREAD_KEY, OLD_SKILL_CLASS, isWorkSkill, isBattleSkill, type SkillName } from './content';
 
 export * from './content';
 export * from './icons';
@@ -27,7 +27,9 @@ export interface Ledger {
   goods: GoodDef[]; buildMaterials: Record<string, number>; needs: Record<string, NeedItem[]>; dreads: Record<string, NeedItem[]>;
   prestige: Record<string, NeedItem[]>; categories: { name: string; note: string }[]; buildings: BuildingDef[];
 }
-export const LEDGER = ledgerJson as unknown as Ledger;
+// D-1063: the dreads keyed as the engine keys them (the thralls' Food is ThrallFood, apart from the mercs' Food need)
+const RAW_LEDGER = ledgerJson as unknown as Ledger;
+export const LEDGER: Ledger = { ...RAW_LEDGER, dreads: Object.fromEntries(DREADS.map(d => [d, RAW_LEDGER.dreads[DREAD_KEY[d]] ?? []])) };
 export const GOODS: Record<string, GoodDef> = Object.fromEntries(LEDGER.goods.map(g => [g.name, g]));
 export const GOOD_NAMES: string[] = LEDGER.goods.map(g => g.name);
 export const BUILDINGS: Record<string, BuildingDef> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b]));
@@ -36,7 +38,7 @@ export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
 /**
  * A Job, normalized from the card's `skill` phrase. `skill` null = anyone (the Patient and Trainee Jobs).
  * `who`: which workers fit (D-0299: merc-only, thrall-only or either; D-0428 renamed captive-only). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job;
- * D-0857: 'warden', the Captives' Yard's Warden: a merc who works at the order's skill on the captive beside it, not the building's output (its Keep).
+ * D-0857: 'warden', the Captive Yard's Warden: a merc who works at the order's skill on the captive beside it, not the building's output (its Wellbeing).
  */
 export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee' | 'warden'; note: string; anyHand?: true }
 
@@ -45,7 +47,7 @@ export interface JobDef { name: string; skill: SkillName | null; max: number | n
 const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
  *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers. */
-const MERC_ONLY_JOBS = new Set(["Captives' Yard/Warden", 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
+const MERC_ONLY_JOBS = new Set(['Captive Yard/Warden', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();

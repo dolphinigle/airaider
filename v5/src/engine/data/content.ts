@@ -261,10 +261,16 @@ export const BASIC_NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine'] 
 /** D-0426, D-0449: the needs a merc leaves over (the same Hungry / Thirsty ladder). */
 export const LEAVE_NEEDS = ['Food', 'Drink'] as const;
 export type LeaveNeed = (typeof LEAVE_NEEDS)[number];
-export const DREADS = ['Keep', 'Discipline'] as const;
+/** D-1063: the thralls' three needs (dreads). The engine keys the thralls' Food `ThrallFood` (the mercs' Food is `Food`); the player
+ *  reads "Food" (needName). The ledger (production-chains TERROR) keys it Food: data/index.ts renames it on load (DREAD_KEY). */
+export const DREADS = ['ThrallFood', 'Discipline', 'Wellbeing'] as const;
 export type Dread = (typeof DREADS)[number];
-/** D-0300: each need's (dread's) one core building. */
+/** The ledger's TERROR key of each dread. */
+export const DREAD_KEY: Record<Dread, string> = { ThrallFood: 'Food', Discipline: 'Discipline', Wellbeing: 'Wellbeing' };
+/** A need's (dread's) name on screen: the thralls' ThrallFood reads "Food". */
+export const needName = (need: string): string => (need === 'ThrallFood' ? 'Food' : need);
+/** D-0300, D-1063: each need's (dread's) one core building. */
 export const NEED_BUILDING: Record<Need | Dread, string> = {
   Food: 'Mess Hall', Drink: 'Tavern', Hygiene: 'Bathhouse', Clothing: 'Laundry', Medicine: 'Infirmary', Entertainment: 'Common Room',
-  Keep: "Captives' Yard", Discipline: 'Torture Chamber',
+  ThrallFood: 'Thrall Mess', Discipline: 'Discipline Yard', Wellbeing: 'Captive Yard',
 };

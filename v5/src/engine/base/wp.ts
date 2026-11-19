@@ -6,7 +6,7 @@ import { P, workW } from '../params';
 import type { BuildingState, GameState, Merc, TilePlan, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
 import { skillLevel } from '../roster';
-import type { SkillName } from '../data';
+import { needName, type SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
 import { activeNodes, activeSlots, activeTier, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
@@ -158,12 +158,12 @@ export function workerWp(s: GameState, m: Merc, building: string, job: number, s
   return workerW(m, j) * (1 + workerMods(m, j, b)) * E * b.eff;
 }
 
-/** A Morale (Terror) building's service points for each unit it serves (balance-numbers.md "Morale and Terror"): Morale IS WP, so its
- *  work points x P.morale.pointsPerWp, split over the units served (the mercs; a dread's building the thralls); the Captives' Yard (no Job) adds its output as it stands. */
+/** A Morale building's service points for each merc it serves (balance-numbers.md "Morale and Terror"): Morale IS WP, so its work points
+ *  x P.morale.pointsPerWp, split over the mercs. D-1063: a thrall need's building gives none (no worker serves the thralls). */
 export function servicePoints(s: GameState, name: string): number {
+  if (NEED_OF[name] && isDread(NEED_OF[name]!)) return 0;
   const out = s.base.output[name] ?? 0; // last stored buildingWp figure (runHomeWork)
-  const served = NEED_OF[name] && isDread(NEED_OF[name]!) ? s.roster.thralls.length : s.roster.mercs.length;
-  return hasWorkerJob(name) ? (out * P.morale.pointsPerWp) / Math.max(1, served) : out;
+  return hasWorkerJob(name) ? (out * P.morale.pointsPerWp) / Math.max(1, s.roster.mercs.length) : out;
 }
 
 // ------------------------------------------------------------ what an upgrade raises (D-0492 rule 5, D-0503)
@@ -172,10 +172,10 @@ export function servicePoints(s: GameState, name: string): number {
 export interface Raise { part: 'base' | 'eff'; of: string; amount: number; unit: '%' | 'work' | 'points' }
 
 /** The word a building's work and percentages are "of": its need ("Food"), "Prestige", else "output". */
-export const ofWord = (name: string): string => NEED_OF[name] ?? (isPrestigeBuilding(name) ? 'Prestige' : name === FORGE ? 'Forge work' : 'output');
+export const ofWord = (name: string): string => (NEED_OF[name] ? needName(NEED_OF[name]!) : null) ?? (isPrestigeBuilding(name) ? 'Prestige' : name === FORGE ? 'Forge work' : 'output');
 
 /** The raise of a need item at a tier: Base. */
-export const itemRaise = (need: string, tier: number): Raise => ({ part: 'base', of: need, amount: itemPoints(need, tier), unit: 'points' });
+export const itemRaise = (need: string, tier: number): Raise => ({ part: 'base', of: needName(need), amount: itemPoints(need, tier), unit: 'points' });
 /** An Effectiveness raise of a percentage (a gold level, a toggle, a tier step). */
 export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, amount: pct, unit: '%' });
 

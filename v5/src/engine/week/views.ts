@@ -16,7 +16,8 @@ import { brokerGold, payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
-import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
+import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
+import { controlView } from '../base/manpower';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { previewWeek, projectHome, stockView, unmetByNeed, type HomeProjection, type WeekPreview } from './index';
@@ -143,15 +144,18 @@ export interface MoraleParts {
   traits: { name: string; v: number }[];  // the traits that move Morale
   relic: number;                          // the room (cell) relic
   unmet: { need: string; v: number }[];   // D-0546: each basic need left unmet this week and its penalty (negative)
-  own: number;                            // traits + relic + unmet: the parts that are not needs
+  control: number;                        // D-1063: a thrall's Terror lost to the Control shortfall (0 or negative; mercs 0)
+  own: number;                            // traits + relic + unmet + control: the parts that are not needs
   total: number;                          // the projected Morale (Terror)
 }
 export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const p = projectWeek(s), u = allUnits(p.projected).find(x => x.id === m.id);
-  if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], own: 0, total: m.morale }; // leaves this week: no projection
+  if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], control: 0, own: 0, total: m.morale }; // leaves this week: no projection
   const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: traitPointOf(t.name, u.level) }] : [])); // D-1054
-  const relic = roomRelicMorale(p.projected, u), unmet = unmetMorale(u);
-  return { needs: { ...u.needs }, traits, relic, unmet, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0), total: p.morale[m.id] ?? u.morale };
+  const relic = roomRelicMorale(p.projected, u), unmet = unmetMorale(u), total = p.morale[m.id] ?? u.morale;
+  // D-1063: the thrall's Terror is its needs and cell relic x Control / Defiance: the cut is its own row (setMorale's rounding stays in it)
+  const control = u.thrall ? Math.min(0, Math.round((total - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic) * 100) / 100) : 0;
+  return { needs: { ...u.needs }, traits, relic, unmet, control, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control, total };
 }
 
 /** D-0546: each basic need this week as planned leaves unmet, with the mercs it leaves unmet (names; the projection's consumeNeeds). */
@@ -199,10 +203,12 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
     else if (v <= EPS) why = out[0] ?? (items.some(i => i.goods.length) ? `${terror ? 'their' : `${m.name}'s`} goods are off` : 'nothing reached them');
     if (why) whys[need] = why;
     const tip = why ? [why] : [...(free ? ['met free this week'] : []), ...counted, ...out];
-    rows.push({ kind: 'need', label: need, icon: NEED_GLYPH[need] ?? '•', value: v, tip });
+    rows.push({ kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: v, tip });
   }
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
+  // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance
+  if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters at the Torture Chamber (or its Effectiveness) bring it back'] });
   // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
   // ("Mess Hall has no worker", "Tavern not built"), or that the need's goods ran out, never a bare "No Food"
   for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
@@ -241,11 +247,12 @@ export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'
   const rows: MoraleBreakdownRow[] = [];
   for (const need of terror ? DREADS : NEEDS) {
     const v = (p: MoraleParts): number => p.needs[need] ?? 0;
-    rows.push({ kind: 'need', label: need, icon: NEED_GLYPH[need] ?? '•', value: mean(ps.map(x => v(x.p))), low: least(v) });
+    rows.push({ kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: mean(ps.map(x => v(x.p))), low: least(v) });
   }
   const traits = (p: MoraleParts): number => p.traits.reduce((a, t) => a + t.v, 0);
   rows.push({ kind: 'traits', label: 'Traits', icon: TRAIT_KIND_GLYPH.personality!, value: mean(ps.map(x => traits(x.p))), low: least(traits) });
   rows.push({ kind: 'relic', label: terror ? 'Cell relics' : 'Room relics', icon: RUNG_GLYPH.relic!, value: mean(ps.map(x => x.p.relic)), low: least(p => p.relic) });
+  if (terror) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: mean(ps.map(x => x.p.control)), low: [] }); // D-1063
   const unmet = [...new Set(ps.flatMap(x => x.p.unmet.map(u => u.need)))];
   for (const need of unmet) {
     const v = (p: MoraleParts): number => p.unmet.find(u => u.need === need)?.v ?? 0;
@@ -318,11 +325,11 @@ export const workText = (w: { base: number; eff: number; wp: number }): string =
 /**
  * The card's one line on what feeds a building's work (D-0492, wp-model.md; D-0504): a Prestige building with nobody working holds no
  * Prestige (D-0666) and says a worker is needed (`add`: what the best free worker would add, from the card's assign choices); a Morale
- * building's goods feed its base and a worker adds to it; a dread's building runs only with a worker (D-0498). null for the rest.
+ * building's goods feed its base and a worker adds to it; a thrall need's building serves with nobody in it (D-1063). null for the rest.
  */
 export function workNote(k: BuildingKey, add: number | null = null): string | null {
   if (k.kind === 'prestige') return k.idle ? `Nobody works here, so it holds no Prestige: it needs a worker${add != null && add > 0 ? ` (+${figText(add)} work)` : ''}.` : null;
-  if (k.kind === 'need') return k.need === 'Keep' ? 'Serves with nobody in it (its Warden works a captive, not the Keep); the goods fed to the thralls feed its base.' : k.need === 'Discipline' ? 'Runs only with a worker; the goods fed to the thralls feed its base.' : `The goods the mercs use feed its base; a worker adds to it${add != null && add > 0 ? ` (+${figText(add)})` : ''}.`;
+  if (k.kind === 'need') return (DREADS as readonly string[]).includes(k.need ?? '') ? `Serves with nobody in it${k.need === 'Wellbeing' ? ' (its Warden works a captive, not Wellbeing)' : ''}; the goods fed to the thralls are their ${needName(k.need!)} Terror.` : `The goods the mercs use feed its base; a worker adds to it${add != null && add > 0 ? ` (+${figText(add)})` : ''}.`;
   return null;
 }
 /** What the best free worker would add to a building's work: the largest `wp` among its assign choices (the engine lists them best first), null with none. */

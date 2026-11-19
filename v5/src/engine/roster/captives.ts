@@ -1,7 +1,7 @@
 // engine/roster/captives: captives, free stock in the pens, and their way to a thrall or a merc (D-0428, D-0857; design/mercs.md "Captives and
 // thralls", training.md "Captive skill lessons", base.md "Housing"). A captive is a merc-shaped unit with `captive: true` in
-// `roster.pens`: no Job, Terror, wage, needs, level or character XP, and it costs nothing. The pens belong to the Captives' Yard
-// (Claude's reading): P.captives.pens when built, + P.captives.pensPerTier a Yard tier. Captive tickets are dealt only once
+// `roster.pens`: no Job, Terror, wage, needs, level or character XP, and it costs nothing. The pens belong to the Prison
+// (D-1063, was the Yard's): P.captives.pens when built, + P.captives.pensPerTier a Prison tier. Captive tickets are dealt only once
 // the pens stand (forge.ts `ticketKinds`). A captive learns one chosen skill at the Training Pit (its Trainer's output becomes
 // skill XP through the star cap; no Terror ceiling, no level), sells at a price from its best BASE skill, fills a Contracts Office Captive buyer,
 // or is broken into a thrall or won over into a merc by the Yard's Warden (ward.ts, D-0857; no gold fee).
@@ -22,25 +22,27 @@ import { baseLevel, gainSkillXp, lessonWeeks, unitStar, unitWorth } from './inde
 import { captiveWardNote, isLocked, wardLines } from './ward';
 import { unknownValue } from './tickets';
 
-export const YARD = "Captives' Yard";
+export const YARD = 'Captive Yard';
+/** D-1063: the pens' building, the Prison (the thralls' cells' too; base/tree's PRISON). */
+export const PENS = 'Prison';
 export const PIT = 'Training Pit';
 
 // ------------------------------------------------------------ the pens
 
-/** D-0428 (Claude's reading): the pens stand once the Captives' Yard is built. Before that no captive Unknown is dealt. */
-export const pensOpen = (s: GameState): boolean => !!s.base.buildings[YARD];
-/** D-0428 (sketch, BT-011): pens = P.captives.pens when the Yard is built, + P.captives.pensPerTier a Yard tier above 1; 0 without it. */
+/** D-0428, D-1063: the pens stand once the Prison is built. Before that no captive Unknown is dealt. */
+export const pensOpen = (s: GameState): boolean => !!s.base.buildings[PENS];
+/** D-0428 (sketch, BT-011), D-1063: pens = P.captives.pens when the Prison is built, + P.captives.pensPerTier a Prison tier above 1; 0 without it. */
 export function penCap(s: GameState): number {
-  const b = s.base.buildings[YARD];
+  const b = s.base.buildings[PENS];
   return b ? P.captives.pens + P.captives.pensPerTier * (Math.max(1, b.tier) - 1) : 0;
 }
 export const freePens = (s: GameState): number => penCap(s) - (s.roster.pens?.length ?? 0);
 export const findCaptive = (s: GameState, id: string): Merc | undefined => s.roster.pens?.find(c => c.id === id);
 
-/** D-0428: the line both UIs show when a met captive has no free pen (as housingFull for rooms and cells): build the Yard or raise its tier, or sell. */
+/** D-0428: the line both UIs show when a met captive has no free pen (as housingFull for rooms and cells): build the Prison or raise its tier, or sell. */
 export function pensFull(s: GameState): string {
-  const b = s.base.buildings[YARD];
-  const step = !b ? `build the ${YARD} (its pens hold captives)` : `the ${YARD}'s next tier adds ${P.captives.pensPerTier} pens`;
+  const b = s.base.buildings[PENS];
+  const step = !b ? `build the ${PENS} (its pens hold captives)` : `the ${PENS}'s next tier adds ${P.captives.pensPerTier} pens`;
   return `No free pen (${s.roster.pens?.length ?? 0}/${penCap(s)}): ${step}; or sell a captive (Pens) or this Stranger, or let it go.`;
 }
 
@@ -179,7 +181,7 @@ export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: s
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its sale price, its Pit lesson. No Level, XP, wage or Morale: a captive never works. */
 export function captiveStatus(s: GameState, c: Merc): string {
   const l = captiveLesson(s, c);
-  return `Captive ${starText(unitStar(c))} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell, break or win it over on Pens.${captiveWardNote(s, c) ? ` ${captiveWardNote(s, c)}.` : ''}`;
+  return `Captive ${starText(unitStar(c))} in the pens (${PENS}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell, break or win it over on Pens.${captiveWardNote(s, c) ? ` ${captiveWardNote(s, c)}.` : ''}`;
 }
 
 /** D-0438: the captive Strangers waiting on Unknowns, for the Pens screen ('' when none); with no free pen the screen adds `pensFull`. */
@@ -200,10 +202,10 @@ export function captivesHeld(s: GameState): string {
  */
 export function pensLines(s: GameState): string[] {
   const ro = s.roster;
-  if (!pensOpen(s)) return [`No pens: build the ${YARD} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
+  if (!pensOpen(s)) return [`No pens: build the ${PENS} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
   const pit = s.base.buildings[PIT];
   const out = [
-    `Pens ${ro.pens.length}/${penCap(s)} (${YARD} T${s.base.buildings[YARD]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell, fill a Captive buyer (Contracts Office), or break into a thrall or win over into a merc at the ${YARD}'s Warden.`,
+    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell, fill a Captive buyer (Contracts Office), or break into a thrall or win over into a merc at the ${YARD}'s Warden.`,
     pit ? `${PIT}: ${pitStudents(s).length}/${P.captives.pitSeats} lesson seats, Trainer output about ${pitOutput(s)} WP = ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} XP a WP)` : `No ${PIT}: build it to train captives' skills.`,
     ...wardLines(s),
   ];

@@ -40,7 +40,7 @@ import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
-import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
+import { PENS, YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
 
 export function newRoster(): RosterState {
@@ -1219,7 +1219,7 @@ export function rosterChoices(s: GameState): Choice[] {
     // D-0595 (designer: "a button that leads directly to buying new room (its a link, not buy from there)"): a Stranger waits with
     // no room (no pen): a link to where one is bought. Plan only: the Reward screen has no base to open
     if (plan && ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && s.base.buildings.Dormitory) out.push({ id: 'toroom', label: 'Go to the Dormitory (buy a room there)', group: 'fix', cmd: { t: 'open', screen: 'dorm' } });
-    if (plan && ro.met.some(m => m.captive) && freePens(s) <= 0 && s.base.buildings[YARD]) out.push({ id: 'topen', label: `Go to the ${YARD} (raise it for more pens)`, group: 'fix', cmd: { t: 'open', screen: 'building', id: YARD } });
+    if (plan && ro.met.some(m => m.captive) && freePens(s) <= 0 && s.base.buildings[PENS]) out.push({ id: 'topen', label: `Go to the ${PENS} (raise it for more pens)`, group: 'fix', cmd: { t: 'open', screen: 'cells' } });
   }
   // X2 (E-0127 multi-pull): the Market reveals the Unknowns too (the tickets just bought with every other one), so a pull of several
   // opens the result screen there; the met Strangers then wait on Unknowns (hire, keep, let go) as after any reveal

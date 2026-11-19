@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, gendersWord, isLocked, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale } from '../roster';
+import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, gendersWord, isLocked, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -22,7 +22,7 @@ import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStud
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
-import { NEED_BUILDING } from '../data';
+import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 
@@ -186,7 +186,7 @@ export function unstaffedNeeds(_s: GameState): { need: string; building: string 
  * cell of the tier stood, and the cells screen offered none; the next step is the tier that opens one).
  */
 export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
-  const name = kind === 'room' ? 'Dormitory' : 'Captive Quarters', b = s.base.buildings[name];
+  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name];
   const n = b ? treeOf(name).find(x => x.kind === 'room') : undefined;
   const blocked = b && n ? nodeState(s, b, n).blocked : null;
   const tier = blocked?.match(/^opens at T(\d)/)?.[1];
@@ -194,12 +194,12 @@ export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
   return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell a thrall (Market) or send one back to the pens (Pens).`; // D-0857: a thrall comes only from the Warden breaking a captive
 }
 
-/** Where Terror comes from (D-0299: a thrall's Terror is its dread scores; at 0 it caps the thrall at Lv 2): each dread, its
+/** Where Terror comes from (D-0299, D-1063: a thrall's Terror is its three needs' scores; low, it caps the thrall's level): each need, its
  *  core building, and whether that stands and serves now. The cells screens say so (E-0042: 7 captive workers, thralls since D-0428, sat at Terror 0 all game
- *  with nothing on screen naming the Captives' Yard). */
-export function dreadStatus(s: GameState): { dread: string; building: string; built: boolean; serving: boolean }[] {
+ *  with nothing on screen naming the Captive Yard). */
+export function dreadStatus(s: GameState): { dread: string; name: string; building: string; built: boolean; serving: boolean }[] {
   return Object.entries(NEED_OF).filter(([, n]) => (DREADS as readonly string[]).includes(n)).map(([building, dread]) => ({
-    dread, building, built: !!s.base.buildings[building], serving: needServing(s, dread),
+    dread, name: needName(dread), building, built: !!s.base.buildings[building], serving: needServing(s, dread),
   }));
 }
 
@@ -255,7 +255,7 @@ export function baseChoices(s: GameState): Choice[] {
     case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
-    case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Captive Quarters');
+    case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Prison');
     case 'merc': return sc.id ? mercSlotChoices(s, sc.id) : [];
     // D-0426 item 5: a relic goes into a slot from where it is found: the Stock screen places any loose relic into any open slot
     // that takes it (or swaps one out); the forge screen places the relic it just made
@@ -470,7 +470,7 @@ function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
   if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * 100)}% output`;
   // D-1022: a room's (cell's) relic folds Morale (Terror) and its Skill and Attribute qualities' bonus on the unit living there
   const u = slotUnit(s, slot), fx = roomEffectText(r, u);
-  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'room' ? traitMorale(r) : 0))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed
+  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r)))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed (D-1063: in a cell too, as Terror)
 }
 /** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
@@ -543,7 +543,7 @@ export function fitLines(s: GameState, r: Relic, indent = '  '): string[] {
 function mercSlotChoices(s: GameState, unit: string): Choice[] {
   const u = allUnits(s).find(m => m.id === unit);
   if (!u) return [];
-  const h = s.base.buildings[u.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === unit) ?? -1;
+  const h = s.base.buildings[u.thrall ? 'Prison' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === unit) ?? -1;
   const slots: RelicSlotRef[] = [];
   if (i >= 0) { const r: RelicSlotRef = { kind: u.thrall ? 'cell' : 'room', index: i }; if (slotOpen(s, r)) slots.push(r); }
   return relicChoices(s, slots);
@@ -571,7 +571,7 @@ export const levelText = (need: string, good: string, level: number): string => 
  * need has no untick choice (as a blocked node has no buy, the UIs grey it with accessLock's reason) and the command is refused.
  */
 function needsChoices(s: GameState, tab: string | undefined): Choice[] {
-  const out: Choice[] = [...NEEDS, ...(s.base.buildings['Captive Quarters'] ? DREADS : [])].filter(n => n !== tab).map(n => ({ id: `acc${n}`, label: `${n} tab`, group: 'open', cmd: { t: 'open', screen: 'needs', id: n } as const }));
+  const out: Choice[] = [...NEEDS, ...(s.base.buildings['Prison'] ? DREADS : [])].filter(n => n !== tab).map(n => ({ id: `acc${n}`, label: `${(DREADS as readonly string[]).includes(n) ? `Thralls' ${needName(n)}` : n} tab`, group: 'open', cmd: { t: 'open', screen: 'needs', id: n } as const }));
   if (!tab) return out;
   const dread = (DREADS as readonly string[]).includes(tab);
   const goods = [...new Set(rationItems(s, tab).flatMap(i => i.goods))];
@@ -586,8 +586,8 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
   for (const i of servedItems(s, tab)) for (const g of i.goods) {
     if (cap <= i.tier) continue;
     const l = goodLevel(s, tab, g, i.tier);
-    if (l < cap) lv.push({ id: '', label: `Raise ${g} (${tab}) to tier ${l + 1}: ${levelText(tab, g, l + 1)} (now ${levelText(tab, g, l)})`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l + 1 } });
-    if (l > i.tier) lvd.push({ id: '', label: `Lower ${g} (${tab}) to tier ${l - 1}`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l - 1 } });
+    if (l < cap) lv.push({ id: '', label: `Raise ${g} (${needName(tab)}) to tier ${l + 1}: ${levelText(tab, g, l + 1)} (now ${levelText(tab, g, l)})`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l + 1 } });
+    if (l > i.tier) lvd.push({ id: '', label: `Lower ${g} (${needName(tab)}) to tier ${l - 1}`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l - 1 } });
   }
   return [...out, ...numbered(acc, 'acc'), ...numbered(lv, 'lvu'), ...numbered(lvd, 'lvd')];
 }
@@ -624,7 +624,7 @@ function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled'
 export function makeBuilding(name: string, pos: number, wants: Want[] = hashWants(name), ask: RelicType[] = hashAsk(name)): BuildingState {
   const def = BUILDINGS[name];
   if (!def) throw new Error(`no building ${name}`);
-  const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Captive Quarters' ? P.base.cells[0]! : 0;
+  const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Prison' ? P.base.cells[0]! : 0;
   return {
     // D-0760, D-1016: a Morale building's worker place is not there until its place upgrade (the Market's Trader until its tier)
     name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' || j.kind === 'warden' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room

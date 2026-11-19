@@ -79,13 +79,19 @@ export const P = {
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
   captives: {
-    pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Captives' Yard is built ...
-    pensPerTier: 4,          //   ... + 4 a Yard tier above 1 (Claude's reading: the pens belong to the Yard)
+    pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Prison is built (D-1063: the pens moved there from the Yard) ...
+    pensPerTier: 4,          //   ... + 4 a Prison tier above 1
     sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(1★, its Unknown's level) x unitWorth (its skills' stars, D-0472 item 6) x (1 + 0.15 x (best BASE skill - 1)); a captive Unknown's value x mult
     pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
     xpPerWp: 14.9, // balance-numbers.md "misc": as the Training Ground; was 24.6
-    thrallsPerMaster: 4,     // D-0812 point 3, D-0814, D-0816: one Thrall master at work handles this many thralls; with fewer, every thrall's Discipline score x masters x 4 / thralls (the balancer's; keep thrallHousing + 1 / this at about 1)
-    // D-0857, D-0859: the Captives' Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
+    // D-1063: Control = controlPerWp x the WP of the Thrall masters at work in the Torture Chamber (at its Effectiveness), against the
+    // thralls' summed Defiance; short, every thrall's Terror x Control / Defiance. 4: D-1060's peg (a master at the row's level and
+    // Effectiveness handles four thralls of that level); replaces thrallsPerMaster (D-0816's headcount)
+    controlPerWp: 4,
+    // D-1063: a thrall's Defiance by its EARNED level (index L; 0 unused): the key table's Merc WP, base x (1 + the row's Effectiveness).
+    // Placeholder (base 1 + 0.5 (L - 1), E linear on 1:0 2:0 6:0.1 11:0.5 16:1.2 21:2.5); the balance pass writes it (tools/balance-apply.mjs)
+    defiance: [0, 1, 1.5, 2.05, 2.63, 3.22, 3.85, 4.72, 5.67, 6.7, 7.81, 9, 10.66, 12.46, 14.4, 16.48, 18.7, 22.14, 25.84, 29.8, 34.02, 38.5],
+    // D-0857, D-0859: the Captive Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
     // the Forge's need table by the captive's unit star (P.forge.need, a half star midway); the balancer's numbers
     winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
     slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Warden's work / Resistance, at most 1 (100%: 1 week; 20%: 6)
@@ -238,7 +244,7 @@ export const P = {
     buildTier: {
       Smithy: 3, Shrine: 3, Laboratory: 3, Forge: 3, // D-0992: the Laboratory comes at tier 3 (was 4); D-1009: the Shrine too (was 4), charms its base good
       Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
-      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
+      Prison: 2, 'Captive Yard': 2, 'Torture Chamber': 2, 'Thrall Mess': 2, 'Discipline Yard': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
@@ -288,7 +294,7 @@ export const P = {
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
     levelWp: [0.45, 1.472, 3.164, 6.548], // balance-numbers.md "morale": an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1); was [0.491, 1.604, 3.448, 7.136]
-    dreadLevelWp: [0.353, 0.825, 1.714, 3.528], // balance-numbers.md "morale": a dread item's slice at spending level t (the engine sums its own tier's to t): T at T1's peak / the T1 dreads drawn there x P(peak_t) / P(peak_1), a choice (D-1062: so a thrall can draw its whole upkeep at every row); T = THRALL_UPKEEP_SHARE (¾) x a merc's Morale goods and wage, the designer's peg (D-1060); was [0.418, 1.365, 2.934, 6.072]
+    dreadLevelWp: [0.353, 0.825, 1.714, 3.528], // balance-numbers.md "morale": a dread item's whole draw at spending level t (D-1064 point 2, as the mercs' D-1048; the values are still the old slices until the balance pass writes them): T at T1's peak / the T1 dreads drawn there x P(peak_t) / P(peak_1), a choice (D-1062: so a thrall can draw its whole upkeep at every row); T = THRALL_UPKEEP_SHARE (¾) x a merc's Morale goods and wage, the designer's peg (D-1060); was [0.418, 1.365, 2.934, 6.072]
     traitShare: 0.1, // balance-numbers.md "misc": TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)
     terrorForLevel: [0, 0, 2, 5, 8, 11, 14, 17, 26, 35, 44, 53, 62, 71, 81, 91, 101, 111, 128, 145, 162, 179], // balance-numbers.md "morale": Terror to reach L = the greatest convex minorant of 10 x what a thrall gets on the row below, its dread goods T and its master's service (a master's week at the Morale buildings' Effectiveness / THRALLS_PER_MASTER, from the Torture Chamber's tier), D-1062
   },
@@ -497,12 +503,12 @@ export const P = {
     bonusLean: 0.6,          // E-0103 mock
     traitCount: [40, 45, 15], // forge.md rule 6: 0 / 1 / 2 unaimed traits (weights)
     // forge.md rule 6 (E-0103 mock): trait weights and mild effects. slot: slot-score points; prestige: Prestige while placed;
-    // morale: Morale to its room's merc; sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
+    // morale: Morale to its room's merc; terror: Terror to its cell's thrall (D-1063; a trait without one gives its morale); sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
     // relic's bonus (a fight-side change, D-0431 leaves it open); it still counts as Sturdy's half point (Claude's reading)
     traits: {
-      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 2.25 }, // balance-numbers.md "misc": old Morale points x2.25; was { weight: 20, morale: 2.45 }
+      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 2.25, terror: 2.25 }, // terror: D-1063, a Blessed cell relic's Terror (placeholder = its morale; the balance pass writes it); balance-numbers.md "misc": old Morale points x2.25; was { weight: 20, morale: 2.45 }
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
-    } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; sell?: number }>,
+    } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; terror?: number; sell?: number }>,
     // forge.md rule 7, balance.md's forge cost kept (D-0802 point 6: paid as the relic is made): 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
     cost: { base: 32.3, perLevel: 0.15, perStar: 2.76, aimed: 1.5 }, // balance-numbers.md "misc": forging a relic of a star costs what an Unknown of that star is worth (base, perLevel, a star = two half stars), D-1055; aimed (x1.5) hand-set (D-0802); was { base: 16.3, perLevel: 0.25, perStar: 2.86, aimed: 1.5 }
   },
