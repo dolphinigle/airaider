@@ -323,7 +323,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
   if (beat) beatX.current = beat.ox;
   const [paused, setPaused] = useState(false);
   const [banner, setBanner] = useState('');
-  const [speech, setSpeech] = useState<{ unit: string; text: string; moment?: 'before' | 'after' } | null>(null);
+  const [speech, setSpeech] = useState<{ unit: string; text: string; moment?: 'intro' | 'before' | 'after' } | null>(null);
   const [log, setLog] = useState<Line[]>(() => (run0?.log ?? []).map((t, i) => ({ key: -i - 1, text: t })));
   const [nodeNow, setNodeNow] = useState(run0?.at ?? 0);
   const [ground, setGround] = useState(0);
@@ -534,6 +534,20 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
     /** Plays a node's events. */
     const play = async (before: GameState, after_: GameState, events: GameEvent[], foes: Foe[] | null): Promise<void> => {
       const run = before.quest.run!, idx = run.at, node = run.quest.nodes[idx];
+      /** a speech bubble, held for reading (the fight's clock stands still) */
+      const bubble = async (e: Extract<GameEvent, { t: 'speech' }>): Promise<void> => {
+        c.hold = true; // reading time is not fight time (the fight's clock stands still)
+        setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
+        speakFace(unitById(s, e.unit), e.moment === 'before' ? 'serious' : 'happy'); // D-0785: the bubble's face
+        // D-0565/D-0566: before an encounter (the final fight and bosses included) the speaker holds the serious pose; after it, victory; the intro (D-1075) stands easy
+        patch(e.unit, a => (a.down ? {} : e.moment === 'intro' ? {} : { pose: e.moment === 'before' ? 'serious' : 'celebrate' }));
+        say(e.text, 'ai');
+        await sleep(Math.max(1000 * c.speed, 1800));
+        setSpeech(null);
+        patch(e.unit, a => (a.pose === 'serious' || a.pose === 'celebrate' ? { pose: 'idle' } : {}));
+        c.hold = false;
+      };
+      for (const e of events) if (e.t === 'speech' && e.moment === 'intro') { if (tk.dead) return; await bubble(e); } // D-1075: as the squad sets out
       setActors(as => [...mercActors(before), ...as.filter(a => a.side !== 'merc')]); // downed mercs stand again at 1 HP (D-0305)
       c.fight = node?.kind === 'fight' && events.some(e => e.t === 'node');
       if (node && events.some(e => e.t === 'node')) {
@@ -555,16 +569,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
         if (e.t === 'fightEnd') c.fight = false;
         switch (e.t) {
           case 'speech': {
-            c.hold = true; // reading time is not fight time (the fight's clock stands still)
-            setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
-            speakFace(unitById(s, e.unit), e.moment === 'before' ? 'serious' : 'happy'); // D-0785: the bubble's face
-            // D-0565/D-0566: before an encounter (the final fight and bosses included) the speaker holds the serious pose; after it, victory
-            patch(e.unit, a => (a.down ? {} : { pose: e.moment === 'before' ? 'serious' : 'celebrate' }));
-            say(e.text, 'ai');
-            await sleep(Math.max(1000 * c.speed, 1800));
-            setSpeech(null);
-            patch(e.unit, a => (a.pose === 'serious' || a.pose === 'celebrate' ? { pose: 'idle' } : {}));
-            c.hold = false;
+            if (e.moment !== 'intro') await bubble(e); // D-1075: the intro was said before the walk
             break;
           }
           case 'fightStart': { // D-0561 item 14: every unit in its place with its timer, and the clock

@@ -14,7 +14,7 @@ import { giveItem, itemLabel } from '../inventory';
 import { answers, packAtDeparture, packCost } from './items';
 import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown, ticketValue } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
-import { ensureDialogue, speakAfter, speakNode } from './dialogue';
+import { ensureDialogue, speakAfter, speakIntro, speakNode } from './dialogue';
 import { foreseeCopy } from './foresee';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
@@ -201,6 +201,7 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
   ensureDialogue(s, run);
   const actor = node.kind === 'check' ? checker(living(s, run), node.skill)?.id ?? '' : '';
+  if (idx === 0) speakIntro(s, run, ev); // D-1075: the squad's words on the quest as it sets out
   speakNode(s, run, idx, 'before', ev, actor);
   if (node.kind === 'fight') { playFight(s, run, idx, ev); speakAfter(s, run, idx, ev); }
   else playCheck(s, run, idx, ev);

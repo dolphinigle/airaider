@@ -126,6 +126,7 @@ export interface Run {
   foreseen?: Foreseen;     // D-0599: the run as foreseen at departure (the second run call's input); absent on the foreseeing copy
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
+  intro?: SpeechLine[]; // D-1075: the squad's words on the quest as it sets out (the plan-time call's; absent: the stock lines)
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
   items?: Record<string, string>; // D-0977, D-0993: the battle items packed at departure (merc id -> item id), their upkeep paid that week
   upkeep?: Record<string, number>; // the goods those items took (good -> units), drawn as the week resolves
@@ -179,7 +180,7 @@ export type QuestCommand =
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
 export type QuestEvent =
-  | { t: 'speech'; unit: string; line: string; index: number; moment: 'before' | 'after'; text: string }
+  | { t: 'speech'; unit: string; line: string; index: number; moment: 'intro' | 'before' | 'after'; text: string } // intro: D-1075, as the squad sets out
   | { t: 'board'; text: string }
   | { t: 'depart'; quest: string; text: string }
   | { t: 'node'; index: number; kind: 'fight' | 'check'; text: string }

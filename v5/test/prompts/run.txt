@@ -1,9 +1,12 @@
 === system
 Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
 
+intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
+
 speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
 
 Examples from another quest:
+intro: Lior: Bandits again? Easy money.
 n1 (fight with a bandit captain): Lior: Stay close, Isolde.
 n2 (Crafting check): actor: Give me a moment with this winch.
 
@@ -21,7 +24,8 @@ n3: final fight, with the boss Warlord.
  "additionalProperties": false,
  "required": [
   "n2",
-  "n3"
+  "n3",
+  "intro"
  ],
  "properties": {
   "n2": {
@@ -90,6 +94,30 @@ n3: final fight, with the boss Warlord.
      "maxItems": 1
     }
    }
+  },
+  "intro": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "speaker",
+     "text"
+    ],
+    "properties": {
+     "speaker": {
+      "type": "string",
+      "enum": [
+       "m1"
+      ]
+     },
+     "text": {
+      "type": "string"
+     }
+    }
+   },
+   "minItems": 1,
+   "maxItems": 1
   }
  }
 }

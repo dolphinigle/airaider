@@ -93,13 +93,17 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
  * thing the run really did, dealt per merc (hashed), no two mercs the same topic and at most one on the purse. The departure call
  * writes the line to that topic; the stock line is the topic's. Flavor only (D-0467).
  */
-export type EndTopic = 'killer' | 'top' | 'tank' | 'hurt' | 'close' | 'dead' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
+export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'dead' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
   | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home';
 export interface EndTalk { topic: EndTopic; about: string; words: string } // about: the merc the fact is about ('' none); words: the topic for the AI
 /** a topic's stock lines: `self` said by the merc it is about, `mate` by another ({n} their first name) */
 const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly string[] }> = {
-  killer: { self: ['Did you see that last blow?', 'That boss went down hard.', 'I got the big one.', "Their leader won't trouble anyone now.", 'One swing. That was all it took.'],
-    mate: ['{n} finished the boss. Clean.', 'That last blow was all {n}.', 'Remind me never to cross {n}.', '{n} took their leader down.', 'Drinks for {n} tonight.'] },
+  // D-1075 (designer: "comment when the boss was felled easily, when felled with difficulty, when failed")
+  bossEasy: { self: ['That boss was all talk.', 'Their leader went down fast.', 'Easier than I thought.', 'One clean blow and done.', 'Was that really their boss?'],
+    mate: ['{n} made that boss look easy.', '{n} dropped their leader fast.', 'Their boss never stood a chance.', 'That was quick work, {n}.', 'Drinks for {n} tonight.'] },
+  bossHard: { self: ['That boss nearly had me.', 'Their leader fought hard.', 'I finished it, just barely.', "I'll feel that fight for a week.", 'Hardest blow I ever landed.'],
+    mate: ['{n} finished the boss. Barely.', 'That boss almost won.', 'Good thing {n} landed that last blow.', 'I thought we had lost that one.', '{n}, you look worse than the boss.'] },
+  bossLost: { self: ['Their boss was too strong.', "We weren't ready for their leader.", 'That boss beat us fair.', 'Next time, their leader falls.', 'I hate losing to that one.'] },
   top: { self: ['I did most of the fighting.', 'My arm is tired from all that.', 'I kept them busy.', 'I lost count of them.', 'Good day for my blade.'],
     mate: ['{n} carried that fight.', '{n} did half the work.', "I barely got a swing in. {n}'s fault.", 'Where did {n} learn to fight like that?', 'Stay near {n} next time.'] },
   tank: { self: ['They all came for me.', "I'll feel every hit tomorrow.", 'I soaked up the worst of it.', 'Somebody had to stand in front.', 'My shield arm is numb.'],
@@ -134,7 +138,8 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const alive = run.squad.filter(id => !dead.has(id) && !run.deaths.includes(id) && findMerc(s, id));
   const name = (id: string): string => callName(s, run.squad, id);
   const most = (xs: string[]): string => { const c: Record<string, number> = {}; for (const x of xs) c[x] = (c[x] ?? 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] ?? ''; };
-  const fights = nodes.filter(n => n.kind === 'fight'), killer = fights.find(n => n.killer)?.killer ?? '';
+  const fights = nodes.filter(n => n.kind === 'fight'), bossFight = fights.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
+  const killer = bossFight?.killer ?? '', bossHard = !!bossFight && (!!bossFight.down?.length || !!bossFight.close || !!bossFight.slow);
   const top = most(fights.flatMap(n => (n.top ? [n.top.unit] : []))), tank = most(fights.flatMap(n => (n.tank ? [n.tank] : [])));
   const close = fights.flatMap(n => (n.close ? [n.close.unit] : [])).find(u => !dead.has(u)) ?? '';
   const hurt = [...new Set(downs.filter(d => !d.dead).map(d => d.unit))].filter(u => !dead.has(u));
@@ -150,7 +155,8 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const how: Record<string, string> = { win: 'how the quest went', costly: 'winning at a cost', fail: 'how the quest went wrong', retreat: 'pulling back alive' };
   // every topic the run offers: [topic, about, words for the model]
   const all: [EndTopic, string, string][] = [
-    ...(killer ? [['killer', killer, `${name(killer)} landing the killing blow on the boss, ${run.quest.bossName}`] as [EndTopic, string, string]] : []),
+    ...(killer ? [[bossHard ? 'bossHard' : 'bossEasy', killer, `${name(killer)} felling the boss, ${run.quest.bossName}, ${bossHard ? 'after a hard fight' : 'easily'}`] as [EndTopic, string, string]] : []),
+    ...(bossFight && bossFight.outcome !== 'win' ? [['bossLost', '', `losing to the boss, ${run.quest.bossName}`] as [EndTopic, string, string]] : []),
     ...(top ? [['top', top, `${name(top)} dealing the most damage`] as [EndTopic, string, string]] : []),
     ...(tank && tank !== top ? [['tank', tank, `${name(tank)} taking the most hits`] as [EndTopic, string, string]] : []),
     ...hurt.map((u): [EndTopic, string, string] => ['hurt', u, `${name(u)}'s injury (${injury(u)})`]),
@@ -373,7 +379,7 @@ export function bark(s: GameState, m: Merc | undefined, on: BarkOn, ev: GameEven
 }
 
 /** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */
-function say(s: GameState, run: Run, index: number, moment: 'before' | 'after', lines: SpeechLine[], ev: GameEvent[], actor = ''): void {
+function say(s: GameState, run: Run, index: number, moment: 'intro' | 'before' | 'after', lines: SpeechLine[], ev: GameEvent[], actor = ''): void {
   const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id));
   if (!alive.length) return;
   const limit = moment === 'before' || alive.length === 1 ? 1 : P.ai.dialogueReplies, used = new Set<string>();
@@ -386,6 +392,24 @@ function say(s: GameState, run: Run, index: number, moment: 'before' | 'after', 
     run.log.push(text);
     ev.push({ t: 'speech', unit, line: line.text, index, moment, text });
   }
+}
+
+/**
+ * D-1075 (designer: "the mid-quest dilaogue should have an intro dialogue, eg the mercs commenting on the quest"): one or two bubbles
+ * as the squad sets out, about the quest itself; the plan-time call's, else these stock lines (hashed per run, no rng). Flavor only.
+ */
+const INTRO_OPEN = ['Right, off to {place}.', 'So this is the job.', "I've heard bad things about {place}.", "Let's get this done.", 'Keep your eyes open out there.', 'Easy job, they said.'];
+const INTRO_REPLY = ["Stay close and we'll be fine.", "Let's get paid.", 'Lead the way.', "I'm ready when you are.", 'Quiet now. Move.', 'Could be worse.'];
+export function stockIntro(s: GameState, run: Run): SpeechLine[] {
+  const place = run.quest.deal?.place ?? '', key = `${s.seed}:${run.quest.id}:intro`, sq = run.squad;
+  const open = INTRO_OPEN.filter(l => place || !l.includes('{place}'));
+  const out: SpeechLine[] = [{ speaker: sq[hash(key) % sq.length] ?? '', text: hashPick(`${key}:open`, open).replace('{place}', place) }];
+  if (sq.length > 1) out.push({ speaker: sq.filter(id => id !== out[0]!.speaker)[hash(`${key}:who`) % (sq.length - 1)]!, text: hashPick(`${key}:reply`, INTRO_REPLY) });
+  return out;
+}
+/** D-1075: the intro bubbles, said once as the first node starts. */
+export function speakIntro(s: GameState, run: Run, ev: GameEvent[]): void {
+  say(s, run, 0, 'intro', run.intro?.length ? run.intro : stockIntro(s, run), ev);
 }
 
 /** A speaking node's before line (D-0358): the plan-time call's, else the stock one. */

@@ -36,11 +36,13 @@ function beforePrompt(r: RunReq): AiPrompt {
     props[key] = obj({ before: arr(obj({ speaker: strEnum([...(node.kind === 'check' ? ['actor'] : []), ...ids]), text: str }), 1, 1) });
     return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${r.foes.join(', ')}` : `${node.skill} check; a fail ${node.endsQuest ? 'ends the quest' : 'costs reward, the quest goes on'}`}.`;
   });
-  const check = r.speaking.some(i => r.nodes[i]?.kind === 'check');
+  const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
+  props.intro = arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1); // D-1075
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
+    `intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`,
     `${VOICE}${check ? ' For a check, speaker actor is whoever attempts it.' : ''}`,
-    [check ? 'Examples from another quest:' : 'An example from another quest:', 'n1 (fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (Crafting check): actor: Give me a moment with this winch.'] : [])].join('\n'),
+    [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (Crafting check): actor: Give me a moment with this winch.'] : [])].join('\n'),
   ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
 }
 

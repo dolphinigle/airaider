@@ -346,6 +346,16 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         });
         f(`${k}.${phase}`, valid.length ? valid : null);
       }
+      if (!after) { // D-1075: the intro, one or two bubbles from different mercs
+        const seen = new Set<string>(), xs = Array.isArray(out.intro) ? out.intro as unknown[] : [];
+        const valid = xs.slice(0, req.party.length === 1 ? 1 : 2).flatMap((x, j) => {
+          const b = obj(x), text = shortUtterance(unlabel(b.text, names)), speaker = pickOne(b.speaker, ids);
+          if (!text || !speaker || seen.has(speaker)) { bad.push(`intro.${j}`); return []; }
+          seen.add(speaker);
+          return [{ speaker, text }];
+        });
+        f('intro', valid.length ? valid : null);
+      }
       if (after) {
         const reward = obj(out.reward);
         for (const m of req.party) if (after.alive.includes(m.id)) f(`reward.${m.id}.end`, shortUtterance(unlabel(obj(reward[m.id]).end, names)));
@@ -518,6 +528,7 @@ function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, _e
     if (idx < run.at || run.result || !Array.isArray(value)) continue;
     (run.dialogue![idx] ??= { before: [] })[phase] = value as { speaker: string; text: string }[];
   }
+  if (!req.after && run.at === 0 && !run.result && Array.isArray(ok.intro)) run.intro = ok.intro as { speaker: string; text: string }[]; // D-1075: before the first node only
   if (req.after && !run.result) for (const m of req.party) {
     const v = ok[`reward.${m.id}.end`];
     if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {}).end = v;

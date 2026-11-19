@@ -5,7 +5,7 @@ import { hardGame } from './unlock-helpers';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
 import { advanceRun } from '../src/engine/quest';
 import { foresee } from '../src/engine/quest/foresee';
-import { callName, endTalk, stockAfter } from '../src/engine/quest/dialogue';
+import { callName, endTalk, stockAfter, stockIntro } from '../src/engine/quest/dialogue';
 import { applyAiText } from '../src/engine/text';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
@@ -92,6 +92,39 @@ describe('D-1072 the Reward comment talks about one thing the run did, dealt per
       expect(new Set(lines).size).toBe(lines.length); // a squad never says the same line twice
     }
     expect(topics.size).toBeGreaterThanOrEqual(6); // the comments range over the run, not one subject
+  });
+});
+
+describe('D-1075 the intro and the boss on the way home', () => {
+  it('the first node opens with the squad\'s words on the quest (stock: two mercs; the plan-time call\'s once it lands); later nodes have none', () => {
+    const s = depart(3, 0, 3), run = s.quest.run!, ev: GameEvent[] = [];
+    const stock = stockIntro(s, run);
+    expect(stock).toHaveLength(2);
+    expect(new Set(stock.map(l => l.speaker)).size).toBe(2);
+    advanceRun(s, ev);
+    const intro = ev.filter(e => e.t === 'speech' && e.moment === 'intro');
+    expect(intro.map(e => e.t === 'speech' && e.line)).toEqual(stock.map(l => l.text));
+    const ev2: GameEvent[] = [];
+    if (!run.result) advanceRun(s, ev2);
+    expect(ev2.some(e => e.t === 'speech' && e.moment === 'intro')).toBe(false);
+    const t = depart(3, 0, 3), before = aiRequests(t).find(r => r.kind === 'run' && !r.after) as RunReq, ids = before.party.map(m => m.id);
+    expect(JSON.stringify(promptFor(before).schema)).toContain('"intro"');
+    applyAiText(t, { t: 'aiText', id: before.id, out: { intro: [{ speaker: ids[0], text: 'Bandits again? Easy money.' }] } }, []);
+    const ev3: GameEvent[] = [];
+    advanceRun(t, ev3);
+    expect(ev3.find(e => e.t === 'speech' && e.moment === 'intro')).toMatchObject({ unit: ids[0], line: 'Bandits again? Easy money.' });
+  });
+  it('a boss felled easily or after a hard fight, or a boss that won, is a topic on the way home', () => {
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 20; seed++) for (const [qi, up] of [[0, 0], [1, 4], [2, 8]] as const) {
+      const s = depart(seed, qi, 3, up), run = s.quest.run!, f = run.foreseen!;
+      const boss = f.nodes.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
+      const all = Object.values(endTalk(s, run)).map(t => t.topic);
+      for (const t of all) seen.add(t);
+      if (!boss || boss.outcome === 'win') expect(all).not.toContain('bossLost');
+      if (!boss?.killer) expect(all.some(t => t === 'bossEasy' || t === 'bossHard')).toBe(false);
+    }
+    expect([...seen].filter(t => t.startsWith('boss')).length).toBeGreaterThanOrEqual(2);
   });
 });
 
