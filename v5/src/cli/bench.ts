@@ -153,7 +153,7 @@ function basketOf(s: GameState, m: Merc): [number, number] {
       if (served && g) pts += itemPoints(need, t, i.tier);
       if (g) goods.push([t, g, i.tier]);
     }
-    for (const [t, g, own] of goods) wp += (served ? itemDrawShare(need, g, t, own) : rationDraw(g)) * goodValue(g); // each item its spending level's WP; a ration its own
+    for (const [t, g, own] of goods) wp += (served ? itemDrawShare(need, g, t, own) : rationDraw(g, need)) * goodValue(g); // each item its spending level's WP; a ration its own
   }
   return [wp, pts];
 }

@@ -126,7 +126,8 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     consumeNeeds(s, []);
     for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
       const g = RATION_GOOD[need]!;
-      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((s.roster.mercs.length + thrall[g]!) * rationDraw(g), 6);
+      const dread = ({ water: 'ThrallFood', vegetables: 'ThrallFood', wood: 'Discipline', herbs: 'Wellbeing', linen: 'Wellbeing' } as Record<string, string>)[g]!;
+      expect(before[g]! - s.stock[g]!, g).toBeCloseTo(s.roster.mercs.length * rationDraw(g) + thrall[g]! * rationDraw(g, dread), 6); // a thrall's ration its tier-1 dread item (E-0378)
     }
     expect(m.needs).toEqual({});
   });

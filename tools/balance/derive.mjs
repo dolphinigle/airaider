@@ -207,7 +207,6 @@ function deriveOnce(C) {
   mo.unmet = Object.fromEntries(Object.entries(T.UNMET_ITEMS).map(([k, v]) => [k, r2(v * T.POINTS_PER_WP * X1)]));
   // an old Morale point (traits, a Blessed relic) = half a tier-1 item's Morale: D-0546's unmet Food, two old points, was a tier-1 item
   mo.oldPoint = r2((T.POINTS_PER_WP * X1) / 2);
-  mo.roomRelicPerPoint = r2((T.ROOM_RELIC_SHARE * mo.forLevel[16]) / T.RELIC_ANCHORS[16].star); // ROOM_RELIC_SHARE of Lv 16's Morale for its anchor relic (the first room relic in the anchors)
   // The thrall peg (D-1060, the designer's, verbatim there): one master to four thralls at equal levels, a thrall works as a merc (the same
   // work formula and Effectiveness), its master's WP is its special need, and its upkeep is THRALL_UPKEEP_SHARE (¾) of a merc's at the same
   // row: T = ¾ (U + w), U = a merc's Morale goods, w = its wage (a thrall draws none, roster wage(), so all of T is dread goods).
@@ -237,13 +236,19 @@ function deriveOnce(C) {
   // the row's toggle net, turned into Control. So a master at the row handles k thralls of its level with the toggles off and
   // k (1 + E + tog) / (1 + E) with them on, paying base x tog in goods (the toggle's ordinary net gain).
   th.defiance = rows.map(r => r2(r.p));
-  th.masterControl = rows.map(r => th.k * r.base * (1 + r.eff + lerp(T.TOGGLES, r.L))); // Control a master gives, its toggles on
-  th.perMaster = rows.map((r, i) => th.masterControl[i] / r.p);                         // thralls of its level a master handles
-  th.togGoods = rows.map(r => r.base * lerp(T.TOGGLES, r.L));
-  // the group (a master + perMaster thralls) a point of manpower, over a merc's net (W - its upkeep); 4/3 with the toggles off (D-1061)
-  th.groupRatio = rows.map((r, i) => { const G = th.U[i] + th.wage[i], k2 = th.perMaster[i], merc = r.p - G;
-    return ((k2 * r.p - G - th.togGoods[i] - k2 * th.T[i]) / (1 + k2 * th.h)) / merc; });
-  th.groupRatio.forEach((x, i) => { if (rows[i].p - th.U[i] - th.wage[i] > 0 && x < th.netRatio - 1e-9) bad('thralls', `Lv ${i + 1}: a master and its thralls net ${r3(x)} of the mercs a point of manpower, under the peg's ${r3(th.netRatio)}`, 'THRALLS_PER_MASTER or the toggles'); });
+  // The row's Effectiveness E already holds the toggles' net (keyRow: a producer nets E after its toggles' goods), so the Chamber with its
+  // toggles off runs at E - tog and with them on at E - tog + TOGGLE_SHOWN x tog, its goods base x tog (E-0378 audit: "4 with the toggles
+  // off" was a state the engine never reaches). The peg (k thralls a master, the group netting k / (1 + k h) of the mercs) is met with the
+  // Chamber at the row's sources, its toggles on; off, the master handles fewer and the group nets under the mercs past T2.
+  th.tog = rows.map(r => lerp(T.TOGGLES, r.L));
+  th.togGoods = rows.map((r, i) => r.base * th.tog[i]);
+  th.masterControl = rows.map((r, i) => th.k * r.base * (1 + r.eff - th.tog[i] + T.TOGGLE_SHOWN * th.tog[i])); // Control a master gives, its toggles on
+  th.perMaster = rows.map((r, i) => th.masterControl[i] / r.p);                                                // thralls of its level a master handles
+  th.perMasterOff = rows.map((r, i) => (th.k * r.base * (1 + r.eff - th.tog[i])) / r.p);
+  const groupAt = (i, k2, goods) => { const r = rows[i], G = th.U[i] + th.wage[i], merc = r.p - G; return ((k2 * r.p - G - goods - k2 * th.T[i]) / (1 + k2 * th.h)) / merc; };
+  th.groupRatio = rows.map((r, i) => groupAt(i, th.perMaster[i], th.togGoods[i]));
+  th.groupRatioOff = rows.map((r, i) => groupAt(i, th.perMasterOff[i], 0));
+  th.groupRatio.forEach((x, i) => { if (rows[i].p - th.U[i] - th.wage[i] > 0 && x < th.netRatio - 1e-9) bad('thralls', `Lv ${i + 1}: a master and its thralls net ${r3(x)} of the mercs a point of manpower with the Chamber's toggles on, under the peg's ${r3(th.netRatio)}`, 'THRALLS_PER_MASTER or the toggles'); });
   // the dread items (D-1064 point 2: "each item's slice is derived"). A dread item draws ONE size at its building's spending level, as a merc
   // item does (D-1048; the engine reads morale.dreadLevelWp[t - 1] whole). The designer's counts (2 / 4 / 4 / 4 items a need, "we can just
   // make them consume DOUBLE of it") are fewer than a merc item's draw needs, so the size is what fills the peg: every dread option to the
@@ -585,6 +590,9 @@ function deriveOnce(C) {
   // need buildings land a level apart (herbs at Lv 3, linen at Lv 5).
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   mo.forLevel = convexMinorant(mo.getsAt);
+  // ROOM_RELIC_SHARE of Lv 16's Morale for its anchor relic (the first room relic in the anchors), read from the table as WRITTEN (E-0378 audit:
+  // it read the pre-hull table, 112 at Lv 16 against the 107 written, so the room and cell relics did not mirror)
+  mo.roomRelicPerPoint = r2((T.ROOM_RELIC_SHARE * mo.forLevel[16]) / T.RELIC_ANCHORS[16].star);
   mo.forLevel.forEach((x, L) => { if (L >= 2 && x > mo.getsAt[L] + 1e-9) bad('morale', `Lv ${L} asks ${x} Morale, over the ${r1(mo.getsAt[L])} a merc gets on the row below`, 'the hull'); });
   mo.forLevel.forEach((x, L) => { if (L > 2 && L < mo.forLevel.length - 1 && mo.forLevel[L + 1] - x < x - mo.forLevel[L - 1]) bad('morale', `Lv ${L}: the step to Lv ${L + 1} shrinks`, 'the hull'); });
   mo.forLevel.forEach((x, L) => { if (L > 2 && x <= mo.forLevel[L - 1]) bad('morale', `Lv ${L} asks ${x} Morale, not more than Lv ${L - 1}'s ${mo.forLevel[L - 1]}`, 'WALK_ORDER or the staff rows'); });

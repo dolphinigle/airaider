@@ -427,7 +427,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
-  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
+  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good, b.need) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
   return out;
 }
 

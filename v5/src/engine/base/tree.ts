@@ -66,7 +66,7 @@ export function itemDrawShare(need: string, good: string, level: number, own = l
 /** A need item's (dread item's) points a unit at a spending level: P.morale.pointsPerWp a WP it draws. */
 export const itemPoints = (need: string, level: number, own = level): number => Math.round(P.morale.pointsPerWp * itemWp(need, level, own) * 100) / 100;
 /** D-0451, D-1045: the units of its good a ration draws a unit-week (a basic need with no building serving): the tier-1 item it stands in for, no Morale. */
-export const rationDraw = (good: string): number => P.morale.levelWp[0]! / goodValue(good);
+export const rationDraw = (good: string, need?: string): number => itemWp(need ?? '', 1) / goodValue(good); // a thrall's ration its tier-1 dread item (E-0378 audit)
 
 // ------------------------------------------------------------ need and dread items (base.md "Morale: the six needs", "Terror")
 
@@ -225,8 +225,11 @@ export function buildCost(name: string): Cost {
 export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;
   const held = (tier: number): number => pr.purchase[tier - 1] ?? 0; // one Prestige price a tier (balance-numbers.md "Time")
+  // E-0378 (the audit): a node is bought no earlier than its building stands, so it costs (and holds) its own tier's price or its building's
+  // build tier's, the later; the slot and room copies already did (a T2 building's Fittings cost the T1 price)
+  const nt = Math.max(n.tier, buildTier(building));
   switch (n.kind) {
-    case 'tier': return priced(c.tierStep![n.tier - 1]!, n.tier, 1, held(n.tier));
+    case 'tier': return priced(c.tierStep![nt - 1]!, nt, 1, held(nt));
     case 'slot': case 'room': {
       const t = Math.max(copyTier(n, copies), buildTier(building));
       // One price a tier (balance-numbers.md "prices"): a copy costs the price of the tier it opens at, nothing on top
@@ -242,7 +245,7 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       // E-0368 (D-0929, D-0931): the servings nodes cost goods and gold, no Prestige (their price is the balancer's): held Prestige on 24 such
       // nodes dimmed a seed's other upgrades into a Prestige stall (the confirm's seed 1: 21 rungs at week 120, Prestige the wall 71% of weeks)
       // D-0978: the Arsenal's item unlocks cost gold and goods only, never Prestige ("no prestige cost, just gold and goods")
-      const cost = priced(c.other![n.tier - 1]!, n.tier, 1, /^special:portions\d$/.test(n.id) || building === P.items.building ? 0 : held(n.tier));
+      const cost = priced(c.other![nt - 1]!, nt, 1, /^special:portions\d$/.test(n.id) || building === P.items.building ? 0 : held(nt));
       // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;

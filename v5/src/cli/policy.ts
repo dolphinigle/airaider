@@ -315,7 +315,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
         for (const x of picks) {
           if (!isConsumed(x.g)) continue; // a durable is not eaten
           const cur = out.get(x.g) ?? { need, draw: 0 };
-          cur.draw += served ? itemDrawShare(need, x.g, goodLevel(s, need, x.g, x.tier), x.tier) : rationDraw(x.g); // D-0791, D-0927: each item its own X; D-0931 at its level
+          cur.draw += served ? itemDrawShare(need, x.g, goodLevel(s, need, x.g, x.tier), x.tier) : rationDraw(x.g, need); // D-0791, D-0927: each item its own X; D-0931 at its level
           out.set(x.g, cur);
         }
       }
@@ -326,7 +326,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
       const items = needItems(need).filter(i => i.tier === 1 && i.goods.length);
       for (const i of items) {
         const g = i.goods[0]!, cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += s.roster.thralls.length * (needServing(s, need) ? itemDrawShare(need, g, 1) : rationDraw(g));
+        cur.draw += s.roster.thralls.length * (needServing(s, need) ? itemDrawShare(need, g, 1) : rationDraw(g, need));
         out.set(g, cur);
       }
     }

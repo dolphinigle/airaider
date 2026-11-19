@@ -544,7 +544,7 @@ describe('Morale and Terror (B21–B26)', () => {
     week(s);
     expect(Object.keys(c.needs)).toEqual(['Wellbeing']); // D-0903: Food's and Discipline's tier-1 goods are drawn as a ration with no Thrall Mess or Discipline Yard, no Terror
     expect(c.needs.Wellbeing).toBeCloseTo(itemPoints('Wellbeing', 1)); // herbs out: one of the two items scores; no service (D-1063)
-    expect(100 - s.stock.water!).toBeCloseTo((1 + s.roster.mercs.length) * rationDraw('water')); // the thralls' Food water as a ration and the mercs' Drink ration (D-0451)
+    expect(100 - s.stock.water!).toBeCloseTo(rationDraw('water', 'ThrallFood') + s.roster.mercs.length * rationDraw('water')); // the thrall's Food water as a ration (its tier-1 dread item, E-0378) and the mercs' Drink ration (D-0451)
     expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods)).toEqual([['wood'], ['flax']]); // D-1064
   });
   it.skip('Morale level gate: the level a score supports follows P.morale.forLevel', () => {
