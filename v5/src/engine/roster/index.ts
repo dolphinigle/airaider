@@ -39,7 +39,6 @@ import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
-import { medicineOut } from '../stock';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
@@ -1042,7 +1041,7 @@ export const relicSummary = (x: Relic): string =>
 export function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   m.xp -= xpToNext(m);
   m.level++;
-  m.hp = restHp(m); // between quests HP is max (D-0305), less a carried wound (D-0451)
+  m.hp = maxHp(m); // between quests HP is max (D-0305)
   tally(s, 'levelUp');
   ev.push({ t: 'levelUp', unit: m.id, level: m.level, text: `${m.name} reaches level ${m.level}.` });
   for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
@@ -1290,30 +1289,13 @@ export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismisse
 
 // ------------------------------------------------------------ week hooks (called by engine/week in loop.md's order)
 
-/** A unit's HP between quests: its max less the wound it carries (D-0305, D-0451), never below 1. */
-export const restHp = (m: Merc): number => Math.max(1, maxHp(m) - (m.wound ?? 0));
-
 /**
- * Step 2: the squad comes home (D-0305): every merc's HP is full, injuries stay. D-0451, the Medicine shortage: if every
- * Medicine good is out of stock now (stock.ts medicineOut), nobody heals this week: the squad (`away`) keeps the HP its run
- * ended with as a `wound`, a merc already wounded keeps its wound, and the report says so. Returns the report lines.
+ * Step 2: the squad comes home (D-0305): every merc's HP is full, injuries stay. D-1047: no Medicine draw on coming home (the herbs-heal
+ * mechanic, D-0451's wound, is removed). Returns the report lines (none).
  */
-export function homeComing(s: GameState, away: string[], ev: GameEvent[]): string[] {
-  if (!medicineOut(s)) {
-    for (const m of allUnits(s)) { delete m.wound; m.hp = maxHp(m); }
-    return [];
-  }
-  const run = s.quest.run;
-  for (const m of allUnits(s)) {
-    const end = run && away.includes(m.id) ? run.hp[m.id] : undefined;
-    if (end != null) { const w = maxHp(m) - end; if (w > 0) m.wound = w; else delete m.wound; }
-    m.hp = restHp(m);
-  }
-  const hurt = s.roster.mercs.filter(m => m.wound);
-  if (!hurt.length) return [];
-  const text = `No medicine: the wounded stay wounded (${hurt.map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`).join(', ')}): every Medicine good is out of stock.`;
-  ev.push({ t: 'info', text });
-  return [text];
+export function homeComing(s: GameState, _away: string[], _ev: GameEvent[]): string[] {
+  for (const m of allUnits(s)) m.hp = maxHp(m);
+  return [];
 }
 
 /** Step 6: wages paid, even into debt (D-0291, D-0298); thralls draw none. */
@@ -1427,4 +1409,4 @@ export function metWeekEnd(s: GameState, ev: GameEvent[]): string[] {
 }
 
 /** Start of a new week (step 8): XP and injuries carry; HP is full at the working level, which follows this week's Morale (D-0390), less a carried wound (D-0451). */
-export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = restHp(m); }
+export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = maxHp(m); }

@@ -1,7 +1,7 @@
 // GUI check, the basic rations and the resource panel (D-0449 to D-0452, E-0123): a new game's panel (the five rations and the stock
 // groups, collapsed, pressed for each row's details in the same width, pressed again), one week played from the board, then the saves
 // `npx tsx test/gui/rations-save.ts <dir>` writes: the opening at week 3, a thirst warning (the Drink row OUT, End week, the Week plan),
-// a no-medicine week (End week, the squad picker's and the Roster's unhealed marks, the Needs screen's Medicine tab with its locked
+// (a no-medicine week removed, D-1047) the Needs screen's Medicine tab with its locked
 // goods), then phone width.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/rations.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -114,21 +114,7 @@ const locked = page.locator('[data-testid="need-drawer"] [data-testid="locked-go
 check((await locked.count()) >= 1 && /last Drink good/.test(await tips(locked)), 'the last good of a basic need is greyed with its reason (D-0450)');
 await shot('needs-locked');
 
-// 6. a no-medicine week
-await load('rations-medicine.json', '[data-testid="poster"]');
-check((await page.locator('[data-testid="ration-Medicine"].low').count()) === 1, 'the Medicine row is OUT');
-await click('[data-testid="poster"] >> nth=0'); await page.waitForSelector('[data-testid="squad-bar"]'); // the squad panel opens on a picked poster
-check((await page.locator('[data-testid="unhealed"]').count()) >= 2, 'the tray cards and the squad mark the wounded unhealed');
-await shot('medicine-board');
-await click('[data-testid="skip"]');
-await page.waitForSelector('.tile');
-const med = page.locator('[data-testid="medicine"]');
-check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await tips(med)), "End week's bar says the wounded stay wounded");
-await click('[data-door="roster"]');
-await page.waitForSelector('[data-testid="roster-cards"]');
-check((await page.locator('[data-testid="roster-cards"] [data-testid="unhealed"]').count()) >= 1, 'the Roster marks the wounded unhealed');
-await shot('medicine-roster');
-await toBase();
+// 6. (removed, D-1047: no herbs-heal mechanic, so no no-medicine week)
 
 // 7. phone width: the panel above the screen, its rows as chips
 await page.setViewportSize({ width: 390, height: 844 });

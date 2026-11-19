@@ -1,6 +1,6 @@
 ---
 id: D-1046
-title: "Lv 2 after two quests; start with no linen; Survival replaces Mining as a common skill; gems' base value 4; the relic anchors (1★ at Lv 11, two 3★ at Lv 16, two at Lv 21)"
+title: "Lv 2 in week 2; start with no linen and no herbs; manpower 3-8 in T1 and 8-18 in T2; tier upgrades as T1's gold sink; Survival replaces Mining as a common skill; gems' base value 4; the relic anchors (1★ at Lv 11, two 3★ at Lv 16, two at Lv 21)"
 status: accepted
 date: 2026-11-19
 decided-by: designer
@@ -21,11 +21,17 @@ The designer, verbatim:
 - "(3) XP gain balance: level 2 should be achieved after two quests not three. probably the root of why you keep getting winter problems?"
 - "(1) start with 0 linen and make it \"normal\" for when starting out to be missing out of linen needs."
 - "(2) change survival into a \"global\" skill like athletics that everyone always have, to smooth out ealry game (early game is about having work yard, farm, and hunter lodge to produce basic needs)." Asked whether Survival replaces Mining or is a fourth: replace Mining. Then: "\"agent checks the mine can be..\" ???? why is this needed? isnt inn there with the leans for this?"
+- "to smooth out early game, i think i also want to make herbs by default have zero stock."
+- "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8" and "then from 6 -> 11 you can do 8 -> 10 -> 12 -> 14 -> 16 -> 18 (which is fine since each level is 'longer\" here)"
+- "lv 2 from week 4 is too slow? lv 2 should be from week 2?"
+- "i think the issue is you probably price all t1 research at the same gold cost. So a key \"barrier\" to reaching level 6 is buying the Tier upgrade (eg upgrading farm from T1 to T2 to increase the effectivenes) -- these should be the \"gold isnks\" for these."
 - "the values seems fine... maybe id change gems base value to 4 (so that when mining it just produces less per tile)."
 - "effectiveness has this 0.000052 number thing worries me? that seems too crazy? wdym 3* is 2* but 5* is 43%??? thats insane? and no 1*??? in level 11 relic share 5* its like 1 star relic. 20% is like TWO three star relics, one in the building, one in the merc, each contributing 10%. same with 45%."
 
-1. **Lv 1 → 2 takes two quests' XP** (`LV1_QUESTS` 2: 60 XP, two easy quests).
-2. **The opening stock has no linen;** Clothing is unmet until the company makes linen (the walkthrough counts its penalty in the early thresholds, D-1045).
+1. **Lv 1 lasts two weeks** for the whole company (`LV1_QUESTS` 2): XP to Lv 2 = two weeks of a home worker's XP (30). A quester (30 XP an easy quest) gets there after one quest; two quests would need the quest XP at Lv 1 halved (Claude's `QUEST_XP`, flagged).
+2. **The opening stock has no linen and no herbs** (`OPENING_OUT`): Clothing is unmet and Medicine undrawn until the company makes them (the walkthrough counts them in the early thresholds, D-1045).
+2a. **Manpower 3 / 4 / 5 / 6 / 7 / 8 at Lv 1-6, 8 / 10 / 12 / 14 / 16 / 18 at Lv 6-11** (`MANPOWER`).
+2b. **The tier upgrades are T1's gold sink:** the T1 → T2 tier step costs the gold a T1 company holds at the peak over the walkthrough's producers' upgrades (410 gold), not the flat T1 price.
 3. **The common skills are Nature, Athletics and Survival;** Mining is a specific skill (the Inn's leans hire for it). The Work Yard, the Farm and the Hunter's Lodge take any merc.
 4. **Gems' base value is 4 WP** (`RAW_VALUE`).
 5. **The relic anchors** (`RELIC_ANCHORS`): the relics' share at Lv 11 (5%) is one 1★ relic; at Lv 16 (20%) two 3★ relics, one in the building and one in the merc's room, 10% each; at Lv 21 (45%) two relics, 22.5% each (Claude's reading: 5★). A building relic's Effectiveness by star is the smooth curve through them, every star giving something: 5 / 7 / 10 / 15 / 23% (1-5★), replacing 0.000052 × score^5.6. A room relic gives its merc +0.5 working level a star, about 10% at Lv 16 for a 3★.

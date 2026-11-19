@@ -241,7 +241,6 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
       {m && <ItemPicker s={s} q={q} id={m.id} cs={cs} send={send} />}
       {m && <span className="qb-fit">
         <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />
-        {m.wound ? <span className="qb-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
         {matchups(fightMerc(s, m, m.hp), q).map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
         {skills.map(k => {
           const lv = effLevel(m, k);

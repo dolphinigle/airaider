@@ -595,7 +595,7 @@ function fitFighters(s: GameState, risky: boolean): Merc[] {
   return s.roster.mercs.filter(m => m.injuries.length <= cap && m.battle.length && !isLocked(s, m.id)).sort((a, b) => Number(woundedOut(a)) - Number(woundedOut(b)) || power(s, b) - power(s, a));
 }
 /** D-0451: a merc whose carried wound leaves it under HABITS.minHpToGo of its max HP (it stays home but on a risky pick). */
-const woundedOut = (m: Merc): boolean => !!m.wound && m.hp < HABITS.minHpToGo * maxHp(m);
+const woundedOut = (m: Merc): boolean => m.hp < HABITS.minHpToGo * maxHp(m);
 
 /** The strongest squad of `size` by Power (lightly injured ones last), the fullest HP in front: the fallback squad. */
 export function pickSquad(s: GameState, size: number, risky = false): string[] {
@@ -2301,7 +2301,9 @@ export function candidates(s: GameState): Candidate[] {
   const pinch = foodPinch(s), base = foodBaseDue(s);
   for (const c of raw) {
     // D-0440: D-0449: Food counts from week 1: the Mess Hall and its first item's maker come first (saved for in buyAct)
-    if (base.has(c.building) && (c.kind === 'research' || c.kind === 'build')) { c.score += HABITS.foodBasePush + (c.building === 'Mess Hall' ? 0 : HABITS.foodMakerFirst); c.serves = true; }
+    // D-1045 (the paper walkthrough: the Library and the Mess Hall first): with the opening's food in stock (2 weeks or more of the draw)
+    // the Mess Hall comes before the Farm, its item the Morale that reaches Lv 2; with the food short, the maker first
+    if (base.has(c.building) && (c.kind === 'research' || c.kind === 'build')) { const makerFirst = rationWeeks(s, 'Food') < 2; c.score += HABITS.foodBasePush + ((c.building === 'Mess Hall') !== makerFirst ? HABITS.foodMakerFirst : 0); c.serves = true; }
     // D-0449 to D-0452: the first maker of another ration good (water at the Work Yard, herbs, linen and its flax): the stock is a clock
     const ration = rationOf(s, c);
     if (ration) { c.score += HABITS.rationPush[ration] ?? 0; c.serves = true; c.ration = ration; }

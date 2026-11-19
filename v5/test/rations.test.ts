@@ -34,7 +34,7 @@ describe('D-0452: the starting stock', () => {
     for (const need of BASIC_NEEDS) {
       expect(needItems(need).find(i => i.tier === 1)!.goods).toEqual([RATION_GOOD[need]]);
       expect(s.stock[RATION_GOOD[need]!]).toBe(P.start.stock[RATION_GOOD[need]!]);
-      if (need !== 'Clothing') expect(s.stock[RATION_GOOD[need]!]).toBeGreaterThan(0); // D-1046: no linen at the start
+      if (need !== 'Clothing' && need !== 'Medicine') expect(s.stock[RATION_GOOD[need]!]).toBeGreaterThan(0); // D-1046: no linen, no herbs at the start
     }
   });
   it.skip('a clock: with no producer the starters\' rations run Food and Water out first, in a few weeks', () => {
@@ -211,9 +211,8 @@ describe('D-0450: the floor', () => {
     const s = newGame({ seed: 5 });
     expect(needNotes(s, 'Food')).toEqual([expect.stringMatching(/^RATION ONLY: each merc draws .* vegetables a week .*no Morale until the Mess Hall is built/), `${P.food.leaveAt} short weeks in a row and a merc leaves`]);
     expect(needNotes(s, 'Entertainment')[0]).toMatch(/no ration/);
-    expect(needNotes(s, 'Medicine').some(x => /NO MEDICINE/.test(x))).toBe(false);
     for (const g of MEDICINE_GOODS) s.stock[g] = 0;
-    expect(needNotes(s, 'Medicine')).toContain('NO MEDICINE: the wounded stay wounded');
+    expect(needNotes(s, 'Medicine').some(x => /NO MEDICINE/.test(x))).toBe(false); // D-1047: no herbs-heal mechanic, no note
     staffedMessHall(s);
     expect(needNotes(s, 'Food')).toEqual([`${P.food.leaveAt} short weeks in a row and a merc leaves`]);
   });
@@ -265,67 +264,7 @@ describe('D-0449: the Drink ladder, from week 1, no forage grace', () => {
   });
 });
 
-describe('D-0451: the Medicine shortage', () => {
-  /** A game with a squad on the run, its result set, the first goer at `hp`. */
-  function afterRun(medicine: boolean, hp = 7): { s: GameState; id: string } {
-    let s = newGame({ seed: 8 });
-    staffedMessHall(s);
-    s.events.active = [];
-    s = by(s, 'q1'); s = by(s, 'fill'); s = by(s, 'ok'); s = by(s, 'end');
-    expect(s.phase).toBe('run');
-    const run = s.quest.run!, id = run.squad[0]!;
-    run.hp[id] = hp; run.result = 'retreat';
-    for (const g of MEDICINE_GOODS) s.stock[g] = 0;
-    if (medicine) s.stock.herbs = 1;
-    return { s, id };
-  }
-  it('any Medicine good in stock: the squad heals fully when it comes home (D-0305)', () => {
-    const { s, id } = afterRun(true), ev: GameEvent[] = [];
-    resolveWeek(s, s.quest.run!.squad, ev);
-    const m = s.roster.mercs.find(x => x.id === id)!;
-    expect(m.hp).toBe(maxHp(m));
-    expect(m.wound).toBeUndefined();
-    expect(s.report!.lines.some(l => /No medicine/.test(l))).toBe(false);
-  });
-  it('every Medicine good out: the wounded keep their HP into next week; the report, the Week plan, start HP and the odds read it', () => {
-    const { s, id } = afterRun(false), ev: GameEvent[] = [];
-    expect(medicineOut(s)).toBe(true);
-    resolveWeek(s, s.quest.run!.squad, ev);
-    let m = s.roster.mercs.find(x => x.id === id)!;
-    expect(m.wound).toBe(maxHp(m) - 7);
-    expect(m.hp).toBe(7);
-    expect(s.report!.lines.some(l => /No medicine: the wounded stay wounded/.test(l))).toBe(true);
-    startNextWeek(s, []);
-    m = s.roster.mercs.find(x => x.id === id)!;
-    expect(m.hp).toBe(Math.max(1, maxHp(m) - m.wound!)); // carried over the week's turn
-    expect(startHp(s, m)).toBe(m.hp); // the fight start HP and the shown odds (estimateQuest) start from it
-    const whole = JSON.parse(JSON.stringify(s)) as GameState;
-    for (const x of whole.roster.mercs) { delete x.wound; x.hp = maxHp(x); }
-    const q = s.quest.board[0]!, squad = [id];
-    expect(estimateQuest(s, q, squad).win).toBeLessThanOrEqual(estimateQuest(whole, q, squad).win);
-    const plan = weekPlan({ ...s, phase: 'plan', screen: { name: 'base' } });
-    expect(plan.warnings.some(w => /^No medicine: the wounded stay wounded/.test(w.text))).toBe(true);
-    expect(plan.rows.find(r => r.unit === id)!.note).toMatch(/wounded: HP \d+\/\d+ \(no medicine\)/);
-    const end = choices({ ...s, phase: 'plan', screen: { name: 'base' } }).find(c => c.id === 'end')!;
-    expect(end.label).toMatch(/No medicine: the wounded stay wounded/);
-    // a week with Medicine in stock heals everyone fully, the wound gone
-    s.stock.herbs = 1;
-    homeComing(s, [], []);
-    m = s.roster.mercs.find(x => x.id === id)!;
-    expect(m.wound).toBeUndefined();
-    expect(m.hp).toBe(maxHp(m));
-    newWeekRoster(s);
-    expect(m.hp).toBe(maxHp(m));
-  });
-  it('a merc who stayed home is not wounded by the shortage; no wounded, no report line', () => {
-    const s = newGame({ seed: 8 });
-    for (const g of MEDICINE_GOODS) s.stock[g] = 0;
-    expect(homeComing(s, [], [])).toEqual([]);
-    expect(s.roster.mercs.every(m => m.hp === maxHp(m) && m.wound == null)).toBe(true);
-    expect(weekPlan(s).warnings.some(w => /No medicine/.test(w.text))).toBe(true); // the plan still warns: the squad will not heal
-  });
-});
-
+// D-1047: the herbs-heal mechanic (D-0451's wound) is removed with its tests.
 describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens, the text header)', () => {
   it('every good in stock with this week\'s forecast, the weeks it lasts, low when it runs out within P.food.lowWeeks; the groups sum their goods', () => {
     const s = newGame({ seed: 1 });
@@ -361,20 +300,15 @@ describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens,
     const short = goodsView(s, { ...e, goods: [...e.goods, { good: 'fruit', before: 3, made: 0, used: 2, net: -2, after: 1 }] })[0]!;
     expect(short).toMatchObject({ name: 'Food', total: 3, change: -2, weeks: 1, low: true });
   });
-  it('the Medicine row shows the drawn goods (the herbs clock); OUT and the healing note follow medicineOut', () => {
+  it('the Medicine row shows the drawn goods (the herbs clock); OUT when they are (D-1047: no healing note)', () => {
     const s = newGame({ seed: 1 });
     for (const g of MEDICINE_GOODS) delete s.stock[g];
     s.stock.herbs = 3; s.stock.planks = 20; // planks are a Medicine good (Splints) but never the herbs ration
     let row = rationView(s, null).find(r => r.need === 'Medicine')!;
     expect(row).toMatchObject({ goods: ['herbs'], stock: 3, out: false, note: null });
-    delete s.stock.herbs; // herbs out, planks in stock: the herbs show 0 and low, the wounded still heal (D-0451)
-    expect(medicineOut(s)).toBe(false);
+    delete s.stock.herbs; // herbs out: the row is out (D-1047: no herbs-heal mechanic)
     row = rationView(s, null).find(r => r.need === 'Medicine')!;
-    expect(row).toMatchObject({ goods: ['herbs'], stock: 0, low: true, out: false });
-    expect(row.note).toContain('planks');
-    delete s.stock.planks;
-    expect(medicineOut(s)).toBe(true);
-    expect(rationView(s, null).find(r => r.need === 'Medicine')).toMatchObject({ stock: 0, low: true, out: true, note: null });
+    expect(row).toMatchObject({ goods: ['herbs'], stock: 0, low: true, out: true, note: null });
   });
 });
 

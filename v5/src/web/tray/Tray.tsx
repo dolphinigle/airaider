@@ -31,7 +31,7 @@ export function fitScore(s: GameState, m: Merc, q: Quest): number {
 }
 
 const first = (m: Merc): string => m.name.split(' ')[0] ?? m.name;
-const hurt = (m: Merc): boolean => m.injuries.length > 0 || !!m.wound || m.hp < maxHp(m);
+const hurt = (m: Merc): boolean => m.injuries.length > 0 || m.hp < maxHp(m);
 
 type EndPreview = {
   short?: { good: string; have: number; need: number }[]; unserved?: { need: string; building: string }[];
@@ -50,7 +50,6 @@ export function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; se
         tip={leaving.map(h => `${h.name} WILL LEAVE if ${h.need} is short this week (${h.streak} short weeks in a row)`)} /></span>}
       {(['Food', 'Drink'] as const).map(n => hungry(n).length ? <Chip key={n} size="sm" icon={n === 'Food' ? '🍽' : '🥤'} n={hungry(n).length} tone="warn"
         tip={[`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hungry(n).map(h => h.name).join(', ')}`]} /> : null)}
-      {pv?.medicine && <span data-testid="medicine"><Chip size="sm" icon={NEED_GLYPH.Medicine} n="✖" short tip={[pv.medicine]} /></span>}
       {pv?.forecast && <Chip size="sm" icon="❄️" tip={[pv.forecast]} />}
       {pv?.unserved?.map(u => <Chip key={u.need} size="sm" icon={NEED_GLYPH[u.need] ?? '❗'} n="✖" short tip={[`Not served: ${u.need}`, `${u.building}: nobody home`]} />)}
       {pv?.short?.length ? <Chip size="sm" icon="🧺" n={pv.short.length} short tip={['Short for the needs', ...pv.short.map(x => `${goodGlyph(x.good)} ${x.good} ${num(x.have)} of ${num(x.need)}`), 'unless this week\'s work makes it']} /> : null}
@@ -102,7 +101,6 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   const state = [
     f.leaving ? `WILL LEAVE if ${f.leaving.need} is short this week` : null,
     m.injuries.length ? `🩹 ${m.injuries.map(x => x.name).join(', ')}` : null,
-    m.wound ? `✚ unhealed: ${m.wound} HP short` : null,
     f.lv || f.ready ? '⤒ can level up' : f.blocked ? `🔒 level held by Morale (needs ${num(f.blocked.need)})` : null,
   ];
   // The designer: "when you sort by power, it should show the power. when you sort by level, it should show the level. etc": the

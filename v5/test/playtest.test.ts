@@ -242,7 +242,7 @@ describe('E-0039 playtest r5 fixes', () => {
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
     }
     const end = (st: GameState) => choices(st).find(c => c.id === 'end')!;
-    s.stock.vegetables = 100; s.stock.linen = 100; // D-1046: the opening has no linen
+    s.stock.vegetables = 100; s.stock.linen = 100; s.stock.herbs = 100; // D-1046: the opening has no linen, no herbs
     expect(end(s).label).not.toContain('SHORT');
     s.stock.vegetables = 0.5 * s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1); // E-0368 (D-0927): half the mercs' draw
     expect(end(s).label).toMatch(/SHORT for the needs: vegetables [\d.]+ of [\d.]+/);
@@ -326,7 +326,7 @@ describe('E-0042 playtest round 6 fixes', () => {
 
   it('End week counts what recipes draw first; a short good keeps its share (E-0043 r8b: no cascade onto the need\'s other goods)', () => {
     const s = planBase(4);
-    s.gold = 1e4; s.stock.wood = 100; s.stock.linen = 100; // D-1046: the opening has no linen
+    s.gold = 1e4; s.stock.wood = 100; s.stock.linen = 100; s.stock.herbs = 100; // D-1046: the opening has no linen, no herbs
     const m = s.roster.mercs[0]!;
     (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
     run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);

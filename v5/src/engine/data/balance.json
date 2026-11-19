@@ -855,8 +855,8 @@
    ]
   },
   "soap": {
-   "value": 2.153,
-   "size": 0.5,
+   "value": 4.305,
+   "size": 1,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -865,10 +865,10 @@
       "flowers"
      ],
      "inputs": {
-      "oil": 0.5,
-      "flowers": 0.5
+      "oil": 1,
+      "flowers": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
@@ -903,8 +903,8 @@
    ]
   },
   "salve": {
-   "value": 2.153,
-   "size": 0.5,
+   "value": 4.305,
+   "size": 1,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -913,10 +913,10 @@
       "oil"
      ],
      "inputs": {
-      "herbs": 0.5,
-      "oil": 0.5
+      "herbs": 1,
+      "oil": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
@@ -999,7 +999,7 @@
      ],
      "inputs": {
       "bandages": 0.125,
-      "salve": 0.25,
+      "salve": 0.125,
       "spirits": 0.5
      },
      "work": 0.125

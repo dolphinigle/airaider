@@ -168,7 +168,7 @@ function Vitals({ m }: { m: Merc }) {
   return (
     <div className="mc-vitals">
       <span className="mc-hp"><span className="mc-gl" aria-hidden="true">❤</span>
-        <Gauge tone="hp" value={m.hp} max={mx} label={`${num(m.hp)}/${num(mx)}`} tip={['HP', `${num(m.hp)} of ${num(mx)}`, m.wound ? '✚ unhealed: no medicine' : null]} /></span>
+        <Gauge tone="hp" value={m.hp} max={mx} label={`${num(m.hp)}/${num(mx)}`} tip={['HP', `${num(m.hp)} of ${num(mx)}`, null]} /></span>
       {!m.thrall && <Chip icon="🪙" n={wage(m)} tip={['Wage', 'gold a week']} />}
       {hungerStatus(m).map(h => <Badge key={h.need} kind={h.need === 'Food' ? 'hungry' : 'thirsty'} n={h.streak} tip={[h.need === 'Food' ? 'Hungry' : 'Thirsty', h.text]} />)}
     </div>

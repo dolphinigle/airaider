@@ -14,7 +14,7 @@ import { consumeNeeds, decayWeek, figText, rationDraw, isConsumed, syncWorn, les
 import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import type { SkillName } from '../data/content';
-import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
+import { RATION_GOOD, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
@@ -285,7 +285,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
   const ev0 = ev.length, gold0 = s.gold, stock0 = { ...s.stock }, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
-  const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305); no medicine in stock: no HP heals (D-0451)
+  const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305; D-1047: no Medicine draw)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
@@ -446,11 +446,10 @@ function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const lessons = lessonNote(s);
-  const hunger = hungerPreview(s, expected), cal = calendarView(s), medicine = medicineNote(s), unmet = unmetText(expected.unmet), forge = forgeNote(s);
+  const hunger = hungerPreview(s, expected), cal = calendarView(s), unmet = unmetText(expected.unmet), forge = forgeNote(s);
   const notes = [
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
     ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
-    ...(medicine ? [medicine] : []),
     ...(forge ? [forge] : []),
     ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
@@ -459,7 +458,7 @@ function endChoice(s: GameState): Choice {
     ...(short.length || unmet ? [[short.length ? `SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; ')] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, medicine, forecast: cal.forecast, forge } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast, forge } };
 }
 
 export interface HungerLine { unit: string; name: string; need: LeaveNeed; streak: number; leaving: boolean; shortNow: boolean; text: string }
@@ -473,16 +472,6 @@ export function hungerPreview(s: GameState, expected: WeekPreview = previewWeek(
     unit: m.id, name: m.name, need: h.need, streak: h.streak, leaving: h.leaving,
     shortNow: (expected.fed[h.need][m.id] ?? 0) + 1e-9 < P.food.fedShare, text: h.text,
   })));
-}
-
-/**
- * D-0451: the Medicine shortage before End week (End week's label, the Week plan): every Medicine good is out of stock now, so
- * the squad coming home and the wounded do not heal this week. null while any Medicine good is in stock.
- */
-export function medicineNote(s: GameState): string | null {
-  if (!medicineOut(s)) return null;
-  const hurt = s.roster.mercs.filter(m => m.wound).map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`);
-  return `No medicine: the wounded stay wounded (every Medicine good is out of stock: ${MEDICINE_GOODS.slice(0, 3).join(', ')} or another; the squad will not heal on coming home unless the quest brings some${hurt.length ? `; wounded now: ${hurt.join(', ')}` : ''})`;
 }
 
 /**
@@ -500,7 +489,6 @@ export function needNotes(s: GameState, need: string, unmet: string[] = []): str
     out.push(`RATION ONLY: each merc draws ${Math.round(rationDraw(g) * 1000) / 1000} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
   } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
   if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
-  else if (need === 'Medicine' && medicineOut(s)) out.push('NO MEDICINE: the wounded stay wounded');
   if (unmet.length) out.push(`UNMET this week (${need === 'Food' ? 'no Food Morale' : 'none of its goods'}): −${P.morale.unmetPenalty[need] ?? 0} Morale each for ${unmet.length > 3 ? `${unmet.length} mercs` : unmet.join(', ')}`);
   return out;
 }
@@ -519,9 +507,8 @@ export function rationView(s: GameState, expected: WeekPreview | null = previewW
   return BASIC_NEEDS.map(need => {
     const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
-    const weeks = lastsWeeks(stock, change), out = need === 'Medicine' ? medicineOut(s) : stock <= 1e-9;
-    const heals = need === 'Medicine' && !out && stock <= 1e-9 ? MEDICINE_GOODS.filter(g => (s.stock[g] ?? 0) > 1e-9) : [];
-    return { need, goods, stock, change, weeks, low: isLow(stock, weeks), out, note: heals.length ? `${goods.join('/') || 'ration'} out; ${heals.join(', ')} in stock still heal the wounded` : null };
+    const weeks = lastsWeeks(stock, change), out = stock <= 1e-9;
+    return { need, goods, stock, change, weeks, low: isLow(stock, weeks), out, note: null };
   });
 }
 /** Whole weeks a stock lasts at a falling weekly change (null: not falling). */

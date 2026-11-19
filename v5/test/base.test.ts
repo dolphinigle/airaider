@@ -399,7 +399,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const s = rich(), ms = s.roster.mercs.map(m => plain(m, { Cooking: 1 }));
     build(s, 'Mess Hall');
     run(s, { t: 'assign', unit: ms[0]!.id, building: 'Mess Hall', job: 0 });
-    s.stock.vegetables = 100; s.stock.linen = 100; // D-1046: the opening has no linen
+    s.stock.vegetables = 100; s.stock.linen = 100; s.stock.herbs = 100; // D-1046: the opening has no linen, no herbs
     return { s, ms };
   }
   it('B21: mercs start with no needs; a need opens only through research of its core building', () => {

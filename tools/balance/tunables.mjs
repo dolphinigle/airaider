@@ -21,7 +21,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   SOFT_CAP: 20, GRIND: 2,
 
   // ---- manpower and its split (designer: 26 at Lv 16 = 3 / 12 / 5 / 6, 33 at Lv 21 = 3 / 14 / 7 / 9; the rest Claude's)
-  MANPOWER: { 1: 3, 2: 5, 6: 11, 11: 18, 16: 26, 21: 33 },
+  // the designer (D-1046): "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8"
+  MANPOWER: { 1: 3, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 26, 21: 33 },
   SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
   // the engine's squad step (P.quest.squadSize): squad n once the n-th best FIGHTER reaches this level. Added, step 1 playable check
   // (E-0376; was a 2nd fighter at Lv 2, set in E-0039): the row's squad of 2 comes with Lv 2's manpower of 5 (the squad, the Scribe and
@@ -52,6 +53,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   BASIC_NEEDS: 5,
   // the walkthrough's purchase plan (Claude's, D-1045): the basic need buildings one a level in this order; Medicine early (the Hunter's
   // Lodge's herbs, an early producer next to the Work Yard and the Farm), Clothing last (flax and a Tailor; the company starts with no linen)
+  // the designer (D-1046): "start with 0 linen and make it "normal" for when starting out to be missing out of linen needs" and "to smooth
+  // out early game, i think i also want to make herbs by default have zero stock": the basic needs the opening holds no good for
+  OPENING_OUT: ['Clothing', 'Medicine'],
+  WALK_PRODUCERS: ['Work Yard', 'Farm', "Hunter's Lodge"], // the walkthrough's T1 producers (D-1046: the early basic-needs producers); each buys its T1 -> T2 tier upgrade by the T1 peak
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)

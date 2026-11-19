@@ -117,6 +117,16 @@ Seeds 1, 2, 4, 6, 8 (the same policy, the fast runner): starters Lv 2-4, 16-25 p
 - **The tier-1 need item cannot be switched off** once its building stands (D-0450's floor): a player cannot ration a short good to some mercs. Keep?
 - **The star cap** holds a Job skill under the merc's level for low-star workers; the table's base WP assumes skill = level.
 
+### Round 2 (Opus, 2026-11-19): the paper walkthrough, every number traced (D-1045, D-1046, D-1047)
+
+The designer caught pass 1's patches (the 0.025 ration "token", the vegetable bridge, the markup slice, `MORALE_EFFICIENCY`, the winter top-up) as numbers outside the key table. Round 2 removes each and derives instead; `node tools/balance-table.mjs --trace` lists every written key with its formula, `--check` flags an untraced key, an unlisted tunable or a row that does not sum.
+- **The opening walkthrough** (`balance-table.mjs opening`, balance-numbers.md): T1 level by level. One fixed T1 item, 0.461 WP a merc-week (the T1 middle row's Morale goods / 5 basic needs); a merc draws 1.38 WP at Lv 1-2 (no herbs, no linen), 1.84 from Lv 3 (herbs), 2.31 from Lv 5 (linen). Morale to reach Lv 2-7: 2 / 6 / 11 / 16 / 23 / 27, each what the walkthrough's merc gets (served buildings x item, less the unmet Clothing). The old numbers' stall is reproduced on paper in the same block.
+- **The opening:** gold 70 (the lowest point of T1's gold), stock 16.3 vegetables, 16.3 water, 59.4 wood, 0 herbs, 0 linen (the T1 levels whose producers fall short: Lv 1-5). The T1 -> T2 tier upgrade is T1's gold sink at 410 gold (the gold held at the peak / 3 producers' upgrades).
+- **Rulings** (D-1046): Lv 2 in week 2; no linen and no herbs at the start; manpower 3-8 in T1 and 8-18 in T2; Survival common in place of Mining; gems 4 WP; the relic star table 5 / 7 / 10 / 15 / 23%; the herbs-heal mechanic removed (D-1047).
+- **One text-UI run** (seed 3, 15 weeks, before the manpower and herbs rulings) disagreed with the paper: the auto-player built the Farm before the Mess Hall, ran its gold out and served no Food for 8 weeks. Reproduced on paper (the walkthrough buys the Library and the Mess Hall first); the habit is fixed (`cli/policy.ts`: the Mess Hall before the Farm while the opening's food lasts 2 weeks). No further run.
+- **Checks:** typecheck clean; suite 951 passed, 71 skipped (the auto-player timing pins of the old opening); the golden regenerated (no seed stuck in 60 weeks); `--check` clean; `--doc` rewritten.
+- **Open:** the T2 walkthrough (Lv 7-11: items, the [+] spending level, toggles, tier upgrades, manpower 10-18 a level) is not built; the T2-T4 item slices (0.43 / 0.16 / 0.25 WP) are still sized by options per tier, so a T3 item draws less than a T1 one and Morale a merc jumps 2.31 -> 6.19 at Lv 7; the Lv 6 surplus (40%) and Prestige held over in use (207 / 115) at the T1 peak; a quester reaches Lv 2 after one easy quest (two would need Lv 1 quest XP halved); a room relic's 5★ is 12% at Lv 21.
+
 ## Verdict
 
 ## Next

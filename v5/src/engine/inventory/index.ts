@@ -18,7 +18,7 @@ import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, It
 import { err, hash, idNum, tally, tenths } from '../util';
 import {
   STAR_NUM, STRENGTH_WORD, attackOf, attrTenths, bestSkill, canLevelUp, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, levelUp, maxHp, minStar, pickRace,
-  restHp, rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, xpRoom, xpToNext,
+  rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, xpRoom, xpToNext,
 } from '../roster';
 import { abilitiesRequest, ticketLine } from '../text';
 import { combineChoices, applyCombine } from './combine';
@@ -506,7 +506,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
     }
     case 'heal': {
       const u = m!, gone = it.form === 'all' ? u.injuries.splice(0) : u.injuries.splice(tg.injury ?? 0, 1);
-      u.hp = restHp(u);
+      u.hp = maxHp(u);
       return `${u.name} is healed of ${gone.map(j => j.name).join(', ')}`;
     }
     case 'rerollAttack': {
