@@ -940,4 +940,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1081](D-1081-the-manpower-limit-starts-at-5-and-reaches-8-early.md) | "The manpower limit starts at 5 and reaches 8 early (by week 6), then follows the company's row: a carrot ahead of the company" | accepted | designer | 2026-11-20 |
 | [D-1082](D-1082-mercs-comment-on-their-battle-items-mid-quest.md) | "Mercs comment on their battle items mid-quest, mostly when one takes effect" | accepted | designer | 2026-11-20 |
 | [D-1083](D-1083-battle-items-start-unpacked-the-item-slot-is-an-icon-picker.md) | "Battle items start unpacked (no remembered item); the squad's item slot is an icon square with a picker" | accepted | designer | 2026-11-20 |
+| [D-1084](D-1084-say-what-a-morale-building-s-effectiveness-does-and-where-a-quest-s-pay-goes.md) | "The screens say what a merc need building's Effectiveness raises (its staff's service) and where a quest's pay goes (gold, goods, build materials)" | accepted | designer | 2026-11-20 |
 <!-- index:end -->

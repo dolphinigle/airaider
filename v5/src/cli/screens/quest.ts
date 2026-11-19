@@ -125,7 +125,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (!run) return ['(no quest)'];
     const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
     return [
-      `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
+      `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payParts ? `; ${run.payParts.pay} after CHA and traits${run.payParts.asGoods ? `, ${run.payParts.asGoods} as goods` : ''}${run.payParts.asMaterials ? `, ${run.payParts.asMaterials} as materials` : ''}` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...checksLine(s),
       ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad.filter(id => !run.deaths.includes(id))) : []), // D-1020
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),

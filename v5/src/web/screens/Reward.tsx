@@ -51,8 +51,13 @@ function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   const mine = new Set(run.banked.tickets.map(t => t.id));
   const rare = new Set(rareDrops(run.banked.tickets).map(x => x.ticket.id));
   const waiting = s.roster.tickets.filter(t => !mine.has(t.id) && rv(t.id));
+  const pp = run.payParts, wipe = run.result === 'wipe' ? 'the wipe cut, ' : '';
   const goldTip = ['Gold paid home', `🪙 ${run.banked.gold} banked on the road`,
-    paid !== run.banked.gold ? `🪙 ${paid} after ${run.result === 'wipe' ? 'the wipe cut, ' : ''}the squad's CHA and traits` : null];
+    ...(pp ? [pp.pay !== run.banked.gold ? `🪙 ${pp.pay} after ${wipe}the squad's CHA and traits` : null,
+      pp.asGoods > 0 ? `− ${pp.asGoods} paid as goods (what the company ate last week)` : null,
+      pp.asMaterials > 0 ? `− ${pp.asMaterials} paid as build materials` : null,
+      `🪙 ${paid} in gold`]
+      : [paid !== run.banked.gold ? `🪙 ${paid} after ${wipe}the squad's CHA and traits` : null])];
   return (
     <div className="rw-loot" data-testid="loot">
       <span className="k-chip lg t-gold rw-gold" role="img" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>

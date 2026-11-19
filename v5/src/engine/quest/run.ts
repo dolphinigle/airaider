@@ -258,6 +258,7 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   const matGold = Math.min(pay - goodsGold, Math.round((pay - goodsGold) * (P.quest.materialShare[tier - 1] ?? 0))), paid = pay - goodsGold - matGold;
   if (matGold > 0) { const ms = P.base.costMaterials[tier - 1] ?? []; for (const g of ms) { const n = Math.round((matGold / P.base.wpToGold / ms.length / goodValue(g)) * 100) / 100; if (n > 0) run.banked.goods[g] = (run.banked.goods[g] ?? 0) + n; } }
   run.paid = paid;
+  run.payParts = { pay, asGoods: goodsGold, asMaterials: matGold };
   s.gold += paid;
   if (goodsGold > 0) {
     const ate = Object.entries(s.base.flows ?? {}).filter(([, f]) => (f.used ?? 0) > 0).map(([g, f]) => [g, f.used * goodValue(g)] as [string, number]);

@@ -178,7 +178,9 @@ export function staffTerror(s: GameState): number {
 export interface Raise { part: 'base' | 'eff'; of: string; amount: number; unit: '%' | 'work' | 'points' }
 
 /** The word a building's work and percentages are "of": its need ("Food"), "Prestige", else "output". */
-export const ofWord = (name: string): string => (NEED_OF[name] ? needName(NEED_OF[name]!) : null) ?? (isPrestigeBuilding(name) ? 'Prestige' : name === FORGE ? 'Forge work' : 'output');
+// the designer (2026-11-20, on "+10% Food effectiveness"): a merc need building's Effectiveness raises its staff's service, never its goods
+// items' Morale, so its raises say so ("+10% effectiveness to the staff's Food service")
+export const ofWord = (name: string): string => (NEED_OF[name] ? (!isDread(NEED_OF[name]!) && hasWorkerJob(name) ? `the staff's ${needName(NEED_OF[name]!)} service` : needName(NEED_OF[name]!)) : null) ?? (isPrestigeBuilding(name) ? 'Prestige' : name === FORGE ? 'Forge work' : 'output');
 
 /** The raise of a need item at a tier: Base. */
 export const itemRaise = (need: string, tier: number): Raise => ({ part: 'base', of: needName(need), amount: itemPoints(need, tier), unit: 'points' });
@@ -212,7 +214,7 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
 export const figText = (x: number): string => String(Math.abs(x) < 1 && x !== 0 ? Math.round(x * 100) / 100 : Math.round(x * 10) / 10);
 const numText = figText;
 /** "+25% Food effectiveness", "+2 base Food": a raise in game words (never "WP"). */
-export const raiseText = (r: Raise): string => (r.part === 'eff' ? `+${numText(r.amount)}% ${r.of} effectiveness` : `+${numText(r.amount)} base ${r.of}`);
+export const raiseText = (r: Raise): string => (r.part === 'eff' ? (r.of.startsWith("the staff's") ? `+${numText(r.amount)}% effectiveness to ${r.of}` : `+${numText(r.amount)}% ${r.of} effectiveness`) : `+${numText(r.amount)} base ${r.of}`);
 /** The raises as one phrase joined with " · " ('' for none). */
 export const raisesText = (rs: readonly Raise[]): string => rs.map(raiseText).join(' · ');
 

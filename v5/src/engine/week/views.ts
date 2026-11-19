@@ -6,7 +6,7 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { CAPTIVE_MARKET, NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -597,7 +597,10 @@ export function innResult(s: GameState): { came: GameState['roster']['tickets'];
  * (P.quest.innRows: one row a point of work above 1), never into more of it; the Infirmary says how its beds heal (D-0671). null for a building whose work is its own number.
  */
 export function workDoes(s: GameState, name: string): string[] | null {
-  if (name === 'Infirmary') return ['A bed heals one injury a week for its fee. The Doctor serves Medicine.']; // D-0671
+  // the designer (2026-11-20): what a merc need building's Effectiveness does (it was read as raising the goods items)
+  const staffNote = (need: string): string => `Effectiveness raises the staff's ${needName(need)} service, shared by every merc and thrall. The goods it serves give their own Morale, whatever the Effectiveness.`;
+  if (name === 'Infirmary') return ['A bed heals one injury a week for its fee. The Doctor serves Medicine.', staffNote('Medicine')]; // D-0671
+  { const need = NEED_OF[name]; if (need && !(DREADS as readonly string[]).includes(need) && hasWorkerJob(name)) return [staffNote(need)]; }
   // The designer, 2026-11-15: "buildings like market, training grounds, contract office should explain what WP does" (D-0664)
   const pc0 = (x: number): string => `${Math.round(x * 100)}%`;
   if (name === 'Training Ground') return [

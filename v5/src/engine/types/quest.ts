@@ -128,6 +128,9 @@ export interface Run {
   facts?: NodeFacts[];     // D-0599: each node's facts as it played (flavor only)
   foreseen?: Foreseen;     // D-0599: the run as foreseen at departure (the second run call's input); absent on the foreseeing copy
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
+  // the pay's steps (the designer, 2026-11-20: "138 banked on the road, then only 36"): the pay after CHA and traits, the part paid as
+  // the goods the company ate (D-1049) and as build materials (D-1054); paid = pay - asGoods - asMaterials
+  payParts?: { pay: number; asGoods: number; asMaterials: number };
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
   intro?: SpeechLine[]; // D-1075: the squad's words on the quest as it sets out (the plan-time call's; absent: the stock lines)
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
