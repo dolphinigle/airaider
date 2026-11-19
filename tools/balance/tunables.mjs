@@ -80,7 +80,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // a toggle's good: its unit is halved until one worker's toggle at its tier's middle level draws TOGGLE_MIN units (the toggle table's lower
   // bound, Claude's: the same check flags a toggle under 0.2 or over 60 units a week; D-1055, was a hidden constant in derive.mjs)
   TOGGLE_MIN: 0.2,
-  TILE_SHARE_MAX: 0.25,                                      // Claude's: the tiles a level asks stay under this share of a level's purchases (a --check bound, D-1061)
   SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
 
   // ---- quests (designer's one quest table)
@@ -94,7 +93,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)
   GOODS_SHARE: 1 / 3,                                        // the goods part of a purchase's price (designer's example: "33 gold can be 20 gold + 1 wood"); Claude's
-  UNLIMITED_COUNT: 3,                                        // an unlimited slot is counted this many times in the purchases (one a tier from where it opens)
+  UNLIMITED_COUNT: 3,                                        // the decay research's levels counted in the purchases (a worker place is counted from the producers row, D-1066)
   WP_TO_GOLD: 10,
 
   // ---- the Contracts Office (Claude's)
@@ -121,7 +120,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // merc upkeep would be? this is the key PEG?": a thrall's upkeep T = this x a merc's upkeep at the same row (its Morale goods + its wage)
   THRALL_UPKEEP_SHARE: 0.75,
   // Claude's (D-1062): the --check band of a tile's engine price around its intended one (was a hidden 2 in derive.mjs, T1 buildings only)
-  TILE_PRICE_BAND: 2,
+  TILE_STEP_GOLD: 1,                                         // Claude's (D-1066): a building's next tile costs this much more gold than the last (a formality price)
 
   // ---- minor consumptions the table ignores, kept small in the engine (designer: "wages and decay are also minor can ignore")
   HEAL_WEEKS: 0.5,                                           // an injury's treatment costs this share of a merc's week (it is inside the quest's pay)

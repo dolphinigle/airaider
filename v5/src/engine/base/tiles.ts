@@ -56,8 +56,8 @@ export function startTiles(name: string): (string | null)[] {
   return Array.from({ length: P.base.tile.start }, (_, i) => { const g = goods[i % goods.length]; return g ? keysCheapFirst(name, g)[0]! : null; });
 }
 
-/** D-0549, D-0554, D-1062: the gold of a building's bought tile `k` (0-based): P.base.tile.gold[k], one table by the tile's index (its last entry past it), gold only. */
-const tileCost = (_name: string, k: number): number => P.base.tile.gold[Math.min(k, P.base.tile.gold.length - 1)]!;
+/** D-0549, D-1066: the gold of a building's bought tile `k` (0-based): P.base.tile.goldBase + goldStep x k, gold only. */
+const tileCost = (_name: string, k: number): number => P.base.tile.goldBase + P.base.tile.goldStep * k; // D-1066: a base plus a linear step, a formality price
 /** D-0549, D-0554: the next tile's gold (tileCost of the tiles bought so far). */
 export const tilePrice = (b: BuildingState): number => tileCost(b.name, Math.max(0, b.tiles.length - P.base.tile.start));
 /** The paint a bought tile copies: the last painted tile's (else the building's first starting good, its cheapest recipe). */

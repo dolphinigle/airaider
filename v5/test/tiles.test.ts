@@ -88,24 +88,24 @@ describe('D-0549: the tile plan', () => {
   it('shows the projected plan in both UIs (tileView): captions, statuses and the next tile\'s price', () => {
     const s = game(), v = tileView(s, 'Work Yard')!;
     expect(v.cells).toHaveLength(P.base.tile.start); // D-0555: 2 when built
-    expect(v.price).toBe(P.base.tile.gold[0]); // the Work Yard builds at tier 1 (D-0554: the price row by Build tier)
+    expect(v.price).toBe(P.base.tile.goldBase); // D-1066: the first bought tile costs the base
     expect(v.next).toBe('wood');
     expect(v.cells.every(c => typeof c.status === 'string' && c.tip.length === 2)).toBe(true);
   });
 });
 
 describe('D-0549: prices, paint and buyTile', () => {
-  it('a tile costs tile.gold by its index on the building, any Build tier (D-1062); a worker slot copy costs the price of the tier it opens at', () => {
+  it('a tile costs goldBase + goldStep x its index on the building, any Build tier (D-1066); a worker slot copy costs the price of the tier it opens at', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
     const prices: number[] = [];
     for (let k = 0; k < 4; k++) { prices.push(tilePrice(b)); expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(false); }
-    expect(prices).toEqual([0, 1, 2, 3].map(k => P.base.tile.gold[k]));
+    expect(prices).toEqual([0, 1, 2, 3].map(k => P.base.tile.goldBase + P.base.tile.goldStep * k));
     expect(tileTotals(s)).toEqual({ tiles: 4, gold: prices.reduce((a, x) => a + x, 0) });
-    expect(tilePrice(makeBuilding('Kitchen', 30))).toBe(P.base.tile.gold[0]); // D-1062: one table by index, no Build-tier index
+    expect(tilePrice(makeBuilding('Kitchen', 30))).toBe(P.base.tile.goldBase); // D-1066: by index, no Build-tier index
     expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
     const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
     const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);
-    expect([c0.gold, c1.gold, c2.gold]).toEqual([0, 1, 2].map(t => P.base.cost.slot![t]![1])); // D-1031: an unlimited slot's copies open a tier each, each at its tier's price
+    expect([c0.gold, c1.gold, c2.gold]).toEqual([0, 1, 2].map(k => P.base.cost.slot![P.base.slotCopyTiers[k]! - 1]![1])); // D-1066: copies at T1 T1 T1 T2 T2 T3 T3 T4 T4, each its tier's price
   });
   it('a bought tile copies the last painted tile\'s good; short of gold it is refused', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;

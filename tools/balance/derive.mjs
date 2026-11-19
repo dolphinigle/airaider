@@ -124,6 +124,13 @@ function deriveOnce(C) {
   // the goods part to the tenth WP (D-1055: the half-WP floor made T1's goods part 55% of a 0.9 WP price)
   const priceRow = i => { const wp = D.priceWp[i], goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; };
   D.cost = { row: [0, 1, 2, 3].map(priceRow) };
+  // D-1066 (the designer: "T1 T1 T1 T2 T2 T3 T3 T4 T4 T5...", "the slot prices should increase each time, so when i say T1 T1 T1, should be
+  // like T1 early, T1 mid, T1 late, ..."): an unlimited Job's slot copies cost the key table's price at the step's level: T1 early / mid / late
+  // (Lv 2: Lv 1's row is all consumption, its purchases the opening's; Lv 3; Lv 6), then each tier's early and late (its start and peak).
+  // T5 to come: the last for every further copy. The price splits into goods and gold as a tier's one price does.
+  D.slotCopyLevels = [2, T.TIER_MID[0], T.TIER_PEAK[0], ...[1, 2, 3].flatMap(i => [T.TIER_START[i], T.TIER_PEAK[i]])];
+  D.slotCopyTiers = D.slotCopyLevels.map(tierOf);
+  D.cost.slotCopy = D.slotCopyLevels.map(L => { const wp = row(L).price, goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; });
   // the surplus's use (D-1052, D-1053; the designer: "there can still be surplus but it has to be recomputed after the 0.5 change"): the producers
   // pay the purchases' goods part (D-1048 point 5), PURCHASES a week x the written goods part; it is its own column, never a hidden slice
   // D-1054: the quest's pay split. Its 1x part in Morale goods (D-1049); of its surplus over 1x, the share in build materials that pays the
@@ -348,11 +355,19 @@ function deriveOnce(C) {
       if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', !!n.item); continue; }
       const holds = b.name !== C.P.items.building; // the Arsenal's items hold none (D-0978)
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
-      if (n.max == null) { for (let k = 0; k < T.UNLIMITED_COUNT; k++) add(b.name, `${n.label} ${k + 2}`, Math.max(k + 1, b.buildTier), 'slot', false); continue; } // an unlimited slot holds no Prestige (D-0455)
+      if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;
       for (let k = 0; k < copies; k++) add(b.name, n.label, Math.max(n.copyTiers ? n.copyTiers[Math.min(k, n.copyTiers.length - 1)] : n.tier, n.kind === 'slot' ? b.buildTier : 0), n.kind, holds);
     }
   }
+  // the worker places bought (D-1066; E-0378's question "what is it derived from?"): an unlimited production Job's first place comes with
+  // its building, so the places a company buys by a tier's peak = the producers there less the production buildings standing at that tier,
+  // BOUGHT of them (the tree's share bought: goods demand is uneven, so not every building holds one producer), rounded up; each tier
+  // counts its increase. Was UNLIMITED_COUNT (3) places for each of 13 unlimited Jobs, 39 in all, whatever the rows needed.
+  { const prodAt = t => C.buildings.filter(b => b.production && (b.buildTier ?? 1) <= t && b.nodes.some(n => n.kind === 'slot' && n.max == null)).length;
+    let had = 0;
+    D.placesBought = [1, 2, 3, 4].map(t => { const want = Math.max(had, Math.ceil(row(T.TIER_PEAK[t - 1]).producers - T.BOUGHT * prodAt(t) - 1e-9)), n = want - had; had = want;
+      for (let k = 0; k < n; k++) add('Production', 'Worker place', t, 'slot', false); return want; }); }
   add('Research', 'Relic slots', 2, 'special', true); add('Research', 'Auto tiles', 2, 'special', false);
   D.buys = buys;
   D.count = [1, 2, 3, 4].map(t => ({ all: buys.filter(x => x.tier === t).length, holding: buys.filter(x => x.tier === t && x.holds).length, need: buys.filter(x => x.tier === t && x.kind === 'need').length,
@@ -491,12 +506,6 @@ function deriveOnce(C) {
 
   // ---------------------------------------------------------- 9. prices: one a tier (goods included), by kind
   D.cost.materials = D.costMaterials.map((ms, i) => ms.map(g => ({ good: g, units: r1(D.cost.row[i][0] / val(g)) })));
-    // D-1057: the tiles a level asks (INCREMENT of a tile a producer) cost the same share of a level's purchases in every tier: T1's (its producers'
-  // tiles a level = one T1 purchase at its middle, the anchor); a tier's intended tile gold = that share x the level's purchases x the price / the
-  // tiles a level asks at its middle (section 13 turns it into the one table by tile index, D-1062)
-  { const share = L => D.weeks[L - 1] * D.treePer[tierOf(L) - 1], s1 = 1 / share(T.TIER_MID[0]);
-    D.tileShare = s1;
-    D.tileGold = T.TIER_MID.map((L, i) => Math.max(1, Math.round((s1 * share(L) * D.priceGold[i]) / (row(L).producers * T.INCREMENT)))); }
   D.goldLevel = { first: D.priceGold[3], growth: T.GOLD_LEVEL_GROWTH, prestige: pr.purchase[3], prestigeStep: Math.round(pr.purchase[3] / 2), threeCost: Math.round(D.priceGold[3] * (1 + T.GOLD_LEVEL_GROWTH + T.GOLD_LEVEL_GROWTH ** 2)) };
 
   // ---------------------------------------------------------- 10. the opening: the Lv 1-2 shortfall (designer: "the level 1/2 part should be smoothed out by starting stock/gold")
@@ -730,27 +739,14 @@ function deriveOnce(C) {
     D.unknown.at = (star, L) => D.unknown.base * D.unknown.perHalfStar ** (2 * (star - 1)) * (1 + T.UNKNOWN_PER_LEVEL * (L - 1));
     USTAR.forEach((star, i) => { const got = D.unknown.at(star, T.TIER_MID[i]) / D.priceGold[i]; if (got > 2 || got < 0.5) bad('unknown', `a ${star}★ Unknown at Lv ${T.TIER_MID[i]} is worth ${r1(got)} T${i + 1} purchases`, 'RELIC_ANCHORS'); });
   }
-  // Tiles (D-1062, the fourth audit): ONE table by the tile's index, no build-tier index. At level L a producer works ceil(base WP) tiles, so
-  // a building's bought tile k (0-based past tile.start) is first asked at the level L_k where ceil(BASE) passes start + k; it costs the
-  // intended tile price of L_k's tier (tileWant: the tiles a level asks cost T1's share of a level's purchases at every tier's middle). A
-  // tile past the table costs its last entry. The engine reads tile.gold[k] (tiles.ts tileCost); one worker a building, as before.
-  { const start = C.P.base.tile.start, kAt = L => Math.ceil(BASE(L) - 1e-9) - start - 1; // the newest tile a producer at L works (-1: none bought)
-    D.tileWant = D.tileGold.slice();
-    D.tileLevel = []; for (const L of LEVELS) { const k = kAt(L); if (k >= 0 && D.tileLevel[k] == null) for (let j = D.tileLevel.length; j <= k; j++) D.tileLevel[j] = L; }
-    D.tileGold = D.tileLevel.map(L => D.tileWant[tierOf(L) - 1]);
-    const price = k => D.tileGold[Math.min(k, D.tileGold.length - 1)]; // the engine's formula
-    // every build tier: a one-worker building built at its tier's first level buys its tiles to its worker's need, then one more each
-    // level a tile is asked; each tile's engine price against the intended price of the tier it is bought in, within TILE_PRICE_BAND
-    D.tileCheck = [1, 2, 3, 4].map(b => { const L0 = T.TIER_START[b - 1], out = [];
-      for (const L of LEVELS.filter(x => x >= L0)) for (let k = Math.max(0, L === L0 ? 0 : kAt(L - 1) + 1); k <= kAt(L); k++) out.push({ L, k, tile: price(k), want: D.tileWant[tierOf(L) - 1] });
-      return { b, tiles: out }; });
-    for (const c of D.tileCheck) for (const t of c.tiles) if (t.L > T.TIER_START[c.b - 1] && (t.tile > T.TILE_PRICE_BAND * t.want || t.tile < t.want / T.TILE_PRICE_BAND)) bad('tiles', `a T${c.b} building's tile ${t.k} at Lv ${t.L} costs ${t.tile} gold in the engine, the intended ${t.want}`, 'TILE_PRICE_BAND');
-    // the tiles a building buys at its build (to its worker's need) cost their index's price: shown (a CHOICE: a later building catches up at
-    // the prices a T1 building's tiles had, the build price being its tier's)
-    D.tileCatchUp = D.tileCheck.map(c => sum(c.tiles.filter(t => t.L === T.TIER_START[c.b - 1]).map(t => t.tile)));
-    D.tiles = T.TIER_MID.map((L, i) => { const k = kAt(L), one = k >= 0 ? price(k) : 0, lvl = D.tileWant[i] * row(L).producers * T.INCREMENT; return { L, tile: one, want: D.tileWant[i], level: Math.round(lvl), purchases: lvl / D.priceGold[i] / (D.weeks[L - 1] * D.treePer[i]) }; }); }
-  // the tiles a level asks stay under TILE_SHARE_MAX of a level's purchases (Claude's bound, D-1061)
-  for (const t of D.tiles) if (t.purchases > T.TILE_SHARE_MAX) bad('tiles', `Lv ${t.L}: the tiles a level asks cost ${Math.round(t.purchases * 100)}% of a level's purchases`, 'the tile share');
+  // Tiles (D-1066, the designer: "for tile i suggest non exponential / derived price, just a base plus linear increase, basically formality
+  // price. othewrise it RESTRICTS playstyle that wants to hyper focus on a certain gods"; "but shouldn't be too cheap either"): a building's
+  // bought tile k costs base + step x k gold. The base = a tile's own week of work at Lv 1 (1 base WP, WP_TO_GOLD gold); the step
+  // TILE_STEP_GOLD (Claude's). Shown: what a building holding the whole company's producers pays for its tiles at each tier's peak (the
+  // hyper-focused case), against that tier's one price.
+  D.tile = { base: T.WP_TO_GOLD * BASE(1), step: T.TILE_STEP_GOLD };
+  D.tile.focus = T.TIER_PEAK.map((L, i) => { const r = row(L), n = Math.max(0, Math.ceil(r.producers * BASE(L) - 1e-9) - C.P.base.tile.start), last = D.tile.base + D.tile.step * Math.max(0, n - 1);
+    return { L, tiles: n, last, total: n * D.tile.base + D.tile.step * (n * (n - 1)) / 2, purchases: (n * D.tile.base + D.tile.step * (n * (n - 1)) / 2) / D.priceGold[i] }; });
 
   // ---------------------------------------------------------- 14. left open (a rule, not a number)
   const capStar = L => (L - 1) / C.P.roster.starCap.perStar;

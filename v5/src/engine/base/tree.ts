@@ -152,7 +152,7 @@ function buildTree(name: string): NodeDef[] {
     const initial = baseSlots(name, k);
     if (j.max === initial) return;
     // D-0760: a Morale building's bought worker places open no earlier than its first place
-    const copyTiers = (j.max == null ? [1, 2, 3, 4] : slotTiers(name, j, j.max)) // D-1031: an unlimited slot's copies open a tier each (then every further one at tier 4)
+    const copyTiers = (j.max == null ? P.base.slotCopyTiers : slotTiers(name, j, j.max)) // D-1066 (the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..."): an unlimited slot's copies by P.base.slotCopyTiers, every further one at its last (T5 not made yet)
       .map(t => (j.kind === 'worker' ? Math.max(t, P.base.placeTier[name] ?? 1) : t));
     out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max: j.max == null ? null : j.max - initial, job: k, copyTiers });
   });
@@ -231,6 +231,13 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   switch (n.kind) {
     case 'tier': return priced(c.tierStep![nt - 1]!, nt, 1, held(nt));
     case 'slot': case 'room': {
+      // D-1066 (the designer: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1
+      // late, ..."): an unlimited Job's copy k costs P.base.cost.slotCopy[k] (the key table's price at the level of that step), from the
+      // first step at or above the building's build tier, the last for every further copy; materials of its step's tier; no Prestige
+      if (n.kind === 'slot' && n.max == null) {
+        const ts = P.base.slotCopyTiers, k0 = Math.max(0, ts.findIndex(x => x >= buildTier(building))), k = Math.min(ts.length - 1, k0 + copies);
+        return priced(c.slotCopy![k]!, ts[k]!, 1, 0);
+      }
       const t = Math.max(copyTier(n, copies), buildTier(building));
       // One price a tier (balance-numbers.md "prices"): a copy costs the price of the tier it opens at, nothing on top
       // D-0809 point 3: a room or cell past the top tier's cap: that price x extraRoomGrowth per room past it
