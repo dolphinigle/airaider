@@ -167,7 +167,7 @@ td .chips + .chips { margin-top: 4px; }
   <header>
     <span class="eyebrow">airaider · prototype v5 · goods ledger · 2026-11-19 · with D-1026, D-1042, D-1043 (toggles one a tier, each drawing a good of its own tier)</span>
     <h1>Production Chains</h1>
-    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, Terror in D-0299): where it comes from, what it is made of, and what consumes it each week. Click any good to trace its chain. The Buildings tab lists every building on the D-0300 shape (tiers 1–4, plus tier 5 for the postgame) and how far each is designed.</p>
+    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, the thralls' three Terror needs in D-1063): where it comes from, what it is made of, and what consumes it each week. Click any good to trace its chain. The Buildings tab lists every building on the D-0300 shape (tiers 1–4, plus tier 5 for the postgame) and how far each is designed.</p>
     <div class="stats" id="stats"></div>
   </header>
 
@@ -296,16 +296,24 @@ const NEEDS = {
     4: [["Theatre", []], ["Magicians", ["lightning essence"]], ["Painting", ["ink"]], ["Gem Lights", ["gems"]]]},
 };
 const TERROR = {
-  // D-0877, D-0918: mercs and thralls share the five tier-1 basics (linen, herbs, water, vegetables, wood): the Keep's vegetables, herbs and linen, the Discipline's wood and water.
-  Keep: {1: [["Vegetables", ["vegetables"]], ["Herbs", ["herbs"]], ["Linen", ["linen"]]],
-    2: [["Gruel", ["gruel"]], ["Basic clothes", ["basic clothes"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]]],
-    3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Woodenware", ["woodenware"]], ["Yard bath", ["wood"]]],
-    4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Cheese", ["cheese"]], ["Potions", ["potion"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
+  // D-1063 (DRAFT, Claude's goods on the designer's counts 2/4/4/4 a need): three thrall needs replace Keep and Discipline. A thrall's goods are 3/4 of a
+  // merc's whole Morale upkeep (goods + staff service + wage; thralls have no service): 4 / 19 / 37 / 56 options' worth to the tier. With 6 / 18 / 30 / 42 options
+  // each draws 0.67x / 1.06x / 1.23x / 1.33x a merc item of its tier (the slice is derived). A need may use a lower-tier good at a higher tier (never a higher one).
+  // The Torture Chamber's toggles (leather, iron, spirit essence) are kept out.
+  Food: {1: [["Turnips", ["vegetables"]], ["Water", ["water"]]],
+    2: [["Gruel", ["gruel"]], ["Fish", ["fish"]], ["Milk", ["milk"]], ["Mushrooms", ["mushrooms"]]],
+    3: [["Bread", ["bread"]], ["Meat scraps", ["meat"]], ["Cheese", ["cheese"]], ["Beer", ["beer"]]],
+    4: [["Roast reward", ["roast"]], ["Sweets reward", ["sweets"]], ["Meal", ["meal"]], ["Wine", ["wine"]]]},
   Discipline: {1: [["Hauling wood", ["wood"]], ["Hauling water", ["water"]]],
-    2: [["Rope", ["rope"]], ["Leather", ["leather"]], ["Breaking stone", ["stone"]]],
-    3: [["Meat", ["meat"]], ["Iron tools", ["iron tools"]], ["Venom", ["poison"]], ["Cages", ["cages"]]],
-    4: [["Dark essence", ["dark essence"]], ["Steel tools", ["steel tools"]], ["Beasts", ["beasts"]], ["Roast reward", ["roast"]]]},
+    2: [["Rope binds", ["rope"]], ["Breaking stone", ["stone"]], ["Hauling planks", ["planks"]], ["Rawhide lashes", ["hides"]]],
+    3: [["Irons", ["iron tools"]], ["Venom", ["poison"]], ["Cages", ["cages"]], ["Salt rubs", ["salt"]]],
+    4: [["Steel irons", ["steel tools"]], ["Beasts", ["beasts"]], ["Dark rites", ["dark essence"]], ["Brands", ["fire essence"]]]},
+  Wellbeing: {1: [["Herbs", ["herbs"]], ["Flax rags", ["flax"]]],
+    2: [["Basic clothes", ["basic clothes"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]], ["Salve", ["salve"]]],
+    3: [["Wool blankets", ["wool"]], ["Potions", ["potion"]], ["Chamber pots", ["pottery"]], ["Warding charms", ["charms"]]],
+    4: [["Medicines", ["medicines"]], ["Herbal tea", ["tea"]], ["Cloak", ["cloak"]], ["Gloves", ["gloves"]]]},
 };
+const DREAD_BUILDING = {Food: "the Thrall Mess", Discipline: "the Discipline Yard", Wellbeing: "the Captive Yard"};
 const PRESTIGE = {
   Library: {2: ["Copying", "parchment"], 3: ["Arcane Archive", "magic scrolls"], 4: ["Annals", "ink"]},
   Colosseum: {2: ["Cutmen", "bandages"], 3: ["Armed Bouts", "practice weapons"], 4: ["Beast Fights", "beasts"]},
@@ -323,7 +331,7 @@ const PRESTIGE = {
 // card: [name, status (settled | draft | partial | todo), job, base goods, base text, upgrades, bonus, note]
 const job = (name, skill, max, at) => ({name, skill, max, at: at || ""});
 // A need's core building: the tier-1 goods come with it; every later good or room is an upgrade at its need tier.
-const needCard = (name, need, j, text, extra) => { const tiers = NEEDS[need] || TERROR[need];
+const needCard = (name, need, j, text, extra, dread) => { const tiers = dread ? TERROR[need] : NEEDS[need];
   return [name, "settled", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
     [...(extra || []), ...[2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t]))], "", ""]; };
 const BUILDINGS = [
@@ -380,10 +388,12 @@ const BUILDINGS = [
     needCard("Common Room", "Entertainment", job("Entertainer", "Artistry", 2), "Two Entertainer slots (D-1015)."),
     ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 5 rooms. Each room is an upgrade that adds 1 to the fort's max mercs; a room holds no Prestige.", [["s", "Rooms up to 10", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 15", 2], ["s", "Rooms up to 20", 3], ["s", "Rooms up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25, the same as the cells; past the top a room still buys at a steep price."],
   ]],
-  ["Captives", "The thralls' dreads (D-0299) and housing (D-0428: the shipped captive is the thrall). Each dread has one core building at tier 1 and is double a merc need; thralls come around tier 2.", [
-    ["Captive Quarters", "settled", null, [], "The thralls' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 5 cells. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige.", [["s", "Cells up to 10", 1], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 15", 2], ["s", "Cells up to 20", 3], ["s", "Cells up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25, the same as the rooms."],
-    needCard("Captives' Yard", "Keep", job("Warden", "the order's skill: Intimidation to break, Negotiation to win over; mercs only", 1), "The Interrogation Room (a tier-1 upgrade, D-0857) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not the Keep's: the Yard serves Keep with nobody in it.", [["s", "Interrogation Room", 1]]),
-    needCard("Torture Chamber", "Discipline", job("Thrall master", "Intimidation", 4), "Merc workers. Heavy on workers, light on goods."),
+  ["Captives", "The thrall rework (D-1063): the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance (a thrall's Defiance = the key table's Merc WP at its earned level; Control = 4 x the masters' WP; short, every thrall's Terror x Control / Defiance); three thrall needs, Food, Discipline and Wellbeing, each with one core building and no Job. Thralls come around tier 2.", [
+    ["Prison", "draft", null, [], "Housing, mirroring the Dormitory, for captives and thralls (D-1063; was the Captive Quarters): the thralls' cells and the captives' pens (moved here from the Yard), no Job, no consumption. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige. The cell relic acts as the room relic, with Terror for Morale.", [["s", "Cells up to 10", 1], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 15", 2], ["s", "Cells up to 20", 3], ["s", "Cells up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25 cells, the same as the rooms. The pens' ladder is the balancer's."],
+    ["Torture Chamber", "draft", job("Thrall master", "Intimidation; mercs only", 0), [], "Unlimited Thrall master places (D-1063). The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it, so Control exists before the first thrall.", [["t", "Whips", 2, ["leather"]], ["t", "Chains", 3, ["iron"]], ["t", "Binding Rites", 4, ["spirit essence"]]], "", "D-1063: its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."],
+    needCard("Thrall Mess", "Food", null, "Where the thralls eat (D-1063, new).", [], true),
+    needCard("Discipline Yard", "Discipline", null, "No workers (D-1063; the old Torture Chamber's goods).", [], true),
+    needCard("Captive Yard", "Wellbeing", job("Warden", "the order's skill: Intimidation to break, Negotiation to win over; mercs only", 1), "The Interrogation Room (a tier-1 upgrade, D-0857) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it.", [["s", "Interrogation Room", 1]], true),
   ]],
   ["Quest and other", "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md (D-0427).", [
     ["War Room", "settled", null, [], "Quest board: three easy quests each week at the start (D-0991, the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder (D-1006): the tier-1 Medium quests upgrade turns one easy card into a medium (two easy, one medium), the tier-2 step makes it one easy and two medium, the tier-3 Hard quests upgrade turns a medium into the weekly hard quest (easy, medium, hard), the Squads of three upgrade opens quests for three (never the easy one, D-0984), the tier-4 Nightmare quests upgrade a standing nightmare quest. Its toggles draw quest supplies, on its squad's base work (D-1026).", [["s", "Medium quests", 1], ["s", "Reward targeting (pick gold, relic, captive or material)", 2], ["s", "Squads of three", 2], ["s", "Hard quests", 3], ["s", "Nightmare quests", 4], ["t", "Climbing gear", 2, ["rope"]], ["t", "Blade poison", 3, ["poison"]], ["t", "Field medicine", 4, ["medicines"]]], "", "Scouting by region is after v5. Its toggles are quest supplies (D-1026)."],
@@ -410,10 +420,10 @@ const missing = new Set();
 const use = (g, u) => { const x = goods.get(g); if (!x) { missing.add(g); return; } x.users.push(u); };
 for (const [need, tiers] of Object.entries(NEEDS)) for (const [t, items] of Object.entries(tiers))
   items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Morale", owner: need, tier: +t, label})));
-for (const [dread, tiers] of Object.entries(TERROR)) for (const [t, items] of Object.entries(tiers)) items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Terror", owner: dread, tier: +t, label})));
+for (const [dread, tiers] of Object.entries(TERROR)) for (const [t, items] of Object.entries(tiers)) items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Terror", owner: dread + " (thralls)", tier: +t, label})));
 for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of Object.entries(tiers)) use(g, {kind: "Prestige", owner: b, tier: +t, label});
 // Building toggles outside the needs and Prestige (their cards repeat NEEDS, TERROR and PRESTIGE): gatherers, workshops, quest and other.
-BUILDINGS.filter(([grp]) => !["Prestige", "Morale", "Captives"].includes(grp)).forEach(([, , cards]) => cards.forEach(([name, , , , , ups]) => ups.filter(u => u[0] === "t").forEach(([, label, t, gs]) => gs.forEach(g => use(g, {kind: "Upgrade", owner: name, tier: +t, label})))));
+BUILDINGS.filter(([grp]) => !["Prestige", "Morale"].includes(grp)).forEach(([grp, , cards]) => cards.filter(([name]) => grp !== "Captives" || name === "Torture Chamber").forEach(([name, , , , , ups]) => ups.filter(u => u[0] === "t").forEach(([, label, t, gs]) => gs.forEach(g => use(g, {kind: "Upgrade", owner: name, tier: +t, label})))));
 for (const x of goods.values()) x.recipes.flat().forEach(i => { const y = goods.get(i); if (!y) missing.add(i); else if (!y.feeds.includes(x.name)) y.feeds.push(x.name); });
 
 const memo = {};
@@ -471,9 +481,9 @@ const ng = el("div", "need-grid");
 for (const [need, tiers] of Object.entries(NEEDS)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${need}</h3><small>T5 postgame</small>`));
   for (const [t, items] of Object.entries(tiers)) c.append(trow("T" + t, items)); ng.append(c); }
 cc.append(ng);
-cc.append(el("div", "sub", "Terror · two dreads, each tier twice as wide"));
+cc.append(el("div", "sub", "Terror · three thrall needs (draft, D-1063)"));
 const tg = el("div", "pres-grid");
-for (const [d, tiers] of Object.entries(TERROR)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${d}</h3><small>${d === "Keep" ? "the body" : "the Torture Chamber"}</small>`));
+for (const [d, tiers] of Object.entries(TERROR)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${d}</h3><small>${DREAD_BUILDING[d]}</small>`));
   for (const [t, items] of Object.entries(tiers)) c.append(trow("T" + t, items)); tg.append(c); }
 cc.append(tg);
 cc.append(el("div", "sub", "Prestige · toggles"));
