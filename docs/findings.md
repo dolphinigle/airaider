@@ -115,7 +115,7 @@ Rules:
 - **Sprite height comes from a drawn template or code, never from words.** Asked heights are ignored (figures fill 91-98%); a head-line template with a scaled stand-in works, else scale from a cm table. (E-0041, E-0211)
 - **Pose text decides the framing.** Name the stance or feet, hold long weapons upright, and name no other figure ('the foe' gets drawn; say 'to the right'). (E-0206, E-0354)
 - **Put a quality fix next to what it governs.** 'every hem and cloth edge a clean, smooth, unbroken line' beside the outfit worked where an end-of-prompt rule did not. (E-0206)
-- **One low call draws a 3x3 sheet of nine tile or icon images for about $0.008.** Each panel names its building's ground; a 2x2 holds a building's four tiers when the prompt places the main pieces. (E-0036, E-0196, E-0197, E-0205, E-0210)
+- **One low call draws a 3x3 sheet of nine tile or icon images for about $0.008.** Each panel names its building's ground; a 2x2 holds a building's four tiers when the prompt places the main pieces, or four tiles or icons. Gutters can sit up to 16 px off centre, so find them before cutting; a bomb-making scene is refused, finished bombs are not. (E-0036, E-0196, E-0197, E-0205, E-0210, E-0379)
 - **Transparent icons: draw on pure magenta, then flood-fill cut with an island filter.** Check each cut for a neighbour's stray piece and an icon crossing the cell line. (E-0198, E-0205, E-0212, E-0214)
 - **Pixel styles become true pixels by box-downscaling and one k-means palette per sheet.** Align frames on the feet and a chest band to stop walk jitter. (E-0206)
 - **Describe the wanted rendering in plain words, not an art genre.** Genre words gave one unit its community's look; texture words leak into the clothes. (E-0041)

@@ -149,23 +149,23 @@ export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c 
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);
 
-// ------------------------------------------------------------ production tiles (D-0549, D-0560; E-0196, E-0197, E-0205)
+// ------------------------------------------------------------ production tiles (D-0549, D-0560; E-0196, E-0197, E-0205, E-0379)
 
 /** Every tiled building's pictures (its goods, plus 'empty' and, a building that halts its food in winter, 'winter'). */
 const TILE_ART: Record<string, string[]> = {
   Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
   Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'empty', 'winter'],
-  "Hunter's Lodge": ['herbs', 'hides', 'fish', 'empty', 'winter'],
-  'Work Yard': ['wood', 'water', 'sand', 'empty'],
+  "Hunter's Lodge": ['herbs', 'hides', 'fish', 'mushrooms', 'empty', 'winter'],
+  'Work Yard': ['wood', 'water', 'sand', 'clay', 'empty'],
   Mine: ['coal', 'stone', 'iron ore', 'gems', 'empty'],
-  Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'empty'],
-  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'belts and clasps', 'fine clothes', 'fine boots', 'empty'],
+  Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'bombs', 'empty'],
+  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'belts and clasps', 'fine clothes', 'fine boots', 'gloves', 'empty'],
   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
-  'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'empty'],
-  Apothecary: ['bandages', 'salve', 'potion', 'medicines', 'tea', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM)
-  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'empty'],
-  Shrine: ['spirit essence', 'empty'],
-  Laboratory: ['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer', 'empty'], // D-0574
+  'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'empty'],
+  Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
+  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'empty'],
+  Shrine: ['charms', 'spirit essence', 'empty'],
+  Laboratory: ['magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer', 'empty'], // D-0574
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
 /** D-1070: a building drawn with another's pictures, by good (the Apothecary's goods were made in the Tailor, the Alchemy Lab and the Kitchen). */

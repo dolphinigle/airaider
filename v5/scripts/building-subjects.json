@@ -311,5 +311,77 @@
     "t2": "plank walls and a plank floor: a long counter, jars of salve, a rack of herb drawers, a basin of water, bandages on a peg.",
     "t3": "stone walls and a flagstone floor: shelves of stoppered potion bottles, tinctures steeping in spirits, a locked cabinet of poisons, a stone worktable.",
     "t4": "a grand physic house: polished wooden drawers to the ceiling, glass jars of medicines, a shrine niche with a softly glowing blessing over the remedies, brass scales."
+  },
+  "Prison": {
+    "subject": "the Prison, the cells where a mercenary company holds its thralls, shown empty.",
+    "anchors": "the row of cells along the top wall, the corridor in the middle, the guard desk bottom right",
+    "t1": "a humble timber shed on a dirt floor: two wooden-barred pens with straw, a guard stool.",
+    "t2": "plank walls and a plank floor: a row of wooden-barred cells with straw, a small shelf in each cell, a key ring on a peg.",
+    "t3": "stone walls and a flagstone floor: a long row of iron-barred cells with straw pallets and buckets, a guard desk with a lamp.",
+    "t4": "a stone cell block: many steel-barred cells with cots and blankets, a lit shelf in each cell, a guard desk with a ledger."
+  },
+  "Captive Yard": {
+    "subject": "the Captive Yard, where a mercenary company's captives are fed, washed and kept.",
+    "anchors": "the water trough along the top wall, the eating table in the center, the washing corner bottom right",
+    "t1": "a walled dirt yard: a water trough, a bucket, a patch of straw.",
+    "t2": "plank fences: a pot of gruel on a fire, a bench of folded clothes, herb bundles, a washbasin with soap and bandages.",
+    "t3": "stone walls: a long table with bread, juice and wooden bowls, a yard bath tub, a pile of boots.",
+    "t4": "a paved yard with stone walls: tables of meals and cheese, beer mugs, a game board, cloaks on pegs, a shelf of potions."
+  },
+  "Thrall Mess": {
+    "subject": "the Thrall Mess, where a mercenary company's thralls are fed, plainer and rougher than the mercs' Mess Hall, shown empty.",
+    "anchors": "the long feeding trough in the center, the cooking hearth top left, the water barrels along the top wall",
+    "t1": "a humble timber shed on a dirt floor: a rough wooden trough heaped with raw vegetables, a water barrel with a ladle, a sack of turnips.",
+    "t2": "plank walls and a plank floor: a pot of gruel over a small fire, wooden bowls along the trough, a tub of fish, a pail of milk, log benches.",
+    "t3": "stone walls and a flagstone floor: loaves of bread and a cheese wheel by the trough, a bucket of meat scraps, a beer keg with tin cups, long plank benches.",
+    "t4": "a clean stone hall: a meat roast turning on a spit in the hearth, bowls of hot stew along the trough, glass cups and jugs of wine on a shelf, sturdy benches."
+  },
+  "Discipline Yard": {
+    "subject": "the Discipline Yard, an outdoor drill yard where a mercenary company works and punishes its thralls, drawn in a cartoonish fantasy style, shown empty.",
+    "anchors": "the post in the center, the heavy work piles along the top wall, the rack of tools bottom left",
+    "t1": "a walled dirt yard: a wooden post with a rope, a pile of logs to haul, bundles of flax to beat, a switch on a peg.",
+    "t2": "plank fences: coils of rope at the post, a heap of stones to break with mallets, a stack of planks to carry, leather straps on hooks.",
+    "t3": "stone walls: iron shackles on the post, an iron cage, a rack of wooden cudgels, a small locked box of green venom vials.",
+    "t4": "a paved yard with stone walls: steel shackles on the post, a barred beast pen, a glowing dark rune circle around the post, a brazier with branding irons."
+  },
+  "Captive Market": {
+    "subject": "the Captive Market, where a mercenary company's trafficker puts its captives up for sale, shown empty.",
+    "anchors": "the auction block in the center, the bell post top right, the ledger desk bottom left, the holding pens along the top wall",
+    "t1": "a walled dirt yard: a low wooden block, a hand bell on a post, a plank desk with a ledger, one roped-off pen of straw.",
+    "t2": "plank fences: rope lines strung between posts to the pens, a board of pinned notices, the block raised on steps, a bigger bell.",
+    "t3": "stone walls and a flagstone floor: an iron-barred cage wagon by the pens, a stone auction platform, a desk with a ledger and coin scales, benches for buyers.",
+    "t4": "a grand stone hall: a carved auction stage under silk awnings, a polished brass bell, glowing purple binding sigils on the pen floors, a gilded ledger desk."
+  },
+  "Arsenal": {
+    "subject": "the Arsenal, where a mercenary company stocks the battle items its mercs pack for quests.",
+    "anchors": "the item shelves along the top wall, the packing table in the center, the crates bottom left",
+    "t1": "a humble timber shed on a dirt floor: a rough shelf of bandage rolls and whetstones, a padded jacket on a peg, a packing crate.",
+    "t2": "plank walls and a plank floor: shelves of red healing draughts and smelling salts, rolled maps in a basket, a packing table with satchels.",
+    "t3": "stone walls and a flagstone floor: an iron-banded crate of round black bombs, a rack of sealed scrolls, a locked case of green poison vials, blessed charms hanging on hooks.",
+    "t4": "a polished stone hall: glass cases of glowing scrolls, jars of shimmering weapon coatings, rows of packed satchels ready by the door, brass lamps."
+  },
+  "Contracts Office": {
+    "subject": "the Contracts Office, where a mercenary company's broker takes the week's contract offers.",
+    "anchors": "the broker's desk in the center, the notice board along the top wall, the client chairs bottom left",
+    "t1": "a humble timber hut on a dirt floor: a plank desk with a ledger and quill, a board with a few pinned notices, a stool for clients.",
+    "t2": "plank walls and a plank floor: a full notice board, a desk with stacks of contracts and a wax seal, a side table with a jug of juice and cups, a coin box.",
+    "t3": "stone walls and a flagstone floor: a second broker's desk, cubbyholes of rolled contracts, a bottle of wine and glasses for clients, an iron strongbox.",
+    "t4": "a grand office: a carved desk with a gilded inkstand, a polished board of sealed contracts, a tea service on a lacquered table, plush client chairs on a rug."
+  },
+  "Forge": {
+    "subject": "the Forge, a relic workshop where a mercenary company's forger turns rare materials into magic relics.",
+    "anchors": "the hearth top right, the long workbench along the left wall, the relic pedestal in the center",
+    "t1": "a humble timber shed on a dirt floor: a small stone hearth, a long plank bench with a few tools and a chunk of rare crystal, a lantern, a stump for a pedestal.",
+    "t2": "plank walls and a plank floor: a master's bench with vises, files and engraving tools, bright lamps hanging over it, a shelf of strange materials (bones, crystals, scales).",
+    "t3": "stone walls and a flagstone floor: a brick hearth with a glowing crucible, pattern sketches pinned above the bench, a stone pedestal holding a softly glowing amulet.",
+    "t4": "a grand atelier: a hearth of blue magic fire, a long polished bench of fine tools and gem settings, skylight beams on a pedestal with a glowing relic, glass cases of finished relics."
+  },
+  "Warehouse": {
+    "subject": "the Warehouse, where a mercenary company stores its goods and keeps them from spoiling.",
+    "anchors": "the shelves along the top and left walls, the stacked crates in the center, the open floor by the door",
+    "t1": "a humble timber shed on a dirt floor: one rough shelf, a few sacks and barrels, crates on pallets.",
+    "t2": "plank walls and a plank floor: long dry shelves of lidded crates and jars, barrels with tight lids, sacks on raised pallets.",
+    "t3": "stone walls and a flagstone floor: tall shelves full of stock, sealed barrels, a small arcane device on a table glowing between two relics on its plates.",
+    "t4": "a grand vault: tall wood-and-steel shelving to the ceiling, sealed glass jars, iron-banded chests of gold, the glowing relic combinator on a pedestal."
   }
 }
