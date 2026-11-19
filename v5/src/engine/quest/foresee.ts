@@ -7,6 +7,7 @@
 import type { GameState, NodeFacts, Run } from '../types';
 import { clone, findMerc } from '../util';
 import { starWord } from '../text';
+import { BATTLE_ITEM } from '../data';
 import { advanceRun } from './run';
 import { callName } from './dialogue';
 
@@ -42,15 +43,29 @@ const first = (s: GameState, id: string): string => callName(s, s.quest.run?.squ
 /** a survivor's HP share left, in words */
 const leftWords = (share: number): string => (share < 0.12 ? 'was left barely standing' : 'was left badly hurt');
 
+/** a packed battle item that took effect, in words: "Ines drank the Healing draught", "Sela threw the Fire Bomb" */
+function itemWords(who: string, id: string): string {
+  const d = BATTLE_ITEM[id], name = d?.name ?? id;
+  switch (d?.effect) {
+    case 'draught': return `${who} drank the ${name}`;
+    case 'salts': return `${who} got back up with the ${name}`;
+    case 'bomb': return `${who} threw the ${name}`;
+    case 'explosion': case 'arcana': return `${who} read the ${name.replace(/^Scroll: /, '')} scroll`;
+    case 'poison': return `${who}'s ${name} poisoned the foes`;
+    default: return `${who} used the ${name}`;
+  }
+}
+
 /** One node's facts as a data line: "won; Ines went down (a broken arm); Sela dealt the most damage; Yara was left barely standing." */
 export function factWords(s: GameState, f: NodeFacts, boss: string): string {
-  const n = (id: string): string => first(s, id);
+  const n = (id: string): string => first(s, id), items = (f.items ?? []).map(x => itemWords(n(x.unit), x.item));
   if (f.kind === 'check') {
-    return `${n(f.actor ?? '')} tried it and ${f.passed ? 'pulled it off: more reward' : f.ends ? 'failed: the quest is over' : 'failed: less reward, the quest goes on'}.`;
+    return `${n(f.actor ?? '')} tried it and ${f.passed ? 'pulled it off: more reward' : f.ends ? 'failed: the quest is over' : 'failed: less reward, the quest goes on'}${items.map(x => `; ${x}`).join('')}.`;
   }
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
   for (const d of f.down ?? []) out.push(d.dead ? `${n(d.unit)} went down and died` : `${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);
   if (f.killer) out.push(`${n(f.killer)} landed the killing blow on the boss, ${boss}`);
+  out.push(...items);
   if (f.top) out.push(`${n(f.top.unit)} dealt ${f.top.share >= 0.6 ? 'most of the' : 'the most'} damage`);
   if (f.tank) out.push(`${n(f.tank)} took the most hits`);
   if (f.close) out.push(`${n(f.close.unit)} ${leftWords(f.close.share)}`);

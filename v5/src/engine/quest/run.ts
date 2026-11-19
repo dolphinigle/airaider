@@ -118,6 +118,8 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     if (died) { run.deaths.push(m.id); run.log.push(`${name} dies of the 4th injury.`); }
     facts.down!.push({ unit: m.id, injury: inj?.t === 'injury' ? inj.injury : '', dead: died });
   }
+  const fired = itemsFired(res, run.items);
+  if (fired.length) facts.items = fired;
   (run.facts ??= []).push(facts);
   // D-0561 item 11: a fight trains the skill each merc fought with: its class skill, or a no-skill merc's best skill at the
   // fight's rate (marked "fight:" so a check of it keeps its own rate); each merc who fought it
@@ -167,6 +169,21 @@ function fightFacts(index: number, res: FightResult, maxHp: Record<string, numbe
   return f;
 }
 
+/**
+ * The packed battle items that took effect in a fight, by carrier (NodeFacts.items, flavor only; read off the result, no rng): a
+ * once-a-quest item used up (Healing draught, Smelling salts), an attack item's shot (bombs, scrolls), a poison's damage on a foe.
+ */
+function itemsFired(res: FightResult, items: Record<string, string> | undefined): { unit: string; item: string }[] {
+  if (!items) return [];
+  return res.mercs.flatMap(m => {
+    const id = items[m.id], d = id ? BATTLE_ITEM[id] : undefined;
+    if (!id || !d) return [];
+    const fired = !!m.spent || res.events.some(e => (e.t === 'act' && e.kind === 'item' && e.unit === m.id)
+      || (d.effect === 'poison' && e.t === 'hurt' && e.side === 'foe' && e.cause.split(', ').includes(d.name)));
+    return fired ? [{ unit: m.id, item: id }] : [];
+  });
+}
+
 /** A check node (D-0305, D-0308): the best merc in its skill tries; the outcome is immediate only (grow, shrink or fail). */
 function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const node = run.quest.nodes[idx]!;
@@ -182,7 +199,8 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   else { run.result = 'failed'; what = 'the quest fails'; }
   // the Reward screen's checks summary, from the values above (no rule reads it, no rng draw)
   (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed' });
-  (run.facts ??= []).push({ index: idx, kind: 'check', skill: node.skill, actor: m.id, passed, ends: run.result === 'failed' }); // D-0599
+  const map = run.items?.[m.id] && BATTLE_ITEM[run.items[m.id]!]?.effect === 'map' ? [{ unit: m.id, item: run.items[m.id]! }] : []; // the Map, on its carrier's check
+  (run.facts ??= []).push({ index: idx, kind: 'check', skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
   const text = `${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });

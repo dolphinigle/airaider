@@ -33,9 +33,12 @@ export function callName(s: GameState, squad: readonly string[], id: string): st
   const name = findMerc(s, id)?.name ?? id, f = name.split(' ')[0]!;
   return squad.some(x => x !== id && (findMerc(s, x)?.name ?? '').split(' ')[0] === f) ? name : f;
 }
-/** D-0599: a node speaks after it when it is one of the run's speaking nodes (D-0358), a merc went down there or a check failed. */
+/** a once-a-quest battle item (Healing draught, Smelling salts) a node's facts say was used up there */
+const usedUp = (f: NodeFacts): { unit: string; item: string }[] => (f.items ?? []).filter(x => BATTLE_ITEM[x.item]?.effect === 'draught' || BATTLE_ITEM[x.item]?.effect === 'salts');
+/** D-0599: a node speaks after it when it is one of the run's speaking nodes (D-0358), a merc went down there, a check failed or a
+ *  once-a-quest item was used up (designer 2026-11-20: items commented on "esp. when they trigger"). */
 export const speaksAfter = (s: GameState, run: Run, f: NodeFacts): boolean =>
-  dialogueNodes(s.seed, run.quest.id, run.quest.nodes.length).includes(f.index) || !!f.down?.length || (f.kind === 'check' && !f.passed);
+  dialogueNodes(s.seed, run.quest.id, run.quest.nodes.length).includes(f.index) || !!f.down?.length || (f.kind === 'check' && !f.passed) || !!usedUp(f).length;
 /** two facts records alike (the real node played as foreseen) */
 const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!a && !!b && JSON.stringify(a) === JSON.stringify(b);
 
@@ -57,8 +60,11 @@ const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly strin
   pass: { by: 'self', lines: ['That should do it.', 'There we go.', 'Easy enough.', 'Done. Move on.', 'Told you I could.'] },
   fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Sorry. I messed that up.', "Don't look at me like that.", 'Blast it all.'] },
   ends: { by: 'self', lines: ["That's as far as we go.", 'No way through. We turn back.', "I'm sorry. That's the end of it.", "It's no use. We're done.", 'That ends it, then.'] },
+  // designer 2026-11-20: a packed battle item took effect, said by its carrier
+  item: { by: 'self', lines: ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'] },
 };
-/** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). */
+/** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). A death or a
+ *  down comes first; a once-a-quest item used up after the boss's killer, an item that just fired (a bomb, a poison) after the top hitter. */
 export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
   const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
@@ -66,8 +72,10 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
     : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).filter(d => !d.dead).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
     : [
       ...(f.down ?? []).flatMap((d): [string, string][] => (d.dead ? [['fell', d.unit]] : [['down', d.unit], ['hurt', d.unit]])),
-      ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...(f.close ? [['close', f.close.unit] as [string, string]] : []),
+      ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...usedUp(f).map(x => ['item', x.unit] as [string, string]),
+      ...(f.close ? [['close', f.close.unit] as [string, string]] : []),
       ...(f.top && (f.top.share >= 0.5 || !f.down?.length) ? [['top', f.top.unit] as [string, string]] : []),
+      ...(f.items ?? []).filter(x => !usedUp(f).includes(x)).map(x => ['item', x.unit] as [string, string]),
       ...(f.flawless ? [['flawless', ''] as [string, string]] : []), ...(f.slow ? [['slow', ''] as [string, string]] : []), ['win', ''],
     ];
   const out: SpeechLine[] = [], max = alive.length === 1 ? 1 : P.ai.dialogueReplies, said = new Set<string>();
@@ -149,7 +157,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
     const id = run.items?.[u], d = id ? BATTLE_ITEM[id] : undefined;
     if (!d) return null;
     const a = answers(s, run.quest, d, u);
-    return { name: d.name, good: !!run.spent?.[u] || a.counters.length + a.helps.length > 0 };
+    return { name: d.name, good: !!run.spent?.[u] || nodes.some(n => n.items?.some(x => x.unit === u)) || a.counters.length + a.helps.length > 0 };
   };
   const end: EndTopic = result === 'win' ? (dead.size || hurt.length ? 'costly' : 'win') : result === 'retreat' ? 'retreat' : 'fail';
   const how: Record<string, string> = { win: 'how the quest went', costly: 'winning at a cost', fail: 'how the quest went wrong', retreat: 'pulling back alive' };
@@ -400,11 +408,16 @@ function say(s: GameState, run: Run, index: number, moment: 'intro' | 'before' |
  */
 const INTRO_OPEN = ['Right, off to {place}.', 'So this is the job.', "I've heard bad things about {place}.", "Let's get this done.", 'Keep your eyes open out there.', 'Easy job, they said.'];
 const INTRO_REPLY = ["Stay close and we'll be fine.", "Let's get paid.", 'Lead the way.', "I'm ready when you are.", 'Quiet now. Move.', 'Could be worse.'];
+/** designer 2026-11-20: the reply by a merc who packed a battle item, half the time (hashed) */
+const INTRO_ITEM = ['Brought something, just in case.', 'I packed a little extra.', 'Came prepared this time.', 'Got my kit. Ready.'];
 export function stockIntro(s: GameState, run: Run): SpeechLine[] {
   const place = run.quest.deal?.place ?? '', key = `${s.seed}:${run.quest.id}:intro`, sq = run.squad;
   const open = INTRO_OPEN.filter(l => place || !l.includes('{place}'));
   const out: SpeechLine[] = [{ speaker: sq[hash(key) % sq.length] ?? '', text: hashPick(`${key}:open`, open).replace('{place}', place) }];
-  if (sq.length > 1) out.push({ speaker: sq.filter(id => id !== out[0]!.speaker)[hash(`${key}:who`) % (sq.length - 1)]!, text: hashPick(`${key}:reply`, INTRO_REPLY) });
+  if (sq.length > 1) {
+    const who = sq.filter(id => id !== out[0]!.speaker)[hash(`${key}:who`) % (sq.length - 1)]!, kit = !!run.items?.[who] && hash(`${key}:kit`) % 2 === 0;
+    out.push({ speaker: who, text: hashPick(`${key}:reply`, kit ? INTRO_ITEM : INTRO_REPLY) });
+  }
   return out;
 }
 /** D-1075: the intro bubbles, said once as the first node starts. */

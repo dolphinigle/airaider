@@ -4,8 +4,8 @@ import { describe, expect, it } from 'vitest';
 import { hardGame } from './unlock-helpers';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
 import { advanceRun } from '../src/engine/quest';
-import { foresee } from '../src/engine/quest/foresee';
-import { callName, endTalk, stockAfter, stockIntro } from '../src/engine/quest/dialogue';
+import { factWords, foresee, foreseeCopy } from '../src/engine/quest/foresee';
+import { callName, endTalk, speaksAfter, stockAfter, stockIntro } from '../src/engine/quest/dialogue';
 import { applyAiText } from '../src/engine/text';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
@@ -125,6 +125,49 @@ describe('D-1075 the intro and the boss on the way home', () => {
       if (!boss?.killer) expect(all.some(t => t === 'bossEasy' || t === 'bossHard')).toBe(false);
     }
     expect([...seen].filter(t => t.startsWith('boss')).length).toBeGreaterThanOrEqual(2);
+  });
+});
+
+describe('designer 2026-11-20: mercs comment on the battle items they packed, when they take effect', () => {
+  const ITEM_LINES = ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'];
+  /** seed 1's first quest with a Healing draught, a Fire Bomb and Smelling salts packed, foreseen again with the pack */
+  function packed(): GameState {
+    const s = depart(1), run = s.quest.run!, [a, b, c] = run.squad as [string, string, string];
+    run.items = { [a]: 'draught', [b]: 'bomb-fire', [c]: 'salts' }; run.spent = {};
+    run.foreseen = foresee(s);
+    return s;
+  }
+
+  it('an item that fires is in its node facts and fact words; the real run plays as foreseen, the dice the same as the foreseeing copy', () => {
+    const s = packed(), run = s.quest.run!, [a, b] = run.squad as [string, string];
+    const copy = foreseeCopy(s).copy;
+    playAll(s);
+    expect(run.facts).toEqual(run.foreseen!.nodes);
+    expect(s.rng).toEqual(copy.rng); // the facts and words read the fight's result: no die drawn for them
+    const drank = run.facts!.find(n => n.items?.some(x => x.unit === a && x.item === 'draught'))!;
+    expect(drank).toBeTruthy();
+    expect(run.facts!.filter(n => n.items?.some(x => x.item === 'draught'))).toHaveLength(1); // once a quest
+    expect(run.facts!.filter(n => n.kind === 'fight').every(n => n.items?.some(x => x.unit === b && x.item === 'bomb-fire'))).toBe(true); // a bomb every fight
+    const words = factWords(s, drank, run.quest.bossName);
+    expect(words).toContain(`${callName(s, run.squad, a)} drank the Healing draught`);
+    expect(words).toContain(`${callName(s, run.squad, b)} threw the Fire Bomb`);
+    expect(speaksAfter(s, run, drank)).toBe(true); // a once-a-quest item used up: the node speaks
+  });
+
+  it('the stock line after it is said by the merc who used it; a down outranks it; picking it draws no die', () => {
+    const s = packed(), run = s.quest.run!, [a, b] = run.squad as [string, string];
+    const fight = (x: Partial<NodeFacts>): NodeFacts => ({ index: 0, kind: 'fight', outcome: 'win', down: [], ...x });
+    const rng = JSON.stringify(s.rng);
+    const used = stockAfter(s, run, fight({ items: [{ unit: a, item: 'draught' }] }));
+    expect(used[0]).toMatchObject({ speaker: a });
+    expect(ITEM_LINES).toContain(used[0]!.text);
+    const bomb = stockAfter(s, run, fight({ items: [{ unit: b, item: 'bomb-fire' }] }));
+    expect(bomb.some(l => l.speaker === b && ITEM_LINES.includes(l.text))).toBe(true);
+    const down = stockAfter(s, run, fight({ down: [{ unit: b, injury: 'Broken Arm', dead: false }], items: [{ unit: a, item: 'draught' }] }));
+    expect(ITEM_LINES).not.toContain(down[0]!.text);
+    expect(JSON.stringify(s.rng)).toBe(rng);
+    // the Map on its carrier's check, in words
+    expect(factWords(s, { index: 1, kind: 'check', skill: 'Survival', actor: a, passed: true, items: [{ unit: a, item: 'map' }] }, '')).toContain('used the Map');
   });
 });
 

@@ -75,7 +75,9 @@ export interface EncounterDialogue {
  * rule reads it. Fights: the outcome; who went down (their injury, `dead` the 4th), who dealt the most damage (`top`, its share of
  * the squad's) and took the most (`tank`); the survivor left lowest (`close`, its HP share, under P.ai.closeCall); `flawless` when
  * nobody went down or ended under P.ai.flawless; `slow` when the clock started; `killer` who struck the boss down. Checks: who
- * tried, whether it passed, whether the fail ended the quest.
+ * tried, whether it passed, whether the fail ended the quest. `items` (designer 2026-11-20: "mercs can comment on the battle items
+ * they bring too, esp. when they trigger"): the packed battle items that took effect there, by their carrier (a once-a-quest item
+ * used up, an attack item's shot, a poison's damage, the Map on its carrier's check); absent when none did.
  */
 export interface NodeFacts {
   index: number; kind: 'fight' | 'check';
@@ -84,6 +86,7 @@ export interface NodeFacts {
   top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
   flawless?: boolean; slow?: boolean; killer?: string;
   skill?: string; actor?: string; passed?: boolean; ends?: boolean;
+  items?: { unit: string; item: string }[];
 }
 /** D-0599: the run foreseen at departure (the whole quest played on a copy): each node's facts and how it ends. */
 export interface Foreseen {
