@@ -95,7 +95,7 @@ function Goods({ s, focus }: { s: GameState; focus: string | null }) {
 /** Who or what holds a slot: the building's picture, the merc's face, a room's or cell's occupant (else its bed or chain). */
 function SlotThumb({ s, slot }: { s: GameState; slot: RelicSlotRef }) {
   if (slot.kind === 'building') return <BuildingThumb s={s} name={slot.building} />;
-  const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
+  const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison']?.rooms[slot.index]?.occupant;
   const m = id ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id) : undefined;
   return m ? <PortraitCard m={m} size="xs" level={false} name={false} tip={[]} />
     : <span className="st-thumb sm st-thic" aria-hidden="true">{slot.kind === 'room' ? '🛏' : '⛓'}</span>;

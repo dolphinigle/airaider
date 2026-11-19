@@ -1,13 +1,13 @@
-// Dormitory and Captive Quarters (D-0318, D-0300; ui-language.md, the housing-pens stage): a grid of small square bed tiles, one per
+// Dormitory and Prison (D-0318, D-0300; ui-language.md, the housing-pens stage): a grid of small square bed tiles, one per
 // room or cell. Each tile is its occupant's PortraitCard over the room's placeholder art (the emoji stripe until the room sheet
 // ships, D-0318), with the level badge, the Morale (Terror) gauge from levelGate with the next level's tick and this week's ghost,
 // and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). A room
 // relic socket shows once room relics are open; until then one 🔒 line links to Research. The "+ Room" / "+ Cell" tile shows the
-// next one's Cost (costView) and a 🌳 link to Research, where it is bought (D-0462 item 7). The cells add the two dread chips
-// (dreadStatus), each opening its building. Every press is a listed choice or a walk through listed choices.
+// next one's Cost (costView) and a 🌳 link to Research, where it is bought (D-0462 item 7). The cells add the thralls' three need chips
+// (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, activeNodes, choices, costView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, treeOf } from '../../engine/index';
+import { NEED_GLYPH, TORTURE, activeNodes, choices, controlView, costView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { focusResearch, walkToResearch } from '../researchView';
@@ -51,7 +51,7 @@ function Bed({ s, cs, send, act, m, index, dorm, relicOpen }: Pick<ScreenProps, 
 }
 
 export function Housing({ s, cs, send, act }: ScreenProps) {
-  const dorm = s.screen.name === 'dorm', name = dorm ? 'Dormitory' : 'Captive Quarters', h = s.base.buildings[name];
+  const dorm = s.screen.name === 'dorm', name = dorm ? 'Dormitory' : 'Prison', h = s.base.buildings[name];
   const Kind = dorm ? 'Room' : 'Cell', icon = dorm ? '🛏️' : '⛓️';
   if (!h) return <section className="screen hs"><ScreenHead title={name} cs={cs} send={send} /><p className="note">🔒 Not built yet</p></section>;
   const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
@@ -70,10 +70,15 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
       {(!dorm || !relicOpen) && <div className="hs-top">
         {!dorm && dreadStatus(s).map(d => {
           const mark = d.serving ? '✓' : d.built ? '⚠' : '🔒';
-          return <Chip key={d.dread} icon={NEED_GLYPH[d.dread] ?? '⛓️'} text={`${d.dread} ${mark}`} tone={d.serving ? 'ok' : d.built ? 'warn' : 'bad'}
-            tip={[d.dread, `from the ${d.building}`, d.serving ? 'served' : d.built ? 'built, not serving: its goods or worker' : 'not built', 'Terror caps each thrall\'s level as Morale does.']}
+          return <Chip key={d.dread} icon={NEED_GLYPH[d.dread] ?? '⛓️'} text={`${d.name} ${mark}`} tone={d.serving ? 'ok' : d.built ? 'warn' : 'bad'}
+            tip={[d.name, `from the ${d.building}`, d.serving ? 'served' : d.built ? 'built, not serving (dark)' : 'not built', 'Terror caps each thrall\'s level as Morale does.']}
             onClick={() => (d.built ? openBuilding(cs, act, d.building) : toResearch(cs, act, d.building))} />;
         })}
+        {!dorm && (() => { const v = controlView(s); return <span data-testid="cells-control"><Chip icon="🔗" text={v.text} tone={v.share < 1 ? 'warn' : 'ok'}
+          tip={['Control', `the ${TORTURE}'s Thrall masters' work against the thralls' Defiance`, 'short, every thrall\'s Terror falls in proportion']}
+          onClick={() => (v.built ? openBuilding(cs, act, TORTURE) : toResearch(cs, act, TORTURE))} /></span>; })()}
+        {!dorm && byId(cs, 'pens') && <button type="button" className="btn small" data-testid="cells-pens" onClick={() => send(byId(cs, 'pens')!)}
+          {...tip(['Pens', `${s.roster.pens.length} of ${penCap(s)} captives`, 'the Prison holds the captives too'], { named: true })}>⛓ Pens {s.roster.pens.length}/{penCap(s)}</button>}
         {!relicOpen && (
           <button type="button" className="hs-lock" disabled={!research} onClick={research} data-testid="room-relics"
             {...tip([`${Kind} relics`, `${Kind} relic slots open with an upgrade on Research`, `a relic adds to its occupant's ${dorm ? 'Morale' : 'Terror'}`], { named: true })}>

@@ -7,10 +7,10 @@
 
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameEvent, GameState } from '../../engine/types';
-import { BUILDINGS, JOBS } from '../../engine/data';
+import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, needName, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
@@ -30,7 +30,7 @@ const DOORS: [string, string, string][] = [
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
-  Market: 'market', Forge: 'forge', Dormitory: 'dorm', 'Captive Quarters': 'cells', "Captives' Yard": 'pens', 'Training Ground': 'training', 'Contracts Office': 'contracts',
+  Market: 'market', Forge: 'forge', Dormitory: 'dorm', Prison: 'cells', 'Training Ground': 'training', 'Contracts Office': 'contracts',
 };
 
 /** A worker's face (it drags and clicks) or an empty slot (`free` of them collapsed into one) that takes one; an empty slot clicked
@@ -148,8 +148,8 @@ function effectChip(name: string): ReactNode {
   const d = BUILDINGS[name], need = NEED_OF[name];
   const t = [name, d?.base.text];
   if (name === 'Dormitory') return <Chip size="sm" icon={RESOURCE_GLYPH.room} text="rooms" tip={t} />;
-  if (name === 'Captive Quarters') return <Chip size="sm" icon={RESOURCE_GLYPH.cell} text="cells" tip={t} />;
-  if (need) return <Chip size="sm" icon={NEED_GLYPH[need] ?? RESOURCE_GLYPH.work} text={`serves ${need}`} tip={t} />;
+  if (name === 'Prison') return <Chip size="sm" icon={RESOURCE_GLYPH.cell} text="cells" tip={t} />;
+  if (need) return <Chip size="sm" icon={NEED_GLYPH[need] ?? RESOURCE_GLYPH.work} text={`serves ${needName(need)}${(DREADS as readonly string[]).includes(need) ? ' (thralls)' : ''}`} tip={t} />;
   if (d?.category === 'Prestige') return <Chip size="sm" icon={RESOURCE_GLYPH.prestige} text="Prestige" tone="prestige" tip={t} />;
   const goods = d?.base.goods ?? [];
   if (goods.length) return <Chip size="sm" icon={<>{goods.map(g => <GoodIcon key={g} good={g} />)}</>} text={`makes ${goods.join(', ')}`} tip={t} />;

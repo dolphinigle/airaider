@@ -148,7 +148,7 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
 
 /**
  * The choices the text UI lists and accepts (by id or number): the engine's, less the upgrade buys of a building card and of the
- * Dormitory's and Captive Quarters' grids (D-0453, D-0462 item 7: every purchase is bought on Research, `show research`; the GUI
+ * Dormitory's and Prison's grids (D-0453, D-0462 item 7: every purchase is bought on Research, `show research`; the GUI
  * cards list none either).
  */
 const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
@@ -156,7 +156,7 @@ export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(
 
 /**
  * `show <screen>` (ui-ai.md Open details): open a screen by name with the listed choices the GUI sends: `back` for the screen's
- * home, or its open choice; from a planning sub-screen with neither (the Dormitory's or Captive Quarters' grid: their hint names
+ * home, or its open choice; from a planning sub-screen with neither (the Dormitory's or Prison's grid: their hint names
  * `show research <building>`), `back` and then that screen's open choice, as the GUI's Housing tile links to Research (D-0463
  * item 7). `go` applies one choice. Null when no listed choice reaches it.
  */

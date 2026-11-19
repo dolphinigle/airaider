@@ -1,8 +1,8 @@
-/* Dormitory, Captive Quarters and Pens (ui-language.md sections 3 and 8; the housing-pens stage): the bed-tile grid, the dread
+/* Dormitory, Prison and Pens (ui-language.md sections 3 and 8; the housing-pens stage): the bed-tile grid, the dread
    chips, the "+ Room" tile; the Pens' head strip, the Captive buyer cards and the captive cards. Tokens only (tokens.css); the kit
    parts keep their own look (kit.css). */
 
-/* ---------------------------------------------------------------- Dormitory and Captive Quarters */
+/* ---------------------------------------------------------------- Dormitory and Prison */
 .hs-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .hs-lock { display: inline-flex; align-items: center; gap: var(--s1); padding: var(--s1) var(--s3); border: 1px dashed var(--edge); border-radius: var(--r-pill);
   background: var(--card); color: var(--muted); font: 600 var(--t-sm) var(--body); cursor: pointer; }

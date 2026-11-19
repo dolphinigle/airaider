@@ -149,7 +149,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
             {card && <span className="rs-tcard" data-testid="rs-card"><IconBtn icon="⋯" size="sm" tip={[`${t.building}: card`]} c={card} send={send} /></span>}</h3>
           <p className="rs-role">{t.role}</p>
           {treeJob(t.building) && <p className="rs-job" data-testid="rs-job"><span aria-hidden="true">👤</span> {jobLine(t.building)} <JobWhoIcons j={treeJob(t.building)!} small /></p>}
-          {(t.building === 'Dormitory' || t.building === 'Captive Quarters') && <ul className="rs-limits" data-testid="rs-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, t.building) && <li className="warn">{pastCapText(s, t.building)}</li>}</ul>}
+          {(t.building === 'Dormitory' || t.building === 'Prison') && <ul className="rs-limits" data-testid="rs-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, t.building) && <li className="warn">{pastCapText(s, t.building)}</li>}</ul>}
           {built && (
             <div className="rs-key">
               <span className="rs-klabel">{k.icon} {k.kind === 'goods' ? 'a week' : `${k.label}${k.unit ? ` ${k.unit}` : ''}`}</span>

@@ -300,7 +300,7 @@ export function SlotGuide({ s }: { s: GameState }) {
 
 const housingOf = (s: GameState, slot: RelicSlotRef): Merc | undefined => {
   if (slot.kind === 'building') return undefined;
-  const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
+  const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison']?.rooms[slot.index]?.occupant;
   return id ? unitOf(s, id) : undefined;
 };
 const KIND_MARK: Record<RelicSlotRef['kind'], string> = { building: '', room: '🛏', cell: '⛓' };

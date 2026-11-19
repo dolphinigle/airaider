@@ -53,7 +53,7 @@ function treeLines(s: GameState, t: RTree): string[] {
   if (tj) out.push(`👤 ${jobLine(t.building)} (${jobWho(tj).text})`); // the GUI's Job line under the role, its who icons as words (D-0842, D-0844)
   const key = keyText(t), full = t.state === 'built' ? `${t.stepName}: full at ${r1(gaugeScale(s, t.building))}` : '';
   out.push([key, full, `${t.ready} ready`, t.gate ? `research ${t.gate}` : ''].filter(Boolean).join(' · '));
-  if (t.building === 'Dormitory' || t.building === 'Captive Quarters') out.push(`Limits: ${limitLines(s).join(' · ')}${pastCapText(s, t.building) ? ` · ${pastCapText(s, t.building)}` : ''}`); // D-0813, D-0809 point 3
+  if (t.building === 'Dormitory' || t.building === 'Prison') out.push(`Limits: ${limitLines(s).join(' · ')}${pastCapText(s, t.building) ? ` · ${pastCapText(s, t.building)}` : ''}`); // D-0813, D-0809 point 3
   for (const r of t.rows) {
     if (r.step) out.push(nodeLine(r.step).replace(`${r.step.icon} `, ''));
     else out.push(r.name);

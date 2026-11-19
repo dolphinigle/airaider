@@ -3,14 +3,14 @@
 // Prestige in use chip (its Drawer holds Disable and Enable), 🌳 Upgrades (Research) and ⋯ (the theme, Rest). The hero: the current
 // step's art and the key number from buildingKey on a Gauge (last week, this week's projection as the ghost, so a worker added moves
 // it at once), the goods it makes, its toggles and its relic socket. Then the workers (JobSlots), a production building's tiles and
-// its crop cards (D-0549, Tiles.tsx), the War Room's Hunt for toggles, and the Captives' Yard's pens or the Training Pit's lessons.
+// its crop cards (D-0549, Tiles.tsx), the War Room's Hunt for toggles, and the Captive Yard's pens or the Training Pit's lessons.
 // Display only: every press is a listed choice (or the outside-choice theme and makeUntil commands); every number is the engine's.
 
 import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
-import { OFFICE, P, PIT, RESOURCE_GLYPH, TORTURE, YARD, handling, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, timesText
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, timesText
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -77,7 +77,7 @@ function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) 
 function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }) {
   const k = buildingKey(s, name), note = workNote(k, assignAdd(cs, name));
   const big = k.kind === 'need'
-    ? <span className={`bs-big${k.serves ? '' : ' short'}`}><span className="bs-ic" aria-hidden="true">{k.serves ? k.icon : '❗'}</span><span className="bs-word">{k.serves ? `serves ${k.need}` : `${k.need} not served`}</span></span>
+    ? <span className={`bs-big${k.serves ? '' : ' short'}`}><span className="bs-ic" aria-hidden="true">{k.serves ? k.icon : '❗'}</span><span className="bs-word">{k.serves ? `serves ${needName(k.need ?? '')}` : `${needName(k.need ?? '')} not served`}</span></span>
     : k.kind === 'housing'
       ? <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.value}/{k.slots}</span></span>
       : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.kind === 'goods' && k.goods[0] ? <GoodIcon good={k.goods[0].good} /> : k.icon}</span><span className="bs-n">{k.kind === 'goods' ? '+' : ''}<CountUp n={k.value} /></span>{k.kind !== 'prestige' && <span className="bs-unit">/ wk</span>}
@@ -266,10 +266,10 @@ function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Cho
   );
 }
 
-/** D-0428: the Captives' Yard's pens (faces on Pips, the door to the Pens screen) and the Training Pit's captive lessons. */
+/** D-0428, D-1063: the Prison's pens (faces on Pips, the door to the Pens screen) and the Training Pit's captive lessons. */
 function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [at, setAt] = useState<HTMLElement | null>(null), [who, setWho] = useState<string | null>(null);
-  if (name === YARD) {
+  if (name === PENS) {
     const pens = byId(cs, 'pens'), n = s.roster.pens.length, cap = penCap(s);
     return (
       <Panel title="Pens" icon="⛓️" right={<ChoiceBtn c={pens} send={send} kind="small go">Open ▸</ChoiceBtn>} testid="yard-pens">
@@ -408,7 +408,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         {name === 'Inn' && <WantedNotice s={s} cs={cs} send={send} />}
         <Captives s={s} name={name} cs={cs} send={send} />
         {name === YARD && <WardPanel s={s} cs={cs} send={send} />}
-        {name === TORTURE && (() => { const h = handling(s); return <Panel className="bs-office" testid="handling"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">One Thrall master (a merc) handles {P.captives.thrallsPerMaster} thralls; with fewer, every thrall&apos;s Discipline falls in proportion.</p></Panel>; })()}
+        {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>
     </section>

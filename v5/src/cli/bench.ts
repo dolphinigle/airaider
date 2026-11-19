@@ -11,10 +11,10 @@
 
 import { RARITY, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
-import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
 import { goodValue, isDread, isProduction, itemDrawShare, itemPoints, rationDraw, needItems } from '../engine/base/tree';
-import { freeCells, freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
+import { controlShare, defianceSum, freeCells, freeRooms, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -181,7 +181,7 @@ interface SeedRun { unlocks: { beds: number | null; forge: number | null }; seed
 
 const wpOf = goodValue; // D-0800: goods in WP at the one value the engine prices them at
 /** E-0363 (D-0916): the goods the Morale and dread tiers above tier 1 draw (the upper Morale goods: made at home or bought). */
-const MORALE_GOODS = new Set([...NEEDS, 'Keep', 'Discipline'].flatMap(n => needItems(n).filter(i => i.tier >= 2).flatMap(i => i.goods)));
+const MORALE_GOODS = new Set([...NEEDS, ...DREADS].flatMap(n => needItems(n).filter(i => i.tier >= 2).flatMap(i => i.goods)));
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
 const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -290,7 +290,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     }
     for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
     // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
-    if (finds.pensWeek == null && r.state.base.buildings["Captives' Yard"]) finds.pensWeek = r.state.week;
+    if (finds.pensWeek == null && r.state.base.buildings.Prison) finds.pensWeek = r.state.week;
     if (finds.forgeWeek == null && forgeOpen(r.state)) finds.forgeWeek = r.state.week; // D-0802: the Forge's week (built)
     const wr = r.state.base.buildings['War Room']?.nodes; // D-0804: the weeks the War Room's board upgrades were bought
     if (finds.hardWeek == null && (wr?.[HARD_NODE] ?? 0) > 0) finds.hardWeek = r.state.week;
@@ -512,14 +512,14 @@ function unitsTable(runs: SeedRun[]): string {
 /** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits under it); D-0840: the levels the
  *  overage takes off (0 within the limit); blocked (E-0355: a met recruit waits while no merc fits: the limit no longer blocks a hire,
  *  D-0839, but the auto-player holds to it); rooms full (no free room though the limit would let one more merc in); the Thrall masters
- *  who worked last week, the thralls and the handled share. */
+ *  Control they gave last week, the thralls' Defiance and the share of their Terror held (D-1063). */
 interface ManSeen { used: number; limit: number; full: boolean; lost: number; blocked: boolean; roomsFull: boolean; cellsFull: boolean; masters: number; thralls: number; share: number }
 function manSeen(s: GameState): ManSeen {
-  const masters = s.base.masters ?? 0, thralls = s.roster.thralls.length, full = !manpowerFits(s, 'merc');
+  const masters = Math.round((s.base.control ?? 0) * 10) / 10, thralls = s.roster.thralls.length, full = !manpowerFits(s, 'merc');
   const blocked = full && s.roster.met.some(m => !m.captive), roomsFull = !full && freeRooms(s) <= 0;
   // E-0357 (D-0854): the cells full with a captive waiting in the pens while the limit would take one more thrall
-  const cellsFull = !!s.base.buildings['Captive Quarters'] && manpowerFits(s, 'thrall') && freeCells(s) <= 0 && s.roster.pens.length > 0;
-  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: levelsLost(s), blocked, roomsFull, cellsFull, masters, thralls, share: handledShare(masters, thralls) };
+  const cellsFull = !!s.base.buildings['Prison'] && manpowerFits(s, 'thrall') && freeCells(s) <= 0 && s.roster.pens.length > 0;
+  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: levelsLost(s), blocked, roomsFull, cellsFull, masters, thralls, share: controlShare(s.base.control ?? 0, defianceSum(s)) };
 }
 /** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit,
  *  D-0840: weeks over it and the most points over. */
@@ -527,11 +527,11 @@ function manpowerTable(runs: SeedRun[]): string {
   return runs.map(r => {
     if (!r.weeks.some(x => x.man)) return `seed ${r.seed}: no manpower figures (a run from before D-0813)`;
     const at = [20, 60, 120, 240].map(wk => r.weeks.find(x => x.week === wk)).filter((x): x is WeekSeen => !!x)
-      .map(x => `wk${x.week} ${r1(x.man.used)}/${r1(x.man.limit)} (masters ${x.man.masters}/thralls ${x.man.thralls}, handled ${pct(x.man.share)})`);
+      .map(x => `wk${x.week} ${r1(x.man.used)}/${r1(x.man.limit)} (Control ${x.man.masters}/thralls ${x.man.thralls}, Terror held ${pct(x.man.share)})`);
     const full = r.weeks.filter(x => x.man.full).length, over = r.weeks.filter(x => x.man.used > x.man.limit + 1e-9);
     const most = over.reduce((a, x) => Math.max(a, x.man.used - x.man.limit), 0);
     const unh = r.weeks.filter(x => x.man.thralls > 0 && x.man.share < 1 - 1e-9).length;
-    return `seed ${r.seed}: ${at.join(' · ')} · at or over the limit ${full} wk · over it ${over.length} wk (most ${r1(most)} over) · weeks with thralls unhandled ${unh}`;
+    return `seed ${r.seed}: ${at.join(' · ')} · at or over the limit ${full} wk · over it ${over.length} wk (most ${r1(most)} over) · weeks with thralls under-held (Control short) ${unh}`;
   }).join('\n') + '\n' + manpowerBands(runs);
 }
 /** E-0355: by band, all seeds: the share of seed-weeks at the manpower limit, with a met recruit waiting at it, with the rooms (not the limit) full. */
@@ -684,7 +684,7 @@ function leansLine(xs: LeansSeen[]): string {
 }
 
 /**
- * D-0428, BT-011 (numbers untuned): what the pens did, all seeds: where the Captives' Yard stood, captives held, the skill XP the
+ * D-0428, BT-011 (numbers untuned): what the pens did, all seeds: where the Captive Yard stood, captives held, the skill XP the
  * Pit taught them, captives sold at the Market floor, sold to a Captive buyer, upgraded to thralls, the captive tickets bought at
  * the Market, and the gold they brought net of those tickets.
  */
@@ -693,7 +693,7 @@ function pensTable(runs: SeedRun[]): string {
   const weeks = runs.reduce((a, r) => a + r.weeks.length, 0), gold = sum(p => p.soldGold + p.buyerGold - p.boughtGold);
   const first = runs.map(r => r.weeks.find(w => (w.log.pens ?? 0) > 0)?.week).filter((x): x is number => x != null);
   return [
-    `Captives' Yard built on ${runs.filter(r => r.final.base.buildings["Captives' Yard"]).length} of ${runs.length} seeds · first captive held (median week) ${first.length ? median(first) : '-'} · captives held at the end ${last.map(w => w?.log.pens ?? 0).join(' ')} · thralls at the end ${last.map(w => w?.log.thralls ?? 0).join(' ')}`,
+    `Prison (pens) built on ${runs.filter(r => r.final.base.buildings.Prison).length} of ${runs.length} seeds · first captive held (median week) ${first.length ? median(first) : '-'} · captives held at the end ${last.map(w => w?.log.pens ?? 0).join(' ')} · thralls at the end ${last.map(w => w?.log.thralls ?? 0).join(' ')}`,
     `trained at the Pit ${sum(p => p.xp)} skill XP (${last.map(w => w?.pens.xp ?? 0).join(' ')} by seed) · sold ${sum(p => p.sold)} (${sum(p => p.soldGold)} gold) · to a Captive buyer ${sum(p => p.buyer)} (${sum(p => p.buyerGold)} gold) · broken into thralls ${sum(p => p.upgraded)} · won over into mercs ${sum(p => p.wonOver)} · thralls back to the pens ${sum(p => p.toPens)} · captive tickets bought at the Market ${sum(p => p.bought)} (${sum(p => p.boughtGold)} gold) · gold from captives net of those ${gold} (${r1(gold / Math.max(1, weeks))} a week over all weeks)`,
   ].join('\n');
 }

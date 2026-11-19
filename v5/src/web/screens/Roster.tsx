@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, handling, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, styleText, trainedLevel, unitStar } from '../../engine/index';
+import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, styleText, trainedLevel, unitStar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -126,7 +126,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
         {!pens && held > 0 && <span data-testid="roster-captives"><Chip icon="🔒" n={held} tip={['Captives', `${num(held)} held in the pens`, 'open the pens from the base']} /></span>}
         {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
       </div>
-      {shown === ro.thralls && (() => { const h = handling(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-handling">🔗 {h.text}</p>; })()}
+      {shown === ro.thralls && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control">🔗 {h.text}</p>; })()}
       <div className="ro-grid" data-testid="roster-cards">
         {sort(shown).map(m => <Card key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}
       </div>

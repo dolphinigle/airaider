@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, goodLevel, levelCap, levelText, handling, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
+import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -88,7 +88,7 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
   const streak = need === 'Food' || need === 'Drink' ? Math.max(0, ...s.roster.mercs.flatMap(m => hungerStatus(m).filter(h => h.need === need).map(h => h.streak))) : 0;
   const goods = served.slice(0, 6).map(i => `${i.label}${i.goods.length ? ` ${i.goods.map(g => `${goodGlyph(g)} ${num(s.stock[g] ?? 0)}`).join(' ')}` : ''}`);
   const lines = [
-    `${icon} ${need}`,
+    `${icon} ${needName(need)}${isDread(need) ? " (thralls)" : ""}`,
     `score now ${num(sc.now)} → ${num(sc.projected)} after this week`,
     b ? null : `Build the ${bname}`,
     ...(b ? k.tip.slice(1) : []),
@@ -103,8 +103,8 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
       <span className="nd-ring">
         <ScoreDial frac={all.length ? served.length / all.length : 0} score={num(sc.projected)} tone={short ? 'bad' : isDread(need) ? 'terror' : 'morale'} />
         <span className="nd-icon" aria-hidden="true">{icon}</span>
-        {short && <span className="nd-badge"><Badge kind="short" tip={[`${need} not served`]} /></span>}
-        {!short && free && <span className="nd-badge"><Badge kind="new" tip={[`${need} met free this week`]} /></span>}
+        {short && <span className="nd-badge"><Badge kind="short" tip={[`${needName(need)} not served`]} /></span>}
+        {!short && free && <span className="nd-badge"><Badge kind="new" tip={[`${needName(need)} met free this week`]} /></span>}
         {!short && drain > 1 && !free && <span className="nd-badge"><Badge kind="warn" tip={[`draws ×${num(drain)} this week`]} /></span>}
       </span>
       {moved && <span className="nd-delta"><Delta from={sc.now} to={sc.projected} /></span>}
@@ -193,7 +193,7 @@ function NeedDrawer({ s, need, onClose, ...p }: { s: GameState; need: string; on
   // research-screen.md "Links in": a need opens its building on Research (its ▲N: what can be bought there now)
   const home = NEED_BUILDING[need as keyof typeof NEED_BUILDING], up = home ? buildingTree(s, home).ready : 0;
   return (
-    <Drawer open onClose={onClose} title={need} icon={NEED_GLYPH[need]} testid="need-drawer">
+    <Drawer open onClose={onClose} title={needName(need)} icon={NEED_GLYPH[need]} testid="need-drawer">
       {home && <button type="button" className="btn small nd-up" data-testid="need-research" onClick={() => { focusResearch(laneOf(home), home); walkToResearch(p.cs, p.act); }}
         {...tip(['Upgrades', home, up ? `▲${up} can be bought now` : 'Open its tree on Research'], { named: true })}>🌳 {home}{up ? ` ▲${up}` : ''}</button>}
       {goods.length
@@ -279,7 +279,7 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
           tip={['Terror', `now ${num(terror)} → ${num(proj)} after this week`, top != null ? `the highest next level needs ${num(top)}` : 'top level']} />
         <span className="lv-marr"><MoraleArrow now={terror} after={proj} /></span>
       </div>
-      {(() => { const h = handling(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-handling">🔗 {h.text}</p>; })()}
+      {(() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Torture Chamber\'s Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {h.text}</p>; })()}
       <div className="lv-faces">
         {gs.map(({ m, g }) => {
           const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);

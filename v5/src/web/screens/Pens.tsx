@@ -14,7 +14,7 @@ import { useState } from 'react';
 import type { CaptiveOffer, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
-  PIT, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, captiveWardNote, freeCells, freePens, penCap, pensFull, pensLines,
+  PIT, PENS, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, captiveWardNote, freeCells, freePens, penCap, pensFull, pensLines,
   pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, weeksText,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice } from '../look';
@@ -29,7 +29,7 @@ import { SkillIcon } from '../SkillIcon';
 import { WardButtons, WardPanel } from './Ward';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
-const QUARTERS = 'Captive Quarters';
+const QUARTERS = 'Prison';
 const WHO = ['race', 'gender'];
 /** "3 weeks" → "3 wk", "99+ weeks" → "99+ wk" (weeksText's own cap); null: the skill is at its top. */
 const wk = (w: number | null): string => (w == null ? '⤒' : `${weeksText(w).replace(/ weeks?$/, '')} wk`);
@@ -135,7 +135,7 @@ function Buyer({ s, o, go }: { s: GameState; o: CaptiveOffer; go?: () => void })
 export function Pens({ s, cs, send, act }: ScreenProps) {
   const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train one skill at the ${PIT}, sell at the Market floor, fill a Captive buyer, or have the ${YARD}'s Warden break one into a thrall or win it over into a merc.`, 'A thrall can come back to the pens for free.'];
   const title = <>Pens <span className="pn-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
-  if (!pensOpen(s)) return <section className="screen pn" data-testid="pens"><ScreenHead title={title} cs={cs} send={send} /><p className="note" {...tip([pensLines(s)[0]])}>🔒 Build the {YARD}</p></section>;
+  if (!pensOpen(s)) return <section className="screen pn" data-testid="pens"><ScreenHead title={title} cs={cs} send={send} /><p className="note" {...tip([pensLines(s)[0]])}>🔒 Build the {PENS}</p></section>;
   const ro = s.roster, pit = s.base.buildings[PIT], xp = pitXp(s), seated = pitStudents(s).length, seats = seated + pitSeatsFree(s);
   const cells = s.base.buildings[QUARTERS] ? freeCells(s) : null, waiting = pensWaiting(s), bs = captiveBuyers(s), back = cs.filter(c => c.cmd.t === 'toPens');
   const strangers = ro.met.filter(m => m.captive).length;
@@ -143,11 +143,11 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
   return (
     <section className="screen pn" data-testid="pens">
       <ScreenHead title={title} cs={cs} send={send} right={<span className="pn-strip">
-        <Pips n={ro.pens.length} max={penCap(s)} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Pens', `${ro.pens.length} of ${penCap(s)} held`, `${freePens(s)} free`, `the ${YARD}'s next step adds more`]} />
+        <Pips n={ro.pens.length} max={penCap(s)} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Pens', `${ro.pens.length} of ${penCap(s)} held`, `${freePens(s)} free`, `the ${PENS}'s next step adds more`]} />
         {pit
           ? <Chip icon="🎯" n={`+${xp}`} text="✦" tone={xp > 0 ? 'xp' : 'warn'} tip={[PIT, `${seated} of ${seats} lesson seats taken`, `${xp} skill XP a week each, from the Trainers' work`, xp <= 0 ? 'no Trainer at work: lessons pause' : null]} />
           : <Chip icon="🎯" n="🔒" tip={[PIT, 'not built', 'build it to train captives\' skills']} onClick={researchPit} />}
-        <Chip icon="⛓" n={cells == null ? '🔒' : cells} text={cells == null ? undefined : 'free'} short={cells != null && cells <= 0} tip={['Free cells', cells == null ? 'no Captive Quarters' : `${cells} free in the Captive Quarters`, 'a broken captive takes one']} />
+        <Chip icon="⛓" n={cells == null ? '🔒' : cells} text={cells == null ? undefined : 'free'} short={cells != null && cells <= 0} tip={['Free cells', cells == null ? 'no Prison' : `${cells} free in the Prison`, 'a broken captive takes one']} />
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}
       </span>} />

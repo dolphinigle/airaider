@@ -596,7 +596,7 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table
     const lv = supported(m), was = supported(m, before), lost = overLost(m); // D-0840: the level it supports after the manpower overage
-    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${lv}${lost ? `, ${lost} fewer: over the manpower limit` : ''}${lv !== was ? `, was ${was}` : ''}).` });
+    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)}${m.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short of the thralls' Defiance)` : ''} (supports Lv ${lv}${lost ? `, ${lost} fewer: over the manpower limit` : ''}${lv !== was ? `, was ${was}` : ''}).` });
   }
 }
 

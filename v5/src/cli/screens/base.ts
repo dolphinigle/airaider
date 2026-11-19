@@ -3,9 +3,9 @@
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { traitMoraleOf } from '../../engine/base/week';
-import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS } from '../../engine/data';
+import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
+  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents, wardLines,
@@ -179,7 +179,7 @@ const BUILDING: Render = s => {
   for (const j of JOBS[b.name]!) if (whoRefusedText(s, j)) out.push(`  ${j.name}: ${whoRefusedText(s, j)}`); // D-0842: whom the Job's assign list leaves out, and why
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
-  if (b.name === TORTURE) out.push(`  ${handling(s).text} (one Thrall master, a merc, handles ${P.captives.thrallsPerMaster}; with fewer, every thrall's Discipline falls in proportion)`); // D-0812 point 3
+  if (b.name === TORTURE) out.push(`  ${controlView(s).text} (Control = ${P.captives.controlPerWp} x the Thrall masters' work here; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063
   out.push(...tileLines(s, b, cs));
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]), items = toggles.filter(n => n.item), outs = toggles.filter(n => !n.item);
   if (items.length) out.push(`  Toggles: ${items.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
@@ -207,7 +207,8 @@ const BUILDING: Render = s => {
     if (hint.length) out.push(`  Notices: ${hint.join(' · ')}`);
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
-  if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`, ...wardLines(s).map(l => `  ${l}`)); // D-0428; D-0857: the Warden's pair
+  if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428, D-1063: the pens are the Prison's
+  if (b.name === YARD) out.push(...wardLines(s).map(l => `  ${l}`)); // D-0857: the Warden's pair
   if (b.name === PIT) { // D-0428: the Pit's captive lessons (cpt / cpx choices below)
     const seated = pitStudents(s);
     out.push(`  Captive lessons: ${seated.length}/${P.captives.pitSeats} seats, about ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} a WP of the Trainer's output): ${seated.map(c => `${c.name} ${c.pitSkill} ${c.skills[c.pitSkill!]?.level ?? '?'}${captiveLesson(s, c).why ? ` (paused: ${captiveLesson(s, c).why})` : ''}`).join(', ') || 'none'}${s.roster.pens.length ? '' : ' (no captives in the pens)'}`);
@@ -255,7 +256,7 @@ const TRAINING_SCREEN: Render = s => {
   return out;
 };
 
-const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
+const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
   const h = s.base.buildings[name];
   if (!h) return [`${name}: not built`];
   const kind = name === 'Dormitory' ? 'room' : 'cell', cap = housingCap(s, name);
@@ -270,13 +271,13 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);
   if (st) out.push(`  next ${kind}: ${costText(st.cost, s)}${st.blocked ? ` · ${st.blocked}` : ''}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · bought on Research (show research ${name})`); // D-0462 item 7; D-0809 point 3
   out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
-  if (name === 'Captive Quarters') out.push(terrorLine(s));
+  if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a Prison tier)`, terrorLine(s)); // D-1063: the pens are the Prison's
   return out;
 };
 
 /** E-0043 r8b: where Terror comes from, and what is missing (base's dreadStatus). */
 export const terrorLine = (s: GameState): string =>
-  `  Terror (caps each thrall's level as Morale does): ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}`;
+  `  Terror (caps each thrall's level as Morale does): ${dreadStatus(s).map(d => `${d.name} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (dark)' : 'not built'}`).join(' · ')} · ${controlView(s).text}`;
 
 /**
  * The shortage warning before End week (base.md Open details "Shortage"): base's needsShort, this week's baskets and rations
@@ -298,7 +299,7 @@ const NEEDS_SCREEN: Render = s => {
     // D-0449..D-0451: the ration, leave and Medicine notes (the engine's needNotes, the GUI's Needs row says the same)
     const notes = needNotes(s, need, unmet[need]).map(x => ` · ${x}`).join(''); // D-0546: the mercs it leaves unmet this week
     const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
-    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${notes}${ev}`;
+    return `${needName(need)} · ${bname}: ${state}${items ? ` · ${items}` : ''}${notes}${ev}`;
   };
   // D-0591: the base's mean Morale (Terror) and the sources it adds up from, after this week as planned (the GUI's Needs head)
   const bd = (who: 'mercs' | 'thralls'): string | null => {
@@ -307,7 +308,7 @@ const NEEDS_SCREEN: Render = s => {
   };
   for (const x of [bd('mercs'), bd('thralls')]) if (x) out.push(x);
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
-  if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${handling(s).text}`); // D-0812 point 3
+  if (s.roster.thralls.length || s.base.buildings['Prison']) out.push('Needs (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${controlView(s).text}`); // D-1063
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   // D-0931: each served good's spending level, a bar from its own tier to 4 (# set, + open to raise, . locked until a portions node)
@@ -319,17 +320,17 @@ const NEEDS_SCREEN: Render = s => {
     if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : `buy ${PORTIONS_NAME(2)} to raise`}):`, ...rows);
   }
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
-  out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');
+  out.push(tab ? `${(DREADS as readonly string[]).includes(tab) ? "Thralls' " : ''}${needName(tab)} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');
   for (const m of units) {
     const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the unmet needs' penalties, D-0546)
     const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0);
     const traits = m.thrall ? 0 : traitMoraleOf(m), rest = m.morale - needSum - traits;
     const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
-    const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/unmet ${sign(rest)}${m.unmet?.length ? ` (no ${m.unmet.join(', no ')})` : ''}`] : [])].join(', ') || 'none';
+    const scores = [...Object.entries(m.needs).map(([k, v]) => `${needName(k)} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`${m.thrall ? 'relic/Control' : 'relic/unmet'} ${sign(rest)}${m.unmet?.length ? ` (no ${m.unmet.join(', no ')})` : ''}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
     const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${!hasAccess(s, m.id, g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
-    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${supported(m)} · ${tab ? acc : scores}`);
+    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${supported(m)}${m.thrall ? ` · Defiance ${r1(defianceOf(m))}` : ''} · ${tab ? acc : scores}`);
   }
   return out;
 };
@@ -374,6 +375,6 @@ const PRESTIGE: Render = s => {
 };
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
-  base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),
+  base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Prison'),
   needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY,
 };

@@ -3,7 +3,7 @@
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, handling, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
+  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   roomEffectText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
   healFeeText, forgeStep, ticketFrom, relicSlotState, starRarity,
@@ -50,6 +50,7 @@ function moraleLines(s: GameState, m: Merc): string[] {
     `  ${ms.stat} after this week, where it comes from:`,
     ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
     ...(ms.over ? [`    👥 ${ms.over} (-${ms.lost} Lv)`] : []), // D-0840
+    ...(m.thrall ? [`    Defiance ${r1(defianceOf(m))} (by its earned Lv ${m.level}; the thralls' Defiance against the Torture Chamber's Control: ${controlView(s).text})`] : []), // D-1063
     `    Total ${moraleArrowText(ms.now, ms.total)} · supports Lv ${ms.support}${ms.level >= P.roster.maxLevel ? ' (top level)' : ms.need == null ? ` · Lv ${ms.level + 1} out of reach while over the limit` : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
   ];
 }
@@ -102,7 +103,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
 
 /** D-0427, D-1022: the unit card's one relic slot, its room's (a thrall's cell's): the Type it takes, the wants, the relic in it and what it gives, what does not fit. */
 function slotLines(s: GameState, m: Merc): string[] {
-  const h = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const h = s.base.buildings[m.thrall ? 'Prison' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const where = m.thrall ? 'Cell' : 'Room', out: string[] = [];
   const room: RelicSlotRef | null = i >= 0 ? { kind: m.thrall ? 'cell' : 'room', index: i } : null;
   const rr = room && relicIn(s, room);
@@ -114,7 +115,7 @@ function slotLines(s: GameState, m: Merc): string[] {
 export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   roster: s => [
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
-    ...(s.roster.thralls.length ? ['Thralls:', `  ${handling(s).text}`, ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []), // D-0812 point 3
+    ...(s.roster.thralls.length ? ["Thralls:", `  ${controlView(s).text}`, ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []), // D-1063
     ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
     ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause === 'hunger' ? 'left: Food short' : f.cause === 'thirst' ? 'left: Drink short' : f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],

@@ -1,4 +1,4 @@
-// D-0857, D-0859: the Captives' Yard's Warden and Captive place as a panel (the Yard's card and the Pens screen). The Warden's face
+// D-0857, D-0859: the Captive Yard's Warden and Captive place as a panel (the Yard's card and the Pens screen). The Warden's face
 // (or an empty Slot, "mercs only"), the captive's face (or an empty Slot, "captives only"), the order, the progress as a Gauge with
 // its weeks written beside it, the lock, and the unlock button (a confirm with its loss first). Every word is the engine's
 // (wardLines, wardProgress, lockText); the CLI prints the same lines (text parity). The per-captive break / win over buttons sit on

@@ -10,6 +10,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ATTRS, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
+  controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, relicSlotState, type StarUpRow,
@@ -136,8 +137,8 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
     g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
-    `${terror ? 'dreads' : 'needs'} ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}`,
-    terror ? 'Shared: the cells\' dreads serve every thrall alike' : null,
+    `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}`,
+    terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
   const up = g.ready ? levelUpPreview(s, m) : null, d = (ic: string, [a, b]: [number, number]): string => `${ic} ${num(a)} → ${num(b)}`;
   const missing = g.blockedBy === 'xp' ? `✦ ${num(x.xp)} / ${num(x.need ?? 0)}` : g.blockedBy === 'morale' && g.need != null ? `${icon} ${num(g.morale)} / ${num(g.need)}` : null;
@@ -292,8 +293,8 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
 /** A room (cell) socket; a closed one locked with the asked Type's picture and 🔒, what opens it written beside it (relicSlotState). */
 const upFirst = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
-  const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
-  const where = m.thrall ? 'Captive Quarters' : 'Dormitory';
+  const housing = s.base.buildings[m.thrall ? 'Prison' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const where = m.thrall ? 'Prison' : 'Dormitory';
   if (ri < 0) return <span className="rsock" data-testid="relic-socket"><Slot state="locked" size="sm" label="No room" tip={[m.thrall ? 'No cell' : 'No room']} /></span>;
   const slot: RelicSlotRef = { kind: m.thrall ? 'cell' : 'room', index: ri };
   if (slotOpen(s, slot)) return <RelicSocket s={s} cs={cs} send={send} slot={slot} />;
@@ -494,7 +495,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Who s={s} m={m} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
-          {lock && <p className="warnline" data-testid="merc-lock">🔒 {lock} (unlock it on the {"Captives' Yard"} card or Pens: the progress resets)</p>}
+          {lock && <p className="warnline" data-testid="merc-lock">🔒 {lock} (unlock it on the {"Captive Yard"} card or Pens: the progress resets)</p>}
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <Bio m={m} />
