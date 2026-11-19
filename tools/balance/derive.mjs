@@ -395,7 +395,10 @@ function deriveOnce(C) {
   D.pace = LEVELS.map(L => { const t = tierOf(L); return L > T.SOFT_CAP ? 0 : (D.count[t - 1].all * T.BOUGHT) / tierLevels(t).length / D.treePer[t - 1]; }); // D-1058: the tree's purchases at the tree rate
   // D-1046 (the designer: "level 2 should be achieved after two quests not three", then "lv 2 should be from week 2?"): Lv 1 lasts
   // LV1_QUESTS weeks for the whole company, home workers included (a quest a week); the tier's other levels share the rest of its weeks
-  { const t1 = tierLevels(1), rest = (t1.length * D.pace[0] - T.LV1_QUESTS) / (t1.length - 1); t1.forEach(L => { D.pace[L - 1] = L === 1 ? T.LV1_QUESTS : rest; }); }
+  // D-1077: a set level's weeks = its quests x the weekly quest's XP multiplier over the easy one's (a home worker's week is the easy quest's XP)
+  { const t1 = tierLevels(1), set = Object.fromEntries(Object.entries(T.LEVEL_QUESTS).map(([L, q]) => [L, q * (T.QUEST[weeklyQuest(+L).d].mult / T.QUEST.easy.mult)]));
+    const free = t1.filter(L => set[L] == null), rest = (t1.length * D.pace[0] - sum(Object.values(set))) / free.length;
+    t1.forEach(L => { D.pace[L - 1] = set[L] ?? rest; }); }
   D.weeks = D.pace.map((w, i) => (i + 1 === T.SOFT_CAP ? w * T.GRIND : w));
   D.reach = LEVELS.map((L, i) => sum(D.weeks.slice(0, i))); // the week a level is reached
   D.length = sum(D.weeks);

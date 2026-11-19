@@ -128,9 +128,12 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   HEAL_WEEKS: 0.5,                                           // an injury's treatment costs this share of a merc's week (it is inside the quest's pay)
   WAGE_SHARE: 0.1,                                           // wages take about this share of progress at the T2 middle level
   // ---- XP (the engine's weekly XP numbers stay; XP to next is derived from the weeks a level)
-  // Lv 1 lasts this many weeks (a quest a week), home workers included: the designer, "level 2 should be achieved after two quests not
-  // three" and "lv 2 should be from week 2?" (D-1046). T1's other levels share the rest of the tier's weeks.
-  LV1_QUESTS: 2,
+  // A level's quests (a quest a week): the quester's quests to the next level; the level's weeks = its quests x the weekly quest's XP over
+  // a home worker's week. Lv 1: the designer, "level 2 should be achieved after two quests not three" and "lv 2 should be from week 2?"
+  // (D-1046). Lv 2: the designer, "level 2 -> 3 is too slow, i had several weeks without anything to buy. probably make it faster. 1 -> 2
+  // is one or two quests right? 2 -> should be two or three quests." (D-1077; 2.5, the middle, Claude's reading). T1's other levels share
+  // the rest of the tier's weeks.
+  LEVEL_QUESTS: { 1: 2, 2: 2.5 },
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
