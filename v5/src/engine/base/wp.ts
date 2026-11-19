@@ -158,12 +158,18 @@ export function workerWp(s: GameState, m: Merc, building: string, job: number, s
   return workerW(m, j) * (1 + workerMods(m, j, b)) * E * b.eff;
 }
 
-/** A Morale building's service points for each merc it serves (balance-numbers.md "Morale and Terror"): Morale IS WP, so its work points
- *  x P.morale.pointsPerWp, split over the mercs. D-1063: a thrall need's building gives none (no worker serves the thralls). */
+/** A Morale building's service points for each unit it serves (balance-numbers.md "Morale and Terror"): Morale IS WP, so its work points
+ *  x P.morale.pointsPerWp, split over the mercs AND the thralls (D-1067, the designer: "make entertainer provide BOTH MORALE AND TERROR";
+ *  "it also make their mathing consistent regarldess whether its a merc company or a tharll company"): a merc gets it as Morale in its
+ *  need, a thrall as Terror (staffTerror). D-1063: a thrall need's building gives none (no worker serves it). */
 export function servicePoints(s: GameState, name: string): number {
   if (NEED_OF[name] && isDread(NEED_OF[name]!)) return 0;
   const out = s.base.output[name] ?? 0; // last stored buildingWp figure (runHomeWork)
-  return hasWorkerJob(name) ? (out * P.morale.pointsPerWp) / Math.max(1, s.roster.mercs.length) : out;
+  return hasWorkerJob(name) ? (out * P.morale.pointsPerWp) / Math.max(1, s.roster.mercs.length + s.roster.thralls.length) : out;
+}
+/** D-1067: the Terror a thrall gets from the Morale buildings' staff: each staffed merc need building's service share, as a merc gets it. */
+export function staffTerror(s: GameState): number {
+  return Object.keys(s.base.buildings).filter(n => NEED_OF[n] && !isDread(NEED_OF[n]!) && hasWorkerJob(n)).reduce((a, n) => a + servicePoints(s, n), 0);
 }
 
 // ------------------------------------------------------------ what an upgrade raises (D-0492 rule 5, D-0503)

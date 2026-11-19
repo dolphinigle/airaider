@@ -205,6 +205,8 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
     const tip = why ? [why] : [...(free ? ['met free this week'] : []), ...counted, ...out];
     rows.push({ kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: v, tip });
   }
+  // D-1067: the Morale buildings' staff serve the thralls too
+  if (terror && (parts.needs.Service ?? 0) > EPS) rows.push({ kind: 'need', label: 'Staff service', icon: '🎭', value: parts.needs.Service!, tip: ['the Morale buildings\' staff serve the thralls as well as the mercs'] });
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
   // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance

@@ -756,15 +756,16 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P11: disabling a tier darkens the slot copies that opened at it', () => {
     const s = rich();
-    build(s, 'Prison'); build(s, 'Torture Chamber'); // Thrall master slots 2, 3, 4 at T1, T2, T3 (the Common Room has one slot copy since D-1015)
+    build(s, 'Prison'); build(s, 'Torture Chamber'); // Thrall master copies open at T1 T1 T1 T2 T2 T3 (D-1066: P.base.slotCopyTiers)
+    s.gold = 1e6;
     for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Torture Chamber', node: t });
-    for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Torture Chamber', node: 'slot0' });
+    for (let i = 0; i < 6; i++) run(s, { t: 'buy', building: 'Torture Chamber', node: 'slot0' });
     const cr = s.base.buildings['Torture Chamber']!;
-    expect(activeNodes(s, cr).slot0).toBe(3);
+    expect(activeNodes(s, cr).slot0).toBe(6);
     run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Torture Chamber' && e.node === 't3')!.id });
-    expect(activeNodes(s, cr).slot0).toBe(2);
+    expect(activeNodes(s, cr).slot0).toBe(5);
     run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Torture Chamber' && e.node === 't2')!.id });
-    expect(activeNodes(s, cr).slot0).toBe(1);
+    expect(activeNodes(s, cr).slot0).toBe(3);
   });
   it.skip('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {
     const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;

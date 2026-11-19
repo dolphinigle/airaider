@@ -16,7 +16,7 @@ import {
   slotWants, nodeEffs, forgeSkill,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
-import { buildingWp, outputToggles, servicePoints, staffOf, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
+import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, syncOver, weekControlShare } from './manpower';
@@ -502,6 +502,8 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
     if (fed && !b.unit.thrall && (LEAVE_NEEDS as readonly string[]).includes(b.need)) fed[b.need as LeaveNeed][b.unit.id] = fedShare(b);
     if (!b.unit.thrall && isMet(b)) b.unit.unmet = b.unit.unmet!.filter(n => n !== b.need);
   }
+  // D-1067: the Morale buildings' staff serve the thralls too: their share as Terror, under its own key (setMorale sums the needs)
+  { const svc = Math.round(staffTerror(s) * 100) / 100; if (svc > EPS) for (const t of s.roster.thralls) t.needs.Service = svc; }
   for (const l of lines.values()) {
     const bname = NEED_BUILDING[l.need as keyof typeof NEED_BUILDING], who = plural(l.units, l.thrall ? 'thrall' : 'merc');
     const how = `${needName(l.need)} for ${who}${l.wear ? ' (wears out slowly)' : ''}${l.who === 'Ration' ? (s.base.buildings[bname] ? `: the ${bname} is not serving` : `: no ${bname}`) : ''}`;

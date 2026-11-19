@@ -233,9 +233,15 @@ function deriveOnce(C) {
   th.T.forEach((t, i) => { if (!(t > 0)) bad('thralls', `Lv ${i + 1}: a thrall's upkeep on the peg is ${r2(t)} WP`, 'THRALL_UPKEEP_SHARE'); });
   th.T.forEach((t, i) => { if (i && rows[i].tier === rows[i - 1].tier && t < th.T[i - 1] - 1e-9) bad('thralls', `Lv ${i + 1}: a thrall's upkeep ${r2(t)} falls under Lv ${i}'s`, 'the staff rows'); });
   th.netRatio = th.k / th.mp; // the derived consequence: the group's net a point of manpower over the mercs'
-  // D-1063: the master serves no need (its service is retired); what a thrall gets a week is its dread goods, T
+  // D-1063: the master serves no need (its service is retired). D-1067 (the designer: "make entertainer provide BOTH MORALE AND TERROR";
+  // "it also make their mathing consistent regarldess whether its a merc company or a tharll company"): the Morale buildings' staff serve
+  // every unit, a thrall its share as Terror, the same share a merc gets (the staff's work over the units served). So a thrall gets T a
+  // week, its staff service s (the row's staff service a merc) plus its dread goods T - s
+  th.service = rows.map(r => r.staffMerc);
+  th.goods = rows.map((r, i) => th.T[i] - th.service[i]);
+  th.goods.forEach((g, i) => { if (!(g > 0)) bad('thralls', `Lv ${i + 1}: a thrall's dread goods (its upkeep less the staff's service) are ${r2(g)} WP`, 'MORALE_STAFF'); });
   th.gets = th.T;
-  th.goodsAtPeak = T.TIER_PEAK.map(L => th.T[L - 1]);
+  th.goodsAtPeak = T.TIER_PEAK.map(L => th.goods[L - 1]);
   // Control and Defiance (D-1063). A thrall's Defiance = the key table's Merc WP at its earned level, P(L) (the designer: "thrall's POWER ...
   // is basically the table's merc * effectiveness at that level"). Control = THRALLS_PER_MASTER x the masters' WP at the Torture Chamber's
   // Effectiveness. On the row the Chamber has the row's sources (tier steps, a toggle a tier, relics, gold levels), and its toggles count as
@@ -263,14 +269,14 @@ function deriveOnce(C) {
   // and, D-1048's rule for the mercs' items (a higher tier's item never draws less than a lower one: raising a building's spending level
   // never lowers what an item gives), the larger of that and the tier below's. With the designer's counts T2's fill (T(11) / 18) is 4% under
   // T1's (T(6) / 6): a Lv 7 thrall on the six T1 items would fall to Lv 6 when its building is raised to level 2 (16.98 Terror against 17)
-  th.fill = T.TIER_PEAK.map((L, i) => th.T[L - 1] / th.options[i].goods);
+  th.fill = T.TIER_PEAK.map((L, i) => th.goods[L - 1] / th.options[i].goods); // D-1067: the goods part of T
   th.inc = th.fill.reduce((a, x) => [...a, Math.max(x, a.at(-1) ?? 0)], []);
   th.max = th.options.map((o, i) => th.inc[i] * (o.goods + o.rooms));
   // a thrall's draw against the merc's per-option draw at the peak (a merc's Morale goods there / its options): D-1064 said "about 0.67 / 1.06 / 1.23 / 1.33"
   th.vsMerc = T.TIER_PEAK.map((L, i) => th.inc[i] / (row(L).goodsMerc / (mo.options[i].goods + mo.options[i].rooms)));
   // the room every dread option of the row's tier holds (all on at that tier's size): T at every row of the tier must fit
   th.room = th.options.map((o, i) => th.inc[i] * o.goods);
-  rows.forEach((r, i) => { if (th.T[i] > th.room[r.tier - 1] + 1e-9) bad('thralls', `Lv ${r.L}: a thrall's upkeep ${r2(th.T[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
+  rows.forEach((r, i) => { if (th.goods[i] > th.room[r.tier - 1] + 1e-9) bad('thralls', `Lv ${r.L}: a thrall's dread goods ${r2(th.goods[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
   th.inc.forEach((x, i) => { if (!(x > 0)) bad('thralls', `T${i + 1}: a dread item draws ${r3(x)} WP`, 'the dread counts'); });
   // Terror to reach (D-1062, D-1063): Morale's method on what a thrall gets, now its dread goods alone: the greatest convex minorant of
   // 10 x T on the row below, with Morale's three checks below
@@ -417,7 +423,8 @@ function deriveOnce(C) {
     th.walk = [2, 3, 4].map(t => {
       const L0 = T.TIER_START[t - 1], Lp = T.TIER_PEAK[t - 1], perWeek = D.unknownNeed[t - 1] * capShare, arrive = perWeek * tierWeeks(t);
       held += arrive;
-      const item = T.POINTS_PER_WP * th.inc[t - 1], hold = Math.ceil(th.forLevel[L0] / item - 1e-9), climb = Math.ceil(th.forLevel[Math.min(T.MAX_LEVEL, Lp + 1)] / item - 1e-9);
+      const item = T.POINTS_PER_WP * th.inc[t - 1], svc = L => T.POINTS_PER_WP * th.service[L - 1]; // D-1067: the staff's service Terror counts first
+      const hold = Math.max(0, Math.ceil((th.forLevel[L0] - svc(L0)) / item - 1e-9)), climb = Math.max(0, Math.ceil((th.forLevel[Math.min(T.MAX_LEVEL, Lp + 1)] - svc(Lp)) / item - 1e-9));
       const r = row(Lp), masters = Math.ceil(held / th.perMaster[Lp - 1] - 1e-9), G = th.U[Lp - 1] + th.wage[Lp - 1];
       // against mercs on the same manpower (D-1061's comparison: a thrall takes thrallHousing of the limit, a master 1): the thralls net W - T
       // each, the masters make nothing and eat G and their toggles' goods; the same manpower in mercs nets W - G a point

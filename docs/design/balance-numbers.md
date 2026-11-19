@@ -162,7 +162,7 @@ What follows from it:
 - **A toggle's draw** (D-1024 rules where D-1023's wording differs): units a week = the net % × the building's base WP (W) ÷ the good's value; it shows twice the net.
 - **Weeks a level:** a tier's purchases (the tree's count, 80% bought) spread evenly over its levels (T1 six, T2 to T4 five each); weeks a level = (the tier's purchases × 0.8 ÷ its levels) ÷ purchases a week; XP to next follows. Per-level counts from the tree replace the even spread when the balancer lists each node's level.
 - **The opening rations:** the starters' Morale WP (3 mercs × 1 WP at Lv 1) × the weeks to the first need building (about 4, D-0452's runway), on top of the starting stock's purchase shortfall. (Pass 1 derives it as the Lv 1 Morale bridge and the rations of Lv 1 and 2: "Methods written in pass 1".)
-- **Thralls** are pegged to mercs (D-1060, the designer's): one Thrall master to 4 thralls at equal levels, a thrall works by the merc's formula and Effectiveness, and its upkeep is ¾ of a merc's at the same row: T = ¾ (a merc's Morale goods + its Morale staff's service + its wage) (D-1064, the designer: "merc needs have entertainer slots right? did you put that into calculation?"); a thrall has no service and draws no wage, so all of T is dread goods. So 1 master + 4 thralls (3 manpower) net 4/3 of what mercs net a point of manpower (D-1061). **Control and Defiance** (D-1063): a thrall's Defiance = the row's Merc WP at its earned level (`captives.defiance`); Control = 4 (`captives.controlPerWp`) × the masters' WP at the Torture Chamber's Effectiveness; short, every thrall's Terror × Control / Defiance. The row's Effectiveness E already holds its toggles' net (tog), so the Chamber runs at E − tog with its toggles off and at E − tog + 2 × tog with them on (one a tier from T2: hides / iron / spirit essence), their goods base × tog turned into Control as a Prestige building's toggles' goods are into Prestige (D-1065). With the toggles on a master at the row handles 4 (1 + E + tog) / (1 + E) thralls of its level, 4 through T1, 4.17 at Lv 7 to 5.54 at Lv 21, the group netting 1.338 to 1.367 of the mercs a point of manpower (the peg's 4/3 and the toggle's ordinary gain; `--check` asserts it from the written params). With them off it handles 3.83 to 2.46 and the group nets under the mercs at Lv 9 and from Lv 12 on (0.73 to 0.97; 1.04 to 1.23 at Lv 7-8 and 10-11): the Chamber's toggles are what make thralls pay. A thrall's Terror = its dread goods (the master's service is retired, D-1063); Terror to reach is Morale's method on T (D-1062). **The dread items** draw one size at their building's spending level, as a merc item does (D-1048): Y_t = T at the tier's peak / the dread options to the tier (2 / 4 / 4 / 4 items a need, D-1064: so every option on at the peak draws the whole upkeep), never under the tier below's (D-1048's rule; T2's fill is 4% under T1's). So a thrall needs every option of its tier on to climb past the tier's peak, where a merc needs about 4 items (merc items are X_t; the designer's "we can just make them consume DOUBLE of it"). The thrall walkthrough is the "thralls" block below.
+- **Thralls** are pegged to mercs (D-1060, the designer's): one Thrall master to 4 thralls at equal levels, a thrall works by the merc's formula and Effectiveness, and its upkeep is ¾ of a merc's at the same row: T = ¾ (a merc's Morale goods + its Morale staff's service + its wage) (D-1064, the designer: "merc needs have entertainer slots right? did you put that into calculation?"); a thrall has no service and draws no wage, so all of T is dread goods. So 1 master + 4 thralls (3 manpower) net 4/3 of what mercs net a point of manpower (D-1061). **Control and Defiance** (D-1063): a thrall's Defiance = the row's Merc WP at its earned level (`captives.defiance`); Control = 4 (`captives.controlPerWp`) × the masters' WP at the Torture Chamber's Effectiveness; short, every thrall's Terror × Control / Defiance. The row's Effectiveness E already holds its toggles' net (tog), so the Chamber runs at E − tog with its toggles off and at E − tog + 2 × tog with them on (one a tier from T2: hides / iron / spirit essence), their goods base × tog turned into Control as a Prestige building's toggles' goods are into Prestige (D-1065). With the toggles on a master at the row handles 4 (1 + E + tog) / (1 + E) thralls of its level, 4 through T1, 4.17 at Lv 7 to 5.54 at Lv 21, the group netting 1.338 to 1.367 of the mercs a point of manpower (the peg's 4/3 and the toggle's ordinary gain; `--check` asserts it from the written params). With them off it handles 3.83 to 2.46 and the group nets under the mercs at Lv 9 and from Lv 12 on (0.73 to 0.97; 1.04 to 1.23 at Lv 7-8 and 10-11): the Chamber's toggles are what make thralls pay. A thrall's Terror = its share of the Morale buildings' staff service (the same share a merc gets: the staff serve mercs and thralls alike, D-1067, the designer: "make entertainer provide BOTH MORALE AND TERROR") + its dread goods, T in all (the master's service is retired, D-1063); Terror to reach is Morale's method on T (D-1062). **The dread items** draw one size at their building's spending level, as a merc item does (D-1048): Y_t = the dread goods (T less the staff service) at the tier's peak / the dread options to the tier (2 / 4 / 4 / 4 items a need, D-1064: so every option on at the peak draws the whole upkeep), never under the tier below's (D-1048's rule; T2's fill is 4% under T1's). So a thrall needs every option of its tier on to climb past the tier's peak, where a merc needs about 4 items (merc items are X_t; the designer's "we can just make them consume DOUBLE of it"). The thrall walkthrough is the "thralls" block below.
 - **Battle items' values** are pinned at the tier's middle level, like prices (Lv 3 / 9 / 14 / 19): an item's share (⅓ / ⅓ / 1.3 / 4.2) × a merc's WP there. That is the item's VALUE (the "Battle items" block); a packed item's upkeep in the engine is the same share × the merc WP its card was dealt at (D-1035), so the pack costs what the budget pays for.
 - **Engine units:** the engine stores what is shown, as it does gold: 1 WP = 10 Morale = 10 Prestige points, so `prestige.buildingPerW` = 10, a Morale point is 0.1 WP of goods, and a need building's staff give 10 points a WP split over the mercs it serves.
 - **A higher-tier raw good's value** = its gather work at its tier, never under the T1 floor; the balancer sets it in step 1.
@@ -255,18 +255,18 @@ Left open, a rule and not a number:
 ### Morale and Terror
 
 <!-- balance:morale:start -->
-| Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: goods at the peak (T) | Dread options (to the tier) | **A dread item's draw at the tier** (T / options, never under the tier below's) | Its Terror | Against a merc's per-option draw |
+| Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: dread goods at the peak (T less the staff service) | Dread options (to the tier) | **A dread item's draw at the tier** (T / options, never under the tier below's) | Its Terror | Against a merc's per-option draw |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | T1 | 6 | 2.25 | 2.70 | 5 + 1 | 0.450 | 4.5 | 1.76 | 6 | 0.294 | 2.9 | 0.78x |
-| T2 | 11 | 5.86 | 33.86 | 22 + 1 | 1.472 | 14.7 | 5.10 | 18 | 0.294 | 2.9 | 1.15x |
-| T3 | 16 | 10.48 | 126.56 | 39 + 1 | 3.164 | 31.6 | 9.85 | 30 | 0.328 | 3.3 | 1.25x |
-| T4 | 21 | 16.61 | 379.77 | 57 + 1 | 6.548 | 65.5 | 16.45 | 42 | 0.392 | 3.9 | 1.37x |
+| T2 | 11 | 5.86 | 33.86 | 22 + 1 | 1.472 | 14.7 | 4.26 | 18 | 0.294 | 2.9 | 1.15x |
+| T3 | 16 | 10.48 | 126.56 | 39 + 1 | 3.164 | 31.6 | 7.39 | 30 | 0.294 | 2.9 | 1.12x |
+| T4 | 21 | 16.61 | 379.77 | 57 + 1 | 6.548 | 65.5 | 11.43 | 42 | 0.294 | 2.9 | 1.03x |
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Morale to reach it | 0 | 2 | 6 | 10 | 15 | 21 | 27 | 34 | 41 | 49 | 57 | 65 | 75 | 85 | 96 | 107 | 118 | 137 | 156 | 175 | 194 |
 | Terror to reach it (a thrall: ¾ of a merc's Morale goods, staff service and wage, D-1060, D-1064) | 0 | 2 | 5 | 8 | 11 | 14 | 17 | 23 | 29 | 36 | 43 | 50 | 59 | 68 | 78 | 88 | 98 | 112 | 127 | 142 | 157 |
-| A thrall's dread goods T (WP) | 1.01 | 1.01 | 1.35 | 1.43 | 1.76 | 1.76 | 3.02 | 3.70 | 4.44 | 4.77 | 5.10 | 6.46 | 7.59 | 8.71 | 9.23 | 9.85 | 11.60 | 13.58 | 14.68 | 15.73 | 16.45 |
+| A thrall's upkeep T: its staff service + its dread goods (WP, D-1067) | 1.01: 0 + 1.01 | 1.01: 0 + 1.01 | 1.35: 0 + 1.35 | 1.43: 0 + 1.43 | 1.76: 0 + 1.76 | 1.76: 0 + 1.76 | 3.02: 0 + 3.02 | 3.70: 0 + 3.70 | 4.44: 0 + 4.44 | 4.77: 0.42 + 4.35 | 5.10: 0.83 + 4.26 | 6.46: 0.89 + 5.57 | 7.59: 0.95 + 6.65 | 8.71: 1.43 + 7.28 | 9.23: 1.93 + 7.29 | 9.85: 2.45 + 7.39 | 11.60: 2.72 + 8.89 | 13.58: 2.99 + 10.59 | 14.68: 3.26 + 11.42 | 15.73: 4.11 + 11.63 | 16.45: 5.02 + 11.43 |
 | Its Defiance (the row's Merc WP, D-1063) | 1 | 1.50 | 2.05 | 2.63 | 3.22 | 3.85 | 4.72 | 5.67 | 6.70 | 7.81 | 9 | 10.66 | 12.46 | 14.40 | 16.48 | 18.70 | 22.14 | 25.84 | 29.80 | 34.02 | 38.50 |
 | Thralls a master handles, the Chamber's toggles off / on (its row's E holds their net) | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 3.83 / 4.17 | 3.68 / 4.32 | 3.55 / 4.45 | 3.44 / 4.56 | 3.33 / 4.67 | 3.17 / 4.83 | 3.03 / 4.97 | 2.92 / 5.08 | 2.82 / 5.18 | 2.73 / 5.27 | 2.65 / 5.35 | 2.59 / 5.41 | 2.54 / 5.46 | 2.49 / 5.51 | 2.46 / 5.54 |
 | The group's net a manpower point over a merc's, toggles off / on (the peg 4/3 = 1.333) | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.23 / 1.338 | 1.11 / 1.342 | 0.97 / 1.345 | 1.04 / 1.348 | 1.06 / 1.350 | 0.89 / 1.354 | 0.79 / 1.356 | 0.73 / 1.359 | 0.81 / 1.361 | 0.84 / 1.362 | 0.80 / 1.364 | 0.77 / 1.365 | 0.81 / 1.366 | 0.84 / 1.367 | 0.87 / 1.367 |
@@ -279,9 +279,9 @@ Left open, a rule and not a number:
 <!-- balance:thralls:start -->
 | Tier | Opens (week) | Captives a week (one every N weeks) | Captives over the tier | Thralls held by its peak (all broken, an upper bound) | Dread items on to hold its first level | To climb past its peak (of the options) | Masters at the peak (toggles on): Defiance / a master's Control, whole | Their manpower | Thralls' net less the masters' upkeep (WP a week) | The same manpower in mercs | Gain (whole masters) | Gain at the exact masters (the peg) | Of the company's WP (whole) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T2 | 23.6 | 0.041 (24.2) | 4.5 | 4.5 | 6 | 18 of 18 | 0.97 → 1 | 3.3 | 9.4 | 7.2 | 2.2 | 2.5 | 1.3% |
-| T3 | 132.9 | 0.037 (26.7) | 5.9 | 10.4 | 16 | 30 of 30 | 1.98 → 2 | 7.2 | 54.1 | 40.2 | 13.9 | 14.5 | 2.9% |
-| T4 | 290.6 | 0.034 (29.1) | 12.1 | 22.6 | 26 | 41 of 42 (Lv 21, the cap) | 4.07 → 5 | 16.3 | 313.6 | 269.8 | 43.9 | 93.5 | 3.7% |
+| T2 | 23.6 | 0.041 (24.2) | 4.5 | 4.5 | 6 | 15 of 18 | 0.97 → 1 | 3.3 | 9.4 | 7.2 | 2.2 | 2.5 | 1.3% |
+| T3 | 132.9 | 0.037 (26.7) | 5.9 | 10.4 | 14 | 25 of 30 | 1.98 → 2 | 7.2 | 54.1 | 40.2 | 13.9 | 14.5 | 2.9% |
+| T4 | 290.6 | 0.034 (29.1) | 12.1 | 22.6 | 25 | 37 of 42 (Lv 21, the cap) | 4.07 → 5 | 16.3 | 313.6 | 269.8 | 43.9 | 93.5 | 3.7% |
 <!-- balance:thralls:end -->
 
 ### Time: purchases, weeks, XP, the Prestige a purchase holds
@@ -470,9 +470,9 @@ Left open, a rule and not a number:
 | milk | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.70 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | wool | T3 | 2.10 | 1 | 2.100 | 21 | T3 | 1.51 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | honey | T3 | 2.10 | 1 | 2.100 | 21 | - | - | Pasture: 1 flowers → 1 |
-| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 0.16 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
+| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 0.14 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | fertilizer | T3 | 1 | 1 | 1 | 10 | - | - | Pasture: gathered → 1 |
-| beasts | T4 | 10.15 | 1/4 | 2.536 | 25.4 | T4 dread | 0.15 | Pasture: 0.5 cages + 0.25 meat → 0.25 |
+| beasts | T4 | 10.15 | 1/4 | 2.536 | 25.4 | T4 dread | 0.12 | Pasture: 1 cages + 0.25 meat → 0.25 |
 | hides | T2 | 1 | 1 | 1 | 10 | T2 | 1.47 | Hunter's Lodge: gathered → 1 |
 | herbs | T1 | 1 | 1 | 1 | 10 | T1 | 0.45 | Hunter's Lodge: gathered → 1 |
 | fish | T2 | 1 | 1 | 1 | 10 | T2 | 1.47 | Hunter's Lodge: gathered → 1 |
@@ -488,7 +488,7 @@ Left open, a rule and not a number:
 | woodenware | T2 | 2.10 | 1 | 2.100 | 21 | T2 (durable) | 0.70 | Workshop: 1 wood → 1 |
 | planks | T2 | 2.10 | 1 | 2.100 | 21 | T2 (build material) | 0.70 | Workshop: 1 wood → 1 |
 | rope | T2 | 2.10 | 1 | 2.100 | 21 | T2 dread | 0.14 | Workshop: 1 flax → 1 |
-| practice weapons | T3 | 5.46 | 1/2 | 2.730 | 27.3 | T3 dread | 0.12 | Workshop: 0.5 planks + 0.5 rope → 0.5 |
+| practice weapons | T3 | 5.46 | 1/2 | 2.730 | 27.3 | T3 dread | 0.11 | Workshop: 0.5 planks + 0.5 rope → 0.5 |
 | games | T2 | 3.26 | 1 | 3.255 | 32.6 | T2 | 0.45 | Workshop: 1 planks → 1 |
 | parchment | T2 | 2.10 | 1 | 2.100 | 21 | - | - | Workshop: 1 hides → 1; Workshop: 1 flax → 1 |
 | salt | T3 | 2.10 | 1 | 2.100 | 21 | T3 | 1.51 | Workshop: 1 stone → 1 |
@@ -510,7 +510,7 @@ Left open, a rule and not a number:
 | iron tools | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 (durable) | 0.48 | Smithy: 1 iron + 1 planks → 1 |
 | steel tools | T4 | 8.93 | 1 | 8.933 | 89.3 | T4 (durable) | 0.73 | Smithy: 1 steel + 1 planks → 1 |
 | glassware | T3 | 3.15 | 1 | 3.150 | 31.5 | T3 (durable) | 1.00 | Smithy: 1 sand + 1 coal → 1 |
-| cages | T3 | 6.56 | 1/2 | 3.281 | 32.8 | T3 dread | 0.10 | Smithy: 0.5 iron + 0.5 rope → 0.5 |
+| cages | T3 | 6.56 | 1/4 | 1.641 | 16.4 | T3 dread | 0.18 | Smithy: 0.25 iron + 0.25 rope → 0.25 |
 | oil | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.70 | Alchemy Lab: 1 flowers → 1; Alchemy Lab: 1 fish → 1 |
 | soap | T2 | 4.30 | 1 | 4.305 | 43.0 | T2 | 0.34 | Alchemy Lab: 1 oil + 1 flowers → 1 |
 | dye | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 1.52 | Alchemy Lab: 1 flowers + 1 salt → 1; Alchemy Lab: 1 mushrooms + 1 salt → 1 |
@@ -521,7 +521,7 @@ Left open, a rule and not a number:
 | medicines | T4 | 14.84 | 1 | 14.837 | 148.4 | T4 | 0.44 | Alchemy Lab: 1 bandages + 1 salve + 1 spirits → 1 |
 | liqueur | T4 | 11.31 | 1 | 11.309 | 113.1 | T4 | 0.58 | Alchemy Lab: 1 spirits + 1 juice + 1 honey → 1 |
 | ink | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 1.52 | Alchemy Lab: 1 coal + 1 oil → 1 |
-| poison | T3 | 7.95 | 1/4 | 1.987 | 19.9 | T3 dread | 0.17 | Alchemy Lab: 0.25 flowers + 0.25 spirits → 0.25; Alchemy Lab: 0.25 mushrooms + 0.25 spirits → 0.25 |
+| poison | T3 | 7.95 | 1/4 | 1.987 | 19.9 | T3 dread | 0.15 | Alchemy Lab: 0.25 flowers + 0.25 spirits → 0.25; Alchemy Lab: 0.25 mushrooms + 0.25 spirits → 0.25 |
 | meal | T3 | 5.35 | 1 | 5.355 | 53.5 | T3 | 0.59 | Kitchen: 1 vegetables + 1 meat + 1 fish → 1; Kitchen: 1 vegetables + 1 mushrooms + 1 fish → 2.1; Kitchen: 1 vegetables + 1 meat + 1 mushrooms → 1 |
 | feast | T4 | 16.93 | 1 | 16.926 | 169.3 | T4 | 0.39 | Kitchen: 1 meal + 1 bread + 1 cheese → 1 |
 | roast | T4 | 7.56 | 1 | 7.560 | 75.6 | T4 | 0.87 | Kitchen: 1 meat + 1 salt + 1 herbs + 1 mushrooms → 1 |
@@ -539,7 +539,7 @@ Left open, a rule and not a number:
 | lightning essence | T4 | 7.67 | 1 | 7.665 | 76.7 | T4 | 0.85 | Laboratory: 1 iron + 1 glassware → 1 |
 | frost essence | T4 | 13.92 | 1 | 13.919 | 139.2 | T4 | 0.47 | Laboratory: 1 potion + 1 water → 1 |
 | fire essence | T4 | 7.95 | 1 | 7.949 | 79.5 | T4 | 0.82 | Laboratory: 1 spirits + 1 stone → 1 |
-| dark essence | T4 | 16.22 | 1/8 | 2.028 | 20.3 | T4 dread | 0.19 | Laboratory: 0.5 beasts + 0.125 ink → 0.125 |
+| dark essence | T4 | 16.22 | 1/8 | 2.028 | 20.3 | T4 dread | 0.14 | Laboratory: 0.5 beasts + 0.125 ink → 0.125 |
 | strong fertilizer | T4 | 10.15 | 1 | 10.148 | 101.5 | - | - | Laboratory: 1 lightning essence + 1 fertilizer → 1 |
 <!-- balance:goods:end -->
 
@@ -612,7 +612,7 @@ Left open, a rule and not a number:
 | Pasture | Salt Lick | T3 | salt (T3) | 7.5 | - | 1.25 | 2.14 |
 | Pasture | Blessed Herd | T4 | spirit essence (T4) | 10 | - | - | 0.58 |
 | Hunter's Lodge | Snares | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
-| Hunter's Lodge | Cage Traps | T3 | cages (T3) | 7.5 | - | 0.80 | 1.37 |
+| Hunter's Lodge | Cage Traps | T3 | cages (T3) | 7.5 | - | 1.60 | 2.74 |
 | Hunter's Lodge | Hunting Hounds | T4 | beasts (T4) | 10 | - | - | 1.77 |
 | Work Yard | Work Boots | T2 | boots (T2) | 5 | 0.23 | 0.48 | 0.82 |
 | Work Yard | Work Gloves | T3 | gloves (T3) | 7.5 | - | 0.48 | 0.82 |
@@ -654,7 +654,7 @@ Left open, a rule and not a number:
 | Training Ground | Armed Drills | T3 | practice weapons (T3) | 7.5 | - | 0.96 | 1.65 |
 | Training Ground | Steel Drills | T4 | steel tools (T4) | 10 | - | - | 0.50 |
 | Training Pit | Ropes | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
-| Training Pit | Cage Fights | T3 | cages (T3) | 7.5 | - | 0.80 | 1.37 |
+| Training Pit | Cage Fights | T3 | cages (T3) | 7.5 | - | 1.60 | 2.74 |
 | Training Pit | Beast Bouts | T4 | beasts (T4) | 10 | - | - | 1.77 |
 | Market | Awnings | T2 | linen (T1) | 5 | 0.60 | 1.25 | 2.14 |
 | Market | Scales | T3 | iron tools (T3) | 7.5 | - | 0.40 | 0.69 |

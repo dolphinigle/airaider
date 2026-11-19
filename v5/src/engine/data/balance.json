@@ -179,7 +179,7 @@
       "meat"
      ],
      "inputs": {
-      "cages": 0.5,
+      "cages": 1,
       "meat": 0.25
      },
      "work": 0.25
@@ -811,8 +811,8 @@
    ]
   },
   "cages": {
-   "value": 3.281,
-   "size": 0.5,
+   "value": 1.641,
+   "size": 0.25,
    "sources": [
     {
      "building": "Smithy",
@@ -821,10 +821,10 @@
       "rope"
      ],
      "inputs": {
-      "iron": 0.5,
-      "rope": 0.5
+      "iron": 0.25,
+      "rope": 0.25
      },
-     "work": 0.5
+     "work": 0.25
     }
    ]
   },

@@ -105,7 +105,7 @@ describe('D-0549: prices, paint and buyTile', () => {
     expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
     const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
     const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);
-    expect([c0.gold, c1.gold, c2.gold]).toEqual([0, 1, 2].map(k => P.base.cost.slot![P.base.slotCopyTiers[k]! - 1]![1])); // D-1066: copies at T1 T1 T1 T2 T2 T3 T3 T4 T4, each its tier's price
+    expect([c0.gold, c1.gold, c2.gold]).toEqual([0, 1, 2].map(k => P.base.cost.slotCopy![k]![1])); // D-1066: copies at T1 early / mid / late, T2 early / late, ..., each the key table's price at its level
   });
   it('a bought tile copies the last painted tile\'s good; short of gold it is refused', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
