@@ -261,9 +261,14 @@ describe('week/views: a building making two goods', () => {
 });
 
 describe('week/views: a good stopped for want of an input', () => {
+  /** A producer the auto-player staffed (E-0376 round 5: seed 7 at week 9 works the Farm, not the Work Yard), taken off its Job. */
+  const takeWorker = (s: GameState): string => {
+    const job = Object.entries(s.base.buildings).filter(([n]) => n !== 'Library').flatMap(([, b]) => b.jobs).find(j => j.workers.length)!;
+    return job.workers.shift()!;
+  };
   /** s0 with a Kitchen making gruel (grain and water) to 20, worked by the Work Yard's first worker. */
   function kitchen(grain: number): GameState {
-    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const s = clone(s0), id = takeWorker(s);
     const b = makeBuilding('Kitchen', 30);
     b.tiles = ['gruel/grain+water', 'gruel/grain+water', 'gruel/grain+water']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id]; // D-0871: the grain recipe's tiles
     s.base.buildings.Kitchen = b;
@@ -283,7 +288,7 @@ describe('week/views: a good stopped for want of an input', () => {
   });
   it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
     // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
-    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const s = clone(s0), id = takeWorker(s);
     const b = makeBuilding('Tailor', 30);
     b.tiles = ['linen', 'linen', 'linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Tailor = b;
@@ -294,7 +299,7 @@ describe('week/views: a good stopped for want of an input', () => {
     expect(buildingKey(s, 'Tailor').blocked).toEqual([]);
   });
   it('names a tile\'s good whose input is missing while another tile takes the work', () => {
-    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const s = clone(s0), id = takeWorker(s);
     const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'rope')!;
     for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
     b.tiles = ['rope', 'woodenware', 'woodenware']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];

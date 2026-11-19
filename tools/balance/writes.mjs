@@ -13,8 +13,8 @@ export function writes(D, C) {
 
   const ops = [
     // ---- the opening
-    { path: 'start.gold', value: D.start.gold, cite: `${doc('opening')}: over Lv 1-2, two T1 purchases a week's gold part less the progress` },
-    { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: over Lv 1-2, the company's draw less its producers' goods (a fifth a ration good); the wood also holds the purchases' goods part` },
+    { path: 'start.gold', value: D.start.gold, cite: `${doc('opening')}: the lowest point of T1's gold: two T1 purchases a week's gold part (as written) against the progress, Lv 1-6 (D-1053)` },
+    { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: each basic good's lowest point over T1 on the goods-by-maker ledger (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods; D-1050, D-1053)` },
     // ---- base: work, mods, prices
     { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + 1.0 x (skill - 1), the key table's increment` },
     { path: 'base.needStanding', value: 0, cite: `${doc('morale')}: Morale IS the WP spent on it, so an empty Morale building gives none` },
@@ -41,19 +41,19 @@ export function writes(D, C) {
     { path: 'base.cells', value: D.roomCaps, cite: `${doc('opening')}: as the rooms (thralls are pegged to mercs)` },
     // ---- Morale and Terror
     { path: 'morale.pointsPerWp', value: T.POINTS_PER_WP, cite: `${doc('morale')}: Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served` },
-    { path: 'morale.levelWp', value: D.morale.inc.map(r3), cite: `${doc('morale')}: an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods / BASIC_NEEDS; X_t = X1 x P(mid_t) / P(mid_1)` },
+    { path: 'morale.levelWp', value: D.morale.inc.map(r3), cite: `${doc('morale')}: an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1)` },
     { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: the same for a thrall's dread items (a thrall's Terror WP = a merc's Morale WP, a quarter of a master's week in it)` },
     { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: UNMET_ITEMS of a tier-1 item's Morale (D-0546)` },
     { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic` },
     { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('opening')}: the Morale to reach level L = 10 x what a merc on the row below gets on the walkthrough (staff service + its served items x the home cover, less the unmet Clothing)` },
     // the old points are tunables (T.OLD_MORALE_POINTS): rescaling the values in params (written at an earlier scale) froze them at x5 once forLevel moved
-    { path: 'morale.traitMorale', value: Object.fromEntries(Object.entries(T.OLD_MORALE_POINTS.traits).map(([k, v]) => [k, Math.round(v * D.misc.traitScale * 10) / 10])), cite: `${doc('misc')}: the traits' old Morale points (D-0298) x an old point, half a tier-1 item's Morale` },
+    { path: 'morale.traitMorale', value: Object.fromEntries(Object.entries(T.OLD_MORALE_POINTS.traits).map(([k, v]) => [k, Math.round(v * D.misc.traitScale * 100) / 100])), cite: `${doc('misc')}: the traits' old Morale points (D-0298) x an old point, half a tier-1 item's Morale` },
     // ---- Prestige
     { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
     { path: 'prestige.buildingMaxW', value: r2(D.prestige.buildingMax / T.POINTS_PER_WP), cite: `${doc('prestige')}: a staffed Prestige building's work at Lv ${T.MAX_LEVEL} with every source (the unique bonus's scale)`, from: A },
     { path: 'prestige.bonusK.Library', value: D.misc.bonusK.Library, cite: `${doc('misc')}: the Prestige held at Lv 12` },
     { path: 'prestige.bonusK.Garden', value: D.misc.bonusK.Garden, cite: `${doc('misc')}: the goods made a week at Lv 12 (WP)` },
-    { path: 'prestige.ladder.rungs', value: D.prestige.rungs, perLine: 10, cite: `${doc('prestige')}: a rung every ${T.RUNG_WEEKS} weeks on the table's timeline: [Prestige held, manpower added]`, from: A },
+    { path: 'prestige.ladder.rungs', value: D.prestige.rungs, perLine: 10, cite: `${doc('prestige')}: a rung every ${T.RUNG_WEEKS} weeks: [the walkthrough's Prestige held at its week (T1 a step a level), the manpower that brings the limit to the row's at the level reached before the next rung pays] (D-1053)`, from: A },
     { path: 'prestige.manpower.base', value: D.prestige.manpowerBase, cite: `${doc('prestige')}: the Lv 1 row's manpower`, from: A },
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
     // ---- mercs

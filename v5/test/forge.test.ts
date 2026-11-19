@@ -125,7 +125,7 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     expect(forgeNeed({ star: 1 })).toBe(P.forge.need[0]);
     expect(forgeNeed({ star: 4 })).toBe(P.forge.need[3]);
     expect(forgeNeed({ star: 5 })).toBe(P.forge.need[4]);
-    expect(forgeNeed({ star: 1.5 })).toBeCloseTo((P.forge.need[0]! + P.forge.need[1]!) / 2, 1);
+    expect(Math.abs(forgeNeed({ star: 1.5 }) - (P.forge.need[0]! + P.forge.need[1]!) / 2)).toBeLessThanOrEqual(0.05 + 1e-9); // midway, to a tenth
     expect(forgeStarCap({ star: 4, level: 20 })).toBe(4);
     expect(forgeStarCap({ star: 4, level: 5 })).toBe(1);
     expect(forgeStarCap({ star: 3.5, level: 20 })).toBe(3);

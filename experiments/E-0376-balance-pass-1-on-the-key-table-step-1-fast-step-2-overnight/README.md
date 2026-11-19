@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053]
 commit:
 ---
 
@@ -144,6 +144,70 @@ The designer caught pass 1's patches (the 0.025 ration "token", the vegetable br
 - **Tests:** 7 failures left (balance-r5, events banner, goods-breakdown x2, rations Morale, report-xp x2), fixtures on the auto-player's old opening; base.test fixtures updated to the derived numbers (the T1 Prestige price is 1). Golden not regenerated; no confirming run.
 - **Round 4, goods by maker (D-1050):** the opening is re-derived good by good (each good's stock lasts until its maker stands: the Work Yard from the start, the Farm with the Mess Hall at Lv 1, the Hunter's Lodge at Lv 3, the Tailor at Lv 5; the quest's goods part at the expected odds, spread by draw): 2.1 vegetables, 6.8 water, 36.9 wood, no herbs, no linen; 225 gold. The auto-player's round-1 habit of keeping its makers home instead of questing is removed (a quest's goods part feeds the company). Seed 3's fixture no longer collapses (4 mercs at Lv 3 / 2 / 3 / 2 at week 24), but it lags the paper badly (Prestige 12-13 and gold 20-50 for 15 weeks, Morale about 0 in weeks 5-15).
 - **The lag, reproduced on paper:** the paper's progress at Lv 2 is the row's (a medium quest with a squad of 2, plus side incomes) = 4.2 WP a week; the game's company at Lv 2 sends a squad of 1 on easy quests (D-1044's squad step: a second fighter at Lv 3) and has no Contracts Office for the side incomes, so its gold is about 12 a week against 33 a T1 purchase's gold part: no purchases, no Morale buildings, no levels. The row's squad (2 from Lv 2) and the engine's squad step disagree; which to change is a choice for the designer (the squad step back to Lv 2, or the Lv 2 row's squad to 1), and the walkthrough has to buy the Contracts Office if the row counts side incomes from Lv 1.
+
+### Round 5 (Opus, 2026-11-19): the 0.5 increment written in; X1 over the needs drawn at Lv 3; the surplus named; the opening by a per-good ledger; the rungs; one confirming run plus one after the fixes (D-1051, D-1052, D-1053)
+
+**The designer's rulings** (D-1052, verbatim): "you can do the level 3 anchor, i think its fine."; "you need to fix the table -- why is there a SURPLUS there? i thought it was LEFTOVER from the previous ones? pls recompute with this. the idea is 1-6 starts with just food, water, wood. then add herbs. then add linen (the order of herb/linen doesnt matter)"; "there can still be surplus but it has to be recomputed after the 0.5 change".
+
+**On paper (D-1053; `balance-table.mjs --check` clean, `--trace` cites every key):**
+- **X1.** X1 = the Lv 3 row's Morale goods a merc ÷ the needs drawn there (4) = 0.41 WP. The item sizes for T1-T4 are 0.41 / 1.34 / 2.88 / 5.96 WP.
+- **The surplus is named in every row.** Morale + Prestige + surplus = 100%, where the surplus is the purchases' goods part, plus stock carried in T1. Past T1 this part had been a hidden slice: the home cover was 66% at Lv 7.
+
+  | Lv | Merc WP | Mercs | Morale | Prestige | Surplus (goods part + stock) | Morale WP a merc | Morale to reach | Weeks |
+  |---|---|---|---|---|---|---|---|---|
+  | 1 | 1 | 3 | 123% | 0% | −23% (67 − 90) | 1.23 | 0 | 2 |
+  | 2 | 1.5 | 4 | 82% | 25% | −7% | 1.23 | 2 | 5.4 |
+  | 3 | 2.05 | 5 | 80% | 20% | 0% | 1.64 | 6 | 5.4 |
+  | 6 | 3.85 | 8 | 53% | 25% | 22% (6 + 15) | 2.05 | 20 | 5.4 |
+  | 7 | 4.72 | 10 | 65% | 21% | 14% | 3.06 | 24 | 18.9 |
+  | 11 | 9 | 18 | 69% | 26% | 4% | 6.13 | 55 | 18.9 |
+  | 16 | 18.7 | 26 | 61% | 32% | 6% | 10.77 | 100 | 31 |
+  | 21 | 38.5 | 33 | 52% | 41% | 7% | 18.33 | 169 | (cap) |
+
+- **The opening is a per-good ledger** (the "T1 goods by maker" block): 150 gold, 7.4 vegetables, 7.4 water, 16.3 wood, no herbs, no linen. No good runs out before its maker stands and is staffed. The T1 purchase is taken as written: 1 wood + 22 gold (31% goods).
+- **The T1 walkthrough.**
+  - Gold runs 150 → 78 → 11 → 4 → 61 → 185 → 377 at the T1 peak. It never goes under 0, and its use is purchases, then T2's first buys.
+  - Prestige held / in use at each level's end: 15/3, 21/12, 26/22, 32/31, 77/40, 98/49.
+  - Morale gets / needs: 2.0/2, 6.2/6, 10.3/10, 14.3/14, 20.5/20, 24.6/24.
+  - A gloomy merc reaches the next level once the next need building is bought early (a new column).
+- **The rungs.**
+  - A rung needs the walkthrough's held at its week: a step a level in T1, linear from T2.
+  - Its manpower brings the limit to the row's manpower before the next rung pays: 15 / 16 / 20 / 21 / 26 / 27 ... Prestige, +1 manpower a T1 level and +2 a T2 level.
+  - Every level now has its row's manpower when it is reached (`--check` flags one that does not). The old linear rungs left the company one merc under the row through T1, which is round 3's 4 against 6.
+  - Hiring: the first two unit tickets are recruits (D-1028) and the Inn deals one a staffed week. Rooms: 4 at build, then one purchase a merc (the Dormitory's room) in the T1 count.
+- **The office's S** comes from the peg at every level (0.4 WP at Lv 1). It had been the row's side column, which is 0 before `WALK_OFFICE`.
+
+**Written into the game** (`balance-apply.mjs`): `wpPerLevel` 0.5 in base and quest, `levelWp`, `forLevel`, the opening, the rungs, `surplusWp`, unit sizes, the penalties and trait points to the hundredth. Typecheck is clean.
+
+**The confirming run, seed 3, 15 weeks** (`cli auto`, scratch save):
+
+| Week | Paper: level, mercs, held / in use, gold | Run 1 | Run 2 (after the fixes) |
+|---|---|---|---|
+| 5 | Lv 2 ×4 (sum 8), 15 / ~11, ~41 | 3 mercs, sum 4, 12 / 7, 23 | 3 mercs, sum 5, 13 / 12, 43 |
+| 10 | Lv 3 ×5 (sum 15), 20.5 / ~22, ~8 | 3 mercs, sum 4, 12 / 8, 35 | 3 mercs, sum 8, 18 / 12, 48 |
+| 15 | Lv 4 ×6 (sum 24), 26 / ~31, ~28 | 4 mercs, sum 8, 18 / 11, 44 | 5 mercs, sum 14, 18 / 12, 51; Morale 13.2 a merc (paper 14.3) |
+
+**Run 1's stall, reproduced on paper.**
+- The thresholds have no margin: Lv 2 asks 2, and a trait-free merc gets 2.05 from the Mess Hall.
+- 22% of rolled mercs carry a gloomy trait (−1 or −2 old points; 900 starters sampled). Seed 3 rolled two: a Diligent worker and a Depressive Scribe. Both sat at Lv 1 with full bars.
+- Held stayed at 12, under rung 0's 15, so the manpower stayed at 3 and the auto-player turned away 9 free recruits by week 10.
+- A sensible player answers a held bar by buying the next need building: the walkthrough's gloomy column shows that it reaches. The auto-player did not. Its gold went to a Laborer slot, the Market and a water yield, and the Tavern waited to week 9. Three causes:
+  - it had no Morale response;
+  - it kept 200 gold for a winter bundle and stockpiled the whole use to the thaw, against the fed share that keeps a merc from leaving;
+  - it ranked the Contracts Office under "finish what it started".
+
+  The habits are fixed in `cli/policy.ts`: the Morale wall push; the fed-share winter keep and stock; the office early, with no hand needed.
+- **Run 2's residual, reproduced on paper:** the Depressive Scribe still stayed at Lv 1 until week 10. With Food and Drink he got 4.1 + 4.1 − 2.1 − 4.2 = 1.9 against 2, because the written penalties were rounded to the tenth (half of 4.1 became 2.1). Now 2.05 and 4.1, to the hundredth, so the walkthrough's gloomy column holds in the game. This fix was made after the last allowed run: **it is not confirmed by a run.**
+- **Still behind the paper at week 15:** the run built the Contracts Office only in week 14. Before that its gold was the quest's surplus alone, about 20 a week (paper: 31 with the office), so it made about 1 purchase a week against 2.
+
+**Checks.**
+- Suite: 952 passed, 71 skipped (the same 71), 78 files. Fixtures moved with the numbers:
+  - `views` takes a worker from whichever producer is staffed;
+  - `ladder`'s big jump lands on rung 4's own Prestige;
+  - `forge`'s midway is checked to a tenth.
+- Bugs fixed: the Captive buyer had paid only the floor at Lv 1 (S 0). It was fixed by the office's S from the peg.
+- A new test pins the quest's goods/gold split: 1 / (odds × mult) to the hundredth, the goods by what was eaten, the rest in gold.
+- The golden was regenerated once (no seed stuck in 60 weeks).
 
 ## Verdict
 

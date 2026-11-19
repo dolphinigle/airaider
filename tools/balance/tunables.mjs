@@ -47,6 +47,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ration that stands in for it) draws a merc's WP over the tier-1 basic needs, capped at the T1 peak's item: 0.2 at Lv 1, the peak's
   // size from Lv 5 on. A ration gives no Morale (D-0451).
   BASIC_NEEDS: 5,
+  // the T1 item's anchor is the T1 middle row (Lv 3): X1 = its Morale goods a merc / the basic needs drawn there (D-1052, D-1053). The
+  // designer, verbatim: "you can do the level 3 anchor, i think its fine." and "the idea is 1-6 starts with just food, water, wood. then
+  // add herbs. then add linen (the order of herb/linen doesnt matter)"
   // the walkthrough's purchase plan (Claude's, D-1045): the basic need buildings one a level in this order; Medicine early (the Hunter's
   // Lodge's herbs, an early producer next to the Work Yard and the Farm), Clothing last (flax and a Tailor; the company starts with no linen)
   // the designer (D-1046): "start with 0 linen and make it "normal" for when starting out to be missing out of linen needs" and "to smooth

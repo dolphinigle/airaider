@@ -69,7 +69,7 @@ describe('D-0367: the Prestige ladder', () => {
 
   it('one big jump pays every rung it crosses, in order', () => {
     const s = newGame({ seed: 2 });
-    s.base.prestige.held = rung(4).at + 1;
+    s.base.prestige.held = rung(4).at; // E-0376 round 5: rungs a Prestige apart (26, 27), so held is rung 4's own
     const lines = pay(s);
     expect(lines).toHaveLength(5);
     expect(lines[0]).toContain(`Prestige ${rung(0).at} reached`);
