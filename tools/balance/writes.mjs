@@ -53,7 +53,6 @@ export function writes(D, C) {
     // the old points are tunables (T.OLD_MORALE_POINTS): rescaling the values in params (written at an earlier scale) froze them at x5 once forLevel moved
     { path: 'morale.traitMorale', value: T.OLD_MORALE_POINTS.traits, cite: `${doc('misc')}: the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)` },
     { path: 'morale.traitShare', value: T.TRAIT_SHARE, cite: `${doc('misc')}: TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)` },
-    { path: 'quest.materialShare', value: D.materialShare, cite: `${doc('quests')}: of the gold a quest pays after its 1x part, the share paid in its tier's build materials: the tree purchases' goods part less the goods drops' slice, over that gold, at the tier's middle row (D-1058)` },
     { path: 'quest.tierStart', value: T.TIER_START, cite: `${doc('quests')}: the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)` },
     // ---- Prestige
     { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
@@ -65,7 +64,6 @@ export function writes(D, C) {
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
     // ---- mercs
     { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
-    { path: 'quest.goodsShare', value: D.questGoodsShare, cite: `${doc('quests')}: the 1x part of the expected pay in Morale goods: 1 / (mult x (odds + (1 - odds) x a loss's banked share)), D-1055` },
     { path: 'roster.questXp', value: D.questXp, cite: `${doc('time')}: a quest's XP = a home worker's week x its multiplier / the easy one's (Lv 1-3 last LEVEL_WEEKS 1, 2, 4 weeks, D-1079)` },
     { path: 'roster.questXpPerLevel', value: D.questXpPerLevel, cite: `${doc('time')}: as a home worker's XP (WORK_XP_PER_LEVEL)` },
     { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week (Lv 1-3 by LEVEL_WEEKS, D-1079)` },
@@ -92,7 +90,7 @@ export function writes(D, C) {
     { path: 'items.tierStep', value: T.STEPS[6], cite: `${doc('effectiveness')}: the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)` },
     { path: 'captives.controlPerWp', value: T.THRALLS_PER_MASTER, cite: `${doc('morale')}: THRALLS_PER_MASTER, the designer's 1 master : 4 thralls (D-1060): Control = this x the masters' WP at the Torture Chamber's Effectiveness (D-1063); a master at the row with the Chamber's toggles on handles 4 (1 + E + tog) / (1 + E) thralls of its level (E the row's Effectiveness, tog its toggles' net), the group netting at least 4/3 of the mercs (D-1065)` },
     { path: 'captives.defiance', value: [0, ...D.thralls.defiance], cite: `${doc('morale')}: a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)` },
-    { path: 'quest.goldDropShare', value: D.goldDropShare, cite: `${doc('quests')}: a drop slot's gold share by tier: 1 - the goods share - the Unknown share (the Unknowns a week the rows need: recruits, from T2 D-0808's Materials, over the weekly quest's slots; D-1056)` },
+    { path: 'quest.slotKinds', value: D.slotKinds, cite: `${doc('quests')}: a card's drop slot kinds by tier (E-0380): the Unknowns the rows need, the named materials the purchases' goods part needs, the rest gold` },
     { path: 'quest.unknownKinds', value: D.unknownKinds, cite: `${doc('quests')}: the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057` },
     { path: 'quest.thrallSell', value: { ...P0.quest.thrallSell, perLevel: T.UNKNOWN_PER_LEVEL }, cite: `${doc('misc')}: a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)` },
