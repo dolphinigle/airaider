@@ -67,12 +67,15 @@ export function quest(d, L) {
   // goods (D-1049 gone) and no goods drop is discounted (D-0305 gone). The squad's week is not replaced in goods: the whole expected pay
   // less the pack it took is the surplus (progress); the stall is the player's exchange for a missing good, never a modelled flow (the
   // markup x the squad's goods outran the quest's pay from T2: E-0380's comparison). Unknowns: the slots' Unknown share x an Unknown's worth
-  const dr = QP?.drops?.[d] ?? 0, uShare = USH ? USH[tierOf(Lc) - 1] : 0;
-  const unknowns = UWORTH ? dr * uShare * UWORTH(Lc) * payF : 0;
+  const dr = QP?.drops?.[d] ?? 0, uShare = USH ? USH[tierOf(Lc) - 1] : 0, slotV = budget / 2 / Math.max(1, dr);
+  // a ticket displaces up to its slot's value in gold (the slot's rest is gold, never under 0); a ticket worth more (a Material: one purchase
+  // of its tier, D-1055) pays its excess in kind on top of the card's value (a rare find, D-0426)
+  const uw = UWORTH ? UWORTH(Lc) : null, worth = uw ? uw.rec * uw.recShare + uw.mat * (1 - uw.recShare) : 0, shown = uw ? Math.min(uw.rec, slotV) * uw.recShare + Math.min(uw.mat, slotV) * (1 - uw.recShare) : 0;
+  const unknowns = dr * uShare * worth * payF, displaced = dr * uShare * shown * payF, excess = unknowns - displaced;
   return { d, p, pc, Lc, n, mult: q.mult, it, spent, oneX, budget, odds: q.odds, payF, lossKeep, dropBonus: 0, unknowns, qGoods: 0, slots: dr,
     // D-1058 (the designer: "quest surplus is quest surplus isnt it, the drops doesnt matter???", "converting quest gold to items is just converting
     // it to PROGRESS"): the surplus is the expected pay, whatever form it is paid in, less the pack's goods
-    win: budget - it, expected: payF * budget - it, slice: 0, goldPart: payF * budget - it - unknowns };
+    win: budget - it, expected: payF * budget - it + excess, excess, slice: 0, goldPart: payF * budget - it - displaced };
 }
 /** One quest a week: the one with the best expected surplus among those the company can pack for; medium once the walkthrough has bought
  *  the War Room's Medium quests upgrade (WALK_MEDIUM: the board deals no medium card before it, D-0991). */
@@ -88,7 +91,13 @@ function keyRow(L) {
   const prestige = pStaffWp + pGoods;
   // side incomes: SIDE_PEG of the weekly quest's surplus, the designer's peg ("for now peg side income to be half or a third of quest surplus";
   // "side income should NEVER exceed quest surplus"); the surplus is whole, the drops a form of it (D-1058)
-  const wq = weeklyQuest(L), side = L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, wq.expected) : 0, progress = wq.expected + side, // D-1058: SIDE_PEG of the whole surplus
+  const wq = weeklyQuest(L), side = L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, wq.expected) : 0, // D-1058: SIDE_PEG of the whole surplus
+    // E-0380 (the designer: "intention is player buy the missing goods in market"): a purchase's goods part (GOODS_SHARE of its price) is the
+    // card's material slots (QUEST_MATERIAL_CAP of its drop half) and, past them, bought at the stall at its tier's GOODS_MARKUP out of the
+    // gold; the gold balances when progress x (1 + GOODS_SHARE x (markup - 1)) = the surplus + side + the slots' materials x (markup - 1)
+    qMat = (T.QUEST_MATERIAL_CAP * wq.payF * wq.budget) / 2, mk = T.GOODS_MARKUP[tier - 1], P0 = wq.expected + side,
+    progress = T.GOODS_SHARE * P0 > qMat ? (P0 + qMat * (mk - 1)) / (1 + T.GOODS_SHARE * (mk - 1)) : P0,
+    stallGoods = Math.max(0, T.GOODS_SHARE * progress - qMat), stallOverhead = stallGoods * (mk - 1),
     per = T.PURCHASES[tier - 1];
   // The designer (2026-11-19, on D-1044's markup row: "the fuck is that 43% morale share at level 1?"): a Lv 1 merc's 1 WP is all spent on
   // consumption. So the squad's WP is consumption like a producer's (its gold's job is the purchases' gold part and wages), no markup slice
@@ -102,7 +111,7 @@ function keyRow(L) {
   const dRate = DEC ? DEC(L) : 0, decay = dRate * company, morale = morale0 - decay;
   const needMult = ((T.PROGRESS_SHARE / (1 + T.SIDE_PEG)) * company + wq.spent) / (wq.odds * wq.spent);
   return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, pStaff, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, mGoods, morale, company,
-    share: morale / company, pShare: prestige / company, decay, dShare: dRate, moraleMerc: morale / m, goodsMerc: (mGoods - decay) / m, staffMerc: mStaffWp / m, wq, side, progress, per, price: progress / per, needMult }; // D-1054: the progress pays the whole price (gold and goods): the quest's surplus pays the goods part in build materials (the designer: "the price should INCLUDe material cost"), so the producers make only Morale and Prestige goods ("do not decrease morale share")
+    share: morale / company, pShare: prestige / company, decay, dShare: dRate, moraleMerc: morale / m, goodsMerc: (mGoods - decay) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, stallGoods, stallOverhead, per, price: progress / per, needMult }; // D-1054: the progress pays the whole price (gold and goods): the quest's surplus pays the goods part in build materials (the designer: "the price should INCLUDe material cost"), so the producers make only Morale and Prestige goods ("do not decrease morale share")
 }
 
 // ------------------------------------------------------------ content helpers
@@ -122,7 +131,7 @@ function innWork(C) {
 export function derive(C) {
   UNK = null; USH = null; UWORTH = null;
   const innFor = innWork(C);
-  let D = deriveOnce(C), last = -1, b = D.unknown.base0 / 2, st = D.unknown.step0;
+  let D = deriveOnce(C), last = -1, b = D.unknown.base0, st = D.unknown.step0; // E-0380: start at the fit (prices no longer read the Unknowns' worth, so the damped half never converged)
   // damped (half a step each pass), so a pass never prices the Unknowns over the surplus they come from
   const key = X => [...X.priceWp, X.unknown.base0, X.unknown.step0];
   for (let i = 0; i < 40 && (last === -1 || key(D).some((x, k) => Math.abs(x - last[k]) > 1e-3 * Math.abs(x))); i++) {
@@ -131,7 +140,7 @@ export function derive(C) {
     // work; Materials, from T2: the fit to the prices)
     { const hs = C.P.quest.dropHalfStar, stars = [[1, 1 - hs.base], [1.5, hs.base * (1 - hs.second)], [2, hs.base * hs.second]], rec = D.recruitsWeek, nd = D.unknownNeed;
       const recW = sum(stars.map(([s0, w]) => w * innFor(s0)));
-      UWORTH = L => { const t = tierOf(L), mat = Math.max(0, nd[t - 1] - rec[t - 1]), all = Math.max(1e-9, nd[t - 1]); return (rec[t - 1] * recW + mat * sum(stars.map(([s0, w]) => w * UNK(s0, L))) / T.WP_TO_GOLD) / all; }; }
+      UWORTH = L => { const t = tierOf(L), all = Math.max(1e-9, nd[t - 1]); return { rec: recW, mat: sum(stars.map(([s0, w]) => w * UNK(s0, L))) / T.WP_TO_GOLD, recShare: Math.min(1, rec[t - 1] / all) }; }; }
     D = deriveOnce(C);
     if (process.env.BAL_DEBUG) console.error(i, D.priceWp.map(x => x.toFixed(3)).join(' '), D.unknown.base0);
     b = (b + D.unknown.base0) / 2; st = (st + D.unknown.step0) / 2;
@@ -179,11 +188,6 @@ function deriveOnce(C) {
   // the tree purchases' goods part / the expected drop half, at the tier's middle row (the rest of the slots: Unknowns, then gold)
   D.materialSlots = [0, 1, 2, 3].map(i => { const r = D.mid[i]; return r3(Math.min(T.QUEST_MATERIAL_CAP, Math.max(0, r.buyGoods) / Math.max(1e-9, (r.wq.payF * r.wq.budget) / 2))); });
   for (const r of rows) { r.questMat = D.materialSlots[r.tier - 1] * (r.wq.payF * r.wq.budget) / 2; r.goldIn = Math.max(0, r.wq.goldPart) - r.questMat + r.side; }
-  // the rest of the purchases' goods part the producers make (D-1048 point 5), out of the Morale goods: its own share of the row (T2 on; the
-  // T1 walkthrough draws it as the wood it draws, D-1053)
-  // the goods part of what the row's own progress buys from the tree (its progress less the Unknowns' worth, at its tier's price; = buyGoods at the middle row)
-  for (const r of rows) r.buyGoodsRow = (Math.max(0, r.progress - r.wq.unknowns) * D.cost.row[r.tier - 1][0]) / D.priceWp[r.tier - 1];
-  for (const r of rows) if (r.tier > 1) { r.matMade = Math.max(0, r.buyGoodsRow - r.questMat); r.mGoods -= r.matMade; r.morale -= r.matMade; r.share = r.morale / r.company; r.mShare = r.matMade / r.company; r.moraleMerc = r.morale / r.m; r.goodsMerc = (r.mGoods - r.decay) / r.m; }
   for (const r of rows) {
     if (r.producers < 0) bad('split', `Lv ${r.L}: the split leaves ${r1(r.producers)} producers`, 'MANPOWER or the staff rows');
     if (r.pStaff > 9 + 1e-9) bad('places', `Lv ${r.L}: ${r1(r.pStaff)} Prestige staff over the 9 places`, 'PRESTIGE_STAFF');
@@ -223,9 +227,9 @@ function deriveOnce(C) {
     r.made = r.morale; r.morale = r.m * mo.drawn[r.L - 1]; r.mGoods = r.morale; r.moraleMerc = r.goodsMerc = mo.drawn[r.L - 1];
     r.share = r.morale / r.company; r.surplus = r.company - r.morale - r.prestige - r.decay; r.sShare = r.surplus / r.company; // E-0380: decay its own share
     r.carry = r.surplus; }                                                       // stock carried (D-1054: the quest pays the goods part): under 0 the opening pays, over 0 into T2
-  // the home goods = the producers' goods + the squad's quest paid in goods (its 1x part, D-1049) less the Prestige toggles' goods and the
-  // purchases' goods part; the home cover is that over the row's Morale goods
-  mo.homeGoods = rows.map(r => Math.max(0, (r.producers + r.squad) * r.p - r.pGoods)); // D-1054: the purchases' goods part is the quest's materials
+  // the home goods = the producers' goods less the Prestige toggles' goods (E-0380: the quest pays no goods, D-1049 gone; the purchases'
+  // goods part is the card's material slots and the stall); the home cover is that over the row's Morale goods
+  mo.homeGoods = rows.map(r => Math.max(0, r.producers * r.p - r.pGoods));
   // T2 on (D-1048, the walkthrough past T1): the company turns on items as its home goods feed them (the T2 walkthrough: the T2 need
   // items, the [+] raising a T1 good to T2), so a merc draws its row's home goods / manpower, never under the T1 basics; the rest of the
   // company's WP (the squad's gold) is the surplus to progress. Gold never buys Morale goods in the row.
@@ -590,10 +594,9 @@ function deriveOnce(C) {
   const opening = t1.map(L => { const r = row(L), w = D.weeks[L - 1], i = L - 1;
     const drawn = Object.keys(NEED_GOOD).filter(n => !mo.outNeeds[i].includes(n));
     const standing = new Set([T.WALK_MAKERS.start, ...T.WALK_ORDER.slice(0, mo.served[i]).map(n => T.WALK_MAKERS[n]).filter(Boolean)]);
-    const hands = (r.producers - openScribe(L)) * r.p - r.pGoods, quest = r.squad * r.p, need = {}, fromQuest = {}, made = {}, net = {};
-    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1 + (NEED_GOOD[n] === 'wood' ? buyGoods : 0);
-    const totNeed = sum(Object.values(need));
-    for (const g of Object.keys(need)) fromQuest[g] = quest * (need[g] / totNeed) + (g === 'wood' ? r.questMat : 0); // + the quest's materials (D-1054: wood in T1)
+    const hands = (r.producers - openScribe(L)) * r.p - r.pGoods, quest = 0, need = {}, fromQuest = {}, made = {}, net = {}; // E-0380: the quest pays no goods
+    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1; // E-0380: the purchases' goods part is the card's material slots and the stall, never the producers
+    for (const g of Object.keys(need)) fromQuest[g] = 0; // E-0380: no quest goods (D-1049 gone); its materials pay the purchases' goods part
     const staffed = drawn.filter(n => standing.has(T.WALK_MAKERS[n])).map(n => NEED_GOOD[n]), want = g => Math.max(0, need[g] - fromQuest[g]);
     // a good the opening holds none of (OPENING_OUT: herbs, linen, D-1046) is staffed first once its maker stands: it has no stock to draw on
     const first = staffed.filter(g => T.OPENING_OUT.some(n => NEED_GOOD[n] === g)), rest = staffed.filter(g => !first.includes(g));
@@ -601,7 +604,7 @@ function deriveOnce(C) {
     const wantRest = sum(rest.map(want));
     for (const g of rest) made[g] = wantRest > 0 ? (left * want(g)) / wantRest : 0;
     for (const g of Object.keys(need)) { made[g] = (made[g] ?? 0) * perHand(g); net[g] = made[g] + fromQuest[g] - need[g]; } // a made good (linen) counts its inputs' hands too (D-1055)
-    return { L, w, made: sum(Object.values(made)), hands, quest, need, fromQuest, madeBy: made, netBy: net, standing: [...standing], gold: w * (r.goldIn - buyGold) }; });
+    return { L, w, made: sum(Object.values(made)), hands, quest, need, fromQuest, madeBy: made, netBy: net, standing: [...standing], gold: w * (r.goldIn - buyGold - r.stallGoods * T.GOODS_MARKUP[0] - (r.m * Math.round(wagePerW * r.base)) / T.WP_TO_GOLD) }; }); // E-0380: the stall's goods at the markup and the wages (D-1045's opening pays the early rows' wages too)
   // D-1054 (E-0376 round 5's final run: the water and wood ran out in week 3 and Morale fell under Lv 2's support): the level ledger above
   // averages a producer over the makers; the game has WHOLE producers, one maker each a week, and a researched maker stands from week 2
   // (research needs the Prestige the Library's Scribe holds at the end of week 1). The weekly ledger: each week every producer works the
@@ -789,7 +792,8 @@ function deriveOnce(C) {
     worldPerRung: r3((T.MAX_LEVEL - 1) / pr.rungs.length),
     traitScale: mo.oldPoint,
   };
-  // E-0380: from Lv 3 (D-1045: the Lv 1-2 rows' purchases and wages come from the opening's gold and stock, not progress)
+  // E-0380: from Lv 3: the Lv 1-2 rows' wages are paid by the opening's gold (counted on its gold ledger, the starting gold its lowest point;
+  // D-1045: the opening pays the Lv 1-2 rows), not by progress
   for (const r of rows) { const wages = (r.m * Math.round(D.misc.wagePerW * r.base)) / T.WP_TO_GOLD; r.wages = wages; if (r.L > 2 && wages > 0 && wages > 0.2 * r.progress) bad('wages', `Lv ${r.L}: wages ${r1(wages)} WP a week are ${Math.round((100 * wages) / r.progress)}% of progress`, 'WAGE_SHARE'); }
   { // an Unknown's worth: one purchase of its tier for the star expected there (USTAR) at the tier's middle level;
   // D-1055: the star expected at each tier is the relic anchors' (D-1046): T1 the commonest ticket (1★), then Lv 11 / 16 / 21's relic stars
