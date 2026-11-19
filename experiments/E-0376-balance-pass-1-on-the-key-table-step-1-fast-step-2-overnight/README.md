@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056, D-1057, D-1058, D-1059]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056, D-1057, D-1058, D-1059, D-1060, D-1061]
 commit:
 ---
 
@@ -380,6 +380,30 @@ The thrall peg: a thrall nets the same as a merc a point of manpower.
 - **Captives:** dealt with the pens at the recruit's weight.
 - **The room relic:** at the anchors (5 / 10 / 22.7%).
 - **The Prestige price:** at the walkthrough's buy rate. In use is under held at every level, and `--check` asserts it.
+
+Suite 952 passed, 71 skipped. Golden regenerated once.
+
+### Round 5, the thrall peg from the designer and the third audit (Opus, 2026-11-19; paper only): D-1060, D-1061
+
+The thrall peg (D-1060, the designer's): T = W/4 + U/2, one master to four thralls at equal levels.
+
+| Lv | W | U | T | Net a manpower point, mercs / master and 4 thralls | Terror to reach next / Morale |
+|---|---|---|---|---|---|
+| 6 | 3.85 | 2.25 | 2.09 | 1.60 / 1.60 | 20 / 27 |
+| 11 | 9.00 | 6.69 | 5.60 | 2.31 / 2.31 | 55 / 65 |
+| 16 | 18.70 | 12.93 | 11.14 | 5.77 / 5.77 | 111 / 118 |
+| 21 | 38.50 | 21.63 | 20.44 | 16.87 / 16.87 | 188 / 194 |
+
+- **Dread items:** 0.42 / 1.37 / 2.93 / 6.07 WP; the T1 item holds T at Lv 6.
+- **Terror to reach:** 0 3 6 9 12 16 20 27 34 41 48 55 66 77 88 99 111 130 149 168 188.
+- **The master's capacity by WP** is the designer's direction. Its design is to come, so the engine keeps one master per four thralls.
+
+**Third audit** (D-1061):
+- tiles on the engine's growth (1.87; tile gold 25 / 16 / 19 / 34);
+- goods drops counted once;
+- the room relic ÷ (1 + E): 5.0 / 10.4 / 22.3%;
+- cites, the merged progress column, the plain Prestige floor, the dead tunable;
+- Unknown kinds shared by recruits and captives.
 
 Suite 952 passed, 71 skipped. Golden regenerated once.
 

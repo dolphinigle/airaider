@@ -42,14 +42,15 @@ export function writes(D, C) {
     // ---- Morale and Terror
     { path: 'morale.pointsPerWp', value: T.POINTS_PER_WP, cite: `${doc('morale')}: Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served` },
     { path: 'morale.levelWp', value: D.morale.inc.map(r3), cite: `${doc('morale')}: an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1)` },
-    { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: a thrall's dread item at spending level t: the fair peg's Terror goods at the T1 middle row (work - a quarter of a Thrall master's week - thrallHousing x a merc's net) / the T1 dread options x P(mid_t) / P(mid_1) (D-1059)` },
+    { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: a thrall's dread item at spending level t: T at T1's peak / the T1 dread options x P(mid_t) / P(mid_1); T = (4W - U - 3 (W - U)) / 4 = W/4 + U/2, the designer's 1 master : 4 thralls at equal levels (D-1060)` },
+    { path: 'morale.terrorForLevel', value: D.thralls.forLevel, cite: `${doc('morale')}: Terror to reach L = the greatest convex minorant of 10 x T on the row below, Morale's method on a thrall's upkeep (D-1060)` },
     { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: UNMET_ITEMS of a tier-1 item's Morale (D-0546)` },
     { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic` },
-    { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('opening')}: the Morale to reach level L = 10 x what a merc on the row below gets on the walkthrough (staff service + its served items x the home cover, less the unmet Clothing)` },
+    { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('morale')}: the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough (Lv 1 at 0), floored, its steps never shrinking (D-1057)` },
     // the old points are tunables (T.OLD_MORALE_POINTS): rescaling the values in params (written at an earlier scale) froze them at x5 once forLevel moved
     { path: 'morale.traitMorale', value: T.OLD_MORALE_POINTS.traits, cite: `${doc('misc')}: the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)` },
     { path: 'morale.traitShare', value: T.TRAIT_SHARE, cite: `${doc('misc')}: TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)` },
-    { path: 'quest.materialShare', value: D.materialShare, cite: `${doc('quests')}: of the gold left after a quest's 1x part (its spendable surplus), the share paid in its tier's build materials: the written price's goods share x the progress / the spendable surplus, at the tier's middle row (D-1056)` },
+    { path: 'quest.materialShare', value: D.materialShare, cite: `${doc('quests')}: of the gold a quest pays after its 1x part, the share paid in its tier's build materials: the tree purchases' goods part less the goods drops' slice, over that gold, at the tier's middle row (D-1058)` },
     { path: 'quest.tierStart', value: T.TIER_START, cite: `${doc('quests')}: the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)` },
     // ---- Prestige
     { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
@@ -94,7 +95,7 @@ export function writes(D, C) {
     { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level = 1 + worldPerRung x rungs, never under the squad's level` },
     { path: 'quest.worldPerRung', value: D.misc.worldPerRung, cite: `${doc('misc')}: the game's rungs spread over its levels` },
     { path: 'quest.worldClampDown', value: 0, cite: `${doc('quests')}: the budget is read at the squad's level, never under it` },
-    { path: 'contracts.surplusWp', value: D.surplusWp, cite: `${doc('office')}: S an offer by the board's level: SIDE_PEG x the weekly quest's spendable surplus / the tier's offers (D-1057)`, from: A },
+    { path: 'contracts.surplusWp', value: D.surplusWp, cite: `${doc('office')}: S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)`, from: A },
     { path: 'contracts.effTarget', value: D.effTarget, cite: `${doc('key-table')}: the Effectiveness row`, from: A },
     { path: 'contracts.supplyMult', value: T.SUPPLY_MULT, cite: `${doc('office')}: a Supply pays 1.5x`, from: A },
   ];

@@ -557,9 +557,9 @@ function needScore(s: GameState, b: Basket): number {
 // ------------------------------------------------------------ step 5: Morale and Terror
 
 /** The highest level a Morale (Terror) score supports (P.morale.forLevel, D-0298); at least 1. */
-export function moraleLevelFor(morale: number): number {
+export function moraleLevelFor(morale: number, table: number[] = P.morale.forLevel): number {
   let lv = 1;
-  for (let L = 2; L < P.morale.forLevel.length; L++) if (morale + EPS >= P.morale.forLevel[L]!) lv = L; else break;
+  for (let L = 2; L < table.length; L++) if (morale + EPS >= table[L]!) lv = L; else break;
   return lv;
 }
 
@@ -602,7 +602,7 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
     }
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
-    m.moraleLevel = moraleLevelFor(m.morale);
+    m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table
     const lv = supported(m), was = supported(m, before), lost = overLost(m); // D-0840: the level it supports after the manpower overage
     ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${lv}${lost ? `, ${lost} fewer: over the manpower limit` : ''}${lv !== was ? `, was ${was}` : ''}).` });
   }

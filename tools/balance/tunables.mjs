@@ -80,6 +80,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // a toggle's good: its unit is halved until one worker's toggle at its tier's middle level draws TOGGLE_MIN units (the toggle table's lower
   // bound, Claude's: the same check flags a toggle under 0.2 or over 60 units a week; D-1055, was a hidden constant in derive.mjs)
   TOGGLE_MIN: 0.2,
+  TILE_SHARE_MAX: 0.25,                                      // Claude's: the tiles a level asks stay under this share of a level's purchases (a --check bound, D-1061)
   SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
 
   // ---- quests (designer's one quest table)
@@ -89,7 +90,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- time and progress (designer)
   PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier
-  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's spendable surplus (its gold and materials); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
+  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's whole surplus over its 1x part (D-1058); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)
   GOODS_SHARE: 1 / 3,                                        // the goods part of a purchase's price (designer's example: "33 gold can be 20 gold + 1 wood"); Claude's
@@ -125,7 +126,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // three" and "lv 2 should be from week 2?" (D-1046). T1's other levels share the rest of the tier's weeks.
   LV1_QUESTS: 2,
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
-  OLD_WP_PER_LEVEL: 0.35,
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
 };

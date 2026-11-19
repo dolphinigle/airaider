@@ -166,13 +166,16 @@ export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.
 /** D-0840: the levels the manpower overage takes off this unit now (0 within the limit; a captive none). */
 export const overLost = (m: Merc): number => (m.captive ? 0 : (m.over ?? 0));
 /** D-0298, D-0840: the Morale (Terror) Lv `level` needs now: the table's figure, as many levels up as the overage takes (Infinity past the table). */
-export const moraleNeed = (m: Merc, level: number): number => P.morale.forLevel[level + overLost(m)] ?? Infinity;
+export const moraleNeed = (m: Merc, level: number): number => levelTable(m)[level + overLost(m)] ?? Infinity;
+/** D-1060: a thrall's Terror reads its own table (derived from a thrall's upkeep, as Morale's is from a merc's); a merc's Morale P.morale.forLevel. */
+export const levelTable = (m: Pick<Merc, 'thrall'>): number[] => (m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel);
 /** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a thrall's Terror) meets the next level's need (D-0840: over the manpower limit, a higher one). */
 export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= moraleNeed(m, m.level + 1);
 /** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score (the same comparison as the click's), through `supported`. */
 export function supportLevel(m: Merc): number {
   let lv = 1;
-  for (let L = 2; L < P.morale.forLevel.length; L++) if (m.morale >= P.morale.forLevel[L]!) lv = L; else break;
+  const t = levelTable(m);
+  for (let L = 2; L < t.length; L++) if (m.morale >= t[L]!) lv = L; else break;
   return supported(m, lv);
 }
 /** D-0390: the most XP the merc's bar holds: one full bar for the next level (P.roster.xpBank levels' worth). */
@@ -440,8 +443,11 @@ export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): Relic
 export const roomSkillTenths = (star: number, level: number): number => {
   const t = P.base.relicModByStar, x = Math.max(0, star), i = Math.min(t.length - 2, Math.max(0, Math.floor(x) - 1));
   const pct = x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
-  // D-1059: a working level is P.base.wpPerLevel WP, so the star's share of the merc's base WP is that many working levels ÷ wpPerLevel (it gave half)
-  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (Math.max(1, level) - 1))) / P.base.wpPerLevel);
+  // D-1059: a working level is P.base.wpPerLevel WP, so the star's share of the merc's base WP is that many working levels ÷ wpPerLevel (it gave
+  // half); D-1061: the working levels are then multiplied by the building's Effectiveness, so ÷ (1 + the row's target Effectiveness at the
+  // merc's level) makes a room relic's WP the building relic's at the same star
+  const e = P.contracts.effTarget, L = Math.max(1, level), j = e.findIndex(([l]) => l >= L), E = j <= 0 ? e[0]![1] : e[j - 1]![1] + ((e[j]![1] - e[j - 1]![1]) * (L - e[j - 1]![0])) / (e[j]![0] - e[j - 1]![0]);
+  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (L - 1))) / (P.base.wpPerLevel * (1 + (j < 0 ? e.at(-1)![1] : E))));
 };
 export function roomEffect(relic: Relic, level = 1): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
