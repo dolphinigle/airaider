@@ -2,16 +2,15 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A quest card on the company's board. Foes: something nobody can name. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
+A quest card on the company's board. Foes: bandits, raiders and cultists. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
 
-mods: the fight twist that fits best, from: Mirrored (foes that reflect spells), Thorns (foes that hurt whoever hits them), Ambush (foes that strike first), Single target (one big foe).
-checks: the skill the squad uses on the way, fitting the place, from: Nature (plants and weather), Athletics (climbing and running), Leadership (leading people), Tailoring (cloth and sewing), Lore (old writing and riddles).
-pair: what these strange foes are weak to and resist, from: "no weakness, no resistance", "weak to fire, resists lightning", "weak to dark, resists frost", "weak to lightning, resists dark".
+mods: the fight twist that fits best, from: Mirrored (foes that reflect spells), Single target (one big foe), Venomous (foes with poisoned hits), Vampiric (foes that drink life).
+checks: the skill the squad uses on the way, fitting the place, from: Crafting (making and mending), Athletics (climbing and running), Nature (plants and weather), Cooking (food), Mining (digging and rock).
 foes: three different foe names, singular, one to three words each, as "Bone Hound".
 boss: the boss's name, one to three words, built on the word Captain.
 title: the card's headline, two to four words naming the foes, the place or the prize.
 hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: escort someone through. As: "Bandits infest a deep cave rumoured full of riches!"
-drops: a line for each find, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
 
 === schema
 {
@@ -20,7 +19,6 @@ drops: a line for each find, in this order: a common recruit; a fine wolfkin rec
  "required": [
   "mods",
   "checks",
-  "pair",
   "foes",
   "boss",
   "title",
@@ -34,9 +32,9 @@ drops: a line for each find, in this order: a common recruit; a fine wolfkin rec
     "type": "string",
     "enum": [
      "Mirrored",
-     "Thorns",
-     "Ambush",
-     "Single target"
+     "Single target",
+     "Venomous",
+     "Vampiric"
     ]
    },
    "minItems": 1,
@@ -47,24 +45,15 @@ drops: a line for each find, in this order: a common recruit; a fine wolfkin rec
    "items": {
     "type": "string",
     "enum": [
-     "Nature",
+     "Crafting",
      "Athletics",
-     "Leadership",
-     "Tailoring",
-     "Lore"
+     "Nature",
+     "Cooking",
+     "Mining"
     ]
    },
    "minItems": 1,
    "maxItems": 1
-  },
-  "pair": {
-   "type": "string",
-   "enum": [
-    "no weakness, no resistance",
-    "weak to fire, resists lightning",
-    "weak to dark, resists frost",
-    "weak to lightning, resists dark"
-   ]
   },
   "foes": {
    "type": "array",
@@ -88,8 +77,8 @@ drops: a line for each find, in this order: a common recruit; a fine wolfkin rec
    "items": {
     "type": "string"
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   }
  }
 }

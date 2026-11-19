@@ -53,10 +53,10 @@ function afterPrompt(r: RunReq): AiPrompt {
     `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
     `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that.`,
     VOICE,
-    'reward, for each merc alive at the end: end: what they say on the way home about how it ended, as the End line says.',
+    'In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.',
     ['Examples from another quest:',
       ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
       'n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.',
-      'reward: Lior end: Next round is on me, Isolde.'].join('\n'),
-  ].join('\n\n'), user: [...header(r), ...a.facts, a.end].join('\n'), schema: obj(props) };
+      'Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.'].join('\n'),
+  ].join('\n\n'), user: [...header(r), ...a.facts, a.end, ...r.party.filter(m => a.talk?.[m.id]).map(m => `Home talk, ${m.id}: ${a.talk![m.id]}.`)].join('\n'), schema: obj(props) };
 }

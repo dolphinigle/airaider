@@ -14,7 +14,7 @@
 // is gone (pruneAi).
 
 import { P } from '../params';
-import { ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
+import { endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords } from '../quest/foresee';
 import { seedRng } from '../rng';
 import {
@@ -121,7 +121,7 @@ export function runAfterRequest(s: GameState, run: Run): void {
     speaking.push(n.index);
     facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${q.foeNames.join(', ')}` : `${node.skill} check`}): ${factWords(s, n, q.bossName)}`);
   }
-  put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad.filter(id => !deadBy.has(id)) }, fallback: {} });
+  put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad.filter(id => !deadBy.has(id)), talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
 
 /**

@@ -2,18 +2,18 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Runa Koval, a mercenary: Nordic or Slavic human woman.
-Personality: Kind, Honest, Stubborn.
+Erik Berg, a mercenary: Nordic or Slavic human man.
+Personality: Fickle, Craven.
 They fight as Magic: slow blasts that hit every foe.
 
-style: the flavour of their magic, from: Lightning, Frost, Unorthodox.
-element: what their magic deals, from: Lightning, Frost.
+style: the flavour of their magic, from: Dark, Fire, Unorthodox.
+element: what their magic deals, from: Dark, Fire.
 weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
 move: the move that fits them best:
-- Blast: the biggest blast
-- Withering Blast: foes it hits cannot heal for a while
 - Staggering Blast: knocks every foe's attack bar back
-mods: the touch that shapes the move, from: Evasive (dodges more), Charging (strong early in the fight).
+- Withering Blast: foes it hits cannot heal for a while
+- Quick Blasts: half the blast, twice as often
+mods: the touch that shapes the move, from: Heavy (slow but huge), Focused (strong against a lone foe).
 name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
 
 === schema
@@ -32,16 +32,16 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "style": {
    "type": "string",
    "enum": [
-    "Lightning",
-    "Frost",
+    "Dark",
+    "Fire",
     "Unorthodox"
    ]
   },
   "element": {
    "type": "string",
    "enum": [
-    "Lightning",
-    "Frost"
+    "Dark",
+    "Fire"
    ]
   },
   "weapon": {
@@ -50,9 +50,9 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "move": {
    "type": "string",
    "enum": [
-    "Blast",
+    "Staggering Blast",
     "Withering Blast",
-    "Staggering Blast"
+    "Quick Blasts"
    ]
   },
   "mods": {
@@ -60,8 +60,8 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
    "items": {
     "type": "string",
     "enum": [
-     "Evasive",
-     "Charging"
+     "Heavy",
+     "Focused"
     ]
    },
    "minItems": 1,

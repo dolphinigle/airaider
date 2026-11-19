@@ -36,7 +36,7 @@ export interface RunReq extends ReqBase {
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and
   // the mercs alive at the end (each gets an end line). Absent: the plan-time call (before lines only).
-  after?: { facts: string[]; end: string; alive: string[] };
+  after?: { facts: string[]; end: string; alive: string[]; talk?: Record<string, string> }; // talk: D-1072, each merc's dealt Reward topic in words
 }
 
 /** A met recruit or captive (a captive ticket's Stranger, D-0428; `thrall` false for both now), or a starter (fixed: the engine's skill picks stand) (D-0298, D-0304, D-0309). */

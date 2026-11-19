@@ -84,7 +84,7 @@ export const RACE_ATTRS: Record<Race, Partial<Record<Attr, number>>> = {
 export const GENDERS = ['man', 'woman'] as const;
 
 /**
- * D-0298: the 25 backgrounds and the skills each skews (×P.roster.backgroundSkew in the deal; a combat skill skews the class
+ * D-0298: the 25 backgrounds (D-1071: 28, Freed Thrall, Shaman, Courtier) and the skills each skews (×P.roster.backgroundSkew in the deal; a combat skill skews the class
  * deal). D-0561 item 2: the old battle skills mapped to their class (Two-handed, Polearm, Weapon and Shield, Dual Wield, Single
  * Weapon, Unarmed, Berserk → Melee; Shooting, Throwing → Ranged; the four Magics → Magic; Holy Magic, Animal Companion → Spirit).
  */
@@ -97,6 +97,8 @@ export const BACKGROUNDS: Record<string, SkillName[]> = {
   Scholar: ['Lore', 'Alchemy'], Artisan: ['Crafting', 'Tailoring'], Officer: ['Leadership', 'Melee'], Knight: ['Melee', 'Leadership'],
   Noble: ['Melee', 'Leadership', 'Negotiation'], Assassin: ['Roguery', 'Alchemy', 'Ranged'], Witch: ['Magic', 'Alchemy'],
   Wizard: ['Magic', 'Lore'],
+  // D-1071 (designer): the world's dark side and its tribes; flavor like the rest (a Shaman covers herbalists, so it skews Doctor)
+  'Freed Thrall': ['Athletics', 'Intimidation', 'Survival'], Shaman: ['Spirit', 'Nature', 'Doctor'], Courtier: ['Roguery', 'Artistry', 'Negotiation'],
 };
 /** D-0561 item 2: the 15 old battle skills and the class each became (data that still names one maps through here: the magic workshops' Jobs). */
 export const OLD_SKILL_CLASS: Record<string, BattleSkill> = {
@@ -109,6 +111,7 @@ export const BACKGROUND_STYLES: Record<string, string[]> = {
   Soldier: ['Polearm', 'Weapon and shield'], Thief: ['Dual wield'], Sailor: ['Single weapon'], Laborer: ['Two-handed heavy'], Thug: ['Unarmed'],
   Bandit: ['Throwing'], Entertainer: ['Throwing'], Mercenary: ['Two-handed graceful'], Monk: ['Unarmed'], Priest: ['Holy'], Smith: ['Two-handed heavy'],
   Officer: ['Single weapon'], Knight: ['Weapon and shield'], Noble: ['Single weapon'], Assassin: ['Throwing'],
+  Shaman: ['Nature'], Courtier: ['Single weapon'], // D-1071
 };
 /** D-0299: each race's Style (a merc's room wants its race's Style about half the time); D-0818 item 2: one each for the four peoples. */
 export const RACE_STYLES: Record<Race, string[]> = {

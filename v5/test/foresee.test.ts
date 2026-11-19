@@ -5,7 +5,7 @@ import { hardGame } from './unlock-helpers';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
 import { advanceRun } from '../src/engine/quest';
 import { foresee } from '../src/engine/quest/foresee';
-import { callName, stockAfter } from '../src/engine/quest/dialogue';
+import { callName, endTalk, stockAfter } from '../src/engine/quest/dialogue';
 import { applyAiText } from '../src/engine/text';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
@@ -71,6 +71,27 @@ describe('D-0599 stock lines keyed by the facts (AI off)', () => {
       const l = stockAfter(s, run, { index: 1, kind: 'check', skill: 'Lore', actor: c, passed, ends: false });
       expect(l.map(x => x.speaker)).toEqual([c]);
     }
+  });
+});
+
+describe('D-1072 the Reward comment talks about one thing the run did, dealt per merc', () => {
+  it('each living merc gets a topic, no two the same, at most one on the purse; the departure call names each; the stock lines follow it and vary', () => {
+    const topics = new Set<string>();
+    for (let seed = 1; seed <= 12; seed++) for (const [qi, size, up] of [[0, 3, 0], [1, 3, 3], [2, 3, 5]] as const) {
+      const s = depart(seed, qi, size, up), run = s.quest.run!, talk = endTalk(s, run), ids = Object.keys(talk);
+      const alive = run.squad.filter(id => !run.foreseen!.nodes.some(n => n.down?.some(d => d.dead && d.unit === id)));
+      expect(ids.sort()).toEqual([...alive].sort());
+      const keys = ids.map(id => `${talk[id]!.topic}:${talk[id]!.about}`);
+      expect(new Set(keys).size).toBe(keys.length);
+      expect(ids.filter(id => ['full', 'part', 'none'].includes(talk[id]!.topic)).length).toBeLessThanOrEqual(1);
+      for (const id of ids) topics.add(talk[id]!.topic);
+      const pa = promptFor(reqs(s).after);
+      for (const id of ids) expect(pa.user).toContain(`Home talk, ${id}: ${talk[id]!.words}.`);
+      playAll(s);
+      const lines = run.squad.map(id => rewardComment(s, run, id)).filter(Boolean);
+      expect(new Set(lines).size).toBe(lines.length); // a squad never says the same line twice
+    }
+    expect(topics.size).toBeGreaterThanOrEqual(6); // the comments range over the run, not one subject
   });
 });
 

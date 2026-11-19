@@ -2,7 +2,8 @@
 import { P } from '../params';
 import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, NoteKind, Run, SpeechLine, WeekReport } from '../types';
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
-import type { SkillName } from '../data';
+import { BATTLE_ITEM, type SkillName } from '../data';
+import { answers } from './items';
 import { bestSkill } from '../roster';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
@@ -85,30 +86,110 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
   return out;
 }
 
-/** D-0599: the Reward screen's stock lines by how the run really ended, hashed per run and merc. */
-const END: Record<'win' | 'costly' | 'fail' | 'retreat', readonly string[]> = {
-  win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
-  costly: ['We won. It cost us.', 'Get the healer ready.', 'That cost us too much.', 'We won, but it hurt.', 'I just want to go home.'],
-  fail: ["We weren't ready.", 'That could have gone better.', 'Next time.', 'I need a rest.', 'We messed that one up.'],
-  retreat: ['At least we got out.', 'That was the right call.', 'We had to get out of there.', 'Not today, then.', "I'm just glad we're alive."],
+/**
+ * D-1072 (designer: "make the "quets reward" comment varies much more, like the "end of week" comment. it should comment on the quest
+ * randomly, for example: reward, who dealt the most damage, the boss, the reward (all), the reward (partial), injury, took a lot of
+ * damage, battle items bougth and useful, battle items bought and not useful, etc etc."): each merc alive at the end talks about one
+ * thing the run really did, dealt per merc (hashed), no two mercs the same topic and at most one on the purse. The departure call
+ * writes the line to that topic; the stock line is the topic's. Flavor only (D-0467).
+ */
+export type EndTopic = 'killer' | 'top' | 'tank' | 'hurt' | 'close' | 'dead' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
+  | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home';
+export interface EndTalk { topic: EndTopic; about: string; words: string } // about: the merc the fact is about ('' none); words: the topic for the AI
+/** a topic's stock lines: `self` said by the merc it is about, `mate` by another ({n} their first name) */
+const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly string[] }> = {
+  killer: { self: ['Did you see that last blow?', 'That boss went down hard.', 'I got the big one.', "Their leader won't trouble anyone now.", 'One swing. That was all it took.'],
+    mate: ['{n} finished the boss. Clean.', 'That last blow was all {n}.', 'Remind me never to cross {n}.', '{n} took their leader down.', 'Drinks for {n} tonight.'] },
+  top: { self: ['I did most of the fighting.', 'My arm is tired from all that.', 'I kept them busy.', 'I lost count of them.', 'Good day for my blade.'],
+    mate: ['{n} carried that fight.', '{n} did half the work.', "I barely got a swing in. {n}'s fault.", 'Where did {n} learn to fight like that?', 'Stay near {n} next time.'] },
+  tank: { self: ['They all came for me.', "I'll feel every hit tomorrow.", 'I soaked up the worst of it.', 'Somebody had to stand in front.', 'My shield arm is numb.'],
+    mate: ['{n} took the hits for us.', 'Thank {n} for standing in front.', '{n} held the line.', 'Buy {n} a drink. They earned it.', '{n} took a beating for us.'] },
+  hurt: { self: ['This wound is going to scar.', 'I need the healer first thing.', "Walk slower. I'm hurt.", 'It hurts to breathe.', "I'll live. Probably."],
+    mate: ['Lean on me, {n}.', 'Get {n} to the healer.', '{n} needs rest, not a lecture.', 'Easy, {n}. Almost home.', "Hang on, {n}. We're close."] },
+  close: { self: ['I nearly died back there.', 'My hands are still shaking.', 'Too close. Far too close.', "I thought that was the end of me.", 'I owe someone my life.'],
+    mate: ['We nearly lost {n}.', '{n} was this close to the grave.', "Don't scare me like that, {n}.", '{n}, you look half dead.', 'Keep {n} out of the front for a while.'] },
+  dead: { mate: ["{n} isn't coming home.", "I keep waiting for {n}'s voice.", "We'll drink for {n} tonight.", '{n} deserved better.', 'Somebody tell me {n} is fine.'] },
+  full: { self: ['Heavy purse this time.', 'Every coin they promised.', "Now that's a payday.", 'Good haul. I am buying.', 'The client paid in full.'] },
+  part: { self: ['Only part of the pay.', 'Lighter purse than promised.', 'Could have earned more.', 'Half a payday is still a payday.', 'We left coin on the table.'] },
+  none: { self: ['Not a coin to show for it.', 'All that for nothing.', 'No pay this time.', 'Empty purse, sore feet.', "We'll earn it next time."] },
+  find: { self: ['Wait till they see what we found.', 'Good find out there.', 'We are bringing something back.', 'Worth the trip for that alone.', 'Lucky find, that one.'] },
+  itemGood: { self: ['Glad I packed that.', 'That kit saved our necks.', 'Best thing I brought.', 'Packing that was the right call.', 'It worked just as promised.'] },
+  itemIdle: { self: ['Carried that thing for nothing.', 'Never even needed my kit.', 'Wasted a pack slot there.', 'Next time I pack lighter.', 'Should have brought something else.'] },
+  checkPass: { self: ['That trick on the way paid off.', 'Told you I could manage it.', 'Easy work on the road.', 'You can thank me later.', 'Not bad, if I say so.'],
+    mate: ['Nice work back there, {n}.', '{n} got us through that.', 'Good thing {n} came along.', '{n} knew just what to do.', 'Clever, {n}. Very clever.'] },
+  checkFail: { self: ['I messed up on the way.', 'Sorry about that slip.', "Don't remind me about the road.", 'I should have done better.', 'That one is on me.'],
+    mate: ["Don't worry about it, {n}.", "{n}, we'll practise that.", 'We all slip sometimes, {n}.', 'Shake it off, {n}.', '{n} will get it next time.'] },
+  win: { self: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'Home, then.', 'Not bad for a day.'] },
+  costly: { self: ['We won. It cost us.', 'That cost us too much.', 'We won, but it hurt.', 'I just want to go home.', 'Not the clean win I wanted.'] },
+  fail: { self: ["We weren't ready.", 'That could have gone better.', 'Next time.', 'We messed that one up.', 'Back to training, then.'] },
+  retreat: { self: ['At least we got out.', 'That was the right call.', 'We had to get out of there.', 'Not today, then.', "I'm just glad we're alive."] },
+  home: { self: ['I could use a drink.', 'A hot meal, then bed.', 'I want a bath.', 'Wake me next week.', 'I miss my own bunk.'] },
 };
-/** the stock comment for a merc (a line in `used` passes to the table's next, so a squad never says the same twice) */
-function stockEnd(s: GameState, run: Run, unit: string, used: Set<string>): string {
-  const k = run.result === 'win' ? (run.deaths.length || Object.keys(run.injuries).length ? 'costly' : 'win') : run.result === 'retreat' ? 'retreat' : 'fail';
-  const xs = END[k], at = hash(`${s.seed}:${run.quest.id}:${unit}:reward`) % xs.length;
-  return xs.map((_, i) => xs[(at + i) % xs.length]!).find(l => !used.has(l)) ?? xs[at]!;
+const PURSE = new Set<EndTopic>(['full', 'part', 'none']);
+
+/** D-1072: what each merc alive at the end talks about on the Reward screen (from the run as foreseen, which is the real run, D-0730). */
+export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
+  const f = run.foreseen, nodes = f?.nodes ?? run.facts ?? [], result = f?.result ?? run.result ?? 'win';
+  const downs = nodes.flatMap(n => n.down ?? []), dead = new Set(downs.filter(d => d.dead).map(d => d.unit));
+  const alive = run.squad.filter(id => !dead.has(id) && !run.deaths.includes(id) && findMerc(s, id));
+  const name = (id: string): string => callName(s, run.squad, id);
+  const most = (xs: string[]): string => { const c: Record<string, number> = {}; for (const x of xs) c[x] = (c[x] ?? 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] ?? ''; };
+  const fights = nodes.filter(n => n.kind === 'fight'), killer = fights.find(n => n.killer)?.killer ?? '';
+  const top = most(fights.flatMap(n => (n.top ? [n.top.unit] : []))), tank = most(fights.flatMap(n => (n.tank ? [n.tank] : [])));
+  const close = fights.flatMap(n => (n.close ? [n.close.unit] : [])).find(u => !dead.has(u)) ?? '';
+  const hurt = [...new Set(downs.filter(d => !d.dead).map(d => d.unit))].filter(u => !dead.has(u));
+  const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).find(Boolean) ?? 'a wound';
+  const checks = nodes.filter(n => n.kind === 'check' && n.actor), gold = f?.gold ?? (run.banked.gold > 0 ? 'part' : 'none'), finds = f?.finds ?? [];
+  const item = (u: string): { name: string; good: boolean } | null => {
+    const id = run.items?.[u], d = id ? BATTLE_ITEM[id] : undefined;
+    if (!d) return null;
+    const a = answers(s, run.quest, d, u);
+    return { name: d.name, good: !!run.spent?.[u] || a.counters.length + a.helps.length > 0 };
+  };
+  const end: EndTopic = result === 'win' ? (dead.size || hurt.length ? 'costly' : 'win') : result === 'retreat' ? 'retreat' : 'fail';
+  const how: Record<string, string> = { win: 'how the quest went', costly: 'winning at a cost', fail: 'how the quest went wrong', retreat: 'pulling back alive' };
+  // every topic the run offers: [topic, about, words for the model]
+  const all: [EndTopic, string, string][] = [
+    ...(killer ? [['killer', killer, `${name(killer)} landing the killing blow on the boss, ${run.quest.bossName}`] as [EndTopic, string, string]] : []),
+    ...(top ? [['top', top, `${name(top)} dealing the most damage`] as [EndTopic, string, string]] : []),
+    ...(tank && tank !== top ? [['tank', tank, `${name(tank)} taking the most hits`] as [EndTopic, string, string]] : []),
+    ...hurt.map((u): [EndTopic, string, string] => ['hurt', u, `${name(u)}'s injury (${injury(u)})`]),
+    ...(close && !hurt.includes(close) ? [['close', close, `${name(close)} nearly dying`] as [EndTopic, string, string]] : []),
+    ...[...dead].map((u): [EndTopic, string, string] => ['dead', u, `losing ${name(u)}`]),
+    [gold, '', gold === 'full' ? 'bringing home the full purse' : gold === 'part' ? 'bringing home only part of the purse' : 'coming home with no gold'],
+    ...(finds.length ? [['find', '', `what they found: ${finds.join(', ')}`] as [EndTopic, string, string]] : []),
+    ...checks.map((n): [EndTopic, string, string] => [n.passed ? 'checkPass' : 'checkFail', n.actor!, `${name(n.actor!)} ${n.passed ? 'pulling off' : 'failing'} the ${n.skill ?? ''} check on the way`.replace('  ', ' ')]),
+    [end, '', how[end]!], ['home', '', 'what they want back at the fort'],
+  ];
+  const out: Record<string, EndTalk> = {}, taken = new Set<string>();
+  for (const id of alive) {
+    const mine = item(id);
+    const opts = [...all, ...(mine ? [[mine.good ? 'itemGood' : 'itemIdle', id, `the ${mine.name} they packed ${mine.good ? 'paying off' : 'not being needed'}`] as [EndTopic, string, string]] : [])]
+      .filter(([t, about]) => !taken.has(`${t}:${about}`) && !(PURSE.has(t) && [...taken].some(k => PURSE.has(k.split(':')[0] as EndTopic)))
+        && (about === id ? !!END_LINES[t].self : about ? !!END_LINES[t].mate : true));
+    const [topic, about, words] = opts[hash(`${s.seed}:${run.quest.id}:${id}:endtopic`) % opts.length] ?? ['home', '', 'what they want back at the fort'];
+    taken.add(`${topic}:${about}`);
+    out[id] = { topic, about, words };
+  }
+  return out;
+}
+/** the topic's stock line for a merc (a line in `used` passes to the table's next, so a squad never says the same twice) */
+function stockEnd(s: GameState, run: Run, unit: string, t: EndTalk, used: Set<string>): string {
+  const set = END_LINES[t.topic], xs = (t.about && t.about !== unit ? set.mate : set.self) ?? set.self ?? set.mate!;
+  const at = hash(`${s.seed}:${run.quest.id}:${unit}:reward`) % xs.length, n = t.about ? callName(s, run.squad, t.about) : '';
+  return xs.map((_, i) => xs[(at + i) % xs.length]!.replace('{n}', n)).find(l => !used.has(l)) ?? xs[at]!.replace('{n}', n);
 }
 /** the run ended as foreseen: the same result after the same nodes, the last node as foreseen */
 export const asForeseen = (run: Run): boolean => !!run.foreseen && run.result === run.foreseen.result && run.at === run.foreseen.at && same(run.facts?.at(-1), run.foreseen.nodes.at(-1));
 
-/** A merc's Reward comment: the departure call's end line when the run ended as foreseen, else the stock line for how it really
- *  ended; none for a merc who died or a run still going. Flavor only (D-0467). */
+/** A merc's Reward comment: the departure call's end line when the run ended as foreseen, else the stock line for its topic (D-1072);
+ *  none for a merc who died or a run still going. Flavor only (D-0467). */
 export function rewardComment(s: GameState, run: Run, unit: string): string | null {
   if (!run.result || run.deaths.includes(unit) || !run.squad.includes(unit)) return null;
   const c = run.comments?.[unit], fore = asForeseen(run);
   if (fore && c?.end) return c.end;
-  const used = new Set<string>();
-  for (const id of run.squad.filter(x => !run.deaths.includes(x))) { const l = stockEnd(s, run, id, used); if (id === unit) return l; used.add(l); }
+  const talk = endTalk(s, run), used = new Set<string>();
+  for (const id of run.squad.filter(x => talk[x])) { const l = stockEnd(s, run, id, talk[id]!, used); if (id === unit) return l; used.add(l); }
   return null;
 }
 

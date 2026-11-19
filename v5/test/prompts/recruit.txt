@@ -2,34 +2,34 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a Nordic or Slavic human woman, once a merchant. How they were met: a drifter from the salt marsh.
-Traits: Short, Scarred, Kind, Honest, Stubborn.
-They already know Doctor (wounds and sickness), Nature (plants and weather).
+A character's card: a Nordic or Slavic human man, once a courtier. How they were met: a drifter from the salt marsh.
+Traits: Fickle, Craven.
+They already know Doctor (wounds and sickness), Tailoring (cloth and sewing).
 They fight with Magic (battle spells).
-room: their room's style, from: Tropical, Rustic, Classical.
-background: their exact former trade in one or two words, a specific kind of merchant.
-name: a given name that fits them, starting with Go.
+room: their room's style, from: Ancient, Rustic, Medieval.
+background: their exact former trade in one or two words, a specific kind of courtier.
+name: a given name that fits them, starting with Ya.
 Archetypes that fit them, and how each talks:
-- team mom: fussing; keeps after your meals, your sleep and your posture
-- delinquent: slouching, "yeah"; will not do extra work
-- grump: gruff, grumbles "bah"; complains about the noise and the cold
-- dumb muscle: short, simple words; offers to lift or smash whatever is in the way
-- loyal retainer: solemn and formal, bows; treats you as their lord
-- honor-bound: stiff and formal; holds everyone to their word
+- casanova: smooth and confident, calls you "love"; sweet-talks you, then eyes someone else
+- tease: friendly, laughs easily; pokes gentle fun at you
+- doormat: quick to agree, "sure, okay"; says yes to anything asked
+- coward: nervous and quick; always looking for the way out
+- nervous wreck: jittery, rushes words; jumps at every noise
+- smug: pleased with themselves, chuckles; sure they are smarter than you
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.
-greeting: their first words to the leader, a stranger: their first name, then what they do, Nature (plants and weather), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+greeting: their first words to the leader, a stranger, starting with what they do, Doctor (wounds and sickness), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Tough survivor): You the one hiring? I can live off the land. Don't need much looking after.
 Greeting (Deadpan sweetheart): Thanks for pulling me out. I guard wagons. I can cook, too.
-Greeting (Smug opportunist): Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?
-Card line (Dim bully): What're you looking at? ...Oh. Hi.
-Remark: My tentmate snores all night.
+Card line (Cynical saint): Bless you. You still look awful.
+Remark: My feet hurt from all that walking.
 
 === schema
 {
@@ -52,9 +52,9 @@ Remark: My tentmate snores all night.
   "room": {
    "type": "string",
    "enum": [
-    "Tropical",
+    "Ancient",
     "Rustic",
-    "Classical"
+    "Medieval"
    ]
   },
   "background": {
@@ -68,12 +68,12 @@ Remark: My tentmate snores all night.
    "items": {
     "type": "string",
     "enum": [
-     "team mom",
-     "delinquent",
-     "grump",
-     "dumb muscle",
-     "loyal retainer",
-     "honor-bound"
+     "casanova",
+     "tease",
+     "doormat",
+     "coward",
+     "nervous wreck",
+     "smug"
     ]
    },
    "minItems": 1,
@@ -85,12 +85,12 @@ Remark: My tentmate snores all night.
   "voice": {
    "type": "string",
    "enum": [
-    "team mom",
-    "delinquent",
-    "grump",
-    "dumb muscle",
-    "loyal retainer",
-    "honor-bound"
+    "casanova",
+    "tease",
+    "doormat",
+    "coward",
+    "nervous wreck",
+    "smug"
    ]
   },
   "speech": {

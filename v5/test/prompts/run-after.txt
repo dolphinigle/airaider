@@ -5,20 +5,21 @@ The lines below say what happened at each step listed. after: one bubble said ri
 
 speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
 
-reward, for each merc alive at the end: end: what they say on the way home about how it ended, as the End line says.
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
 
 Examples from another quest:
 n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
-reward: Lior end: Next round is on me, Isolde.
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
 
 === user
-Quest: Hunt in the sunken chapel. Unknown foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: something nobody can name.
+Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: bandits, raiders and cultists.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n2 (Nature check): Ines tried it and pulled it off: more reward.
-n3 (final fight, with the boss The Hunger): won; Ines landed the killing blow on the boss, The Hunger; nobody got badly hurt.
-End: the quest was done; brought home the full purse and a recruit.
+n2 (Crafting check): Ines tried it and pulled it off: more reward.
+n3 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
+End: the quest was done; brought home the full purse and wood.
+Home talk, m1: what they want back at the fort.
 
 === schema
 {
