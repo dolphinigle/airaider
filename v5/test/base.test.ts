@@ -1,5 +1,6 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
 import { describe, expect, it } from 'vitest';
+import { unmetPenaltyOf } from '../src/engine/base/week';
 import { openBeds } from './unlock-helpers';
 import { FOOD_GOODS, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
@@ -398,7 +399,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const s = rich(), ms = s.roster.mercs.map(m => plain(m, { Cooking: 1 }));
     build(s, 'Mess Hall');
     run(s, { t: 'assign', unit: ms[0]!.id, building: 'Mess Hall', job: 0 });
-    s.stock.vegetables = 100;
+    s.stock.vegetables = 100; s.stock.linen = 100; // D-1046: the opening has no linen
     return { s, ms };
   }
   it('B21: mercs start with no needs; a need opens only through research of its core building', () => {
@@ -417,7 +418,7 @@ describe('Morale and Terror (B21–B26)', () => {
     for (const m of ms) expect(m.morale).toBeCloseTo(itemPoints('Food', 1)); // unstaffed: the goods alone (D-0490, D-0492), no service points
     expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * itemDrawShare('Food', 'vegetables', 1));
     s.stock.vegetables = 0; week(s);
-    for (const m of ms) expect(m.morale).toBe(-P.morale.unmetPenalty.Food!); // no Food at all: the penalty (D-0546: the other needs still met)
+    for (const m of ms) expect(m.morale).toBe(-unmetPenaltyOf('Food', m.level)); // no Food at all: the penalty (D-0546: the other needs still met)
   });
   it('B23, D-0927: each item draws its own tier\'s X whatever else is on; a new good raises Morale and adds only its own draw', () => {
     const { s, ms } = fed();
@@ -597,7 +598,9 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     week(s);
     // D-1022: steeper than linear in the slot score, no cap (score 40: Craftsmanship alone)
-    expect(relicMod(40)).toBeCloseTo(P.base.relicModCoef * 40 ** P.base.relicModPower);
+    const t = P.base.relicModByStar; // D-1046: the star table, on the last step's slope past 5
+    expect(relicMod(40)).toBeCloseTo(t[4]! + (t[4]! - t[3]!) * 35);
+    expect(relicMod(1)).toBeGreaterThan(0); expect(relicMod(3)).toBeCloseTo(t[2]!);
     expect(relicMod(4) / relicMod(2)).toBeGreaterThan(2);
     expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + relicMod(40)) / (1 + P.base.tierStepMod));
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });

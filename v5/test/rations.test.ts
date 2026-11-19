@@ -1,6 +1,8 @@
 // D-0449 to D-0452: the five basic needs are always on. The starting stock (D-0452), the rations drawn with no building and no
 // Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
+import { traitMoraleOf } from '../src/engine/base/week';
+import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import { P, RATION_GOOD, choices, estimateQuest, goodsView, hasAccess, medicineOut, moraleSources, needNotes, newGame, previewWeek, rationView, step, stockView, unmetMercs, weekPlan } from '../src/engine';
 import { accessLock, applyBaseCommand, consumeNeeds, rationDraw, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
@@ -32,7 +34,7 @@ describe('D-0452: the starting stock', () => {
     for (const need of BASIC_NEEDS) {
       expect(needItems(need).find(i => i.tier === 1)!.goods).toEqual([RATION_GOOD[need]]);
       expect(s.stock[RATION_GOOD[need]!]).toBe(P.start.stock[RATION_GOOD[need]!]);
-      expect(s.stock[RATION_GOOD[need]!]).toBeGreaterThan(0);
+      if (need !== 'Clothing') expect(s.stock[RATION_GOOD[need]!]).toBeGreaterThan(0); // D-1046: no linen at the start
     }
   });
   it.skip('a clock: with no producer the starters\' rations run Food and Water out first, in a few weeks', () => {
@@ -62,14 +64,14 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     consumeNeeds(s, ev, fed);
     for (const need of BASIC_NEEDS) {
       const g = RATION_GOOD[need]!, eats = need === 'Food' ? s.roster.mercs.reduce((a, m) => a + 1 + m.traits.reduce((x, t) => x + (P.roster.traitFood[t.name] ?? 0), 0), 0) : n;
-      expect(before[g]! - s.stock[g]!).toBeCloseTo(eats * rationDraw(g), 6); // D-0791, D-0927: a tier-1 good's X at its value
+      expect(before[g]! - s.stock[g]!).toBeCloseTo((before[g] ?? 0) > 0 ? eats * rationDraw(g) : 0, 6); // D-0791, D-0927: a tier-1 good's X at its value
     }
     expect(s.roster.mercs.every(m => Object.keys(m.needs).length === 0)).toBe(true); // a ration gives no Morale (D-0449 item 3)
     expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
     setMorale(s, ev);
-    const m = s.roster.mercs[0]!, traits = m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
-    expect(m.morale).toBeCloseTo(traits - P.morale.unmetPenalty.Food!, 6); // D-0307 as it was: no Food Morale, the penalty
-    expect(m.unmet).toEqual(['Food']); // D-0546: a ration drawn meets Drink, Hygiene and Clothing (no penalty), not Food
+    const m = s.roster.mercs[0]!, traits = traitMoraleOf(m);
+    expect(m.morale).toBeCloseTo(traits - unmetPenaltyOf('Food', m.level) - unmetPenaltyOf('Clothing', m.level), 6); // D-0307 as it was: no Food Morale, the penalty; D-1046: no linen, Clothing unmet
+    expect(m.unmet).toEqual(['Food', 'Clothing']); // D-0546: a ration drawn meets Drink and Hygiene (no penalty), not Food; Clothing has no linen (D-1046)
   });
   it('a need with none of its goods in stock draws nothing and leaves the merc short; no stock goes negative', () => {
     const s = newGame({ seed: 2 }), fed = noFed();
@@ -86,7 +88,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     s.base.flows = {};
     consumeNeeds(s, ev);
     setMorale(s, ev);
-    const m = s.roster.mercs[0]!, traits = m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), u = P.morale.unmetPenalty;
+    const m = s.roster.mercs[0]!, traits = traitMoraleOf(m), u = P.morale.unmetPenalty;
     expect(m.unmet).toEqual(['Food', 'Drink', 'Hygiene', 'Clothing']);
     expect(m.morale).toBeCloseTo(traits - u.Food! - u.Drink! - u.Hygiene! - u.Clothing!, 6);
     // the screens read the projection of the week as planned (the same stock, all four out)

@@ -63,8 +63,8 @@
    ]
   },
   "milk": {
-   "value": 1.05,
-   "size": 0.5,
+   "value": 2.1,
+   "size": 1,
    "sources": [
     {
      "building": "Pasture",
@@ -72,9 +72,9 @@
       "vegetables"
      ],
      "inputs": {
-      "vegetables": 0.5
+      "vegetables": 1
      },
-     "work": 0.5
+     "work": 1
     },
     {
      "building": "Pasture",
@@ -82,9 +82,9 @@
       "grain"
      ],
      "inputs": {
-      "grain": 0.5
+      "grain": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
@@ -179,7 +179,7 @@
       "meat"
      ],
      "inputs": {
-      "cages": 1,
+      "cages": 0.5,
       "meat": 0.25
      },
      "work": 0.25
@@ -295,14 +295,14 @@
    ]
   },
   "gems": {
-   "value": 1,
-   "size": 1,
+   "value": 2,
+   "size": 0.5,
    "sources": [
     {
      "building": "Mine",
      "recipe": [],
      "inputs": {},
-     "work": 1
+     "work": 2
     }
    ]
   },
@@ -397,8 +397,8 @@
    ]
   },
   "games": {
-   "value": 0.814,
-   "size": 0.25,
+   "value": 3.255,
+   "size": 1,
    "sources": [
     {
      "building": "Workshop",
@@ -406,9 +406,9 @@
       "planks"
      ],
      "inputs": {
-      "planks": 0.25
+      "planks": 1
      },
-     "work": 0.25
+     "work": 1
     }
    ]
   },
@@ -505,8 +505,8 @@
    ]
   },
   "leather": {
-   "value": 1.05,
-   "size": 0.5,
+   "value": 2.1,
+   "size": 1,
    "sources": [
     {
      "building": "Tailor",
@@ -514,15 +514,15 @@
       "hides"
      ],
      "inputs": {
-      "hides": 0.5
+      "hides": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
   "basic clothes": {
-   "value": 0.814,
-   "size": 0.25,
+   "value": 3.255,
+   "size": 1,
    "sources": [
     {
      "building": "Tailor",
@@ -530,9 +530,9 @@
       "linen"
      ],
      "inputs": {
-      "linen": 0.25
+      "linen": 1
      },
-     "work": 0.25
+     "work": 1
     },
     {
      "building": "Tailor",
@@ -540,15 +540,15 @@
       "leather"
      ],
      "inputs": {
-      "leather": 0.5
+      "leather": 1
      },
-     "work": 0.25
+     "work": 1
     }
    ]
   },
   "boots": {
-   "value": 1.365,
-   "size": 0.25,
+   "value": 2.73,
+   "size": 0.5,
    "sources": [
     {
      "building": "Tailor",
@@ -558,9 +558,9 @@
      ],
      "inputs": {
       "leather": 0.5,
-      "rope": 0.25
+      "rope": 0.5
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
@@ -581,8 +581,8 @@
    ]
   },
   "gloves": {
-   "value": 0.683,
-   "size": 0.125,
+   "value": 1.365,
+   "size": 0.25,
    "sources": [
     {
      "building": "Tailor",
@@ -592,9 +592,9 @@
      ],
      "inputs": {
       "leather": 0.25,
-      "wool": 0.25
+      "wool": 0.5
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -610,7 +610,7 @@
       "rope"
      ],
      "inputs": {
-      "leather": 0.25,
+      "leather": 0.125,
       "iron": 0.125,
       "rope": 0.125
      },
@@ -619,7 +619,7 @@
    ]
   },
   "fine clothes": {
-   "value": 1.379,
+   "value": 1.773,
    "size": 0.125,
    "sources": [
     {
@@ -632,9 +632,9 @@
      ],
      "inputs": {
       "linen": 0.125,
-      "dye": 0.5,
-      "gems": 0.125,
-      "leather": 0.25
+      "dye": 0.25,
+      "gems": 0.25,
+      "leather": 0.125
      },
      "work": 0.125
     },
@@ -647,16 +647,16 @@
      ],
      "inputs": {
       "wool": 0.25,
-      "dye": 0.5,
-      "gems": 0.125
+      "dye": 0.25,
+      "gems": 0.25
      },
      "work": 0.387
     }
    ]
   },
   "fine boots": {
-   "value": 1.061,
-   "size": 0.0625,
+   "value": 2.123,
+   "size": 0.125,
    "sources": [
     {
      "building": "Tailor",
@@ -667,16 +667,16 @@
      ],
      "inputs": {
       "leather": 0.125,
-      "belts and clasps": 0.5,
+      "belts and clasps": 1,
       "dye": 0.25
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },
   "bandages": {
-   "value": 0.814,
-   "size": 0.25,
+   "value": 3.255,
+   "size": 1,
    "sources": [
     {
      "building": "Tailor",
@@ -684,9 +684,9 @@
       "linen"
      ],
      "inputs": {
-      "linen": 0.25
+      "linen": 1
      },
-     "work": 0.25
+     "work": 1
     }
    ]
   },
@@ -739,8 +739,8 @@
    ]
   },
   "jewelry": {
-   "value": 0.828,
-   "size": 0.125,
+   "value": 2.443,
+   "size": 0.25,
    "sources": [
     {
      "building": "Smithy",
@@ -749,10 +749,10 @@
       "dye"
      ],
      "inputs": {
-      "gems": 0.125,
+      "gems": 0.5,
       "dye": 0.5
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -811,8 +811,8 @@
    ]
   },
   "cages": {
-   "value": 1.641,
-   "size": 0.25,
+   "value": 3.281,
+   "size": 0.5,
    "sources": [
     {
      "building": "Smithy",
@@ -821,16 +821,16 @@
       "rope"
      ],
      "inputs": {
-      "iron": 0.25,
-      "rope": 0.25
+      "iron": 0.5,
+      "rope": 0.5
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
   "oil": {
-   "value": 1.05,
-   "size": 0.5,
+   "value": 2.1,
+   "size": 1,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -838,9 +838,9 @@
       "flowers"
      ],
      "inputs": {
-      "flowers": 0.5
+      "flowers": 1
      },
-     "work": 0.5
+     "work": 1
     },
     {
      "building": "Alchemy Lab",
@@ -848,15 +848,15 @@
       "fish"
      ],
      "inputs": {
-      "fish": 0.5
+      "fish": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
   "soap": {
-   "value": 1.076,
-   "size": 0.25,
+   "value": 2.153,
+   "size": 0.5,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -866,15 +866,15 @@
      ],
      "inputs": {
       "oil": 0.5,
-      "flowers": 0.25
+      "flowers": 0.5
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
   "dye": {
-   "value": 1.076,
-   "size": 0.25,
+   "value": 2.153,
+   "size": 0.5,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -883,10 +883,10 @@
       "salt"
      ],
      "inputs": {
-      "flowers": 0.25,
-      "salt": 0.5
+      "flowers": 0.5,
+      "salt": 1
      },
-     "work": 0.25
+     "work": 0.5
     },
     {
      "building": "Alchemy Lab",
@@ -895,16 +895,16 @@
       "salt"
      ],
      "inputs": {
-      "mushrooms": 0.25,
-      "salt": 0.5
+      "mushrooms": 0.5,
+      "salt": 1
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
   "salve": {
-   "value": 1.076,
-   "size": 0.25,
+   "value": 2.153,
+   "size": 0.5,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -913,16 +913,16 @@
       "oil"
      ],
      "inputs": {
-      "herbs": 0.25,
+      "herbs": 0.5,
       "oil": 0.5
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
   "spirits": {
-   "value": 0.696,
-   "size": 0.125,
+   "value": 1.393,
+   "size": 0.25,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -930,9 +930,9 @@
       "beer"
      ],
      "inputs": {
-      "beer": 0.5
+      "beer": 1
      },
-     "work": 0.125
+     "work": 0.25
     },
     {
      "building": "Alchemy Lab",
@@ -940,15 +940,15 @@
       "wine"
      ],
      "inputs": {
-      "wine": 0.5
+      "wine": 1
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
   "potion": {
-   "value": 0.704,
-   "size": 0.0625,
+   "value": 1.407,
+   "size": 0.125,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -958,11 +958,11 @@
       "glassware"
      ],
      "inputs": {
-      "herbs": 0.063,
+      "herbs": 0.125,
       "spirits": 0.5,
-      "glassware": 0.063
+      "glassware": 0.125
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },
@@ -979,7 +979,7 @@
      ],
      "inputs": {
       "flowers": 0.125,
-      "spirits": 1,
+      "spirits": 0.5,
       "glassware": 0.125
      },
      "work": 0.125
@@ -987,8 +987,8 @@
    ]
   },
   "medicines": {
-   "value": 0.927,
-   "size": 0.0625,
+   "value": 1.855,
+   "size": 0.125,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -998,11 +998,11 @@
       "spirits"
      ],
      "inputs": {
-      "bandages": 0.25,
+      "bandages": 0.125,
       "salve": 0.25,
       "spirits": 0.5
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },
@@ -1018,8 +1018,8 @@
       "honey"
      ],
      "inputs": {
-      "spirits": 1,
-      "juice": 0.25,
+      "spirits": 0.5,
+      "juice": 0.125,
       "honey": 0.125
      },
      "work": 0.125
@@ -1027,8 +1027,8 @@
    ]
   },
   "ink": {
-   "value": 1.076,
-   "size": 0.25,
+   "value": 2.153,
+   "size": 0.5,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1037,10 +1037,10 @@
       "oil"
      ],
      "inputs": {
-      "coal": 0.25,
+      "coal": 0.5,
       "oil": 0.5
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
@@ -1056,7 +1056,7 @@
      ],
      "inputs": {
       "flowers": 0.25,
-      "spirits": 2
+      "spirits": 1
      },
      "work": 0.25
     },
@@ -1068,15 +1068,15 @@
      ],
      "inputs": {
       "mushrooms": 0.25,
-      "spirits": 2
+      "spirits": 1
      },
      "work": 0.25
     }
    ]
   },
   "meal": {
-   "value": 0.669,
-   "size": 0.125,
+   "value": 1.339,
+   "size": 0.25,
    "sources": [
     {
      "building": "Kitchen",
@@ -1086,11 +1086,11 @@
       "fish"
      ],
      "inputs": {
-      "vegetables": 0.125,
-      "meat": 0.125,
-      "fish": 0.125
+      "vegetables": 0.25,
+      "meat": 0.25,
+      "fish": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     },
     {
      "building": "Kitchen",
@@ -1100,11 +1100,11 @@
       "fish"
      ],
      "inputs": {
-      "vegetables": 0.125,
-      "mushrooms": 0.125,
-      "fish": 0.125
+      "vegetables": 0.25,
+      "mushrooms": 0.25,
+      "fish": 0.25
      },
-     "work": 0.262
+     "work": 0.525
     },
     {
      "building": "Kitchen",
@@ -1114,17 +1114,17 @@
       "mushrooms"
      ],
      "inputs": {
-      "vegetables": 0.125,
-      "meat": 0.125,
-      "mushrooms": 0.125
+      "vegetables": 0.25,
+      "meat": 0.25,
+      "mushrooms": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
   "feast": {
-   "value": 1.058,
-   "size": 0.0625,
+   "value": 2.116,
+   "size": 0.125,
    "sources": [
     {
      "building": "Kitchen",
@@ -1135,16 +1135,16 @@
      ],
      "inputs": {
       "meal": 0.5,
-      "bread": 0.25,
+      "bread": 0.5,
       "cheese": 0.5
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },
   "roast": {
-   "value": 0.945,
-   "size": 0.125,
+   "value": 1.89,
+   "size": 0.25,
    "sources": [
     {
      "building": "Kitchen",
@@ -1155,12 +1155,12 @@
       "mushrooms"
      ],
      "inputs": {
-      "meat": 0.125,
-      "salt": 0.25,
-      "herbs": 0.125,
-      "mushrooms": 0.125
+      "meat": 0.25,
+      "salt": 0.5,
+      "herbs": 0.25,
+      "mushrooms": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -1183,8 +1183,8 @@
    ]
   },
   "cheese": {
-   "value": 0.683,
-   "size": 0.125,
+   "value": 1.365,
+   "size": 0.25,
    "sources": [
     {
      "building": "Kitchen",
@@ -1194,15 +1194,15 @@
      ],
      "inputs": {
       "milk": 0.25,
-      "salt": 0.25
+      "salt": 0.5
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
   "sweets": {
-   "value": 1.127,
-   "size": 0.0625,
+   "value": 2.254,
+   "size": 0.125,
    "sources": [
     {
      "building": "Kitchen",
@@ -1213,18 +1213,18 @@
       "dye"
      ],
      "inputs": {
-      "honey": 0.063,
-      "bread": 0.25,
+      "honey": 0.125,
+      "bread": 0.5,
       "cheese": 0.5,
       "dye": 0.25
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },
   "juice": {
-   "value": 1.05,
-   "size": 0.5,
+   "value": 2.1,
+   "size": 1,
    "sources": [
     {
      "building": "Kitchen",
@@ -1232,15 +1232,15 @@
       "fruit"
      ],
      "inputs": {
-      "fruit": 0.5
+      "fruit": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
   "tea": {
-   "value": 1.089,
-   "size": 0.125,
+   "value": 2.179,
+   "size": 0.25,
    "sources": [
     {
      "building": "Kitchen",
@@ -1251,12 +1251,12 @@
       "pottery"
      ],
      "inputs": {
-      "herbs": 0.125,
-      "honey": 0.125,
+      "herbs": 0.25,
+      "honey": 0.25,
       "milk": 0.25,
-      "pottery": 0.125
+      "pottery": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -1357,8 +1357,8 @@
    ]
   },
   "spirit essence": {
-   "value": 0.972,
-   "size": 0.125,
+   "value": 1.944,
+   "size": 0.25,
    "sources": [
     {
      "building": "Shrine",
@@ -1367,10 +1367,10 @@
       "oil"
      ],
      "inputs": {
-      "charms": 0.5,
+      "charms": 1,
       "oil": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -1386,15 +1386,15 @@
      ],
      "inputs": {
       "parchment": 0.063,
-      "potion": 1
+      "potion": 0.5
      },
      "work": 0.063
     }
    ]
   },
   "lightning essence": {
-   "value": 0.958,
-   "size": 0.125,
+   "value": 1.916,
+   "size": 0.25,
    "sources": [
     {
      "building": "Laboratory",
@@ -1403,16 +1403,16 @@
       "glassware"
      ],
      "inputs": {
-      "iron": 0.125,
-      "glassware": 0.125
+      "iron": 0.25,
+      "glassware": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
   "frost essence": {
-   "value": 0.87,
-   "size": 0.0625,
+   "value": 1.74,
+   "size": 0.125,
    "sources": [
     {
      "building": "Laboratory",
@@ -1422,15 +1422,15 @@
      ],
      "inputs": {
       "potion": 1,
-      "water": 0.063
+      "water": 0.125
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },
   "fire essence": {
-   "value": 0.994,
-   "size": 0.125,
+   "value": 1.987,
+   "size": 0.25,
    "sources": [
     {
      "building": "Laboratory",
@@ -1440,15 +1440,15 @@
      ],
      "inputs": {
       "spirits": 1,
-      "stone": 0.125
+      "stone": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
   "dark essence": {
-   "value": 2.028,
-   "size": 0.125,
+   "value": 4.056,
+   "size": 0.25,
    "sources": [
     {
      "building": "Laboratory",
@@ -1457,10 +1457,10 @@
       "ink"
      ],
      "inputs": {
-      "beasts": 0.5,
+      "beasts": 1,
       "ink": 0.5
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -1475,7 +1475,7 @@
       "fertilizer"
      ],
      "inputs": {
-      "lightning essence": 8,
+      "lightning essence": 4,
       "fertilizer": 1
      },
      "work": 1

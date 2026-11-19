@@ -10,10 +10,10 @@ const size = s => (s === 1 ? '1' : `1/${Math.round(1 / s)}`);
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
 export const BLOCKS = {
-  'key-table': D => md(['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share (derived)', 'Morale WP', 'Morale buildings\' Effectiveness', 'Morale staff WP (at it)',
+  'key-table': D => md(['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share (T1: the walkthrough\'s draw)', 'Prestige share', 'Surplus share (T1: to progress; under 0 the opening stock)', 'Morale WP', 'Morale buildings\' Effectiveness', 'Morale staff WP (at it)',
     'Prestige WP', 'Prestige goods WP (its toggles)', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale WP a merc', 'Morale to reach this level (shown)', 'Weekly quest', 'Quest surplus on a win',
     'Quest surplus expected', 'Side incomes (½ the quest surplus)', 'Progress WP a week', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP)', 'Price of a purchase (gold)', 'Multiplier the 25% check needs', 'Weeks at the level', 'Week reached'],
-  D.rows.map(r => [r.L, `T${r.tier}`, pct(r.eff), f(r.p, 2), f(r.gap, 2), r.m, f(r.company), pct(r.share), f(r.morale), pct(r.mEff), f(r.mStaffWp), f(r.prestige), f(r.pGoods), r.squad, f(r.producers), r.mStaff, f(r.pStaff),
+  D.rows.map(r => [r.L, `T${r.tier}`, pct(r.eff), f(r.p, 2), f(r.gap, 2), r.m, f(r.company), pct(r.share), pct(r.pShare), pct(r.sShare), f(r.morale), pct(r.mEff), f(r.mStaffWp), f(r.prestige), f(r.pGoods), r.squad, f(r.producers), r.mStaff, f(r.pStaff),
     r.pStaff <= T.PRESTIGE_BUILDINGS ? `${f(r.pStaff)} of ${T.PRESTIGE_BUILDINGS} = ${pct(r.pStaff / T.PRESTIGE_BUILDINGS)}` : `all ${T.PRESTIGE_BUILDINGS} + ${f(r.pStaff - T.PRESTIGE_BUILDINGS)} second Gladiator place`,
     f(r.moraleMerc, 2), D.morale.forLevel[r.L], cap(r.wq.d), f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progress), pct(r.progress / r.company), f(r.per, 2), f(r.price), Math.round(r.price * T.WP_TO_GOLD),
     `${f(r.needMult, 2)}x (has ${r.wq.mult}x)`, f(D.weeks[r.L - 1]), Math.round(D.reach[r.L - 1])])),
@@ -62,26 +62,28 @@ export const BLOCKS = {
     md(['Source', 'Size', 'Opens', 'Price'], [
       ['Tier step', `+${pct(e.tierStep)} each, T1 to T4`, 'a step a tier (the T1 step a tier-1 upgrade)', 'one purchase of its tier'],
       ['Toggle', `net +${e.toggleNet.map(pct).join(' / ')} by its step, shown x${e.toggleShown}`, 'one a tier from T2; a step up a tier (a supplies upgrade)', `one purchase to unlock, one a step; draws goods worth its net x the building's base WP a week`],
-      ['Building relic', `${e.relicCoef} x score^${e.relicPower} (${e.relic.map(r => `${r.star}★ ${pct(r.fit)}`).join(', ')})`, `T${e.relicSlotsOpen} (the split's first relic share)`, 'the relic'],
-      ['Room relic', `+${T.ROOM_SKILL_PER_STAR} working level a star (${e.relic.map(r => `Lv ${r.L} ${r.star}★ ${pct((T.ROOM_SKILL_PER_STAR * r.star) / BASE(r.L))}`).join(', ')})`, `T${e.relicSlotsOpen}`, 'the relic'],
+      ['Building relic', `by star 1-5★: ${e.relicByStar.map(x => pct(x)).join(' / ')}`, `T${e.relicSlotsOpen} (the split's first relic share); the quadratic through the designer's anchors (D-1046)`],
+      ['Room relic', `+${e.roomSkillTenths / 10} working level a star`, `a 3★ room relic is about 10% for its merc at Lv 16 (${e.relic.map(r => `Lv ${r.L} ${r.star}★ ${pct((e.roomSkillTenths / 10) * r.star / BASE(r.L))}`).join(', ')})`],
       ['Gold level', `+${pct(e.goldLevelPct)} each`, 'T4 only', `${D.goldLevel.first} gold, each next x${D.goldLevel.growth} (three: ${D.goldLevel.threeCost}); off production also ${D.goldLevel.prestige} Prestige, each next +${D.goldLevel.prestigeStep}`],
     ]),
     '',
-    md(['Lv', 'Relics\' share', 'Expected star', 'Workers with a matching room relic', 'Room relics give', 'Building relics\' share', 'The curve gives'], e.relic.map(r => [r.L, pct(lerp(T.RELICS, r.L)), `${r.star}★`, pct(T.ROOM_RELIC_HOLDERS[r.L]), `${f(r.room * 100)}%`, `${f(r.building * 100)}%`, `${f(r.fit * 100)}%`])),
+    md(['Lv', 'Relics\' share', 'Relics (the designer\'s anchors)', 'Star', 'A relic\'s share', 'The star table gives'], e.relic.map(r => [r.L, pct(lerp(T.RELICS, r.L)), r.n, `${r.star}★`, pct(r.each), pct(e.relicByStar[r.star - 1])])),
   ].join('\n'); },
 
   toggles: D => md(['Building', 'Toggle', 'Tier', 'Good (its tier)', 'W of the example (one worker at the tier\'s middle level)', 'Units a week at the T2 step (net 25%, Lv 9)', 'T3 step (35%, Lv 14)', 'T4 step (45%, Lv 19)'],
     D.eff.toggles.map(t => [t.building, t.name, `T${t.tier}`, `${t.good} (T${t.goodTier})`, f(t.W), ...t.units.map(u => (u == null ? '-' : f(u, 2)))])),
 
-  opening: D => { const s = D.start; return md(['', 'Value', 'How'], [
-    ['Purchase shortfall at Lv 1 and 2', `${f(s.shortWp)} WP`, `two T1 purchases a week (${f(D.priceWp[0] * T.PURCHASES[0])} WP) less the progress there (${f(D.rows[0].progress)} and ${f(D.rows[1].progress)}), over ${f(D.weeks[0])} + ${f(D.weeks[1])} weeks`],
-    ['Starting gold', s.gold, `the shortfall's gold part (${pct(1 - T.GOODS_SHARE)}) + the first winter's Food bundle at the winter stall (${Math.round(s.winterGold)} gold: one fed week in the halt)`],
-    ['The Lv 1 Morale bridge', `${f(s.moraleWp)} WP of vegetables`, `the first item (${f(D.morale.inc[0], 2)} WP a merc week) for the company over Lv 1's ${f(D.weeks[0])} weeks, less what its ${f(D.rows[0].producers)} producers make: a Lv 1 merc's whole week is the Morale that reaches Lv 2`],
-    ['Opening rations', `${f(s.rationEach, 2)} WP of each ration good`, `Lv 2's company (${D.rows[1].m}) over the weeks of Lv 1 and Lv 2 (${f(D.weeks[0] + D.weeks[1])}); a ration draws ${D.morale.rationWp} WP a merc a week (a token clock, outside the table)`],
-    ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'the rations and the bridge at each good\'s value; the wood also holds the shortfall\'s goods part'],
+  opening: D => { const s = D.start, o = D.walkOld, W = D.walk, mo = D.morale; return [md(['', 'Value', 'How (every term a row\'s)'], [
+    ['Starting gold', s.gold, `over Lv 1-2 (${f(D.weeks[0])} + ${f(D.weeks[1])} weeks): two T1 purchases a week's gold part (${pct(1 - T.GOODS_SHARE)} of ${f(D.priceWp[0] * T.PURCHASES[0])} WP) less the progress (${f(D.rows[0].progress)}, ${f(D.rows[1].progress)} WP): ${f(s.goldWp)} WP = ${Math.floor(s.gold / D.priceGold[0])} T1 purchases' price`],
+    ['Starting wood (the purchases\' goods part)', `${f(s.woodWp)} WP`, `the goods part of those purchases (${pct(T.GOODS_SHARE)}): no Market, so gold buys no goods`],
+    ['Starting goods (the ration goods drawn: not linen)', `${f(s.goodsWp)} WP, a quarter each`, `the company's draw (manpower x the row's goods a merc) less what its producers make, the opening Scribe (${s.openScribe}) off Lv 1's producers`],
+    ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'at each good\'s value'],
     ['Manpower limit at the start', D.prestige.manpowerBase, 'the Lv 1 row; rung 0 adds ' + D.prestige.rungs[0][1]],
     ['Rooms', D.roomCaps.join(' / '), 'at build, then each tier\'s cap: the manpower row at Lv 2 and at each peak'],
-  ]); },
+  ]), '', `**The paper walkthrough of T1** (balance.md section 0): a company that plays the table, one row a level. Morale needs: the Mess Hall with the Library at Lv 1, then one basic need building a level (${T.WALK_ORDER.join(', ')}); no linen at the start, so Clothing is unmet (its penalty counted in the threshold) until its building; a company that makes no linen is short where Clothing first counts, unless it makes the Morale another way (e.g. the Mess Hall's T2 goods early: no rule forces Clothing). Early producers: the Work Yard (Athletics), the Farm (Nature) and the Hunter's Lodge (Survival), common skills every merc has.`, '',
+  md(['Lv', 'From week', 'Weeks', 'Mercs (squad / Scribes / producers)', 'Need buildings serving (Clothing out)', 'Purchases this level (before)', 'Goods made a week (WP)', 'Drawn a merc-week (the item x needs drawn)', 'A tier-1 item\'s draw (WP)', 'Home cover', 'Morale a merc gets', 'Morale to reach the next level', 'With no linen ever: Morale',  'Prestige held / in use at the end', 'Gold at the start', 'Ration stock at the start (WP)', 'XP to next: a quester\'s quests / a home worker\'s weeks'],
+    W.map(w => [w.L, f(w.week), f(w.weeks), `${w.m} (${w.squad} / ${f(w.scribe)} / ${f(w.producers)})`, `${w.served}${w.out ? ` (Clothing out: −${f(w.unmet, 1)})` : ''}`, `${f(w.buys)} (${f(w.boughtBefore)})`, f(w.made), f(w.drawMerc, 2), f(w.itemWp, 3), pct(w.cover), f(w.gets), w.next, `${f(w.noLinen)}${w.noLinen + 1e-9 < w.next ? ' (short: linen, or the Morale another way, e.g. T2 goods early)' : ''}`, `${Math.round(w.held)} / ${Math.round(w.inUse)}`, Math.round(w.goldStart), f(w.stockStart), `${w.xpNext}: ${f(w.xpNext / w.questXp, 1)} quests / ${f(w.xpNext / w.homeXp, 1)} weeks`])),
+  '', `**The old numbers reproduce the stall:** every tier-1 item drew the peak's ${o.item} WP from Lv 1 (a ration ${'0.025'} on top) and Lv 2 asked ${o.need} Morale. The game's Lv 1 is ${o.m} mercs with one producer (a quester and a Scribe), so the company drew ${f(o.draw, 1)} WP of vegetables a week against ${o.made} made: the ${o.bridge} vegetables lasted ${f(o.weeksFull, 1)} weeks, a home worker needed ${f(o.xpWeeks, 1)} weeks of XP, and once the stock was out the Mess Hall gave ${f(o.after, 1)} Morale against ${o.need}: nobody past Lv 1-2 (seeds 3 and 7, weeks 5-6).`].join('\n'); },
 
   misc: D => { const m = D.misc, u = D.unknown; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
@@ -89,12 +91,12 @@ export const BLOCKS = {
     ['An Unknown\'s worth', `${u.base} x ${u.perHalfStar}^(half stars over 1★) x (1 + ${u.perLevel} a level) gold`, `about one purchase of its tier (least squares): ${T.UNKNOWN_STAR.map((st, i) => `${st}★ at Lv ${T.TIER_MID[i]} ${Math.round(u.at(st, T.TIER_MID[i]))} (${D.priceGold[i]})`).join(', ')}`],
     ['Training', `${m.trainXpPerWp} skill XP a point of the Trainer's output; ${m.traineeXp} merc XP a point of the Pit's`, `a Trainer's week buys what a purchase buys: a T2 tier step pays back in ${f(m.trainPayback)} weeks, so a skill level is worth that many weeks of its +1 base WP`],
     ['An injury\'s treatment', `${m.healFee.perLevel} gold a level`, `${pct(T.HEAL_WEEKS)} of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay`],
-    ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'a ration\'s worth: a need building never starves a merc its ration fed'],
+    ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'one basic need of the Lv 1 row\'s five (0.2 a good); the T1 rows\' home cover is 53-70%, so a company playing the table is never short'],
     ['The Inn\'s row', `+1 a ${f(1 / m.innRowPerOutput, 1)} points of output`, 'the old pace by level (base WP rose from 0.35 to 1 a level)'],
     ['The Forge\'s need', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
-    ['Old Morale points (traits, a Blessed relic)', `x${m.traitScale}`, 'the scale\'s change at Lv 11'],
-    ['A room relic\'s Morale', `${D.morale.roomRelicPerPoint} a slot-score point`, `${pct(T.ROOM_RELIC_SHARE)} of Lv 11's Morale for a ${T.RELIC_STAR[11]}★`],
-    ['An unmet basic need', Object.entries(D.morale.unmet).map(([k, v]) => `${k} -${v}`).join(', '), 'a tier-1 item\'s Morale (Hygiene and Clothing half)'],
+    ['Old Morale points (traits)', D.morale.oldPointAt.map(x => x).join(' / '), 'at Lv 1 to 21: the Morale to reach the next level / 23 (23 old points stood at Lv 11); a Blessed relic x' + m.traitScale],
+    ['A room relic\'s Morale', `${D.morale.roomRelicPerPoint} a slot-score point`, `${pct(T.ROOM_RELIC_SHARE)} of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic`],
+    ['An unmet basic need', Object.entries(D.morale.unmet).map(([k, v]) => `${k} -${v}`).join(', '), 'a tier-1 item\'s Morale at the T1 peak (Hygiene and Clothing half); the engine scales it by the merc\'s tier-1 item (t1Wp)'],
     ['The world level', `1 + ${m.worldPerRung} a rung, never under the squad's level`, 'the rungs of the whole game spread over the levels'],
     ['Bonus scales', `Library ${m.bonusK.Library}, Garden ${m.bonusK.Garden}`, 'the stat at Lv 12: Prestige held, goods made a week'],
   ]); },

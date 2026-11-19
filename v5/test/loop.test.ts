@@ -2,6 +2,8 @@
 // path"; L8 base.test B2/B3; L9 base.test B14, P20; L11 base.test B22/B25; L12, L13, L18, L22 roster.test M1–M4; L17 roster.test
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
+import { traitMoraleOf } from '../src/engine/base/week';
+import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, hardGame, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
@@ -105,7 +107,7 @@ describe('loop.md checklist: the week', () => {
     for (const m of s.roster.mercs) m.morale = 999;
     s = by(s, 'end');
     // no need is open at the start: Morale is the traits plus the Food penalty, whatever it was
-    for (const m of s.roster.mercs) expect(m.morale).toBe(m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0) - P.morale.unmetPenalty.Food!);
+    for (const m of s.roster.mercs) expect(m.morale).toBeCloseTo(traitMoraleOf(m) - (m.unmet ?? []).reduce((a, n) => a + unmetPenaltyOf(n, m.level), 0), 1); // Food, and Clothing with no linen (D-1046)
   });
 
   it('L14, L15: deep in debt with no need served for weeks, nobody leaves; wages are still paid each week', () => {

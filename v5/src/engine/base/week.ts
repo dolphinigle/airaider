@@ -428,7 +428,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
-  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good) : itemDrawShare(b.need, i.good, i.tier, i.own))); // a ration draws P.morale.rationWp, an item its spending level's WP
+  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
   return out;
 }
 
@@ -581,13 +581,17 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
  * when the merc got none of their goods). moraleLevel = the highest level that score supports (it caps every trained skill, D-0298).
  */
 export const unmetMorale = (m: Merc): { need: string; v: number }[] =>
-  m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -(P.morale.unmetPenalty[need] ?? 0) }));
+  m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -unmetPenaltyOf(need, m.level) }));
+/** A merc's traits' Morale (D-0298: P.morale.traitMorale, old points at today's size). */
+export const traitMoraleOf = (m: { traits: { name: string }[] }): number => m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
+/** An unmet basic need's Morale (D-0546: P.morale.unmetPenalty); `level` unused (one fixed size, D-1045). */
+export const unmetPenaltyOf = (need: string, _level?: number): number => P.morale.unmetPenalty[need] ?? 0;
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   syncOver(s); // D-0840: the week's leavers and rungs paid move the overage before the levels are read
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
     if (!m.thrall) {
-      v += m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
+      v += traitMoraleOf(m);
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
     }
     m.morale = Math.round(v * 100) / 100;

@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 445, // balance-numbers.md "opening": the Lv 1-2 purchase shortfall's gold part; was 245
+    gold: 65, // balance-numbers.md "opening": over Lv 1-2, two T1 purchases a week's gold part less the progress; was 130
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -20,7 +20,7 @@ export const P = {
     // E-0368 (D-0927, D-0932): the tier-1 X fell 0.15 -> 0.019 (a point's cost rises with the tier, so the tier-1 point is the cheapest);
     // vegetables, water and linen 1.8 / 1.8 / 3 -> 0.25 / 0.25 / 0.5 keep D-0452's clock (about 4 weeks of the starters' Food and Drink
     // rations); wood (the builds) and herbs (the wounded) stay
-    stock: { vegetables: 16.4, water: 1.2, wood: 13.5, herbs: 1.2, linen: 0.6 } as Record<string, number>, // balance-numbers.md "opening": the rations of Lv 1 and Lv 2's weeks, the Lv 1 Morale bridge (vegetables), the wood with the shortfall's goods part
+    stock: { vegetables: 11, water: 11, wood: 27.1, herbs: 11, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": over Lv 1-2, the company's draw less its producers' goods (a fifth a ration good); the wood also holds the purchases' goods part; was { vegetables: 4, water: 4, wood: 20.1, herbs: 4, linen: 0 }
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
@@ -168,10 +168,8 @@ export const P = {
     // 35.2 / 103.2 WP) / (1 + that row's Effectiveness). The balancer's to re-derive. The War Room's W is its squad's base WP (wp.ts squadW)
     officeW: [2.1, 6.2, 18.4, 34.6], // balance-numbers.md "office": the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026); was [2, 6.2, 18.3, 34.6]
     // D-1022, balance-numbers.md "Every source of Effectiveness" (the designer: "it should scale not linearly with the stars", "15% cap
-    // for relic is kidan low."): a building relic adds relicModCoef x (its slot score ^ relicModPower), no cap. Placeholders for the
+    // for relic is kidan low."): a building relic adds relicModByStar by its slot score (D-1046), no cap. Placeholders for the
     // balancer, who sizes both to the building relic's share of the split (2.3 / 15 / 38% at Lv 11 / 16 / 21): here 5 points give 38%
-    relicModCoef: 0.000052, // balance-numbers.md "effectiveness": the building relic's curve, coef x score^power, through its share at Lv 11 / 16 / 21; was 0.015
-    relicModPower: 5.6, // balance-numbers.md "effectiveness": the building relic's curve; was 2
     // worker mods (D-0298, D-0302, D-0320): they add up
     diligentMod: 0.1,        // D-0298: Diligent +10% home output
     lazyMod: -0.1,           // D-0298: Lazy −10% home output
@@ -248,6 +246,7 @@ export const P = {
     } as Record<string, number>,
     dormRooms: [5, 11, 18, 26, 33], // balance-numbers.md "opening": rooms at build, then each tier's cap: the manpower row at Lv 2 and each peak; was [5, 10, 15, 20, 25]
     cells: [5, 11, 18, 26, 33], // balance-numbers.md "opening": as the rooms (thralls are pegged to mercs); was [5, 10, 15, 20, 25]
+    relicModByStar: [0.05, 0.066, 0.1, 0.153, 0.225], // balance-numbers.md "effectiveness": a building relic's Effectiveness by star (1 to 5★): the quadratic through the anchors' relics' share / relics (D-1046)
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -268,8 +267,8 @@ export const P = {
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
-    unmetPenalty: { Food: 10, Drink: 10, Hygiene: 5, Clothing: 5 } as Record<string, number>, // balance-numbers.md "misc": a tier-1 item's Morale (Hygiene and Clothing half); was { Food: 12, Drink: 12, Hygiene: 6, Clothing: 6 }
-    roomRelicPerPoint: 1.2, // balance-numbers.md "misc": 5% of Lv 11's Morale for a 3★ relic; was 1.5
+    unmetPenalty: { Food: 5.1, Drink: 5.1, Hygiene: 2.5, Clothing: 2.5 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 12, Drink: 12, Hygiene: 6, Clothing: 6 }
+    roomRelicPerPoint: 2.4, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic; was 1.37
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
@@ -285,17 +284,16 @@ export const P = {
     // E-0368 x3: the 1.36x-a-level curve left Lv 10-15 too cheap (Morale 31 / 87 at weeks 60 / 120 for a mean Lv 8 / 11): the middle
     // rises toward main's and past it, the top keeps 220 (the Lv 19 -> 20 step, 60, is 120x the Lv 4 -> 5 one and 9x the Lv 9 -> 10 one)
     // E-0368 x5: at the gate 21-24% and Morale-walled 9% (windows 25-40%, 10-40%): Lv 10-17 up about 15%
-    forLevel: [0, 0, 3, 8, 15, 22, 30, 37, 42, 52, 61, 72, 82, 85, 98, 113, 127, 144, 156, 179, 201, 226], // balance-numbers.md "morale": the Morale to reach level L = 10 x a merc's Morale WP on the row below
-    traitMorale: { Diligent: -3, Lazy: 3, Depressive: -6, Pessimist: -3, Optimist: 3, Sanguine: 6 } as Record<string, number>, // balance-numbers.md "misc": old Morale points x3
+    forLevel: [0, 0, 2, 7, 7, 17, 25, 30, 46, 59, 69, 82, 94, 95, 110, 128, 144, 165, 180, 207, 232, 263], // balance-numbers.md "opening": the Morale to reach level L = 10 x what a merc on the row below gets on the walkthrough (staff service + its served items x the home cover, less the unmet Clothing)
+    traitMorale: { Diligent: -2.5, Lazy: 2.5, Depressive: -5, Pessimist: -2.5, Optimist: 2.5, Sanguine: 5 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298) x an old point, half a tier-1 item's Morale
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
-    levelWp: [1.021, 0.152, 0.125, 0.161], // balance-numbers.md "morale": the WP a merc-week an item draws for each spending level from its own tier up (a tier-1 good at level 3 draws the first three); was [1.2, 0.185, 0.209, 0.237]
-    dreadLevelWp: [0.785, 0.324, 0.264, 0.28], // balance-numbers.md "morale": the same for a thrall's dread items (a thrall's Terror WP = a merc's Morale WP, a quarter of a master's week in it); was [1, 0.387, 0.425, 0.424]
-    rationWp: 0.025, // balance-numbers.md "opening": a ration's draw, a token clock outside the table; was 0.2
+    levelWp: [0.505, 0.427, 0.163, 0.248], // balance-numbers.md "morale": the WP a merc-week an item draws for each spending level from its own tier up (a tier-1 good at level 3 draws the first three); was [1.2, 0.185, 0.209, 0.237]
+    dreadLevelWp: [0.234, 0.812, 0.344, 0.442], // balance-numbers.md "morale": the same for a thrall's dread items (a thrall's Terror WP = a merc's Morale WP, a quarter of a master's week in it); was [1, 0.387, 0.425, 0.424]
   },
 
   // ------------------------------------------------------------ D-0426 item 1, D-0449: Food and Drink are requirements (mercs.md "Food and Drink leave", loop.md rule 14; every number a placeholder for the balancer)
   food: {
-    fedShare: 0.02, // balance-numbers.md "misc": fed = a ration's worth of the Food (Drink) item; was 0.17
+    fedShare: 0.2, // balance-numbers.md "misc": fed = 1 / BASIC_NEEDS of the Food (Drink) item (one basic need of the Lv 1 row's five); was 0.53
     leaveAt: 3,              // D-0426, D-0449: 1st short week a Hungry (Thirsty) thought, the week before this one a warning ("will leave next week"), this many short weeks in a row of either need the merc leaves
     leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest streak first, ties the lowest level (the rest stay warned)
     lowWeeks: 2,             // D-0451, D-0452 (T2 reading, the resource panel): a ration or stock group that this week's change empties in this many weeks or fewer shows as running out (red in the GUI, LOW in the text UI)
@@ -333,7 +331,7 @@ export const P = {
       // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
       rungs: [
-        [16, 1.22], [24, 1.1], [35, 0.92], [49, 0.91], [64, 0.91], [83, 0.91], [104, 0.92], [127, 0.91], [167, 0.86], [209, 0.77],
+        [23, 2.27], [33, 0.82], [45, 0.81], [58, 0.82], [74, 0.81], [91, 0.82], [111, 0.81], [131, 0.82], [171, 0.76], [209, 0.69],
         [225, 0.23], [240, 0.22], [256, 0.23], [272, 0.23], [288, 0.22], [304, 0.23], [324, 0.22], [344, 0.23], [364, 0.23], [384, 0.22],
         [404, 0.23], [424, 0.23], [448, 0.22], [473, 0.23], [498, 0.22], [523, 0.23], [548, 0.23], [573, 0.22], [601, 0.23], [631, 0.23],
         [661, 0.22], [691, 0.23], [721, 0.22], [751, 0.23], [787, 0.24], [832, 0.26], [876, 0.26], [921, 0.26], [965, 0.25], [1010, 0.26],
@@ -387,7 +385,7 @@ export const P = {
     metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)², x 1.15 from Lv 2 (D-0711); 7,251 from Lv 1 to 20 (was 6,308)
     // D-0711 (designer: "lower XP numbers across board after level 2 a bit"): every step from Lv 2 up costs 15% more than the formula (Lv 1 to 2 stays 20)
-    xpToNext: [0, 74, 78, 81, 85, 89, 93, 362, 376, 390, 404, 418, 722, 745, 768, 792, 815, 1793, 1843, 1892, 3884], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week
+    xpToNext: [0, 30, 87, 91, 95, 99, 104, 362, 376, 390, 404, 418, 722, 745, 768, 792, 815, 1793, 1843, 1892, 3884], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week (Lv 1 lasts LV1_QUESTS weeks, D-1046)
     workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
     traineeXp: 15.8, // balance-numbers.md "misc": merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys; was 15.9
@@ -399,7 +397,7 @@ export const P = {
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
-    skillXpToNext: [0, 49, 49, 49, 49, 49, 49, 186, 186, 186, 186, 186, 310, 310, 310, 310, 310, 664, 664, 664, 1328], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
+    skillXpToNext: [0, 20, 55, 55, 55, 55, 55, 186, 186, 186, 186, 186, 310, 310, 310, 310, 310, 664, 664, 664, 1328], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
     skillXpWork: 10,         // sketch: a worker's Job skill XP a week
     skillXpFight: 10,        // sketch: the fighting skill per fight (E-0039 r1: was 4); D-0561 item 11: the class skill, or a no-skill merc's best skill
     skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)
@@ -499,7 +497,7 @@ export const P = {
     // morale: Morale to its room's merc; sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
     // relic's bonus (a fight-side change, D-0431 leaves it open); it still counts as Sturdy's half point (Claude's reading)
     traits: {
-      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 3 }, // balance-numbers.md "misc": old Morale points x3; was { weight: 20, morale: 5 }
+      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 2.5 }, // balance-numbers.md "misc": old Morale points x2.5; was { weight: 20, morale: 4 }
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
     } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; sell?: number }>,
     // forge.md rule 7, balance.md's forge cost kept (D-0802 point 6: paid as the relic is made): 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
@@ -519,7 +517,7 @@ export const P = {
     // D-1022 (was the equipped relic's, D-0431): a room's (cell's) relic's Skill quality raises that skill's working level on its
     // unit (a skill it holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star; an Attribute quality
     // raises that attribute by this a star. No cap (D-1022). D-0457: whole tenths (skill +0.4 a star, attribute +0.5 a star)
-    skillPerStarTenths: 4,
+    skillPerStarTenths: 5, // balance-numbers.md "effectiveness": a room relic's working levels a star (tenths) = a 3★ relic's share x base WP at Lv 16 / 3 (D-1046); was 4
     attrPerStarTenths: 5,
     // D-0432 (mercs.md: a building slot wants "its Job's skill, the Style its theme sets, and one random want"): the random
     // want's groups. Never Style: the theme sets the slot's Style, and a theme replaces it

@@ -55,6 +55,7 @@ export function inputUnits(good: string, recipe: string[], input: string): numbe
  * level from its own tier up (P.morale.levelWp; a dread's P.morale.dreadLevelWp), so a tier-1 good raised to level 3 draws the first
  * three. Morale and Terror ARE that WP, shown x P.morale.pointsPerWp (itemPoints).
  */
+/** D-0927, D-0931: an item's WP a unit-week at spending level `level` from its own tier `own`: each level's slice (one fixed size a tier, D-1045). */
 export function itemWp(need: string, level: number, own = level): number {
   const t = isDread(need) ? P.morale.dreadLevelWp : P.morale.levelWp;
   let x = 0;
@@ -67,8 +68,8 @@ export function itemDrawShare(need: string, good: string, level: number, own = l
 }
 /** A need item's (dread item's) points a unit at a spending level: P.morale.pointsPerWp a WP it draws. */
 export const itemPoints = (need: string, level: number, own = level): number => Math.round(P.morale.pointsPerWp * itemWp(need, level, own) * 100) / 100;
-/** D-0451: the units of its good a ration draws a unit-week (a basic need with no building serving): P.morale.rationWp of it, no Morale. */
-export const rationDraw = (good: string): number => P.morale.rationWp / goodValue(good);
+/** D-0451, D-1045: the units of its good a ration draws a unit-week (a basic need with no building serving): the tier-1 item it stands in for, no Morale. */
+export const rationDraw = (good: string): number => P.morale.levelWp[0]! / goodValue(good);
 
 // ------------------------------------------------------------ need and dread items (base.md "Morale: the six needs", "Terror")
 

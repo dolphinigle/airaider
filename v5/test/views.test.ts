@@ -1,5 +1,6 @@
 // week/views.ts (ui-language.md sections 5, 6 and 9): the GUI's gauge and cost reads agree with what End week then does, and read
 // without changing the state or drawing from s.rng.
+import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import {
   P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
@@ -73,7 +74,7 @@ describe('week/views: the projection agrees with End week', () => {
       const p = moraleParts(s, allUnits(s).find(u => u.id === m.id)!), needs = Object.values(p.needs).reduce((a, b) => a + b, 0);
       expect(p.total, m.name).toBeCloseTo(m.morale, 9);
       expect(needs + p.own, m.name).toBeCloseTo(m.morale, 1); // setMorale rounds to two decimals
-      expect(p.unmet, m.name).toEqual(m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -P.morale.unmetPenalty[need]! })));
+      expect(p.unmet, m.name).toEqual(m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -unmetPenaltyOf(need, m.level) })));
       if (!m.thrall) expect(m.unmet!.includes('Food'), m.name).toBe(!((m.needs.Food ?? 0) > 0));
     }
   });
@@ -142,7 +143,7 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
     const food = ms.rows.find(r => r.label === 'Food')!;
     expect(food.value).toBe(0);
     expect(food.tip[0]).toBe('Mess Hall not built');
-    expect(ms.rows.find(r => r.kind === 'penalty')).toMatchObject({ label: 'Mess Hall not built', value: -P.morale.unmetPenalty.Food! }); // the row names its cause, never a bare "No Food"
+    expect(ms.rows.find(r => r.kind === 'penalty' && r.label === 'Mess Hall not built')).toMatchObject({ label: 'Mess Hall not built', value: -unmetPenaltyOf('Food', s.roster.mercs[0]!.level) }); // the row names its cause, never a bare "No Food"
     expect(ms.rows.at(-1)!.kind).toBe('penalty'); // the negative last
   });
   it.skip('a served need whose goods are all out is a 0 row naming the good', () => {

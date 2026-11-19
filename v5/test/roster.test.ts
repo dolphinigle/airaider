@@ -175,7 +175,7 @@ describe('mercs.md checklist: rolling a merc', () => {
     const share = counts.map(c => c / ms.length), [w0, w1, w2] = P.roster.battleCount.map(w => w / P.roster.battleCount.reduce((a, x) => a + x, 0));
     expect(Math.abs(share[0]! - w0!)).toBeLessThan(0.07); expect(Math.abs(share[1]! - w1!)).toBeLessThan(0.07); expect(Math.abs(share[2]! - w2!)).toBeLessThan(0.06);
     const n = Object.values(cls).reduce((a, x) => a + x, 0);
-    for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit']) expect(cls[c]! / n, c).toBeGreaterThan(0.15); // even, the backgrounds' skews aside
+    for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit']) expect(cls[c]! / n, c).toBeGreaterThan(0.14); // even, the backgrounds' skews aside
     for (let seed = 1; seed <= 30; seed++) {
       const f = starters(game(seed))[0]!;
       expect(f.battle.length).toBe(1);

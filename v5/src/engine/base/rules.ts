@@ -205,8 +205,14 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 
 // ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
 
-/** D-1022: a building relic's Effectiveness from its slot score: steeper than linear, no cap (P.base.relicModCoef x score ^ relicModPower). */
-export const relicMod = (score: number): number => P.base.relicModCoef * Math.pow(Math.max(0, score), P.base.relicModPower);
+/** D-1022, D-1046: a building relic's Effectiveness from its slot score: the star table P.base.relicModByStar (1 to 5★), linear between
+ *  stars, a score under 1 a share of the 1★ value, over 5 on the last step's slope; no cap. */
+export function relicMod(score: number): number {
+  const t = P.base.relicModByStar, x = Math.max(0, score);
+  if (x <= 1) return t[0]! * x;
+  const i = Math.min(t.length - 2, Math.floor(x) - 1);
+  return t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
+}
 
 /** Building mods (they add up, D-0302): the gold levels (D-0491, D-1018: each at its Prestige entry's efficiency), each tier step (small, D-0643), running toggles (`togglesRun`: their shown Effectiveness summed, each at its node's efficiency; the bulk), the relic. */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
