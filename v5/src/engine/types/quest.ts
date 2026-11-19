@@ -163,7 +163,6 @@ export interface QuestState {
   market: Ware[];          // the week's stall (~7 wares, D-0320)
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
-  lastItems?: Record<string, string>; // the artifact section 3: each merc's last packed item, picked again while the goods last
 }
 
 // ------------------------------------------------------------ commands (engine/quest)

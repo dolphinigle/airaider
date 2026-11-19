@@ -19,7 +19,7 @@ import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
-import { applyPack, itemChoices, repack, trimPack } from './items';
+import { applyPack, itemChoices, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
@@ -172,12 +172,11 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
       const size = q.board.find(x => x.id === cmd.quest)?.size ?? 0;
       q.plan = { quest: cmd.quest, squad: plan.squad.slice(0, size), ...(plan.items ? { items: plan.items } : {}) }; // the squad picked so far carries over, cut to the new size
       trimPack(s); // D-0993: its items with it (none on an easy quest)
-      for (const id of q.plan.squad) if (!q.plan.items?.[id]) repack(s, id);
       return;
     }
     case 'squad': {
       const at = plan.squad.indexOf(cmd.unit);
-      if (cmd.op === 'add' && at < 0) { plan.squad.push(cmd.unit); repack(s, cmd.unit); bark(s, findMerc(s, cmd.unit), 'quest', ev); } // D-0625; the artifact: its last item again
+      if (cmd.op === 'add' && at < 0) { plan.squad.push(cmd.unit); bark(s, findMerc(s, cmd.unit), 'quest', ev); } // D-0625; its item slot starts empty (the designer 2026-11-20)
       if (cmd.op === 'remove' && at >= 0) { plan.squad.splice(at, 1); trimPack(s); }
       if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
       return;
@@ -185,7 +184,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'fillSquad': {
       const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
       const free = autoOrder(s, goers(s).filter(m => !plan.squad.includes(m.id))); // as the board's odds pick (shownSquad)
-      while (plan.squad.length < size && free.length) { const id = free.shift()!.id; plan.squad.push(id); repack(s, id); }
+      while (plan.squad.length < size && free.length) plan.squad.push(free.shift()!.id); // item slots start empty
       return;
     }
     case 'packItem': applyPack(s, cmd.unit, cmd.item, ev); return;

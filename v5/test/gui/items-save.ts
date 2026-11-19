@@ -20,7 +20,7 @@ for (const d of BATTLE_ITEMS) if (d.tier <= 3) a.nodes[`special:${d.unlock}`] = 
 const w = s.base.buildings['War Room']!;
 w.tier = 4; Object.assign(w.nodes, { t2: 1, t3: 1, t4: 1, 'special:Medium quests': 1, 'special:Hard quests': 1, 'special:Nightmare quests': 1 });
 for (const g of new Set(BATTLE_ITEMS.flatMap(d => d.goods))) s.stock[g] = 60;
-s.stock.herbs = 0.5; // Bandages short (D-1006: herbs): greyed with the reason
+s.stock.herbs = 0; // Bandages short (D-1006: herbs): greyed with the reason
 s.quest.board = makeBoard(s);
 s.quest.plan = { quest: null, squad: [] };
 const q = s.quest.board.find(x => x.difficulty === 'medium') ?? s.quest.board.find(x => x.difficulty === 'hard')!;

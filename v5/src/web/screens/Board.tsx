@@ -16,7 +16,7 @@ import {
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
-import { Chip, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
+import { Chip, NodeChip, Pips, Popover, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { ModChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
@@ -178,39 +178,55 @@ function Act({ c, send, kind, testid, why, tipLines, children }: { c?: Choice; s
 /** The commands the board draws itself (posters, the squad panel); every other listed choice stays in Rest. */
 const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest', 'packItem'];
 
+/** A battle item's icon: the good it is made of (a two-good item shows both). */
+const ItemIcon = ({ id }: { id: string }) => <span className="qb-iic" aria-hidden="true">{(BATTLE_ITEM[id]?.goods ?? []).map(g => <GoodIcon key={g} good={g} />)}</span>;
+
 /**
- * D-0993 (the artifact section 3): a squad merc's battle item, under its slot. The packed item (or the empty slot) as a button; open,
- * every item the Arsenal unlocked that it can carry: its goods, the card's mods it counters or helps against (D-1001), the win odds it would read (the ring counts
- * the pack), greyed with the reason when it cannot be packed (the stock short, written out, not on hover). Every pick is a listed choice.
+ * D-0993: a squad merc's battle item, under its slot: one square, empty (+) until the player packs something (the designer
+ * 2026-11-20: nothing is packed by default), else the item's icon and name. A press opens a grid of item icons (Popover, a bottom
+ * sheet on a phone): None, then every item the Arsenal unlocked that it can carry, each with its name, its goods, what it does, the
+ * card's mods it counters or helps against (D-1001) and the win odds it would read; greyed with the reason when it cannot be packed.
+ * Every pick is a listed packItem choice.
  */
 function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string; cs: Choice[]; send: Send }) {
-  const [open, setOpen] = useState(false);
+  const [at, setAt] = useState<HTMLElement | null>(null);
   const opts = itemOptions(s, id), cur = s.quest.plan.items?.[id], def = cur ? BATTLE_ITEM[cur] : undefined;
   if (!itemSlots(q)) return null;
-  if (!opts.length) return <span className="qb-item none" data-testid="item-none">{arsenalOpen(s) ? '🎒 nothing it can carry' : '🎒 build the Arsenal'}</span>;
+  if (!opts.length) return <span className="qb-item none" data-testid="item-none">{arsenalOpen(s) ? 'no item it can carry' : 'items: build the Arsenal'}</span>;
   const pickOf = (o: ItemOption | null): Choice | undefined => findChoice(cs, 'packItem', c => c.unit === id && c.item === (o ? o.id : null));
-  const sq = s.quest.plan.squad, items = s.quest.plan.items ?? {};
+  const pick = (c?: Choice): void => { if (c) { send(c); setAt(null); } };
+  const sq = s.quest.plan.squad, items = s.quest.plan.items ?? {}, none = pickOf(null), name = mercOf(s, id)?.name.split(' ')[0] ?? '';
   return (
     <span className="qb-item" data-testid="item-picker">
-      <button type="button" className={`qb-itembtn${def ? ' on' : ''}`} data-testid="item-open" onClick={() => setOpen(!open)}>
-        🎒 {def ? def.name : 'Pack an item'} {open ? '▴' : '▾'}
+      <button type="button" className={`qb-itembtn${def ? ' on' : ''}`} data-testid="item-open" aria-expanded={!!at}
+        aria-label={def ? `${name}'s item: ${def.name}` : `Pack an item for ${name}`} onClick={e => setAt(at ? null : e.currentTarget)}>
+        <span className="qb-isq">{def ? <ItemIcon id={def.id} /> : <span className="qb-iplus" aria-hidden="true">+</span>}</span>
+        <span className="qb-ilabel">{def ? def.name : 'Item'}</span>
       </button>
-      {open && <span className="qb-itemlist" data-testid="item-list">
-        {cur && <button type="button" className="qb-iopt" data-testid="item-clear" disabled={!pickOf(null)} onClick={() => { const c = pickOf(null); if (c) { send(c); setOpen(false); } }}>✖ Pack nothing</button>}
-        {opts.map(o => {
-          const c = pickOf(o), odds = o.ok && !o.picked ? estimateQuest(s, q, sq, undefined, { ...items, [id]: o.id }).win : null;
-          return (
-            <button type="button" key={o.id} className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
-              onClick={() => { if (c) { send(c); setOpen(false); } }} {...tip([o.name, o.text, `uses ${o.costText}`])}>
-              <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
-              <span className="qb-icost">{o.costText}{odds != null ? ` → ${pct(odds)}` : ''}</span>
-              {o.counters.length > 0 && <span className="qb-itag counters" data-testid="item-counters">counters {o.counters.join(', ')}</span>}
-              {o.helps.length > 0 && <span className="qb-itag helps" data-testid="item-helps">helps {o.helps.join(', ')}</span>}
-              {o.why && <span className="qb-iwhy">{o.why}</span>}
-            </button>
-          );
-        })}
-      </span>}
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={`${name}'s item`} testid="item-list">
+        <span className="qb-igrid">
+          <button type="button" className={`qb-iopt${cur ? '' : ' picked'}`} data-testid="item-clear" disabled={!none} onClick={() => pick(none)}>
+            <span className="qb-isq"><span className="qb-iplus" aria-hidden="true">✖</span></span>
+            <span className="qb-iname">None{cur ? '' : ' ✓'}</span>
+            <span className="qb-icost">{cur ? 'leave it home' : 'nothing packed'}</span>
+          </button>
+          {opts.map(o => {
+            const c = pickOf(o), odds = o.ok && !o.picked ? estimateQuest(s, q, sq, undefined, { ...items, [id]: o.id }).win : null;
+            return (
+              <button type="button" key={o.id} className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
+                onClick={() => pick(c)}>
+                <span className="qb-isq"><ItemIcon id={o.id} /></span>
+                <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
+                <span className="qb-icost">{o.costText}{odds != null ? ` → ${pct(odds)}` : ''}</span>
+                <span className="qb-itext">{o.text}</span>
+                {o.counters.length > 0 && <span className="qb-itag counters" data-testid="item-counters">counters {o.counters.join(', ')}</span>}
+                {o.helps.length > 0 && <span className="qb-itag helps" data-testid="item-helps">helps {o.helps.join(', ')}</span>}
+                {o.why && <span className="qb-iwhy">{o.why}</span>}
+              </button>
+            );
+          })}
+        </span>
+      </Popover>
     </span>
   );
 }

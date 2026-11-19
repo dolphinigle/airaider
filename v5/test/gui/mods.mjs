@@ -50,7 +50,8 @@ const helps = await page.locator('[data-testid="item-list"] [data-testid="item-h
 check(helps > 0, `the first merc's picker tags items that help (${helps})`);
 let anyCounters = counters;
 for (let k = 1; k < await page.locator('[data-testid="item-open"]').count() && !anyCounters; k++) {
-  await page.locator('[data-testid="item-open"]').nth(k - 1).click();
+  await page.keyboard.press('Escape'); // close merc k-1's picker
+  await page.waitForTimeout(100);
   await page.locator('[data-testid="item-open"]').nth(k).click();
   await page.waitForTimeout(100);
   anyCounters = await page.locator('[data-testid="item-list"] [data-testid="item-counters"]').count();

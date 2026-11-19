@@ -39,27 +39,56 @@ const cont = async () => {
 };
 await cont();
 await page.waitForSelector('[data-testid="squad-bar"]');
-check(await page.locator('[data-testid="item-picker"]').count() > 0, 'each squad slot carries an item picker');
-await page.locator('[data-testid="item-open"]').first().click();
+check(await page.locator('[data-testid="item-picker"]').count() > 0, 'each squad slot carries an item slot');
+// the designer 2026-11-20: nothing packed by default; an empty slot is a square with a +, a packed one the item's icon and name
+const slots = page.locator('[data-testid="item-open"]');
+check((await slots.nth(1).locator('.qb-iplus').count()) === 1, 'the second merc\'s slot starts empty (+)');
+check((await slots.first().locator('.qb-iic').count()) === 1, 'the first merc\'s packed item shows its icon');
+await slots.first().click();
 await page.waitForSelector('[data-testid="item-list"]');
 const opts = page.locator('[data-testid="item-opt"]');
 check(await opts.count() > 0, `the picker lists the unlocked items (${await opts.count()})`);
+check(await page.locator('[data-testid="item-list"] [data-testid="item-clear"]').count() === 1, 'the picker offers None');
+check(await page.locator('[data-testid="item-list"] [data-testid="item-opt"] .qb-iic').count() === await opts.count(), 'every item tile has its icon');
 const greyed = page.locator('[data-testid="item-opt"][data-item="bandages"]');
 check(await greyed.count() === 1 && await greyed.isDisabled() && /needs .* herbs/.test(await greyed.innerText()), 'Bandages greyed, the herbs shortfall written on it');
 check(/→ \d+%/.test(await page.locator('[data-testid="item-list"]').innerText()), 'a pickable item shows the odds it would read');
+await page.waitForTimeout(300); // the picker's fade-in
 await shot('board-picker');
 // pick a lit item for the second merc and see it packed
-const second = page.locator('[data-testid="item-open"]').nth(1);
+const second = slots.nth(1);
 if (await second.count()) {
-  await page.locator('[data-testid="item-open"]').first().click(); // close the first merc's list
+  await page.keyboard.press('Escape'); // close the first merc's picker
+  await page.waitForTimeout(100);
   await second.click();
-  const lit = page.locator('[data-testid="item-picker"]').nth(1).locator('[data-testid="item-opt"]:not([disabled])').first();
+  await page.waitForSelector('[data-testid="item-list"]');
+  const lit = page.locator('[data-testid="item-list"] [data-testid="item-opt"]:not([disabled])').first();
   const name = (await lit.locator('.qb-iname').innerText()).trim();
   await lit.click();
   await page.waitForTimeout(150);
-  check((await page.locator('[data-testid="item-open"]').nth(1).innerText()).includes(name.replace(' ✓', '')), `the second merc packs ${name}`);
+  check((await slots.nth(1).innerText()).includes(name.replace(' ✓', '')), `the second merc packs ${name}`);
+  check(await page.locator('[data-testid="item-list"]').count() === 0, 'a pick closes the picker');
+  await shot('board-packed');
+  await slots.nth(1).click(); // None empties it again
+  await page.locator('[data-testid="item-list"] [data-testid="item-clear"]').click();
+  await page.waitForTimeout(150);
+  check((await slots.nth(1).locator('.qb-iplus').count()) === 1, 'None empties the slot');
 }
-await shot('board-packed');
+// phone width: the slots and the picker (a bottom sheet there) fit with no sideways scroll
+await page.setViewportSize({ width: 390, height: 844 });
+await page.waitForTimeout(250);
+await slots.first().scrollIntoViewIfNeeded();
+await slots.first().click();
+await page.waitForSelector('[data-testid="item-list"]');
+await page.waitForTimeout(250);
+// (the squad bar and the picker; the shell's top bar and goods strip are checked by their own scripts)
+const pw = await page.evaluate(() => { const b = document.querySelector('[data-testid="item-list"] .k-obody'), q = document.querySelector('[data-testid="squad-bar"]'); return [Math.round(q?.getBoundingClientRect().right ?? 0), q?.scrollWidth ?? 0, q?.clientWidth ?? 0, b?.scrollWidth ?? 0, b?.clientWidth ?? 0]; });
+check(pw[0] <= 390 && pw[1] <= pw[2] + 1 && pw[3] <= pw[4] + 1, `phone: the squad bar and the picker fit with no sideways scroll (bar right ${pw[0]}, bar ${pw[1]}/${pw[2]}, picker ${pw[3]}/${pw[4]})`);
+await page.screenshot({ path: join(OUT, 'items-board-picker-phone.png') });
+await page.keyboard.press('Escape');
+await page.waitForTimeout(150);
+await page.setViewportSize({ width: 1366, height: 900 });
+await page.waitForTimeout(250);
 // the posters: back to the board's list (another quest's tab), the nightmare's elite line
 const tabs = page.locator('[data-testid="quest-tab"][data-diff="nightmare"]');
 if (await tabs.count()) { await tabs.first().click(); await page.waitForTimeout(150); check(await page.locator('[data-testid="elite"]').count() > 0, 'the nightmare card shows its elite mod and softener'); await shot('board-nightmare'); }

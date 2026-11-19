@@ -182,17 +182,37 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
     s = go(s, { t: 'goAll' });
     expect(s.base.flowLines?.some(l => l.good === 'hides' && l.who === 'Arsenal' && Math.abs(l.amount + cost) < 1e-9)).toBe(true);
   });
-  it('a merc added again picks its last item while the goods last', () => {
-    let { s } = picked();
+  it('nothing is packed by default (the designer 2026-11-20): a fresh plan, a merc added back, Auto-pick and next week\'s plan start empty', () => {
+    let { s, q } = picked();
     arsenal(s, 1, ['Whetstone']);
     s.stock.stone = 99; // D-1006: the Whetstone takes stone
+    expect(s.quest.plan.items ?? {}).toEqual({});
     const a = s.quest.plan.squad[0]!;
     s = go(s, { t: 'packItem', unit: a, item: 'whetstone' });
-    s.quest.lastItems = { [a]: 'whetstone' };
+    expect(s.quest.plan.items?.[a]).toBe('whetstone');
     s = go(s, { t: 'squad', unit: a, op: 'remove' });
     expect(s.quest.plan.items?.[a]).toBeUndefined();
     s = go(s, { t: 'squad', unit: a, op: 'add' });
-    expect(s.quest.plan.items?.[a]).toBe('whetstone');
+    expect(s.quest.plan.items?.[a]).toBeUndefined(); // no "last item" packed again
+    s = go(s, { t: 'packItem', unit: a, item: 'whetstone' }, { t: 'squad', unit: a, op: 'remove' }, { t: 'fillSquad' });
+    expect(s.quest.plan.squad.length).toBe(q.size);
+    expect(s.quest.plan.items ?? {}).toEqual({}); // Auto-pick fills the squad, not the slots
+    s = go(s, { t: 'packItem', unit: a, item: 'whetstone' }, { t: 'confirmPlan' }, { t: 'endWeek' });
+    expect(s.quest.run!.items).toEqual({ [a]: 'whetstone' });
+    expect(JSON.stringify(s.quest)).not.toMatch(/lastItems/); // nothing remembered for the next plan
+  });
+  it('the designer 2026-11-20 ("bandages always get chosen"): selectQuest + fillSquad + confirmPlan with no packItem sends nobody carrying an item', () => {
+    let s = openMedium(newGame({ seed: 5 }));
+    s.quest.board = makeBoard(s);
+    arsenal(s, 3, [...new Set(BATTLE_ITEMS.map(d => d.unlock))]);
+    for (const g of new Set(BATTLE_ITEMS.flatMap(d => d.goods))) s.stock[g] = 999;
+    const q = s.quest.board.find(x => x.difficulty === 'medium')!;
+    s = go(s, { t: 'selectQuest', quest: q.id }, { t: 'fillSquad' });
+    expect(s.quest.plan.squad.length).toBeGreaterThan(0);
+    expect(s.quest.plan.items ?? {}).toEqual({});
+    expect(s.quest.plan.squad.every(id => itemOptions(s, id).every(o => !o.picked))).toBe(true);
+    s = go(s, { t: 'confirmPlan' }, { t: 'endWeek' });
+    expect(s.quest.run!.items ?? {}).toEqual({});
   });
   it('class items go to their class only; a merc with no combat skill carries anyone-items only', () => {
     const { s } = picked();

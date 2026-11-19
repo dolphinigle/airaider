@@ -59,7 +59,7 @@ function packView(s: GameState, q: Quest): string[] {
   for (const id of plan.squad) {
     const name = s.roster.mercs.find(m => m.id === id)?.name ?? id, opts = itemOptions(s, id), cur = items[id];
     if (!opts.length) { out.push(`  ${name}: ${arsenalOpen(s) ? 'no item it can carry is unlocked' : 'no items (build the Arsenal)'}`); continue; }
-    out.push(`  ${name}: ${cur ? `${BATTLE_ITEM[cur]?.name} packed` : 'empty slot'}`);
+    out.push(`  ${name}: ${cur ? `${BATTLE_ITEM[cur]?.name} packed` : 'no item (pick one below)'}`);
     for (const o of opts) {
       const odds = o.ok ? ` → ${pct(estimateQuest(s, q, squad, undefined, { ...items, [id]: o.id }).win)}` : '';
       // D-1001: each item tagged with what it counters (switches off) and what it helps against on this card

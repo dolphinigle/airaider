@@ -56,7 +56,6 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [],
     ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
-  if (Object.keys(items).length) s.quest.lastItems = { ...(s.quest.lastItems ?? {}), ...items }; // the artifact: each merc remembers its last item
   const text = `The squad sets out: ${quest.title}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });

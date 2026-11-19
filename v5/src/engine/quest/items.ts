@@ -167,11 +167,6 @@ export function applyPack(s: GameState, unit: string, item: string | null, ev: G
   plan.items = items;
 }
 
-/** The artifact section 3: a merc added to the squad picks its last item again while it still packs. */
-export function repack(s: GameState, unit: string): void {
-  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest), last = s.quest.lastItems?.[unit], d = last ? BATTLE_ITEM[last] : undefined;
-  if (q && d && canPack(s, q, unit, d).ok) plan.items = { ...(plan.items ?? {}), [unit]: last! };
-}
 /** Keep the plan's items to its squad and quest (a merc removed, an easy quest picked). */
 export function trimPack(s: GameState): void {
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
