@@ -23,6 +23,17 @@ for (const o of ops) if (!o.cite || !/balance-numbers\.md|D-\d{4}/.test(o.cite))
 { const md = readFileSync(join(ROOT, 'docs/design/balance-numbers.md'), 'utf8'), a = md.indexOf('**Which numbers are tunable**'), sec = md.slice(a, md.indexOf('**Quest reward budgets**', a));
   for (const k of Object.keys(T)) if (!sec.includes(`\`${k}\``)) D.indicators.push({ key: 'tunable', text: `the tunable ${k} is not in balance-numbers.md "Which numbers are tunable"`, fix: 'list it there and flag it to the designer' }); }
 for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.sShare ?? 0) - 1) > 1e-9) D.indicators.push({ key: 'shares', text: `Lv ${r.L}: Morale ${Math.round(r.share * 100)}% + Prestige ${Math.round(r.pShare * 100)}% + surplus ${Math.round((r.sShare ?? 0) * 100)}% is not 100%`, fix: 'the key row' });
+// D-1062 (the fourth audit: the old peg check plugged T back into the equation it was solved from): the peg checked on the ENGINE, from the
+// params as written (the ops; else today's params) through the engine's formulas: W = (1 + wpPerLevel (L - 1)) x (1 + the effTarget row at
+// L) (a thrall and a merc alike, D-1060), a merc's wage round(wagePerW x base WP) gold (roster wage(); a thrall's 0), the housing and the
+// masters as the engine reads them. A thrall's upkeep is THRALL_UPKEEP_SHARE x a merc's (U + w), U the row's Morale goods a merc (the engine
+// holds no upkeep number). The designer's peg's consequence (D-1061): 1 master + k thralls net 4/3 of what mercs net a point of manpower.
+{ const W = path => { const o = ops.find(x => x.path === path); return o ? o.value : path.split('.').reduce((a, k) => a?.[k], C.P); };
+  const inc = W('base.wpPerLevel'), e = W('contracts.effTarget'), wpw = W('roster.wagePerW'), k = W('captives.thrallsPerMaster'), h = C.P.base.thrallHousing;
+  const E = L => { const j = e.findIndex(([l]) => l >= L); return j < 0 ? e.at(-1)[1] : j === 0 ? e[0][1] : e[j - 1][1] + ((e[j][1] - e[j - 1][1]) * (L - e[j - 1][0])) / (e[j][0] - e[j - 1][0]); };
+  D.thralls.engine = D.rows.map(r => { const base = 1 + inc * (r.L - 1), w = Math.round(wpw * base) / T.WP_TO_GOLD, Wk = base * (1 + E(r.L)), U = r.goodsMerc, t = T.THRALL_UPKEEP_SHARE * (U + w);
+    const merc = Wk - U - w, group = (k * Wk - (U + w) - k * t) / (1 + k * h); return { L: r.L, W: Wk, U, w, T: t, merc, group, ratio: group / merc }; });
+  for (const x of D.thralls.engine) if (Math.abs(x.group - (4 / 3) * x.merc) > 1e-6 * Math.max(1, Math.abs(x.merc))) D.indicators.push({ key: 'thralls', text: `Lv ${x.L}: 1 master + ${k} thralls net ${x.group.toFixed(2)} WP a point of manpower in the engine, not 4/3 of the mercs' ${x.merc.toFixed(2)}`, fix: 'THRALL_UPKEEP_SHARE, thrallHousing or thrallsPerMaster' }); }
 const names = args.filter(a => !a.startsWith('--'));
 
 if (flag('--trace')) {

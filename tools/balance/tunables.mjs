@@ -117,6 +117,11 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,
+  // the designer (D-1060), verbatim: "ok good. lets put z = 3/4 then. so this PEGS one thing right, where a thrall UPKEEP is only 3/4 what a
+  // merc upkeep would be? this is the key PEG?": a thrall's upkeep T = this x a merc's upkeep at the same row (its Morale goods + its wage)
+  THRALL_UPKEEP_SHARE: 0.75,
+  // Claude's (D-1062): the --check band of a tile's engine price around its intended one (was a hidden 2 in derive.mjs, T1 buildings only)
+  TILE_PRICE_BAND: 2,
 
   // ---- minor consumptions the table ignores, kept small in the engine (designer: "wages and decay are also minor can ignore")
   HEAL_WEEKS: 0.5,                                           // an injury's treatment costs this share of a merc's week (it is inside the quest's pay)

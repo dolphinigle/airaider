@@ -82,7 +82,7 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | **Derived, never set by hand** | the Morale share (the Prestige WP is what its staff and toggles make; Morale is the rest); weeks a level and XP to next (from the purchases a level opens ÷ purchases a week); every one-time price (one a tier, from progress ÷ purchases a week at the tier's middle level); the starting stock (the Lv 1-2 shortfall); the Prestige a purchase holds (the tier peaks' Prestige ÷ the purchases bought in the tier); the Morale a level needs (Morale WP a merc); the rungs' spacing (a rung about every 3 weeks) and the manpower a rung grants (the manpower row ÷ rungs paid); the office's prices (from the peg); toggle draws; relic slot openings (from the split); the gold levels' ladder; goods' values; battle items' values; recruits a week (the manpower row's growth); a recruit ticket's and a relic's worth (one purchase of its tier) |
 | **Tunable, still to set (the balancer's own)** | combat balance (enemy budgets and mods to the odds above) and the battle items' sizes; consumables' gold values (shown in the item UI for the designer's calls); wages and decay (ignored in the table; kept small in the engine, balance.md section 3); quest drops inside the budget |
 | **Derived** | base WP and merc WP; progression a merc (the gap); company WP, Morale WP, Prestige WP; producers; Prestige completeness; a done kind's budget, goods and staff; every good's value and draw; every gold price (WP × the rate); every one-time cost (weeks of progression) |
-| **By name** (`tools/balance/tunables.mjs`; `balance-table.mjs --check` flags a tunable missing here) | Fixed: `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` (the five basic needs). Designer-set: `INCREMENT` `EFF` `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` `TOGGLE_NET` `TOGGLE_SHOWN` `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` `QUEST` `ITEM_WP` `PURCHASES` `SIDE_PEG` `GOODS_MARKUP` `MANPOWER` `MAX_LEVEL` `WP_TO_GOLD` `OPENING_OUT` (D-1046: no linen, no herbs at the start) `RELIC_ANCHORS` (D-1046: one 1★ relic at Lv 11, two 3★ at Lv 16, two relics at Lv 21; their 5★ is Claude's reading) `RAW_VALUE` (gems 4, D-1046) `LV1_QUESTS` (D-1046: "level 2 should be achieved after two quests not three"). Claude-set: `MATERIAL_WEEKS` (the designer's D-0808 "one every 2-4 weeks", its midpoint) `SOFT_CAP` (the designer: "level soft cap should remain 20") `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_SHARE_MAX` `WALK_MEDIUM` `TRAIT_SHARE` `WALK_ORDER` `WALK_MAKERS` `WALK_OFFICE` (the walkthrough's plan) `MORALE_STAFF` `PRESTIGE_STAFF` `PRESTIGE_BUILDINGS` `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_MULT` `SUPPLY_SPREAD` `RUNG_WEEKS` `UNKNOWN_PER_LEVEL` `THRALLS_PER_MASTER` `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`. **New in pass 1, flagged to the designer:** `MATERIAL_WEEKS` (D-0808's "one every 2-4 weeks", its midpoint, D-1056), `WALK_MEDIUM` (the Medium quests upgrade at Lv 1, D-1055), `TOGGLE_MIN` (was a hidden constant, D-1055), `TRAIT_SHARE` (a trait's old point = 10% of the next level's Morale, D-1054), `WALK_OFFICE` (the Contracts Office bought at Lv 2, D-1050), `OLD_MORALE_POINTS` (the traits' old points, D-1044), `BASIC_NEEDS` and `WALK_ORDER` (D-1045), `LV1_QUESTS` and `RELIC_ANCHORS` (D-1046) |
+| **By name** (`tools/balance/tunables.mjs`; `balance-table.mjs --check` flags a tunable missing here) | Fixed: `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` (the five basic needs). Designer-set: `INCREMENT` `EFF` `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` `TOGGLE_NET` `TOGGLE_SHOWN` `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` `QUEST` `ITEM_WP` `PURCHASES` `SIDE_PEG` `GOODS_MARKUP` `MANPOWER` `MAX_LEVEL` `WP_TO_GOLD` `OPENING_OUT` (D-1046: no linen, no herbs at the start) `RELIC_ANCHORS` (D-1046: one 1★ relic at Lv 11, two 3★ at Lv 16, two relics at Lv 21; their 5★ is Claude's reading) `RAW_VALUE` (gems 4, D-1046) `LV1_QUESTS` (D-1046: "level 2 should be achieved after two quests not three") `THRALL_UPKEEP_SHARE` (D-1060: "lets put z = 3/4 then"). Claude-set: `MATERIAL_WEEKS` (the designer's D-0808 "one every 2-4 weeks", its midpoint) `SOFT_CAP` (the designer: "level soft cap should remain 20") `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_SHARE_MAX` `TILE_PRICE_BAND` (D-1062) `WALK_MEDIUM` `TRAIT_SHARE` `WALK_ORDER` `WALK_MAKERS` `WALK_OFFICE` (the walkthrough's plan) `MORALE_STAFF` `PRESTIGE_STAFF` `PRESTIGE_BUILDINGS` `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_MULT` `SUPPLY_SPREAD` `RUNG_WEEKS` `UNKNOWN_PER_LEVEL` `THRALLS_PER_MASTER` `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`. **New in pass 1, flagged to the designer:** `MATERIAL_WEEKS` (D-0808's "one every 2-4 weeks", its midpoint, D-1056), `WALK_MEDIUM` (the Medium quests upgrade at Lv 1, D-1055), `TOGGLE_MIN` (was a hidden constant, D-1055), `TRAIT_SHARE` (a trait's old point = 10% of the next level's Morale, D-1054), `WALK_OFFICE` (the Contracts Office bought at Lv 2, D-1050), `OLD_MORALE_POINTS` (the traits' old points, D-1044), `BASIC_NEEDS` and `WALK_ORDER` (D-1045), `LV1_QUESTS` and `RELIC_ANCHORS` (D-1046) |
 
 **Quest reward budgets** (balance.md section 3 step 3 "Quest reward balancing", the one quest table in section 6; the designer on these numbers: "looks good. save and record this."). Budget = (mercs × the merc WP at the threat's level + the balanced pack's items) × the difficulty's multiplier, the merc WP's Effectiveness being the War Room's (designer: "war room effectiveness should be change to nicrease the reward budget instead"; balance.md 3.3); multipliers 1.75 / 2 / 2.25 / 2.5× for easy / medium / hard / nightmare; items in merc WP: T1 or T2 ⅓, T3 1.3×, T4 4.2× before the Arsenal's discount (items ÷ its E = 1 + 0.1 a tier step, so 1.3 at Lv 16 and 1.4 at Lv 21: the pack's cost, and so the budget, lands where 1× and 3× had it; designer, verbatim: "(pls make sure quest result calculation takes into account arsenal "discounts" on items. if it makes quest reward too low you can increase the T3/T4 WP cost multiplier)"). Generated by `node tools/balance-table.mjs` (its second table). A quest shows its concrete rewards; they fill this budget at their values, drops included.
 
@@ -162,7 +162,7 @@ What follows from it:
 - **A toggle's draw** (D-1024 rules where D-1023's wording differs): units a week = the net % × the building's base WP (W) ÷ the good's value; it shows twice the net.
 - **Weeks a level:** a tier's purchases (the tree's count, 80% bought) spread evenly over its levels (T1 six, T2 to T4 five each); weeks a level = (the tier's purchases × 0.8 ÷ its levels) ÷ purchases a week; XP to next follows. Per-level counts from the tree replace the even spread when the balancer lists each node's level.
 - **The opening rations:** the starters' Morale WP (3 mercs × 1 WP at Lv 1) × the weeks to the first need building (about 4, D-0452's runway), on top of the starting stock's purchase shortfall. (Pass 1 derives it as the Lv 1 Morale bridge and the rations of Lv 1 and 2: "Methods written in pass 1".)
-- **Thralls** are pegged to mercs (balance.md section 3): a thrall's Terror WP = a merc's Morale WP at the same level; Terror buildings run at the Morale buildings' Effectiveness; one Thrall master to 4 thralls (`roster.thrallsPerMaster`, D-0812), so a thrall's cost carries a quarter of a master's week.
+- **Thralls** are pegged to mercs (D-1060, the designer's): one Thrall master to 4 thralls at equal levels, a thrall works by the merc's formula and Effectiveness, and its upkeep is ¾ of a merc's at the same row (Morale goods + wage; a thrall draws no wage, so all of it is dread goods). So 1 master + 4 thralls (3 manpower) net 4/3 of what mercs net a point of manpower (D-1061; `--check` asserts it from the written params). A thrall's Terror = its dread goods + its master's service (a master's week at the Morale buildings' Effectiveness / 4, once the Torture Chamber stands); Terror to reach is Morale's method on that (D-1062).
 - **Battle items' values** are pinned at the tier's middle level, like prices (Lv 3 / 9 / 14 / 19): an item's share (⅓ / ⅓ / 1.3 / 4.2) × a merc's WP there. That is the item's VALUE (the "Battle items" block); a packed item's upkeep in the engine is the same share × the merc WP its card was dealt at (D-1035), so the pack costs what the budget pays for.
 - **Engine units:** the engine stores what is shown, as it does gold: 1 WP = 10 Morale = 10 Prestige points, so `prestige.buildingPerW` = 10, a Morale point is 0.1 WP of goods, and a need building's staff give 10 points a WP split over the mercs it serves.
 - **A higher-tier raw good's value** = its gather work at its tier, never under the T1 floor; the balancer sets it in step 1.
@@ -226,8 +226,8 @@ Everything below is generated by `node tools/balance-table.mjs --doc` (the deriv
 
 ### Methods written in pass 1 (each the closest written method; the designer may overrule)
 
-- **Morale sizes.** A tier's full Morale goods a merc-week are pinned at its peak: the goods a merc needs there = the lower tiers' full goods + 75% of the tier's own. They are split evenly over the tier's options: every goods item whose own tier is at most the tier (a lower good raised to it on its bar is a tier option, the designer's "tiered up" rule) and the tier's no-upkeep rooms. So an item draws one option's WP for each spending level from its own tier up, and gives 10 Morale a WP. Thralls the same on their dread items, with a quarter of a Thrall master's week in a thrall's Terror.
-- **The Morale a level needs** = 10 × 80% (`MORALE_EFFICIENCY`) × a merc's Morale WP on the row below; Terror the same.
+- **Morale sizes.** A tier's full Morale goods a merc-week are pinned at its peak: the goods a merc needs there = the lower tiers' full goods + 75% of the tier's own. They are split evenly over the tier's options: every goods item whose own tier is at most the tier (a lower good raised to it on its bar is a tier option, the designer's "tiered up" rule) and the tier's no-upkeep rooms. So an item draws one option's WP for each spending level from its own tier up, and gives 10 Morale a WP. Thralls: the T1 dread item = T at T1's peak / the T1 dreads drawn there, a tier's slice x P(peak_t) / P(peak_1) (a choice, D-1062: a thrall draws its whole upkeep at every row); the engine sums a dread item's slices from its own tier up.
+- **The Morale a level needs** = the greatest convex minorant of 10 × what a merc gets on the row below (its goods and its staff's service), floored, its steps never shrinking (D-1057). Terror the same on what a thrall gets: its dread goods and its master's service (D-1062).
 - **The key row's Morale goods** (D-1044) = the producers' goods − the Prestige toggles' goods − the purchases' goods part + the gold left past the purchases' gold part (the squad's WP back and the goods part's gold) ÷ the tier's Market markup. The markup is a column of its own: Morale + Prestige + markup = the company's WP.
 - **Staff service:** a need building's output × 10, split over the units it serves; an empty Morale building gives none.
 - **Rations:** a token draw, 0.025 WP a need a merc-week (outside the table: the Lv 1 row's 1 WP is all Morale). A merc is fed when it eats a ration's worth of its Food (Drink) item.
@@ -255,16 +255,18 @@ Left open, a rule and not a number:
 ### Morale and Terror
 
 <!-- balance:morale:start -->
-| Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: goods at the peak | Dread options | **One dread option's draw** | Its Terror |
+| Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: goods at the peak (T) | Dread options (to the tier) | **A dread item's slice at the tier** | Its Terror |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T1 | 6 | 2.25 | 2.70 | 5 + 1 | 0.450 | 4.5 | 2.09 | 5 | 0.418 | 4.2 |
-| T2 | 11 | 5.86 | 33.86 | 22 + 1 | 1.472 | 14.7 | 5.60 | 12 | 1.365 | 13.7 |
-| T3 | 16 | 10.48 | 126.56 | 39 + 1 | 3.164 | 31.6 | 11.14 | 21 | 2.934 | 29.3 |
-| T4 | 21 | 16.61 | 379.77 | 57 + 1 | 6.548 | 65.5 | 20.44 | 31 | 6.072 | 60.7 |
+| T1 | 6 | 2.25 | 2.70 | 5 + 1 | 0.450 | 4.5 | 1.76 | 5 | 0.353 | 3.5 |
+| T2 | 11 | 5.86 | 33.86 | 22 + 1 | 1.472 | 14.7 | 4.47 | 12 | 0.825 | 8.2 |
+| T3 | 16 | 10.48 | 126.56 | 39 + 1 | 3.164 | 31.6 | 8.01 | 21 | 1.714 | 17.1 |
+| T4 | 21 | 16.61 | 379.77 | 57 + 1 | 6.548 | 65.5 | 12.69 | 31 | 3.528 | 35.3 |
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Morale (Terror) to reach it | 0 | 2 | 6 | 10 | 15 | 21 | 27 | 34 | 41 | 49 | 57 | 65 | 75 | 85 | 96 | 107 | 118 | 137 | 156 | 175 | 194 |
+| Morale to reach it | 0 | 2 | 6 | 10 | 15 | 21 | 27 | 34 | 41 | 49 | 57 | 65 | 75 | 85 | 96 | 107 | 118 | 137 | 156 | 175 | 194 |
+| Terror to reach it (a thrall: ¾ of a merc's Morale goods and wage + its master's service, D-1060, D-1062) | 0 | 2 | 5 | 8 | 11 | 14 | 17 | 26 | 35 | 44 | 53 | 62 | 71 | 81 | 91 | 101 | 111 | 128 | 145 | 162 | 179 |
+| A thrall's dread goods T / its master's service (WP) | 1.01 / 0 | 1.01 / 0 | 1.35 / 0 | 1.43 / 0 | 1.76 / 0 | 1.76 / 0 | 3.02 / 1.13 | 3.70 / 1.30 | 4.44 / 1.49 | 4.46 / 1.68 | 4.47 / 1.88 | 5.80 / 2.11 | 6.88 / 2.36 | 7.63 / 2.63 | 7.78 / 2.90 | 8.01 / 3.19 | 9.57 / 3.67 | 11.34 / 4.18 | 12.23 / 4.72 | 12.65 / 5.30 | 12.69 / 5.91 |
 | Staff service a merc at the row | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4.2 | 8.3 | 8.9 | 9.5 | 14.3 | 19.3 | 24.5 | 27.2 | 29.9 | 32.6 | 41.1 | 50.2 |
 | Tier-1 items that reach it | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + |
 <!-- balance:morale:end -->
@@ -313,7 +315,7 @@ Left open, a rule and not a number:
 | Tier step | +10% each, T1 to T4 | a step a tier (the T1 step a tier-1 upgrade) | one purchase of its tier |
 | Toggle | net +25% / 35% / 45% by its step, shown x2 | one a tier from T2; a step up a tier (a supplies upgrade) | one purchase to unlock, one a step; draws goods worth its net x the building's base WP a week |
 | Building relic | by star 1-5★: 5% / 7% / 10% / 15% / 23% | T2 (the split's first relic share); the quadratic through the designer's anchors (D-1046) |
-| Room relic | the same star table on its merc's work | working levels = the star's share x the merc's base WP (D-1048): a 3★ 10% and a 5★ 23% at every level |
+| Room relic | the same star table on its merc's work and fights | a work skill: working levels = the star's share x the merc's base WP / INCREMENT / (1 + the row's Effectiveness) (D-1061), a 3★ 10% and a 5★ 23% of its work at every level; Combat and Magic: ln(1 + the share) / ln(1.2) levels, the share of its damage on the fight's level table (D-1062): 1★ +0.3, 2★ +0.4, 3★ +0.5, 4★ +0.8, 5★ +1.1 |
 | Gold level | +10% each | T4 only | 6147 gold, each next x1.5 (three: 29198); off production also 23 Prestige, each next +12 |
 
 | Lv | Relics' share | Relics (the designer's anchors) | Star | A relic's share | The star table gives |
@@ -434,7 +436,7 @@ Left open, a rule and not a number:
 | Number | Value | Method |
 |---|---|---|
 | Wage | 0.23 gold a point of base work | 10% of progress at the T2 middle level; the table ignores wages |
-| A tile | 25 / 16 / 19 / 34 gold by the building's build tier, each next x1.87 | the tiles a level asks (INCREMENT of a tile a producer) cost the same share of a level's purchases in every tier (T1's: one purchase): Lv 3 25 g a tile, 9% of a level's purchases; Lv 9 87 g a tile, 14% of a level's purchases; Lv 14 572 g a tile, 12% of a level's purchases; Lv 19 1999 g a tile, 7% of a level's purchases |
+| A tile | 25 / 25 / 56 / 56 / 431 / 431 / 431 / 2709 / 2709 gold by the bought tile's index (first worked at Lv 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20), its last past them | the intended tile price of the tier where a producer first works it: the tiles a level asks cost T1's share of a level's purchases in every tier (25 / 56 / 431 / 2709 g at T1-T4, 9% / 9% / 9% / 9% of a level's purchases at the middles); a T2 / T3 / T4 building buys its first tiles at their index's price (50 / 593 / 1455 g at its build, a choice); --check: each later tile within 2x of its tier's price, every build tier (D-1062) |
 | An Unknown's worth | 32.3 x 1.66^(half stars over 1★) x (1 + 0.15 a level) gold | about one purchase of its tier (least squares): 1★ at Lv 3 42 (25), 1★ at Lv 9 71 (107), 3★ at Lv 14 724 (897), 5★ at Lv 19 6891 (6147) |
 | Training | 14.9 skill XP a point of the Trainer's output; 31.2 merc XP a point of the Pit's | a Trainer's week buys what a purchase buys: a T2 tier step pays back in 21.5 weeks, so a skill level is worth that many weeks of its +1 base WP |
 | An injury's treatment | 3.4 gold a level | 50% of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay |
@@ -462,9 +464,9 @@ Left open, a rule and not a number:
 | milk | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.70 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | wool | T3 | 2.10 | 1 | 2.100 | 21 | T3 | 1.51 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | honey | T3 | 2.10 | 1 | 2.100 | 21 | - | - | Pasture: 1 flowers → 1 |
-| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 1.40 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
+| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 0.82 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | fertilizer | T3 | 1 | 1 | 1 | 10 | - | - | Pasture: gathered → 1 |
-| beasts | T4 | 10.15 | 1 | 10.146 | 101.5 | T4 dread | 0.60 | Pasture: 1 cages + 1 meat → 1 |
+| beasts | T4 | 10.15 | 1 | 10.146 | 101.5 | T4 dread | 0.35 | Pasture: 1 cages + 1 meat → 1 |
 | hides | T2 | 1 | 1 | 1 | 10 | T2 | 1.47 | Hunter's Lodge: gathered → 1 |
 | herbs | T1 | 1 | 1 | 1 | 10 | T1 | 0.45 | Hunter's Lodge: gathered → 1 |
 | fish | T2 | 1 | 1 | 1 | 10 | T2 | 1.47 | Hunter's Lodge: gathered → 1 |
@@ -476,10 +478,10 @@ Left open, a rule and not a number:
 | iron ore | T3 | 1 | 1 | 1 | 10 | - | - | Mine: gathered → 1 |
 | gems | T4 | 4 | 1 | 4 | 40 | T4 | 1.64 | Mine: gathered → 4 |
 | coal | T2 | 1 | 1 | 1 | 10 | T2 | 1.47 | Mine: gathered → 1 |
-| stone | T2 | 1 | 1 | 1 | 10 | T2 dread (build material) | 1.37 | Mine: gathered → 1 |
+| stone | T2 | 1 | 1 | 1 | 10 | T2 dread (build material) | 0.82 | Mine: gathered → 1 |
 | woodenware | T2 | 2.10 | 1 | 2.100 | 21 | T2 (durable) | 0.70 | Workshop: 1 wood → 1 |
 | planks | T2 | 2.10 | 1 | 2.100 | 21 | T2 (build material) | 0.70 | Workshop: 1 wood → 1 |
-| rope | T2 | 2.10 | 1 | 2.100 | 21 | T2 dread | 0.65 | Workshop: 1 flax → 1 |
+| rope | T2 | 2.10 | 1 | 2.100 | 21 | T2 dread | 0.39 | Workshop: 1 flax → 1 |
 | practice weapons | T3 | 5.46 | 1 | 5.460 | 54.6 | - | - | Workshop: 1 planks + 1 rope → 1 |
 | games | T2 | 3.26 | 1 | 3.255 | 32.6 | T2 | 0.45 | Workshop: 1 planks → 1 |
 | parchment | T2 | 2.10 | 1 | 2.100 | 21 | - | - | Workshop: 1 hides → 1; Workshop: 1 flax → 1 |
@@ -502,7 +504,7 @@ Left open, a rule and not a number:
 | iron tools | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 (durable) | 0.48 | Smithy: 1 iron + 1 planks → 1 |
 | steel tools | T4 | 8.93 | 1 | 8.933 | 89.3 | T4 (durable) | 0.73 | Smithy: 1 steel + 1 planks → 1 |
 | glassware | T3 | 3.15 | 1 | 3.150 | 31.5 | T3 (durable) | 1.00 | Smithy: 1 sand + 1 coal → 1 |
-| cages | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 dread | 0.45 | Smithy: 1 iron + 1 rope → 1 |
+| cages | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 dread | 0.26 | Smithy: 1 iron + 1 rope → 1 |
 | oil | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.70 | Alchemy Lab: 1 flowers → 1; Alchemy Lab: 1 fish → 1 |
 | soap | T2 | 4.30 | 1 | 4.305 | 43.0 | T2 | 0.34 | Alchemy Lab: 1 oil + 1 flowers → 1 |
 | dye | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 1.52 | Alchemy Lab: 1 flowers + 1 salt → 1; Alchemy Lab: 1 mushrooms + 1 salt → 1 |
@@ -513,7 +515,7 @@ Left open, a rule and not a number:
 | medicines | T4 | 14.84 | 1 | 14.837 | 148.4 | T4 | 0.44 | Alchemy Lab: 1 bandages + 1 salve + 1 spirits → 1 |
 | liqueur | T4 | 11.31 | 1 | 11.309 | 113.1 | T4 | 0.58 | Alchemy Lab: 1 spirits + 1 juice + 1 honey → 1 |
 | ink | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 1.52 | Alchemy Lab: 1 coal + 1 oil → 1 |
-| poison | T3 | 7.95 | 1 | 7.949 | 79.5 | T3 dread | 0.37 | Alchemy Lab: 1 flowers + 1 spirits → 1; Alchemy Lab: 1 mushrooms + 1 spirits → 1 |
+| poison | T3 | 7.95 | 1 | 7.949 | 79.5 | T3 dread | 0.22 | Alchemy Lab: 1 flowers + 1 spirits → 1; Alchemy Lab: 1 mushrooms + 1 spirits → 1 |
 | meal | T3 | 5.35 | 1 | 5.355 | 53.5 | T3 | 0.59 | Kitchen: 1 vegetables + 1 meat + 1 fish → 1; Kitchen: 1 vegetables + 1 mushrooms + 1 fish → 2.1; Kitchen: 1 vegetables + 1 meat + 1 mushrooms → 1 |
 | feast | T4 | 16.93 | 1 | 16.926 | 169.3 | T4 | 0.39 | Kitchen: 1 meal + 1 bread + 1 cheese → 1 |
 | roast | T4 | 7.56 | 1 | 7.560 | 75.6 | T4 | 0.87 | Kitchen: 1 meat + 1 salt + 1 herbs + 1 mushrooms → 1 |
@@ -524,14 +526,14 @@ Left open, a rule and not a number:
 | tea | T4 | 8.72 | 1 | 8.715 | 87.2 | T4 | 0.75 | Kitchen: 1 herbs + 1 honey + 1 milk + 1 pottery → 1 |
 | beer | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.73 | Kitchen: 1 grain + 1 pottery → 1; Kitchen: 1 mushrooms + 1 pottery → 1 |
 | wine | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.73 | Kitchen: 1 fruit + 1 pottery → 1 |
-| gruel | T2 | 3.15 | 1 | 3.150 | 31.5 | T2 dread | 0.43 | Kitchen: 1 grain + 1 water → 1; Kitchen: 1 mushrooms + 1 water → 1 |
+| gruel | T2 | 3.15 | 1 | 3.150 | 31.5 | T2 dread | 0.26 | Kitchen: 1 grain + 1 water → 1; Kitchen: 1 mushrooms + 1 water → 1 |
 | charms | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.73 | Shrine: 1 woodenware + 1 herbs → 1 |
 | spirit essence | T4 | 7.78 | 1 | 7.775 | 77.8 | T4 | 0.84 | Shrine: 1 charms + 1 oil → 1 |
 | magic scrolls | T3 | 15.07 | 1/2 | 7.537 | 75.4 | T3 | 0.42 | Laboratory: 0.5 parchment + 0.5 potion → 0.5 |
 | lightning essence | T4 | 7.67 | 1 | 7.665 | 76.7 | T4 | 0.85 | Laboratory: 1 iron + 1 glassware → 1 |
 | frost essence | T4 | 13.92 | 1 | 13.919 | 139.2 | T4 | 0.47 | Laboratory: 1 potion + 1 water → 1 |
 | fire essence | T4 | 7.95 | 1 | 7.949 | 79.5 | T4 | 0.82 | Laboratory: 1 spirits + 1 stone → 1 |
-| dark essence | T4 | 16.22 | 1 | 16.223 | 162.2 | T4 dread | 0.37 | Laboratory: 1 beasts + 1 ink → 1 |
+| dark essence | T4 | 16.22 | 1 | 16.223 | 162.2 | T4 dread | 0.22 | Laboratory: 1 beasts + 1 ink → 1 |
 | strong fertilizer | T4 | 10.15 | 1 | 10.148 | 101.5 | - | - | Laboratory: 1 lightning essence + 1 fertilizer → 1 |
 <!-- balance:goods:end -->
 
@@ -713,6 +715,8 @@ Left open, a rule and not a number:
 | `MATERIAL_WEEKS` | 3 |
 | `UNKNOWN_PER_LEVEL` | 0.15 |
 | `THRALLS_PER_MASTER` | 4 |
+| `THRALL_UPKEEP_SHARE` | 0.75 |
+| `TILE_PRICE_BAND` | 2 |
 | `HEAL_WEEKS` | 0.5 |
 | `WAGE_SHARE` | 0.1 |
 | `LV1_QUESTS` | 2 |

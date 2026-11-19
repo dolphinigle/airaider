@@ -385,7 +385,7 @@ Suite 952 passed, 71 skipped. Golden regenerated once.
 
 ### Round 5, the thrall peg from the designer and the third audit (Opus, 2026-11-19; paper only): D-1060, D-1061
 
-The thrall peg (D-1060, the designer's): T = W/4 + U/2, one master to four thralls at equal levels.
+The thrall peg: one master to four thralls at equal levels (D-1060, the designer's). T = W/4 + U/2 was Claude's derivation from that ratio (D-1061), replaced in the next round by the designer's ¾ upkeep.
 
 | Lv | W | U | T | Net a manpower point, mercs / master and 4 thralls | Terror to reach next / Morale |
 |---|---|---|---|---|---|
@@ -406,6 +406,24 @@ The thrall peg (D-1060, the designer's): T = W/4 + U/2, one master to four thral
 - Unknown kinds shared by recruits and captives.
 
 Suite 952 passed, 71 skipped. Golden regenerated once.
+
+### Round 5, the designer's ¾ upkeep and the fourth audit (Opus, 2026-11-19; paper only): D-1060, D-1062
+
+The designer's peg (D-1060): a thrall's upkeep T = ¾ × a merc's (Morale goods U + wage w). So 1 master + 4 thralls net 4/3 of what mercs net a point of manpower (D-1061). `--check` asserts that from the written params through the engine's formulas.
+
+| Lv | W | U | w | T | Net a manpower point, mercs / master and 4 thralls |
+|---|---|---|---|---|---|
+| 6 | 3.85 | 2.25 | 0.10 | 1.76 | 1.50 / 2.00 |
+| 11 | 9.00 | 5.86 | 0.10 | 4.47 | 3.04 / 4.05 |
+| 16 | 18.70 | 10.48 | 0.20 | 8.01 | 8.02 / 10.70 |
+| 21 | 38.50 | 16.61 | 0.30 | 12.69 | 21.59 / 28.78 |
+
+The fourth audit (D-1062):
+- **Terror to reach** includes the master's service (from T2, when the Torture Chamber stands): 0 2 5 8 11 14 17 26 35 44 53 62 71 81 91 101 111 128 145 162 179.
+- **Dread slices:** 0.353 / 0.825 / 1.714 / 3.528 WP. They are sized at T1's peak, a choice.
+- **Tiles** come from one table by index: 25 25 56 56 431 431 431 2709 2709. At the tier middles that is – (no tile bought by Lv 3; tile 0 at Lv 4 costs 25) / 56 / 431 / 2709, against 25 / 56 / 431 / 2709 intended.
+- **The room relic:** Combat and Magic levels are read on the fight table.
+- **The cell relic** reads Terror's Lv 16 value.
 
 ## Verdict
 

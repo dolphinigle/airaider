@@ -571,7 +571,7 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
   const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
   // D-0292: × its node's efficiency; D-0427: Blessed adds its Morale in a merc's room
-  return r ? (slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint + (slot.kind === 'room' ? traitMorale(r) : 0)) * slotEff(s, slot) : 0;
+  return r ? (slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'room' ? traitMorale(r) : 0)) * slotEff(s, slot) : 0;
 }
 
 /**

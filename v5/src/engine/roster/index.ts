@@ -438,16 +438,25 @@ export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): Relic
  * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; no cap (D-1022).
  * Element and Style qualities add nothing here. A half star (1½★) rounds to the nearest tenth.
  */
-/** D-1046, D-1048: a room relic's working levels for one Skill quality of `star` on a merc at `level`: its building relic's Effectiveness at that
- *  star (P.base.relicModByStar) x the merc's base WP, in tenths, so a 3★ room relic is about 10% of its merc's work at every level. */
-export const roomSkillTenths = (star: number, level: number): number => {
+/** The star table's share at a star (P.base.relicModByStar, linear between whole stars; under 1★ a part of it). */
+const relicShare = (star: number): number => {
   const t = P.base.relicModByStar, x = Math.max(0, star), i = Math.min(t.length - 2, Math.max(0, Math.floor(x) - 1));
-  const pct = x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
-  // D-1059: a working level is P.base.wpPerLevel WP, so the star's share of the merc's base WP is that many working levels ÷ wpPerLevel (it gave
-  // half); D-1061: the working levels are then multiplied by the building's Effectiveness, so ÷ (1 + the row's target Effectiveness at the
-  // merc's level) makes a room relic's WP the building relic's at the same star
-  const e = P.contracts.effTarget, L = Math.max(1, level), j = e.findIndex(([l]) => l >= L), E = j <= 0 ? e[0]![1] : e[j - 1]![1] + ((e[j]![1] - e[j - 1]![1]) * (L - e[j - 1]![0])) / (e[j]![0] - e[j - 1]![0]);
-  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (L - 1))) / (P.base.wpPerLevel * (1 + (j < 0 ? e.at(-1)![1] : E))));
+  return x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
+};
+/** D-1046, D-1048: a room relic's working levels for one WORK Skill quality of `star` on a merc at `level`: its building relic's Effectiveness at
+ *  that star x the merc's base WP, in tenths. D-1059: a working level is P.base.wpPerLevel WP; D-1061: the working levels are then multiplied by
+ *  the building's Effectiveness, so ÷ (1 + the row's target Effectiveness at the merc's level) makes its WP the building relic's at the same star. */
+export const roomSkillTenths = (star: number, level: number): number => {
+  const pct = relicShare(star), e = P.contracts.effTarget, L = Math.max(1, level), j = e.findIndex(([l]) => l >= L);
+  const E = j < 0 ? e.at(-1)![1] : j === 0 ? e[0]![1] : e[j - 1]![1] + ((e[j]![1] - e[j - 1]![1]) * (L - e[j - 1]![0])) / (e[j]![0] - e[j - 1]![0]);
+  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (L - 1))) / (P.base.wpPerLevel * (1 + E)));
+};
+/** D-1062: a room relic's working levels for a Combat or Magic quality: no building Effectiveness multiplies a fight, so the star's share is
+ *  read on the fight's own scale, the level table the combat-odds targets are tuned on (P.fight.table: a battle skill's working level
+ *  multiplies its base damage by mercDps(L + 1) / mercDps(L), 1.2): +share of the merc's damage = ln(1 + share) / ln(that ratio) levels. */
+export const roomCombatTenths = (star: number, level: number): number => {
+  const t = P.fight.table, i = Math.min(t.length - 2, Math.max(0, Math.floor(level) - 1)), g = t[i + 1]!.mercDps / t[i]!.mercDps;
+  return Math.round((10 * Math.log(1 + relicShare(star))) / Math.log(g));
 };
 export function roomEffect(relic: Relic, level = 1): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
@@ -459,7 +468,8 @@ export function roomEffect(relic: Relic, level = 1): WornEffect {
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + roomSkillTenths(q.star, level);
+    const tenths = isWorkSkill(q.value) ? roomSkillTenths(q.star, level) : roomCombatTenths(q.star, level); // D-1062: ÷ (1 + E) on work skills only
+    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + tenths;
   }
   return out;
 }
@@ -471,7 +481,7 @@ export function roomEffectText(relic: Relic, m?: Merc): string {
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(roomSkillTenths(x.star, m?.level ?? 1))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
+    ...q.map(x => `+${tenths(roomCombatTenths(x.star, m?.level ?? 1))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';

@@ -6,7 +6,7 @@ import { openRooms } from './unlock-helpers';
 import { aiRequests, attrTenths, choices, effLevel, maxHp, newGame, P, power, step } from '../src/engine';
 import { RELIC_NODE, fitsSlot, houseUnit, makeBuilding, roomRelicMorale, slotAsk, unfitText } from '../src/engine/base';
 import { rollWants } from '../src/engine/base/actions';
-import { dealAsk, roomEffect, roomSkillTenths, newMerc, skillLevel, slotScore } from '../src/engine/roster';
+import { dealAsk, roomCombatTenths, roomEffect, roomSkillTenths, newMerc, skillLevel, slotScore } from '../src/engine/roster';
 import { startHp } from '../src/engine/fight';
 import { pick, seedRng } from '../src/engine/rng';
 import { autoPick } from '../src/cli/policy';
@@ -142,12 +142,12 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)
     expect(e.skills.Cooking).toBe(roomSkillTenths(2, 1)); // D-0457: tenths (0.8 is 8)
     expect(e.attrs.STR).toBe(Math.round(1.5 * P.slots.attrPerStarTenths)); // D-0457: whole tenths, a half star rounded
-    expect(e.skills.Melee).toBe(roomSkillTenths(5, 1)); // 5★ × 4 tenths = 20
-    expect(e.skills.Ranged).toBe(roomSkillTenths(5, 1));
+    expect(e.skills.Melee).toBe(roomCombatTenths(5, 1)); // D-1062: a Combat quality on the fight's level table, not ÷ (1 + E)
+    expect(e.skills.Ranged).toBe(roomCombatTenths(5, 1));
     expect(e.skills.Magic).toBeUndefined();
     expect(e.skills.Spirit).toBeUndefined();
     const mg = roomEffect(relic('r833', 'Decor', { qualities: [{ group: 'Skill', value: 'Magic', star: 1 }] }));
-    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([roomSkillTenths(1, 1), roomSkillTenths(1, 1), undefined]);
+    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([roomCombatTenths(1, 1), roomCombatTenths(1, 1), undefined]);
     // D-1022: no cap: two Cooking qualities of 5★ and 4★ add 3.6 levels (was capped at 2), a 5★ CON quality 2.5 (was 2)
     expect(roomEffect(relic('r834', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(roomSkillTenths(5, 1) + roomSkillTenths(4, 1));
     expect(roomEffect(relic('r832', 'Decor', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(25);

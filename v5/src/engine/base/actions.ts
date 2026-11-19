@@ -470,7 +470,7 @@ function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
   if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * 100)}% output`;
   // D-1022: a room's (cell's) relic folds Morale (Terror) and its Skill and Attribute qualities' bonus on the unit living there
   const u = slotUnit(s, slot), fx = roomEffectText(r, u);
-  return `score ${round1(score)}: +${round1(score * P.morale.roomRelicPerPoint + (slot.kind === 'room' ? traitMorale(r) : 0))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed
+  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'room' ? traitMorale(r) : 0))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed
 }
 /** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */

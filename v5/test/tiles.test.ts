@@ -95,13 +95,13 @@ describe('D-0549: the tile plan', () => {
 });
 
 describe('D-0549: prices, paint and buyTile', () => {
-  it('a tile costs its Build tier\'s gold x growth a tile bought (compounding, D-0554); a worker slot copy costs the price of the tier it opens at', () => {
+  it('a tile costs tile.gold by its index on the building, any Build tier (D-1062); a worker slot copy costs the price of the tier it opens at', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
     const prices: number[] = [];
     for (let k = 0; k < 4; k++) { prices.push(tilePrice(b)); expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(false); }
-    expect(prices).toEqual([0, 1, 2, 3].map(k => Math.round(P.base.tile.gold[0]! * Math.pow(P.base.tile.growth, k))));
+    expect(prices).toEqual([0, 1, 2, 3].map(k => P.base.tile.gold[k]));
     expect(tileTotals(s)).toEqual({ tiles: 4, gold: prices.reduce((a, x) => a + x, 0) });
-    expect(tilePrice(makeBuilding('Kitchen', 30))).toBe(P.base.tile.gold[1]); // D-0554: a tier-2 building's tiles start on the tier-2 price
+    expect(tilePrice(makeBuilding('Kitchen', 30))).toBe(P.base.tile.gold[0]); // D-1062: one table by index, no Build-tier index
     expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
     const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
     const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);

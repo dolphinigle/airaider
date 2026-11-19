@@ -209,8 +209,7 @@ export const P = {
     tile: {
       start: 2,              // tiles a production building has when built (designer 2026-11-13, D-0555: "should start with only 2 unlocked i think, three is weird")
       // D-0554 (budget: the next tile about 0.2-0.5 weeks of that stage's income; was 20 g at every tier, x1.25)
-      gold: [25, 16, 19, 34], // balance-numbers.md "misc": by the building's build tier: one purchase of the tier over the tiles its middle level asks (INCREMENT of a tile a producer), D-1057; was [25, 56, 431, 2709]
-      growth: 1.87, // balance-numbers.md "misc": each next tile x this: a T1 building's tiles reach T2's tile gold at the T2 middle (D-1057; --check: at least 1); was 1.5
+      gold: [25, 25, 56, 56, 431, 431, 431, 2709, 2709], // balance-numbers.md "misc": one table by the bought tile's index k: the intended tile price of the tier of the level where a producer first works tile k (the tiles a level asks cost T1's share of a level's purchases at each tier's middle); past the table its last entry (D-1062); was [25, 16, 19, 34]
       // D-0552 (the designer: "for these balance is less important than flavor, so dont necessitate it if it makes no sense lore wise"):
       // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
@@ -268,6 +267,7 @@ export const P = {
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
     unmetPenalty: { Food: 4.5, Drink: 4.5, Hygiene: 2.25, Clothing: 2.25 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 4.91, Drink: 4.91, Hygiene: 2.45, Clothing: 2.45 }
+    cellRelicPerPoint: 1.68, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, a thrall's cell (D-1062); was 1.87
     roomRelicPerPoint: 1.87, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic; was 1.67
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
@@ -288,9 +288,9 @@ export const P = {
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
     levelWp: [0.45, 1.472, 3.164, 6.548], // balance-numbers.md "morale": an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1); was [0.491, 1.604, 3.448, 7.136]
-    dreadLevelWp: [0.418, 1.365, 2.934, 6.072], // balance-numbers.md "morale": a thrall's dread item at spending level t: T at T1's peak / the T1 dread options x P(mid_t) / P(mid_1); T = (4W - U - 3 (W - U)) / 4 = W/4 + U/2, the designer's 1 master : 4 thralls at equal levels (D-1060); was [0.303, 0.992, 2.132, 4.411]
+    dreadLevelWp: [0.353, 0.825, 1.714, 3.528], // balance-numbers.md "morale": a dread item's slice at spending level t (the engine sums its own tier's to t): T at T1's peak / the T1 dreads drawn there x P(peak_t) / P(peak_1), a choice (D-1062: so a thrall can draw its whole upkeep at every row); T = THRALL_UPKEEP_SHARE (¾) x a merc's Morale goods and wage, the designer's peg (D-1060); was [0.418, 1.365, 2.934, 6.072]
     traitShare: 0.1, // balance-numbers.md "misc": TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)
-    terrorForLevel: [0, 0, 3, 6, 9, 12, 16, 20, 27, 34, 41, 48, 55, 66, 77, 88, 99, 111, 130, 149, 168, 188], // balance-numbers.md "morale": Terror to reach L = the greatest convex minorant of 10 x T on the row below, Morale's method on a thrall's upkeep (D-1060)
+    terrorForLevel: [0, 0, 2, 5, 8, 11, 14, 17, 26, 35, 44, 53, 62, 71, 81, 91, 101, 111, 128, 145, 162, 179], // balance-numbers.md "morale": Terror to reach L = the greatest convex minorant of 10 x what a thrall gets on the row below, its dread goods T and its master's service (a master's week at the Morale buildings' Effectiveness / THRALLS_PER_MASTER, from the Torture Chamber's tier), D-1062
   },
 
   // ------------------------------------------------------------ D-0426 item 1, D-0449: Food and Drink are requirements (mercs.md "Food and Drink leave", loop.md rule 14; every number a placeholder for the balancer)
