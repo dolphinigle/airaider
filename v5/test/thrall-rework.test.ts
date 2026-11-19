@@ -70,7 +70,7 @@ describe('D-1063: the buildings', () => {
     for (const k of [0, 1, 5]) expect(nodeCost(TORTURE, slot, k).prestige).toBe(0);
     expect(JOBS[TORTURE]![0]).toMatchObject({ name: 'Thrall master', skill: 'Intimidation', who: 'merc', max: null });
     const toggles = treeOf(TORTURE).filter(n => n.kind === 'toggle').map(n => [n.label, n.tier, n.consumes, n.item ?? null]);
-    expect(toggles).toEqual([['Rawhide Whips', 2, ['hides'], null], ['Chains', 3, ['iron'], null], ['Binding Rites', 4, ['spirit essence'], null]]);
+    expect(toggles).toEqual([['Rawhide Whips', 2, ['hides'], null], ['Chains', 3, ['iron'], null], ['Shock Collars', 4, ['lightning essence'], null]]);
     expect(treeOf(TORTURE).some(n => n.id === 'special:supplies3')).toBe(true);
   });
 });

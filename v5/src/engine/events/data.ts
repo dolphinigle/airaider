@@ -40,6 +40,7 @@ const BUILDING_NAMES: [string, string, string, string, string][] = [
   ['Tailor', 'Moth Season', 'Dye Spill', 'Fine Flax', 'Silk Caravan'],
   ['Smithy', 'Damp Coal', 'Cracked Anvil', 'Good Draught', 'Forge Fever'],
   ['Alchemy Lab', 'Cloudy Vials', 'Volatile Batch', 'Clear Spring', 'Inspired Brew'],
+  ['Apothecary', 'Spoiled Tinctures', 'Mislabelled Jars', 'Fresh Herbs', 'Steady Hands'], // D-1070
   ['Kitchen', 'Smoky Hearth', 'Grease Fire Scare', 'Sharp Knives', "Cook's Inspiration"],
   ['Shrine', 'Quiet Prayers', 'Doubt Among the Faithful', 'Pilgrim Visit', 'Blessed Week'],
   ['Laboratory', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead'],

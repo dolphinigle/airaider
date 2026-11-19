@@ -107,7 +107,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Torture Chamber': {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
-    items: { 'Rawhide Whips': 'Rawhide Whips', Chains: 'Chains', 'Binding Rites': 'Binding Rites' },
+    items: { 'Rawhide Whips': 'Rawhide Whips', Chains: 'Chains', 'Shock Collars': 'Shock Collars' },
   },
   'Thrall Mess': {
     icon: '🥣', gold: 'Fuller Troughs', role: 'Thralls eat here. What they eat is their Food Terror.', build: 'A trough and a ladle.', noun: 'rations',
@@ -182,9 +182,15 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Coal Hearth': 'Coal Hearth', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
-    icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
-    steps: [s('Apothecary', 'Mortars, pestles and dried herbs.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
+    icon: '⚗️', role: 'Alchemists press oil here, and later soap, spirits, dyes and ink.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
+    steps: [s('Still Room', 'A copper still and a shelf of jars.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
     items: { 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts', Catalysts: 'Catalysts' },
+  },
+  // D-1070: the Doctor skill's workshop, split from the Alchemy Lab, the Tailor and the Kitchen (Claude's words, for the designer to review in play)
+  Apothecary: {
+    icon: '🩹', role: 'Apothecaries roll bandages here, and later salves, potions, poisons and medicines.', build: 'A counter, a mortar and a drawer of herbs.', gold: 'Steadier Hands', verb: 'prepares',
+    steps: [s('Herb Shop', 'Bundles drying from the rafters.'), s('Dispensary', 'Labelled jars to the ceiling.'), s('Physic House', 'A remedy for everything, and a dose for anyone.')],
+    items: { 'Wooden Mortars': 'Wooden Mortars', Tinctures: 'Tinctures', 'Blessed Remedies': 'Blessed Remedies' },
   },
   Kitchen: {
     icon: '🍳', role: 'Cooks make gruel here, and later bread, cheese, meals and drink.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',

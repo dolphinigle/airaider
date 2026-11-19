@@ -674,22 +674,6 @@
     }
    ]
   },
-  "bandages": {
-   "value": 3.255,
-   "size": 1,
-   "sources": [
-    {
-     "building": "Tailor",
-     "recipe": [
-      "linen"
-     ],
-     "inputs": {
-      "linen": 1
-     },
-     "work": 1
-    }
-   ]
-  },
   "iron": {
    "value": 3.15,
    "size": 1,
@@ -902,24 +886,6 @@
     }
    ]
   },
-  "salve": {
-   "value": 4.305,
-   "size": 1,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "recipe": [
-      "herbs",
-      "oil"
-     ],
-     "inputs": {
-      "herbs": 1,
-      "oil": 1
-     },
-     "work": 1
-    }
-   ]
-  },
   "spirits": {
    "value": 5.57,
    "size": 1,
@@ -946,26 +912,6 @@
     }
    ]
   },
-  "potion": {
-   "value": 11.256,
-   "size": 1,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "recipe": [
-      "herbs",
-      "spirits",
-      "glassware"
-     ],
-     "inputs": {
-      "herbs": 1,
-      "spirits": 1,
-      "glassware": 1
-     },
-     "work": 1
-    }
-   ]
-  },
   "fragrance": {
    "value": 11.256,
    "size": 1,
@@ -981,26 +927,6 @@
       "flowers": 1,
       "spirits": 1,
       "glassware": 1
-     },
-     "work": 1
-    }
-   ]
-  },
-  "medicines": {
-   "value": 14.837,
-   "size": 1,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "recipe": [
-      "bandages",
-      "salve",
-      "spirits"
-     ],
-     "inputs": {
-      "bandages": 1,
-      "salve": 1,
-      "spirits": 1
      },
      "work": 1
     }
@@ -1044,12 +970,86 @@
     }
    ]
   },
+  "bandages": {
+   "value": 3.255,
+   "size": 1,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "linen"
+     ],
+     "inputs": {
+      "linen": 1
+     },
+     "work": 1
+    }
+   ]
+  },
+  "salve": {
+   "value": 4.305,
+   "size": 1,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "herbs",
+      "oil"
+     ],
+     "inputs": {
+      "herbs": 1,
+      "oil": 1
+     },
+     "work": 1
+    }
+   ]
+  },
+  "potion": {
+   "value": 11.256,
+   "size": 1,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "herbs",
+      "spirits",
+      "glassware"
+     ],
+     "inputs": {
+      "herbs": 1,
+      "spirits": 1,
+      "glassware": 1
+     },
+     "work": 1
+    }
+   ]
+  },
+  "medicines": {
+   "value": 14.837,
+   "size": 1,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "bandages",
+      "salve",
+      "spirits"
+     ],
+     "inputs": {
+      "bandages": 1,
+      "salve": 1,
+      "spirits": 1
+     },
+     "work": 1
+    }
+   ]
+  },
   "poison": {
    "value": 7.949,
    "size": 1,
    "sources": [
     {
-     "building": "Alchemy Lab",
+     "building": "Apothecary",
      "recipe": [
       "flowers",
       "spirits"
@@ -1061,7 +1061,7 @@
      "work": 1
     },
     {
-     "building": "Alchemy Lab",
+     "building": "Apothecary",
      "recipe": [
       "mushrooms",
       "spirits"
@@ -1069,6 +1069,28 @@
      "inputs": {
       "mushrooms": 1,
       "spirits": 1
+     },
+     "work": 1
+    }
+   ]
+  },
+  "tea": {
+   "value": 8.715,
+   "size": 1,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "herbs",
+      "honey",
+      "milk",
+      "pottery"
+     ],
+     "inputs": {
+      "herbs": 1,
+      "honey": 1,
+      "milk": 1,
+      "pottery": 1
      },
      "work": 1
     }
@@ -1233,28 +1255,6 @@
      ],
      "inputs": {
       "fruit": 1
-     },
-     "work": 1
-    }
-   ]
-  },
-  "tea": {
-   "value": 8.715,
-   "size": 1,
-   "sources": [
-    {
-     "building": "Kitchen",
-     "recipe": [
-      "herbs",
-      "honey",
-      "milk",
-      "pottery"
-     ],
-     "inputs": {
-      "herbs": 1,
-      "honey": 1,
-      "milk": 1,
-      "pottery": 1
      },
      "work": 1
     }

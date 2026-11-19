@@ -707,24 +707,6 @@
    ]
   },
   {
-   "name": "bandages",
-   "tier": 2,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Tailor",
-     "gathered": false,
-     "recipes": [
-      [
-       "linen"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "iron",
    "tier": 3,
    "raw": false,
@@ -925,25 +907,6 @@
    ]
   },
   {
-   "name": "salve",
-   "tier": 2,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "herbs",
-       "oil"
-      ]
-     ],
-     "note": "rubbed on",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "spirits",
    "tier": 3,
    "raw": false,
@@ -965,26 +928,6 @@
    ]
   },
   {
-   "name": "potion",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "herbs",
-       "spirits",
-       "glassware"
-      ]
-     ],
-     "note": "drunk; glassware is the bottle",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "fragrance",
    "tier": 4,
    "raw": false,
@@ -1000,26 +943,6 @@
       ]
      ],
      "note": "perfume: flowers steeped in spirits, bottled",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "medicines",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "bandages",
-       "salve",
-       "spirits"
-      ]
-     ],
-     "note": "",
      "flagged": false
     }
    ]
@@ -1065,12 +988,89 @@
    ]
   },
   {
+   "name": "bandages",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "linen"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "salve",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "herbs",
+       "oil"
+      ]
+     ],
+     "note": "rubbed on",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "potion",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "herbs",
+       "spirits",
+       "glassware"
+      ]
+     ],
+     "note": "drunk; glassware is the bottle",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "medicines",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "bandages",
+       "salve",
+       "spirits"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "poison",
    "tier": 3,
    "raw": false,
    "sources": [
     {
-     "building": "Alchemy Lab",
+     "building": "Apothecary",
      "gathered": false,
      "recipes": [
       [
@@ -1082,7 +1082,29 @@
        "spirits"
       ]
      ],
-     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, the Melee poisons and Coating: Melting",
+     "note": "nightshade or toadstool steeped in spirits: the Discipline Yard's Venom, the Melee poisons and Coating: Melting",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "tea",
+   "tier": 4,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "herbs",
+       "honey",
+       "milk",
+       "pottery"
+      ]
+     ],
+     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     }
    ]
@@ -1238,28 +1260,6 @@
       ]
      ],
      "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "tea",
-   "tier": 4,
-   "raw": false,
-   "perishable": true,
-   "sources": [
-    {
-     "building": "Kitchen",
-     "gathered": false,
-     "recipes": [
-      [
-       "herbs",
-       "honey",
-       "milk",
-       "pottery"
-      ]
-     ],
-     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     }
    ]
@@ -1897,16 +1897,6 @@
      ],
      "note": "",
      "flagged": false
-    },
-    {
-     "name": "bandages",
-     "recipes": [
-      [
-       "linen"
-      ]
-     ],
-     "note": "",
-     "flagged": false
     }
    ]
   },
@@ -2041,17 +2031,6 @@
      "flagged": false
     },
     {
-     "name": "salve",
-     "recipes": [
-      [
-       "herbs",
-       "oil"
-      ]
-     ],
-     "note": "rubbed on",
-     "flagged": false
-    },
-    {
      "name": "spirits",
      "recipes": [
       [
@@ -2065,18 +2044,6 @@
      "flagged": false
     },
     {
-     "name": "potion",
-     "recipes": [
-      [
-       "herbs",
-       "spirits",
-       "glassware"
-      ]
-     ],
-     "note": "drunk; glassware is the bottle",
-     "flagged": false
-    },
-    {
      "name": "fragrance",
      "recipes": [
       [
@@ -2086,18 +2053,6 @@
       ]
      ],
      "note": "perfume: flowers steeped in spirits, bottled",
-     "flagged": false
-    },
-    {
-     "name": "medicines",
-     "recipes": [
-      [
-       "bandages",
-       "salve",
-       "spirits"
-      ]
-     ],
-     "note": "",
      "flagged": false
     },
     {
@@ -2122,6 +2077,57 @@
      ],
      "note": "carbon ink",
      "flagged": false
+    }
+   ]
+  },
+  {
+   "building": "Apothecary",
+   "skill": "Doctor · remedies",
+   "goods": [
+    {
+     "name": "bandages",
+     "recipes": [
+      [
+       "linen"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
+    {
+     "name": "salve",
+     "recipes": [
+      [
+       "herbs",
+       "oil"
+      ]
+     ],
+     "note": "rubbed on",
+     "flagged": false
+    },
+    {
+     "name": "potion",
+     "recipes": [
+      [
+       "herbs",
+       "spirits",
+       "glassware"
+      ]
+     ],
+     "note": "drunk; glassware is the bottle",
+     "flagged": false
+    },
+    {
+     "name": "medicines",
+     "recipes": [
+      [
+       "bandages",
+       "salve",
+       "spirits"
+      ]
+     ],
+     "note": "",
+     "flagged": false
     },
     {
      "name": "poison",
@@ -2135,7 +2141,20 @@
        "spirits"
       ]
      ],
-     "note": "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, the Melee poisons and Coating: Melting",
+     "note": "nightshade or toadstool steeped in spirits: the Discipline Yard's Venom, the Melee poisons and Coating: Melting",
+     "flagged": false
+    },
+    {
+     "name": "tea",
+     "recipes": [
+      [
+       "herbs",
+       "honey",
+       "milk",
+       "pottery"
+      ]
+     ],
+     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     }
    ]
@@ -2234,19 +2253,6 @@
       ]
      ],
      "note": "",
-     "flagged": false
-    },
-    {
-     "name": "tea",
-     "recipes": [
-      [
-       "herbs",
-       "honey",
-       "milk",
-       "pottery"
-      ]
-     ],
-     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
      "flagged": false
     },
     {
@@ -4187,12 +4193,6 @@
     },
     {
      "kind": "yield",
-     "name": "bandages",
-     "tier": 2,
-     "good": "bandages"
-    },
-    {
-     "kind": "yield",
      "name": "cloak",
      "tier": 3,
      "good": "cloak"
@@ -4363,21 +4363,9 @@
     },
     {
      "kind": "yield",
-     "name": "salve",
-     "tier": 2,
-     "good": "salve"
-    },
-    {
-     "kind": "yield",
      "name": "spirits",
      "tier": 3,
      "good": "spirits"
-    },
-    {
-     "kind": "yield",
-     "name": "potion",
-     "tier": 3,
-     "good": "potion"
     },
     {
      "kind": "yield",
@@ -4393,12 +4381,6 @@
     },
     {
      "kind": "yield",
-     "name": "medicines",
-     "tier": 4,
-     "good": "medicines"
-    },
-    {
-     "kind": "yield",
      "name": "liqueur",
      "tier": 4,
      "good": "liqueur"
@@ -4408,12 +4390,6 @@
      "name": "fragrance",
      "tier": 4,
      "good": "fragrance"
-    },
-    {
-     "kind": "yield",
-     "name": "poison",
-     "tier": 3,
-     "good": "poison"
     },
     {
      "kind": "toggle",
@@ -4442,6 +4418,83 @@
    ],
    "prestigeBonus": "",
    "note": ": Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Glassware (glassware) moved down to tier 3; Catalysts (dark essence) is the tier-4 toggle."
+  },
+  {
+   "category": "Workshops",
+   "name": "Apothecary",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Apothecary",
+     "skill": "Doctor",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "bandages"
+    ],
+    "text": "Unlocks around tier 2, after the Alchemy Lab."
+   },
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "salve",
+     "tier": 2,
+     "good": "salve"
+    },
+    {
+     "kind": "yield",
+     "name": "potion",
+     "tier": 3,
+     "good": "potion"
+    },
+    {
+     "kind": "yield",
+     "name": "poison",
+     "tier": 3,
+     "good": "poison"
+    },
+    {
+     "kind": "yield",
+     "name": "medicines",
+     "tier": 4,
+     "good": "medicines"
+    },
+    {
+     "kind": "yield",
+     "name": "tea",
+     "tier": 4,
+     "good": "tea"
+    },
+    {
+     "kind": "toggle",
+     "name": "Wooden Mortars",
+     "tier": 2,
+     "consumes": [
+      "woodenware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Tinctures",
+     "tier": 3,
+     "consumes": [
+      "spirits"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Blessed Remedies",
+     "tier": 4,
+     "consumes": [
+      "spirit essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ": split from the Alchemy Lab (salve, potion, medicines, poison), the Tailor (bandages) and the Kitchen (tea), a production home for the Doctor skill."
   },
   {
    "category": "Workshops",
@@ -4485,12 +4538,6 @@
      "name": "meal",
      "tier": 3,
      "good": "meal"
-    },
-    {
-     "kind": "yield",
-     "name": "tea",
-     "tier": 4,
-     "good": "tea"
     },
     {
      "kind": "yield",
@@ -5371,15 +5418,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Binding Rites",
+     "name": "Shock Collars",
      "tier": 4,
      "consumes": [
-      "spirit essence"
+      "lightning essence"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ": its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."
+   "note": ": Shock Collars (lightning essence) replaced Binding Rites (spirit essence).: its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."
   },
   {
    "category": "Captives",

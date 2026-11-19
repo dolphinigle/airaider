@@ -25,7 +25,7 @@ const copy = (s: GameState): GameState => clone(s);
 function mid(seed = 1, week = 40): GameState {
   const s = newGame({ seed });
   s.week = week;
-  ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Kitchen', 'Shrine', 'Laboratory',
+  ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Shrine', 'Laboratory',
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ name: 'Bruised', attr: 'CON', week: 1 });
@@ -36,12 +36,12 @@ const draws = (s: GameState, week: number): string[] => { const c = copy(s); c.w
 
 describe('D-0406: the tables', () => {
   it('about 85 events from the 8 shapes, each with its own name', () => {
-    expect(EVENTS).toHaveLength(72); // D-0574: 12 fewer (three buildings merged into the Laboratory); D-0672: the Visiting Surgeon gone
-    expect(EVENTS.filter(e => e.effect.kind === 'output')).toHaveLength(48); // 12 buildings × down/up × mild/strong
+    expect(EVENTS).toHaveLength(76); // D-1070: the Apothecary's four; D-0574: 12 fewer (three buildings merged into the Laboratory); D-0672: the Visiting Surgeon gone
+    expect(EVENTS.filter(e => e.effect.kind === 'output')).toHaveLength(52); // 13 buildings × down/up × mild/strong
     expect(EVENTS.filter(e => e.effect.kind === 'drain')).toHaveLength(6);
     expect(EVENTS.filter(e => e.effect.kind === 'free')).toHaveLength(6);
-    expect(new Set(EVENTS.map(e => e.id)).size).toBe(72);
-    expect(new Set(EVENTS.map(e => e.title)).size).toBe(72); // distinct names, never "slump"
+    expect(new Set(EVENTS.map(e => e.id)).size).toBe(76);
+    expect(new Set(EVENTS.map(e => e.title)).size).toBe(76); // distinct names, never "slump"
     expect(EVENTS.some(e => /slump/i.test(e.title))).toBe(false);
     expect(EVENT_BY_ID['out.farm.up.strong']!.title).toBe('Bumper Harvest');
     expect(EVENT_BY_ID['need.hygiene.free']!.title).toBe('Bath Day');

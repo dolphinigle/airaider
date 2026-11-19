@@ -237,8 +237,7 @@ const MAKE = [
     ["linen", [["flax"]]], 
     ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather", "rope"]]],
     ["cloak", [["wool"]]], ["gloves", [["leather", "wool"]], "D-0888"], ["belts and clasps", [["leather", "iron", "rope"]]],
-    ["fine clothes", [["linen", "dye", "gems", "leather"], ["wool", "dye", "gems"]]], ["fine boots", [["leather", "belts and clasps", "dye"]]],
-    ["bandages", [["linen"]]]]],
+    ["fine clothes", [["linen", "dye", "gems", "leather"], ["wool", "dye", "gems"]]], ["fine boots", [["leather", "belts and clasps", "dye"]]]]],
   ["Smithy", "Smithing · metal", [
     ["iron", [["iron ore", "wood"], ["iron ore", "coal"]], "smelted over wood or coal"], ["steel", [["iron", "coal"]]],
     ["jewelry", [["gems", "dye"]]],
@@ -248,14 +247,18 @@ const MAKE = [
     ["oil", [["flowers"], ["fish"]], "pressed from flowers or rendered from fish"],
     ["soap", [["oil", "flowers"]]],
     ["dye", [["flowers", "salt"], ["mushrooms", "salt"]], "D-0872: or mushroom dye"],
-    ["salve", [["herbs", "oil"]], "rubbed on"],
-    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"], ["fragrance", [["flowers", "spirits", "glassware"]], "perfume: flowers steeped in spirits, bottled (D-0885)"],
-    ["medicines", [["bandages", "salve", "spirits"]]], ["liqueur", [["spirits", "juice", "honey"]]],
-    ["ink", [["coal", "oil"]], "carbon ink"], ["poison", [["flowers", "spirits"], ["mushrooms", "spirits"]], "nightshade or toadstool steeped in spirits: the Torture Chamber's Venom, the Melee poisons and Coating: Melting (D-0989, D-0993, D-1001)"]]],
+    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["fragrance", [["flowers", "spirits", "glassware"]], "perfume: flowers steeped in spirits, bottled (D-0885)"],
+    ["liqueur", [["spirits", "juice", "honey"]]],
+    ["ink", [["coal", "oil"]], "carbon ink"]]],
+  ["Apothecary", "Doctor · remedies (D-1070)", [
+    ["bandages", [["linen"]]], ["salve", [["herbs", "oil"]], "rubbed on"],
+    ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"], ["medicines", [["bandages", "salve", "spirits"]]],
+    ["poison", [["flowers", "spirits"], ["mushrooms", "spirits"]], "nightshade or toadstool steeped in spirits: the Discipline Yard's Venom, the Melee poisons and Coating: Melting (D-0989, D-0993, D-1001)"],
+    ["tea", [["herbs", "honey", "milk", "pottery"]], "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (D-1043; was herbs with juice or honey, tier 3)"],]],
   ["Kitchen", "Cooking · food", [
     ["meal", [["vegetables", "meat", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "meat", "mushrooms"]], "D-0871: vegetables and two of meat, fish and mushrooms"], ["feast", [["meal", "bread", "cheese"]]], ["roast", [["meat", "salt", "herbs", "mushrooms"]], "D-0896: roast with herbs and mushrooms"],
     ["bread", [["grain", "salt"]], "Bakery upgrade; salted (D-0877)"], ["cheese", [["milk", "salt"]], "salted (D-0875)"], ["sweets", [["honey", "bread", "cheese", "dye"]], "dye colors the icing"],
-    ["juice", [["fruit"]]], ["tea", [["herbs", "honey", "milk", "pottery"]], "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (D-1043; was herbs with juice or honey, tier 3)"],
+    ["juice", [["fruit"]]],
     ["beer", [["grain", "pottery"], ["mushrooms", "pottery"]], "Brewery upgrade; pottery is the jar; or mushroom beer (D-0871)"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
     ["gruel", [["grain", "water"], ["mushrooms", "water"]], "or mushroom gruel (D-0872)"]]],
   ["Shrine", "Spirit", [["charms", [["woodenware", "herbs"]], "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings (D-1009)"], ["spirit essence", [["charms", "oil"]], "D-1009: charms steeped in oil (was sweets + oil)"]]],
@@ -299,7 +302,7 @@ const TERROR = {
   // D-1063 (DRAFT, Claude's goods on the designer's counts 2/4/4/4 a need): three thrall needs replace Keep and Discipline. A thrall's goods are 3/4 of a
   // merc's whole Morale upkeep (goods + staff service + wage; thralls have no service): 4 / 19 / 37 / 56 options' worth to the tier. With 6 / 18 / 30 / 42 options
   // each draws 0.67x / 1.06x / 1.23x / 1.33x a merc item of its tier (the slice is derived). A need may use a lower-tier good at a higher tier (never a higher one).
-  // The Torture Chamber's toggles (hides, iron, spirit essence) are kept out.
+  // The Torture Chamber's toggles (hides, iron, lightning essence) are kept out.
   Food: {1: [["Turnips", ["vegetables"]], ["Water", ["water"]]],
     2: [["Gruel", ["gruel"]], ["Fish", ["fish"]], ["Milk", ["milk"]], ["Wooden bowls", ["woodenware"]]],
     3: [["Bread", ["bread"]], ["Meat scraps", ["meat"]], ["Cheese", ["cheese"]], ["Beer", ["beer"]]],
@@ -369,13 +372,15 @@ const BUILDINGS = [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "pottery", 3], ["y", "salt", 3], ["y", "bombs", 3], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", "D-1042, D-1043: one toggle a tier; Blueprints moved to tier 2 with parchment (Leather Aprons is not added)."],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
-      [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "gloves", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Fulling", 2, ["soap"]], ["t", "Iron Needles", 3, ["iron tools"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", "D-1042: Fulling (soap) is a tier-2 toggle. D-1043: Iron Needles (iron tools) replaced Patterns (parchment, now a tier-2 good)."],
+      [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "cloak", 3], ["y", "gloves", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Fulling", 2, ["soap"]], ["t", "Iron Needles", 3, ["iron tools"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", "D-1042: Fulling (soap) is a tier-2 toggle. D-1043: Iron Needles (iron tools) replaced Patterns (parchment, now a tier-2 good)."],
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Metalwork unlocks around tier 3.",
       [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 4], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Hearth", 2, ["coal"]], ["t", "Smith's Gloves", 3, ["gloves"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", "D-1042, D-1043: one toggle a tier. Coal Hearth (coal) replaced Whetstones (stone); clay stays a tier-3 good, a tier-3 building material (the designer). The Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
-      [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["y", "poison", 3], ["t", "Coal Burner", 2, ["coal"]], ["t", "Glassware", 3, ["glassware"]], ["t", "Catalysts", 4, ["dark essence"]]], "", "D-1043: Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Glassware (glassware) moved down to tier 3; Catalysts (dark essence) is the tier-4 toggle."],
+      [["y", "soap", 2], ["y", "spirits", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["t", "Coal Burner", 2, ["coal"]], ["t", "Glassware", 3, ["glassware"]], ["t", "Catalysts", 4, ["dark essence"]]], "", "D-1043: Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Glassware (glassware) moved down to tier 3; Catalysts (dark essence) is the tier-4 toggle."],
+    ["Apothecary", "settled", job("Apothecary", "Doctor", 0), ["bandages"], "Unlocks around tier 2, after the Alchemy Lab (D-1070).",
+      [["y", "salve", 2], ["y", "potion", 3], ["y", "poison", 3], ["y", "medicines", 4], ["y", "tea", 4], ["t", "Wooden Mortars", 2, ["woodenware"]], ["t", "Tinctures", 3, ["spirits"]], ["t", "Blessed Remedies", 4, ["spirit essence"]]], "", "D-1070: split from the Alchemy Lab (salve, potion, medicines, poison), the Tailor (bandages) and the Kitchen (tea), a production home for the Doctor skill."],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
-      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 4], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Crockery", 3, ["pottery"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", "D-1043: Crockery (pottery) replaced Iron Pots (iron tools)."],
+      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Crockery", 3, ["pottery"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", "D-1043: Crockery (pottery) replaced Iron Pots (iron tools)."],
     ["Shrine", "settled", job("Priest", "Spirit", 0), ["charms"], "Comes at tier 3 in the research order (D-1009).", [["y", "spirit essence", 4], ["t", "Votive Candles", 3, ["honey"]], ["t", "Libations", 3, ["wine"]], ["t", "Incense", 4, ["fragrance"]]], "", "D-1009: charms and the Shrine's toggles (D-0574 had none)."],
     ["Laboratory", "settled", job("Mage", "Magic", 0), ["magic scrolls"], "Comes at tier 3 in the research order (D-0992). Any Magic merc, whatever its element, makes every element's essence here.", [["y", "lightning essence", 4], ["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4], ["t", "Reagents", 3, ["potion"]], ["t", "Spellbooks", 3, ["magic scrolls"]], ["t", "Focus Crystals", 4, ["gems"]]], "", "D-0993: the Laboratory's toggles (D-0574 had none)."],
   ]],
@@ -390,7 +395,7 @@ const BUILDINGS = [
   ]],
   ["Captives", "The thrall rework (D-1063): the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance (a thrall's Defiance = the key table's Merc WP at its earned level; Control = 4 x the masters' WP; short, every thrall's Terror x Control / Defiance); three thrall needs, Food, Discipline and Wellbeing, each with one core building and no Job. Thralls come around tier 2.", [
     ["Prison", "draft", null, [], "Housing, mirroring the Dormitory, for captives and thralls (D-1063; was the Captive Quarters): the thralls' cells and the captives' pens (moved here from the Yard), no Job, no consumption. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige. The cell relic acts as the room relic, with Terror for Morale.", [["s", "Cells up to 10", 1], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 15", 2], ["s", "Cells up to 20", 3], ["s", "Cells up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25 cells, the same as the rooms. The pens' ladder is the balancer's."],
-    ["Torture Chamber", "draft", job("Thrall master", "Intimidation; mercs only", 0), [], "Unlimited Thrall master places (D-1063). The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it, so Control exists before the first thrall.", [["t", "Rawhide Whips", 2, ["hides"]], ["t", "Chains", 3, ["iron"]], ["t", "Binding Rites", 4, ["spirit essence"]]], "", "D-1063: its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."],
+    ["Torture Chamber", "draft", job("Thrall master", "Intimidation; mercs only", 0), [], "Unlimited Thrall master places (D-1063). The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it, so Control exists before the first thrall.", [["t", "Rawhide Whips", 2, ["hides"]], ["t", "Chains", 3, ["iron"]], ["t", "Shock Collars", 4, ["lightning essence"]]], "", "D-1070: Shock Collars (lightning essence) replaced Binding Rites (spirit essence). D-1063: its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."],
     needCard("Thrall Mess", "Food", null, "Where the thralls eat (D-1063, new).", [], true),
     needCard("Discipline Yard", "Discipline", null, "No workers (D-1063; the old Torture Chamber's goods).", [], true),
     needCard("Captive Yard", "Wellbeing", job("Warden", "the order's skill: Intimidation to break, Negotiation to win over; mercs only", 1), "The Interrogation Room (a tier-1 upgrade, D-0857) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it.", [["s", "Interrogation Room", 1]], true),

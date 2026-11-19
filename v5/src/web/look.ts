@@ -162,13 +162,16 @@ const TILE_ART: Record<string, string[]> = {
   Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'belts and clasps', 'fine clothes', 'fine boots', 'empty'],
   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
   'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'empty'],
+  Apothecary: ['bandages', 'salve', 'potion', 'medicines', 'tea', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM)
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'empty'],
   Shrine: ['spirit essence', 'empty'],
   Laboratory: ['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer', 'empty'], // D-0574
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
+/** D-1070: a building drawn with another's pictures, by good (the Apothecary's goods were made in the Tailor, the Alchemy Lab and the Kitchen). */
+const TILE_FROM: Record<string, Record<string, string>> = { Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', empty: 'Alchemy Lab' } };
 export const tileImg = (building: string, key: string): string | null =>
-  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key.replace(/ /g, '-')}.jpg` : null;
+  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(TILE_FROM[building]?.[key] ?? building)}-${key.replace(/ /g, '-')}.jpg` : null;
 
 // ------------------------------------------------------------ goods icons (D-0551 designer note: one transparent icon a good, a ground added where needed)
 

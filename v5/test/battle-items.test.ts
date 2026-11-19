@@ -44,9 +44,9 @@ const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 200,
 const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [plainMerc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, immune: false, ...o });
 
 describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () => {
-  it('bombs (Workshop, pottery + coal), poison (Alchemy Lab, flowers or mushrooms + spirits), magic scrolls (Laboratory, parchment + potion) are tier-3 goods with values on the frame', () => {
+  it('bombs (Workshop, pottery + coal), poison (the Apothecary, D-1070; flowers or mushrooms + spirits), magic scrolls (Laboratory, parchment + potion) are tier-3 goods with values on the frame', () => {
     expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Workshop', recipes: [['pottery', 'coal']] }] });
-    expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['flowers', 'spirits'], ['mushrooms', 'spirits']] }] });
+    expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Apothecary', recipes: [['flowers', 'spirits'], ['mushrooms', 'spirits']] }] });
     expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['parchment', 'potion']] }] });
     // more than a gathered unit at its standard unit (value a unit / unit size): its inputs and work (data/balance.json; E-0376 shrank the units)
     for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g) / (balanceJson.goods as Record<string, { size: number }>)[g]!.size).toBeGreaterThan(1);

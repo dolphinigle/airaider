@@ -22,8 +22,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   SOFT_CAP: 20, GRIND: 2,
 
   // ---- manpower and its split (designer: 26 at Lv 16 = 3 / 12 / 5 / 6, 33 at Lv 21 = 3 / 14 / 7 / 9; the rest Claude's)
+  // D-1070, the designer: "ok i think +1 manpower at 16 and 21 with this change" (the Apothecary): 27 = 3 / 13 / 5 / 6, 34 = 3 / 15 / 7 / 9
   // the designer (D-1046): "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8"
-  MANPOWER: { 1: 3, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 26, 21: 33 },
+  MANPOWER: { 1: 3, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 },
   SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
   // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
