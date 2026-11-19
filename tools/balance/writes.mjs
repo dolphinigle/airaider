@@ -84,7 +84,7 @@ export function writes(D, C) {
     { path: 'quest.mult', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.mult])), cite: `${doc('quests')}: the difficulty's multiplier`, from: A },
     { path: 'quest.pack', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.pack])), cite: `${doc('quests')}: the balanced pack's item tiers`, from: A },
     { path: 'quest.itemWp', value: T.ITEM_WP, cite: `${doc('items')}: a battle item's goods in a merc's WP by tier, before the Arsenal's discount`, from: A },
-    { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025: the Market's goods markup by tier`, from: A },
+    { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025, D-1085: the Market's goods markup by tier`, from: A },
     { path: 'quest.squadSize', value: [1, 2].map(n => [LEVELS_FIRST(n), n]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches the first level whose row's squad is n (SQUAD; squad 3 is the War Room's upgrade, D-0940)` },
     { path: 'quest.unknownValue', value: { base: D.unknown.base, perHalfStar: D.unknown.perHalfStar, perLevel: D.unknown.perLevel }, cite: `${doc('misc')}: an Unknown's worth, about one purchase of its tier, at the star the relic anchors give each tier (T1 1★, then Lv 11 / 16 / 21's; a choice: the peak's star read at the tier's middle), UNKNOWN_PER_LEVEL a level (D-1055)` },
     { path: 'forge.cost', value: { ...P0.forge.cost, base: D.unknown.base, perLevel: D.unknown.perLevel, perStar: r2(D.unknown.perHalfStar ** 2) }, cite: `${doc('misc')}: forging a relic of a star costs what an Unknown of that star is worth (base, perLevel, a star = two half stars), D-1055; aimed (x${P0.forge.cost.aimed}) hand-set (D-0802)` },
@@ -101,7 +101,7 @@ export function writes(D, C) {
     { path: 'quest.worldClampDown', value: 0, cite: `${doc('quests')}: the budget is read at the squad's level, never under it` },
     { path: 'contracts.surplusWp', value: D.surplusWp, cite: `${doc('office')}: S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)`, from: A },
     { path: 'contracts.effTarget', value: D.effTarget, cite: `${doc('key-table')}: the Effectiveness row`, from: A },
-    { path: 'contracts.supplyMult', value: T.SUPPLY_MULT, cite: `${doc('office')}: a Supply pays 1.5x`, from: A },
+    { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085)`, from: A },
   ];
   return ops;
 }

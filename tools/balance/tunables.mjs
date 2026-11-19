@@ -107,10 +107,13 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   WP_TO_GOLD: 10,
 
   // ---- the Contracts Office (Claude's)
-  OFFERS: [1, 2, 3, 5], SUPPLY_MULT: 1.5, SUPPLY_SPREAD: 1 / 3, // offers a week by tier; a Supply bundle is the derived size x (1 -/+ the spread)
+  // SUPPLY_MULT (1.5) deleted, D-1085: a Supply pays halfway between a good's value and its stall price, (1 + GOODS_MARKUP) / 2 by the good's
+  // tier (Claude's rule: at T1's 1.5x markup a 1.5x Supply bought at the stall and sold at no loss), derive.mjs D.supplyMult
+  OFFERS: [1, 2, 3, 5], SUPPLY_SPREAD: 1 / 3, // offers a week by tier; a Supply bundle is the derived size x (1 -/+ the spread)
 
   // ---- the Market (designer, D-1025)
-  GOODS_MARKUP: [2, 3, 4, 5],
+  // D-1085, the designer: "fix market markup: T1 goods markup should be 1.5, T2 2x, T3 3x T4 4x." (was 2 / 3 / 4 / 5, D-1025)
+  GOODS_MARKUP: [1.5, 2, 3, 4],
 
   // ---- the Prestige ladder (designer: an outside bonus, "rewarded every few weeks")
   RUNG_WEEKS: 3,
