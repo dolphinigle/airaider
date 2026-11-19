@@ -9,12 +9,14 @@ import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { fightShare, makeFoes } from '../src/engine/fight';
-import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questValue, startRun } from '../src/engine/quest';
-// D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
-// whole pay in gold (quest.test's D-1049 test pins the split)
-const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) }, MS = [...P.quest.materialShare];
-beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; });
-afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; P.quest.materialShare = MS; });
+import { advanceRun, bankRun, cardPay, checkChance, checker, fightsGold, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questValue, rewardKind, startRun } from '../src/engine/quest';
+import { renderScreen } from '../src/cli/screen';
+import { rewardWords } from '../src/cli/screens/quest';
+// a card is dealt a reward kind (all gold, or gold and materials); these tests pin the gold pay, so they run with every card all gold
+// (the reward tests below pin the kinds)
+const RK = { ...P.quest.rewardKinds };
+beforeAll(() => { P.quest.rewardKinds = { gold: 1, materials: 0 }; });
+afterAll(() => { P.quest.rewardKinds = RK; });
 
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
@@ -379,34 +381,82 @@ describe('a run (quests.md "A run")', () => {
     expect(x.gold - g).toBe(Math.round(100 * (1 + 5 * P.quest.chaGold + (P.quest.traitGold.Greedy ?? 0))));
   });
 
-  it('D-1049, D-1054: a quest pays its 1x part in Morale goods (eaten last week, by value), part of its surplus in its tier\'s build materials, the rest in gold', () => {
-    const share = GS as Record<string, number>;
-    const odds: Record<string, number> = { easy: 0.95, medium: 0.8, hard: 0.7, nightmare: 0.6 }; // the one quest table's win odds (balance.md section 6)
-    // D-1055: of the expected pay (the odds, and a loss keeping the fights' gold banked so far: (fights - 1) / (2 x fights)), the 1x part
-    const keep = (d: string): number => { const f = P.quest.length[d]!.fights; return (f - 1) / (2 * f); };
-    for (const [d, m] of Object.entries(P.quest.mult)) expect(share[d], d).toBe(Math.round(100 / (m * (odds[d]! + (1 - odds[d]!) * keep(d)))) / 100); // to the hundredth
-    expect(MS.every(x => x > 0 && x <= 1)).toBe(true);
+  it('a card is dealt a reward kind (the designer, 2026-11-20): all gold, or gold and its tier\'s build materials, at least half gold; hashed by the weights', () => {
     const s = newGame({ seed: 25 });
     const q = clone(s.quest.board[0]!);
     q.difficulty = 'medium'; q.level = 3; // a tier-1 level: its materials are wood
-    const x = withRun(s, q, [s.roster.mercs[0]!.id]);
-    x.quest.run!.banked = { gold: 200, goods: {}, tickets: [] };
-    x.quest.run!.result = 'win';
-    x.base.flows = { vegetables: { used: 3 }, water: { used: 1 } } as never; // last week the company ate 3 vegetables and 1 water
-    const allGold = clone(x), qs = P.quest as { goodsShare?: Record<string, number> };
-    bankRun(allGold, []); // with the whole pay in gold (this describe's goodsShare {} and materialShare 0)
-    const pay = allGold.gold - x.gold;
-    qs.goodsShare = share; P.quest.materialShare = MS;
+    const pay = Math.round(fightsGold(q) * (q.goldMult ?? 1));
+    expect(cardPay(s, q, 'gold')).toEqual({ kind: 'gold', of: fightsGold(q), gold: pay, materials: {} });
+    const m = cardPay(s, q, 'materials'), matGold = Math.round(pay * P.quest.rewardMaterialsShare);
+    expect(m.kind).toBe('materials');
+    expect(m.gold).toBe(pay - matGold);
+    expect(m.gold).toBeGreaterThanOrEqual(pay / 2 - 0.5); // most of a card's reward is gold
+    expect(Object.keys(m.materials)).toEqual(P.base.costMaterials[0]);
+    expect(m.materials.wood! * goodValue('wood')).toBeCloseTo(matGold / P.base.wpToGold, 1);
+    // the kind: hashed from the seed and the card's id by P.quest.rewardKinds, no draw from the game's rng
+    const rng = JSON.stringify(s.rng), kinds = Array.from({ length: 400 }, (_, i) => rewardKind(s, { ...q, id: `q${i}` }));
+    expect(JSON.stringify(s.rng)).toBe(rng);
+    const golds = kinds.filter(k => k === 'gold').length / kinds.length, w = P.quest.rewardKinds;
+    expect(golds).toBeCloseTo(w.gold / (w.gold + w.materials), 1);
+    expect(rewardKind(s, q)).toBe(rewardKind(s, q));
+    P.quest.rewardKinds = { gold: 0, materials: 1 };
+    expect(cardPay(s, q).kind).toBe('materials');
+    P.quest.rewardKinds = { gold: 1, materials: 0 }; // this file's (all gold)
+    expect(cardPay(s, q).kind).toBe('gold');
+  });
+
+  it('the reward paid is the card\'s: a full win its gold and materials × the squad\'s CHA, a partial run its banked share', () => {
+    P.quest.rewardKinds = { gold: 0, materials: 1 }; // every card a materials card
     try {
-      const g0 = x.gold, v0 = x.stock.vegetables ?? 0, w0 = x.stock.water ?? 0, wood0 = x.stock.wood ?? 0;
-      bankRun(x, []);
-      const goodsGold = Math.round(pay * share.medium!), matGold = Math.round((pay - goodsGold) * MS[0]!);
-      expect(x.gold - g0).toBe(pay - goodsGold - matGold);
-      const wp = goodsGold / P.base.wpToGold, got = (x.stock.vegetables! - v0) * goodValue('vegetables') + (x.stock.water! - w0) * goodValue('water');
-      expect(got).toBeCloseTo(wp, 1);
-      expect((x.stock.vegetables! - v0) * goodValue('vegetables')).toBeCloseTo(wp * 0.75, 1); // split by what was eaten, by value
-      expect((x.stock.wood! - wood0) * goodValue('wood')).toBeCloseTo(matGold / P.base.wpToGold, 1); // the tier-1 build material
-    } finally { qs.goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; }
+      const s = newGame({ seed: 25 });
+      s.quest.board = makeBoard(s);
+      const q = s.quest.board[0]!, p = q.pay!, m = s.roster.mercs[0]!;
+      expect(p.kind).toBe('materials');
+      expect(p.gold).toBe(questGold(q));
+      expect(Object.keys(p.materials)).toEqual(['wood']);
+      m.attrs.CHA = 150; // CHA 15 and Greedy: a factor above 1 on gold and materials alike
+      m.traits = m.traits.filter(t => t.kind !== 'personality' && t.kind !== 'mood').concat({ kind: 'personality', name: 'Greedy' });
+      const cha = goldMult([m]);
+      expect(cha).toBeGreaterThan(1);
+      const bank = (gold: number): { x: GameState; gold: number; stock: Record<string, number> } => {
+        const x = withRun(s, q, [m.id]);
+        x.quest.run!.banked = { gold, goods: {}, tickets: [] };
+        x.quest.run!.result = gold >= p.of ? 'win' : 'wipe';
+        const g0 = x.gold, st0 = { ...x.stock };
+        bankRun(x, []);
+        return { x, gold: x.gold - g0, stock: Object.fromEntries(Object.keys(x.stock).filter(g => (x.stock[g] ?? 0) !== (st0[g] ?? 0)).map(g => [g, (x.stock[g] ?? 0) - (st0[g] ?? 0)])) };
+      };
+      const r2 = (n: number): number => Math.round(n * 100) / 100;
+      const full = bank(p.of);
+      expect(full.gold).toBe(Math.round(p.gold * cha));
+      expect(full.x.quest.run!.paid).toBe(full.gold);
+      expect(full.x.quest.run!.payout).toEqual({ share: 1, cha, gold: full.gold, materials: { wood: r2(p.materials.wood! * cha) } });
+      expect(full.stock).toEqual({ wood: expect.closeTo(r2(p.materials.wood! * cha), 6) });
+      // a run that banked part of the gold on the line pays that share of the gold and materials
+      const fights = q.nodes.filter(n => n.kind === 'fight') as { gold: number }[], part = fights[0]!.gold, k = part / p.of;
+      const half = bank(part);
+      expect(half.x.quest.run!.payout!.share).toBeCloseTo(k, 9);
+      expect(half.gold).toBe(Math.round(p.gold * k * cha));
+      expect(half.stock.wood ?? 0).toBeCloseTo(r2(p.materials.wood! * k * cha), 6);
+      // the Reward screen (text UI) states the same reward
+      full.x.phase = 'reward'; full.x.screen = { name: 'reward' };
+      expect(renderScreen(full.x, [])).toContain(`paid ${rewardWords(full.x.quest.run!.payout!)}`);
+    } finally { P.quest.rewardKinds = { gold: 1, materials: 0 }; }
+  });
+
+  it('every card on the board lists its reward (gold, and a materials card its materials) in the text UI, its gold the card\'s', () => {
+    P.quest.rewardKinds = { ...RK };
+    try {
+      const s = newGame({ seed: 7 });
+      s.quest.board = makeBoard(s);
+      const text = renderScreen(s, choices(s));
+      for (const q of s.quest.board) {
+        expect(q.pay, q.id).toBeDefined();
+        expect(q.pay!.gold).toBe(questGold(q));
+        expect(Object.keys(q.pay!.materials).length > 0).toBe(q.pay!.kind === 'materials');
+        expect(text).toContain(`REWARD on a win: ${rewardWords(q.pay!)}`);
+      }
+    } finally { P.quest.rewardKinds = { gold: 1, materials: 0 }; }
   });
 });
 

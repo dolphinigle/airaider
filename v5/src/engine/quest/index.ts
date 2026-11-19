@@ -6,6 +6,7 @@
 // (board, run, market, the War Room's building card, selling on unknowns), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //   board.ts  the three quests, budget, drops, board quality and targeting
 //   run.ts    the run node by node, checks, injuries, banking
+//   pay.ts    a card's whole reward (its kind: all gold, or gold and build materials), set when the card is made
 
 import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
@@ -18,6 +19,7 @@ import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult } from './run';
+import { payOf, payText } from './pay';
 import { bark } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
@@ -25,6 +27,7 @@ import type { Quest, QuestEstimate } from '../types';
 export type { LockedPlace, SquadStep } from './board';
 export { easedNext, hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
+export { bankedPay, cardPay, fightsGold, payOf, payShare, payShort, payText, questTier, rewardKind, runGoods, scalePay, type PayPart } from './pay';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
@@ -110,7 +113,7 @@ export function questChoices(s: GameState): Choice[] {
     }
     if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
     q.board.forEach((x, i) => {
-      if (x.id !== plan.quest && goers(s).length >= x.size) out.push({ id: `q${i + 1}`, label: `Pick ${x.difficulty}: ${x.title} (Lv ${x.level}, squad ${x.size}, ${questGold(x)} gold)`, group: 'quest', cmd: { t: 'selectQuest', quest: x.id }, preview: { budget: x.budget, gold: questGold(x), nodes: x.nodes.length } });
+      if (x.id !== plan.quest && goers(s).length >= x.size) out.push({ id: `q${i + 1}`, label: `Pick ${x.difficulty}: ${x.title} (Lv ${x.level}, squad ${x.size}, reward ${payText(payOf(s, x))})`, group: 'quest', cmd: { t: 'selectQuest', quest: x.id }, preview: { budget: x.budget, gold: questGold(x), nodes: x.nodes.length } });
     });
     if (sel) {
       for (const m of goers(s)) {

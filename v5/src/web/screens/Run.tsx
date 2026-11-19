@@ -15,9 +15,9 @@
 // right, the loot counter and the rest-of-quest Ring; below it the party bar; the log sits in a Drawer.
 
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
-import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
+import type { FightHit, Foe, GameEvent, GameState, Merc, QuestPay, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, payShare, rarityColor, restClear, scalePay, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, goodIcon, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
 import { StarRow } from '../icons';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
@@ -165,12 +165,15 @@ const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run
  * D-1002: the rewards gained so far, big (top right of the stage): the gold banked counting up as each node banks it, then every drop
  * as it lands: goods with their amount, each Unknown with its star row, each consumable in its rarity colour (D-0996).
  */
-function Loot({ banked }: { banked: RunT['banked'] }) {
+function Loot({ banked, card }: { banked: RunT['banked']; card: QuestPay | null }) {
   const goods = Object.entries(banked.goods), items = banked.items ?? [];
+  // the card's reward banked so far (quest/pay.ts): its gold and build materials, before the squad's CHA
+  const got = card && card.of > 0 ? scalePay(card, payShare(card, banked.gold)) : { gold: banked.gold, materials: {} as Record<string, number> };
   return (
     <div className="r-loot" data-testid="run-loot" role="status" aria-label="Gained so far">
       <span className="r-lhead">Gained so far</span>
-      <span className="r-lgold" data-testid="run-loot-gold"><span className="r-ic" aria-hidden="true">🪙</span><CountUp n={banked.gold} /></span>
+      <span className="r-lgold" data-testid="run-loot-gold"><span className="r-ic" aria-hidden="true">🪙</span><CountUp n={got.gold} /></span>
+      {Object.entries(got.materials).map(([g, q]) => <span key={g} className="r-lp" data-testid="run-loot-pay" {...tip([`${Math.round(q * 10) / 10} ${g}`, 'of the reward: build materials'])}><span className="r-ic" aria-hidden="true">{goodIcon(g)}</span>{Math.round(q * 10) / 10}</span>)}
       {(goods.length > 0 || banked.tickets.length > 0 || items.length > 0) && <span className="r-ldrops">
         {goods.map(([g, q]) => <span key={g} className="r-ld" {...tip([g, `${q} units`])}><span className="r-ic" aria-hidden="true">{goodIcon(g)}</span>{q} {g}</span>)}
         {banked.tickets.map(t => <span key={t.id} className="r-ld" {...tip([`${t.kind} Unknown`, `${t.star}★`])}><span className="r-ic" aria-hidden="true">{KIND_ICON[t.kind] ?? '❔'}</span><StarRow n={t.star} size="xs" tip={false} /> {t.kind}</span>)}
@@ -750,7 +753,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
         )}
         <div className="banner">{speech ? '' : banner}</div>
         {paused && !result && <div className="r-paused" aria-live="polite">Paused</div>}
-        <div className="r-hud">{!ended && <Odds s={view} />}<Loot banked={loot} /></div>
+        <div className="r-hud">{!ended && <Odds s={view} />}<Loot banked={loot} card={run0?.quest.pay ?? null} /></div>
         {result && <ResultCard r={result} />}
       </div>
       <div className="r-party" data-testid="run-party">

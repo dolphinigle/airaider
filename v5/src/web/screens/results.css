@@ -232,3 +232,4 @@
 .sx-note { font: 600 var(--t-sm) var(--body); color: var(--muted); }
 .sx-note.warn { color: var(--warn); }
 @media (max-width: 640px) { .sx-row { grid-template-columns: 1fr; } }
+.rw-found { font: 600 var(--t-sm) var(--body); color: var(--muted); margin-left: var(--s2); }

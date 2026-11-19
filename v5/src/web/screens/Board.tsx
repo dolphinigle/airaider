@@ -9,7 +9,7 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
+  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, payOf, payShare, scalePay,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, packOf, rarityColor, type ItemOption,
 } from '../../engine/index';
@@ -18,7 +18,7 @@ import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
 import { Chip, NodeChip, Pips, Popover, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
-import { ModChips, Rest, TypeChips } from './parts';
+import { ModChips, PAY_GOODS_TIP, PayChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { useTrayDrag } from '../tray/drag';
 import './board.css';
@@ -70,7 +70,14 @@ function DropIcon({ d }: { d: Drop }) {
     ? <span className="qb-drop" {...tip([`${d.qty} ${d.good}`])}><span aria-hidden="true"><GoodIcon good={d.good} /></span><b>{d.qty}</b></span>
     : <span className="qb-drop t"><TicketChips t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} /></span>;
 }
-const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
+/** An amount of the card's gold on the line (a fight's, a check's gain or stake) as its share of the card's reward, in a tip line. */
+const partLine = (s: GameState, q: Quest, amount: number): string => {
+  const p = payOf(s, q), k = payShare(p, amount), x = scalePay(p, k);
+  return `${Math.round(k * 100)}% of the reward: 🪙 ${x.gold}${Object.entries(x.materials).map(([g, n]) => ` · ${goodIcon(g)} ${num(n)}`).join('')}`;
+};
+const outcome = (s: GameState, q: Quest, o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}${partLine(s, q, o.amount)}`);
+/** The reward's gold tip on the poster and the tab. */
+const payTip = (p: { kind: string; gold: number }): string[] => ['Reward on a win', `🪙 ${p.gold} gold, banked fight by fight`, p.kind === 'materials' ? `and the chips beside it: ${PAY_GOODS_TIP}` : 'all in gold', "the squad's CHA and traits scale it all"];
 
 /** The quest's path as round nodes: each fight ringed with its odds, each check with its goer's odds, 🎁 on a drop node. */
 function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
@@ -83,12 +90,12 @@ function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
         if (n.kind === 'fight') {
           const fe = est.fights[f++];
           const lines = [n.boss ? `☠ Boss fight: ${q.bossName}` : '⚔ Fight', `${n.foes} foes: ${q.foeNames.join(', ')}`,
-            fe && fe.sims?.of ? `win ${pct(fe.win)} with ${first(s, sq)}, from ${fe.sims.of} test fights` : null, `🪙 ${n.gold} when won`, drop];
+            fe && fe.sims?.of ? `win ${pct(fe.win)} with ${first(s, sq)}, from ${fe.sims.of} test fights` : null, `when won: ${partLine(s, q, n.gold)}`, drop];
           return <NodeChip key={i} size="sm" icon={n.boss ? '☠' : '⚔'} corner={n.drop ? '🎁' : undefined} pct={fe?.sims?.of ? fe.win * 100 : undefined} tip={lines} />;
         }
         const ck = checks[c++];
         const lines = [`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, ck?.unit ? `${ck.name} at ${ck.level}: ${pct(ck.chance)}` : 'nobody in the squad has it',
-          `pass: ${outcome(n.pass)}`, `fail: ${outcome(n.fail)}`, drop];
+          `pass: ${outcome(s, q, n.pass)}`, `fail: ${outcome(s, q, n.fail)}`, drop];
         const gate = ck?.failsQuest ? ['☠ a failed check ends the quest', ...lines] : lines;
         return <NodeChip key={i} size="sm" icon={<SkillIcon skill={n.skill} />} corner={n.drop ? '🎁' : undefined} mark={ck?.failsQuest ? '☠' : undefined} pct={ck ? ck.chance * 100 : undefined} tip={gate} />;
       })}
@@ -132,8 +139,8 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
     </span>
     <Path s={s} q={q} sq={sq} />
     <span className="qb-foot">
-      <span className="qb-gold" {...tip(['Gold', `🪙 ${questGold(q)} banked fight by fight`, 'the squad\'s CHA sets the final sum'])}><span aria-hidden="true">🪙</span>{num(questGold(q))}</span>
-      {drops.length > 0 && <span className="qb-drops">{drops.map((d, i) => <DropIcon key={i} d={d} />)}</span>}
+      <PayChips p={payOf(s, q)} goldTip={payTip(payOf(s, q))} />
+      {drops.length > 0 && <span className="qb-drops"><span className="qb-dropmark" {...tip(['Finds on the path', 'on top of the reward'])}>🎁</span>{drops.map((d, i) => <DropIcon key={i} d={d} />)}</span>}
       <span className="qb-risk">
         {est.hurt >= 0.05 && <Chip icon="🩹" tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
           tip={['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, `about ${num(est.downs)} a run`, sims]} />}
@@ -159,7 +166,9 @@ function QuestTab({ s, q, c, send }: { s: GameState; q: Quest; c?: Choice; send:
     <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} disabled={!c} onClick={() => c && send(c)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><Skulls d={q.difficulty} level={q.level} /></span>
       <span className="qb-qtitle">{q.title}</span>
-      <span className="qb-qgold"><span aria-hidden="true">🪙</span>{num(questGold(q))}{q.stands != null && <b className="qb-qstays">⏳ {weeksText(s, q)}</b>}</span>
+      <span className="qb-qgold" data-testid="tab-pay" {...tip(payTip(payOf(s, q)))}><span aria-hidden="true">🪙</span>{num(payOf(s, q).gold)}
+        {Object.entries(payOf(s, q).materials).map(([g, n]) => <i key={g} className="qb-qgood"><GoodIcon good={g} />{num(n)}</i>)}
+        {q.stands != null && <b className="qb-qstays">⏳ {weeksText(s, q)}</b>}</span>
       <Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null]} />
     </button>
   );
@@ -290,8 +299,10 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
       <span className="qb-sum">
         {est ? <Ring pct={est.win * 100} size="md" tip={[`Win ${pct(est.win)}`, est.fights.length ? `per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : null,
           est.hurt >= 0.05 ? `🩹 someone goes down in ${pct(est.hurt)} of runs` : null, est.dies >= 0.01 ? `☠ a merc dies in ${pct(est.dies)} of runs` : null, sims]} /> : null}
-        <span className="qb-dgold" data-testid="squad-gold" {...tip(['Gold', mult != null ? `🪙 ${questGold(q)} × ${mult.toFixed(2)} (the squad's CHA and traits)` : `🪙 ${questGold(q)} before the squad's CHA`])}>
-          <span aria-hidden="true">🪙</span>{num(pv?.gold ?? questGold(q))}</span>
+        {mult != null && <span data-testid="squad-cha"><Chip size="sm" icon="💖" text={`CHA × ${mult.toFixed(2)}`} tone={mult >= 1 ? 'ok' : 'bad'}
+          tip={["The squad's CHA and traits", `× ${mult.toFixed(2)} on the reward's gold and materials`]} /></span>}
+        <PayChips p={scalePay(payOf(s, q), mult ?? 1)} goldClass="qb-dgold" goldTestid="squad-gold"
+          goldTip={['Reward on a win', mult != null ? `🪙 ${payOf(s, q).gold} × ${mult.toFixed(2)} (the squad's CHA and traits)` : `🪙 ${payOf(s, q).gold} before the squad's CHA`, payOf(s, q).kind === 'materials' ? `the materials too: ${PAY_GOODS_TIP}` : 'all in gold']} />
         {(pv?.brink ?? []).map(n => <Chip key={n} size="sm" icon="☠" short tip={['The next injury kills', n]} />)}
         {(away?.needs ?? []).map(n => <Chip key={n.need} size="sm" icon={NEED_GLYPH[n.need] ?? '❗'} n="✖" short tip={[`${n.need} unserved`, n.text]} />)}
         {away?.prestige ? <Chip size="sm" icon="◆" n={`−${away.prestige}`} tone="prestige" short tip={['Prestige held next week', `−${away.prestige}: the squad leaves Prestige Jobs idle`]} /> : null}

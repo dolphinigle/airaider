@@ -65,7 +65,11 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); align-self: end; padding-top: var(--s2); border-top: 1px solid var(--hair); }
 .qb-gold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold); font-variant-numeric: tabular-nums; }
 .qb-gold span, .qb-dgold span, .qb-qgold span { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
-.qb-drops { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
+.qb-drops { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.qb-dropmark { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
+/* the reward: the gold big, then a materials card's build materials as small chips (quest/pay.ts) */
+.qb-pay { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); }
+.qb-qgood { display: inline-flex; align-items: center; gap: 1px; margin-left: var(--s1); font-style: normal; color: var(--ink); }
 .qb-drop { display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-xs) var(--mono); }
 .qb-drop > span:first-child { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
 .qb-risk { margin-left: auto; display: inline-flex; align-items: center; gap: var(--s2); }

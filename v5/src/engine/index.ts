@@ -65,6 +65,7 @@ export type { BoostView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
+export { bankedPay, payOf, payShare, payShort, payText, runGoods, scalePay, type PayPart } from './quest';
 export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, worldView, hardOpen, nightmareOpen, squad3Open, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, type ItemAnswers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
 export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesFor, rulesOf, traitWants, blessingsOf, fightInput, modChips, modStar, modText, modValue, starValue } from './fight';
 export type { FighterView, Matchup, ModChip } from './fight';

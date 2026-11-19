@@ -15,6 +15,7 @@ import { questStamp } from '../events/read';
 import { dropItem, itemGold } from '../inventory';
 import { checkChance } from './run';
 import { arsenalE } from './items';
+import { cardPay, fightsGold } from './pay';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'nightmare'];
 /** D-0804: the War Room's two board upgrades (data: docs/production-chains.html, the War Room's card). */
@@ -403,6 +404,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   for (const q of made) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
   const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
   for (const q of made) Object.assign(q, stamp);
+  for (const q of made) q.pay = cardPay(s, q); // the card's whole reward (its kind: all gold, or gold and build materials), fixed now
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
   return standing ? [...weekly, standing] : made;
 }
@@ -435,4 +437,6 @@ export const questValue = (q: Quest): number =>
   q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q) + itemIn(q);
 /** D-1057: the share of the budget a hard or nightmare win's consumable takes: its gold value, at most what the checks leave. */
 const itemIn = (q: Quest): number => (q.itemDrop ? Math.min(itemGold(q.itemDrop), Math.max(0, q.budget - checksNet(q))) : 0);
-export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens
+/** The card's gold for a full win, before the squad's CHA: its reward's gold part (quest/pay.ts; a materials card pays the rest in materials); a
+ *  card with no reward set reads its fights' gold × Favourable Omens (D-0406). */
+export const questGold = (q: Quest): number => q.pay?.gold ?? Math.round(fightsGold(q) * (q.goldMult ?? 1));

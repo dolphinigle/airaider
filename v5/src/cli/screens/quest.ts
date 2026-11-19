@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, payOf, payShare, payShort, payText, scalePay, type PayPart, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { metLines } from './roster';
 import { chipText } from './fight';
@@ -15,11 +15,16 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 /** D-1000: a mod's star as the text UI writes it: "★3 Rare" (the GUI colours the chip's stars by the same rarity, D-0996). */
 const starWord = (star: number): string => `★${star} ${starRarity(star)}`;
 
-function nodeText(n: QuestNode): string {
-  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : 'Fight'} (${n.foes} foes, ${n.gold}g)`;
-  const fail = n.fail.kind === 'fail' ? 'FAILS QUEST' : `−${n.fail.amount}g`;
-  return `${n.skill} check (pass +${n.pass.amount}g / fail ${fail})`;
+/** A node: a fight's share of the card's reward when won, a check's gain or stake as its share (quest/pay.ts). */
+function nodeText(s: GameState, q: Quest, n: QuestNode): string {
+  const share = (amount: number): string => `${Math.round(payShare(payOf(s, q), amount) * 100)}%`;
+  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : 'Fight'} (${n.foes} foes, ${share(n.gold)} of the reward)`;
+  const fail = n.fail.kind === 'fail' ? 'FAILS QUEST' : `−${share(n.fail.amount)}`;
+  return `${n.skill} check (pass +${share(n.pass.amount)} / fail ${fail} of the reward)`;
 }
+
+/** A reward in words with what its goods are for (the engine's payText). */
+export const rewardWords = (p: PayPart): string => payText(p);
 
 /** D-0804, D-0828: a standing nightmare's clock in words: the weeks it has left and what replaces it (one try). */
 export function standsText(s: GameState, q: Quest): string {
@@ -35,9 +40,10 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
     ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
     `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
-    `     mods: ${modChips(q).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''} (${c.text})`).join(' · ') || 'none'} · gold ${questGold(q)} · budget ${q.budget}`,
+    `     mods: ${modChips(q).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`,
+    `     REWARD on a win: ${rewardWords(payOf(s, q))}; each fight won banks its share; the squad's CHA scales it all`,
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
-    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
+    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(s, q, n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
     ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) softens it for the whole squad`] : []), // D-0982
     ...(q.itemDrop ? [`     on a win: a consumable, ${itemLabel(q.itemDrop)}`] : []), // D-0996
     `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}${q.difficulty === 'easy' ? '; easy: rarely worth it' : ''}` : 'none'}`, // D-0991, D-1001
@@ -70,9 +76,11 @@ function packView(s: GameState, q: Quest): string[] {
   return out;
 }
 
-/** D-1002: the run's rewards gained so far, one loud line (gold, goods, each Unknown with its star, each consumable with its rarity). */
-export function tallyLine(run: NonNullable<GameState['quest']['run']>): string {
-  const b = run.banked, parts = [`${b.gold} gold`, ...Object.entries(b.goods).map(([g, n]) => `${n} ${g}`), ...b.tickets.map(t => `Unknown ${ticketShown(t)}`), ...(b.items ?? []).map(x => `${itemLabel(x)} (${rarityWord(x)})`)];
+/** D-1002: the run's rewards gained so far, one loud line (the card's reward banked so far, before the squad's CHA: its gold and goods;
+ *  then the drops: goods, each Unknown with its star, each consumable with its rarity). */
+export function tallyLine(s: GameState, run: NonNullable<GameState['quest']['run']>): string {
+  const b = run.banked, card = payOf(s, run.quest), got = card.of > 0 ? scalePay(card, payShare(card, b.gold)) : { gold: b.gold, goods: {}, materials: {} };
+  const parts = [`${got.gold} gold`, ...payShort(got).split(', ').slice(1), ...Object.entries(b.goods).map(([g, n]) => `${n} ${g}`), ...b.tickets.map(t => `Unknown ${ticketShown(t)}`), ...(b.items ?? []).map(x => `${itemLabel(x)} (${rarityWord(x)})`)];
   return `== GAINED SO FAR: ${parts.join(' + ')} ==`;
 }
 
@@ -82,7 +90,7 @@ function nextCheck(s: GameState): string[] {
   if (!run || run.result || n?.kind !== 'check') return [];
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
   const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
-  return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)} ${nodeText(n).replace(/^.*\(/, '(')}`] : [];
+  return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)} ${nodeText(s, run.quest, n).replace(/^.*?\(/, '(')}`] : [];
 }
 
 /** The Reward screen's checks summary (the designer, NOW.md: "the reward for quest should have summary of failed/success checks too"). */
@@ -98,7 +106,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const out = [...(wv ? [`🛡 ${wv.line} (the land's threat grows with your Prestige; quests are set to it)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
     for (const l of lockedPlaces(s)) out.push(`  ${l.next ? 'NEXT WEEK' : 'LOCKED'} ${l.title}: ${l.line}`); // D-0804: the places the War Room's upgrades open
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
-    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
+    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · reward ×${goldMult(ms).toFixed(2)} (CHA, traits): ${rewardWords(scalePay(payOf(s, sel), goldMult(ms)))}` : 'Plan: none yet (pick a quest or skip)');
     if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // D-0940: squad 3 by the War Room's upgrade
@@ -111,7 +119,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (!run) return ['(no run)'];
     const line = run.quest.nodes.map((n, i) => `${i === run.at ? '▶' : i < run.at ? '✓' : ' '}${n.kind === 'fight' ? (n.boss ? 'BOSS' : 'F') : `C:${n.skill}`}${n.drop ? '*' : ''}`).join(' ');
     return [
-      tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
+      tallyLine(s, run), // D-1002: the rewards gained so far, first and loud, after every step
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
       `Mods: ${modChips(run.quest).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''}`).join(' · ') || 'none'}`,
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
@@ -123,9 +131,11 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   reward: s => {
     const run = s.quest.run;
     if (!run) return ['(no quest)'];
-    const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
+    const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', '), po = run.payout, card = payOf(s, run.quest);
+    const how = po ? ` (the card's reward, ${payText(card)}${Math.abs(po.share - 1) > 1e-6 ? `, × ${pct(po.share)} banked` : ''}, × ${po.cha.toFixed(2)} the squad's CHA and traits)` : '';
     return [
-      `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payParts ? `; ${run.payParts.pay} after CHA and traits${run.payParts.asGoods ? `, ${run.payParts.asGoods} as goods` : ''}${run.payParts.asMaterials ? `, ${run.payParts.asMaterials} as materials` : ''}` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
+      `${run.quest.title}: ${run.result?.toUpperCase()} · paid ${po ? rewardWords(po) : `${run.paid ?? run.banked.gold} gold`}${how}`,
+      `  found on the road: ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...checksLine(s),
       ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad.filter(id => !run.deaths.includes(id))) : []), // D-1020
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),

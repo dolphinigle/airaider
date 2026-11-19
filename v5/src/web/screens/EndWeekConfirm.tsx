@@ -50,7 +50,12 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
                 <span className={`ew-qwin${w.quest.win >= 0.75 ? ' up' : w.quest.win < 0.5 ? ' down' : ''}`} data-testid="ew-qwin">win <b>{pctOf(w.quest.win)}</b></span>
               </div>
               <div className="ew-qrow">
-                <span className="ew-key" {...tip(['Gold if won', 'banked fight by fight; the squad\'s CHA sets the final sum'])}><span aria-hidden="true">🪙</span> <b>+{num(w.quest.gold)}</b><span className="ew-qif">if won</span></span>
+                <span className="ew-key" {...tip(['Reward if won', 'banked fight by fight; the squad\'s CHA scales it all', w.quest.pay.materials && Object.keys(w.quest.pay.materials).length ? 'the chips beside it: build materials, part of the reward' : 'all in gold'])}><span aria-hidden="true">🪙</span> <b>+{num(w.quest.gold)}</b><span className="ew-qif">if won</span></span>
+                {Object.entries(w.quest.pay.materials).map(([g, n]) => [g, n, 'build materials'] as const).map(([g, n, what]) => (
+                  <span key={`pay${g}`} className="wp-goodrow" data-testid="ew-qpay" {...tip([`${num(n)} ${g}`, what, 'part of the reward'])}>
+                    <span className="wp-good" aria-hidden="true"><GoodIcon good={g} /></span><b className="wp-gnum">+{num(n)}</b>
+                  </span>
+                ))}
                 {w.quest.drops.map((d, i) => (
                   <span key={i} className="wp-goodrow" data-testid="ew-qdrop">
                     <span className="wp-good" aria-hidden="true">{d.kind === 'goods' ? <GoodIcon good={d.good} /> : '🎁'}</span>

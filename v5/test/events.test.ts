@@ -5,7 +5,7 @@ import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step } from '.
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
 import { EVENTS, EVENT_BY_ID, drawEvents, outputMult, pickEvent, startHpShare } from '../src/engine/events';
-import { bankRun, makeBoard, nextWeekQuest, questGold } from '../src/engine/quest';
+import { bankRun, fightsGold, makeBoard, nextWeekQuest, questGold } from '../src/engine/quest';
 import { restockMarket } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { clone } from '../src/engine/util';
@@ -13,9 +13,9 @@ import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
 // D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
 // whole pay in gold (quest.test's D-1049 test pins the split)
-const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) }, MS = [...P.quest.materialShare];
-beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; });
-afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; P.quest.materialShare = MS; });
+const RK = { ...P.quest.rewardKinds };
+beforeAll(() => { P.quest.rewardKinds = { gold: 1, materials: 0 }; }); // every card all gold: these tests pin the gold pay
+afterAll(() => { P.quest.rewardKinds = RK; });
 
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
@@ -384,15 +384,15 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
       expect(hp(hero.quest.board[i]!) / hp(q)).toBeCloseTo(0.85, 1);
     });
     expect(omens.quest.board[0]!.goldMult).toBeCloseTo(1.25);
-    // banked: a won run pays 1.25 × its gold (the squad's own factor on top)
+    // banked: a won run pays the card's gold, 1.25 × with the omens (the squad's own factor on top)
     const pay = (s: GameState): number => {
-      const g0 = s.gold;
-      s.quest.run = { quest: s.quest.board[0]!, squad: [], at: 0, hp: {}, banked: { gold: 100, goods: {}, tickets: [] }, fightsWon: 1, injuries: {}, deaths: [], skillUse: {}, log: [], result: 'win', paid: null };
+      const g0 = s.gold, q = s.quest.board[0]!;
+      s.quest.run = { quest: q, squad: [], at: 0, hp: {}, banked: { gold: fightsGold(q), goods: {}, tickets: [] }, fightsWon: 1, injuries: {}, deaths: [], skillUse: {}, log: [], result: 'win', paid: null };
       bankRun(s, []);
       return s.gold - g0;
     };
-    expect(pay(base)).toBe(100);
-    expect(pay(omens)).toBe(125);
+    expect(pay(base)).toBe(questGold(base.quest.board[0]!));
+    expect(pay(omens)).toBe(Math.round(questGold(base.quest.board[0]!) * 1.25));
   });
   it('the danger is stamped on the board only, so the next week\'s board is clean', () => {
     let s = force(newGame({ seed: 8 }), 'danger.moon');
