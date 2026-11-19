@@ -21,7 +21,7 @@ const ARSENAL_E = L => 1 + lerp(T.STEPS, L); // its tier steps, one a tier like 
 
 // the engine's quest rules the table models (D-1055; read from params.ts by derive(), absent: none): the card's level offset, the fights
 // (a loss keeps the gold banked so far), the drops and the goods drops' discount (D-0305: a quest pays more goods than their slice)
-let QP = null, UNK = null; // UNK: an Unknown's worth (star, level), from the previous pass (derive iterates: the worth is fitted to the prices)
+let QP = null, UNK = null, USH = null; // USH: the Unknown share of a drop slot by tier (D-1056), from the previous pass // UNK: an Unknown's worth (star, level), from the previous pass (derive iterates: the worth is fitted to the prices)
 const MED = 'medium';
 /**
  * A quest's budget and pay (D-1055): the card sits at the threat's level + the engine's levelOffset (quest.levelOffset), so its budget =
@@ -41,7 +41,8 @@ export function quest(d, L) {
   // surplus (gold and materials) is the expected pay less the 1x part, the goods slice and the Unknowns
   const dr = QP?.drops?.[d] ?? 0, slice = QP ? dr * QP.goodsDropShare * QP.goodsBudgetShare * medB * payF : 0, dropGoods = QP ? slice / QP.goodsDiscount : 0;
   const hs = QP?.dropHalfStar, uStar = hs ? [[1, 1 - hs.base], [1.5, hs.base * (1 - hs.second)], [2, hs.base * hs.second]] : [];
-  const unknowns = QP && UNK ? dr * (1 - QP.goodsDropShare - QP.goldDropShare) * sum(uStar.map(([st, w]) => w * UNK(st, Lc))) / T.WP_TO_GOLD * payF : 0;
+  const uShare = USH ? USH[tierOf(Lc) - 1] : QP ? 1 - QP.goodsDropShare - (Array.isArray(QP.goldDropShare) ? QP.goldDropShare[tierOf(Lc) - 1] : QP.goldDropShare) : 0;
+  const unknowns = QP && UNK ? dr * uShare * sum(uStar.map(([st, w]) => w * UNK(st, Lc))) / T.WP_TO_GOLD * payF : 0;
   return { d, p, pc, Lc, n, mult: q.mult, it, spent, oneX, budget, odds: q.odds, payF, lossKeep, dropBonus: dropGoods, unknowns, qGoods: n * pc + dropGoods,
     win: budget - oneX, expected: payF * budget - oneX - slice - unknowns };
 }
@@ -73,11 +74,11 @@ function keyRow(L) {
 /** The derivation, iterated (D-1055): an Unknown's worth is fitted to the prices, and the prices pay from the spendable surplus, which
  *  leaves the Unknown drops out: a few passes reach the fixed point. */
 export function derive(C) {
-  UNK = null;
+  UNK = null; USH = null;
   let D = deriveOnce(C), last = -1, b = D.unknown.base0 / 2, st = D.unknown.step0;
   // damped (half a step each pass), so a pass never prices the Unknowns over the surplus they come from
   for (let i = 0; i < 30 && Math.abs(D.priceWp[0] - last) > 2e-3 * D.priceWp[0]; i++) {
-    last = D.priceWp[0]; const bb = b, ss = st; UNK = (s0, L) => bb * ss ** (2 * (s0 - 1)) * (1 + T.UNKNOWN_PER_LEVEL * (L - 1)); D = deriveOnce(C);
+    last = D.priceWp[0]; const bb = b, ss = st; UNK = (s0, L) => bb * ss ** (2 * (s0 - 1)) * (1 + T.UNKNOWN_PER_LEVEL * (L - 1)); USH = D.unknownShare; D = deriveOnce(C);
     if (process.env.BAL_DEBUG) console.error(i, D.priceWp.map(x => x.toFixed(3)).join(' '), D.unknown.base0);
     b = (b + D.unknown.base0) / 2; st = (st + D.unknown.step0) / 2;
   }
@@ -277,6 +278,20 @@ function deriveOnce(C) {
   D.weeks = D.pace.map((w, i) => (i + 1 === T.SOFT_CAP ? w * T.GRIND : w));
   D.reach = LEVELS.map((L, i) => sum(D.weeks.slice(0, i))); // the week a level is reached
   D.length = sum(D.weeks);
+  // D-1056 (D-0426 item 4, the designer: "RELICS and MATERIALS should be RARE drops and hence exciting", "HIGH STAR TICKETS are rare and
+  // exciting", quest drops "mostly gold and goods"): the Unknowns a week are what the rows need, one quest a week. Recruits = the manpower
+  // the tier adds over its weeks, less the ladder's recruit prizes (T1; the walkthrough staffs no Inn Recruiter); from T2, once the Forge
+  // and the relic slots stand, the designer's D-0808 Materials, one every MATERIAL_WEEKS (Claude's midpoint of "one every 2-4 weeks"); no
+  // captives (the thrall company is optional, its pens add the captive kind). The Unknown kinds come at the engine's weights, so the
+  // Unknowns a week = the larger of recruits / the recruit weight's share and Materials / the material weight's share. A drop slot is an
+  // Unknown that often over the weekly quest's slots (won or banked: payF); the goods slots as the design has them; the rest gold.
+  { const tierWeeks = t => sum(LEVELS.filter(L => tierOf(L) === t).map(L => D.weeks[L - 1])), w = C.P.quest.unknownKinds, pr = w.recruit / (w.recruit + w.material), pm = 1 - pr;
+    const recruits = t => Math.max(0, (row(T.TIER_PEAK[t - 1]).m - (t === 1 ? row(1).m : row(T.TIER_PEAK[t - 2]).m) - (t === 1 ? C.P.prestige.ladder.recruitTickets : 0)) / Math.max(1e-9, tierWeeks(t)));
+    D.unknownNeed = [1, 2, 3, 4].map(t => (t === 1 ? recruits(1) : Math.max(recruits(t) / pr, 1 / T.MATERIAL_WEEKS / pm)));
+    const wkD = t => Object.keys(T.QUEST).filter(d => T.QUEST[d].from <= t).at(-1);
+    D.unknownShare = [1, 2, 3, 4].map(t => { const q = quest(wkD(t), T.TIER_MID[t - 1]); return r3(Math.min(1 - C.P.quest.goodsDropShare, D.unknownNeed[t - 1] / Math.max(1e-9, (C.P.quest.drops[wkD(t)] ?? 1) * q.payF))); });
+    D.unknownShare.forEach((x, i) => { if (x >= 1 - C.P.quest.goodsDropShare - 1e-9) bad('drops', `T${i + 1}: the Unknowns a week the rows need fill every non-goods drop slot`, 'MATERIAL_WEEKS'); });
+    D.goldDropShare = D.unknownShare.map(x => r3(1 - C.P.quest.goodsDropShare - x)); }
   const onTime = (f, t) => { // a row's column read at a week: linear between the weeks the levels are reached
     const pts = LEVELS.map(L => [D.reach[L - 1], f(row(L))]);
     for (let i = 0; i < pts.length - 1; i++) if (t <= pts[i + 1][0]) return pts[i][1] + ((pts[i + 1][1] - pts[i][1]) * Math.max(0, t - pts[i][0])) / (pts[i + 1][0] - pts[i][0]);

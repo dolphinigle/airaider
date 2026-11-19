@@ -110,6 +110,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // 45%"), their 5★ is Claude's reading
   RELIC_ANCHORS: { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } },
   // UNKNOWN_STAR ([1, 3, 4, 5]) deleted (D-1055): the star expected at each tier is derived from RELIC_ANCHORS
+  // the designer (D-0808): "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."
+  MATERIAL_WEEKS: 3,                                         // Claude's midpoint of the designer's 2-4 weeks: a Material drop every 3 weeks from T2 (D-1056)
   UNKNOWN_PER_LEVEL: 0.25, // moved, D-1055: 0.15 -> 0.25: with the Unknown drops out of the spendable surplus a 1★ Unknown at Lv 3 was worth 2.2 T1 purchases (the fit's indicator); an Unknown's worth rises 25% a level; its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)

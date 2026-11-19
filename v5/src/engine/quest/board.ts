@@ -248,10 +248,12 @@ function wantedGoods(good: string, q: Quest): Drop {
  * (D-0426 item 4: drops are mostly gold and goods, a Material rare), tilted by the War Room's ticked kinds (D-0305: kind only, never
  * the item; ticked gold adds targetGoldWeight).
  */
-function dropKind(s: GameState, tilt: readonly string[]): DropKind {
-  const q = P.quest, unknown = 1 - q.goodsDropShare - q.goldDropShare, kinds = ticketKinds(s), total = kinds.reduce((a, k) => a + kindWeight(s, k), 0);
+function dropKind(s: GameState, tilt: readonly string[], level: number): DropKind {
+  // D-1056: the gold share by the tier of the quest's level (balance-numbers.md "quests": the Unknowns a week the rows need, the rest gold)
+  const q = P.quest, tier = q.tierStart.filter(l => level >= l).length || 1, goldShare = q.goldDropShare[tier - 1] ?? 0;
+  const unknown = Math.max(0, 1 - q.goodsDropShare - goldShare), kinds = ticketKinds(s), total = kinds.reduce((a, k) => a + kindWeight(s, k), 0);
   const base = (k: DropKind): number =>
-    k === 'gold' ? q.goldDropShare + (tilt.includes('gold') ? q.targetGoldWeight : 0) : k === 'goods' ? q.goodsDropShare : (unknown * kindWeight(s, k)) / total;
+    k === 'gold' ? goldShare + (tilt.includes('gold') ? q.targetGoldWeight : 0) : k === 'goods' ? q.goodsDropShare : (unknown * kindWeight(s, k)) / total;
   return weighted(s.rng, ['gold', ...kinds, 'goods'] as DropKind[], k => base(k) * (k !== 'gold' && tilt.includes(k) ? q.targetTilt : 1));
 }
 
@@ -330,7 +332,7 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: readonly
   if (wanted) { drops.push(wanted); left -= wanted.value; q.targeted = true; }
   const goods = dropGoods(s);
   for (let i = drops.length; i < (P.quest.drops[q.difficulty] ?? 1); i++) {
-    const kind = dropKind(s, tilt);
+    const kind = dropKind(s, tilt, q.level);
     if (kind === 'gold') continue;
     let d = kind === 'goods' ? goodsDrop(s, q, left, goods) : ticketDrop(s, kind, q, left);
     if (!d && kind === 'goods') d = ticketDrop(s, drawKind(s), q, left); // no good fits: an Unknown instead, by the kinds' weights (a Material stays rare)

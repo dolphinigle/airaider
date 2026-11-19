@@ -236,7 +236,8 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   const dropValue = Object.entries(run.banked.goods).reduce((a, [g, n]) => a + n * goodValue(g) * P.base.wpToGold * P.quest.goodsDiscount, 0) + run.banked.tickets.reduce((a, t) => a + ticketValue(t), 0);
   const total = pay + dropValue, tier = P.quest.tierStart.filter(l => run.quest.level >= l).length || 1;
   const goodsGold = Math.min(pay, Math.round(total * (P.quest.goodsShare?.[run.quest.difficulty] ?? 0)));
-  const matGold = Math.min(pay - goodsGold, Math.round((total - goodsGold) * (P.quest.materialShare[tier - 1] ?? 0))), paid = pay - goodsGold - matGold;
+  // D-1056: the materials are a share of the gold left after the 1x part (the spendable surplus), never the rest of the pay
+  const matGold = Math.min(pay - goodsGold, Math.round((pay - goodsGold) * (P.quest.materialShare[tier - 1] ?? 0))), paid = pay - goodsGold - matGold;
   if (matGold > 0) { const ms = P.base.costMaterials[tier - 1] ?? []; for (const g of ms) { const n = Math.round((matGold / P.base.wpToGold / ms.length / goodValue(g)) * 100) / 100; if (n > 0) run.banked.goods[g] = (run.banked.goods[g] ?? 0) + n; } }
   run.paid = paid;
   s.gold += paid;

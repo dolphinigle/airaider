@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056]
 commit:
 ---
 
@@ -306,6 +306,36 @@ The biggest change is the quest's pay. It is now modeled as the engine pays it:
 This is a design question, not a number: fewer or cheaper T1 drops, Unknowns counted as purchases, or the goods part not paid by the quest at T1. No further run.
 
 **Checks:** typecheck clean; suite 952 passed, 71 skipped (fixtures: quest's split and budget sum, policy-winter's gold from the table); golden regenerated once.
+
+### Round 5, the drops derived (Opus, 2026-11-19): D-1056, then the one confirming run
+
+The Unknown drops are derived from what the rows need (D-1056, quoting D-0426 item 4 and D-0808):
+- **Unknowns a week:** T1 0.10 (recruits); from T2 0.83 (D-0808's Materials, one every 3 weeks).
+- **Gold share a slot:** 0.69 / 0.26 / 0.40 / 0.37.
+- **Materials:** a share of the spendable gold, 0.54 / 0.88 / 0.59 / 0.53.
+- **Prices:** T1 0.6 wood + 13 gold; T2 1.9 + 38; T3 23.2 + 463; T4 182.5 + 3,649.
+- **The opening:** 85 gold, 11.2 vegetables, 8.3 water, 8.1 wood.
+- **The T1 walkthrough:**
+  - gold 85 → 37 → 3 → 7 → 52 → 140;
+  - Prestige held / in use 15/3, 21/12, 26/22, 32/31, 77/40, 98/49;
+  - Morale gets / needs 2.5/2, 7.4/7, 12.3/12, 17.2/17, 24.5/24, 29.5/29.
+
+`--check` clean. Suite 952 passed, 71 skipped (fixture: finds' T1 ticket count). Golden regenerated once.
+
+**The confirming run** (seed 3, 15 weeks):
+
+| Week | Paper | Run |
+|---|---|---|
+| 5 | Lv 2 ×4 (sum 8), held 15 / ~11 | 4 mercs, sum 7, held 17 / 7, gold 18 |
+| 10 | Lv 3 ×5 (sum 15), held 20.5 / ~22 | 4 mercs, sum 9, held 13 / 12, gold 33 |
+| 15 | Lv 4 ×6 (sum 24), held 26 / ~31, Morale 17.2 a merc | 6 mercs (Lv 3/3/3/3/2/1, sum 15), held 24 / 14, gold 25, Morale 13.5 |
+
+No collapse: the manpower matches the paper at week 15, Morale holds, and gold flows (8-33).
+
+**Still about a level behind, reproduced on paper:**
+- The run never built the Contracts Office. It researched it in week 2, but its build lost to the Morale and winter buys.
+- The walkthrough counts the office's side incomes from Lv 2: about 40% of T1's progress (Lv 3: side 1.7 of 4.0 WP). Without them the run bought about 1 purchase a week against 2.
+- Next, not done (the one run is spent): the auto-player's office build, as the walkthrough buys it.
 
 ## Verdict
 

@@ -87,6 +87,7 @@ export function writes(D, C) {
     { path: 'contracts.byTier', value: P0.contracts.byTier.map((r, i) => ({ ...r, offers: T.OFFERS[i] })), cite: `${doc('office')}: offers a week by tier (OFFERS); the kinds and goods tiers are the design's (D-0644, D-1055)` },
     { path: 'items.tierStep', value: T.STEPS[6], cite: `${doc('effectiveness')}: the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)` },
     { path: 'captives.thrallsPerMaster', value: T.THRALLS_PER_MASTER, cite: `${doc('morale')}: THRALLS_PER_MASTER, the dread sizes' master share (D-1055)` },
+    { path: 'quest.goldDropShare', value: D.goldDropShare, cite: `${doc('quests')}: a drop slot's gold share by tier: 1 - the goods share - the Unknown share (the Unknowns a week the rows need: recruits, from T2 D-0808's Materials, over the weekly quest's slots; D-1056)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `${doc('misc')}: OLD_INN_ROW (D-0300's one row a point of output) x INCREMENT / OLD_WP_PER_LEVEL: the Inn's row keeps its pace by level (D-1055)` },
     { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level = 1 + worldPerRung x rungs, never under the squad's level` },
     { path: 'quest.worldPerRung', value: D.misc.worldPerRung, cite: `${doc('misc')}: the game's rungs spread over its levels` },
