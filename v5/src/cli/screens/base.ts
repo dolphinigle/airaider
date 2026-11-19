@@ -18,7 +18,7 @@ import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
-import { inventoryLine, arsenalE, unlockedItems } from '../../engine/index';
+import { inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
@@ -202,9 +202,15 @@ const BUILDING: Render = s => {
     if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
   } // a closed slot prints nothing (ui-language.md section 4: no empty rows); Research lists the slot's node
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
-  if (b.name === 'Inn') { // D-0669, D-0690, D-0939: the bought notices (what each looks for is in the work lines above)
-    const hint = [['innSeek', 'sk<n> names a skill, skx stops'], ['innRace', 'rc<n> names a race, rcx stops'], ['innGender', 'gd<n> names a gender, gdx stops']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
+  if (b.name === 'Inn' || b.name === CAPTIVE_MARKET) { // D-0669, D-0690, D-0939, D-1068: the bought notices (what each looks for is in the work lines above)
+    const hint = [['innSeek', 'sk<n> names a skill, skx stops'], ['kinTick', 'rc<n> ticks or unticks a race, gd<n> a gender'], ['kinScope', 'ksa / kso: every Unknown of its kind or its own'], ['kinStrength', 'kst<n> picks the strength']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
     if (hint.length) out.push(`  Notices: ${hint.join(' · ')}`);
+    const k = kinOf(s, b.name);
+    if (kinOpen(s, b.name)) out.push(`  Kin ticks: races ${k.races.map(r => raceLabel(r)).join(', ') || 'none'} · genders ${k.genders.map(gendersWord).join(', ') || 'none'} · on ${k.all ? 'every Unknown of its kind' : 'its own only'} · ${Math.round(P.tickets.strength[kinStrength(s, b.name)] * 100)}%`);
+  }
+  if (b.name === CAPTIVE_MARKET) { // D-1068: the week's candidate, no markup
+    const w = s.quest.captiveSale;
+    out.push(w && !w.sold && w.ticket ? `  For sale this week: ${ticketShown(w.ticket)} · Lv ${w.ticket.level} · ${w.price} gold, what it sells for (cmb buys, cmp lets it go)` : w?.sold ? '  For sale this week: bought (it waits in Unknowns)' : '  For sale this week: nobody (a Slaver at work brings one captive a week, once the pens stand)');
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428, D-1063: the pens are the Prison's

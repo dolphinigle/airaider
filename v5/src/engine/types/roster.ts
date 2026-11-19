@@ -112,9 +112,9 @@ export type TicketKind = 'recruit' | 'captive' | 'material';
 export type FindKind = TicketKind | 'relic';
 export type FindAt = 'drop' | 'reveal' | 'prize';
 
-/** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Likely 85%, Probably 75%, Maybe 40%). D-0946: Likely is
- *  given only (the Inn's Race and Gender notices), never dealt. */
-export type Strength = 'guaranteed' | 'likely' | 'probably' | 'maybe';
+/** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Near sure 99%, Very likely 95%, Likely 80%, Probably 75%,
+ *  Maybe 40%). D-0946, D-1068: Likely, Very likely and Near sure are given only (the Kin notices' 80 / 95 / 99%), never dealt. */
+export type Strength = 'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe';
 /** D-0466 item 1: a lean's group: Skill (a unit's with a star; a Material's without), Trait (any non-skill: race, gender, body, a Material's Type), and a Material's found qualities (starred). */
 export type LeanGroup = 'Skill' | 'Trait' | 'Element' | 'Style' | 'Attribute';
 /** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
@@ -134,7 +134,7 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'forge'; // forge: D-0797's Material, with the Forge's build (D-0802)
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'forge' | 'captiveMarket'; // captiveMarket: D-1068's candidate // forge: D-0797's Material, with the Forge's build (D-0802)
   week: number;
 }
 

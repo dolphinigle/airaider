@@ -205,7 +205,7 @@ export function pensLines(s: GameState): string[] {
   if (!pensOpen(s)) return [`No pens: build the ${PENS} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
   const pit = s.base.buildings[PIT];
   const out = [
-    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell, fill a Captive buyer (Contracts Office), or break into a thrall or win over into a merc at the ${YARD}'s Warden.`,
+    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell (once the Captive Market stands), fill a Captive buyer (Contracts Office, also once it stands), or break into a thrall or win over into a merc at the ${YARD}'s Warden.`,
     pit ? `${PIT}: ${pitStudents(s).length}/${P.captives.pitSeats} lesson seats, Trainer output about ${pitOutput(s)} WP = ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} XP a WP)` : `No ${PIT}: build it to train captives' skills.`,
     ...wardLines(s),
   ];

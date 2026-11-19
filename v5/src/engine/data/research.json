@@ -112,6 +112,14 @@
      ],
      "subtitle": "Thrall XP",
      "start": false
+    },
+    {
+     "id": "Captive Market",
+     "parents": [
+      "Prison"
+     ],
+     "subtitle": "Captives for sale · sell captives",
+     "start": false
     }
    ]
   },

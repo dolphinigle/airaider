@@ -5733,6 +5733,71 @@
    "note": ""
   },
   {
+   "category": "Captives",
+   "name": "Captive Market",
+   "status": "draft",
+   "jobs": [
+    {
+     "name": "Slaver",
+     "skill": "Negotiation; mercs only",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "The Inn for captives: built, it opens selling captives and the Contracts Office's Captive buyers. A Slaver at work puts one captive Stranger up for sale each week, its quality from the Slaver's output as the Inn's recruits; it costs what it would sell for (no markup). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%)."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Wanted notice",
+     "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Kin notice",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Sharp notice",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Exact notice",
+     "tier": 4
+    },
+    {
+     "kind": "toggle",
+     "name": "Rope Lines",
+     "tier": 2,
+     "consumes": [
+      "rope"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cage Wagons",
+     "tier": 3,
+     "consumes": [
+      "cages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Buyers' Feast",
+     "tier": 4,
+     "consumes": [
+      "feast"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Its research sits under the Prison."
+  },
+  {
    "category": "Quest and other",
    "name": "War Room",
    "status": "settled",
@@ -5893,7 +5958,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Recruits each week. Output raises their quality, not their number."
+    "text": "Recruits each week. Output raises their quality, not their number.: the Kin notice (T2, no Prestige) ticks races and genders, a lean on the Inn's recruits or on every recruit Unknown, 80%; the Sharp notice (T3) adds 95%, the Exact notice (T4) 99%."
    },
    "upgrades": [
     {
@@ -5903,13 +5968,18 @@
     },
     {
      "kind": "special",
-     "name": "Race notice",
+     "name": "Kin notice",
      "tier": 2
     },
     {
      "kind": "special",
-     "name": "Gender notice",
-     "tier": 2
+     "name": "Sharp notice",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Exact notice",
+     "tier": 4
     },
     {
      "kind": "toggle",

@@ -46,8 +46,8 @@ export interface JobDef { name: string; skill: SkillName | null; max: number | n
  *  Colosseum's Gladiator, the first Job on a battle skill (Melee), which every thrall may work. */
 const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
- *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers. */
-const MERC_ONLY_JOBS = new Set(['Captive Yard/Warden', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
+ *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers; D-1068: the Captive Market's Slaver. */
+const MERC_ONLY_JOBS = new Set(['Captive Market/Slaver', 'Captive Yard/Warden', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();

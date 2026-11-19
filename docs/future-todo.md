@@ -181,6 +181,12 @@ The designer, verbatim: "IDEA (dont implement yet): some event should involve ce
 - The Pasture's feed pictures (D-0904), the designer, verbatim: "in the image generation they just get different image depending on what they eat for flavor image, but later."
 - Claude's idea: the Forge spends an essence to set a relic's Element.
 
+## FT-020 — The Contracts Office's leans
+
+**Status:** designer idea, later · **Reported:** 2026-11-19 (D-1066 point 4, D-1068)
+
+The designer, verbatim: "eventually we also want to add leans to contract offices." Leans like the War Room's targeting and the Inn's and the Captive Market's notices (D-1068), on the Contracts Office's board (which offers it deals). Not designed.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

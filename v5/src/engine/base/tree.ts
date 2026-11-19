@@ -252,7 +252,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       // E-0368 (D-0929, D-0931): the servings nodes cost goods and gold, no Prestige (their price is the balancer's): held Prestige on 24 such
       // nodes dimmed a seed's other upgrades into a Prestige stall (the confirm's seed 1: 21 rungs at week 120, Prestige the wall 71% of weeks)
       // D-0978: the Arsenal's item unlocks cost gold and goods only, never Prestige ("no prestige cost, just gold and goods")
-      const cost = priced(c.other![nt - 1]!, nt, 1, /^special:portions\d$/.test(n.id) || building === P.items.building ? 0 : held(nt));
+      // D-1068: the Kin notices are cosmetic: no Prestige
+      const cost = priced(c.other![nt - 1]!, nt, 1, /^special:portions\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
       // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
@@ -320,6 +321,12 @@ export const placeShut = (b: { name: string; tier: number; nodes: Record<string,
   hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);
 /** D-0857, D-1063: the Captive Yard (Wellbeing, and the Warden's pair once the Interrogation Room is bought; its pens moved to the Prison). */
 export const YARD_NAME = 'Captive Yard';
+/** D-1068: the Captive Market, the Inn for captives (a Slaver deals one captive for sale a week; it opens selling captives and the Captive buyers). */
+export const CAPTIVE_MARKET = 'Captive Market';
+/** D-1068 (the designer: "unlockable at T2 for ZERO prestige (its cosmetics)"): the Inn's and the Captive Market's Kin notices: race and
+ *  gender leans (T2), then the 95% (T3) and 99% (T4) strengths. No Prestige; goods and gold at their tier's price. */
+export const KIN_NODE = 'special:Kin notice', SHARP_NODE = 'special:Sharp notice', EXACT_NODE = 'special:Exact notice';
+export const KIN_NODES: readonly string[] = [KIN_NODE, SHARP_NODE, EXACT_NODE];
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });

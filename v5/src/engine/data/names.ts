@@ -98,6 +98,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Lockup', 'A row of cells and a jailer.'), s('Cell Block', 'Iron doors and a watch room.'), s('Stockade', 'Walls nobody climbs.')],
     card: 'Cells for thralls, pens for captives', items: { 'Cell relics (each cell gets a relic slot)': 'Cell Charms' },
   },
+  // D-1068: the Inn for captives (Claude's words, for the designer to review in play)
+  'Captive Market': {
+    icon: '🏷️', gold: 'Louder Criers', role: 'A Slaver puts one captive up for sale each week. Built, captives can be sold.', build: 'A block, a bell and a ledger.',
+    steps: [s('Slave Block', 'Buyers on one side, ropes on the other.'), s('Auction Yard', 'A crier, a gallery, a cage for the lots.'), s('Flesh Exchange', 'Caravans of the bound come from three borders.')],
+    card: 'Captives for sale', items: { 'Wanted notice': 'Order Book', 'Kin notice': 'Catch List', 'Sharp notice': 'Keen Spotters', 'Exact notice': 'Master Hunters', 'Rope Lines': 'Rope Lines', 'Cage Wagons': 'Cage Wagons', "Buyers' Feast": "Buyers' Feast" },
+  },
   'Torture Chamber': {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
@@ -253,7 +259,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Inn: {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
     steps: [s('Roadside Inn', 'A sign, a stable, a warm meal.'), s('Coaching Inn', 'Coaches stop here every day.'), s('Grand Hostel', 'Every sword for hire passes through.')],
-    card: 'Finds recruits', items: { 'Wanted notice': 'Wanted Notice', 'Race notice': 'Race Notice', 'Gender notice': 'Gender Notice', Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
+    card: 'Finds recruits', items: { 'Wanted notice': 'Wanted Notice', 'Kin notice': 'Kin Notice', 'Sharp notice': 'Sharp-Eyed Notice', 'Exact notice': 'Exact Description', Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
   },
   'Training Ground': {
     icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',

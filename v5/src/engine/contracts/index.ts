@@ -21,7 +21,7 @@ import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, buildingEff, buildingOutput, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
 import { squadSize, worldLevel } from '../quest/board';
-import { unitStar, isLocked, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitOutput, unknownValue } from '../roster';
+import { unitStar, isLocked, baseLevel, captiveFloorAt, captiveMatches, captivePrice, captiveMarketOpen, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -211,7 +211,7 @@ function dealCaptive(s: GameState, pay: OfficePay): CaptiveOffer {
 
 /** D-0435: the open Captive buyers that stand into week `week` (dealt within P.contracts.captiveWeeks, the pens and the office still standing). */
 export const standingBuyers = (s: GameState, week: number): CaptiveOffer[] =>
-  s.base.buildings[OFFICE] && pensOpen(s) ? (s.contracts?.offers ?? []).filter((o): o is CaptiveOffer => o.kind === 'captive' && o.status === 'open' && o.until >= week) : [];
+  s.base.buildings[OFFICE] && pensOpen(s) && captiveMarketOpen(s) ? (s.contracts?.offers ?? []).filter((o): o is CaptiveOffer => o.kind === 'captive' && o.status === 'open' && o.until >= week) : [];
 
 /**
  * D-0436: a kind's draw weight for a free place. kindWeights are each kind's share of the board's places week by week (D-0405,
@@ -230,7 +230,7 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   if (closed || !s.base.buildings[OFFICE]) return;
   // D-0428: a Captive buyer only once the pens stand (before, the kinds and the draw are as they were)
   // D-0644: the kinds the office's tier deals (P.contracts.byTier)
-  const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k) && (k !== 'captive' || pensOpen(s)));
+  const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k) && (k !== 'captive' || (pensOpen(s) && captiveMarketOpen(s)))); // D-1068: Captive buyers once the Captive Market stands
   for (let i = kept.length, n = boardSize(s); i < n; i++) {
     const kind = weighted(s.rng, kinds, placeWeight);
     s.contracts.offers.push(kind === 'supply' ? dealSupply(s, pay) : kind === 'loan' ? dealLoan(s, pay) : kind === 'captive' ? dealCaptive(s, pay) : dealRelic(s, pay));

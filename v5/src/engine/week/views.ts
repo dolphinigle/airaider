@@ -6,10 +6,10 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { CAPTIVE_MARKET, NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, overLost, innLookFor, innLooks, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { brokerGold, payRule } from '../contracts';
@@ -625,19 +625,20 @@ export function workDoes(s: GameState, name: string): string[] | null {
       `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
     ];
   }
-  if (name !== 'Inn' && name !== 'Market') return null;
+  if (name !== 'Inn' && name !== 'Market' && name !== CAPTIVE_MARKET) return null; // D-1068: the Captive Market reads the Inn's table as the Inn
   // D-0770: the Market reads the Inn's table at the Trader's work; with no Trader (work 0) its old no-Trader row
-  const wp = buildingKey(s, name).wp, grows = name === 'Inn', idle = !grows && wp <= 0;
+  const wp = buildingKey(s, name).wp, grows = name === 'Inn' || name === CAPTIVE_MARKET, idle = !grows && wp <= 0;
   const rows = idle ? [P.quest.marketNoTrader] : P.quest.innRows, steps = Math.max(0, wp - 1);
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
   const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
   const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   const what = name === 'Inn'
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
+    : name === CAPTIVE_MARKET ? `One captive Stranger is put up for sale each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), at what it would sell for: no markup. More work brings better captives, never more of them. Built, it opens selling captives and the Contracts Office's Captive buyers.`
     : `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText(s)}`; // D-0795
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
   // D-0939: what the notices look for, each a free lean on every recruit (the odds above stand)
-  const looks = grows ? innLooks(s) : [];
+  const looks = grows ? looksLines(s, name) : []; // D-1068: the Captive Market's notices too
   return [
     what,
     `This week's work ${figText(wp)}: ${odds(steps)}.`,

@@ -1,4 +1,5 @@
 import type { RelicType } from '../data/content';
+import type { Strength } from './roster';
 
 // The base's state: buildings (tier, upgrade-tree nodes bought, Jobs and workers, toggles, production checklist, relic slot,
 // rooms/cells), research, Prestige entries, access, and last week's goods flows. Rules: docs/design/base.md, prestige.md.
@@ -30,6 +31,10 @@ export interface BuildingTheme {
 /** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
 export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want
 
+/** D-1068: a Kin notice's ticks: the races and genders its leans name (several: each equally likely), its scope (`all`: every recruit
+ *  Unknown for the Inn, every captive Unknown for the Captive Market; else its own) and its strength (absent: Likely, 80%). */
+export interface KinNotice { races: string[]; genders: string[]; all?: boolean; strength?: Strength }
+
 export interface BuildingState {
   name: string;            // the ledger name, also its id
   tier: 1 | 2 | 3 | 4;     // the effectiveness tier (D-0303); Build is tier 1
@@ -41,9 +46,8 @@ export interface BuildingState {
   auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   boosts?: Record<string, number>;  // D-0453, D-0549, D-1018: production gold levels bought here, by good → levels (endless; gold only); tiles.ts boostMods
-  seek?: string;           // D-0669, D-0690, D-0939: the Inn only: the skill its Wanted notice names (every recruit it brings leans to it); absent: off
-  seekRace?: string;       // D-0939: the Inn only: the race its Race notice names (a free lean on every recruit); absent: off
-  seekGender?: string;     // D-0939: the Inn only: the gender its Gender notice names (a free lean on every recruit); absent: off
+  seek?: string;           // D-0669, D-0690, D-0939: the Inn and (D-1068) the Captive Market: the skill its Wanted notice names (every Unknown it brings leans to it); absent: off
+  kin?: KinNotice;         // D-1068: the Inn and the Captive Market: what its Kin notice ticks (absent: nothing ticked)
   goldLevels?: number;     // D-0491, D-1018: building-wide gold levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the one Type its slot takes (D-0589), dealt when built (D-0431); [] for housing (its slots are its rooms')
@@ -164,9 +168,10 @@ export type BaseCommand =
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
   | { t: 'toggleLevel'; building: string; toggle: string; level: number } // D-1023: an output toggle's step (a tier), between its own tier and the building's supplies cap
   | { t: 'level'; need: string; good: string; level: number } // D-0931: a good's spending level on the Needs screen (its tier's X and Morale)
-  | { t: 'innSeek'; skill: string | null }                    // D-0669, D-0690: the Inn's Wanted notice names a skill (null: off), once bought
-  | { t: 'innRace'; race: string | null }                     // D-0939: the Inn's Race notice names a race (null: off), once bought
-  | { t: 'innGender'; gender: string | null }                 // D-0939: the Inn's Gender notice names a gender (null: off), once bought
+  | { t: 'innSeek'; skill: string | null; building?: string } // D-0669, D-0690: the Inn's Wanted notice names a skill (null: off), once bought; D-1068: the Captive Market's (`building`)
+  | { t: 'kinTick'; building: string; axis: 'race' | 'gender'; value: string; on: boolean } // D-1068: the Kin notice ticks or unticks a race or a gender
+  | { t: 'kinScope'; building: string; all: boolean }         // D-1068: its leans on its own Unknowns only, or on every recruit (Inn) / captive (Captive Market) Unknown
+  | { t: 'kinStrength'; building: string; strength: Strength } // D-1068: 80% (Likely), with the Sharp notice 95%, with the Exact notice 99%
   | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a tile key (D-0871: the good, or "oil/fish" for one of its recipes), or empty it (null); free in the plan phase, outside choices (any tile, any key: checked by base)
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
   | { t: 'tileMode'; building: string; auto: boolean }           // D-0549: a building's Manual/Auto switch, once the Auto tiles research is bought

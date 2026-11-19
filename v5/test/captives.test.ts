@@ -28,6 +28,7 @@ function yard(seed = 5): GameState {
   s.phase = 'plan'; s.screen = { name: 'base' };
   s.base.buildings[YARD] = makeBuilding(YARD, 9);
   s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
+  s.base.buildings['Captive Market'] ??= makeBuilding('Captive Market', 31); // D-1068: captives sell, and Captive buyers come, once it stands
   return s;
 }
 /** A captive put straight into the pens (the reveal and keep path has its own test); `star` above 1: a Guaranteed Smithing lean at it (D-0466). */

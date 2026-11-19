@@ -22,7 +22,7 @@ import { controlNow } from '../base/manpower';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { OFFICE, brokerGold, officeText } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, innSteps, marketTable, rowMeanStar, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, innSteps, marketTable, rowMeanStar, timesText } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -360,10 +360,14 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const extra = nm.specials?.[n.label] ? ` · ${nm.specials[n.label]}` : '';
         return { effect: e('base', `need:${n.item}`, pts, 'points', goods.length ? (durable ? 'lasts' : 'stock') : null), line: `${raisesText(rs)} ${unit}${cond}${extra}` };
       }
-      // D-0939: the Inn's notices, each a free lean on every recruit at its strength
-      if (name === 'Inn' && (n.id === INN_SEEK_NODE || n.id === INN_RACE_NODE || n.id === INN_GENDER_NODE)) {
-        const [what, k] = n.id === INN_SEEK_NODE ? ['a skill', P.quest.innSeekStrength] : n.id === INN_RACE_NODE ? ['a race', P.quest.innRaceStrength] : ['a gender', P.quest.innGenderStrength];
-        return { effect: e('special', 'building', 0, ''), line: `name ${what}: a recruit has it ${timesText(k)}, free` };
+      // D-0939: the Inn's (D-1068: and the Captive Market's) notices: the Wanted notice a free skill lean; the Kin notices race and gender
+      // leans at 80%, then 95% and 99% to pick from
+      if (KIN_BUILDINGS[name] && (n.id === INN_SEEK_NODE || KIN_STRENGTHS.some(([id]) => id === n.id))) {
+        const noun = KIN_BUILDINGS[name]!.noun, at = KIN_STRENGTHS.findIndex(([id]) => id === n.id);
+        const line = n.id === INN_SEEK_NODE ? `name a skill: a ${noun} has it ${timesText(P.quest.innSeekStrength)}, free`
+          : at === 0 ? `tick races and genders: a ${noun} leans to one ${timesText('likely')}, on its own ${noun}s or every ${noun} Unknown; free, no Prestige`
+          : `the Kin leans can be ${KIN_STRENGTHS.slice(0, at + 1).map(([, k]) => `${Math.round(P.tickets.strength[k] * 100)}%`).join(' or ')}; no Prestige`;
+        return { effect: e('special', 'building', 0, ''), line };
       }
       // D-0803: a Forge upgrade raises its work for good, no goods drawn
       if (isForgeUpgrade(name, n)) return { effect: e('eff', 'building', Math.round(P.forge.upgradeMod * 100), '%'), line: `${raisesText(rs)}, for good (no goods drawn)` };

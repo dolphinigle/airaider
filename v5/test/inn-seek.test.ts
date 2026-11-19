@@ -1,5 +1,6 @@
 // D-0669, D-0690, D-0939: the Inn's Wanted notice (its tier-1 upgrade): name any skill and every recruit's ticket leans to it, free
-// (the odds at the Inn's full work); the tier-2 Race and Gender notices add a free race and gender lean.
+// (the odds at the Inn's full work); D-1068: the Kin notice (T2, no Prestige) ticks races and genders, a free lean at 80% on the Inn's
+// recruits or every recruit Unknown; the Sharp (T3) and Exact (T4) notices let it be 95% and 99%.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step, workDoes } from '../src/engine';
 import type { GameState } from '../src/engine/types';
@@ -7,7 +8,8 @@ import { clone } from '../src/engine/util';
 import { makeBuilding, nodeCost, treeOf } from '../src/engine/base';
 import { ALL_SKILLS, GENDERS, RACES } from '../src/engine/data';
 import { minStar } from '../src/engine/roster/tickets';
-import { INN_GENDER_NODE, INN_RACE_NODE, INN_SEEK_NODE, innLeans, innRace, innSeek, innTicket, newMerc } from '../src/engine/roster';
+import { INN_SEEK_NODE, innSeek, innTicket, kinLeans, kinStrength, newMerc, newTicket } from '../src/engine/roster';
+import { EXACT_NODE, KIN_NODE, SHARP_NODE } from '../src/engine/base';
 import { nextWeekQuest } from '../src/engine/quest';
 
 /** A game with an Inn at work 5 (steps 4), the Wanted notice bought or not, on the Inn's screen. */
@@ -30,18 +32,20 @@ function recruit(s: GameState, seed: number) {
 }
 
 describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
-  it('is a tier-1 node of the Inn, priced as every first upgrade; the Race and Gender notices tier-2 nodes', () => {
+  it('is a tier-1 node of the Inn, priced as every first upgrade; the Kin, Sharp and Exact notices T2 / T3 / T4 nodes with no Prestige (D-1068)', () => {
     const n = treeOf('Inn').find(x => x.id === INN_SEEK_NODE)!;
     expect(n.tier).toBe(1);
     expect(n.parent).toBe('b');
     const c = nodeCost('Inn', n, 0);
     expect(c.prestige).toBe(P.prestige.purchase[0]);
     expect(c.gold).toBe(P.base.cost.other![0]![1]);
-    for (const id of [INN_RACE_NODE, INN_GENDER_NODE]) {
+    [KIN_NODE, SHARP_NODE, EXACT_NODE].forEach((id, i) => {
       const x = treeOf('Inn').find(y => y.id === id)!;
-      expect(x.tier).toBe(2);
-      expect(nodeCost('Inn', x, 0).prestige).toBe(P.prestige.purchase[1]);
-    }
+      expect(x.tier).toBe(2 + i);
+      const c = nodeCost('Inn', x, 0);
+      expect(c.prestige).toBe(0);
+      expect(c.gold).toBe(P.base.cost.other![1 + i]![1]); // its tier's goods and gold
+    });
   });
 
   it('its commands are listed only once it is bought: every skill (3★-minimum ones too), then Stop once one is named', () => {
@@ -96,49 +100,83 @@ describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
   });
 });
 
-describe('D-0939 item 3: the Race and Gender notices', () => {
-  const both = (): GameState => {
+describe('D-1068: the Kin notice', () => {
+  const kin = (sharp = 0): GameState => {
     const s = inn(false);
     s.base.buildings.Inn!.nodes.t2 = 1; // a tier-2 node runs under its tier step
-    s.base.buildings.Inn!.nodes[INN_RACE_NODE] = 1;
-    s.base.buildings.Inn!.nodes[INN_GENDER_NODE] = 1;
+    s.base.buildings.Inn!.nodes[KIN_NODE] = 1;
+    if (sharp >= 1) { s.base.buildings.Inn!.nodes.t3 = 1; s.base.buildings.Inn!.nodes[SHARP_NODE] = 1; }
+    if (sharp >= 2) { s.base.buildings.Inn!.nodes.t4 = 1; s.base.buildings.Inn!.nodes[EXACT_NODE] = 1; }
     return s;
   };
+  const play = (s: GameState, id: string): GameState => {
+    const c = choices(s).find(x => x.id === id)!;
+    const r = step(s, c.cmd);
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    return r.state;
+  };
 
-  it('are listed only with their upgrade, each naming a real race or gender, independently of the skill notice', () => {
-    expect(ids(inn(true), 'innRace')).toEqual([]);
-    expect(ids(inn(true), 'innGender')).toEqual([]);
-    expect(step(inn(true), { t: 'innRace', race: 'wolfkin' }).events.some(e => e.t === 'error')).toBe(true);
-    const s = both();
-    expect(ids(s, 'innSeek')).toEqual([]); // the skill notice not bought
-    expect(ids(s, 'innRace').length).toBe(RACES.length);
-    expect(ids(s, 'innGender').length).toBe(GENDERS.length);
-    expect(step(s, { t: 'innRace', race: 'goblin' }).events.some(e => e.t === 'error')).toBe(true);
-    expect(step(s, { t: 'innGender', gender: 'robot' }).events.some(e => e.t === 'error')).toBe(true);
-    let r = step(s, { t: 'innRace', race: 'wolfkin' }).state;
-    r = step(r, { t: 'innGender', gender: 'woman' }).state;
-    expect(innRace(r)).toBe('wolfkin');
-    expect(ids(r, 'innRace')).toContain('rcx');
-    expect(ids(r, 'innGender')).toContain('gdx');
-    expect(innLeans(r)).toEqual([
-      { group: 'Trait', kind: 'race', name: 'wolfkin', strength: P.quest.innRaceStrength },
-      { group: 'Trait', kind: 'gender', name: 'woman', strength: P.quest.innGenderStrength },
-    ]);
-    expect(workDoes(r, 'Inn')!.join('\n')).toContain('looking for Wolfkin');
-    expect(workDoes(r, 'Inn')!.join('\n')).toContain('looking for women');
-    const off = step(step(r, { t: 'innRace', race: null }).state, { t: 'innGender', gender: null }).state;
-    expect(innLeans(off)).toEqual([]);
+  it('ticks and unticks any races and genders, only with its upgrade; scope and strength choices as the nodes allow', () => {
+    expect(ids(inn(true), 'kinTick')).toEqual([]);
+    expect(step(inn(true), { t: 'kinTick', building: 'Inn', axis: 'race', value: 'wolfkin', on: true }).events.some(e => e.t === 'error')).toBe(true);
+    const s = kin();
+    expect(ids(s, 'kinTick').length).toBe(RACES.length + GENDERS.length);
+    expect(ids(s, 'kinScope')).toEqual(['ksa']);
+    expect(ids(s, 'kinStrength')).toEqual([]); // Likely only: nothing to pick
+    expect(step(s, { t: 'kinTick', building: 'Inn', axis: 'race', value: 'goblin', on: true }).events.some(e => e.t === 'error')).toBe(true);
+    let r = play(s, `rc${RACES.indexOf('wolfkin') + 1}`);
+    r = play(r, `rc${RACES.indexOf('elf') + 1}`);
+    r = play(r, `gd${GENDERS.indexOf('woman') + 1}`);
+    expect(r.base.buildings.Inn!.kin).toMatchObject({ races: ['wolfkin', 'elf'], genders: ['woman'] });
+    expect(workDoes(r, 'Inn')!.join('\n')).toContain('Kin notice: looking for Wolfkin or Elf, women');
+    r = play(r, `rc${RACES.indexOf('elf') + 1}`); // untick
+    expect(r.base.buildings.Inn!.kin!.races).toEqual(['wolfkin']);
+    expect(ids(kin(1), 'kinStrength')).toEqual(['kst2']);
+    expect(ids(kin(2), 'kinStrength')).toEqual(['kst2', 'kst3']);
+    const x = kin(2);
+    x.base.buildings.Inn!.kin = { races: ['wolfkin'], genders: [] };
+    expect(kinStrength(play(x, 'kst3'), 'Inn')).toBe('nearSure');
+    expect(step(kin(1), { t: 'kinStrength', building: 'Inn', strength: 'nearSure' }).events.some(e => e.t === 'error')).toBe(true);
   });
 
-  it('a named race or gender applies only while its upgrade runs, and steers most recruits', () => {
-    const stale = inn(true);
-    stale.base.buildings.Inn!.seekRace = 'wolfkin';
-    expect(innLeans(stale)).toEqual([]); // named on a save without the upgrade: nothing
+  it('leans at 80% / 95% / 99%; several ticked races each as likely; nothing ticked, no lean and no draw', () => {
+    const s = kin(2);
+    expect(kinLeans(s, 'recruit', 'inn')).toEqual([]);
+    s.base.buildings.Inn!.kin = { races: ['wolfkin'], genders: ['woman'] };
+    expect(kinLeans(s, 'recruit', 'inn')).toEqual([
+      { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'likely' },
+      { group: 'Trait', kind: 'gender', name: 'woman', strength: 'likely' },
+    ]);
+    expect(P.tickets.strength.likely).toBe(0.8);
+    s.base.buildings.Inn!.kin.strength = 'veryLikely';
+    expect(P.tickets.strength[kinStrength(s, 'Inn')]).toBe(0.95);
+    s.base.buildings.Inn!.kin.strength = 'nearSure';
+    expect(P.tickets.strength[kinStrength(s, 'Inn')]).toBe(0.99);
+    s.base.buildings.Inn!.kin = { races: ['wolfkin', 'elf', 'dwarf'], genders: [] };
+    const seen: Record<string, number> = {};
+    for (let i = 0; i < 600; i++) { const l = kinLeans(s, 'recruit', 'inn')[0]!; seen[l.name] = (seen[l.name] ?? 0) + 1; }
+    expect(Object.keys(seen).sort()).toEqual(['dwarf', 'elf', 'wolfkin']);
+    for (const n of Object.values(seen)) expect(Math.abs(n / 600 - 1 / 3)).toBeLessThan(0.07);
+  });
+
+  it('scope: the Inn\'s recruits only, or every recruit Unknown (a quest drop, a Market ware); never a captive or a Material', () => {
+    const s = kin();
+    s.base.buildings.Inn!.kin = { races: ['wolfkin'], genders: [] };
+    const race = (t: { leans: { kind?: string; name: string }[] }) => t.leans.find(l => l.kind === 'race' && l.name === 'wolfkin');
+    expect(race(innTicket(s))).toBeTruthy();
+    expect(race(newTicket(s, 'recruit', 1, 1, 'quest'))).toBeUndefined();
+    s.base.buildings.Inn!.kin.all = true;
+    expect(race(newTicket(s, 'recruit', 1, 1, 'quest'))).toBeTruthy();
+    expect(race(newTicket(s, 'recruit', 1, 1, 'market'))).toBeTruthy();
+    expect(race(newTicket(s, 'captive', 1, 1, 'quest'))).toBeUndefined();
+    expect(play({ ...s, screen: { name: 'building', id: 'Inn' } }, 'kso').base.buildings.Inn!.kin!.all).toBeUndefined();
+  });
+
+  it('steers most recruits, a lean not a guarantee', () => {
     let wolf = 0, women = 0;
     const n = 160;
-    const s = both();
-    s.base.buildings.Inn!.seekRace = 'wolfkin';
-    s.base.buildings.Inn!.seekGender = 'woman';
+    const s = kin();
+    s.base.buildings.Inn!.kin = { races: ['wolfkin'], genders: ['woman'] };
     for (let i = 0; i < n; i++) {
       const m = newMerc(s, { leans: innTicket(s).leans });
       if (m.traits.some(t => t.kind === 'race' && t.name === 'wolfkin')) wolf++;
@@ -146,14 +184,13 @@ describe('D-0939 item 3: the Race and Gender notices', () => {
     }
     expect(wolf / n).toBeGreaterThan(0.6);
     expect(women / n).toBeGreaterThan(0.7);
-    expect(wolf).toBeLessThan(n); // a lean, not a guarantee
+    expect(wolf).toBeLessThan(n);
   });
 
-  it('cost nothing: the leans dealt with them are the ones dealt without (bar a dealt race or gender lean, which gives way)', () => {
-    const a = both(), b = inn(false);
-    a.base.buildings.Inn!.seekRace = 'elf';
+  it('costs nothing: the leans dealt with it are the ones dealt without (bar a dealt race lean, which gives way)', () => {
+    const a = kin(), b = inn(false);
+    a.base.buildings.Inn!.kin = { races: ['elf'], genders: [] };
     const ta = recruit(a, 31).t, tb = recruit(b, 31).t;
     expect(ta.leans.filter(l => l.kind !== 'race')).toEqual(tb.leans.filter(l => l.kind !== 'race'));
   });
 });
-

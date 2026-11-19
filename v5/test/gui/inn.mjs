@@ -1,6 +1,6 @@
-// GUI check, the Inn's notices (D-0939): loads a save with the Inn's Wanted, Race and Gender notices bought (made with
-// `npx tsx test/gui/inn-save.ts <path>`), opens the Inn's card, names a skill, a race and a gender from their pickers, checks the
-// panel says each in the open (no hover-only fact), stops the race, then phone width; screenshots to --out (default test/screens/).
+// GUI check, the Inn's notices (D-0939, D-1068): loads a save with the Inn's Wanted and Kin notices bought (made with
+// `npx tsx test/gui/inn-save.ts <path>`), opens the Inn's card, names a skill from its picker, ticks a race and a gender, checks the
+// panel says each in the open (no hover-only fact), unticks the race, then phone width; screenshots to --out (default test/screens/).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/inn.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
@@ -43,28 +43,25 @@ await page.waitForSelector('[data-testid="inn-seek"]');
 await page.locator('[data-testid="inn-seek"]').scrollIntoViewIfNeeded();
 await shot('notices-off');
 let txt = await panel();
-check(/Skill:\s*any/.test(txt) && /Race:\s*any/.test(txt) && /Gender:\s*any/.test(txt), 'three rows, each "any" before a pick');
-check(/75%/.test(txt) && /Free/.test(txt), 'the odds and "free" are written on the panel');
+check(/Skill:\s*any/.test(txt) && /Races:/.test(txt) && /Genders:/.test(txt) && /nothing ticked/.test(txt), 'the skill row "any", the race and gender ticks, nothing ticked');
+check(/75%/.test(txt) && /80%/.test(txt) && /free/i.test(txt), 'the odds and "free" are written on the panel');
 
-const pick = async (key, name) => {
-  await click(`[data-testid="inn-seek-pick-${key}"]`);
-  await page.waitForSelector(`[data-testid="inn-seek-pop-${key}"]`);
-  await page.locator(`[data-testid="inn-seek-pop-${key}"] .jb-pick:has-text("${name}")`).first().click();
-  await page.waitForTimeout(200);
-};
-await pick('skill', 'Alchemy');
-await pick('race', 'Wolfkin');
-await pick('gender', 'Women');
+await click('[data-testid="inn-seek-pick-skill"]');
+await page.waitForSelector('[data-testid="inn-seek-pop-skill"]');
+await page.locator('[data-testid="inn-seek-pop-skill"] .jb-pick:has-text("Alchemy")').first().click();
+await page.waitForTimeout(200);
+const tick = async (row, name) => { await page.locator(`[data-testid="${row}"] button[aria-label^="${name}."]`).first().click(); await page.waitForTimeout(200); };
+await tick('kin-race', 'Wolfkin');
+await tick('kin-gender', 'Women');
 let st = await state();
 const b = st.base.buildings.Inn;
-check(b.seek === 'Alchemy' && b.seekRace === 'wolfkin' && b.seekGender === 'woman', 'skill, race and gender named from the pickers (Alchemy, a 3★-minimum skill, too)');
+check(b.seek === 'Alchemy' && b.kin?.races?.includes('wolfkin') && b.kin?.genders?.includes('woman'), 'skill named from the picker (Alchemy, a 3★-minimum skill, too), a race and a gender ticked');
 txt = await panel();
-check(/Alchemy/.test(txt) && /Wolfkin/.test(txt) && /Women/.test(txt), 'the panel shows what it looks for in the open');
+check(/Alchemy/.test(txt) && /Wolfkin/.test(txt) && /women/.test(txt), 'the panel shows what it looks for in the open');
 await shot('notices-named');
-await page.locator('[data-testid="inn-seek-race"] button:has-text("Stop")').click();
-await page.waitForTimeout(200);
+await tick('kin-race', 'Wolfkin');
 st = await state();
-check(!st.base.buildings.Inn.seekRace && st.base.buildings.Inn.seek === 'Alchemy', 'Stop clears the race only');
+check(!st.base.buildings.Inn.kin.races.length && st.base.buildings.Inn.seek === 'Alchemy', 'a second press unticks the race only');
 await page.setViewportSize({ width: 390, height: 844 });
 await page.locator('[data-testid="inn-seek"]').scrollIntoViewIfNeeded();
 // the notice panel itself fits the phone width (whatever else on the card is wide)

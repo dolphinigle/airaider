@@ -253,7 +253,8 @@ export const P = {
     buildTier: {
       Smithy: 3, Shrine: 3, Laboratory: 3, Forge: 3, // D-0992: the Laboratory comes at tier 3 (was 4); D-1009: the Shrine too (was 4), charms its base good
       Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
-      Prison: 2, 'Captive Yard': 2, 'Torture Chamber': 2, 'Thrall Mess': 2, 'Discipline Yard': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
+      Prison: 2, 'Captive Yard': 2, 'Captive Market': 2, // D-1068: the Captive Market builds at the tier-2 price
+      'Torture Chamber': 2, 'Thrall Mess': 2, 'Discipline Yard': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
@@ -547,7 +548,8 @@ export const P = {
   tickets: {
     curveQ: 0.4,             // D-0464 item 1: the one fixed curve: a star from 1½★ (a found quality: 1★) to 5★ in half steps, weight q^steps, tilted by nothing
     // D-0466 item 2: a lean's strength, the chance it applies (shown by word on the chip)
-    strength: { guaranteed: 1, likely: 0.85, probably: 0.75, maybe: 0.4 } as Record<'guaranteed' | 'likely' | 'probably' | 'maybe', number>, // D-0946: Likely, given only (the designer: "race ande gender leaning should be bigger, eg 85%")
+    // D-0946: Likely, given only; D-1068 (the designer: "the lean value is 80% ... either 80 or 95 ... 80, 95, or 99"): the Kin notices' three strengths
+    strength: { guaranteed: 1, nearSure: 0.99, veryLikely: 0.95, likely: 0.8, probably: 0.75, maybe: 0.4 } as Record<'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe', number>,
     // D-0466 items 2, 7 (E-0127 mock tiers): a unit ticket's lean budget by its quality (the board's, Inn's, Market's or drop's star roll:
     // tier = its whole star, a quality of 1 is a plain ticket with no leans): lean count [n, weight], strength weights, lean star range [lo, hi]
     unitBudget: [
@@ -717,10 +719,9 @@ innRows: [
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057); was 1.43
     // D-0939 (D-0946): the Inn's Wanted notice puts a lean of this strength on every Inn recruit's ticket, no price (the odds at the Inn's
-    // full work, the skill rolled from its lowest star up as any skill lean); the Race and Gender notices each a free lean of their own
+    // full work, the skill rolled from its lowest star up as any skill lean); D-1068: the Captive Market's the same on its captives. The race
+    // and gender leans are the Kin notices' (roster's KIN_STRENGTHS: 80 / 95 / 99%, P.tickets.strength)
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
-    innRaceStrength: 'likely' as 'guaranteed' | 'likely' | 'probably' | 'maybe',   // D-0946 (the designer: 85%)
-    innGenderStrength: 'likely' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
     marketMarkup: 2,         // balance.md, D-1025 point 2: an Unknown on the stall costs 2 × its value
     goodsMarkup: [2, 3, 4, 5] as number[], // D-1025: the Market's goods markup by tier
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)

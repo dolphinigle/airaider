@@ -21,6 +21,7 @@ function pensBase(stars: number[], seed = 11): { s: GameState; caps: Merc[] } {
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 30;
   s.base.buildings[YARD] = makeBuilding(YARD, 9);
   s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
+  s.base.buildings['Captive Market'] = makeBuilding('Captive Market', 31); // D-1068: captives sell once it stands
   // D-0466: a star above 1 is a Guaranteed skill lean at it (its best skill star at least that); a 1★ one keeps only plain 1½★ skills
   // (D-0464: a unit's star is its best skill star)
   const caps = stars.map(star => newMerc(s, { captive: true, leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star, strength: 'guaranteed' }] : [], dropLevel: 3 }));

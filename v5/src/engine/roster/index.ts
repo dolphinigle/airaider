@@ -40,8 +40,8 @@ import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
-import { PENS, YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
+import { PENS, YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
+import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -637,6 +637,8 @@ const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(
 export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal: boolean | readonly Lean[] = true): Ticket {
   // `deal` an array: the leans already dealt (the Inn's Wanted notice reads them first, innTicket)
   const dealt = Array.isArray(deal) ? deal : !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
+  // D-1068: the Kin notice's race and gender leans, given (they win a clash with a dealt one); none when nothing is ticked or out of its scope
+  if (kind !== 'material') given = [...given, ...kinLeans(s, kind, from).filter(l => !given.some(g => g.kind === l.kind))];
   // a given lean (a premium's or prize's promise) wins a clash; a dealt combat-skill lean past the one a unit fights with
   // (newMerc applies at most one, D-0556) is dropped, so every lean on a ticket can apply (D-0466 item 2)
   let nb = given.filter(isBattleLean).length;
@@ -671,10 +673,11 @@ export function sellables(s: GameState): Sellable[] {
   const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${slotName(s, r.slot)})`);
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: Math.round(unknownValue(x.star, x.level) * traitSell(x)) });
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: thrallPrice(c) });
-  for (const c of (ro.pens ?? []).filter(x => !isLocked(s, x.id))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: captivePrice(c) }); // D-0859: a locked captive does not sell
-  for (const c of ro.met.filter(m => m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: captivePrice(c) });
+  const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
+  for (const c of (ro.pens ?? []).filter(x => captives && !isLocked(s, x.id))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: captivePrice(c) }); // D-0859: a locked captive does not sell
+  for (const c of ro.met.filter(m => captives && m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: captivePrice(c) });
   for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (Material)`, price: unknownValue(g.star, g.level) });
-  for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: ticketValue(t) });
+  for (const t of ro.tickets) if (t.kind === 'material' || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: ticketValue(t) });
   return out;
 }
 
@@ -726,55 +729,105 @@ export const innFloorStar = (s: GameState): number => rowStar(s, innSteps(s));
 /** The Inn's quality-star row steps: one up per P.quest.innRowPerOutput of its output above 1 (D-0300). */
 export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput;
 
-/** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree). */
+/** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree); D-1068: the Captive Market's too. */
 export const INN_SEEK_NODE = 'special:Wanted notice';
-/** D-0939 item 3 (D-0946): the Inn's later upgrades that let the notice also name a race and a gender. */
-export const INN_RACE_NODE = 'special:Race notice';
-export const INN_GENDER_NODE = 'special:Gender notice';
-const innRuns = (s: GameState, id: string): boolean => { const b = s.base.buildings.Inn; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
-/** The Inn's Wanted notice is bought and running (Prestige not dark). */
-export const innSeekOpen = (s: GameState): boolean => innRuns(s, INN_SEEK_NODE);
-export const innRaceOpen = (s: GameState): boolean => innRuns(s, INN_RACE_NODE);
-export const innGenderOpen = (s: GameState): boolean => innRuns(s, INN_GENDER_NODE);
-/** What the Inn looks for this week, each null while off (its upgrade not bought or dark, or nothing named). */
-export const innSeek = (s: GameState): SkillName | null => (innSeekOpen(s) ? (s.base.buildings.Inn!.seek as SkillName | undefined) ?? null : null);
-export const innRace = (s: GameState): Race | null => (innRaceOpen(s) ? (s.base.buildings.Inn!.seekRace as Race | undefined) ?? null : null);
-export const innGender = (s: GameState): string | null => (innGenderOpen(s) ? s.base.buildings.Inn!.seekGender ?? null : null);
+const runs = (s: GameState, building: string, id: string): boolean => { const b = s.base.buildings[building]; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
+/** A building's Wanted notice is bought and running (Prestige not dark): the Inn's, D-1068 the Captive Market's. */
+export const seekOpen = (s: GameState, building: string): boolean => runs(s, building, INN_SEEK_NODE);
+export const innSeekOpen = (s: GameState): boolean => seekOpen(s, 'Inn');
+/** The skill a building's Wanted notice names this week, null while off (its upgrade not bought or dark, or nothing named). */
+export const seekOf = (s: GameState, building: string): SkillName | null => (seekOpen(s, building) ? (s.base.buildings[building]!.seek as SkillName | undefined) ?? null : null);
+export const innSeek = (s: GameState): SkillName | null => seekOf(s, 'Inn');
+/** D-0939: the Wanted notice's lean on every Unknown its building brings, free: the named skill at P.quest.innSeekStrength from its lowest star up. */
+export function seekLeans(s: GameState, building: string): Lean[] {
+  const k = seekOf(s, building);
+  return k ? [{ group: 'Skill', name: k, star: minStar(k), strength: P.quest.innSeekStrength }] : [];
+}
+export const innLeans = (s: GameState): Lean[] => seekLeans(s, 'Inn');
+
+// D-1068 (the designer: "unlockable at T2 for ZERO prestige (its cosmetics). Allows you to tick / untick gender / races / inn only or
+// all ... the lean value is 80% (if multiple races are selected, they are equally probable to be the lean). A T3 upgrade ... 80 or 95.
+// a T4 upgrade ... 80, 95, or 99"): the Kin notices of the Inn (recruits) and the Captive Market (captives)
+/** The buildings with a Kin notice, the Unknown kind each leans and the source of its own Unknowns. */
+export const KIN_BUILDINGS: Record<string, { kind: TicketKind; from: Ticket['from']; noun: string }> = {
+  Inn: { kind: 'recruit', from: 'inn', noun: 'recruit' },
+  [CAPTIVE_MARKET]: { kind: 'captive', from: 'captiveMarket', noun: 'captive' },
+};
+/** The strengths a Kin notice offers: Likely (80%) with the Kin notice, Very likely (95%) with the Sharp notice, Near sure (99%) with the Exact notice. */
+export const KIN_STRENGTHS: readonly [string, Strength][] = [[KIN_NODE, 'likely'], [SHARP_NODE, 'veryLikely'], [EXACT_NODE, 'nearSure']];
+export const kinOpen = (s: GameState, building: string): boolean => !!KIN_BUILDINGS[building] && runs(s, building, KIN_NODE);
+export const kinStrengths = (s: GameState, building: string): Strength[] => (kinOpen(s, building) ? KIN_STRENGTHS.filter(([id]) => runs(s, building, id)).map(([, k]) => k) : []);
+/** The Kin notice's strength now: the one picked while its upgrade runs, else Likely. */
+export const kinStrength = (s: GameState, building: string): Strength => {
+  const k = s.base.buildings[building]?.kin?.strength ?? 'likely';
+  return kinStrengths(s, building).includes(k) ? k : 'likely';
+};
+/** A building's Kin notice ticks (empty while it is not bought or dark). */
+export const kinOf = (s: GameState, building: string): { races: string[]; genders: string[]; all: boolean } => {
+  const k = kinOpen(s, building) ? s.base.buildings[building]!.kin : undefined;
+  return { races: k?.races ?? [], genders: k?.genders ?? [], all: !!k?.all };
+};
 /**
- * D-0939: the leans the Inn's notices put on every Inn recruit's ticket, free (the odds and the dealt leans as with none): the named
- * skill at P.quest.innSeekStrength from its lowest star up (any skill lean's floor), the named race and gender at their strengths.
+ * D-1068: the Kin leans a new Unknown of `kind` from `from` carries: the building whose kind it is, its notice bought, and the Unknown in
+ * its scope (its own, or every one of the kind with `all`): a ticked race at the notice's strength (several ticked: one of them, each
+ * equally likely), and a ticked gender the same. Nothing ticked: no lean (and no draw).
  */
-export function innLeans(s: GameState): Lean[] {
-  const k = innSeek(s), race = innRace(s), gender = innGender(s), q = P.quest;
+export function kinLeans(s: GameState, kind: TicketKind, from: Ticket['from']): Lean[] {
+  const b = Object.keys(KIN_BUILDINGS).find(x => KIN_BUILDINGS[x]!.kind === kind);
+  if (!b || !kinOpen(s, b)) return [];
+  const k = kinOf(s, b), strength = kinStrength(s, b), one = (xs: string[]): string => (xs.length === 1 ? xs[0]! : pick(s.rng, xs));
+  if (!k.all && from !== KIN_BUILDINGS[b]!.from) return [];
   return [
-    ...(k ? [{ group: 'Skill', name: k, star: minStar(k), strength: q.innSeekStrength } as Lean] : []),
-    ...(race ? [{ group: 'Trait', kind: 'race', name: race, strength: q.innRaceStrength } as Lean] : []),
-    ...(gender ? [{ group: 'Trait', kind: 'gender', name: gender, strength: q.innGenderStrength } as Lean] : []),
+    ...(k.races.length ? [{ group: 'Trait', kind: 'race', name: one(k.races), strength } as Lean] : []),
+    ...(k.genders.length ? [{ group: 'Trait', kind: 'gender', name: one(k.genders), strength } as Lean] : []),
   ];
 }
 /** D-0939: a gender as the notices name it ("women", "men"). */
 export const gendersWord = (g: string): string => (g === 'woman' ? 'women' : g === 'man' ? 'men' : g);
-/** D-0939: what the Inn looks for, in words ("Doctor, Wolfkin, women"; '' for nothing): the week's report line. */
-export const innLookFor = (s: GameState): string => {
-  const k = innSeek(s), race = innRace(s), g = innGender(s);
-  return [k, race && raceLabel(race), g && gendersWord(g)].filter(Boolean).join(', ');
+/** D-1068: a Kin notice's ticks in words ("Wolfkin or Elf, women"; '' for nothing). */
+export const kinWords = (s: GameState, building: string): string => {
+  const k = kinOf(s, building);
+  return [k.races.map(r => raceLabel(r)).join(' or '), k.genders.map(gendersWord).join(' or ')].filter(Boolean).join(', ');
 };
+/** D-0939, D-1068: what a building looks for, in words ("Doctor, Wolfkin, women"; '' for nothing): the week's report line. */
+export const lookFor = (s: GameState, building: string): string => [seekOf(s, building), kinWords(s, building)].filter(Boolean).join(', ');
+export const innLookFor = (s: GameState): string => lookFor(s, 'Inn');
 /** D-0939: a notice lean's odds in words ("75% of the time (Probably)"). */
 export const timesText = (k: Strength): string => `${Math.round((P.tickets.strength[k] ?? 0) * 100)}% of the time (${STRENGTH_WORD[k]})`;
-/** D-0939: one line a bought notice, what it looks for and its lean's odds (both UIs' Inn lines and How it adds up). */
-export function innLooks(s: GameState): string[] {
-  const q = P.quest, k = innSeek(s), race = innRace(s), g = innGender(s), out: string[] = [];
-  if (innSeekOpen(s)) out.push(k ? `Wanted notice: looking for ${k}. A recruit has it ${timesText(q.innSeekStrength)}, at no cost to the odds.` : `Wanted notice: not looking for a skill. Name one and a recruit has it ${timesText(q.innSeekStrength)}, at no cost to the odds.`);
-  if (innRaceOpen(s)) out.push(race ? `Race notice: looking for ${raceLabel(race)}. A recruit is one ${timesText(q.innRaceStrength)}, free.` : 'Race notice: not looking for a race.');
-  if (innGenderOpen(s)) out.push(g ? `Gender notice: looking for ${gendersWord(g)}. A recruit is one ${timesText(q.innGenderStrength)}, free.` : 'Gender notice: not looking for a gender.');
+/** D-0939, D-1068: one line a bought notice, what it looks for and its lean's odds (both UIs' Inn and Captive Market lines and How it adds up). */
+export function looksLines(s: GameState, building: string): string[] {
+  const q = P.quest, k = seekOf(s, building), out: string[] = [], kb = KIN_BUILDINGS[building];
+  const noun = kb?.noun ?? 'recruit';
+  if (seekOpen(s, building)) out.push(k ? `Wanted notice: looking for ${k}. A ${noun} has it ${timesText(q.innSeekStrength)}, at no cost to the odds.` : `Wanted notice: not looking for a skill. Name one and a ${noun} has it ${timesText(q.innSeekStrength)}, at no cost to the odds.`);
+  if (kb && kinOpen(s, building)) {
+    const w = kinWords(s, building), kin = kinOf(s, building), scope = kin.all ? `every ${noun} Unknown` : `${building === 'Inn' ? 'the Inn\'s recruits' : `the ${building}'s captives`} only`;
+    out.push(w ? `Kin notice: looking for ${w}, on ${scope}. Each ticked kind is a lean ${timesText(kinStrength(s, building))}; several ticked, each as likely. Free.` : `Kin notice: nothing ticked. Tick races and genders and each ${noun} leans to them ${timesText(kinStrength(s, building))}, free.`);
+  }
   return out;
 }
+export const innLooks = (s: GameState): string[] => looksLines(s, 'Inn');
 /**
  * The Inn's recruit ticket (D-0300; D-0939): the quality from its odds row at its full work, the leans dealt from it, and the notices'
- * leans on top (a dealt lean on the same skill, race or gender gives way, newTicket). The ticket is made at the End week click on the
- * prepared week (D-0721), so its leans are fixed there.
+ * leans on top (a dealt lean on the same skill, race or gender gives way, newTicket; the Kin notice's are newTicket's, D-1068). The ticket
+ * is made at the End week click on the prepared week (D-0721), so its leans are fixed there.
  */
 export const innTicket = (s: GameState): Ticket => newTicket(s, 'recruit', innFloorStar(s), 1, 'inn', innLeans(s));
+
+/** D-1068: the Captive Market stands: it opens selling captives and the Contracts Office's Captive buyers. */
+export const captiveMarketOpen = (s: GameState): boolean => !!s.base.buildings[CAPTIVE_MARKET];
+/** D-1068: the Captive Market's quality-star row steps, as the Inn's (its Slaver's output above 1, P.quest.innRowPerOutput a row). */
+export const captiveSteps = (s: GameState): number => (buildingOutput(s, CAPTIVE_MARKET) - 1) / P.quest.innRowPerOutput;
+/**
+ * D-1068 (the designer: "its exactly like Inn, but instead of giving it for free ... put the candidate IN THE MARKET TO BUY, but at NO
+ * MARKUP"): the week's captive candidate, as the Inn's recruit: a Lv 1 captive Unknown, its quality from the Slaver's output on the
+ * Inn's rows, the Wanted notice's lean (the Kin notice's are newTicket's); offered at its sale value (ticketValue, what it sells for), so a
+ * buy and a sale net nothing. Only once the pens stand (a captive needs a pen).
+ */
+export function captiveSale(s: GameState): Ware | null {
+  if (buildingOutput(s, CAPTIVE_MARKET) <= 0 || !pensOpen(s)) return null;
+  const t = newTicket(s, 'captive', rowStar(s, captiveSteps(s)), 1, 'captiveMarket', seekLeans(s, CAPTIVE_MARKET));
+  return { id: newId(s, 'w'), kind: 'ticket', ticket: t, good: null, qty: 1, price: ticketValue(t), sold: false, needsTrader: false, premium: false, small: null };
+}
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
   const row = starRow(steps, rows);
@@ -919,7 +972,7 @@ export function wareOffer(s: GameState, w: Ware): { qty: number; price: number; 
 /** Buy one ware (D-0300, D-0329). An Unknown joins the Unknowns; goods the stock. */
 export const canBuyWare = (s: GameState, w: Ware): boolean => wareOffer(s, w).why === null;
 export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean {
-  const w = s.quest.market.find(x => x.id === wareId);
+  const w = [...s.quest.market, ...(s.quest.captiveSale ? [s.quest.captiveSale] : [])].find(x => x.id === wareId); // D-1068: the Captive Market's candidate too
   if (!w) return false;
   const o = wareOffer(s, w);
   if (o.why) return false;

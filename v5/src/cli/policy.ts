@@ -24,7 +24,7 @@ import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
 import {
-  P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
+  P, CAPTIVE_MARKET, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
@@ -162,7 +162,9 @@ export const HABITS = {
   avenueFocusBonus: 20,   // ... research score added for an all-in avenue
   // D-0428 (captives in the pens, BT-011): a simple sensible player's pen habits
   ignoreOptional: false,  // BT-011 (D-0428 item 9): true plays a player who ignores the pens and the forge entirely (the bench's --ignore)
-  pensWant: 55,           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
+  pensWant: 55,
+  captiveMarketWant: 45,  // D-1068: the Captive Market's research once the company keeps thralls (a sensible thrall company buys its captives)
+  slaverSlot: 60,         // D-1068: its Slaver, while the company wants another captive (wantsCaptive)           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
   pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
   masterSlot: 101.5,      // D-0812 point 3 (D-0816): the first Thrall master place (D-1063: as many as Control needs) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120); E-0357: 90 -> 101.5, above prestigeHoldSlot (the staffing's sole-hand rule still keeps a Prestige building's only possible worker on it)
@@ -591,7 +593,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? combineAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? combineAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s) ?? captiveBuyAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1073,6 +1075,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
     return copy ? 10 : 35;
   }
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
+  if (b === CAPTIVE_MARKET) return !copy && wantsCaptive(s) ? HABITS.slaverSlot : 0; // D-1068: a Slaver only while another captive is wanted
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
   // spare gold and a goal short of goods the small stock does not cover: the Trader turns the gold into the goods (D-0308: the
   // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
@@ -2176,6 +2179,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === 'Captive Yard') v = s.base.buildings[TORTURE] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: its Warden breaks captives (thralls come only from it), once Control stands
+  else if (id === CAPTIVE_MARKET) v = keepsThralls(s) ? HABITS.captiveMarketWant : 0; // D-1068: once it keeps thralls
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
   else if (id === TORTURE) v = HABITS.thralls !== 'none' && (s.roster.thralls.length >= 1 || s.roster.pens.length >= 1) ? HABITS.tortureWant : 0; // D-1063: Control before the first thrall (captives in the pens)
@@ -2879,6 +2883,17 @@ function rationAct(s: GameState): Act | null {
 /** B5 (E-0148): units of a good this week's home work makes, as the Week plan's preview projects it (Stock's "made"). */
 function projectedMade(s: GameState, g: string): number {
   return previewWeek(s).goods.find(x => x.good === g)?.made ?? 0;
+}
+
+/** D-1068: the company keeps thralls (its habit allows them and one stands). */
+const keepsThralls = (s: GameState): boolean => HABITS.thralls !== 'none' && !HABITS.ignoreOptional && s.roster.thralls.length > 0;
+/** D-1068: it wants another captive: it keeps thralls, no captive waits in the pens, a pen is free and its masters' Control holds one more thrall. */
+const wantsCaptive = (s: GameState): boolean => keepsThralls(s) && s.roster.pens.length === 0 && freePens(s) > 0 && thrallHandled(s);
+/** D-1068: buy the Captive Market's candidate (no markup) while another captive is wanted and the gold past the reserve pays; the Kin leans stay as they are (cosmetic). */
+function captiveBuyAct(s: GameState): Act | null {
+  const w = s.quest.captiveSale;
+  if (!w || w.sold || !wantsCaptive(s) || s.gold - w.price < goldReserve(s)) return null;
+  return listed(s, { screen: 'building', id: CAPTIVE_MARKET }, { t: 'buyWare', ware: w.id });
 }
 
 /** Once War Room targeting opens: tick recruits (the main gacha, D-0291). */

@@ -387,6 +387,7 @@ describe('mercs.md checklist: relics', () => {
   it('balance.md sell floor, D-0464 item 2: a revealed captive sells at R(1★, the Unknown\'s level) × its skills\' worth; a thrall\'s rises with its own level', async () => {
     const { thrallPrice, unknownValue } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
+    s.base.buildings['Captive Market'] = makeBuilding('Captive Market', 31); // D-1068: captives sell once it stands
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
     s.roster.tickets.push(tk);
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;

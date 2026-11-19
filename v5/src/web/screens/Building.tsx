@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, timesText
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -159,47 +159,84 @@ function HuntFor({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
 }
 
 /**
- * D-0669, D-0690, D-0939: the Inn's notices, once bought: what each looks for in the open (a skill, a race, a gender; or "any"), and
- * a picker for each (the sk / rc / gd choices, icon and name) with Stop (skx / rcx / gdx). Each named one is a free lean on every recruit.
+ * D-0669, D-0690, D-0939: the Wanted notice (the Inn's; D-1068 the Captive Market's too), once bought: the skill it looks for in the open
+ * (or "any") and a picker (the sk choices, icon and name) with Stop (skx). A free lean on every Unknown it brings.
  */
-const NOTICES = [
-  { t: 'innSeek', key: 'skill', title: 'Skill', stop: 'skx', strength: () => P.quest.innSeekStrength },
-  { t: 'innRace', key: 'race', title: 'Race', stop: 'rcx', strength: () => P.quest.innRaceStrength },
-  { t: 'innGender', key: 'gender', title: 'Gender', stop: 'gdx', strength: () => P.quest.innGenderStrength },
-] as const;
-function noticeIcon(key: string, v: string) {
-  return key === 'skill' ? <SkillIcon skill={v} /> : <span aria-hidden="true">{leanIcon({ group: 'Trait', kind: key as 'race' | 'gender', name: v })}</span>;
-}
-const noticeName = (key: string, v: string): string => (key === 'skill' ? v : key === 'race' ? raceLabel(v) : gendersWord(v).charAt(0).toUpperCase() + gendersWord(v).slice(1));
-function NoticeRow({ s, cs, send, n }: { s: GameState; cs: Choice[]; send: Send; n: (typeof NOTICES)[number] }) {
+function WantedRow({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [at, setAt] = useState<HTMLElement | null>(null);
-  const picks = cs.filter(c => c.cmd.t === n.t && (c.cmd as Record<string, unknown>)[n.key]), stop = byId(cs, n.stop);
+  const picks = cs.filter(c => c.cmd.t === 'innSeek' && c.cmd.skill), stop = byId(cs, 'skx');
   if (!picks.length && !stop) return null;
-  const b = s.base.buildings.Inn, now = (n.key === 'skill' ? b?.seek : n.key === 'race' ? b?.seekRace : b?.seekGender) ?? null;
+  const now = s.base.buildings[name]?.seek ?? null;
   return (
-    <div className="bs-seekline" data-testid={`inn-seek-${n.key}`}>
-      <span className="bs-seekwhat">{n.title}:</span>
-      {now ? <b className="bs-seeknow">{noticeIcon(n.key, now)} {noticeName(n.key, now)} <span className="bs-seekodds">{Math.round(P.tickets.strength[n.strength()] * 100)}%</span></b> : <span className="bs-seeknow off">any</span>}
+    <div className="bs-seekline" data-testid="inn-seek-skill">
+      <span className="bs-seekwhat">Skill:</span>
+      {now ? <b className="bs-seeknow"><SkillIcon skill={now} /> {now} <span className="bs-seekodds">{Math.round(P.tickets.strength[P.quest.innSeekStrength] * 100)}%</span></b> : <span className="bs-seeknow off">any</span>}
       <span className="bs-seekbtns">
-        <button type="button" className="btn small go" data-testid={`inn-seek-pick-${n.key}`} onClick={e => setAt(e.currentTarget)}>{now ? 'Change ▸' : `Name a ${n.title.toLowerCase()} ▸`}</button>
+        <button type="button" className="btn small go" data-testid="inn-seek-pick-skill" onClick={e => setAt(e.currentTarget)}>{now ? 'Change ▸' : 'Name a skill ▸'}</button>
         {stop && <ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn>}
       </span>
-      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={`Look for a ${n.title.toLowerCase()}`} testid={`inn-seek-pop-${n.key}`}>
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title="Look for a skill" testid="inn-seek-pop-skill">
         <div className="jb-picks bs-seekpicks">{picks.map(c => {
-          const v = (c.cmd as Record<string, unknown>)[n.key] as string;
-          return <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}>{noticeIcon(n.key, v)}<span className="jb-pname">{noticeName(n.key, v)}</span></button>;
+          const v = (c.cmd as { skill: string }).skill;
+          return <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}><SkillIcon skill={v} /><span className="jb-pname">{v}</span></button>;
         })}</div>
       </Popover>
     </div>
   );
 }
-function WantedNotice({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const open = NOTICES.filter(n => cs.some(c => c.cmd.t === n.t));
-  if (!open.length) return null;
+/**
+ * D-1068: the Kin notice (the Inn's and the Captive Market's), once bought: a Toggle per race and gender (rc / gd), the scope (its own
+ * Unknowns or every one of its kind: ksa / kso) and, with the Sharp or Exact notice, the strength (kst). The engine's lines say what it does.
+ */
+function KinRow({ cs, send }: { cs: Choice[]; send: Send }) {
+  const ticks = cs.filter(c => c.cmd.t === 'kinTick'), scope = cs.find(c => c.cmd.t === 'kinScope'), sts = cs.filter(c => c.cmd.t === 'kinStrength');
+  if (!ticks.length) return null;
+  const toggle = (axis: 'race' | 'gender') => ticks.filter(c => (c.cmd as { axis: string }).axis === axis).map(c => {
+    const cmd = c.cmd as { value: string; on: boolean };
+    const name = axis === 'race' ? raceLabel(cmd.value) : gendersWord(cmd.value).charAt(0).toUpperCase() + gendersWord(cmd.value).slice(1);
+    return <Toggle key={c.id} on={!cmd.on} icon={leanIcon({ group: 'Trait', kind: axis, name: cmd.value })} c={c} send={send} tip={[name, c.label]} />;
+  });
+  const all = scope ? !(scope.cmd as { all: boolean }).all : false;
   return (
-    <Panel title="Wanted notice" icon="📜" testid="inn-seek">
-      {open.map(n => <NoticeRow key={n.t} s={s} cs={cs} send={send} n={n} />)}
-      <p className="note" data-testid="inn-seek-now">Name one and each recruit is likely to have it: {open.map(n => `${n.title.toLowerCase()} ${timesText(n.strength())}`).join(', ')}. Free: the star odds stay as they are.</p>
+    <>
+      <div className="bs-seekline" data-testid="kin-race"><span className="bs-seekwhat">Races:</span><span className="bs-toggles">{toggle('race')}</span></div>
+      <div className="bs-seekline" data-testid="kin-gender"><span className="bs-seekwhat">Genders:</span><span className="bs-toggles">{toggle('gender')}</span></div>
+      <div className="bs-seekline" data-testid="kin-scope">
+        <span className="bs-seekwhat">On:</span><b className="bs-seeknow">{all ? 'every Unknown of its kind' : 'its own only'}</b>
+        {scope && <span className="bs-seekbtns"><ChoiceBtn c={scope} send={send} kind="small">{all ? 'Own only' : 'Every one'}</ChoiceBtn></span>}
+      </div>
+      {sts.length > 0 && <div className="bs-seekline" data-testid="kin-strength">
+        <span className="bs-seekwhat">Lean:</span>
+        <span className="bs-seekbtns">{sts.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{Math.round(P.tickets.strength[(c.cmd as { strength: 'likely' }).strength] * 100)}%</ChoiceBtn>)}</span>
+      </div>}
+    </>
+  );
+}
+function WantedNotice({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
+  if (!cs.some(c => c.cmd.t === 'innSeek' || c.cmd.t === 'kinTick')) return null;
+  return (
+    <Panel title="Notices" icon="📜" testid="inn-seek">
+      <WantedRow s={s} name={name} cs={cs} send={send} />
+      <KinRow cs={cs} send={send} />
+      {looksLines(s, name).map(l => <p key={l} className="note" data-testid="inn-seek-now">{l}</p>)}
+    </Panel>
+  );
+}
+/** D-1068: the Captive Market's candidate this week: its card back, star and level, its price (no markup) with Buy (cmb) and Let go (cmp). */
+function CaptiveSale({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const w = s.quest.captiveSale, buy = byId(cs, 'cmb'), pass = byId(cs, 'cmp');
+  return (
+    <Panel title="For sale this week" icon={KIND_ICON.captive} testid="captive-sale">
+      {w && !w.sold && w.ticket
+        ? <div className="bs-seekline">
+            <b className="bs-seeknow">{KIND_ICON.captive} {ticketShown(w.ticket)} · Lv {w.ticket.level}</b>
+            <span className="bs-seekbtns">
+              <ChoiceBtn c={buy} send={send} kind="small go" why={s.gold < w.price ? 'Not enough gold' : 'Not now'}>Buy 🪙{w.price}</ChoiceBtn>
+              <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
+            </span>
+          </div>
+        : <p className="note">{w?.sold ? 'Bought: it waits in Unknowns.' : 'Nobody for sale: a Slaver at work brings one captive a week (once the pens stand).'}</p>}
+      <p className="note">It costs what it would sell for: no markup.</p>
     </Panel>
   );
 }
@@ -246,7 +283,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'innRace', 'innGender'];
+const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'buyWare', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -405,7 +442,8 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
         {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />
-        {name === 'Inn' && <WantedNotice s={s} cs={cs} send={send} />}
+        {(name === 'Inn' || name === CAPTIVE_MARKET) && <WantedNotice s={s} name={name} cs={cs} send={send} />}
+        {name === CAPTIVE_MARKET && <CaptiveSale s={s} cs={cs} send={send} />}
         <Captives s={s} name={name} cs={cs} send={send} />
         {name === YARD && <WardPanel s={s} cs={cs} send={send} />}
         {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}

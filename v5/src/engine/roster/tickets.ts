@@ -16,11 +16,11 @@ import {
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
 
-export const STRENGTHS: readonly Strength[] = ['guaranteed', 'likely', 'probably', 'maybe'];
+export const STRENGTHS: readonly Strength[] = ['guaranteed', 'nearSure', 'veryLikely', 'likely', 'probably', 'maybe'];
 /** The strengths a ticket's budget deals, in the order of a budget row's `strength` weights (D-0946: Likely is given only). */
 const DEALT: readonly Strength[] = ['guaranteed', 'probably', 'maybe'];
 /** D-0466 item 2: the word a lean's chip shows. */
-export const STRENGTH_WORD: Record<Strength, string> = { guaranteed: 'Guaranteed', likely: 'Likely', probably: 'Probably', maybe: 'Maybe' };
+export const STRENGTH_WORD: Record<Strength, string> = { guaranteed: 'Guaranteed', nearSure: 'Near sure', veryLikely: 'Very likely', likely: 'Likely', probably: 'Probably', maybe: 'Maybe' };
 /** D-0466 item 2: the chance a lean applies (P.tickets.strength). */
 export const leanChance = (l: Pick<Lean, 'strength'>): number => P.tickets.strength[l.strength] ?? 0;
 
@@ -243,7 +243,7 @@ export const leanResultsText = (ls: readonly LeanResult[] | undefined, material 
   ls?.length ? ls.map(l => leanResultText(l, material)).join(' · ') : 'no leans';
 /** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
 /** Where an Unknown came from, in words for both UIs ("from the Forge"). */
-export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', forge: 'the Forge' };
+export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', forge: 'the Forge', captiveMarket: 'the Captive Market' };
 export const ticketFrom = (t: Pick<Ticket, 'from'>): string => TICKET_FROM[t.from] ?? t.from;
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'>): string => `${t.text} [${leansText(t.leans)}]`;
 /**

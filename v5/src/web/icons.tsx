@@ -10,7 +10,7 @@ import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
 import type { JobDef } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor,
+  P, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
@@ -45,7 +45,10 @@ export function StarRow({ n, size = 'sm', tip, focus = false }: { n: number; siz
 /** The strength badges (E-0127): read by shape and fill first, colour second: a solid shield with a check, a three-quarter pie in a ring, a two-fifths pie in a dashed ring. */
 export function StrengthIcon({ s }: { s: Strength }) {
   if (s === 'guaranteed') return <svg className="sv S-G" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.2 17.6 4.2V9.8c0 4.6-3.4 7.7-7.6 9-4.2-1.3-7.6-4.4-7.6-9V4.2Z" /><path className="ck" fill="none" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" d="M6.2 10.1l2.6 2.6 5-5.5" /></svg>;
-  if (s === 'likely') return <svg className="sv S-L" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="2.4" /><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 1 1 4.98 6.35Z" /></svg>; // D-0946: an 85% pie in a bold ring
+  if (s === 'likely' || s === 'veryLikely' || s === 'nearSure') { // D-0946, D-1068: the given strengths, a pie of their share in a bold ring
+    const f = P.tickets.strength[s], a = 2 * Math.PI * f, x = 10 + 6.2 * Math.sin(a), y = 10 - 6.2 * Math.cos(a);
+    return <svg className="sv S-L" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="2.4" /><path fill="currentColor" d={`M10 10V3.8A6.2 6.2 0 ${f > 0.5 ? 1 : 0} 1 ${x.toFixed(2)} ${y.toFixed(2)}Z`} /></svg>;
+  }
   if (s === 'probably') return <svg className="sv S-P" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="1.8" /><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 1 1 3.8 10Z" /></svg>;
   return <svg className="sv S-M" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeDasharray="2.6 1.9" /><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 0 1 13.64 15.02Z" /></svg>;
 }

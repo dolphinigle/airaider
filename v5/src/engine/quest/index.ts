@@ -11,8 +11,8 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { buyWare, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
-import { awayCost, buildingOutput, resting } from '../base';
+import { buyWare, captiveSale, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { CAPTIVE_MARKET, awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
@@ -141,6 +141,12 @@ export function questChoices(s: GameState): Choice[] {
     // D-0428: the pens screen sells its captives (the Market and Unknowns sell everything that sells)
     sellables(s).filter(x => sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
+  // D-1068: the Captive Market's candidate on its card: buy it (cmb, the buyWare command; no markup) or let it go (cmp)
+  if (s.phase === 'plan' && sc === 'building' && s.screen.id === CAPTIVE_MARKET && q.captiveSale && !q.captiveSale.sold) {
+    const w = q.captiveSale, o = wareOffer(s, w);
+    if (!o.why) out.push({ id: 'cmb', label: `Buy ${ticketShown(w.ticket!)} for ${o.price} gold (what it sells for)`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: 1 } });
+    out.push({ id: 'cmp', label: `Let ${ticketShown(w.ticket!)} go`, group: 'buy', cmd: { t: 'passCaptive' } });
+  }
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; with goods ticked, name one wanted good
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
     const t = q.target;
@@ -194,6 +200,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
       return;
     }
     case 'targetGood': q.target.good = cmd.good; ev.push({ t: 'info', text: cmd.good ? `War Room: next week's board carries ${cmd.good}.` : 'War Room: no wanted good.' }); return;
+    case 'passCaptive': if (q.captiveSale) { ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}: ${ticketShown(q.captiveSale.ticket!)} is let go.` }); delete q.captiveSale; } return; // D-1068
     case 'buyWare': if (!buyWare(s, cmd.ware, ev)) err(ev, 'Cannot buy that ware.'); return;
     case 'sell': if (!sellThing(s, cmd.kind, cmd.id, ev)) err(ev, 'That does not sell.'); return;
     default: err(ev, `quest: unknown command`);
@@ -219,6 +226,14 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
       tally(s, 'unknown');
       ev.push({ t: 'info', text: `The Inn${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(t)}.` });
     }
+  }
+  // D-1068: a staffed Captive Market (output last week) puts one captive Stranger up for sale at its sale value; last week's goes
+  delete s.quest.captiveSale;
+  const sale = captiveSale(s);
+  if (sale) {
+    s.quest.captiveSale = sale;
+    const seek = lookFor(s, CAPTIVE_MARKET);
+    ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(sale.ticket!)} for sale, ${sale.price} gold.` });
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
   // D-0406: Washed-Out Road halves the stall; the Travelling Merchant sets one up even with no Market, open to all
