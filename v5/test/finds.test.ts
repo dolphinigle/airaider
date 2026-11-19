@@ -37,7 +37,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     expect(ticketKinds(s)).toEqual(['recruit']);
     const { tickets } = boardTickets(s, 60);
     for (let i = 0; i < 60; i++) for (const w of restockMarket(s)) if (w.ticket) tickets.push(w.ticket);
-    expect(tickets.length).toBeGreaterThan(10); // D-1056: a T1 board deals few Unknowns (the recruits the manpower row needs)
+    expect(tickets.length).toBeGreaterThan(6); // D-1056: a T1 board deals few Unknowns (the recruits the manpower row needs; D-1073: one fewer from Lv 1's 4)
     expect(tickets.every(t => t.kind === 'recruit')).toBe(true);
     for (let k = 0; k < 40; k++) expect(['material', 'captive']).not.toContain(rungFor(s, k).kind);
   });

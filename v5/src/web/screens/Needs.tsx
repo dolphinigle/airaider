@@ -295,7 +295,7 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
 
 export function Needs({ s, cs, send, act, toast }: ScreenProps) {
   const tab = s.screen.id, ms = s.roster.mercs;
-  const list = [...NEEDS, ...(s.roster.thralls.length ? DREADS : [])];
+  const list = [...NEEDS, ...(s.roster.thralls.length || s.base.buildings['Prison'] ? DREADS : [])]; // the thralls' needs once the Prison stands, as the text UI and the engine's tabs
   const [shut, setShut] = useState<string | null>(null);
   useEffect(() => { setShut(null); }, [tab]);
   const openNeed = (n: string) => {
