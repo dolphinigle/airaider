@@ -89,7 +89,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- time and progress (designer)
   PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier
-  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's expected surplus
+  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's spendable surplus (its gold and materials); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)
   GOODS_SHARE: 1 / 3,                                        // the goods part of a purchase's price (designer's example: "33 gold can be 20 gold + 1 wood"); Claude's
@@ -112,7 +112,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // UNKNOWN_STAR ([1, 3, 4, 5]) deleted (D-1055): the star expected at each tier is derived from RELIC_ANCHORS
   // the designer (D-0808): "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."
   MATERIAL_WEEKS: 3,                                         // Claude's midpoint of the designer's 2-4 weeks: a Material drop every 3 weeks from T2 (D-1056)
-  UNKNOWN_PER_LEVEL: 0.25, // moved, D-1055: 0.15 -> 0.25: with the Unknown drops out of the spendable surplus a 1★ Unknown at Lv 3 was worth 2.2 T1 purchases (the fit's indicator); an Unknown's worth rises 25% a level; its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
+  UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept; D-1055's 0.25 was fitted to interim prices, reverted D-1057); its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,
@@ -126,7 +126,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   LV1_QUESTS: 2,
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   OLD_WP_PER_LEVEL: 0.35,
-  OLD_INN_ROW: 1,                                            // D-0300 (sketch): the Inn's star row rose one a point of its output, at the old 0.35 base WP a level; written x INCREMENT / OLD_WP_PER_LEVEL (D-1055)                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
 };

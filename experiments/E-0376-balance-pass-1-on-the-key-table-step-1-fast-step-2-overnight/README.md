@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056, D-1057, D-1058]
 commit:
 ---
 
@@ -350,6 +350,19 @@ No collapse: the manpower matches the paper at week 15, Morale holds, and gold f
 | 15 | Lv 4 ×6 (sum 24), held 26 / ~31, Morale 17.2 a merc | 5 mercs (Lv 3/3/4/3/2, sum 15), held 24 / 12, gold 29, Morale 13.6; office built |
 
 Week 5 matches the paper. From week 10 the run is about a level behind, with one merc fewer at week 15. Not yet reproduced on paper; the next round starts there.
+
+### Round 5, the table smoothed, the second audit, the whole surplus (Opus, 2026-11-19; paper only, no game runs): D-1057, D-1058
+
+- **Morale to reach Lv 1-21:** 0 2 7 12 17 23 29 36 43 50 57 65 75 85 96 107 118 137 156 175 194. It is the greatest convex minorant of what a merc gets; its steps never shrink: 2 5 5 5 6 6 7 7 7 7 8 10 10 11 11 11 19 19 19 19.
+- **Progress a week, Lv 1-21:** 0.68 3.66 4.99 6.38 7.82 9.31 11.39 13.65 16.09 18.72 21.53 68.57 78.81 89.71 101.27 119.29 237.51 271.52 307.33 344.90 344.90. This is the whole quest surplus + ½ of it (D-1058); no dip at Lv 7.
+- **The other columns:**
+  - Prices are the tier's: 2.5 / 10.7 / 89.7 / 614.7 WP.
+  - Manpower rises with growing steps inside a span.
+  - XP is monotone.
+  - Morale WP a merc and Prestige are monotone staircases at whole hires.
+- **The second audit's items:** in D-1057.
+
+`--check` clean, `--trace` 0 unsourced. Suite 952 passed, 71 skipped (fixtures: finds' kind shares, quest's consumable inside the budget). Golden regenerated once.
 
 ## Verdict
 

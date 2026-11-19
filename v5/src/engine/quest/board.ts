@@ -12,7 +12,7 @@ import { power } from '../fight';
 import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
 import { activeNodes, buildingEff, goodValue, ownGoods, rungsPaid, treeOf } from '../base';
 import { questStamp } from '../events/read';
-import { dropItem } from '../inventory';
+import { dropItem, itemGold } from '../inventory';
 import { checkChance } from './run';
 import { arsenalE } from './items';
 
@@ -328,7 +328,8 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  */
 function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: readonly string[]): void {
   const drops: Drop[] = [];
-  let left = Math.max(0, q.budget - checksNet(q)); // D-1055: the checks' expected net first, inside the budget
+  // D-1055: the checks' expected net first, inside the budget; D-1057: the consumable a hard or nightmare win brings too, at its gold value
+  let left = Math.max(0, q.budget - checksNet(q) - itemIn(q));
   if (wanted) { drops.push(wanted); left -= wanted.value; q.targeted = true; }
   const goods = dropGoods(s);
   for (let i = drops.length; i < (P.quest.drops[q.difficulty] ?? 1); i++) {
@@ -431,5 +432,7 @@ export const checksNet = (q: Quest): number =>
   Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'check' ? n.pass.amount * P.quest.checkAt - (n.fail.kind === 'shrink' ? n.fail.amount : 0) * (1 - P.quest.checkAt) : 0), 0));
 /** Sum of a quest's drop values, gold and its checks' expected net: equals its budget as generated (quests.md checklist 4; D-1055). */
 export const questValue = (q: Quest): number =>
-  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q);
+  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q) + itemIn(q);
+/** D-1057: the share of the budget a hard or nightmare win's consumable takes: its gold value, at most what the checks leave. */
+const itemIn = (q: Quest): number => (q.itemDrop ? Math.min(itemGold(q.itemDrop), Math.max(0, q.budget - checksNet(q))) : 0);
 export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens

@@ -12,10 +12,10 @@ const cap = s => s[0].toUpperCase() + s.slice(1);
 export const BLOCKS = {
   'key-table': D => md(['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = consumption', 'Morale share (T1: the walkthrough\'s draw)', 'Prestige share', 'Surplus share = stock carried (T1; under 0 the opening stock pays; the purchases\' goods part is the quest\'s materials, D-1054)', 'Morale WP', 'Morale buildings\' Effectiveness', 'Morale staff WP (at it)',
     'Prestige WP', 'Prestige goods WP (its toggles)', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale WP a merc', 'Morale to reach this level (shown)', 'Weekly quest', 'Quest surplus on a win',
-    'Quest surplus expected', 'Side incomes (½ the quest surplus)', 'Progress WP a week', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP)', 'Price of a purchase (gold)', 'Multiplier the 25% check needs', 'Weeks at the level', 'Week reached'],
+    'Quest surplus expected', 'Side incomes (½ the quest surplus)', 'Progress WP a week (spendable + side incomes + the Unknowns\' worth)', 'Of it spendable (buys the purchases)', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP, its tier\'s one price)', 'Price of a purchase (gold)', 'Multiplier the 25% check needs', 'Weeks at the level', 'Week reached'],
   D.rows.map(r => [r.L, `T${r.tier}`, pct(r.eff), f(r.p, 2), f(r.gap, 2), r.m, f(r.company), pct(r.share), pct(r.pShare), pct(r.sShare), f(r.morale), pct(r.mEff), f(r.mStaffWp), f(r.prestige), f(r.pGoods), r.squad, f(r.producers), r.mStaff, f(r.pStaff),
     r.pStaff <= T.PRESTIGE_BUILDINGS ? `${f(r.pStaff)} of ${T.PRESTIGE_BUILDINGS} = ${pct(r.pStaff / T.PRESTIGE_BUILDINGS)}` : `all ${T.PRESTIGE_BUILDINGS} + ${f(r.pStaff - T.PRESTIGE_BUILDINGS)} second Gladiator place`,
-    f(r.moraleMerc, 2), D.morale.forLevel[r.L], cap(r.wq.d), f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progress), pct(r.progress / r.company), f(r.per, 2), f(r.price), Math.round(r.price * T.WP_TO_GOLD),
+    f(r.moraleMerc, 2), D.morale.forLevel[r.L], cap(r.wq.d), f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progressAll), f(r.progress), pct(r.progressAll / r.company), f(r.per, 2), f(D.priceWp[r.tier - 1]), D.priceGold[r.tier - 1],
     `${f(r.needMult, 2)}x (has ${r.wq.mult}x)`, f(D.weeks[r.L - 1]), Math.round(D.reach[r.L - 1])])),
 
   quests: D => md(['Quest', 'Threat Lv', 'Merc WP', 'Mercs', 'Mercs x WP', 'Items', 'Multiplier', 'Budget (WP)', 'Gold', 'Items\' share', 'Of the company\'s week', 'Win odds', 'Surplus on a win', 'Surplus expected', 'Pay: Morale goods (1x) / build materials / gold (D-1049, D-1054)'],
@@ -98,12 +98,12 @@ export const BLOCKS = {
 
   misc: D => { const m = D.misc, u = D.unknown; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
-    ['A tile', `${D.tileGold} gold, each next x the engine's growth`, `the tiles a level asks (one a producer) cost one T1 purchase at Lv ${T.TIER_MID[0]}: ${D.tiles.map(t => `Lv ${t.L} ${t.tile} g a tile, ${f(t.purchases)} purchases a level`).join('; ')}`],
+    ['A tile', `${D.tileGold.join(' / ')} gold by the building's build tier, each next x${D.tileGrowth}`, `the tiles a level asks (INCREMENT of a tile a producer) cost the same share of a level's purchases in every tier (T1's: one purchase): ${D.tiles.map(t => `Lv ${t.L} ${t.tile} g a tile, ${Math.round(t.purchases * 100)}% of a level's purchases`).join('; ')}`],
     ['An Unknown\'s worth', `${u.base} x ${u.perHalfStar}^(half stars over 1★) x (1 + ${u.perLevel} a level) gold`, `about one purchase of its tier (least squares): ${[1, ...Object.keys(T.RELIC_ANCHORS).map(Number).sort((a, b) => a - b).map(L => T.RELIC_ANCHORS[L].star)].map((st, i) => `${st}★ at Lv ${T.TIER_MID[i]} ${Math.round(u.at(st, T.TIER_MID[i]))} (${D.priceGold[i]})`).join(', ')}`],
     ['Training', `${m.trainXpPerWp} skill XP a point of the Trainer's output; ${m.traineeXp} merc XP a point of the Pit's`, `a Trainer's week buys what a purchase buys: a T2 tier step pays back in ${f(m.trainPayback)} weeks, so a skill level is worth that many weeks of its +1 base WP`],
     ['An injury\'s treatment', `${m.healFee.perLevel} gold a level`, `${pct(T.HEAL_WEEKS)} of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay`],
     ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'one basic need of the five; the T1 walkthrough\'s home cover is 100% (the opening stock), so a company playing the table is never short'],
-    ['The Inn\'s row', `+1 a ${f(1 / m.innRowPerOutput, 1)} points of output`, 'the old pace by level (base WP rose from 0.35 to 1 a level)'],
+    ['The Inn\'s row', `+1 a ${f(1 / m.innRowPerOutput, 1)} points of output`, 'the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8"'],
     ['The Forge\'s need', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
     ['A trait\'s old Morale point', `${pct(T.TRAIT_SHARE)} of the Morale to reach the merc's next level`, 'D-0298\'s ±1 / ±2 points on a level step of about 10 (D-1054): a gloomy merc lags a level\'s item, never for good'],
     ['A Blessed relic\'s Morale', m.traitScale, 'half a tier-1 item\'s Morale (one old point at T1 size; a bonus, it blocks nobody)'],
