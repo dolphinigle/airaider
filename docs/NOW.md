@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1063, E-0378 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1065, E-0378 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -20,9 +20,12 @@
 
 ## Next
 
-1. **The designer's playtest of the new game,** then the Thrall master design. The seed-3 auto-player run lagged the paper by about a level at week 15. The designer, verbatim: "you can debug the lag once you done balancing and i playtest it".
-2. **Design the Thrall master system (design, not balance).** The designer's direction, verbatim (D-1060): "have tharllmaster WP determines the total WP of the thralls that it can handle. so for example, when the thralls are low leveld, a high level thrallmaster can handle many. an underleved thrallmaster could barely even handle one. but when they ar ethe same (aka in balancer), then the ratio is 1 thrallmaster to 4 thralls." Also: "the \"tranlsastion from wp to thralls it can handle\" needs a design. the concept is that but the design needs to work." The open points: which WP counts, how a shortfall applies, whether several masters pool, what both UIs show. Not coded: the engine keeps one master per four thralls (D-0816).
-3. **Then code it and balance it** on the peg (the balance needs no separate thrall targets: thralls are pegged to mercs).
+1. **Build the thrall rework (designed 2026-11-19: D-1063, D-1064; the Production Chains artifact v178 holds the goods).** The designer, verbatim: "ok save and record, then ready for /compact. after that you can go ahead and implement, balance etc". On its own branch and worktree, Opus builders:
+   - the Captive Quarters become the **Prison** (cells and the captives' pens, mirroring the Dormitory); the **Torture Chamber** holds unlimited Thrall master places and serves no need: **Control** = 4 x the masters' WP at its Effectiveness, against the thralls' summed **Defiance** (the key table's Merc WP at each thrall's earned level); short, every thrall's Terror x Control / Defiance; its toggles hides / iron / spirit essence;
+   - three thrall needs replace Keep and Discipline: **Food** (Thrall Mess, new), **Discipline** (Discipline Yard, the old Chamber's goods), **Wellbeing** (Captive Yard, keeps the Warden); 2/4/4/4 items a need (D-1064's table); thralls never leave;
+   - the cell relic acts as the room relic with Terror; research: Prison → Torture Chamber → Captive Yard, the Thrall Mess / Discipline Yard / Training Pit under the Prison; both UIs; the auto-player staffs masters until Control covers Defiance.
+2. **Then balance it on paper** (balance.md section 0: derive, no benching): the Terror table from goods only; the dread slices at 6/18/30/42 options, U = a merc's Morale goods + staff service + wage (D-1064); the Torture Chamber's Effectiveness on the row; the cell relic per point; `--check`'s 4/3 peg read through Control.
+3. **Then the designer's playtest of a NEW GAME.** After it, debug the auto-player's lag (seed 3 about a level behind the paper at week 15; the designer: "you can debug the lag once you done balancing and i playtest it").
 4. **Then step 2** (only when the designer says): the fast simulation on the key table, E-0372's quest-mod misses, BT-015 to BT-018, the 71 skipped tests.
 5. **Then feature completion.**
 
