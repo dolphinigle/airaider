@@ -452,7 +452,7 @@ function endChoice(s: GameState): Choice {
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
     ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
     ...(forge ? [forge] : []),
-    ...(controlWarning(s) ? [controlWarning(s)] : []), // D-1063: the thralls' Defiance over Control
+    ...(controlWarning(s) ? [controlWarning(s).replace(/\.$/, '')] : []), // D-1063: the thralls' Defiance over Control
     ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),
