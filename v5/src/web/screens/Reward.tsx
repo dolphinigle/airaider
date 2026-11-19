@@ -51,17 +51,14 @@ function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   const mine = new Set(run.banked.tickets.map(t => t.id));
   const rare = new Set(rareDrops(run.banked.tickets).map(x => x.ticket.id));
   const waiting = s.roster.tickets.filter(t => !mine.has(t.id) && rv(t.id));
-  const pp = run.payParts, wipe = run.result === 'wipe' ? 'the wipe cut, ' : '';
-  const goldTip = ['Gold paid home', `🪙 ${run.banked.gold} banked on the road`,
-    ...(pp ? [pp.pay !== run.banked.gold ? `🪙 ${pp.pay} after ${wipe}the squad's CHA and traits` : null,
-      pp.asGoods > 0 ? `− ${pp.asGoods} paid as goods (what the company ate last week)` : null,
-      pp.asMaterials > 0 ? `− ${pp.asMaterials} paid as build materials` : null,
-      `🪙 ${paid} in gold`]
-      : [paid !== run.banked.gold ? `🪙 ${paid} after ${wipe}the squad's CHA and traits` : null])];
+  const po = run.payout;
+  const goldTip = ['Gold paid home', `🪙 ${run.banked.gold} banked on the road`, po && po.omens !== 1 ? `× ${po.omens} Favourable Omens` : null,
+    po ? `× ${po.cha.toFixed(2)} the squad's CHA and traits` : null, `🪙 ${paid} in gold`, 'the finds beside it come home whole, as the card dealt them'];
   return (
     <div className="rw-loot" data-testid="loot">
       <span className="k-chip lg t-gold rw-gold" role="img" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>
-      {Object.entries(run.banked.goods).map(([g, n]) => <Chip key={g} icon={<GoodIcon good={g} />} n={n} tip={[g, 'brought home']} />)}
+      {po && Math.abs(po.cha - 1) > 1e-6 && <span data-testid="reward-cha"><Chip size="sm" icon="💖" text={`CHA × ${po.cha.toFixed(2)}`} tone={po.cha >= 1 ? 'ok' : 'bad'} tip={["The squad's CHA and traits", `× ${po.cha.toFixed(2)} on the gold`]} /></span>}
+      {Object.entries(run.banked.goods).map(([g, n]) => <span key={g} data-testid="reward-pay-good" data-good={g}><Chip icon={<GoodIcon good={g} />} n={n} text={g} tip={[`${n} ${g}`, 'part of the reward: a build material']} /></span>)}
       {run.banked.tickets.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} rare={rare.has(t.id)} />)}
       {more && waiting.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} />)}
       {waiting.length > 0 && <span data-testid="waiting"><Chip icon="🎴" n={waiting.length} text={more ? 'waiting ▴' : 'more waiting ▸'} onClick={() => setMore(x => !x)}

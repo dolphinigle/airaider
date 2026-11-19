@@ -9,7 +9,7 @@ import { GOODS } from '../src/engine/data';
 import { autoPick } from '../src/cli/policy';
 import { checkChance, makeBoard, questBudget } from '../src/engine/quest';
 import { boardSquad } from '../src/engine/quest/board';
-import { NEED_OF, liftDims, makeBuilding, needItems } from '../src/engine/base';
+import { NEED_OF, goodValue, liftDims, makeBuilding, needItems } from '../src/engine/base';
 import { applyEff } from '../src/engine/base/rules';
 
 /** Play the auto-player until `week` (plan phase of that week). */
@@ -44,9 +44,9 @@ describe('E-0039 r5: checks', () => {
     for (const q of qs) for (const [a, b] of P.quest.modApart) expect(q.mods.includes(a as never) && q.mods.includes(b as never)).toBe(false);
   });
 
-  it('a goods bundle is at most the goods share of the medium\'s budget, whatever the difficulty', () => {
+  it('a material slot is at most the slots\' half of its card, or one unit (the designer, 2026-11-20: half a card is gold)', () => {
     for (const q of qs) for (const n of q.nodes) if (n.drop?.kind === 'goods' && !q.targeted)
-      expect(n.drop.value).toBeLessThanOrEqual(P.quest.goodsBudgetShare * questBudget(s, q.size, 'medium', q.wp) + 0.5); // the value is rounded
+      expect(n.drop.value).toBeLessThanOrEqual(Math.max(q.budget / 2 + 0.5, Math.round(goodValue(n.drop.good) * P.base.wpToGold))); // the value is rounded
   });
 });
 

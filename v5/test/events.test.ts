@@ -1,6 +1,6 @@
 // D-0406: weekly events (docs/design/events.md): the tables, the director's schedule, every event kind's effect, Need Met Free,
 // the work-output exemption, determinism and the banner.
-import { beforeAll, afterAll, describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
@@ -13,9 +13,6 @@ import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
 // D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
 // whole pay in gold (quest.test's D-1049 test pins the split)
-const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) }, MS = [...P.quest.materialShare];
-beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; });
-afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; P.quest.materialShare = MS; });
 
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };

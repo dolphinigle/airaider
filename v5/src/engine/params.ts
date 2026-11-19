@@ -726,6 +726,14 @@ innRows: [
     goodsShare: { easy: 0.59, medium: 0.59, hard: 0.56, nightmare: 0.55 }, // balance-numbers.md "quests": the 1x part of the expected pay in Morale goods: 1 / (mult x (odds + (1 - odds) x a loss's banked share)), D-1055; was { easy: 0.6, medium: 0.63, hard: 0.63, nightmare: 0.67 }
     materialShare: [0.31, 0.35, 0.36, 0.43], // balance-numbers.md "quests": of the gold a quest pays after its 1x part, the share paid in its tier's build materials: the tree purchases' goods part less the goods drops' slice, over that gold, at the tier's middle row (D-1058); was [0.54, 0.88, 0.59, 0.53]
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
+    // the designer, 2026-11-20 ("reserve 50% for gold. then, other 50% you should vary ... and make 100% using gold"): half a card's value
+    // is gold; the other half is its drop slots (P.quest.drops), each dealt one kind by these weights, by the tier of the quest's level
+    // (index tier - 1): 'material' one named build material of its tier in whole units, 'unknown' one Unknown, 'gold' that slot in gold.
+    // Placeholders until the paper derives them
+    slotKinds: [
+      { material: 0.4, unknown: 0.3, gold: 0.3 }, { material: 0.4, unknown: 0.3, gold: 0.3 },
+      { material: 0.4, unknown: 0.3, gold: 0.3 }, { material: 0.4, unknown: 0.3, gold: 0.3 },
+    ] as { material: number; unknown: number; gold: number }[],
   },
 
   // ------------------------------------------------------------ the fight (combat.md, D-0293–D-0297, D-0306, D-0315; balance.md "Foes")

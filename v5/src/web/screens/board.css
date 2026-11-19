@@ -75,6 +75,9 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-drops { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
 .qb-drop { display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-xs) var(--mono); }
 .qb-drop > span:first-child { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
+.qb-drop b { color: var(--ink); }
+.qb-dkind { margin-left: 2px; font: 600 var(--t-xs) var(--body); }
+.qb-qgold .qb-drop { margin-left: var(--s1); }
 .qb-risk { margin-left: auto; display: inline-flex; align-items: center; gap: var(--s2); }
 .qb-risk .k-chip .k-ic { font-size: var(--i-md); }
 .qb-risk .k-chip { background: var(--panel); }

@@ -4,7 +4,7 @@
 
 import type { Drop, GameState } from '../types';
 import { estimateQuest } from '../fight';
-import { easedNext, gateChance, questGold } from '../quest';
+import { dropWords, easedNext, gateChance, questGold } from '../quest';
 import { ticketShown } from '../roster/tickets';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
@@ -65,7 +65,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
     title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q),
     fights: q.nodes.filter(n => n.kind === 'fight').length, checks: q.nodes.filter(n => n.kind === 'check').length,
     win: est.win, gate: gateChance(s, q, sq), hurt: est.hurt, dies: est.dies, drops,
-    dropWords: drops.map(d => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket))),
+    dropWords: drops.map(dropWords),
   } : null;
   return {
     quest,
