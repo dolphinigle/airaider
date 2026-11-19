@@ -29,6 +29,7 @@ The designer, verbatim, in order (2026-11-19):
 - "ok just keep it simple then. Food, Discipline, Wellbeing."
 - "Prison, Torture Chamber, (food one should not be kitchen stuff, rather, its place where thralls eat, so name it such). Discipline Yard maybe? for discipline? Captive Yard is good. Training Pit good. Colosseum good."
 - On Claude's "Thrall Mess": "ok Thrall Mess good."
+- After the compact, as the build started: "same with most buildings the torture chamber should have repeatable upgrades too yea?" (Claude: yes; the Thrall master places are a repeatable slot node, +1 a click at goods and gold with no Prestige, as every unlimited Job, D-0455; and gold levels at T4, as every building.)
 
 1. **The buildings** (designer's names):
 
