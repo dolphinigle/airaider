@@ -102,6 +102,7 @@ export const HABITS = {
   // the Market aside) and a need item a top buy that the gold is saved for: seed 3's two gloomy starters (Diligent, Depressive) sat at Lv 1
   // for 12 weeks while the gold went to a Laborer slot, the Market and a water yield, the Tavern researched and never built
   moraleWallPush: 45,
+  officeBuildPush: 100,   // E-0376 round 5: the researched Contracts Office's build, above the Morale wall (137) and the winter pinch
   stockWeeks: 8,          // a good with this many weeks of use in stock needs no more workers
   saveWeeks: 6,           // saves for the top goal (skips cheaper buys of the currency it lacks) if it is this close
   squadPool: 6,           // the squad is the best combination of this many top fighters (by Power) for the quest
@@ -2351,6 +2352,10 @@ export function candidates(s: GameState): Candidate[] {
     // E-0376 round 5 gate: the board's Medium card is the row's weekly quest in T1-T2 (balance-numbers.md key table), so saving for another
     // goal never holds its upgrade back (seed 3 quested easy for 15 weeks while its gold waited on other goals)
     if (c.node === MEDIUM_NODE) c.serves = true;
+    // E-0376 round 5 (D-1050's WALK_OFFICE: the walkthrough builds the Contracts Office at Lv 2 and counts its side incomes, about 40% of T1's
+    // progress): once researched, its build ranks above the Morale and winter buys and is saved for (seed 3 researched it in week 2 and never
+    // built it, one purchase a week against the paper's two)
+    if (c.kind === 'build' && c.building === 'Contracts Office') { c.score += HABITS.officeBuildPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
     // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
     if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
@@ -2578,6 +2583,7 @@ export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] 
  * D-0471: every buy but a leave maker and the pinch's source also keeps the pinch's next source's gold (pinchGold).
  */
 function keepGold(s: GameState, c: Candidate): number {
+  if (c.kind === 'build' && c.building === 'Contracts Office') return 0; // E-0376 round 5: the income building comes before the leave makers' and the pinch's keep
   const fb = foodBaseGoal(s), foodBuild = (c.kind === 'build' || c.kind === 'research') && foodBaseDue(s).has(c.building);
   if (leaveMaker(s, c)) return 0;
   const next = leaveSource(s, c) ? 0 : pinchGold(s); // W1 review 3 (D-0471): the pinched ration's next source's gold

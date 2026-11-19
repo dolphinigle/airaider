@@ -337,6 +337,20 @@ No collapse: the manpower matches the paper at week 15, Morale holds, and gold f
 - The walkthrough counts the office's side incomes from Lv 2: about 40% of T1's progress (Lv 3: side 1.7 of 4.0 WP). Without them the run bought about 1 purchase a week against 2.
 - Next, not done (the one run is spent): the auto-player's office build, as the walkthrough buys it.
 
+### Round 5, the office habit and the final confirming run (Opus, 2026-11-19)
+
+**The habit** (`cli/policy.ts`): once researched, the Contracts Office's build ranks above the Morale and winter buys (`officeBuildPush` 100), it is saved for, and no keep holds its gold, as the walkthrough builds it at Lv 2 (`WALK_OFFICE`). Policy, replay and contracts tests pass; the golden was regenerated (60 weeks, no seed stuck).
+
+**The final confirming run** (seed 3, 15 weeks):
+
+| Week | Paper | Run |
+|---|---|---|
+| 5 | Lv 2 ×4 (sum 8), held 15 / ~11 | 4 mercs, sum 8, held 18 / 8, gold 13 |
+| 10 | Lv 3 ×5 (sum 15), held 20.5 / ~22 | 5 mercs, sum 11, held 18 / 12, gold 14 |
+| 15 | Lv 4 ×6 (sum 24), held 26 / ~31, Morale 17.2 a merc | 5 mercs (Lv 3/3/4/3/2, sum 15), held 24 / 12, gold 29, Morale 13.6; office built |
+
+Week 5 matches the paper. From week 10 the run is about a level behind, with one merc fewer at week 15. Not yet reproduced on paper; the next round starts there.
+
 ## Verdict
 
 ## Next
