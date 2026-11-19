@@ -266,3 +266,4 @@ Rules:
 - **Can a markup make home goods the norm?** (E-0364, D-0916)
 - **Why do Squads of three cost 3-5 rungs by week 120?** (E-0367, D-0940)
 - **The auto-player never builds the Shrine, so charms come only from the Market.** (E-0373, D-1009)
+- **AI music: pre-made instrumental loops are viable.** Eleven Music is the cleanest route (licensed training, API); Suno sounds best but has no API and faces lawsuits; Udio cannot export; ACE-Step 1.5 is the open fallback. Quality has not been heard yet (E-0377)
