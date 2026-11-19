@@ -205,7 +205,14 @@ function deriveOnce(C) {
   // less a quarter of a Thrall master's week) / the T1 dread options; a tier's item = that x P(mid_t) / P(mid_1) (MORALE_PEAK retired)
   th.masterShare = T.TIER_MID.map(L => (BASE(L) * (1 + row(L).mEff)) / T.THRALLS_PER_MASTER);
   th.goodsAtPeak = T.TIER_PEAK.map(L => row(L).moraleMerc - (BASE(L) * (1 + row(L).mEff)) / T.THRALLS_PER_MASTER);
-  th.x1 = (mo.t1Made - th.masterShare[0]) / th.options[0].goods; // a choice (D-1057): over all T1 dread options (a thrall has no good out at the start, mercs divide by the 4 drawn)
+  // D-1059 (the designer: "thralls should work by PEGGING them to merc. they are merc alternative"): a fair alternative nets a producer's
+  // company the same WP per point of manpower. A merc takes 1 point and nets its work less its Morale goods and its wage; a thrall takes
+  // base.thrallHousing (D-0843) and nets its work less its Terror goods and a quarter of a Thrall master's week (D-0816). So a thrall's
+  // Terror goods at the T1 middle row = work - master share - housing x (work - the merc's Morale goods - wage); over the T1 dread options
+  // (a choice, D-1057: a thrall has no good out at the start, a merc divides by the 4 drawn). The tiers scale by P(mid_t) / P(mid_1) as mercs'.
+  { const L = T.TIER_MID[0], r = row(L), m2 = row(T.TIER_MID[1]), wage = (T.WAGE_SHARE * m2.progress) / (m2.m * m2.base) * r.base, h = C.P.base.thrallHousing;
+    th.goodsMid = r.p - th.masterShare[0] - h * (r.p - mo.t1Made - wage);
+    th.x1 = th.goodsMid / th.options[0].goods; }
   th.inc = T.TIER_MID.map(L => th.x1 * (P(L) / P(T.TIER_MID[0])));
   th.max = th.options.map((o, i) => th.inc[i] * (o.goods + o.rooms));
   th.inc.forEach((x, i) => { if (!(x > 0)) bad('thralls', `T${i + 1}: a thrall's goods at the peak do not pass the lower tiers' maximum`, 'THRALLS_PER_MASTER'); });
@@ -357,13 +364,16 @@ function deriveOnce(C) {
   // evenly): the first games stood at 4 purchases and 14 Prestige for 15 weeks.
   pr.purchaseRaw = []; pr.tight = [];
   for (let i = 0, lower = 0; i < 4; i++) {
-    const lv = tierLevels(i + 1), n = D.count[i].holding * T.BOUGHT;
-    const per = lv.map((L, k) => ({ L, x: (pr.held[Math.min(L, T.MAX_LEVEL - 1)] - lower) / ((n * (k + 1)) / lv.length) })); // held at the next level's start (pr.held[L] is row L + 1)
+    const lv = tierLevels(i + 1), rate = (D.treePer[i] * D.count[i].holding) / D.count[i].all;
+    // D-1059: the holding purchases bought by the end of level k at the walkthrough's rate (the tree's purchases a week x the holding share)
+    // over the weeks so far, the grind's doubled Lv 20 included (by level count, T4's in use passed held at Lv 21: 4,959 against 4,802)
+    const wk = lv.map(L => D.weeks[L - 1]), tot = sum(wk);
+    const per = lv.map((L, k) => ({ L, x: (pr.held[Math.min(L, T.MAX_LEVEL - 1)] - lower) / (rate * sum(wk.slice(0, k + 1))) })); // held at the next level's start (pr.held[L] is row L + 1)
     const t = per.reduce((a, b) => (b.x < a.x ? b : a));
     pr.purchaseRaw.push(t.x); pr.tight.push(t.L);
-    lower += Math.round(t.x) * n;
+    lower += Math.max(1, Math.floor(t.x + 0.02)) * rate * tot;
   }
-  pr.purchase = pr.purchaseRaw.map(x => Math.round(x)); // D-1055: to the nearest whole Prestige (held is shown whole), no floor-up; an indicator flags a tier under ½
+  pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.floor(x + 0.02))); // D-1059: whole Prestige, never above the tightest level's (2% for rounding); 1 the least (T1's raw 0.99) // D-1055: to the nearest whole Prestige (held is shown whole), no floor-up; an indicator flags a tier under ½
   pr.purchase.forEach((x, i) => { if (pr.purchaseRaw[i] < 0.5) bad('prestige', `a T${i + 1} purchase would hold ${r2(pr.purchaseRaw[i])} Prestige`, 'PRESTIGE_STAFF or BOUGHT'); });
   pr.purchase.forEach((x, i) => { if (i && x <= pr.purchase[i - 1]) bad('prestige', `a T${i + 1} purchase holds ${x} Prestige, not more than a T${i} one`, 'PRESTIGE_STAFF'); });
   pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + lerp(T.TOGGLES, T.MAX_LEVEL)));
@@ -561,6 +571,7 @@ function deriveOnce(C) {
           held: (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, inUse: cumPres, share: r.share, pShare: r.pShare, sShare: r.sShare, limit: pr.limitAt[L - 1] }; });
     }
     D.walk2 = D.walks[2]; }
+  for (const w of [...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]]) if (w.inUse > w.held + 1e-6) bad('prestige', `Lv ${w.L}: Prestige in use ${Math.round(w.inUse)} over held ${Math.round(w.held)} on the walkthrough`, 'the Prestige a purchase holds');
 
   // ---------------------------------------------------------- 11. the Contracts Office, from the peg (pinned at each tier's middle level)
   D.office = D.mid.map((r, i) => {
@@ -588,7 +599,11 @@ function deriveOnce(C) {
     const d = det(A), coef = [0, 1, 2].map(k => det(A.map((row, i) => row.map((v, j) => (j === k ? y[i] : v)))) / d);
     ef.relicByStar = [1, 2, 3, 4, 5].map(st => r3(coef[0] + coef[1] * st + coef[2] * st * st));
     ef.relicByStar.forEach((x, i) => { if (!(x > 0) || (i && x < ef.relicByStar[i - 1])) bad('relic', `a ${i + 1}★ relic gives ${Math.round(x * 100)}%`, 'RELIC_ANCHORS'); });
-    const mid = ef.relic[1]; ef.roomSkillTenths = Math.round((10 * mid.each * BASE(mid.L)) / mid.star); }
+    // a working level is INCREMENT WP (D-1059: the 1.0 increment's conversion gave a 3★ room relic 5% at Lv 16, not its anchor's 10%)
+    const mid = ef.relic[1]; ef.roomSkillTenths = Math.round((10 * mid.each * BASE(mid.L)) / (mid.star * T.INCREMENT));
+    // the engine (roster roomSkillTenths) gives the star table's share x the merc's base WP / INCREMENT working levels at its level: the
+    // building relic's share at every level (D-1059)
+    ef.roomAt = ef.relic.map(a => { const lv = Math.round((10 * ef.relicByStar[a.star - 1] * BASE(a.L)) / T.INCREMENT) / 10; return { L: a.L, star: a.star, room: (lv * T.INCREMENT) / BASE(a.L), building: ef.relicByStar[a.star - 1] }; }); }
   ef.relicSlotsOpen = tierOf(Number(Object.keys(T.RELICS).find(L => T.RELICS[L] > 0))); // the tier whose row first needs the relics' share
   // every output toggle in the tree: what one worker's building draws a week at each step, at that step's tier's middle level. A step is
   // a tier (T2 / T3 / T4: net 25 / 35 / 45%); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade

@@ -201,8 +201,8 @@ export const P = {
       pct: 0.1,              // D-1023: each level +10% ("gold upgrades should be +10% each."; was +5%, D-0549): a good's tiles (production) or the building's mods (rules.ts buildingMods)
       baseGold: 6147, // balance-numbers.md "effectiveness": the first gold level costs one T4 purchase; was 5474
       growth: 1.5,           // ... each next x1.5 (the designer's "increase exponentially"; production too, D-1018)
-      prestige: 25, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 23
-      prestigeStep: 13, // balance-numbers.md "effectiveness": each next half of it more; was 12
+      prestige: 23, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 25
+      prestigeStep: 12, // balance-numbers.md "effectiveness": each next half of it more; was 13
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
     // D-0549: every gatherer and workshop has tiles the workers' Base WP fills (tiles.ts); placeholders for the balancer
@@ -288,7 +288,7 @@ export const P = {
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
     levelWp: [0.491, 1.604, 3.448, 7.136], // balance-numbers.md "morale": an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1); was [0.45, 1.472, 3.164, 6.548]
-    dreadLevelWp: [0.29, 0.948, 2.038, 4.218], // balance-numbers.md "morale": a thrall's dread item at spending level t: (the T1 middle row's Morale goods a merc less a quarter of a Thrall master's week) / the T1 dread options x P(mid_t) / P(mid_1), the merc items' method (D-1055); was [0.258, 0.843, 1.811, 3.748]
+    dreadLevelWp: [0.303, 0.992, 2.132, 4.411], // balance-numbers.md "morale": a thrall's dread item at spending level t: the fair peg's Terror goods at the T1 middle row (work - a quarter of a Thrall master's week - thrallHousing x a merc's net) / the T1 dread options x P(mid_t) / P(mid_1) (D-1059); was [0.29, 0.948, 2.038, 4.218]
     traitShare: 0.1, // balance-numbers.md "misc": TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)
   },
 
@@ -378,7 +378,7 @@ export const P = {
     // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
     manpower: { base: 3, overLevels: 6 },
     roomPrestige: 0,         // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
-    purchase: [1, 2, 9, 25], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 3, 9, 23]
+    purchase: [1, 2, 9, 23], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 2, 9, 25]
   },
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")

@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056, D-1057, D-1058]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055, D-1056, D-1057, D-1058, D-1059]
 commit:
 ---
 
@@ -363,6 +363,25 @@ Week 5 matches the paper. From week 10 the run is about a level behind, with one
 - **The second audit's items:** in D-1057.
 
 `--check` clean, `--trace` 0 unsourced. Suite 952 passed, 71 skipped (fixtures: finds' kind shares, quest's consumable inside the budget). Golden regenerated once.
+
+### Round 5, thralls and the last defects (Opus, 2026-11-19; paper only): D-1059
+
+The thrall peg: a thrall nets the same as a merc a point of manpower.
+
+| Lv | Work | Merc goods | Thrall goods | Dread item | Master share | Terror gets / next | Sale floor | Net a point (merc / thrall) |
+|---|---|---|---|---|---|---|---|---|
+| 6 | 3.85 | 2.45 | 2.23 | 0.30 | 0.96 | 32 / 29 | 57 g | 1.32 / 1.32 |
+| 11 | 9.00 | 6.89 | 6.14 | 0.99 | 1.88 | 80 / 65 | 81 g | 1.97 / 1.97 |
+| 16 | 18.70 | 13.59 | 13.06 | 2.13 | 3.19 | 162 / 118 | 105 g | 4.91 / 4.91 |
+| 21 | 38.50 | 22.46 | 24.70 | 4.41 | 5.91 | 306 / 194 | 129 g | 15.78 / 15.78 |
+
+- **Before the fix:** a thrall netted about 2.1 times a merc.
+- **The T1 limit:** the T1 dread items hold 1.5 of the fair 2.2 WP at Lv 6.
+- **Captives:** dealt with the pens at the recruit's weight.
+- **The room relic:** at the anchors (5 / 10 / 22.7%).
+- **The Prestige price:** at the walkthrough's buy rate. In use is under held at every level, and `--check` asserts it.
+
+Suite 952 passed, 71 skipped. Golden regenerated once.
 
 ## Verdict
 

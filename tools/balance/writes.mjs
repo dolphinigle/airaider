@@ -42,7 +42,7 @@ export function writes(D, C) {
     // ---- Morale and Terror
     { path: 'morale.pointsPerWp', value: T.POINTS_PER_WP, cite: `${doc('morale')}: Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served` },
     { path: 'morale.levelWp', value: D.morale.inc.map(r3), cite: `${doc('morale')}: an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1)` },
-    { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: a thrall's dread item at spending level t: (the T1 middle row's Morale goods a merc less a quarter of a Thrall master's week) / the T1 dread options x P(mid_t) / P(mid_1), the merc items' method (D-1055)` },
+    { path: 'morale.dreadLevelWp', value: D.thralls.inc.map(r3), cite: `${doc('morale')}: a thrall's dread item at spending level t: the fair peg's Terror goods at the T1 middle row (work - a quarter of a Thrall master's week - thrallHousing x a merc's net) / the T1 dread options x P(mid_t) / P(mid_1) (D-1059)` },
     { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: UNMET_ITEMS of a tier-1 item's Morale (D-0546)` },
     { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic` },
     { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('opening')}: the Morale to reach level L = 10 x what a merc on the row below gets on the walkthrough (staff service + its served items x the home cover, less the unmet Clothing)` },

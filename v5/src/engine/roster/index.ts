@@ -440,7 +440,8 @@ export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): Relic
 export const roomSkillTenths = (star: number, level: number): number => {
   const t = P.base.relicModByStar, x = Math.max(0, star), i = Math.min(t.length - 2, Math.max(0, Math.floor(x) - 1));
   const pct = x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
-  return Math.round(10 * pct * (1 + P.base.wpPerLevel * (Math.max(1, level) - 1)));
+  // D-1059: a working level is P.base.wpPerLevel WP, so the star's share of the merc's base WP is that many working levels ÷ wpPerLevel (it gave half)
+  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (Math.max(1, level) - 1))) / P.base.wpPerLevel);
 };
 export function roomEffect(relic: Relic, level = 1): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;

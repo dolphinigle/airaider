@@ -67,7 +67,7 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 | T1 | 3 | 5.0 | 2 | 2.5 | 25 | 0.8 | 17 | 0.8 wood | 1 |
 | T2 | 9 | 16.1 | 1.50 | 10.7 | 107 | 3.6 | 71 | 3.6 wood | 2 |
 | T3 | 14 | 89.7 | 1 | 89.7 | 897 | 29.9 | 598 | 14.2 planks or 29.9 stone | 9 |
-| T4 | 19 | 307.3 | 0.50 | 614.7 | 6147 | 204.9 | 4098 | 65 iron or 204.9 clay | 25 |
+| T4 | 19 | 307.3 | 0.50 | 614.7 | 6147 | 204.9 | 4098 | 65 iron or 204.9 clay | 23 |
 <!-- balance:prices:end -->
 
 - **The split at the rows** (the designer, verbatim: "ok so target is 12 workers minimum at level 16. also i think 30 is the right cap. ok show agn table. maybe increase manpower or somethign?", "16 manpower 25.", then "ok fix: scribe put to 1, salon put to 1, colosseum put to 2. so 9 insetad. then on 16: 3/12/4/6. for 21 is 3/14/7/9 (increase manpower accordingly)", then "16: 26/3/12/5/6"): squad / producers / Morale staff / Prestige staff = 3 / 12 / 5 / 6 at Lv 16 (manpower 26) and 3 / 14 / 7 / 9 at Lv 21 (manpower 33, so the cap moves to 33). Manpower at the rows 3 / 5 / 11 / 18 / 26 / 33, linear between; Morale staff 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21 (7 = every place); Prestige staff 1 / 2 / 4 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21 (9 = every place, 2 of them thralls-only Gladiators; Lv 11 moved 3 → 4 in pass 1, "Tunables moved").
@@ -257,10 +257,10 @@ Left open, a rule and not a number:
 <!-- balance:morale:start -->
 | Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: goods at the peak | Dread options | **One dread option's draw** | Its Terror |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T1 | 6 | 2.45 | 2.95 | 5 + 1 | 0.491 | 4.9 | 1.49 | 5 | 0.290 | 2.9 |
-| T2 | 11 | 6.05 | 36.90 | 22 + 1 | 1.604 | 16.0 | 5.01 | 12 | 0.948 | 9.5 |
-| T3 | 16 | 11.14 | 137.92 | 39 + 1 | 3.448 | 34.5 | 10.41 | 21 | 2.038 | 20.4 |
-| T4 | 21 | 17.45 | 413.86 | 57 + 1 | 7.136 | 71.4 | 16.55 | 31 | 4.218 | 42.2 |
+| T1 | 6 | 2.45 | 2.95 | 5 + 1 | 0.491 | 4.9 | 1.49 | 5 | 0.303 | 3.0 |
+| T2 | 11 | 6.05 | 36.90 | 22 + 1 | 1.604 | 16.0 | 5.01 | 12 | 0.992 | 9.9 |
+| T3 | 16 | 11.14 | 137.92 | 39 + 1 | 3.448 | 34.5 | 10.41 | 21 | 2.132 | 21.3 |
+| T4 | 21 | 17.45 | 413.86 | 57 + 1 | 7.136 | 71.4 | 16.55 | 31 | 4.411 | 44.1 |
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -274,10 +274,10 @@ Left open, a rule and not a number:
 <!-- balance:time:start -->
 | Tier | Purchases in the tree | Build | Tier | Toggle | Special | Slot | Yield | Room | Relic | of them need items and servings | Holding Prestige | Bought (80%) | Purchases a week | Weeks in the tier | Weeks a level | ΔPrestige over the tier | **Prestige a purchase holds** |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T1 | 72 | 20 | 0 | 0 | 41 | 5 | 2 | 4 | 0 | 0 | 61 | 57.6 | 2 | 28.8 | 5.7 | 77 | 1 (0.99 at Lv 4, its tightest level) |
+| T1 | 72 | 20 | 0 | 0 | 41 | 5 | 2 | 4 | 0 | 0 | 61 | 57.6 | 2 | 28.8 | 5.7 | 77 | 1 (1.06 at Lv 4, its tightest level) |
 | T2 | 177 | 12 | 39 | 24 | 17 | 20 | 18 | 12 | 2 | 33 | 138 | 141.6 | 1.50 | 94.4 | 21.4 | 343 | 2 (2.27 at Lv 8, its tightest level) |
 | T3 | 194 | 4 | 39 | 28 | 31 | 21 | 27 | 9 | 0 | 35 | 154 | 155.2 | 1 | 155.2 | 31.9 | 1059 | 9 (9.38 at Lv 13, its tightest level) |
-| T4 | 166 | 0 | 39 | 26 | 35 | 0 | 21 | 8 | 0 | 37 | 145 | 132.8 | 0.50 | 265.6 | 67.0 | 3322.5 | 25 (24.80 at Lv 17, its tightest level) |
+| T4 | 166 | 0 | 39 | 26 | 35 | 0 | 21 | 8 | 0 | 37 | 145 | 132.8 | 0.50 | 265.6 | 67.0 | 3322.5 | 23 (23.61 at Lv 20, its tightest level) |
 
 609 purchases in all. Derived, not a target: Lv 20 is reached about week 498, Lv 21 (the grind, x2 Lv 20's weeks) about week 631.
 
@@ -293,7 +293,7 @@ Left open, a rule and not a number:
 | Lv | 6 | 11 | 16 | 21 |
 |---|---|---|---|---|
 | Prestige held (shown) | 77 | 420 | 1479 | 4802 |
-| A purchase of the tier holds | 1 | 2 | 9 | 25 |
+| A purchase of the tier holds | 1 | 2 | 9 | 23 |
 
 | Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 210 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -314,7 +314,7 @@ Left open, a rule and not a number:
 | Toggle | net +25% / 35% / 45% by its step, shown x2 | one a tier from T2; a step up a tier (a supplies upgrade) | one purchase to unlock, one a step; draws goods worth its net x the building's base WP a week |
 | Building relic | by star 1-5★: 5% / 7% / 10% / 15% / 23% | T2 (the split's first relic share); the quadratic through the designer's anchors (D-1046) |
 | Room relic | the same star table on its merc's work | working levels = the star's share x the merc's base WP (D-1048): a 3★ 10% and a 5★ 23% at every level |
-| Gold level | +10% each | T4 only | 6147 gold, each next x1.5 (three: 29198); off production also 25 Prestige, each next +13 |
+| Gold level | +10% each | T4 only | 6147 gold, each next x1.5 (three: 29198); off production also 23 Prestige, each next +12 |
 
 | Lv | Relics' share | Relics (the designer's anchors) | Star | A relic's share | The star table gives |
 |---|---|---|---|---|---|
@@ -419,11 +419,11 @@ Left open, a rule and not a number:
 
 | Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 17 | 296.6 | 67.0 | 27 → 28 (23; 27) | 3 / 5 / 6 / 13 | 26.4 (6.8) | 7.4 / 5.2 / 7.8 | 146% = 32% + 83% + 25% + 6% | 13.24 (1.5) | 71% / 29% / 0% | 141.8 → 137 | 2690 → 0 | 2098 / 1955 |
-| 18 | 363.6 | 67.0 | 28 → 29 (22; 28) | 3 / 5 / 6 / 14 | 29.4 (10.6) | 7.4 / 5.2 / 7.8 | 172% = 34% + 96% + 30% + 12% | 15.68 (1.9) | 71% / 29% / 0% | 167.2 → 156 | 0 → 0 | 2849 / 2598 |
-| 19 | 430.5 | 67.0 | 29 → 31 (22; 29) | 3 / 5 / 7 / 14 | 33.3 (10.4) | 7.4 / 5.2 / 7.8 | 198% = 36% + 109% + 35% + 18% | 16.95 (2.0) | 67% / 33% / 0% | 181.0 → 175 | 0 → 0 | 3746 / 3325 |
-| 20 | 497.5 | 134.0 | 31 → 33 (45; 31) | 3 / 6 / 8 / 14 | 74.8 (2.0) | 7.4 / 5.2 / 7.8 | 224% = 38% + 122% + 40% + 24% | 17.55 (2.1) | 64% / 36% / 0% | 194.6 → 194 | 0 → 0 | 4802 / 4959 |
-| 21 | 631.5 | 0 | 33 → 33 (0; 33) | 3 / 7 / 9 / 14 | 0 (2.0) | 7.4 / 5.2 / 7.8 | 250% = 40% + 135% + 45% + 30% | 17.45 (2.1) | 61% / 39% / 0% | 208 → cap | 0 → 0 | 4802 / 4959 |
+| 17 | 296.6 | 67.0 | 27 → 28 (23; 27) | 3 / 5 / 6 / 13 | 26.4 (6.8) | 7.4 / 5.2 / 7.8 | 146% = 32% + 83% + 25% + 6% | 13.24 (1.5) | 71% / 29% / 0% | 141.8 → 137 | 2690 → 0 | 2098 / 1909 |
+| 18 | 363.6 | 67.0 | 28 → 29 (22; 28) | 3 / 5 / 6 / 14 | 29.4 (10.6) | 7.4 / 5.2 / 7.8 | 172% = 34% + 96% + 30% + 12% | 15.68 (1.9) | 71% / 29% / 0% | 167.2 → 156 | 0 → 0 | 2849 / 2500 |
+| 19 | 430.5 | 67.0 | 29 → 31 (22; 29) | 3 / 5 / 7 / 14 | 33.3 (10.4) | 7.4 / 5.2 / 7.8 | 198% = 36% + 109% + 35% + 18% | 16.95 (2.0) | 67% / 33% / 0% | 181.0 → 175 | 0 → 0 | 3746 / 3170 |
+| 20 | 497.5 | 134.0 | 31 → 33 (45; 31) | 3 / 6 / 8 / 14 | 74.8 (2.0) | 7.4 / 5.2 / 7.8 | 224% = 38% + 122% + 40% + 24% | 17.55 (2.1) | 64% / 36% / 0% | 194.6 → 194 | 0 → 0 | 4802 / 4672 |
+| 21 | 631.5 | 0 | 33 → 33 (0; 33) | 3 / 7 / 9 / 14 | 0 (2.0) | 7.4 / 5.2 / 7.8 | 250% = 40% + 135% + 45% + 30% | 17.45 (2.1) | 61% / 39% / 0% | 208 → cap | 0 → 0 | 4802 / 4672 |
 
 **The old numbers reproduce the stall:** every tier-1 item drew the peak's 1.2 WP from Lv 1 (a ration 0.025 on top) and Lv 2 asked 10 Morale. The game's Lv 1 is 3 mercs with one producer (a quester and a Scribe), so the company drew 3.6 WP of vegetables a week against 1 made: the 15 vegetables lasted 5.8 weeks, a home worker needed 4.9 weeks of XP, and once the stock was out the Mess Hall gave 3.3 Morale against 10: nobody past Lv 1-2 (seeds 3 and 7, weeks 5-6).
 <!-- balance:opening:end -->
@@ -462,9 +462,9 @@ Left open, a rule and not a number:
 | milk | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.76 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | wool | T3 | 2.10 | 1 | 2.100 | 21 | T3 | 1.64 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | honey | T3 | 2.10 | 1 | 2.100 | 21 | - | - | Pasture: 1 flowers → 1 |
-| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 0.97 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
+| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 1.02 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
 | fertilizer | T3 | 1 | 1 | 1 | 10 | - | - | Pasture: gathered → 1 |
-| beasts | T4 | 10.15 | 1 | 10.146 | 101.5 | T4 dread | 0.42 | Pasture: 1 cages + 1 meat → 1 |
+| beasts | T4 | 10.15 | 1 | 10.146 | 101.5 | T4 dread | 0.43 | Pasture: 1 cages + 1 meat → 1 |
 | hides | T2 | 1 | 1 | 1 | 10 | T2 | 1.60 | Hunter's Lodge: gathered → 1 |
 | herbs | T1 | 1 | 1 | 1 | 10 | T1 | 0.49 | Hunter's Lodge: gathered → 1 |
 | fish | T2 | 1 | 1 | 1 | 10 | T2 | 1.60 | Hunter's Lodge: gathered → 1 |
@@ -476,10 +476,10 @@ Left open, a rule and not a number:
 | iron ore | T3 | 1 | 1 | 1 | 10 | - | - | Mine: gathered → 1 |
 | gems | T4 | 4 | 1 | 4 | 40 | T4 | 1.78 | Mine: gathered → 4 |
 | coal | T2 | 1 | 1 | 1 | 10 | T2 | 1.60 | Mine: gathered → 1 |
-| stone | T2 | 1 | 1 | 1 | 10 | T2 dread (build material) | 0.95 | Mine: gathered → 1 |
+| stone | T2 | 1 | 1 | 1 | 10 | T2 dread (build material) | 0.99 | Mine: gathered → 1 |
 | woodenware | T2 | 2.10 | 1 | 2.100 | 21 | T2 (durable) | 0.76 | Workshop: 1 wood → 1 |
 | planks | T2 | 2.10 | 1 | 2.100 | 21 | T2 (build material) | 0.76 | Workshop: 1 wood → 1 |
-| rope | T2 | 2.10 | 1 | 2.100 | 21 | T2 dread | 0.45 | Workshop: 1 flax → 1 |
+| rope | T2 | 2.10 | 1 | 2.100 | 21 | T2 dread | 0.47 | Workshop: 1 flax → 1 |
 | practice weapons | T3 | 5.46 | 1 | 5.460 | 54.6 | - | - | Workshop: 1 planks + 1 rope → 1 |
 | games | T2 | 3.26 | 1 | 3.255 | 32.6 | T2 | 0.49 | Workshop: 1 planks → 1 |
 | parchment | T2 | 2.10 | 1 | 2.100 | 21 | - | - | Workshop: 1 hides → 1; Workshop: 1 flax → 1 |
@@ -502,7 +502,7 @@ Left open, a rule and not a number:
 | iron tools | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 (durable) | 0.53 | Smithy: 1 iron + 1 planks → 1 |
 | steel tools | T4 | 8.93 | 1 | 8.933 | 89.3 | T4 (durable) | 0.80 | Smithy: 1 steel + 1 planks → 1 |
 | glassware | T3 | 3.15 | 1 | 3.150 | 31.5 | T3 (durable) | 1.09 | Smithy: 1 sand + 1 coal → 1 |
-| cages | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 dread | 0.31 | Smithy: 1 iron + 1 rope → 1 |
+| cages | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 dread | 0.32 | Smithy: 1 iron + 1 rope → 1 |
 | oil | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.76 | Alchemy Lab: 1 flowers → 1; Alchemy Lab: 1 fish → 1 |
 | soap | T2 | 4.30 | 1 | 4.305 | 43.0 | T2 | 0.37 | Alchemy Lab: 1 oil + 1 flowers → 1 |
 | dye | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 1.66 | Alchemy Lab: 1 flowers + 1 salt → 1; Alchemy Lab: 1 mushrooms + 1 salt → 1 |
@@ -513,7 +513,7 @@ Left open, a rule and not a number:
 | medicines | T4 | 14.84 | 1 | 14.837 | 148.4 | T4 | 0.48 | Alchemy Lab: 1 bandages + 1 salve + 1 spirits → 1 |
 | liqueur | T4 | 11.31 | 1 | 11.309 | 113.1 | T4 | 0.63 | Alchemy Lab: 1 spirits + 1 juice + 1 honey → 1 |
 | ink | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 1.66 | Alchemy Lab: 1 coal + 1 oil → 1 |
-| poison | T3 | 7.95 | 1 | 7.949 | 79.5 | T3 dread | 0.26 | Alchemy Lab: 1 flowers + 1 spirits → 1; Alchemy Lab: 1 mushrooms + 1 spirits → 1 |
+| poison | T3 | 7.95 | 1 | 7.949 | 79.5 | T3 dread | 0.27 | Alchemy Lab: 1 flowers + 1 spirits → 1; Alchemy Lab: 1 mushrooms + 1 spirits → 1 |
 | meal | T3 | 5.35 | 1 | 5.355 | 53.5 | T3 | 0.64 | Kitchen: 1 vegetables + 1 meat + 1 fish → 1; Kitchen: 1 vegetables + 1 mushrooms + 1 fish → 2.1; Kitchen: 1 vegetables + 1 meat + 1 mushrooms → 1 |
 | feast | T4 | 16.93 | 1 | 16.926 | 169.3 | T4 | 0.42 | Kitchen: 1 meal + 1 bread + 1 cheese → 1 |
 | roast | T4 | 7.56 | 1 | 7.560 | 75.6 | T4 | 0.94 | Kitchen: 1 meat + 1 salt + 1 herbs + 1 mushrooms → 1 |
@@ -524,14 +524,14 @@ Left open, a rule and not a number:
 | tea | T4 | 8.72 | 1 | 8.715 | 87.2 | T4 | 0.82 | Kitchen: 1 herbs + 1 honey + 1 milk + 1 pottery → 1 |
 | beer | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.80 | Kitchen: 1 grain + 1 pottery → 1; Kitchen: 1 mushrooms + 1 pottery → 1 |
 | wine | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.80 | Kitchen: 1 fruit + 1 pottery → 1 |
-| gruel | T2 | 3.15 | 1 | 3.150 | 31.5 | T2 dread | 0.30 | Kitchen: 1 grain + 1 water → 1; Kitchen: 1 mushrooms + 1 water → 1 |
+| gruel | T2 | 3.15 | 1 | 3.150 | 31.5 | T2 dread | 0.31 | Kitchen: 1 grain + 1 water → 1; Kitchen: 1 mushrooms + 1 water → 1 |
 | charms | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.80 | Shrine: 1 woodenware + 1 herbs → 1 |
 | spirit essence | T4 | 7.78 | 1 | 7.775 | 77.8 | T4 | 0.92 | Shrine: 1 charms + 1 oil → 1 |
 | magic scrolls | T3 | 15.07 | 1/2 | 7.537 | 75.4 | T3 | 0.46 | Laboratory: 0.5 parchment + 0.5 potion → 0.5 |
 | lightning essence | T4 | 7.67 | 1 | 7.665 | 76.7 | T4 | 0.93 | Laboratory: 1 iron + 1 glassware → 1 |
 | frost essence | T4 | 13.92 | 1 | 13.919 | 139.2 | T4 | 0.51 | Laboratory: 1 potion + 1 water → 1 |
 | fire essence | T4 | 7.95 | 1 | 7.949 | 79.5 | T4 | 0.90 | Laboratory: 1 spirits + 1 stone → 1 |
-| dark essence | T4 | 16.22 | 1 | 16.223 | 162.2 | T4 dread | 0.26 | Laboratory: 1 beasts + 1 ink → 1 |
+| dark essence | T4 | 16.22 | 1 | 16.223 | 162.2 | T4 dread | 0.27 | Laboratory: 1 beasts + 1 ink → 1 |
 | strong fertilizer | T4 | 10.15 | 1 | 10.148 | 101.5 | - | - | Laboratory: 1 lightning essence + 1 fertilizer → 1 |
 <!-- balance:goods:end -->
 
@@ -733,5 +733,5 @@ Left open, a rule and not a number:
 | `base.wpToGold` | `10` | balance.md "Peg": 1 WP = 10 gold (D-0302, D-0321) |
 | `morale.pointsPerWp` | `10` | balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served |
 | `prestige.buildingPerW` | `10` | balance-numbers.md "Engine units": Prestige a point of work. Prestige IS WP, stored as shown, x10 like gold (1 WP = 10 gold = 10 Prestige); was 31 (E-0260). The one rate the Prestige side reads |
-| `prestige.purchase` | `[1, 2, 9, 25]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 3, 9, 23] |
+| `prestige.purchase` | `[1, 2, 9, 23]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 2, 9, 25] |
 <!-- params:end -->
