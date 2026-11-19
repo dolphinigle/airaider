@@ -2,11 +2,11 @@
 id: E-0380
 title: Balance pass on paper - quests paid in gold with varied rewards, decay in the table, recruits at Lv 1, the recruit price from the Inn's work
 date: 2026-11-20
-status: running
+status: done
 type: sim
 question: With the quest's 1x part paid in gold (bought at the stall at the markup), decay a share of every row, the recruit price from the Inn's work and recruits at Lv 1, does the key table still derive and sum on paper, every number traced to a row?
-verdict:
-decisions: []
+verdict: Derived and applied on paper (no auto-player tuning). Quests pay their whole value (half gold, half drop slots), the uncovered goods part of a purchase is bought at the stall, decay is a share of every row, recruits and captives are worth the Inn's work. Morale per merc fell more than "a bit" (the quest's goods are gone, not the decay); four tests are skipped as open items
+decisions: [D-1087]
 commit:
 ---
 
@@ -33,8 +33,35 @@ The designer, verbatim (2026-11-20, before bed):
 
 ## Setup
 
+Paper: tools/balance (derive.mjs quest(), keyRow, the opening, the slot kinds, the Unknown worth); `node tools/balance-table.mjs --check`; a fresh zero-context audit of the first draft (it found a double count, an unconverged Unknown fit, quest goods still in the T1 opening, a silenced wage check; all fixed). Engine by two builders (the card's slots; recruits at Lv 1, the Level lesson, the Inn worth). No auto-player or text-UI run was used to tune anything.
+
 ## Result
+
+**The pay model, compared on paper (Lv 3 / 11 / 16 surplus, WP a week):**
+- old (1x paid in goods): 3.3 / 14.3 / 77.
+- the squad's goods bought at the stall at the markup: 1.3 / -1.7 / -13 (the markup outruns the quest's multiplier x odds from T2: 1.70 vs 1.8, 1.80 vs 2.1).
+- **chosen, the designer's words: all gold, the stall the player's exchange**: 7.4 / 32.3 / 143, then less the stall's overhead on the purchases' goods part the card's material slots do not cover.
+
+**Key rows (applied):**
+
+| Lv | Company WP | Morale | Prestige | Decay | Surplus (T1) | Morale a merc | Progress | Price (WP) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 3 | 79.5% | 0% | 2% | 18.5% | 0.6 | 1.61 | 0.81 |
+| 6 | 23.1 | 34.4% | 33.3% | 2% | 30.2% | 0.99 | 19.2 | 9.6 |
+| 11 | 141 | 68.6% | 29.8% | 1.6% | 0% | 5.37 | 45.0 | 30.0 |
+| 16 | 419 | 63.3% | 35.3% | 1.4% | 0% | 9.82 | 170 | 170 |
+| 21 | 1055 | 54.3% | 44.6% | 1.1% | 0% | 16.9 | 384 | 768 |
+
+- **Card drop slots by tier** (material / Unknown / gold): T1 40 / 5 / 55%, T2 40 / 24 / 36%, T3 40 / 16 / 44%, T4 40 / 16 / 44% (materials at the designer's 40% everywhere: uncapped they would be 70-94%). A card pays 68-77% gold.
+- **Decay:** (0.575% + 3.45%) / 2 = 2.0% over the Warehouse's E (none in T1; T2-T4 the Arsenal's formula plus the Guild Vaults) = 2.0 / 1.6 / 1.4 / 1.1% at Lv 6 / 11 / 16 / 21, taken from the Morale goods (Prestige is its staff's work in the engine, it does not decay).
+- **The Inn's worth:** 1★ 1 work (10g), 1.5★ 2.19 (22g), 2★ 4.74 (47g), 2.5★ 9.95 (100g), 3★ 19.95 (200g); a captive's floor reads it too (a 1★ captive about 15g, was about 170g).
+- **Opening:** starting gold 125, starting stock 3.87 vegetables / 1.54 water / 4.27 wood; gold at the T1 peak 463.
+- Morale a merc fell 20-35% from T2 on against main (6.69 -> 5.37 at Lv 11): the quest's goods no longer feed Morale; the thresholds and item sizes derive down with it (Blessed's Morale 2.25 -> about 1).
 
 ## Verdict
 
+Derived end to end and applied; `--check` clean; 1002 tests pass. Open for the designer: (1) the size of the Morale drop (the quest's goods gone, not the decay); (2) the material slots' 40% is the designer's example; (3) decay taken from Morale only; (4) a Material ticket is worth more than a T2 card's slot (its excess is paid in kind on top, a rare find); (5) captives now cheap. Open for Claude: four skipped tests (the auto-player under the new economy: a company to week 30, the Farm after the Mess Hall, seed 3's wood in week 4; and the T2 board's Material share of Unknowns, ~0.33 off its weight).
+
 ## Next
+
+The designer's playtest of a NEW GAME on this build.

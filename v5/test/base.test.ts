@@ -1,4 +1,5 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
+import balanceJson from '../src/engine/data/balance.json';
 import { describe, expect, it } from 'vitest';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { openBeds } from './unlock-helpers';
@@ -996,7 +997,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
 describe('goods (B19, B20, B31)', () => {
   it('balance-numbers.md "goods": a gathered unit is its work; a made good is (its inputs + its work) x 1.05', () => {
     expect(goodValue('vegetables')).toBe(1); // gathered from nothing
-    expect(goodValue('linen')).toBeCloseTo((goodValue('flax') + 1) * 1.05); // flax -> linen: 2.1
+    const size = (g: string): number => (balanceJson.goods as Record<string, { size: number }>)[g]!.size; // E-0380: linen's standard unit is derived (0.5 now)
+    expect(goodValue('linen') / size('linen')).toBeCloseTo((goodValue('flax') / size('flax') + 1) * 1.05); // flax -> linen: 2.1 a whole unit
     expect(goodValue('feast')).toBeGreaterThan(goodValue('vegetables'));
   });
   it('B19: goods never sell for gold; the Market prices a goods ware at the markup', () => {

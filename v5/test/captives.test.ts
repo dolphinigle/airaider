@@ -7,7 +7,7 @@ import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from 
 import { canWork, claimRungs, housingCap, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, buyerWeeks, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
+  PIT, YARD, buyerWeeks, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue, innWorkFor,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -172,10 +172,10 @@ describe('D-0428: the captive price', () => {
     let s = yard();
     const c = pen(s, 2.5, 6);
     for (const k of Object.keys(c.skills) as SkillName[]) c.skills[k]!.level = 1;
-    expect(captivePrice(c)).toBe(Math.round(P.captives.sell.mult * unknownValue(1, 6) * unitWorth(c)));
+    expect(captivePrice(c)).toBe(Math.round(P.captives.sell.mult * innWorkFor(1) * P.base.wpToGold * unitWorth(c))); // E-0380: the Inn's work for a 1★, no level factor
     c.skills.Lore = { star: 3, level: 4, xp: 0 };
     expect(bestBase(c)).toBe(4);
-    const price = Math.round(P.captives.sell.mult * unknownValue(1, 6) * unitWorth(c) * (1 + P.captives.sell.perSkill * 3));
+    const price = Math.round(P.captives.sell.mult * innWorkFor(1) * P.base.wpToGold * unitWorth(c) * (1 + P.captives.sell.perSkill * 3));
     expect(captivePrice(c)).toBe(price);
     s = on(s, 'pens');
     const sell = pick(s, x => x.cmd.t === 'sell' && x.cmd.id === c.id);
@@ -223,7 +223,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     }
     expect(asks.some(o => o.cond)).toBe(true);
     const floor = floorOf(2, 4, 3); // D-0464 item 2: a worth of 2 R(1★)s (its skills' stars)
-    expect(floor).toBe(P.captives.sell.mult * unknownValue(1, 4) * 2 * (1 + P.captives.sell.perSkill * 2));
+    expect(floor).toBe(P.captives.sell.mult * innWorkFor(1) * P.base.wpToGold * 2 * (1 + P.captives.sell.perSkill * 2)); // E-0380
     expect(captiveBuyerPrice(floor, false, 10)).toBe(Math.round(floor + 10)); // D-1019: the floor + the surplus S (gold)
     expect(captiveBuyerPrice(floor, true, 10)).toBeGreaterThan(captiveBuyerPrice(floor, false, 10));
     expect(captiveBuyerPrice(floor, false, 1e6)).toBe(Math.round(floor * P.contracts.maxMult)); // D-1025 point 3: held under the Market's price

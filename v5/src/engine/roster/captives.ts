@@ -20,7 +20,7 @@ import { activeNodes, activeSlots, jobOutput } from '../base';
 import { awayIds } from '../contracts/read';
 import { baseLevel, gainSkillXp, lessonWeeks, unitStar, unitWorth } from './index';
 import { captiveWardNote, isLocked, wardLines } from './ward';
-import { unknownValue } from './tickets';
+import { innWorkFor } from './tickets';
 
 export const YARD = 'Captive Yard';
 /** D-1063: the pens' building, the Prison (the thralls' cells' too; base/tree's PRISON). */
@@ -57,7 +57,9 @@ export function captivePrice(c: Merc): number {
 /** The same floor, unrounded, once one of the captive's skills stands at `ask` (its best BASE skill then at least that): a Captive buyer's price base (D-0428 item 6). */
 export const captiveFloorAt = (c: Merc, ask: number): number => floorOf(unitWorth(c), c.dropLevel, Math.max(bestBase(c), ask));
 /** The floor of a captive of this worth (roster's unitWorth: R(1★)s from its skills' stars; 1 a plain one), from an Unknown of this level, whose best BASE skill is `best`. */
-export const floorOf = (worth: number, level: number, best: number): number => P.captives.sell.mult * unknownValue(1, level) * worth * (1 + P.captives.sell.perSkill * (best - 1));
+// E-0380 (the designer: the recruit price "should be calculated from inn WP"; a captive is the recruit's peer): the base is the Inn's work for a 1★
+// (innWorkFor(1) x wpToGold), no level factor, as a recruit ticket's worth
+export const floorOf = (worth: number, _level: number, best: number): number => P.captives.sell.mult * innWorkFor(1) * P.base.wpToGold * worth * (1 + P.captives.sell.perSkill * (best - 1));
 
 // ------------------------------------------------------------ Captive buyers (the Contracts Office's, read here: they ask for the pens' captives)
 

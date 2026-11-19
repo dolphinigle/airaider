@@ -1,5 +1,5 @@
 // The balance bench (D-0321, D-0323; balance.md §2 "Progress metrics"): plays seeds offline with the auto-player and prints
-// the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
+// the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.marketMarkup=1.5,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 //
 // Speed (E-0199): `--quick` is seeds 1-3 x 60 weeks, the default for prototype balance passes (designer 2026-11-13: "its fine to

@@ -85,12 +85,12 @@ describe('seams', () => {
 
 describe('bench', () => {
   it('--set overrides P by path and refuses an unknown path', () => {
-    const before = P.quest.goodsDiscount;
+    const before = P.quest.marketMarkup;
     try {
-      expect(applySets('quest.goodsDiscount=0.4')).toEqual(['quest.goodsDiscount=0.4']);
-      expect(P.quest.goodsDiscount).toBe(0.4);
+      expect(applySets('quest.marketMarkup=0.4')).toEqual(['quest.marketMarkup=0.4']);
+      expect(P.quest.marketMarkup).toBe(0.4);
       expect(() => applySets('quest.nope=1')).toThrow();
-    } finally { P.quest.goodsDiscount = before; }
+    } finally { P.quest.marketMarkup = before; }
   });
 
   it('plays a seed offline and logs a week line per week with the goal and walls', () => {

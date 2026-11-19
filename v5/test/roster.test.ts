@@ -385,7 +385,7 @@ describe('mercs.md checklist: relics', () => {
     expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
   });
   it('balance.md sell floor, D-0464 item 2: a revealed captive sells at R(1★, the Unknown\'s level) × its skills\' worth; a thrall\'s rises with its own level', async () => {
-    const { thrallPrice, unknownValue } = await import('../src/engine/roster');
+    const { thrallPrice, unknownValue, innWorkFor } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
     s.base.buildings['Captive Market'] = makeBuilding('Captive Market', 31); // D-1068: captives sell once it stands
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
@@ -393,7 +393,7 @@ describe('mercs.md checklist: relics', () => {
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
-    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.captives.sell.mult * unknownValue(1, 10) * unitWorth(c)));
+    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.captives.sell.mult * innWorkFor(1) * P.base.wpToGold * unitWorth(c))); // E-0380: the Inn's work, no level factor
     expect(thrallPrice({ ...c, level: 5 })).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(1, 10) * unitWorth(c) * (1 + P.quest.thrallSell.perLevel * 4)));
   });
 });

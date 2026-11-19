@@ -157,6 +157,8 @@ Rules:
 
 ## Doesn't work
 
+- **A designer's sanity rule checked on paper before it is built on.** "The quest's 1.75x covers the stall's 1.5x" held at T1 only once the odds were counted; from T2 the markup outran the multiplier and the paper's surplus went negative. Comparing the pay models on paper (E-0380) found it in minutes; a run would have shown only starving companies. A fresh audit of the first draft then found a double count (the producers made the goods part the quest's gold had already paid). (E-0380)
+
 - **AI-written story as the main source of fun.** v3's story pipelines stayed near 6/10; plot intricacy is not what makes this game fun. (D-0002)
 - **Resolution that no player choice shaped.** Atlas's walk was watchable but flat: nothing he carried or chose changed the rolls. (E-0001, E-0002, E-0003)
 - **Foregone outcomes.** Wins at 65-80% felt like nothing was at stake; players read 80%+ as certain. (E-0001, E-0002)

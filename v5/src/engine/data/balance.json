@@ -489,8 +489,8 @@
    ]
   },
   "linen": {
-   "value": 2.1,
-   "size": 1,
+   "value": 1.05,
+   "size": 0.5,
    "sources": [
     {
      "building": "Tailor",
@@ -498,9 +498,9 @@
       "flax"
      ],
      "inputs": {
-      "flax": 1
+      "flax": 0.5
      },
-     "work": 1
+     "work": 0.5
     }
    ]
   },
@@ -530,7 +530,7 @@
       "linen"
      ],
      "inputs": {
-      "linen": 1
+      "linen": 2
      },
      "work": 1
     },
@@ -631,7 +631,7 @@
       "leather"
      ],
      "inputs": {
-      "linen": 1,
+      "linen": 2,
       "dye": 1,
       "gems": 1,
       "leather": 1
@@ -980,7 +980,7 @@
       "linen"
      ],
      "inputs": {
-      "linen": 1
+      "linen": 2
      },
      "work": 1
     }
@@ -1045,8 +1045,8 @@
    ]
   },
   "poison": {
-   "value": 7.949,
-   "size": 1,
+   "value": 3.974,
+   "size": 0.5,
    "sources": [
     {
      "building": "Apothecary",
@@ -1055,10 +1055,10 @@
       "spirits"
      ],
      "inputs": {
-      "flowers": 1,
-      "spirits": 1
+      "flowers": 0.5,
+      "spirits": 0.5
      },
-     "work": 1
+     "work": 0.5
     },
     {
      "building": "Apothecary",
@@ -1067,10 +1067,10 @@
       "spirits"
      ],
      "inputs": {
-      "mushrooms": 1,
-      "spirits": 1
+      "mushrooms": 0.5,
+      "spirits": 0.5
      },
-     "work": 1
+     "work": 0.5
     }
    ]
   },
@@ -1447,8 +1447,8 @@
    ]
   },
   "dark essence": {
-   "value": 16.223,
-   "size": 1,
+   "value": 8.112,
+   "size": 0.5,
    "sources": [
     {
      "building": "Laboratory",
@@ -1457,10 +1457,10 @@
       "ink"
      ],
      "inputs": {
-      "beasts": 1,
-      "ink": 1
+      "beasts": 0.5,
+      "ink": 0.5
      },
-     "work": 1
+     "work": 0.5
     }
    ]
   },

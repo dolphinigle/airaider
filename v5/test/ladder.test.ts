@@ -81,9 +81,10 @@ describe('D-0367: the Prestige ladder', () => {
     const s = newGame({ seed: 3 });
     s.base.prestige.held = rung(5).at + 1;
     delete s.base.prestige.rungs;
-    expect(rungsPaid(s)).toBe(6);
+    let k = 0; while (rung(k).at <= s.base.prestige.held) k++; // the rungs its held passed (two rungs may share a level, E-0380's table)
+    expect(rungsPaid(s)).toBe(k);
     expect(pay(s)).toEqual([]);
-    s.base.prestige.held = rung(6).at;
+    s.base.prestige.held = rung(k).at; // the next rung up
     expect(pay(s)).toHaveLength(1);
   });
 

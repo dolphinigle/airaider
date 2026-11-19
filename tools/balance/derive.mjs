@@ -595,8 +595,8 @@ function deriveOnce(C) {
     const drawn = Object.keys(NEED_GOOD).filter(n => !mo.outNeeds[i].includes(n));
     const standing = new Set([T.WALK_MAKERS.start, ...T.WALK_ORDER.slice(0, mo.served[i]).map(n => T.WALK_MAKERS[n]).filter(Boolean)]);
     const hands = (r.producers - openScribe(L)) * r.p - r.pGoods, quest = 0, need = {}, fromQuest = {}, made = {}, net = {}; // E-0380: the quest pays no goods
-    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1; // E-0380: the purchases' goods part is the card's material slots and the stall, never the producers
-    for (const g of Object.keys(need)) fromQuest[g] = 0; // E-0380: no quest goods (D-1049 gone); its materials pay the purchases' goods part
+    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1 + (NEED_GOOD[n] === 'wood' ? buyGoods : 0); // the purchases' goods part is wood in T1, drawn as a purchase is made
+    for (const g of Object.keys(need)) fromQuest[g] = g === 'wood' ? r.questMat + r.stallGoods : 0; // E-0380: no quest goods (D-1049 gone); the card's material slots and the stall's wood (its gold on the gold ledger) pay the purchases' goods part
     const staffed = drawn.filter(n => standing.has(T.WALK_MAKERS[n])).map(n => NEED_GOOD[n]), want = g => Math.max(0, need[g] - fromQuest[g]);
     // a good the opening holds none of (OPENING_OUT: herbs, linen, D-1046) is staffed first once its maker stands: it has no stock to draw on
     const first = staffed.filter(g => T.OPENING_OUT.some(n => NEED_GOOD[n] === g)), rest = staffed.filter(g => !first.includes(g));
