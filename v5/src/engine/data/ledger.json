@@ -2836,14 +2836,207 @@
   ]
  },
  "dreads": {
-  "Keep": [
+  "Food": [
    {
     "tier": 1,
-    "label": "Vegetables",
+    "label": "Turnips",
     "goods": [
      "vegetables"
     ]
    },
+   {
+    "tier": 1,
+    "label": "Water",
+    "goods": [
+     "water"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Gruel",
+    "goods": [
+     "gruel"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Fish",
+    "goods": [
+     "fish"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Milk",
+    "goods": [
+     "milk"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Wooden bowls",
+    "goods": [
+     "woodenware"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Bread",
+    "goods": [
+     "bread"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Meat scraps",
+    "goods": [
+     "meat"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cheese",
+    "goods": [
+     "cheese"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Beer",
+    "goods": [
+     "beer"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Roast reward",
+    "goods": [
+     "roast"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Meal",
+    "goods": [
+     "meal"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Glassware",
+    "goods": [
+     "glassware"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Wine",
+    "goods": [
+     "wine"
+    ]
+   }
+  ],
+  "Discipline": [
+   {
+    "tier": 1,
+    "label": "Hauling wood",
+    "goods": [
+     "wood"
+    ]
+   },
+   {
+    "tier": 1,
+    "label": "Scutching flax",
+    "goods": [
+     "flax"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Rope binds",
+    "goods": [
+     "rope"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Breaking stone",
+    "goods": [
+     "stone"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Hauling planks",
+    "goods": [
+     "planks"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Leather straps",
+    "goods": [
+     "leather"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Irons",
+    "goods": [
+     "iron tools"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Venom",
+    "goods": [
+     "poison"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cages",
+    "goods": [
+     "cages"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cudgels",
+    "goods": [
+     "practice weapons"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Steel irons",
+    "goods": [
+     "steel tools"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Beasts",
+    "goods": [
+     "beasts"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Dark rites",
+    "goods": [
+     "dark essence"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Brands",
+    "goods": [
+     "fire essence"
+    ]
+   }
+  ],
+  "Wellbeing": [
    {
     "tier": 1,
     "label": "Herbs",
@@ -2853,16 +3046,9 @@
    },
    {
     "tier": 1,
-    "label": "Linen",
+    "label": "Linen rags",
     "goods": [
      "linen"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Gruel",
-    "goods": [
-     "gruel"
     ]
    },
    {
@@ -2887,17 +3073,31 @@
     ]
    },
    {
-    "tier": 3,
-    "label": "Bread",
+    "tier": 2,
+    "label": "Salve",
     "goods": [
-     "bread"
+     "salve"
     ]
    },
    {
     "tier": 3,
-    "label": "Juice",
+    "label": "Wool blankets",
     "goods": [
-     "juice"
+     "wool"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Potions",
+    "goods": [
+     "potion"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Chamber pots",
+    "goods": [
+     "pottery"
     ]
    },
    {
@@ -2908,24 +3108,17 @@
     ]
    },
    {
-    "tier": 3,
-    "label": "Woodenware",
+    "tier": 4,
+    "label": "Medicines",
     "goods": [
-     "woodenware"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Yard bath",
-    "goods": [
-     "wood"
+     "medicines"
     ]
    },
    {
     "tier": 4,
-    "label": "Meal",
+    "label": "Herbal tea",
     "goods": [
-     "meal"
+     "tea"
     ]
    },
    {
@@ -2937,123 +3130,9 @@
    },
    {
     "tier": 4,
-    "label": "Cheese",
+    "label": "Gloves",
     "goods": [
-     "cheese"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Potions",
-    "goods": [
-     "potion"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Beer",
-    "goods": [
-     "beer"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Games",
-    "goods": [
-     "games"
-    ]
-   }
-  ],
-  "Discipline": [
-   {
-    "tier": 1,
-    "label": "Hauling wood",
-    "goods": [
-     "wood"
-    ]
-   },
-   {
-    "tier": 1,
-    "label": "Hauling water",
-    "goods": [
-     "water"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Rope",
-    "goods": [
-     "rope"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Leather",
-    "goods": [
-     "leather"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Breaking stone",
-    "goods": [
-     "stone"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Meat",
-    "goods": [
-     "meat"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Iron tools",
-    "goods": [
-     "iron tools"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Venom",
-    "goods": [
-     "poison"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Cages",
-    "goods": [
-     "cages"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Dark essence",
-    "goods": [
-     "dark essence"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Steel tools",
-    "goods": [
-     "steel tools"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Beasts",
-    "goods": [
-     "beasts"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Roast reward",
-    "goods": [
-     "roast"
+     "gloves"
     ]
    }
   ]
@@ -3263,7 +3342,7 @@
   },
   {
    "name": "Captives",
-   "note": "The thralls' dreads and housing (the shipped captive is the thrall). Each dread has one core building at tier 1 and is double a merc need; thralls come around tier 2."
+   "note": "The thrall rework: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance (a thrall's Defiance = the key table's Merc WP at its earned level; Control = 4 x the masters' WP; short, every thrall's Terror x Control / Defiance); three thrall needs, Food, Discipline and Wellbeing, each with one core building and no Job. Thralls come around tier 2."
   },
   {
    "name": "Quest and other",
@@ -5220,12 +5299,12 @@
   },
   {
    "category": "Captives",
-   "name": "Captive Quarters",
-   "status": "settled",
+   "name": "Prison",
+   "status": "draft",
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "The thralls' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 5 cells. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige."
+    "text": "Housing, mirroring the Dormitory, for captives and thralls (was the Captive Quarters): the thralls' cells and the captives' pens (moved here from the Yard), no Job, no consumption. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige. The cell relic acts as the room relic, with Terror for Morale."
    },
    "upgrades": [
     {
@@ -5255,11 +5334,282 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": 5 / 10 / 15 / 20 / 25, the same as the rooms."
+   "note": ": 5 / 10 / 15 / 20 / 25 cells, the same as the rooms. The pens' ladder is the balancer's."
   },
   {
    "category": "Captives",
-   "name": "Captives' Yard",
+   "name": "Torture Chamber",
+   "status": "draft",
+   "jobs": [
+    {
+     "name": "Thrall master",
+     "skill": "Intimidation; mercs only",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Unlimited Thrall master places. The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it, so Control exists before the first thrall."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Rawhide Whips",
+     "tier": 2,
+     "consumes": [
+      "hides"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Chains",
+     "tier": 3,
+     "consumes": [
+      "iron"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Binding Rites",
+     "tier": 4,
+     "consumes": [
+      "spirit essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ": its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."
+  },
+  {
+   "category": "Captives",
+   "name": "Thrall Mess",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [
+     "vegetables",
+     "water"
+    ],
+    "text": "Food from tier 1 · Where the thralls eat (new)."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Gruel",
+     "tier": 2,
+     "consumes": [
+      "gruel"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fish",
+     "tier": 2,
+     "consumes": [
+      "fish"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Milk",
+     "tier": 2,
+     "consumes": [
+      "milk"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Wooden bowls",
+     "tier": 2,
+     "consumes": [
+      "woodenware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Bread",
+     "tier": 3,
+     "consumes": [
+      "bread"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meat scraps",
+     "tier": 3,
+     "consumes": [
+      "meat"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cheese",
+     "tier": 3,
+     "consumes": [
+      "cheese"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beer",
+     "tier": 3,
+     "consumes": [
+      "beer"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Roast reward",
+     "tier": 4,
+     "consumes": [
+      "roast"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meal",
+     "tier": 4,
+     "consumes": [
+      "meal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Glassware",
+     "tier": 4,
+     "consumes": [
+      "glassware"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Wine",
+     "tier": 4,
+     "consumes": [
+      "wine"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Captives",
+   "name": "Discipline Yard",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [
+     "wood",
+     "flax"
+    ],
+    "text": "Discipline from tier 1 · No workers (the old Torture Chamber's goods)."
+   },
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Rope binds",
+     "tier": 2,
+     "consumes": [
+      "rope"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Breaking stone",
+     "tier": 2,
+     "consumes": [
+      "stone"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Hauling planks",
+     "tier": 2,
+     "consumes": [
+      "planks"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Leather straps",
+     "tier": 2,
+     "consumes": [
+      "leather"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Irons",
+     "tier": 3,
+     "consumes": [
+      "iron tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Venom",
+     "tier": 3,
+     "consumes": [
+      "poison"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cages",
+     "tier": 3,
+     "consumes": [
+      "cages"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Cudgels",
+     "tier": 3,
+     "consumes": [
+      "practice weapons"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel irons",
+     "tier": 4,
+     "consumes": [
+      "steel tools"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Beasts",
+     "tier": 4,
+     "consumes": [
+      "beasts"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Dark rites",
+     "tier": 4,
+     "consumes": [
+      "dark essence"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Brands",
+     "tier": 4,
+     "consumes": [
+      "fire essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Captives",
+   "name": "Captive Yard",
    "status": "settled",
    "jobs": [
     {
@@ -5271,25 +5621,16 @@
    ],
    "base": {
     "goods": [
-     "vegetables",
      "herbs",
      "linen"
     ],
-    "text": "Keep from tier 1 · The Interrogation Room (a tier-1 upgrade) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not the Keep's: the Yard serves Keep with nobody in it."
+    "text": "Wellbeing from tier 1 · The Interrogation Room (a tier-1 upgrade) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it."
    },
    "upgrades": [
     {
      "kind": "special",
      "name": "Interrogation Room",
      "tier": 1
-    },
-    {
-     "kind": "toggle",
-     "name": "Gruel",
-     "tier": 2,
-     "consumes": [
-      "gruel"
-     ]
     },
     {
      "kind": "toggle",
@@ -5317,18 +5658,34 @@
     },
     {
      "kind": "toggle",
-     "name": "Bread",
-     "tier": 3,
+     "name": "Salve",
+     "tier": 2,
      "consumes": [
-      "bread"
+      "salve"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Juice",
+     "name": "Wool blankets",
      "tier": 3,
      "consumes": [
-      "juice"
+      "wool"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Potions",
+     "tier": 3,
+     "consumes": [
+      "potion"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Chamber pots",
+     "tier": 3,
+     "consumes": [
+      "pottery"
      ]
     },
     {
@@ -5341,26 +5698,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Woodenware",
-     "tier": 3,
-     "consumes": [
-      "woodenware"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Yard bath",
-     "tier": 3,
-     "consumes": [
-      "wood"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Meal",
+     "name": "Medicines",
      "tier": 4,
      "consumes": [
-      "meal"
+      "medicines"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Herbal tea",
+     "tier": 4,
+     "consumes": [
+      "tea"
      ]
     },
     {
@@ -5373,146 +5722,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Cheese",
+     "name": "Gloves",
      "tier": 4,
      "consumes": [
-      "cheese"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Potions",
-     "tier": 4,
-     "consumes": [
-      "potion"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Beer",
-     "tier": 4,
-     "consumes": [
-      "beer"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Games",
-     "tier": 4,
-     "consumes": [
-      "games"
-     ]
-    }
-   ],
-   "prestigeBonus": "",
-   "note": ""
-  },
-  {
-   "category": "Captives",
-   "name": "Torture Chamber",
-   "status": "settled",
-   "jobs": [
-    {
-     "name": "Thrall master",
-     "skill": "Intimidation",
-     "slots": 4,
-     "note": ""
-    }
-   ],
-   "base": {
-    "goods": [
-     "wood",
-     "water"
-    ],
-    "text": "Discipline from tier 1 · Merc workers. Heavy on workers, light on goods."
-   },
-   "upgrades": [
-    {
-     "kind": "toggle",
-     "name": "Rope",
-     "tier": 2,
-     "consumes": [
-      "rope"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Leather",
-     "tier": 2,
-     "consumes": [
-      "leather"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Breaking stone",
-     "tier": 2,
-     "consumes": [
-      "stone"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Meat",
-     "tier": 3,
-     "consumes": [
-      "meat"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Iron tools",
-     "tier": 3,
-     "consumes": [
-      "iron tools"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Venom",
-     "tier": 3,
-     "consumes": [
-      "poison"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Cages",
-     "tier": 3,
-     "consumes": [
-      "cages"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Dark essence",
-     "tier": 4,
-     "consumes": [
-      "dark essence"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Steel tools",
-     "tier": 4,
-     "consumes": [
-      "steel tools"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Beasts",
-     "tier": 4,
-     "consumes": [
-      "beasts"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Roast reward",
-     "tier": 4,
-     "consumes": [
-      "roast"
+      "gloves"
      ]
     }
    ],

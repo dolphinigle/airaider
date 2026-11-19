@@ -121,8 +121,9 @@ const RESEARCH = {
     ["Dormitory", null, "Merc rooms · start", true],
     ["Mess Hall", "Dormitory", "Food · vegetables"], ["Tavern", "Dormitory", "Drink · water"], ["Bathhouse", "Dormitory", "Hygiene · hot bath (wood)"],
     ["Laundry", "Dormitory", "Clothing · linen"], ["Infirmary", "Dormitory", "Medicine · herbs · Patients"], ["Common Room", "Dormitory", "Entertainment · 2 Entertainers"]] },
-  Captives: { note: "Housing and the thralls' dreads; thralls come around tier 2 (D-0428). The two dreads are parallel.", nodes: [
-    ["Captive Quarters", null, "Thrall cells · T2"], ["Captives' Yard", "Captive Quarters", "Keep dread · water"], ["Torture Chamber", "Captive Quarters", "Discipline dread"], ["Training Pit", "Captive Quarters", "Thrall XP"]] },
+  Captives: { note: "Housing, Control and the thralls' three needs; thralls come around tier 2 (D-0428). D-1063: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control before the first thrall is broken in the Captive Yard.", nodes: [
+    ["Prison", null, "Thrall cells, captive pens · T2"], ["Torture Chamber", "Prison", "Thrall masters · Control"], ["Captive Yard", "Torture Chamber", "Wellbeing · Interrogation Room"],
+    ["Thrall Mess", "Prison", "Food · vegetables, water"], ["Discipline Yard", "Prison", "Discipline · wood, flax"], ["Training Pit", "Prison", "Thrall XP"]] },
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
     ["Farm", null, "Vegetables · T1"],
     ["Tailor", "Farm", "Linen from flax · T1"], ["Kitchen", "Farm", "Gruel from grain · T2"], ["Shrine", "Kitchen", "Charms, spirit essence (Spirit) · T3"],

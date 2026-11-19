@@ -64,35 +64,51 @@
   },
   {
    "name": "Captives",
-   "note": "Housing and the thralls' dreads; thralls come around tier 2. The two dreads are parallel.",
+   "note": "Housing, Control and the thralls' three needs; thralls come around tier 2.: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control before the first thrall is broken in the Captive Yard.",
    "ramp": false,
    "nodes": [
     {
-     "id": "Captive Quarters",
+     "id": "Prison",
      "parents": [],
-     "subtitle": "Thrall cells · T2",
-     "start": false
-    },
-    {
-     "id": "Captives' Yard",
-     "parents": [
-      "Captive Quarters"
-     ],
-     "subtitle": "Keep dread · water",
+     "subtitle": "Thrall cells, captive pens · T2",
      "start": false
     },
     {
      "id": "Torture Chamber",
      "parents": [
-      "Captive Quarters"
+      "Prison"
      ],
-     "subtitle": "Discipline dread",
+     "subtitle": "Thrall masters · Control",
+     "start": false
+    },
+    {
+     "id": "Captive Yard",
+     "parents": [
+      "Torture Chamber"
+     ],
+     "subtitle": "Wellbeing · Interrogation Room",
+     "start": false
+    },
+    {
+     "id": "Thrall Mess",
+     "parents": [
+      "Prison"
+     ],
+     "subtitle": "Food · vegetables, water",
+     "start": false
+    },
+    {
+     "id": "Discipline Yard",
+     "parents": [
+      "Prison"
+     ],
+     "subtitle": "Discipline · wood, flax",
      "start": false
     },
     {
      "id": "Training Pit",
      "parents": [
-      "Captive Quarters"
+      "Prison"
      ],
      "subtitle": "Thrall XP",
      "start": false
