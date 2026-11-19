@@ -24,7 +24,7 @@ const K = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ gr
 function forgeGame(seed = 1, mat: Partial<Material> = {}): { s: GameState; g: Material } {
   const s = newGame({ seed });
   s.base.buildings.Forge = forgeBuilding(9);
-  s.gold = 5000;
+  s.gold = 20000; // a 3★ Material at a high star can cost over 5000 (seed 50 after D-1080)
   const g = { ...newMaterial(s, 3, 9, 'Unidentified material ★★★: a strange bundle'), ...mat };
   s.roster.materials.push(g);
   staff(s, s.roster.mercs[0]!.id);

@@ -298,7 +298,7 @@ describe('D-0405: screens and saves', () => {
 
 describe('D-0405: the auto-player teaches', () => {
   it('staffs the Trainer slot, gives free places a lesson, stops a finished one, and the students learn', () => {
-    const { s: s0, student } = ground(6); // D-0556 re-rolled the starters: on seed 5 the stay-home Leadership starter recruits at the Inn all 24 weeks
+    const { s: s0, student } = ground(5); // D-1080 re-dealt the skills: seed 5 again (seed 6's trainer no longer teaches in 24 weeks; D-0556 had moved it off 5)
     let s = s0;
     s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
     // X1 (D-0464 item 6, D-0466): the founder (mercs[0]) now quests nearly every week (its Guaranteed 4★ battle skill against plain

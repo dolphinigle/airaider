@@ -289,6 +289,7 @@ describe('week/views: a good stopped for want of an input', () => {
   it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
     // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
     const s = clone(s0), id = takeWorker(s);
+    s.roster.mercs.find(m => m.id === id)!.skills.Tailoring = { star: 3, level: 5, xp: 0 }; // enough work to reach the target (D-1080 re-dealt the skills)
     const b = makeBuilding('Tailor', 30);
     b.tiles = ['linen', 'linen', 'linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Tailor = b;
