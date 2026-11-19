@@ -2,26 +2,25 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1062, E-0378 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1063, E-0378 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
-- **Balance pass 1, round 6, on `code/balance-2` (`/home/irvan/airaider-bal2`, not merged).** Main still has the step-1 build from this morning, which the designer playtested and rejected. Since then the whole game, Lv 1-21, has been re-derived on paper (E-0376 rounds 2-6, D-1045 to D-1061):
+- **Balance pass 1 round 6 is merged; the designer playtests a NEW GAME (2026-11-19).** The whole game, Lv 1-21, is derived on paper (E-0376 rounds 2-6, D-1045 to D-1062):
   - WP +0.5 a level;
   - manpower 3-8 in T1, 10-18 in T2;
   - the T1 item from the needs on at Lv 3;
   - a T1 opening with no herbs or linen;
-  - Survival a common skill, Mining specific;
-  - quest surplus counted whole, drops as forms of it;
-  - drops derived from the rows' needs;
-  - Morale to reach smoothed convex;
-  - the thrall peg, **a thrall's upkeep = ¾ a merc's** (designer, D-1060), so a master + 4 thralls net ⅓ more per manpower at every row.
+  - Survival a common skill;
+  - quest surplus counted whole, drops derived from the rows' needs;
+  - Morale and Terror to reach smoothed convex;
+  - the thrall peg, **a thrall's upkeep = ¾ a merc's** (designer, D-1060): a master + 4 thralls net ⅓ more per manpower, asserted by `--check` against the engine's params.
 
-  Four independent read-only audits found 8-9 defects each, all fixed through the derivation. The fourth audit's fixes are with a fresh Opus balancer now (thrall Terror including the master's service, combat relics, tiles by the tier bought in, the T1 dread item, `--check` against the engine). **The method's hard rules** (balance.md section 0, the designer's words): derive, no guesswork, no benching, failures reproduced on paper, rulings verbatim. If a pass breaks them again, the next one is paper only and the table goes to the designer.
+  Four independent audits were fixed through the derivation; the fifth was skipped at the designer's request for speed ("we're going to rebalance later anyways"). 71 tests are `it.skip`. Watch: a later-tier building's first tiles cost the early prices (tiles priced by tile number). **The method's hard rules** (balance.md section 0): derive, no guesswork, no benching, failures reproduced on paper, rulings verbatim.
 
 ## Next
 
-1. **Finish round 6, then a fifth audit, then merge to main through `airaider-fix`**, and the designer playtests a NEW GAME. The seed-3 auto-player run lagged the paper by about a level at week 15. The designer, verbatim: "you can debug the lag once you done balancing and i playtest it".
+1. **The designer's playtest of the new game,** then the Thrall master design. The seed-3 auto-player run lagged the paper by about a level at week 15. The designer, verbatim: "you can debug the lag once you done balancing and i playtest it".
 2. **Design the Thrall master system (design, not balance).** The designer's direction, verbatim (D-1060): "have tharllmaster WP determines the total WP of the thralls that it can handle. so for example, when the thralls are low leveld, a high level thrallmaster can handle many. an underleved thrallmaster could barely even handle one. but when they ar ethe same (aka in balancer), then the ratio is 1 thrallmaster to 4 thralls." Also: "the \"tranlsastion from wp to thralls it can handle\" needs a design. the concept is that but the design needs to work." The open points: which WP counts, how a shortfall applies, whether several masters pool, what both UIs show. Not coded: the engine keeps one master per four thralls (D-0816).
 3. **Then code it and balance it** on the peg (the balance needs no separate thrall targets: thralls are pegged to mercs).
 4. **Then step 2** (only when the designer says): the fast simulation on the key table, E-0372's quest-mod misses, BT-015 to BT-018, the 71 skipped tests.
