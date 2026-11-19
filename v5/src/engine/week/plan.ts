@@ -9,7 +9,7 @@ import {
   activeLessons, activeNodes, activeSlots, jobOf, lessonStatus, lessonsOf, needsShort, placesLeft, prestigeInUse, studentsOf, teachable, trainersOf, unstaffedNeeds,
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
-import { hungerPreview, idleUnits, medicineNote, previewWeek, unmetText } from './index';
+import { hungerPreview, idleUnits, previewWeek, unmetText } from './index';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
 import { forgeNote, lockText, maxHp, wardWarning } from '../roster';
@@ -23,7 +23,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forge' | 'handlers' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'forge' | 'handlers' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -75,8 +75,6 @@ export function weekPlan(s: GameState): WeekPlan {
     const xs = hunger.filter(h => h.need === need && !h.leaving);
     if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need), kind: need === 'Food' ? 'hungry' : 'thirsty', units: xs.map(h => h.unit), need });
   }
-  const medicine = medicineNote(s); // D-0451: every Medicine good out of stock: no HP heals this week
-  if (medicine) warnings.push({ text: medicine, fix: fixAt('Medicine'), kind: 'medicine', need: 'Medicine', units: s.roster.mercs.filter(m => m.wound).map(m => m.id) });
   const ward = wardWarning(s); // D-0857 point 7: the captive converts (or is done) with no free cell or room: it waits locked
   if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: "Captives' Yard" });
   const forge = forgeNote(s); // D-0802: a Material and no Forger, a Forger and no Material, too little gold: nothing made
@@ -116,7 +114,5 @@ export function weekPlan(s: GameState): WeekPlan {
   const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
   for (const r of rows) counts[r.kind]++;
   for (const r of rows) { const hs = hunger.filter(x => x.unit === r.unit).map(h => h.text); if (hs.length) r.note = [r.note, ...hs].filter(Boolean).join(' · '); }
-  // D-0451: a wound carried from a week with no medicine (its HP below max until a week with Medicine in stock)
-  for (const r of rows) { const m = findUnit(s, r.unit); if (m?.wound) r.note = [r.note, `wounded: HP ${m.hp}/${maxHp(m)} (no medicine)`].filter(Boolean).join(' · '); }
   return { rows, warnings, counts, calendar: cal.label, forecast: cal.forecast };
 }

@@ -428,7 +428,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
-  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good) : itemDrawShare(b.need, i.good, i.tier, i.own))); // a ration draws P.morale.rationWp, an item its spending level's WP
+  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
   return out;
 }
 
@@ -557,9 +557,9 @@ function needScore(s: GameState, b: Basket): number {
 // ------------------------------------------------------------ step 5: Morale and Terror
 
 /** The highest level a Morale (Terror) score supports (P.morale.forLevel, D-0298); at least 1. */
-export function moraleLevelFor(morale: number): number {
+export function moraleLevelFor(morale: number, table: number[] = P.morale.forLevel): number {
   let lv = 1;
-  for (let L = 2; L < P.morale.forLevel.length; L++) if (morale + EPS >= P.morale.forLevel[L]!) lv = L; else break;
+  for (let L = 2; L < table.length; L++) if (morale + EPS >= table[L]!) lv = L; else break;
   return lv;
 }
 
@@ -571,7 +571,7 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
   const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
   // D-0292: × its node's efficiency; D-0427: Blessed adds its Morale in a merc's room
-  return r ? (slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint + (slot.kind === 'room' ? traitMorale(r) : 0)) * slotEff(s, slot) : 0;
+  return r ? (slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'room' ? traitMorale(r) : 0)) * slotEff(s, slot) : 0;
 }
 
 /**
@@ -581,18 +581,28 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
  * when the merc got none of their goods). moraleLevel = the highest level that score supports (it caps every trained skill, D-0298).
  */
 export const unmetMorale = (m: Merc): { need: string; v: number }[] =>
-  m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -(P.morale.unmetPenalty[need] ?? 0) }));
+  m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -unmetPenaltyOf(need, m.level) }));
+/** D-1054: one trait's Morale for a merc at `level`: its old points (D-0298, P.morale.traitMorale) x P.morale.traitShare of the Morale to
+ *  reach its next level (the last level's own at the cap), so a gloomy merc lags a level's item and never stops for good. */
+export const traitPointOf = (name: string, level: number): number => {
+  const f = P.morale.forLevel, need = f[Math.min(level + 1, f.length - 1)] ?? 0;
+  return Math.round((P.morale.traitMorale[name] ?? 0) * P.morale.traitShare * need * 100) / 100;
+};
+/** A merc's traits' Morale (D-0298, D-1054). */
+export const traitMoraleOf = (m: { traits: { name: string }[]; level: number }): number => m.traits.reduce((a, t) => a + traitPointOf(t.name, m.level), 0);
+/** An unmet basic need's Morale (D-0546: P.morale.unmetPenalty); `level` unused (one fixed size, D-1045). */
+export const unmetPenaltyOf = (need: string, _level?: number): number => P.morale.unmetPenalty[need] ?? 0;
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   syncOver(s); // D-0840: the week's leavers and rungs paid move the overage before the levels are read
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
     if (!m.thrall) {
-      v += m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
+      v += traitMoraleOf(m);
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
     }
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
-    m.moraleLevel = moraleLevelFor(m.morale);
+    m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table
     const lv = supported(m), was = supported(m, before), lost = overLost(m); // D-0840: the level it supports after the manpower overage
     ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${lv}${lost ? `, ${lost} fewer: over the manpower limit` : ''}${lv !== was ? `, was ${was}` : ''}).` });
   }

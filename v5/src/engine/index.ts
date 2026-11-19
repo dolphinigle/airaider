@@ -23,7 +23,7 @@ export type { CalendarView } from './calendar';
 export {
   abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, roomEffect, roomEffectText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotFit, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeNeed, forgeNote, forgeRaises, forgeWork, forgerOf, needText, raiseLine, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
-  hungerStatus, leavingMercs, restHp, streakOf,
+  hungerStatus, leavingMercs, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, YARD, bestBase, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents,
   // D-0857, D-0859 (roster/ward.ts): the Captives' Yard's Warden and Captive place, the lock, the forecast; a thrall back to the pens
@@ -67,7 +67,7 @@ export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './b
 export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, worldView, hardOpen, nightmareOpen, squad3Open, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, type ItemAnswers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
 export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesFor, rulesOf, traitWants, blessingsOf, fightInput, modChips, modStar, modText, modValue, starValue } from './fight';
 export type { FighterView, Matchup, ModChip } from './fight';
-export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, mercRing, needNotes, prepPending, prestigeBreakdown, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
+export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, needNotes, prepPending, prestigeBreakdown, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield } from './base';

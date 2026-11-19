@@ -325,7 +325,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const sq = after.quest.run.squad.map(id => after.roster.mercs.find(m => m.id === id)).filter((m): m is NonNullable<typeof m> => !!m);
       const max = sq.reduce((a, m) => a + maxHp(m), 0);
       rations.starts.push(max ? sq.reduce((a, m) => a + (after.quest.run!.hp[m.id] ?? m.hp), 0) / max : 1);
-      woundedGoer = sq.some(m => m.wound);
+      woundedGoer = false;
       for (const m of sq) units.went[m.id] = after.week; // BT-012: who still quests
     }
     if (after.quest.run?.paid != null && s.quest.run?.paid == null) questGold += after.quest.run.paid; // the run's pay, banked this step
@@ -349,7 +349,6 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       // D-0449 to D-0452: the week's ration signals
       for (const g of Object.values(RATION_GOOD)) if (!((s.stock[g] ?? 0) > 1e-9)) rations.out[g]!++;
       if (medicineOut(s)) rations.medOut++;
-      if (s.roster.mercs.some(m => m.wound)) rations.unhealed++;
       if (isHalt(s, log.week)) rations.winterLeft += s.roster.fallen.filter(f => f.week === log.week && (f.cause === 'hunger' || f.cause === 'thirst')).length;
       if (log.quest) { rations.quests++; if (log.quest.outcome === 'win') rations.wins++; if (woundedGoer) { rations.woundedStarts++; if (log.quest.outcome === 'win') rations.woundedWins++; } }
       woundedGoer = false;

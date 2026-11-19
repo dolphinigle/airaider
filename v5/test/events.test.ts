@@ -1,6 +1,6 @@
 // D-0406: weekly events (docs/design/events.md): the tables, the director's schedule, every event kind's effect, Need Met Free,
 // the work-output exemption, determinism and the banner.
-import { describe, expect, it } from 'vitest';
+import { beforeAll, afterAll, describe, expect, it } from 'vitest';
 import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
@@ -11,6 +11,12 @@ import { seedRng } from '../src/engine/rng';
 import { clone } from '../src/engine/util';
 import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
+// D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
+// whole pay in gold (quest.test's D-1049 test pins the split)
+const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) }, MS = [...P.quest.materialShare];
+beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; });
+afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; P.quest.materialShare = MS; });
+
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const copy = (s: GameState): GameState => clone(s);
@@ -484,10 +490,15 @@ describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
     expect(line('out.farm.down.mild')).not.toMatch(/Answer:|Use it:/); // D-0597: no advice lines
   });
   it('the text UI shows the banner on the board and the base, the events on the report; none when none is in force', () => {
-    let s = newGame({ seed: 1 }), guard = 0; // E-0376 (D-1022: no equipped slot is dealt, so every seed's dice moved): seed 4 has two events in force at week 3
     const text = (g: GameState): string => renderScreen(g, choices(g));
-    expect(text(s)).not.toMatch(/\[GOOD\]|\[BAD\]/);
-    while (s.week < 3 && guard++ < 3000) s = step(s, autoPick(s, choices(s))!.cmd).state;
+    // the first seed whose auto-played week 3 holds exactly one event, a good one (the dice move with every balance pass: E-0376)
+    let s = newGame({ seed: 1 });
+    for (let seed = 1; seed <= 40; seed++) {
+      let x = newGame({ seed }), guard = 0;
+      if (seed === 1) expect(text(x)).not.toMatch(/\[GOOD\]|\[BAD\]/);
+      while (x.week < 3 && guard++ < 3000) x = step(x, autoPick(x, choices(x))!.cmd).state;
+      if (x.events.active.length === 1 && /\[GOOD\] /.test(text(x))) { s = x; break; }
+    }
     expect(s.events.active).toHaveLength(1);
     expect(text(s)).toMatch(/\[GOOD\] /); // week 3 board
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;

@@ -711,7 +711,7 @@ How the numbers a balancer tunes act, by their `params.ts` names; the decision n
 - The shown odds are the real fight played out (`fight.oddsRuns`, HP carried, `healAfterFight`, each fight's luck `formSpread`); `cli calib` checks them. The analytic estimate (`fight.estimateCal`) only ranks squads; refit it with `calib.ts` and `modwin.ts` when foes, abilities or mods change.
 
 **Healing, captives, the Forge, the Inn** (D-0427, D-0428, D-0451, D-0662, D-0671, D-0803, D-0946)
-- A Patient bed heals one injury a week while its fee (`roster.healFee`) is paid. The Medicine shortage (D-0451): with every Medicine good out, the wounded stay wounded that week; keep it rare for a sensible player (BT-006). Open, the balancer's: whether "out" means every Medicine good or only Herbs, and whether all or part of the wounded stay wounded.
+- A Patient bed heals one injury a week while its fee (`roster.healFee`) is paid. The Medicine shortage (D-0451): with every Medicine good out, the wounded stay wounded that week; keep it rare for a sensible player (BT-006). Open, the balancer's: whether "out" means every Medicine good or only Herbs, and whether all or part of the wounded stay wounded. *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
 - Captives and thralls draw no wage, captives in the pens no upkeep (D-0428); the pens' and the Captive buyer's numbers are BT-011's. A forge costs `forge.cost`; its need `forge.need`, each named upgrade + `forge.upgradeMod`. The Inn's star row rises with its output (`quest.innRowPerOutput`); its notices are free leans (D-0946).
 
 **Starting state** (D-0309, D-0452, D-0478, D-0480)

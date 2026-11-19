@@ -54,7 +54,7 @@ export interface Merc {
   level: number;           // 1–20 (D-0291)
   xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
   hp: number;              // between quests max (D-0305), less `wound`; max from level and CON (roster's maxHp)
-  wound?: number;          // D-0451: HP short of max carried into the next week (every Medicine good was out of stock when the squad came home); absent: whole. Written only by roster's homeComing
+  // wound (D-0451's HP carried with no medicine) removed, D-1047
   attrs: Record<Attr, number>; // D-0457: as rolled, in whole tenths, 50–150 (5.0–15.0, D-0298's curve smoothed); traits, injuries and the relic shift them when read (roster attrTenths)
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
   battle: BattleSkillState[]; // 0 or 1: the fighting combat skill (D-0556: it is the class; D-0585: a second combat skill lives in `skills` only and never fights)

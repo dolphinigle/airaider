@@ -168,7 +168,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 ## HP, injuries, death
 
 - **Merc HP comes from merc level and CON** (D-0297, D-0298).
-- **HP carries over between a quest's fights,** and heals fully when the squad comes home (D-0293, D-0305, D-0450), except in a Medicine shortage (D-0451; [mercs.md](mercs.md)). **After each won fight every merc in the squad heals 15% of max HP** (D-0324).
+- **HP carries over between a quest's fights,** and heals fully when the squad comes home (D-0293, D-0305, D-0450), except in a Medicine shortage (D-0451; [mercs.md](mercs.md)). **After each won fight every merc in the squad heals 15% of max HP** (D-0324). *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
 - **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight, plus the heal after the fight (D-0324). No Death's Door (D-0305).
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).

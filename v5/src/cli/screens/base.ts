@@ -2,6 +2,7 @@
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
+import { traitMoraleOf } from '../../engine/base/week';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
@@ -323,7 +324,7 @@ const NEEDS_SCREEN: Render = s => {
     const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the unmet needs' penalties, D-0546)
     const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0);
-    const traits = m.thrall ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
+    const traits = m.thrall ? 0 : traitMoraleOf(m), rest = m.morale - needSum - traits;
     const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/unmet ${sign(rest)}${m.unmet?.length ? ` (no ${m.unmet.join(', no ')})` : ''}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)

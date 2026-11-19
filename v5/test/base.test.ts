@@ -1,5 +1,6 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
 import { describe, expect, it } from 'vitest';
+import { unmetPenaltyOf } from '../src/engine/base/week';
 import { openBeds } from './unlock-helpers';
 import { FOOD_GOODS, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
@@ -27,7 +28,7 @@ function rich(seed = 1): GameState {
   const s = newGame({ seed });
   s.gold = 1e6;
   s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little)
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
@@ -398,7 +399,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const s = rich(), ms = s.roster.mercs.map(m => plain(m, { Cooking: 1 }));
     build(s, 'Mess Hall');
     run(s, { t: 'assign', unit: ms[0]!.id, building: 'Mess Hall', job: 0 });
-    s.stock.vegetables = 100;
+    s.stock.vegetables = 100; s.stock.linen = 100; s.stock.herbs = 100; s.stock.water = 100; // D-1046: the opening has no linen, no herbs; D-1049: little water
     return { s, ms };
   }
   it('B21: mercs start with no needs; a need opens only through research of its core building', () => {
@@ -417,7 +418,7 @@ describe('Morale and Terror (B21–B26)', () => {
     for (const m of ms) expect(m.morale).toBeCloseTo(itemPoints('Food', 1)); // unstaffed: the goods alone (D-0490, D-0492), no service points
     expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * itemDrawShare('Food', 'vegetables', 1));
     s.stock.vegetables = 0; week(s);
-    for (const m of ms) expect(m.morale).toBe(-P.morale.unmetPenalty.Food!); // no Food at all: the penalty (D-0546: the other needs still met)
+    for (const m of ms) expect(m.morale).toBe(-unmetPenaltyOf('Food', m.level)); // no Food at all: the penalty (D-0546: the other needs still met)
   });
   it('B23, D-0927: each item draws its own tier\'s X whatever else is on; a new good raises Morale and adds only its own draw', () => {
     const { s, ms } = fed();
@@ -597,7 +598,9 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     week(s);
     // D-1022: steeper than linear in the slot score, no cap (score 40: Craftsmanship alone)
-    expect(relicMod(40)).toBeCloseTo(P.base.relicModCoef * 40 ** P.base.relicModPower);
+    const t = P.base.relicModByStar; // D-1046: the star table, on the last step's slope past 5
+    expect(relicMod(40)).toBeCloseTo(t[4]! + (t[4]! - t[3]!) * 35);
+    expect(relicMod(1)).toBeGreaterThan(0); expect(relicMod(3)).toBeCloseTo(t[2]!);
     expect(relicMod(4) / relicMod(2)).toBeGreaterThan(2);
     expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + relicMod(40)) / (1 + P.base.tierStepMod));
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
@@ -710,15 +713,15 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const cM = P.prestige.purchase[0]!, cT = cM; // one Prestige price a tier (balance-numbers.md "Time")
     research(s, 'Mess Hall'); research(s, 'Tavern');
     run(s, { t: 'build', building: 'Tavern' });
-    s.base.prestige.held = baseline + 2; // cM + cT - 2 short: Tavern to 0%, Mess Hall short the rest
+    s.base.prestige.held = baseline + cM / 2; // cT + cM / 2 short: Tavern to 0%, Mess Hall at half (D-1049: a T1 purchase may hold 1)
     applyEff(s);
     const [a, b] = s.base.prestige.entries.filter(e => ['Mess Hall', 'Tavern'].includes(e.building));
     expect(b!.eff).toBe(0);
-    expect(a!.eff).toBeCloseTo((cM - (cM + cT - 2 - cT)) / cM);
+    expect(a!.eff).toBeCloseTo(0.5);
     expect(s.base.buildings.Tavern!.eff).toBe(0);
-    s.base.prestige.held = baseline + cM + cT - 2; // 2 short on the Tavern
+    s.base.prestige.held = baseline + cM + cT / 2; // half the Tavern short
     applyEff(s);
-    expect(s.base.buildings.Tavern!.eff).toBeCloseTo((cT - 2) / cT);
+    expect(s.base.buildings.Tavern!.eff).toBeCloseTo(0.5);
     expect(s.base.prestige.entries[0]!.eff).toBe(1);
   });
   it('P8: 6 short on a 30 entry leaves it at 80%', () => {

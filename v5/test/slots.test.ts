@@ -6,7 +6,7 @@ import { openRooms } from './unlock-helpers';
 import { aiRequests, attrTenths, choices, effLevel, maxHp, newGame, P, power, step } from '../src/engine';
 import { RELIC_NODE, fitsSlot, houseUnit, makeBuilding, roomRelicMorale, slotAsk, unfitText } from '../src/engine/base';
 import { rollWants } from '../src/engine/base/actions';
-import { dealAsk, roomEffect, newMerc, skillLevel, slotScore } from '../src/engine/roster';
+import { dealAsk, roomCombatTenths, roomEffect, roomSkillTenths, newMerc, skillLevel, slotScore } from '../src/engine/roster';
 import { startHp } from '../src/engine/fight';
 import { pick, seedRng } from '../src/engine/rng';
 import { autoPick } from '../src/cli/policy';
@@ -139,17 +139,17 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
   it('a Skill quality raises a held skill\'s working level 0.4 a star, an Attribute quality its attribute 0.5 a star, with no cap; Combat Melee and Ranged (D-0561 item 12)', () => {
     const r = relic('r831', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Combat', star: 5 }, { group: 'Style', value: 'Gothic', star: 3 }] });
     const e = roomEffect(r);
-    expect([P.slots.skillPerStarTenths, P.slots.attrPerStarTenths]).toEqual([4, 5]);
-    expect(e.skills.Cooking).toBe(2 * P.slots.skillPerStarTenths); // D-0457: tenths (0.8 is 8)
+    expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)
+    expect(e.skills.Cooking).toBe(roomSkillTenths(2, 1)); // D-0457: tenths (0.8 is 8)
     expect(e.attrs.STR).toBe(Math.round(1.5 * P.slots.attrPerStarTenths)); // D-0457: whole tenths, a half star rounded
-    expect(e.skills.Melee).toBe(5 * P.slots.skillPerStarTenths); // 5★ × 4 tenths = 20
-    expect(e.skills.Ranged).toBe(5 * P.slots.skillPerStarTenths);
+    expect(e.skills.Melee).toBe(roomCombatTenths(5, 1)); // D-1062: a Combat quality on the fight's level table, not ÷ (1 + E)
+    expect(e.skills.Ranged).toBe(roomCombatTenths(5, 1));
     expect(e.skills.Magic).toBeUndefined();
     expect(e.skills.Spirit).toBeUndefined();
     const mg = roomEffect(relic('r833', 'Decor', { qualities: [{ group: 'Skill', value: 'Magic', star: 1 }] }));
-    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([P.slots.skillPerStarTenths, P.slots.skillPerStarTenths, undefined]);
+    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([roomCombatTenths(1, 1), roomCombatTenths(1, 1), undefined]);
     // D-1022: no cap: two Cooking qualities of 5★ and 4★ add 3.6 levels (was capped at 2), a 5★ CON quality 2.5 (was 2)
-    expect(roomEffect(relic('r834', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(36);
+    expect(roomEffect(relic('r834', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(roomSkillTenths(5, 1) + roomSkillTenths(4, 1));
     expect(roomEffect(relic('r832', 'Decor', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(25);
   });
   it('a relic in its room moves the merc\'s effLevel, attributes and Power through step, and still gives its Morale; taking it out undoes it; a dismissed merc leaves it in the room', () => {
@@ -165,7 +165,7 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     const n = s.roster.mercs[0]!;
     expect(n.worn?.relic).toBe('r841');
     expect(roomRelicMorale(s, n)).toBeCloseTo(slotScore(s.roster.relics[0]!, n.wants) * P.morale.roomRelicPerPoint); // the Morale part stays (score ÷ 3)
-    expect(skillLevel(n, 'Cooking')).toBeCloseTo(lv + (2 * P.slots.skillPerStarTenths) / 10);
+    expect(skillLevel(n, 'Cooking')).toBeCloseTo(lv + (roomSkillTenths(2, n.level)) / 10);
     expect(effLevel(n, 'Cooking')).toBeGreaterThan(eff);
     expect(attrTenths(n, 'DEX')).toBe(dex + 2 * P.slots.attrPerStarTenths);
     if (battle === 'Melee' || battle === 'Ranged') expect(power(s, n)).toBeGreaterThan(pw);
@@ -190,8 +190,8 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     s.roster.relics.push(relic('r845', t.roomAsk[0]!, { qualities: [{ group: 'Skill', value: 'Mining', star: 2 }] }));
     s.screen = { name: 'stock' };
     s = run(s, { t: 'placeRelic', relic: 'r845', slot: { kind: 'cell', index: 0 } }).s;
-    expect(s.roster.thralls[0]!.worn?.skills.Mining).toBe(8);
-    expect(skillLevel(s.roster.thralls[0]!, 'Mining')).toBeCloseTo(1.8);
+    expect(s.roster.thralls[0]!.worn?.skills.Mining).toBe(roomSkillTenths(2, s.roster.thralls[0]!.level));
+    expect(skillLevel(s.roster.thralls[0]!, 'Mining')).toBeCloseTo(1 + (roomSkillTenths(2, s.roster.thralls[0]!.level)) / 10);
   });
   it('D-0432: HP follows a room relic\'s CON quality: a merc at max starts its quest at the new max; taking it out never leaves HP above max', () => {
     let s = openRooms(newGame({ seed: 9 }));

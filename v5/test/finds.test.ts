@@ -37,7 +37,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     expect(ticketKinds(s)).toEqual(['recruit']);
     const { tickets } = boardTickets(s, 60);
     for (let i = 0; i < 60; i++) for (const w of restockMarket(s)) if (w.ticket) tickets.push(w.ticket);
-    expect(tickets.length).toBeGreaterThan(100);
+    expect(tickets.length).toBeGreaterThan(10); // D-1056: a T1 board deals few Unknowns (the recruits the manpower row needs)
     expect(tickets.every(t => t.kind === 'recruit')).toBe(true);
     for (let k = 0; k < 40; k++) expect(['material', 'captive']).not.toContain(rungFor(s, k).kind);
   });
@@ -56,8 +56,10 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     expect(all / slots).toBeLessThan(0.5);            // mostly gold and goods (P.quest.goldDropShare + goodsDropShare)
     expect(gold / slots).toBeGreaterThan(0.15);        // a slot that pays gold
     expect(materials).toBeGreaterThan(0);              // gated, not gone
-    expect(materials / all).toBeGreaterThan(0.12); expect(materials / all).toBeLessThan(0.35); // D-0808: the weight is 15 of 65 (was 2 of 52)
-    expect(captives / all).toBeGreaterThan(0.2);       // common once the pens stand (D-0428)
+    const w = P.quest.unknownKinds, mShare = w.material! / (w.recruit! + w.captive! + w.material!); // D-1057: the weights derived from the Unknowns the rows need
+    expect(Math.abs(materials / all - mShare)).toBeLessThan(0.15);
+    expect(captives).toBeGreaterThan(0);               // dealt once the pens stand (D-0428), at its derived weight
+    expect(Math.abs(captives / all - w.captive! / (w.recruit! + w.captive! + w.material!))).toBeLessThan(0.15);
   });
 
   it('the War Room never targets a Material: no tick choice even with the Smithy, and a ticked recruit never deals one', () => {

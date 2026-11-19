@@ -35,6 +35,5 @@ writeFileSync(join(dir, 'food-winter.json'), JSON.stringify(w));
 const g = newGame({ seed: 7 }); // D-0451: week 6, no Medicine good in stock, a merc carrying a wound: End week says the wounded stay wounded
 g.phase = 'plan'; g.screen = { name: 'base' }; g.week = 6; g.events.active = [];
 g.stock.herbs = 0;
-g.roster.mercs[0]!.wound = 30; g.roster.mercs[0]!.hp -= 30;
 writeFileSync(join(dir, 'food-medicine.json'), JSON.stringify(g));
 console.log(join(dir, 'food-forecast.json'), join(dir, 'food-winter.json'), join(dir, 'food-medicine.json'));

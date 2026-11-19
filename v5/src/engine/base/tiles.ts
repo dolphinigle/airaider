@@ -9,7 +9,7 @@ import { BUILDINGS, GOODS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
-import { buildTier, goodValue, isProduction, treeOf, unitWork, inputUnits } from './tree';
+import { goodValue, isProduction, treeOf, unitWork, inputUnits } from './tree';
 
 const EPS = 1e-9;
 
@@ -56,8 +56,8 @@ export function startTiles(name: string): (string | null)[] {
   return Array.from({ length: P.base.tile.start }, (_, i) => { const g = goods[i % goods.length]; return g ? keysCheapFirst(name, g)[0]! : null; });
 }
 
-/** D-0549, D-0554: the gold of a building's bought tile `k` (0-based): P.base.tile.gold by the building's Build tier × growth^k, gold only. */
-const tileCost = (name: string, k: number): number => Math.round(P.base.tile.gold[buildTier(name) - 1]! * Math.pow(P.base.tile.growth, k));
+/** D-0549, D-0554, D-1062: the gold of a building's bought tile `k` (0-based): P.base.tile.gold[k], one table by the tile's index (its last entry past it), gold only. */
+const tileCost = (_name: string, k: number): number => P.base.tile.gold[Math.min(k, P.base.tile.gold.length - 1)]!;
 /** D-0549, D-0554: the next tile's gold (tileCost of the tiles bought so far). */
 export const tilePrice = (b: BuildingState): number => tileCost(b.name, Math.max(0, b.tiles.length - P.base.tile.start));
 /** The paint a bought tile copies: the last painted tile's (else the building's first starting good, its cheapest recipe). */

@@ -65,8 +65,8 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
   - **Combat (4), each a class with one attribute** (D-0556, D-0561 item 2): **Melee** (STR), **Ranged** (DEX), **Magic** (INT), **Spirit** (CHA). CON has none and still gives HP. The 15 old battle skills map to them (Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Berserk → Melee; Shooting, Throwing → Ranged; Fire, Frost, Lightning, Dark Magic → Magic; Holy Magic, Animal Companion → Spirit); data that named one (background skews, ticket leans, relic umbrellas, art, the magic workshops' Jobs: the Laboratory's Mage needs Magic, the Shrine's Priest Spirit, D-0574) reads the class.
-  - **Common (3), every merc has them:** Nature (INT), Athletics (CON), Mining (STR).
-  - **Specific (14), only with a star:** Cooking (CON), Crafting (DEX), Tailoring (DEX), Survival (DEX), Artistry (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
+  - **Common (3), every merc has them:** Nature (INT), Athletics (CON), Survival (DEX) (D-1046: Survival replaces Mining, so the Work Yard, the Farm and the Hunter's Lodge, the early basic-needs producers, take any merc).
+  - **Specific (14), only with a star:** Cooking (CON), Crafting (DEX), Tailoring (DEX), Mining (STR), Artistry (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
 - **Minimum stars** (D-0298): a skill can only be held at or above them.
 
   | Min | Specific | Combat |
@@ -139,7 +139,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 ### Injuries and death
 - **A merc at 0 HP is out of the fight and takes 1 injury;** it returns in the next fight from 1 HP plus the fixed heal after each fight (D-0305, D-0324). Detail: [combat.md](combat.md), [quests.md](quests.md).
 - **Each injury is an injury trait at −4 to one attribute,** kept until treated (D-0298, D-0305): Broken Arm, Torn Muscle, Bad Back STR; Twisted Ankle, Sprained Wrist DEX; Concussion, Ringing Ears INT; Black Eye, Shaken CHA; Cracked Ribs, Deep Gash, Fever CON.
-- **HP between quests:** HP is full when the squad comes home, at no cost: no Herbs are spent per HP (D-0305, D-0450). **The one exception is the Medicine shortage** (D-0451, built): from week 1, Infirmary or not, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and their HP carries into the next week; the Week plan and the home report say "no medicine: the wounded stay wounded". A week with any Medicine good in stock heals everyone fully. The fight start HP, the shown odds and the squad picker read the carried HP. The balancer keeps it rare for a sensible player (the starting Herbs, D-0452; BT-006).
+- **HP between quests:** HP is full when the squad comes home, at no cost: no Herbs are spent per HP (D-0305, D-0450). **The one exception is the Medicine shortage** (D-0451, built): from week 1, Infirmary or not, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and their HP carries into the next week; the Week plan and the home report say "no medicine: the wounded stay wounded". A week with any Medicine good in stock heals everyone fully. The fight start HP, the shown odds and the squad picker read the carried HP. The balancer keeps it rare for a sensible player (the starting Herbs, D-0452; BT-006). *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
 - **At most 3 injuries; the 4th kills** (D-0305). Death and dismissing are the only losses (D-0291).
 - **The Infirmary's Patient bed heals injuries, one a week for its treatment fee** (the beds open with the Infirmary's tier-1 Patient beds upgrade, D-0799) (base + a part a level; short of it the injury waits in the bed), the oldest first; no Doctor needed (D-0305, D-0662, D-0671). The card shows the fee beside the injuries. Detail: [base.md](base.md), [quests.md](quests.md).
 
@@ -271,7 +271,7 @@ None.
 6. Star caps follow the table: 1★ 5, 2★ 9, 3★ 13, 4★ 17, 5★ none (D-0298).
 7. Effective skill level = trained level, read by every formula × its attribute factor; caps touch the trained level; requirements read the BASE trained level (D-0298, D-0389, D-0427).
 7a. Wages use the real level, never the effective level or a skill (D-0389, D-0390).
-8. Every merc has Nature, Athletics and Mining at 1★ or more; a specific skill appears only with a star of 1½★ or more (D-0298).
+8. Every merc has Nature, Athletics and Survival at 1★ or more (D-1046); a specific skill appears only with a star of 1½★ or more (D-0298).
 9. No merc holds a skill below that skill's minimum star (D-0298).
 10. A merc has 0, 1 or 2 combat skills; the higher star (a tie: the first rolled) fights and is its class, the other never fights but counts outside a fight like any skill; a new game's first starter has exactly one, a Guaranteed 4★ one, never Spirit, the other two roll like any recruit (D-0556, D-0561 item 3, D-0585).
 10a. A fighter's move comes from its class's own pool of three dealt; a Magic merc's element is picked from two dealt (D-0556 item 13, D-0562).
@@ -283,7 +283,7 @@ None.
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).
 13. A background has no gameplay effect beyond the skill deal (D-0298).
 14. A merc at 0 HP takes 1 injury; each injury is −4 to one attribute until the Infirmary heals it; the 4th injury kills (D-0298, D-0305).
-14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built).
+14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built). *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
 15. A merc's room has one relic slot and a thrall's cell has one, both Type-gated; no equipped slot (D-0300, D-0427, D-0428, D-1022).
 16. A Skill or Attribute quality on a room or cell relic applies to its unit, a fractional amount a star kept in tenths, no cap, on top of the slot's Morale or Terror (D-0427, D-0457, D-1022).
 17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive broken into a thrall (won over into a merc) converts only into a free cell (room), waiting locked until one is free (D-0300, D-0428, D-0857); the overall manpower limit blocks neither a hire nor a conversion, but while the company is over it everyone's Morale (Terror) supports fewer levels (D-0813, D-0815, D-0839, D-0840).

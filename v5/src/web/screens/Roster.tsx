@@ -73,7 +73,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
   const held = !lv && xp.full && g.need != null && g.blockedBy === 'morale' && !xp.frozen;
   const jobName = job && (JOBS[job.building]?.length ?? 0) > 1 ? JOBS[job.building]?.[job.job]?.name : null;
   return (
-    <div className={`ro-card${m.wound ? ' unhealed' : ''}`} data-testid="roster-card" data-unit={m.id}>
+    <div className="ro-card" data-testid="roster-card" data-unit={m.id}>
       <PortraitCard m={m} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx }, [g.stat === 'Morale' ? 'morale' : 'terror']: g }}
         keyNumber={<span className="ro-key">{!m.thrall && <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
           <Chip size="sm" icon={stat} tone={m.thrall ? 'terror' : 'morale'} n={<MoraleArrow now={g.morale} after={g.projected} />}
@@ -90,7 +90,6 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
             : <Gauge size="sm" tone="xp" value={xp.need == null ? 1 : xp.xp} max={xp.need ?? 1}
               tip={['XP', xp.need == null ? 'top level' : `${num(xp.xp)} of ${num(xp.need)}`, xp.why || null]} />}</span>
  {lockText(s, m.id) && <span className="note small" data-testid="roster-lock">🔒 {lockText(s, m.id)}</span>}
-        {m.wound ? <span className="ro-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
       </span>
       <Peek m={m} />
     </div>

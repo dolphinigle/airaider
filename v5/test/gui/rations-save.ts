@@ -27,6 +27,5 @@ writeFileSync(join(dir, 'rations-thirst.json'), JSON.stringify(t));
 const m: GameState = newGame({ seed: 7 });
 m.phase = 'plan'; m.screen = { name: 'board' }; m.week = 6; m.events.active = []; m.gold = 200;
 for (const g of MEDICINE_GOODS) delete m.stock[g];
-for (const x of m.roster.mercs.slice(0, 2)) { x.wound = 40; x.hp -= 40; }
 writeFileSync(join(dir, 'rations-medicine.json'), JSON.stringify(m));
 console.log(['rations-week3.json', 'rations-thirst.json', 'rations-medicine.json'].map(f => join(dir, f)).join(' '));

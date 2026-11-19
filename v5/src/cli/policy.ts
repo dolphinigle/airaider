@@ -32,7 +32,7 @@ import {
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
-  supported, YARD, ORDER_SKILL, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
+  supported, xpBar, YARD, ORDER_SKILL, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -98,6 +98,11 @@ export const HABITS = {
   enableScore: 66,        // re-enabling a disabled entry ranks with a new need research
   noHandsCut: 40,         // a building with a Job scores this much less while no hand is spare to work it
   wallPush: 45,           // score added to buys that make the goods the top goal lacks
+  // E-0376 round 5 (D-1053): a merc whose XP bar is full and held by Morale makes the next merc need building (its research and build,
+  // the Market aside) and a need item a top buy that the gold is saved for: seed 3's two gloomy starters (Diligent, Depressive) sat at Lv 1
+  // for 12 weeks while the gold went to a Laborer slot, the Market and a water yield, the Tavern researched and never built
+  moraleWallPush: 45,
+  officeBuildPush: 100,   // E-0376 round 5: the researched Contracts Office's build, above the Morale wall (137) and the winter pinch
   stockWeeks: 8,          // a good with this many weeks of use in stock needs no more workers
   saveWeeks: 6,           // saves for the top goal (skips cheaper buys of the currency it lacks) if it is this close
   squadPool: 6,           // the squad is the best combination of this many top fighters (by Power) for the quest
@@ -269,6 +274,12 @@ function winterKeep(s: GameState): number {
   if (!isHalt(s) && !(h && h.inWeeks <= P.calendar.forecastWeeks)) return 0;
   const foods = [...foodDraws(s)].filter(([g]) => halted(g));
   if (!foods.length || foods.every(([g, d]) => (s.stock[g] ?? 0) >= d)) return 0;
+  // E-0376 round 5 (D-1053): a merc is fed on P.food.fedShare of its Food item and nobody fed leaves, so the halted food in stock that
+  // feeds every merc that share through the halt's weeks left needs no gold kept (the quest's goods part adds more). Keeping a whole
+  // winter bundle (200 gold at T1, the opening's winter top-up D-1045 deleted) held every purchase back from the forecast to the thaw
+  // (seed 3, weeks 5-11: the Tavern waited with two starters' bars held by Morale)
+  const left = h ? h.to - Math.max(s.week, h.from) + 1 : 0;
+  if (foods.reduce((a, [g]) => a + (s.stock[g] ?? 0), 0) >= foods.reduce((a, [, d]) => a + d, 0) * P.food.fedShare * left) return 0;
   const g = foods.sort((a, b) => stallGold(a[0]) - stallGold(b[0]))[0]![0];
   return Math.round(P.roster.marketStandingQty[0]! * stallGold(g) * P.calendar.winterFoodMult);
 }
@@ -448,10 +459,14 @@ function winterWeeks(s: GameState): number {
 }
 /** Units of a halted food good to hold before (and through) a near halt: its use (the mercs' draw, or last week's use with recipes) × weeks × margin. */
 function winterNeed(s: GameState, g: string): number {
-  const weeks = winterWeeks(s);
-  if (!weeks || !halted(g)) return 0;
-  const use = Math.max(foodDraws(s).get(g) ?? 0, s.base.flows[g]?.used ?? 0);
-  return use * weeks * HABITS.winterMargin;
+  const weeks = winterWeeks(s), h = nextHalt(s);
+  if (!weeks || !halted(g) || !h) return 0;
+  const use = Math.max(foodDraws(s).get(g) ?? 0, s.base.flows[g]?.used ?? 0), made = s.base.flows[g]?.made ?? 0;
+  // E-0376 round 5 (D-1053): the stock the halt needs is the fed share of its weeks (P.food.fedShare: nobody fed leaves), plus what the
+  // weeks before it eat over what is made; holding the whole use from now to the thaw (9 weeks at week 3) made every T1 week a pinch
+  // and the Farmer slot and the Market outranked the Tavern while two starters' bars sat held by Morale (seed 3)
+  const haltLeft = h.to - Math.max(s.week, h.from) + 1, before = Math.max(0, h.from - s.week);
+  return (use * P.food.fedShare * haltLeft + Math.max(0, use - made) * before) * HABITS.winterMargin;
 }
 const category = (b: string): string => BUILDINGS[b]?.category ?? '';
 
@@ -595,7 +610,7 @@ function fitFighters(s: GameState, risky: boolean): Merc[] {
   return s.roster.mercs.filter(m => m.injuries.length <= cap && m.battle.length && !isLocked(s, m.id)).sort((a, b) => Number(woundedOut(a)) - Number(woundedOut(b)) || power(s, b) - power(s, a));
 }
 /** D-0451: a merc whose carried wound leaves it under HABITS.minHpToGo of its max HP (it stays home but on a risky pick). */
-const woundedOut = (m: Merc): boolean => !!m.wound && m.hp < HABITS.minHpToGo * maxHp(m);
+const woundedOut = (m: Merc): boolean => m.hp < HABITS.minHpToGo * maxHp(m);
 
 /** The strongest squad of `size` by Power (lightly injured ones last), the fullest HP in front: the fallback squad. */
 export function pickSquad(s: GameState, size: number, risky = false): string[] {
@@ -796,10 +811,8 @@ export function chooseQuest(s: GameState): Chosen | null {
       // E-0355 (D-0828): a nightmare in its last week is lost unsent, so it goes at lower odds then (before, the usual line: wait for them)
       const line = q.difficulty === 'nightmare' && q.stands === s.week ? HABITS.nightmareLastWin : HABITS.minWin;
       if (win < (risky ? HABITS.riskyWin : line) || (risky && e.downs >= 0.5)) continue;
-      // E-0376: a squad that leaves too few hands for the Prestige holds and a maker of each Food or Drink good already out stays home
-      // (seed 3, week 5: three mercs, a squad of two, the Scribe alone at home, the vegetables out and every merc at Morale -12: an
-      // unmet need costs a whole tier-1 item)
-      if (homeHands(s, e.squad) < neededPrestige(s).size + outMakers(s)) continue;
+      // E-0376 round 4 (D-1050): a quest pays its 1x part in goods, so a sensible player quests every week with the squad the row assumes
+      // (the round-1 habit kept the makers home when a Food or Drink good was out: with no quest, no goods part and no gold, seed 3 starved)
       // E-0376: never the only worker of a Prestige building whose absence dims the base (bestSquad sends one only when the squad cannot
       // fill without it; seed 2 then sent its Scribe every week, held fell to 0 and every need building went dark)
       if (e.squad.some(id => crashKeepers(s).has(id))) continue;
@@ -1814,7 +1827,7 @@ function relicAct(s: GameState): Act | null {
 /** D-1022: what a room's (cell's) relic adds to the unit living there, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4); D-0457: the effect is in tenths. 0 for a building's slot. */
 function roomValue(r: Relic, m: Merc | undefined): number {
   if (!m) return 0;
-  const e = roomEffect(r);
+  const e = roomEffect(r, m.level);
   return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
@@ -2171,8 +2184,23 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
-  else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : 55; // D-0409: the second gold avenue; D-0644: cheap, and its first board needs no hand (a Broker's work is paid as gold, D-1019)
+  // E-0376 round 5 (D-1050's WALK_OFFICE, D-1053): the walkthrough buys it at Lv 2: its first board needs no hand and an offer's surplus
+  // (contracts.surplusWp, about 1 WP a week at Lv 2) pays a T1 price back in about three weeks, so a sensible player opens it right after the Mess Hall
+  // (and "finish what it started" does not hold it back: rawCandidates)
+  else if (id === 'Contracts Office') v = 80; // D-0409: the second gold avenue; D-0644: cheap, and its first board needs no hand (a Broker's work is paid as gold, D-1019)
   return v - 45 * unbuilt; // finish what it started first
+}
+
+/** E-0376 round 5: is a merc's XP bar full and held by Morale (it waits on Morale, not XP)? */
+const moraleHeld = (s: GameState): boolean => s.roster.mercs.some(m => { const b = xpBar(m); return b.blocked && b.full && !b.frozen && b.needMorale != null && m.morale < b.needMorale; });
+/** E-0376 round 5: a buy that raises every merc's Morale next week: a merc need building's research or build, or a need item to switch on. */
+function moraleBuy(s: GameState, c: Candidate): boolean {
+  const need = NEED_OF[c.building];
+  if (!need || ['Keep', 'Discipline'].includes(need) || isDread(need)) return false;
+  if (c.kind === 'research' || c.kind === 'build') return true;
+  if (c.kind !== 'node') return false;
+  const n = treeOf(c.building).find(x => x.id === c.node);
+  return !!n && n.kind === 'toggle' && !!n.item && (n.consumes ?? []).some(g => (s.stock[g] ?? 0) > 0.5 || makes(s, g));
 }
 
 /** Can the Dormitory still add a room at its tier (else only its next tier step makes room)? */
@@ -2299,9 +2327,12 @@ export function candidates(s: GameState): Candidate[] {
   const makers = wallMakers(s, ahead), wallGoods = new Set(ahead.flatMap(c => c.materials));
   const idlePrestige = Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && (JOBS[b] ?? []).length && !staffedBuildings(s).has(b));
   const pinch = foodPinch(s), base = foodBaseDue(s);
+  const held = moraleHeld(s);
   for (const c of raw) {
     // D-0440: D-0449: Food counts from week 1: the Mess Hall and its first item's maker come first (saved for in buyAct)
-    if (base.has(c.building) && (c.kind === 'research' || c.kind === 'build')) { c.score += HABITS.foodBasePush + (c.building === 'Mess Hall' ? 0 : HABITS.foodMakerFirst); c.serves = true; }
+    // D-1045 (the paper walkthrough: the Library and the Mess Hall first): with the opening's food in stock (2 weeks or more of the draw)
+    // the Mess Hall comes before the Farm, its item the Morale that reaches Lv 2; with the food short, the maker first
+    if (base.has(c.building) && (c.kind === 'research' || c.kind === 'build')) { const makerFirst = rationWeeks(s, 'Food') < 2; c.score += HABITS.foodBasePush + ((c.building === 'Mess Hall') !== makerFirst ? HABITS.foodMakerFirst : 0); c.serves = true; }
     // D-0449 to D-0452: the first maker of another ration good (water at the Work Yard, herbs, linen and its flax): the stock is a clock
     const ration = rationOf(s, c);
     if (ration) { c.score += HABITS.rationPush[ration] ?? 0; c.serves = true; c.ration = ration; }
@@ -2317,6 +2348,14 @@ export function candidates(s: GameState): Candidate[] {
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
     // D-0426: Food short of the winter stockpile or eaten faster than made: another hand on its maker (a slot copy, the building), or the Market (food all winter)
     if (pinchSource(s, c)) { c.score += HABITS.wallPush; c.serves = true; }
+    if (held && moraleBuy(s, c)) { c.score += HABITS.moraleWallPush; c.serves = true; }
+    // E-0376 round 5 gate: the board's Medium card is the row's weekly quest in T1-T2 (balance-numbers.md key table), so saving for another
+    // goal never holds its upgrade back (seed 3 quested easy for 15 weeks while its gold waited on other goals)
+    if (c.node === MEDIUM_NODE) c.serves = true;
+    // E-0376 round 5 (D-1050's WALK_OFFICE: the walkthrough builds the Contracts Office at Lv 2 and counts its side incomes, about 40% of T1's
+    // progress): once researched, its build ranks above the Morale and winter buys and is saved for (seed 3 researched it in week 2 and never
+    // built it, one purchase a week against the paper's two)
+    if (c.kind === 'build' && c.building === 'Contracts Office') { c.score += HABITS.officeBuildPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
     // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
     if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
@@ -2445,9 +2484,12 @@ function rawCandidates(s: GameState): Candidate[] {
   // E-0241: a merc need building is Morale for every merc at once, so a player moves a hand to it (the no-hands cut held the second
   // need building back 20-30 weeks on four seeds in six, Morale 1-2 and over a third of the mercs held by Morale, gold piling)
   const moraleFor = (b: string): boolean => !!NEED_OF[b] && !['Keep', 'Discipline'].includes(NEED_OF[b]!);
+  // E-0376 round 5: a merc's bar held by Morale: the merc need buildings' research is not held back by "finish what it started"
+  const heldBars = moraleHeld(s);
   // E-0355: the Torture Chamber with thralls standing is not cut either (its masters are the thralls' Discipline; cut, it came about week 80)
   // the Forge neither (its one Forger works only the week a Material waits)
-  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== FORGE && !(NEED_OF[b] === 'Discipline' && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
+  // E-0376 round 5: the Contracts Office deals its board unstaffed (D-0508), so it needs no hand either
+  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== FORGE && b !== 'Contracts Office' && !(NEED_OF[b] === 'Discipline' && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
   // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
   const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false): string[] => {
     const sh: string[] = [];
@@ -2462,7 +2504,7 @@ function rawCandidates(s: GameState): Candidate[] {
       if (!r.ready || ignored(r.id)) continue;
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
       // E-0362: the thralls' Discipline (the Torture Chamber with thralls standing) is not held back by "finish what it started" either
-      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || (NEED_OF[r.id] === 'Discipline' && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === FORGE ? forgeWant() : 0);
+      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (NEED_OF[r.id] === 'Discipline' && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === FORGE ? forgeWant() : 0);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
@@ -2541,6 +2583,7 @@ export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] 
  * D-0471: every buy but a leave maker and the pinch's source also keeps the pinch's next source's gold (pinchGold).
  */
 function keepGold(s: GameState, c: Candidate): number {
+  if (c.kind === 'build' && c.building === 'Contracts Office') return 0; // E-0376 round 5: the income building comes before the leave makers' and the pinch's keep
   const fb = foodBaseGoal(s), foodBuild = (c.kind === 'build' || c.kind === 'research') && foodBaseDue(s).has(c.building);
   if (leaveMaker(s, c)) return 0;
   const next = leaveSource(s, c) ? 0 : pinchGold(s); // W1 review 3 (D-0471): the pinched ration's next source's gold
@@ -2738,7 +2781,10 @@ function marketAct(s: GameState): Act | null {
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
     // E-0371 (the artifact: "gold can still pack a quest"): the goods of the items this board's packs would take, up to two packs' worth
     if (w.good && (s.stock[w.good] ?? 0) < (packNeed.get(w.good) ?? 0) && s.gold - price >= goldReserve(s)) return { at, cmd: c.cmd }; // ahead of the goal's saving: a pack turns a lost card into a won one
-    if (w.good && lacks.has(w.good) && s.gold - price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
+    // E-0376 round 5 gate: a build material the top goal lacks while the stock holds under one price's worth (wood at 0 held every T1 buy
+    // for 7 weeks while gold piled, seed 3) is bought with the gold past the reserve: the goal cannot be bought without it, so its gold waits
+    const out = !!w.good && (s.stock[w.good] ?? 0) * goodValueOf(w.good) < (goal?.wp ?? 0);
+    if (w.good && lacks.has(w.good) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) return { at, cmd: c.cmd };
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
     // this bought ~110 g of goods a week while Tier 4 steps waited on gold); D-0458 (D-0456 item 1): a good only a ration whose
     // shortage costs nothing draws (linen before the Laundry) is not a use (X1: the rule held only while the goal saved gold)

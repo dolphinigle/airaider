@@ -23,6 +23,7 @@ const onScreen = (s: GameState, name: ScreenName): GameState => { const t = clon
 describe('D-0406: the Travelling Merchant on both UIs', () => {
   const merchantWeek = (market: boolean, trader: boolean): GameState => {
     const s = newGame({ seed: 4 });
+    s.gold = 1000; // the wares affordable whatever the opening's gold (D-1045 moved it)
     if (market) s.base.buildings.Market = makeBuilding('Market', 3);
     if (market && !trader) s.base.buildings.Market!.jobs[0]!.workers = [];
     force(s, 'market.merchant'); nextWeekQuest(s, []);

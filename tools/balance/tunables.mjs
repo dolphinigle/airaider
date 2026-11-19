@@ -4,7 +4,8 @@
 
 export const T = {
   // ---- the production table (designer's walkthrough, 2026-11-18)
-  INCREMENT: 1.0,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
+  // the designer (D-1051): "a core issue i think is that the 1.0 multiplier on level is making issues everywhere. eg it made the T1-T6 morale table skews too much, etc., Id suggest redoing balancing by trying this: base WP is 1, each additional level adds 0.5?"
+  INCREMENT: 0.5,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
   EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250)
   // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
   STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.4 },        // tier steps, +10% each T1-T4
@@ -21,47 +22,54 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   SOFT_CAP: 20, GRIND: 2,
 
   // ---- manpower and its split (designer: 26 at Lv 16 = 3 / 12 / 5 / 6, 33 at Lv 21 = 3 / 14 / 7 / 9; the rest Claude's)
-  MANPOWER: { 1: 3, 2: 5, 6: 11, 11: 18, 16: 26, 21: 33 },
+  // the designer (D-1046): "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8"
+  MANPOWER: { 1: 3, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 26, 21: 33 },
   SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
-  // the engine's squad step (P.quest.squadSize): squad n once the n-th best FIGHTER reaches this level. Added, step 1 playable check
-  // (E-0376; was a 2nd fighter at Lv 2, set in E-0039): the row's squad of 2 comes with Lv 2's manpower of 5 (the squad, the Scribe and
-  // a maker each of Food and Drink), but a fighter levels on quest XP (45 a medium quest against 15 a week of work), so its Lv 2 came with
-  // 3 or 4 mercs: two went, one stayed with the Scribe and the vegetables or the water ran out every other week (seeds 3 and 7). A
-  // fighter's Lv 3 comes about when the company's manpower reaches 5 (Claude's)
-  SQUAD_FIGHTER_LEVEL: { 1: 1, 2: 3 },
+  // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
   // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
   // places, so the share is now DERIVED from them (below) and the Lv 11 staff move to 4 for a smooth 2 / 4 / 6 / 9.
-  // moved, step 1 playable check (E-0376): Lv 1 0 -> 1. The game opens with the Library and its Scribe (every research needs it; held
-  // is 10 in week 1), so the Lv 1 row has one Prestige staff, not a third producer.
-  PRESTIGE_STAFF: { 1: 1, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // 9 places (D-1017)
+  // Lv 1 0 (D-1045; D-1044 had moved it to 1): the Lv 1 row is all consumption (designer); the game's opening Scribe is paid by the opening.
+  PRESTIGE_STAFF: { 1: 0, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // 9 places (D-1017)
   PRESTIGE_BUILDINGS: 8,
   // MORALE_SHARE was a tunable (100 / 75 / 80 / 70 / 65 / 60%): deleted, pass 1. Prestige WP = what its staff and toggles make; Morale
   // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
 
   // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
-  MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
-  // added, step 1 playable check (E-0376): the share of the row's Morale WP a merc a level asks (Claude's). At 100% the need was the
-  // company's whole make at perfect play: a merc with a -5 trait, a recruit joining at Lv 1, a week the squad took a maker, any of them
-  // froze the bars (seeds 3 and 7 sat at Lv 1-2 for ten weeks). A competent player makes about 80% of the row.
-  MORALE_EFFICIENCY: 0.8,
-  POINTS_PER_WP: 10,
+  // MORALE_PEAK (0.75) retired (D-1055): mercs' and thralls' items are both sized from the T1 middle row x P(mid_t) / P(mid_1)
+  // MORALE_EFFICIENCY (0.8, D-1044) deleted (D-1045): a symptom patch; the root was items sized at the tier peak with rations on top.
+  POINTS_PER_WP: 10,                                         // Claude's (the display scale, x10 like gold; the designer: Morale and Prestige ARE WP)
   // the traits' and the Blessed relic's Morale in old points (D-0298, D-0427), written x the old point's size today (derive misc.traitScale)
+  // D-1054: a trait's Morale = its old points x TRAIT_SHARE x the Morale to reach the merc's next level (morale.traitShare). D-0298's
+  // +-1 / +-2 old points were set where a level's step was about 10 points, so about +-10% / +-20% (the coordinator's reading, a choice for
+  // the designer); a constant sized at T1 (half a T1 item) blocked a gloomy merc for good (a Pessimist's -2 = Lv 2's whole threshold)
+  TRAIT_SHARE: 0.1,
   OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 }, blessed: 1 },                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
-  // RATION_WEEKS (4, D-0452's runway) was a tunable: deleted, write phase. The opening rations now last the weeks of Lv 1 and Lv 2 (the
-  // levels the starting stock smooths, designer). In the first hand-played game the linen ran out in week 3 and the unmet Clothing
-  // penalty (half a tier-1 item) held every worker under Lv 2's Morale, while Lv 1's Prestige cannot yet hold a Tailor and its flax.
-  // moved, write phase: a ration was 0.2 WP a need (the five took a Lv 1 merc's whole week). The first text-UI game stalled at Lv 1:
-  // the Lv 1 row is 1 WP of consumption, all of it the Morale that reaches Lv 2, so rations on top doubled it and nobody could level.
-  // A ration is outside the table: a token draw, the old tier-1 item's size (D-0934's clock)
-  RATION_WP: 0.025,
+  // RATION_WP (a token 0.025 WP) was a tunable: deleted, D-1045. The designer: "ration use is incredibly low? i thought the balancer says
+  // we do soemthing like: 1.0 WP spent on consumption for merc, dividied by T1 needs shouldnt it be 0.2 per goods?" A tier-1 item (and the
+  // ration that stands in for it) draws a merc's WP over the tier-1 basic needs, capped at the T1 peak's item: 0.2 at Lv 1, the peak's
+  // size from Lv 5 on. A ration gives no Morale (D-0451).
+  BASIC_NEEDS: 5,
+  // the T1 item's anchor is the T1 middle row (Lv 3): X1 = its Morale goods a merc / the basic needs drawn there (D-1052, D-1053). The
+  // designer, verbatim: "you can do the level 3 anchor, i think its fine." and "the idea is 1-6 starts with just food, water, wood. then
+  // add herbs. then add linen (the order of herb/linen doesnt matter)"
+  // the walkthrough's purchase plan (Claude's, D-1045): the basic need buildings one a level in this order; Medicine early (the Hunter's
+  // Lodge's herbs, an early producer next to the Work Yard and the Farm), Clothing last (flax and a Tailor; the company starts with no linen)
+  // the designer (D-1046): "start with 0 linen and make it "normal" for when starting out to be missing out of linen needs" and "to smooth
+  // out early game, i think i also want to make herbs by default have zero stock": the basic needs the opening holds no good for
+  OPENING_OUT: ['Clothing', 'Medicine'],
+  // the walkthrough's makers (its plan, D-1050): the Work Yard (water, wood) stands from the start; each basic need's maker comes with its need building
+  WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor (+ the Farm\'s flax)' },
+  WALK_MEDIUM: 2,                                           // the walkthrough's plan (D-1055): the War Room's Medium quests upgrade is bought at Lv 1 (with the Library, the Mess Hall and the Farm), so the weekly quest is medium from Lv 2, easy before (the board deals no medium card before it, D-0991)
+  WALK_OFFICE: 2,                                           // the walkthrough's plan (D-1050): the Contracts Office is bought at Lv 2 (after the Library and the Mess Hall); side incomes count from there
+  WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
 
   // ---- goods (designer: 1 wood = 1 WP; "(inputs + work) x (1 + bonus)"; every recipe equally effective)
   PRODUCTION_BONUS: 0.05,
-  RAW_VALUE: {},                                             // a raw good's base value in WP where it is not 1 (none needed: no indicator asked for one)
+  RAW_VALUE: { gems: 4 },  // the designer (D-1046): "maybe id change gems base value to 4 (so that when mining it just produces less per tile)"                                             // a raw good's base value in WP where it is not 1 (none needed: no indicator asked for one)
   // The linen rule (designer: a draw far off means the unit is too big; "make a unit smaller: its makers yield more units a WP, recipes
   // ask more units"): a consumed need good's unit is halved until one merc-week of its own tier's item draws more than DRAW_MIN units.
   // Durables (bowls, tools) and build materials keep the natural unit: they are worn, not eaten, and build prices stay readable.
@@ -69,6 +77,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ("about one a merc-week") a feast became 1/64 of a standard one, its recipe 0.016 honey, and a T4 battle item 490 spirit essence.
   // At 0.1 the units are 1, 1/2, 1/4 or 1/8, a merc draws 0.1 to 0.2 a week (the company of 15 to 33 a few units) and an item 15 to 60.
   DRAW_MIN: 0.1,
+  // a toggle's good: its unit is halved until one worker's toggle at its tier's middle level draws TOGGLE_MIN units (the toggle table's lower
+  // bound, Claude's: the same check flags a toggle under 0.2 or over 60 units a week; D-1055, was a hidden constant in derive.mjs)
+  TOGGLE_MIN: 0.2,
+  TILE_SHARE_MAX: 0.25,                                      // Claude's: the tiles a level asks stay under this share of a level's purchases (a --check bound, D-1061)
   SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
 
   // ---- quests (designer's one quest table)
@@ -78,7 +90,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- time and progress (designer)
   PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier
-  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's expected surplus
+  SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's whole surplus over its 1x part (D-1058); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)
   GOODS_SHARE: 1 / 3,                                        // the goods part of a purchase's price (designer's example: "33 gold can be 20 gold + 1 wood"); Claude's
@@ -95,21 +107,30 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   RUNG_WEEKS: 3,
 
   // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
-  RELIC_STAR: { 11: 3, 16: 4, 21: 5 },                       // the expected relic star at a tier's peak
-  ROOM_RELIC_HOLDERS: { 11: 0.25, 16: 0.5, 21: 0.75 },       // the share of workers whose room relic matches their Job skill
-  ROOM_SKILL_PER_STAR: 0.4,                                  // D-1022: +0.4 working level a star
-  UNKNOWN_STAR: [1, 3, 4, 5],                                // the star whose Unknown is worth one purchase of the tier (T1 the commonest ticket, then the expected relic star)
-  UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
+  // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
+  // 45%"), their 5★ is Claude's reading
+  RELIC_ANCHORS: { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } },
+  // UNKNOWN_STAR ([1, 3, 4, 5]) deleted (D-1055): the star expected at each tier is derived from RELIC_ANCHORS
+  // the designer (D-0808): "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."
+  MATERIAL_WEEKS: 3,                                         // Claude's midpoint of the designer's 2-4 weeks: a Material drop every 3 weeks from T2 (D-1056)
+  UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept; D-1055's 0.25 was fitted to interim prices, reverted D-1057); its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,
+  // the designer (D-1060), verbatim: "ok good. lets put z = 3/4 then. so this PEGS one thing right, where a thrall UPKEEP is only 3/4 what a
+  // merc upkeep would be? this is the key PEG?": a thrall's upkeep T = this x a merc's upkeep at the same row (its Morale goods + its wage)
+  THRALL_UPKEEP_SHARE: 0.75,
+  // Claude's (D-1062): the --check band of a tile's engine price around its intended one (was a hidden 2 in derive.mjs, T1 buildings only)
+  TILE_PRICE_BAND: 2,
 
   // ---- minor consumptions the table ignores, kept small in the engine (designer: "wages and decay are also minor can ignore")
   HEAL_WEEKS: 0.5,                                           // an injury's treatment costs this share of a merc's week (it is inside the quest's pay)
   WAGE_SHARE: 0.1,                                           // wages take about this share of progress at the T2 middle level
   // ---- XP (the engine's weekly XP numbers stay; XP to next is derived from the weeks a level)
-  WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, QUEST_XP: { easy: 30, medium: 45, hard: 68, nightmare: 100 }, QUEST_XP_PER_LEVEL: 0.1, SKILL_XP_WORK: 10,
-  OLD_WP_PER_LEVEL: 0.35,                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
+  // Lv 1 lasts this many weeks (a quest a week), home workers included: the designer, "level 2 should be achieved after two quests not
+  // three" and "lv 2 should be from week 2?" (D-1046). T1's other levels share the rest of the tier's weeks.
+  LV1_QUESTS: 2,
+  WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
 };

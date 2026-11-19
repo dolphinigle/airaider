@@ -103,7 +103,14 @@ export function forgeNotice(s: GameState, got: readonly Ticket[]): Extract<GameE
  */
 export const ticketKinds = (s: GameState): TicketKind[] => (['recruit', 'captive', 'material'] as TicketKind[]).filter(k => (k !== 'material' || forgeOpen(s)) && (k !== 'captive' || pensOpen(s)));
 /** A dealt kind's weight (P.quest.unknownKinds), 0 for a kind not dealt now. */
-export const kindWeight = (s: GameState, k: TicketKind): number => (ticketKinds(s).includes(k) ? P.quest.unknownKinds[k] ?? 0 : 0);
+// D-1061: once the pens stand a captive is the recruit's alternative: recruits and captives share the recruit's weight (people do not double,
+// the Materials keep their share)
+export const kindWeight = (s: GameState, k: TicketKind): number => {
+  const ks = ticketKinds(s), w = P.quest.unknownKinds;
+  if (!ks.includes(k)) return 0;
+  if ((k === 'recruit' || k === 'captive') && ks.includes('captive')) return ((w.recruit ?? 0) * (w[k] ?? 0)) / Math.max(1e-9, (w.recruit ?? 0) + (w.captive ?? 0));
+  return w[k] ?? 0;
+};
 /** One Unknown kind drawn by the weights of the kinds dealt now. */
 export const drawKind = (s: GameState): TicketKind => weighted(s.rng, ticketKinds(s), k => kindWeight(s, k));
 

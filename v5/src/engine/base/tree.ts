@@ -55,10 +55,12 @@ export function inputUnits(good: string, recipe: string[], input: string): numbe
  * level from its own tier up (P.morale.levelWp; a dread's P.morale.dreadLevelWp), so a tier-1 good raised to level 3 draws the first
  * three. Morale and Terror ARE that WP, shown x P.morale.pointsPerWp (itemPoints).
  */
+/** D-0927, D-0931, D-1048: an item's WP a unit-week at spending level `level`: a merc's need item draws its spending level's whole size
+ *  (P.morale.levelWp[level - 1], one fixed size a tier, never less at a higher tier); a thrall's dread item the slices from its own tier up. */
 export function itemWp(need: string, level: number, own = level): number {
-  const t = isDread(need) ? P.morale.dreadLevelWp : P.morale.levelWp;
+  if (!isDread(need)) return P.morale.levelWp[level - 1] ?? 0;
   let x = 0;
-  for (let k = Math.min(own, level); k <= level; k++) x += t[k - 1] ?? 0;
+  for (let k = Math.min(own, level); k <= level; k++) x += P.morale.dreadLevelWp[k - 1] ?? 0;
   return x;
 }
 /** The units of a good an item draws a unit-week at a spending level: its WP (itemWp) over the good's value; a durable at P.base.durableRate of that. */
@@ -67,8 +69,8 @@ export function itemDrawShare(need: string, good: string, level: number, own = l
 }
 /** A need item's (dread item's) points a unit at a spending level: P.morale.pointsPerWp a WP it draws. */
 export const itemPoints = (need: string, level: number, own = level): number => Math.round(P.morale.pointsPerWp * itemWp(need, level, own) * 100) / 100;
-/** D-0451: the units of its good a ration draws a unit-week (a basic need with no building serving): P.morale.rationWp of it, no Morale. */
-export const rationDraw = (good: string): number => P.morale.rationWp / goodValue(good);
+/** D-0451, D-1045: the units of its good a ration draws a unit-week (a basic need with no building serving): the tier-1 item it stands in for, no Morale. */
+export const rationDraw = (good: string): number => P.morale.levelWp[0]! / goodValue(good);
 
 // ------------------------------------------------------------ need and dread items (base.md "Morale: the six needs", "Terror")
 

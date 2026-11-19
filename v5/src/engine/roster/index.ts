@@ -39,7 +39,6 @@ import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
-import { medicineOut } from '../stock';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
@@ -167,13 +166,16 @@ export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.
 /** D-0840: the levels the manpower overage takes off this unit now (0 within the limit; a captive none). */
 export const overLost = (m: Merc): number => (m.captive ? 0 : (m.over ?? 0));
 /** D-0298, D-0840: the Morale (Terror) Lv `level` needs now: the table's figure, as many levels up as the overage takes (Infinity past the table). */
-export const moraleNeed = (m: Merc, level: number): number => P.morale.forLevel[level + overLost(m)] ?? Infinity;
+export const moraleNeed = (m: Merc, level: number): number => levelTable(m)[level + overLost(m)] ?? Infinity;
+/** D-1060: a thrall's Terror reads its own table (derived from a thrall's upkeep, as Morale's is from a merc's); a merc's Morale P.morale.forLevel. */
+export const levelTable = (m: Pick<Merc, 'thrall'>): number[] => (m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel);
 /** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a thrall's Terror) meets the next level's need (D-0840: over the manpower limit, a higher one). */
 export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= moraleNeed(m, m.level + 1);
 /** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score (the same comparison as the click's), through `supported`. */
 export function supportLevel(m: Merc): number {
   let lv = 1;
-  for (let L = 2; L < P.morale.forLevel.length; L++) if (m.morale >= P.morale.forLevel[L]!) lv = L; else break;
+  const t = levelTable(m);
+  for (let L = 2; L < t.length; L++) if (m.morale >= t[L]!) lv = L; else break;
   return supported(m, lv);
 }
 /** D-0390: the most XP the merc's bar holds: one full bar for the next level (P.roster.xpBank levels' worth). */
@@ -436,7 +438,27 @@ export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): Relic
  * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; no cap (D-1022).
  * Element and Style qualities add nothing here. A half star (1½★) rounds to the nearest tenth.
  */
-export function roomEffect(relic: Relic): WornEffect {
+/** The star table's share at a star (P.base.relicModByStar, linear between whole stars; under 1★ a part of it). */
+const relicShare = (star: number): number => {
+  const t = P.base.relicModByStar, x = Math.max(0, star), i = Math.min(t.length - 2, Math.max(0, Math.floor(x) - 1));
+  return x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
+};
+/** D-1046, D-1048: a room relic's working levels for one WORK Skill quality of `star` on a merc at `level`: its building relic's Effectiveness at
+ *  that star x the merc's base WP, in tenths. D-1059: a working level is P.base.wpPerLevel WP; D-1061: the working levels are then multiplied by
+ *  the building's Effectiveness, so ÷ (1 + the row's target Effectiveness at the merc's level) makes its WP the building relic's at the same star. */
+export const roomSkillTenths = (star: number, level: number): number => {
+  const pct = relicShare(star), e = P.contracts.effTarget, L = Math.max(1, level), j = e.findIndex(([l]) => l >= L);
+  const E = j < 0 ? e.at(-1)![1] : j === 0 ? e[0]![1] : e[j - 1]![1] + ((e[j]![1] - e[j - 1]![1]) * (L - e[j - 1]![0])) / (e[j]![0] - e[j - 1]![0]);
+  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (L - 1))) / (P.base.wpPerLevel * (1 + E)));
+};
+/** D-1062: a room relic's working levels for a Combat or Magic quality: no building Effectiveness multiplies a fight, so the star's share is
+ *  read on the fight's own scale, the level table the combat-odds targets are tuned on (P.fight.table: a battle skill's working level
+ *  multiplies its base damage by mercDps(L + 1) / mercDps(L), 1.2): +share of the merc's damage = ln(1 + share) / ln(that ratio) levels. */
+export const roomCombatTenths = (star: number, level: number): number => {
+  const t = P.fight.table, i = Math.min(t.length - 2, Math.max(0, Math.floor(level) - 1)), g = t[i + 1]!.mercDps / t[i]!.mercDps;
+  return Math.round((10 * Math.log(1 + relicShare(star))) / Math.log(g));
+};
+export function roomEffect(relic: Relic, level = 1): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
   for (const q of relic.qualities) {
     if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
@@ -446,19 +468,20 @@ export function roomEffect(relic: Relic): WornEffect {
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + Math.round(q.star * k.skillPerStarTenths);
+    const tenths = isWorkSkill(q.value) ? roomSkillTenths(q.star, level) : roomCombatTenths(q.star, level); // D-1062: ÷ (1 + E) on work skills only
+    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + tenths;
   }
   return out;
 }
 const isMagic = (b: string): boolean => b === 'Magic' || b === 'Spirit'; // D-0561 item 12: the Magic umbrella covers Magic and Spirit
 /** D-1022: a room's (cell's) relic's skill and attribute effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
 export function roomEffectText(relic: Relic, m?: Merc): string {
-  const e = roomEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
+  const e = roomEffect(relic, m?.level ?? 1), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
   const umbrella = new Set(q.map(x => x.value));
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(Math.round(x.star * P.slots.skillPerStarTenths))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
+    ...q.map(x => `+${tenths(roomCombatTenths(x.star, m?.level ?? 1))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';
@@ -1042,7 +1065,7 @@ export const relicSummary = (x: Relic): string =>
 export function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   m.xp -= xpToNext(m);
   m.level++;
-  m.hp = restHp(m); // between quests HP is max (D-0305), less a carried wound (D-0451)
+  m.hp = maxHp(m); // between quests HP is max (D-0305)
   tally(s, 'levelUp');
   ev.push({ t: 'levelUp', unit: m.id, level: m.level, text: `${m.name} reaches level ${m.level}.` });
   for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
@@ -1290,30 +1313,13 @@ export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismisse
 
 // ------------------------------------------------------------ week hooks (called by engine/week in loop.md's order)
 
-/** A unit's HP between quests: its max less the wound it carries (D-0305, D-0451), never below 1. */
-export const restHp = (m: Merc): number => Math.max(1, maxHp(m) - (m.wound ?? 0));
-
 /**
- * Step 2: the squad comes home (D-0305): every merc's HP is full, injuries stay. D-0451, the Medicine shortage: if every
- * Medicine good is out of stock now (stock.ts medicineOut), nobody heals this week: the squad (`away`) keeps the HP its run
- * ended with as a `wound`, a merc already wounded keeps its wound, and the report says so. Returns the report lines.
+ * Step 2: the squad comes home (D-0305): every merc's HP is full, injuries stay. D-1047: no Medicine draw on coming home (the herbs-heal
+ * mechanic, D-0451's wound, is removed). Returns the report lines (none).
  */
-export function homeComing(s: GameState, away: string[], ev: GameEvent[]): string[] {
-  if (!medicineOut(s)) {
-    for (const m of allUnits(s)) { delete m.wound; m.hp = maxHp(m); }
-    return [];
-  }
-  const run = s.quest.run;
-  for (const m of allUnits(s)) {
-    const end = run && away.includes(m.id) ? run.hp[m.id] : undefined;
-    if (end != null) { const w = maxHp(m) - end; if (w > 0) m.wound = w; else delete m.wound; }
-    m.hp = restHp(m);
-  }
-  const hurt = s.roster.mercs.filter(m => m.wound);
-  if (!hurt.length) return [];
-  const text = `No medicine: the wounded stay wounded (${hurt.map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`).join(', ')}): every Medicine good is out of stock.`;
-  ev.push({ t: 'info', text });
-  return [text];
+export function homeComing(s: GameState, _away: string[], _ev: GameEvent[]): string[] {
+  for (const m of allUnits(s)) m.hp = maxHp(m);
+  return [];
 }
 
 /** Step 6: wages paid, even into debt (D-0291, D-0298); thralls draw none. */
@@ -1427,4 +1433,4 @@ export function metWeekEnd(s: GameState, ev: GameEvent[]): string[] {
 }
 
 /** Start of a new week (step 8): XP and injuries carry; HP is full at the working level, which follows this week's Morale (D-0390), less a carried wound (D-0451). */
-export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = restHp(m); }
+export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = maxHp(m); }

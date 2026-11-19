@@ -11,11 +11,12 @@ export type Attr = (typeof ATTRS)[number];
 export const BATTLE_SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit'] as const;
 export type BattleSkill = (typeof BATTLE_SKILLS)[number];
 
-/** D-0298: every merc has these, at 1★ or more. */
-export const COMMON_SKILLS = ['Nature', 'Athletics', 'Mining'] as const;
+/** D-0298: every merc has these, at 1★ or more. D-1046 (designer: "change survival into a "global" skill like athletics that everyone
+ *  always have"): Survival replaces Mining, so the Work Yard, the Farm and the Hunter's Lodge, the early basic-needs producers, take any merc. */
+export const COMMON_SKILLS = ['Nature', 'Athletics', 'Survival'] as const;
 /** D-0298: held only with a star of 1½★ or more. */
 export const SPECIFIC_SKILLS = [
-  'Cooking', 'Crafting', 'Tailoring', 'Survival', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing',
+  'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing',
   'Roguery', 'Animal Handling', 'Doctor', 'Alchemy',
 ] as const;
 export type WorkSkill = (typeof COMMON_SKILLS)[number] | (typeof SPECIFIC_SKILLS)[number];
