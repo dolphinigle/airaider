@@ -934,4 +934,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1074](D-1074-buy-rooms-and-job-places-on-the-building-confirm-a-hire-over-the-manpower-limit.md) | "Rooms, cells and Job places are bought on the building itself too (both UIs); a hire over the manpower limit asks to confirm" | accepted | designer | 2026-11-20 |
 | [D-1075](D-1075-an-intro-as-the-squad-sets-out-the-boss-felled-easily-hard-or-lost-on-the-way-home.md) | "The run opens with the squad's words on the quest (one or two bubbles as it sets out); the way-home topics tell a boss felled easily, felled after a hard fight, or a boss that won" | accepted | designer | 2026-11-20 |
 | [D-1077](D-1077-lv-2-to-3-in-two-or-three-quests.md) | "Lv 2 -> 3 takes 2.5 quests (the designer's 'two or three'); T1's other levels share the rest of the tier's weeks" | accepted | designer | 2026-11-20 |
+| [D-1078](D-1078-a-skill-names-and-colours-its-attribute-hover-highlights-it.md) | "A skill shows its attribute, colour-coded (STR red), and hovering or tapping a skill highlights that attribute" | accepted | designer | 2026-11-20 |
 <!-- index:end -->
