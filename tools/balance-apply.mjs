@@ -36,7 +36,7 @@ const OLD = [
 const ENGINE_READS = [
   'data/balance.json: base/tree.ts goodValue, unitWork, inputUnits (a good\'s value, a recipe\'s work and each input\'s units a unit)',
   'morale.levelWp / dreadLevelWp / pointsPerWp: base/tree.ts itemWp, itemDrawShare, itemPoints (an item, merc or dread, draws one size at the spending level of its building, D-1048, D-1064)',
-  'morale.t1Wp: base/tree.ts itemWp and rationDraw (by the unit\'s level); morale.pointsPerWp for staff: base/wp.ts servicePoints (split over the units served)',
+  'rationDraw: base/tree.ts, a merc\'s ration levelWp[0], a thrall\'s its tier-1 dread item (E-0378); morale.pointsPerWp for staff: base/wp.ts servicePoints (split over the units served)',
   'prestige.purchase: base/tree.ts nodeCost and base/actions.ts researchCost (by build tier)',
   'an unlimited slot\'s copies open a tier each: base/tree.ts buildTree',
 ];

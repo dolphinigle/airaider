@@ -80,7 +80,11 @@ export function apply(text, ops) {
     const e = entries.get(op.path);
     if (e) {
       const oldText = text.slice(e.valueStart, e.valueEnd), old = evalLit(oldText);
-      if (old !== undefined && same(old, op.value)) { report.push({ ...op, state: 'same' }); continue; }
+      if (old !== undefined && same(old, op.value)) {
+        // the value stands; refresh a stale cite in its trailing comment (E-0378 re-audit: comments kept the old formulas)
+        const eol0 = text.indexOf('\n', e.end), rest0 = text.slice(e.bare ? e.end : e.end + 1, eol0 < 0 ? text.length : eol0), m0 = rest0.match(/^\s*\/\/ (.*)$/);
+        if (m0 && !oldText.includes('\n') && !m0[1].startsWith(op.cite)) { const was0 = m0[1].match(/; was .*$/)?.[0] ?? ''; edits.push({ start: e.bare ? e.end : e.end + 1, end: eol0 < 0 ? text.length : eol0, text: `${e.bare ? '' : ' '}// ${op.cite}${was0}` }); report.push({ ...op, state: 'cite' }); continue; }
+        report.push({ ...op, state: 'same' }); continue; }
       const newText = lit(op.value, { perLine: op.perLine, indent: lineIndent(e.keyStart) });
       edits.push({ start: e.valueStart, end: e.valueEnd, text: newText });
       // the trailing comment, only where this entry is the last thing on its line

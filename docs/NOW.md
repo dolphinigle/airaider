@@ -2,35 +2,25 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1065, E-0378 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1066, E-0379 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
-- **Balance pass 1 round 6 is merged; the designer playtests a NEW GAME (2026-11-19).** The whole game, Lv 1-21, is derived on paper (E-0376 rounds 2-6, D-1045 to D-1062):
-  - WP +0.5 a level;
-  - manpower 3-8 in T1, 10-18 in T2;
-  - the T1 item from the needs on at Lv 3;
-  - a T1 opening with no herbs or linen;
-  - Survival a common skill;
-  - quest surplus counted whole, drops derived from the rows' needs;
-  - Morale and Terror to reach smoothed convex;
-  - the thrall peg, **a thrall's upkeep = ¾ a merc's** (designer, D-1060): a master + 4 thralls net ⅓ more per manpower, asserted by `--check` against the engine's params.
-
-  Four independent audits were fixed through the derivation; the fifth was skipped at the designer's request for speed ("we're going to rebalance later anyways"). 71 tests are `it.skip`. Watch: a later-tier building's first tiles cost the early prices (tiles priced by tile number). **The method's hard rules** (balance.md section 0): derive, no guesswork, no benching, failures reproduced on paper, rulings verbatim.
+- **The thrall rework is built and balanced on paper (E-0378, 2026-11-19; D-1063, D-1064, D-1065); the designer playtests a NEW GAME next.** It sits on top of balance pass 1 round 6 (E-0376, D-1045 to D-1062: the whole game Lv 1-21 derived on paper).
+  - Built: the Prison (cells and pens), the Torture Chamber (unlimited Thrall masters, Control = 4 x their WP at its Effectiveness against the thralls' Defiance, toggles hides / iron / spirit essence), the Thrall Mess, the Discipline Yard and the Captive Yard (Food / Discipline / Wellbeing, 2/4/4/4 items); both UIs; the auto-player staffs masters to Control.
+  - Derived (balance-numbers.md "morale", "thralls"): a thrall item draws one size, the peak's upkeep over the options (0.294 / 0.294 / 0.328 / 0.392 WP); Terror to reach 17 / 50 / 88 / 157 at Lv 7 / 12 / 16 / 21; with the Chamber's toggles on a master handles 4 to 5.5 thralls of its level, the group netting 1.34-1.37 of the mercs a manpower point.
+  - Fixed for every building: a node counts, costs and holds Prestige no earlier than its building's build tier (22 nodes were T1 purchases of T2-T3 buildings). T1 now 58 purchases, Lv 7 at week 25 (was 30), start gold 100.
+  - Two fresh audits; every fix in the formula. 965 tests pass, 71 `it.skip` from pass 1. **The method's hard rules** (balance.md section 0): derive, no guesswork, no benching, failures reproduced on paper, rulings verbatim.
 
 ## Next
 
-1. **Build the thrall rework (designed 2026-11-19: D-1063, D-1064; the Production Chains artifact v178 holds the goods).** The designer, verbatim: "ok save and record, then ready for /compact. after that you can go ahead and implement, balance etc". On its own branch and worktree, Opus builders:
-   - the Captive Quarters become the **Prison** (cells and the captives' pens, mirroring the Dormitory); the **Torture Chamber** holds unlimited Thrall master places and serves no need: **Control** = 4 x the masters' WP at its Effectiveness, against the thralls' summed **Defiance** (the key table's Merc WP at each thrall's earned level); short, every thrall's Terror x Control / Defiance; its toggles hides / iron / spirit essence;
-   - three thrall needs replace Keep and Discipline: **Food** (Thrall Mess, new), **Discipline** (Discipline Yard, the old Chamber's goods), **Wellbeing** (Captive Yard, keeps the Warden); 2/4/4/4 items a need (D-1064's table); thralls never leave;
-   - the cell relic acts as the room relic with Terror; research: Prison → Torture Chamber → Captive Yard, the Thrall Mess / Discipline Yard / Training Pit under the Prison; both UIs; the auto-player staffs masters until Control covers Defiance.
-2. **Then balance it on paper** (balance.md section 0: derive, no benching): the Terror table from goods only; the dread slices at 6/18/30/42 options, U = a merc's Morale goods + staff service + wage (D-1064); the Torture Chamber's Effectiveness on the row; the cell relic per point; `--check`'s 4/3 peg read through Control.
-3. **Then the designer's playtest of a NEW GAME.** After it, debug the auto-player's lag (seed 3 about a level behind the paper at week 15; the designer: "you can debug the lag once you done balancing and i playtest it").
-4. **Then step 2** (only when the designer says): the fast simulation on the key table, E-0372's quest-mod misses, BT-015 to BT-018, the 71 skipped tests.
-5. **Then feature completion.**
+1. **The designer's playtest of a NEW GAME.** After it, debug the auto-player's lag (seed 3 about a level behind the paper at week 15; the designer: "you can debug the lag once you done balancing and i playtest it").
+2. **Then step 2** (only when the designer says): the fast simulation on the key table, E-0372's quest-mod misses, BT-015 to BT-018, the 71 skipped tests.
+3. **Then feature completion.**
 
 ## Waiting on the designer
 
+- **The thrall rework's consequences (E-0378 verdict, D-1065):** (1) item size: on D-1064's per-option measure every thrall option is mandatory at a tier's peak and a thrall item is 65 / 20 / 10 / 6% of a real merc item; D-1063's "eg wood" on the merc item's real draw would mean merc-sized items, 3-4 needed; (2) captives come at the recruits' weight, one every 25-30 weeks, so the thrall company nets little before T4: a target "thralls held at each tier's peak" is the designer's to set; (3) the optional thrall company's nodes count in every company's weeks a level.
 - **Balance pass 1 questions (E-0376, D-1044):** winter halts food 3 weeks and a tier-1 company cannot bank food (the Mess Hall serves the whole stock), so a merc can leave after the halt: keep it, start it later, or make leaving take a fourth week? A built need building's tier-1 item cannot be switched off: keep? The star cap holds low-star workers' Job skill under their level while the table assumes skill = level. The Broker's work is paid as gold, 10 a WP, at End week (D-1035). Claude's choices with no formula, flagged in the trace: the walkthrough's purchase order and makers, the office at Lv 2, the 10% trait share, `MATERIAL_WEEKS` 3, Prestige staff floored, a quest's goods = what was eaten last week.
 
 - **Upgrade prices read "any of A or B".** The designer, verbatim: "why are the upgrade prices things like \"any of plank or stone\" instead of both?" … "(shelf this, focus on the spech fix first) (but dont forget to this later)". Still printed so (`v5/src/cli/views.ts`).
@@ -48,6 +38,7 @@ Claude's own small debts (not the designer's): with Prestige held below Prestige
 - `code/balance-quick` (`/home/irvan/airaider-balq`): the stopped pass 1, WIP 8765fea16; its simulator is reused, its numbers are not.
 - `code/balance-2` (`/home/irvan/airaider-bal2`): pass 1 rounds 2-6, not merged (above). `code/balance-2a`, `code/balance-2b` (`airaider-bal2a`, `airaider-bal2b`): merged, removable. `code/balance-1` (`airaider-bal1`) holds only a draft E-0375.
 - `code/quest-lines` (`/home/irvan/airaider-talk`, b51613b00; D-0751, D-0752, E-0330): built, not merged; main has moved far, so it likely needs a rebuild rather than a merge.
+- `code/thrall-rework` (`/home/irvan/airaider-thrall`): the thrall rework and its paper balance (E-0378), merged to main.
 - `fix/inline` (`/home/irvan/airaider-fix`): the merge worktree.
 - `/home/irvan/airaider-v3` (detached): the v3 reference checkout.
 - Cleaned 2026-11-18: 19 merged worktrees and 67 merged branches removed; the old stash kept as tag `archive/stash-night-2026-11-07`; the abandoned v3/v4 scratch diffs of `.claude/worktrees/` saved in `/home/irvan/airaider-old-worktree-patches/`.

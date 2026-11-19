@@ -211,8 +211,8 @@ function deriveOnce(C) {
   // work formula and Effectiveness), its master's WP is its special need, and its upkeep is THRALL_UPKEEP_SHARE (¾) of a merc's at the same
   // row: T = ¾ (U + w), U = a merc's Morale goods, w = its wage (a thrall draws none, roster wage(), so all of T is dread goods).
   // The consequence (Claude's derivation, D-1061): a master and k thralls (manpower 1 + k x thrallHousing = 3, D-0843) make k W and eat
-  // (U + w) + k ¾ (U + w) = 4 (U + w), so they net k / (1 + k h) = 4/3 of what mercs net a point of manpower, at every row (checked from
-  // the written params in balance-table.mjs --check: enginePeg below).
+  // (U + w) + k ¾ (U + w) = 4 (U + w), so they net k / (1 + k h) = 4/3 of what mercs net a point of manpower; with the Torture Chamber at the row's
+  // sources (its toggles on, D-1065) at least that at every row (checked from the written params in balance-table.mjs --check).
   const th = (D.thralls = { options: options(C.dreads) });
   // the wage the engine pays a trait-less merc (roster wage(): round(wagePerW x base WP) gold, wagePerLevel 0), in WP (section 13 writes wagePerW)
   const mid2w = row(T.TIER_MID[1]), wagePerW = r2((T.WAGE_SHARE * mid2w.progress * T.WP_TO_GOLD) / (mid2w.m * mid2w.base));
@@ -233,13 +233,13 @@ function deriveOnce(C) {
   // is basically the table's merc * effectiveness at that level"). Control = THRALLS_PER_MASTER x the masters' WP at the Torture Chamber's
   // Effectiveness. On the row the Chamber has the row's sources (tier steps, a toggle a tier, relics, gold levels), and its toggles count as
   // every toggled building's output does on paper (the Prestige staff's, keyRow): the master's row WP P(L) plus its toggles' goods, base x
-  // the row's toggle net, turned into Control. So a master at the row handles k thralls of its level with the toggles off and
-  // k (1 + E + tog) / (1 + E) with them on, paying base x tog in goods (the toggle's ordinary net gain).
+  // the row's toggle net, turned into Control. So a master at the row handles k (1 + E + tog) / (1 + E) thralls of its level with them
+  // on, paying base x tog in goods (the toggle's ordinary net gain), and k (1 + E - tog) / (1 + E) with them off.
   th.defiance = rows.map(r => r2(r.p));
   // The row's Effectiveness E already holds the toggles' net (keyRow: a producer nets E after its toggles' goods), so the Chamber with its
   // toggles off runs at E - tog and with them on at E - tog + TOGGLE_SHOWN x tog, its goods base x tog (E-0378 audit: "4 with the toggles
   // off" was a state the engine never reaches). The peg (k thralls a master, the group netting k / (1 + k h) of the mercs) is met with the
-  // Chamber at the row's sources, its toggles on; off, the master handles fewer and the group nets under the mercs past T2.
+  // Chamber at the row's sources, its toggles on; off, the master handles fewer and the group nets under the mercs at Lv 9 and from Lv 12.
   th.tog = rows.map(r => lerp(T.TOGGLES, r.L));
   th.togGoods = rows.map((r, i) => r.base * th.tog[i]);
   th.masterControl = rows.map((r, i) => th.k * r.base * (1 + r.eff - th.tog[i] + T.TOGGLE_SHOWN * th.tog[i])); // Control a master gives, its toggles on

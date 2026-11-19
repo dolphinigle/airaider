@@ -152,6 +152,8 @@ Rules:
 - **Moving a build cost between goods and gold moves the wall, it does not remove it.** Goods walled 50-80% of blocked weeks; moving the wood into gold made gold the wall in 53-84%. (E-0039)
 - **The Market at build tier 1 is the early bridge from gold to goods.** Before it, wood walled weeks 5-13 while 472 g sat idle. (E-0042)
 - **Read a squad's fighting level as its mean strength, not its mean level.** A Lv 6 third fighter pulled the board from Lv 9 to Lv 7. (E-0039)
+- **A fresh auditor that recomputes the trace by hand catches what `--check` cannot.** In the thrall pass the paper summed and `--check` was clean, yet the audit found a peg check modelling a Torture Chamber state the engine never reaches (the row's Effectiveness already holds the toggles' net), a merc-sized thrall ration, nodes priced below their building's tier, and a relic reading the pre-hull Morale table. Each fix went into the formula, none into a number. (E-0378, D-1065)
+- **Count every node no earlier than its building's build tier.** 22 nodes of T2 and T3 buildings sat in the T1 purchase count (and in the engine's T1 price), slowing T1 by 14 phantom purchases. (E-0378, D-1065)
 
 ## Doesn't work
 
