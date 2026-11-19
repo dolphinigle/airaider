@@ -6,6 +6,8 @@
 
 export const ATTRS = ['STR', 'DEX', 'INT', 'CHA', 'CON'] as const;
 export type Attr = (typeof ATTRS)[number];
+/** Each attribute's full name, for the words a player reads ("based on CHA (Charisma)"). */
+export const ATTR_NAME: Record<Attr, string> = { STR: 'Strength', DEX: 'Dexterity', INT: 'Intelligence', CHA: 'Charisma', CON: 'Constitution' };
 
 /** D-0556, D-0561 item 2: the four combat skills; each is a class (one attack, one rule). A merc holds 0 or 1 of them. */
 export const BATTLE_SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit'] as const;

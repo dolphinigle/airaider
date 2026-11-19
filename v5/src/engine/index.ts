@@ -21,7 +21,7 @@ export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seas
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, roomEffect, roomEffectText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotFit, slotScore, starCap,
+  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, roomEffect, roomEffectText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillAttrText, skillLevel, slotFit, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeNeed, forgeNote, forgeRaises, forgeWork, forgerOf, needText, raiseLine, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,

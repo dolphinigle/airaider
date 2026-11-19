@@ -8,11 +8,11 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ATTRS, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { ATTRS, ATTR_NAME, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
+  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, relicSlotState, type StarUpRow,
   captiveWardNote, lockText,
 } from '../../engine/index';
@@ -176,13 +176,15 @@ function Vitals({ m }: { m: Merc }) {
   );
 }
 
+/** The five attribute tiles, each in its colour with its short name (the designer 2026-11-20: "color code it, eg str red"); a skill
+ *  row under the pointer, focus or a tap lights its attribute's tile (merc.css, `:has()` on the sheet). */
 function Attrs({ m }: { m: Merc }) {
   return (
     <div className="mc-attrs" data-testid="attrs">{ATTRS.map((a: Attr) => {
       const e = attrEffects(m, a), d = round1(e.own * 100), k = round1(e.skills * 100), own = attrTenths(m, a, false);
       return (
-        <span key={a} className="mc-attr" {...tip([a, attrText(m, a), `${sign(d)}% ${ATTR_DOES[a]}`, `${sign(k)}% its skills`, own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : null])}>
-          <span className="mc-aic" aria-hidden="true"><AttrIcon attr={a} /></span><b>{tenths(attrTenths(m, a))}</b>
+        <span key={a} className="mc-attr" data-attr={a} data-testid="attr" {...tip([`${a} (${ATTR_NAME[a]})`, attrText(m, a), `${sign(d)}% ${ATTR_DOES[a]}`, `${sign(k)}% its skills`, own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : null])}>
+          <span className="mc-aic" aria-hidden="true"><AttrIcon attr={a} /></span><small className="mc-aab" aria-hidden="true">{a}</small><b>{tenths(attrTenths(m, a))}</b>
         </span>
       );
     })}</div>
@@ -241,23 +243,25 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
   const keys = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level).slice(0, max);
   const rows = new Map(starUpRows(s, m).map(r => [r.skill, r]));
   const open = starUpOpen(s);
+  const [lit, setLit] = useState<SkillName | null>(null); // a tap on a touch screen lights the skill's attribute until the next tap
   return (
     <div className="mc-skills" data-testid="skills">{keys.map(k => {
       const v = m.skills[k]!, sb = skillBar(m, k), t = m.captive ? v.level : trainedLevel(m, k), cap = starCap(v.star);
       const idle = isBattleSkill(k) && k !== m.battle[0]?.skill; // D-0585: a second combat skill counts outside a fight only
-      const eff = isBattleSkill(k) && !idle ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k);
+      const eff = isBattleSkill(k) && !idle ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k), a = skillAttr(k);
       const lines = [
         `${k} Lv ${v.level}${t < v.level ? ` (Morale holds it at ${t})` : ''}`,
+        `${ATTR_ICON[a]} ${skillAttrText(k)}${!m.captive && r1(eff) !== r1(t) ? `: works at ${r1(eff)} with ${levelWhy(m, k)}` : ''}`,
         `cap ${v.star >= 5 ? 'none' : cap}`,
-        `${ATTR_ICON[skillAttr(k)]} ${skillAttr(k)}${!m.captive && r1(eff) !== r1(t) ? `: works at ${r1(eff)} with ${levelWhy(m, k)}` : ''}`,
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
         sb.frozen ? 'XP stops: above what Morale supports' : sb.full ? 'bar full: held for the next level' : null,
         idle ? 'Combat skill: does not fight (the higher star fights); counts for Jobs and checks' : isBattleSkill(k) ? 'Battle skill' : null,
       ];
       return (
-        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}${idle ? ' idle' : ''}`}>
-          <span className="mc-sk" {...tip(lines)}>
+        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}${idle ? ' idle' : ''}${lit === k ? ' lit' : ''}`} data-attr={a} data-skill={k}>
+          <span className="mc-sk" tabIndex={0} {...tip(lines)} onPointerUp={e => { if (e.pointerType !== 'mouse') setLit(l => (l === k ? null : k)); }}>
             <span className="mc-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
+            <small className="mc-sattr" data-attr={a} aria-hidden="true">{a}</small>
             <StarRow n={v.star} size="xs" tip={false} />
             {idle && <small className="mc-nofight">no fight</small>}
             <span className="mc-sbars">

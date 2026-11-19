@@ -1,7 +1,7 @@
 // Shared text helpers for the per-system screen renderers. Reads state only; no rules here.
 
 import type { GameState, Merc } from '../../engine/types';
-import { JOBS, MOVES, isBattleSkill } from '../../engine/data';
+import { JOBS, MOVES, SKILL_ATTR, isBattleSkill, type SkillName } from '../../engine/data';
 import { P, supported, attackOf, jobWho, lockText, bestSkill, canLevelUp, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, xpToNext, starRarity, skillXpGroups, skillXpText } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
@@ -40,9 +40,9 @@ export function mercLine(s: GameState, m: Merc, n?: number): string {
   // D-0556: the merc's one attack: its class and move (D-0631: an improvised one the same, on its best skill at −50%)
   const b = attackOf(m), sk = m.battle.length || !b ? b?.skill : bestSkill(m);
   const bs = !b ? 'no attack' : `${b.skill} ${starText(m.skills[sk!]?.star ?? 1)} · ${b.name}${b.name !== MOVES[b.move]?.name ? ` (${MOVES[b.move]?.name})` : ''}${m.battle.length ? '' : ` · IMPROVISED with ${sk}, ${improvisedText()}`}`;
-  const work = Object.entries(m.skills).sort((a, b) => Number(m.battle.some(x => x.skill === b[0])) - Number(m.battle.some(x => x.skill === a[0])) || b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).map(([k, v]) => `${m.battle.some(b => b.skill === k) ? '[B] ' : isBattleSkill(k) ? '[no fight] ' : ''}${k} ${starText(v!.star)} Lv ${v!.level}`);
+  const work = Object.entries(m.skills).sort((a, b) => Number(m.battle.some(x => x.skill === b[0])) - Number(m.battle.some(x => x.skill === a[0])) || b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).map(([k, v]) => `${m.battle.some(b => b.skill === k) ? '[B] ' : isBattleSkill(k) ? '[no fight] ' : ''}${k} (${SKILL_ATTR[k as SkillName]}) ${starText(v!.star)} Lv ${v!.level}`);
   const skillRows: string[] = [];
-  for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(34)}${work[i + 1] ?? ''}`);
+  for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(40)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
   return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} ${starRarity(unitStar(m))} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${moraleArrowText(m.morale, levelGate(s, m).projected)} (cap Lv${supported(m)})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? `${JOBS[job.b.name]!.length > 1 || JOBS[job.b.name]![job.i]!.kind === 'warden' ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name} (${jobWho(JOBS[job.b.name]![job.i]!).text})` : 'no Job'}${lockText(s, m.id) ? ` · ${lockText(s, m.id).toUpperCase().slice(0, 6)}${lockText(s, m.id).slice(6)}` : ''}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

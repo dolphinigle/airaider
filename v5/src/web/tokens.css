@@ -66,6 +66,13 @@
   --hp: #2f7a4f; --hp-l: #6fd08a;
   --hp-foe: #b0362c; --hp-foe-l: #f07a6a;
   --xp: #8a6a1f; --xp-l: #e8c25a;
+  /* the five attributes' colours (the designer 2026-11-20: "color code it, eg str red"): text on light surfaces (4.5:1 on --panel and
+     --card); the -l shade on dark ones. Always beside the attribute's short name, never the only cue. */
+  --attr-str: #b3261e; --attr-str-l: #f27b6e;
+  --attr-dex: #256e34; --attr-dex-l: #72cf8a;
+  --attr-con: #8d4c0e; --attr-con-l: #eaa860;
+  --attr-int: #2459a6; --attr-int-l: #86b2f2;
+  --attr-cha: #a1307f; --attr-cha-l: #ef8fd2;
 
   /* spacing, radius */
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
@@ -104,7 +111,8 @@
   color-scheme: light;
 }
 /* a dark surface (top bar, docks, overlays): its own ink and track */
-.on-dark { --ink: var(--dark-ink); --muted: var(--dark-muted); --sunk: var(--dark-track); color: var(--dark-ink); }
+.on-dark { --ink: var(--dark-ink); --muted: var(--dark-muted); --sunk: var(--dark-track); color: var(--dark-ink);
+  --attr-str: var(--attr-str-l); --attr-dex: var(--attr-dex-l); --attr-con: var(--attr-con-l); --attr-int: var(--attr-int-l); --attr-cha: var(--attr-cha-l); }
 
 /* D-0970, D-0974, D-0975, D-0996: the 13 rarity colours, Common to Mythic++ (the Inventory artifact's, approved), used throughout the GUI:
    a consumable's chip, a merc's frame and an Unknown's border by the rarity of its star (1★ Common .. 5★ Legendary, a half star the "+"

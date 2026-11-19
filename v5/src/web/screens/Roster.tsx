@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, styleText, trainedLevel, unitStar } from '../../engine/index';
+import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -51,14 +51,14 @@ function Peek({ m }: { m: Merc }) {
   return (
     <span className="ro-peek" aria-hidden="true">
       <span className="ro-prow">
-        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, styleText(m)]} />)}
+        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, skillAttrText(b.skill), styleText(m)]} />)}
         {!m.battle.length && m.improvised && <Chip size="sm" icon={<SkillIcon skill={bestSkill(m)} />} n={trainedLevel(m, bestSkill(m))} text="improvised"
           tip={[`${m.improvised.skill}: ${m.improvised.name}`, `${MOVES[m.improvised.move]?.rule ?? ''}`, `Improvised with ${bestSkill(m)}: ${improvisedText()}`]} />}
       </span>
       <span className="ro-prow">
         {bestWork(m).map(k => {
           const sk = k as Parameters<typeof trainedLevel>[1];
-          return <Chip key={k} size="sm" icon={<SkillIcon skill={k} />} n={trainedLevel(m, sk)} tip={[k, `${m.skills[sk]?.star ?? 0}★`]} />;
+          return <Chip key={k} size="sm" icon={<SkillIcon skill={k} />} n={trainedLevel(m, sk)} tip={[k, `${m.skills[sk]?.star ?? 0}★ · ${skillAttrText(sk)}`]} />;
         })}
       </span>
     </span>

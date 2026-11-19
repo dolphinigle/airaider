@@ -15,7 +15,7 @@ import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } f
 import {
   ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
+  ATTR_NAME, SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
 import type {
@@ -107,6 +107,8 @@ export const wornBonus = (m: Merc, skill: SkillName): number => (trainedLevel(m,
 
 /** The attribute a skill reads: D-0298's pairs for work skills, D-0332's for battle skills. Every skill has one. */
 export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
+/** The designer 2026-11-20: a skill names the attribute it is based on, in both UIs: "based on CHA (Charisma)". */
+export const skillAttrText = (skill: SkillName): string => `based on ${SKILL_ATTR[skill]} (${ATTR_NAME[SKILL_ATTR[skill]]})`;
 
 /**
  * D-0346 (D-0325, D-0324 for checks, D-0332 for battle skills): the level a skill works or fights at, everywhere it is used (home

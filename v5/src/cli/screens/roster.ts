@@ -29,9 +29,10 @@ const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, t = trainedLevel(m, k);
   const sb = skillBar(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
-  // D-0325, D-0332, D-0334: every skill shows its attribute and the level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
-  const a = skillAttr(k), eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : ''}`;
-  return `${k}${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
+  // D-0325, D-0332, D-0334: every skill shows its attribute beside its name ("Animal Handling (CHA)", the GUI's coloured CHA) and the
+  // level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
+  const eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : '';
+  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
 };
 
 /** What the level-up click changes, as the GUI's Level up tip (levelUpPreview): "Level up to 5: HP 120 → 144 · wage 12 → 13 · Power 104 → 110". */
@@ -90,7 +91,7 @@ function mercCard(s: GameState, m: Merc): string[] {
 
 /** D-0428: a captive's card (opened from the pens): its summary (abilities, attributes), status, Bio and Persona, every skill at its BASE level, traits. */
 function captiveCard(s: GameState, c: Merc): string[] {
-  const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} ${skillAttr(k)} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`; };
+  const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} (${skillAttr(k)}) ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`; };
   return [
     `${c.name} ${starText(unitStar(c))}: ${unitSummary(c)}`,
     `  ${captiveStatus(s, c)}`,

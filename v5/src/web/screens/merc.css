@@ -82,6 +82,27 @@
 .mc-attr { display: grid; justify-items: center; gap: 2px; padding: var(--s2) var(--s1); background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); }
 .mc-aic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
 .mc-attr b { font: 700 var(--t-lg) var(--mono); font-variant-numeric: tabular-nums; }
+/* each attribute in its colour (tokens.css --attr-*): the tile's top edge and short name, and the same short name beside each skill */
+:is(.mc-attr, .mc-skill)[data-attr="STR"] { --ac: var(--attr-str); } :is(.mc-attr, .mc-skill)[data-attr="DEX"] { --ac: var(--attr-dex); } :is(.mc-attr, .mc-skill)[data-attr="CON"] { --ac: var(--attr-con); }
+:is(.mc-attr, .mc-skill)[data-attr="INT"] { --ac: var(--attr-int); } :is(.mc-attr, .mc-skill)[data-attr="CHA"] { --ac: var(--attr-cha); }
+.mc-attr { border-top: 3px solid var(--ac, var(--edge)); transition: background var(--m-fast), box-shadow var(--m-fast); }
+.mc-aab, .mc-sattr { color: var(--ac, var(--muted)); font: 700 var(--t-xs) var(--mono); letter-spacing: .04em; line-height: 1; }
+/* a skill row under keyboard focus or tapped (.lit, Merc.tsx), or under a mouse pointer, lights its attribute's tile on the same sheet
+   (hover only where a pointer hovers: a touch screen's sticky hover would keep the tile lit after the second tap) */
+:is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="STR"].lit, .mc-skill[data-attr="STR"] :focus-visible) .mc-attr[data-attr="STR"],
+:is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="DEX"].lit, .mc-skill[data-attr="DEX"] :focus-visible) .mc-attr[data-attr="DEX"],
+:is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="CON"].lit, .mc-skill[data-attr="CON"] :focus-visible) .mc-attr[data-attr="CON"],
+:is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="INT"].lit, .mc-skill[data-attr="INT"] :focus-visible) .mc-attr[data-attr="INT"],
+:is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="CHA"].lit, .mc-skill[data-attr="CHA"] :focus-visible) .mc-attr[data-attr="CHA"] {
+  background: color-mix(in srgb, var(--ac) 16%, var(--panel)); box-shadow: 0 0 0 2px var(--ac); }
+@media (hover: hover) {
+  :is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="STR"]:hover) .mc-attr[data-attr="STR"],
+  :is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="DEX"]:hover) .mc-attr[data-attr="DEX"],
+  :is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="CON"]:hover) .mc-attr[data-attr="CON"],
+  :is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="INT"]:hover) .mc-attr[data-attr="INT"],
+  :is(.mc-sheet, .mi-body):has(.mc-skill[data-attr="CHA"]:hover) .mc-attr[data-attr="CHA"] {
+    background: color-mix(in srgb, var(--ac) 16%, var(--panel)); box-shadow: 0 0 0 2px var(--ac); }
+}
 
 /* abilities */
 .mc-abils { display: flex; flex-wrap: wrap; align-items: stretch; gap: var(--s2); }
@@ -109,6 +130,10 @@
 .mc-skill.battle.idle { border-left-style: dashed; }
 .mc-nofight { flex: none; font-size: var(--t-xs); color: var(--muted); white-space: nowrap; }
 .mc-sk { flex: 1; display: flex; align-items: center; gap: var(--s2); min-width: 0; }
+.mc-sattr { flex: none; width: 3ch; text-align: center; }
+.mc-skill.lit .mc-sk, .mc-sk:focus-visible { background: color-mix(in srgb, var(--ac) 10%, transparent); border-radius: var(--r-sm); }
+.mc-sk:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+@media (hover: hover) { .mc-skill:hover .mc-sk { background: color-mix(in srgb, var(--ac) 10%, transparent); border-radius: var(--r-sm); } }
 .mc-sic { flex: none; width: var(--i-lg); text-align: center; font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
 .mc-sk .sr { width: 62px; }
 .mc-sbars { flex: 1; display: grid; gap: 2px; min-width: 0; }

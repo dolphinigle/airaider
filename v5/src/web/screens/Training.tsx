@@ -11,7 +11,7 @@
 import { useEffect, useState } from 'react';
 import { ALL_SKILLS, JOBS, type SkillName } from '../../engine/data';
 import {
-  assignEffect, awayIds, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, skillBar, teachable, trainersOf, weeksText,
+  assignEffect, awayIds, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, skillAttrText, skillBar, teachable, trainersOf, weeksText,
 } from '../../engine/index';
 import type { Choice, GameState, Lesson, Merc } from '../../engine/types';
 import { SKILL_ICON, buildingImg, byId, findChoice } from '../look';
@@ -129,7 +129,7 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
         const lit = bySkill.has(k), on = k === skill;
         return (
           <button key={k} type="button" className={`tg-tile${on ? ' on' : ''}${lit ? '' : ' off'}`} aria-pressed={on} aria-disabled={!lit} data-testid="skill-tile"
-            {...tip([k, `Lv ${baseLevel(picked, k)}`, lit ? `teachable up to Lv ${Math.max(...bySkill.get(k)!.map(c => pvOf(c).target))}` : why(k)], { named: true })}
+            {...tip([k, `Lv ${baseLevel(picked, k)} · ${skillAttrText(k)}`, lit ? `teachable up to Lv ${Math.max(...bySkill.get(k)!.map(c => pvOf(c).target))}` : why(k)], { named: true })}
             onClick={() => { if (lit) { setSkill(k); setPick(null); } }}>
             <span className="tg-tic" aria-hidden="true"><SkillIcon skill={k} /></span>
             <b className="tg-tlv">{baseLevel(picked, k)}</b>
