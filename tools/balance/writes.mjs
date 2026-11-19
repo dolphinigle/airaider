@@ -57,6 +57,7 @@ export function writes(D, C) {
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
     // ---- mercs
     { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
+    { path: 'quest.goodsShare', value: D.questGoodsShare, cite: `${doc('quests')}: the share of a quest's pay in goods = its 1x part over the expected pay, 1 / (odds x mult) (D-1049)` },
     { path: 'roster.questXp', value: D.questXp, cite: `${doc('time')}: a quest's XP = a home worker's week x its multiplier / the easy one's (a Lv 1 quester reaches Lv 2 after LV1_QUESTS easy quests)` },
     { path: 'roster.questXpPerLevel', value: D.questXpPerLevel, cite: `${doc('time')}: as a home worker's XP (WORK_XP_PER_LEVEL)` },
     { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week (Lv 1 lasts LV1_QUESTS weeks, D-1046)` },

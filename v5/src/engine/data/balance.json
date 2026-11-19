@@ -131,8 +131,8 @@
    ]
   },
   "meat": {
-   "value": 1.05,
-   "size": 0.5,
+   "value": 2.1,
+   "size": 1,
    "sources": [
     {
      "building": "Pasture",
@@ -140,9 +140,9 @@
       "vegetables"
      ],
      "inputs": {
-      "vegetables": 0.5
+      "vegetables": 1
      },
-     "work": 0.5
+     "work": 1
     },
     {
      "building": "Pasture",
@@ -150,9 +150,9 @@
       "grain"
      ],
      "inputs": {
-      "grain": 0.5
+      "grain": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
@@ -179,8 +179,8 @@
       "meat"
      ],
      "inputs": {
-      "cages": 1,
-      "meat": 0.5
+      "cages": 0.5,
+      "meat": 0.25
      },
      "work": 0.25
     }
@@ -811,8 +811,8 @@
    ]
   },
   "cages": {
-   "value": 1.641,
-   "size": 0.25,
+   "value": 3.281,
+   "size": 0.5,
    "sources": [
     {
      "building": "Smithy",
@@ -821,10 +821,10 @@
       "rope"
      ],
      "inputs": {
-      "iron": 0.25,
-      "rope": 0.25
+      "iron": 0.5,
+      "rope": 0.5
      },
-     "work": 0.25
+     "work": 0.5
     }
    ]
   },
@@ -1045,8 +1045,8 @@
    ]
   },
   "poison": {
-   "value": 0.994,
-   "size": 0.125,
+   "value": 1.987,
+   "size": 0.25,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1055,10 +1055,10 @@
       "spirits"
      ],
      "inputs": {
-      "flowers": 0.125,
-      "spirits": 0.125
+      "flowers": 0.25,
+      "spirits": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     },
     {
      "building": "Alchemy Lab",
@@ -1067,10 +1067,10 @@
       "spirits"
      ],
      "inputs": {
-      "mushrooms": 0.125,
-      "spirits": 0.125
+      "mushrooms": 0.25,
+      "spirits": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -1087,7 +1087,7 @@
      ],
      "inputs": {
       "vegetables": 1,
-      "meat": 2,
+      "meat": 1,
       "fish": 1
      },
      "work": 1
@@ -1115,7 +1115,7 @@
      ],
      "inputs": {
       "vegetables": 1,
-      "meat": 2,
+      "meat": 1,
       "mushrooms": 1
      },
      "work": 1
@@ -1155,7 +1155,7 @@
       "mushrooms"
      ],
      "inputs": {
-      "meat": 2,
+      "meat": 1,
       "salt": 1,
       "herbs": 1,
       "mushrooms": 1
@@ -1447,8 +1447,8 @@
    ]
   },
   "dark essence": {
-   "value": 2.028,
-   "size": 0.125,
+   "value": 4.056,
+   "size": 0.25,
    "sources": [
     {
      "building": "Laboratory",
@@ -1457,10 +1457,10 @@
       "ink"
      ],
      "inputs": {
-      "beasts": 0.5,
-      "ink": 0.125
+      "beasts": 1,
+      "ink": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },

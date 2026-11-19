@@ -30,7 +30,7 @@ export const weeklyQuest = L => Object.keys(T.QUEST).filter(d => tierOf(L) >= T.
 // ------------------------------------------------------------ 1. the key table
 function keyRow(L) {
   const tier = tierOf(L), m = Math.round(lerp(T.MANPOWER, L)), base = BASE(L), eff = EFF(L), p = P(L), tog = lerp(T.TOGGLES, L);
-  const squad = T.SQUAD(L), mStaff = Math.round(lerp(T.MORALE_STAFF, L)), pStaff = lerp(T.PRESTIGE_STAFF, L), producers = m - squad - mStaff - pStaff;
+  const squad = T.SQUAD(L), mStaff = Math.round(lerp(T.MORALE_STAFF, L)), pStaff = Math.floor(lerp(T.PRESTIGE_STAFF, L) + 1e-9), producers = m - squad - mStaff - pStaff;
   const mEff = eff - tog, mStaffWp = mStaff * base * (1 + mEff);   // Morale buildings have no toggles: the row less the toggles' share
   const pStaffWp = pStaff * p, pGoods = pStaff * base * tog;        // a toggle's goods are its net x W (D-1024), turned into Prestige
   const prestige = pStaffWp + pGoods;
@@ -101,10 +101,10 @@ export function derive(C) {
   // T2 on (D-1048, the walkthrough past T1): the company turns on items as its home goods feed them (the T2 walkthrough: the T2 need
   // items, the [+] raising a T1 good to T2), so a merc draws its row's home goods / manpower, never under the T1 basics; the rest of the
   // company's WP (the squad's gold) is the surplus to progress. Gold never buys Morale goods in the row.
-  for (const r of rows) if (r.tier > 1) {
-    const draw = Math.max(T.BASIC_NEEDS * X1, mo.homeGoods[r.L - 1] / r.m);
-    r.made = r.morale; r.mGoods = r.m * draw; r.morale = r.mGoods + r.mStaffWp; r.moraleMerc = r.morale / r.m; r.goodsMerc = draw;
-    r.share = r.morale / r.company; r.surplus = r.company - r.morale - r.prestige; r.sShare = r.surplus / r.company; mo.drawn[r.L - 1] = draw; }
+  // D-1049 (the designer: "do not decrease morale share i think. quests can also pay in goods yea"): past T1 the row is the key table's
+  // (Morale = the producers' goods + the squad's WP + the staff's service): a quest pays its 1x part (the squad's WP and its pack) in
+  // goods, so the squad's week feeds the company's consumption; the surplus over 1x is gold. Morale + Prestige = 100%.
+  for (const r of rows) if (r.tier > 1) { r.surplus = 0; r.sShare = 0; mo.drawn[r.L - 1] = r.goodsMerc; }
   // the no-upkeep rooms past T1 give Morale with no draw (a purchase's lasting gain, like a relic): outside the thresholds, slack
   mo.roomsWp = LEVELS.map(L => sum(mo.options.map((o, i) => (i + 1 < tierOf(L) || (i === 0 && L >= T.WALK_ORDER.length) || (i > 0 && i + 1 === tierOf(L)) ? o.rooms * mo.inc[i] : 0))));
   mo.cover = rows.map((r, i) => (r.L <= 2 ? 1 : Math.min(1, mo.homeGoods[i] / r.mGoods)));                 // T1 set to 1 by the opening (section 10)
@@ -229,6 +229,9 @@ export function derive(C) {
   // everyone, so a Lv 1 quester reaches Lv 2 after LV1_QUESTS easy quests (the designer: "level 2 should be achieved after two quests")
   D.questXp = Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, r1((T.WORK_XP * q.mult) / T.QUEST.easy.mult)]));
   D.questXpPerLevel = T.WORK_XP_PER_LEVEL;
+  // D-1049: a quest pays its 1x part (the squad's WP and its pack: 'spent') in goods, the surplus in gold: of the expected pay (odds x
+  // budget = odds x mult x spent), the goods share is 1 / (odds x mult)
+  D.questGoodsShare = Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, r2(1 / (q.odds * q.mult))]));
   D.skillXpToNext = [0, ...LEVELS.slice(0, -1).map(L => Math.round(D.weeks[L - 1] * T.SKILL_XP_WORK))];
 
   // ---------------------------------------------------------- 8. Prestige: held = the company's Prestige WP; one price a tier; the rungs
@@ -284,7 +287,7 @@ export function derive(C) {
   // the opening covers every T1 level's goods shortfall (the draw and the purchases' goods part over what its producers make; the Scribe the
   // game opens with off Lv 1's), so the walkthrough's home cover is 100% through T1; the purchases' goods part comes first (wood)
   const t1 = LEVELS.filter(L => tierOf(L) === 1);
-  const opening = t1.map(L => { const r = row(L), w = D.weeks[L - 1], made = (r.producers - openScribe(L)) * r.p - r.pGoods, short = Math.max(0, r.m * mo.drawn[L - 1] + buyGoods - made);
+  const opening = t1.map(L => { const r = row(L), w = D.weeks[L - 1], made = (r.producers - openScribe(L)) * r.p - r.pGoods + r.squad * r.p, short = Math.max(0, r.m * mo.drawn[L - 1] + buyGoods - made);
     return { L, w, made, short, wood: w * Math.min(short, buyGoods), goods: w * Math.max(0, short - buyGoods), net: w * (r.progress - buyGold) }; });
   const woodWp = sum(opening.map(o => o.wood)), goodsWp = sum(opening.map(o => o.goods));
   // gold: enough for the lowest point of the T1 purchases' gold part against the progress (it never goes under 0)
@@ -332,21 +335,30 @@ export function derive(C) {
   // draws the row's home goods / manpower: the T1 basics at X1, then T2 items or raised T1 goods at X2 each); a rung every RUNG_WEEKS
   // brings the manpower. Gold: the progress less the purchases' gold part; Prestige held against in use. The T2 -> T3 tier upgrades of its
   // producers are T2's gold and Prestige sink, as T1's.
-  { const t2 = LEVELS.filter(L => tierOf(L) === 2), X2 = mo.inc[1], c2 = D.count[1], perL = k => c2.kinds[k] / t2.length;
-    const t2gold = D.priceWp[1] * (1 - T.GOODS_SHARE), t2Buys = sum(t2.map(L => D.weeks[L - 1] * T.PURCHASES[1]));
-    // gold carries from the T1 peak (D.walk's end): T1's late gold is T2's early gold. The T2 price is pinned at its middle row, so the early
-    // T2 levels cannot pay 1.5 a week: purchases wait on gold (the backlog) and catch up as the progress grows. Gold never goes under 0.
-    const gp = D.priceGold[1] * (1 - T.GOODS_SHARE) / (1 - T.GOODS_SHARE) * (D.cost.row[1][1] / D.priceGold[1]); // a T2 purchase's gold part
-    let gold = D.walk.at(-1).goldEnd, backlog = 0, cumPres = t1Buys * pr.purchase[0] * D.count[0].holding / D.count[0].all, rungAt = Math.ceil(D.reach[t2[0] - 1] / T.RUNG_WEEKS);
-    D.walk2 = t2.map(L => {
-      const r = row(L), w = D.weeks[L - 1], planned = w * T.PURCHASES[1], draw = mo.drawn[L - 1], above = Math.max(0, draw - T.BASIC_NEEDS * X1);
-      const rungs = Math.floor((D.reach[L - 1] + w) / T.RUNG_WEEKS) - rungAt; rungAt += rungs;
-      const goldStart = gold; gold += w * r.progress * T.WP_TO_GOLD;
-      const want = planned + backlog, buys = Math.min(want, Math.max(0, gold / gp)); backlog = want - buys; gold -= buys * gp;
-      cumPres += buys * pr.purchase[1] * c2.holding / c2.all;
-      return { L, week: D.reach[L - 1], weeks: w, m: r.m, mNext: row(L + 1).m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers, buys, backlog,
-        needs: perL('need'), toggles: perL('toggle'), tiers: perL('tier'), itemsOn: above / X2, draw, gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1],
-        goldStart, goldEnd: gold, held: row(L + 1).prestige * T.POINTS_PER_WP, inUse: cumPres }; }); }
+  // The paper walkthrough past T1 (D-1048, D-1049; the designer: "go ahead and balance the rest of the game and tiers then"): a tier at a
+  // time from its rows. The company buys PURCHASES[t] a week at the tier's price (need items, the [+] raising lower goods, toggles, tier
+  // steps, relic slots, spread as the tree holds them: D.count's kinds / the tier's levels); purchases wait on gold when the progress is
+  // short (the price is pinned at the tier's middle) and catch up later, so gold is spent as it comes and carries into the next tier's
+  // first buys. A merc draws its row's goods (the producers' and the quest's 1x part in goods); a rung every RUNG_WEEKS brings manpower.
+  D.walks = {};
+  { let gold = D.walk.at(-1).goldEnd, cumPres = t1Buys * pr.purchase[0] * D.count[0].holding / D.count[0].all, rungAt = Math.ceil(D.reach[T.TIER_START[1] - 1] / T.RUNG_WEEKS);
+    for (const t of [2, 3, 4]) {
+      const lv = LEVELS.filter(L => tierOf(L) === t), Xt = mo.inc[t - 1], ct = D.count[t - 1], perL = k => (ct.kinds[k] ?? 0) / lv.length;
+      const gp = D.cost.row[t - 1][1]; let backlog = 0;
+      D.walks[t] = lv.map(L => {
+        const r = row(L), w = D.weeks[L - 1], planned = w * T.PURCHASES[t - 1], draw = mo.drawn[L - 1];
+        const lower = sum(mo.options.slice(0, t - 1).map((o, i) => T.BASIC_NEEDS * mo.inc[0] + 0 * i)) / (t - 1); // the T1 basics a merc keeps on
+        const rungs = Math.floor((D.reach[L - 1] + w) / T.RUNG_WEEKS) - rungAt; rungAt += rungs;
+        const goldStart = gold; gold += w * r.progress * T.WP_TO_GOLD;
+        const want = planned + backlog, buys = Math.min(want, Math.max(0, gold / gp)); backlog = want - buys; gold -= buys * gp;
+        cumPres += buys * pr.purchase[t - 1] * ct.holding / ct.all;
+        return { L, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
+          buys, backlog, needs: perL('need'), toggles: perL('toggle'), tiers: perL('tier'), relics: perL('relic') + perL('special') * 0, itemsOn: Math.max(0, draw - lower) / Xt, draw, Xt,
+          eff: { target: r.eff, steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L) },
+          gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1] ?? null, goldStart, goldEnd: gold,
+          held: (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, inUse: cumPres, share: r.share, pShare: r.pShare }; });
+    }
+    D.walk2 = D.walks[2]; }
 
   // ---------------------------------------------------------- 11. the Contracts Office, from the peg (pinned at each tier's middle level)
   D.office = D.mid.map((r, i) => {

@@ -1,5 +1,5 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
-import { describe, expect, it } from 'vitest';
+import { beforeAll, afterAll, describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openHard } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
@@ -10,6 +10,11 @@ import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { fightShare, makeFoes } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questValue, startRun } from '../src/engine/quest';
+// D-1049 pays a quest's 1x part in goods; these tests pin the gold pay, so they run with the whole pay in gold (rations.test pins the split)
+const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) };
+beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; });
+afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; });
+
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
 const doId = (s: GameState, id: string): GameState => {

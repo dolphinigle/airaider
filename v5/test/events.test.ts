@@ -1,6 +1,6 @@
 // D-0406: weekly events (docs/design/events.md): the tables, the director's schedule, every event kind's effect, Need Met Free,
 // the work-output exemption, determinism and the banner.
-import { describe, expect, it } from 'vitest';
+import { beforeAll, afterAll, describe, expect, it } from 'vitest';
 import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
@@ -11,6 +11,11 @@ import { seedRng } from '../src/engine/rng';
 import { clone } from '../src/engine/util';
 import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
+// D-1049 pays a quest's 1x part in goods; these tests pin the gold pay, so they run with the whole pay in gold (rations.test pins the split)
+const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) };
+beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; });
+afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; });
+
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const copy = (s: GameState): GameState => clone(s);

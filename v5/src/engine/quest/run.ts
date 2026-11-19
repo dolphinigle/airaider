@@ -8,6 +8,8 @@ import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, R
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightInput, fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
 import { BATTLE_ITEM } from '../data';
+import { goodValue } from '../base/tree';
+import { RATION_GOOD } from '../stock';
 import { giveItem, itemLabel } from '../inventory';
 import { answers, packAtDeparture, packCost } from './items';
 import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
@@ -224,9 +226,17 @@ function endLine(run: Run, ev: GameEvent[]): void {
 export function bankRun(s: GameState, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || !run.result || run.paid != null) return;
-  const paid = Math.round(run.banked.gold * goldMult(living(s, run)) * (run.quest.goldMult ?? 1)); // D-0406: Favourable Omens
+  const pay = Math.round(run.banked.gold * goldMult(living(s, run)) * (run.quest.goldMult ?? 1)); // D-0406: Favourable Omens
+  // D-1049: the quest pays its 1x part in goods (P.quest.goodsShare of the pay, by difficulty): the goods the company ate last week, by
+  // value (else its tier-1 basics), so the squad's week feeds the company's consumption; the rest is gold
+  const goodsGold = Math.round(pay * (P.quest.goodsShare?.[run.quest.difficulty] ?? 0)), paid = pay - goodsGold;
   run.paid = paid;
   s.gold += paid;
+  if (goodsGold > 0) {
+    const ate = Object.entries(s.base.flows ?? {}).filter(([, f]) => (f.used ?? 0) > 0).map(([g, f]) => [g, f.used * goodValue(g)] as [string, number]);
+    const pool = ate.length ? ate : Object.values(RATION_GOOD).map(g => [g, 1] as [string, number]), tot = pool.reduce((a, [, v]) => a + v, 0);
+    for (const [g, v] of pool) { const n = Math.round(((goodsGold / P.base.wpToGold) * (v / tot) / goodValue(g)) * 100) / 100; if (n > 0) run.banked.goods[g] = (run.banked.goods[g] ?? 0) + n; }
+  }
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
   for (const t of run.banked.tickets) prepareUnit(s, t); // D-0721: rolled at departure already; nothing new
