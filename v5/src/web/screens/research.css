@@ -109,8 +109,12 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rs-line { font-size: var(--t-xs); color: var(--ink); overflow-wrap: anywhere; }
 .rs-where { font-size: var(--t-xs); color: var(--muted); }
 .rs-gate { font-size: var(--t-xs); color: var(--muted); }
-.rs-chips { display: block; }
 .rs-chips .k-cost { flex-wrap: wrap; }
+.rs-chips { display: flex; flex-wrap: wrap; gap: 2px var(--s2); align-items: center; }
+.rs-then { display: inline-flex; flex-wrap: wrap; gap: var(--s1); align-items: center; font-size: var(--t-xs); color: var(--muted); }
+.rs-costs { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s2); align-items: center; }
+.rs-rbcost { display: block; }
+.rs-rbcost .k-cost { flex-wrap: wrap; }
 .rs-marks { position: absolute; top: var(--s1); right: var(--s1); display: flex; gap: 2px; }
 .rs-node.lg .rs-marks { top: var(--s2); right: var(--s2); }
 .rs-mark { display: grid; place-items: center; min-width: 20px; height: 20px; padding: 0 2px; border-radius: var(--r-pill); font: 700 var(--t-xs) var(--body); background: var(--panel); border: 1px solid var(--edge); }

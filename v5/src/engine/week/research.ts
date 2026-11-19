@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
@@ -221,7 +221,8 @@ export interface RNode {
   copies: number;          // bought so far
   max: number | null;      // its cap (null: none)
   cost: Cost | null;       // the next copy's (owned: null)
-  chips: CostItem[];       // costView of it
+  chips: CostItem[];       // costView of it (every state but owned: a locked node shows its price too)
+  then?: CostItem[];       // Research only: the building's build cost, paid after the research (gold and goods)
   choice: string | null;   // the listed choice id while it can be bought now (the UI finds it in choices())
   cmd: Command | null;     // the command that buys it (the preview steps it)
   gate: string | null;     // locked: what opens it, in words ("after Long Tables")
@@ -437,7 +438,7 @@ function makeTree(s: GameState, name: string): RTree {
     const fx = { effect: { lever: 'opens' as const, scope: 'building', amount: 0, unit: '', cond: null, opens: ['build'], raises: [] }, line: cardLine(name) };
     const n = base('research', 'research', 0, `Research ${name}`, nm.icon, fx);
     n.cost = { prestige: cost, gold: 0, wp: 0, materials: [], seed: null, tier: 1 };
-    n.chips = costView(s, n.cost);
+    n.chips = costView(s, n.cost); n.then = costView(s, buildCost(name));
     n.cmd = { t: 'research', building: name };
     if (st === 'locked') { n.gate = `after ${lockedGate ?? 'its parent'}`; n.why = [`Research ${lockedGate ?? 'its parent'} first`]; }
     else if (!lib) { n.gate = 'build the Library first'; n.why = ['Build the Library first']; }
@@ -470,7 +471,7 @@ function makeTree(s: GameState, name: string): RTree {
     if (n.kind === 'tier') { v.tier = n.tier; v.flavour = nm.steps[n.tier - 2]?.flavour ?? null; }
     if (n.consumes?.length && b) { Object.assign(v, goodsNote(s, n.consumes)); v.idle = !!v.note; }
     if (!b) {
-      v.cost = nodeCost(name, n, 0); v.chips = []; v.gate = 'after Build'; v.why = [`Build ${name} first`];
+      v.cost = nodeCost(name, n, 0); v.chips = costView(s, v.cost); v.gate = 'after Build'; v.why = [`Build ${name} first`];
     } else {
       const ns = nodeState(s, b, n, act);
       v.copies = ns.copies;
@@ -502,6 +503,7 @@ function makeTree(s: GameState, name: string): RTree {
     n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
     if (!v) {
       const y = treeOf(name).find(x => x.kind === 'yield' && x.good === good);
+      n.cost = boostCost(good, b?.boosts?.[good] ?? 0); n.chips = costView(s, n.cost); // shut, its first level's price still shows
       n.gate = !b ? 'after Build' : y ? `after ${nodeName(name, y)}` : 'after Build';
       n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)];
       return n;
@@ -521,7 +523,7 @@ function makeTree(s: GameState, name: string): RTree {
     const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
     const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [], raises: [lr] }, line });
     n.repeat = true; n.max = capNow; n.cmd = { t: 'goldLevel', building: name };
-    if (!v) { n.cost = goldLevelCost(0); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
+    if (!v) { n.cost = goldLevelCost(0); n.chips = costView(s, n.cost); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
     else {
       n.copies = v.levels; n.cost = v.cost; n.chips = costView(s, v.cost);
       n.idle = (projectedState(s).base.output[name] ?? 0) <= EPS; // nobody works it this week: a level adds nothing yet
@@ -628,6 +630,7 @@ export interface MapCard {
   research: number;          // its research price in ◆ (0 once researched)
   ready: number;             // buys ready now in its tree
   badge: string;             // the rail's mark: "▲3", "◆7", "ready to build", "after Farm"
+  build?: CostItem[];        // not built yet: its build cost (gold and goods), paid after the research
   goals: Goal[];
 }
 export interface MapLane extends Lane { next: number | null; ramp: number; cards: MapCard[] }
@@ -647,7 +650,7 @@ export function researchMap(s: GameState): MapLane[] {
           : t.state === 'open' ? `◆${r?.cost ?? 0}` : '🔒';
       return {
         building: nd.id, lane: l.name, depth: researchDepth(nd.id), parent: nd.parents[0] ?? null, icon: t.icon, state: t.state, tier: t.tier, stepName: t.stepName,
-        line: keyLine, research: r?.cost ?? 0, ready: t.ready, badge, goals: goalsOf(nd.id),
+        line: keyLine, research: r?.cost ?? 0, ready: t.ready, badge, goals: goalsOf(nd.id), ...(t.state === 'built' ? {} : { build: costView(s, buildCost(nd.id)) }),
       };
     });
     return { ...l, next: prices.length ? Math.min(...prices) : null, ramp, cards };

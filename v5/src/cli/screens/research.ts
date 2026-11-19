@@ -28,9 +28,10 @@ export function chipsText(items: readonly CostItem[]): string {
   }).join(' · ');
 }
 
-/** One node on one line: marker, icon, name, effect line, its cost (if buyable or short), its note, its id or gate. */
+/** One node on one line: marker, icon, name, effect line, its cost until owned (a locked node's too; Research adds the build
+ *  cost), its note, its id or gate. */
 function nodeLine(n: RNode): string {
-  const cost = n.state === 'ready' || n.state === 'short' ? ` · ${chipsText(n.chips)}` : '';
+  const cost = n.state !== 'owned' && n.chips.length ? ` · ${chipsText(n.chips)}${n.then?.length ? `; then build ${chipsText(n.then)}` : ''}` : '';
   const note = n.note ? ` · ! ${n.note}${n.sources.length ? ` (${n.sources.join(', ')})` : ''}` : '';
   const tail = n.choice ? ` [${n.choice}]` : n.state === 'locked' && n.gate ? ` · ${n.gate}` : n.state === 'short' ? ` · ${n.why.join('; ')}` : n.state === 'off' ? ' · switched off' : '';
   return `${mark(n)} ${n.icon} ${n.name}: ${n.line}${cost}${note}${tail}`;
@@ -78,7 +79,8 @@ function lookLines(s: GameState, n: RNode, t: RTree | null): string[] {
   if (n.gate) needs.push(`[#] ${n.gate}`);
   if (n.note) needs.push(`! ${n.note}${n.sources.length ? ` (${n.sources.join(', ')})` : ''}`);
   if (needs.length) out.push(`Needs: ${needs.join(' · ')}`);
-  if (n.chips.length) out.push(`Costs: ${n.chips.map(it => `${chipsText([{ ...it, short: false }])} (${it.kind === 'prestige' ? 'free' : 'have'} ${r1(it.have)})`).join(' · ')}`);
+  const costs = (items: readonly CostItem[]): string => items.map(it => `${chipsText([{ ...it, short: false }])} (${it.kind === 'prestige' ? 'free' : 'have'} ${r1(it.have)})`).join(' · ');
+  if (n.chips.length && n.state !== 'owned') out.push(`Costs: ${costs(n.chips)}${n.then?.length ? `; then build ${costs(n.then)}` : ''}`);
   out.push(n.choice ? `Buy: do ${n.choice}` : n.state === 'owned' ? 'Owned.' : n.why.join('\n'));
   return out;
 }
@@ -100,7 +102,7 @@ const readyLines = (s: GameState, goal: Goal | null, k = 5): string[] => {
   if (!rl.length) return [libraryOpen(s) ? 'READY NOW: nothing this week' : 'READY NOW: build the Library first (on the Base screen)'];
   return [`READY NOW (${Math.min(k, rl.length)} of ${all})`, ...rl.slice(0, k).map(n => {
     const p = previewBuy(s, n), pv = buyPreviewText(p);
-    return `  ${mark(n)} ${n.icon} ${n.name} · ${n.building || 'Research'}: ${n.line}${pv ? ` · ${pv}` : ''} · ${chipsText(n.chips)}${n.note ? ` · ! ${n.note}` : ''} [${n.choice}]`;
+    return `  ${mark(n)} ${n.icon} ${n.name} · ${n.building || 'Research'}: ${n.line}${pv ? ` · ${pv}` : ''} · ${chipsText(n.chips)}${n.then?.length ? `; then build ${chipsText(n.then)}` : ''}${n.note ? ` · ! ${n.note}` : ''} [${n.choice}]`;
   })];
 };
 
@@ -135,7 +137,7 @@ export const RESEARCH_SCREEN: Render = (s, viewArg) => {
       out.push(`${l.icon} ${l.label.toUpperCase()}${l.next != null ? ` · next research ◆${l.next}, each one +${l.ramp}` : ''}`);
       for (const c of l.cards) {
         const t = c.state === 'built' ? '[v]' : c.state === 'researched' ? '[^]' : c.state === 'open' ? (c.badge.startsWith('◆') ? '[^]' : '[$]') : '[#]';
-        out.push(`${'  '.repeat(c.depth + 1)}${c.parent && laneOf(c.parent) === l.name ? '└ ' : ''}${t} ${c.icon} ${c.building}${c.state === 'built' && c.tier > 1 ? ` (${c.stepName})` : ''} · ${c.line}${c.badge ? ` · ${c.badge}` : ''}`);
+        out.push(`${'  '.repeat(c.depth + 1)}${c.parent && laneOf(c.parent) === l.name ? '└ ' : ''}${t} ${c.icon} ${c.building}${c.state === 'built' && c.tier > 1 ? ` (${c.stepName})` : ''} · ${c.line}${c.badge ? ` · ${c.badge}` : ''}${c.build?.length ? ` · ${c.state === 'researched' ? 'build' : 'then build'} ${chipsText(c.build)}` : ''}`);
       }
       for (const rn of globalNodes(s).filter(n => GLOBAL_LANE[n.key] === l.name)) out.push(`    ${nodeLine(rn)}`);
     }

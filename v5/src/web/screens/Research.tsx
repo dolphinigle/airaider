@@ -8,7 +8,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } 
 import type { Choice, GameState } from '../../engine/types';
 import {
   GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, limitLines, manpowerWords, mpText, pastCapText, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap, treeNodes, upkeep, upkeepState,
-  type BuyPreview, type Goal, type MapCard, type RNode, type RTree, jobLine, treeJob
+  type BuyPreview, type CostItem, type Goal, type MapCard, type RNode, type RTree, jobLine, treeJob
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -37,6 +37,10 @@ function BArt({ b, tier, grey, className }: { b: string; tier: number; grey?: bo
   return <img className={`${className ?? ''}${grey ? ' grey' : ''}`.trim() || undefined} src={src} alt="" draggable={false} onError={() => setBad(src)} />;
 }
 
+/** A building's build cost beside its research price ("then build 🪵0.8 🪙17"): paid after the research, on the Base screen. */
+const ThenBuild = ({ items, word = 'then build' }: { items?: readonly CostItem[]; word?: string }) =>
+  (items?.length ? <span className="rs-then" data-testid="rs-then">{word} <Cost items={items} size="sm" /></span> : null);
+
 /** The node a pick names, in its building's tree (or the relic-slot research). */
 function findPick(s: GameState, id: string | null): RNode | null {
   if (!id) return null;
@@ -48,10 +52,11 @@ function findPick(s: GameState, id: string | null): RNode | null {
 /** A node's tip lines: its name, its effect, then its gate or what it is short of, then where a missing good comes from. */
 const nodeTip = (n: RNode): string[] => [n.name, n.line, ...(n.state === 'locked' && n.gate ? [n.gate] : n.why), ...(n.note ? [`${n.note}: ${n.sources.join(', ')}`] : []), ...(n.flavour ? [n.flavour] : [])];
 
-/** One node of a tree (research-screen.md "Node anatomy"): its icon (a step's picture), name, effect line, price chips while it can
- *  be bought or is short, its gate when locked, at most two badges (the state mark; an amber note, or a gold level's pips). */
+/** One node of a tree (research-screen.md "Node anatomy"): its icon (a step's picture), name, effect line, price chips until owned
+ *  (a locked node's too, so the price is known before the buys that open it; Research adds the build cost), its gate when locked,
+ *  at most two badges (the state mark; an amber note, or a gold level's pips). */
 function NodeTile({ n, on, pick, size = 'md', goal = null }: { n: RNode; on: boolean; pick: (n: RNode) => void; size?: 'lg' | 'md' | 'pill'; goal?: Goal | null }) {
-  const priced = n.state === 'ready' || n.state === 'short';
+  const priced = n.state !== 'owned';
   return (
     <button type="button" className={`rs-node ${size} st-${n.state}${on ? ' on' : ''}${n.idle ? ' idle' : ''}`} data-node={n.key} data-state={n.state} aria-pressed={on} {...goalAttr(goal, n.goals)}
       onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
@@ -61,7 +66,7 @@ function NodeTile({ n, on, pick, size = 'md', goal = null }: { n: RNode; on: boo
       <span className="rs-nbody">
         <span className="rs-nname">{n.name}</span>
         <span className="rs-line">{n.line}</span>
-        {priced && n.chips.length > 0 && <span className="rs-chips"><Cost items={n.chips} size="sm" /></span>}
+        {priced && n.chips.length > 0 && <span className="rs-chips"><Cost items={n.chips} size="sm" /><ThenBuild items={n.then} /></span>}
         {n.state === 'locked' && n.gate && <span className="rs-gate">{n.gate}</span>}
       </span>
       <span className="rs-marks">
@@ -123,7 +128,7 @@ function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Cho
           {n.note && <li className="warn">! {n.note}: {n.sources.join(', ')}</li>}
         </ul>
       )}
-      {n.chips.length > 0 && n.state !== 'owned' && <div className="rs-costs"><Cost items={n.chips} /></div>}
+      {n.chips.length > 0 && n.state !== 'owned' && <div className="rs-costs"><Cost items={n.chips} /><ThenBuild items={n.then} /></div>}
       {n.state === 'owned' ? <p className="rs-owned">✓ Owned</p>
         : c ? <ChoiceBtn c={c} send={send} kind="go rs-buy">{verb} <Cost items={n.chips} size="sm" /></ChoiceBtn>
           : <ul className="rs-why" data-testid="rs-why">{(n.why.length ? n.why : ['Not now']).map((w, i) => <li key={i}>{w}</li>)}</ul>}
@@ -199,7 +204,7 @@ function MapView({ s, pickB, pickCard, goal }: { s: GameState; pickB: string | n
                   <button key={c.building} type="button" className={`rs-card st-${c.state}${pickB === c.building ? ' on' : ''}`} data-card={c.building} onClick={() => pickCard(c)} {...goalAttr(goal, c.goals)}
                     {...tip([c.building, c.line, c.state === 'locked' ? `after ${c.parent ?? ''}` : c.badge], { named: true })}>
                     <BArt b={c.building} tier={c.tier || 1} grey={c.state !== 'built'} />
-                    <span className="rs-cbody"><span className="rs-cname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span><span className="rs-cline">{c.line}{c.badge && <b className={`rs-cbadge${c.ready ? ' hot' : ''}`}> · {c.badge}</b>}</span></span>
+                    <span className="rs-cbody"><span className="rs-cname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span><span className="rs-cline">{c.line}{c.badge && <b className={`rs-cbadge${c.ready ? ' hot' : ''}`}> · {c.badge}</b>}</span><ThenBuild items={c.build} word={c.state === 'researched' ? 'build' : 'then build'} /></span>
                   </button>
                 ))}
                 {d === 1 && gn.filter(rn => GLOBAL_LANE[rn.key] === l.name).map(rn => (
@@ -233,7 +238,7 @@ function Rail({ s, current, map, open, toggleMap, goal }: { s: GameState; curren
               {...tip([c.building, c.line, c.state === 'locked' ? `after ${c.parent ?? ''}` : c.state === 'open' ? `research ◆${c.research}` : c.ready ? `${c.ready} ready` : null], { named: true })}
               aria-current={!map && current === c.building ? 'true' : undefined}>
               <BArt b={c.building} tier={c.tier || 1} grey={c.state !== 'built'} />
-              <span className="rs-rbname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span>
+              <span className="rs-rbname">{c.building}<GoalMark goal={goal} goals={c.goals} />{c.build?.length ? <span className="rs-rbcost"><Cost items={c.build} size="sm" /></span> : null}</span>
               {c.badge && <span className={`rs-rbadge${c.state === 'built' && c.ready ? ' hot' : ''}`}>{c.badge}</span>}
             </button>
           ))}
@@ -272,6 +277,7 @@ function ReadyCard({ s, cs, send, n, on, pick }: { s: GameState; cs: Choice[]; s
             ? <span className="rs-line">{p.key.icon} <Delta from={p.key.before} to={p.key.after} unit={p.key.unit ? ` ${p.key.unit}` : undefined} /></span>
             : p.ok && p.held.before !== p.held.after ? <span className="rs-line">◆ held <Delta from={p.held.before} to={p.held.after} /></span>
               : <span className="rs-line">{n.line}</span>}
+          <ThenBuild items={n.then} />
         </span>
         {n.note && <span className="rs-note" aria-hidden="true">!</span>}
       </button>
