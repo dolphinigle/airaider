@@ -10,10 +10,11 @@ import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { fightShare, makeFoes } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questValue, startRun } from '../src/engine/quest';
-// D-1049 pays a quest's 1x part in goods; these tests pin the gold pay, so they run with the whole pay in gold (rations.test pins the split)
-const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) };
-beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; });
-afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; });
+// D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
+// whole pay in gold (quest.test's D-1049 test pins the split)
+const GS = { ...((P.quest as { goodsShare?: Record<string, number> }).goodsShare ?? {}) }, MS = [...P.quest.materialShare];
+beforeAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; });
+afterAll(() => { (P.quest as { goodsShare?: Record<string, number> }).goodsShare = GS; P.quest.materialShare = MS; });
 
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
@@ -378,30 +379,32 @@ describe('a run (quests.md "A run")', () => {
     expect(x.gold - g).toBe(Math.round(100 * (1 + 5 * P.quest.chaGold + (P.quest.traitGold.Greedy ?? 0))));
   });
 
-  it('D-1049: a quest pays its 1x part in goods (1 / (odds x mult) of the pay, the goods eaten last week by value) and the rest in gold', () => {
+  it('D-1049, D-1054: a quest pays its 1x part in Morale goods (eaten last week, by value), part of its surplus in its tier\'s build materials, the rest in gold', () => {
     const share = GS as Record<string, number>;
     const odds: Record<string, number> = { easy: 0.95, medium: 0.8, hard: 0.7, nightmare: 0.6 }; // the one quest table's win odds (balance.md section 6)
-    for (const [d, m] of Object.entries(P.quest.mult)) expect(share[d], d).toBe(Math.round(100 / (odds[d]! * m)) / 100); // to the hundredth
+    for (const [d, m] of Object.entries(P.quest.mult)) expect(share[d], d).toBe(Math.round(100 / (odds[d]! * m)) / 100); // 1 / (odds x mult), to the hundredth
+    expect(MS.every(x => x > 0 && x < 1)).toBe(true);
     const s = newGame({ seed: 25 });
     const q = clone(s.quest.board[0]!);
-    q.difficulty = 'medium';
+    q.difficulty = 'medium'; q.level = 3; // a tier-1 level: its materials are wood
     const x = withRun(s, q, [s.roster.mercs[0]!.id]);
     x.quest.run!.banked = { gold: 200, goods: {}, tickets: [] };
     x.quest.run!.result = 'win';
     x.base.flows = { vegetables: { used: 3 }, water: { used: 1 } } as never; // last week the company ate 3 vegetables and 1 water
     const allGold = clone(x), qs = P.quest as { goodsShare?: Record<string, number> };
-    bankRun(allGold, []); // with the whole pay in gold (this describe's goodsShare {})
+    bankRun(allGold, []); // with the whole pay in gold (this describe's goodsShare {} and materialShare 0)
     const pay = allGold.gold - x.gold;
-    qs.goodsShare = share;
+    qs.goodsShare = share; P.quest.materialShare = MS;
     try {
-      const g0 = x.gold, v0 = x.stock.vegetables ?? 0, w0 = x.stock.water ?? 0;
+      const g0 = x.gold, v0 = x.stock.vegetables ?? 0, w0 = x.stock.water ?? 0, wood0 = x.stock.wood ?? 0;
       bankRun(x, []);
-      const goodsGold = Math.round(pay * share.medium!);
-      expect(x.gold - g0).toBe(pay - goodsGold);
+      const goodsGold = Math.round(pay * share.medium!), matGold = Math.round((pay - goodsGold) * MS[0]!);
+      expect(x.gold - g0).toBe(pay - goodsGold - matGold);
       const wp = goodsGold / P.base.wpToGold, got = (x.stock.vegetables! - v0) * goodValue('vegetables') + (x.stock.water! - w0) * goodValue('water');
       expect(got).toBeCloseTo(wp, 1);
       expect((x.stock.vegetables! - v0) * goodValue('vegetables')).toBeCloseTo(wp * 0.75, 1); // split by what was eaten, by value
-    } finally { qs.goodsShare = {}; }
+      expect((x.stock.wood! - wood0) * goodValue('wood')).toBeCloseTo(matGold / P.base.wpToGold, 1); // the tier-1 build material
+    } finally { qs.goodsShare = {}; P.quest.materialShare = [0, 0, 0, 0]; }
   });
 });
 

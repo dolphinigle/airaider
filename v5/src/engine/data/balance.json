@@ -179,7 +179,7 @@
       "meat"
      ],
      "inputs": {
-      "cages": 1,
+      "cages": 0.5,
       "meat": 0.25
      },
      "work": 0.125
@@ -811,8 +811,8 @@
    ]
   },
   "cages": {
-   "value": 0.82,
-   "size": 0.125,
+   "value": 1.641,
+   "size": 0.25,
    "sources": [
     {
      "building": "Smithy",
@@ -821,10 +821,10 @@
       "rope"
      ],
      "inputs": {
-      "iron": 0.125,
-      "rope": 0.125
+      "iron": 0.25,
+      "rope": 0.25
      },
-     "work": 0.125
+     "work": 0.25
     }
    ]
   },
@@ -1309,8 +1309,8 @@
    ]
   },
   "gruel": {
-   "value": 1.575,
-   "size": 0.5,
+   "value": 3.15,
+   "size": 1,
    "sources": [
     {
      "building": "Kitchen",
@@ -1319,10 +1319,10 @@
       "water"
      ],
      "inputs": {
-      "grain": 0.5,
-      "water": 0.5
+      "grain": 1,
+      "water": 1
      },
-     "work": 0.5
+     "work": 1
     },
     {
      "building": "Kitchen",
@@ -1331,10 +1331,10 @@
       "water"
      ],
      "inputs": {
-      "mushrooms": 0.5,
-      "water": 0.5
+      "mushrooms": 1,
+      "water": 1
      },
-     "work": 0.5
+     "work": 1
     }
    ]
   },
@@ -1447,8 +1447,8 @@
    ]
   },
   "dark essence": {
-   "value": 1.014,
-   "size": 0.0625,
+   "value": 2.028,
+   "size": 0.125,
    "sources": [
     {
      "building": "Laboratory",
@@ -1457,10 +1457,10 @@
       "ink"
      ],
      "inputs": {
-      "beasts": 0.5,
-      "ink": 0.063
+      "beasts": 1,
+      "ink": 0.125
      },
-     "work": 0.063
+     "work": 0.125
     }
    ]
   },

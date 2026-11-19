@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054]
 commit:
 ---
 
@@ -208,6 +208,62 @@ The designer caught pass 1's patches (the 0.025 ration "token", the vegetable br
 - Bugs fixed: the Captive buyer had paid only the floor at Lv 1 (S 0). It was fixed by the office's S from the peg.
 - A new test pins the quest's goods/gold split: 1 / (odds × mult) to the hundredth, the goods by what was eaten, the rest in gold.
 - The golden was regenerated once (no seed stuck in 60 weeks).
+
+### Round 5 gate (Opus, 2026-11-19): traits as a share, the quest's materials, the weekly opening ledger, the final confirming run (D-1054)
+
+The coordinator's gate review asked for three things: traits as a share of the level's Morale; the Morale share back, with the price still including materials; then ONE final run.
+
+**On paper** (`--check` clean, `--doc` rewritten):
+- **Traits.** A trait is ±1 / ±2 old points × 10% × the Morale to reach the merc's next level. At Lv 1-5 a gloomy merc is short as is (Lv 1: 1.8 / 1.6 against 2) and reaches the next level with the next need building (6.0 / 5.8). At Lv 6 it waits for T2 items. The unmet penalties were checked: they are the lost item's own Morale, inside the thresholds, and block nobody for good.
+- **The quest's pay.** The pay split, Morale goods (1x) / build materials / gold:
+
+  | Quest | Split |
+  |---|---|
+  | Easy, Lv 6 | 60 / 14 / 26% |
+  | Medium, Lv 11 | 63 / 18 / 19% |
+  | Hard, Lv 16 | 63 / 19 / 19% |
+  | Nightmare, Lv 21 | 67 / 16 / 16% |
+
+  The materials are the written price's goods share × 1.5 of the surplus. Prices are the whole progress: T1 16 gold + 0.5 wood, T2 62 + 3 wood, T3 376 + 19 stone or 9 planks, T4 2,173 + 108.5 clay or 34.4 iron.
+- **Morale share past T1** is back: Lv 7 79%, Lv 11 74%, Lv 16 68%, Lv 21 59%.
+- **Key rows** (merc WP, mercs, Morale / Prestige / surplus %, Morale WP a merc, Morale to reach, weeks):
+  - Lv 1: 1, 3, 123 / 0 / −23, 1.23, 0, 2
+  - Lv 2: 1.5, 4, 82 / 25 / −7, 1.23, 2, 5.4
+  - Lv 3: 2.05, 5, 80 / 20 / 0, 1.64, 6, 5.4
+  - Lv 6: 3.85, 8, 53 / 25 / 22, 2.05, 20, 5.4
+  - Lv 7: 4.72, 10, 79 / 21 / 0, 3.74, 24, 18.9
+  - Lv 11: 9, 18, 74 / 26 / 0, 6.50, 60, 18.9
+  - Lv 16: 18.7, 26, 68 / 32 / 0, 11.87, 112, 31
+  - Lv 21: 38.5, 33, 59 / 41 / 0, 20.80, 195, cap
+- **The T1 walkthrough:**
+  - Gold runs 100 → 46 → 4 → 8 → 62 → 165 → 322 at the peak.
+  - Prestige held / in use: 15/3, 21/12, 26/22, 32/31, 77/40, 98/49.
+  - Morale gets / needs: 2.0/2, 6.2/6, 10.3/10, 14.3/14, 20.5/20, 24.6/24.
+  - The rungs give each level its row's manpower.
+
+**The final confirming run** (seed 3, 15 weeks, written before the weekly ledger):
+
+| Week | Paper | Run |
+|---|---|---|
+| 5 | Lv 2 ×4 (sum 8), held 15 | 4 mercs, sum 7, held 17 / 6, gold 35 |
+| 10 | Lv 3 ×5 (sum 15), held 20.5 | 4 mercs, sum 7, held 12 / 11, gold 69 |
+| 15 | Lv 4 ×6 (sum 24), held 26 | 5 mercs, sum 13, held 24 / 11, gold 59; Morale 9.5 a merc (paper 14.3) |
+
+Weeks 1-4 ran as the paper: all three starters Lv 2 by week 2, rung 0 in week 3, the fourth merc hired in week 4. Then:
+- the opening's water and wood (2.7 and 3 WP) ran out in week 3;
+- the unmet Drink and Hygiene held Morale at 0.9-1.5, under Lv 2's support, so XP froze for weeks 5-10 and Prestige fell 17 → 12 with the Scribe;
+- wood at 0 blocked every purchase while gold piled up (35 → 69): every price asks 0.5 wood.
+
+**Reproduced on paper:** the level ledger averaged a producer over the makers. With whole producers (one maker a week, researched makers from week 2), water and wood run lower than the averages: the new weekly ledger table in the opening block. The opening is re-derived from it (5.4 vegetables, 3 water, 3.3 wood; gold 100). This is written into the game but, per the brief, **not confirmed by another run**.
+
+Still open as habits: the auto-player bought no wood or water at its Market with gold idle, and quested easy all 15 weeks (its Medium quests upgrade waited on wood).
+
+**Checks.** Typecheck clean. Suite 952 passed, 71 skipped (the same 71). Fixtures updated:
+- `rations` stocks its wood;
+- `events`' banner finds a seed with one good event at week 3;
+- the gold-pay fixtures run with both shares at 0.
+
+The split test pins the goods, materials and gold. The golden was regenerated once (60 weeks on every seed).
 
 ## Verdict
 

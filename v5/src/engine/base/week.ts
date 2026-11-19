@@ -582,8 +582,14 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
  */
 export const unmetMorale = (m: Merc): { need: string; v: number }[] =>
   m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -unmetPenaltyOf(need, m.level) }));
-/** A merc's traits' Morale (D-0298: P.morale.traitMorale, old points at today's size). */
-export const traitMoraleOf = (m: { traits: { name: string }[] }): number => m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
+/** D-1054: one trait's Morale for a merc at `level`: its old points (D-0298, P.morale.traitMorale) x P.morale.traitShare of the Morale to
+ *  reach its next level (the last level's own at the cap), so a gloomy merc lags a level's item and never stops for good. */
+export const traitPointOf = (name: string, level: number): number => {
+  const f = P.morale.forLevel, need = f[Math.min(level + 1, f.length - 1)] ?? 0;
+  return Math.round((P.morale.traitMorale[name] ?? 0) * P.morale.traitShare * need * 100) / 100;
+};
+/** A merc's traits' Morale (D-0298, D-1054). */
+export const traitMoraleOf = (m: { traits: { name: string }[]; level: number }): number => m.traits.reduce((a, t) => a + traitPointOf(t.name, m.level), 0);
 /** An unmet basic need's Morale (D-0546: P.morale.unmetPenalty); `level` unused (one fixed size, D-1045). */
 export const unmetPenaltyOf = (need: string, _level?: number): number => P.morale.unmetPenalty[need] ?? 0;
 export function setMorale(s: GameState, ev: GameEvent[]): void {

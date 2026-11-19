@@ -41,6 +41,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // MORALE_EFFICIENCY (0.8, D-1044) deleted (D-1045): a symptom patch; the root was items sized at the tier peak with rations on top.
   POINTS_PER_WP: 10,
   // the traits' and the Blessed relic's Morale in old points (D-0298, D-0427), written x the old point's size today (derive misc.traitScale)
+  // D-1054: a trait's Morale = its old points x TRAIT_SHARE x the Morale to reach the merc's next level (morale.traitShare). D-0298's
+  // +-1 / +-2 old points were set where a level's step was about 10 points, so about +-10% / +-20% (the coordinator's reading, a choice for
+  // the designer); a constant sized at T1 (half a T1 item) blocked a gloomy merc for good (a Pessimist's -2 = Lv 2's whole threshold)
+  TRAIT_SHARE: 0.1,
   OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 }, blessed: 1 },                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
   // RATION_WP (a token 0.025 WP) was a tunable: deleted, D-1045. The designer: "ration use is incredibly low? i thought the balancer says
   // we do soemthing like: 1.0 WP spent on consumption for merc, dividied by T1 needs shouldnt it be 0.2 per goods?" A tier-1 item (and the

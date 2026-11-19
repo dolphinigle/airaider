@@ -6,7 +6,7 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, overLost, innLookFor, innLooks, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -149,7 +149,7 @@ export interface MoraleParts {
 export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const p = projectWeek(s), u = allUnits(p.projected).find(x => x.id === m.id);
   if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], own: 0, total: m.morale }; // leaves this week: no projection
-  const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: P.morale.traitMorale[t.name]! }] : []));
+  const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: traitPointOf(t.name, u.level) }] : [])); // D-1054
   const relic = roomRelicMorale(p.projected, u), unmet = unmetMorale(u);
   return { needs: { ...u.needs }, traits, relic, unmet, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0), total: p.morale[m.id] ?? u.morale };
 }

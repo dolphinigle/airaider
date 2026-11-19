@@ -47,7 +47,10 @@ export function writes(D, C) {
     { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic` },
     { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('opening')}: the Morale to reach level L = 10 x what a merc on the row below gets on the walkthrough (staff service + its served items x the home cover, less the unmet Clothing)` },
     // the old points are tunables (T.OLD_MORALE_POINTS): rescaling the values in params (written at an earlier scale) froze them at x5 once forLevel moved
-    { path: 'morale.traitMorale', value: Object.fromEntries(Object.entries(T.OLD_MORALE_POINTS.traits).map(([k, v]) => [k, Math.round(v * D.misc.traitScale * 100) / 100])), cite: `${doc('misc')}: the traits' old Morale points (D-0298) x an old point, half a tier-1 item's Morale` },
+    { path: 'morale.traitMorale', value: T.OLD_MORALE_POINTS.traits, cite: `${doc('misc')}: the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)` },
+    { path: 'morale.traitShare', value: T.TRAIT_SHARE, cite: `${doc('misc')}: TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)` },
+    { path: 'quest.materialShare', value: D.materialShare, cite: `${doc('quests')}: of a quest's surplus over 1x, the share paid in its tier's build materials: the written price's goods share x (1 + SIDE_PEG) (D-1054)` },
+    { path: 'quest.tierStart', value: T.TIER_START, cite: `${doc('quests')}: the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)` },
     // ---- Prestige
     { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
     { path: 'prestige.buildingMaxW', value: r2(D.prestige.buildingMax / T.POINTS_PER_WP), cite: `${doc('prestige')}: a staffed Prestige building's work at Lv ${T.MAX_LEVEL} with every source (the unique bonus's scale)`, from: A },

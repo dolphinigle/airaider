@@ -229,7 +229,11 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   const pay = Math.round(run.banked.gold * goldMult(living(s, run)) * (run.quest.goldMult ?? 1)); // D-0406: Favourable Omens
   // D-1049: the quest pays its 1x part in goods (P.quest.goodsShare of the pay, by difficulty): the goods the company ate last week, by
   // value (else its tier-1 basics), so the squad's week feeds the company's consumption; the rest is gold
-  const goodsGold = Math.round(pay * (P.quest.goodsShare?.[run.quest.difficulty] ?? 0)), paid = pay - goodsGold;
+  // D-1054: of the surplus over 1x, P.quest.materialShare (by the tier of the quest's level) in that tier's build materials, which pay the
+  // purchases' goods part (the price includes material cost); the rest gold
+  const goodsGold = Math.round(pay * (P.quest.goodsShare?.[run.quest.difficulty] ?? 0)), tier = P.quest.tierStart.filter(l => run.quest.level >= l).length || 1;
+  const matGold = Math.round((pay - goodsGold) * (P.quest.materialShare[tier - 1] ?? 0)), paid = pay - goodsGold - matGold;
+  if (matGold > 0) { const ms = P.base.costMaterials[tier - 1] ?? []; for (const g of ms) { const n = Math.round((matGold / P.base.wpToGold / ms.length / goodValue(g)) * 100) / 100; if (n > 0) run.banked.goods[g] = (run.banked.goods[g] ?? 0) + n; } }
   run.paid = paid;
   s.gold += paid;
   if (goodsGold > 0) {
