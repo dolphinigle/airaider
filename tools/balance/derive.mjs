@@ -507,22 +507,24 @@ function deriveOnce(C) {
     const heldAt = t => { const L = levelAt(t); return tierOf(L) === 1 && L < T.MAX_LEVEL ? pr.held[L - 1] : onTime(r => r.prestige * T.POINTS_PER_WP, t); };
     const grid = [...new Set([...D.reach, ...Array.from({ length: Math.ceil(D.reach[T.MAX_LEVEL - 1] * 20) }, (_, i) => i / 20)])].sort((a, b) => a - b);
     const payWeek = at => grid.find(t => heldAt(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
-    const cap = T.MANPOWER[T.MAX_LEVEL], end = D.reach[T.MAX_LEVEL - 1];
-    let lastAt = 0, lastM = T.MANPOWER[1], step = 1;
+    // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company)
+    const limM = L => Math.max(row(L).m, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
+    const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1];
+    let lastAt = 0, lastM = limM(1), step = 1;
     const ats = [];
     for (let k = 0; T.RUNG_WEEKS * (k + 1) <= end; k++) ats.push((lastAt = Math.max(lastAt + 1, Math.floor(heldAt(T.RUNG_WEEKS * (k + 1)) + 1e-9))));
     pr.rungPay = ats.map(payWeek);
     lastAt = 0;
     ats.forEach((at, k) => { // the limit holds until the next rung pays: the row's manpower at the level reached just before that week
-      const until = k + 1 < ats.length ? pr.rungPay[k + 1] - 1e-6 : end, add = Math.max(0, Math.min(cap, row(levelAt(Math.max(pr.rungPay[k], until))).m) - lastM);
+      const until = k + 1 < ats.length ? pr.rungPay[k + 1] - 1e-6 : end, add = Math.max(0, Math.min(cap, limM(levelAt(Math.max(pr.rungPay[k], until)))) - lastM);
       pr.rungs.push([at, add]); step = at - lastAt; lastAt = at; lastM += add; });
     if (cap - lastM > 0.005) { pr.rungs.push([lastAt + step, cap - lastM]); lastAt += step; }
     pr.rungs.push([lastAt + step, 0]);
     // the walkthrough's manpower limit at each level's reach (the rungs paid by then), against the row
-    pr.limitAt = LEVELS.map(L => T.MANPOWER[1] + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
+    pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
     pr.limitAt.forEach((x, i) => { if (x + 1e-9 < rows[i].m) bad('manpower', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });
   }
-  pr.manpowerBase = T.MANPOWER[1];
+  pr.manpowerBase = Math.max(T.MANPOWER[1], T.MANPOWER_LIMIT[1] ?? 0); // D-1081: the starting limit
 
   // ---------------------------------------------------------- 9. prices: one a tier (goods included), by kind
   D.cost.materials = D.costMaterials.map((ms, i) => ms.map(g => ({ good: g, units: r1(D.cost.row[i][0] / val(g)) })));

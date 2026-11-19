@@ -29,6 +29,11 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the designer (D-1046): "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8"
   // D-1073, the designer: "the initial manpower should be 4 i think?" (Lv 1 3 -> 4: the starting limit, three starters and room for one hire)
   MANPOWER: { 1: 4, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 },
+  // D-1081, the designer: "game should start with 5 manpower, and unlock 8 early. the prestige to unlock 8 manpower was too late. then after 8
+  // you can slow down.", "early on, having large manpower doesnt help, you are starved for rss anyways, so its a good carrot to dangle": the
+  // LIMIT the rungs give runs ahead of the company early (MANPOWER stays the company's size, the economy's row); past Lv 4 the limit is
+  // the larger of this and MANPOWER. 8 by Lv 4 (week 7) is Claude's reading of "early"
+  MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 8 },
   SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
   // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places

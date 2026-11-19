@@ -349,7 +349,7 @@ export const P = {
       // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
       rungs: [
-        [20, 1], [21, 1], [26, 0], [27, 1], [32, 0], [33, 1], [77, 0], [98, 2], [101, 0], [104, 0],
+        [20, 2], [21, 1], [26, 0], [27, 0], [32, 0], [33, 0], [77, 0], [98, 2], [101, 0], [104, 0],
         [107, 0], [110, 0], [114, 0], [117, 0], [120, 2], [123, 0], [126, 0], [130, 0], [133, 0], [137, 0],
         [140, 0], [143, 0], [147, 2], [157, 0], [172, 0], [187, 0], [203, 0], [218, 0], [233, 0], [248, 0],
         [264, 2], [282, 0], [302, 0], [322, 0], [341, 0], [361, 0], [381, 0], [401, 0], [420, 2], [432, 0],
@@ -391,7 +391,7 @@ export const P = {
     // D-0839, D-0840: a soft cap: while over it, every merc's Morale and every thrall's Terror supports ceil(points over x overLevels) levels fewer (floor Lv 1).
     // overLevels 6 (E-0356: on this tree, at 5 a company kept one point over was not the worse game on every golden seed by week 60; at 8 it
     // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
-    manpower: { base: 4, overLevels: 6 },
+    manpower: { base: 5, overLevels: 6 },
     roomPrestige: 0,         // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
     purchase: [1, 2, 7, 29], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 2, 7, 22]
   },
