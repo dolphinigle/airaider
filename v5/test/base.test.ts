@@ -1005,7 +1005,7 @@ describe('goods (B19, B20, B31)', () => {
     expect(sellables(s).map(x => String(x.kind))).not.toContain('goods');
     expect(sellables(s).some(x => x.name.includes('vegetables') || x.name.includes('wood'))).toBe(false);
     const ware = restockMarket(s).find(x => x.kind === 'goods' && x.good === 'wood')!; // the stall always stocks wood
-    expect(ware.price).toBe(Math.round(P.quest.marketMarkup * ware.qty * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value
+    expect(ware.price).toBe(Math.round(P.quest.goodsMarkup[0]! * ware.qty * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value; D-1085: wood's tier-1 markup
   });
   it('B20: stock has no cap and never spoils', () => {
     const s = rich();
@@ -1029,7 +1029,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     for (let i = 0; i < 5; i++) for (const w of restockMarket(s)) if (w.kind === 'goods' && !FOOD_GOODS.has(w.good!)) {
       seen.add(w.good!);
       expect(w.price, w.good!).toBe(Math.round(w.qty * stallGold(w.good!))); // D-1025: the markup by the good's tier
-      expect(w.price / w.qty / P.base.wpToGold / goodValue(w.good!), w.good!).toBeGreaterThan(P.quest.marketMarkup * 0.97);
+      expect(w.price / w.qty / P.base.wpToGold / goodValue(w.good!), w.good!).toBeGreaterThan(P.quest.goodsMarkup[GOODS[w.good!]!.tier - 1]! * 0.97); // D-1085: by the good's tier
     }
     expect(seen.size).toBeGreaterThan(5);
   });

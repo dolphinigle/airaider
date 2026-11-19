@@ -103,7 +103,8 @@ export function closedReason(s: GameState): string {
  */
 export const goldValue = (g: string): number => goodValue(g) * P.base.wpToGold;
 /** One unit of a good as a Supply pays: supplyMult x its value in gold, under every tier's Market price (D-1025 point 3). */
-export const supplyUnit = (g: string): number => goldValue(g) * P.contracts.supplyMult;
+export const supplyMultOf = (g: string): number => P.contracts.supplyMult[(GOODS[g]?.tier ?? 1) - 1] ?? P.contracts.supplyMult[0]!; // D-1085: by the good's tier
+export const supplyUnit = (g: string): number => goldValue(g) * supplyMultOf(g);
 /** D-1019: a buyer's fixed price: the floor plus the surplus (gold), never more than maxMult x the floor (D-1025 point 3). */
 const buyerPrice = (floor: number, surplus: number): number => Math.round(Math.min(floor * P.contracts.maxMult, floor + surplus));
 /** A relic buyer's fixed price at the ask: the Market floor at that star and level + the surplus S (gold). */
@@ -149,7 +150,7 @@ function dealSupply(s: GameState, pay: OfficePay): SupplyOffer {
   const held = Object.entries(s.stock).filter(([, n]) => n > 0.5).map(([g]) => g);
   const all = [...new Set([...made, ...held, ...ownGoods(s)])].filter(g => GOODS[g]).sort();
   const low = Math.min(...all.map(g => GOODS[g]!.tier)), goods = all.filter(g => GOODS[g]!.tier <= Math.max(row.goodTier, low)); // the base's lowest tier when it holds nothing that low
-  const good = pick(s.rng, goods), wp = pay.wp / (P.contracts.supplyMult - 1);
+  const good = pick(s.rng, goods), wp = pay.wp / (supplyMultOf(good) - 1);
   const qty = Math.max(1, Math.round(wp / goodValue(good))), price = Math.round(qty * supplyUnit(good)), client = clientOf(s, id);
   return { id, kind: 'supply', status: 'open', client, good, qty, price, text: `${client} wants ${qty} ${good} for ${price} gold.` };
 }

@@ -50,13 +50,13 @@ function withRun(s: GameState, quest: Quest, squad: string[]): GameState {
 const levelUp = (s: GameState, level: number): void => { for (const m of s.roster.mercs) { m.level = level; for (const k of Object.values(m.skills)) if (k) k.level = level; m.moraleLevel = level; } };
 
 describe('the board (quests.md "The board")', () => {
-  it('1. offers three easy quests as built (D-0991: the medium and the hard with the War Room\'s upgrades), rerolled every week', () => {
+  it('1. offers three easy quests as built (D-0991: the medium and the hard with the War Room\'s upgrades, four cards from War Room tier 2), rerolled every week', () => {
     let s = newGame({ seed: 4 });
     const first = s.quest.board.map(q => q.id);
     expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'easy', 'easy']);
     s = doId(doId(openHard(s), 'skip'), 'end');
     s = doId(s, 'next');
-    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'medium', 'hard']);
     expect(s.quest.board.map(q => q.id).some(id => first.includes(id))).toBe(false);
   });
 
@@ -167,7 +167,7 @@ describe('the value budget (quests.md "The value budget")', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = openHard(newGame({ seed: 9 })); // D-0804: the hard card on
       levelUp(s, level);
-      const [e, m, h] = makeBoard(s);
+      const b = makeBoard(s), [e, m, h] = (['easy', 'medium', 'hard'] as const).map(d => b.find(q => q.difficulty === d));
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
@@ -256,8 +256,8 @@ describe('the War Room (quests.md "The War Room")', () => {
     levelUp(s, 6);
     const mean = (out: number): number => {
       const bs = boards(s, 150, x => { x.base.wp['War Room'] = { base: 1, eff: out, wp: out, work: 0, parts: [] }; });
-      for (const b of bs) expect(b).toHaveLength(3);
-      return bs.flat().reduce((a, q) => a + q.budget, 0) / (bs.length * 3);
+      for (const b of bs) expect(b).toHaveLength(4); // Hard quests: easy, medium, medium, hard
+      return bs.flat().reduce((a, q) => a + q.budget, 0) / (bs.length * 4);
     };
     expect(mean(1.6) / mean(1)).toBeCloseTo(1.6, 1);
   });
@@ -266,7 +266,7 @@ describe('the War Room (quests.md "The War Room")', () => {
 describe('a run (quests.md "A run")', () => {
   const setup = (seed: number) => {
     const s = hardGame(seed);
-    const q = s.quest.board[2]!; // hard: the longest line
+    const q = s.quest.board.find(q => q.difficulty === 'hard')!; // hard: the longest line
     return { s, q, x: withRun(s, q, s.roster.mercs.slice(0, q.size).map(m => m.id)) };
   };
 
@@ -349,7 +349,7 @@ describe('a run (quests.md "A run")', () => {
 
   it('13. a run that ends early (a wipe) keeps every drop on passed nodes plus the gold for each fight cleared', () => {
     const s = hardGame(24);
-    const q = clone(s.quest.board[2]!);
+    const q = clone(s.quest.board.find(q => q.difficulty === 'hard')!);
     const m = s.roster.mercs[0]!;
     const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop)!.drop!;
     // two fights, the first holding a drop, then the rest

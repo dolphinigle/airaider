@@ -52,10 +52,10 @@ Notes on the table (set with the designer, 2026-11-18; the designer: "ok thats a
 <!-- balance:office:start -->
 | Office tier | Priced at Lv | Side incomes a week (WP) | Offers a week | Surplus an offer, S (WP) | Supply bundle (WP), paid 1.5x | Loan fee (x the merc's base work) | Relic / Captive buyer (x the floor) | The row's Effectiveness | Its W for toggles (side income at 0%) |
 |---|---|---|---|---|---|---|---|---|---|
-| T1 | 3 | 1.7 | 1 | 1.7 | 2.2-4.4 | - | - | 3% | 1.6 |
+| T1 | 3 | 1.7 | 1 | 1.7 | 4.4-8.9 | - | - | 3% | 1.6 |
 | T2 | 9 | 5.3 | 2 | 2.7 | 3.6-7.1 | 1.87x | 1.25x | 34% | 4 |
-| T3 | 14 | 29.2 | 3 | 9.7 | 13-26 | 3.22x | 1.11x | 92% | 15.2 |
-| T4 | 19 | 95.2 | 5 | 19.0 | 25.4-50.8 | 4.82x | 1.03x | 192% | 32.6 |
+| T3 | 14 | 29.2 | 3 | 9.7 | 6.5-13 | 3.22x | 1.11x | 92% | 15.2 |
+| T4 | 19 | 95.2 | 5 | 19.0 | 8.5-16.9 | 4.82x | 1.03x | 192% | 32.6 |
 <!-- balance:office:end -->
 
 - **Purchases a week** (designer: "you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week""): 2 / 1.5 / 1 / ½ in T1-T4 (designer, 2026-11-19, verbatim: "ok try 2 / 1.5 / 1 / 0.5.". The designer, 2026-11-19, on the weeks this gives and on the count of 417 purchases the first sets were tried on, verbatim: "game length is fine", "longer better as long as progress i amde", "that was the old AI who set it. length of game ISNT a target.", "no that 417 purchases thing is wrong." So the purchases are counted from the tree, need items and servings included (D-1032), and the weeks are only a derived number (the "Time" block)); a purchase's total price (gold + goods, a research option plus its building) = progress WP a week ÷ purchases a week at its unlock level.
@@ -722,9 +722,8 @@ Left open, a rule and not a number:
 | `UNLIMITED_COUNT` | 3 |
 | `WP_TO_GOLD` | 10 |
 | `OFFERS` | [1, 2, 3, 5] |
-| `SUPPLY_MULT` | 1.5 |
 | `SUPPLY_SPREAD` | 0.333 |
-| `GOODS_MARKUP` | [2, 3, 4, 5] |
+| `GOODS_MARKUP` | [1.5, 2, 3, 4] |
 | `RUNG_WEEKS` | 3 |
 | `RELIC_ANCHORS` | {11:{star:1, n:1}, 16:{star:3, n:2}, 21:{star:5, n:2}} |
 | `MATERIAL_WEEKS` | 3 |

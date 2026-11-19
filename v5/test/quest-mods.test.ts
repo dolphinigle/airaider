@@ -218,16 +218,16 @@ describe('D-1001: the quest screen tags each packable item "counters" or "helps"
 });
 
 describe('D-1006: the War Room ladder; D-1001: easy cards carry items; D-1002: the run\'s tally', () => {
-  it('tier 1 Medium quests (easy, easy, medium), tier 2 (easy, medium, medium), tier 3 Hard quests (easy, medium, hard), tier 4 Nightmare quests', () => {
+  it('tier 1 Medium quests (easy, easy, medium), tier 3 Hard quests (easy, medium, medium, hard), tier 4 Nightmare quests (easy, medium, hard, hard, nightmare)', () => {
     const s = newGame({ seed: 4 });
     expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'easy']);
     openMedium(s);
     expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium']);
     openHard(s);
     expect(s.base.buildings['War Room']!.tier).toBe(3);
-    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'hard']);
+    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'medium', 'hard']);
     const n = openNightmare(newGame({ seed: 4 }));
-    expect(makeBoard(n).map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'nightmare']);
+    expect(makeBoard(n).map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
   });
   it('an easy card takes items like any other', () => {
     const s = mediumGame(6), e = s.quest.board.find(q => q.difficulty === 'easy')!;

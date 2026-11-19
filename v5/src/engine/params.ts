@@ -60,7 +60,7 @@ export const P = {
     // Effectiveness row, [level, target], linear between (balance-numbers.md "Root targets": 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21)
     effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.4]] as [number, number][], // balance-numbers.md "key-table": the Effectiveness row; was [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]]
     // Supply (D-0405, D-1025 point 3): pays supplyMult x the good's value, under every tier's Market price; its bundle is worth S / (supplyMult - 1) WP, so its surplus is S
-    supplyMult: 1.5, // balance-numbers.md "office": a Supply pays 1.5x
+    supplyMult: [1.25, 1.5, 2, 2.5] as number[], // balance-numbers.md "office": a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085); was [1.5]
     maxMult: 1.9,            // D-1025 point 3: no Relic or Captive buyer pays more than this x its floor, whatever S: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
     // Merc loan (D-0405, D-1019): a merc with the named BASE skill >= level, away the whole week; fee = the merc's week (W(level) x (1 + the level's target Effectiveness)) + S, at the peg
     loanXp: 20,              // sketch: skill XP the loaned merc gains in the skill used (twice a week of work, P.roster.skillXpWork)
@@ -721,7 +721,7 @@ innRows: [
     // and gender leans are the Kin notices' (roster's KIN_STRENGTHS: 80 / 95 / 99%, P.tickets.strength)
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
     marketMarkup: 2,         // balance.md, D-1025 point 2: an Unknown on the stall costs 2 × its value
-    goodsMarkup: [2, 3, 4, 5] as number[], // D-1025: the Market's goods markup by tier
+    goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
     goodsShare: { easy: 0.59, medium: 0.59, hard: 0.56, nightmare: 0.55 }, // balance-numbers.md "quests": the 1x part of the expected pay in Morale goods: 1 / (mult x (odds + (1 - odds) x a loss's banked share)), D-1055; was { easy: 0.6, medium: 0.63, hard: 0.63, nightmare: 0.67 }
     materialShare: [0.31, 0.35, 0.36, 0.43], // balance-numbers.md "quests": of the gold a quest pays after its 1x part, the share paid in its tier's build materials: the tree purchases' goods part less the goods drops' slice, over that gold, at the tier's middle row (D-1058); was [0.54, 0.88, 0.59, 0.53]

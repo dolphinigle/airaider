@@ -691,8 +691,9 @@ function deriveOnce(C) {
   for (const w of [...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]]) if (w.inUse > w.held + 1e-6) bad('prestige', `Lv ${w.L}: Prestige in use ${Math.round(w.inUse)} over held ${Math.round(w.held)} on the walkthrough`, 'the Prestige a purchase holds');
 
   // ---------------------------------------------------------- 11. the Contracts Office, from the peg (pinned at each tier's middle level)
+  D.supplyMult = T.GOODS_MARKUP.map(m => (1 + m) / 2); // D-1085: halfway between a good's value and its stall price, by the good's tier
   D.office = D.mid.map((r, i) => {
-    const S = r.side / T.OFFERS[i], bundle = S / (T.SUPPLY_MULT - 1);
+    const S = r.side / T.OFFERS[i], bundle = S / (D.supplyMult[i] - 1); // a good of the office's own tier
     return { tier: i + 1, L: r.L, side: r.side, offers: T.OFFERS[i], S, supplyWp: [r1(bundle * (1 - T.SUPPLY_SPREAD)), r1(bundle * (1 + T.SUPPLY_SPREAD))], loanFeeMult: r2((r.p + S) / r.base), buyerMult: r2(1 + S / D.priceWp[i]), targetEff: r3(r.eff), officeW: r1(r.side / (1 + r.eff)) };
   });
 

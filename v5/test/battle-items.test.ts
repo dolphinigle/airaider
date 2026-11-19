@@ -281,15 +281,31 @@ describe('D-0982, D-0990: the nightmare\'s elite mods', () => {
 });
 
 describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy quests ask two', () => {
-  it('three easy; Medium quests: easy, easy, medium; War Room tier 2: easy, medium, medium; Hard quests (tier 3): easy, medium, hard (D-1006)', () => {
-    const s = newGame({ seed: 4 });
-    expect(diffs(s)).toEqual(['easy', 'easy', 'easy']);
-    openMedium(s);
+  // the ladder (designer 2026-11-20): four cards from War Room tier 2, five with the Nightmare quests upgrade
+  const tier2 = (s: GameState): GameState => { const b = s.base.buildings['War Room']!; b.tier = 2; b.nodes.t2 = 1; return s; };
+  it('start: three easy cards', () => {
+    expect(diffs(newGame({ seed: 4 }))).toEqual(['easy', 'easy', 'easy']);
+  });
+  it('Medium quests (tier 1): two easy and a medium', () => {
+    const s = openMedium(newGame({ seed: 4 }));
     expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium']);
-    s.base.buildings['War Room']!.tier = 2; s.base.buildings['War Room']!.nodes.t2 = 1;
-    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'medium']);
-    openHard(s);
-    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'hard']);
+    expect(makeBoard(s).map(q => q.difficulty)).toEqual(['easy', 'easy', 'medium']);
+  });
+  it('War Room tier 2: four cards, two easy and two medium', () => {
+    const s = tier2(openMedium(newGame({ seed: 4 })));
+    expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium', 'medium']);
+    expect(makeBoard(s).map(q => q.difficulty)).toEqual(['easy', 'easy', 'medium', 'medium']);
+  });
+  it('Hard quests (tier 3): four cards, one easy, two medium and one hard', () => {
+    const s = openHard(newGame({ seed: 4 }));
+    expect(makeBoard(s).map(q => q.difficulty)).toEqual(['easy', 'medium', 'medium', 'hard']);
+  });
+  it('Nightmare quests (tier 4): five cards, one easy, one medium, two hard and the standing nightmare', () => {
+    const s = openNightmare(newGame({ seed: 4 }));
+    expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'hard', 'hard']);
+    const board = makeBoard(s);
+    expect(board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
+    expect(board.filter(q => q.stands != null).map(q => q.difficulty)).toEqual(['nightmare']); // only the nightmare stands
   });
   it('an easy card asks a squad of at most two; the others the squad size', () => {
     expect(cardSize('easy', 3)).toBe(2);

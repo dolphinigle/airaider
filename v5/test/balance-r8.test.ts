@@ -46,7 +46,7 @@ describe('E-0043 r8a: the shown odds', () => {
   });
 
   it('say what a risky run costs: who goes down and how often', () => {
-    const s = hardGame(7), q = clone(s.quest.board[2]!), id = s.roster.mercs.find(m => m.battle.length)!.id;
+    const s = hardGame(7), q = clone(s.quest.board.find(q => q.difficulty === 'hard')!), id = s.roster.mercs.find(m => m.battle.length)!.id;
     let e = estimateQuest(s, q, [id]);
     while (e.win > 0.6 && q.level < 20) { q.level += 1; e = estimateQuest(s, q, [id]); } // a quest that hurts this merc
     expect(e.hurt).toBeGreaterThan(0.05);

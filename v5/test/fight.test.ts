@@ -669,7 +669,7 @@ describe('Power and the estimate', () => {
   });
 
   it('estimateQuest: one estimate per fight node, HP carried', () => {
-    const s = hardGame(6), q = s.quest.board[2]!, fighter = s.roster.mercs.find(m => m.battle.length)!;
+    const s = hardGame(6), q = s.quest.board.find(q => q.difficulty === 'hard')!, fighter = s.roster.mercs.find(m => m.battle.length)!;
     const e = estimateQuest(s, q, [fighter.id]);
     expect(e.fights.length).toBe(q.nodes.filter(n => n.kind === 'fight').length);
     expect(e.win).toBeLessThanOrEqual(Math.min(...e.fights.filter(f => (f.sims?.of ?? 0) > 0).map(f => f.win)));

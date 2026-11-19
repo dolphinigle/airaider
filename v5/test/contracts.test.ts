@@ -144,7 +144,7 @@ describe('D-0405: the weekly board', () => {
     expect(gold(rich)).toBeGreaterThan(gold(base));
     // whatever the Effectiveness, a Supply pays supplyMult x the good's value, under the Market's price
     for (const x of [base, rich]) for (const o of x.contracts.offers) if (o.kind === 'supply') {
-      expect(o.price / o.qty).toBeCloseTo(P.contracts.supplyMult * goldValue(o.good), 0);
+      expect(o.price / o.qty).toBeCloseTo(P.contracts.supplyMult[GOODS[o.good]!.tier - 1]! * goldValue(o.good), 0); // D-1085: by the good's tier
       expect(o.price / o.qty).toBeLessThan(stallGold(o.good)); // D-1025: the Market's price by the good's tier
     }
   });
