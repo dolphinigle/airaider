@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1066, E-0379 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1069, E-0379 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -10,6 +10,7 @@
   - Built: the Prison (cells and pens), the Torture Chamber (unlimited Thrall masters, Control = 4 x their WP at its Effectiveness against the thralls' Defiance, toggles hides / iron / spirit essence), the Thrall Mess, the Discipline Yard and the Captive Yard (Food / Discipline / Wellbeing, 2/4/4/4 items); both UIs; the auto-player staffs masters to Control.
   - Derived (balance-numbers.md "morale", "thralls"): a thrall item draws one size, the peak's upkeep over the options (0.294 / 0.294 / 0.328 / 0.392 WP); Terror to reach 17 / 50 / 88 / 157 at Lv 7 / 12 / 16 / 21; with the Chamber's toggles on a master handles 4 to 5.5 thralls of its level, the group netting 1.34-1.37 of the mercs a manpower point.
   - Fixed for every building: a node counts, costs and holds Prestige no earlier than its building's build tier (22 nodes were T1 purchases of T2-T3 buildings). T1 now 58 purchases, Lv 7 at week 25 (was 30), start gold 100.
+  - Since (D-1066 to D-1068, the designer's): tiles cost 10 + 1 gold a tile bought (a formality price); unlimited worker slots cost the key table's price at T1 early / mid / late, T2 early / late, T3, T4, then T4 late; the places bought come from the producers row; the Morale staff serve thralls too (their share as Terror; thrall items 0.294 WP); the Inn's Kin notice (races and genders, 80 / 95 / 99%, no Prestige); the **Captive Market** (a Trafficker puts one captive up for sale a week at its sale value; it opens selling captives and the Captive buyers).
   - Two fresh audits; every fix in the formula. 965 tests pass, 71 `it.skip` from pass 1. **The method's hard rules** (balance.md section 0): derive, no guesswork, no benching, failures reproduced on paper, rulings verbatim.
 
 ## Next
@@ -20,6 +21,8 @@
 
 ## Waiting on the designer
 
+- **Thrall items and [+] (D-1067's consequence):** every thrall item now draws 0.294 WP at every level, so [+] on a thrall item does nothing. Claude recommends B, slices filled (0.294 / 0.139 / 0.104 / 0.096; raising old items fills a thrall's upkeep), over A, merc-style sizes (few items needed, the three needs no longer spread).
+- **The Captive Market's toggles:** Claude's draft Rope Lines (rope, T2), Cage Wagons (cages, T3), Buyers' Feast (feast, T4).
 - **The thrall rework's consequences (E-0378 verdict, D-1065):** (1) item size: on D-1064's per-option measure every thrall option is mandatory at a tier's peak and a thrall item is 65 / 20 / 10 / 6% of a real merc item; D-1063's "eg wood" on the merc item's real draw would mean merc-sized items, 3-4 needed; (2) captives come at the recruits' weight, one every 25-30 weeks, so the thrall company nets little before T4: a target "thralls held at each tier's peak" is the designer's to set; (3) the optional thrall company's nodes count in every company's weeks a level.
 - **Balance pass 1 questions (E-0376, D-1044):** winter halts food 3 weeks and a tier-1 company cannot bank food (the Mess Hall serves the whole stock), so a merc can leave after the halt: keep it, start it later, or make leaving take a fourth week? A built need building's tier-1 item cannot be switched off: keep? The star cap holds low-star workers' Job skill under their level while the table assumes skill = level. The Broker's work is paid as gold, 10 a WP, at End week (D-1035). Claude's choices with no formula, flagged in the trace: the walkthrough's purchase order and makers, the office at Lv 2, the 10% trait share, `MATERIAL_WEEKS` 3, Prestige staff floored, a quest's goods = what was eaten last week.
 
