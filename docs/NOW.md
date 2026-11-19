@@ -15,6 +15,7 @@
 
 ## Next
 
+0. **E-0380 (overnight, the designer asleep): the paper pass for quests paid in gold with varied rewards, decay in the table, recruits at Lv 1, the recruit price from the Inn's work** (the plan and the designer's words in the record). PAPER ONLY: no auto-player runs.
 1. **The auto-player against the paper's opening (D-1079):** it sits at Lv 2 for 30 weeks on six seeds (Morale: a second need building waits on gold); set the paper walkthrough beside it week by week and fix the habits; two policy-winter tests are skipped for it. **The designer's playtest of a NEW GAME** goes on meanwhile. After it, debug the auto-player's lag (seed 3 about a level behind the paper at week 15; the designer: "you can debug the lag once you done balancing and i playtest it").
 2. **Then step 2** (only when the designer says): the fast simulation on the key table, E-0372's quest-mod misses, BT-015 to BT-018, the 71 skipped tests.
 3. **Then feature completion.**
