@@ -35,7 +35,7 @@ export const P = {
   training: {
     places: 1,               // D-0405: student places a staffed trainer opens
     placesUpgraded: 2,       // D-0405: with the Training Ground's "Student place 2" upgrade (a throughput upgrade: each student gets the trainer's full output)
-    xpPerWp: 15.6, // balance-numbers.md "misc": skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys, a skill level +INCREMENT base WP (D-1055); was 15.2
+    xpPerWp: 15.8, // balance-numbers.md "misc": skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys, a skill level +INCREMENT base WP (D-1055); was 15.6
     previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
   },
 
@@ -55,7 +55,7 @@ export const P = {
     // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
     // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
     // WP by the board's threat level, Lv 1 to 21 (the last repeats above), for an office at its level's tier and target Effectiveness:
-    surplusWp: [0.3, 1.2, 1.7, 2.1, 2.6, 3.1, 1.9, 2.3, 2.7, 3.1, 3.6, 7.6, 8.8, 10, 11.3, 13.3, 15.8, 18.1, 20.5, 23, 23] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
+    surplusWp: [0.3, 1.2, 1.7, 2.1, 2.6, 3.1, 1.9, 2.3, 2.7, 3.1, 3.6, 7.5, 8.6, 9.7, 11, 12.9, 14.9, 16.9, 19, 21.1, 21.1] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
     // D-1019: the office's Effectiveness scales S: x (1 + its Effectiveness) / (1 + the level's target). The target is the key table's
     // Effectiveness row, [level, target], linear between (balance-numbers.md "Root targets": 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21)
     effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]] as [number, number][],
@@ -83,7 +83,7 @@ export const P = {
     pensPerTier: 4,          //   ... + 4 a Prison tier above 1
     sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(1★, its Unknown's level) x unitWorth (its skills' stars, D-0472 item 6) x (1 + 0.15 x (best BASE skill - 1)); a captive Unknown's value x mult
     pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
-    xpPerWp: 15.6, // balance-numbers.md "misc": as the Training Ground; was 15.2
+    xpPerWp: 15.8, // balance-numbers.md "misc": as the Training Ground; was 15.6
     // D-1063: Control = controlPerWp x the WP of the Thrall masters at work in the Torture Chamber (at its Effectiveness), against the
     // thralls' summed Defiance; short, every thrall's Terror x Control / Defiance. 4: D-1060's peg (the masters' WP x 4 covers that
     // much Defiance; with the Chamber at the row's sources, toggles on, a master handles 4 (1 + E + tog) / (1 + E) thralls of its level,
@@ -176,7 +176,7 @@ export const P = {
     // D-1026 (Claude's reading): the Contracts Office's W for its toggles' draw, its side income a week at 0 Effectiveness, by its tier
     // T1-T4. From the key table (balance-numbers.md): the side incomes at the tier's middle level (Lv 3 / 9 / 14 / 19: 2.1 / 8.3 /
     // 35.2 / 103.2 WP) / (1 + that row's Effectiveness). The balancer's to re-derive. The War Room's W is its squad's base WP (wp.ts squadW)
-    officeW: [1.6, 4, 15.6, 34.4], // balance-numbers.md "office": the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026); was [0.5, 1.9, 10.6, 29.1]
+    officeW: [1.6, 4, 15.2, 31.8], // balance-numbers.md "office": the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026); was [1.6, 4, 15.6, 34.4]
     // D-1022, balance-numbers.md "Every source of Effectiveness" (the designer: "it should scale not linearly with the stars", "15% cap
     // for relic is kidan low."): a building relic adds relicModByStar by its slot score (D-1046), no cap. Placeholders for the
     // balancer, who sizes both to the building relic's share of the split (2.3 / 15 / 38% at Lv 11 / 16 / 21): here 5 points give 38%
@@ -195,12 +195,12 @@ export const P = {
     // E-0039 r7: tier-2 wood 4 / 4 / 2 / 1.5 → 3 / 3 / 1.5 / 1 (playtest 5: wood the wall all game, one laborer making most of
     // it; the bench bought 20–25 wood a decade at the stall in weeks 21–40); moving it to gold instead made gold the wall in 53–84%
     cost: {
-      build: [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]], // balance-numbers.md "prices": one price a tier, goods included ([WP of materials, gold]); was [[0.6, 13], [1.9, 38], [23.2, 463], [182.5, 3649]]
-      tierStep: [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]], // balance-numbers.md "prices": one price a tier (index 0: a tier-1 purchase); was [[0.6, 13], [1.9, 38], [23.2, 463], [182.5, 3649]]
-      other: [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]], // balance-numbers.md "prices": one price a tier; was [[0.6, 13], [1.9, 38], [23.2, 463], [182.5, 3649]]
+      build: [[0.8, 17], [3.6, 71], [29.2, 585], [189.7, 3795]], // balance-numbers.md "prices": one price a tier, goods included ([WP of materials, gold]); was [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]]
+      tierStep: [[0.8, 17], [3.6, 71], [29.2, 585], [189.7, 3795]], // balance-numbers.md "prices": one price a tier (index 0: a tier-1 purchase); was [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]]
+      other: [[0.8, 17], [3.6, 71], [29.2, 585], [189.7, 3795]], // balance-numbers.md "prices": one price a tier; was [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]]
       // D-1066: an unlimited Job's slot copy k (see base.slotCopyTiers): the key table's price at Lv 2 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21
-      slotCopy: [[0.6, 12], [0.8, 17], [1.6, 31], [2.5, 51], [4.8, 96], [22.9, 457], [39.8, 795], [158.3, 3167], [229.9, 4599]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 2 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
-      slot: [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]], // balance-numbers.md "prices": one price a tier; was [[0.6, 13], [1.9, 38], [23.2, 463], [182.5, 3649]]
+      slotCopy: [[0.1, 2], [0.8, 17], [1.6, 31], [2.5, 51], [4.8, 95], [22.4, 449], [38.6, 773], [148.9, 2978], [211.4, 4229]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
+      slot: [[0.8, 17], [3.6, 71], [29.2, 585], [189.7, 3795]], // balance-numbers.md "prices": one price a tier; was [[0.8, 17], [3.6, 71], [29.9, 598], [204.9, 4098]]
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][], // balance-numbers.md "prices": a tier's price is paid in the build materials one tier below (the goods ledger's guide; D-1043: clay is tier 2); was [['wood'], ['wood'], ['planks', 'stone', 'clay'], ['iron']]
@@ -211,7 +211,7 @@ export const P = {
     goldBranch: {
       fromTier: 4, // balance-numbers.md "effectiveness": gold levels open in T4 only
       pct: 0.1, // balance-numbers.md "effectiveness": a gold level (D-1023); was +5%, D-0549): a good's tiles (production) or the building's mods (rules.ts buildingMods)
-      baseGold: 6147, // balance-numbers.md "effectiveness": the first gold level costs one T4 purchase; was 5474
+      baseGold: 5692, // balance-numbers.md "effectiveness": the first gold level costs one T4 purchase; was 6147
       growth: 1.5, // balance-numbers.md "effectiveness": each next gold level
       prestige: 22, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 23
       prestigeStep: 11, // balance-numbers.md "effectiveness": each next half of it more; was 12
@@ -304,7 +304,7 @@ export const P = {
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
     levelWp: [0.45, 1.472, 3.164, 6.548], // balance-numbers.md "morale": an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1); was [0.491, 1.604, 3.448, 7.136]
-    dreadLevelWp: [0.294, 0.294, 0.294, 0.294], // balance-numbers.md "morale": a dread item's whole draw at spending level t, as a merc item's (D-1048): Y_t = a thrall's dread goods at tier t's peak (T less its staff service share, D-1067) / the dread options to tier t (2 / 4 / 4 / 4 items a need, D-1064: every option on at the peak draws the whole upkeep), the larger of that and Y_(t-1) (D-1048: a higher tier's item never draws less; D-1065); T = THRALL_UPKEEP_SHARE (¾) x a merc's Morale goods, staff service and wage (D-1060, D-1064); was [0.294, 0.294, 0.328, 0.392]
+    dreadLevelWp: [0.225, 0.736, 1.582, 3.274], // balance-numbers.md "morale": a dread item's whole draw at spending level t, the mercs' formula (D-1048, D-1069): Y1 = a thrall's dread goods at the T1 middle row (T less its staff service, D-1067) / the T1 dread items drawn there; Y_t = Y1 x P(mid_t) / P(mid_1); T = THRALL_UPKEEP_SHARE (¾) x a merc's Morale goods, staff service and wage (D-1060, D-1064); was [0.294, 0.294, 0.294, 0.294]
     traitShare: 0.1, // balance-numbers.md "misc": TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)
     terrorForLevel: [0, 0, 2, 5, 8, 11, 14, 17, 23, 29, 36, 43, 50, 59, 68, 78, 88, 98, 112, 127, 142, 157], // balance-numbers.md "morale": Terror to reach L = the greatest convex minorant of 10 x what a thrall gets on the row below, its dread goods and its share of the Morale staff's service (T; no master's service, D-1063; the staff serve thralls, D-1067), floored, its steps never shrinking (D-1062)
   },
@@ -349,29 +349,29 @@ export const P = {
       // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
       rungs: [
-        [15, 1], [16, 1], [20, 0], [26, 1], [32, 1], [33, 1], [77, 0], [98, 2], [102, 0], [105, 0],
-        [108, 0], [111, 0], [114, 0], [118, 0], [121, 2], [124, 0], [128, 0], [131, 0], [135, 0], [138, 0],
-        [142, 0], [146, 2], [151, 0], [167, 0], [183, 0], [199, 0], [215, 0], [230, 0], [246, 0], [262, 2],
-        [281, 0], [301, 0], [322, 0], [342, 0], [363, 0], [383, 0], [404, 2], [422, 0], [435, 0], [448, 0],
-        [460, 0], [473, 0], [486, 0], [498, 0], [511, 1], [521, 0], [531, 0], [541, 0], [550, 0], [560, 0],
-        [570, 0], [579, 0], [589, 0], [599, 0], [608, 0], [618, 1], [628, 0], [639, 0], [649, 0], [660, 0],
-        [670, 0], [681, 0], [691, 0], [702, 0], [712, 0], [723, 2], [737, 0], [768, 0], [799, 0], [830, 0],
-        [862, 0], [893, 0], [924, 0], [955, 0], [986, 0], [1017, 0], [1048, 2], [1082, 0], [1120, 0], [1159, 0],
-        [1197, 0], [1235, 0], [1273, 0], [1311, 0], [1349, 0], [1387, 0], [1425, 0], [1463, 2], [1495, 0], [1523, 0],
-        [1550, 0], [1578, 0], [1606, 0], [1633, 0], [1661, 0], [1688, 0], [1716, 0], [1743, 0], [1771, 1], [1787, 0],
-        [1800, 0], [1813, 0], [1827, 0], [1840, 0], [1853, 0], [1867, 0], [1880, 0], [1893, 0], [1906, 0], [1920, 0],
-        [1933, 0], [1946, 0], [1959, 0], [1973, 0], [1986, 0], [1999, 0], [2012, 0], [2026, 0], [2039, 0], [2052, 0],
-        [2065, 0], [2079, 0], [2092, 1], [2116, 0], [2147, 0], [2178, 0], [2209, 0], [2240, 0], [2271, 0], [2302, 0],
-        [2333, 0], [2364, 0], [2395, 0], [2426, 0], [2457, 0], [2489, 0], [2520, 0], [2551, 0], [2582, 0], [2613, 0],
-        [2644, 0], [2675, 0], [2706, 0], [2737, 0], [2768, 0], [2799, 0], [2830, 1], [2863, 0], [2900, 0], [2938, 0],
-        [2975, 0], [3012, 0], [3049, 0], [3086, 0], [3123, 0], [3160, 0], [3197, 0], [3234, 0], [3271, 0], [3308, 0],
-        [3345, 0], [3382, 0], [3419, 0], [3457, 0], [3494, 0], [3531, 0], [3568, 0], [3605, 0], [3642, 0], [3679, 0],
-        [3716, 2], [3750, 0], [3772, 0], [3794, 0], [3816, 0], [3837, 0], [3859, 0], [3881, 0], [3903, 0], [3924, 0],
-        [3946, 0], [3968, 0], [3990, 0], [4012, 0], [4033, 0], [4055, 0], [4077, 0], [4099, 0], [4121, 0], [4142, 0],
-        [4164, 0], [4186, 0], [4208, 0], [4230, 0], [4251, 0], [4273, 0], [4295, 0], [4317, 0], [4339, 0], [4360, 0],
-        [4382, 0], [4404, 0], [4426, 0], [4447, 0], [4469, 0], [4491, 0], [4513, 0], [4535, 0], [4556, 0], [4578, 0],
-        [4600, 0], [4622, 0], [4644, 0], [4665, 0], [4687, 0], [4709, 0], [4731, 0], [4753, 0], [4774, 0], [4796, 2],
-        [4818, 0],
+        [15, 1], [16, 1], [20, 0], [26, 1], [32, 1], [33, 1], [77, 0], [98, 2], [101, 0], [105, 0],
+        [108, 0], [111, 0], [114, 0], [117, 0], [121, 2], [124, 0], [127, 0], [131, 0], [134, 0], [138, 0],
+        [141, 0], [145, 0], [149, 2], [164, 0], [180, 0], [196, 0], [211, 0], [227, 0], [243, 0], [258, 2],
+        [276, 0], [296, 0], [316, 0], [337, 0], [357, 0], [377, 0], [397, 0], [417, 2], [431, 0], [443, 0],
+        [456, 0], [468, 0], [481, 0], [493, 0], [506, 1], [518, 0], [527, 0], [537, 0], [546, 0], [556, 0],
+        [566, 0], [575, 0], [585, 0], [595, 0], [604, 0], [614, 1], [624, 0], [634, 0], [645, 0], [655, 0],
+        [666, 0], [676, 0], [687, 0], [697, 0], [708, 0], [718, 0], [729, 2], [755, 0], [786, 0], [817, 0],
+        [848, 0], [879, 0], [911, 0], [942, 0], [973, 0], [1004, 0], [1035, 0], [1066, 2], [1104, 0], [1142, 0],
+        [1180, 0], [1218, 0], [1256, 0], [1294, 0], [1333, 0], [1371, 0], [1409, 0], [1447, 2], [1483, 0], [1511, 0],
+        [1538, 0], [1566, 0], [1593, 0], [1621, 0], [1649, 0], [1676, 0], [1704, 0], [1731, 0], [1759, 1], [1781, 0],
+        [1794, 0], [1808, 0], [1821, 0], [1834, 0], [1848, 0], [1861, 0], [1874, 0], [1888, 0], [1901, 0], [1914, 0],
+        [1928, 0], [1941, 0], [1954, 0], [1968, 0], [1981, 0], [1994, 0], [2008, 0], [2021, 0], [2034, 0], [2048, 0],
+        [2061, 0], [2074, 0], [2088, 1], [2106, 0], [2137, 0], [2168, 0], [2200, 0], [2231, 0], [2262, 0], [2293, 0],
+        [2324, 0], [2356, 0], [2387, 0], [2418, 0], [2449, 0], [2480, 0], [2512, 0], [2543, 0], [2574, 0], [2605, 0],
+        [2636, 0], [2668, 0], [2699, 0], [2730, 0], [2761, 0], [2792, 0], [2823, 1], [2856, 0], [2893, 0], [2930, 0],
+        [2968, 0], [3005, 0], [3042, 0], [3079, 0], [3117, 0], [3154, 0], [3191, 0], [3228, 0], [3266, 0], [3303, 0],
+        [3340, 0], [3377, 0], [3415, 0], [3452, 0], [3489, 0], [3526, 0], [3564, 0], [3601, 0], [3638, 0], [3675, 0],
+        [3713, 2], [3748, 0], [3770, 0], [3792, 0], [3814, 0], [3836, 0], [3858, 0], [3880, 0], [3902, 0], [3923, 0],
+        [3945, 0], [3967, 0], [3989, 0], [4011, 0], [4033, 0], [4055, 0], [4077, 0], [4099, 0], [4121, 0], [4142, 0],
+        [4164, 0], [4186, 0], [4208, 0], [4230, 0], [4252, 0], [4274, 0], [4296, 0], [4318, 0], [4340, 0], [4361, 0],
+        [4383, 0], [4405, 0], [4427, 0], [4449, 0], [4471, 0], [4493, 0], [4515, 0], [4537, 0], [4559, 0], [4580, 0],
+        [4602, 0], [4624, 0], [4646, 0], [4668, 0], [4690, 0], [4712, 0], [4734, 0], [4756, 0], [4778, 0], [4799, 2],
+        [4820, 0],
       ] as [number, number][],
       firstStar: 3,
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
@@ -405,10 +405,10 @@ export const P = {
     metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)², x 1.15 from Lv 2 (D-0711); 7,251 from Lv 1 to 20 (was 6,308)
     // D-0711 (designer: "lower XP numbers across board after level 2 a bit"): every step from Lv 2 up costs 15% more than the formula (Lv 1 to 2 stays 20)
-    xpToNext: [0, 30, 68, 71, 75, 78, 81, 437, 454, 471, 488, 505, 752, 777, 801, 825, 849, 1961, 2015, 2070, 4248], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week (Lv 1 lasts LV1_QUESTS weeks, D-1046)
+    xpToNext: [0, 30, 68, 71, 75, 78, 81, 442, 459, 476, 493, 510, 753, 777, 801, 826, 850, 1951, 2005, 2060, 4228], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week (Lv 1 lasts LV1_QUESTS weeks, D-1046)
     workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
-    traineeXp: 32.8, // balance-numbers.md "misc": merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys, a level +INCREMENT base WP (D-1055); was 31.9
+    traineeXp: 33.2, // balance-numbers.md "misc": merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys, a level +INCREMENT base WP (D-1055); was 32.8
     questXp: { easy: 15, medium: 17.1, hard: 19.3, nightmare: 21.4 } as Record<string, number>, // balance-numbers.md "time": a quest's XP = a home worker's week x its multiplier / the easy one's (a Lv 1 quester reaches Lv 2 after LV1_QUESTS easy quests); was { easy: 30, medium: 45, hard: 68, nightmare: 100 }
     questXpPerLevel: 0.05, // balance-numbers.md "time": as a home worker's XP (WORK_XP_PER_LEVEL); was 0.1
     xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
@@ -417,7 +417,7 @@ export const P = {
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
-    skillXpToNext: [0, 20, 43, 43, 43, 43, 43, 224, 224, 224, 224, 224, 324, 324, 324, 324, 324, 726, 726, 726, 1452], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
+    skillXpToNext: [0, 20, 43, 43, 43, 43, 43, 227, 227, 227, 227, 227, 324, 324, 324, 324, 324, 723, 723, 723, 1445], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
     skillXpWork: 10,         // sketch: a worker's Job skill XP a week
     skillXpFight: 10,        // sketch: the fighting skill per fight (E-0039 r1: was 4); D-0561 item 11: the class skill, or a no-skill merc's best skill
     skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)
@@ -517,11 +517,11 @@ export const P = {
     // morale: Morale to its room's merc; terror: Terror to its cell's thrall (D-1063; a trait without one gives its morale); sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
     // relic's bonus (a fight-side change, D-0431 leaves it open); it still counts as Sturdy's half point (Claude's reading)
     traits: {
-      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 2.25, terror: 1.47 }, // balance-numbers.md "misc": old Morale points x2.25 (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x1.47 (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic); was { weight: 20, morale: 2.25, terror: 2.25 }
+      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 2.25, terror: 1.13 }, // balance-numbers.md "misc": old Morale points x2.25 (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x1.13 (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic); was { weight: 20, morale: 2.25, terror: 1.47 }
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
     } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; terror?: number; sell?: number }>,
     // forge.md rule 7, balance.md's forge cost kept (D-0802 point 6: paid as the relic is made): 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
-    cost: { base: 32.3, perLevel: 0.15, perStar: 2.76, aimed: 1.5 }, // balance-numbers.md "misc": forging a relic of a star costs what an Unknown of that star is worth (base, perLevel, a star = two half stars), D-1055; aimed (x1.5) hand-set (D-0802); was { base: 16.3, perLevel: 0.25, perStar: 2.86, aimed: 1.5 }
+    cost: { base: 32.4, perLevel: 0.15, perStar: 2.69, aimed: 1.5 }, // balance-numbers.md "misc": forging a relic of a star costs what an Unknown of that star is worth (base, perLevel, a star = two half stars), D-1055; aimed (x1.5) hand-set (D-0802); was { base: 32.3, perLevel: 0.15, perStar: 2.76, aimed: 1.5 }
   },
 
   // ------------------------------------------------------------ Type-gated relic slots (D-0427, forge.md rule 10; readings D-0431; D-1022: no equipped slot)
@@ -653,7 +653,7 @@ export const P = {
     sizeThreat: [1, 1.06, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3, nightmare: 3 } as Record<string, number>, // balance.md; D-0804: the nightmare as the hard quest
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
-    goldDropShare: [0.675, 0.501, 0.591, 0.59], // balance-numbers.md "quests": a drop slot's gold share by tier: 1 - the goods share - the Unknown share (the Unknowns a week the rows need: recruits, from T2 D-0808's Materials, over the weekly quest's slots; D-1056); was [0.675, 0.5, 0.59, 0.589]
+    goldDropShare: [0.675, 0.502, 0.591, 0.59], // balance-numbers.md "quests": a drop slot's gold share by tier: 1 - the goods share - the Unknown share (the Unknowns a week the rows need: recruits, from T2 D-0808's Materials, over the weekly quest's slots; D-1056); was [0.675, 0.501, 0.591, 0.59]
     goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three
                              //   bundles of 33 water or 16 coal ate its gold and twice paid less than the medium, playtest 4)
     ownGoodsDrop: 0.75,      // E-0039 r2 sketch: a goods bundle is one the base uses or builds with this often (quests.md Open details "Goods drops")
@@ -662,10 +662,10 @@ export const P = {
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
-    unknownKinds: { recruit: 10.53, captive: 10.53, material: 89.47 } as Record<string, number>, // balance-numbers.md "quests": the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057; was { recruit: 10.79, captive: 10.79, material: 89.21 }
+    unknownKinds: { recruit: 10.54, captive: 10.54, material: 89.46 } as Record<string, number>, // balance-numbers.md "quests": the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057; was { recruit: 10.53, captive: 10.53, material: 89.47 }
     dropHalfStar: { base: 0.25, second: 0.15 }, // balance.md: a drop is 1★; +½★ at `base`, another +½★ at `second` (D-1019: no quest star raises it)
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
-    unknownValue: { base: 32.3, perHalfStar: 1.66, perLevel: 0.15 }, // balance-numbers.md "misc": an Unknown's worth, about one purchase of its tier, at the star the relic anchors give each tier (T1 1★, then Lv 11 / 16 / 21's; a choice: the peak's star read at the tier's middle), UNKNOWN_PER_LEVEL a level (D-1055); was { base: 16.3, perHalfStar: 1.69, perLevel: 0.25 }
+    unknownValue: { base: 32.4, perHalfStar: 1.64, perLevel: 0.15 }, // balance-numbers.md "misc": an Unknown's worth, about one purchase of its tier, at the star the relic anchors give each tier (T1 1★, then Lv 11 / 16 / 21's; a choice: the peak's star read at the tier's middle), UNKNOWN_PER_LEVEL a level (D-1055); was { base: 32.3, perHalfStar: 1.66, perLevel: 0.15 }
     thrallSell: { mult: 1, perLevel: 0.15 }, // balance-numbers.md "misc": a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)

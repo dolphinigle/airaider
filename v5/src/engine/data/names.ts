@@ -102,7 +102,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Captive Market': {
     icon: '🏷️', gold: 'Louder Criers', role: 'A Trafficker puts one captive up for sale each week. Built, captives can be sold.', build: 'A block, a bell and a ledger.',
     steps: [s('Slave Block', 'Buyers on one side, ropes on the other.'), s('Auction Yard', 'A crier, a gallery, a cage for the lots.'), s('Flesh Exchange', 'Caravans of the bound come from three borders.')],
-    card: 'Captives for sale', items: { 'Wanted notice': 'Order Book', 'Kin notice': 'Catch List', 'Sharp notice': 'Keen Spotters', 'Exact notice': 'Master Hunters', 'Rope Lines': 'Rope Lines', 'Cage Wagons': 'Cage Wagons', "Buyers' Feast": "Buyers' Feast" },
+    card: 'Captives for sale', items: { 'Wanted notice': 'Order Book', 'Kin notice': 'Catch List', 'Sharp notice': 'Keen Spotters', 'Exact notice': 'Master Hunters', 'Rope Lines': 'Rope Lines', 'Cage Wagons': 'Cage Wagons', 'Binding Sigils': 'Binding Sigils' },
   },
   'Torture Chamber': {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',

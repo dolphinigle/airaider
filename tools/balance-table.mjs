@@ -31,7 +31,7 @@ for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.sShare ?? 0) - 1) >
 { const W = path => { const o = ops.find(x => x.path === path); return o ? o.value : path.split('.').reduce((a, k) => a?.[k], C.P); };
   // D-1063, D-1065: read through Control and Defiance as the engine runs them. Control = controlPerWp x a master's WP at the Torture
   // Chamber's Effectiveness; a thrall's Defiance = captives.defiance[its level]. The row's E holds its toggles' net (tog), so the Chamber
-  // runs at E - tog with its toggles off and at E - tog + toggleShown x tog with them on, drawing base x tog in goods (the E-0378 audit:
+  // runs at E - tog with its toggles off and at E - tog + toggleShown x tog with them on, drawing base x tog in goods, which Control nets out (D-1069) (the E-0378 audit:
   // the old check read a Chamber at E, a state the engine never reaches). The peg holds with the toggles on: the group nets at least 4/3
   // of the mercs a point of manpower (exactly 4/3 where tog is 0).
   const inc = W('base.wpPerLevel'), e = W('contracts.effTarget'), wpw = W('roster.wagePerW'), k = W('captives.controlPerWp'), dfy = W('captives.defiance'), shown = W('base.toggleShown'), h = C.P.base.thrallHousing;
@@ -42,12 +42,12 @@ for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.sShare ?? 0) - 1) >
   for (const L of [11, 16, 21]) if (Math.abs(togW(L) - D.thralls.tog[L - 1]) > 1e-9) D.indicators.push({ key: 'thralls', text: `Lv ${L}: the written toggles net ${togW(L)} on the row, the table's TOGGLES ${D.thralls.tog[L - 1]}`, fix: 'TOGGLES or TOGGLE_NET' });
   const E = L => { const j = e.findIndex(([l]) => l >= L); return j < 0 ? e.at(-1)[1] : j === 0 ? e[0][1] : e[j - 1][1] + ((e[j][1] - e[j - 1][1]) * (L - e[j - 1][0])) / (e[j][0] - e[j - 1][0]); };
   D.thralls.engine = D.rows.map(r => { const base = 1 + inc * (r.L - 1), w = Math.round(wpw * base) / T.WP_TO_GOLD, Wk = base * (1 + E(r.L)), U = r.goodsMerc + r.staffMerc, t = T.THRALL_UPKEEP_SHARE * (U + w);
-    const tog = togW(r.L), d = dfy?.[r.L], n = d ? (k * base * (1 + E(r.L) - tog + shown * tog)) / d : NaN, nOff = d ? (k * base * (1 + E(r.L) - tog)) / d : NaN;
-    const merc = Wk - U - w, group = (n * Wk - (U + w) - base * tog - n * t) / (1 + n * h);
+    const tog = togW(r.L), d = dfy?.[r.L], n = d ? (k * base * (1 + E(r.L) - tog + shown * tog) - k * base * tog) / d : NaN, nOff = d ? (k * base * (1 + E(r.L) - tog)) / d : NaN;
+    const merc = Wk - U - w, group = (n * Wk - (U + w) - n * t) / (1 + n * h);
     return { L: r.L, W: Wk, U, w, T: t, d, n, nOff, merc, group, ratio: group / merc }; });
   for (const x of D.thralls.engine) {
     if (!(Math.abs(x.d - x.W) <= 0.005 + 1e-9)) D.indicators.push({ key: 'thralls', text: `Lv ${x.L}: Defiance ${x.d} in the engine, not the row's Merc WP ${x.W.toFixed(2)}`, fix: 'captives.defiance (balance-apply)' });
-    else if (x.merc > 0 && x.group < (4 / 3) * x.merc - 2e-3 * Math.max(1, Math.abs(x.merc))) D.indicators.push({ key: 'thralls', text: `Lv ${x.L}: 1 master + ${x.n.toFixed(2)} thralls (the Chamber's toggles on) net ${x.group.toFixed(2)} WP a point of manpower in the engine, under 4/3 of the mercs' ${x.merc.toFixed(2)}`, fix: 'THRALL_UPKEEP_SHARE, thrallHousing or THRALLS_PER_MASTER' });
+    else if (x.merc > 0 && Math.abs(x.group - (4 / 3) * x.merc) > 2e-3 * Math.max(1, Math.abs(x.merc))) D.indicators.push({ key: 'thralls', text: `Lv ${x.L}: 1 master + ${x.n.toFixed(2)} thralls (the Chamber's toggles on, at their net) net ${x.group.toFixed(2)} WP a point of manpower in the engine, not 4/3 of the mercs' ${x.merc.toFixed(2)}`, fix: 'THRALL_UPKEEP_SHARE, thrallHousing or THRALLS_PER_MASTER' });
   } }
 const names = args.filter(a => !a.startsWith('--'));
 

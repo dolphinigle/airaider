@@ -127,7 +127,7 @@ export const relicSlotsOpen = (s: GameState): boolean =>
   s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
 /** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
-  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && slot.building !== P.inventory.building && slot.building !== P.items.building && relicSlotsOpen(s); // D-0968: the Warehouse has no relic slot (its combinator's two places are its own)
+  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && relicSlotsOpen(s); // D-1069: every building with Effectiveness has a relic slot, the Warehouse and the Arsenal too (D-0968 had none on the Warehouse)
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
 }
@@ -222,12 +222,18 @@ export function buildingMods(s: GameState, b: BuildingState, act: Record<string,
  *  dims the newest first; a disabled level adds nothing). */
 const levelEffs = (s: GameState, b: BuildingState): number =>
   s.base.prestige.entries.reduce((a, e) => a + (e.kind === 'level' && e.building === b.name && !e.disabled ? e.eff : 0), 0);
+/** A building's relic Effectiveness (its relic slot's score, at the slot's efficiency); 0 with no relic or the slots shut. D-1069 (the
+ *  designer: "make sure ALL BUILDINGS THAT HAVE EFFECTIVNESS HAVE RELIC SLOTS, otherwise the formula will be wrong"): the Warehouse's and
+ *  the Arsenal's own Effectiveness read it too. */
+export function buildingRelicMod(s: GameState, name: string): number {
+  const relic = relicIn(s, { kind: 'building', building: name });
+  return relic && relicSlotsOpen(s) ? relicMod(slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
+}
 /** The building mods one by one, in the order they add (gold levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts.
  *  `togglesRun`: the running toggles' shown Effectiveness summed (wp.ts toggleShown at each one's step, D-1023, D-1024), each at its node's efficiency. */
 export function buildingModParts(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): { label: string; value: number; source: string }[] {
   if (isHousing(b.name)) return []; // D-0300: housing has no effectiveness upgrades
-  const relic = relicIn(s, { kind: 'building', building: b.name });
-  const rel = relic && relicSlotsOpen(s) ? relicMod(slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
+  const relic = relicIn(s, { kind: 'building', building: b.name }), rel = buildingRelicMod(s, b.name);
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
   // D-0803: the Forge's named upgrades, bought for good (no goods drawn), each P.forge.upgradeMod at its node's efficiency
   const ups = treeOf(b.name).filter(n => isForgeUpgrade(b.name, n) && act[n.id]);

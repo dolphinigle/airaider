@@ -147,7 +147,7 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
   });
   it('Morale and Captive buildings (the Torture Chamber and the Captive Market aside), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     for (const [name, def] of Object.entries(BUILDINGS)) {
-      if (name === 'Torture Chamber' || name === 'Captive Market') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Buyers' Feast
+      if (name === 'Torture Chamber' || name === 'Captive Market') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
       if (def.category === 'Morale' || def.category === 'Captives' || ['Arsenal', 'Forge', 'Warehouse'].includes(name)) expect(outs(name), name).toEqual([]);
       if (def.category === 'Gatherers' || def.category === 'Workshops') { expect(outs(name).length, name).toBeGreaterThan(0); expect(Math.min(...outs(name).map(x => x[1])), name).toBeGreaterThanOrEqual(2); }
     }

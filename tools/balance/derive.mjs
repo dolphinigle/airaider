@@ -38,7 +38,9 @@ function convexMinorant(v) {
 export const BASE = L => 1 + T.INCREMENT * (L - 1);
 export const EFF = L => lerp(T.EFF, L);
 export const P = L => BASE(L) * (1 + EFF(L));
-const ARSENAL_E = L => 1 + lerp(T.STEPS, L); // its tier steps, one a tier like any building
+// its tier steps and its relic slot (D-1069: every building with Effectiveness has one): a building relic at the anchors' star gives the row's
+// relic share / the anchor's relics (as ef.relicByStar), linear between; no toggles, no gold levels
+const ARSENAL_E = L => 1 + lerp(T.STEPS, L) + lerp({ 1: 0, 6: 0, ...Object.fromEntries(Object.entries(T.RELIC_ANCHORS).map(([a, x]) => [a, T.RELICS[a] / x.n])) }, L);
 
 // the engine's quest rules the table models (D-1055; read from params.ts by derive(), absent: none): the card's level offset, the fights
 // (a loss keeps the gold banked so far), the drops and the goods drops' discount (D-0305: a quest pays more goods than their slice)
@@ -125,10 +127,10 @@ function deriveOnce(C) {
   const priceRow = i => { const wp = D.priceWp[i], goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; };
   D.cost = { row: [0, 1, 2, 3].map(priceRow) };
   // D-1066 (the designer: "T1 T1 T1 T2 T2 T3 T3 T4 T4 T5...", "the slot prices should increase each time, so when i say T1 T1 T1, should be
-  // like T1 early, T1 mid, T1 late, ..."): an unlimited Job's slot copies cost the key table's price at the step's level: T1 early / mid / late
-  // (Lv 2: Lv 1's row is all consumption, its purchases the opening's; Lv 3; Lv 6), then each tier's early and late (its start and peak).
+  // like T1 early, T1 mid, T1 late, ..."): an unlimited Job's slot copies cost the key table's price at the step's level: a tier's early,
+  // middle and late are its start, middle and peak rows (T1 all three; T2-T4 early and late).
   // T5 to come: the last for every further copy. The price splits into goods and gold as a tier's one price does.
-  D.slotCopyLevels = [2, T.TIER_MID[0], T.TIER_PEAK[0], ...[1, 2, 3].flatMap(i => [T.TIER_START[i], T.TIER_PEAK[i]])];
+  D.slotCopyLevels = [T.TIER_START[0], T.TIER_MID[0], T.TIER_PEAK[0], ...[1, 2, 3].flatMap(i => [T.TIER_START[i], T.TIER_PEAK[i]])];
   D.slotCopyTiers = D.slotCopyLevels.map(tierOf);
   D.cost.slotCopy = D.slotCopyLevels.map(L => { const wp = row(L).price, goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; });
   // the surplus's use (D-1052, D-1053; the designer: "there can still be surplus but it has to be recomputed after the 0.5 change"): the producers
@@ -249,34 +251,33 @@ function deriveOnce(C) {
   // the row's toggle net, turned into Control. So a master at the row handles k (1 + E + tog) / (1 + E) thralls of its level with them
   // on, paying base x tog in goods (the toggle's ordinary net gain), and k (1 + E - tog) / (1 + E) with them off.
   th.defiance = rows.map(r => r2(r.p));
-  // The row's Effectiveness E already holds the toggles' net (keyRow: a producer nets E after its toggles' goods), so the Chamber with its
-  // toggles off runs at E - tog and with them on at E - tog + TOGGLE_SHOWN x tog, its goods base x tog (E-0378 audit: "4 with the toggles
-  // off" was a state the engine never reaches). The peg (k thralls a master, the group netting k / (1 + k h) of the mercs) is met with the
-  // Chamber at the row's sources, its toggles on; off, the master handles fewer and the group nets under the mercs at Lv 9 and from Lv 12.
+  // D-1069: Control counts the Chamber's toggles at their net, as a producer's work counts its own (the work less the goods its toggles
+  // draw), so with the Chamber at the row's sources a master makes Control-WP = P(L), the row's Merc WP, and handles k thralls of its level
+  // at every row, the group netting k / (1 + k h) = 4/3 of the mercs a point of manpower (D-1060, D-1061). With its toggles off, it runs at
+  // E - tog and handles fewer (shown).
   th.tog = rows.map(r => lerp(T.TOGGLES, r.L));
   th.togGoods = rows.map((r, i) => r.base * th.tog[i]);
-  th.masterControl = rows.map((r, i) => th.k * r.base * (1 + r.eff - th.tog[i] + T.TOGGLE_SHOWN * th.tog[i])); // Control a master gives, its toggles on
-  th.perMaster = rows.map((r, i) => th.masterControl[i] / r.p);                                                // thralls of its level a master handles
+  th.masterControl = rows.map(r => th.k * r.p);
+  th.perMaster = rows.map(() => th.k);
   th.perMasterOff = rows.map((r, i) => (th.k * r.base * (1 + r.eff - th.tog[i])) / r.p);
-  const groupAt = (i, k2, goods) => { const r = rows[i], G = th.U[i] + th.wage[i], merc = r.p - G; return ((k2 * r.p - G - goods - k2 * th.T[i]) / (1 + k2 * th.h)) / merc; };
-  th.groupRatio = rows.map((r, i) => groupAt(i, th.perMaster[i], th.togGoods[i]));
-  th.groupRatioOff = rows.map((r, i) => groupAt(i, th.perMasterOff[i], 0));
-  th.groupRatio.forEach((x, i) => { if (rows[i].p - th.U[i] - th.wage[i] > 0 && x < th.netRatio - 1e-9) bad('thralls', `Lv ${i + 1}: a master and its thralls net ${r3(x)} of the mercs a point of manpower with the Chamber's toggles on, under the peg's ${r3(th.netRatio)}`, 'THRALLS_PER_MASTER or the toggles'); });
-  // the dread items (D-1064 point 2: "each item's slice is derived"). A dread item draws ONE size at its building's spending level, as a merc
-  // item does (D-1048; the engine reads morale.dreadLevelWp[t - 1] whole). The designer's counts (2 / 4 / 4 / 4 items a need, "we can just
-  // make them consume DOUBLE of it") are fewer than a merc item's draw needs, so the size is what fills the peg: every dread option to the
-  // tier on at the tier's peak draws the thrall's whole upkeep there, Y_t = T(peak_t) / the dread options to tier t
-  // and, D-1048's rule for the mercs' items (a higher tier's item never draws less than a lower one: raising a building's spending level
-  // never lowers what an item gives), the larger of that and the tier below's. With the designer's counts T2's fill (T(11) / 18) is 4% under
-  // T1's (T(6) / 6): a Lv 7 thrall on the six T1 items would fall to Lv 6 when its building is raised to level 2 (16.98 Terror against 17)
-  th.fill = T.TIER_PEAK.map((L, i) => th.goods[L - 1] / th.options[i].goods); // D-1067: the goods part of T
-  th.inc = th.fill.reduce((a, x) => [...a, Math.max(x, a.at(-1) ?? 0)], []);
+  const groupAt = (i, k2) => { const r = rows[i], G = th.U[i] + th.wage[i], merc = r.p - G; return ((k2 * r.p - G - k2 * th.T[i]) / (1 + k2 * th.h)) / merc; };
+  th.groupRatio = rows.map((r, i) => groupAt(i, th.perMaster[i]));
+  th.groupRatioOff = rows.map((r, i) => groupAt(i, th.perMasterOff[i]));
+  th.groupRatio.forEach((x, i) => { if (rows[i].p - th.U[i] - th.wage[i] > 0 && Math.abs(x - th.netRatio) > 1e-9) bad('thralls', `Lv ${i + 1}: a master and its thralls net ${r3(x)} of the mercs a point of manpower, not the peg's ${r3(th.netRatio)}`, 'THRALLS_PER_MASTER'); });
+  // the dread items: THE MERCS' FORMULA (D-1069, the designer: "shouldnt the formula is exactly the asme with mercs???", "the [+] is
+  // UNIVERSAL isnt it for ALL buildings"; D-1065's "fill" sizing came out flat, 0.294 WP at every level, so [+] gave nothing). As mo.inc
+  // (D-1048, D-1053): Y1 = a thrall's dread goods at the T1 middle row / the T1 dread items drawn there (all of them: no out need), and
+  // Y_t = Y1 x P(mid_t) / P(mid_1); an item draws Y at the level it is raised to ([+]), its own tier's by default
+  th.drawnAtMid = th.options[0].goods;
+  th.inc = T.TIER_MID.map(L => (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * (P(L) / P(T.TIER_MID[0])));
   th.max = th.options.map((o, i) => th.inc[i] * (o.goods + o.rooms));
   // a thrall's draw against the merc's per-option draw at the peak (a merc's Morale goods there / its options): D-1064 said "about 0.67 / 1.06 / 1.23 / 1.33"
   th.vsMerc = T.TIER_PEAK.map((L, i) => th.inc[i] / (row(L).goodsMerc / (mo.options[i].goods + mo.options[i].rooms)));
   // the room every dread option of the row's tier holds (all on at that tier's size): T at every row of the tier must fit
   th.room = th.options.map((o, i) => th.inc[i] * o.goods);
-  rows.forEach((r, i) => { if (th.goods[i] > th.room[r.tier - 1] + 1e-9) bad('thralls', `Lv ${r.L}: a thrall's dread goods ${r2(th.goods[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
+  // the room check on the rows thralls live on: from the thrall buildings' build tier (all at T2 prices; no thrall stands on a T1 row)
+  th.fromTier = Math.min(4, ...C.buildings.filter(b => b.need && C.dreads[b.need]).map(b => b.buildTier ?? 1));
+  rows.forEach((r, i) => { if (r.tier >= th.fromTier && th.goods[i] > th.room[r.tier - 1] + 1e-9) bad('thralls', `Lv ${r.L}: a thrall's dread goods ${r2(th.goods[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
   th.inc.forEach((x, i) => { if (!(x > 0)) bad('thralls', `T${i + 1}: a dread item draws ${r3(x)} WP`, 'the dread counts'); });
   // Terror to reach (D-1062, D-1063): Morale's method on what a thrall gets, now its dread goods alone: the greatest convex minorant of
   // 10 x T on the row below, with Morale's three checks below
@@ -366,14 +367,22 @@ function deriveOnce(C) {
       for (let k = 0; k < copies; k++) add(b.name, n.label, Math.max(n.copyTiers ? n.copyTiers[Math.min(k, n.copyTiers.length - 1)] : n.tier, n.kind === 'slot' ? b.buildTier : 0), n.kind, holds);
     }
   }
-  // the worker places bought (D-1066; E-0378's question "what is it derived from?"): an unlimited production Job's first place comes with
-  // its building, so the places a company buys by a tier's peak = the producers there less the production buildings standing at that tier,
-  // BOUGHT of them (the tree's share bought: goods demand is uneven, so not every building holds one producer), rounded up; each tier
-  // counts its increase. Was UNLIMITED_COUNT (3) places for each of 13 unlimited Jobs, 39 in all, whatever the rows needed.
-  { const prodAt = t => C.buildings.filter(b => b.production && (b.buildTier ?? 1) <= t && b.nodes.some(n => n.kind === 'slot' && n.max == null)).length;
+  // the worker places bought (D-1069; the designer's guide, balance.md section 3: "Producers are what the goods need, never what is left
+  // over", and "morale i think unlocks worker slots too right, most buildings? and i dont think you have enough manpower to fillt hem all"):
+  // at each tier's peak the row's Morale goods are spread evenly over the need options to the tier (a lower good tiered up is a tier option:
+  // "it should also COUNT the T1 goods because they can be "tiered up""), each good's work traced up its first source's recipe to the
+  // buildings that make it (a unit: its building's work, gathered its value, made 1 + its inputs' units upstream); a building's producers =
+  // its work / the row's merc WP, whole people to the nearest; the places bought = each building's producers past the one its Build includes
+  { const needItemsAll = Object.values(C.needs).flat().filter(i => i.goods.length);
+    const workAt = L => { const at = {}, r = row(L), opts = needItemsAll.filter(i => i.tier <= r.tier);
+      const spread = (g, units, depth = 0) => { const src = (G[g]?.sources ?? [])[0]; if (!src || depth > 8) return; const rec = src.recipes.find(x => x.length) ?? [];
+        at[src.building] = (at[src.building] ?? 0) + units * (rec.length ? 1 : std(g)); for (const i of rec) spread(i, units, depth + 1); };
+      for (const i of opts) spread(i.goods[0], r.mGoods / opts.length / std(i.goods[0]));
+      return at; };
+    D.placesAt = T.TIER_PEAK.map(L => { const at = workAt(L); return Object.fromEntries(Object.entries(at).map(([b, w]) => [b, Math.round((w / P(L)) * 100) / 100])); });
     let had = 0;
-    D.placesBought = [1, 2, 3, 4].map(t => { const want = Math.max(had, Math.ceil(row(T.TIER_PEAK[t - 1]).producers - T.BOUGHT * prodAt(t) - 1e-9)), n = want - had; had = want;
-      for (let k = 0; k < n; k++) add('Production', 'Worker place', t, 'slot', false); return want; }); }
+    D.placesBought = D.placesAt.map((at, i) => { const want = Math.max(had, sum(Object.values(at).map(x => Math.max(0, Math.round(x) - 1)))), n = want - had; had = want;
+      for (let k = 0; k < n; k++) add('Production', 'Worker place', i + 1, 'slot', false); return want; }); }
   add('Research', 'Relic slots', 2, 'special', true); add('Research', 'Auto tiles', 2, 'special', false);
   D.buys = buys;
   D.count = [1, 2, 3, 4].map(t => ({ all: buys.filter(x => x.tier === t).length, holding: buys.filter(x => x.tier === t && x.holds).length, need: buys.filter(x => x.tier === t && x.kind === 'need').length,
@@ -428,7 +437,7 @@ function deriveOnce(C) {
       const r = row(Lp), masters = Math.ceil(held / th.perMaster[Lp - 1] - 1e-9), G = th.U[Lp - 1] + th.wage[Lp - 1];
       // against mercs on the same manpower (D-1061's comparison: a thrall takes thrallHousing of the limit, a master 1): the thralls net W - T
       // each, the masters make nothing and eat G and their toggles' goods; the same manpower in mercs nets W - G a point
-      const gainAt = n => { const mp = held * th.h + n, net = held * (r.p - th.T[Lp - 1]) - n * (G + th.togGoods[Lp - 1]), mercs = mp * (r.p - G); return { mp, net, mercs, gain: net - mercs }; };
+      const gainAt = n => { const mp = held * th.h + n, net = held * (r.p - th.T[Lp - 1]) - n * G, mercs = mp * (r.p - G); return { mp, net, mercs, gain: net - mercs }; };
       const exact = held / th.perMaster[Lp - 1], { mp, net, mercs } = gainAt(masters), pegGain = gainAt(exact).gain;
       return { t, from: r1(D.reach[L0 - 1]), perWeek: r3(perWeek), every: r1(1 / Math.max(1e-9, perWeek)), arrive: r1(arrive), held: r1(held), hold, climb, options: th.options[t - 1].goods,
         masters, exact: r2(exact), pegGain: r1(pegGain), mp: r1(mp), net: r1(net), mercs: r1(mercs), gain: r1(net - mercs), company: r1(r.company), share: (net - mercs) / r.company, G };
