@@ -169,8 +169,8 @@
    ]
   },
   "beasts": {
-   "value": 10.146,
-   "size": 1,
+   "value": 2.536,
+   "size": 0.25,
    "sources": [
     {
      "building": "Pasture",
@@ -179,10 +179,10 @@
       "meat"
      ],
      "inputs": {
-      "cages": 1,
-      "meat": 1
+      "cages": 0.5,
+      "meat": 0.25
      },
-     "work": 1
+     "work": 0.25
     }
    ]
   },
@@ -379,8 +379,8 @@
    ]
   },
   "practice weapons": {
-   "value": 5.46,
-   "size": 1,
+   "value": 2.73,
+   "size": 0.5,
    "sources": [
     {
      "building": "Workshop",
@@ -389,10 +389,10 @@
       "rope"
      ],
      "inputs": {
-      "planks": 1,
-      "rope": 1
+      "planks": 0.5,
+      "rope": 0.5
      },
-     "work": 1
+     "work": 0.5
     }
    ]
   },
@@ -811,8 +811,8 @@
    ]
   },
   "cages": {
-   "value": 6.563,
-   "size": 1,
+   "value": 3.281,
+   "size": 0.5,
    "sources": [
     {
      "building": "Smithy",
@@ -821,10 +821,10 @@
       "rope"
      ],
      "inputs": {
-      "iron": 1,
-      "rope": 1
+      "iron": 0.5,
+      "rope": 0.5
      },
-     "work": 1
+     "work": 0.5
     }
    ]
   },
@@ -1045,8 +1045,8 @@
    ]
   },
   "poison": {
-   "value": 7.949,
-   "size": 1,
+   "value": 1.987,
+   "size": 0.25,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1055,10 +1055,10 @@
       "spirits"
      ],
      "inputs": {
-      "flowers": 1,
-      "spirits": 1
+      "flowers": 0.25,
+      "spirits": 0.25
      },
-     "work": 1
+     "work": 0.25
     },
     {
      "building": "Alchemy Lab",
@@ -1067,10 +1067,10 @@
       "spirits"
      ],
      "inputs": {
-      "mushrooms": 1,
-      "spirits": 1
+      "mushrooms": 0.25,
+      "spirits": 0.25
      },
-     "work": 1
+     "work": 0.25
     }
    ]
   },
@@ -1309,8 +1309,8 @@
    ]
   },
   "gruel": {
-   "value": 3.15,
-   "size": 1,
+   "value": 1.575,
+   "size": 0.5,
    "sources": [
     {
      "building": "Kitchen",
@@ -1319,10 +1319,10 @@
       "water"
      ],
      "inputs": {
-      "grain": 1,
-      "water": 1
+      "grain": 0.5,
+      "water": 0.5
      },
-     "work": 1
+     "work": 0.5
     },
     {
      "building": "Kitchen",
@@ -1331,10 +1331,10 @@
       "water"
      ],
      "inputs": {
-      "mushrooms": 1,
-      "water": 1
+      "mushrooms": 0.5,
+      "water": 0.5
      },
-     "work": 1
+     "work": 0.5
     }
    ]
   },
@@ -1447,8 +1447,8 @@
    ]
   },
   "dark essence": {
-   "value": 16.223,
-   "size": 1,
+   "value": 2.028,
+   "size": 0.125,
    "sources": [
     {
      "building": "Laboratory",
@@ -1457,10 +1457,10 @@
       "ink"
      ],
      "inputs": {
-      "beasts": 1,
-      "ink": 1
+      "beasts": 0.5,
+      "ink": 0.125
      },
-     "work": 1
+     "work": 0.125
     }
    ]
   },

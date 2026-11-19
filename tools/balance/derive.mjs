@@ -328,7 +328,10 @@ function deriveOnce(C) {
 
   // ---------------------------------------------------------- 5. the purchases the tree holds, by tier
   const starts = new Set(T.START_BUILDINGS), buys = [];
-  const add = (building, what, tier, kind, holds) => buys.push({ building, what, tier: Math.max(1, Math.min(4, tier)), kind, holds });
+  // a node is bought no earlier than its building stands: counted at its own tier or the building's build tier, the later (E-0378: 22 nodes of
+  // T2 / T3 buildings, their Fittings, a T2 tier step, a toggle, were counted as purchases of a tier before their building can be built)
+  const bTier = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
+  const add = (building, what, tier, kind, holds) => buys.push({ building, what, tier: Math.max(1, Math.min(4, Math.max(tier, bTier[building] ?? 1))), kind, holds });
   const roomCaps = [row(2).m, ...T.TIER_PEAK.map(L => row(L).m)]; // rooms at build = Lv 2's manpower, then each tier's peak
   D.roomCaps = roomCaps;
   for (const b of C.buildings) {

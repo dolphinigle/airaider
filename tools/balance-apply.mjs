@@ -35,7 +35,7 @@ const OLD = [
 // the engine reads built with this pass (E-0376 write phase), for a later reader of the numbers
 const ENGINE_READS = [
   'data/balance.json: base/tree.ts goodValue, unitWork, inputUnits (a good\'s value, a recipe\'s work and each input\'s units a unit)',
-  'morale.levelWp / dreadLevelWp / pointsPerWp: base/tree.ts itemWp, itemDrawShare, itemPoints (an item of own tier t at level T draws the levels t..T)',
+  'morale.levelWp / dreadLevelWp / pointsPerWp: base/tree.ts itemWp, itemDrawShare, itemPoints (an item, merc or dread, draws one size at the spending level of its building, D-1048, D-1064)',
   'morale.t1Wp: base/tree.ts itemWp and rationDraw (by the unit\'s level); morale.pointsPerWp for staff: base/wp.ts servicePoints (split over the units served)',
   'prestige.purchase: base/tree.ts nodeCost and base/actions.ts researchCost (by build tier)',
   'an unlimited slot\'s copies open a tier each: base/tree.ts buildTree',
