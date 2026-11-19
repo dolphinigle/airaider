@@ -37,9 +37,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
 
   // ---- Morale (Claude's): completeness is a TARGET; the sizes are pinned at each tier's peak
-  MORALE_PEAK: 0.75,                                         // the share of a tier's own options a merc needs on at the tier's peak (lower tiers 100%)
+  // MORALE_PEAK (0.75) retired (D-1055): mercs' and thralls' items are both sized from the T1 middle row x P(mid_t) / P(mid_1)
   // MORALE_EFFICIENCY (0.8, D-1044) deleted (D-1045): a symptom patch; the root was items sized at the tier peak with rations on top.
-  POINTS_PER_WP: 10,
+  POINTS_PER_WP: 10,                                         // Claude's (the display scale, x10 like gold; the designer: Morale and Prestige ARE WP)
   // the traits' and the Blessed relic's Morale in old points (D-0298, D-0427), written x the old point's size today (derive misc.traitScale)
   // D-1054: a trait's Morale = its old points x TRAIT_SHARE x the Morale to reach the merc's next level (morale.traitShare). D-0298's
   // +-1 / +-2 old points were set where a level's step was about 10 points, so about +-10% / +-20% (the coordinator's reading, a choice for
@@ -60,7 +60,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // out early game, i think i also want to make herbs by default have zero stock": the basic needs the opening holds no good for
   OPENING_OUT: ['Clothing', 'Medicine'],
   // the walkthrough's makers (its plan, D-1050): the Work Yard (water, wood) stands from the start; each basic need's maker comes with its need building
-  WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor' },
+  WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor (+ the Farm\'s flax)' },
+  WALK_MEDIUM: 2,                                           // the walkthrough's plan (D-1055): the War Room's Medium quests upgrade is bought at Lv 1 (with the Library, the Mess Hall and the Farm), so the weekly quest is medium from Lv 2, easy before (the board deals no medium card before it, D-0991)
   WALK_OFFICE: 2,                                           // the walkthrough's plan (D-1050): the Contracts Office is bought at Lv 2 (after the Library and the Mess Hall); side incomes count from there
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
@@ -76,6 +77,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ("about one a merc-week") a feast became 1/64 of a standard one, its recipe 0.016 honey, and a T4 battle item 490 spirit essence.
   // At 0.1 the units are 1, 1/2, 1/4 or 1/8, a merc draws 0.1 to 0.2 a week (the company of 15 to 33 a few units) and an item 15 to 60.
   DRAW_MIN: 0.1,
+  // a toggle's good: its unit is halved until one worker's toggle at its tier's middle level draws TOGGLE_MIN units (the toggle table's lower
+  // bound, Claude's: the same check flags a toggle under 0.2 or over 60 units a week; D-1055, was a hidden constant in derive.mjs)
+  TOGGLE_MIN: 0.2,
   SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
 
   // ---- quests (designer's one quest table)
@@ -102,10 +106,11 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   RUNG_WEEKS: 3,
 
   // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
-  // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room), at Lv 21 two 5★
+  // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
+  // 45%"), their 5★ is Claude's reading
   RELIC_ANCHORS: { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } },
-  UNKNOWN_STAR: [1, 3, 4, 5],                                // the star whose Unknown is worth one purchase of the tier (T1 the commonest ticket, then the expected relic star)
-  UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
+  // UNKNOWN_STAR ([1, 3, 4, 5]) deleted (D-1055): the star expected at each tier is derived from RELIC_ANCHORS
+  UNKNOWN_PER_LEVEL: 0.25, // moved, D-1055: 0.15 -> 0.25: with the Unknown drops out of the spendable surplus a 1★ Unknown at Lv 3 was worth 2.2 T1 purchases (the fit's indicator); an Unknown's worth rises 25% a level; its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,
@@ -118,7 +123,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // three" and "lv 2 should be from week 2?" (D-1046). T1's other levels share the rest of the tier's weeks.
   LV1_QUESTS: 2,
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
-  OLD_WP_PER_LEVEL: 0.35,                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
+  OLD_WP_PER_LEVEL: 0.35,
+  OLD_INN_ROW: 1,                                            // D-0300 (sketch): the Inn's star row rose one a point of its output, at the old 0.35 base WP a level; written x INCREMENT / OLD_WP_PER_LEVEL (D-1055)                                    // the engine's old slope: numbers that read "a point of output" keep their pace by level through it (the Inn's row)
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
 };

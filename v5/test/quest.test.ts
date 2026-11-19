@@ -382,8 +382,10 @@ describe('a run (quests.md "A run")', () => {
   it('D-1049, D-1054: a quest pays its 1x part in Morale goods (eaten last week, by value), part of its surplus in its tier\'s build materials, the rest in gold', () => {
     const share = GS as Record<string, number>;
     const odds: Record<string, number> = { easy: 0.95, medium: 0.8, hard: 0.7, nightmare: 0.6 }; // the one quest table's win odds (balance.md section 6)
-    for (const [d, m] of Object.entries(P.quest.mult)) expect(share[d], d).toBe(Math.round(100 / (odds[d]! * m)) / 100); // 1 / (odds x mult), to the hundredth
-    expect(MS.every(x => x > 0 && x < 1)).toBe(true);
+    // D-1055: of the expected pay (the odds, and a loss keeping the fights' gold banked so far: (fights - 1) / (2 x fights)), the 1x part
+    const keep = (d: string): number => { const f = P.quest.length[d]!.fights; return (f - 1) / (2 * f); };
+    for (const [d, m] of Object.entries(P.quest.mult)) expect(share[d], d).toBe(Math.round(100 / (m * (odds[d]! + (1 - odds[d]!) * keep(d)))) / 100); // to the hundredth
+    expect(MS.every(x => x > 0 && x <= 1)).toBe(true);
     const s = newGame({ seed: 25 });
     const q = clone(s.quest.board[0]!);
     q.difficulty = 'medium'; q.level = 3; // a tier-1 level: its materials are wood

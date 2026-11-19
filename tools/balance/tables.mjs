@@ -78,6 +78,7 @@ export const BLOCKS = {
     ['Starting wood (the Hygiene draw and the purchases\' goods part)', `${f(s.woodWp)} WP`, `wood's lowest point over T1 (the purchases' goods part ${f(s.buyGoods)} WP a week: ${T.PURCHASES[0]} x ${D.cost.row[0][0]} wood)`],
     ['Starting goods (the ration goods drawn: not linen, not herbs)', `${f(s.goodsWp)} WP`, `each good's lowest point over T1: its draw less its maker's work and the quest's goods (the T1 goods by maker, below; the opening Scribe off Lv 1's producers)`],
     ['Starting stock', Object.entries(s.stock).map(([g, n]) => `${n} ${g}`).join(', '), 'at each good\'s value'],
+    ['Goods left at the T1 peak', `${f(D.carryGoods)} WP`, `the T1 surplus column's goods on the level ledger; drawn at Lv ${T.TIER_START[1]} over its weeks (${f(D.carryDraw, 2)} WP a merc-week on top of its row's goods, counted in Lv ${T.TIER_START[1] + 1}'s threshold)`],
     ['Gold at the T1 peak', Math.round(D.carry.goldT1), 'carried into T2: its price is pinned at its middle row, so its early levels need it (the T2 walkthrough); no separate tier-upgrade sink'],
     ['Manpower limit at the start', D.prestige.manpowerBase, 'the Lv 1 row; rung 0 adds ' + D.prestige.rungs[0][1]],
     ['Rooms', D.roomCaps.join(' / '), 'at build, then each tier\'s cap: the manpower row at Lv 2 and at each peak'],
@@ -98,7 +99,7 @@ export const BLOCKS = {
   misc: D => { const m = D.misc, u = D.unknown; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
     ['A tile', `${D.tileGold} gold, each next x the engine's growth`, `the tiles a level asks (one a producer) cost one T1 purchase at Lv ${T.TIER_MID[0]}: ${D.tiles.map(t => `Lv ${t.L} ${t.tile} g a tile, ${f(t.purchases)} purchases a level`).join('; ')}`],
-    ['An Unknown\'s worth', `${u.base} x ${u.perHalfStar}^(half stars over 1★) x (1 + ${u.perLevel} a level) gold`, `about one purchase of its tier (least squares): ${T.UNKNOWN_STAR.map((st, i) => `${st}★ at Lv ${T.TIER_MID[i]} ${Math.round(u.at(st, T.TIER_MID[i]))} (${D.priceGold[i]})`).join(', ')}`],
+    ['An Unknown\'s worth', `${u.base} x ${u.perHalfStar}^(half stars over 1★) x (1 + ${u.perLevel} a level) gold`, `about one purchase of its tier (least squares): ${[1, ...Object.keys(T.RELIC_ANCHORS).map(Number).sort((a, b) => a - b).map(L => T.RELIC_ANCHORS[L].star)].map((st, i) => `${st}★ at Lv ${T.TIER_MID[i]} ${Math.round(u.at(st, T.TIER_MID[i]))} (${D.priceGold[i]})`).join(', ')}`],
     ['Training', `${m.trainXpPerWp} skill XP a point of the Trainer's output; ${m.traineeXp} merc XP a point of the Pit's`, `a Trainer's week buys what a purchase buys: a T2 tier step pays back in ${f(m.trainPayback)} weeks, so a skill level is worth that many weeks of its +1 base WP`],
     ['An injury\'s treatment', `${m.healFee.perLevel} gold a level`, `${pct(T.HEAL_WEEKS)} of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay`],
     ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'one basic need of the five; the T1 walkthrough\'s home cover is 100% (the opening stock), so a company playing the table is never short'],

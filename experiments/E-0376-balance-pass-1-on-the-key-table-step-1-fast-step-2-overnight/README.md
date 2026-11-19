@@ -6,7 +6,7 @@ status: running
 type: sim
 question: Do the numbers derived from the key table (balance.md section 0) make a game that is playable from a new game, and after the overnight step, one that holds its targets in a fast simulation through tier 4?
 verdict:
-decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054]
+decisions: [D-1031, D-1032, D-1042, D-1051, D-1052, D-1053, D-1054, D-1055]
 commit:
 ---
 
@@ -264,6 +264,48 @@ Still open as habits: the auto-player bought no wood or water at its Market with
 - the gold-pay fixtures run with both shares at 0.
 
 The split test pins the goods, materials and gold. The golden was regenerated once (60 weeks on every seed).
+
+### Round 5, the trace audit (Opus, 2026-11-19): every audit item through the derivation, then the one confirming run (D-1055)
+
+The auto-player habits came first (commit b767b0ed0):
+- the Market's build material that the top goal lacks is bought with gold past the reserve;
+- the War Room's Medium quests upgrade is never held back by saving for another goal.
+
+**The audit's items** are in D-1055, each by formula. `--check` clean, `--trace` 0 unsourced, `--doc` rewritten.
+
+The biggest change is the quest's pay. It is now modeled as the engine pays it:
+- the card's level offset;
+- a loss keeping its banked gold ("a loss pays 0" was the table's KISS, Claude's, not a designer ruling);
+- the checks inside the budget;
+- the split on the whole pay;
+- the goods drops' discount bonus;
+- the Unknown drops out of the spendable surplus.
+
+**The paper after it:**
+- **Key rows** (Morale / Prestige / surplus %, Morale WP a merc, Morale to reach):
+  - Lv 1: 136 / 0 / −36, 1.47, 0
+  - Lv 2: 82 / 21 / −3, 1.47, 2
+  - Lv 3: 83 / 17 / 0, 1.96, 7
+  - Lv 6: 58 / 23 / 19, 2.45, 24
+  - Lv 7: 81 / 19 / 0, 4.10, 29
+  - Lv 11: 75 / 25 / 0, 6.89, 60
+  - Lv 16: 70 / 30 / 0, 13.59, 112
+  - Lv 21: 61 / 39 / 0, 22.46, 195
+- **Prices:** T1 0.4 wood + 7 gold, T2 2.2 + 43, T3 22.9 + 458, T4 182.4 + 3,648.
+- **The opening:** 40 gold, 11.5 vegetables, 8.4 water, 9.9 wood.
+- **Medium at Lv 3:** spendable surplus 0.6 WP against 1.9 WP of Unknown drops. The T1 material share is capped at 1, so a T1 quest pays no gold.
+
+**The confirming run** (seed 3, 15 weeks):
+- Weeks 1-3 ran as the paper: all three starters Lv 2 in week 2, rung 0 in week 3.
+- The opening's gold went on the Library, the Mess Hall, the Farm, a water yield and Medium quests by week 2, leaving 5 gold.
+- The quests then paid only goods, wood (15 piled up) and Unknowns. Gold stayed at 5 for 13 weeks, so there was no Contracts Office and no Tavern. Vegetables were out, and Morale sat at 0.1-1.5 under Lv 2's support.
+- Week 15: 4 mercs at Lv 2 (paper: 6 at Lv 4), Prestige 12 / 11 (paper 26 / ~31), gold 5 (paper ~4).
+
+**Reproduced on paper:** the T1 rows' progress is the side incomes alone (the material share at its cap). The side incomes need the Contracts Office, and the office needs gold the opening has already spent. The cause is the Unknown drops: each is worth about one T1 purchase, about 0.8 a week at medium, and they take a T1 quest's surplus.
+
+This is a design question, not a number: fewer or cheaper T1 drops, Unknowns counted as purchases, or the goods part not paid by the quest at T1. No further run.
+
+**Checks:** typecheck clean; suite 952 passed, 71 skipped (fixtures: quest's split and budget sum, policy-winter's gold from the table); golden regenerated once.
 
 ## Verdict
 

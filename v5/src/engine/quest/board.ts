@@ -326,7 +326,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  */
 function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: readonly string[]): void {
   const drops: Drop[] = [];
-  let left = q.budget;
+  let left = Math.max(0, q.budget - checksNet(q)); // D-1055: the checks' expected net first, inside the budget
   if (wanted) { drops.push(wanted); left -= wanted.value; q.targeted = true; }
   const goods = dropGoods(s);
   for (let i = drops.length; i < (P.quest.drops[q.difficulty] ?? 1); i++) {
@@ -339,6 +339,8 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: readonly
   const order = shuffle(s.rng, drops);
   const others = shuffle(s.rng, q.nodes.map((_, i) => i).slice(0, -1));
   order.forEach((d, i) => { q.nodes[i === 0 ? q.nodes.length - 1 : others[i - 1]!]!.drop = d; });
+  // D-1055: the checks are inside the budget at their expected net (a pass's gain at P.quest.checkAt, the odds at the quest's level, less
+  // a fail's stake), taken from the fights' gold, so a quest's expected pay is its budget
   const fights = q.nodes.filter(n => n.kind === 'fight');
   const each = Math.floor(left / fights.length);
   fights.forEach((n, i) => { if (n.kind === 'fight') n.gold = each + (i === fights.length - 1 ? left - each * fights.length : 0); });
@@ -422,7 +424,10 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
   return out;
 }
 
-/** Sum of a quest's drop values and gold: equals its budget as generated (quests.md checklist 4). */
+/** D-1055: a quest's checks at their expected net gold: a pass's gain at P.quest.checkAt (the odds at the quest's level) less a fail's stake. */
+export const checksNet = (q: Quest): number =>
+  Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'check' ? n.pass.amount * P.quest.checkAt - (n.fail.kind === 'shrink' ? n.fail.amount : 0) * (1 - P.quest.checkAt) : 0), 0));
+/** Sum of a quest's drop values, gold and its checks' expected net: equals its budget as generated (quests.md checklist 4; D-1055). */
 export const questValue = (q: Quest): number =>
-  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0);
+  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q);
 export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens

@@ -4,7 +4,7 @@
 // that lost a merc in the first winter without that habit. D-0449 to D-0452 (stage T2's habits): the water source (the Work Yard's
 // water yield) is bought early and the Food and Drink rations are bought at the Market when short, so few mercs leave over Drink.
 import { describe, expect, it } from 'vitest';
-import { awayIds, choices, isHalt, newGame, step } from '../src/engine';
+import { P, awayIds, choices, isHalt, newGame, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding } from '../src/engine/base';
 import type { Ware } from '../src/engine/types';
@@ -94,7 +94,7 @@ describe('W1 review: a maker held back by the leave makers\' gold does not hold 
   for (const seed of [4, 7]) {
     it(`seed ${seed}: with the Hunter's Lodge researched and the leave makers' gold not spare, the herbs are bought and the Lodge waits`, () => {
       let s = newGame({ seed });
-      s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 60;
+      s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.build![0]![1] + 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table)
       const w: Ware = { id: 'm901', kind: 'goods', ticket: null, good: 'herbs', qty: 3, price: 2, sold: false, needsTrader: false, premium: false, small: null };
       s.quest.market = [w];
       const bought: string[] = [];

@@ -199,7 +199,9 @@ function dealCaptive(s: GameState, pay: OfficePay): CaptiveOffer {
   }
   // D-0428 item 6, D-0437 (the price above the Market floor): the floor at the ask of the dearest captive in the pens that could fill it in
   // time (its own star, Unknown level and best BASE skill), else a fresh 1★ captive's from an Unknown at the roster's median level
-  const fills = pens.filter(x => x.skills[skill] && holdsCond(x, cond) && captiveReach(s, x, skill, level) >= level);
+  // E-0376 (D-1046: Survival is common): a common skill is held by every captive with no entry of its own, so a captive that holds the ask now (baseLevel,
+  // as captiveMatches and captiveDear read it) fills it, whatever its training reach
+  const fills = pens.filter(x => holdsCond(x, cond) && (baseLevel(x, skill) >= level || (!!x.skills[skill] && captiveReach(s, x, skill, level) >= level)));
   const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
   const floor = fills.length ? Math.max(...fills.map(x => captiveFloorAt(x, level))) : floorOf(1, levels[Math.floor(levels.length / 2)] ?? 1, level);
   const price = captiveBuyerPrice(floor, !!cond, pay.gold), client = clientOf(s, id), until = s.week + c.captiveWeeks - 1;
