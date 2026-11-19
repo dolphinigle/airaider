@@ -10,7 +10,7 @@ import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
-  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
+  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
   attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
@@ -160,7 +160,7 @@ export function Unknowns({ s, cs, send, act }: ScreenProps) {
           <header className="un-mh">
             <h3 className="k-ptitle">Just met</h3>
             {recruits && <Chip icon="🛏" n={Math.max(0, freeRooms(s))} text="free" tone={freeRooms(s) > 0 ? 'plain' : 'bad'} tip={['Free Dormitory rooms', freeRooms(s) > 0 ? 'a hire takes one' : housingFull(s, 'room')]} />}
-            {recruits && <Chip icon="👥" text={manpowerView(s).text} tone={manpowerFits(s, 'merc') ? 'plain' : 'bad'} tip={['Manpower', manpowerView(s).breakdown, 'a hire takes 1', manpowerFits(s, 'merc') ? null : 'a hire goes over the limit: see the line below']} />}
+            {recruits && <Chip icon="👥" text={manpowerView(s).text} tone={manpowerFits(s, 'merc') ? 'plain' : 'bad'} tip={['Manpower', manpowerView(s).breakdown, 'a hire takes 1', nextManpowerText(manpowerView(s).next) || null, manpowerFits(s, 'merc') ? null : 'a hire goes over the limit: see the line below']} />}
             {captives && <Chip icon="⛓" n={Math.max(0, freePens(s))} text="free" tone={freePens(s) > 0 ? 'plain' : 'bad'} tip={['Free pens', `${ro.pens.length}/${penCap(s)} held`, freePens(s) > 0 ? 'a keep takes one' : pensFull(s)]} />}
           </header>
           {recruits && joinBlock(s, 'merc') && <p className="warnline" data-testid="hire-block">{joinBlock(s, 'merc')}</p>}

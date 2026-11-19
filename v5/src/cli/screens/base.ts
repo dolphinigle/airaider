@@ -12,7 +12,7 @@ import {
   choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
-  supported, placeBuys, placeBuyName,
+  supported, placeBuys, placeBuyName, ladderView,
 } from '../../engine/index';
 import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
@@ -376,19 +376,38 @@ const STOCK: Render = s => {
   return out;
 };
 
-const PRESTIGE: Render = s => {
+/**
+ * The ladder (the GUI's Prestige screen ladder, text parity; `show ladder` prints it alone): every rung paid (✓, what it paid, the
+ * week), Prestige held, the next rung (▶) and the ones ahead with what each pays; a rung that adds manpower carries
+ * "👥 +2 → limit 9"; the company's standings as headers where they change.
+ */
+export function ladderLines(s: GameState): string[] {
+  const v = ladderView(s), mp = v.manpower, out = [`The ladder (standing: ${v.standing})`, v.summary,
+    mp ? `👥 New manpower at ◆${mp.at}: +${mpText(mp.adds)}, limit ${mpText(v.limit)} → ${mpText(mp.limit)} (${r1(mp.left)} Prestige to go, ${mp.rungs === 1 ? 'the next rung' : `${mp.rungs} rungs up`})` : `👥 No rung left on the ladder adds manpower (limit ${mpText(v.limit)})`];
+  for (const r of v.rows) {
+    if (r.state === 'next') out.push(`  ● ◆${r1(v.held)} held now · 🏅 ${v.standing}`);
+    if (r.standing) out.push(`  🏅 ${r.standing}${r.state === 'paid' ? '' : ` (at ◆${r.at})`}`);
+    const mark = r.state === 'paid' ? '✓' : r.state === 'next' ? '▶' : '·';
+    const when = r.state === 'paid' ? (r.week != null ? `paid week ${r.week}` : 'paid') : `${r1(r.left)} to go`;
+    out.push(`    ${mark} ◆${r.at} ${r.prize ? '🎁 ' : ''}${r.reward}${r.manpower > 0 ? ` · 👥 +${mpText(r.manpower)} → limit ${mpText(r.limit)}` : ''} · ${when}`);
+  }
+  return out;
+}
+
+const PRESTIGE: Render = (s, view) => {
+  if (view?.[0] === 'ladder') return ladderLines(s);
   const p = prestigeBreakdown(s);
   return [
     'Prestige sources',
     `Standing: ${standingOf(s).name}, ${standingOf(s).height}`, // D-0629
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
-    // D-0815: the ladder's rungs around the next, each with what it adds to the manpower limit (the GUI's rung marks)
-    `Ladder: ${prestigeBar(s).rungs.map(r => `◆${r.at} ${r.reward}, ${manpowerWords(r.manpower)} (to ${mpText(r.limit)})${r.paid ? ' [paid]' : ''}`).join(' · ')}`,
     `${manpowerView(s).text} (${manpowerView(s).breakdown})`,
     ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
     'Source: held now → expected after this week',
     ...p.sources.flatMap(x => [`  ${x.name}: ${r1(x.now)} → ${r1(x.expected)}`, ...x.details.map(d => `    ${d.name}: ${d.now == null ? '–' : r1(d.now)} → ${r1(d.expected)}`)]),
     'Current sources are from the last recount; expected sources use this week’s Jobs. Figures are rounded; held rounds down after summing. A dash means old-save detail becomes available at the next recount.',
+    '',
+    ...ladderLines(s), // the GUI's ladder under the source tiles
   ];
 };
 

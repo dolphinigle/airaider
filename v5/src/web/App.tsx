@@ -28,7 +28,7 @@ import { Needs } from './screens/Needs';
 import { Stock } from './screens/Stock';
 import { Market } from './screens/Market';
 import { Research } from './screens/Research';
-import { Prestige } from './screens/Prestige';
+import { Prestige, askLadder } from './screens/Prestige';
 import { Training } from './screens/Training';
 import { Contracts } from './screens/Contracts';
 import { WeekPlan } from './screens/WeekPlan';
@@ -215,6 +215,7 @@ export function App() {
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
+        onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}

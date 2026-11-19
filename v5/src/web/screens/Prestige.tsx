@@ -3,15 +3,16 @@
 // with their prizes, the next one lit), the key number ◆ free, and a tile per Prestige source from prestigeBreakdown (its building's
 // picture, the amount, a ▲ chip when this week's projection differs) with its detail rows in the tip.
 
-import { useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import type { GameState } from '../../engine/types';
-import { RESOURCE_GLYPH, manpowerWords, mpText, prestigeBar, prestigeBreakdown, standingOf, type PrestigeBar } from '../../engine/index';
+import { RESOURCE_GLYPH, ladderView, manpowerWords, mpText, nextManpowerText, prestigeBar, prestigeBreakdown, standingOf, type LadderRow, type PrestigeBar } from '../../engine/index';
 import { buildingImg, findChoice } from '../look';
 import { Badge, Chip, Delta, Gauge, Panel, num, tip } from '../kit';
 import { ScreenHead } from './common';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './needs.css';
+import './ladder.css';
 
 const P_ICON = RESOURCE_GLYPH.prestige;
 /** The breakdown's group sources and their icons (every other source is a building, shown by its picture). */
@@ -68,6 +69,62 @@ function Rungs({ pb, max }: { pb: PrestigeBar; max: number }) {
   );
 }
 
+// ------------------------------------------------------------ the Ladder (the designer, 2026-11-20: "need a dedicated ui for prestige
+// tiers, so you can see what are the future tiers, past tiers youve unlocked", "and make it clear when you can get new manpower"):
+// every rung paid (✓, what it paid, the week), Prestige held, the rungs ahead with what each pays and the manpower it adds; the
+// standings as section headers. ladderView is the text UI's `show ladder` too.
+
+/** The top bar's manpower figure asks for the ladder: the Prestige screen scrolls to it once it shows. */
+let ladderWanted = false;
+export function askLadder(): void {
+  ladderWanted = true;
+  const el = document.querySelector('[data-testid="ladder"]');
+  if (el) { ladderWanted = false; el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}
+const PAST_SHOWN = 3; // the paid rungs shown before "show earlier"
+
+function LadderLine({ r }: { r: LadderRow }) {
+  return (
+    <li className={`ld-row ${r.state}${r.prize ? ' prize' : ''}`} data-testid="ladder-rung">
+      <span className="ld-main">
+        <span className="ld-mark" aria-hidden="true">{r.state === 'paid' ? '✓' : r.state === 'next' ? '▶' : ''}</span>
+        <b className="ld-at"><span className="pr-dia" aria-hidden="true">{P_ICON}</span>{r.at}</b>
+        <span className="ld-ic" aria-hidden="true">{r.prize ? '🎁' : r.icon}</span>
+        <span className="ld-reward">{r.reward}</span>
+      </span>
+      <span className="ld-tail">
+        {r.manpower > 0 && <span className="ld-mp" data-testid="ladder-manpower-badge">👥 +{mpText(r.manpower)} → limit {mpText(r.limit)}</span>}
+        <span className="ld-when">{r.state === 'paid' ? (r.week != null ? `paid week ${r.week}` : 'paid') : `${num(r.left)} to go`}</span>
+      </span>
+    </li>
+  );
+}
+
+function Ladder({ s }: { s: GameState }) {
+  const v = ladderView(s), [all, setAll] = useState(false);
+  useEffect(() => { if (ladderWanted) { ladderWanted = false; document.querySelector('[data-testid="ladder"]')?.scrollIntoView({ block: 'start' }); } }, []);
+  const hidden = all ? 0 : Math.max(0, v.paid - PAST_SHOWN), mp = v.manpower;
+  const items: ReactNode[] = [];
+  for (const r of v.rows) {
+    if (r.index < hidden) continue;
+    if (r.state === 'next') items.push(
+      <li key="held" className="ld-held" data-testid="ladder-held"><span className="ld-mark" aria-hidden="true">●</span>
+        <b className="ld-at"><span className="pr-dia" aria-hidden="true">{P_ICON}</span>{num(v.held)}</b><span>held now · 🏅 {v.standing}</span></li>);
+    if (r.standing) items.push(<li key={`st${r.index}`} className={`ld-stand ${r.state}`}>🏅 {r.standing}{r.state === 'paid' ? '' : ` at ${P_ICON}${r.at}`}</li>);
+    items.push(<LadderLine key={r.index} r={r} />);
+  }
+  return (
+    <Panel className="ld" icon="🪜" title="The ladder" testid="ladder" right={<span className="ld-standing">🏅 {v.standing}</span>}>
+      <p className="ld-sum" data-testid="ladder-summary">{v.summary}</p>
+      <p className={`ld-mpnext${mp ? '' : ' none'}`} data-testid="ladder-manpower">
+        {mp ? <>👥 New manpower at <b>{P_ICON}{mp.at}</b>: +{mpText(mp.adds)}, limit {mpText(v.limit)} → {mpText(mp.limit)} · {num(mp.left)} Prestige to go{mp.rungs > 1 ? `, ${mp.rungs} rungs up` : ', the next rung'}</> : <>👥 No rung left on the ladder adds manpower (limit {mpText(v.limit)})</>}
+      </p>
+      {hidden > 0 && <button type="button" className="btn small ld-more" data-testid="ladder-earlier" onClick={() => setAll(true)}>Show {hidden} earlier rung{hidden === 1 ? '' : 's'} paid</button>}
+      <ol className="ld-list">{items}</ol>
+    </Panel>
+  );
+}
+
 export function Prestige({ s, cs, send }: ScreenProps) {
   const pb = prestigeBar(s), p = prestigeBreakdown(s), g = pb.next;
   const top = Math.max(...pb.rungs.map(r => r.at), pb.held, pb.projected, 1);
@@ -101,7 +158,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
         <div className={`pr-next${g.prize ? ' prize' : ''}`} data-testid="next-rung">
           <span className="pr-gift" aria-hidden="true">{g.prize ? '🎁' : '◇'}</span>
           <b className="pr-dia">{P_ICON}{g.at}</b><span>{g.reward}</span>
-          <span className="pr-man" data-testid="next-rung-manpower">👥 {manpowerWords(g.manpower)} (to {mpText(g.limit)})</span>
+          <span className="pr-man" data-testid="next-rung-manpower">👥 {g.manpower > 0 ? `${manpowerWords(g.manpower)} (to ${mpText(g.limit)})` : nextManpowerText(ladderView(s).manpower) || 'no more manpower on the ladder'}</span>
           <span className="pr-left" {...tip(['To go', `now ${num(g.left)}`, `after this week ${num(after)}`])}>{after > 0 ? `${num(after)} to go after this week` : 'reached this week'}</span>
           {g.next && <span className="pr-later" {...tip(['Next big prize', `${P_ICON}${g.next.at}: ${g.next.reward}`])}>🎁 {P_ICON}{g.next.at}</span>}
         </div>
@@ -116,6 +173,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
         )}
         {sources.map(x => <SourceTile key={x.name} s={s} x={x} cs={cs} send={send} />)}
       </div>
+      <Ladder s={s} />
       <Rest cs={cs} send={send} handled={['open']} />
     </section>
   );

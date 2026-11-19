@@ -1,0 +1,33 @@
+/* ---------------------------------------------------------------- Prestige: the ladder (every rung paid, held, the rungs ahead) */
+.ld { gap: var(--s2); scroll-margin-top: var(--res-top, 64px); }
+.ld-standing { font-weight: 700; }
+.ld-sum { margin: 0; font: 700 var(--t-md) var(--body); overflow-wrap: anywhere; }
+.ld-mpnext { margin: 0; padding: var(--s2) var(--s3); border: 1px solid var(--ok); border-radius: var(--r); background: var(--ok-soft); color: var(--ink);
+  font: 600 var(--t-sm) var(--body); overflow-wrap: anywhere; }
+.ld-mpnext.none { border-color: var(--hair); background: var(--card); color: var(--muted); }
+.ld-mpnext b { font-family: var(--mono); color: var(--prestige); }
+.ld-more { align-self: flex-start; justify-self: start; }
+.ld-list { list-style: none; margin: 0; padding: 0 0 0 var(--s2); display: grid; gap: 2px; border-left: 3px solid var(--hair); }
+.ld-row, .ld-held { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s2); padding: var(--s1) var(--s2); border-radius: var(--r-sm);
+  font: 600 var(--t-sm) var(--body); color: var(--ink); min-width: 0; }
+.ld-main { display: flex; align-items: baseline; gap: var(--s2); flex: 1 1 18em; min-width: 0; }
+.ld-tail { display: flex; align-items: baseline; gap: var(--s2); margin-left: auto; }
+.ld-mark { width: 1.2em; flex: none; text-align: center; font-weight: 700; }
+.ld-at { min-width: 4.2em; font-family: var(--mono); }
+.ld-ic { font-family: "Game Emoji", var(--body); }
+.ld-reward { flex: 1 1 10em; min-width: 0; overflow-wrap: anywhere; }
+.ld-mp { padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--ok-soft); border: 1px solid var(--ok); color: var(--ok); font-weight: 700; white-space: nowrap; }
+.ld-when { color: var(--muted); font-family: var(--mono); font-size: var(--t-xs); white-space: nowrap; }
+.ld-row.paid { color: var(--muted); }
+.ld-row.paid .ld-mark { color: var(--ok); }
+.ld-row.prize .ld-reward { font-weight: 700; }
+.ld-row.next { background: var(--focus); box-shadow: var(--sh1); }
+.ld-row.next .ld-when { color: var(--ink); }
+.ld-held { background: var(--sunk); border: 1px dashed var(--prestige); color: var(--prestige); }
+.ld-held span:last-child { color: var(--ink); }
+.ld-stand { margin-top: var(--s2); padding: var(--s1) var(--s2); font: 700 var(--t-sm) var(--display); color: var(--ink); border-bottom: 1px solid var(--hair); }
+.ld-stand.paid { color: var(--muted); }
+@media (max-width: 700px) {
+  .ld-at { min-width: 0; }
+  .ld-tail { margin-left: calc(1.2em + var(--s2)); }
+}

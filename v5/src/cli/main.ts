@@ -20,6 +20,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
+       cli show ladder                       the Prestige ladder: rungs paid, Prestige held, the rungs ahead and the manpower each adds
        cli show research [<building>|look <id>|want <goal>|map|upkeep]   Research: Ready now and the lanes, a building's tree, one node, I want more, the map, the Prestige upkeep
        cli do <id or number...>              apply choices in a row, then show (End week asks first: 'do end' shows the week's summary, 'do end yes' ends it)
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
@@ -117,9 +118,10 @@ async function main(): Promise<void> {
       return;
     case 'show': {
       s = load(path);
-      const name = rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
+      // `show ladder`: the Prestige screen's ladder alone (every rung paid, held, the rungs ahead and the manpower each adds)
+      const name = rest[0] === 'ladder' ? 'prestige' : rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
       // D-0462 item 8: `show research <building|look|want|map|upkeep>`: a render filter for the text view, not engine state
-      const view = name === 'research' && rest.length > 1 ? rest.slice(1) : undefined;
+      const view = name === 'research' && rest.length > 1 ? rest.slice(1) : rest[0] === 'ladder' ? ['ladder'] : undefined;
       if (name && name !== s.screen.name) {
         const t = await openByName(s, name, (x, c) => play(x, c, false));
         if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }

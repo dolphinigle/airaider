@@ -10,7 +10,7 @@
 
 import { P } from '../params';
 import type { GameState, Merc } from '../types';
-import { manpowerAt, rungAt, rungsPaid } from './ladder';
+import { manpowerAt, rungAt, rungManpower, rungsPaid } from './ladder';
 import { buildingWp, figText, staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
 import { housingFull } from './actions';
@@ -54,6 +54,20 @@ export function manpowerRung(s: GameState, kind?: ManKind, need = kind ? manpowe
   while (manpowerLimit(s, k + 1) + EPS < need && k < paid + 400) k++;
   return { at: rungAt(k), limit: manpowerLimit(s, k + 1), rungs: k + 1 - paid };
 }
+/** The next rung not yet paid that adds manpower to the limit (most rungs add none): its place on the ladder, its Prestige level, how
+ *  far held is from it, what it adds, the limit after it and how many rungs away it is; null when no rung left adds any. */
+export interface ManpowerNext { index: number; at: number; left: number; adds: number; limit: number; rungs: number }
+export function nextManpower(s: GameState): ManpowerNext | null {
+  const paid = rungsPaid(s), end = Math.max(paid, P.prestige.ladder.rungs.length) + 1; // past the table every rung adds the last row's
+  for (let k = paid; k < end; k++) {
+    if (rungManpower(k) <= EPS) continue;
+    return { index: k, at: rungAt(k), left: Math.max(0, rungAt(k) - s.base.prestige.held), adds: rungManpower(k), limit: manpowerLimit(s, k + 1), rungs: k + 1 - paid };
+  }
+  return null;
+}
+/** The next manpower in words, both UIs: "next +2 at ◆98 (limit → 9)"; '' when no rung left adds any. */
+export const nextManpowerText = (n: ManpowerNext | null): string => (n ? `next +${mpText(n.adds)} at ◆${n.at} (limit → ${mpText(n.limit)})` : '');
+
 /** The way back under the limit, both UIs: the rung that brings `need` within, or dismissing a merc (selling a thrall). */
 function wayBack(s: GameState, need: number, kind: 'merc' | 'both'): string {
   const r = manpowerRung(s, undefined, need);
@@ -94,16 +108,16 @@ export interface ManpowerView {
   over: number;            // D-0840: points over the limit (0 within)
   lost: number;            // D-0840: the levels everyone's Morale (Terror) supports fewer (0 within)
   cost: string;            // D-0840: "everyone −3 levels" while over, else ''
-  next: { at: number; limit: number }; // the next rung and the limit after it
+  next: ManpowerNext | null; // the next rung that adds manpower (most add none) and the limit after it; null when none is left
   text: string;            // "Manpower 13.5 / 15.5", and while over ": everyone −3 levels"
   breakdown: string;       // "mercs 10, thralls 3 x 0.5"
 }
 /** The top bar's figures, both UIs. */
 export function manpowerView(s: GameState): ManpowerView {
   const used = manpowerUsed(s), limit = manpowerLimit(s), mercs = s.roster.mercs.length, thralls = s.roster.thralls.length, share = P.base.thrallHousing;
-  const r = manpowerRung(s), lost = levelsLostAt(used, limit), cost = lost ? `everyone −${lost} level${lost === 1 ? '' : 's'}` : '';
+  const lost = levelsLostAt(used, limit), cost = lost ? `everyone −${lost} level${lost === 1 ? '' : 's'}` : '';
   return {
-    used, limit, mercs, thralls, share, full: !manpowerFits(s, 'merc'), over: Math.max(0, used - limit), lost, cost, next: { at: r.at, limit: r.limit },
+    used, limit, mercs, thralls, share, full: !manpowerFits(s, 'merc'), over: Math.max(0, used - limit), lost, cost, next: nextManpower(s),
     text: `Manpower ${mpText(used)} / ${mpText(limit)}${cost ? `: ${cost}` : ''}`, breakdown: `mercs ${mercs}, thralls ${thralls} x ${mpText(share)}`,
   };
 }
@@ -114,7 +128,7 @@ export function limitLines(s: GameState): string[] {
   return [
     `Mercs ${v.mercs} of ${d ? `${d.rooms.length} rooms` : 'no rooms (build the Dormitory)'}`,
     `Thralls ${v.thralls} of ${q ? `${q.rooms.length} cells` : `no cells (build the ${PRISON})`}`,
-    `Manpower ${mpText(v.used)} of ${mpText(v.limit)} (${v.breakdown}); the next Prestige rung (◆${v.next.at}) raises it to ${mpText(v.next.limit)}${v.cost ? `; over the limit: ${v.cost}` : ''}`,
+    `Manpower ${mpText(v.used)} of ${mpText(v.limit)} (${v.breakdown})${v.next ? `; ${nextManpowerText(v.next)}` : ''}${v.cost ? `; over the limit: ${v.cost}` : ''}`,
   ];
 }
 

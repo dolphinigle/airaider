@@ -156,6 +156,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
       if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
+    (p.paidLog ??= [])[k] = { week: s.week, reward: r.text }; // the Ladder view's past rungs: the week and what it paid
     const text = `Prestige ${r.at} reached: ${r.text}${where}. The manpower limit rises to ${Math.round(limitAfter(k) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });

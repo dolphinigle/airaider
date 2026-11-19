@@ -17,7 +17,8 @@ import { arsenalE } from '../quest/items';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
-import { controlView } from '../base/manpower';
+import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
+import { standingAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { previewWeek, projectHome, stockView, unmetByNeed, type HomeProjection, type WeekPreview } from './index';
@@ -530,6 +531,47 @@ export function prestigeBar(s: GameState): PrestigeBar {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
     dims: pp.entries.filter(e => !e.disabled && e.eff < 1 - EPS).map(e => ({ label: e.label, eff: e.eff })), rungs, next: nextRung(s),
   };
+}
+
+// ------------------------------------------------------------ the Ladder view: every rung paid, Prestige held, the rungs ahead
+
+/** One rung on the Ladder view. `standing`: the company's standing paying it brings, when it changes there (the section header). */
+export interface LadderRow {
+  index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean;
+  state: 'paid' | 'next' | 'ahead';
+  week: number | null;     // a paid rung: the week it paid (null on an older save that kept no record)
+  left: number;            // Prestige held still needs to reach it (0 once paid)
+  manpower: number; limit: number; // what it adds to the manpower limit, and the limit once it is paid (D-0815)
+  standing: string | null;
+}
+export interface LadderView {
+  held: number; paid: number; standing: string;
+  used: number; limit: number;   // manpower used and the limit now
+  manpower: ManpowerNext | null; // the next rung that adds manpower; null when none is left
+  rows: LadderRow[];             // every rung paid, oldest first, then the next and the ones ahead (at least to the next manpower rung)
+  summary: string;               // "Prestige held ◆24 · next rung ◆26 (2 to go) · next manpower: +2 at ◆98 (limit → 9)"
+}
+/** The rungs past the next one the Ladder view shows (more when the next rung that adds manpower is further). */
+export const LADDER_AHEAD = 12;
+/** Both UIs' Ladder view (the Prestige screen's ladder, `show ladder`): the ladder's own data, read; no rule of its own. */
+export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
+  const held = s.base.prestige.held, paid = rungsPaid(s), log = s.base.prestige.paidLog ?? [], mp = nextManpower(s);
+  const firstWeek = (at: number): number | null => s.history.find(h => h.prestigeHeld >= at)?.week ?? null; // an older save's fallback
+  const last = Math.max(paid + ahead, mp ? mp.index : 0);
+  const rows: LadderRow[] = [];
+  for (let k = 0; k <= last; k++) {
+    const r = rungFor(s, k), done = k < paid, before = standingAt(k), after = standingAt(k + 1);
+    rows.push({
+      index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, prize: r.prize,
+      reward: done ? log[k]?.reward ?? r.text : k === paid && r.note ? `${r.text} (${r.note})` : r.text, // a gated prize's note with the next rung only (as nextRung)
+      state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? firstWeek(r.at) : null,
+      left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k),
+      standing: after.index !== before.index ? after.name : null,
+    });
+  }
+  const next = rows[paid]!;
+  const summary = `Prestige held ◆${n1(held)} · next rung ◆${next.at} (${n1(next.left)} to go) · ${mp ? `next manpower: +${mpText(mp.adds)} at ◆${mp.at} (limit → ${mpText(mp.limit)})` : 'no more manpower on the ladder'}`;
+  return { held, paid, standing: standingAt(paid).name, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, rows, summary };
 }
 
 // ------------------------------------------------------------ a cost as chips (ui-language.md section 3 "Cost")
