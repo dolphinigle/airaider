@@ -49,20 +49,7 @@ export interface Quest {
   goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
   elite?: EliteMod;        // D-0982: a nightmare quest's one elite mod (softened by its T4 item, never removed)
   itemDrop?: Item;         // D-0996: a hard or nightmare quest's consumable, banked on a win (on top of the pay)
-  pay?: QuestPay;          // the card's whole reward for a full win (its kind, gold, materials), set when the card is made (quest/pay.ts cardPay); absent: split when read
 }
-
-/**
- * A card's reward for a full win, before the squad's CHA and traits (the designer, 2026-11-20: the card says it all, e.g. "50 gold,
- * 3 wood"; some cards all gold, some gold and materials, most at least half gold): `kind`, dealt when the card is made; `gold`;
- * `materials`, its tier's build materials (good -> units). `of`: the card's fights' gold the reward stands for (before omens): a run
- * pays its banked gold's share of it (quest/pay.ts).
- */
-export type RewardKind = 'gold' | 'materials';
-export interface QuestPay { kind: RewardKind; of: number; gold: number; materials: Record<string, number> }
-
-/** A run's reward as banked: `share` of the card's reward (its banked gold over the card's), × `cha` (the squad's CHA and traits). */
-export interface RunPay { share: number; cha: number; gold: number; materials: Record<string, number> }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
 export interface QuestDeal {
@@ -140,8 +127,10 @@ export interface Run {
   dialogue?: Record<string, EncounterDialogue>; // D-0358: selected nodes; optional for older saves
   facts?: NodeFacts[];     // D-0599: each node's facts as it played (flavor only)
   foreseen?: Foreseen;     // D-0599: the run as foreseen at departure (the second run call's input); absent on the foreseeing copy
-  paid?: number | null;    // gold paid home at banking: the banked share of the card's gold × the squad's CHA and traits (D-0298); the Reward screen
-  payout?: RunPay;         // the card's reward as paid at banking (its gold is `paid`), the drops apart (`banked`)
+  paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
+  // the gold's steps at banking (the Reward screen's tip): paid = banked.gold × omens (Favourable Omens, D-0406) × cha (the squad's CHA
+  // and traits, D-0298); the drops come home whole, as dealt
+  payout?: { cha: number; omens: number };
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
   intro?: SpeechLine[]; // D-1075: the squad's words on the quest as it sets out (the plan-time call's; absent: the stock lines)
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)

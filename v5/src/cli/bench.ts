@@ -14,7 +14,7 @@ import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '..
 import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
 import { goodValue, isDread, isProduction, itemDrawShare, itemPoints, rationDraw, needItems } from '../engine/base/tree';
-import { controlShare, defianceSum, freeCells, freeRooms, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, runGoods, supported } from '../engine/index'; // D-0813: the manpower table
+import { controlShare, defianceSum, freeCells, freeRooms, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -339,7 +339,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     // goods bought (the Market) count as goods income, like what is made (balance.md §2: the currency's income)
     if (after.history.length === hist) {
       for (const [g, n] of Object.entries(after.stock)) if (n > (stock0[g] ?? 0)) gained[g] = (gained[g] ?? 0) + n - (stock0[g] ?? 0);
-    } else for (const [g, n] of Object.entries(after.quest.run ? runGoods(after.quest.run) : {})) gained[g] = (gained[g] ?? 0) + n; // and the quest's goods (drops, the reward's goods and materials)
+    } else for (const [g, n] of Object.entries(after.quest.run?.banked.goods ?? {})) gained[g] = (gained[g] ?? 0) + n; // and quest drops
     s = after;
     if (s.history.length > hist) {
       for (const p of sanity(s)) if (errors.length < 10) errors.push(`week ${s.history.at(-1)!.week}: ${p}`);

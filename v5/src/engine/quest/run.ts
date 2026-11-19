@@ -8,7 +8,6 @@ import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, R
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightInput, fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
 import { BATTLE_ITEM } from '../data';
-import { bankedPay, payOf, payShare, payShort, payText, scalePay, type PayPart } from './pay';
 import { giveItem, itemLabel } from '../inventory';
 import { answers, packAtDeparture, packCost } from './items';
 import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
@@ -133,7 +132,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     }
     run.fightsWon++;
     run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won
-    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${partText(s, run, node.gold)}.${healed.length ? ` Patched up after it: ${healed.join(', ')}.` : ''}`);
+    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${node.gold} gold.${healed.length ? ` Patched up after it: ${healed.join(', ')}.` : ''}`);
     bankDrop(run, node.drop, ev);
   } else if (res.outcome === 'wipe') {
     run.result = 'wipe';
@@ -192,8 +191,8 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
   const out = passed ? node.pass : node.fail;
   let what: string;
-  if (out.kind === 'grow') { run.banked.gold += out.amount; what = `reward +${partText(s, run, out.amount)}`; }
-  else if (out.kind === 'shrink') what = `reward −${partText(s, run, shrink(run, out.amount))}`;
+  if (out.kind === 'grow') { run.banked.gold += out.amount; what = `reward +${out.amount} gold`; }
+  else if (out.kind === 'shrink') what = `reward −${shrink(run, out.amount)} gold`;
   else { run.result = 'failed'; what = 'the quest fails'; }
   // the Reward screen's checks summary, from the values above (no rule reads it, no rng draw)
   (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed' });
@@ -230,40 +229,33 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   // quests.md Open details (Claude's reading, E-0039 r4): a wipe keeps what was banked, gold and drops; the
   // injuries are the price (v4's 20% gold and lost drops made one bad fight cost the whole week)
   if ((run.result as Run['result']) === 'wipe') run.log.push('The squad is wiped out.');
-  if (run.result) endLine(s, run, ev);
+  if (run.result) endLine(run, ev);
 }
 
-/** An amount of the card's gold on the line as its share of the card's reward, in words ("15 gold, 1 wood"). */
-const partText = (s: GameState, run: Run, amount: number): string => { const card = payOf(s, run.quest); return payShort(scalePay(card, payShare(card, amount))); };
-
-function endLine(s: GameState, run: Run, ev: GameEvent[]): void {
-  const got = bankedPay(s, run);
-  const text = `Quest over: ${run.result}, ${payShort(got)} banked (before the squad's CHA), ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
+function endLine(run: Run, ev: GameEvent[]): void {
+  const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
   run.log.push(text);
-  ev.push({ t: 'questEnd', result: run.result!, gold: got.gold, text });
+  ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });
 }
 
 /**
- * Step 1: bank the ended run: the banked share of the card's reward (quest/pay.ts: its gold and build materials, both stated on the
- * card; a full win's share is 1, a check's gain or stake moves it) × the squad's CHA and trait factor (D-0298) on gold and materials
- * alike; the drops to stock and the roster as they are.
+ * Step 1: bank the ended run: the gold banked × Favourable Omens (D-0406) × the squad's CHA and trait factor (D-0298); the drops as
+ * dealt and banked node by node (the card's material slots and Unknowns, whole, the designer 2026-11-20) to stock and the roster.
  */
 export function bankRun(s: GameState, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || !run.result || run.paid != null) return;
-  const card = payOf(s, run.quest), share = payShare(card, run.banked.gold), cha = goldMult(living(s, run));
-  // a card with no gold on the line (all drops) pays a check's gain as plain gold × omens
-  const part: PayPart = card.of > 0 ? scalePay(card, share * cha) : { gold: Math.round(run.banked.gold * cha * (run.quest.goldMult ?? 1)), materials: {} };
-  run.paid = part.gold;
-  run.payout = { share, cha, ...part };
-  s.gold += part.gold;
-  for (const g of [part.materials, run.banked.goods]) for (const [x, n] of Object.entries(g)) s.stock[x] = (s.stock[x] ?? 0) + n;
+  const cha = goldMult(living(s, run)), omens = run.quest.goldMult ?? 1, paid = Math.round(run.banked.gold * cha * omens);
+  run.paid = paid;
+  run.payout = { cha, omens };
+  s.gold += paid;
+  for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
   for (const t of run.banked.tickets) prepareUnit(s, t); // D-0721: rolled at departure already; nothing new
   for (const it of run.banked.items ?? []) giveItem(s, it); // D-0996: the quest's consumable
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
-  ev.push({ t: 'info', text: `Quest rewards banked: ${payText(part)}${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}${(run.banked.items ?? []).map(i => `, ${itemLabel(i)}`).join('')}.` });
+  ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}${(run.banked.items ?? []).map(i => `, ${itemLabel(i)}`).join('')}.` });
   // D-0426 item 4: a rare Unknown come home (a material one, a high-star recruit or captive) gets its moment (the Reward screen shows it too)
   for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
 }

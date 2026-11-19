@@ -6,32 +6,14 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, placeBuys, placeBuyName, type GoodLine, type PayPart, type SlotFit } from '../../engine/index';
+import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, placeBuys, placeBuyName, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Stars, type Send } from '../ui';
-import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, num, tip } from '../kit';
+import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
-
-/** The tip line on a quest reward's materials (the designer, 2026-11-20: the card states the whole reward). */
-export const PAY_GOODS_TIP = 'build materials, part of the reward';
-/**
- * A quest's reward as chips (engine quest/pay.ts): the gold big, then its build materials (a materials card's), each with its icon and
- * units, written (never hover-only). `goldClass` styles the gold (the poster's, the squad panel's); `goldTip` its tip.
- */
-export function PayChips({ p, goldClass = 'qb-gold', goldTip, goldTestid = 'pay-gold', size = 'sm' }: { p: PayPart; goldClass?: string; goldTip?: (string | null)[]; goldTestid?: string; size?: 'sm' | 'md' }) {
-  return (
-    <span className="qb-pay" data-testid="pay">
-      <span className={goldClass} data-testid={goldTestid} {...tip(goldTip ?? ['Gold', `🪙 ${p.gold}`])}><span aria-hidden="true">🪙</span>{num(p.gold)}</span>
-      {Object.entries(p.materials).map(([g, n]) => (
-        <span key={g} className="qb-paygood" data-testid="pay-good" data-good={g}>
-          <Chip size={size} icon={<GoodIcon good={g} />} n={n} tip={[`${num(n)} ${g}`, PAY_GOODS_TIP]} />
-        </span>))}
-    </span>
-  );
-}
 
 /** A quest's family Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2, the Resist with its star. */
 export function TypeChips({ q }: { q: Quest }) {

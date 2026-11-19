@@ -237,11 +237,10 @@ describe('D-1006: the War Room ladder; D-1001: easy cards carry items; D-1002: t
     expect(answers(s, e, BATTLE_ITEMS[0]!)).toBeDefined();
     expect(P.items.easySlots).toBe(true);
   });
-  it('the text UI\'s tally line sums what the run banked so far: the card\'s reward banked, the drops, each consumable with its rarity', () => {
+  it('the text UI\'s tally line sums what the run banked so far: gold, goods, each Unknown, each consumable with its rarity', () => {
     const s = mediumGame(6);
-    const quest = { ...s.quest.board[0]!, pay: { kind: 'materials', of: 200, gold: 50, materials: { wood: 2 } } }; // 140 of 200 banked: 70%
-    const run = { quest, banked: { gold: 140, goods: { hides: 3 }, tickets: [], items: [{ kind: 'tome', star: 1 }] } } as unknown as NonNullable<GameState['quest']['run']>;
-    expect(tallyLine(s, run)).toBe(`== GAINED SO FAR: 35 gold + 1.4 wood + 3 hides + ${itemLabel({ kind: 'tome', star: 1 })} (${rarityWord({ kind: 'tome', star: 1 })}) ==`);
+    const run = { banked: { gold: 140, goods: { hides: 3 }, tickets: [], items: [{ kind: 'tome', star: 1 }] } } as unknown as NonNullable<GameState['quest']['run']>;
+    expect(tallyLine(run)).toBe(`== GAINED SO FAR: 140 gold + 3 hides + ${itemLabel({ kind: 'tome', star: 1 })} (${rarityWord({ kind: 'tome', star: 1 })}) ==`);
     expect(s.quest.board.length).toBe(3);
   });
 });

@@ -9,11 +9,11 @@ import { useEffect, useState } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, payOf, payShare, scalePay, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE } from '../../engine/index';
+import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
-import { HireBtn, PAY_GOODS_TIP, Rest } from './parts';
+import { HireBtn, Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import { NamedTraits } from './common';
 import type { ScreenProps } from './props';
@@ -23,12 +23,7 @@ import { SkillIcon } from '../SkillIcon';
 import { SkillXpBlock } from './SkillXpBlock';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
-/** A check's gain or stake as its share of the card's reward (quest/pay.ts), as the board's path tip writes it. */
-const outcome = (s: GameState, o: { kind: string; amount: number }): string => {
-  if (o.kind === 'fail') return 'the quest ends';
-  const card = payOf(s, s.quest.run!.quest), k = payShare(card, o.amount), x = scalePay(card, k);
-  return `${o.kind === 'shrink' ? '−' : '+'}${Math.round(k * 100)}% of the reward: 🪙 ${x.gold}${Object.entries(x.materials).map(([g, n]) => ` · ${goodIcon(g)} ${num(n)}`).join('')}`;
-};
+const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
 const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
 
 /** A ticket face down (the pull screen's card back): kind icon, its star, the leans it promises; Open is its listed reveal choice. */
@@ -45,10 +40,7 @@ function TicketCard({ t, c, send, rare }: { t: Ticket; c?: Choice; send: ScreenP
   );
 }
 
-/**
- * The loot strip: the card's reward as paid (the gold counting up from zero, then its build materials, the same chips the card showed, scaled by the share banked and the squad's CHA, both written beside them), then the drops found on
- * the road (goods, this quest's Unknowns), the waiting ones.
- */
+/** The loot strip: gold paid (counting up from zero, the CHA factor in its tip), goods, this quest's Unknowns, the waiting ones. */
 function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   const run = s.quest.run!, paid = run.paid ?? run.banked.gold;
   const [shown, setShown] = useState(0);
@@ -59,20 +51,14 @@ function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   const mine = new Set(run.banked.tickets.map(t => t.id));
   const rare = new Set(rareDrops(run.banked.tickets).map(x => x.ticket.id));
   const waiting = s.roster.tickets.filter(t => !mine.has(t.id) && rv(t.id));
-  const po = run.payout, card = payOf(s, run.quest), part = po && Math.abs(po.share - 1) > 1e-6;
-  const goldTip = ['Gold paid home', `🪙 ${card.gold} on the card for a full win`, part ? `× ${pct(po.share)}: the share of the reward banked` : null,
-    po ? `× ${po.cha.toFixed(2)}: the squad's CHA and traits` : null, `🪙 ${paid} in gold`, card.kind === 'materials' ? `the chips beside it: ${PAY_GOODS_TIP}` : 'all in gold'];
-  const payGood = ([g, n]: [string, number]) => (
-    <span key={g} data-testid="reward-pay-good" data-good={g}><Chip icon={<GoodIcon good={g} />} n={n} tip={[`${num(n)} ${g}`, 'build materials', 'the reward the card stated']} /></span>);
-  const drops = Object.entries(run.banked.goods).length + run.banked.tickets.length > 0;
+  const po = run.payout;
+  const goldTip = ['Gold paid home', `🪙 ${run.banked.gold} banked on the road`, po && po.omens !== 1 ? `× ${po.omens} Favourable Omens` : null,
+    po ? `× ${po.cha.toFixed(2)} the squad's CHA and traits` : null, `🪙 ${paid} in gold`, 'the finds beside it come home whole, as the card dealt them'];
   return (
     <div className="rw-loot" data-testid="loot">
-      <span className="k-chip lg t-gold rw-gold" role="img" data-testid="reward-gold" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>
-      {Object.entries(po?.materials ?? {}).map(payGood)}
-      {part && <span data-testid="reward-share"><Chip size="sm" icon="📜" text={`${pct(po.share)} of the reward`} tip={['The share banked', 'the fights won and the checks set it']} /></span>}
-      {po && Math.abs(po.cha - 1) > 1e-6 && <span data-testid="reward-cha"><Chip size="sm" icon="💖" text={`CHA × ${po.cha.toFixed(2)}`} tone={po.cha >= 1 ? 'ok' : 'bad'} tip={["The squad's CHA and traits", `× ${po.cha.toFixed(2)} on the gold and materials`]} /></span>}
-      {drops && <span className="rw-found">found:</span>}
-      {Object.entries(run.banked.goods).map(([g, n]) => <Chip key={g} icon={<GoodIcon good={g} />} n={n} tip={[g, 'found on the road']} />)}
+      <span className="k-chip lg t-gold rw-gold" role="img" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>
+      {po && Math.abs(po.cha - 1) > 1e-6 && <span data-testid="reward-cha"><Chip size="sm" icon="💖" text={`CHA × ${po.cha.toFixed(2)}`} tone={po.cha >= 1 ? 'ok' : 'bad'} tip={["The squad's CHA and traits", `× ${po.cha.toFixed(2)} on the gold`]} /></span>}
+      {Object.entries(run.banked.goods).map(([g, n]) => <span key={g} data-testid="reward-pay-good" data-good={g}><Chip icon={<GoodIcon good={g} />} n={n} text={g} tip={[`${n} ${g}`, 'part of the reward: a build material']} /></span>)}
       {run.banked.tickets.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} rare={rare.has(t.id)} />)}
       {more && waiting.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} />)}
       {waiting.length > 0 && <span data-testid="waiting"><Chip icon="🎴" n={waiting.length} text={more ? 'waiting ▴' : 'more waiting ▸'} onClick={() => setMore(x => !x)}
@@ -91,7 +77,7 @@ function Checks({ s }: { s: GameState }) {
       {cs.map((c, i) => {
         const n = run.quest.nodes[c.node], m = unitById(s, c.unit), who = nameOf(s, c.unit);
         const lines = [`${SKILL_ICON[c.skill] ?? ''} ${c.skill} check: ${c.pass ? 'passed' : 'failed'}`, `${who} at ${pct(c.chance)}`,
-          n?.kind === 'check' ? (c.pass ? `pass: ${outcome(s, n.pass)}` : `fail: ${outcome(s, n.fail)}`) : null, c.ends ? '☠ it ended the quest' : null];
+          n?.kind === 'check' ? (c.pass ? `pass: ${outcome(n.pass)}` : `fail: ${outcome(n.fail)}`) : null, c.ends ? '☠ it ended the quest' : null];
         return (
           <span key={i} className={`rw-check ${c.pass ? 'pass' : 'fail'}`} data-pass={c.pass ? '1' : '0'}>
             <NodeChip icon={<SkillIcon skill={c.skill} />} state="done" pct={c.chance * 100} corner={c.pass ? '✓' : '✗'} mark={c.ends ? '☠' : undefined} tip={lines} />

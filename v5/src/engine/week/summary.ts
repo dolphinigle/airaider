@@ -4,7 +4,7 @@
 
 import type { Drop, GameState } from '../types';
 import { estimateQuest } from '../fight';
-import { easedNext, gateChance, payOf, questGold, type PayPart } from '../quest';
+import { dropWords, easedNext, gateChance, questGold } from '../quest';
 import { ticketShown } from '../roster/tickets';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
@@ -33,7 +33,7 @@ export interface EndWeekSummary {
    *  planned: its pay, the finds on its path (as data and in words), the squad's estimated odds and risks. `full`: the squad is filled
    *  (an unfilled squad means no quest runs). */
   quest: { title: string; difficulty: string; level: number; size: number; squad: string[]; full: boolean; gold: number; fights: number; checks: number;
-    win: number; gate: number; hurt: number; dies: number; drops: Drop[]; dropWords: string[]; pay: PayPart } | null;
+    win: number; gate: number; hurt: number; dies: number; drops: Drop[]; dropWords: string[] } | null;
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
   goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
@@ -62,10 +62,10 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), sq = s.quest.plan.squad;
   const est = q ? estimateQuest(s, q, sq) : null, drops = q ? q.nodes.flatMap(n => (n.drop ? [n.drop] : [])) : [];
   const quest = q && est ? {
-    title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q), pay: payOf(s, q),
+    title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q),
     fights: q.nodes.filter(n => n.kind === 'fight').length, checks: q.nodes.filter(n => n.kind === 'check').length,
     win: est.win, gate: gateChance(s, q, sq), hurt: est.hurt, dies: est.dies, drops,
-    dropWords: drops.map(d => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket))),
+    dropWords: drops.map(dropWords),
   } : null;
   return {
     quest,
