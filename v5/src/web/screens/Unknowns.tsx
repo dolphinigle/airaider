@@ -18,7 +18,7 @@ import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
 import { NamedTraits, ToForge } from './common';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
-import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
+import { ATTR_DOES, ATTR_ICON, HireBtn, Rest } from './parts';
 import { AttrIcon } from '../AttrIcon';
 import type { ScreenProps } from './props';
 import './unknowns.css';
@@ -96,7 +96,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
         <Attrs m={m} />
         {(m.leans ?? []).length > 0 && <LeanChips leans={m.leans ?? []} />}
         <div className="un-acts">
-          {!m.captive && <ChoiceBtn c={hire} send={send} kind="go big" why={room}>{`Hire 🪙${wage(m)}/wk`}</ChoiceBtn>}
+          {!m.captive && <HireBtn s={s} c={hire} send={send} kind="go big" why={room}>{`Hire 🪙${wage(m)}/wk`}</HireBtn>}
           {!m.captive && !hire && <span data-testid="no-room"><Chip icon="🛏" text={noRoom ? 'No room' : 'Not now'} tone="bad" tip={[noRoom ? 'No room' : 'Not now', room || null]} /></span>}
           {!m.captive && !hire && byId(cs, 'toroom') && <span data-testid="to-room"><ChoiceBtn c={byId(cs, 'toroom')} send={send} kind="big">🛏 Get a room ▸</ChoiceBtn></span>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="go big" why={pen}>Keep in pen</ChoiceBtn>}

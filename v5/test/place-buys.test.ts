@@ -1,0 +1,107 @@
+// The designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research", "same with job
+// slots", and "there should be a warning if you try to hire above your manpower limit". The building's own screen lists the same
+// `buy` choice Research issues for a place node (a room, a cell, a Job's place) with the engine's price, in both UIs; the hire's
+// label carries manpowerWarn and the GUI asks before it sends (hireWarning). No new rule: the engine still blocks no hire (D-0839).
+import { describe, expect, it } from 'vitest';
+import { buildingTree, choices, newGame, placeBuys, step, treeNodes } from '../src/engine';
+import { applyBaseCommand, houseUnit, isPlaceNode, manpowerWarn, nodeState, placeBuyName, treeOf } from '../src/engine/base';
+import { newMerc } from '../src/engine/roster';
+import { renderScreen, textChoices } from '../src/cli/screen';
+import { hireWarning } from '../src/web/look';
+import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
+
+function run(s: GameState, cmd: BaseCommand): void {
+  const ev: GameEvent[] = [];
+  applyBaseCommand(s, cmd, ev);
+  expect(ev.filter(e => e.t === 'error')).toEqual([]);
+}
+/** Planning with the Library and a Farm built, plenty of gold, goods and Prestige. */
+function rich(): GameState {
+  const s = newGame({ seed: 2 });
+  s.phase = 'plan';
+  s.gold = 1e5;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'rope', 'linen']) s.stock[g] = 500;
+  run(s, { t: 'build', building: 'Library' });
+  s.base.prestige.held = 500;
+  run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });
+  return s;
+}
+const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameState => ({ ...s, screen: { name, id, from: 'base' } });
+const buyOf = (cs: Choice[], building: string, node: string): Choice | undefined => cs.find(c => c.cmd.t === 'buy' && c.cmd.building === building && c.cmd.node === node);
+
+describe('place buys on the building itself', () => {
+  it('the Dormitory grid lists the next room as the same buy Research issues, at the engine price, in both UIs', () => {
+    const s = on(rich(), 'dorm'), room = treeOf('Dormitory').find(n => n.kind === 'room')!;
+    const [pb] = placeBuys(s, 'Dormitory');
+    expect(pb?.key).toBe(room.id);
+    const st = nodeState(s, s.base.buildings.Dormitory!, room);
+    expect(pb!.cost).toEqual(st.cost);
+    const c = buyOf(textChoices(s), 'Dormitory', room.id);
+    expect(c).toBeDefined(); // the text UI keeps the place buy on the card screen
+    const research = buyOf(choices(on(s, 'research')), 'Dormitory', room.id)!;
+    expect(c!.cmd).toEqual(research.cmd);
+    expect(c!.preview).toMatchObject({ gold: st.cost.gold, prestige: st.cost.prestige });
+    const text = renderScreen(s, textChoices(s));
+    expect(text).toContain(`Buy a room: `);
+    expect(text).toContain(` · ${pb!.line}`);
+    expect(text).toContain(`[${c!.id}]`);
+    const rooms = s.base.buildings.Dormitory!.rooms.length, after = step(s, c!.cmd).state;
+    expect(after.base.buildings.Dormitory!.rooms.length).toBe(rooms + 1);
+  });
+
+  it('a building card lists its Job places (not its other upgrades) with the engine price; short of gold, the reason instead of an id', () => {
+    const s = on(rich(), 'building', 'Farm');
+    const ns = placeBuys(s, 'Farm');
+    expect(ns.length).toBeGreaterThan(0);
+    for (const n of ns) expect(isPlaceNode('Farm', n.key)).toBe(true);
+    const ready = ns.find(n => n.state === 'ready')!;
+    expect(ready).toBeDefined();
+    const cs = textChoices(s), c = buyOf(cs, 'Farm', ready.key)!;
+    expect(c.cmd).toEqual(buyOf(choices(on(s, 'research')), 'Farm', ready.key)!.cmd);
+    expect(cs.filter(x => x.cmd.t === 'buy').every(x => x.cmd.t === 'buy' && isPlaceNode('Farm', x.cmd.node))).toBe(true); // tier steps and extras stay on Research
+    const text = renderScreen(s, cs);
+    expect(text).toContain(`Buy ${placeBuyName('Farm', ready.key)}: `);
+    expect(text).toContain(`[${c.id}]`);
+    // the same node as Research draws it
+    expect(treeNodes(buildingTree(s, 'Farm')).find(n => n.key === ready.key)).toEqual(ready);
+    const poor = on({ ...s, gold: 0 }, 'building', 'Farm');
+    const short = placeBuys(poor, 'Farm').find(n => n.key === ready.key)!;
+    expect(short.state).toBe('short');
+    expect(buyOf(textChoices(poor), 'Farm', ready.key)).toBeUndefined();
+    expect(renderScreen(poor, textChoices(poor))).toContain(`· not now: ${short.why.join('; ')}`);
+  });
+});
+
+describe('the warning before a hire over the manpower limit', () => {
+  function atLimit(): { s: GameState; id: string } {
+    const s = on(rich(), 'unknowns'), d = s.base.buildings.Dormitory!;
+    while (s.roster.mercs.length < 30 && !manpowerWarn(s, 'merc')) {
+      while (d.rooms.length < s.roster.mercs.length + 2) d.rooms.push({ variant: 0, occupant: null });
+      const m = newMerc(s); s.roster.mercs.push(m); houseUnit(s, m.id, false);
+    }
+    while (d.rooms.length < s.roster.mercs.length + 2) d.rooms.push({ variant: 0, occupant: null });
+    const m = newMerc(s); s.roster.met.push(m);
+    return { s, id: m.id };
+  }
+  it('within the limit: the label is plain and the GUI sends at once', () => {
+    const s = on(rich(), 'unknowns'), m = newMerc(s);
+    s.base.prestige.rungs = 20; // Prestige rungs paid raise the limit well past the roster
+    s.roster.met.push(m);
+    expect(manpowerWarn(s, 'merc')).toBe('');
+    const c = choices(s).find(x => x.cmd.t === 'hire' && x.cmd.unit === m.id)!;
+    expect(c.label).not.toMatch(/Warning/);
+    expect(hireWarning(s, c)).toBe('');
+  });
+  it('over it: the label carries the warning (text UI), the GUI confirm shows the same words, and the hire still goes through', () => {
+    const { s, id } = atLimit(), warn = manpowerWarn(s, 'merc');
+    expect(warn).toMatch(/manpower limit/);
+    const c = choices(s).find(x => x.cmd.t === 'hire' && x.cmd.unit === id)!;
+    expect(c.label).toContain(`Warning: ${warn}`);
+    expect(renderScreen(s, textChoices(s))).toContain(`Warning: ${warn}`);
+    expect(hireWarning(s, c)).toBe(warn);
+    expect(hireWarning(s, choices(s).find(x => x.cmd.t === 'pass'))).toBe(''); // only a hire asks
+    const r = step(s, c.cmd);
+    expect(r.events.some(e => e.t === 'error')).toBe(false);
+    expect(r.state.roster.mercs.some(m => m.id === id)).toBe(true);
+  });
+});

@@ -316,6 +316,21 @@ export const PLACE_NODE = 'special:place';
 export const hasPlaceNode = (name: string): boolean => !!NEED_OF[name] && !isDread(NEED_OF[name]!) && (P.base.placeTier[name] ?? 1) > 1;
 /** The place upgrade's name: the worker Job's "Server place", "Doctor place". */
 export const placeName = (name: string): string => `${JOBS[name]?.find(j => j.kind === 'worker')?.name ?? 'Worker'} place`;
+/** The designer, 2026-11-20 ("you should be able to buy a room directly from dormitory, instead of in research"; "same with job
+ *  slots"): a node that adds a place: a room or cell, a Job's slot, a Morale building's first worker place. Its tree buy is shown on
+ *  the building's own screen too (both UIs), the same listed `buy` choice; Research keeps it. */
+export const isPlaceNode = (building: string, id: string): boolean => {
+  const n = treeOf(building).find(x => x.id === id);
+  return !!n && (n.kind === 'room' || n.kind === 'slot' || n.id === PLACE_NODE);
+};
+/** A place node's buy in words, both UIs: "a room", "a cell", "a Thrall master place", "the Server place" (the first-place upgrade). */
+export function placeBuyName(building: string, id: string): string {
+  const n = treeOf(building).find(x => x.id === id);
+  if (!n) return id;
+  if (n.kind === 'room') return building === 'Dormitory' ? 'a room' : 'a cell';
+  if (n.id === PLACE_NODE) return `the ${placeName(building)}`;
+  return `a ${JOBS[building]?.[n.job ?? 0]?.name ?? 'Worker'} place`;
+}
 /** D-1016, D-0780: the building's worker place is shut: a Morale building before its place upgrade is bought, the Market below its Trader tier. */
 export const placeShut = (b: { name: string; tier: number; nodes: Record<string, number> }): boolean =>
   hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);

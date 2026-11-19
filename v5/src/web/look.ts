@@ -3,7 +3,7 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, GameState, Merc } from '../engine/types';
-import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey } from '../engine/index';
+import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, manpowerWarn } from '../engine/index';
 import UNIT_ART from './unit-art.json';
 
 /** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
@@ -145,6 +145,9 @@ export function findChoice(cs: Choice[], t: Command['t'], match: (cmd: Record<st
   return cs.find(c => c.cmd.t === t && match(c.cmd as unknown as Record<string, unknown>));
 }
 export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
+/** The designer, 2026-11-20 ("there should be a warning if you try to hire above your manpower limit"): the words a Hire press asks
+ *  about first (the engine's manpowerWarn), '' when the hire fits or `c` is not a listed hire. D-0839: the hire is never blocked. */
+export const hireWarning = (s: GameState, c: Choice | undefined): string => (c?.cmd.t === 'hire' ? manpowerWarn(s, 'merc') : '');
 
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);

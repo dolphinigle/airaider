@@ -13,7 +13,7 @@ import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensF
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
-import { Rest } from './parts';
+import { HireBtn, Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import { NamedTraits } from './common';
 import type { ScreenProps } from './props';
@@ -157,7 +157,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
         <Profile m={m} />
         <Poses m={m} />
         <div className="row">
-          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why={joinBlock(s, 'merc')}>Hire</ChoiceBtn>}
+          {!m.captive && <HireBtn s={s} c={hire} send={send} kind="small go" why={joinBlock(s, 'merc')}>Hire</HireBtn>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>{`Keep ⛓ ${s.roster.pens.length}/${penCap(s)}`}</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>

@@ -5,14 +5,14 @@ import type { BuildingState, Choice, GameState, Merc } from '../../engine/types'
 import { traitMoraleOf } from '../../engine/base/week';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
+  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents, wardLines,
   choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
-  supported,
+  supported, placeBuys, placeBuyName,
 } from '../../engine/index';
 import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
@@ -154,6 +154,17 @@ function arsenalLines(s: GameState): string[] {
   ];
 }
 
+/**
+ * The designer, 2026-11-20 ("buy a room directly from dormitory, instead of in research"; "same with job slots"): the building's place
+ * buys (engine placeBuys, as Research draws them), each with its price and the listed buy choice's id, or why it can't be bought now.
+ */
+export function placeBuyLines(s: GameState, name: string, cs: Choice[] = choices(s)): string[] {
+  return placeBuys(s, name).map(n => {
+    const c = cs.find(x => x.cmd.t === 'buy' && x.cmd.building === name && x.cmd.node === n.key);
+    return `  Buy ${placeBuyName(name, n.key)}: ${n.cost ? costText(n.cost, s) : ''}${c ? ` [${c.id}]` : ` · not now: ${n.why.join('; ') || 'not listed'}`} · ${n.line}`;
+  });
+}
+
 const BUILDING: Render = s => {
   const b = s.base.buildings[s.screen.id ?? ''], def = BUILDINGS[s.screen.id ?? ''];
   if (!b || !def) return [`${s.screen.id}: not built`];
@@ -179,6 +190,7 @@ const BUILDING: Render = s => {
   for (const j of JOBS[b.name]!) if (whoRefusedText(s, j)) out.push(`  ${j.name}: ${whoRefusedText(s, j)}`); // D-0842: whom the Job's assign list leaves out, and why
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
+  out.push(...placeBuyLines(s, b.name, cs));
   if (b.name === TORTURE) out.push(`  ${controlView(s).text} (Control = ${P.captives.controlPerWp} x the Thrall masters' work here; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063
   out.push(...tileLines(s, b, cs));
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]), items = toggles.filter(n => n.item), outs = toggles.filter(n => !n.item);
@@ -273,9 +285,9 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
     out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'} · ${relic}`);
     if (slotOpen(s, slot) && r.occupant && !rel && unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
   });
-  // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short)
-  const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);
-  if (st) out.push(`  next ${kind}: ${costText(st.cost, s)}${st.blocked ? ` · ${st.blocked}` : ''}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · bought on Research (show research ${name})`); // D-0462 item 7; D-0809 point 3
+  // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short); the designer, 2026-11-20:
+  // bought here (its listed id), Research keeps it too
+  out.push(...placeBuyLines(s, name).map(l => `${l}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · or on Research (show research ${name})`)); // D-0809 point 3
   out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
   if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a Prison tier)`, terrorLine(s)); // D-1063: the pens are the Prison's
   return out;

@@ -2,17 +2,17 @@
 // room or cell. Each tile is its occupant's PortraitCard over the room's placeholder art (the emoji stripe until the room sheet
 // ships, D-0318), with the level badge, the Morale (Terror) gauge from levelGate with the next level's tick and this week's ghost,
 // and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). A room
-// relic socket shows once room relics are open; until then one 🔒 line links to Research. The "+ Room" / "+ Cell" tile shows the
-// next one's Cost (costView) and a 🌳 link to Research, where it is bought (D-0462 item 7). The cells add the thralls' three need chips
+// relic socket shows once room relics are open; until then one 🔒 line links to Research. The "+ Room" / "+ Cell" tile buys the
+// next one here (the designer, 2026-11-20: PlaceBuys, the listed buy with its price, or why not now) and links to Research (🌳), which keeps it too. The cells add the thralls' three need chips
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, TORTURE, activeNodes, choices, controlView, costView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
+import { NEED_GLYPH, TORTURE, activeNodes, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { focusResearch, walkToResearch } from '../researchView';
-import { Chip, Cost, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
-import { RelicSocket, Rest, unitOf } from './parts';
+import { Chip, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
+import { PlaceBuys, RelicSocket, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './housing.css';
 
@@ -89,8 +89,9 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
       <div className="grid rooms hs-grid">
         {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} relicOpen={relicOpen} />)}
         <div className="hs-bed hs-add" data-testid="room-next">
-          <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'bought on Research'])}>+ {Kind}</span>
-          {st && !maxed && <Cost items={costView(s, st.cost)} size="sm" />}
+          <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'buy it here or on Research'])}>+ {Kind}</span>
+          {/* the designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research" */}
+          {maxed ? <span className="note">every {Kind.toLowerCase()} is built</span> : <PlaceBuys s={s} name={name} cs={cs} send={send} />}
           <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name} on Research`]} onClick={research} /></span>
         </div>
       </div>

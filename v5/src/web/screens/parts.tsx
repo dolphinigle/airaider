@@ -6,12 +6,12 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
+import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, placeBuys, placeBuyName, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
-import { MOD_ICON, TYPE_ICON, buildingImg, goodIcon, r1 } from '../look';
+import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Stars, type Send } from '../ui';
-import { Badge, Chip, Gauge, Popover, Slot, tip } from '../kit';
+import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
 
@@ -36,6 +36,52 @@ export function ModChips({ q }: { q: Quest }) {
 
 export const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
 export const sameSlot = (a: RelicSlotRef | null | undefined, b: RelicSlotRef): boolean => !!a && JSON.stringify(a) === JSON.stringify(b);
+
+/**
+ * The designer, 2026-11-20 ("buy a room directly from dormitory, instead of in research"; "same with job slots"): the building's place
+ * buys on its own screen (engine placeBuys: rooms or cells, its Jobs' places), each the open screen's listed `buy` choice for the node
+ * ("Buy a room" and its price); greyed with the engine's reason in the open when it can't be bought now. Research keeps them too.
+ */
+export function PlaceBuys({ s, name, cs, send, className }: { s: GameState; name: string; cs: Choice[]; send: Send; className?: string }) {
+  const ns = placeBuys(s, name);
+  if (!ns.length) return null;
+  return (
+    <div className={`pb-list${className ? ` ${className}` : ''}`} data-testid="place-buys">
+      {ns.map(n => {
+        const c = findChoice(cs, 'buy', x => x.building === name && x.node === n.key), why = n.why.join(' · ') || 'Not now';
+        return (
+          <div key={n.key} className={`pb-row${c ? '' : ' off'}`} data-testid="place-buy" data-node={n.key}>
+            <ChoiceBtn c={c} send={send} kind="small go" title={n.line} why={why}>{`Buy ${placeBuyName(name, n.key)}`} <Cost items={n.chips} size="sm" /></ChoiceBtn>
+            <span className="pb-line">{n.line}</span>
+            {!c && <span className="pb-why" data-testid="place-buy-why">{why}</span>}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/**
+ * The designer, 2026-11-20 ("there should be a warning if you try to hire above your manpower limit"): a Hire button that asks first
+ * when the hire would go over the limit (hireWarning: the engine's manpowerWarn), in a confirm with "Hire anyway" and "Cancel";
+ * within the limit it sends at once. The engine blocks nothing (D-0839).
+ */
+export function HireBtn({ s, c, send, kind, why, children }: { s: GameState; c: Choice | undefined; send: Send; kind?: string; why?: string; children?: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  const warn = hireWarning(s, c);
+  return (
+    <>
+      <ChoiceBtn c={c} send={x => (warn ? setOpen(true) : send(x))} kind={kind} why={why}>{children}</ChoiceBtn>
+      <Modal open={open && !!c} onClose={() => setOpen(false)} title="Hire over the manpower limit?" icon="👥" narrow testid="hire-confirm">
+        <p className="warnline" data-testid="hire-confirm-text">{warn}</p>
+        <div className="row end">
+          <button type="button" className="btn" data-testid="hire-cancel" onClick={() => setOpen(false)}>Cancel</button>
+          <button type="button" className="btn go" data-testid="hire-anyway" onClick={() => { setOpen(false); if (c) send(c); }}>Hire anyway</button>
+        </div>
+      </Modal>
+    </>
+  );
+}
 
 /**
  * Every listed choice this screen does not draw elsewhere (text parity, D-0201): anything the engine offers here stays one

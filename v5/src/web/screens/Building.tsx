@@ -20,7 +20,7 @@ import { JobSlots } from './JobSlots';
 import { WardPanel } from './Ward';
 import { CropCards, TileGrid } from './Tiles';
 import { GoodIcon } from '../GoodIcon';
-import { RelicSocket, Rest } from './parts';
+import { PlaceBuys, RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
 import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
@@ -438,7 +438,8 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
       </div>
       {name === P.items.building && <ArsenalItems s={s} />}
       <div className="bs-body">
-        {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /></Panel>}
+        {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>}
+        {!b.jobs.length && b.rooms.length > 0 && <Panel className="bs-workers" testid="rooms"><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>}
         {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
         {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />

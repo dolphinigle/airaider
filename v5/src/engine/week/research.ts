@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, STEP1_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
@@ -551,6 +551,11 @@ function makeTree(s: GameState, name: string): RTree {
 
 /** Every node of a tree, in order (Build row, steps with their extras, the gold row). */
 export const treeNodes = (t: RTree): RNode[] => [...t.rows.flatMap(r => [...(r.step ? [r.step] : []), ...r.nodes]), ...t.gold];
+/** The designer, 2026-11-20 ("buy a room directly from dormitory ... same with job slots"): the place buys a built building's own
+ *  screen shows (base/tree.ts isPlaceNode: its rooms or cells, its Jobs' places), as Research draws them: cost chips, its line and
+ *  why not now; a maxed one is left out. No rule of its own: the button sends the open screen's listed `buy` choice for the node. */
+export const placeBuys = (s: GameState, name: string): RNode[] =>
+  s.base.buildings[name] ? treeNodes(buildingTree(s, name)).filter(n => isPlaceNode(name, n.key) && n.state !== 'owned' && n.state !== 'off') : [];
 
 /** The Job a building's tree names: its skilled worker Job (none for housing, the War Room). */
 export const treeJob = (name: string): JobDef | undefined => JOBS[name]?.find(x => x.kind === 'worker' && x.skill);

@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -148,11 +148,11 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
 
 /**
  * The choices the text UI lists and accepts (by id or number): the engine's, less the upgrade buys of a building card and of the
- * Dormitory's and Prison's grids (D-0453, D-0462 item 7: every purchase is bought on Research, `show research`; the GUI
- * cards list none either).
+ * Dormitory's and Prison's grids (D-0453, D-0462 item 7: purchases are bought on Research, `show research`), but for the place
+ * buys (the designer, 2026-11-20: a room, a cell or a Job's place is bought from the building itself too; the GUI cards show the same).
  */
 const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
-export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && c.cmd.t === 'buy'));
+export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && c.cmd.t === 'buy' && !isPlaceNode(c.cmd.building, c.cmd.node)));
 
 /**
  * `show <screen>` (ui-ai.md Open details): open a screen by name with the listed choices the GUI sends: `back` for the screen's

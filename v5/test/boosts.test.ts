@@ -3,7 +3,7 @@
 // D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research outline and its views, the outline's read helpers (D-0462).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
-import { applyBaseCommand, runHomeWork } from '../src/engine/base';
+import { applyBaseCommand, isPlaceNode, runHomeWork } from '../src/engine/base';
 import { activeNodes, applyEff, buildingMods } from '../src/engine/base/rules';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
@@ -338,18 +338,18 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(bad).toMatch(/^READY NOW/m);
   });
 
-  it('before the Library: Ready now points to the Base; the cards list no buys and point to Research', () => {
+  it('before the Library: Ready now points to the Base; the cards list only their place buys (rooms, Job places) and point to Research', () => {
     const shut = show(research(newGame({ seed: 1 })));
     expect(shut).toMatch(/◆ closed \(build the Library\)/);
     expect(shut).toMatch(/^READY NOW: build the Library first \(on the Base screen\)$/m); // a building is built on the Base screen only (the designer, 2026-11-14)
     expect(shut).not.toMatch(/\[bd\d+\]/);
     const s = late();
     const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
-    expect(textChoices(card).some(c => c.cmd.t === 'buy')).toBe(false);
-    expect(choices(card).some(c => c.cmd.t === 'buy')).toBe(true); // the engine still offers the card's up<n>; neither UI lists it (D-0462 item 7)
+    // the designer, 2026-11-20 ("buy a room directly from dormitory", "same with job slots"): a card lists its place buys only; the rest stay on Research (D-0462 item 7)
+    expect(textChoices(card).filter(c => c.cmd.t === 'buy').every(c => c.cmd.t === 'buy' && isPlaceNode(c.cmd.building, c.cmd.node))).toBe(true);
+    expect(choices(card).some(c => c.cmd.t === 'buy' && !isPlaceNode(c.cmd.building, c.cmd.node))).toBe(true);
     const dorm = { ...s, screen: { name: 'dorm' as const, from: 'base' as const } };
-    expect(textChoices(dorm).some(c => c.cmd.t === 'buy')).toBe(false);
-    expect(renderScreen(dorm, textChoices(dorm))).toMatch(/next room: .* bought on Research \(show research Dormitory\)/);
+    expect(renderScreen(dorm, textChoices(dorm))).toMatch(/Buy a room: .* or on Research \(show research Dormitory\)/);
   });
 
   it('the grid\'s hint works: `show research` from the Dormitory goes back to the base, then opens Research (the GUI tile\'s two choices)', async () => {
