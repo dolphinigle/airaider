@@ -2,6 +2,7 @@
 // and by `node tools/balance-table.mjs --trace` / `--check` (balance.md section 0: every number written into the game traces to a row).
 import { T } from './tunables.mjs';
 
+const LEVELS_FIRST = n => { for (let L = 1; L <= T.MAX_LEVEL; L++) if (T.SQUAD(L) >= n) return L; return T.MAX_LEVEL; };
 export function writes(D, C) {
   const P0 = C.P;
   const r2 = x => Math.round(x * 100) / 100, r3 = x => Math.round(x * 1000) / 1000;
@@ -77,7 +78,7 @@ export function writes(D, C) {
     { path: 'quest.pack', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.pack])), cite: `${doc('quests')}: the balanced pack's item tiers`, from: A },
     { path: 'quest.itemWp', value: T.ITEM_WP, cite: `${doc('items')}: a battle item's goods in a merc's WP by tier, before the Arsenal's discount`, from: A },
     { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025: the Market's goods markup by tier`, from: A },
-    { path: 'quest.squadSize', value: Object.entries(T.SQUAD_FIGHTER_LEVEL).map(([n, L]) => [L, Number(n)]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches this level (the fighter runs ahead of the company's row)`, from: A },
+    { path: 'quest.squadSize', value: [1, 2].map(n => [LEVELS_FIRST(n), n]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches the first level whose row's squad is n (SQUAD; squad 3 is the War Room's upgrade, D-0940)` },
     { path: 'quest.unknownValue', value: { base: D.unknown.base, perHalfStar: D.unknown.perHalfStar, perLevel: D.unknown.perLevel }, cite: `${doc('misc')}: an Unknown's worth, about one purchase of its tier for the star expected there (1★ T1, 3★ T2, 4★ T3, 5★ T4)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `${doc('misc')}: the Inn's row keeps its pace by level at base WP 1 a level` },
     { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level = 1 + worldPerRung x rungs, never under the squad's level` },

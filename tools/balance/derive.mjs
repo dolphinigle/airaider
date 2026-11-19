@@ -34,7 +34,7 @@ function keyRow(L) {
   const mEff = eff - tog, mStaffWp = mStaff * base * (1 + mEff);   // Morale buildings have no toggles: the row less the toggles' share
   const pStaffWp = pStaff * p, pGoods = pStaff * base * tog;        // a toggle's goods are its net x W (D-1024), turned into Prestige
   const prestige = pStaffWp + pGoods;
-  const wq = weeklyQuest(L), side = T.SIDE_PEG * wq.expected, progress = wq.expected + side, per = T.PURCHASES[tier - 1];
+  const wq = weeklyQuest(L), side = L >= T.WALK_OFFICE ? T.SIDE_PEG * wq.expected : 0, progress = wq.expected + side, per = T.PURCHASES[tier - 1];
   // The designer (2026-11-19, on D-1044's markup row: "the fuck is that 43% morale share at level 1?"): a Lv 1 merc's 1 WP is all spent on
   // consumption. So the squad's WP is consumption like a producer's (its gold's job is the purchases' gold part and wages), no markup slice
   // comes out of the Morale share, and the Lv 1 Scribe and the Lv 1-2 purchases come from the opening ("the level 1/2 part should be
@@ -152,6 +152,12 @@ export function derive(C) {
     const cur = itemTier[g];
     if (!cur || (cur.dread && !isDread) || (cur.dread === isDread && i.tier < cur.tier)) itemTier[g] = { tier: i.tier, dread: isDread };
   }
+  // a good a toggle draws: its unit is halved, as the linen rule halves a need good's, until one worker's toggle at its
+  // tier's middle level draws TOGGLE_MIN units (the toggle table's own lower bound); the toggle's draw is its first step's net x the worker's W
+  const TOGGLE_MIN = 0.2, togWp = {};
+  for (const b of C.buildings) for (const n of b.nodes) if (n.kind === 'toggle' && !n.item && n.consumes?.[0]) {
+    const L = T.TIER_MID[n.tier - 1], W = b.name === 'War Room' ? T.SQUAD(L) * BASE(L) : BASE(L), wp = T.TOGGLE_NET[Math.max(0, n.tier - 2)] * W;
+    togWp[n.consumes[0]] = Math.min(togWp[n.consumes[0]] ?? Infinity, wp); }
   const goods = (D.goods = {});
   for (const g of C.goods) {
     const it = itemTier[g.name], V0 = std(g.name), budget = it ? (it.dread ? th.inc : mo.inc)[it.tier - 1] : null;
@@ -159,6 +165,7 @@ export function derive(C) {
     let size = 1;
     if (T.SIZE_OVERRIDE[g.name]) size = T.SIZE_OVERRIDE[g.name];
     else if (it && !exempt) while (budget / (size * V0) <= T.DRAW_MIN && size > 1 / 4096) size /= 2; // the linen rule
+    if (!T.SIZE_OVERRIDE[g.name] && !exempt && togWp[g.name] != null) while (togWp[g.name] / (size * V0) < TOGGLE_MIN && size > 1 / 4096) size /= 2; // the same for a toggle's good (D-1051)
     goods[g.name] = { name: g.name, tier: g.tier, raw: !g.sources.some(s => s.recipes.some(r => r.length)), v0: V0, size, value: size * V0, item: it ?? null, exempt, draw: it ? budget / (size * V0) : null, sources: [] };
   }
   for (const g of C.goods) for (const s of g.sources) {

@@ -4,7 +4,8 @@
 
 export const T = {
   // ---- the production table (designer's walkthrough, 2026-11-18)
-  INCREMENT: 1.0,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
+  // the designer (D-1051): "a core issue i think is that the 1.0 multiplier on level is making issues everywhere. eg it made the T1-T6 morale table skews too much, etc., Id suggest redoing balancing by trying this: base WP is 1, each additional level adds 0.5?"
+  INCREMENT: 0.5,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
   EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250)
   // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
   STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.4 },        // tier steps, +10% each T1-T4
@@ -24,12 +25,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the designer (D-1046): "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8"
   MANPOWER: { 1: 3, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 26, 21: 33 },
   SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
-  // the engine's squad step (P.quest.squadSize): squad n once the n-th best FIGHTER reaches this level. Added, step 1 playable check
-  // (E-0376; was a 2nd fighter at Lv 2, set in E-0039): the row's squad of 2 comes with Lv 2's manpower of 5 (the squad, the Scribe and
-  // a maker each of Food and Drink), but a fighter levels on quest XP (45 a medium quest against 15 a week of work), so its Lv 2 came with
-  // 3 or 4 mercs: two went, one stayed with the Scribe and the vegetables or the water ran out every other week (seeds 3 and 7). A
-  // fighter's Lv 3 comes about when the company's manpower reaches 5 (Claude's)
-  SQUAD_FIGHTER_LEVEL: { 1: 1, 2: 3 },
+  // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
   // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
@@ -58,6 +54,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   OPENING_OUT: ['Clothing', 'Medicine'],
   // the walkthrough's makers (its plan, D-1050): the Work Yard (water, wood) stands from the start; each basic need's maker comes with its need building
   WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor' },
+  WALK_OFFICE: 2,                                           // the walkthrough's plan (D-1050): the Contracts Office is bought at Lv 2 (after the Library and the Mess Hall); side incomes count from there
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
