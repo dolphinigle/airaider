@@ -94,9 +94,9 @@ describe('the trainer output is workerWp (review fix 2)', () => {
     if (c) run(s, c.cmd as BaseCommand);
     const m = s.roster.mercs.find(x => s.base.buildings[TRAINING]!.jobs[0]!.workers.includes(x.id))!;
     expect(m).toBeDefined();
-    expect(trainerOutput(s, m)).toBe(workerWp(s, m, TRAINING, 0));
+    expect(trainerOutput(s, m, 'Leadership')).toBe(workerWp(s, m, TRAINING, 0, 'Leadership'));
     s.base.buildings[TRAINING]!.eff = 0.5;
-    expect(trainerOutput(s, m)).toBe(workerWp(s, m, TRAINING, 0));
+    expect(trainerOutput(s, m, 'Cooking')).toBe(workerWp(s, m, TRAINING, 0, 'Cooking')); // D-1094 point 32: a Trainer works at the skill it teaches
   });
   it('training.ts does not rebuild the per-worker formula by hand', () => {
     const src = readFileSync(new URL('../src/engine/base/training.ts', import.meta.url), 'utf8');

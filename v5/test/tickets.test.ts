@@ -112,7 +112,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
     expect(t([{ group: 'Skill', name: 'Doctor', star: 3, strength: 'probably' }])).toBeLessThan(t([G('Doctor', 3)]));
     expect(t([G('Doctor', 3), G('Lore', 2)])).toBeGreaterThan(t([G('Doctor', 3)]));
     expect(t([], 'material', 3)).toBe(unknownValue(3, 4));
-    expect(ticketValue({ kind: 'captive', star: 1, level: 4, leans: [] })).toBe(Math.round(unknownValue(1, 4) * P.captives.sell.mult));
+    expect(ticketValue({ kind: 'captive', star: 1, level: 4, leans: [] })).toBe(10); // D-1094 point 32 (4): the star line, 10 at 1★
   });
 });
 

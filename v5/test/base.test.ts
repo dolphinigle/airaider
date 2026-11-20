@@ -81,8 +81,8 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 43 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(43); // D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+  it('B1: all 44 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(44); // D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 1]); // D-1017
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
@@ -94,7 +94,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
     expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer']); // D-0992: magic scrolls first, every essence a tier-4 recipe
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
-    for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard']) expect(JOBS[b]).toEqual([]);
+    for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job
     expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
     expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Negotiation', 1, 'merc']); // D-1068: the Inn for captives
     expect(JOBS['Captive Yard']!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive

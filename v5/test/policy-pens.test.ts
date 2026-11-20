@@ -1,17 +1,17 @@
-// D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Captive buyer, trains toward
-// a buyer's ask at the Training Pit, upgrades a captive to a thrall when a cell is free and the fee is affordable) and its BT-011
+// D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Broker's Hall request
+// (D-1094), trains toward a request at the Training Pit (Obedience first), breaks a captive into a thrall when a cell is free) and its BT-011
 // switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captive Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
 import { WARD_NODE, makeBuilding } from '../src/engine/base';
-import { OFFICE } from '../src/engine/contracts';
-import { PIT, YARD, newMaterial, newMerc, newTicket } from '../src/engine/roster';
+import { BROKER } from '../src/engine/contracts';
+import { OBEDIENCE, PIT, YARD, newMaterial, newMerc, newTicket, skillXpTo } from '../src/engine/roster';
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
-import type { CaptiveOffer, Command, GameState, Merc, Ware } from '../src/engine/types';
+import type { CaptiveRequest, Command, GameState, Merc, Ware } from '../src/engine/types';
 
 const QUARTERS = 'Prison';
 
@@ -37,12 +37,13 @@ function pit(s: GameState): void {
   t.level = 6; t.morale = 50; t.moraleLevel = 6;
   s.base.buildings[PIT]!.jobs[0]!.workers = [t.id];
 }
-/** The Contracts Office with a Captive buyer on its board. */
-function buyer(s: GameState, o: Partial<CaptiveOffer>): CaptiveOffer {
-  s.base.buildings[OFFICE] = makeBuilding(OFFICE, 12);
-  const offer: CaptiveOffer = { id: 'o900', kind: 'captive', status: 'open', client: 'a collector', skill: 'Nature', level: 1, cond: null, price: 999, until: s.week + 4, text: 'a buyer', ...o };
-  s.contracts = { week: s.week, offers: [offer], taken: { supply: 0, loan: 0, relic: 0, captive: 0, gold: 0 }, closed: '' };
-  return offer;
+/** The Broker's Hall with one captive request on its board, asking `skill` at `level` (Obedience to the same row). */
+function buyer(s: GameState, skill: string, level: number): CaptiveRequest {
+  s.base.buildings[BROKER] = makeBuilding(BROKER, 12);
+  const askXp = skillXpTo(level) * 2;
+  const r: CaptiveRequest = { id: 'br900', kind: 'captive', status: 'open', difficulty: 'easy', level, asks: [{ skill, level }], trait: null, askXp, budget: Math.round(askXp * 1.75), weeks: 2, until: s.week + 4, pay: { gold: 50, drops: [] }, client: 'a collector', text: 'a buyer' };
+  s.broker = { level, requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+  return r;
 }
 /** Play the auto-player's picks (the week stays: End week stops it) until `want` picks a command; the picked commands. */
 function playUntil(s: GameState, want: (c: Command) => boolean, n = 120): { s: GameState; cmd: Command | null; picked: Command[] } {
@@ -89,26 +90,22 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     } finally { HABITS.keepCaptiveStar = was; }
   });
 
-  it('keeps a weak captive a Captive buyer wants, and fills the buyer with it', () => {
+  it('keeps a weak captive a Broker\'s Hall request wants, and fills the request with it', () => {
     const { s, caps } = pensBase([1]);
-    buyer(s, { skill: 'Nature', level: 1, price: 999 });
-    const r = playUntil(s, c => (c.t === 'offer' && !!c.unit) || c.t === 'sell');
-    expect(r.cmd).toMatchObject({ t: 'offer', offer: 'o900', unit: caps[0]!.id });
+    buyer(s, 'Nature', 1);
+    const r = playUntil(s, c => c.t === 'brokerFill' || c.t === 'sell');
+    expect(r.cmd).toMatchObject({ t: 'brokerFill', request: 'br900', unit: caps[0]!.id });
     expect(r.s.roster.pens).toHaveLength(0);
-    expect(r.s.contracts.taken.captive).toBe(1);
+    expect(r.s.broker!.taken.captive).toBe(1);
   });
 
-  it('trains a captive toward a buyer\'s ask at the Training Pit (the buyer\'s skill)', () => {
+  it('trains a captive toward a request at the Training Pit: Obedience first (it caps the asked skill)', () => {
     const { s, caps } = pensBase([2, 3], 14); // D-0556 re-rolled the starters: on seed 11 the Trainer is the one hand home and goes to the Work Yard
     pit(s);
-    buyer(s, { skill: 'Nature', level: 3, price: 999 }); // D-1080: Nature, a common skill every captive holds (Survival was, D-1046)
-    const r = playUntil(s, c => c.t === 'pitLesson');
-    expect(r.cmd).toMatchObject({ t: 'pitLesson', skill: 'Nature' });
-    expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
-    // the second seat goes to the other captive, in its best-star skill below the star cap
-    const r2 = playUntil(r.s, c => c.t === 'pitLesson');
-    expect(r2.cmd).toMatchObject({ t: 'pitLesson' });
-    expect(r2.s.roster.pens.filter(c => c.pitSkill)).toHaveLength(2);
+    buyer(s, 'Nature', 3); // Nature: a common skill every captive holds
+    const r = playUntil(s, c => c.t === 'lesson' && c.building === PIT);
+    expect(r.cmd).toMatchObject({ t: 'lesson', building: PIT, skill: OBEDIENCE, target: 3 });
+    expect(caps.map(c => c.id)).toContain((r.cmd as { student: string }).student);
   });
 
   it.skip('D-0857: buys the Interrogation Room once the pens hold captives, and seats a captive to break only with a free cell', () => {
@@ -165,7 +162,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 20000 && s.history.length < 10; i++) {
       const c = autoPick(s, choices(s))!;
-      expect(c.cmd.t === 'forgeDraft' || c.cmd.t === 'ward' || c.cmd.t === 'pitLesson').toBe(false);
+      expect(c.cmd.t === 'forgeDraft' || c.cmd.t === 'ward' || (c.cmd.t === 'lesson' && c.cmd.building === PIT)).toBe(false);
       s = step(s, c.cmd).state;
     }
     expect(s.history.length).toBe(10);

@@ -25,8 +25,8 @@ describe('D-0818: the four human peoples', () => {
       expect(pickRace(seedRng(k))).not.toBe('human');
       for (const l of dealUnitLeans(seedRng(k), 5)) if (l.kind === 'race') expect(RACES).toContain(l.name);
     }
-    // the Captive buyer's race ask: a fresh one from pickRace, else a held captive's own race trait
-    const src = readFileSync(new URL('../src/engine/contracts/index.ts', import.meta.url), 'utf8');
+    // a nightmare request's free race ask (the Broker's Hall, D-1094 point 28): a fresh one from pickRace, else a held captive's own race trait
+    const src = readFileSync(new URL('../src/engine/contracts/broker.ts', import.meta.url), 'utf8');
     expect(src).toContain("{ kind: 'race', value: pickRace(s.rng) }");
     expect(src).not.toMatch(/pick\(s\.rng, RACES\)/);
   });
