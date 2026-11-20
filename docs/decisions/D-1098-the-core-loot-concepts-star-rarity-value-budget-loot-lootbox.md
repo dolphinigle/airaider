@@ -57,6 +57,12 @@ The designer, verbatim, on Claude's table of the odds:
 6. **The odds table stands** (point 5's numbers, cap first).
 7. **A lootbox has a rarity too, proportional to increased rarity** (its meaning is being read with the designer).
 
+The designer, verbatim:
+
+> "for example, a 5 STAR lootbox has +5000% rarity" / "while a 1 star lootbox has +0% rarity" / "pls jus tnote this, we come back to this when designing lootbox"
+
+8. **Noted for the lootbox design (not settled):** a box's star sets the increased rarity of what is inside, 1★ +0% to 5★ +5000% (Claude's reading: linear, +1,250% a star). Claude's check, cap Mythic: a 2★ box already evens Common to Epic at about 23% each; Legendary rises 0.7% / 9.5% / 18% / 20% / 20% and Mythic 0.02% / 0.27% / 0.52% / 0.76% / 1.0% from 1★ to 5★.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
