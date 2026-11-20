@@ -32,6 +32,18 @@ Claude's reading and proposal (to the designer, 2026-11-20; not settled):
 - Tomes and Skill XP items: their XP x the rate.
 - Relics get levels the way skills do: the Forge's work raises a relic's level, at the skill XP table and the star cap, and its effect grows by level, fitted to the key table's relic shares (RELICS, RELIC_ANCHORS). Its value is the same formula as a captive's.
 
+The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC Only. this si because you cant sell merc, so its fine for training tob e "powerfull". -- the wp -> xp conversion numbers hould be re-tuned after we finishe redesigning the captive selling system. We want this to be the third pillar of economy, so that for economy players are offered several choices, they can go with the "quest-heavy" approach, a "contract office approach", and now a "captive trainig/selling". -- ok i agree with your idea: in general captives and merc tickets gold values are cheap, because (1) merc can't be sold, and (2) untrained captives are cheap. To balance this, they should instead go with the RARITY system, i.e., a 1* captive ticket is COMMON, but a 4* captive ticket is EPIC. so captive/mercs are not EXPENSIVE per se, but RARE. (3) training is the main way to increase captive prices. having high star captives ntaturally means they have higher level caps for skills which translate to higher price. (4) to make stars more valuable, i think captive prices should be mainly judged based on their SKILL LEVEL not UNIT LEVEL. (5) terror is still good to aim because it increases MAX CAPTIVE LEVEL. (6) need to give selling captives in captive market a price penalty (eg sold at 1/2 their market price), so that the MAIN way to profit with captives is by fulfilling captive requests, which you should design next. (7) RELIC is a todo after we fully design captives. still unclear if we want to make them has levels or not for example. what do you think?"
+
+6. The Level lesson is for mercs only: a merc cannot be sold, so its training may be strong.
+7. The WP-to-XP rates are re-tuned after the captive selling system is redesigned.
+8. Captive training and selling is the economy's third pillar, beside the quest-heavy and the Contracts Office approaches.
+9. Recruit and captive tickets are cheap in gold and valued by rarity instead: a 1★ captive ticket is Common, a 4★ Epic.
+10. Training is the main way to raise a captive's price; a higher star means higher skill caps, so a higher price once trained.
+11. A captive's price is judged mainly by its skill levels, not a unit level.
+12. Terror still matters: it raises a captive's maximum level.
+13. Selling at the Captive Market takes a penalty (e.g. 1/2 the price), so the main profit is filling captive requests. Claude designs those next.
+14. Relics wait until captives are fully designed; whether they get levels is open.
+
 ## Consequences
 
 - If accepted: E-0380's captive floor from the Inn's work (`floorOf`, `innWorkFor`) goes, and so does the payback horizon. The relic's effect by star (`relicModByStar`) becomes an effect by level. The forge cost and the combine cost re-derive from the new values.
