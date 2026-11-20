@@ -649,13 +649,11 @@ export const P = {
     // E-0217 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
     // damage, so at 1.12 its shown medium / hard odds fell to 62 / 26% in weeks 1-20 (main 75 / 35%); at 1.06 73 / 35%
     sizeThreat: [1, 1.06, 1] as number[],
-    drops: { easy: 1, medium: 2, hard: 3, nightmare: 3 } as Record<string, number>, // balance.md; D-0804: the nightmare as the hard quest
     // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds); D-0428: a
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
     unknownKinds: { recruit: 11.88, captive: 11.88, material: 88.12 } as Record<string, number>, // balance-numbers.md "quests": the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057; was { recruit: 11.85, captive: 11.85, material: 88.15 }
-    dropHalfStar: { base: 0.25, second: 0.15 }, // balance.md: a drop is 1★; +½★ at `base`, another +½★ at `second` (D-1019: no quest star raises it)
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 75.6, perHalfStar: 1.55, perLevel: 0.15 }, // balance-numbers.md "misc": an Unknown's worth, about one purchase of its tier, at the star the relic anchors give each tier (T1 1★, then Lv 11 / 16 / 21's; a choice: the peak's star read at the tier's middle), UNKNOWN_PER_LEVEL a level (D-1055); was { base: 66.8, perHalfStar: 1.53, perLevel: 0.15 }
     thrallSell: { mult: 1, perLevel: 0.15 }, // balance-numbers.md "misc": a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)
@@ -678,10 +676,6 @@ export const P = {
     checkFailChance: 0.15,   // sketch: medium/hard, the fail outcome is "the quest fails" this often
     chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
     traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
-    targetGoodsMax: 0.5,     // quests.md Open details: a targeted goods bundle takes at most 50% of the budget
-    targetTilt: 3,           // sketch (D-0305): a ticked reward kind's weight in the other drops' kind roll × this
-    targetGoldWeight: 0.25,  // sketch (D-0305): ticked gold joins the kind roll at this weight (the other kinds sum to 1; a slot that rolls it pays gold)
-    targetGoodsStep: 0.1,    // sketch: a wanted goods bundle past targetGoodsMax shrinks to a part unit in these steps (stock is decimal, D-0301)
     modDeal: 4,              // D-0310: the battle mods come from an even-threat deal of about 4 (the boss is in every quest's last fight)
     // mods that never share a quest: Swarm / Single target set the foe count (D-0295); E-0039 r5: Regenerating with Single target
     // or Evasive stalls any squad without a Wounding answer (hard read 0% or ~100% by its mods more than its level, playtest 4)
@@ -719,14 +713,8 @@ innRows: [
     goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
-    // the designer, 2026-11-20 ("reserve 50% for gold. then, other 50% you should vary ... and make 100% using gold"): half a card's value
-    // is gold; the other half is its drop slots (P.quest.drops), each dealt one kind by these weights, by the tier of the quest's level
-    // (index tier - 1): 'material' one named build material of its tier in whole units, 'unknown' one Unknown, 'gold' that slot in gold.
-    // tools/balance-apply writes the derived weights (E-0380: the Unknowns the rows need, the named materials the purchases' goods part needs
-    // up to the designer's 40%, the rest gold); the old goods bundles (goodsDropShare, goodsBudgetShare, goodsDiscount, D-0305), the 1x goods
-    // share (D-1049) and the materials share (D-1054) are gone
-    discount: { goods: 0.667, material: 0.667, item: 0.667, recruit: 0.5, captive: 0.5 } as Record<'goods' | 'material' | 'item' | 'recruit' | 'captive', number>, // the designer (D-1088): a drop in kind takes this x its worth from the card's value (goods, a Material, a consumable 2/3; a recruit or captive 1/2), to be tuned in play
-    slotKinds: [{ material: 0.4, unknown: 0.052, gold: 0.548 }, { material: 0.4, unknown: 0.244, gold: 0.356 }, { material: 0.4, unknown: 0.161, gold: 0.439 }, { material: 0.4, unknown: 0.163, gold: 0.437 }] as { material: number; unknown: number; gold: number }[], // balance-numbers.md "quests": a card's drop slot kinds by tier (E-0380): the Unknowns the rows need, the named materials the purchases' goods part needs, the rest gold
+    // D-1097 points 13, 14: half a card's value is gold, the other half a loot pull (P.loot; engine/loot): the drop slots, their kinds and the
+    // discount (D-1088) are gone
   },
 
   // ------------------------------------------------------------ the fight (combat.md, D-0293–D-0297, D-0306, D-0315; balance.md "Foes")
@@ -911,45 +899,91 @@ innRows: [
     } as Record<string, [number, number]>,
   },
 
+  // ------------------------------------------------------------ loot: a budget becomes things (docs/design/loot.md; D-1097, D-1098, D-1099; engine/loot)
+  loot: {
+    // D-1098 points 14, 15 (the designer: "yup that sounds good", "mythic++ should be 0.0005% chance"): the base odds a tier, %, Common to
+    // Mythic++; by word 60.0 / 26.8 / 10.1 / 2.69 / 0.333 / 0.0164%, fitted so the difficulties' IR below are exactly the thresholds (point 13)
+    base: [37.6, 22.4, 15.3, 11.5, 6.11, 3.99, 1.92, 0.77, 0.303, 0.030, 0.0095, 0.0064, 0.0005] as number[],
+    // D-1098 point 3: the difficulty caps the rarity (the highest tier drawn; a word includes its "+" tiers, Claude's): easy Rare (Rare+),
+    // medium Epic (Epic+), hard Legendary (Legendary+), nightmare Mythic (Mythic++); requests the same
+    cap: { easy: 5, medium: 7, hard: 9, nightmare: 12 } as Record<string, number>,
+    // D-1098 point 13: the difficulty's increased rarity (0.5 = +50%): every word above Common x (1 + IR), Common the rest, pool-adjacent averaging
+    ir: { easy: 0, medium: 0.5, hard: 2, nightmare: 8 } as Record<string, number>,
+    variance: 0.1,           // D-1092, D-1098 point 32: each draw multiplies the budget left by 1 ± this (uniform, Claude's)
+    draws: 3,                // D-1098 point 30: the third draw that is not gold ends the pull, the rest in gold
+    // D-1098 points 8, 21 (D-1099 point 2): a lootbox's contents' IR by its star: (1 + IR) grows by the same factor a half star, x1 at 1★
+    // to x(1 + boxTopIr) at 5★ (51^(1/8) = 1.635 a half star); the contents are capped at Mythic (tier 12), no gold or box inside
+    boxTopIr: 50, boxCap: 12,
+    // D-1094 point 32 (captives.md): a recruit or captive ticket's value = base + perStar x (star - 1) gold, rounded
+    ticketValue: { base: 10, perStar: 22.5 },
+    skillXpMult: 5,          // D-1097 point 32 (Claude's pick in the designer's 5 to 10): a Skill XP item's XP and value are x this its level's easy reward
+    // D-1099 point 6 (the designer: "war room should instead add weight to the chosen row"): the weight a War Room lean adds to its row.
+    // PLACEHOLDER: derived by agent 4 (paper); 1 = one more row's worth at that rarity
+    leanWeight: 1,
+    // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
+    // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
+    easyReward: [18, 35, 53, 72, 92, 113, 135, 165, 198, 235, 273, 473, 560, 654, 756, 865, 982, 1153, 1337, 1533, 1742] as number[],
+    // D-1097 (currency.md "Values"): each item's level by its star, by kind and form; a half star's level the rounded mean of its neighbours'
+    // (D-1098 point 25, Claude's). Raises 2½★ to 5★ on the star cap's levels (point 25); Skill XP's form spread 2 levels either way (point 10)
+    itemLevel: {
+      'skillXp:specific': { 1: 1, 2: 6, 3: 11, 4: 16, 5: 21 },
+      'skillXp:random': { 1: 1, 2: 4, 3: 9, 4: 14, 5: 19 },
+      'skillXp:generic': { 1: 3, 2: 8, 3: 13, 4: 18, 5: 21 },
+      'raise:specific': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 },
+      'raise:volatile': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 },
+      'raise:generic': { 2.5: 13, 3: 15, 3.5: 17, 4: 19, 4.5: 21, 5: 21 },
+      'addSkill:craft': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
+      'addSkill:martial': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
+      'addSkill:volatile': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
+      // D-1097 point 20: the items whose power does not scale: one fixed star, its level on the tier rows (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)
+      'heal:one': { 2: 6 }, 'heal:all': { 3: 11 }, attrTrade: { 3: 11 }, rerollAttack: { 3: 11 }, annul: { 4: 16 },
+    } as Record<string, Record<number, number>>,
+    // D-1098 points 27 to 38, D-1099 point 7: THE loot table, one row a loot type. `cells`: what the row gives at each rarity tier (0 Common ..
+    // 12 Mythic++), its options equally likely (point 29): 'gold'; 'goods:T' (whole units of one good of tier T, point 16); 'recruit:★',
+    // 'captive:★', 'material:★', 'box:★' (a ticket's or box's star: recruit and box half a tier above it, captive and Material a tier,
+    // points 22 to 24); 'item:kind:form:★' (D-0972's rarities, a half star the "+" tier between); 'item:skillXp:form' (its star the highest
+    // that fits the budget, D-1097 points 28, 33). `price`: the budget a gold of its value costs (point 36). `weight`: its weight among the
+    // rows at a tier (points 31, 38). `unlock` (D-1099 point 7): 'always'; 'goods' (tier T once the base's top building tier is T - 1);
+    // 'prison' (the pens stand); 'forge' (the Forge stands). Gold, goods, Material tickets and boxes take all the budget left (point 32).
+    rows: [
+      { row: 'gold', price: 1, weight: 1, unlock: 'always', cells: { 0: ['gold'], 1: ['gold'] } },
+      { row: 'goods', price: 0.8, weight: 1, unlock: 'goods', cells: { 0: ['goods:1'], 1: ['goods:2'], 2: ['goods:3'], 3: ['goods:4'] } },
+      { row: 'recruit', price: 1, weight: 0.5, unlock: 'always', cells: { 1: ['recruit:1'], 2: ['recruit:1.5'], 3: ['recruit:2'], 4: ['recruit:2.5'], 5: ['recruit:3'], 6: ['recruit:3.5'], 7: ['recruit:4'], 8: ['recruit:4.5'], 9: ['recruit:5'] } },
+      { row: 'captive', price: 1, weight: 0.3, unlock: 'prison', cells: { 2: ['captive:1'], 3: ['captive:1.5'], 4: ['captive:2'], 5: ['captive:2.5'], 6: ['captive:3'], 7: ['captive:3.5'], 8: ['captive:4'], 9: ['captive:4.5'], 10: ['captive:5'] } },
+      { row: 'material', price: 1, weight: 0.2, unlock: 'forge', cells: { 2: ['material:1'], 3: ['material:1.5'], 4: ['material:2'], 5: ['material:2.5'], 6: ['material:3'], 7: ['material:3.5'], 8: ['material:4'], 9: ['material:4.5'], 10: ['material:5'] } },
+      { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random', 'item:skillXp:specific'], 4: ['item:skillXp:specific', 'item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
+      { row: 'raise', price: 1, weight: 1, unlock: 'always', cells: {
+        5: ['item:raise:specific:2.5', 'item:raise:volatile:2.5'], 6: ['item:raise:specific:3', 'item:raise:volatile:3'],
+        7: ['item:raise:specific:3.5', 'item:raise:volatile:3.5', 'item:raise:generic:2.5'], 8: ['item:raise:specific:4', 'item:raise:volatile:4', 'item:raise:generic:3'],
+        9: ['item:raise:specific:4.5', 'item:raise:volatile:4.5', 'item:raise:generic:3.5'], 10: ['item:raise:specific:5', 'item:raise:volatile:5', 'item:raise:generic:4'],
+        11: ['item:raise:generic:4.5'], 12: ['item:raise:generic:5'] } },
+      { row: 'addSkill', price: 1, weight: 1, unlock: 'always', cells: {
+        4: ['item:addSkill:craft:1', 'item:addSkill:martial:1'], 5: ['item:addSkill:craft:1.5', 'item:addSkill:martial:1.5'], 6: ['item:addSkill:craft:2', 'item:addSkill:martial:2'],
+        7: ['item:addSkill:craft:2.5', 'item:addSkill:martial:2.5'], 8: ['item:addSkill:craft:3', 'item:addSkill:martial:3', 'item:addSkill:volatile:2'],
+        9: ['item:addSkill:craft:3.5', 'item:addSkill:martial:3.5', 'item:addSkill:volatile:2.5'], 10: ['item:addSkill:craft:4', 'item:addSkill:martial:4', 'item:addSkill:volatile:3'],
+        11: ['item:addSkill:craft:4.5', 'item:addSkill:martial:4.5', 'item:addSkill:volatile:3.5'], 12: ['item:addSkill:craft:5', 'item:addSkill:martial:5', 'item:addSkill:volatile:4'] } },
+      { row: 'heal', price: 1, weight: 1, unlock: 'always', cells: { 4: ['item:heal:one'], 5: ['item:heal:one'], 6: ['item:heal:all'], 7: ['item:heal:all'] } },
+      { row: 'attrTrade', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:attrTrade'], 7: ['item:attrTrade'] } },
+      { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
+      { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },
+      { row: 'box', price: 0.9, weight: 1, unlock: 'always', cells: { 1: ['box:1'], 2: ['box:1.5'], 3: ['box:2'], 4: ['box:2.5'], 5: ['box:3'], 6: ['box:3.5'], 7: ['box:4'], 8: ['box:4.5'], 9: ['box:5'] } },
+    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
+  },
+
   // ------------------------------------------------------------ the Inventory: consumables and the Warehouse (D-0968, D-0970 to D-0976; docs/design/currency.md)
   inventory: {
     building: 'Warehouse',   // D-0968: its building; built, it opens the Inventory
     tierStep: 0.1,           // D-0968 point 4: each tier step adds this to the Warehouse's effectiveness E (1.3 at tier 4)
-    // D-0973 (the artifact's smoothed counts a 240-week game, the midpoints): each rarity tier's weight in a draw, Common to Mythic++
-    // (Common 39-77, Common+ 23-46, Uncommon 13-27, Uncommon+ 10-20, Rare 8-15, Rare+ 4-11, Epic 2-8, Epic+ 1-3, Legendary about 1,
-    // Legendary+ 1 game in 6-14, Mythic 1 in 45-90, Mythic+ 1 in 75-125, Mythic++ 1 in 125-170)
-    tierWeight: [58, 34.5, 20, 15, 11.5, 7.5, 5, 2, 1, 0.1, 0.0148, 0.01, 0.0068],
     // D-0976 (Claude's, the record D-0994): the ladder's rung k draws among the tiers up to floor(capBase + capPerRung x k): Uncommon at
     // rung 1, Rare from rung 10, Epic from 20, Legendary from 30, Mythic from 40, Mythic++ from 50 (the late rungs, at tiny odds)
     capBase: 2, capPerRung: 0.2,
     giftTier: 2,             // D-0970 (the artifact): the Warehouse's key event gives one Uncommon consumable
-    xp: [200, 450, 1000, 2200, 5000], // the artifact (approved): Skill XP held at 1★ to 5★; a half star the geometric mean of its neighbours
     craftMax: 3,             // the artifact (approved): Add a skill's craft form only for a unit with fewer than this many specific skills (the common skills not counted)
     volatileUp: 0.5,         // D-0973: the volatile raise's chance of +1/2 star (else -1/2 star, never below the skill's minimum)
     attrLean: 2,             // the artifact (D-0966): the attribute trade's lean: the raised attribute weighted (16 - value)^attrLean, the lowered (value - 4)^attrLean, so it usually evens the unit out
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
-    // balance.md section 0 step 6 (designer: "just attach the gold value in the item ui so i can tell u if its too high/low"): each
-    // consumable's gold value, shown on the item in both UIs (inventory itemGold). By kind (and form): one number, or one a whole star (a
-    // half star the geometric mean of its neighbours). Starting values: D-0996's WP value by rarity tier (4 x 1.75^tier) x 10 gold, to two
-    // figures (Common 40, Uncommon 120, Rare 380, Epic 1,100, Legendary 3,500, Mythic 11,000, Mythic++ 33,000); the balancer refines each
-    gold: {
-      'raise:specific': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
-      'raise:volatile': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
-      'raise:generic': { 3: 3500, 4: 11000, 5: 33000 },
-      'addSkill:craft': { 1: 380, 2: 1100, 3: 3500, 4: 11000, 5: 33000 },
-      'addSkill:martial': { 1: 380, 2: 1100, 3: 3500, 4: 11000, 5: 33000 },
-      'addSkill:volatile': { 2: 3500, 3: 11000, 4: 33000 },
-      'skillXp:specific': { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
-      'skillXp:random': { 1: 40, 2: 40, 3: 120, 4: 380, 5: 3500 },
-      'skillXp:generic': { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
-      attrTrade: 1100,
-      'heal:one': 380,
-      'heal:all': 1100,
-      rerollAttack: 1100,
-      annul: 1100,
-    } as Record<string, number | Record<number, number>>,
   },
 
   // ------------------------------------------------------------ battle items and the Arsenal (D-0977 to D-0993; the Quest Rework artifact)
@@ -978,11 +1012,6 @@ innRows: [
     // D-0982: the elite mods, [full, softened]: Undying rises at this share of max HP; Ironclad takes this share less damage; Frenzied
     // attacks this many times as fast; Herculean hits this many times as hard
     elite: { Undying: [1, 0.3], Ironclad: [0.6, 0.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,
-    // D-0996 (Claude's): a hard quest drops a consumable this often, a nightmare this often (on a win, on top of the pay)
-    consumableDrop: { hard: 0.25, nightmare: 0.5 } as Record<string, number>,
-    // D-0996 (Claude's, the record's starting weights): a drop's rarity tier weights, Uncommon (2) to Epic+ (7); "Legendary and above"
-    // (tiers 8 to 12) share the last weight by the Inventory's tierWeight
-    dropWeights: [60, 15, 13, 6, 4, 1.5] as number[], dropTop: 0.5,
   },
 
   // ------------------------------------------------------------ AI (stage 6)

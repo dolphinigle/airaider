@@ -146,7 +146,7 @@ export function derive(C) {
     last = key(D); const bb = b, ss = st; UNK = (s0, L) => bb * ss ** (2 * (s0 - 1)) * (1 + T.UNKNOWN_PER_LEVEL * (L - 1)); USH = D.unknownShare; MSH = D.materialSlots;
     // E-0380: an Unknown drop's worth (WP): the drop stars (P.quest.dropHalfStar) at the kinds the rows need (recruits and captives: the Inn's
     // work; Materials, from T2: the fit to the prices)
-    { const hs = C.P.quest.dropHalfStar, stars = [[1, 1 - hs.base], [1.5, hs.base * (1 - hs.second)], [2, hs.base * hs.second]], rec = D.recruitsWeek, nd = D.unknownNeed;
+    { const hs = C.P.quest.dropHalfStar ?? { base: 0, second: 0 }, stars = [[1, 1 - hs.base], [1.5, hs.base * (1 - hs.second)], [2, hs.base * hs.second]], rec = D.recruitsWeek, nd = D.unknownNeed;
       const recW = sum(stars.map(([s0, w]) => w * innFor(s0)));
       UWORTH = L => { const t = tierOf(L), all = Math.max(1e-9, nd[t - 1]); return { rec: recW, mat: sum(stars.map(([s0, w]) => w * UNK(s0, L))) / T.WP_TO_GOLD, recShare: Math.min(1, rec[t - 1] / all) }; }; }
     D = deriveOnce(C);

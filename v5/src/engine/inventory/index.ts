@@ -21,64 +21,40 @@ import {
   rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, xpRoom, xpToNext,
 } from '../roster';
 import { abilitiesRequest, ticketLine } from '../text';
+import { RARITY, RARITY_COLOR, itemEntries, itemStars, itemTierOf, itemValue } from '../loot/table';
 import { combineChoices, applyCombine } from './combine';
 
 export { combineView, combineWeek, combinatorOpen, combineCost, COMBINE_NODE } from './combine';
 export type { CombineView } from './combine';
 
-// ------------------------------------------------------------ rarity (D-0971 to D-0975)
+// ------------------------------------------------------------ rarity (D-0971 to D-0975; D-1098: the loot table's cells)
 
-/** D-0974, D-0975: the thirteen rarity tiers, Common (0) to Mythic++ (12); a whole word sits at an even place, its "+" tier after it. */
-export const RARITY = ['Common', 'Common+', 'Uncommon', 'Uncommon+', 'Rare', 'Rare+', 'Epic', 'Epic+', 'Legendary', 'Legendary+', 'Mythic', 'Mythic+', 'Mythic++'] as const;
-/** D-0974 (the artifact's colours, approved): one colour a tier; Mythic++ is the inverse of Common (D-0975: a solid ink chip). The GUI's tokens are these names. */
-export const RARITY_COLOR = ['grey', 'sage', 'green', 'teal', 'blue', 'indigo', 'purple', 'orchid', 'orange', 'red-orange', 'crimson', 'ruby', 'inverse'] as const;
-const C = 0, U = 2, R = 4, E = 6, L = 8, M = 10, MPP = 12;
+export { RARITY, RARITY_COLOR } from '../loot/table';
 
-/** One consumable family: kind and form, its rarity tier at each whole star (D-0972, D-0973), or one tier where it has no star. */
-interface Family { kind: Item['kind']; form?: Item['form']; tiers: Record<number, number> | number; skill?: boolean; either?: boolean }
-/**
- * The approved catalogue with D-0972's rarities (the Material consumables postponed, Chaos and Divine not planned). `skill`: a
- * specific form, one per skill. `either` (the volatile raise, "comes as specific or generic"): drawn as either, at even odds.
- */
+/** One consumable family: kind and form. `skill`: a specific form, one per skill. `either` (the volatile raise, "comes as specific or generic"): drawn as either, at even odds. */
+interface Family { kind: Item['kind']; form?: Item['form']; skill?: boolean; either?: boolean }
 const FAMILIES: Family[] = [
-  { kind: 'raise', form: 'specific', tiers: { 2: R, 3: E, 4: L, 5: M }, skill: true },
-  { kind: 'raise', form: 'volatile', tiers: { 2: R, 3: E, 4: L, 5: M }, either: true },
-  { kind: 'raise', form: 'generic', tiers: { 3: L, 4: M, 5: MPP } },
-  { kind: 'addSkill', form: 'craft', tiers: { 1: R, 2: E, 3: L, 4: M, 5: MPP } },
-  { kind: 'addSkill', form: 'martial', tiers: { 1: R, 2: E, 3: L, 4: M, 5: MPP } },
-  { kind: 'addSkill', form: 'volatile', tiers: { 2: L, 3: M, 4: MPP } },
-  { kind: 'skillXp', form: 'specific', tiers: { 1: C, 2: U, 3: R, 4: E, 5: L }, skill: true },
-  { kind: 'skillXp', form: 'random', tiers: { 1: C, 2: C, 3: U, 4: R, 5: L } },
-  { kind: 'skillXp', form: 'generic', tiers: { 1: U, 2: R, 3: E, 4: L, 5: M } },
-  { kind: 'attrTrade', tiers: E },
-  { kind: 'heal', form: 'one', tiers: R },
-  { kind: 'heal', form: 'all', tiers: E },
-  { kind: 'rerollAttack', tiers: E },
-  { kind: 'annul', tiers: E },
+  { kind: 'raise', form: 'specific', skill: true },
+  { kind: 'raise', form: 'volatile', either: true },
+  { kind: 'raise', form: 'generic' },
+  { kind: 'addSkill', form: 'craft' },
+  { kind: 'addSkill', form: 'martial' },
+  { kind: 'addSkill', form: 'volatile' },
+  { kind: 'skillXp', form: 'specific', skill: true },
+  { kind: 'skillXp', form: 'random' },
+  { kind: 'skillXp', form: 'generic' },
+  { kind: 'attrTrade' },
+  { kind: 'heal', form: 'one' },
+  { kind: 'heal', form: 'all' },
+  { kind: 'rerollAttack' },
+  { kind: 'annul' },
 ];
 const familyOf = (it: Item): Family | undefined => FAMILIES.find(f => f.kind === it.kind && f.form === it.form);
 
-/** D-0973: a half star drops at the tier between its neighbours' (the mean of two even places: a whole word's "+" tier, D-0974). */
-function tierAt(f: Family, star: number | undefined): number {
-  if (typeof f.tiers === 'number') return f.tiers;
-  const t = f.tiers, lo = t[Math.floor(star ?? 1)], hi = t[Math.ceil(star ?? 1)];
-  return Math.round(((lo ?? hi ?? 0) + (hi ?? lo ?? 0)) / 2);
-}
-/** A consumable's rarity tier, 0 (Common) to 12 (Mythic++). */
-export const itemTier = (it: Item): number => { const f = familyOf(it); return f ? tierAt(f, it.star) : 0; };
+/** A consumable's rarity tier, 0 (Common) to 12 (Mythic++): the loot table's cell it sits in (D-1098; a Skill XP item by its form, D-1097 point 33). */
+export const itemTier = (it: Item): number => itemTierOf(it);
 export const rarityWord = (it: Item): string => RARITY[itemTier(it)]!;
 export const rarityColor = (it: Item): string => RARITY_COLOR[itemTier(it)]!;
-
-/** Every entry of the catalogue (a family at one star, whole and half: D-0973), by tier: the draws pick among them. */
-const ENTRIES: Item[][] = (() => {
-  const out: Item[][] = RARITY.map(() => []);
-  for (const f of FAMILIES) {
-    if (typeof f.tiers === 'number') { out[f.tiers]!.push({ kind: f.kind, ...(f.form ? { form: f.form } : {}) }); continue; }
-    const ks = Object.keys(f.tiers).map(Number), lo = Math.min(...ks), hi = Math.max(...ks);
-    for (let st = lo; st <= hi + 1e-9; st += 0.5) out[tierAt(f, st)]!.push({ kind: f.kind, ...(f.form ? { form: f.form } : {}), star: st });
-  }
-  return out;
-})();
 
 // ------------------------------------------------------------ words (both UIs)
 
@@ -100,7 +76,7 @@ export function itemName(it: Item): string {
 export const itemLabel = (it: Item): string => `${itemName(it)} (${rarityWord(it)}, ${itemGold(it)} gold)`;
 /** What it does, one line (the artifact's readings, approved). */
 export function itemText(it: Item): string {
-  const x = it.star ?? 1, xp = xpOf(x);
+  const x = it.star ?? 1, xp = xpOf(it);
   switch (it.kind) {
     case 'raise': {
       const on = it.skill ?? 'a skill you pick';
@@ -121,11 +97,8 @@ export function itemText(it: Item): string {
 export const itemKey = (it: Item): string => [it.kind, it.form ?? '', it.star ?? '', it.skill ?? ''].join('|');
 const sameItem = (a: Item, b: Item): boolean => itemKey(a) === itemKey(b);
 
-/** The artifact's XP table (P.inventory.xp, 1★ to 5★); a half star the geometric mean of its neighbours. */
-export function xpOf(star: number): number {
-  const t = P.inventory.xp, lo = t[Math.max(0, Math.floor(star) - 1)]!, hi = t[Math.min(t.length - 1, Math.ceil(star) - 1)]!;
-  return Math.round(Math.sqrt(lo * hi));
-}
+/** D-1097 point 32: a Skill XP item's XP is its value, 1 XP a gold (P.loot.skillXpMult x its level's easy reward). */
+export const xpOf = (it: Item): number => itemValue(it);
 
 // ------------------------------------------------------------ state and draws
 
@@ -136,34 +109,25 @@ const inv = (s: GameState): InventoryState => (s.inv ??= newInventory());
 /** A specific form's skill: one that can use it (a raise: below its star can exist; Skill XP: any). */
 const skillsFor = (it: Item): SkillName[] => (it.kind === 'raise' ? ALL_SKILLS.filter(k => floorStar(k) < (it.star ?? 5)) : [...ALL_SKILLS]);
 
-/** One consumable from the tiers lo..hi, each tier by its weight (P.inventory.tierWeight: D-0973's smoothed counts), then an entry at even odds, then its skill. */
+/**
+ * One consumable from the tiers lo..hi, each tier by the loot's base odds (P.loot.base, D-1098 point 11: one set of base odds for every
+ * draw), then an entry of the loot table's cells at even odds, then its skill. A Skill XP item drawn here has no budget to pick its star:
+ * it takes its lowest (Claude's; the Prestige ladder and the Warehouse gift, outside the loot, D-1097 point 4).
+ */
 export function drawItem(r: RngState, hi: number, lo = 0): Item {
-  const tiers = RARITY.map((_, i) => i).filter(i => i >= lo && i <= hi && ENTRIES[i]!.length);
-  const t = weighted(r, tiers, i => P.inventory.tierWeight[i] ?? 0), e = pick(r, ENTRIES[t]!);
+  const entries = itemEntries(), tiers = RARITY.map((_, i) => i).filter(i => i >= lo && i <= hi && entries[i]!.length);
+  const t = weighted(r, tiers, i => P.loot.base[i] ?? 0), e: Item = { ...pick(r, entries[t]!) };
+  if (e.kind === 'skillXp' && e.star == null) e.star = itemStars(e.kind, e.form)[0]!;
+  return withSkill(r, e);
+}
+/** A specific form's skill (and the volatile raise's specific half, at even odds). */
+export function withSkill(r: RngState, e: Item): Item {
   const f = familyOf(e)!;
   if (f.skill || (f.either && chance(r, 0.5))) return { ...e, skill: pick(r, skillsFor(e)) };
   return { ...e };
 }
-/**
- * D-0996 (Claude's starting weights): a quest's consumable drop: its rarity tier by P.items.dropWeights from Uncommon (tier 2) up,
- * "Legendary and above" (tiers 8 to 12) sharing P.items.dropTop by the Inventory's tierWeight; then an entry of that tier.
- */
-export function dropItem(r: RngState): Item {
-  const w = P.items.dropWeights, top = RARITY.map((_, i) => i).filter(i => i >= 8), topSum = top.reduce((a, i) => a + (P.inventory.tierWeight[i] ?? 0), 0);
-  const tiers = RARITY.map((_, i) => i).filter(i => i >= 2 && ENTRIES[i]!.length);
-  const t = weighted(r, tiers, i => (i < 8 ? w[i - 2] ?? 0 : (P.items.dropTop * (P.inventory.tierWeight[i] ?? 0)) / topSum));
-  return drawItem(r, t, t);
-}
-/**
- * A consumable's gold value (P.inventory.gold: one number each, by kind and form, a whole star's; a half star the geometric mean of
- * its neighbours, a star outside the row its nearest). Both UIs show it on the item (balance.md section 0 step 6).
- */
-export function itemGold(it: Item): number {
-  const row = P.inventory.gold[it.form ? `${it.kind}:${it.form}` : it.kind];
-  if (row == null || typeof row === 'number') return row ?? 0;
-  const ks = Object.keys(row).map(Number), at = (x: number): number => row[Math.max(Math.min(...ks), Math.min(Math.max(...ks), x))]!, st = it.star ?? 1;
-  return Math.round(Math.sqrt(at(Math.floor(st)) * at(Math.ceil(st))));
-}
+/** D-1097 points 8, 15, 32 (currency.md "Values"): a consumable's gold value, the easy quest's whole reward at its level (Skill XP x5). Both UIs show it. */
+export const itemGold = (it: Item): number => itemValue(it);
 /** D-0996: the rarity tier of a star (D-0970's words by star: 1★ Common .. 5★ Legendary, a half star at the "+" tier between). */
 export const starTier = (star: number): number => Math.max(0, Math.min(RARITY.length - 1, Math.round((star - 1) * 2)));
 export const starRarity = (star: number): string => RARITY[starTier(star)]!;
@@ -280,7 +244,7 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
       }
       break;
     case 'skillXp': {
-      const xp = xpOf(x);
+      const xp = xpOf(it);
       for (const m of units(s, true)) {
         if (it.form === 'specific') { row({ unit: m.id, skill: it.skill }, whoOf(m), `${whoOf(m)}: ${it.skill}`, xpRow(m, it.skill!, xp)); continue; }
         if (it.form === 'random') {
@@ -392,7 +356,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       return `${u.name} learns ${k} at ${STAR_NUM(u.skills[k]!.star)}${lost}`;
     }
     case 'skillXp': {
-      const xp = xpOf(x), k = tg.skill ?? pick(r, held(m!));
+      const xp = xpOf(it), k = tg.skill ?? pick(r, held(m!));
       const before = m!.skills[k]!.level;
       gainSkillXp(m!, k, xp, ev, 'item');
       const after = m!.skills[k]!.level;

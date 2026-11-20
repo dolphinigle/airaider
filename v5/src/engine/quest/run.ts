@@ -4,11 +4,12 @@
 import { P } from '../params';
 import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
-import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run } from '../types';
+import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run, Ticket } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightInput, fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
 import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
+import { boxText, dropLabel, noteBox } from '../loot';
 import { answers, packAtDeparture, packCost } from './items';
 import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
@@ -40,7 +41,7 @@ export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
   return mercs.reduce<Merc | undefined>((best, m) => (!best || effLevel(m, skill) > effLevel(best, skill) + 1e-9 ? m : best), undefined);
 }
 
-export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
+export const dropText = (d: Drop): string => (d.kind === 'ticket' ? ticketShown(d.ticket) : dropLabel(d)); // D-0466: its leans as data
 
 /** End week with a full plan: the squad departs (D-0305). Sets s.quest.run; the week module sets the phase. Returns the foresee copy
  *  (D-0599), the run played to its end on it, which the week module carries on to prepare next week (D-0721). */
@@ -59,21 +60,36 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
   // D-0721 part 3: the squad carries the quest's Unknowns: each unit one's recruit is rolled now (hidden), its AI calls asked
-  for (const n of s.quest.run.quest.nodes) if (n.drop?.kind === 'ticket') prepareUnit(s, n.drop.ticket);
+  for (const n of s.quest.run.quest.nodes) for (const t of dropTickets(n.drop)) prepareUnit(s, t);
   const f = foreseeCopy(s);
   s.quest.run.foreseen = f.foreseen; // D-0599: the whole run played on a copy; the real state is untouched
   runAfterRequest(s, s.quest.run);   // D-0599: the lines after each node and the way home, from the foreseen facts
   return f.copy;
 }
 
-/** Passing a node banks its drop (D-0305). */
-function bankDrop(run: Run, d: Drop | null, ev: GameEvent[]): void {
-  if (!d) return;
+/** The Unknowns a drop holds (a box's inside it): each is rolled at departure (D-0721 part 3). */
+const dropTickets = (d: Drop | null): Ticket[] => (!d ? [] : d.kind === 'ticket' ? [d.ticket] : d.kind === 'box' ? d.box.contents.flatMap(dropTickets) : []);
+
+/** One thing into the run's bank: goods, an Unknown, a consumable; a lootbox is opened on the spot (D-1099 point 8), its contents banked. */
+function bankThing(s: GameState, run: Run, d: Drop, ev: GameEvent[]): void {
   if (d.kind === 'goods') run.banked.goods[d.good] = (run.banked.goods[d.good] ?? 0) + d.qty;
-  else run.banked.tickets.push(d.ticket);
+  else if (d.kind === 'ticket') run.banked.tickets.push(d.ticket);
+  else if (d.kind === 'item') (run.banked.items ??= []).push(d.item);
+  else {
+    for (const x of d.box.contents) bankThing(s, run, x, ev);
+    run.banked.gold += d.box.gold; // a box's rest in gold comes home with the quest's gold (Claude's)
+    (run.banked.boxes ??= []).push(d.box);
+    run.log.push(boxText(d.box));
+    noteBox(s, d.box, ev);
+  }
+}
+/** Passing a node banks its drop (D-0305). */
+function bankDrop(s: GameState, run: Run, d: Drop | null, ev: GameEvent[]): void {
+  if (!d) return;
   const text = `Found: ${dropText(d)}.`;
   run.log.push(text);
   ev.push({ t: 'drop', drop: d, text });
+  bankThing(s, run, d, ev);
 }
 
 /**
@@ -133,7 +149,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     run.fightsWon++;
     run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won
     run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${node.gold} gold.${healed.length ? ` Patched up after it: ${healed.join(', ')}.` : ''}`);
-    bankDrop(run, node.drop, ev);
+    bankDrop(s, run, node.drop, ev);
   } else if (res.outcome === 'wipe') {
     run.result = 'wipe';
   } else {
@@ -202,7 +218,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
   speakAfter(s, run, idx, ev);
-  if (!run.result) bankDrop(run, node.drop, ev);
+  if (!run.result) bankDrop(s, run, node.drop, ev);
 }
 
 /**
@@ -223,8 +239,6 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) {
     run.result = 'win';
-    // D-0996: a hard or nightmare quest's consumable comes home with a win
-    if (run.quest.itemDrop) { (run.banked.items ??= []).push(run.quest.itemDrop); const text = `Found: ${itemLabel(run.quest.itemDrop)}.`; run.log.push(text); ev.push({ t: 'info', text }); }
   }
   // quests.md Open details (Claude's reading, E-0039 r4): a wipe keeps what was banked, gold and drops; the
   // injuries are the price (v4's 20% gold and lost drops made one bad fight cost the whole week)
@@ -233,7 +247,7 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
 }
 
 function endLine(run: Run, ev: GameEvent[]): void {
-  const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
+  const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length + (run.banked.items?.length ?? 0)} drops.`;
   run.log.push(text);
   ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });
 }
@@ -252,7 +266,7 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
   for (const t of run.banked.tickets) prepareUnit(s, t); // D-0721: rolled at departure already; nothing new
-  for (const it of run.banked.items ?? []) giveItem(s, it); // D-0996: the quest's consumable
+  for (const it of run.banked.items ?? []) giveItem(s, it); // the quest's consumables (D-1098: loot)
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}${(run.banked.items ?? []).map(i => `, ${itemLabel(i)}`).join('')}.` });

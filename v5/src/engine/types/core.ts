@@ -5,7 +5,7 @@
 import type { RngState } from '../rng';
 import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
 import type { Merc, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
-import type { Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
+import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
@@ -56,6 +56,7 @@ export interface GameState {
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
   inv?: InventoryState;    // D-0970, D-0976: the consumables held (the Inventory, opened by the Warehouse) and the combinator (engine/inventory)
   prep?: PrepWeek;         // D-0720, D-0721: next week, prepared at the End week click and hidden until the report is left (week/prep.ts)
+  opened?: Lootbox[];      // D-1099: the lootboxes opened this week, in order (both UIs' gacha reveal shows each once); reset each week
 }
 
 /**

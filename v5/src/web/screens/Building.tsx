@@ -137,23 +137,17 @@ function Toggles({ s, name, cs, send }: { s: GameState; name: string; cs: Choice
   })}</span>;
 }
 
-/** The War Room's Hunt for: a Toggle per reward kind (the tg choices), then with goods on, a Toggle per wanted good. */
-function HuntFor({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const kinds = cs.filter(c => c.cmd.t === 'target'), goods = cs.filter(c => c.cmd.t === 'targetGood');
-  if (!kinds.length && !goods.length) return null;
-  const want = s.quest.target.good;
+/** The War Room's Hunt for: a Toggle per reward kind (the tg choices); D-1099 point 6: each ticked kind leans its loot row. */
+function HuntFor({ cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const kinds = cs.filter(c => c.cmd.t === 'target');
+  if (!kinds.length) return null;
   const KICON: Record<string, string> = { gold: RESOURCE_GLYPH.gold, recruit: KIND_ICON.recruit!, captive: KIND_ICON.captive!, goods: '📦' };
-  const wanted = [...new Set([...(want ? [want] : []), ...goods.map(c => (c.cmd as { good: string | null }).good).filter((x): x is string => !!x)])];
   return (
     <Panel title="Hunt for" icon="🎯" testid="hunt-for">
       <span className="bs-toggles">{kinds.map(c => {
         const cmd = c.cmd as { kind: string; on: boolean };
         return <Toggle key={c.id} on={!cmd.on} icon={KICON[cmd.kind] ?? '❔'} c={c} send={send} tip={[cmd.kind.charAt(0).toUpperCase() + cmd.kind.slice(1), c.label]} />;
       })}</span>
-      {wanted.length > 0 && <span className="bs-toggles">{wanted.map(g => {
-        const c = g === want ? goods.find(x => (x.cmd as { good: string | null }).good === null) : goods.find(x => (x.cmd as { good: string | null }).good === g);
-        return <Toggle key={g} on={g === want} icon={<GoodIcon good={g} />} c={c} send={send} tip={[g, g === want ? 'Wanted next week' : 'Want it next week']} />;
-      })}</span>}
     </Panel>
   );
 }
@@ -283,7 +277,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'buyWare', 'passCaptive'];
+const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'buyWare', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {

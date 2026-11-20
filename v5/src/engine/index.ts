@@ -65,7 +65,7 @@ export type { BoostView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
-export { dropWords, questTier, rewardText, type SlotKind } from './quest';
+export { dropWords, questTier, rewardText } from './quest';
 export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, worldView, hardOpen, nightmareOpen, squad3Open, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, type ItemAnswers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
 export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesFor, rulesOf, traitWants, blessingsOf, fightInput, modChips, modStar, modText, modValue, starValue } from './fight';
 export type { FighterView, Matchup, ModChip } from './fight';
@@ -84,7 +84,8 @@ export {
 } from './week/research';
 export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 // D-0968, D-0970 to D-0976 (engine/inventory): the consumables, the Inventory's rows and targets, the Warehouse's combinator
-export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, itemTier, itemGold, rarityColor, rarityWord, rungCap, rungItem, stackOf, starColor, starRarity, starTier, unitOf, xpOf, dropItem } from './inventory';
+export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, itemTier, itemGold, rarityColor, rarityWord, rungCap, rungItem, stackOf, starColor, starRarity, starTier, unitOf, xpOf, withSkill } from './inventory';
+export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyRarity, drawTier, dropLabel, easyReward, itemLevel, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, wordOdds, type LootOption, type LootRow, type LootPull } from './loot';
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, brokerGold, effTarget, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, KEY_EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
@@ -103,7 +104,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', pitLesson: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
-  target: 'quest', targetGood: 'quest', buyWare: 'quest', passCaptive: 'quest', sell: 'quest',
+  target: 'quest', buyWare: 'quest', passCaptive: 'quest', sell: 'quest',
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts',
   useItem: 'inventory', combine: 'inventory',

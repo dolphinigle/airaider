@@ -1,0 +1,181 @@
+// engine/loot: a budget becomes things (docs/design/loot.md; D-1097, D-1098, D-1099). One pull for every source: a quest's loot half, a
+// request's, a lootbox's contents, the Prestige ladder's box rungs. The source decides its gold split and passes a budget, its difficulty's
+// rarity cap and increased rarity, maybe a lean; loot fills all of it. The table and the odds are data (loot/table.ts, P.loot); this file
+// draws (s.rng only) and makes the things (tickets, goods, consumables, boxes), and grants a pull's things to the base.
+//
+// The pull (loot.md "The pull"): each draw multiplies the budget left by 1 ± P.loot.variance, rolls a rarity tier (tierOdds), then a row
+// among the unlocked rows that give something that fits at that tier (by weight, a lean adding P.loot.leanWeight), then an option of the
+// row's cell (equally likely). A thing fits when its value x its row's price is at most the budget left; a tier with nothing that fits
+// rolls down one tier. Gold, goods, a Material ticket and a lootbox take all the budget left and end the pull; a unit ticket or an item
+// takes its value and the pull goes on; the third draw that is not gold ends it, the rest in gold (D-1098 points 29 to 32).
+
+import { P } from '../params';
+import { float, pick, weighted, type RngState } from '../rng';
+import { GOODS } from '../data';
+import type { Drop, GameEvent, GameState, Item, Lootbox, Ticket } from '../types';
+import { goodValue } from '../base/tree';
+import { forgeOpen } from '../roster/forge';
+import { pensOpen } from '../roster/captives';
+import { promiseLean } from '../roster/tickets';
+import { newTicket, prepareUnit } from '../roster';
+import { giveItem, itemName, withSkill } from '../inventory';
+import { RARITY, boxIr, itemStars, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, type LootOption, type LootRow } from './table';
+import { tally } from '../util';
+
+export * from './table';
+
+/** What a source passes besides its budget. */
+export interface LootOpts {
+  cap: number;             // the highest rarity tier drawn (the difficulty's cap, D-1098 point 3)
+  ir: number;              // the increased rarity (0.5 = +50%)
+  level: number;           // the level its Unknowns are made at (a captive's, a Material's; a recruit is always Lv 1)
+  from: Ticket['from'];    // where its Unknowns say they came from
+  lean?: readonly string[]; // rows leaned (the War Room, D-1099 point 6): each + P.loot.leanWeight
+  inBox?: boolean;         // a lootbox's contents: no gold row and no box (D-1099 point 2)
+}
+/** A pull: the things and the gold the rest was paid in. */
+export interface LootPull { drops: Drop[]; gold: number }
+
+/** One rarity tier drawn from the odds under a cap and an increased rarity (D-1098 points 3, 4). Exported for the Inn and the Captive Market (D-1099 point 5: Effectiveness as IR). */
+export function drawTier(r: RngState, cap: number, ir: number): number {
+  const odds = tierOdds(cap, ir);
+  return weighted(r, RARITY.map((_, i) => i), i => odds[i] ?? 0);
+}
+
+/** The base's top building tier (0 before any stands): goods of tier T drop once it is T - 1 (D-1099 point 7). */
+const topTier = (s: GameState): number => Math.max(0, ...Object.values(s.base.buildings).map(b => b.tier));
+/** D-1099 point 7: a row's option is unlocked: always; goods of tier T once the base's top tier is T - 1; captives with the pens; Materials with the Forge. */
+function unlocked(s: GameState, row: LootRow, o: LootOption): boolean {
+  if (row.unlock === 'goods') return o.thing !== 'goods' || topTier(s) >= o.goodsTier - 1;
+  if (row.unlock === 'prison') return pensOpen(s);
+  if (row.unlock === 'forge') return forgeOpen(s);
+  return true;
+}
+/** A good's home value in gold (D-0302). */
+const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
+const goodsOf = (tier: number): string[] => Object.values(GOODS).filter(g => g.tier === tier).map(g => g.name);
+
+/** The cost of an option against the budget left, or null when it does not fit: a fixed value x the row's price; a row that takes all, 0. */
+function fit(o: LootOption, price: number, left: number): number | null {
+  switch (o.thing) {
+    case 'gold': case 'material': case 'box': return left >= 1 ? 0 : null;
+    case 'goods': return goodsOf(o.goodsTier).some(g => unitGold(g) * price <= left) ? 0 : null;
+    case 'recruit': case 'captive': { const c = unitTicketValue(o.star) * price; return c <= left ? c : null; }
+    case 'item': {
+      if (!o.budgetStar) { const c = itemValue(o.item) * price; return c <= left ? c : null; }
+      const lo = itemValue({ ...o.item, star: itemStars(o.item.kind, o.item.form)[0]! }) * price;
+      return lo <= left ? lo : null;
+    }
+  }
+}
+
+/** A lootbox's contents: a pull on its worth at its star's increased rarity, capped at Mythic, no gold or box inside (D-1099 point 2). */
+export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'>): Lootbox {
+  const inner = loot(s, worth, { cap: P.loot.boxCap, ir: boxIr(star), level: o.level, from: o.from, inBox: true });
+  const best = Math.max(0, ...inner.drops.map(d => d.tier));
+  return { star, worth: Math.round(worth), contents: inner.drops, gold: inner.gold, best };
+}
+
+/** Make the thing an option gives with the budget left; `took` what it takes from the budget, `ends` when it takes all of it. */
+function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: number, opts: LootOpts): { drop: Drop | null; took: number; ends: boolean } {
+  const r = s.rng, price = row.price;
+  switch (o.thing) {
+    case 'gold': return { drop: null, took: 0, ends: true };
+    case 'goods': {
+      const good = pick(r, goodsOf(o.goodsTier).filter(g => unitGold(g) * price <= left)), per = unitGold(good) * price, qty = Math.floor(left / per);
+      return { drop: { kind: 'goods', good, qty, value: Math.round(qty * per), tier }, took: qty * per, ends: true };
+    }
+    case 'recruit': case 'captive': {
+      // a unit ticket's star is its leans' (roster unitTicketStar): one Guaranteed lean at the drawn star makes it that star (Claude's; a 1★ is plain)
+      const t = newTicket(s, o.thing, o.star, opts.level, opts.from, o.star >= 1.5 ? [promiseLean(r, o.star)] : [], false), v = unitTicketValue(o.star);
+      return { drop: { kind: 'ticket', ticket: t, value: Math.round(v * price), tier }, took: v * price, ends: false };
+    }
+    case 'material': {
+      // D-1098 point 24, loot.md: a Material ticket takes all the budget left; its value is that budget (relics.md: its Value quality)
+      const t = newTicket(s, 'material', o.star, opts.level, opts.from);
+      t.value = Math.round(left / price);
+      return { drop: { kind: 'ticket', ticket: t, value: Math.round(left), tier }, took: left, ends: true };
+    }
+    case 'box': {
+      const box = openBox(s, o.star, left / price, opts);
+      return { drop: { kind: 'box', box, value: Math.round(left), tier }, took: left, ends: true };
+    }
+    case 'item': {
+      let it: Item = o.item;
+      if (o.budgetStar) { const fits = itemStars(it.kind, it.form).filter(x => itemValue({ ...it, star: x }) * price <= left); it = { ...it, star: fits.at(-1)! }; }
+      it = withSkill(r, it);
+      const v = itemValue(it);
+      return { drop: { kind: 'item', item: it, value: Math.round(v * price), tier }, took: v * price, ends: false };
+    }
+  }
+}
+
+/** The pull (design/loot.md "The pull"): fills all of `budget`; the drops in the order drawn and the rest in gold. */
+export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
+  const r = s.rng, L = P.loot, rows = lootTable(), drops: Drop[] = [];
+  let left = Math.max(0, budget), gold = 0, nonGold = 0;
+  while (left >= 1 && nonGold < L.draws) {
+    left *= 1 + (float(r) * 2 - 1) * L.variance; // D-1098 point 32: each draw the budget left x the ±10% variance
+    let tier = drawTier(r, opts.cap, opts.ir), cands: { row: LootRow; opts: LootOption[] }[] = [];
+    for (; tier >= 0; tier--) {
+      cands = rows.flatMap(row => {
+        if (opts.inBox && (row.row === 'gold' || row.row === 'box')) return [];
+        const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o) && fit(o, row.price, left) != null);
+        return xs.length ? [{ row, opts: xs }] : [];
+      });
+      if (cands.length) break;
+    }
+    if (!cands.length) break; // nothing fits even at Common (inside a box, or a budget under every price): the rest is gold
+    const c = weighted(r, cands, x => x.row.weight + (opts.lean?.includes(x.row.row) ? L.leanWeight : 0)), o = pick(r, c.opts);
+    const got = make(s, c.row, o, tier, left, opts);
+    if (got.drop) { drops.push(got.drop); nonGold++; }
+    left -= got.took;
+    if (got.ends) break; // gold, goods, a Material ticket or a box takes all; goods' part unit is the rest, in gold
+  }
+  gold += left;
+  return { drops, gold: Math.max(0, Math.round(gold)) };
+}
+
+// ------------------------------------------------------------ words (both UIs)
+
+/** A drop in words: "12 wood", "a 2★ recruit Unknown", "Raise Cooking 3★", "a 3★ lootbox". */
+export function dropWords(d: Drop): string {
+  switch (d.kind) {
+    case 'goods': return `${d.qty} ${d.good}`;
+    case 'ticket': return `a ${starNum(d.ticket.star)} ${d.ticket.kind === 'material' ? 'Material' : d.ticket.kind} Unknown`;
+    case 'item': return itemName(d.item);
+    case 'box': return `a ${starNum(d.box.star)} lootbox`;
+  }
+}
+const starNum = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
+/** A drop with its rarity word: "Raise Cooking 3★ (Epic)". */
+export const dropLabel = (d: Drop): string => `${dropWords(d)} (${RARITY[d.tier] ?? 'Common'})`;
+/** A box's reveal in words (the text UI's opening, the GUI's lines): its stars, then each thing inside with its rarity. */
+export function boxText(b: Lootbox): string {
+  const stars = '★'.repeat(revealStars(b.best));
+  const inside = [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold`] : [])];
+  return `*** A ${starNum(b.star)} LOOTBOX OPENS ${stars} *** ${inside.length ? inside.join(' + ') : 'nothing'}`;
+}
+
+// ------------------------------------------------------------ granting a pull (requests, the ladder's box rungs)
+
+/**
+ * Give a pull's things to the base at once (a request's pay, a box rung): goods to the stock, Unknowns to the Unknowns (rolled, their AI
+ * asked), consumables to the Inventory (kept before the Warehouse), a lootbox opened on the spot (D-1099 point 8: never held): its
+ * contents given the same way, its gold paid, and the box put on this week's reveals (s.opened) with a `box` event. Returns the gold.
+ */
+export function grantDrops(s: GameState, drops: readonly Drop[], ev: GameEvent[]): number {
+  let gold = 0;
+  for (const d of drops) {
+    if (d.kind === 'goods') s.stock[d.good] = (s.stock[d.good] ?? 0) + d.qty;
+    else if (d.kind === 'ticket') { s.roster.tickets.push(d.ticket); prepareUnit(s, d.ticket); tally(s, 'unknown'); }
+    else if (d.kind === 'item') giveItem(s, d.item);
+    else { gold += grantDrops(s, d.box.contents, ev) + d.box.gold; noteBox(s, d.box, ev); }
+  }
+  return gold;
+}
+/** A box opened: on this week's reveals (both UIs show each once) and its `box` event (the text UI prints it). */
+export function noteBox(s: GameState, b: Lootbox, ev: GameEvent[]): void {
+  (s.opened ??= []).push(b);
+  ev.push({ t: 'box', box: b, text: boxText(b) });
+}

@@ -11,7 +11,7 @@ import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
-  BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, packOf, rarityColor, type ItemOption,
+  BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
 } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -63,12 +63,18 @@ const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.fi
 const first = (s: GameState, ids: string[]): string => ids.map(id => mercOf(s, id)?.name.split(' ')[0]).filter(Boolean).join(', ');
 
 /** A drop in words for a tip: goods with their icon, an Unknown with its kind icon and its leans (D-0466, ticketShown). */
-const dropTip = (d: Drop): string => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : `${KIND_ICON[d.ticket.kind] ?? '❔'} ${ticketShown(d.ticket)}`);
+const dropTip = (d: Drop): string => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : d.kind === 'ticket' ? `${KIND_ICON[d.ticket.kind] ?? '❔'} ${ticketShown(d.ticket)}` : `${d.kind === 'box' ? '🎁' : '🧪'} ${dropLabel(d)}`);
 /**
  * A drop slot of the reward (the designer, 2026-11-20: "a quest that deals 80 gold and 10 wood"), written: a material as its icon, count and
  * name; an Unknown as its kind icon, star row and lean chips (D-0467) and its kind in words. `short`: the count alone (the tabs).
  */
 function DropIcon({ d, short }: { d: Drop; short?: boolean }) {
+  // D-1098: a consumable and a lootbox show their rarity word as a coloured chip (ui-language.md); a box's contents stay hidden until it opens
+  if (d.kind === 'item' || d.kind === 'box') {
+    const word = LOOT_RARITY[d.tier] ?? 'Common', color = RARITY_COLOR[d.tier] ?? 'grey';
+    const lines = d.kind === 'box' ? [`🎁 ${dropWords(d)} (${word})`, 'part of the reward: opened the moment its node is passed; what is inside shows then'] : [`🧪 ${itemLabel(d.item)}`, itemText(d.item), 'part of the reward: a consumable, comes home when its node is passed'];
+    return <span className="qb-drop t" data-testid="reward-drop" data-kind={d.kind} {...tip(lines)}><span aria-hidden="true">{d.kind === 'box' ? '🎁' : '🧪'}</span>{!short && <b>{dropWords(d)}</b>} <span className={`rar rar-${color}`}>{word}</span></span>;
+  }
   return d.kind === 'goods'
     ? <span className="qb-drop" data-testid="reward-drop" data-good={d.good} {...tip([`${d.qty} ${d.good}`, 'part of the reward: a build material, comes home whole when its node is passed'])}><span aria-hidden="true"><GoodIcon good={d.good} /></span><b>{d.qty}{short ? '' : ` ${d.good}`}</b></span>
     : <span className="qb-drop t" data-testid="reward-drop" data-kind={d.ticket.kind} {...tip([`${KIND_ICON[d.ticket.kind] ?? '❔'} ${ticketShown(d.ticket)}`, 'part of the reward: an Unknown, comes home when its node is passed'])}><TicketChips t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} />{!short && <b className="qb-dkind">{d.ticket.kind} Unknown</b>}</span>;
@@ -126,14 +132,13 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
         <TypeChips q={q} />
       </span>
       {q.mods.length > 0 && <span className="qb-mods"><ModChips q={q} /></span>}
-      {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'this quest carries the wanted drop'])}>🎯</span>}
+      {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'its loot leans to the kinds ticked at the War Room'])}>🎯</span>}
     </span>
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
       {q.stands != null && <Stays s={s} q={q} />}
       {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · softened by {el.softener} ({el.who})</span>}
-      {q.itemDrop && <span className="qb-cdrop" data-testid="consumable-drop"><span className={`rar rar-${rarityColor(q.itemDrop)}`}>{itemLabel(q.itemDrop)}</span> on a win</span>}
       <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>
     </span>
     <Path s={s} q={q} sq={sq} />
@@ -321,7 +326,7 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
 export function Board({ s, cs, send }: ScreenProps) {
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
-  const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good), wv = worldView(s), locked = lockedPlaces(s);
+  const t = s.quest.target, targetOn = targetingOpen(s) && t.kinds.length > 0, wv = worldView(s), locked = lockedPlaces(s);
   // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
   for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
@@ -330,8 +335,8 @@ export function Board({ s, cs, send }: ScreenProps) {
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>
         {wv && <span data-testid="world-chip"><Chip icon="🛡" text={wv.line} tone={wv.band >= wv.threat ? 'ok' : 'warn'}
           tip={['Threat', "The land's threat grows with your Prestige; quests are set to it."]} /></span>}
-        {targetOn && <span data-testid="target-chip"><Chip icon="🎯" text={[...t.kinds.map(k => KIND_ICON[k] ?? (k === 'gold' ? '🪙' : k === 'goods' ? '📦' : k)), t.good ? goodIcon(t.good) : ''].join(' ')}
-          tip={['War Room target', `next week: ${t.kinds.join(', ') || 'none'}${t.good ? `, wanted ${t.good}` : ''}`, 'set it on the War Room\'s card']} /></span>}
+        {targetOn && <span data-testid="target-chip"><Chip icon="🎯" text={t.kinds.map(k => KIND_ICON[k] ?? (k === 'gold' ? '🪙' : k === 'goods' ? '📦' : k)).join(' ')}
+          tip={['War Room target', `next week's loot leans to: ${t.kinds.join(', ') || 'none'}`, 'set it on the War Room\'s card']} /></span>}
         {wp && <Act c={wp} send={send} kind="small" testid="weekplan">Week plan</Act>}
         {!sel && <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>}
       </>} />

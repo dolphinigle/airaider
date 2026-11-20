@@ -1,6 +1,7 @@
 // Every key tools/balance-apply.mjs writes into params.ts, with its value and its source in the table (cite): one list, read by the apply
 // and by `node tools/balance-table.mjs --trace` / `--check` (balance.md section 0: every number written into the game traces to a row).
 import { T } from './tunables.mjs';
+import { quest } from './derive.mjs';
 
 const LEVELS_FIRST = n => { for (let L = 1; L <= T.MAX_LEVEL; L++) if (T.SQUAD(L) >= n) return L; return T.MAX_LEVEL; };
 export function writes(D, C) {
@@ -90,8 +91,7 @@ export function writes(D, C) {
     { path: 'items.tierStep', value: T.STEPS[6], cite: `${doc('effectiveness')}: the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)` },
     { path: 'captives.controlPerWp', value: T.THRALLS_PER_MASTER, cite: `${doc('morale')}: THRALLS_PER_MASTER, the designer's 1 master : 4 thralls (D-1060): Control = this x the masters' WP at the Torture Chamber's Effectiveness (D-1063); a master at the row with the Chamber's toggles on handles 4 (1 + E + tog) / (1 + E) thralls of its level (E the row's Effectiveness, tog its toggles' net), the group netting at least 4/3 of the mercs (D-1065)` },
     { path: 'captives.defiance', value: [0, ...D.thralls.defiance], cite: `${doc('morale')}: a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)` },
-    { path: 'quest.slotKinds', value: D.slotKinds, cite: `${doc('quests')}: a card's drop slot kinds by tier (E-0380): the Unknowns the rows need, the named materials the purchases' goods part needs, the rest gold` },
-    { path: 'quest.discount', value: Object.fromEntries(Object.entries(T.QUEST_DISCOUNT).map(([k, v]) => [k, Math.round(v * 1000) / 1000])), cite: `the designer (D-1088): a drop in kind takes this x its worth from the card's value (goods, a Material, a consumable 2/3; a recruit or captive 1/2), to be tuned in play` },
+    { path: 'loot.easyReward', value: Array.from({ length: T.MAX_LEVEL }, (_, i) => Math.round(quest('easy', i + 1).budget * T.WP_TO_GOLD)), cite: `D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to ${T.MAX_LEVEL}: an item's value is this at its level (the paper's quest('easy', L))` },
     { path: 'quest.unknownKinds', value: D.unknownKinds, cite: `${doc('quests')}: the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057` },
     { path: 'quest.thrallSell', value: { ...P0.quest.thrallSell, perLevel: T.UNKNOWN_PER_LEVEL }, cite: `${doc('misc')}: a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)` },

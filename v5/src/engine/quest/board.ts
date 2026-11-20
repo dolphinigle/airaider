@@ -3,16 +3,16 @@
 // numbers: balance.md "Quests".
 
 import { P, levelValue } from '../params';
-import { chance, int, pick, shuffle, weighted } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, GOODS, STARRED_MODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName, type StarredMod } from '../data';
-import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, Ticket, TicketKind } from '../types';
+import { chance, int, pick, shuffle } from '../rng';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, STARRED_MODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName, type StarredMod } from '../data';
+import type { CheckOutcome, Difficulty, GameState, Merc, Quest, QuestNode, Run, TargetKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
-import { abilityLevel, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
-import { activeNodes, buildingEff, goodValue, rungsPaid, treeOf } from '../base';
+import { abilityLevel } from '../roster';
+import { activeNodes, buildingEff, rungsPaid, treeOf } from '../base';
 import { questStamp } from '../events/read';
-import { dropItem, itemGold } from '../inventory';
+import { difficultyRarity, dropWords, loot } from '../loot';
 import { checkChance } from './run';
 import { arsenalE } from './items';
 
@@ -50,8 +50,6 @@ export const squad3Open = (s: GameState): boolean => warRoomRuns(s, SQUAD3_NODE)
 export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nightmare';
 /** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
 export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands == null ? null : Math.max(0, q.stands - s.week + 1));
-/** A plain drop slot's kinds: gold, goods or an Unknown of a kind dealt now (roster's ticketKinds: D-0427 no relic, a Material only once the forge stands, D-0428 a captive only once the pens stand). */
-export type DropKind = 'gold' | TicketKind | 'goods';
 /**
  * The War Room's targetable reward kinds (D-0305). D-0426 item 4 (Claude's reading): a Material is a rare find, never ordered, so
  * it is not a target (a ticked Material guaranteed one a week); it drops only from the plain kind roll.
@@ -194,74 +192,8 @@ export function easedNext(s: GameState): number {
 /** D-0305: targeting is War Room T2. */
 export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War Room']?.tier ?? 0) >= 2;
 
-/** quests.md Open details: goods drops (and the wanted good) come from goods of tier ≤ the base's highest tier + 1. */
-export function dropGoods(s: GameState): string[] {
-  const top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
-  return Object.values(GOODS).filter(g => g.tier <= top + 1).map(g => g.name);
-}
-
-/** A good's home value in gold (D-0302: value = the WP to make it, at the peg). */
-const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
-/**
- * D-1088 (the designer: "when quest reward gives non gold, it should give it a "discount""): a drop in kind takes P.quest.discount x its
- * worth from the card's value (goods, a Material, a consumable 2/3; a recruit or captive 1/2), so a slot brings more than its gold would.
- */
-const inKind = (kind: 'goods' | TicketKind | 'item'): number => P.quest.discount[kind] ?? 1;
-/** A unit of a good as a material slot takes it from the card: its home value at the discount. */
-const unitCost = (good: string): number => unitGold(good) * inKind('goods');
-/** A ticket as an Unknown slot takes it from the card: its worth at its kind's discount. */
-const ticketCost = (t: Ticket): number => Math.round(ticketValue(t) * inKind(t.kind));
-const plainTicketCost = (kind: TicketKind, level: number): number => Math.round(plainTicketValue(kind, level) * inKind(kind));
-/** The tier of a quest's level (P.quest.tierStart): its build materials (P.base.costMaterials) and its slot kinds' weights are that tier's. */
+/** The tier of a quest's level (P.quest.tierStart): its build materials (P.base.costMaterials) are that tier's. */
 export const questTier = (level: number): number => P.quest.tierStart.filter(l => level >= l).length || 1;
-
-/** A drop's quality star (balance.md; D-0466: its lean budget): 1★, +½★ at P.quest.dropHalfStar.base, another +½★ at its second. */
-function dropStar(s: GameState): number {
-  const d = P.quest.dropHalfStar;
-  if (!chance(s.rng, d.base)) return 1;
-  return chance(s.rng, d.second) ? 2 : 1.5;
-}
-
-/** An Unknown drop of `kind` (its value from its leans, D-0466), a plain one (no leans) if it overdraws `left`; null if even a plain one doesn't fit. */
-function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Drop | null {
-  if (plainTicketCost(kind, q.level) > left) return null;
-  let ticket = newTicket(s, kind, dropStar(s), q.level, 'quest');
-  if (ticketCost(ticket) > left) ticket = newTicket(s, kind, 1, q.level, 'quest', [], false);
-  return { kind: 'ticket', ticket, value: ticketCost(ticket) };
-}
-
-/**
- * A drop slot's kind (the designer, 2026-11-20: "reserve 50% for gold. then, other 50% you should vary ... and make 100% using gold"):
- * one named build material, one Unknown, or that slot in gold.
- */
-export type SlotKind = 'material' | 'unknown' | 'gold';
-/** A slot as dealt before it is sized: its kind; the War Room's wanted slot also names its good or its Unknown's kind. */
-type SlotSpec = { kind: 'material'; good?: string } | { kind: 'unknown'; ticket?: TicketKind } | { kind: 'gold' };
-
-/**
- * A material slot: one named good in whole units at its home value x the discount (unitCost, D-1088; no mixed box), the slot's worth rounded to whole
- * units, at least 1, more only while the slots' half (`half` left) holds them; null when one unit overdraws `whole` (the card's value
- * left after the drops dealt, so a fight's gold never goes below 0).
- */
-function materialDrop(good: string, worth: number, half: number, whole: number): Drop | null {
-  const per = unitCost(good);
-  if (per > whole) return null;
-  const qty = Math.max(1, Math.min(Math.floor(Math.max(0, half) / per), Math.round(worth / per), Math.floor(whole / per)));
-  return { kind: 'goods', good, qty, value: Math.round(qty * per) };
-}
-
-/**
- * A slot's kind roll: P.quest.slotKinds by the tier of the quest's level, the War Room's ticked kinds leaning it (× P.quest.targetTilt):
- * goods leans the material, a recruit or captive the Unknown, gold the gold (D-0305: kind only, never the item).
- */
-function slotKind(s: GameState, tilt: readonly string[], level: number): SlotKind {
-  const w = P.quest.slotKinds[questTier(level) - 1] ?? { material: 0, unknown: 0, gold: 1 }, t = P.quest.targetTilt, ks = ticketKinds(s);
-  const lean = (on: boolean): number => (on ? t : 1);
-  return weighted(s.rng, ['material', 'unknown', 'gold'] as SlotKind[], k => (k === 'material' ? w.material * lean(tilt.includes('goods'))
-    : k === 'unknown' ? (ks.length ? w.unknown * lean(ks.some(x => tilt.includes(x))) : 0) : w.gold * lean(tilt.includes('gold'))));
-}
-/** An Unknown slot's kind: by the kinds dealt now (P.quest.unknownKinds; captives with the pens, Materials with the forge), a ticked one × P.quest.targetTilt. */
-const slotTicketKind = (s: GameState, tilt: readonly string[]): TicketKind => weighted(s.rng, ticketKinds(s), k => kindWeight(s, k) * (tilt.includes(k) ? P.quest.targetTilt : 1));
 
 /** One quest's skeleton: level, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
 function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[]): Quest {
@@ -319,8 +251,6 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
-  // D-0996: a hard quest drops a consumable about one time in four, a nightmare one in two (on a win, on top of the pay)
-  if (chance(r, P.items.consumableDrop[difficulty] ?? 0)) quest.itemDrop = dropItem(r);
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
   // ui-ai.md: the quest card call picks from these (engine/text/ai.ts); D-0721: the skills a quest-ending check may take, so a swap re-checks it
   quest.deal = questDeal(s, quest, deal, skills, pairs, skills.filter(k => cd.best(k) >= q.gateMinChance));
@@ -328,61 +258,23 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
 }
 
 /**
- * A card's reward (the designer, 2026-11-20): half its value (the budget) is gold, always; the other half is its drop slots
- * (P.quest.drops by difficulty), each worth half ÷ slots and dealt one kind (slotKind): a material slot one named build material of
- * the quest's tier in whole units (materialDrop), an Unknown slot one Unknown (ticketDrop, by the kinds' weights), a gold slot gold.
- * A slot's worth its drop does not take is paid in gold, so the card's total is its value: the fights' gold is the budget less the
- * drops, the checks' expected net (D-1055) and a hard or nightmare win's consumable (D-1057), split evenly over the fights (quests.md
- * Open details "Gold on the line"). `wanted`: the War Room's slot, dealt first. Drops sit on nodes; the boss's node holds the first.
+ * A card's reward (D-1097 points 13, 14: "quests hould decide it ... half of it to be gold, then the other half is given to the LOOT
+ * engine"): half its value (the budget) is gold; the other half is a loot pull (engine/loot) at the difficulty's rarity cap and
+ * increased rarity (D-1098 points 3, 13), the War Room's ticked kinds leaning their rows (D-1099 point 6). The pull's things sit on
+ * nodes (the boss's node holds the first); the gold it paid joins the fights' gold. The fights' gold is the gold half less the checks'
+ * expected net (D-1055) plus the pull's gold, split evenly over the fights (quests.md Open details "Gold on the line").
  */
-function fillRewards(s: GameState, q: Quest, wanted: SlotSpec | null, tilt: readonly string[]): void {
-  const n = P.quest.drops[q.difficulty] ?? 1, worth = q.budget / 2 / n, mats = P.base.costMaterials[questTier(q.level) - 1] ?? [];
-  const drops: Drop[] = [];
-  // the slots' half left (an Unknown dealt by the roll stays inside it, so the gold half holds) and the card's whole value left (a
-  // material's one unit and the War Room's wanted slot may reach into it, as targeting always could; a fight's gold never below 0)
-  let half = q.budget / 2, whole = Math.max(0, q.budget - checksNet(q) - itemIn(q));
-  for (let i = 0; i < n; i++) {
-    const want = i === 0 && wanted ? wanted : null, spec: SlotSpec = want ?? ({ kind: slotKind(s, tilt, q.level) } as SlotSpec);
-    let d: Drop | null = null;
-    if (spec.kind === 'material') {
-      const fits = spec.good ? [spec.good] : mats.filter(g => unitCost(g) <= whole);
-      if (fits.length) d = materialDrop(fits.length === 1 ? fits[0]! : pick(s.rng, fits), worth, half, whole);
-    } else if (spec.kind === 'unknown') d = ticketDrop(s, spec.ticket ?? slotTicketKind(s, tilt), q, want ? whole : Math.min(half, whole));
-    if (!d) continue; // a gold slot, or a drop that does not fit: its worth stays in the gold
-    drops.push(d); half -= d.value; whole -= d.value;
-    if (want) q.targeted = true;
-  }
-  const order = shuffle(s.rng, drops);
+function fillRewards(s: GameState, q: Quest, tilt: readonly string[]): void {
+  const half = Math.round(q.budget / 2), { cap, ir } = difficultyRarity(q.difficulty);
+  const pull = loot(s, q.budget - half, { cap, ir, level: q.level, from: 'quest', lean: tilt }); // D-1099 point 6: each ticked kind leans its own row
+  const order = shuffle(s.rng, pull.drops);
   const others = shuffle(s.rng, q.nodes.map((_, i) => i).slice(0, -1));
   order.forEach((d, i) => { q.nodes[i === 0 ? q.nodes.length - 1 : others[i - 1]!]!.drop = d; });
-  const left = Math.max(0, q.budget - checksNet(q) - itemIn(q) - drops.reduce((a, d) => a + d.value, 0));
+  q.targeted = tilt.length > 0;
+  const left = Math.max(0, half - checksNet(q) + pull.gold);
   const fights = q.nodes.filter(n => n.kind === 'fight');
   const each = Math.floor(left / fights.length);
   fights.forEach((n, i) => { if (n.kind === 'fight') n.gold = each + (i === fights.length - 1 ? left - each * fights.length : 0); });
-}
-
-/**
- * The War Room's wanted slot for next week (D-0305; the designer, 2026-11-20: targeting leans the dealt slots): the named good's material
- * slot (any good the base uses, dropGoods), else one slot of a ticked kind (a recruit or captive: that Unknown; goods: a material of the
- * quest's tier). It lands on one of the newly dealt quests at random among those it fits in (one unit, or a plain Unknown, within the
- * card's value; D-0804: never a standing nightmare). Null when targeting is closed or unset; ticked gold only leans the rolls.
- */
-function wantedSlot(s: GameState, board: Quest[]): { quest: Quest; spec: SlotSpec } | null {
-  const t = s.quest.target;
-  if (!targetingOpen(s)) return null;
-  let spec: SlotSpec | null = null;
-  if (t.good && GOODS[t.good]) spec = { kind: 'material', good: t.good };
-  else {
-    const specs: SlotSpec[] = [...ticketKinds(s).filter(k => t.kinds.includes(k as TargetKind)).map(k => ({ kind: 'unknown' as const, ticket: k })), ...(t.kinds.includes('goods') ? [{ kind: 'material' as const }] : [])];
-    if (specs.length) spec = pick(s.rng, specs);
-  }
-  if (!spec) return null;
-  const sp = spec;
-  const room = (q: Quest): number => q.budget - checksNet(q) - itemIn(q);
-  const fits = board.filter(q => (sp.kind === 'unknown' ? plainTicketCost(sp.ticket!, q.level) <= room(q)
-    : sp.kind === 'material' ? (sp.good ? [sp.good] : P.base.costMaterials[questTier(q.level) - 1] ?? []).some(g => unitCost(g) <= room(q)) : false));
-  if (!fits.length) return null;
-  return { quest: pick(s.rng, fits), spec: sp };
 }
 
 /**
@@ -412,9 +304,8 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, squad) : null;
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
-  const wanted = wantedSlot(s, made);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
-  for (const q of made) fillRewards(s, q, wanted?.quest === q ? wanted.spec : null, tilt);
+  for (const q of made) fillRewards(s, q, tilt);
   const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
   for (const q of made) Object.assign(q, stamp);
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
@@ -444,12 +335,10 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
 /** D-1055: a quest's checks at their expected net gold: a pass's gain at P.quest.checkAt (the odds at the quest's level) less a fail's stake. */
 export const checksNet = (q: Quest): number =>
   Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'check' ? n.pass.amount * P.quest.checkAt - (n.fail.kind === 'shrink' ? n.fail.amount : 0) * (1 - P.quest.checkAt) : 0), 0));
-/** Sum of a quest's drop values, gold and its checks' expected net: equals its budget as generated (quests.md checklist 4; D-1055). */
+/** Sum of a quest's drop values, gold and its checks' expected net: its budget as generated, give or take the loot's ±10% a draw (D-1098 point 32). */
 export const questValue = (q: Quest): number =>
-  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q) + itemIn(q);
-/** D-1057: the share of the budget a hard or nightmare win's consumable takes: its gold value at the discount (D-1088), at most what the checks leave. */
-const itemIn = (q: Quest): number => (q.itemDrop ? Math.min(Math.round(itemGold(q.itemDrop) * inKind('item')), Math.max(0, q.budget - checksNet(q))) : 0);
-/** A card's reward in words, both UIs: its gold for a full win (before the squad's CHA) and each drop as dealt: "80 gold + 10 wood + a recruit Unknown". */
-export const dropWords = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : `a ${d.ticket.star}★ ${d.ticket.kind} Unknown`);
+  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q);
+/** A card's reward in words, both UIs: its gold for a full win (before the squad's CHA) and each drop as dealt: "80 gold + 10 wood + a 1★ recruit Unknown". */
+export { dropWords } from '../loot';
 export const rewardText = (q: Quest): string => [`${questGold(q)} gold`, ...q.nodes.flatMap(n => (n.drop ? [dropWords(n.drop)] : []))].join(' + ');
 export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens

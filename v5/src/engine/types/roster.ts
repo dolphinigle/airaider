@@ -134,8 +134,9 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'forge' | 'captiveMarket'; // captiveMarket: D-1068's candidate // forge: D-0797's Material, with the Forge's build (D-0802)
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'forge' | 'captiveMarket' | 'contract'; // captiveMarket: D-1068's candidate // forge: D-0797's Material, with the Forge's build (D-0802) // contract: a request's loot (D-1097 point 14)
   week: number;
+  value?: number;          // D-1098 point 24: a Material ticket from loot carries the budget it took as its value (relics.md: its Value quality)
 }
 
 /** A quality on a Material or a relic: "Group: Value" with stars (D-0299, D-0427). */
