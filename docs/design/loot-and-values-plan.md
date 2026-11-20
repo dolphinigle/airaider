@@ -63,7 +63,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## Open calls (ask the designer, in order)
 
-- Step 1: the requests building's name and unlock; then the paper (the oomph along the slider, the XP rates, the captive pace); relics after captives.
+- Step 1, the designer's order (2026-11-20): (1) the difficulties (proposed: https://claude.ai/artifact/LqCkHzB5wzvA6q7zmGk7NQ, stacking easy one skill, medium + a second, hard + a trait, nightmare + a third skill, race and gender); (2) the XP-to-WP rate, so a hard request takes sensible weeks; (3) the key table's mapping. Also the requests building's name and unlock; then the paper (the oomph along the slider, the XP rates, the captive pace); relics after captives.
 - Step 3: gold and materials inside or beside the rarity roll; each source's power.
 - Step 5: the box's swing shape; where boxes come from.
 - Elsewhere: showing a card's odds (Monster Hunter style); an item row's maximum budget.
