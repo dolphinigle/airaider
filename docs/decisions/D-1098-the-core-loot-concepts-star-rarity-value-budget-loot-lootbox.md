@@ -115,6 +115,13 @@ The designer, verbatim:
 
 17. **A lootbox has half stars, 1★ to 5★, and its rarity is its star**: 1★ Common, 1½★ Common+, 2★ Uncommon, up to 5★ Legendary (as the tickets' star to rarity). Point 8's contents' IR by star then takes the half steps (Claude's: +625% a half star).
 
+The designer, verbatim:
+
+> "remove the "taken from the budget" from lootbox, its misplaced. we should instead have a core loot table that distributes the budget to LOOT TYPES"
+
+18. **What a thing takes from the budget is not the lootbox's (or any one kind's) rule**: D-1092's "a box takes 0.8 x its worth" leaves the box.
+19. **A core loot table distributes the budget to the loot types** (goods, Material tickets, recruit and captive tickets, items, lootboxes; its shape is set with the designer next).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
