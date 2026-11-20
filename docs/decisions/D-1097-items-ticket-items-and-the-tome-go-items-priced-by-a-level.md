@@ -91,6 +91,10 @@ The designer, verbatim (2026-11-21): "raise skil items tshould start at 2.5* ins
 
 25. **Every raise starts at 2½★** (specific, volatile and generic; the 2★ raises go, and the generic one gains a 2½★). Claude's levels: a raise's level is its star's cap level (4 levels a star plus 1), so the lowest, 2½★, sits on the designer's Lv 11 floor: specific and volatile 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ 21 (273 / 560 / 756 / 982 / 1,337 / 1,742 gold); generic 2 levels higher, capped at 21: 13, 15, 17, 19, 21, 21. Points 22 and 24's levels are replaced. Rarities stay D-0972's until the rarity table (the 2½★ the "+" tier below 3★'s).
 
+The designer, verbatim (2026-11-21): "skipp XP should probably grant more XP" / "maybe 5-10 times the listed"
+
+26. **A Skill XP item should hold more XP than its value: about 5 to 10 times** (pending the designer's answer on captives: at 1 skill XP = 1 gold in a captive's price, D-1094 point 4, an item used on a captive would sell for 5 to 10 times its value).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
