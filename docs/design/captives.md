@@ -72,7 +72,7 @@ One formula for mercs, captives and thralls (§32 (1)). Both buildings work the 
   - Easy and medium ask skills a captive in the pens holds (Nature and Athletics always count); hard and nightmare any of the 18 others.
 - **Multipliers** (§31): easy 1.75, medium 2, hard 3, nightmare 4x.
 - **The budget** (§25; D-1096 §30): the ask's training WP x the multiplier x (1 + the Hall's Effectiveness). The ask's training WP counts its Obedience lesson to L and its skill lessons (XP / r each), so a two-lesson ask is about twice one lesson's work (the old x 2 for the Overseer and the Tutor now comes from the work). The asked part of the captive is paid at the budget and the rest at its full price, so the bonus over the full price is (multiplier - 1) x the ask's value (§19, §25).
-- **It pays in loot** (§27, the designer: "everything pay in loot"), through the loot system (D-1092).
+- **It pays half in gold and gives the other half to the loot engine** (§27; D-1097 point 14, the designer: "for quests and all requests, should just make half of it to be gold, then the other half is given to the LOOT engine").
 - **How long a request stands** (§32 (6)): its training weeks at its row x 1.75, rounded up (Claude's reading of the designer's "4.5 weeks, maybe give 8").
 - **Reroll:** a flat gold amount at every tier; a new request comes next week (§36b; 10 gold, Claude's placeholder).
 - **Effectiveness:** the usual sources (tier steps, the Fittings, its toggles, a relic, gold levels); it raises every request's budget (§25).

@@ -49,7 +49,7 @@ A captive gains value by training; a relic does not. A relic carries the value i
 - **A "looking for" menu sets it** (§18): the Type, and the difficulty (easy, medium, hard, nightmare; the higher ones unlocked by the Hall's upgrades, as the War Room's).
 - **A rarity slider picks a row of the key table; the request asks and pays at that row** (§49, §53), as a captive request's level slider.
 - **Difficulties stack** (§36): easy a relic of the Type; medium + one quality; hard + one trait (Claude's: drawn from a relic held); nightmare + a second quality (Claude's: drawn freely, so a Material with it is hunted).
-- **It pays the relic's whole value x 1.25 / 1.5 / 2 / 2.5** (§15) x (1 + the Hall's Effectiveness, Claude's), in loot.
+- **It pays the relic's whole value x 1.25 / 1.5 / 2 / 2.5** (§15) x (1 + the Hall's Effectiveness, Claude's): half in gold, the other half through the loot engine (D-1097 point 14).
 - It stands until filled; a change in the menu brings a new request next week, with no reroll fee (Claude's).
 
 ## 7. One requests screen, two buildings

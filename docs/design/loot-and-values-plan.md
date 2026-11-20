@@ -16,6 +16,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 - **Loot (D-1092):**
   - One loot system for every reward: quests, contracts, captive requests, maybe events. "everything pay in loot" (D-1094 point 27).
   - **Loot:** priced by its budget, with about ±10% variance. It deals only what fits its budget: a 600 thing never drops from a 500 budget.
+  - **The split is the source's, not the loot engine's** (D-1097 points 13 and 14): quests and every request pay half in gold and give the other half to the loot engine, which fills the budget it is given.
   - **The quest pull:** half gold. Each draw rolls a rarity, then a row in that rarity's pool. Each row has a weight, a requirement and a minimum and maximum budget. Gold ends the pull, and so does the third non-gold reward. A rarity with nothing that fits rolls down. Items appear from T2. There are 16 rows of rarity odds (4 tiers x 4 difficulties).
   - **The loot box:** quests can drop one. It takes 0.8 x its worth from the budget, so a 300 budget can drop a box worth up to 375. It is pre-rolled.
     - Its value swings widely around its worth, with jackpots possible.

@@ -41,6 +41,14 @@ Claude proposed the levels: an item's level is the level its star opens under th
 11. **Annul a skill is Lv 16.**
 12. **Add a skill is Lv 16**: Claude reads this as its lowest star, the higher stars climbing to Lv 21.
 
+Claude asked whether an item's level reads the easy quest's whole reward or its gold half. The designer, verbatim (2026-11-20):
+
+> "whether half ogold or whole reward is not LOOT's job, its the ones that ask for loot's job. For example, quests, quests hould decide it. i think for quests and all requests, should just make half of it to be gold, then the other half is given to the LOOT engine."
+
+13. **The split between gold and loot belongs to the source asking for loot, not to the loot engine.** The loot engine fills whatever budget it is given.
+14. **Quests and every request (captive, relic, goods) pay half their reward in gold and give the other half to the loot engine.**
+15. An item's level therefore reads the easy quest's whole reward (Claude's reading): the item's worth, wherever it drops.
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.

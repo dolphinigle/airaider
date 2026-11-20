@@ -68,7 +68,7 @@ Cut:
 
 ## Values: a level each (D-1097; not built)
 
-An item's value = the easy quest's gold reward at its level (the paper's quest budget: 2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP): Lv 1 18, 3 53, 4 72, 6 113, 8 165, 9 198, 11 273, 12 473, 13 560, 14 654, 16 865, 17 982, 18 1,153, 19 1,337, 20 1,533, 21 1,742. The level also gates the drop: an item drops only from a budget it fits (D-1092). A half star sits between its neighbours. The designer set the floors; the spreads and the unmarked levels are Claude's, for the designer to change.
+An item's value = the easy quest's whole reward at its level (D-1097 point 15; the gold and loot split is the quest's, point 14) (the paper's quest budget: 2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP): Lv 1 18, 3 53, 4 72, 6 113, 8 165, 9 198, 11 273, 12 473, 13 560, 14 654, 16 865, 17 982, 18 1,153, 19 1,337, 20 1,533, 21 1,742. The level also gates the drop: an item drops only from a budget it fits (D-1092). A half star sits between its neighbours. The designer set the floors; the spreads and the unmarked levels are Claude's, for the designer to change.
 
 | Item | 1★ | 2★ | 3★ | 4★ | 5★ |
 |---|---|---|---|---|---|
