@@ -1,0 +1,28 @@
+---
+id: D-1092
+title: "One loot system for every reward (quests, contracts, maybe events), with the loot box: a reward of a set worth opened by the same formula"
+status: proposed
+date: 2026-11-20
+decided-by: designer
+supersedes: []
+amends: [D-1089]
+superseded-by:
+evidence: []
+sources: []
+---
+
+## Context
+
+D-1089 designed a quest card's drop table on one rarity system; D-1091 the Inn's and the Captive Market's spending. The designer widened it to every source of rewards.
+
+## Decision
+
+The designer, verbatim (2026-11-20): "next: i think what we want to design is a "LOOT" system. this is usable whenever theres something that gie rewards: quests, contracts, even random events maybe. Pls research esp. path of exile how they determine loot (i think they do similar the rarity thing)." Then: "this also unlocks another new form reward, a "loot box", e.g., a quest can give a loot box worht 200g instead of ordinary reward, and the loot box, if obtained, will be opened, using the same formula."
+
+1. One loot system: any reward source (a quest card, a contract, an event) hands it a budget and its context, and it deals the reward by the D-1089 rules.
+2. The loot box: a reward of a set worth (e.g. 200 gold) dealt in place of an ordinary reward; once obtained it is opened by the same formula.
+3. Research first (Path of Exile above all); the design is to be proposed.
+
+## Consequences
+
+- D-1089's quest drop table becomes this system's quest use. Not built.
