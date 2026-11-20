@@ -203,6 +203,12 @@ The designer, verbatim:
 
 36. **The price multipliers**: gold 1.0, goods 0.8, recruit and captive tickets 1.0 (they are very cheap now), Material tickets 1.0, Skill XP and every item 1.0, lootboxes 0.9 (point 35's proposals replaced; D-1088's discount is gone but for goods and boxes).
 
+The designer, verbatim:
+
+> "captive, recruit and material ticket weighting should be tuned by balancer so that they hit its rarity goal (the how many we want per game thing)."
+
+37. **The recruit, captive and Material ticket rows' weights are fitted by the balancer** so each lands its count a game (on paper, from the key table's needs: E-0380's Unknowns the rows need, recruits and Materials). The other rows stay at weight 1. Flagged by Claude: the captive ticket has no count target of its own yet (the paper weighs captives as recruits, a choice); it needs the designer's number.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
