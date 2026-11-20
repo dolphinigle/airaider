@@ -1132,14 +1132,16 @@ export function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
 /**
  * The designer (2026-11-20: "it should raise the trainee level to the average of the trainee and trainer, minimum 1 level ... dont
  * use base level, use effective level"): the level a week's Level lesson brings the student to: the mean of the two working levels
- * (workingLevel: the level Morale supports and the manpower overage leaves), rounded up, at least its own level + 1; never past
- * P.roster.maxLevel, the game's top level.
+ * (workingLevel: the level Morale supports and the manpower overage leaves), rounded DOWN (the designer, 2026-11-20: "change it so its
+ * floored, so that if trainee is only 1 level below trainer, that training is not possible and not available"; was rounded up, at least
+ * its level + 1); never past P.roster.maxLevel, the game's top level. At or under the student's own level the lesson is not offered
+ * (base/training's canLevelLesson) and pauses.
  */
 /** The Training Ground lesson whose `skill` is this teaches a level, not a skill (Lesson.skill; the designer, 2026-11-20). */
 export const LEVEL_LESSON = 'Level';
 export const isLevelLesson = (l: { skill: string }): boolean => l.skill === LEVEL_LESSON;
 export const levelLessonTo = (student: Merc, trainer: Merc): number =>
-  Math.min(P.roster.maxLevel, Math.max(Math.ceil((workingLevel(student) + workingLevel(trainer)) / 2), student.level + 1));
+  Math.min(P.roster.maxLevel, Math.floor((workingLevel(student) + workingLevel(trainer)) / 2));
 /**
  * A Level lesson's week: the student is at `level` with an empty XP bar (the level reached, as a level-up does: HP to max, skills
  * waiting on the level settle). Morale and the manpower overage still cap the level it works at (workingLevel).

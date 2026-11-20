@@ -3,7 +3,7 @@
 // and "DERIVE recruit price -- it should be calculated from inn WP".
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
-import { TRAINING, lessonLine, lessonStatus, makeBuilding } from '../src/engine/base';
+import { TRAINING, canLevelLesson, lessonLine, lessonStatus, makeBuilding } from '../src/engine/base';
 import {
   LEVEL_LESSON, innTicket, innWorkFor, levelLessonTo, newTicket, plainTicketValue, restockMarket, rowMeanStar, ticketUnit, ticketValue, workingLevel,
 } from '../src/engine/roster';
@@ -62,21 +62,24 @@ describe('the Level lesson', () => {
     for (const m of [a, b]) { m.morale = 1e9; m.moraleLevel = 30; delete m.over; }
     return [a, b];
   };
-  it('the level is the mean of the two working levels rounded up, at least one level up (the designer\'s example and the edges)', () => {
-    expect(levelLessonTo(...pair(1, 10))).toBe(6);   // 5.5 -> 6
-    expect(levelLessonTo(...pair(9, 10))).toBe(10);  // 9.5 -> 10
-    expect(levelLessonTo(...pair(10, 10))).toBe(11); // 10, but at least one level
-    expect(levelLessonTo(...pair(10, 2))).toBe(11);  // a lower trainer: still one level
+  it('the level is the mean of the two working levels rounded down; a trainer one level up or lower gives no lesson (the designer, 2026-11-20)', () => {
+    expect(levelLessonTo(...pair(1, 10))).toBe(5);   // 5.5 -> 5
+    expect(levelLessonTo(...pair(8, 10))).toBe(9);   // two levels up: one level
+    expect(levelLessonTo(...pair(9, 10))).toBe(9);   // 9.5 -> 9: no lesson
+    const [a, b] = pair(9, 10), [c, d] = pair(8, 10);
+    expect(canLevelLesson(a, b)).toBe(false);
+    expect(canLevelLesson(c, d)).toBe(true);
+    expect(canLevelLesson(...pair(10, 2))).toBe(false); // a lower trainer
   });
   it('reads the working level (Morale and the manpower overage), not the level', () => {
     const [a, b] = pair(1, 10);
     b.moraleLevel = 4; // the trainer works at Lv 4
     expect(workingLevel(b)).toBe(4);
-    expect(levelLessonTo(a, b)).toBe(3); // (1 + 4) / 2 = 2.5 -> 3
+    expect(levelLessonTo(a, b)).toBe(2); // (1 + 4) / 2 = 2.5 -> 2
     b.moraleLevel = 30; b.over = 2; // the overage takes 2 off what Morale supports: supported 28, still above Lv 10
-    expect(levelLessonTo(a, b)).toBe(6);
+    expect(levelLessonTo(a, b)).toBe(5);
     b.moraleLevel = 8; // supports 8, less the overage's 2: works at Lv 6
-    expect(levelLessonTo(a, b)).toBe(4); // (1 + 6) / 2 = 3.5 -> 4
+    expect(levelLessonTo(a, b)).toBe(3); // (1 + 6) / 2 = 3.5 -> 3
   });
 
   /** A Training Ground, mercs[0] its trainer at Lv 10, mercs[1] a new recruit at Lv 1 with a home Job. */
@@ -99,22 +102,22 @@ describe('the Level lesson', () => {
     let x = play(s, pick(s, c => c.id === 'training'));
     x = play(x, pick(x, c => c.cmd.t === 'open' && c.cmd.id === student.id));
     const opt = pick(x, c => c.cmd.t === 'lesson' && c.cmd.skill === LEVEL_LESSON);
-    expect(opt.label).toContain('Lv 1 → 6');
+    expect(opt.label).toContain('Lv 1 → 5');
     x = play(x, opt);
     const l = x.base.lessons[0]!;
     expect(l).toMatchObject({ student: student.id, trainer: trainer.id, skill: LEVEL_LESSON });
-    expect(lessonStatus(x, l)).toMatchObject({ teaching: true, level: 1, goal: 6 });
-    expect(lessonLine(x, l)).toContain('Lv 1 → 6 this week');
+    expect(lessonStatus(x, l)).toMatchObject({ teaching: true, level: 1, goal: 5 });
+    expect(lessonLine(x, l)).toContain('Lv 1 → 5 this week');
     const w1 = JSON.parse(JSON.stringify(x)) as GameState; w1.roster.mercs[1]!.xp = 5;
     resolveWeek(w1, [], []);
     const m1 = w1.roster.mercs.find(m => m.id === student.id)!;
-    expect(m1.level).toBe(6);
+    expect(m1.level).toBe(5);
     expect(m1.xp).toBe(0);
     expect(w1.report!.work.some(w => w.building === 'Work Yard' && w.unit === student.id)).toBe(false); // the home Job idles
     expect(w1.report!.work.filter(w => w.unit === trainer.id).every(w => w.building === TRAINING)).toBe(true);
     expect(w1.base.lessons).toHaveLength(1); // still set: next week's jump reads the working levels the week left
     const t1 = w1.roster.mercs.find(m => m.id === trainer.id)!;
-    expect(lessonStatus(w1, w1.base.lessons[0]!).goal).toBe(Math.max(7, Math.ceil((workingLevel(m1) + workingLevel(t1)) / 2)));
+    expect(lessonStatus(w1, w1.base.lessons[0]!).goal).toBe(Math.floor((workingLevel(m1) + workingLevel(t1)) / 2));
     const stop = choices(w1).find(c => c.cmd.t === 'endLesson' && c.cmd.student === student.id);
     expect(stop).toBeTruthy();
   });

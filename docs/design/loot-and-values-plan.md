@@ -28,11 +28,11 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## The order (the designer: values first, captives and relics before that)
 
-1. **Value captives and relics.** Proposed rule: worth = the work a lasting thing adds each week x a payback horizon (weeks) x 10.
-   - A captive's weekly net is its thrall's work less the upkeep: 1/4 of its work (THRALL_UPKEEP_SHARE 3/4). Its sale price is that worth, so keeping and selling are an even choice.
-   - A relic's weekly gain comes from the key table's relic shares (RELICS, RELIC_ANCHORS).
-   - Open: the horizon (the one target), and whether "worth = what it gives over N weeks" is the idea of value at all.
-   - When it is settled, the thrall sale, the forge's cost, the combine cost and the Material Unknowns follow.
+1. **Value captives and relics (D-1094, proposed; the payback horizon is dropped).** The designer: XP has a WP value, a captive sells by its stars and skill levels, and Captive buyers pay more the higher the asked skill stands.
+   - The rates exist on paper: 7 skill XP and 14.6 merc XP per Trainer WP. So 1 skill XP = 10/7 gold.
+   - A captive's price = the XP its skills hold x 10/7, plus its stars' worth. Open: a star's own worth (Claude's lean: the work it saves under the star cap).
+   - Relics: Claude proposes levels like skills, raised by the Forge's work, the effect by level fitted to RELICS / RELIC_ANCHORS. Open: the designer's yes.
+   - When it is settled, the thrall sale, the forge's cost, the combine cost, the XP items and the Material Unknowns follow.
 2. **Values for everything else.**
    - Material Unknowns: today pegged to about one purchase of their tier; re-derive.
    - Recruits: work less wages over the horizon, though recruits grow with training and are limited by manpower.
@@ -61,7 +61,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## Open calls (ask the designer, in order)
 
-- Step 1: the payback horizon; whether worth = what a thing gives over N weeks.
+- Step 1: a captive star's own worth; relic levels yes or no.
 - Step 3: gold and materials inside or beside the rarity roll; each source's power.
 - Step 5: the box's swing shape; where boxes come from.
 - Elsewhere: showing a card's odds (Monster Hunter style); an item row's maximum budget.

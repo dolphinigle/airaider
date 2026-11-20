@@ -262,7 +262,7 @@ const TRAINING_SCREEN: Render = s => {
   }
   const stale = lessonsOf(s).filter(l => !trainers.some(t => t.id === l.trainer));
   for (const l of stale) out.push(`  Unattached: ${lessonLine(s, l)}`);
-  const free = studentsOf(s).filter(m => !lessonFor(s, m.id) && trainers.some(t => placesLeft(s, t.id) > 0 && (canLevelLesson(m) || teachable(m, t).length)));
+  const free = studentsOf(s).filter(m => !lessonFor(s, m.id) && trainers.some(t => placesLeft(s, t.id) > 0 && (canLevelLesson(m, t) || teachable(m, t).length)));
   if (free.length) out.push(`Could learn now: ${free.map(m => m.name).join(', ')}`);
   // what a Trainer assign costs before it is pressed: the Job it leaves and the projected Prestige (the GUI's trainer picker shows the same)
   const moves = choices(s).filter(c => c.cmd.t === 'assign' && c.cmd.building === 'Training Ground').flatMap(c => {

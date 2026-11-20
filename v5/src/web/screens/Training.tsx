@@ -100,12 +100,12 @@ function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTM
 /** The students a free seat could take (the tn choices), as faces; the trainer's own teachable skills under each. */
 function StudentPicker({ s, list, trainer, onPick }: { s: GameState; list: Choice[]; trainer?: Merc; onPick: (c: Choice) => void }) {
   const rows = list.map(c => ({ c, m: unitOf(s, (c.cmd as { id: string }).id) })).filter((x): x is { c: Choice; m: Merc } => !!x.m);
-  const mine = trainer ? rows.filter(x => teachable(x.m, trainer).length || canLevelLesson(x.m)) : rows;
+  const mine = trainer ? rows.filter(x => teachable(x.m, trainer).length || canLevelLesson(x.m, trainer)) : rows;
   return (
     <div className="tg-faces">{(mine.length ? mine : rows).map(({ c, m }) => {
       const sks = trainer ? teachable(m, trainer) : [];
       return (
-        <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, trainer && canLevelLesson(m) ? `Level Lv ${m.level} → ${levelLessonTo(m, trainer)} this week` : null, ...sks.map(k => `${k} ${baseLevel(m, k)} → up to ${baseLevel(trainer!, k)}`)], { named: true })} onClick={() => onPick(c)}>
+        <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, trainer && canLevelLesson(m, trainer) ? `Level Lv ${m.level} → ${levelLessonTo(m, trainer)} this week` : null, ...sks.map(k => `${k} ${baseLevel(m, k)} → up to ${baseLevel(trainer!, k)}`)], { named: true })} onClick={() => onPick(c)}>
           <PortraitCard m={m} size="sm" />
           {sks.length > 0 && <span className="tg-fsk" aria-hidden="true">{sks.slice(0, 4).map(k => <SkillIcon key={k} skill={k} />)}</span>}
         </button>

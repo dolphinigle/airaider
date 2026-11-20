@@ -112,7 +112,9 @@ export function lessonStatus(s: GameState, l: Lesson, away: string[] = awayNow(s
   if (away.includes(student.id)) return pause(`${student.name} is away ${loanedOut(s).includes(student.id) ? 'on loan' : 'on the quest'}`);
   if (isTrainer(s, student.id)) return pause(`${student.name} is a trainer: a trainer's week is teaching`);
   if (isPatient(s, student.id)) return pause(`${student.name} is resting in the Infirmary`);
-  if (lv) return student.level >= P.roster.maxLevel ? pause(`${student.name} is at the top level (Lv ${P.roster.maxLevel})`) : { teaching: true, reason: '', level, trainerLevel, goal, reach, wp, xpWeek, weeks: 1 };
+  if (lv && student.level >= P.roster.maxLevel) return pause(`${student.name} is at the top level (Lv ${P.roster.maxLevel})`);
+  if (lv && goal <= level) return pause(`trainer too low: ${trainer.name} works at Lv ${trainerLevel}, ${student.name} is at Lv ${level} (the average, rounded down, must be above it)`);
+  if (lv) return { teaching: true, reason: '', level, trainerLevel, goal, reach, wp, xpWeek, weeks: 1 };
   if (level >= l.target) return pause(`target reached (Lv ${l.target}): stop it or set a higher target`);
   if (trainerLevel <= level) return pause(`trainer too low: ${trainer.name} has ${skill} ${trainerLevel || 'none'}, ${student.name} is at ${level}`);
   if (level >= skillCap(student)) return pause(`skill capped at Lv ${skillCap(student)} (${skillCapWhy(student)})`);
@@ -133,9 +135,9 @@ export function weeksText(weeks: number | null): string {
   return weeks === 1 ? '1 week' : `${weeks} weeks`;
 }
 /** The Level lesson's rule in words, for the lines and tips. */
-export const levelRule = 'a week takes the student to the average of both working levels, rounded up, at least one level; it runs until stopped';
+export const levelRule = 'a week takes the student to the average of both working levels, rounded down, so the trainer must work at least two levels above; it runs until stopped';
 /** A merc can take a Level lesson: not yet at the game's top level. */
-export const canLevelLesson = (m: Merc): boolean => m.level < P.roster.maxLevel;
+export const canLevelLesson = (m: Merc, trainer?: Merc): boolean => m.level < P.roster.maxLevel && (!trainer || levelLessonTo(m, trainer) > m.level);
 
 /** When the unit's own level or Morale stops a lesson short of its goal: " (then capped at Lv 2: Morale 0 supports Lv 2)". */
 export function capNote(student: Merc, goal: number): string {
@@ -244,7 +246,7 @@ export function trainingChoices(s: GameState): Choice[] {
         }
       }
       // the Level lesson after the skills: this week's jump, shown as "Lv 1 → 6"
-      if (canLevelLesson(picked)) {
+      if (canLevelLesson(picked, t)) {
         const to = levelLessonTo(picked, t), idles = idlesText(s, picked.id);
         out.push({
           id: `tp${unitNo(s, picked)}t${unitNo(s, t)}lv`, group: 'lesson',
@@ -271,7 +273,7 @@ export function trainingChoices(s: GameState): Choice[] {
     }
   }
   for (const m of studentsOf(s)) {
-    if (lessonFor(s, m.id) || !trainers.some(t => t.id !== m.id && placesLeft(s, t.id) > 0 && (canLevelLesson(m) || teachable(m, t).length))) continue;
+    if (lessonFor(s, m.id) || !trainers.some(t => t.id !== m.id && placesLeft(s, t.id) > 0 && (canLevelLesson(m, t) || teachable(m, t).length))) continue;
     out.push({ id: `tn${unitNo(s, m)}`, label: `Choose a lesson for ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'training', id: m.id } });
   }
   return out;
@@ -292,6 +294,7 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
   if (trainer.id === student.id || isTrainer(s, student.id)) return err(ev, 'A trainer cannot be a student, and nobody teaches themselves.');
   if (isLevelLesson(cmd)) {
     if (!canLevelLesson(student)) return err(ev, `${student.name} is at the top level (Lv ${P.roster.maxLevel}).`);
+    if (!canLevelLesson(student, trainer)) return err(ev, `${trainer.name} works at Lv ${workingLevel(trainer)}: too close to ${student.name}'s Lv ${student.level} for a Level lesson (the average, rounded down, must be above it).`);
     const cur = lessonFor(s, student.id);
     if (cur?.trainer !== trainer.id && placesLeft(s, trainer.id) <= 0) return err(ev, `${trainer.name} has no free student place.`);
     s.base.lessons = [...s.base.lessons.filter(l => l.student !== student.id), { student: student.id, trainer: trainer.id, skill: LEVEL_LESSON, target: 0 }];
