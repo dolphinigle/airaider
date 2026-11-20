@@ -47,6 +47,10 @@ Claude then laid out the built relic (a star for its price and placed Prestige, 
 11. The relic's level goes (today the Material's level, which only caps quality stars).
 12. Value has a small effect on the relic's power (amends point 7): a 5★ Value relic, extremely rare, gives its effect x 1.2 (+20%: a +15% Doctoring relic gives +18%). Below 5★, Claude's reading: linear, +4% a Value star. A player can ignore it; a high Value is a real gain. A slot that asks for the Value quality still counts its stars as a wanted quality (point 7).
 
+The designer, verbatim (2026-11-20): "with this change, it should be possible for someone to get lucky and get an endgame 5* craftsmanship relic early, but the value is likely low."
+
+13. A lucky player can get an endgame 5★ Craftsmanship relic early: a Material's star (its rarity, and so the Craftsmanship it forges into) is not capped by the level or the tier. Its value is likely low early. Claude's reading: a Material's value follows where it drops (the loot budget of its source, D-1092), so value rises with the game's progress while the star stays a rarity roll.
+
 Open, asked of the designer: how a relic request pays.
 
 ## Consequences
