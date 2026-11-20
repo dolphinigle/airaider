@@ -28,6 +28,7 @@ The designer, verbatim (2026-11-20):
 2. The drop table: rows with a weight, a requirement (a tier, the difficulty, a building) and a minimum and maximum budget. A row can be drawn while its requirement holds, the budget left is between its minimum and maximum, and its cost (its worth at the D-1088 discount) fits.
 3. Draw a row by weight among those that can be drawn, take its cost from the budget, draw again. Gold always can be drawn; drawing it ends the pull, the budget left paid in gold.
 4. A material has two rows: a lot of 25% of the drop budget, and the rest of the budget (drawn only while at least 25% of the drop budget is left; Claude's reading of "minimum 25" as 25% of the drop budget).
+4b. At most 3 non-gold draws a card; after the third the rest is gold. The designer (2026-11-20): "you should limit number of times it can roll non gold i think. othewrise it an get 10 non gold reward which is weird in ui for sure. i think 3 at most."
 5. Each consumable has its own row (EXP Tome 1%, medium+ only), replacing the separate consumable roll.
 6. Weights with a formula on the paper derive from it (the recruits, Materials and building materials the key table needs); the rest (the items' rows, Gold's) are the designer's targets.
 
