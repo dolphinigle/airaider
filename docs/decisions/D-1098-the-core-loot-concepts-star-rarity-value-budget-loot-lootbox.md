@@ -81,6 +81,12 @@ The designer, verbatim:
 
 11. **The base odds' Legendary is lowered so hard's Legendary is about 1%**: D-0973's weights with Legendary 1 -> 0.47 and Legendary+ 0.1 -> 0.047 (x 0.47, Mythic unchanged). The base words: Common 60.0%, Uncommon 22.7%, Rare 12.3%, Epic 4.54%, Legendary 0.336%, Mythic 0.0205%. Odds a draw: easy 63.1 / 23.9 / 13.0%; medium 36.4 / 36.4 / 19.8 / 7.3%; hard 28.5% Common to Rare, Epic 13.6%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.0%, Mythic 0.18%. Claude's: one set of base weights for every draw, the Inventory's included.
 
+The designer, verbatim:
+
+> "epic also a bit too high on medium, should be around 5%"
+
+12. **The base odds' Epic is lowered so medium's Epic is about 5%**: Epic 5 -> 3.38 and Epic+ 2 -> 1.35 (x 0.675). **The base weights now**: Common 58, Common+ 34.5, Uncommon 20, Uncommon+ 15, Rare 11.5, Rare+ 7.5, Epic 3.38, Epic+ 1.35, Legendary 0.47, Legendary+ 0.047, Mythic 0.0148, Mythic+ 0.01, Mythic++ 0.0068; by word 60.9 / 23.1 / 12.5 / 3.11 / 0.341 / 0.0208%. Odds a draw: easy 63.1 / 23.9 / 13.0%; medium 37.9 / 37.0 / 20.1 / 5.0%; hard 29.9% Common to Rare, Epic 9.3%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.1%, Mythic 0.19%.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
