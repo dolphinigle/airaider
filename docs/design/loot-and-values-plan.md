@@ -43,7 +43,7 @@ The main loot page: the Loot Catalogue, https://claude.ai/artifact/VdGhCdUWc6PUM
    - The per-kind base rarities: recruit Common, captive higher, Material higher.
    - Each source's power: a quest card (suggested: the merc WP at its threat level), a contract, an event, the Inn and Captive Market (WP + the slider's gold).
    - Open: are gold and materials inside the rarity roll or beside it? On paper, the number of finds a card brings is pinned by the key table's needs (E-0380's Unknowns a week).
-4. **Loot (the quest pull and the rest).**
+4. **Loot (the quest pull and the rest). Done in concept: [loot.md](loot.md) (D-1097 the items, D-1098 the engine: the rarity draw, the loot table's rows, price multipliers, weights, unlocks pending).** The lines below are the older plan, kept for the record.
    - The pools by rarity, and the 16 rows of rarity odds.
    - The ±10% variance.
    - The War Room's lean (it multiplies a row's weight; the wanted good is the first draw).

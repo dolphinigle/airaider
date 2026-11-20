@@ -209,7 +209,14 @@ The designer, verbatim:
 
 37. **The recruit, captive and Material ticket rows' weights are fitted by the balancer** so each lands its count a game (on paper, from the key table's needs: E-0380's Unknowns the rows need, recruits and Materials). The other rows stay at weight 1. Flagged by Claude: the captive ticket has no count target of its own yet (the paper weighs captives as recruits, a choice); it needs the designer's number.
 
+The designer, verbatim:
+
+> "i think for now just put: recruit ticket weight 0.5, captive ticket 0.3, relic ticket 0.2"
+
+38. **The ticket rows' weights for now: recruit ticket 0.5, captive ticket 0.3, Material ticket 0.2** ("relic ticket" read as the Material ticket); the balancer's fit (point 37) comes later.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
+- The spec: [design/loot.md](../design/loot.md).
 - The main loot page (every loot thing with its star, rarity, value and effect; the odds): the Loot Catalogue artifact, https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4.
