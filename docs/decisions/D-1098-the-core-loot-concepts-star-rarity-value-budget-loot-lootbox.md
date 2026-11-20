@@ -122,6 +122,10 @@ The designer, verbatim:
 18. **What a thing takes from the budget is not the lootbox's (or any one kind's) rule**: D-1092's "a box takes 0.8 x its worth" leaves the box.
 19. **A core loot table distributes the budget to the loot types** (goods, Material tickets, recruit and captive tickets, items, lootboxes; its shape is set with the designer next).
 
+The designer, verbatim: "and there is where the values should be."
+
+20. **The takes live in the core loot table**: what each loot type takes from the budget (today D-1088's 2/3 and 1/2, D-1092's 0.8 for a box) is a column of the core loot table, beside each type's share, not a rule on the thing.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
