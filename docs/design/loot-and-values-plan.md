@@ -50,8 +50,8 @@ The main loot page: the Loot Catalogue, https://claude.ai/artifact/VdGhCdUWc6PUM
    - The paper: the exact expectation over the budget and the draws (the method in the session's `rarity2.mjs`: a DP over the budget left and the non-gold draws made). Fit the derived weights to the needs; flag the designer's targets.
    - The discount carries over to every row, the consumable included.
    - Then contracts and events.
-5. **The loot box.** Its swing table (shape and width: the designer's numbers), where boxes come from beyond quests, its contents scaled to its worth, pre-rolled.
-6. **The Inn and the Captive Market (D-1095).** Each gives a ticket a week at no gold cost; build the Captive Market's ticket in place of its buy step, and reverse E-0380's Inn peg (`innWorkFor`, the captive floor, the paper's `innWork`) for D-1094's token line.
+5. **The loot box. Settled (D-1099): no swing, rarity does the work, opened at once with a gacha reveal; from loot and added Prestige rungs only.**
+6. **The Inn and the Captive Market (D-1095; D-1099: Effectiveness is increased rarity on the loot rule).** Each gives a ticket a week at no gold cost; build the Captive Market's ticket in place of its buy step, and reverse E-0380's Inn peg (`innWorkFor`, the captive floor, the paper's `innWork`) for D-1094's token line.
 7. **Build and re-derive.**
    - Replace `P.quest.drops`, `P.quest.slotKinds`, `P.items.consumableDrop` and `P.quest.dropHalfStar` with the loot tables.
    - Re-run the whole paper (`balance-table.mjs --check`), and apply.

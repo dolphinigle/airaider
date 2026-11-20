@@ -1,0 +1,37 @@
+---
+id: D-1099
+title: "The lootbox: no value swing, rarity does the work, opened at once with a gacha reveal; boxes from loot and the Prestige ladder; Effectiveness is increased rarity; the War Room lean adds row weight"
+status: accepted
+date: 2026-11-21
+decided-by: designer
+supersedes: []
+amends: [D-1092, D-1095, D-1098]
+superseded-by:
+evidence: []
+sources: []
+---
+
+## Context
+
+With loot designed ([design/loot.md](../design/loot.md), D-1097, D-1098), Claude listed what was left in the pass: the lootbox (step 5: its value swing, where boxes come from, its contents, its increased rarity a star), the Inn's and Captive Market's Effectiveness-to-rarity curve (step 6), the War Room's lean (not carried into loot.md), and its defaults for the unlocks, the Material Value bands, the third non-gold draw and the half-star levels.
+
+## Decision
+
+The designer, verbatim (2026-11-21):
+
+> "(1) lootbox: value swing is not needed after thinking about it. instead, should let RARITY do most of the work: eg say it rolls a legendary 4.5* recruit ticket. then it should play a five star animation or something. basically like opening a lootbox. there are hgh rarity but llow value items (eg most of the tickets) after all. (2) boxes come from loot only and prestige tiers, you can add a few new prestige tiers to smooth out the tiers rewarding loot boxes of various rarties and values, just make sure theyre sufficiently balanced as bonus (so not too big to break the game at that point). (3) for inn and captive market, reuse loot rule. effectivenss counts as increased rarity yes. (4) yes war room should instead add weight to the chosen row. e.g. lean "captive" means add weight tot he captive row. (5) unlock ones are good except that items and lootboxes should not need warehouse. in particular, lootboxes should be IMMEDIATLEY OPENED whenever you get them with a cute gacha animation (like level up). the rest are good. (6) ok rest is ok. go ahead and implement everything overnighta dn balance. REMEMBER TO BALANCE WITH MATH, DERIVE NOT GUESS. DO NTO FORGET THIS OTHERWISE THE NIGHT WORK IS WASTED."
+
+1. **A lootbox has no value swing** (D-1092's swing and jackpots withdrawn). Its contents are worth its worth; **rarity does the work**: what makes a box exciting is the rarity it rolls, and there are high-rarity, low-value things (most tickets).
+2. **A box's contents are a loot pull on its worth** (Claude's reading, the designer's "rest is ok"): the box's star raises the contents' rarity by D-1098 point 21's curve, (1 + IR) x 1.635 a half star, x1 at 1★ to x51 at 5★; the contents are capped at Mythic; gold and boxes are not drawn inside a box, and a remainder no row can take is paid as gold (Claude's).
+3. **The reveal plays by rarity**: the box's best thing sets the animation, its rarity word read as a star count (Common 1, Uncommon 2, Rare 3, Epic 4, Legendary 5, Mythic a sixth, the top; Claude's mapping of "a legendary 4.5* recruit ticket ... a five star animation").
+4. **Boxes come only from loot and the Prestige ladder.** Claude adds a few Prestige rungs that give boxes of rising star and worth, to smooth the ladder's prizes, each **sized as a bonus that does not break the game at that point** (derived, not guessed: the worth is pegged to the economy at the level the paper reaches that rung).
+5. **The Inn and the Captive Market reuse the loot rule: their Effectiveness counts as increased rarity** on their ticket's rarity draw (closes D-1095 point 4's open curve).
+6. **The War Room's lean adds weight to the chosen row**: a lean "captive" adds weight to the captive ticket row (the old "multiplies a row's weight; the wanted good is the first draw" replaced; how much weight is derived in the build).
+7. **The unlocks are Claude's proposal (D-1098 point 34), except that items and lootboxes need no Warehouse**: gold and recruit tickets always; goods of tier T once the base's top building tier is T - 1; captive tickets once the Prison stands; Material tickets once the Forge stands; the item rows and the lootbox always. (Claude's reading: an item won before the Warehouse is still kept until it is built, as today.)
+8. **A lootbox is opened the moment it is won, with a cute gacha animation** (like the level-up one). It is never held.
+9. **The rest of Claude's defaults stand**: the Material Value bands from the easy quest's whole reward at Lv 1, 6, 11, 16 and 21; the third non-gold draw ends a pull, the rest in gold; a half star's level is the rounded mean of its neighbours'; the captive ticket keeps weight 0.3 with no count target, the balancer fitting the recruit and Material weights to the key table's needs.
+10. **Build everything and balance it overnight, on paper, by derivation** (balance.md section 0): every number traces to a formula or a key-table row; a number with no formula is flagged as the designer's target, never guessed.
+
+## Consequences
+
+- [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
