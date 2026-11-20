@@ -51,6 +51,10 @@ The designer, verbatim (2026-11-20): "with this change, it should be possible fo
 
 13. A lucky player can get an endgame 5★ Craftsmanship relic early: a Material's star (its rarity, and so the Craftsmanship it forges into) is not capped by the level or the tier. Its value is likely low early. Claude's reading: a Material's value follows where it drops (the loot budget of its source, D-1092), so value rises with the game's progress while the star stays a rarity roll.
 
+The designer, verbatim (2026-11-20): "for value try capping at 15% for now instead of 20%" "for the bonus effect."
+
+14. Point 12's bonus is capped at +15% for now (was 20%): a 5★ Value gives the relic's effect x 1.15 (a +15% Doctoring relic gives +17.25%). Below 5★, Claude's reading: linear, +3% a Value star.
+
 Open, asked of the designer: how a relic request pays.
 
 ## Consequences
