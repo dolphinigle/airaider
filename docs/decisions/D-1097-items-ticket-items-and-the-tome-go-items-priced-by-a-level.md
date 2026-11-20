@@ -53,21 +53,27 @@ The designer, verbatim (2026-11-20), on the items with no star:
 
 > "key new point: EVERYTHING A LOTO CAN GIVE except for gold SHOULD HAVE RARITY. so yes, you should add rarity to the injury potiosn"
 
-16. **Everything loot can give, except gold, has a rarity**, and so a grade on the ladder, priced at its own level.
+16. **Everything loot can give, except gold, has a rarity.**
 17. **The healing potions get rarities**: graded like the starred items, not one fixed potion each (the grade's meaning is proposed to the designer).
 
 The designer, verbatim (2026-11-21):
 
 > "you should add RARITY to the items with no star, in essence giving them star since rarity and star are the same thing."
 
-18. **Rarity and star are the same thing** for a loot thing (narrowing D-0972's "no star where power doesn't scale" and D-1089's split of rarity from tier, for what loot gives).
+18. ~~Rarity and star are the same thing.~~ Withdrawn by point 21.
 19. ~~Claude's proposal: such an item's star is the highest unit level it works on.~~ Rejected; see point 20.
 
 The designer, verbatim (2026-11-21):
 
 > "no thats not what i meant. what i meant is, for items without rarity, it should just have ONE fixed rarity. for example, healing potion is just a regular 2* or 3* item."
 
-20. **An item whose power does not scale has one fixed rarity, so one fixed star**, and its level follows that star on the tier rows (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21). Claude's picks: healing potion (one injury) 2★, Lv 6; healing potion (all injuries) 3★, Lv 11; attribute trade 3★, Lv 11; Reroll an attack 3★, Lv 11; Annul a skill 4★, Lv 16 (the designer's level, point 11).
+20. **An item whose power does not scale has one fixed star** (point 21), and its level follows that star on the tier rows (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21). Claude's picks: healing potion (one injury) 2★, Lv 6; healing potion (all injuries) 3★, Lv 11; attribute trade 3★, Lv 11; Reroll an attack 3★, Lv 11; Annul a skill 4★, Lv 16 (the designer's level, point 11).
+
+The designer, verbatim (2026-11-21):
+
+> "sorry STAR and RARITY are different. these items should be given a STAR. their RARITY is different and we will decide the RARITY TABLE after this."
+
+21. **Star and rarity stay different** (D-1089 stands): the star is the item's grade, which sets its level and so its value; the rarity is how often it drops. The items with no star get one fixed star (point 20); every item's rarity comes from the rarity table, designed next. This narrows D-0972's "no star where power doesn't scale".
 
 ## Consequences
 
