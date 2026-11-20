@@ -21,6 +21,7 @@ The designer, verbatim (2026-11-20): "next: i think what we want to design is a 
 
 1. One loot system: any reward source (a quest card, a contract, an event) hands it a budget and its context, and it deals the reward by the D-1089 rules.
 2. The loot box: a reward of a set worth (e.g. 200 gold) dealt in place of an ordinary reward; once obtained it is opened by the same formula.
+2b. Its value varies (the designer, 2026-11-20): "lootbox reward, unlike normal reward, should have variable value that averages to the lotobox value. so it can have jackpots etc". A normal reward pays its budget; a loot box's contents vary around its worth, averaging to it, with jackpots possible.
 3. Research first (Path of Exile above all); the design is to be proposed.
 
 ## Consequences
