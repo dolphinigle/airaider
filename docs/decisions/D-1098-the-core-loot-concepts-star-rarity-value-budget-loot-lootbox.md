@@ -153,6 +153,14 @@ The designer, verbatim:
 25. **Every item with more than one star comes in half stars too.** Claude's: a half star's level is the rounded mean of its neighbours' (the specific raise's 13 / 16 / 19 as D-1097 point 22), its rarity the "+" tier between (D-0973).
 26. **Gold is loot, and its rarity is Common.** It is a loot type of the core loot table like the others (amends D-1097 point 16's "except for gold").
 
+The designer on the budget to loot mechanism, verbatim:
+
+> "ok items look good. now lets do the budget -> loot mech. so the mech is first pick rarity, then the part after that we need another table"
+
+> "yes an in particular, that table should make each row sufficiently self contained. for example, it should have separate rows for recurit and captive tickets. a dedicated row for skill xp items, etc. pls pick the rwos judge as best as you can."
+
+27. **After the rarity, a loot table picks the row**: each row is one self-contained loot type, with what it gives at each rarity (its star, tier or form there) and how its amount is set; the rows present at the drawn rarity compete by weight. Recruit and captive tickets are separate rows; Skill XP items have their own row. Claude picks the rows (proposed in the Loot Catalogue).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
