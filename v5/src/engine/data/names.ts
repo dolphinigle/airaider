@@ -100,9 +100,16 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // D-1068: the Inn for captives (Claude's words, for the designer to review in play)
   'Captive Market': {
-    icon: '🏷️', gold: 'Louder Criers', role: 'A Trafficker puts one captive up for sale each week. Built, captives can be sold.', build: 'A block, a bell and a ledger.',
+    icon: '🏷️', gold: 'Louder Criers', role: 'A Trafficker brings one captive Unknown a week, free. Built, captives can be sold.', build: 'A block, a bell and a ledger.',
     steps: [s('Slave Block', 'Buyers on one side, ropes on the other.'), s('Auction Yard', 'A crier, a gallery, a cage for the lots.'), s('Flesh Exchange', 'Caravans of the bound come from three borders.')],
     card: 'Captives for sale', items: { 'Wanted notice': 'Order Book', 'Kin notice': 'Catch List', 'Sharp notice': 'Keen Spotters', 'Exact notice': 'Master Hunters', 'Rope Lines': 'Rope Lines', 'Cage Wagons': 'Cage Wagons', 'Binding Sigils': 'Binding Sigils' },
+  },
+  // D-1094 points 25 to 35 (captives.md section 4): the captive requests' War Room (names Claude's)
+  "Broker's Hall": {
+    icon: '⚖️', gold: 'Smoother Talk', role: 'Buyers ask here for trained captives, and pay their full price and a bonus.', build: 'A bench, a bell and a ledger of buyers.',
+    steps: [s('Back Room', 'Two buyers and a whisper.'), s('Brokerage', 'A crier calls the wants of the week.'), s('Grand Exchange', 'Houses from three borders send their agents.')],
+    card: 'Captive requests', items: { 'Medium Requests': 'Medium Requests', 'Reward targeting': 'Buyer Ledgers', 'Hard Requests': 'Hard Requests', 'Nightmare Requests': 'Nightmare Requests', 'Washed and Oiled': 'Washed and Oiled', "Buyers' Spirits": "Buyers' Spirits", 'Perfumed Lots': 'Perfumed Lots' },
+    specials: { 'Medium Requests': 'turns one easy request into a medium one (a second skill)', 'Reward targeting': 'choose what the requests pay in loot', 'Hard Requests': 'one request becomes hard (a trait too)', 'Nightmare Requests': 'one request becomes a nightmare (a third skill)' },
   },
   'Torture Chamber': {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
@@ -135,7 +142,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   'Training Pit': {
-    icon: '🥊', gold: 'Longer Lessons', role: 'Captives learn skills here before they are sold or kept.', build: 'Dig a sandy pit.',
+    icon: '🥊', gold: 'Longer Lessons', role: 'Trainers teach one captive or thrall: Obedience on Intimidation, or a skill it holds.', build: 'Dig a sandy pit.',
     steps: [s('Sparring Pit', 'Ropes round the edge, sand in the pit.'), s('Cage Arena', 'Bars all round and a crowd above.'), s('Beast Pit', 'Something with teeth waits behind the gate.')],
     items: { Ropes: 'Ring Ropes', 'Cage Fights': 'Cage Fights', 'Beast Bouts': 'Beast Bouts' },
   },
@@ -268,10 +275,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     card: 'Finds recruits', items: { 'Wanted notice': 'Wanted Notice', 'Kin notice': 'Kin Notice', 'Sharp notice': 'Sharp-Eyed Notice', 'Exact notice': 'Exact Description', Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
   },
   'Training Ground': {
-    icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',
+    icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach one merc the skills they hold, up to their own level.', build: 'Posts, dummies and a yard.',
     steps: [s('Drill Yard', 'Lines painted in the dust.'), s('Fencing School', 'Masters with long memories.'), s('War Academy', 'Veterans teach the next war.')],
-    card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
-    specials: { 'Student place 2': '+1 student place' },
+    card: 'Teaches skills', items: { 'Trainer slot': 'Second Trainer', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
   },
   // D-0802, D-0803: the Forge holds every craft (a smith, a tailor, a cook, a scholar works there by the ordered Type); no toggles:
   // one named upgrade a tier, bought for good
@@ -294,7 +300,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     specials: arsenalLines(), // D-1009: made from the items, so the goods named never drift from battleItems.ts
   },
   'Contracts Office': {
-    icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
+    icon: '📜', gold: 'Thicker Ledgers', role: 'Takes work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
     steps: [s('Notice Board', 'Pinned offers flap in the wind.'), s('Brokerage', 'Clerks, ledgers and a strongbox.'), s('Trade Bureau', 'Every contract in the land comes here first.')],
     card: 'Takes contracts',
   },

@@ -5793,7 +5793,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "The Inn for captives: built, it opens selling captives and the Contracts Office's Captive buyers. A Trafficker at work puts one captive Stranger up for sale each week, its quality from the Trafficker's output as the Inn's recruits; it costs what it would sell for (no markup). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%)."
+    "text": "The Inn for captives: built, it opens selling captives (at half their price point 13). A Trafficker at work brings one captive Unknown each week, free; its Effectiveness raises the ticket's rarity (point 5). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%)."
    },
    "upgrades": [
     {
@@ -5843,6 +5843,64 @@
    ],
    "prestigeBonus": "",
    "note": "Its research sits under the Prison."
+  },
+  {
+   "category": "Captives",
+   "name": "Broker's Hall",
+   "status": "draft",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": "The captive requests' War Room (points 25 to 35): a board of buyers who want a trained captive, two requests at the start, more and harder ones up its ladder (Medium Requests T1, a request more T2, Hard Requests T3, Nightmare Requests T4; reward targeting T2). The player sets the asked level on a slider up to the highest merc level. A request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot; a reroll costs a little gold. No Job, as the War Room."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Medium Requests",
+     "tier": 1
+    },
+    {
+     "kind": "special",
+     "name": "Reward targeting",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Hard Requests",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Nightmare Requests",
+     "tier": 4
+    },
+    {
+     "kind": "toggle",
+     "name": "Washed and Oiled",
+     "tier": 2,
+     "consumes": [
+      "oil"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Buyers' Spirits",
+     "tier": 3,
+     "consumes": [
+      "spirits"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Perfumed Lots",
+     "tier": 4,
+     "consumes": [
+      "fragrance"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Its research sits under the Training Pit."
   },
   {
    "category": "Quest and other",
@@ -6005,7 +6063,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Recruits each week. Output raises their quality, not their number.: the Kin notice (T2, no Prestige) ticks races and genders, a lean on the Inn's recruits or on every recruit Unknown, 80%; the Sharp notice (T3) adds 95%, the Exact notice (T4) 99%."
+    "text": "A recruit Unknown each staffed week, free. Its Effectiveness raises the ticket's rarity (point 5), never the count.: the Kin notice (T2, no Prestige) ticks races and genders, a lean on the Inn's recruits or on every recruit Unknown, 80%; the Sharp notice (T3) adds 95%, the Exact notice (T4) 99%."
    },
    "upgrades": [
     {
@@ -6063,21 +6121,16 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Leadership",
-     "slots": 3,
-     "note": "slot 2 at T2, slot 3 at T3"
+     "skill": "Leadership; works at the skill it teaches",
+     "slots": 2,
+     "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "Trainer slots with attached student places: each staffed Trainer opens one student place; the student learns a skill they hold, up to the trainer's own BASE level in it. The trainer's output sets the pace; the trainer's week is teaching and the student's home Job idles."
+    "text": "One lesson (point 36a point 40): a Trainer and one merc trainee; the tier-3 upgrade opens a second Trainer place on the same trainee. Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level in it; two Trainers may teach the same skill or two, their XP adds. The trainer's week is teaching and the trainee's home Job idles."
    },
    "upgrades": [
-    {
-     "kind": "special",
-     "name": "Student place 2",
-     "tier": 2
-    },
     {
      "kind": "toggle",
      "name": "Manuals",
@@ -6113,27 +6166,16 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Intimidation",
-     "slots": 1,
-     "note": ""
-    },
-    {
-     "name": "Trainee",
-     "skill": "any thrall",
+     "skill": "Intimidation; works at the skill it teaches (Obedience on Intimidation)",
      "slots": 2,
-     "note": ""
+     "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "The thralls' training ground: XP for the thralls in the Trainee Job."
+    "text": "One lesson (points 21 to 24, 40): a Trainer and one captive or thrall trainee; the tier-3 upgrade opens a second Trainer place on the same trainee. A Trainer on Intimidation teaches Obedience (the captive's cap), the others the skill they teach, each up to its own level; captives and thralls never learn Intimidation."
    },
    "upgrades": [
-    {
-     "kind": "special",
-     "name": "Trainee slot 2",
-     "tier": 2
-    },
     {
      "kind": "toggle",
      "name": "Ropes",
@@ -6211,17 +6253,10 @@
    "category": "Quest and other",
    "name": "Contracts Office",
    "status": "draft",
-   "jobs": [
-    {
-     "name": "Broker",
-     "skill": "Negotiation",
-     "slots": 2,
-     "note": "slot 2 at T3"
-    }
-   ],
+   "jobs": [],
    "base": {
     "goods": [],
-    "text": "A board of offers a week: Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP), Relic buyer and Captive buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds. The Broker's work points raise what the offers pay (research it in the Library tree; every upgrade holds Prestige)."
+    "text": "A board of offers a week: Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP) and Relic buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds. No Job (point 38): it mirrors the War Room and the Broker's Hall; its Effectiveness raises what the offers pay (research it in the Library tree; every upgrade holds Prestige)."
    },
    "upgrades": [
     {
@@ -6250,7 +6285,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Offers are dealt at the start of a week, with or without a Broker; the Broker raises the pay."
+   "note": "Offers are dealt at the start of a week."
   },
   {
    "category": "Quest and other",

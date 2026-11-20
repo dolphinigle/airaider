@@ -9,7 +9,7 @@ import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState, Ware } from 
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
-import type { ContractsCommand, ContractsEvent, ContractsState } from './contracts';
+import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
@@ -48,6 +48,7 @@ export interface GameState {
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
+  broker?: BrokerState;    // D-1094 point 25: the Broker's Hall's requests and its slider (engine/contracts/broker); absent until it is built
   calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
@@ -72,6 +73,7 @@ export interface PrepWeek {
   board: Quest[];          // the three quests (their AI calls are asked at the click)
   market: Ware[];
   contracts: ContractsState;
+  broker?: BrokerState;
   tickets: Ticket[];       // the Unknowns the start gave (the Inn's, an event's), in order
   hidden: Record<string, Merc>; // D-0721 part 3: their recruits, by ticket id
   stock: Record<string, number>; // goods an event gave (added to the stock as it stands)
@@ -220,5 +222,6 @@ export interface WeekLog {
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
-  contracts?: { supply: number; loan: number; relic: number; captive?: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
+  contracts?: { supply: number; loan: number; relic: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
+  broker?: { captive: number; gold: number }; // D-1094 point 25: the Broker's Hall's sales this week (absent: none)
 }

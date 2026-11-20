@@ -14,7 +14,7 @@ import { allUnits } from '../util';
 
 /** The resolved week's fingerprint: cheap, and any difference in the week's play moves it (the dice above all). */
 export function prepKey(s: GameState): string {
-  return JSON.stringify([s.rng, s.nextId, s.week, s.gold, s.stock, s.base.prestige.held, [...allUnits(s), ...(s.roster.pens ?? [])].map(m => [m.id, m.level, m.xp, m.hp, m.morale, m.injuries.length]), s.roster.tickets.map(t => t.id)]);
+  return JSON.stringify([s.rng, s.nextId, s.week, s.gold, s.stock, s.base.prestige.held, [...allUnits(s), ...(s.roster.pens ?? [])].map(m => [m.id, m.level, Object.values(m.skills).map(k => k?.xp ?? 0), m.obedience?.xp ?? 0, m.hp, m.morale, m.injuries.length]), s.roster.tickets.map(t => t.id)]);
 }
 
 /** What the copy held before its next-week start, so the start's own additions can be told apart. */
@@ -32,7 +32,7 @@ export function keepPrep(s: GameState, c: GameState, mark: PrepMark, ev: GameEve
   for (const [g, n] of Object.entries(c.stock)) { const d = n - (mark.stock[g] ?? 0); if (Math.abs(d) > 1e-9) stock[g] = d; }
   const hidden = Object.fromEntries(Object.entries(c.roster.hidden ?? {}).filter(([id]) => !mark.hidden.has(id)));
   const prep: PrepWeek = {
-    week: c.week, key: mark.key, nextId: c.nextId, events: c.events, board: c.quest.board, market: c.quest.market, contracts: c.contracts,
+    week: c.week, key: mark.key, nextId: c.nextId, events: c.events, board: c.quest.board, market: c.quest.market, contracts: c.contracts, ...(c.broker ? { broker: c.broker } : {}),
     tickets: c.roster.tickets.filter(t => !mark.tickets.has(t.id)), hidden, stock, tally: { ...c.tally }, ev,
   };
   s.prep = prep;
@@ -55,6 +55,7 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
   s.quest.board = p.board;
   s.quest.market = p.market;
   s.contracts = p.contracts;
+  if (p.broker) s.broker = p.broker;
   s.roster.tickets.push(...p.tickets);
   if (Object.keys(p.hidden).length) Object.assign(s.roster.hidden ??= {}, p.hidden);
   for (const [g, n] of Object.entries(p.stock)) s.stock[g] = (s.stock[g] ?? 0) + n;

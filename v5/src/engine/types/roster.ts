@@ -11,7 +11,7 @@ export type Star = number;
 /** A skill on a merc. Effective level = the trained level after its caps, × its attribute factor (D-0298, D-0325; D-0427 removed the worn kit's mods). */
 export interface SkillState {
   star: Star;              // 1★ for an unstarred common skill; a starred skill is 1½★+ (D-0298)
-  level: number;           // trained level, whole; ≤ merc level (hard), past the star cap only slowly (D-0291, D-0298)
+  level: number;           // trained level, whole; capped by Morale (Terror) and Obedience, past the star cap only slowly (D-0298, D-1094 point 33)
   xp: number;              // progress toward the next trained level (fractional skill growth)
 }
 
@@ -49,10 +49,11 @@ export interface Merc {
    *  also when it converts to a merc (the designer: "captives that get CONVERTED to merc doesnt get heir image changes. images are generated once"). */
   art?: string;
   captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
-  pitSkill?: SkillName;    // D-0428: a captive's Training Pit lesson, the one skill it learns (absent: none); the Pit's Trainer output becomes skill XP
+  // D-1096 points 21, 33, 48: a captive's (and a thrall's) Obedience, a captive-only skill trained at the Training Pit on Intimidation: a cap on
+  // its other skills' levels, as Terror is a thrall's. Its star is the unit's star when made (Claude's: it trains as far as its best skill). Absent on a merc
+  obedience?: SkillState;
   // D-0464 item 2: no stored star. A unit's star is its best skill star, a derived readout for display and flavor only (roster's unitStar)
-  level: number;           // 1–20 (D-0291)
-  xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
+  level: number;           // D-1094 point 33: its highest skill level (Obedience not counted), kept by roster's syncLevel; 1-21
   hp: number;              // between quests max (D-0305), less `wound`; max from level and CON (roster's maxHp)
   // wound (D-0451's HP carried with no medicine) removed, D-1047
   attrs: Record<Attr, number>; // D-0457: as rolled, in whole tenths, 50–150 (5.0–15.0, D-0298's curve smoothed); traits, injuries and the relic shift them when read (roster attrTenths)
@@ -204,12 +205,10 @@ export interface RosterState {
 // ------------------------------------------------------------ commands (engine/roster)
 
 export type RosterCommand =
-  | { t: 'levelUp'; unit: string }                  // the click, gated by Morale / Terror (D-0298, D-0299)
   | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and thralls
   | { t: 'reveal'; ticket: string }                 // Meet / Identify, instant (D-0304); ticket 'all' reveals every Unknown at once
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
   | { t: 'keep'; unit: string }                     // D-0428: a met Stranger from a captive ticket → a free pen, as a captive
-  | { t: 'pitLesson'; unit: string; skill: SkillName | null } // D-0428: a captive's Training Pit lesson (a skill it holds), or null to stop it
   | { t: 'ward'; unit: string; order: WardOrder }   // D-0857, D-0859: seat a captive from the pens in the Yard's Captive place with an order, beside the Warden (locks the pair)
   | { t: 'unward' }                                 // D-0859: unlock the pair: both are free, the captive's progress goes to 0
   | { t: 'toPens'; unit: string }                   // D-0857 point 1: a thrall back to the pens, free and at once (a free pen)

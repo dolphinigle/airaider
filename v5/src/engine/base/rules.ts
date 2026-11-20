@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicType, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
-import { effLevel, roomEffect, hasTrait, maxHp, slotScore } from '../roster';
+import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill } from '../roster';
 import { allUnits } from '../util';
 import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 
@@ -271,9 +271,18 @@ export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.ros
   if (order) return ORDER_SKILL[order];
   return effLevel(m, 'Negotiation') > effLevel(m, 'Intimidation') ? 'Negotiation' : 'Intimidation';
 }
-/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), and the Warden its order's skill (D-0857). */
-export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef =>
-  (building === FORGE && j.kind === 'worker' ? { ...j, skill: forgeSkill(s, m) } : j.kind === 'warden' ? { ...j, skill: wardSkill(s, m) } : j);
+/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), the Warden its
+ *  order's skill (D-0857), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
+ *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
+export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
+  if (building === FORGE && j.kind === 'worker') return { ...j, skill: forgeSkill(s, m) };
+  if (j.kind === 'warden') return { ...j, skill: wardSkill(s, m) };
+  if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
+    const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);
+    if (l) return { ...j, skill: teacherSkill(l.skill) };
+  }
+  return j;
+};
 /** Does the building have a worker Job (its output's)? D-0857: the Captive Yard's Warden is not one: the Yard serves Wellbeing with nobody in it. */
 export const hasWorkerJob = (name: string): boolean => (JOBS[name] ?? []).some(j => j.kind === 'worker');
 

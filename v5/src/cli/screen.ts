@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { LEVEL_LESSON, NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -55,7 +55,6 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
     return `in bed: ${inj.name} next (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left, one a week; ${healFeeText(s, m)})`; // D-0671
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
-  if (w?.note === 'lesson' && w.skill === LEVEL_LESSON) return 'Level lesson (its new level shows in the week\'s XP lines)'; // the designer, 2026-11-20
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
@@ -96,7 +95,7 @@ function xpLines(s: GameState): string[] {
     const x = xp[m.id];
     if (!x || !(x.got > 0 || x.leveled || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need))) return [];
     const n = levelNote(s, m);
-    return [`    ${m.name} +${x.got} XP (${x.after}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})${n.state === 'ready' ? ' READY to level up' : n.state === 'held' ? ` HELD: ${n.line}` : ''}`];
+    return [`    ${m.name} +${x.got} skill XP (top skill ${Math.round(x.after)}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})${n.state === 'held' ? ` HELD: ${n.line}` : ''}`];
   });
   // D-0544: the automatic level-ups, one line each
   const lvRows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = xp[m.id]?.leveled; return lv ? [`  ⤒ ${m.name}: level ${lv.from} → ${lv.to}`] : []; });

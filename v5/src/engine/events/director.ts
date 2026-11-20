@@ -16,7 +16,7 @@ import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import type { GameEvent, GameState, Ticket } from '../types';
 import { buildingOutput, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
-import { drawKind, innFloorStar, newTicket, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { drawKind, innTicket, newTicket, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { tally } from '../util';
 import { giftItem, giveItem, itemLabel } from '../inventory';
 import { isHalt } from '../calendar';
@@ -87,11 +87,11 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     if (rareTicket(t)) finds.push(t);
     return ticketShown(t);
   };
-  const give = (n: number): string[] => Array.from({ length: n }, () => free(newTicket(s, 'recruit', innFloorStar(s), 1, 'inn')));
+  const give = (n: number): string[] => Array.from({ length: n }, () => free(innTicket(s)));
   switch (e.kind) {
     case 'freeRecruit': { const n = d.times ?? 1, got = give(n); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; }
     case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
-    case 'freeUnknown': return `Free Unknown: ${free(newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market'))} (see Unknowns).`;
+    case 'freeUnknown': return `Free Unknown: ${free(newTicket(s, drawKind(s), 1, median(s.roster.mercs.map(m => m.level)), 'market'))} (see Unknowns).`;
     case 'freeItem': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
     case 'freeGoods': {
       const own = [...ownGoods(s)], g = own.length ? pick(s.rng, own) : 'wood', qty = Math.max(1, Math.round(E.freeGoodsWp / Math.max(0.5, goodValue(g))));

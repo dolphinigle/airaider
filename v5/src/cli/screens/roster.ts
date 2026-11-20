@@ -4,11 +4,18 @@ import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../engine/data';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
-  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  roomEffectText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
+  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
+  roomEffectText, fighterView, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
   healFeeText, forgeStep, ticketFrom, relicSlotState, starRarity,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
+import { lessonBlock } from './base';
+
+/** The Broker's Hall's requests as the pens see them (what each captive is wanted for). */
+const brokerWants = (s: GameState): string[] => {
+  const ws = (s.roster.pens ?? []).flatMap(c => captiveWants(s, c).map(w => `  ${c.name}: ${w}`));
+  return ws.length ? ['', "Broker's Hall requests (sell on the requests screen: show contracts):", ...ws] : [];
+};
 
 /** D-0605: how long a met Stranger still waits. */
 const metLeaveText = (s: GameState, m: Merc): string => { const n = metWeeksLeft(s, m); return n <= 0 ? '(leaves this week)' : `(leaves in ${n} wk)`; };
@@ -28,20 +35,12 @@ export function metLines(s: GameState): string[] {
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, t = trainedLevel(m, k);
   const sb = skillBar(m, k);
-  const capped = t < v.level ? ` (Morale cap ${t})` : '';
+  const capped = t < v.level ? ` (${m.obedience && m.obedience.level <= t ? 'Obedience' : m.thrall ? 'Terror' : 'Morale'} cap ${t})` : '';
   // D-0325, D-0332, D-0334: every skill shows its attribute beside its name ("Animal Handling (CHA)", the GUI's coloured CHA) and the
   // level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
   const eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : '';
-  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
+  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${sb.need ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
 };
-
-/** What the level-up click changes, as the GUI's Level up tip (levelUpPreview): "Level up to 5: HP 120 → 144 · wage 12 → 13 · Power 104 → 110". */
-function levelUpLine(s: GameState, m: Merc): string[] {
-  const u = levelUpPreview(s, m);
-  if (!u) return [];
-  const d = (k: string, [a, b]: [number, number]): string => `${k} ${a} → ${b}`;
-  return [`  Level up to ${u.level}: ${[d('HP', u.hp), ...(m.thrall ? [] : [d('wage', u.wage), d('Power', u.power)])].join(' · ')}`];
-}
 
 /** D-0541: the GUI's Morale list (RimWorld's mood tab) as text: one row a source after this week, the total, the next level's need. */
 function moraleLines(s: GameState, m: Merc): string[] {
@@ -71,10 +70,9 @@ function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k) || k !== m.battle[0]?.skill); // D-0332; D-0585: a second combat skill lists with the work skills
   return [
     mercLine(s, m),
-    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.obedience ? ` · Obedience ${m.obedience.level} (caps its skills)` : ''}${m.thrall ? ` · sells ${marketSale(m)}g (worth ${captivePrice(m)}g)` : ''}`,
     ...(xpBar(m).why ? [`  XP bar (one level held): ${xpBar(m).why}`] : []),
     ...moraleLines(s, m),
-    ...levelUpLine(s, m),
     ...hungerStatus(m).map(h => `  ${h.text}`),
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),
@@ -91,13 +89,15 @@ function mercCard(s: GameState, m: Merc): string[] {
 
 /** D-0428: a captive's card (opened from the pens): its summary (abilities, attributes), status, Bio and Persona, every skill at its BASE level, traits. */
 function captiveCard(s: GameState, c: Merc): string[] {
-  const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} (${skillAttr(k)}) ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`; };
+  const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} (${skillAttr(k)}) ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} xp ${r1(v.xp)}/${Number.isFinite(skillXpNeed(v.level)) ? skillXpNeed(v.level) : '-'}`; };
   return [
     `${c.name} ${starText(unitStar(c))}: ${unitSummary(c)}`,
     `  ${captiveStatus(s, c)}`,
     `  ${c.backstory}`,
     ...(c.persona ? [`  ${c.persona}`] : []),
+    `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (caps every other skill; trained at the Training Pit by a Trainer on Intimidation)`,
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
+    ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
     `  Traits: ${c.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
   ];
 }
@@ -139,6 +139,6 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     return out;
   },
   forge: forgeLines, // D-0427 (forge.md): the engine words the forge screen; the GUI's Forge screen prints the same lines
-  pens: pensLines,   // D-0428: the engine words the pens screen (both UIs print it)
+  pens: s => [...pensLines(s), ...(s.base.buildings['Training Pit'] ? ['', ...lessonBlock(s, 'Training Pit')] : []), ...brokerWants(s)],   // D-0428: the engine words the pens screen; D-1096 point 40: the Pit's lessons; the Broker's Hall's wants
 };
 

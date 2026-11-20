@@ -110,7 +110,7 @@
      "parents": [
       "Prison"
      ],
-     "subtitle": "Thrall XP",
+     "subtitle": "Captive and thrall lessons",
      "start": false
     },
     {
@@ -118,7 +118,15 @@
      "parents": [
       "Prison"
      ],
-     "subtitle": "Captives for sale · sell captives",
+     "subtitle": "A captive a week · sell captives",
+     "start": false
+    },
+    {
+     "id": "Broker's Hall",
+     "parents": [
+      "Training Pit"
+     ],
+     "subtitle": "Captive requests",
      "start": false
     }
    ]

@@ -69,7 +69,7 @@ function projectedRun(s: GameState, b: BuildingState, act: Record<string, number
 
 /** D-1026 (quest/board.ts SQUAD3_NODE; base cannot import quest): the War Room's upgrade that opens squads of three. */
 const SQUAD3 = 'special:Squads of three';
-const WAR_ROOM = 'War Room', OFFICE = 'Contracts Office';
+const WAR_ROOM = 'War Room', OFFICE = 'Contracts Office', BROKER = "Broker's Hall"; // D-1094 point 35: the Hall has no Job, its toggles on P.base.brokerW
 /** D-1026, D-1040: the War Room's W, its squad's base WP: the base work (workW at its level) of each of the company's best mercs by
  *  level, as many as its squad holds (two; three once Squads of three runs). */
 export function squadW(s: GameState, act: Record<string, number>): number {
@@ -78,7 +78,7 @@ export function squadW(s: GameState, act: Record<string, number>): number {
 /** D-1026: the W of the two buildings whose toggles are not charged on their workers' work: the War Room's squad's base WP, the
  *  Contracts Office's side income at 0 Effectiveness by its tier (P.base.officeW); null for every other building. */
 const ownW = (s: GameState, name: string, act: Record<string, number>): number | null =>
-  (name === WAR_ROOM ? squadW(s, act) : name === OFFICE ? P.base.officeW[activeTier(act) - 1] ?? 0 : null);
+  (name === WAR_ROOM ? squadW(s, act) : name === OFFICE ? P.base.officeW[activeTier(act) - 1] ?? 0 : name === BROKER ? P.base.brokerW[activeTier(act) - 1] ?? 0 : null);
 
 /** D-0549: a production building's tile plan at Effectiveness E (with the week's Prestige efficiency, Output event and boosts). */
 function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePlan {

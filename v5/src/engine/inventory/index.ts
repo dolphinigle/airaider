@@ -17,8 +17,8 @@ import {
 import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, Item, ItemTarget, Lean, Merc, Stack, Strength, Ticket } from '../types';
 import { err, hash, idNum, tally, tenths } from '../util';
 import {
-  STAR_NUM, STRENGTH_WORD, attackOf, attrTenths, bestSkill, canLevelUp, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, levelUp, maxHp, minStar, pickRace,
-  rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, xpRoom, xpToNext,
+  STAR_NUM, STRENGTH_WORD, attackOf, attrTenths, bestSkill, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
+  rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, syncLevel,
 } from '../roster';
 import { abilitiesRequest, ticketLine } from '../text';
 import { RARITY, RARITY_COLOR, itemEntries, itemStars, itemTierOf, itemValue } from '../loot/table';
@@ -353,6 +353,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
         if (rm.length) { const z = pick(r, rm); delete u.skills[z]; lost = `; ${z} is gone`; }
       }
       refreshCombat(s, u, r);
+      syncLevel(u, ev); // D-1094 point 33: a lost skill may lower the level (its top skill)
       return `${u.name} learns ${k} at ${STAR_NUM(u.skills[k]!.star)}${lost}`;
     }
     case 'skillXp': {
@@ -387,6 +388,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       const u = m!, k = pick(r, starred(u));
       delete u.skills[k];
       refreshCombat(s, u, r);
+      syncLevel(u, ev); // D-1094 point 33: the level follows the top skill left
       return `${u.name} loses ${k}${isBattleSkill(k) ? ` (now ${u.battle[0] ? `fights with ${u.battle[0].skill}` : 'an improvised attack'})` : ''}`;
     }
   }

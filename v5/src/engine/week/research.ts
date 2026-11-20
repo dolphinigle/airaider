@@ -20,9 +20,10 @@ import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostT
 import { buildingEff } from '../base/index';
 import { controlNow } from '../base/manpower';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
-import { OFFICE, brokerGold, officeText } from '../contracts/index';
+import { OFFICE, officeText } from '../contracts/index';
+import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, innSteps, marketTable, rowMeanStar, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, marketTable, meanTicketStar, rowMeanStar, ticketIr, timesText } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -96,14 +97,16 @@ function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
   switch (name) {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
-    case 'Inn': return r1(rowMeanStar(innSteps(p)));
+    case 'Inn': return r1(meanTicketStar('recruit', ticketIr(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
+    case 'Captive Market': return r1(meanTicketStar('captive', ticketIr(p, 'Captive Market')));
     case 'Market': { const t = marketTable(p); return r1(rowMeanStar(t.steps, t.rows)); } // D-0770
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
-      return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m), 0) / ts.length) : 0;
+      return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m, lessonFor(s, m.id, true)?.skill ?? 'Leadership'), 0) / ts.length) : 0;
     }
     case 'Training Pit': return pitXp(s);
-    case 'Contracts Office': return brokerGold(p);
+    case 'Contracts Office': return Math.round(buildingEff(p, 'Contracts Office') * 100);
+    case "Broker's Hall": return Math.round(buildingEff(p, "Broker's Hall") * 100);
     case 'Torture Chamber': return r1(controlNow(s)); // D-1063: this week as planned (the masters home)
     default: return buildingKey(s, name).value;
   }

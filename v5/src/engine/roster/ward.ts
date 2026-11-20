@@ -18,10 +18,10 @@ import type { Choice, GameEvent, GameState, Merc, Ward, WardOrder, WorkLine } fr
 import { err, findUnit, hash, idNum, round1, tally } from '../util';
 import { seedRng } from '../rng';
 import { starText } from '../text';
-import { ORDER_SKILL, WARD_NODE, activeNodes, activeSlots, awayNow, evictUnit, freeCells, freeRooms, houseUnit, lessonFor, manpowerWarn, workerWp } from '../base';
+import { ORDER_SKILL, WARD_NODE, activeNodes, activeSlots, awayNow, evictUnit, freeCells, freeRooms, houseUnit, lessonFor, dropLessons, manpowerWarn, workerWp } from '../base';
 import { wpCtx } from '../base/wp';
 import { loanedOut } from '../contracts/read';
-import { dealAsk, effLevel, maxHp, unitStar } from './index';
+import { dealAsk, effLevel, maxHp, topLevel, unitStar } from './index';
 import { forgeNeed } from './forge';
 import { YARD, findCaptive, freePens } from './captives';
 
@@ -150,26 +150,28 @@ export function wardChoices(s: GameState): Choice[] {
   if ((sc.name === 'pens' || thrallCard) && freePens(s) > 0) {
     for (const t of thrallCard ? [thrallCard] : s.roster.thralls) out.push({
       id: `pb${idNum(t.id)}`, group: 'ward', cmd: { t: 'toPens', unit: t.id },
-      label: `Send ${t.name} ${starText(unitStar(t))} back to the pens (free: keeps its skills and traits, loses its Lv ${t.level}; frees its cell and ${P.base.thrallHousing} manpower)`,
+      label: `Send ${t.name} ${starText(unitStar(t))} back to the pens (free: keeps its skills and traits, keeps its Obedience; frees its cell and ${P.base.thrallHousing} manpower)`,
     });
   }
   return out;
 }
 
-/** A captive becomes a thrall (break) or a merc (win over), D-0857 point 8: Lv 1, keeps identity, stars, skills (BASE levels and XP) and traits. */
+/** A captive becomes a thrall (break) or a merc (win over), D-0857 point 8, D-1094 point 32 (8): keeps identity, stars, skills (BASE levels and XP) and traits; its
+ *  level stays its top skill (D-1094 point 33). D-1096 point 33: a thrall keeps Obedience as a cap beside Terror; a merc drops it. */
 function convert(s: GameState, c: Merc, order: WardOrder, warden: Merc | undefined, ev: GameEvent[]): string {
   const ro = s.roster, thrall = order === 'break', over = manpowerWarn(s, thrall ? 'thrall' : 'merc');
   ro.pens = ro.pens.filter(x => x.id !== c.id);
   delete c.captive;
-  delete c.pitSkill;
-  Object.assign(c, { thrall, level: 1, xp: 0, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
+  if (!thrall) delete c.obedience;
+  dropLessons(s, c.id);
+  Object.assign(c, { thrall, level: topLevel(c), morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
   if (!thrall) c.roomAsk = dealAsk(seedRng(hash(`${s.seed}:winOver:${c.id}`)), 'room'); // a merc's room slot (a captive was made with a cell's ask); hashed, no s.rng draw
   c.hp = maxHp(c);
   (thrall ? ro.thralls : ro.mercs).push(c);
   const outRelic = houseUnit(s, c.id, thrall);
   ro.ward = null;
   tally(s, thrall ? 'enthrall' : 'winOver');
-  const text = `${warden?.name ?? 'The Warden'} ${thrall ? 'broke' : 'won over'} ${c.name}: ${thrall ? `a thrall in a cell (Lv 1, under Terror)` : `a merc in a Dormitory room (Lv 1, wage from next week)`}; the Captive place is free.${outRelic ? ` ${outRelic} does not fit the ${thrall ? "cell's" : "room's"} slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}`;
+  const text = `${warden?.name ?? 'The Warden'} ${thrall ? 'broke' : 'won over'} ${c.name}: ${thrall ? `a thrall in a cell (Lv ${c.level}, under Terror)` : `a merc in a Dormitory room (Lv ${c.level}, wage from next week)`}; the Captive place is free.${outRelic ? ` ${outRelic} does not fit the ${thrall ? "cell's" : "room's"} slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}`;
   ev.push({ t: thrall ? 'enthrall' : 'winOver', unit: c.id, text });
   return text;
 }
@@ -210,14 +212,15 @@ export function wardWeek(s: GameState, away: string[], work: WorkLine[], ev: Gam
   return lines;
 }
 
-/** D-0857 point 1: a thrall back to the pens, free and at once: Lv and XP lost; its cell, Job, lessons and cell relic (to the stock) freed. */
+/** D-0857 point 1: a thrall back to the pens, free and at once: its skills, traits and Obedience kept; its cell, Job, lessons and cell relic (to the stock) freed. */
 function toPens(s: GameState, t: Merc, ev: GameEvent[]): void {
   const ro = s.roster, q = s.base.buildings['Prison'], cell = q?.rooms.findIndex(r => r.occupant === t.id) ?? -1;
   evictUnit(s, t.id);
   const relic = cell >= 0 ? ro.relics.find(r => r.slot?.kind === 'cell' && r.slot.index === cell) : undefined;
   if (relic) relic.slot = null;
   ro.thralls = ro.thralls.filter(x => x.id !== t.id);
-  Object.assign(t, { thrall: false, captive: true, level: 1, xp: 0, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
+  Object.assign(t, { thrall: false, captive: true, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
+  t.obedience ??= { star: unitStar(t), level: 1, xp: 0 };
   delete t.over;
   t.hp = maxHp(t);
   ro.pens.push(t);

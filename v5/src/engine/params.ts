@@ -32,10 +32,14 @@ export const P = {
   },
 
   // ------------------------------------------------------------ the Training Ground: trainer slots and student places (D-0405, D-0385, D-0386; design/training.md)
+  // D-1094 points 30, 32 (1), 36a; D-1096 points 22, 40 to 44 (captives.md sections 1, 3): ONE lesson rule for the Training Ground (a merc)
+  // and the Training Pit (a captive or a thrall): a Trainer and one trainee, a second Trainer place at the tier-3 upgrade ("Trainer slot")
   training: {
-    places: 1,               // D-0405: student places a staffed trainer opens
-    placesUpgraded: 2,       // D-0405: with the Training Ground's "Student place 2" upgrade (a throughput upgrade: each student gets the trainer's full output)
-    xpPerWp: 7, // balance-numbers.md "misc": skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys, a skill level +INCREMENT base WP (D-1055); was 7.9
+    xpPerWp: 10,             // D-1094 point 30 (captives.md section 1): r, skill XP a point of a Trainer's output (a unit choice: at 10 gold a WP, 1 skill XP = 1 gold); was 7 (balance-numbers.md "misc"), the Pit's the same
+    // D-1096 points 42, 43: a lesson's weeks w(L) = low + lowPerLevel x (L - 1) below Lv `at`, then high + highPerLevel x (L - at): 1 to 1.5 weeks
+    // below Lv 11 (one Trainer runs an easy request's two lessons back to back), 3 to 4 from Lv 11 (two Trainers side by side). The skill XP
+    // table: XP to reach skill level L = w(L) x xpPerWp x (WP(L) - WP(1)), WP the key table's Merc WP (P.roster.mercWp): Lv 6 36, 11 240, 16 620, 21 1,456
+    lessonWeeks: { low: 1, lowPerLevel: 0.05, at: 11, high: 3, highPerLevel: 0.1 },
     previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
   },
 
@@ -47,11 +51,11 @@ export const P = {
     // (the Fourth and Fifth offer upgrades are gone: the tier steps carry the count). D-1019: a Supply's bundle is sized from surplusWp.
     byTier: [
       { offers: 1, goodTier: 1, kinds: ['supply'] },
-      { offers: 2, goodTier: 2, kinds: ['supply', 'loan', 'captive'] }, // E-0240: the Captive buyer at T2 (at T3 the auto-player never reached it in 120 weeks: 65 captives sold to buyers -> 0)
-      { offers: 3, goodTier: 3, kinds: ['supply', 'loan', 'relic', 'captive'] },
-      { offers: 5, goodTier: 4, kinds: ['supply', 'loan', 'relic', 'captive'] },
+      { offers: 2, goodTier: 2, kinds: ['supply', 'loan'] }, // D-1094 point 32 (7): the Captive buyer goes (captive requests are the Broker's Hall's)
+      { offers: 3, goodTier: 3, kinds: ['supply', 'loan', 'relic'] },
+      { offers: 5, goodTier: 4, kinds: ['supply', 'loan', 'relic'] },
     ] as { offers: number; goodTier: number; kinds: string[] }[],
-    kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds its tier allows (byTier), drawn at random (a Captive buyer only once the pens stand); D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
+    kindWeights: { supply: 1, loan: 1, relic: 1 } as Record<string, number>, // D-0405: each offer one of the kinds its tier allows (byTier), drawn at random; D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
     // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
     // WP by the board's threat level, Lv 1 to 21 (the last repeats above), for an office at its level's tier and target Effectiveness:
@@ -61,29 +65,31 @@ export const P = {
     effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.4]] as [number, number][], // balance-numbers.md "key-table": the Effectiveness row; was [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]]
     // Supply (D-0405, D-1025 point 3): pays supplyMult x the good's value, under every tier's Market price; its bundle is worth S / (supplyMult - 1) WP, so its surplus is S
     supplyMult: [1.25, 1.5, 2, 2.5] as number[], // balance-numbers.md "office": a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085); was [1.5]
-    maxMult: 1.9,            // D-1025 point 3: no Relic or Captive buyer pays more than this x its floor, whatever S: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
+    maxMult: 1.9,            // D-1025 point 3: no Relic buyer pays more than this x its floor, whatever S: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
     // Merc loan (D-0405, D-1019): a merc with the named BASE skill >= level, away the whole week; fee = the merc's week (W(level) x (1 + the level's target Effectiveness)) + S, at the peg
-    loanXp: 20,              // sketch: skill XP the loaned merc gains in the skill used (twice a week of work, P.roster.skillXpWork)
     loanOver: 0.35,          // sketch: the chance an ask is one level above the dealt merc's BASE level (possibly unfillable)
     // Relic buyer (D-0405, D-1019): a relic of the named Type at the star or better, a fixed price = the Market floor at the ask (P.quest.unknownValue) + S
     relicOwnShare: 0.6,      // sketch: the chance the asked Type is one the player holds a relic of (else any Type; "mostly unfillable is fine")
-    // Captive buyer (D-0428 item 6, requests.md; BT-011): dealt only once the pens stand (kindWeights.captive is skipped before);
-    // a fixed price = the captive floor at the ask (R(star, level) x (1 + captives.sell.perSkill x (ask level - 1))) + S (D-1019)
-    captiveOwnShare: 0.6,    // sketch: the chance the ask is built from a captive in the pens (one of its skills, its own condition); else a common skill any captive holds
-    captiveUp: [0, 2] as [number, number], // sketch: an ask from a held captive sits this many levels above its BASE level (0: fillable now; above: train toward it), held to what the Pit reaches in time (captiveWeeks)
-    captiveCommon: [2, 4] as [number, number], // sketch: an ask on a common skill (every captive holds it at 1★, star cap 5) at a level in this range, held to what the Pit reaches in time (captiveWeeks)
-    captiveWeeks: 5,         // D-0435 (D-0428 item 6: an ask a captive can be trained toward; BT-011): a Captive buyer stays on the board this many weeks (the week dealt included); the ask is held to the level the Pit, at its pace when dealt, teaches in the weeks before the last
-    captiveCond: 0.35,       // sketch: the chance the ask adds a gender, a race or one of the captive's traits (the harder offer, requests.md)
-    captiveCondMult: 1.2,    // sketch: a condition raises the premium S by this (held under maxMult with the rest)
+  },
+
+  // ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; captives.md section 4)
+  // A copy of the War Room's board (quest/board.ts): its requests stand for weeks, a reroll costs gold, the asked level follows the player's
+  // slider (up to the highest merc level). Each request asks and pays at the slider's key-table row (D-1096 point 53)
+  broker: {
+    mult: { easy: 1.75, medium: 2, hard: 3, nightmare: 4 } as Record<string, number>, // D-1094 point 31: the request multipliers (easy and medium mirror the quests', hard and nightmare higher)
+    secondSkill: 2 / 3,      // Claude's (D-1094 point 28, the designer's "ok that sounds good"): medium's second skill, and nightmare's third, at about 2/3 L (rounded, at least Lv 1)
+    leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
+    reroll: 10,              // Claude's placeholder (D-1094 point 36b: "reroll token gold just flat amount"): the gold a reroll costs, every tier
+    minLevel: 2,             // Claude's: the slider's lowest asked level (Lv 1 asks nothing: every skill starts there)
   },
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Prison is built (D-1063: the pens moved there from the Yard) ...
     pensPerTier: 4,          //   ... + 4 a Prison tier above 1
-    sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(1★, its Unknown's level) x unitWorth (its skills' stars, D-0472 item 6) x (1 + 0.15 x (best BASE skill - 1)); a captive Unknown's value x mult
-    pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
-    xpPerWp: 7, // balance-numbers.md "misc": as the Training Ground; was 7.9
+    // D-1094 points 11, 13, 32 (4) (captives.md section 1): a captive's price = its star's worth (P.loot.ticketValue's line, 10 + 22.5 x (star - 1))
+    // + the XP its skills hold, Obedience's included, at 1 gold an XP; the Captive Market buys at marketCut of it (the designer: "sold at 1/2")
+    marketCut: 0.5,
     // D-1063: Control = controlPerWp x the WP of the Thrall masters at work in the Torture Chamber (at its Effectiveness), against the
     // thralls' summed Defiance; short, every thrall's Terror x Control / Defiance. 4: D-1060's peg (the masters' WP x 4 covers that
     // much Defiance; with the Chamber at the row's sources, toggles on, a master handles 4 (1 + E + tog) / (1 + E) thralls of its level,
@@ -177,6 +183,9 @@ export const P = {
     // T1-T4. From the key table (balance-numbers.md): the side incomes at the tier's middle level (Lv 3 / 9 / 14 / 19: 2.1 / 8.3 /
     // 35.2 / 103.2 WP) / (1 + that row's Effectiveness). The balancer's to re-derive. The War Room's W is its squad's base WP (wp.ts squadW)
     officeW: [3.7, 10.5, 28.9, 50.3], // balance-numbers.md "office": the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026); was [3.6, 10.2, 28.1, 49.7]
+    // D-1026 (Claude's reading for the Broker's Hall, D-1094 point 35: no Job, as the War Room): the W its toggles are charged on, by its tier.
+    // PLACEHOLDER: derived by agent 4 (paper) from the key table (the requests' training WP a week at the tier's middle level); the office's numbers until then
+    brokerW: [3.7, 10.5, 28.9, 50.3] as number[],
     // D-1022, balance-numbers.md "Every source of Effectiveness" (the designer: "it should scale not linearly with the stars", "15% cap
     // for relic is kidan low."): a building relic adds relicModByStar by its slot score (D-1046), no cap. Placeholders for the
     // balancer, who sizes both to the building relic's share of the split (2.3 / 15 / 38% at Lv 11 / 16 / 21): here 5 points give 38%
@@ -406,24 +415,20 @@ export const P = {
   roster: {
     maxLevel: 21, // balance-numbers.md "key-table": the T4 peak row is a level a merc reaches (D-1031); was 20
     metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
-    // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)², x 1.15 from Lv 2 (D-0711); 7,251 from Lv 1 to 20 (was 6,308)
-    // D-0711 (designer: "lower XP numbers across board after level 2 a bit"): every step from Lv 2 up costs 15% more than the formula (Lv 1 to 2 stays 20)
-    xpToNext: [0, 15, 32, 66, 90, 94, 98, 477, 495, 514, 532, 550, 803, 829, 855, 880, 906, 1531, 1573, 1616, 3317], // balance-numbers.md "time": weeks at the level x the XP a home worker earns a week (Lv 1-3 by LEVEL_WEEKS, D-1079)
-    workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
-    workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
-    traineeXp: 14.6, // balance-numbers.md "misc": merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys, a level +INCREMENT base WP (D-1055); was 16.7
-    questXp: { easy: 15, medium: 17.1, hard: 19.3, nightmare: 21.4 } as Record<string, number>, // balance-numbers.md "time": a quest's XP = a home worker's week x its multiplier / the easy one's (Lv 1-3 last LEVEL_WEEKS 1, 2, 4 weeks, D-1079); was { easy: 30, medium: 45, hard: 68, nightmare: 100 }
-    questXpPerLevel: 0.05, // balance-numbers.md "time": as a home worker's XP (WORK_XP_PER_LEVEL); was 0.1
-    xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
+    // D-1094 point 33 (captives.md section 2): a unit's level is its highest skill level (Obedience not counted); character XP is gone.
+    // The key table's Merc WP by level (index L; base x (1 + the row's Effectiveness)), the skill XP table's WP(L) (P.training.lessonWeeks).
+    // Written by the paper as captives.defiance is (the same row); PLACEHOLDER copy of it until agent 4 (paper) writes it
+    mercWp: [0, 1, 1.5, 2.05, 2.63, 3.22, 3.85, 4.72, 5.67, 6.7, 7.81, 9, 10.66, 12.46, 14.4, 16.48, 18.7, 21.96, 25.46, 29.2, 33.18, 37.4] as number[],
+    // D-1094 point 30 (captives.md section 2, "Organic skill XP"): the key table's weeks at each level (index L; balance-numbers.md "time",
+    // the paper's D.weeks): a week of a Job gives its skill the bar at the merc's level / this, so a working merc reaches each level when it
+    // did; a quest's skills share P.quest.mult[d] / P.quest.mult.easy of it (today's per-difficulty amounts as a share of the bar); a loan
+    // one week. Was skillXpToNext / skillXpWork (10). PLACEHOLDER copy until agent 4 (paper) writes it from D.weeks
+    levelWeeks: [0, 1, 2, 4, 5.2, 5.2, 5.2, 24.5, 24.5, 24.5, 24.5, 24.5, 34.5, 34.5, 34.5, 34.5, 34.5, 56.7, 56.7, 56.7, 113.4] as number[],
+    xpBank: 1,               // D-0390: every skill's XP bar holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 0.56, // balance-numbers.md "misc": wages about 10% of progress at the T2 middle level; was 0.49
     wagePerLevel: 0, // balance-numbers.md "misc": the wage follows base work alone; was 0.06
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
-    // skill XP (D-0298): not in balance.md; sketches for the roster agent
-    skillXpToNext: [0, 10, 20, 40, 52, 52, 52, 245, 245, 245, 245, 245, 345, 345, 345, 345, 345, 567, 567, 567, 1134], // balance-numbers.md "time": weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level
-    skillXpWork: 10,         // sketch: a worker's Job skill XP a week
-    skillXpFight: 10,        // sketch: the fighting skill per fight (E-0039 r1: was 4); D-0561 item 11: the class skill, or a no-skill merc's best skill
-    skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
     // D-0457: every attribute (rolled, race and trait shifts, injuries, the relic's) is stored in whole tenths (a 10 is 100); formulas
@@ -661,7 +666,6 @@ export const P = {
     unknownKinds: { recruit: 11.88, captive: 11.88, material: 88.12 } as Record<string, number>, // balance-numbers.md "quests": the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057; was { recruit: 11.85, captive: 11.85, material: 88.15 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 75.6, perHalfStar: 1.55, perLevel: 0.15 }, // balance-numbers.md "misc": an Unknown's worth, about one purchase of its tier, at the star the relic anchors give each tier (T1 1★, then Lv 11 / 16 / 21's; a choice: the peak's star read at the tier's middle), UNKNOWN_PER_LEVEL a level (D-1055); was { base: 66.8, perHalfStar: 1.53, perLevel: 0.15 }
-    thrallSell: { mult: 1, perLevel: 0.15 }, // balance-numbers.md "misc": a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     // D-1000, D-1006 (Claude's reading of "half a star of spread"): each starred mod's star on a card (and its Resist's), drawn evenly

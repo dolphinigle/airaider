@@ -6,13 +6,13 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
-import { brokerGold, payRule } from '../contracts';
+import { payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
@@ -88,18 +88,18 @@ export interface LevelGate {
   level: number;
   stat: 'Morale' | 'Terror';
   morale: number;            // now (as last set at End week)
-  need: number | null;       // the Morale (Terror) the next level needs (canLevelUp's gate); null at the top level
+  need: number | null;       // the Morale (Terror) the next level needs; null at the top level
   projected: number;         // after this week as planned (previewMorale)
   xp: XpBar;
   xpFull: boolean;
-  ready: boolean;            // canLevelUp: the level-up choice is listed
-  blockedBy: 'xp' | 'morale' | null; // what stops it: the XP bar (not full), else Morale short (or XP frozen above what Morale supports); null when ready or at the top
+  ready: boolean;            // always false: D-1094 point 33, a unit levels up by itself as its top skill passes the rest (no click)
+  blockedBy: 'xp' | 'morale' | null; // what stops it: the top skill's XP bar (not full), else Morale (Terror, Obedience) holds it; null at the top
 }
 /** A unit's level gate for the Morale gauge's next-level tick and the level-up button's missing piece (ui-language.md section 5). */
 export function levelGate(s: GameState, m: Merc): LevelGate {
-  const xp = xpBar(m), ready = canLevelUp(m), top = m.level >= P.roster.maxLevel;
+  const xp = xpBar(m), ready = false, top = m.level >= P.roster.maxLevel;
   const need = top ? null : xp.needMorale; // D-0840: higher while over the manpower limit (null: no score reaches it while over)
-  const blockedBy = ready || top ? null : xp.frozen ? 'morale' : !xp.full ? 'xp' : 'morale';
+  const blockedBy = top ? null : xp.frozen || xp.blocked ? 'morale' : 'xp';
   return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy };
 }
 
@@ -113,26 +113,15 @@ export interface LevelNote { state: 'ready' | 'held' | null; line: string; moral
 export function levelNote(s: GameState, m: Merc): LevelNote {
   const g = levelGate(s, m), r = (x: number): number => Math.round(x * 10) / 10;
   const base = { morale: g.morale, need: g.need, projected: g.projected, stat: g.stat };
-  if (g.ready) return { ...base, state: 'ready', line: `Ready to level up (Lv ${m.level + 1})` };
   if (g.blockedBy === 'morale' && g.need != null) {
     return { ...base, state: 'held', line: `Level-up held: ${g.stat} ${moraleArrowText(g.morale, g.projected)} of ${r(g.need)} for Lv ${m.level + 1}` }; // D-0542: now → after this week
   }
   return { ...base, state: null, line: '' };
 }
 
-/** The level-up click's effect before it is taken (the designer, 2026-11-09: every action shows its effect before and after): the
- * wage, max HP and Power now and after the click, read off a copy that takes it (roster's levelUp). null when it is not legal now. */
-export interface LevelUpPreview { level: number; wage: [number, number]; hp: [number, number]; power: [number, number] }
-export function levelUpPreview(s: GameState, m: Merc): LevelUpPreview | null {
-  if (!canLevelUp(m)) return null;
-  const c = clone(s), u = allUnits(c).find(x => x.id === m.id);
-  if (!u) return null;
-  applyRosterCommand(c, { t: 'levelUp', unit: m.id }, []);
-  return { level: u.level, wage: [wage(m), wage(u)], hp: [maxHp(m), maxHp(u)], power: [power(s, m), power(c, u)] };
-}
-
 /** D-0593: what a level-up that already happened gave (the report's popup): the wage, max HP and Power the unit had at `from`
- * (a copy of it at that level, the same reads as levelUpPreview) and has now. */
+ * (a copy of it at that level) and has now. */
+export interface LevelUpPreview { level: number; wage: [number, number]; hp: [number, number]; power: [number, number] }
 export function levelGain(s: GameState, m: Merc, from: number): LevelUpPreview {
   const was: Merc = { ...m, level: from };
   return { level: m.level, wage: [wage(was), wage(m)], hp: [maxHp(was), maxHp(m)], power: [power(s, was), power(s, m)] };
@@ -618,7 +607,7 @@ export function costView(s: GameState, c: Cost): CostItem[] {
 // ------------------------------------------------------------ the Training Pit
 
 /** The Training Pit's skill XP a week for each captive in a lesson (D-0428: the Trainers' work at home this week × P.captives.xpPerWp). */
-export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.captives.xpPerWp);
+export const pitXp = (s: GameState): number => { const l = lessonsOf(s, 'Training Pit').map(x => lessonStatus(s, x, undefined, false)).filter(x => x.teaching); return Math.round(l.reduce((a, x) => a + x.xpWeek, 0)); };
 
 /** a star as the odds lines write it: "1½★" */
 const starNum = (v: number): string => `${Math.floor(v)}${v % 1 ? '½' : ''}★`;
@@ -647,51 +636,49 @@ export function workDoes(s: GameState, name: string): string[] | null {
   { const need = NEED_OF[name]; if (need && !(DREADS as readonly string[]).includes(need) && hasWorkerJob(name)) return [staffNote(need)]; }
   // The designer, 2026-11-15: "buildings like market, training grounds, contract office should explain what WP does" (D-0664)
   const pc0 = (x: number): string => `${Math.round(x * 100)}%`;
-  if (name === 'Training Ground') return [
-    `A trainer's work becomes skill XP: each student gets ${P.training.xpPerWp} XP a week for every point of the trainer's work.`,
-    'More work teaches faster, never more students.',
+  if (name === 'Training Ground' || name === 'Training Pit') return [ // D-1094 points 30, 32, 36a; D-1096 points 22, 40 (captives.md section 3)
+    `One trainee at a time${name === 'Training Pit' ? ' (a captive or a thrall)' : ' (a merc)'}; a second Trainer place opens at tier 3. A Trainer works at the skill it teaches${name === 'Training Pit' ? ' (Obedience on Intimidation)' : ''}, and its work becomes ${P.training.xpPerWp} skill XP a week for every point, up to its own level in that skill.`,
+    ...(name === 'Training Pit' ? [`Obedience caps a captive's other skills: train it first. This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
   ];
-  if (name === 'Training Pit') {
-    const out = pitOutput(s);
-    return [
-      `The Trainers' work becomes XP. The thralls in the Trainee Job share it: ${P.roster.traineeXp} XP for every point of work. Each captive in a lesson gets ${P.captives.xpPerWp} skill XP a week for every point.`,
-      `This week's work ${figText(out)}: ${Math.round(out * P.roster.traineeXp)} XP between the Trainees, ${Math.round(out * P.captives.xpPerWp)} skill XP a lesson.`,
-    ];
-  }
   if (name === 'Contracts Office') {
-    const staffed = !!s.base.buildings[name]?.jobs[0]?.workers.length;
-    return [ // D-1019, D-1035
+    return [ // D-1019, D-1035; D-1096 point 38: no Job
       "The office's Effectiveness raises what every offer pays over its worth; the tier sets how many are offered.",
       `${payRule(s)}.`,
-      `The Broker's work is paid as gold, ${P.base.wpToGold} a point of work. ${staffed ? `Last week's work ${figText(buildingOutput(s, name))}: ${brokerGold(s)} gold.` : 'Nobody works here: no gold from work.'}`,
     ];
   }
+  if (name === "Broker's Hall") return [ // D-1094 point 25
+    "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the asked training x the request's multiplier x (1 + the Hall's Effectiveness), half in gold, half in loot.",
+    `Set the asked level on the requests screen (up to your best merc's level). Now: +${pc0(buildingEff(s, name))} on every new request.`,
+  ];
   if (name === 'War Room') {
     return [ // D-1019
       "The War Room's Effectiveness raises what every quest pays, never how many are offered.",
       `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
     ];
   }
-  if (name !== 'Inn' && name !== 'Market' && name !== CAPTIVE_MARKET) return null; // D-1068: the Captive Market reads the Inn's table as the Inn
+  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 point 5: a free ticket a staffed week, its Effectiveness the ticket's increased rarity
+    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = buildingEff(s, name), star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
+    const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
+    return [
+      name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its Effectiveness raises the rarity, so the star, never the count.'
+        : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
+      `Effectiveness +${pc0(ir)}: ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
+      ...looksLines(s, name),
+    ];
+  }
+  if (name !== 'Market') return null;
   // D-0770: the Market reads the Inn's table at the Trader's work; with no Trader (work 0) its old no-Trader row
-  const wp = buildingKey(s, name).wp, grows = name === 'Inn' || name === CAPTIVE_MARKET, idle = !grows && wp <= 0;
+  const wp = buildingKey(s, name).wp, idle = wp <= 0;
   const rows = idle ? [P.quest.marketNoTrader] : P.quest.innRows, steps = Math.max(0, wp - 1);
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
   const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
   const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
-  const what = name === 'Inn'
-    ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
-    : name === CAPTIVE_MARKET ? `One captive Stranger is put up for sale each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), at what it would sell for: no markup. More work brings better captives, never more of them. Built, it opens selling captives and the Contracts Office's Captive buyers.`
-    : `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText(s)}`; // D-0795
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
-  // D-0939: what the notices look for, each a free lean on every recruit (the odds above stand)
-  const looks = grows ? looksLines(s, name) : []; // D-1068: the Captive Market's notices too
   return [
-    what,
+    `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText(s)}`, // D-0795
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
-    ...looks,
     // D-0780: while the Trader place is closed, when it opens
-    ...(!grows && (s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells the small stock of goods, and an Unknown turns up only rarely.`] : []),
+    ...((s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells the small stock of goods, and an Unknown turns up only rarely.`] : []),
     ...(idle ? [`With a Trader at work the odds read the Inn's table: at work 1: ${starRow(0).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ')}.`] : [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`]),
   ];
 }

@@ -13,9 +13,10 @@ import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, nodeEffs, forgeSkill,
+  slotWants, nodeEffs, workJob,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
+import { PIT } from '../roster';
 import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
@@ -100,16 +101,15 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
     if (Object.keys(starved).length) s.base.starved[name] = starved; // ... and the goods it skipped for short inputs, with those inputs
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
-      lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])), ...(name === FORGE ? { skill: forgeSkill(s, m) } : {}) }); // D-0802: the skill the Forger worked at
+      const js = workJob(s, name, jobs[wi]!, m).skill; // D-0802: the skill the Forger worked at; D-1094 point 32: a Trainer's, the skill it teaches
+      lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])), ...(js && js !== jobs[wi]!.skill ? { skill: js } : {}) });
     });
-    if (name === TRAINING) lines.push(...lessonLines(s, present, powers, out, away)); // D-0405: each taught student gets the trainer's share of the output
+    if (name === TRAINING || name === PIT) lines.push(...lessonLines(s, name, present, powers, out, away)); // D-1096 point 40: each lesson's trainee gets its Trainer's share of the output
     jobs.forEach((j, k) => {
       if (j.kind === 'worker') return;
       const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k, b.name)).filter(id => !gone.has(id));
       // D-0671: each Patient heals one injury a week for its fee; the Doctor's work serves Medicine and has no part in it
       if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, ev));
-      // mercs.md Open details: Trainee XP scales with the training building's output; each Trainee's line carries the full output
-      if (j.kind === 'trainee') for (const id of units) lines.push({ unit: id, building: name, job: j.name, wp: out, made: {}, note: 'trainee' });
     });
   }
   return lines;

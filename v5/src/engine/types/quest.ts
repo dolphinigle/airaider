@@ -174,7 +174,6 @@ export interface QuestState {
   plan: Plan;
   run: Run | null;         // the quest in progress, or the last one until next week's board (Reward screen)
   target: WarRoomTarget;
-  captiveSale?: Ware;      // D-1068: the Captive Market's candidate this week (a captive Unknown at its sale value, no markup); absent: none
   market: Ware[];          // the week's stall (~7 wares, D-0320)
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
@@ -191,7 +190,6 @@ export type QuestCommand =
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
   | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material; D-1099 point 6: a lean on its row)
-  | { t: 'passCaptive' }                                       // D-1068: let the Captive Market's candidate go
   | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 

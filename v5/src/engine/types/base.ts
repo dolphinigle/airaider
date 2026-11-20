@@ -87,7 +87,10 @@ export interface PrestigeState {
  * taught by `trainer` (a unit in a Trainer slot); the trainer teaches only up to its own BASE level in the skill. Progress is the
  * student's own skill XP; the program stays (paused, with a reason) when it cannot run and ends when stopped.
  */
-export interface Lesson { student: string; trainer: string; skill: string; target: number }
+/** D-1094 point 36a, D-1096 point 40 (captives.md section 3): one Trainer's lesson at the Training Ground (a merc trainee) or the Training Pit (a
+ *  captive or a thrall): the skill it teaches (OBEDIENCE on Intimidation at the Pit) up to `target`, held to the Trainer's own level. A building
+ *  has one trainee: every lesson of it names the same student; a second Trainer (the tier-3 "Trainer slot") adds its own lesson. */
+export interface Lesson { building: string; student: string; trainer: string; skill: string; target: number }
 
 /** One line of a building's work-point sum, for the tooltips (D-0492, engine/base/wp.ts): a worker's work or a standing value (kind 'base'), a
  * building mod or the Prestige-short dimming (kind 'eff'). An 'eff' value is the amount a mod adds to the multiplier (+0.15); the dimming is
@@ -181,8 +184,8 @@ export type BaseCommand =
   | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
-  | { t: 'lesson'; student: string; trainer: string; skill: string; target: number } // D-0405: set (or replace) a student's program
-  | { t: 'endLesson'; student: string }                           // D-0405: stop it
+  | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number } // D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
+  | { t: 'endLesson'; building: string; trainer: string }         // stop a Trainer's lesson
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
   | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0427: only a relic of a Type the slot asks for fits
   | { t: 'unplaceRelic'; relic: string }

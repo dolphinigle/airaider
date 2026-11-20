@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { RARITY, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW, xpToNext } from '../engine/index';
+import { RARITY, xpBar, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
@@ -314,7 +314,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     for (const e of r.events) if (e.t === 'starUp') { units.starUps++; units.gold += e.gold; units.to.push(e.to); units.firstWeek ??= s.week; } // D-0474
     // D-0428, BT-011: the pens' signals: Pit lesson XP (a captive's xp event), captive sales, Captive buyer deals
     for (const e of r.events) {
-      if (e.t === 'xp' && r.state.roster.pens.some(c => c.id === e.unit)) pens.xp += e.amount;
+      if (e.t === 'skillXp' && e.why === 'pit' && r.state.roster.pens.some(c => c.id === e.unit)) pens.xp += e.gained;
       else if (e.t === 'sell' && e.kind === 'captive') { pens.sold++; pens.soldGold += e.gold; }
       else if (e.t === 'contract' && e.kind === 'captive') { pens.buyer++; pens.buyerGold += e.gold; }
     }
@@ -354,8 +354,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       woundedGoer = false;
       const big = BIG.reduce((a, k) => a + (log.tally[k] ?? 0), 0);
       const small = SMALL.reduce((a, k) => a + (log.tally[k] ?? 0), 0) + (prev && log.prestigeHeld > prev.prestigeHeld ? 1 : 0) + log.moraleUp;
-      const walled = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale < moraleNeed(m, m.level + 1));
-      const xpShort = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp < xpToNext(m) && m.morale >= moraleNeed(m, m.level + 1));
+      const walled = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && xpBar(m).blocked); // D-1094 point 33: the top skill's bar held by Morale
+      const xpShort = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && !xpBar(m).full && m.morale >= moraleNeed(m, m.level + 1));
       const stockWp = Object.entries(s.stock).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const usedWp = Object.entries(s.report?.used ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const fighters = s.roster.mercs.filter(m => m.battle.length);
@@ -625,9 +625,9 @@ function questTable(runs: SeedRun[]): string {
   out.push(`checks ${cs.length}: passed ${pct(ok / Math.max(1, cs.length))}, mean odds ${pct(cs.reduce((a, b) => a + b, 0) / Math.max(1, cs.length))} · odds <20% ${band(0, 0.2)}, 20-50% ${band(0.2, 0.5)}, 50%+ ${band(0.5, 2)}`);
   // D-0405: the Contracts Office, all seeds: weeks the office stood, offers taken by kind and the gold they paid
   const ct = runs.flatMap(r => r.weeks.map(w => w.log));
-  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'relic' | 'captive' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0);
+  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'relic' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0), hall = (k: 'captive' | 'gold'): number => ct.reduce((a, l) => a + (l.broker?.[k] ?? 0), 0);
   const withOffice = runs.filter(r => r.final.base.buildings['Contracts Office']).length;
-  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')}, relic ${sum('relic')}, captive ${sum('captive')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks)`);
+  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')}, relic ${sum('relic')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks) · Broker's Hall: ${hall('captive')} captives sold for ${hall('gold')} gold`);
   return out.join('\n');
 }
 
