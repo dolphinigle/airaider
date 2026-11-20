@@ -12,7 +12,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
   - Rarity sets a value band, and each thing is priced inside its band (option 3).
   - One rarity formula everywhere, from a power, with a per-kind weighting: a family's base rarity plus a step per tier.
 - **The Inn is an outlier (D-1090):** it is balanced on its own, and nothing is pegged to it.
-- **The Inn and the Captive Market (D-1095, superseding D-1091):** no gold cost and no slider; each gives a ticket each staffed week. The Captive Market's buy step goes.
+- **The Inn and the Captive Market (D-1095, superseding D-1091):** no gold cost and no slider; each gives a ticket each staffed week, its Effectiveness raising only the ticket's rarity. The Captive Market's buy step goes.
 - **Loot (D-1092):**
   - One loot system for every reward: quests, contracts, captive requests, maybe events. "everything pay in loot" (D-1094 point 27).
   - **Loot:** priced by its budget, with about ±10% variance. It deals only what fits its budget: a 600 thing never drops from a 500 budget.

@@ -21,7 +21,8 @@ The designer, verbatim (2026-11-20), told of the clash: "oh right yea, this hsou
 
 1. D-1091 goes whole: no gold upkeep and no spending slider at the Inn or the Captive Market.
 2. The Captive Market works as the Inn: each staffed week it gives a captive ticket, at no gold cost. D-1068 point 2's "put the candidate IN THE MARKET TO BUY" step goes (as D-1091 2e had it).
-3. The tickets' star odds stay as each building sets them today (the Inn an outlier, D-1090); their worth is D-1094's token line.
+3. The tickets' worth is D-1094's token line.
+4. The designer (2026-11-20): "the bulding effectiveness simply increase the RARITY of tickets." The Inn's and the Captive Market's Effectiveness raises only the rarity (the star) its tickets roll; nothing else. (Today the Inn's output already raises its tickets' quality, D-0300; the curve that maps Effectiveness to rarity comes with the rarity formula, plan step 3.)
 
 ## Consequences
 
