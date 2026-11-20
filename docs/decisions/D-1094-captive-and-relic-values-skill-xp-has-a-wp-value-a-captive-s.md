@@ -62,6 +62,12 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - It mirrors quests, so each difficulty takes a row of the oomph table (as the quest multipliers 1.75 / 2 / 2.25 / 2.5x), while the slider's request level sets the asked levels and so the ask's value. Both raise the reward.
     - Point 21's harder second request from T3 is read as a second request place; its shape now comes from the difficulty.
 24. The multipliers (the designer, 2026-11-20): "multiplier as starting point just mirror quest multiplier". The starting rows are the quest multipliers: easy 1.75, medium 2, hard 2.25, nightmare 2.5x (P.quest.mult).
+25. A copy of the quest board (the designer, 2026-11-20): "hmm actually, i think this should COPY exactly quest system for offers. pls look at war room. this should mimic it exactly, with the only difference is that captive requests lasts for several weeks each, and you have to PAY GOLD to "reroll it next week". so for instance, starting it shows two requests at T1." Claude's reading (quests.md "The War Room", "The board"):
+    - The orders building is the captive requests' War Room. Its board copies the quest board's: cards at the world level's spread (world - 1, world, world + 1), so a request's level follows the land's threat as a quest's does; difficulties easy to nightmare with point 23's shapes; the upgrade ladder (Medium Requests at tier 1, a card more at tier 2, Hard Requests at tier 3, Nightmare Requests at tier 4); its Effectiveness raises every request's budget; reward targeting at tier 2.
+    - It starts with two requests at tier 1 (the quest board starts with three).
+    - A request's budget copies a card's: the ask's WP (the XP to the asked levels at the rate) x the difficulty's multiplier x (1 + the building's Effectiveness). The asked part of the captive is paid at that budget and the rest of the captive at its full price, so the bonus over the full price is (multiplier - 1) x the ask's value, as a quest's surplus is (this answers point 22's question; the designer's 1,500 example is then the ask's whole pay).
+    - The two differences: a request stands several weeks (as the nightmare quest stands), and the player pays gold to have it replaced on next week's board.
+    - Superseded by this: point 20's free dismiss (now paid), point 21's level slider and its second request at tier 3 (the board and its ladder instead), point 23's single difficulty upgrade at tier 2 (the ladder instead).
 
 ## Consequences
 
