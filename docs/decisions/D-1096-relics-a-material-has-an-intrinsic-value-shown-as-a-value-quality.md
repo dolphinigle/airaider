@@ -55,7 +55,14 @@ The designer, verbatim (2026-11-20): "for value try capping at 15% for now inste
 
 14. Point 12's bonus is capped at +15% for now (was 20%): a 5★ Value gives the relic's effect x 1.15 (a +15% Doctoring relic gives +17.25%). Below 5★, Claude's reading: linear, +3% a Value star.
 
-Open, asked of the designer: how a relic request pays.
+Claude proposed a relic request pay as a captive request does (the full price plus (multiplier - 1) x the value, at 1.75 / 2 / 3 / 4). The designer, verbatim (2026-11-20): "no, it should be a MULTIPLIER on its overall value, with a much lower multiplier. btw is relic forging take a week or no? (i think it should take a week). lets use the following multipliers for now: 1.25x for easy, 1.5x for normal, 2x for hard, 2.5x for nightmare. For relic, should only be ONE request, otherwise too annoying i think of having needing to check the board every week (probably will have to do the same with captives, but we'll see first), instead, in teh "looking for relic type" menu, there is an option to ask for what difficulty of relic request (easy/medium/hard/nightmare) thats unlocked by upgrades."
+
+15. A relic request pays a multiplier on the relic's overall value (its whole price): easy 1.25x, medium 1.5x, hard 2x, nightmare 2.5x, for now.
+16. Forging takes a week (as built: the relic is made as the week resolves, one a week, forge.md rule 15).
+17. The board holds ONE relic request at a time (the designer: checking the board every week is too annoying; captive requests may follow later, not yet).
+18. A "looking for" menu sets what the relic request asks: the relic Type (Claude's reading: as the Inn's Wanted notice sets a skill) and its difficulty, easy / medium / hard / nightmare, the higher ones unlocked by upgrades.
+
+Open: what each difficulty adds to the ask (Claude's lean: the captive ladder's stacking, a Type, then a quality, then a trait).
 
 ## Consequences
 
