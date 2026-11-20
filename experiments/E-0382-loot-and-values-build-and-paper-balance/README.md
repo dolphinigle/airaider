@@ -48,4 +48,6 @@ Built to relics.md sections 1 to 8 (marked built there, every reading the build 
 
 Placeholders for step 4 (the paper): `P.relic.valueRows` (written, check it re-derives); the score's Effectiveness and the room and cell relics' Morale and Terror a point (`P.base.relicModByStar`, `P.morale.roomRelicPerPoint`, `cellRelicPerPoint`) now read the average score (0 to 5) where they were derived on the old sum; the relic supply against the slots; `P.relic.pickCut` 0.1, `extraQuality` 0.05, `valueBonus` 0.03 and `P.broker.relicMult` are the designer's. derive.mjs still models the old forge cost and Unknown worth for Materials (`forge.cost` is no longer written).
 
+One sanity run, not a tuning input (`bench --quick`, seeds 1-2 x 60 then 1 x 120): no error, no engine stall; the Forge was never built on either seed in 120 weeks, so the relic pillar did not play (seed 2 collapses as on main). A crafted save (`test/gui/forge-save.ts`) drives it in the GUI (`test/gui/forge.mjs`: forge, re-forge, the relic request); the auto-player's forge and request steps are covered by `forge.test.ts` and `relic-request.test.ts`. The GUI check's phone-width test fails on the shell's top bar and rations panel (429 px at 420), not on the Forge or requests screens.
+
 ## Verdict
