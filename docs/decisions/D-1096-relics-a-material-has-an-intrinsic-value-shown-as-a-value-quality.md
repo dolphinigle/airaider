@@ -114,6 +114,7 @@ Claude laid out both readings (one lesson 2 weeks; the whole easy ask 2 weeks, C
 The designer, verbatim (2026-11-20), on point 42's flat 2 weeks then 3: "from 1 to 11 should be smoother."
 
 43. The easy request's weeks rise in a straight line from Lv 1 to Lv 11 instead of staying flat (Claude's reading): one Trainer, 2 weeks at Lv 1 to 3 weeks just under Lv 11 (a lesson 1 to 1.5 weeks, back to back); from Lv 11 two Trainers, 3 weeks to 4 at Lv 21 (a lesson 3 to 4 weeks, side by side). The XP table = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,456. A lesson's weeks double at Lv 11, exactly what the second Trainer gives back.
+44. The designer, verbatim (2026-11-20): "merc lesson indeed follow the same table." The Training Ground's merc lessons use this XP table too (one formula, D-1094 point 32 (1)).
 
 ## Consequences
 
