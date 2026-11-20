@@ -18,7 +18,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
   - The ticket value is primary, and the Inn derives from it.
   - The Captive Market gives its captive straight to the pens; the old buy-it-in-the-Market step goes.
 - **Loot (D-1092):**
-  - One loot system for every reward: quests, contracts, maybe events.
+  - One loot system for every reward: quests, contracts, captive requests, maybe events. "everything pay in loot" (D-1094 point 27).
   - **Loot:** priced by its budget, with about ±10% variance. It deals only what fits its budget: a 600 thing never drops from a 500 budget.
   - **The quest pull:** half gold. Each draw rolls a rarity, then a row in that rarity's pool. Each row has a weight, a requirement and a minimum and maximum budget. Gold ends the pull, and so does the third non-gold reward. A rarity with nothing that fits rolls down. Items appear from T2. There are 16 rows of rarity odds (4 tiers x 4 difficulties).
   - **The loot box:** quests can drop one. It takes 0.8 x its worth from the budget, so a 300 budget can drop a box worth up to 375. It is pre-rolled.
@@ -33,7 +33,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
    - A captive's price = the XP its skills hold x 10/7, plus its stars' worth. Open: a star's own worth (Claude's lean: the work it saves under the star cap).
    - Relics: Claude proposes levels like skills, raised by the Forge's work, the effect by level fitted to RELICS / RELIC_ANCHORS. Open: the designer's yes.
    - The designer's answer (D-1094 points 6-14): the Level lesson is merc-only; captive training and selling is the third economy pillar; recruit and captive tickets are cheap in gold and rare by star (1★ Common, 4★ Epic); price by skill levels, with stars mattering through the caps; Terror raises a captive's maximum level; the Captive Market buys at about 1/2; the profit is captive orders; the XP rates are re-tuned after; relics wait.
-   - Next: captive requests, concept page https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj. Settled: a request pays the captive's full price plus a bonus set by the ask (points 15, 19); a merc Trainer teaches a captive only up to its own level (point 16, built); requests live in a new building that copies the War Room's quest board exactly (point 25): two requests at the start, the Medium / Hard / Nightmare ladder, the asked levels on the player's slider, up to the highest merc level (point 26), easy one skill, medium two, hard a trait, nightmare a very specific unit (point 23), budget = the ask's WP x the quest multipliers (point 24) x (1 + its Effectiveness), so the bonus is (multiplier - 1) x the ask's value; a request stands several weeks and a reroll costs gold; the cycle is one captive sold every several weeks (point 20). Open: gold or loot as the pay; the building's name and unlock; the numbers, derived later (point 18).
+   - Next: captive requests, concept page https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj. Settled: a request pays the captive's full price plus a bonus set by the ask (points 15, 19); a merc Trainer teaches a captive only up to its own level (point 16, built); requests live in a new building that copies the War Room's quest board exactly (point 25): two requests at the start, the Medium / Hard / Nightmare ladder, the asked levels on the player's slider, up to the highest merc level (point 26), easy one skill, medium two, hard a trait, nightmare a very specific unit (point 23), budget = the ask's WP x the quest multipliers (point 24) x (1 + its Effectiveness), so the bonus is (multiplier - 1) x the ask's value; a request stands several weeks and a reroll costs gold; the cycle is one captive sold every several weeks (point 20). It pays in loot, as every reward does (point 27). Open: the building's name and unlock; the numbers, derived later (point 18).
    - When it is settled, the thrall sale, the forge's cost, the combine cost, the XP items and the Material Unknowns follow.
 2. **Values for everything else.**
    - Material Unknowns: today pegged to about one purchase of their tier; re-derive.
@@ -63,7 +63,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## Open calls (ask the designer, in order)
 
-- Step 1: a request's pay in gold or loot; the requests building's name and unlock; then the paper (the oomph along the slider, the XP rates, the captive pace); relics after captives.
+- Step 1: the requests building's name and unlock; then the paper (the oomph along the slider, the XP rates, the captive pace); relics after captives.
 - Step 3: gold and materials inside or beside the rarity roll; each source's power.
 - Step 5: the box's swing shape; where boxes come from.
 - Elsewhere: showing a card's odds (Monster Hunter style); an item row's maximum budget.

@@ -69,6 +69,7 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - The two differences: a request stands several weeks (as the nightmare quest stands), and the player pays gold to have it replaced on next week's board.
     - Superseded by this: point 20's free dismiss (now paid), point 21's second request at tier 3 (the board and its ladder instead), point 23's single difficulty upgrade at tier 2 (the ladder instead).
 26. The level slider stays (the designer, 2026-11-20, on point 25's world-level reading): "asked level should follow a slider player set." A request's asked levels follow the player's slider (point 21), not the world level; the rest of point 25 holds. Its top (the designer, 2026-11-20): "(with sensible maximum, e.g, maximum is max of any merc level)": the slider goes up to the highest level among the player's mercs (Claude's reading: their level, as the Pit's cap reads the Trainer's).
+27. Requests pay in loot (the designer, 2026-11-20): "request should pay in loot. everything pay in loot. loot can be gold for example,so it resolves itself." A request's pay is a loot budget dealt by the one loot system (D-1092), as a quest card's is; every reward source pays in loot, and gold is one of loot's rows.
 
 ## Consequences
 
