@@ -62,7 +62,10 @@ export const JOBS: Record<string, JobDef[]> = Object.fromEntries(LEDGER.building
 
 // ------------------------------------------------------------ research.json (docs/research-mock.html)
 
-export interface ResearchNode { id: string; parents: string[]; subtitle: string; start: boolean }
+export interface ResearchNode { id: string; parents: string[]; subtitle: string; start: boolean; anyParent?: boolean }
+/** A research node's parents are met: all of them, or any one for an `anyParent` node (the Broker's Hall: the Training Pit or the Forge, relics.md section 6). */
+export const parentsMet = (n: Pick<ResearchNode, 'parents' | 'anyParent'> | undefined, owned: readonly string[]): boolean =>
+  !n || !n.parents.length || (n.anyParent ? n.parents.some(p => owned.includes(p)) : n.parents.every(p => owned.includes(p)));
 export interface ResearchSection { name: string; note: string; ramp: boolean; nodes: ResearchNode[] }
 export interface TreeNode {
   id: string; parent: string | null; label: string; subtitle: string; kind: 'build' | 'tier' | 'yield' | 'toggle' | 'slot' | 'eff' | 'relic' | string;

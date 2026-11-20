@@ -36,6 +36,8 @@
 .ic.lean::after { content: ""; position: absolute; top: -4px; right: -4px; width: 10px; height: 10px; border-radius: 50%; background: #f2c14e; border: 2px solid var(--tileB); }
 .sk { display: inline-flex; align-items: center; gap: 3px; min-height: 34px; padding: 2px 8px 2px 2px; border: 1px solid var(--line); border-radius: 999px; background: var(--lnB); -webkit-touch-callout: none; user-select: none; vertical-align: middle; }
 .sk.qhit { border-color: var(--ok); box-shadow: 0 0 0 1px var(--ok) inset; }
+.sk .qcap { font: 600 .72rem var(--mono); color: var(--muted); } /* relics.md section 4: the base stars a Craftsmanship holds down, written */
+.sk.qval .qgold { font: 600 .78rem var(--mono); margin-left: 2px; } /* D-1096: the Value quality's gold */
 .sk .sklv { font: 600 .78rem var(--mono); margin-left: 2px; }
 .sks { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .sv { width: 20px; height: 20px; flex: none; display: block; }

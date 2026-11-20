@@ -9,7 +9,8 @@ import { ALL_SKILLS, BASE_GLYPH, isBattleSkill, qualityGlyph, raceLabel, skillGl
 import type { GameEvent, GameState, LeanResult, Merc, TicketKind } from '../types';
 import { starText } from '../text';
 import { leanChance, leanChipText, leanIcon, leanResultText, minStar, starCurve, strengthText } from './tickets';
-import { levelStarCap, unitStar } from './index';
+import { unitStar } from './index';
+import { valueStar } from './value';
 
 type RevealEvent = Extract<GameEvent, { t: 'reveal' }>;
 
@@ -21,10 +22,11 @@ export interface PullCard {
   no: number;               // the Unknown's place on the list as it stood ("Ticket #n")
   ticket: string; kind: TicketKind; level: number;
   star: number;             // the ticket's star: a unit's label computed from its leans (display only), a Material's inherent base star (real)
-  promised: LeanResult[];   // the ticket's leans with what each did (a Material's Type and Skill leans stay for the forge)
+  promised: LeanResult[];   // the ticket's leans with what each did (a Material's Type lean names a Type it suits)
   ref: string; name: string;
-  got: number;              // a unit's star (its best skill star, display only) or the Material's star after the ladder (its Craftsmanship to be)
-  up: boolean;              // a Material's ladder climbed above its base star
+  got: number;              // a unit's star (its best skill star, display only) or the Material's star (its rarity)
+  up: boolean;              // (no ladder since relics.md: always false)
+  value: number | null;     // a Material's value (its Value quality, relics.md section 1); null for a unit
   skills: PullSkill[];      // a unit's starred skills, best first (the common 1★ skills left out)
   traits: PullTrait[];      // a unit's race, gender, body traits and marks
   qualities: PullQuality[]; // a Material's found qualities
@@ -37,7 +39,7 @@ export interface PullBest { best: number; bestNo: number; high: [number, number,
  * each null when the pull holds none of that kind, so a mixed pull labels each fact by its own kind (D-0467). */
 export interface PullSummary { count: number; unit: PullBest | null; material: PullBest | null; hit: number; miss: number; up: number; ups: number }
 
-const isMaterialLean = (l: LeanResult): boolean => l.star == null && (l.kind === 'Type' || l.group === 'Skill');
+const isMaterialLean = (l: LeanResult): boolean => l.kind === 'Type';
 const findUnit = (s: GameState, id: string): Merc | undefined =>
   [...s.roster.met, ...s.roster.mercs, ...s.roster.pens, ...s.roster.thralls].find(m => m.id === id);
 
@@ -47,13 +49,13 @@ export function pullCards(s: GameState, events: readonly GameEvent[]): PullCard[
 }
 
 function cardOf(s: GameState, e: RevealEvent): PullCard {
-  const base = { no: e.no, ticket: e.ticket, kind: e.kind, level: e.level, star: e.star, ref: e.ref, result: e.result, up: false, skills: [], traits: [], qualities: [] };
+  const base = { no: e.no, ticket: e.ticket, kind: e.kind, level: e.level, star: e.star, ref: e.ref, result: e.result, up: false, value: null, skills: [], traits: [], qualities: [] };
   if (e.kind === 'material') {
     const g = s.roster.materials.find(x => x.id === e.ref);
     if (!g) return { ...base, promised: e.leans.map(l => ({ ...l, hit: true })), name: e.result.split(' ')[0] ?? '', got: e.star, found: false };
-    const lean = (group: string, value: string): boolean => g.leans.some(l => l.hit && l.star != null && l.group === group && l.name === value);
+    const lean = (group: string, value: string): boolean => g.leans.some(l => l.hit && l.kind !== 'Type' && l.group === group && l.name === value);
     return {
-      ...base, promised: g.leans, name: g.name, got: g.star, up: g.star > e.star, found: true,
+      ...base, promised: g.leans, name: g.name, got: g.star, value: g.value, found: true,
       qualities: g.qualities.map(q => ({ group: q.group, value: q.value, star: q.star, lean: lean(q.group, q.value), icon: qualityGlyph(q.group, q.value) })),
     };
   }
@@ -119,7 +121,7 @@ const KIND_NAME: Record<TicketKind, string> = { recruit: 'Stranger', captive: 'C
 export const pullKindName = (k: TicketKind): string => KIND_NAME[k];
 /** The ticket's star in words: a unit's label, a Material's real base star. */
 export const ticketStarText = (c: Pick<PullCard, 'kind' | 'star'>): string =>
-  c.kind === 'material' ? `base star ${starText(c.star)} (real: it becomes Craftsmanship, the ladder climbs it)` : `star ${starText(c.star)} (a label from its leans)`;
+  c.kind === 'material' ? `star ${starText(c.star)} (its rarity)` : `star ${starText(c.star)} (a label from its leans)`;
 
 /** A card in words (the CLI's result screen): the ticket, what it promised with ✓ and ✗, what came out. */
 export function cardLines(c: PullCard): string[] {
@@ -128,7 +130,7 @@ export function cardLines(c: PullCard): string[] {
     `  promised: ${c.promised.length ? c.promised.map(l => mark(l) + leanResultText(l, c.kind === 'material')).join(' · ') : 'no leans (everything rolled free)'}`];
   if (!c.found) return [...out, `  got: ${c.result}`];
   if (c.kind === 'material') {
-    out.push(`  got: ${BASE_GLYPH} ${c.name} ${starText(c.got)}${c.up ? ` (climbed from ${starText(c.star)}: surprise upward)` : ' (stayed at its base star)'}`,
+    out.push(`  got: ${BASE_GLYPH} ${c.name} ${starText(c.got)}${c.value != null ? ` · Value ${starText(valueStar(c.value))} (${c.value} gold)` : ''}`,
       `       ${c.qualities.map(q => `${q.icon} ${q.group} ${q.value} ${starText(q.star)}${q.lean ? ' (lean)' : ''}`).join(' · ')}`);
   } else {
     out.push(`  got: ${c.name} ${starText(c.got)} (its best skill star, display only)`,
@@ -142,7 +144,7 @@ export function cardLines(c: PullCard): string[] {
 export function summaryLine(sm: PullSummary): string {
   const side = (b: PullBest, label: string, what: string): string =>
     `best ${label} ${starText(b.best)} (Unknown #${b.bestNo}) · ${what} at 3★+ ${b.high[0]}, 4★+ ${b.high[1]}, 5★ ${b.high[2]}`;
-  const sides = [sm.unit && side(sm.unit, 'unit star', 'skills'), sm.material && side(sm.material, 'Craftsmanship', 'Material qualities and Craftsmanship')].filter(Boolean);
+  const sides = [sm.unit && side(sm.unit, 'unit star', 'skills'), sm.material && side(sm.material, 'Material star', 'Material qualities and stars')].filter(Boolean);
   return `Pull x${sm.count}: ${sides.join(' · ')} · leans hit ${sm.hit}, missed ${sm.miss}${sm.ups ? ` · climbed above the base star ${sm.up} of ${sm.ups}` : ''}`;
 }
 
@@ -174,23 +176,19 @@ export function revealSteps(c: PullCard): RevealStep[] {
   const out: RevealStep[] = [{ k: 'start', text: `Unknown #${c.no} · ${KIND_NAME[c.kind]} · ${ticketStarText(c)}: ${c.promised.length ? `${c.promised.length} lean${c.promised.length === 1 ? '' : 's'}; first, each lean rolls its strength.` : 'no leans: everything rolls free.'}` }];
   const material = c.kind === 'material';
   for (const l of c.promised) {
-    if (material && isMaterialLean(l)) { out.push({ k: 'lean', lean: l, chance: leanChance(l), text: `${leanChipText(l)}: kept for the forge (${strengthText(l.strength)})` }); continue; }
+    if (material && isMaterialLean(l)) { out.push({ k: 'lean', lean: l, chance: leanChance(l), text: `${leanChipText(l)}: a Type it suits, for the forge (${strengthText(l.strength)})` }); continue; }
     out.push({ k: 'lean', lean: l, chance: leanChance(l), text: `${leanChipText(l)}: ${strengthText(l.strength)} → ${l.hit ? 'it applies' : 'missed'}` });
   }
   for (const l of c.promised) {
     if (!l.hit || l.star == null || l.got == null) continue;
-    const floor = material ? Math.min(l.star, levelStarCap(c.level)) : Math.max(l.star, minStar(l.name as SkillName));
-    const dist = material ? starCurve(floor, levelStarCap(c.level), 1) : starCurve(floor);
+    const floor = material ? l.star : Math.max(l.star, minStar(l.name as SkillName));
+    const dist = material ? starCurve(floor, 5, 1) : starCurve(floor);
     const p = dist.find(([x]) => x === l.got)?.[1] ?? 0;
     out.push({ k: 'floor', lean: l, floor, dist, got: l.got, p, text: `${leanIcon(l)} ${l.name}: floor ${starText(floor)}, rolls from ${dist.map(([x, q]) => `${starText(x)} ${pc(q)}`).join(', ')} → lands ${starText(l.got)} (${pc(p)})${l.got > floor ? ', above the floor!' : ''}` });
   }
   if (material) {
     const free = c.qualities.filter(q => !q.lean);
-    out.push({ k: 'free', skills: [], qualities: free, text: `Other found qualities: ${free.length ? free.map(q => `${q.icon} ${q.group} ${q.value} ${starText(q.star)}`).join(' · ') : 'none (the leans filled them)'} (cap ${starText(levelStarCap(c.level))})` });
-    for (let x = c.star; x <= c.got && x < 5; x += 0.5) {
-      const stop = P.roster.ladderStop.find(([v]) => v === x)?.[1] ?? 1, climbed = x < c.got;
-      out.push({ k: 'ladder', star: x, stop, climbed, text: `Ladder at ${starText(x)}: stop chance ${pc(stop)} → ${climbed ? `climbs to ${starText(x + 0.5)}!` : 'stops'}` });
-    }
+    out.push({ k: 'free', skills: [], qualities: free, text: `Other qualities: ${free.length ? free.map(q => `${q.icon} ${q.group} ${q.value} ${starText(q.star)}`).join(' · ') : 'none (the leans filled them)'}${c.value != null ? ` · Value ${starText(valueStar(c.value))} (${c.value} gold, from where it dropped)` : ''}` });
   } else {
     const free = c.skills.filter(k => !k.lean);
     out.push({ k: 'free', skills: free, qualities: [], text: `Free rolls: ${free.length ? free.map(k => `${k.icon} ${k.name} ${starText(k.star)}`).join(' · ') : 'none (the leans took every slot)'}` });

@@ -133,7 +133,7 @@ export interface WeekReport {
   decay?: { goods: Record<string, number>; gold: number }; // D-0790: what the week's decay took (in `net` and in the gold before / after already)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
-  forged?: { relic: string; expected: number; work: number; need: number; gold: number; by: string } | null; // D-0802: the relic the Forge made this week (the report's reveal), its work against the Material's need
+  forged?: { relic: string; reforged: boolean; by: string } | null; // D-0802, D-1096: the relic the Forge made (or re-forged) this week (the report's reveal)
   treatment?: number;                    // D-0662: the treatment fees paid this week (absent on an old save's report)
   gold?: { before: number; after: number }; // gold as the week resolves and after it (absent on an old save's report)
   prestige: { held: number; inUse: number };
@@ -222,6 +222,6 @@ export interface WeekLog {
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
-  contracts?: { supply: number; loan: number; relic: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
-  broker?: { captive: number; gold: number }; // D-1094 point 25: the Broker's Hall's sales this week (absent: none)
+  contracts?: { supply: number; loan: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
+  broker?: { captive: number; relic: number; gold: number }; // D-1094 point 25, D-1096 point 8: the Broker's Hall's sales this week (absent: none)
 }

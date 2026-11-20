@@ -81,10 +81,13 @@ export function traitGlyph(kind: string, name: string): string {
   return TRAIT_GLYPH[name] ?? TRAIT_KIND_GLYPH[kind] ?? '•';
 }
 /** A found or forged quality's glyph by its group (Element, Style, Attribute, Skill). */
+/** D-1096 (relics.md section 1): the Value quality's glyph. */
+export const VALUE_GLYPH = '💰';
 export function qualityGlyph(group: string, value: string): string {
   if (group === 'Element') return ELEMENT_GLYPH[value] ?? '❔';
   if (group === 'Style') return STYLE_GLYPH[value] ?? '❔';
   if (group === 'Attribute') return ATTR_GLYPH[value] ?? '❔';
+  if (group === 'Value') return VALUE_GLYPH; // D-1096: the Value quality
   return skillGlyph(value);
 }
 

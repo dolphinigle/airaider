@@ -22,7 +22,8 @@ import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
-import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
+import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, marketPrice, materialSummary, newMaterial, qualityText, traitText } from './forge';
+import { effStar, outsideValue, valueBonus, valueStar } from './value';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
 import { STAR_NUM, STRENGTH_WORD, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
 
@@ -35,6 +36,7 @@ export * from './tickets';
 export * from './pull';
 export * from './starup';
 export * from './archetypes';
+export * from './value';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -481,10 +483,11 @@ function rollTraits(r: RngState, race: Race, gender: string, background: string,
 /** A random want of any group (the engine's own want on every slot, D-0299). */
 /** One random quality want, never one already held (`held`): a group that still has a value left, then one of its values left; null when none is left. */
 function randomWant(r: RngState, held: readonly Want[] = []): Want | null {
-  // D-0427: no subtypes, and Type is the slot's gate (its ask), not a want; Attribute is a quality group
-  const values = { Attribute: ATTRS, Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES } as Record<'Attribute' | 'Skill' | 'Element' | 'Style', readonly string[]>;
+  // D-0427: no subtypes, and Type is the slot's gate (its ask), not a want; Attribute is a quality group. D-1096 point 7: a slot may
+  // ask the Value quality (one group among the others, Claude's)
+  const values = { Attribute: ATTRS, Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Value: ['Value'] } as Record<'Attribute' | 'Skill' | 'Element' | 'Style' | 'Value', readonly string[]>;
   const left = (g: keyof typeof values): string[] => values[g].filter(v => !held.some(w => w.group === g && w.value === v));
-  const groups = (['Attribute', 'Skill', 'Element', 'Style'] as const).filter(g => left(g).length);
+  const groups = (['Attribute', 'Skill', 'Element', 'Style', 'Value'] as const).filter(g => left(g).length);
   if (!groups.length) return null;
   const group = pick(r, groups);
   return { group, value: pick(r, left(group)) };
@@ -525,16 +528,18 @@ export const roomCombatTenths = (star: number, level: number): number => {
   return Math.round((10 * Math.log(1 + relicShare(star))) / Math.log(g));
 };
 export function roomEffect(relic: Relic, level = 1): WornEffect {
-  const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
+  // relics.md section 4: each quality at its effective stars (held to the Craftsmanship), the whole x Value's small bonus (D-1096 point 14)
+  const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots, vb = valueBonus(relic);
   for (const q of relic.qualities) {
+    const star = effStar(q, relic.craftsmanship);
     if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
       const a = q.value as Attr;
-      out.attrs[a] = (out.attrs[a] ?? 0) + Math.round(q.star * k.attrPerStarTenths);
+      out.attrs[a] = (out.attrs[a] ?? 0) + Math.round(star * k.attrPerStarTenths * vb);
     }
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    const tenths = isWorkSkill(q.value) ? roomSkillTenths(q.star, level) : roomCombatTenths(q.star, level); // D-1062: ÷ (1 + E) on work skills only
+    const tenths = Math.round((isWorkSkill(q.value) ? roomSkillTenths(star, level) : roomCombatTenths(star, level)) * vb); // D-1062: ÷ (1 + E) on work skills only
     for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + tenths;
   }
   return out;
@@ -542,12 +547,12 @@ export function roomEffect(relic: Relic, level = 1): WornEffect {
 const isMagic = (b: string): boolean => b === 'Magic' || b === 'Spirit'; // D-0561 item 12: the Magic umbrella covers Magic and Spirit
 /** D-1022: a room's (cell's) relic's skill and attribute effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
 export function roomEffectText(relic: Relic, m?: Merc): string {
-  const e = roomEffect(relic, m?.level ?? 1), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
+  const e = roomEffect(relic, m?.level ?? 1), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic')), vb = valueBonus(relic);
   const umbrella = new Set(q.map(x => x.value));
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(roomCombatTenths(x.star, m?.level ?? 1))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
+    ...q.map(x => `+${tenths(Math.round(roomCombatTenths(effStar(x, relic.craftsmanship), m?.level ?? 1) * vb))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';
@@ -678,15 +683,23 @@ export function starters(s: GameState): Merc[] {
 
 // ------------------------------------------------------------ relics (mercs.md "Relics"; forging: forge.ts, D-0427)
 
-/** D-0299, D-0300, D-0427: a slot's score = Craftsmanship stars + every wanted quality's stars + its traits' slot points (Type is the slot's gate, not a score term). */
+/**
+ * relics.md section 4 (D-1096 points 7, 25, 32): a wanted quality's effective stars on a relic: the best matching quality's stars held
+ * to the Craftsmanship; the Value want reads the Value star (Value is apart from Craftsmanship, D-1096 point 34: not held, Claude's); a
+ * want the relic lacks counts 0 (Claude's).
+ */
+export function wantStars(relic: Pick<Relic, 'qualities' | 'craftsmanship' | 'value'>, w: Want): number {
+  if (w.group === 'Value') return valueStar(relic.value);
+  return Math.max(0, ...relic.qualities.filter(q => q.group === w.group && q.value === w.value).map(q => effStar(q, relic.craftsmanship)));
+}
+/** relics.md section 4 (D-1096 point 32): a slot's score = the average effective stars of every quality the slot wants, plus its traits' slot points (Type is the slot's gate). Craftsmanship does not add itself. */
 export function slotScore(relic: Relic, wants: Want[]): number {
-  let score = relic.craftsmanship + traitSlotOf(relic);
-  for (const w of wants) score += relic.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
-  return score;
+  const avg = wants.length ? wants.reduce((a, w) => a + wantStars(relic, w), 0) / wants.length : 0;
+  return avg + traitSlotOf(relic);
 }
 /** A relic against a slot's wants (D-0299): which wants it holds (slotScore's match), how many, of how many, and its slot score (the fit). */
 export function slotFit(relic: Relic, wants: Want[]): { held: boolean[]; hits: number; of: number; score: number } {
-  const held = wants.map(w => relic.qualities.some(q => q.group === w.group && q.value === w.value));
+  const held = wants.map(w => w.group === 'Value' || relic.qualities.some(q => q.group === w.group && q.value === w.value));
   return { held, hits: held.filter(Boolean).length, of: wants.length, score: slotScore(relic, wants) };
 }
 const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + (P.forge.traits[t]?.slot ?? 0), 0);
@@ -703,7 +716,7 @@ const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + 
 const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(l.name);
 export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal: boolean | readonly Lean[] = true): Ticket {
   // `deal` an array: the leans already dealt (the Inn's Wanted notice reads them first, innTicket)
-  const dealt = Array.isArray(deal) ? deal : !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
+  const dealt = Array.isArray(deal) ? deal : !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, 5) : dealUnitLeans(s.rng, quality);
   // D-1068: the Kin notice's race and gender leans, given (they win a clash with a dealt one); none when nothing is ticked or out of its scope
   if (kind !== 'material') given = [...given, ...kinLeans(s, kind, from).filter(l => !given.some(g => g.kind === l.kind))];
   // a given lean (a premium's or prize's promise) wins a clash; a dealt combat-skill lean past the one a unit fights with
@@ -713,7 +726,9 @@ export function newTicket(s: GameState, kind: TicketKind, quality: number, level
   const star = kind === 'material' ? quality : unitTicketStar(leans), id = newId(s, 't');
   // the designer (2026-11-20: "all recruits always start at level 1"): a recruit Unknown is Lv 1 from every source (the Inn, a drop,
   // the Market, a prize, an event); the Training Ground's Level lesson raises a new merc. Captives and Materials keep the level asked
-  return { id, kind, star, level: kind === 'recruit' ? 1 : level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
+  const t: Ticket = { id, kind, star, level: kind === 'recruit' ? 1 : level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
+  if (kind === 'material') t.value = outsideValue(level); // relics.md section 1 (Claude's): a Material ticket outside the loot; the loot sets its budget instead
+  return t;
 }
 
 /**
@@ -739,14 +754,14 @@ export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one)
   const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${slotName(s, r.slot)})`);
-  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: Math.round(unknownValue(x.star, x.level) * traitSell(x)) });
+  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: marketPrice(x) }); // relics.md section 5: at the Market's half
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: marketSale(c) }); // D-1094 point 13: at the Market's half
   const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
   for (const c of (ro.pens ?? []).filter(x => captives && !isLocked(s, x.id))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-0859: a locked captive does not sell; D-1094 point 13: half its price
   for (const c of ro.met.filter(m => captives && m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: marketSale(c) });
-  for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (Material)`, price: unknownValue(g.star, g.level) });
+  for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (Material)`, price: marketPrice(g) });
   // D-1094 point 13 (Claude's): a captive Unknown sells as the captive it holds would, at the Market's half
-  for (const t of ro.tickets) if (t.kind === 'material' || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: t.kind === 'captive' ? Math.round(ticketValue(t) * P.captives.marketCut) : ticketValue(t) });
+  for (const t of ro.tickets) if (t.kind === 'material' || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: Math.round(ticketValue(t) * P.captives.marketCut) }); // relics.md section 5: a Material Unknown at the Market's half too
   return out;
 }
 
@@ -1126,12 +1141,12 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     star = unitStar(m);
     result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {
-    const g = newMaterial(s, t.star, t.level, t.text, t.leans ?? []);
+    const g = newMaterial(s, t.star, t.value ?? outsideValue(t.level), t.text, t.leans ?? []);
     ro.materials.push(g);
     materialRequest(s, g);
     tally(s, 'identify');
     star = g.star;
-    result = `${g.name} ${starText(star)}${star > t.star ? ` (climbed from ${starText(t.star)})` : ''} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once the Forge stands)'}`;
+    result = `${g.name} ${starText(star)} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once the Forge stands)'}`;
   }
   const ref = t.kind === 'material' ? ro.materials.at(-1)!.id : ro.met.at(-1)!.id;
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}`, no, star: t.star, level: t.level, leans: t.leans ?? [], ref });
@@ -1198,7 +1213,7 @@ export const unitSummary = (m: Merc): string => {
   return `${m.thrall ? 'thrall' : m.captive ? 'captive' : 'recruit'}; ${abilityText(m)}; ${top.join(', ') || 'no starred skill'}; ${attrsText(m)}`;
 };
 export const relicSummary = (x: Relic): string =>
-  `${x.type}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${qualityText(q)}`).join('')}${(x.traits ?? []).length ? `; ${x.traits.map(traitText).join(', ')}` : ''}`;
+  `${x.type}, Craft ${starText(x.craftsmanship)}, Value ${starText(valueStar(x.value))}${x.qualities.map(q => `, ${qualityText(q)}${effStar(q, x.craftsmanship) < q.star ? ` (works at ${starText(effStar(q, x.craftsmanship))})` : ''}`).join('')}${(x.traits ?? []).length ? `; ${x.traits.map(traitText).join(', ')}` : ''}`;
 
 // ------------------------------------------------------------ skill XP (D-1094 point 33: the level follows the top skill)
 

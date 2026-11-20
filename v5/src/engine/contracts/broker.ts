@@ -12,18 +12,22 @@
 //   gold at the sale (Claude's). It stands its training weeks at its row x P.broker.leeway, rounded up.
 // - Reroll: P.broker.reroll gold, a new request in its place next week (D-1094 point 36b). Reward targeting (tier 2): the ticked loot rows
 //   lean the requests' loot, as the War Room's lean does (D-1099 point 6).
-// Agent 3 adds the one relic request (relics.md section 6) as a second BrokerRequest kind: dealt in dealBroker, filled in brokerChoices.
+// - The one relic request (relics.md section 6; D-1096 points 15, 17, 18, 36, 49, 53): set by its "looking for" menu (the Type, the
+//   difficulty its Hall's ladder has unlocked, the asked Value star), dealt while the Forge stands; it stands until filled; a menu change
+//   brings a new one next week, free. It pays the relic's whole price x P.broker.relicMult x (1 + the Hall's Effectiveness).
 // Choice ids (the 'contracts' screen, the one requests screen, D-1096 point 19): hf<n>u<captive id number> fill request n, hr<n> reroll,
-// hl<L> set the slider, ht<kind> tick a reward lean. Draws from s.rng only when it deals (the week's own stream, week/dealWeek).
+// hl<L> set the slider, ht<kind> tick a reward lean; the relic request: hy<relic id number> fill it, hyt<n> its Type, hyd<difficulty>,
+// hys<star> its Value star. Draws from s.rng only when it deals (the week's own stream, week/dealWeek).
 
 import { P } from '../params';
-import { ALL_SKILLS, COMMON_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
-import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc, RequestDifficulty } from '../types';
+import { ALL_SKILLS, COMMON_SKILLS, GENDERS, QUALITY_VALUES, RELIC_TRAITS, RELIC_TYPES, raceWord, type QualityGroup, type SkillName } from '../data';
+import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Material, Merc, Relic, RelicAsk, RelicMenu, RelicRequest, RequestDifficulty } from '../types';
 import { chance, pick, shuffle } from '../rng';
 import { err, idNum, newId, tally } from '../util';
-import { activeNodes, buildingEff } from '../base';
+import { activeNodes, buildingEff, slotName } from '../base';
 import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo } from '../roster';
+import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
+import { starText } from '../text';
 import { difficultyRarity, dropWords, grantDrops, loot } from '../loot';
 import { clientOf } from './index';
 
@@ -38,7 +42,7 @@ const runs = (s: GameState, id: string): boolean => { const b = s.base.buildings
 
 /** The Hall stands lit. */
 export const brokerOpen = (s: GameState): boolean => { const b = s.base.buildings[BROKER]; return !!b && b.eff > 0; };
-export const newBroker = (): BrokerState => ({ level: P.broker.minLevel, requests: [], lean: [], taken: { captive: 0, gold: 0 } });
+export const newBroker = (): BrokerState => ({ level: P.broker.minLevel, requests: [], lean: [], taken: { captive: 0, relic: 0, gold: 0 } });
 /** The open requests on the board, with their place number (the choice ids' n). */
 export const openRequests = (s: GameState): { r: BrokerRequest; n: number }[] => (s.broker?.requests ?? []).flatMap((r, i) => (r.status === 'open' ? [{ r, n: i + 1 }] : []));
 /** D-1094 point 26: the slider's top, the highest level among the mercs (never below P.broker.minLevel). */
@@ -154,8 +158,9 @@ export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest 
 export function dealBroker(s: GameState, ev: GameEvent[]): void {
   if (!s.base.buildings[BROKER]) return;
   const b = (s.broker ??= newBroker());
-  b.taken = { captive: 0, gold: 0 };
+  b.taken = { captive: 0, relic: 0, gold: 0 };
   b.requests = b.requests.filter(r => r.status === 'open' && r.until >= s.week);
+  dealRelicRequest(s, ev);
   if (!brokerOpen(s) || !pensOpen(s)) return;
   const want = brokerDiffs(s), kept = [...b.requests], fresh: BrokerRequest[] = [];
   for (const d of want) {
@@ -164,6 +169,120 @@ export function dealBroker(s: GameState, ev: GameEvent[]): void {
   }
   b.requests.push(...fresh);
   if (fresh.length) ev.push({ t: 'info', text: `The ${BROKER}: ${fresh.length} new request${fresh.length === 1 ? '' : 's'} (${b.requests.length} on the board).` });
+}
+
+// ------------------------------------------------------------ the relic request (relics.md section 6)
+
+/** The Hall deals its relic request: lit, and the Forge stands (captives.md section 4: it deals only the kinds whose buildings stand). */
+export const relicOpen = (s: GameState): boolean => brokerOpen(s) && forgeOpen(s);
+/** The "looking for" menu as it stands (Claude's start: the first Type, easy, Value 1★). */
+export const relicMenuOf = (s: GameState): RelicMenu => s.broker?.menu ?? { type: RELIC_TYPES[0]!, difficulty: 'easy', star: 1 };
+/** D-1096 point 18: the difficulties the menu offers: easy, and those the Hall's ladder has unlocked (as the War Room's). */
+export const relicDiffs = (s: GameState): RequestDifficulty[] =>
+  ['easy', ...(runs(s, BROKER_MEDIUM) ? ['medium' as const] : []), ...(runs(s, BROKER_HARD) ? ['hard' as const] : []), ...(runs(s, BROKER_NIGHTMARE) ? ['nightmare' as const] : [])];
+/** The key table's tier row a Value star sits on (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21): the level its loot's Unknowns are made at. */
+const starRowLevel = (star: number): number => 1 + 5 * (Math.max(1, Math.min(5, star)) - 1);
+/** The least price that fills a request at a Value star: the 1★ base price + the Value row's value (relics.md section 5). */
+export const relicRowPrice = (star: number): number => thingPrice({ star: 1, value: valueRow(star) });
+/** The multiplier a new request takes: P.broker.relicMult[difficulty] x (1 + the Hall's Effectiveness, Claude's). */
+export const relicMultOf = (s: GameState, d: RequestDifficulty): number => (P.broker.relicMult[d] ?? 1) * (1 + buildingEff(s, BROKER));
+
+const holdsAsk = (x: Pick<Relic, 'qualities' | 'traits'>, r: Pick<RelicRequest, 'qualities' | 'trait'>): boolean =>
+  r.qualities.every(a => x.qualities.some(q => q.group === a.group && q.value === a.value)) && (!r.trait || x.traits.includes(r.trait as Relic['traits'][number]));
+/** The relics that fill the request: its Type, Value at the star or more, every asked quality (any stars) and the trait. */
+export const relicMatches = (s: GameState, r: RelicRequest): Relic[] =>
+  s.roster.relics.filter(x => x.type === r.type && valueStar(x.value) >= r.star && holdsAsk(x, r));
+/** The held Materials that would fill it once forged as its Type (its Value after the Type pick's cut). */
+export const relicNear = (s: GameState, r: RelicRequest): Material[] =>
+  s.roster.materials.filter(g => valueStar(forgedValue(g.value, 1)) >= r.star && holdsAsk(g, r));
+/** What a relic's sale to the request pays: the stamped budget (its gold and loot) and its price over the row at the same multiplier, in gold. */
+export function relicPay(r: RelicRequest, x: Relic): { gold: number; extra: number; total: number } {
+  const extra = Math.max(0, Math.round((thingPrice(x) - r.rowPrice) * r.mult));
+  return { gold: r.pay.gold + extra, extra, total: r.budget + extra };
+}
+/** The pay in words: "160 gold + a 2★ recruit Unknown". */
+export const relicPayWords = (r: RelicRequest): string => [`${r.pay.gold} gold`, ...r.pay.drops.map(dropWords)].join(' + ');
+/** The ask in words: "a Tool of Value 3★ or more, with Style: Tribal, Sturdy". */
+export const relicAskText = (r: Pick<RelicRequest, 'type' | 'star' | 'qualities' | 'trait'>): string =>
+  `a ${r.type} of Value ${starText(r.star)} or more${r.qualities.length || r.trait ? `, with ${[...r.qualities.map(q => `${q.group}: ${q.value}`), ...(r.trait ? [r.trait] : [])].join(', ')}` : ''}`;
+
+/** A quality drawn from the relics and Materials held (Claude's: medium's and hard's, so the ask is fillable), else freely. */
+function heldQuality(s: GameState, not: readonly RelicAsk[]): RelicAsk {
+  const free = (q: RelicAsk): boolean => !not.some(a => a.group === q.group && a.value === q.value);
+  const held = [...s.roster.relics, ...s.roster.materials].flatMap(x => x.qualities.map(q => ({ group: q.group, value: q.value }))).filter(free);
+  return held.length ? pick(s.rng, held) : freeQuality(s, not);
+}
+/** A quality drawn freely (nightmare's second, so a Material with it is hunted, Claude's). */
+function freeQuality(s: GameState, not: readonly RelicAsk[]): RelicAsk {
+  const group = pick(s.rng, ['Element', 'Style', 'Attribute', 'Skill'] as QualityGroup[]);
+  const pool = QUALITY_VALUES[group].filter(v => !not.some(a => a.group === group && a.value === v));
+  return { group, value: pick(s.rng, pool.length ? pool : QUALITY_VALUES[group]) };
+}
+
+/** One relic request at the menu (its pay stamped now): easy the Type at the Value star; medium + a quality; hard + a trait; nightmare + a second quality. */
+export function newRelicRequest(s: GameState, m: RelicMenu): RelicRequest {
+  const d = m.difficulty, qualities: RelicAsk[] = [];
+  if (d !== 'easy') qualities.push(heldQuality(s, qualities));
+  let trait: string | null = null;
+  if (d === 'hard' || d === 'nightmare') { // Claude's: hard's trait drawn from a relic or Material held, else freely
+    const held = [...new Set([...s.roster.relics, ...s.roster.materials].flatMap(x => x.traits))];
+    trait = held.length ? pick(s.rng, held) : pick(s.rng, RELIC_TRAITS);
+  }
+  if (d === 'nightmare') qualities.push(freeQuality(s, qualities));
+  const rowPrice = relicRowPrice(m.star), mult = relicMultOf(s, d), budget = Math.round(rowPrice * mult);
+  const half = Math.round(budget / 2), { cap, ir } = difficultyRarity(d);
+  const pull = loot(s, budget - half, { cap, ir, level: starRowLevel(m.star), from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
+  const id = newId(s, 'bq'), client = clientOf(s, id);
+  const r: RelicRequest = { id, status: 'open', week: s.week, type: m.type, difficulty: d, star: m.star, qualities, trait, rowPrice, mult, budget, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '' };
+  r.text = `${client} wants ${relicAskText(r)}: ${relicPayWords(r)}, and its worth over the ask x${Math.round(mult * 100) / 100} in gold.`;
+  return r;
+}
+const sameMenu = (r: RelicRequest, m: RelicMenu): boolean => r.type === m.type && r.difficulty === m.difficulty && r.star === m.star;
+
+/** Week start (dealBroker): the relic request stands until filled; a filled one, or one whose menu changed, is replaced (no fee, Claude's). */
+function dealRelicRequest(s: GameState, ev: GameEvent[]): void {
+  const b = s.broker!, m = relicMenuOf(s);
+  if (b.relic && b.relic.status === 'open' && sameMenu(b.relic, m)) return;
+  b.relic = null;
+  if (!relicOpen(s)) return;
+  if (!relicDiffs(s).includes(m.difficulty)) return; // a difficulty switched off since (its upgrade dark): wait for the menu
+  b.relic = newRelicRequest(s, m);
+  ev.push({ t: 'info', text: `The ${BROKER}: a new relic request: ${b.relic.text}` });
+}
+
+/** The relic request's choices on the requests screen: fill it with each matching relic, and the menu. */
+function relicChoices(s: GameState): Choice[] {
+  const out: Choice[] = [], r = s.broker?.relic, m = relicMenuOf(s);
+  if (!forgeOpen(s)) return out;
+  if (r?.status === 'open') for (const x of relicMatches(s, r)) {
+    const p = relicPay(r, x), where = x.slot ? slotName(s, x.slot) : null;
+    out.push({
+      id: `hy${idNum(x.id)}`, group: 'broker', cmd: { t: 'relicFill', relic: x.id },
+      label: `Sell ${x.name} (${x.type}, Value ${starText(valueStar(x.value))}) to ${r.client} for ${relicPayWords(r)} + ${p.extra} gold for its worth over the ask (${p.total} in all), for good${where ? `; it leaves ${where}` : ''}`,
+      preview: { gold: p.gold, extra: p.extra, total: p.total, relic: x.id, budget: r.budget, placedIn: where },
+    });
+  }
+  const note = ' (a new request comes next week)';
+  RELIC_TYPES.forEach((type, i) => { if (type !== m.type) out.push({ id: `hyt${i + 1}`, group: 'broker', cmd: { t: 'relicMenu', type }, label: `Look for a ${type} relic${note}`, preview: { type } }); });
+  for (const d of relicDiffs(s)) if (d !== m.difficulty) out.push({ id: `hyd${d}`, group: 'broker', cmd: { t: 'relicMenu', difficulty: d }, label: `Ask a ${d} relic request (pays x${P.broker.relicMult[d]})${note}`, preview: { difficulty: d } });
+  for (let st = 1; st <= P.relic.valueRows.length; st++) if (st !== m.star) {
+    const pay = Math.round(relicRowPrice(st) * relicMultOf(s, m.difficulty));
+    out.push({ id: `hys${st}`, group: 'broker', cmd: { t: 'relicMenu', star: st }, label: `Ask for a relic of Value ${starText(st)} or more (pays at least ${pay} gold)${note}`, preview: { star: st, pay } });
+  }
+  return out;
+}
+
+/** The relic request's lines for the requests screen (both UIs; the CLI prints them). */
+export function relicLines(s: GameState): string[] {
+  if (!s.base.buildings[BROKER]) return [];
+  const m = relicMenuOf(s), r = s.broker?.relic;
+  const out = [`Relic request (one at a time; it stands until filled): looking for a ${m.type}, ${m.difficulty}, Value ${starText(m.star)} or more · pays the relic's whole price x${P.broker.relicMult[m.difficulty]} x (1 + the Hall's ${Math.round(buildingEff(s, BROKER) * 100)}%) · difficulties open: ${relicDiffs(s).join(', ')}`];
+  if (!forgeOpen(s)) { out.push('  No relic request: relic buyers come once the Forge stands.'); return out; }
+  if (!r || r.status !== 'open') { out.push(brokerOpen(s) ? '  A new relic request comes next week (the menu changed or the last one was filled).' : `  The ${BROKER} is dark: no new relic request.`); return out; }
+  const fill = relicMatches(s, r), near = relicNear(s, r);
+  out.push(`  [${r.difficulty}, Value ${starText(r.star)}] ${r.client}: ${relicAskText(r)} · pays ${relicPayWords(r)} (the ask ${r.budget} gold) + the relic's worth over ${r.rowPrice} gold x${Math.round(r.mult * 100) / 100}${sameMenu(r, m) ? '' : ' · the menu changed: replaced next week'}`,
+    `     ${fill.length ? `Fills it: ${fill.map(x => x.name).join(', ')}.` : near.length ? `Forge a ${r.type} from ${near.map(g => g.name).join(', ')} to fill it.` : 'No relic or Material here fills it yet.'}`);
+  return out;
 }
 
 // ------------------------------------------------------------ choices and commands
@@ -189,12 +308,33 @@ export function brokerChoices(s: GameState): Choice[] {
     out.push({ id: `hl${L}`, group: 'broker', cmd: { t: 'brokerLevel', level: L }, label: `Ask for Lv ${L} captives in new requests (an easy one pays about ${budget} gold and the captive's worth)`, preview: { level: L, budget } });
   }
   if (brokerTargeting(s)) for (const k of TARGET_KINDS) out.push({ id: `ht${k}`, group: 'broker', cmd: { t: 'brokerLean', kind: k }, label: `${b.lean.includes(k) ? 'Stop leaning' : 'Lean'} new requests' loot toward ${k}`, preview: { on: !b.lean.includes(k) } });
-  return out;
+  return [...out, ...relicChoices(s)];
 }
 
 /** Apply a Broker's Hall command (already checked against choices()). */
-export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, { t: 'brokerFill' | 'brokerReroll' | 'brokerLevel' | 'brokerLean' }>, ev: GameEvent[]): void {
+export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, { t: 'brokerFill' | 'brokerReroll' | 'brokerLevel' | 'brokerLean' | 'relicMenu' | 'relicFill' }>, ev: GameEvent[]): void {
   const b = (s.broker ??= newBroker());
+  if (cmd.t === 'relicMenu') {
+    const m = { ...relicMenuOf(s), ...(cmd.type ? { type: cmd.type } : {}), ...(cmd.difficulty ? { difficulty: cmd.difficulty } : {}), ...(cmd.star ? { star: cmd.star } : {}) };
+    b.menu = m;
+    ev.push({ t: 'info', text: `The ${BROKER} looks for a ${m.type}, ${m.difficulty}, Value ${starText(m.star)} or more: a new relic request comes next week.` });
+    return;
+  }
+  if (cmd.t === 'relicFill') {
+    const r = b.relic, x = s.roster.relics.find(y => y.id === cmd.relic);
+    if (!r || r.status !== 'open' || !x || !relicMatches(s, r).some(y => y.id === x.id)) return err(ev, 'That relic does not fill the relic request.');
+    const p = relicPay(r, x);
+    s.roster.relics = s.roster.relics.filter(y => y.id !== x.id); // for good; a placed relic leaves its slot with it (Relic.slot is the only record)
+    if (s.roster.draft?.relic === x.id) s.roster.draft = null;
+    const gold = p.gold + grantDrops(s, r.pay.drops, ev);
+    s.gold += gold;
+    r.status = 'done';
+    r.result = `Sold ${x.name} to ${r.client} (${relicAskText(r)}) for ${relicPayWords(r)} + ${p.extra} gold.`;
+    b.taken.relic = (b.taken.relic ?? 0) + 1; b.taken.gold += gold;
+    tally(s, 'contract');
+    ev.push({ t: 'contract', offer: r.id, kind: 'relic', gold, text: `${r.result} (gold ${s.gold})` });
+    return;
+  }
   if (cmd.t === 'brokerLevel') { b.level = cmd.level; ev.push({ t: 'info', text: `The ${BROKER} asks for Lv ${cmd.level} in its new requests.` }); return; }
   if (cmd.t === 'brokerLean') { b.lean = b.lean.includes(cmd.kind) ? b.lean.filter(k => k !== cmd.kind) : [...b.lean, cmd.kind]; ev.push({ t: 'info', text: `The ${BROKER}'s new requests lean toward: ${b.lean.join(', ') || 'nothing'}.` }); return; }
   const r = b.requests.find(x => x.id === cmd.request);
@@ -223,6 +363,9 @@ export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, 
 /** The requests screen's lines for the Hall (both UIs; the CLI prints them). */
 export function brokerLines(s: GameState): string[] {
   if (!s.base.buildings[BROKER]) return [];
+  return [...captiveLines(s), ...relicLines(s)];
+}
+function captiveLines(s: GameState): string[] {
   const out = [`${BROKER}: asked level Lv ${askedLevel(s)} (slider Lv ${P.broker.minLevel} to ${sliderTop(s)}: your best merc's level) · the Hall's Effectiveness +${Math.round(buildingEff(s, BROKER) * 100)}% raises every new budget${brokerTargeting(s) ? ` · loot leans: ${s.broker?.lean.join(', ') || 'none'}` : ''} · a reroll costs ${P.broker.reroll} gold`];
   if (!pensOpen(s)) out.push('  No requests: captive buyers come once the pens (the Prison) stand.');
   else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new requests.`);

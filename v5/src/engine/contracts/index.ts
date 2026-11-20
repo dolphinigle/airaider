@@ -1,25 +1,23 @@
 // engine/contracts: the Contracts Office board (D-0405, D-0409; design/requests.md). Offers a week by the office's tier (D-0644,
 // P.contracts.byTier: one Supply of tier-1 goods as built, more offers, dearer goods and the other kinds with each tier step), each a
-// Supply, a Merc loan or a Relic buyer, dealt every week while the Office stands lit (D-0508; startNextWeek calls `dealBoard`). D-1096 point 38: no Job.
+// Supply or a Merc loan, dealt every week while the Office stands lit (D-0508; startNextWeek calls `dealBoard`). D-1096 point 38: no Job.
 //   Supply       deliver named home stock for gold above its value and below the Market's price. Delivered and paid on accept.
 //   Merc loan    a merc whose BASE skill is at least the ask is away the whole week (its home Job idles); paid the fee and the
 //                skill XP when the week resolves (`resolveContracts`, after the XP step). Cancel before End week gives the merc back.
-//   Relic buyer  a relic of the asked Type at the star or better leaves for good for a fixed price. Paid on accept.
-// The Captive buyer is gone (D-1094 point 32 (7)): captive requests are the Broker's Hall's (contracts/broker.ts).
+// The Captive buyer and the Relic buyer are gone (D-1094 point 32 (7), D-1096 point 8): captive and relic requests are the Broker's Hall's (contracts/broker.ts).
 // Terms are stamped when the offer is dealt: accepting or reloading never changes them. D-1019: every offer pays what it takes plus a
 // surplus S from the peg (P.contracts.surplusWp at the board's threat level), scaled by the office's Effectiveness against the level's
 // target (officePay). Thrall loans, prisoner orders and competitions stay cut (D-0428). Choice ids: ca<n> accept a Supply, cl<n>m<merc>
-// loan merc m, cr<n>r<relic> sell relic r, cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
+// loan merc m, cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
 
 import { P, workW } from '../params';
-import { GOODS, RELIC_TYPES, type RelicType, type SkillName } from '../data';
-import type { Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
+import { GOODS, type SkillName } from '../data';
+import type { Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, SupplyOffer } from '../types';
 import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, activeTier, buildingEff, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
+import { activeNodes, activeTier, buildingEff, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { squadSize, worldLevel } from '../quest/board';
-import { isLocked, baseLevel, gainSkillXp, organicXp, unknownValue } from '../roster';
-import { starText } from '../text';
+import { isLocked, baseLevel, gainSkillXp, organicXp } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { difficultyRarity, dropWords, grantDrops, loot } from '../loot';
 
@@ -28,7 +26,7 @@ export * from './broker';
 import { applyBrokerCommand } from './broker';
 
 export function newContracts(): ContractsState {
-  return { week: 0, offers: [], taken: { supply: 0, loan: 0, relic: 0, gold: 0 }, closed: '' };
+  return { week: 0, offers: [], taken: { supply: 0, loan: 0, gold: 0 }, closed: '' };
 }
 
 const CLIENTS = [
@@ -72,7 +70,7 @@ export function officeTier(s: GameState): number {
 }
 /** Offers on the board a week: the office's tier row (D-0644). */
 export const boardSize = (s: GameState): number => officeRow(officeTier(s)).offers;
-const KIND_NAME: Record<string, string> = { loan: 'Merc loans', relic: 'Relic buyers' };
+const KIND_NAME: Record<string, string> = { loan: 'Merc loans' };
 /**
  * D-0644: what the office offers at a tier, in words for both UIs: "1 request a week · Supply of goods up to tier 1"; with
  * `from`, the kinds that tier adds over that one only ("... · Relic buyers · Captive buyers (once the pens stand)").
@@ -103,18 +101,12 @@ export const goldValue = (g: string): number => goodValue(g) * P.base.wpToGold;
 /** One unit of a good as a Supply pays: supplyMult x its value in gold, under every tier's Market price (D-1025 point 3). */
 export const supplyMultOf = (g: string): number => P.contracts.supplyMult[(GOODS[g]?.tier ?? 1) - 1] ?? P.contracts.supplyMult[0]!; // D-1085: by the good's tier
 export const supplyUnit = (g: string): number => goldValue(g) * supplyMultOf(g);
-/** D-1019: a buyer's fixed price: the floor plus the surplus (gold), never more than maxMult x the floor (D-1025 point 3). */
-const buyerPrice = (floor: number, surplus: number): number => Math.round(Math.min(floor * P.contracts.maxMult, floor + surplus));
-/** A relic buyer's fixed price at the ask: the Market floor at that star and level + the surplus S (gold). */
-export const relicPrice = (star: number, level: number, surplus: number): number => buyerPrice(unknownValue(star, level), surplus);
 
 /** The mercs who can take a loan now: BASE skill at the ask or better, at home (not in the planned squad, not on another loan, not resting as a Patient). */
 export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
   const taken = new Set(loansOf(s).filter(x => x.id !== o.id).map(x => x.unit));
   return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id) && !isLocked(s, m.id)); // D-0859: a locked Warden stays home
 }
-/** The relics that match a Relic buyer's ask: the Type and the star or better. */
-export const relicMatches = (s: GameState, o: RelicOffer) => s.roster.relics.filter(r => r.type === o.type && r.star >= o.star);
 
 
 // ------------------------------------------------------------ dealing the board
@@ -139,15 +131,6 @@ function dealLoan(s: GameState, pay: OfficePay): LoanOffer {
   const xp = Math.round(organicXp(level)); // captives.md section 7: a loan's skill XP is a week of work's at the asked level (the bar / the key table's weeks)
   return { id, kind: 'loan', status: 'open', client, skill, level, fee, xp, text: `${client} needs a hand with ${skill} (Lv ${level} or better) for the week: ${fee} gold and ${xp} ${skill} XP for whoever goes.` };
 }
-function dealRelic(s: GameState, pay: OfficePay): RelicOffer {
-  const c = P.contracts, id = newId(s, 'o'), own = s.roster.relics;
-  const mine = own.length && chance(s.rng, c.relicOwnShare) ? pick(s.rng, own) : null;
-  const type: RelicType = mine ? mine.type : pick(s.rng, RELIC_TYPES);
-  const star = mine ? Math.max(1, Math.floor(mine.star * 2) / 2) : 1 + int(s.rng, 0, 4) / 2;
-  const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b), level = mine ? mine.level : levels[Math.floor(levels.length / 2)] ?? 1;
-  const price = relicPrice(star, level, pay.gold), client = clientOf(s, id);
-  return { id, kind: 'relic', status: 'open', client, type, star, price, text: `${client} will pay ${price} gold for a ${type} relic of ${starText(star)} or better.` };
-}
 
 
 /**
@@ -162,7 +145,7 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k));
   for (let i = 0, n = boardSize(s); i < n; i++) {
     const kind = weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
-    const o = kind === 'supply' ? dealSupply(s, pay) : kind === 'loan' ? dealLoan(s, pay) : dealRelic(s, pay);
+    const o = kind === 'supply' ? dealSupply(s, pay) : dealLoan(s, pay);
     if (o.kind !== 'loan') stampPay(s, o, pay.level);
     s.contracts.offers.push(o);
   }
@@ -172,11 +155,11 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
 // ------------------------------------------------------------ a request's pay: half gold, half loot (D-1097 point 14)
 
 /**
- * D-1097 point 14: a Supply or a Relic buyer pays half its price in gold and gives the other half to the loot engine, pulled when
+ * D-1097 point 14: a Supply pays half its price in gold and gives the other half to the loot engine, pulled when
  * the offer is dealt (D-0720's preload: the board shows what it pays). An offer has no difficulty: its loot reads easy's cap and
  * increased rarity (Claude's), its Unknowns at the board's threat level.
  */
-function stampPay(s: GameState, o: SupplyOffer | RelicOffer, level: number): void {
+function stampPay(s: GameState, o: SupplyOffer, level: number): void {
   const half = Math.round(o.price / 2), { cap, ir } = difficultyRarity('easy'), pull = loot(s, o.price - half, { cap, ir, level, from: 'contract' });
   o.pay = { gold: half + pull.gold, drops: pull.drops };
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
@@ -184,7 +167,7 @@ function stampPay(s: GameState, o: SupplyOffer | RelicOffer, level: number): voi
 /** An offer's pay in words: "60 gold + 3 wood + a 1★ recruit Unknown" (the whole price in gold on an offer with no pay stamped). */
 export const payWords = (o: Offer): string => (o.kind === 'loan' ? `${o.fee} gold` : o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : `${o.price} gold`);
 /** Pay an accepted request: its gold, then its loot to the base (a lootbox opened at once, D-1099 point 8). Returns the gold paid. */
-function payOffer(s: GameState, o: SupplyOffer | RelicOffer, ev: GameEvent[]): number {
+function payOffer(s: GameState, o: SupplyOffer, ev: GameEvent[]): number {
   if (!o.pay) { s.gold += o.price; return o.price; }
   const gold = o.pay.gold + grantDrops(s, o.pay.drops, ev);
   s.gold += gold;
@@ -230,15 +213,6 @@ export function contractsChoices(s: GameState): Choice[] {
           preview: { gold: o.fee, xp: o.xp, skill: o.skill, away: m.name, unit: m.id, idles: homeJobsOf(s, m.id), cost },
         });
       }
-    } else {
-      for (const r of relicMatches(s, o)) {
-        const floor = unknownValue(r.star, r.level), where = r.slot ? slotName(s, r.slot) : null;
-        out.push({
-          id: `cr${n}r${idNum(r.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, relic: r.id },
-          label: `Sell ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${payWords(o)}, for good (Market floor ${floor})${where ? `; it leaves ${where}` : ''}`,
-          preview: { gold: o.price, leaves: r.name, floor, placedIn: where },
-        });
-      }
     }
     out.push({ id: `cd${n}`, label: `Decline offer ${n} (${o.kind})`, group: 'contracts', cmd: { t: 'declineOffer', offer: o.id } });
   }
@@ -251,7 +225,7 @@ const take = (s: GameState, kind: Offer['kind'], gold: number): void => { s.cont
 
 /** Apply a ContractsCommand (already checked against choices()). */
 export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: GameEvent[]): void {
-  if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLevel' || cmd.t === 'brokerLean') return applyBrokerCommand(s, cmd, ev);
+  if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLevel' || cmd.t === 'brokerLean' || cmd.t === 'relicMenu' || cmd.t === 'relicFill') return applyBrokerCommand(s, cmd, ev);
   const o = offerById(s, cmd.offer);
   if (!o) return err(ev, 'No such offer.');
   if (cmd.t === 'declineOffer') { o.status = 'declined'; ev.push({ t: 'info', text: `Declined ${o.client}'s offer.` }); return; }
@@ -282,14 +256,6 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${o.fee} gold and ${o.xp} ${o.skill} XP at End week).` });
     return;
   }
-  const r = s.roster.relics.find(x => x.id === cmd.relic);
-  if (!r || r.type !== o.type || r.star < o.star) return err(ev, 'That relic does not match the ask.');
-  s.roster.relics = s.roster.relics.filter(x => x.id !== r.id); // permanent; a placed relic leaves its slot with it (Relic.slot is the only record)
-  payOffer(s, o, ev);
-  o.status = 'done';
-  o.result = `Sold ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${payWords(o)}.`;
-  take(s, 'relic', o.price);
-  ev.push({ t: 'contract', offer: o.id, kind: 'relic', gold: o.price, text: `${o.result} (gold ${s.gold})` });
 }
 
 // ------------------------------------------------------------ the week
@@ -298,7 +264,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
  * Week step 7b (after the XP): each accepted Merc loan pays its fee and the skill XP to the merc that went, and ends. A loan whose
  * merc is gone (dismissed in the same week) falls through unpaid. D-1019, D-1035: the Broker's work of the week is paid as gold
  * (brokerGold; counted in the week's takings). Returns the report lines for every offer resolved this week,
- * the Supply and Relic ones done on accept included. XP goes through gainSkillXp, so the star cap, the unit's level and Morale apply.
+ * the Supply ones done on accept included. XP goes through gainSkillXp, so the star cap, the unit's level and Morale apply.
  */
 export function resolveContracts(s: GameState, ev: GameEvent[]): string[] {
   for (const o of s.contracts?.offers ?? []) {

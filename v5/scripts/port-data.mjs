@@ -202,13 +202,13 @@ const normNode = ([id, parent, label, subtitle, kind, cost, x = {}]) => {
 };
 const sections = Object.entries(R.RESEARCH).map(([name, s]) => ({
   name, note: s.note, ramp: !!s.ramp,
-  nodes: s.nodes.map(([id, parent, subtitle, start]) => ({ id, parents: parent == null ? [] : [].concat(parent), subtitle, start: !!start })),
+  nodes: s.nodes.map(([id, parent, subtitle, start, any]) => ({ id, parents: parent == null ? [] : [].concat(parent), subtitle, start: !!start, ...(any === 'any' ? { anyParent: true } : {}) })),
 }));
 const trees = Object.fromEntries(Object.keys(RF.BTREE).map(b => [b, plain(RF.withPrestige(RF.BTREE[b])).map(normNode)]));
 const genericTree = plain(RF.withPrestige(RF.genericTree('{building}', '{subtitle}'))).map(normNode);
 
 const rIds = sections.flatMap(s => s.nodes.map(n => n.id));
-for (const s of sections) for (const n of s.nodes) for (const p of n.parents) if (!s.nodes.some(x => x.id === p)) warn(RM, `${s.name}: ${n.id}'s parent ${p} is not in the section`);
+for (const s of sections) for (const n of s.nodes) for (const p of n.parents) if (!s.nodes.some(x => x.id === p) && !(n.anyParent && rIds.includes(p))) warn(RM, `${s.name}: ${n.id}'s parent ${p} is not in the section`);
 for (const id of rIds) if (!cardOf.has(id)) warn(RM, `research node ${id} has no building card in production-chains`);
 for (const b of buildings) if (!rIds.includes(b.name)) warn(RM, `building ${b.name} has no research node`);
 for (const [b, t] of Object.entries(trees)) {

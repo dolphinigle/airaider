@@ -29,7 +29,7 @@ export interface BuildingTheme {
 }
 
 /** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
-export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want
+export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute' | 'Value'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want; D-1096 point 7: a slot may ask the Value quality (value 'Value')
 
 /** D-1068: a Kin notice's ticks: the races and genders its leans name (several: each equally likely), its scope (`all`: every recruit
  *  Unknown for the Inn, every captive Unknown for the Captive Market; else its own) and its strength (absent: Likely, 80%). */

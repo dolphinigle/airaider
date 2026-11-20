@@ -2,11 +2,11 @@
 
 import type { GameState, Offer } from '../../engine/types';
 import {
-  OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText, endWeekSummary,
+  OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
-const KIND = { supply: 'Supply', loan: 'Merc loan', relic: 'Relic buyer' } as const;
+const KIND = { supply: 'Supply', loan: 'Merc loan' } as const;
 
 /** One offer as the board lists it: its place, kind, ask and pay, and what the player holds toward it. */
 export function offerLines(s: GameState, o: Offer, n: number): string[] {
@@ -16,14 +16,12 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
     const have = s.stock[o.good] ?? 0, per = Math.round(supplyUnit(o.good));
     return [`${head}: ${o.text} (about ${per} gold a unit; you have ${r1(have)}${o.status === 'open' ? have + 1e-9 >= o.qty ? ': ca' + n + ' delivers' : `: short ${r1(o.qty - have)}` : ''})${state}`];
   }
-  if (o.kind === 'loan') {
+  {
     const who = s.roster.mercs.find(m => m.id === o.unit);
     const cands = o.status === 'open' ? loanCandidates(s, o).map(m => `${m.name} (${o.skill} ${baseLevel(m, o.skill as never)})`) : [];
     const taken = o.status === 'accepted' ? ` · ACCEPTED: ${who?.name ?? '?'} goes (cx${n} cancels)${loanCost(s, o.unit ?? '').length ? `; ${loanCost(s, o.unit ?? '').join('; ')}` : ''}` : '';
     return [`${head}: ${o.text}${taken}${state}`, ...(o.status === 'open' ? [`       ${cands.length ? `can go: ${cands.join(', ')}` : `nobody has ${o.skill} ${o.level} (BASE level)`}`] : [])];
   }
-  const match = o.status === 'open' ? relicMatches(s, o).map(r => `${r.name} ${starText(r.star)} (floor ${unknownValue(r.star, r.level)})`) : [];
-  return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${match.length ? `you hold: ${match.join(', ')}` : `no ${o.type} relic of ${starText(o.star)} or better`}`] : [])];
 }
 
 /** The one requests screen (D-1096 point 19): the Contracts Office's offers and the Broker's Hall's requests. */
@@ -35,13 +33,13 @@ const CONTRACTS: Render = s => {
       `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · every offer pays +${pay.gold} gold over its worth (Effectiveness +${Math.round(pay.eff * 100)}%, on target at +${Math.round(pay.target * 100)}% for Threat Lv ${pay.level}) · ${boardSize(s)} offers a week`,
       ...officeLines(s).map(l => `  ${l}`), // D-0644: what the office deals at its tier, and what the next tier step gives
       ...(workDoes(s, OFFICE) ?? []).map(l => `  ${l}`), // what its Effectiveness buys, in the open (D-0664)
-      'Supply and Relic buyer deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week.',
+      'Supply deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week.',
     );
     if (c.closed) out.push(c.closed);
     c.offers.forEach((o, i) => out.push(...offerLines(s, o, i + 1)));
-    if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan, ${c.taken.relic} relic · ${c.taken.gold} gold`);
+    if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan · ${c.taken.gold} gold`);
   } else if (!s.base.buildings[BROKER]) out.push(closedReason(s));
-  if (s.base.buildings[BROKER]) out.push(...(b ? [''] : []), ...brokerLines(s), '  hf<n>u<captive> sells a captive to request n · hr<n> rerolls it · hl<L> sets the asked level · ht<kind> leans the loot (tier 2)');
+  if (s.base.buildings[BROKER]) out.push(...(b ? [''] : []), ...brokerLines(s), '  hf<n>u<captive> sells a captive to request n · hr<n> rerolls it · hl<L> sets the asked level · ht<kind> leans the loot (tier 2)', '  hy<relic> sells a relic to the relic request · hyt<n> its Type · hyd<difficulty> · hys<star> its Value star (a change: a new request next week)');
   return out;
 };
 

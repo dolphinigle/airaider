@@ -25,10 +25,11 @@ import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeSkill, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
-  rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
+  relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, reforgeDraft, valueStar, forgedValue, thingPrice,
+  rungsPaid, bestForger, firstDraft, firstType, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -134,6 +135,7 @@ export const HABITS = {
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
   targetLowerGap: 5,      // E-0368: ... and by more than this many units (a small target flipped with the goal)
   forgeTypeMargin: 1,     // E-0368: a forge's ordered Type changes only for a Forger this many levels better
+  relicStale: 4,          // relics.md section 6: a relic request nothing here fills or could, standing this many weeks, steps its difficulty down
   brokerSlot: 58,         // the Contracts Office's Broker (his work is paid as gold, D-1019) ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
   loanSlot: 50,           // B2 (E-0111): a Merc loan takes a hand whose wanted slot ranks under this (staffing counts such a hand as spare)
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
@@ -1321,7 +1323,6 @@ function contractsAct(s: GameState): Act | null {
   const at: Target = { screen: 'contracts' }, cs = peek(s, at).filter(c => c.cmd.t === 'offer');
   if (!cs.length) return null;
   const staff = desiredJobs(s), want = staff.want, busy = new Set(lessonsOf(s).flatMap(l => [l.student, l.trainer]));
-  const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => a.star - b.star), sellable = new Set(loose.slice(0, Math.max(0, loose.length - HABITS.keepRelics)).map(r => r.id));
   let best: { c: Choice; v: number } | null = null;
   for (const c of cs) {
     const cmd = c.cmd as Extract<Command, { t: 'offer' }>, pv = c.preview as Record<string, unknown>, gold = Number(pv.gold ?? 0);
@@ -1329,8 +1330,6 @@ function contractsAct(s: GameState): Act | null {
     if (pv.good) { // Supply
       const g = String(pv.good), keep = Math.max(HABITS.contractKeepWeeks * (s.base.flows[g]?.used ?? 0), wantedGoods(s).has(g) || nowGoods(s).has(g) ? HABITS.materialStock : 0);
       if ((s.stock[g] ?? 0) - Number(pv.qty) >= keep) v = gold;
-    } else if (cmd.relic) { // Relic buyer
-      if (sellable.has(cmd.relic) && gold > Number(pv.floor ?? Infinity)) v = gold;
     } else if (cmd.unit) { // Merc loan: a unit no lesson needs, with no wanted Job or only a slot under HABITS.loanSlot (staffing's spare line)
       // B2 (E-0111): was only a unit with no wanted Job at all; hands are never idle past week 30 (E-0107), so a loan never went
       if (!busy.has(cmd.unit) && (!want.has(cmd.unit) || (staff.prio.get(cmd.unit) ?? 100) < HABITS.loanSlot)) v = gold;
@@ -1417,6 +1416,8 @@ function pitAct(s: GameState): Act | null {
 function brokerAct(s: GameState): Act | null {
   if (!s.base.buildings[BROKER] || HABITS.ignoreOptional) return null;
   const at: Target = { screen: 'contracts' };
+  const ra = relicRequestAct(s, at);
+  if (ra) return ra;
   let best: { cmd: Command; v: number } | null = null;
   for (const { r } of openRequests(s)) for (const c of requestMatches(s, r)) { const v = requestPay(r, c).total - captivePrice(c); if (!best || v > best.v) best = { cmd: { t: 'brokerFill', request: r.id, unit: c.id }, v }; }
   if (best) { const a = listed(s, at, best.cmd); if (a) return a; }
@@ -1426,6 +1427,30 @@ function brokerAct(s: GameState): Act | null {
     const dead = openRequests(s).find(({ r }) => !requestMatches(s, r).length && !requestNear(s, r).length);
     if (dead) { const a = listed(s, at, { t: 'brokerReroll', request: dead.r.id }); if (a) return a; }
   }
+  return null;
+}
+
+/**
+ * relics.md section 6, a sensible seller: fill the relic request with a loose relic that fills it (it pays the relic's price x the
+ * multiplier, more than the Market's half); set the menu to what the company holds: the best loose relic's Type and Value star (else the
+ * best Material's, as forged), at the highest difficulty open; a request nothing here fills or could, standing HABITS.relicStale weeks,
+ * steps its difficulty down (a menu change brings a new one next week).
+ */
+function relicRequestAct(s: GameState, at: Target): Act | null {
+  if (!forgeOpen(s)) return null;
+  const rq = s.broker?.relic?.status === 'open' ? s.broker.relic : null, menu = relicMenuOf(s);
+  if (rq) {
+    const x = relicMatches(s, rq).filter(r => !r.slot).sort((a, b) => relicPay(rq, b).total - relicPay(rq, a).total)[0];
+    if (x) { const a = listed(s, at, { t: 'relicFill', relic: x.id }); if (a) return a; }
+  }
+  const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => thingPrice(b) - thingPrice(a))[0];
+  const g = [...s.roster.materials].sort((a, b) => b.value - a.value)[0];
+  const type = loose?.type ?? (g ? firstType(g) : menu.type), star = loose ? valueStar(loose.value) : g ? valueStar(forgedValue(g.value, 1)) : menu.star;
+  const diffs = relicDiffs(s), stale = rq && s.week - rq.week >= HABITS.relicStale && !relicMatches(s, rq).length && !relicNear(s, rq).length;
+  const top = diffs.at(-1)!, diff = stale ? diffs[Math.max(0, diffs.indexOf(menu.difficulty) - 1)]! : rq ? menu.difficulty : top;
+  if (type !== menu.type) { const a = listed(s, at, { t: 'relicMenu', type }); if (a) return a; }
+  if (star !== menu.star) { const a = listed(s, at, { t: 'relicMenu', star }); if (a) return a; }
+  if (diff !== menu.difficulty && diffs.includes(diff)) { const a = listed(s, at, { t: 'relicMenu', difficulty: diff }); if (a) return a; }
   return null;
 }
 
@@ -1882,49 +1907,43 @@ function roomValue(r: Relic, m: Merc | undefined): number {
   return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
-/** D-0802: a Material with an order waits on the Forge and the gold covers it (the Forger's place is wanted). */
+/** D-0802, D-1096: a Material (or a relic to re-forge) with an order waits on the Forge and will be made (the Forger's place is wanted). */
 const forgeReady = (s: GameState): boolean => {
   const d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d);
-  return !!p && !HABITS.ignoreOptional && s.gold >= p.gold;
+  return !!p && !HABITS.ignoreOptional && !(p.reforge && p.forger.unit && p.forger.craft <= p.relic!.craftsmanship);
 };
 
 /**
- * D-0427, D-0802 item 9: put the best Material on the Forge when spare gold covers it, unaimed (cheap and simple), ordered as the Type
- * among its Type leans (D-0466: cheaper by strength) the best Forger works best at; staffing is jobsAct's (the Forger's place is
- * wanted while it waits, the unit who gives the most work for the Type). One listed step at a time on the Forge's screen: the
- * Material (fm), its Type (fty), the Skill (fsk); a Forger with nothing to forge is taken off (un).
+ * D-0427, D-0802, D-1096 (relics.md sections 2, 3, 6), a sensible smith: forge the Material the relic request would buy (as its Type), else
+ * the most valuable one, as the Type an empty open slot takes (a Type lean one first) that the best Forger works best at; with no Material,
+ * re-forge the relic the best Forger would raise most (a star or more). Staffing is jobsAct's (the Forger's place is wanted while something
+ * waits: the unit who brings the most skill for the Type). One listed step at a time on the Forge's screen: the order (fm, fr), its Type
+ * (fty); a Forger with nothing to forge is taken off (un).
  */
 function forgeAct(s: GameState): Act | null {
   if (!forgeOpen(s) || HABITS.ignoreOptional) return null; // BT-011: the ignoring player never forges
   const at: Target = { screen: 'forge' }, d = normDraft(s, s.roster.draft), on = forgerOf(s);
-  const mat = [...s.roster.materials].sort((a, b) => b.star - a.star)[0];
-  if (!mat) return on && !d ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
-  // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: a Type lean one first (cheaper), else
-  // the asked Type with the best Forger; with no empty slot, the best Type lean
-  const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
-  // E-0357: ranked by the Forgers who can actually come: a unit the wanted Jobs hold above the Forger's place (a Prestige hold, the
-  // Mess Hall, a short ration's maker) stays there, so its skill must not pick the Type (E-0355: Literature ordered for the Library's
-  // Scribe, the Forger who came worked at Lore 0)
+  // E-0357: ranked by the Forgers who can actually come: a unit the wanted Jobs hold above the Forger's place stays there
   const held = desiredJobs(s).prio;
   const home = allUnits(s).filter(u => !awayIds(s).includes(u.id) && (u.id === on?.id || (held.get(u.id) ?? 0) <= HABITS.forgeSlot));
-  const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b, home).level - bestForger(s, a, home).level);
-  const leaned = typeLeans(mat).map(l => l.name as RelicType);
-  const type = bySkill(leaned.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(leaned)[0] ?? firstType(mat);
-  // a free aim: an empty slot of that Type wants a Skill the Material leans toward, so naming it at 1 star costs no Craftsmanship
-  // E-0355 (0% aimed before): else the Skill such a slot wants at 1 star, paid in Craftsmanship (a player aims a relic at its slot)
-  const wants = openSlots(s).filter(x => !relicIn(s, x) && slotAsk(s, x).includes(type)).flatMap(x => slotWants(s, x)).filter(w => w.group === 'Skill');
-  const aim = wants.find(w => skillLean(mat, w.value) >= 1)?.value ?? wants[0]?.value ?? null;
-  let skill = aim, want = { material: mat.id, type, skill, stars: 1 }, p = forgePreview(s, want);
-  if (aim && (!p || s.gold - p.gold < goldReserve(s) * 2)) { skill = null; want = { ...want, skill }; p = forgePreview(s, want); } // the aim too dear: unaimed
-  if (!p || s.gold - p.gold < goldReserve(s) * 2) { // the gold does not cover it: nothing waits on the Forge, its Forger goes
+  const rq = s.broker?.relic?.status === 'open' ? s.broker.relic : null, near = rq ? relicNear(s, rq) : [];
+  const mat = near.sort((a, b) => b.value - a.value)[0] ?? [...s.roster.materials].sort((a, b) => b.value - a.value || b.star - a.star)[0];
+  if (!mat) { // relics.md section 3: re-forge the relic the best Forger raises most
+    const gain = (r: Relic): number => bestForger(s, r.type, home).craft - r.craftsmanship;
+    const r = [...s.roster.relics].filter(x => gain(x) >= 1).sort((a, b) => gain(b) - gain(a))[0];
+    if (r) return d?.relic === r.id ? null : listed(s, at, { t: 'forgeDraft', ...reforgeDraft(r) });
     if (d) return listed(s, at, { t: 'forgeClear' });
     return on ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
   }
-  if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
-  // E-0368: the Type a Forger is ordered for changes only for a Forger a level better (the type and the staffing read each other: x5 seed 1
-  // week 96 flipped Literature <-> Tool for 5,000 picks)
-  if (d.type !== type && bestForger(s, type, home).level >= bestForger(s, d.type as RelicType, home).level + HABITS.forgeTypeMargin) return listed(s, at, { t: 'forgeDraft', ...d, type });
-  if (d.skill !== skill || d.stars !== 1) return listed(s, at, { t: 'forgeDraft', ...d, skill, stars: 1 });
+  const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b, home).level - bestForger(s, a, home).level);
+  // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: a Type lean one first, else the asked Type
+  // with the best Forger; with no empty slot, the best Type lean. The request's Material goes to the request's Type
+  const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
+  const leaned = typeLeans(mat).map(l => l.name as RelicType);
+  const type = rq && near.includes(mat) ? rq.type : bySkill(leaned.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(leaned)[0] ?? firstType(mat);
+  if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat), type });
+  // E-0368: the Type a Forger is ordered for changes only for a Forger a level better (the type and the staffing read each other)
+  if (d.type !== type && (rq?.type === type || bestForger(s, type, home).level >= bestForger(s, d.type as RelicType, home).level + HABITS.forgeTypeMargin)) return listed(s, at, { t: 'forgeDraft', ...d, type });
   return null;
 }
 
@@ -1940,9 +1959,11 @@ function sellAct(s: GameState): Act | null {
     const c = [...cs].filter(x => !(x.cmd.t === 'sell' && placed.has(x.cmd.id))).sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)))[0];
     if (c) return { at, cmd: c.cmd };
   }
-  const loose = ro.relics.filter(r => !r.slot && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => a.star - b.star); // D-0968: not one on the combinator
+  // D-0968: not one on the combinator; relics.md section 6: not one the relic request buys (or a Material it would), the cheapest first
+  const rq = s.broker?.relic?.status === 'open' ? s.broker.relic : null, wanted = new Set([...(rq ? relicMatches(s, rq) : []), ...(rq ? relicNear(s, rq) : [])].map(x => x.id));
+  const loose = ro.relics.filter(r => !r.slot && !(s.inv?.combine ?? []).includes(r.id) && !wanted.has(r.id) && ro.draft?.relic !== r.id).sort((a, b) => thingPrice(a) - thingPrice(b));
   if (loose.length > HABITS.keepRelics) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
-  const mats = [...ro.materials].sort((a, b) => a.star - b.star);
+  const mats = [...ro.materials].filter(g => !wanted.has(g.id)).sort((a, b) => a.value - b.value);
   // BT-011: a player who never forges sells every Material
   if (mats.length > (HABITS.ignoreOptional ? 0 : HABITS.keepMaterials)) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === mats[0]!.id); if (c) return { at, cmd: c.cmd }; }
   return null;
@@ -2211,7 +2232,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === 'Captive Yard') v = s.base.buildings[TORTURE] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: its Warden breaks captives (thralls come only from it), once Control stands
   else if (id === CAPTIVE_MARKET) v = keepsThralls(s) || s.base.buildings[BROKER] ? HABITS.captiveMarketWant : 0; // D-1068: once it keeps thralls; D-1095: or sells captives at the Broker's Hall
-  else if (id === BROKER) v = s.base.buildings[PIT] && pensOpen(s) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // D-1094 point 25: the captive pillar's requests, once the Pit trains
+  else if (id === BROKER) v = ((s.base.buildings[PIT] && pensOpen(s)) || forgeOpen(s)) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // D-1094 point 25: the captive pillar's requests, once the Pit trains; relics.md section 6: or the relic request, once the Forge stands
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
   else if (id === TORTURE) v = HABITS.thralls !== 'none' && (s.roster.thralls.length >= 1 || s.roster.pens.length >= 1) ? HABITS.tortureWant : 0; // D-1063: Control before the first thrall (captives in the pens)
@@ -2347,7 +2368,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && xpBar(m).blocked) ? HABITS.liftWant : 25; } // D-0929
-      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
+      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore() : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
@@ -2592,8 +2613,8 @@ function rawCandidates(s: GameState): Candidate[] {
 }
 /** D-0427, D-0802: the forge's pull on the Forge's research and build (none for a player who ignores the forge, BT-011). */
 const forgeWant = (): number => (HABITS.ignoreOptional ? 0 : HABITS.forgeWant);
-/** D-0802 item 9: a Forge upgrade is wanted while a held Material needs more work than the Forge puts out for it. */
-const forgeUpgradeScore = (s: GameState): number => (!HABITS.ignoreOptional && s.roster.materials.some(g => forgeNeed(g) > forgeWork(s, firstType(g)).work + 1e-9) ? HABITS.forgeUpgrade : 12);
+/** D-1096 (relics.md section 8): the Forge's need is gone, so its upgrades are a spare buy (relics.md gives them no effect on a relic). */
+const forgeUpgradeScore = (): number => 12;
 const goodValueOf = goodValue; // D-0800: materials at the one value the engine pays them at
 
 /** The goal: the top-scored purchase, affordable or not (the bench's "next wanted purchase"). */

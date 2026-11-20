@@ -1,11 +1,11 @@
-// The Contracts Office board (D-0405, D-0409; design/requests.md): offers a week by the office tier (D-0644), each a Supply, a Merc loan or a Relic
-// buyer; and the Broker's Hall's requests (D-1094 points 25 to 35; design/captives.md section 4). State is plain JSON: the offers with their terms stamped when the board was dealt (terms never reset on acceptance,
+// The Contracts Office board (D-0405, D-0409; design/requests.md): offers a week by the office tier (D-0644), each a Supply or a Merc loan
+// (the Relic buyer went to the Broker's Hall's relic request, D-1096 point 8); and the Broker's Hall's requests (D-1094 points 25 to 35; design/captives.md section 4). State is plain JSON: the offers with their terms stamped when the board was dealt (terms never reset on acceptance,
 // reassignment or reload), and a small tally of the week's takings for the history line.
 
 import type { RelicType } from '../data/content';
 import type { Drop } from './quest';
 
-export type OfferKind = 'supply' | 'loan' | 'relic';
+export type OfferKind = 'supply' | 'loan';
 /** open: on the board; accepted: a Merc loan waiting for End week (the merc is away); done: resolved; declined: turned down. */
 export type OfferStatus = 'open' | 'accepted' | 'done' | 'declined';
 
@@ -24,30 +24,30 @@ interface OfferBase {
 export interface SupplyOffer extends OfferBase { kind: 'supply'; good: string; qty: number; price: number }
 /** Merc loan: a merc whose BASE `skill` is at least `level` is away the whole week; paid `fee` gold at End week and `xp` skill XP in that skill. */
 export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; level: number; fee: number; xp: number; unit?: string }
-/** Relic buyer: a relic of `type` at `star` or better leaves for good for a fixed `price`. */
-export interface RelicOffer extends OfferBase { kind: 'relic'; type: RelicType; star: number; price: number }
-export type Offer = SupplyOffer | LoanOffer | RelicOffer;
+export type Offer = SupplyOffer | LoanOffer;
 
 export interface ContractsState {
   week: number;            // the week this board was dealt for (0: never)
   offers: Offer[];         // this week's board, in the order dealt (choice ids number them 1..)
   /** The week's takings, for the history line: offers taken by kind and the gold they paid (a loan's fee counts when it resolves). */
-  taken: { supply: number; loan: number; relic: number; gold: number };
+  taken: { supply: number; loan: number; gold: number };
   /** Why the board is empty (no office, dark), for both screens; '' when it holds offers. */
   closed: string;
 }
 
 export type ContractsCommand =
-  | { t: 'offer'; offer: string; unit?: string; relic?: string } // accept: a Supply as is, a Merc loan with `unit`, a Relic buyer with `relic`
+  | { t: 'offer'; offer: string; unit?: string }                // accept: a Supply as is, a Merc loan with `unit`
   | { t: 'declineOffer'; offer: string }
   | { t: 'cancelLoan'; offer: string }                           // take back an accepted Merc loan before End week
   // the Broker's Hall (contracts/broker.ts)
   | { t: 'brokerFill'; request: string; unit: string }           // sell a captive from the pens to a request
   | { t: 'brokerReroll'; request: string }                       // pay P.broker.reroll gold: a new request comes next week
   | { t: 'brokerLevel'; level: number }                          // the asked-level slider (new requests ask and pay at this row)
-  | { t: 'brokerLean'; kind: string };                           // reward targeting (tier 2): tick or untick a loot row its requests lean to
+  | { t: 'brokerLean'; kind: string }                            // reward targeting (tier 2): tick or untick a loot row its requests lean to
+  | { t: 'relicMenu'; type?: RelicType; difficulty?: RequestDifficulty; star?: number } // the relic request's "looking for" menu (a change: a new request next week)
+  | { t: 'relicFill'; relic: string };                            // sell a relic to the standing relic request
 
-export type ContractsEvent = { t: 'contract'; offer: string; kind: OfferKind | 'captive'; gold: number; text: string }; // captive: a Broker's Hall sale
+export type ContractsEvent = { t: 'contract'; offer: string; kind: OfferKind | 'captive' | 'relic'; gold: number; text: string }; // captive, relic: a Broker's Hall sale
 
 // ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; design/captives.md section 4)
 
@@ -77,11 +77,40 @@ export interface CaptiveRequest {
   text: string;
   result?: string;
 }
-/** Agent 3 adds the relic request (relics.md section 6) to this union. */
 export type BrokerRequest = CaptiveRequest;
+/** One asked quality of a relic request: the relic holds it at any star (Claude's). */
+export interface RelicAsk { group: string; value: string }
+/**
+ * relics.md section 6 (D-1096 points 15, 17, 18, 36, 49, 53): the Hall's one relic request, set by its "looking for" menu: a relic of `type`
+ * whose Value is at least `star` (the slider's row; Claude's reading of the rarity slider), easy; medium + one quality; hard + one trait;
+ * nightmare + a second quality. It pays the relic's whole price x P.broker.relicMult[difficulty] x (1 + the Hall's Effectiveness): the row's
+ * part (`budget`, the least relic that fills it) stamped when dealt, half gold half loot (D-1097 point 14); the relic's price over the row,
+ * at the same multiplier, in gold at the sale (Claude's). It stands until filled.
+ */
+export interface RelicRequest {
+  id: string;
+  status: 'open' | 'done';
+  week: number;            // the week it was dealt
+  type: RelicType;
+  difficulty: RequestDifficulty;
+  star: number;            // the asked Value star (1 to 5): its row of the key table
+  qualities: RelicAsk[];   // medium one, nightmare two
+  trait: string | null;    // hard and nightmare: one relic trait
+  rowPrice: number;        // the least price that fills it: the 1★ base price + the Value row's value (P.relic.valueRows)
+  mult: number;            // P.broker.relicMult[difficulty] x (1 + the Hall's Effectiveness), when dealt
+  budget: number;          // rowPrice x mult (gold), stamped
+  pay: { gold: number; drops: Drop[] }; // the budget, half gold, half a loot pull (stamped)
+  client: string;
+  text: string;
+  result?: string;
+}
+/** The relic request's "looking for" menu (relics.md section 6): what the next request asks. */
+export interface RelicMenu { type: RelicType; difficulty: RequestDifficulty; star: number }
 export interface BrokerState {
   level: number;           // the slider's asked level (P.broker.minLevel up to the highest merc level)
   requests: BrokerRequest[]; // the board, in place order; a request stands until filled, rerolled (gone next week) or out of weeks
   lean: string[];          // reward targeting: the loot rows its requests lean to (tier 2, as the War Room's)
-  taken: { captive: number; gold: number }; // this week's sales, for the history line
+  taken: { captive: number; relic?: number; gold: number }; // this week's sales, for the history line
+  menu?: RelicMenu;        // the relic request's menu (absent: the first Type, easy, 1★)
+  relic?: RelicRequest | null; // the one relic request (relics.md section 6): dealt while the Forge stands; it stands until filled
 }

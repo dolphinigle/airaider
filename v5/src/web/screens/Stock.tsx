@@ -14,7 +14,7 @@ import { TYPE_GLYPH, roomEffectText, flowFig, goodsBreakdown, previewWeek, proje
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
-import { StarRow, starNum } from '../icons';
+import { StarRow, ValueChip, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
 import { MaterialChips, QChip, Rest, sameSlot } from './parts';
 import type { ScreenProps } from './props';
@@ -180,7 +180,8 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
         </div>
       </div>
       {(r.qualities.length > 0 || r.traits.length > 0) && <div className="st-chips">
-        {r.qualities.map((q, i) => <QChip key={i} q={q} hit={hit(i)} />)}
+        <ValueChip value={r.value} />
+        {r.qualities.map((q, i) => <QChip key={i} q={q} hit={hit(i)} craft={r.craftsmanship} />)}
         {r.traits.map(t => <TraitChip key={t} t={t} />)}
       </div>}
       <footer className="st-foot">
@@ -203,10 +204,10 @@ function MaterialItem({ g }: { g: Material }) {
   return (
     <article className="st-card" data-testid="material-card">
       <div className="st-top">
-        <ItemPic icon="🪨" lines={[g.name, `Base star ${starNum(g.star)}, real: it becomes Craftsmanship`, `found at Lv ${g.level}`, g.text]} />
+        <ItemPic icon="🪨" lines={[g.name, `Star ${starNum(g.star)}: its rarity`, `Value ${g.value} gold`, g.text]} />
         <div className="st-id">
           <span className="st-name">{g.name}</span>
-          <StarRow n={g.star} size="md" tip={[`Base star ${starNum(g.star)}`, `found at Lv ${g.level}`]} focus />
+          <StarRow n={g.star} size="md" tip={[`Star ${starNum(g.star)}`, 'its rarity']} focus />
         </div>
       </div>
       <div className="st-chips st-mchips"><MaterialChips g={g} /></div>

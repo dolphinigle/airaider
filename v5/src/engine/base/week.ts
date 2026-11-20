@@ -6,7 +6,7 @@ import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { overLost, supported, traitMorale, traitPrestige, traitTerror } from '../roster';
+import { overLost, supported, traitMorale, traitPrestige, traitTerror, valueBonus } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
@@ -564,7 +564,8 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
   const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
   // D-0292: × its node's efficiency; D-0427: Blessed adds its Morale in a merc's room (D-1063: its Terror in a thrall's cell)
-  return r ? (slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r))) * slotEff(s, slot) : 0;
+  // relics.md section 4: the score's Morale (Terror) x Value's small bonus (D-1096 point 14)
+  return r ? (slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * valueBonus(r) + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r))) * slotEff(s, slot) : 0;
 }
 
 /**

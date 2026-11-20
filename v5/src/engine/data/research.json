@@ -124,10 +124,12 @@
     {
      "id": "Broker's Hall",
      "parents": [
-      "Training Pit"
+      "Training Pit",
+      "Forge"
      ],
-     "subtitle": "Captive requests",
-     "start": false
+     "subtitle": "Captive and relic requests",
+     "start": false,
+     "anyParent": true
     }
    ]
   },

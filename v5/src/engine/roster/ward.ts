@@ -2,7 +2,7 @@
 // The Yard's tier-1 Interrogation Room (WARD_NODE, a named upgrade the player clicks, D-0799) opens the Warden place (the Yard's
 // 'warden' Job, mercs only) and the Captive place beside it (s.roster.ward, as the Forge's Material place is s.roster.draft). The
 // captive stays in the pens. Its order is break (to a thrall; the Warden works at Intimidation) or win over (to a merc; Negotiation).
-// Its Resistance is the Forge's need table by its unit star (forgeNeed), x P.captives.winOverMult to win over. Each week the Warden
+// Its Resistance is P.captives.resistance by its unit star (the old Forge need table), x P.captives.winOverMult to win over. Each week the Warden
 // works it at home: share = work / Resistance (at most 1), weeks = 1 + P.captives.slope x (1 - share), progress += 1 / weeks; it
 // converts at 1, into a free cell (a thrall) or a free Dormitory room (a merc), else it waits locked. Under P.captives.minShare the
 // place refuses it. D-0859: while a captive sits there with its order, both are locked (the Warden stays home; the captive is not
@@ -22,7 +22,6 @@ import { ORDER_SKILL, WARD_NODE, activeNodes, activeSlots, awayNow, evictUnit, f
 import { wpCtx } from '../base/wp';
 import { loanedOut } from '../contracts/read';
 import { dealAsk, effLevel, maxHp, topLevel, unitStar } from './index';
-import { forgeNeed } from './forge';
 import { YARD, findCaptive, freePens } from './captives';
 
 const EPS = 1e-9;
@@ -62,8 +61,11 @@ export function isLocked(s: GameState, id: string): boolean {
   return !!w && (w.warden === id || w.captive === id) && !!wardOf(s);
 }
 
-/** D-0857 point 3: the work a captive needs (its Resistance): the Forge's need by its unit star, x winOverMult to win over. */
-export const resistance = (c: Merc, order: WardOrder): number => round1(forgeNeed({ star: unitStar(c) }) * (order === 'win' ? P.captives.winOverMult : 1));
+/** D-0857 point 3: the work a captive needs (its Resistance): P.captives.resistance by its unit star (a half star midway), x winOverMult to win over. */
+export function resistance(c: Merc, order: WardOrder): number {
+  const t = P.captives.resistance, x = Math.max(1, Math.min(t.length, unitStar(c))), lo = Math.floor(x), hi = Math.ceil(x);
+  return round1((t[lo - 1]! + (t[hi - 1]! - t[lo - 1]!) * (x - lo)) * (order === 'win' ? P.captives.winOverMult : 1));
+}
 /** D-0857 point 4: the weeks a share of the Resistance takes (null: under minShare, refused). */
 export function wardWeeks(share: number): number | null {
   if (share < P.captives.minShare - EPS) return null;

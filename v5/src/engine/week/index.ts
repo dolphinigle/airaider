@@ -329,7 +329,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
-    forged: forged ? { relic: forged.relic, expected: forged.expected, work: forged.work, need: forged.need, gold: forged.gold, by: forged.by } : null, // D-0802: the relic the Forge made, for the reveal
+    forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
     lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...lessonSummary(s, work, gone)],
   };
@@ -610,7 +610,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold, ...(run.items ? { items: Object.keys(run.items).length, right: run.right ?? 0 } : {}), ...(run.quest.elite ? { elite: run.quest.elite } : {}) } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
-    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + 0 > 0 ? { contracts: { ...s.contracts.taken } } : {}),
-    ...(s.broker && s.broker.taken.captive > 0 ? { broker: { ...s.broker.taken } } : {}), // D-1094 point 25: the Broker's Hall's sales
+    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan > 0 ? { contracts: { ...s.contracts.taken } } : {}),
+    ...(s.broker && s.broker.taken.captive + (s.broker.taken.relic ?? 0) > 0 ? { broker: { captive: s.broker.taken.captive, relic: s.broker.taken.relic ?? 0, gold: s.broker.taken.gold } } : {}), // D-1094 point 25: the Broker's Hall's sales
   };
 }

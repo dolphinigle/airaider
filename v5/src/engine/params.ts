@@ -52,10 +52,10 @@ export const P = {
     byTier: [
       { offers: 1, goodTier: 1, kinds: ['supply'] },
       { offers: 2, goodTier: 2, kinds: ['supply', 'loan'] }, // D-1094 point 32 (7): the Captive buyer goes (captive requests are the Broker's Hall's)
-      { offers: 3, goodTier: 3, kinds: ['supply', 'loan', 'relic'] },
-      { offers: 5, goodTier: 4, kinds: ['supply', 'loan', 'relic'] },
+      { offers: 3, goodTier: 3, kinds: ['supply', 'loan'] }, // D-1096 point 8: the Relic buyer goes (the relic request is the Broker's Hall's)
+      { offers: 5, goodTier: 4, kinds: ['supply', 'loan'] },
     ] as { offers: number; goodTier: number; kinds: string[] }[],
-    kindWeights: { supply: 1, loan: 1, relic: 1 } as Record<string, number>, // D-0405: each offer one of the kinds its tier allows (byTier), drawn at random; D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
+    kindWeights: { supply: 1, loan: 1 } as Record<string, number>, // D-0405: each offer one of the kinds its tier allows (byTier), drawn at random; D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
     // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
     // WP by the board's threat level, Lv 1 to 21 (the last repeats above), for an office at its level's tier and target Effectiveness:
@@ -65,11 +65,8 @@ export const P = {
     effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.4]] as [number, number][], // balance-numbers.md "key-table": the Effectiveness row; was [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]]
     // Supply (D-0405, D-1025 point 3): pays supplyMult x the good's value, under every tier's Market price; its bundle is worth S / (supplyMult - 1) WP, so its surplus is S
     supplyMult: [1.25, 1.5, 2, 2.5] as number[], // balance-numbers.md "office": a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085); was [1.5]
-    maxMult: 1.9,            // D-1025 point 3: no Relic buyer pays more than this x its floor, whatever S: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
     // Merc loan (D-0405, D-1019): a merc with the named BASE skill >= level, away the whole week; fee = the merc's week (W(level) x (1 + the level's target Effectiveness)) + S, at the peg
     loanOver: 0.35,          // sketch: the chance an ask is one level above the dealt merc's BASE level (possibly unfillable)
-    // Relic buyer (D-0405, D-1019): a relic of the named Type at the star or better, a fixed price = the Market floor at the ask (P.quest.unknownValue) + S
-    relicOwnShare: 0.6,      // sketch: the chance the asked Type is one the player holds a relic of (else any Type; "mostly unfillable is fine")
   },
 
   // ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; captives.md section 4)
@@ -81,6 +78,20 @@ export const P = {
     leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
     reroll: 10,              // Claude's placeholder (D-1094 point 36b: "reroll token gold just flat amount"): the gold a reroll costs, every tier
     minLevel: 2,             // Claude's: the slider's lowest asked level (Lv 1 asks nothing: every skill starts there)
+    // relics.md section 6 (D-1096 point 15, the designer: "1.25x for easy, 1.5x for normal, 2x for hard, 2.5x for nightmare"): the relic
+    // request pays the relic's whole price x this x (1 + the Hall's Effectiveness, Claude's)
+    relicMult: { easy: 1.25, medium: 1.5, hard: 2, nightmare: 2.5 } as Record<string, number>,
+  },
+
+  // ------------------------------------------------------------ relics: value, Craftsmanship (D-1096; design/relics.md)
+  relic: {
+    // relics.md section 1 (D-1096 points 45, 51; D-1099 point 9): the value at each Value star's row, 1★ to 5★: the easy quest's whole reward
+    // at Lv 1, 6, 11, 16 (the key table's tier rows) and, at 5★, a whole nightmare quest's gold (its gold half) at Lv 21. A Material's Value
+    // star is the highest whose row its value reaches (1★ at least). Written by tools/balance-apply.mjs from the paper's quest() (writes.mjs)
+    valueRows: [18, 113, 273, 865, 3191] as number[],
+    pickCut: 0.1,            // relics.md section 2 (D-1096 point 52, the designer's starting number): each forging pick cuts the value by this, multiplicative
+    extraQuality: 0.05,      // relics.md section 2 (D-1096 point 55): forging's only randomness, the chance of one more rolled quality
+    valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
   },
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
@@ -99,7 +110,8 @@ export const P = {
     // Placeholder (base 1 + 0.5 (L - 1), E linear on 1:0 2:0 6:0.1 11:0.5 16:1.2 21:2.5); the balance pass writes it (tools/balance-apply.mjs)
     defiance: [0, 1, 1.5, 2.05, 2.63, 3.22, 3.85, 4.72, 5.67, 6.7, 7.81, 9, 10.66, 12.46, 14.4, 16.48, 18.7, 21.96, 25.46, 29.2, 33.18, 37.4], // balance-numbers.md "morale": a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)
     // D-0857, D-0859: the Captive Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
-    // the Forge's need table by the captive's unit star (P.forge.need, a half star midway); the balancer's numbers
+    // this table by the captive's unit star (a half star midway; the old Forge need table, which relics.md section 8 removes from the Forge); the balancer's numbers
+    resistance: [2, 3.3, 5.5, 9.2, 15.2], // balance-numbers.md "misc": 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1)
     winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
     slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Warden's work / Resistance, at most 1 (100%: 1 week; 20%: 6)
     minShare: 0.2,           // D-0857 point 4: under this share the Captive place refuses the captive ("too strong for this worker: needs work N")
@@ -502,34 +514,17 @@ export const P = {
 
   // ------------------------------------------------------------ the relic forge (D-0427, forge.md; placeholders from the E-0103 mock for the balancer)
   forge: {
-    foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities, 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), capped by its level
-    // D-0466 item 5: the Type affinities and Skill leanings are the ticket's Type and Skill leans now (P.tickets.materialBudget)
-    offType: 0.5,            // forge.md rule 4, D-0466 item 5: a Type costs this x (1 - its Type lean's chance) of Craftsmanship: Guaranteed free, Probably cheap, none dear (Claude's reading)
-    namedSkill: 0.5,         // forge.md rule 4: naming the Skill quality costs half a star ...
-    leanDiscount: 0.5,       //   ... less this x the chance of its Skill lean (D-0466 item 5: by strength) for a Skill the Material leans toward
-    perStar: 0.5,            //   ... and each target star above 1 half a star more
-    // D-0802 point 4, D-0803: the Forge's work a Material needs for the full result, by its base star 1★ to 5★ (a half star midway),
-    // in the unit of a building's work (W x (1 + mods)). Starting numbers (Claude's): 1★ is met by a skill-3 Forger in a bare Forge
-    // (W 1.7), 5★ only by a skill-15 Forger with every tier step and named upgrade bought (5.9 x 1.9 = 11.2); geometric between. The balancer's.
-    need: [2, 3.3, 5.5, 9.2, 15.2], // balance-numbers.md "misc": 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1); was [3, 5.3, 9.2, 16.2, 28.5]
+    foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464). relics.md: plus one Skill quality
     upgradeMod: 0.25,        // D-0803: each named Forge upgrade (one a tier, bought for good, no goods drawn) adds this to the Forge's mods
-    tierStepMod: 0.05,       // D-0643, kept (balance-numbers.md "Buildings with no toggles": the Forge keeps its own Effectiveness): each Forge tier step T2-T4; the need table above reads it. No T1 step
-    shortCost: 0.3,          // forge.md rule 5, D-0802: the picks' cost x (1 + this x the share of the need the Forge is short); a third short = +0.1, one skill level short of the old threshold (E-0103 mock); over the need gives nothing (BT-010)
-    spread: { base: 0.35, aimed: 0.1, perShort: 0.12 }, // forge.md rule 4 (E-0103 mock): the bell curve's sd in stars; an aimed Skill widens it, and the share short x perShort (a third short = the old +0.04 a level)
-    floor: 0.5,              // E-0103 mock: Craftsmanship never falls below half a star, never above 5
-    leanFollow: 0.7,         // forge.md rule 3 (E-0103 mock): an unaimed Skill quality is one the Material leans toward this often (weighted by strength, D-0466), else any
-    bonusSkill: 0.25,        // forge.md rule 3: a bonus second Skill quality at 1 star this often (a leaning other than the first 60% of the time)
-    bonusLean: 0.6,          // E-0103 mock
-    traitCount: [40, 45, 15], // forge.md rule 6: 0 / 1 / 2 unaimed traits (weights)
+    tierStepMod: 0.05,       // D-0643, kept (balance-numbers.md "Buildings with no toggles": the Forge keeps its own Effectiveness): each Forge tier step T2-T4. No T1 step
+    traitCount: [40, 45, 15], // forge.md rule 6, moved to the Material's roll (relics.md section 1, Claude's reading of D-1096 point 55): 0 / 1 / 2 traits (weights)
     // forge.md rule 6 (E-0103 mock): trait weights and mild effects. slot: slot-score points; prestige: Prestige while placed;
-    // morale: Morale to its room's merc; terror: Terror to its cell's thrall (D-1063; a trait without one gives its morale); sell: floor price factor. Warding's "carrier hurt a little less" is not built with the
+    // morale: Morale to its room's merc; terror: Terror to its cell's thrall (D-1063; a trait without one gives its morale); sell: price factor. Warding's "carrier hurt a little less" is not built with the
     // relic's bonus (a fight-side change, D-0431 leaves it open); it still counts as Sturdy's half point (Claude's reading)
     traits: {
       Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 0.99, terror: 0.56 }, // balance-numbers.md "misc": old Morale points x0.99 (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x0.56 (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic); was { weight: 20, morale: 2.25, terror: 1.13 }
       Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
     } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; terror?: number; sell?: number }>,
-    // forge.md rule 7, balance.md's forge cost kept (D-0802 point 6: paid as the relic is made): 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
-    cost: { base: 75.6, perLevel: 0.15, perStar: 2.4, aimed: 1.5 }, // balance-numbers.md "misc": forging a relic of a star costs what an Unknown of that star is worth (base, perLevel, a star = two half stars), D-1055; aimed (x1.5) hand-set (D-0802); was { base: 66.8, perLevel: 0.15, perStar: 2.34, aimed: 1.5 }
   },
 
   // ------------------------------------------------------------ Type-gated relic slots (D-0427, forge.md rule 10; readings D-0431; D-1022: no equipped slot)
@@ -548,7 +543,8 @@ export const P = {
     attrPerStarTenths: 5,
     // D-0432 (mercs.md: a building slot wants "its Job's skill, the Style its theme sets, and one random want"): the random
     // want's groups. Never Style: the theme sets the slot's Style, and a theme replaces it
-    buildingWantGroups: ['Element', 'Skill', 'Attribute'] as readonly ('Element' | 'Skill' | 'Attribute')[],
+    // D-1096 point 7 (relics.md section 4): a slot may ask the Value quality, one group among the others (Claude's: as likely as each)
+    buildingWantGroups: ['Element', 'Skill', 'Attribute', 'Value'] as readonly ('Element' | 'Skill' | 'Attribute' | 'Value')[],
   },
 
   // ------------------------------------------------------------ tickets: one system for Strangers, captives and Materials (D-0466, D-0464, D-0467; roster/tickets.ts)

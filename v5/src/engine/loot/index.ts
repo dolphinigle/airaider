@@ -17,6 +17,7 @@ import { goodValue } from '../base/tree';
 import { forgeOpen } from '../roster/forge';
 import { pensOpen } from '../roster/captives';
 import { promiseLean } from '../roster/tickets';
+import { valueStar } from '../roster/value';
 import { newTicket, prepareUnit } from '../roster';
 import { giveItem, itemName, withSkill } from '../inventory';
 import { RARITY, boxIr, itemStars, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, type LootOption, type LootRow } from './table';
@@ -142,7 +143,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
 export function dropWords(d: Drop): string {
   switch (d.kind) {
     case 'goods': return `${d.qty} ${d.good}`;
-    case 'ticket': return `a ${starNum(d.ticket.star)} ${d.ticket.kind === 'material' ? 'Material' : d.ticket.kind} Unknown`;
+    case 'ticket': return d.ticket.kind === 'material' ? `a ${starNum(d.ticket.star)} Material Unknown (Value ${starNum(valueStar(d.ticket.value ?? 0))})` : `a ${starNum(d.ticket.star)} ${d.ticket.kind} Unknown`;
     case 'item': return itemName(d.item);
     case 'box': return `a ${starNum(d.box.star)} lootbox`;
   }

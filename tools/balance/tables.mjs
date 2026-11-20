@@ -106,7 +106,7 @@ export const BLOCKS = {
     ['An injury\'s treatment', `${m.healFee.perLevel} gold a level`, `${pct(T.HEAL_WEEKS)} of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay`],
     ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'one basic need of the five; the T1 walkthrough\'s home cover is 100% (the opening stock), so a company playing the table is never short'],
     ['The Inn\'s row', `+1 a ${f(1 / m.innRowPerOutput, 1)} points of output`, 'the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8"'],
-    ['The Forge\'s need', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
+    ['The Warden\'s Resistance (the old Forge need)', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
     ['A trait\'s old Morale point', `${pct(T.TRAIT_SHARE)} of the Morale to reach the merc's next level`, 'D-0298\'s ±1 / ±2 points on a level step of about 10 (D-1054): a gloomy merc lags a level\'s item, never for good'],
     ['A Blessed relic\'s Morale', m.traitScale, 'half a tier-1 item\'s Morale (one old point at T1 size; a bonus, it blocks nobody)'],
     ['A room relic\'s Morale', `${D.morale.roomRelicPerPoint} a slot-score point`, `${pct(T.ROOM_RELIC_SHARE)} of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic`],

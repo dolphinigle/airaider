@@ -4,10 +4,10 @@
 // ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
-import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
+import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -49,7 +49,7 @@ export function researchCost(_s: GameState, id: string): number {
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
 export function researchOpen(s: GameState): { id: string; section: string; ready: boolean; cost: number }[] {
   return RESEARCH.sections.flatMap(sec => sec.nodes.filter(n => !s.base.research.includes(n.id)).map(n => ({
-    id: n.id, section: sec.name, ready: n.parents.every(p => s.base.research.includes(p)), cost: researchCost(s, n.id),
+    id: n.id, section: sec.name, ready: parentsMet(n, s.base.research), cost: researchCost(s, n.id),
   })));
 }
 /** The relic-slot node is open once any building reaches tier 2 (base.md Open details). */
@@ -470,11 +470,11 @@ const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (
 /** Place (rel<n>: each unplaced relic into each given slot) and take out (unrel<n>), with the dims a move would cause (D-0292). */
 /** What a relic would do in a slot, from its score (E-0039 playtest r3: the choice named only the stars, so a +4% building slot and a +1.5 Morale room looked alike). */
 function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
-  const score = slotScore(r, slotWants(s, slot));
-  if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * 100)}% output`;
+  const score = slotScore(r, slotWants(s, slot)), vb = valueBonus(r); // relics.md section 4: Value's small bonus on the effect
+  if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * vb * 100)}% output`;
   // D-1022: a room's (cell's) relic folds Morale (Terror) and its Skill and Attribute qualities' bonus on the unit living there
   const u = slotUnit(s, slot), fx = roomEffectText(r, u);
-  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r)))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed (D-1063: in a cell too, as Terror)
+  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * vb + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r)))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed (D-1063: in a cell too, as Terror)
 }
 /** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
@@ -610,6 +610,7 @@ export function rollWants(name: string, rnd: (xs: readonly string[]) => string):
   const attr = j?.skill && j.skill in SKILL_ATTR ? SKILL_ATTR[j.skill as SkillName] : null;
   if (attr) out.push({ group: 'Attribute', value: attr });
   const group = rnd(P.slots.buildingWantGroups) as Want['group']; // D-0432: never Style (the theme's)
+  if (group === 'Value') { out.push({ group, value: 'Value' }); return out; } // D-1096 point 7: a slot may ask the Value quality
   const value = rnd(QUALITY_VALUES[group].filter(v => !out.some(w => w.group === group && w.value === v)));
   out.push({ group, value });
   return out;
