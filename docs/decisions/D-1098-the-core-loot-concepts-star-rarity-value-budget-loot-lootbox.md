@@ -144,6 +144,15 @@ The designer, verbatim: "material tickets also nudged half a tier."
 
 24. **A Material ticket's rarity is its star nudged a whole tier** (the designer corrected it, verbatim: "no a tier, sry" / "material ticket nudge a tier"): 1★ Uncommon, 1½★ Uncommon+, up to 5★ Mythic, as a captive ticket's. So recruit tickets and lootboxes sit half a tier above their star, captive and Material tickets a whole tier.
 
+The designer, verbatim:
+
+> "all the items that have multiple stars should have increments in half stars too"
+
+> "gold should be in loot, gold is COMMON loot."
+
+25. **Every item with more than one star comes in half stars too.** Claude's: a half star's level is the rounded mean of its neighbours' (the specific raise's 13 / 16 / 19 as D-1097 point 22), its rarity the "+" tier between (D-0973).
+26. **Gold is loot, and its rarity is Common.** It is a loot type of the core loot table like the others (amends D-1097 point 16's "except for gold").
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
