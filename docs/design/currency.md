@@ -28,7 +28,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 9. **The inventory opens with the Warehouse** (D-0968): before it stands, items cannot be seen or used. Items and the inventory are the last layer of features built (D-0968). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
 ## The approved items (D-0962, D-0963, D-0965, D-0966, D-0967: no values, drops or sources yet)
-Every item has a star (D-0963). Unit items work on mercs, captives and thralls alike. Ticket items work on every ticket: recruit, captive and Material (D-0963).
+Every item has a star (D-0963). Unit items work on mercs, captives and thralls alike. The ticket items and the Tome are cut (D-1097): every item works on a unit, and XP items give skill XP only.
 
 **Unit items**
 1. **Raise a skill's star**, up to the item's star:
@@ -42,7 +42,7 @@ Every item has a star (D-0963). Unit items work on mercs, captives and thralls a
    - very rare (Regal, Exalted);
    - volatile (even rarer): adds one skill and removes a random one, on any unit.
 3. **XP for a skill** (specific, generic, random). The item's star sets the XP it holds (a faceter's lens). The soft cap makes it safe.
-4. **Tome of experience**: XP for the unit's own level.
+4. ~~Tome of experience~~ (cut, D-1097).
 5. **Attribute trade**: +1 to one attribute and −1 to another. The odds tend to flatten the attributes, but by luck it can skew them further.
 6. **Healing potion**: heals an injury.
 7. **Reroll an attack**: rerolls all of a fighter's attack mods with the usual odds (a higher star gives more mods), so the count can rise or fall. The attack gets a new name (D-0967).
@@ -50,13 +50,7 @@ Every item has a star (D-0963). Unit items work on mercs, captives and thralls a
 
 The volatile forms and Annul are chosen risks on a unit. The plain forms stay risk-free (D-0961, D-0962).
 
-**Ticket items** (a ticket used on loses its pre-roll and rolls at its opening, D-0964)
-
-9. **Heavy reroll** (Chaos), with a star floor (e.g. at least 4★). Its steering variant rerolls with a lean.
-10. **Reroll the stars and keep the skills** (Divine), and its pair: **reroll the skills and keep the stars**.
-11. **Exalt a ticket**: adds a random lean, up to a maximum number of leans.
-12. **Reroll gender**, **reroll race**: cosmetic, common and cheap.
-13. **Material currencies** (forge.md rule 8): Reforge, Lift, Add. Rerolling belongs mostly on Materials.
+**Ticket items**: cut (D-1097, the designer: "remove all the items that rerolls / work on tickets"): Heavy reroll, Divine, Exalt a ticket, the gender and race rerolls, the Material currencies.
 
 **Relic items**
 
@@ -104,11 +98,11 @@ Cut:
 - **Every approved consumable** with D-0972's rarities and D-0973's half stars (a half star at the "+" tier between its neighbours). The thirteen words Common to Mythic++ and their colours (D-0974, D-0975) show on every tile.
   - **Raise a skill's star:** +½★ a use, up to its star, level and XP kept; specific (one per skill), generic (the player picks the skill), random (a random held skill, nothing if it is at or above the star), volatile (specific or generic, 50% +½★ / 50% −½★, never below the skill's minimum). Mercs and thralls.
   - **Add a skill** (craft, martial, volatile): the new skill at level 1, its star on the recruit curve from the item's star up (1★: the whole curve), at least the skill's minimum. Craft: a random specific skill, for a unit with fewer than 3. Martial: a random class for a unit with no combat skill; it fights with it (its attack dealt, the AI picks and names it). Volatile: any unit; adds one and removes a random other starred skill.
-  - **Skill XP** (specific, random, generic; 200 / 450 / 1,000 / 2,200 / 5,000 XP at 1★ to 5★, a half star between) through the skill's own rules (the star cap cuts it steeply); captives too. **Tome of experience:** the same XP for the unit's own level, each level taken while Morale allows; mercs and thralls.
-  - **Attribute trade** (+1 / −1, leaning to even the unit out), **healing potion** (Rare: one injury the player picks; Epic: all), **reroll an attack** (a new move, mods at the skill's star odds, a new name; the AI's picks redone), **Annul a skill** (a random starred skill; the class falls back), **Exalt an Unknown** (one random lean, up to 4; Maybe at 1–2★, Probably at 3–4★, Guaranteed at 5★), **reroll gender**, **reroll race** (a Guaranteed other value). An Unknown used on loses its pre-roll and rolls when opened (D-0964).
+  - **Skill XP** (specific, random, generic; 200 / 450 / 1,000 / 2,200 / 5,000 XP at 1★ to 5★, a half star between) through the skill's own rules (the star cap cuts it steeply); captives too.
+  - **Attribute trade** (+1 / −1, leaning to even the unit out), **healing potion** (Rare: one injury the player picks; Epic: all), **reroll an attack** (a new move, mods at the skill's star odds, a new name; the AI's picks redone), **Annul a skill** (a random starred skill; the class falls back) (Exalt and the gender and race rerolls were cut, D-1097).
   - **Using one:** while planning, from the Inventory: pick the consumable, see its targets (the valid ones lit with their odds, the others dimmed with the reason), confirm, see the change. Its dice are the stream of the game's seed and the use's count, so a reload gives the same result. Text UI: `cli inv`, `cli inv <n>`, `cli use <n> on <k>`.
 - **The Warehouse's combinator** (D-0968, D-0972): its tier-3 Combinator upgrade holds two loose relics on two places of its own; as the week resolves (after the Forge) they combine into one new relic: the Type of one at random, Craftsmanship between the two, 2–4 qualities and 0–2 traits from their pool, its star the two stars' mean (down to a half star), its level the higher. It costs 0.5 × the two relics' average sale value in gold (`P.inventory.combineGold`), at most one a week, its own dice stream; its AI name is asked at the End week click like the Forge's.
-- **The auto-player** builds the Warehouse once the ladder has paid a consumable and uses them as a sensible player would (raise a skill a unit fights or works with, feed XP where it levels, a tome on a merc Morale does not hold back, heal a merc with two injuries, Exalt the best recruit Unknown, a gamble only where it cannot lose); Annul and the cosmetic rerolls stay for the player's taste.
+- **The auto-player** builds the Warehouse once the ladder has paid a consumable and uses them as a sensible player would (raise a skill a unit fights or works with, feed XP where it levels, heal a merc with two injuries, a gamble only where it cannot lose); Annul stays for the player's taste.
 
 **Not built:** shards (no drop source yet: nothing to split; D-0968's rule waits for the drops), the Material consumables (postponed, D-0972), Chaos and Divine (not planned), selling (none, D-0972), "Use a consumable" from a unit's or an Unknown's own card (the Inventory screen holds every use, KISS), a loading screen for the AI consumables (the engine's pick shows at once; the AI's name lands when it answers), the consumable images (placeholders, D-0970).
 

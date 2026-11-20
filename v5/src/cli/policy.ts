@@ -2147,9 +2147,7 @@ function itemPick(s: GameState, it: Stack, ts: UseTarget[]): UseTarget | null {
     case 'skillXp':
       if (it.form === 'random') return best(ok.filter(t => !unit(t)!.captive), t => unit(t)!.level);
       return best(ok.filter(t => levelGain(t) > 0 && skillUse(s, unit(t)!, t.target.skill!) >= 3), t => levelGain(t) * 10 + skillUse(s, unit(t)!, t.target.skill!));
-    case 'tome': return best(ok.filter(t => levelGain(t) > 0 && !unit(t)!.thrall), t => levelGain(t) * 10 + unit(t)!.level);
     case 'heal': return best(ok.filter(t => (unit(t)?.injuries.length ?? 0) >= 2), t => unit(t)!.injuries.length * 10 + unit(t)!.level);
-    case 'exalt': return best(ok.filter(t => s.roster.tickets.find(x => x.id === t.target.ticket)?.kind !== 'material'), t => s.roster.tickets.find(x => x.id === t.target.ticket)?.star ?? 0);
     case 'addSkill':
       if (it.form === 'volatile') return best(ok.filter(t => !/removes one of [A-Z]/.test(t.odds)), t => unit(t)!.level);
       return best(ok.filter(t => !unit(t)!.thrall), t => unit(t)!.level);

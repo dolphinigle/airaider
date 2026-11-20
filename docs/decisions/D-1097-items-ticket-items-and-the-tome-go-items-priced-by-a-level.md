@@ -1,0 +1,39 @@
+---
+id: D-1097
+title: "The ticket items and the Tome go; loot drops Material tickets, never relics; a consumable is priced by a level, at the easy quest's reward there"
+status: accepted
+date: 2026-11-20
+decided-by: designer
+supersedes: []
+amends: [D-0962, D-0967, D-0972, D-0976, D-1027, D-1092, D-0968]
+superseded-by:
+evidence: []
+sources: []
+---
+
+## Context
+
+Before the loot tables (step 4 of [loot-and-values-plan.md](../design/loot-and-values-plan.md)), Claude listed the rewards with no price yet: the consumables, a relic as a drop, the Prestige ladder's prizes, the events' gifts, a quest's XP, and the Warehouse's relic combine (two relics into one) under D-1096's value.
+
+## Decision
+
+The designer, verbatim (2026-11-20):
+
+> "(also pls remove all the items that rerolls / work on tickets, and all items that give unit level xp instead of skill xp)"
+
+> "(1) loot only ever drop material tickets. RELICS only from prestige, and thats only for the first one. after that it should give tickets for materials. (2) prestige ladder just ignore, its bonus. (3) events will be rebalanced later, ignore. (4) no, merc gaining xp isnt a budgetable thing because theyre not sellable. thralls getting passive xp is fine. (5) it should be RANDOm too, based on the value of the two combined relics. -- ok so just item left then? lets fix these prices. for most, instead of fixing a gold value, we want to fix their "levels" -- their value is then pegged to the easy quest gold reward on that level."
+
+1. **The ticket items go**: Exalt a ticket, Reroll gender, Reroll race (built), and the planned Heavy reroll (Chaos), Divine and the Material currencies (forge.md rule 8). Every item now works on a unit. Reroll an attack works on a unit and stays (Claude's reading of "rerolls / work on tickets").
+2. **The Tome of experience goes** (XP for the unit's own level). Skill XP items stay.
+3. **Loot drops only Material tickets, never a relic.** A relic comes only from the Prestige ladder's first relic prize; the later relic prizes give Material tickets (as D-1027 has it).
+4. **The Prestige ladder is outside the loot**: a bonus, not priced against a budget.
+5. **Events are left for a later rebalance.**
+6. **A merc's XP is not in a quest's budget**: a merc is not sold. A thrall's passive XP is fine.
+7. **The Warehouse's combine is random too**: the new relic's value is rolled from the two relics' values.
+8. **A consumable is priced by a level, not a gold number** (for most items): its value = the easy quest's gold reward at that level.
+
+## Consequences
+
+- Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
+- Still to build: point 3 (no relic in loot; the drop pools come with the loot tables), point 7 (the combine's value roll, with the relic build) and point 8 (the item levels, once the designer sets them).
+- [currency.md](../design/currency.md) is updated. The item levels are proposed to the designer next.

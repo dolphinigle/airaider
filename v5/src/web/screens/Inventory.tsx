@@ -14,7 +14,7 @@ import './inventory.css';
 
 /** Placeholder icons by kind (D-0970: images come later, once the full list exists). */
 export const ITEM_ICON: Record<ItemKind, string> = {
-  raise: '⭐', addSkill: '📗', skillXp: '📘', tome: '📕', attrTrade: '⚖️', heal: '🧪', rerollAttack: '🎲', annul: '✂️', exalt: '🔮', rerollGender: '⚧️', rerollRace: '🧬',
+  raise: '⭐', addSkill: '📗', skillXp: '📘', attrTrade: '⚖️', heal: '🧪', rerollAttack: '🎲', annul: '✂️',
 };
 
 /** The rarity word on its colour chip (the GUI's 13 tokens, inventory.css). */

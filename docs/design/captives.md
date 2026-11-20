@@ -21,7 +21,7 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 - **The Captive Market buys a captive at 1/2 its price** (§13), so the main profit is requests.
 - **A recruit's worth** is the captive's star line, a token (§36d).
 - **Tickets are cheap and rare** (§9): a ticket's star is its rarity on the one ladder (a 1★ captive ticket Common, a 4★ Epic, D-1089). The star-to-rarity mapping comes with the rarity formula (plan step 3).
-- **XP items** (tomes, Skill XP items) are priced at 1 gold an XP (§4).
+- **Skill XP items** hold 1 XP a gold of their value (§4); the Tome goes (D-1097). An item's value comes from its level (D-1097 point 8).
 
 ## 2. Levels
 
@@ -29,7 +29,7 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 - **A unit's level is its highest skill level** (§33, the designer: "unit level is basically max of its skills. it levels up when a skill it has reaches a level no other skill has"). Its XP bar shows that top skill's XP. Obedience is a cap, not counted (Claude's).
 - **Morale caps it** (Terror for a thrall): a skill can't pass the level Morale supports, so neither can the level (§33).
 - **Obedience caps a captive and a thrall too** (D-1096 §21, §48): a captive-only skill, starting at Lv 1, a cap like Terror on the highest level a skill can reach and on its effective level. A thrall keeps it beside Terror; a captive won over into a merc drops it (D-1096 §33).
-- **Character XP goes** (§33): the level XP table, work XP, quest XP, the Pit's Trainee XP. A tome gives skill XP.
+- **Character XP goes** (§33): the level XP table, work XP, quest XP, the Pit's Trainee XP. The Tome goes (D-1097).
 - **The Level lesson goes** (§32 (1), §33; D-1093 superseded). Training a skill above the rest is how a unit levels fast.
 - **Organic skill XP depends on the level** (§30): a week of a Job fills the bar of the merc's level / the key table's weeks at that level. A working merc reaches each level when it does today; the weeks at each level stay their own tunable.
 - **A quest's XP goes to the skills it used** (§36c): a fighter's battle skill, a check's skill. Today's per-difficulty amounts, read as a share of the bar.

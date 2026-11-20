@@ -239,8 +239,8 @@ describe('D-1006: the War Room ladder; D-1001: easy cards carry items; D-1002: t
   });
   it('the text UI\'s tally line sums what the run banked so far: gold, goods, each Unknown, each consumable with its rarity', () => {
     const s = mediumGame(6);
-    const run = { banked: { gold: 140, goods: { hides: 3 }, tickets: [], items: [{ kind: 'tome', star: 1 }] } } as unknown as NonNullable<GameState['quest']['run']>;
-    expect(tallyLine(run)).toBe(`== GAINED SO FAR: 140 gold + 3 hides + ${itemLabel({ kind: 'tome', star: 1 })} (${rarityWord({ kind: 'tome', star: 1 })}) ==`);
+    const run = { banked: { gold: 140, goods: { hides: 3 }, tickets: [], items: [{ kind: 'skillXp', form: 'generic', star: 1 }] } } as unknown as NonNullable<GameState['quest']['run']>;
+    expect(tallyLine(run)).toBe(`== GAINED SO FAR: 140 gold + 3 hides + ${itemLabel({ kind: 'skillXp', form: 'generic', star: 1 })} (${rarityWord({ kind: 'skillXp', form: 'generic', star: 1 })}) ==`);
     expect(s.quest.board.length).toBe(3);
   });
 });

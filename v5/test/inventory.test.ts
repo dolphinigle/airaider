@@ -52,8 +52,6 @@ describe('rarity (D-0971 to D-0975)', () => {
     expect(rarityWord({ kind: 'heal', form: 'one' })).toBe('Rare');
     expect(rarityWord({ kind: 'heal', form: 'all' })).toBe('Epic');
     expect(rarityWord({ kind: 'attrTrade' })).toBe('Epic');
-    expect(rarityWord({ kind: 'exalt', star: 1 })).toBe('Uncommon');
-    expect(rarityWord({ kind: 'rerollRace' })).toBe('Common');
   });
   it('the XP table is the artifact\'s, a half star between', () => {
     expect([1, 2, 3, 4, 5].map(xpOf)).toEqual(P.inventory.xp);
@@ -181,19 +179,13 @@ describe('each consumable (D-0972, D-0973, the artifact)', () => {
     expect(Object.keys(a.skills).filter(k => !['Nature', 'Athletics', 'Mining'].includes(k)).length).toBe(starred - 1);
     expect(a.battle.length + (a.improvised ? 1 : 0)).toBe(1); // a fighter or an improvised attack, always one attack
   });
-  it('Skill XP and the tome: XP through the skill\'s and the level\'s rules; a held-back merc is dimmed for the tome', () => {
+  it('Skill XP goes into the skill by the skill\'s rules', () => {
     const s = warehouse(), m = merc(s);
     m.level = 8; for (const k of Object.keys(m.skills)) m.skills[k as 'Nature']!.level = 3;
     m.morale = 1000; m.moraleLevel = 20;
     const k = Object.keys(m.skills)[0] as 'Nature';
     const x = merc(use(s, { kind: 'skillXp', form: 'specific', star: 3, skill: k }, t => t.target.unit === m.id).s);
     expect(x.skills[k]!.level).toBeGreaterThan(3);
-    const t = merc(use(s, { kind: 'tome', star: 3 }, u => u.target.unit === m.id).s);
-    expect(t.level).toBeGreaterThan(8);
-    const h = warehouse(), hm = merc(h);
-    hm.level = 10; hm.xp = 999; hm.morale = 0; // earned above what Morale supports: XP stops
-    giveItem(h, { kind: 'tome', star: 1 });
-    expect(itemTargets(h, itemKey({ kind: 'tome', star: 1 })).find(u => u.target.unit === hm.id)!.ok).toBe(false);
   });
   it('the attribute trade: +1 one, −1 another, within 5 to 15', () => {
     const s = warehouse(), m = merc(s), sum = Object.values(m.attrs).reduce((a, b) => a + b, 0);
@@ -217,36 +209,17 @@ describe('each consumable (D-0972, D-0973, the artifact)', () => {
     expect(b.open).toBe(true);
     expect(r.s.ai.requests.some(q => q.id === `abilities:${m.id}:${b.skill}`)).toBe(true);
   });
-  it('Exalt adds one lean (at most 4) and the Unknown loses its pre-roll; the rerolls set a Guaranteed gender or race', () => {
-    const s = warehouse(3), t = newTicket(s, 'recruit', 2, 3, 'inn');
-    t.leans = t.leans.slice(0, 2);
-    s.roster.tickets.push(t); prepareUnit(s, t);
-    expect(s.roster.hidden?.[t.id]).toBeTruthy();
-    const e = use(s, { kind: 'exalt', star: 5 }, x => x.target.ticket === t.id).s, et = e.roster.tickets.find(x => x.id === t.id)!;
-    expect(et.leans.length).toBe(t.leans.length + 1);
-    expect(et.leans.some(l => l.strength === 'guaranteed' && !t.leans.includes(l))).toBe(true);
-    expect(e.roster.hidden?.[t.id]).toBeUndefined();
-    const g = use(s, { kind: 'rerollGender' }, x => x.target.ticket === t.id).s.roster.tickets.find(x => x.id === t.id)!;
-    expect(g.leans.filter(l => l.kind === 'gender')).toHaveLength(1);
-    expect(g.leans.find(l => l.kind === 'gender')!.strength).toBe('guaranteed');
-    const rr = use(s, { kind: 'rerollRace' }, x => x.target.ticket === t.id).s.roster.tickets.find(x => x.id === t.id)!;
-    expect(rr.leans.find(l => l.kind === 'race')!.strength).toBe('guaranteed');
-    const full = warehouse(3), ft = newTicket(full, 'recruit', 2, 3, 'inn');
-    ft.leans = [...ft.leans, ...Array.from({ length: 4 }, (_, i) => ({ group: 'Trait' as const, kind: 'body' as const, name: `x${i}`, strength: 'maybe' as const }))];
-    full.roster.tickets.push(ft); giveItem(full, { kind: 'exalt', star: 1 });
-    expect(itemTargets(full, itemKey({ kind: 'exalt', star: 1 })).find(x => x.target.ticket === ft.id)!.ok).toBe(false);
-  });
   it('a use is refused before the Warehouse stands and outside planning', () => {
     const s = newGame({ seed: 1 });
-    giveItem(s, { kind: 'tome', star: 1 });
-    const r = step(s, { t: 'useItem', key: itemKey({ kind: 'tome', star: 1 }), unit: merc(s).id });
+    giveItem(s, { kind: 'skillXp', form: 'generic', star: 1 });
+    const r = step(s, { t: 'useItem', key: itemKey({ kind: 'skillXp', form: 'generic', star: 1 }), unit: merc(s).id });
     expect(r.events.some(e => e.t === 'error')).toBe(true);
   });
   it('the Inventory stacks by kind, form, star and skill, rarest first', () => {
     const s = warehouse();
-    giveItem(s, { kind: 'tome', star: 1 }); giveItem(s, { kind: 'tome', star: 1 }); giveItem(s, { kind: 'raise', form: 'generic', star: 3 });
+    giveItem(s, { kind: 'skillXp', form: 'generic', star: 1 }); giveItem(s, { kind: 'skillXp', form: 'generic', star: 1 }); giveItem(s, { kind: 'raise', form: 'generic', star: 3 });
     const v = inventoryView(s);
-    expect(v.map(x => [x.name, x.n])).toEqual([['Raise any skill 3★', 1], ['Tome of experience 1★', 2]]);
+    expect(v.map(x => [x.name, x.n])).toEqual([['Raise any skill 3★', 1], ['Skill XP, any skill 1★', 2]]);
     expect(v[0]!.word).toBe('Legendary');
   });
 });

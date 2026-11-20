@@ -923,10 +923,7 @@ innRows: [
     // rung 1, Rare from rung 10, Epic from 20, Legendary from 30, Mythic from 40, Mythic++ from 50 (the late rungs, at tiny odds)
     capBase: 2, capPerRung: 0.2,
     giftTier: 2,             // D-0970 (the artifact): the Warehouse's key event gives one Uncommon consumable
-    xp: [200, 450, 1000, 2200, 5000], // the artifact (approved): Skill XP and the tome's XP held at 1★ to 5★; a half star the geometric mean of its neighbours
-    maxLeans: 4,             // D-0966: Exalt adds a lean only to a ticket under this many
-    // the artifact (approved): Exalt's new lean's strength by its star (whole part): Maybe at 1-2★, Probably at 3-4★, Guaranteed at 5★
-    exaltStrength: ['maybe', 'maybe', 'probably', 'probably', 'guaranteed'] as ('maybe' | 'probably' | 'guaranteed')[],
+    xp: [200, 450, 1000, 2200, 5000], // the artifact (approved): Skill XP held at 1★ to 5★; a half star the geometric mean of its neighbours
     craftMax: 3,             // the artifact (approved): Add a skill's craft form only for a unit with fewer than this many specific skills (the common skills not counted)
     volatileUp: 0.5,         // D-0973: the volatile raise's chance of +1/2 star (else -1/2 star, never below the skill's minimum)
     attrLean: 2,             // the artifact (D-0966): the attribute trade's lean: the raised attribute weighted (16 - value)^attrLean, the lowered (value - 4)^attrLean, so it usually evens the unit out
@@ -948,15 +945,11 @@ innRows: [
       'skillXp:specific': { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
       'skillXp:random': { 1: 40, 2: 40, 3: 120, 4: 380, 5: 3500 },
       'skillXp:generic': { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
-      tome: { 1: 40, 2: 120, 3: 380, 4: 1100, 5: 3500 },
-      exalt: { 1: 120, 2: 380, 3: 1100, 4: 3500, 5: 11000 },
       attrTrade: 1100,
       'heal:one': 380,
       'heal:all': 1100,
       rerollAttack: 1100,
       annul: 1100,
-      rerollGender: 40,
-      rerollRace: 40,
     } as Record<string, number | Record<number, number>>,
   },
 

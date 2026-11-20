@@ -34,8 +34,8 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 2. **Values for everything else.**
    - Material Unknowns: today pegged to about one purchase of their tier; re-derive.
    - Recruits: work less wages over the horizon, though recruits grow with training and are limited by manpower.
-   - Items with a rate: tomes and Skill XP from the Training Ground's XP per WP; heals from the merc-weeks of WP lost to an injury.
-   - Items without a rate (raise, add a skill, exalt, annul, the rerolls, the attribute trade): their own values, tuned, as targets for the designer.
+   - Items (D-1097): the ticket items and the Tome are cut (built). Each item gets a level; its value = the easy quest's gold reward at that level. Being set with the designer.
+   - Settled (D-1097): loot drops Material tickets, never relics (a relic only from the Prestige ladder's first relic prize); the Prestige ladder is a bonus outside the loot; events wait for their own rebalance; a merc's XP is not in a budget (thralls' passive XP fine); the combine's value is rolled from the two relics' values.
    - Each value sits inside its rarity's band.
 3. **The rarity formula.**
    - The power -> rarity curve, shared by every source.

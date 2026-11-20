@@ -333,12 +333,12 @@ describe('D-0996: consumable drops, values and the rarity scale', () => {
     expect(makeBoard(s).filter(q => q.difficulty === 'easy' || q.difficulty === 'medium').every(q => !q.itemDrop)).toBe(true);
   });
   it('a consumable\'s gold value is its own number in the data (a half star between its neighbours), shown on its label', () => {
-    const row = P.inventory.gold.tome as Record<number, number>;
-    const a = itemGold({ kind: 'tome', star: 1 }), b = itemGold({ kind: 'tome', star: 3 }), half = itemGold({ kind: 'tome', star: 2.5 });
+    const row = P.inventory.gold['skillXp:specific'] as Record<number, number>, xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
+    const a = itemGold(xp(1)), b = itemGold(xp(3)), half = itemGold(xp(2.5));
     expect(a).toBe(row[1]); expect(b).toBe(row[3]);
     expect(half).toBe(Math.round(Math.sqrt(row[2]! * row[3]!)));
     expect(itemGold({ kind: 'heal', form: 'one' })).toBe(P.inventory.gold['heal:one']);
-    expect(itemLabel({ kind: 'tome', star: 3 })).toBe(`Tome of experience 3★ (Rare, ${row[3]} gold)`);
+    expect(itemLabel(xp(3))).toBe(`Nature XP 3★ (Rare, ${row[3]} gold)`);
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

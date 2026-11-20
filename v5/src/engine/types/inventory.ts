@@ -4,7 +4,7 @@
 import type { SkillName } from '../data/content';
 
 /** D-0967, D-0972: the approved consumables (the Material ones postponed, Chaos and Divine not planned). */
-export type ItemKind = 'raise' | 'addSkill' | 'skillXp' | 'tome' | 'attrTrade' | 'heal' | 'rerollAttack' | 'annul' | 'exalt' | 'rerollGender' | 'rerollRace';
+export type ItemKind = 'raise' | 'addSkill' | 'skillXp' | 'attrTrade' | 'heal' | 'rerollAttack' | 'annul';
 /**
  * A consumable's form: raise random / specific / generic / volatile (specific with `skill`, generic without); Add a skill craft /
  * martial / volatile; Skill XP specific / random / generic; the healing potion one (Rare) / all (Epic). Absent: one form only.

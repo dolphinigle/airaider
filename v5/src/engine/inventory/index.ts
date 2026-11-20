@@ -51,15 +51,11 @@ const FAMILIES: Family[] = [
   { kind: 'skillXp', form: 'specific', tiers: { 1: C, 2: U, 3: R, 4: E, 5: L }, skill: true },
   { kind: 'skillXp', form: 'random', tiers: { 1: C, 2: C, 3: U, 4: R, 5: L } },
   { kind: 'skillXp', form: 'generic', tiers: { 1: U, 2: R, 3: E, 4: L, 5: M } },
-  { kind: 'tome', tiers: { 1: C, 2: U, 3: R, 4: E, 5: L } },
-  { kind: 'exalt', tiers: { 1: U, 2: R, 3: E, 4: L, 5: M } },
   { kind: 'attrTrade', tiers: E },
   { kind: 'heal', form: 'one', tiers: R },
   { kind: 'heal', form: 'all', tiers: E },
   { kind: 'rerollAttack', tiers: E },
   { kind: 'annul', tiers: E },
-  { kind: 'rerollGender', tiers: C },
-  { kind: 'rerollRace', tiers: C },
 ];
 const familyOf = (it: Item): Family | undefined => FAMILIES.find(f => f.kind === it.kind && f.form === it.form);
 
@@ -95,14 +91,10 @@ export function itemName(it: Item): string {
       : it.form === 'volatile' ? `Volatile raise${it.skill ? ` ${it.skill}` : ', any skill'}${st(it.star)}` : `Raise ${it.skill}${st(it.star)}`;
     case 'addSkill': return it.form === 'volatile' ? `Volatile Add a skill${st(it.star)}` : `Add a ${it.form} skill${st(it.star)}`;
     case 'skillXp': return it.form === 'specific' ? `${it.skill} XP${st(it.star)}` : it.form === 'random' ? `Random skill XP${st(it.star)}` : `Skill XP, any skill${st(it.star)}`;
-    case 'tome': return `Tome of experience${st(it.star)}`;
     case 'attrTrade': return 'Attribute trade';
     case 'heal': return it.form === 'all' ? 'Greater healing potion (all injuries)' : 'Healing potion (one injury)';
     case 'rerollAttack': return 'Reroll an attack';
     case 'annul': return 'Annul a skill';
-    case 'exalt': return `Exalt an Unknown${st(it.star)}`;
-    case 'rerollGender': return 'Reroll gender';
-    case 'rerollRace': return 'Reroll race';
   }
 }
 /** Its name with its rarity word and its gold value, as the ladder, the quest card and the notices name it: "Raise Cooking 3★ (Epic, 1100 gold)". */
@@ -119,14 +111,10 @@ export function itemText(it: Item): string {
       : it.form === 'martial' ? `adds a random combat class to a unit with none, ${STAR_NUM(Math.max(1.5, x))} or better: it fights with it`
       : `adds a random skill, ${STAR_NUM(Math.max(1.5, x))} or better, and removes a random other starred skill`;
     case 'skillXp': return `${xp} XP into ${it.form === 'specific' ? it.skill : it.form === 'random' ? 'a random held skill' : 'a skill you pick'} (past its star cap the XP is cut steeply); captives too`;
-    case 'tome': return `${xp} XP for the unit's own level (Morale still gates each level)`;
     case 'attrTrade': return '+1 to one attribute, −1 to another, leaning to even the unit out';
     case 'heal': return it.form === 'all' ? 'heals every injury of one unit' : 'heals one injury you pick';
     case 'rerollAttack': return 'redoes an attack: a new move, mods at the skill\'s star odds and a new name';
     case 'annul': return 'removes a random starred skill (never a common one)';
-    case 'exalt': return `adds one random lean to an Unknown (up to ${P.inventory.maxLeans}) at ${STRENGTH_WORD[exaltStrength(x)]}`;
-    case 'rerollGender': return 'sets a recruit or captive Unknown\'s gender lean to another, Guaranteed';
-    case 'rerollRace': return 'sets a recruit or captive Unknown\'s race lean to another, Guaranteed';
   }
 }
 
@@ -139,8 +127,6 @@ export function xpOf(star: number): number {
   const t = P.inventory.xp, lo = t[Math.max(0, Math.floor(star) - 1)]!, hi = t[Math.min(t.length - 1, Math.ceil(star) - 1)]!;
   return Math.round(Math.sqrt(lo * hi));
 }
-/** Exalt's new lean's strength by its star (P.inventory.exaltStrength by the whole part). */
-const exaltStrength = (star: number): Strength => P.inventory.exaltStrength[Math.min(5, Math.max(1, Math.floor(star))) - 1]!;
 
 // ------------------------------------------------------------ state and draws
 
@@ -248,24 +234,6 @@ function xpRow(m: Merc, k: SkillName, amount: number): { ok: boolean; why: strin
   return { ok: true, why: null, odds: `${k} ${sk.level} → ${after.level}${gained ? ` (+${gained} level${gained > 1 ? 's' : ''})` : ` (+${Math.round(dxp)} XP)`}` };
 }
 
-/** The tome on a merc or thrall, played on a copy: the level it reaches (Morale gating each level), or why it would be wasted. */
-function tomeRow(m: Merc, amount: number): { ok: boolean; why: string | null; odds: string } {
-  if (m.level >= P.roster.maxLevel) return { ok: false, why: 'at the top level', odds: '' };
-  const bar = xpBar(m);
-  if (bar.frozen || (bar.full && !canLevelUp(m))) return { ok: false, why: bar.why, odds: '' };
-  const c: Merc = { ...m }; // the levels played on a copy (canLevelUp reads its level, XP and Morale only)
-  c.xp += amount;
-  while (canLevelUp(c)) { c.xp -= xpToNext(c); c.level++; }
-  c.xp = Math.min(c.xp, xpRoom(c));
-  return { ok: true, why: null, odds: c.level > m.level ? `Lv ${m.level} → ${c.level}, XP ${Math.round(c.xp)}/${xpToNext(c)}` : `XP ${Math.round(m.xp)} → ${Math.round(c.xp)}/${xpToNext(c)}` };
-}
-/** The tome's XP: added, each level taken while Morale allows (the click's levelUp), then the bar holds one full bar (D-0390). */
-function addXp(s: GameState, m: Merc, amount: number, ev: GameEvent[]): void {
-  m.xp += amount;
-  while (canLevelUp(m)) levelUp(s, m, ev);
-  m.xp = Math.min(m.xp, xpRoom(m));
-}
-
 /** The attribute trade's lean (D-0966): raised toward the lowest, lowered toward the highest (rolled attributes, 5 to 15). */
 const raiseW = (v: number): number => (v >= 150 ? 0 : (16 - v / 10) ** P.inventory.attrLean);
 const lowerW = (v: number): number => (v <= 50 ? 0 : (v / 10 - 4) ** P.inventory.attrLean);
@@ -281,9 +249,6 @@ function modOddsText(star: number): string {
   const xs = o.map((p, i) => [i, p] as const).filter(([, p]) => p > 0);
   return `${xs.map(([i]) => i).join(' / ')} mods at ${xs.map(([, p]) => p).join(' / ')}%`;
 }
-
-const ticketNo = (s: GameState, t: Ticket): number => s.roster.tickets.indexOf(t) + 1;
-const ticketWho = (s: GameState, t: Ticket): string => `Unknown #${ticketNo(s, t)}: ${ticketShown(t)}`;
 
 /** Every target of a stack, valid and not: the screens show the valid ones lit and the rest dimmed with the reason. */
 export function itemTargets(s: GameState, key: string): UseTarget[] {
@@ -333,9 +298,6 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
       }
       break;
     }
-    case 'tome':
-      for (const m of units(s, true)) row({ unit: m.id }, whoOf(m), whoOf(m), noCaptive(m) ?? tomeRow(m, xpOf(x)));
-      break;
     case 'attrTrade':
       for (const m of units(s, true)) row({ unit: m.id }, whoOf(m), whoOf(m), { ok: true, why: null, odds: tradeOdds(m) });
       break;
@@ -360,23 +322,9 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
         row({ unit: m.id }, whoOf(m), whoOf(m), ks.length ? { ok: true, why: null, odds: `removes one of ${ks.join(', ')} at random (${pct(1 / ks.length)} each)${m.battle.length ? `; if ${m.battle[0]!.skill} goes, the class falls back` : ''}` } : { ok: false, why: 'no starred skill', odds: '' });
       }
       break;
-    case 'exalt':
-      for (const t of s.roster.tickets) row({ ticket: t.id }, ticketWho(s, t), ticketWho(s, t), (t.leans?.length ?? 0) >= P.inventory.maxLeans ? { ok: false, why: `holds ${P.inventory.maxLeans} leans already`, odds: '' }
-        : { ok: true, why: null, odds: `one random lean added at ${STRENGTH_WORD[exaltStrength(x)]} (${pct(P.tickets.strength[exaltStrength(x)] ?? 0)})${t.kind === 'material' ? '' : `; a skill lean ${STAR_NUM(Math.max(1.5, x))} or better`}; it rolls when opened` });
-      break;
-    case 'rerollGender': case 'rerollRace': {
-      const kind = it.kind === 'rerollGender' ? 'gender' : 'race';
-      for (const t of s.roster.tickets) {
-        if (t.kind === 'material') { row({ ticket: t.id }, ticketWho(s, t), ticketWho(s, t), { ok: false, why: 'a Material: recruit and captive Unknowns only', odds: '' }); continue; }
-        const l = t.leans.find(x => x.kind === kind), others = kind === 'gender' ? GENDERS.filter(g => g !== l?.name) : RACES.filter(r => r !== l?.name);
-        row({ ticket: t.id }, ticketWho(s, t), ticketWho(s, t), { ok: true, why: null, odds: `${l ? `${kindWord(kind, l.name)} becomes` : 'gets'} one of ${others.map(o => kindWord(kind, o)).join(', ')} at random, Guaranteed; it rolls when opened` });
-      }
-      break;
-    }
   }
   return out;
 }
-const kindWord = (kind: string, v: string): string => (kind === 'race' ? raceLabel(v) : v);
 /** The star an attack's mods roll at: its combat skill's, an improvised attack's its skill's (D-0631). */
 const attackStar = (m: Merc): number => (m.battle.length ? m.skills[m.battle[0]!.skill]?.star ?? 1 : m.skills[bestSkill(m)]?.star ?? 1);
 /** Volatile Add's pool: a starred skill it lacks (a combat one only while it holds fewer than two, D-0585). */
@@ -416,46 +364,9 @@ function refreshCombat(s: GameState, m: Merc, r: RngState): void {
 /** A new skill's star (the artifact): the recruit curve with every star below the item's removed (1★: the whole curve), at least the skill's minimum. */
 const newStar = (r: RngState, k: SkillName, x: number): number => Math.max(rollCurve(r, Math.max(1.5, x)), minStar(k));
 
-/** Exalt (the artifact): one random lean of the ticket's kind (P.tickets' shares), not one it holds, at the item's strength. */
-function exaltLean(r: RngState, t: Ticket, x: number): Lean | null {
-  const strength = exaltStrength(x), has = (n: string): boolean => t.leans.some(l => l.name === n);
-  if (t.kind === 'material') {
-    const tp = P.tickets, count = (f: (l: Lean) => boolean): number => t.leans.filter(f).length;
-    const groups = (['Type', 'quality', 'Skill'] as const).filter(g => (g === 'Type' ? count(l => l.kind === 'Type') : g === 'quality' ? count(l => l.star != null) : count(l => l.group === 'Skill')) < tp.materialPerGroup);
-    for (let guard = 0; guard < 20 && groups.length; guard++) {
-      const g = weighted(r, groups, k => tp.materialGroups[k] ?? 0);
-      if (g === 'Type') { const xs = RELIC_TYPES.filter(v => !has(v)); if (xs.length) return { group: 'Trait', kind: 'Type', name: pick(r, xs), strength }; }
-      if (g === 'quality') { const gs = FOUND_GROUPS.filter(q => !t.leans.some(l => l.group === q)); if (gs.length) { const q = pick(r, gs); return { group: q, name: pick(r, QUALITY_VALUES[q]), star: Math.max(1, Math.min(5, Math.floor(x * 2) / 2)), strength }; } }
-      if (g === 'Skill') { const xs = RELIC_SKILLS.filter(v => !has(v)); if (xs.length) return { group: 'Skill', name: pick(r, xs), strength }; }
-    }
-    return null;
-  }
-  for (let guard = 0; guard < 30; guard++) {
-    if (chance(r, P.tickets.skillShare)) {
-      const battle = chance(r, P.tickets.battleShare) && !t.leans.some(l => l.group === 'Skill' && isBattleSkill(l.name));
-      const star = rollCurve(r, Math.max(1.5, x)), pool = (battle ? BATTLE_SKILLS : WORK_SKILLS).filter(k => minStar(k) <= star && !has(k));
-      if (pool.length) return { group: 'Skill', name: pick(r, pool), star, strength };
-      continue;
-    }
-    const kind = weighted(r, ['race', 'gender', 'body'] as const, k => P.tickets.traitKinds[k] ?? 0);
-    if (kind !== 'body') { if (!t.leans.some(l => l.kind === kind)) return { group: 'Trait', kind, name: kind === 'race' ? pickRace(r) : pick(r, GENDERS), strength }; continue; }
-    const axes = BODY_AXES.filter(a => a[0] !== 'Handsome' && !a.some(v => has(v)));
-    if (axes.length) return { group: 'Trait', kind: 'body', name: pick(r, pick(r, axes)), strength };
-  }
-  return null;
-}
-
-/** D-0964: a ticket a consumable was used on loses its pre-roll (its hidden recruit) and rolls when opened; its star and line follow its leans. */
-function retouch(s: GameState, t: Ticket): void {
-  t.leans = sortLeans(t.leans);
-  if (t.kind !== 'material') t.star = unitTicketStar(t.leans);
-  t.text = ticketLine(s, t);
-  if (s.roster.hidden?.[t.id]) delete s.roster.hidden[t.id];
-}
-
 /** Apply one consumable to its target (checked valid); returns the change in words (the reveal). */
 function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: GameEvent[]): string {
-  const m = tg.unit ? unitOf(s, tg.unit) : undefined, t = tg.ticket ? s.roster.tickets.find(x => x.id === tg.ticket) : undefined, x = it.star ?? 1;
+  const m = tg.unit ? unitOf(s, tg.unit) : undefined, x = it.star ?? 1;
   switch (it.kind) {
     case 'raise': {
       const k = tg.skill ?? (pick(r, held(m!)));
@@ -493,11 +404,6 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       const after = m!.skills[k]!.level;
       return `${m!.name}'s ${k} takes ${xp} XP: ${after > before ? `level ${before} → ${after}` : `still ${after}`}`;
     }
-    case 'tome': {
-      const lv = m!.level;
-      addXp(s, m!, xpOf(x), ev);
-      return `${m!.name} takes ${xpOf(x)} XP: ${m!.level > lv ? `Lv ${lv} → ${m!.level}` : `XP ${Math.round(m!.xp)}/${xpToNext(m!)}`}`;
-    }
     case 'attrTrade': {
       const u = m!, upA = weighted(r, ATTRS, a => raiseW(u.attrs[a])) as Attr, dnA = weighted(r, ATTRS.filter(a => a !== upA), a => lowerW(u.attrs[a])) as Attr;
       u.attrs[upA] += 10; u.attrs[dnA] -= 10;
@@ -524,21 +430,6 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       delete u.skills[k];
       refreshCombat(s, u, r);
       return `${u.name} loses ${k}${isBattleSkill(k) ? ` (now ${u.battle[0] ? `fights with ${u.battle[0].skill}` : 'an improvised attack'})` : ''}`;
-    }
-    case 'exalt': {
-      const l = exaltLean(r, t!, x);
-      if (!l) return `${ticketWho(s, t!)}: no lean could be added`;
-      t!.leans = [...t!.leans, l];
-      retouch(s, t!);
-      return `the Unknown gains ${leanText(l)}; it rolls when opened`;
-    }
-    case 'rerollGender': case 'rerollRace': {
-      const kind = it.kind === 'rerollGender' ? 'gender' : 'race', l = t!.leans.find(z => z.kind === kind);
-      const name = kind === 'gender' ? pick(r, GENDERS.filter(g => g !== l?.name)) : pick(r, RACES.filter(v => v !== l?.name));
-      const nl: Lean = { group: 'Trait', kind, name, strength: 'guaranteed' };
-      t!.leans = [...t!.leans.filter(z => z.kind !== kind), nl];
-      retouch(s, t!);
-      return `the Unknown's ${kind} is now ${kindWord(kind, name)}, Guaranteed; it rolls when opened`;
     }
   }
 }
