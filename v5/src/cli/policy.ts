@@ -167,7 +167,8 @@ export const HABITS = {
   captiveMarketWant: 45,  // D-1068: the Captive Market's research once the company keeps thralls (a sensible thrall company buys its captives)
   slaverSlot: 60,         // D-1068: its Trafficker, while the company wants another captive (wantsCaptive)           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
-  brokerWant: 45,         // D-1094 point 25: the Broker's Hall once the Pit stands (the captive pillar: train captives, sell them to requests)
+  brokerWant: 45,
+  pitHallSlot: 72,        // D-1094 point 32 (3): the Pit's Trainer places while the Broker's Hall has requests open (a Trainer's week pays as a quest's): just under the first Work Yard hand         // D-1094 point 25: the Broker's Hall once the Pit stands (the captive pillar: train captives, sell them to requests)
   pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
   masterSlot: 101.5,      // D-0812 point 3 (D-0816): the first Thrall master place (D-1063: as many as Control needs) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120); E-0357: 90 -> 101.5, above prestigeHoldSlot (the staffing's sole-hand rule still keeps a Prestige building's only possible worker on it)
   masterSlotMore: 90,     // E-0357: ... each further place the thralls need ranks here, except in a thrall company ('many': masterSlot for every place); at 101.5 for every player seed 1 lost 5 rungs by week 60 (the masters came off the Prestige buildings)
@@ -1087,7 +1088,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // would idle works the stall while a ticket would have a place (a free room, a free pen) and the gold past the goal's to buy it
   const ticketRoom = (freeRooms(s) > 0 && fitsMine(s, 'merc')) || (freePens(s) > 0 && !HABITS.ignoreOptional); // D-0813: the manpower limit as a full house
   if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : ticketRoom && s.gold > HABITS.premiumWeeks * wages + x.goalGold ? HABITS.traderTicketSlot : 15;
-  if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
+  if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
   if (b === 'Training Ground') return 20;
   return 20;
 }

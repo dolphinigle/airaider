@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, type Lootbox } from '../../engine/index';
+import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, type Lootbox } from '../../engine/index';
 import { starNum } from '../icons';
 
 /** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
@@ -130,7 +130,6 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   useSpeakOnShow(m, say ? faceKey(run.result === 'win' ? 'happy' : 'serious') : null, `${id}:${say}`); // D-0785
   const badges: BadgeSpec[] = [
     ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
-    ...(m && !dead && canLevelUp(m) ? [{ kind: 'level' as const, tip: ['Can level up'] }] : []),
   ];
   const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
   return (

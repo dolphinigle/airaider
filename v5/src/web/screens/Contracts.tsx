@@ -1,14 +1,17 @@
-// Contracts Office (D-0405, D-0409; design/requests.md; ui-language.md, the training-contracts stage): the week's notice board. The
-// head: the Broker's portrait with its 🤝 level, the pay factor (its formula in the tip), this week's takings as stamps with the gold.
-// One parchment notice per offer: the kind's big icon (its rule in the tip), the client as one italic line, what it wants (an icon
-// and a have/need gauge, a skill level, a relic Type and stars, a captive's skill and condition), what it pays, and how to fill it:
-// Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel), the matching relics or captives as tiles
-// (a ghost slot of the ask when none match); a Captive buyer's weeks left as ⏳ pips; ✕ declines. Every number is the engine's
-// (the offer's stamped terms, officePay, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
+// The requests screen (D-1096 point 19: one screen for every request): the Contracts Office's notice board (D-0405, D-0409; design/requests.md)
+// and the Broker's Hall's captive requests (D-1094 points 25 to 35; design/captives.md section 4). The office's head: the pay factor (its
+// formula in the tip), this week's takings as stamps with the gold. One parchment notice per offer: the kind's big icon (its rule in the
+// tip), the client as one italic line, what it wants (an icon and a have/need gauge, a skill level, a relic Type and stars), what it pays,
+// and how to fill it: Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel), the matching relics as
+// tiles (a ghost slot of the ask when none match); ✕ declines. The Hall's head: the asked-level slider (its key number: what an easy
+// request pays at that level), its Effectiveness, the reroll's gold; one card per request: its difficulty, each asked skill and level, the
+// trait, what it pays (gold and loot, plus the captive's worth over the ask), the weeks left as ⏳ pips, the captives that fill it (a tap
+// sells) or could train toward it, ↻ rerolls. Every number is the engine's (the stamped terms, officePay, loanCandidates, relicMatches,
+// requestMatches, requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, officeLines, loanCandidates, officePay, brokerGold, payRule, relicMatches, traitGlyph, unknownValue, dropLabel, dropWords } from '../../engine/index';
-import type { SkillName } from '../../engine/data';
-import type { Choice, GameState, Offer } from '../../engine/types';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicMatches, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, unknownValue, dropLabel, dropWords, brokerEff } from '../../engine/index';
+import { raceWord, type SkillName } from '../../engine/data';
+import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
@@ -26,7 +29,6 @@ const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> 
   supply: { icon: '📦', name: 'Supply', rule: 'Deliver the stock: paid on the spot.' },
   loan: { icon: '🧑‍🔧', name: 'Merc loan', rule: 'A merc with the BASE skill level goes for the whole week (their home Job idles); the fee and the XP come at End week.' },
   relic: { icon: '🏺', name: 'Relic buyer', rule: 'A relic of the Type at the stars or better leaves for good: paid on the spot.' },
-  captive: { icon: '⛓', name: 'Captive buyer', rule: 'A captive with the BASE skill level leaves the pens for good: paid on the spot. It stands for several weeks, so a captive can train toward it at the Training Pit.' },
 };
 const gold = (n: number, tipLines?: string[]) => <Chip size="sm" icon="🪙" n={n} tone="gold" tip={tipLines ?? ['Pays', `${n} gold`]} />;
 /** D-1097 point 14: a request's pay: half its price in gold, the other half its loot (each thing with its rarity word in the tip). */
@@ -38,7 +40,7 @@ const pays = (o: Offer) => (o.kind !== 'loan' && o.pay
 function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   const k = KIND[o.kind], decline = cs.find(c => c.id === `cd${n}`), open = o.status === 'open';
   const pick = (t: 'unit' | 'relic', id: string): Choice | undefined => cs.find(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && (c.cmd as Record<string, unknown>)[t] === id);
-  let want: JSX.Element, get: JSX.Element, fill: JSX.Element | null = null, ready = false;
+  let want: JSX.Element = <></>, get: JSX.Element = <></>, fill: JSX.Element | null = null, ready = false;
   if (o.kind === 'supply') {
     const have = s.stock[o.good] ?? 0, accept = cs.find(c => c.id === `ca${n}`), short = have + 1e-9 < o.qty;
     ready = !!accept;
@@ -90,24 +92,6 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
         })}</span>
         : <Slot state="ghost" size="sm" icon={icon} label="No match at home" tip={['No match at home', `a ${o.type} relic of ${o.star}★ or better`]} />;
     }
-  } else {
-    const icon = <SkillIcon skill={o.skill} />, weeks = buyerWeeks(s, o);
-    want = <>
-      <Chip size="md" icon={icon} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} />
-      {o.cond && <span className="ct-tic" {...tip([o.cond.value, o.cond.kind])}>{traitGlyph(o.cond.kind, o.cond.value)}</span>}
-    </>;
-    get = <>{pays(o)}<Pips n={weeks.left} max={weeks.max} icon="⏳" tip={['Weeks left', `on the board through week ${o.until}`]} /></>;
-    if (open) {
-      const held = captiveMatches(s, o).map(m => ({ m, c: pick('unit', m.id) })).filter(x => x.c), near = captiveNear(s, o), dear = captiveDear(s, o);
-      ready = held.length > 0;
-      fill = <span className="ct-fill">
-        {held.map(({ m, c }) => <PortraitCard key={m.id} m={m} size="sm" name={false} level={baseLevel(m, o.skill as SkillName)} stars c={c} send={send} testid="buyer-fill"
-          tip={[m.name, `${o.skill} ${baseLevel(m, o.skill as SkillName)}`, `Market floor ${captivePrice(m)}`, 'Tap to sell for good']} />)}
-        {!held.length && <Slot state="ghost" size="sm" icon={icon} label="No captive fills it" tip={['No captive fills it', `${o.skill} ${o.level}${o.cond ? `, ${o.cond.value}` : ''}`]} />}
-        {!held.length && near.map(m => <span key={m.id} className="ct-fc"><PortraitCard m={m} size="xs" dim tip={[m.name, `train ${o.skill} to ${o.level} at the Training Pit by week ${o.until}`]} /><span className="ct-fmark" aria-hidden="true">🎯</span></span>)}
-        {dear.map(m => <span key={m.id} className="ct-fc"><PortraitCard m={m} size="xs" dim tip={[m.name, `worth more at the Market (floor ${captivePrice(m)})`]} /><span className="ct-fmark" aria-hidden="true">💰</span></span>)}
-      </span>;
-    }
   }
   const state: NodeState = o.status === 'done' ? 'owned' : o.status === 'declined' ? 'short' : o.status === 'accepted' ? 'current' : ready ? 'ready' : 'short';
   const kindIcon = <span className="ct-kind" tabIndex={0} {...tip([k.name, k.rule])}>{k.icon}<span className="ct-q" aria-hidden="true">?</span></span>;
@@ -125,21 +109,13 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   );
 }
 
-/** The head: the Broker (portrait, 🤝 level), the pay factor, this week's takings as stamps and their gold. */
+/** The head: the pay factor, this week's takings as stamps and their gold. */
 function Head({ s }: { s: GameState }) {
-  const b = s.base.buildings[OFFICE]!, c = s.contracts, brokers = (b.jobs[0]?.workers ?? []).map(id => unitOf(s, id)).filter((m): m is NonNullable<typeof m> => !!m);
-  const out = s.base.output[OFFICE] ?? 0, pay = officePay(s), icon = <SkillIcon skill="Negotiation" />;
-  const taken = (['supply', 'loan', 'relic', 'captive'] as const).filter(k => (c.taken[k] ?? 0) > 0);
+  const c = s.contracts, pay = officePay(s);
+  const taken = (['supply', 'loan', 'relic'] as const).filter(k => (c.taken[k] ?? 0) > 0);
   return (
     <span className="ct-head">
-      {brokers.map(m => (
-        <span key={m.id} className="ct-broker">
-          <PortraitCard m={m} size="xs" tip={[m.name, 'Broker', `Negotiation ${effLevelText(m, 'Negotiation')}`]} />
-          <Chip size="sm" icon={icon} n={`Lv ${baseLevel(m, 'Negotiation')}`} tip={['Negotiation', effLevelText(m, 'Negotiation')]} />
-        </span>
-      ))}
-      <Chip size="sm" n={`+${pay.gold} gold an offer`} tone={pay.eff >= pay.target ? 'ok' : 'plain'}
-        tip={['Pay', payRule(s), brokers.length ? `the Broker's work last week ${r1(out)}: ${brokerGold(s)} gold` : 'a Broker turns work into gold', `${boardSize(s)} notices a week`]} />
+      <Chip size="sm" n={`+${pay.gold} gold an offer`} tone={pay.eff >= pay.target ? 'ok' : 'plain'} tip={['Pay', payRule(s), `${boardSize(s)} notices a week`]} />
       {taken.length > 0 && <span className="ct-stamps" data-testid="taken">
         {taken.map(k => <span key={k} className="ct-stamp" {...tip([`${KIND[k].name} taken`, `${c.taken[k]} this week`])}>{KIND[k].icon}{c.taken[k] > 1 ? `×${c.taken[k]}` : ''}</span>)}
         {c.taken.gold > 0 && gold(c.taken.gold, ['Taken this week', `${c.taken.gold} gold`])}
@@ -148,18 +124,76 @@ function Head({ s }: { s: GameState }) {
   );
 }
 
+const DIFF_ICON: Record<string, string> = { easy: '🟢', medium: '🟡', hard: '🔴', nightmare: '💀' };
+/** One captive request as a card: difficulty, asks, trait, pay, weeks left, who fills it (tap sells) or could train toward it, ↻ reroll. */
+function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }) {
+  const fill = requestMatches(s, r).map(m => ({ m, c: cs.find(c => c.id === `hf${n}u${m.id.replace(/^\D+/, '')}`) })).filter(x => x.c), near = requestNear(s, r);
+  const reroll = cs.find(c => c.id === `hr${n}`), weeks = requestWeeksLeft(s, r);
+  const want = <>{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
+    {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}>{traitGlyph(r.trait.kind, r.trait.value)}</span>}</>;
+  const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${P.broker.mult[r.difficulty]})`])}
+    {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
+    <Chip size="sm" icon="➕" text="its worth" tip={["And the captive's worth", 'over the ask, in gold, when it is sold']} />
+    <Pips n={Math.min(weeks, 12)} max={Math.min(12, Math.max(weeks, Math.ceil(r.weeks * P.broker.leeway)))} icon="⏳" tip={['Weeks left', `${weeks}, through week ${r.until}`]} /></>;
+  const kindIcon = <span className="ct-kind" tabIndex={0} {...tip([`${r.difficulty} request, Lv ${r.level}`, 'A captive with every asked skill leaves the pens for good: its full worth and a bonus.'])}>{DIFF_ICON[r.difficulty] ?? '⚖️'}<span className="ct-q" aria-hidden="true">?</span></span>;
+  return (
+    <div className="ct-notice" data-testid="request" data-difficulty={r.difficulty}>
+      <NodeCard icon={kindIcon} state={fill.length ? 'ready' : 'short'} title={<span className="ct-client" {...tip([r.client])}>{r.client}</span>}
+        effect={<span className="ct-body">
+          <span className="ct-row">{want}</span>
+          <span className="ct-row"><span className="ct-arrow" aria-hidden="true">➜</span>{get}</span>
+          <span className="ct-act"><span className="ct-fill">
+            {fill.map(({ m, c }) => { const p = requestPay(r, m); return <PortraitCard key={m.id} m={m} size="sm" name={false} stars c={c} send={send} testid="request-fill"
+              tip={[m.name, `${p.total} gold in all (${r.pay.gold} + loot + ${p.rest} for its worth over the ask)`, 'Tap to sell for good']} />; })}
+            {!fill.length && <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', 'train one at the Training Pit: Obedience first']} />}
+            {!fill.length && near.map(m => <span key={m.id} className="ct-fc"><PortraitCard m={m} size="xs" dim tip={[m.name, `train it at the Training Pit by week ${r.until}`]} /><span className="ct-fmark" aria-hidden="true">🎯</span></span>)}
+          </span></span>
+        </span>} />
+      {reroll && <span className="ct-x"><IconBtn icon="↻" size="sm" tip={['Reroll', reroll.label]} c={reroll} send={send} /></span>}
+    </div>
+  );
+}
+
+/** The Broker's Hall's part: the asked-level slider and its key number, the Effectiveness, the loot leans, the request cards. */
+function BrokerHall({ s, cs, send }: Cs) {
+  const at = askedLevel(s), top = sliderTop(s), min = P.broker.minLevel, eff = brokerEff(s), leans = cs.filter(c => c.cmd.t === 'brokerLean');
+  const easy = (l: number): number | undefined => (cs.find(c => c.id === `hl${l}`)?.preview as { budget?: number } | undefined)?.budget;
+  return (
+    <div className="ct-hall" data-testid="broker">
+      <h3 className="uh">⚖️ {BROKER}</h3>
+      <div className="ct-tiers">
+        <label className="ct-slider" {...tip(['Asked level', `new requests ask and pay at Lv ${at}`, `up to Lv ${top}, your best merc's level`])}>
+          <span>Asked level <b>{at}</b></span>
+          <input type="range" min={min} max={top} value={at} data-testid="broker-level" aria-label="Asked level"
+            onChange={e => { const c = cs.find(x => x.id === `hl${e.currentTarget.value}`); if (c) send(c); }} />
+        </label>
+        <Chip size="sm" icon="⚖️" n={`+${Math.round(eff * 100)}%`} tip={['Effectiveness', 'raises every new request\'s budget']} />
+        {easy(Math.min(top, at + 1)) != null && <Chip size="sm" icon="🪙" n={`Lv ${at + 1}: ${easy(at + 1)}`} tip={['An easy request one level up', `pays about ${easy(at + 1)} gold for the ask`]} />}
+        <Chip size="sm" icon="↻" n={P.broker.reroll} tip={['A reroll', `${P.broker.reroll} gold: a new request next week`]} />
+      </div>
+      {brokerTargeting(s) && leans.length > 0 && <div className="row" data-testid="broker-leans">{leans.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind={(c.preview as { on?: boolean }).on ? 'small' : 'small go'} title={c.label}>{(c.cmd as { kind: string }).kind}</ChoiceBtn>)}</div>}
+      <div className="ct-board">{openRequests(s).map(({ r, n }) => <RequestCard key={r.id} s={s} cs={cs} send={send} r={r} n={n} />)}</div>
+      {!openRequests(s).length && <p className="note">⚖️ No requests: they come once the pens (the Prison) stand.</p>}
+    </div>
+  );
+}
+
 export function Contracts({ s, cs, send }: ScreenProps) {
-  const b = s.base.buildings[OFFICE];
-  if (!b) return <section className="screen ct" data-testid="contracts"><ScreenHead title="Contracts Office" cs={cs} send={send} /><p className="note">🔒 {closedReason(s)}</p></section>;
+  const b = s.base.buildings[OFFICE], hall = !!s.base.buildings[BROKER];
+  if (!b && !hall) return <section className="screen ct" data-testid="contracts"><ScreenHead title="Requests" cs={cs} send={send} /><p className="note">🔒 {closedReason(s)}</p></section>;
   const c = s.contracts;
   return (
     <section className="screen ct" data-testid="contracts">
-      <ScreenHead title="Contracts Office" cs={cs} send={send} right={<Head s={s} />} />
-      <div className="ct-tiers" data-testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">{l}</p>)}</div>
-      <WorkDoes s={s} name={OFFICE} />
-      {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}
-      <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
-      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open']} />
+      <ScreenHead title="Requests" cs={cs} send={send} right={b ? <Head s={s} /> : undefined} />
+      {b && <>
+        <h3 className="uh">📜 {OFFICE}</h3>
+        <div className="ct-tiers" data-testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">{l}</p>)}</div>
+        <WorkDoes s={s} name={OFFICE} />
+        {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}
+        <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
+      </>}
+      {hall && <BrokerHall s={s} cs={cs} send={send} />}
+      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open', 'brokerFill', 'brokerReroll', 'brokerLevel', 'brokerLean']} />
     </section>
   );
 }

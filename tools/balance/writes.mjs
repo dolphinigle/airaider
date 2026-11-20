@@ -65,17 +65,14 @@ export function writes(D, C) {
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
     // ---- mercs
     { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
-    { path: 'roster.questXp', value: D.questXp, cite: `${doc('time')}: a quest's XP = a home worker's week x its multiplier / the easy one's (Lv 1-3 last LEVEL_WEEKS 1, 2, 4 weeks, D-1079)` },
-    { path: 'roster.questXpPerLevel', value: D.questXpPerLevel, cite: `${doc('time')}: as a home worker's XP (WORK_XP_PER_LEVEL)` },
-    { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week (Lv 1-3 by LEVEL_WEEKS, D-1079)` },
-    { path: 'roster.skillXpToNext', value: D.skillXpToNext, cite: `${doc('time')}: weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level` },
+    // D-1094, D-1096 (captives.md section 1, build agent 2): the skill XP table's WP(L) is the key table's Merc WP (the Defiance row's numbers);
+    // organic skill XP reads the key table's weeks at each level (D.weeks). Character XP, the Trainee XP and the old skill bar are gone
+    { path: 'roster.mercWp', value: [0, ...D.thralls.defiance], cite: `${doc('key-table')}: the key table's Merc WP by level, base x (1 + the row's Effectiveness) (D-1094 point 30; index 0 unused)` },
+    { path: 'roster.levelWeeks', value: [0, ...D.weeks.slice(0, T.MAX_LEVEL - 1).map(r2)], cite: `${doc('time')}: the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)` },
     { path: 'roster.wagePerW', value: D.misc.wagePerW, cite: `${doc('misc')}: wages about ${Math.round(T.WAGE_SHARE * 100)}% of progress at the T2 middle level` },
     { path: 'roster.wagePerLevel', value: 0, cite: `${doc('misc')}: the wage follows base work alone` },
-    { path: 'roster.traineeXp', value: D.misc.traineeXp, cite: `${doc('misc')}: merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys, a level +INCREMENT base WP (D-1055)` },
     { path: 'roster.healFee', value: D.misc.healFee, cite: `${doc('misc')}: an injury's treatment, ${Math.round(T.HEAL_WEEKS * 100)}% of a merc's week: base (1 - INCREMENT), perLevel INCREMENT of it (D-1055)` },
     { path: 'food.fedShare', value: D.morale.fedShare, cite: `${doc('misc')}: fed = 1 / BASIC_NEEDS of the Food (Drink) item (one basic need of the Lv 1 row's five)` },
-    { path: 'training.xpPerWp', value: D.misc.trainXpPerWp, cite: `${doc('misc')}: skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys, a skill level +INCREMENT base WP (D-1055)` },
-    { path: 'captives.xpPerWp', value: D.misc.trainXpPerWp, cite: `${doc('misc')}: as the Training Ground` },
     { path: 'forge.need', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1)` },
     { path: 'forge.traits.Blessed', value: { ...P0.forge.traits.Blessed, morale: T.OLD_MORALE_POINTS.blessed * D.misc.traitScale, terror: T.OLD_MORALE_POINTS.blessed * D.thralls.oldPoint }, cite: `${doc('misc')}: old Morale points x${D.misc.traitScale} (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x${D.thralls.oldPoint} (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic)` },
     // ---- quests, the office, the Market
@@ -93,7 +90,6 @@ export function writes(D, C) {
     { path: 'captives.defiance', value: [0, ...D.thralls.defiance], cite: `${doc('morale')}: a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)` },
     { path: 'loot.easyReward', value: Array.from({ length: T.MAX_LEVEL }, (_, i) => Math.round(quest('easy', i + 1).budget * T.WP_TO_GOLD)), cite: `D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to ${T.MAX_LEVEL}: an item's value is this at its level (the paper's quest('easy', L))` },
     { path: 'quest.unknownKinds', value: D.unknownKinds, cite: `${doc('quests')}: the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057` },
-    { path: 'quest.thrallSell', value: { ...P0.quest.thrallSell, perLevel: T.UNKNOWN_PER_LEVEL }, cite: `${doc('misc')}: a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)` },
     { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level = 1 + worldPerRung x rungs, never under the squad's level` },
     { path: 'quest.worldPerRung', value: D.misc.worldPerRung, cite: `${doc('misc')}: the game's rungs spread over its levels` },

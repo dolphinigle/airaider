@@ -133,3 +133,8 @@
 @media (max-width: 700px) {
   .tg-x::before { content: ''; position: absolute; inset: -8px; }
 }
+
+/* D-1096 point 40: one trainee, its Trainer places around it */
+.tg-trainee { display: inline-grid; justify-items: center; gap: var(--s1); padding-right: var(--s3); border-right: 1px solid var(--hair); }
+.tg-trainer { align-content: start; }
+.tg-tic.tg-big { display: grid; place-items: center; width: var(--face-sm, 48px); height: var(--face-sm, 48px); font-size: var(--i-lg, 28px); line-height: 1; }

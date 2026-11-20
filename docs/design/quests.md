@@ -7,7 +7,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 ## Beside the quest: the Contracts Office board (D-0405, D-0428)
 
-The [Contracts Office board](requests.md) holds the weekly offers beside the one big quest: Supply, Merc loan, Relic buyer and Captive buyer (D-0405, D-0418, D-0428). Thrall loans, competitions, prisoner loans and War Room leanings stay cut (D-0390 point 5, D-0405, D-0428). [Training](training.md) records the trainer/student rows, the captive skill lessons and the real/effective-unit-level and independent-skill rules (D-0389, D-0405, D-0428). Required result flavor remains in the existing weekly report. Factions after v5; rejected types stay rejected.
+The [Contracts Office board](requests.md) holds the weekly offers beside the one big quest: Supply, Merc loan and Relic buyer (the Captive buyer went to the Broker's Hall, captives.md; D-0405, D-0418, D-0428). Thrall loans, competitions, prisoner loans and War Room leanings stay cut (D-0390 point 5, D-0405, D-0428). [Training](training.md) records the trainer/student rows, the captive skill lessons and the real/effective-unit-level and independent-skill rules (D-0389, D-0405, D-0428). Required result flavor remains in the existing weekly report. Factions after v5; rejected types stay rejected.
 
 ## The board
 

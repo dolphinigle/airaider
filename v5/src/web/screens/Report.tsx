@@ -13,7 +13,7 @@ import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { LEVEL_LESSON, NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, qualityText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, qualityText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -44,7 +44,6 @@ const positive = (o: Record<string, number>) => Object.entries(o).filter(([, n])
 /** What a Job that makes no goods did, as an icon chip with the line in its tip (the text UI's report says the same). */
 function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; text?: string; tone?: Tone; tip: string[] } | null {
   if (w.note === 'patient') return { key: 'patient', icon: '🛌', tip: ['Patients', 'resting in the Infirmary (healing)'] };
-  if (w.note === 'lesson' && w.skill === LEVEL_LESSON) return { key: 'lesson-level', icon: '🚩', tip: ['Level lesson', `reaches Lv ${w.target ?? '?'}`] }; // the designer, 2026-11-20
   if (w.note === 'lesson') return { key: `lesson-${w.skill}`, icon: w.skill ? <SkillIcon skill={w.skill} /> : '🎓', tip: ['Lesson', `learns ${w.skill}`] }; // D-0405
   if (w.note === 'trainee') return { key: 'trainee', icon: '🎓', tip: ['Trainees', 'training'] };
   if (w.building === 'Training Ground') return { key: 'teach', icon: '🎓', tip: ['Training Ground', 'teaches its students'] };
@@ -132,7 +131,7 @@ function sceneOf(s: GameState, m: Merc, ready: Set<string>): Scene | null {
   if (m.joined === r.week) return { kind: 'joined', unit: u, act: 'walk', text: 'joined this week' };
   if (x?.did === 'quest') return { kind: 'quest', unit: u, act: r.quest?.outcome === 'win' ? 'celebrate' : 'hurt', text: r.quest ? `${OUTCOME[r.quest.outcome] ?? r.quest.outcome}: ${r.quest.title}` : 'on the quest' };
   if (w?.note === 'patient') { const n = m.injuries.length; return { kind: 'heal', unit: u, act: 'rest', building: w.building, text: `healing in the ${w.building}${n ? ` · ${n} ${n > 1 ? 'injuries' : 'injury'} left` : ''}` }; }
-  if (w && (w.note === 'lesson' || w.note === 'trainee')) return { kind: 'train', unit: u, act: 'serious', building: w.building, text: w.skill === LEVEL_LESSON ? `Level lesson: Lv ${w.target ?? '?'}` : w.skill ? `learns ${w.skill}` : `trains at the ${w.building}` };
+  if (w && (w.note === 'lesson' || w.note === 'trainee')) return { kind: 'train', unit: u, act: 'serious', building: w.building, text: w.skill ? `learns ${w.skill}` : `trains at the ${w.building}` };
   if (w && !w.note && !positive(w.made).length && NEED_OF[w.building]) return { kind: 'serve', unit: u, act: 'work', building: w.building, text: `serves ${NEED_OF[w.building]} at the ${w.building}` };
   if (w && !w.note && positive(w.made).length) return { kind: 'work', unit: u, act: 'work', building: w.building, text: `at the ${w.building}`, made: positive(w.made) };
   if (w && !w.note) return { kind: 'work', unit: u, act: 'work', building: w.building, text: `works at the ${w.building}` }; // a Job that makes no goods (Prestige, a service)

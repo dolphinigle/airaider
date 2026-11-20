@@ -91,7 +91,7 @@ export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyRarity, drawTier, drop
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
-export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
+export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
 export { EVENTS, KEY_EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';

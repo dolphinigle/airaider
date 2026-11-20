@@ -1,9 +1,12 @@
 # Training and progression
 
-> **Being reworked (2026-11-20, D-1094, not built):** [captives.md](captives.md) replaces this page's levels and XP (a unit's level becomes its top skill; character XP and the Level lesson go), its lessons (a Trainer to a trainee, a second Trainer at an upgrade, 10 XP a WP, D-1096) and the Training Pit (Obedience trained by Intimidation) once built.
-
-
-**Amended by [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) (XP cap, build order). Consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** Read it before implementing; older rolled-Docile/unit-level-removal drafts are superseded. **Trainer rows and student places are built (D-0414, overnight run Job 3). Captive skill lessons at the Training Pit and the captive-to-thrall upgrade are accepted by [D-0428](../decisions/D-0428-captives-are-free-stock-in-pens-that-train-skills-sell-to-bu.md) and built in stage S4 (readings [D-0434](../decisions/D-0434-captive-build-readings-s4-pens-in-the-captives-yard-gated-ca.md): 2 seats, 30 XP a WP of the Pit's output, a 50-gold fee, all placeholders); D-0389's Docile and prisoner parts are superseded.** This page is the short current spec; exact tuning/defaults are separated in the decision.
+> **Built 2026-11-22 (D-1094, D-1096; build agent 2): [captives.md](captives.md) sections 1 to 3 are the rule.** In short:
+> - **Levels:** a unit's level is its highest skill level (Obedience not counted); its XP bar is that skill's. Character XP, the level-up click, the Level lesson (D-1093) and the Pit's Trainee Job are gone. Morale (Terror) caps every skill at the level it supports; a captive's and a thrall's Obedience caps them too.
+> - **The skill XP table:** XP to reach Lv L = w(L) × 10 × (WP(L) − WP(1)), WP the key table's Merc WP (`P.roster.mercWp`), w(L) a lesson's weeks (`P.training.lessonWeeks`: 1 + (L − 1)/20 below Lv 11, 3 + (L − 11)/10 from it). 1 skill XP = 1 gold.
+> - **Organic skill XP:** a week of a Job gives the skill it works the bar at the unit's level ÷ the key table's weeks there (`P.roster.levelWeeks`); a quest its skills used `P.quest.mult[d] / P.quest.mult.easy` weeks of it (by the share of the line passed, split over the skills); a loan one week.
+> - **Lessons (one rule, both buildings):** the Training Ground (a merc) and the Training Pit (a captive or a thrall) each take ONE trainee; a Trainer place, a second at the tier-3 "Trainer slot" upgrade. Each Trainer has its own lesson (a skill, a target), works at the skill it teaches (the Pit's Obedience on Intimidation), gives 10 skill XP a point of its work and stops at its own level in it; two Trainers' XP adds. Captives and thralls never learn Intimidation. Pit lessons are set on the Pens. Choice ids: `tn tp tx tt tov` (Training Ground), `pn pp px pt pov` (the Pit).
+>
+> The sections below are the older rules, kept as history.
 
 ## Real level, EXP and effective HP
 

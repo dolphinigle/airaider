@@ -45,6 +45,8 @@ export const openRequests = (s: GameState): { r: BrokerRequest; n: number }[] =>
 export const sliderTop = (s: GameState): number => Math.max(P.broker.minLevel, ...s.roster.mercs.map(m => m.level));
 /** The asked level new requests take: the slider, held to its range. */
 export const askedLevel = (s: GameState): number => Math.max(P.broker.minLevel, Math.min(sliderTop(s), s.broker?.level ?? P.broker.minLevel));
+/** The Hall's Effectiveness (0.5 = +50%): what raises every new request's budget. */
+export const brokerEff = (s: GameState): number => buildingEff(s, BROKER);
 /** Reward targeting runs (the Hall's tier-2 upgrade, D-1094 point 25). */
 export const brokerTargeting = (s: GameState): boolean => runs(s, BROKER_TARGET);
 

@@ -234,7 +234,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
   const ownTip = ['Own Morale', 'after this week',
     ...mp.traits.map(t => `${t.name} ${sg(t.v)}`), Math.abs(mp.relic) >= 0.05 ? `room relic ${sg(mp.relic)}` : null,
     ...mp.unmet.map(x => `no ${x.need} ${sg(x.v)}`)]; // D-0546
-  const lv = findChoice(cs, 'levelUp', c => c.unit === m.id), open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
+  const lv = undefined, open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const gateTip = [
     'Morale', `now ${num(g.morale)} → ${num(g.projected)} after this week`,
     g.need != null ? `Lv ${g.level + 1} needs ${num(g.need)}` : 'top level',

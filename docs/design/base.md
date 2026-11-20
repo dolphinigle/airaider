@@ -54,15 +54,16 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Morale | Dormitory | none | 5 rooms |
 | Captives | Prison | none | 5 cells, one thrall each (D-0428; the dorms' table, D-0852, E-0357); the pens, 4 captives (+4 a tier, sketch; D-1063: moved here from the Yard) |
 | Captives | Captive Yard | Warden (Intimidation to break, Negotiation to win over, 1; mercs only) + Captive (one captive from the pens; captives only); both none until its tier-1 Interrogation Room upgrade (D-0857) | the thralls' Wellbeing: herbs, linen, with nobody in it (D-1063) |
-| Captives | Captive Market | Trafficker (Negotiation, 1; mercs only; included with Build; D-1068; the designer: "rename Slaver to Trafficker.") | one captive Unknown for sale each week at its sale value; opens selling captives and the Captive buyers |
+| Captives | Captive Market | Trafficker (Negotiation, 1; mercs only; included with Build; D-1068) | one captive Unknown each staffed week, free; its Effectiveness the ticket's increased rarity (D-1095, D-1099 point 5); opens selling captives at half their worth |
+| Captives | Broker's Hall | none (D-1094 point 35) | the captive requests' board: two requests at the start, the War Room's ladder; pays a captive's full price and a bonus, half gold half loot ([captives.md](captives.md) section 4) |
 | Captives | Torture Chamber | Thrall master (Intimidation, unlimited; mercs only) | Control (D-1063) |
 | Captives | Thrall Mess | none | the thralls' Food: vegetables, water (D-1063) |
 | Captives | Discipline Yard | none | the thralls' Discipline: wood, flax (D-1063) |
 | Quest | War Room | none | quest quality; reward targeting at T2 |
 | Quest | Inn | Recruiter (Leadership, 1; mercs only, D-0845; included with Build, D-0349) | recruit tickets each week |
-| Quest | Contracts Office | Broker (Negotiation, 2; mercs only, D-0845; slot 2 at T3; D-0405, D-0418, built; unlocked by research) | a board dealt with no Broker (D-0508; the office's Effectiveness raises the pay and the Broker's work is paid as gold, D-1019, D-1035): Supply, Merc loan, Relic buyer, Captive buyer (D-0428, D-0434); D-0644: as built 1 Supply of tier-1 goods a week, each tier step more offers, dearer goods and the other kinds ([requests.md](requests.md)) |
-| Quest | Training Ground | Trainer slots (Leadership, up to 3; mercs only, D-0845), each with attached Student places (1, upgrade "Student place 2" makes 2) (D-0405, D-0414; built) | XP for students |
-| Quest | Training Pit | Trainer (Intimidation, 1; mercs only, D-0845) + Trainee (thralls only, 2) | XP for trainees; skill lessons for captives (D-0428) |
+| Quest | Contracts Office | none (D-1096 point 38) | a board dealt each week (D-0508; the office's Effectiveness raises the pay, D-1019): Supply, Merc loan, Relic buyer; D-0644: as built 1 Supply of tier-1 goods a week, each tier step more |
+| Quest | Training Ground | Trainer (works at the skill it teaches; 1, a second at tier 3; mercs only) (D-1094 point 36a, D-1096 point 40) | one merc trainee's lessons, 10 skill XP a point of each Trainer's work ([captives.md](captives.md) section 3) |
+| Quest | Training Pit | Trainer (works at the skill it teaches, Obedience on Intimidation; 1, a second at tier 3; mercs only) (D-1096 points 22, 40) | one captive or thrall trainee's lessons ([captives.md](captives.md) section 3); the Trainee Job is gone |
 | Quest | Market | Trader (Negotiation, 1; mercs only, D-0845; the place opens at tier 2, D-0780) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
 | Quest and other | Warehouse | none (no staff, no relic slot, no gold levels; D-0968, built D-0976) | its Effectiveness divides every decay rate (× 1 / E); +10% a tier step; Guild Vaults (its repeatable T4 research); the relic combinator at T3; opens the Inventory ([currency.md](currency.md)); research a root in the Prestige tab, built at the tier-2 price |
 | Quest and other | Forge | Forger (the skill the ordered Type reads, 1, never more; D-0802, D-0803) | one Material place; a relic as the week ends; no toggles, one named upgrade a tier ([forge.md](forge.md)) |

@@ -191,7 +191,7 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
         {list.length ? list.map(m => (
           <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)} sortKey={sort}
             f={{ row: facts.rows.get(m.id), ready: facts.ready.has(m.id), blocked: facts.blocked.get(m.id), leaving: facts.leaving.get(m.id),
-              lv: findChoice(cs, 'levelUp', c => c.unit === m.id) }} />
+              lv: undefined }} />
         )) : <span className="tray-none">✓ {none}</span>}
       </div>
       <div className="trayp-ctl" data-testid="tray-ctl">
