@@ -68,7 +68,7 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - A request's budget copies a card's: the ask's WP (the XP to the asked levels at the rate) x the difficulty's multiplier x (1 + the building's Effectiveness). The asked part of the captive is paid at that budget and the rest of the captive at its full price, so the bonus over the full price is (multiplier - 1) x the ask's value, as a quest's surplus is (this answers point 22's question; the designer's 1,500 example is then the ask's whole pay).
     - The two differences: a request stands several weeks (as the nightmare quest stands), and the player pays gold to have it replaced on next week's board.
     - Superseded by this: point 20's free dismiss (now paid), point 21's second request at tier 3 (the board and its ladder instead), point 23's single difficulty upgrade at tier 2 (the ladder instead).
-26. The level slider stays (the designer, 2026-11-20, on point 25's world-level reading): "asked level should follow a slider player set." A request's asked levels follow the player's slider (point 21), not the world level; the rest of point 25 holds.
+26. The level slider stays (the designer, 2026-11-20, on point 25's world-level reading): "asked level should follow a slider player set." A request's asked levels follow the player's slider (point 21), not the world level; the rest of point 25 holds. Its top (the designer, 2026-11-20): "(with sensible maximum, e.g, maximum is max of any merc level)": the slider goes up to the highest level among the player's mercs (Claude's reading: their level, as the Pit's cap reads the Trainer's).
 
 ## Consequences
 
