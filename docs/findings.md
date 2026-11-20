@@ -154,6 +154,7 @@ Rules:
 - **Read a squad's fighting level as its mean strength, not its mean level.** A Lv 6 third fighter pulled the board from Lv 9 to Lv 7. (E-0039)
 - **A fresh auditor that recomputes the trace by hand catches what `--check` cannot.** In the thrall pass the paper summed and `--check` was clean, yet the audit found a peg check modelling a Torture Chamber state the engine never reaches (the row's Effectiveness already holds the toggles' net), a merc-sized thrall ration, nodes priced below their building's tier, and a relic reading the pre-hull Morale table. Each fix went into the formula, none into a number. (E-0378, D-1065)
 - **Count every node no earlier than its building's build tier.** 22 nodes of T2 and T3 buildings sat in the T1 purchase count (and in the engine's T1 price), slowing T1 by 14 phantom purchases. (E-0378, D-1065)
+- ****Roll rarity first and let it gate the pool; keep quantity and rarity as separate levers.** Path of Exile (3.30, PoE 2) rolls a drop's rarity first and lets it decide which pools it may come from; Diablo 2's nested treasure classes (picks, a weighted end, fall-through a tier down, level bands) are the closest match to a budgeted reward table.** (E-0381)
 
 ## Doesn't work
 
