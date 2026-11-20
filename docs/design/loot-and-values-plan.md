@@ -33,7 +33,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
    - A captive's price = the XP its skills hold x 10/7, plus its stars' worth. Open: a star's own worth (Claude's lean: the work it saves under the star cap).
    - Relics: Claude proposes levels like skills, raised by the Forge's work, the effect by level fitted to RELICS / RELIC_ANCHORS. Open: the designer's yes.
    - The designer's answer (D-1094 points 6-14): the Level lesson is merc-only; captive training and selling is the third economy pillar; recruit and captive tickets are cheap in gold and rare by star (1★ Common, 4★ Epic); price by skill levels, with stars mattering through the caps; Terror raises a captive's maximum level; the Captive Market buys at about 1/2; the profit is captive orders; the XP rates are re-tuned after; relics wait.
-   - Next: captive orders, concept page https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj. An order pays the captive's full price plus a bonus (point 15). A merc Trainer teaches a captive only up to its own level (point 16, built). The bonus is set by the ask: (oomph - 1) x the asked skill's value at the asked level, the oomph from a table like the quest multipliers (point 19). Orders live in a new building (point 17). The bonus and the rates are derived from the key table later (point 18). Open: the building's name and unlock.
+   - Next: captive orders, concept page https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj. An order pays the captive's full price plus a bonus (point 15). A merc Trainer teaches a captive only up to its own level (point 16, built). The bonus is set by the ask: (oomph - 1) x the asked skill's value at the asked level, the oomph from a table like the quest multipliers (point 19). Orders live in a new building (point 17), where the player picks the difficulty (higher asks more, pays a higher oomph) and each week dismisses the request or keeps it; the cycle is one captive sold every several weeks (point 20). The bonus and the rates are derived from the key table later (point 18). Open: the building's name and unlock.
    - When it is settled, the thrall sale, the forge's cost, the combine cost, the XP items and the Material Unknowns follow.
 2. **Values for everything else.**
    - Material Unknowns: today pegged to about one purchase of their tier; re-derive.
@@ -63,7 +63,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## Open calls (ask the designer, in order)
 
-- Step 1: what sets an order's difficulty (its oomph row); the orders building's name and unlock; relics after captives.
+- Step 1: what each difficulty asks; requests held at once; the orders building's name and unlock; relics after captives.
 - Step 3: gold and materials inside or beside the rarity roll; each source's power.
 - Step 5: the box's swing shape; where boxes come from.
 - Elsewhere: showing a card's odds (Monster Hunter style); an item row's maximum budget.
