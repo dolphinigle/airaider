@@ -95,6 +95,11 @@ The designer, verbatim (2026-11-21): "skipp XP should probably grant more XP" / 
 
 26. **A Skill XP item should hold more XP than its value: about 5 to 10 times** (pending the designer's answer on captives: at 1 skill XP = 1 gold in a captive's price, D-1094 point 4, an item used on a captive would sell for 5 to 10 times its value).
 
+The designer, verbatim (2026-11-21): "so for skipp XP items it should work differently:" / "skill XP item random are all uncommon. skill XP generic are all Rare. which one is given depends on the budget, it picks the highest one."
+
+27. **A Skill XP item's rarity is fixed by its form, not its star**: the random form is Uncommon at every star, the generic form Rare at every star.
+28. **Its star is picked by the budget**: once a Skill XP item is drawn, it is the highest star whose value fits the budget left.
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
