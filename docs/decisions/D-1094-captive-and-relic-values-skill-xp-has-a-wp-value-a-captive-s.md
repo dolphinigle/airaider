@@ -56,6 +56,12 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - The difficulty is a slider over the request level, on roughly the unit-level scale: the asked skill level follows it, and a higher level pays a higher oomph.
     - The building shows one request. From its tier 3 it shows two; the second is harder and may ask for two skills, a specific trait and the like.
 22. The bonus formula (the designer, 2026-11-20): "bonus formula is something like: amount of XP required to get the requested skill to the requested level multiplierd by the multiplier (say multipieri s 1.5x and the xp requiess 100 wp, then its 1500)." The bonus = the WP the XP table needs to bring the asked skill to the asked level (from Lv 1, as a function of the ask, not of the captive's own level) x 10 gold x the multiplier: 100 WP at 1.5x = 1,500 gold. Point 19's example ("nature 4 value is 100 gold ... oomph is 2x, then the bonus is 100g") read as (oomph - 1) x the value; this one reads as the multiplier x the value. Asked of the designer, 2026-11-20: which one holds.
+23. Difficulty, a T2 upgrade (the designer, 2026-11-20): "on T2, there should be a new upgrade that enables a new option for finding captive requests: DIFFICULTY. bay default its the easy difficulty. medium difficulty may ask for two skills. Hard can ask for traits. nightmare asks for very specific units -- mirroring quests." Claude's reading:
+    - A named upgrade at the orders building's tier 2 opens a difficulty choice; before it, every request is easy.
+    - Easy asks one skill; medium may ask two skills; hard can ask a trait; nightmare asks a very specific unit (several of these at once).
+    - It mirrors quests, so each difficulty takes a row of the oomph table (as the quest multipliers 1.75 / 2 / 2.25 / 2.5x), while the slider's request level sets the asked levels and so the ask's value. Both raise the reward.
+    - Point 21's harder second request from T3 is read as a second request place; its shape now comes from the difficulty.
+24. The multipliers (the designer, 2026-11-20): "multiplier as starting point just mirror quest multiplier". The starting rows are the quest multipliers: easy 1.75, medium 2, hard 2.25, nightmare 2.5x (P.quest.mult).
 
 ## Consequences
 
