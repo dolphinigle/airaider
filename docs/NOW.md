@@ -6,7 +6,7 @@
 
 ## In flight
 
-- **Loot and rarity concept (2026-11-20, concepts only, nothing built; more designer feedback next).** D-1088 built (drops in kind at a discount). Concept records, verbatim: D-1089 (the quest drop table on one rarity system), D-1090 (the Inn is an outlier), D-1091 (accepted: the Inn's and Captive Market's gold slider, the ticket value primary), D-1092 (one loot system; loot +-10%; the loot box, worth up to budget / 0.8). Research E-0381. Pages: https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ (drop table), https://claude.ai/artifact/VwrCiT7wv5emkjL8F9FFcV (loot; its box-multiplier wording to fix per D-1092 2c'). Open calls listed on the loot page; paper fit scripts in the session scratchpad (pull16.mjs, rarity2.mjs).
+- **The loot and values rework (2026-11-20, concepts with the designer; nothing past D-1088 built).** The plan, its settled rulings, its order and its open calls: [design/loot-and-values-plan.md](design/loot-and-values-plan.md) (D-1088 to D-1092, E-0381). Now at step 1: value captives and relics (proposed: worth = the weekly work a lasting thing adds x a payback horizon x 10; the horizon is the designer's).
 
 - **The thrall rework is built and balanced on paper (E-0378, 2026-11-19; D-1063, D-1064, D-1065); the designer playtests a NEW GAME next.** It sits on top of balance pass 1 round 6 (E-0376, D-1045 to D-1062: the whole game Lv 1-21 derived on paper).
   - Built: the Prison (cells and pens), the Torture Chamber (unlimited Thrall masters, Control = 4 x their WP at its Effectiveness against the thralls' Defiance, toggles hides / iron / spirit essence), the Thrall Mess, the Discipline Yard and the Captive Yard (Food / Discipline / Wellbeing, 2/4/4/4 items); both UIs; the auto-player staffs masters to Control.
@@ -16,6 +16,8 @@
   - Two fresh audits; every fix in the formula. 974 tests pass, 71 `it.skip` from pass 1. **The method's hard rules** (balance.md section 0): derive, no guesswork, no benching, failures reproduced on paper, rulings verbatim.
 
 ## Next
+
+- **First: the loot and values rework,** step by step per [design/loot-and-values-plan.md](design/loot-and-values-plan.md).
 
 0. **E-0380 done (D-1087): quests pay half gold, half varied slots; decay in the table; recruits at Lv 1 with the Training Ground's Level lesson; recruit and captive worth from the Inn.** The designer's NEW GAME playtest next; open items in E-0380's verdict (the Morale drop, the 40% example, four skipped tests).
 1. **The auto-player against the paper's opening (D-1079):** it sits at Lv 2 for 30 weeks on six seeds (Morale: a second need building waits on gold); set the paper walkthrough beside it week by week and fix the habits; two policy-winter tests are skipped for it. **The designer's playtest of a NEW GAME** goes on meanwhile. After it, debug the auto-player's lag (seed 3 about a level behind the paper at week 15; the designer: "you can debug the lag once you done balancing and i playtest it").
