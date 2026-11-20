@@ -103,6 +103,12 @@ The designer asked for the main loot page ("create an artifact OR update the ite
 
 15. **Mythic++'s base odds are 0.0005%** (Mythic 0.0095% and Mythic+ 0.0064% unchanged, so the Mythic word is 0.0164%). The fit re-solved (the thresholds exact, hard's Legendary 1.000%): the base words 60.04 / 26.82 / 10.10 / 2.690 / 0.3333 / 0.0164%; the other tiers as point 14. Nightmare's Mythic is now 0.148% a draw; easy, medium and hard unchanged.
 
+On the catalogue's goods (Claude had proposed T1 Common, T2 Uncommon, T3 Rare, T4 Epic), the designer, verbatim:
+
+> "change coal fish etc to common+, clay etc to uncommon, t4 to uncommon+"
+
+16. **A good's rarity is by its tier**: T1 Common, T2 Common+, T3 Uncommon, T4 Uncommon+.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
