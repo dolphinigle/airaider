@@ -94,6 +94,7 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - The natural pace holds: the Job skill gains point 30's organic XP (its bar / the key table's weeks at the level), so a working merc reaches each level when it does today.
     - A captive gets a level too (its top skill); its price stays by its skills.
 34. The name (the designer, 2026-11-20): "broker hall is fine. ok propose job name and toggleables." The request building is the Broker's Hall.
+35. The buildings settled (the designer, 2026-11-20): "broker hall should useE: T2 oil, T3: spirits, T4: fragrance. yes i accept (1). yes no job for (2), should mimic war room." The Broker's Hall's toggles burn oil (T2), spirits (T3) and fragrance (T4); it has no Job, as the War Room. HP stays from the level (the top skill), a non-fighting skill included. Claude's proposals stand where not changed: the Pit's Overseer (Intimidation) and Tutor (the taught skill), the Training Ground's Trainer reading the taught skill, the Pit's and the Ground's toggles kept.
 
 ## Consequences
 
