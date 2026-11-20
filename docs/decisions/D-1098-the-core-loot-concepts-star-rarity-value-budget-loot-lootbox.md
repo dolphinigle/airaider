@@ -142,7 +142,7 @@ The designer, verbatim: "lootbox similarly should be nudged half a tier"
 
 The designer, verbatim: "material tickets also nudged half a tier."
 
-24. **A Material ticket's rarity is its star nudged half a tier**: 1★ Common+, 1½★ Uncommon, up to 5★ Legendary+. So recruit tickets, Material tickets and lootboxes sit half a tier above their star, captive tickets a whole tier.
+24. **A Material ticket's rarity is its star nudged a whole tier** (the designer corrected it, verbatim: "no a tier, sry" / "material ticket nudge a tier"): 1★ Uncommon, 1½★ Uncommon+, up to 5★ Mythic, as a captive ticket's. So recruit tickets and lootboxes sit half a tier above their star, captive and Material tickets a whole tier.
 
 ## Consequences
 
