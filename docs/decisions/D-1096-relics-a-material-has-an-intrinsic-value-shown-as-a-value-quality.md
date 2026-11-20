@@ -130,7 +130,11 @@ Claude asked where the Value bands sit, the size of a pick's cut, how the slider
 51. The Value star bands are soft-derived from the quest rewards, then adjusted: Claude's row lean is roughly right (1★ about a ticket's value at Lv 1, 2★ from Lv 6's, 3★ from Lv 11's, 4★ from Lv 16's), and 5★ is about a whole nightmare quest's gold reward at the top (Claude's reading of "at 5*": Lv 21).
 52. Each pick cuts the intrinsic value by 10%, multiplicative (two picks: x 0.81); a starting number the designer tests in play.
 53. A request's slider picks a row of the key table, and the reward is read at that row, for captives and relics alike: a captive request at Lv 4 pays by the Lv 4 row. (Claude's reading for relics: the rarity slider maps to a row as the level slider does, and the request asks and pays at that row.)
-54. Forging adds no Skill quality: every quality comes from the Material (point 47). Forging gives the Type, Craftsmanship and the traits.
+54. Forging adds no Skill quality: every quality comes from the Material (point 47). Forging gives the Type and Craftsmanship (traits: point 55).
+
+The designer, verbatim (2026-11-20): "if you mean small randomness you can still add to forging but only on VERY RARE CHANCE (like 5%)" "the small randomness should ONLY BE adding a new rolled quality"
+
+55. Forging's only randomness: a very rare chance (about 5%) of adding one newly rolled quality. Forging rolls nothing else (Claude's reading: the unaimed trait roll, forge.md rule 6, goes; a relic's traits come from its Material's ticket roll, as a merc's traits come from its ticket).
 
 ## Consequences
 
