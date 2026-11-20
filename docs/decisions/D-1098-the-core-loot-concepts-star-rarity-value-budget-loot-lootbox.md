@@ -87,6 +87,12 @@ The designer, verbatim:
 
 12. **The base odds' Epic is lowered so medium's Epic is about 5%**: Epic 5 -> 3.38 and Epic+ 2 -> 1.35 (x 0.675). **The base weights now**: Common 58, Common+ 34.5, Uncommon 20, Uncommon+ 15, Rare 11.5, Rare+ 7.5, Epic 3.38, Epic+ 1.35, Legendary 0.47, Legendary+ 0.047, Mythic 0.0148, Mythic+ 0.01, Mythic++ 0.0068; by word 60.9 / 23.1 / 12.5 / 3.11 / 0.341 / 0.0208%. Odds a draw: easy 63.1 / 23.9 / 13.0%; medium 37.9 / 37.0 / 20.1 / 5.0%; hard 29.9% Common to Rare, Epic 9.3%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.1%, Mythic 0.19%.
 
+The designer, verbatim:
+
+> "ok actually i want u to adjust the nubmers so that 50, 200, and 800 are exactly the thresholds for when common = uncommon, unc = rare, and rare = epic."
+
+13. **The difficulty's IR is easy +0%, medium +50%, hard +200%, nightmare +800%, and the base odds are set so these are exactly the thresholds**: at medium's +50% Common = Uncommon (cap Epic), at hard's +200% Common = Uncommon = Rare (cap Legendary), at nightmare's +800% Common = Uncommon = Rare = Epic (cap Mythic). Three conditions on the base words' ratios (raw weights: C = 2U + R/2 + E/2; C + U = 8R + 2E + 2L; C + U + R = 35E + 8L + 8M); the one free ratio, Legendary, is fitted to hard's 1% (point 11), Mythic kept at its old share of Legendary (x 0.061). **The base words: Common 60.04%, Uncommon 26.82%, Rare 10.10%, Epic 2.689%, Legendary 0.3333%, Mythic 0.0203%** (Claude's: a word's "+" tiers keep D-0973's split inside it). Odds a draw: easy 61.9 / 27.7 / 10.4%; medium 40.4 / 40.4 / 15.2 / 4.0%; hard 30.3% Common to Rare, Epic 8.1%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.0%, Mythic 0.18%. The thresholds fix medium's Epic at 4.0% (point 12's 5% cannot also hold). Points 10 and 12's numbers are replaced.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
