@@ -161,6 +161,12 @@ The designer on the budget to loot mechanism, verbatim:
 
 27. **After the rarity, a loot table picks the row**: each row is one self-contained loot type, with what it gives at each rarity (its star, tier or form there) and how its amount is set; the rows present at the drawn rarity compete by weight. Recruit and captive tickets are separate rows; Skill XP items have their own row. Claude picks the rows (proposed in the Loot Catalogue).
 
+Claude proposed the rows: Gold, Goods, Recruit ticket, Captive ticket, Material ticket, Skill XP, Raise a skill, Add a skill, Healing potion, Attribute trade, Reroll an attack, Annul a skill, Lootbox. The designer, verbatim:
+
+> "gold should still be in common+ too. for all the items (eg the skill xp random, etc). healing potion should be on both rare and rare+, same with healing potion all injuries on epic and epic+. same with attribute trade, reroll, annul should both in the two tiers. otherwise the table looks good."
+
+28. **The loot table's rows stand**, and **a thing with one fixed rarity sits on two tiers, its word and the "+" after**: gold Common and Common+; Skill XP random Uncommon and Uncommon+, specific Uncommon+ and Rare, generic Rare and Rare+ (Claude's reading of "for all the items"); healing potion (one injury) Rare and Rare+, (all injuries) Epic and Epic+; attribute trade, Reroll an attack and Annul Epic and Epic+.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
