@@ -76,6 +76,7 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - The XP to reach skill level L = 4 x r x (WP(L) - WP(1)), WP the key table's Merc WP at row L (base x (1 + the row's Effectiveness)), r the training rate. So a Trainer at row L takes a captive's skill from Lv 1 to L in about 4 weeks (3.0 at Lv 6 to 3.9 at Lv 21: the Lv 1 start is free). r is a unit choice; r = 10 XP per WP makes 1 skill XP = 1 gold.
     - Organic skill XP (Job work, quests) is no longer fixed: a week fills the bar of the merc's level / the key table's weeks at that level, so a Job skill keeps pace with the merc's level exactly as today's table did (today: bar = weeks x 10, a week 10).
     - Then: medium about 5 weeks, nightmare about 9; the Training Ground's merc skill lessons use the same rate (fast, as the designer allows for mercs); the XP items price at 1 gold an XP.
+31. The designer (2026-11-20): "hard multiplier should be higher then. maybe 3x. and nightmare 4x. (different from quests). ok the above looks good though." Point 30 accepted. The request multipliers: easy 1.75, medium 2, hard 3, nightmare 4x (point 24's quest mirror holds for easy and medium only). At point 30's table: hard Lv 6 / 11 / 16 / 21 pays 537 / 1,407 / 3,084 / 5,976 gold of loot, nightmare 1,173 / 3,155 / 6,944 / 13,792.
 
 ## Consequences
 
