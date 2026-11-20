@@ -102,6 +102,11 @@ The designer, verbatim (2026-11-20), withdrawing point 35: "hmm actually i have 
 
 39. Point 35's halving is withdrawn (the XP table stays D-1094's, 4 x 10 x (WP(L) - WP(1))). Instead a lesson place takes TWO Trainers and one trainee. Asked of the designer: whether each Trainer teaches its own skill at once (one on Intimidation teaching Obedience, one teaching the asked skill) or both add their work to one skill.
 
+The designer, verbatim (2026-11-20): "yes okk instead of two trainer two trainee slot on both training buildings, instead make them start with one trainer one trainee, then later it unlocks a SECOND trainer slot training thes ame. both can train the same or different skill and results are "summed" together. for example, ic an have one intimidation one nature and it levels both together. (2) i think because of this you want to change the XP progression, so that until this second slot is unlocked (probably at level 11), training a captive only take 2 weeks, then starting fro this point it ramps up until reaches the 4 weeks for EASY quest at level 21."
+
+40. Both training buildings (the Training Pit and the Training Ground) start with one Trainer and one trainee; an upgrade later opens a SECOND Trainer place on the same trainee (replacing point 23's two pairs). The two Trainers teach the same skill or different ones, and their results add: an Intimidation Trainer and a Nature Trainer raise Obedience and Nature together. (Claude's: each Trainer's XP stops at its own cap.)
+41. The XP progression changes with it: until the second place opens (about Lv 11), training a captive takes 2 weeks; from there it ramps up to D-1094's 4 weeks for an easy request at Lv 21 (amends D-1094 point 30). Asked of the designer: whether "2 weeks" is one lesson or the whole easy ask.
+
 ## Consequences
 
 - Nothing built. Settled with the designer, then written into forge.md and the plan.
