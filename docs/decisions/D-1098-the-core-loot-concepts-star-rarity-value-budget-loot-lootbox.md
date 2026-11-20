@@ -48,7 +48,7 @@ Claude recommended the first (bounded: at infinity every word up to the cap is e
 > "ok. lets try this: easy 0% rarity, medium 50%, hard 200%, nightmare 800%."
 
 4. **Increased rarity (IR)**: every word above Common is multiplied by (1 + IR), Common takes what is left of 100%, and any word that falls below the next one is averaged with it (and on up), so the odds never rise with rarity. At infinite IR every word up to the cap is equally likely. Claude's: the cap applies first; it runs on the six words, a word's "+" tiers keeping their base split.
-5. **The difficulty's IR, to try**: easy +0%, medium +50%, hard +200%, nightmare +800%. Requests the same (point 3).
+5. ~~The difficulty's IR, to try: easy +0%, medium +50%, hard +200%, nightmare +800%.~~ Replaced by point 9's rule. Requests the same (point 3).
 
 The designer, verbatim, on Claude's table of the odds:
 
@@ -62,6 +62,12 @@ The designer, verbatim:
 > "for example, a 5 STAR lootbox has +5000% rarity" / "while a 1 star lootbox has +0% rarity" / "pls jus tnote this, we come back to this when designing lootbox"
 
 8. **Noted for the lootbox design (not settled):** a box's star sets the increased rarity of what is inside, 1★ +0% to 5★ +5000% (Claude's reading: linear, +1,250% a star). Claude's check, cap Mythic: a 2★ box already evens Common to Epic at about 23% each; Legendary rises 0.7% / 9.5% / 18% / 20% / 20% and Mythic 0.02% / 0.27% / 0.52% / 0.76% / 1.0% from 1★ to 5★.
+
+The designer, verbatim:
+
+> "for the thresholds for easy/medium/hard/nightmare, pick the increased rarity minimum so that: for medium common = uncomomn, fior hard com = unc = rare, for gnithamre com = unc = rare = epic."
+
+9. **A difficulty's IR is the least that evens its lower words**: easy +0%; medium the least that makes Common = Uncommon; hard Common = Uncommon = Rare; nightmare Common = Uncommon = Rare = Epic. Derived on the base weights and each cap (IR = 100 / (n x the n-th word's share + the shares above it) - 1, shares in % after the cap): **medium +59.6%, hard +139.6%, nightmare +438.9%**. Odds a draw: easy 63 / 24 / 13%; medium 36.6 / 36.6 / 19.6 / 7.2%; hard 29.2 / 29.2 / 29.2 / 10.7 / 1.7%; nightmare 24.0 x 4, Legendary 3.8%, Mythic 0.11%. They re-derive if the base weights change.
 
 ## Consequences
 
