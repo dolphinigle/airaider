@@ -28,7 +28,11 @@ The designer, verbatim (2026-11-20), asked whether the Forger's work should add 
 
 5. A relic does not gain value by work (unlike a captive's training). Its profit comes from forging it to fit a request: the right Material, aimed at the Forge, filling what a buyer asks.
 
-Open, asked of the designer: whether Value feeds the relic's power or only its worth; where a Material's value is drawn from; where relic requests live and how they pay.
+The designer, verbatim (2026-11-20), asked whether a Material's value is drawn inside its rarity's band or on its own: "no rarity for material is the same with rarity for recruits"
+
+6. A Material's rarity works as a recruit's (D-1094 point 9, D-1089): its star is its rarity on the one ladder (a 1★ Common, a 4★ Epic), not a value band. Its value is its own roll, apart from the rarity (Claude's reading).
+
+Open, asked of the designer: whether Value feeds the relic's power or only its worth; where relic requests live and how they pay.
 
 ## Consequences
 
