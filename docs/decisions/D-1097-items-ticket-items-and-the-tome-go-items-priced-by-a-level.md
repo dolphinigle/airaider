@@ -32,6 +32,15 @@ The designer, verbatim (2026-11-20):
 7. **The Warehouse's combine is random too**: the new relic's value is rolled from the two relics' values.
 8. **A consumable is priced by a level, not a gold number** (for most items): its value = the easy quest's gold reward at that level.
 
+Claude proposed the levels: an item's level is the level its star opens under the star cap (4 levels a star plus 1), stepped for its form. The designer, verbatim (2026-11-20):
+
+> "the "raise a skill" ones should only star tappearing from level 11. skill XP can appear from level 1 yeah. annul a skill is lv 16. add a skill is also lv 16."
+
+9. **Raise a skill items sit at Lv 11 and up**: the lowest one is Lv 11. Claude's spread: its star across Lv 11 to 21, the random and volatile forms 2 levels lower (never below 11), the generic form 2 higher.
+10. **Skill XP items start at Lv 1.** Claude's spread: the star on the key table's tier rows (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21, as D-1096's Value bands), the random form 2 levels lower and the generic 2 higher.
+11. **Annul a skill is Lv 16.**
+12. **Add a skill is Lv 16**: Claude reads this as its lowest star, the higher stars climbing to Lv 21.
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
