@@ -75,6 +75,12 @@ The designer, verbatim:
 
 10. **The difficulty's IR: easy +0%, medium +60%, hard +200%, nightmare +800%.** Odds a draw (cap first): easy 63 / 24 / 13%; medium 36.6 / 36.6 / 19.6 / 7.2%; hard 28.2 / 28.2 / 28.2 / 13.4 / 2.1%; nightmare 23.4% Common to Epic, Legendary 6.3%, Mythic 0.18%.
 
+The designer, verbatim:
+
+> "so 60, 200, 800" / "legendary at hard is too high though at 2.1%. it should be around 1%. pls fix the BASE probaiblity for this."
+
+11. **The base odds' Legendary is lowered so hard's Legendary is about 1%**: D-0973's weights with Legendary 1 -> 0.47 and Legendary+ 0.1 -> 0.047 (x 0.47, Mythic unchanged). The base words: Common 60.0%, Uncommon 22.7%, Rare 12.3%, Epic 4.54%, Legendary 0.336%, Mythic 0.0205%. Odds a draw: easy 63.1 / 23.9 / 13.0%; medium 36.4 / 36.4 / 19.8 / 7.3%; hard 28.5% Common to Rare, Epic 13.6%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.0%, Mythic 0.18%. Claude's: one set of base weights for every draw, the Inventory's included.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
