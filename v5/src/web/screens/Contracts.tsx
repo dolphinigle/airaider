@@ -188,7 +188,7 @@ function RelicRequestCard({ s, cs, send }: Cs) {
             state={fill.length ? 'ready' : 'short'} title={<span className="ct-client" {...tip([r.client])}>{r.client}</span>}
             effect={<span className="ct-body">
               <span className="ct-row">
-                <span className="ct-want" {...tip([`A ${r.type}`, `Value ${r.star}★ or more`])}><TypeIcon type={r.type} /><StarRow n={r.star} size="xs" tip={false} /></span>
+                <span className="ct-want" {...tip([`A ${r.type}`, `Value ${r.star}★ or more`])}><TypeIcon type={r.type} /> {r.type} <ValueChip value={P.relic.valueRows[r.star - 1] ?? 0} /></span>
                 {r.qualities.map(q => <Chip key={`${q.group}${q.value}`} size="sm" icon={qualityGlyph(q.group, q.value)} text={q.value} tip={[`${q.group}: ${q.value}`, 'at any stars']} />)}
                 {r.trait && <Chip size="sm" icon="✨" text={r.trait} tip={['Trait', r.trait]} />}
               </span>
@@ -197,10 +197,11 @@ function RelicRequestCard({ s, cs, send }: Cs) {
                 {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
                 <Chip size="sm" icon="➕" text="its worth" tip={["And the relic's worth", `over ${r.rowPrice} gold, x${Math.round(r.mult * 100) / 100}, in gold when it is sold`]} />
               </span>
+              {(r.type !== m.type || r.difficulty !== m.difficulty || r.star !== m.star) && <span className="ct-row note" data-testid="relic-replaced">↻ The menu changed: a new request replaces this one next week (it can still be filled this week).</span>}
               <span className="ct-act"><span className="ct-fill">
                 {fill.map(({ x, c }) => { const p = relicPay(r, x); return (
                   <button key={x.id} type="button" className="ct-tile" data-testid="relic-pick" {...tip([x.name, `${p.total} gold in all (${r.pay.gold} + loot + ${p.extra} for its worth over the ask)`, x.slot ? 'it leaves its slot' : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
-                    <TypeIcon type={x.type} className="ct-tic" /><ValueChip value={x.value} />
+                    <TypeIcon type={x.type} className="ct-tic" /><ValueChip value={x.value} /><b>Sell: {p.total}🪙</b>
                     {x.slot && <span className="k-corner"><Badge kind="pin" tip={['Placed', 'it leaves its slot']} /></span>}
                   </button>); })}
                 {!fill.length && <Slot state="ghost" size="sm" icon={<TypeIcon type={r.type} className="k-slot-pic" />} label="No relic fills it" tip={['No relic fills it', near.length ? `forge a ${r.type} from ${near.map(g => g.name).join(', ')}` : 'a Material with the asks, forged as the Type']} />}

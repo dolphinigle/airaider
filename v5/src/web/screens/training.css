@@ -113,6 +113,7 @@
   background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
 .ct-tile:hover { border-color: var(--gold); }
 .ct-tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.ct-tile[aria-pressed="true"] { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold) inset; background: color-mix(in srgb, var(--gold) 14%, transparent); } /* relics.md section 6: the menu's Type picked */
 .ct-tic { font-size: var(--i-md); line-height: 1; }
 .ct-tile .k-corner { top: -8px; right: -8px; }
 .ct-fc { position: relative; display: inline-flex; }

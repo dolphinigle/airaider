@@ -14,7 +14,7 @@ import type { Command, GameEvent, GameState, Relic, RelicSlotRef } from '../src/
 import type { RelicType } from '../src/engine/data';
 
 const relic = (id: string, type: RelicType, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type, star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type, star: 2, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...extra,
 });
 function run(s: GameState, cmd: Command): { s: GameState; ev: GameEvent[] } {
   const r = step(s, cmd);
@@ -138,19 +138,21 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
 describe('the room relic\'s skill and attribute bonus, folded with its Morale (D-1022; was the equipped relic\'s, D-0431)', () => {
   it('a Skill quality raises a held skill\'s working level 0.4 a star, an Attribute quality its attribute 0.5 a star, with no cap; Combat Melee and Ranged (D-0561 item 12)', () => {
     const r = relic('r831', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Combat', star: 5 }, { group: 'Style', value: 'Gothic', star: 3 }] });
-    const e = roomEffect(r);
+    const e = roomEffect(r), vb = (x: number): number => Math.round(x * (1 + P.relic.valueBonus)); // relics.md section 4: x Value's bonus (1★: x1.03)
     expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)
-    expect(e.skills.Cooking).toBe(roomSkillTenths(2, 1)); // D-0457: tenths (0.8 is 8)
-    expect(e.attrs.STR).toBe(Math.round(1.5 * P.slots.attrPerStarTenths)); // D-0457: whole tenths, a half star rounded
-    expect(e.skills.Melee).toBe(roomCombatTenths(5, 1)); // D-1062: a Combat quality on the fight's level table, not ÷ (1 + E)
-    expect(e.skills.Ranged).toBe(roomCombatTenths(5, 1));
+    expect(e.skills.Cooking).toBe(vb(roomSkillTenths(2, 1))); // D-0457: tenths (0.8 is 8)
+    expect(e.attrs.STR).toBe(vb(1.5 * P.slots.attrPerStarTenths)); // D-0457: whole tenths, a half star rounded
+    expect(e.skills.Melee).toBe(vb(roomCombatTenths(5, 1))); // D-1062: a Combat quality on the fight's level table, not ÷ (1 + E)
+    expect(e.skills.Ranged).toBe(vb(roomCombatTenths(5, 1)));
     expect(e.skills.Magic).toBeUndefined();
     expect(e.skills.Spirit).toBeUndefined();
     const mg = roomEffect(relic('r833', 'Decor', { qualities: [{ group: 'Skill', value: 'Magic', star: 1 }] }));
-    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([roomCombatTenths(1, 1), roomCombatTenths(1, 1), undefined]);
+    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([vb(roomCombatTenths(1, 1)), vb(roomCombatTenths(1, 1)), undefined]);
     // D-1022: no cap: two Cooking qualities of 5★ and 4★ add 3.6 levels (was capped at 2), a 5★ CON quality 2.5 (was 2)
-    expect(roomEffect(relic('r834', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(roomSkillTenths(5, 1) + roomSkillTenths(4, 1));
-    expect(roomEffect(relic('r832', 'Decor', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(25);
+    expect(roomEffect(relic('r834', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(vb(roomSkillTenths(5, 1)) + vb(roomSkillTenths(4, 1)));
+    expect(roomEffect(relic('r832', 'Decor', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(25));
+    // relics.md section 4: a quality works at most at the Craftsmanship
+    expect(roomEffect(relic('r835', 'Decor', { craftsmanship: 2, qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(10));
   });
   it('a relic in its room moves the merc\'s effLevel, attributes and Power through step, and still gives its Morale; taking it out undoes it; a dismissed merc leaves it in the room', () => {
     let s = openRooms(newGame({ seed: 9 }));
@@ -164,7 +166,7 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     s = run(s, { t: 'placeRelic', relic: 'r841', slot }).s;
     const n = s.roster.mercs[0]!;
     expect(n.worn?.relic).toBe('r841');
-    expect(roomRelicMorale(s, n)).toBeCloseTo(slotScore(s.roster.relics[0]!, n.wants) * P.morale.roomRelicPerPoint); // the Morale part stays (score ÷ 3)
+    expect(roomRelicMorale(s, n)).toBeCloseTo(slotScore(s.roster.relics[0]!, n.wants) * P.morale.roomRelicPerPoint * (1 + P.relic.valueBonus)); // the Morale part stays (x Value's bonus)
     expect(skillLevel(n, 'Cooking')).toBeCloseTo(lv + (roomSkillTenths(2, n.level)) / 10);
     expect(effLevel(n, 'Cooking')).toBeGreaterThan(eff);
     expect(attrTenths(n, 'DEX')).toBe(dex + 2 * P.slots.attrPerStarTenths);
@@ -221,13 +223,14 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
 });
 
 describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
-  it('its Job skill and that skill\'s attribute are wants; Craftsmanship + wanted stars + trait points is the score', () => {
+  it('its Job skill and that skill\'s attribute are wants; the average effective wanted stars + trait points is the score (relics.md section 4)', () => {
     const b = makeBuilding('Farm', 3);
     expect(b.relicWants.slice(0, 2)).toEqual([{ group: 'Skill', value: 'Nature' }, { group: 'Attribute', value: 'INT' }]);
     expect(b.relicWants.some(w => (w.group as string) === 'Type')).toBe(false);
     expect(b.relicAsk.length).toBeGreaterThan(0);
     const r = relic('r851', b.relicAsk[0]!, { craftsmanship: 2.5, traits: ['Sturdy'], qualities: [{ group: 'Skill', value: 'Nature', star: 2 }, { group: 'Attribute', value: 'INT', star: 1 }] });
-    expect(slotScore(r, b.relicWants.slice(0, 2))).toBeCloseTo(2.5 + 2 + 1 + P.forge.traits.Sturdy!.slot!);
+    expect(slotScore(r, b.relicWants.slice(0, 2))).toBeCloseTo((2 + 1) / 2 + P.forge.traits.Sturdy!.slot!);
+    expect(slotScore({ ...r, craftsmanship: 1 }, b.relicWants.slice(0, 2))).toBeCloseTo((1 + 1) / 2 + P.forge.traits.Sturdy!.slot!); // Nature 2★ works at 1★
   });
   it('D-0432: the random want is never a Style (the theme sets that), so a theme reply keeps it', () => {
     const r = seedRng(21);

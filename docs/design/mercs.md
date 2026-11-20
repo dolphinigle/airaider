@@ -147,7 +147,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **The Infirmary's Patient bed heals injuries, one a week for its treatment fee** (the beds open with the Infirmary's tier-1 Patient beds upgrade, D-0799) (base + a part a level; short of it the injury waits in the bed), the oldest first; no Doctor needed (D-0305, D-0662, D-0671). The card shows the fee beside the injuries. Detail: [base.md](base.md), [quests.md](quests.md).
 
 ### Relics on the merc
-> **Being reworked (2026-11-20, D-1096, not built):** [relics.md](relics.md) replaces the relic's Craftsmanship, score and price once built.
+> **Built 2026-11-22 (D-1096):** [relics.md](relics.md) is the rule for a relic's Craftsmanship, score (the average effective stars of the wanted qualities, plus traits), Value's bonus and price; the Relic buyer is the Broker's Hall's relic request. The room relic's bonus reads each quality's effective stars.
 
 - **A merc has one relic slot, its room's,** Type-gated; the AI picks the Type (D-0427). It gives Morale and the skill and attribute bonus, folded together; there is no equipped slot (D-1022). Slot rules: Relic slots and the rating, below.
 - **A Skill or Attribute quality on the room relic applies to that merc** (D-1022, was the equipped relic's, D-0427): +0.4 working level a star on a held skill, +0.5 to that attribute a star, no cap, kept in tenths (D-0457, placeholder; [forge.md](forge.md)).
@@ -229,7 +229,7 @@ Every relic has the same shape (D-0299, D-0427):
   - A merc's room: follows the merc; the AI picks the Type, one Style and one quality from a deal (the merc's race's Style dealt about half the time), and the engine adds one random want; the three are always distinct (a repeated want would count twice in the slot score; built 2026-11-16).
 - **What the score does:** in a building, a small building mod (a trinket); in a room, that merc's Morale and its Skill and Attribute qualities' bonus; in a cell, that thrall's Terror and the same bonus (D-0299, D-0300, D-0303, D-0427, D-0428, D-1022). Each placed relic also adds a little Prestige: [prestige.md](prestige.md) (D-0292).
 - **Relics move freely between slots;** nothing rewards rotating them (D-0292).
-- **Relics sell for gold,** the emergency gold (D-0291, D-0301); a Contracts Office relic buyer asks a Type and optionally a quality or trait, and may pay a fixed price above that floor for a matching relic (D-0405, D-0427).
+- **Relics sell for gold,** the emergency gold (D-0291, D-0301), at half their price at the Market; the Broker's Hall's relic request pays the whole price x its multiplier (relics.md sections 5, 6).
 
 ## Images
 - **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive or thrall shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316; D-0428). **Thralls get their own set** (D-0861, superseding D-0855; not drawn yet, samples in E-0358): one per race, gender and top skill, a combat skill collapsed to its class (378 sets), one image for captive and thrall alike, designed for the thrall at work: prisoner rags touched by background and job, one keepsake from the old life, restraints of iron, rope, hide and sometimes wood weighted by one of 20 temperaments (from the merc archetype), the temperament shown in poses and faces; no fetish gear. A game never generates unit images.

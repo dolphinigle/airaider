@@ -90,7 +90,7 @@ export function QualityStar({ group, value, star, lean, hit, eff }: { group: str
   return (
     <span className={`sk${hit ? ' qhit' : ''}${held ? ' qheld' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, held ? `works at ${starNum(eff!)}: the Craftsmanship holds it` : '', lean ? 'from a lean on the Unknown' : '', hit ? 'a quality this slot wants' : ''])}>
       <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={held ? eff! : star} size="xs" tip={false} />
-      {held && <span className="qcap">/{starNum(star)}</span>}
+      {held && <span className="qcap">{eff! <= 0 ? "0" : ""}/{starNum(star)}</span>}
     </span>
   );
 }

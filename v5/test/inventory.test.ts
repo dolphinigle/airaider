@@ -225,7 +225,7 @@ describe('the combinator (D-0968, D-0972)', () => {
   it('two loose relics combine as the week resolves into one new relic, for gold; at most once', () => {
     const s = warehouse(6);
     s.base.buildings[WH]!.nodes[COMBINE_NODE] = 1; s.base.buildings[WH]!.nodes.t2 = 1; s.base.buildings[WH]!.nodes.t3 = 1; s.base.buildings[WH]!.tier = 3;
-    const a = prizeRelic(s, 3, 6), b = prizeRelic(s, 4, 8);
+    const a = prizeRelic(s, 3, 6), b = prizeRelic(s, 4, 16);
     s.screen = { name: 'building', id: WH, from: 'base' };
     let t = s;
     for (const x of [a, b]) { const c = choices(t).find(y => y.cmd.t === 'combine' && y.cmd.relic === x.id && y.cmd.on)!; t = step(t, c.cmd).state; }
@@ -239,6 +239,8 @@ describe('the combinator (D-0968, D-0972)', () => {
     expect([a.type, b.type]).toContain(n.type);
     expect(n.craftsmanship).toBeGreaterThanOrEqual(Math.min(a.craftsmanship, b.craftsmanship));
     expect(n.craftsmanship).toBeLessThanOrEqual(Math.max(a.craftsmanship, b.craftsmanship));
+    // D-1097 point 7: the new relic's value is rolled between the two relics' values (Claude's: uniform)
+    expect(n.value).toBeGreaterThanOrEqual(Math.min(a.value, b.value)); expect(n.value).toBeLessThanOrEqual(Math.max(a.value, b.value));
     expect(n.qualities.length).toBeGreaterThanOrEqual(2); expect(n.qualities.length).toBeLessThanOrEqual(4);
     expect(n.traits.length).toBeLessThanOrEqual(2);
     expect(combineWeek(t, ev)).toEqual([]);

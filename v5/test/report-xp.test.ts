@@ -236,7 +236,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
   });
   it('a rare relic forged, a rare find at the Inn, and a newcomer with how talented it is', () => {
     let s = plainWeek();
-    s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Tool', star: 4, level: 5, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
+    s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Tool', star: 4, value: 0, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
     expect(one(s, 'forged')).toMatchObject({ why: 'saw a fine tool forged, Moon Pick', unit: s.roster.mercs[0]!.id });
     s = plainWeek();
     s.roster.tickets.push({ id: 'ti', kind: 'captive', star: 4.5, level: 3, leans: [], text: 'Stranger (captive): x', from: 'inn', week: s.report!.week });

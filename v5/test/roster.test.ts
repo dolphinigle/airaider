@@ -303,13 +303,13 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
 });
 
 describe('mercs.md checklist: relics', () => {
-  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: 'x', ...o });
-  it('M26: a slot\'s score counts Craftsmanship, every wanted quality\'s stars and trait points; Type is a gate, not a score term (D-0427)', () => {
-    const r = relic({ craftsmanship: 2, type: 'Decor', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 2 }] });
-    expect(slotScore(r, [])).toBe(2);
-    expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(3.5);
-    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe(2 + 2 + 1);
-    expect(slotScore({ ...r, traits: ['Sturdy', 'Storied'] }, [])).toBe(2 + P.forge.traits.Sturdy!.slot! + P.forge.traits.Storied!.slot!);
+  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: null, text: 'x', ...o });
+  it('M26 (relics.md section 4): a slot\'s score is the average effective stars of its wants (a missing one 0) plus trait points; Type is a gate, not a score term', () => {
+    const r = relic({ craftsmanship: 2, type: 'Decor', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 3 }] });
+    expect(slotScore(r, [])).toBe(0);
+    expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(0.75);
+    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe((2 + 1) / 2); // STR 3★ works at Craftsmanship 2
+    expect(slotScore({ ...r, traits: ['Sturdy', 'Storied'] }, [])).toBe(P.forge.traits.Sturdy!.slot! + P.forge.traits.Storied!.slot!);
     expect(levelStarCap(12)).toBe(3);
     expect(levelStarCap(5)).toBe(1);
     expect(levelStarCap(20)).toBe(5);
@@ -378,7 +378,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
     expect(s.roster.met.every(m => unitStar(m) >= 1)).toBe(true);
     expect(s.roster.relics).toHaveLength(0); // D-0427: no relic Unknown; a relic is a forged Material
     expect(s.roster.materials[0]!.star).toBeGreaterThanOrEqual(3);
-    expect(s.roster.materials[0]!.level).toBe(12);
+    expect(s.roster.materials[0]!.value).toBe(ts[2]!.value); // relics.md section 1: its value comes from the ticket
     expect(s.tally.identify).toBe(1);
     // M27 (D-0327): a met Stranger shows its fixed-set sheet at once, no image call
     expect(s.roster.met.every(m => artKey(m) !== null)).toBe(true);

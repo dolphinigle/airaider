@@ -146,7 +146,7 @@ describe('E-0039 playtest r4 fixes', () => {
     }
     // each relic of the Type its room asks (D-0427: rooms' asks are dealt with their merc)
     const ask = (i: number) => s.roster.mercs.find(m => m.id === s.base.buildings.Dormitory!.rooms[i]!.occupant)!.roomAsk[0]!;
-    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, level: 1, craftsmanship: 1, qualities: [], traits: [], slot: null, text: '' });
+    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, value: 0, craftsmanship: 1, qualities: [], traits: [], slot: null, text: '' });
     s.roster.relics.push(mk('r501', 0) as never, mk('r502', 1) as never);
     s = step(s, { t: 'open', screen: 'dorm' }).state;
     const ids = choices(s).filter(c => c.cmd.t === 'placeRelic').map(c => c.id);

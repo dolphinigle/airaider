@@ -30,6 +30,8 @@ const MAT = KIND_ICON.material ?? '🪨';
 /** A choice's forge preview (forgeChoices' previewOf). */
 const pv = (c: Choice | undefined): { craft?: number; value?: number; valueStar?: number } => (c?.preview ?? {}) as { craft?: number; value?: number; valueStar?: number };
 const cut = (): number => Math.round(P.relic.pickCut * 100);
+/** A Craftsmanship as stars, "0★" for none (starNum writes 0 as a bare ★). */
+const cstar = (c: number): string => (c > 0 ? starNum(c) : '0★');
 
 export function Forge({ s, cs, send, act }: ScreenProps) {
   const b = s.base.buildings[FORGE], d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d), last = lastForged(s);
@@ -74,7 +76,7 @@ function Top({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: Fo
         <span className="fg-wtext">{f.unit ? <>{f.name} works at <SkillIcon skill={f.skill} /> {f.skill} {f.level}{fw.away ? ' (away this week)' : ''}</> : 'Any craft: the Forger works at the skill the ordered Type reads'}</span>
       </div>
       <div className="fg-need" data-testid="forge-need">
-        <span className="fg-ntext">The Forger's skill sets the Craftsmanship: Lv 5 1★, Lv 9 2★, Lv 13 3★, Lv 17 4★, Lv 21 5★{f.unit ? <>; {f.name}: <b>{starNum(f.craft) || '0★'}</b></> : ''}</span>
+        <span className="fg-ntext">The Forger's skill sets the Craftsmanship: Lv 5 1★, Lv 9 2★, Lv 13 3★, Lv 17 4★, Lv 21 5★{f.unit ? <>; {f.name}: <b>{cstar(f.craft)}</b></> : ''}</span>
         <span className={`fg-verdict${p?.why || (!p && f.unit) ? ' warn' : ''}`} data-testid="forge-verdict">{verdict}</span>
       </div>
     </div>
@@ -96,7 +98,7 @@ function Shelf({ s, cs, send, on }: { s: GameState; cs: Choice[]; send: Send; on
         return (
           <div key={g.id} className={`fg-matbox${sel ? ' on' : ''}`}>
             <button type="button" className={`fg-mat${sel ? ' on' : ''}`} data-testid="forge-mat" aria-pressed={sel} disabled={!c && !sel}
-              {...tip([g.name, `Star ${starNum(g.star)}: its rarity`, `Value ${starNum(valueStar(g.value))}: ${g.value} gold`, e.craft != null && `as it is: Craftsmanship ${starNum(e.craft) || '0★'}`, g.text])} onClick={() => c && send(c)}>
+              {...tip([g.name, `Star ${starNum(g.star)}: its rarity`, `Value ${starNum(valueStar(g.value))}: ${g.value} gold`, e.craft != null && `as it is: Craftsmanship ${cstar(e.craft)}`, g.text])} onClick={() => c && send(c)}>
               <span className="fg-mi" aria-hidden="true">{MAT}</span>
               <span className="fg-mlabel">{g.name}</span>
               <StarRow n={g.star} tip={false} />
@@ -154,7 +156,7 @@ function Anvil({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: 
       </div>
       <div className="fg-key">
         <Craft p={p} />
-        <span className="fg-exptext">Re-forged: Craftsmanship <b>{starNum(r.craftsmanship) || '0★'}</b> → <b>{starNum(p.craft) || '0★'}</b>; nothing else changes</span>
+        <span className="fg-exptext">Re-forged: Craftsmanship <b>{cstar(r.craftsmanship)}</b> → <b>{cstar(p.craft)}</b>; nothing else changes</span>
         <span className="fg-qs">{r.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} eff={effStar(q, p.craft)} />)}</span>
       </div>
       <div className="fg-foot"><Forger s={s} p={p} /></div>
@@ -195,7 +197,7 @@ function Anvil({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: 
 /** The key number: the Craftsmanship the relic will have, a big star row (0★: the Forger has no skill at the Type's craft yet). */
 function Craft({ p }: { p: ForgePreview }) {
   return (
-    <span className="fg-exp" data-testid="forge-craft" role="img" tabIndex={0} {...tip([`Craftsmanship ${starNum(p.craft) || '0★'}`, `${p.forger.unit ? `${p.forger.name}'s ${p.forger.skill} ${p.forger.level}` : 'no Forger'}`, 'a quality works at most at this many stars'])}>
+    <span className="fg-exp" data-testid="forge-craft" role="img" tabIndex={0} {...tip([`Craftsmanship ${cstar(p.craft)}`, `${p.forger.unit ? `${p.forger.name}'s ${p.forger.skill} ${p.forger.level}` : 'no Forger'}`, 'a quality works at most at this many stars'])}>
       <span className="fg-cap">Craftsmanship</span>
       <span className="fg-stars">{p.craft > 0 ? <StarRow n={p.craft} size="lg" tip={false} /> : <b>0★</b>}</span>
     </span>
@@ -206,7 +208,7 @@ function TypeTile({ s, p, t, c, send }: { s: GameState; p: ForgePreview; t: (typ
   const on = p.draft.type === t, n = askedBy(s, t), e = pv(c), craft = on ? p.craft : e.craft;
   const lines = [
     t, n.open ? `${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : 'no open slot takes it',
-    craft != null ? `Craftsmanship ${starNum(craft) || '0★'} at this Type's craft` : null,
+    craft != null ? `Craftsmanship ${cstar(craft)} at this Type's craft` : null,
   ];
   return (
     <button type="button" className={`fg-tile ty${on ? ' on' : ''}`} data-testid="forge-type" data-type={t} data-open={n.open} aria-pressed={on} disabled={!on && !c}
@@ -214,7 +216,7 @@ function TypeTile({ s, p, t, c, send }: { s: GameState; p: ForgePreview; t: (typ
       <TypeIcon type={t} className="fg-tg" />
       <span className="fg-tn">{t}</span>
       {n.open > 0 && <span className="fg-tb"><Badge kind="relic" n={n.open} tip={[`${n.open} empty slot${n.open > 1 ? 's' : ''} take it`]} /></span>}
-      {craft != null && <span className="fg-tc">{starNum(craft) || '0★'}</span>}
+      {craft != null && <span className="fg-tc">{cstar(craft)}</span>}
     </button>
   );
 }

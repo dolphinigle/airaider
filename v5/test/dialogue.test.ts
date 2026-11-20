@@ -367,7 +367,7 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[m.id, 'quest']]);
     s = openRooms(newGame({ seed: 9 }));
     const u = s.roster.mercs[0]!;
-    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.roomAsk[0]!, star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' });
+    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.roomAsk[0]!, star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' });
     s.screen = { name: 'merc', id: u.id, from: 'roster' };
     r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'room', index: s.base.buildings.Dormitory!.rooms.findIndex(x => x.occupant === u.id) } });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);
