@@ -130,6 +130,12 @@ The designer, verbatim: "increased rariies for the lootbox shouldn't be linear."
 
 21. **A box's increased rarity by star is not linear** (point 8 and 17's +625% a half star withdrawn). Claude's proposal (pending): (1 + IR) grows by the same factor each half star, 51^(1/8) = 1.635, from x1 at 1★ to x51 at 5★: 1★ +0%, 1½★ +63%, 2★ +167%, 2½★ +337%, 3★ +614%, 3½★ +1,067%, 4★ +1,808%, 4½★ +3,020%, 5★ +5,000%.
 
+The designer, verbatim:
+
+> "recruit ticket should be nudged half a tier (so 1* is common+), while captive tickets nudged a tier (so 1* is uncommon)"
+
+22. **A unit ticket's rarity is its star nudged up**: a recruit ticket half a tier (1★ Common+, 1½★ Uncommon, up to 5★ Legendary+), a captive ticket a whole tier (1★ Uncommon, up to 5★ Mythic). A Material ticket and a lootbox stay at their star (1★ Common). This amends D-1094's "1★ Common, 4★ Epic" for unit tickets.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
