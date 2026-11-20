@@ -50,6 +50,13 @@ Claude recommended the first (bounded: at infinity every word up to the cap is e
 4. **Increased rarity (IR)**: every word above Common is multiplied by (1 + IR), Common takes what is left of 100%, and any word that falls below the next one is averaged with it (and on up), so the odds never rise with rarity. At infinite IR every word up to the cap is equally likely. Claude's: the cap applies first; it runs on the six words, a word's "+" tiers keeping their base split.
 5. **The difficulty's IR, to try**: easy +0%, medium +50%, hard +200%, nightmare +800%. Requests the same (point 3).
 
+The designer, verbatim, on Claude's table of the odds:
+
+> "ok looks good. lootbox should have rarity too, and lootbox rarity is proporitonalt o increased rarity."
+
+6. **The odds table stands** (point 5's numbers, cap first).
+7. **A lootbox has a rarity too, proportional to increased rarity** (its meaning is being read with the designer).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
