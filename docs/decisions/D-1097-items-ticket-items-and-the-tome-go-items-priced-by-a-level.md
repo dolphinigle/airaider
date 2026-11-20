@@ -56,6 +56,13 @@ The designer, verbatim (2026-11-20), on the items with no star:
 16. **Everything loot can give, except gold, has a rarity**, and so a grade on the ladder, priced at its own level.
 17. **The healing potions get rarities**: graded like the starred items, not one fixed potion each (the grade's meaning is proposed to the designer).
 
+The designer, verbatim (2026-11-21):
+
+> "you should add RARITY to the items with no star, in essence giving them star since rarity and star are the same thing."
+
+18. **Rarity and star are the same thing** for a loot thing: the items with no star (the healing potions, the attribute trade, Reroll an attack, Annul) get a star. This narrows D-0972's "no star where power doesn't scale" and D-1089's split of rarity from tier, for what loot gives.
+19. Claude's proposal (pending the designer): such an item's star is the highest unit level it works on, by the star cap (1★ Lv 5, 2★ 9, 3★ 13, 4★ 17, 5★ any), so its worth follows the unit it is used on. The levels are in [currency.md](../design/currency.md) "Values".
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
