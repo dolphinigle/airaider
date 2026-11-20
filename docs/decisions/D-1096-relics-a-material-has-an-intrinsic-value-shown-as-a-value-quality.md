@@ -24,7 +24,11 @@ The designer, verbatim (2026-11-20): "ok i feel those are bad. Its just captives
 3. Forging carries the Material's value into the relic, with some randomness.
 4. A Material ticket carries a rarity, which passes to the Material it spawns. Value and rarity are kept apart.
 
-Open, asked of the designer: whether Value feeds the relic's power or only its worth; where a Material's value is drawn from; whether the Forger's work changes it; where relics sell.
+The designer, verbatim (2026-11-20), asked whether the Forger's work should add to the value: "conceptually: captives gain value by training. relics dont, relic gains "profit" by forging them into apporpriate requests."
+
+5. A relic does not gain value by work (unlike a captive's training). Its profit comes from forging it to fit a request: the right Material, aimed at the Forge, filling what a buyer asks.
+
+Open, asked of the designer: whether Value feeds the relic's power or only its worth; where a Material's value is drawn from; where relic requests live and how they pay.
 
 ## Consequences
 
