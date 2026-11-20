@@ -197,6 +197,12 @@ The designer, verbatim:
 
 35. **A row's discount is written as its price multiplier**: what a thing costs from the budget per gold of its value (1 / (1 + the discount)). Gold 1.0, goods 0.8 (the designer's); Claude's proposals: Skill XP 0.8, lootbox 0.8, Material ticket 0.67, the other items 0.67, recruit and captive tickets 0.5 (D-1088's takes for the tickets and items).
 
+The designer, verbatim:
+
+> "recruit and captiev tickets should be 1.0 multiplier with the new system, theyre very cheap. material ticket should be 1.0. skill xp should be 1.0 all the items should be 1.0. lootbox should be 0.9."
+
+36. **The price multipliers**: gold 1.0, goods 0.8, recruit and captive tickets 1.0 (they are very cheap now), Material tickets 1.0, Skill XP and every item 1.0, lootboxes 0.9 (point 35's proposals replaced; D-1088's discount is gone but for goods and boxes).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
