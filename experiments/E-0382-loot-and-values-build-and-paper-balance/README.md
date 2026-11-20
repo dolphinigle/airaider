@@ -26,4 +26,12 @@ Branch `code/loot-build`, worktree `/home/irvan/airaider-loot`, cut from main 79
 
 ## Result
 
+### Step 1: the loot engine (build agent 1, 2026-11-22)
+
+Built to loot.md (marked built there): `v5/src/engine/loot/` (table.ts: the table parsed from `P.loot.rows`, the rarity odds, values; index.ts: the pull, boxes, granting), item values by level (`P.loot.itemLevel`, `P.loot.easyReward` written by balance-apply from the paper's `quest('easy', L)`), quests half gold half loot, Contracts Office requests half gold half loot (stamped when dealt), the War Room's ticked kinds as row leans, Prestige box rungs (`P.prestige.ladder.boxes`, between two ladder rungs), the gacha reveal (GUI `BoxReveal.tsx`; the text UI prints `*** A 3★ LOOTBOX OPENS ★★ *** ...`). The odds reproduce D-1098's exactly (test/loot.test.ts): easy 61.9 / 27.7 / 10.4%, medium 40.4 / 40.4 / 15.2 / 4.1%, hard 30.3 x3 / 8.1 / 1.0%, nightmare 24.2 x4 / 3.0 / 0.148%.
+
+Placeholders for step 4 (the paper): `P.loot.leanWeight` (1), the box rungs' places and worths (100 / 300 / 800 / 1,500 / 3,000 gold at 1★ to 5★). The paper tools no longer read the removed drop params (`quest.slotKinds`, `quest.discount`, `quest.drops`, `quest.dropHalfStar`, `items.consumableDrop`, `inventory.gold` / `xp` / `tierWeight`); derive.mjs still models the old slots and needs its loot model; `tree-dump.mts` now dumps the parsed loot table and each difficulty's tier odds.
+
+One sanity run, not a tuning input (`bench --quick` against main, seeds 1-2 x 60 then 1 x 120): no stall; seed 1's quest gold a week 63.1 -> 26.3 (60 wk) and 129.6 -> 86.7 (120 wk), rungs at 120 33 -> 29, consumables won 26 (Uncommon to Rare); seed 2 collapses to 0 mercs on both trees (main's own). The loot half pays mostly goods and items where the old slots paid mostly gold: the paper's job.
+
 ## Verdict

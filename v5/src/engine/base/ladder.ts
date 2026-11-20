@@ -121,8 +121,9 @@ export const boxesPaid = (s: GameState): number => s.base.prestige.boxes ?? 0;
 /** Every box rung, paid or not (the Ladder view). */
 export const boxRungs = (): BoxRung[] => P.prestige.ladder.boxes.map((_, i) => boxRung(i)!);
 /** Pay every box rung held now reaches: its box opened on the spot (D-1099 point 8), its contents to the base, its rest in gold. */
-function claimBoxes(s: GameState, ev: GameEvent[], lines: string[]): void {
+function claimBoxes(s: GameState, ev: GameEvent[], lines: string[], old: boolean): void {
   const p = s.base.prestige;
+  if (old && p.boxes == null) p.boxes = boxRungs().filter(b => b.at <= p.held).length; // an older save: the box rungs its held passed, silently (as rungsPaid)
   for (let b = boxRung(boxesPaid(s)); b && b.at <= p.held; b = boxRung(boxesPaid(s))) {
     p.boxes = b.index + 1;
     const box = openBox(s, b.star, b.worth, { level: medianLevel(s), from: 'prestige' });
@@ -157,7 +158,7 @@ const medianLevel = (s: GameState): number => { const xs = s.roster.mercs.map(m 
 
 /** Step 3b, after the recount: pay every rung held now reaches (a big jump pays each rung it crosses, in order). */
 export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
-  const p = s.base.prestige, lines: string[] = [];
+  const p = s.base.prestige, lines: string[] = [], old = p.rungs == null;
   let k = rungsPaid(s);
   while (rungAt(k) <= p.held && k < 200) {
     const r = rungFor(s, k);
@@ -192,6 +193,6 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     k++;
   }
   p.rungs = k;
-  claimBoxes(s, ev, lines);
+  claimBoxes(s, ev, lines, old);
   return lines;
 }

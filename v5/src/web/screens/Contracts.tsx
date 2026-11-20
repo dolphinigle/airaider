@@ -6,7 +6,7 @@
 // (a ghost slot of the ask when none match); a Captive buyer's weeks left as ⏳ pips; ✕ declines. Every number is the engine's
 // (the offer's stamped terms, officePay, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
 
-import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, officeLines, loanCandidates, officePay, brokerGold, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
+import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, officeLines, loanCandidates, officePay, brokerGold, payRule, relicMatches, traitGlyph, unknownValue, dropLabel, dropWords } from '../../engine/index';
 import type { SkillName } from '../../engine/data';
 import type { Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -29,6 +29,10 @@ const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> 
   captive: { icon: '⛓', name: 'Captive buyer', rule: 'A captive with the BASE skill level leaves the pens for good: paid on the spot. It stands for several weeks, so a captive can train toward it at the Training Pit.' },
 };
 const gold = (n: number, tipLines?: string[]) => <Chip size="sm" icon="🪙" n={n} tone="gold" tip={tipLines ?? ['Pays', `${n} gold`]} />;
+/** D-1097 point 14: a request's pay: half its price in gold, the other half its loot (each thing with its rarity word in the tip). */
+const pays = (o: Offer) => (o.kind !== 'loan' && o.pay
+  ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${o.price - o.pay.gold} gold (half the price)`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
+  : gold(o.kind === 'loan' ? o.fee : o.price));
 
 /** One notice: the kind icon, the client, WANT, GET and the way to fill it; ✕ declines. */
 function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
@@ -42,7 +46,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
       <Chip size="md" icon={<GoodIcon good={o.good} />} n={`×${o.qty}`} tip={[o.good, `${o.qty} wanted`]} />
       <Gauge size="sm" tone={short ? 'warn' : 'ok'} value={Math.min(have, o.qty)} max={o.qty} label={`${r1(have)}/${o.qty}`} tip={[o.good, `have ${r1(have)}`, short ? `short ${r1(o.qty - have)}` : `${r1(have - o.qty)} left after`]} />
     </>;
-    get = gold(o.price);
+    get = pays(o);
     if (open) fill = <ChoiceBtn c={accept} send={send} kind="go" why={`Short ${r1(o.qty - have)} ${o.good}`} title={accept?.label}>Deliver</ChoiceBtn>;
   } else if (o.kind === 'loan') {
     const sk = o.skill as SkillName, icon = <SkillIcon skill={o.skill} />, cancel = cs.find(c => c.id === `cx${n}`);
@@ -69,7 +73,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   } else if (o.kind === 'relic') {
     const icon = <TypeIcon type={o.type} className="k-slot-pic" />;
     want = <span className="ct-want" {...tip([`${o.type} relic`, `${o.star}★ or better`])}><TypeIcon type={o.type} /><StarRow n={o.star} size="xs" tip={false} /></span>;
-    get = gold(o.price);
+    get = pays(o);
     if (open) {
       const held = relicMatches(s, o).map(r => ({ r, c: pick('relic', r.id) })).filter(x => x.c);
       ready = held.length > 0;
@@ -92,7 +96,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
       <Chip size="md" icon={icon} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} />
       {o.cond && <span className="ct-tic" {...tip([o.cond.value, o.cond.kind])}>{traitGlyph(o.cond.kind, o.cond.value)}</span>}
     </>;
-    get = <>{gold(o.price)}<Pips n={weeks.left} max={weeks.max} icon="⏳" tip={['Weeks left', `on the board through week ${o.until}`]} /></>;
+    get = <>{pays(o)}<Pips n={weeks.left} max={weeks.max} icon="⏳" tip={['Weeks left', `on the board through week ${o.until}`]} /></>;
     if (open) {
       const held = captiveMatches(s, o).map(m => ({ m, c: pick('unit', m.id) })).filter(x => x.c), near = captiveNear(s, o), dear = captiveDear(s, o);
       ready = held.length > 0;

@@ -1,6 +1,6 @@
 # Loot: the budget becomes things
 
-> **Designed with the designer on 2026-11-20 and 21 (D-1097, D-1098); not built** (only D-1097's item removals are). This page is the spec the build follows; the rulings, verbatim, are in [D-1097](../decisions/D-1097-items-ticket-items-and-the-tome-go-items-priced-by-a-level.md) (the items, points 1 to 33) and [D-1098](../decisions/D-1098-the-core-loot-concepts-star-rarity-value-budget-loot-lootbox.md) (the loot engine, points 1 to 38) and [D-1099](../decisions/D-1099-the-lootbox-rarity-does-the-work-opened-at-once-with-a-gacha-reveal.md) (the lootbox, the other sources, the unlocks); each rule cites its point. The live table of every loot thing, the odds and the rows: the Loot Catalogue, https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4. It is step 4 of [loot-and-values-plan.md](loot-and-values-plan.md); the values it reads are in [captives.md](captives.md), [relics.md](relics.md) and [currency.md](currency.md) "Values". "Claude's" marks a reading or a number the designer has not changed.
+> **Designed with the designer on 2026-11-20 and 21 (D-1097, D-1098, D-1099); built 2026-11-22** (`v5/src/engine/loot/`: the table and odds in `table.ts`, the pull in `index.ts`; all numbers in `P.loot`; the box rungs in `P.prestige.ladder.boxes`). Not built: the Inn's and the Captive Market's Effectiveness as increased rarity (point 5; `drawTier` is exported for it) and the Material ticket's Value quality (relics.md). This page is the spec the build follows; the rulings, verbatim, are in [D-1097](../decisions/D-1097-items-ticket-items-and-the-tome-go-items-priced-by-a-level.md) (the items, points 1 to 33) and [D-1098](../decisions/D-1098-the-core-loot-concepts-star-rarity-value-budget-loot-lootbox.md) (the loot engine, points 1 to 38) and [D-1099](../decisions/D-1099-the-lootbox-rarity-does-the-work-opened-at-once-with-a-gacha-reveal.md) (the lootbox, the other sources, the unlocks); each rule cites its point. The live table of every loot thing, the odds and the rows: the Loot Catalogue, https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4. It is step 4 of [loot-and-values-plan.md](loot-and-values-plan.md); the values it reads are in [captives.md](captives.md), [relics.md](relics.md) and [currency.md](currency.md) "Values". "Claude's" marks a reading or a number the designer has not changed.
 
 ## The six concepts (D-1098 point 1)
 
@@ -16,7 +16,8 @@
 1. **A draw rolls a rarity** (below), then **a row** of the loot table among the rows that give something at that rarity and are unlocked, by weight. A row's options in that cell are equally likely (point 29).
 2. **The budget left is first multiplied by the ±10% variance** (point 32).
 3. **A thing must fit**: its value x its row's price multiplier is at most the budget left. A rarity with nothing that fits rolls down one tier.
-4. **Loot assigns all its budget** (point 32): a row with no fixed value (gold, goods, a Material ticket, a lootbox) takes all the budget left and the pull ends; a thing with a fixed value (a unit ticket, an item) takes its value and the pull goes on with the rest. A gold draw pays the rest (point 30). Claude's reading: the third non-gold draw also ends it, the rest in gold (D-1092's cap kept; to confirm in the build).
+4. **Loot assigns all its budget** (point 32): a row with no fixed value (gold, goods, a Material ticket, a lootbox) takes all the budget left and the pull ends; a thing with a fixed value (a unit ticket, an item) takes its value and the pull goes on with the rest. A gold draw pays the rest (point 30). The third non-gold draw also ends it, the rest in gold (D-1099 point 9).
+5. **Readings in the build (Claude's):** the variance is uniform in ±10%, applied to the budget left before each draw (so a pull's total drifts by at most about ±33%); "nothing fits" is read per option: a row competes at a tier when at least one of its options there fits and is unlocked, and the option is picked among those that fit; goods' part unit left over and a budget no row can take are paid as gold; a good is any good of the cell's tier, equally likely.
 
 ## The rarity draw (points 3 to 15)
 
@@ -44,6 +45,7 @@ Each row is one self-contained loot type: what it gives at each rarity, its amou
 | Attribute trade, Reroll an attack, Annul a skill (a row each) | Epic, Epic+ | one item | 1.0 | 1 | always |
 | Lootbox | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 23) | all the budget left is its worth; ends | 0.9 | 1 | always |
 
+- **Claude's readings in the build:** a recruit or captive ticket of star X carries one Guaranteed X★ skill lean and no dealt leans (so its computed star is X; a 1★ is plain); a Material ticket's leans are dealt by its star as before, its value the budget it took. A Skill XP item drawn outside the loot (the ladder's item rungs, the Warehouse gift, which have no budget) takes its lowest star.
 - **The ticket rows' weights are 0.5 / 0.3 / 0.2 for now** (point 38); later the balancer fits them to each one's count a game (point 37: recruits and Materials from the key table's needs, E-0380; the captive ticket has no count target yet, the designer's number).
 - **Not in loot**: relics (only the Prestige ladder's first relic prize; later ones give Material tickets, D-1097 point 3), battle items (D-1092), the Prestige ladder and events (outside the loot, D-1097 points 4, 5). A merc's XP is never budgeted (D-1097 point 6).
 
@@ -59,14 +61,18 @@ Each row is one self-contained loot type: what it gives at each rarity, its amou
 - **Its star comes from the rarity draw** (the Lootbox row's cell), **its worth is all the budget left / 0.9**, and it is **opened the moment it is won** with a gacha reveal; it is never held (D-1099 points 1, 8).
 - **No value swing**: its contents are a loot pull on its worth (D-1099 point 2), the box's star raising their rarity, (1 + IR) x 1.635 a half star: 1★ +0%, 1½★ +63%, 2★ +167%, 2½★ +337%, 3★ +614%, 3½★ +1,067%, 4★ +1,808%, 4½★ +3,020%, 5★ +5,000%; capped at Mythic; no gold or box inside, a remainder paid as gold (Claude's).
 - **The reveal plays by the best thing's rarity word**: Common 1 star, Uncommon 2, Rare 3, Epic 4, Legendary 5, Mythic the top one (Claude's mapping, D-1099 point 3).
-- **Boxes come only from loot and the Prestige ladder**; a few added rungs give boxes, each worth a bonus pegged to the economy where the paper reaches that rung (D-1099 point 4).
+- **Boxes come only from loot and the Prestige ladder**; a few added rungs give boxes, each worth a bonus pegged to the economy where the paper reaches that rung (D-1099 point 4). Built as box rungs between two ladder rungs (`P.prestige.ladder.boxes`: after which rung, its star, its worth; its Prestige midway, Claude's), so the main ladder's places, cycle and manpower are unmoved; their places and worths are placeholders for the paper.
+- **Where the reveal plays (Claude's):** a box opens the moment it is won (its contents given at once); the reveal shows each box of the week once, on any screen but the run's playback (a quest's boxes on the Reward screen), before the report's popups. The text UI prints the opening with its stars and contents.
+- **A box's gold** (what no row took inside it) comes home with the quest's gold (Claude's), or is paid at once from a request or a rung.
 
 ## Other sources on the same rules (D-1099)
 
-- **The Inn and the Captive Market**: their Effectiveness is the increased rarity on their ticket's draw (point 5).
-- **The War Room's lean adds weight to the leaned row** (point 6).
+- **The Inn and the Captive Market**: their Effectiveness is the increased rarity on their ticket's draw (point 5). Not built (with the captives build).
+- **The War Room's lean adds weight to the leaned row** (point 6): each ticked kind (gold, recruit, captive, goods) adds `P.loot.leanWeight` to its row (a placeholder, for the paper). The wanted good is gone.
+- **The Contracts Office's requests** (Supply, Relic buyer, Captive buyer) pay half their price in gold and the other half as a loot pull, stamped when the offer is dealt; an offer has no difficulty, so its loot reads easy's cap and increased rarity (Claude's). A Merc loan's fee stays gold.
 - **The unlocks** (point 7): the table's column, with items and lootboxes always.
 
 ## Open
 
 - The captive ticket's count target (the designer's number; weight 0.3 until then).
+- For the paper (placeholders in the build): `P.loot.leanWeight`; the box rungs' places and worths (`P.prestige.ladder.boxes`).

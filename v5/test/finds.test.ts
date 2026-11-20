@@ -103,7 +103,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('a gated prize pays its fallback: a captive a recruit with no pens, a Material a relic with no Forge (D-1027); a small rung names its consumable', () => {
     const s = newGame({ seed: 1 }), cap = 20, mat = 16; // the second captive prize (D-1028: the first is a recruit) and the second relic prize
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
-    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
+    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap, boxes: P.prestige.ladder.boxes.length } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
     t.base.buildings.Forge = forgeBuilding(9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);

@@ -80,7 +80,7 @@ describe('D-0367: the Prestige ladder', () => {
   it('an older save without the count pays nothing for the rungs its held already passed, silently', () => {
     const s = newGame({ seed: 3 });
     s.base.prestige.held = rung(5).at + 1;
-    delete s.base.prestige.rungs;
+    delete s.base.prestige.rungs; delete s.base.prestige.boxes; // neither count (D-1099 point 4: the box rungs' too)
     let k = 0; while (rung(k).at <= s.base.prestige.held) k++; // the rungs its held passed (two rungs may share a level, E-0380's table)
     expect(rungsPaid(s)).toBe(k);
     expect(pay(s)).toEqual([]);

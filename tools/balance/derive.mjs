@@ -470,7 +470,7 @@ function deriveOnce(C) {
     { const rec = sum([2, 3, 4].map(t => recruits(t) * tierWeeks(t))), mat = sum([2, 3, 4].map(t => tierWeeks(t) / T.MATERIAL_WEEKS)), tot = rec + mat;
       D.unknownKinds = { recruit: r2((100 * rec) / tot), captive: r2((100 * rec) / tot), material: r2((100 * mat) / tot) }; }
     const wkD = t => Object.keys(T.QUEST).filter(d => T.QUEST[d].from <= t).at(-1);
-    D.unknownShare = [1, 2, 3, 4].map(t => { const q = quest(wkD(t), T.TIER_MID[t - 1]); return r3(Math.min(1, D.unknownNeed[t - 1] / Math.max(1e-9, (C.P.quest.drops[wkD(t)] ?? 1) * q.payF))); });
+    D.unknownShare = [1, 2, 3, 4].map(t => { const q = quest(wkD(t), T.TIER_MID[t - 1]); return r3(Math.min(1, D.unknownNeed[t - 1] / Math.max(1e-9, (C.P.quest.drops?.[wkD(t)] ?? 1) * q.payF))); });
     // E-0380: a card's drop slot kinds by tier (the engine's P.quest.slotKinds): the Unknowns the rows need, the materials the purchases' goods
     // part needs (D.materialSlots), the rest gold ("make 100% using gold")
     D.slotKinds = [0, 1, 2, 3].map(i => ({ material: D.materialSlots[i], unknown: D.unknownShare[i], gold: r3(1 - D.materialSlots[i] - D.unknownShare[i]) }));

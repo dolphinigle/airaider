@@ -130,9 +130,9 @@ describe('D-1075 the intro and the boss on the way home', () => {
 
 describe('designer 2026-11-20: mercs comment on the battle items they packed, when they take effect', () => {
   const ITEM_LINES = ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'];
-  /** seed 1's first quest with a Healing draught, a Fire Bomb and Smelling salts packed, foreseen again with the pack */
+  /** seed 2's first quest (seed 1's draught no longer fires once the loot reshuffled the dice, D-1098) with a Healing draught, a Fire Bomb and Smelling salts packed, foreseen again with the pack */
   function packed(): GameState {
-    const s = depart(1), run = s.quest.run!, [a, b, c] = run.squad as [string, string, string];
+    const s = depart(2), run = s.quest.run!, [a, b, c] = run.squad as [string, string, string];
     run.items = { [a]: 'draught', [b]: 'bomb-fire', [c]: 'salts' }; run.spent = {};
     run.foreseen = foresee(s);
     return s;

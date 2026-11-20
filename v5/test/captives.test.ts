@@ -353,7 +353,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
       expect(s.contracts.offers.length).toBeLessThanOrEqual(P.contracts.byTier[2]!.offers + 2);
       s = on(s, 'contracts');
       const fill = choices(s).find(x => x.id === `cc1u${idNum(c.id)}`);
-      if (fill) { const g = s.gold; s = play(s, fill); expect(s.gold).toBe(g + o.price); filled = true; }
+      if (fill) { const g = s.gold; s = play(s, fill); expect(s.gold).toBeGreaterThanOrEqual(g + (o.pay?.gold ?? o.price)); filled = true; } // D-1097 point 14: half gold, half loot
     }
     } finally { P.morale.forLevel = forLevel; }
     expect(filled).toBe(true);
