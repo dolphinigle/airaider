@@ -2142,7 +2142,6 @@ function itemPick(s: GameState, it: Stack, ts: UseTarget[]): UseTarget | null {
   switch (it.kind) {
     case 'raise':
       if (it.form === 'volatile') return best(ok.filter(t => /no change/.test(t.odds)), t => skillUse(s, unit(t)!, t.target.skill!));
-      if (it.form === 'random') return best(ok.filter(t => !unit(t)!.thrall && /: (\d+) of (\d+)/.test(t.odds) && Number(/(\d+) of (\d+)/.exec(t.odds)![1]) * 2 >= Number(/(\d+) of (\d+)/.exec(t.odds)![2])), t => unit(t)!.level);
       return best(ok.filter(t => skillUse(s, unit(t)!, t.target.skill!) >= 3), t => skillUse(s, unit(t)!, t.target.skill!));
     case 'skillXp':
       if (it.form === 'random') return best(ok.filter(t => !unit(t)!.captive), t => unit(t)!.level);

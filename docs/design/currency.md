@@ -34,7 +34,7 @@ Every item has a star (D-0963). Unit items work on mercs, captives and thralls a
 1. **Raise a skill's star**, up to the item's star:
    - specific: one named skill;
    - generic: any skill the player picks (very rare);
-   - random: nothing happens if the skill is already at or above the item's star;
+   - ~~random~~ (cut, D-1097 point 23: "those are NOT fun");
    - volatile: 50% up, 50% down, in specific or generic form.
 2. **Add a skill**:
    - conditional: a combat skill if the unit has none, a non-combat skill if it has fewer than 3;
@@ -77,7 +77,7 @@ An item's value = the easy quest's whole reward at its level (D-1097 point 15; t
 | Skill XP, generic | 3 (53) | 8 (165) | 13 (560) | 18 (1,153) | 21 (1,742) |
 | Raise, specific (designer: from Lv 11) | - | 11 (273) | 14 (654) | 18 (1,153) | 21 (1,742) |
 | Raise, specific, half stars (D-1097 point 22) | - | 2½★ 13 (560) | 3½★ 16 (865) | 4½★ 19 (1,337) | - |
-| Raise, random and volatile | - | 11 (273) | 12 (473) | 16 (865) | 19 (1,337) |
+| Raise, volatile | - | 11 (273) | 12 (473) | 16 (865) | 19 (1,337) |
 | Raise, generic | - | - | 16 (865) | 20 (1,533) | 21 (1,742) |
 | Add a skill, every form (designer: Lv 16) | 16 (865) | 17 (982) | 18 (1,153) | 20 (1,533) | 21 (1,742) |
 
@@ -115,7 +115,7 @@ One fixed star (D-1097 points 20 and 21: an item whose power does not scale has 
 - **Its key event,** The Warehouse Opens, the week after it first stands: one free Uncommon consumable, its line explaining the Inventory ([events.md](events.md)).
 - **Sources: the Prestige ladder only** (D-0976): its three small rungs of each cycle pay one consumable each, drawn by rarity, the rarer tiers only on later rungs (D-0994; [prestige.md](prestige.md) "The ladder"). The next rung names its consumable and rarity in both UIs.
 - **Every approved consumable** with D-0972's rarities and D-0973's half stars (a half star at the "+" tier between its neighbours). The thirteen words Common to Mythic++ and their colours (D-0974, D-0975) show on every tile.
-  - **Raise a skill's star:** +½★ a use, up to its star, level and XP kept; specific (one per skill), generic (the player picks the skill), random (a random held skill, nothing if it is at or above the star), volatile (specific or generic, 50% +½★ / 50% −½★, never below the skill's minimum). Mercs and thralls.
+  - **Raise a skill's star:** +½★ a use, up to its star, level and XP kept; specific (one per skill), generic (the player picks the skill), volatile (specific or generic, 50% +½★ / 50% −½★, never below the skill's minimum). Mercs and thralls.
   - **Add a skill** (craft, martial, volatile): the new skill at level 1, its star on the recruit curve from the item's star up (1★: the whole curve), at least the skill's minimum. Craft: a random specific skill, for a unit with fewer than 3. Martial: a random class for a unit with no combat skill; it fights with it (its attack dealt, the AI picks and names it). Volatile: any unit; adds one and removes a random other starred skill.
   - **Skill XP** (specific, random, generic; 200 / 450 / 1,000 / 2,200 / 5,000 XP at 1★ to 5★, a half star between) through the skill's own rules (the star cap cuts it steeply); captives too.
   - **Attribute trade** (+1 / −1, leaning to even the unit out), **healing potion** (Rare: one injury the player picks; Epic: all), **reroll an attack** (a new move, mods at the skill's star odds, a new name; the AI's picks redone), **Annul a skill** (a random starred skill; the class falls back) (Exalt and the gender and race rerolls were cut, D-1097).

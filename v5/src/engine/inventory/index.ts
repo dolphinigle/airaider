@@ -41,7 +41,6 @@ interface Family { kind: Item['kind']; form?: Item['form']; tiers: Record<number
  * specific form, one per skill. `either` (the volatile raise, "comes as specific or generic"): drawn as either, at even odds.
  */
 const FAMILIES: Family[] = [
-  { kind: 'raise', form: 'random', tiers: { 2: U, 3: R, 4: E, 5: L } },
   { kind: 'raise', form: 'specific', tiers: { 2: R, 3: E, 4: L, 5: M }, skill: true },
   { kind: 'raise', form: 'volatile', tiers: { 2: R, 3: E, 4: L, 5: M }, either: true },
   { kind: 'raise', form: 'generic', tiers: { 3: L, 4: M, 5: MPP } },
@@ -87,7 +86,7 @@ const st = (x: number | undefined): string => (x == null ? '' : ` ${STAR_NUM(x)}
 /** A consumable's name: "Raise Cooking 3★", "Healing potion (one injury)". Never "ticket" (the player-facing word is Unknown). */
 export function itemName(it: Item): string {
   switch (it.kind) {
-    case 'raise': return it.form === 'random' ? `Raise a random skill${st(it.star)}` : it.form === 'generic' ? `Raise any skill${st(it.star)}`
+    case 'raise': return it.form === 'generic' ? `Raise any skill${st(it.star)}`
       : it.form === 'volatile' ? `Volatile raise${it.skill ? ` ${it.skill}` : ', any skill'}${st(it.star)}` : `Raise ${it.skill}${st(it.star)}`;
     case 'addSkill': return it.form === 'volatile' ? `Volatile Add a skill${st(it.star)}` : `Add a ${it.form} skill${st(it.star)}`;
     case 'skillXp': return it.form === 'specific' ? `${it.skill} XP${st(it.star)}` : it.form === 'random' ? `Random skill XP${st(it.star)}` : `Skill XP, any skill${st(it.star)}`;
@@ -104,7 +103,7 @@ export function itemText(it: Item): string {
   const x = it.star ?? 1, xp = xpOf(x);
   switch (it.kind) {
     case 'raise': {
-      const on = it.form === 'random' ? 'a random held skill' : it.skill ?? 'a skill you pick';
+      const on = it.skill ?? 'a skill you pick';
       return it.form === 'volatile' ? `${on}: 50% +½★ (up to ${STAR_NUM(x)}), 50% −½★ (never below its minimum)` : `${on}: +½★, up to ${STAR_NUM(x)}; level and XP kept`;
     }
     case 'addSkill': return it.form === 'craft' ? `adds a random specific skill (fewer than ${P.inventory.craftMax} held), ${STAR_NUM(Math.max(1.5, x))} or better, at level 1`
@@ -261,11 +260,6 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
     case 'raise': {
       for (const m of units(s, false)) {
         if (it.skill) { row({ unit: m.id, skill: it.skill }, whoOf(m), `${whoOf(m)}: ${it.skill}`, raiseRow(m, it.skill, it)); continue; }
-        if (it.form === 'random') {
-          const ks = held(m), can = ks.filter(k => m.skills[k]!.star < x);
-          row({ unit: m.id }, whoOf(m), whoOf(m), { ok: true, why: null, odds: `a random held skill: ${can.length} of ${ks.length} can rise (${pct(can.length / Math.max(1, ks.length))}; otherwise nothing)` });
-          continue;
-        }
         for (const k of held(m)) row({ unit: m.id, skill: k }, whoOf(m), `${whoOf(m)}: ${k}`, raiseRow(m, k, it)); // generic (and the generic volatile): the player picks the skill
       }
       break;

@@ -935,7 +935,6 @@ innRows: [
     // half star the geometric mean of its neighbours). Starting values: D-0996's WP value by rarity tier (4 x 1.75^tier) x 10 gold, to two
     // figures (Common 40, Uncommon 120, Rare 380, Epic 1,100, Legendary 3,500, Mythic 11,000, Mythic++ 33,000); the balancer refines each
     gold: {
-      'raise:random': { 2: 120, 3: 380, 4: 1100, 5: 3500 },
       'raise:specific': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
       'raise:volatile': { 2: 380, 3: 1100, 4: 3500, 5: 11000 },
       'raise:generic': { 3: 3500, 4: 11000, 5: 33000 },

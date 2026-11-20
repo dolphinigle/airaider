@@ -45,7 +45,6 @@ describe('rarity (D-0971 to D-0975)', () => {
     expect(rarityWord({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Cooking' })).toBe('Rare+');
     expect(rarityWord({ kind: 'raise', form: 'generic', star: 5 })).toBe('Mythic++');
     expect(rarityWord({ kind: 'raise', form: 'generic', star: 4.5 })).toBe('Mythic+');
-    expect(rarityWord({ kind: 'raise', form: 'random', star: 5 })).toBe('Legendary');
     expect(rarityWord({ kind: 'addSkill', form: 'volatile', star: 4 })).toBe('Mythic++');
     expect(rarityWord({ kind: 'skillXp', form: 'random', star: 2 })).toBe('Common');
     expect(rarityWord({ kind: 'skillXp', form: 'generic', star: 5 })).toBe('Mythic');
@@ -147,12 +146,10 @@ describe('each consumable (D-0972, D-0973, the artifact)', () => {
     }
     expect(ups).toBeGreaterThan(3); expect(downs).toBeGreaterThan(3);
   });
-  it('random raise and generic raise', () => {
+  it('generic raise', () => {
     const s = warehouse();
     const g = use(s, { kind: 'raise', form: 'generic', star: 5 }, t => t.target.unit === merc(s).id && t.target.skill === 'Nature');
     expect(merc(g.s).skills.Nature!.star).toBe(merc(s).skills.Nature!.star + 0.5);
-    const r = use(s, { kind: 'raise', form: 'random', star: 5 });
-    expect(r.ev.find(e => e.t === 'used')!.text).toMatch(/rises|nothing/);
   });
   it('Add a skill: craft adds a specific skill at level 1; martial gives a unit with none a class it fights with', () => {
     const s = warehouse(), m = merc(s), craftOk = itemTargets((giveItem(s, { kind: 'addSkill', form: 'craft', star: 3 }), s), itemKey({ kind: 'addSkill', form: 'craft', star: 3 }));

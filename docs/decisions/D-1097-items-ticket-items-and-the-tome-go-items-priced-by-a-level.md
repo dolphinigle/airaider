@@ -79,6 +79,10 @@ The designer, verbatim (2026-11-21): "the "raise a specific skill" item should h
 
 22. **Raise a skill (specific) comes in half stars**: 2★, 2½★, 3★, 3½★, 4★, 4½★, 5★, at Lv 11, 13, 14, 16, 18, 19, 21 (Claude's spread, point 9): 273, 560, 654, 865, 1,153, 1,337, 1,742 gold; a half star's rarity the "+" tier between (Rare+, Epic+, Legendary+).
 
+The designer, verbatim (2026-11-21): "remove "raise a skill random" items." / "those are NOT fun."
+
+23. **The random raise goes** (raise a random held skill, nothing if it is at the item's star): not fun. Built: it leaves the catalogue, its names and targets, `P.inventory.gold`, the auto-player and the tests. The specific, generic and volatile raises stay.
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
