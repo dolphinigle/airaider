@@ -64,7 +64,11 @@ Claude proposed a relic request pay as a captive request does (the full price pl
 
 The designer, verbatim (2026-11-20): "the UI for all the requests (captive requests, relic requests, goods request) should be in the same ui"
 
-19. Captive requests, relic requests and goods requests (the Contracts Office's Supply) show in one requests screen. Asked of the designer: whether that also makes them one building (point 8 read "the requests building" as the Broker's Hall; the Contracts Office's board is the one requests.md names).
+19. Captive requests, relic requests and goods requests (the Contracts Office's Supply) show in one requests screen; the designer: "otherwise player will be annoyed having to cycle between 3 menu wevery week". Asked of the designer: whether that also makes them one building (point 8 read "the requests building" as the Broker's Hall; the Contracts Office's board is the one requests.md names).
+
+The designer, verbatim (2026-11-20): "previously, forger had this requirement right where it has to exceed the material quality of rosmething? similar to how captives are turned to thralls? i think that should be reworked this way"
+
+20. The Forger's requirement (today forge.md rule 5: the Forge's work against the Material's need by its base star, one week, a shortfall raising the picks' cost and widening the spread) is to be reworked. Asked of the designer which way: Claude's lean is the Warden's rule (work / need sets the weeks: one week at or over the need, more weeks when short, refused under 20%), the shortfall penalty gone.
 
 Open: what each difficulty adds to the ask (Claude's lean: the captive ladder's stacking, a Type, then a quality, then a trait).
 
