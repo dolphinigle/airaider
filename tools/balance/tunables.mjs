@@ -116,6 +116,11 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // material slots' share of the drop half is at most this (flagged: the example's number); the producers make the rest of the purchases'
   // goods part (D-1048 point 5), out of the Morale goods
   QUEST_MATERIAL_CAP: 0.4,
+  // D-1088, the designer (2026-11-20): "when quest reward gives non gold, it should give it a "discount". for example, say it gives 3 wood.
+  // ordinarily it would cost 30 wood. should be discounted, the discount multiplier lets use 2/3 for now, we can tune it later when during my
+  // playtest i feel off. for recruits and captives, it should be 1/2. for everything else (including items, etc) use 2/3." A drop in kind
+  // takes this x its worth from the card's value (the designer's targets, to be tuned in play)
+  QUEST_DISCOUNT: { goods: 2 / 3, material: 2 / 3, item: 2 / 3, recruit: 1 / 2, captive: 1 / 2 },
   // D-1085, the designer: "fix market markup: T1 goods markup should be 1.5, T2 2x, T3 3x T4 4x." (was 2 / 3 / 4 / 5, D-1025)
   GOODS_MARKUP: [1.5, 2, 3, 4],
 

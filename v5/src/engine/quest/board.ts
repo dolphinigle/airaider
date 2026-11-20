@@ -5,7 +5,7 @@
 import { P, levelValue } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, GOODS, STARRED_MODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName, type StarredMod } from '../data';
-import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, TicketKind } from '../types';
+import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, Ticket, TicketKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
@@ -202,6 +202,16 @@ export function dropGoods(s: GameState): string[] {
 
 /** A good's home value in gold (D-0302: value = the WP to make it, at the peg). */
 const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
+/**
+ * D-1088 (the designer: "when quest reward gives non gold, it should give it a "discount""): a drop in kind takes P.quest.discount x its
+ * worth from the card's value (goods, a Material, a consumable 2/3; a recruit or captive 1/2), so a slot brings more than its gold would.
+ */
+const inKind = (kind: 'goods' | TicketKind | 'item'): number => P.quest.discount[kind] ?? 1;
+/** A unit of a good as a material slot takes it from the card: its home value at the discount. */
+const unitCost = (good: string): number => unitGold(good) * inKind('goods');
+/** A ticket as an Unknown slot takes it from the card: its worth at its kind's discount. */
+const ticketCost = (t: Ticket): number => Math.round(ticketValue(t) * inKind(t.kind));
+const plainTicketCost = (kind: TicketKind, level: number): number => Math.round(plainTicketValue(kind, level) * inKind(kind));
 /** The tier of a quest's level (P.quest.tierStart): its build materials (P.base.costMaterials) and its slot kinds' weights are that tier's. */
 export const questTier = (level: number): number => P.quest.tierStart.filter(l => level >= l).length || 1;
 
@@ -214,10 +224,10 @@ function dropStar(s: GameState): number {
 
 /** An Unknown drop of `kind` (its value from its leans, D-0466), a plain one (no leans) if it overdraws `left`; null if even a plain one doesn't fit. */
 function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Drop | null {
-  if (plainTicketValue(kind, q.level) > left) return null;
+  if (plainTicketCost(kind, q.level) > left) return null;
   let ticket = newTicket(s, kind, dropStar(s), q.level, 'quest');
-  if (ticketValue(ticket) > left) ticket = newTicket(s, kind, 1, q.level, 'quest', [], false);
-  return { kind: 'ticket', ticket, value: ticketValue(ticket) };
+  if (ticketCost(ticket) > left) ticket = newTicket(s, kind, 1, q.level, 'quest', [], false);
+  return { kind: 'ticket', ticket, value: ticketCost(ticket) };
 }
 
 /**
@@ -229,12 +239,12 @@ export type SlotKind = 'material' | 'unknown' | 'gold';
 type SlotSpec = { kind: 'material'; good?: string } | { kind: 'unknown'; ticket?: TicketKind } | { kind: 'gold' };
 
 /**
- * A material slot: one named good in whole units at its home value (no discount, no mixed box), the slot's worth rounded to whole
+ * A material slot: one named good in whole units at its home value x the discount (unitCost, D-1088; no mixed box), the slot's worth rounded to whole
  * units, at least 1, more only while the slots' half (`half` left) holds them; null when one unit overdraws `whole` (the card's value
  * left after the drops dealt, so a fight's gold never goes below 0).
  */
 function materialDrop(good: string, worth: number, half: number, whole: number): Drop | null {
-  const per = unitGold(good);
+  const per = unitCost(good);
   if (per > whole) return null;
   const qty = Math.max(1, Math.min(Math.floor(Math.max(0, half) / per), Math.round(worth / per), Math.floor(whole / per)));
   return { kind: 'goods', good, qty, value: Math.round(qty * per) };
@@ -335,7 +345,7 @@ function fillRewards(s: GameState, q: Quest, wanted: SlotSpec | null, tilt: read
     const want = i === 0 && wanted ? wanted : null, spec: SlotSpec = want ?? ({ kind: slotKind(s, tilt, q.level) } as SlotSpec);
     let d: Drop | null = null;
     if (spec.kind === 'material') {
-      const fits = spec.good ? [spec.good] : mats.filter(g => unitGold(g) <= whole);
+      const fits = spec.good ? [spec.good] : mats.filter(g => unitCost(g) <= whole);
       if (fits.length) d = materialDrop(fits.length === 1 ? fits[0]! : pick(s.rng, fits), worth, half, whole);
     } else if (spec.kind === 'unknown') d = ticketDrop(s, spec.ticket ?? slotTicketKind(s, tilt), q, want ? whole : Math.min(half, whole));
     if (!d) continue; // a gold slot, or a drop that does not fit: its worth stays in the gold
@@ -369,8 +379,8 @@ function wantedSlot(s: GameState, board: Quest[]): { quest: Quest; spec: SlotSpe
   if (!spec) return null;
   const sp = spec;
   const room = (q: Quest): number => q.budget - checksNet(q) - itemIn(q);
-  const fits = board.filter(q => (sp.kind === 'unknown' ? plainTicketValue(sp.ticket!, q.level) <= room(q)
-    : sp.kind === 'material' ? (sp.good ? [sp.good] : P.base.costMaterials[questTier(q.level) - 1] ?? []).some(g => unitGold(g) <= room(q)) : false));
+  const fits = board.filter(q => (sp.kind === 'unknown' ? plainTicketCost(sp.ticket!, q.level) <= room(q)
+    : sp.kind === 'material' ? (sp.good ? [sp.good] : P.base.costMaterials[questTier(q.level) - 1] ?? []).some(g => unitCost(g) <= room(q)) : false));
   if (!fits.length) return null;
   return { quest: pick(s.rng, fits), spec: sp };
 }
@@ -437,8 +447,8 @@ export const checksNet = (q: Quest): number =>
 /** Sum of a quest's drop values, gold and its checks' expected net: equals its budget as generated (quests.md checklist 4; D-1055). */
 export const questValue = (q: Quest): number =>
   q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q) + itemIn(q);
-/** D-1057: the share of the budget a hard or nightmare win's consumable takes: its gold value, at most what the checks leave. */
-const itemIn = (q: Quest): number => (q.itemDrop ? Math.min(itemGold(q.itemDrop), Math.max(0, q.budget - checksNet(q))) : 0);
+/** D-1057: the share of the budget a hard or nightmare win's consumable takes: its gold value at the discount (D-1088), at most what the checks leave. */
+const itemIn = (q: Quest): number => (q.itemDrop ? Math.min(Math.round(itemGold(q.itemDrop) * inKind('item')), Math.max(0, q.budget - checksNet(q))) : 0);
 /** A card's reward in words, both UIs: its gold for a full win (before the squad's CHA) and each drop as dealt: "80 gold + 10 wood + a recruit Unknown". */
 export const dropWords = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : `a ${d.ticket.star}★ ${d.ticket.kind} Unknown`);
 export const rewardText = (q: Quest): string => [`${questGold(q)} gold`, ...q.nodes.flatMap(n => (n.drop ? [dropWords(n.drop)] : []))].join(' + ');

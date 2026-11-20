@@ -8,10 +8,10 @@ import type { Ticket } from './roster';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
-/** A drop on a node (D-0305): an Unknown or a goods bundle. `value` is in the one value unit (gold) for the budget. */
+/** A drop on a node (D-0305): an Unknown or a goods bundle. `value` is what it takes from the card's value (gold): its worth x P.quest.discount (D-1088). */
 export type Drop =
   | { kind: 'ticket'; ticket: Ticket; value: number }
-  | { kind: 'goods'; good: string; qty: number; value: number }; // value counted at the goods discount (quests.md)
+  | { kind: 'goods'; good: string; qty: number; value: number }; // value: its home value x the goods discount (D-1088)
 
 /** D-0305: a check's outcome is only one of these; no effect reaches a later fight. amount: gold added or removed. */
 export interface CheckOutcome { kind: 'grow' | 'shrink' | 'fail'; amount: number }
