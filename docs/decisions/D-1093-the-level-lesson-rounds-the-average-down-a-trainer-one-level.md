@@ -1,12 +1,12 @@
 ---
 id: D-1093
 title: "The Level lesson rounds the average down: a trainer one level up gives no lesson"
-status: accepted
+status: superseded
 date: 2026-11-20
 decided-by: designer
 supersedes: []
 amends: [D-1087]
-superseded-by:
+superseded-by: D-1094
 evidence: []
 sources: []
 ---

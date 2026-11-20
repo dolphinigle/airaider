@@ -1,11 +1,11 @@
 ---
 id: D-1094
-title: "Captive and relic values: skill XP has a WP value, a captive sells by its stars and skill levels, relics may get levels"
-status: proposed
+title: "Captives, the third pillar: skill XP priced by WP, a unit's level its top skill, one-on-one lessons, the Broker's Hall's requests"
+status: accepted
 date: 2026-11-20
 decided-by: designer
-supersedes: []
-amends: [D-1092]
+supersedes: [D-1093]
+amends: [D-1092, D-1087, D-0428, D-0405, D-1068]
 superseded-by:
 evidence: []
 sources: []
@@ -104,4 +104,6 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
 
 ## Consequences
 
-- If accepted: E-0380's captive floor from the Inn's work (`floorOf`, `innWorkFor`) goes, and so does the payback horizon. The relic's effect by star (`relicModByStar`) becomes an effect by level. The forge cost and the combine cost re-derive from the new values.
+- The spec: [design/captives.md](../design/captives.md), all of the above in build order. Not built (only point 16's `pitCap`, now superseded by point 32 (2) and (10)).
+- Goes when built: the Level lesson (D-1093, superseded), character XP, the Pit's Trainee Job and two seats, the Training Ground's student places, the Contracts Office's Captive buyer, E-0380's captive floor from the Inn's work (`floorOf`, `innWorkFor`).
+- Relics wait (point 14); the loot tables come after captives (point 36).

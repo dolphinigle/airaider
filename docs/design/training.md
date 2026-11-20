@@ -1,5 +1,8 @@
 # Training and progression
 
+> **Being reworked (2026-11-20, D-1094, not built):** [captives.md](captives.md) replaces this page's levels and XP (a unit's level becomes its top skill; character XP and the Level lesson go), its lessons (one-on-one, one a building, 10 XP a WP) and the Training Pit (an Overseer and a Tutor) once built.
+
+
 **Amended by [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) (XP cap, build order). Consolidated decision: [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md).** Read it before implementing; older rolled-Docile/unit-level-removal drafts are superseded. **Trainer rows and student places are built (D-0414, overnight run Job 3). Captive skill lessons at the Training Pit and the captive-to-thrall upgrade are accepted by [D-0428](../decisions/D-0428-captives-are-free-stock-in-pens-that-train-skills-sell-to-bu.md) and built in stage S4 (readings [D-0434](../decisions/D-0434-captive-build-readings-s4-pens-in-the-captives-yard-gated-ca.md): 2 seats, 30 XP a WP of the Pit's output, a 50-gold fee, all placeholders); D-0389's Docile and prisoner parts are superseded.** This page is the short current spec; exact tuning/defaults are separated in the decision.
 
 ## Real level, EXP and effective HP

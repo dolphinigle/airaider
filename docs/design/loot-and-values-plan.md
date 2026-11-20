@@ -24,7 +24,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## The order (the designer: values first, captives and relics before that)
 
-1. **Value captives and relics (D-1094, proposed; the payback horizon is dropped).** The designer: XP has a WP value, a captive sells by its stars and skill levels, and Captive buyers pay more the higher the asked skill stands.
+1. **Value captives and relics. Captives designed: the spec is [captives.md](captives.md) (D-1094 accepted, D-1095); relics wait.** The history below is kept for the record. The designer: XP has a WP value, a captive sells by its stars and skill levels, and Captive buyers pay more the higher the asked skill stands.
    - The rates exist on paper: 7 skill XP and 14.6 merc XP per Trainer WP. So 1 skill XP = 10/7 gold.
    - A captive's price = the XP its skills hold x 10/7, plus its stars' worth. Open: a star's own worth (Claude's lean: the work it saves under the star cap).
    - Relics: Claude proposes levels like skills, raised by the Forge's work, the effect by level fitted to RELICS / RELIC_ANCHORS. Open: the designer's yes.

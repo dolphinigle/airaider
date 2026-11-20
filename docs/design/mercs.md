@@ -157,6 +157,9 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 
 ## Captives and thralls (D-0428, D-0857, D-0859)
 
+> **Being reworked (2026-11-20, D-1094, not built):** [captives.md](captives.md) replaces this page's captive price, lessons and level rules once built.
+
+
 Two states of one person: a **captive** is stock in the pens, a **thrall** is a worker in a cell. The Captive Yard's Warden breaks a captive into a thrall or wins it over into a merc, and a thrall goes back to the pens for free (D-0857). "Thrall" is the shipped captive system renamed; "captive" means only the one in the pens (D-0428). Both are **semi-optional**: a player who ignores them still reaches every Prestige rung, only slower (D-0428, BT-011).
 
 ### Captives (the pens)
