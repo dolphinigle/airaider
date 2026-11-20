@@ -80,13 +80,9 @@ An item's value = the easy quest's whole reward at its level (D-1097 point 15; t
 | Raise, generic | - | - | 16 (865) | 20 (1,533) | 21 (1,742) |
 | Add a skill, every form (designer: Lv 16) | 16 (865) | 17 (982) | 18 (1,153) | 20 (1,533) | 21 (1,742) |
 
-| Healing potion, one injury | 1 (18) | 6 (113) | 11 (273) | 16 (865) | 21 (1,742) |
-| Healing potion, all injuries | 3 (53) | 8 (165) | 13 (560) | 18 (1,153) | 21 (1,742) |
-| Attribute trade | - | 11 (273) | 14 (654) | 18 (1,153) | 21 (1,742) |
-| Reroll an attack | - | 11 (273) | 14 (654) | 18 (1,153) | 21 (1,742) |
-| Annul a skill (designer: Lv 16) | 16 (865) | 17 (982) | 18 (1,153) | 20 (1,533) | 21 (1,742) |
 
-The healing potions, the attribute trade, Reroll an attack and Annul take a star (D-1097 point 18: rarity and star are one); Claude's proposal: the star is the highest unit level it works on, by the star cap (1★ Lv 5, 2★ 9, 3★ 13, 4★ 17, 5★ any). A Skill XP item holds 1 XP a gold of its value (D-1094 point 4).
+
+One fixed star (D-1097 point 20: an item whose power does not scale has one rarity, so one star, its level on the tier rows 1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21; the picks are Claude's but Annul's level): healing potion, one injury 2★ (Lv 6, 113); healing potion, all injuries 3★ (Lv 11, 273); attribute trade 3★ (Lv 11, 273); Reroll an attack 3★ (Lv 11, 273); Annul a skill 4★ (Lv 16, 865). A Skill XP item holds 1 XP a gold of its value (D-1094 point 4).
 
 ## Decided by D-0970
 - **Name:** Consumables, in the Inventory. "Currency" is not a player-facing word for them.
