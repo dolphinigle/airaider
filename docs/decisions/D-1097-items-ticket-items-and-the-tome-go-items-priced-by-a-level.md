@@ -108,6 +108,10 @@ The designer, verbatim: "yes specific form should stay. theyre all UNCOMMON."
 
 30. **The specific Skill XP item stays, Uncommon at every star** (as the random form); the generic form Rare at every star (point 27).
 
+The designer, verbatim: "its fine that skill XP can get "sld" via captives, since captive price isnt multiplied"
+
+31. **Skill XP items keep working on captives**, and a captive's price keeps counting its XP at 1 gold (D-1094 point 4): selling an item's XP through a captive is allowed, since the price is not multiplied (point 26's open question closed).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
