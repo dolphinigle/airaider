@@ -111,6 +111,10 @@ Claude laid out both readings (one lesson 2 weeks; the whole easy ask 2 weeks, C
 
 42. An easy captive request (Obedience and the skill to L) takes: 2 weeks below Lv 11 with one Trainer (a lesson a week, back to back); at Lv 11, 3 weeks with the second Trainer (6 without); then a straight ramp to 4 weeks at Lv 21 (Claude's: Lv 16 3.5). A lesson's weeks w(L) = 1 below Lv 11, 3 at Lv 11, 4 at Lv 21, and the XP table = w(L) x 10 x (WP(L) - WP(1)): Lv 6 29, Lv 11 240, Lv 16 620, Lv 21 1,456 (amends D-1094 point 30's flat 4).
 
+The designer, verbatim (2026-11-20), on point 42's flat 2 weeks then 3: "from 1 to 11 should be smoother."
+
+43. The easy request's weeks rise in a straight line from Lv 1 to Lv 11 instead of staying flat (Claude's reading): one Trainer, 2 weeks at Lv 1 to 3 weeks just under Lv 11 (a lesson 1 to 1.5 weeks, back to back); from Lv 11 two Trainers, 3 weeks to 4 at Lv 21 (a lesson 3 to 4 weeks, side by side). The XP table = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,456. A lesson's weeks double at Lv 11, exactly what the second Trainer gives back.
+
 ## Consequences
 
 - Nothing built. Settled with the designer, then written into forge.md and the plan.
