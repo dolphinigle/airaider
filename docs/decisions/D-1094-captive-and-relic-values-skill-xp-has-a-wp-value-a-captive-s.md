@@ -88,6 +88,12 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - (7) The Contracts Office's Captive buyer kind goes.
     - (8) Trained skills carry when a captive is broken into a thrall or won over into a merc.
     - (10) A captive (or thrall) lesson takes two workers: a Guard on Intimidation and a Teacher on the taught skill. The skill stops at the lower of the Guard's Intimidation and the Teacher's skill. The pair's WP is twice a merc lesson's, so a request's budget doubles: the ask's WP x 2 x the multiplier. The Pit's slots take thralls too.
+33. Levelling (the designer, 2026-11-20, on Claude's buildings page https://claude.ai/artifact/2Gct2VYCJ6nA3t2negopfJ): "levelling: i think you should change level so unit level is basically max of its skills. it levels up when a skill it has reaches a level no other skill has. This way its unified i think. in the game, you can put unit XP to be the max xp of all its skills. with morale blocks." Claude's reading:
+    - A unit's level = its highest skill level; it levels up when a skill passes every other. Its XP bar shows that top skill's XP. Morale (Terror for a thrall) still caps the levels a skill can reach, so it caps the level.
+    - Character XP goes: the level XP table, work XP, quest XP and the Pit's Trainee XP; a tome gives skill XP. The Level lesson (D-1093) goes, so point 32 (1)'s reading holds: training a skill is how a unit levels.
+    - The natural pace holds: the Job skill gains point 30's organic XP (its bar / the key table's weeks at the level), so a working merc reaches each level when it does today.
+    - A captive gets a level too (its top skill); its price stays by its skills.
+34. The name (the designer, 2026-11-20): "broker hall is fine. ok propose job name and toggleables." The request building is the Broker's Hall.
 
 ## Consequences
 
