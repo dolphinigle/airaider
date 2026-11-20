@@ -67,7 +67,13 @@ The designer, verbatim:
 
 > "for the thresholds for easy/medium/hard/nightmare, pick the increased rarity minimum so that: for medium common = uncomomn, fior hard com = unc = rare, for gnithamre com = unc = rare = epic."
 
-9. **A difficulty's IR is the least that evens its lower words**: easy +0%; medium the least that makes Common = Uncommon; hard Common = Uncommon = Rare; nightmare Common = Uncommon = Rare = Epic. Derived on the base weights and each cap (IR = 100 / (n x the n-th word's share + the shares above it) - 1, shares in % after the cap): **medium +59.6%, hard +139.6%, nightmare +438.9%**. Odds a draw: easy 63 / 24 / 13%; medium 36.6 / 36.6 / 19.6 / 7.2%; hard 29.2 / 29.2 / 29.2 / 10.7 / 1.7%; nightmare 24.0 x 4, Legendary 3.8%, Mythic 0.11%. They re-derive if the base weights change.
+9. ~~A difficulty's IR is the least that evens its lower words~~ (withdrawn by point 10: not big enough): easy +0%; medium the least that makes Common = Uncommon; hard Common = Uncommon = Rare; nightmare Common = Uncommon = Rare = Epic. Derived on the base weights and each cap (IR = 100 / (n x the n-th word's share + the shares above it) - 1, shares in % after the cap): **medium +59.6%, hard +139.6%, nightmare +438.9%**. Odds a draw: easy 63 / 24 / 13%; medium 36.6 / 36.6 / 19.6 / 7.2%; hard 29.2 / 29.2 / 29.2 / 10.7 / 1.7%; nightmare 24.0 x 4, Legendary 3.8%, Mythic 0.11%. They re-derive if the base weights change.
+
+The designer, verbatim:
+
+> "ok thats not big enough. use the earlier number but do change medium to 60%"
+
+10. **The difficulty's IR: easy +0%, medium +60%, hard +200%, nightmare +800%.** Odds a draw (cap first): easy 63 / 24 / 13%; medium 36.6 / 36.6 / 19.6 / 7.2%; hard 28.2 / 28.2 / 28.2 / 13.4 / 2.1%; nightmare 23.4% Common to Epic, Legendary 6.3%, Mythic 0.18%.
 
 ## Consequences
 
