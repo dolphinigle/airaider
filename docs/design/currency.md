@@ -75,10 +75,9 @@ An item's value = the easy quest's whole reward at its level (D-1097 point 15; t
 | Skill XP, specific (designer: from Lv 1) | Lv 1 (18) | 6 (113) | 11 (273) | 16 (865) | 21 (1,742) |
 | Skill XP, random | 1 (18) | 4 (72) | 9 (198) | 14 (654) | 19 (1,337) |
 | Skill XP, generic | 3 (53) | 8 (165) | 13 (560) | 18 (1,153) | 21 (1,742) |
-| Raise, specific (designer: from Lv 11) | - | 11 (273) | 14 (654) | 18 (1,153) | 21 (1,742) |
-| Raise, specific, half stars (D-1097 point 22) | - | 2½★ 13 (560) | 3½★ 16 (865) | 4½★ 19 (1,337) | - |
-| Raise, volatile (D-1097 point 24: as specific) | - | 11 (273) | 14 (654) | 18 (1,153) | 21 (1,742) |
-| Raise, generic | - | - | 16 (865) | 20 (1,533) | 21 (1,742) |
+| Raise, specific (2½★ to 5★, D-1097 point 25) | - | 2½★ 11 (273), 3½★ 15 (756), 4½★ 19 (1,337) | 13 (560) | 17 (982) | 21 (1,742) |
+| Raise, volatile (as specific) | - | 2½★ 11 (273), 3½★ 15 (756), 4½★ 19 (1,337) | 13 (560) | 17 (982) | 21 (1,742) |
+| Raise, generic | - | 2½★ 13 (560), 3½★ 17 (982), 4½★ 21 (1,742) | 15 (756) | 19 (1,337) | 21 (1,742) |
 | Add a skill, every form (designer: Lv 16) | 16 (865) | 17 (982) | 18 (1,153) | 20 (1,533) | 21 (1,742) |
 
 

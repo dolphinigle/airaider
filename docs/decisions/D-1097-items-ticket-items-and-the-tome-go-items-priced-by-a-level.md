@@ -87,6 +87,10 @@ The designer, verbatim (2026-11-21): "the volatile one is same, its capped by th
 
 24. **The volatile raise sits at the specific raise's levels**: capped by the item's star like it, so 2★ Lv 11, 2½★ 13, 3★ 14, 3½★ 16, 4★ 18, 4½★ 19, 5★ 21 (point 9's "2 levels lower" withdrawn for it).
 
+The designer, verbatim (2026-11-21): "raise skil items tshould start at 2.5* instead" / "generic raise skill should have a 2.5* versino"
+
+25. **Every raise starts at 2½★** (specific, volatile and generic; the 2★ raises go, and the generic one gains a 2½★). Claude's levels: a raise's level is its star's cap level (4 levels a star plus 1), so the lowest, 2½★, sits on the designer's Lv 11 floor: specific and volatile 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ 21 (273 / 560 / 756 / 982 / 1,337 / 1,742 gold); generic 2 levels higher, capped at 21: 13, 15, 17, 19, 21, 21. Points 22 and 24's levels are replaced. Rarities stay D-0972's until the rarity table (the 2½★ the "+" tier below 3★'s).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
