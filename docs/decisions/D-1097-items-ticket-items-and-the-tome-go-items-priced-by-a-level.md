@@ -116,6 +116,10 @@ The designer, verbatim: "when i say you should multiple xp from skill xpitems, y
 
 32. **A Skill XP item's XP and value are multiplied together**: x5 to start (Claude's pick in the designer's 5 to 10), so it holds 5 x its level's easy reward in XP and is worth the same in gold (1 XP a gold kept): specific 1★ 90, 2★ 565, 3★ 1,365, 4★ 4,325, 5★ 8,710; random 2 levels lower, generic 2 higher. It drops only from a budget that fits that value (point 28).
 
+The designer, verbatim: "skill xp random is uncommon, skil xp specific is uncommon+, skill xp generic is rare"
+
+33. **The Skill XP items' rarities**: random Uncommon, specific Uncommon+, generic Rare, at every star (amends point 30's specific Uncommon).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
