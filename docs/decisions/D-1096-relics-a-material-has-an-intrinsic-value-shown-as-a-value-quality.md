@@ -116,6 +116,15 @@ The designer, verbatim (2026-11-20), on point 42's flat 2 weeks then 3: "from 1 
 43. The easy request's weeks rise in a straight line from Lv 1 to Lv 11 instead of staying flat (Claude's reading): one Trainer, 2 weeks at Lv 1 to 3 weeks just under Lv 11 (a lesson 1 to 1.5 weeks, back to back); from Lv 11 two Trainers, 3 weeks to 4 at Lv 21 (a lesson 3 to 4 weeks, side by side). The XP table = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,456. A lesson's weeks double at Lv 11, exactly what the second Trainer gives back.
 44. The designer, verbatim (2026-11-20): "merc lesson indeed follow the same table." The Training Ground's merc lessons use this XP table too (one formula, D-1094 point 32 (1)).
 
+Claude recapped the design and listed six undesigned items. The designer, verbatim (2026-11-20): "(1) value star should be fixed gold band yeah, with 5* being extmreley, extmreley hard to get. most of the games youll stuck with 4* at most. (2) this should lower the INTRINSIC VALUE by a percentage, instead of the value star. the value star follows. (3) material qualities are from tickets right? ticket should roll using same formula as rolling tickets -> mercs and tickts -> captives. material -> relic should just be adding shape and minor changes. (4) Obedience acts as another cap like TERROR for thralls, its just a cap on the max level it can achieve and effective level. also no, fresh captives cannot arrive with skills above lv 1. where did yo get this from? didnt we rule that ALL MERCS AND CAPTIVES START AT LEVEL 1???? to make training rooms valuable. (5) should have rarity slider like in captives. reward is proportionally adjusted to it. (6) its fine. it basically should mirror war room / the captive broker hall, since they are all "gold buildings""
+
+45. A Value star is a fixed gold band. 5★ Value is extremely, extremely hard to get: most games top out at 4★.
+46. A pick lowers the intrinsic value by a percentage; the Value star follows from the value.
+47. A Material's qualities come from its ticket, rolled by the same formula that rolls a ticket into a merc or a captive. Forging a Material into a relic only adds its shape (the Type) and minor changes.
+48. Obedience is a cap like a thrall's Terror: on the highest level a skill can reach and on its effective level. A fresh captive never arrives with a skill above Lv 1: all mercs and captives start at Lv 1 (D-1087 point 4 for recruits; the designer: "to make training rooms valuable"). (Claude had read today's engine, which deals a captive its BASE skill levels from its Unknown's level.)
+49. A relic request has a slider, as a captive request's level slider, on the asked rarity; its reward scales with it.
+50. The Contracts Office with no Job is fine: it mirrors the War Room and the Broker's Hall ("they are all "gold buildings"").
+
 ## Consequences
 
 - Nothing built. Settled with the designer, then written into forge.md and the plan.
