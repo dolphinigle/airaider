@@ -173,6 +173,11 @@ The designer, verbatim:
 
 29. **Inside a row, the options in its cell are equally likely** (specific or volatile raise, craft or martial Add a skill, random or specific Skill XP at Uncommon+, and so on).
 
+Claude proposed: a gold draw pays the whole budget left and ends the pull; the third non-gold draw ends it too, the rest paid in gold; every row's weight 1 to start (gold half of a Common draw, so about a third of an easy quest's first draws cash out). The designer, verbatim: "yes gold is valuable, that is good."
+
+30. **A gold draw pays the whole budget left and ends the pull; the third draw that is not gold also ends it, the rest paid in gold** (D-1092's end of the pull, with gold now a row).
+31. **Every row's weight is 1 to start**: a row's odds at a tier are 1 over the rows there. The weights are fitted to the economy's needs later, on paper (plan step 4).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
