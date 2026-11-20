@@ -19,7 +19,7 @@ Step 1's second half of [design/loot-and-values-plan.md](../design/loot-and-valu
 
 The designer, verbatim (2026-11-20): "ok i feel those are bad. Its just captives with extra steps. Here's what i propose isntead: MATERIALS have an instrinsic value instead, and theres a new VALUE quality on it that is roughly proportional to this intrinsic value. When made into a relic, the value is translated with some randomness. material tickts have rarity in it that is translated to the material it spawn. what do u think? this way we can SEGREGATE material value with material rarity."
 
-1. Rejected: relic levels and the captive-style relic pillar (tempering, the level caps, relic requests on the Broker's Hall board).
+1. Rejected: relic levels and the captive-style relic pillar (tempering, the level caps, a relic's value grown by work). Where relic requests live: point 8.
 2. A Material has an intrinsic value, and a new **Value** quality on it shows it, roughly proportional.
 3. Forging carries the Material's value into the relic, with some randomness.
 4. A Material ticket carries a rarity, which passes to the Material it spawns. Value and rarity are kept apart.
@@ -36,7 +36,11 @@ The designer, verbatim (2026-11-20), asked whether Value feeds the relic's power
 
 7. A relic's value sets only its price and its Value quality. Its power is apart from it, except that a relic slot may ask for the Value quality, which then counts as any wanted quality does (its stars in the slot score).
 
-Open, asked of the designer: where relic requests live and how they pay.
+The designer, verbatim (2026-11-20), asked where relic requests live: "relic requsets live together with the requests building"
+
+8. Relic requests live on the requests building's board, the Broker's Hall (D-1094 point 34), beside the captive requests. The Contracts Office's Relic buyer goes (Claude's reading, as its Captive buyer went, D-1094 point 32 (7)).
+
+Open, asked of the designer: how a relic request pays.
 
 ## Consequences
 
