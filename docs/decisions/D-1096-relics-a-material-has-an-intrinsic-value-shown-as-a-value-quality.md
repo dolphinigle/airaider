@@ -125,6 +125,13 @@ Claude recapped the design and listed six undesigned items. The designer, verbat
 49. A relic request has a slider, as a captive request's level slider, on the asked rarity; its reward scales with it.
 50. The Contracts Office with no Job is fine: it mirrors the War Room and the Broker's Hall ("they are all "gold buildings"").
 
+Claude asked where the Value bands sit, the size of a pick's cut, how the slider scales a reward, and whether forging still adds a Skill quality. The designer, verbatim (2026-11-20): "(1) should be derived yea but "soft derived" and then adjusted appropriately. yours should be roughly correct. in genearl it should be derived from quest reward result, e.g., 5* is like a full nightmare gold reward at 5*. (2) each 10% . multiplicative, is good for staritng out, ill test itduring play. (3) this is for both captive and relic. This is like, say for captives we use level 4. then it should bgive reward by the level 4 row on the core table. same with relics. (4) no forging no longer adds skill quality, i should all be froem the materials."
+
+51. The Value star bands are soft-derived from the quest rewards, then adjusted: Claude's row lean is roughly right (1★ about a ticket's value at Lv 1, 2★ from Lv 6's, 3★ from Lv 11's, 4★ from Lv 16's), and 5★ is about a whole nightmare quest's gold reward at the top (Claude's reading of "at 5*": Lv 21).
+52. Each pick cuts the intrinsic value by 10%, multiplicative (two picks: x 0.81); a starting number the designer tests in play.
+53. A request's slider picks a row of the key table, and the reward is read at that row, for captives and relics alike: a captive request at Lv 4 pays by the Lv 4 row. (Claude's reading for relics: the rarity slider maps to a row as the level slider does, and the request asks and pays at that row.)
+54. Forging adds no Skill quality: every quality comes from the Material (point 47). Forging gives the Type, Craftsmanship and the traits.
+
 ## Consequences
 
 - Nothing built. Settled with the designer, then written into forge.md and the plan.
