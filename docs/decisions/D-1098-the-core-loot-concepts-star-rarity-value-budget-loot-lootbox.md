@@ -167,6 +167,12 @@ Claude proposed the rows: Gold, Goods, Recruit ticket, Captive ticket, Material 
 
 28. **The loot table's rows stand**, and **a thing with one fixed rarity sits on two tiers, its word and the "+" after**: gold Common and Common+; Skill XP random Uncommon and Uncommon+, specific Uncommon+ and Rare, generic Rare and Rare+ (Claude's reading of "for all the items"); healing potion (one injury) Rare and Rare+, (all injuries) Epic and Epic+; attribute trade, Reroll an attack and Annul Epic and Epic+.
 
+The designer, verbatim:
+
+> "do weights. within each "row" if it has several options it should pick equally. also what happens if you pick something and you still havea lot of budget remains? i forgot"
+
+29. **Inside a row, the options in its cell are equally likely** (specific or volatile raise, craft or martial Add a skill, random or specific Skill XP at Uncommon+, and so on).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
