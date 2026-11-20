@@ -191,6 +191,12 @@ Claude proposed the other rows' discounts (Skill XP 25%, lootbox 25%, Material t
 
 34. **Each row has an unlock requirement, when it starts to drop.** Claude's proposal (pending): gold and recruit tickets always; goods of tier T once the base's highest building tier is T - 1 or more (today's rule); captive tickets once the Prison (the pens) stands; Material tickets once the Forge stands; every item row and the lootbox once the Warehouse (the Inventory) stands. A row not yet unlocked is skipped at its rarity.
 
+The designer, verbatim:
+
+> "for value discount, instead of writing discount should write the "price multiplier" instead, e.g., 1.0 for gold and 0.8 for goods"
+
+35. **A row's discount is written as its price multiplier**: what a thing costs from the budget per gold of its value (1 / (1 + the discount)). Gold 1.0, goods 0.8 (the designer's); Claude's proposals: Skill XP 0.8, lootbox 0.8, Material ticket 0.67, the other items 0.67, recruit and captive tickets 0.5 (D-1088's takes for the tickets and items).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
