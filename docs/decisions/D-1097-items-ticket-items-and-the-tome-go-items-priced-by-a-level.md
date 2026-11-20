@@ -100,6 +100,10 @@ The designer, verbatim (2026-11-21): "so for skipp XP items it should work diffe
 27. **A Skill XP item's rarity is fixed by its form, not its star**: the random form is Uncommon at every star, the generic form Rare at every star.
 28. **Its star is picked by the budget**: once a Skill XP item is drawn, it is the highest star whose value fits the budget left.
 
+The designer, verbatim: "thats why i think you want a much higher xp they give"
+
+29. **Why the XP is high (point 26)**: a Skill XP item is common and its star follows the budget, so it turns much of what is left into XP; it must give far more XP than its gold would buy to be worth the draw.
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
