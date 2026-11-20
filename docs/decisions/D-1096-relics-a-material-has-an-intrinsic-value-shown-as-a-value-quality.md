@@ -91,7 +91,12 @@ Claude agreed, derived the request pay (an easy captive ask is two lessons, Obed
 33. A thrall keeps Obedience as a cap beside Terror; a captive won over into a merc drops it.
 34. Value is unrelated to Craftsmanship. Forging only raises Craftsmanship, never lowers it.
 
-Open: what each difficulty adds to the ask (Claude's lean: the captive ladder's stacking, a Type, then a quality, then a trait).
+Claude asked what each relic difficulty adds and whether the Broker's Hall and the Contracts Office become one building. The designer, verbatim (2026-11-20): "(1) since we have two trainign for each captive, pls halve the overall training cos, i.e., halve the WP -> XP value. (2) relic difficulty should be similar to captive requests yes. that sounds good. (3) no two buildings, they are DIFFERENT enough" "i think contract office should LOSE its worker slot though"
+
+35. A captive ask now takes two lessons, so the overall training cost halves: the WP an XP costs halves (amends D-1094 point 30). Claude's reading: the skill XP table halves to 2 x 10 x (WP(L) - WP(1)) (Lv 6 57, Lv 11 160, Lv 16 354, Lv 21 728), 1 XP still 1 gold, so each lesson takes about 2 weeks and an easy request's two lessons about the 4 weeks D-1094 set; the one formula holds for the Training Ground's merc lessons too, and organic XP (the bar / the weeks at the level) keeps a working merc's pace.
+36. Relic difficulties stack as captive requests do: easy a relic of the asked Type; medium + one quality; hard + one trait; nightmare + a second quality.
+37. The Broker's Hall and the Contracts Office stay two buildings ("DIFFERENT enough"), shown in the one requests screen (point 19).
+38. The Contracts Office loses its worker place (the Broker, on Negotiation, D-0845; its work paid as gold, D-1019, D-1035): no Job, as the War Room and the Broker's Hall.
 
 ## Consequences
 
