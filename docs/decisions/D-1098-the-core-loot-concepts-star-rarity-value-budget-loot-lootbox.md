@@ -178,6 +178,13 @@ Claude proposed: a gold draw pays the whole budget left and ends the pull; the t
 30. **A gold draw pays the whole budget left and ends the pull; the third draw that is not gold also ends it, the rest paid in gold** (D-1092's end of the pull, with gold now a row).
 31. **Every row's weight is 1 to start**: a row's odds at a tier are 1 over the rows there. The weights are fitted to the economy's needs later, on paper (plan step 4).
 
+Claude proposed a slot share (the budget left over the draws left) for the rows whose amount is not fixed. The designer, verbatim:
+
+> "no. so remember that LOOT should assign ALL the budget it has. for quests that have half gold half loot, only half of it is given to the loot engine. so for each draw, it should use ALL budgets it have (first mulpitlied by the +10% variance). need two things: assigning WEIGHTS to each row, and also assigning "value discount" to each row, if any. for example, gold should be 0% discount. goods is like 25% discount? (meaning say you have budget 100 assigned to goods T1, then its as if you have 125 budget)."
+
+32. **Loot assigns all the budget it is given.** A draw uses all the budget it has, first multiplied by the ±10% variance (Claude's reading: a row whose amount is not fixed, gold, goods, a Material ticket, a lootbox, takes all of it; a thing with a fixed value takes its value, and the pull goes on with the rest).
+33. **Each row has a weight and a value discount.** The discount is a bonus on the budget the row is given: gold 0%; goods about 25% (a budget of 100 given to T1 goods buys 125 worth). It replaces D-1088's takes (2/3 and 1/2) and point 20's column.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
