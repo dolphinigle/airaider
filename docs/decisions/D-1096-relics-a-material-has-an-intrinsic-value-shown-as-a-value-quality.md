@@ -62,6 +62,10 @@ Claude proposed a relic request pay as a captive request does (the full price pl
 17. The board holds ONE relic request at a time (the designer: checking the board every week is too annoying; captive requests may follow later, not yet).
 18. A "looking for" menu sets what the relic request asks: the relic Type (Claude's reading: as the Inn's Wanted notice sets a skill) and its difficulty, easy / medium / hard / nightmare, the higher ones unlocked by upgrades.
 
+The designer, verbatim (2026-11-20): "the UI for all the requests (captive requests, relic requests, goods request) should be in the same ui"
+
+19. Captive requests, relic requests and goods requests (the Contracts Office's Supply) show in one requests screen. Asked of the designer: whether that also makes them one building (point 8 read "the requests building" as the Broker's Hall; the Contracts Office's board is the one requests.md names).
+
 Open: what each difficulty adds to the ask (Claude's lean: the captive ladder's stacking, a Type, then a quality, then a trait).
 
 ## Consequences
