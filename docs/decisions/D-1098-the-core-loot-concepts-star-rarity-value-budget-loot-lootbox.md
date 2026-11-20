@@ -109,6 +109,12 @@ On the catalogue's goods (Claude had proposed T1 Common, T2 Uncommon, T3 Rare, T
 
 16. **A good's rarity is by its tier**: T1 Common, T2 Common+, T3 Uncommon, T4 Uncommon+.
 
+The designer, verbatim:
+
+> "lootbox should have 1, 1.5, 2, 2.5, 3, ... -- its rarity is the same with it, (eg 1 is common)"
+
+17. **A lootbox has half stars, 1★ to 5★, and its rarity is its star**: 1★ Common, 1½★ Common+, 2★ Uncommon, up to 5★ Legendary (as the tickets' star to rarity). Point 8's contents' IR by star then takes the half steps (Claude's: +625% a half star).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
