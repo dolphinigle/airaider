@@ -83,6 +83,10 @@ The designer, verbatim (2026-11-21): "remove "raise a skill random" items." / "t
 
 23. **The random raise goes** (raise a random held skill, nothing if it is at the item's star): not fun. Built: it leaves the catalogue, its names and targets, `P.inventory.gold`, the auto-player and the tests. The specific, generic and volatile raises stay.
 
+The designer, verbatim (2026-11-21): "the volatile one is same, its capped by the item's star."
+
+24. **The volatile raise sits at the specific raise's levels**: capped by the item's star like it, so 2★ Lv 11, 2½★ 13, 3★ 14, 3½★ 16, 4★ 18, 4½★ 19, 5★ 21 (point 9's "2 levels lower" withdrawn for it).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
