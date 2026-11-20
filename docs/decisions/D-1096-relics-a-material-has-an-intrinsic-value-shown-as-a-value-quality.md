@@ -107,6 +107,10 @@ The designer, verbatim (2026-11-20): "yes okk instead of two trainer two trainee
 40. Both training buildings (the Training Pit and the Training Ground) start with one Trainer and one trainee; an upgrade later opens a SECOND Trainer place on the same trainee (replacing point 23's two pairs). The two Trainers teach the same skill or different ones, and their results add: an Intimidation Trainer and a Nature Trainer raise Obedience and Nature together. (Claude's: each Trainer's XP stops at its own cap.)
 41. The XP progression changes with it: until the second place opens (about Lv 11), training a captive takes 2 weeks; from there it ramps up to D-1094's 4 weeks for an easy request at Lv 21 (amends D-1094 point 30). Asked of the designer: whether "2 weeks" is one lesson or the whole easy ask.
 
+Claude laid out both readings (one lesson 2 weeks; the whole easy ask 2 weeks, Claude's lean). The designer, verbatim (2026-11-20): "ok on level 11 should be 3 weeks then (so 3 weeks with 2nd trainer, 6 without) to make the curve smoother."
+
+42. An easy captive request (Obedience and the skill to L) takes: 2 weeks below Lv 11 with one Trainer (a lesson a week, back to back); at Lv 11, 3 weeks with the second Trainer (6 without); then a straight ramp to 4 weeks at Lv 21 (Claude's: Lv 16 3.5). A lesson's weeks w(L) = 1 below Lv 11, 3 at Lv 11, 4 at Lv 21, and the XP table = w(L) x 10 x (WP(L) - WP(1)): Lv 6 29, Lv 11 240, Lv 16 620, Lv 21 1,456 (amends D-1094 point 30's flat 4).
+
 ## Consequences
 
 - Nothing built. Settled with the designer, then written into forge.md and the plan.
