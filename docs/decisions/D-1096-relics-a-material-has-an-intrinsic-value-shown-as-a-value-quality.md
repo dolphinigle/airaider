@@ -32,7 +32,11 @@ The designer, verbatim (2026-11-20), asked whether a Material's value is drawn i
 
 6. A Material's rarity works as a recruit's (D-1094 point 9, D-1089): its star is its rarity on the one ladder (a 1★ Common, a 4★ Epic), not a value band. Its value is its own roll, apart from the rarity (Claude's reading).
 
-Open, asked of the designer: whether Value feeds the relic's power or only its worth; where relic requests live and how they pay.
+The designer, verbatim (2026-11-20), asked whether Value feeds the relic's power or only its worth: "no value is only affect two things: its price and the value quality. power is ORTHOGONAL to it unless a relic slots asks for the value quality."
+
+7. A relic's value sets only its price and its Value quality. Its power is apart from it, except that a relic slot may ask for the Value quality, which then counts as any wanted quality does (its stars in the slot score).
+
+Open, asked of the designer: where relic requests live and how they pay.
 
 ## Consequences
 
