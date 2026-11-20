@@ -37,6 +37,19 @@ Claude proposed base odds from D-0973's weights and an "increased rarity" per so
 
 3. **The difficulty caps the rarity**: easy up to Rare, medium up to Epic, hard up to Legendary, nightmare up to Mythic; requests the same. Claude's reading: a word takes its "+" tiers (Rare includes Rare+; Mythic includes Mythic+ and Mythic++), and the odds below the cap are the base weights (D-0973), rescaled.
 
+The designer proposed how increased rarity works, verbatim:
+
+> "ok i think rarity increase should work like this: multiply all the probability by the increased rarity (eg for 50%, mulitply everything by 1.5). then reduce thecomon to make it 100% again (so in the above xample, common becomes around 20%). then flatten the first, so since uncommon is 23% > 20%, then both common and uncommon becomes 21.5%. so at infinity rarity, the cahnce becomes equal for all common, uncommon, rare, peic, legendary, mythic. is this a good way to do it?"
+
+> "alternatively, we can multiply all probability by the increased rarity, then just remove the probability from the first ones until 100%. so meaning you can make mythic 100% at infiniet probaiblity. which one do you think is better?"
+
+Claude recommended the first (bounded: at infinity every word up to the cap is even; Common stays as the cheap filler a small budget needs; the top words' odds are the same under both up to about +200%). The designer, verbatim:
+
+> "ok. lets try this: easy 0% rarity, medium 50%, hard 200%, nightmare 800%."
+
+4. **Increased rarity (IR)**: every word above Common is multiplied by (1 + IR), Common takes what is left of 100%, and any word that falls below the next one is averaged with it (and on up), so the odds never rise with rarity. At infinite IR every word up to the cap is equally likely. Claude's: the cap applies first; it runs on the six words, a word's "+" tiers keeping their base split.
+5. **The difficulty's IR, to try**: easy +0%, medium +50%, hard +200%, nightmare +800%. Requests the same (point 3).
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
