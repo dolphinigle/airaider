@@ -1,7 +1,7 @@
 ---
 id: D-1096
 title: "Relics: a Material has an intrinsic value, shown as a Value quality, kept apart from its rarity (relic levels rejected)"
-status: proposed
+status: accepted
 date: 2026-11-20
 decided-by: designer
 supersedes: []
@@ -72,7 +72,7 @@ The designer, verbatim (2026-11-20): "previously, forger had this requirement ri
 
 The designer then explained a system for both (verbatim, 2026-11-20): "first for captives. captives should have a new captive-only skill: Obedience. It starts at level one. it acts as another level cap. (2) remove the "trainer" and "guard" slots from the captive training building, it just have the "trainer" and "captive" now. obedience can be trained here, by a merc with INTIMIDATION skill, and intimidation acts as the "cap" for the obedience. captives and thralls CANNOT be trained in intimidation, and no captive / thrall requests/job should ask for intimidation. -- rebalance captive request appropriately with this change (3) with this change, you can restore two slots back to the captive trainer building (so that at certain upgrade, it has two trainer slots and two trainee slots). you can restore two slots on the merc training building too to keep them consistent. (4) like every other skills, you can train it at a later date too. For example, say you have a level 3 obedience thrall. once your intimidation merc levels to 4, you can retrain it to 4 therefore inreasing its level cap (5) Relics act in a very similar manner: relic's CRAFTSMANSHIP now acts as the "obedience" for relics. Forging now works this way: when a material is first forged, it is rolled into a relic, where it has VALUE quality. The base qualities is rolled once there, for example, it can have a 4* Doctoring but with only 2 craftsmasnhip, while its BASE doctoring is 4*, its EFFECTIVE doctoring is 2*. THe craftsmanship quality is special: it is not INNATE to the material, but rather, it is EQUAL to the crafter's crresponding skill (eg tailoring for clothing type relics). Adding leans / types etc decrease its VALUE instead by an amount depending on how much leans you have. in the same building, you can re-FORGE a relic to increase its craftsmanship to the forger's skill, without any penalty except a week spent by the forger. what do you think of this system so far?"
 
-Proposed by the designer, not yet accepted (amends D-1094 points 10, 32 (10), 36a and captives.md sections 3 and 4 when accepted):
+The designer's system (accepted with Claude's leans below, points 28 to 34; amends D-1094 points 10, 32 (10), 36a and captives.md sections 3 and 4):
 21. Captives get a captive-only skill, **Obedience**, starting at Lv 1; it is one more level cap.
 22. The Training Pit's Overseer and Tutor pair goes: a lesson is a **Trainer** and a **Captive**. A merc Trainer on Intimidation trains Obedience, capped by its Intimidation. Captives and thralls never train Intimidation, and no captive or thrall request or Job asks for it. Captive requests are rebalanced to this.
 23. Two lesson places come back at an upgrade, in the Training Pit (two Trainers, two students) and in the Training Ground, the same in both.
@@ -80,6 +80,16 @@ Proposed by the designer, not yet accepted (amends D-1094 points 10, 32 (10), 36
 25. A relic's **Craftsmanship** is its Obedience. Forging rolls the Material into a relic once: its Value quality and its base qualities (a 4★ Doctoring). Craftsmanship is not the Material's: it equals the Forger's skill the Type reads (Tailoring for clothing). A quality works at its effective stars, the lower of its base and the Craftsmanship (4★ Doctoring at Craftsmanship 2 works as 2★).
 26. The picks (Type, leans) lower the Value, by how many are made, not the Craftsmanship.
 27. Re-forging at the Forge raises a relic's Craftsmanship to the Forger's skill, at no cost but the Forger's week.
+
+Claude agreed, derived the request pay (an easy captive ask is two lessons, Obedience to L and the skill to L, so the old x 2 for two workers falls out of the work) and asked four things. The designer, verbatim (2026-11-20): "value is not luck from opening ticket. ticket has a value for relics and it just gets translated into the relic. - selling relic similar to selling captives have a price cut, so players are encouraged to sell via relic requests - request pay is correct. - skill to star is derived from the star cap. e.g., a 5* skill has no cap (effective soft cap 21), so a 21 forger creates a 5* craftsmanship.  so yea your system is good. (2) relic power is the AVERAGE of all the qualities the slot wants plus traits. (3) yes thrall keeps obedience as a cap besides terror. captives converted drop obedience correct. (4) no value is unrelated to craftsmanship. yes forging only increase it"
+
+28. A relic's value is not luck at the opening: the Material ticket carries a value, and it passes into the relic as it is (amends point 3's randomness).
+29. A relic sold outside a request takes a price cut, as a captive sold at the Captive Market does (D-1094 point 13: 1/2), so requests are where relics sell.
+30. The request pay is as Claude derived: a captive ask's training WP counts its Obedience lesson and its skill lesson.
+31. A Forger's skill level gives Craftsmanship stars by the star cap (4 levels a star plus 1; a 5★ skill has no cap, its soft cap 21): a Lv 21 Forger forges 5★. Claude's reading: Craftsmanship = (the Forger's level - 1) / 4 in half stars, so Lv 5 1★, Lv 9 2★, Lv 13 3★, Lv 17 4★, Lv 21 5★.
+32. A relic's power in a slot = the AVERAGE of the effective stars of every quality the slot wants, plus its traits (Claude's reading: a wanted quality it lacks counts 0). Craftsmanship no longer adds itself.
+33. A thrall keeps Obedience as a cap beside Terror; a captive won over into a merc drops it.
+34. Value is unrelated to Craftsmanship. Forging only raises Craftsmanship, never lowers it.
 
 Open: what each difficulty adds to the ask (Claude's lean: the captive ladder's stacking, a Type, then a quality, then a trait).
 

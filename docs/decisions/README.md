@@ -952,5 +952,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1093](D-1093-the-level-lesson-rounds-the-average-down-a-trainer-one-level.md) | "The Level lesson rounds the average down: a trainer one level up gives no lesson" | superseded → D-1094 | designer | 2026-11-20 |
 | [D-1094](D-1094-captive-and-relic-values-skill-xp-has-a-wp-value-a-captive-s.md) | "Captives, the third pillar: skill XP priced by WP, a unit's level its top skill, one-on-one lessons, the Broker's Hall's requests" | accepted | designer | 2026-11-20 |
 | [D-1095](D-1095-the-inn-and-the-captive-market-cost-no-gold-each-gives-a-tic.md) | "The Inn and the Captive Market cost no gold: each gives a ticket a week; D-1091's spending slider goes" | accepted | designer | 2026-11-20 |
-| [D-1096](D-1096-relics-a-material-has-an-intrinsic-value-shown-as-a-value-quality.md) | "Relics: a Material has an intrinsic value, shown as a Value quality, kept apart from its rarity (relic levels rejected)" | proposed | designer | 2026-11-20 |
+| [D-1096](D-1096-relics-a-material-has-an-intrinsic-value-shown-as-a-value-quality.md) | "Relics: a Material has an intrinsic value, shown as a Value quality, kept apart from its rarity (relic levels rejected)" | accepted | designer | 2026-11-20 |
 <!-- index:end -->
