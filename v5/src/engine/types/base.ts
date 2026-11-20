@@ -78,6 +78,7 @@ export interface PrestigeState {
   sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
   sources: Record<string, number>; // last count by source ('relics', 'Library' …; D-0606: no 'upgrades'), for the bar's tooltip
   rungs?: number;          // D-0367: ladder rungs paid so far (engine/base/ladder.ts); absent on an older save, counted from held then
+  boxes?: number;          // D-1099 point 4: the ladder's box rungs paid so far (P.prestige.ladder.boxes, in order); absent: none
   paidLog?: { week: number; reward: string }[]; // each rung paid, by its place on the ladder: the week it paid and what (the Ladder view); absent on an older save
 }
 

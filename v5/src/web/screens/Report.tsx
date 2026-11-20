@@ -19,6 +19,7 @@ import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
+import { unseenBoxes, useBoxesSeen } from '../BoxReveal';
 import { starNum } from '../icons';
 import { ChoiceBtn, Face, Silhouette, Sprite } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
@@ -386,6 +387,7 @@ function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: n
  * the week's level-ups (report.xp's `leveled`). Each shows once a save's week.
  */
 function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
+  useBoxesSeen();
   const r = s.report!, rungs = r.rungs ?? [];
   const sk = r.skillUps ?? [];
   const ups = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
@@ -396,7 +398,7 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   const forged = r.forged ? s.roster.relics.find(x => x.id === r.forged!.relic) : undefined; // D-0802: the Forge's relic, revealed first
   const n = (forged ? 1 : 0) + rungs.length + (ups.length ? 1 : 0);
   const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
-  if (i >= n) return null;
+  if (i >= n || unseenBoxes(s) > 0) return null; // D-1099: the week's lootbox reveals first
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
   if (forged && i === 0) {
     const f = r.forged!, by = unitById(s, f.by), luck = luckText(forged.craftsmanship, f.expected), open = askedBy(s, forged.type).open;

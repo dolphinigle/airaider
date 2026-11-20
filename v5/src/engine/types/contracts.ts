@@ -3,6 +3,7 @@
 // reassignment or reload), and a small tally of the week's takings for the history line.
 
 import type { RelicType } from '../data/content';
+import type { Drop } from './quest';
 
 export type OfferKind = 'supply' | 'loan' | 'relic' | 'captive';
 /** open: on the board; accepted: a Merc loan waiting for End week (the merc is away); done: resolved; declined: turned down. */
@@ -15,6 +16,9 @@ interface OfferBase {
   client: string;          // the engine's client name (the AI may rewrite it later; none is asked for yet)
   text: string;            // the ask as one line, written when the offer is dealt
   result?: string;         // once done: what happened (the report line)
+  // D-1097 point 14 ("for quests and all requests, should just make half of it to be gold, then the other half is given to the LOOT engine"):
+  // a request's pay, stamped when dealt: half its price in gold, the other half a loot pull (its things and the rest in gold); absent on a loan
+  pay?: { gold: number; drops: Drop[] };
 }
 /** Supply: deliver `qty` of a good from home stock for `price` gold (above the good's value, below the Market's buy price). */
 export interface SupplyOffer extends OfferBase { kind: 'supply'; good: string; qty: number; price: number }

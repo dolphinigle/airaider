@@ -377,6 +377,11 @@ export const P = {
       // prize's star (a relic while no Forge stands). A captive pays a recruit while no pens stand (D-0428)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
       recruitTickets: 2,     // D-1028 ("first two tickets should be both recruits"): the first this many unit tickets the ladder pays are recruits, rung 0's counted (so the first captive prize is a recruit)
+      // D-1099 point 4 ("add a few new prestige tiers to smooth out the tiers rewarding loot boxes of various rarties and values ... not too
+      // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
+      // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
+      // agent 4 (paper), each pegged to the economy where the paper reaches that rung
+      boxes: [{ after: 4, star: 1, worth: 100 }, { after: 14, star: 2, worth: 300 }, { after: 29, star: 3, worth: 800 }, { after: 49, star: 4, worth: 1500 }, { after: 79, star: 5, worth: 3000 }] as { after: number; star: number; worth: number }[],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the

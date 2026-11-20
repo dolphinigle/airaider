@@ -420,6 +420,7 @@ function turnWeek(s: GameState): void {
   s.week++;
   s.tally = {};
   delete s.raised;                                // D-0600: the report's dialogue read last week's
+  delete s.opened;                                // D-1099: last week's lootbox reveals
   newWeekRoster(s);
   pruneHidden(s);                                 // D-0721: a hidden recruit whose ticket is gone goes with the week
 }

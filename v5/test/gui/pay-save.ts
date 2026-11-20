@@ -26,4 +26,4 @@ for (let i = 0; i < 400 && r.screen.name !== 'reward'; i++) {
 }
 writeFileSync(join(dir, 'pay-reward.json'), JSON.stringify(r));
 const run = r.quest.run;
-console.log(JSON.stringify({ drops: q.nodes.flatMap(n => (n.drop ? [n.drop.kind === 'goods' ? `${n.drop.qty} ${n.drop.good}` : n.drop.ticket.kind] : [])), screen: r.screen.name, result: run?.result, paid: run?.paid, banked: run?.banked.goods }));
+console.log(JSON.stringify({ drops: q.nodes.flatMap(n => (n.drop ? [n.drop.kind === 'goods' ? `${n.drop.qty} ${n.drop.good}` : n.drop.kind === 'ticket' ? n.drop.ticket.kind : n.drop.kind] : [])), screen: r.screen.name, result: run?.result, paid: run?.paid, banked: run?.banked.goods }));

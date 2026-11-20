@@ -24,6 +24,7 @@ import { squadSize, worldLevel } from '../quest/board';
 import { unitStar, isLocked, baseLevel, captiveFloorAt, captiveMatches, captivePrice, captiveMarketOpen, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitCap, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
+import { difficultyRarity, dropWords, grantDrops, loot } from '../loot';
 
 export { OFFICE, awayIds, isLoaned, loanedOut, loansOf, offerById } from './read';
 
@@ -235,9 +236,33 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k) && (k !== 'captive' || (pensOpen(s) && captiveMarketOpen(s)))); // D-1068: Captive buyers once the Captive Market stands
   for (let i = kept.length, n = boardSize(s); i < n; i++) {
     const kind = weighted(s.rng, kinds, placeWeight);
-    s.contracts.offers.push(kind === 'supply' ? dealSupply(s, pay) : kind === 'loan' ? dealLoan(s, pay) : kind === 'captive' ? dealCaptive(s, pay) : dealRelic(s, pay));
+    const o = kind === 'supply' ? dealSupply(s, pay) : kind === 'loan' ? dealLoan(s, pay) : kind === 'captive' ? dealCaptive(s, pay) : dealRelic(s, pay);
+    if (o.kind !== 'loan') stampPay(s, o, pay.level);
+    s.contracts.offers.push(o);
   }
   ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board${kept.length ? ` (${kept.length} Captive buyer${kept.length === 1 ? '' : 's'} from earlier weeks)` : ''}.` });
+}
+
+// ------------------------------------------------------------ a request's pay: half gold, half loot (D-1097 point 14)
+
+/**
+ * D-1097 point 14: a Supply, Relic or Captive buyer pays half its price in gold and gives the other half to the loot engine, pulled when
+ * the offer is dealt (D-0720's preload: the board shows what it pays). An offer has no difficulty: its loot reads easy's cap and
+ * increased rarity (Claude's), its Unknowns at the board's threat level.
+ */
+function stampPay(s: GameState, o: SupplyOffer | RelicOffer | CaptiveOffer, level: number): void {
+  const half = Math.round(o.price / 2), { cap, ir } = difficultyRarity('easy'), pull = loot(s, o.price - half, { cap, ir, level, from: 'contract' });
+  o.pay = { gold: half + pull.gold, drops: pull.drops };
+  o.text = o.text.replace(`${o.price} gold`, payWords(o));
+}
+/** An offer's pay in words: "60 gold + 3 wood + a 1★ recruit Unknown" (the whole price in gold on an offer with no pay stamped). */
+export const payWords = (o: Offer): string => (o.kind === 'loan' ? `${o.fee} gold` : o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : `${o.price} gold`);
+/** Pay an accepted request: its gold, then its loot to the base (a lootbox opened at once, D-1099 point 8). Returns the gold paid. */
+function payOffer(s: GameState, o: SupplyOffer | RelicOffer | CaptiveOffer, ev: GameEvent[]): number {
+  if (!o.pay) { s.gold += o.price; return o.price; }
+  const gold = o.pay.gold + grantDrops(s, o.pay.drops, ev);
+  s.gold += gold;
+  return gold;
 }
 
 // ------------------------------------------------------------ choices
@@ -267,7 +292,7 @@ export function contractsChoices(s: GameState): Choice[] {
     if (o.kind === 'supply') {
       const have = stockOf(s, o.good);
       if (have + 1e-9 >= o.qty) out.push({
-        id: `ca${n}`, label: `Deliver ${o.qty} ${o.good} to ${o.client} for ${o.price} gold (stock ${round1(have)} → ${round1(have - o.qty)})`, group: 'contracts', cmd: { t: 'offer', offer: o.id },
+        id: `ca${n}`, label: `Deliver ${o.qty} ${o.good} to ${o.client} for ${payWords(o)} (stock ${round1(have)} → ${round1(have - o.qty)})`, group: 'contracts', cmd: { t: 'offer', offer: o.id },
         preview: { gold: o.price, leaves: `${o.qty} ${o.good}`, good: o.good, qty: o.qty, stockAfter: round1(have - o.qty) },
       });
     } else if (o.kind === 'loan') {
@@ -284,7 +309,7 @@ export function contractsChoices(s: GameState): Choice[] {
         const floor = captivePrice(c);
         out.push({
           id: `cc${n}u${idNum(c.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, unit: c.id },
-          label: `Sell ${c.name} ${starText(unitStar(c))} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${o.price} gold, for good (Market floor ${floor})${c.pitSkill ? `; their ${c.pitSkill} lesson ends` : ''}`,
+          label: `Sell ${c.name} ${starText(unitStar(c))} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${payWords(o)}, for good (Market floor ${floor})${c.pitSkill ? `; their ${c.pitSkill} lesson ends` : ''}`,
           preview: { gold: o.price, leaves: c.name, floor, unit: c.id, matches: captiveMatches(s, o).map(x => x.name) },
         });
       }
@@ -293,7 +318,7 @@ export function contractsChoices(s: GameState): Choice[] {
         const floor = unknownValue(r.star, r.level), where = r.slot ? slotName(s, r.slot) : null;
         out.push({
           id: `cr${n}r${idNum(r.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, relic: r.id },
-          label: `Sell ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${o.price} gold, for good (Market floor ${floor})${where ? `; it leaves ${where}` : ''}`,
+          label: `Sell ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${payWords(o)}, for good (Market floor ${floor})${where ? `; it leaves ${where}` : ''}`,
           preview: { gold: o.price, leaves: r.name, floor, placedIn: where },
         });
       }
@@ -324,9 +349,9 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
   if (o.kind === 'supply') {
     if (stockOf(s, o.good) + 1e-9 < o.qty) return err(ev, `Short of ${o.good}.`);
     s.stock[o.good] = stockOf(s, o.good) - o.qty;
-    s.gold += o.price;
+    payOffer(s, o, ev);
     o.status = 'done';
-    o.result = `Delivered ${o.qty} ${o.good} to ${o.client} for ${o.price} gold.`;
+    o.result = `Delivered ${o.qty} ${o.good} to ${o.client} for ${payWords(o)}.`;
     take(s, 'supply', o.price);
     ev.push({ t: 'contract', offer: o.id, kind: 'supply', gold: o.price, text: `${o.result} (gold ${s.gold})` });
     return;
@@ -343,9 +368,9 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
     if (!c || !captiveMatches(s, o).some(x => x.id === c.id)) return err(ev, 'That captive does not match the ask.');
     s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
-    s.gold += o.price;
+    payOffer(s, o, ev);
     o.status = 'done';
-    o.result = `Sold ${c.name} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${o.price} gold.`;
+    o.result = `Sold ${c.name} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${payWords(o)}.`;
     take(s, 'captive', o.price);
     ev.push({ t: 'contract', offer: o.id, kind: 'captive', gold: o.price, text: `${o.result} (gold ${s.gold})` });
     return;
@@ -353,9 +378,9 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
   const r = s.roster.relics.find(x => x.id === cmd.relic);
   if (!r || r.type !== o.type || r.star < o.star) return err(ev, 'That relic does not match the ask.');
   s.roster.relics = s.roster.relics.filter(x => x.id !== r.id); // permanent; a placed relic leaves its slot with it (Relic.slot is the only record)
-  s.gold += o.price;
+  payOffer(s, o, ev);
   o.status = 'done';
-  o.result = `Sold ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${o.price} gold.`;
+  o.result = `Sold ${r.name} (${r.type} ${starText(r.star)}) to ${o.client} for ${payWords(o)}.`;
   take(s, 'relic', o.price);
   ev.push({ t: 'contract', offer: o.id, kind: 'relic', gold: o.price, text: `${o.result} (gold ${s.gold})` });
 }

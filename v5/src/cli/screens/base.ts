@@ -391,6 +391,9 @@ export function ladderLines(s: GameState): string[] {
     const mark = r.state === 'paid' ? '✓' : r.state === 'next' ? '▶' : '·';
     const when = r.state === 'paid' ? (r.week != null ? `paid week ${r.week}` : 'paid') : `${r1(r.left)} to go`;
     out.push(`    ${mark} ◆${r.at} ${r.prize ? '🎁 ' : ''}${r.reward}${r.manpower > 0 ? ` · 👥 +${mpText(r.manpower)} → limit ${mpText(r.limit)}` : ''} · ${when}`);
+    // D-1099 point 4: a box rung between this rung and the next
+    const nextAt = v.rows[v.rows.indexOf(r) + 1]?.at ?? Infinity;
+    for (const b of v.boxes.filter(x => x.at > r.at && x.at < nextAt)) out.push(`    ${b.paid ? '✓' : '·'} ◆${b.at} 🎁 ${b.text}${b.paid ? ' · paid' : ` · ${r1(Math.max(0, b.at - v.held))} to go`}`);
   }
   return out;
 }

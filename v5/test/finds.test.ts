@@ -24,7 +24,7 @@ function boardTickets(s: GameState, n: number): { tickets: Ticket[]; slots: numb
   let slots = 0, filled = 0;
   openHard(s); // D-0804: the hard quest on, its three drop slots counted
   for (let i = 0; i < n; i++) for (const q of makeBoard(s)) {
-    slots += P.quest.drops[q.difficulty] ?? 1;
+    slots += P.loot.draws; // D-1098 point 30: at most three things a pull
     for (const node of q.nodes) if (node.drop) { filled++; if (node.drop.kind === 'ticket') out.push(node.drop.ticket); }
   }
   return { tickets: out, slots, gold: slots - filled };

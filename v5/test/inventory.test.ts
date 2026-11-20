@@ -52,9 +52,9 @@ describe('rarity (D-0971 to D-0975)', () => {
     expect(rarityWord({ kind: 'heal', form: 'all' })).toBe('Epic');
     expect(rarityWord({ kind: 'attrTrade' })).toBe('Epic');
   });
-  it('the XP table is the artifact\'s, a half star between', () => {
-    expect([1, 2, 3, 4, 5].map(xpOf)).toEqual(P.inventory.xp);
-    expect(xpOf(1.5)).toBe(300);
+  it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
+    const it = (star: number) => ({ kind: 'skillXp' as const, form: 'random' as const, star });
+    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([90, 360, 990]); // 5 x the easy reward at Lv 1, 4, 9
   });
 });
 
@@ -76,10 +76,10 @@ describe('the ladder pays consumables (D-0976, D-0994)', () => {
   it('the draw follows the weights: Common most, Legendary and above seldom', () => {
     const r = seedRng(9), n = 20000, got = RARITY.map(() => 0);
     for (let i = 0; i < n; i++) { const t = itemTier(drawItem(r, 12)); got[t] = got[t]! + 1; }
-    const w = P.inventory.tierWeight, sum = w.reduce((a, b) => a + b, 0);
-    expect(got[0]! / n).toBeCloseTo(w[0]! / sum, 1);
+    // D-1098 point 11: the loot's base odds; Common and Common+ hold no item, so Uncommon leads
+    expect(got[0]).toBe(0);
     expect(got[8]! / n).toBeLessThan(0.02);
-    expect(got[0]).toBeGreaterThan(got[4]!);
+    expect(got[2]).toBeGreaterThan(got[4]!);
   });
   it('a paid rung puts its consumable in the Inventory (kept before the Warehouse stands)', () => {
     const s = newGame({ seed: 2 });

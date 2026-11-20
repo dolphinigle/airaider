@@ -13,6 +13,7 @@ import { tally } from '../util';
 import { starText } from '../text';
 import { giveItem, inventoryOpen, itemLabel, rungItem } from '../inventory';
 import type { Item } from '../types';
+import { grantDrops, openBox } from '../loot';
 
 export type RungKind = 'recruit' | 'captive' | 'relic' | 'material' | 'item';
 export interface Rung {
@@ -107,6 +108,30 @@ export function standingAt(rungs: number): Standing {
 }
 export const standingOf = (s: GameState): Standing => standingAt(rungsPaid(s));
 
+// ------------------------------------------------------------ the box rungs (D-1099 point 4)
+
+/** A box rung: between ladder rung `after` and the next, at the Prestige midway (Claude's), paying a lootbox of its star and worth. */
+export interface BoxRung { index: number; at: number; star: number; worth: number; text: string }
+export function boxRung(i: number): BoxRung | null {
+  const b = P.prestige.ladder.boxes[i];
+  if (!b) return null;
+  return { index: i, at: Math.round((rungAt(b.after) + rungAt(b.after + 1)) / 2), star: b.star, worth: b.worth, text: `a ${starNum(b.star)} lootbox (worth ${b.worth} gold)` };
+}
+export const boxesPaid = (s: GameState): number => s.base.prestige.boxes ?? 0;
+/** Every box rung, paid or not (the Ladder view). */
+export const boxRungs = (): BoxRung[] => P.prestige.ladder.boxes.map((_, i) => boxRung(i)!);
+/** Pay every box rung held now reaches: its box opened on the spot (D-1099 point 8), its contents to the base, its rest in gold. */
+function claimBoxes(s: GameState, ev: GameEvent[], lines: string[]): void {
+  const p = s.base.prestige;
+  for (let b = boxRung(boxesPaid(s)); b && b.at <= p.held; b = boxRung(boxesPaid(s))) {
+    p.boxes = b.index + 1;
+    const box = openBox(s, b.star, b.worth, { level: medianLevel(s), from: 'prestige' });
+    const text = `Prestige ${b.at} reached: ${b.text}, opened.`;
+    lines.push(text);
+    ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text });
+    s.gold += grantDrops(s, [{ kind: 'box', box, value: b.worth, tier: Math.max(0, Math.round((b.star - 1) * 2) + 1) }], ev);
+  }
+}
 export interface RungView { at: number; reward: string; left: number; prize: boolean; manpower: number; limit: number } // D-0815: what it adds to the manpower limit, and the limit after it
 /** D-0815: the overall manpower limit once rung k (0-based) is paid. */
 export const limitAfter = (k: number): number => manpowerAt(k + 1);
@@ -121,6 +146,9 @@ export function nextRung(s: GameState): RungView & { held: number; next: RungVie
   const r = rungFor(s, k);
   let j = k + 1;
   while (!r.prize && !rung(j).prize && j < k + 50) j++;
+  // D-1099 point 4: a box rung before the next ladder rung is the goal shown (it adds no manpower)
+  const b = boxRung(boxesPaid(s));
+  if (b && b.at < r.at) return { at: b.at, reward: b.text, left: Math.max(0, b.at - held), prize: false, manpower: 0, limit: manpowerAt(k), held, next: view(r) };
   return { ...view(r), held, next: r.prize ? null : view(rungFor(s, j)) };
 }
 
@@ -164,5 +192,6 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     k++;
   }
   p.rungs = k;
+  claimBoxes(s, ev, lines);
   return lines;
 }

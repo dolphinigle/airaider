@@ -41,6 +41,7 @@ import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
 import { EventIntro, KeyEventPopup, NoticePopup, keyPending, type Notice } from './screens/common';
+import { BoxReveals } from './BoxReveal';
 import { SpeechBubble } from './ui';
 
 export const SAVE = 'airaider.v5.save';
@@ -232,6 +233,7 @@ export function App() {
       <ToastLayer />
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
+      {!showRun && !pull && <BoxReveals s={game} />}{/* D-1099: each lootbox opened this week, revealed once */}
       {weekOpen && notice && <NoticePopup s={game} n={notice} act={act} onClose={() => setNotice(null)} />}
       {weekOpen && keyEv && !notice && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}

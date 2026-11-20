@@ -6,7 +6,7 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -549,6 +549,7 @@ export interface LadderView {
   used: number; limit: number;   // manpower used and the limit now
   manpower: ManpowerNext | null; // the next rung that adds manpower; null when none is left
   rows: LadderRow[];             // every rung paid, oldest first, then the next and the ones ahead (at least to the next manpower rung)
+  boxes: { at: number; text: string; paid: boolean }[]; // D-1099 point 4: the box rungs between them, paid or not
   summary: string;               // "Prestige held ◆24 · next rung ◆26 (2 to go) · next manpower: +2 at ◆98 (limit → 9)"
 }
 /** The rungs past the next one the Ladder view shows (more when the next rung that adds manpower is further). */
@@ -571,7 +572,8 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
   }
   const next = rows[paid]!;
   const summary = `Prestige held ◆${n1(held)} · next rung ◆${next.at} (${n1(next.left)} to go) · ${mp ? `next manpower: +${mpText(mp.adds)} at ◆${mp.at} (limit → ${mpText(mp.limit)})` : 'no more manpower on the ladder'}`;
-  return { held, paid, standing: standingAt(paid).name, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, rows, summary };
+  const boxes = boxRungs().map(b => ({ at: b.at, text: b.text, paid: b.index < boxesPaid(s) }));
+  return { held, paid, standing: standingAt(paid).name, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, rows, boxes, summary };
 }
 
 // ------------------------------------------------------------ a cost as chips (ui-language.md section 3 "Cost")

@@ -144,16 +144,19 @@ describe('the quest card (quests.md "The quest card")', () => {
 });
 
 describe('the value budget (quests.md "The value budget")', () => {
-  it('4. drops plus gold add up to the budget; a material counts at its home value x the discount (D-1088), Unknowns at their value x their kind\'s', () => {
+  it('4. D-1097 point 14: half the budget is gold, half a loot pull: drops plus gold add up to the budget within the loot\'s ±10% a draw; goods at their home value x 0.8', () => {
     let goods = 0;
     for (const level of [1, 5, 10, 16]) {
       const s = newGame({ seed: level });
       levelUp(s, level);
       for (const b of boards(s, 40)) for (const q of b) {
-        expect(questValue(q)).toBe(q.budget);
+        const half = q.budget - Math.round(q.budget / 2), drift = half * (Math.pow(1 + P.loot.variance, P.loot.draws) - 1) + 2;
+        expect(Math.abs(questValue(q) - q.budget)).toBeLessThanOrEqual(drift);
+        expect(q.nodes.filter(n => n.drop).length).toBeLessThanOrEqual(P.loot.draws); // the third non-gold draw ends the pull
         for (const n of q.nodes) {
           if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
-          if (n.drop?.kind === 'goods') { goods++; expect(n.drop.value).toBe(Math.round(n.drop.qty * goodValue(n.drop.good) * P.base.wpToGold * P.quest.discount.goods)); }
+          if (n.drop?.kind === 'goods') { goods++; expect(n.drop.value).toBe(Math.round(n.drop.qty * goodValue(n.drop.good) * P.base.wpToGold * 0.8)); }
+          if (n.drop) expect(n.drop.tier).toBeLessThanOrEqual(P.loot.cap[q.difficulty]!); // the difficulty caps the rarity (D-1098 point 3)
         }
       }
     }
@@ -182,35 +185,17 @@ describe('the War Room (quests.md "The War Room")', () => {
   /** D-0428: captive Unknowns are dealt only once the pens (the Prison, D-1063) stand. */
   const pens = (s: GameState): GameState => { s.base.buildings.Prison = makeBuilding('Prison', 20); return s; };
 
-  it('7. targeting set this week changes only next week\'s board, where one quest carries the wanted drop inside its budget', () => {
+  it('7. targeting set this week changes only next week\'s board, whose quests lean their loot to the ticked kind (D-1099 point 6)', () => {
     let s = t2(newGame({ seed: 11 }));
     const board = JSON.stringify(s.quest.board);
     s = doId(s, 'skip');
     s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
     s = doCmd(s, { t: 'target', kind: 'goods', on: true });
-    s = doCmd(s, { t: 'targetGood', good: 'wood' });
-    expect(s.quest.target).toEqual({ kinds: ['goods'], good: 'wood' });
+    expect(s.quest.target).toEqual({ kinds: ['goods'] });
     expect(JSON.stringify(s.quest.board)).toBe(board);
     const x = clone(s);
     nextWeekQuest(x, []);
-    const hit = x.quest.board.filter(q => q.targeted);
-    expect(hit).toHaveLength(1);
-    expect(hit[0]!.nodes.some(n => n.drop?.kind === 'goods' && n.drop.good === 'wood')).toBe(true);
-    expect(questValue(hit[0]!)).toBe(hit[0]!.budget);
-  });
-
-  it('7b. a wanted Unknown kind lands on one quest every board it fits (a plain one within a card\'s value less its checks and consumable), inside its budget', () => {
-    let landed = 0;
-    for (const b of boards(t2(pens(newGame({ seed: 12 }))), 30, x => { x.quest.target = { kinds: ['captive'], good: null }; })) {
-      const hit = b.filter(q => q.targeted);
-      const fits = b.some(q => q.stands == null && Math.round(plainTicketValue('captive', q.level) * P.quest.discount.captive) <= q.budget - checksNet(q) - (q.itemDrop ? Math.min(Math.round(itemGold(q.itemDrop) * P.quest.discount.item), Math.max(0, q.budget - checksNet(q))) : 0));
-      expect(hit).toHaveLength(fits ? 1 : 0);
-      if (!fits) continue;
-      landed++;
-      expect(hit[0]!.nodes.some(n => n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive')).toBe(true);
-      for (const q of b) expect(questValue(q)).toBe(q.budget);
-    }
-    expect(landed).toBeGreaterThan(0);
+    expect(x.quest.board.every(q => q.targeted)).toBe(true);
   });
 
   it('targeting needs War Room T2: no target choices at T1, and a T1 board ignores the setting', () => {
@@ -218,39 +203,18 @@ describe('the War Room (quests.md "The War Room")', () => {
     s = doId(s, 'skip');
     s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
     expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
-    s.quest.target = { kinds: ['captive'], good: 'wood' };
+    s.quest.target = { kinds: ['captive'] };
     expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);
     expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(3); // gold, recruit, goods (+ captive once the pens stand, D-0428; + material once a Smithy stands, D-0427)
     expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(4);
   });
 
-  it('7c. a wanted good lands on one quest whenever one unit fits a card (whole units, the designer 2026-11-20), inside its budget, no fight gold below 0', () => {
-    for (const level of [1, 6, 14]) {
-      const s = t2(newGame({ seed: 16 }));
-      levelUp(s, level);
-      for (const good of Object.keys(GOODS)) {
-        const [b] = boards(s, 1, x => { x.quest.target = { kinds: ['goods'], good }; });
-        const hit = b!.filter(q => q.targeted), unit = goodValue(good) * P.base.wpToGold * P.quest.discount.goods; // D-1088
-        const fits = b!.some(q => q.stands == null && unit <= q.budget - checksNet(q) - (q.itemDrop ? Math.min(Math.round(itemGold(q.itemDrop) * P.quest.discount.item), Math.max(0, q.budget - checksNet(q))) : 0));
-        expect(hit, good).toHaveLength(fits ? 1 : 0);
-        if (!fits) continue;
-        const d = hit[0]!.nodes.find(n => n.drop?.kind === 'goods' && n.drop.good === good)!.drop!;
-        expect(d.kind === 'goods' && Number.isInteger(d.qty) && d.qty >= 1).toBe(true); // whole units, at least one
-        expect(d.value).toBeLessThanOrEqual(Math.max(hit[0]!.budget / 2 + 0.5, Math.round(goodValue(good) * P.base.wpToGold))); // the slots' half, or one unit
-        for (const q of b!) {
-          expect(questValue(q)).toBe(q.budget);
-          for (const n of q.nodes) if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
-        }
-      }
-    }
-  });
-
-  it('8. ticked kinds tilt the kind of the other drops, never the exact item or its roll', () => {
+  it('8. a ticked kind adds P.loot.leanWeight to its loot row: more of it, never the exact item or its roll', () => {
     const s = t2(pens(newGame({ seed: 14 })));
     levelUp(s, 10);
     const captives = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive' ? [n.drop.ticket] : [])));
     const plain = captives(boards(s, 60));
-    const tilted = captives(boards(s, 60, x => { x.quest.target = { kinds: ['captive'], good: null }; }));
+    const tilted = captives(boards(s, 60, x => { x.quest.target = { kinds: ['captive'] }; }));
     expect(tilted.length).toBeGreaterThan(plain.length);
     expect(new Set(tilted.map(t => t.star)).size).toBeGreaterThan(1); // the star is still rolled
     expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
@@ -365,7 +329,10 @@ describe('a run (quests.md "A run")', () => {
     const run = x.quest.run!;
     run.result = 'wipe'; // the squad goes down at the next node
     expect(run.banked.gold).toBe(11);
-    expect(drop.kind === 'ticket' ? run.banked.tickets.map(t => t.id) : Object.keys(run.banked.goods)).toEqual(drop.kind === 'ticket' ? [drop.ticket.id] : [drop.good]);
+    if (drop.kind === 'ticket') expect(run.banked.tickets.map(t => t.id)).toEqual([drop.ticket.id]);
+    else if (drop.kind === 'goods') expect(Object.keys(run.banked.goods)).toEqual([drop.good]);
+    else if (drop.kind === 'item') expect(run.banked.items).toEqual([drop.item]);
+    else expect(run.banked.boxes).toEqual([drop.box]);
     const gold0 = x.gold;
     bankRun(x, []);
     expect(x.gold - gold0).toBe(run.paid);
@@ -386,45 +353,6 @@ describe('a run (quests.md "A run")', () => {
     expect(x.gold - g).toBe(Math.round(100 * (1 + 5 * P.quest.chaGold + (P.quest.traitGold.Greedy ?? 0))));
   });
 
-  it('a card is half gold; its drop slots are dealt by P.quest.slotKinds (by tier): one named material in whole units, one Unknown, or gold; its total is its value', () => {
-    const SK = P.quest.slotKinds.map(x => ({ ...x }));
-    const tier = (q: Quest): number => questTier(q.level);
-    try {
-      const s = openHard(newGame({ seed: 21 }));
-      levelUp(s, 10);
-      const deal = (w: { material: number; unknown: number; gold: number }): Quest[] => { P.quest.slotKinds = SK.map(() => ({ ...w })); return boards(s, 20).flat(); };
-      const allMat = deal({ material: 1, unknown: 0, gold: 0 });
-      // most cards carry their materials (a hard card's consumable can take the value one unit needs)
-      expect(allMat.filter(q => q.nodes.some(n => n.drop)).length / allMat.length).toBeGreaterThan(0.8);
-      for (const q of allMat) {
-        expect(questValue(q)).toBe(q.budget);
-        const ds = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
-        for (const d of ds) {
-          expect(d.kind).toBe('goods');
-          if (d.kind !== 'goods') continue;
-          expect(P.base.costMaterials[tier(q) - 1]).toContain(d.good); // a build material of the quest's tier
-          expect(Number.isInteger(d.qty) && d.qty >= 1).toBe(true);    // whole units, at least 1
-          expect(d.value).toBe(Math.round(d.qty * goodValue(d.good) * P.base.wpToGold * P.quest.discount.goods)); // at its home value x the discount (D-1088)
-        }
-      }
-      for (const q of deal({ material: 0, unknown: 1, gold: 0 })) {
-        expect(questValue(q)).toBe(q.budget);
-        const ds = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
-        for (const d of ds) expect(d.kind).toBe('ticket');
-        expect(ds.reduce((a, d) => a + d.value, 0)).toBeLessThanOrEqual(q.budget / 2); // a rolled Unknown stays inside the slots' half
-      }
-      for (const q of deal({ material: 0, unknown: 0, gold: 1 })) {
-        expect(q.nodes.some(n => n.drop)).toBe(false);
-        expect(questValue(q)).toBe(q.budget); // all gold: the fights carry the whole value
-      }
-      // the placeholder weights: every kind is dealt, the gold half holds on a card whose slots stay inside it
-      const mixed = deal(SK[tier(s.quest.board[0]!) - 1]!), kinds = new Set(mixed.flatMap(q => q.nodes.flatMap(n => (n.drop ? [n.drop.kind] : []))));
-      expect([...kinds].sort()).toEqual(['goods', 'ticket']);
-      expect(mixed.some(q => !q.nodes.some(n => n.drop))).toBe(true);
-      for (const q of mixed) expect(questValue(q)).toBe(q.budget);
-    } finally { P.quest.slotKinds = SK; }
-  });
-
   it('the reward paid is the card\'s: a full win its gold × the squad\'s CHA and every slot as dealt; the text UI lists it', () => {
     const s = openHard(newGame({ seed: 25 }));
     levelUp(s, 10);
@@ -437,7 +365,7 @@ describe('a run (quests.md "A run")', () => {
     const x = withRun(s, q, [m.id]), run = x.quest.run!;
     const drops = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
     run.banked = { gold: q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0), goods: {}, tickets: [] };
-    for (const d of drops) if (d.kind === 'goods') run.banked.goods[d.good] = (run.banked.goods[d.good] ?? 0) + d.qty; else run.banked.tickets.push(d.ticket);
+    for (const d of drops) if (d.kind === 'goods') run.banked.goods[d.good] = (run.banked.goods[d.good] ?? 0) + d.qty; else if (d.kind === 'ticket') run.banked.tickets.push(d.ticket);
     run.result = 'win';
     const g0 = x.gold, st0 = { ...x.stock }, t0 = x.roster.tickets.length;
     bankRun(x, []);
@@ -449,31 +377,11 @@ describe('a run (quests.md "A run")', () => {
     // the board lists each card's reward as dealt; the Reward screen the gold paid
     const text = renderScreen(s, choices(s));
     for (const b of s.quest.board) expect(text).toContain(`REWARD on a win: ${rewardText(b)}`);
-    expect(rewardText(q)).toMatch(new RegExp(`^${questGold(q)} gold( \\+ (\\d+ [a-z ]+|a \\d(\\.5)?★ [a-z]+ Unknown))+$`));
+    expect(rewardText(q).startsWith(`${questGold(q)} gold + `)).toBe(true);
     x.phase = 'reward'; x.screen = { name: 'reward' };
     expect(renderScreen(x, [])).toContain(`${x.gold - g0} gold paid (${run.banked.gold} banked × ${cha.toFixed(2)} CHA and traits)`);
   });
 
-  it('War Room targeting forces its slot: ticked goods a material of the quest\'s tier on one card; the other cards\' slots lean to it', () => {
-    const s = openHard(newGame({ seed: 26 }));
-    s.base.buildings['War Room']!.tier = 2;
-    levelUp(s, 10);
-    const SK = P.quest.slotKinds.map(x => ({ ...x }));
-    P.quest.slotKinds = SK.map(() => ({ material: 0, unknown: 0, gold: 1 })); // no material but the targeted one
-    try {
-      for (const b of boards(s, 10, x => { x.quest.target = { kinds: ['goods'], good: null }; })) {
-        const hit = b.filter(q => q.targeted);
-        expect(hit).toHaveLength(1);
-        const ds = hit[0]!.nodes.flatMap(n => (n.drop ? [n.drop] : []));
-        expect(ds).toHaveLength(1);
-        expect(ds[0]!.kind === 'goods' && P.base.costMaterials[questTier(hit[0]!.level) - 1]!.includes(ds[0]!.good)).toBe(true);
-        for (const q of b) { expect(questValue(q)).toBe(q.budget); if (q !== hit[0]) expect(q.nodes.some(n => n.drop)).toBe(false); }
-      }
-    } finally { P.quest.slotKinds = SK; }
-    // the lean: ticked goods deals more material slots on the other cards
-    const mats = (bs: Quest[][]): number => bs.flat().filter(q => !q.targeted).flatMap(q => q.nodes.filter(n => n.drop?.kind === 'goods')).length;
-    expect(mats(boards(s, 40, x => { x.quest.target = { kinds: ['goods'], good: null }; }))).toBeGreaterThan(mats(boards(s, 40)));
-  });
 });
 
 describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
