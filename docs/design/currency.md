@@ -82,7 +82,7 @@ An item's value = the easy quest's whole reward at its level (D-1097 point 15; t
 
 
 
-One fixed star (D-1097 points 20 and 21: an item whose power does not scale has one fixed star, its rarity separate and set by the rarity table; its level on the tier rows 1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21; the picks are Claude's but Annul's level): healing potion, one injury 2★ (Lv 6, 113); healing potion, all injuries 3★ (Lv 11, 273); attribute trade 3★ (Lv 11, 273); Reroll an attack 3★ (Lv 11, 273); Annul a skill 4★ (Lv 16, 865). A Skill XP item holds 1 XP a gold of its value (D-1094 point 4).
+One fixed star (D-1097 points 20 and 21: an item whose power does not scale has one fixed star, its rarity separate and set by the rarity table; its level on the tier rows 1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21; the picks are Claude's but Annul's level): healing potion, one injury 2★ (Lv 6, 113); healing potion, all injuries 3★ (Lv 11, 273); attribute trade 3★ (Lv 11, 273); Reroll an attack 3★ (Lv 11, 273); Annul a skill 4★ (Lv 16, 865). A Skill XP item's XP and value are both x5 the table's (D-1097 point 32), 1 XP a gold; its rarity is fixed by form (specific and random Uncommon, generic Rare) and the budget picks its star (points 27 to 30).
 
 ## Decided by D-0970
 - **Name:** Consumables, in the Inventory. "Currency" is not a player-facing word for them.

@@ -112,6 +112,10 @@ The designer, verbatim: "its fine that skill XP can get "sld" via captives, sinc
 
 31. **Skill XP items keep working on captives**, and a captive's price keeps counting its XP at 1 gold (D-1094 point 4): selling an item's XP through a captive is allowed, since the price is not multiplied (point 26's open question closed).
 
+The designer, verbatim: "when i say you should multiple xp from skill xpitems, you shoudl also multiple its VLAUE"
+
+32. **A Skill XP item's XP and value are multiplied together**: x5 to start (Claude's pick in the designer's 5 to 10), so it holds 5 x its level's easy reward in XP and is worth the same in gold (1 XP a gold kept): specific 1★ 90, 2★ 565, 3★ 1,365, 4★ 4,325, 5★ 8,710; random 2 levels lower, generic 2 higher. It drops only from a budget that fits that value (point 28).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
