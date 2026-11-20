@@ -52,6 +52,9 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - The orders building has a difficulty setting the player chooses. A higher difficulty asks more (a higher level of its skill, perhaps a condition) and pays a higher oomph row.
     - It holds a request. Each week the player either dismisses it (a new one comes next week) or keeps it (it stays, so a captive can be trained toward it over several weeks).
     - Captive supply and the requests are paced so the main cycle is one captive sold every several weeks. The paper sets that pace; how many requests a building holds at once (one, or more by tier) is open.
+21. The slider and the second request (the designer, 2026-11-20): "the difficulty picker is a slider that asks for the request levels. the request level roughly maps to unit level. initially the building only show one request. starting from T3, it can show two requests, the second one is a harder request that can ask for two skills, a specific trait, etc." Claude's reading:
+    - The difficulty is a slider over the request level, on roughly the unit-level scale: the asked skill level follows it, and a higher level pays a higher oomph.
+    - The building shows one request. From its tier 3 it shows two; the second is harder and may ask for two skills, a specific trait and the like.
 
 ## Consequences
 
