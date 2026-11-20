@@ -134,7 +134,11 @@ The designer, verbatim:
 
 > "recruit ticket should be nudged half a tier (so 1* is common+), while captive tickets nudged a tier (so 1* is uncommon)"
 
-22. **A unit ticket's rarity is its star nudged up**: a recruit ticket half a tier (1★ Common+, 1½★ Uncommon, up to 5★ Legendary+), a captive ticket a whole tier (1★ Uncommon, up to 5★ Mythic). A Material ticket and a lootbox stay at their star (1★ Common). This amends D-1094's "1★ Common, 4★ Epic" for unit tickets.
+22. **A unit ticket's rarity is its star nudged up**: a recruit ticket half a tier (1★ Common+, 1½★ Uncommon, up to 5★ Legendary+), a captive ticket a whole tier (1★ Uncommon, up to 5★ Mythic). A Material ticket stays at its star (1★ Common); a lootbox, point 23. This amends D-1094's "1★ Common, 4★ Epic" for unit tickets.
+
+The designer, verbatim: "lootbox similarly should be nudged half a tier"
+
+23. **A lootbox's rarity is its star nudged half a tier**, as a recruit ticket's: 1★ Common+, 1½★ Uncommon, up to 5★ Legendary+ (amends point 17).
 
 ## Consequences
 
