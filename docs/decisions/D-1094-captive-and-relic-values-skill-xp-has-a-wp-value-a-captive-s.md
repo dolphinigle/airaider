@@ -43,6 +43,7 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
 12. Terror still matters: it raises a captive's maximum level.
 13. Selling at the Captive Market takes a penalty (e.g. 1/2 the price), so the main profit is filling captive requests. Claude designs those next.
 14. Relics wait until captives are fully designed; whether they get levels is open.
+15. What an order pays (the designer, 2026-11-20, on Claude's per-level ladder): ""pays more for each level" is incorrect. instead, a buyer will pay the captive FULL PRICE plus a bonus." An order pays the whole captive's full price (its worth, not the Market's half) plus a bonus. There is no per-level ladder; a higher-trained captive pays more because its price is higher.
 
 ## Consequences
 

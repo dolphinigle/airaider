@@ -33,7 +33,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
    - A captive's price = the XP its skills hold x 10/7, plus its stars' worth. Open: a star's own worth (Claude's lean: the work it saves under the star cap).
    - Relics: Claude proposes levels like skills, raised by the Forge's work, the effect by level fitted to RELICS / RELIC_ANCHORS. Open: the designer's yes.
    - The designer's answer (D-1094 points 6-14): the Level lesson is merc-only; captive training and selling is the third economy pillar; recruit and captive tickets are cheap in gold and rare by star (1★ Common, 4★ Epic); price by skill levels, with stars mattering through the caps; Terror raises a captive's maximum level; the Captive Market buys at about 1/2; the profit is captive orders; the XP rates are re-tuned after; relics wait.
-   - Next: captive orders, concept page https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj. Open: Terror vs captives (today captives have none), where orders live, the pillar's strength, what an order pays for.
+   - Next: captive orders, concept page https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj. An order pays the captive's full price plus a bonus (D-1094 point 15). Open: Terror vs captives (today captives have none), where orders live, the pillar's strength (the bonus).
    - When it is settled, the thrall sale, the forge's cost, the combine cost, the XP items and the Material Unknowns follow.
 2. **Values for everything else.**
    - Material Unknowns: today pegged to about one purchase of their tier; re-derive.
@@ -63,7 +63,7 @@ Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ,
 
 ## Open calls (ask the designer, in order)
 
-- Step 1: captive orders (Terror vs captives, where orders live, the pillar's strength, what an order pays for); relics after captives.
+- Step 1: captive orders (Terror vs captives, where orders live, the pillar's strength); relics after captives.
 - Step 3: gold and materials inside or beside the rarity roll; each source's power.
 - Step 5: the box's swing shape; where boxes come from.
 - Elsewhere: showing a card's odds (Monster Hunter style); an item row's maximum budget.
