@@ -40,6 +40,13 @@ The designer, verbatim (2026-11-20), asked where relic requests live: "relic req
 
 8. Relic requests live on the requests building's board, the Broker's Hall (D-1094 point 34), beside the captive requests. The Contracts Office's Relic buyer goes (Claude's reading, as its Captive buyer went, D-1094 point 32 (7)).
 
+Claude then laid out the built relic (a star for its price and placed Prestige, Craftsmanship for its power, a static level capping quality stars) and proposed Craftsmanship as the only power star, the relic's own star and level folded away. The designer, verbatim (2026-11-20): "forging: each pick lowers both craftsmanship and value. ok star should NO LONGER affect its sell price too much, and just use captive base rarity base price numbers (which are small). most of the value comes from the innate value. remove Level i think with this new system. ok i think VALUE should have a small overall effect for the relic, e.g., a 5* VALUE relic (which is extremely rare) should add a +10% bonus effect (for example, say relic effect is +15% doctor. then at 5* value it becomes +16.5% doctor. ok maybe 10% too low, try 20%. so player can ignore it, but high lvalue can get really good)."
+
+9. Forging: each pick (the Type, a named Skill quality and its stars) lowers both the expected Craftsmanship and the value.
+10. A relic's price = its star's base price on the captive line (10 + 22.5 x (star - 1) gold, D-1094; small) + its innate value, which is most of it.
+11. The relic's level goes (today the Material's level, which only caps quality stars).
+12. Value has a small effect on the relic's power (amends point 7): a 5★ Value relic, extremely rare, gives its effect x 1.2 (+20%: a +15% Doctoring relic gives +18%). Below 5★, Claude's reading: linear, +4% a Value star. A player can ignore it; a high Value is a real gain. A slot that asks for the Value quality still counts its stars as a wanted quality (point 7).
+
 Open, asked of the designer: how a relic request pays.
 
 ## Consequences
