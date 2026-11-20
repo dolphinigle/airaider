@@ -95,6 +95,12 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
     - A captive gets a level too (its top skill); its price stays by its skills.
 34. The name (the designer, 2026-11-20): "broker hall is fine. ok propose job name and toggleables." The request building is the Broker's Hall.
 35. The buildings settled (the designer, 2026-11-20): "broker hall should useE: T2 oil, T3: spirits, T4: fragrance. yes i accept (1). yes no job for (2), should mimic war room." The Broker's Hall's toggles burn oil (T2), spirits (T3) and fragrance (T4); it has no Job, as the War Room. HP stays from the level (the top skill), a non-fighting skill included. Claude's proposals stand where not changed: the Pit's Overseer (Intimidation) and Tutor (the taught skill), the Training Ground's Trainer reading the taught skill, the Pit's and the Ground's toggles kept.
+36. The remaining calls (the designer, 2026-11-20): "(a) change it so both training buildlings can only have one set of (trainer, trainee) each. so the size of the captive pillar is basicaly at most 2 workers on it each week. in essnece, a player is given an option of either going to quest, doing captive training, or even tobth. but doing either one of them is enough. so for the pillar just fold into the squad one, assume player spend 3 units on "gold gaining activies" basically. (b) reroll token gold just flat amount. (c) quest xp go to the skills used. (d) yes same line with captives, a token value basiaclly. loot table is AFTER we finish captives completely. with this is it finished and everything else is deriavble or still misisng something?" Claude's readings:
+    - (a) The Training Pit holds one lesson (an Overseer, a Tutor, a student) and the Training Ground one (a Trainer, a student), whatever the tier. The key table needs no new pillar row: the squad column stands for the units on gold-gaining work (up to 3), on quests, a captive lesson or both, each paying about the same per WP.
+    - (b) A reroll costs one flat gold amount at every tier (Claude's placeholder: 10 gold).
+    - (c) A quest's XP goes to the skills it used (a fighter's battle skill, a check's skill), at today's per-difficulty amounts read as a share of the bar.
+    - (d) A recruit's worth is the captive's line, 10 + 22.5 x (star - 1) gold, a token.
+    - The loot tables come after captives are finished.
 
 ## Consequences
 
