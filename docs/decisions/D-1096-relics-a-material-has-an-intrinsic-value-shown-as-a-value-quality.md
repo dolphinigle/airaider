@@ -5,7 +5,7 @@ status: accepted
 date: 2026-11-20
 decided-by: designer
 supersedes: []
-amends: [D-0427, D-1089]
+amends: [D-0427, D-1089, D-1094, D-0405, D-0845]
 superseded-by:
 evidence: []
 sources: []
@@ -138,4 +138,4 @@ The designer, verbatim (2026-11-20): "if you mean small randomness you can still
 
 ## Consequences
 
-- Nothing built. Settled with the designer, then written into forge.md and the plan.
+- Nothing built. The spec: design/relics.md (the relic half) and design/captives.md (Obedience, the Trainer places, the XP table); "being reworked" pointers in forge.md, requests.md, training.md and mercs.md; the plan's step 1 is done in concept, the loot tables next.

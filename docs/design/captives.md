@@ -1,6 +1,6 @@
 # Captives: the third pillar (the rework)
 
-> **Designed with the designer on 2026-11-20 (D-1094, D-1095); not built.** This page is the spec the build follows. The rulings, verbatim, are in [D-1094](../decisions/D-1094-captive-and-relic-values-skill-xp-has-a-wp-value-a-captive-s.md) (points 1 to 36) and [D-1095](../decisions/D-1095-the-inn-and-the-captive-market-cost-no-gold-each-gives-a-tic.md). Where today's rules differ ([mercs.md](mercs.md) "Captives and thralls", [training.md](training.md), [requests.md](requests.md) "Captive buyer"), this page wins once it is built. It is step 1 of [loot-and-values-plan.md](loot-and-values-plan.md); the loot tables come after it (the designer: "loot table is AFTER we finish captives completely"). Concept pages: [requests](https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj), [difficulties](https://claude.ai/artifact/LqCkHzB5wzvA6q7zmGk7NQ), [buildings](https://claude.ai/artifact/2Gct2VYCJ6nA3t2negopfJ). Each rule cites its D-1094 point (§n); "Claude's" marks a reading or a number the designer has not changed.
+> **Designed with the designer on 2026-11-20 (D-1094, D-1095, D-1096); not built.** This page is the spec the build follows. The rulings, verbatim, are in [D-1094](../decisions/D-1094-captive-and-relic-values-skill-xp-has-a-wp-value-a-captive-s.md) (points 1 to 36, cited §n), [D-1095](../decisions/D-1095-the-inn-and-the-captive-market-cost-no-gold-each-gives-a-tic.md) and [D-1096](../decisions/D-1096-relics-a-material-has-an-intrinsic-value-shown-as-a-value-quality.md) (cited D-1096 §n; it replaced the Overseer and Tutor with Obedience and reshaped the XP table). Where today's rules differ ([mercs.md](mercs.md) "Captives and thralls", [training.md](training.md), [requests.md](requests.md) "Captive buyer"), this page wins once it is built. It is step 1 of [loot-and-values-plan.md](loot-and-values-plan.md); its relic half is [relics.md](relics.md); the loot tables come after (the designer: "loot table is AFTER we finish captives completely"). Concept pages: [requests](https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj), [difficulties](https://claude.ai/artifact/LqCkHzB5wzvA6q7zmGk7NQ), [buildings](https://claude.ai/artifact/2Gct2VYCJ6nA3t2negopfJ) (its Overseer and Tutor are superseded). "Claude's" marks a reading or a number the designer has not changed.
 
 ## The idea
 
@@ -8,12 +8,13 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 
 ## 1. Values
 
-- **Skill XP has a WP value** (§1). The skill XP table is derived so that a lesson takes a skill from Lv 1 to level L in about 4 weeks of a Trainer at row L (§30, the designer: "we want about 4 weeks on easy"):
-  - XP to reach skill level L = 4 x r x (WP(L) - WP(1)).
-  - WP(L) is the key table's Merc WP at row L (base x (1 + the row's Effectiveness)).
-  - r = 10 skill XP per WP, the training rate. It is a unit choice: with 10 gold a WP, **1 skill XP = 1 gold**.
-  - Some values: Lv 4 65 XP, Lv 6 114, Lv 11 320, Lv 16 708, Lv 21 1,456.
-- **A captive's price** = its star's worth + the XP its skills hold, at 1 gold an XP (§11, §32 (4)).
+- **Skill XP has a WP value** (§1). The skill XP table is derived from the weeks a lesson takes (D-1096 §42, §43):
+  - XP to reach skill level L = w(L) x r x (WP(L) - WP(1)).
+  - WP(L) is the key table's Merc WP at row L (base x (1 + the row's Effectiveness)). r = 10 skill XP per WP, a unit choice: with 10 gold a WP, **1 skill XP = 1 gold**.
+  - w(L), a lesson's weeks: 1 + (L - 1) / 20 below Lv 11 (1 to 1.5 weeks; one Trainer runs a request's two lessons back to back), then 3 + (L - 11) / 10 from Lv 11 (3 to 4 weeks; two Trainers run them side by side). So an easy request takes 2 weeks at Lv 1, 3 at Lv 11 and 4 at Lv 21, on one straight line ("from 1 to 11 should be smoother", D-1096 §43); a lesson's weeks double at Lv 11, exactly what the second Trainer gives back. Without the second Trainer an easy request at Lv 11 takes 6 weeks.
+  - Some values: Lv 6 36 XP, Lv 11 240, Lv 16 620, Lv 21 1,456.
+  - Merc lessons use the same table (D-1096 §44).
+- **A captive's price** = its star's worth + the XP its skills hold, Obedience's included (Claude's: it is training WP the budget pays), at 1 gold an XP (§11, §32 (4)).
   - Star worth = 10 + 22.5 x (star - 1) gold: 1★ 10, 5★ 100, linear (the designer: "id put 10 for a one star, and 100 for a five star captive. probably just linear").
   - Judged by its skill levels, never a unit level (§11).
   - A higher star sells for more through its skills: it trains further at full speed (§10).
@@ -24,8 +25,10 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 
 ## 2. Levels
 
-- **A unit's level is its highest skill level** (§33, the designer: "unit level is basically max of its skills. it levels up when a skill it has reaches a level no other skill has"). Its XP bar shows that top skill's XP.
+- **Every merc and captive starts at Lv 1, every skill at Lv 1** (D-1087 point 4; D-1096 §48, the designer: "to make training rooms valuable"). A fresh captive never arrives with a skill above Lv 1.
+- **A unit's level is its highest skill level** (§33, the designer: "unit level is basically max of its skills. it levels up when a skill it has reaches a level no other skill has"). Its XP bar shows that top skill's XP. Obedience is a cap, not counted (Claude's).
 - **Morale caps it** (Terror for a thrall): a skill can't pass the level Morale supports, so neither can the level (§33).
+- **Obedience caps a captive and a thrall too** (D-1096 §21, §48): a captive-only skill, starting at Lv 1, a cap like Terror on the highest level a skill can reach and on its effective level. A thrall keeps it beside Terror; a captive won over into a merc drops it (D-1096 §33).
 - **Character XP goes** (§33): the level XP table, work XP, quest XP, the Pit's Trainee XP. A tome gives skill XP.
 - **The Level lesson goes** (§32 (1), §33; D-1093 superseded). Training a skill above the rest is how a unit levels fast.
 - **Organic skill XP depends on the level** (§30): a week of a Job fills the bar of the merc's level / the key table's weeks at that level. A working merc reaches each level when it does today; the weeks at each level stay their own tunable.
@@ -35,37 +38,40 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 
 ## 3. Training
 
-One formula for mercs, captives and thralls (§32 (1)). Every lesson is one teacher to one student (§32 (5)), and each training building holds **one lesson** at a time, at any tier (§36a).
+One formula for mercs, captives and thralls (§32 (1)). Both buildings work the same (D-1096 §40):
+
+- **A lesson is one Trainer and one trainee to start.** An upgrade opens a **second Trainer place on the same trainee** (Claude's: with tier 3, where w(L) doubles). The two Trainers teach the same skill or different ones and their results add: an Intimidation Trainer and a Nature Trainer raise Obedience and Nature together.
+- **Each Trainer works at the skill it teaches, at 10 XP a WP of its output** (§32), and its XP stops at **its own level in that skill** (§32 (2); D-1096 §22). The trainee's caps hold as well: Morale or Terror, Obedience, and its star (full speed to 4 levels a star plus 1, slowed past).
+- **Obedience is trained at the Training Pit by a merc Trainer on Intimidation,** capped by its Intimidation (D-1096 §22). It is retrained later like any skill: a thrall at Obedience 3 goes to 4 once its Trainer reaches Intimidation 4, raising its cap (D-1096 §24).
+- **Captives and thralls never train Intimidation;** no captive or thrall request or Job asks for it (D-1096 §22).
 
 | | Training Ground | Training Pit |
 |---|---|---|
-| Student | a merc | a captive or a thrall (§32 (8 to 10)) |
-| Jobs | **Trainer**, its output read at the skill it teaches (§32, the designer: "just use whatever skill needs to be trained") | **Overseer** on Intimidation (the guard) and **Tutor** on the taught skill (§32 (10); names Claude's, §35) |
-| Cap | the Trainer's level in that skill (§32 (2)) | the lower of the Overseer's Intimidation and the Tutor's skill (§32 (10)) |
-| Speed | 10 XP a WP of the Trainer's output | 10 XP a WP of the lower of the two outputs (Claude's) |
+| Trainee | a merc | a captive or a thrall (§32 (8 to 10)) |
+| Trainers | one **Trainer**, a second at an upgrade | the same |
+| Typical lesson | any skill | Obedience (Intimidation) and the asked skill |
 | Toggles | Manuals (parchment), Armed Drills (practice weapons), Steel Drills: kept | Ring Ropes (rope), Cage Fights (cages), Beast Bouts (beasts): kept |
 
-- A student's star still slows it past the star cap (4 levels a star plus 1).
-- Trained skills carry when a captive is broken into a thrall or won over into a merc (§32 (8)).
-- The pillar's size is at most the Pit's two workers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a captive lesson or both, each paying about the same per WP (§36a).
+- Trained skills carry when a captive is broken into a thrall or won over into a merc (§32 (8)); Obedience stays on a thrall and goes on a merc.
+- The pillar's size is the Pit's Trainers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a lesson, the Forge or more, each paying about the same per WP (§36a).
 
-## 4. The Broker's Hall (captive requests)
+## 4. The Broker's Hall (captive and relic requests)
 
-**A copy of the War Room's quest board** (§25, the designer: "this should mimic it exactly"), with three differences: a request stands several weeks, a reroll costs gold, and the asked level follows the player's slider.
+**A copy of the War Room's quest board** (§25, the designer: "this should mimic it exactly"), with three differences: a request stands several weeks, a reroll costs gold, and the asked level follows the player's slider. It also holds the one relic request ([relics.md](relics.md) section 6), and its requests show in one requests screen with the Contracts Office's (D-1096 §19).
 
 - **Name and staff:** the Broker's Hall (§34), with no Job, as the War Room (§35).
-- **Unlock** (Claude's): researched once the Prison (the pens) and the Training Pit stand, then built like any building.
-- **The board:** two requests at the start (§25). It grows by the War Room's ladder: Medium Requests (tier 1), a request more (tier 2), Hard Requests (tier 3), Nightmare Requests (tier 4). The exact mix at each stage is Claude's when built.
-- **The level slider:** the player sets the asked level L, up to the highest level among the mercs (§26).
+- **Unlock** (Claude's): researched once the Prison (the pens) and the Training Pit stand, or the Forge, then built like any building; it deals only the kinds whose buildings stand.
+- **The board:** two captive requests at the start (§25). It grows by the War Room's ladder: Medium Requests (tier 1), a request more (tier 2), Hard Requests (tier 3), Nightmare Requests (tier 4). The exact mix at each stage is Claude's when built.
+- **The level slider:** the player sets the asked level L, up to the highest level among the mercs (§26). The request asks and pays at that key-table row (D-1096 §53).
 - **Difficulties stack** (§28): each keeps the one below and adds one thing.
   - Easy: one skill at L.
   - Medium: + a second skill at about 2/3 L (Claude's).
   - Hard: + one trait, drawn from a captive in the pens.
   - Nightmare: + a third skill (L, L, 2/3 L), its trait drawn freely.
-  - One trait at most per request (§28).
-  - Easy and medium ask skills a captive in the pens holds (Nature and Athletics always count); hard and nightmare any of the 19.
+  - One trait at most per request (§28). Never Intimidation (D-1096 §22).
+  - Easy and medium ask skills a captive in the pens holds (Nature and Athletics always count); hard and nightmare any of the 18 others.
 - **Multipliers** (§31): easy 1.75, medium 2, hard 3, nightmare 4x.
-- **The budget** (§25, §32 (10)): the ask's training WP (its XP / r) x 2 (the Overseer and the Tutor) x the multiplier x (1 + the Hall's Effectiveness). The asked part of the captive is paid at the budget and the rest of the captive at its full price, so the bonus over the full price is (multiplier - 1) x the ask's value (§19, §25), whatever else the captive holds.
+- **The budget** (§25; D-1096 §30): the ask's training WP x the multiplier x (1 + the Hall's Effectiveness). The ask's training WP counts its Obedience lesson to L and its skill lessons (XP / r each), so a two-lesson ask is about twice one lesson's work (the old x 2 for the Overseer and the Tutor now comes from the work). The asked part of the captive is paid at the budget and the rest at its full price, so the bonus over the full price is (multiplier - 1) x the ask's value (§19, §25).
 - **It pays in loot** (§27, the designer: "everything pay in loot"), through the loot system (D-1092).
 - **How long a request stands** (§32 (6)): its training weeks at its row x 1.75, rounded up (Claude's reading of the designer's "4.5 weeks, maybe give 8").
 - **Reroll:** a flat gold amount at every tier; a new request comes next week (§36b; 10 gold, Claude's placeholder).
@@ -73,7 +79,7 @@ One formula for mercs, captives and thralls (§32 (1)). Every lesson is one teac
 - **Toggles** (§35): Washed and Oiled (oil, T2), Buyers' Spirits (spirits, T3), Perfumed Lots (fragrance, T4). Names Claude's.
 - **Reward targeting at tier 2,** as the War Room's (§25). It needs the loot tables.
 
-Worked pay at r = 10, gold of loot, the Hall at no Effectiveness, before x 2 for the pair (§30, §31): easy 200 / 560 / 1,239 / 2,548 at Lv 6 / 11 / 16 / 21; hard 537 / 1,407 / 3,084 / 5,976; nightmare 1,173 / 3,155 / 6,944 / 13,792. An easy request takes about 3 to 4 weeks, medium about 5, nightmare about 9.
+Worked pay, easy, gold of loot, the Hall at no Effectiveness (two lessons x XP(L) x 1.75): 126 / 840 / 2,170 / 5,096 at Lv 6 / 11 / 16 / 21, for 2.5 / 3 / 3.5 / 4 weeks of two Trainers' work (one Trainer below Lv 11). The other difficulties are derived on paper with the build.
 
 ## 5. The Inn and the Captive Market (D-1095)
 
@@ -85,32 +91,32 @@ Worked pay at r = 10, gold of loot, the Hall at no Effectiveness, before x 2 for
 
 - The Level lesson (D-1087 point 4, D-1093).
 - Character XP: `P.roster.xpToNext`, `workXp`, `questXp`, `traineeXp`; the Pit's Trainee Job.
-- The Training Pit's two seats on one output (`P.captives.pitSeats`) and the Training Ground's student places.
-- The Contracts Office's Captive buyer kind (§32 (7)).
+- The Training Pit's two seats on one output (`P.captives.pitSeats`), the Training Ground's student places, and D-1094's Overseer and Tutor pair (D-1096 §22).
+- A captive's skills dealt above Lv 1 from its Unknown's level (D-1096 §48).
+- The Contracts Office's Captive buyer and Relic buyer kinds and its Broker Job (§32 (7); D-1096 §8, §38).
 - The captive price from the Inn's work (E-0380's `floorOf`, `innWorkFor`) and `P.captives.sell`.
-- `pitCap` by the Trainer's unit level (§16, built 2026-11-20): replaced by the cap above.
+- `pitCap` by the Trainer's unit level (§16, built 2026-11-20): replaced by the caps above.
 - D-1091's spending slider (never built).
 
 ## 7. The numbers and where they come from
 
 | Number | Source |
 |---|---|
-| The skill XP table | derived: 4 x 10 x (WP(L) - WP(1)) |
+| The skill XP table | derived: w(L) x 10 x (WP(L) - WP(1)) |
+| A lesson's weeks w(L): 2 weeks an easy request at Lv 1, 3 at Lv 11, 4 at Lv 21, straight between | the designer's (D-1096 §42, §43) |
 | Organic and loan skill XP | derived: the level's bar / the key table's weeks at the level |
 | Quest skill XP | derived: today's per-difficulty amounts as a share of the bar |
 | A captive's price, a thrall's sale | derived: star line + XP x 1 gold |
-| A request's budget and its weeks | derived from the table above |
+| A request's budget and its weeks | derived from the table above, at its row |
 | The Broker's Hall's Effectiveness and its toggles' draw | derived: the key table's Effectiveness row, the toggle rule |
 | The XP items | derived: 1 gold an XP |
 | The multipliers 1.75 / 2 / 3 / 4 | the designer's |
 | The star line 10 to 100 | the designer's |
 | The Market's 1/2 | the designer's |
-| The 4 weeks of an easy request | the designer's |
-| One lesson a training building | the designer's |
-| The leeway x 1.75, the second skill at 2/3 L, the reroll's 10 gold | Claude's, to the designer's examples |
+| The second Trainer place | the designer's (D-1096 §40); its tier 3 Claude's |
+| The leeway x 1.75, the second skill at 2/3 L, the reroll's 10 gold, Obedience's XP in the price | Claude's, to the designer's examples |
 
 ## 8. Next
 
-- **Relics** (§14): after captives. Open: whether relics get levels.
-- **The loot tables** (plan step 4): after captives. Requests pay through them.
-- **The build:** the rules above, then the paper re-derived (`balance-table.mjs --check`), tests, the golden, and a fresh audit.
+- **The loot tables** (plan step 4): next. Requests pay through them, and the Value bands of [relics.md](relics.md) are set with them.
+- **The build:** the rules above and [relics.md](relics.md), then the paper re-derived (`balance-table.mjs --check`), tests, the golden, and a fresh audit.

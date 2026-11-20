@@ -144,6 +144,8 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **The Infirmary's Patient bed heals injuries, one a week for its treatment fee** (the beds open with the Infirmary's tier-1 Patient beds upgrade, D-0799) (base + a part a level; short of it the injury waits in the bed), the oldest first; no Doctor needed (D-0305, D-0662, D-0671). The card shows the fee beside the injuries. Detail: [base.md](base.md), [quests.md](quests.md).
 
 ### Relics on the merc
+> **Being reworked (2026-11-20, D-1096, not built):** [relics.md](relics.md) replaces the relic's Craftsmanship, score and price once built.
+
 - **A merc has one relic slot, its room's,** Type-gated; the AI picks the Type (D-0427). It gives Morale and the skill and attribute bonus, folded together; there is no equipped slot (D-1022). Slot rules: Relic slots and the rating, below.
 - **A Skill or Attribute quality on the room relic applies to that merc** (D-1022, was the equipped relic's, D-0427): +0.4 working level a star on a held skill, +0.5 to that attribute a star, no cap, kept in tenths (D-0457, placeholder; [forge.md](forge.md)).
 - **A thrall's cell has one relic slot** (D-0300, D-0427, D-0428).
