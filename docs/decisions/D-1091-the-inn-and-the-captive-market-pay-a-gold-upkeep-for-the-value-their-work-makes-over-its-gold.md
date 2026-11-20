@@ -1,12 +1,12 @@
 ---
 id: D-1091
 title: "The Inn and the Captive Market pay a gold upkeep: the average worth their output makes over the gold value of the work that made it"
-status: accepted
+status: superseded
 date: 2026-11-20
 decided-by: designer
 supersedes: []
 amends: [D-1090, D-1068]
-superseded-by:
+superseded-by: D-1095
 evidence: []
 sources: []
 ---
