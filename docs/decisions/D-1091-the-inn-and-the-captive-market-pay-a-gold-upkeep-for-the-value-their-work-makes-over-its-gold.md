@@ -1,0 +1,28 @@
+---
+id: D-1091
+title: "The Inn and the Captive Market pay a gold upkeep: the average worth their output makes over the gold value of the work that made it"
+status: proposed
+date: 2026-11-20
+decided-by: designer
+supersedes: []
+amends: [D-1090]
+superseded-by:
+evidence: []
+sources: []
+---
+
+## Context
+
+D-1090 made the Inn an outlier, balanced on its own. A building that turns a worker's WP into a recruit or a captive makes something whose worth is not that WP's gold.
+
+## Decision
+
+The designer, verbatim (2026-11-20): "actually, we can balance in" / "to balance inn we just need it to have a gold maintenance cost. i think captive market should be the same. this is paying for the offset of value generated vs the gold value of the WP (average of course not worst case / best case)."
+
+1. The Inn and the Captive Market each pay a gold upkeep a week.
+2. The upkeep = the average worth of what the building makes a week less the gold value of the WP that made it (the work x the WP-to-gold rate), on average over its star rolls (not the worst or best case).
+3. The details (the worth of a recruit and of a captive, the work it is read at, what happens when the output is worth less than the WP) are to be proposed; status proposed until then.
+
+## Consequences
+
+- The paper gains the upkeep as a derived number per level; the engine charges it weekly. Not built.
