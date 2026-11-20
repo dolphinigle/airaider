@@ -126,6 +126,10 @@ The designer, verbatim: "and there is where the values should be."
 
 20. **The takes live in the core loot table**: what each loot type takes from the budget (today D-1088's 2/3 and 1/2, D-1092's 0.8 for a box) is a column of the core loot table, beside each type's share, not a rule on the thing.
 
+The designer, verbatim: "increased rariies for the lootbox shouldn't be linear."
+
+21. **A box's increased rarity by star is not linear** (point 8 and 17's +625% a half star withdrawn). Claude's proposal (pending): (1 + IR) grows by the same factor each half star, 51^(1/8) = 1.635, from x1 at 1★ to x51 at 5★: 1★ +0%, 1½★ +63%, 2★ +167%, 2½★ +337%, 3★ +614%, 3½★ +1,067%, 4★ +1,808%, 4½★ +3,020%, 5★ +5,000%.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
