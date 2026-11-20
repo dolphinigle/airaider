@@ -21,6 +21,7 @@ The designer, verbatim (2026-11-20): "actually, we can balance in" / "to balance
 
 1. The Inn and the Captive Market each pay a gold upkeep a week.
 2. The upkeep = the average worth of what the building makes a week less the gold value of the WP that made it (the work x the WP-to-gold rate), on average over its star rolls (not the worst or best case).
+2b. The player sets it (the designer, 2026-11-20): "player should be allowed to ADJUST this gold, eg they can go cheapskate and set this atZ ERO gold."
 3. The details (the worth of a recruit and of a captive, the work it is read at, what happens when the output is worth less than the WP) are to be proposed; status proposed until then.
 
 ## Consequences
