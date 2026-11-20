@@ -55,6 +55,7 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
 21. The slider and the second request (the designer, 2026-11-20): "the difficulty picker is a slider that asks for the request levels. the request level roughly maps to unit level. initially the building only show one request. starting from T3, it can show two requests, the second one is a harder request that can ask for two skills, a specific trait, etc." Claude's reading:
     - The difficulty is a slider over the request level, on roughly the unit-level scale: the asked skill level follows it, and a higher level pays a higher oomph.
     - The building shows one request. From its tier 3 it shows two; the second is harder and may ask for two skills, a specific trait and the like.
+22. The bonus formula (the designer, 2026-11-20): "bonus formula is something like: amount of XP required to get the requested skill to the requested level multiplierd by the multiplier (say multipieri s 1.5x and the xp requiess 100 wp, then its 1500)." The bonus = the WP the XP table needs to bring the asked skill to the asked level (from Lv 1, as a function of the ask, not of the captive's own level) x 10 gold x the multiplier: 100 WP at 1.5x = 1,500 gold. Point 19's example ("nature 4 value is 100 gold ... oomph is 2x, then the bonus is 100g") read as (oomph - 1) x the value; this one reads as the multiplier x the value. Asked of the designer, 2026-11-20: which one holds.
 
 ## Consequences
 
