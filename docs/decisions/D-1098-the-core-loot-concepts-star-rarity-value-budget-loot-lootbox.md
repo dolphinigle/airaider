@@ -93,6 +93,17 @@ The designer, verbatim:
 
 13. **The difficulty's IR is easy +0%, medium +50%, hard +200%, nightmare +800%, and the base odds are set so these are exactly the thresholds**: at medium's +50% Common = Uncommon (cap Epic), at hard's +200% Common = Uncommon = Rare (cap Legendary), at nightmare's +800% Common = Uncommon = Rare = Epic (cap Mythic). Three conditions on the base words' ratios (raw weights: C = 2U + R/2 + E/2; C + U = 8R + 2E + 2L; C + U + R = 35E + 8L + 8M); the one free ratio, Legendary, is fitted to hard's 1% (point 11), Mythic kept at its old share of Legendary (x 0.061). **The base words: Common 60.04%, Uncommon 26.82%, Rare 10.10%, Epic 2.689%, Legendary 0.3333%, Mythic 0.0203%** (Claude's: a word's "+" tiers keep D-0973's split inside it). Odds a draw: easy 61.9 / 27.7 / 10.4%; medium 40.4 / 40.4 / 15.2 / 4.0%; hard 30.3% Common to Rare, Epic 8.1%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.0%, Mythic 0.18%. The thresholds fix medium's Epic at 4.0% (point 12's 5% cannot also hold). Points 10 and 12's numbers are replaced.
 
+Claude showed the base odds by word and by tier. The designer, verbatim: "yup that sounds good."
+
+14. **The base odds stand** (point 13), with each word's "+" tiers split as D-0973's counts: Common 37.6%, Common+ 22.4%, Uncommon 15.3%, Uncommon+ 11.5%, Rare 6.11%, Rare+ 3.99%, Epic 1.92%, Epic+ 0.77%, Legendary 0.303%, Legendary+ 0.030%, Mythic 0.0095%, Mythic+ 0.0064%, Mythic++ 0.0044%.
+
+The designer asked for the main loot page ("create an artifact OR update the item artifact - it should be the main LOOT artifact, and it should list all the possible loots, each with its star, rarity,a nd effects, if any / and value too"), and, verbatim:
+
+> "(also in the above, mythic++ should be 0.0005% chance."
+
+15. **Mythic++'s base odds are 0.0005%** (Mythic 0.0095% and Mythic+ 0.0064% unchanged, so the Mythic word is 0.0164%). The fit re-solved (the thresholds exact, hard's Legendary 1.000%): the base words 60.04 / 26.82 / 10.10 / 2.690 / 0.3333 / 0.0164%; the other tiers as point 14. Nightmare's Mythic is now 0.148% a draw; easy, medium and hard unchanged.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
+- The main loot page (every loot thing with its star, rarity, value and effect; the odds): the Loot Catalogue artifact, https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4.

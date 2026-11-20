@@ -2,7 +2,7 @@
 
 > The road for the loot rework the designer opened on 2026-11-20 (D-1088 to D-1092, research E-0381). Concepts are being settled with the designer step by step; **nothing past D-1088 is built**. Each step is settled with the designer (concepts first, then numbers on paper), then derived on paper, then built. Pen and paper only: no auto-player or seed runs to tune or diagnose (balance.md section 0).
 
-Concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ, the loot system https://claude.ai/artifact/VwrCiT7wv5emkjL8F9FFcV.
+The main loot page: the Loot Catalogue, https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4 (D-1097, D-1098: every loot thing's star, rarity, value and effect; the rarity odds). Older concept pages: the drop table https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ, the loot system https://claude.ai/artifact/VwrCiT7wv5emkjL8F9FFcV.
 
 ## Settled (designer, verbatim in the records)
 
