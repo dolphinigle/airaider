@@ -49,6 +49,13 @@ Claude asked whether an item's level reads the easy quest's whole reward or its 
 14. **Quests and every request (captive, relic, goods) pay half their reward in gold and give the other half to the loot engine.**
 15. An item's level therefore reads the easy quest's whole reward (Claude's reading): the item's worth, wherever it drops.
 
+The designer, verbatim (2026-11-20), on the items with no star:
+
+> "key new point: EVERYTHING A LOTO CAN GIVE except for gold SHOULD HAVE RARITY. so yes, you should add rarity to the injury potiosn"
+
+16. **Everything loot can give, except gold, has a rarity**, and so a grade on the ladder, priced at its own level.
+17. **The healing potions get rarities**: graded like the starred items, not one fixed potion each (the grade's meaning is proposed to the designer).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
