@@ -185,6 +185,12 @@ Claude proposed a slot share (the budget left over the draws left) for the rows 
 32. **Loot assigns all the budget it is given.** A draw uses all the budget it has, first multiplied by the ±10% variance (Claude's reading: a row whose amount is not fixed, gold, goods, a Material ticket, a lootbox, takes all of it; a thing with a fixed value takes its value, and the pull goes on with the rest).
 33. **Each row has a weight and a value discount.** The discount is a bonus on the budget the row is given: gold 0%; goods about 25% (a budget of 100 given to T1 goods buys 125 worth). It replaces D-1088's takes (2/3 and 1/2) and point 20's column.
 
+Claude proposed the other rows' discounts (Skill XP 25%, lootbox 25%, Material ticket 50%, the other items 50%, recruit and captive tickets 100%). The designer, verbatim:
+
+> "for each also put the unlock requirement, aka starting when it can drop"
+
+34. **Each row has an unlock requirement, when it starts to drop.** Claude's proposal (pending): gold and recruit tickets always; goods of tier T once the base's highest building tier is T - 1 or more (today's rule); captive tickets once the Prison (the pens) stands; Material tickets once the Forge stands; every item row and the lootbox once the Warehouse (the Inventory) stands. A row not yet unlocked is skipped at its rarity.
+
 ## Consequences
 
 - The definitions are recorded here as the designer gives them, then gathered in a loot design page.
