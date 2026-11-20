@@ -18,7 +18,7 @@ import { err, idNum, round1, tally } from '../util';
 import { starText } from '../text';
 import { activeNodes, activeSlots, jobOutput } from '../base';
 import { awayIds } from '../contracts/read';
-import { baseLevel, gainSkillXp, lessonWeeks, unitStar, unitWorth } from './index';
+import { baseLevel, gainSkillXp, lessonWeeks, skillXpToReach, unitStar, unitWorth, workingLevel } from './index';
 import { captiveWardNote, isLocked, wardLines } from './ward';
 import { innWorkFor } from './tickets';
 
@@ -104,13 +104,27 @@ export function pitOutput(s: GameState): number {
   return round1((b.jobs[0]?.workers ?? []).slice(0, slots).filter(id => !away.has(id)).reduce((a, id) => a + jobOutput(s, id, PIT, 0), 0));
 }
 
+/**
+ * D-1094 point 16 (the designer, 2026-11-20: "captive not having terror: oh right. in that case i think just make merc trainers can only
+ * train captives up to the trainer's level"): the level a Pit lesson stops at: the highest working level (workingLevel) among the merc
+ * Trainers at work at the Pit this week; 0 with none. A captive's skill at or above it learns nothing more.
+ */
+export function pitCap(s: GameState): number {
+  const b = s.base.buildings[PIT];
+  if (!b) return 0;
+  const away = new Set(awayIds(s)), slots = activeSlots(activeNodes(s, b), 0, PIT);
+  const mercs = (b.jobs[0]?.workers ?? []).slice(0, slots).filter(id => !away.has(id)).map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  return Math.max(0, ...mercs.map(workingLevel));
+}
+
 /** D-0428: a captive's lesson as the screens show it: raw XP a week, the weeks to the skill's next level, or why it is paused. */
 export function captiveLesson(s: GameState, c: Merc, skill: SkillName | undefined = c.pitSkill): { xp: number; weeks: number | null; why: string } {
   if (!skill || !c.skills[skill]) return { xp: 0, weeks: null, why: 'no lesson' };
   if (!s.base.buildings[PIT]) return { xp: 0, weeks: null, why: `no ${PIT}` };
   const xp = Math.round(pitOutput(s) * P.captives.xpPerWp);
   if (xp <= 0) return { xp: 0, weeks: null, why: `no Trainer at work at the ${PIT}` };
-  const lv = c.skills[skill]!.level;
+  const lv = c.skills[skill]!.level, cap = pitCap(s);
+  if (lv >= cap) return { xp: 0, weeks: null, why: `${skill} ${lv} has reached the Trainers' level (Lv ${cap}): a Trainer teaches a captive only up to its own level` };
   return { xp, weeks: lv >= P.roster.maxLevel ? null : lessonWeeks(c, skill, lv + 1, xp), why: '' };
 }
 const weeksText = (w: number | null): string => (w == null ? 'no further level' : w > P.training.previewWeeks ? `${P.training.previewWeeks}+ weeks a level` : `${w} week${w === 1 ? '' : 's'} to the next level`);
@@ -125,8 +139,12 @@ export function trainCaptives(s: GameState, ev: GameEvent[]): string[] {
   if (!seated.length || !s.base.buildings[PIT]) return [];
   const out = s.base.output[PIT] ?? 0;
   if (out <= 0) return [`Training Pit: no Trainer at work, ${seated.length} captive lesson${seated.length === 1 ? '' : 's'} paused.`];
+  const cap = pitCap(s);
   return seated.map(c => {
-    const k = c.pitSkill!, sk = c.skills[k]!, before = sk.level, xp = Math.round(out * P.captives.xpPerWp);
+    const k = c.pitSkill!, sk = c.skills[k]!, before = sk.level;
+    if (sk.level >= cap) return `Training Pit: ${c.name} (captive) ${k} ${sk.level} has reached the Trainers' level (Lv ${cap}); no XP.`;
+    // D-1094 point 16: no further than the Trainers' level this week (the XP past it is not taught)
+    const xp = Math.round(Math.min(out * P.captives.xpPerWp, Math.ceil(skillXpToReach(c, k, cap))));
     gainSkillXp(c, k, xp, ev, 'pit');
     ev.push({ t: 'xp', unit: c.id, amount: xp, skill: k, text: `${c.name} (captive) +${xp} ${k} XP at the ${PIT}.` });
     return `Training Pit: ${c.name} (captive) ${k} +${xp} XP${sk.level > before ? ` (${k} reaches ${sk.level})` : ` (${round1(sk.xp)}/${P.roster.skillXpToNext[sk.level] ?? '-'})`}.`;

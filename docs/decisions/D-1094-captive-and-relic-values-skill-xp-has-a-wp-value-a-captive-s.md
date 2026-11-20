@@ -44,6 +44,9 @@ The designer's answer, verbatim (2026-11-20): "for th elevel lesson: thats MERC 
 13. Selling at the Captive Market takes a penalty (e.g. 1/2 the price), so the main profit is filling captive requests. Claude designs those next.
 14. Relics wait until captives are fully designed; whether they get levels is open.
 15. What an order pays (the designer, 2026-11-20, on Claude's per-level ladder): ""pays more for each level" is incorrect. instead, a buyer will pay the captive FULL PRICE plus a bonus." An order pays the whole captive's full price (its worth, not the Market's half) plus a bonus. There is no per-level ladder; a higher-trained captive pays more because its price is higher.
+16. The cap on captive training (the designer, 2026-11-20, told that captives have no Terror and no level): "captive not having terror: oh right. in that case i think just make merc trainers can only train captives up to the trainer's level." Point 12's Terror ceiling is dropped. Built (Claude's readings): a Pit lesson stops at the highest working level among the merc Trainers at work at the Pit that week (`pitCap`); a Captive buyer's ask is held to it too (`captiveReach`).
+17. Where orders live (the designer, 2026-11-20): "orders should probably live in a new building." Not the Contracts Office's board and not the Captive Market; the building's name and unlock are open.
+18. The numbers (the designer, 2026-11-20): "how big the obnus is, how big each wp cost etc, will be discussed later. but in genral, it should be DERIVED from the balancing core table." The bonus and the WP-to-XP rates are derived from the key table, later.
 
 ## Consequences
 

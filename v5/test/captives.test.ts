@@ -7,7 +7,7 @@ import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from 
 import { canWork, claimRungs, housingCap, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, buyerWeeks, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue, innWorkFor,
+  PIT, YARD, buyerWeeks, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitCap, pitOutput, captiveLesson, workingLevel, restockMarket, sellables, ticketKinds, unknownValue, innWorkFor,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -147,6 +147,23 @@ describe('D-0428: Training Pit lessons (skill XP only)', () => {
     const slow = clone(s), sc = slow.roster.pens[0]!;
     sc.skills.Cooking = { star: 1, level: 5, xp: 0 };
     expect(week(slow).s.roster.pens[0]!.skills.Cooking!.level).toBe(5);
+  });
+
+  it('D-1094 point 16: a Trainer teaches a captive only up to the Trainer\'s working level', () => {
+    const s = yard(), t = pit(s), c = pen(s, 4);
+    c.skills.Cooking = { star: 4, level: 6, xp: 0 };
+    c.pitSkill = 'Cooking';
+    expect(pitCap(s)).toBe(workingLevel(t));
+    expect(pitCap(s)).toBe(6);
+    expect(captiveLesson(s, c).why).toMatch(/Trainers' level \(Lv 6\)/);
+    expect(week(s).s.roster.pens[0]!.skills.Cooking).toMatchObject({ level: 6, xp: 0 });
+    const low = clone(s);
+    low.roster.pens[0]!.skills.Cooking = { star: 4, level: 5, xp: 0 };
+    low.base.buildings[PIT]!.tier = 4;
+    const after = week(low).s.roster.pens[0]!.skills.Cooking!;
+    expect(after.level).toBeLessThanOrEqual(6);
+    t.moraleLevel = 3; // supports Lv 3: the cap is the working level
+    expect(pitCap(s)).toBe(3);
   });
 
   it('the Pit seats P.captives.pitSeats lessons; a lesson pauses with no Trainer at work; lessons are set from the Pit\'s card too', () => {
@@ -323,6 +340,10 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     s = play(s, pick(s, x => x.cmd.t === 'pitLesson' && x.cmd.unit === c.id && x.cmd.skill === o.skill));
     // week by week: lessons pay at End week, the next week's board keeps the buyer (first, its own id) until the captive fills it
     let filled = false;
+    // D-1094 point 16: the Pit teaches up to its Trainer's working level; keep the bare test Trainer's Morale supporting its Lv 6 through the weeks
+    const forLevel = P.morale.forLevel;
+    P.morale.forLevel = forLevel.map(() => -1e12);
+    try {
     for (let w = 0; w < W - 1 && !filled; w++) {
       const ev: GameEvent[] = [];
       resolveWeek(s, [], ev);
@@ -334,6 +355,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
       const fill = choices(s).find(x => x.id === `cc1u${idNum(c.id)}`);
       if (fill) { const g = s.gold; s = play(s, fill); expect(s.gold).toBe(g + o.price); filled = true; }
     }
+    } finally { P.morale.forLevel = forLevel; }
     expect(filled).toBe(true);
     expect(s.roster.pens.some(x => x.id === c.id)).toBe(false);
     // past its last week it goes: a fresh buyer dealt now leaves at the end of week until

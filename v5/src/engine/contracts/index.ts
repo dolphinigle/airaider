@@ -21,7 +21,7 @@ import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, buildingEff, buildingOutput, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
 import { squadSize, worldLevel } from '../quest/board';
-import { unitStar, isLocked, baseLevel, captiveFloorAt, captiveMatches, captivePrice, captiveMarketOpen, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitOutput, unknownValue } from '../roster';
+import { unitStar, isLocked, baseLevel, captiveFloorAt, captiveMatches, captivePrice, captiveMarketOpen, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitCap, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -128,7 +128,8 @@ export { captiveDear, captiveMatches, captiveNear } from '../roster';
 export function captiveReach(s: GameState, c: Merc, skill: SkillName, want: number): number {
   const base = baseLevel(c, skill), xp = Math.round(pitOutput(s) * P.captives.xpPerWp), weeks = P.contracts.captiveWeeks - 1;
   if (xp <= 0 || weeks <= 0) return base;
-  for (let lv = Math.min(want, P.roster.maxLevel); lv > base; lv--) { const w = lessonWeeks(c, skill, lv, xp); if (w != null && w <= weeks) return lv; }
+  // D-1094 point 16: no further than the Trainers' level
+  for (let lv = Math.min(want, P.roster.maxLevel, Math.max(base, pitCap(s))); lv > base; lv--) { const w = lessonWeeks(c, skill, lv, xp); if (w != null && w <= weeks) return lv; }
   return base;
 }
 /** A captive as the generator makes one, for the reach of a common skill (every captive holds it at 1★, Lv 1; D-0298). */
