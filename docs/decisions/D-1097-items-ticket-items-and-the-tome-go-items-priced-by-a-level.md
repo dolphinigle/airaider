@@ -75,6 +75,10 @@ The designer, verbatim (2026-11-21):
 
 21. **Star and rarity stay different** (D-1089 stands): the star is the item's grade, which sets its level and so its value; the rarity is how often it drops. The items with no star get one fixed star (point 20); every item's rarity comes from the rarity table, designed next. This narrows D-0972's "no star where power doesn't scale".
 
+The designer, verbatim (2026-11-21): "the "raise a specific skill" item should have half stars."
+
+22. **Raise a skill (specific) comes in half stars**: 2★, 2½★, 3★, 3½★, 4★, 4½★, 5★, at Lv 11, 13, 14, 16, 18, 19, 21 (Claude's spread, point 9): 273, 560, 654, 865, 1,153, 1,337, 1,742 gold; a half star's rarity the "+" tier between (Rare+, Epic+, Legendary+).
+
 ## Consequences
 
 - Built (Claude, 2026-11-20): the four items leave the engine (`ItemKind`, the catalogue, names, texts, targets, uses), the params (`P.inventory.gold` rows, `exaltStrength`, `maxLeans`), the auto-player and the GUI's icons. The Prestige ladder's and the Warehouse gift's draws now come from the units' items only. Tests moved to the Skill XP item.
