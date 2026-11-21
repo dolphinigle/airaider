@@ -128,7 +128,8 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
       if (cands.length) break;
     }
     if (!cands.length) break; // nothing fits even at Common (inside a box, or a budget under every price): the rest is gold
-    const c = weighted(r, cands, x => x.row.weight * (opts.lean?.includes(x.row.row) ? opts.leanMult ?? L.leanMult : 1)), o = pick(r, c.opts);
+    // D-1099 point 22: a leaned row weighs leanMult (super lean 5) plain rows of weight 1, its own (fitted) weight aside
+    const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? opts.leanMult ?? L.leanMult : x.row.weight)), o = pick(r, c.opts);
     const got = make(s, c.row, o, tier, left, opts);
     if (got.drop) { drops.push(got.drop); nonGold++; }
     left -= got.took;

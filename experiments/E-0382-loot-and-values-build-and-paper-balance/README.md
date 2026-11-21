@@ -131,4 +131,15 @@ One sanity run, not a tuning input (`bench --quick`, seeds 1-2 x 60 then 1 x 120
 
 Other values re-derived on this pass: one price a tier 60 / 246 / 1,703 / 10,105 gold; Lv 21 about week 726; `relicModByStar` 0.047 / 0.062 / 0.092 / 0.136 / 0.196 (the lower 5★ band moves the anchors' Value stars).
 
+### Step 4, round 4 (agent 4, 2026-11-22): the designer's calls on the audit (D-1099 points 22 to 25)
+
+**`--check`: no indicator; a dry-run after the last apply is empty** (two applies to the fixed point, then 0 changed). Tests: 1019 pass, 70 skipped, typecheck clean (2 new in loot-round2: the lean at 3 plain rows, a recruit prize as a box). The WP golden was regenerated (week 1 start: the 1★ box rung's worth).
+
+- **Point 22:** a leaned row's weight is `leanMult` (3; the Super lean 5), not 3x its own (engine/loot `loot`). The paper's counts are at no lean: a lean moves value between rows (a choice, not WP), so the fit is the plain pull's.
+- **Point 23:** a box rung is worth a week of progress at the level it lands on (the row's progress x 10): 1★ 19, 2★ 218, 3★ 496, 4★ 2,319, 5★ 5,666 gold (after rungs 0 / 6 / 39 / 101 / 241).
+- **Point 24:** Material by tier is an open line, not an indicator: T3 43 against 60.6, T4 84.2 against 67.6, accepted.
+- **Point 25:** the ladder's recruit prizes past the first two unit tickets (rung 0's recruit and the first captive prize, paid as a recruit, D-1028) are boxes: `P.prestige.ladder.prizeBoxes`, 20 a game, [rung, star, worth], from [12, 2★, 252] to [240, 4★, 5,666]. Their worth is the same week of progress where each lands, and the star follows that level's tier row. The prize cycle otherwise stands: D-1027 (the first relic a relic, later Materials, a relic while no Forge), D-0428 (a captive prize a recruit while no pens), the stars +½ a round to 4★. The manpower rungs are unchanged (the rungs carry the manpower, not the prizes). The ladder now pays 2 recruits, 19 captives, 19 Materials and 1 relic a game.
+- **The refit:** recruit target 34 - 3 - 2 = 29, captives half of loot's recruits. Weights: recruit 0.0199, captive 0.0147, Material 0.107. Tickets a game 28.5 / 14.2 / 137.6 against 29 / 14.25 / 140.4. `quest.unknownKinds` 15.8 / 7.89 / 76.3.
+- Prices 60 / 246 / 1,703 / 10,103 gold; Lv 21 about week 727.
+
 ## Verdict

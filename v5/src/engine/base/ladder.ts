@@ -15,11 +15,12 @@ import { giveItem, inventoryOpen, itemLabel, rungItem } from '../inventory';
 import type { Item } from '../types';
 import { grantDrops, openBox } from '../loot';
 
-export type RungKind = 'recruit' | 'captive' | 'relic' | 'material' | 'item';
+export type RungKind = 'recruit' | 'captive' | 'relic' | 'material' | 'item' | 'box';
 export interface Rung {
   index: number; at: number; kind: RungKind;
   amount: number;          // 1
   star: number;            // a ticket's quality (a unit's promised lean star), a relic's or a Material's star; 0 for a consumable
+  worth?: number;          // D-1099 point 25: a box prize's worth in gold
   item?: Item;             // D-0976: the consumable rung's consumable (rungFor draws it: rungItem)
   prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
   text: string;            // what it pays, for the screens and the report
@@ -59,7 +60,13 @@ export function rung(k: number): Rung {
   // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the cycle deals
   const tickets = 1 + Array.from({ length: n }, (_, i) => L.prizes[i % L.prizes.length]!).filter(x => x !== 'relic').length;
   // D-1027: the first relic prize is a relic, every later one a Material at the prize's star
-  const kind: RungKind = dealt === 'relic' ? (k === firstRelicRung() ? 'relic' : 'material') : tickets < L.recruitTickets ? 'recruit' : dealt;
+  const kind0: RungKind = dealt === 'relic' ? (k === firstRelicRung() ? 'relic' : 'material') : tickets < L.recruitTickets ? 'recruit' : dealt;
+  // D-1099 point 25: past the first recruitTickets unit tickets (D-1028) a recruit prize is a lootbox, worth a week of progress where it lands (P.prestige.ladder.prizeBoxes, written by the paper: [rung, star, worth]; past the table its last)
+  if (kind0 === 'recruit' && dealt === 'recruit' && tickets >= L.recruitTickets) {
+    const bx = L.prizeBoxes.find(x => x[0] === k) ?? L.prizeBoxes.filter(x => x[0] < k).at(-1) ?? [k, 1, 0];
+    return { index, at, kind: 'box', amount: 1, star: bx[1], worth: bx[2], prize: true, text: `a ${starNum(bx[1])} lootbox (worth ${bx[2]} gold)` };
+  }
+  const kind = kind0;
   // D-0799: the first relic prize opens every merc's own relic slot, and says so
   return { index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic` : ticketText(kind === 'material' ? 'Material' : kind, star) };
 }
@@ -164,7 +171,12 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
     const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
-    if (r.kind === 'item') {
+    if (r.kind === 'box') {
+      // D-1099 points 8, 25: opened on the spot, its contents to the base, its gold paid
+      const box = openBox(s, r.star, r.worth ?? 0, { level: medianLevel(s), from: 'prestige' });
+      s.gold += grantDrops(s, [{ kind: 'box', box, value: r.worth ?? 0, tier: Math.max(0, Math.round((r.star - 1) * 2) + 1) }], ev);
+      paid.detail = 'opened at once';
+    } else if (r.kind === 'item') {
       giveItem(s, r.item!);
       where = inventoryOpen(s) ? ' (see Inventory)' : ' (kept until you build a Warehouse)';
       paid.detail = inventoryOpen(s) ? 'use it from the Inventory' : 'kept until you build a Warehouse';

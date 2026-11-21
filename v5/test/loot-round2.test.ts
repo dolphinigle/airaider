@@ -3,7 +3,8 @@
 import { describe, expect, it } from 'vitest';
 import { P, newGame, leanMult, SUPER_LEAN_NODE } from '../src/engine';
 import { activeNodes, buildTier, makeBuilding, treeOf } from '../src/engine/base';
-import { openBox } from '../src/engine/loot';
+import { loot, openBox } from '../src/engine/loot';
+import { claimRungs, rung, rungAt } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 
 describe('D-1099 round 2', () => {
@@ -36,5 +37,18 @@ describe('D-1099 round 2', () => {
     let gold = 0;
     for (let i = 0; i < 300; i++) { const b = openBox(s, 1, 60, { level: 3, from: 'quest' }); expect(b.contents.some(d => d.kind === 'box')).toBe(false); gold += b.gold; }
     expect(gold).toBeGreaterThan(0);
+  });
+  it('point 22: a leaned row weighs 3 plain rows whatever its fitted weight (a tiny ticket weight does not shrink the lean)', () => {
+    const s = newGame({ seed: 21 }), n = (lean: string[]): number => { let k = 0; for (let i = 0; i < 400; i++) k += loot(s, 150, { cap: 5, ir: 0, level: 3, from: 'quest', lean }).drops.filter(d => d.kind === 'ticket' && d.ticket.kind === 'recruit').length; return k; };
+    expect(P.loot.ticketWeights.recruit!).toBeLessThan(0.1);
+    expect(n(['recruit'])).toBeGreaterThan(5 * Math.max(1, n([])));
+  });
+  it('point 25: a recruit prize past the first two unit tickets is a lootbox, opened when its rung is crossed', () => {
+    const k = Array.from({ length: 40 }, (_, i) => rung(i)).find(r => r.kind === 'box')!.index;
+    expect(k).toBe(P.prestige.ladder.prizeBoxes[0]![0]);
+    const s = newGame({ seed: 22 }), ev: any[] = [];
+    s.base.prestige.held = rungAt(k);
+    claimRungs(s, ev);
+    expect(ev.some(e => e.t === 'box')).toBe(true);
   });
 });

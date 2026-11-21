@@ -848,12 +848,17 @@ function deriveOnce(C) {
   { const Lad = C.P.prestige.ladder, c = Lad.cycle, per = c.filter(x => x === 'prize').length, end = D.reach[T.MAX_LEVEL - 1];
     const before = k => Math.floor((k - 1) / c.length) * per + c.slice(0, (k - 1) % c.length).filter(x => x === 'prize').length;
     const lvAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
-    let firstRelic = true; lo.ladder = { rec: 0, cap: 0, mat: 0, relic: 0, byTier: [1, 2, 3, 4].map(() => ({ rec: 0, cap: 0, mat: 0, relic: 0 })) };
+    // D-1099 points 23, 25: past the first recruitTickets unit tickets a recruit prize is a lootbox worth a week of progress where it lands
+    // (the row's progress x WP_TO_GOLD at the level the paper reaches the rung), its star by that level's tier row (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)
+    const starAt = L => [1, 6, 11, 16, 21].filter(x => L >= x).length, weekWorth = L => Math.round(row(L).progress * T.WP_TO_GOLD);
+    lo.prizeBoxes = [];
+    let firstRelic = true; lo.ladder = { rec: 0, cap: 0, mat: 0, relic: 0, box: 0, byTier: [1, 2, 3, 4].map(() => ({ rec: 0, cap: 0, mat: 0, relic: 0, box: 0 })) };
     pr.rungPay.forEach((wk, k) => { if (wk > end + 1e-9) return; const un = lootUnlocks(lvAt(wk)), t = tierOf(lvAt(wk));
       let kind = null;
       if (k === 0) kind = 'rec';
       else if (c[(k - 1) % c.length] === 'prize') { const n = before(k), dealt = Lad.prizes[n % Lad.prizes.length], tickets = 1 + Array.from({ length: n }, (_, i) => Lad.prizes[i % Lad.prizes.length]).filter(x => x !== 'relic').length;
-        kind = dealt === 'relic' ? (firstRelic || !un.forge ? 'relic' : 'mat') : tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'rec';
+        kind = dealt === 'relic' ? (firstRelic || !un.forge ? 'relic' : 'mat') : tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
+        if (kind === 'box') { const L = lvAt(wk); lo.prizeBoxes.push([k, starAt(L), weekWorth(L)]); }
         if (dealt === 'relic') firstRelic = false; }
       if (kind) { lo.ladder[kind]++; lo.ladder.byTier[t - 1][kind]++; } }); }
   // the targets a game (D-1098 point 37, D-1099 points 9 and 11):
@@ -901,7 +906,7 @@ function deriveOnce(C) {
   // and a relic's worth, balance-numbers.md "Derived"), so a bonus the size of one of that stage's buys
   lo.boxes = [1, 2, 3, 4, 5].map(star => { const L = [1, 6, 11, 16, 21][star - 1], wk = D.reach[L - 1];
     const after = Math.max(0, pr.rungPay.filter(w => w <= wk + 1e-9).length - 1);
-    return { after, star, worth: D.priceGold[tierOf(L) - 1], L, week: wk }; });
+    return { after, star, worth: Math.round(row(L).progress * T.WP_TO_GOLD), L, week: wk }; }); // D-1099 point 23: a week of progress where it lands
   // the Broker's Hall (captives.md section 4): a request's budget = the ask's training WP x the multiplier x (1 + the Hall's E); its bonus over
   // the captive's full price (mult - 1) x the ask's WP a week of its Trainers' work; its toggles' W (P.base.brokerW, the office's rule: the
   // building's own pay at 0 Effectiveness) = easy's (mult - 1) x the Pit's Trainers' base WP a week at the tier's middle level (one Trainer,
@@ -947,13 +952,15 @@ function deriveOnce(C) {
   if (LM && QG) for (const d of Object.keys(T.QUEST)) for (const x of lo.coin[d]) if (Math.abs(x.coin - T.COIN_SHARE[d]) > 0.03) bad('coin', `${d} at Lv ${x.L} (its weekly quest): the coin is ${r1(100 * x.coin)}% of the reward, the designer's ${Math.round(100 * T.COIN_SHARE[d])}%`, 'COIN_SHARE (one split a difficulty and tier)');
   // round 3 (the audit): the Material supply against the relic slots by tier (loot + the ladder's Materials and relics, against the anchor relics)
   lo.matSupply = [2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat + (t < fT ? 0 : 0), ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, need: lo.relicsAt[t - 1] }));
-  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) bad('relics', `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}) against the ${r1(x.need)} the split's anchors put in the slots`, 'the Material weight (fitted on the game total)'); }
+  lo.matNotes = []; // D-1099 point 24 (the designer: "material scarcty is fine"): one Material weight; the tiers' gaps are information, not an indicator
+  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}) against the ${r1(x.need)} the split's anchors put in the slots (accepted, D-1099 point 24)`); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 
   // ---------------------------------------------------------- 14. left open (a rule, not a number)
   const capStar = L => (L - 1) / C.P.roster.starCap.perStar;
   D.open = [
+    ...(D.loot.matNotes ?? []),
     ...(D.loot.atFloor ?? []).map(x => `The ${x.kind} ticket row's weight is under a thousandth of a plain row's (its tickets come almost only from lootboxes) and loot still deals ${r1(x.game)} ${x.kind} tickets a game against the ${r1(x.target)} the rows need: a lootbox's contents have no gold or box row, so above Uncommon+ a ticket is drawn wherever no item fits, whatever its weight (${r1(x.game - x.target)} over, a rule of the box, not a number).`),
     `The star cap (D-0298: a skill stops at ${C.P.roster.starCap.perStar} levels a star + ${C.P.roster.starCap.plus}) holds a Job skill under the merc's level for low-star workers: skill = level needs ${r1(capStar(11))}★ at Lv 11, ${r1(capStar(16))}★ at Lv 16, ${r1(capStar(21))}★ at Lv 21. The table's base WP assumes skill = level; the simulation step measures the gap.`,
     `The four no-upkeep Entertainment rooms (Common Room, Den, Brawling Cage, Theatre) give their tier's item Morale with no WP drawn (${Math.round((100 * sum(mo.options.map((o, i) => o.rooms * mo.inc[i]))) / mo.max[3])}% of the full Morale): a purchase's lasting gain, like a relic's Morale.`,
