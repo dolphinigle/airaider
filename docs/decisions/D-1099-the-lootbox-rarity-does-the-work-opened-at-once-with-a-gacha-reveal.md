@@ -68,6 +68,10 @@ Claude flagged the paper's open points (E-0382 step 4): the lean's size, the Bro
 18. **The Broker's Hall does not count Effectiveness twice**: the Training Pit folds its Effectiveness into the training WP, and the Hall's Effectiveness then raises the pay, as goods made at a building's Effectiveness feed battle items raised by the Arsenal's. The paper keeps both.
 19. **The Forge moves to tier 2** (it was a tier-3 building), so relics are forged in tier 2, where the relic slots open.
 
+Claude reported that with no gold inside a box (its point 2 reading), a ticket fills wherever no item fits, about 19 recruit tickets a game from boxes against 11 needed, and proposed letting boxes draw gold. The designer, verbatim (2026-11-22): "No. Lootbox can be gold."
+
+20. **A lootbox's contents can be gold**: the box's pull draws the gold row like any pull (point 2's "no gold inside a box" withdrawn; still no box inside a box).
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
