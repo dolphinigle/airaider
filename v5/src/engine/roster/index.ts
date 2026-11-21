@@ -832,11 +832,12 @@ export const drawStarAtOdds = (s: GameState, kind: 'recruit' | 'captive', odds: 
 /** A building's ticket star drawn (one s.rng draw) at its Effectiveness. */
 export const drawTicketStar = (s: GameState, kind: 'recruit' | 'captive', ir: number): number => weighted(s.rng, buildingTicketOdds(kind, ir), x => x[1])[0];
 /** D-1099 points 13 to 15: a building's ticket's increased rarity (0.5 = +50%) = P.roster.ticketIrPerWp x its staff's work before
- *  Effectiveness (the workers' W summed, the building's base WP) x its Effectiveness bonus (E - 1, the Prestige-short dimming in). */
+ *  Effectiveness (the workers' W summed, the building's base WP) x its whole Effectiveness (D-1101 point 6: E, 1 at 100%; was its bonus E - 1,
+ *  so an unimproved Inn gave +0%; the Prestige-short dimming in). */
 export const ticketIr = (s: GameState, building: string): number => {
   if (!s.base.buildings[building]) return 0;
   const w = s.base.wp[building] ?? buildingWp(s, building);
-  return P.roster.ticketIrPerWp * Math.max(0, w.base) * buildingEff(s, building);
+  return P.roster.ticketIrPerWp * Math.max(0, w.wp); // the staff's base WP x the whole E, the Prestige-short dimming in (w.eff = E x its efficiency)
 };
 
 /** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree); D-1068: the Captive Market's too. */

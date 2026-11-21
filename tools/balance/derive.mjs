@@ -102,9 +102,11 @@ export const weeklyQuest = L => Object.keys(T.QUEST).filter(d => tierOf(L) >= T.
 function keyRow(L) {
   const tier = tierOf(L), m = convexInt(T.MANPOWER, L), base = BASE(L), eff = EFF(L), p = P(L), tog = lerp(T.TOGGLES, L);
   // whole people. The Morale staff: the odd hires late in a span (D-1049's lag, D-1057). The Prestige staff (E-0383, principle 12: "we use
-  // 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels"): set at the jump levels, smoothed linearly between them
-  // (rounded), so the Prestige held follows the purchases a tier buys and the hold read at the peaks (R40) waits little mid-tier
-  const squad = T.SQUAD(L), mStaff = convexInt(T.MORALE_STAFF, L), pStaff = Math.round(lerp(T.PRESTIGE_STAFF, L) + 1e-9),
+  // 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels"): set at the jump levels, smoothed linearly between them,
+  // so the Prestige held follows the purchases a tier buys and the hold read at the peaks (R40) waits little mid-tier. D-1101 point 5
+  // (the designer: "option 1 is fine."): not rounded to whole mercs (an average on paper), so Prestige held climbs evenly level to level
+  // and the rungs priced on it pay a rung every RUNG_WEEKS (whole Scribes made it climb in lumps: +38 Lv 8 -> 9, +130 Lv 9 -> 10)
+  const squad = T.SQUAD(L), mStaff = convexInt(T.MORALE_STAFF, L), pStaff = lerp(T.PRESTIGE_STAFF, L),
     producers = m - squad - mStaff - pStaff;
   const mEff = eff - tog, mStaffWp = mStaff * base * (1 + mEff);   // Morale buildings have no toggles: the row less the toggles' share (R12)
   const pStaffWp = pStaff * p, pGoods = pStaff * base * tog;        // a toggle's goods are its net x W (D-1024), turned into Prestige
@@ -589,36 +591,32 @@ function deriveOnce(C) {
   pr.rungs = [];
   { // a rung every RUNG_WEEKS on the table's timeline, to the week the last level is reached; the engine repeats the last row for ever,
     // so the table ends on a row that adds no manpower (the limit stops at the last row's manpower).
-    // D-1101 point 1 (the designer: "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "ok sounds good."): a rung's price is the
-    // Prestige held on the smoothed line at its week: the rows' held at the jump levels Lv 1 / 6 / 11 / 16 / 21, linear in weeks between
-    // them (principle 12), a rung every RUNG_WEEKS. Replaces D-1053's T1 step a level (held flat through a level, so two rungs fell in one
-    // level at one price and the second was pushed +1: 19, 20 / 50, 51 / 62, 63). A rung is paid the week the walkthrough's real held
-    // reaches it: in T1 a step at each level (the Scribes are T1's only Prestige source, whole mercs), from T2 linear between the levels.
-    // Its manpower brings the limit to the row's manpower at the level reached RUNG_WEEKS later, so every level has its row's manpower
-    // when it is reached (the designer: "the rungs paid by each level give the key table's manpower").
+    // D-1101 points 1 and 5 (the designer: "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "option 1 is fine."): a
+    // rung's price is the Prestige held the week it falls due (a rung every RUNG_WEEKS), the rows' held linear in weeks between the levels'
+    // reach; the rows' Prestige staff are smoothed (keyRow), so held climbs evenly and so do the prices and the pacing. Replaces D-1053's
+    // T1 step a level (held flat through a level: +1 twins 19, 20 / 50, 51) and point 1's line over the jump levels alone (the pacing broke
+    // from T2: a rung every 1.4 weeks at Lv 16, 6 at Lv 8). Its manpower brings the limit to the row's manpower at the level reached
+    // RUNG_WEEKS later, so every level has its row's manpower when it is reached (the designer: "the rungs paid by each level give the key
+    // table's manpower").
     const levelAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
-    const JUMP = [1, 6, 11, 16, 21];
-    const smoothHeld = t => { const pts = JUMP.map(L => [D.reach[L - 1], row(L).prestige * T.POINTS_PER_WP]);
-      for (let i = 0; i < pts.length - 1; i++) if (t <= pts[i + 1][0]) return pts[i][1] + ((pts[i + 1][1] - pts[i][1]) * Math.max(0, t - pts[i][0])) / (pts[i + 1][0] - pts[i][0]);
-      return pts.at(-1)[1]; };
-    const heldReal = t => { const L = levelAt(t); return tierOf(L) === 1 && L < T.MAX_LEVEL ? pr.held[L - 1] : onTime(r => r.prestige * T.POINTS_PER_WP, t); };
+    const heldAt = t => onTime(r => r.prestige * T.POINTS_PER_WP, t);
     const grid = [...new Set([...D.reach, ...Array.from({ length: Math.ceil(D.reach[T.MAX_LEVEL - 1] * 20) }, (_, i) => i / 20)])].sort((a, b) => a - b);
-    const payWeek = at => grid.find(t => heldReal(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
+    const payWeek = at => grid.find(t => heldAt(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
     // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company)
     const limM = L => Math.max(row(L).m, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
     const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1];
     let lastAt = 0, lastM = limM(1), step = 1;
     const ats = [];
     for (let k = 0; T.RUNG_WEEKS * (k + 1) <= end; k++) {
-      const want = Math.floor(smoothHeld(T.RUNG_WEEKS * (k + 1)) + 1e-9);
-      // R41's pacing (D-1101 point 1): the smoothed line rises at least 1 a rung, so no rung is a +1 twin of the one before
+      const want = Math.floor(heldAt(T.RUNG_WEEKS * (k + 1)) + 1e-9);
+      // R41's pacing (D-1101 point 5): held rises at least 1 a rung, so no rung is a +1 twin of the one before
       if (k && want <= lastAt) bad('R41', `rung ${k}: the smoothed held at week ${T.RUNG_WEEKS * (k + 1)} is ${want}, not above rung ${k - 1}'s ${lastAt} (a +1 twin)`, 'RUNG_WEEKS');
       ats.push((lastAt = Math.max(lastAt + 1, want)));
     }
     pr.rungPay = ats.map(payWeek);
-    // R41's pacing (D-1101 point 1): rungs pay together only the week the real held jumps (a level reached from a T1 level: the Scribes' step)
-    pr.rungPay.forEach((w, k) => { if (k && Math.abs(w - pr.rungPay[k - 1]) < 1e-6 && !(D.reach.some(r => Math.abs(r - w) < 1e-6) && tierOf(levelAt(w - 1e-3)) === 1)) bad('R41', `rungs ${k - 1} and ${k} pay together in week ${r1(w)}, not a T1 level-up`, 'RUNG_WEEKS'); });
-    pr.clumps = pr.rungPay.filter((w, k) => k && Math.abs(w - pr.rungPay[k - 1]) < 1e-6).length;
+    // R41's pacing (D-1101 point 5): every rung pays RUNG_WEEKS ± 1 after the one before (two paying together, or a long wait, fails)
+    pr.gaps = pr.rungPay.slice(1).map((w, k) => w - pr.rungPay[k]);
+    pr.gaps.forEach((g, k) => { if (pr.rungPay[k + 1] < end - 1e-9 && (g < T.RUNG_WEEKS - 1 || g > T.RUNG_WEEKS + 1)) bad('R41', `rung ${k + 1} pays ${r1(g)} weeks after rung ${k} (week ${r1(pr.rungPay[k + 1])})`, 'RUNG_WEEKS'); });
     lastAt = 0;
     ats.forEach((at, k) => { // the limit holds until the next rung pays: the row's manpower at the level reached just before that week
       const until = k + 1 < ats.length ? pr.rungPay[k + 1] - 1e-6 : end, add = Math.max(0, Math.min(cap, limM(levelAt(Math.max(pr.rungPay[k], until)))) - lastM);
@@ -1002,7 +1000,10 @@ function deriveOnce(C) {
   // and a relic's worth, balance-numbers.md "Derived"), so a bonus the size of one of that stage's buys
   lo.boxes = [1, 2, 3, 4, 5].map(star => { const L = [1, 6, 11, 16, 21][star - 1], wk = D.reach[L - 1];
     const after = Math.max(0, pr.rungPay.filter(w => w <= wk + 1e-9).length - 1);
-    return { after, star, worth: Math.round(row(L).progress * T.WP_TO_GOLD), L, week: wk }; }); // D-1099 point 23: a week of progress where it lands
+    // D-1101 (a fresh audit: the box placed midway between two rungs paid a level late, the 1★ at Lv 3, the 2★ at Lv 7): its Prestige is
+    // the held at its level's reach, so it pays the week that level is reached (at least 1: the first Prestige made, so the 1★ box is won in play, not at setup)
+    const at = Math.max(1, Math.floor(pr.held[L - 1] + 1e-9));
+    return { after, at, star, worth: Math.round(row(L).progress * T.WP_TO_GOLD), L, week: wk }; }); // D-1099 point 23: a week of progress where it lands
   // the Broker's Hall (captives.md section 4): a request's budget = the ask's training WP x the multiplier x (1 + the Hall's E); its bonus over
   // the captive's full price (mult - 1) x the ask's WP a week of its Trainers' work; its toggles' W (P.base.brokerW, the office's rule: the
   // building's own pay at 0 Effectiveness) = easy's (mult - 1) x the Pit's Trainers' base WP a week at the tier's middle level (one Trainer,
@@ -1025,7 +1026,8 @@ function deriveOnce(C) {
   // R70 (D-1100 point 12, the designer: "(3) fix it."): the engine reads the building's whole Effectiveness, its toggles on at what they show
   // (TOGGLE_SHOWN x their net, D-1024; roster ticketIr reads buildingEff), so the Lv 21 row's building runs at EFF + (TOGGLE_SHOWN - 1) x the
   // toggles' net; k gives INN_IR_TOP there (0.26 had assumed no toggles)
-  { const mE = L => EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L);
+  // D-1101 point 6 (the designer: "inn: rarity use the whole eff ofc????"): E is the whole Effectiveness (1 at 100%), not its bonus
+  { const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L);
     lo.ticketIrPerWp = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
     lo.innIr = [1, 6, 11, 16, 21].map(L => ({ L, b: BASE(L), E: mE(L), ir: lo.ticketIrPerWp * BASE(L) * mE(L) })); }
   // D-1100 (the designer, verbatim: "the quest reward (and likely every other reward, eg reqeuest reward) should all be: "70% is gold, then 30%

@@ -76,9 +76,9 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     if (mo && mo.after - mo.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');
     if (mo && mo.before - mo.after >= P.ai.moraleSwing) own(m, 'sank', 'is in low spirits');
     // D-1101 point 4 (the designer: "end of week: add comment when a merc level is lowered to due morale dropping low"): the level its
-    // Morale supports fell this week
-    if (mo) { const was = moraleLevelFor(mo.before, levelTable(m)), now = moraleLevelFor(mo.after, levelTable(m));
-      if (now < was) own(m, 'demoted', `dropped from Lv ${was} to Lv ${now}: Morale fell too low to hold the level`); }
+    // Morale supports fell this week, so it now works below the level it had (its own level never falls; Morale caps its skills)
+    if (mo) { const was = Math.min(m.level, moraleLevelFor(mo.before, levelTable(m))), now = Math.min(m.level, moraleLevelFor(mo.after, levelTable(m)));
+      if (now < was) own(m, 'demoted', 'lost a level: Morale fell too low to hold it'); }
     if (x && x.did !== 'quest') {
       const at = x.at ?? '';
       own(m, x.did, x.did === 'lesson' ? `took a ${at} lesson` : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? 'was out on loan'

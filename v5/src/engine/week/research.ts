@@ -12,7 +12,7 @@ import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEA
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
-import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
+import { activeNodes, activeSlots, jobWho, materialWp, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
@@ -445,7 +445,7 @@ function makeTree(s: GameState, name: string): RTree {
     n.cmd = { t: 'research', building: name };
     if (st === 'locked') { n.gate = `after ${lockedGate ?? 'its parent'}`; n.why = [`Research ${lockedGate ?? 'its parent'} first`]; }
     else if (!lib) { n.gate = 'build the Library first'; n.why = ['Build the Library first']; }
-    else if (cost > free) { n.state = 'short'; n.why = [`Need ${cost - free} more ◆ free`]; }
+    else if (!prestigeCovers(cost, free)) { n.state = 'short'; n.why = [`Need ${cost - free} more ◆ free`]; }
     else { n.state = 'ready'; n.choice = researchId(name); }
     rows[0]!.nodes.push(n);
   }
@@ -827,7 +827,7 @@ export function upkeep(s: GameState): UpkeepRow[] {
     const node = e.node?.split('#')[0], copy = e.node?.split('#')[1];
     const def = node && e.building ? treeOf(e.building).find(n => n.id === node) : undefined;
     const name = e.kind === 'research' ? `Research ${e.building}` : e.node === RELIC_NODE ? RELIC_NAME.name : def ? `${nodeName(e.building, def)}${copy ? ` ${Number(copy) + 1}` : ''}` : e.label;
-    const on = e.disabled && e.cost <= free;
+    const on = e.disabled && prestigeCovers(e.cost, free);
     return {
       id: e.id, index: i + 1, name, building: e.building, icon: e.building ? namesOf(e.building).icon : '🏺', cost: e.cost, eff: e.eff, disabled: e.disabled,
       choice: e.disabled ? (on ? `en${i + 1}` : null) : `dis${i + 1}`, switchOn: e.disabled ? 'on' : 'off',

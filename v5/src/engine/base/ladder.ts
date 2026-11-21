@@ -96,10 +96,12 @@ export function rungFor(s: GameState, k: number): Rung {
   return r;
 }
 
+/** A loop guard past the whole table (was 200, under the table's 280 rungs: the last manpower rungs never paid; D-1101's audit). */
+const RUNG_GUARD = (): number => P.prestige.ladder.rungs.length + 1000;
 /** Rungs already paid (a save from before the ladder counts those at or under its held level as paid, silently). */
 export function rungsPaid(s: GameState): number {
   const p = s.base.prestige;
-  if (p.rungs == null) { let k = 0; while (rungAt(k) <= p.held && k < 200) k++; return k; }
+  if (p.rungs == null) { let k = 0; while (rungAt(k) <= p.held && k < RUNG_GUARD()) k++; return k; }
   return p.rungs;
 }
 
@@ -122,7 +124,7 @@ export interface BoxRung { index: number; at: number; star: number; worth: numbe
 export function boxRung(i: number): BoxRung | null {
   const b = P.prestige.ladder.boxes[i];
   if (!b) return null;
-  return { index: i, at: Math.round((rungAt(b.after) + rungAt(b.after + 1)) / 2), star: b.star, worth: b.worth, text: `a ${starNum(b.star)} lootbox (worth ${b.worth} gold)` };
+  return { index: i, at: b.at ?? Math.round((rungAt(b.after) + rungAt(b.after + 1)) / 2), star: b.star, worth: b.worth, text: `a ${starNum(b.star)} lootbox (worth ${b.worth} gold)` }; // D-1101: `at` the paper's held at its level's reach
 }
 export const boxesPaid = (s: GameState): number => s.base.prestige.boxes ?? 0;
 /** Every box rung, paid or not (the Ladder view). */
@@ -167,7 +169,7 @@ const medianLevel = (s: GameState): number => { const xs = s.roster.mercs.map(m 
 export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   const p = s.base.prestige, lines: string[] = [], old = p.rungs == null;
   let k = rungsPaid(s);
-  while (rungAt(k) <= p.held && k < 200) {
+  while (rungAt(k) <= p.held && k < RUNG_GUARD()) {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
     const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit

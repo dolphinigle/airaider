@@ -2,7 +2,7 @@
 // the odds text and the squad-size threat.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, nextRung, oddsText, rung, rungFor, rungsPaid, step, topBar } from '../src/engine';
-import { claimRungs } from '../src/engine/base';
+import { boxRung, claimRungs } from '../src/engine/base';
 import { makeFoes } from '../src/engine/fight';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
@@ -37,17 +37,18 @@ describe('D-0367: the Prestige ladder', () => {
 
   it('a start holds below the first rung (the baseline never pays it) and the top bar names the goal', () => {
     const s = newGame({ seed: 1 });
-    expect(nextRung(s)).toMatchObject({ at: rung(0).at, left: rung(0).at });
+    const goal = Math.min(rung(0).at, boxRung(0)!.at); // D-1101: the 1★ box rung sits at the first Prestige made, below rung 0
+    expect(nextRung(s)).toMatchObject({ at: goal, left: goal });
     expect(rungsPaid(s)).toBe(0);
-    expect(topBar(s).goal).toMatchObject({ at: rung(0).at });
+    expect(topBar(s).goal).toMatchObject({ at: goal });
     expect(pay(s)).toEqual([]);
   });
 
   it('crossing a rung pays it once: a ticket from "prestige", or a consumable (D-0976); a fall in held takes nothing back and re-crossing pays nothing', () => {
     const s = newGame({ seed: 1 });
     s.base.prestige.held = rung(0).at;
-    expect(pay(s)).toHaveLength(1);
-    const t =s.roster.tickets.at(-1)!;
+    expect(pay(s).filter(l => !l.includes('lootbox'))).toHaveLength(1); // the 1★ box rung (D-1101: at the first Prestige) pays with it
+    const t =s.roster.tickets.filter(x => x.from === 'prestige').at(-1)!;
     expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
     expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
     expect(rungsPaid(s)).toBe(1);

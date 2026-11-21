@@ -193,8 +193,12 @@ describe('the Inn\'s and the Captive Market\'s ticket by rarity (D-1095, D-1099 
     const m = s.roster.mercs[0]!;
     s.base.buildings.Inn.jobs[0]!.workers = [m.id];
     expect(buildingWp(s, 'Inn').base).toBeGreaterThan(0); // a worker: its W is the base WP
-    s.base.wp.Inn = { base: 4, eff: 1.5, wp: 6, work: 4, parts: [] }; // the week's numbers: staff work 4, Effectiveness +50%
+    s.base.wp.Inn = { base: 4, eff: 1.5, wp: 6, work: 4, parts: [] }; // the week's numbers: staff work 4, Effectiveness 150%
     const ir = ticketIr(s, 'Inn');
-    expect(ir).toBeCloseTo(P.roster.ticketIrPerWp * 4 * 0.5, 9);
+    expect(ir).toBeCloseTo(P.roster.ticketIrPerWp * 4 * 1.5, 9); // D-1101 point 6: the whole Effectiveness (was its bonus, 0.5)
+    s.base.wp.Inn = { base: 4, eff: 1, wp: 4, work: 4, parts: [] }; // at 100%: still rarer than none
+    expect(ticketIr(s, 'Inn')).toBeCloseTo(P.roster.ticketIrPerWp * 4, 9);
+    s.base.wp.Inn = { base: 4, eff: 0.5, wp: 2, work: 4, parts: [] }; // Prestige short: dimmed below 100%, the rarity with it
+    expect(ticketIr(s, 'Inn')).toBeCloseTo(P.roster.ticketIrPerWp * 2, 9);
   });
 });

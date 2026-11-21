@@ -40,7 +40,7 @@ export const BLOCKS = {
     '',
     md(['Captive request (easy) at Lv', 'Ask XP (two lessons)', 'Ask WP', 'Budget at the row\'s E (gold)', 'Weeks (Trainers)', 'Surplus a Trainer-week (WP)', 'A quester-week\'s surplus (WP)'], lo.requests.map(r => [r.L, f(r.xp, 0), f(r.askWp), f(r.gold, 0), `${f(r.weeks)} (${r.trainers})`, f(r.perTrainerWeek), f(r.perQuester)])),
     '',
-    md(['Inn / Captive Market at Lv', 'One worker\'s base WP', 'Effectiveness bonus (toggles on, as shown)', 'Ticket IR = k x WP x E'], lo.innIr.map(x => [x.L, f(x.b), pct(x.E), pct(x.ir)])),
+    md(['Inn / Captive Market at Lv', 'One worker\'s base WP', 'Effectiveness (whole, toggles on, as shown)', 'Ticket IR = k x WP x E'], lo.innIr.map(x => [x.L, f(x.b), pct(x.E), pct(x.ir)])),
     '',
     `k = ${lo.ticketIrPerWp} (INN_IR_TOP ${T.INN_IR_TOP} / (base WP x E, its toggles on at what they show) at Lv ${T.MAX_LEVEL}). `+
     `The Broker's Hall's toggles' W by tier: ${lo.broker.map(b => b.W).join(' / ')} WP; a reroll ${lo.reroll} gold.`].join('\n'); },

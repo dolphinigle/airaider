@@ -190,7 +190,7 @@ export function checkRules(D, C, ops) {
   // R67: a ticket's value by star
   if (C.P.loot.ticketValue.base !== 10 || C.P.loot.ticketValue.perStar !== 22.5) bad('R67', 'a ticket is not 10 + 22.5 a star', 'P.loot.ticketValue');
   // R70: the Inn's and the Captive Market's k at their whole Effectiveness
-  { const E = EFF(T.MAX_LEVEL) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, T.MAX_LEVEL), ir = W('roster.ticketIrPerWp') * BASE(T.MAX_LEVEL) * E;
+  { const E = 1 + EFF(T.MAX_LEVEL) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, T.MAX_LEVEL) /* D-1101 point 6: the whole E */, ir = W('roster.ticketIrPerWp') * BASE(T.MAX_LEVEL) * E;
     if (Math.abs(ir - T.INN_IR_TOP) > 0.02 * T.INN_IR_TOP) bad('R70', `the Lv 21 Inn gives +${Math.round(ir * 100)}% (k ${W('roster.ticketIrPerWp')} x ${BASE(T.MAX_LEVEL)} x E ${r2(E)}), the designer's +${T.INN_IR_TOP * 100}%`, 'INN_IR_TOP'); }
   // R72 (also derive.mjs): the anchors
   if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } }) || D.eff.relicSlotsOpen !== 2) bad('R72', 'the relic anchors or the slots\' tier moved', 'RELIC_ANCHORS');

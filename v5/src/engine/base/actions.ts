@@ -13,7 +13,7 @@ import { themeRequest } from '../text';
 import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
-  activeNodes, activeSlots, activeTier, placeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
+  activeNodes, activeSlots, activeTier, placeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeCovers, prestigeFree, relicIn, sameSlot, shortOf,
   slotAsk, slotOpen, slotScore, slotUnit, slotWants, workJob, workerMods, workerW, relicMod,
 } from './rules';
 import { bark } from '../quest/dialogue';
@@ -294,7 +294,7 @@ function researchChoices(s: GameState): Choice[] {
   if (!libraryOpen(s)) return [];
   const free = prestigeFree(s), out: Choice[] = [];
   researchOpen(s).forEach(r => { // ids stable across research: the node's place in the tree (E-0039 playtest r3)
-    if (r.ready && r.cost <= free) out.push({ id: researchId(r.id), label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
+    if (r.ready && prestigeCovers(r.cost, free)) out.push({ id: researchId(r.id), label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
   });
   const ac = autoNodeCost(); // D-0549: the paid Auto tiles research (gold only)
   if (autoNodeReady(s) && !shortOf(s, ac).length) out.push({ id: 'rsauto', label: `Research ${AUTO_NODE}: a Manual/Auto switch on every production building (${costText(ac)}; Auto makes the lowest stock first until its target)`, group: 'research', cmd: { t: 'research', building: AUTO_NODE }, preview: { ...ac } });
@@ -343,7 +343,7 @@ function entryChoices(s: GameState, keep: (e: PrestigeEntry) => boolean): Choice
   s.base.prestige.entries.forEach((e, i) => {
     if (!keep(e)) return;
     if (!e.disabled) out.push({ id: `dis${i + 1}`, label: `Disable ${e.label} (frees ◆${e.cost}; no refund)`, group: 'prestige', cmd: { t: 'disable', entry: e.id } });
-    else if (e.cost <= free) out.push({ id: `en${i + 1}`, label: `Enable ${e.label} (◆${e.cost})`, group: 'prestige', cmd: { t: 'enable', entry: e.id } });
+    else if (prestigeCovers(e.cost, free)) out.push({ id: `en${i + 1}`, label: `Enable ${e.label} (◆${e.cost})`, group: 'prestige', cmd: { t: 'enable', entry: e.id } });
   });
   return out;
 }
@@ -703,7 +703,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       }
       const r = researchOpen(s).find(x => x.id === cmd.building);
       if (!r || !r.ready) return err(ev, `${cmd.building} can't be researched now (its parent first).`);
-      if (r.cost > prestigeFree(s)) return err(ev, `${cmd.building}: needs ◆${r.cost} free.`); // D-0308
+      if (!prestigeCovers(r.cost, prestigeFree(s))) return err(ev, `${cmd.building}: needs ◆${r.cost} free.`); // D-0308
       s.base.research.push(r.id);
       newEntry(s, { kind: 'research', building: r.id, node: null, label: `Research: ${r.id}`, cost: r.cost });
       tally(s, 'research');
@@ -765,7 +765,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
         e.week = s.week;   // the week it was last switched (the auto-player switches an entry at most once a plan)
       } else {
         if (!e.disabled) return err(ev, `${e.label} is already on.`);
-        if (e.cost > prestigeFree(s)) return err(ev, `${e.label}: needs ◆${e.cost} free.`); // D-0308
+        if (!prestigeCovers(e.cost, prestigeFree(s))) return err(ev, `${e.label}: needs ◆${e.cost} free.`); // D-0308
         e.disabled = false;
         e.week = s.week;
         s.base.prestige.entries.splice(i, 1);

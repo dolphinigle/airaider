@@ -26,6 +26,9 @@ export function ownGoods(s: GameState): Set<string> {
 /** Prestige held by the in-use list's enabled entries (prestige.md). */
 export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
 export const prestigeFree = (s: GameState): number => s.base.prestige.held - prestigeInUse(s);
+/** D-1101 point 7 (the designer: "lack of prestige should not prevent options taht cost 0 presiget such as laborer place"): free Prestige
+ *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */
+export const prestigeCovers = (cost: number, free: number): boolean => cost <= 1e-9 || cost <= free + 1e-9;
 
 /**
  * Each entry's efficiency from the shortfall (held below in use), newest first: D-0292 "6 short on a 30 entry leaves 80%";
@@ -349,7 +352,7 @@ export function seedGold(s: GameState, c: Cost): number {
 /** What a cost is short of: Prestige, gold (the seed's Market price included), goods (materials); [] if affordable. */
 export function shortOf(s: GameState, c: Cost): string[] {
   const out: string[] = [];
-  if (c.prestige > prestigeFree(s) + 1e-9) out.push('Prestige');
+  if (!prestigeCovers(c.prestige, prestigeFree(s))) out.push('Prestige');
   if (c.gold + seedGold(s, c) > s.gold) out.push('gold');
   if (c.wp > materialWp(s, c.materials) + 1e-9) out.push(c.materials.join('/'));
   return out;

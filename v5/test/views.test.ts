@@ -224,6 +224,8 @@ describe('week/views: costs, the level gate, the Pit', () => {
     const s = clone(s0), q = s.quest.board[0]!;
     q.size = Math.max(2, q.size) as typeof q.size; // a squad of two at least, so "one short" leaves the worker home (E-0376: the squad step moved)
     const worker = Object.values(s.base.buildings).flatMap(b => (b.jobs[0]?.workers ?? []).map(id => ({ id, b: b.name })))[0]!;
+    // the fixture's company may be small (D-1101 moved the rungs): mercs enough for the squad, built explicitly
+    for (let i = 0; s.roster.mercs.length < q.size + 1; i++) s.roster.mercs.push({ ...clone(s.roster.mercs.find(m => m.id !== worker.id) ?? s.roster.mercs[0]!), id: `fx${i}` });
     const others = s.roster.mercs.map(m => m.id).filter(id => id !== worker.id).slice(0, q.size - 1);
     s.quest.plan = { quest: q.id, squad: [worker.id, ...others.slice(0, Math.max(0, q.size - 2))] }; // one short: nobody away
     expect(buildingKey(s, worker.b).away).not.toContain(worker.id);

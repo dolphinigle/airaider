@@ -137,7 +137,8 @@ describe('a lootbox is opened the moment it is won (D-1099 points 1, 8)', () => 
   });
   it('a Prestige box rung pays its box between two ladder rungs, opened (D-1099 point 4)', () => {
     const s = newGame({ seed: 14 }), b = boxRung(0)!;
-    expect(b.at).toBe(Math.round((rungAt(P.prestige.ladder.boxes[0]!.after) + rungAt(P.prestige.ladder.boxes[0]!.after + 1)) / 2));
+    const b0 = P.prestige.ladder.boxes[0]!; // D-1101: at the paper's held at its level's reach; midway between two rungs without it
+    expect(b.at).toBe(b0.at ?? Math.round((rungAt(b0.after) + rungAt(b0.after + 1)) / 2));
     s.base.prestige.held = b.at;
     const ev: GameEvent[] = [];
     claimRungs(s, ev);

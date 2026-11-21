@@ -5,7 +5,7 @@
 
 import { BUILDINGS, RESEARCH, RESEARCH_NODES } from '../data';
 import type { BuildingState, GameState, PrestigeEntry } from '../types';
-import { activeNodes, activeTier, prestigeFree, shortOf } from './rules';
+import { activeNodes, activeTier, prestigeCovers, prestigeFree, shortOf } from './rules';
 import { boostView, libraryOpen, nodeState, researchOpen, type BoostView } from './actions';
 import { buildCost, nodeCost, treeOf, type Cost, type NodeDef } from './tree';
 
@@ -71,7 +71,7 @@ export function researchOutline(s: GameState): OutlineGroup[] {
         row.canBuy = row.why ? 0 : 1;
       } else if (row.state === 'open') {
         // the same test as the engine's Research choice (actions.ts researchChoices)
-        row.why = !lib ? 'build the Library first' : row.cost > free ? `needs ◆${row.cost} free (${free} free)` : null;
+        row.why = !lib ? 'build the Library first' : !prestigeCovers(row.cost, free) ? `needs ◆${row.cost} free (${free} free)` : null;
         row.canBuy = row.why ? 0 : 1;
       }
       rows.push(row);
