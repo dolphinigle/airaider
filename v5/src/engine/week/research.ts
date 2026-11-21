@@ -599,7 +599,7 @@ export function relicNode(s: GameState): RNode {
     choice: null, cmd: { t: 'research', building: RELIC_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Prestige'],
   };
   if (owned) return n;
-  if (!ready) { n.gate = 'after your first named step'; n.why = ['Buy any building\'s first named step first']; }
+  if (!ready) { n.gate = 'once any building reaches tier 2'; n.why = ['Raise any building to tier 2 first']; } // relicNodeReady: a building at tier 2 (was worded as its first named step)
   else if (sh.length) { n.state = 'short'; n.why = shortWhy(s, c); }
   else { n.state = 'ready'; n.choice = 'rsrelic'; }
   return n;
