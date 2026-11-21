@@ -41,4 +41,12 @@ Brief `brief-fix.md`; pen and paper only (no auto-player, no seed run). Every ru
 
 **Open (section 6):** R48 the progress share falls inside every tier; R61 the forced boxes (medium 44 / 36 / 26 / 17% at Lv 2-5); the squad's week paid in gold (the gap filler's markup, large from T2); R70's reading of "full E".
 
+### The rulings after the fix pass (D-1100 points 22-25)
+
+- R48 holds: the in-tier dip in the progress share is fine (the office, forging and captive selling are progress slots too); shown, no indicator.
+- D-1100 point 23: the T1 ledger no longer buys short Morale goods at the stall. From Lv 3 the squad works at home a week a good would run short (its WP on the makers, no quest pay, no purchase that week). The squad is home 18 of T1's 31 weeks (Lv 3 98%, Lv 4 89%, Lv 5 74%, Lv 6 10% on the level ledger), and T1 makes 20 of its 48 planned purchases. `WALK_MARKET` stays: the row's stall still buys the purchases' goods part past the pull's goods (D-1087 point 2, R25). Starting gold 215 → 45 (a week's purchases are paid before its quest pays); stock 3.44 vegetables, 3.52 water, 10 wood (derived 6.9).
+- D-1100 point 24: gold at Rare and Rare+ (`P.loot.rows`, hand-written). Weights refitted and applied: recruit 0.048, captive 0.067, Material 0.619, box 0.041 (28.3 / 14.2 / 136 a game). Forced boxes remain at Uncommon and Uncommon+ (no gold there; T3 / T4 goods locked; easy 10% at Lv 1-3, medium 27 / 12 / 18 / 21 / 11% at Lv 2-6); none at Epic or above. R61 fires (a new forced-box check).
+- D-1100 point 25: `P.loot.skillXpOneStar` 0.5 (a 1★ Random or Specific Skill XP item 45 gold and 45 XP), read by the engine's `itemValue` and the paper's loot model.
+- For the designer's T1 quest choice: easy through Lv 6 gives progress 0.69 / 2.21 / 3.09 / 4.28 / 5.53 / 6.86 WP at Lv 1-6 (medium from Lv 2: 0.69 / 3.93 / 5.12 / 6.35 / 7.85 / 9.37), the T1 price 1.55 WP (medium 2.56), starting gold 25 (medium 45), the squad home 16 T1 weeks (medium 18).
+
 ## Verdict

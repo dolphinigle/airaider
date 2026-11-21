@@ -79,7 +79,6 @@ export function checkRules(D, C, ops) {
   // R25: no herbs and no linen at the start; the stall only once the Market stands
   if (D.start.stock.herbs || D.start.stock.linen) bad('R25', 'the opening holds herbs or linen', 'OPENING_OUT');
   for (const r of D.rows) if (r.stallGoods > 1e-9 && r.L < T.WALK_MARKET) bad('R25', `Lv ${r.L}: goods bought at the stall before the Market stands (Lv ${T.WALK_MARKET})`, 'WALK_MARKET');
-  for (const w of D.walk) if (w.L < T.WALK_MARKET && Object.values(w.ledger.buy ?? {}).some(x => x > 1e-9)) bad('R25', `Lv ${w.L}: the ledger buys at the stall before the Market stands`, 'WALK_MARKET');
   // R26: starting wood
   if (D.start.stock.wood !== Math.max(T.START_WOOD, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${T.START_WOOD}, the derived)`, 'START_WOOD');
   // R27: the no-linen path is computed on the walkthrough (its viability by another way is the player's: shown, not checked)
@@ -127,9 +126,8 @@ export function checkRules(D, C, ops) {
   // R47: progress = the surplus + side incomes as the purchases spend them (the stall's markup only on the goods part past the pull's goods)
   for (const r of D.rows) { const want = r.wq.goldPart + r.side + r.qGot + r.wq.kind - r.stallOverhead;
     if (!near(r.progress, want, 1e-6)) bad('R47', `Lv ${r.L}: progress ${r2(r.progress)}, the surplus + side incomes ${r2(want)}`, 'keyRow'); }
-  // R48: the progress share does not drop (the designer: "should not drop, ideally should remain roughly the same")
-  { const sh = D.rows.map(r => r.progress / r.company), drops = D.rows.filter((r, i) => i && sh[i] < sh[i - 1] - 1e-9).map(r => r.L);
-    if (drops.length) bad('R48', `the progress share falls at Lv ${drops.join(', ')} (${T.TIER_MID.map(L => `Lv ${L} ${Math.round(sh[L - 1] * 100)}%`).join(', ')}; T1 ${Math.round(sh[1] * 100)}% at Lv 2 to ${Math.round(sh[5] * 100)}% at Lv 6, T2 ${Math.round(sh[6] * 100)}% to ${Math.round(sh[10] * 100)}%): one quest a week by a squad of 2-3 against a company of 4 to 34 (section 6)`, 'a question for the designer'); }
+  // R48: the progress grows (R35); its share of the company's week may dip inside a tier (D-1100 point 22: the Contracts Office, relic
+  // forging and captive selling are progress "slots" too): shown in the Core Balancing Table, not an indicator
   // R49: purchases a week and one price a tier, goods inside
   if (!eqJ(T.PURCHASES, [2, 1.5, 1, 0.5])) bad('R49', 'PURCHASES moved', 'PURCHASES');
   D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
@@ -154,6 +152,8 @@ export function checkRules(D, C, ops) {
   // R60: easy pays mostly gold and goods (in kind under 5% of its pay) at Lv 1-11
   for (let L = 1; L <= 11; L++) { const q = quest('easy', L), kind = q.kind / Math.max(1e-9, q.paid); if (kind > 0.05) bad('R60', `easy at Lv ${L}: ${Math.round(kind * 100)}% in kind`, 'the loot table'); }
   // R61: a box in at most BOX_SHARE of a difficulty's quests at any level the board deals it
+  // R61 (D-1100 point 24): no difficulty and level deals a forced box (only a box fits the rarity drawn) in more than BOX_SHARE of its quests
+  for (const x of lo.boxAt) if (x.forced > T.BOX_SHARE + 1e-9) bad('R61', `${x.d} at Lv ${x.L}: a forced box in ${Math.round(x.forced * 100)}% of its pulls (only a box fits the rarity drawn)`, 'the loot table (D-1100 point 24)');
   for (const x of lo.boxOver) bad('R61', `${x.d} at Lv ${x.L}: a box in ${Math.round(x.rate * 100)}% of its quests (${Math.round(x.forced * 100)}% where only a box fits the rarity drawn, whatever its weight; section 6)`, x.forced >= T.BOX_SHARE ? 'a question for the designer (the box as the only take-all row above Uncommon+)' : 'the box row\'s weight (the fit)');
   // R62: the rows' prices
   { const want = { gold: 1, goods: 0.8, recruit: 1, captive: 1, material: 1, box: 0.9 }; for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
@@ -165,7 +165,7 @@ export function checkRules(D, C, ops) {
   if (C.P.loot.leanMult !== 3 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 3 (5)', 'P.loot.leanMult');
   // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1, a Skill XP item x5
   { const il = C.P.loot.itemLevel, min = k => Math.min(...Object.entries(il).filter(([f]) => f.startsWith(k)).flatMap(([, r]) => Object.values(r)));
-    if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpMult !== 5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')} x${C.P.loot.skillXpMult}`, 'P.loot.itemLevel'); }
+    if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpMult !== 5 || C.P.loot.skillXpOneStar !== 0.5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')} x${C.P.loot.skillXpMult}`, 'P.loot.itemLevel'); }
   // R67: a ticket's value by star
   if (C.P.loot.ticketValue.base !== 10 || C.P.loot.ticketValue.perStar !== 22.5) bad('R67', 'a ticket is not 10 + 22.5 a star', 'P.loot.ticketValue');
   // R70: the Inn's and the Captive Market's k at their whole Effectiveness
@@ -186,7 +186,7 @@ export function checkRules(D, C, ops) {
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
   // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself
-  for (const w of D.walk) { const L = w.L, t1 = row(L).wq.t1 ?? {}; for (const g of Object.keys(w.ledger.quest)) if (!near(w.ledger.quest[g], t1[g] ?? 0)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.quest[g])} ${g}, the pull deals ${r2(t1[g] ?? 0)}`, 'the opening ledger'); }
+  for (const w of D.walk) { const L = w.L, t1 = row(L).wq.t1 ?? {}; for (const g of Object.keys(w.ledger.pull)) if (!near(w.ledger.pull[g] - (g === 'wood' ? row(L).stallGoods : 0), t1[g] ?? 0)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.pull[g])} ${g}, the pull deals ${r2(t1[g] ?? 0)}`, 'the opening ledger'); }
   // R81: the markup and a Supply's pay
   if (!eqJ(T.GOODS_MARKUP, [1.5, 2, 3, 4]) || !eqJ(D.supplyMult, T.GOODS_MARKUP.map(m => (1 + m) / 2))) bad('R81', 'the markup or a Supply\'s pay moved', 'GOODS_MARKUP');
   // R82: the blocking prices

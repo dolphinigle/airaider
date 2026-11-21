@@ -44,7 +44,8 @@ export function lootModel(C, o) {
     const at = x => row[Math.max(ks[0], Math.min(ks.at(-1), x))] ?? row[ks.reduce((b, k) => (Math.abs(k - x) < Math.abs(b - x) ? k : b), ks[0])];
     return Math.round((at(Math.floor(st)) + at(Math.ceil(st))) / 2); };
   const itemStars = it => { const row = PL.itemLevel[it.form ? `${it.kind}:${it.form}` : it.kind]; if (!row) return [1]; const ks = Object.keys(row).map(Number), out = []; for (let x = Math.min(...ks); x <= Math.max(...ks) + 1e-9; x += 0.5) out.push(x); return out; };
-  const itemValue = it => o.easyReward(itemLevel(it)) * (it.kind === 'skillXp' ? PL.skillXpMult : 1);
+  // the engine's itemValue (loot/table.ts): a Skill XP item x skillXpMult; a 1★ Random or Specific one x skillXpOneStar (D-1100 point 25)
+  const itemValue = it => o.easyReward(itemLevel(it)) * (it.kind === 'skillXp' ? PL.skillXpMult * ((it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1 ? PL.skillXpOneStar ?? 1 : 1) : 1);
   const ticketValue = star => Math.round(PL.ticketValue.base + PL.ticketValue.perStar * (star - 1));
   const goodsGold = o.goodGold; // [tier] -> sorted gold values of the tier's goods
   const t1Names = o.goodNames?.[1] ?? []; // the tier-1 goods' names, in goodGold[1]'s order (each tracked at K.t1 + its index)

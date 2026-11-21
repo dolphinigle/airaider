@@ -54,7 +54,7 @@ describe('rarity (D-0971 to D-0975)', () => {
   });
   it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
     const it = (star: number) => ({ kind: 'skillXp' as const, form: 'random' as const, star });
-    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([90, 360, 990]); // 5 x the easy reward at Lv 1, 4, 9
+    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([45, 360, 990]); // 5 x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25)
   });
 });
 

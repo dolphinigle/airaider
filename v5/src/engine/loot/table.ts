@@ -111,8 +111,10 @@ export function itemStars(kind: ItemKind, form?: ItemForm): number[] {
   for (let x = lo; x <= hi + 1e-9; x += 0.5) out.push(x);
   return out;
 }
-/** D-1097 points 8, 15, 32: an item's gold value: the easy quest's whole reward at its level; a Skill XP item's x P.loot.skillXpMult. */
-export const itemValue = (it: Item): number => easyReward(itemLevel(it)) * (it.kind === 'skillXp' ? P.loot.skillXpMult : 1);
+/** D-1097 points 8, 15, 32: an item's gold value: the easy quest's whole reward at its level; a Skill XP item's x P.loot.skillXpMult;
+ *  D-1100 point 25: a 1★ Random or Specific Skill XP item's x P.loot.skillXpOneStar (half). */
+export const itemValue = (it: Item): number => easyReward(itemLevel(it)) * (it.kind === 'skillXp' ? P.loot.skillXpMult * (oneStarHalf(it) ? P.loot.skillXpOneStar : 1) : 1);
+const oneStarHalf = (it: Item): boolean => (it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1;
 /** D-1094 point 32: a recruit or captive ticket's value by its star: base + perStar x (star - 1), rounded. */
 export const unitTicketValue = (star: number): number => Math.round(P.loot.ticketValue.base + P.loot.ticketValue.perStar * (star - 1));
 
