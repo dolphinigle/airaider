@@ -450,6 +450,9 @@ describe('the auto-player forges by listed steps', () => {
     for (const b of Object.values(s.base.buildings)) b.relicAsk = [];
     let staffed = false;
     for (let i = 0; i < 600 && s.roster.materials.some(x => x.id === g.id); i++) {
+      for (const b of Object.values(s.base.buildings)) b.relicAsk = []; // a building bought on the way, a recruit from a box rung: no slot asks a Type
+      for (const m of s.roster.mercs) { m.roomAsk = []; m.skills.Lore ??= { star: 3, level: 9, xp: 0 }; } // a merc joining on the way (a ladder ticket) reads Lore too
+      s.roster.materials = s.roster.materials.filter(x => x.id === g.id); // only this Material (a ladder or box prize would be forged first: the dearest)
       const c = autoPick(s, choices(s));
       if (!c) break;
       if (c.id === 'end') staffed = !!s.base.buildings.Forge!.jobs[0]!.workers.length && s.roster.draft?.material === g.id;

@@ -68,6 +68,7 @@ describe('the pull (loot.md "The pull")', () => {
   });
   it('the unlocks: no captive before the Prison, no Material before the Forge (D-1099 point 7); items and boxes always', () => {
     const s = newGame({ seed: 7 });
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test reads the unlock rule
     const kinds = (ds: Drop[][]): Set<string> => new Set(ds.flat().map(d => (d.kind === 'ticket' ? d.ticket.kind : d.kind)));
     const before = kinds(pulls(s, 400, 600, { cap: 12, ir: 8 }));
     expect(before.has('captive')).toBe(false); expect(before.has('material')).toBe(false);
@@ -75,6 +76,7 @@ describe('the pull (loot.md "The pull")', () => {
     s.base.buildings.Prison = makeBuilding('Prison', 20); s.base.buildings.Forge = makeBuilding('Forge', 21);
     const after = kinds(pulls(s, 400, 600, { cap: 12, ir: 8 }));
     expect(after.has('captive')).toBe(true); expect(after.has('material')).toBe(true);
+    P.loot.ticketWeights = tw;
   });
   it('a Material ticket takes all the budget left and carries it as its value; a box\'s worth is the budget left / 0.9', () => {
     const s = newGame({ seed: 8 });

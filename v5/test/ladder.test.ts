@@ -59,8 +59,8 @@ describe('D-0367: the Prestige ladder', () => {
     expect(s.gold).toBe(gold);
     s.base.prestige.held = rung(1).at;
     const want = rungFor(s, 1).item!;
-    expect(pay(s)).toHaveLength(1);
-    expect(s.gold).toBe(gold); // no gold rung any more
+    const box = (xs: string[]): string[] => xs.filter(l => !l.includes('lootbox')); // E-0382: the 1★ box rung (D-1099 point 4) sits between rungs 0 and 1
+    expect(box(pay(s))).toHaveLength(1);
     expect(s.inv!.stacks.map(x => x.kind)).toContain(want.kind);
     s.base.prestige.held = rung(2).at;
     pay(s);
@@ -70,7 +70,7 @@ describe('D-0367: the Prestige ladder', () => {
   it('one big jump pays every rung it crosses, in order', () => {
     const s = newGame({ seed: 2 });
     s.base.prestige.held = rung(4).at; // E-0376 round 5: rungs a Prestige apart (26, 27), so held is rung 4's own
-    const lines = pay(s);
+    const lines = pay(s).filter(l => !l.includes('lootbox')); // E-0382: the box rungs (D-1099 point 4) pay on their own lines
     expect(lines).toHaveLength(5);
     expect(lines[0]).toContain(`Prestige ${rung(0).at} reached`);
     expect(lines[4]).toContain(`Prestige ${rung(4).at} reached`);

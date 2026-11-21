@@ -38,7 +38,7 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
     const s = newGame({ seed: 1 });
     s.week = 5;
     s.base.prestige.held = rungAt(3);
-    const lines = pay(s);
+    const lines = pay(s).filter(l => !l.includes('lootbox')); // E-0382: the box rungs (D-1099 point 4) pay on their own lines
     expect(lines).toHaveLength(4);
     const v = ladderView(s);
     expect(v.paid).toBe(4);
