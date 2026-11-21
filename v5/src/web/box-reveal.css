@@ -64,3 +64,8 @@
   .bxr-back, .bxr-front { min-height: 150px; }
   .bxr-box { font-size: 88px; }
 }
+/* D-1102 point 9: a Prestige box rung's milestone above the closed box */
+.bxr-closed { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.bxr-milestone { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.bxr-mtitle { font-size: 1.4rem; }
+.bxr-mline { opacity: 0.85; }

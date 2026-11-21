@@ -144,6 +144,9 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
           </div>
           {stage === 'box' ? (
             <div className="bxr-closed">
+              {/* D-1102 point 9 (the designer: "lootbox obtained for prestige appears mysteriously without the usual "your prestige tier is achieved
+                  and got a lootbox" screen"): a Prestige box rung's reveal opens with its milestone, as a rung's popup */}
+              {b.prestige && <div className="bxr-milestone" data-testid="box-prestige"><b className="bxr-mtitle">◆ Prestige {b.prestige.at} reached</b><span className="bxr-mline">🏅 {b.prestige.standing} · a {starNum(b.star)} lootbox</span></div>}
               <button type="button" className="bxr-art" data-testid="box-stars" aria-label={`${starNum(b.star)} lootbox: open it`} onClick={() => setStage('cards')}>
                 <span className="bxr-boxstar"><StarRow n={b.star} size="lg" tip={false} /></span>
                 <span className="bxr-glow" aria-hidden="true" />

@@ -23,7 +23,7 @@ export type Drop =
  * D-1099: a lootbox, opened the moment it is won (never held). Its contents are a loot pull on its worth, pre-rolled when it is dealt
  * (D-0720's preload) and hidden until it opens; `gold` the remainder no row took; `best` the best content's rarity tier (the reveal).
  */
-export interface Lootbox { star: number; worth: number; contents: Drop[]; gold: number; best: number }
+export interface Lootbox { star: number; worth: number; contents: Drop[]; gold: number; best: number; prestige?: { at: number; standing: string } } // prestige: a Prestige box rung's, the milestone its reveal opens with (D-1102 point 9)
 
 /** D-0305: a check's outcome is only one of these; no effect reaches a later fight. amount: gold added or removed. */
 export interface CheckOutcome { kind: 'grow' | 'shrink' | 'fail'; amount: number }

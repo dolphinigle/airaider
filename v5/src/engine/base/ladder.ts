@@ -136,6 +136,7 @@ function claimBoxes(s: GameState, ev: GameEvent[], lines: string[], old: boolean
   for (let b = boxRung(boxesPaid(s)); b && b.at <= p.held; b = boxRung(boxesPaid(s))) {
     p.boxes = b.index + 1;
     const box = openBox(s, b.star, b.worth, { level: medianLevel(s), from: 'prestige' });
+    box.prestige = { at: b.at, standing: standingOf(s).name }; // D-1102 point 9: its reveal opens with the milestone, as a rung's popup
     const text = `Prestige ${b.at} reached: ${b.text}, opened.`;
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text });

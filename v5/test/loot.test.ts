@@ -145,6 +145,7 @@ describe('a lootbox is opened the moment it is won (D-1099 points 1, 8)', () => 
     expect(s.base.prestige.boxes).toBe(1);
     expect(s.opened).toHaveLength(1);
     expect(s.opened![0]!.star).toBe(b.star);
+    expect(s.opened![0]!.prestige).toMatchObject({ at: b.at }); // D-1102 point 9: its reveal opens with the milestone
     claimRungs(s, ev);
     expect(s.base.prestige.boxes).toBe(1); // paid once
   });
