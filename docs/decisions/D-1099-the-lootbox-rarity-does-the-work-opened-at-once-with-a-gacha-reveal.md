@@ -76,6 +76,13 @@ The designer, verbatim (2026-11-22), on Claude's reading of point 11 (half the r
 
 21. **Point 11 reads: captive tickets from loot a game = half the recruit tickets loot deals a game** (accepted).
 
+After the fresh audit (E-0382 step 5), Claude asked four calls: (1) a lean on the tiny fitted ticket weights adds almost nothing, so a leaned ticket row takes 3x a plain row's weight (5x super); (2) the box rungs' worth swings from 3.4 to 0.3 weeks of progress, so a box = one week of progress where it lands; (3) one Material weight leaves T3 27% short and T4 over, so a weight a tier; (4) the ladder gives 22 of 31 recruits, so keep its first two recruit prizes and make the rest boxes. The designer, verbatim (2026-11-22): "Uea lean 3x and 5x good. Isnt that for all leans? Yea dix prestige ladder. 3 is fine, material scarcty is fine. 4 yes agree"
+
+22. **Every lean works the same: a leaned row's weight is 3x a plain row's (1), 5x with the super lean**, ticket rows included (for a plain row of weight 1 that is x3 / x5 of its own weight; the fitted ticket weights do not shrink a lean).
+23. **A Prestige ladder box is worth one week of progress at the level where its rung lands**, its star rising 1★ to 5★ (replaces "one purchase of the tier").
+24. **One Material ticket weight stays**: T3's shortfall and T4's surplus against the relic slots are accepted ("material scarcty is fine").
+25. **The ladder keeps only its first two recruit prizes (D-1028); its later recruit prizes become boxes**, so loot deals the rest of the game's recruits (most good recruits from quests and boxes, point 15).
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
