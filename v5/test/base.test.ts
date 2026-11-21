@@ -77,12 +77,12 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
 const research = (s: GameState, b: string): void => { run(s, { t: 'research', building: b }); };
 const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) research(s, b); run(s, { t: 'build', building: b }); };
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Decor', star, level: 1, craftsmanship: star, qualities: [], traits: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Decor', star, value: 0, craftsmanship: star, qualities: [], traits: [], slot: null, text: '', ...extra,
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 43 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(43); // D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+  it('B1: all 44 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(44); // D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 1]); // D-1017
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
@@ -94,7 +94,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
     expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer']); // D-0992: magic scrolls first, every essence a tier-4 recipe
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
-    for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard']) expect(JOBS[b]).toEqual([]);
+    for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job
     expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
     expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Negotiation', 1, 'merc']); // D-1068: the Inn for captives
     expect(JOBS['Captive Yard']!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
@@ -590,32 +590,32 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'room', index: 0 } });
     expect(s.roster.relics.find(r => r.id === 'r2')!.slot).toEqual({ kind: 'room', index: 0 });
   });
-  it('relic mod: +1% a score point, capped; a room relic adds score ÷ 3 to its merc', () => {
+  it('relic mod: the star table on the slot score (relics.md section 4: the average effective stars), x Value\'s bonus; a room relic adds its score\'s Morale', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 1 });
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
     run(s, { t: 'research', building: 'Relic slots' });
-    s.base.buildings.Farm!.relicWants = [];
-    s.roster.relics.push(relic('r1', 5, { craftsmanship: 40 }));
+    s.base.buildings.Farm!.relicWants = [{ group: 'Skill', value: 'Nature' }];
+    s.roster.relics.push(relic('r1', 5, { qualities: [{ group: 'Skill', value: 'Nature', star: 5 }] })); // score 5, Value 1★ (x1.03)
     week(s);
     const bare = s.base.output.Farm!;
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     week(s);
-    // D-1022: steeper than linear in the slot score, no cap (score 40: Craftsmanship alone)
-    const t = P.base.relicModByStar; // D-1046: the star table, on the last step's slope past 5
+    // D-1022: steeper than linear in the slot score, no cap
+    const t = P.base.relicModByStar, vb = 1 + P.relic.valueBonus; // D-1046: the star table, on the last step's slope past 5
     expect(relicMod(40)).toBeCloseTo(t[4]! + (t[4]! - t[3]!) * 35);
     expect(relicMod(1)).toBeGreaterThan(0); expect(relicMod(3)).toBeCloseTo(t[2]!);
     expect(relicMod(4) / relicMod(2)).toBeGreaterThan(2);
-    expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + relicMod(40)) / (1 + P.base.tierStepMod));
+    expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + relicMod(5) * vb) / (1 + P.base.tierStepMod));
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
     const room = s.base.buildings.Dormitory!.rooms.findIndex(r => r.occupant === m.id);
-    m.wants = [];
+    m.wants = [{ group: 'Skill', value: 'Nature' }];
     const before = m.morale;
     run(s, { t: 'unplaceRelic', relic: 'r1' });
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: room } });
     week(s);
-    expect(m.morale - before).toBeCloseTo(40 * P.morale.roomRelicPerPoint);
+    expect(m.morale - before).toBeCloseTo(5 * P.morale.roomRelicPerPoint * vb);
   });
   it('B17: a theme changes only the theme fields; skill, slots and output stay; the Dormitory cannot be themed', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 4 });

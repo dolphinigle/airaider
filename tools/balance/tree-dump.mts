@@ -6,6 +6,7 @@ const eng = resolve(process.env.BAL_V5 ?? resolve(import.meta.dirname, '../../v5
 const { P } = await import(`${eng}/params.ts`);
 const D = await import(`${eng}/data/index.ts`);
 const T = await import(`${eng}/base/tree.ts`);
+const LOOT = await import(`${eng}/loot/table.ts`); // D-1098: the loot table parsed, and its values (the paper reads the engine's own)
 const { LEDGER, JOBS, RESEARCH, NEED_BUILDING } = D;
 
 const buildings = LEDGER.buildings.map((b: any) => ({
@@ -17,4 +18,5 @@ const buildings = LEDGER.buildings.map((b: any) => ({
 process.stdout.write(JSON.stringify({
   P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
   battleItems: D.BATTLE_ITEMS ?? [],
+  loot: { rows: LOOT.lootTable(), odds: Object.fromEntries(['easy', 'medium', 'hard', 'nightmare'].map(d => { const r = LOOT.difficultyRarity(d); return [d, LOOT.tierOdds(r.cap, r.ir)]; })) },
 }));

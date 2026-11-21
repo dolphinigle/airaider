@@ -24,7 +24,7 @@ Related: star caps (D-0298) and Star-up switched off (D-0632) in [mercs.md](merc
 5. **Limited supply is the only limit** on growing mercs: no per-merc cap on items (D-0961).
 6. **Items are used instantly, with no building**, on any target wherever the unit is (D-0964).
 7. **Cheaper consumables are part of the family**, for example a potion that heals an injury (D-0964).
-8. **No item drops anywhere for now** (D-0964). **D-0976: for now they come only from the Prestige ladder** (its small rungs, D-0994) and the Warehouse's key event.
+8. **Items drop from loot** ([loot.md](loot.md), D-1098): quests, requests and lootboxes; also the Prestige ladder's small rungs (D-0994) and the Warehouse's key event, drawn on the loot's base odds (D-1098 point 11).
 9. **The inventory opens with the Warehouse** (D-0968): before it stands, items cannot be seen or used. Items and the inventory are the last layer of features built (D-0968). The designer decides the sources once the list is full, probably starting with some as Prestige tier rewards.
 
 ## The approved items (D-0962, D-0963, D-0965, D-0966, D-0967: no values, drops or sources yet)
@@ -66,7 +66,7 @@ Cut:
 - the ticket recombinator, the writ of freedom, Blessed for Materials, salvaging a relic, the exchange recipe (D-0966);
 - the death ward, raising a ticket's level, rerolling a slot's Type (D-0967).
 
-## Values: a level each (D-1097; not built)
+## Values: a level each (D-1097; built 2026-11-22, `P.loot.itemLevel`, `P.loot.easyReward`)
 
 An item's value = the easy quest's whole reward at its level (D-1097 point 15; the gold and loot split is the quest's, point 14) (the paper's quest budget: 2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP): Lv 1 18, 3 53, 4 72, 6 113, 8 165, 9 198, 11 273, 12 473, 13 560, 14 654, 16 865, 17 982, 18 1,153, 19 1,337, 20 1,533, 21 1,742. The level also gates the drop: an item drops only from a budget it fits (D-1092). Every item with several stars comes in half stars (D-1098 point 25): a half star's level is the rounded mean of its neighbours' (Claude's), its rarity the "+" tier between. The designer set the floors; the spreads and the unmarked levels are Claude's, for the designer to change.
 
@@ -112,11 +112,11 @@ One fixed star (D-1097 points 20 and 21: an item whose power does not scale has 
 
 - **The Warehouse** (D-0968): a staffless building (no Job, no relic slot, no gold levels), in the Quest and other group, its research a root in the Prestige tab, built at the tier-2 price. It works the week it stands: E = 1 + 10% a tier step + 10% a Guild Vaults level (its repeatable tier-4 research) divides every decay rate ([base.md](base.md) "Decay"). **Building it opens the Inventory**; until then the base shows "Inventory 🔒 Build a Warehouse to open the Inventory" and a consumable won is kept ("kept until you build a Warehouse").
 - **Its key event,** The Warehouse Opens, the week after it first stands: one free Uncommon consumable, its line explaining the Inventory ([events.md](events.md)).
-- **Sources: the Prestige ladder only** (D-0976): its three small rungs of each cycle pay one consumable each, drawn by rarity, the rarer tiers only on later rungs (D-0994; [prestige.md](prestige.md) "The ladder"). The next rung names its consumable and rarity in both UIs.
-- **Every approved consumable** with D-0972's rarities and D-0973's half stars (a half star at the "+" tier between its neighbours). The thirteen words Common to Mythic++ and their colours (D-0974, D-0975) show on every tile.
+- **Sources:** loot ([loot.md](loot.md): a quest's loot half, a request's, a lootbox) and the Prestige ladder: its three small rungs of each cycle pay one consumable each, drawn by the loot's base odds among the loot table's items, the rarer tiers only on later rungs (D-0994; [prestige.md](prestige.md) "The ladder"); a Skill XP item drawn there takes its lowest star (Claude's). The next rung names its consumable and rarity in both UIs.
+- **Every approved consumable** with the loot table's rarities (D-1098 points 27, 28; D-0972's for the raises and Add a skill, Skill XP by form) and half stars (D-1098 point 25). The thirteen words Common to Mythic++ and their colours (D-0974, D-0975) show on every tile.
   - **Raise a skill's star:** +½★ a use, up to its star, level and XP kept; specific (one per skill), generic (the player picks the skill), volatile (specific or generic, 50% +½★ / 50% −½★, never below the skill's minimum). Mercs and thralls.
   - **Add a skill** (craft, martial, volatile): the new skill at level 1, its star on the recruit curve from the item's star up (1★: the whole curve), at least the skill's minimum. Craft: a random specific skill, for a unit with fewer than 3. Martial: a random class for a unit with no combat skill; it fights with it (its attack dealt, the AI picks and names it). Volatile: any unit; adds one and removes a random other starred skill.
-  - **Skill XP** (specific, random, generic; 200 / 450 / 1,000 / 2,200 / 5,000 XP at 1★ to 5★, a half star between) through the skill's own rules (the star cap cuts it steeply); captives too.
+  - **Skill XP** (specific, random, generic; its XP its value, 5 x the easy reward at its level, D-1097 point 32) through the skill's own rules (the star cap cuts it steeply); captives too.
   - **Attribute trade** (+1 / −1, leaning to even the unit out), **healing potion** (Rare: one injury the player picks; Epic: all), **reroll an attack** (a new move, mods at the skill's star odds, a new name; the AI's picks redone), **Annul a skill** (a random starred skill; the class falls back) (Exalt and the gender and race rerolls were cut, D-1097).
   - **Using one:** while planning, from the Inventory: pick the consumable, see its targets (the valid ones lit with their odds, the others dimmed with the reason), confirm, see the change. Its dice are the stream of the game's seed and the use's count, so a reload gives the same result. Text UI: `cli inv`, `cli inv <n>`, `cli use <n> on <k>`.
 - **The Warehouse's combinator** (D-0968, D-0972): its tier-3 Combinator upgrade holds two loose relics on two places of its own; as the week resolves (after the Forge) they combine into one new relic: the Type of one at random, Craftsmanship between the two, 2–4 qualities and 0–2 traits from their pool, its star the two stars' mean (down to a half star), its level the higher. It costs 0.5 × the two relics' average sale value in gold (`P.inventory.combineGold`), at most one a week, its own dice stream; its AI name is asked at the End week click like the Forge's.
@@ -125,5 +125,5 @@ One fixed star (D-1097 points 20 and 21: an item whose power does not scale has 
 **Not built:** shards (no drop source yet: nothing to split; D-0968's rule waits for the drops), the Material consumables (postponed, D-0972), Chaos and Divine (not planned), selling (none, D-0972), "Use a consumable" from a unit's or an Unknown's own card (the Inventory screen holds every use, KISS), a loading screen for the AI consumables (the engine's pick shows at once; the AI's name lands when it answers), the consumable images (placeholders, D-0970).
 
 ## Open (not decided)
-- The other sources (quests, the request board, events, the staffed Market, D-0970) and the counts a game they bring with the ladder (D-0972's targets).
+- The other sources (events, the staffed Market, D-0970) and the counts a game they bring with the loot and the ladder (D-0972's targets).
 - Shards, once consumables drop.

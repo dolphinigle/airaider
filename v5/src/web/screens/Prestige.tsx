@@ -112,6 +112,14 @@ function Ladder({ s }: { s: GameState }) {
         <b className="ld-at"><span className="pr-dia" aria-hidden="true">{P_ICON}</span>{num(v.held)}</b><span>held now · 🏅 {v.standing}</span></li>);
     if (r.standing) items.push(<li key={`st${r.index}`} className={`ld-stand ${r.state}`}>🏅 {r.standing}{r.state === 'paid' ? '' : ` at ${P_ICON}${r.at}`}</li>);
     items.push(<LadderLine key={r.index} r={r} />);
+    // D-1099 point 4: a box rung between this rung and the next
+    const nextAt = v.rows[v.rows.indexOf(r) + 1]?.at ?? Infinity;
+    for (const b of v.boxes.filter(x => x.at > r.at && x.at < nextAt)) items.push(
+      <li key={`box${b.at}`} className={`ld-row ${b.paid ? 'paid' : 'ahead'} prize`} data-testid="ladder-box">
+        <span className="ld-main"><span className="ld-mark" aria-hidden="true">{b.paid ? '✓' : ''}</span>
+          <b className="ld-at"><span className="pr-dia" aria-hidden="true">{P_ICON}</span>{b.at}</b><span className="ld-ic" aria-hidden="true">🎁</span><span className="ld-reward">{b.text}</span></span>
+        <span className="ld-tail"><span className="ld-when">{b.paid ? 'paid' : `${num(Math.max(0, b.at - v.held))} to go`}</span></span>
+      </li>);
   }
   return (
     <Panel className="ld" icon="🪜" title="The ladder" testid="ladder" right={<span className="ld-standing">🏅 {v.standing}</span>}>

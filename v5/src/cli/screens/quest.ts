@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { metLines } from './roster';
 import { chipText } from './fight';
@@ -10,7 +10,7 @@ import { chipText } from './fight';
 /** D-0583: a merc's place passive on its squad slot (Melee ` +10%` at the front and ` −10%` behind, Ranged the opposite, the rest nothing). */
 const placeMark = (m: Merc, front: boolean): string => { const b = placeBonus(m, front); return b ? ` ${b > 0 ? '+' : '−'}${Math.round(Math.abs(b) * 100)}%` : ''; };
 
-const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
+const dropText = (d: Drop): string => (d.kind === 'ticket' ? ticketShown(d.ticket) : dropLabel(d)); // D-0466: its leans as data; D-1098: the rest with its rarity
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 /** D-1000: a mod's star as the text UI writes it: "★3 Rare" (the GUI colours the chip's stars by the same rarity, D-0996). */
 const starWord = (star: number): string => `★${star} ${starRarity(star)}`;
@@ -40,7 +40,6 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
     ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) softens it for the whole squad`] : []), // D-0982
-    ...(q.itemDrop ? [`     on a win: a consumable, ${itemLabel(q.itemDrop)}`] : []), // D-0996
     `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}${q.difficulty === 'easy' ? '; easy: rarely worth it' : ''}` : 'none'}`, // D-0991, D-1001
   ];
   if (picked) {
@@ -103,7 +102,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // D-0940: squad 3 by the War Room's upgrade
-    if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
+    if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}`);
     out.push('Squad picker:', ...s.roster.mercs.map((m, i) => `${mercLine(s, m, i + 1)}${sel && chipText(s, m, sel) ? `\n     on ${sel.title}: ${chipText(s, m, sel)}` : ''}`)); // D-0561 item 9: the matchup chips
     return out;
   },
@@ -129,6 +128,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payout && run.payout.omens !== 1 ? ` × ${run.payout.omens} omens` : ''}${run.payout ? ` × ${run.payout.cha.toFixed(2)} CHA and traits` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...checksLine(s),
       ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad.filter(id => !run.deaths.includes(id))) : []), // D-1020
+      ...(run.banked.boxes ?? []).map(b => `  ${boxText(b)}`), // D-1099: each lootbox opened on the way, its stars and contents
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
       ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
       ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${(() => { const m = s.roster.mercs.find(x => x.id === id), n = m && !run.deaths.includes(id) ? levelNote(s, m) : null; return n?.state ? ` · ${n.state === 'ready' ? 'LEVEL UP READY' : n.line.toUpperCase()}` : ''; })()}${rewardComment(s, run, id) ? ` · “${rewardComment(s, run, id)}”` : ''}`),

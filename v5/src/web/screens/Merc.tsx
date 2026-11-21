@@ -4,15 +4,15 @@
 // tick and this week's ghost, Level up or the missing piece); vitals; five attribute tiles; the attack tile (class, move, mods, style);
 // one bar a skill with its ⬆ star-up; traits and injuries as an icon grid; the room (cell) relic socket; Dismiss and
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
-// (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
+// (levelGate, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ATTRS, ATTR_NAME, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   controlView, defianceOf,
-  P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
+  P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
+  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, relicSlotState, type StarUpRow,
   captiveWardNote, lockText,
 } from '../../engine/index';
@@ -130,8 +130,8 @@ function MoraleList({ s, m, at, onClose }: { s: GameState; m: Merc; at: HTMLElem
   );
 }
 
-/** XP, then Morale (Terror) toward the next level: its target tick, this week's ghost; Level up glowing, or 🔒 with the missing piece. */
-function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; send: Send }) {
+/** D-1094 point 33: the top skill's XP, then Morale (Terror) toward the next level: its target tick, this week's ghost; 🔒 with the missing piece. */
+function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send }) {
   const g = levelGate(s, m), x = g.xp, terror = g.stat === 'Terror', icon = terror ? '⛓' : '🙂';
   const parts = moraleParts(s, m), [at, setAt] = useState<HTMLElement | null>(null);
   const short = g.need != null && g.morale < g.need;
@@ -140,13 +140,12 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
     `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}`,
     terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
-  const up = g.ready ? levelUpPreview(s, m) : null, d = (ic: string, [a, b]: [number, number]): string => `${ic} ${num(a)} → ${num(b)}`;
   const missing = g.blockedBy === 'xp' ? `✦ ${num(x.xp)} / ${num(x.need ?? 0)}` : g.blockedBy === 'morale' && g.need != null ? `${icon} ${num(g.morale)} / ${num(g.need)}` : null;
   return (
     <div className="mc-level" data-testid="level-block">
       <span className="mc-gl" aria-hidden="true">✦</span>
       <Gauge tone="xp" value={x.need == null ? 1 : x.xp} max={x.need ?? 1} label={x.need == null ? 'top' : x.full ? 'full' : `${num(x.xp)} / ${num(x.need)}`}
-        tip={['XP', x.need == null ? 'top level' : `${num(x.xp)} of ${num(x.need)} for Lv ${m.level + 1}`, x.why || null]} />
+        tip={['XP', x.need == null ? 'top level' : `top skill ${num(x.xp)} of ${num(x.need)}: Lv ${m.level + 1} when a skill passes the rest`, x.why || null]} />
       <span className="mc-gl" aria-hidden="true">{icon}</span>
       <button type="button" className={`mc-morale${terror ? ' terror' : ''}`} data-testid="morale-gauge" aria-label={`${g.stat}: where it comes from`} onClick={e => setAt(e.currentTarget)}>
         <Gauge tone={terror ? 'terror' : 'morale'} size="lg" value={g.morale} max={gateMax(g.need, g.morale, g.projected)} ghost={g.projected}
@@ -154,8 +153,7 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
       </button>
       <MoraleList s={s} m={m} at={at} onClose={() => setAt(null)} />
       <span className="mc-lvbtn">
-        {g.ready && lv ? <ChoiceBtn c={lv} send={send} kind="go mc-glow" more={up ? [d('❤', up.hp), !m.thrall && d('🪙', up.wage), !m.thrall && d('⚔', up.power)] : undefined}>⤒ Level up</ChoiceBtn>
-          : missing ? <span className="mc-lock" data-testid="level-lock" {...tip([`Lv ${m.level + 1}`, x.why || (g.blockedBy === 'xp' ? 'XP not full yet' : `needs ${g.stat} ${num(g.need ?? 0)}`)])}>🔒 {missing}</span>
+        {missing ? <span className="mc-lock" data-testid="level-lock" {...tip([`Lv ${m.level + 1}`, x.why || (g.blockedBy === 'xp' ? 'XP not full yet' : `needs ${g.stat} ${num(g.need ?? 0)}`)])}>🔒 {missing}</span>
             : null}
       </span>
     </div>
@@ -391,7 +389,7 @@ function More({ cs, send, dm, name, handled }: { cs: Choice[]; send: Send; dm?: 
 
 /** D-0428: a captive's card: the 💰 price in place of Power, no level block or vitals; the lesson Slot opens Pens. */
 function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
-  const pens = byId(cs, 'pens'), l = captiveLesson(s, m);
+  const pens = byId(cs, 'pens'), ls = lessonsFor(s, m.id), st = ls.map(l => ({ l, st: lessonStatus(s, l) })), ob = m.obedience ?? { level: 1, xp: 0, star: 1 }, wants = captiveWants(s, m);
   return (
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send} right={<More cs={cs} send={send} name={m.name} handled={['open']} />} />
@@ -401,14 +399,17 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
         <div className="mc-sheet">
           <div className="mc-head">
             <Who s={s} m={m} />
-            <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Price', 'its sale price in the pens'])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
+            <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Worth', `${captivePrice(m)} gold: its star and the XP its skills hold`, `the Captive Market pays half: ${marketSale(m)}`])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
+            <span className="mc-emblem" data-testid="captive-obedience" {...tip(['⛓ Obedience', `Lv ${ob.level}: no other skill rises above it`, `XP ${num(Math.round(ob.xp))} / ${num(skillXpNeed(ob.level))}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}><span className="mc-eic" aria-hidden="true">⛓</span><b className="mc-en">{ob.level}</b></span>
             <span data-testid="captive-lesson">
-              <Slot state={m.pitSkill ? 'filled' : 'empty'} size="sm" icon="🎓" label="Lesson" onClick={pens ? () => send(pens) : undefined}
-                tip={['Lesson', m.pitSkill ? `${m.pitSkill}${l.why ? `: paused, ${l.why}` : `: +${l.xp} XP a week`}` : 'none', 'Tap to open the Pens']}>
-                {m.pitSkill && <span className="mc-lesson" aria-hidden="true"><SkillIcon skill={m.pitSkill} /></span>}
+              <Slot state={ls.length ? 'filled' : 'empty'} size="sm" icon="🎓" label="Lesson" onClick={pens ? () => send(pens) : undefined}
+                tip={['Lesson', st.length ? st.map(x => `${x.l.skill} → ${x.l.target}${x.st.teaching ? `: +${num(Math.round(x.st.xpWeek))} XP a week` : `: paused, ${x.st.reason}`}`).join(' · ') : 'none', 'Tap to open the Pens']}>
+                {ls[0] && ls[0].skill !== 'Obedience' && <span className="mc-lesson" aria-hidden="true"><SkillIcon skill={ls[0].skill as SkillName} /></span>}
+                {ls[0] && ls[0].skill === 'Obedience' && <span className="mc-lesson" aria-hidden="true">⛓</span>}
               </Slot>
             </span>
           </div>
+          {wants.map(w => <p key={w} data-testid="captive-want">⚖️ {w}</p>)}
           {captiveWardNote(s, m) && <p className="warnline" data-testid="captive-ward">🔒 {captiveWardNote(s, m)}</p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <Bio m={m} />
@@ -489,7 +490,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
-        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp', 'toPens']} />} />
+        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'placeRelic', 'unplaceRelic', 'starUp', 'toPens']} />} />
       <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc">
         <Art m={m} />

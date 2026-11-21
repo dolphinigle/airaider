@@ -6,8 +6,8 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { P, choices, newGame, step } from '../src/engine';
 import {
-  dealMaterialLeans, dealUnitLeans, forgePreview, leanText, levelStarCap, newMaterial, newMerc, newTicket, rollCurve, rollLeans, starCurve,
-  ticketValue, typeCost, unitStar, unitTicketStar, unknownValue,
+  dealMaterialLeans, dealUnitLeans, firstDraft, forgePreview, leanText, levelStarCap, newMaterial, newMerc, newTicket, rollCurve, rollLeans, starCurve,
+  ticketValue, unitStar, unitTicketStar, unknownValue,
 } from '../src/engine/roster';
 import { claimRungs, makeBuilding, rungAt, rungFor } from '../src/engine/base';
 import { autoPick } from '../src/cli/policy';
@@ -98,7 +98,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
     for (let i = 0; i < 100; i++) {
       const t = newTicket(s, 'material', 3, 8, 'quest');
       expect(t.star).toBe(3);
-      for (const l of t.leans) if (l.star != null) expect(l.star).toBeLessThanOrEqual(levelStarCap(8));
+      for (const l of t.leans) if (l.star != null) expect(l.star).toBeLessThanOrEqual(5); // relics.md section 1: no level cap
       const u = newTicket(s, 'recruit', 3, 1, 'inn');
       expect(u.star).toBe(unitTicketStar(u.leans));
       expect(u.leans.filter(l => l.group === 'Skill' && ['Melee', 'Ranged', 'Magic', 'Spirit'].includes(l.name)).length).toBeLessThanOrEqual(1); // D-0556: one combat skill
@@ -112,7 +112,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
     expect(t([{ group: 'Skill', name: 'Doctor', star: 3, strength: 'probably' }])).toBeLessThan(t([G('Doctor', 3)]));
     expect(t([G('Doctor', 3), G('Lore', 2)])).toBeGreaterThan(t([G('Doctor', 3)]));
     expect(t([], 'material', 3)).toBe(unknownValue(3, 4));
-    expect(ticketValue({ kind: 'captive', star: 1, level: 4, leans: [] })).toBe(Math.round(unknownValue(1, 4) * P.captives.sell.mult));
+    expect(ticketValue({ kind: 'captive', star: 1, level: 4, leans: [] })).toBe(10); // D-1094 point 32 (4): the star line, 10 at 1★
   });
 });
 
@@ -213,38 +213,25 @@ describe('D-0464 item 2: a unit\'s star is a readout of its skills, never an inp
 });
 
 describe('D-0466 items 5, 8: Materials', () => {
-  it('a Type lean prices the forge\'s Type by strength: Guaranteed free, Probably cheap, Maybe dearer, none the full half star', () => {
-    const lean = (strength: 'guaranteed' | 'probably' | 'maybe'): LeanResult => ({ group: 'Trait', kind: 'Type', name: 'Tool', strength, hit: true });
-    const g = { leans: [lean('probably')] };
-    expect(typeCost({ leans: [lean('guaranteed')] }, 'Tool')).toBe(0);
-    expect(typeCost(g, 'Tool')).toBeCloseTo(P.forge.offType * 0.25, 9);
-    expect(typeCost({ leans: [lean('maybe')] }, 'Tool')).toBeCloseTo(P.forge.offType * 0.6, 9);
-    expect(typeCost(g, 'Decor')).toBe(P.forge.offType);
-    // the forge preview: the Type's cost line and the expected Craftsmanship follow the strength
+  it('relics.md section 2: a Type lean names a Type the Material suits: the Forge orders it first; the Type pick cuts the value the same', () => {
     const s = newGame({ seed: 17 });
-    s.base.buildings.Forge = forgeBuilding(9); s.gold = 5000;
-    const mat = newMaterial(s, 3, 9, 'x', [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }]);
+    s.base.buildings.Forge = forgeBuilding(9);
+    const mat = newMaterial(s, 3, 500, 'x', [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }]);
     s.roster.materials.push(mat);
-    for (const m of s.roster.mercs) for (const k of ['Smithing', 'Crafting', 'Artistry', 'Tailoring', 'Lore', 'Cooking', 'Alchemy', 'Doctor'] as SkillName[]) m.skills[k] = { star: 3, level: 9, xp: 0 };
-    const at = (type: 'Tool' | 'Decor'): number => forgePreview(s, { material: mat.id, type, skill: null, stars: 1 }, 99)!.expected; // D-0802: the Forge's work meets the need
-    expect(at('Tool')).toBeCloseTo(mat.star - P.forge.offType * 0.25, 9); // from the Material's own base star (its reveal may climb the 3)
-    expect(at('Decor')).toBeCloseTo(mat.star - P.forge.offType, 9);
-    expect(forgePreview(s, { material: mat.id, type: 'Tool', skill: null, stars: 1 })!.lines[0]!.label).toContain('Probably Type lean');
+    expect(firstDraft(mat).type).toBe('Tool');
+    expect(forgePreview(s, firstDraft(mat))!.value).toBe(forgePreview(s, { ...firstDraft(mat), type: 'Decor' })!.value);
   });
-  it('a found-quality lean that applies is a found quality at its floor or above, capped by the level; the Material ladder climbs only the base star', () => {
+  it('a found-quality lean that applies is a found quality at its floor or above (no level cap); the Material\'s star is its ticket\'s (no ladder)', () => {
     const s = newGame({ seed: 18 });
-    let climbed = 0;
     for (let i = 0; i < 300; i++) {
       const g = newMaterial(s, 2, 20, 'x', [{ group: 'Element', name: 'Fire', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Tool', strength: 'maybe' }]);
       expect(g.qualities.find(q => q.group === 'Element')!.value).toBe('Fire');
       expect(g.qualities.find(q => q.group === 'Element')!.star).toBeGreaterThanOrEqual(3);
-      expect(g.leans[1]).toMatchObject({ name: 'Tool', strength: 'maybe' }); // kept for the forge, unchanged
-      if (g.star > 2) climbed++;
-      expect(g.star).toBeGreaterThanOrEqual(2);
+      expect(g.leans[1]).toMatchObject({ name: 'Tool', strength: 'maybe' }); // a Type lean: kept for the forge, unchanged
+      expect(g.star).toBe(2);
     }
-    expect(climbed).toBeGreaterThan(50);
     const low = newMaterial(s, 2, 3, 'x', [{ group: 'Style', name: 'Tribal', star: 4, strength: 'guaranteed' }]);
-    expect(low.qualities.find(q => q.group === 'Style')!.star).toBe(levelStarCap(3));
+    expect(low.qualities.find(q => q.group === 'Style')!.star).toBeGreaterThanOrEqual(4);
   });
   it('a Material ticket\'s leans come from its inherent star\'s budget: at most two of each group', () => {
     const r = seedRng(19);

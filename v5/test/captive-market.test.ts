@@ -1,16 +1,14 @@
-// D-1068: the Captive Market, the Inn for captives: built (T2 price, under the Prison) it opens selling captives and the Contracts
-// Office's Captive buyers; a staffed Trafficker puts one captive Stranger up for sale each week at what it sells for (no markup), its quality
-// from the Inn's rows at the Trafficker's work; its Wanted and Kin notices mirror the Inn's for captives.
+// D-1068, D-1095, D-1099 point 5: the Captive Market, the Inn for captives: built (T2 price, under the Prison) it opens selling captives (at
+// half their price, D-1094 point 13); a staffed Trafficker brings one captive Unknown each week, free, its star drawn on the loot odds with
+// the Market's Effectiveness as increased rarity; its Wanted and Kin notices mirror the Inn's for captives.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
 import { CAPTIVE_MARKET, KIN_NODE, buildCost, buildTier, makeBuilding, treeOf, nodeCost } from '../src/engine/base';
 import { BUILDINGS, JOBS, RESEARCH_NODES } from '../src/engine/data';
-import { INN_SEEK_NODE, captiveSale, newMerc, newTicket, sellables, ticketValue } from '../src/engine/roster';
-import { dealBoard, standingBuyers } from '../src/engine/contracts';
+import { INN_SEEK_NODE, buildingTicketOdds, captiveMarketTicket, meanTicketStar, newMerc, newTicket, sellables } from '../src/engine/roster';
 import { nextWeekQuest } from '../src/engine/quest';
-import { renderScreen } from '../src/cli/screen';
 import { minStar } from '../src/engine/roster/tickets';
-import type { CaptiveOffer, GameState } from '../src/engine/types';
+import type { GameState } from '../src/engine/types';
 
 /** A base with the Prison (the pens) and, with `market`, the Captive Market staffed at `work`, on its card in the plan phase. */
 function base(market = true, work = 1, seed = 21): GameState {
@@ -51,65 +49,30 @@ describe('D-1068: the Captive Market', () => {
     expect(sellables(s).filter(x => x.kind === 'ticket').length).toBe(1);
   });
 
-  it('the Contracts Office deals and keeps Captive buyers only once it stands', () => {
-    const s = base(false);
-    s.base.buildings['Contracts Office'] = makeBuilding('Contracts Office', 13);
-    const o = s.base.buildings['Contracts Office']!; o.nodes.t2 = 1; o.nodes.t3 = 1; o.tier = 3;
-    const b = s.roster.mercs[1]!;
-    b.skills.Negotiation = { star: 3, level: 3, xp: 0 };
-    o.jobs[0]!.workers = [b.id];
-    s.base.output['Contracts Office'] = 1.5;
-    s.roster.pens.push(newMerc(s, { captive: true }));
-    const dealt = (x: GameState): number => { let n = 0; for (let i = 0; i < 40; i++) { x.week += 1; dealBoard(x, []); n += (x.contracts?.offers ?? []).filter(o => o.kind === 'captive').length; } return n; };
-    expect(dealt(s)).toBe(0);
-    s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET, 12);
-    const t = structuredClone(s);
-    expect(dealt(t)).toBeGreaterThan(0);
-    const open = (t.contracts!.offers.filter(o => o.kind === 'captive') as CaptiveOffer[]).map(o => ({ ...o, until: t.week + 5, status: 'open' as const }));
-    t.contracts!.offers = open;
-    expect(standingBuyers(t, t.week).length).toBe(open.length);
-    delete t.base.buildings[CAPTIVE_MARKET];
-    expect(standingBuyers(t, t.week)).toEqual([]);
-  });
-
-  it('a staffed Trafficker puts one captive up for sale each week at its sale value; nothing unstaffed or without pens', () => {
-    expect(captiveSale(base(true, 0))).toBeNull();
+  it('D-1095: a staffed Trafficker brings one captive Unknown each week, free; nothing unstaffed or without pens; no buy step', () => {
+    expect(captiveMarketTicket(base(true, 0))).toBeNull();
     const np = base(true, 3);
     delete np.base.buildings.Prison;
-    expect(captiveSale(np)).toBeNull();
-    const s = base(true, 3);
+    expect(captiveMarketTicket(np)).toBeNull();
+    const s = base(true, 3), gold = s.gold, n = s.roster.tickets.length;
     nextWeekQuest(s, []);
-    const w = s.quest.captiveSale!;
-    expect(w.ticket!.kind).toBe('captive');
-    expect(w.ticket!.from).toBe('captiveMarket');
-    expect(w.price).toBe(ticketValue(w.ticket!)); // no markup
-    expect(renderScreen(s, choices(s))).toContain(`For sale this week: `);
-    s.gold = w.price + 5;
-    const r = play(s, 'cmb');
-    expect(r.gold).toBe(5);
-    expect(r.roster.tickets.map(t => t.id)).toContain(w.ticket!.id);
-    expect(sellables(r).find(x => x.id === w.ticket!.id)!.price).toBe(w.price); // buying and reselling nets nothing
-    nextWeekQuest(r, []);
-    expect(r.quest.captiveSale!.id).not.toBe(w.id); // a new candidate a week
+    const got = s.roster.tickets.slice(n);
+    expect(got.map(t => [t.kind, t.from])).toEqual([['captive', 'captiveMarket']]);
+    expect(s.gold).toBe(gold);
+    expect(choices(s).some(c => c.id === 'cmb' || c.id === 'cmp')).toBe(false);
+    expect((s.quest as unknown as Record<string, unknown>).captiveSale).toBeUndefined();
   });
 
-  it('let go: the candidate leaves; with too little gold only Let go is listed', () => {
-    const s = base(true, 3);
-    nextWeekQuest(s, []);
-    s.gold = 0;
-    expect(choices(s).filter(c => c.id === 'cmb' || c.id === 'cmp').map(c => c.id)).toEqual(['cmp']);
-    const r = play(s, 'cmp');
-    expect(r.quest.captiveSale).toBeUndefined();
-  });
-
-  it('more Trafficker work, better captives (the Inn\'s rows), never more of them', () => {
-    const mean = (work: number): number => {
-      const s = base(true, work, 5);
-      let sum = 0;
-      for (let i = 0; i < 300; i++) sum += captiveSale(s)!.ticket!.star;
-      return sum / 300;
-    };
-    expect(mean(9)).toBeGreaterThan(mean(1) + 0.3);
+  it('D-1099 point 5: its Effectiveness is the ticket\'s increased rarity on the loot odds (the captive row: 1★ to Uncommon, 5★ from Mythic), never more tickets', () => {
+    const mean = (ir: number): number => buildingTicketOdds('captive', ir).reduce((a, [st, p]) => a + st * p, 0);
+    const odds = buildingTicketOdds('captive', 0);
+    expect(odds.reduce((a, [, p]) => a + p, 0)).toBeCloseTo(1, 9);
+    expect(odds[0]![0]).toBe(1);
+    expect(odds.at(-1)![0]).toBeLessThanOrEqual(5);
+    expect(mean(2.5)).toBeGreaterThan(mean(0) + 0.05);
+    expect(meanTicketStar('captive', 1)).toBeCloseTo(mean(1), 9);
+    // the recruit row sits a half tier lower: rarer stars come easier for a recruit than a captive
+    expect(meanTicketStar('recruit', 0)).toBeGreaterThan(meanTicketStar('captive', 0));
   });
 
   it('its Wanted notice leans its captives to the named skill; its Kin notice leans its own captives, or every captive Unknown', () => {
@@ -117,7 +80,7 @@ describe('D-1068: the Captive Market', () => {
     const cm = s.base.buildings[CAPTIVE_MARKET]!;
     cm.nodes[INN_SEEK_NODE] = 1;
     let r = play(s, 'sk' + (choices(s).find(c => c.cmd.t === 'innSeek' && c.cmd.skill === 'Cooking')!.id.slice(2)));
-    expect(captiveSale(r)!.ticket!.leans).toContainEqual({ group: 'Skill', name: 'Cooking', star: minStar('Cooking'), strength: P.quest.innSeekStrength });
+    expect(captiveMarketTicket(r)!.leans).toContainEqual({ group: 'Skill', name: 'Cooking', star: minStar('Cooking'), strength: P.quest.innSeekStrength });
     r.base.buildings[CAPTIVE_MARKET]!.nodes.t2 = 1;
     r.base.buildings[CAPTIVE_MARKET]!.nodes[KIN_NODE] = 1;
     r = play(r, 'gd1');

@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
+import { supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import type { SkillName } from '../data/content';
 import { RATION_GOOD, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
@@ -22,8 +22,8 @@ import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
-import { awayIds, brokerGold, dealBoard, loanedOut, resolveContracts } from '../contracts';
-import { allUnits, clone, err, findUnit, hash, idNum } from '../util';
+import { BROKER, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
+import { allUnits, clone, err, findUnit, hash, idNum, tally } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
@@ -80,7 +80,6 @@ export function projectHome(s: GameState): HomeProjection {
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
-  projected.gold += brokerGold(projected); // D-1019, D-1035: the Broker's work, paid as gold (resolveContracts)
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
   return { projected, away, fed, wages, treatment, treatShort, ranEff, decay };
@@ -169,7 +168,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -301,13 +300,14 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
-  const xp0 = new Map(allUnits(s).map(m => [m.id, m.xp]));
-  weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
-  const pitLines = trainCaptives(s, ev);          // 7a. D-0428: captives' Training Pit lessons (skill XP only, from this week's Pit output)
+  const xp0 = new Map(allUnits(s).map(m => [m.id, xpBar(m).xp])), lv0 = new Map(allUnits(s).map(m => [m.id, m.level])), ev7 = ev.length;
+  weeklyXp(s, work, away.length > 0, ev);         // 7. skill XP from work, lessons (both training buildings) and the quest (D-1094: the level follows the top skill)
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
-  const got = new Map(allUnits(s).map(m => [m.id, m.xp - (xp0.get(m.id) ?? m.xp)]));
+  const got = new Map<string, number>();
+  for (const e of ev.slice(ev7)) if (e.t === 'skillXp') got.set(e.unit, (got.get(e.unit) ?? 0) + e.gained);
   s.quest.skipped = away.length ? 0 : (s.quest.skipped ?? 0) + 1; // D-0750: a week with no quest sent eases next week's board by one more level
-  const leveled = autoLevelUps(s, ev);            // 7c. D-0544: every unit that can level up does, after this week's wages (the new wage from next week)
+  const leveled: Record<string, { from: number; to: number }> = {}; // D-1094 point 33: a unit levels up as its top skill passes the rest
+  for (const m of allUnits(s)) { const from = lv0.get(m.id) ?? m.level; if (m.level > from) { leveled[m.id] = { from, to: m.level }; tally(s, 'levelUp', m.level - from); } }
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
   const decay = decayWeek(s);                     // 7e. D-0790: the stock and the gold held decay, on what the week left
 
@@ -329,9 +329,9 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
-    forged: forged ? { relic: forged.relic, expected: forged.expected, work: forged.work, need: forged.need, gold: forged.gold, by: forged.by } : null, // D-0802: the relic the Forge made, for the reveal
+    forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -347,10 +347,10 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
 function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>, got: Map<string, number>, leveled: Record<string, { from: number; to: number }>, ups: ReportSkillUp[]): Record<string, ReportXp> {
   const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
   for (const m of allUnits(s)) {
-    const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id), lv = leveled[m.id];
+    const bar = xpBar(m), before = xp0.get(m.id) ?? bar.xp, w = work.find(x => x.unit === m.id), lv = leveled[m.id];
     const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
     const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
-    out[m.id] = { got: got.get(m.id) ?? 0, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), ...(lv ? { leveled: lv } : {}) };
+    out[m.id] = { got: Math.round(got.get(m.id) ?? 0), before, after: bar.xp, need: bar.need, did, ...(at ? { at } : {}), ...(lv ? { leveled: lv } : {}) };
   }
   return out;
 }
@@ -420,6 +420,7 @@ function turnWeek(s: GameState): void {
   s.week++;
   s.tally = {};
   delete s.raised;                                // D-0600: the report's dialogue read last week's
+  delete s.opened;                                // D-1099: last week's lootbox reveals
   newWeekRoster(s);
   pruneHidden(s);                                 // D-0721: a hidden recruit whose ticket is gone goes with the week
 }
@@ -434,6 +435,7 @@ function dealWeek(s: GameState, ev: GameEvent[]): void {
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
   dealBoard(s, ev);                               // D-0405, D-0508: the Contracts Office board, dealt every week the office stands lit
+  dealBroker(s, ev);                              // D-1094 point 25: the Broker's Hall's requests (the standing ones kept)
   s.rng = main;
 }
 
@@ -608,6 +610,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold, ...(run.items ? { items: Object.keys(run.items).length, right: run.right ?? 0 } : {}), ...(run.quest.elite ? { elite: run.quest.elite } : {}) } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
-    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + (s.contracts.taken.captive ?? 0) > 0 ? { contracts: { ...s.contracts.taken } } : {}),
+    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan > 0 ? { contracts: { ...s.contracts.taken } } : {}),
+    ...(s.broker && s.broker.taken.captive + (s.broker.taken.relic ?? 0) > 0 ? { broker: { captive: s.broker.taken.captive, relic: s.broker.taken.relic ?? 0, gold: s.broker.taken.gold } } : {}), // D-1094 point 25: the Broker's Hall's sales
   };
 }

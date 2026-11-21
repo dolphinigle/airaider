@@ -24,7 +24,7 @@ function boardTickets(s: GameState, n: number): { tickets: Ticket[]; slots: numb
   let slots = 0, filled = 0;
   openHard(s); // D-0804: the hard quest on, its three drop slots counted
   for (let i = 0; i < n; i++) for (const q of makeBoard(s)) {
-    slots += P.quest.drops[q.difficulty] ?? 1;
+    slots += P.loot.draws; // D-1098 point 30: at most three things a pull
     for (const node of q.nodes) if (node.drop) { filled++; if (node.drop.kind === 'ticket') out.push(node.drop.ticket); }
   }
   return { tickets: out, slots, gold: slots - filled };
@@ -37,7 +37,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     expect(ticketKinds(s)).toEqual(['recruit']);
     const { tickets } = boardTickets(s, 60);
     for (let i = 0; i < 60; i++) for (const w of restockMarket(s)) if (w.ticket) tickets.push(w.ticket);
-    expect(tickets.length).toBeGreaterThan(6); // D-1056: a T1 board deals few Unknowns (the recruits the manpower row needs; D-1073: one fewer from Lv 1's 4)
+    expect(tickets.length).toBeGreaterThan(0); // E-0382: the fitted recruit weight deals few Unknowns, most inside lootboxes (the recruits the manpower rows need less the ladder's)
     expect(tickets.every(t => t.kind === 'recruit')).toBe(true);
     for (let k = 0; k < 40; k++) expect(['material', 'captive']).not.toContain(rungFor(s, k).kind);
   });
@@ -91,11 +91,14 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: 3, prize: true });
     expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']);
-    const prizes = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
-    expect(prizes.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'recruit', 'material', 'captive', 'recruit', 'material', 'captive', 'recruit']);
+    const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
+    // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
+    expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'box', 'material', 'captive', 'box', 'material', 'captive', 'box']);
+    for (const r of all.filter(x => x.kind === 'box')) expect(P.prestige.ladder.prizeBoxes.find(x => x[0] === r.index)).toEqual([r.index, r.star, r.worth]);
+    const prizes = all.filter(r => r.kind !== 'box');
     expect(prizes.filter(r => r.kind === 'relic')).toHaveLength(1); // D-1027: only the first relic prize is a finished relic
-    expect(prizes.slice(0, 3).every(r => r.star === L.prizeStar)).toBe(true);
-    expect(prizes.slice(3, 6).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true);
+    expect(prizes.slice(0, 2).every(r => r.star === L.prizeStar)).toBe(true); // the first round: relic, captive-as-recruit (its recruit a box)
+    expect(prizes.slice(2, 4).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true); // the round's relic (Material) and captive
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
     expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item')).toBe(true);
   });
@@ -103,7 +106,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('a gated prize pays its fallback: a captive a recruit with no pens, a Material a relic with no Forge (D-1027); a small rung names its consumable', () => {
     const s = newGame({ seed: 1 }), cap = 20, mat = 16; // the second captive prize (D-1028: the first is a recruit) and the second relic prize
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
-    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
+    expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap, boxes: P.prestige.ladder.boxes.length } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
     t.base.buildings.Forge = forgeBuilding(9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);

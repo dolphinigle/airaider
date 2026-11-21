@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -137,23 +137,17 @@ function Toggles({ s, name, cs, send }: { s: GameState; name: string; cs: Choice
   })}</span>;
 }
 
-/** The War Room's Hunt for: a Toggle per reward kind (the tg choices), then with goods on, a Toggle per wanted good. */
-function HuntFor({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const kinds = cs.filter(c => c.cmd.t === 'target'), goods = cs.filter(c => c.cmd.t === 'targetGood');
-  if (!kinds.length && !goods.length) return null;
-  const want = s.quest.target.good;
+/** The War Room's Hunt for: a Toggle per reward kind (the tg choices); D-1099 point 6: each ticked kind leans its loot row. */
+function HuntFor({ cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const kinds = cs.filter(c => c.cmd.t === 'target');
+  if (!kinds.length) return null;
   const KICON: Record<string, string> = { gold: RESOURCE_GLYPH.gold, recruit: KIND_ICON.recruit!, captive: KIND_ICON.captive!, goods: '📦' };
-  const wanted = [...new Set([...(want ? [want] : []), ...goods.map(c => (c.cmd as { good: string | null }).good).filter((x): x is string => !!x)])];
   return (
     <Panel title="Hunt for" icon="🎯" testid="hunt-for">
       <span className="bs-toggles">{kinds.map(c => {
         const cmd = c.cmd as { kind: string; on: boolean };
         return <Toggle key={c.id} on={!cmd.on} icon={KICON[cmd.kind] ?? '❔'} c={c} send={send} tip={[cmd.kind.charAt(0).toUpperCase() + cmd.kind.slice(1), c.label]} />;
       })}</span>
-      {wanted.length > 0 && <span className="bs-toggles">{wanted.map(g => {
-        const c = g === want ? goods.find(x => (x.cmd as { good: string | null }).good === null) : goods.find(x => (x.cmd as { good: string | null }).good === g);
-        return <Toggle key={g} on={g === want} icon={<GoodIcon good={g} />} c={c} send={send} tip={[g, g === want ? 'Wanted next week' : 'Want it next week']} />;
-      })}</span>}
     </Panel>
   );
 }
@@ -222,25 +216,6 @@ function WantedNotice({ s, name, cs, send }: { s: GameState; name: string; cs: C
     </Panel>
   );
 }
-/** D-1068: the Captive Market's candidate this week: its card back, star and level, its price (no markup) with Buy (cmb) and Let go (cmp). */
-function CaptiveSale({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const w = s.quest.captiveSale, buy = byId(cs, 'cmb'), pass = byId(cs, 'cmp');
-  return (
-    <Panel title="For sale this week" icon={KIND_ICON.captive} testid="captive-sale">
-      {w && !w.sold && w.ticket
-        ? <div className="bs-seekline">
-            <b className="bs-seeknow">{KIND_ICON.captive} {ticketShown(w.ticket)} · Lv {w.ticket.level}</b>
-            <span className="bs-seekbtns">
-              <ChoiceBtn c={buy} send={send} kind="small go" why={s.gold < w.price ? 'Not enough gold' : 'Not now'}>Buy 🪙{w.price}</ChoiceBtn>
-              <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
-            </span>
-          </div>
-        : <p className="note">{w?.sold ? 'Bought: it waits in Unknowns.' : 'Nobody for sale: a Trafficker at work brings one captive a week (once the pens stand).'}</p>}
-      <p className="note">It costs what it would sell for: no markup.</p>
-    </Panel>
-  );
-}
-
 /** The Prestige in use chip and its Drawer: each entry with its cost and Disable or Enable (dis/en choices). */
 function InUse({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
@@ -283,7 +258,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'buyWare', 'passCaptive'];
+const HANDLED = ['combine', 'buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'buyWare', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -318,49 +293,19 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
     );
   }
   if (name !== PIT) return null;
-  const seated = pitStudents(s), free = pitSeatsFree(s), xp = pitXp(s);
-  // every lesson choice (Train for a captive in the pens, Switch for a seated one); a free seat's '+' lists the unseated captives',
-  // a seated captive's face its own Switch choices (listed even with every seat taken)
-  const train = cs.filter(c => c.cmd.t === 'pitLesson' && (c.cmd as { skill: string | null }).skill);
-  const sat = new Set(seated.map(c => c.id)), unitOf = (c: Choice): string => (c.cmd as { unit: string }).unit;
-  const fresh = train.filter(c => !sat.has(unitOf(c))), shown = who ? train.filter(c => unitOf(c) === who) : fresh;
-  const openFor = (el: HTMLElement, id: string | null): void => { setWho(id); setAt(el); };
+  // D-1096 point 40: the Pit's one trainee and its Trainers' lessons; they are set on the Pens (its trainees live there)
+  const ls = lessonsOf(s, PIT), xp = pitXp(s), pens = byId(cs, 'pens'), trainee = ls[0] ? s.roster.pens.find(c => c.id === ls[0]!.student) ?? s.roster.thralls.find(c => c.id === ls[0]!.student) : undefined;
   return (
-    <Panel title="Captive lessons" icon="🎓" right={<Chip size="sm" icon="✦" n={xp} text="/ wk" tone="xp" tip={['Skill XP a week', `${xp} for each captive in a lesson`, 'Skill XP only: a captive has no level']} />} testid="pit-lessons">
+    <Panel title="Lessons" icon="🎓" right={<>{pens && <ChoiceBtn c={pens} send={send} kind="small go">Pens ▸</ChoiceBtn>}<Chip size="sm" icon="✦" n={xp} text="/ wk" tone="xp" tip={['Skill XP this week', `${xp} from the Trainers' lessons`]} /></>} testid="pit-lessons">
       <div className="bs-crow">
-        {seated.map(c => {
-          const l = captiveLesson(s, c), stop = findChoice(cs, 'pitLesson', x => x.unit === c.id && x.skill === null), sk = c.pitSkill!;
-          const sw = train.some(x => unitOf(x) === c.id);
-          return (
-            <span key={c.id} className="bs-seat" data-testid="pit-seat">
-              {(() => {
-                const face = <PortraitCard m={c} size="sm" level={false} name={false} tip={[c.name, `${skillGlyph(sk)} ${sk} ${c.skills[sk]?.level ?? ''}`, l.why ? `paused: ${l.why}` : `+${l.xp} XP a week`, sw ? 'Tap to switch the skill' : null]}
-                  badges={l.why ? [{ kind: 'warn', tip: ['Paused', l.why] }] : undefined} />;
-                return sw ? <button type="button" className="bs-seatbtn" data-testid="pit-switch" aria-label={`Switch ${c.name}'s lesson`} onClick={e => openFor(e.currentTarget, c.id)}>{face}</button> : face;
-              })()}
-              <span className="bs-seatsk"><SkillIcon skill={sk} />{c.skills[sk]?.level}</span>
-              {stop && <button type="button" className="jb-x" aria-label={`Stop ${c.name}'s lesson`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
-            </span>
-          );
-        })}
-        {Array.from({ length: free }, (_, i) => fresh.length
-          ? <Slot key={i} state="empty" size="sm" label="Train a captive" testid="pit-plus" onClick={e => openFor(e.currentTarget, null)} />
-          : <span key={i} className="jb-off"><Slot state="empty" size="sm" label={s.roster.pens.length ? 'No skill to teach' : 'No captives in the pens'} /></span>)}
+        {trainee ? <PortraitCard m={trainee} size="sm" level={false} tip={[trainee.name, 'the trainee']} /> : <span className="note">No trainee: set one on the Pens</span>}
+        {ls.map(l => { const st = lessonStatus(s, l); return (
+          <span key={l.trainer} className="bs-seat" data-testid="pit-seat" {...tip([lessonLine(s, l)])}>
+            <span className="bs-seatsk">{l.skill === 'Obedience' ? '⛓' : <SkillIcon skill={l.skill} />}{st.level}→{l.target}</span>
+            {!st.teaching && <Badge kind="warn" tip={['Paused', st.reason]} />}
+          </span>
+        ); })}
       </div>
-      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={who ? 'Switch' : 'Train'} testid="pit-pop">
-        <div className="jb-picks">{shown.map(c => {
-          const cmd = c.cmd as { unit: string; skill: string }, m = s.roster.pens.find(x => x.id === cmd.unit), pv = c.preview as { level?: number; xp?: number; why?: string } | undefined;
-          return (
-            <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}>
-              {m && <PortraitCard m={m} size="xs" level={false} />}
-              <span className="jb-pname">{m?.name ?? cmd.unit}</span>
-              <span className="jb-plv"><SkillIcon skill={cmd.skill} />{pv?.level ?? ''}</span>
-              {pv?.xp != null && <Chip size="sm" icon="✦" n={pv.xp} tone="xp" tip={['Skill XP a week', `${pv.xp}`]} />}
-              {pv?.why && <Badge kind="warn" tip={['Paused', pv.why]} />}
-            </button>
-          );
-        })}</div>
-      </Popover>
     </Panel>
   );
 }
@@ -444,7 +389,6 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />
         {(name === 'Inn' || name === CAPTIVE_MARKET) && <WantedNotice s={s} name={name} cs={cs} send={send} />}
-        {name === CAPTIVE_MARKET && <CaptiveSale s={s} cs={cs} send={send} />}
         <Captives s={s} name={name} cs={cs} send={send} />
         {name === YARD && <WardPanel s={s} cs={cs} send={send} />}
         {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}

@@ -46,7 +46,8 @@ const hitsOn = (ev: FightEvent[], to: string, from?: string, thorns = false): (F
 
 /** A game merc with a class and move at a level (skills trained to it, Morale allowing it), attributes 10, no traits that move a fight. */
 function gameMerc(s: GameState, cls: BattleSkill | null, move: string | null, level = 1, mods: AbilityMod[] = []): Merc {
-  const m = newMerc(s, { battle: 0, level });
+  const m = newMerc(s, { battle: 0 });
+  m.level = level; // D-1094 point 33: the level follows the skills set just below
   m.attrs = { STR: 100, DEX: 100, INT: 100, CHA: 100, CON: 100 };
   m.traits = [{ kind: 'race', name: 'westerner' }, { kind: 'gender', name: 'man' }, { kind: 'background', name: 'Cook' }];
   m.skills = { Nature: { star: 1, level, xp: 0 }, Athletics: { star: 1, level, xp: 0 }, Mining: { star: 2, level, xp: 0 } };

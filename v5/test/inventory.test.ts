@@ -41,20 +41,20 @@ describe('rarity (D-0971 to D-0975)', () => {
   it('thirteen tiers; whole stars at the designer\'s words, a half star at the "+" tier between', () => {
     expect(RARITY).toHaveLength(13);
     expect(RARITY[12]).toBe('Mythic++');
-    expect(rarityWord({ kind: 'raise', form: 'specific', star: 2, skill: 'Cooking' })).toBe('Rare');
+    expect(rarityWord({ kind: 'raise', form: 'specific', star: 3, skill: 'Cooking' })).toBe('Epic'); // D-1097 point 25: raises from 2½★
     expect(rarityWord({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Cooking' })).toBe('Rare+');
     expect(rarityWord({ kind: 'raise', form: 'generic', star: 5 })).toBe('Mythic++');
     expect(rarityWord({ kind: 'raise', form: 'generic', star: 4.5 })).toBe('Mythic+');
     expect(rarityWord({ kind: 'addSkill', form: 'volatile', star: 4 })).toBe('Mythic++');
-    expect(rarityWord({ kind: 'skillXp', form: 'random', star: 2 })).toBe('Common');
-    expect(rarityWord({ kind: 'skillXp', form: 'generic', star: 5 })).toBe('Mythic');
+    expect(rarityWord({ kind: 'skillXp', form: 'random', star: 2 })).toBe('Uncommon'); // D-1097 point 33: by form
+    expect(rarityWord({ kind: 'skillXp', form: 'generic', star: 5 })).toBe('Rare');
     expect(rarityWord({ kind: 'heal', form: 'one' })).toBe('Rare');
     expect(rarityWord({ kind: 'heal', form: 'all' })).toBe('Epic');
     expect(rarityWord({ kind: 'attrTrade' })).toBe('Epic');
   });
-  it('the XP table is the artifact\'s, a half star between', () => {
-    expect([1, 2, 3, 4, 5].map(xpOf)).toEqual(P.inventory.xp);
-    expect(xpOf(1.5)).toBe(300);
+  it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
+    const it = (star: number) => ({ kind: 'skillXp' as const, form: 'random' as const, star });
+    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([90, 360, 990]); // 5 x the easy reward at Lv 1, 4, 9
   });
 });
 
@@ -76,10 +76,10 @@ describe('the ladder pays consumables (D-0976, D-0994)', () => {
   it('the draw follows the weights: Common most, Legendary and above seldom', () => {
     const r = seedRng(9), n = 20000, got = RARITY.map(() => 0);
     for (let i = 0; i < n; i++) { const t = itemTier(drawItem(r, 12)); got[t] = got[t]! + 1; }
-    const w = P.inventory.tierWeight, sum = w.reduce((a, b) => a + b, 0);
-    expect(got[0]! / n).toBeCloseTo(w[0]! / sum, 1);
+    // D-1098 point 11: the loot's base odds; Common and Common+ hold no item, so Uncommon leads
+    expect(got[0]).toBe(0);
     expect(got[8]! / n).toBeLessThan(0.02);
-    expect(got[0]).toBeGreaterThan(got[4]!);
+    expect(got[2]).toBeGreaterThan(got[4]!);
   });
   it('a paid rung puts its consumable in the Inventory (kept before the Warehouse stands)', () => {
     const s = newGame({ seed: 2 });
@@ -225,7 +225,7 @@ describe('the combinator (D-0968, D-0972)', () => {
   it('two loose relics combine as the week resolves into one new relic, for gold; at most once', () => {
     const s = warehouse(6);
     s.base.buildings[WH]!.nodes[COMBINE_NODE] = 1; s.base.buildings[WH]!.nodes.t2 = 1; s.base.buildings[WH]!.nodes.t3 = 1; s.base.buildings[WH]!.tier = 3;
-    const a = prizeRelic(s, 3, 6), b = prizeRelic(s, 4, 8);
+    const a = prizeRelic(s, 3, 6), b = prizeRelic(s, 4, 16);
     s.screen = { name: 'building', id: WH, from: 'base' };
     let t = s;
     for (const x of [a, b]) { const c = choices(t).find(y => y.cmd.t === 'combine' && y.cmd.relic === x.id && y.cmd.on)!; t = step(t, c.cmd).state; }
@@ -239,6 +239,8 @@ describe('the combinator (D-0968, D-0972)', () => {
     expect([a.type, b.type]).toContain(n.type);
     expect(n.craftsmanship).toBeGreaterThanOrEqual(Math.min(a.craftsmanship, b.craftsmanship));
     expect(n.craftsmanship).toBeLessThanOrEqual(Math.max(a.craftsmanship, b.craftsmanship));
+    // D-1097 point 7: the new relic's value is rolled between the two relics' values (Claude's: uniform)
+    expect(n.value).toBeGreaterThanOrEqual(Math.min(a.value, b.value)); expect(n.value).toBeLessThanOrEqual(Math.max(a.value, b.value));
     expect(n.qualities.length).toBeGreaterThanOrEqual(2); expect(n.qualities.length).toBeLessThanOrEqual(4);
     expect(n.traits.length).toBeLessThanOrEqual(2);
     expect(combineWeek(t, ev)).toEqual([]);

@@ -10,7 +10,7 @@ import {
   makeBuilding, needItems, nodeCost, noFed, roomRelicMorale, runHomeWork, servicePoints, setMorale, slotOpen, slotScore, slotWants, treeOf,
 } from '../src/engine/base';
 import { slotEff } from '../src/engine/base/rules';
-import { hungerWeek, newMerc, penCap, pensOpen } from '../src/engine/roster';
+import { hungerWeek, newMerc, penCap, pensOpen, valueBonus } from '../src/engine/roster';
 import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
 function game(seed = 3): GameState {
@@ -179,10 +179,10 @@ describe('D-1063: the cell relic mirrors the room relic', () => {
     b.tier = 2; b.nodes.t2 = 1; b.nodes.relic = 1;
     const slot = { kind: 'cell', index: b.rooms.findIndex(r => r.occupant === t!.id) } as const;
     expect(slotOpen(s, slot)).toBe(true);
-    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Restraint', star: 2, level: 3, craftsmanship: 2, qualities: [], traits: [], slot, text: '' };
+    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Restraint', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot, text: '' };
     s.roster.relics.push(r);
     const plain = roomRelicMorale(s, t!);
-    expect(plain).toBeCloseTo(slotScore(r, slotWants(s, slot)) * P.morale.cellRelicPerPoint * slotEff(s, slot));
+    expect(plain).toBeCloseTo(slotScore(r, slotWants(s, slot)) * P.morale.cellRelicPerPoint * valueBonus(r) * slotEff(s, slot)); // Value's bonus (relics.md section 4)
     r.traits = ['Blessed'];
     expect(roomRelicMorale(s, t!) - plain).toBeCloseTo((P.forge.traits.Blessed!.terror ?? 0) * slotEff(s, slot));
     expect(P.forge.traits.Blessed!.terror).toBeGreaterThan(0);

@@ -1,31 +1,31 @@
-// D-0427, D-0802, D-0803 (docs/design/forge.md): Materials and the Forge: the Material's shape, the gate (no Material without the
-// Forge), the forge's numbers (expected Craftsmanship, spread, gold), the Forge's work against the Material's need (BT-010: no
-// hoarding), the week's making (Forger + Material + order, one a week, never at a click), determinism, the result relic, the screen.
+// D-0427, D-0802, D-0803, D-1096 (docs/design/relics.md, forge.md): Materials and the Forge: the Material's roll (its value from the
+// ticket, its qualities and traits from the ticket's roll), the gate (no Material without the Forge), Craftsmanship from the Forger's
+// skill by the star cap, the Type pick's cut, the 5% extra quality, re-forging, the week's making (never at a click), determinism, the
+// screen, the slot score (the average effective stars), Value's bonus and the price.
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { forgeBuilding } from './unlock-helpers';
 import { aiRequests, choices, newGame, P, step } from '../src/engine';
-import { RELIC_NODE, makeBuilding, runHomeWork, slotFits, treeOf, workerMods } from '../src/engine/base';
-import { clone } from '../src/engine/util';
+import { RELIC_NODE, buildingRelicMod, isForgeUpgrade, makeBuilding, relicMod, slotFits, slotWants, treeOf } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import {
-  bestForger, dealMaterialLeans, skillLeans, typeLeans, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, forgeNeed, forgeNote, forgePreview, forgeRaises, forgeStarCap, forgeWeek, forgeWork, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
-  traitMorale, traitPrestige, traitSlot,
+  craftOf, dealMaterialLeans, draftRelic, effStar, firstDraft, forgeLines, forgeNote, forgePreview, forgeUpgradeShare, forgeWeek, forgedValue, lastForged, marketPrice, newMaterial, newTicket, outsideValue,
+  reforgeDraft, restockMarket, sellables, skillLeans, slotScore, thingPrice, ticketKinds, ticketValue, typeLeans, valueBonus, valueRow, valueStar,
 } from '../src/engine/roster';
-import { FOUND_GROUPS, JOBS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
-import type { AiRequest, ForgeDraft, GameEvent, GameState, LeanResult, Material, Relic, Strength } from '../src/engine/types';
-import { round1 } from '../src/engine/util';
+import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
+import type { AiRequest, ForgeDraft, GameEvent, GameState, LeanResult, Material, Relic, Strength, Want } from '../src/engine/types';
 import { materialLead, materialName, materialRequest } from '../src/engine/text';
 import { materialPrompt } from '../src/ai/prompts/material';
+import { easyReward, unitTicketValue } from '../src/engine/loot';
 
-/** D-0466: a Material's Type lean and Skill lean (unrolled: they keep their strength for the forge). */
+/** D-0466: a Material's Type lean and Skill lean. */
 const T = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ group: 'Trait', kind: 'Type', name, strength, hit: true });
 const K = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ group: 'Skill', name, strength, hit: true });
-/** A planning game with the Forge and gold, on the Forge's screen, holding one Material; the first merc is its Forger. */
+/** A planning game with the Forge, on the Forge's screen, holding one Material; the first merc is its Forger. */
 function forgeGame(seed = 1, mat: Partial<Material> = {}): { s: GameState; g: Material } {
   const s = newGame({ seed });
   s.base.buildings.Forge = forgeBuilding(9);
-  s.gold = 20000; // a 3★ Material at a high star can cost over 5000 (seed 50 after D-1080)
-  const g = { ...newMaterial(s, 3, 9, 'Unidentified material ★★★: a strange bundle'), ...mat };
+  s.gold = 500;
+  const g = { ...newMaterial(s, 3, 400, 'Unidentified material ★★★: a strange bundle'), ...mat };
   s.roster.materials.push(g);
   staff(s, s.roster.mercs[0]!.id);
   s.screen = { name: 'forge', from: 'base' };
@@ -36,9 +36,9 @@ function staff(s: GameState, unit: string | null): void {
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== unit);
   s.base.buildings.Forge!.jobs[0]!.workers = unit ? [unit] : [];
 }
-/** Every merc's skills for a Type's skill set at a BASE level (the forge reads the roster's best). */
+/** Every merc's skills for every Type's skill set at a BASE level (the forge reads the roster's best). */
 function skillAll(s: GameState, level: number): void {
-  for (const m of s.roster.mercs) for (const k of new Set(Object.values(TYPE_SKILLS).flat())) m.skills[k] = { star: 3, level, xp: 0 };
+  for (const m of s.roster.mercs) for (const k of new Set(Object.values(TYPE_SKILLS).flat())) m.skills[k] = { star: 5, level, xp: 0 };
 }
 function send(s: GameState, cmd: Parameters<typeof step>[1]): { s: GameState; ev: GameEvent[] } {
   const r = step(s, cmd);
@@ -52,48 +52,75 @@ function endWeek(s: GameState): { s: GameState; ev: GameEvent[] } {
   return send(a, { t: 'endWeek' });
 }
 const go = (s: GameState, ...cmds: Parameters<typeof step>[1][]): GameState => { for (const c of cmds) s = send(s, c).s; return s; };
-/** The Forge's week on a copy (forgeWeek, the resolution's step 3c): the order `d` on the Forge, its Forger worked it for `work`
- *  (default: as planned now). The week's other steps are tested through End week below. */
-function forgeIt(s: GameState, d: ForgeDraft, work?: number): { s: GameState; ev: GameEvent[]; lines: string[] } {
+/** The Forge's week on a copy (forgeWeek, the resolution's step 3c): the order `d` on the Forge, its Forger worked it. */
+function forgeIt(s: GameState, d: ForgeDraft): { s: GameState; ev: GameEvent[]; lines: string[] } {
   const a: GameState = JSON.parse(JSON.stringify(s)), ev: GameEvent[] = [];
   a.roster.draft = d;
   const m = s.base.buildings.Forge!.jobs[0]!.workers[0]!;
-  const lines = forgeWeek(a, [{ unit: m, building: 'Forge', job: 'Forger', wp: work ?? forgePreview(a, d)!.work, made: {} }], ev);
+  const lines = forgeWeek(a, [{ unit: m, building: 'Forge', job: 'Forger', wp: 1, made: {} }], ev);
   return { s: a, ev, lines };
 }
 
-describe('D-0427: Materials', () => {
+describe('relics.md section 1: the Material', () => {
   const s0 = newGame({ seed: 3 });
-  const mats = Array.from({ length: 300 }, (_, i) => { const star = 1 + (i % 9) * 0.5, level = 1 + (i % 20); return newMaterial(s0, star, level, 'x', dealMaterialLeans(s0.rng, star, levelStarCap(level))); });
-  it('forge.md rule 1, D-0466: 1-2 found qualities from Element, Style and Attribute (one per group, never Skill), stars under the level cap; at most 2 Type leans and 2 Skill leans', () => {
-    const groups = new Set<string>();
-    for (const g of mats) {
-      expect(g.qualities.length).toBeGreaterThanOrEqual(1); expect(g.qualities.length).toBeLessThanOrEqual(2);
-      expect(new Set(g.qualities.map(q => q.group)).size).toBe(g.qualities.length);
-      for (const q of g.qualities) {
-        expect(FOUND_GROUPS as readonly string[]).toContain(q.group);
-        expect(q.star).toBeLessThanOrEqual(levelStarCap(g.level));
-        groups.add(q.group);
-      }
-      expect(typeLeans(g).length).toBeLessThanOrEqual(P.tickets.materialPerGroup);
+  const mats = Array.from({ length: 300 }, (_, i) => { const star = 1 + (i % 9) * 0.5; return newMaterial(s0, star, 10 * i, 'x', dealMaterialLeans(s0.rng, star, 5)); });
+  it('1-2 found qualities (Element, Style, Attribute, one a group) and one Skill quality, 0-2 traits; its star is the ticket\'s; no level', () => {
+    const groups = new Set<string>(), traits = new Set<number>();
+    mats.forEach((g, i) => {
+      const found = g.qualities.filter(q => q.group !== 'Skill'), skill = g.qualities.filter(q => q.group === 'Skill');
+      expect(found.length).toBeGreaterThanOrEqual(1); expect(found.length).toBeLessThanOrEqual(2);
+      expect(skill).toHaveLength(1);
+      expect(RELIC_SKILLS).toContain(skill[0]!.value);
+      expect(new Set(found.map(q => q.group)).size).toBe(found.length);
+      for (const q of found) { expect(FOUND_GROUPS as readonly string[]).toContain(q.group); groups.add(q.group); }
+      for (const q of g.qualities) { expect(q.star).toBeGreaterThanOrEqual(1); expect(q.star).toBeLessThanOrEqual(5); }
+      expect(g.traits.length).toBeLessThanOrEqual(2); traits.add(g.traits.length);
+      for (const t of g.traits) expect(RELIC_TRAITS as readonly string[]).toContain(t);
+      expect(g.star).toBe(1 + (i % 9) * 0.5); // its rarity: the ticket's star, no ladder
+      expect(g.value).toBe(10 * i);
+      expect('level' in g).toBe(false);
+      // a Skill lean that applied names its Skill quality; a starred found-quality lean that applied is a floor
+      const sk = g.leans.find(l => l.group === 'Skill' && l.hit);
+      if (sk) expect(skill[0]!.value).toBe(sk.name);
+      for (const l of g.leans.filter(x => x.star != null && x.hit && x.group !== 'Skill')) expect(g.qualities.find(q => q.group === l.group && q.value === l.name)!.star).toBeGreaterThanOrEqual(l.star!);
       for (const t of typeLeans(g)) expect(RELIC_TYPES as readonly string[]).toContain(t.name);
-      expect(skillLeans(g).length).toBeLessThanOrEqual(P.tickets.materialPerGroup);
-      for (const k of skillLeans(g)) { expect(RELIC_SKILLS).toContain(k.name); expect(k.star).toBeUndefined(); }
-      // a found-quality lean that applied is one of its found qualities, at its floor (clamped by the cap) or above
-      for (const l of g.leans.filter(x => x.star != null && x.hit)) expect(g.qualities.find(q => q.group === l.group && q.value === l.name)!.star).toBeGreaterThanOrEqual(Math.min(l.star!, levelStarCap(g.level)));
-    }
+    });
     expect([...groups].sort()).toEqual(['Attribute', 'Element', 'Style']);
+    expect([...traits].sort()).toEqual([0, 1, 2]);
   });
-  it('a material Unknown reveals to a Material that keeps its line (D-0304)', () => {
+  it('a material Unknown reveals to a Material that keeps its line and carries its ticket\'s value (D-1096 point 28)', () => {
     const { s } = forgeGame(2);
     s.screen = { name: 'unknowns', from: 'base' };
     const t = newTicket(s, 'material', 2, 7, 'quest');
+    expect(t.value).toBe(outsideValue(7)); // a ticket outside the loot: an easy quest's loot half at its level (Claude's)
+    t.value = 321; // the loot sets its budget
     s.roster.tickets.push(t);
     const r = send(s, { t: 'reveal', ticket: t.id });
     const g = r.s.roster.materials.at(-1)!;
     expect(g.text).toBe(t.text);
-    expect(g.level).toBe(7);
-    expect(g.star).toBeGreaterThanOrEqual(2);
+    expect(g.value).toBe(321);
+    expect(g.star).toBe(2);
+  });
+  it('the Value star: whole stars by the rows (P.relic.valueRows: the easy reward at Lv 1, 6, 11, 16; a nightmare quest\'s gold at Lv 21)', () => {
+    const rows = P.relic.valueRows;
+    expect(rows).toHaveLength(5);
+    expect(rows.slice(0, 4)).toEqual([1, 6, 11, 16].map(easyReward)); // the same source as P.loot.easyReward (both written by the paper)
+    for (let k = 1; k < rows.length; k++) expect(rows[k]!).toBeGreaterThan(rows[k - 1]!);
+    expect(valueStar(0)).toBe(1);
+    for (let k = 2; k <= 5; k++) { expect(valueStar(rows[k - 1]!)).toBe(k); expect(valueStar(rows[k - 1]! - 1)).toBe(k - 1); expect(valueRow(k)).toBe(rows[k - 1]); }
+    expect(valueStar(1e9)).toBe(5);
+  });
+  it('the price (relics.md section 5): the star line + the value; the Market buys a relic, a Material or a Material Unknown at the half', () => {
+    const { s, g } = forgeGame(3);
+    expect(thingPrice(g)).toBe(unitTicketValue(g.star) + g.value);
+    const sm = sellables(s).find(x => x.id === g.id)!;
+    expect(sm.price).toBe(Math.round(thingPrice(g) * P.captives.marketCut));
+    const t = newTicket(s, 'material', 2, 5, 'quest');
+    t.value = 200;
+    expect(ticketValue(t)).toBe(unitTicketValue(2) + 200);
+    s.roster.tickets.push(t);
+    expect(sellables(s).find(x => x.id === t.id)!.price).toBe(Math.round(ticketValue(t) * P.captives.marketCut));
+    expect(marketPrice({ star: 1, value: 100, traits: ['Heirloom'] })).toBe(Math.round((unitTicketValue(1) + 100) * P.forge.traits.Heirloom!.sell! * P.captives.marketCut));
   });
 });
 
@@ -120,135 +147,58 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
   });
 });
 
-describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
-  it('the need is P.forge.need by star (a half star midway); the named stars cap at the Material star and the level cap', () => {
-    expect(forgeNeed({ star: 1 })).toBe(P.forge.need[0]);
-    expect(forgeNeed({ star: 4 })).toBe(P.forge.need[3]);
-    expect(forgeNeed({ star: 5 })).toBe(P.forge.need[4]);
-    expect(Math.abs(forgeNeed({ star: 1.5 }) - (P.forge.need[0]! + P.forge.need[1]!) / 2)).toBeLessThanOrEqual(0.05 + 1e-9); // midway, to a tenth
-    expect(forgeStarCap({ star: 4, level: 20 })).toBe(4);
-    expect(forgeStarCap({ star: 4, level: 5 })).toBe(1);
-    expect(forgeStarCap({ star: 3.5, level: 20 })).toBe(3);
+describe('relics.md section 2: Craftsmanship from the Forger, the Type pick\'s cut', () => {
+  it('Craftsmanship = (the Forger\'s level - 1) / 4 stars, in half stars rounded down: Lv 5 1★, 9 2★, 13 3★, 17 4★, 21 5★', () => {
+    expect([1, 2, 3, 4, 5, 7, 9, 13, 17, 20, 21].map(craftOf)).toEqual([0, 0, 0.5, 0.5, 1, 1.5, 2, 3, 4, 4.5, 5]);
   });
-  it('an unaimed forge into an affinity costs nothing: expected = the Material star; the spread is the base sd', () => {
-    const { s, g } = forgeGame(1, { star: 3, leans: [T('Tool'), K('Mining')] });
-    skillAll(s, 9);
-    const p = forgePreview(s, firstDraft(g), forgeNeed(g))!; // the need met
-    expect(p.lines).toEqual([]);
-    expect(p.expected).toBe(3);
-    expect(p.sd).toBeCloseTo(P.forge.spread.base, 9);
-    expect(p.gold).toBe(forgeGold(g, false));
+  it('the preview: the Forger\'s Craftsmanship at the Type\'s skill, the value x (1 - 10%), and no gold', () => {
+    const { s, g } = forgeGame(4);
+    skillAll(s, 13);
+    const p = forgePreview(s, firstDraft(g))!;
+    expect(p.craft).toBe(3);
+    expect(p.picks).toBe(1);
+    expect(p.value).toBe(forgedValue(g.value, 1));
+    expect(p.value).toBe(Math.round(g.value * (1 - P.relic.pickCut)));
     expect(p.why).toBeNull();
+    expect(forgedValue(1000, 2)).toBe(810); // two picks leave x 0.81 (relics.md section 2)
+    for (const m of s.roster.mercs) m.skills = {};
+    expect(forgePreview(s, firstDraft(g))!.craft).toBe(0); // no skill at the Type's craft: 0★
   });
-  it('each pick lowers the expected value: off-affinity Type, a named Skill, each star above 1; a leaning is cheaper; aiming costs more gold', () => {
-    const { s, g } = forgeGame(1, { star: 4, level: 20, leans: [T('Tool'), K('Mining')] });
-    skillAll(s, 9);
-    const base: ForgeDraft = { material: g.id, type: 'Tool', skill: null, stars: 1 };
-    const e = (d: Partial<ForgeDraft>): number => forgePreview(s, { ...base, ...d }, 99)!.expected; // the need met
-    expect(e({})).toBe(4);
-    expect(e({ type: 'Decor' })).toBeCloseTo(4 - P.forge.offType, 9);
-    expect(e({ skill: 'Doctor' })).toBeCloseTo(4 - P.forge.namedSkill, 9);
-    expect(e({ skill: 'Mining' })).toBeCloseTo(4 - P.forge.namedSkill + P.forge.leanDiscount, 9);
-    expect(e({ skill: 'Doctor', stars: 3 })).toBeCloseTo(4 - P.forge.namedSkill - 2 * P.forge.perStar, 9);
-    expect(e({ type: 'Decor', skill: 'Doctor', stars: 3 })).toBeLessThan(e({ skill: 'Doctor', stars: 3 }));
-    // forge.md's example: a 4★ Material to a Tool aimed at Doctoring 3★ ends about 2.5★
-    expect(e({ skill: 'Doctor', stars: 3 })).toBeCloseTo(2.5, 9);
-    expect(forgePreview(s, { ...base, skill: 'Doctor' })!.gold).toBeGreaterThan(forgePreview(s, base)!.gold);
-    expect(forgePreview(s, { ...base, skill: 'Doctor' }, 99)!.sd).toBeGreaterThan(forgePreview(s, base, 99)!.sd);
-  });
-  it('D-0802 point 4, BT-010: the Forge work against the need is a threshold: a third short costs what one level short did; past it nothing changes', () => {
-    const { s, g } = forgeGame(1, { star: 4, level: 20, leans: [T('Tool'), K('Mining')] });
-    const d: ForgeDraft = { material: g.id, type: 'Tool', skill: 'Doctor', stars: 2 }, need = forgeNeed(g);
-    const at = (w: number) => forgePreview(s, d, w)!;
-    const third = at(need * 2 / 3), met = at(need), over = at(need * 3);
-    expect(third.short).toBeCloseTo(1 / 3, 9);
-    expect(third.mult).toBeCloseTo(1.1, 9); // the old P.forge.shortCost a level (0.1): one skill level short
-    expect(third.sd - met.sd).toBeCloseTo(0.04, 9); // the old spread.perShort a level
-    expect(third.expected).toBeLessThan(met.expected);
-    expect(over.expected).toBe(met.expected); // over the need grants nothing
-    expect(over.sd).toBe(met.sd);
-    expect(over.short).toBe(0);
-    expect(at(0.5).why).toBeNull(); // a low-work attempt is allowed
-  });
-  it('the Forge work is any building work: the Forger W at the ordered Type skill (best held, else the floor) times its mods', () => {
-    const { s, g } = forgeGame(1, { star: 1, leans: [T('Provision')] });
-    const m = s.roster.mercs[0]!;
-    for (const k of TYPE_SKILLS.Provision) delete m.skills[k];
-    m.skills.Alchemy = { star: 3, level: 3, xp: 0 };
-    s.roster.draft = firstDraft(g);
-    const fw = forgeWork(s);
-    expect(fw.forger).toMatchObject({ unit: m.id, skill: 'Alchemy' });
-    expect(fw.at).toBe(true);
-    // the Forge's work as runHomeWork stores it: the same figure
-    const b = s.base.buildings.Forge!;
-    const c: GameState = JSON.parse(JSON.stringify(s));
-    runHomeWork(c, [], []);
-    expect(fw.work).toBeCloseTo(c.base.output.Forge!, 9);
-    delete m.skills.Alchemy; // none of the Type's skills: the unskilled floor (W at skill 1)
-    expect(forgeWork(s).work).toBeCloseTo(P.base.wpBase * (1 + workerMods(m, JOBS.Forge![0]!, b)) * b.eff, 9);
-    // a named upgrade adds P.forge.upgradeMod to the mods, for good (no goods drawn); a tier step its small step
-    m.skills.Alchemy = { star: 3, level: 3, xp: 0 };
-    const w0 = forgeWork(s).work;
-    b.nodes.t2 = 1; b.nodes["special:Master's Bench"] = 1;
-    s.base.prestige.entries.push({ id: 'pe901', kind: 'upgrade', building: 'Forge', node: 't2', label: 'Forge: Tier 2', cost: 0, disabled: false, eff: 1, week: 1 },
-      { id: 'pe902', kind: 'upgrade', building: 'Forge', node: "special:Master's Bench", label: "Forge: Master's Bench", cost: 0, disabled: false, eff: 1, week: 1 });
-    expect(forgeWork(s).work).toBeCloseTo(w0 * (1 + P.forge.tierStepMod + P.forge.upgradeMod), 6); // the Forge keeps its own tier step
-    const stock = JSON.stringify(s.stock);
-    forgeIt(s, firstDraft(g));
-    expect(JSON.stringify(s.stock)).toBe(stock);
-  });
-  it('the starting need table: 1★ met by a skill-3 Forger in a bare Forge, 5★ only with every step and upgrade at a high skill', () => {
-    const W = (k: number): number => P.base.wpBase + P.base.wpPerLevel * (k - 1);
-    const full = 1 + 3 * P.forge.tierStepMod + 3 * P.forge.upgradeMod;
-    expect(W(3)).toBeGreaterThanOrEqual(P.forge.need[0]! - 1e-9);
-    expect(W(15) * full).toBeGreaterThanOrEqual(P.forge.need[4]!);
-    expect(W(15) * (full - P.forge.upgradeMod)).toBeLessThan(P.forge.need[4]!);
-    expect(W(15) * (full - P.forge.tierStepMod)).toBeLessThan(P.forge.need[4]!);
-    expect(W(20)).toBeLessThan(P.forge.need[4]!);
-  });
-  it('names the best unit for a Type at its working level in the Type\'s skills', () => {
-    const { s } = forgeGame(1);
-    for (const m of [...s.roster.mercs, ...s.roster.thralls]) for (const k of TYPE_SKILLS.Provision) delete m.skills[k];
-    expect(bestForger(s, 'Provision')).toMatchObject({ unit: null, level: 0 });
-    const m = s.roster.mercs[1]!;
-    m.skills.Alchemy = { star: 2, level: 6, xp: 0 };
-    expect(bestForger(s, 'Provision')).toMatchObject({ unit: m.id, name: m.name, skill: 'Alchemy' });
-    expect(bestForger(s, 'Provision').level).toBeGreaterThan(0);
-  });
-  it('lists what would raise the Forge\'s work: its tier steps and named upgrades not bought, a gold level once it stands at tier 4', () => {
-    const { s, g } = forgeGame(1);
-    s.roster.draft = firstDraft(g);
-    const rs = forgeRaises(s);
-    expect(rs.filter(r => r.state === 'not bought').map(r => r.label)).toEqual(expect.arrayContaining(['Tier 2 (Workroom)', "Master's Bench (tier 2)", 'Grand Atelier (tier 4)']));
-    expect(rs.some(r => r.label === 'A gold level')).toBe(false); // gold levels open only in tier 4
-    expect(treeOf('Forge').some(n => n.id === 'special:step1')).toBe(false); // the Forge keeps its own Effectiveness: no tier-1 step
-    for (const r of rs) expect(r.work).toBeGreaterThan(forgeWork(s).work);
-    const t = clone(s), fb = t.base.buildings.Forge!;
-    Object.assign(fb.nodes, { t2: 1, t3: 1, t4: 1 }); fb.tier = 4;
-    expect(forgeRaises(t).some(r => r.label === 'A gold level' && r.pct === P.base.goldBranch.pct)).toBe(true);
-    expect(forgeLines(s).join('\n')).toMatch(/What would raise the Forge's work/);
+  it("D-1099 point 12: the Forge's upgrades add up to P.relic.forgeUpgradeValue (10%) to a forged relic's value, spread evenly", () => {
+    const { s, g } = forgeGame(4);
+    skillAll(s, 13);
+    expect(forgeUpgradeShare(s)).toBe(0);
+    expect(forgedValue(1000, 1, 1)).toBe(990); // x 0.9 x 1.1
+    expect(forgedValue(1000, 0, 0.5)).toBe(1050);
+    const b = s.base.buildings.Forge!, ups = treeOf('Forge').filter(n => isForgeUpgrade('Forge', n));
+    expect(ups.length).toBeGreaterThan(0);
+    for (const n of treeOf('Forge')) b.nodes[n.id] = 1; // every node bought: every upgrade runs
+    expect(forgeUpgradeShare(s)).toBe(1);
+    expect(forgePreview(s, firstDraft(g))!.value).toBe(Math.round(g.value * (1 - P.relic.pickCut) * (1 + P.relic.forgeUpgradeValue)));
   });
 });
 
-describe('D-0427: forging (forge.md rules 2, 3, 6, 9)', () => {
-  it('D-0802 point 3: nothing is made at a click; the relic is made as the week ends with a Forger, a Material and its order, one a week', () => {
+describe('relics.md sections 2, 3: forging and re-forging as the week resolves', () => {
+  it('nothing is made at a click; the relic is made as the week ends with a Forger and a Material on it, one a week, no gold paid', () => {
     const { s, g } = forgeGame(1);
+    skillAll(s, 9);
     const other = { ...g, id: 'g778', name: 'Second stuff' };
     s.roster.materials.push(other);
     s.roster.draft = firstDraft(g);
-    for (const c of choices(s)) expect(['forge', 'fgo']).not.toContain(c.id); // no forge at a click
     expect(choices(s).some(c => (c.cmd.t as string) === 'forge')).toBe(false);
     const r = endWeek(s), e = r.ev.filter(x => x.t === 'forge');
-    expect(e).toHaveLength(1); // one relic a week, though two Materials are held
+    expect(e).toHaveLength(1);
     expect(r.s.roster.materials.map(x => x.id)).toEqual([other.id]);
     const relic = r.s.roster.relics.at(-1)!;
-    expect(r.s.report!.forged).toMatchObject({ relic: relic.id, by: s.roster.mercs[0]!.id, need: forgeNeed(g) });
+    expect(relic).toMatchObject({ type: firstDraft(g).type, star: g.star, value: forgedValue(g.value, 1), craftsmanship: 2, slot: null, traits: g.traits });
+    expect(relic.qualities.slice(0, g.qualities.length)).toEqual(g.qualities);
+    expect(r.s.report!.forged).toMatchObject({ relic: relic.id, by: s.roster.mercs[0]!.id, reforged: false });
     expect(r.s.report!.lines.join('\n')).toMatch(/The Forge made /);
     expect(relic.forged).toEqual({ week: s.week, by: s.roster.mercs[0]!.id });
     expect(r.s.roster.draft).toBeNull();
-    expect(r.s.tally.forge ?? r.s.history.at(-1)!.tally.forge).toBe(1);
+    expect(r.s.history.at(-1)!.tally.forge).toBe(1);
   });
-  it('a Material and no Forger, a Forger and no Material, or too little gold: nothing is made, End week warns, the report says why', () => {
+  it('a Material and no Forger, or a Forger and nothing on it: nothing is made, End week warns, the report says why', () => {
     const { s, g } = forgeGame(2);
     s.roster.draft = firstDraft(g);
     const lone = JSON.parse(JSON.stringify(s)) as GameState;
@@ -261,34 +211,53 @@ describe('D-0427: forging (forge.md rules 2, 3, 6, 9)', () => {
     expect(r.s.report!.lines.join('\n')).toMatch(/no Forger worked it this week: nothing was made/);
     const empty = JSON.parse(JSON.stringify(s)) as GameState;
     empty.roster.draft = null;
-    expect(forgeNote(empty)).toMatch(/with no Material on it/);
+    expect(forgeNote(empty)).toMatch(/with nothing on it/);
     r = endWeek(empty);
     expect(r.ev.some(e => e.t === 'forge')).toBe(false);
-    expect(r.s.report!.lines.join('\n')).toMatch(/no Material was on it/);
-    const poor = JSON.parse(JSON.stringify(s)) as GameState;
-    poor.gold = forgePreview(poor, firstDraft(g))!.gold - 1;
-    expect(forgeNote(poor)).toMatch(/not enough gold/);
-    const f = forgeIt(poor, firstDraft(g));
-    expect(f.ev.some(e => e.t === 'forge')).toBe(false);
-    expect(f.lines.join('\n')).toMatch(/not enough gold .*the Material stays on it/);
-    expect(f.s.roster.materials.some(x => x.id === g.id)).toBe(true);
-    expect(f.s.roster.draft).not.toBeNull();
-    // a Forger away on the quest does not work it
-    const away = JSON.parse(JSON.stringify(s)) as GameState;
-    expect(forgeWork(away).at).toBe(true);
+    expect(r.s.report!.lines.join('\n')).toMatch(/nothing was on it/);
   });
-  it('the gold is paid as the relic is made, and the Material is used up', () => {
-    const { s, g } = forgeGame(3);
-    const d = firstDraft(g), gold = forgePreview(s, d)!.gold, r = forgeIt(s, d);
-    expect(r.s.gold).toBe(s.gold - gold);
-    expect(r.ev.find(e => e.t === 'forge')).toMatchObject({ gold });
-    expect(r.s.roster.materials).toHaveLength(0);
+  it('the 5% extra quality is forging\'s only randomness: about 5% of forges, one quality more; nothing else differs from the Material', () => {
+    let extra = 0;
+    const n = 400;
+    for (let seed = 1; seed <= n; seed++) {
+      const { s, g } = forgeGame(seed);
+      skillAll(s, 9);
+      const r = forgeIt(s, firstDraft(g)), x = r.s.roster.relics.at(-1)!, e = r.ev.find(v => v.t === 'forge')!;
+      expect(x.qualities.slice(0, g.qualities.length)).toEqual(g.qualities);
+      expect(x.qualities.length - g.qualities.length).toBe(e.t === 'forge' && e.extra ? 1 : 0);
+      expect(x.traits).toEqual(g.traits);
+      expect(x.craftsmanship).toBe(2);
+      if (e.t === 'forge' && e.extra) extra++;
+    }
+    expect(extra / n).toBeGreaterThan(0.02); expect(extra / n).toBeLessThan(0.09);
+  });
+  it('re-forging raises a relic\'s Craftsmanship to the Forger\'s, nothing else; it never lowers it (the order is refused)', () => {
+    const { s } = forgeGame(5);
+    skillAll(s, 17);
+    const r: Relic = { id: 'r700', name: 'Old Tool', type: 'Tool', star: 2, value: 300, craftsmanship: 1, qualities: [{ group: 'Skill', value: 'Mining', star: 4 }], traits: ['Sturdy'], slot: null, text: '' };
+    s.roster.relics.push(r);
+    const c = choices(s).find(x => x.id === 'fr700')!;
+    expect(c).toBeTruthy();
+    const t = send(s, c.cmd).s;
+    expect(t.roster.draft).toEqual(reforgeDraft(r));
+    const p = forgePreview(t, t.roster.draft!)!;
+    expect(p).toMatchObject({ reforge: true, craft: 4, value: 300, picks: 0, why: null });
+    const done = forgeIt(t, t.roster.draft!), x = done.s.roster.relics.find(y => y.id === 'r700')!;
+    expect(x).toEqual({ ...r, craftsmanship: 4 });
+    expect(done.ev.find(e => e.t === 'forge')).toMatchObject({ reforged: true, craftsmanship: 4 });
+    expect(done.s.roster.draft).toBeNull();
+    // a Forger not above the relic's Craftsmanship: not offered, and an order that stands changes nothing
+    skillAll(t, 4); // 0.5★
+    expect(choices({ ...t, roster: { ...t.roster, draft: null } }).some(y => y.id === 'fr700')).toBe(false);
+    expect(forgePreview(t, reforgeDraft(r))!.why).toMatch(/is not above the relic's/);
+    const none = forgeIt(t, reforgeDraft(r));
+    expect(none.s.roster.relics.find(y => y.id === 'r700')!.craftsmanship).toBe(1);
+    expect(none.ev.some(e => e.t === 'forge')).toBe(false);
   });
   it('D-0720: with a squad out, the foresee copy makes the same relic as the real week; its AI call is asked at the End week click', () => {
     let s = newGame({ seed: 4 });
     s.base.buildings.Forge = forgeBuilding(9);
-    s.gold = 5000;
-    const g = newMaterial(s, 3, 9, 'Unidentified material: a strange bundle');
+    const g = newMaterial(s, 3, 300, 'Unidentified material: a strange bundle');
     s.roster.materials.push(g);
     s = go(s, { t: 'selectQuest', quest: s.quest.board[1]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' });
     const home = s.roster.mercs.find(m => !s.quest.plan.squad.includes(m.id))!;
@@ -299,163 +268,78 @@ describe('D-0427: forging (forge.md rules 2, 3, 6, 9)', () => {
     expect(s.phase).toBe('run');
     const ahead = s.roster.forgeAhead!;
     expect(ahead).toBeTruthy();
-    expect(s.ai.requests.some(r => r.id === `forge:${ahead.relic}`)).toBe(true); // asked at the click
-    expect(s.roster.relics.some(r => r.id === ahead.relic)).toBe(false); // not made yet in the real state
+    expect(s.ai.requests.some(r => r.id === `forge:${ahead.relic}`)).toBe(true);
+    expect(s.roster.relics.some(r => r.id === ahead.relic)).toBe(false);
     s = go(s, { t: 'aiText', id: `forge:${ahead.relic}`, out: { name: 'The Written Relic', line: 'Made in the quiet of the week.' } });
     s = go(s, { t: 'goAll' });
     const relic = s.roster.relics.find(r => r.id === ahead.relic)!;
-    expect(relic).toBeTruthy(); // the real week made the same relic (same id, same stream)
+    expect(relic).toBeTruthy();
     expect(relic.name).toBe('The Written Relic');
-    expect(relic.text).toBe('Made in the quiet of the week.');
-    expect(s.prep).toBeTruthy(); // the prepared week still stands: the forge did not move the key
-    expect(s.ai.requests.some(r => r.id === `forge:${relic.id}`)).toBe(false); // answered: not asked again
+    expect(s.ai.requests.some(r => r.id === `forge:${relic.id}`)).toBe(false);
   });
-  it('makes one relic with the picked Type and aimed Skill, the found qualities unchanged, 0-2 traits, 2-4 qualities; the Material goes; gold paid', () => {
-    let types = 0;
-    for (let seed = 1; seed <= 120; seed++) {
-      const { s, g } = forgeGame(seed);
-      skillAll(s, 9);
-      const type = RELIC_TYPES[seed % RELIC_TYPES.length]!, aimed = seed % 2 === 0;
-      const d: ForgeDraft = { material: g.id, type, skill: aimed ? 'Lore' : null, stars: aimed ? Math.min(2, forgeStarCap(g)) : 1 };
-      const gold = forgePreview(s, d)!.gold;
-      const r = forgeIt(s, d), x = r.s.roster.relics.at(-1)!;
-      expect(r.s.roster.materials).toHaveLength(0);
-      expect(r.s.gold).toBe(s.gold - gold);
-      expect(r.s.tally.forge).toBe(1);
-      expect(r.ev.filter(e => e.t === 'forge')).toHaveLength(1);
-      expect(x.type).toBe(type);
-      expect(x.qualities.slice(0, g.qualities.length)).toEqual(g.qualities);
-      const forged = x.qualities.slice(g.qualities.length);
-      expect(forged.length).toBeGreaterThanOrEqual(1); expect(forged.length).toBeLessThanOrEqual(2);
-      for (const q of forged) expect(q.group).toBe('Skill');
-      if (aimed) expect(forged[0]).toEqual({ group: 'Skill', value: 'Lore', star: d.stars });
-      else expect(forged[0]!.star).toBe(1);
-      if (forged[1]) { expect(forged[1].star).toBe(1); expect(forged[1].value).not.toBe(forged[0]!.value); }
-      expect(x.qualities.length).toBeGreaterThanOrEqual(2); expect(x.qualities.length).toBeLessThanOrEqual(4);
-      expect(x.traits.length).toBeLessThanOrEqual(2);
-      expect(new Set(x.traits).size).toBe(x.traits.length);
-      for (const t of x.traits) expect(RELIC_TRAITS as readonly string[]).toContain(t);
-      expect(x.craftsmanship).toBeGreaterThanOrEqual(P.forge.floor); expect(x.craftsmanship).toBeLessThanOrEqual(5);
-      expect(x.craftsmanship * 2).toBe(Math.round(x.craftsmanship * 2)); // half stars
-      expect(x).toMatchObject({ star: g.star, level: g.level, slot: null });
-      expect(sellables(r.s).some(y => y.id === x.id)).toBe(true); // a relic sells at any time
-      types++;
-    }
-    expect(types).toBe(120);
-  });
-  it('Craftsmanship lands on a bell curve around the shown value: lucky and unlucky both happen, the mean near the expected', () => {
-    const got: number[] = [];
-    let exp = 0;
-    for (let seed = 1; seed <= 300; seed++) {
-      const { s, g } = forgeGame(seed, { star: 3, level: 20, leans: [T('Tool')] });
-      skillAll(s, 9);
-      const d: ForgeDraft = { material: g.id, type: 'Tool', skill: 'Lore', stars: 2 };
-      exp = forgePreview(s, d)!.expected;
-      got.push(forgeIt(s, d).s.roster.relics.at(-1)!.craftsmanship);
-    }
-    const mean = got.reduce((a, b) => a + b, 0) / got.length;
-    expect(Math.abs(mean - exp)).toBeLessThan(0.15);
-    expect(got.some(x => x >= exp + 0.5)).toBe(true);
-    expect(got.some(x => x <= exp - 0.5)).toBe(true);
-    const traits = new Map<number, number>();
-    // the trait count and the bonus Skill quality are unaimed rolls: across seeds all three counts and the bonus show up
-    for (let seed = 1; seed <= 300; seed++) {
-      const { s, g } = forgeGame(seed);
-      const x = forgeIt(s, firstDraft(g)).s.roster.relics.at(-1)!;
-      traits.set(x.traits.length, (traits.get(x.traits.length) ?? 0) + 1);
-    }
-    expect([...traits.keys()].sort()).toEqual([0, 1, 2]);
-  });
-  it('is deterministic by seed: the same state and picks forge the same relic', () => {
+  it('is deterministic by seed: the same state and order forge the same relic', () => {
     const a = forgeGame(9), b = forgeGame(9);
-    const d = { ...firstDraft(a.g), skill: 'Doctor', stars: 1 };
-    expect(JSON.stringify(forgeIt(a.s, d).s.roster.relics)).toBe(JSON.stringify(forgeIt(b.s, d).s.roster.relics));
-    const c = forgeGame(10);
-    expect(JSON.stringify(forgeIt(c.s, { ...firstDraft(c.g), skill: 'Doctor', stars: 1 }).s.roster.relics)).not.toBe(JSON.stringify(forgeIt(a.s, d).s.roster.relics));
+    expect(JSON.stringify(forgeIt(a.s, firstDraft(a.g)).s.roster.relics)).toBe(JSON.stringify(forgeIt(b.s, firstDraft(b.g)).s.roster.relics));
   });
 });
 
-describe('D-0427, D-0802: the Forge screen (choice ids fm fcl fty fsk fst, the Forger place)', () => {
-  it('lists the Materials, then the order\'s Type, Skill and star picks with previews, and the Forger place; every one is accepted', () => {
-    let { s, g } = forgeGame(4, { star: 3, level: 20 });
+describe('the Forge screen (choice ids fm fr fcl fty, the Forger place)', () => {
+  it('lists the Materials, then the order\'s Type picks with previews, and the Forger place; every one is accepted', () => {
+    let { s, g } = forgeGame(4);
     const ids = (x: GameState): string[] => choices(x).map(c => c.id);
     expect(ids(s)).toContain(`fm${g.id.replace(/^\D+/, '')}`);
     expect(ids(s)).not.toContain('fcl');
-    expect(choices(s).some(c => c.cmd.t === 'unassign' && c.cmd.unit === s.roster.mercs[0]!.id)).toBe(true); // the Forger place
+    expect(choices(s).some(c => c.cmd.t === 'unassign' && c.cmd.unit === s.roster.mercs[0]!.id)).toBe(true);
     s = send(s, choices(s).find(c => c.id.startsWith('fm'))!.cmd).s;
     expect(s.roster.draft).toEqual(firstDraft(g));
-    const list = ids(s);
-    expect(list.filter(i => i.startsWith('fty'))).toHaveLength(RELIC_TYPES.length - 1);
-    expect(list.filter(i => /^fsk\d/.test(i))).toHaveLength(RELIC_SKILLS.length);
-    expect(list).toContain('fcl');
+    expect(ids(s).filter(i => i.startsWith('fty'))).toHaveLength(RELIC_TYPES.length - 1);
+    expect(ids(s).some(i => i.startsWith('fsk') || i.startsWith('fst'))).toBe(false); // relics.md section 2: forging adds no Skill quality
     for (const c of choices(s).filter(x => x.group === 'forge' && x.id !== 'fcl')) {
-      expect(c.preview).toMatchObject({ expected: expect.any(Number), sd: expect.any(Number), gold: expect.any(Number), need: expect.any(Number), work: expect.any(Number) });
+      expect(c.preview).toMatchObject({ craft: expect.any(Number), value: expect.any(Number), valueStar: expect.any(Number) });
       expect(step(s, c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
     }
-    s = send(s, choices(s).find(c => c.id === 'fsk1')!.cmd).s;
-    expect(ids(s).filter(i => i.startsWith('fst'))).toHaveLength(forgeStarCap(g) - 1);
-    expect(ids(s)).toContain('fsk0');
     const off = send(s, choices(s).find(c => c.id === 'fcl')!.cmd).s;
     expect(off.roster.draft).toBeNull();
-    expect(off.roster.materials.some(x => x.id === g.id)).toBe(true);
     const lines = forgeLines(s).join('\n');
-    expect(lines).toMatch(/This Material needs work [\d.]+; the Forge puts out [\d.]+/);
+    expect(lines).toMatch(/The relic: Craftsmanship .*Value ★+ \(\d+ gold\)/);
     expect(lines).toMatch(/It will be made as this week ends/);
-    const r = endWeek(s);
-    expect(r.ev.find(e => e.t === 'forge')!.text).toMatch(/Craftsmanship/);
   });
   it('opens from the base and from the Forge\'s card once the Forge stands', () => {
     const { s } = forgeGame(1);
     const base = { ...s, screen: { name: 'base' as const } }, card = { ...s, screen: { name: 'building' as const, id: 'Forge', from: 'base' as const } };
     expect(choices(base).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(true);
     expect(choices(card).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(true);
-    const bare = newGame({ seed: 1 });
-    expect(choices(bare).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(false);
+    expect(choices(newGame({ seed: 1 })).some(c => c.cmd.t === 'open' && c.cmd.screen === 'forge')).toBe(false);
   });
 });
 
-describe('D-0427: relic traits are mild', () => {
-  it.skip('Heirloom sells for more; Gleaming adds Prestige placed; Blessed adds room Morale; Sturdy and Storied add slot points (M26)', () => {
-    const { s, g } = forgeGame(1);
-    const x = forgeIt(s, firstDraft(g)).s, r = x.roster.relics.at(-1)!;
-    const price = (traits: typeof r.traits): number => sellables({ ...x, roster: { ...x.roster, relics: [{ ...r, traits }] } }).find(y => y.id === r.id)!.price;
-    expect(price(['Heirloom'])).toBe(Math.round(price([]) * P.forge.traits.Heirloom!.sell!));
-    expect(traitPrestige({ traits: ['Gleaming'] })).toBe(P.forge.traits.Gleaming!.prestige);
-    expect(traitMorale({ traits: ['Blessed'] })).toBe(P.forge.traits.Blessed!.morale);
-    expect(traitSlot({ traits: ['Sturdy', 'Storied'] })).toBe(P.forge.traits.Sturdy!.slot! + P.forge.traits.Storied!.slot!);
-    for (const t of RELIC_TRAITS) { // mild: at most a point of anything, at most x1.5 on the price
-      const e = P.forge.traits[t]!;
-      expect(Math.max(e.slot ?? 0, e.prestige ?? 0, e.morale ?? 0)).toBeLessThanOrEqual(1);
-      expect(e.sell ?? 1).toBeLessThanOrEqual(1.5);
-    }
+describe('relics.md section 4: what a relic does in a slot', () => {
+  const R = (x: Partial<Relic>): Relic => ({ id: 'r1', name: 'R', type: 'Tool', star: 1, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...x });
+  const wants: Want[] = [{ group: 'Skill', value: 'Mining' }, { group: 'Style', value: 'Tribal' }, { group: 'Element', value: 'Fire' }];
+  it('the score = the average effective stars of the wanted qualities (held to the Craftsmanship; a missing one 0), plus the traits', () => {
+    const q = [{ group: 'Skill' as const, value: 'Mining', star: 4 }, { group: 'Style' as const, value: 'Tribal', star: 2 }];
+    expect(slotScore(R({ qualities: q }), wants)).toBeCloseTo((4 + 2 + 0) / 3);
+    expect(slotScore(R({ qualities: q, craftsmanship: 2 }), wants)).toBeCloseTo((2 + 2 + 0) / 3); // a 4★ Mining at Craftsmanship 2 works as 2★
+    expect(effStar({ star: 4 }, 2)).toBe(2);
+    expect(slotScore(R({ qualities: q, traits: ['Storied'] }), wants)).toBeCloseTo(2 + P.forge.traits.Storied!.slot!);
+    expect(slotScore(R({ qualities: q }), [])).toBe(0);
+    expect(slotScore(R({ craftsmanship: 0, qualities: q }), wants)).toBe(0);
   });
-});
-
-describe('D-0427, D-0802 item 9: the auto-player forges by listed steps, the screen text names the reason', () => {
-  it('puts a Material on the Forge as its best-staffed Type lean, staffs it with the best unit for it, and the week makes it', async () => {
-    const { autoPick } = await import('../src/cli/policy');
-    const made = forgeGame(3, { leans: [T('Tool'), T('Literature')] }), g = made.g;
-    let s = made.s;
-    staff(s, null);
-    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; m.roomAsk = []; m.level = 9; m.moraleLevel = 9; }
-    for (const b of Object.values(s.base.buildings)) b.relicAsk = []; // no empty slot asks a Type: the best-staffed Type lean wins (a dealt ask would steer it)
-    let staffed = false;
-    for (let i = 0; i < 600 && s.roster.materials.some(x => x.id === g.id); i++) {
-      const c = autoPick(s, choices(s));
-      if (!c) break;
-      if (c.id === 'end') staffed = !!s.base.buildings.Forge!.jobs[0]!.workers.length && s.roster.draft?.material === g.id;
-      s = step(s, c.cmd).state;
-    }
-    expect(staffed).toBe(true);
-    expect(s.roster.materials.some(x => x.id === g.id)).toBe(false);
-    expect(s.roster.relics.find(r => r.forged)!.type).toBe('Literature'); // the Forge's relic (a Prestige prize may come the same week)
+  it('a slot may ask the Value quality: its stars count as a wanted quality\'s (not held by the Craftsmanship)', () => {
+    const v: Want[] = [{ group: 'Value', value: 'Value' }, { group: 'Skill', value: 'Mining' }];
+    const r = R({ value: valueRow(4), craftsmanship: 1, qualities: [{ group: 'Skill', value: 'Mining', star: 3 }] });
+    expect(slotScore(r, v)).toBeCloseTo((4 + 1) / 2);
   });
-  it('the forge screen text (both UIs) says why nothing will be made', async () => {
-    const { forgeLines } = await import('../src/engine');
-    const { s, g } = forgeGame(4);
-    s.roster.draft = firstDraft(g);
-    s.gold = 1;
-    expect(forgeLines(s).join('\n')).toMatch(/WARNING: nothing will be made this week: not enough gold/);
+  it('Value\'s small bonus: the effect x (1 + 3% a Value star), x1.15 at 5★; a building relic\'s Effectiveness reads it', () => {
+    expect(valueBonus({ value: 0 })).toBeCloseTo(1 + P.relic.valueBonus);
+    expect(valueBonus({ value: valueRow(5) })).toBeCloseTo(1.15);
+    const s = newGame({ seed: 2 });
+    s.base.relicSlots = true;
+    s.base.prestige.entries.push({ id: 'pe998', kind: 'research', building: '', node: RELIC_NODE, label: RELIC_NODE, cost: 0, disabled: false, eff: 1, week: 1 });
+    const b = s.base.buildings['Work Yard']!, w = slotWants(s, { kind: 'building', building: 'Work Yard' });
+    const r = R({ type: b.relicAsk[0]!, value: valueRow(5), qualities: w.filter(x => x.group !== 'Value').map(x => ({ group: x.group as 'Skill', value: x.value, star: 3 })), slot: { kind: 'building', building: 'Work Yard' } });
+    s.roster.relics.push(r);
+    expect(buildingRelicMod(s, 'Work Yard')).toBeCloseTo(relicMod(slotScore(r, w)) * 1.15);
   });
 });
 
@@ -501,67 +385,82 @@ describe('D-0427, mercs.md: a Material is identified with the merc picker', () =
 });
 
 describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)', () => {
-  /** A forge game with building slots open and a Material whose first affinity the Work Yard takes. */
+  /** A forge game with building slots open and a Material whose first Type lean the Work Yard takes. */
   function slotGame(): { s: GameState; g: Material; ask: string } {
     const { s, g } = forgeGame(5);
     s.base.relicSlots = true;
     s.base.prestige.entries.push({ id: 'pe998', kind: 'research', building: '', node: RELIC_NODE, label: RELIC_NODE, cost: 0, disabled: false, eff: 1, week: 1 });
     const ask = s.base.buildings['Work Yard']!.relicAsk[0]!;
     g.leans = [T(ask), K('Mining')];
+    skillAll(s, 9);
     return { s, g, ask };
   }
+  /** A relic that scores `score` in the Work Yard: every wanted quality at 5★, the Value want at that star, Craftsmanship `score`. */
+  const fitted = (s: GameState, id: string, ask: string, score: number): Relic => {
+    const w = slotWants(s, { kind: 'building', building: 'Work Yard' });
+    return { id, name: `Relic ${id}`, type: ask as Relic['type'], star: 3, value: valueRow(score), craftsmanship: score, qualities: w.filter(x => x.group !== 'Value').map(x => ({ group: x.group as 'Skill', value: x.value, star: 5 })), traits: [], slot: null, text: '' };
+  };
   it('the Forge keeps the new relic as its reveal, lists its place choices only (no take-outs), and the next Material put on clears it', () => {
     const { s, g } = slotGame();
     const t = forgeIt(s, firstDraft(g)).s, r = t.roster.relics.at(-1)!;
-    expect(t.roster.forged).toEqual({ relic: r.id, expected: round1(forgePreview(s, firstDraft(g))!.expected) });
+    expect(t.roster.forged).toEqual({ relic: r.id });
     expect(lastForged(t)!.relic.id).toBe(r.id);
     const place = choices(t).filter(c => c.cmd.t === 'placeRelic');
     expect(place.length).toBeGreaterThan(0);
     expect(place.every(c => c.cmd.t === 'placeRelic' && c.cmd.relic === r.id)).toBe(true);
-    expect(place.some(c => c.cmd.t === 'placeRelic' && c.cmd.slot.kind === 'building' && c.cmd.slot.building === 'Work Yard')).toBe(true);
     expect(choices(t).some(c => c.cmd.t === 'unplaceRelic')).toBe(false);
-    const lines = forgeLines(t).join('\n');
-    expect(lines).toMatch(new RegExp(`Made last: ${r.name}`));
-    expect(lines).toMatch(/Work Yard \(takes /);
+    expect(forgeLines(t).join('\n')).toMatch(new RegExp(`Made last: ${r.name}`));
     const placed = send(t, place.find(c => c.cmd.t === 'placeRelic' && c.cmd.slot.kind === 'building')!.cmd).s;
-    expect(placed.roster.relics.at(-1)!.slot).not.toBeNull();
     expect(forgeLines(placed).join('\n')).toMatch(/Placed in /);
     const other = { ...g, id: 'g777', name: 'Other stuff' };
     placed.roster.materials.push(other);
     const next = send(placed, { t: 'forgeDraft', ...firstDraft(other) }).s;
     expect(next.roster.forged).toBeNull();
-    expect(choices(next).some(c => c.cmd.t === 'placeRelic')).toBe(false);
   });
   it('the Stock screen places any loose relic into a fitting slot, and over a placed one it is a swap with the score change', () => {
     const { s, ask } = slotGame();
-    const mk = (id: string, craftsmanship: number): Relic => ({ id, name: `Relic ${id}`, type: ask as Relic['type'], star: 3, level: 6, craftsmanship, qualities: [], traits: [], slot: null, text: '' });
-    s.roster.relics.push(mk('r501', 2), mk('r502', 3));
+    s.roster.relics.push(fitted(s, 'r501', ask, 2), fitted(s, 'r502', ask, 3));
     s.screen = { name: 'stock', from: 'base' };
     const cs = choices(s).filter(c => c.cmd.t === 'placeRelic');
-    expect(new Set(cs.map(c => (c.cmd as { relic: string }).relic))).toEqual(new Set(['r501', 'r502']));
     const wy = (rel: string) => cs.find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === rel && c.cmd.slot.kind === 'building' && c.cmd.slot.building === 'Work Yard')!;
     expect(wy('r501').label).toMatch(new RegExp(`takes ${ask}`));
     const t = send(s, wy('r501').cmd).s;
     const swap = choices(t).find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === 'r502' && c.cmd.slot.kind === 'building' && c.cmd.slot.building === 'Work Yard')!;
     expect(swap.label).toMatch(/replaces Relic r501, score 2 → 3/);
     expect(swap.preview).toMatchObject({ score: 3, gain: 1, ask: [ask] });
-    const u = send(t, swap.cmd).s;
-    expect(u.roster.relics.find(r => r.id === 'r502')!.slot).toEqual({ kind: 'building', building: 'Work Yard' });
-    expect(u.roster.relics.find(r => r.id === 'r501')!.slot).toBeNull();
-    expect(choices(u).some(c => c.cmd.t === 'unplaceRelic')).toBe(false); // take-outs stay on the slot's own screen
   });
-  it('slotFits: fitting slots first with score and gain, an empty room asks nothing; draftRelic names only the aimed Skill', () => {
+  it('slotFits: fitting slots first with score and gain; draftRelic is the Material at the Forger\'s Craftsmanship', () => {
     const { s, g, ask } = slotGame();
-    const r: Relic = { id: 'r600', name: 'R', type: ask as Relic['type'], star: 2, level: 6, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' };
-    const fs = slotFits(s, r);
+    const fs = slotFits(s, fitted(s, 'r600', ask, 2));
     const firstOff = fs.findIndex(f => !f.fits);
     expect(fs.slice(0, firstOff < 0 ? fs.length : firstOff).every(f => f.fits)).toBe(true);
-    const wy = fs.find(f => f.slot.kind === 'building' && f.slot.building === 'Work Yard')!;
-    expect(wy).toMatchObject({ fits: true, score: 2, now: 0, gain: 2, cur: null });
-    for (const f of fs) expect(f.ask.length).toBeGreaterThan(0);
-    const aimed = draftRelic(s, { ...firstDraft(g), skill: skillLeans(g)[0]!.name, stars: 1 })!, plain = draftRelic(s, firstDraft(g))!;
-    expect(aimed.qualities.filter(q => q.group === 'Skill').map(q => q.value)).toEqual([skillLeans(g)[0]!.name]);
-    expect(plain.qualities.some(q => q.group === 'Skill')).toBe(false);
-    expect(plain.craftsmanship).toBe(round1(forgePreview(s, firstDraft(g))!.expected));
+    expect(fs.find(f => f.slot.kind === 'building' && f.slot.building === 'Work Yard')).toMatchObject({ fits: true, score: 2, now: 0, gain: 2, cur: null });
+    const d = draftRelic(s, firstDraft(g))!;
+    expect(d).toMatchObject({ craftsmanship: forgePreview(s, firstDraft(g))!.craft, value: forgedValue(g.value, 1), qualities: g.qualities });
   });
 });
+
+describe('the auto-player forges by listed steps', () => {
+  it('puts a Material on the Forge as its best-staffed Type lean, staffs it with the best unit for it, and the week makes it', async () => {
+    const { autoPick } = await import('../src/cli/policy');
+    const made = forgeGame(3, { leans: [T('Tool'), T('Literature')] }), g = made.g;
+    let s = made.s;
+    staff(s, null);
+    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; m.roomAsk = []; m.level = 9; m.moraleLevel = 9; }
+    for (const b of Object.values(s.base.buildings)) b.relicAsk = [];
+    let staffed = false;
+    for (let i = 0; i < 600 && s.roster.materials.some(x => x.id === g.id); i++) {
+      for (const b of Object.values(s.base.buildings)) b.relicAsk = []; // a building bought on the way, a recruit from a box rung: no slot asks a Type
+      for (const m of s.roster.mercs) { m.roomAsk = []; m.skills.Lore ??= { star: 3, level: 9, xp: 0 }; } // a merc joining on the way (a ladder ticket) reads Lore too
+      s.roster.materials = s.roster.materials.filter(x => x.id === g.id); // only this Material (a ladder or box prize would be forged first: the dearest)
+      const c = autoPick(s, choices(s));
+      if (!c) break;
+      if (c.id === 'end') staffed = !!s.base.buildings.Forge!.jobs[0]!.workers.length && s.roster.draft?.material === g.id;
+      s = step(s, c.cmd).state;
+    }
+    expect(staffed).toBe(true);
+    expect(s.roster.materials.some(x => x.id === g.id)).toBe(false);
+    expect(s.roster.relics.find(r => r.forged)!.type).toBe('Literature');
+  });
+});
+

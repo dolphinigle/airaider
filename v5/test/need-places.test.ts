@@ -7,7 +7,7 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { BEDS_NODE, PLACE_NODE, applyBaseCommand, makeBuilding, needServing, nodeCost, placeName, treeOf } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
-import { canBuyWare, innSteps, marketTable, restockMarket, starRow, traderAtWork } from '../src/engine/roster';
+import { canBuyWare, marketTable, restockMarket, starRow, traderAtWork } from '../src/engine/roster';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
 /** a game with `name` standing at `tier` (its tier steps bought; with `place`, its place upgrade too, the place as the engine stores it), its screen open */
@@ -109,7 +109,8 @@ describe('D-0770: the Market\'s rarity follows the Inn\'s table', () => {
     for (const work of [1, 2.5, 4, 12]) {
       s.base.output.Market = work; s.base.output.Inn = work;
       const t = marketTable(s);
-      expect(starRow(t.steps, t.rows)).toEqual(starRow(innSteps(s)));
+      expect(t).toEqual({ steps: Math.max(0, (work - 1) / P.quest.innRowPerOutput), rows: P.quest.innRows }); // D-1095: the Inn's own ticket reads the loot odds now; the Market keeps the table
+      void starRow;
     }
   });
 });

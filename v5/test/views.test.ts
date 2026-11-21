@@ -3,7 +3,7 @@
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import {
-  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
+  P, assignEffect, attrEffects, attrTenths, buildingKey, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelGain, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitXp, lessonStatus, skillXpNeed, topSkillOf, xpBar, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
 } from '../src/engine';
 import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
 import type { GameEvent, Relic, Want } from '../src/engine/types';
@@ -202,24 +202,22 @@ describe('week/views: costs, the level gate, the Pit', () => {
       expect(items.some(i => i.short)).toBe(shortOf(s, seeded).length > 0);
     }
   });
-  it("levelGate.need is canLevelUp's gate", () => {
+  it('levelGate: never a click to press (D-1094 point 33); its need is the Morale the top skill\'s next level needs', () => {
     const s = clone(s0);
     for (const m of allUnits(s)) {
       const g = levelGate(s, m);
-      expect(g.ready).toBe(canLevelUp(m));
-      if (m.level < P.roster.maxLevel) expect(g.need).toBe(P.morale.forLevel[m.level + 1]);
+      expect(g.ready).toBe(false);
+      expect(g.need).toBe(xpBar(m).needMorale);
     }
-    const m = s.roster.mercs[0]!, need = P.morale.forLevel[m.level + 1]!;
-    m.xp = P.roster.xpToNext[m.level]!;
+    const m = s.roster.mercs[0]!, k = topSkillOf(m)!, sk = m.skills[k]!, need = P.morale.forLevel[sk.level + 1]!;
+    m.level = sk.level; delete m.over;
+    sk.xp = skillXpNeed(sk.level);
     m.morale = need - 0.01;
     expect(levelGate(s, m)).toMatchObject({ need, ready: false, xpFull: true, blockedBy: 'morale' });
     expect(levelSummary(s).blocked.find(b => b.id === m.id)).toMatchObject({ need });
     m.morale = need;
-    expect(levelGate(s, m)).toMatchObject({ ready: canLevelUp(m), blockedBy: null });
-    expect(levelGate(s, m).ready).toBe(true);
-    expect(levelSummary(s).ready).toContain(m.id);
-    m.xp = 0;
-    expect(levelGate(s, m).blockedBy).toBe(m.level > (levelGate(s, m).xp.support) ? 'morale' : 'xp');
+    expect(levelGate(s, m).blockedBy).not.toBe('morale');
+    expect(levelSummary(s).ready).toEqual([]);
   });
   it("a full squad's workers are away from their building's slots (and only then)", () => {
     const s = clone(s0), q = s.quest.board[0]!;
@@ -234,8 +232,8 @@ describe('week/views: costs, the level gate, the Pit', () => {
     expect(buildingKey(full, worker.b).away).toContain(worker.id);
     expect(buildingKey(full, worker.b).wp).toBeLessThan(buildingKey(s, worker.b).wp + 1e-9);
   });
-  it("pitXp is the Pit's work times the XP a work point", () => {
-    expect(pitXp(s0)).toBe(Math.round(pitOutput(s0) * P.captives.xpPerWp));
+  it("pitXp is the Pit's teaching lessons' XP a week (D-1096 point 40)", () => {
+    expect(pitXp(s0)).toBe(Math.round((s0.base.lessons ?? []).filter(l => l.building === 'Training Pit').map(l => lessonStatus(s0, l, undefined, false)).filter(x => x.teaching).reduce((a, x) => a + x.xpWeek, 0)));
   });
 });
 
@@ -340,21 +338,14 @@ describe('data/icons: every good has its own picture', () => {
 });
 
 describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews', () => {
-  it('levelUpPreview gives what the level-up click then leaves', () => {
+  it('levelGain gives what a level-up that happened gave: the wage, HP and Power at the old level and now', () => {
     const s = clone(s0), m = s.roster.mercs[0]!;
-    s.screen = { name: 'merc', id: m.id };
-    m.xp = P.roster.xpToNext[m.level]!;
-    m.morale = P.morale.forLevel[m.level + 1]!;
-    const before = JSON.stringify(s), u = levelUpPreview(s, m)!;
+    const before = JSON.stringify(s), u = levelGain(s, m, Math.max(1, m.level - 1));
     expect(JSON.stringify(s)).toBe(before); // a pure read
-    expect(u.wage[0]).toBe(wage(m));
-    expect(u.hp[0]).toBe(maxHp(m));
-    expect(u.power[0]).toBe(power(s, m));
-    const after = step(s, { t: 'levelUp', unit: m.id }).state, n = after.roster.mercs.find(x => x.id === m.id)!;
-    expect(n.level).toBe(m.level + 1);
-    expect(u).toEqual({ level: n.level, wage: [wage(m), wage(n)], hp: [maxHp(m), maxHp(n)], power: [power(s, m), power(after, n)] });
-    m.xp = 0;
-    expect(levelUpPreview(s, m)).toBeNull();
+    expect(u.level).toBe(m.level);
+    expect(u.wage[1]).toBe(wage(m));
+    expect(u.hp[1]).toBe(maxHp(m));
+    expect(u.power[1]).toBe(power(s, m));
   });
   it("attrEffects reads each attribute's own rule param and the skill factor", () => {
     const m = clone(s0.roster.mercs[0]!);

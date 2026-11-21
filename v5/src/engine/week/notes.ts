@@ -5,7 +5,7 @@
 // D-0607: every merc whose level-up Morale holds speaks first, on top of the others. Dialogue only: no rule, no rng (hashed).
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, Ticket, WeekReport } from '../types';
-import { canLevelUp, hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
+import { hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
 import { activeDefs } from '../events/read';
 import { seasonAt } from '../calendar';
 import { rungsPaid, standingAt } from '../base/ladder';
@@ -57,7 +57,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   for (const m of mercs) {
     const x = r.xp?.[m.id], bar = xpBar(m), up = (r.skillUps ?? []).find(u => u.unit === m.id), hurt = m.injuries.find(i => i.week === s.week);
     if (x?.leveled) own(m, 'leveled', 'levelled up');
-    if (bar.full && !canLevelUp(m) && m.level < P.roster.maxLevel) own(m, 'held', 'wanted to level up but Morale is too low');
+    if (bar.full && bar.blocked && !bar.frozen && m.level < P.roster.maxLevel) own(m, 'held', 'wanted to level up but Morale is too low');
     if (hurt) own(m, 'hurt', `came home hurt, a ${hurt.name.toLowerCase()}`);
     // D-0642 (the designer: "injury recovery should be a comment"): an injury healed this week (the Infirmary's heal event), unless a new one came the same week
     const healed = evs.find(e => e.t === 'injury' && e.healed && e.unit === m.id);

@@ -4,10 +4,10 @@
 // ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
-import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
+import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -18,7 +18,7 @@ import {
 } from './rules';
 import { bark } from '../quest/dialogue';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
-import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
+import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
@@ -49,7 +49,7 @@ export function researchCost(_s: GameState, id: string): number {
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
 export function researchOpen(s: GameState): { id: string; section: string; ready: boolean; cost: number }[] {
   return RESEARCH.sections.flatMap(sec => sec.nodes.filter(n => !s.base.research.includes(n.id)).map(n => ({
-    id: n.id, section: sec.name, ready: n.parents.every(p => s.base.research.includes(p)), cost: researchCost(s, n.id),
+    id: n.id, section: sec.name, ready: parentsMet(n, s.base.research), cost: researchCost(s, n.id),
   })));
 }
 /** The relic-slot node is open once any building reaches tier 2 (base.md Open details). */
@@ -252,7 +252,9 @@ export function baseChoices(s: GameState): Choice[] {
     case 'base': return buildChoices(s);
     // the designer, 2026-11-14: "disable building straight from research screen. makes no sense": a building is built on the Base screen only
     case 'research': return [...researchChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...goldLevelChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
-    case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
+    case 'building': return sc.id && s.base.buildings[sc.id] ? [...buildingChoices(s, s.base.buildings[sc.id]!), ...(sc.id === PIT ? trainingChoices(s) : [])] : [];
+    // D-1096 point 40: the Training Pit's lessons are set on the Pens (its trainees live there), with its Trainer places
+    case 'pens': return s.base.buildings[PIT] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[PIT]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[PIT]!])] : trainingChoices(s);
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
     case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Prison');
@@ -380,7 +382,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
       const jw = workJob(s, b.name, j, m), power = workerW(m, jw) * (1 + workerMods(m, jw, b));
       return round1(buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } }).wp);
     };
-    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !(b.name === TRAINING && lessonFor(s, m.id)) && !isLocked(s, m.id)).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) && !isLocked(s, m.id)).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays
       .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(m) } }));
   });
   return out;
@@ -468,11 +470,11 @@ const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (
 /** Place (rel<n>: each unplaced relic into each given slot) and take out (unrel<n>), with the dims a move would cause (D-0292). */
 /** What a relic would do in a slot, from its score (E-0039 playtest r3: the choice named only the stars, so a +4% building slot and a +1.5 Morale room looked alike). */
 function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
-  const score = slotScore(r, slotWants(s, slot));
-  if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * 100)}% output`;
+  const score = slotScore(r, slotWants(s, slot)), vb = valueBonus(r); // relics.md section 4: Value's small bonus on the effect
+  if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * vb * 100)}% output`;
   // D-1022: a room's (cell's) relic folds Morale (Terror) and its Skill and Attribute qualities' bonus on the unit living there
   const u = slotUnit(s, slot), fx = roomEffectText(r, u);
-  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r)))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed (D-1063: in a cell too, as Terror)
+  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * vb + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r)))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed (D-1063: in a cell too, as Terror)
 }
 /** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
@@ -608,6 +610,7 @@ export function rollWants(name: string, rnd: (xs: readonly string[]) => string):
   const attr = j?.skill && j.skill in SKILL_ATTR ? SKILL_ATTR[j.skill as SkillName] : null;
   if (attr) out.push({ group: 'Attribute', value: attr });
   const group = rnd(P.slots.buildingWantGroups) as Want['group']; // D-0432: never Style (the theme's)
+  if (group === 'Value') { out.push({ group, value: 'Value' }); return out; } // D-1096 point 7: a slot may ask the Value quality
   const value = rnd(QUALITY_VALUES[group].filter(v => !out.some(w => w.group === group && w.value === v)));
   out.push({ group, value });
   return out;
@@ -867,7 +870,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
       if (!b || !j || !m) return err(ev, 'No such Job or unit.');
       if (!canWork(m, j)) return err(ev, `${m.name} can't work as ${j.name}.`); // D-0298, D-0299
-      if (b.name === TRAINING && lessonFor(s, m.id)) return err(ev, `${m.name} is a student: stop the lesson first (a trainer's week is teaching).`); // D-0405
+      if ((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) return err(ev, `${m.name} is the trainee here: stop the lesson first (a Trainer's week is teaching).`); // D-0405
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);

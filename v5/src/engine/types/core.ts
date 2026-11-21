@@ -5,11 +5,11 @@
 import type { RngState } from '../rng';
 import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
 import type { Merc, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
-import type { Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
+import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
-import type { ContractsCommand, ContractsEvent, ContractsState } from './contracts';
+import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
@@ -48,6 +48,7 @@ export interface GameState {
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
+  broker?: BrokerState;    // D-1094 point 25: the Broker's Hall's requests and its slider (engine/contracts/broker); absent until it is built
   calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
@@ -56,6 +57,7 @@ export interface GameState {
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
   inv?: InventoryState;    // D-0970, D-0976: the consumables held (the Inventory, opened by the Warehouse) and the combinator (engine/inventory)
   prep?: PrepWeek;         // D-0720, D-0721: next week, prepared at the End week click and hidden until the report is left (week/prep.ts)
+  opened?: Lootbox[];      // D-1099: the lootboxes opened this week, in order (both UIs' gacha reveal shows each once); reset each week
 }
 
 /**
@@ -71,6 +73,7 @@ export interface PrepWeek {
   board: Quest[];          // the three quests (their AI calls are asked at the click)
   market: Ware[];
   contracts: ContractsState;
+  broker?: BrokerState;
   tickets: Ticket[];       // the Unknowns the start gave (the Inn's, an event's), in order
   hidden: Record<string, Merc>; // D-0721 part 3: their recruits, by ticket id
   stock: Record<string, number>; // goods an event gave (added to the stock as it stands)
@@ -130,7 +133,7 @@ export interface WeekReport {
   decay?: { goods: Record<string, number>; gold: number }; // D-0790: what the week's decay took (in `net` and in the gold before / after already)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
-  forged?: { relic: string; expected: number; work: number; need: number; gold: number; by: string } | null; // D-0802: the relic the Forge made this week (the report's reveal), its work against the Material's need
+  forged?: { relic: string; reforged: boolean; by: string } | null; // D-0802, D-1096: the relic the Forge made (or re-forged) this week (the report's reveal)
   treatment?: number;                    // D-0662: the treatment fees paid this week (absent on an old save's report)
   gold?: { before: number; after: number }; // gold as the week resolves and after it (absent on an old save's report)
   prestige: { held: number; inUse: number };
@@ -219,5 +222,6 @@ export interface WeekLog {
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
-  contracts?: { supply: number; loan: number; relic: number; captive?: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
+  contracts?: { supply: number; loan: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
+  broker?: { captive: number; relic: number; gold: number }; // D-1094 point 25, D-1096 point 8: the Broker's Hall's sales this week (absent: none)
 }

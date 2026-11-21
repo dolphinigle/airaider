@@ -122,8 +122,9 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
   it('quest picks land on the card: battle mods, check skills, names, drop lines (D-0721: a card of the week prepared at End week)', () => {
     const easy = P.quest.mult.easy!;
     P.quest.mult.easy = 4 * easy; // D-1019: a week-2 easy card's budget (about 18 gold) holds no Unknown; this test wants a card with a drop
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test wants a ticket on a node
     const games = Array.from({ length: 60 }, (_, i) => [{ t: 'skipQuest' }, { t: 'endWeek' }].reduce((g, c) => step(g, c as Command).state, newGame({ seed: i + 1 })));
-    P.quest.mult.easy = easy;
+    P.quest.mult.easy = easy; P.loot.ticketWeights = tw;
     const prepared = (g: GameState, r: AiRequest): boolean => r.kind === 'quest' && r.drops.length > 0 && r.checks.n > 0 && !!g.prep?.board.some(q => q.id === r.ref);
     const s = games.find(g => aiRequests(g).some(r => prepared(g, r)))!;
     const req = aiRequests(s).find(r => prepared(s, r))!;

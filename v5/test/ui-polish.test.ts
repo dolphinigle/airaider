@@ -96,7 +96,7 @@ describe('a Material\'s next step (D-0798 item 4)', () => {
     s.roster.tickets.push(t);
     const n = forgeNotice(s, [t]);
     const line = n.lines.find(l => l.startsWith('A Material arrived'))!;
-    expect(line).toContain('(1½★, Lv 6)');
+    expect(line).toContain('(1½★)');
     expect(line).not.toContain('[');
     expect(n.go).toBe('unknowns');
     expect(ticketFrom(t)).toBe('the Forge');

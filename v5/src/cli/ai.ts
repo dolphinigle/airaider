@@ -66,15 +66,15 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
-  const mat = newMaterial(x, 2, 8, 'Unidentified material ★★: a bundle of oily hides', [
+  const mat = newMaterial(x, 2, 100, 'Unidentified material ★★: a bundle of oily hides', [
     { group: 'Element', name: 'Fire', star: 1.5, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }, { group: 'Skill', name: 'Mining', strength: 'guaranteed' },
   ]);
   // two found qualities, so the sample shows a picked one beside the wild one (mercs.md: the merc picker)
-  if (mat.qualities.length < 2) mat.qualities.push({ group: mat.qualities[0]!.group === 'Style' ? 'Element' : 'Style', value: mat.qualities[0]!.group === 'Style' ? 'Fire' : 'Tribal', star: 1 });
+  if (mat.qualities.filter(q => q.group !== 'Skill').length < 2) mat.qualities.unshift({ group: mat.qualities[0]!.group === 'Style' ? 'Element' : 'Style', value: mat.qualities[0]!.group === 'Style' ? 'Fire' : 'Tribal', star: 1 });
   x.roster.materials.push(mat); materialRequest(x, mat);
-  // D-0427: a forged relic's naming call (the forge's picks made by hand here: a Tool aimed at Mining, one trait)
-  const relic = { id: 'r9001', name: 'Tribal Pick', type: 'Tool' as const, star: 2, level: 3, craftsmanship: 2, slot: null, text: mat.text,
-    qualities: [...mat.qualities, { group: 'Skill' as const, value: 'Mining', star: 1 }], traits: ['Sturdy' as const] };
+  // D-0427, D-1096: a forged relic's naming call (made by hand here: the Material as a Tool, one trait)
+  const relic = { id: 'r9001', name: 'Tribal Pick', type: 'Tool' as const, star: 2, value: 90, craftsmanship: 2, slot: null, text: mat.text,
+    qualities: [...mat.qualities], traits: ['Sturdy' as const] };
   x.roster.relics.push(relic); forgeRequest(x, relic, mat.name);
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // D-0428: a captive ticket's Stranger, met (the reveal's hook, as for a recruit); its Persona and Bio stay neutral (D-0340)

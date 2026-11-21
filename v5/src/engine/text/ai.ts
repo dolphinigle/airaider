@@ -94,7 +94,7 @@ const leanWords = (ls: readonly Lean[] | undefined): string[] =>
 const isWords = (ls: readonly Lean[] | undefined): string[] =>
   (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => (l.kind === 'race' ? raceForAi(l.name) : l.name.toLowerCase())); // D-0821: a human race's mask
 /** a found quality that came from one of the Material's leans that applied (D-0466) */
-const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.star != null && l.group === q.group && l.name === q.value);
+const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.kind !== 'Type' && l.group === q.group && l.name === q.value); // a Skill lean that applied is given too (relics.md section 1)
 /** a quest's Unknown drops in node order (the card's drop lines) */
 const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket] : []));
 

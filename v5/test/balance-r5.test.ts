@@ -44,9 +44,10 @@ describe('E-0039 r5: checks', () => {
     for (const q of qs) for (const [a, b] of P.quest.modApart) expect(q.mods.includes(a as never) && q.mods.includes(b as never)).toBe(false);
   });
 
-  it('a material slot is at most the slots\' half of its card, or one unit (the designer, 2026-11-20: half a card is gold)', () => {
+  it('a goods drop is at most its card\'s loot part (D-1099 point 16: the rest of the budget after its gold part), the variance in, or one unit', () => {
+    const tierOf = (L: number): number => P.quest.tierStart.filter(l => L >= l).length || 1;
     for (const q of qs) for (const n of q.nodes) if (n.drop?.kind === 'goods' && !q.targeted)
-      expect(n.drop.value).toBeLessThanOrEqual(Math.max(q.budget / 2 + 0.5, Math.round(goodValue(n.drop.good) * P.base.wpToGold))); // the value is rounded
+      expect(n.drop.value).toBeLessThanOrEqual(Math.max((q.budget - Math.round(q.budget * P.loot.questGold[q.difficulty]![tierOf(q.level) - 1]!)) * 1.1 ** 3 + 0.5, Math.round(goodValue(n.drop.good) * P.base.wpToGold))); // the value is rounded
   });
 });
 

@@ -8,7 +8,7 @@
 // - upkeep: the Prestige in use, newest first, with its switch off / on choices.
 
 import { P } from '../params';
-import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName } from '../data';
+import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName, parentsMet } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
@@ -20,9 +20,10 @@ import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostT
 import { buildingEff } from '../base/index';
 import { controlNow } from '../base/manpower';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
-import { OFFICE, brokerGold, officeText } from '../contracts/index';
+import { OFFICE, officeText } from '../contracts/index';
+import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, innSteps, marketTable, rowMeanStar, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, marketTable, meanTicketStar, rowMeanStar, ticketIr, timesText } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -96,14 +97,16 @@ function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
   switch (name) {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
-    case 'Inn': return r1(rowMeanStar(innSteps(p)));
+    case 'Inn': return r1(meanTicketStar('recruit', ticketIr(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
+    case 'Captive Market': return r1(meanTicketStar('captive', ticketIr(p, 'Captive Market')));
     case 'Market': { const t = marketTable(p); return r1(rowMeanStar(t.steps, t.rows)); } // D-0770
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
-      return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m), 0) / ts.length) : 0;
+      return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m, lessonFor(s, m.id, true)?.skill ?? 'Leadership'), 0) / ts.length) : 0;
     }
     case 'Training Pit': return pitXp(s);
-    case 'Contracts Office': return brokerGold(p);
+    case 'Contracts Office': return Math.round(buildingEff(p, 'Contracts Office') * 100);
+    case "Broker's Hall": return Math.round(buildingEff(p, "Broker's Hall") * 100);
     case 'Torture Chamber': return r1(controlNow(s)); // D-1063: this week as planned (the masters home)
     default: return buildingKey(s, name).value;
   }
@@ -408,7 +411,7 @@ function gateText(name: string, blocked: string): string {
 }
 
 const buildingState = (s: GameState, name: string): RTree['state'] =>
-  s.base.buildings[name] ? 'built' : s.base.research.includes(name) ? 'researched' : (RESEARCH_NODES[name]?.parents ?? []).every(p => s.base.research.includes(p)) ? 'open' : 'locked';
+  s.base.buildings[name] ? 'built' : s.base.research.includes(name) ? 'researched' : parentsMet(RESEARCH_NODES[name], s.base.research) ? 'open' : 'locked';
 
 /** One building's tree (research-screen.md "Desktop, building view"): rows Build, then each named step, then the gold row. It
  * runs for a building not yet built too: its whole tree greyed, with Research and Build first in the Build row. Made once per
@@ -426,7 +429,7 @@ function makeTree(s: GameState, name: string): RTree {
   const goals = goalsOf(name), act = b ? activeNodes(s, b) : {};
   const rows: RRow[] = [1, 2, 3, 4].map(t => ({ tier: t, name: stepName(name, t), step: null, nodes: [] }));
   const parentRes = RESEARCH_NODES[name]?.parents ?? [];
-  const lockedGate = parentRes.find(p => !s.base.research.includes(p));
+  const lockedGate = parentsMet(RESEARCH_NODES[name], s.base.research) ? undefined : RESEARCH_NODES[name]?.anyParent ? parentRes.join(' or the ') : parentRes.find(p => !s.base.research.includes(p));
   const base = (key: string, branch: Branch, row: number, nmText: string, icon: string, fx: { effect: REffect; line: string }): RNode => ({
     key, building: name, branch, row, name: nmText, icon, tier: null, flavour: null, ...fx, state: 'locked', repeat: false, copies: 0, max: 1, cost: null, chips: [],
     choice: null, cmd: null, gate: null, why: [], note: null, sources: [], idle: false, goals,

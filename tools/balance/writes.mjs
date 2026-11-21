@@ -1,6 +1,7 @@
 // Every key tools/balance-apply.mjs writes into params.ts, with its value and its source in the table (cite): one list, read by the apply
 // and by `node tools/balance-table.mjs --trace` / `--check` (balance.md section 0: every number written into the game traces to a row).
 import { T } from './tunables.mjs';
+import { quest } from './derive.mjs';
 
 const LEVELS_FIRST = n => { for (let L = 1; L <= T.MAX_LEVEL; L++) if (T.SQUAD(L) >= n) return L; return T.MAX_LEVEL; };
 export function writes(D, C) {
@@ -64,18 +65,16 @@ export function writes(D, C) {
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
     // ---- mercs
     { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
-    { path: 'roster.questXp', value: D.questXp, cite: `${doc('time')}: a quest's XP = a home worker's week x its multiplier / the easy one's (Lv 1-3 last LEVEL_WEEKS 1, 2, 4 weeks, D-1079)` },
-    { path: 'roster.questXpPerLevel', value: D.questXpPerLevel, cite: `${doc('time')}: as a home worker's XP (WORK_XP_PER_LEVEL)` },
-    { path: 'roster.xpToNext', value: D.xpToNext, cite: `${doc('time')}: weeks at the level x the XP a home worker earns a week (Lv 1-3 by LEVEL_WEEKS, D-1079)` },
-    { path: 'roster.skillXpToNext', value: D.skillXpToNext, cite: `${doc('time')}: weeks at the level x skillXpWork, so a Job skill keeps pace with the merc's level` },
+    // D-1094, D-1096 (captives.md section 1, build agent 2): the skill XP table's WP(L) is the key table's Merc WP (the Defiance row's numbers);
+    // organic skill XP reads the key table's weeks at each level (D.weeks). Character XP, the Trainee XP and the old skill bar are gone
+    { path: 'roster.mercWp', value: [0, ...D.thralls.defiance], cite: `${doc('key-table')}: the key table's Merc WP by level, base x (1 + the row's Effectiveness) (D-1094 point 30; index 0 unused)` },
+    { path: 'roster.levelWeeks', value: [0, ...D.weeks.slice(0, T.MAX_LEVEL - 1).map(r2)], cite: `${doc('time')}: the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)` },
     { path: 'roster.wagePerW', value: D.misc.wagePerW, cite: `${doc('misc')}: wages about ${Math.round(T.WAGE_SHARE * 100)}% of progress at the T2 middle level` },
     { path: 'roster.wagePerLevel', value: 0, cite: `${doc('misc')}: the wage follows base work alone` },
-    { path: 'roster.traineeXp', value: D.misc.traineeXp, cite: `${doc('misc')}: merc XP a point of the Pit's output: a Trainer's week buys what a purchase buys, a level +INCREMENT base WP (D-1055)` },
     { path: 'roster.healFee', value: D.misc.healFee, cite: `${doc('misc')}: an injury's treatment, ${Math.round(T.HEAL_WEEKS * 100)}% of a merc's week: base (1 - INCREMENT), perLevel INCREMENT of it (D-1055)` },
     { path: 'food.fedShare', value: D.morale.fedShare, cite: `${doc('misc')}: fed = 1 / BASIC_NEEDS of the Food (Drink) item (one basic need of the Lv 1 row's five)` },
-    { path: 'training.xpPerWp', value: D.misc.trainXpPerWp, cite: `${doc('misc')}: skill XP a point of the Trainer's output: a Trainer's week buys what a purchase buys, a skill level +INCREMENT base WP (D-1055)` },
-    { path: 'captives.xpPerWp', value: D.misc.trainXpPerWp, cite: `${doc('misc')}: as the Training Ground` },
-    { path: 'forge.need', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1)` },
+    // relics.md section 8: the Forge's need table goes; the Warden's Resistance keeps its numbers (P.captives.resistance)
+    { path: 'captives.resistance', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)` },
     { path: 'forge.traits.Blessed', value: { ...P0.forge.traits.Blessed, morale: T.OLD_MORALE_POINTS.blessed * D.misc.traitScale, terror: T.OLD_MORALE_POINTS.blessed * D.thralls.oldPoint }, cite: `${doc('misc')}: old Morale points x${D.misc.traitScale} (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x${D.thralls.oldPoint} (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic)` },
     // ---- quests, the office, the Market
     { path: 'quest.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: the key table's increment`, from: A },
@@ -85,15 +84,22 @@ export function writes(D, C) {
     { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025, D-1085: the Market's goods markup by tier`, from: A },
     { path: 'quest.squadSize', value: [1, 2].map(n => [LEVELS_FIRST(n), n]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches the first level whose row's squad is n (SQUAD; squad 3 is the War Room's upgrade, D-0940)` },
     { path: 'quest.unknownValue', value: { base: D.unknown.base, perHalfStar: D.unknown.perHalfStar, perLevel: D.unknown.perLevel }, cite: `${doc('misc')}: an Unknown's worth, about one purchase of its tier, at the star the relic anchors give each tier (T1 1★, then Lv 11 / 16 / 21's; a choice: the peak's star read at the tier's middle), UNKNOWN_PER_LEVEL a level (D-1055)` },
-    { path: 'forge.cost', value: { ...P0.forge.cost, base: D.unknown.base, perLevel: D.unknown.perLevel, perStar: r2(D.unknown.perHalfStar ** 2) }, cite: `${doc('misc')}: forging a relic of a star costs what an Unknown of that star is worth (base, perLevel, a star = two half stars), D-1055; aimed (x${P0.forge.cost.aimed}) hand-set (D-0802)` },
     { path: 'contracts.byTier', value: P0.contracts.byTier.map((r, i) => ({ ...r, offers: T.OFFERS[i] })), cite: `${doc('office')}: offers a week by tier (OFFERS); the kinds and goods tiers are the design's (D-0644, D-1055)` },
     { path: 'items.tierStep', value: T.STEPS[6], cite: `${doc('effectiveness')}: the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)` },
     { path: 'captives.controlPerWp', value: T.THRALLS_PER_MASTER, cite: `${doc('morale')}: THRALLS_PER_MASTER, the designer's 1 master : 4 thralls (D-1060): Control = this x the masters' WP at the Torture Chamber's Effectiveness (D-1063); a master at the row with the Chamber's toggles on handles 4 (1 + E + tog) / (1 + E) thralls of its level (E the row's Effectiveness, tog its toggles' net), the group netting at least 4/3 of the mercs (D-1065)` },
     { path: 'captives.defiance', value: [0, ...D.thralls.defiance], cite: `${doc('morale')}: a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)` },
-    { path: 'quest.slotKinds', value: D.slotKinds, cite: `${doc('quests')}: a card's drop slot kinds by tier (E-0380): the Unknowns the rows need, the named materials the purchases' goods part needs, the rest gold` },
-    { path: 'quest.discount', value: Object.fromEntries(Object.entries(T.QUEST_DISCOUNT).map(([k, v]) => [k, Math.round(v * 1000) / 1000])), cite: `the designer (D-1088): a drop in kind takes this x its worth from the card's value (goods, a Material, a consumable 2/3; a recruit or captive 1/2), to be tuned in play` },
-    { path: 'quest.unknownKinds', value: D.unknownKinds, cite: `${doc('quests')}: the Unknown kinds' weights = the recruits and the Materials the rows need over T2-T4 (captives weighted as recruits: a choice), D-1057` },
-    { path: 'quest.thrallSell', value: { ...P0.quest.thrallSell, perLevel: T.UNKNOWN_PER_LEVEL }, cite: `${doc('misc')}: a thrall sells at an Unknown's worth, rising UNKNOWN_PER_LEVEL a level as the Unknowns do (D-1057)` },
+    // relics.md section 1 (D-1096 point 51, D-1099 point 9): the value at each Value star's row: the easy quest's whole reward at Lv 1, 6, 11, 16, and at 5★ a whole nightmare quest's gold (its gold half, D-1097 point 14) at Lv 21
+    { path: 'relic.valueRows', value: [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(quest('nightmare', T.MAX_LEVEL).budget * T.WP_TO_GOLD * T.COIN_SHARE.nightmare)], cite: `D-1096 point 51, D-1099 points 9 and 16: a Value star's row: the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a whole nightmare quest's coin (COIN_SHARE.nightmare of its reward, was its gold half) at Lv ${T.MAX_LEVEL} (the paper's quest())` },
+    { path: 'loot.easyReward', value: Array.from({ length: T.MAX_LEVEL }, (_, i) => Math.round(quest('easy', i + 1).budget * T.WP_TO_GOLD)), cite: `D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to ${T.MAX_LEVEL}: an item's value is this at its level (the paper's quest('easy', L))` },
+    { path: 'quest.unknownKinds', value: D.unknownKinds, cite: `${doc('loot')}: the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4)` },
+    // ---- loot (E-0382 step 4: tools/balance/loot.mjs, the engine's own table)
+    { path: 'loot.ticketWeights', value: Object.fromEntries(Object.entries(D.lootWeights).filter(([k]) => ['recruit', 'captive', 'material'].includes(k)).map(([k, v]) => [k, Number(v.toPrecision(3))])), cite: `${doc('loot')}: D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv ${T.MAX_LEVEL} manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; Materials = the relics the split's anchors put in the slots from the Forge's tier, less the ladder's Materials` },
+    { path: 'prestige.ladder.boxes', value: D.loot.boxes.map(b => ({ after: b.after, star: b.star, worth: b.worth })), cite: `${doc('loot')}: D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)` },
+    { path: 'prestige.ladder.prizeBoxes', value: D.loot.prizeBoxes, cite: `${doc('loot')}: D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]` },
+    { path: 'base.brokerW', value: D.loot.broker.map(b => b.W), cite: `${doc('loot')}: the Broker's Hall's toggles' W by tier (the office's rule: the building's own pay at 0 Effectiveness): easy's (mult - 1) x the Pit's Trainers' base WP at the tier's middle level (one Trainer, two from tier 3)` },
+    { path: 'loot.questGold', value: D.loot.questGold, cite: `${doc('loot')}: D-1099 point 16: each difficulty's gold part s = (COIN_SHARE - g) / (1 - g), g the loot pull's gold share of its budget (the paper's loot model), fitted by bisection at the levels where that difficulty is the weekly quest (easy at Lv 1), an indicator at every played level; coin = s + (1 - s) g lands on 70 / 60 / 50 / 40%` },
+    { path: 'roster.ticketIrPerWp', value: D.loot.ticketIrPerWp, cite: `${doc('loot')}: D-1099 points 13 to 15: k = INN_IR_TOP (the designer's +300% at Lv 21) / (the Lv 21 row's base WP x its no-toggle buildings' Effectiveness bonus)` },
+    { path: 'broker.reroll', value: D.loot.reroll, cite: `${doc('loot')}: a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)` },
     { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level = 1 + worldPerRung x rungs, never under the squad's level` },
     { path: 'quest.worldPerRung', value: D.misc.worldPerRung, cite: `${doc('misc')}: the game's rungs spread over its levels` },

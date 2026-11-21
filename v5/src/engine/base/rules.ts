@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicType, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
-import { effLevel, roomEffect, hasTrait, maxHp, slotScore } from '../roster';
+import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
 import { allUnits } from '../util';
 import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 
@@ -227,7 +227,8 @@ const levelEffs = (s: GameState, b: BuildingState): number =>
  *  the Arsenal's own Effectiveness read it too. */
 export function buildingRelicMod(s: GameState, name: string): number {
   const relic = relicIn(s, { kind: 'building', building: name });
-  return relic && relicSlotsOpen(s) ? relicMod(slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
+  // relics.md section 4 (D-1096 point 14): x Value's small bonus, (1 + 3% a Value star)
+  return relic && relicSlotsOpen(s) ? relicMod(slotScore(relic, slotWants(s, relic.slot!))) * valueBonus(relic) * slotEff(s, relic.slot!) : 0;
 }
 /** The building mods one by one, in the order they add (gold levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts.
  *  `togglesRun`: the running toggles' shown Effectiveness summed (wp.ts toggleShown at each one's step, D-1023, D-1024), each at its node's efficiency. */
@@ -254,7 +255,9 @@ export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, 
  */
 export function forgeType(s: GameState): RelicType | null {
   const d = s.roster.draft;
-  return d && RELIC_TYPES.includes(d.type) && s.roster.materials.some(g => g.id === d.material) ? d.type : null;
+  if (!d || !RELIC_TYPES.includes(d.type)) return null;
+  if (d.relic) return s.roster.relics.find(r => r.id === d.relic)?.type ?? null; // a re-forge: the relic's own Type (relics.md section 3)
+  return s.roster.materials.some(g => g.id === d.material) ? d.type : null;
 }
 /** D-0802: the skill a worker works at in the Forge: the best (working level) of the order Type's skills it holds; with no order,
  *  of every Type's; holding none, the Type's first, so it works at the unskilled floor (W at skill 1). */
@@ -271,9 +274,18 @@ export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.ros
   if (order) return ORDER_SKILL[order];
   return effLevel(m, 'Negotiation') > effLevel(m, 'Intimidation') ? 'Negotiation' : 'Intimidation';
 }
-/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), and the Warden its order's skill (D-0857). */
-export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef =>
-  (building === FORGE && j.kind === 'worker' ? { ...j, skill: forgeSkill(s, m) } : j.kind === 'warden' ? { ...j, skill: wardSkill(s, m) } : j);
+/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), the Warden its
+ *  order's skill (D-0857), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
+ *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
+export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
+  if (building === FORGE && j.kind === 'worker') return { ...j, skill: forgeSkill(s, m) };
+  if (j.kind === 'warden') return { ...j, skill: wardSkill(s, m) };
+  if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
+    const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);
+    if (l) return { ...j, skill: teacherSkill(l.skill) };
+  }
+  return j;
+};
 /** Does the building have a worker Job (its output's)? D-0857: the Captive Yard's Warden is not one: the Yard serves Wellbeing with nobody in it. */
 export const hasWorkerJob = (name: string): boolean => (JOBS[name] ?? []).some(j => j.kind === 'worker');
 

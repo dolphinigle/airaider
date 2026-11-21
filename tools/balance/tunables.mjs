@@ -112,28 +112,23 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   OFFERS: [1, 2, 3, 5], SUPPLY_SPREAD: 1 / 3, // offers a week by tier; a Supply bundle is the derived size x (1 -/+ the spread)
 
   // ---- the Market (designer, D-1025)
-  // E-0380, the designer's example for a card's drop half: "e.g., 40% material, 30% recruit ticket, etc, and "make 100%" using gold": the
-  // material slots' share of the drop half is at most this (flagged: the example's number); the producers make the rest of the purchases'
-  // goods part (D-1048 point 5), out of the Morale goods
-  QUEST_MATERIAL_CAP: 0.4,
-  // D-1088, the designer (2026-11-20): "when quest reward gives non gold, it should give it a "discount". for example, say it gives 3 wood.
-  // ordinarily it would cost 30 wood. should be discounted, the discount multiplier lets use 2/3 for now, we can tune it later when during my
-  // playtest i feel off. for recruits and captives, it should be 1/2. for everything else (including items, etc) use 2/3." A drop in kind
-  // takes this x its worth from the card's value (the designer's targets, to be tuned in play)
-  QUEST_DISCOUNT: { goods: 2 / 3, material: 2 / 3, item: 2 / 3, recruit: 1 / 2, captive: 1 / 2 },
   // D-1085, the designer: "fix market markup: T1 goods markup should be 1.5, T2 2x, T3 3x T4 4x." (was 2 / 3 / 4 / 5, D-1025)
   GOODS_MARKUP: [1.5, 2, 3, 4],
+  // E-0382 step 4, round 2: QUEST_MATERIAL_CAP, QUEST_DISCOUNT (D-1088) and MATERIAL_WEEKS (D-1056) retired: the drop slots are gone (D-1097, D-1098)
 
   // ---- the Prestige ladder (designer: an outside bonus, "rewarded every few weeks")
   RUNG_WEEKS: 3,
+  // D-1099 point 15, the designer: "we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21": the Inn's
+  // and the Captive Market's ticket IR at the Lv 21 row (staff of the row's base WP, the no-toggle buildings' Effectiveness); k derived
+  INN_IR_TOP: 3,
+  // D-1099 point 16, the designer: a quest's coin share by difficulty, "easy 70%, medium 60%, hard 50%, nightmare 40%" (its gold part and its
+  // pull's gold); each card's gold part (P.loot.questGold) is derived so the total lands there
+  COIN_SHARE: { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 },
 
   // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
   // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
   // 45%"), their 5★ is Claude's reading
   RELIC_ANCHORS: { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } },
-  // UNKNOWN_STAR ([1, 3, 4, 5]) deleted (D-1055): the star expected at each tier is derived from RELIC_ANCHORS
-  // the designer (D-0808): "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."
-  MATERIAL_WEEKS: 3,                                         // Claude's midpoint of the designer's 2-4 weeks: a Material drop every 3 weeks from T2 (D-1056)
   UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept; D-1055's 0.25 was fitted to interim prices, reverted D-1057); its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)

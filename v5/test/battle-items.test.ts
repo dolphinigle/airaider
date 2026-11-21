@@ -2,7 +2,7 @@
 // the goods and their buildings, the Arsenal, packing on the quest screen with the upkeep from the week's stock, the items in the
 // fight, the nightmare's elite mods, the board's ladder, easy quests of two, the drops and the rarity scale.
 import { describe, expect, it } from 'vitest';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, dropItem, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
 import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
 import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
@@ -314,31 +314,15 @@ describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy ques
   });
 });
 
-describe('D-0996: consumable drops, values and the rarity scale', () => {
-  it('hard quests drop a consumable about one in four, nightmares one in two; Uncommon or better, mostly Uncommon', () => {
-    const tiers: number[] = [];
-    const r = seedRng(11);
-    for (let i = 0; i < 2000; i++) tiers.push(itemTier(dropItem(r)));
-    expect(Math.min(...tiers)).toBeGreaterThanOrEqual(2);
-    const share = (t: number) => tiers.filter(x => x === t).length / tiers.length;
-    expect(share(2)).toBeGreaterThan(0.5);
-    expect(share(4)).toBeGreaterThan(0.08);
-    expect(tiers.filter(x => x >= 8).length / tiers.length).toBeLessThan(0.02);
-    expect(P.items.consumableDrop).toMatchObject({ hard: 0.25, nightmare: 0.5 });
-    const s = openNightmare(newGame({ seed: 7 }));
-    let hard = 0, night = 0, n = 0;
-    for (let k = 0; k < 60; k++) { s.rng = seedRng(k); const b = makeBoard(s); n++; if (b.find(q => q.difficulty === 'hard')?.itemDrop) hard++; if (b.find(q => q.difficulty === 'nightmare')?.itemDrop) night++; }
-    expect(hard / n).toBeGreaterThan(0.1); expect(hard / n).toBeLessThan(0.45);
-    expect(night / n).toBeGreaterThan(0.3); expect(night / n).toBeLessThan(0.7);
-    expect(makeBoard(s).filter(q => q.difficulty === 'easy' || q.difficulty === 'medium').every(q => !q.itemDrop)).toBe(true);
-  });
-  it('a consumable\'s gold value is its own number in the data (a half star between its neighbours), shown on its label', () => {
-    const row = P.inventory.gold['skillXp:specific'] as Record<number, number>, xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
-    const a = itemGold(xp(1)), b = itemGold(xp(3)), half = itemGold(xp(2.5));
-    expect(a).toBe(row[1]); expect(b).toBe(row[3]);
-    expect(half).toBe(Math.round(Math.sqrt(row[2]! * row[3]!)));
-    expect(itemGold({ kind: 'heal', form: 'one' })).toBe(P.inventory.gold['heal:one']);
-    expect(itemLabel(xp(3))).toBe(`Nature XP 3★ (Rare, ${row[3]} gold)`);
+describe('D-1097, D-1098: consumable values by level and the rarity scale', () => {
+  it('a consumable\'s gold value is the easy quest\'s whole reward at its level; Skill XP x5; a half star at the rounded mean level', () => {
+    const xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([90, 565, 1365, 4325, 8710]); // D-1097 point 32
+    expect(itemGold(xp(2.5))).toBe(5 * P.loot.easyReward[Math.round((6 + 11) / 2) - 1]!);
+    expect(itemGold({ kind: 'heal', form: 'one' })).toBe(113); // 2★, Lv 6 (D-1097 point 20)
+    expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(273); // Lv 11 (point 25)
+    expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1742);
+    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 1365 gold)'); // D-1097 point 33: specific Uncommon+
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

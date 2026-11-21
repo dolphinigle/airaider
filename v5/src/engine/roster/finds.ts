@@ -12,6 +12,7 @@ import { forgeOpen, materialSummary } from './forge';
 import { leanResultsText, leansText } from './tickets';
 import { relicSummary, unitSummary } from './index';
 import { whoText } from './pull';
+import { valueStar } from './value';
 
 const WORD: Record<FindKind, string> = { recruit: 'recruit', captive: 'captive', material: 'Material', relic: 'relic' };
 /** A star as a number for a headline and a rung's prize ("4★", "3½★"; the screens' ★★★★ rows stay for lists). */
@@ -51,8 +52,8 @@ export interface FindView {
 export function findView(s: GameState, f: { kind: FindKind; ref: string }): FindView | null {
   const ro = s.roster;
   const t = ro.tickets.find(x => x.id === f.ref);
-  // D-0466: a unit ticket's star is computed from its leans; a Material's is inherent and the reveal can climb it
-  if (t) return { name: t.text, lines: [`Lv ${t.level}, ${t.kind === 'material' ? `base star ${starText(t.star)} (the reveal climbs from it, never below)` : `star ${starText(t.star)} from its leans`}`, `Leans: ${leansText(t.leans)}`], where: `Unknowns #${ro.tickets.indexOf(t) + 1}: meet or identify it`, ticket: t };
+  // D-0466: a unit ticket's star is computed from its leans; a Material's is its rarity, its value set where it dropped (relics.md section 1)
+  if (t) return { name: t.text, lines: [t.kind === 'material' ? `star ${starText(t.star)} (its rarity), Value ${starText(valueStar(t.value ?? 0))} (${t.value ?? 0} gold)` : `Lv ${t.level}, star ${starText(t.star)} from its leans`, `Leans: ${leansText(t.leans)}`], where: `Unknowns #${ro.tickets.indexOf(t) + 1}: meet or identify it`, ticket: t };
   const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
   if (m) {
     const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';

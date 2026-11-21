@@ -51,11 +51,11 @@ describe('D-0857 point 4: the weeks a share takes', () => {
     expect(wardWeeks(0.19)).toBeNull();
     expect(P.captives).toMatchObject({ slope: 6.25, minShare: 0.2, winOverMult: 1.5 });
   });
-  it('Resistance is the Forge need by the captive\'s star, x winOverMult to win over; the refusal names the work needed', () => {
+  it('Resistance is P.captives.resistance (the old Forge need) by the captive\'s star, x winOverMult to win over; the refusal names the work needed', () => {
     const { s, w, c } = yard(5, 1);
     expect(unitStar(c)).toBe(5);
-    expect(resistance(c, 'break')).toBe(P.forge.need[4]);
-    expect(resistance(c, 'win')).toBeCloseTo(P.forge.need[4]! * 1.5, 1);
+    expect(resistance(c, 'break')).toBe(P.captives.resistance[4]);
+    expect(resistance(c, 'win')).toBeCloseTo(P.captives.resistance[4]! * 1.5, 1);
     const f = wardForecast(s, c, 'win', w);
     expect(f.left).toBeNull();
     expect(f.refused).toBe(`too strong for this worker: needs work ${Math.round(resistance(c, 'win') * 0.2 * 10) / 10}`);
@@ -65,7 +65,7 @@ describe('D-0857 point 4: the weeks a share takes', () => {
 });
 
 describe('D-0857: seating, progress and converting', () => {
-  it('break: a forecast before the click; progress each worked week; converts into a cell as a Lv 1 thrall keeping skills and traits', () => {
+  it('break: a forecast before the click; progress each worked week; converts into a cell as a thrall keeping skills, Obedience and traits (D-1096 point 33); its level its top skill', () => {
     let { s, w, c } = yard(2, 6);
     const ch = seat(s, c, 'break');
     expect(ch.id).toBe(`bk${idNum(c.id)}`);
@@ -78,7 +78,7 @@ describe('D-0857: seating, progress and converting', () => {
     while (findCaptive(s, c.id) && weeks < 20) { s = week(s).s; s.phase = 'plan'; weeks++; }
     expect(weeks).toBe(f.left);
     const t = s.roster.thralls.find(x => x.id === c.id)!;
-    expect(t).toMatchObject({ name: before.name, thrall: true, level: 1, xp: 0, skills: before.skills, traits: before.traits });
+    expect(t).toMatchObject({ name: before.name, thrall: true, level: Math.max(1, ...Object.values(before.skills).map(k => k!.level)), skills: before.skills, traits: before.traits, obedience: before.obedience });
     expect(t.captive).toBeUndefined();
     expect(s.base.buildings[QUARTERS]!.rooms.some(r => r.occupant === t.id)).toBe(true);
     expect(wardOf(s)).toBeNull();
@@ -174,21 +174,22 @@ describe('D-0859: the lock and the unlock', () => {
 });
 
 describe('D-0857 point 1: a thrall back to the pens', () => {
-  it('free and at once with a free pen: a captive again, keeps skills and traits, loses its level; its cell and cell relic freed', () => {
+  it('free and at once with a free pen: a captive again, keeps skills, traits and its level (its top skill); its cell and cell relic freed', () => {
     let { s } = yard(2, 6);
     const t = newMerc(s, { thrall: true });
-    t.level = 7; t.xp = 40;
+    t.level = Math.max(...Object.values(t.skills).map(k => k!.level));
     s.roster.thralls.push(t);
     const q = s.base.buildings[QUARTERS]!;
     q.rooms[0]!.occupant = t.id;
-    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Restraint', star: 2, level: 3, craftsmanship: 2, qualities: [], traits: [], slot: { kind: 'cell', index: 0 }, text: '' });
+    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Restraint', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: { kind: 'cell', index: 0 }, text: '' });
     const skills = clone(t.skills), traits = clone(t.traits);
     const card = on(s, 'merc', t.id), b = pick(card, x => x.cmd.t === 'toPens');
     expect(b.id).toBe(`pb${idNum(t.id)}`);
     expect(pick(s, x => x.id === `pb${idNum(t.id)}`).cmd).toEqual({ t: 'toPens', unit: t.id });
     s = play(s, b);
     const c = findCaptive(s, t.id)!;
-    expect(c).toMatchObject({ captive: true, thrall: false, level: 1, xp: 0, skills, traits });
+    expect(c).toMatchObject({ captive: true, thrall: false, level: t.level, skills, traits });
+    expect(c.obedience).toMatchObject({ level: 1 }); // a thrall without one gains a fresh Obedience (D-1096: a captive's cap)
     expect(s.roster.thralls.some(x => x.id === t.id)).toBe(false);
     expect(s.base.buildings[QUARTERS]!.rooms[0]!.occupant).toBeNull();
     expect(s.roster.relics.find(r => r.id === 'r1')!.slot).toBeNull();

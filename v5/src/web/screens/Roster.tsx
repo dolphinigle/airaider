@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar } from '../../engine/index';
+import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -67,10 +67,10 @@ function Peek({ m }: { m: Merc }) {
 
 /** One unit's card. */
 function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; cs: Choice[]; send: Send }) {
-  const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id), lv = findChoice(cs, 'levelUp', c => c.unit === m.id);
+  const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const g = levelGate(s, m), xp = g.xp, mx = maxHp(m), job = jobOf(s, m.id);
   const stat = g.stat === 'Morale' ? '🙂' : '⛓';
-  const held = !lv && xp.full && g.need != null && g.blockedBy === 'morale' && !xp.frozen;
+  const held = xp.full && g.need != null && g.blockedBy === 'morale' && !xp.frozen;
   const jobName = job && (JOBS[job.building]?.length ?? 0) > 1 ? JOBS[job.building]?.[job.job]?.name : null;
   return (
     <div className="ro-card" data-testid="roster-card" data-unit={m.id}>
@@ -82,9 +82,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
       <SkillStars m={m} max={4} />
       <span className="ro-foot">
         {job && <span className="ro-job" {...tip([job.building, jobName])}><JobArt name={job.building} tier={s.base.buildings[job.building]?.tier ?? 1} /></span>}
-        <span className="ro-xp">{lv
-          ? <button type="button" className="ro-lv" data-testid="roster-lv" onClick={() => send(lv)} {...tip(['Level up', lv.label], { named: true })}>⤒ {m.level + 1}</button>
-          : held
+        <span className="ro-xp">{held
             ? <Chip size="sm" icon="🔒" n={`${num(g.morale)}/${num(g.need!)}`} tone="warn"
               tip={[`${stat} Lv ${m.level + 1} waits on ${g.stat}`, `needs ${num(g.need!)}, has ${num(g.morale)}`, `after this week ${num(g.projected)}`]} />
             : <Gauge size="sm" tone="xp" value={xp.need == null ? 1 : xp.xp} max={xp.need ?? 1}
@@ -106,7 +104,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
   const [fallen, setFallen] = useState(false);
   const ro = s.roster, away = new Set(awayIds(s));
   const pens = findChoice(cs, 'open', c => c.screen === 'pens'), held = ro.pens?.length ?? 0;
-  const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + m.xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
+  const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + xpBar(m).xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
   const sort = (xs: Merc[]): Merc[] => [...xs].sort((a, b) => { const x = val(a), y = val(b); return typeof x === 'string' ? x.localeCompare(String(y)) : (y as number) - x; });
   const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : ro.mercs;
   const units = [
@@ -143,7 +141,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
           })}
         </div>
       </Drawer>
-      <Rest cs={cs} send={send} handled={['open', 'levelUp']} />
+      <Rest cs={cs} send={send} handled={['open']} />
     </section>
   );
 }

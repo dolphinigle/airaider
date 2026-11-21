@@ -147,7 +147,6 @@ describe('params follow docs/design/balance.md', () => {
     expect(workW(20)).toBeCloseTo(7.65);
     const m = newGame({ seed: 1 }).roster.mercs.find(x => !x.traits.some(t => t.name === 'Temperate' || t.name === 'Greedy'))!;
     expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 11, 20, 33]); // balance.md: 2 × W × (1 + 0.06(L − 1)) (D-0526)
-    expect(P.roster.xpToNext.reduce((a, b) => a + b, 0)).toBe(7251); // D-0711: x 1.15 from Lv 2 (was 6,308)
   });
   it('D-1019: quest budgets follow (mercs x merc WP + the balanced pack / the Arsenal\'s E) x the multiplier, at the peg', () => {
     const s = newGame({ seed: 1 }), q = P.quest, wp = (L: number): number => P.base.wpBase + q.wpPerLevel * (L - 1); // no War Room Effectiveness, no Arsenal

@@ -1,0 +1,170 @@
+// D-1097, D-1098, D-1099 (docs/design/loot.md): the loot engine. The rarity odds (the cap, increased rarity on the six words, the base
+// odds fitted to the difficulties' thresholds), the box's increased rarity by star, the pull (fills its budget, nothing over what is
+// left, the third non-gold draw ends it, gold / goods / a Material / a box take all), the unlocks, the War Room's lean, Skill XP's star by
+// budget, a lootbox opened at once (a quest's on its node, a Prestige box rung's, a request's), and a request's half gold half loot pay.
+import { describe, expect, it } from 'vitest';
+import { P, newGame } from '../src/engine';
+import { boxRung, claimRungs, makeBuilding, rungAt } from '../src/engine/base';
+import { boxIr, drawTier, grantDrops, itemValue, loot, openBox, tierOdds, unitTicketValue, wordOdds, type LootOpts } from '../src/engine/loot';
+import { seedRng } from '../src/engine/rng';
+import { advanceRun } from '../src/engine/quest/run';
+import { dealBoard } from '../src/engine/contracts';
+import { clone } from '../src/engine/util';
+import type { Drop, GameEvent, GameState } from '../src/engine/types';
+
+const pct = (xs: number[]): number[] => xs.map(x => Math.round(x * 1000) / 10);
+const easy: Omit<LootOpts, 'level' | 'from'> = { cap: 5, ir: 0 };
+const opts = (o: Partial<LootOpts> = {}): LootOpts => ({ ...easy, level: 5, from: 'quest', ...o });
+const pulls = (s: GameState, n: number, budget: number, o: Partial<LootOpts> = {}): Drop[][] => Array.from({ length: n }, () => loot(s, budget, opts(o)).drops);
+
+describe('the rarity draw (D-1098 points 3 to 15)', () => {
+  it('the odds a draw by difficulty are the designer\'s: easy 61.9 / 27.7 / 10.4, medium 40.4 / 40.4 / 15.2 / 4.0, hard 30.3 x3 / 8.1 / 1.0, nightmare 24.2 x4 / 3.0 / 0.15', () => {
+    expect(pct(wordOdds(5, 0)).slice(0, 3)).toEqual([61.9, 27.7, 10.4]);
+    expect(pct(wordOdds(7, 0.5)).slice(0, 4)).toEqual([40.4, 40.4, 15.2, 4.1]);
+    expect(pct(wordOdds(9, 2)).slice(0, 5)).toEqual([30.3, 30.3, 30.3, 8.1, 1]);
+    const n = wordOdds(12, 8);
+    expect(pct(n).slice(0, 5)).toEqual([24.2, 24.2, 24.2, 24.2, 3]);
+    expect(n[5]! * 100).toBeCloseTo(0.148, 2);
+    for (const [cap, ir] of [[5, 0], [7, 0.5], [9, 2], [12, 8]]) {
+      const t = tierOdds(cap!, ir!);
+      expect(t.reduce((a, x) => a + x, 0)).toBeCloseTo(1, 9);
+      expect(t.slice(cap! + 1).every(x => x === 0)).toBe(true); // the cap
+    }
+  });
+  it('at a huge increased rarity every word up to the cap is even; the odds never rise with rarity', () => {
+    expect(pct(wordOdds(12, 1e9))).toEqual([16.7, 16.7, 16.7, 16.7, 16.7, 16.7]);
+    for (const ir of [0, 0.3, 1, 5, 40]) { const w = wordOdds(12, ir); for (let i = 1; i < 6; i++) expect(w[i]!).toBeLessThanOrEqual(w[i - 1]! + 1e-12); }
+  });
+  it('a box\'s increased rarity grows by the same factor a half star: +0% at 1★ to +5000% at 5★ (D-1098 point 21)', () => {
+    expect([1, 1.5, 2, 3, 4, 5].map(x => Math.round(boxIr(x) * 100))).toEqual([0, 63, 167, 614, 1808, 5000]);
+  });
+  it('drawTier follows the odds', () => {
+    const r = seedRng(3), n = 20000, got = Array(13).fill(0);
+    for (let i = 0; i < n; i++) got[drawTier(r, 5, 0)]++;
+    expect(got[0] / n).toBeCloseTo(tierOdds(5, 0)[0]!, 1);
+    expect(got.slice(6).every(x => x === 0)).toBe(true);
+  });
+});
+
+describe('the pull (loot.md "The pull")', () => {
+  it('fills its budget: the things and the gold add up to it within ±10% a draw; at most three things; nothing over the budget left', () => {
+    const s = newGame({ seed: 5 });
+    for (const budget of [20, 80, 300, 1200]) for (let i = 0; i < 200; i++) {
+      const p = loot(s, budget, opts({ cap: 9, ir: 2 })), total = p.drops.reduce((a, d) => a + d.value, 0) + p.gold;
+      expect(p.drops.length).toBeLessThanOrEqual(P.loot.draws);
+      expect(Math.abs(total - budget)).toBeLessThanOrEqual(budget * (Math.pow(1 + P.loot.variance, P.loot.draws) - 1) + 2);
+      expect(p.gold).toBeGreaterThanOrEqual(0);
+      for (const d of p.drops) expect(d.tier).toBeLessThanOrEqual(9);
+    }
+  });
+  it('a unit ticket\'s value is 10 + 22.5 x (star - 1); its rarity its star nudged (recruit +½ tier, captive +1)', () => {
+    expect([1, 1.5, 2, 3, 5].map(unitTicketValue)).toEqual([10, 21, 33, 55, 100]);
+    const s = newGame({ seed: 6 });
+    s.base.buildings.Prison = makeBuilding('Prison', 20);
+    for (const ds of pulls(s, 300, 400, { cap: 12, ir: 8 })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'material') {
+      expect(d.tier).toBe(Math.round((d.ticket.star - 1) * 2) + (d.ticket.kind === 'recruit' ? 1 : 2));
+      expect(d.value).toBe(unitTicketValue(d.ticket.star));
+    }
+  });
+  it('the unlocks: no captive before the Prison, no Material before the Forge (D-1099 point 7); items and boxes always', () => {
+    const s = newGame({ seed: 7 });
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test reads the unlock rule
+    const kinds = (ds: Drop[][]): Set<string> => new Set(ds.flat().map(d => (d.kind === 'ticket' ? d.ticket.kind : d.kind)));
+    const before = kinds(pulls(s, 400, 600, { cap: 12, ir: 8 }));
+    expect(before.has('captive')).toBe(false); expect(before.has('material')).toBe(false);
+    expect(before.has('item')).toBe(true); expect(before.has('box')).toBe(true);
+    s.base.buildings.Prison = makeBuilding('Prison', 20); s.base.buildings.Forge = makeBuilding('Forge', 21);
+    const after = kinds(pulls(s, 400, 600, { cap: 12, ir: 8 }));
+    expect(after.has('captive')).toBe(true); expect(after.has('material')).toBe(true);
+    P.loot.ticketWeights = tw;
+  });
+  it('a Material ticket takes all the budget left and carries it as its value; a box\'s worth is the budget left / 0.9', () => {
+    const s = newGame({ seed: 8 });
+    s.base.buildings.Forge = makeBuilding('Forge', 21);
+    const all = pulls(s, 600, 500, { cap: 12, ir: 8 }).flat();
+    const m = all.find(d => d.kind === 'ticket' && d.ticket.kind === 'material');
+    expect(m && m.kind === 'ticket' && Math.abs(m.ticket.value! - m.value) <= 1).toBe(true);
+    const b = all.find(d => d.kind === 'box');
+    expect(b && b.kind === 'box' && Math.abs(b.box.worth - b.value / 0.9) <= 1).toBe(true);
+  });
+  it('a Skill XP item takes the highest star that fits the budget left (D-1097 point 28)', () => {
+    const s = newGame({ seed: 9 });
+    for (const d of pulls(s, 400, 2000, { cap: 5, ir: 0 }).flat()) if (d.kind === 'item' && d.item.kind === 'skillXp') {
+      expect(d.value).toBe(itemValue(d.item));
+      expect(d.value).toBeLessThanOrEqual(2000 * 1.1 + 1);
+    }
+  });
+  it('a box\'s contents: no box (gold allowed, D-1099 point 20), capped at Mythic, the rest in gold; its best is the best content\'s tier', () => {
+    const s = newGame({ seed: 10 });
+    for (let i = 0; i < 100; i++) {
+      const b = openBox(s, 5, 2000, { level: 10, from: 'quest' });
+      expect(b.contents.some(d => d.kind === 'box')).toBe(false);
+      expect(b.best).toBe(Math.max(0, ...b.contents.map(d => d.tier)));
+      expect(b.contents.length).toBeLessThanOrEqual(P.loot.draws);
+    }
+  });
+  it('the War Room\'s lean adds weight to its row (D-1099 point 6)', () => {
+    const s = newGame({ seed: 11 }), n = (ds: Drop[][]): number => ds.flat().filter(d => d.kind === 'ticket' && d.ticket.kind === 'recruit').length;
+    const plain = n(pulls(clone(s), 600, 150)), leaned = n(pulls(clone(s), 600, 150, { lean: ['recruit'] }));
+    expect(leaned).toBeGreaterThan(plain);
+  });
+});
+
+describe('a lootbox is opened the moment it is won (D-1099 points 1, 8)', () => {
+  const boxDrop = (s: GameState, star: number, worth: number): Drop => ({ kind: 'box', box: openBox(s, star, worth, { level: 5, from: 'quest' }), value: worth, tier: 3 });
+  it('granted at once: its contents to the base, its gold paid, the box on this week\'s reveals with a box event', () => {
+    const s = newGame({ seed: 12 }), ev: GameEvent[] = [], d = boxDrop(s, 3, 400);
+    const items0 = s.inv?.stacks.length ?? 0, tickets0 = s.roster.tickets.length;
+    const gold = grantDrops(s, [d], ev);
+    expect(d.kind === 'box' && gold).toBe(d.kind === 'box' ? d.box.gold : 0);
+    expect(s.opened).toHaveLength(1);
+    expect(ev.some(e => e.t === 'box' && /LOOTBOX OPENS/.test(e.text))).toBe(true);
+    const got = (s.inv?.stacks.length ?? 0) - items0 + s.roster.tickets.length - tickets0;
+    expect(got).toBeGreaterThanOrEqual(0);
+  });
+  it('a quest\'s box opens on its node: its contents banked with the run, never held', () => {
+    const s = newGame({ seed: 13 }), q = clone(s.quest.board[0]!), m = s.roster.mercs[0]!;
+    q.mods = []; q.level = 1;
+    q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 5, drop: boxDrop(s, 2, 200) };
+    s.quest.run = { quest: q, squad: [m.id], at: 0, hp: { [m.id]: m.hp }, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [] };
+    const ev: GameEvent[] = [];
+    advanceRun(s, ev);
+    const run = s.quest.run!;
+    if (run.result === 'wipe') return; // a lost first fight banks nothing
+    expect(run.banked.boxes).toHaveLength(1);
+    expect(s.opened).toHaveLength(1);
+    expect(ev.some(e => e.t === 'box')).toBe(true);
+  });
+  it('a Prestige box rung pays its box between two ladder rungs, opened (D-1099 point 4)', () => {
+    const s = newGame({ seed: 14 }), b = boxRung(0)!;
+    expect(b.at).toBe(Math.round((rungAt(P.prestige.ladder.boxes[0]!.after) + rungAt(P.prestige.ladder.boxes[0]!.after + 1)) / 2));
+    s.base.prestige.held = b.at;
+    const ev: GameEvent[] = [];
+    claimRungs(s, ev);
+    expect(s.base.prestige.boxes).toBe(1);
+    expect(s.opened).toHaveLength(1);
+    expect(s.opened![0]!.star).toBe(b.star);
+    claimRungs(s, ev);
+    expect(s.base.prestige.boxes).toBe(1); // paid once
+  });
+});
+
+describe('a request pays half gold, half loot (D-1097 point 14)', () => {
+  it('a Contracts Office request stamps its pay when dealt: half its price in gold plus a loot pull on the other half', () => {
+    const s = newGame({ seed: 15 });
+    s.base.buildings['Contracts Office'] = makeBuilding('Contracts Office', 22);
+    let seen = 0;
+    for (let w = 0; w < 30; w++) {
+      dealBoard(s, []);
+      for (const o of s.contracts.offers) {
+        if (o.kind === 'loan') { expect(o.pay).toBeUndefined(); continue; }
+        if (!o.pay) continue;
+        seen++;
+        const total = o.pay.gold + o.pay.drops.reduce((a, d) => a + d.value, 0);
+        expect(o.pay.gold).toBeGreaterThanOrEqual(Math.round(o.price / 2));
+        expect(Math.abs(total - o.price)).toBeLessThanOrEqual(o.price / 2 * 0.34 + 2);
+      }
+    }
+    expect(seen).toBeGreaterThan(0);
+  });
+});

@@ -11,20 +11,20 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { buyWare, captiveSale, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, captiveMarketTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
-import { TARGET_KINDS, dropGoods, makeBoard, questGold, rewardText, targetingOpen } from './board';
+import { TARGET_KINDS, makeBoard, questGold, rewardText, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
-export { dropWords, questTier, rewardText, type SlotKind } from './board';
-export { easedNext, hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { dropWords, questTier, rewardText } from './board';
+export { easedNext, hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 
@@ -76,7 +76,7 @@ export function restClear(s: GameState, rest: QuestEstimate | null = restOfRun(s
 }
 
 export function newQuestState(): QuestState {
-  return { board: [], plan: { quest: null, squad: [] }, run: null, target: { kinds: [], good: null }, market: [], completed: 0 };
+  return { board: [], plan: { quest: null, squad: [] }, run: null, target: { kinds: [] }, market: [], completed: 0 };
 }
 
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
@@ -143,23 +143,14 @@ export function questChoices(s: GameState): Choice[] {
     sellables(s).filter(x => sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
   // D-1068: the Captive Market's candidate on its card: buy it (cmb, the buyWare command; no markup) or let it go (cmp)
-  if (s.phase === 'plan' && sc === 'building' && s.screen.id === CAPTIVE_MARKET && q.captiveSale && !q.captiveSale.sold) {
-    const w = q.captiveSale, o = wareOffer(s, w);
-    if (!o.why) out.push({ id: 'cmb', label: `Buy ${ticketShown(w.ticket!)} for ${o.price} gold (what it sells for)`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: 1 } });
-    out.push({ id: 'cmp', label: `Let ${ticketShown(w.ticket!)} go`, group: 'buy', cmd: { t: 'passCaptive' } });
-  }
-  // D-0305: War Room T2 targeting on its building card: tick reward kinds; with goods ticked, name one wanted good
+  // D-0305: War Room T2 targeting on its building card: tick reward kinds; D-1099 point 6: each ticked kind leans its loot row (x P.loot.leanMult, D-1099 point 17)
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
     const t = q.target;
     let n = 0;
     for (const k of TARGET_KINDS) {
       if (k === 'captive' && !pensOpen(s)) continue;   // D-0428: no captive drops before the pens stand
       const on = t.kinds.includes(k);
-      out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
-    }
-    if (t.kinds.includes('goods')) {
-      if (t.good) out.push({ id: `tg${++n}`, label: `Clear the wanted good (now ${t.good})`, group: 'target', cmd: { t: 'targetGood', good: null } });
-      for (const g of dropGoods(s)) if (g !== t.good) out.push({ id: `tg${++n}`, label: `Want ${g} next week`, group: 'target', cmd: { t: 'targetGood', good: g } });
+      out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board: more of them in the loot (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }
   }
   return out;
@@ -195,12 +186,10 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
     case 'target': {
       const ks = q.target.kinds.filter(k => k !== cmd.kind);
-      q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks, good: cmd.kind === 'goods' && !cmd.on ? null : q.target.good };
+      q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks };
       ev.push({ t: 'info', text: `War Room: ${KIND_LABEL[cmd.kind]} ${cmd.on ? 'ticked' : 'unticked'} for next week's board.` });
       return;
     }
-    case 'targetGood': q.target.good = cmd.good; ev.push({ t: 'info', text: cmd.good ? `War Room: next week's board carries ${cmd.good}.` : 'War Room: no wanted good.' }); return;
-    case 'passCaptive': if (q.captiveSale) { ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}: ${ticketShown(q.captiveSale.ticket!)} is let go.` }); delete q.captiveSale; } return; // D-1068
     case 'buyWare': if (!buyWare(s, cmd.ware, ev)) err(ev, 'Cannot buy that ware.'); return;
     case 'sell': if (!sellThing(s, cmd.kind, cmd.id, ev)) err(ev, 'That does not sell.'); return;
     default: err(ev, `quest: unknown command`);
@@ -217,7 +206,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   s.quest.plan = { quest: null, squad: [] };
   s.quest.board = makeBoard(s, last); // quests.md Open details: unpicked quests vanish; the board rerolls every week (an unsent standing nightmare stays)
   ev.push({ t: 'board', text: `Week ${s.week}: ${s.quest.board.length} quests on the board.` });
-  // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their quality star (roster's rows; the lean budget), not their count
+  // D-1095: a staffed Inn (output last week) gives a recruit ticket; its Effectiveness raises the ticket's rarity (D-1099 point 5), never the count
   if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
     for (let i = 0; i < P.quest.innRecruits; i++) {
       const t = innTicket(s), seek = innSeek(s); // D-0939: the notices' leans on every recruit, free
@@ -227,13 +216,14 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
       ev.push({ t: 'info', text: `The Inn${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(t)}.` });
     }
   }
-  // D-1068: a staffed Captive Market (output last week) puts one captive Stranger up for sale at its sale value; last week's goes
-  delete s.quest.captiveSale;
-  const sale = captiveSale(s);
-  if (sale) {
-    s.quest.captiveSale = sale;
+  // D-1095: a staffed Captive Market (output last week) gives a captive ticket, free, as the Inn does (its Effectiveness the ticket's rarity)
+  const ct = captiveMarketTicket(s);
+  if (ct) {
+    s.roster.tickets.push(ct);
+    prepareUnit(s, ct);
+    tally(s, 'unknown');
     const seek = lookFor(s, CAPTIVE_MARKET);
-    ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(sale.ticket!)} for sale, ${sale.price} gold.` });
+    ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(ct)}.` });
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
   // D-0406: Washed-Out Road halves the stall; the Travelling Merchant sets one up even with no Market, open to all

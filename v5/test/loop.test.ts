@@ -125,7 +125,7 @@ describe('loop.md checklist: the week', () => {
     expect(s.roster.fallen ?? []).toEqual([]);
   });
 
-  it('L16: below 0 gold no build, upgrade or Market buy (and no relic made) is listed or accepted; Prestige research and selling still are', () => {
+  it('L16: below 0 gold no build, upgrade or Market buy is listed or accepted; Prestige research and selling still are', () => {
     const s0 = newGame({ seed: 5 }), ev: GameEvent[] = [];
     s0.screen = { name: 'base' };
     s0.gold = 1e6;
@@ -138,9 +138,9 @@ describe('loop.md checklist: the week', () => {
     s0.base.buildings.Market = makeBuilding('Market', 10);
     s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];
     s0.quest.market = restockMarket(s0);
-    const mat = newMaterial(s0, 1, 1, 'x');
+    const mat = newMaterial(s0, 1, 10, 'x');
     s0.roster.materials.push(mat);
-    s0.roster.draft = { material: mat.id, type: firstType(mat), skill: null, stars: 1 }; // D-0427: the forge screen's picks
+    s0.roster.draft = { material: mat.id, relic: null, type: firstType(mat) }; // D-0427: the forge screen's order
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];
@@ -155,7 +155,7 @@ describe('loop.md checklist: the week', () => {
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
     expect(sent(on(debt, 'building', 'Farm'), 'buy')).toBe(true);
-    expect(forgeNote(debt)).toMatch(/in debt: nothing will be made/); // D-0802: the forge is no click; a week in debt makes nothing
+    expect(forgeNote(debt)).toBeNull(); // relics.md section 2: forging costs no gold (Claude's), so a week in debt still makes the relic
     expect(sent(on(debt, 'market'), 'buyWare')).toBe(true);
   });
 

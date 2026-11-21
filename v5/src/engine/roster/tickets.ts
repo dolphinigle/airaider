@@ -15,6 +15,8 @@ import {
 } from '../data';
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
+import { easyReward, unitTicketValue } from '../loot/table';
+import { valueStar } from './value';
 
 export const STRENGTHS: readonly Strength[] = ['guaranteed', 'nearSure', 'veryLikely', 'likely', 'probably', 'maybe'];
 /** The strengths a ticket's budget deals, in the order of a budget row's `strength` weights (D-0946: Likely is given only). */
@@ -169,39 +171,14 @@ export function unknownValue(star: number, level: number): number {
 /** A star's worth above a plain 1★ in R's steps (R(★)/R(1★) − 1): a lean's and a skill's worth (D-0466 item 4, D-0464 item 2). */
 export const starWorth = (star: number): number => Math.pow(P.quest.unknownValue.perHalfStar, (star - 1) * 2) - 1;
 
-/** A quality-star row's mean star (% for 1 / 1½ / 2 ...★): Σ (1 + ½k) × odds ÷ Σ odds (roster's rowMeanStar on one row). */
-const meanOfRow = (row: readonly number[]): number => {
-  const w = row.reduce((a, x) => a + x, 0);
-  return w > 0 ? row.reduce((a, x, k) => a + (1 + 0.5 * k) * x, 0) / w : 1;
-};
 /**
- * The designer (2026-11-20: "DERIVE recruit price -- it should be calculated from inn WP"): the Inn work at which the Inn's table
- * (P.quest.innRows, one row a P.quest.innRowPerOutput of work above 1) has `star` as its expected (mean) star. Between two rows the
- * mean moves linearly (starRow blends the odds linearly); past the last row the last row's step repeats (as starRow repeats it,
- * D-0668). Below the first row's mean: work 1, the first row (starRow clamps the steps at 0, the Inn's lowest row).
+ * A ticket's value. A recruit's or a captive's is its star's token worth (D-1094 points 9, 32 (4), 36d: 10 + 22.5 x (star - 1) gold,
+ * P.loot.ticketValue; cheap but rare). A Material's (relics.md section 5): the same star line + the value it carries (D-1096 point 28; a
+ * Material ticket with none, the loot half of an easy quest at its level, roster/value outsideValue). The Market price and a sale read it.
  */
-export function innWorkFor(star: number): number {
-  const rows = P.quest.innRows, means = rows.map(meanOfRow), last = means.length - 1;
-  let steps: number;
-  if (star <= means[0]! || last < 1) steps = 0;
-  else {
-    const i = means.findIndex((m, k) => k < last && star <= means[k + 1]!);
-    const k = i < 0 ? last - 1 : i, step = means[k + 1]! - means[k]!;
-    steps = k + (step > 0 ? (star - means[k]!) / step : 0);
-  }
-  return 1 + steps * P.quest.innRowPerOutput;
-}
-
-/**
- * A ticket's value. A recruit's (the designer, 2026-11-20: its worth from the Inn's work) is the Inn work whose mean star is its
- * star (innWorkFor) × P.base.wpToGold; a captive's, the recruit's peer, the same × P.captives.sell.mult (D-0428). A Material's
- * (D-0466 item 4, Claude's reading): R(★, L) + R(1★, L) × Σ chance × worth (a starred lean R(★)/R(1★) − 1, an unstarred one
- * P.tickets.unstarredWorth). The budget, the Market price and a sale read it.
- */
-export function ticketValue(t: Pick<Ticket, 'kind' | 'star' | 'level' | 'leans'>): number {
-  if (t.kind !== 'material') return Math.round(innWorkFor(t.star) * P.base.wpToGold * (t.kind === 'captive' ? P.captives.sell.mult : 1));
-  const extra = (t.leans ?? []).reduce((a, l) => a + leanChance(l) * (l.star != null ? starWorth(l.star) : P.tickets.unstarredWorth), 0);
-  return Math.round(unknownValue(t.star, t.level) + unknownValue(1, t.level) * extra);
+export function ticketValue(t: Pick<Ticket, 'kind' | 'star' | 'level' | 'leans' | 'value'>): number {
+  if (t.kind !== 'material') return unitTicketValue(t.star);
+  return Math.round(unitTicketValue(t.star) + (t.value ?? Math.round(easyReward(t.level) / 2)));
 }
 /** A plain ticket's value (no leans, a Material at 1★): the least a drop of that kind can cost. */
 export const plainTicketValue = (kind: TicketKind, level: number): number => ticketValue({ kind, star: 1, level, leans: [] });
@@ -245,7 +222,7 @@ export const strengthText = (k: Strength): string => `${STRENGTH_WORD[k]} (${Mat
 export function leanTip(l: Lean | LeanResult, material = false): string[] {
   const out = [`${leanGroupLabel(l)}: ${leanLabel(l)}${l.star != null ? `, ${STAR_NUM(l.star)} or better` : ''}`, strengthText(l.strength)];
   if (!('hit' in l)) return out;
-  if (material && l.star == null) out.push(l.kind === 'Type' ? 'For the forge: this Type costs less by its strength' : 'For the forge: naming this Skill is cheaper by its strength');
+  if (material && l.kind === 'Type') out.push('For the forge: a Type it suits (the Forge orders it first)');
   else if (l.hit) out.push(`Hit${l.got != null ? `: landed ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ', above the floor' : ', on the floor'}` : ''}`);
   else out.push(`Missed${l.got != null && l.star != null && l.got >= l.star ? ', but the free rolls gave it anyway' : ''}`);
   return out;
@@ -256,9 +233,9 @@ export const leanText = (l: Lean): string => `${STRENGTH_WORD[l.strength]} ${lea
 export const leanChipText = (l: Lean): string => `${STRENGTH_GLYPH[l.strength]} ${leanText(l)} ${leanIcon(l)}`;
 /** A ticket's leans in one line: "● Guaranteed 4★ Doctor 🩺 · ◕ Probably 3★ Two-handed 🪓"; a plain one says so. */
 export const leansText = (ls: readonly Lean[] | undefined): string => (ls?.length ? ls.map(leanChipText).join(' · ') : 'no leans (everything rolls free)');
-/** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no"; a Material's Type and Skill leans keep their strength for the forge. */
+/** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no"; a Material's Type lean names a Type it suits. */
 export function leanResultText(l: LeanResult, material = false): string {
-  if (material && l.star == null) return `${leanChipText(l)} (for the forge)`;
+  if (material && l.kind === 'Type') return `${leanChipText(l)} (for the forge)`;
   if (!l.hit) return `${leanChipText(l)}: no${l.got != null && l.star != null && l.got >= l.star ? ` (rolled ${STAR_NUM(l.got)} anyway)` : ''}`;
   return `${leanChipText(l)}: yes${l.got != null ? `, ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ' (above the floor)' : ''}` : ''}`;
 }
@@ -267,9 +244,10 @@ export const leanResultsText = (ls: readonly LeanResult[] | undefined, material 
   ls?.length ? ls.map(l => leanResultText(l, material)).join(' · ') : 'no leans';
 /** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
 /** Where an Unknown came from, in words for both UIs ("from the Forge"). */
-export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', forge: 'the Forge', captiveMarket: 'the Captive Market' };
+export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', forge: 'the Forge', captiveMarket: 'the Captive Market', contract: 'a request' };
 export const ticketFrom = (t: Pick<Ticket, 'from'>): string => TICKET_FROM[t.from] ?? t.from;
-export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'>): string => `${t.text} [${leansText(t.leans)}]`;
+export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'> & Partial<Pick<Ticket, 'kind' | 'value'>>): string =>
+  `${t.text}${t.kind === 'material' && t.value != null ? ` (Value ${STAR_NUM(valueStar(t.value))}, ${t.value} gold)` : ''} [${leansText(t.leans)}]`; // relics.md section 1: a Material's Value shows on its ticket
 /**
  * X2 (D-0467): a ticket's flavor line alone, the words after its kind and star prefix ("Stranger 2★: "), shown in italics under
  * the chips. The template line names only Guaranteed leans and the AI's line writes around the given leans, so it never carries a fact the chips lack.

@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, SKILL_ATTR, isBattleSkill, type SkillName } from '../../engine/data';
-import { P, supported, attackOf, jobWho, lockText, bestSkill, canLevelUp, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, xpToNext, starRarity, skillXpGroups, skillXpText } from '../../engine/index';
+import { P, supported, attackOf, jobWho, lockText, bestSkill, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, starRarity, skillXpGroups, skillXpText } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
 export type Render = (s: GameState, view?: string[]) => string[];
@@ -30,10 +30,10 @@ export function gateText(s: GameState, m: Merc): string {
 }
 
 /** A grouped merc summary with all skills in two columns (D-0337, D-0338). */
-/** D-0390: the XP bar's state in a word: LEVEL UP (click ready), HELD (bar full, Morale/Terror short), STOPPED (earned above support). */
+/** D-0390: the XP bar's state in a word: HELD (bar full, Morale/Terror short), STOPPED (earned above support). */
 export function xpTag(m: Merc): string {
   const b = xpBar(m);
-  return b.frozen ? ' STOPPED' : b.blocked ? ' FULL, HELD' : canLevelUp(m) ? ' LEVEL UP' : '';
+  return b.frozen ? ' STOPPED' : b.blocked ? ' FULL, HELD' : '';
 }
 
 export function mercLine(s: GameState, m: Merc, n?: number): string {
@@ -44,5 +44,5 @@ export function mercLine(s: GameState, m: Merc, n?: number): string {
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(40)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
-  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} ${starRarity(unitStar(m))} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${moraleArrowText(m.morale, levelGate(s, m).projected)} (cap Lv${supported(m)})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? `${JOBS[job.b.name]!.length > 1 || JOBS[job.b.name]![job.i]!.kind === 'warden' ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name} (${jobWho(JOBS[job.b.name]![job.i]!).text})` : 'no Job'}${lockText(s, m.id) ? ` · ${lockText(s, m.id).toUpperCase().slice(0, 6)}${lockText(s, m.id).slice(6)}` : ''}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
+  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} ${starRarity(unitStar(m))} Lv${m.level} XP ${Math.round(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${moraleArrowText(m.morale, levelGate(s, m).projected)} (cap Lv${supported(m)})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? `${JOBS[job.b.name]!.length > 1 || JOBS[job.b.name]![job.i]!.kind === 'warden' ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name} (${jobWho(JOBS[job.b.name]![job.i]!).text})` : 'no Job'}${lockText(s, m.id) ? ` · ${lockText(s, m.id).toUpperCase().slice(0, 6)}${lockText(s, m.id).slice(6)}` : ''}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

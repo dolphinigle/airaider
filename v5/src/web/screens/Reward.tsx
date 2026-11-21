@@ -9,7 +9,11 @@ import { useEffect, useState } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE } from '../../engine/index';
+import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, type Lootbox } from '../../engine/index';
+import { starNum } from '../icons';
+
+/** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
+const boxLines = (b: Lootbox): string[] => [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold`] : [])];
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
@@ -59,6 +63,8 @@ function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
       <span className="k-chip lg t-gold rw-gold" role="img" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>
       {po && Math.abs(po.cha - 1) > 1e-6 && <span data-testid="reward-cha"><Chip size="sm" icon="💖" text={`CHA × ${po.cha.toFixed(2)}`} tone={po.cha >= 1 ? 'ok' : 'bad'} tip={["The squad's CHA and traits", `× ${po.cha.toFixed(2)} on the gold`]} /></span>}
       {Object.entries(run.banked.goods).map(([g, n]) => <span key={g} data-testid="reward-pay-good" data-good={g}><Chip icon={<GoodIcon good={g} />} n={n} text={g} tip={[`${n} ${g}`, 'part of the reward: a build material']} /></span>)}
+      {(run.banked.items ?? []).map((it, i) => <span key={`it${i}`} data-testid="reward-item"><Chip icon="🧪" text={itemName(it)} tip={[itemLabel(it), itemText(it), 'part of the reward: a consumable, in the Inventory']} /> <span className={`rar rar-${rarityColor(it)}`}>{rarityWord(it)}</span></span>)}
+      {(run.banked.boxes ?? []).map((b, i) => <span key={`bx${i}`} data-testid="reward-box"><Chip icon="🎁" text={`${starNum(b.star)} lootbox opened`} tip={['A lootbox, opened on the way', ...boxLines(b)]} /></span>)}
       {run.banked.tickets.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} rare={rare.has(t.id)} />)}
       {more && waiting.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} />)}
       {waiting.length > 0 && <span data-testid="waiting"><Chip icon="🎴" n={waiting.length} text={more ? 'waiting ▴' : 'more waiting ▸'} onClick={() => setMore(x => !x)}
@@ -124,7 +130,6 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   useSpeakOnShow(m, say ? faceKey(run.result === 'win' ? 'happy' : 'serious') : null, `${id}:${say}`); // D-0785
   const badges: BadgeSpec[] = [
     ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
-    ...(m && !dead && canLevelUp(m) ? [{ kind: 'level' as const, tip: ['Can level up'] }] : []),
   ];
   const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
   return (

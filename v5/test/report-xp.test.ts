@@ -3,7 +3,7 @@
 // (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
 // on a replay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, jobOf, newGame, reportTalk, rungsPaid, skillCap, skillXpGroups, skillXpText, skillXpView, standingAt, step, supportLevel, weekNotes, xpToNext } from '../src/engine';
+import { P, choices, jobOf, newGame, reportTalk, rungsPaid, skillCap, skillXpGroups, skillXpNeed, skillXpText, skillXpView, standingAt, step, supportLevel, weekNotes, xpBar } from '../src/engine';
 import { gainSkillXp, weeklyXp } from '../src/engine/roster';
 import type { SkillName } from '../src/engine/data';
 import { reportPrompt } from '../src/ai/prompts/report';
@@ -28,28 +28,26 @@ describe('report XP (D-0540)', () => {
   const s0 = planAt(3);
   const resolve = (s: GameState): GameState => { resolveWeek(s, [], []); return s; };
 
-  it('records each unit\'s XP change, its bar and what it did', () => {
-    const s = clone(s0);
-    for (const m of [...s.roster.mercs, ...s.roster.thralls]) m.xp = 0; // an empty bar: the week's gain shows (the auto-played fixture may hold full bars)
-    const before = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.xp]));
-    resolve(s);
+  it('records each unit\'s skill XP this week, its top skill\'s bar and what it did (D-1094 point 33)', () => {
+    const s = clone(s0), ev: GameEvent[] = [];
+    resolveWeek(s, [], ev);
     const xp = s.report!.xp!;
     for (const m of [...s.roster.mercs, ...s.roster.thralls]) {
-      const x = xp[m.id]!;
-      if (!x.leveled) expect(x.got).toBe(m.xp - before.get(m.id)!); // D-0544: a level-up spends the bar after the gain
-      expect([x.before, x.after]).toEqual([before.get(m.id)!, m.xp]);
-      expect(x.need).toBe(xpToNext(m));
+      const x = xp[m.id]!, bar = xpBar(m);
+      expect(x.after).toBe(bar.xp);
+      expect(x.need).toBe(bar.need);
+      const got = ev.filter(e => e.t === 'skillXp' && e.unit === m.id).reduce((a, e) => a + (e as { gained: number }).gained, 0);
+      expect(x.got).toBe(Math.round(got));
     }
     expect(Object.values(xp).some(x => x.got > 0)).toBe(true);
     for (const w of s.report!.work) expect(['work', 'lesson', 'patient']).toContain(xp[w.unit]!.did);
   });
 
-  it('a full bar and a frozen bar gain 0', () => {
-    const s = clone(s0), [a, b] = s.roster.mercs as [typeof s.roster.mercs[0], typeof s.roster.mercs[0]];
-    a.xp = xpToNext(a) * P.roster.xpBank;            // the bar holds one full bar and takes no more (D-0390)
-    b.level = 12; b.morale = 0; b.xp = 0;            // earned above what Morale supports: frozen (E-0241: Lv 12 needs Morale 35, beyond any week-3 base; at Lv 4 a week-3 Tavern supported it)
+  it('a frozen unit (every skill earned above what Morale supports) gains 0', () => {
+    const s = clone(s0), b = s.roster.mercs[1]!;
+    for (const k of Object.keys(b.skills)) b.skills[k as SkillName]!.level = 12; // E-0241: Lv 12 needs Morale 35, beyond any week-3 base
+    b.level = 12; b.morale = 0;
     resolve(s);
-    expect(s.report!.xp![a.id]!.got).toBe(0);
     expect(s.report!.xp![b.id]!.got).toBe(0);
     expect(s.report!.notes!.some(n => n.unit === b.id && n.kind === 'held')).toBe(false); // frozen, not a full bar held (D-0607 speaks of the full one)
   });
@@ -65,13 +63,15 @@ describe('report XP (D-0540)', () => {
     expect(new Set(r1.map(n => n.unit)).size).toBe(r1.length);
   });
 
-  it('a bar newly full this week levels at once and is about the level-up (D-0544)', () => {
-    const s = clone(s0), m = s.roster.mercs.find(x => jobOf(s, x.id))!;
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Food Morale counts (D-0495: unstaffed serves) so Morale is not under 0 whatever the fixture's play built
-    m.level = 1; m.xp = xpToNext(m) - 1;            // Lv 2 needs no Morale (P.morale.forLevel[2] is 0)
+  it('a Job skill that passes the rest this week levels the unit at once and is about the level-up (D-1094 point 33)', () => {
+    const s = clone(s0), m = s.roster.mercs.find(x => { const j = jobOf(s, x.id), k = j && JOBS[j.building]?.[j.job]?.skill; return !!k && !!x.skills[k]; })!;
+    const j = jobOf(s, m.id)!, k = JOBS[j.building]![j.job]!.skill!;
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0 (Lv 2 needs no Morale)
+    for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
+    m.level = 1; m.skills[k]!.xp = skillXpNeed(1) - 0.01;
     resolve(s);
     const x = s.report!.xp![m.id]!;
-    expect(x.got).toBeGreaterThan(0);
+    expect(x.got).toBeGreaterThanOrEqual(0);
     expect(x.leveled).toEqual({ from: 1, to: 2 });
     expect(s.report!.notes!.map(c => c.unit)).toContain(m.id);
   });
@@ -92,8 +92,10 @@ describe('report skill level-ups (D-0543)', () => {
   it('a skill one XP short levels up and is in the report, its comment and the text report', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
-    m.level = Math.max(m.level, 2); m.xp = 0; sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = P.roster.skillXpToNext[1]! - 1;
-    for (const o of s.roster.mercs) if (o.id !== m.id) { o.xp = 0; for (const v of Object.values(o.skills)) v!.xp = 0; } // nobody else levels up at End week (D-0544): level-ups outrank skill-ups for the comments, and one skill-up comment is taken
+    sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = skillXpNeed(1) - 0.01;
+    const other = (Object.keys(m.skills) as SkillName[]).find(x => x !== skill)!; m.skills[other]!.level = Math.max(2, m.skills[other]!.level); // its top skill stays above: no level-up, only the skill-up
+    m.level = Math.max(...Object.values(m.skills).map(v => v!.level));
+    for (const o of s.roster.mercs) if (o.id !== m.id) for (const v of Object.values(o.skills)) v!.xp = 0; // nobody else levels up at End week: level-ups outrank skill-ups for the comments, and one skill-up comment is taken
     s.events.active = []; // no event this week: an event's comment outranks a skill-up (the fixture's week 3 moved with D-0804's dice)
     resolveWeek(s, [], []);
     expect(sk.level).toBe(2);
@@ -107,7 +109,7 @@ describe('report skill level-ups (D-0543)', () => {
 
   it('a skill Morale holds does not level and is not in the report', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
-    m.level = 12; m.xp = 0; sk.level = 9; sk.star = Math.max(sk.star, 5); sk.xp = P.roster.skillXpToNext[9]! - 1;
+    m.level = 12; sk.level = 9; sk.star = Math.max(sk.star, 5); sk.xp = skillXpNeed(9) - 1;
     resolveWeek(s, [], []);
     expect(skillCap(m)).toBeLessThanOrEqual(9);      // a week-3 base's Morale supports no more than Lv 9 (P.morale.forLevel[10] is 18; E-0241: was Lv 3 at 2.5, which a week-3 Tavern now reaches)
     expect(sk.level).toBe(9);
@@ -119,7 +121,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
   /** week 3 resolved with every bar empty (no level-ups), then a won quest put back as `away`'s run: its finds, its gold */
   const questWeek = (gold: number, past: number) => {
     const s = clone(planAt(3));
-    for (const m of s.roster.mercs) m.xp = 0;
+    for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0; // every bar empty: nobody held
     resolveWeek(s, [], []);
     const squad = s.roster.mercs.slice(0, 2).map(m => m.id);
     const ticket = { id: 'tq', kind: 'recruit' as const, star: 3, level: 3, leans: [], text: 'Stranger (recruit) ★★★: a drifter', from: 'quest' as const, week: s.week };
@@ -141,7 +143,9 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
 
   it('a held merc always speaks, first, on top of the week\'s other two or three (D-0607)', () => {
     const { s, squad } = questWeek(300, 100), h = s.roster.mercs[s.roster.mercs.length - 1]!;
-    h.level = 9; h.morale = 0; h.xp = xpToNext(h);           // a full bar Morale holds: Lv 10 needs far more
+    const hk = (Object.keys(h.skills) as SkillName[])[0]!;
+    for (const v of Object.values(h.skills)) v!.level = 1;
+    h.morale = 0; h.moraleLevel = 2; h.skills[hk]!.level = 2; h.skills[hk]!.xp = skillXpNeed(2); h.level = 2; // a full bar Morale holds: Lv 3 needs more than 0
     s.report!.notes = weekNotes(s, s.report!, squad, []);
     const notes = s.report!.notes;
     expect(notes[0]).toMatchObject({ unit: h.id, kind: 'held', why: 'wanted to level up but Morale is too low' });
@@ -165,7 +169,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     const { s } = questWeek(300, 100), ms = s.roster.mercs;
     if (ms.length < 4) throw new Error('fixture: four mercs wanted');
     const need = P.morale.forLevel[10]!;
-    ms.forEach((h, i) => { h.level = 9; h.morale = need - 1 - i; h.xp = xpToNext(h); }); // every merc held: one speaks of it, the rest are on the red line
+    ms.forEach((h, i) => { h.level = 9; h.morale = need - 1 - i; }); // every merc held: one speaks of it, the rest are on the red line
     s.roster.fallen.push({ id: 'gone', name: 'Old Bram', week: s.week, cause: 'injury' } as never);
     const notes = weekNotes(s, s.report!, [], []); // nobody away: the whole company speaks of it
     const mourners = notes.filter(n => n.kind === 'death');
@@ -177,7 +181,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     const { s, squad } = questWeek(300, 100), hs = s.roster.mercs.slice(0, 4);
     if (hs.length < 4) throw new Error('fixture: four mercs wanted');
     const need = P.morale.forLevel[10]!;
-    hs.forEach((h, i) => { h.level = 9; h.morale = need - 1 - i; h.xp = xpToNext(h); }); // hs[0] is the closest, hs[3] the farthest
+    hs.forEach((h, i) => { h.level = 9; h.morale = need - 1 - i; }); // hs[0] is the closest, hs[3] the farthest
     s.report!.notes = weekNotes(s, s.report!, squad, []);
     const notes = s.report!.notes, held = notes.filter(n => n.kind === 'held');
     expect(held.map(n => n.unit)).toEqual([hs[0]!.id]);
@@ -214,7 +218,7 @@ describe('the report\'s one dialogue section (D-0590, D-0600)', () => {
 
 describe('D-0629, D-0630: more to talk about at the end of the week', () => {
   /** week 3 resolved, no quest, every bar empty: a plain week to add one thing to */
-  const plainWeek = (): GameState => { const s = clone(planAt(3)); for (const m of s.roster.mercs) m.xp = 0; resolveWeek(s, [], []); if (s.events) s.events.active = []; return s; };
+  const plainWeek = (): GameState => { const s = clone(planAt(3)); resolveWeek(s, [], []); if (s.events) s.events.active = []; return s; };
   const kinds = (s: GameState, evs: Parameters<typeof weekNotes>[3] = []) => weekNotes(s, s.report!, [], evs);
   const one = (s: GameState, kind: string, evs: Parameters<typeof weekNotes>[3] = []) => kinds(s, evs).find(n => n.kind === kind);
   it('a shortage, a good about to run out, a finished request, the week\'s event and the season each make a note', () => {
@@ -232,7 +236,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
   });
   it('a rare relic forged, a rare find at the Inn, and a newcomer with how talented it is', () => {
     let s = plainWeek();
-    s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Tool', star: 4, level: 5, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
+    s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Tool', star: 4, value: 0, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
     expect(one(s, 'forged')).toMatchObject({ why: 'saw a fine tool forged, Moon Pick', unit: s.roster.mercs[0]!.id });
     s = plainWeek();
     s.roster.tickets.push({ id: 'ti', kind: 'captive', star: 4.5, level: 3, leans: [], text: 'Stranger (captive): x', from: 'inn', week: s.report!.week });
@@ -281,13 +285,13 @@ describe('skill XP by source (D-1020)', () => {
     const ev: GameEvent[] = [];
     weeklyXp(s, [], true, ev);
     const mine = ofKind(ev, 'skillXp').filter(e => e.unit === m.id);
-    expect(mine.map(e => [e.skill, e.why])).toEqual([[fight, 'fight'], [fight, 'fight'], [work, 'check']]);
+    expect(mine.map(e => [e.skill, e.why])).toEqual([[fight, 'fight'], [work, 'check']]); // D-1094 point 36c: the quest's XP split over the skills it used
     expect(mine.every(e => e.gained > 0)).toBe(true);
   });
 
   it('the report sums a unit\'s gains per skill, with the sources, and the CLI and the view say it', () => {
     const s = clone(s0);
-    for (const m of s.roster.mercs) { m.xp = 0; for (const v of Object.values(m.skills)) v!.xp = 0; }
+    for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50;
     resolveWeek(s, [], []);
     const rows = s.report!.skillXp!, worked = s.report!.work.filter(w => rows.some(r => r.unit === w.unit));
@@ -301,16 +305,16 @@ describe('skill XP by source (D-1020)', () => {
     expect(text).toContain(`${g.name} (`);
   });
 
-  it('a gain that comes to nothing says why: a frozen skill, a full bar at the unit\'s level; never "at cap"', () => {
+  it('a gain that comes to nothing says why: a frozen skill, a full bar Morale holds; never "at cap"', () => {
     const s = clone(s0), [a, b] = s.roster.mercs as [Merc, Merc], k = (Object.keys(a.skills) as SkillName[])[0]!, kb = (Object.keys(b.skills) as SkillName[])[0]!;
     a.level = 12; a.morale = 0; a.skills[k]!.level = 11; a.skills[k]!.xp = 0;   // above what Morale supports: no XP (D-0390)
-    b.level = 2; b.morale = 99; b.skills[kb]!.level = 2; b.skills[kb]!.xp = P.roster.skillXpToNext[2]! * P.roster.xpBank; // at the unit's level, the bar full
+    b.morale = 0; b.skills[kb]!.level = 2; b.skills[kb]!.xp = skillXpNeed(2) * P.roster.xpBank; // at what Morale supports (Lv 2), the bar full
     const ev: GameEvent[] = [];
     gainSkillXp(a, k, 10, ev, 'work'); gainSkillXp(b, kb, 10, ev, 'fight');
     const [ea, eb] = ofKind(ev, 'skillXp');
     expect(ea).toMatchObject({ gained: 0, why: 'work' });
     expect(ea!.stop).toMatch(/^Morale supports Lv \d+$/);
-    expect(eb).toMatchObject({ gained: 0, stop: `bar full, waits for ${b.name}'s Lv 3` });
+    expect(eb).toMatchObject({ gained: 0, stop: 'bar full, Morale supports Lv 2' });
     const v = skillXpView({ unit: a.id, skill: k, gained: 0, from: 11, level: 11, xp: 0, need: 60, why: { work: 1 }, stop: ea!.stop });
     expect(skillXpText(v)).toMatch(new RegExp(`^${k} no XP \\(work\\) \\[Morale supports Lv \\d+\\]$`));
     for (const e of ofKind(ev, 'skillXp')) expect(e.text).not.toMatch(/at cap/);

@@ -10,7 +10,7 @@ import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, levelsLost, levelsLostAt, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
   manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, pastCapText, rungAt, runHomeWork, syncOver, treeOf,
 } from '../src/engine/base';
-import { YARD, canLevelUp, effLevel, newMerc, supportLevel, trainedLevel, workingLevel, xpBar, xpToNext } from '../src/engine/roster';
+import { YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
 import { WARD_NODE } from '../src/engine/base';
 import { resolveWeek } from '../src/engine/week';
 import { header, renderScreen } from '../src/cli/screen';
@@ -41,7 +41,7 @@ const on = (s: GameState, name: GameState['screen']['name']): GameState => { s.s
 const has = (s: GameState, pred: (c: Choice) => boolean): Choice | undefined => choices(s).find(pred);
 /** A unit at Lv 12 whose Morale supports Lv 12 (P.morale.forLevel[12]), every skill at 12. */
 function strong(m: Merc): Merc {
-  m.level = 12; m.morale = P.morale.forLevel[12]!; m.moraleLevel = 12; m.xp = 0;
+  m.level = 12; m.morale = P.morale.forLevel[12]!; m.moraleLevel = 12;
   for (const k of Object.values(m.skills)) if (k) k.level = 12;
   return m;
 }
@@ -170,13 +170,14 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
     expect(effLevel(u, k)).toBeLessThan(eff0);
     expect(xpBar(u).frozen).toBe(true);
     expect(xpBar(u).why).toBe(`XP stops: Morale ${P.morale.forLevel[12]} supports Lv 6 (6 fewer: over the manpower limit), below Lv 12`);
-    // the click: full XP and Lv 7's Morale, but over the limit Lv 7 needs Lv 13's Morale
+    // a full top-skill bar and Lv 7's Morale, but over the limit Lv 7 needs Lv 13's Morale (D-1094 point 33: the level follows the skill)
     const v = structuredClone(u); // the penalty rides on the copy (over 6)
-    v.level = 6; v.xp = xpToNext(v); v.morale = P.morale.forLevel[7]!;
-    expect(canLevelUp(v)).toBe(false);
+    for (const sk of Object.values(v.skills)) if (sk) { sk.level = 6; sk.xp = 0; }
+    v.level = 6; Object.values(v.skills)[0]!.xp = skillXpNeed(6); v.morale = P.morale.forLevel[7]!;
+    expect(xpBar(v).blocked).toBe(true);
     expect(xpBar(v).needMorale).toBe(P.morale.forLevel[13]);
     v.morale = P.morale.forLevel[13]!;
-    expect(canLevelUp(v)).toBe(true);
+    expect(xpBar(v).blocked).toBe(false);
     // a rung paid: the limit rises to 9.2, the penalty ends at once
     const paid = structuredClone(over); paid.base.prestige.rungs = 3;
     const back = step(paid, choices(paid).find(c => c.cmd.t === 'open')!.cmd).state; // any listed command: the next step reads the new limit
@@ -289,8 +290,8 @@ describe('Thrall masters and the mercs-only Jobs', () => {
     expect(ev.some(e => e.t === 'error')).toBe(true);
     expect(s.base.buildings[TC]!.jobs[0]!.workers).toEqual([]);
   });
-  it('D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers take mercs only; a thrall cannot, a merc can', () => {
-    const named: [string, string][] = [['Inn', 'Recruiter'], ['Market', 'Trader'], ['Contracts Office', 'Broker'], ['Guild Hall', 'Steward'], ['Training Ground', 'Trainer'], ['Training Pit', 'Trainer']];
+  it('D-0845: the Recruiter, the Trader, the Steward and both Trainers take mercs only; a thrall cannot, a merc can (the Broker went with D-1096 point 38)', () => {
+    const named: [string, string][] = [['Inn', 'Recruiter'], ['Market', 'Trader'], ['Guild Hall', 'Steward'], ['Training Ground', 'Trainer'], ['Training Pit', 'Trainer']];
     const s = game();
     const [t] = thralls(s, 1), m = s.roster.mercs[0]!;
     for (const [b, name] of named) {
@@ -300,8 +301,7 @@ describe('Thrall masters and the mercs-only Jobs', () => {
       expect(canWork(t!, j), `${b}/${name}`).toBe(false);
       expect(canWork(m, j), `${b}/${name}`).toBe(true);
     }
-    // the rest stay as they were: the Pit's Trainee thralls only, a plain worker Job open to both
-    expect(JOBS['Training Pit']!.find(x => x.name === 'Trainee')!.who).toBe('thrall');
+    // a plain worker Job open to both
     expect(JOBS['Work Yard']![0]!.who).toBe('any');
   });
 });

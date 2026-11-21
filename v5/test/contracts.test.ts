@@ -1,15 +1,15 @@
-// D-0405, D-0409: the Contracts Office board (Supply, Merc loan, Relic buyer), the Broker Job, and the Week plan view.
+// D-0405, D-0409: the Contracts Office board (Supply, Merc loan; the Relic buyer went to the Broker's Hall, D-1096 point 8), with no Job (D-1096 point 38), and the Week plan view.
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, buildingWp, evictUnit, lessonFor, makeBuilding, runHomeWork, stallGold, treeOf } from '../src/engine/base';
-import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanedOut, brokerGold, effTarget, officePay, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
-import { baseLevel, unknownValue } from '../src/engine/roster';
+import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanedOut, effTarget, officePay, payRule, resolveContracts, supplyUnit } from '../src/engine/contracts';
+import { baseLevel } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
-import type { Choice, GameEvent, GameState, LoanOffer, Merc, Relic, RelicOffer, SupplyOffer } from '../src/engine/types';
+import type { Choice, GameEvent, GameState, LoanOffer, Merc, SupplyOffer } from '../src/engine/types';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
 // (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
@@ -20,17 +20,15 @@ type Skill = keyof Merc['skills'];
 
 /** A tier-3 office (three offers of every kind, D-0644) */
 const tier = (s: GameState, t: number): void => { const b = s.base.buildings[OFFICE]!; for (let k = 2; k <= 4; k++) if (k <= t) b.nodes[`t${k}`] = 1; else delete b.nodes[`t${k}`]; b.tier = t as typeof b.tier; };
-/** A game with a tier-3 Contracts Office (D-0644: three offers of every kind) whose Broker (mercs[0], Negotiation 3) worked last week, and a freshly dealt board. */
+/** A game with a tier-3 Contracts Office (D-0644: three offers of every kind; no Job, D-1096 point 38) and a freshly dealt board; `broker` is mercs[0] (Negotiation 3). */
 function office(seed = 5, deal = true): { s: GameState; broker: Merc; a: Merc; b: Merc } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
   s.base.buildings[OFFICE] = makeBuilding(OFFICE, 9);
   tier(s, 3);
   const [broker, a, b] = s.roster.mercs as [Merc, Merc, Merc];
-  for (const m of [broker, a, b]) { m.level = 12; m.morale = 1e9; m.moraleLevel = 12; m.xp = 0; }
+  for (const m of [broker, a, b]) { m.level = 12; m.morale = 1e9; m.moraleLevel = 12; }
   broker.skills.Negotiation = { star: 3, level: 3, xp: 0 };
-  s.base.buildings[OFFICE]!.jobs[0]!.workers = [broker.id];
-  s.base.output[OFFICE] = 1.5; // the Broker worked last week
   s.stock = { wood: 40, planks: 12 };
   if (deal) { s.week = 4; dealBoard(s, []); }
   return { s, broker, a, b };
@@ -40,15 +38,14 @@ const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd);
 const open = (s: GameState, screen: string): GameState => play(s, pick(s, c => c.cmd.t === 'open' && c.cmd.screen === screen && !c.cmd.id));
 const week = (s: GameState, away: string[] = []): GameState => { const c = JSON.parse(JSON.stringify(s)) as GameState; resolveWeek(c, away, []); return c; };
 /** Replace the board with one hand-made offer so a rule is tested on its own. */
-const board = (s: GameState, ...offers: (SupplyOffer | LoanOffer | RelicOffer)[]): void => { s.contracts.offers = offers; s.contracts.closed = ''; };
+const board = (s: GameState, ...offers: (SupplyOffer | LoanOffer)[]): void => { s.contracts.offers = offers; s.contracts.closed = ''; };
 const supply = (o: Partial<SupplyOffer> = {}): SupplyOffer => ({ id: 'o901', kind: 'supply', status: 'open', client: 'a caravan master', text: 'a caravan master wants 10 wood for 22 gold.', good: 'wood', qty: 10, price: 22, ...o });
 const loan = (o: Partial<LoanOffer> = {}): LoanOffer => ({ id: 'o902', kind: 'loan', status: 'open', client: 'the village reeve', text: 'the village reeve needs a hand with Cooking.', skill: 'Cooking', level: 2, fee: 40, xp: 20, ...o });
-const relicAsk = (o: Partial<RelicOffer> = {}): RelicOffer => ({ id: 'o903', kind: 'relic', status: 'open', client: 'a guild factor', text: 'a guild factor will pay 100 gold for a Furniture relic.', type: 'Furniture', star: 2, price: 100, ...o });
 
-describe('D-0405, D-0409: the office, the Broker Job and the research gate', () => {
-  it('the card: a Broker Job (Negotiation, up to 2 slots), no special upgrades (D-0644: the tier steps grow the board), a Quest-tab research root, built at tier 1', () => {
+describe('D-0405, D-0409: the office and the research gate', () => {
+  it('the card: no Job (D-1096 point 38), no special upgrades (D-0644: the tier steps grow the board), a Quest-tab research root, built at tier 1', () => {
     expect(BUILDINGS[OFFICE]).toBeDefined();
-    expect(JOBS[OFFICE]!.map(j => [j.name, j.skill, j.max])).toEqual([['Broker', 'Negotiation', 2]]);
+    expect(JOBS[OFFICE]).toEqual([]);
     expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies']); // D-1026: its toggles' step upgrades (D-1079: no tier-1 step)
     expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Hospitality', 'Client wine', 'Tea service']); // D-1026
     expect(buildCost(OFFICE).gold).toBe(P.base.cost.build![0]![1]);
@@ -73,20 +70,16 @@ describe('D-0405, D-0409: the office, the Broker Job and the research gate', () 
     expect(choices(t).some(c => c.cmd.t === 'build' && c.cmd.building === OFFICE)).toBe(true);
   });
 
-  it('an unbuilt or dark office deals nothing and says why; a lit one deals the board with no Broker (D-0508)', () => {
+  it('an unbuilt or dark office deals nothing and says why; a lit one deals the board (D-0508)', () => {
     const s = newGame({ seed: 5 });
     dealBoard(s, []);
     expect(s.contracts.offers).toEqual([]);
     expect(closedReason(s)).toMatch(/not built/);
     const o = office(5, false);
-    o.s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
-    o.s.base.output[OFFICE] = 0;
-    expect(closedReason(o.s)).toBe(''); // no Broker, no work last week: still open
+    expect(closedReason(o.s)).toBe('');
     o.s.base.buildings[OFFICE]!.eff = 0;
     expect(closedReason(o.s)).toMatch(/dark/);
     o.s.base.buildings[OFFICE]!.eff = 1;
-    o.s.base.buildings[OFFICE]!.jobs[0]!.workers = [o.broker.id];
-    o.s.base.output[OFFICE] = 1.5;
     expect(closedReason(o.s)).toBe('');
     const rng0 = JSON.stringify(newGame({ seed: 5 }).rng);
     const plain = newGame({ seed: 5 });
@@ -96,21 +89,20 @@ describe('D-0405, D-0409: the office, the Broker Job and the research gate', () 
 });
 
 describe('D-0405: the weekly board', () => {
-  it('deals three offers of the three kinds, stamped; the same seed deals the same board', () => {
+  it('deals three offers of the two kinds, stamped; the same seed deals the same board', () => {
     const { s } = office();
     expect(s.contracts.offers).toHaveLength(3);
     expect(s.contracts.week).toBe(4);
-    for (const o of s.contracts.offers) { expect(['supply', 'loan', 'relic']).toContain(o.kind); expect(o.status).toBe('open'); expect(o.text.length).toBeGreaterThan(10); }
+    for (const o of s.contracts.offers) { expect(['supply', 'loan']).toContain(o.kind); expect(o.status).toBe('open'); expect(o.text.length).toBeGreaterThan(10); }
     expect(office().s.contracts.offers).toEqual(s.contracts.offers);
     // across seeds every kind shows up
     const kinds = new Set<string>();
     for (let seed = 1; seed <= 12; seed++) for (const o of office(seed).s.contracts.offers) kinds.add(o.kind);
-    expect([...kinds].sort()).toEqual(['loan', 'relic', 'supply']);
+    expect([...kinds].sort()).toEqual(['loan', 'supply']);
   });
 
-  it('the board is dealt unstaffed: no Broker, no last-week output, three offers at the base pay (D-0508)', () => {
+  it('the board is dealt with nobody in the office, three offers at the base pay (D-0508)', () => {
     const { s } = office(5, false);
-    s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
     delete s.base.output[OFFICE];
     dealBoard(s, []);
     expect(s.contracts.closed).toBe('');
@@ -149,7 +141,7 @@ describe('D-0405: the weekly board', () => {
     }
   });
 
-  it('startNextWeek deals the new board; the old board is gone, with or without a Broker', () => {
+  it('startNextWeek deals the new board; the old board is gone', () => {
     const { s } = office(5, false);
     s.phase = 'report'; s.screen = { name: 'report' };
     startNextWeek(s, []);
@@ -178,7 +170,7 @@ describe('D-0405: the weekly board', () => {
         }
       }
       if (t === 1) { expect([...kinds]).toEqual(['supply']); expect([...tiers]).toEqual([1]); }
-      if (t === 3) expect([...kinds].sort()).toEqual(['loan', 'relic', 'supply']); // no pens: no Captive buyer
+      if (t === 3) expect([...kinds].sort()).toEqual(['loan', 'supply']); // D-1096 point 8: no Relic buyer (the Broker's Hall's relic request)
     }
   });
 
@@ -195,16 +187,8 @@ describe('D-0405: the weekly board', () => {
     expect(show({ ...s, screen: { name: 'contracts' } })).not.toMatch(/Tier 5/);
   });
 
-  it('D-1019, D-1035: the Broker\'s work is paid as gold at the peg when the week resolves; the pay rule is in words', () => {
+  it('D-1019: the pay rule is in words', () => {
     const { s } = office();
-    s.base.output[OFFICE] = 4;
-    expect(brokerGold(s)).toBe(4 * P.base.wpToGold);
-    const gold0 = s.gold, lines = resolveContracts(s, []);
-    expect(s.gold).toBe(gold0 + 4 * P.base.wpToGold);
-    expect(s.contracts.taken.gold).toBe(4 * P.base.wpToGold);
-    expect(lines).toContain(`Contracts: the Broker's work brought in ${4 * P.base.wpToGold} gold.`);
-    s.base.output[OFFICE] = 0;
-    expect(brokerGold(s)).toBe(0);
     expect(payRule(s)).toBe(`Every offer pays what it takes + ${officePay(s).gold} gold: the surplus at Threat Lv ${officePay(s).level} × (1 + the office's Effectiveness ${Math.round(officePay(s).eff * 100)}%) ÷ (1 + the level's target ${Math.round(effTarget(officePay(s).level) * 100)}%)`);
   });
 
@@ -217,13 +201,6 @@ describe('D-0405: the weekly board', () => {
     }
   });
 
-  it('a Relic buyer pays above the Market floor at the ask, and never as much as the Market charges for the same', () => {
-    for (const star of [1, 2.5, 4]) for (const surplus of [5, 1e6]) { // D-1019: the floor + the surplus S, held under maxMult
-      const price = relicPrice(star, 5, surplus);
-      expect(price).toBeGreaterThan(unknownValue(star, 5));
-      expect(price).toBeLessThan(P.quest.marketMarkup * unknownValue(star, 5));
-    }
-  });
 });
 
 describe('D-0405: Supply', () => {
@@ -305,19 +282,18 @@ describe('D-0405: Merc loan', () => {
     const w = week(t);
     const after = w.roster.mercs.find(m => m.id === a.id)!;
     expect(w.report!.work.some(l => l.unit === a.id)).toBe(false);
-    expect(w.gold).toBe(g0 + 40 + brokerGold(w) - w.report!.wages - (w.report!.decay?.gold ?? 0)); // D-1019: the Broker's work, paid as gold; // D-0790: the week's gold decay (D-0850's 2% takes 1 of ~95)
+    expect(w.gold).toBe(g0 + 40 - w.report!.wages - (w.report!.decay?.gold ?? 0)); // D-0790: the week's gold decay (D-0850's 2% takes 1 of ~95)
     void after;
     expect(w.contracts.offers[0]).toMatchObject({ status: 'done' });
     expect(w.report!.lines.some(l => /Contracts: .* worked Cooking/.test(l))).toBe(true);
-    expect(w.history.at(-1)!.contracts).toMatchObject({ loan: 1, gold: 40 + brokerGold(w) });
+    expect(w.history.at(-1)!.contracts).toMatchObject({ loan: 1, gold: 40 });
     expect(w.tally.contract).toBe(1);
   });
 
   it('the skill XP goes to the loaned merc in the skill used (through the usual caps: Morale must support the level)', () => {
     const { s, a } = office();
-    a.skills.Cooking = { star: 4, level: 3, xp: 0 };
+    a.skills.Cooking = { star: 4, level: 10, xp: 0 }; // a bar longer than the loan's 20 XP
     board(s, { ...loan({ level: 2, fee: 40, xp: 20 }), status: 'accepted', unit: a.id });
-    s.base.output[OFFICE] = 0; // no Broker's work this week (its gold is its own test)
     const g0 = s.gold, ev: GameEvent[] = [];
     const lines = resolveContracts(s, ev);
     expect(s.gold).toBe(g0 + 40);
@@ -363,7 +339,7 @@ describe('D-0405: Merc loan', () => {
     b.skills.Cooking!.level = 1;
     s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 12);
     s.base.buildings['Training Ground']!.jobs[0]!.workers = [a.id];
-    s.base.lessons = [{ student: b.id, trainer: a.id, skill: 'Cooking', target: 3 }];
+    s.base.lessons = [{ building: 'Training Ground', student: b.id, trainer: a.id, skill: 'Cooking', target: 3 }];
     board(s, loan({ level: 2 }));
     let t = open(s, 'contracts');
     expect(pick(t, c => c.cmd.t === 'offer' && c.cmd.unit === a.id).label).toMatch(/their lesson pauses/);
@@ -390,41 +366,6 @@ describe('D-0405: Merc loan', () => {
   });
 });
 
-describe('D-0405: Relic buyer', () => {
-  const addRelic = (s: GameState, type: string, star: number): Relic => {
-    const r: Relic = { id: `r${9000 + s.roster.relics.length}`, name: `${type} relic`, type: type as never, star, level: 5, craftsmanship: star, qualities: [], traits: [], slot: null, text: 'a relic' };
-    s.roster.relics.push(r); return r;
-  };
-
-  it('matches the Type and the star or better; accepting sells it for good at the fixed price, even from a slot', () => {
-    const { s } = office();
-    const good = addRelic(s, 'Furniture', 3), low = addRelic(s, 'Furniture', 1), other = addRelic(s, 'Tool', 4);
-    good.slot = { kind: 'building', building: 'War Room' };
-    board(s, relicAsk({ star: 2, price: 100 }));
-    let t = open(s, 'contracts');
-    const ids = choices(t).filter(c => c.id.startsWith('cr1r')).map(c => (c.cmd as { relic: string }).relic);
-    expect(ids).toEqual([good.id]);
-    expect(ids).not.toContain(low.id);
-    expect(ids).not.toContain(other.id);
-    const c = pick(t, x => x.id.startsWith('cr1r'));
-    expect(c.preview).toMatchObject({ gold: 100, placedIn: 'War Room', floor: unknownValue(3, 5) });
-    const g0 = t.gold;
-    t = play(t, c);
-    expect(t.gold).toBe(g0 + 100);
-    expect(t.roster.relics.map(r => r.id).sort()).toEqual([low.id, other.id].sort());
-    expect(t.contracts.offers[0]).toMatchObject({ status: 'done' });
-    expect(t.contracts.taken).toMatchObject({ relic: 1, gold: 100 });
-  });
-
-  it('no matching relic: no accept choice, a plain line says so', () => {
-    const { s } = office();
-    board(s, relicAsk());
-    const t = open(s, 'contracts');
-    expect(choices(t).some(c => c.id.startsWith('cr1'))).toBe(false);
-    expect(renderScreen(t, choices(t))).toMatch(/no Furniture relic/);
-  });
-});
-
 describe('D-0405: the week report, history and screens', () => {
   it('the report lists every resolved offer and the history line records the takings', () => {
     const { s } = office();
@@ -433,22 +374,18 @@ describe('D-0405: the week report, history and screens', () => {
     t = play(t, pick(t, c => c.id === 'ca1'));
     const w = week(t);
     expect(w.report!.lines.some(l => /Contracts: Delivered 10 wood/.test(l))).toBe(true);
-    expect(w.history.at(-1)!.contracts).toEqual({ supply: 1, loan: 0, relic: 0, captive: 0, gold: 22 + brokerGold(w) }); // D-1019: the Broker's gold is in the takings
+    expect(w.history.at(-1)!.contracts).toEqual({ supply: 1, loan: 0, gold: 22 });
     expect(w.history.at(-1)!.tally.contract).toBe(1);
   });
 
-  it('the text screen shows the board with the Broker, the pay factor and each offer; opens by name', () => {
+  it('the text screen shows the board with the pay factor and each offer; opens by name', () => {
     const { s } = office();
     const t = open(s, 'contracts');
     const text = renderScreen(t, choices(t));
     expect(text).toMatch(/Contracts Office T3/);
-    expect(text).toMatch(/Broker .*Negotiation/);
     expect(text).toMatch(/every offer pays \+\d+ gold over its worth \(Effectiveness \+\d+%, on target at \+\d+% for Threat Lv \d+\)/);
-    s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
-    const bare = renderScreen(open(s, 'contracts'), choices(open(s, 'contracts')));
-    expect(bare).toMatch(/a Broker turns work into gold/);
-    expect(bare).not.toMatch(/No Broker|did no work|No board/);
-    for (let i = 1; i <= 3; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan|Relic buyer)`));
+    expect(text).not.toMatch(/Broker|did no work|No board/);
+    for (let i = 1; i <= 3; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan)`));
   });
 
   it('the base lists the office door only once it is built; choice ids stay unique on the board screen', () => {
@@ -470,7 +407,7 @@ describe('D-0405: the Week plan', () => {
     a.skills.Cooking = { star: 3, level: 3, xp: 0 };
     const p = weekPlan(s);
     expect(p.rows.map(r => r.name).sort()).toEqual(s.roster.mercs.map(m => m.name).sort());
-    expect(p.rows.find(r => r.unit === broker.id)).toMatchObject({ kind: 'work', what: 'working at Contracts Office/Broker' });
+    void broker;
     expect(p.rows.find(r => r.unit === a.id)).toMatchObject({ kind: 'work', what: 'working at Mess Hall/Server' });
     expect(p.rows.find(r => r.unit === b.id)).toMatchObject({ kind: 'idle', what: 'no Job' });
     expect(p.warnings.some(w => /No Job/.test(w.text) && w.fix?.screen === 'jobs')).toBe(true);
@@ -497,7 +434,7 @@ describe('D-0405: the Week plan', () => {
     for (const m of [a, b, broker]) m.skills.Cooking = { star: 3, level: m === b ? 1 : 3, xp: 0 };
     s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 12);
     s.base.buildings['Training Ground']!.jobs[0]!.workers = [a.id];
-    s.base.lessons = [{ student: b.id, trainer: a.id, skill: 'Cooking', target: 3 }];
+    s.base.lessons = [{ building: 'Training Ground', student: b.id, trainer: a.id, skill: 'Cooking', target: 3 }];
     const q = s.quest.board[0]!;
     s.quest.plan = { quest: q.id, squad: [] };
     board(s, loan({ level: 2 }));
@@ -539,7 +476,7 @@ describe('E-0068: the auto-player values the office', () => {
       s = r.state;
       if (s.base.buildings[OFFICE] && !builtAt) builtAt = s.week;
       if (s.base.buildings[OFFICE]?.jobs[0]?.workers.length) brokerStaffed = true; // a quest may take the Broker some weeks
-      if (s.phase === 'report') taken = Math.max(taken, s.history.reduce((a, h) => a + (h.contracts ? h.contracts.supply + h.contracts.loan + h.contracts.relic : 0), 0));
+      if (s.phase === 'report') taken = Math.max(taken, s.history.reduce((a, h) => a + (h.contracts ? h.contracts.supply + h.contracts.loan : 0), 0));
     }
     expect(s.week).toBeGreaterThanOrEqual(24);
     expect(s.base.research).toContain(OFFICE);
@@ -553,5 +490,5 @@ describe('E-0068: the auto-player values the office', () => {
 });
 
 // keep the helpers used so a refactor of them shows here
-void [JOBS, relicPrice];
+void [JOBS];
 void ({} as Skill);

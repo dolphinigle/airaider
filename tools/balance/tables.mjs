@@ -18,8 +18,30 @@ export const BLOCKS = {
     f(r.moraleMerc, 2), D.morale.forLevel[r.L], cap(r.wq.d), f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progress), pct(r.progress / r.company), f(r.per, 2), f(D.priceWp[r.tier - 1]), D.priceGold[r.tier - 1],
     `${f(r.needMult, 2)}x (has ${r.wq.mult}x)`, f(D.weeks[r.L - 1]), Math.round(D.reach[r.L - 1])])),
 
-  quests: D => md(['Quest', 'Threat Lv', 'Merc WP', 'Mercs', 'Mercs x WP', 'Items', 'Multiplier', 'Budget (WP)', 'Gold', 'Items\' share', 'Of the company\'s week', 'Win odds', 'Surplus on a win', 'Surplus expected', 'Pay: gold half / drop slots: materials · Unknowns · gold (E-0380)'],
-    [['easy', 6], ['medium', 6], ['medium', 11], ['hard', 12], ['hard', 16], ['nightmare', 17], ['nightmare', 21]].map(([d, L]) => { const q = quest(d, L); return [cap(d), L, f(q.p, 2), q.n, f(q.n * q.p), q.it ? f(q.it) : '-', `${q.mult}x`, f(q.budget), Math.round(q.budget * T.WP_TO_GOLD), pct(q.it / q.spent), pct(q.budget / D.rows[L - 1].company), pct(q.odds), f(q.win), f(q.expected), (() => { const k = D.slotKinds[D.rows[L - 1].tier - 1]; return `50% / ${pct(k.material / 2)} · ${pct(k.unknown / 2)} · ${pct(k.gold / 2)}`; })()]; })),
+  quests: D => md(['Quest', 'Threat Lv', 'Merc WP', 'Mercs', 'Mercs x WP', 'Items', 'Multiplier', 'Budget (WP)', 'Gold', 'Items\' share', 'Of the company\'s week', 'Win odds', 'Surplus on a win', 'Surplus expected', 'Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382)'],
+    [['easy', 6], ['medium', 6], ['medium', 11], ['hard', 12], ['hard', 16], ['nightmare', 17], ['nightmare', 21]].map(([d, L]) => { const q = quest(d, L); return [cap(d), L, f(q.p, 2), q.n, f(q.n * q.p), q.it ? f(q.it) : '-', `${q.mult}x`, f(q.budget), Math.round(q.budget * T.WP_TO_GOLD), pct(q.it / q.spent), pct(q.budget / D.rows[L - 1].company), pct(q.odds), f(q.win), f(q.expected), `${f(q.loot.value / Math.max(1e-9, q.budget / 2), 2)}: ${pct(q.loot.gold / Math.max(1e-9, q.loot.value))} / ${pct(q.loot.goods / Math.max(1e-9, q.loot.value))} / ${pct(q.loot.kind / Math.max(1e-9, q.loot.value))}`]; })),
+
+  loot: D => { const lo = D.loot, sel = [1, 2, 3, 6, 7, 9, 11, 12, 14, 16, 17, 19, 21];
+    return [md(['Lv', 'Weekly quest', 'Coin share (D-1099 point 16)', 'Loot part (WP)', 'Value received a WP of it', 'Gold (WP, the gold half + the pull\'s, less the pack)', 'Goods at home value (WP)', 'In kind: tickets, items (WP)', 'The purchases\' goods part (WP)', 'Of it bought at the stall', 'Morale goods the producers make (WP)', 'Recruit / captive / Material tickets a week', 'Lootboxes a week'],
+      sel.map(L => { const x = lo.rows[L - 1], w = lo.week[L - 1]; return [L, cap(x.d), pct(x.coin), f(x.half), f(x.loot.value / Math.max(1e-9, x.half), 2), f(x.gold), f(x.goods), f(x.kind), f(x.goodsPart), f(x.stall), f(x.morale), `${f(w.rec, 3)} / ${f(w.cap, 3)} / ${f(w.mat, 3)}`, f(w.box, 2)]; })),
+    '',
+    md(['Ticket row', 'Weight (was 0.5 / 0.3 / 0.2)', 'Tickets a game from loot', 'The rows need', 'From the ladder (outside bonus)', 'How the need is counted'], [
+      ['Recruit', Number(D.lootWeights.recruit.toPrecision(3)), f(lo.game.rec), f(lo.target.rec), lo.ladder.rec, `the Lv ${T.MAX_LEVEL} manpower (${D.rows[T.MAX_LEVEL - 1].m}) less the ${T.STARTERS} starters less the ladder's ${lo.ladder.rec}`],
+      ['Captive', Number(D.lootWeights.captive.toPrecision(3)), f(lo.game.cap), f(lo.capOf), lo.ladder.cap, 'half the recruits loot deals (D-1099 point 11: "half of mercs")'],
+      ['Material', Number(D.lootWeights.material.toPrecision(3)), f(lo.game.mat), f(lo.target.mat), lo.ladder.mat, `the anchors' relics in the slots at the tier peaks from the Forge's tier (T2-T4: ${lo.relicsAt.slice(1).map(x => f(x)).join(' / ')}: non-housing buildings x BOUGHT + a room a merc from the second anchor relic), refilled each tier, less the ladder's; loot deals T2 / T3 / T4 ${lo.matByTier.slice(1).map(x => f(x)).join(' / ')}, the ladder ${lo.ladder.byTier.slice(1).map(x => x.mat).join(' / ')}`]]),
+    '',
+    md(['Box rung', 'After rung', 'At Lv (week)', 'Worth (gold): a week of progress there (D-1099 point 23)'], lo.boxes.map(b => [`${b.star}★`, b.after, `${b.L} (${f(b.week)})`, b.worth])),
+    '',
+    `The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: ${lo.prizeBoxes.map(x => `[${x.join(', ')}]`).join(' ')}. The ladder's own tickets a game: ${lo.ladder.rec} recruits, ${lo.ladder.cap} captives, ${lo.ladder.mat} Materials, ${lo.ladder.relic} relics, ${lo.ladder.box} boxes.`,
+    '',
+    md(['Anchor Lv', 'Relic from', 'Its value (gold)', 'Value star', 'Value bonus (the share divides by it)'], [11, 16, 21].map(L => { const v = D.relicValue(L); return [L, v.fromLoot ? 'the weekly quest\'s Material' : 'the ladder (no Forge yet)', f(v.value, 0), `${v.star}★`, `x${f(v.bonus, 2)}`]; })),
+    '',
+    md(['Captive request (easy) at Lv', 'Ask XP (two lessons)', 'Ask WP', 'Budget at the row\'s E (gold)', 'Weeks (Trainers)', 'Surplus a Trainer-week (WP)', 'A quester-week\'s surplus (WP)'], lo.requests.map(r => [r.L, f(r.xp, 0), f(r.askWp), f(r.gold, 0), `${f(r.weeks)} (${r.trainers})`, f(r.perTrainerWeek), f(r.perQuester)])),
+    '',
+    md(['Inn / Captive Market at Lv', 'One worker\'s base WP', 'No-toggle Effectiveness bonus', 'Ticket IR = k x WP x E'], lo.innIr.map(x => [x.L, f(x.b), pct(x.E), pct(x.ir)])),
+    '',
+    `k = ${lo.ticketIrPerWp} (INN_IR_TOP ${T.INN_IR_TOP} / (base WP x E) at Lv ${T.MAX_LEVEL}). `+
+    `The Broker's Hall's toggles' W by tier: ${lo.broker.map(b => b.W).join(' / ')} WP; a reroll ${lo.reroll} gold.`].join('\n'); },
 
   prices: D => md(['Tier', 'Priced at Lv', 'Progress WP a week', 'Purchases a week', 'Price of a purchase (WP)', '(gold)', 'Its goods part (WP)', 'Its gold part', 'The goods, any of', 'Prestige it holds'],
     D.mid.map((r, i) => [`T${i + 1}`, r.L, f(r.progress), f(r.per, 2), f(r.price), D.priceGold[i], f(D.cost.row[i][0]), D.cost.row[i][1], D.cost.materials[i].map(m => `${f(m.units)} ${m.good}`).join(' or '), D.prestige.purchase[i]])),
@@ -106,7 +128,7 @@ export const BLOCKS = {
     ['An injury\'s treatment', `${m.healFee.perLevel} gold a level`, `${pct(T.HEAL_WEEKS)} of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay`],
     ['Fed', `${pct(D.morale.fedShare)} of the Food (Drink) item`, 'one basic need of the five; the T1 walkthrough\'s home cover is 100% (the opening stock), so a company playing the table is never short'],
     ['The Inn\'s row', `+1 a ${f(1 / m.innRowPerOutput, 1)} points of output`, 'the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8"'],
-    ['The Forge\'s need', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
+    ['The Warden\'s Resistance (the old Forge need)', m.forgeNeed.join(' / '), '1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade'],
     ['A trait\'s old Morale point', `${pct(T.TRAIT_SHARE)} of the Morale to reach the merc's next level`, 'D-0298\'s ±1 / ±2 points on a level step of about 10 (D-1054): a gloomy merc lags a level\'s item, never for good'],
     ['A Blessed relic\'s Morale', m.traitScale, 'half a tier-1 item\'s Morale (one old point at T1 size; a bonus, it blocks nobody)'],
     ['A room relic\'s Morale', `${D.morale.roomRelicPerPoint} a slot-score point`, `${pct(T.ROOM_RELIC_SHARE)} of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic`],

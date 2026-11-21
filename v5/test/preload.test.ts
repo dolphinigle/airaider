@@ -162,8 +162,9 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
     for (let seed = 1; seed <= 12; seed++) {
       const easy = P.quest.mult.easy!;
       P.quest.mult.easy = 4 * easy; // D-1019: a week-1 easy card's budget (about 18 gold) holds no Unknown; this test wants a card with a unit drop
+      const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test wants a ticket on a node
       const s = depart(seed), run = s.quest.run!;
-      P.quest.mult.easy = easy;
+      P.quest.mult.easy = easy; P.loot.ticketWeights = tw;
       const ts = run.quest.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind !== 'material' ? [n.drop.ticket] : []));
       if (!ts.length) continue;
       for (const t of ts) expect(s.roster.hidden?.[t.id]).toBeTruthy();

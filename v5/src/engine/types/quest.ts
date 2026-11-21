@@ -8,10 +8,22 @@ import type { Ticket } from './roster';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
-/** A drop on a node (D-0305): an Unknown or a goods bundle. `value` is what it takes from the card's value (gold): its worth x P.quest.discount (D-1088). */
+/**
+ * One thing loot gave (D-1098, design/loot.md; engine/loot), on a quest's node or in an offer's pay or a box: an Unknown (a recruit, captive
+ * or Material ticket), a goods bundle, a consumable or a lootbox. `value`: what it took from the budget (its value x its row's price
+ * multiplier, D-1098 point 36); `tier`: its rarity tier, 0 Common .. 12 Mythic++ (the row's cell it was drawn from).
+ */
 export type Drop =
-  | { kind: 'ticket'; ticket: Ticket; value: number }
-  | { kind: 'goods'; good: string; qty: number; value: number }; // value: its home value x the goods discount (D-1088)
+  | { kind: 'ticket'; ticket: Ticket; value: number; tier: number }
+  | { kind: 'goods'; good: string; qty: number; value: number; tier: number }
+  | { kind: 'item'; item: Item; value: number; tier: number }
+  | { kind: 'box'; box: Lootbox; value: number; tier: number };
+
+/**
+ * D-1099: a lootbox, opened the moment it is won (never held). Its contents are a loot pull on its worth, pre-rolled when it is dealt
+ * (D-0720's preload) and hidden until it opens; `gold` the remainder no row took; `best` the best content's rarity tier (the reveal).
+ */
+export interface Lootbox { star: number; worth: number; contents: Drop[]; gold: number; best: number }
 
 /** D-0305: a check's outcome is only one of these; no effect reaches a later fight. amount: gold added or removed. */
 export interface CheckOutcome { kind: 'grow' | 'shrink' | 'fail'; amount: number }
@@ -48,7 +60,6 @@ export interface Quest {
   foeExtra?: number;       // extra foes in every fight (Blood Moon 1), at the same strength each
   goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
   elite?: EliteMod;        // D-0982: a nightmare quest's one elite mod (softened by its T4 item, never removed)
-  itemDrop?: Item;         // D-0996: a hard or nightmare quest's consumable, banked on a win (on top of the pay)
 }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
@@ -117,7 +128,7 @@ export interface Run {
   squad: string[];         // ids in order; the front is the first living one (D-0296)
   at: number;              // next node index
   hp: Record<string, number>; // HP carries between fights (D-0293); a downed merc comes back at 1 (D-0305)
-  banked: { gold: number; goods: Record<string, number>; tickets: Ticket[]; items?: Item[] }; // items: D-0996, a consumable won
+  banked: { gold: number; goods: Record<string, number>; tickets: Ticket[]; items?: Item[]; boxes?: Lootbox[] }; // items: a consumable won; boxes: the lootboxes opened on the way (their contents banked with the rest, D-1099)
   fightsWon: number;
   injuries: Record<string, string[]>; // injuries taken this run, by merc
   deaths: string[];
@@ -144,9 +155,10 @@ export interface Run {
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
 export interface RewardComment { end?: string }
 
-/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find). */
+/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find).
+ *  D-1099 point 6: a ticked kind is a lean: it multiplies its loot row's weight by P.loot.leanMult (D-1099 point 17; the Super lean P.loot.superLeanMult) (the wanted good is gone). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';
-export interface WarRoomTarget { kinds: TargetKind[]; good: string | null }
+export interface WarRoomTarget { kinds: TargetKind[] }
 
 /**
  * A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. D-0329: `needsTrader` wares sell only with a
@@ -162,7 +174,6 @@ export interface QuestState {
   plan: Plan;
   run: Run | null;         // the quest in progress, or the last one until next week's board (Reward screen)
   target: WarRoomTarget;
-  captiveSale?: Ware;      // D-1068: the Captive Market's candidate this week (a captive Unknown at its sale value, no markup); absent: none
   market: Ware[];          // the week's stall (~7 wares, D-0320)
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
@@ -178,9 +189,7 @@ export type QuestCommand =
   | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
-  | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material)
-  | { t: 'targetGood'; good: string | null }
-  | { t: 'passCaptive' }                                       // D-1068: let the Captive Market's candidate go
+  | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material; D-1099 point 6: a lean on its row)
   | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
@@ -191,5 +200,6 @@ export type QuestEvent =
   | { t: 'node'; index: number; kind: 'fight' | 'check'; text: string }
   | { t: 'check'; skill: string; unit: string; chance: number; passed: boolean; text: string }
   | { t: 'drop'; drop: Drop; text: string }
+  | { t: 'box'; box: Lootbox; text: string }   // D-1099: a lootbox opened (both UIs' reveal)
   | { t: 'questEnd'; result: RunResult; gold: number; text: string }
   | { t: 'market'; text: string };

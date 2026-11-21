@@ -29,7 +29,7 @@ export interface BuildingTheme {
 }
 
 /** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
-export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want
+export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute' | 'Value'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want; D-1096 point 7: a slot may ask the Value quality (value 'Value')
 
 /** D-1068: a Kin notice's ticks: the races and genders its leans name (several: each equally likely), its scope (`all`: every recruit
  *  Unknown for the Inn, every captive Unknown for the Captive Market; else its own) and its strength (absent: Likely, 80%). */
@@ -78,6 +78,7 @@ export interface PrestigeState {
   sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
   sources: Record<string, number>; // last count by source ('relics', 'Library' …; D-0606: no 'upgrades'), for the bar's tooltip
   rungs?: number;          // D-0367: ladder rungs paid so far (engine/base/ladder.ts); absent on an older save, counted from held then
+  boxes?: number;          // D-1099 point 4: the ladder's box rungs paid so far (P.prestige.ladder.boxes, in order); absent: none
   paidLog?: { week: number; reward: string }[]; // each rung paid, by its place on the ladder: the week it paid and what (the Ladder view); absent on an older save
 }
 
@@ -86,7 +87,10 @@ export interface PrestigeState {
  * taught by `trainer` (a unit in a Trainer slot); the trainer teaches only up to its own BASE level in the skill. Progress is the
  * student's own skill XP; the program stays (paused, with a reason) when it cannot run and ends when stopped.
  */
-export interface Lesson { student: string; trainer: string; skill: string; target: number }
+/** D-1094 point 36a, D-1096 point 40 (captives.md section 3): one Trainer's lesson at the Training Ground (a merc trainee) or the Training Pit (a
+ *  captive or a thrall): the skill it teaches (OBEDIENCE on Intimidation at the Pit) up to `target`, held to the Trainer's own level. A building
+ *  has one trainee: every lesson of it names the same student; a second Trainer (the tier-3 "Trainer slot") adds its own lesson. */
+export interface Lesson { building: string; student: string; trainer: string; skill: string; target: number }
 
 /** One line of a building's work-point sum, for the tooltips (D-0492, engine/base/wp.ts): a worker's work or a standing value (kind 'base'), a
  * building mod or the Prestige-short dimming (kind 'eff'). An 'eff' value is the amount a mod adds to the multiplier (+0.15); the dimming is
@@ -180,8 +184,8 @@ export type BaseCommand =
   | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
-  | { t: 'lesson'; student: string; trainer: string; skill: string; target: number } // D-0405: set (or replace) a student's program
-  | { t: 'endLesson'; student: string }                           // D-0405: stop it
+  | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number } // D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
+  | { t: 'endLesson'; building: string; trainer: string }         // stop a Trainer's lesson
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
   | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0427: only a relic of a Type the slot asks for fits
   | { t: 'unplaceRelic'; relic: string }

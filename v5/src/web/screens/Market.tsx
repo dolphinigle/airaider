@@ -166,7 +166,7 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
     const r = ro.relics.find(x => x.id === cmd.id);
     if (r) {
       placed = r.slot ? slotName(s, r.slot) : undefined;
-      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)} · Material ${starNum(r.star)}`, placed && `placed: ${placed}`];
+      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)} · Value ${r.value} gold · star ${starNum(r.star)}`, placed && `placed: ${placed}`];
       pic = <><span className="mk-ipic"><TypeIcon type={r.type} className="st-picic" />
         {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></>;
     }
@@ -178,7 +178,7 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
     }
   } else if (cmd.kind === 'material') {
     const g = ro.materials.find(x => x.id === cmd.id);
-    if (g) { lines = [g.name, `Base star ${starNum(g.star)}`, `found at Lv ${g.level}`]; pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🪨</span></span><StarRow n={g.star} size="xs" tip={false} /></>; }
+    if (g) { lines = [g.name, `Star ${starNum(g.star)}: its rarity`, `Value ${g.value} gold`]; pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🪨</span></span><StarRow n={g.star} size="xs" tip={false} /></>; }
   } else if (cmd.kind === 'ticket') {
     const t = ro.tickets.find(x => x.id === cmd.id);
     if (t) { lines = [...ticketTip(t, ticketNo(s, t.id)), 'sells at its floor']; pic = <TicketBack t={t} />; }

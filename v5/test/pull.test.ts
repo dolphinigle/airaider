@@ -111,7 +111,7 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
     expect(sm.material!.high[0]).toBe(at3(mats.flatMap(c => [...c.qualities.map(q => q.star), c.got])));
     const line = summaryLine(sm);
     expect(line).toContain(`best unit star ${starText(sm.unit!.best)} (Unknown #${sm.unit!.bestNo})`);
-    expect(line).toContain(`best Craftsmanship ${starText(sm.material!.best)} (Unknown #${sm.material!.bestNo})`);
+    expect(line).toContain(`best Material star ${starText(sm.material!.best)} (Unknown #${sm.material!.bestNo})`);
     expect(pullSummary(units).material).toBeNull();
     expect(summaryLine(pullSummary(units))).not.toContain('Craftsmanship');
     const order = pullOrder(cards);
@@ -176,7 +176,7 @@ describe('X2: the quest card call gets each find\'s Guaranteed leans as given fa
     const { questRequest } = await import('../src/engine/text');
     const s = plan(newGame({ seed: 8 }), 'board'), qu = s.quest.board[0]!;
     const node = qu.nodes.find(n => n.drop?.kind === 'ticket') ?? qu.nodes[0]!;
-    node.drop = { kind: 'ticket', value: 0, ticket: newTicket(s, 'recruit', 1, 1, 'quest', [{ group: 'Skill', name: 'Doctor', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'maybe' }]) };
+    node.drop = { kind: 'ticket', value: 0, tier: 0, ticket: newTicket(s, 'recruit', 1, 1, 'quest', [{ group: 'Skill', name: 'Doctor', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'maybe' }]) };
     s.ai.requests = [];
     questRequest(s, qu);
     const r = s.ai.requests.find(x => x.kind === 'quest');

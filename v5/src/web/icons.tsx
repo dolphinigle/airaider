@@ -10,7 +10,7 @@ import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
 import type { JobDef } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  P, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor,
+  P, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, VALUE_GLYPH, valueStar,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
@@ -84,10 +84,22 @@ export function SkillStar({ name, star, battle, lean, level }: { name: string; s
 export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: string; lean?: boolean; extra?: string }) =>
   <Icon shape="trait" glyph={traitGlyph(kind, name)} lean={lean} tip={[kind === 'race' ? raceLabel(name) : name.charAt(0).toUpperCase() + name.slice(1), `${kind.charAt(0).toUpperCase() + kind.slice(1)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
 /** A found or forged quality as an icon with its star row. */
-export function QualityStar({ group, value, star, lean, hit }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean }) {
+export function QualityStar({ group, value, star, lean, hit, eff }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean; eff?: number }) {
+  // relics.md section 4: `eff` the stars it works at (held to the Craftsmanship): shown filled, the base after it written ("/4★")
+  const held = eff != null && eff < star;
   return (
-    <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the Unknown' : '', hit ? 'a quality this slot wants' : ''])}>
-      <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={star} size="xs" tip={false} />
+    <span className={`sk${hit ? ' qhit' : ''}${held ? ' qheld' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, held ? `works at ${starNum(eff!)}: the Craftsmanship holds it` : '', lean ? 'from a lean on the Unknown' : '', hit ? 'a quality this slot wants' : ''])}>
+      <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={held ? eff! : star} size="xs" tip={false} />
+      {held && <span className="qcap">{eff! <= 0 ? "0" : ""}/{starNum(star)}</span>}
+    </span>
+  );
+}
+/** D-1096 (relics.md section 1): the Value quality as a chip: the coin glyph, its stars and the gold, written. */
+export function ValueChip({ value, size = 'xs' }: { value: number; size?: StarSize }) {
+  const st = valueStar(value);
+  return (
+    <span className="sk qval" {...tipProps([`Value ${starNum(st)}: ${Math.round(value)} gold`, 'its price is its star\'s base price + this; a small bonus on its effect (+3% a Value star)'])}>
+      <Icon shape="quality" glyph={VALUE_GLYPH} /><StarRow n={st} size={size} tip={false} /><span className="qgold">{Math.round(value)}</span>
     </span>
   );
 }
@@ -98,7 +110,7 @@ export function QualityStar({ group, value, star, lean, hit }: { group: string; 
  * leans, kept for the forge (never struck).
  */
 export function LeanChip({ l, material, noLand, extra }: { l: Lean | LeanResult; material?: boolean; noLand?: boolean; extra?: string }) {
-  const res = 'hit' in l ? l : null, forge = material && l.star == null, mark = res && !forge;
+  const res = 'hit' in l ? l : null, forge = material && l.kind === 'Type', mark = res && !forge;
   const landed = res?.hit && res.got != null && !noLand, above = landed && l.star != null && res!.got! > l.star;
   const lucky = res && !res.hit && res.got != null && l.star != null && res.got >= l.star;
   return (
@@ -114,12 +126,12 @@ export function LeanChip({ l, material, noLand, extra }: { l: Lean | LeanResult;
 export function LeanChips({ leans, material }: { leans: readonly (Lean | LeanResult)[]; material?: boolean }) {
   return <span className="chips">{leans.length ? leans.map((l, i) => <LeanChip key={i} l={l} material={material} />) : <span className="ln" {...tipProps(['No leans', 'everything rolls free'])}><Icon shape="none" glyph={NO_LEANS_GLYPH} /></span>}</span>;
 }
-/** A Material ticket's base star chip: real, it becomes Craftsmanship (the ladder can climb it). */
+/** A Material ticket's star chip: its rarity (relics.md section 1). */
 export const BaseStar = ({ n }: { n: number }) =>
-  <span className="ln base" {...tipProps([`Base star ${starNum(n)}, real`, 'it becomes Craftsmanship; the reveal\'s ladder can climb it'])}><Icon shape="base" glyph={BASE_GLYPH} /><StarRow n={n} size="xs" tip={false} /></span>;
+  <span className="ln base" {...tipProps([`Star ${starNum(n)}: its rarity`, 'the Forger\'s skill sets the relic\'s Craftsmanship'])}><Icon shape="base" glyph={BASE_GLYPH} /><StarRow n={n} size="xs" tip={false} /></span>;
 /** A ticket's star: a Material's real base star, a unit ticket's label computed from its leans. */
 export function TicketStar({ kind, star, size = 'sm' }: { kind: string; star: number; size?: StarSize }) {
-  return kind === 'material' ? <StarRow n={star} size={size} tip={[`Base star ${starNum(star)}`, 'real: it becomes Craftsmanship']} focus />
+  return kind === 'material' ? <StarRow n={star} size={size} tip={[`Star ${starNum(star)}`, 'its rarity']} focus />
     : <StarRow n={star} size={size} tip={[`Star ${starNum(star)}`, 'a label computed from the leans']} focus />;
 }
 /** The flavor line under a ticket's chips, italic and unlabelled (D-0467: it never carries a fact the chips lack). */

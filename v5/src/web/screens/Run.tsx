@@ -645,7 +645,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
             poseAll('merc', 'idle');
             break;
           }
-          case 'drop': bank(); pop('stage', `🎁 ${e.drop.kind === 'goods' ? `${e.drop.qty} ${e.drop.good}` : 'an Unknown'}`, 'good'); say(e.text, 'good'); sfx('coins', { n: 3 }); break;
+          case 'drop': bank(); pop('stage', `🎁 ${e.drop.kind === 'goods' ? `${e.drop.qty} ${e.drop.good}` : e.drop.kind === 'ticket' ? 'an Unknown' : e.drop.kind === 'box' ? 'a lootbox' : 'a consumable'}`, 'good'); say(e.text, 'good'); sfx('coins', { n: 3 }); break;
           case 'injury': pop(e.unit, '🩹', 'bad'); say(e.text, 'bad'); break;
           case 'death': say(e.text, 'bad'); break;
           case 'info': say(e.text, 'ai'); break; // the AI's narration (D-0309) goes to the log; the banner shows beats only
