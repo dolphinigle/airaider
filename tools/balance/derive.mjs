@@ -584,7 +584,7 @@ function deriveOnce(C) {
     pr.purchaseRaw.push(x); pr.tight.push(Lp);
     lower += Math.max(1, Math.floor(x)) * rate * wk;
   }
-  pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.floor(x))); // whole Prestige, never above what the tightest level holds; 1 the least (D-1061)
+  pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.floor(x))); // whole Prestige (rounded down, so the held at the peak covers the tier's holds); 1 the least (D-1061)
   pr.purchase.forEach((x, i) => { if (pr.purchaseRaw[i] < 0.5) bad('R40', `a T${i + 1} purchase would hold ${r2(pr.purchaseRaw[i])} Prestige`, 'PRESTIGE_STAFF or BOUGHT'); });
   pr.purchase.forEach((x, i) => { if (i && x <= pr.purchase[i - 1]) bad('R40', `a T${i + 1} purchase holds ${x} Prestige, not more than a T${i} one`, 'PRESTIGE_STAFF'); });
   pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + lerp(T.TOGGLES, T.MAX_LEVEL)));
@@ -688,7 +688,7 @@ function deriveOnce(C) {
   const makerGoods = mk => Object.keys(NEED_GOOD).filter(n => T.WALK_MAKERS[n] === mk).map(n => NEED_GOOD[n]);
   const runWeekly = (st0, gold0) => { const st = { ...st0 }, lo = Object.fromEntries(ration.map(g => [g, Math.min(0, st0[g])])), out = []; let gold = gold0, goldLo = gold0;
     for (let wk = 0; wk < tEnd; wk++) {
-      const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.round(r.producers - openScribe(L)) + r.squad;
+      const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.floor(r.producers - openScribe(L) + 1e-9) + r.squad; // whole hands, never more than the row's company (D-1101: the Prestige staff are fractional; a part-Scribe is a Scribe, not a hand)
       const standing = o.standing.filter(mk => mk === T.WALK_MAKERS.start || wk >= 1), drawnG = Object.keys(o.need);
       const week = (n, from, need) => { const work = {}, net = g => (need[g] ?? 0) - (from[g] ?? 0);
         for (let k = 0; k < n; k++) { // each hand to the standing maker whose drawn goods hold the fewest weeks of net draw (plus the work already sent there; a good the opening holds none of, herbs and linen, first until its week is covered)
@@ -720,6 +720,7 @@ function deriveOnce(C) {
   for (const n of T.OPENING_OUT) if (D.weeklyLow[NEED_GOOD[n]] > 0.05) bad('R25', `${NEED_GOOD[n]} runs ${r2(D.weeklyLow[NEED_GOOD[n]])} short on the weekly ledger with no opening stock (D-1046)`, 'WALK_ORDER or WALK_MAKERS');
   // the stock as written: each good's lowest point rounded up (D-1055); wood at least START_WOOD (R26, D-1100 point 5)
   const stockUnits = Object.fromEntries(ration.map(g => [g, Math.ceil((byGood[g] / val(g)) * 100 - 1e-9) / 100]));
+  D.stockLowUnits = { ...stockUnits }; // the lowest points before START_WOOD (R26 reads the derived wood)
   stockUnits.wood = Math.max(T.START_WOOD, stockUnits.wood);
   // the weekly ledger's producers follow the stock (a sensible player staffs what runs short), so a run from the written stock can dip where
   // the run from none did not: each good is raised by its dip until neither ledger dips (a fixed point; the stock as written, R24)
@@ -1021,8 +1022,8 @@ function deriveOnce(C) {
   lo.requests = [6, 11, 16, 21].map(L => { const w = wAt(L), xp = Math.round(w * xpPer * (P(L) - P(1))), askWp = (2 * xp) / xpPer, m = (C.P.broker?.mult ?? {}).easy ?? 1.75, r = row(L);
     const budget = askWp * m * (1 + r.eff), weeks = L < LW.at ? 2 * w : w, trainers = L < LW.at ? 1 : 2, bonus = budget - askWp;
     return { L, xp, askWp, budget, gold: budget * T.WP_TO_GOLD, weeks, trainers, perTrainerWeek: bonus / (weeks * trainers), perQuester: r.wq.expected / r.squad }; });
-  // the Inn's and the Captive Market's ticket IR (D-1099 points 13 to 15): IR = k x the staff's base WP x the Effectiveness bonus; k so a
-  // one-worker building at the Lv 21 row (base WP BASE(21), the no-toggle buildings' Effectiveness: the row less its toggles) gives INN_IR_TOP
+  // the Inn's and the Captive Market's ticket IR (D-1099 points 13 to 15): IR = k x the staff's base WP x the whole Effectiveness (D-1101
+  // point 6); k so a one-worker building at the Lv 21 row (base WP BASE(21), its whole Effectiveness with its toggles on) gives INN_IR_TOP
   // R70 (D-1100 point 12, the designer: "(3) fix it."): the engine reads the building's whole Effectiveness, its toggles on at what they show
   // (TOGGLE_SHOWN x their net, D-1024; roster ticketIr reads buildingEff), so the Lv 21 row's building runs at EFF + (TOGGLE_SHOWN - 1) x the
   // toggles' net; k gives INN_IR_TOP there (0.26 had assumed no toggles)
