@@ -50,6 +50,10 @@ Claude reported that the build reads the Inn's and Captive Market's Effectivenes
 
 13. **The Inn's and the Captive Market's increased rarity is derived from the quests' increased rarity progression, smoothed, and the staff's WP counts** (amends point 5's one-for-one reading). Claude's proposal (pending the designer): anchors the paper's quest at each tier's peak, Lv 1 easy +0%, Lv 16 hard +200%, Lv 21 nightmare +800%; the smooth curve ln(1 + IR) = a (x^((L - 1) / 5) - 1), x = 1.8393 (from the two anchors), a = ln 3 / (x^3 - 1) = 0.2104: Lv 1 +0%, 6 +19%, 11 +65% (near medium's +50%), 16 +200%, 21 +800%. The building's own work picks L: its staff's WP at its Effectiveness is matched to the key table's row output (a merc of row L at the no-toggle buildings' Effectiveness: 1, 3.85, 7.5, 12.75, 22.55 WP at Lv 1, 6, 11, 16, 21), and the ticket rolls that L's increased rarity.
 
+The designer, verbatim (2026-11-22): "ok looks good. but just smooth it out so the formula is just simple like WP * effectiveness * [fixed number] for the rarity."
+
+14. **The Inn's and the Captive Market's increased rarity = 0.5 x the staff's WP x the building's Effectiveness** (the staff's WP before Effectiveness, summed over its staff; Effectiveness as its bonus, 0.5 for +50%; so the increased rarity is half the WP the Effectiveness adds). The fixed number is fitted to point 13's curve: on the key table's rows (a merc of the row at the no-toggle buildings' Effectiveness, 1 + 0.5 (L - 1) WP at 0 / 10 / 25 / 50 / 105%) it gives Lv 1 +0%, 6 +18%, 11 +75%, 16 +213%, 21 +578% against the curve's 0 / 19 / 65 / 200 / 800% (0.52 is the geometric-mean fit, rounded to 0.5; Claude's). Point 13's curve stays as its derivation; the formula is what the game runs.
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
