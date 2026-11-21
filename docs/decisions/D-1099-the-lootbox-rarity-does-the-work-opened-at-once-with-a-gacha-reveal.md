@@ -62,6 +62,12 @@ Claude reported the paper's result: a quest pays about 60% of its reward in coin
 
 16. **A quest's coin share differs by difficulty: easy 70%, medium 60%, hard 50%, nightmare 40%** of its reward (amends D-1097 point 14's half for quests). Claude's reading: the share is all the coin the quest pays, the gold part plus the gold its loot pull deals, as the 60% reported; the source's gold split per difficulty is derived on paper so the total lands there. Requests keep D-1097 point 14's half.
 
+Claude flagged the paper's open points (E-0382 step 4): the lean's size, the Broker's Hall reading Effectiveness twice (a Trainer-week 0.34x a quester-week at Lv 6, 1.5x at Lv 21), the tier-2 relic slots with no Forge before tier 3. The designer, verbatim (2026-11-22): "Lean should truple. A t4 upgrade give an option for super lean at 5x. Broker hall is incorrect, it doesnt count twice because training hall folds its eff to wp. Its same with goods production boosted by eff which is used for battle itrms boosted by eff. Agrre with forge tiet 2"
+
+17. **A War Room lean triples its row's weight; a tier-4 War Room upgrade opens a super lean at 5x** (replaces `P.loot.leanWeight`'s placeholder).
+18. **The Broker's Hall does not count Effectiveness twice**: the Training Pit folds its Effectiveness into the training WP, and the Hall's Effectiveness then raises the pay, as goods made at a building's Effectiveness feed battle items raised by the Arsenal's. The paper keeps both.
+19. **The Forge moves to tier 2** (it was a tier-3 building), so relics are forged in tier 2, where the relic slots open.
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
