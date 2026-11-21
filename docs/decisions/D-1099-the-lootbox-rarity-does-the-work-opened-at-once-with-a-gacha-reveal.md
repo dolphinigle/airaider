@@ -54,6 +54,10 @@ The designer, verbatim (2026-11-22): "ok looks good. but just smooth it out so t
 
 14. **The Inn's and the Captive Market's increased rarity = 0.5 x the staff's WP x the building's Effectiveness** (the staff's WP before Effectiveness, summed over its staff; Effectiveness as its bonus, 0.5 for +50%; so the increased rarity is half the WP the Effectiveness adds). The fixed number is fitted to point 13's curve: on the key table's rows (a merc of the row at the no-toggle buildings' Effectiveness, 1 + 0.5 (L - 1) WP at 0 / 10 / 25 / 50 / 105%) it gives Lv 1 +0%, 6 +18%, 11 +75%, 16 +213%, 21 +578% against the curve's 0 / 19 / 65 / 200 / 800% (0.52 is the geometric-mean fit, rounded to 0.5; Claude's). Point 13's curve stays as its derivation; the formula is what the game runs.
 
+The designer, verbatim (2026-11-22): "and 800% is too large i think, we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21."
+
+15. **The fixed number aims at +300% at Lv 21** (most good recruits come from lootboxes and quests, not the Inn): k = 3 / (11 x 1.05) = 0.26, so on the key table's rows Lv 1 +0%, 6 +9%, 11 +39%, 16 +110%, 21 +300% (amends point 14's 0.5; point 13's curve no longer sets it).
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
