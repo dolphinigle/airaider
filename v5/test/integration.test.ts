@@ -2,7 +2,8 @@
 
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine/index';
-import type { GameState } from '../src/engine/types';
+import type { Command, GameState } from '../src/engine/types';
+import { hardGame } from './unlock-helpers';
 import { autoPick, candidates, desiredJobs } from '../src/cli/policy';
 import { applySets, playSeed, sanity } from '../src/cli/bench';
 
@@ -70,16 +71,21 @@ describe('seams', () => {
   });
 
   it('both battle skills gain XP from a fight, fired or not (D-0298, combat.md "Skill XP")', () => {
-    let s = newGame({ seed: 5 });
-    while (!(s.phase === 'run' && s.quest.run && s.quest.run.at > 0 && s.quest.run.quest.nodes[0]!.kind === 'fight')) {
-      if (s.history.length > 20) throw new Error('no fight reached');
-      s = step(s, autoPick(s, choices(s))!.cmd).state;
-    }
+    // D-1102 point 7: an easy quest opens on its check, so the run is a medium's (a fight first), sent by hand and past that fight
+    let s = hardGame(5);
+    const q = s.quest.board.find(x => x.difficulty === 'medium')!;
+    expect(q.nodes[0]!.kind).toBe('fight');
+    for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as Command[]) s = step(s, cmd).state;
+    s = step(s, choices(s).find(c => c.id === 'go')!.cmd).state;
+    expect(s.phase).toBe('run');
+    expect(s.quest.run!.at).toBeGreaterThan(0);
     const run = s.quest.run!;
+    let read = 0;
     for (const id of run.squad) {
       const m = s.roster.mercs.find(x => x.id === id);
-      if (m?.battle.length) for (const b of m.battle) expect(run.skillUse[id]).toContain(b.skill);
+      if (m?.battle.length) for (const b of m.battle) { expect(run.skillUse[id]).toContain(b.skill); read++; }
     }
+    expect(read).toBeGreaterThan(0);
   });
 });
 

@@ -1347,8 +1347,10 @@ export function rosterChoices(s: GameState): Choice[] {
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
     // ids from the thing's own id, not its place: a chain (keep, then sell) must not slide onto the next item (E-0039 playtest r4)
-    ro.tickets.forEach((t, i) => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: #${i + 1} ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } }));
-    if (ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
+    // D-1102 point 6 (the designer: "pls remove all buttons taht allow you to open unknowns from anywhere except the unknown screen"):
+    // the reveal on the Unknowns screen only; the Reward screen keeps the met Strangers' hire / keep / let go
+    if (plan && sc === 'unknowns') ro.tickets.forEach((t, i) => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: #${i + 1} ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } }));
+    if (plan && sc === 'unknowns' && ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
     // the designer, 2026-11-20 ("there should be a warning if you try to hire above your manpower limit"): the hire's label carries
     // manpowerWarn (D-0839: it still blocks nothing); the GUI asks before it sends
     const over = manpowerWarn(s, 'merc');
@@ -1364,14 +1366,7 @@ export function rosterChoices(s: GameState): Choice[] {
     if (plan && ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && s.base.buildings.Dormitory) out.push({ id: 'toroom', label: 'Go to the Dormitory (buy a room there)', group: 'fix', cmd: { t: 'open', screen: 'dorm' } });
     if (plan && ro.met.some(m => m.captive) && freePens(s) <= 0 && s.base.buildings[PENS]) out.push({ id: 'topen', label: `Go to the ${PENS} (raise it for more pens)`, group: 'fix', cmd: { t: 'open', screen: 'cells' } });
   }
-  // X2 (E-0127 multi-pull): the Market reveals the Unknowns too (the tickets just bought with every other one), so a pull of several
-  // opens the result screen there; the met Strangers then wait on Unknowns (hire, keep, let go) as after any reveal
-  if (plan && sc === 'market' && ro.tickets.length) {
-    const t = ro.tickets[0]!;
-    out.push(ro.tickets.length > 1
-      ? { id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } }
-      : { id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: #1 ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } });
-  }
+  // D-1102 point 6: the Market no longer reveals the Unknowns (was X2's multi-pull there); they open on the Unknowns screen
   return out;
 }
 

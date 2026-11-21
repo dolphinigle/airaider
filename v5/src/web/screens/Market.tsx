@@ -64,10 +64,10 @@ function TraderSlot({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send })
   );
 }
 
-/** The waiting Unknowns as a fan of card backs, ×n and Pull all (the listed reveal); the met Strangers wait on the Unknowns screen. */
+/** The waiting Unknowns as a fan of card backs, ×n and a link to the Unknowns screen, where they open (D-1102 point 6); the met Strangers wait there too. */
 function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'>) {
-  const reveal = cs.find(c => c.cmd.t === 'reveal'), ts = s.roster.tickets, met = s.roster.met.length, back = cs.find(c => c.id === 'back');
-  if (!reveal && !met) return null;
+  const ts = s.roster.tickets, met = s.roster.met.length, back = cs.find(c => c.id === 'back');
+  if (!ts.length && !met) return null;
   const toUnknowns = (): void => { const r = act(back!.cmd); const u = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'unknowns'); if (u) act(u.cmd); };
   return (
     <span className="mk-fan" data-testid="market-pull">
@@ -75,7 +75,7 @@ function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'
         {ts.slice(0, 5).map(t => <TicketBack key={t.id} t={t} size="sm" />)}
       </span>}
       {ts.length > 0 && <span className="mk-fann">❓×{ts.length}</span>}
-      {reveal && <ChoiceBtn c={reveal} send={send} kind="small go">{ts.length > 1 ? 'Pull all' : 'Open'}</ChoiceBtn>}
+      {ts.length > 0 && back && <button type="button" className="btn small" data-testid="market-to-unknowns" {...tip([`${ts.length} Unknown${ts.length === 1 ? '' : 's'} waiting`, 'open them on the Unknowns screen'], { named: true })} onClick={toUnknowns}>❓ Unknowns ›</button>}
       {met > 0 && back && <button type="button" className="btn small" {...tip([`${met} Stranger${met === 1 ? '' : 's'} met`, 'waiting on Unknowns'], { named: true })} onClick={toUnknowns}>🧑×{met} ›</button>}
     </span>
   );

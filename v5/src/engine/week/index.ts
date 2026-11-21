@@ -305,7 +305,6 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
   const got = new Map<string, number>();
   for (const e of ev.slice(ev7)) if (e.t === 'skillXp') got.set(e.unit, (got.get(e.unit) ?? 0) + e.gained);
-  s.quest.skipped = away.length ? 0 : (s.quest.skipped ?? 0) + 1; // D-0750: a week with no quest sent eases next week's board by one more level
   const leveled: Record<string, { from: number; to: number }> = {}; // D-1094 point 33: a unit levels up as its top skill passes the rest
   for (const m of allUnits(s)) { const from = lv0.get(m.id) ?? m.level; if (m.level > from) { leveled[m.id] = { from, to: m.level }; tally(s, 'levelUp', m.level - from); } }
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves

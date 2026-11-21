@@ -38,9 +38,9 @@ describe('X2: lean words for both UIs (D-0467: the facts beside the flavor)', ()
   const l: Lean = { group: 'Skill', name: 'Doctor', star: 4, strength: 'probably' };
   it('the CLI chip has the strength glyph, the words and the icon glyph; the tooltip the group, the floor and the chance', () => {
     expect(leanChipText(l)).toBe('◕ Probably 4★ Doctor 🩺');
-    expect(leanTip(l)).toEqual(['Skill: Doctor, 4★ or better', 'Probably (75%)']);
-    expect(leanTip({ ...l, hit: true, got: 4.5 })[2]).toBe('Hit: landed 4½★, above the floor');
-    expect(leanTip({ ...l, hit: false })[2]).toBe('Missed');
+    expect(leanTip(l)).toEqual(['Skill: Doctor, 4★ or better', 'based on INT (Intelligence)', 'Probably (75%)']); // D-1102 point 3: a skill lean names its attribute
+    expect(leanTip({ ...l, hit: true, got: 4.5 })[3]).toBe('Hit: landed 4½★, above the floor');
+    expect(leanTip({ ...l, hit: false })[3]).toBe('Missed');
     expect(leanTip({ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'guaranteed', hit: true }, true)[0]).toBe('Material Type: Tool');
   });
   it('the flavor line is the words after the kind and star prefix', () => {
@@ -97,7 +97,10 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
   });
   it('the summary counts hits and misses of the rolled leans; the best card flips last', () => {
     const r = step(setup(), { t: 'reveal', ticket: 'all' }), cards = pullCards(r.state, r.events), sm = pullSummary(cards);
-    const rolled = cards.flatMap(c => c.promised.filter(l => c.kind !== 'material' || l.star != null));
+    // every lean is rolled (hit or missed) but a Material's Type; a Material's Skill lean has no star floor ("a Material for Cooking") and is
+    // rolled too (the board's shorter quests, D-1102 point 7, moved seed 21's dice onto such a Material)
+    const rolled = cards.flatMap(c => c.promised.filter(l => c.kind !== 'material' || l.kind !== 'Type'));
+    expect(rolled.every(l => typeof l.hit === 'boolean')).toBe(true);
     expect(sm.hit + sm.miss).toBe(rolled.length);
     expect(sm.hit).toBe(rolled.filter(l => l.hit).length);
     const units = cards.filter(c => c.kind !== 'material'), mats = cards.filter(c => c.kind === 'material');
@@ -147,16 +150,14 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
   });
 });
 
-describe('X2: the Market pulls the Unknowns too', () => {
-  it('two or more Unknowns: "Meet and identify all" on the Market; one: its own reveal; none: nothing', () => {
+describe('D-1102 point 6: the Unknowns open on the Unknowns screen only', () => {
+  it('the Market lists no reveal, however many wait; the Unknowns screen lists each and "all"', () => {
     let s = plan(newGame({ seed: 5 }), 'market');
+    s.roster.tickets.push(newTicket(s, 'recruit', 2, 1, 'market'), newTicket(s, 'recruit', 3, 1, 'market'));
     expect(choices(s).some(c => c.cmd.t === 'reveal')).toBe(false);
-    s.roster.tickets.push(newTicket(s, 'recruit', 2, 1, 'market'));
-    expect(choices(s).filter(c => c.cmd.t === 'reveal').map(c => c.cmd)).toEqual([{ t: 'reveal', ticket: s.roster.tickets[0]!.id }]);
-    s.roster.tickets.push(newTicket(s, 'recruit', 3, 1, 'market'));
-    const all = choices(s).find(c => c.id === 'rvall')!;
-    expect(all.cmd).toEqual({ t: 'reveal', ticket: 'all' });
-    s = step(s, all.cmd).state;
+    s = plan(s, 'unknowns');
+    expect(choices(s).filter(c => c.cmd.t === 'reveal')).toHaveLength(3);
+    s = step(s, choices(s).find(c => c.id === 'rvall')!.cmd).state;
     expect(s.roster.tickets).toHaveLength(0);
     expect(s.roster.met).toHaveLength(2);
   });

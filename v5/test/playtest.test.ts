@@ -1,7 +1,7 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
 import { itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
-import { openBeds } from './unlock-helpers';
+import { hardGame, openBeds } from './unlock-helpers';
 import { choices, newGame, step } from '../src/engine';
 import { estimateFight } from '../src/engine/fight';
 import { applyBaseCommand, costText, seedGold } from '../src/engine/base';
@@ -477,9 +477,11 @@ describe('E-0043 playtest round 9 fixes', () => {
   it('the run screen shows the rest of the quest\'s odds before a check too (the boss behind it read only after the check)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     const { restOfRun } = await import('../src/engine/fight');
-    let s: GameState = newGame({ seed: 109 });
+    // D-1102 point 7: an easy quest is a check and its boss, so the run is a medium's: a fight, then its checks before the boss
+    let s: GameState = hardGame(109);
     const go = (c: Parameters<typeof step>[1]): void => { const r = step(s, c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); s = r.state; };
-    const q = s.quest.board.find(x => x.nodes[0]?.kind === 'fight' && x.nodes[1]?.kind === 'check')!;
+    const q = s.quest.board.find(x => x.difficulty === 'medium' && x.nodes[0]?.kind === 'fight' && x.nodes[1]?.kind === 'check')!;
+    expect(q).toBeDefined();
     go({ t: 'selectQuest', quest: q.id });
     go({ t: 'fillSquad' });
     go({ t: 'confirmPlan' });

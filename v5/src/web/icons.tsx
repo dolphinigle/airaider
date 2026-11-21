@@ -7,16 +7,17 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
-import type { JobDef } from '../engine/data';
+import { SKILL_ATTR, type JobDef, type SkillName } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  P, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, VALUE_GLYPH, valueStar,
+  P, skillAttrText, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, VALUE_GLYPH, valueStar,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
 import { qualityIcon } from './AttrIcon';
 import { TypeIcon } from './TypeIcon';
 import { SkillIcon } from './SkillIcon';
+import { SET_KIND, TraitArt } from './TraitArt';
 import './icons.css';
 
 /** A star as words, for tooltips only: "4½★". */
@@ -75,14 +76,14 @@ export function JobWhoIcons({ j, small }: { j: JobDef; small?: boolean }) {
 /** A skill as an icon with its star row (cards, the reveal): the name and star in the tooltip. */
 export function SkillStar({ name, star, battle, lean, level }: { name: string; star: number; battle?: boolean; lean?: boolean; level?: number }) {
   return (
-    <span className={`sk${lean ? ' lean' : ''}`} {...tipProps([`${name} ${starNum(star)}`, `${battle ? 'Battle skill' : 'Skill'}${lean ? ', from a lean on the Unknown' : ''}`, level != null && `Level ${Math.floor(level)}`])}>
+    <span className={`sk${lean ? ' lean' : ''}`} {...tipProps([`${name} ${starNum(star)}`, `${battle ? 'Battle skill' : 'Skill'}${lean ? ', from a lean on the Unknown' : ''}`, SKILL_ATTR[name as SkillName] ? skillAttrText(name as SkillName) : null, level != null && `Level ${Math.floor(level)}`])}> {/* D-1102 point 3: its attribute */}
       <Icon shape={battle ? 'battle' : 'skill'} glyph={<SkillIcon skill={name} />} lean={lean} /><StarRow n={star} size="xs" tip={false} />{level != null && <b className="sklv">{Math.floor(level)}</b>}
     </span>
   );
 }
 /** A trait as an icon (race, gender, body, mark, personality, mood): the name and kind in the tooltip. */
 export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: string; lean?: boolean; extra?: string }) =>
-  <Icon shape="trait" glyph={traitGlyph(kind, name)} lean={lean} tip={[kind === 'race' ? raceLabel(name) : name.charAt(0).toUpperCase() + name.slice(1), `${kind.charAt(0).toUpperCase() + kind.slice(1)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
+  <Icon shape="trait" glyph={<TraitArt kind={kind} name={name} />} lean={lean} tip={[kind === 'race' ? raceLabel(name) : name.charAt(0).toUpperCase() + name.slice(1), `${kind.charAt(0).toUpperCase() + kind.slice(1)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
 /** A found or forged quality as an icon with its star row. */
 export function QualityStar({ group, value, star, lean, hit, eff }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean; eff?: number }) {
   // relics.md section 4: `eff` the stars it works at (held to the Craftsmanship): shown filled, the base after it written ("/4★")
@@ -234,7 +235,7 @@ export function IconKey({ dark }: { dark?: boolean }) {
           <section><h3>Tile shapes</h3><div className="kgrid">
             {it(<Icon shape="skill" glyph={<SkillIcon skill="Doctor" />} />, 'Skill')}
             {it(<Icon shape="battle" glyph={<SkillIcon skill="Melee" />} />, 'Battle skill')}
-            {it(<Icon shape="trait" glyph={traitGlyph('body', 'Strong')} />, 'Trait')}
+            {it(<Icon shape="trait" glyph={<TraitArt kind="body" name="Strong" />} />, 'Trait')}
             {it(<Icon shape="quality" glyph={qualityGlyph('Element', 'Fire')} />, 'Found quality')}
             {it(<Icon shape="type" glyph={<TypeIcon type="Tool" />} />, 'Material Type')}
             {it(<Icon shape="base" glyph={BASE_GLYPH} />, 'Base star (becomes Craftsmanship)')}
@@ -248,7 +249,7 @@ export function IconKey({ dark }: { dark?: boolean }) {
             {it(<Icon shape="none" glyph={NO_LEANS_GLYPH} />, 'No leans')}
             {it(<span className="upb" aria-hidden="true">⤴</span>, 'Climbed above its base star')}
           </div></section>
-          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={set.shape === 'skill' || set.shape === 'battle' ? <SkillIcon skill={n} /> : qualityIcon(set.label, n, set.glyph(n))} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
+          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={set.shape === 'skill' || set.shape === 'battle' ? <SkillIcon skill={n} /> : SET_KIND[set.label] ? <TraitArt kind={SET_KIND[set.label]!} name={n} /> : qualityIcon(set.label, n, set.glyph(n))} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
         </div>
       </Modal>
     </>

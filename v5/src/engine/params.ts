@@ -633,7 +633,10 @@ export const P = {
     // 2 / 3 / 4 fights and 1 / 2 / 2 checks, the quests.md sketch, D-0305); every quest keeps two fights so the retreat between them stays
     // D-0644 (designer: "quests are still too long. make the medium ones two fights instead of three. reserve three for long / hard
     // quest"): easy 2 fights + 1 check (was 3 + 1), medium 2 + 2 (as it was), hard 3 + 1 (was 2 + 1): three fights only on hard
-    length: { easy: { fights: 2, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 3, checks: 1 }, nightmare: { fights: 3, checks: 1 } } as Record<string, { fights: number; checks: number }>, // D-0804: the nightmare is shaped like the hard quest
+    // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles. in general, lets make easy = 1 fight, medium
+    // and hard = 2 fights, nightmare = 3 fights."): easy 1 fight (the boss) + 1 check before it, medium 2 + 2, hard 2 + 1, nightmare 3 + 1;
+    // each quest's enemyBudget (the whole quest's foe, D-0604) unchanged, split over its fights
+    length: { easy: { fights: 1, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 2, checks: 1 }, nightmare: { fights: 3, checks: 1 } } as Record<string, { fights: number; checks: number }>,
     // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
     // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so

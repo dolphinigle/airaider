@@ -11,6 +11,7 @@ import { seedRng } from '../src/engine/rng';
 import { clone } from '../src/engine/util';
 import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
+import { openHard } from './unlock-helpers';
 // D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
 // whole pay in gold (quest.test's D-1049 test pins the split)
 
@@ -336,7 +337,7 @@ describe('D-0406: Free Stuff', () => {
 });
 
 describe('D-0406: Quest Danger and Quest Boon', () => {
-  const board = (event?: string): GameState => { const s = newGame({ seed: 8 }); if (event) force(s, event); s.quest.board = makeBoard(s); return s; };
+  const board = (event?: string, hard = false): GameState => { const s = newGame({ seed: 8 }); if (hard) openHard(s); if (event) force(s, event); s.quest.board = makeBoard(s); return s; };
   const hp = (q: GameState['quest']['board'][number]): number => makeFoes(q, q.nodes.findIndex(n => n.kind === 'fight')).reduce((a, f) => a + f.hp, 0);
   it('Foul Weather: foes +25% on every card, the odds read it', () => {
     const base = board(), foul = board('danger.foul');
@@ -349,15 +350,20 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
     });
   });
   it('Blood Moon: foes +40% and one extra foe a fight, each as strong as before', () => {
-    const base = board(), moon = board('danger.moon');
+    // D-1102 point 7: an easy quest's one fight is its boss, so the plain fight is read on the medium and hard cards (the Hard quests upgrade on)
+    const base = board(undefined, true), moon = board('danger.moon', true);
+    let read = 0;
     base.quest.board.forEach((q, i) => {
-      const m = moon.quest.board[i]!, at = q.nodes.findIndex(n => n.kind === 'fight');
-      const a = makeFoes(q, at), b = makeFoes(m, at);
+      const m = moon.quest.board[i]!, at = q.nodes.findIndex(n => n.kind === 'fight' && !n.boss);
+      if (at < 0) return;
+      read++;
+      const a = makeFoes(q, at), b = makeFoes(m, at), sum = (xs: typeof a) => xs.reduce((t, f) => t + f.hp, 0);
       expect(b).toHaveLength(a.length + 1);
       const plain = (xs: typeof a) => xs.filter(f => !f.boss);
-      expect(hp(m) / hp(q)).toBeCloseTo((1.4 * (b.length)) / a.length, 1);
+      expect(sum(b) / sum(a)).toBeCloseTo((1.4 * (b.length)) / a.length, 1);
       expect(plain(b)[0]!.hp / plain(a)[0]!.hp).toBeCloseTo(1.4, 1); // per foe: the +40%
     });
+    expect(read).toBe(3); // the medium, medium and hard cards
   });
   it('Dread Fog: the squad starts a quest at half HP (the odds read it)', () => {
     let s = force(newGame({ seed: 8 }), 'danger.fog');

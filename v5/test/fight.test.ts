@@ -536,11 +536,15 @@ describe('D-0561 item 9: the matchup chips', () => {
 });
 
 describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
-  /** A game on its run screen: board quest 1 at squad size `size`, the squad by fill, the run's foes at `level`. */
-  function inRun(seed: number, level: number, size: 1 | 2 = 1): GameState {
-    let s = newGame({ seed });
-    s.quest.board[0]!.size = size;
-    for (const id of ['q1', 'fill', 'ok', 'end']) {
+  /** A game on its run screen: board quest 1 at squad size `size`, the squad by fill, the run's foes at `level`. `twoFights`: the
+   *  board dealt with the Hard quests upgrade and its first medium card sent instead (D-1102 point 7: an easy quest has one fight, so HP
+   *  carried between fights is read on a medium's two). */
+  function inRun(seed: number, level: number, size: 1 | 2 = 1, twoFights = false): GameState {
+    let s = twoFights ? hardGame(seed) : newGame({ seed });
+    const at = twoFights ? s.quest.board.findIndex(q => q.difficulty === 'medium') : 0;
+    s.quest.board[at]!.size = size;
+    if (twoFights) expect(s.quest.board[at]!.nodes.filter(n => n.kind === 'fight')).toHaveLength(2);
+    for (const id of [`q${at + 1}`, 'fill', 'ok', 'end']) {
       const c = choices(s).find(x => x.id === id);
       expect(c, `${id}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
       s = step(s, c!.cmd).state;
@@ -553,7 +557,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
   it('C25: HP carries between a quest\'s fights and is full again at the base', () => {
     let seen = 0;
     for (let seed = 1; seed <= 6; seed++) {
-      let s = inRun(seed, 2);
+      let s = inRun(seed, 2, 1, true);
       const id = s.quest.run!.squad[0]!;
       let fights = 0;
       for (let k = 0; k < 12 && !s.quest.run!.result; k++) {
@@ -572,7 +576,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
   it('C24: a merc at 0 HP gains 1 injury and starts the next fight at 1 HP (+ D-0324\'s heal after a won fight)', () => {
     let seen = 0;
     for (let seed = 1; seed <= 30 && seen < 2; seed++) {
-      let s = inRun(seed, 6, 2);
+      let s = inRun(seed, 6, 2, true);
       for (let k = 0; k < 12 && !s.quest.run!.result; k++) {
         const isFight = s.quest.run!.quest.nodes[s.quest.run!.at]!.kind === 'fight';
         const before = Object.fromEntries(s.roster.mercs.map(m => [m.id, m.injuries.length]));

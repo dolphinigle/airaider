@@ -188,10 +188,6 @@ export function worldView(s: GameState): { threat: number; full: number; band: n
   return { threat, full, band, risesIn, line };
 }
 
-/** D-0750: with no quest sent this week, the level next week's board eases to (the world level now, one more level off; never below 1). */
-export function easedNext(s: GameState): number {
-  return Math.max(1, worldLevel(s, squadSize(s)) - (s.quest.skipped ?? 0) - 1);
-}
 
 /** D-0305: targeting is War Room T2. */
 export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War Room']?.tier ?? 0) >= 2;
@@ -233,10 +229,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   if (len.checks > gaps) after[gaps - 1]! += len.checks - gaps;
   const wp = questWp(s, level), budget = questBudget(s, size, difficulty, wp);
   const nodes: QuestNode[] = [];
-  for (let i = 0; i < len.fights; i++) {
-    const foes = mods.includes('Swarm') ? P.fight.swarmFoes : mods.includes('Single target') ? 1 : int(r, q.foeCount[0]!, q.foeCount[1]!);
-    nodes.push({ kind: 'fight', foes, boss: i === len.fights - 1, gold: 0, drop: null });
-    for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) {
+  const check = (): void => {
       const amount = Math.round(budget * q.checkReward), skill = nextSkill();
       // E-0043 r8b: a failed check costs a fair stake, P.quest.checkStake of what a pass adds (E-0042: an even ±10% made every
       // unanswered check a third of a medium's gold)
@@ -245,7 +238,13 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
       const gate = difficulty !== 'easy' && chance(r, q.checkFailChance) && cd.best(skill) >= q.gateMinChance;
       const fail: CheckOutcome = gate ? { kind: 'fail', amount: 0 } : { kind: 'shrink', amount: Math.round(amount * q.checkStake) };
       nodes.push({ kind: 'check', skill, pass: { kind: 'grow', amount }, fail, drop: null });
-    }
+  };
+  // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles"): a one-fight quest's checks come before its boss
+  if (len.fights === 1) for (let k = 0; k < len.checks; k++) check();
+  for (let i = 0; i < len.fights; i++) {
+    const foes = mods.includes('Swarm') ? P.fight.swarmFoes : mods.includes('Single target') ? 1 : int(r, q.foeCount[0]!, q.foeCount[1]!);
+    nodes.push({ kind: 'fight', foes, boss: i === len.fights - 1, gold: 0, drop: null });
+    for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) check();
   }
   // D-1000: a star for every dealt starred mod (an AI swap from the deal keeps one) and the Resist, from the difficulty's list
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
@@ -301,10 +300,11 @@ function standingNightmare(s: GameState, last: Run | null): Quest | null {
  */
 export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const size = squadSize(s), world = worldLevel(s, size), squad = boardSquad(s, size);
-  const level = Math.max(1, world - (s.quest.skipped ?? 0)); // D-0750: one level off a week with no quest sent, never below Lv 1
+  // D-1102 point 8 (the designer: "remove the \"level of quest go down by 1\" when you do nothing. you can control the level if too high by
+  // reducing prestige enough."): the board is made at the world level; a week with no quest sent no longer eases it (was D-0750)
+  const level = world;
   const two = boardSquad(s, cardSize('easy', size));
   const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, size), level, d === 'easy' ? two : squad)); // D-0991, D-0984
-  if (level < world) for (const q of weekly) q.eased = world - level;
   const standing = standingNightmare(s, last);
   const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, squad) : null;
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;

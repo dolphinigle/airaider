@@ -11,7 +11,7 @@ import { P } from '../params';
 import { chance, pick, weighted, type RngState } from '../rng';
 import {
   BATTLE_SKILLS, BODY_AXES, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STRENGTH_GLYPH, TYPE_GLYPH, WORK_SKILLS, raceLabel, type Race,
-  qualityGlyph, skillGlyph, traitGlyph, type IconShape, type SkillName,
+  qualityGlyph, skillGlyph, traitGlyph, type IconShape, type SkillName, SKILL_ATTR, ATTR_NAME,
 } from '../data';
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
@@ -217,6 +217,8 @@ export const strengthText = (k: Strength): string => `${STRENGTH_WORD[k]} (${Mat
  */
 export function leanTip(l: Lean | LeanResult, material = false): string[] {
   const out = [`${leanGroupLabel(l)}: ${leanLabel(l)}${l.star != null ? `, ${STAR_NUM(l.star)} or better` : ''}`, strengthText(l.strength)];
+  // D-1102 point 3 (the designer: "still can't hover over skills in unknow menu to know what its STR/DEX alignments are"): a skill lean names its attribute
+  if (l.group === 'Skill' && (SKILL_ATTR as Record<string, string>)[l.name]) out.splice(1, 0, `based on ${SKILL_ATTR[l.name as SkillName]} (${ATTR_NAME[SKILL_ATTR[l.name as SkillName]]})`);
   if (!('hit' in l)) return out;
   if (material && l.kind === 'Type') out.push('For the forge: a Type it suits (the Forge orders it first)');
   else if (l.hit) out.push(`Hit${l.got != null ? `: landed ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ', above the floor' : ', on the floor'}` : ''}`);

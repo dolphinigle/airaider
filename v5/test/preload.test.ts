@@ -171,7 +171,7 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
       const r = go(s, { t: 'goAll' });
       const t = r.roster.tickets.find(x => ts.some(y => y.id === x.id));
       if (!t) continue;
-      const want = r.roster.hidden![t.id]!, met = go(r, choices(r).find(c => c.cmd.t === 'reveal' && c.cmd.ticket === t.id)!.cmd).roster.met.at(-1)!;
+      const want = r.roster.hidden![t.id]!, met = go({ ...r, phase: 'plan', screen: { name: 'unknowns', from: 'base' } }, { t: 'reveal', ticket: t.id }).roster.met.at(-1)!; // D-1102 point 6: opened on the Unknowns screen; the rolled recruit is still the one met
       expect(met.skills).toEqual(want.skills);
       return;
     }

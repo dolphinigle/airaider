@@ -4,7 +4,7 @@
 
 import type { Drop, GameState } from '../types';
 import { estimateQuest } from '../fight';
-import { dropWords, easedNext, gateChance, questGold } from '../quest';
+import { dropWords, gateChance, questGold } from '../quest';
 import { ticketShown } from '../roster/tickets';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
@@ -37,8 +37,6 @@ export interface EndWeekSummary {
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
   goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
-  /** D-0750: no quest runs this week (none picked, or the squad not full): the level next week's quests ease to; null when one runs */
-  easeTo: number | null;
 }
 
 export function endWeekSummary(s: GameState): EndWeekSummary {
@@ -72,6 +70,5 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
     lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods,
     gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages + e.treatment, treatment: e.treatment, treatShort: e.treatShort },
     prestige: { before: e.prestige.before, after: e.prestige.held, change: e.prestige.change, dims: e.prestige.dims },
-    easeTo: quest?.full ? null : easedNext(s),
   };
 }

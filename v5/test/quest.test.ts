@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openHard } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openHard, openNightmare } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
@@ -115,23 +115,40 @@ describe('the quest card (quests.md "The quest card")', () => {
     }
   });
 
-  it('D-0644: a hard quest has three fights, an easy one two, and a larger enemy budget, shared over its fights, the boss the larger share', () => {
+  it('D-1102 point 7: an easy quest is a check and its boss fight; medium and hard two fights, the nightmare three', () => {
+    const shape = (q: Quest) => q.nodes.map(n => (n.kind === 'fight' ? (n.boss ? 'boss' : 'fight') : n.kind));
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 10; seed++) {
+      const s = openNightmare(newGame({ seed })); // easy, medium, hard, hard and a fresh nightmare
+      for (const q of makeBoard(s)) {
+        seen.add(q.difficulty);
+        const fights = q.nodes.filter(n => n.kind === 'fight').length;
+        if (q.difficulty === 'easy') expect(shape(q)).toEqual(['check', 'boss']); // "for easy quests, just make it a skill check and boss battles"
+        else expect(fights).toBe({ medium: 2, hard: 2, nightmare: 3 }[q.difficulty]); // "medium and hard = 2 fights, nightmare = 3 fights"
+        expect(shape(q).at(-1)).toBe('boss');
+      }
+    }
+    expect([...seen].sort()).toEqual(['easy', 'hard', 'medium', 'nightmare']);
+  });
+
+  it('D-1102 point 7: a hard quest has two fights, an easy one one (its boss), and a larger enemy budget, shared over its fights, the boss the larger share', () => {
     const qs = boards(newGame({ seed: 2 }), 10).flat();
     const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight');
     const easy = qs.find(q => q.difficulty === 'easy')!, hard = qs.find(q => q.difficulty === 'hard')!;
-    expect(fights(hard).length).toBe(3); // D-0644: three fights only on hard
-    expect(fights(easy).length).toBe(2);
+    expect(fights(hard).length).toBe(2); // D-1102 point 7: "medium and hard = 2 fights"
+    expect(fights(easy).length).toBe(1); // D-1102 point 7: "easy = 1 fight", the boss
     expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy)); // the whole quest holds more foe (the card's level in: easy sits a level under, hard one over)
     for (const q of [easy, hard]) { // the fights' shares sum to the budget; each fight's foe HP and damage scale with its share
       const fs = fights(q);
       expect(fs.reduce((a, n) => a + fightShare(q, n.kind === 'fight' && n.boss), 0)).toBeCloseTo(P.quest.enemyBudget[q.difficulty]!, 9);
       expect(fightShare(q, true)).toBeCloseTo(P.quest.bossShare * fightShare(q, false), 9);
     }
-    expect(fightShare(hard, false)).toBeGreaterThan(0.95 * fightShare(easy, false)); // D-0792 (E-0350): hard 2.75 over three fights: a normal fight takes about an easy one's share (0.86), at a card two levels higher
-    const same = { ...hard, level: easy.level, size: easy.size, mods: [], foeMult: 1, foeExtra: 0 }; // the same plain fight on each
-    const at = (q: Quest) => q.nodes.findIndex(n => n.kind === 'fight' && !n.boss);
-    const hp = (q: Quest) => makeFoes(q, at(q)).reduce((a, f) => a + f.hp, 0); // a normal fight's foe HP (its total, whatever the foe count)
-    expect(hp(same)).toBeGreaterThan(0.95 * hp({ ...easy, mods: [], foeMult: 1, foeExtra: 0 })); // D-0792: at the same level a hard normal fight is about an easy one (1% under at 2.75)
+    expect(fightShare(easy, true)).toBeCloseTo(P.quest.enemyBudget.easy!, 9); // D-1102 point 7: the easy quest's whole foe budget sits in its one (boss) fight
+    // the same plain boss fight at the same level: the hard quest's boss holds its share of the hard budget, the easy boss the whole easy budget
+    const same = { ...hard, level: easy.level, size: easy.size, mods: [], foeMult: 1, foeExtra: 0 }, plainEasy = { ...easy, mods: [], foeMult: 1, foeExtra: 0 };
+    const boss = (q: Quest) => q.nodes.findIndex(n => n.kind === 'fight' && n.boss);
+    const hp = (q: Quest) => makeFoes(q, boss(q)).reduce((a, f) => a + f.hp, 0); // the boss fight's foe HP (its total, whatever the foe count)
+    expect(hp(same) / hp(plainEasy)).toBeCloseTo(fightShare(hard, true) / fightShare(easy, true), 2);
   });
 
   it('battle mods set the foe count (Swarm 5, Single target 1, else 2–4)', () => {
@@ -163,7 +180,7 @@ describe('the value budget (quests.md "The value budget")', () => {
     expect(goods).toBeGreaterThan(0);
   });
 
-  it('5. a harder quest has a larger budget and a larger enemy budget; only hard has three fights (D-0644)', () => {
+  it('5. a harder quest has a larger budget and a larger enemy budget; easy one fight, medium and hard two (D-1102 point 7)', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = openHard(newGame({ seed: 9 })); // D-0804: the hard card on
       levelUp(s, level);
@@ -171,7 +188,7 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
-      expect([fights(e!), fights(m!), fights(h!)]).toEqual([2, 2, 3]); // D-0644: medium two fights, three reserved for hard
+      expect([fights(e!), fights(m!), fights(h!)]).toEqual([1, 2, 2]); // D-1102 point 7: "easy = 1 fight, medium and hard = 2 fights"
       expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
       expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
       expect(questBudget(s, h!.size, 'nightmare', h!.wp)).toBeGreaterThan(questBudget(s, h!.size, 'hard', h!.wp)); // D-0804: the nightmare the richest, at hard's level

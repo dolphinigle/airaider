@@ -7,6 +7,7 @@ import { setView } from '../researchView';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
+import { TraitArt } from '../TraitArt';
 import { ChoiceBtn } from '../ui';
 import { Chip, Modal, tip } from '../kit';
 import './weekplan.css';
@@ -38,7 +39,7 @@ const NAMED_TRAITS = ['personality', 'background', 'style'];
 export function NamedTraits({ m }: { m: Merc }) {
   const ts = m.traits.filter(t => NAMED_TRAITS.includes(t.kind));
   const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
-  return ts.length ? <div className="chips" data-testid="named-traits">{ts.map(t => <Chip key={`${t.kind}-${t.name}`} size="sm" icon={traitGlyph(t.kind, t.name)} text={cap(t.name)} tip={[cap(t.kind)]} />)}</div> : null;
+  return ts.length ? <div className="chips" data-testid="named-traits">{ts.map(t => <Chip key={`${t.kind}-${t.name}`} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={cap(t.name)} tip={[cap(t.kind)]} />)}</div> : null;
 }
 
 /** D-0349: show the next step until the Library is built: the Library's icon, three words, and its Build (or the way to the base). */

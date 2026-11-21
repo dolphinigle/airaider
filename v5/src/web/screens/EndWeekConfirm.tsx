@@ -64,7 +64,6 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
               {!w.quest.full && <p className="ew-qoff" data-testid="ew-qoff">Squad {w.quest.squad.length}/{w.quest.size}: the quest will not run this week</p>}
             </div>
           ) : <p className="ew-none">⚔️ No quest this week</p>}
-          {w.easeTo != null && <p className="ew-qoff" data-testid="ew-ease">No quest this week: next week's quests ease by one level (to Lv {w.easeTo})</p>}
         </section>
         <section className="ew-sec" data-testid="ew-lanes">
           <div className="ew-lanes">

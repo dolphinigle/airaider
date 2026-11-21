@@ -23,6 +23,7 @@ import { Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './training.css';
 import { SkillIcon } from '../SkillIcon';
+import { TraitArt } from '../TraitArt';
 import { TypeIcon } from '../TypeIcon';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
@@ -110,7 +111,7 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
   const fill = requestMatches(s, r).map(m => ({ m, c: cs.find(c => c.id === `hf${n}u${m.id.replace(/^\D+/, '')}`) })).filter(x => x.c), near = requestNear(s, r);
   const reroll = cs.find(c => c.id === `hr${n}`), weeks = requestWeeksLeft(s, r);
   const want = <>{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
-    {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}>{traitGlyph(r.trait.kind, r.trait.value)}</span>}</>;
+    {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}><TraitArt kind={r.trait.kind} name={r.trait.value} /></span>}</>;
   const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${P.broker.mult[r.difficulty]})`])}
     {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
     <Chip size="sm" icon="➕" text="its worth" tip={["And the captive's worth", 'over the ask, in gold, when it is sold']} />

@@ -8,10 +8,10 @@ import { advanceRun, startRun } from '../src/engine/quest';
 import { seedRng } from '../src/engine/rng';
 import { hardGame } from './unlock-helpers';
 
-/** A game on its run screen with quest `i` of the board and its strongest squad. */
-function onRun(seed: number, i: number): GameState {
-  let s = newGame({ seed });
-  const q = s.quest.board[i]!;
+/** A game on its run screen with quest `q` of its board and its strongest squad. */
+function onRun(s0: GameState, pick: (q: Quest, i: number) => boolean): GameState {
+  let s = s0;
+  const q = s.quest.board.find(pick)!;
   s = step(s, { t: 'selectQuest', quest: q.id }).state;
   s = step(s, { t: 'fillSquad' }).state;
   s = step(s, { t: 'confirmPlan' }).state;
@@ -55,7 +55,9 @@ describe('E-0043 r8a: the shown odds', () => {
   });
 
   it('the run screen: the next fight at the HP now, and the rest of the quest from here', () => {
-    const s = onRun(7, 1), f = nextFight(s)!;
+    // D-1102 point 7: an easy quest opens on its check, so the run starts on a two-fight medium (a fight first, the boss behind it)
+    const s = onRun(hardGame(7), q => q.difficulty === 'medium' && q.nodes[0]?.kind === 'fight'), f = nextFight(s)!;
+    expect(f.rest.fights.length).toBe(2);
     expect(f.estimate).toEqual(f.rest.fights[0]);
     expect(f.rest.fights.length).toBe(s.quest.run!.quest.nodes.filter(n => n.kind === 'fight').length);
     // less HP, worse odds
@@ -78,7 +80,7 @@ describe('E-0043 r8a: the shown odds', () => {
 
 describe('D-0730: no Retreat', () => {
   it('a run lists no Retreat and the command is gone: a quest sent plays to its end', () => {
-    const s = onRun(7, 1);
+    const s = onRun(newGame({ seed: 7 }), (_, i) => i === 1);
     expect(choices(s).map(c => c.id)).not.toContain('retreat');
     expect(step(s, { t: 'retreat' } as unknown as Command).events.some(e => e.t === 'error')).toBe(true);
     const done = step(s, { t: 'goAll' }).state;

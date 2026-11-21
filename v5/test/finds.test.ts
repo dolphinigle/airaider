@@ -134,9 +134,12 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     const t = newGame({ seed: 3 }), ev2: GameEvent[] = [];
     t.base.prestige.rungs = 0; t.base.prestige.held = rungAt(0);
     claimRungs(t, ev2);
-    expect(t.roster.tickets.at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });
-    expect(t.roster.tickets.at(-1)!.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans, the rung's star promised by a Guaranteed lean
-    expect(finds(ev2)[0]).toMatchObject({ at: 'prize', kind: 'recruit', ref: t.roster.tickets.at(-1)!.id });
+    // the prize's ticket by its find moment's ref: the small rung after it opens a lootbox whose own drops may hold a ticket too (D-1102
+    // point 7's shorter quests moved the dice, and seed 3's box now drops a 1★ recruit after the prize)
+    expect(finds(ev2)[0]).toMatchObject({ at: 'prize', kind: 'recruit' });
+    const prize = t.roster.tickets.find(k => k.id === finds(ev2)[0]!.ref);
+    expect(prize).toMatchObject({ kind: 'recruit', from: 'prestige' });
+    expect(prize!.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans, the rung's star promised by a Guaranteed lean
   });
 
   it('a small rung has no find moment; the top bar and the header name what the next rung pays and the next prize', () => {

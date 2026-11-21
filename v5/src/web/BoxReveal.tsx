@@ -84,7 +84,9 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
   // the turning order: the lowest rarity first, the best last (ties keep the box's order)
   const order = useMemo(() => finds.map((f, i) => [f.tier, i] as const).sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[1]), [finds]);
   const bestI = order.at(-1) ?? -1, bestFlair = bestI >= 0 ? flair(finds[bestI]!) : 1;
-  const [stage, setStage] = useState<'box' | 'cards'>(() => (reduced() ? 'cards' : 'box'));
+  // D-1102 point 5 (the designer: "when you receive a lotobox you should press "open" first instead of it auto opening" / "the screen should
+  // not allow you to do anythign else other than that"): the box waits, closed, for Open; nothing else on the screen answers until it is done
+  const [stage, setStage] = useState<'box' | 'cards'>('box');
   const [flipped, setFlipped] = useState<boolean[]>(() => finds.map(() => reduced()));
   const [charging, setCharging] = useState(-1);
   const timers = useRef<number[]>([]);
@@ -92,12 +94,9 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
   const flip = (i: number): void => setFlipped(f => (f[i] ? f : f.map((x, k) => x || k === i)));
   const done = stage === 'cards' && flipped.every(Boolean);
 
-  // 1. the box under its star, then the burst
-  useEffect(() => {
-    if (stage !== 'box') return;
-    const t = window.setTimeout(() => setStage('cards'), 1300);
-    return () => clearTimeout(t);
-  }, [stage]);
+  // 1. the box under its star waits for Open (no auto-open)
+  const openRef = useRef<HTMLButtonElement | null>(null);
+  useEffect(() => { if (stage === 'box') openRef.current?.focus(); }, [stage]);
   // 2. the rising rhythm: each gap shorter than the last; the best last, after a build-up
   useEffect(() => {
     if (stage !== 'cards' || reduced()) return;
@@ -115,10 +114,15 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
   useEffect(() => { if (done && !played.current) { played.current = true; sfx(bestFlair >= 4 ? 'levelUp' : 'success'); } }, [done, bestFlair]);
   // Escape and Enter close once everything is shown; the page under does not scroll
   useEffect(() => {
-    const k = (e: KeyboardEvent): void => { if ((e.key === 'Escape' || e.key === 'Enter') && done && !document.querySelector('.k-layer, .keyov')) { e.preventDefault(); onClose(); } };
-    document.addEventListener('keydown', k);
+    // the reveal owns the keyboard: no other screen's shortcut runs under it (capture, stopped); Escape and Enter close once all is shown
+    const k = (e: KeyboardEvent): void => {
+      const inside = e.target instanceof Node && !!document.querySelector('[data-testid="box-reveal"]')?.contains(e.target);
+      if ((e.key === 'Escape' || e.key === 'Enter') && done) { e.preventDefault(); e.stopPropagation(); onClose(); return; }
+      if (!inside || e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); }
+    };
+    document.addEventListener('keydown', k, true);
     const prev = document.body.style.overflow; document.body.style.overflow = 'hidden';
-    return () => { document.removeEventListener('keydown', k); document.body.style.overflow = prev; };
+    return () => { document.removeEventListener('keydown', k, true); document.body.style.overflow = prev; };
   }, [done, onClose]);
 
   const flipRest = (step: number): void => {
@@ -134,16 +138,19 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
           <div className="rhead">
             <h2 className="pc-count"><span aria-hidden="true">🎁</span> {starNum(b.star)} lootbox</h2>
             <div className="row">
-              <button type="button" className="sbtn" disabled={done} onClick={() => flipRest(140)}>Flip all</button>
-              <button type="button" className="sbtn" data-testid="box-reveal-skip" disabled={done} onClick={() => flipRest(0)}>Skip</button>
+              {stage === 'cards' && <button type="button" className="sbtn" disabled={done} onClick={() => flipRest(140)}>Flip all</button>}
+              {stage === 'cards' && <button type="button" className="sbtn" data-testid="box-reveal-skip" disabled={done} onClick={() => flipRest(0)}>Skip</button>}
             </div>
           </div>
           {stage === 'box' ? (
-            <button type="button" className="bxr-art" data-testid="box-stars" aria-label={`${starNum(b.star)} lootbox: open it`} onClick={() => setStage('cards')}>
-              <span className="bxr-boxstar"><StarRow n={b.star} size="lg" tip={false} /></span>
-              <span className="bxr-glow" aria-hidden="true" />
-              <span className="bxr-box" aria-hidden="true">🎁</span>
-            </button>
+            <div className="bxr-closed">
+              <button type="button" className="bxr-art" data-testid="box-stars" aria-label={`${starNum(b.star)} lootbox: open it`} onClick={() => setStage('cards')}>
+                <span className="bxr-boxstar"><StarRow n={b.star} size="lg" tip={false} /></span>
+                <span className="bxr-glow" aria-hidden="true" />
+                <span className="bxr-box" aria-hidden="true">🎁</span>
+              </button>
+              <div className="row pc-cta"><button type="button" ref={openRef} className="sbtn pri" data-testid="box-open" onClick={() => setStage('cards')}>Open ▸</button></div>
+            </div>
           ) : (
             <>
               <div className="bxr-opened" aria-hidden="true"><StarRow n={b.star} size="md" tip={false} /></div>

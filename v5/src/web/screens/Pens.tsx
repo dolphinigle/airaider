@@ -24,6 +24,7 @@ import { toResearch, walkTo } from './Housing';
 import type { ScreenProps } from './props';
 import './housing.css';
 import { SkillIcon } from '../SkillIcon';
+import { TraitArt } from '../TraitArt';
 import { WardButtons, WardPanel } from './Ward';
 import { LessonBench } from './Training';
 
@@ -64,9 +65,9 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
         <PortraitCard m={c} size="lg" stars c={open} send={send} testid="captive-face" tip={[c.name, `💰 worth ${price}`, ...captiveWants(s, c).map(w => `⚖️ ${w}`), 'Open its card']} />
       </span>
       <div className="pn-body">
-        <span className="pn-who">{who.map(t => t.kind === 'race' ? <Chip key={t.name} size="sm" icon={traitGlyph(t.kind, t.name)} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race']} /> : <span key={t.name} className="pn-ti" {...tip([t.name, t.kind])}>{traitGlyph(t.kind, t.name)}</span>)}</span>
+        <span className="pn-who">{who.map(t => t.kind === 'race' ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race']} /> : <span key={t.name} className="pn-ti" {...tip([t.name, t.kind])}><TraitArt kind={t.kind} name={t.name} /></span>)}</span>
         <span className="pn-skills"><ObedienceTile s={s} c={c} />{skills.map(k => <SkillTile key={k} s={s} c={c} k={k} />)}</span>
-        {traits.length > 0 && <span className="pn-traits">{traits.map((t, i) => <span key={i} className="pn-ti" {...tip([t.name, t.kind])}>{traitGlyph(t.kind, t.name)}</span>)}</span>}
+        {traits.length > 0 && <span className="pn-traits">{traits.map((t, i) => <span key={i} className="pn-ti" {...tip([t.name, t.kind])}><TraitArt kind={t.kind} name={t.name} /></span>)}</span>}
         <span className="pn-worth"><Chip size="sm" icon="💰" n={price} tone="gold" tip={['Worth', `${price} gold: its star and the XP its skills hold`, 'a Broker\'s Hall request pays all of it and a bonus']} /></span>
         {note && <p className="note" data-testid="captive-ward">🔒 {note}</p>}
         <span className="pn-acts">
@@ -84,7 +85,7 @@ function Request({ s, r, go }: { s: GameState; r: BrokerRequest; go?: () => void
   return (
     <NodeCard size="sm" icon={<span className="pn-ask">{r.asks.map(a => <span key={a.skill}><SkillIcon skill={a.skill} /><b className="pn-slv">{a.level}</b></span>)}</span>} state={fill.length ? 'ready' : 'short'} onClick={go} testid="captive-request"
       tip={[r.client, requestAskText(r), `${r.difficulty}, Lv ${r.level}`]}
-      title={<span className="pn-want">{r.trait && <span className="pn-ti" {...tip([r.trait.kind === 'race' ? raceLabel(r.trait.value) : r.trait.value, r.trait.kind])}>{traitGlyph(r.trait.kind, r.trait.value)}</span>}<Chip size="sm" n={`Lv ${r.level}`} tip={[`${r.difficulty} request`, requestAskText(r)]} /><Chip size="sm" icon="🪙" n={r.budget} tone="gold" tip={['The ask pays', `${r.budget} gold, half in loot`, "plus the captive's worth over the ask"]} /></span>}
+      title={<span className="pn-want">{r.trait && <span className="pn-ti" {...tip([r.trait.kind === 'race' ? raceLabel(r.trait.value) : r.trait.value, r.trait.kind])}><TraitArt kind={r.trait.kind} name={r.trait.value} /></span>}<Chip size="sm" n={`Lv ${r.level}`} tip={[`${r.difficulty} request`, requestAskText(r)]} /><Chip size="sm" icon="🪙" n={r.budget} tone="gold" tip={['The ask pays', `${r.budget} gold, half in loot`, "plus the captive's worth over the ask"]} /></span>}
       effect={<span className="pn-fit">
         {fill.map(c => <span key={c.id} className="pn-fc ok"><PortraitCard m={c} size="xs" tip={[c.name, 'fills it now']} /><span aria-hidden="true">✓</span></span>)}
         {!fill.length && near.map(c => <span key={c.id} className="pn-fc"><PortraitCard m={c} size="xs" dim tip={[c.name, 'train it at the Pit to fill it']} /><span aria-hidden="true">🎯</span></span>)}

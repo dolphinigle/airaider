@@ -65,7 +65,6 @@ export function endWeekText(s: GameState): string[] {
     `End week ${s.week}? Jobs this week:`,
     ...w.lanes.map(l => `  ${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.groups.map(g => `${g.label ? `${g.label}: ` : ''}${g.rows.map(r => r.name).join(', ')}`).join(' · ')}`),
     ...(w.quest ? [`  Quest: ${w.quest.title} (${w.quest.difficulty}, level ${w.quest.level}; ${w.quest.fights} fight${w.quest.fights === 1 ? '' : 's'}${w.quest.checks ? `, ${w.quest.checks} check${w.quest.checks === 1 ? '' : 's'}` : ''})${w.quest.full ? '' : ` · SQUAD ${w.quest.squad.length}/${w.quest.size}: it will NOT run`} · reward ${r1(w.quest.gold)} gold${w.quest.dropWords.map(x => ` + ${x}`).join('')} · win ${Math.round(w.quest.win * 100)}%${w.quest.hurt >= 0.05 ? `, someone hurt ${Math.round(w.quest.hurt * 100)}%` : ''}${w.quest.dies >= 0.01 ? `, a death ${Math.round(w.quest.dies * 100)}%` : ''}`] : ['  Quest: none this week']),
-    ...(w.easeTo != null ? [`  No quest this week: next week's quests ease by one level (to Lv ${w.easeTo})`] : []), // D-0750
     ...(w.warnings.length ? [`  Warnings: ${w.warnings.map(x => x.text).join(' · ')}`] : []),
     `Expected (quest pay and casualties not counted): Gold ${r1(g.before)} -> ${r1(g.after)} (${sg(g.change)}: income ${sg(g.income)}, wages -${r1(g.wages)}${g.treatment ? `, treatment -${r1(g.treatment)}` : ''})`,
     ...g.treatShort.map(x => `  ! ${x}`),

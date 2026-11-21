@@ -20,6 +20,7 @@ import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon, JobWhoIcons } from '../icons';
+import { TraitArt } from '../TraitArt';
 import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
@@ -81,8 +82,10 @@ function Art({ m }: { m: Merc }) {
 function Who({ s, m }: { s: GameState; m: Merc }) {
   const mor = m.thrall || m.captive ? [] : moraleParts(s, m).traits;
   // D-0818: the race reads as a word too (four human peoples share no one face, so the icon alone would hide which)
-  return <span className="mc-who">{m.traits.filter(t => WHO.includes(t.kind)).map(t => t.kind === 'race'
-    ? <Chip key={t.name} size="sm" icon={traitGlyph(t.kind, t.name)} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race', traitLines(m, t, mor).join(' · ')]} />
+  // D-1102 point 4 (the designer: "you want to put the traits all above, next to ghe dner and backgrounds"): every trait here, who it is first
+  const who = [...m.traits.filter(t => WHO.includes(t.kind)), ...m.traits.filter(t => !WHO.includes(t.kind))];
+  return <span className="mc-who" data-testid="traits-who">{who.map(t => t.kind === 'race'
+    ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race', traitLines(m, t, mor).join(' · ')]} />
     : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}</span>;
 }
 
@@ -276,13 +279,12 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
 
 // ------------------------------------------------------------ traits, injuries, relics
 
+/** The injuries (the traits sit in the who row above, D-1102 point 4). */
 function Traits({ s, m }: { s: GameState; m: Merc }) {
-  const mor = m.thrall || m.captive ? [] : moraleParts(s, m).traits;
-  const rest = m.traits.filter(t => !WHO.includes(t.kind));
   const max = P.roster.maxInjuries, n = m.injuries.length;
+  if (!n) return null;
   return (
     <div className="mc-traits" data-testid="traits">
-      {rest.map((t, i) => <span key={i} className="mc-trait" {...tip([t.name, t.kind, ...traitLines(m, t, mor)])}><span aria-hidden="true">{traitIcon(t.kind, t.name)}</span></span>)}
       {m.injuries.map((x, i) => <span key={`i${i}`} className="mc-trait inj" {...tip([`✚ ${x.name}`, `${x.attr} ${signedTenths(P.roster.injuryAttrTenths)} until healed`, 'a bed in the Infirmary heals one a week for its fee'])}><span aria-hidden="true">✚</span></span>)}
       {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `the ${max === 3 ? 'third' : 'last'} one kills`])}>
         ✚ {Array.from({ length: max }, (_, i) => i === max - 1 ? <span key={i} className={`mc-ip skull${i < n ? ' on' : ''}`}>☠</span> : <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
@@ -450,6 +452,7 @@ export function MercInspect({ s, m, open, onClose, actions }: { s: GameState; m:
         <LevelBlock s={s} m={m} send={() => undefined} />
         <Vitals m={m} />
         <Attrs m={m} />
+        {!m.thrall && <Abilities s={s} m={m} />}{/* D-1102 point 2 (the designer: "right clicking a merc and showing its card should also show its attack") */}
         <Skills s={s} cs={noCs} send={() => undefined} m={m} max={4} />
         <Traits s={s} m={m} />
         {(actions || open) && <div className="mi-acts">{actions}{open && <button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button>}</div>}
