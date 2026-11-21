@@ -44,6 +44,12 @@ The designer, verbatim (2026-11-22), on the Forge's upgrades (relics.md was sile
 
 12. **The Forge's upgrades add a small percentage to a forged relic's value: +10% at the Forge fully upgraded** (Claude's reading: spread evenly over the Forge's upgrade levels; the value is the relic's gold value, so it feeds its Value star and Value's small effect bonus, relics.md sections 1 and 4).
 
+Claude reported that the build reads the Inn's and Captive Market's Effectiveness as the increased rarity one for one, with the staff's WP not counted (a mean ticket of 1.45★ at Lv 1 to 1.80★ at Lv 21). The designer, verbatim (2026-11-22):
+
+> "that increased rarity should be derived, e..g, follows quest increased rarity "progression"" / "for example say at 16 you switch to hard, 21 switch to nightmare" / "then you smooth it out." / "(1) of course staff WP count" / "thats why the increase rarity growth ISNT LINEAR" / "propose the rough numbers."
+
+13. **The Inn's and the Captive Market's increased rarity is derived from the quests' increased rarity progression, smoothed, and the staff's WP counts** (amends point 5's one-for-one reading). Claude's proposal (pending the designer): anchors the paper's quest at each tier's peak, Lv 1 easy +0%, Lv 16 hard +200%, Lv 21 nightmare +800%; the smooth curve ln(1 + IR) = a (x^((L - 1) / 5) - 1), x = 1.8393 (from the two anchors), a = ln 3 / (x^3 - 1) = 0.2104: Lv 1 +0%, 6 +19%, 11 +65% (near medium's +50%), 16 +200%, 21 +800%. The building's own work picks L: its staff's WP at its Effectiveness is matched to the key table's row output (a merc of row L at the no-toggle buildings' Effectiveness: 1, 3.85, 7.5, 12.75, 22.55 WP at Lv 1, 6, 11, 16, 21), and the ticket rolls that L's increased rarity.
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
