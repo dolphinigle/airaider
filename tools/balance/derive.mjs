@@ -188,10 +188,11 @@ export function derive(C) {
 /** D-1100 point 29 (the designer: "you want to rebalance skil xp so that nightmare gives 4* skill XP instea dof 3.5* skill xp (by rebalance i
  *  mean reduce its contained xp thereforer educing its value)"): each Skill XP form's 4★ item is worth what a nightmare quest's loot part
  *  buys at T4's middle row (Lv 19, R15), the mean loot part before the ±10% variance: its value scale = that loot part / the easy reward at
- *  the 4★ item's level (floored to a ten-thousandth, so the 4★ fits the mean draw). Replaces D-1097 point 32's single x5 (R66). */
+ *  the 4★ item's level (floored to a ten-thousandth, so the 4★ fits the mean draw), never above D-1097 point 32's x5 ("reduce its contained xp": a form whose
+ *  4★ already fit, Random, keeps its x5). Replaces the single x5 (R66). */
 export function skillXpScale(C) {
   const q = quest('nightmare', T.TIER_MID[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD;
-  return Object.fromEntries(['specific', 'random', 'generic'].map(f => { const lv = C.P.loot.itemLevel[`skillXp:${f}`]?.[4]; return [f, Math.floor((part / Math.round(quest('easy', lv).budget * T.WP_TO_GOLD)) * 1e4) / 1e4]; }));
+  return Object.fromEntries(['specific', 'random', 'generic'].map(f => { const lv = C.P.loot.itemLevel[`skillXp:${f}`]?.[4]; return [f, Math.min(5, Math.floor((part / Math.round(quest('easy', lv).budget * T.WP_TO_GOLD)) * 1e4) / 1e4)]; }));
 }
 function deriveOnce(C) {
   QP = C.P.quest; // D-1055: the engine's quest rules the table models

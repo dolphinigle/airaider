@@ -54,7 +54,7 @@ describe('rarity (D-0971 to D-0975)', () => {
   });
   it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
     const it = (star: number) => ({ kind: 'skillXp' as const, form: 'random' as const, star });
-    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([48, 387, 1064]); // the Random scale (D-1100 point 29) x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25); was 45 / 360 / 990
+    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([45, 360, 990]); // the Random scale (D-1100 point 29: its 4★ already fit, so it keeps x5) x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25)
     expect(xpOf(it(2))).toBe(itemValue(it(2)));
   });
 });
