@@ -72,6 +72,10 @@ Claude reported that with no gold inside a box (its point 2 reading), a ticket f
 
 20. **A lootbox's contents can be gold**: the box's pull draws the gold row like any pull (point 2's "no gold inside a box" withdrawn; still no box inside a box).
 
+The designer, verbatim (2026-11-22), on Claude's reading of point 11 (half the recruits loot deals, not half of all recruits less the ladder's captive prizes): "2) ok" / "Ok to both"
+
+21. **Point 11 reads: captive tickets from loot a game = half the recruit tickets loot deals a game** (accepted).
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
