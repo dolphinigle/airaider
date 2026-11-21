@@ -914,7 +914,9 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich();
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
     run(s, { t: 'research', building: 'Relic slots' });
-    s.roster.relics.push(relic('r1', 5));
+    // a relic holding every quality the Farm's slot wants (D-1096 point 32: a relic with none scores 0, so its mod could not dim)
+    const wants = (s.base.buildings.Farm!.relicWants ?? []).filter(w => w.group !== 'Value');
+    s.roster.relics.push(relic('r1', 5, { qualities: wants.map(w => ({ group: w.group, value: w.value, star: 5 })) as Relic['qualities'] }));
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     const farm = s.base.buildings.Farm!, lit = buildingMods(s, farm, activeNodes(s, farm), 0);
     s.base.prestige.held = prestigeInUse(s) - P.prestige.purchase[1]!; // the newest entry, the Relic slots node, at 0%

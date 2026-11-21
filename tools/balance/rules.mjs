@@ -164,9 +164,18 @@ export function checkRules(D, C, ops) {
   for (const r of D.rows) { const q = r.wq; if (q.dropF > q.payF + 1e-9 || q.dropF < q.odds - 1e-9) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} outside [odds ${q.odds}, the gold's ${r2(q.payF)}]`, 'quest()'); }
   // R65: the leans
   if (C.P.loot.leanMult !== 3 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 3 (5)', 'P.loot.leanMult');
-  // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1, a Skill XP item x5
+  // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1; the 1★ Random and Specific Skill XP at half
   { const il = C.P.loot.itemLevel, min = k => Math.min(...Object.entries(il).filter(([f]) => f.startsWith(k)).flatMap(([, r]) => Object.values(r)));
-    if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpMult !== 5 || C.P.loot.skillXpOneStar !== 0.5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')} x${C.P.loot.skillXpMult}`, 'P.loot.itemLevel'); }
+    if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpOneStar !== 0.5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')}; 1★ x${C.P.loot.skillXpOneStar}`, 'P.loot.itemLevel'); }
+  // R66 (D-1100 point 29): at Lv 19 an average nightmare draw (its loot part, before the variance) fits each Skill XP form the nightmare rows
+  // deal at 4★ and no higher
+  { const q = quest('nightmare', T.TIER_MID[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD, sx = W('loot.skillXpScale'), er = W('loot.easyReward');
+    const forms = [...new Set(C.loot.rows.filter(r => r.row === 'skillXp').flatMap(r => Object.entries(r.cells).filter(([t]) => (C.P.loot.odds.nightmare[Math.floor(+t / 2)] ?? 0) > 0).flatMap(([, xs]) => xs.map(x => x.item?.form))))].filter(Boolean);
+    for (const f of forms) { const row = C.P.loot.itemLevel[`skillXp:${f}`], stars = []; for (let st = 1; st <= 5; st += 0.5) stars.push(st);
+      const lv = st => { if (row[st] != null) return row[st]; const ks = Object.keys(row).map(Number); const at = x => row[Math.max(Math.min(...ks), Math.min(Math.max(...ks), x))]; return Math.round((at(Math.floor(st)) + at(Math.ceil(st))) / 2); };
+      const val = st => Math.round(er[Math.max(1, Math.min(er.length, lv(st))) - 1] * sx[f] * ((f === 'random' || f === 'specific') && st === 1 ? C.P.loot.skillXpOneStar : 1));
+      const top = stars.filter(st => val(st) <= part + 1e-9).at(-1);
+      if (top !== 4) bad('R66', `Lv ${T.TIER_MID[3]}: an average nightmare draw (${Math.round(part)} gold) fits a ${top}★ ${f} Skill XP item, not 4★`, 'loot.skillXpScale (balance-apply)'); } }
   // R67: a ticket's value by star
   if (C.P.loot.ticketValue.base !== 10 || C.P.loot.ticketValue.perStar !== 22.5) bad('R67', 'a ticket is not 10 + 22.5 a star', 'P.loot.ticketValue');
   // R70: the Inn's and the Captive Market's k at their whole Effectiveness
@@ -176,8 +185,8 @@ export function checkRules(D, C, ops) {
   if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } }) || D.eff.relicSlotsOpen !== 2) bad('R72', 'the relic anchors or the slots\' tier moved', 'RELIC_ANCHORS');
   // R74: the Forge
   if ((C.buildings.find(b => b.name === 'Forge')?.buildTier ?? 1) !== 2 || C.P.relic.forgeUpgradeValue !== 0.1) bad('R74', 'the Forge is not tier 2 with +10% upgrades', 'the Forge');
-  // R75: the Value bands; 5★ extremely hard (the mean Lv 21 Material at most 4★)
-  { const nm = quest('nightmare', T.MAX_LEVEL), want = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD * nm.coin)];
+  // R75: the Value bands (5★ a full nightmare reward at Lv 21, its whole budget: Claude's reading); 5★ extremely hard (the mean Lv 21 Material at most 4★)
+  { const nm = quest('nightmare', T.MAX_LEVEL), want = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)];
     if (!eqJ(W('relic.valueRows'), want)) bad('R75', `the Value bands ${JSON.stringify(W('relic.valueRows'))}, the rule's ${JSON.stringify(want)}`, 'balance-apply');
     if (D.relicValue(T.MAX_LEVEL).star > 4) bad('R75', `the mean Lv 21 Material is ${D.relicValue(T.MAX_LEVEL).star}★`, 'the 5★ band'); }
   // R76: an outside Material is the easy card's loot part (the paper's; the engine's roster/value outsideValue and tickets.ts read the same, unit tests)

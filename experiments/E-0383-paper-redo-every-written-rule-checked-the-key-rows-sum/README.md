@@ -56,4 +56,12 @@ Brief `brief-fix.md`; pen and paper only (no auto-player, no seed run). Every ru
 - Opening: starting gold 55; stock 1.68 vegetables, 4.02 water, 10 wood.
 - Open: R75 (the mean Lv 21 Material clears the 5★ band under the Gold tier) and the legacy `unknown` indicator (section 6).
 
+### Before the playtest (D-1100 point 29)
+
+- Skill XP: a per-form scale (`P.loot.skillXpScale`, written by apply) puts each form's 4★ at a nightmare quest's mean loot part at Lv 19 (3,515 gold): Specific 4.06, Random 5.38, Generic 3.03 (was ×5). Values and XP whole gold.
+- R75: the 5★ band reads the nightmare's whole budget at Lv 21 (6,569; Claude's reading); the mean Lv 21 Material is 4★.
+- The Unknown worth retired (`unknownValue()`, `P.quest.unknownValue`, its fit and indicator); `starWorth` reads R67's ticket line (`unitWorth`, the auto-player's pick, still calls it).
+- Fixtures built explicitly: base P8 (a relic with the Farm's wants), report-xp's season note (no other news that week).
+- `--check` clean; starting gold 55, stock 1.68 vegetables / 4.02 water / 10 wood.
+
 ## Verdict

@@ -163,13 +163,9 @@ export function unitTicketStar(leans: readonly Lean[]): number {
   return Math.max(1, Math.min(5, Math.floor((best + extra) * 2 + 1e-9) / 2));
 }
 
-/** balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold. */
-export function unknownValue(star: number, level: number): number {
-  const v = P.quest.unknownValue;
-  return Math.round(v.base * Math.pow(v.perHalfStar, (star - 1) * 2) * (1 + v.perLevel * (Math.max(1, level) - 1)));
-}
-/** A star's worth above a plain 1★ in R's steps (R(★)/R(1★) − 1): a lean's and a skill's worth (D-0466 item 4, D-0464 item 2). */
-export const starWorth = (star: number): number => Math.pow(P.quest.unknownValue.perHalfStar, (star - 1) * 2) - 1;
+/** A star's worth above a plain 1★ (a lean's and a skill's worth, D-0466 item 4, D-0464 item 2): R67's ticket value line, its value at the
+ *  star over its value at 1★, less 1 (E-0383: the old Unknown worth's step, P.quest.unknownValue, retired). */
+export const starWorth = (star: number): number => unitTicketValue(star) / unitTicketValue(1) - 1;
 
 /**
  * A ticket's value. A recruit's or a captive's is its star's token worth (D-1094 points 9, 32 (4), 36d: 10 + 22.5 x (star - 1) gold,

@@ -97,7 +97,7 @@ export function itemText(it: Item): string {
 export const itemKey = (it: Item): string => [it.kind, it.form ?? '', it.star ?? '', it.skill ?? ''].join('|');
 const sameItem = (a: Item, b: Item): boolean => itemKey(a) === itemKey(b);
 
-/** D-1097 point 32: a Skill XP item's XP is its value, 1 XP a gold (P.loot.skillXpMult x its level's easy reward). */
+/** D-1097 point 32: a Skill XP item's XP is its value, 1 XP a gold (its form's P.loot.skillXpScale x its level's easy reward, D-1100 point 29). */
 export const xpOf = (it: Item): number => itemValue(it);
 
 // ------------------------------------------------------------ state and draws

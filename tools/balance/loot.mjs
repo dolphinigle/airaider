@@ -45,8 +45,10 @@ export function lootModel(C, o) {
     const at = x => row[Math.max(ks[0], Math.min(ks.at(-1), x))] ?? row[ks.reduce((b, k) => (Math.abs(k - x) < Math.abs(b - x) ? k : b), ks[0])];
     return Math.round((at(Math.floor(st)) + at(Math.ceil(st))) / 2); };
   const itemStars = it => { const row = PL.itemLevel[it.form ? `${it.kind}:${it.form}` : it.kind]; if (!row) return [1]; const ks = Object.keys(row).map(Number), out = []; for (let x = Math.min(...ks); x <= Math.max(...ks) + 1e-9; x += 0.5) out.push(x); return out; };
-  // the engine's itemValue (loot/table.ts): a Skill XP item x skillXpMult; a 1★ Random or Specific one x skillXpOneStar (D-1100 point 25)
-  const itemValue = it => o.easyReward(itemLevel(it)) * (it.kind === 'skillXp' ? PL.skillXpMult * ((it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1 ? PL.skillXpOneStar ?? 1 : 1) : 1);
+  // the engine's itemValue (loot/table.ts): a Skill XP item x its form's scale (D-1100 point 29: the paper's derived scale, o.skillXpScale, else
+  // the written P.loot.skillXpScale); a 1★ Random or Specific one x skillXpOneStar (D-1100 point 25)
+  const sxs = o.skillXpScale ?? PL.skillXpScale ?? {};
+  const itemValue = it => (it.kind === 'skillXp' ? Math.round(o.easyReward(itemLevel(it)) * (sxs[it.form] ?? 5) * ((it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1 ? PL.skillXpOneStar ?? 1 : 1)) : o.easyReward(itemLevel(it)));
   const ticketValue = star => Math.round(PL.ticketValue.base + PL.ticketValue.perStar * (star - 1));
   const goodsGold = o.goodGold; // [tier] -> sorted gold values of the tier's goods
   const t1Names = o.goodNames?.[1] ?? []; // the tier-1 goods' names, in goodGold[1]'s order (each tracked at K.t1 + its index)
@@ -137,7 +139,7 @@ export function lootModel(C, o) {
   const gold = d => PL.goldChance?.[d] ?? PL.goldChance?.easy ?? 0; // D-1100 point 28: the source difficulty's Gold chance
   const pull = (d, budget, un) => V(profile(d, qOdds(d), false, un, gold(d)), 0, budget);
   const box = (star, worth, un) => V(ladderBox({ ...un }, star), 0, worth);
-  return { pull, box, tierOdds: qOdds, ticketValue, t1Names };
+  return { pull, box, tierOdds: qOdds, ticketValue, t1Names, itemValue, itemStars };
 }
 /** A pull's vector in words: its value received (gold of value) and its parts. */
 export function lootSum(v, t1Names = []) {

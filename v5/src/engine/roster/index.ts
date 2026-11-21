@@ -25,7 +25,7 @@ import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenth
 import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, marketPrice, materialSummary, newMaterial, qualityText, traitText } from './forge';
 import { effStar, outsideValue, valueBonus, valueStar } from './value';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
-import { STAR_NUM, STRENGTH_WORD, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
+import { STAR_NUM, STRENGTH_WORD, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
 export * from './forge';
 export * from './captives';

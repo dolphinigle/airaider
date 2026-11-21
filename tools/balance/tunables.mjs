@@ -137,7 +137,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
   // 45%"), their 5★ is Claude's reading
   RELIC_ANCHORS: { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } },
-  UNKNOWN_PER_LEVEL: 0.15,                                   // an Unknown's worth rises 15% a level (kept; D-1055's 0.25 was fitted to interim prices, reverted D-1057); its base and star step are fitted to "one purchase of its tier"                      // an Unknown's worth rises 15% a level (kept); its base and star step are fitted to "one purchase of its tier"
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,

@@ -231,6 +231,11 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     s = plainWeek(); s.events = { ...(s.events ?? {}), active: [{ id: 'free.recruit' }] } as never;
     expect(one(s, 'event')?.why).toMatch(/^lived through the week's event, Wandering Sellsword: a sellsword turns up/);
     s = plainWeek(); s.raised = []; s.report!.morale = []; // E-0241: nothing built and no Morale swing this week (the auto-played fixture's week 3 may build a need building), so the season is the third voice
+    // E-0383: and no other news the auto-played week may hold (a held merc, a good running out, a find, a request), built explicitly
+    for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0;
+    s.report!.used = {}; s.report!.net = {}; s.quest.run = null as never;
+    s.roster.tickets = s.roster.tickets.filter(t => t.week !== s.report!.week);
+    if (s.contracts) s.contracts.offers = (s.contracts.offers ?? []).filter(o => o.status !== 'done');
     const se = seasonAt(s, s.report!.week), want = se.week === 1 || se.week === se.weeks;
     expect(!!one(s, 'season')).toBe(want);
   });

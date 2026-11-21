@@ -315,14 +315,16 @@ describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy ques
 });
 
 describe('D-1097, D-1098: consumable values by level and the rarity scale', () => {
-  it('a consumable\'s gold value is the easy quest\'s whole reward at its level; Skill XP x5; a half star at the rounded mean level', () => {
+  it('a consumable\'s gold value is the easy quest\'s whole reward at its level; Skill XP x its form\'s scale; a half star at the rounded mean level', () => {
     const xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
-    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([45, 565, 1365, 4325, 8930]); // the 1★ half (D-1100 point 25); // D-1097 point 32 (E-0383: Lv 21 at 250%, D-1100 point 17)
-    expect(itemGold(xp(2.5))).toBe(5 * P.loot.easyReward[Math.round((6 + 11) / 2) - 1]!);
+    const k = P.loot.skillXpScale.specific!, er = (L: number) => P.loot.easyReward[L - 1]!; // D-1100 point 29: the form's derived scale (4★ = a nightmare's mean loot part at Lv 19)
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([1, 6, 11, 16, 21].map((L, i) => Math.round(er(L) * k * (i === 0 ? P.loot.skillXpOneStar : 1)))); // the 1★ half (D-1100 point 25)
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([37, 459, 1109, 3515, 7258]); // E-0383 (D-1100 point 29): was 45 / 565 / 1365 / 4325 / 8930
+    expect(itemGold(xp(2.5))).toBe(Math.round(k * er(Math.round((6 + 11) / 2))));
     expect(itemGold({ kind: 'heal', form: 'one' })).toBe(113); // 2★, Lv 6 (D-1097 point 20)
     expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(273); // Lv 11 (point 25)
     expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1786);
-    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 1365 gold)'); // D-1097 point 33: specific Uncommon+
+    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 1109 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

@@ -7,7 +7,7 @@ import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { P, choices, newGame, step } from '../src/engine';
 import {
   dealMaterialLeans, dealUnitLeans, firstDraft, forgePreview, leanText, levelStarCap, newMaterial, newMerc, newTicket, rollCurve, rollLeans, starCurve,
-  ticketValue, unitStar, unitTicketStar, unknownValue,
+  ticketValue, unitStar, unitTicketStar,
 } from '../src/engine/roster';
 import { claimRungs, makeBuilding, rungAt, rungFor } from '../src/engine/base';
 import { autoPick } from '../src/cli/policy';
@@ -104,15 +104,6 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
       expect(u.leans.filter(l => l.group === 'Skill' && ['Melee', 'Ranged', 'Magic', 'Spirit'].includes(l.name)).length).toBeLessThanOrEqual(1); // D-0556: one combat skill
       expect(new Set(u.leans.map(l => l.name)).size).toBe(u.leans.length);
     }
-  });
-  it.skip('a ticket\'s value is built from its leans: a plain one R(1★), a Guaranteed 3★ lean R(3★), a Probably one less, a Material from its inherent star', () => {
-    const t = (leans: Lean[], kind: 'recruit' | 'material' = 'recruit', star = 1) => ticketValue({ kind, star, level: 4, leans });
-    expect(t([])).toBe(unknownValue(1, 4));
-    expect(t([G('Doctor', 3)])).toBe(unknownValue(3, 4));
-    expect(t([{ group: 'Skill', name: 'Doctor', star: 3, strength: 'probably' }])).toBeLessThan(t([G('Doctor', 3)]));
-    expect(t([G('Doctor', 3), G('Lore', 2)])).toBeGreaterThan(t([G('Doctor', 3)]));
-    expect(t([], 'material', 3)).toBe(unknownValue(3, 4));
-    expect(ticketValue({ kind: 'captive', star: 1, level: 4, leans: [] })).toBe(10); // D-1094 point 32 (4): the star line, 10 at 1★
   });
 });
 

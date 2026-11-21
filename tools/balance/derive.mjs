@@ -90,10 +90,10 @@ export function quest(d, L) {
     win: half + lt.value - oneX, expected: paid - oneX, excess: dropF * dropV + payF * lt.gold - payF * (budget - half), goldPart, goldGross, goods, kind, unknowns: kind, share, coin: (half + lt.gold) / budget,
     rec: dropF * lt.rec, cap: dropF * lt.cap, mat: dropF * lt.mat, box: dropF * lt.box, t1: Object.fromEntries(Object.entries(lt.t1 ?? {}).map(([g, x]) => [g, dropF * x])) };
 }
-/** R75 (D-1096 point 51: "5* is like a full nightmare gold reward"): a Material's Value bands, the easy quest's whole reward at Lv 1 / 6 / 11 /
- *  16, and 5★ a whole nightmare quest's gold at Lv 21: its card's gold share and its pull's gold (E-0383: under D-1100's flat share the
- *  coin is not COIN_SHARE of the reward, the pull pays gold too). */
-export const valueBands = () => { const nm = quest('nightmare', T.MAX_LEVEL); return [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD * nm.coin)]; };
+/** R75 (D-1096 point 51: "5* is like a full nightmare gold reward"; D-1099 point 26: "its fine that not even 21 can get 5* materia value"):
+ *  a Material's Value bands, the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole
+ *  budget (Claude's reading, E-0383: its gold alone let the mean Lv 21 Material reach 5★ under the Gold tier). */
+export const valueBands = () => { const nm = quest('nightmare', T.MAX_LEVEL); return [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)]; };
 /** One quest a week: the one with the best expected surplus among those the company can pack for; medium once the walkthrough has bought
  *  the War Room's Medium quests upgrade (WALK_MEDIUM: the board deals no medium card before it, D-0991). */
 export const weeklyQuest = L => Object.keys(T.QUEST).filter(d => tierOf(L) >= T.QUEST[d].from && (d !== MED || L >= T.WALK_MEDIUM)).map(d => quest(d, L)).reduce((a, q) => (q.expected > a.expected ? q : a)); // the whole surplus (D-1058)
@@ -160,11 +160,11 @@ export function derive(C) {
   // fits a budget and leaves its part unit in gold) and ticket weights (fitted to the counts the rows need, section 6c); the prices read the
   // loot's pay. Cached by its inputs (rounded), so the passes after the fit settles reuse it.
   let D = deriveOnce(C), last = null, weights = Object.fromEntries(C.loot.rows.map(r => [r.row, r.weight]));
-  const cache = new Map();
-  const key = X => [...X.priceWp, X.unknown.base0, X.unknown.step0, ...Object.values(X.loot?.questGold ?? {}).flat()], wkey = X => Object.values(X.loot?.game ?? {});
+  const cache = new Map(), sxs = skillXpScale(C);
+  const key = X => [...X.priceWp, ...Object.values(X.loot?.questGold ?? {}).flat()], wkey = X => Object.values(X.loot?.game ?? {});
   // round 3 (the audit): the fit converges ON its targets (each count within the 3% deadband), so a fresh apply re-derives what it wrote
   const fitOk = X => !LM || !X.loot || ([['rec', X.loot.target.rec], ['cap', 0.5 * X.loot.game.rec], ['mat', X.loot.target.mat]].every(([k, t]) => Math.abs(X.loot.game[k] - t) <= 0.03 * Math.max(1, t) || (k !== 'mat' && X.loot.weights[k === 'rec' ? 'recruit' : 'captive'] <= X.loot.floor + 1e-12)) && Math.abs(X.loot.boxMax.rate - T.BOX_SHARE) <= 0.03 * T.BOX_SHARE);
-  // converged: the prices and the Unknown fit to 0.1%, the tickets a game loot deals to 1%
+  // converged: the prices to 0.1%, the tickets a game loot deals to 1%
   for (let i = 0, lw = null; i < 80 && (last == null || key(D).some((x, k) => Math.abs(x - last[k]) > 1e-3 * Math.abs(x)) || wkey(D).some((x, k) => Math.abs(x - lw[k]) > 1e-2 * Math.abs(x)) || !fitOk(D)); i++) {
     lw = wkey(D);
     // round 3 (the audit): the weights move only once the prices and the coin splits have settled (a fresh apply starts from the written
@@ -176,14 +176,22 @@ export function derive(C) {
     const byTier = [0, 1, 2, 3, 4].map(t => Object.values(D.goods).filter(g => g.tier === t).map(g => [g.name, Math.round(g.value * T.WP_TO_GOLD * 100) / 100]).sort((a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1)));
     const goodGold = byTier.map(xs => xs.map(x => x[1])), goodNames = byTier.map(xs => xs.map(x => x[0])); // the names: the opening's ledger by good (R80)
     const er = Array.from({ length: T.MAX_LEVEL }, (_, k) => Math.round(quest('easy', k + 1).budget * T.WP_TO_GOLD)); // the written P.loot.easyReward (writes.mjs)
-    const ck = JSON.stringify([goodGold, er, Object.values(weights).map(w => Math.round(w * 1e7) / 1e7)]);
-    if (!cache.has(ck)) cache.set(ck, lootModel(C, { easyReward: L => er[Math.max(1, Math.min(T.MAX_LEVEL, Math.round(L))) - 1], goodGold, goodNames, weights }));
+    const ck = JSON.stringify([goodGold, er, sxs, Object.values(weights).map(w => Math.round(w * 1e7) / 1e7)]);
+    if (!cache.has(ck)) cache.set(ck, lootModel(C, { easyReward: L => er[Math.max(1, Math.min(T.MAX_LEVEL, Math.round(L))) - 1], goodGold, goodNames, weights, skillXpScale: sxs }));
     LM = cache.get(ck); LM.weights = weights;
     D = deriveOnce(C);
     if (process.env.BAL_DEBUG) console.error(i, D.priceWp.map(x => x.toFixed(3)).join(' '), JSON.stringify(D.lootFit?.next), JSON.stringify(D.loot.game), JSON.stringify(D.loot.target), JSON.stringify(D.loot.ladder));
   }
-  D.lootWeights = weights;
+  D.lootWeights = weights; D.skillXpScale = sxs;
   return D;
+}
+/** D-1100 point 29 (the designer: "you want to rebalance skil xp so that nightmare gives 4* skill XP instea dof 3.5* skill xp (by rebalance i
+ *  mean reduce its contained xp thereforer educing its value)"): each Skill XP form's 4★ item is worth what a nightmare quest's loot part
+ *  buys at T4's middle row (Lv 19, R15), the mean loot part before the ±10% variance: its value scale = that loot part / the easy reward at
+ *  the 4★ item's level (floored to a ten-thousandth, so the 4★ fits the mean draw). Replaces D-1097 point 32's single x5 (R66). */
+export function skillXpScale(C) {
+  const q = quest('nightmare', T.TIER_MID[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD;
+  return Object.fromEntries(['specific', 'random', 'generic'].map(f => { const lv = C.P.loot.itemLevel[`skillXp:${f}`]?.[4]; return [f, Math.floor((part / Math.round(quest('easy', lv).budget * T.WP_TO_GOLD)) * 1e4) / 1e4]; }));
 }
 function deriveOnce(C) {
   QP = C.P.quest; // D-1055: the engine's quest rules the table models
@@ -873,16 +881,6 @@ function deriveOnce(C) {
   // E-0380: from Lv 3: the Lv 1-2 rows' wages are paid by the opening's gold (counted on its gold ledger, the starting gold its lowest point;
   // D-1045: the opening pays the Lv 1-2 rows), not by progress
   for (const r of rows) { const wages = (r.m * Math.round(D.misc.wagePerW * r.base)) / T.WP_TO_GOLD; r.wages = wages; if (r.L > 2 && wages > 0 && wages > 0.2 * r.progress) bad('R55', `Lv ${r.L}: wages ${r1(wages)} WP a week are ${Math.round((100 * wages) / r.progress)}% of progress`, 'WAGE_SHARE'); }
-  { // an Unknown's worth: one purchase of its tier for the star expected there (USTAR) at the tier's middle level;
-  // D-1055: the star expected at each tier is the relic anchors' (D-1046): T1 the commonest ticket (1★), then Lv 11 / 16 / 21's relic stars
-  const USTAR = [1, ...Object.keys(T.RELIC_ANCHORS).map(Number).sort((a, b) => a - b).map(L => T.RELIC_ANCHORS[L].star)];
-    // base x step^(half stars over 1★) x (1 + 15% a level), least squares in logs
-    const pts = USTAR.map((star, i) => [2 * (star - 1), Math.log(D.priceGold[i] / (1 + T.UNKNOWN_PER_LEVEL * (T.TIER_MID[i] - 1)))]), n = pts.length;
-    const mx = sum(pts.map(p => p[0])) / n, my = sum(pts.map(p => p[1])) / n, slope = sum(pts.map(p => (p[0] - mx) * (p[1] - my))) / sum(pts.map(p => (p[0] - mx) ** 2));
-    D.unknown = { base: r1(Math.exp(my - slope * mx)), perHalfStar: r2(Math.exp(slope)), perLevel: T.UNKNOWN_PER_LEVEL, base0: Math.exp(my - slope * mx), step0: Math.exp(slope) };
-    D.unknown.at = (star, L) => D.unknown.base * D.unknown.perHalfStar ** (2 * (star - 1)) * (1 + T.UNKNOWN_PER_LEVEL * (L - 1));
-    USTAR.forEach((star, i) => { const got = D.unknown.at(star, T.TIER_MID[i]) / D.priceGold[i]; if (got > 2 || got < 0.5) bad('unknown', `a ${star}★ Unknown at Lv ${T.TIER_MID[i]} is worth ${r1(got)} T${i + 1} purchases`, 'RELIC_ANCHORS'); });
-  }
   // Tiles (D-1066, the designer: "for tile i suggest non exponential / derived price, just a base plus linear increase, basically formality
   // price. othewrise it RESTRICTS playstyle that wants to hyper focus on a certain gods"; "but shouldn't be too cheap either"): a building's
   // bought tile k costs base + step x k gold. The base = a tile's own week of work at Lv 1 (1 base WP, WP_TO_GOLD gold); the step

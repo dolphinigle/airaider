@@ -2,7 +2,7 @@
 // consumable (the targets it lists, what a use does, the dice from the use's own stream), the rarity tiers, the ladder draw and its
 // cap, the key event, decay's 1/E, and the combinator.
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step } from '../src/engine';
+import { choices, itemValue, newGame, P, step } from '../src/engine';
 import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungFor } from '../src/engine/base';
 import {
   COMBINE_NODE, RARITY, combineCost, combineView, combineWeek, drawItem, giftItem, giveItem, inventoryOpen, inventoryView, itemKey, itemTargets, itemTier, rarityWord, rungCap, rungItem, xpOf,
@@ -54,7 +54,8 @@ describe('rarity (D-0971 to D-0975)', () => {
   });
   it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
     const it = (star: number) => ({ kind: 'skillXp' as const, form: 'random' as const, star });
-    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([45, 360, 990]); // 5 x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25)
+    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([48, 387, 1064]); // the Random scale (D-1100 point 29) x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25); was 45 / 360 / 990
+    expect(xpOf(it(2))).toBe(itemValue(it(2)));
   });
 });
 
