@@ -5,7 +5,7 @@ status: accepted
 date: 2026-11-21
 decided-by: designer
 supersedes: []
-amends: [D-1092, D-1095, D-1096, D-1098]
+amends: [D-1092, D-1095, D-1096, D-1097, D-1098]
 superseded-by:
 evidence: []
 sources: []
@@ -57,6 +57,10 @@ The designer, verbatim (2026-11-22): "ok looks good. but just smooth it out so t
 The designer, verbatim (2026-11-22): "and 800% is too large i think, we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21."
 
 15. **The fixed number aims at +300% at Lv 21** (most good recruits come from lootboxes and quests, not the Inn): k = 3 / (11 x 1.05) = 0.26, so on the key table's rows Lv 1 +0%, 6 +9%, 11 +39%, 16 +110%, 21 +300% (amends point 14's 0.5; point 13's curve no longer sets it).
+
+Claude reported the paper's result: a quest pays about 60% of its reward in coin (its gold half plus the gold inside its loot half). The designer, verbatim (2026-11-22): "Ok the 60% coin instead i think it should differ per diff. 70% for easy, 60% for med, 50% for hard, 40% for nightmare"
+
+16. **A quest's coin share differs by difficulty: easy 70%, medium 60%, hard 50%, nightmare 40%** of its reward (amends D-1097 point 14's half for quests). Claude's reading: the share is all the coin the quest pays, the gold part plus the gold its loot pull deals, as the 60% reported; the source's gold split per difficulty is derived on paper so the total lands there. Requests keep D-1097 point 14's half.
 
 ## Consequences
 
