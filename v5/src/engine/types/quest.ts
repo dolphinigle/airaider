@@ -156,7 +156,7 @@ export interface Run {
 export interface RewardComment { end?: string }
 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find).
- *  D-1099 point 6: a ticked kind is a lean: it adds P.loot.leanWeight to its loot row's weight (the wanted good is gone). */
+ *  D-1099 point 6: a ticked kind is a lean: it multiplies its loot row's weight by P.loot.leanMult (D-1099 point 17; the Super lean P.loot.superLeanMult) (the wanted good is gone). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';
 export interface WarRoomTarget { kinds: TargetKind[] }
 

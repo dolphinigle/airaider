@@ -23,7 +23,7 @@ export const valueRow = (star: number): number => P.relic.valueRows[Math.max(1, 
  * loot (the Forge's first Material, a Prestige prize, an event, the Market) carries the loot half of an easy quest at its level, the budget
  * a Material from the base's own weekly source would take.
  */
-export const outsideValue = (level: number): number => Math.round(easyReward(level) / 2);
+export const outsideValue = (level: number): number => Math.round(easyReward(level) * (1 - (P.loot.questGold.easy?.[P.quest.tierStart.filter(l => level >= l).length - 1] ?? 0.5))); // D-1099 point 16: the easy card's loot part
 
 /** relics.md section 2 (D-1096 points 26, 46, 52): the value after forging's picks, each x (1 - P.relic.pickCut), multiplicative; D-1099
  *  point 12: x (1 + P.relic.forgeUpgradeValue x `upgrades`, the share of the Forge's upgrades bought, 0 to 1). */

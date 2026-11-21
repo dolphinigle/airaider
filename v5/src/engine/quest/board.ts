@@ -46,6 +46,9 @@ export function weeklyDiffs(s: GameState): Difficulty[] {
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
 /** D-0940: squads of three open while the Squads of three upgrade is bought and running. */
 export const squad3Open = (s: GameState): boolean => warRoomRuns(s, SQUAD3_NODE);
+/** D-1099 point 17: the War Room's tier-4 Super lean upgrade: a ticked kind's row weighs P.loot.superLeanMult (5x) instead of P.loot.leanMult (3x). */
+export const SUPER_LEAN_NODE = 'special:Super lean';
+export const leanMult = (s: GameState): number => (warRoomRuns(s, SUPER_LEAN_NODE) ? P.loot.superLeanMult : P.loot.leanMult);
 /** The hard quest's shape (three fights, the Immune roll, the Long quest matchup): the hard and the nightmare (D-0804). */
 export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nightmare';
 /** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
@@ -265,8 +268,9 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  * expected net (D-1055) plus the pull's gold, split evenly over the fights (quests.md Open details "Gold on the line").
  */
 function fillRewards(s: GameState, q: Quest, tilt: readonly string[]): void {
-  const half = Math.round(q.budget / 2), { cap, ir } = difficultyRarity(q.difficulty);
-  const pull = loot(s, q.budget - half, { cap, ir, level: q.level, from: 'quest', lean: tilt }); // D-1099 point 6: each ticked kind leans its own row
+  // D-1099 point 16: the quest's coin share by difficulty (70 / 60 / 50 / 40%, its gold part and its pull's gold): the gold part P.loot.questGold[d], derived on paper
+  const half = Math.round(q.budget * (P.loot.questGold[q.difficulty]?.[questTier(q.level) - 1] ?? 0.5)), { cap, ir } = difficultyRarity(q.difficulty);
+  const pull = loot(s, q.budget - half, { cap, ir, level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1099 point 6: each ticked kind leans its own row
   const order = shuffle(s.rng, pull.drops);
   const others = shuffle(s.rng, q.nodes.map((_, i) => i).slice(0, -1));
   order.forEach((d, i) => { q.nodes[i === 0 ? q.nodes.length - 1 : others[i - 1]!]!.drop = d; });

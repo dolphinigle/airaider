@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { buildingEff, makeBuilding, researchOpen } from '../src/engine/base';
 import { BROKER, dealBroker, relicDiffs, relicMatches, relicMenuOf, relicMultOf, relicNear, relicPay, relicRowPrice, newRelicRequest } from '../src/engine/contracts';
-import { forgedValue, prizeRelic, thingPrice, valueRow, newMaterial } from '../src/engine/roster';
+import { forgedValue, outsideValue, prizeRelic, thingPrice, valueRow, newMaterial } from '../src/engine/roster';
 import { unitTicketValue } from '../src/engine/loot';
 import type { GameEvent, GameState, Relic, RelicRequest } from '../src/engine/types';
 import { forgeBuilding } from './unlock-helpers';
@@ -147,7 +147,7 @@ describe('D-1027, relics.md section 1: the Prestige ladder\'s first relic prize'
     const s = newGame({ seed: 7 });
     const r = prizeRelic(s, 3, 11);
     expect(r.craftsmanship).toBe(3);
-    expect(r.value).toBe(forgedValue(Math.round(P.loot.easyReward[10]! / 2), 1));
+    expect(r.value).toBe(forgedValue(outsideValue(11), 1)); // the easy card's loot part at Lv 11 (D-1099 point 16)
     expect(r.qualities.some(q => q.group === 'Skill')).toBe(true);
   });
 });

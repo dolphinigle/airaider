@@ -24,7 +24,7 @@ import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
 export { dropWords, questTier, rewardText } from './board';
-export { easedNext, hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { easedNext, hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, squad3Open, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, squadSize, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 
@@ -143,7 +143,7 @@ export function questChoices(s: GameState): Choice[] {
     sellables(s).filter(x => sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
   // D-1068: the Captive Market's candidate on its card: buy it (cmb, the buyWare command; no markup) or let it go (cmp)
-  // D-0305: War Room T2 targeting on its building card: tick reward kinds; D-1099 point 6: each ticked kind leans its loot row (+P.loot.leanWeight)
+  // D-0305: War Room T2 targeting on its building card: tick reward kinds; D-1099 point 6: each ticked kind leans its loot row (x P.loot.leanMult, D-1099 point 17)
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
     const t = q.target;
     let n = 0;

@@ -48,7 +48,7 @@ const ARSENAL_E = L => 1 + lerp(T.STEPS, L) + lerp({ 1: 0, 6: 0, ...Object.fromE
 let QP = null, DEC = null; // DEC: the decay share at a level (E-0380)
 // E-0382 step 4: the loot engine's expectation (tools/balance/loot.mjs, the engine's own table): LM the model of this pass (built from the
 // previous pass's goods values and the fitted ticket weights), BT the build tiers that unlock the captive and Material rows
-let LM = null, BT = {}, LGP = 0.8, PREVFIT = null;
+let LM = null, BT = {}, LGP = 0.8, PREVFIT = null, QG = null; // QG: each difficulty's gold part (D-1099 point 16), the previous pass's fit
 const MED = 'medium';
 /** The loot table's unlocks on the paper's timeline (D-1099 point 7): goods of tier T once the base's top building tier is T - 1, the top
  *  tier the level's own from a tier's second level (its first tier step to the next is bought early in the tier, D-1079: Claude's reading);
@@ -76,10 +76,10 @@ export function quest(d, L) {
   const itAt = (dd, x) => sum(T.QUEST[dd].pack.map(t => T.ITEM_WP[t - 1] * x)) / ARSENAL_E(Lc);
   const it = itAt(d, pc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
   const fights = QP?.length?.[d]?.fights ?? 1, lossKeep = QP ? (fights - 1) / (2 * fights) : 0, payF = q.odds + (1 - q.odds) * lossKeep;
-  const lt = lootWp(d, budget / 2, Lc), half = budget / 2;
+  const share = QG?.[d]?.[tierOf(Lc) - 1] ?? 0.5, half = budget * share, lt = lootWp(d, budget - half, Lc); // D-1099 point 16: the card's gold part by difficulty
   const goldPart = payF * (half + lt.gold) - it, goods = payF * lt.goods, kind = payF * lt.kind;
   return { d, p, pc, Lc, n, mult: q.mult, it, spent, oneX, budget, odds: q.odds, payF, lossKeep, loot: lt,
-    win: half + lt.value - it, expected: payF * (half + lt.value) - it, excess: payF * (lt.value - half), goldPart, goods, kind, unknowns: kind,
+    win: half + lt.value - it, expected: payF * (half + lt.value) - it, excess: payF * (lt.value - (budget - half)), goldPart, goods, kind, unknowns: kind, share, coin: (half + lt.gold) / budget,
     rec: payF * lt.rec, cap: payF * lt.cap, mat: payF * lt.mat, box: payF * lt.box };
 }
 /** One quest a week: the one with the best expected surplus among those the company can pack for; medium once the walkthrough has bought
@@ -138,19 +138,20 @@ function innWork(C) {
   return star => { if (star <= mean(0)) return 1; let lo = 0, hi = 200; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (mean(m) < star) lo = m; else hi = m; } return 1 + lo / per; };
 }
 export function derive(C) {
-  LM = null; PREVFIT = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
+  LM = null; PREVFIT = null; QG = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
   LGP = C.loot.rows.find(r => r.row === 'goods')?.price ?? 1;
   // E-0382 step 4: the derivation iterated to a fixed point. The loot model of a pass reads the previous pass's goods values (a good's unit
   // fits a budget and leaves its part unit in gold) and ticket weights (fitted to the counts the rows need, section 6c); the prices read the
   // loot's pay. Cached by its inputs (rounded), so the passes after the fit settles reuse it.
   let D = deriveOnce(C), last = null, weights = Object.fromEntries(C.loot.rows.map(r => [r.row, r.weight]));
   const cache = new Map();
-  const key = X => [...X.priceWp, X.unknown.base0, X.unknown.step0], wkey = X => Object.values(X.loot?.game ?? {});
+  const key = X => [...X.priceWp, X.unknown.base0, X.unknown.step0, ...Object.values(X.loot?.questGold ?? {}).flat()], wkey = X => Object.values(X.loot?.game ?? {});
   // converged: the prices and the Unknown fit to 0.1%, the tickets a game loot deals to 1%
   for (let i = 0, lw = null; i < 40 && (last == null || key(D).some((x, k) => Math.abs(x - last[k]) > 1e-3 * Math.abs(x)) || wkey(D).some((x, k) => Math.abs(x - lw[k]) > 1e-2 * Math.abs(x))); i++) {
     lw = wkey(D);
     last = key(D);
     if (D.lootFit) weights = { ...weights, ...D.lootFit.next };
+    if (D.loot?.questGold) QG = D.loot.questGold;
     const goodGold = [0, 1, 2, 3, 4].map(t => Object.values(D.goods).filter(g => g.tier === t).map(g => Math.round(g.value * T.WP_TO_GOLD * 100) / 100).sort((a, b) => a - b));
     const er = Array.from({ length: T.MAX_LEVEL }, (_, k) => Math.round(quest('easy', k + 1).budget * T.WP_TO_GOLD)); // the written P.loot.easyReward (writes.mjs)
     const ck = JSON.stringify([goodGold, er, Object.values(weights).map(w => Math.round(w * 1e7) / 1e7)]);
@@ -196,7 +197,7 @@ function deriveOnce(C) {
   // D-1058: an Unknown is a purchase paid in kind (an Unknown is worth one purchase of its tier, the fit's peg): the purchases a week bought from
   // the tree = PURCHASES less the Unknowns' worth / the price, at the tier's middle row
   D.treePer = [0, 1, 2, 3].map(i => Math.max(0.05, T.PURCHASES[i] - D.mid[i].wq.unknowns / D.priceWp[i]));
-  D.treePer.forEach((x, i) => { if (x <= 0.05 + 1e-9) bad('purchases', `T${i + 1}: the Unknown drops are worth every purchase of the week`, 'MATERIAL_WEEKS'); });
+  D.treePer.forEach((x, i) => { if (x <= 0.05 + 1e-9) bad('purchases', `T${i + 1}: the things in kind are worth every purchase of the week`, 'the ticket weights'); });
   for (const r of rows) r.buyGoods = D.treePer[r.tier - 1] * D.cost.row[r.tier - 1][0];
   // the materials: the tree purchases' goods part less the goods drops' slice (goods too), from the gold left after the 1x part (goldPart)
   // E-0380: the card's material slots pay the purchases' goods part: of the card's drop half (budget / 2), the share in named materials =
@@ -213,7 +214,7 @@ function deriveOnce(C) {
   { const R = C.P.relic, valueRows = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round((quest('nightmare', T.MAX_LEVEL).budget * T.WP_TO_GOLD) / 2)];
     const ups = (C.buildings.find(b => b.name === 'Forge')?.nodes ?? []).filter(n => n.kind === 'special');
     D.relicValue = L => { const r = row(L), un = lootUnlocks(L), lt = r.wq.loot, fromLoot = un.forge && lt.mat > 1e-9;
-      const raw = fromLoot ? (lt.matV / lt.mat) * T.WP_TO_GOLD : Math.round((quest('easy', L).budget * T.WP_TO_GOLD) / 2);
+      const raw = fromLoot ? (lt.matV / lt.mat) * T.WP_TO_GOLD : Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - (QG?.easy?.[tierOf(L) - 1] ?? 0.5))); // outsideValue: the easy card's loot part
       const share = un.forge && ups.length ? ups.filter(n => n.tier <= tierOf(L)).length / ups.length : 0;
       const value = raw * (1 - R.pickCut) * (1 + (R.forgeUpgradeValue ?? 0) * share), star = Math.max(1, valueRows.filter(x => value >= x).length);
       return { L, raw, share, value, star, bonus: 1 + R.valueBonus * star, fromLoot }; }; }
@@ -836,6 +837,7 @@ function deriveOnce(C) {
   // the tickets a week from loot at each level: the weekly quest's pull (won or banked: payF) + the office's Supplies' pulls
   lo.week = rows.map((r, i) => { const o = lo.office[i]; return { rec: r.wq.rec + o.n * o.v.rec, cap: r.wq.cap + o.n * o.v.cap, mat: r.wq.mat + o.n * o.v.mat, box: r.wq.box + o.n * o.v.box }; });
   lo.game = Object.fromEntries(['rec', 'cap', 'mat', 'box'].map(k => [k, sum(rows.map((r, i) => weeksAt(r.L) * lo.week[i][k]))]));
+  lo.matByTier = [1, 2, 3, 4].map(t => sum(rows.filter(r => r.tier === t).map(r => weeksAt(r.L) * lo.week[r.L - 1].mat)));
   // the ladder's tickets (base/ladder.ts rung(): rung 0 a recruit, every cycle's prize relic / captive / recruit; the first two unit
   // tickets recruits; a captive a recruit while no pens stand, a Material a relic while no Forge stands), paid on the paper's rung weeks
   { const Lad = C.P.prestige.ladder, c = Lad.cycle, per = c.filter(x => x === 'prize').length, end = D.reach[T.MAX_LEVEL - 1];
@@ -886,7 +888,7 @@ function deriveOnce(C) {
     else bad('loot', `${kk} tickets a game from loot ${r1(lo.game[k])}, the rows need ${r1(lo.target[k])}`, 'the ticket weights (the fit)'); }
   // the loot's place in the key table (balance.md section 0's last rule): a quest reward, inside the quest's budget; its goods at home value
   // pay the purchases' goods part first (keyRow), the gold half and the pull's gold the gold part; tickets and items progress in kind
-  lo.rows = rows.map(r => ({ L: r.L, d: r.wq.d, half: r.wq.budget / 2, loot: r.wq.loot, payF: r.wq.payF, gold: r.wq.goldPart, goods: r.wq.goods, kind: r.wq.kind, goodsPart: T.GOODS_SHARE * r.spendable, stall: r.stallGoods, morale: r.mGoods }));
+  lo.rows = rows.map(r => ({ L: r.L, d: r.wq.d, half: r.wq.budget * (1 - r.wq.share), coin: r.wq.coin, loot: r.wq.loot, payF: r.wq.payF, gold: r.wq.goldPart, goods: r.wq.goods, kind: r.wq.kind, goodsPart: T.GOODS_SHARE * r.spendable, stall: r.stallGoods, morale: r.mGoods }));
   // the box rungs (D-1099 point 4): a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21, D-1097 point 20's tier rows),
   // after the last rung the paper pays by that level's reach; worth one purchase of the level's tier (the ladder's prize peg: a ticket's
   // and a relic's worth, balance-numbers.md "Derived"), so a bonus the size of one of that stage's buys
@@ -912,6 +914,18 @@ function deriveOnce(C) {
   { const mE = L => EFF(L) - lerp(T.TOGGLES, L);
     lo.ticketIrPerWp = r2(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
     lo.innIr = [1, 6, 11, 16, 21].map(L => ({ L, b: BASE(L), E: mE(L), ir: lo.ticketIrPerWp * BASE(L) * mE(L) })); }
+  // D-1099 point 16: each difficulty's gold part s so the coin (s + the pull's gold share of the rest) lands on COIN_SHARE: s = (c - g) / (1 - g),
+  // g the pull's gold over its budget at (1 - s) x the budget, solved by iteration at each tier's middle row the difficulty can be packed at
+  // (easy and medium at all four, hard from T3, nightmare T4), one a tier: the pull's gold share falls as the budget grows (small budgets fit
+  // fewer things), so one split a difficulty missed T1 by 4 points (the first round-2 check); a tier below its first takes its first's; requests keep half
+  lo.questGold = {}; lo.coin = {};
+  for (const d of Object.keys(T.QUEST)) { const Ls = T.TIER_MID.filter(L => tierOf(L) >= T.QUEST[d].from), sv = [];
+    for (const L of Ls) { const q0 = quest(d, L); let sh = 0.5;
+      for (let k = 0; k < 8; k++) { const lt = lootWp(d, q0.budget * (1 - sh), q0.Lc), g = lt.gold / Math.max(1e-9, q0.budget * (1 - sh)); sh = Math.min(1, Math.max(0, (T.COIN_SHARE[d] - g) / (1 - g))); }
+      sv.push(sh); }
+    lo.questGold[d] = [1, 2, 3, 4].map(t => { const i = Ls.findIndex(L => tierOf(L) === t); return r3(sv[Math.max(0, i)]); });
+    lo.coin[d] = Ls.map(L => { const q0 = quest(d, L); return { L, coin: q0.coin }; }); }
+  if (LM && QG) for (const d of Object.keys(T.QUEST)) for (const x of lo.coin[d]) if (Math.abs(x.coin - T.COIN_SHARE[d]) > 0.03) bad('coin', `${d} at Lv ${x.L}: the coin is ${Math.round(100 * x.coin)}% of the reward, the designer's ${Math.round(100 * T.COIN_SHARE[d])}%`, 'COIN_SHARE (one split a difficulty)');
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 

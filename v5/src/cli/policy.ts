@@ -19,7 +19,7 @@
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, itemTargets, unitOf, type UseTarget } from '../engine/index';
-import { MEDIUM_NODE, answers, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
+import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
@@ -2334,6 +2334,8 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   if (b === 'War Room' && kind === 'tier' && (bs.nodes[MEDIUM_NODE] ?? 0) > 0 && !bs.nodes[HARD_NODE] && stepTo <= wrTier(HARD_NODE)) return HABITS.hardWant - 10;
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
+  // D-1099 point 17: the Super lean once a reward kind is ticked (its lean then weighs 5x, not 3x), under the board's own upgrades
+  if (n.id === SUPER_LEAN_NODE) return s.quest.target.kinds.length ? HABITS.nightmareWant - 20 : 0;
   // D-0940: Squads of three once three fighters are fit to go, and the War Room's tier-2 step that opens it (E-0367: at the 70 of the
   // way-to-Nightmare rule the step waited 30-70 weeks behind other buys with gold piling)
   const squad3 = !bs.nodes[SQUAD3_NODE] && s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length >= 3;

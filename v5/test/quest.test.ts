@@ -209,7 +209,8 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(4);
   });
 
-  it('8. a ticked kind adds P.loot.leanWeight to its loot row: more of it, never the exact item or its roll', () => {
+  it('8. a ticked kind multiplies its loot row\'s weight (P.loot.leanMult, D-1099 point 17): more of it, never the exact item or its roll', () => {
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // the fitted captive weight is tiny: read the lean on the designer's first weights
     const s = t2(pens(newGame({ seed: 14 })));
     levelUp(s, 10);
     const captives = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive' ? [n.drop.ticket] : [])));
@@ -218,6 +219,7 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(tilted.length).toBeGreaterThan(plain.length);
     expect(new Set(tilted.map(t => t.star)).size).toBeGreaterThan(1); // the star is still rolled
     expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
+    P.loot.ticketWeights = tw;
   });
 
   it('9. the War Room\'s Effectiveness never changes the quest count (D-0804: its two upgrades do); it raises every budget by its share (D-1019)', () => {

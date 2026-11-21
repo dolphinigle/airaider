@@ -91,4 +91,31 @@ One sanity run, not a tuning input (`bench --quick`, seeds 1-2 x 60 then 1 x 120
 5. **The relic slots in T2:** the split asks one 1★ relic per building by Lv 11, but the Forge stands only from T3. T2's relics are the ladder's (1 in T1, 3 in T2), far under the slots (38 non-housing buildings x 0.8).
 6. **Retire** `QUEST_MATERIAL_CAP`, `QUEST_DISCOUNT`, `MATERIAL_WEEKS` (the derivation no longer reads them).
 
+### Step 4, round 2 (agent 4, 2026-11-22): the designer's answers (D-1099 points 16 to 20)
+
+**`--check`: no indicator.** The two box-floor open rules are gone. Tests: 1017 pass, 70 skipped; typecheck clean. The WP golden was regenerated (starting gold 125 -> 140 and the new splits from week 1). No bench was run. The engine check (`loot-check.ts`, gold inside boxes) agrees with the paper within 1-2% at medium and above; at easy 90 the gap is the threshold artifact noted in round 1.
+
+**Built:**
+- Point 16: a quest card's gold part `P.loot.questGold` by difficulty and the card's tier (quest/board.ts `fillRewards`); requests keep half. `outsideValue` is the easy card's loot part.
+- Point 17: a lean multiplies its row's weight. `P.loot.leanMult` 3; the War Room's tier-4 node "Super lean" (shown as Spymaster, docs/production-chains.html, ported) gives `superLeanMult` 5 (`quest leanMult`). The auto-player buys it once a kind is ticked, under the board's own upgrades.
+- Point 18: no change: both Effectivenesses count.
+- Point 19: `P.base.buildTier.Forge` 2.
+- Point 20: a box's pull draws the gold row (engine/loot and loot.mjs).
+- Retired `QUEST_MATERIAL_CAP`, `QUEST_DISCOUNT`, `MATERIAL_WEEKS`; added the designer's `COIN_SHARE`.
+
+**New trace rows:**
+
+| Number | Value | Formula |
+|---|---|---|
+| `loot.questGold` easy / medium / hard / nightmare by tier | [0.436, 0.511, 0.527, 0.53] / [0.356, 0.42, 0.44, 0.455] / [0.348, 0.348, 0.348, 0.318] / [0.174 x4] | s = (COIN_SHARE - g) / (1 - g), iterated, g = the pull's gold / its budget at (1 - s) x the budget (the loot model), at each tier's middle row the difficulty is packed at (an earlier tier takes its first). One split a difficulty missed T1 by 4 points (the pull's gold share falls as budgets grow), hence one a tier. The coin lands at 60 / 50 / 40% at the middles and drifts off them (easy 80% at Lv 1, medium 55% at Lv 6) |
+| `loot.ticketWeights` | recruit 0.00235, captive 0.00405, Material 0.0992 | the round-1 fit. Recruits 34 - 3 - the ladder's 22 = 9 (8.9 dealt); captives half the recruits dealt (4.4); Materials 140.4 = the anchor relics at the T2 / T3 / T4 peaks (31.2 / 60.6 / 67.6) - the ladder's 19, from the Forge's tier T2 (140.3 dealt) |
+| `loot.leanMult`, `superLeanMult` | 3, 5 | the designer's (D-1099 point 17); the paper's player leans nothing (value-neutral) |
+| `prestige.ladder.boxes` | after 0 / 6 / 39 / 101 / 240; 61 / 61 / 246 / 1,703 / 10,107 gold | as round 1, on the new rungs and prices |
+| `base.cost.*` (one price a tier) | 61 / 246 / 1,703 / 10,107 gold | as round 1; the coin splits change the gold/goods/in-kind mix of progress |
+| `start.gold` | 140 | the lowest point of T1's gold (the quest pays 60-80% coin in T1) |
+| `roster.levelWeeks` | 6.3 / 23.5 / 41.1 / 75.3 by tier past Lv 3 | as round 1; Lv 21 about week 725 (derived) |
+| T2 relic supply (flag 5) | loot 27.5 + ladder 3 Materials against 31.2 anchor relics | the Forge at T2: flag 5 resolved |
+
+**Flags left:** the captive reading (half the recruits loot deals, as the coordinator kept). The coin drifts between the tier middles: easy 80% at Lv 1, medium 55% at Lv 6, because the pull's gold share is not constant in a tier; one split a tier is the table's grain.
+
 ## Verdict

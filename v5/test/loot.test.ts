@@ -94,7 +94,7 @@ describe('the pull (loot.md "The pull")', () => {
       expect(d.value).toBeLessThanOrEqual(2000 * 1.1 + 1);
     }
   });
-  it('a box\'s contents: no gold row, no box, capped at Mythic, the rest in gold; its best is the best content\'s tier', () => {
+  it('a box\'s contents: no box (gold allowed, D-1099 point 20), capped at Mythic, the rest in gold; its best is the best content\'s tier', () => {
     const s = newGame({ seed: 10 });
     for (let i = 0; i < 100; i++) {
       const b = openBox(s, 5, 2000, { level: 10, from: 'quest' });

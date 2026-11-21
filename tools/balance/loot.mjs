@@ -64,7 +64,7 @@ export function lootModel(C, o) {
     if (profiles.has(k)) return profiles.get(k);
     const p = { goodsMax: un.goodsMax, pens: un.pens, forge: un.forge, odds, inBox, V: [], key: k }; // only the unlocks from `un` (a box is made from its parent profile)
     profiles.set(k, p);
-    p.rows = rows.filter(r => !(inBox && (r.row === 'gold' || r.row === 'box')));
+    p.rows = rows.filter(r => !(inBox && r.row === 'box')); // D-1099 point 20: a box's contents can be gold; never a box inside a box
     return p;
   }
   const boxOdds = {}, boxOf = (p, star) => profile(`box${star}`, boxOdds[star] ??= tierOdds(PL.base.map(x => x / 100), PL.boxCap, Math.pow(1 + PL.boxTopIr, (Math.max(1, star) - 1) / 4) - 1), true, p);

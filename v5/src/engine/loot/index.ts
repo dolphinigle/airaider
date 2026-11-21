@@ -4,7 +4,7 @@
 // draws (s.rng only) and makes the things (tickets, goods, consumables, boxes), and grants a pull's things to the base.
 //
 // The pull (loot.md "The pull"): each draw multiplies the budget left by 1 ± P.loot.variance, rolls a rarity tier (tierOdds), then a row
-// among the unlocked rows that give something that fits at that tier (by weight, a lean adding P.loot.leanWeight), then an option of the
+// among the unlocked rows that give something that fits at that tier (by weight, a lean multiplying its row's, D-1099 point 17), then an option of the
 // row's cell (equally likely). A thing fits when its value x its row's price is at most the budget left; a tier with nothing that fits
 // rolls down one tier. Gold, goods, a Material ticket and a lootbox take all the budget left and end the pull; a unit ticket or an item
 // takes its value and the pull goes on; the third draw that is not gold ends it, the rest in gold (D-1098 points 29 to 32).
@@ -31,7 +31,8 @@ export interface LootOpts {
   ir: number;              // the increased rarity (0.5 = +50%)
   level: number;           // the level its Unknowns are made at (a captive's, a Material's; a recruit is always Lv 1)
   from: Ticket['from'];    // where its Unknowns say they came from
-  lean?: readonly string[]; // rows leaned (the War Room, D-1099 point 6): each + P.loot.leanWeight
+  lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
+  leanMult?: number;       // the lean's multiplier (P.loot.leanMult; the War Room's super lean P.loot.superLeanMult)
   inBox?: boolean;         // a lootbox's contents: no gold row and no box (D-1099 point 2)
 }
 /** A pull: the things and the gold the rest was paid in. */
@@ -120,14 +121,14 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     let tier = drawTier(r, opts.cap, opts.ir), cands: { row: LootRow; opts: LootOption[] }[] = [];
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
-        if (opts.inBox && (row.row === 'gold' || row.row === 'box')) return [];
+        if (opts.inBox && row.row === 'box') return []; // D-1099 point 20: a box's contents can be gold; never a box inside a box
         const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o) && fit(o, row.price, left) != null);
         return xs.length ? [{ row, opts: xs }] : [];
       });
       if (cands.length) break;
     }
     if (!cands.length) break; // nothing fits even at Common (inside a box, or a budget under every price): the rest is gold
-    const c = weighted(r, cands, x => x.row.weight + (opts.lean?.includes(x.row.row) ? L.leanWeight : 0)), o = pick(r, c.opts);
+    const c = weighted(r, cands, x => x.row.weight * (opts.lean?.includes(x.row.row) ? opts.leanMult ?? L.leanMult : 1)), o = pick(r, c.opts);
     const got = make(s, c.row, o, tier, left, opts);
     if (got.drop) { drops.push(got.drop); nonGold++; }
     left -= got.took;
