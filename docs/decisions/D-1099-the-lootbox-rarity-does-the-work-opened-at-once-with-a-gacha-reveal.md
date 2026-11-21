@@ -32,6 +32,12 @@ The designer, verbatim (2026-11-21):
 9. **The rest of Claude's defaults stand**: the Material Value bands from the easy quest's whole reward at Lv 1, 6, 11, 16 and 21; the third non-gold draw ends a pull, the rest in gold; a half star's level is the rounded mean of its neighbours'; the captive ticket keeps weight 0.3 with no count target, the balancer fitting the recruit and Material weights to the key table's needs.
 10. **Build everything and balance it overnight, on paper, by derivation** (balance.md section 0): every number traces to a formula or a key-table row; a number with no formula is flagged as the designer's target, never guessed.
 
+The designer, verbatim (2026-11-22), on the captive ticket's count (point 9's open target):
+
+> "lets put captive tickets per game to be half of mercs for now."
+
+11. **Captive tickets a game = half the mercs a game, for now** (Claude's reading: half the recruit tickets the key table needs a game, the count the recruit row is fitted to). The balancer fits the captive ticket row's weight to it, as the recruit and Material rows (D-1098 point 37); point 9's "keeps weight 0.3 with no count target" is replaced.
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
