@@ -38,7 +38,7 @@ describe('D-1099 round 2', () => {
   it('point 22: a leaned row weighs 3 plain rows whatever its fitted weight (a tiny ticket weight does not shrink the lean)', () => {
     const s = newGame({ seed: 21 }), n = (lean: string[]): number => { let k = 0; for (let i = 0; i < 400; i++) k += loot(s, 150, { odds: tierOdds(5, 0), level: 3, from: 'quest', lean }).drops.filter(d => d.kind === 'ticket' && d.ticket.kind === 'recruit').length; return k; };
     expect(P.loot.ticketWeights.recruit!).toBeLessThan(0.1);
-    expect(n(['recruit'])).toBeGreaterThan(5 * Math.max(1, n([])));
+    expect(n(['recruit'])).toBeGreaterThan(4 * Math.max(1, n([]))); // a lean shrunk to 3 x the fitted weight would give at most 3x (E-0383: the box row's tiny weight leaves the recruit row more unleaned draws)
   });
   it('point 25: a recruit prize past the first two unit tickets is a lootbox, opened when its rung is crossed', () => {
     const k = Array.from({ length: 40 }, (_, i) => rung(i)).find(r => r.kind === 'box')!.index;

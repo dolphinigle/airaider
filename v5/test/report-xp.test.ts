@@ -145,7 +145,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     const { s, squad } = questWeek(300, 100), h = s.roster.mercs[s.roster.mercs.length - 1]!;
     const hk = (Object.keys(h.skills) as SkillName[])[0]!;
     for (const v of Object.values(h.skills)) v!.level = 1;
-    h.morale = 0; h.moraleLevel = 2; h.skills[hk]!.level = 2; h.skills[hk]!.xp = skillXpNeed(2); h.level = 2; // a full bar Morale holds: Lv 3 needs more than 0
+    h.morale = P.morale.forLevel[2]!; h.moraleLevel = 2; h.skills[hk]!.level = 2; h.skills[hk]!.xp = skillXpNeed(2); h.level = 2; // a full bar Morale holds: its Morale reaches Lv 2, Lv 3 needs more
     s.report!.notes = weekNotes(s, s.report!, squad, []);
     const notes = s.report!.notes;
     expect(notes[0]).toMatchObject({ unit: h.id, kind: 'held', why: 'wanted to level up but Morale is too low' });
@@ -308,7 +308,7 @@ describe('skill XP by source (D-1020)', () => {
   it('a gain that comes to nothing says why: a frozen skill, a full bar Morale holds; never "at cap"', () => {
     const s = clone(s0), [a, b] = s.roster.mercs as [Merc, Merc], k = (Object.keys(a.skills) as SkillName[])[0]!, kb = (Object.keys(b.skills) as SkillName[])[0]!;
     a.level = 12; a.morale = 0; a.skills[k]!.level = 11; a.skills[k]!.xp = 0;   // above what Morale supports: no XP (D-0390)
-    b.morale = 0; b.skills[kb]!.level = 2; b.skills[kb]!.xp = skillXpNeed(2) * P.roster.xpBank; // at what Morale supports (Lv 2), the bar full
+    b.morale = P.morale.forLevel[2]!; b.skills[kb]!.level = 2; b.skills[kb]!.xp = skillXpNeed(2) * P.roster.xpBank; // at what Morale supports (Lv 2), the bar full
     const ev: GameEvent[] = [];
     gainSkillXp(a, k, 10, ev, 'work'); gainSkillXp(b, kb, 10, ev, 'fight');
     const [ea, eb] = ofKind(ev, 'skillXp');

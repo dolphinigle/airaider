@@ -11,8 +11,8 @@ import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 
 describe('the skill XP table (D-1094 point 30, D-1096 point 43; captives.md section 1)', () => {
-  it('XP to reach a level = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,456; each bar the step between', () => {
-    expect([6, 11, 16, 21].map(skillXpTo)).toEqual([36, 240, 620, 1456]);
+  it('XP to reach a level = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,500 (250% at Lv 21, D-1100 point 17); each bar the step between', () => {
+    expect([6, 11, 16, 21].map(skillXpTo)).toEqual([36, 240, 620, 1500]);
     expect(skillXpTo(1)).toBe(0);
     for (let L = 1; L < P.roster.maxLevel; L++) expect(skillXpNeed(L)).toBe(skillXpTo(L + 1) - skillXpTo(L));
     expect(skillXpNeed(P.roster.maxLevel)).toBe(Infinity);

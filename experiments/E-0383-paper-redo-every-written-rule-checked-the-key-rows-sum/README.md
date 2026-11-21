@@ -24,4 +24,21 @@ So: a zero-context audit of the paper against every written rule (balance.md sec
 
 ## Result
 
+### The fix pass
+
+Brief `brief-fix.md`; pen and paper only (no auto-player, no seed run). Every rule of balance.md section 3 has its `--check` indicator named by its number (`tools/balance/rules.mjs` and `bad('Rnn')` in `derive.mjs`); R68, R69, R71 and R73 cannot be checked on paper and say so. `--check` after the apply: only R48 and R61 fire, both now questions for the designer (balance.md section 6); `balance-apply --dry-run` is empty.
+
+**Fixed in the formula:**
+- R1 / R3 / R4 / R30 / R45-R47 (the twin miss): production is every merc's WP with the Morale staff at E − toggles; the Morale goods have the squad's WP in; the quest surplus is the pay over budget / multiplier; side incomes ½ of it. X1 0.199 → 0.405; X_t 0.405 / 1.32 / 2.84 / 5.89.
+- R5: decay half from Morale, half from Prestige (its own column). R64: a pull's drops kept on a loss as the engine banks them (`loot.mjs` tracks the drops a pull leaves and the value in pulls of two).
+- R24-R26, R80: the T1 ledger by good: each looted good as itself (`K.t1`), the producers shift, the Market bought at Lv 2 and its stall from Lv 3 (`WALK_MARKET`) buying what is short (the gap filler, 109 WP over T1), starting wood max(`START_WOOD` 10, derived 6.6).
+- R40: the Prestige a purchase holds from the tier peaks: 2 / 3 / 11 / 22; the walkthrough waits on Prestige mid-tier (at most 6.7 T2, 9.7 T3 purchases), none at a peak. The Prestige staff smoothed linearly between the jump levels (principle 12; was the odd hires late).
+- R16 / R17: `EFF[21]` 2.4 → 2.5, `GOLD_LEVELS[21]` 0.3 → 0.4. R70: k 0.26 → 0.071 (the engine's E with the toggles at what they show, 3.85 at Lv 21). R75: the 5★ band 2,553 → 3,726 (the nightmare reward's gold: card + pull); the mean Lv 21 Material 4★. R76: `tickets.ts` reads `outsideValue`. R63: the fitted weights applied (recruit 0.0172, captive 0.047, Material 0.403: 29.8 / 15.0 / 139 a game). R61: the box row's weight fitted (`BOX_SHARE` 10%, weight 0.000347) and a pull's box draws at its source's odds (engine `openBox`). R84 (D-1100 point 21): goods of tier T from the source's level in tier T − 1 (engine `unlocked`). R36 a guideline line in the morale block (D-1100 point 20).
+
+**Key numbers, before → after:** T1 price 5.6 → 2.57 WP (37 → 17 gold + 0.9 wood); progress at Lv 3 / 9 / 14 / 19 11.2 / 33.3 / 150.1 / 456.5 → 5.14 / 16.6 / 87.8 / 281.8 WP; starting gold 120 → 215, stock 4.01 vegetables, 1.56 water, 4.44 wood → 3.42 / 3.49 / 10; Morale to reach Lv 3 / 11 / 21 2 / 42 / 158 → 6 / 56 / 197; game length 698 → 806 weeks.
+
+**Tunables moved:** `EFF[21]` 2.4 → 2.5, `GOLD_LEVELS[21]` 0.3 → 0.4; new `WALK_MARKET` 3 (Claude's), `START_WOOD` 10 (the designer's), `BOX_SHARE` 0.1 (the designer's).
+
+**Open (section 6):** R48 the progress share falls inside every tier; R61 the forced boxes (medium 44 / 36 / 26 / 17% at Lv 2-5); the squad's week paid in gold (the gap filler's markup, large from T2); R70's reading of "full E".
+
 ## Verdict
