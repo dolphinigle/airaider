@@ -946,7 +946,7 @@ innRows: [
     boxTopIr: 50, boxCap: 12,
     // D-1094 point 32 (captives.md): a recruit or captive ticket's value = base + perStar x (star - 1) gold, rounded
     ticketValue: { base: 10, perStar: 22.5 },
-    skillXpScale: { specific: 2.8306, random: 3.7438, generic: 2.1071 } as Record<string, number>, // D-1100 point 29: a Skill XP item's value (and XP) = the easy reward at its level x its form's scale; the scale makes each form's 4★ worth a nightmare quest's mean loot part at Lv 19 (budget x (1 - COIN_SHARE.nightmare)), the highest star an average nightmare draw fits, never above the old x5 ("reduce": Random keeps x5) (R66; the paper's skillXpScale); was { specific: 4.064, random: 5, generic: 3.0253 }
+    skillXpScale: { specific: 2.8306, random: 3.7438, generic: 2.1071 } as Record<string, number>, // D-1100 point 29: a Skill XP item's value (and XP) = the easy reward at its level x its form's scale; the scale makes each form's 4★ worth the lowest nightmare loot part at Lv 17, nightmare's first level (budget x (1 - COIN_SHARE.nightmare) x (1 - variance)), so every nightmare draw fits a 4★, never above the old x5 ("reduce": Random keeps x5) (R66; the paper's skillXpScale); was { specific: 4.064, random: 5, generic: 3.0253 }
     // D-1100 point 25, the designer: "i suggest lowering the 1* random/specific skill xp item to be half that.": a 1★ Random or Specific
     // Skill XP item's value (and its XP, which is its value) x this (45 gold, was 90)
     skillXpOneStar: 0.5,

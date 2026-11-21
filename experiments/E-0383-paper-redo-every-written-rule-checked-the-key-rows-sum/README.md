@@ -2,10 +2,10 @@
 id: E-0383
 title: The paper redone with every written balance rule checked; the key rows sum to production
 date: 2026-11-22
-status: running
+status: done
 type: sim
 question: Does the paper (tools/balance) follow every written balance rule, and once each miss is fixed in the formula, do the derived numbers (the T1 item draw at the Lv 3 row first) come back to what the rules give?
-verdict:
+verdict: Yes, once rebuilt: two passes and two audits had missed written rules (the squad's WP out of consumption since E-0380, the coin share read as a total); the rules now live in one document (balance.md, R1-R85, each with its own --check), the paper was fixed against every rule, and a fresh audit of the whole rulebook plus an engine-vs-paper pull comparison came back ready to merge.
 decisions: [D-1100]
 commit:
 ---
@@ -74,3 +74,5 @@ Brief `brief-fix.md`; pen and paper only (no auto-player, no seed run). Every ru
 - To the designer (section 6): recruits in T1 (1.9 by Lv 6 against the rows' 5; the walkthrough never staffs the Inn).
 
 ## Verdict
+
+The paper now follows every written rule, each enforced by its own `--check` indicator, and the engine's pull matches the paper's loot model within 1-3%. The lesson: an audit must walk the designer's rules, not only check that numbers follow their formulas; and a pass must re-check every rule whose inputs it moved. Follow-up: the Inn as the main early hiring source (D-1100 point 31).

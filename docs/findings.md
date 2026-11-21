@@ -10,6 +10,8 @@ Rules:
 
 ## Works
 
+- **One balance document, one check per rule, then a fresh audit that walks the rules.** balance.md holds every rule with the designer's words, the row it reads and its own `--check` indicator; a zero-context audit of the whole rulebook plus an engine-vs-paper pull comparison found what `--check` hid (unaffordable T4 purchases, early medium boxes, a coin-flip Skill XP anchor). A small simulator of real quest boards let the designer judge the reward feel before any build. (E-0383)
+
 - **Put a player decision before every roll, with the odds and stakes shown on a named merc.** Research: every loved chance game puts a choice (who, approach, spend) before the roll; hidden math reads as cheating. (E-0002)
 - **Failure that leaves a mark on the person.** Research: wounds, scars, quirks and deaths that stick make failure content instead of dead air. (E-0002)
 - **Who you sent changes the event.** Research: trait-unlocked options (FTL, Dispatch) keep events fresh; trait-blind events wear out in a few runs. (E-0002)
@@ -158,6 +160,8 @@ Rules:
 - **An exact loot model on the engine's own table, checked against engine pulls and re-audited by a fresh agent, catches what `--check` hides.** The paper's expectation over the budget left and the draws (no Monte Carlo as the tuning input) matched 20,000 engine pulls within 1-2% after one bug; the fresh audit then found what the indicators did not cover: the coin share drifting between fit points, Material supply by tier, a non-idempotent apply, a request budget 2x off at one level. Each blind spot became an indicator. (E-0382)
 
 ## Doesn't work
+
+- **An audit that checks numbers against their own formulas misses broken rules.** Two passes and two audits kept the squad's WP out of the Core Balancing Table's consumption (since E-0380) and read "easy is 70% gold" as a total to fit; `--check` stayed clean because its share check divided by consumption itself. Rules scattered over about 60 decision records invited it. (E-0383)
 
 - **A designer's sanity rule checked on paper before it is built on.** "The quest's 1.75x covers the stall's 1.5x" held at T1 only once the odds were counted; from T2 the markup outran the multiplier and the paper's surplus went negative. Comparing the pay models on paper (E-0380) found it in minutes; a run would have shown only starving companies. A fresh audit of the first draft then found a double count (the producers made the goods part the quest's gold had already paid). (E-0380)
 
