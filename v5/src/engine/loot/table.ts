@@ -73,7 +73,7 @@ let parsed: { src: unknown; cells: Record<number, LootOption[]>[] } | null = nul
 export function lootTable(): LootRow[] {
   const rows = P.loot.rows;
   if (!parsed || parsed.src !== rows) parsed = { src: rows, cells: rows.map(r => Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [Number(t), xs.map(parseOption)]))) };
-  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: r.weight, unlock: r.unlock, cells: parsed!.cells[i]! }));
+  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: P.loot.ticketWeights[r.row] ?? r.weight, unlock: r.unlock, cells: parsed!.cells[i]! })); // the ticket rows' fitted weights (D-1098 point 37)
 }
 
 // ------------------------------------------------------------ values (D-1097, D-1094 point 32)

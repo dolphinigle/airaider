@@ -5,10 +5,10 @@
 import { describe, expect, it } from 'vitest';
 import { forgeBuilding } from './unlock-helpers';
 import { aiRequests, choices, newGame, P, step } from '../src/engine';
-import { RELIC_NODE, buildingRelicMod, makeBuilding, relicMod, slotFits, slotWants } from '../src/engine/base';
+import { RELIC_NODE, buildingRelicMod, isForgeUpgrade, makeBuilding, relicMod, slotFits, slotWants, treeOf } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import {
-  craftOf, dealMaterialLeans, draftRelic, effStar, firstDraft, forgeLines, forgeNote, forgePreview, forgeWeek, forgedValue, lastForged, marketPrice, newMaterial, newTicket, outsideValue,
+  craftOf, dealMaterialLeans, draftRelic, effStar, firstDraft, forgeLines, forgeNote, forgePreview, forgeUpgradeShare, forgeWeek, forgedValue, lastForged, marketPrice, newMaterial, newTicket, outsideValue,
   reforgeDraft, restockMarket, sellables, skillLeans, slotScore, thingPrice, ticketKinds, ticketValue, typeLeans, valueBonus, valueRow, valueStar,
 } from '../src/engine/roster';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
@@ -163,6 +163,18 @@ describe('relics.md section 2: Craftsmanship from the Forger, the Type pick\'s c
     expect(forgedValue(1000, 2)).toBe(810); // two picks leave x 0.81 (relics.md section 2)
     for (const m of s.roster.mercs) m.skills = {};
     expect(forgePreview(s, firstDraft(g))!.craft).toBe(0); // no skill at the Type's craft: 0★
+  });
+  it("D-1099 point 12: the Forge's upgrades add up to P.relic.forgeUpgradeValue (10%) to a forged relic's value, spread evenly", () => {
+    const { s, g } = forgeGame(4);
+    skillAll(s, 13);
+    expect(forgeUpgradeShare(s)).toBe(0);
+    expect(forgedValue(1000, 1, 1)).toBe(990); // x 0.9 x 1.1
+    expect(forgedValue(1000, 0, 0.5)).toBe(1050);
+    const b = s.base.buildings.Forge!, ups = treeOf('Forge').filter(n => isForgeUpgrade('Forge', n));
+    expect(ups.length).toBeGreaterThan(0);
+    for (const n of treeOf('Forge')) b.nodes[n.id] = 1; // every node bought: every upgrade runs
+    expect(forgeUpgradeShare(s)).toBe(1);
+    expect(forgePreview(s, firstDraft(g))!.value).toBe(Math.round(g.value * (1 - P.relic.pickCut) * (1 + P.relic.forgeUpgradeValue)));
   });
 });
 

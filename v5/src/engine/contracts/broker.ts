@@ -26,7 +26,7 @@ import { chance, pick, shuffle } from '../rng';
 import { err, idNum, newId, tally } from '../util';
 import { activeNodes, buildingEff, slotName } from '../base';
 import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
+import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, forgeUpgradeShare, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
 import { starText } from '../text';
 import { difficultyRarity, dropWords, grantDrops, loot } from '../loot';
 import { clientOf } from './index';
@@ -194,7 +194,7 @@ export const relicMatches = (s: GameState, r: RelicRequest): Relic[] =>
   s.roster.relics.filter(x => x.type === r.type && valueStar(x.value) >= r.star && holdsAsk(x, r));
 /** The held Materials that would fill it once forged as its Type (its Value after the Type pick's cut). */
 export const relicNear = (s: GameState, r: RelicRequest): Material[] =>
-  s.roster.materials.filter(g => valueStar(forgedValue(g.value, 1)) >= r.star && holdsAsk(g, r));
+  s.roster.materials.filter(g => valueStar(forgedValue(g.value, 1, forgeUpgradeShare(s))) >= r.star && holdsAsk(g, r));
 /** What a relic's sale to the request pays: the stamped budget (its gold and loot) and its price over the row at the same multiplier, in gold. */
 export function relicPay(r: RelicRequest, x: Relic): { gold: number; extra: number; total: number } {
   const extra = Math.max(0, Math.round((thingPrice(x) - r.rowPrice) * r.mult));

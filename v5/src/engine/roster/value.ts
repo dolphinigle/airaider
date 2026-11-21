@@ -25,8 +25,10 @@ export const valueRow = (star: number): number => P.relic.valueRows[Math.max(1, 
  */
 export const outsideValue = (level: number): number => Math.round(easyReward(level) / 2);
 
-/** relics.md section 2 (D-1096 points 26, 46, 52): the value after forging's picks, each x (1 - P.relic.pickCut), multiplicative. */
-export const forgedValue = (value: number, picks: number): number => Math.round(value * Math.pow(1 - P.relic.pickCut, Math.max(0, picks)));
+/** relics.md section 2 (D-1096 points 26, 46, 52): the value after forging's picks, each x (1 - P.relic.pickCut), multiplicative; D-1099
+ *  point 12: x (1 + P.relic.forgeUpgradeValue x `upgrades`, the share of the Forge's upgrades bought, 0 to 1). */
+export const forgedValue = (value: number, picks: number, upgrades = 0): number =>
+  Math.round(value * Math.pow(1 - P.relic.pickCut, Math.max(0, picks)) * (1 + P.relic.forgeUpgradeValue * Math.max(0, Math.min(1, upgrades))));
 
 /**
  * relics.md section 5 (D-1096 points 10, 29): a relic's (or a Material's) price = its star's base price on the captive line

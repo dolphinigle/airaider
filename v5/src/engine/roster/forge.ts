@@ -16,7 +16,7 @@ import { seedRng } from '../rng';
 import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
 import { baseLevel } from './index';
 import { STAR_NUM, ticketFlavor, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
-import { FORGE, activeNodes, activeSlots, buildCost, costText, fitLines, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, slotName, treeOf } from '../base';
+import { FORGE, isForgeUpgrade, activeNodes, activeSlots, buildCost, costText, fitLines, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, slotName, treeOf } from '../base';
 import { wpCtx } from '../base/wp';
 import { awayNow } from '../base/training';
 import { BUILDING_NAMES_DATA, RELIC_NAME } from '../data/names';
@@ -253,6 +253,14 @@ export const reforgeDraft = (r: Relic): ForgeDraft => ({ material: null, relic: 
  * relics.md sections 2, 3: what an order would make as the week ends (both UIs and the choices' previews read this): the Craftsmanship
  * (the Forger's skill by the star cap), the value after the Type pick's cut, what stops it.
  */
+/** D-1099 point 12: the share of the Forge's upgrades bought and running (0 with no Forge), what a forged relic's value gains. */
+export function forgeUpgradeShare(s: GameState): number {
+  const b = s.base.buildings[FORGE], ups = treeOf(FORGE).filter(n => isForgeUpgrade(FORGE, n));
+  if (!b || !ups.length) return 0;
+  const act = activeNodes(s, b);
+  return ups.filter(n => act[n.id]).length / ups.length;
+}
+
 export function forgePreview(s: GameState, d: ForgeDraft): ForgePreview | null {
   const draft = normDraft(s, d);
   if (!draft) return null;
@@ -260,7 +268,7 @@ export function forgePreview(s: GameState, d: ForgeDraft): ForgePreview | null {
   const relic = draft.relic ? s.roster.relics.find(x => x.id === draft.relic) ?? null : null, reforge = !!relic;
   const { forger, at, away } = forgerNow(s, draft.type), picks = reforge ? 0 : 1;
   const craft = reforge ? Math.max(relic!.craftsmanship, forger.craft) : forger.craft;
-  const value = reforge ? relic!.value : forgedValue(material!.value, picks);
+  const value = reforge ? relic!.value : forgedValue(material!.value, picks, forgeUpgradeShare(s));
   const why = !forgeOpen(s) ? 'the Forge is not built' : !forger.unit ? 'no Forger on the Forge'
     : away ? `${forger.name} is away this week` : !at ? `${forger.name}'s place is dark`
       : reforge && forger.craft <= relic!.craftsmanship ? `${forger.name}'s Craftsmanship (${craftText(forger.craft)}) is not above the relic's (${craftText(relic!.craftsmanship)})` : null;
@@ -310,7 +318,7 @@ function strike(s: GameState, g: Material, type: RelicType, craft: number, picks
     qualities.push({ group, value: pick(r, pool.length ? pool : QUALITY_VALUES[group]), star: rollCurve(r, 1, 5, 1) });
   }
   const id = newId(s, 'r'), lead = qualities.find(q => q.group === 'Style')?.value ?? qualities.find(q => q.group === 'Element')?.value ?? null;
-  const relic: Relic = { id, name: relicName(s, id, type, lead), type, star: g.star, value: forgedValue(g.value, picks), craftsmanship: craft, qualities, traits: [...g.traits], slot: null, text: g.text };
+  const relic: Relic = { id, name: relicName(s, id, type, lead), type, star: g.star, value: forgedValue(g.value, picks, forgeUpgradeShare(s)), craftsmanship: craft, qualities, traits: [...g.traits], slot: null, text: g.text };
   s.roster.relics.push(relic);
   forgeRequest(s, relic, g.name);
   return { relic, extra };

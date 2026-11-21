@@ -91,6 +91,9 @@ export const P = {
     valueRows: [18, 113, 273, 865, 3191] as number[],
     pickCut: 0.1,            // relics.md section 2 (D-1096 point 52, the designer's starting number): each forging pick cuts the value by this, multiplicative
     extraQuality: 0.05,      // relics.md section 2 (D-1096 point 55): forging's only randomness, the chance of one more rolled quality
+    // D-1099 point 12 (the designer: "forge upgrades should give relics extra percentage value but very small (like 10% when fuly upgraded)"):
+    // a forged relic's value x (1 + this x the share of the Forge's upgrades bought), +10% with every upgrade (spread evenly, Claude's reading)
+    forgeUpgradeValue: 0.1,
     valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
   },
 
@@ -925,6 +928,10 @@ innRows: [
     // D-1099 point 6 (the designer: "war room should instead add weight to the chosen row"): the weight a War Room lean adds to its row.
     // PLACEHOLDER: derived by agent 4 (paper); 1 = one more row's worth at that rarity
     leanWeight: 1,
+    // D-1098 point 37, D-1099 points 9 and 11: the ticket rows' weights, fitted on paper to the counts a game the key table needs (recruits:
+    // the manpower rows less the ladder's; captives: half of that, the designer's "captive tickets per game to be half of mercs for now";
+    // Materials: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
+    ticketWeights: { recruit: 0.5, captive: 0.3, material: 0.2 } as Record<string, number>,
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
     easyReward: [18, 35, 53, 72, 92, 113, 135, 165, 198, 235, 273, 473, 560, 654, 756, 865, 982, 1153, 1337, 1533, 1742] as number[],
