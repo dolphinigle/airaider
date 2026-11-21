@@ -13,7 +13,7 @@ import { clone } from '../src/engine/util';
 import type { Drop, GameEvent, GameState } from '../src/engine/types';
 
 const pct = (xs: number[]): number[] => xs.map(x => Math.round(x * 1000) / 10);
-const easy: Omit<LootOpts, 'level' | 'from'> = { cap: 5, ir: 0 };
+const easy: Omit<LootOpts, 'level' | 'from'> = { odds: tierOdds(5, 0) };
 const opts = (o: Partial<LootOpts> = {}): LootOpts => ({ ...easy, level: 5, from: 'quest', ...o });
 const pulls = (s: GameState, n: number, budget: number, o: Partial<LootOpts> = {}): Drop[][] => Array.from({ length: n }, () => loot(s, budget, opts(o)).drops);
 
@@ -50,7 +50,7 @@ describe('the pull (loot.md "The pull")', () => {
   it('fills its budget: the things and the gold add up to it within ±10% a draw; at most three things; nothing over the budget left', () => {
     const s = newGame({ seed: 5 });
     for (const budget of [20, 80, 300, 1200]) for (let i = 0; i < 200; i++) {
-      const p = loot(s, budget, opts({ cap: 9, ir: 2 })), total = p.drops.reduce((a, d) => a + d.value, 0) + p.gold;
+      const p = loot(s, budget, opts({ odds: tierOdds(9, 2) })), total = p.drops.reduce((a, d) => a + d.value, 0) + p.gold;
       expect(p.drops.length).toBeLessThanOrEqual(P.loot.draws);
       expect(Math.abs(total - budget)).toBeLessThanOrEqual(budget * (Math.pow(1 + P.loot.variance, P.loot.draws) - 1) + 2);
       expect(p.gold).toBeGreaterThanOrEqual(0);
@@ -61,7 +61,7 @@ describe('the pull (loot.md "The pull")', () => {
     expect([1, 1.5, 2, 3, 5].map(unitTicketValue)).toEqual([10, 21, 33, 55, 100]);
     const s = newGame({ seed: 6 });
     s.base.buildings.Prison = makeBuilding('Prison', 20);
-    for (const ds of pulls(s, 300, 400, { cap: 12, ir: 8 })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'material') {
+    for (const ds of pulls(s, 300, 400, { odds: tierOdds(12, 8) })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'material') {
       expect(d.tier).toBe(Math.round((d.ticket.star - 1) * 2) + (d.ticket.kind === 'recruit' ? 1 : 2));
       expect(d.value).toBe(unitTicketValue(d.ticket.star));
     }
@@ -70,18 +70,18 @@ describe('the pull (loot.md "The pull")', () => {
     const s = newGame({ seed: 7 });
     const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test reads the unlock rule
     const kinds = (ds: Drop[][]): Set<string> => new Set(ds.flat().map(d => (d.kind === 'ticket' ? d.ticket.kind : d.kind)));
-    const before = kinds(pulls(s, 400, 600, { cap: 12, ir: 8 }));
+    const before = kinds(pulls(s, 400, 600, { odds: tierOdds(12, 8) }));
     expect(before.has('captive')).toBe(false); expect(before.has('material')).toBe(false);
     expect(before.has('item')).toBe(true); expect(before.has('box')).toBe(true);
     s.base.buildings.Prison = makeBuilding('Prison', 20); s.base.buildings.Forge = makeBuilding('Forge', 21);
-    const after = kinds(pulls(s, 400, 600, { cap: 12, ir: 8 }));
+    const after = kinds(pulls(s, 400, 600, { odds: tierOdds(12, 8) }));
     expect(after.has('captive')).toBe(true); expect(after.has('material')).toBe(true);
     P.loot.ticketWeights = tw;
   });
   it('a Material ticket takes all the budget left and carries it as its value; a box\'s worth is the budget left / 0.9', () => {
     const s = newGame({ seed: 8 });
     s.base.buildings.Forge = makeBuilding('Forge', 21);
-    const all = pulls(s, 600, 500, { cap: 12, ir: 8 }).flat();
+    const all = pulls(s, 600, 500, { odds: tierOdds(12, 8) }).flat();
     const m = all.find(d => d.kind === 'ticket' && d.ticket.kind === 'material');
     expect(m && m.kind === 'ticket' && Math.abs(m.ticket.value! - m.value) <= 1).toBe(true);
     const b = all.find(d => d.kind === 'box');
@@ -89,7 +89,7 @@ describe('the pull (loot.md "The pull")', () => {
   });
   it('a Skill XP item takes the highest star that fits the budget left (D-1097 point 28)', () => {
     const s = newGame({ seed: 9 });
-    for (const d of pulls(s, 400, 2000, { cap: 5, ir: 0 }).flat()) if (d.kind === 'item' && d.item.kind === 'skillXp') {
+    for (const d of pulls(s, 400, 2000, { odds: tierOdds(5, 0) }).flat()) if (d.kind === 'item' && d.item.kind === 'skillXp') {
       expect(d.value).toBe(itemValue(d.item));
       expect(d.value).toBeLessThanOrEqual(2000 * 1.1 + 1);
     }

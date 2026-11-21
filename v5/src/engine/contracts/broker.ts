@@ -8,7 +8,7 @@
 //   (Nature and Athletics always); hard and nightmare any skill. Hard's trait is drawn from a captive in the pens, nightmare's freely.
 // - Its budget = the ask's training XP (Obedience to L and each asked skill, 1 gold an XP) x the difficulty's multiplier x (1 + the Hall's
 //   Effectiveness). It pays the captive's full price plus the bonus: the asked part at the budget, the rest of the captive at its price.
-//   The budget is paid half gold, half loot, stamped when dealt (D-1097 point 14; the preload rule); the rest of the captive's price is
+//   The budget is paid its difficulty's gold share in gold, the rest as loot (D-1100), stamped when dealt (D-1097 point 14; the preload rule); the rest of the captive's price is
 //   gold at the sale (Claude's). It stands its training weeks at its row x P.broker.leeway, rounded up.
 // - Reroll: P.broker.reroll gold, a new request in its place next week (D-1094 point 36b). Reward targeting (tier 2): the ticked loot rows
 //   lean the requests' loot, as the War Room's lean does (D-1099 point 6).
@@ -28,7 +28,8 @@ import { activeNodes, buildingEff, slotName } from '../base';
 import { TARGET_KINDS } from '../quest/board';
 import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, forgeUpgradeShare, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
 import { starText } from '../text';
-import { difficultyRarity, dropWords, grantDrops, loot } from '../loot';
+import { difficultyOdds, dropWords, grantDrops, loot } from '../loot';
+import { goldShare } from '../loot/table';
 import { clientOf } from './index';
 
 export const BROKER = "Broker's Hall";
@@ -143,8 +144,8 @@ export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest 
   const asks: BrokerAsk[] = skills.map((skill, i) => ({ skill, level: levels[i]! }));
   const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp);
   const weeks = askWeeks(L, asks.map(a => a.level)), until = s.week + Math.max(1, Math.ceil(weeks * P.broker.leeway - 1e-9)) - 1;
-  const half = Math.round(budget / 2), { cap, ir } = difficultyRarity(d);
-  const pull = loot(s, budget - half, { cap, ir, level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
+  const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
+  const pull = loot(s, budget - half, { odds, level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
   const id = newId(s, 'br'), client = clientOf(s, id);
   const r: CaptiveRequest = { id, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '' };
   r.text = `${client} wants a captive with ${requestAskText(r)} by week ${until}: ${requestPayWords(r)}, and its worth over the ask in gold.`;
@@ -230,8 +231,8 @@ export function newRelicRequest(s: GameState, m: RelicMenu): RelicRequest {
   }
   if (d === 'nightmare') qualities.push(freeQuality(s, qualities));
   const rowPrice = relicRowPrice(m.star), mult = relicMultOf(s, d), budget = Math.round(rowPrice * mult);
-  const half = Math.round(budget / 2), { cap, ir } = difficultyRarity(d);
-  const pull = loot(s, budget - half, { cap, ir, level: starRowLevel(m.star), from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
+  const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
+  const pull = loot(s, budget - half, { odds, level: starRowLevel(m.star), from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
   const id = newId(s, 'bq'), client = clientOf(s, id);
   const r: RelicRequest = { id, status: 'open', week: s.week, type: m.type, difficulty: d, star: m.star, qualities, trait, rowPrice, mult, budget, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '' };
   r.text = `${client} wants ${relicAskText(r)}: ${relicPayWords(r)}, and its worth over the ask x${Math.round(mult * 100) / 100} in gold.`;

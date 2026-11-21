@@ -109,9 +109,10 @@ export function lootModel(C, o) {
     }
   }
   /** The expected pay of a pull of `budget` gold under a difficulty's cap and IR (requests read their difficulty's, the office easy's). */
-  const pull = (d, budget, un) => V(profile(d, tierOdds(PL.base.map(x => x / 100), PL.cap[d] ?? PL.cap.easy, PL.ir[d] ?? 0), false, un), 0, budget);
+  const qOdds = d => C.loot.odds[d] ?? C.loot.odds.easy; // D-1100: a difficulty's odds table, the engine's own (difficultyOdds, dumped)
+  const pull = (d, budget, un) => V(profile(d, qOdds(d), false, un), 0, budget);
   const box = (star, worth, un) => V(boxOf({ ...un }, star), 0, worth);
-  return { pull, box, tierOdds: (d) => tierOdds(PL.base.map(x => x / 100), PL.cap[d] ?? PL.cap.easy, PL.ir[d] ?? 0), ticketValue };
+  return { pull, box, tierOdds: qOdds, ticketValue };
 }
 /** A pull's vector in words: its value received (gold of value) and its parts. */
 export function lootSum(v) {

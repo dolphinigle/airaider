@@ -9,6 +9,10 @@
 .run .r-title { display: inline-flex; align-items: center; gap: var(--s2); min-width: 0; }
 .run .r-title h2 { margin: 0; font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .run .r-ctl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-left: auto; }
+/* the Skip button's prefill mark (the designer 2026-11-22): ✍… while next week is still being written, ✓ once it is ready */
+.run .r-skip .r-prep { margin-right: var(--s1); font-family: "Game Emoji", var(--body); }
+.run .r-skip.prepping { border-color: var(--gold-l); }
+.run .r-skip.ready .r-prep { color: var(--ok); font-weight: 700; }
 
 /* the path bar: NodeChips joined by a line (green once passed), the squad's token over the node it stands on */
 .run .r-path { display: flex; align-items: center; gap: var(--s4); padding-top: calc(44px + var(--s3)); flex: 1 1 auto; justify-content: center; }

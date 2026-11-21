@@ -1,17 +1,21 @@
-// D-1099 points 1, 3, 8 (the designer: "lootboxes should be IMMEDIATLEY OPENED whenever you get them with a cute gacha animation (like
-// level up)"; "it rolls a legendary 4.5* recruit ticket. then it should play a five star animation"): the lootbox reveal. Each box opened
-// this week (s.opened, the engine's) shows once, in order, on the reward popup (RewardPopup): the box shakes, bursts open, and its things
-// pop out one by one, each with its rarity chip; the glow and the row of stars scale with the best thing's rarity word (revealStars:
-// Common 1 .. Legendary 5, Mythic 6). About a second; "Skip" shows everything at once, then "Nice!" closes. Display only: the engine
-// opened the box and gave its contents already. Not shown while the run plays back (the run's boxes reveal on the Reward screen).
+// D-1099 points 1, 8, 28 (the designer: "lootbox opening should be like ticket reveal, i.e., show the start first, then the findings, with
+// appropriate flair depending on the rarity"): the lootbox reveal, on the ticket pull's stage (pull.tsx, pull.css). Each box opened this
+// week (s.opened, the engine's) shows once, in order:
+// 1. the box and its star: the box shakes under its star row (the box's own star, as a ticket's back shows its star), then bursts;
+// 2. the findings: face-down cards that turn over in a rising rhythm, the lowest rarity first and the best last after a build-up (longer
+//    for Epic or better); each front's flair follows its own rarity (its colour, a glow growing with the word, a landing burst from Epic,
+//    rays from Legendary); the gold comes out as a card of its own, first. Tap a card to turn it, Flip all, Skip; then "Nice!" closes.
+// Display only: the engine opened the box and gave its contents already. prefers-reduced-motion: everything at once. Not shown while the
+// run plays back (the run's boxes reveal on the Reward screen).
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Drop, GameState, Lootbox } from '../engine/types';
 import { LOOT_RARITY, RARITY_COLOR, dropWords, itemText, revealStars, ticketShown } from '../engine/index';
-import { RewardPopup } from './RewardPopup';
 import { GoodIcon } from './GoodIcon';
 import { KIND_ICON } from './look';
-import { starNum } from './icons';
+import { StarRow, starNum, tipProps } from './icons';
+import { sfx } from './sound';
+import './pull.css';
 import './box-reveal.css';
 
 const SEEN_KEY = 'airaider.v5.boxesSeen';
@@ -37,39 +41,136 @@ export function useBoxesSeen(): void {
   useEffect(() => { const f = (): void => tick(x => x + 1); window.addEventListener('airaider-boxes-seen', f); return () => window.removeEventListener('airaider-boxes-seen', f); }, []);
 }
 
-const reduced = (): boolean => typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
 
-/** One thing out of the box: its picture, its words, its rarity chip; the tip says what it is. */
-function Thing({ d, i }: { d: Drop; i: number }) {
-  const word = LOOT_RARITY[d.tier] ?? 'Common', color = RARITY_COLOR[d.tier] ?? 'grey';
-  const pic = d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'ticket' ? (KIND_ICON[d.ticket.kind] ?? '❔') : d.kind === 'item' ? '🧪' : '🎁';
-  const what = d.kind === 'ticket' ? ticketShown(d.ticket) : d.kind === 'item' ? itemText(d.item) : d.kind === 'goods' ? 'goods, to the stock' : '';
+/** One finding as a card: its rarity tier (the gold is Common), what it is. */
+interface Find { tier: number; drop: Drop | null; gold: number }
+/** The rarity word's flair step: Common 1 .. Legendary 5, Mythic 6 (revealStars, D-1099 point 3). */
+const flair = (f: Find): number => revealStars(f.tier);
+
+/** The finding's face: its picture, its words, its rarity chip; the line under says what it is. */
+function FindFront({ f, best, hide }: { f: Find; best: boolean; hide: boolean }) {
+  const d = f.drop, word = LOOT_RARITY[f.tier] ?? 'Common', color = RARITY_COLOR[f.tier] ?? 'grey';
+  const pic = !d ? '🪙' : d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'ticket' ? (KIND_ICON[d.ticket.kind] ?? '❔') : d.kind === 'item' ? '🧪' : '🎁';
+  const what = !d ? 'to the treasury' : d.kind === 'ticket' ? ticketShown(d.ticket) : d.kind === 'item' ? itemText(d.item) : d.kind === 'goods' ? 'goods, to the stock' : '';
   return (
-    <li className={`bxr-thing rc-${color}`} style={{ animationDelay: `${0.75 + i * 0.22}s` }} data-testid="box-thing" data-tier={d.tier}>
-      <span className="bxr-tpic" aria-hidden="true">{pic}</span>
-      <span className="bxr-tname">{dropWords(d)}</span>
+    <div className={`pface front bxr-front rc-${color}`} {...(hide ? { inert: '' } : {})}>
+      {best && <span className="bestlab" role="img" aria-label="Best find" {...tipProps(['Best find'])}>⭐</span>}
       <span className={`rar rar-${color}`}>{word}</span>
+      <span className="bxr-tpic" aria-hidden="true">{pic}</span>
+      <span className="gname" data-testid={d ? 'box-thing-name' : 'box-gold'}>{d ? dropWords(d) : `${f.gold} gold`}</span>
       {what && <span className="bxr-twhat">{what}</span>}
-    </li>
+    </div>
   );
 }
 
-/** The reveal of one box. */
-function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
-  const [done, setDone] = useState(reduced());
-  const n = revealStars(b.best), color = RARITY_COLOR[b.best] ?? 'grey', word = LOOT_RARITY[b.best] ?? 'Common';
-  useEffect(() => { const t = setTimeout(() => setDone(true), 900 + b.contents.length * 220); return () => clearTimeout(t); }, [b]);
+/** The face-down side: the box's star small and a shimmer; nothing of what is inside. */
+function FindBack({ star, hide }: { star: number; hide: boolean }) {
   return (
-    <RewardPopup open onClose={onClose} onButton={done ? onClose : () => setDone(true)} button={done ? 'Nice!' : 'Skip ▸'} loud={n >= 4} sound={n >= 4 ? 'levelUp' : 'success'} testid="box-reveal"
-      title={`${starNum(b.star)} lootbox`} headline={<span className={`bxr-head rc-${color}`} data-testid="box-best">best find: {word}</span>}
-      art={<span className={`bxr-art rc-${color} t${n}${done ? ' done' : ''}`} aria-hidden="true"><span className="bxr-glow" /><span className="bxr-box">🎁</span></span>}>
-      <p className={`bxr-stars rc-${color}`} data-testid="box-stars" aria-label={`${n} star reveal`}>{'★'.repeat(n)}</p>
-      <ul className={`bxr-things${done ? ' done' : ''}`} data-testid="box-things">
-        {b.contents.map((d, i) => <Thing key={i} d={d} i={i} />)}
-        {b.gold > 0 && <li className="bxr-thing rc-grey" style={{ animationDelay: `${0.75 + b.contents.length * 0.22}s` }} data-testid="box-gold"><span className="bxr-tpic" aria-hidden="true">🪙</span><span className="bxr-tname">{b.gold} gold</span></li>}
-      </ul>
-      <p className="rwp-line">{`Worth ${b.worth} gold. Everything inside is yours already.`}</p>
-    </RewardPopup>
+    <div className="pface back bxr-back" {...(hide ? { inert: '' } : {})}>
+      <span className="pc-kind" aria-hidden="true">🎁</span>
+      <StarRow n={star} size="sm" tip={false} />
+      <span className="pc-shine" aria-hidden="true" />
+    </div>
+  );
+}
+
+/** The reveal of one box: the box and its star, then the findings turned over one by one. */
+function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
+  const finds = useMemo<Find[]>(() => [
+    ...(b.gold > 0 ? [{ tier: 0, drop: null, gold: b.gold }] : []),
+    ...b.contents.map(d => ({ tier: d.tier, drop: d, gold: 0 })),
+  ], [b]);
+  // the turning order: the lowest rarity first, the best last (ties keep the box's order)
+  const order = useMemo(() => finds.map((f, i) => [f.tier, i] as const).sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[1]), [finds]);
+  const bestI = order.at(-1) ?? -1, bestFlair = bestI >= 0 ? flair(finds[bestI]!) : 1;
+  const [stage, setStage] = useState<'box' | 'cards'>(() => (reduced() ? 'cards' : 'box'));
+  const [flipped, setFlipped] = useState<boolean[]>(() => finds.map(() => reduced()));
+  const [charging, setCharging] = useState(-1);
+  const timers = useRef<number[]>([]);
+  const clear = (): void => { timers.current.forEach(clearTimeout); timers.current = []; };
+  const flip = (i: number): void => setFlipped(f => (f[i] ? f : f.map((x, k) => x || k === i)));
+  const done = stage === 'cards' && flipped.every(Boolean);
+
+  // 1. the box under its star, then the burst
+  useEffect(() => {
+    if (stage !== 'box') return;
+    const t = window.setTimeout(() => setStage('cards'), 1300);
+    return () => clearTimeout(t);
+  }, [stage]);
+  // 2. the rising rhythm: each gap shorter than the last; the best last, after a build-up
+  useEffect(() => {
+    if (stage !== 'cards' || reduced()) return;
+    let t = 450, gap = 560;
+    order.forEach((i, k) => {
+      const last = k === order.length - 1;
+      if (last && order.length > 1) { timers.current.push(window.setTimeout(() => setCharging(i), t)); t += bestFlair >= 4 ? 1500 : 800; }
+      timers.current.push(window.setTimeout(() => { flip(i); if (last) setCharging(-1); }, t));
+      t += gap; gap = Math.max(150, gap * 0.8);
+    });
+    return clear;
+  }, [stage]); // eslint-disable-line react-hooks/exhaustive-deps
+  // the cue when the best lands
+  const played = useRef(false);
+  useEffect(() => { if (done && !played.current) { played.current = true; sfx(bestFlair >= 4 ? 'levelUp' : 'success'); } }, [done, bestFlair]);
+  // Escape and Enter close once everything is shown; the page under does not scroll
+  useEffect(() => {
+    const k = (e: KeyboardEvent): void => { if ((e.key === 'Escape' || e.key === 'Enter') && done && !document.querySelector('.k-layer, .keyov')) { e.preventDefault(); onClose(); } };
+    document.addEventListener('keydown', k);
+    const prev = document.body.style.overflow; document.body.style.overflow = 'hidden';
+    return () => { document.removeEventListener('keydown', k); document.body.style.overflow = prev; };
+  }, [done, onClose]);
+
+  const flipRest = (step: number): void => {
+    clear(); setCharging(-1); setStage('cards');
+    if (!step || reduced()) { setFlipped(finds.map(() => true)); return; }
+    order.filter(i => !flipped[i]).forEach((i, k) => timers.current.push(window.setTimeout(() => flip(i), k * step)));
+  };
+  const word = LOOT_RARITY[finds[bestI]?.tier ?? 0] ?? 'Common', color = RARITY_COLOR[finds[bestI]?.tier ?? 0] ?? 'grey';
+  return (
+    <div className="pullov bxr-ov on-dark dk" role="dialog" aria-modal="true" aria-label={`${starNum(b.star)} lootbox`} data-testid="box-reveal">
+      <div className="stage">
+        <div className="wrap bxr-wrap">
+          <div className="rhead">
+            <h2 className="pc-count"><span aria-hidden="true">🎁</span> {starNum(b.star)} lootbox</h2>
+            <div className="row">
+              <button type="button" className="sbtn" disabled={done} onClick={() => flipRest(140)}>Flip all</button>
+              <button type="button" className="sbtn" data-testid="box-reveal-skip" disabled={done} onClick={() => flipRest(0)}>Skip</button>
+            </div>
+          </div>
+          {stage === 'box' ? (
+            <button type="button" className="bxr-art" data-testid="box-stars" aria-label={`${starNum(b.star)} lootbox: open it`} onClick={() => setStage('cards')}>
+              <span className="bxr-boxstar"><StarRow n={b.star} size="lg" tip={false} /></span>
+              <span className="bxr-glow" aria-hidden="true" />
+              <span className="bxr-box" aria-hidden="true">🎁</span>
+            </button>
+          ) : (
+            <>
+              <div className="bxr-opened" aria-hidden="true"><StarRow n={b.star} size="md" tip={false} /></div>
+              <div className="rgrid bxr-grid" data-testid="box-things">
+                {finds.map((f, i) => (
+                  <div key={i} className={`rcard bxr-card bf${flair(f)} rc-${RARITY_COLOR[f.tier] ?? 'grey'}${flipped[i] ? ' flipped landed' : ''}${charging === i && !flipped[i] ? ' charging' : ''}`}
+                    data-testid="box-thing" data-tier={f.tier} data-flipped={flipped[i] ? 'yes' : 'no'} role="button" tabIndex={0}
+                    aria-label={flipped[i] ? `${LOOT_RARITY[f.tier]}: ${f.drop ? dropWords(f.drop) : `${f.gold} gold`}` : 'A find, face down: turn it over'}
+                    onClick={() => flip(i)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); flip(i); } }}>
+                    <div className="rin">
+                      <FindBack star={b.star} hide={flipped[i]!} />
+                      <FindFront f={f} best={i === bestI && finds.length > 1} hide={!flipped[i]} />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+          {done && (
+            <div className="summary bxr-sum">
+              <p className="bxr-line"><span className={`bxr-head rc-${color}`} data-testid="box-best">Best find: {word}</span> · Worth {b.worth} gold. Everything inside is yours already.</p>
+              <div className="row pc-cta"><button type="button" className="sbtn pri" data-testid="box-reveal-ok" autoFocus onClick={onClose}>Nice!</button></div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
   );
 }
 

@@ -18,5 +18,5 @@ const buildings = LEDGER.buildings.map((b: any) => ({
 process.stdout.write(JSON.stringify({
   P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
   battleItems: D.BATTLE_ITEMS ?? [],
-  loot: { rows: LOOT.lootTable(), odds: Object.fromEntries(['easy', 'medium', 'hard', 'nightmare'].map(d => { const r = LOOT.difficultyRarity(d); return [d, LOOT.tierOdds(r.cap, r.ir)]; })) },
+  loot: { rows: LOOT.lootTable(), odds: Object.fromEntries(['easy', 'medium', 'hard', 'nightmare'].map(d => [d, LOOT.difficultyOdds(d)])) },
 }));

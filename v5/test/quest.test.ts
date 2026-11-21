@@ -156,7 +156,7 @@ describe('the value budget (quests.md "The value budget")', () => {
         for (const n of q.nodes) {
           if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
           if (n.drop?.kind === 'goods') { goods++; expect(n.drop.value).toBe(Math.round(n.drop.qty * goodValue(n.drop.good) * P.base.wpToGold * 0.8)); }
-          if (n.drop) expect(n.drop.tier).toBeLessThanOrEqual(P.loot.cap[q.difficulty]!); // the difficulty caps the rarity (D-1098 point 3)
+          if (n.drop) expect(n.drop.tier).toBeLessThanOrEqual(2 * Math.max(...P.loot.odds[q.difficulty]!.map((x: number, i: number) => (x > 0 ? i : 0))) + 2); // the difficulty's top word caps the rarity (D-1100; Mythic's tiers end at 12)
         }
       }
     }

@@ -2,7 +2,7 @@
 // D-1096). Pure: P only, no state, so the slot score (roster/index), the Forge (forge.ts), the requests and the screens share one rule.
 
 import { P } from '../params';
-import { easyReward, unitTicketValue } from '../loot/table';
+import { easyReward, goldShare, unitTicketValue } from '../loot/table';
 import type { Quality } from '../types';
 
 /**
@@ -23,7 +23,7 @@ export const valueRow = (star: number): number => P.relic.valueRows[Math.max(1, 
  * loot (the Forge's first Material, a Prestige prize, an event, the Market) carries the loot half of an easy quest at its level, the budget
  * a Material from the base's own weekly source would take.
  */
-export const outsideValue = (level: number): number => Math.round(easyReward(level) * (1 - (P.loot.questGold.easy?.[P.quest.tierStart.filter(l => level >= l).length - 1] ?? 0.5))); // D-1099 point 16: the easy card's loot part
+export const outsideValue = (level: number): number => Math.round(easyReward(level) * (1 - goldShare('easy'))); // D-1099 point 16: the easy card's loot part
 
 /** relics.md section 2 (D-1096 points 26, 46, 52): the value after forging's picks, each x (1 - P.relic.pickCut), multiplicative; D-1099
  *  point 12: x (1 + P.relic.forgeUpgradeValue x `upgrades`, the share of the Forge's upgrades bought, 0 to 1). */

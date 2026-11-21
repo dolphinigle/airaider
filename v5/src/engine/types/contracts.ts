@@ -57,7 +57,7 @@ export interface BrokerAsk { skill: string; level: number }
 /**
  * A captive request: a captive from the pens holding every asked skill at its level (and the trait, hard and up) leaves for good. It pays the
  * captive's full price plus a bonus: the asked part at the budget (the ask's training XP x the difficulty's multiplier x (1 + the Hall's
- * Effectiveness)), the rest of the captive at its full price (D-1094 point 25). The budget is paid half gold, half loot, stamped when dealt
+ * Effectiveness)), the rest of the captive at its full price (D-1094 point 25). The budget is paid its difficulty's gold share in gold, the rest as loot (D-1100), stamped when dealt
  * (D-1097 point 14); the rest of the captive's price in gold at the sale (Claude's). It stands through week `until` (its training weeks x the leeway).
  */
 export interface CaptiveRequest {
@@ -72,7 +72,7 @@ export interface CaptiveRequest {
   budget: number;          // gold: askXp x P.broker.mult[difficulty] x (1 + the Hall's Effectiveness), when dealt
   weeks: number;           // the training weeks at its row (two lessons back to back below Lv 11, side by side from Lv 11)
   until: number;           // the last week it stands
-  pay: { gold: number; drops: Drop[] }; // the budget, half gold, half a loot pull (stamped)
+  pay: { gold: number; drops: Drop[] }; // the budget: its gold share in gold, the rest a loot pull (stamped, D-1100)
   client: string;
   text: string;
   result?: string;
@@ -84,7 +84,7 @@ export interface RelicAsk { group: string; value: string }
  * relics.md section 6 (D-1096 points 15, 17, 18, 36, 49, 53): the Hall's one relic request, set by its "looking for" menu: a relic of `type`
  * whose Value is at least `star` (the slider's row; Claude's reading of the rarity slider), easy; medium + one quality; hard + one trait;
  * nightmare + a second quality. It pays the relic's whole price x P.broker.relicMult[difficulty] x (1 + the Hall's Effectiveness): the row's
- * part (`budget`, the least relic that fills it) stamped when dealt, half gold half loot (D-1097 point 14); the relic's price over the row,
+ * part (`budget`, the least relic that fills it) stamped when dealt, its gold share in gold, the rest loot (D-1097 point 14, D-1100); the relic's price over the row,
  * at the same multiplier, in gold at the sale (Claude's). It stands until filled.
  */
 export interface RelicRequest {
@@ -99,7 +99,7 @@ export interface RelicRequest {
   rowPrice: number;        // the least price that fills it: the 1★ base price + the Value row's value (P.relic.valueRows)
   mult: number;            // P.broker.relicMult[difficulty] x (1 + the Hall's Effectiveness), when dealt
   budget: number;          // rowPrice x mult (gold), stamped
-  pay: { gold: number; drops: Drop[] }; // the budget, half gold, half a loot pull (stamped)
+  pay: { gold: number; drops: Drop[] }; // the budget: its gold share in gold, the rest a loot pull (stamped, D-1100)
   client: string;
   text: string;
   result?: string;

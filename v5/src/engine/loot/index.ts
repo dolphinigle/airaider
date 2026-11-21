@@ -27,8 +27,7 @@ export * from './table';
 
 /** What a source passes besides its budget. */
 export interface LootOpts {
-  cap: number;             // the highest rarity tier drawn (the difficulty's cap, D-1098 point 3)
-  ir: number;              // the increased rarity (0.5 = +50%)
+  odds: readonly number[]; // the rarity odds of each tier (D-1100: a difficulty's P.loot.odds, difficultyOdds; a lootbox's the base odds at its IR)
   level: number;           // the level its Unknowns are made at (a captive's, a Material's; a recruit is always Lv 1)
   from: Ticket['from'];    // where its Unknowns say they came from
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
@@ -73,7 +72,7 @@ function fit(o: LootOption, price: number, left: number): number | null {
 
 /** A lootbox's contents: a pull on its worth at its star's increased rarity, capped at Mythic, never a box inside; gold is drawn like any pull's (D-1099 points 2, 20). */
 export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'>): Lootbox {
-  const inner = loot(s, worth, { cap: P.loot.boxCap, ir: boxIr(star), level: o.level, from: o.from, inBox: true });
+  const inner = loot(s, worth, { odds: tierOdds(P.loot.boxCap, boxIr(star)), level: o.level, from: o.from, inBox: true });
   const best = Math.max(0, ...inner.drops.map(d => d.tier));
   return { star, worth: Math.round(worth), contents: inner.drops, gold: inner.gold, best };
 }
@@ -118,7 +117,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
   let left = Math.max(0, budget), gold = 0, nonGold = 0;
   while (left >= 1 && nonGold < L.draws) {
     left *= 1 + (float(r) * 2 - 1) * L.variance; // D-1098 point 32: each draw the budget left x the ±10% variance
-    let tier = drawTier(r, opts.cap, opts.ir), cands: { row: LootRow; opts: LootOption[] }[] = [];
+    let tier = weighted(r, RARITY.map((_, i) => i), i => opts.odds[i] ?? 0), cands: { row: LootRow; opts: LootOption[] }[] = [];
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
         if (opts.inBox && row.row === 'box') return []; // D-1099 point 20: a box's contents can be gold; never a box inside a box

@@ -15,6 +15,8 @@ export const WORDS: number[][] = [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 1
 export const wordOf = (tier: number): number => Math.min(5, Math.floor(tier / 2));
 /** D-1099 point 3 (Claude's mapping): the reveal's star count by the best thing's rarity word: Common 1 .. Legendary 5, Mythic 6 (the top). */
 export const revealStars = (tier: number): number => wordOf(tier) + 1;
+/** D-1100: the share of a reward's budget paid in gold by its difficulty (a request reads easy's); the rest goes to the loot engine. */
+export const goldShare = (d: string): number => P.loot.questGold[d] ?? P.loot.questGold.easy ?? 0.5;
 
 // ------------------------------------------------------------ the rarity odds (D-1098 points 3, 4, 13 to 15)
 
@@ -43,8 +45,14 @@ export function tierOdds(cap: number, ir: number): number[] {
 }
 /** The odds by word (the loot page's lines and the tests): Common .. Mythic. */
 export const wordOdds = (cap: number, ir: number): number[] => { const t = tierOdds(cap, ir); return WORDS.map(ts => ts.reduce((a, x) => a + t[x]!, 0)); };
-/** D-1098 point 3, D-1098 point 13: a source's cap and increased rarity by its difficulty (requests the same). */
-export const difficultyRarity = (d: string): { cap: number; ir: number } => ({ cap: P.loot.cap[d] ?? P.loot.cap.easy!, ir: P.loot.ir[d] ?? 0 });
+/** D-1100: a word table (in %, Common .. Mythic) as tier odds: each word's odds split over its tiers as the base odds split it (Claude's). */
+export function oddsOfWords(words: readonly number[]): number[] {
+  const base = P.loot.base, total = words.reduce((a, x) => a + x, 0) || 1, out = RARITY.map(() => 0);
+  WORDS.forEach((ts, i) => { const s = ts.reduce((a, t) => a + (base[t] ?? 0), 0) || 1; for (const t of ts) out[t] = ((words[i] ?? 0) / total) * ((base[t] ?? 0) / s); });
+  return out;
+}
+/** D-1100: a source's rarity odds by its difficulty (P.loot.odds; requests the same, a Supply easy's). */
+export const difficultyOdds = (d: string): number[] => oddsOfWords(P.loot.odds[d] ?? P.loot.odds.easy!);
 /** D-1098 point 21, D-1099 point 2: a lootbox's contents' increased rarity by its star: (1 + IR) = (1 + boxTopIr)^((star - 1) / 4), x1 at 1★ to x51 at 5★. */
 export const boxIr = (star: number): number => Math.pow(1 + P.loot.boxTopIr, (Math.max(1, star) - 1) / 4) - 1;
 

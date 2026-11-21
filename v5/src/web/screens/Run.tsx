@@ -303,7 +303,7 @@ function ResultCard({ r }: { r: Card }) {
   );
 }
 
-export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b: boolean) => void }) {
+export function Run({ s, act, prefs, setPrefs, hold, prepping }: ScreenProps & { hold: (b: boolean) => void }) {
   const card = useUnitCard(); // D-0545: a merc on the stage opens its card popup
   const first = useRef(s);
   const run0 = first.current.quest.run;
@@ -705,7 +705,12 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
         <span className="r-ctl">
           <span data-testid="run-speed"><Tabs items={speeds} value={String(prefs.speed)} onChange={k => setPrefs(p => ({ ...p, speed: Number(k) as 1 | 2 | 4 }))} /></span>
           <button type="button" className="btn small" data-testid="run-pause" aria-pressed={paused} disabled={ended} {...tip([paused ? 'Resume' : 'Pause', 'or press the space bar'], { named: true })} onClick={e => { setPaused(p => !p); e.currentTarget.blur(); }}>{paused ? '▶ Resume' : '⏸ Pause'}</button>
-          <button type="button" className="btn small" disabled={ended} {...tip(['Skip', 'Play the whole quest at once and go to the reward'], { named: true })} onClick={() => { ctl.current.skip = true; ctl.current.all = true; }}>Skip ▸▸</button>
+          {/* the designer (2026-11-22): Skip shows whether the AI has finished writing next week, so a player whose next week is still being written can enjoy the show */}
+          <button type="button" className={`btn small r-skip${prepping ? ' prepping' : prepping === false ? ' ready' : ''}`} data-testid="run-skip" data-prep={prepping == null ? 'off' : prepping ? 'writing' : 'ready'} disabled={ended}
+            {...tip(['Skip', 'Play the whole quest at once and go to the reward', prepping ? '✍ Next week is still being written: skipping now means waiting on the report, so enjoy the show' : prepping === false ? '✓ Next week is written and ready' : null], { named: true })}
+            onClick={() => { ctl.current.skip = true; ctl.current.all = true; }}>
+            {prepping != null && <span className="r-prep" aria-hidden="true">{prepping ? <>✍<span className="ai-dots" /></> : '✓'}</span>}Skip ▸▸
+          </button>
           {ended && <button type="button" className="btn go" onClick={() => hold(false)}>See the reward ▸</button>}
           <span data-testid="run-log-btn"><IconBtn icon="📜" tip={['Log', 'What happened so far']} onClick={() => setLogOpen(true)} /></span>
         </span>

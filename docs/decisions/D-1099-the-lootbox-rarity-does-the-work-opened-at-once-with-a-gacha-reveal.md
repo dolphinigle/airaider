@@ -88,6 +88,10 @@ After the second audit Claude asked two calls: (1) 54% of a Lv 21 nightmare ques
 26. **The Value bands stay as derived** (5★ from 2,553); Claude's raise is not taken. Claude's reading of "its fine that not even 21 can get 5* materia value": a band that leaves 5★ out of reach even at Lv 21 would also be acceptable, so the band may rise later if 5★ shows up too often in play.
 27. **A lean's ticket flood and its coin shift are accepted**: leaning is the player's choice.
 
+In the NEW GAME playtest the designer, verbatim (2026-11-22): "lootbox opening should be like ticket reveal, i.e., show the start first, then the findings, with appropriate flair depending on the rarity"
+
+28. **The lootbox opens like the ticket reveal**: first the box and its star, then the findings, each turned over in turn (the best last, after a build-up), with flair by its rarity (replaces point 3's one-glow reveal by the best thing). Claude's reading of "the start": the box's star ("start" a slip for "star", as the ticket reveal shows a ticket's star before the unit).
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.

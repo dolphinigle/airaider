@@ -12,5 +12,6 @@ export interface ScreenProps {
   prefs: Prefs;
   setPrefs: Dispatch<SetStateAction<Prefs>>;
   aiWait?: boolean;                              // End week is waiting for the planned run's AI call; the report, for next week's quest cards (D-0721): a spinner on the button
+  prepping?: boolean | null;                     // D-0721: next week's prepared quests still wait on the AI (true) or are all back (false); null with the AI off (the run's Skip shows it)
   aiOn: boolean;                                 // an AI mode is on: free-text AI commands (a building theme) are offered (ui-ai.md Open details)
 }

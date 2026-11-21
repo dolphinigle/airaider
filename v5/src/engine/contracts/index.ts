@@ -19,7 +19,8 @@ import { activeNodes, activeTier, buildingEff, goodValue, homeJobsOf, lessonsOf,
 import { squadSize, worldLevel } from '../quest/board';
 import { isLocked, baseLevel, gainSkillXp, organicXp } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
-import { difficultyRarity, dropWords, grantDrops, loot } from '../loot';
+import { difficultyOdds, dropWords, grantDrops, loot } from '../loot';
+import { goldShare } from '../loot/table';
 
 export { OFFICE, awayIds, isLoaned, loanedOut, loansOf, offerById } from './read';
 export * from './broker';
@@ -152,15 +153,15 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board.` });
 }
 
-// ------------------------------------------------------------ a request's pay: half gold, half loot (D-1097 point 14)
+// ------------------------------------------------------------ a request's pay: easy's gold share, the rest loot (D-1097 point 14, D-1100)
 
 /**
- * D-1097 point 14: a Supply pays half its price in gold and gives the other half to the loot engine, pulled when
+ * D-1097 point 14, D-1100: a Supply pays easy's gold share of its price (70%) in gold and gives the rest to the loot engine, pulled when
  * the offer is dealt (D-0720's preload: the board shows what it pays). An offer has no difficulty: its loot reads easy's cap and
  * increased rarity (Claude's), its Unknowns at the board's threat level.
  */
 function stampPay(s: GameState, o: SupplyOffer, level: number): void {
-  const half = Math.round(o.price / 2), { cap, ir } = difficultyRarity('easy'), pull = loot(s, o.price - half, { cap, ir, level, from: 'contract' });
+  const half = Math.round(o.price * goldShare('easy')), pull = loot(s, o.price - half, { odds: difficultyOdds('easy'), level, from: 'contract' });
   o.pay = { gold: half + pull.gold, drops: pull.drops };
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
 }

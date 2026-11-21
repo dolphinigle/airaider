@@ -76,7 +76,7 @@ export function quest(d, L) {
   const itAt = (dd, x) => sum(T.QUEST[dd].pack.map(t => T.ITEM_WP[t - 1] * x)) / ARSENAL_E(Lc);
   const it = itAt(d, pc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
   const fights = QP?.length?.[d]?.fights ?? 1, lossKeep = QP ? (fights - 1) / (2 * fights) : 0, payF = q.odds + (1 - q.odds) * lossKeep;
-  const share = QG?.[d]?.[tierOf(Lc) - 1] ?? 0.5, half = budget * share, lt = lootWp(d, budget - half, Lc); // D-1099 point 16: the card's gold part by difficulty
+  const share = T.COIN_SHARE[d], half = budget * share, lt = lootWp(d, budget - half, Lc); // D-1100 (D-1099 point 16): the card pays COIN_SHARE of its budget in gold, the rest goes to the loot engine
   const goldPart = payF * (half + lt.gold) - it, goods = payF * lt.goods, kind = payF * lt.kind;
   return { d, p, pc, Lc, n, mult: q.mult, it, spent, oneX, budget, odds: q.odds, payF, lossKeep, loot: lt,
     win: half + lt.value - it, expected: payF * (half + lt.value) - it, excess: payF * (lt.value - (budget - half)), goldPart, goods, kind, unknowns: kind, share, coin: (half + lt.gold) / budget,
@@ -179,6 +179,10 @@ function deriveOnce(C) {
   const D = { T, indicators: [], notes: [] };
   const bad = (key, text, fix) => D.indicators.push({ key, text, fix });
   const rows = (D.rows = LEVELS.map(keyRow)), row = L => rows[L - 1];
+  // the core table's fixed rows (balance-numbers.md "Root targets": "consumption = production at every level"; Lv 1 makes 1 WP, all of it
+  // Morale): every row's consumption (Morale + Prestige) must be the company's production, manpower x merc WP. A row that leaves a part of
+  // the company out (E-0380 dropped the squad's WP, so the T1 item draw, read at the T1 middle row, fell from 0.45 to 0.2) fails here
+  for (const r of rows) { const made = r.m * r.p; if (Math.abs(r.company - made) > 0.01 * made) bad('sum', `Lv ${r.L}: consumption ${r1(r.company)} WP (Morale ${r1(r.mGoods + r.mStaffWp)} + Prestige ${r1(r.prestige)}) is not the company's production ${r1(made)} WP (manpower ${r.m} x merc WP ${r2(r.p)}): ${r1(made - r.company)} WP unaccounted`, 'keyRow: every WP the company makes is consumed (Morale or Prestige)'); }
   D.mid = T.TIER_MID.map(L => row(L));
   D.priceWp = D.mid.map(r => r.price);
   D.priceGold = D.priceWp.map(x => Math.round(x * T.WP_TO_GOLD));
@@ -219,7 +223,7 @@ function deriveOnce(C) {
   { const R = C.P.relic, valueRows = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(quest('nightmare', T.MAX_LEVEL).budget * T.WP_TO_GOLD * T.COIN_SHARE.nightmare)]; // 5★: a whole nightmare quest's coin (D-1099 point 16)
     const ups = (C.buildings.find(b => b.name === 'Forge')?.nodes ?? []).filter(n => n.kind === 'special');
     D.relicValue = L => { const r = row(L), un = lootUnlocks(L), lt = r.wq.loot, fromLoot = un.forge && lt.mat > 1e-9;
-      const raw = fromLoot ? (lt.matV / lt.mat) * T.WP_TO_GOLD : Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - (QG?.easy?.[tierOf(L) - 1] ?? 0.5))); // outsideValue: the easy card's loot part
+      const raw = fromLoot ? (lt.matV / lt.mat) * T.WP_TO_GOLD : Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - T.COIN_SHARE.easy)); // outsideValue: the easy card's loot part
       const share = un.forge && ups.length ? ups.filter(n => n.tier <= tierOf(L)).length / ups.length : 0;
       const value = raw * (1 - R.pickCut) * (1 + (R.forgeUpgradeValue ?? 0) * share), star = Math.max(1, valueRows.filter(x => value >= x).length);
       return { L, raw, share, value, star, bonus: 1 + R.valueBonus * star, fromLoot }; }; }
@@ -833,12 +837,12 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 15. loot (E-0382 step 4; loot.md, D-1097 to D-1099)
   const lo = (D.loot = {});
   const weeksAt = L => D.weeks[L - 1], tierWk = t => sum(LEVELS.filter(L => tierOf(L) === t).map(weeksAt));
-  // the office's loot a week (loot.md "Other sources"): a Supply pays half its price in gold and half as an easy pull; its price is its
+  // the office's loot a week (loot.md "Other sources"): a Supply pays COIN_SHARE.easy of its price in gold and the rest as an easy pull (D-1100); its price is its
   // bundle (S / (m - 1), section 11) x m = S x m / (m - 1); the tier's offers split evenly over its kinds (contracts.kindWeights 1 : 1)
   lo.office = rows.map(r => { const bt = C.P.contracts.byTier[r.tier - 1], kinds = bt.kinds, kw = C.P.contracts.kindWeights ?? {};
     const share = kinds.includes('supply') ? (kw.supply ?? 1) / sum(kinds.map(k => kw[k] ?? 1)) : 0, m = D.supplyMult[(bt.goodTier ?? r.tier) - 1];
     const S = r.side / T.OFFERS[r.tier - 1], price = S > 0 ? (S * m) / (m - 1) : 0, n = r.side > 0 ? T.OFFERS[r.tier - 1] * share : 0;
-    return { n, price, v: lootWp('easy', price / 2, r.L) }; });
+    return { n, price, v: lootWp('easy', price * (1 - T.COIN_SHARE.easy), r.L) }; }); // D-1100: a request pays easy's gold share, the rest to the loot engine
   // the tickets a week from loot at each level: the weekly quest's pull (won or banked: payF) + the office's Supplies' pulls
   lo.week = rows.map((r, i) => { const o = lo.office[i]; return { rec: r.wq.rec + o.n * o.v.rec, cap: r.wq.cap + o.n * o.v.cap, mat: r.wq.mat + o.n * o.v.mat, box: r.wq.box + o.n * o.v.box }; });
   lo.game = Object.fromEntries(['rec', 'cap', 'mat', 'box'].map(k => [k, sum(rows.map((r, i) => weeksAt(r.L) * lo.week[i][k]))]));
@@ -929,27 +933,11 @@ function deriveOnce(C) {
   { const mE = L => EFF(L) - lerp(T.TOGGLES, L);
     lo.ticketIrPerWp = r2(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
     lo.innIr = [1, 6, 11, 16, 21].map(L => ({ L, b: BASE(L), E: mE(L), ir: lo.ticketIrPerWp * BASE(L) * mE(L) })); }
-  // D-1099 point 16: each difficulty's gold part s so the coin (s + the pull's gold share of the rest) lands on COIN_SHARE: s = (c - g) / (1 - g),
-  // g the pull's gold over its budget at (1 - s) x the budget, solved by iteration at each tier's middle row the difficulty can be packed at
-  // (easy and medium at all four, hard from T3, nightmare T4), one a tier: the pull's gold share falls as the budget grows (small budgets fit
-  // fewer things), so one split a difficulty missed T1 by 4 points (the first round-2 check); a tier below its first takes its first's; requests keep half
-  lo.questGold = {}; lo.coin = {};
-  // round 3 (the audit): a tier's split is fitted where the difficulty is PLAYED, the levels whose weekly quest it is (weeks-weighted mean of
-  // each level's solved split; easy at Lv 1); a tier where it is never the weekly quest takes its middle row (its cards are still dealt).
-  // The indicator reads the coin at every played level
-  // the split by bisection on coin(s) = s + (1 - s) x g((1 - s) x budget) (a small pull pays mostly gold, so the fixed point s = (c - g) / (1 - g)
-  // oscillated at Lv 1); at s = 0 a coin over the target leaves the split at 0 (the indicator reads the rest)
-  const solve = (d, L) => { const q0 = quest(d, L), coin = sh => { const b = q0.budget * (1 - sh); return sh + (b > 0 ? lootWp(d, b, q0.Lc).gold / q0.budget : 0); };
-    if (coin(0) >= T.COIN_SHARE[d]) return 0;
-    let lo = 0, hi = 1; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; if (coin(m) < T.COIN_SHARE[d]) lo = m; else hi = m; }
-    return (lo + hi) / 2; };
-  for (const d of Object.keys(T.QUEST)) {
-    lo.questGold[d] = [1, 2, 3, 4].map(t => { const played = LEVELS.filter(L => tierOf(L) === t && row(L).wq.d === d && weeksAt(L) > 0);
-      if (played.length) { const w = played.map(weeksAt), sv = played.map(L => solve(d, L)); return r3(sum(sv.map((x, i) => x * w[i])) / sum(w)); }
-      return tierOf(T.TIER_MID[t - 1]) >= T.QUEST[d].from || t === 1 ? r3(solve(d, T.TIER_MID[t - 1])) : null; });
-    const first = lo.questGold[d].find(x => x != null); lo.questGold[d] = lo.questGold[d].map(x => x ?? first);
-    lo.coin[d] = LEVELS.filter(L => row(L).wq.d === d).map(L => ({ L, coin: row(L).wq.coin })); }
-  if (LM && QG) for (const d of Object.keys(T.QUEST)) for (const x of lo.coin[d]) if (Math.abs(x.coin - T.COIN_SHARE[d]) > 0.03) bad('coin', `${d} at Lv ${x.L} (its weekly quest): the coin is ${r1(100 * x.coin)}% of the reward, the designer's ${Math.round(100 * T.COIN_SHARE[d])}%`, 'COIN_SHARE (one split a difficulty and tier)');
+  // D-1100 (the designer, verbatim: "the quest reward (and likely every other reward, eg reqeuest reward) should all be: "70% is gold, then 30%
+  // is GIVEN to the loot engine" for easy, 60 50 40 for other difficulties"; "loot engine is correct that it should put ALL of its budget to
+  // use. the FAULT is in the quest"): the card's gold part is COIN_SHARE itself, the designer's; the pull's own gold comes on top
+  lo.questGold = { ...T.COIN_SHARE }; lo.coin = {};
+  for (const d of Object.keys(T.QUEST)) lo.coin[d] = LEVELS.filter(L => row(L).wq.d === d).map(L => ({ L, coin: row(L).wq.coin })); // information: the card's gold and the pull's
   // round 3 (the audit): the Material supply against the relic slots by tier (loot + the ladder's Materials and relics, against the anchor relics)
   lo.matSupply = [2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat + (t < fT ? 0 : 0), ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, need: lo.relicsAt[t - 1] }));
   lo.matNotes = []; // D-1099 point 24 (the designer: "material scarcty is fine"): one Material weight; the tiers' gaps are information, not an indicator

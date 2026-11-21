@@ -3,21 +3,18 @@
 import { describe, expect, it } from 'vitest';
 import { P, newGame, leanMult, SUPER_LEAN_NODE } from '../src/engine';
 import { activeNodes, buildTier, makeBuilding, treeOf } from '../src/engine/base';
-import { loot, openBox } from '../src/engine/loot';
+import { loot, openBox, tierOdds } from '../src/engine/loot';
 import { claimRungs, rung, rungAt } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 
 describe('D-1099 round 2', () => {
-  it('point 16: a card\'s gold part is P.loot.questGold by its difficulty and tier; the rest goes to loot', () => {
-    expect(Object.keys(P.loot.questGold).sort()).toEqual(['easy', 'hard', 'medium', 'nightmare']);
-    for (const xs of Object.values(P.loot.questGold)) { expect(xs).toHaveLength(4); for (const x of xs) expect(x).toBeGreaterThan(0); }
-    // easy pays the most coin, nightmare the least (70 / 60 / 50 / 40%): the gold parts fall with the difficulty from T2 (in T1 an easy pull's
-    // tiny budget already pays most of itself in gold, so its split is small)
-    for (let t = 1; t < 4; t++) expect(P.loot.questGold.easy![t]!).toBeGreaterThan(P.loot.questGold.nightmare![t]!);
+  it('point 16, D-1100: a card pays its difficulty\'s gold share (70 / 60 / 50 / 40%) in gold; the rest goes to loot', () => {
+    expect(P.loot.questGold).toEqual({ easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 });
+    expect(P.loot.draws).toBe(2); // D-1100: at most two things that are not gold
     const s = newGame({ seed: 3 });
     for (const q of makeBoard(s)) {
       const gold = q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
-      expect(gold).toBeGreaterThanOrEqual(Math.round(q.budget * P.loot.questGold[q.difficulty]![0]!) * 0.5); // the gold part, less the checks' net
+      expect(gold).toBeGreaterThanOrEqual(Math.round(q.budget * P.loot.questGold[q.difficulty]!) * 0.5); // the gold part, less the checks' net
     }
   });
   it('point 17: a lean triples its row; the War Room\'s tier-4 Super lean makes it 5x', () => {
@@ -39,7 +36,7 @@ describe('D-1099 round 2', () => {
     expect(gold).toBeGreaterThan(0);
   });
   it('point 22: a leaned row weighs 3 plain rows whatever its fitted weight (a tiny ticket weight does not shrink the lean)', () => {
-    const s = newGame({ seed: 21 }), n = (lean: string[]): number => { let k = 0; for (let i = 0; i < 400; i++) k += loot(s, 150, { cap: 5, ir: 0, level: 3, from: 'quest', lean }).drops.filter(d => d.kind === 'ticket' && d.ticket.kind === 'recruit').length; return k; };
+    const s = newGame({ seed: 21 }), n = (lean: string[]): number => { let k = 0; for (let i = 0; i < 400; i++) k += loot(s, 150, { odds: tierOdds(5, 0), level: 3, from: 'quest', lean }).drops.filter(d => d.kind === 'ticket' && d.ticket.kind === 'recruit').length; return k; };
     expect(P.loot.ticketWeights.recruit!).toBeLessThan(0.1);
     expect(n(['recruit'])).toBeGreaterThan(5 * Math.max(1, n([])));
   });
