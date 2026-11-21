@@ -83,6 +83,11 @@ After the fresh audit (E-0382 step 5), Claude asked four calls: (1) a lean on th
 24. **One Material ticket weight stays**: T3's shortfall and T4's surplus against the relic slots are accepted ("material scarcty is fine").
 25. **The ladder keeps only its first two recruit prizes (D-1028); its later recruit prizes become boxes**, so loot deals the rest of the game's recruits (most good recruits from quests and boxes, point 15).
 
+After the second audit Claude asked two calls: (1) 54% of a Lv 21 nightmare quest's Materials clear the 5★ Value band (2,553), against D-1096's "5★ is extremely, extremely hard to get" (Claude proposed raising the band to that quest's loot budget, about 5,270); (2) a lean at 3 plain rows takes a ticket row from about 0.02 to 0.7-0.9 tickets a quest and moves the coin share (hard 50% to about 57%). The designer, verbatim (2026-11-22): "(1) no ignore this. its fine that not even 21 can get 5* materia value. (2) its fine."
+
+26. **The Value bands stay as derived** (5★ from 2,553); Claude's raise is not taken. Claude's reading of "its fine that not even 21 can get 5* materia value": a band that leaves 5★ out of reach even at Lv 21 would also be acceptable, so the band may rise later if 5★ shows up too often in play.
+27. **A lean's ticket flood and its coin shift are accepted**: leaning is the player's choice.
+
 ## Consequences
 
 - [design/loot.md](../design/loot.md) gains the lootbox and the unlocks; the plan's steps 5 and 6 are settled; the build (step 7) starts.
