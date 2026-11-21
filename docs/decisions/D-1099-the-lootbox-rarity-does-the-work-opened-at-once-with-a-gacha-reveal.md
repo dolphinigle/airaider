@@ -5,7 +5,7 @@ status: accepted
 date: 2026-11-21
 decided-by: designer
 supersedes: []
-amends: [D-1092, D-1095, D-1098]
+amends: [D-1092, D-1095, D-1096, D-1098]
 superseded-by:
 evidence: []
 sources: []
@@ -37,6 +37,12 @@ The designer, verbatim (2026-11-22), on the captive ticket's count (point 9's op
 > "lets put captive tickets per game to be half of mercs for now."
 
 11. **Captive tickets a game = half the mercs a game, for now** (Claude's reading: half the recruit tickets the key table needs a game, the count the recruit row is fitted to). The balancer fits the captive ticket row's weight to it, as the recruit and Material rows (D-1098 point 37); point 9's "keeps weight 0.3 with no count target" is replaced.
+
+The designer, verbatim (2026-11-22), on the Forge's upgrades (relics.md was silent once a relic's power came from its Material and its Forger):
+
+> "forge upgrades should give relics extra percentage value but very small (like 10% when fuly upgraded)"
+
+12. **The Forge's upgrades add a small percentage to a forged relic's value: +10% at the Forge fully upgraded** (Claude's reading: spread evenly over the Forge's upgrade levels; the value is the relic's gold value, so it feeds its Value star and Value's small effect bonus, relics.md sections 1 and 4).
 
 ## Consequences
 
