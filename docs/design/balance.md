@@ -1,722 +1,1340 @@
-# Balance: the main balancing guide
-How this game gets balanced, end to end: the goals, the player model, the order of a pass and its method, the simulator and the bench, the WP spine, each system's targets and levers, and the engine's formulas (D-0925).
+# Balance: the one balance document
+The one home for airaider's balance: how a pass runs, the core principles, every current rule with the designer's words and its check, the Core Balancing Table (Lv 1-21), the derived blocks and the open questions (D-1100 point 9).
 
-**Everything here is a guideline unless section 1 lists it as a hard rule.** A budget, a share, a tier's frame or a target is where a number starts. The balancer moves or breaks one when play needs it and writes down why (D-0920, D-0921, D-0925). **No code value is typed on this page:** a formula names its `params.ts` key (`P.section.name`), and today's values are generated into [balance-numbers.md](balance-numbers.md) "In the code today". That page also holds the root targets a pass sets and the numbers derived from them.
-
-## 0. Start here: balancing the game (the handover for every "balance the game" session)
-
-Written 2026-11-18 at the end of the walkthrough the designer led, for a FRESH session (the designer: "im going to turn you over to a FRESH SESSION to do the balancing. do handover properly too, for this handover and any future "blanace the game" calls."). Read this section, then the rest in the order below, before touching a number.
-
-**Read, in order:**
-1. This section.
-2. Section 3 step 3 in full: the method, every lesson in the designer's own words, and "A pass, step by step, with the tuning loop". Its first item, THE KEY, sums up every lesson.
-3. [balance-numbers.md](balance-numbers.md) "Root targets": the key table (every level 1-21), its notes (the rulings that shaped it), which numbers are fixed / tunable / derived, every Effectiveness source and its split, the quest reward budgets.
-4. The table tools: the tunables are `tools/balance/tunables.mjs` (the ONLY numbers a pass moves), the derivation `tools/balance/derive.mjs` (it reads the game's real content from the engine's own tree). `node tools/balance-table.mjs` prints every table, `--check` lists the indicators, `--doc` rewrites the generated blocks of balance-numbers.md; `node tools/balance-apply.mjs --dry-run` shows what it would write into `params.ts` and `data/balance.json`, and without the flag writes it.
-5. Section 6 "Combat odds": the one quest table (multiplier, balanced pack, win rates by pack).
-6. `docs/NOW.md`, [balancer-todo.md](../balancer-todo.md) and `AGENTS.md` (the working and machine rules).
-
-**The rules that matter most** (each is in section 3 step 3 in the designer's words):
-- **MATH AND DERIVE, never "playtest and get a feel".** Every number comes from the key table and the tunables by calculation.
-- **Tune a TUNABLE, never a derived number,** in both loops: on paper (derive → check the indicators → move the most correct tunable → derive again) and in the fast simulation (a miss against the targets → the most correct tunable; a miss no tunable explains → a missing formula or variable: fix the math).
-- **The indicator** is a slot that misses its budget, a number completely off, a row that does not sum, an unlock its level cannot afford. **The fix** is the MOST CORRECT number, traced through the chain, never the easiest.
-- **NO BENCHMARKING until the numbers are in decent shape:** math only, then fast math-based simulation (20+ rounds, under a second each), then at most ONE bench, optional.
-- **Never ask the designer what the table computes** (Morale to level, the Prestige rungs, thrall numbers: thralls are pegged to mercs). Set the targets yourself; the designer judges play, not numbers.
-- **A playtest smooths rough edges and checks the formulas;** a big issue in play is a broken formula: find where the math broke and fix it.
-- **THE CORE MISTAKE IS BENCHING. When a run fails, go back to the math and REPRODUCE the failure there** (pass 1's lesson, 2026-11-19). A text-UI or auto-player run is benching too. The designer, verbatim: "THE CORE MISTAKE IS AI IS BENCHING. no benching until numbers are confident. THIS IS THE CORE ISSUE. if benching found it not playalbe, the fix is to go back to MATHING and REPRODUCE it in the mathing process. for this case, for example, i WOULD IN PEN AND PAPER simualte what a starting scenario is like: first 3 mercs at level 1 struggling. Then we build library and mess hall, unlocking level 2. THey reach level 2, and we get production eleway and maybe a recruit. Then i can build a several morale buildings to allow reaching level 3. etc." Also: "lv 1 morale couldnt be met they should have made level 1 morale met by just building mess hall for example? like adjust the morale threshold?? basically fix the table so that the lv 2 row is \"easier\" on morale". And: "WHY IS BALANCER NOT DERIVING???? isnt that the CORE TENET Of balancing???", "I DONT WANT THIS TO HAPPEN AGAIN". So:
-  1. **The paper walkthrough** (`balance-table.mjs` "opening"): purchase by purchase from week 1 to the T1 peak. Each step lists the mercs and their levels; what is bought and its price; WP made and consumed per merc; Morale per merc; Prestige held against in use; gold, stock and XP. The Morale thresholds and item sizes are derived so the walkthrough works, e.g. the Library and the Mess Hall bought → the Mess Hall's item meets Lv 2's threshold.
-  2. **A failure in play is first reproduced in the walkthrough** (or the table). If paper cannot reproduce it, the paper model is missing something: add it. Then fix the formula, or the target if the table is wrong (and tell the designer), or the auto-player if it plays dumb.
-  3. **Re-derive, and confirm with at most one run**, only once the numbers are confident on paper. A run that disagrees goes back to step 2, never to a patch.
-  - **If a pass fails this again** (the designer, verbatim, 2026-11-19): "if you fail again, next balance pass will just be the paper and pen balancing until you get the table, then show the table to me and i have to baby you."
-- **Every number written into the game traces to a row** by a one-line formula. A number "outside the table" (a token draw, a stock "bridge", a gold top-up, a hidden slice in a row) is a defect, never a fix. A pass reports a trace list (number, value, formula), and a separate agent audits it before the pass is called done. A tunable added during a pass is flagged to the designer.
-- **Every row's shares sum to 100%:** Morale % + Prestige % (+ progress), shown as columns; no hidden slice.
-- **A new feature is not balanced until it has its place in the key table:** say what it is in WP terms (production: a share of the manpower split; consumption: a Morale or Prestige kind, changing the kinds and completeness; progression: a one-time cost in weeks of progression; an Effectiveness source: a share of a row's target; an exchange: not consumption; a quest reward or drop: inside the quest budget) and give it its row before its numbers. Things that are not WP (combat odds, variance, events, information) get their own targets, as combat odds have, and only their payoffs count in WP. (Designer, on Claude's proposal of this rule: "Ok. save and record.")
-
-**What went wrong before** (so it is not repeated): benches and the auto-player used as the tuning tool (4 variants in 40 minutes); a "paper budget" that only measured numbers already picked; targets proposed to the designer instead of set; gold multiples set by hand; guides (the 1/2/4/8 frame) treated as facts and off-budget recipes left as designer questions; passes budgeted by round count and 120-week runs while searching; no key table (no manpower, no Morale / Prestige split, per merc vs per company mixed); goods valued by the cheapest recipe and recipe inputs counted twice; the easiest number fixed instead of the most correct; completeness derived from guessed values instead of set; staff assumed beyond the real places; questions asked that the table answers. **Pass 1 (2026-11-19, E-0376):** the table was derived and summed, but each failure in the first text-UI games was patched with a number outside it. A ration became a 0.025 "token" instead of the Lv 1 row's Morale ÷ the tier-1 needs (the real bug: items sized at the tier's peak, with rations counted on top). A vegetable "bridge", a 200-gold winter top-up and a hidden markup slice followed, the last dropping Lv 1's Morale share to 43%. The brief gave a play-run target ("3 seeds through 15 weeks") without the trace rule, and the coordinator took "`--check` clean" (the table sums) for "the game uses the table".
-
-**Balance pass 1, the work now** (quick and rough, so the designer can playtest on a NEW GAME; rewritten 2026-11-19 after the time, progress and Effectiveness design):
-
-**Where the pages disagree,** section 3 step 3 and balance-numbers.md "Root targets" win over sections 4 to 7 (written before the walkthrough; their spine, frames and old targets are history), and `tools/balance-table.mjs` wins over prose. A rule found in only one place is a gap: fix the page that lacks it.
-
-**Settled since the walkthrough, to build** (each in section 3 step 3 and balance-numbers.md, verbatim):
-- **Time:** progress = the weekly quest's expected surplus + side incomes pegged at ½; purchases a week 2 / 1.5 / 1 / ½ by tier; one total price a tier (gold + goods together) at the tier's middle level, from the table (T1 32 gold, T2 166, T3 1,057, T4 6,191); weeks a level and XP to next DERIVED from the purchases a level opens; the starting stock = the Lv 1-2 shortfall.
-- **Quests:** budget = (mercs × BASE WP × (1 + the War Room's Effectiveness) + the pack's items ÷ the Arsenal's E) × 1.75 / 2 / 2.25 / 2.5; items T1/T2 ⅓, T3 1.3, T4 4.2 a merc's WP; nightmare odds 60%; quest stars retired (D-1019).
-- **Side incomes:** the Contracts Office's prices from the peg (S an offer, Supply 1.5×, loan fee, buyers' premium), scaled by its Effectiveness (D-1019).
-- **Effectiveness:** targets 10 / 50 / 120 / 250% at Lv 6 / 11 / 16 / 21, split: tier steps +10% each T1-T4; one toggle a tier from T2 on a −/+ spending level, net 25 / 35 / 45%, shown at twice the net, drawing goods worth the net × base WP (D-1023, D-1024); relics, building + room together 5 / 20 / 45% (D-1022: no equipped slot, the room and cell relic fold Morale and the skill and attribute bonus, uncapped); gold levels T4 only, +10% each, 30% at Lv 21. Relic slots open where the split needs them (T2). Traits are out.
-- **Buildings without toggles:** Morale and Captive buildings run at the row less the toggles' share (10 / 25 / 50 / 115%); the War Room and the Contracts Office get toggles (D-1026); the Arsenal and the Forge keep their own Effectiveness.
-- **Units:** Morale and Prestige ARE WP, shown ×10 like gold (1 WP = 10 gold = 10 Morale = 10 Prestige); the engine stores the shown numbers, as with gold (`prestige.buildingPerW` 10, a Morale point 0.1 WP; balance-numbers.md "Engine units"). Prestige a purchase holds: the tier peaks' Prestige ÷ the purchases bought in the tier (balance-numbers.md, the "Time" block).
-- **Rows sum; the Morale share is derived** (pass 1): the Prestige WP at a row is what its staff and their toggles make (a toggle's goods are its net × W, D-1024), and Morale is the rest of the company's week. The share is no longer a tunable (balance-numbers.md "Tunables moved in pass 1").
-- **Goods unlocks are one-time purchases** (D-1032, the designer: "eh the goods should be one time purchases right?"): a need's items and servings cost their tier's one price and are in the purchase count.
-- **The level cap is 21, the soft cap 20** (D-1031, D-1032; the designer: "level soft cap should remain 20. 21 is achievable with grind"): levels to 20 come at the derived pace, Lv 21 takes twice Lv 20's weeks.
-- **Game length is not a target** (D-1032): weeks are a derived number only.
-- **The Market:** goods at 2 / 3 / 4 / 5× value by tier, Unknowns 2× (D-1025).
-- **The Prestige ladder is an outside bonus** (designer, verbatim: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks."): its prizes sit outside the progress pool and the quest budget; the rungs are spaced so one lands about every 3 weeks at every level (each rung's step = the Prestige held gained in ~3 weeks), its prizes small. The manpower a rung grants is derived so the rungs paid by each level give the key table's manpower.
-
-**The steps, and where they stand (2026-11-19, E-0376):**
-1. **Derive: done.** `tools/balance/derive.mjs` derives every number from `tools/balance/tunables.mjs` and the engine's own tree (balance-numbers.md "Derived numbers").
-2. **Tune on paper: done** to no indicator (`node tools/balance-table.mjs --check`); the moves and their indicators are in balance-numbers.md "Tunables moved in pass 1".
-3. **Write: done.** `node tools/balance-apply.mjs` wrote `params.ts` and `data/balance.json`; the engine reads the goods table, the Morale draw by spending level, one Prestige price a tier and the rung table; the keys they replace are deleted. Engine changes carried: D-1019, D-1022 to D-1028, D-1031, D-1032, D-1035, D-1040 to D-1043.
-4. **The designer's playtest on a NEW GAME comes next, before any more balancing** (designer, verbatim: "so i can playtest and get a feel if the numbers are way off or not. do NOT do the long balance after that. i need to get a rough feeling first if the target numbers are correct, e.g., if the progression feel is good"; D-1032). A number that feels off moves its tunable (balance-numbers.md "Tunables" names each); a big issue is a broken formula.
-5. **Step 2, only after that playtest:** the fast simulation rebuilt on the key table (the stopped pass's `sim.ts` on `code/balance-quick` reads the old spine: reuse its plumbing only), then at most one optional bench. Known before it starts:
-   - **The auto-player's habits** were fixed in step 1's playable check (E-0376, D-1044): it keeps the Scribe whose loss would dim the base, sends no squad that leaves a Food or Drink good out with no maker home, researches the Market when a basic good is out and gold idles, and keeps the first winter's Food bundle. Eight seeds run 15 weeks with no Prestige crash; the weak seeds sit a level or two under the table.
-   - **Winter** (no food gathered for 3 weeks) is outside the key table: a T1 company cannot bank food (the Mess Hall serves the whole stock each week) and a merc leaves after 3 short weeks, so the opening carries one Food bundle at the winter stall (D-1044). The rule is the designer's question (E-0376).
-   - **The star cap** holds a Job skill under the merc's level for low-star workers; the table's base WP assumes skill = level.
-6. **Combat balance,** the balancer's to work out (the designer: "the combat part / battle item u should do it yourself later / figure out the concepts like this yourself"): enemy budgets and mods so each difficulty hits its odds with its balanced pack (section 6; nightmare 60%, 80-90% for a fitting, fully packed squad); E-0372's open misses in `docs/NOW.md` "Next". The battle items' sizes too.
-7. **Consumables:** each has a gold value in both UIs (`P.inventory.gold`, placeholders at the old WP value × 10); the designer calls them in play.
-8. Pass 2 after the playtest (only to "alright" and "playable").
-
-**Also settled for the ladder:** the first relic prize is a relic, later ones a Material (D-1027); the first two unit tickets are recruits (D-1028); no gold or goods rungs.
-
-**The key artifacts** (the designer, 2026-11-19: "the keya ritfacts should be listed osomewhere so you knwo what are the key ones", "eg the goods artifact", "among the ones you opened, only inventory and production chains are key"), each with its repo source:
-- **Airaider Production Chains**, the goods ledger (every good, its tier, where it is made, its recipes, who consumes it): claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq, source `docs/production-chains.html`.
-- **Inventory System** (consumables, rarity tiers, drops): claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd, source `docs/design/inventory-system.artifact.html`.
-The repo copy is the source of truth; republish an artifact from it when a ruling changes it (the Artifact tool, same URL).
-
-**Working with the designer** (rules a fresh session may not have in its memory):
-- Record every ruling the designer gives verbatim, in its home (this page, balance-numbers.md, a decision record) and commit it; only the designer accepts design decisions.
-- While the designer teaches, record each line, answer in a line or two, and wait; no tables or code facts unasked.
-- Before starting a balancer or a pass, list every number that has no written method and bring each to the designer as an open design question; never park one as "tunable, still to set".
-- Never ask what the table computes; set derived numbers yourself.
-- The auto-player is a sensible human: fix a dumb habit, never bend numbers around it (section 2).
-- Prototype core game only, KISS: one number over a rule, delete over add; no save compatibility.
-
-**How to run it:** an experiment record first (the records skill); a branch and worktree of its own (a NEW one, e.g. `code/balance-2`: `code/balance-1` exists at `/home/irvan/airaider-bal1` with only a draft E-0375; the stopped quick pass's E-0374 record and simulator live only on `code/balance-quick` in `/home/irvan/airaider-balq`), never edits in the live checkout; WIP commits early; one heavy process at a time under `flock /tmp/airaider-heavy.lock`, at most `--jobs 2`; builders and balancers on Opus; decisions only the designer accepts (record the designer's words verbatim); the machine rules in `AGENTS.md` (the ports, the GUI port 5199 with the AI blocked, no OpenAI calls, never `pkill -f`, never `v5/saves`).
+The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance document that includes the balancing table, and ALL the latest updates / rules on it. whenever we make new one, put it there, and remoe obsolete ones as you do." / "ok name it Core Balancing Table." A rule lives here and nowhere else; its decision record is the evidence, not the rule. Retired methods, old passes, the old spines and the rejected patches are in [docs/archive/balance-history.md](../archive/balance-history.md): history, not rules.
 
 **Contents**
-0. Start here: the handover for every balancing session
-1. Goals and feel: what a balanced game feels like, the principles, the hard rules
-2. The player model: the auto-player is a sensible human
-3. A pass, in order: the method (derive on paper, simulate fast, verify slow), judging a change, when a pass is done
-4. The simulator and the bench: the tools, the events, the walls, the pass lines
-5. The budget tool: the WP spine, and every budget against it
-6. Targets and levers by system: combat, quests, gold, Prestige, manpower, Morale, the Forge, thralls, goods
-7. The engine's formulas: how each number acts, by name
-8. Open with the designer
+1. Start here: how a pass runs, how a ruling enters, the tools
+2. Core principles
+3. The rules (R1 to R83), then "Notes, not checked" and "Who sets each tunable"
+4. The Core Balancing Table, and `--check`'s indicators
+5. Derived blocks
+6. Open questions for the designer
 
-Pass history lives in the experiment records: E-0038 (the paper walk), E-0039, E-0043, E-0044 (the first bench rounds), E-0183, E-0353, E-0355, E-0362, E-0363, E-0364 (the spine), E-0368, E-0371, E-0372, E-0374 (the stopped quick pass). Measured misses waiting on a pass are in [balancer-todo.md](../balancer-todo.md); lessons are in [findings.md](../findings.md).
+## 1. Start here
 
-## 1. Goals and feel
+**The goal** (the designer, 2026-11-18, opening the balance walkthrough): "Goal is for game to feel balanced: progress is made, nothing feels too cheap, and the fun in close calls or shortages." Every rule below serves it.
 
-**The goal** (the designer, 2026-11-18, opening the balance walkthrough), verbatim:
+**How a pass runs, in order:**
+1. **Read this document** in full: the principles, every rule, the table. A rule a pass did not touch still binds it (principle 9).
+2. **Pen and paper only.** The paper is `tools/balance/` (the derivation and its math). No bench, no auto-player, no seed run and no text-UI run until the designer is playtesting (principle 4).
+3. **Re-derive.** Move a tunable in `tools/balance/tunables.mjs` (the only numbers a pass moves), never a derived number; run the derivation; repeat. Every column re-derives after a tunable moves (D-1052).
+4. **`--check` clean, with every rule passing.** `node tools/balance-table.mjs --check` lists the indicators; each rule below names the assertion that proves it. A rule marked "not yet checked" is checked by hand and listed in the pass's report until its assertion exists.
+5. **A fresh zero-context audit of the whole rule list**: an agent with no context reads this document and the paper and goes rule by rule (E-0383's briefs are the model). Its misses are fixed in the formula and re-derived; a miss no rule settles goes to section 6, never guessed.
+6. **Write the game's numbers** (`node tools/balance-apply.mjs --dry-run` first, then without the flag; `--check`'s `apply` indicator is empty after it), and **tell the designer it is ready to play.**
+7. **Only while the designer plays, a little benching.** A run that disagrees with the paper goes back to the paper: reproduce it there first (principle 5), then fix the formula. The auto-player stands for a sensible player: a run that fails on a habit no person would have fixes the habit, never the numbers.
 
-> "Goal is for game to feel balanced: progress is made, nothing feels too cheap, and the fun in close calls or shortages."
+**How a new ruling enters**, the same turn the designer gives it:
+- it becomes a rule line here (the rule, the designer's words verbatim with the decision id, the row it reads, its check, its status), and its decision record keeps the full words;
+- the rule it replaces is deleted from this document (its decision record stays as the evidence), and any paragraph that contradicts it goes;
+- a number with no formula is the designer's target, flagged to the designer; a number the table derives is labelled derived (principle 11);
+- before a pass starts, every tunable with no written method is brought to the designer as a question; none is parked as "still to set".
 
-Three parts, and they pull against each other: progress wants things affordable, the other two want them tight. A pass is balanced where all three hold at once.
-- **Progress is made:** every week the player gains something, if only materials toward a bigger buy.
-- **Nothing feels too cheap:** every purchase costs something the player feels at the stage it is meant for. A buy made without a second thought is too cheap.
-- **The fun is in close calls and shortages:** running short and winning narrowly are the game, not failures, as long as progress goes on.
+**The tools:**
+- `tools/balance/tunables.mjs`: the tunables (who set each: "Who sets each tunable", section 3).
+- `tools/balance/derive.mjs` (with `loot.mjs`, reading the engine's own content): every derived number.
+- `node tools/balance-table.mjs`: every block; `--check` the indicators (exit 1 if any); `--trace` every key the apply writes, its value and the block it cites; `--doc` rewrites the generated blocks of this page.
+- `node tools/balance-apply.mjs --dry-run`: what the apply would write into `v5/src/engine/params.ts` and `data/balance.json`; never run it without the flag except as step 6.
+- Machine rules: one heavy process at a time under `flock /tmp/airaider-heavy.lock`; never `pkill -f`; the rest is in `AGENTS.md`.
 
-Everything below in this section spells these out.
+**The key artifacts** (the designer, 2026-11-19: "among the ones you opened, only inventory and production chains are key"): the goods ledger, Airaider Production Chains (claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq, source `docs/production-chains.html`), and the Inventory System (claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd, source `docs/design/inventory-system.artifact.html`). The repo copy is the source of truth.
 
-**What a balanced game feels like.**
-- **There is no wrong way to play** (D-0921). Every option on a screen is roughly as attractive as its neighbours: a company that quests hard, one that makes its goods, one built on thralls, one that pushes Prestige first. A path may be slower. It is never dead (D-0428: captives and the Forge are semi-optional).
-- **The player is never comfortable** (the pressure principle, designer 2026-11-10, AGENTS.md). There is always something to do, to want, to fix. A pass that ends with the player idle, rich or safe has failed, whatever its lines say.
-- **Pressure never eases; the target is scarcity** (D-1007). Early, it comes from low skill and low WP, so the needs bite from week 1; growth eases it, and the surplus is funnelled into new goods needs (building and Morale toggles), so overall it never eases. Struggling early is good while progress is made. **Scarcity is stock cover with production stopped:** it stays short, so the needs keep workers on them; a player who staffs them is not always running out. The designer, verbatim: "the numbers arent the target, the target is scarcity." and "the "stock stay short" to clarify is "stock short WHEN nobody is producing"." The full ruling, with the reference feel (the earlier, bigger need draws), is in D-1007.
-- **Progress every week, and the next goal in reach** (principles 2 and 3). A steady drip of small gains under scarcity, with cheap small purchases at every band. The designer, 2026-11-18, verbatim:
-  > "rmb the key goal: we want player to feel some kind of progress each week. whether its simple like buying a single upgrade, constructing a room, or just gathering material for a bigger upgrade"
+**Working with the designer:** record every ruling verbatim in its home the same turn; while the designer teaches, record and answer in a line or two; set derived numbers yourself and never ask what the table computes (principle 3); the designer judges play, not tables.
 
-  > "any SMALL progress is good, its the wimrold feels"
+## 2. Core principles
 
-  Progress is not only Prestige: upgrades bought count, and each purchase is judged against the stage it is meant for (late-game repeatable gold buys apart from mid-game tier steps; D-1007 point 3). The simulation counts it per band through tier 4: weeks with an upgrade bought, a room built or raised, or the gap to the next bigger purchase visibly closed.
-- **Fun first, then balance.** This is a prototype of the core game: change one number before adding a rule, and delete before either.
-- **Players are not dumb** (designer 2026-11-09). Balance is for a player who reads the screens and plans (section 2).
+Each in the designer's words, with how a balancer breaks it.
 
-**Principles** (D-0321, numbered as there; the budget principle first, D-0921):
+1. **Derive, never guess.** Every number comes from the Core Balancing Table and the tunables by calculation; a playtest only checks the formulas.
+   - The designer: "yes emphasize that the key to balancing is to MATH AND DERIVE, not "playtest and get a feel"." and "yes derivation is correct. Set targets, then derive the rest" (2026-11-18); "WHY IS BALANCER NOT DERIVING????" / "isnt that the CORE TENET Of balancing???" (2026-11-19, D-1045).
+   - Broken by: picking a number because it played well, or moving a derived number by feel.
+2. **Never invent.** A parallel system reuses the existing formula unchanged; a number with no formula is the designer's target, flagged to the designer.
+   - The designer: "DO NOT INVENT, DERIVE!", "HOW MANY TIMES DO I NEED TO TELL U?", "the [+] is UNIVERSAL isnt it for ALL buildings??????????" (D-1069).
+   - Broken by: the thralls' own "fill sizing" (D-1065, replaced by the mercs' formula in D-1069); the Fittings upgrade (D-1041, removed by D-1079).
+3. **Don't ask the designer what the table derives.** Set the targets and derive the rest yourself.
+   - The designer: "morale to level should be computed from the table. why do you even ask this? - same for prestige rungs, etc." and "no proposing target to me isnt the way to balance. instead, its what you should do." (2026-11-18).
+   - Broken by: asking for Morale thresholds, rung prices or thrall counts. (A number with no method at all is a design question, and is asked: section 1.)
+4. **Pen and paper, no benching.**
+   - The designer: "I ALREADY SAID MULTIPLE TIMES AUTO PLAYER IS NOT HOW YOU BALANCE THE GAME. you balance the game by pen and paper." (E-0380, D-1087); "THE CORE MISTAKE IS AI IS BENCHING. no benching until numbers are confident. THIS IS THE CORE ISSUE." (2026-11-19); "rmb no benching, all pen and paper, then once done u let me know to play and then you can bench a bit while i play" (2026-11-22).
+   - Broken by: bench variants or seed runs to find a number (four variants in 40 minutes before the walkthrough; six seeds × 30 weeks in E-0380). A text-UI or auto-player run is benching too.
+5. **Reproduce a failure on paper first.** A failure in play is first reproduced in the paper walkthrough or the table; if the paper cannot reproduce it, the paper is missing something.
+   - The designer: "if benching found it not playalbe, the fix is to go back to MATHING and REPRODUCE it in the mathing process. for this case, for example, i WOULD IN PEN AND PAPER simualte what a starting scenario is like: first 3 mercs at level 1 struggling. Then we build library and mess hall, unlocking level 2." (2026-11-19); "playtest is for smoothing out rough edges and checing if the math formula works. if playtest encounter big issue should figure out wher ein the math broke (eg missing formula  vairable) and fix it" (2026-11-18).
+   - Broken by: patching the number that failed in play (pass 1's ration token, E-0376).
+6. **No number outside the table:** no token draw, stock bridge, gold top-up or hidden slice in a row.
+   - The designer: "RATION: 0.025 PER WEEK WHERE DID THIS COME FROM????" and "remove "lost to markup"???" (2026-11-19, D-1045).
+   - Broken by: the ration token, the Lv 1 bridge, the winter top-up and the markup slice (all undone, D-1045; history in the archive).
+7. **Every number traces to a Core Balancing Table row** by a one-line formula; `--trace` lists each, and the audit reads the list.
+   - The designer: "you undersatnd this table is KEY to balancing the rest right? including "how much prestige shoudl the next prestige tier unlock be, and how much manpower it unlocks"?" (2026-11-18).
+   - Broken by: a hand-set number in `params.ts`; `--check`'s `trace` flags a written key with no source.
+8. **Fix the most correct tunable**, traced through the chain, never the easiest; tune a tunable, never a derived number.
+   - The designer: "i think instead you should figure out not with "which one is easiest" but "which one is most correct"." (2026-11-18), on the linen example (R79).
+   - Broken by: moving the number nearest the symptom.
+9. **A pass checks every rule, not only the ones it touched.**
+   - The designer: "can your ebalance paper and pen properly, that is a VERY CONCERNING miss. ensure you dont miss anything else." and "THE AVERAGING RULE IS THERE BUT YOU MISSED IT???" (2026-11-22, E-0383).
+   - Broken by: E-0380, which moved the quests to gold and left the squad's WP out of consumption; `--check` stayed clean and the T1 item fell from 0.41 to 0.2 (R1, R30).
+10. **One document.** Every rule is here; a new one is put here and the one it replaces is deleted (D-1100 point 9, quoted above).
+    - Broken by: a rule left only in a decision record, or a stale paragraph left next to the rule that replaced it.
+11. **A derivation is labelled derived, never "the designer's ruling".**
+    - The designer: "D-1045 is not "my ruling" its DERIVATION from the table?????" (2026-11-19).
+    - Broken by: citing a number the table computes as the designer's call. In the rules below, "Claude's" marks a reading or a choice the designer has not ruled.
 
-0. **Budget in WP a week.** Each system starts from a budget in WP a week a unit, by tier, or a share of one. The budgets are guiderails so the options stay close, never rules (D-0920 to D-0925; the tool is section 5).
-1. Playing feels good and isn't too easy; hard is good.
-2. **Progress every week,** big or small. Nothing is measured against a fixed path (E-0038's paper walk was a sketch).
-3. The next goal is always in reach.
-4. XP, Morale and Prestige grow roughly together; none is the lone wall.
-5. Growth slows as the base grows, and never stops.
-6. One value unit, the work point (WP), pegged to gold (`base.wpToGold`).
-7. Every currency always has a use; nothing piles up with nothing to buy.
-8. Quests are the oomph: they pay more than home work, harder ones more.
-9. The player's choices are the lever, not win-rate targets.
-10. Trust the RNG: recruits are never boosted; the junk rate rises by itself.
-11. Pen and paper first, then code (section 3, step 3: paper is a derivation).
-12. One data file; numbers settle only after tests.
-13. **Morale and Prestige have a flat price and a climbing requirement (D-0936)**, so the way up the levels is more WP per merc. The designer, 2026-11-17, verbatim: "yup. so "optimization" just means you can get more WP per merc". A well-run base (better buildings, Effectiveness, skills, tiles, longer chains) reaches the top levels; a sloppy one stalls lower; the gap comes from WP per merc, not from luck (section 5, "What raises WP per merc").
+## 3. The rules
 
-**Gold and avenues** (D-0369, the playtest priority). Tune gold income and its wanted uses together; answer idle gold with a purchase worth wanting, never a higher fee. Compare home jobs, requests and quests by net value and opportunity cost (goods, materials and forge costs consumed, hands and assets forgone, roster growth). Prestige stays the visible aspiration; milestone spacing and small rewards are the balancer's (D-0367). No request completion pays Prestige. The big quest keeps its role.
+Each rule: the rule; the designer's words (verbatim, with the decision); **Reads** (the row or level); **Check** (the `--check` indicator that proves it, or "not yet checked"); **Status** ("holds", or "BROKEN (E-0383)" with the numbers the audits found). The audits are E-0383's `report-audit-A.md` and `report-audit-B.md`.
 
-**Song of Syx** (D-0397, the designer: "song of syx balance principles is the key guiding principle of our game"; the research is `experiments/E-0087-*/notes/G-balance-principles.md`). What each one means here:
+### 3.1 The Core Balancing Table rows
 
-| Song of Syx | In this game |
-|---|---|
-| Labour is the value unit | The WP, and the spine built on it (section 5). A good is worth the work to make it (`goodValue`). |
-| Money is for spending | Gold decays (D-0790). Gold held idle is a fault of the pass, answered with a wanted purchase, never a fee (D-0369). |
-| Every industry has the same ceiling, with a different best phase | Ways to buy output pay back in about the same number of weeks (section 5, "Payback"). A building, a need or a playstyle is early or late, never better. |
-| A runaway income source is a bug | One avenue out-earning the rest by a growing factor is fixed at the source. |
-| Pressure scales with size | The manpower soft cap, wages and baskets that rise with level, the world level that follows the rungs. |
-| Everything owned has a recurring cost | Wages, baskets, a toggle's input, Prestige held by every research and upgrade. A thing with no upkeep is suspect. |
-| Each good a citizen uses is its own upkeep | Each item a unit gets draws its own tier's X; turning one on never lowers another (D-0927, D-0928) |
+**R1. Production is every merc's WP, whatever the merc does, the squad's included.** A week the squad does not quest, it works the production buildings.
+- Designer: "it doesnt matter for balancing at all. When balancing, all we care is a weekly input/output as principle. the production is merc WP all summed up. doesnt matter what the merc does, quest etc." (2026-11-18); "its by NOT doing quest for that week and assigning the quest doers to production buidigns? gold and quests are mainly for PROGRESS." (D-1100 point 10).
+- **Reads:** every row: production = manpower × merc WP.
+- **Check:** `sum` (consumption against manpower × merc WP).
+- **Status:** BROKEN (E-0383): since E-0380 the rows leave the squad's WP out: Lv 1 3 of 4 WP, Lv 3 6.1 of 10.3, Lv 21 1,055.5 of 1,271.6 (of the 216 WP missing at Lv 21, 112 is the squad's and 104 the Morale staff's toggle share, R12).
 
-**The hard rules.** These few are not the balancer's to bend.
+**R2. A merc's WP = (1 + 0.5 × (L − 1)) × (1 + the row's target Effectiveness).** Lv 1 is fixed at 1 WP and 0%.
+- Designer: "base WP is 1, each additional level adds 0.5?" (D-1051); "this "merc WP" already includes the target effectiveness" (2026-11-18).
+- **Reads:** every row's Merc WP (`INCREMENT`, `EFF`).
+- **Check:** not yet checked.
+- **Status:** holds.
 
-1. **An accepted decision is law** (AGENTS.md). What a system does, a good's tier, a recipe's list and which Morale tier draws a good are the designer's. **Numbers are the balancer's, with the final say** (D-0645, D-0915), and so are the auto-player's habits.
-2. **Balance for a competent player.** A failure a sensible person would not hit is a habit to fix. A number is never bent around a habit (section 2).
-3. **The pressure principle outranks every pass line.**
-4. **Recruits are never boosted** (principle 10).
-5. **One value unit and one data file** (principles 6 and 12). Every price reads `goodValue`. Every tunable lives in `v5/src/engine/params.ts` and cites its decision or experiment.
-6. **Record first.** Open the experiment record before a simulation or bench runs. Benches and labs never spend the OpenAI key, and one heavy job runs at a time (AGENTS.md).
+**R3. Consumption = production at every row; progression is the gap to the level below.** A merc at L makes P(L) and consumes the row below's.
+- Designer: "we DONT want progression share -- we want consumption = production on each level. th ereason is because these are actually "one level higher". so in practice, player consuption will be at the level one below it, and the "gap" will be their progression share." (2026-11-18).
+- **Reads:** every row.
+- **Check:** `sum`.
+- **Status:** BROKEN (E-0383): as R1.
 
-## 2. The player model: the auto-player is a sensible human
+**R4. Every row's shares sum to 100% of production:** Morale + Prestige + decay + surplus, each a column, no hidden slice.
+- Designer: "so say morale was 50% and prestige was 50%, then turn to 49% morale 49% prestige 2% decay." (E-0380, D-1087).
+- **Reads:** every row.
+- **Check:** `shares`, but it divides by consumption, which is itself Morale + Prestige, so it cannot fail (audit A miss 3); it must divide by production.
+- **Status:** BROKEN (E-0383): no decay column is shown (Lv 3 reads 65 + 33 + 0 = 98%), and the check cannot fail.
 
-The bench's auto-player (`HABITS` in `v5/src/cli/policy.ts`) stands for a player who reads the screens, plans and reacts (designer 2026-11-09: "playesr are NOT dumb and does not make random decisions").
+**R5. Decay is a share of every row: the average rate, taken 1% from Morale and 1% from Prestige** (the even split of the average is Claude's reading of the designer's example).
+- Designer: "pls compute AVERAGE decay, including appropriate warehouse upgrades there. average the perishable/non perishables." / "decay is PERCENTAGE right? just put the asme percentage as decay in table." (E-0380, D-1087 point 3); "it comes from both? 1% from morale 1% frmo prestige???" (D-1100 point 13).
+- **Reads:** every row: (the goods rate + the perishable rate) / 2 ÷ the Warehouse's Effectiveness.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): decay comes out of Morale only and has no column.
 
-1. **Ask first whether a person would hit it.** When a bench shows a failure, trace one seed week by week. If the cause is a squad pick, a missed purchase or a stall a person would see at once, fix the habit.
-2. **Never loosen a rule, price or reward because the auto-player cannot use something well.**
-3. **A pass that rests on play no person would make does not count:** a stall loop, a hoard of unused goods, a Job left empty beside an idle hand.
-4. **The playstyles are sensible styles, not stupid ones:** `HABITS.thralls` none / some / many, the quest, requests and spread profiles, `--ignore`. A change is benched on the default and on the thrall company when it touches manpower, thralls or goods.
-5. **Say what rests on a habit.** The experiment lists every line a human might play better or worse.
-6. **A habit a planner would add, which then costs the ladder, shows a price.** If planning a chain costs rungs, the default company is right to buy those goods, and the lever is a number (E-0362, D-0916).
-7. **A thing the player cannot see is a screen to fix,** not a habit and not a number.
+**R6. Prestige and the need buildings' staff are company consumption; only the goods the needs draw are per merc.**
+- Designer: "Prestige is NOT consumption per week per merc. its PER company." / "so somewhere you have to multiply/divide it by the expected MANPOWER at that level." / "its the same for the morale-providing worker slots, its not consumption per merc" (2026-11-18).
+- **Reads:** every row's Prestige WP, Morale staff WP and Morale WP a merc.
+- **Check:** not yet checked.
+- **Status:** holds.
 
-## 3. A pass, in order
+**R7. Prestige WP is what the Prestige staff and their toggles make; Morale is the rest** (the Morale share is derived, D-1031 point 3).
+- Designer: "yes. Prestige is CONSUMPTION. for example, the library staff is the prestige consumption for early game." (2026-11-18).
+- **Reads:** every row: Prestige = staff × merc WP + staff × base WP × the toggles' net (D-1024).
+- **Check:** not yet checked.
+- **Status:** holds.
 
-1. **Read.** `docs/NOW.md`, `docs/findings.md`, this page, [balance-numbers.md](balance-numbers.md), the last pass's record. Check each idea against the findings.
-2. **Open the experiment record:** the question, and what result would change our minds.
-3. **THE KEY: MATH AND DERIVE, never "playtest and get a feel".** The designer, 2026-11-18, verbatim: "yes emphasize that the key to balancing is to MATH AND DERIVE, not "playtest and get a feel"." Every number comes from the key table and the targets by calculation; simulations and the one optional bench only check the math. **A playtest smooths rough edges and checks that the formulas work** (the designer, verbatim: "playtest is for smoothing out rough edges and checing if the math formula works. if playtest encounter big issue should figure out wher ein the math broke (eg missing formula  vairable) and fix it"): a big issue in play means the math broke somewhere, a formula missing a variable for instance; find where and fix the formula, never patch the number by feel. The lessons below, summed up (Claude's summary, which the designer asked for and accepted): everything in WP; production = consumption a level, progression the gap; never double count; the balancer sets few root targets and derives the rest, never asks what the table computes; the key table (`tools/balance-table.mjs`) by level, threshold rows the tiers' peaks, manpower split into squad / producers / Morale staff / Prestige staff capped by real places, completeness a SET target; goods = (inputs + work) × (1 + the production bonus), every recipe equally effective, tiered-up goods sharing the upper budget, unit size the fix for an absurd draw; every Effectiveness source a share of the row's target, every unlock at the level it is first bought and priced to be just affordable there; quests show concrete rewards that fill a budget of (mercs × merc WP at the threat + the balanced pack) × the multiplier; fix the most correct number; math, then fast simulation, then at most one optional bench.
-   **A pass, step by step, with the tuning loop** (Claude's plan; the designer, on a plan that left tuning out: "in the "how i test", i dont see any part where you tune?"). Tuning is moving a TUNABLE, never a derived number:
-   1. **Derive:** the table script takes every tunable (its head) and prints every derived number: kind budgets, unit sizes and recipe amounts, goods' and battle items' values, Morale to level, the Prestige rungs, each Effectiveness source's size, cap, price and unlock level, the one-time costs (one price a tier from purchases a week, section 0), the quest budgets, gold at the rate.
-   2. **Check:** list every indicator (a slot over its budget, a draw or price completely off, a row that does not sum, an unlock the level cannot afford).
-   3. **Tune:** for each miss, trace it to the most correct tunable (a unit size, a share, a target, a source's size), move it in the script's head, and go back to 1. Repeat until no indicator is left.
-   4. **Write** the derived numbers into `params.ts` and the data, each citing its row.
-   5. **Simulate and tune:** fast math-based rounds (20+, under a second each) step a company week by week on the derived numbers; each miss against the targets (progress each week, the pressure, completeness by level, a stock that runs dry or piles up) is tuned like 3: move the most correct tunable, re-derive, re-simulate. A miss no tunable explains is a missing formula or variable: fix the math, back to 1. (The designer: "are you not tuning based on the simulations / paper writing?" Tuning runs in both loops, paper and simulation.)
-   6. **At most one optional bench**, then the suite, merge, and the designer's playtest.
-   7. **After a playtest:** rough edges are tuned as in 3; a big issue is a broken formula (a missing variable), fixed in the math, then back to 1.
-   3a. **Paper is a DERIVATION: set targets, derive the rest.** The designer, 2026-11-18, verbatim: "yes derivation is correct. Set targets, then derive the rest", "do propose the targets first properly. rest should be derived", "you should definitely save this balancing process"; and on paper that only measured numbers already picked: "you didnt do this? then what di dyou do with pen and paper balancing???". In order:
-   **The core concepts, in short** (taught by the designer, 2026-11-18; the verbatim words are in 3.1 to 3.3, and the designer closed them: "ok we are done with the core concepts"):
-   - **The goal:** progress is made, nothing feels too cheap, the fun is in close calls and shortages (section 1).
-   - **WP is the one value:** what a merc's work makes in a week. Everything is valued in WP (1 wood = 1 WP), gold too.
-   - **Balance is a weekly input and output:** production comes in, consumption goes out, and the rest is progression.
-   - **Production** = every merc's WP a week, summed, whatever the merc does (a home Job, a quest, the Broker turning WP into gold), with the target Effectiveness in it. The WP a week by level is the production table (3.3).
-   - **Consumption** = every recurring weekly conversion of WP, in five types: Morale (the goods the needs draw, the need buildings' staff), Prestige (the Prestige buildings' staff, the Library early), wages, decay, and Terror (about Morale × a multiplier).
-   - **Never double count WP.** Not consumption: toggle inputs (in their effective Effectiveness), battle items and injury treatment (in the quest's pay), recipe inputs (carried into the good), exchanges (Market buys, Supply deliveries), the weekly events (noise).
-   - **Progression** = production − consumption: what goes into one-time purchases and lasting gains (upgrades, rooms, research, Prestige rungs, relics, recruits through the Recruiter, the Market's offers through the Trader, skill through the Trainer, the Forge, the Warden's conversion). **The balance holds progression on a target.**
-   - **Every other number is worked out from WP:** quest pay is the squad's WP, plus exactly the expected costs its levers bring (3.2's example).
+**R8. Manpower and its split are the designer's rows:** manpower 4 / 4 / 5 / 6 / 7 / 8 at Lv 1-6, 18 at Lv 11, 27 at Lv 16, 34 at Lv 21, whole numbers between; squad / producers / Morale staff / Prestige staff 3 / 13 / 5 / 6 at Lv 16 and 3 / 15 / 7 / 9 at Lv 21; producers are the rest.
+- Designer: "the manpower should be smoother btw" (2026-11-18); "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8" (D-1046); "the initial manpower should be 4 i think?" (D-1073); "ok i think +1 manpower at 16 and 21 with this change" (D-1070).
+- **Reads:** every row (`MANPOWER`, `MORALE_STAFF`, `PRESTIGE_STAFF`).
+- **Check:** `split` (no row under 0 producers), `places` (Prestige staff within the 9 places, D-1017).
+- **Status:** holds.
 
-   1. **Give everything a value, in WP.** The designer, 2026-11-18, verbatim: "First, the concept is we want to assign a "value". let's use WP for it. WP is merc work point, its the output per week from merc works." and "We will value things by WP. for example, we can try to set 1 wood = 1 wp, etc." WP is what a merc's work makes in a week, so every good, need, price and reward is weighed as merc-weeks of work. A thing's value in WP is the yardstick for every later step.
-   2. **Production minus consumption is progression, and progression is the target.** The designer, 2026-11-18, verbatim:
-      > "the prinicple for balance is "production" vs "consumption". PRODUCTION is basically just total WP of all merc's work for the week. Going to quests is essentially them using their combat skills as WP. Consumption is the total WP of all goods consumed, including gold consumed. its DIFFERENT than progress like one time purchases like upgrades. Production minus Consumption is the extra budget player can allocate for progressing, i.e., PROGRESSION. we want to keep this number (progression) into a certain target."
+**R9. The squad is 1 at Lv 1, 2 from Lv 2, 3 from Lv 12; the squad column is all the gold-gaining work** (quests and captive lessons, up to 3 units).
+- Designer: "6 is basically stil "T1", its Peak of T1. so meaning for 11 its still T2 and hence squad is likely still 2 not 3." (2026-11-18); "so for the pillar just fold into the squad one, assume player spend 3 units on "gold gaining activies" basically." (D-1094 point 36a).
+- **Reads:** every row's Squad (`SQUAD`).
+- **Check:** not yet checked.
+- **Status:** holds (its WP missing from the sum is R1).
 
-      - **Production:** the WP of every merc's work in a week, home Jobs and quests alike. A merc on a quest produces too: its combat skill is its WP that week. What a merc does does not matter for balancing; the designer, verbatim: "it doesnt matter for balancing at all. When balancing, all we care is a weekly input/output as principle. the production is merc WP all summed up. doesnt matter what the merc does, quest etc." So production is every merc's WP summed, one week in, one week out. And that WP is with the target Effectiveness in it; the designer, verbatim: "this "merc WP" already includes the target effectiveness". The WP a week is the tunable the balancer works out by math; the designer, verbatim: "Thrall is mathed later after we finish merc, but in general its the same formula. we havent got to the point where we want to assign how much WP we want to give each merc/WP after level one. all we settle is the key principle of production, consumption, and WP/week. This WP / week number is the TUNABLE that balancer will have to figure out with math."
-      - **Consumption:** the WP of everything used up each week, recurring: goods drawn by needs, and gold spent on upkeep (wages and the like), valued in WP. **All of it is WP converted into something**, goods and work alike; the designer, verbatim: "Consumption are ALL WP. so for example, say one of morale buildings  (entertainer) has an eintertainer slots. THAT is counted as WP. it is a DIRECT CONVERSION from WP to Morale. goods consumption work similarly, it s a CONVERSION from WP to morale. so everything is WP." So a merc staffing a need building (the Common Room's Entertainer) is consumption: its WP turns straight into Morale. A good drawn by a need is the same conversion, the WP stored in the good turned into Morale. Listing consumption means listing every conversion of WP, never sorting it by goods against gold. **Toggle inputs are not consumption**; the designer, verbatim: "toggle inputs, for example, are NOT consumptions. they are just effectiveness boost -- the "goods cost" is already folded into making them provide less EFFECTIVE effectivenses (eg say the tooltip says 25%, its probably actually 15%)". A toggle counts only on the production side, at its effective Effectiveness. "same with battle items." (the designer, verbatim): a quest's pay already carries the battle items it uses (the quest pay example above), so they net out inside the quest and are not consumption. "same with injury treamtent" (verbatim): the injury's cost is in the quest's pay too. **The rule behind all three: "do NOT double count wp"** (the designer, verbatim). A WP cost already folded into one number (a toggle's drain into its effective Effectiveness, battle items and injuries into the quest's pay) is never counted again as consumption.
+**R10. Producers are what the goods need, never what is left over;** the worker places bought follow from the goods (D-1069 point 4).
+- Designer: "at level 6 only two producers seems extreme?" (2026-11-18); "bought worker places: pls see my guide earlier." (D-1069).
+- **Reads:** the tier peaks: each building's producers = its goods' work / the merc WP.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): reads the Morale goods short of the squad's WP (audit A miss 2).
 
-        **The consumption types.** The designer, verbatim: "so firs type of consumption is just MORALE. thats it. then morale consumption can be in several forms. Wage and Decay are toher types of consumptions. TERROR is another ocnsumption, but likely you can fold together with MORALE or just morale wiht a multiplier."
-        1. **Morale**, in several forms: the goods the needs draw, the need buildings' staff, any other conversion of WP into Morale.
-        2. **Wages.**
-        3. **Decay** of the goods and gold held.
-        4. **Terror** (the thralls), folded into Morale or as Morale × a multiplier.
-        5. **Prestige.** The designer, verbatim: "yes. Prestige is CONSUMPTION. for example, the library staff is the prestige consumption for early game." Prestige is held, recomputed each week from the WP staffed in Prestige buildings, and what is bought holds it; so staffing them is WP turned into Prestige every week to keep what is bought switched on. The purchase itself and the next rung are progression.
+**R11. No Morale staff until the bought place (0 at Lv 6); Prestige staff are capped by the 9 places** (D-1017).
+- Designer: "i think moralse staff should still be 0 there." (2026-11-18).
+- **Reads:** `MORALE_STAFF` 0 to Lv 7, then 2 / 5 / 7 at Lv 11 / 16 / 21; `PRESTIGE_STAFF` 1 / 2 / 4 / 6 / 9 at Lv 2 / 6 / 11 / 16 / 21.
+- **Check:** `places`.
+- **Status:** holds.
 
-        Not consumption, because they are counted elsewhere or are not weekly: toggle inputs, battle items, injury treatment, recipe inputs, one-time purchases, exchanges (Market, Supply), the weekly events (one-week noise, no permanent loss), training, the Forge and the Warden's conversion (WP into lasting gains: progression). The service Jobs (the designer, verbatim: "yes broker is just converting WP to gold, its production. Recruiter is progression yes. Trader is likely progression too. Trainer is progression."): the Broker is production; the Recruiter, the Trader and the Trainers are progression.
-      - **Progression = production − consumption.** It is what the player can put into one-time purchases and lasting gains: upgrades, rooms, research, the next Prestige rung, saving toward a bigger buy. One-time purchases are not consumption.
-      - **Example, quest pay worked out from WP** (a corollary, not a principle; the designer: "This is NOT a principle. this is corollary of the principle where everything is mathed out from WP."). The designer, verbatim: "the quest pay should be: size (number of people) times people's WP only. the "difficulty" and "star bonuses" are levers we can adjust. For example, say a difficulty means its likely to get injured. Injured is ONE missing week of WP plus the injury cost, so thats the "extra budget" it has. Similarly, if the quest requires battle items, the battle item "provides" the extra gold." (Now: stars are retired, D-1019; the levers are difficulty and the War Room's Effectiveness.) So a quest pays its squad's WP for the time away; each lever on top (difficulty, stars) adds exactly the expected cost it brings: the chance of an injury × (one week of that merc's WP + the injury's cost), the battle items it uses up at their value. Every other number is worked out from WP the same way.
-      - **The balance holds progression on a target** (the WP a week left for progress, by band). Too high and things feel cheap; too low and no progress is made; held on target, shortages and close calls come from running near it.
-   3. **The production table: WP a week a merc, by threshold level.** The designer, 2026-11-18, verbatim:
-      > "next, we have this table. initially at level 1, merc has 1 WP, and 0 effectiveness. We can simplify this table for now, it has rows from level 1 to level 21. each row should indicate what the target effectiveness is. Now having that many is going to be very confusing, so we use THRESHOLDING instead. I suggest the thresholds we set at level 1, level 6, level 11, level 16, and level 21, corresponding to T1, T2, T3, T4, and ENDGAME. for level 1, we set the BASE wp / week / merc as 1, and 0 effectiveness. Here, we have two tunables; first is the increment of wp per level, and second is what effectiveness do we want to aim for level 6, 11, 16, and 21. this is the effective "effectiveness". for example, say you put 20% in elvel 6. level 6 is the point where we jump from T1 -> T2, in other word, its an example point where one can say finish 80% of T1's upgrades (this 80% number is a tunable). That means we can achieve this 20% by having Tier 1 upgrade for work yard for example to give 20% effectiveness. for level 11, say we want to have effectiveness at 50%. we can do it by having the T2 upgrade provide another 10% effectiveness, and a TOGGLEABLE that gives another extra EFFECTIVE 20% (the real number should be a bit higher because it drains resource, which drains effectiveness a bit that should be mathed)."
+**R12. Morale (and Captive) buildings have no toggles;** they run at the row's Effectiveness less the toggles' share, and their staff's Morale WP is read there. Prestige buildings run the full row; the Arsenal and the Forge keep their own Effectiveness.
+- Designer: "morale buildings should not have toggles, and instead, just calc their mathing accordingly. this is fine because morale is basically "independent" of other maths." (2026-11-19).
+- **Reads:** every row's "Morale buildings' Effectiveness" (10 / 25 / 50 / 105% at Lv 6 / 11 / 16 / 21).
+- **Check:** not yet checked.
+- **Status:** holds; whether production counts these staff at the lower Effectiveness is open (section 6).
 
-      - **Rows only at the thresholds:** Lv 1 (T1), 6 (T2), 11 (T3), 16 (T4), 21 (endgame). Lv 1 is fixed: 1 WP a week, 0% Effectiveness.
-        - **A threshold row is the PEAK of its tier, not the next tier's start.** The designer, verbatim: "6 is basically stil "T1", its Peak of T1. so meaning for 11 its still T2 and hence squad is likely still 2 not 3." Lv 1 starts T1; Lv 6, 11, 16 and 21 are the peaks of T1, T2, T3 and T4; a tier's goods, places and unlocks (the squad of 3 with T3) open the level after.
-      - **Merc WP at a threshold** = (1 + increment × (level − 1)) × (1 + target Effectiveness).
-      - **The tunables:** the WP increment a level; the target Effectiveness at Lv 6, 11, 16, 21 (the effective Effectiveness, after what toggles drain); the share of the previous tier's upgrades done at each threshold (the example: 80% of T1's at Lv 6).
-      - **Each target Effectiveness is then built from the tier's sources:** upgrades (e.g. a T1 Work Yard upgrade's 20%) and toggles. A toggle's listed Effectiveness is set above its effective share, by the math of what its inputs drain. (Now: the split is the designer's 2026-11-18 one, section 0; a tier step is +10%; a toggle shows twice its net, D-1024.)
-      - **What in the table is tunable** (Claude's answer to the designer's second test; the designer: "ok good"). Tunable: the WP increment a level, and the target Effectiveness at Lv 6, 11, 16, 21. Fixed: Lv 1 (1 WP, 0%) and the threshold levels with their tiers. Derived, never set: the base WP at each threshold (1 + increment × (level − 1)) and the merc WP a week (base × (1 + target Effectiveness)). Outside the table: the share of the last tier's upgrades done at each threshold is tunable; how a target splits between upgrades, toggles and relics is the balancer's, summing to the target; a toggle's listed Effectiveness is derived from its effective share and its drain.
-      - **The old spine (section 5) is replaced by this table.** It held one expected Effectiveness by band (10 / 25 / 40 / 50%, the relic 0 / 0 / 5 / 5) on D-0300's band levels, as a check on the numbers in the code, nothing derived from it. Its relic share started at T3 although the building relic slot opens at T2, and its 5% sat far under the code's +15% cap.
-      - **Example, relics** (Claude's answer to the designer's test, "with this principle, where does relic goes in balancing?"; the designer: "Correct."): a relic is a source of Effectiveness, so it takes a share of a threshold's target Effectiveness, never sits on top of it (at Lv 11 the 50% might split upgrade 10%, toggle 20%, the relics expected by then 10%; now ruled: steps 20, toggle 25, relics 5). Getting one is progression, and its value is the WP it adds for the weeks it is held (+5% on a merc making 9 WP is 0.45 WP a week). A combat relic is valued the same way through the quest's costs: the expected injury WP and injury cost it saves.
-   **Balancing production, consumption, and growth** (the designer, 2026-11-18; Claude laid out today's game and E-0374's attempt, where production and consumption were never summed against each other and progression was a flat share). The designer, verbatim: "yup thats the issue. so the keyt unable here is how much progression do we want to give."
-      - **The key tunable is how much progression the game gives:** production − consumption, the WP a week left for progress at each threshold. The production table and the consumption follow from it.
-      - **Lv 1 gives no progression; Lv 2 is a row of its own.** The designer, verbatim: "at level 1, progression WP should be 0. do you know why?" and, on Claude's answer (the T1 needs take the whole 1 WP; progress then comes from levelling and the starting stock): "yes, because intiially we want pressure on them, and that the pressure is immediatley eased on elvel 2. so we should have a level 2 row in tah table instead." So the table's rows are Lv 1 (progression 0: the pressure), Lv 2 (the pressure eased at once), then 6 / 11 / 16 / 21.
-      - **No progression share: consumption = production at each level.** The designer, verbatim: "ok i think do this isntead. we DONT want progression share -- we want consumption = production on each level. th ereason is because these are actually "one level higher". so in practice, player consuption will be at the level one below it, and the "gap" will be their progression share." So the table sets consumption equal to production at every row; a merc at level L makes P(L) but consumes the level below's, P(L − 1), and progression is the gap, P(L) − P(L − 1): one level's growth (the increment and the Effectiveness gained). At Lv 1 there is no level below, so the gap is 0 (the pressure); at Lv 2 it is the first level's growth (the pressure eased).
-        The designer, on the table so built: "yup thats what we aim for."
-      - **The next key tunable: the proportion between the consumption types.** The designer, verbatim: "Alright, next, is another key tunable: What is the PROPORTION between the different types of consumption varieties. for level 1, its just going to be 100% morale. to simplify balancing, lets just ignore wages and decay, theyre minor values. in that way, tell me what are the consumption varieties we have". So each row's consumption is split between the types by a proportion the balancer sets; Lv 1 is 100% Morale; wages and decay are left out of the balance as minor.
-        Claude listed Morale, Prestige and Terror; the designer, verbatim: "didnt i tell you morale and prestige are combined? theyre the same, morale for merc, terror for thralls?" Read as: Morale and Terror are one type (Morale for mercs, Terror for thralls), so **the consumption types to proportion are two: Morale/Terror and Prestige.**
-      - **Target completeness: a type's budget is split over the share of its kinds a tier needs done.** The designer, verbatim (correcting Claude's per-point price for an Entertainer): "a bit incorrect. i told you earlier right we have this number the "target completeness", for each tier. This is the "how much of maximum if we do all the previous tier morale stuffs we need to complete to advance to next tier". so for example, if we set this to 50% in T1 for morale (this % is different for each tier combination with morale/prestige), that means the consumption WP allocated to that (say 10 wp is allocated to morale), are equally dividied into HALF Of the morale types (therse 7 morale types), so meaning each morale type gets a budget of around 3 WP. then if at that tier we have 4 consumables and 1 worker, youll have to divide between them -- probably this is a balancing "failure" here because 1 worker there already produces more than 3 WP, so meaning something has to be adjusted (either the budget increase, or we remove the woerker, or we remove the consumables)."
-        - **Target completeness** (a tunable, one per tier and per type, Morale or Prestige): the share of everything a tier offers that must be done to advance to the next.
-        - **A kind's budget** = the type's consumption WP ÷ (completeness × the number of kinds). Morale: 10 WP at 50% over 7 kinds = 10 ÷ 3.5 ≈ 3 WP a kind.
-        - **Inside a kind, the budget is split between what the tier offers there:** its consumables and its workers.
-        - **A worker that alone makes more than its kind's budget is a balancing failure:** raise the budget, remove the worker, or remove the consumables.
-      - **Prestige is per company, not per merc.** The designer, verbatim (after Claude's worked Prestige-toggle example, which took the Prestige share per merc and multiplied by 20 mercs): "now i think there is a KEY gap here for prestige. Prestige is NOT consumption per week per merc. its PER company." So Morale is a per-merc consumption (every merc draws its needs), while Prestige is one company-wide consumption (the Prestige buildings' staff and toggles serve the whole company), and it is not scaled by the headcount.
-        The designer, verbatim: "so somewhere you have to multiply/divide it by the expected MANPOWER at that level." So the table carries the **expected manpower** at each level: the company's production and consumption are manpower × merc WP; Morale is the per-merc Morale WP × manpower; Prestige is the company's WP, and a merc's share of it is that ÷ manpower.
-        The designer, verbatim: "its the same for the morale-providing worker slots, its not consumption per merc". So the need buildings' staff (Server, Barkeep, Attendant, Launderer, Doctor, Entertainer) are a company consumption too, like Prestige; **only the goods the needs draw are per merc.**
-      - **This table is the key to every other number.** The designer, verbatim (on the table with the expected manpower, the company WP and the Morale / Prestige split by level): "you undersatnd this table is KEY to balancing the rest right? including "how much prestige shoudl the next prestige tier unlock be, and how much manpower it unlocks"?" So the Prestige ladder is derived from it: a rung's Prestige is what the company's Prestige WP at that level holds, and the manpower the rungs give is what takes the company from one row's expected manpower to the next.
-        The designer, on Claude's expected manpower (3 / 5 / 10 / 15 / 20 / 25): "21 expected manpwoer is 30."
-        Then: "the manpower should be smoother btw". So the expected manpower climbs at an even pace from the 3 starters to 30 at Lv 21 (about 1.35 a level), not in uneven steps. (Now: 33 at Lv 21, the designer's later split; the key table.)
-      - **A Prestige toggle counts per company.** The designer asked: "question: for prestige toggleables, do they count per merc or per company?" Claude: per company, inside its building's share of the company's Prestige budget, its inputs following that building's staff, not the headcount. The designer: "good."
-      - **The table is completed for every level.** The designer, verbatim: "pls remember that you HAVE to make this table more complete (i.e., list everything), only listing 1, 6, 11, 16, 21, is the first step of balancing." The threshold rows are the first step; a pass then lists every level from 1 to 21, each row with every column (merc WP, progression, manpower, company WP, the Morale / Prestige split and the kinds' budgets).
-      - **When to adjust, and which number.** The designer, verbatim: "yes: if a slot doesnt fit budget, or if nubmer looks completely off. if that happens, how do you decide which number to adjust?" Then, on Claude's answer (the smallest, least disturbing change): "i think instead you should figure out not with "which one is easiest" but "which one is most correct". for example, say somehow you cause consumption of linen to only be 0.01 per week, which is not possible. how do you fix?" Claude: trace the chain and find the number wrong by its own meaning; a draw in units = the good's budget in WP ÷ the WP a unit is worth; the budget comes from the table and is right by construction, so the wrong number is the unit's size (a unit is an arbitrary size): make a unit of linen smaller (its makers yield more units a WP, recipes ask more units), so the same budget draws about one a week and nothing else moves. The designer: "correct."
-        - **The indicator:** a slot that does not fit its budget, or a number that looks completely off.
-        - **The fix:** the MOST CORRECT number, never the easiest: trace the derivation back and change the number that is wrong by its own meaning, leaving the numbers that are right.
-      - **What is still to balance, and how** (the designer, on Claude's list of what the method decides and what it does not yet; verbatim): "level against time is correct, -- progression speed. this should be a NUMBER too and adjusting this should adjust the FIXED, ONE TIME COST of stuffs. the "how many weeks of progression ..." depends on this. Thralls has an added cost: it requires a full time thrall master, which is part of their "per thrall consumed WP". you can group it in morale if needed. their consumption is balanced with this in mind, othewrise same rules. Gold is mainly progression so thats minor. wages and decay are also minor can ignore i think -- once this starts distirbuing actual game balance (ie when you math != when you actually bench with playtest), you can start reducing the fraction of morale/prestige in consumption and add a miscelanous consupmtion. but until then, don't do that. Combat side, for this purpose of balancing, should just be maknig sure the goal they produce is proportional to the "WP" spent on it. Quest is basically a "WP multiplier" that serves as the main driver for progress -- its one of the key reasons why we can have production = consumption throughout. the "surplus" is used for progress. captives, relics, droppables are all just valued in gold, which in turn is valued in WP, so it can be "deducted" form the quest reward balance that drop it for example. research is progress?? do you need guide how to balance goods wp value?"
-        - **Progression speed is a number** (a tunable): the weeks a merc spends at each level. It sets the fixed, one-time costs: a purchase costs a number of weeks of progression, and that number follows the progression speed. (Now superseded by the designer's "you SHOULD NOT decide number of weeks": the tunable is purchases a week, 2 / 1.5 / 1 / ½, and weeks a level are derived; below, "Designing time".)
-        - **Designing time** (2026-11-18, the designer stopped the quick pass to design it first). The designer, verbatim: "balancer: we havent designed time isnt it? so meaning the balancer has no idea how to price building costs, research costs, and in general has to idea how to price the progress items?" … "if thats the case, turn off the balancer and we should design this first."
-          - **What pays for progress.** The designer, verbatim: "WP pays for progress from quest surplus and other "side incomes", e.g., request boards, relic requests." The progress pool is the quests' surplus (the budget above the squad's own WP) plus the side incomes' surplus (the request board, relic requests); the key table's level gap is NOT a progress pool (production = consumption at each level).
-          - **Pricing by purchases a week, never by weeks.** The designer, verbatim: "in general, the rule of thumb for pricing stuffs is that for early tiers (up to and including T2), TOTAL PRICE (gold cost + goods cost, if any) of any research option plus its building cost, if building shoudl be <= this progress WP. so that way, you can BUY one progress per week. number of weeks should just be proportional to the number of upgrades you need to buy. so you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week" in that table. for example, at T1 and T2 it can be one or two. For T3, it can be (1/2) or (1/3) (means need two weeks of sving before upgrading), etc." So the tunable is **purchases a week** by tier (a row of the key table), and a purchase's total price (gold + goods, a research option plus its building if it has one) = the progress WP a week ÷ purchases a week at the level it unlocks. Weeks a level is not set: it follows from how many purchases a level needs.
-          - **Progress keeps its share.** The designer, verbatim: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same". Progress WP a week is a set share of the company's week (a tunable, 25%); the weekly quest's expected surplus is one part (it pays a squad of 2-3 while the company grows to 33, so its share falls), and the side incomes were first derived as the rest (now: pegged at ½ the quest surplus, below; 25% is only a check target, the table's "Multiplier the target needs"). The side incomes are the Contracts Office board (Supply, merc loans, Captive and Relic buyers; only the premium above value counts). The designer, verbatim: "side income should NEVER exceed quest surplus." and "the share can fluctuate a bit", then "for now peg side income to be half or a third of quest surplus." (pegged at half). The designer on the nightmare's odds, verbatim: "nightmare odds should be fixed is all" and "when mercs are all "fitting optimized mercs" with full items it should reach 80-90%": its multiplier stays 2.5×; its odds with the balanced pack rise to ~60 (section 6), matched 80-90. The peg prices the board: "this "peg" number (eg say the peg is 1.5x of quests) should be how you derive what is the multiplier for good request prices, mercenary borrowing prices, etc." (the table in balance-numbers.md).
-          - **Effectiveness to revisit.** The designer, verbatim: "(also i just rmb, we NEVER discussed effectiveness starting point breakdown. we should revisit)". (Now discussed and ruled, 2026-11-18/19: section 0 and balance-numbers.md "The target split over the sources"; traits are out.)
-        - **Thralls:** the same rules, plus a full-time Thrall master, part of each thrall's consumed WP (it may be grouped in Morale); their consumption is balanced with it in.
-        - **Gold is mainly progression**, so minor here.
-        - **Wages and decay are ignored** (in the table; the balancer keeps them small in the engine). Only when the math and the bench or playtest disagree because of them, the Morale / Prestige fractions of consumption are cut and a miscellaneous consumption is added; not before.
-        - **Combat:** the reward a quest produces is proportional to the WP spent on it.
-        - **Quests are a WP multiplier, the main driver of progress:** that is why production = consumption can hold throughout; the quests' surplus is what goes to progress.
-        - **Captives, relics and drops are valued in gold, and gold in WP,** so a drop's value is deducted from the reward of the quest that drops it.
-        - **Research is progress** (a one-time cost).
-        - **The WP to gold rate is a key tunable.** The designer, verbatim: "a key tunable is that you must decide what is the conversion rate from WP -> gold. 10? 100?" The balancer decides it; every gold number is a WP number times it.
-      - **Balancing goods' WP value** (the designer teaching, 2026-11-18). A good is worth the WP of its inputs plus the work that makes it; recipe inputs ride inside the good, never counted again.
-        - **Every recipe is equally effective; no "cheapest recipe".** The designer, verbatim: "cheapest recipe notion shouldnt exist. all recipes should be equally effective. if the ingredients are cheaper, then it should "produce less"." A good has one WP value whatever recipe makes it; a recipe with cheaper ingredients yields fewer units for the same work, so every recipe turns the same work into the same WP. (Supersedes the "cheapest source" reading of D-0800.)
-        - **The formula, checked on a subset** (Claude, the designer: "ok i think looks good."): a gathered unit is 1 WP of work; a made good is its inputs (one unit each unless the recipe says more) plus 1 WP of work, at its dearest recipe, so every recipe has work in it and a cheaper one makes fewer units; a need good's draw = its kind's goods budget a merc a week ÷ its value, and a draw far off one a week (feast and sweets at 0.15) means the unit is too big: the recipe amounts are fixed, not the budget.
-        - **A production bonus a step.** The designer, verbatim: "just add a small "production bonus) for reach production (eg 5%/10%), e.g., for flax its 2.1 instead of 2 for example. for higher tier things like gems for exmaple you can just make its base value higher if needed, but yea thats balancer stuff." Each production step multiplies its value by (1 + the bonus): linen from flax is (1 + 1) × 1.05 = 2.1, not 2. A raw good of a higher tier (gems) may get a higher base value; both are the balancer's numbers.
-      - **Manpower allocation** (the designer, verbatim, the last thing the balancer needs before it can run): "after this, last balancer needing thing is: manpower allocation i n order to calculate the morale vs prestige consumption. fo rexample, for T6, how many prestige buildsing do we expect? one, or two? how many are there, eight? does that mean the prestige completion % for level 6 is 25%? how many manpower in t6? so 2 allocated there? things like that. this is PARTICULARLY IMPORTANT for morale because morale i think unlocks worker slots too right, most buildings? and i dont think you have enough manpower to fillt hem all." The key table's manpower is split by level over its uses (the squad, producers, Morale staff, Prestige staff, the service Jobs); the Prestige and Morale completeness follow from the staff the split affords (Lv 6: 2 Prestige workers of 8 buildings = 25%), never set apart from it.
-        - **Producers are what the goods need, never what is left over.** Claude's first split put 2 producers at Lv 6; the designer: "at level 6 only two producers seems extreme?" Producers = (Morale goods WP − the squad's quest WP spent on goods) ÷ merc WP; the service Jobs come out of the progression gap.
-        - **No Morale staff at Lv 6.** The designer, verbatim: "i think moralse staff should still be 0 there." Lv 6 (10 manpower at 7.2 WP then; now 11 at 6.60, producers 7, the key table): Prestige staff 2 (14.4), Morale staff 0, the squad 2 (14.4) and producers 6 (43.2) cover the 57.6 of Morale goods.
-        - **The baseline table** is in [balance-numbers.md](balance-numbers.md) "Root targets" (designer: "ok thats a good baseline. pls save and record."); its notes hold the rulings that shaped it (a threshold row is its tier's peak; Effectiveness 0 / 0 / 10 / 50 / 120 / 250%, the designer's 2026-11-18 split; the splits at Lv 16 and 21; Prestige places 9, D-1017; Morale completeness a target).
-      - **Reminders before balancing** (the designer, verbatim): "(1) remember goods can be "tiered up" yea? so they should be balanced together for the upper tiers. for example, say you have budget of 10 WP for T2 goods. it should also COUNT the T1 goods because they can be "tiered up" to T2. and make sure not to double count. (2) for balancing combat, u try first, similar principles we want to math it. pls separate balancing REWARD and COMBAT BALANCE -- reward is part of this WP callculation. quests should naturally have MULTIPLIER (eg 2x) making them the extra "oomph" you get. (3) for consumables etc, do put some gold values on them, we/i can rebalance them later. just attach the gold value in the item ui so i can tell u if its too high/low from when i play the game. (4) any other thing you are still unsure how to balance from these guide/lessons?"
-        - **Tiered-up goods share the upper tier's budget.** A lower-tier good raised to tier T on its spending bar is a tier-T option: a tier's goods budget is spread over its own goods AND the lower goods that can be tiered up to it, each WP counted once (a tiered-up T1 good's draw sits in T2's budget, not also in T1's).
-        - **Reward and combat balance are two passes.** Reward is part of the WP calculation: a quest pays the WP the squad spends on it times a quest multiplier (e.g. 2×), the extra "oomph" that drives progress. Combat balance (odds, difficulty, injuries) is separate, also mathed first by the balancer.
-        - **Consumables get gold values now,** shown in the item UI, so the designer can call them too high or too low in play; they are rebalanced later.
-      - **Everything that can be computed from the table is computed, never asked.** The designer, verbatim: "morale to level should be computed from the table. why do you even ask this? - same for prestige rungs, etc. no thrall count -- thralls should work by PEGGING them to merc. they are merc alternative." Morale points to the level they support, each Prestige rung's price and the manpower it grants, and the like are derived from the key table. Thralls get no count of their own: a thrall is a merc alternative, pegged to a merc (its work, consumption and manpower read off a merc's at the same level, Terror for Morale, plus the Thrall master).
-      - **Principles from the Effectiveness design** (2026-11-18, the designer on Claude's toggle examples: "ok yup that sounds correct. saven and record esp. the principles."):
-        1. **A row's Effectiveness target counts NET, effective Effectiveness:** what the player keeps after a source's upkeep. A source with an upkeep shows its gross, and the split counts its net (D-1024: a toggle shows +50%, draws goods worth 25% of W, counts 25).
-        2. **An upkeep that buys Effectiveness is priced on base WP (W), never × the Effectiveness.** A source adds x × W because Effectiveness sources add up, so its cost must scale the same way. Otherwise the cost outgrows the gain as Effectiveness climbs, and the source stops paying (at ½ × W × E, a toggle eats more than it adds from T3).
-        3. **A row's target is split over named sources, each with a size a step, a count a tier and an opening tier.** What opens when (a relic slot, a toggle step) is derived from that split, never set apart from it ("relic slot opening in tier should be DERIVED from the effectiveness table.").
-        4. **One control for one kind of thing.** A toggle's upgrade is the Needs goods' −/+ spending level, each step locked behind an upgrade (D-1023).
-        5. **Only what the company owns counts toward the target.** A trait that nets to zero across a company stays out ("traits should not be in the table."); endless sinks come last, in T4 only ("gold levels should only appear in T4.").
-        6. **Morale and Prestige ARE WP; there is no rate.** The designer, verbatim (2026-11-19, on Claude's "WP → Morale ×40, from staff ×0.4" and a proposed ×10): "are you dumb? didnt we go through this? morale is WP. it doesnt matter if its from staff directly or from goods, which is also WP from goods who are made by staff???" A Morale point is a WP spent on Morale, whether as a staff's work or as goods (themselves staff's work); a Prestige point is a WP staffed in Prestige, likewise. The key table's Morale WP and Prestige WP are the numbers; the Morale a level needs, the rungs and the Prestige a purchase holds read them directly. Only gold has a rate (10 a WP).
-      - **Quest reward balancing** (the designer teaching, 2026-11-18; the combat part and battle items are Claude's to work out later, the same way: "the combat part / battle item u should do it yourself later / figure out the concepts like this yourself"). The designer, verbatim: "so the concept is this. we still awnt like current system, quest should stil SHOW what it rewards are. the only question is what is the BUDGET for it." A quest keeps showing its concrete rewards as today; the balance sets only the reward's BUDGET in WP, and the shown rewards (gold, goods, relics, captives at their values) fill it.
-        - **Time and progress, what is settled** (Claude's close of the time design, 2026-11-18; the designer: "ok once you write all these, make sure nothing else is missing or left undecided on this"). Everything below is in `tools/balance-table.mjs` and balance-numbers.md:
-          - **The pool.** Progress WP a week = the weekly quest's expected surplus + the side incomes (pegged at ½ of it). The level gap is not a pool.
-          - **The weekly quest.** One quest a week: the one with the best expected surplus among those the company can pack for. That is medium in T1-T2, hard from T3, nightmare from T4 (at 60%).
-          - **Losses.** A loss pays 0 in the table (KISS). The engine pays a failed quest by nodes passed, so the table is slightly conservative.
-          - **A purchase.** Any one-time buy: a research option plus its building (if it has one), a building's upgrade or tier step, a room or bed (manpower growth is bought as housing; recruits come from tickets), a Forge upgrade. Its TOTAL price (gold + goods at their values, at 10 gold a WP) = progress WP a week ÷ purchases a week at its TIER's middle level, one price a tier (designer, verbatim: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3."; T1 Lv 3, T2 9, T3 14, T4 19): T1 32 gold, T2 166, T3 1,057, T4 6,191 (with 2 / 1.5 / 1 / ½ purchases a week and the Arsenal's discount; were 32 / 253 / 2,164 / 9,342, and 33 / 261 / 2,029 / 8,621 before the 2026-11-18 Effectiveness row). The goods are part of that price, never on top (designer, verbatim: "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)"). **The opening is smoothed by the starting stock** (designer, verbatim: "the level 1/2 part should be smoothed out by starting stock/gold"): below the T1 middle, progress a week falls short of two T1 purchases a week (Lv 1: 1.2 of 6.4 WP, Lv 2: 4.2); the starting gold and goods are DERIVED as that shortfall over the weeks spent at Lv 1 and 2 (weeks from the purchases those levels open): about 5.2 WP a week at Lv 1 and 2.2 at Lv 2, so at the derived weeks a level (about 5 a level in T1 by the even spread, balance-numbers.md "Weeks a level") it is about 37 WP (about 370 gold in gold and goods), on top of the opening rations; the balancer may give Lv 1 fewer weeks so the early pressure eases quickly.
-          - **Purchases a week** (tunable): 2 / 1.5 / 1 / ½ in T1-T4. **Game length is not a target** (designer, 2026-11-19, verbatim: "game length is fine", "longer better as long as progress i amde", "that was the old AI who set it. length of game ISNT a target.", "no that 417 purchases thing is wrong."; D-1032): the purchases are counted from the tree, need items and servings included, and the weeks are only derived. How the tunable was reached: The designer, verbatim (2026-11-19, on the tree's 417 purchases (Morale portions excluded) taking ~570 weeks at the first set): "change game length to 1 / 1 / 1 / (1/2)." (~420 weeks), then "ok try 2 / 1.5 / 1 / 0.5." Before it: 2 / 1 / ½ / ⅓, from the designer's ranges "one or two" for T1-T2 and "(1/2) or (1/3)" for T3.
-          - **Weeks a level are derived, never set.** Weeks at a level = the purchases that level opens ÷ purchases a week. The count comes from the content: every unlock placed at its level. The XP to the next level, merc and skill, is then derived so a merc levels at that pace (quest XP + work XP a week × weeks at the level).
-          - **The gold split of a purchase** (gold vs goods): Claude's, per item, the total fixed by the rule.
-          - **Not a purchase:**
-            - the endless gold levels (T4 only, +10% each; their ladder in balance-numbers.md "Gold levels");
-            - the Prestige rungs (Prestige held, derived from Prestige WP);
-            - goods bought at the Market (an exchange).
-          - **The side incomes** are the Contracts Office's premiums (the table derives S per offer, the Supply bundle at 1.5×, the loan fee in merc weeks, the Relic and Captive premium), scaled by the office's Effectiveness (D-1019).
-          - **The Effectiveness design** (was open here; now ruled, below and in section 0): gold levels give 30% at Lv 21, three levels.
-          - **The Effectiveness split** (2026-11-18, the designer on Claude's first split at Lv 1 / 6 / 11 / 16 / 21):
-            - **Gold levels open only in T4.** The designer, verbatim: "(1) gold levels should only appear in T4." T1-T3 targets come from the capped sources alone.
-            - **Traits are out of the split.** The designer, verbatim: "traits should not be in the table." A worker's trait stays a per-worker ±, never counted toward a row's target.
-            - **The relic's Effectiveness comes from two slots.** The designer, verbatim: "so this effectivenss from relic comes from two places: building relic and merc equip relic." The split's relic column is the building slot plus the worker's room or cell relic, through its Job skill (D-1022 removed the equipped slot and folded its bonus into the room and cell relic: "so basically fold them together").
-            - **When a relic slot opens is derived.** The designer, verbatim: "relic slot opening in tier should be DERIVED from the effectiveness table." A slot (building, room, cell) opens at the tier whose row needs its share of the target.
-            - **The target and its split by source** (verbatim in balance-numbers.md, "The target split over the sources"): Effectiveness 10 / 50 / 120 / 250% at Lv 6 / 11 / 16 / 21. Tier steps +10% each, T1 to T4; one toggle a tier from T2, each upgraded every tier (+25 / 35 / 45%); relics, building + room, 5 / 20 / 45%; gold levels 30% at Lv 21. The key table is regenerated.
-            - **A toggle's upgrade is a −/+ spending level; a gold level is +10%** (D-1023). The designer, verbatim: "the upgrade for running toggle should use the same UI / system as the goods, i.e., a "+" "-" for each, and each is locked behind an upgrade. gold upgrades should be +10% each."
-        - **The War Room's Effectiveness raises the reward budget** (2026-11-18). The designer, verbatim: "war room effectiveness should be change to nicrease the reward budget instead -- as usual the value for things should be derived." Derived (Claude): the War Room is the squad's building, so its Effectiveness is the squad's Effectiveness; the budget reads mercs × BASE WP × (1 + the War Room's Effectiveness), and the War Room's target is the key table's Effectiveness row like any building's (its tier steps, gold levels and relic its sources; no toggles then, now one a tier of quest supplies, D-1026). The table's numbers do not move (merc WP at the row already holds the target), nothing is counted twice (the squad's WP never took a production building's Effectiveness), and a company that neglects the War Room earns quests at base WP. Replaces the Effectiveness-to-star-odds mapping (`P.quest.warRoomEffPerStep`, D-0639).
-        - **The Contracts Office the same.** The designer, verbatim: "same with contract office, effectiveness should incraese reward budget too. ok both tables look ok, i think i can work with that". The office's Effectiveness (its target the key table's row; tier steps, gold levels, relic, and its toggles, D-1026) scales the side-income budget: each offer's surplus S × (1 + the office's Effectiveness) ÷ (1 + the row's target), so an office at its target pays the table's S (balance-numbers.md, the office table). Replaces the Broker-output pay factor (`P.contracts.payPerWp`, `payCap`); the Broker keeps its WP-to-gold work. "Both tables" (progress a week with purchases a week, and the office's prices from the peg) are accepted as the working baseline.
-        - **The budget's starting point.** The designer, verbatim: "the starting point first: number of mercs TIMES the WP. the WP depends on threat level?" Budget = the mercs the quest takes × a merc's WP, the WP read from the key table at the level the quest's threat stands for (Claude's reading, to be confirmed), not the squad's own.
-        - **Easy, then medium and up.** The designer, verbatim: "number of mercs TIMES the wp TIMES the quest multiplier boost. for easy quest this is all i think, so for easy its just that. Now for medium+, first, add the extra "cost" by the "average of one battle item". there is another tunable here: how much battle item is consumed." Easy budget = mercs × WP × the quest multiplier. Medium and up add the battle items' cost: the average value of one battle item × the battle items a quest consumes (a tunable).
-        - **Hard and nightmare use the upper-tier items.** The designer, verbatim: "for hard and nightmare, they each should ocnsume at least one of the tier 3 and tier 4 battle item consumables right? the WP for those should be different, i.e., the T3 and T4 battle items should consume mroe wp and hence make the quests more rewarding". A hard quest consumes at least one tier-3 battle item, a nightmare at least one tier-4; those items are worth more WP (their goods' values), so the items' cost in the budget, and the reward, rise with the difficulty.
-        - **The battle items a difficulty is balanced with.** The designer, verbatim: "for medium, we balance with ONE T1 battle item. for hard, two T1/T2 and one T3 battle item. for nightmare, one T3, one T4, and one T1/T2." Medium: one T1 item. Hard: two T1/T2 items and one T3; then "actually hard should be balanced to one T1 and two T3", then "nvm two T1 and one T3 is the way": two T1 and one T3. Nightmare: one T1/T2, one T3 and one T4. Easy: none. Each counts at its item's value.
-        - **A battle item's budget, in merc WP.** The designer, verbatim: "ok lets assume that T1 is budgeted at (1/4 the WP of a merc), T3 item at (1/2 WP of a merc), and T4 item at (1x wp of a merc). give example calcs". At the threat's level: a T1 item ¼ of a merc's WP, a T3 item ½, a T4 item 1×. Then, verbatim: "ok i think the share is too generous then. let's make T1 and T2 share at 1/3 of a merc Wp, T3 at 1x merc WP, and T4 and 3x merc WP." Then: a T1 or T2 item ⅓ of a merc's WP, a T3 item 1×, a T4 item 3×. Now, with the Arsenal's discount in the budget (designer: "if it makes quest reward too low you can increase the T3/T4 WP cost multiplier"): T3 1.3×, T4 4.2× before the discount.
-        - **The items are multiplied too.** The designer, verbatim: "shouldnt the item share be part of the calc? for example, say on medium 6. it has a battle item costing 1/4 of the merc wp right? so the calc should be: (2 x 7.2 + 1/4 * 7.2) x 2.5?" Budget = (mercs × merc WP + the balanced pack's items) × the difficulty's multiplier: the items spent are WP spent on the quest, and the quest multiplies all of it.
-        - **A danger multiplier by difficulty.** The designer, verbatim: "finally, ther is an inherent danger multipleir so the "2x" multiplier for quest should differetn based ond ifficutly. for example, i can set 2x for easy, 3x for medium, 4x for hard, 6x for nightmare as baseline. then we can tune these later." The quest multiplier rises with difficulty: baseline 2× easy, 3× medium, 4× hard, 6× nightmare (tunable) Then, verbatim: "i think realistically should be 2x easy, 2.5 medium, 3x hard, 5x nightmare": the baseline is 2 / 2.5 / 3 / 5×. Then, verbatim: "multiplier should be decreased across the board, try: 2x, 2.25x, 2.5x, and 3x.": the baseline is 2 / 2.25 / 2.5 / 3×. Then: "ok still too high. how about 1.75, 2x, 2.25, and 2.5x?": the baseline is 1.75 / 2 / 2.25 / 2.5×.
-        - **The quest reward budget, in full:** (mercs × the merc WP at the threat's level + the value of the difficulty's balanced pack) × the difficulty's multiplier (1.75 / 2 / 2.25 / 2.5×); the balanced pack (the one quest table, section 6 "Combat odds", holds the multipliers and the packs; the lines above are its source). The rewards a quest shows fill it; drops (captives, relics) count inside it at their value.
-      - **No benchmarking until the numbers are in decent shape.** The designer, verbatim: "also add to notes: NO BENCHMARKING until numbers are in a decent shape. first should be mathing only, then math-based simulations (fast so you can iterate quickly), and only once you are relatively sure the numbers are about correct you can do ONE bench, and its optional." The order: math only; then fast math-based simulations, iterated; then, once the numbers are about right, at most ONE bench, and it is optional.
-      - **Every source of Effectiveness, tabled** (the designer, verbatim: "also i think we need to figure out the effectiveness, i almost forgot. eg where does it come from, what are ALL sources of effectiveness.", then "it should be tabled out too"). The table (every source, its size, where it opens, and its share of the target Effectiveness at each row) is in [balance-numbers.md](balance-numbers.md) "Root targets"; the sources sum to the row's target, the split is the balancer's.
-        - **Unlock and price match the table's timing.** The designer, verbatim: "notes: do put the research options / upgrade locations / pricing apprporpiately with the table. for instance, say for tier step we only want it to be purchased ideally from T3, then it shoudl either unlock on T3 or priced so that T3 players will start to afford ot or both (probably both)." Every research option and upgrade has a level in the table where it should first be bought; it unlocks there, and its price is what a player at that level starts to afford (now: one price a tier from purchases a week), usually both.
+**R13. Morale and Prestige ARE WP; only gold has a rate.** Shown ×10 like gold: 1 WP = 10 gold = 10 Morale = 10 Prestige; the engine stores the shown numbers.
+- Designer: "are you dumb? didnt we go through this? morale is WP. it doesnt matter if its from staff directly or from goods, which is also WP from goods who are made by staff???" (2026-11-19); "a key tunable is that you must decide what is the conversion rate from WP -> gold. 10? 100?" (2026-11-18; 10, Claude's).
+- **Reads:** `POINTS_PER_WP`, `WP_TO_GOLD`.
+- **Check:** not yet checked.
+- **Status:** holds.
 
-   _Items 4 to 7 are the first lesson's chain (a T1 good at 0.2 WP, WP per level from the T2 good): kept as the record of how the method was taught. The key table and section 0 replace its numbers._
-   4. **The balancer sets the targets itself.** The designer, verbatim:
-      > "no proposing target to me isnt the way to balance. instead, its what you should do. Ok here are key things that we want to setup as initial targets. Things like market price, supply request gold, quest gold, are LATER, they should be derived by how valuable gold is. same with wages. you are still missing the concept."
+### 3.2 The tier anchors
 
-      The root targets come first, and only the WP side: the WP a Lv 1 merc makes; the level each tier's needs START (designer: T2 ~Lv 6, T3 ~Lv 11, T5, endgame, Lv 21); the Effectiveness at each start level (designer: 10-15% at Lv 6, ~30% at Lv 11); the WP of one tier-1 good (designer: 0.2, five needs take a Lv 1 merc's whole work) and one tier-2 good (designer: 0.5, "0.7 is too high"); the share of a merc's work left for building, Prestige and toggles (the weekly progress). They are written in [balance-numbers.md](balance-numbers.md) "Root targets".
-   5. **Derive every other number** in a script that takes the targets as inputs and prints the results, so a changed target re-derives at once: WP per level (from the tier-2 good's WP: the spare work at the T3 start level, after tier 1 and the free share, over the tier-2 goods, Entertainment counted apart as an assigned slot); then each higher tier's WP a good the same way; forLevel's Morale steps from the start levels. **The gold side comes LATER and is derived from how valuable gold is:** once the WP chain stands, set what gold is worth (what a week of gold should buy against the company's work), and derive from that the Market price, the Supply and request gold, the quest gold and the wages; none of them is set by hand. Fold in mercs away on quests (their WP is their combat, paid as quest pay; step 3.2) and that W reads the Job skill, not the level.
-   6. **A derived number that feels wrong moves a target, never the number itself** (the designer's example: 0.3 a T2 good "kinda low", so the WP per level goes from 0.5 to 1.0 and the math is redone).
-   7. **Only then measure:** the paper scripts check the existing rows against the derived budget, and the simulation (step 5) checks the derived numbers over the whole game.
+**R14. A threshold row is its tier's peak:** Lv 6 / 11 / 16 / 21 are the peaks of T1-T4; a tier opens the level after (T2 at Lv 7, T3 at 12, T4 at 17).
+- Designer: "6 is basically stil "T1", its Peak of T1." (2026-11-18).
+- **Reads:** `TIER_PEAK`, `TIER_START`.
+- **Check:** not yet checked.
+- **Status:** holds.
 
-   **The designer's worked example (2026-11-18, verbatim):**
-   > "ok here are some initial starting balancing, so you can learn. at level 1: mercs product 1 WP eachright? so with 5 needs, setting eachto 0.2 WP should give immediate pressure. with 0.5 inc per level, it should ease by level 2, and by level 3 it should have spare 1 WP per merc. so id target certain level, e.g., maybe level 6, as the "level theyll start needing T2 needs". at this level, they shold have a surprlus of 5 * 0.5 = 2.5 WP. lets say at lthis point we want the effectivnes to be around 10%-15%. then its actually 3.5 * (1.12) - 1 = around 2.8 WPs. i want them to start needing T3 needs on level 11. Then on 11 its effectivenses ay its 30%. then the WP there is 6 * (1.3) = 7.8. with the 1 wp consumed by T1 goods, they have spare 6.8 WP for all T2 needs. T2 has roughly 21 needs (u need to calc for entertainmetn separately since its a n assigned slot), so if we divide 6.8 WP / 19 = 0.3 WP per T2 goods. now at this point i look at this 0.3, thinking "its kinda low". so i adjust the 0.5 per level to maybe 1.0 per level and redo the mathing"
+**R15. The middle-level anchor: a per-tier number is read at the tier's middle row, Lv 3 / 9 / 14 / 19** (a tier's one price, an item's size, a battle item's value).
+- Designer: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3." (2026-11-18); "didnt we mention we are balancing on the AVERAGE? i.e., T1 is 1-6, and use level 3 numbers, etc???" (2026-11-22, E-0383).
+- **Reads:** `TIER_MID`.
+- **Check:** not yet checked (E-0383's fix pass: each per-tier value equals its formula at `TIER_MID`).
+- **Status:** holds as a method; the Lv 3 row it reads is short (R1), so X1 is wrong (R30).
 
-   So the chain is:
-   - the WP a level makes (base + per level) and the band's Effectiveness, then the level each tier's needs start, then the WP per good of that tier = the surplus over the lower tiers ÷ the tier's goods (Entertainment counted apart, an assigned slot);
-   - a per-good number that feels wrong sends the pass back to the per-level WP.
+**R16. Target Effectiveness 0 / 0 / 10 / 50 / 120 / 240% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between.** Lv 21 is 240% while the tier steps stop at 30% (no T5 step yet; Claude's, flagged, D-1079 point 3).
+- Designer: "(1) 6 target should be changed to 10 ... 16: eff should be increased to 120 ... 21: 250 target eff" (2026-11-18; 250 became 240 with D-1079's steps).
+- **Reads:** every row's Effectiveness (`EFF`).
+- **Check:** `split` (the sources sum to the target).
+- **Status:** holds.
 
-   The balancer also folds in: mercs away on quests still produce, their combat skill as their WP (step 3.2), but that WP comes home as quest pay, not as goods, so the home goods are made by the hands left home; the surplus must not go wholly to needs, or nothing is left for building, Prestige and toggles (the weekly progress); W reads the Job skill, not the level; and quest pay, wages and loan fees read W(level), so they move with the per-level WP.
+**R17. The target splits over named sources; a tier step is bought in the tier before its own.** By source, a typical production building at its tier's peak:
 
-   Then the designer, verbatim:
-   > "yes derivation is correct. Set targets, then derive the rest. T4 at 11 too. T5 (endgame, not done) is at 21. i think 0.7 is too high, we want 0.5, so readjust. with this "target based, derivation later", do propose the targets first properly. rest should be derived."
+| Lv | Target | Tier steps | Toggles (net) | Relics (building + room) | Gold levels |
+|---|---|---|---|---|---|
+| 6 | 10 | 10 | 0 | 0 | 0 |
+| 11 | 50 | 20 | 25 (one at 25) | 5 | 0 |
+| 16 | 120 | 30 | 70 (two at 35) | 20 | 0 |
+| 21 | 240 | 30 | 135 (three at 45) | 45 | 30 |
 
-   So a pass first sets its own TARGETS (the level each tier's needs start, the Effectiveness there, the WP of a tier-1 and a tier-2 good, the share left for progress), and every other number is derived from them.
+- Designer: "11: 20 from tier steps, 25 from toggles, 5 from relics (just combine both relics). 16: eff should be increased to 120. 30 from tier steps, 70 from toggles, 20 from relics (both merc and room)" (2026-11-18); "so at T6, you should be doing all the T1 stuffs PLUS UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16" (D-1079). The T2 step is a T1 purchase at the T1 price; Fittings is removed (D-1079 point 2).
+- **Reads:** the tier peaks (`STEPS`, `TOGGLES`, `RELICS`, `GOLD_LEVELS`).
+- **Check:** `split`; that `STEPS` equals the steps bought by each peak: not yet checked.
+- **Status:** holds.
 
-   **Paper scripts** (section 4) check the tree against the budget: list where a number leaves its budget and decide which gaps are meant. No recipe may cost more than its good is worth (D-0915).
-4. **Habits.** Trace a seed for dumb play before any number moves (section 2).
-5. **Iterate fast, then verify slow.** The designer, 2026-11-18, verbatim:
-   > "basically if im a balancer, im looking for rapid feedbacks / rough number first, until i get something thats sufficiently good after like 20+ iterations very fast, then i just run a few lsow ones to refine/verify. if the slow oenes show they dont work, i do more fast iterations"
+**R18. A row's target counts net Effectiveness; a toggle shows twice its net and draws goods worth its net × the building's base WP.** One toggle a tier from T2, raised a step each tier: net 25 / 35 / 45%. Its upgrade is a −/+ spending level, each step behind an upgrade (D-1023).
+- Designer: "it hsould be based on WP only right? os for example, say we want a toggle to add 25% EFFECTIVE effectiveness. then we can make the tooltip say: "+50% effectiveness, and the cost is wp proporpitonal to 25% of the building WP?" (D-1024); "toggle inputs, for example, are NOT consumptions. they are just effectiveness boost" (2026-11-18).
+- **Reads:** `TOGGLE_NET`, `TOGGLE_SHOWN`; the toggles block.
+- **Check:** `toggle` (one worker's draw between 0.2 and 60 units).
+- **Status:** holds.
 
-   > "the fast rounds should NOT run full benchmarks"
+**R19. A toggle draws a good of its own tier;** a lower-tier good on a higher toggle is fine.
+- Designer: "T2 on T3 is a mistake in general." and "T1 as T2 is fine" (D-1043).
+- **Reads:** the toggles block.
+- **Check:** not yet checked.
+- **Status:** holds (every T3 and T4 toggle draws its own tier's good).
 
-   > "it should SIMULATE instead"
+**R20. Gold levels open only in T4, +10% each, each next ×1.5 in gold;** off production a level also holds Prestige (one system, D-1018).
+- Designer: "(1) gold levels should only appear in T4." (2026-11-18); "gold upgrades should be +10% each." (D-1023).
+- **Reads:** `GOLD_LEVELS`, `GOLD_LEVEL_PCT`, `GOLD_LEVEL_GROWTH`.
+- **Check:** not yet checked.
+- **Status:** holds.
 
-   > "ok so the issue with your prior balancing attmesp was using benchmark and uatoplayer where it should do simulation with target numbers etc. thes imulator the balancer can change / fix too. ok?"
+**R21. Traits are out of the split.** A worker's trait stays a per-worker ±.
+- Designer: "traits should not be in the table." (2026-11-18).
+- **Reads:** the split.
+- **Check:** not yet checked.
+- **Status:** holds.
 
-   - **Tune against the TARGETS, not the auto-player.** Numbers are tuned against the targets (the spine, the bands' expected levels, squad sizes and Effectiveness) in a simulation the balancer owns and fixes, not against whatever the auto-player happens to do. The bench and the auto-player only verify (stalls, broken walls, dumb habits).
-   - **The targets are the balancer's, set top-down.** The designer: "this means balancer can adjust things like whats the target work, then after that split into target effectiveness and target wp per week, then adjust the numbers to aim for this". First the target work a merc makes a week by band, then its split into the target Effectiveness by band and the target base WP by level, then the concrete numbers tuned to hit them.
-   - **The simulation runs the whole game.** The designer: "with simulation you should be able to simulate until T4 even. eg 500 weeks or more". Every band through tier 4 gets its targets, not only the bench's 120 weeks.
-   - **20+ fast iterations first, no bench at all,** on a fast economy simulation, well under a second a variant: a small script that steps the weeks for a model company from `P` and the ported data (mercs joining and levelling at the spine's pace, hands split between needs, production and quests, no fights, no auto-player search), built on the paper scripts, printing per band the WP made at the spine with the target Effectiveness, the WP drawn by tier, the WP left over, Morale reachable against needed, and cover with production stopped.
-   - **Then a few slow runs to verify:** `bench --quick` against `--baseline main`; the full calibration. A failed slow run sends the pass back to fast iterations.
-   - **A pass is budgeted by wall-clock, never by a count of rounds.**
-6. **Confirm,** for a full rebalance or when the designer asks: 6 seeds x 120 weeks and seed 1 x 240, on the default and the thrall company. A small pass stops at the quick bench (AGENTS.md). Then the suite, and the golden file re-based only after its first differing week on each seed is the intended change.
-7. **Record.** The verdict, the lessons in `findings.md`, the reason beside each number in `params.ts`, the targets and derived numbers in [balance-numbers.md](balance-numbers.md), and the decisions (a number: the balancer's, accepted; a rule: proposed to the designer).
-8. **The designer plays.** Play decides balance. The bench only catches stalls and broken walls.
+**R22. The worker star goal is 4★; the table keeps Job skill = the merc's level.** 4★ workers (cap Lv 17) carry a base to Lv 16-17; going on to Lv 21 needs 5★ workers, and finding them is the endgame.
+- Designer: "the key table is fine. the goal is 4* worker, pls update. so that reaching level 16-17, then trying to get to 21 is part of the "endgame"." (D-1100 point 7); "yes so midgame/late you need to find better workers is part of the design" (D-0951).
+- **Reads:** Lv 16-17 (the star cap, D-0298: 4 levels a star + 1).
+- **Check:** not yet checked (printed in the indicators' "Left open").
+- **Status:** holds.
 
-**How to judge a change.**
-- Keep it when its target line moves toward its window on the confirm bench by more than the seeds' noise, no pass line is lost, neither playstyle is left behind and the pressure metrics are no worse.
-- Know the noise: one seed's rungs at week 120 swing by 3 to 5, and hard's shown odds on 6 x 120 move about 5 points on nothing (E-0362). One seed is never evidence, and two seeds x 60 cannot judge a habit (E-0361, E-0362).
-- Reject a change that buys one line with the ladder.
-- Prefer the number that brings several lines in at once. Prefer a deletion to both.
-- Say which way each moved number left its budget, and why (D-0921 point 4).
+### 3.3 The opening
 
-**When a pass is done.**
-- Every pass line holds on the pass's last bench, for both playstyles where both were run (section 4).
-- Each system's target is inside its window, or its miss is written down with the reason and the next lever (section 6).
-- The player is not idle, rich or safe in any 30-week band, and scarcity holds (D-1007).
-- No item in the pass is an unreviewed draft, the text UI plays the change, and the records are written.
-- The designer's playtest is the last gate. Until the designer calls v5 feature complete, a pass stops at "everything feels playable" (designer 2026-11-13).
+**R23. Lv 1 gives no progression; the pressure eases at Lv 2.**
+- Designer: "at level 1, progression WP should be 0. do you know why?" / "yes, because intiially we want pressure on them, and that the pressure is immediatley eased on elvel 2. so we should have a level 2 row in tah table instead." (2026-11-18).
+- **Reads:** Lv 1 and Lv 2.
+- **Check:** not yet checked.
+- **Status:** holds.
 
-## 4. The simulator and the bench
+**R24. Lv 1 and Lv 2 may run a negative surplus (their Morale share over 100%); the derived starting stock and gold pay it. From Lv 3 on a row's surplus is not negative.**
+- Designer: "the morale share at level 1 and 2 should be more than 100% then. it is compensated by starting goods." (D-1045); "the level 1/2 part should be smoothed out by starting stock/gold" (2026-11-18); "didnt we had a long discussion before where we are OK with early games (level 1-2) being "negative", i.e., the suprlus is negative, since its covered by starting goods?" / "yes take today." (D-1100 point 8).
+- **Reads:** Lv 1-2 (and Lv 3+ for the floor); the opening block.
+- **Check:** not yet checked (E-0383's fix pass: a surplus under 0 only at Lv 1-2; the opening equals the summed Lv 1-2 shortfall).
+- **Status:** BROKEN (E-0383): Lv 1's Morale share is 80% with a +18% surplus, Lv 2's 80% with −32%; with the squad in (X1 0.404) Lv 1 is 121% and Lv 2 about 106% (audit A).
 
-**The tools.**
+**R25. The opening is a ledger by good:** each good's opening stock is its lowest point; no good runs under 0; food, water and wood from Lv 1, herbs next, linen last; no linen and no herbs at the start; the Market's stall only once the Market stands.
+- Designer: "the idea is 1-6 starts with just food, water, wood. then add herbs. then add linen (the order of herb/linen doesnt matter)" (D-1052); "(1) start with 0 linen and make it "normal" for when starting out to be missing out of linen needs." and "to smooth out early game, i think i also want to make herbs by default have zero stock." (D-1046).
+- **Reads:** Lv 1-6, the opening block.
+- **Check:** `opening` (herbs or linen short with no stock).
+- **Status:** BROKEN (E-0383): the T1 walkthrough buys at the stall from Lv 2 (0.6 / 0.8 WP at Lv 2 / 3) though the Market is not in `WALK_ORDER` (audit A miss 5).
 
-| Tool | What it does | Where |
+**R26. Starting wood is at least 10;** the other starting goods as derived.
+- Designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i suggest starting with 10 wood as starting point." (D-1100 point 5).
+- **Reads:** the opening's starting stock.
+- **Check:** not yet checked (E-0383's fix pass: `start.stock.wood` ≥ 10).
+- **Status:** BROKEN (E-0383): `params.ts` has 4.44 wood, and a hand edit would be overwritten by the next apply (audit B miss 3).
+
+**R27. A path a player can skip stays viable;** the paper models the standard path.
+- Designer: "a company can FORGO linen if they instead tunnel focus to, say, mess hall upgrade and providing T2 goods early. but yea for balancing do the above instead." (D-1045).
+- **Reads:** the T1 walkthrough's "With no linen ever" column.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R28. Lv 1 → 2 takes one week, 2 → 3 two, 3 → 4 four;** T1's other levels share the rest of its weeks.
+- Designer: "you need to make leveling to level 3 a lot faster. I suggest: 1->2: one week. 2->3 two weeks. 3->4: four weeks." (D-1079).
+- **Reads:** `LEVEL_WEEKS`; the time block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R29. Gold always has a use** at every level (purchases, the backlog, the next tier's first buys).
+- Designer: "w/e. the point is there MUST be something player wants to buy with gold, be it resources, upgrades, etc." (D-1046 point 2b).
+- **Reads:** the walkthroughs' gold column.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+### 3.4 Morale and items
+
+**R30. The T1 item X1 = the Lv 3 row's Morale goods a merc ÷ the basic needs drawn there (4), with the squad's WP in: about 0.40 WP.**
+- Designer: "you can do the level 3 anchor, i think its fine." (D-1052); D-1100 point 10 restores D-1053's X1 ("the Lv 3 row with the squad in, about 0.40").
+- **Reads:** the Lv 3 row, the T1 middle: X1 × 4 × manpower = manpower × merc WP − Prestige − decay.
+- **Check:** not yet checked (E-0383's fix pass).
+- **Status:** BROKEN (E-0383): X1 is 0.20 (the Lv 3 row's Morale goods 0.80 a merc); the rule gives (10.25 − 2.05 − 0.12) / 5 / 4 = 0.404 (audit A).
+
+**R31. An item at spending level t draws X_t = X1 × P(mid_t) / P(mid_1);** a higher-tier item never draws less than a lower one.
+- Designer: none beyond R15 and R30; the formula is D-1048's derivation.
+- **Reads:** Lv 3 / 9 / 14 / 19.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): through R30, 0.65 / 1.40 / 2.83 WP against 1.32 / 2.84 / 5.76.
+
+**R32. Consumption rises only with what the player turns on;** an item draws its spending level's whole size, and [+] raises any item, on every building.
+- Designer: "(2) thrall items -- what do you mean [+] does nothing???? shouldnt the formula is exactly the asme with mercs??? in fact, the [+] is UNIVERSAL isnt it for ALL buildings??????????" (D-1069).
+- **Reads:** the Morale block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R33. Tiered-up goods share the upper tier's budget,** each WP counted once.
+- Designer: "remember goods can be "tiered up" yea? so they should be balanced together for the upper tiers. ... it should also COUNT the T1 goods because they can be "tiered up" to T2. and make sure not to double count." (2026-11-18).
+- **Reads:** the Morale block's options (a tier's items + the lower goods raised to it + its rooms).
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R34. The Morale to reach a level = the greatest convex minorant of 10 × what a merc on the row below gets on the walkthrough,** floored, its steps never shrinking.
+- Designer: "lv 1 morale couldnt be met they should have made level 1 morale met by just building mess hall for example? like adjust the morale threshold??" (2026-11-19); "60 -> 70 -> 90 would be much beter because the graph isnt snaky, just convex (convex is fine)." (D-1057).
+- **Reads:** every row below the level.
+- **Check:** `morale` (over what a merc gets, a shrinking step, not more than the level below).
+- **Status:** BROKEN (E-0383): the method holds, but "what a merc gets" reads the Morale goods short of the squad's WP (R1), so every threshold is low (audit A miss 2).
+
+**R35. No row falls behind the one before it:** the progress a week, the quest surplus and the Morale a merc only rise.
+- Designer: "actually it DECREASES from 6 -> 7???" (D-1058).
+- **Reads:** consecutive rows.
+- **Check:** `morale` for the Morale a merc; the progress and the quest surplus: not yet checked.
+- **Status:** holds (the progress is flat from Lv 20 to 21, the cap).
+
+**R36. Target completeness: a type's budget is spread over the share of its kinds a tier needs done.**
+- Designer: "i told you earlier right we have this number the "target completeness", for each tier. This is the "how much of maximum if we do all the previous tier morale stuffs we need to complete to advance to next tier"." (2026-11-18).
+- **Reads:** the tier peaks.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383, lessons 11-18 item 4): the paper reads no completeness since `MORALE_PEAK` was retired (D-1055, Claude's alone); section 6.
+
+**R37. Thralls are pegged to mercs:** one master to four thralls at equal levels, a thrall works by the merc's formula, and its upkeep T = ¾ × (a merc's Morale goods + its share of the staff service + its wage); a thrall gets the same staff service share a merc gets (D-1067).
+- Designer: "ok good. lets put z = 3/4 then. so this PEGS one thing right, where a thrall UPKEEP is only 3/4 what a merc upkeep would be? this is the key PEG?" (D-1060); "btw for the quantity you suggest (the 4/1/1), merc needs have entertainer slots right? did you put that into calculation?" (D-1064); "make entertainer provide BOTH MORALE AND TERROR" (D-1067).
+- **Reads:** every row; the morale and thralls blocks.
+- **Check:** `thralls` (1 master + its thralls net 4/3 of the mercs a point of manpower, on the written params).
+- **Status:** BROKEN (E-0383): the merc's Morale goods U in T lack the squad's WP (R1), so the dread item Y1 is 0.112 (audit A miss 2).
+
+**R38. The dread items use the mercs' formula:** Y1 = a thrall's dread goods at the Lv 3 row ÷ the T1 dread items drawn there; Y_t = Y1 × P(mid_t) / P(mid_1).
+- Designer: "shouldnt the formula is exactly the asme with mercs???" (D-1069).
+- **Reads:** Lv 3 / 9 / 14 / 19.
+- **Check:** `thralls`.
+- **Status:** BROKEN (E-0383): through R37.
+
+**R39. A thrall's Defiance = the row's Merc WP at its earned level; Control = 4 × its masters' WP at the Torture Chamber's Effectiveness,** a building like any other.
+- Designer: "yes defiance should read its earned level." (D-1063); "torture chamber toggle SHOULD BEHAVE EXACTLY LIKE OTHERS: ITS EFFECTIVENESS. at the GUIDE TABLE's standard level + effectiveness it should handle 4 thralls????" (D-1069).
+- **Reads:** every row.
+- **Check:** `thralls` (Defiance in the engine = the row's Merc WP).
+- **Status:** holds.
+
+### 3.5 Prestige
+
+**R40. The Prestige a purchase holds = the tier peaks' Prestige ÷ the purchases bought in the tier.**
+- Designer: "for determining prestige cost, yea use the level 6, 11, 16, and 21 prestiges." / "and divide into the buildings etc." (2026-11-18).
+- **Reads:** Lv 6 / 11 / 16 / 21.
+- **Check:** `prestige` (in use never over held on the walkthrough; a tier never holds less than the one below).
+- **Status:** BROKEN (E-0383, lessons 11-18 item 5): pass 1 replaced it with "what the tier's tightest level can hold" (T1 1 at its tightest, Lv 4), with no designer ruling; section 6.
+
+**R41. The Prestige ladder is an outside bonus:** its prizes sit outside the progress and the quest budget; a rung lands about every 3 weeks at every level; the manpower the rungs give is the row's manpower at the level reached.
+- Designer: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks." (2026-11-18).
+- **Reads:** the rows' Prestige held and manpower; `RUNG_WEEKS`.
+- **Check:** `manpower` (a level without its row's manpower when reached).
+- **Status:** holds.
+
+### 3.6 Quests and progress
+
+**R42. The quest budget = (mercs × the merc WP at the threat's level + the balanced pack's items ÷ the Arsenal's Effectiveness) × the difficulty's multiplier;** the merc WP's Effectiveness is the War Room's. The one quest table:
+
+| Quest | Multiplier | Balanced pack | Odds with it |
+|---|---|---|---|
+| Easy | 1.75× | none | ~95% |
+| Medium | 2× | one T1 | ~80% |
+| Hard | 2.25× | two T1 + one T3 | ~70% |
+| Nightmare | 2.5× | one T1/T2 + one T3 + one T4 | ~60% (80-90% matched and fully packed) |
+
+- Designer: "shouldnt the item share be part of the calc? for example, say on medium 6. it has a battle item costing 1/4 of the merc wp right? so the calc should be: (2 x 7.2 + 1/4 * 7.2) x 2.5?" / "ok still too high. how about 1.75, 2x, 2.25, and 2.5x?" / "nvm two T1 and one T3 is the way" / "nightmare odds should be fixed is all" (2026-11-18); "war room effectiveness should be change to nicrease the reward budget instead" (D-1019).
+- **Reads:** the threat's row; `QUEST`; the quests block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R43. A battle item's budget is ⅓ / ⅓ / 1.3 / 4.2 of a merc's WP by tier, its value read at the tier's middle row;** the T3 and T4 shares are raised from 1× and 3× for the Arsenal's discount.
+- Designer: "let's make T1 and T2 share at 1/3 of a merc Wp, T3 at 1x merc WP, and T4 and 3x merc WP." / "if it makes quest reward too low you can increase the T3/T4 WP cost multiplier" (2026-11-18).
+- **Reads:** Lv 3 / 9 / 14 / 19 (`ITEM_WP`); the items block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R44. One quest a week, the best expected surplus the company can pack for:** medium from Lv 2 (after the Medium quests upgrade), hard from T3, nightmare from T4.
+- Designer: none; Claude's close of the time design (2026-11-18), the walkthrough's plan (`WALK_MEDIUM`, D-1055).
+- **Reads:** every row's "Weekly quest".
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R45. A quest's surplus is its whole expected pay over its 1x part (the squad's WP and its pack: budget ÷ multiplier), in whatever form it is paid.**
+- Designer: "quest surplus is quest surplus isnt it, the drops doesnt matter???" (D-1058); D-1100 point 10: "progress = the quest's surplus over its 1x part (the squad's WP)".
+- **Reads:** every row's "Quest surplus expected".
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): the paper takes off only the pack: 7.98 / 25.4 / 115.7 / 319.7 WP at Lv 3 / 9 / 14 / 19 against the rule's 3.88 / 12.0 / 66.3 / 220.2 (audit A miss 1); fix it with R30, or the same WP is counted twice.
+
+**R46. Side incomes are pegged at ½ the quest surplus and never exceed it.**
+- Designer: "for now peg side income to be half or a third of quest surplus." / "side income should NEVER exceed quest surplus." / "the share can fluctuate a bit" (2026-11-18).
+- **Reads:** every row from the Contracts Office's purchase (Lv 2, `WALK_OFFICE`).
+- **Check:** `side` (side incomes over the quest's surplus).
+- **Status:** BROKEN (E-0383): through R45, 3.99 / 12.7 / 57.9 / 159.9 WP at Lv 3 / 9 / 14 / 19 against 1.94 / 6.0 / 33.1 / 110.1.
+
+**R47. Progress = the quest's surplus + the side incomes; gold and quests are for progress.** The table converts no gold into Morale; the Market at its markup is a gap filler.
+- Designer: "WP pays for progress from quest surplus and other "side incomes", e.g., request boards, relic requests." (2026-11-18); "(1) why does gold become morale? but yes generally through market with markup, but i thought the main way isnt by converting gold." (D-1100 point 10).
+- **Reads:** every row's "Progress WP a week".
+- **Check:** not yet checked.
+- **Status:** holds in form (no gold becomes Morale); its size is wrong through R45.
+
+**R48. The progress share should not drop:** progress grows, and its share of the company's week stays about the same.
+- Designer: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same" (2026-11-18).
+- **Reads:** every row's "Progress / company WP".
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383, lessons 11-18): 293% at Lv 2, 35% at Lv 11.
+
+**R49. Purchases a week are 2 / 1.5 / 1 / ½ in T1-T4; a purchase's total price (gold + goods) = the progress a week ÷ purchases a week at its tier's middle row, one price a tier.** The goods are inside the price (a third, Claude's).
+- Designer: "so you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week" in that table." / "ok try 2 / 1.5 / 1 / 0.5." / "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)" (2026-11-18/19, D-1054).
+- **Reads:** Lv 3 / 9 / 14 / 19; the prices block.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): the method holds, but the prices read the inflated progress (R45): T1 5.6 WP should be about half.
+
+**R50. Weeks a level are derived from the purchases a level opens, never set; game length is not a target; the soft cap is 20 and Lv 21 is a grind** (twice Lv 20's weeks, Claude's).
+- Designer: "game length is fine", "longer better as long as progress i amde", "that was the old AI who set it. length of game ISNT a target." / "level soft cap should remain 20. 21 is achievable with grind" (D-1032).
+- **Reads:** the time block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R51. Every purchase counts, goods unlocks included;** a thing in kind (a ticket, an item) is a purchase paid in kind, so the tree's purchases a week are `PURCHASES` less its worth ÷ the price (D-1058).
+- Designer: "eh the goods should be one time purchases right?" / "no that 417 purchases thing is wrong." (D-1032).
+- **Reads:** the time block.
+- **Check:** `purchases` (things in kind worth every purchase of a week).
+- **Status:** holds.
+
+**R52. An unlock opens, and is priced, at the level the table says it is first bought.**
+- Designer: "do put the research options / upgrade locations / pricing apprporpiately with the table." (2026-11-18).
+- **Reads:** each purchase's tier.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R53. The War Room's Effectiveness raises the quest budget; the Contracts Office's raises the side incomes** (each offer's S × (1 + the office's E) ÷ (1 + the row's target)); its prices come from the peg. Quest stars are retired.
+- Designer: "same with contract office, effectiveness should incraese reward budget too." / "i think we can retier starred quests?" (D-1019); "this "peg" number ... should be how you derive what is the multiplier for good request prices, mercenary borrowing prices, etc." (2026-11-18).
+- **Reads:** Lv 3 / 9 / 14 / 19; the office block.
+- **Check:** not yet checked.
+- **Status:** holds (its sizes read R46).
+
+**R54. A captive request pays like a quest, with its own multipliers:** easy 1.75, medium 2, hard 3, nightmare 4.
+- Designer: "captive trainer "income" should be the same as quests" (D-1094 point 32); "hard multiplier should be higher then. maybe 3x. and nightmare 4x. (different from quests)." (D-1094 point 31).
+- **Reads:** the loot block's captive request table.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R55. Wages stay out of the table and small in the engine** (10% of progress at the T2 middle, Claude's).
+- Designer: "wages and decay are also minor can ignore i think" (2026-11-18; decay since entered the table, R5).
+- **Reads:** Lv 9 (`WAGE_SHARE`).
+- **Check:** `wages`.
+- **Status:** holds.
+
+### 3.7 Loot and rewards
+
+**R56. Every reward pays its difficulty's share of its budget in gold, flat: easy 70%, medium 60%, hard 50%, nightmare 40%; the loot engine spends all the rest.**
+- Designer: "the quest reward (and likely every other reward, eg reqeuest reward) should all be: "70% is gold, then 30% is GIVEN to the loot engine" for easy, 60 50 40 for other difficulties" / "loot engine is correct that it should put ALL of its budget to use. the FAULT is in the quest" (D-1100 point 1).
+- **Reads:** every quest and request (`COIN_SHARE`, `P.loot.questGold`).
+- **Check:** not yet checked (E-0383's fix pass: `questGold` = `COIN_SHARE`).
+- **Status:** holds.
+
+**R57. At most two non-gold draws a pull.**
+- Designer: "also i think loot engine right now can roll up to 3 non gold reward. make it two at most instead of three." (D-1100 point 2).
+- **Reads:** the pull (`P.loot.draws`).
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R58. Each difficulty's rarity odds are a table by word:** easy 90 / 10 (no Rare); medium Rare 10%, Epic 1%; hard Epic 5%; nightmare Epic 10%; Legendary kept (hard 1%, nightmare 3%), nightmare Mythic 0.1% kept.
+- Designer: "ok fix this. easy: 90% common 10% uncommon. medium: rare should be around 10%. epic around 1%. hhard epic is around 5%. nightmare epic is around 10%. legendary rate iis good." (D-1100 point 3).
+- **Reads:** `P.loot.odds`.
+- **Check:** not yet checked (each word within 0.5 points of the quoted number).
+- **Status:** BROKEN (E-0383, low): nightmare Mythic is called 0.1% "kept", but it was 0.148% and D-1100's fill-in rule gives 0.177% (audit B miss 7).
+
+**R59. The base odds: Rare + Rare+ 10%, Epic + Epic+ 2%;** Common takes the rest. They serve the lootboxes and the Inn and the Captive Market.
+- Designer: "lower the base odds a bit so that E and E+ are 2%." / "and R and R+ are 10% (both combined btw)" (D-1100 point 4).
+- **Reads:** the base odds.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R60. Easy quests pay mostly gold and goods.**
+- Designer: "easy quests etc should mostly give eneric rewards, i.e., mostly just gold and goods." (D-1100).
+- **Reads:** easy at Lv 1-11.
+- **Check:** not yet checked (in-kind value under 5%).
+- **Status:** holds (in kind 0-2%).
+
+**R61. A lootbox is at most about 10% of rewards, and its contents draw at the source's difficulty odds** (an easy box stays Common or Uncommon). The box row's weight is fitted on paper so no difficulty deals a box in more than 10% of its quests at any level.
+- Designer: "(5) yes thats too much boxes??? boxs should appear as reward like 10% of the time or less." (D-1100 point 14); "i keep getting RARE lootboxes from easy. change easy so it can no longer drop rate, and just max at uncommon" (D-1100).
+- **Reads:** every difficulty at every level; the loot block's "Lootboxes a week".
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): 0.26 boxes a quest at Lv 1, 0.56-0.59 at Lv 2-6 and Lv 17-21; an easy 2★ box draws at the box's star (+167% rarity inside, up to Mythic, audit B).
+
+**R62. A thing's price from the budget, per gold of its value:** gold 1.0, goods 0.8, recruit, captive and Material tickets 1.0, Skill XP and every item 1.0, a lootbox 0.9.
+- Designer: "recruit and captiev tickets should be 1.0 multiplier with the new system, theyre very cheap. material ticket should be 1.0. skill xp should be 1.0 all the items should be 1.0. lootbox should be 0.9." (D-1098 point 36).
+- **Reads:** the loot table's rows.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R63. The ticket rows' weights are fitted so loot deals the counts a game the rows need:** recruits = the Lv 21 manpower less the 3 starters less the ladder's 2; captives = half the recruit tickets loot deals; Materials = the anchor relics in the slots by tier (one weight; T3 short and T4 over accepted).
+- Designer: "captive, recruit and material ticket weighting should be tuned by balancer so that they hit its rarity goal (the how many we want per game thing)." (D-1098 point 37); "lets put captive tickets per game to be half of mercs for now." (D-1099 point 11); "3 is fine, material scarcty is fine." (D-1099 point 24).
+- **Reads:** the whole game; the loot block's ticket table.
+- **Check:** `loot` (on the paper's weights only).
+- **Status:** BROKEN (E-0383): `params.ts` runs the weights fitted before D-1100 (0.0279 / 0.0241 / 0.199 against the paper's 0.0456 / 0.0495 / 0.453), so the engine deals 21.8 recruits, 9.1 captives and 88 Materials a game against 29 / 14.5 / 141; `--check` says only that the keys differ (audit B miss 4).
+
+**R64. The drops a loss keeps on paper are what the engine banks.** One drop sits on the boss node and is banked only on a win (the table models the engine, D-1055).
+- Designer: none; the engine's rule (Claude's derivation).
+- **Reads:** every difficulty's drop factor.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): the paper pays the pull × the win share, overstating drops by up to 6% (medium), 14% (hard) and 22% (nightmare) (audit B miss 5).
+
+**R65. A lean triples its row's weight, a super lean (a T4 War Room upgrade) ×5;** a lean's ticket flood and coin shift are accepted.
+- Designer: "Lean should truple. A t4 upgrade give an option for super lean at 5x." / "Uea lean 3x and 5x good. Isnt that for all leans?" (D-1099 points 17, 22); "(2) its fine." (D-1099 point 27).
+- **Reads:** the loot table.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R66. Item levels:** a consumable is priced by a level (the easy quest's gold reward there); Raise a skill from Lv 11 (every raise from 2½★), Skill XP items from Lv 1, Annul a skill and Add a skill at Lv 16; an item with no star gets one fixed star; a Skill XP item holds ×5 its level's easy reward in XP and is worth the same.
+- Designer: D-1097 points 8-12, 20, 25 and 32 (the designer's words are in D-1097).
+- **Reads:** the tier rows Lv 1 / 6 / 11 / 16 / 21.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R67. A ticket's value rises with its star:** a fresh captive worth 10 gold at 1★ to 100 at 5★ (10 + 22.5 × (star − 1)).
+- Designer: "fresh captive should worth a value depending on their star, for example, id put 10 for a one star, and 100 for a five star captive." (D-1094 point 32).
+- **Reads:** the ticket values.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+### 3.8 Units, captives, thralls
+
+**R68. Every recruit and every captive starts at Lv 1** (training buildings stay valuable).
+- Designer: "fix recruits so that all recruits always start at level 1 -- making training building more valuable." (D-1087 point 4); "didnt we rule that ALL MERCS AND CAPTIVES START AT LEVEL 1???? to make training rooms valuable." (D-1096 point 48).
+- **Reads:** the units dealt.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R69. The Inn is an outlier, balanced on its own;** nothing else is pegged to the Inn.
+- Designer: "INN IS OUTLIER. we can come back to it, but the rule of thumb is to balnce inn separately for now." (D-1090).
+- **Reads:** none (a rule of what not to read).
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R70. The Inn's and the Captive Market's increased rarity = k × the staff's WP × the building's full Effectiveness (toggles included), +300% at Lv 21.**
+- Designer: "ok looks good. but just smooth it out so the formula is just simple like WP * effectiveness * [fixed number] for the rarity." / "so lets aim for 300% at 21." (D-1099 points 14-15); "(3) fix it." (D-1100 point 12).
+- **Reads:** the Lv 21 row (`INN_IR_TOP`).
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383): k = 0.26 assumes no toggles (E 1.05); the engine reads the full E (2.4), so +686% at Lv 21; the rule gives k = 3 / (11 × 2.4) = 0.114 (audit B miss 6).
+
+**R71. Deriving one system leaves the others alone:** a tunable that is independent stays independent.
+- Designer: "just to be clear: this does NOT change how long it is for mercs to level naturally right, that TUNABLE is independent from this right?" (2026-11-20, D-1094 point 30).
+- **Reads:** n/a.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+### 3.9 Relics and Values
+
+**R72. The relics' share of the split comes from the designer's anchors:** one 1★ relic at Lv 11 (5%), two 3★ at Lv 16 (building + room, 10% each), two at Lv 21 (45%; their 5★ is Claude's reading). A relic slot opens at the tier whose row first needs the share (T2).
+- Designer: "in level 11 relic share 5* its like 1 star relic. 20% is like TWO three star relics, one in the building, one in the merc, each contributing 10%. same with 45%." (D-1046); "relic slot opening in tier should be DERIVED from the effectiveness table." (2026-11-18).
+- **Reads:** Lv 11 / 16 / 21 (`RELIC_ANCHORS`); the effectiveness block.
+- **Check:** `relic` (the star table meets the anchors).
+- **Status:** holds.
+
+**R73. Every building with Effectiveness has a relic slot** (the Warehouse and the Arsenal included).
+- Designer: "make sure ALL BUILDINGS THAT HAVE EFFECTIVNESS HAVE RELIC SLOTS, otherwise the formula will be wrong?" (D-1069).
+- **Reads:** the Arsenal's Effectiveness in the quest budget (R42).
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R74. The Forge is a tier-2 building; its upgrades add +10% to a forged relic's value when fully upgraded.**
+- Designer: "Agrre with forge tiet 2" (D-1099 point 19); "forge upgrades should give relics extra percentage value but very small (like 10% when fuly upgraded)" (D-1099 point 12).
+- **Reads:** Lv 21.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R75. A Material's Value bands are fixed gold bands from the quest rewards: 1★-4★ the easy quest's reward at Lv 1 / 6 / 11 / 16, 5★ a full nightmare gold reward at Lv 21; 5★ is extremely hard to get.**
+- Designer: "in genearl it should be derived from quest reward result, e.g., 5* is like a full nightmare gold reward at 5*." / "value star should be fixed gold band yeah, with 5* being extmreley, extmreley hard to get. most of the games youll stuck with 4* at most." (D-1096); "its fine that not even 21 can get 5* materia value." (D-1099 point 26).
+- **Reads:** Lv 1 / 6 / 11 / 16 easy, Lv 21 nightmare.
+- **Check:** not yet checked (the mean Lv 21 Material star at most 4).
+- **Status:** BROKEN (E-0383): the 5★ band is still D-1099's 2,553 gold (the budget × the old coin share); under D-1100 the nightmare reward's gold is about 3,701, and the mean Lv 21 Material (3,207) is 5★ (audit B miss 1).
+
+**R76. A Material made outside loot has one value.**
+- Designer: none (an engine consistency rule).
+- **Reads:** the ladder's later relic prizes.
+- **Check:** not yet checked.
+- **Status:** BROKEN (E-0383, low): `tickets.ts` uses the easy reward ÷ 2, `value.ts` 30% since D-1100 (audit B miss 8); which one is section 6.
+
+### 3.10 The ladder and manpower
+
+**R77. The manpower limit starts at 5 and reaches 8 early** (by Lv 4, Claude's reading); past Lv 4 the rungs give the larger of the limit row and the company's manpower.
+- Designer: "game should start with 5 manpower, and unlock 8 early. the prestige to unlock 8 manpower was too late. then after 8 you can slow down." (D-1081).
+- **Reads:** Lv 1-4 (`MANPOWER_LIMIT`); the prestige block.
+- **Check:** `manpower`.
+- **Status:** holds.
+
+**R78. The ladder's prizes:** its first relic prize is a relic, later ones Material tickets (D-1027); its first two unit tickets are recruits and its later recruit prizes are boxes (D-1028, D-1099 point 25); a ladder box is worth one week of progress at the level where its rung lands, 1★ to 5★ (D-1099 point 23).
+- Designer: "4 yes agree" (D-1099 point 25, keeping only the first two recruit prizes); the box worth is D-1099 point 23's call (the designer's words are in D-1099).
+- **Reads:** the box rungs at Lv 1 / 6 / 11 / 16 / 21: worth = the row's progress × 10.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+### 3.11 The market and goods
+
+**R79. The fix for an absurd draw is the good's unit size** (the linen rule): a need good's unit is halved until a merc-week of its item draws over `DRAW_MIN`.
+- Designer: "for example, say somehow you cause consumption of linen to only be 0.01 per week, which is not possible. how do you fix?" / "correct." (2026-11-18).
+- **Reads:** the goods block.
+- **Check:** `draw`, `toggle`.
+- **Status:** holds.
+
+**R80. A good's value is its WP, whatever good it is:** a gathered unit is 1 WP of work; a made good is (its inputs + 1 WP of work) × 1.05; every recipe is equally effective; a good from loot is worth its WP (it frees that much producer work), and the opening's ledger credits each looted good as itself.
+- Designer: "We will value things by WP. for example, we can try to set 1 wood = 1 wp, etc." / "cheapest recipe notion shouldnt exist. all recipes should be equally effective. if the ingredients are cheaper, then it should "produce less"." (2026-11-18); "(2) ??? why is this question even here? isnt goods value derived from WP????" (D-1100 point 11); "dont look at how engine values goods now" (2026-11-18: the values come from the goods ledger, never the engine's).
+- **Reads:** the goods block (`PRODUCTION_BONUS`, `RAW_VALUE`: gems 4, D-1046).
+- **Check:** `recipe` (a recipe's work under one standard unit); the ledger's credit by good: not yet checked.
+- **Status:** holds in value; the opening ledger's credit of each looted good as itself is to be confirmed in E-0383's fix pass.
+
+**R81. The Market's goods markup is 1.5 / 2 / 3 / 4× by tier;** a Supply pays halfway to the stall, (1 + the markup) / 2 (Claude's rule, D-1085).
+- Designer: "fix market markup: T1 goods markup should be 1.5, T2 2x, T3 3x T4 4x." (D-1085).
+- **Reads:** `GOODS_MARKUP`; the office block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R82. Blocking prices are formalities:** a tile costs 10 + 1 gold a tile already bought; an unlimited Job's places cost the one price of T1 T1 T1 T2 T2 T3 T3 T4 T4, then T4.
+- Designer: "for tile i suggest non exponential / derived price, just a base plus linear increase, basically formality price. othewrise it RESTRICTS playstyle that wants to hyper focus on a certain gods." / "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..." (D-1066).
+- **Reads:** the prices at the tiers' start, middle and peak rows; the misc block.
+- **Check:** not yet checked.
+- **Status:** holds.
+
+**R83. Production and consumption count each WP once:** toggle inputs, battle items and injury treatment, recipe inputs, exchanges (the Market, a Supply) and the weekly events are not consumption.
+- Designer: "toggle inputs, for example, are NOT consumptions." / "same with battle items." / "same with injury treamtent" / "do NOT double count wp" (2026-11-18).
+- **Reads:** every row.
+- **Check:** `sum` (once R1 and R4 are fixed).
+- **Status:** holds.
+
+### Notes, not checked
+
+The designer called these "meh" as targets; they are kept as notes, not rules, and nothing checks them:
+- **Consumable counts a game** (Common 50-100 down to Mythic about 1 in 20 games; D-0970, D-0972, D-0973).
+- **Raise-to-4★ supply:** about two raise-to-4★ items a run, a 5★ raise about never (D-0952, D-0953).
+- **Home goods are the norm;** the Market is the dear path (D-0916).
+- **The soft push:** no difficulty requires the Arsenal or any item; the low odds without them are the only push (D-0979).
+
+### Who sets each tunable
+
+`balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
+- **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` `PRESTIGE_BUILDINGS` `MAX_LEVEL`.
+- **The designer's:** `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 240%, D-1079) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18, D-1079) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1).
+- **Claude's** (open to the designer): `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_ORDER` `WALK_MAKERS` (the walkthrough's plan, D-1045, D-1050, D-1055) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `TRAIT_SHARE` `OLD_MORALE_POINTS` (D-1054) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `UNKNOWN_PER_LEVEL` `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
+
+## 4. The Core Balancing Table
+
+Generated by `node tools/balance-table.mjs --doc` from the tunables; never edited by hand. One row a level, Lv 1 to 21. **The columns:** the level and its tier; the row's target Effectiveness (R16) and the Merc WP it gives (R2); progression a merc (the gap to the row below, R3); manpower (R8); the company's WP, which must equal manpower × Merc WP (R1, R3); the Morale, Prestige and surplus shares (R4: in T1 the Morale share is the walkthrough's draw and the surplus the stock carried, under 0 paid by the opening, R24); Morale WP, the Morale buildings' Effectiveness and their staff's WP (R12); Prestige WP and its toggles' goods (R7); the split into squad, producers, Morale staff and Prestige staff (R8-R11) and the Prestige completeness it gives; Morale WP a merc and the Morale to reach the level (R34); the weekly quest, its surplus on a win and expected, the side incomes and the progress a week (R44-R47) and its share of the company's week (R48); purchases a week and the price of a purchase in WP and gold (R49); the multiplier the 25% progress check would need; weeks at the level and the week reached (R50).
+
+<!-- balance:key-table:start -->
+| Level | Tier | Effectiveness | Merc WP | Progression a merc | Manpower | Company WP = consumption | Morale share (T1: the walkthrough's draw) | Prestige share | Surplus share = stock carried (T1; under 0 the opening stock pays; the purchases' goods part is the quest's materials, D-1054) | Morale WP | Morale buildings' Effectiveness | Morale staff WP (at it) | Prestige WP | Prestige goods WP (its toggles) | Squad | Producers | Morale staff | Prestige staff | Prestige completeness | Morale WP a merc | Morale to reach this level (shown) | Weekly quest | Quest surplus on a win | Quest surplus expected | Side incomes (½ the quest surplus) | Progress WP a week (the quest's whole surplus + side incomes, D-1058) | Progress / company WP | Purchases a week | Price of a purchase (WP, its tier's one price) | Price of a purchase (gold) | Multiplier the 25% check needs | Weeks at the level | Week reached |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | T1 | 0% | 1 | 0 | 4 | 3 | 80% | 0% | 18% | 2.4 | 0% | 0 | 0 | 0 | 1 | 3 | 0 | 0 | 0 of 8 = 0% | 0.60 | 0 | Easy | 1.8 | 1.7 | 0 | 1.5 | 49% | 2 | 5.6 | 56 | 1.58x (has 1.75x) | 1 | 0 |
+| 2 | T1 | 0% | 1.50 | 0.50 | 4 | 3 | 80% | 50% | -32% | 2.4 | 0% | 0 | 1.5 | 0 | 2 | 1 | 0 | 1 | 1 of 8 = 13% | 0.60 | 0 | Medium | 7.0 | 5.9 | 2.9 | 8.3 | 277% | 2 | 5.6 | 56 | 1.43x (has 2x) | 2 | 1 |
+| 3 | T1 | 3% | 2.05 | 0.55 | 5 | 6.1 | 65% | 33% | 0% | 4.0 | 3% | 0 | 2.0 | 0 | 2 | 2 | 0 | 1 | 1 of 8 = 13% | 0.80 | 2 | Medium | 9.5 | 8.0 | 4.0 | 11.2 | 181% | 2 | 5.6 | 56 | 1.52x (has 2x) | 4 | 3 |
+| 4 | T1 | 5% | 2.63 | 0.58 | 6 | 10.5 | 45% | 25% | 28% | 4.8 | 5% | 0 | 2.6 | 0 | 2 | 3 | 0 | 1 | 1 of 8 = 13% | 0.80 | 4 | Medium | 12.2 | 10.2 | 5.1 | 14.3 | 136% | 2 | 5.6 | 56 | 1.61x (has 2x) | 6.0 | 7 |
+| 5 | T1 | 8% | 3.22 | 0.60 | 7 | 16.1 | 43% | 20% | 35% | 7.0 | 8% | 0 | 3.2 | 0 | 2 | 4 | 0 | 1 | 1 of 8 = 13% | 0.99 | 6 | Medium | 14.9 | 12.5 | 6.3 | 17.6 | 109% | 2 | 5.6 | 56 | 1.70x (has 2x) | 6.0 | 13 |
+| 6 | T1 | 10% | 3.85 | 0.63 | 8 | 23.1 | 34% | 33% | 30% | 8.0 | 10% | 0 | 7.7 | 0 | 2 | 4 | 0 | 2 | 2 of 8 = 25% | 0.99 | 8 | Medium | 17.8 | 15.0 | 7.5 | 20.9 | 91% | 2 | 5.6 | 56 | 1.79x (has 2x) | 6.0 | 19 |
+| 7 | T2 | 18% | 4.72 | 0.87 | 10 | 37.8 | 72% | 26% | 0% | 27.2 | 13% | 0 | 9.8 | 0.4 | 2 | 6 | 0 | 2 | 2 of 8 = 25% | 2.72 | 11 | Medium | 21.4 | 18.0 | 9.0 | 23.3 | 62% | 1.50 | 22.2 | 222 | 1.98x (has 2x) | 23.1 | 25 |
+| 8 | T2 | 26% | 5.67 | 0.95 | 12 | 56.7 | 77% | 22% | 0% | 43.5 | 16% | 0 | 12.2 | 0.9 | 2 | 8 | 0 | 2 | 2 of 8 = 25% | 3.62 | 18 | Medium | 25.6 | 21.5 | 10.7 | 28.0 | 49% | 1.50 | 22.2 | 222 | 2.16x (has 2x) | 23.1 | 48 |
+| 9 | T2 | 34% | 6.70 | 1.03 | 14 | 80.4 | 80% | 19% | 0% | 64.1 | 19% | 0 | 14.9 | 1.5 | 2 | 10 | 0 | 2 | 2 of 8 = 25% | 4.58 | 26 | Medium | 30.2 | 25.4 | 12.7 | 33.3 | 41% | 1.50 | 22.2 | 222 | 2.35x (has 2x) | 23.1 | 71 |
+| 10 | T2 | 42% | 7.81 | 1.11 | 16 | 108.2 | 74% | 25% | 0% | 79.7 | 22% | 6.7 | 26.7 | 3.3 | 2 | 10 | 1 | 3 | 3 of 8 = 38% | 4.98 | 34 | Medium | 35.2 | 29.6 | 14.8 | 38.9 | 36% | 1.50 | 22.2 | 222 | 2.52x (has 2x) | 23.1 | 94 |
+| 11 | T2 | 50% | 9 | 1.19 | 18 | 141 | 69% | 30% | 0% | 96.7 | 25% | 15 | 42 | 6 | 2 | 10 | 2 | 4 | 4 of 8 = 50% | 5.37 | 42 | Medium | 40.6 | 34.1 | 17.1 | 44.8 | 32% | 1.50 | 22.2 | 222 | 2.69x (has 2x) | 23.1 | 118 |
+| 12 | T3 | 64% | 10.66 | 1.66 | 19 | 166.1 | 67% | 31% | 0% | 112.0 | 30% | 16.9 | 51.5 | 8.8 | 3 | 10 | 2 | 4 | 4 of 8 = 50% | 5.90 | 50 | Hard | 114.9 | 88.2 | 44.1 | 114.5 | 69% | 1 | 150.1 | 1501 | 2.21x (has 2.25x) | 39.7 | 141 |
+| 13 | T3 | 78% | 12.46 | 1.80 | 21 | 218.3 | 70% | 28% | 0% | 153.0 | 35% | 18.9 | 61.9 | 12.0 | 3 | 12 | 2 | 4 | 4 of 8 = 50% | 7.29 | 58 | Hard | 132.2 | 101.6 | 50.8 | 131.9 | 60% | 1 | 150.1 | 1501 | 2.32x (has 2.25x) | 39.7 | 180 |
+| 14 | T3 | 92% | 14.40 | 1.94 | 23 | 276.3 | 72% | 26% | 0% | 199.0 | 40% | 31.5 | 73.2 | 15.6 | 3 | 13 | 3 | 4 | 4 of 8 = 50% | 8.65 | 68 | Hard | 150.5 | 115.7 | 57.8 | 150.1 | 54% | 1 | 150.1 | 1501 | 2.41x (has 2.25x) | 39.7 | 220 |
+| 15 | T3 | 106% | 16.48 | 2.08 | 25 | 343.0 | 67% | 31% | 0% | 231.2 | 45% | 46.4 | 106.8 | 24.4 | 3 | 13 | 4 | 5 | 5 of 8 = 63% | 9.25 | 78 | Hard | 169.7 | 130.5 | 65.3 | 168.9 | 49% | 1 | 150.1 | 1501 | 2.51x (has 2.25x) | 39.7 | 260 |
+| 16 | T3 | 120% | 18.70 | 2.22 | 27 | 419.1 | 63% | 35% | 0% | 265.1 | 50% | 63.8 | 147.9 | 35.7 | 3 | 13 | 5 | 6 | 6 of 8 = 75% | 9.82 | 88 | Hard | 198.3 | 152.6 | 76.3 | 197.3 | 47% | 1 | 150.1 | 1501 | 2.58x (has 2.25x) | 39.7 | 299 |
+| 17 | T4 | 144% | 21.96 | 3.26 | 28 | 511.6 | 64% | 35% | 0% | 328.1 | 61% | 72.4 | 176.6 | 44.8 | 3 | 14 | 5 | 6 | 6 of 8 = 75% | 11.72 | 98 | Nightmare | 376.4 | 248.7 | 124.4 | 356.3 | 70% | 0.50 | 912.9 | 9129 | 2.51x (has 2.5x) | 71.8 | 339 |
+| 18 | T4 | 168% | 25.46 | 3.50 | 29 | 616.4 | 65% | 34% | 0% | 401.0 | 72% | 81.7 | 207.5 | 54.7 | 3 | 15 | 5 | 6 | 6 of 8 = 75% | 13.83 | 113 | Nightmare | 428.1 | 283.2 | 141.6 | 404.7 | 66% | 0.50 | 912.9 | 9129 | 2.56x (has 2.5x) | 71.8 | 411 |
+| 19 | T4 | 192% | 29.20 | 3.74 | 30 | 733.9 | 61% | 38% | 0% | 444.3 | 83% | 91.5 | 280.7 | 76.3 | 3 | 15 | 5 | 7 | 7 of 8 = 88% | 14.81 | 128 | Nightmare | 482.9 | 319.7 | 159.8 | 456.5 | 62% | 0.50 | 912.9 | 9129 | 2.61x (has 2.5x) | 71.8 | 483 |
+| 20 | T4 | 216% | 33.18 | 3.98 | 32 | 885.4 | 57% | 42% | 0% | 507.2 | 94% | 122.2 | 367.9 | 102.5 | 3 | 15 | 6 | 8 | 8 of 8 = 100% | 15.85 | 143 | Nightmare | 540.7 | 358.3 | 179.2 | 511.4 | 58% | 0.50 | 912.9 | 9129 | 2.68x (has 2.5x) | 143.5 | 554 |
+| 21 | T4 | 240% | 37.40 | 4.22 | 34 | 1055.5 | 54% | 45% | 0% | 573.6 | 105% | 157.8 | 470.3 | 133.7 | 3 | 15 | 7 | 9 | all 8 + 1 second Gladiator place | 16.87 | 158 | Nightmare | 540.7 | 358.3 | 179.2 | 511.4 | 48% | 0.50 | 912.9 | 9129 | 2.82x (has 2.5x) | 0 | 698 |
+<!-- balance:key-table:end -->
+
+**What `--check` finds today** (the indicators, then what is left open as a rule rather than a number):
+
+<!-- balance:indicators:start -->
+- **sum**: Lv 1: consumption 3 WP (Morale 3 + Prestige 0) is not the company's production 4 WP (manpower 4 x merc WP 1): 1 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 2: consumption 3 WP (Morale 1.5 + Prestige 1.5) is not the company's production 6 WP (manpower 4 x merc WP 1.5): 3 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 3: consumption 6.1 WP (Morale 4.1 + Prestige 2.1) is not the company's production 10.3 WP (manpower 5 x merc WP 2.05): 4.1 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 4: consumption 10.5 WP (Morale 7.9 + Prestige 2.6) is not the company's production 15.8 WP (manpower 6 x merc WP 2.63): 5.3 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 5: consumption 16.1 WP (Morale 12.9 + Prestige 3.2) is not the company's production 22.6 WP (manpower 7 x merc WP 3.22): 6.4 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 6: consumption 23.1 WP (Morale 15.4 + Prestige 7.7) is not the company's production 30.8 WP (manpower 8 x merc WP 3.85): 7.7 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 7: consumption 37.8 WP (Morale 27.9 + Prestige 9.8) is not the company's production 47.2 WP (manpower 10 x merc WP 4.72): 9.4 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 8: consumption 56.7 WP (Morale 44.5 + Prestige 12.2) is not the company's production 68 WP (manpower 12 x merc WP 5.67): 11.3 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 9: consumption 80.4 WP (Morale 65.5 + Prestige 14.9) is not the company's production 93.8 WP (manpower 14 x merc WP 6.7): 13.4 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 10: consumption 108.2 WP (Morale 81.5 + Prestige 26.7) is not the company's production 125 WP (manpower 16 x merc WP 7.81): 16.7 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 11: consumption 141 WP (Morale 99 + Prestige 42) is not the company's production 162 WP (manpower 18 x merc WP 9): 21 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 12: consumption 166.1 WP (Morale 114.7 + Prestige 51.5) is not the company's production 202.5 WP (manpower 19 x merc WP 10.66): 36.4 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 13: consumption 218.3 WP (Morale 156.4 + Prestige 61.9) is not the company's production 261.7 WP (manpower 21 x merc WP 12.46): 43.4 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 14: consumption 276.3 WP (Morale 203.1 + Prestige 73.2) is not the company's production 331.2 WP (manpower 23 x merc WP 14.4): 54.9 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 15: consumption 343 WP (Morale 236.2 + Prestige 106.8) is not the company's production 412 WP (manpower 25 x merc WP 16.48): 69 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 16: consumption 419.1 WP (Morale 271.2 + Prestige 147.9) is not the company's production 504.9 WP (manpower 27 x merc WP 18.7): 85.9 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 17: consumption 511.7 WP (Morale 335.1 + Prestige 176.6) is not the company's production 614.9 WP (manpower 28 x merc WP 21.96): 103.2 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 18: consumption 616.4 WP (Morale 408.9 + Prestige 207.5) is not the company's production 738.3 WP (manpower 29 x merc WP 25.46): 122 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 19: consumption 733.9 WP (Morale 453.2 + Prestige 280.7) is not the company's production 876 WP (manpower 30 x merc WP 29.2): 142.1 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 20: consumption 885.4 WP (Morale 517.4 + Prestige 367.9) is not the company's production 1061.8 WP (manpower 32 x merc WP 33.18): 176.4 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+- **sum**: Lv 21: consumption 1055.5 WP (Morale 585.2 + Prestige 470.3) is not the company's production 1271.6 WP (manpower 34 x merc WP 37.4): 216.1 WP unaccounted (tunable: keyRow: every WP the company makes is consumed (Morale or Prestige))
+
+Left open, a rule and not a number:
+- T3: 47.5 relics come (loot 41.5 + the ladder 6) against the 60.6 the split's anchors put in the slots (accepted, D-1099 point 24)
+- T4: 80 relics come (loot 71 + the ladder 9) against the 67.6 the split's anchors put in the slots (accepted, D-1099 point 24)
+- The star cap (D-0298: a skill stops at 4 levels a star + 1) holds a Job skill under the merc's level for low-star workers: skill = level needs 2.5★ at Lv 11, 3.8★ at Lv 16, 5★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.
+- The four no-upkeep Entertainment rooms (Common Room, Den, Brawling Cage, Theatre) give their tier's item Morale with no WP drawn (3% of the full Morale): a purchase's lasting gain, like a relic's Morale.
+- A Prestige building's unique bonus (up to 20% of a maxed building) and a relic's star in Prestige sit outside the table, as the ladder's prizes do.
+<!-- balance:indicators:end -->
+
+## 5. Derived blocks
+
+Generated by `--doc`, like the table. Each block keeps its marker name, which the cites in `params.ts` name (`balance-numbers.md "key-table"` and the like: that page now points here).
+
+### The opening and the walkthroughs
+
+The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by good and by week, and the walkthroughs of T2 to T4.
+
+<!-- balance:opening:start -->
+|  | Value | How (every term a row's) |
 |---|---|---|
-| The fast simulation | steps the weeks of a model company from `P` (section 3, step 5); the balancer owns and fixes it | E-0374's `sim.ts`, `paper.ts`, `probe.ts` on `code/balance-quick` (reuse the simulator, not its numbers) |
-| `spine.ts` | the spine and each budget against it, from `P` and the ported data; rerun after any number moves | `experiments/E-0364-*/` |
-| `played.ts`, `measured.mjs` | one auto-played game, or a bench dump, read against the spine | `experiments/E-0364-*/` |
-| `paper-budget.ts`, `paper-goods.ts` | every item, toggle and recipe against its budget | `experiments/E-0362-*/`, `E-0363-*/` |
-| `paper-x.ts` | the draw per tier and the Morale it buys | `experiments/E-0368-*/` |
-| `b50.ts` | each card's break-even enemy budget, for item power and card spread (findings: measure on the break-even, not mean odds) | `experiments/E-0371-*/` |
-| `cli calib`, `cli curve` | shown odds against the real run (calibration bins); the board's odds for the auto-player's squad by week band | `v5/src/cli/` |
-| `calib.ts`, `modwin.ts` | refit the analytic fight estimate whenever the foes, abilities or mods change | `experiments/E-0039-*/` |
+| Starting gold | 120 | the lowest point of T1's gold: two T1 purchases a week's gold part (7.0 WP: 2 x 37 gold) against the progress (1.5, 8.3, 11.2, 14.3, 17.6, 20.9 WP at Lv 1-6), so gold never goes under 0 |
+| Starting wood (the Hygiene draw and the purchases' goods part) | 4.6 WP | wood's lowest point over T1 (the purchases' goods part 3.6 WP a week: 2 x 1.9 wood) |
+| Starting goods (the ration goods drawn: not linen, not herbs) | 5.6 WP | each good's lowest point over T1: its draw less its maker's work and the quest's goods (the T1 goods by maker, below; the opening Scribe off Lv 1's producers) |
+| Starting stock | 4.01 vegetables, 1.57 water, 4.56 wood, 0 herbs, 0 linen | at each good's value |
+| Goods left at the T1 peak | 139.1 WP | the T1 surplus column's goods on the level ledger; drawn at Lv 7 over its weeks (0.60 WP a merc-week on top of its row's goods, counted in Lv 8's threshold) |
+| Gold at the T1 peak | 574 | carried into T2: its price is pinned at its middle row, so its early levels need it (the T2 walkthrough); no separate tier-upgrade sink |
+| Manpower limit at the start | 5 | the Lv 1 row; rung 0 adds 2 |
+| Rooms | 4 / 8 / 18 / 27 / 34 | at build, then each tier's cap: the manpower row at Lv 2 and at each peak |
 
-**Running the bench (E-0199):** `npm run -s cli -- bench --quick` is the prototype pass: seeds 1-2 x 60 and seed 1 x 120 (designer 2026-11-13: "maybe 1-2x 60 and 1x 120"); `--full` (seeds 1-8 x 120) only on request; `--jobs N` runs seeds in parallel; `--baseline <commit>` prints another commit's bench from a cache; `--set path=value` overrides a param or a habit; `--dump file` writes every week. One heavy job at a time, inside the heavy lock.
+**The paper walkthrough of T1** (balance.md principle 5: a failure is reproduced here first): a company that plays the table, one row a level. Morale needs: the Mess Hall with the Library at Lv 1, then one basic need building a level (Food, Drink, Medicine, Hygiene, Clothing, Entertainment); no linen and no herbs at the start (D-1046), so Clothing is unmet (its penalty counted in the threshold) and Medicine undrawn (no penalty) until their buildings; a company that makes no linen is short where Clothing first counts, unless it makes the Morale another way (e.g. the Mess Hall's T2 goods early: no rule forces Clothing). Early producers: the Work Yard (Athletics), the Farm (Nature) and the Hunter's Lodge (Survival), common skills every merc has.
 
-**Events, logged per week by the engine:**
-- **Big:** a recruit hired (or kept over a dismissed merc); a merc or thrall level-up (automatic at End week, D-0544); a building built; an upgrade bought (tier, toggle, yield, slot, room, cell, the relic-slot node); a research bought.
-- **Small:** an Unknown gained (any source, the Inn included); a Material identified or forged, or a relic placed; Prestige held above last week's; any merc's Morale above last week's.
+| Lv | From week | Weeks | Mercs (squad / Scribes / producers); the rungs' limit at its reach | Need buildings serving (out: no good yet) | Purchases this level (before) | Goods made a week (WP) | Drawn a merc-week (the item x needs drawn) | A tier-1 item's draw (WP) | Home cover | Morale a merc gets | Morale to reach the next level | A gloomy merc (−1 / −2 old points, a trait 10% / 20% of the next level's Morale): as is; with the next need building early | With no linen ever: Morale | Prestige held / in use at the end | Gold at the start | Stock at the start (WP) | XP to next: a quester's quests / a home worker's weeks |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 1 | 4 (1 / 1 / 2); 5 | 1 (Clothing, Medicine out: −1.0) | 1.9 (0) | 2 | 0.60 | 0.199 | 100% | 1.0 | 0 | 1.0 / 1.0; 3.0 / 3.0 | 1.0 | 15 / 2 | 120 | 10.1 | 15: 1 quests / 1 weeks |
+| 2 | 1 | 2 | 4 (2 / 1 / 1); 5 | 2 (Clothing, Medicine out: −1.0) | 3.8 (1.9) | 1.5 | 0.60 | 0.199 | 100% | 3.0 | 2 | 2.8 / 2.6; 4.8 / 4.6 | 3.0 | 21 / 5 | 60 | 6.6 | 32: 1.8 quests / 2.0 weeks |
+| 3 | 3 | 4 | 5 (2 / 1 / 2); 7 | 3 (Clothing out: −1.0) | 7.5 (5.7) | 4.1 | 0.80 | 0.199 | 100% | 5.0 | 4 | 4.6 / 4.2; 6.6 / 6.2 | 5.0 | 26 / 11 | 21 | 3.1 | 66: 3.5 quests / 4 weeks |
+| 4 | 7 | 6.0 | 6 (2 / 1 / 3); 8 | 4 (Clothing out: −1.0) | 11.3 (13.2) | 7.9 | 0.80 | 0.199 | 100% | 7.0 | 6 | 6.4 / 5.8 (short); 8.3 / 7.7 | 7.0 | 32 / 21 | 2 | 3.3 | 104: 5.3 quests / 6.0 weeks |
+| 5 | 13.0 | 6.0 | 7 (2 / 1 / 4); 8 | 5 | 11.3 (24.5) | 13.0 | 0.99 | 0.199 | 100% | 9.9 | 8 | 9.1 / 8.3; 11.1 / 10.3 | 7.0 (short: linen, or the Morale another way, e.g. T2 goods early) | 77 / 31 | 88 | 27.5 | 108: 5.3 quests / 6 weeks |
+| 6 | 19.0 | 6.0 | 8 (2 / 2 / 4); 8 | 6 | 11.3 (35.9) | 15.5 | 0.99 | 0.199 | 100% | 11.9 | 11 | 10.8 (short) / 9.7 (short); 10.8 (short) / 9.7 (short) | 8.9 (short: linen, or the Morale another way, e.g. T2 goods early) | 98 / 41 | 294 | 75.5 | 113: 5.3 quests / 6.0 weeks |
 
-**Per week:**
-- **Progress week:** at least one event. **No-progress week:** none.
-- **Big drought:** weeks since the last big event.
-- **Gap to the next goal:** the weeks to the auto-player's next wanted purchase: the largest of each short currency's shortfall ÷ its net income over the last 4 weeks (goods the stall stocks are also gold away; the nearer counts). A merc's level gap is XP short ÷ its recent XP, counted only if Morale already allows the level.
-- **Walls:** a merc is **Morale-walled** if its XP is full and Morale is short of the next level; **XP-short** if Morale allows and XP isn't full. The wanted purchase is **Prestige-, gold- or goods-walled** by the currency that stops it (a missing material counts as goods). Goods bought at the Market count as a goods wall, printed apart ("of it bought at the stall").
-- **Piles:** gold above 20 weeks of wages, or stock above 20 weeks of use, while the auto-player buys nothing with it that week (for stock: no build or upgrade that week).
-- **Scarcity** (D-1007): each need's stock cover in weeks with production stopped, across the run, not only at the start.
+**The T1 goods by maker** (D-1050, D-1053): each basic good a week, WP: drawn (the mercs' items or rations, wood with the purchases' goods part of 3.6) = made (the producers on its standing maker, in proportion to its draw less the quest's goods) + the quest's 1x part in goods (the squad's WP, spread by draw) + the stock. The opening holds each good's lowest point, so no good runs out before its maker stands and is staffed.
 
-**Pass lines** (D-0323's exit check and the readings since; a pass holds all of them on the confirm bench):
+| Lv | Makers standing | Producers' WP / quest goods WP | vegetables: drawn / made / quest; stock start → end | water: drawn / made / quest; stock start → end | wood: drawn / made / quest; stock start → end | herbs: drawn / made / quest; stock start → end | linen: drawn / made / quest; stock start → end |
+|---|---|---|---|---|---|---|---|
+| 1 | Work Yard, Farm | 2 / 0 | 0.80 / 0.29 / 0; 4.0 → 3.5 | 0.80 / 0.29 / 0; 1.6 → 1.1 | 4.38 / 1.42 / 0.49; 4.6 → 2.1 | not drawn; 0 → 0 | not drawn; 0 → 0 |
+| 2 | Work Yard, Farm | 1.50 / 0 | 0.80 / 0.37 / 0; 3.5 → 2.6 | 0.80 / 0.37 / 0; 1.1 → 0.2 | 4.38 / 0.77 / 2.71; 2.1 → 0.3 | not drawn; 0 → 0 | not drawn; 0 → 0 |
+| 3 | Work Yard, Farm, Hunter's Lodge | 4.10 / 0 | 0.99 / 1.01 / 0; 2.6 → 2.7 | 0.99 / 1.01 / 0; 0.2 → 0.3 | 4.57 / 1.09 / 3.50; 0.3 → 0.4 | 0.99 / 0.99 / 0; 0 → 0 | not drawn; 0 → 0 |
+| 4 | Work Yard, Farm, Hunter's Lodge | 7.88 / 0 | 1.19 / 2.99 / 0; 2.7 → 13.5 | 1.19 / 2.99 / 0; 0.3 → 11.1 | 4.77 / 0.70 / 4.49; 0.4 → 2.9 | 1.19 / 1.19 / 0; 0 → 0 | not drawn; 0 → 0 |
+| 5 | Work Yard, Farm, Hunter's Lodge, Tailor (+ the Farm's flax) | 12.90 / 0 | 1.39 / 5.06 / 0; 13.5 → 35.6 | 1.39 / 5.06 / 0; 11.1 → 33.1 | 4.97 / 0 / 5.55; 2.9 → 6.4 | 1.39 / 1.39 / 0; 0 → 0 | 1.39 / 1.46 / 0; 0 → 0.4 |
+| 6 | Work Yard, Farm, Hunter's Lodge, Tailor (+ the Farm's flax) | 15.40 / 0 | 1.59 / 6.11 / 0; 35.6 → 62.8 | 1.59 / 6.11 / 0; 33.1 → 60.3 | 5.17 / 0 / 6.61; 6.4 → 15.1 | 1.59 / 1.59 / 0; 0 → 0 | 1.59 / 1.67 / 0; 0.4 → 0.9 |
 
-| Line | Holds when |
-|---|---|
-| Progress | no 3 no-progress weeks in a row; under 1 week in 10 without progress |
-| Big events | no big drought over 8 weeks |
-| The next goal | the gap is under 4 weeks in 80% of weeks 1-120 (after that principle 5 rules) |
-| In step (principle 4) | the Morale-walled share of mercs averages 10-40% over a rolling 20 weeks; the fighters' share stays under half on every seed |
-| Gold is wanted, its wall shallow (D-0512) | the goal's gold wall is deeper than 3 weeks of income in at most 20% of the weeks it is short of gold, on every seed |
-| Gold does not pile (D-0806) | gold held at each 30-week band's end from week 31 is at most 4 weeks of gold income (median over seeds); no pile lasts over 10 weeks |
-| Growth never stops | the 30-week count of big events falls but stays above 0 to week 240, on every seed |
+**The T1 opening week by week, whole producers** (D-1054): each week every producer works one standing maker, the one whose goods hold the fewest weeks of their net draw (herbs and linen first until their week is covered: no opening stock); researched makers stand from week 2. Stock against a zero opening (WP); the opening holds each good's lowest point of this ledger or the level ledger above.
 
-**Pressure metrics** (D-0512; targets, not pass lines yet): the share of mercs under the top level whose level is the one their Morale supports (aim 25-40% in every 30-week band from week 31); the quests taken by band (win %, hard share); idle gold after week 120, a week ending over 2,000 gold while the goal is not short of gold (aim under 5%).
+| Week | Lv | Producers' work by maker (WP) | vegetables | water | wood | herbs | linen |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | Work Yard 2 | -0.80 | -0.46 | -2.23 | 0 | 0 |
+| 2 | 2 | Work Yard 1.50 | -1.59 | -0.77 | -2.88 | 0 | 0 |
+| 3 | 2 | Farm 1.50 | -0.89 | -1.56 | -4.55 | 0 | 0 |
+| 4 | 3 | Hunter's Lodge 2.05, Work Yard 2.05 | -1.88 | -1.57 | -4.56 | 1.06 | 0 |
+| 5 | 3 | Work Yard 4.10 | -2.87 | -0.59 | -3.50 | 0.06 | 0 |
+| 6 | 3 | Hunter's Lodge 2.05, Work Yard 2.05 | -3.87 | -0.59 | -3.51 | 1.12 | 0 |
+| 7 | 3 | Farm 2.05, Work Yard 2.05 | -2.81 | -0.60 | -3.51 | 0.12 | 0 |
+| 8 | 4 | Hunter's Lodge 2.63, Work Yard 5.25 | -4.00 | 2.46 | -2.80 | 1.56 | 0 |
+| 9 | 4 | Work Yard 2.63, Farm 5.25 | 0.05 | 3.40 | -2.58 | 0.36 | 0 |
+| 10 | 4 | Hunter's Lodge 2.63, Work Yard 2.63, Farm 2.63 | 1.48 | 4.33 | -2.36 | 1.80 | 0 |
+| 11 | 4 | Work Yard 5.25, Farm 2.63 | 2.92 | 7.39 | -1.65 | 0.60 | 0 |
+| 12 | 4 | Hunter's Lodge 2.63, Work Yard 2.63, Farm 2.63 | 4.35 | 8.33 | -1.43 | 2.03 | 0 |
+| 13 | 4 | Work Yard 2.63, Hunter's Lodge 2.63, Farm 2.63 | 5.78 | 9.26 | -1.21 | 3.47 | 0 |
+| 14 | 4 | Work Yard 2.63, Hunter's Lodge 2.63, Farm 2.63 | 7.21 | 10.20 | -0.99 | 4.90 | 0 |
+| 15 | 5 | Tailor (+ the Farm's flax) 6.45, Work Yard 3.22, Hunter's Lodge 3.22 | 5.82 | 12.03 | -0.41 | 6.73 | 5.38 |
+| 16 | 5 | Work Yard 3.22, Tailor (+ the Farm's flax) 3.22, Farm 3.22, Hunter's Lodge 3.22 | 7.65 | 13.87 | 0.17 | 8.57 | 7.38 |
+| 17 | 5 | Tailor (+ the Farm's flax) 6.45, Farm 3.22, Hunter's Lodge 3.22 | 9.49 | 12.47 | 0.75 | 10.40 | 12.76 |
+| 18 | 5 | Farm 6.45, Hunter's Lodge 3.22, Work Yard 3.22 | 14.55 | 14.31 | 1.33 | 12.23 | 11.36 |
+| 19 | 5 | Tailor (+ the Farm's flax) 3.22, Hunter's Lodge 3.22, Work Yard 3.22, Farm 3.22 | 16.38 | 16.14 | 1.92 | 14.07 | 13.36 |
+| 20 | 5 | Tailor (+ the Farm's flax) 3.22, Hunter's Lodge 3.22, Work Yard 3.22, Farm 3.22 | 18.21 | 17.97 | 2.50 | 15.90 | 15.35 |
+| 21 | 6 | Tailor (+ the Farm's flax) 3.85, Hunter's Lodge 3.85, Work Yard 3.85, Farm 3.85 | 20.47 | 20.23 | 3.94 | 18.16 | 17.81 |
+| 22 | 6 | Tailor (+ the Farm's flax) 3.85, Hunter's Lodge 3.85, Work Yard 3.85, Farm 3.85 | 22.73 | 22.49 | 5.38 | 20.42 | 20.26 |
+| 23 | 6 | Tailor (+ the Farm's flax) 3.85, Hunter's Lodge 3.85, Work Yard 3.85, Farm 3.85 | 24.99 | 24.75 | 6.82 | 22.68 | 22.71 |
+| 24 | 6 | Hunter's Lodge 3.85, Tailor (+ the Farm's flax) 3.85, Work Yard 3.85, Farm 3.85 | 27.25 | 27.01 | 8.26 | 24.94 | 25.16 |
+| 25 | 6 | Hunter's Lodge 3.85, Tailor (+ the Farm's flax) 3.85, Work Yard 3.85, Farm 3.85 | 29.51 | 29.27 | 9.70 | 27.20 | 27.61 |
+| 26 | 6 | Hunter's Lodge 3.85, Tailor (+ the Farm's flax) 3.85, Work Yard 3.85, Farm 3.85 | 31.77 | 31.53 | 11.15 | 29.46 | 30.07 |
 
-**The three paces** (E-0241, D-0661): about 10% of mercs end a week Morale-walled in weeks 1-20 and 10-15% after; 83-94% of level-ups come the week the bar fills; the walled after week 20 are the questing squad. XP banks while Morale is short, by design (D-0308), so one merc's walled run is not a line.
+**The paper walkthrough of T2** (D-1048, D-1049): 23.1 weeks a level (T2's 195 purchases x 0.8 bought by the peak / 1.35 tree purchases a week (1.5 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 0.65 WP a tier-2 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 9) and catch up; the gold left at the peak (12241) carries into T3's first buys.
 
-The report also prints, per system, what section 6 reads. It should also print two spine reads: a production hand's work against the spine at the mean level, and the Effectiveness its workers stand in (E-0368).
+| Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 25.0 | 23.1 | 10 → 12 (7; 10) | 2 / 0 / 2 / 6 | 31.2 (0) | 7.8 / 5.4 / 11.6 | 18% = 12% + 5% + 1% + 0% | 3.33 (3.6) | 72% / 26% / 0% | 33.3 → 18 | 574 → 813 | 122 / 94 |
+| 8 | 48.2 | 23.1 | 12 → 14 (7; 12) | 2 / 0 / 2 / 8 | 31.2 (0) | 7.8 / 5.4 / 11.6 | 26% = 14% + 10% + 2% + 0% | 3.62 (4.0) | 77% / 22% / 0% | 36.2 → 26 | 813 → 2006 | 149 / 146 |
+| 9 | 71.3 | 23.1 | 14 → 16 (8; 14) | 2 / 0 / 2 / 10 | 31.2 (0) | 7.8 / 5.4 / 11.6 | 34% = 16% + 15% + 3% + 0% | 4.58 (5.5) | 80% / 19% / 0% | 45.8 → 34 | 2006 → 4244 | 267 / 199 |
+| 10 | 94.5 | 23.1 | 16 → 18 (8; 16) | 2 / 1 / 3 / 10 | 31.2 (0) | 7.8 / 5.4 / 11.6 | 42% = 18% + 20% + 4% + 0% | 4.56 (5.5) | 74% / 25% / 0% | 49.8 → 42 | 4244 → 7623 | 420 / 252 |
+| 11 | 117.6 | 23.1 | 18 → 19 (7; 18) | 2 / 2 / 4 / 10 | 31.2 (0) | 7.8 / 5.4 / 11.6 | 50% = 20% + 25% + 5% + 0% | 4.54 (5.5) | 69% / 30% / 0% | 53.7 → 50 | 7623 → 12241 | 515 / 305 |
 
-## 5. The budget tool: the WP spine
+**The paper walkthrough of T3** (D-1048, D-1049): 39.7 weeks a level (T3's 203 purchases x 0.8 bought by the peak / 0.82 tree purchases a week (1 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 1.40 WP a tier-3 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 14) and catch up; the gold left at the peak (85394) carries into T4's first buys.
 
-One number runs under every budget: **the WP a merc of each level is expected to make in a week of home work** (D-0921 to D-0924). A consumption rate, a wage, a quest's pay or a price is then read as a share or a multiple of it. The spine is a guiderail: it shows which numbers sit far from their neighbours, and the balancer decides which gaps are meant. `spine.ts` prints the spine and every budget below from `P`; the root targets and derived numbers of the current pass are in [balance-numbers.md](balance-numbers.md).
+| Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12 | 140.8 | 39.7 | 19 → 21 (14; 19) | 3 / 2 / 4 / 10 | 32.5 (0) | 7.8 / 6.6 / 10 | 64% = 22% + 34% + 8% + 0% | 5.01 (2.9) | 67% / 31% / 0% | 59.0 → 58 | 12241 → 14976 | 619 / 502 |
+| 13 | 180.4 | 39.7 | 21 → 23 (13; 21) | 3 / 2 / 4 / 12 | 32.5 (0) | 7.8 / 6.6 / 10 | 78% = 24% + 43% + 11% + 0% | 6.39 (3.9) | 70% / 28% / 0% | 72.9 → 68 | 14976 → 23164 | 732 / 699 |
+| 14 | 220.1 | 39.7 | 23 → 25 (13; 23) | 3 / 3 / 4 / 13 | 32.5 (0) | 7.8 / 6.6 / 10 | 92% = 26% + 52% + 14% + 0% | 7.28 (4.5) | 72% / 26% / 0% | 86.5 → 78 | 23164 → 37100 | 1068 / 896 |
+| 15 | 259.8 | 39.7 | 25 → 27 (13; 25) | 3 / 4 / 5 / 13 | 32.5 (0) | 7.8 / 6.6 / 10 | 106% = 28% + 61% + 17% + 0% | 7.39 (4.6) | 67% / 31% / 0% | 92.5 → 88 | 37100 → 56860 | 1479 / 1093 |
+| 16 | 299.4 | 39.7 | 27 → 28 (14; 27) | 3 / 5 / 6 / 13 | 32.5 (0) | 7.8 / 6.6 / 10 | 120% = 30% + 70% + 20% + 0% | 7.46 (4.6) | 63% / 35% / 0% | 98.2 → 98 | 56860 → 85394 | 1766 / 1290 |
 
-**spine(Lv) = W(the Job skill the level implies) × (1 + the band's expected Effectiveness)** (D-0923, D-0924), with W(skill) = `base.wpBase` + `base.wpPerLevel` × (skill − 1). The spine's set inputs are the Job skill's star and the expected Effectiveness by band; both are starting points.
+**The paper walkthrough of T4** (D-1048, D-1049): 71.8 weeks a level (T4's 142 purchases x 0.8 bought by the peak / 0.40 tree purchases a week (0.5 less the Unknown drops, D-1058) / 4 levels; Lv 20 twice (the grind), Lv 21 the cap); a rung every 3 weeks brings the manpower; a merc draws its row's goods (producers, the quest's 1x part in goods and its goods drops' discount bonus; items at 2.83 WP a tier-4 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 19) and catch up; the gold left at the peak (178785) is the end game's: T4 gold levels.
 
-- **The tier band** is the Morale tier a level needs: every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 (D-0300's anchors). "A tier-N merc" below is the band's middle level: Lv 5 / 12 / 16 / 20. (The 2026-11-18 lesson sets new tier start levels; section 8.)
-- **The expected Effectiveness by level band:** +10% / +25% / +40% / +50% for tier bands 1 to 4 (tier steps 5 / 10 / 15 / 15, toggles 5 / 10 / 15 / 20, gold levels 0 / 5 / 5 / 10, the relic 0 / 0 / 5 / 5). A merc works about half a tier ahead of its own band, because buildings are bought ahead of levels.
-- **A merc that only works at home** levels at the home XP rate with Morale never short; one that quests every week levels about four times as fast, and Morale is then its gate.
-- **W(Lv), a merc whose Job skill equals its level, is the ceiling.** Only training or a high-star skill gets there; a home-grown skill stands near three quarters of the level (findings, E-0368). Budgeting on W(merc level) overstates home output (findings).
+| Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 17 | 339.1 | 71.8 | 28 → 29 (23; 28) | 3 / 5 / 6 / 14 | 28.4 (0) | 8 / 6 / 0 | 144% = 30% + 83% + 25% + 6% | 9.13 (2.9) | 64% / 35% / 0% | 117.2 → 113 | 85394 → 63697 | 2075 / 1957 |
+| 18 | 410.9 | 71.8 | 29 → 30 (24; 29) | 3 / 5 / 6 / 15 | 28.4 (0) | 8 / 6 / 0 | 168% = 30% + 96% + 30% + 12% | 11.01 (3.5) | 65% / 34% / 0% | 138.3 → 128 | 63697 → 63099 | 2807 / 2623 |
+| 19 | 482.6 | 71.8 | 30 → 32 (24; 30) | 3 / 5 / 7 / 15 | 28.4 (0) | 8 / 6 / 0 | 192% = 30% + 109% + 35% + 18% | 11.76 (3.8) | 61% / 38% / 0% | 148.1 → 143 | 63099 → 85194 | 3679 / 3290 |
+| 20 | 554.4 | 143.5 | 32 → 34 (48; 32) | 3 / 6 / 8 / 15 | 56.8 (0) | 8 / 6 / 0 | 216% = 30% + 122% + 40% + 24% | 12.03 (3.9) | 57% / 42% / 0% | 158.5 → 158 | 85194 → 178785 | 4703 / 4622 |
+| 21 | 697.9 | 0 | 34 → 34 (0; 34) | 3 / 7 / 9 / 15 | 0 (0) | 8 / 6 / 0 | 240% = 30% + 135% + 45% + 30% | 12.23 (4.0) | 54% / 45% / 0% | 168.7 → cap | 178785 → 178785 | 4703 / 4622 |
 
-### The competent spine finds better workers (D-0937, D-0941, D-0942, D-0950, D-0951)
+**The old numbers reproduce the stall:** every tier-1 item drew the peak's 1.2 WP from Lv 1 (a ration 0.025 on top) and Lv 2 asked 10 Morale. The game's Lv 1 is 3 mercs with one producer (a quester and a Scribe), so the company drew 3.6 WP of vegetables a week against 1 made: the 15 vegetables lasted 5.8 weeks, a home worker needed 4.9 weeks of XP, and once the stock was out the Mess Hall gave 3.3 Morale against 10: nobody past Lv 1-2 (seeds 3 and 7, weeks 5-6).
+<!-- balance:opening:end -->
 
-The designer: "yes so midgame/late you need to find better workers is part of the design" and "pls rmb that 4* recruits should still feel special -- if you make them too common it defeats. i think the goal is 3-3.5 stars" ("for "most" workers").
+### Morale and Terror
 
-- **The competent column's Job skill** is 2★ to Lv 9, 3★ at Lv 10-14 and 3.5★ from Lv 15 (caps 9 / 13 / 15), with a few key Jobs at 4★ (the rare 4★ recruit and about two items a run, D-0950), each grown by home work.
-- **The 2★ worker never replaced is the floor.** The goods a level needs plus its wage take about the whole competent spine at Lv 20 and well over the floor's: the gap is what the climbing Morale table (D-0936) rewards. A well-run base reaches Lv 20 on its own work; a sloppy one needs quest gold late.
-- Skill Star-up stays off (D-0632). The auto-player hires a recruit for the Job stars it brings (D-0941).
+The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reach each level (R34), a thrall's upkeep, Defiance and the peg (R37-R39).
 
-### What is in the spine and what is not (D-0924)
+<!-- balance:morale:start -->
+| Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: dread goods at the peak (T less the staff service) | Dread options (to the tier) | **A dread item's draw at the tier** (the mercs' formula, D-1069) | Its Terror | Against a merc's per-option draw |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| T1 | 6 | 0.99 | 1.19 | 5 + 1 | 0.199 | 2.0 | 0.90 | 6 | 0.112 | 1.1 | 0.68x |
+| T2 | 11 | 4.54 | 14.94 | 22 + 1 | 0.650 | 6.5 | 3.42 | 18 | 0.366 | 3.7 | 1.85x |
+| T3 | 16 | 7.46 | 55.86 | 39 + 1 | 1.397 | 14.0 | 5.30 | 30 | 0.786 | 7.9 | 4.22x |
+| T4 | 21 | 12.23 | 164.25 | 57 + 1 | 2.832 | 28.3 | 8.38 | 42 | 1.594 | 15.9 | 7.56x |
 
-Each multiplier is counted in one place.
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Morale to reach it | 0 | 0 | 2 | 4 | 6 | 8 | 11 | 18 | 26 | 34 | 42 | 50 | 58 | 68 | 78 | 88 | 98 | 113 | 128 | 143 | 158 |
+| Terror to reach it (a thrall: ¾ of a merc's Morale goods, staff service and wage, D-1060, D-1064) | 0 | 1 | 2 | 3 | 4 | 6 | 8 | 14 | 20 | 26 | 32 | 39 | 46 | 53 | 60 | 68 | 76 | 87 | 98 | 110 | 122 |
+| A thrall's upkeep T: its staff service + its dread goods (WP, D-1067) | 0.45: 0 + 0.45 | 0.52: 0 + 0.52 | 0.67: 0 + 0.67 | 0.67: 0 + 0.67 | 0.82: 0 + 0.82 | 0.90: 0 + 0.90 | 2.19: 0 + 2.19 | 2.87: 0 + 2.87 | 3.59: 0 + 3.59 | 3.96: 0.42 + 3.54 | 4.26: 0.83 + 3.42 | 4.65: 0.89 + 3.76 | 5.69: 0.90 + 4.79 | 6.79: 1.37 + 5.42 | 7.24: 1.86 + 5.38 | 7.66: 2.36 + 5.30 | 9.09: 2.59 + 6.50 | 10.75: 2.82 + 7.93 | 11.48: 3.05 + 8.43 | 12.26: 3.82 + 8.44 | 13.03: 4.64 + 8.38 |
+| Its Defiance (the row's Merc WP, D-1063) | 1 | 1.50 | 2.05 | 2.63 | 3.22 | 3.85 | 4.72 | 5.67 | 6.70 | 7.81 | 9 | 10.66 | 12.46 | 14.40 | 16.48 | 18.70 | 21.96 | 25.46 | 29.20 | 33.18 | 37.40 |
+| Thralls a master handles, the Chamber's toggles off / on (its row's E holds their net) | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 3.83 / 4 | 3.68 / 4 | 3.55 / 4 | 3.44 / 4 | 3.33 / 4 | 3.17 / 4 | 3.03 / 4 | 2.92 / 4 | 2.82 / 4 | 2.73 / 4 | 2.64 / 4 | 2.57 / 4 | 2.51 / 4 | 2.46 / 4 | 2.41 / 4 |
+| The group's net a manpower point over a merc's, toggles off / on (the peg 4/3 = 1.333) | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.29 / 1.333 | 1.24 / 1.333 | 1.18 / 1.333 | 1.16 / 1.333 | 1.14 / 1.333 | 1.12 / 1.333 | 1.06 / 1.333 | 1.00 / 1.333 | 1.00 / 1.333 | 0.99 / 1.333 | 0.96 / 1.333 | 0.92 / 1.333 | 0.93 / 1.333 | 0.93 / 1.333 | 0.94 / 1.333 |
+| Staff service a merc at the row | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4.2 | 8.3 | 8.9 | 9 | 13.7 | 18.6 | 23.6 | 25.9 | 28.2 | 30.5 | 38.2 | 46.4 |
+| Tier-1 items that reach it | 0 | 0 | 2 | 3 | 4 | 5 | 6 | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + |
+<!-- balance:morale:end -->
 
-| Multiplier | Side | How it is counted |
-|---|---|---|
-| Base work W(skill) | **in** | The Job skill a level implies: worked since the merc joined (`roster.skillXpWork` a week against the merc XP); never past the merc's level; slowed at its star's cap |
-| Attribute and INT on the skill | **in, at x1** | An average 10. A good placement is the player's gain |
-| Worker mods (Diligent, Lazy, a wanted trait) | **in, at 0** | They average out |
-| Building Effectiveness: tier steps, toggles fed, gold levels, the building's relic | **in** | The level band's expected total |
-| Morale | **in, as a condition** | The row assumes Morale supports the level. It is a gate, not a multiplier |
-| Tiles | out | The spine assumes every WP finds a tile. Work no tile takes is a gap (section 6, goods) |
-| Prestige dimming, the manpower overage, events | out | Deviations |
-| A toggle's input, the wage, the baskets | out: costs | The spine is gross. Each cost is a share of it |
-| A recipe's inputs | out | A WP of work adds a WP of value at the cheapest recipe (E-0362); the bench's "goods made in WP" counts inputs again, so it is not the spine |
-| Prestige a WP (`prestige.buildingPerW`), the unique bonus, a relic's stars | out: the Prestige side | A conversion, used only under "Prestige" |
-| Quest pay: difficulty, the level term, the W cap, the star | out: the quest side | Together they are the quest's multiple of the spine. The home side never adds them |
-| The Market's markup, the Supply's price, the goods discount on drops | out: the gold side | Exchange rates between gold and goods |
+**The thrall walkthrough:** a company that builds the Prison when T2 opens, every captive broken into a thrall (an upper bound), against the same manpower in mercs.
 
-### What raises WP per merc (D-0936: the way up the levels)
+<!-- balance:thralls:start -->
+| Tier | Opens (week) | Captives a week (one every N weeks) | Captives over the tier | Thralls held by its peak (all broken, an upper bound) | Dread items on to hold its first level | To climb past its peak (of the options) | Masters at the peak (toggles on): Defiance / a master's Control, whole | Their manpower | Thralls' net less the masters' upkeep (WP a week) | The same manpower in mercs | Gain (whole masters) | Gain at the exact masters (the peg) | Of the company's WP (whole) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T2 | 25 | 0.016 (62.8) | 1.8 | 1.8 | 3 | 9 of 18 | 0.46 → 1 | 1.9 | 3.1 | 6.4 | -3.3 | 1.5 | -2.4% |
+| T3 | 140.8 | 0.015 (68.5) | 2.9 | 4.7 | 4 | 7 of 30 | 1.18 → 2 | 4.4 | 31.9 | 37.1 | -5.2 | 10 | -1.2% |
+| T4 | 339.1 | 0.012 (86.9) | 4.1 | 8.9 | 4 | 5 of 42 (Lv 21, the cap) | 2.22 → 3 | 7.4 | 164.1 | 148.9 | 15.1 | 44.4 | 1.4% |
+<!-- balance:thralls:end -->
 
-With a flat price for Morale and Prestige and a climbing requirement, a company climbs by making more WP per merc. The levers, on a worker at the spine:
+**Morale and Prestige in WP at the tier peaks** (R13):
 
-| Lever | Size | How the player gets it |
-|---|---|---|
-| The Job skill | `base.wpPerLevel` a skill level; a higher-star skill keeps climbing past a 2★ cap | keep a merc on one Job; place the high-star skills; find better workers |
-| The attribute | `roster.skillAttr` of the skill level a point over 10 | placement |
-| Worker traits | `base.diligentMod`, `base.wantedTraitMod` (`base.lazyMod` against) | placement |
-| Tier steps | `base.tierStepMod` each, tier 1's Fittings upgrade too (D-1041) | Prestige and goods |
-| Output toggles fed | `base.toggleShown` × its step's `base.toggleNet` each on the work its tiles take, for input worth the net of that work (D-1023, D-1024) | feeding them is the chain |
-| Gold levels (a production building's per good) | `base.goldBranch.pct` a level | the endless sink (D-1018) |
-| The building relic | `base.relicModCoef` × its slot score ^ `base.relicModPower`, no cap (D-1022, D-1041) | the Forge |
-| Tiles | work no tile takes is lost | buy tiles, paint them |
-| Chains | `base.chainPremium` more value a processing step (D-0930): a hand's WP on a deeper good is worth more | the chain's buildings and hands |
-| Prestige held | a shortfall dims the newest upgrades | keep Prestige ahead of use |
+<!-- balance:units:start -->
+| Lv | Merc WP | Morale share | **Morale a merc (WP a week)** | shown | Manpower | **Prestige held (company WP)** | shown | Prestige a merc (WP) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 80% | **0.6** | 6 | 4 | **0** | 0 | 0 |
+| 6 | 3.85 | 34% | **1.0** | 10 | 8 | **7.7** | 77 | 1.0 |
+| 11 | 9 | 69% | **5.4** | 54 | 18 | **42** | 420 | 2.3 |
+| 16 | 18.70 | 63% | **9.8** | 98 | 27 | **147.9** | 1479 | 5.5 |
+| 21 | 37.40 | 54% | **16.9** | 169 | 34 | **470.3** | 4703 | 13.8 |
+<!-- balance:units:end -->
 
-A sloppy base loses the toggles (no inputs), the tiles (work idle), the skills (Jobs swapped) and the steps: about half its WP per merc (E-0364 measured the auto-player's production hands at 0.5-0.65 of the spine's base).
+### Prestige and time
 
-### Budgets, each against the spine
+The Prestige a purchase holds and the rungs (R40, R41, R77); the purchases by tier, the weeks a level and the XP to next (R49-R51).
 
-The gold-side budgets below (quest pay, wages, gold shares, prices) are the working frame from before the method of section 3. Under it, gold is derived later from gold's value; these budgets stay as checks until a pass derives the gold side (section 8).
-
-**Working calls on the frame** (E-0368): gold has its own ledger, since home work makes goods and quests make gold and only the Market and the Supply bridge them; prices and Effectiveness totals hang off a building's tier; tier 4 is the balancer's to judge (a luxury quest gold carries, or a lower draw). Combat odds, the pacing lines and the pressure principle are not WP budgets; they are tuned against windows (sections 4 and 6).
-
-**Consumption: X per tier. Side: a cost, out of the spine** (additive draws D-0927, D-0928; spending bars D-0929, D-0931; X per tier D-0934; a flat price and a climbing requirement D-0936).
-- Each item a unit gets draws its tier's X (`morale.itemWp`) a week whatever else is on, in units X ÷ its good's value. A good raised on its spending bar to tier T draws X[T] and gives tier T's points (`morale.itemPoints`).
-- **A Morale point costs the same at every tier and step:** X[T] = c × T (D-0934, D-0936). At max spending every good draws the same WP and gives the same Morale (D-0929 point 4).
-- **The climb is in `morale.forLevel`** (D-0936): each level past the opening needs more than the last, so the goods a level needs take a rising share of the spine. `paper-x.ts` prints the WP every need to each tier takes against the anchor level's spine.
-- **Every merc draws every item that is on, whatever its level.**
-- **Thralls draw alike:** a dread item draws X (no double draw since D-0927); Terror counts it twice (`morale.dreadFactor`). A thrall's upkeep is about two thirds of a merc's (D-0299).
-- **The opening's clock** (D-0452) is kept by small starting stocks (`start.stock`).
-- **Draws felt in units from week 1** (D-1007, BT-015): today's draws are too small to bite; restoring them means raising the draws in units, then re-tuning Morale's price, the Morale-walled window and the WP sources so a run still progresses.
-
-**Production Effectiveness (D-0921 point 2). Side: the expected total is in the spine; only a building's distance from it is budgeted here.**
-
-| | T1 | T2 | T3 | T4 |
+<!-- balance:prestige:start -->
+| Lv | 6 | 11 | 16 | 21 |
 |---|---|---|---|---|
-| Budget: a building's expected total at its tier | +0% | +15% | +30% | +45% |
-| of it the tier steps (`base.tierStepMod` each) | 0 | 1 step | 2 steps | 3 steps |
-| left for goods fed, gold levels and the relic | the rest | | | |
+| Prestige held (shown) | 77 | 420 | 1479 | 4703 |
+| A purchase of the tier holds | 1 | 2 | 7 | 28 |
 
-The cards (which building has which toggle at which tier) are the designer's; the balancer's levers are the percentages. The six Morale buildings have no toggle by design (wp-model.md); gold levels are their only other source. `spine.ts` lists the buildings off this budget.
+| Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 232 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 699 |
+| Prestige held it needs | 20 | 21 | 26 | 27 | 32 | 33 | 103 | 119 | 135 | 244 | 429 | 617 | 900 | 1483 | 4709 |
+| Manpower it adds | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Manpower limit after it | 7 | 8 | 8 | 8 | 8 | 8 | 10 | 10 | 12 | 14 | 18 | 21 | 23 | 27 | 34 |
 
-**Quest pay (principle 8). Side: the multiple holds every quest-side multiplier.** A goer's share of a 1★ quest's budget, in spines of a merc at the world level:
+233 rungs in all; the manpower limit starts at 5 and ends at 34. A maxed Prestige building holds 523 (the unique bonus's scale).
+<!-- balance:prestige:end -->
 
-| | Easy | Medium | Hard | Nightmare |
-|---|---|---|---|---|
-| **Budget** | **3** | **6** | **12** | **18** |
+<!-- balance:time:start -->
+| Tier | Purchases in the tree | Build | Tier | Toggle | Special | Slot | Yield | Room | Relic | of them need items and servings | Holding Prestige | Bought (80%) | Purchases a week | Weeks in the tier | Weeks a level | ΔPrestige over the tier | **Prestige a purchase holds** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T1 | 59 | 21 | 24 | 0 | 7 | 1 | 2 | 4 | 0 | 0 | 51 | 47.2 | 2 | 23.6 | 4 | 77 | 1 (1.52 at Lv 4, its tightest level) |
+| T2 | 195 | 17 | 58 | 27 | 19 | 4 | 17 | 12 | 2 | 39 | 165 | 156 | 1.50 | 104 | 23.1 | 343 | 2 (2.05 at Lv 8, its tightest level) |
+| T3 | 203 | 3 | 50 | 33 | 38 | 3 | 27 | 10 | 0 | 39 | 176 | 162.4 | 1 | 162.4 | 39.7 | 1059 | 7 (7.59 at Lv 13, its tightest level) |
+| T4 | 142 | 0 | 0 | 30 | 43 | 0 | 21 | 8 | 0 | 40 | 119 | 113.6 | 0.50 | 227.2 | 71.8 | 3223.5 | 28 (28.67 at Lv 20, its tightest level) |
 
-- Held flat: a quest week is worth the same number of home weeks at every level. `budgetPerLevel` sets how the multiple climbs; leave it climbing only if late quests are meant to pull ahead, and then give the late gold something to buy.
-- **The pay rises to cover the pack** (D-0991, E-0370): a packed quest nets what it paid before its items (`items.share` of the pay per item carried), so the multiple is read net of the pack.
-- **Hard against medium:** hard's expected pay at its target odds is "a little" above medium's (E-0039).
+599 purchases in all. Derived, not a target: Lv 20 is reached about week 554, Lv 21 (the grind, x2 Lv 20's weeks) about week 698.
 
-**Wages and the gold ledger. Side: gold. Shares of the gold a week, not of a merc's home WP.**
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Merc XP to next | 15 | 32 | 66 | 104 | 108 | 113 | 451 | 469 | 486 | 503 | 521 | 922 | 952 | 982 | 1012 | 1041 | 1938 | 1991 | 2045 | 4198 |
+| Skill XP to next | 10 | 20 | 40 | 60 | 60 | 60 | 231 | 231 | 231 | 231 | 231 | 397 | 397 | 397 | 397 | 397 | 718 | 718 | 718 | 1435 |
+<!-- balance:time:end -->
 
-| Use of gold | Budget |
-|---|---|
-| Wages | 20-25% |
-| Builds and upgrades | 40% |
-| The Market's goods | 15% |
-| Healing, the Forge, tickets | 10% |
-| Late sinks: gold levels, tiles, the Warehouse's Guild Vaults, premium tickets | 10-15% |
+### Prices and the Contracts Office
 
-D-0526 aims wages at 25-30% of quest pay (section 8 lists the mismatch with the 20-25% share here).
+One price a tier at its middle row (R49), its goods and gold parts; the office's prices from the peg (R46, R53).
 
-**Prices. Side: the goods part against the spine, the gold part against quest pay. Prestige is apart.**
-- Read a node's goods part in merc-weeks of a tier-N merc's spine, and its gold part in medium quests of a squad of 3 at that level.
-- **Budget:** the 40% of gold that goes to builds and upgrades buys about one node a week at every stage (principle 2).
-- No node costs more than one medium quest in gold; a tier step waits on Prestige and goods, not gold.
-- Each tier costs about three times the last in merc-weeks.
-
-**Payback: ways to buy more output (Song of Syx: the same ceiling for every industry). Side: what each adds is measured on the spine's base work.**
-- **Budget: 5 to 25 weeks, longer at later tiers,** for a worker slot, a bought tile, an output toggle and a gold level alike. Price every +% as WP of goods to compare like with like.
-- A gold level is one system (D-1018): per good on a production building, gold only; per building elsewhere (Prestige, Morale and quest buildings), where it also holds Prestige; on a Prestige building a WP is `prestige.buildingPerW` Prestige held.
-- A tier step by itself is a gate, priced for what it opens, not by its payback.
-- Gold levels are the late sink; their payback is not the point (BT-008).
-
-**The Market, requests, healing, the Forge. Side: gold** (formulas in section 7). Read each in spine terms: the Market's markup against a goer's week (one hard quest's gold buys several merc-weeks of home goods, so only a large markup makes quest gold the worse way to get goods); a Supply as a home hand's week of goods sold; a Merc loan near a medium goer's week (E-0371); healing 5-12% of quest pay; a forge about 1% of gold; a 1★ Unknown about a merc-week at every level; the Forge's need met at 1★ by a low Forger in a bare Forge and at 5★ only by a skill-15 Forger in a whole Forge (D-0802, D-0803).
-
-- **Home goods against the Market (D-0916).** A markup alone cannot make home goods the norm (findings): a hand moved from a Prestige building to a workshop gives up more in Prestige than the goods it saves in gold, and one goer's week buys several merc-weeks of goods. The levers, by size: the stall's stock (`roster.marketStandingQty`; it caps what gold can buy), less late gold (quest pay), a markup well above 3 on the upper tiers, and last the price of the makers' steps and yields.
-- **Requests:** if requests are to be a way to play (BT-009), size the board as a share of quest pay.
-
-**Prestige and manpower. Side: Prestige. One conversion: a Prestige building holds `prestige.buildingPerW` × its work.**
-- **Budget:** Prestige takes about a fifth of the company's hands at rung 20 and two fifths at rung 50.
-- A rung adds `prestige.manpower.perRung` to the limit and asks a growing step more Prestige. Past the rung where a rung asks more of a hand than the manpower it gives (about rung 55 to 65), the ladder has its soft end; a long game should end near it.
-- Research and upgrade costs are small shares of one Prestige hand's hold (`prestige.tierStep`, `prestige.otherNode`, `prestige.research`); the Prestige research is the dear one.
-
-## 6. Targets and levers by system
-
-Each row: what to aim at and the first lever. A window with a decision or an experiment beside it has been used on a bench; the others are this guide's starting points. A miss is fine when the record says why. Today's reads are in the last pass's record and [balancer-todo.md](../balancer-todo.md).
-
-### Combat odds
-
-Odds are not a WP budget. They are tuned on the shown odds of the squad a player would send, with the pack it would carry.
-
-**The one quest table: reward multiplier, balanced pack and win rates by pack** (the designer: "pls unify this "batlte items required" with the combat probability wining table thing so it doesnt drift"; the multipliers and packs from section 3 step 3's quest reward lines; the win rates D-1006, with D-1005 for medium and D-0987 for hard's empty squad). The balanced pack is one column for both sides: the reward budget counts its items, and the odds with it are its target; the odds column it matches is Claude's reading. Win rates by pack: sent empty / with the T1-T2 basics / wrong counters / right counters / right counters and a squad matched to the mods.
-
-| Quest | Quest multiplier (reward) | Balanced pack: the battle items the reward budget counts AND the pack the target odds assume | Odds with the balanced pack | Empty | Basics | Wrong counters | Right counters | Matched | Lever |
+<!-- balance:prices:start -->
+| Tier | Priced at Lv | Progress WP a week | Purchases a week | Price of a purchase (WP) | (gold) | Its goods part (WP) | Its gold part | The goods, any of | Prestige it holds |
 |---|---|---|---|---|---|---|---|---|---|
-| Easy (won empty most of the time, D-0984; may carry items, D-1001) | 1.75× | none | ~95 (empty) | ~95 | ~97 | | | | `quest.enemyBudget` easy |
-| Medium | 2× | one T1 | ~80 (= Basics) | ~50, injuring about 2 mercs in 3 | ~80, about 1 in 4 injured | ~80 | ~85 | ~92 | `enemyBudget` medium; medium mods at low stars |
-| Hard | 2.25× | two T1 + one T3 (designer: "nvm two T1 and one T3 is the way") | ~70 (= Right counters) | ~10 (the matched squads; the rest near 0) | ~20 | ~30 | ~70 | ~85 | `enemyBudget` hard, the mods' stars and `fight.modThreat` |
-| Nightmare | 2.5× | one T1/T2 + one T3 + one T4 | ~60 (= Right counters; derived: at 2.5× it then expects about 1.35× a hard quest's surplus, where 45 expected a third of it) | ~0 | ~5 | ~15 | ~60 | 80-90 (designer: fitting, optimized mercs with full items) | `enemyBudget` nightmare |
+| T1 | 3 | 11.2 | 2 | 5.6 | 56 | 1.9 | 37 | 1.9 wood | 1 |
+| T2 | 9 | 33.3 | 1.50 | 22.2 | 222 | 7.4 | 148 | 7.4 wood | 2 |
+| T3 | 14 | 150.1 | 1 | 150.1 | 1501 | 50 | 1001 | 23.8 planks or 50 stone | 7 |
+| T4 | 19 | 456.5 | 0.50 | 912.9 | 9129 | 304.3 | 6086 | 96.6 iron or 304.3 clay | 28 |
+<!-- balance:prices:end -->
 
-- **Medium is doable without items but injures; the counters are for hard quests** (D-1005). Deaths are rare.
-- **The War Room ladder** (D-1006): tier 1 Medium quests (2 easy, 1 medium); tier 2 (1 easy, 2 medium); tier 3 Hard quests; tier 4 Nightmare quests (plus the standing nightmare).
-- **Item sizes are now the balancer's** (were the designer's, D-0983; the designer, 2026-11-18: "the combat part / battle item u should do it yourself later"); with them the enemy budgets, the mods' severity and `modThreat`.
-- **Measure item power and card spread on the break-even enemy budget** (`b50.ts`), not on mean odds: the cards are bimodal (findings, E-0371). Read the share of boards in each odds bin, not only the mean. Won rates say little, because a sensible player takes sure cards.
-- **A battle item cannot carry a card while the cards' spread for one squad is wider than the whole pack's lift** (findings; BT-014 is open).
+<!-- balance:office:start -->
+| Office tier | Priced at Lv | Side incomes a week (WP) | Offers a week | Surplus an offer, S (WP) | Supply bundle (WP), paid 1.5x | Loan fee (x the merc's base work) | Relic / Captive buyer (x the floor) | The row's Effectiveness | Its W for toggles (side income at 0%) |
+|---|---|---|---|---|---|---|---|---|---|
+| T1 | 3 | 4.0 | 1 | 4.0 | 10.6-21.3 | - | - | 3% | 3.9 |
+| T2 | 9 | 12.7 | 2 | 6.4 | 8.5-16.9 | 2.61x | 1.29x | 34% | 9.5 |
+| T3 | 14 | 57.8 | 3 | 19.3 | 12.9-25.7 | 4.49x | 1.13x | 92% | 30.1 |
+| T4 | 19 | 159.8 | 5 | 32.0 | 14.2-28.4 | 6.12x | 1.04x | 192% | 54.7 |
+<!-- balance:office:end -->
 
-| Target | Window | Lever |
+### Quests and loot
+
+The quest budgets (R42, R43, R45), the loot on paper (R56-R67), the ticket counts, the box rungs (R78), the Value anchors (R75), the captive requests (R54) and the Inn's rarity (R70).
+
+<!-- balance:quests:start -->
+| Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items' share | Of the company's week | Win odds | Surplus on a win | Surplus expected | Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Easy | 6 | 3.85 | 2 | 7.7 | - | 1.75x | 11.3 | 113 | 0% | 49% | 95% | 11.7 | 11.3 | 0.68: 46% / 50% / 5% |
+| Medium | 6 | 3.85 | 2 | 7.7 | 1.2 | 2x | 17.7 | 177 | 13% | 77% | 80% | 17.8 | 15.0 | 0.94: 33% / 51% / 16% |
+| Medium | 11 | 9 | 2 | 18 | 2.4 | 2x | 40.8 | 408 | 12% | 29% | 80% | 40.6 | 34.1 | 0.91: 28% / 46% / 26% |
+| Hard | 12 | 10.66 | 3 | 32.0 | 18.7 | 2.25x | 126.2 | 1262 | 37% | 76% | 70% | 114.9 | 88.2 | 1.12: 23% / 39% / 38% |
+| Hard | 16 | 18.70 | 3 | 56.1 | 30.3 | 2.25x | 216.4 | 2164 | 35% | 52% | 70% | 198.3 | 152.6 | 1.11: 22% / 39% / 39% |
+| Nightmare | 17 | 21.96 | 3 | 65.9 | 102.4 | 2.5x | 447.0 | 4470 | 61% | 87% | 60% | 376.4 | 248.7 | 1.34: 26% / 40% / 34% |
+| Nightmare | 21 | 37.40 | 3 | 112.2 | 143.1 | 2.5x | 638.2 | 6382 | 56% | 60% | 60% | 540.7 | 358.3 | 1.34: 26% / 40% / 33% |
+<!-- balance:quests:end -->
+
+<!-- balance:loot:start -->
+| Lv | Weekly quest | Coin share (D-1099 point 16) | Loot part (WP) | Value received a WP of it | Gold (WP, the gold half + the pull's, less the pack) | Goods at home value (WP) | In kind: tickets, items (WP) | The purchases' goods part (WP) | Of it bought at the stall | Morale goods the producers make (WP) | Recruit / captive / Material tickets a week | Lootboxes a week |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Easy | 101% | 0.5 | 1.03 | 1.7 | 0 | 0 | 0.5 | 0.5 | 2.4 | 0 / 0 / 0 | 0.26 |
+| 2 | Medium | 77% | 2.8 | 1.19 | 4.1 | 1.6 | 0.2 | 2.7 | 1.1 | 2.4 | 0.127 / 0 / 0 | 0.59 |
+| 3 | Medium | 76% | 3.8 | 1.17 | 5.5 | 1.9 | 0.6 | 3.5 | 1.6 | 4.0 | 0.264 / 0 / 0 | 0.59 |
+| 6 | Medium | 76% | 7.1 | 1.17 | 10.2 | 3.6 | 1.1 | 6.6 | 3.0 | 8.0 | 0.252 / 0 / 0 | 0.56 |
+| 7 | Medium | 73% | 8.7 | 1.13 | 12.0 | 3.3 | 2.7 | 6.9 | 3.6 | 27.9 | 0.034 / 0.029 / 0.318 | 0.46 |
+| 9 | Medium | 72% | 12.2 | 1.13 | 16.9 | 5.1 | 3.4 | 10.0 | 4.8 | 65.5 | 0.026 / 0.020 / 0.212 | 0.39 |
+| 11 | Medium | 73% | 16.3 | 1.13 | 22.9 | 7.2 | 4.0 | 13.6 | 6.4 | 84 | 0.028 / 0.020 / 0.194 | 0.38 |
+| 12 | Hard | 63% | 63.1 | 1.12 | 44.8 | 22.2 | 21.2 | 31.1 | 8.9 | 97.8 | 0.031 / 0.022 / 0.235 | 0.48 |
+| 14 | Hard | 63% | 82.2 | 1.12 | 59.2 | 29.2 | 27.2 | 41.0 | 11.7 | 171.6 | 0.030 / 0.020 / 0.202 | 0.46 |
+| 16 | Hard | 62% | 108.2 | 1.11 | 77.6 | 37.4 | 37.6 | 53.2 | 15.8 | 207.4 | 0.029 / 0.019 / 0.194 | 0.46 |
+| 17 | Nightmare | 58% | 268.2 | 1.12 | 86.2 | 88.5 | 73.9 | 94.1 | 5.6 | 262.6 | 0.036 / 0.021 / 0.204 | 0.57 |
+| 19 | Nightmare | 57% | 342.9 | 1.12 | 111.8 | 112.7 | 95.2 | 120.4 | 7.7 | 361.7 | 0.037 / 0.021 / 0.197 | 0.57 |
+| 21 | Nightmare | 58% | 382.9 | 1.12 | 126.9 | 126.9 | 104.6 | 135.6 | 8.7 | 427.4 | 0.036 / 0.021 / 0.190 | 0.56 |
+
+| Ticket row | Weight (was 0.5 / 0.3 / 0.2) | Tickets a game from loot | The rows need | From the ladder (outside bonus) | How the need is counted |
+|---|---|---|---|---|---|
+| Recruit | 0.0456 | 28.2 | 29 | 2 | the Lv 21 manpower (34) less the 3 starters less the ladder's 2 |
+| Captive | 0.0495 | 14.0 | 14.1 | 18 | half the recruits loot deals (D-1099 point 11: "half of mercs") |
+| Material | 0.453 | 139.3 | 141.4 | 18 | the anchors' relics in the slots at the tier peaks from the Forge's tier (T2-T4: 31.2 / 60.6 / 67.6: non-housing buildings x BOUGHT + a room a merc from the second anchor relic), refilled each tier, less the ladder's; loot deals T2 / T3 / T4 26.8 / 41.5 / 71.0, the ladder 3 / 6 / 9 |
+
+| Box rung | After rung | At Lv (week) | Worth (gold): a week of progress there (D-1099 point 23) |
+|---|---|---|---|
+| 1★ | 0 | 1 (0) | 15 |
+| 2★ | 6 | 6 (19.0) | 209 |
+| 3★ | 38 | 11 (117.6) | 448 |
+| 4★ | 98 | 16 (299.4) | 1973 |
+| 5★ | 231 | 21 (697.9) | 5114 |
+
+The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: [12, 2, 233] [24, 2, 333] [36, 2, 389] [48, 3, 1145] [60, 3, 1319] [72, 3, 1319] [84, 3, 1501] [96, 3, 1689] [108, 4, 1973] [120, 4, 3563] [132, 4, 3563] [144, 4, 4047] [156, 4, 4047] [168, 4, 4565] [180, 4, 4565] [192, 4, 5114] [204, 4, 5114] [216, 4, 5114] [228, 4, 5114]. The ladder's own tickets a game: 2 recruits, 18 captives, 18 Materials, 1 relics, 19 boxes.
+
+| Anchor Lv | Relic from | Its value (gold) | Value star | Value bonus (the share divides by it) |
+|---|---|---|---|---|
+| 11 | the weekly quest's Material | 126 | 2★ | x1.06 |
+| 16 | the weekly quest's Material | 672 | 3★ | x1.09 |
+| 21 | the weekly quest's Material | 3207 | 5★ | x1.15 |
+
+| Captive request (easy) at Lv | Ask XP (two lessons) | Ask WP | Budget at the row's E (gold) | Weeks (Trainers) | Surplus a Trainer-week (WP) | A quester-week's surplus (WP) |
+|---|---|---|---|---|---|---|
+| 6 | 36 | 7.2 | 139 | 2.5 (1) | 2.7 | 7.5 |
+| 11 | 240 | 48 | 1260 | 3 (2) | 13 | 17.1 |
+| 16 | 620 | 124 | 4774 | 3.5 (2) | 50.5 | 50.9 |
+| 21 | 1456 | 291.2 | 17326 | 4 (2) | 180.2 | 119.4 |
+
+| Inn / Captive Market at Lv | One worker's base WP | No-toggle Effectiveness bonus | Ticket IR = k x WP x E |
+|---|---|---|---|
+| 1 | 1 | 0% | 0% |
+| 6 | 3.5 | 10% | 9% |
+| 11 | 6 | 25% | 39% |
+| 16 | 8.5 | 50% | 111% |
+| 21 | 11 | 105% | 300% |
+
+k = 0.26 (INN_IR_TOP 3 / (base WP x E) at Lv 21). The Broker's Hall's toggles' W by tier: 1.5 / 3.8 / 11.3 / 15 WP; a reroll 10 gold.
+<!-- balance:loot:end -->
+
+### Effectiveness and relics
+
+The sources and their sizes (R17-R20), the relic star table and the anchors (R72).
+
+<!-- balance:effectiveness:start -->
+| Source | Size | Opens | Price |
+|---|---|---|---|
+| Tier step | +10% each, T1 to T4 | a step a tier (the T1 step a tier-1 upgrade) | one purchase of its tier |
+| Toggle | net +25% / 35% / 45% by its step, shown x2 | one a tier from T2; a step up a tier (a supplies upgrade) | one purchase to unlock, one a step; draws goods worth its net x the building's base WP a week |
+| Building relic | by star 1-5★: 5% / 6% / 9% / 14% / 20% | T2 (the split's first relic share); the quadratic through the designer's anchors (D-1046) |
+| Room relic | the same star table on its merc's work and fights | a work skill: working levels = the star's share x the merc's base WP / INCREMENT / (1 + the row's Effectiveness) (D-1061), a 3★ 9% and a 5★ 20% of its work at every level; Combat and Magic: ln(1 + the share) / ln(1.2) levels, the share of its damage on the fight's level table (D-1062): 1★ +0.3, 2★ +0.3, 3★ +0.5, 4★ +0.7, 5★ +1 |
+| Gold level | +10% each | T4 only | 9129 gold, each next x1.5 (three: 43363); off production also 28 Prestige, each next +14 |
+
+| Lv | Relics' share | Relics (the designer's anchors) | Star | A relic's share | The star table gives |
+|---|---|---|---|---|---|
+| 11 | 5% | 1 | 1★ | 5% | 5% |
+| 16 | 20% | 2 | 3★ | 10% | 9% |
+| 21 | 45% | 2 | 5★ | 23% | 20% |
+<!-- balance:effectiveness:end -->
+
+### Battle items
+
+<!-- balance:items:start -->
+| Battle item | Tier | Its budget (merc WP) | Pinned at Lv | **Value (WP)** | Gold | Goods a quest, before the Arsenal's discount |
+|---|---|---|---|---|---|---|
+| Bandages | T1 | 0.33 | 3 | 0.68 | 7 | 0.68 herbs |
+| Whetstone | T1 | 0.33 | 3 | 0.68 | 7 | 0.68 stone |
+| Padded jack | T1 | 0.33 | 3 | 0.68 | 7 | 0.68 hides |
+| Map | T2 | 0.33 | 9 | 2.23 | 22 | 1.06 parchment |
+| Healing draught | T2 | 0.33 | 9 | 2.23 | 22 | 0.2 potion |
+| Smelling salts | T2 | 0.33 | 9 | 2.23 | 22 | 1.06 salt |
+| Fire Bomb | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 bombs |
+| Frost Bomb | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 bombs |
+| Lightning Bomb | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 bombs |
+| Spirit Bomb | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 bombs |
+| Dark Bomb | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 bombs |
+| Scroll: Explosion | T3 | 1.30 | 14 | 18.72 | 187 | 2.48 magic scrolls |
+| Scroll: Arcana | T3 | 1.30 | 14 | 18.72 | 187 | 2.48 magic scrolls |
+| Venom | T3 | 1.30 | 14 | 18.72 | 187 | 4.71 poison |
+| Paralytic Poison | T3 | 1.30 | 14 | 18.72 | 187 | 4.71 poison |
+| Corrosive Poison | T3 | 1.30 | 14 | 18.72 | 187 | 4.71 poison |
+| Numbing Poison | T3 | 1.30 | 14 | 18.72 | 187 | 4.71 poison |
+| Soulbane Poison | T3 | 1.30 | 14 | 18.72 | 187 | 4.71 poison |
+| Withering rite | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 charms |
+| Purifying incense | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 charms |
+| Vigil charm | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 charms |
+| Null ward | T3 | 1.30 | 14 | 18.72 | 187 | 4.35 charms |
+| Turn undead scroll | T4 | 4.20 | 19 | 122.64 | 1226 | 7.89 spirit essence + 8.14 magic scrolls |
+| Coating: Melting | T4 | 4.20 | 19 | 122.64 | 1226 | 7.71 fire essence + 15.43 poison |
+| Chilling incense | T4 | 4.20 | 19 | 122.64 | 1226 | 4.41 frost essence + 5.45 fragrance |
+| Blinding smoke | T4 | 4.20 | 19 | 122.64 | 1226 | 7.56 dark essence + 14.24 bombs |
+<!-- balance:items:end -->
+
+### Goods: values, units and recipes
+
+R79, R80.
+
+<!-- balance:goods:start -->
+| Good | Tier | Standard value (WP) | Unit | **Value a unit (WP)** | Gold | Need item | Draw a merc week (units, own tier) | Made at: inputs a unit → work a unit (WP) |
+|---|---|---|---|---|---|---|---|---|
+| vegetables | T1 | 1 | 1 | 1 | 10 | T1 | 0.20 | Farm: gathered → 1 |
+| grain | T2 | 1 | 1 | 1 | 10 | - | - | Farm: gathered → 1 |
+| flax | T1 | 1 | 1 | 1 | 10 | T1 dread | 0.11 | Farm: gathered → 1 |
+| fruit | T2 | 1 | 1 | 1 | 10 | T2 | 0.65 | Farm: gathered → 1 |
+| flowers | T2 | 1 | 1 | 1 | 10 | - | - | Farm: gathered → 1 |
+| milk | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.31 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
+| wool | T3 | 2.10 | 1 | 2.100 | 21 | T3 | 0.67 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
+| honey | T3 | 2.10 | 1 | 2.100 | 21 | - | - | Pasture: 1 flowers → 1 |
+| meat | T3 | 2.10 | 1 | 2.100 | 21 | T3 dread | 0.37 | Pasture: 1 vegetables → 1; Pasture: 1 grain → 1 |
+| fertilizer | T3 | 1 | 1 | 1 | 10 | - | - | Pasture: gathered → 1 |
+| beasts | T4 | 10.15 | 1 | 10.146 | 101.5 | T4 dread | 0.16 | Pasture: 1 cages + 1 meat → 1 |
+| hides | T2 | 1 | 1 | 1 | 10 | T2 | 0.65 | Hunter's Lodge: gathered → 1 |
+| herbs | T1 | 1 | 1 | 1 | 10 | T1 | 0.20 | Hunter's Lodge: gathered → 1 |
+| fish | T2 | 1 | 1 | 1 | 10 | T2 | 0.65 | Hunter's Lodge: gathered → 1 |
+| mushrooms | T2 | 1 | 1 | 1 | 10 | T2 | 0.65 | Hunter's Lodge: gathered → 1 |
+| wood | T1 | 1 | 1 | 1 | 10 | T1 (build material) | 0.20 | Work Yard: gathered → 1 |
+| water | T1 | 1 | 1 | 1 | 10 | T1 | 0.20 | Work Yard: gathered → 1 |
+| sand | T3 | 1 | 1 | 1 | 10 | - | - | Work Yard: gathered → 1 |
+| clay | T3 | 1 | 1 | 1 | 10 | - | - | Work Yard: gathered → 1 |
+| iron ore | T3 | 1 | 1 | 1 | 10 | - | - | Mine: gathered → 1 |
+| gems | T4 | 4 | 1 | 4 | 40 | T4 | 0.71 | Mine: gathered → 4 |
+| coal | T2 | 1 | 1 | 1 | 10 | T2 | 0.65 | Mine: gathered → 1 |
+| stone | T2 | 1 | 1 | 1 | 10 | T2 dread (build material) | 0.37 | Mine: gathered → 1 |
+| woodenware | T2 | 2.10 | 1 | 2.100 | 21 | T2 (durable) | 0.31 | Workshop: 1 wood → 1 |
+| planks | T2 | 2.10 | 1 | 2.100 | 21 | T2 (build material) | 0.31 | Workshop: 1 wood → 1 |
+| rope | T2 | 2.10 | 1 | 2.100 | 21 | T2 dread | 0.17 | Workshop: 1 flax → 1 |
+| practice weapons | T3 | 5.46 | 1 | 5.460 | 54.6 | T3 dread | 0.14 | Workshop: 1 planks + 1 rope → 1 |
+| games | T2 | 3.26 | 1 | 3.255 | 32.6 | T2 | 0.20 | Workshop: 1 planks → 1 |
+| parchment | T2 | 2.10 | 1 | 2.100 | 21 | - | - | Workshop: 1 hides → 1; Workshop: 1 flax → 1 |
+| salt | T3 | 2.10 | 1 | 2.100 | 21 | T3 | 0.67 | Workshop: 1 stone → 1 |
+| pottery | T3 | 2.10 | 1 | 2.100 | 21 | T3 (durable) | 0.67 | Workshop: 1 clay → 1 |
+| bombs | T3 | 4.30 | 1 | 4.305 | 43.0 | - | - | Workshop: 1 pottery + 1 coal → 1 |
+| linen | T1 | 2.10 | 1/2 | 1.050 | 10.5 | T1 | 0.19 | Tailor: 0.5 flax → 0.5 |
+| leather | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.31 | Tailor: 1 hides → 1 |
+| basic clothes | T2 | 3.26 | 1 | 3.255 | 32.6 | T2 | 0.20 | Tailor: 2 linen → 1; Tailor: 1 leather → 1 |
+| boots | T2 | 5.46 | 1 | 5.460 | 54.6 | T2 | 0.12 | Tailor: 1 leather + 1 rope → 1 |
+| cloak | T3 | 3.26 | 1 | 3.255 | 32.6 | T3 | 0.43 | Tailor: 1 wool → 1 |
+| gloves | T3 | 5.46 | 1 | 5.460 | 54.6 | T3 | 0.26 | Tailor: 1 leather + 1 wool → 1 |
+| belts and clasps | T3 | 8.77 | 1 | 8.768 | 87.7 | T3 | 0.16 | Tailor: 1 leather + 1 iron + 1 rope → 1 |
+| fine clothes | T4 | 14.18 | 1 | 14.180 | 141.8 | T4 | 0.20 | Tailor: 2 linen + 1 dye + 1 gems + 1 leather → 1; Tailor: 1 wool + 1 dye + 1 gems → 3.1 |
+| fine boots | T4 | 16.98 | 1 | 16.981 | 169.8 | T4 | 0.17 | Tailor: 1 leather + 1 belts and clasps + 1 dye → 1 |
+| iron | T3 | 3.15 | 1 | 3.150 | 31.5 | - | - | Smithy: 1 iron ore + 1 wood → 1; Smithy: 1 iron ore + 1 coal → 1 |
+| steel | T3 | 5.41 | 1 | 5.408 | 54.1 | - | - | Smithy: 1 iron + 1 coal → 1 |
+| jewelry | T4 | 9.77 | 1 | 9.770 | 97.7 | T4 | 0.29 | Smithy: 1 gems + 1 dye → 1 |
+| iron tools | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 (durable) | 0.21 | Smithy: 1 iron + 1 planks → 1 |
+| steel tools | T4 | 8.93 | 1 | 8.933 | 89.3 | T4 (durable) | 0.32 | Smithy: 1 steel + 1 planks → 1 |
+| glassware | T3 | 3.15 | 1 | 3.150 | 31.5 | T3 (durable) | 0.44 | Smithy: 1 sand + 1 coal → 1 |
+| cages | T3 | 6.56 | 1 | 6.563 | 65.6 | T3 dread | 0.12 | Smithy: 1 iron + 1 rope → 1 |
+| oil | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.31 | Alchemy Lab: 1 flowers → 1; Alchemy Lab: 1 fish → 1 |
+| soap | T2 | 4.30 | 1 | 4.305 | 43.0 | T2 | 0.15 | Alchemy Lab: 1 oil + 1 flowers → 1 |
+| dye | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 0.66 | Alchemy Lab: 1 flowers + 1 salt → 1; Alchemy Lab: 1 mushrooms + 1 salt → 1 |
+| spirits | T3 | 5.57 | 1 | 5.570 | 55.7 | T3 | 0.25 | Alchemy Lab: 1 beer → 1; Alchemy Lab: 1 wine → 1 |
+| fragrance | T4 | 11.26 | 1 | 11.256 | 112.6 | T4 | 0.25 | Alchemy Lab: 1 flowers + 1 spirits + 1 glassware → 1 |
+| liqueur | T4 | 11.31 | 1 | 11.309 | 113.1 | T4 | 0.25 | Alchemy Lab: 1 spirits + 1 juice + 1 honey → 1 |
+| ink | T4 | 4.30 | 1 | 4.305 | 43.0 | T4 | 0.66 | Alchemy Lab: 1 coal + 1 oil → 1 |
+| bandages | T2 | 3.26 | 1 | 3.255 | 32.6 | T2 | 0.20 | Apothecary: 2 linen → 1 |
+| salve | T2 | 4.30 | 1 | 4.305 | 43.0 | T2 | 0.15 | Apothecary: 1 herbs + 1 oil → 1 |
+| potion | T3 | 11.26 | 1 | 11.256 | 112.6 | T3 | 0.12 | Apothecary: 1 herbs + 1 spirits + 1 glassware → 1 |
+| medicines | T4 | 14.84 | 1 | 14.837 | 148.4 | T4 | 0.19 | Apothecary: 1 bandages + 1 salve + 1 spirits → 1 |
+| poison | T3 | 7.95 | 1/2 | 3.974 | 39.7 | T3 dread | 0.20 | Apothecary: 0.5 flowers + 0.5 spirits → 0.5; Apothecary: 0.5 mushrooms + 0.5 spirits → 0.5 |
+| tea | T4 | 8.72 | 1 | 8.715 | 87.2 | T4 | 0.32 | Apothecary: 1 herbs + 1 honey + 1 milk + 1 pottery → 1 |
+| meal | T3 | 5.35 | 1 | 5.355 | 53.5 | T3 | 0.26 | Kitchen: 1 vegetables + 1 meat + 1 fish → 1; Kitchen: 1 vegetables + 1 mushrooms + 1 fish → 2.1; Kitchen: 1 vegetables + 1 meat + 1 mushrooms → 1 |
+| feast | T4 | 16.93 | 1 | 16.926 | 169.3 | T4 | 0.17 | Kitchen: 1 meal + 1 bread + 1 cheese → 1 |
+| roast | T4 | 7.56 | 1 | 7.560 | 75.6 | T4 | 0.37 | Kitchen: 1 meat + 1 salt + 1 herbs + 1 mushrooms → 1 |
+| bread | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.32 | Kitchen: 1 grain + 1 salt → 1 |
+| cheese | T3 | 5.46 | 1 | 5.460 | 54.6 | T3 | 0.26 | Kitchen: 1 milk + 1 salt → 1 |
+| sweets | T4 | 18.03 | 1 | 18.029 | 180.3 | T4 | 0.16 | Kitchen: 1 honey + 1 bread + 1 cheese + 1 dye → 1 |
+| juice | T2 | 2.10 | 1 | 2.100 | 21 | T2 | 0.31 | Kitchen: 1 fruit → 1 |
+| beer | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.32 | Kitchen: 1 grain + 1 pottery → 1; Kitchen: 1 mushrooms + 1 pottery → 1 |
+| wine | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.32 | Kitchen: 1 fruit + 1 pottery → 1 |
+| gruel | T2 | 3.15 | 1 | 3.150 | 31.5 | T2 dread | 0.12 | Kitchen: 1 grain + 1 water → 1; Kitchen: 1 mushrooms + 1 water → 1 |
+| charms | T3 | 4.30 | 1 | 4.305 | 43.0 | T3 | 0.32 | Shrine: 1 woodenware + 1 herbs → 1 |
+| spirit essence | T4 | 7.78 | 1 | 7.775 | 77.8 | T4 | 0.36 | Shrine: 1 charms + 1 oil → 1 |
+| magic scrolls | T3 | 15.07 | 1/2 | 7.537 | 75.4 | T3 | 0.19 | Laboratory: 0.5 parchment + 0.5 potion → 0.5 |
+| lightning essence | T4 | 7.67 | 1 | 7.665 | 76.7 | T4 | 0.37 | Laboratory: 1 iron + 1 glassware → 1 |
+| frost essence | T4 | 13.92 | 1 | 13.919 | 139.2 | T4 | 0.20 | Laboratory: 1 potion + 1 water → 1 |
+| fire essence | T4 | 7.95 | 1 | 7.949 | 79.5 | T4 | 0.36 | Laboratory: 1 spirits + 1 stone → 1 |
+| dark essence | T4 | 16.22 | 1/2 | 8.112 | 81.1 | T4 dread | 0.20 | Laboratory: 0.5 beasts + 0.5 ink → 0.5 |
+| strong fertilizer | T4 | 10.15 | 1 | 10.148 | 101.5 | - | - | Laboratory: 1 lightning essence + 1 fertilizer → 1 |
+<!-- balance:goods:end -->
+
+### Toggle draws
+
+R18, R19.
+
+<!-- balance:toggles:start -->
+| Building | Toggle | Tier | Good (its tier) | W of the example (one worker at the tier's middle level) | Units a week at the T2 step (net 25%, Lv 9) | T3 step (35%, Lv 14) | T4 step (45%, Lv 19) |
+|---|---|---|---|---|---|---|---|
+| Library | Copying | T2 | parchment (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Library | Arcane Archive | T3 | magic scrolls (T3) | 7.5 | - | 0.35 | 0.60 |
+| Library | Annals | T4 | ink (T4) | 10 | - | - | 1.05 |
+| Colosseum | Cutmen | T2 | bandages (T2) | 5 | 0.38 | 0.81 | 1.38 |
+| Colosseum | Armed Bouts | T3 | practice weapons (T3) | 7.5 | - | 0.48 | 0.82 |
+| Colosseum | Beast Fights | T4 | beasts (T4) | 10 | - | - | 0.44 |
+| Salon | Gaming Tables | T2 | games (T2) | 5 | 0.38 | 0.81 | 1.38 |
+| Salon | Wine Service | T3 | wine (T3) | 7.5 | - | 0.61 | 1.05 |
+| Salon | Perfumed Rooms | T4 | fragrance (T4) | 10 | - | - | 0.40 |
+| Armory | Oiling | T2 | oil (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Armory | Refitting | T3 | belts and clasps (T3) | 7.5 | - | 0.30 | 0.51 |
+| Armory | Tempering | T4 | fire essence (T4) | 10 | - | - | 0.57 |
+| Museum | Draping | T2 | linen (T1) | 5 | 1.19 | 2.50 | 4.29 |
+| Museum | Talismans | T3 | charms (T3) | 7.5 | - | 0.61 | 1.05 |
+| Museum | Jewel Cases | T4 | jewelry (T4) | 10 | - | - | 0.46 |
+| Garden | Running Water | T2 | water (T1) | 5 | 1.25 | 2.63 | 4.50 |
+| Garden | Fertilizing | T3 | fertilizer (T3) | 7.5 | - | 2.63 | 4.50 |
+| Garden | Rich Soil | T4 | strong fertilizer (T4) | 10 | - | - | 0.44 |
+| Zoo | Grazing | T2 | vegetables (T1) | 5 | 1.25 | 2.63 | 4.50 |
+| Zoo | Feeding | T3 | meat (T3) | 7.5 | - | 1.25 | 2.14 |
+| Zoo | New Stock | T4 | beasts (T4) | 10 | - | - | 0.44 |
+| Guild Hall | Carpets | T2 | linen (T1) | 5 | 1.19 | 2.50 | 4.29 |
+| Guild Hall | Guest Ale | T3 | beer (T3) | 7.5 | - | 0.61 | 1.05 |
+| Guild Hall | Sweetmeats | T4 | sweets (T4) | 10 | - | - | 0.25 |
+| Farm | Watering | T2 | water (T1) | 5 | 1.25 | 2.63 | 4.50 |
+| Farm | Fertilizing | T3 | fertilizer (T3) | 7.5 | - | 2.63 | 4.50 |
+| Farm | Rich Soil | T4 | strong fertilizer (T4) | 10 | - | - | 0.44 |
+| Pasture | Animal Treats | T2 | gruel (T2) | 5 | 0.40 | 0.83 | 1.43 |
+| Pasture | Salt Lick | T3 | salt (T3) | 7.5 | - | 1.25 | 2.14 |
+| Pasture | Blessed Herd | T4 | spirit essence (T4) | 10 | - | - | 0.58 |
+| Hunter's Lodge | Snares | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Hunter's Lodge | Cage Traps | T3 | cages (T3) | 7.5 | - | 0.40 | 0.69 |
+| Hunter's Lodge | Hunting Hounds | T4 | beasts (T4) | 10 | - | - | 0.44 |
+| Work Yard | Work Boots | T2 | boots (T2) | 5 | 0.23 | 0.48 | 0.82 |
+| Work Yard | Work Gloves | T3 | gloves (T3) | 7.5 | - | 0.48 | 0.82 |
+| Work Yard | Hobnailed Boots | T4 | fine boots (T4) | 10 | - | - | 0.27 |
+| Mine | Lamps | T2 | oil (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Mine | Blasting | T3 | bombs (T3) | 7.5 | - | 0.61 | 1.05 |
+| Mine | Steel Tools | T4 | steel tools (T4) | 10 | - | - | 0.50 |
+| Workshop | Blueprints | T2 | parchment (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Workshop | Iron Tools | T3 | iron tools (T3) | 7.5 | - | 0.40 | 0.69 |
+| Workshop | Steel Tools | T4 | steel tools (T4) | 10 | - | - | 0.50 |
+| Tailor | Fulling | T2 | soap (T2) | 5 | 0.29 | 0.61 | 1.05 |
+| Tailor | Iron Needles | T3 | iron tools (T3) | 7.5 | - | 0.40 | 0.69 |
+| Tailor | Steel Needles | T4 | steel tools (T4) | 10 | - | - | 0.50 |
+| Smithy | Coal Hearth | T2 | coal (T2) | 5 | 1.25 | 2.63 | 4.50 |
+| Smithy | Smith's Gloves | T3 | gloves (T3) | 7.5 | - | 0.48 | 0.82 |
+| Smithy | Fire Forge | T4 | fire essence (T4) | 10 | - | - | 0.57 |
+| Alchemy Lab | Coal Burner | T2 | coal (T2) | 5 | 1.25 | 2.63 | 4.50 |
+| Alchemy Lab | Glassware | T3 | glassware (T3) | 7.5 | - | 0.83 | 1.43 |
+| Alchemy Lab | Catalysts | T4 | dark essence (T4) | 10 | - | - | 0.55 |
+| Apothecary | Wooden Mortars | T2 | woodenware (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Apothecary | Tinctures | T3 | spirits (T3) | 7.5 | - | 0.47 | 0.81 |
+| Apothecary | Blessed Remedies | T4 | spirit essence (T4) | 10 | - | - | 0.58 |
+| Kitchen | Firewood | T2 | wood (T1) | 5 | 1.25 | 2.63 | 4.50 |
+| Kitchen | Crockery | T3 | pottery (T3) | 7.5 | - | 1.25 | 2.14 |
+| Kitchen | Ice Cellar | T4 | frost essence (T4) | 10 | - | - | 0.32 |
+| Shrine | Votive Candles | T3 | honey (T3) | 7.5 | - | 1.25 | 2.14 |
+| Shrine | Libations | T3 | wine (T3) | 7.5 | - | 0.61 | 1.05 |
+| Shrine | Incense | T4 | fragrance (T4) | 10 | - | - | 0.40 |
+| Laboratory | Reagents | T3 | potion (T3) | 7.5 | - | 0.23 | 0.40 |
+| Laboratory | Spellbooks | T3 | magic scrolls (T3) | 7.5 | - | 0.35 | 0.60 |
+| Laboratory | Focus Crystals | T4 | gems (T4) | 10 | - | - | 1.13 |
+| Torture Chamber | Rawhide Whips | T2 | hides (T2) | 5 | 1.25 | 2.63 | 4.50 |
+| Torture Chamber | Chains | T3 | iron (T3) | 7.5 | - | 0.83 | 1.43 |
+| Torture Chamber | Shock Collars | T4 | lightning essence (T4) | 10 | - | - | 0.59 |
+| Captive Market | Rope Lines | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Captive Market | Cage Wagons | T3 | cages (T3) | 7.5 | - | 0.40 | 0.69 |
+| Captive Market | Binding Sigils | T4 | dark essence (T4) | 10 | - | - | 0.55 |
+| Broker's Hall | Washed and Oiled | T2 | oil (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Broker's Hall | Buyers' Spirits | T3 | spirits (T3) | 7.5 | - | 0.47 | 0.81 |
+| Broker's Hall | Perfumed Lots | T4 | fragrance (T4) | 10 | - | - | 0.40 |
+| War Room | Climbing gear | T2 | rope (T2) | 10 | 1.19 | 3.75 | 6.43 |
+| War Room | Blade poison | T3 | poison (T3) | 22.5 | - | 1.98 | 3.40 |
+| War Room | Field medicine | T4 | medicines (T4) | 30 | - | - | 0.91 |
+| Inn | Hearth | T2 | wood (T1) | 5 | 1.25 | 2.63 | 4.50 |
+| Inn | Guest Ale | T3 | beer (T3) | 7.5 | - | 0.61 | 1.05 |
+| Inn | Fine Rooms | T4 | feast (T4) | 10 | - | - | 0.27 |
+| Training Ground | Manuals | T2 | parchment (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Training Ground | Armed Drills | T3 | practice weapons (T3) | 7.5 | - | 0.48 | 0.82 |
+| Training Ground | Steel Drills | T4 | steel tools (T4) | 10 | - | - | 0.50 |
+| Training Pit | Ropes | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
+| Training Pit | Cage Fights | T3 | cages (T3) | 7.5 | - | 0.40 | 0.69 |
+| Training Pit | Beast Bouts | T4 | beasts (T4) | 10 | - | - | 0.44 |
+| Market | Awnings | T2 | linen (T1) | 5 | 1.19 | 2.50 | 4.29 |
+| Market | Scales | T3 | iron tools (T3) | 7.5 | - | 0.40 | 0.69 |
+| Market | Dyed Banners | T4 | dye (T4) | 10 | - | - | 1.05 |
+| Contracts Office | Hospitality | T2 | juice (T2) | 9.5 | 1.13 | 5.02 | 11.72 |
+| Contracts Office | Client wine | T3 | wine (T3) | 30.1 | - | 2.45 | 5.72 |
+| Contracts Office | Tea service | T4 | tea (T4) | 54.7 | - | - | 2.82 |
+<!-- balance:toggles:end -->
+
+### Other numbers
+
+Wages, tiles, training, an injury's treatment and the minor numbers.
+
+<!-- balance:misc:start -->
+| Number | Value | Method |
 |---|---|---|
-| Deaths | what a competent player accepts (D-0917); rare | the auto-player's death-aware choice; follows the budgets |
-| A fight's length | normal 12-20 s, boss 19-35 s (D-0575) | `fight.foeHpScale`, `foeHitScale` |
-| Readable fights (D-0363) | a normal fight resolves in fewer meaningful hits than a boss; readable watching over faster playback; measure sim time, action count and GUI wall-clock apart | the foe table, the timers |
-| The board follows the squad | the world level within 1 of the squad's fighting level | `quest.worldBase`, `worldPerRung`, the clamps |
+| Wage | 0.48 gold a point of base work | 10% of progress at the T2 middle level; the table ignores wages |
+| A tile | 10 + 1 x k gold, k the tiles the building bought (D-1066) | a formality price: one building holding all the producers buys 12 tiles (186 g, 3.3 purchases) / 58 tiles (2233 g, 10.1 purchases) / 109 tiles (6976 g, 4.6 purchases) / 163 tiles (14833 g, 1.6 purchases) by Lv 6 / 11 / 16 / 21 |
+| An Unknown's worth | 68.8 x 1.58^(half stars over 1★) x (1 + 0.15 a level) gold | about one purchase of its tier (least squares): 1★ at Lv 3 89 (56), 1★ at Lv 9 151 (222), 3★ at Lv 14 1265 (1501), 5★ at Lv 19 9887 (9129) |
+| Training | 7.8 skill XP a point of the Trainer's output; 16.4 merc XP a point of the Pit's | a Trainer's week buys what a purchase buys: a T2 tier step pays back in 44.3 weeks, so a skill level is worth that many weeks of its +1 base WP |
+| An injury's treatment | 3.4 gold a level | 50% of a merc's week (at the T2 middle level's Effectiveness); it is inside the quest's pay |
+| Fed | 20% of the Food (Drink) item | one basic need of the five; the T1 walkthrough's home cover is 100% (the opening stock), so a company playing the table is never short |
+| The Inn's row | +1 a 1 points of output | the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8" |
+| The Warden's Resistance (the old Forge need) | 2 / 3.3 / 5.5 / 9.2 / 15.2 | 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade |
+| A trait's old Morale point | 10% of the Morale to reach the merc's next level | D-0298's ±1 / ±2 points on a level step of about 10 (D-1054): a gloomy merc lags a level's item, never for good |
+| A Blessed relic's Morale | 0.99 | half a tier-1 item's Morale (one old point at T1 size; a bonus, it blocks nobody) |
+| A room relic's Morale | 1.35 a slot-score point | 5% of Lv 16's Morale for its 3★ anchor relic |
+| An unmet basic need | Food -1.99, Drink -1.99, Hygiene -0.99, Clothing -0.99 | a tier-1 item's Morale at the T1 peak (Hygiene and Clothing half); the engine scales it by the merc's tier-1 item (t1Wp) |
+| The world level | 1 + 0.086 a rung, never under the squad's level | the rungs of the whole game spread over the levels |
+| Bonus scales | Library 515, Garden 107 | the stat at Lv 12: Prestige held, goods made a week |
+<!-- balance:misc:end -->
 
-### Quests
+### Tunables, today's values
 
-| Target | Window | Lever |
+<!-- balance:tunables:start -->
+| Tunable (tools/balance/tunables.mjs) | Value |
+|---|---|
+| `INCREMENT` | 0.5 |
+| `EFF` | {1:0, 2:0, 6:0.1, 11:0.5, 16:1.2, 21:2.4} |
+| `STEPS` | {1:0, 6:0.1, 11:0.2, 16:0.3, 21:0.3} |
+| `TOGGLES` | {1:0, 6:0, 11:0.25, 16:0.7, 21:1.35} |
+| `RELICS` | {1:0, 6:0, 11:0.05, 16:0.2, 21:0.45} |
+| `GOLD_LEVELS` | {1:0, 16:0, 21:0.3} |
+| `TOGGLE_NET` | [0.25, 0.35, 0.45] |
+| `TOGGLE_SHOWN` | 2 |
+| `GOLD_LEVEL_PCT` | 0.1 |
+| `GOLD_LEVEL_GROWTH` | 1.5 |
+| `TIER_START` | [1, 7, 12, 17] |
+| `TIER_PEAK` | [6, 11, 16, 21] |
+| `TIER_MID` | [3, 9, 14, 19] |
+| `MAX_LEVEL` | 21 |
+| `SOFT_CAP` | 20 |
+| `GRIND` | 2 |
+| `MANPOWER` | {1:4, 2:4, 3:5, 4:6, 5:7, 6:8, 11:18, 16:27, 21:34} |
+| `MANPOWER_LIMIT` | {1:5, 2:6, 3:7, 4:8} |
+| `MORALE_STAFF` | {1:0, 7:0, 11:2, 16:5, 21:7} |
+| `PRESTIGE_STAFF` | {1:0, 2:1, 6:2, 11:4, 16:6, 21:9} |
+| `PRESTIGE_BUILDINGS` | 8 |
+| `POINTS_PER_WP` | 10 |
+| `TRAIT_SHARE` | 0.1 |
+| `OLD_MORALE_POINTS` | {traits:{Diligent:-1, Lazy:1, Depressive:-2, Pessimist:-1, Optimist:1, Sanguine:2}, blessed:1} |
+| `BASIC_NEEDS` | 5 |
+| `OPENING_OUT` | [Clothing, Medicine] |
+| `WALK_MAKERS` | {start:Work Yard, Food:Farm, Drink:Work Yard, Hygiene:Work Yard, Medicine:Hunter's Lodge, Clothing:Tailor (+ the Farm's flax)} |
+| `WALK_MEDIUM` | 2 |
+| `WALK_OFFICE` | 2 |
+| `WALK_ORDER` | [Food, Drink, Medicine, Hygiene, Clothing, Entertainment] |
+| `UNMET_ITEMS` | {Food:1, Drink:1, Hygiene:0.5, Clothing:0.5} |
+| `ROOM_RELIC_SHARE` | 0.05 |
+| `PRODUCTION_BONUS` | 0.05 |
+| `RAW_VALUE` | {gems:4} |
+| `DRAW_MIN` | 0.1 |
+| `TOGGLE_MIN` | 0.2 |
+| `SIZE_OVERRIDE` | {} |
+| `QUEST` | {easy:{mult:1.75, pack:[], odds:0.95, from:1}, medium:{mult:2, pack:[1], odds:0.8, from:1}, hard:{mult:2.25, pack:[1, 1, 3], odds:0.7, from:3}, nightmare:{mult:2.5, pack:[1, 3, 4], odds:0.6, from:4}} |
+| `ITEM_WP` | [0.333, 0.333, 1.3, 4.2] |
+| `PURCHASES` | [2, 1.5, 1, 0.5] |
+| `SIDE_PEG` | 0.5 |
+| `PROGRESS_SHARE` | 0.25 |
+| `BOUGHT` | 0.8 |
+| `GOODS_SHARE` | 0.333 |
+| `UNLIMITED_COUNT` | 3 |
+| `WP_TO_GOLD` | 10 |
+| `OFFERS` | [1, 2, 3, 5] |
+| `SUPPLY_SPREAD` | 0.333 |
+| `GOODS_MARKUP` | [1.5, 2, 3, 4] |
+| `RUNG_WEEKS` | 3 |
+| `INN_IR_TOP` | 3 |
+| `COIN_SHARE` | {easy:0.7, medium:0.6, hard:0.5, nightmare:0.4} |
+| `RELIC_ANCHORS` | {11:{star:1, n:1}, 16:{star:3, n:2}, 21:{star:5, n:2}} |
+| `UNKNOWN_PER_LEVEL` | 0.15 |
+| `THRALLS_PER_MASTER` | 4 |
+| `THRALL_UPKEEP_SHARE` | 0.75 |
+| `TILE_STEP_GOLD` | 1 |
+| `HEAL_WEEKS` | 0.5 |
+| `WAGE_SHARE` | 0.1 |
+| `LEVEL_WEEKS` | {1:1, 2:2, 3:4} |
+| `WORK_XP` | 15 |
+| `WORK_XP_PER_LEVEL` | 0.05 |
+| `SKILL_XP_WORK` | 10 |
+| `START_BUILDINGS` | [Dormitory, Work Yard, War Room] |
+| `STARTERS` | 3 |
+<!-- balance:tunables:end -->
+
+### In the code today
+
+Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` fails when it is stale.
+
+<!-- params:start base.wpBase base.wpPerLevel base.wpToGold morale.pointsPerWp prestige.buildingPerW prestige.purchase -->
+| params.ts | Value | Its comment |
 |---|---|---|
-| Pay against home work (principle 8) | a goer earns several spines a week, more on harder cards, by about the same multiple at every level (section 5) | `quest.budgetDifficulty`, `budgetPerLevel` |
-| Hard's share of the quests taken | 30-60% in every 30-week band once Hard quests stand | hard's odds and pay |
-| The star is a richer quest, never a harder one (D-0518) | the all-in quest player earns more than the spread player | `budgetPerStar` |
-| Avenues (BT-009) | requests are a real second way to earn gold | `P.contracts` (section 5) |
-| Quest XP against Morale | fighters Morale-walled under half | `roster.questXp`, `morale.forLevel` |
+| `base.wpBase` | `1` | balance.md / D-0302: W = wpBase + wpPerLevel × (skill − 1) |
+| `base.wpPerLevel` | `0.5` | balance-numbers.md "key-table": base WP = 1 + INCREMENT x (skill - 1), the key table's increment (D-1051); was 1 |
+| `base.wpToGold` | `10` | balance.md "Peg": 1 WP = 10 gold (D-0302, D-0321) |
+| `morale.pointsPerWp` | `10` | balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served |
+| `prestige.buildingPerW` | `10` | balance-numbers.md "prestige": Prestige IS WP, shown x10; was 31 (E-0260). The one rate the Prestige side reads |
+| `prestige.purchase` | `[1, 2, 7, 28]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 2, 7, 29] |
+<!-- params:end -->
 
-### Gold
+## 6. Open questions for the designer
 
-| Target | Window | Lever |
-|---|---|---|
-| Gold is wanted | the goal is short of gold in most weeks 13-120; the wall under 3 weeks of income | prices and income together (D-0369) |
-| Gold does not pile | at most 4 weeks of income held at a band's end | sinks the player wants |
-| Idle gold after week 120 | under 5% of weeks | late prices, the late sinks (BT-006, BT-008) |
-| Wages | 25-30% of quest pay (D-0526) | `roster.wagePerLevel`, or quest pay |
-| The Market's goods | the dear path: a gap filler, not the main supply (D-0916) | the markup, the stall's stock, home output (section 5) |
-| Healing | 5-12% of quest pay (E-0250) | `roster.healFee` |
-
-### Prestige
-
-| Target | Window | Lever |
-|---|---|---|
-| The first rung | weeks 2-4 | `prestige.ladder.first` |
-| Rungs by week 60 / 120 / 240 | about 21-25 / 33-39 / 52-57: slowing, never stopping | `prestige.buildingPerW`, the ladder's terms |
-| Prestige is wanted | in use within 10% of held; Prestige the wall in 20-30% of blocked weeks | the Prestige costs |
-| No dip spiral | a quest squad's absence never darkens half the Prestige in use | the auto-player's hold habits first |
-
-### Manpower
-
-| Target | Window | Lever |
-|---|---|---|
-| The limit is the main gate, not the rooms (D-0854) | rooms full with the limit free in under a third of weeks 1-20 | `base.dormRooms`, `base.cells` |
-| The limit binds in the mid-game, and a rung is the way past it | at the limit in about half the weeks to 60, most weeks after | `prestige.manpower` |
-| The opening is not frozen (E-0355) | the company grows through weeks 1-20 | `prestige.manpower.base` |
-| Neither company wins by headcount (D-0860), neither falls far behind | the thrall company's rungs within about 15% of the default's | `base.thrallHousing`, `captives.thrallsPerMaster` |
-
-### Morale and dread
-
-| Target | Window | Lever |
-|---|---|---|
-| Morale-walled mercs | 10-40% | `morale.forLevel`, `morale.itemWp` |
-| At the Morale gate (D-0512) | 25-40% in every band from week 31 | `forLevel` between the anchors |
-| The anchors (D-0300) | every need through tier 1 / 2 / 3 / 4 supports about Lv 9 / 14 / 18 / 20 | `morale.itemPoints`, `servicePerWp` |
-| Every tier is reached, in order | tier 4's goods drawn before week 120 | the tier's purchases, not its goods |
-| A Morale point's price | flat at every tier and step (D-0936; it replaced D-0806's rising price) | `itemWp` |
-| Scarcity (D-1007) | each need's stock short with production stopped, all game | the draws in units, the WP sources |
-| No merc leaves over Food or Drink | 0 on every seed | the ration habits first |
-| A thrall's upkeep | about two thirds of a merc's (D-0299) | `morale.dreadFactor` |
-
-### The Forge
-
-| Target | Window | Lever |
-|---|---|---|
-| It stands early | by week 15-31 (E-0355) | the auto-player's research habit |
-| Materials | 25-50 per 100 weeks once it stands (D-0808) | `quest.unknownKinds.material` |
-| A forge meets its Material's need | about three in four in weeks 61-120; a 5★ only for a specialist in a maxed Forge | `forge.need` |
-| No hoarding (BT-010) | a Material waits a median 1 week | the short-of-need cost |
-
-### Thralls and captives
-
-| Target | Window | Lever |
-|---|---|---|
-| Semi-optional (D-0428, BT-011) | a company with no pens and no Forge reaches every rung, later | none: a check |
-| Thralls are handled | weeks with thralls unhandled near 0 for the default company | the masters habits, then `thrallsPerMaster` |
-| The Warden's pace | a captive broken in 1-6 weeks | `captives.slope` |
-| Winning over is used | a particularly good captive is won over even at the limit (D-0919) | the auto-player's habit |
-
-### The goods economy
-
-| Target | Window | Lever |
-|---|---|---|
-| Making goods at home is the norm (D-0916) | most of the Morale goods a company uses are made at home | section 5, "The Market" |
-| Every recipe is worth running (D-0915) | no recipe costs more than its good | a value or an amount |
-| Production work is used | under 10% of it idle | what the makers can make (steps, yields), tiles, the targets habit |
-| A production hand works near the spine | section 5 | staffing habits, skill growth |
-| The rations hold | a ration good out in under 5% of weeks; Food stock covers each winter | start stock, the ration habits |
-| Decay bites late, not early (D-0790) | goods decayed under a fifth of goods made early | `base.decay` |
-| The opening | Mess Hall by week 4; the first winter survived on every seed | `P.start` |
-
-## 7. The engine's formulas
-
-How the numbers a balancer tunes act, by their `params.ts` names; the decision named is the one each serves. Today's values are in [balance-numbers.md](balance-numbers.md) "In the code today" (add a key to its marker and run `node tools/rec.mjs index`); nested keys are read in `params.ts`. The mechanics behind them are on their own pages: [base.md](base.md), [mercs.md](mercs.md), [prestige.md](prestige.md), [quests.md](quests.md), [combat.md](combat.md), [forge.md](forge.md), [wp-model.md](wp-model.md).
-
-**Value and work** (D-0302, D-0303, D-0800, D-0915, D-0930, D-0935)
-- 1 WP = `base.wpToGold` gold. A good's value (`goodValue`) is its tier frame (`base.goodValueWp`) × (1 + `base.chainPremium`) a processing step in its longest chain; every recipe costs its good's frame at frame prices, so no recipe costs more than its good, and its own work is at least `base.minUnitWork`. Every price in WP or gold reads `goodValue`.
-- W(skill) = `base.wpBase` + `base.wpPerLevel` × (skill − 1), at the skill level its attribute makes it (× (1 + `roster.skillAttr` × (attribute − 10)), D-0346; INT `roster.intSkill` a point, D-0334).
-- Building mods (section 5's lever table; D-0639, D-0643) add up, then multiply the workers' sum; worker mods add up. A toggle's input is goods worth its step's net (`base.toggleNet`) of the base work it is charged on, half the output it adds (D-0800, D-1024). Service points are building output × `morale.servicePerWp`. A Morale building's place opens at `base.placeTier`; empty, it works `base.needStanding` (D-0760, D-0771, D-0780).
-
-**Mercs** (D-0298, D-0300, D-0526, D-0711, D-0936)
-- XP to the next level `roster.xpToNext` (D-0711). Merc XP a week: home `workXp` × (1 + `workXpPerLevel` × (L − 1)); Trainee `traineeXp`; a goer `questXp` × (1 + `questXpPerLevel` × (quest level − 1)). Skill XP: `skillXpWork` a week, `skillXpFight` a fight, `skillXpCheck` a check; the bar holds one level (`xpBank`, D-0390).
-- Wage = round(`roster.wagePerW` × W(level) × (1 + `wagePerLevel` × (L − 1))), traits `traitWage`; thralls and captives none (D-0428). Wages and late Morale are coupled: a steep slope eats the gold that buys Morale goods (findings, E-0183).
-- Morale to reach a level: `morale.forLevel` (Terror too). Lv 2 stays an early success (Food served); Lv 3 to 8 each take a deliberate improvement (BT-002); from there each level needs more than the last (D-0936).
-- Food and Drink leave (D-0426, D-0449, D-0530): fed is at least `food.fedShare` of the basket; a merc leaves on its `food.leaveAt`-th short week in a row. Every merc draws the five basic rations from week 1 with no building (D-0450, D-0451).
-
-**Baskets, Morale and Terror** (D-0299, D-0927 to D-0936)
-- The draw is section 5's "Consumption". Durables draw at `base.durableRate` (D-0806). An unmet basic need costs `morale.unmetPenalty` (D-0546).
-- Terror: each served dread item gives `dreadFactor` × its tier; Discipline's score × the handled share min(1, masters × `captives.thrallsPerMaster` ÷ thralls) (D-0812, D-0816).
-
-**Prestige** (D-0366, D-0367, D-0426, D-0665, D-0666, D-0936)
-- A staffed Prestige building holds `prestige.buildingPerW` × its work plus its unique bonus (`bonusShare`, `bonusK`); unstaffed it holds nothing; buildings and upgrades hold none (D-0363, D-0606); a relic its star.
-- The ladder (`prestige.ladder`): rung k at first + linear × k + quad × k² (+ `afterFirst` from rung 1); the first rung just above a lone Library's starting Scribe, reached in weeks 2 to 4 ([prestige.md](prestige.md) "The ladder").
-- Costs held: `prestige.research`, `tierStep`, `otherNode`, `slotBase` + copies (an unlimited Job's none, D-0455), `relicSlotNode`; rooms and cells none (`roomPrestige`, D-0854).
-
-**Build and upgrade costs** (D-0301, D-0302, D-0549, D-0552, D-0554, D-0555, D-0644)
-- `base.cost` by node tier: [WP of materials, gold] for Build, tier step, other node and slot. A building's Build tier is its intro tier (`base.buildTier` the exceptions; the Market 1, the early bridge from gold to goods). Materials pay one rung below (`base.costMaterials`). Moving a cost between goods and gold moves the wall the same way (E-0039).
-- Copies: a slot × `slotCopyGrowth` (compounding), a room + `roomCopyStep`, past the cap × `extraRoomGrowth` (D-0809). A yield's seed `seedUnits` from tier `seedFromTier` (D-0644).
-- Tiles: `base.tile.start` when built (D-0555: "three is weird"), a bought tile `tile.gold` by Build tier × `tile.growth`; goods' tiles need a Job skill (`tile.minSkill`; a skill requirement reads the BASE learned level, D-0369).
-- Gold levels (D-0491, D-0549, D-1018: the end-game sink; BT-008, the designer: "they should ramp up much higher, theri intent is GOLD SINK"): `base.goldBranch`, the gold compounding, off production also Prestige held, about linear.
-
-**Housing and manpower** (D-0813, D-0839, D-0840, D-0843, D-0847, D-0854)
-- Rooms and cells `base.dormRooms`, `base.cells`; too many hands is answered by lowering the limit, never the rooms (D-0854). The limit: mercs + `base.thrallHousing` × thralls against `prestige.manpower` base + perRung × rungs; over it every unit supports ceil(points over × `overLevels`) levels fewer. Move `thrallsPerMaster` with `thrallHousing` keeping D-0843's anchor (a master and his thralls take one place fewer than the thralls).
-
-**Quests** (D-0305, D-0604, D-0804, D-0991, D-1006)
-- Budget (WP) = squad size × `quest.budgetDifficulty` × W(min(level, `budgetLevelCap`)) × (1 + `budgetPerLevel` × (level − 1)) × (1 + `budgetPerStar` × (star − 1)); gold = × `wpToGold`. Drops (`quest.drops`) are goods bundles, gold or Unknowns (`goodsDropShare`, `goldDropShare`, `unknownKinds`); a bundle counts at `goodsDiscount`.
-- The world level = round(`worldBase` + `worldPerRung` × rungs), clamped to the squad's fighting level − `worldClampDown` .. + `worldClampUp`; cards at + `levelOffset`. The clamp is asymmetric because a level over the squad costs far more odds than a level under costs pay (findings, E-0175). The squad's fighting level is the level of its mean strength, not its mean level (E-0039).
-- The enemy budget (`quest.enemyBudget`, D-0604): plain fights at the card's level, shared over its fights, the boss `bossShare`, × `sizeThreat`; each mod's star and `fight.modThreat` keep threat even (D-0310, D-1000). A 0.1 step moves a plain squad's odds about ten points (findings, E-0220).
-- Checks (D-0324, D-0346): pass = `checkAt` + `checkSlope` × (level ÷ quest level − 1), clamped; a pass adds `checkReward` of the budget, a fail cuts `checkStake` of that; the deal never asks a skill nobody holds. A wipe keeps what was banked. A star raises the budget, not the foes (D-0518).
-- Unknown value R(★, L) = `quest.unknownValue` base × perHalfStar^(half stars above 1★) × (1 + perLevel × (L − 1)); every sell price reads it (D-0464, D-0472).
-
-**The Market** (D-0329, D-0795, D-0800, D-0916): buys goods at value × 2 / 3 / 4 / 5 by tier (D-1025, the designer: "do 2/3/4/5 for t1, t2, t3, t4 instead of 2/4/6/8") and Unknowns at `quest.marketMarkup` 2 × value, so it never sells under the making cost; standing goods in bundles of `roster.marketStandingQty` by tier (D-0916's first lever); without a Trader only a small stock sells; premium tickets at `quest.premiumMarkup` × value (the late gold sink).
-
-**Decay** (D-0790, D-0850, D-0968): `base.decay` of goods, perishable goods and gold held is lost a week, the designer's trial rates raised for the Warehouse, whose Effectiveness divides them; Guild Vaults (`base.decaySlow`, at the Warehouse) is an endgame relief. A stock settles where the weekly surplus equals the rate × the stock; a flat decay bites hardest early (findings).
-
-**Foes and the shown odds** (D-0297, D-0324, D-0575, D-0604)
-- `fight.table`: foe HP and damage per squad member by level, from D-0297's growth with a lead past Lv 3 (the foes run ahead of skill alone, for relics, Morale and the answers to close); `foeHpScale`, `foeHitScale` set a fight's length.
-- The shown odds are the real fight played out (`fight.oddsRuns`, HP carried, `healAfterFight`, each fight's luck `formSpread`); `cli calib` checks them. The analytic estimate (`fight.estimateCal`) only ranks squads; refit it with `calib.ts` and `modwin.ts` when foes, abilities or mods change.
-
-**Healing, captives, the Forge, the Inn** (D-0427, D-0428, D-0451, D-0662, D-0671, D-0803, D-0946)
-- A Patient bed heals one injury a week while its fee (`roster.healFee`) is paid. The Medicine shortage (D-0451): with every Medicine good out, the wounded stay wounded that week; keep it rare for a sensible player (BT-006). Open, the balancer's: whether "out" means every Medicine good or only Herbs, and whether all or part of the wounded stay wounded. *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
-- Captives and thralls draw no wage, captives in the pens no upkeep (D-0428); the pens' and the Captive buyer's numbers are BT-011's. A forge costs `forge.cost`; its need `forge.need`, each named upgrade + `forge.upgradeMod`. The Inn's star row rises with its output (`quest.innRowPerOutput`); its notices are free leans (D-0946).
-
-**Starting state** (D-0309, D-0452, D-0478, D-0480)
-- `start.gold` and the wood in `start.stock` buy the opening (the Library, the Farm, the water yield, the Mess Hall and a second Prestige building in weeks 1 to 4) plus the Hygiene ration and a few weeks of wages. The opening stock holds one tier-1 ration good per basic need, a runway before the makers stand (D-0452; whether Clothing's ration is linen or basic clothes is a placeholder, item 3).
-
-## 8. Open with the designer
-
-Nothing open. The earlier items (the tier start levels against D-0300, the draw per good against D-0936, the gold-side budgets, the wages share) were closed by the designer on 2026-11-18, verbatim: "close all of them, its not relevant to our lesson in teaching you balancing." A pass derives these from the method in section 3.
+Only what no ruling settles yet:
+1. **The Morale staff's Effectiveness in production.** The Morale staff work at the row's Effectiveness less the toggles' share (R12). Does the company's production count them at that lower Effectiveness? If so, the `sum` check must count it (the gap is 3 / 29.8 / 104 WP at Lv 11 / 16 / 21; audit A).
+2. **Target completeness** (R36). The paper has read no completeness since D-1055 (Claude's call alone, when the items moved to the Lv 3 anchor). Restore it, or retire it?
+3. **The Prestige a purchase holds** (R40). The designer's words read the tier peaks' Prestige; pass 1 moved to the tier's tightest level so the early levels could hold their purchases. Which stays?
+4. **A Material made outside loot** (R76): half the easy quest's reward (as before) or 30% (since D-1100)?
+5. **Tier-3 goods from loot at Lv 2.** A pull deals goods of tier T once the base's top building is at T − 1 (Claude's reading of the first tier step, D-1099 point 7); with the T2 step bought in T1 (D-1079), tier-3 goods can drop from Lv 2. Is that meant?
+6. **Lv 21's Effectiveness is 240%** while the tier steps stop at 30% (no T5 step yet; Claude's, D-1079 point 3).

@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// The balance tables (docs/design/balance-numbers.md), derived from the tunables in tools/balance/tunables.mjs and the game's real
-// content (docs/design/balance.md section 0 and section 3 step 3). The derivation is tools/balance/derive.mjs.
+// The balance tables (docs/design/balance.md: the Core Balancing Table and the derived blocks), derived from the tunables in tools/balance/tunables.mjs and the game's real
+// content (docs/design/balance.md sections 1 to 3). The derivation is tools/balance/derive.mjs.
 //   node tools/balance-table.mjs               every table, then the indicators
 //   node tools/balance-table.mjs key-table     one block (key-table quests prices office morale goods items time prestige effectiveness toggles opening misc indicators)
 //   node tools/balance-table.mjs --check       the indicators only (with the trace checks below); exit 1 if any is left
 //   node tools/balance-table.mjs --trace       every key balance-apply writes (params.ts and data/balance.json), its value and its source in the table
-//   node tools/balance-table.mjs --doc         rewrite the <!-- balance:NAME:start/end --> blocks of balance-numbers.md
+//   node tools/balance-table.mjs --doc         rewrite the <!-- balance:NAME:start/end --> blocks of balance.md
 //   node tools/balance-table.mjs --fresh       re-read the engine's content (it is cached by the sources' change times)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -19,10 +19,12 @@ import { T } from './balance/tunables.mjs';
 const args = process.argv.slice(2), flag = f => args.includes(f);
 const C = loadContent({ fresh: flag('--fresh') }), D = derive(C);
 const ops = writes(D, C), short = v => { const t = JSON.stringify(v); return t.length > 90 ? `${t.slice(0, 87)}...` : t; };
-// balance.md section 0: every number written into the game traces to a row; a new tunable is flagged to the designer; every row sums
-for (const o of ops) if (!o.cite || !/balance-numbers\.md|D-\d{4}/.test(o.cite)) D.indicators.push({ key: 'trace', text: `${o.path} is written with no source in the table`, fix: 'a formula in derive.mjs and a cite in writes.mjs' });
-{ const md = readFileSync(join(ROOT, 'docs/design/balance-numbers.md'), 'utf8'), a = md.indexOf('**Which numbers are tunable**'), sec = md.slice(a, md.indexOf('**Quest reward budgets**', a));
-  for (const k of Object.keys(T)) if (!sec.includes(`\`${k}\``)) D.indicators.push({ key: 'tunable', text: `the tunable ${k} is not in balance-numbers.md "Which numbers are tunable"`, fix: 'list it there and flag it to the designer' }); }
+// balance.md principle 7: every number written into the game traces to a Core Balancing Table row; a new tunable is flagged to the designer
+// ("Who sets each tunable"); every row sums. The cites in writes.mjs name a block by its marker, `balance-numbers.md "block"` (that page now
+// points to balance.md, where the blocks live) or `balance.md "block"`
+for (const o of ops) if (!o.cite || !/balance(-numbers)?\.md|D-\d{4}/.test(o.cite)) D.indicators.push({ key: 'trace', text: `${o.path} is written with no source in the table`, fix: 'a formula in derive.mjs and a cite in writes.mjs' });
+{ const md = readFileSync(join(ROOT, 'docs/design/balance.md'), 'utf8'), head = '### Who sets each tunable', a = md.indexOf(head), e = a < 0 ? -1 : md.slice(a + head.length).search(/\n#{2,3} /), sec = a < 0 ? '' : md.slice(a, e < 0 ? undefined : a + head.length + e);
+  for (const k of Object.keys(T)) if (!sec.includes(`\`${k}\``)) D.indicators.push({ key: 'tunable', text: `the tunable ${k} is not in balance.md "Who sets each tunable"`, fix: 'list it there and flag it to the designer' }); }
 for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.dShare ?? 0) + (r.sShare ?? 0) - 1) > 1e-9) D.indicators.push({ key: 'shares', text: `Lv ${r.L}: Morale ${Math.round(r.share * 100)}% + Prestige ${Math.round(r.pShare * 100)}% + decay ${Math.round((r.dShare ?? 0) * 100)}% + surplus ${Math.round((r.sShare ?? 0) * 100)}% is not 100%`, fix: 'the key row' });
 // D-1062 (the fourth audit: the old peg check plugged T back into the equation it was solved from): the peg checked on the ENGINE, from the
 // params as written (the ops; else today's params) through the engine's formulas: W = (1 + wpPerLevel (L - 1)) x (1 + the effTarget row at
@@ -53,16 +55,16 @@ for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.dShare ?? 0) + (r.s
 const names = args.filter(a => !a.startsWith('--'));
 
 if (flag('--trace')) {
-  console.log('| Key (params.ts) | Value | Source (balance-numbers.md block: formula) |\n|---|---|---|');
+  console.log('| Key (params.ts) | Value | Source (balance.md block: formula) |\n|---|---|---|');
   for (const o of ops) console.log(`| \`${o.path}\` | ${short(o.value).replace(/\|/g, '/')} | ${(o.cite ?? 'NO SOURCE').replace(/\|/g, '/')} |`);
-  console.log(`| data/balance.json goods (${Object.keys(D.goods).length}) | value, unit size, each recipe's inputs and work | balance-numbers.md "goods": a gathered unit = 1 WP of work; a made unit = (dearest recipe's inputs + 1 work) x (1 + PRODUCTION_BONUS); a need good's unit halved until a merc-week of its tier's item draws over DRAW_MIN |`);
+  console.log(`| data/balance.json goods (${Object.keys(D.goods).length}) | value, unit size, each recipe's inputs and work | balance.md "goods": a gathered unit = 1 WP of work; a made unit = (dearest recipe's inputs + 1 work) x (1 + PRODUCTION_BONUS); a need good's unit halved until a merc-week of its tier's item draws over DRAW_MIN |`);
   console.log(`| (the walkthrough's plan, no key) | WALK_ORDER ${JSON.stringify(T.WALK_ORDER)}, OPENING_OUT ${JSON.stringify(T.OPENING_OUT)} | the stated player model the T1 walkthrough buys by (a need building a level); the opening holds no linen, no herbs (D-1046) |`);
   console.log(`| (hand-set, not written) quest.levelOffset, quest.length, quest.drops, goodsDropShare, goodsBudgetShare, goodsDiscount | read | the engine's quest rules the table models (D-1055: the card's level, a loss keeps the fights' gold so far, goods drops at D-0305's discount) |`);
   console.log(`| (hand-set, not written) quest.dropHalfStar ${JSON.stringify(C.P.quest.dropHalfStar)}, quest.targetGoldWeight ${C.P.quest.targetGoldWeight}, quest.targetTilt ${C.P.quest.targetTilt}, quest.goodsDropShare ${C.P.quest.goodsDropShare} | hand-set | the design's drop shape (a drop's star, the War Room's tilt, the goods slots): listed for the designer (D-1057) |`);
   console.log(`| (hand-set, inside the budget in expectation) quest.chaGold ${C.P.quest.chaGold}, quest.traitGold ${JSON.stringify(C.P.quest.traitGold)} | hand-set | a squad's gold factor nets to 1 over a company (900 sampled starters: CHA mean 10.0, gold traits +0.1%): D-1057 |`);
   console.log(`| (inside the budget) items.consumableDrop ${JSON.stringify(C.P.items?.consumableDrop ?? {})} | hand-set rate | the consumable a hard or nightmare win brings is taken from the quest's gold at its value (board.ts fillRewards, D-1057) |`);
   console.log(`| (hand-set, not written) events.freeGoodsWp ${C.P.events?.freeGoodsWp ?? '-'}, base.seedUnits ${C.P.base.seedUnits} | hand-set | Claude's / the design's: an event's payoff (outside the key table, like the ladder's prizes), a yield upgrade's seed units (D-0305, D-0308): listed for the designer (D-1055) |`);
-  console.log(`| data/balance.json itemValueWp | ${short(D.items.tierWp)} | balance-numbers.md "items": ITEM_WP x the merc WP at each tier's middle level |`);
+  console.log(`| data/balance.json itemValueWp | ${short(D.items.tierWp)} | balance.md "items": ITEM_WP x the merc WP at each tier's middle level |`);
 } else if (flag('--check')) {
   // round 3 (E-0382 audit): the written params are the derivation's: a balance-apply --dry-run would change nothing (run balance-apply on a miss)
   { const rep = applyParams(readFileSync(join(V5, 'src/engine/params.ts'), 'utf8'), ops).report.filter(r => r.state === 'set' || r.state === 'new');
@@ -70,14 +72,14 @@ if (flag('--trace')) {
   console.log(render(D, 'indicators'));
   process.exit(D.indicators.length ? 1 : 0);
 } else if (flag('--doc')) {
-  const file = join(ROOT, 'docs/design/balance-numbers.md');
+  const file = join(ROOT, 'docs/design/balance.md');
   let text = readFileSync(file, 'utf8'), n = 0;
   for (const name of Object.keys(BLOCKS)) {
     const re = new RegExp(`(<!-- balance:${name}:start -->\\n)[\\s\\S]*?(\\n<!-- balance:${name}:end -->)`);
-    if (re.test(text)) { text = text.replace(re, (_, a, b) => `${a}${render(D, name)}${b}`); n++; } else console.error(`balance-numbers.md has no block ${name}`);
+    if (re.test(text)) { text = text.replace(re, (_, a, b) => `${a}${render(D, name)}${b}`); n++; } else console.error(`balance.md has no block ${name}`);
   }
   writeFileSync(file, text);
-  console.log(`balance-numbers.md: ${n} blocks rewritten; ${D.indicators.length} indicators left`);
+  console.log(`balance.md: ${n} blocks rewritten; ${D.indicators.length} indicators left`);
 } else {
   for (const name of names.length ? names : Object.keys(BLOCKS)) console.log(`\n## ${name}\n\n${render(D, name)}`);
 }
