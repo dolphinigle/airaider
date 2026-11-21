@@ -219,6 +219,13 @@ describe('the report\'s one dialogue section (D-0590, D-0600)', () => {
 describe('D-0629, D-0630: more to talk about at the end of the week', () => {
   /** week 3 resolved, no quest, every bar empty: a plain week to add one thing to */
   const plainWeek = (): GameState => { const s = clone(planAt(3)); resolveWeek(s, [], []); if (s.events) s.events.active = []; return s; };
+  /** E-0383: the auto-played week with no other news built in explicitly (no held merc: every bar empty; no good running out; no quest run, find or finished request). */
+  const quietWeek = (): GameState => { const s = plainWeek(); s.raised = []; s.report!.morale = [];
+    for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0;
+    s.report!.used = {}; s.report!.net = {}; s.quest.run = null as never;
+    s.roster.tickets = s.roster.tickets.filter(t => t.week !== s.report!.week);
+    if (s.contracts) s.contracts.offers = (s.contracts.offers ?? []).filter(o => o.status !== 'done');
+    return s; };
   const kinds = (s: GameState, evs: Parameters<typeof weekNotes>[3] = []) => weekNotes(s, s.report!, [], evs);
   const one = (s: GameState, kind: string, evs: Parameters<typeof weekNotes>[3] = []) => kinds(s, evs).find(n => n.kind === kind);
   it('a shortage, a good about to run out, a finished request, the week\'s event and the season each make a note', () => {
@@ -230,23 +237,18 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(one(s, 'request')?.why).toBe('saw the company finish a request for the miller');
     s = plainWeek(); s.events = { ...(s.events ?? {}), active: [{ id: 'free.recruit' }] } as never;
     expect(one(s, 'event')?.why).toMatch(/^lived through the week's event, Wandering Sellsword: a sellsword turns up/);
-    s = plainWeek(); s.raised = []; s.report!.morale = []; // E-0241: nothing built and no Morale swing this week (the auto-played fixture's week 3 may build a need building), so the season is the third voice
-    // E-0383: and no other news the auto-played week may hold (a held merc, a good running out, a find, a request), built explicitly
-    for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0;
-    s.report!.used = {}; s.report!.net = {}; s.quest.run = null as never;
-    s.roster.tickets = s.roster.tickets.filter(t => t.week !== s.report!.week);
-    if (s.contracts) s.contracts.offers = (s.contracts.offers ?? []).filter(o => o.status !== 'done');
+    s = quietWeek(); // E-0241: nothing built and no Morale swing this week, and (E-0383) no other news, so the season is the third voice
     const se = seasonAt(s, s.report!.week), want = se.week === 1 || se.week === se.weeks;
     expect(!!one(s, 'season')).toBe(want);
   });
   it('a rare relic forged, a rare find at the Inn, and a newcomer with how talented it is', () => {
-    let s = plainWeek();
+    let s = quietWeek(); // the smith not taken by another note (E-0383: the auto-played week's held merc spoke first)
     s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Tool', star: 4, value: 0, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
     expect(one(s, 'forged')).toMatchObject({ why: 'saw a fine tool forged, Moon Pick', unit: s.roster.mercs[0]!.id });
-    s = plainWeek();
+    s = quietWeek();
     s.roster.tickets.push({ id: 'ti', kind: 'captive', star: 4.5, level: 3, leans: [], text: 'Stranger (captive): x', from: 'inn', week: s.report!.week });
     expect(one(s, 'rare')?.why).toBe('heard of a captive worth a fortune at the Inn');
-    s = plainWeek(); const m = s.roster.mercs[0]!; m.joined = s.report!.week;
+    s = quietWeek(); const m = s.roster.mercs[0]!; m.joined = s.report!.week; // its voice not taken by another note (E-0383)
     expect(one(s, 'newcomer')?.why).toMatch(/^is new to the company this week, (promising|talented|a rare talent)$/);
   });
   it('the standing: names lowest to highest by rungs paid, how high in words; every rung paid is a big occasion several speak of (D-0782), six bubbles at most', () => {

@@ -114,18 +114,32 @@ export function checkRules(D, C, ops) {
   if (!eqJ(Object.values(T.QUEST).map(q => q.mult), [1.75, 2, 2.25, 2.5]) || !eqJ(Object.values(T.QUEST).map(q => q.pack), [[], [1], [1, 1, 3], [1, 3, 4]])) bad('R42', 'the quest table moved', 'QUEST');
   // R43: battle items
   if (!eqJ(T.ITEM_WP.map(x => r2(x)), [0.33, 0.33, 1.3, 4.2])) bad('R43', 'ITEM_WP moved', 'ITEM_WP');
-  // R44: one quest a week, from what the company can pack for
+  // R44: one quest a week, from what the company can pack for; never a difficulty before the board deals it (the engine's unlock, D.boardFrom)
   for (const r of D.rows) { const ok = Object.keys(T.QUEST).filter(d => tierOf(r.L) >= T.QUEST[d].from && (d !== 'medium' || r.L >= T.WALK_MEDIUM));
-    if (!ok.includes(r.wq.d) || ok.some(d => quest(d, r.L).expected > r.wq.expected + 1e-9)) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} is not the best the company can pack for`, 'weeklyQuest'); }
-  // R45: the surplus over the 1x part, in whatever form
-  for (const r of D.rows) { const q = r.wq, want = q.payF * (q.budget * q.share + q.loot.gold) + q.dropF * (q.loot.goods + q.loot.kind) - q.budget / q.mult;
-    if (!near(q.expected, want)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)} is not its pay over budget / multiplier (${r2(want)})`, 'quest()'); }
+    if (!ok.includes(r.wq.d) || ok.some(d => quest(d, r.L).expected > r.wq.expected + 1e-9)) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} is not the best the company can pack for`, 'weeklyQuest');
+    if (r.L < D.boardFrom[r.wq.d]) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} comes before the board deals it (Lv ${D.boardFrom[r.wq.d]}, its War Room upgrade's tier)`, 'WALK_MEDIUM or the War Room tree'); }
+  // R45: the surplus over the 1x part, against quantities computed apart: the 1x part from the squad, the card's level and the pack (R42's
+  // formula), the gold's keep from the engine's fights (P.quest.length), the drops' keep from the board's placing (one drop on the boss node)
+  for (const r of D.rows) { const q = r.wq, d = q.d, Lc = q.Lc, oneX = T.SQUAD(r.L) * P(Lc) + T.QUEST[d].pack.reduce((a, t) => a + T.ITEM_WP[t - 1] * P(Lc), 0) / ARSENAL_E(Lc);
+    const f = C.P.quest.length[d].fights, keep = (f - 1) / (2 * f), odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
+    const dropF = dv > 1e-12 ? odds + ((1 - odds) * keep * (lt.mv / 2)) / dv : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv;
+    if (!near(q.expected, pay - oneX, 1e-6)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)}, its pay over the 1x part computed apart ${r2(pay - oneX)}`, 'quest()');
+    if (q.expected > q.win + 1e-9 || q.win > T.QUEST[d].mult * oneX * 1.5) bad('R45', `Lv ${r.L}: the expected surplus ${r2(q.expected)} over the win's ${r2(q.win)}, or the win over the budget`, 'quest()'); }
   // R46 (also derive.mjs): side incomes ½ the surplus from the office
   for (const r of D.rows) if (!near(r.side, r.L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, r.wq.expected) : 0)) bad('R46', `Lv ${r.L}: side incomes ${r2(r.side)}`, 'SIDE_PEG');
   if (T.SIDE_PEG !== 0.5) bad('R46', `SIDE_PEG ${T.SIDE_PEG}`, 'SIDE_PEG');
-  // R47: progress = the surplus + side incomes as the purchases spend them (the stall's markup only on the goods part past the pull's goods)
-  for (const r of D.rows) { const want = r.wq.goldPart + r.side + r.qGot + r.wq.kind - r.stallOverhead;
-    if (!near(r.progress, want, 1e-6)) bad('R47', `Lv ${r.L}: progress ${r2(r.progress)}, the surplus + side incomes ${r2(want)}`, 'keyRow'); }
+  // R47 (with R49): each tier's walkthrough affords the purchases the time block counts: the gold in (the surplus gold and the side incomes)
+  // pays their gold part and, past the pull's goods, their goods part at the stall; at each tier's last played level at most one purchase
+  // waits on gold (no growing backlog); goods past the goods part are no progress (they free producer work, D-1100 point 11)
+  // T4's last level is the cap (R50: Lv 21 has no end), so what T4 still owes at Lv 20 is bought there: its backlog must shrink over Lv 20
+  // and the cap row's spendable surplus must cover the tier's purchases a week with room over
+  for (const t of [2, 3, 4]) { const ws = D.walks[t].filter(x => x.weeks > 0), w = ws.at(-1), before = ws.at(-2);
+    if (!w) continue;
+    if (t < 4 && w.backlog > 1 + 1e-6) bad('R47', `T${t}: ${r2(w.backlog)} purchases still wait on gold at Lv ${w.L} (the walkthrough cannot afford the tier's price)`, 'the progress (R47) or the prices (R49)');
+    if (t === 4) { const cap = row(T.MAX_LEVEL);
+      if (w.backlog > 1 + 1e-6 && (w.backlog >= (before?.backlog ?? Infinity) - 1e-9 || cap.spendable <= D.treePer[3] * D.priceWp[3] + 1e-9)) bad('R47', `T4: ${r2(w.backlog)} purchases wait on gold at Lv ${w.L}, not shrinking or not paid at the cap (its surplus ${r2(cap.spendable)} WP a week)`, 'the progress (R47) or the prices (R49)'); } }
+  if (D.walk.at(-1).goldEnd < -0.5) bad('R47', `T1: the walkthrough ends at ${Math.round(D.walk.at(-1).goldEnd)} gold`, 'the opening gold');
+  for (const r of D.rows) if (!near(r.progress, r.spendable + r.wq.kind) || r.goodsOver < -1e-9) bad('R47', `Lv ${r.L}: progress ${r2(r.progress)} is not the spendable surplus + things in kind`, 'keyRow');
   // R48: the progress grows (R35); its share of the company's week may dip inside a tier (D-1100 point 22: the Contracts Office, relic
   // forging and captive selling are progress "slots" too): shown in the Core Balancing Table, not an indicator
   // R49: purchases a week and one price a tier, goods inside
@@ -167,15 +181,12 @@ export function checkRules(D, C, ops) {
   // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1; the 1★ Random and Specific Skill XP at half
   { const il = C.P.loot.itemLevel, min = k => Math.min(...Object.entries(il).filter(([f]) => f.startsWith(k)).flatMap(([, r]) => Object.values(r)));
     if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpOneStar !== 0.5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')}; 1★ x${C.P.loot.skillXpOneStar}`, 'P.loot.itemLevel'); }
-  // R66 (D-1100 point 29): at Lv 19 an average nightmare draw (its loot part, before the variance) fits each Skill XP form the nightmare rows
-  // deal at 4★ and no higher
-  { const q = quest('nightmare', T.TIER_MID[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD, sx = W('loot.skillXpScale'), er = W('loot.easyReward');
+  // R66 (D-1100 point 29): the lowest nightmare draw at its first level (Lv 17: the loot part x (1 - the variance)) fits each Skill XP form
+  // the nightmare rows deal at 4★ (the form's scale never above x5)
+  { const q = quest('nightmare', T.TIER_START[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD * (1 - C.P.loot.variance), sx = W('loot.skillXpScale'), er = W('loot.easyReward');
     const forms = [...new Set(C.loot.rows.filter(r => r.row === 'skillXp').flatMap(r => Object.entries(r.cells).filter(([t]) => (C.P.loot.odds.nightmare[Math.floor(+t / 2)] ?? 0) > 0).flatMap(([, xs]) => xs.map(x => x.item?.form))))].filter(Boolean);
-    for (const f of forms) { const row = C.P.loot.itemLevel[`skillXp:${f}`], stars = []; for (let st = 1; st <= 5; st += 0.5) stars.push(st);
-      const lv = st => { if (row[st] != null) return row[st]; const ks = Object.keys(row).map(Number); const at = x => row[Math.max(Math.min(...ks), Math.min(Math.max(...ks), x))]; return Math.round((at(Math.floor(st)) + at(Math.ceil(st))) / 2); };
-      const val = st => Math.round(er[Math.max(1, Math.min(er.length, lv(st))) - 1] * sx[f] * ((f === 'random' || f === 'specific') && st === 1 ? C.P.loot.skillXpOneStar : 1));
-      const top = stars.filter(st => val(st) <= part + 1e-9).at(-1);
-      if (top !== 4) bad('R66', `Lv ${T.TIER_MID[3]}: an average nightmare draw (${Math.round(part)} gold) fits a ${top}★ ${f} Skill XP item, not 4★`, 'loot.skillXpScale (balance-apply)'); } }
+    for (const f of forms) { const row = C.P.loot.itemLevel[`skillXp:${f}`], v4 = Math.round(er[row[4] - 1] * sx[f]);
+      if (v4 > part + 1e-9 || sx[f] > 5) bad('R66', `Lv ${T.TIER_START[3]}: the lowest nightmare draw (${Math.round(part)} gold) does not fit a 4★ ${f} Skill XP item (${v4} gold), or its scale ${sx[f]} is over x5`, 'loot.skillXpScale (balance-apply)'); } }
   // R67: a ticket's value by star
   if (C.P.loot.ticketValue.base !== 10 || C.P.loot.ticketValue.perStar !== 22.5) bad('R67', 'a ticket is not 10 + 22.5 a star', 'P.loot.ticketValue');
   // R70: the Inn's and the Captive Market's k at their whole Effectiveness
@@ -189,14 +200,18 @@ export function checkRules(D, C, ops) {
   { const nm = quest('nightmare', T.MAX_LEVEL), want = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)];
     if (!eqJ(W('relic.valueRows'), want)) bad('R75', `the Value bands ${JSON.stringify(W('relic.valueRows'))}, the rule's ${JSON.stringify(want)}`, 'balance-apply');
     if (D.relicValue(T.MAX_LEVEL).star > 4) bad('R75', `the mean Lv 21 Material is ${D.relicValue(T.MAX_LEVEL).star}★`, 'the 5★ band'); }
-  // R76: an outside Material is the easy card's loot part (the paper's; the engine's roster/value outsideValue and tickets.ts read the same, unit tests)
-  { const v = D.relicValue(11); if (!v.fromLoot && !near(v.raw, Math.round(quest('easy', 11).budget * T.WP_TO_GOLD * (1 - T.COIN_SHARE.easy)), 1e-3)) bad('R76', 'an outside Material is not 1 - 70% of the easy reward', 'relicValue'); }
+  // R76: a Material made outside loot (where the Forge does not stand: T1) is worth the easy card's loot part, 1 - its gold share, at its level
+  for (const L of LEVELS.filter(x => tierOf(x) < (C.buildings.find(b => b.name === 'Forge')?.buildTier ?? 2))) { const v = D.relicValue(L), want = Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - W('loot.questGold').easy));
+    if (v.fromLoot || v.raw !== want) bad('R76', `Lv ${L}: an outside Material is worth ${v.raw}, not the easy card's loot part ${want}`, 'relicValue'); }
   // R77: the manpower limit 5 -> 8 by Lv 4
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 8 }) || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 8) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
-  // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself
-  for (const w of D.walk) { const L = w.L, t1 = row(L).wq.t1 ?? {}; for (const g of Object.keys(w.ledger.pull)) if (!near(w.ledger.pull[g] - (g === 'wood' ? row(L).stallGoods : 0), t1[g] ?? 0)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.pull[g])} ${g}, the pull deals ${r2(t1[g] ?? 0)}`, 'the opening ledger'); }
+  // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself: the per-good split the loot model keeps (K.t1)
+  // sums to its tier-1 goods (K.g1, kept apart), and the ledger's credit is that split at the drops' keep
+  for (const w of D.walk) { const L = w.L, q = row(L).wq, lt = q.loot, t1 = Object.values(lt.t1 ?? {}).reduce((a, x) => a + x, 0);
+    if (!near(t1, lt.goodsBy[0], 1e-6)) bad('R80', `Lv ${L}: the pull's goods by name ${r2(t1)} are not its tier-1 goods ${r2(lt.goodsBy[0])}`, 'loot.mjs K.t1');
+    for (const g of Object.keys(w.ledger.pull)) if (!near(w.ledger.pull[g] - (g === 'wood' ? row(L).stallGoods : 0), (lt.t1?.[g] ?? 0) * q.dropF)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.pull[g])} ${g}`, 'the opening ledger'); }
   // R81: the markup and a Supply's pay
   if (!eqJ(T.GOODS_MARKUP, [1.5, 2, 3, 4]) || !eqJ(D.supplyMult, T.GOODS_MARKUP.map(m => (1 + m) / 2))) bad('R81', 'the markup or a Supply\'s pay moved', 'GOODS_MARKUP');
   // R82: the blocking prices

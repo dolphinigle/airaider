@@ -64,4 +64,13 @@ Brief `brief-fix.md`; pen and paper only (no auto-player, no seed run). Every ru
 - Fixtures built explicitly: base P8 (a relic with the Farm's wants), report-xp's season note (no other news that week).
 - `--check` clean; starting gold 55, stock 1.68 vegetables / 4.02 water / 10 wood.
 
+### The final audit's fixes
+
+- The War Room's Medium quests upgrade moved to tier 2 (`ledger.json`, `docs/production-chains.html`), so the board deals medium from T2 as the table plays it; R61's fit and check read every level the board deals a difficulty (its upgrade's tier), and R44 checks the weekly quest never comes before it.
+- Goods past the purchases' goods part are no progress (R47): T4's price 5,654 → 4,203 gold, its weeks a level 83.8 → 96.9; the T2-T4 walkthroughs pay the stall's markup on the goods part; a new affordability check (R47): T2 and T3 clear their backlog by their peaks, T4's shrinks to 3.3 at Lv 20 and is paid at the cap.
+- Skill XP anchored at Lv 17's lowest nightmare draw (× (1 − 10%)): every form's 4★ 2,448 gold; scales Specific 2.83, Random 3.74, Generic 2.11 (cap ×5).
+- R45, R47, R80 check against quantities computed apart; R76 runs at every T1 level.
+- Weights: box 0.333, recruit 0.0707, captive 0.106, Material 1.01. Starting gold 55; stock 1.68 vegetables, 4.02 water, 10 wood. `--check` clean.
+- To the designer (section 6): recruits in T1 (1.9 by Lv 6 against the rows' 5; the walkthrough never staffs the Inn).
+
 ## Verdict

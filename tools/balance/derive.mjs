@@ -120,12 +120,14 @@ function keyRow(L) {
     // (D-1087 point 2: "player buy the missing goods in market") at the stall at the tier's GOODS_MARKUP out of the gold once the Market
     // stands (R25: WALK_MARKET), so the spendable progress S balances when (1 - GOODS_SHARE) S + (GOODS_SHARE S - qGot) x markup = G, i.e.
     // S = (G + qGot x markup) / (1 + GOODS_SHARE (markup - 1)). Before the Market the goods part past the pull's goods is the T1 producers'
-    // (the surplus column, the stock carried): S = G + qGot. Goods past the goods part are progress in kind. Progress = S + K (R47)
+    // (the surplus column, the stock carried): the gold pays the gold part, S = G / (1 - GOODS_SHARE). Goods past the goods part are no
+    // progress (E-0383: goods cannot be sold; a looted good frees producer work, D-1100 point 11, which is the Morale budget's, not a
+    // purchase): they are shown, not counted. Progress = S + K, K the things in kind (tickets, items: purchases paid in kind, R51; R47)
     stall = L >= T.WALK_MARKET, mk = T.GOODS_MARKUP[tier - 1], G = wq.goldPart + side, qGot = wq.goods, qMat = qGot * LGP;
-  let S = stall ? (G + qGot * mk) / (1 + T.GOODS_SHARE * (mk - 1)) : G + qGot, K = wq.kind;
-  if (stall && T.GOODS_SHARE * S < qGot) { S = G / (1 - T.GOODS_SHARE); K += qGot - T.GOODS_SHARE * S; }
+  let S = G / (1 - T.GOODS_SHARE); const K = wq.kind;
+  if (stall && T.GOODS_SHARE * S > qGot) S = (G + qGot * mk) / (1 + T.GOODS_SHARE * (mk - 1));
   const progress = S + K, stallGoods = stall ? Math.max(0, T.GOODS_SHARE * S - qGot) : 0, stallOverhead = stallGoods * (mk - 1),
-    homeBuild = stall ? 0 : Math.max(0, T.GOODS_SHARE * S - qGot), per = T.PURCHASES[tier - 1];
+    homeBuild = stall ? 0 : Math.max(0, T.GOODS_SHARE * S - qGot), goodsOver = Math.max(0, qGot - T.GOODS_SHARE * S), per = T.PURCHASES[tier - 1];
   // consumption = production (R3): Morale is the producers' and the squad's WP less the Prestige toggles' goods, and the Morale staff's
   // service; Prestige what its staff and toggles make (R7). R5 (D-1100 point 13, the designer: "it comes from both? 1% from morale 1% frmo
   // prestige???"): the stock's decay, the mean of the goods and perishable rates over the Warehouse's Effectiveness, comes half from Morale
@@ -136,7 +138,7 @@ function keyRow(L) {
   const morale = mGoods + mStaffWp - dM, prestige = pStaffWp + pGoods - dP, company = production;
   const needMult = ((T.PROGRESS_SHARE / (1 + T.SIDE_PEG)) * company + wq.oneX) / (wq.odds * wq.oneX);
   return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, tog, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, pStaff, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, prestigeMade: pStaffWp + pGoods, mGoods, mGoodsRow: mGoods, moraleRow: morale, morale, company, production,
-    share: morale / company, pShare: prestige / company, decay, dM, dP, dShare: decay / company, sShare: 0, surplus: 0, moraleMerc: morale / m, goodsMerc: (mGoods - dM) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, qGot, stall, stallGoods, stallOverhead, homeBuild, per, price: progress / per, needMult, inKind: K, spendable: S };
+    goodsOver, share: morale / company, pShare: prestige / company, decay, dM, dP, dShare: decay / company, sShare: 0, surplus: 0, moraleMerc: morale / m, goodsMerc: (mGoods - dM) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, qGot, stall, stallGoods, stallOverhead, homeBuild, per, price: progress / per, needMult, inKind: K, spendable: S };
 }
 
 // ------------------------------------------------------------ content helpers
@@ -191,8 +193,10 @@ export function derive(C) {
  *  the 4★ item's level (floored to a ten-thousandth, so the 4★ fits the mean draw), never above D-1097 point 32's x5 ("reduce its contained xp": a form whose
  *  4★ already fit, Random, keeps its x5). Replaces the single x5 (R66). */
 export function skillXpScale(C) {
-  const q = quest('nightmare', T.TIER_MID[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD;
-  return Object.fromEntries(['specific', 'random', 'generic'].map(f => { const lv = C.P.loot.itemLevel[`skillXp:${f}`]?.[4]; return [f, Math.min(5, Math.floor((part / Math.round(quest('easy', lv).budget * T.WP_TO_GOLD)) * 1e4) / 1e4)]; }));
+  // E-0383 (the final audit): anchored at nightmare's FIRST level (the T4 start, Lv 17: "nightmare gives 4* skill XP") and its lowest draw,
+  // the loot part x (1 - the variance), so every nightmare draw fits a 4★; never above D-1097 point 32's x5
+  const q = quest('nightmare', T.TIER_START[3]), part = q.budget * (1 - q.share) * T.WP_TO_GOLD * (1 - C.P.loot.variance);
+  return Object.fromEntries(['specific', 'random', 'generic'].map(f => { const lv = C.P.loot.itemLevel[`skillXp:${f}`]?.[4]; return [f, Math.min(5, Math.floor(((Math.floor(part) - 0.5) / Math.round(quest('easy', lv).budget * T.WP_TO_GOLD)) * 1e4) / 1e4)]; })); // the whole-gold value rounds under the draw
 }
 function deriveOnce(C) {
   QP = C.P.quest; // D-1055: the engine's quest rules the table models
@@ -204,6 +208,10 @@ function deriveOnce(C) {
     DEC = L => avg / WAREHOUSE_E(L); }
   const D = { T, indicators: [], notes: [] };
   const bad = (key, text, fix) => D.indicators.push({ key, text, fix });
+  // the level from which the board deals each difficulty (the engine's unlock): easy always; medium, hard and nightmare once their War Room
+  // upgrade is bought, at its tier (the walkthrough buys a tier's nodes in it; R44, R61)
+  { const wr = C.buildings.find(b => b.name === 'War Room'), at = id => wr?.nodes.find(n => n.id === id)?.tier ?? 1;
+    D.boardFrom = { easy: 1, medium: T.TIER_START[at('special:Medium quests') - 1], hard: T.TIER_START[at('special:Hard quests') - 1], nightmare: T.TIER_START[at('special:Nightmare quests') - 1] }; }
   const rows = (D.rows = LEVELS.map(keyRow)), row = L => rows[L - 1];
   D.mid = T.TIER_MID.map(L => row(L));
   D.priceWp = D.mid.map(r => r.price);
@@ -801,7 +809,8 @@ function deriveOnce(C) {
         const r = row(L), w = D.weeks[L - 1], planned = w * D.treePer[t - 1], draw = mo.drawn[L - 1];
         const lower = sum(mo.options.slice(0, t - 1).map((o, i) => T.BASIC_NEEDS * mo.inc[0] + 0 * i)) / (t - 1); // the T1 basics a merc keeps on
         const rungs = Math.floor((D.reach[L - 1] + w) / T.RUNG_WEEKS) - rungAt; rungAt += rungs;
-        const goldStart = gold; gold += w * r.goldIn * T.WP_TO_GOLD; // D-1054: the progress less the quest's materials (which pay the goods part)
+        // the gold in less the stall's goods for the purchases' goods part past the pull's goods, at the markup (D-1087 point 2; E-0383: as the T1 ledger pays it)
+        const goldStart = gold; gold += w * (r.goldIn - r.stallGoods * T.GOODS_MARKUP[t - 1]) * T.WP_TO_GOLD;
         const want = planned + backlog, buys = Math.min(want, Math.max(0, gold / gp)); backlog = want - buys; gold -= buys * gp;
         const heldEnd = (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, ps = presStep((buys * pr.purchase[t - 1] * ct.holding) / ct.all, heldEnd);
         return { L, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
@@ -943,10 +952,9 @@ function deriveOnce(C) {
   // R61 (D-1100 point 14, the designer: "boxs should appear as reward like 10% of the time or less"): the box row's weight is fitted so no
   // difficulty deals a box in more than BOX_SHARE of its quests (a won card's pull) at any level the board deals it, nor a Supply in more
   // than that of its pulls
-  // A box is the only take-all row above Uncommon+ (gold and goods sit at Common to Uncommon+), so on a small budget a rarity where no ticket
-  // or item fits deals a box whatever its weight (the pull rolls down only when nothing fits): that part (forced) no weight lowers. The
-  // weight is fitted on the rest (the box chosen among other things); the forced part is reported (R61, section 6)
-  lo.boxAt = Object.keys(T.QUEST).flatMap(d => LEVELS.filter(L => tierOf(L) >= T.QUEST[d].from && (d !== MED || L >= T.WALK_MEDIUM)).map(L => { const lt = quest(d, L).loot; return { d, L, rate: lt.box, forced: lt.boxF ?? 0 }; }));
+  // Every level the board deals a difficulty (from the engine's unlock, D.boardFrom: its War Room upgrade's tier, bought in that tier), not
+  // only where the walkthrough plays it. A rarity whose only fitting thing is a box rolls down (D-1100 point 28), so no box is forced
+  lo.boxAt = Object.keys(T.QUEST).flatMap(d => LEVELS.filter(L => L >= D.boardFrom[d]).map(L => { const lt = quest(d, L).loot; return { d, L, rate: lt.box, forced: lt.boxF ?? 0 }; }));
   lo.boxAt.push(...lo.office.map((o, i) => ({ d: 'supply', L: i + 1, rate: o.n > 0 ? o.v.box : 0, forced: o.n > 0 ? o.v.boxF ?? 0 : 0 })));
   lo.boxMax = lo.boxAt.filter(x => x.forced < T.BOX_SHARE).reduce((a, x) => (x.rate > a.rate ? x : a), { rate: 0, forced: 0 });
   // the weight that brings the highest of the cases a weight can bring under BOX_SHARE to it (the chosen part scales with the weight)

@@ -286,10 +286,10 @@ describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy ques
   it('start: three easy cards', () => {
     expect(diffs(newGame({ seed: 4 }))).toEqual(['easy', 'easy', 'easy']);
   });
-  it('Medium quests (tier 1): two easy and a medium', () => {
+  it('Medium quests (tier 2, E-0383): two easy and two medium', () => {
     const s = openMedium(newGame({ seed: 4 }));
-    expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium']);
-    expect(makeBoard(s).map(q => q.difficulty)).toEqual(['easy', 'easy', 'medium']);
+    expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium', 'medium']);
+    expect(makeBoard(s).map(q => q.difficulty)).toEqual(['easy', 'easy', 'medium', 'medium']);
   });
   it('War Room tier 2: four cards, two easy and two medium', () => {
     const s = tier2(openMedium(newGame({ seed: 4 })));
@@ -319,12 +319,12 @@ describe('D-1097, D-1098: consumable values by level and the rarity scale', () =
     const xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
     const k = P.loot.skillXpScale.specific!, er = (L: number) => P.loot.easyReward[L - 1]!; // D-1100 point 29: the form's derived scale (4★ = a nightmare's mean loot part at Lv 19)
     expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([1, 6, 11, 16, 21].map((L, i) => Math.round(er(L) * k * (i === 0 ? P.loot.skillXpOneStar : 1)))); // the 1★ half (D-1100 point 25)
-    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([37, 459, 1109, 3515, 7258]); // E-0383 (D-1100 point 29): was 45 / 565 / 1365 / 4325 / 8930
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([25, 320, 773, 2448, 5055]); // E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
     expect(itemGold(xp(2.5))).toBe(Math.round(k * er(Math.round((6 + 11) / 2))));
     expect(itemGold({ kind: 'heal', form: 'one' })).toBe(113); // 2★, Lv 6 (D-1097 point 20)
     expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(273); // Lv 11 (point 25)
     expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1786);
-    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 1109 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
+    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 773 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

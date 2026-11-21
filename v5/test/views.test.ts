@@ -27,6 +27,7 @@ function auto(s: GameState, weeks: number): GameState {
 /** Seed 7 played 8 weeks (before the first winter: E-0376's numbers have a merc leave over Food in it), then a quest-less week planned on the base screen. */
 function planned(): GameState {
   const s = clone(auto(newGame({ seed: 7 }), 8));
+  for (const g of ['vegetables', 'water']) s.stock[g] = (s.stock[g] ?? 0) + 20; // E-0383: fed, so no merc leaves over Food this week (the projection does not foresee a leaving)
   s.quest.plan = { quest: null, squad: [] };
   s.screen = { name: 'base' };
   return s;
@@ -287,7 +288,8 @@ describe('week/views: a good stopped for want of an input', () => {
   it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
     // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
     const s = clone(s0), id = takeWorker(s);
-    s.roster.mercs.find(m => m.id === id)!.skills.Tailoring = { star: 3, level: 5, xp: 0 }; // enough work to reach the target (D-1080 re-dealt the skills)
+    const tw = s.roster.mercs.find(m => m.id === id)!;
+    tw.skills.Tailoring = { star: 3, level: 5, xp: 0 }; tw.moraleLevel = 20; // enough work to reach the target (D-1080 re-dealt the skills; E-0383: its Morale no cap on the work)
     const b = makeBuilding('Tailor', 30);
     b.tiles = ['linen', 'linen', 'linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Tailor = b;

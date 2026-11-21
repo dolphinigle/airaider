@@ -7,6 +7,7 @@ function fixture(buildings = ['Work Yard', 'Workshop', 'Library']): GameState {
   const s = newGame({ seed: 179772 });
   s.screen = { name: 'base' };
   s.stock = { wood: 10, vegetables: 10 };
+  s.base.prestige.rungs = 3; s.base.prestige.boxes = 1; // E-0383: the first rungs and box rung paid already (the Library's week would reach them, and a rung's reward is not a home result)
   buildings.forEach((name, i) => {
     const b = s.base.buildings[name] ??= makeBuilding(name, i + 3), m = s.roster.mercs[i]!;
     const skill = JOBS[name]![0]!.skill;

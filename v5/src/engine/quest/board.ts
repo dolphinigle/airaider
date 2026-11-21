@@ -32,7 +32,7 @@ export const hardOpen = (s: GameState): boolean => warRoomRuns(s, HARD_NODE);
 export const mediumOpen = (s: GameState): boolean => warRoomRuns(s, MEDIUM_NODE);
 /**
  * D-0991, the War Room's ladder (designer 2026-11-20): the weekly cards by the War Room's tier and upgrades. Start: three easy.
- * Medium quests (tier 1): two easy and a medium. From War Room tier 2 the board holds four weekly cards: two easy and two medium;
+ * Medium quests (a tier-2 upgrade, E-0383: D-1100 point 26's easy through T1): four weekly cards, two easy and two medium (from War Room tier 2 four cards either way);
  * Hard quests (tier 3): easy, medium, medium, hard; Nightmare quests (tier 4): easy, medium, hard, hard (the standing nightmare is the
  * fifth card, makeBoard). One easy card stays at every stage (the fallback for a company that fell behind).
  */

@@ -218,11 +218,11 @@ describe('D-1001: the quest screen tags each packable item "counters" or "helps"
 });
 
 describe('D-1006: the War Room ladder; D-1001: easy cards carry items; D-1002: the run\'s tally', () => {
-  it('tier 1 Medium quests (easy, easy, medium), tier 3 Hard quests (easy, medium, medium, hard), tier 4 Nightmare quests (easy, medium, hard, hard, nightmare)', () => {
+  it('tier 2 Medium quests (easy, easy, medium, medium), tier 3 Hard quests (easy, medium, medium, hard), tier 4 Nightmare quests (easy, medium, hard, hard, nightmare)', () => {
     const s = newGame({ seed: 4 });
     expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'easy']);
     openMedium(s);
-    expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium']);
+    expect(weeklyDiffs(s)).toEqual(['easy', 'easy', 'medium', 'medium']);
     openHard(s);
     expect(s.base.buildings['War Room']!.tier).toBe(3);
     expect(weeklyDiffs(s)).toEqual(['easy', 'medium', 'medium', 'hard']);
@@ -241,6 +241,6 @@ describe('D-1006: the War Room ladder; D-1001: easy cards carry items; D-1002: t
     const s = mediumGame(6);
     const run = { banked: { gold: 140, goods: { hides: 3 }, tickets: [], items: [{ kind: 'skillXp', form: 'generic', star: 1 }] } } as unknown as NonNullable<GameState['quest']['run']>;
     expect(tallyLine(run)).toBe(`== GAINED SO FAR: 140 gold + 3 hides + ${itemLabel({ kind: 'skillXp', form: 'generic', star: 1 })} (${rarityWord({ kind: 'skillXp', form: 'generic', star: 1 })}) ==`);
-    expect(s.quest.board.length).toBe(3);
+    expect(s.quest.board.length).toBe(4); // Medium quests at War Room tier 2 (E-0383): four cards
   });
 });
