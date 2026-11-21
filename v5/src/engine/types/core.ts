@@ -164,7 +164,7 @@ export interface ReportSkillXp {
 /** D-0540: what a unit did this week, the key of its report comment. */
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
 /** D-0600: what a report note is about, most notable first (week/notes.ts NOTE_RANK): its stock lines' key and the face's mood. */
-export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered'
+export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered' | 'demoted'
   | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'forged' | 'rare' // D-0629, D-0630
   | 'healed'; // D-0642: an injury healed this week

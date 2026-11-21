@@ -10,12 +10,14 @@ import { activeDefs } from '../events/read';
 import { seasonAt } from '../calendar';
 import { rungsPaid, standingAt } from '../base/ladder';
 import { reportComment } from '../quest/dialogue';
+import { moraleLevelFor } from '../base/week';
+import { levelTable } from '../roster';
 import { findMerc, hash } from '../util';
 
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
-  death: 100, left: 95, leveled: 90, rare: 88, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, forged: 66, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
+  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, forged: 66, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, built: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, season: 21, lesson: 20, loan: 18, patient: 16,
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), forged, rare
 };
@@ -73,6 +75,10 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     const mo = r.morale.find(y => y.unit === m.id);
     if (mo && mo.after - mo.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');
     if (mo && mo.before - mo.after >= P.ai.moraleSwing) own(m, 'sank', 'is in low spirits');
+    // D-1101 point 4 (the designer: "end of week: add comment when a merc level is lowered to due morale dropping low"): the level its
+    // Morale supports fell this week
+    if (mo) { const was = moraleLevelFor(mo.before, levelTable(m)), now = moraleLevelFor(mo.after, levelTable(m));
+      if (now < was) own(m, 'demoted', `dropped from Lv ${was} to Lv ${now}: Morale fell too low to hold the level`); }
     if (x && x.did !== 'quest') {
       const at = x.at ?? '';
       own(m, x.did, x.did === 'lesson' ? `took a ${at} lesson` : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? 'was out on loan'

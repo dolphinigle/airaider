@@ -227,6 +227,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   newcomer: ['Still finding my way around.', 'Nice place you have.', 'Where do I sleep again?', 'Everyone seems friendly enough.', 'So many new faces.'],
   built: ['Look at the new place!', 'Smells of fresh timber.', 'The base keeps growing.', 'Good work on the building.', 'More room for all of us.'],
   hungry: ['When do we eat?', "I'm starving.", "We're running low on everything.", 'Water, anyone?', 'A little comfort would be nice.'],
+  demoted: ['I used to be better than this.', "I've lost my edge.", 'I can feel myself slipping.', 'This place is wearing me down.', 'I need a better week than this.'],
   sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', "I don't feel like talking.", 'Something has to change.'],
   cheered: ['Good week, all round.', 'I feel like singing.', "Life's not so bad.", 'Spirits are high!', 'I could get used to this.'],
   lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', "It's starting to make sense.", 'Again tomorrow.'],
