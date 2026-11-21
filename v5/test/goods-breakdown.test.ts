@@ -27,7 +27,7 @@ function sums(st: GameState): void {
 }
 
 describe('D-0740 the goods breakdown', () => {
-  const s = playTo(3, 24);
+  const s = playTo(3, 21); // D-1101 point 1 moved the rungs: week 21 has need and tile lines (week 24 no longer on seed 3)
 
   it('every good\'s lines sum to its made and used: last week and this week\'s projection', () => {
     sums(s);

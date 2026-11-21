@@ -589,22 +589,36 @@ function deriveOnce(C) {
   pr.rungs = [];
   { // a rung every RUNG_WEEKS on the table's timeline, to the week the last level is reached; the engine repeats the last row for ever,
     // so the table ends on a row that adds no manpower (the limit stops at the last row's manpower).
-    // D-1053 (hiring on paper): a rung needs the Prestige the walkthrough holds at its week: in T1 a step at each level (the Scribes'
-    // level is T1's only Prestige source), from T2 linear between the levels (the hires, tier steps and toggles bought through a level).
-    // A rung is paid the week held reaches it, and its manpower brings the limit to the row's manpower at the level reached RUNG_WEEKS
-    // later, so every level has its row's manpower when it is reached (the designer: "the rungs paid by each level give the key
-    // table's manpower"; the old linear manpower left the company one merc under the row through T1).
+    // D-1101 point 1 (the designer: "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "ok sounds good."): a rung's price is the
+    // Prestige held on the smoothed line at its week: the rows' held at the jump levels Lv 1 / 6 / 11 / 16 / 21, linear in weeks between
+    // them (principle 12), a rung every RUNG_WEEKS. Replaces D-1053's T1 step a level (held flat through a level, so two rungs fell in one
+    // level at one price and the second was pushed +1: 19, 20 / 50, 51 / 62, 63). A rung is paid the week the walkthrough's real held
+    // reaches it: in T1 a step at each level (the Scribes are T1's only Prestige source, whole mercs), from T2 linear between the levels.
+    // Its manpower brings the limit to the row's manpower at the level reached RUNG_WEEKS later, so every level has its row's manpower
+    // when it is reached (the designer: "the rungs paid by each level give the key table's manpower").
     const levelAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
-    const heldAt = t => { const L = levelAt(t); return tierOf(L) === 1 && L < T.MAX_LEVEL ? pr.held[L - 1] : onTime(r => r.prestige * T.POINTS_PER_WP, t); };
+    const JUMP = [1, 6, 11, 16, 21];
+    const smoothHeld = t => { const pts = JUMP.map(L => [D.reach[L - 1], row(L).prestige * T.POINTS_PER_WP]);
+      for (let i = 0; i < pts.length - 1; i++) if (t <= pts[i + 1][0]) return pts[i][1] + ((pts[i + 1][1] - pts[i][1]) * Math.max(0, t - pts[i][0])) / (pts[i + 1][0] - pts[i][0]);
+      return pts.at(-1)[1]; };
+    const heldReal = t => { const L = levelAt(t); return tierOf(L) === 1 && L < T.MAX_LEVEL ? pr.held[L - 1] : onTime(r => r.prestige * T.POINTS_PER_WP, t); };
     const grid = [...new Set([...D.reach, ...Array.from({ length: Math.ceil(D.reach[T.MAX_LEVEL - 1] * 20) }, (_, i) => i / 20)])].sort((a, b) => a - b);
-    const payWeek = at => grid.find(t => heldAt(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
+    const payWeek = at => grid.find(t => heldReal(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
     // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company)
     const limM = L => Math.max(row(L).m, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
     const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1];
     let lastAt = 0, lastM = limM(1), step = 1;
     const ats = [];
-    for (let k = 0; T.RUNG_WEEKS * (k + 1) <= end; k++) ats.push((lastAt = Math.max(lastAt + 1, Math.floor(heldAt(T.RUNG_WEEKS * (k + 1)) + 1e-9))));
+    for (let k = 0; T.RUNG_WEEKS * (k + 1) <= end; k++) {
+      const want = Math.floor(smoothHeld(T.RUNG_WEEKS * (k + 1)) + 1e-9);
+      // R41's pacing (D-1101 point 1): the smoothed line rises at least 1 a rung, so no rung is a +1 twin of the one before
+      if (k && want <= lastAt) bad('R41', `rung ${k}: the smoothed held at week ${T.RUNG_WEEKS * (k + 1)} is ${want}, not above rung ${k - 1}'s ${lastAt} (a +1 twin)`, 'RUNG_WEEKS');
+      ats.push((lastAt = Math.max(lastAt + 1, want)));
+    }
     pr.rungPay = ats.map(payWeek);
+    // R41's pacing (D-1101 point 1): rungs pay together only the week the real held jumps (a level reached from a T1 level: the Scribes' step)
+    pr.rungPay.forEach((w, k) => { if (k && Math.abs(w - pr.rungPay[k - 1]) < 1e-6 && !(D.reach.some(r => Math.abs(r - w) < 1e-6) && tierOf(levelAt(w - 1e-3)) === 1)) bad('R41', `rungs ${k - 1} and ${k} pay together in week ${r1(w)}, not a T1 level-up`, 'RUNG_WEEKS'); });
+    pr.clumps = pr.rungPay.filter((w, k) => k && Math.abs(w - pr.rungPay[k - 1]) < 1e-6).length;
     lastAt = 0;
     ats.forEach((at, k) => { // the limit holds until the next rung pays: the row's manpower at the level reached just before that week
       const until = k + 1 < ats.length ? pr.rungPay[k + 1] - 1e-6 : end, add = Math.max(0, Math.min(cap, limM(levelAt(Math.max(pr.rungPay[k], until)))) - lastM);

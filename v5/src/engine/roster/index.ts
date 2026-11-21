@@ -813,9 +813,9 @@ export function starRow(steps: number, rows: number[][] = P.quest.innRows): numb
  * Mythic). Claude's readings: no difficulty cap (Mythic++); a tier below the row's lowest cell gives its lowest star (1★), above its
  * top its top star. The odds as [star, chance] (the screens' key number reads their mean).
  */
-export function buildingTicketOdds(kind: 'recruit' | 'captive', ir: number): [number, number][] {
+export function buildingTicketOdds(kind: 'recruit' | 'captive', ir: number, given?: number[]): [number, number][] {
   const row = lootTable().find(r => r.row === kind), cells = row ? Object.keys(row.cells).map(Number).sort((a, b) => a - b) : [];
-  const odds = tierOdds(RARITY.length - 1, Math.max(0, ir)), out = new Map<number, number>();
+  const odds = given ?? tierOdds(RARITY.length - 1, Math.max(0, ir)), out = new Map<number, number>(); // D-1101 point 3: `given` odds (an event's)
   const starAt = (tier: number): number => {
     if (!cells.length) return 1;
     const c = tier < cells[0]! ? cells[0]! : tier > cells.at(-1)! ? cells.at(-1)! : cells.filter(x => x <= tier).at(-1)!;
@@ -827,6 +827,8 @@ export function buildingTicketOdds(kind: 'recruit' | 'captive', ir: number): [nu
 }
 /** The mean star of those odds (the Research screen's key number for the Inn and the Captive Market). */
 export const meanTicketStar = (kind: 'recruit' | 'captive', ir: number): number => buildingTicketOdds(kind, ir).reduce((a, [st, p]) => a + st * p, 0);
+/** D-1101 point 3: a ticket star drawn (one s.rng draw) at given rarity odds (an event's: its tier's top board difficulty). */
+export const drawStarAtOdds = (s: GameState, kind: 'recruit' | 'captive', odds: number[]): number => weighted(s.rng, buildingTicketOdds(kind, 0, odds), x => x[1])[0];
 /** A building's ticket star drawn (one s.rng draw) at its Effectiveness. */
 export const drawTicketStar = (s: GameState, kind: 'recruit' | 'captive', ir: number): number => weighted(s.rng, buildingTicketOdds(kind, ir), x => x[1])[0];
 /** D-1099 points 13 to 15: a building's ticket's increased rarity (0.5 = +50%) = P.roster.ticketIrPerWp x its staff's work before

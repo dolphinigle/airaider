@@ -125,7 +125,7 @@ function Ladder({ s }: { s: GameState }) {
     <Panel className="ld" icon="🪜" title="The ladder" testid="ladder" right={<span className="ld-standing">🏅 {v.standing}</span>}>
       <p className="ld-sum" data-testid="ladder-summary">{v.summary}</p>
       <p className={`ld-mpnext${mp ? '' : ' none'}`} data-testid="ladder-manpower">
-        {mp ? <>👥 New manpower at <b>{P_ICON}{mp.at}</b>: +{mpText(mp.adds)}, limit {mpText(v.limit)} → {mpText(mp.limit)} · {num(mp.left)} Prestige to go{mp.rungs > 1 ? `, ${mp.rungs} rungs up` : ', the next rung'}</> : <>👥 No rung left on the ladder adds manpower (limit {mpText(v.limit)})</>}
+        {mp ? <>👥 New manpower at <b>{P_ICON}{mp.at}</b>: +{mpText(mp.adds)}, limit {mpText(v.limit)} → {mpText(mp.limit)} · {num(mp.left)} Prestige to go{mp.rungs > 1 ? `, ${mp.rungs} rungs up` : ', the next rung'}{v.manpowerLater.length > 0 && <> · then limit {v.manpowerLater.map(x => `${mpText(x.limit)} at ${P_ICON}${x.at}`).join(', ')}</>}</> : <>👥 No rung left on the ladder adds manpower (limit {mpText(v.limit)})</>}
       </p>
       {hidden > 0 && <button type="button" className="btn small ld-more" data-testid="ladder-earlier" onClick={() => setAll(true)}>Show {hidden} earlier rung{hidden === 1 ? '' : 's'} paid</button>}
       <ol className="ld-list">{items}</ol>

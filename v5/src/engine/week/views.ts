@@ -6,7 +6,7 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
 import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -537,12 +537,15 @@ export interface LadderView {
   held: number; paid: number; standing: string;
   used: number; limit: number;   // manpower used and the limit now
   manpower: ManpowerNext | null; // the next rung that adds manpower; null when none is left
+  manpowerLater: { at: number; limit: number }[]; // D-1101 point 1: the manpower rungs after it (up to MANPOWER_AHEAD − 1): where, and the limit then
   rows: LadderRow[];             // every rung paid, oldest first, then the next and the ones ahead (at least to the next manpower rung)
   boxes: { at: number; text: string; paid: boolean }[]; // D-1099 point 4: the box rungs between them, paid or not
   summary: string;               // "Prestige held ◆24 · next rung ◆26 (2 to go) · next manpower: +2 at ◆98 (limit → 9)"
 }
 /** The rungs past the next one the Ladder view shows (more when the next rung that adds manpower is further). */
 export const LADDER_AHEAD = 12;
+/** D-1101 point 1: the manpower steps the Ladder names ahead: the next and the ones after it. */
+export const MANPOWER_AHEAD = 3;
 /** Both UIs' Ladder view (the Prestige screen's ladder, `show ladder`): the ladder's own data, read; no rule of its own. */
 export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
   const held = s.base.prestige.held, paid = rungsPaid(s), log = s.base.prestige.paidLog ?? [], mp = nextManpower(s);
@@ -560,9 +563,13 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
     });
   }
   const next = rows[paid]!;
-  const summary = `Prestige held ◆${n1(held)} · next rung ◆${next.at} (${n1(next.left)} to go) · ${mp ? `next manpower: +${mpText(mp.adds)} at ◆${mp.at} (limit → ${mpText(mp.limit)})` : 'no more manpower on the ladder'}`;
+  const manpowerLater: { at: number; limit: number }[] = []; // D-1101 point 1 (the designer: "the limit is 12??? i dont see any further limit increase")
+  for (let k = (mp?.index ?? Infinity) + 1, end = Math.max(paid, P.prestige.ladder.rungs.length) + 1; k < end && manpowerLater.length < MANPOWER_AHEAD - 1; k++)
+    if (rungManpower(k) > 1e-9) manpowerLater.push({ at: rungAt(k), limit: limitAfter(k) });
+  const later = manpowerLater.map(x => `${mpText(x.limit)} at ◆${x.at}`).join(', ');
+  const summary = `Prestige held ◆${n1(held)} · next rung ◆${next.at} (${n1(next.left)} to go) · ${mp ? `next manpower: +${mpText(mp.adds)} at ◆${mp.at} (limit → ${mpText(mp.limit)})${later ? `, then ${later}` : ''}` : 'no more manpower on the ladder'}`;
   const boxes = boxRungs().map(b => ({ at: b.at, text: b.text, paid: b.index < boxesPaid(s) }));
-  return { held, paid, standing: standingAt(paid).name, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, rows, boxes, summary };
+  return { held, paid, standing: standingAt(paid).name, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, manpowerLater, rows, boxes, summary };
 }
 
 // ------------------------------------------------------------ a cost as chips (ui-language.md section 3 "Cost")

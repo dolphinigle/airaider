@@ -64,6 +64,9 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
   ev.push(...p.ev);
 }
 
+/** Read helper (the run's Skip waits on it, D-1101 point 2): the end-of-week report's AI call not answered yet (0 or 1). */
+export const reportPending = (s: GameState): number => (s.report ? s.ai.requests.filter(r => r.kind === 'report' && r.ref === String(s.report!.week)).length : 0);
+
 /** Read helper (the GUI's wait on leaving the report): the prepared quests' AI calls not answered yet. */
 export const prepPending = (s: GameState): number => {
   const ids = new Set((s.prep?.board ?? []).map(q => q.id));

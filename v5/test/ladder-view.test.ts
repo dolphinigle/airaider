@@ -2,7 +2,7 @@
 // tiers youve unlocked", "and make it clear when you can get new manpower"): ladderView (both UIs), nextManpower, the text UI's
 // `show ladder` and the manpower hints.
 import { describe, expect, it } from 'vitest';
-import { LADDER_AHEAD, P, ladderView, limitLines, manpowerLimit, manpowerView, newGame, nextManpower, nextManpowerText, rungAt, rungFor, rungManpower, standingAt } from '../src/engine';
+import { LADDER_AHEAD, MANPOWER_AHEAD, P, ladderView, limitLines, manpowerLimit, manpowerView, newGame, nextManpower, nextManpowerText, rungAt, rungFor, rungManpower, standingAt } from '../src/engine';
 import { claimRungs } from '../src/engine/base';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { header, renderScreen } from '../src/cli/screen';
@@ -21,7 +21,11 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
     expect(v.rows.map(r => r.at)).toEqual(v.rows.map(r => rungAt(r.index)));
     const mp = nextManpower(s)!;
     expect(mp).toMatchObject({ index: firstManpower(0), at: rungAt(firstManpower(0)), adds: rungManpower(firstManpower(0)), limit: manpowerLimit(s, firstManpower(0) + 1) });
-    expect(v.summary).toBe(`Prestige held ◆0 · next rung ◆${rungAt(0)} (${rungAt(0)} to go) · next manpower: +${mp.adds} at ◆${mp.at} (limit → ${mp.limit})`);
+    // D-1101 point 1: the summary names the manpower steps after the next too (up to MANPOWER_AHEAD in all)
+    expect(v.manpowerLater).toHaveLength(MANPOWER_AHEAD - 1);
+    expect(v.manpowerLater.every((x, i) => x.at > (i ? v.manpowerLater[i - 1]!.at : mp.at) && x.limit > (i ? v.manpowerLater[i - 1]!.limit : mp.limit))).toBe(true);
+    const later = v.manpowerLater.map(x => `${x.limit} at ◆${x.at}`).join(', ');
+    expect(v.summary).toBe(`Prestige held ◆0 · next rung ◆${rungAt(0)} (${rungAt(0)} to go) · next manpower: +${mp.adds} at ◆${mp.at} (limit → ${mp.limit}), then ${later}`);
   });
 
   it('each rung carries the manpower it adds and the limit after it; a standing header where the standing changes', () => {

@@ -6,7 +6,7 @@ The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance docum
 **Contents**
 1. Start here: how a pass runs, how a ruling enters, the tools
 2. Core principles
-3. The rules (R1 to R85), then "Notes, not checked" and "Who sets each tunable"
+3. The rules (R1 to R86), then "Notes, not checked" and "Who sets each tunable"
 4. The Core Balancing Table, and `--check`'s indicators
 5. Derived blocks
 6. Open questions for the designer
@@ -344,11 +344,11 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R40`: a tier's hold = the Prestige held at its peak's end, less what the lower tiers' purchases hold, over the holding purchases it buys; a tier never holds less than the one below; on the walkthrough a holding purchase is bought once the Prestige held covers it (the engine's gate), in use never over held, and at each peak at most one purchase still waits.
 - **Status:** holds (E-0383): 2 / 3 / 11 / 22 Prestige by tier (was pass 1's 1 / 2 / 7 / 28, read at the tightest level). Mid-tier the walkthrough waits on Prestige: at most 6.7 T2 purchases and 17.9 T3 purchases wait, none at the peaks. The Prestige staff are smoothed linearly between the jump levels (R11).
 
-**R41. The Prestige ladder is an outside bonus:** its prizes sit outside the progress and the quest budget; a rung lands about every 3 weeks at every level; the manpower the rungs give is the row's manpower at the level reached.
-- Designer: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks." (2026-11-18).
-- **Reads:** the rows' Prestige held and manpower; `RUNG_WEEKS`.
-- **Check:** `R41` (a level without its row's manpower when reached).
-- **Status:** holds.
+**R41. The Prestige ladder is an outside bonus:** its prizes sit outside the progress and the quest budget; a rung lands about every 3 weeks at every level; the manpower the rungs give is the row's manpower at the level reached. **A rung's price is the Prestige held on the smoothed line at its week:** the rows' held at the jump levels Lv 1 / 6 / 11 / 16 / 21, linear in weeks between them (principle 12). It pays the week the walkthrough's real held reaches it (in T1 a step a level, the Scribes whole mercs), so in T1 several rungs may pay together where held jumps.
+- Designer: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks." (2026-11-18); "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "there are some really weird ones too like 19 20 23 50 51???" / "ok sounds good." (D-1101 point 1).
+- **Reads:** the rows' Prestige held at the jump levels and manpower; `RUNG_WEEKS`.
+- **Check:** `R41` (a level without its row's manpower when reached; a rung not above the one before on the smoothed line, a +1 twin; rungs paying together other than at a step out of a T1 level).
+- **Status:** holds (D-1101): 12, 24, 36, 48, 61, 73, 83 ... 4,739; 24, 36 and 48 pay together in week 7 (Lv 4's second Scribe). Replaces D-1053's T1 step a level for the price (19, 20 / 50, 51 / 62, 63 before).
 
 ### 3.6 Quests and progress
 
@@ -634,6 +634,12 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R85` (no T1 weekly quest has a pack).
 - **Status:** holds (E-0383).
 
+**R86. An event's free Unknown draws its star at the rarity odds of the hardest quest the board deals now** (easy in T1, then medium, hard, nightmare as the War Room opens them; R57's tables), not the Inn's. Quick and dirty, to be redone with the events.
+- Designer: "can you do a quick balancing on events, just quick and dirty since itll be redone later. in particular, i just got a ticket with guaranteed 4.5 star on intimidation from an event, that seems too OP for starting out (im still in T1)" (D-1101 point 3).
+- **Reads:** the board's open difficulties; `P.loot.odds`.
+- **Check:** not on paper (events sit outside the table); the engine's `dealNow` (events/director.ts).
+- **Status:** holds: T1 events give 1★ 90%, 1.5★ 5.7%, 2★ 4.3% (a captive 1★ 95.7%, 1.5★ 4.3%).
+
 ### Notes, not checked
 
 The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda meh you can just clean them up etc" (D-1100 point 18). They are notes, not rules, and nothing checks them:
@@ -686,8 +692,8 @@ _None: every check passes._
 
 Left open, a rule and not a number:
 - T2: 20 relics come (loot 17 + the ladder 3) against the 31.2 the split's anchors put in the slots (accepted, D-1099 point 24)
-- T3: 40.9 relics come (loot 34.9 + the ladder 6) against the 60.6 the split's anchors put in the slots (accepted, D-1099 point 24)
-- T4: 102.7 relics come (loot 89.7 + the ladder 13) against the 67.6 the split's anchors put in the slots (accepted, D-1099 point 24)
+- T3: 41.9 relics come (loot 34.9 + the ladder 7) against the 60.6 the split's anchors put in the slots (accepted, D-1099 point 24)
+- T4: 101.7 relics come (loot 89.7 + the ladder 12) against the 67.6 the split's anchors put in the slots (accepted, D-1099 point 24)
 - The star cap (D-0298: a skill stops at 4 levels a star + 1) holds a Job skill under the merc's level for low-star workers: skill = level needs 2.5★ at Lv 11, 3.8★ at Lv 16, 5★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.
 - The four no-upkeep Entertainment rooms (Common Room, Den, Brawling Cage, Theatre) give their tier's item Morale with no WP drawn (3% of the full Morale): a purchase's lasting gain, like a relic's Morale.
 - A Prestige building's unique bonus (up to 20% of a maxed building) and a relic's star in Prestige sit outside the table, as the ladder's prizes do.
@@ -718,11 +724,11 @@ The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by g
 | Lv | From week | Weeks | Mercs (squad / Scribes / producers); the rungs' limit at its reach | Need buildings serving (out: no good yet) | Purchases this level (before) | Goods made a week (WP) | Drawn a merc-week (the item x needs drawn) | A tier-1 item's draw (WP) | Home cover | Morale a merc gets | Morale to reach the next level | A gloomy merc (−1 / −2 old points, a trait 10% / 20% of the next level's Morale): as is; with the next need building early | With no linen ever: Morale | Prestige held / in use at the end | Gold at the start | Stock at the start (WP) | XP to next: a quester's quests / a home worker's weeks |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0 | 1 | 4 (1 / 1 / 2); 5 | 1 (Clothing, Medicine out: −2.0) | 2.0 (0) | 3 | 1.21 | 0.405 | 100% | 2.0 | 2 | 1.8 (short) / 1.6 (short); 5.9 / 5.7 | 2.0 | 14 / 3 | 55 | 15.7 | 15: 1 quests / 1 weeks |
-| 2 | 1 | 2 | 4 (2 / 1 / 1); 5 | 2 (Clothing, Medicine out: −2.0) | 4.0 (2.0) | 4.5 | 1.21 | 0.405 | 100% | 6.1 | 6 | 5.5 (short) / 4.9 (short); 9.5 / 8.9 | 6.1 | 19 / 10 | 42 | 12.8 | 32: 2.0 quests / 2.0 weeks |
+| 2 | 1 | 2 | 4 (2 / 1 / 1); 7 | 2 (Clothing, Medicine out: −2.0) | 4.0 (2.0) | 4.5 | 1.21 | 0.405 | 100% | 6.1 | 6 | 5.5 (short) / 4.9 (short); 9.5 / 8.9 | 6.1 | 19 / 10 | 42 | 12.8 | 32: 2.0 quests / 2.0 weeks |
 | 3 | 3 | 4 | 5 (2 / 1 / 2); 7 | 3 (Clothing out: −2.0) | 8.0 (6.0) | 8.2 | 1.62 | 0.405 | 100% | 10.1 | 10 | 9.1 (short) / 8.1 (short); 13.2 / 12.2 | 10.1 | 51 / 24 | 37 | 10.6 | 66: 4 quests / 4 weeks |
 | 4 | 7 | 5.6 | 6 (2 / 2 / 2); 8 | 4 (Clothing out: −2.0) | 11.1 (13.9) | 10.5 | 1.62 | 0.405 | 100% | 14.2 | 14 | 12.8 (short) / 11.4 (short); 16.8 / 15.4 | 14.2 | 62 / 42 | 38 | 9.9 | 96: 5.6 quests / 5.6 weeks |
 | 5 | 12.6 | 5.6 | 7 (2 / 2 / 3); 8 | 5 | 11.1 (25.0) | 16.3 | 2.02 | 0.405 | 100% | 20.2 | 19 | 18.3 (short) / 16.4 (short); 22.4 / 20.5 | 14.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 74 / 61 | 49 | 14.4 | 100: 5.6 quests / 5.6 weeks |
-| 6 | 18.1 | 5.6 | 8 (2 / 2 / 4); 10 | 6 | 11.1 (36.1) | 23.3 | 2.02 | 0.405 | 100% | 24.3 | 24 | 21.9 (short) / 19.5 (short); 21.9 (short) / 19.5 (short) | 18.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 94 / 80 | 99 | 27.8 | 104: 5.5 quests / 5.5 weeks |
+| 6 | 18.1 | 5.6 | 8 (2 / 2 / 4); 8 | 6 | 11.1 (36.1) | 23.3 | 2.02 | 0.405 | 100% | 24.3 | 24 | 21.9 (short) / 19.5 (short); 21.9 (short) / 19.5 (short) | 18.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 94 / 80 | 99 | 27.8 | 104: 5.5 quests / 5.5 weeks |
 
 **The T1 goods by maker** (D-1050, D-1053, R80): each basic good a week, WP: drawn (the mercs' items or rations, wood with the purchases' goods part of 1.0) = made (the producers and the squad on its standing makers, in proportion to its draw less the pull's goods of it: the squad's week counts as goods one for one, R1, D-1100 point 23) + the pull's goods of it (each looted good as itself, D-1100 point 11; wood also the purchases' wood the row buys at the stall from Lv 3) + the stock. The opening holds each good's lowest point.
 
@@ -858,9 +864,9 @@ The Prestige a purchase holds and the rungs (R40, R41, R77); the purchases by ti
 | Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 279 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 840 |
-| Prestige held it needs | 19 | 20 | 50 | 51 | 62 | 63 | 116 | 168 | 197 | 315 | 408 | 718 | 992 | 1387 | 4739 |
-| Manpower it adds | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Manpower limit after it | 7 | 8 | 8 | 8 | 8 | 8 | 10 | 12 | 12 | 14 | 18 | 19 | 23 | 25 | 34 |
+| Prestige held it needs | 12 | 24 | 36 | 48 | 61 | 73 | 112 | 162 | 211 | 309 | 409 | 731 | 1054 | 1376 | 4739 |
+| Manpower it adds | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Manpower limit after it | 7 | 8 | 8 | 8 | 8 | 8 | 10 | 10 | 14 | 14 | 18 | 19 | 23 | 25 | 34 |
 
 280 rungs in all; the manpower limit starts at 5 and ends at 34. A maxed Prestige building holds 534 (the unique bonus's scale).
 <!-- balance:prestige:end -->
@@ -940,19 +946,19 @@ The quest budgets (R42, R43, R45), the loot on paper (R56-R67), the ticket count
 |---|---|---|---|---|---|
 | Recruit | 0.0707 | 29.3 | 29 | 2 | the Lv 21 manpower (34) less the 3 starters less the ladder's 2 |
 | Captive | 0.106 | 14.6 | 14.6 | 22 | half the recruits loot deals (D-1099 point 11: "half of mercs") |
-| Material | 1.01 | 141.5 | 137.4 | 22 | the anchors' relics in the slots at the tier peaks from the Forge's tier (T2-T4: 31.2 / 60.6 / 67.6: non-housing buildings x BOUGHT + a room a merc from the second anchor relic), refilled each tier, less the ladder's; loot deals T2 / T3 / T4 17.0 / 34.9 / 89.7, the ladder 3 / 6 / 13 |
+| Material | 1.01 | 141.5 | 137.4 | 22 | the anchors' relics in the slots at the tier peaks from the Forge's tier (T2-T4: 31.2 / 60.6 / 67.6: non-housing buildings x BOUGHT + a room a merc from the second anchor relic), refilled each tier, less the ladder's; loot deals T2 / T3 / T4 17.0 / 34.9 / 89.7, the ladder 3 / 7 / 12 |
 
 **The box row** (R61, D-1100 point 14): its weight 0.333 is fitted so the highest box share a weight can bring under 10% is 10% (nightmare at Lv 17: 10%, 0% of it forced); a box's contents draw at its source's odds. Over 10% whatever the weight (a box is the only take-all row above Uncommon+, so a rarity where no ticket or item fits a small budget deals one): none. Boxes a game from loot: 128.7.
 
 | Box rung | After rung | At Lv (week) | Worth (gold): a week of progress there (D-1099 point 23) |
 |---|---|---|---|
 | 1★ | 0 | 1 (0) | 10 |
-| 2★ | 6 | 6 (18.1) | 67 |
+| 2★ | 5 | 6 (18.1) | 67 |
 | 3★ | 38 | 11 (119.7) | 214 |
 | 4★ | 103 | 16 (312.7) | 1142 |
 | 5★ | 278 | 21 (839.4) | 2358 |
 
-The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: [12, 2, 113] [24, 2, 160] [36, 2, 187] [48, 3, 661] [60, 3, 661] [72, 3, 757] [84, 3, 861] [96, 3, 970] [108, 4, 1142] [120, 4, 1623] [132, 4, 1623] [144, 4, 1623] [156, 4, 1856] [168, 4, 1856] [180, 4, 1856] [192, 4, 2102] [204, 4, 2102] [216, 4, 2358] [228, 4, 2358] [240, 4, 2358] [252, 4, 2358] [264, 4, 2358] [276, 4, 2358]. The ladder's own tickets a game: 2 recruits, 22 captives, 22 Materials, 1 relics, 23 boxes.
+The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: [12, 2, 113] [24, 2, 160] [36, 2, 187] [48, 3, 661] [60, 3, 661] [72, 3, 861] [84, 3, 861] [96, 3, 970] [108, 4, 1142] [120, 4, 1142] [132, 4, 1142] [144, 4, 1623] [156, 4, 1856] [168, 4, 1856] [180, 4, 1856] [192, 4, 1856] [204, 4, 2102] [216, 4, 2102] [228, 4, 2358] [240, 4, 2358] [252, 4, 2358] [264, 4, 2358] [276, 4, 2358]. The ladder's own tickets a game: 2 recruits, 22 captives, 22 Materials, 1 relics, 23 boxes.
 
 | Anchor Lv | Relic from | Its value (gold) | Value star | Value bonus (the share divides by it) |
 |---|---|---|---|---|

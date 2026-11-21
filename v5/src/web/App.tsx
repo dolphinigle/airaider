@@ -4,7 +4,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
-import { aiRequests, choices, newGame, prepPending, step } from '../engine/index';
+import { aiRequests, choices, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { FindBanner, ResourcePanel, TopBar, StartScreen, stepToasts, type Find } from './shell';
@@ -204,7 +204,7 @@ export function App() {
   const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
   // the Morale button: offered where a door or a way back is listed; the path itself is found on the press (it steps copies)
   const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
-  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null };
+  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
   const showRun = game.phase === 'run' || runHold;
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const weekOpen = !showRun && !pull && game.phase === 'plan', keyEv = weekOpen ? keyPending(game) : undefined;

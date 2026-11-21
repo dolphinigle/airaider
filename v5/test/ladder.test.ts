@@ -84,8 +84,8 @@ describe('D-0367: the Prestige ladder', () => {
     let k = 0; while (rung(k).at <= s.base.prestige.held) k++; // the rungs its held passed (two rungs may share a level, E-0380's table)
     expect(rungsPaid(s)).toBe(k);
     expect(pay(s)).toEqual([]);
-    s.base.prestige.held = rung(k).at; // the next rung up
-    expect(pay(s)).toHaveLength(1);
+    s.base.prestige.held = rung(k).at; // the next rung up (and a box rung below it, if one sits between: D-1099 point 4)
+    expect(pay(s).filter(x => !/lootbox/.test(x))).toHaveLength(1);
   });
 
   /* E-0376 (D-1045): pins the old opening's auto-player timing */ it.skip('a staffed Library alone never pays the first rung in week 1 (E-0260: its starting Scribe holds 31 to 32 against 33); the auto-player earns it with its own buys within 10 weeks', () => {

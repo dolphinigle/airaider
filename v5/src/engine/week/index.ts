@@ -30,7 +30,7 @@ import { P } from '../params';
 import { combineWeek, inventoryOpen } from '../inventory';
 
 export { weekPlan } from './plan';
-export { prepPending } from './prep';
+export { prepPending, reportPending } from './prep';
 export type { PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {

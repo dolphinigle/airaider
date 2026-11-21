@@ -16,7 +16,9 @@ import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import type { GameEvent, GameState, Ticket } from '../types';
 import { buildingOutput, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
-import { drawKind, drawTicketStar, innTicket, newTicket, promiseLean, ticketIr, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { drawKind, drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { difficultyOdds } from '../loot/table';
+import { hardOpen, mediumOpen, nightmareOpen } from '../quest/board';
 import { tally } from '../util';
 import { giftItem, giveItem, itemLabel } from '../inventory';
 import { isHalt } from '../calendar';
@@ -87,9 +89,14 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     if (rareTicket(t)) finds.push(t);
     return ticketShown(t);
   };
-  // D-1095, D-1099 point 5 (Claude's): a free Unknown's star is drawn as the Inn's (at no Effectiveness for a Material, on the recruit row)
-  const freeKindTicket = (s0: typeof s) => { const k = drawKind(s0), star = drawTicketStar(s0, k === 'captive' ? 'captive' : 'recruit', k === 'material' ? 0 : ticketIr(s0, 'Inn')); return newTicket(s0, k, star, median(s0.roster.mercs.map(m => m.level)), 'market', k !== 'material' && star >= 1.5 ? [promiseLean(s0.rng, star)] : [], k === 'material'); };
-  const give = (n: number): string[] => Array.from({ length: n }, () => free(innTicket(s)));
+  // D-1101 point 3 (the designer: "i just got a ticket with guaranteed 4.5 star on intimidation from an event, that seems too OP for starting out
+  // (im still in T1)"; "quick and dirty since itll be redone later"): an event's free Unknown draws its star at the rarity odds of the
+  // hardest quest the board deals now (easy in T1: Common or Uncommon; medium, hard, nightmare as the War Room opens them), the loot's
+  // own odds by difficulty, no longer the Inn's (D-1095, D-1099 point 5), which have no cap by tier.
+  const odds = difficultyOdds(nightmareOpen(s) ? 'nightmare' : hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy');
+  const freeKindTicket = (s0: typeof s) => { const k = drawKind(s0), star = drawStarAtOdds(s0, k === 'captive' ? 'captive' : 'recruit', odds); return newTicket(s0, k, star, median(s0.roster.mercs.map(m => m.level)), 'market', k !== 'material' && star >= 1.5 ? [promiseLean(s0.rng, star)] : [], k === 'material'); };
+  const eventRecruit = (): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false); };
+  const give = (n: number): string[] => Array.from({ length: n }, () => free(eventRecruit()));
   switch (e.kind) {
     case 'freeRecruit': { const n = d.times ?? 1, got = give(n); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; }
     case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
