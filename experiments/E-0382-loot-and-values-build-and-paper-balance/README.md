@@ -2,12 +2,12 @@
 id: E-0382
 title: The loot and values rework, built and balanced on paper overnight
 date: 2026-11-21
-status: running
+status: done
 type: sim
 question: Built to the specs (captives.md, relics.md, loot.md; D-1094 to D-1099), does the re-derived paper table sum with no indicator and every new number traced to a formula or a key-table row?
-verdict:
+verdict: Yes: built to the specs and D-1094 to D-1099 points 1-27, the paper re-derived with an exact loot model, --check clean and the apply idempotent; a fresh auditor matched every recomputed row on its second pass.
 decisions: [D-1094, D-1095, D-1096, D-1097, D-1098, D-1099]
-commit:
+commit: a3574f455
 ---
 
 ## Question
@@ -142,4 +142,13 @@ Other values re-derived on this pass: one price a tier 60 / 246 / 1,703 / 10,105
 - **The refit:** recruit target 34 - 3 - 2 = 29, captives half of loot's recruits. Weights: recruit 0.0199, captive 0.0147, Material 0.107. Tickets a game 28.5 / 14.2 / 137.6 against 29 / 14.25 / 140.4. `quest.unknownKinds` 15.8 / 7.89 / 76.3.
 - Prices 60 / 246 / 1,703 / 10,103 gold; Lv 21 about week 727.
 
+### Step 5: the fresh audit (2026-11-22)
+
+Pass 1: 18 of 20 rows matched; the loot model matched the engine rule for rule; seven findings (the lean inert on fitted weights, the Lv 6 captive request budget 2x, `--check` blind to the coin drift and the Material supply by tier, a non-idempotent apply, the box rungs' stale peg, stale text and recruit sources). The mechanical ones fixed in round 3; the designer ruled the rest (D-1099 points 22-25). Pass 2: all 10 recomputed groups match; two consequences to the designer (5★ Value common at Lv 21; a lean's ticket flood and coin shift), both accepted as they are (points 26, 27); one stale cite fixed by the coordinator.
+
+After the merge: 1019 tests pass, 70 skipped; one no-crash run (3 seeds x 40 weeks, not a tuning input): no error, no death; the mean merc level 2.7 at weeks 31-40 against the paper's Lv 7 at week 23, Morale-walled 70%: the auto-player's lag known before this rework (NOW "Next" 1, D-1079), not measured against the new paper yet.
+
 ## Verdict
+
+Built and balanced on paper: the loot engine (rarity draw, loot table, lootbox with its gacha reveal, box rungs), the captives and the Broker's Hall, the relics; every new number on a formula in the trace list, the designer's targets flagged and ruled. Next: the designer's NEW GAME playtest; the auto-player's lag against the paper's opening stays open (it is the next balance item, on paper first).
+
