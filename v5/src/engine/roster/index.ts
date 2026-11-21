@@ -44,7 +44,7 @@ import { marketMult } from '../calendar';
 import { RARITY, lootTable, tierOdds } from '../loot/table';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { PENS, YARD, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
-import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, FORGE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
+import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, FORGE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -829,8 +829,13 @@ export function buildingTicketOdds(kind: 'recruit' | 'captive', ir: number): [nu
 export const meanTicketStar = (kind: 'recruit' | 'captive', ir: number): number => buildingTicketOdds(kind, ir).reduce((a, [st, p]) => a + st * p, 0);
 /** A building's ticket star drawn (one s.rng draw) at its Effectiveness. */
 export const drawTicketStar = (s: GameState, kind: 'recruit' | 'captive', ir: number): number => weighted(s.rng, buildingTicketOdds(kind, ir), x => x[1])[0];
-/** A building's Effectiveness, the increased rarity of its ticket (0.5 = +50%; base's buildingEff, the Prestige-short dimming in). */
-export const ticketIr = (s: GameState, building: string): number => buildingEff(s, building);
+/** D-1099 points 13 to 15: a building's ticket's increased rarity (0.5 = +50%) = P.roster.ticketIrPerWp x its staff's work before
+ *  Effectiveness (the workers' W summed, the building's base WP) x its Effectiveness bonus (E - 1, the Prestige-short dimming in). */
+export const ticketIr = (s: GameState, building: string): number => {
+  if (!s.base.buildings[building]) return 0;
+  const w = s.base.wp[building] ?? buildingWp(s, building);
+  return P.roster.ticketIrPerWp * Math.max(0, w.base) * buildingEff(s, building);
+};
 
 /** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree); D-1068: the Captive Market's too. */
 export const INN_SEEK_NODE = 'special:Wanted notice';

@@ -907,6 +907,11 @@ function deriveOnce(C) {
   lo.requests = [6, 11, 16, 21].map(L => { const w = lerp({ 1: 2, 11: 3, 21: 4 }, L), xp = w * 10 * (P(L) - P(1)), askWp = (2 * xp) / 10, m = (C.P.broker?.mult ?? {}).easy ?? 1.75, r = row(L);
     const budget = askWp * m * (1 + r.eff), weeks = L < 11 ? 2 * w : w, trainers = L < 11 ? 1 : 2, bonus = budget - askWp;
     return { L, xp, askWp, budget, gold: budget * T.WP_TO_GOLD, weeks, trainers, perTrainerWeek: bonus / (weeks * trainers), perQuester: r.wq.expected / r.squad }; });
+  // the Inn's and the Captive Market's ticket IR (D-1099 points 13 to 15): IR = k x the staff's base WP x the Effectiveness bonus; k so a
+  // one-worker building at the Lv 21 row (base WP BASE(21), the no-toggle buildings' Effectiveness: the row less its toggles) gives INN_IR_TOP
+  { const mE = L => EFF(L) - lerp(T.TOGGLES, L);
+    lo.ticketIrPerWp = r2(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
+    lo.innIr = [1, 6, 11, 16, 21].map(L => ({ L, b: BASE(L), E: mE(L), ir: lo.ticketIrPerWp * BASE(L) * mE(L) })); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 

@@ -62,7 +62,7 @@ export function lootModel(C, o) {
   function profile(key, odds, inBox, un) {
     const k = `${key}|${inBox}|${un.goodsMax}|${un.pens}|${un.forge}`;
     if (profiles.has(k)) return profiles.get(k);
-    const p = { odds, inBox, ...un, V: [], key: k };
+    const p = { goodsMax: un.goodsMax, pens: un.pens, forge: un.forge, odds, inBox, V: [], key: k }; // only the unlocks from `un` (a box is made from its parent profile)
     profiles.set(k, p);
     p.rows = rows.filter(r => !(inBox && (r.row === 'gold' || r.row === 'box')));
     return p;

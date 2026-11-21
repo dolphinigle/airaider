@@ -9,7 +9,7 @@ import { P } from '../params';
 import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
-import { buildingTicketOdds, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
@@ -656,13 +656,13 @@ export function workDoes(s: GameState, name: string): string[] | null {
       `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
     ];
   }
-  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 point 5: a free ticket a staffed week, its Effectiveness the ticket's increased rarity
-    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = buildingEff(s, name), star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
+  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity
+    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = ticketIr(s, name), star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
     const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
     return [
-      name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its Effectiveness raises the rarity, so the star, never the count.'
-        : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
-      `Effectiveness +${pc0(ir)}: ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
+      name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its staff\'s work times its Effectiveness raises the rarity, so the star, never the count.'
+        : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its staff's work times its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
+      `Rarity +${pc0(ir)} (Effectiveness +${pc0(buildingEff(s, name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
       ...looksLines(s, name),
     ];
   }

@@ -2,9 +2,9 @@
 // two Trainers on one trainee, the captive price, the Broker's Hall's requests, and the Inn's and the Captive Market's tickets by rarity.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
-import { buildingEff, makeBuilding, runHomeWork } from '../src/engine/base';
+import { buildingEff, buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
 import { BROKER, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, dealBroker, lowerLevel, requestBudget, requestMatches, requestPay, sliderTop } from '../src/engine/contracts';
-import { OBEDIENCE, PIT, buildingTicketOdds, captivePrice, gainSkillXp, marketSale, meanTicketStar, newMerc, skillXpNeed, skillXpTo, unitStar, weeklyXp } from '../src/engine/roster';
+import { OBEDIENCE, PIT, buildingTicketOdds, ticketIr, captivePrice, gainSkillXp, marketSale, meanTicketStar, newMerc, skillXpNeed, skillXpTo, unitStar, weeklyXp } from '../src/engine/roster';
 import { clone, idNum } from '../src/engine/util';
 import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 
@@ -184,5 +184,17 @@ describe('the Inn\'s and the Captive Market\'s ticket by rarity (D-1095, D-1099 
     }
     // the recruit row's 1★ is Common+ and below; the captive row's runs to Uncommon: a captive is rarer
     expect(buildingTicketOdds('captive', 0)[0]![1]).toBeGreaterThan(buildingTicketOdds('recruit', 0)[0]![1]);
+  });
+  it('D-1099 points 13 to 15: the ticket\'s increased rarity = P.roster.ticketIrPerWp x the staff\'s base WP x the Effectiveness bonus', () => {
+    const s = newGame({ seed: 5 });
+    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    delete s.base.wp.Inn;
+    expect(ticketIr(s, 'Inn')).toBe(0); // nobody at work: no base WP
+    const m = s.roster.mercs[0]!;
+    s.base.buildings.Inn.jobs[0]!.workers = [m.id];
+    expect(buildingWp(s, 'Inn').base).toBeGreaterThan(0); // a worker: its W is the base WP
+    s.base.wp.Inn = { base: 4, eff: 1.5, wp: 6, work: 4, parts: [] }; // the week's numbers: staff work 4, Effectiveness +50%
+    const ir = ticketIr(s, 'Inn');
+    expect(ir).toBeCloseTo(P.roster.ticketIrPerWp * 4 * 0.5, 9);
   });
 });

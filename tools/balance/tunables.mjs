@@ -126,6 +126,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- the Prestige ladder (designer: an outside bonus, "rewarded every few weeks")
   RUNG_WEEKS: 3,
+  // D-1099 point 15, the designer: "we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21": the Inn's
+  // and the Captive Market's ticket IR at the Lv 21 row (staff of the row's base WP, the no-toggle buildings' Effectiveness); k derived
+  INN_IR_TOP: 3,
 
   // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
   // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
