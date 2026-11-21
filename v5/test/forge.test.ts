@@ -111,7 +111,7 @@ describe('relics.md section 1: the Material', () => {
     expect(valueStar(1e9)).toBe(5);
   });
   it('the price (relics.md section 5): the star line + the value; the Market buys a relic, a Material or a Material Unknown at the half', () => {
-    const { s, g } = forgeGame(3);
+    const { s, g } = forgeGame(3, { traits: [] }); // no trait (a trait moves the sale price; the dealt traits are dice)
     expect(thingPrice(g)).toBe(unitTicketValue(g.star) + g.value);
     const sm = sellables(s).find(x => x.id === g.id)!;
     expect(sm.price).toBe(Math.round(thingPrice(g) * P.captives.marketCut));

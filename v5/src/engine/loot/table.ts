@@ -55,6 +55,8 @@ export function oddsOfWords(words: readonly number[]): number[] {
 }
 /** D-1100: a source's rarity odds by its difficulty (P.loot.odds; requests the same, a Supply easy's). */
 export const difficultyOdds = (d: string): number[] => oddsOfWords(P.loot.odds[d] ?? P.loot.odds.easy!);
+/** D-1100 point 28: a draw's chance of the Gold tier by its source's difficulty (P.loot.goldChance; a Supply easy's). */
+export const goldChance = (d: string): number => P.loot.goldChance[d] ?? P.loot.goldChance.easy ?? 0;
 /** D-1098 point 21, D-1099 point 2: a lootbox's contents' increased rarity by its star: (1 + IR) = (1 + boxTopIr)^((star - 1) / 4), x1 at 1★ to x51 at 5★. */
 export const boxIr = (star: number): number => Math.pow(1 + P.loot.boxTopIr, (Math.max(1, star) - 1) / 4) - 1;
 

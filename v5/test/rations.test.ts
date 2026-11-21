@@ -108,6 +108,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     expect(s.roster.mercs.every(m => m.needs.Food == null)).toBe(true);
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
     s.base.output = {};
+    s.stock.vegetables = 10; // a stock for the next weeks (the opening holds about a week's draw, R24)
     const veg = s.stock.vegetables!;
     consumeNeeds(s, []); // built and unstaffed: the goods give Morale
     const bare = s.roster.mercs[0]!.needs.Food ?? 0;

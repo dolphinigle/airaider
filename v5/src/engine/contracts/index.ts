@@ -19,7 +19,7 @@ import { activeNodes, activeTier, buildingEff, goodValue, homeJobsOf, lessonsOf,
 import { squadSize, worldLevel } from '../quest/board';
 import { isLocked, baseLevel, gainSkillXp, organicXp } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
-import { difficultyOdds, dropWords, grantDrops, loot } from '../loot';
+import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
 
 export { OFFICE, awayIds, isLoaned, loanedOut, loansOf, offerById } from './read';
@@ -161,7 +161,7 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
  * increased rarity (Claude's), its Unknowns at the board's threat level.
  */
 function stampPay(s: GameState, o: SupplyOffer, level: number): void {
-  const half = Math.round(o.price * goldShare('easy')), pull = loot(s, o.price - half, { odds: difficultyOdds('easy'), level, from: 'contract' });
+  const half = Math.round(o.price * goldShare('easy')), pull = loot(s, o.price - half, { odds: difficultyOdds('easy'), gold: goldChance('easy'), level, from: 'contract' }); // D-1100 point 28: a Supply reads easy's Gold chance
   o.pay = { gold: half + pull.gold, drops: pull.drops };
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
 }

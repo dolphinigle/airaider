@@ -175,7 +175,8 @@ describe('the captive price (D-1094 points 11, 13, 32 (4); captives.md section 1
     expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (star - 1)));
     c.skills.Lore = { star: 3, level: 4, xp: 3 };
     c.obedience = { star, level: 4, xp: 0 };
-    expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (star - 1) + skillXpTo(4) + 3 + skillXpTo(4)));
+    const star2 = unitStar(c); // a 3★ Lore can raise the unit's star (the dealt skills' stars are dice)
+    expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (star2 - 1) + skillXpTo(4) + 3 + skillXpTo(4)));
     expect(bestBase(c)).toBe(4);
     expect(marketSale(c)).toBe(Math.round(captivePrice(c) * P.captives.marketCut));
     s = on(s, 'pens');

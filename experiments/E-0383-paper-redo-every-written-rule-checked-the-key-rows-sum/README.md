@@ -49,4 +49,11 @@ Brief `brief-fix.md`; pen and paper only (no auto-player, no seed run). Every ru
 - D-1100 point 25: `P.loot.skillXpOneStar` 0.5 (a 1★ Random or Specific Skill XP item 45 gold and 45 XP), read by the engine's `itemValue` and the paper's loot model.
 - For the designer's T1 quest choice: easy through Lv 6 gives progress 0.69 / 2.21 / 3.09 / 4.28 / 5.53 / 6.86 WP at Lv 1-6 (medium from Lv 2: 0.69 / 3.93 / 5.12 / 6.35 / 7.85 / 9.37), the T1 price 1.55 WP (medium 2.56), starting gold 50 (medium 90), stock 1.69 / 4.05 / 10 (medium 2.73 / 4.9 / 10).
 
+### D-1100 points 26-28
+
+- Point 26: `WALK_MEDIUM` 2 → 7 (easy through T1); R85 (a weekly quest's odds assume only a pack the walkthrough bought). The T1 price 1.52 WP (10 gold + 0.5 wood); progress at Lv 3 / 9 / 14 / 19 3.04 / 16.0 / 88.6 / 282.7 WP.
+- Point 28: Gold is a rarity tier below Common (`P.loot.goldChance` 50 / 40 / 25 / 10%; a Supply easy's, a Broker request its difficulty's, a box's contents its source's; the ladder's boxes none). The gold row removed; a rarity with nothing or only a box fitting rolls down, below Common to Gold. Engine `loot/index.ts` (and its callers board.ts, contracts/index.ts, broker.ts, BoxReveal.tsx) and the paper `loot.mjs` the same rule. Weights refitted: box 0.333, recruit 0.078, captive 0.119, Material 1.12. No forced box anywhere.
+- Opening: starting gold 55; stock 1.68 vegetables, 4.02 water, 10 wood.
+- Open: R75 (the mean Lv 21 Material clears the 5★ band under the Gold tier) and the legacy `unknown` indicator (section 6).
+
 ## Verdict

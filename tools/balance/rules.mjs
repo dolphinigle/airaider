@@ -141,6 +141,7 @@ export function checkRules(D, C, ops) {
   if (!eqJ(C.P.broker?.mult, { easy: 1.75, medium: 2, hard: 3, nightmare: 4 })) bad('R54', 'the Broker\'s Hall multipliers moved', 'P.broker.mult');
   // R56: the flat gold share
   if (!eqJ(W('loot.questGold'), T.COIN_SHARE) || !eqJ(T.COIN_SHARE, { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 })) bad('R56', 'questGold is not 70 / 60 / 50 / 40%', 'COIN_SHARE');
+  if (!eqJ(C.P.loot.goldChance, { easy: 0.5, medium: 0.4, hard: 0.25, nightmare: 0.1 })) bad('R56', `the Gold chance ${JSON.stringify(C.P.loot.goldChance)}, the designer's 50 / 40 / 25 / 10%`, 'P.loot.goldChance');
   // R57: two non-gold draws
   if (C.P.loot.draws !== 2) bad('R57', `P.loot.draws ${C.P.loot.draws}`, 'P.loot.draws');
   // R58: the odds by word (in %, Common .. Mythic), each named word within 0.5 points
@@ -152,11 +153,11 @@ export function checkRules(D, C, ops) {
   // R60: easy pays mostly gold and goods (in kind under 5% of its pay) at Lv 1-11
   for (let L = 1; L <= 11; L++) { const q = quest('easy', L), kind = q.kind / Math.max(1e-9, q.paid); if (kind > 0.05) bad('R60', `easy at Lv ${L}: ${Math.round(kind * 100)}% in kind`, 'the loot table'); }
   // R61: a box in at most BOX_SHARE of a difficulty's quests at any level the board deals it
-  // R61 (D-1100 point 24): no difficulty and level deals a forced box (only a box fits the rarity drawn) in more than BOX_SHARE of its quests
-  for (const x of lo.boxAt) if (x.forced > T.BOX_SHARE + 1e-9) bad('R61', `${x.d} at Lv ${x.L}: a forced box in ${Math.round(x.forced * 100)}% of its pulls (only a box fits the rarity drawn)`, 'the loot table (D-1100 point 24)');
+  // R61 (D-1100 point 28): no forced box ever (a rarity whose only fitting thing is a box rolls down, below Common to Gold)
+  for (const x of lo.boxAt) if (x.forced > 1e-9) bad('R61', `${x.d} at Lv ${x.L}: a forced box in ${Math.round(x.forced * 1000) / 10}% of its pulls (only a box fits the rarity drawn)`, 'the roll-down (D-1100 point 28)');
   for (const x of lo.boxOver) bad('R61', `${x.d} at Lv ${x.L}: a box in ${Math.round(x.rate * 100)}% of its quests (${Math.round(x.forced * 100)}% where only a box fits the rarity drawn, whatever its weight; section 6)`, x.forced >= T.BOX_SHARE ? 'a question for the designer (the box as the only take-all row above Uncommon+)' : 'the box row\'s weight (the fit)');
   // R62: the rows' prices
-  { const want = { gold: 1, goods: 0.8, recruit: 1, captive: 1, material: 1, box: 0.9 }; for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
+  { const want = { goods: 0.8, recruit: 1, captive: 1, material: 1, box: 0.9 }; if (C.loot.rows.some(r => r.row === 'gold')) bad('R62', 'the loot rows hold a gold row (D-1100 point 28: gold is its own tier)', 'P.loot.rows'); for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
   // R63: the engine runs the fitted weights (the counts a game are the fit's)
   { const wr = W('loot.ticketWeights'), cur = C.P.loot.ticketWeights; for (const k of ['recruit', 'captive', 'material', 'box']) if (!near(cur?.[k] ?? -1, wr[k], 0.03)) bad('R63', `params.ts runs the ${k} weight ${cur?.[k]}, the fit ${wr[k]}: the engine deals other counts than the paper's ${r2(lo.game.rec)} / ${r2(lo.game.cap)} / ${r2(lo.game.mat)}`, 'balance-apply'); }
   // R64: the drops a loss keeps (one on the boss node, banked only on a win)
@@ -192,5 +193,8 @@ export function checkRules(D, C, ops) {
   // R82: the blocking prices
   if (W('base.tile.goldBase') !== 10 || W('base.tile.goldStep') !== 1 || !eqJ(W('base.slotCopyTiers'), [1, 1, 1, 2, 2, 3, 3, 4, 4])) bad('R82', 'a tile is not 10 + 1 a tile, or the slot copies are not T1 T1 T1 T2 T2 T3 T3 T4 T4', 'TILE_STEP_GOLD');
   // D-1100 point 21 (the rule after R83, "R84"): goods of tier T once the source's level is in tier T - 1
+  // R85 (D-1100 point 26): a weekly quest's odds assume only a pack the walkthrough has bought: the T1 walkthrough buys no Arsenal (its
+  // buildings are WALK_ORDER's need buildings and their makers, the Library, the Contracts Office and the Market), so no T1 weekly quest packs
+  for (const r of D.rows) if (r.tier === 1 && T.QUEST[r.wq.d].pack.length) bad('R85', `Lv ${r.L}: the weekly quest ${r.wq.d} assumes a pack (${T.QUEST[r.wq.d].pack.join(', ')}) the T1 walkthrough has not bought`, 'WALK_MEDIUM');
   for (const L of LEVELS) if (lootUnlocks(L).goodsMax !== Math.min(4, tierOf(L) + 1)) bad('R84', `Lv ${L}: a pull deals goods to tier ${lootUnlocks(L).goodsMax}, the rule's ${Math.min(4, tierOf(L) + 1)}`, 'lootUnlocks');
 }

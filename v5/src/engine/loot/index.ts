@@ -28,6 +28,7 @@ export * from './table';
 /** What a source passes besides its budget. */
 export interface LootOpts {
   odds: readonly number[]; // the rarity odds of each tier (D-1100: a difficulty's P.loot.odds, difficultyOdds; a lootbox's the base odds at its IR)
+  gold?: number;           // D-1100 point 28: the chance a draw is Gold (the source difficulty's goldChance; none on the ladder's boxes)
   level: number;           // the level its Unknowns are made at (a captive's, a Material's; a recruit is always Lv 1)
   from: Ticket['from'];    // where its Unknowns say they came from
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
@@ -74,8 +75,8 @@ function fit(o: LootOption, price: number, left: number): number | null {
  * deals draws at its source's odds (`o.odds`: a quest's or a request's difficulty table, D-1100 point 14: "an easy box stays Common or
  * Uncommon"); a box with no source difficulty (the Prestige ladder's) at the base odds at its star's increased rarity, capped at Mythic.
  */
-export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'> & { odds?: readonly number[] }): Lootbox {
-  const inner = loot(s, worth, { odds: o.odds ?? tierOdds(P.loot.boxCap, boxIr(star)), level: o.level, from: o.from, inBox: true });
+export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'> & { odds?: readonly number[]; gold?: number }): Lootbox {
+  const inner = loot(s, worth, { odds: o.odds ?? tierOdds(P.loot.boxCap, boxIr(star)), gold: o.odds ? o.gold : 0, level: o.level, from: o.from, inBox: true }); // a source's box: its Gold chance too (D-1100 point 28)
   const best = Math.max(0, ...inner.drops.map(d => d.tier));
   return { star, worth: Math.round(worth), contents: inner.drops, gold: inner.gold, best };
 }
@@ -101,7 +102,7 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
       return { drop: { kind: 'ticket', ticket: t, value: Math.round(left), tier }, took: left, ends: true };
     }
     case 'box': {
-      const box = openBox(s, o.star, left / price, opts); // the source's odds (opts.odds, D-1100 point 14)
+      const box = openBox(s, o.star, left / price, opts); // the source's odds and Gold chance (opts.odds, opts.gold; D-1100 points 14, 28)
       return { drop: { kind: 'box', box, value: Math.round(left), tier }, took: left, ends: true };
     }
     case 'item': {
@@ -120,6 +121,8 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
   let left = Math.max(0, budget), gold = 0, nonGold = 0;
   while (left >= 1 && nonGold < L.draws) {
     left *= 1 + (float(r) * 2 - 1) * L.variance; // D-1098 point 32: each draw the budget left x the ±10% variance
+    // D-1100 point 28: the Gold tier, below Common: with the source's chance the draw is Gold, the budget left in gold, and the pull ends
+    if ((opts.gold ?? 0) > 0 && float(r) < opts.gold!) break;
     let tier = weighted(r, RARITY.map((_, i) => i), i => opts.odds[i] ?? 0), cands: { row: LootRow; opts: LootOption[] }[] = [];
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
@@ -127,9 +130,11 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
         const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o, opts.level) && fit(o, row.price, left) != null);
         return xs.length ? [{ row, opts: xs }] : [];
       });
-      if (cands.length) break;
+      // D-1100 point 28 (Claude's): a rarity whose only fitting thing is a lootbox rolls down too, so a box is never forced
+      if (cands.length && !(cands.length === 1 && cands[0]!.row.row === 'box')) break;
+      cands = [];
     }
-    if (!cands.length) break; // nothing fits even at Common (inside a box, or a budget under every price): the rest is gold
+    if (!cands.length) break; // below Common: Gold (nothing fits but a box, or nothing at all): the rest is gold
     // D-1099 point 22: a leaned row weighs leanMult (super lean 5) plain rows of weight 1, its own (fitted) weight aside
     const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? opts.leanMult ?? L.leanMult : x.row.weight)), o = pick(r, c.opts);
     const got = make(s, c.row, o, tier, left, opts);
@@ -158,8 +163,8 @@ export const dropLabel = (d: Drop): string => `${dropWords(d)} (${RARITY[d.tier]
 /** A box's reveal in words (the text UI's opening, the GUI's lines): its stars, then each thing inside with its rarity. */
 export function boxText(b: Lootbox): string {
   const stars = '★'.repeat(revealStars(b.best));
-  const inside = [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold`] : [])];
-  return `*** A ${starNum(b.star)} LOOTBOX OPENS ${stars} *** ${inside.length ? inside.join(' + ') : 'nothing'}`;
+  const inside = [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold (Gold)`] : [])]; // D-1100 point 28: Gold is gold's rarity word
+  return `*** A ${starNum(b.star)} ${b.contents.length ? '' : 'GOLD '}LOOTBOX OPENS ${stars} *** ${inside.length ? inside.join(' + ') : 'nothing'}`;
 }
 
 // ------------------------------------------------------------ granting a pull (requests, the ladder's box rungs)

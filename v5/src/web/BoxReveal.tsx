@@ -43,14 +43,14 @@ export function useBoxesSeen(): void {
 
 const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
 
-/** One finding as a card: its rarity tier (the gold is Common), what it is. */
+/** One finding as a card: its rarity tier (the gold: the Gold tier, below Common, its lowest flair; D-1100 point 28), what it is. */
 interface Find { tier: number; drop: Drop | null; gold: number }
 /** The rarity word's flair step: Common 1 .. Legendary 5, Mythic 6 (revealStars, D-1099 point 3). */
 const flair = (f: Find): number => revealStars(f.tier);
 
 /** The finding's face: its picture, its words, its rarity chip; the line under says what it is. */
 function FindFront({ f, best, hide }: { f: Find; best: boolean; hide: boolean }) {
-  const d = f.drop, word = LOOT_RARITY[f.tier] ?? 'Common', color = RARITY_COLOR[f.tier] ?? 'grey';
+  const d = f.drop, word = d ? LOOT_RARITY[f.tier] ?? 'Common' : 'Gold', color = RARITY_COLOR[f.tier] ?? 'grey';
   const pic = !d ? '🪙' : d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'ticket' ? (KIND_ICON[d.ticket.kind] ?? '❔') : d.kind === 'item' ? '🧪' : '🎁';
   const what = !d ? 'to the treasury' : d.kind === 'ticket' ? ticketShown(d.ticket) : d.kind === 'item' ? itemText(d.item) : d.kind === 'goods' ? 'goods, to the stock' : '';
   return (
@@ -126,7 +126,7 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
     if (!step || reduced()) { setFlipped(finds.map(() => true)); return; }
     order.filter(i => !flipped[i]).forEach((i, k) => timers.current.push(window.setTimeout(() => flip(i), k * step)));
   };
-  const word = LOOT_RARITY[finds[bestI]?.tier ?? 0] ?? 'Common', color = RARITY_COLOR[finds[bestI]?.tier ?? 0] ?? 'grey';
+  const word = finds[bestI] && !finds[bestI]!.drop ? 'Gold' : LOOT_RARITY[finds[bestI]?.tier ?? 0] ?? 'Common', color = RARITY_COLOR[finds[bestI]?.tier ?? 0] ?? 'grey';
   return (
     <div className="pullov bxr-ov on-dark dk" role="dialog" aria-modal="true" aria-label={`${starNum(b.star)} lootbox`} data-testid="box-reveal">
       <div className="stage">
@@ -151,7 +151,7 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
                 {finds.map((f, i) => (
                   <div key={i} className={`rcard bxr-card bf${flair(f)} rc-${RARITY_COLOR[f.tier] ?? 'grey'}${flipped[i] ? ' flipped landed' : ''}${charging === i && !flipped[i] ? ' charging' : ''}`}
                     data-testid="box-thing" data-tier={f.tier} data-flipped={flipped[i] ? 'yes' : 'no'} role="button" tabIndex={0}
-                    aria-label={flipped[i] ? `${LOOT_RARITY[f.tier]}: ${f.drop ? dropWords(f.drop) : `${f.gold} gold`}` : 'A find, face down: turn it over'}
+                    aria-label={flipped[i] ? `${f.drop ? LOOT_RARITY[f.tier] : 'Gold'}: ${f.drop ? dropWords(f.drop) : `${f.gold} gold`}` : 'A find, face down: turn it over'}
                     onClick={() => flip(i)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); flip(i); } }}>
                     <div className="rin">
                       <FindBack star={b.star} hide={flipped[i]!} />

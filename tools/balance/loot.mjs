@@ -3,8 +3,9 @@
 // ±10% variance and a log grid of the budget left, what a pull of a budget pays: gold, goods by tier, recruit / captive / Material tickets,
 // items, lootboxes and their contents. No Monte Carlo: a DP over (the non-gold draws made, the budget left).
 //
-// The pull, as engine/loot/index.ts: each draw multiplies the budget left by 1 ± variance (uniform), rolls a rarity tier (the odds under
-// the cap and increased rarity), rolls down a tier while nothing fits, picks a row among those that give something that fits (by weight)
+// The pull, as engine/loot/index.ts: each draw multiplies the budget left by 1 ± variance (uniform), is Gold with the source's chance (the
+// budget left in gold, the pull ends; D-1100 point 28), else rolls a rarity tier (the difficulty's odds), rolls down a tier while nothing
+// but a box fits (below Common: Gold), picks a row among those that give something that fits (by weight)
 // and an option of its cell (equally likely). Gold, goods, a Material ticket and a lootbox take all the budget left and end the pull; a
 // unit ticket or an item takes its value and the pull goes on; the `draws`-th non-gold draw ends it, the rest in gold.
 
@@ -65,17 +66,17 @@ export function lootModel(C, o) {
   const GN = 110, GMAX = 2e7, lg = Math.log(GMAX) / (GN - 1), grid = Array.from({ length: GN }, (_, i) => Math.exp(i * lg));
   const profiles = new Map();
   /** A source's profile: its odds, inside a box or not, the unlocks (goodsMax: the highest goods tier that drops; pens; forge). */
-  function profile(key, odds, inBox, un) {
-    const k = `${key}|${inBox}|${un.goodsMax}|${un.pens}|${un.forge}`;
+  function profile(key, odds, inBox, un, gc = 0) {
+    const k = `${key}|${inBox}|${un.goodsMax}|${un.pens}|${un.forge}|${gc}`;
     if (profiles.has(k)) return profiles.get(k);
-    const p = { goodsMax: un.goodsMax, pens: un.pens, forge: un.forge, odds, inBox, V: [], key: k }; // only the unlocks from `un` (a box is made from its parent profile)
+    const p = { goodsMax: un.goodsMax, pens: un.pens, forge: un.forge, odds, inBox, gc, V: [], key: k }; // gc: the Gold chance a draw (D-1100 point 28) // only the unlocks from `un` (a box is made from its parent profile)
     profiles.set(k, p);
     p.rows = rows.filter(r => !(inBox && r.row === 'box')); // D-1099 point 20: a box's contents can be gold; never a box inside a box
     return p;
   }
   // E-0383 (R61, D-1100 point 14: "an easy box stays Common or Uncommon"): a box a pull deals draws its contents at its source's odds (the
   // engine's openBox with the source's odds); a ladder box (no source difficulty) at the base odds at its star's increased rarity
-  const boxOdds = {}, boxOf = p => profile(`box:${p.key}`, p.odds, true, p),
+  const boxOdds = {}, boxOf = p => profile(`box:${p.key}`, p.odds, true, p, p.gc),
     ladderBox = (un, star) => profile(`ladder${star}`, boxOdds[star] ??= tierOdds(PL.base.map(x => x / 100), PL.boxCap, Math.pow(1 + PL.boxTopIr, (Math.max(1, star) - 1) / 4) - 1), true, un);
   const interp = (arr, B) => { // arr: vectors on the grid; linear in log B; past the top, scaled with B
     if (B >= GMAX) { const v = zero(); addTo(v, arr[GN - 1], B / GMAX); return v; }
@@ -89,16 +90,19 @@ export function lootModel(C, o) {
   function Vx(p, n, B) { const v = zero(); for (const [m, w] of GL) addTo(v, draw(p, n, B * m), w); return v; }
   function draw(p, n, B) {
     const out = zero();
+    // D-1100 point 28 (the engine's loot()): the Gold tier, below Common: with the source's chance the draw is Gold, the budget left in
+    // gold, and the pull ends; else a rarity from the odds
+    out[K.gold] += p.gc * B;
     for (let t = 0; t < 13; t++) {
-      const pt = p.odds[t]; if (!pt) continue;
+      const pt = (1 - p.gc) * (p.odds[t] ?? 0); if (!pt) continue;
       let cands = [];
-      for (let tt = t; tt >= 0 && !cands.length; tt--) for (const r of p.rows) {
-        const xs = (r.cells[tt] ?? []).filter(x => unlocked(p, r, x) && (x.thing === 'goods' ? x.gs.length && x.gs[0] * r.price <= B : fits(x, B)));
-        if (xs.length) cands.push({ r, xs, tt });
-      }
-      if (!cands.length) { out[K.gold] += pt * B; continue; } // nothing fits even at Common: the rest is gold
+      for (let tt = t; tt >= 0; tt--) { cands = [];
+        for (const r of p.rows) { const xs = (r.cells[tt] ?? []).filter(x => unlocked(p, r, x) && (x.thing === 'goods' ? x.gs.length && x.gs[0] * r.price <= B : fits(x, B))); if (xs.length) cands.push({ r, xs, tt }); }
+        if (cands.length && !(cands.length === 1 && cands[0].r.row === 'box')) break; // a rarity with only a box rolls down too (never a forced box)
+        cands = []; }
+      if (!cands.length) { out[K.gold] += pt * B; continue; } // below Common: Gold, the rest in gold
       const sw = cands.reduce((a, c) => a + c.r.weight, 0);
-      if (cands.length === 1 && cands[0].r.row === 'box') out[K.boxF] += pt; // the box is the only thing that fits the rarity drawn: drawn whatever its weight (R61)
+      if (cands.length === 1 && cands[0].r.row === 'box') out[K.boxF] += pt; // (never: a box-only rarity rolls down)
       for (const c of cands) for (const x of c.xs) {
         const q = (pt * c.r.weight) / sw / c.xs.length;
         apply(p, n, B, c.r, x, q, out);
@@ -130,7 +134,8 @@ export function lootModel(C, o) {
   }
   /** The expected pay of a pull of `budget` gold under a difficulty's cap and IR (requests read their difficulty's, the office easy's). */
   const qOdds = d => C.loot.odds[d] ?? C.loot.odds.easy; // D-1100: a difficulty's odds table, the engine's own (difficultyOdds, dumped)
-  const pull = (d, budget, un) => V(profile(d, qOdds(d), false, un), 0, budget);
+  const gold = d => PL.goldChance?.[d] ?? PL.goldChance?.easy ?? 0; // D-1100 point 28: the source difficulty's Gold chance
+  const pull = (d, budget, un) => V(profile(d, qOdds(d), false, un, gold(d)), 0, budget);
   const box = (star, worth, un) => V(ladderBox({ ...un }, star), 0, worth);
   return { pull, box, tierOdds: qOdds, ticketValue, t1Names };
 }

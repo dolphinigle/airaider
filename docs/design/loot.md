@@ -5,36 +5,33 @@
 ## The six concepts (D-1098 point 1)
 
 - **Star**: a thing's grade, its power. On an item it sets the level, so the value. Separate from rarity (D-1097 point 21).
-- **Rarity**: how often a thing drops, one ladder of 13 tiers, Common, Common+, Uncommon, ... Mythic, Mythic+, Mythic++. Everything loot gives has one; gold is Common (D-1098 point 26).
+- **Rarity**: how often a thing drops, one ladder of 13 tiers, Common, Common+, Uncommon, ... Mythic, Mythic+, Mythic++, and **Gold, a tier of its own below Common** (D-1100 point 28; was gold at Common, D-1098 point 26).
 - **Value**: the gold a thing is worth; loot is counted in it.
-- **Budget**: what a source hands the loot engine. The source decides its own gold split: quests and every request (captive, relic, goods) pay half their reward in gold and give the other half to loot (D-1097 points 13, 14). **A quest's coin share differs by difficulty** (D-1099 point 16, the designer: "easy 70%, medium 60%, hard 50%, nightmare 40%"): all the coin it pays, its gold part and the gold its pull deals; the gold part is `P.loot.questGold` by difficulty and the card's tier, derived on paper from the loot model (E-0382 step 4, round 2). Requests keep half.
+- **Budget**: what a source hands the loot engine. **Every reward pays its difficulty's share of its budget in gold, flat: easy 70%, medium 60%, hard 50%, nightmare 40%; the loot engine spends all the rest** (D-1100 point 1, `P.loot.questGold`; a Supply easy's, a Broker request its difficulty's).
 - **Loot**: fills a budget. It takes only a budget, no tier or level (D-1098 point 2).
-- **Lootbox**: opened at once, its contents a pull on its worth with its star's increased rarity (below, D-1099).
+- **Lootbox**: opened at once, its contents a pull on its worth at its source's odds (below, D-1099, D-1100 points 14, 28).
 
 ## The pull
 
-1. **A draw rolls a rarity** (below), then **a row** of the loot table among the rows that give something at that rarity and are unlocked, by weight. A row's options in that cell are equally likely (point 29).
-2. **The budget left is first multiplied by the ±10% variance** (point 32).
-3. **A thing must fit**: its value x its row's price multiplier is at most the budget left. A rarity with nothing that fits rolls down one tier.
-4. **Loot assigns all its budget** (point 32): a row with no fixed value (gold, goods, a Material ticket, a lootbox) takes all the budget left and the pull ends; a thing with a fixed value (a unit ticket, an item) takes its value and the pull goes on with the rest. A gold draw pays the rest (point 30). The third non-gold draw also ends it, the rest in gold (D-1099 point 9).
-5. **Readings in the build (Claude's):** the variance is uniform in ±10%, applied to the budget left before each draw (so a pull's total drifts by at most about ±33%); "nothing fits" is read per option: a row competes at a tier when at least one of its options there fits and is unlocked, and the option is picked among those that fit; goods' part unit left over and a budget no row can take are paid as gold; a good is any good of the cell's tier, equally likely.
+1. **The budget left is first multiplied by the ±10% variance** (D-1098 point 32; uniform, Claude's).
+2. **The Gold tier** (D-1100 point 28, the designer: "i think GOLD should be a TIER of its own under common, its GOLD. then factor in the GOLD PROBABILITY so everything should feel the same" / "make it: 50%, 40%, 25%, 10% i think."): a draw is Gold with its source difficulty's chance, `P.loot.goldChance` (easy 50%, medium 40%, hard 25%, nightmare 10%; a Supply easy's, a Broker request its difficulty's, a box's contents its source's). A Gold draw pays the budget left in gold and ends the pull.
+3. **Otherwise a rarity** from the difficulty's odds table (below), then **a row** among those that give something that fits at that rarity and are unlocked, by weight; a row's options in that cell are equally likely (D-1098 point 29).
+4. **A thing must fit**: its value x its row's price multiplier is at most the budget left. **A rarity with nothing that fits, or whose only fitting thing is a lootbox, rolls down one tier; below Common it lands on Gold** (the rest in gold, the pull ends), so a box is never forced (Claude's, shown in the Quest Reward Simulator, D-1100 point 28).
+5. **Loot assigns all its budget** (D-1098 point 32): goods, a Material ticket and a lootbox take all the budget left and end the pull; a unit ticket or an item takes its value and the pull goes on with the rest. **At most two non-gold draws** (D-1100 point 2); the second ends it, the rest in gold.
+6. Readings in the build (Claude's): a row competes at a tier when at least one of its options there fits and is unlocked; goods' part unit left over is paid as gold; a good is any good of the cell's tier, equally likely.
 
-## The rarity draw (points 3 to 15)
+## The rarity draw
 
-- **The difficulty caps the rarity**: easy up to Rare, medium Epic, hard Legendary, nightmare Mythic; requests the same. A word includes its "+" tiers (Claude's).
-- **Increased rarity (IR)**: every word above Common x (1 + IR); Common takes the rest of 100%; a word that falls below the next is averaged with it, on up. At infinite IR every word to the cap is even. Cap first, then IR; it runs on the six words (Claude's).
-- **The difficulty's IR: easy +0%, medium +50%, hard +200%, nightmare +800%**, and the base odds are fitted so these are exactly where Common = Uncommon (medium), = Rare (hard), = Epic (nightmare), with hard's Legendary at 1%.
-- **The base odds** (point 14, 15): Common 37.6%, Common+ 22.4%, Uncommon 15.3%, Uncommon+ 11.5%, Rare 6.11%, Rare+ 3.99%, Epic 1.92%, Epic+ 0.77%, Legendary 0.303%, Legendary+ 0.030%, Mythic 0.0095%, Mythic+ 0.0064%, Mythic++ 0.0005%. By word 60.04 / 26.82 / 10.10 / 2.690 / 0.3333 / 0.0164%.
-- **Odds a draw**: easy 61.9 / 27.7 / 10.4%; medium 40.4 / 40.4 / 15.2 / 4.0%; hard 30.3% Common to Rare, Epic 8.1%, Legendary 1.0%; nightmare 24.2% Common to Epic, Legendary 3.0%, Mythic 0.148%.
+- **Each difficulty's odds are a table by word** (D-1100 point 3, `P.loot.odds`): easy 90 / 10 (no Rare); medium Common 44.5, Uncommon 44.5, Rare 10, Epic 1%; hard 31.3 / 31.3 / 31.4, Epic 5, Legendary 1%; nightmare 29 / 29 / 28.9, Epic 10, Legendary 3, Mythic 0.1%. A word's "+" tiers split it as the base odds do (Claude's). The Gold chance comes first (above).
+- **The base odds** (D-1100 point 4): Rare + Rare+ 10%, Epic + Epic+ 2%, Common the rest. They serve the Prestige ladder's boxes (the base odds at the box's star's increased rarity, no Gold tier: a ladder box has no source difficulty) and the Inn and the Captive Market (Effectiveness as increased rarity).
 
 ## The loot table (points 27, 28, 33 to 37)
 
-Each row is one self-contained loot type: what it gives at each rarity, its amount, its price multiplier, its weight and its unlock.
+Each row is one self-contained loot type (no gold row: gold is its own tier, D-1100 point 28; the ticket rows' and the box row's weights are fitted on paper, `P.loot.ticketWeights`, R61, R63): what it gives at each rarity, its amount, its price multiplier, its weight and its unlock.
 
 | Row | Rarities (what the cell gives) | Amount | Price x | Weight | Drops from (D-1099 point 7) |
 |---|---|---|---|---|---|
-| Gold | Common, Common+ | all the budget left; ends | 1.0 | 1 | always |
-| Goods | Common T1, Common+ T2, Uncommon T3, Uncommon+ T4 (point 16) | all the budget left, whole units of one good; ends | 0.8 | 1 | tier T once the base's top building tier is T - 1 |
+| Goods | Common T1, Common+ T2, Uncommon T3, Uncommon+ T4 (point 16) | all the budget left, whole units of one good; ends | 0.8 | 1 | tier T once the source's level is in tier T - 1 (D-1100 point 21) |
 | Recruit ticket | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 22) | one ticket, value by star | 1.0 | 0.5 (point 38) | always |
 | Captive ticket | its star + a tier: 1★ Uncommon to 5★ Mythic | one ticket, value by star | 1.0 | 0.3 | the Prison stands |
 | Material ticket | its star + a tier (point 24) | all the budget left is its value; ends | 1.0 | 0.2 | the Forge stands |
@@ -59,7 +56,7 @@ Each row is one self-contained loot type: what it gives at each rarity, its amou
 ## The lootbox (D-1099)
 
 - **Its star comes from the rarity draw** (the Lootbox row's cell), **its worth is all the budget left / 0.9**, and it is **opened the moment it is won** with a gacha reveal; it is never held (D-1099 points 1, 8).
-- **No value swing**: its contents are a loot pull on its worth (D-1099 point 2), the box's star raising their rarity, (1 + IR) x 1.635 a half star: 1★ +0%, 1½★ +63%, 2★ +167%, 2½★ +337%, 3★ +614%, 3½★ +1,067%, 4★ +1,808%, 4½★ +3,020%, 5★ +5,000%; capped at Mythic; no box inside; the gold row is drawn like any pull's (D-1099 point 20, withdrawing Claude's "no gold inside"); a remainder paid as gold.
+- **No value swing**: its contents are a loot pull on its worth (D-1099 point 2), no box inside. **A box a reward deals draws its contents at its source's odds and Gold chance** (D-1100 points 14, 28: an easy box stays Common or Uncommon); a box with no source (the Prestige ladder's) draws at the base odds with the star raising their rarity, (1 + IR) x 1.635 a half star (1★ +0% to 5★ +5,000%, capped at Mythic), and no Gold tier (Claude's: nothing fits is still gold). **A box holding only gold shows as a Gold box** (its lowest flair, D-1100 point 28).
 - **The reveal opens like the ticket reveal** (D-1099 point 28): the box and its star first, then the findings as face-down cards turned over in a rising rhythm, the best last after a build-up; each card's flair follows its own rarity word (Common 1 star, Uncommon 2, Rare 3, Epic 4, Legendary 5, Mythic the top one; Claude's mapping, point 3), the build-up longer for an Epic or better.
 - **Boxes come only from loot and the Prestige ladder**; a few added rungs give boxes, each worth a bonus pegged to the economy where the paper reaches that rung (D-1099 point 4). Built as box rungs between two ladder rungs (`P.prestige.ladder.boxes`: after which rung, its star, its worth; its Prestige midway, Claude's), so the main ladder's places, cycle and manpower are unmoved; their places and worths are placeholders for the paper.
 - **Where the reveal plays (Claude's):** a box opens the moment it is won (its contents given at once); the reveal shows each box of the week once, on any screen but the run's playback (a quest's boxes on the Reward screen), before the report's popups. The text UI prints the opening with its stars and contents.

@@ -359,8 +359,9 @@ describe('a run (quests.md "A run")', () => {
   it('the reward paid is the card\'s: a full win its gold × the squad\'s CHA and every slot as dealt; the text UI lists it', () => {
     const s = openHard(newGame({ seed: 25 }));
     levelUp(s, 10);
-    s.quest.board = makeBoard(s);
-    const q = s.quest.board.find(x => x.nodes.some(n => n.drop?.kind === 'goods'))!, m = s.roster.mercs[0]!;
+    let found: Quest | undefined;
+    for (let k = 0; !found && k < 40; k++) { s.quest.board = makeBoard(s); found = s.quest.board.find(x => x.nodes.some(n => n.drop?.kind === 'goods')); } // a board with a goods drop (D-1100 point 28's Gold tier deals fewer)
+    const q = found!, m = s.roster.mercs[0]!;
     m.attrs.CHA = 150; // CHA 15 and Greedy: a factor above 1 on the gold
     m.traits = m.traits.filter(t => t.kind !== 'personality' && t.kind !== 'mood').concat({ kind: 'personality', name: 'Greedy' });
     const cha = goldMult([m]);

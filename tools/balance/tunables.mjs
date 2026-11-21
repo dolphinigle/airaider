@@ -71,7 +71,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   OPENING_OUT: ['Clothing', 'Medicine'],
   // the walkthrough's makers (its plan, D-1050): the Work Yard (water, wood) stands from the start; each basic need's maker comes with its need building
   WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor (+ the Farm\'s flax)' },
-  WALK_MEDIUM: 2,                                           // the walkthrough's plan (D-1055): the War Room's Medium quests upgrade is bought at Lv 1 (with the Library, the Mess Hall and the Farm), so the weekly quest is medium from Lv 2, easy before (the board deals no medium card before it, D-0991)
+  // D-1100 point 26, the designer: "medium is not doable at those levels anyways isnt it?" / "(1) easy through T1.": the weekly quest is easy
+  // through T1 and medium from T2 (Lv 7); medium's odds assume a battle item the T1 walkthrough never buys (no Arsenal). Was 2 (D-1055)
+  WALK_MEDIUM: 7,
   WALK_OFFICE: 2,                                           // the walkthrough's plan (D-1050): the Contracts Office is bought at Lv 2 (after the Library and the Mess Hall); side incomes count from there
   // the walkthrough's plan (Claude's, E-0383, R25: "the Market's stall only once the Market stands"): the Market is bought at Lv 2 (after the
   // Library, the Mess Hall and the Contracts Office), its stall from Lv 3; the Lv 1-2 shortfall is the opening's (R24)

@@ -13,7 +13,7 @@ import { abilityLevel } from '../roster';
 import { activeNodes, buildingEff, rungsPaid, treeOf } from '../base';
 import { questStamp } from '../events/read';
 import { difficultyOdds, dropWords, loot } from '../loot';
-import { goldShare, levelTier } from '../loot/table';
+import { goldChance, goldShare, levelTier } from '../loot/table';
 import { checkChance } from './run';
 import { arsenalE } from './items';
 
@@ -271,7 +271,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
 function fillRewards(s: GameState, q: Quest, tilt: readonly string[]): void {
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
   const half = Math.round(q.budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
-  const pull = loot(s, q.budget - half, { odds, level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1099 point 6: each ticked kind leans its own row
+  const pull = loot(s, q.budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
   const order = shuffle(s.rng, pull.drops);
   const others = shuffle(s.rng, q.nodes.map((_, i) => i).slice(0, -1));
   order.forEach((d, i) => { q.nodes[i === 0 ? q.nodes.length - 1 : others[i - 1]!]!.drop = d; });
