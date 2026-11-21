@@ -17,6 +17,8 @@ export const wordOf = (tier: number): number => Math.min(5, Math.floor(tier / 2)
 export const revealStars = (tier: number): number => wordOf(tier) + 1;
 /** D-1100: the share of a reward's budget paid in gold by its difficulty (a request reads easy's); the rest goes to the loot engine. */
 export const goldShare = (d: string): number => P.loot.questGold[d] ?? P.loot.questGold.easy ?? 0.5;
+/** The tier of a level (P.quest.tierStart: T1 at Lv 1, T2 at 7, T3 at 12, T4 at 17): a quest's build materials, a pull's goods tiers (D-1100 point 21). */
+export const levelTier = (level: number): number => P.quest.tierStart.filter(l => level >= l).length || 1;
 
 // ------------------------------------------------------------ the rarity odds (D-1098 points 3, 4, 13 to 15)
 

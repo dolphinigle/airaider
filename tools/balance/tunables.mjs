@@ -6,7 +6,7 @@ export const T = {
   // ---- the production table (designer's walkthrough, 2026-11-18)
   // the designer (D-1051): "a core issue i think is that the 1.0 multiplier on level is making issues everywhere. eg it made the T1-T6 morale table skews too much, etc., Id suggest redoing balancing by trying this: base WP is 1, each additional level adds 0.5?"
   INCREMENT: 0.5,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
-  EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.4 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1079: Lv 21 240 until a T5 step, the tier steps stop at 30%: flagged)
+  EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1100 point 17: Lv 21 is 250%, "fix it"; E-0383 moved 2.4 -> 2.5)
   // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
   // D-1079 (the designer: "didnt i tell u the 10% boost should be from upgrading???", "at T6, you should be doing all the T1 stuffs PLUS
   // UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): the step to T2 is bought in T1, to T3 in T2, to T4
@@ -14,7 +14,7 @@ export const T = {
   STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.3 },        // tier steps, +10% each, T2-T4
   TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET (one at 25, two at 35, three at 45; D-1023, D-1024)
   RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.2, 21: 0.45 },       // relics, building + room
-  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.3 },                     // gold levels, T4 only, three at +10%
+  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.4 },                     // gold levels, T4 only, four at +10% (D-1100 point 17, Claude's: the 10 points the tier steps no longer give; E-0383 moved 0.3 -> 0.4)
   TOGGLE_NET: [0.25, 0.35, 0.45],                            // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net
   TOGGLE_SHOWN: 2,
   GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
@@ -73,6 +73,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor (+ the Farm\'s flax)' },
   WALK_MEDIUM: 2,                                           // the walkthrough's plan (D-1055): the War Room's Medium quests upgrade is bought at Lv 1 (with the Library, the Mess Hall and the Farm), so the weekly quest is medium from Lv 2, easy before (the board deals no medium card before it, D-0991)
   WALK_OFFICE: 2,                                           // the walkthrough's plan (D-1050): the Contracts Office is bought at Lv 2 (after the Library and the Mess Hall); side incomes count from there
+  // the walkthrough's plan (Claude's, E-0383, R25: "the Market's stall only once the Market stands"): the Market is bought at Lv 2 (after the
+  // Library, the Mess Hall and the Contracts Office), its stall from Lv 3; the Lv 1-2 shortfall is the opening's (R24)
+  WALK_MARKET: 3,
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
@@ -124,6 +127,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1099 point 16, the designer: a quest's coin share by difficulty, "easy 70%, medium 60%, hard 50%, nightmare 40%" (its gold part and its
   // pull's gold); each card's gold part (P.loot.questGold) is derived so the total lands there
   COIN_SHARE: { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 },
+  // D-1100 point 14, the designer: "boxs should appear as reward like 10% of the time or less": the most a difficulty's card (or a Supply)
+  // deals a box at any level (R61); the box row's weight is fitted to it
+  BOX_SHARE: 0.1,
 
   // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
   // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
@@ -150,4 +156,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
+  // D-1100 point 5, the designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i
+  // suggest starting with 10 wood as starting point.": the starting wood is the larger of this and the derived lowest point (R26)
+  START_WOOD: 10,
 };

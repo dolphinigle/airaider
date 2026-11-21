@@ -15,6 +15,7 @@ import { derive } from './balance/derive.mjs';
 import { BLOCKS, render } from './balance/tables.mjs';
 import { writes } from './balance/writes.mjs';
 import { T } from './balance/tunables.mjs';
+import { checkRules } from './balance/rules.mjs';
 
 const args = process.argv.slice(2), flag = f => args.includes(f);
 const C = loadContent({ fresh: flag('--fresh') }), D = derive(C);
@@ -25,7 +26,7 @@ const ops = writes(D, C), short = v => { const t = JSON.stringify(v); return t.l
 for (const o of ops) if (!o.cite || !/balance(-numbers)?\.md|D-\d{4}/.test(o.cite)) D.indicators.push({ key: 'trace', text: `${o.path} is written with no source in the table`, fix: 'a formula in derive.mjs and a cite in writes.mjs' });
 { const md = readFileSync(join(ROOT, 'docs/design/balance.md'), 'utf8'), head = '### Who sets each tunable', a = md.indexOf(head), e = a < 0 ? -1 : md.slice(a + head.length).search(/\n#{2,3} /), sec = a < 0 ? '' : md.slice(a, e < 0 ? undefined : a + head.length + e);
   for (const k of Object.keys(T)) if (!sec.includes(`\`${k}\``)) D.indicators.push({ key: 'tunable', text: `the tunable ${k} is not in balance.md "Who sets each tunable"`, fix: 'list it there and flag it to the designer' }); }
-for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.dShare ?? 0) + (r.sShare ?? 0) - 1) > 1e-9) D.indicators.push({ key: 'shares', text: `Lv ${r.L}: Morale ${Math.round(r.share * 100)}% + Prestige ${Math.round(r.pShare * 100)}% + decay ${Math.round((r.dShare ?? 0) * 100)}% + surplus ${Math.round((r.sShare ?? 0) * 100)}% is not 100%`, fix: 'the key row' });
+checkRules(D, C, ops); // balance.md section 3: one indicator a rule, named by its number (tools/balance/rules.mjs)
 // D-1062 (the fourth audit: the old peg check plugged T back into the equation it was solved from): the peg checked on the ENGINE, from the
 // params as written (the ops; else today's params) through the engine's formulas: W = (1 + wpPerLevel (L - 1)) x (1 + the effTarget row at
 // L) (a thrall and a merc alike, D-1060), a merc's wage round(wagePerW x base WP) gold (roster wage(); a thrall's 0), the housing and the
@@ -42,15 +43,15 @@ for (const r of D.rows) if (Math.abs(r.share + r.pShare + (r.dShare ?? 0) + (r.s
   // (Lv 11: one at the T2 step; Lv 16: two at the T3 step; Lv 21: three at the T4 step), linear between the peaks as the row's toggles
   const tn = W('base.toggleNet'), togAt = { 1: 0, 6: 0, 11: tn[0], 16: 2 * tn[1], 21: 3 * tn[2] };
   const togW = L => { const ks = Object.keys(togAt).map(Number); const j = ks.findIndex(l => l >= L); return j <= 0 ? togAt[ks[Math.max(0, j)]] : togAt[ks[j - 1]] + ((togAt[ks[j]] - togAt[ks[j - 1]]) * (L - ks[j - 1])) / (ks[j] - ks[j - 1]); };
-  for (const L of [11, 16, 21]) if (Math.abs(togW(L) - D.thralls.tog[L - 1]) > 1e-9) D.indicators.push({ key: 'thralls', text: `Lv ${L}: the written toggles net ${togW(L)} on the row, the table's TOGGLES ${D.thralls.tog[L - 1]}`, fix: 'TOGGLES or TOGGLE_NET' });
+  for (const L of [11, 16, 21]) if (Math.abs(togW(L) - D.thralls.tog[L - 1]) > 1e-9) D.indicators.push({ key: 'R37', text: `Lv ${L}: the written toggles net ${togW(L)} on the row, the table's TOGGLES ${D.thralls.tog[L - 1]}`, fix: 'TOGGLES or TOGGLE_NET' });
   const E = L => { const j = e.findIndex(([l]) => l >= L); return j < 0 ? e.at(-1)[1] : j === 0 ? e[0][1] : e[j - 1][1] + ((e[j][1] - e[j - 1][1]) * (L - e[j - 1][0])) / (e[j][0] - e[j - 1][0]); };
   D.thralls.engine = D.rows.map(r => { const base = 1 + inc * (r.L - 1), w = Math.round(wpw * base) / T.WP_TO_GOLD, Wk = base * (1 + E(r.L)), U = r.goodsMerc + r.staffMerc, t = T.THRALL_UPKEEP_SHARE * (U + w);
     const tog = togW(r.L), d = dfy?.[r.L], n = d ? (k * base * (1 + E(r.L) - tog + shown * tog) - k * base * tog) / d : NaN, nOff = d ? (k * base * (1 + E(r.L) - tog)) / d : NaN;
     const merc = Wk - U - w, group = (n * Wk - (U + w) - n * t) / (1 + n * h);
     return { L: r.L, W: Wk, U, w, T: t, d, n, nOff, merc, group, ratio: group / merc }; });
   for (const x of D.thralls.engine) {
-    if (!(Math.abs(x.d - x.W) <= 0.005 + 1e-9)) D.indicators.push({ key: 'thralls', text: `Lv ${x.L}: Defiance ${x.d} in the engine, not the row's Merc WP ${x.W.toFixed(2)}`, fix: 'captives.defiance (balance-apply)' });
-    else if (x.merc > 0 && Math.abs(x.group - (4 / 3) * x.merc) > 2e-3 * Math.max(1, Math.abs(x.merc))) D.indicators.push({ key: 'thralls', text: `Lv ${x.L}: 1 master + ${x.n.toFixed(2)} thralls (the Chamber's toggles on, at their net) net ${x.group.toFixed(2)} WP a point of manpower in the engine, not 4/3 of the mercs' ${x.merc.toFixed(2)}`, fix: 'THRALL_UPKEEP_SHARE, thrallHousing or THRALLS_PER_MASTER' });
+    if (!(Math.abs(x.d - x.W) <= 0.005 + 1e-9)) D.indicators.push({ key: 'R39', text: `Lv ${x.L}: Defiance ${x.d} in the engine, not the row's Merc WP ${x.W.toFixed(2)}`, fix: 'captives.defiance (balance-apply)' });
+    else if (x.merc > 0 && Math.abs(x.group - (4 / 3) * x.merc) > 2e-3 * Math.max(1, Math.abs(x.merc))) D.indicators.push({ key: 'R37', text: `Lv ${x.L}: 1 master + ${x.n.toFixed(2)} thralls (the Chamber's toggles on, at their net) net ${x.group.toFixed(2)} WP a point of manpower in the engine, not 4/3 of the mercs' ${x.merc.toFixed(2)}`, fix: 'THRALL_UPKEEP_SHARE, thrallHousing or THRALLS_PER_MASTER' });
   } }
 const names = args.filter(a => !a.startsWith('--'));
 

@@ -13,7 +13,7 @@ import { abilityLevel } from '../roster';
 import { activeNodes, buildingEff, rungsPaid, treeOf } from '../base';
 import { questStamp } from '../events/read';
 import { difficultyOdds, dropWords, loot } from '../loot';
-import { goldShare } from '../loot/table';
+import { goldShare, levelTier } from '../loot/table';
 import { checkChance } from './run';
 import { arsenalE } from './items';
 
@@ -197,7 +197,7 @@ export function easedNext(s: GameState): number {
 export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War Room']?.tier ?? 0) >= 2;
 
 /** The tier of a quest's level (P.quest.tierStart): its build materials (P.base.costMaterials) are that tier's. */
-export const questTier = (level: number): number => P.quest.tierStart.filter(l => level >= l).length || 1;
+export const questTier = levelTier;
 
 /** One quest's skeleton: level, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
 function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[]): Quest {

@@ -15,8 +15,8 @@ import {
 } from '../data';
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
-import { easyReward, unitTicketValue } from '../loot/table';
-import { valueStar } from './value';
+import { unitTicketValue } from '../loot/table';
+import { outsideValue, valueStar } from './value';
 
 export const STRENGTHS: readonly Strength[] = ['guaranteed', 'nearSure', 'veryLikely', 'likely', 'probably', 'maybe'];
 /** The strengths a ticket's budget deals, in the order of a budget row's `strength` weights (D-0946: Likely is given only). */
@@ -174,11 +174,11 @@ export const starWorth = (star: number): number => Math.pow(P.quest.unknownValue
 /**
  * A ticket's value. A recruit's or a captive's is its star's token worth (D-1094 points 9, 32 (4), 36d: 10 + 22.5 x (star - 1) gold,
  * P.loot.ticketValue; cheap but rare). A Material's (relics.md section 5): the same star line + the value it carries (D-1096 point 28; a
- * Material ticket with none, the loot half of an easy quest at its level, roster/value outsideValue). The Market price and a sale read it.
+ * Material ticket with none, the loot part of an easy quest at its level, 1 - its gold share, roster/value outsideValue). The Market price and a sale read it.
  */
 export function ticketValue(t: Pick<Ticket, 'kind' | 'star' | 'level' | 'leans' | 'value'>): number {
   if (t.kind !== 'material') return unitTicketValue(t.star);
-  return Math.round(unitTicketValue(t.star) + (t.value ?? Math.round(easyReward(t.level) / 2)));
+  return Math.round(unitTicketValue(t.star) + (t.value ?? outsideValue(t.level))); // E-0383 (R76): a Material made outside loot is worth the easy card's loot part, roster/value outsideValue
 }
 /** A plain ticket's value (no leans, a Material at 1★): the least a drop of that kind can cost. */
 export const plainTicketValue = (kind: TicketKind, level: number): number => ticketValue({ kind, star: 1, level, leans: [] });

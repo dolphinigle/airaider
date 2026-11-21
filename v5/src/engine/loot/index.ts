@@ -20,7 +20,7 @@ import { promiseLean } from '../roster/tickets';
 import { valueStar } from '../roster/value';
 import { newTicket, prepareUnit } from '../roster';
 import { giveItem, itemName, withSkill } from '../inventory';
-import { RARITY, boxIr, itemStars, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, type LootOption, type LootRow } from './table';
+import { RARITY, boxIr, itemStars, itemValue, levelTier, lootTable, revealStars, tierOdds, unitTicketValue, type LootOption, type LootRow } from './table';
 import { tally } from '../util';
 
 export * from './table';
@@ -43,11 +43,10 @@ export function drawTier(r: RngState, cap: number, ir: number): number {
   return weighted(r, RARITY.map((_, i) => i), i => odds[i] ?? 0);
 }
 
-/** The base's top building tier (0 before any stands): goods of tier T drop once it is T - 1 (D-1099 point 7). */
-const topTier = (s: GameState): number => Math.max(0, ...Object.values(s.base.buildings).map(b => b.tier));
-/** D-1099 point 7: a row's option is unlocked: always; goods of tier T once the base's top tier is T - 1; captives with the pens; Materials with the Forge. */
-function unlocked(s: GameState, row: LootRow, o: LootOption): boolean {
-  if (row.unlock === 'goods') return o.thing !== 'goods' || topTier(s) >= o.goodsTier - 1;
+/** D-1099 point 7, D-1100 point 21: a row's option is unlocked: always; goods of tier T once the source's level is in tier T - 1 (T2 goods
+ *  from Lv 1, T3 from Lv 7, T4 from Lv 12; "tier-3 goods wait for T2"); captives with the pens; Materials with the Forge. */
+function unlocked(s: GameState, row: LootRow, o: LootOption, level: number): boolean {
+  if (row.unlock === 'goods') return o.thing !== 'goods' || o.goodsTier <= levelTier(level) + 1;
   if (row.unlock === 'prison') return pensOpen(s);
   if (row.unlock === 'forge') return forgeOpen(s);
   return true;
@@ -70,9 +69,13 @@ function fit(o: LootOption, price: number, left: number): number | null {
   }
 }
 
-/** A lootbox's contents: a pull on its worth at its star's increased rarity, capped at Mythic, never a box inside; gold is drawn like any pull's (D-1099 points 2, 20). */
-export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'>): Lootbox {
-  const inner = loot(s, worth, { odds: tierOdds(P.loot.boxCap, boxIr(star)), level: o.level, from: o.from, inBox: true });
+/**
+ * A lootbox's contents: a pull on its worth, never a box inside; gold is drawn like any pull's (D-1099 points 2, 20). A box a reward's pull
+ * deals draws at its source's odds (`o.odds`: a quest's or a request's difficulty table, D-1100 point 14: "an easy box stays Common or
+ * Uncommon"); a box with no source difficulty (the Prestige ladder's) at the base odds at its star's increased rarity, capped at Mythic.
+ */
+export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'> & { odds?: readonly number[] }): Lootbox {
+  const inner = loot(s, worth, { odds: o.odds ?? tierOdds(P.loot.boxCap, boxIr(star)), level: o.level, from: o.from, inBox: true });
   const best = Math.max(0, ...inner.drops.map(d => d.tier));
   return { star, worth: Math.round(worth), contents: inner.drops, gold: inner.gold, best };
 }
@@ -98,7 +101,7 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
       return { drop: { kind: 'ticket', ticket: t, value: Math.round(left), tier }, took: left, ends: true };
     }
     case 'box': {
-      const box = openBox(s, o.star, left / price, opts);
+      const box = openBox(s, o.star, left / price, opts); // the source's odds (opts.odds, D-1100 point 14)
       return { drop: { kind: 'box', box, value: Math.round(left), tier }, took: left, ends: true };
     }
     case 'item': {
@@ -121,7 +124,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
         if (opts.inBox && row.row === 'box') return []; // D-1099 point 20: a box's contents can be gold; never a box inside a box
-        const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o) && fit(o, row.price, left) != null);
+        const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o, opts.level) && fit(o, row.price, left) != null);
         return xs.length ? [{ row, opts: xs }] : [];
       });
       if (cands.length) break;

@@ -9,10 +9,14 @@
 // unit ticket or an item takes its value and the pull goes on; the `draws`-th non-gold draw ends it, the rest in gold.
 
 // the vector a pull pays, in gold of value (counts are expected numbers)
-export const K = { gold: 0, g1: 1, g2: 2, g3: 3, g4: 4, rec: 5, recV: 6, cap: 7, capV: 8, mat: 9, matV: 10, item: 11, itemV: 12, box: 13, boxV: 14 };
-const NK = 15;
-const zero = () => [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; // a literal (typed arrays allocate slowly)
+// n: the drops a pull leaves on the board (a goods drop, a ticket, an item, a box: each one node's drop); mv: the value of the drops in a pull
+// that leaves two or more (E-0383, R64: the engine puts one drop on the boss node, banked only on a win, the others on the nodes before it);
+// t1..: the tier-1 goods by name (the opening's ledger credits each looted good as itself, R80, D-1100 point 11), in goods value
+export const K = { gold: 0, g1: 1, g2: 2, g3: 3, g4: 4, rec: 5, recV: 6, cap: 7, capV: 8, mat: 9, matV: 10, item: 11, itemV: 12, box: 13, boxV: 14, n: 15, mv: 16, boxF: 17, t1: 18 };
+const T1N = 8, NK = 18 + T1N; // up to eight tier-1 goods tracked by name
+const zero = () => new Array(NK).fill(0);
 const addTo = (a, b, w) => { for (let i = 0; i < NK; i++) a[i] += w * b[i]; };
+const sum = xs => xs.reduce((a, x) => a + x, 0);
 
 /** engine/loot/table.ts tierOdds, ported: the base odds capped, then increased rarity on the six words, pool-adjacent averaging. */
 export function tierOdds(base, cap, ir) {
@@ -43,6 +47,7 @@ export function lootModel(C, o) {
   const itemValue = it => o.easyReward(itemLevel(it)) * (it.kind === 'skillXp' ? PL.skillXpMult : 1);
   const ticketValue = star => Math.round(PL.ticketValue.base + PL.ticketValue.perStar * (star - 1));
   const goodsGold = o.goodGold; // [tier] -> sorted gold values of the tier's goods
+  const t1Names = o.goodNames?.[1] ?? []; // the tier-1 goods' names, in goodGold[1]'s order (each tracked at K.t1 + its index)
   // each row's cells as options with their cost: 'all' (takes the budget left) or a fixed cost; a budget-star item its stars' costs
   const rows = C.loot.rows.map(r => ({ row: r.row, price: r.price, weight: o.weights[r.row] ?? r.weight, unlock: r.unlock,
     cells: Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [t, xs.map(x => {
@@ -67,7 +72,10 @@ export function lootModel(C, o) {
     p.rows = rows.filter(r => !(inBox && r.row === 'box')); // D-1099 point 20: a box's contents can be gold; never a box inside a box
     return p;
   }
-  const boxOdds = {}, boxOf = (p, star) => profile(`box${star}`, boxOdds[star] ??= tierOdds(PL.base.map(x => x / 100), PL.boxCap, Math.pow(1 + PL.boxTopIr, (Math.max(1, star) - 1) / 4) - 1), true, p);
+  // E-0383 (R61, D-1100 point 14: "an easy box stays Common or Uncommon"): a box a pull deals draws its contents at its source's odds (the
+  // engine's openBox with the source's odds); a ladder box (no source difficulty) at the base odds at its star's increased rarity
+  const boxOdds = {}, boxOf = p => profile(`box:${p.key}`, p.odds, true, p),
+    ladderBox = (un, star) => profile(`ladder${star}`, boxOdds[star] ??= tierOdds(PL.base.map(x => x / 100), PL.boxCap, Math.pow(1 + PL.boxTopIr, (Math.max(1, star) - 1) / 4) - 1), true, un);
   const interp = (arr, B) => { // arr: vectors on the grid; linear in log B; past the top, scaled with B
     if (B >= GMAX) { const v = zero(); addTo(v, arr[GN - 1], B / GMAX); return v; }
     const x = Math.log(Math.max(1, B)) / lg, i = Math.min(GN - 2, Math.floor(x)), f = x - i, v = zero(); addTo(v, arr[i], 1 - f); addTo(v, arr[i + 1], f); return v; };
@@ -89,6 +97,7 @@ export function lootModel(C, o) {
       }
       if (!cands.length) { out[K.gold] += pt * B; continue; } // nothing fits even at Common: the rest is gold
       const sw = cands.reduce((a, c) => a + c.r.weight, 0);
+      if (cands.length === 1 && cands[0].r.row === 'box') out[K.boxF] += pt; // the box is the only thing that fits the rarity drawn: drawn whatever its weight (R61)
       for (const c of cands) for (const x of c.xs) {
         const q = (pt * c.r.weight) / sw / c.xs.length;
         apply(p, n, B, c.r, x, q, out);
@@ -97,25 +106,36 @@ export function lootModel(C, o) {
     return out;
   }
   function cont(p, n1, rest, q, out) { if (n1 >= draws) out[K.gold] += q * rest; else addTo(out, V(p, n1, rest), q); }
+  // a drop that ends the pull: one more on the board; in a pull of two or more when a drop came before it (n >= 1)
+  function drop(n, q, v, out) { out[K.n] += q; if (n >= 1) out[K.mv] += q * v; }
+  // a drop the pull goes on after: in a pull of two or more if one came before it, else if the rest of the pull leaves one more
+  function contDrop(p, n, rest, q, v, out) {
+    out[K.n] += q;
+    if (n + 1 >= draws) { out[K.gold] += q * rest; if (n >= 1) out[K.mv] += q * v; return; }
+    const c = V(p, n + 1, rest); addTo(out, c, q);
+    out[K.mv] += q * v * (n >= 1 ? 1 : Math.min(1, c[K.n]));
+  }
   function apply(p, n, B, r, x, q, out) {
     switch (x.thing) {
       case 'gold': out[K.gold] += q * B; return;
-      case 'goods': { const gs = x.gs.filter(g => g * r.price <= B);
-        for (const g of gs) { const per = g * r.price, qty = Math.floor(B / per), w = q / gs.length; out[K.g1 + x.goodsTier - 1] += w * qty * g; out[K.gold] += w * (B - qty * per); } return; }
-      case 'recruit': case 'captive': { const kc = x.thing === 'recruit' ? K.rec : K.cap; out[kc] += q; out[kc + 1] += q * x.cost; cont(p, n + 1, B - x.cost, q, out); return; }
-      case 'item': { const c = x.costs ? x.costs.filter(y => y <= B).at(-1) : x.cost; out[K.item] += q; out[K.itemV] += q * (c / r.price); cont(p, n + 1, B - c, q, out); return; }
-      case 'material': out[K.mat] += q; out[K.matV] += q * (B / r.price); return;
-      case 'box': { const worth = B / r.price; out[K.box] += q; out[K.boxV] += q * worth; addTo(out, V(boxOf(p, x.star), 0, worth), q); return; }
+      case 'goods': { const ix = x.gs.map((g, i) => [g, i]).filter(([g]) => g * r.price <= B);
+        for (const [g, i] of ix) { const per = g * r.price, qty = Math.floor(B / per), w = q / ix.length; out[K.g1 + x.goodsTier - 1] += w * qty * g; if (x.goodsTier === 1 && i < T1N && t1Names[i]) out[K.t1 + i] += w * qty * g; out[K.gold] += w * (B - qty * per); }
+        drop(n, q, sum(ix.map(([g]) => Math.floor(B / (g * r.price)) * g)) / Math.max(1, ix.length), out); return; }
+      case 'recruit': case 'captive': { const kc = x.thing === 'recruit' ? K.rec : K.cap; out[kc] += q; out[kc + 1] += q * x.cost; contDrop(p, n, B - x.cost, q, x.cost, out); return; }
+      case 'item': { const c = x.costs ? x.costs.filter(y => y <= B).at(-1) : x.cost; out[K.item] += q; out[K.itemV] += q * (c / r.price); contDrop(p, n, B - c, q, c / r.price, out); return; }
+      case 'material': out[K.mat] += q; out[K.matV] += q * (B / r.price); drop(n, q, B / r.price, out); return;
+      case 'box': { const worth = B / r.price; out[K.box] += q; out[K.boxV] += q * worth; const c = V(boxOf(p), 0, worth); c[K.n] = 0; c[K.mv] = 0; c[K.boxF] = 0; addTo(out, c, q); drop(n, q, worth, out); return; } // the box is one drop; its contents' own count is not the board's
     }
   }
   /** The expected pay of a pull of `budget` gold under a difficulty's cap and IR (requests read their difficulty's, the office easy's). */
   const qOdds = d => C.loot.odds[d] ?? C.loot.odds.easy; // D-1100: a difficulty's odds table, the engine's own (difficultyOdds, dumped)
   const pull = (d, budget, un) => V(profile(d, qOdds(d), false, un), 0, budget);
-  const box = (star, worth, un) => V(boxOf({ ...un }, star), 0, worth);
-  return { pull, box, tierOdds: qOdds, ticketValue };
+  const box = (star, worth, un) => V(ladderBox({ ...un }, star), 0, worth);
+  return { pull, box, tierOdds: qOdds, ticketValue, t1Names };
 }
 /** A pull's vector in words: its value received (gold of value) and its parts. */
-export function lootSum(v) {
+export function lootSum(v, t1Names = []) {
   const goods = v[K.g1] + v[K.g2] + v[K.g3] + v[K.g4], kind = v[K.recV] + v[K.capV] + v[K.matV] + v[K.itemV];
-  return { gold: v[K.gold], goods, goodsBy: [v[K.g1], v[K.g2], v[K.g3], v[K.g4]], kind, value: v[K.gold] + goods + kind, rec: v[K.rec], recV: v[K.recV], cap: v[K.cap], capV: v[K.capV], mat: v[K.mat], matV: v[K.matV], item: v[K.item], itemV: v[K.itemV], box: v[K.box], boxV: v[K.boxV] };
+  const t1 = Object.fromEntries(t1Names.map((g, i) => [g, v[K.t1 + i]]));
+  return { gold: v[K.gold], goods, goodsBy: [v[K.g1], v[K.g2], v[K.g3], v[K.g4]], kind, value: v[K.gold] + goods + kind, rec: v[K.rec], recV: v[K.recV], cap: v[K.cap], capV: v[K.capV], mat: v[K.mat], matV: v[K.matV], item: v[K.item], itemV: v[K.itemV], box: v[K.box], boxV: v[K.boxV], n: v[K.n], mv: v[K.mv], boxF: v[K.boxF], t1 };
 }

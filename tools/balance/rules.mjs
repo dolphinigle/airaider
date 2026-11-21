@@ -1,0 +1,196 @@
+// One --check indicator a rule (docs/design/balance.md section 3, E-0383): each asserts the rule's **Check** line and is named by its number.
+// An indicator fires only when its rule does not hold. Rules whose check runs inside the derivation (derive.mjs bad('Rnn', ...)) are named
+// there; this file holds the rest. A rule that paper cannot check says so in balance.md (its Check line).
+import { T } from './tunables.mjs';
+import { ARSENAL_E, BASE, EFF, P, lerp, lootUnlocks, quest } from './derive.mjs';
+
+const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
+const tierOf = L => T.TIER_START.filter(s => L >= s).length;
+const near = (a, b, tol = 1e-6) => Math.abs(a - b) <= tol * Math.max(1, Math.abs(a), Math.abs(b));
+const eqJ = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const r2 = x => Math.round(x * 100) / 100;
+
+export function checkRules(D, C, ops) {
+  const bad = (key, text, fix) => D.indicators.push({ key, text, fix });
+  const row = L => D.rows[L - 1], W = path => { const o = ops.find(x => x.path === path); return o ? o.value : path.split('.').reduce((a, k) => a?.[k], C.P); };
+  const mo = D.morale, th = D.thralls, lo = D.loot;
+  // R1, R3, R83: production (every merc's WP, the squad's included, the Morale staff at E - toggles) = Morale + Prestige + decay + surplus,
+  // each WP once; past T1 the Morale goods are the producers' and the squad's WP less the Prestige toggles' goods
+  for (const r of D.rows) {
+    const made = (r.m - r.mStaff) * r.p + r.mStaff * r.base * (1 + r.eff - r.tog), parts = r.morale + r.prestige + r.decay + (r.surplus ?? 0);
+    if (!near(made, parts, 1e-6)) bad('R1', `Lv ${r.L}: Morale ${r2(r.morale)} + Prestige ${r2(r.prestige)} + decay ${r2(r.decay)} + surplus ${r2(r.surplus ?? 0)} = ${r2(parts)} WP, not the production ${r2(made)} ((manpower ${r.m} - Morale staff ${r.mStaff}) x ${r2(r.p)} + the Morale staff at E - toggles)`, 'keyRow');
+    if (!near(r.mGoodsRow, (r.producers + r.squad) * r.p - r.pGoods)) bad('R1', `Lv ${r.L}: the Morale goods ${r2(r.mGoodsRow)} leave the squad's WP out`, 'keyRow');
+    if (!near(r.gap, r.L === 1 ? 0 : P(r.L) - P(r.L - 1))) bad('R3', `Lv ${r.L}: progression a merc ${r2(r.gap)} is not P(L) - P(L - 1)`, 'keyRow');
+    // R4: the shares divide by production and sum to 100%, decay its own column
+    const sh = [r.morale, r.prestige, r.decay, r.surplus ?? 0].map(x => x / made);
+    if (!near(r.share, sh[0]) || !near(r.pShare, sh[1]) || !near(r.dShare, sh[2]) || !near(sh.reduce((a, x) => a + x, 0), 1)) bad('R4', `Lv ${r.L}: the shares are not Morale / Prestige / decay / surplus over the production`, 'keyRow');
+    // R5: decay half from Morale, half from Prestige (all from Morale where Prestige makes less)
+    if (!near(r.dP, Math.min(r.decay / 2, r.prestigeMade)) || !near(r.dM + r.dP, r.decay)) bad('R5', `Lv ${r.L}: decay ${r2(r.decay)} is not split half Morale (${r2(r.dM)}) / half Prestige (${r2(r.dP)})`, 'keyRow');
+    // R6, R7: Prestige is the company's staff and toggles; the Morale staff's service a merc is their WP over the manpower
+    if (!near(r.prestigeMade, r.pStaff * r.p + r.pStaff * r.base * r.tog) || !near(r.staffMerc * r.m, r.mStaffWp)) bad('R6', `Lv ${r.L}: Prestige or the Morale staff are not counted per company`, 'keyRow');
+    if (r.tier > 1 && !near(r.morale + r.prestige + r.decay, made)) bad('R7', `Lv ${r.L}: Morale is not the rest after Prestige and decay`, 'keyRow');
+    // R12: the Morale buildings run at the row less the toggles
+    if (!near(r.mEff, r.eff - r.tog) || !near(r.mStaffWp, r.mStaff * r.base * (1 + r.mEff))) bad('R12', `Lv ${r.L}: the Morale buildings do not run at E - toggles`, 'keyRow');
+    // R2: a merc's WP
+    if (!near(r.p, (1 + 0.5 * (r.L - 1)) * (1 + EFF(r.L))) || !near(W('roster.mercWp')?.[r.L] ?? r.p, r2(r.p), 1e-2)) bad('R2', `Lv ${r.L}: the merc WP ${r2(r.p)} is not (1 + 0.5 (L - 1)) x (1 + E)`, 'INCREMENT');
+  }
+  if (T.INCREMENT !== 0.5 || P(1) !== 1) bad('R2', `INCREMENT ${T.INCREMENT} or Lv 1's WP ${P(1)}`, 'INCREMENT');
+  // R8: the designer's manpower and splits
+  const MAN = { 1: 4, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 };
+  for (const [L, m] of Object.entries(MAN)) if (row(+L).m !== m) bad('R8', `Lv ${L}: manpower ${row(+L).m}, the designer's ${m}`, 'MANPOWER');
+  for (const [L, sp] of [[16, [3, 13, 5, 6]], [21, [3, 15, 7, 9]]]) { const r = row(L); if (!eqJ([r.squad, r.producers, r.mStaff, r.pStaff], sp)) bad('R8', `Lv ${L}: squad / producers / Morale / Prestige staff ${[r.squad, r.producers, r.mStaff, r.pStaff].join(' / ')}, the designer's ${sp.join(' / ')}`, 'the staff rows'); }
+  for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).m < row(L - 1).m) bad('R8', `Lv ${L}: manpower falls`, 'MANPOWER');
+  // R9: the squad
+  for (const L of LEVELS) if (T.SQUAD(L) !== (L === 1 ? 1 : L < 12 ? 2 : 3)) bad('R9', `Lv ${L}: squad ${T.SQUAD(L)}`, 'SQUAD');
+  // R10: the worker places read the Morale goods with the squad's WP in (T1: the walkthrough's draw)
+  T.TIER_PEAK.forEach((L, i) => { if (!near(D.placesGoods[i], row(L).tier === 1 ? row(L).morale : (row(L).producers + row(L).squad) * row(L).p - row(L).pGoods)) bad('R10', `Lv ${L}: the places read ${r2(D.placesGoods[i])} WP of Morale goods`, 'derive.mjs places'); });
+  // R11: the staff rows
+  for (const L of LEVELS) if (L <= 7 && row(L).mStaff !== 0) bad('R11', `Lv ${L}: ${row(L).mStaff} Morale staff before the bought place`, 'MORALE_STAFF');
+  for (const [L, n] of [[11, 2], [16, 5], [21, 7]]) if (row(L).mStaff !== n) bad('R11', `Lv ${L}: Morale staff ${row(L).mStaff}, not ${n}`, 'MORALE_STAFF');
+  for (const [L, n] of [[2, 1], [6, 2], [11, 4], [16, 6], [21, 9]]) if (row(L).pStaff !== n) bad('R11', `Lv ${L}: Prestige staff ${row(L).pStaff}, not ${n}`, 'PRESTIGE_STAFF');
+  // R13: WP is shown x10; 1 WP = 10 gold
+  if (T.POINTS_PER_WP !== 10 || T.WP_TO_GOLD !== 10 || W('morale.pointsPerWp') !== 10 || W('prestige.buildingPerW') !== 10 || C.P.base.wpToGold !== 10) bad('R13', 'Morale, Prestige or gold is not 10 a WP', 'POINTS_PER_WP, WP_TO_GOLD');
+  // R14, R15: the tier anchors
+  if (!eqJ(T.TIER_PEAK, [6, 11, 16, 21]) || !eqJ(T.TIER_START, [1, 7, 12, 17])) bad('R14', 'the tier peaks or starts moved', 'TIER_PEAK, TIER_START');
+  if (!eqJ(T.TIER_MID, [3, 9, 14, 19])) bad('R15', 'the tier middles moved', 'TIER_MID');
+  D.priceWp.forEach((x, i) => { const r = row(T.TIER_MID[i]); if (!near(x, r.progress / T.PURCHASES[i])) bad('R15', `T${i + 1}: the price ${r2(x)} is not the Lv ${r.L} progress / its purchases`, 'derive.mjs prices'); });
+  D.items.tierWp.forEach((x, i) => { if (!near(x, r2(T.ITEM_WP[i] * P(T.TIER_MID[i])), 1e-2)) bad('R15', `T${i + 1}: a battle item's value ${x} is not read at Lv ${T.TIER_MID[i]}`, 'ITEM_WP'); });
+  // R16, R17: the Effectiveness row and its sources
+  const EF = { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 };
+  for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
+  T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(lerp(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${lerp(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.2, 0], 21: [0.3, 1.35, 0.45, 0.4] };
+  for (const [L, v] of Object.entries(SRC)) if (!eqJ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].map(x => r2(lerp(x, +L))), v)) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
+  // R18: toggles
+  if (!eqJ(T.TOGGLE_NET, [0.25, 0.35, 0.45]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 35 / 45%, shown twice', 'TOGGLE_NET, TOGGLE_SHOWN');
+  // R19: a toggle draws a good of its own tier (a lower tier's on a T2 toggle is fine)
+  for (const t of D.eff.toggles) if (t.goodTier != null && (t.goodTier > t.tier || (t.tier >= 3 && t.goodTier !== t.tier))) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
+  // R20: gold levels
+  if (lerp(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 4 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, four by Lv 21', 'GOLD_LEVELS');
+  // R21: the split has no trait source
+  for (const s of D.eff.split) if (Object.keys(s).some(k => /trait/i.test(k))) bad('R21', `Lv ${s.L}: a trait in the split`, 'derive.mjs');
+  // R22: 4★ workers carry skill = level to Lv 16-17; Lv 21 needs 5★
+  { const cap = st => C.P.roster.starCap.perStar * st + C.P.roster.starCap.plus; if (!(cap(4) >= 16 && cap(4) < 21 && cap(5) >= 21)) bad('R22', `a 4★ skill caps at ${cap(4)}, a 5★ at ${cap(5)}`, 'roster.starCap'); }
+  // R23: Lv 1 no progression, eased at Lv 2
+  if (row(1).gap !== 0 || !(row(2).gap > 0)) bad('R23', 'Lv 1 has progression, or Lv 2 none', 'the Lv 2 row');
+  // R24: a surplus under 0 only at Lv 1-2; from the written opening no good and no gold goes under 0 on the T1 ledgers
+  for (const r of D.rows) if (r.L > 2 && (r.surplus ?? 0) < -1e-6) bad('R24', `Lv ${r.L}: surplus ${r2(r.surplus)} WP under 0`, 'X1 (the Lv 3 row) or the T1 walkthrough');
+  if (D.ledgerCheck.stockLo < -0.01 || D.ledgerCheck.goldLo < -0.5) bad('R24', `the T1 ledger from the written opening goes to ${r2(D.ledgerCheck.stockLo)} WP of a good, ${Math.round(D.ledgerCheck.goldLo)} gold`, 'the opening');
+  // R25: no herbs and no linen at the start; the stall only once the Market stands
+  if (D.start.stock.herbs || D.start.stock.linen) bad('R25', 'the opening holds herbs or linen', 'OPENING_OUT');
+  for (const r of D.rows) if (r.stallGoods > 1e-9 && r.L < T.WALK_MARKET) bad('R25', `Lv ${r.L}: goods bought at the stall before the Market stands (Lv ${T.WALK_MARKET})`, 'WALK_MARKET');
+  for (const w of D.walk) if (w.L < T.WALK_MARKET && Object.values(w.ledger.buy ?? {}).some(x => x > 1e-9)) bad('R25', `Lv ${w.L}: the ledger buys at the stall before the Market stands`, 'WALK_MARKET');
+  // R26: starting wood
+  if (D.start.stock.wood !== Math.max(T.START_WOOD, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${T.START_WOOD}, the derived)`, 'START_WOOD');
+  // R27: the no-linen path is computed on the walkthrough (its viability by another way is the player's: shown, not checked)
+  for (const w of D.walk) if (!Number.isFinite(w.noLinen)) bad('R27', `Lv ${w.L}: the no-linen column is not computed`, 'derive.mjs walk');
+  // R28: Lv 1-3 weeks
+  if (!eqJ(T.LEVEL_WEEKS, { 1: 1, 2: 2, 3: 4 }) || !eqJ(D.weeks.slice(0, 3), [1, 2, 4])) bad('R28', `Lv 1-3 take ${D.weeks.slice(0, 3).join(' / ')} weeks`, 'LEVEL_WEEKS');
+  // R29: gold always has a use: every walkthrough level buys, and T4 has its gold levels
+  for (const w of [...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]]) if (w.L < T.MAX_LEVEL && !(w.buys > 0)) bad('R29', `Lv ${w.L}: nothing bought`, 'the walkthrough');
+  // R30, R31: X1 at the Lv 3 row with the squad in; X_t
+  { const r = row(T.TIER_MID[0]), x1 = (r.mGoodsRow - r.dM) / r.m / mo.drawnAtMid;
+    if (mo.drawnAtMid !== 4 || !near(mo.inc[0], x1)) bad('R30', `X1 ${r2(mo.inc[0])}, the rule's ${r2(x1)} (the Lv 3 row's Morale goods a merc / ${mo.drawnAtMid})`, 'the Lv 3 row');
+    mo.inc.forEach((x, i) => { if (!near(x, mo.inc[0] * P(T.TIER_MID[i]) / P(T.TIER_MID[0])) || (i && x < mo.inc[i - 1])) bad('R31', `X${i + 1} ${r2(x)} is not X1 x P(mid) / P(Lv 3)`, 'the item sizes'); }); }
+  // R32: the engine draws each spending level's whole size
+  if (!eqJ(W('morale.levelWp'), mo.inc.map(x => Math.round(x * 1000) / 1000))) bad('R32', 'morale.levelWp is not the item sizes', 'balance-apply');
+  // R33: a tier's options count every lower good once (raised to it) and its own
+  mo.options.forEach((o, i) => { const own = mo.options.slice(0, i + 1).reduce((a, x) => a + x.own, 0); if (o.goods !== own) bad('R33', `T${i + 1}: ${o.goods} goods options, the tiers' own sum to ${own}`, 'derive.mjs options'); });
+  // R34: what a merc gets past T1 reads the Morale goods with the squad in
+  for (const r of D.rows) if (r.tier > 1 && r.L !== T.TIER_START[1] && !near(mo.gets[r.L - 1], r.staffMerc + r.goodsMerc * mo.cover[r.L - 1] - mo.unmetAt[r.L - 1])) bad('R34', `Lv ${r.L}: a merc's Morale is not the row's`, 'derive.mjs gets');
+  // R35: the progress and the quest surplus only rise (flat at the cap)
+  for (let L = 2; L <= T.MAX_LEVEL; L++) { const a = row(L - 1), b = row(L);
+    if (b.progress < a.progress - 1e-9) bad('R35', `Lv ${L}: the progress ${r2(b.progress)} falls under Lv ${L - 1}'s ${r2(a.progress)}`, 'the quest rows');
+    if (b.wq.expected < a.wq.expected - 1e-9) bad('R35', `Lv ${L}: the quest surplus ${r2(b.wq.expected)} falls under Lv ${L - 1}'s`, 'the quest rows'); }
+  // R37 (also derive.mjs): the thrall's U has the squad's goods in
+  for (const r of D.rows) if (!near(th.U[r.L - 1], r.goodsMerc + r.staffMerc)) bad('R37', `Lv ${r.L}: a thrall's U is not the merc's Morale goods and service`, 'derive.mjs thralls');
+  if (T.THRALL_UPKEEP_SHARE !== 0.75 || T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 3/4 and 1 : 4', 'THRALL_UPKEEP_SHARE');
+  // R38: the dread items, the mercs' formula
+  th.inc.forEach((x, i) => { if (!near(x, (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R38', `Y${i + 1} is not the mercs' formula`, 'the dread sizes'); });
+  // R39: Defiance and Control
+  if (W('captives.controlPerWp') !== 4) bad('R39', 'Control is not 4 x the masters\' WP', 'THRALLS_PER_MASTER');
+  // R42: the quest budget
+  for (const d of Object.keys(T.QUEST)) for (const L of [3, 9, 14, 19]) { const q = quest(d, L), want = (q.n * P(q.Lc) + T.QUEST[d].pack.reduce((a, t) => a + T.ITEM_WP[t - 1] * P(q.Lc), 0) / ARSENAL_E(q.Lc)) * T.QUEST[d].mult;
+    if (!near(q.budget, want)) bad('R42', `${d} at Lv ${L}: budget ${r2(q.budget)}, the formula ${r2(want)}`, 'quest()'); }
+  if (!eqJ(Object.values(T.QUEST).map(q => q.mult), [1.75, 2, 2.25, 2.5]) || !eqJ(Object.values(T.QUEST).map(q => q.pack), [[], [1], [1, 1, 3], [1, 3, 4]])) bad('R42', 'the quest table moved', 'QUEST');
+  // R43: battle items
+  if (!eqJ(T.ITEM_WP.map(x => r2(x)), [0.33, 0.33, 1.3, 4.2])) bad('R43', 'ITEM_WP moved', 'ITEM_WP');
+  // R44: one quest a week, from what the company can pack for
+  for (const r of D.rows) { const ok = Object.keys(T.QUEST).filter(d => tierOf(r.L) >= T.QUEST[d].from && (d !== 'medium' || r.L >= T.WALK_MEDIUM));
+    if (!ok.includes(r.wq.d) || ok.some(d => quest(d, r.L).expected > r.wq.expected + 1e-9)) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} is not the best the company can pack for`, 'weeklyQuest'); }
+  // R45: the surplus over the 1x part, in whatever form
+  for (const r of D.rows) { const q = r.wq, want = q.payF * (q.budget * q.share + q.loot.gold) + q.dropF * (q.loot.goods + q.loot.kind) - q.budget / q.mult;
+    if (!near(q.expected, want)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)} is not its pay over budget / multiplier (${r2(want)})`, 'quest()'); }
+  // R46 (also derive.mjs): side incomes ½ the surplus from the office
+  for (const r of D.rows) if (!near(r.side, r.L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, r.wq.expected) : 0)) bad('R46', `Lv ${r.L}: side incomes ${r2(r.side)}`, 'SIDE_PEG');
+  if (T.SIDE_PEG !== 0.5) bad('R46', `SIDE_PEG ${T.SIDE_PEG}`, 'SIDE_PEG');
+  // R47: progress = the surplus + side incomes as the purchases spend them (the stall's markup only on the goods part past the pull's goods)
+  for (const r of D.rows) { const want = r.wq.goldPart + r.side + r.qGot + r.wq.kind - r.stallOverhead;
+    if (!near(r.progress, want, 1e-6)) bad('R47', `Lv ${r.L}: progress ${r2(r.progress)}, the surplus + side incomes ${r2(want)}`, 'keyRow'); }
+  // R48: the progress share does not drop (the designer: "should not drop, ideally should remain roughly the same")
+  { const sh = D.rows.map(r => r.progress / r.company), drops = D.rows.filter((r, i) => i && sh[i] < sh[i - 1] - 1e-9).map(r => r.L);
+    if (drops.length) bad('R48', `the progress share falls at Lv ${drops.join(', ')} (${T.TIER_MID.map(L => `Lv ${L} ${Math.round(sh[L - 1] * 100)}%`).join(', ')}; T1 ${Math.round(sh[1] * 100)}% at Lv 2 to ${Math.round(sh[5] * 100)}% at Lv 6, T2 ${Math.round(sh[6] * 100)}% to ${Math.round(sh[10] * 100)}%): one quest a week by a squad of 2-3 against a company of 4 to 34 (section 6)`, 'a question for the designer'); }
+  // R49: purchases a week and one price a tier, goods inside
+  if (!eqJ(T.PURCHASES, [2, 1.5, 1, 0.5])) bad('R49', 'PURCHASES moved', 'PURCHASES');
+  D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
+  // R50: Lv 20 the grind, Lv 21 the cap
+  if (!near(D.weeks[T.SOFT_CAP - 1], D.pace[T.SOFT_CAP - 1] * T.GRIND) || D.weeks[T.MAX_LEVEL - 1] !== 0 || T.SOFT_CAP !== 20) bad('R50', 'the soft cap or the grind moved', 'SOFT_CAP, GRIND');
+  // R52: a purchase is counted no earlier than its building's tier
+  { const bt = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1])); for (const b of D.buys) if (bt[b.building] && b.tier < bt[b.building]) bad('R52', `${b.building}'s ${b.what} counted at T${b.tier}`, 'derive.mjs buys'); }
+  // R53: the office's offers from the peg
+  D.office.forEach(o => { if (!near(o.S, o.side / T.OFFERS[o.tier - 1])) bad('R53', `T${o.tier}: an offer's S is not the side incomes / the offers`, 'derive.mjs office'); });
+  // R54: captive requests' multipliers
+  if (!eqJ(C.P.broker?.mult, { easy: 1.75, medium: 2, hard: 3, nightmare: 4 })) bad('R54', 'the Broker\'s Hall multipliers moved', 'P.broker.mult');
+  // R56: the flat gold share
+  if (!eqJ(W('loot.questGold'), T.COIN_SHARE) || !eqJ(T.COIN_SHARE, { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 })) bad('R56', 'questGold is not 70 / 60 / 50 / 40%', 'COIN_SHARE');
+  // R57: two non-gold draws
+  if (C.P.loot.draws !== 2) bad('R57', `P.loot.draws ${C.P.loot.draws}`, 'P.loot.draws');
+  // R58: the odds by word (in %, Common .. Mythic), each named word within 0.5 points
+  { const want = { easy: { 0: 90, 1: 10, 2: 0 }, medium: { 2: 10, 3: 1 }, hard: { 3: 5, 4: 1 }, nightmare: { 3: 10, 4: 3, 5: 0.1 } }, od = C.P.loot.odds;
+    for (const [d, ws] of Object.entries(want)) { const tot = od[d].reduce((a, x) => a + x, 0); for (const [w, x] of Object.entries(ws)) if (Math.abs((100 * od[d][w]) / tot - x) > 0.5) bad('R58', `${d}: word ${w} at ${r2((100 * od[d][w]) / tot)}%, the designer's ${x}%`, 'P.loot.odds'); } }
+  // R59: the base odds
+  { const b = C.P.loot.base, tot = b.reduce((a, x) => a + x, 0), w = ts => (100 * ts.reduce((a, t) => a + b[t], 0)) / tot;
+    if (Math.abs(w([4, 5]) - 10) > 0.5 || Math.abs(w([6, 7]) - 2) > 0.5) bad('R59', `the base odds: Rare ${r2(w([4, 5]))}%, Epic ${r2(w([6, 7]))}%`, 'P.loot.base'); }
+  // R60: easy pays mostly gold and goods (in kind under 5% of its pay) at Lv 1-11
+  for (let L = 1; L <= 11; L++) { const q = quest('easy', L), kind = q.kind / Math.max(1e-9, q.paid); if (kind > 0.05) bad('R60', `easy at Lv ${L}: ${Math.round(kind * 100)}% in kind`, 'the loot table'); }
+  // R61: a box in at most BOX_SHARE of a difficulty's quests at any level the board deals it
+  for (const x of lo.boxOver) bad('R61', `${x.d} at Lv ${x.L}: a box in ${Math.round(x.rate * 100)}% of its quests (${Math.round(x.forced * 100)}% where only a box fits the rarity drawn, whatever its weight; section 6)`, x.forced >= T.BOX_SHARE ? 'a question for the designer (the box as the only take-all row above Uncommon+)' : 'the box row\'s weight (the fit)');
+  // R62: the rows' prices
+  { const want = { gold: 1, goods: 0.8, recruit: 1, captive: 1, material: 1, box: 0.9 }; for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
+  // R63: the engine runs the fitted weights (the counts a game are the fit's)
+  { const wr = W('loot.ticketWeights'), cur = C.P.loot.ticketWeights; for (const k of ['recruit', 'captive', 'material', 'box']) if (!near(cur?.[k] ?? -1, wr[k], 0.03)) bad('R63', `params.ts runs the ${k} weight ${cur?.[k]}, the fit ${wr[k]}: the engine deals other counts than the paper's ${r2(lo.game.rec)} / ${r2(lo.game.cap)} / ${r2(lo.game.mat)}`, 'balance-apply'); }
+  // R64: the drops a loss keeps (one on the boss node, banked only on a win)
+  for (const r of D.rows) { const q = r.wq; if (q.dropF > q.payF + 1e-9 || q.dropF < q.odds - 1e-9) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} outside [odds ${q.odds}, the gold's ${r2(q.payF)}]`, 'quest()'); }
+  // R65: the leans
+  if (C.P.loot.leanMult !== 3 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 3 (5)', 'P.loot.leanMult');
+  // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1, a Skill XP item x5
+  { const il = C.P.loot.itemLevel, min = k => Math.min(...Object.entries(il).filter(([f]) => f.startsWith(k)).flatMap(([, r]) => Object.values(r)));
+    if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpMult !== 5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')} x${C.P.loot.skillXpMult}`, 'P.loot.itemLevel'); }
+  // R67: a ticket's value by star
+  if (C.P.loot.ticketValue.base !== 10 || C.P.loot.ticketValue.perStar !== 22.5) bad('R67', 'a ticket is not 10 + 22.5 a star', 'P.loot.ticketValue');
+  // R70: the Inn's and the Captive Market's k at their whole Effectiveness
+  { const E = EFF(T.MAX_LEVEL) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, T.MAX_LEVEL), ir = W('roster.ticketIrPerWp') * BASE(T.MAX_LEVEL) * E;
+    if (Math.abs(ir - T.INN_IR_TOP) > 0.02 * T.INN_IR_TOP) bad('R70', `the Lv 21 Inn gives +${Math.round(ir * 100)}% (k ${W('roster.ticketIrPerWp')} x ${BASE(T.MAX_LEVEL)} x E ${r2(E)}), the designer's +${T.INN_IR_TOP * 100}%`, 'INN_IR_TOP'); }
+  // R72 (also derive.mjs): the anchors
+  if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } }) || D.eff.relicSlotsOpen !== 2) bad('R72', 'the relic anchors or the slots\' tier moved', 'RELIC_ANCHORS');
+  // R74: the Forge
+  if ((C.buildings.find(b => b.name === 'Forge')?.buildTier ?? 1) !== 2 || C.P.relic.forgeUpgradeValue !== 0.1) bad('R74', 'the Forge is not tier 2 with +10% upgrades', 'the Forge');
+  // R75: the Value bands; 5★ extremely hard (the mean Lv 21 Material at most 4★)
+  { const nm = quest('nightmare', T.MAX_LEVEL), want = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD * nm.coin)];
+    if (!eqJ(W('relic.valueRows'), want)) bad('R75', `the Value bands ${JSON.stringify(W('relic.valueRows'))}, the rule's ${JSON.stringify(want)}`, 'balance-apply');
+    if (D.relicValue(T.MAX_LEVEL).star > 4) bad('R75', `the mean Lv 21 Material is ${D.relicValue(T.MAX_LEVEL).star}★`, 'the 5★ band'); }
+  // R76: an outside Material is the easy card's loot part (the paper's; the engine's roster/value outsideValue and tickets.ts read the same, unit tests)
+  { const v = D.relicValue(11); if (!v.fromLoot && !near(v.raw, Math.round(quest('easy', 11).budget * T.WP_TO_GOLD * (1 - T.COIN_SHARE.easy)), 1e-3)) bad('R76', 'an outside Material is not 1 - 70% of the easy reward', 'relicValue'); }
+  // R77: the manpower limit 5 -> 8 by Lv 4
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 8 }) || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 8) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
+  // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
+  if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
+  // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself
+  for (const w of D.walk) { const L = w.L, t1 = row(L).wq.t1 ?? {}; for (const g of Object.keys(w.ledger.quest)) if (!near(w.ledger.quest[g], t1[g] ?? 0)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.quest[g])} ${g}, the pull deals ${r2(t1[g] ?? 0)}`, 'the opening ledger'); }
+  // R81: the markup and a Supply's pay
+  if (!eqJ(T.GOODS_MARKUP, [1.5, 2, 3, 4]) || !eqJ(D.supplyMult, T.GOODS_MARKUP.map(m => (1 + m) / 2))) bad('R81', 'the markup or a Supply\'s pay moved', 'GOODS_MARKUP');
+  // R82: the blocking prices
+  if (W('base.tile.goldBase') !== 10 || W('base.tile.goldStep') !== 1 || !eqJ(W('base.slotCopyTiers'), [1, 1, 1, 2, 2, 3, 3, 4, 4])) bad('R82', 'a tile is not 10 + 1 a tile, or the slot copies are not T1 T1 T1 T2 T2 T3 T3 T4 T4', 'TILE_STEP_GOLD');
+  // D-1100 point 21 (the rule after R83, "R84"): goods of tier T once the source's level is in tier T - 1
+  for (const L of LEVELS) if (lootUnlocks(L).goodsMax !== Math.min(4, tierOf(L) + 1)) bad('R84', `Lv ${L}: a pull deals goods to tier ${lootUnlocks(L).goodsMax}, the rule's ${Math.min(4, tierOf(L) + 1)}`, 'lootUnlocks');
+}

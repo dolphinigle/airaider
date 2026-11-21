@@ -53,6 +53,11 @@ On the document's open questions, the designer, verbatim (2026-11-22): "(2) huh 
 18. **The 11-17 lessons the designer called "meh" are notes, not checked rules** (the consumable counts a game, the raise-to-4★ supply, home goods as the norm, the soft push). The designer, verbatim (2026-11-22, on the 11-17 lessons report): "the rest are kinda meh you can just clean them up etc".
 19. **Claude's (derivations, not the designer's):** the company's production counts the Morale staff at the Effectiveness they work at (the row's less the toggles', R12), so a row's sum check counts them there; a Material Unknown made outside loot is worth the easy quest's loot part, 1 − 70% of its reward (the same formula as before, under point 1's flat split).
 
+On the last two open questions, the designer, verbatim (2026-11-22): "(2) no should wait. -- target completeness: i mean its should e the same right? there is a % on each levela s a ROUGH GUIDELINE? any others i need to answer"
+
+20. **Target completeness is a rough guideline, not an input**: the walkthrough sets each level's Morale (what a merc has turned on), and the share of a tier's Morale things that implies is shown by tier as a guideline; it should come out about the same as the designer's %.
+21. **Tier-3 goods wait for T2**: a pull deals goods of tier T once the company is in tier T − 1 (T2 goods from Lv 1, T3 from Lv 7, T4 from Lv 12), by the source's level; replaces D-1099 point 7's "once the base's top building tier is T − 1" for goods.
+
 ## Consequences
 
 - Built in the engine and the paper (`tools/balance/`); the paper redo of the key rows is E-0383.
