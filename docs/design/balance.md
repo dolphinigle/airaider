@@ -55,7 +55,7 @@ Each in the designer's words, with how a balancer breaks it.
    - The designer: "morale to level should be computed from the table. why do you even ask this? - same for prestige rungs, etc." and "no proposing target to me isnt the way to balance. instead, its what you should do." (2026-11-18).
    - Broken by: asking for Morale thresholds, rung prices or thrall counts. (A number with no method at all is a design question, and is asked: section 1.)
 4. **Pen and paper, no benching.**
-   - The designer: "I ALREADY SAID MULTIPLE TIMES AUTO PLAYER IS NOT HOW YOU BALANCE THE GAME. you balance the game by pen and paper." (E-0380, D-1087); "THE CORE MISTAKE IS AI IS BENCHING. no benching until numbers are confident. THIS IS THE CORE ISSUE." (2026-11-19); "rmb no benching, all pen and paper, then once done u let me know to play and then you can bench a bit while i play" (2026-11-22).
+   - The designer: "I ALREADY SAID MULTIPLE TIMES AUTO PLAYER IS NOT HOW YOU BALANCE THE GAME. you balance the game by pen and paper." (E-0380, D-1087); "THE CORE MISTAKE IS AI IS BENCHING. no benching until numbers are confident. THIS IS THE CORE ISSUE." (2026-11-19); "rmb no benching, all pen and paper, then once done u let me know to play and then you can bench a bit while i play" (D-1100 point 15).
    - Broken by: bench variants or seed runs to find a number (four variants in 40 minutes before the walkthrough; six seeds × 30 weeks in E-0380). A text-UI or auto-player run is benching too.
 5. **Reproduce a failure on paper first.** A failure in play is first reproduced in the paper walkthrough or the table; if the paper cannot reproduce it, the paper is missing something.
    - The designer: "if benching found it not playalbe, the fix is to go back to MATHING and REPRODUCE it in the mathing process. for this case, for example, i WOULD IN PEN AND PAPER simualte what a starting scenario is like: first 3 mercs at level 1 struggling. Then we build library and mess hall, unlocking level 2." (2026-11-19); "playtest is for smoothing out rough edges and checing if the math formula works. if playtest encounter big issue should figure out wher ein the math broke (eg missing formula  vairable) and fix it" (2026-11-18).
@@ -77,6 +77,9 @@ Each in the designer's words, with how a balancer breaks it.
 11. **A derivation is labelled derived, never "the designer's ruling".**
     - The designer: "D-1045 is not "my ruling" its DERIVATION from the table?????" (2026-11-19).
     - Broken by: citing a number the table computes as the designer's call. In the rules below, "Claude's" marks a reading or a choice the designer has not ruled.
+12. **The jump levels guide, then smooth.** A level-by-level number is set at Lv 1 / 6 / 11 / 16 / 21 first, the jump levels where a tier ends and the next opens (T1 is 1-6, T2 6-11, …), and then smoothed over the levels between. A per-tier single number (a tier's price, an item's size) is read at the tier's middle row, Lv 3 / 9 / 14 / 19 (R15).
+    - The designer: "the rule is we use 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels. this is because theyre the "jump" levels, i.e., 1-6 is T1, 6-11 is T2, etc." (D-1100 point 16).
+    - Broken by: anchoring a level-by-level number on a level inside a tier (pass 1's Prestige "at the tier's tightest level").
 
 ## 3. The rules
 
@@ -84,11 +87,11 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 
 ### 3.1 The Core Balancing Table rows
 
-**R1. Production is every merc's WP, whatever the merc does, the squad's included.** A week the squad does not quest, it works the production buildings.
+**R1. Production is every merc's WP, whatever the merc does, the squad's included.** A week the squad does not quest, it works the production buildings. The Morale staff count at the Effectiveness they work at, the row's less the toggles' share (R12; Claude's derivation, D-1100 point 19).
 - Designer: "it doesnt matter for balancing at all. When balancing, all we care is a weekly input/output as principle. the production is merc WP all summed up. doesnt matter what the merc does, quest etc." (2026-11-18); "its by NOT doing quest for that week and assigning the quest doers to production buidigns? gold and quests are mainly for PROGRESS." (D-1100 point 10).
 - **Reads:** every row: production = manpower × merc WP.
-- **Check:** `sum` (consumption against manpower × merc WP).
-- **Status:** BROKEN (E-0383): since E-0380 the rows leave the squad's WP out: Lv 1 3 of 4 WP, Lv 3 6.1 of 10.3, Lv 21 1,055.5 of 1,271.6 (of the 216 WP missing at Lv 21, 112 is the squad's and 104 the Morale staff's toggle share, R12).
+- **Check:** `sum` (consumption against production: (manpower − Morale staff) × merc WP + Morale staff × base WP × (1 + E − the toggles' share)).
+- **Status:** BROKEN (E-0383): since E-0380 the rows leave the squad's WP out: Lv 1 3 of 4 WP, Lv 3 6.1 of 10.3, Lv 21 1,055.5 of 1,271.6. Of the 216 WP the check flags at Lv 21, 112 is the squad's; the other 104 is the Morale staff at E − toggles, which the check must count there (it is not missing).
 
 **R2. A merc's WP = (1 + 0.5 × (L − 1)) × (1 + the row's target Effectiveness).** Lv 1 is fixed at 1 WP and 0%.
 - Designer: "base WP is 1, each additional level adds 0.5?" (D-1051); "this "merc WP" already includes the target effectiveness" (2026-11-18).
@@ -108,7 +111,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `shares`, but it divides by consumption, which is itself Morale + Prestige, so it cannot fail (audit A miss 3); it must divide by production.
 - **Status:** BROKEN (E-0383): no decay column is shown (Lv 3 reads 65 + 33 + 0 = 98%), and the check cannot fail.
 
-**R5. Decay is a share of every row: the average rate, taken 1% from Morale and 1% from Prestige** (the even split of the average is Claude's reading of the designer's example).
+**R5. Decay is a share of every row: half the average decay rate comes from Morale and half from Prestige** (Claude's reading of the designer's "1% from morale 1% frmo prestige", whose example was 2% decay).
 - Designer: "pls compute AVERAGE decay, including appropriate warehouse upgrades there. average the perishable/non perishables." / "decay is PERCENTAGE right? just put the asme percentage as decay in table." (E-0380, D-1087 point 3); "it comes from both? 1% from morale 1% frmo prestige???" (D-1100 point 13).
 - **Reads:** every row: (the goods rate + the perishable rate) / 2 ÷ the Warehouse's Effectiveness.
 - **Check:** not yet checked.
@@ -150,14 +153,14 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `places`.
 - **Status:** holds.
 
-**R12. Morale (and Captive) buildings have no toggles;** they run at the row's Effectiveness less the toggles' share, and their staff's Morale WP is read there. Prestige buildings run the full row; the Arsenal and the Forge keep their own Effectiveness.
-- Designer: "morale buildings should not have toggles, and instead, just calc their mathing accordingly. this is fine because morale is basically "independent" of other maths." (2026-11-19).
+**R12. Morale (and Captive) buildings have no toggles;** they run at the row's Effectiveness less the toggles' share, their staff's Morale WP is read there, and production counts their staff there (R1; Claude's, D-1100 point 19). The exceptions keep their toggles: the Captive Market and the Torture Chamber (D-1068). Prestige buildings run the full row; the Arsenal and the Forge keep their own Effectiveness.
+- Designer: "morale buildings should not have toggles, and instead, just calc their mathing accordingly. this is fine because morale is basically "independent" of other maths." (2026-11-18T17:29).
 - **Reads:** every row's "Morale buildings' Effectiveness" (10 / 25 / 50 / 105% at Lv 6 / 11 / 16 / 21).
 - **Check:** not yet checked.
-- **Status:** holds; whether production counts these staff at the lower Effectiveness is open (section 6).
+- **Status:** holds.
 
 **R13. Morale and Prestige ARE WP; only gold has a rate.** Shown ×10 like gold: 1 WP = 10 gold = 10 Morale = 10 Prestige; the engine stores the shown numbers.
-- Designer: "are you dumb? didnt we go through this? morale is WP. it doesnt matter if its from staff directly or from goods, which is also WP from goods who are made by staff???" (2026-11-19); "a key tunable is that you must decide what is the conversion rate from WP -> gold. 10? 100?" (2026-11-18; 10, Claude's).
+- Designer: "are you dumb? didnt we go through this? morale is WP. it doesnt matter if its from staff directly or from goods, which is also WP from goods who are made by staff???" (2026-11-18T17:05); "a key tunable is that you must decide what is the conversion rate from WP -> gold. 10? 100?" (2026-11-18; 10 a WP accepted by the designer as a starting point, 2026-11-19: `WP_TO_GOLD` is the designer's).
 - **Reads:** `POINTS_PER_WP`, `WP_TO_GOLD`.
 - **Check:** not yet checked.
 - **Status:** holds.
@@ -171,16 +174,16 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Status:** holds.
 
 **R15. The middle-level anchor: a per-tier number is read at the tier's middle row, Lv 3 / 9 / 14 / 19** (a tier's one price, an item's size, a battle item's value).
-- Designer: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3." (2026-11-18); "didnt we mention we are balancing on the AVERAGE? i.e., T1 is 1-6, and use level 3 numbers, etc???" (2026-11-22, E-0383).
+- Designer: "i think you should derive it at the middle. for example, T1 is level 1-5 right? so pick elvel 3." (2026-11-18); "didnt we mention we are balancing on the AVERAGE? i.e., T1 is 1-6, and use level 3 numbers, etc???" (the designer, 2026-11-22: E-0383's README, "Question").
 - **Reads:** `TIER_MID`.
 - **Check:** not yet checked (E-0383's fix pass: each per-tier value equals its formula at `TIER_MID`).
 - **Status:** holds as a method; the Lv 3 row it reads is short (R1), so X1 is wrong (R30).
 
-**R16. Target Effectiveness 0 / 0 / 10 / 50 / 120 / 240% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between.** Lv 21 is 240% while the tier steps stop at 30% (no T5 step yet; Claude's, flagged, D-1079 point 3).
-- Designer: "(1) 6 target should be changed to 10 ... 16: eff should be increased to 120 ... 21: 250 target eff" (2026-11-18; 250 became 240 with D-1079's steps).
+**R16. Target Effectiveness 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21, linear between.**
+- Designer: "(1) 6 target should be changed to 10 ... 16: eff should be increased to 120 ... 21: 250 target eff" (2026-11-18); on D-1079's 240%: "fix it" (D-1100 point 17).
 - **Reads:** every row's Effectiveness (`EFF`).
 - **Check:** `split` (the sources sum to the target).
-- **Status:** holds.
+- **Status:** BROKEN (E-0383): the tunables still hold `EFF[21]` 2.4 and `GOLD_LEVELS[21]` 0.3; the fix pass moves them to 2.5 and 0.4. Until then the generated table and walkthrough rows show 240% at Lv 21.
 
 **R17. The target splits over named sources; a tier step is bought in the tier before its own.** By source, a typical production building at its tier's peak:
 
@@ -189,12 +192,12 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 | 6 | 10 | 10 | 0 | 0 | 0 |
 | 11 | 50 | 20 | 25 (one at 25) | 5 | 0 |
 | 16 | 120 | 30 | 70 (two at 35) | 20 | 0 |
-| 21 | 240 | 30 | 135 (three at 45) | 45 | 30 |
+| 21 | 250 | 30 | 135 (three at 45) | 45 | 40 (four levels; Claude's, D-1100 point 17) |
 
 - Designer: "11: 20 from tier steps, 25 from toggles, 5 from relics (just combine both relics). 16: eff should be increased to 120. 30 from tier steps, 70 from toggles, 20 from relics (both merc and room)" (2026-11-18); "so at T6, you should be doing all the T1 stuffs PLUS UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16" (D-1079). The T2 step is a T1 purchase at the T1 price; Fittings is removed (D-1079 point 2).
 - **Reads:** the tier peaks (`STEPS`, `TOGGLES`, `RELICS`, `GOLD_LEVELS`).
 - **Check:** `split`; that `STEPS` equals the steps bought by each peak: not yet checked.
-- **Status:** holds.
+- **Status:** BROKEN (E-0383): `GOLD_LEVELS[21]` is still 0.3 against the row's 40 (R16).
 
 **R18. A row's target counts net Effectiveness; a toggle shows twice its net and draws goods worth its net × the building's base WP.** One toggle a tier from T2, raised a step each tier: net 25 / 35 / 45%. Its upgrade is a −/+ spending level, each step behind an upgrade (D-1023).
 - Designer: "it hsould be based on WP only right? os for example, say we want a toggle to add 25% EFFECTIVE effectiveness. then we can make the tooltip say: "+50% effectiveness, and the cost is wp proporpitonal to 25% of the building WP?" (D-1024); "toggle inputs, for example, are NOT consumptions. they are just effectiveness boost" (2026-11-18).
@@ -208,7 +211,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not yet checked.
 - **Status:** holds (every T3 and T4 toggle draws its own tier's good).
 
-**R20. Gold levels open only in T4, +10% each, each next ×1.5 in gold;** off production a level also holds Prestige (one system, D-1018).
+**R20. Gold levels open only in T4, +10% each, each next ×1.5 in gold;** off production a level also holds Prestige (one system, D-1018). Four levels by Lv 21 (40%: they give the 10 points the tier steps no longer give; Claude's, D-1100 point 17).
 - Designer: "(1) gold levels should only appear in T4." (2026-11-18); "gold upgrades should be +10% each." (D-1023).
 - **Reads:** `GOLD_LEVELS`, `GOLD_LEVEL_PCT`, `GOLD_LEVEL_GROWTH`.
 - **Check:** not yet checked.
@@ -221,7 +224,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Status:** holds.
 
 **R22. The worker star goal is 4★; the table keeps Job skill = the merc's level.** 4★ workers (cap Lv 17) carry a base to Lv 16-17; going on to Lv 21 needs 5★ workers, and finding them is the endgame.
-- Designer: "the key table is fine. the goal is 4* worker, pls update. so that reaching level 16-17, then trying to get to 21 is part of the "endgame"." (D-1100 point 7); "yes so midgame/late you need to find better workers is part of the design" (D-0951).
+- Designer: "the key table is fine. the goal is 4* worker, pls update. so that reaching level 16-17, then trying to get to 21 is part of the "endgame"." (D-1100 point 7); "yes so midgame/late you need to find better workers is part of the design" (D-0937).
 - **Reads:** Lv 16-17 (the star cap, D-0298: 4 levels a star + 1).
 - **Check:** not yet checked (printed in the indicators' "Left open").
 - **Status:** holds.
@@ -246,10 +249,10 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `opening` (herbs or linen short with no stock).
 - **Status:** BROKEN (E-0383): the T1 walkthrough buys at the stall from Lv 2 (0.6 / 0.8 WP at Lv 2 / 3) though the Market is not in `WALK_ORDER` (audit A miss 5).
 
-**R26. Starting wood is at least 10;** the other starting goods as derived.
+**R26. Starting wood is about 10** (10, or the derived value if it is higher); the other starting goods as derived.
 - Designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i suggest starting with 10 wood as starting point." (D-1100 point 5).
 - **Reads:** the opening's starting stock.
-- **Check:** not yet checked (E-0383's fix pass: `start.stock.wood` ≥ 10).
+- **Check:** not yet checked (E-0383's fix pass: the starting wood = 10, or the derived value if higher).
 - **Status:** BROKEN (E-0383): `params.ts` has 4.44 wood, and a hand edit would be overwritten by the next apply (audit B miss 3).
 
 **R27. A path a player can skip stays viable;** the paper models the standard path.
@@ -273,7 +276,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 ### 3.4 Morale and items
 
 **R30. The T1 item X1 = the Lv 3 row's Morale goods a merc ÷ the basic needs drawn there (4), with the squad's WP in: about 0.40 WP.**
-- Designer: "you can do the level 3 anchor, i think its fine." (D-1052); D-1100 point 10 restores D-1053's X1 ("the Lv 3 row with the squad in, about 0.40").
+- Designer: "you can do the level 3 anchor, i think its fine." (D-1052); "(1) why does gold become morale? but yes generally through market with markup, but i thought the main way isnt by converting gold. its by NOT doing quest for that week and assigning the quest doers to production buidigns? gold and quests are mainly for PROGRESS." (D-1100 point 10). The formula is D-1053's derivation (X1 over the needs drawn at Lv 3, with the squad in).
 - **Reads:** the Lv 3 row, the T1 middle: X1 × 4 × manpower = manpower × merc WP − Prestige − decay.
 - **Check:** not yet checked (E-0383's fix pass).
 - **Status:** BROKEN (E-0383): X1 is 0.20 (the Lv 3 row's Morale goods 0.80 a merc); the rule gives (10.25 − 2.05 − 0.12) / 5 / 4 = 0.404 (audit A).
@@ -336,9 +339,10 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 
 **R40. The Prestige a purchase holds = the tier peaks' Prestige ÷ the purchases bought in the tier.**
 - Designer: "for determining prestige cost, yea use the level 6, 11, 16, and 21 prestiges." / "and divide into the buildings etc." (2026-11-18).
-- **Reads:** Lv 6 / 11 / 16 / 21.
+- Designer: "the rule is we use 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels. this is because theyre the "jump" levels" (D-1100 point 16).
+- **Reads:** Lv 6 / 11 / 16 / 21, smoothed over the levels between.
 - **Check:** `prestige` (in use never over held on the walkthrough; a tier never holds less than the one below).
-- **Status:** BROKEN (E-0383, lessons 11-18 item 5): pass 1 replaced it with "what the tier's tightest level can hold" (T1 1 at its tightest, Lv 4), with no designer ruling; section 6.
+- **Status:** BROKEN (E-0383, lessons 11-18 item 5): pass 1 replaced it with "what the tier's tightest level can hold" (T1 1 at its tightest, Lv 4), Claude's, never ruled; back to the peaks (D-1100 point 16).
 
 **R41. The Prestige ladder is an outside bonus:** its prizes sit outside the progress and the quest budget; a rung lands about every 3 weeks at every level; the manpower the rungs give is the row's manpower at the level reached.
 - Designer: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks." (2026-11-18).
@@ -375,7 +379,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Status:** holds.
 
 **R45. A quest's surplus is its whole expected pay over its 1x part (the squad's WP and its pack: budget ÷ multiplier), in whatever form it is paid.**
-- Designer: "quest surplus is quest surplus isnt it, the drops doesnt matter???" (D-1058); D-1100 point 10: "progress = the quest's surplus over its 1x part (the squad's WP)".
+- Designer: "quest surplus is quest surplus isnt it, the drops doesnt matter???" (D-1058); "gold and quests are mainly for PROGRESS." (D-1100 point 10). "Over its 1x part" is D-1058's derivation.
 - **Reads:** every row's "Quest surplus expected".
 - **Check:** not yet checked.
 - **Status:** BROKEN (E-0383): the paper takes off only the pack: 7.98 / 25.4 / 115.7 / 319.7 WP at Lv 3 / 9 / 14 / 19 against the rule's 3.88 / 12.0 / 66.3 / 220.2 (audit A miss 1); fix it with R30, or the same WP is counted twice.
@@ -399,12 +403,12 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Status:** BROKEN (E-0383, lessons 11-18): 293% at Lv 2, 35% at Lv 11.
 
 **R49. Purchases a week are 2 / 1.5 / 1 / ½ in T1-T4; a purchase's total price (gold + goods) = the progress a week ÷ purchases a week at its tier's middle row, one price a tier.** The goods are inside the price (a third, Claude's).
-- Designer: "so you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week" in that table." / "ok try 2 / 1.5 / 1 / 0.5." / "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)" (2026-11-18/19, D-1054).
+- Designer: "so you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week" in that table." / "ok try 2 / 1.5 / 1 / 0.5." / "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)" (2026-11-18; "ok try …" 2026-11-19).
 - **Reads:** Lv 3 / 9 / 14 / 19; the prices block.
 - **Check:** not yet checked.
 - **Status:** BROKEN (E-0383): the method holds, but the prices read the inflated progress (R45): T1 5.6 WP should be about half.
 
-**R50. Weeks a level are derived from the purchases a level opens, never set; game length is not a target; the soft cap is 20 and Lv 21 is a grind** (twice Lv 20's weeks, Claude's).
+**R50. Weeks a level are derived from the purchases a level opens, never set, except Lv 1-3 (R28, D-1079 point 1); game length is not a target; the soft cap is 20 and Lv 21 is a grind** (twice Lv 20's weeks, Claude's).
 - Designer: "game length is fine", "longer better as long as progress i amde", "that was the old AI who set it. length of game ISNT a target." / "level soft cap should remain 20. 21 is achievable with grind" (D-1032).
 - **Reads:** the time block.
 - **Check:** not yet checked.
@@ -460,7 +464,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not yet checked (each word within 0.5 points of the quoted number).
 - **Status:** BROKEN (E-0383, low): nightmare Mythic is called 0.1% "kept", but it was 0.148% and D-1100's fill-in rule gives 0.177% (audit B miss 7).
 
-**R59. The base odds: Rare + Rare+ 10%, Epic + Epic+ 2%;** Common takes the rest. They serve the lootboxes and the Inn and the Captive Market.
+**R59. The base odds: Rare + Rare+ 10%, Epic + Epic+ 2%;** Common takes the rest. They serve the Prestige ladder's boxes (no source difficulty) and the Inn and the Captive Market.
 - Designer: "lower the base odds a bit so that E and E+ are 2%." / "and R and R+ are 10% (both combined btw)" (D-1100 point 4).
 - **Reads:** the base odds.
 - **Check:** not yet checked.
@@ -472,7 +476,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not yet checked (in-kind value under 5%).
 - **Status:** holds (in kind 0-2%).
 
-**R61. A lootbox is at most about 10% of rewards, and its contents draw at the source's difficulty odds** (an easy box stays Common or Uncommon). The box row's weight is fitted on paper so no difficulty deals a box in more than 10% of its quests at any level.
+**R61. A lootbox is at most about 10% of rewards, and its contents draw at the source's difficulty odds** (an easy box stays Common or Uncommon): a quest's or a request's box draws at its source's odds (Claude's reading of D-1100 point 14, flagged); a ladder box, with no source difficulty, at the base odds (R59). The box row's weight is fitted on paper so no difficulty deals a box in more than 10% of its quests at any level.
 - Designer: "(5) yes thats too much boxes??? boxs should appear as reward like 10% of the time or less." (D-1100 point 14); "i keep getting RARE lootboxes from easy. change easy so it can no longer drop rate, and just max at uncommon" (D-1100).
 - **Reads:** every difficulty at every level; the loot block's "Lootboxes a week".
 - **Check:** not yet checked.
@@ -496,7 +500,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not yet checked.
 - **Status:** BROKEN (E-0383): the paper pays the pull × the win share, overstating drops by up to 6% (medium), 14% (hard) and 22% (nightmare) (audit B miss 5).
 
-**R65. A lean triples its row's weight, a super lean (a T4 War Room upgrade) ×5;** a lean's ticket flood and coin shift are accepted.
+**R65. Every lean works the same: a leaned row weighs 3 plain rows of weight 1, 5 with the super lean (a T4 War Room upgrade), ticket rows included;** the fitted ticket weights do not shrink a lean (D-1099 point 22). A lean's ticket flood and coin shift are accepted.
 - Designer: "Lean should truple. A t4 upgrade give an option for super lean at 5x." / "Uea lean 3x and 5x good. Isnt that for all leans?" (D-1099 points 17, 22); "(2) its fine." (D-1099 point 27).
 - **Reads:** the loot table.
 - **Check:** not yet checked.
@@ -532,7 +536,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "ok looks good. but just smooth it out so the formula is just simple like WP * effectiveness * [fixed number] for the rarity." / "so lets aim for 300% at 21." (D-1099 points 14-15); "(3) fix it." (D-1100 point 12).
 - **Reads:** the Lv 21 row (`INN_IR_TOP`).
 - **Check:** not yet checked.
-- **Status:** BROKEN (E-0383): k = 0.26 assumes no toggles (E 1.05); the engine reads the full E (2.4), so +686% at Lv 21; the rule gives k = 3 / (11 × 2.4) = 0.114 (audit B miss 6).
+- **Status:** BROKEN (E-0383): k = 0.26 assumes no toggles (E 1.05); the engine reads the full E, so it gives +686% at Lv 21 (audit B miss 6). At Lv 21's full E of 2.5 (R16) the rule gives k = 3 / (11 × 2.5) ≈ 0.109.
 
 **R71. Deriving one system leaves the others alone:** a tunable that is independent stays independent.
 - Designer: "just to be clear: this does NOT change how long it is for mercs to level naturally right, that TUNABLE is independent from this right?" (2026-11-20, D-1094 point 30).
@@ -566,11 +570,11 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not yet checked (the mean Lv 21 Material star at most 4).
 - **Status:** BROKEN (E-0383): the 5★ band is still D-1099's 2,553 gold (the budget × the old coin share); under D-1100 the nightmare reward's gold is about 3,701, and the mean Lv 21 Material (3,207) is 5★ (audit B miss 1).
 
-**R76. A Material made outside loot has one value.**
-- Designer: none (an engine consistency rule).
+**R76. A Material made outside loot is worth the easy quest's loot part, 1 − 70% of its reward** (Claude's derivation, D-1100 point 19), in every place that prices one.
+- Designer: none (the formula follows D-1100 point 1's flat split).
 - **Reads:** the ladder's later relic prizes.
 - **Check:** not yet checked.
-- **Status:** BROKEN (E-0383, low): `tickets.ts` uses the easy reward ÷ 2, `value.ts` 30% since D-1100 (audit B miss 8); which one is section 6.
+- **Status:** BROKEN (E-0383, low): `tickets.ts:178` uses the easy reward ÷ 2; `value.ts` already gives 30% (audit B miss 8).
 
 ### 3.10 The ladder and manpower
 
@@ -620,7 +624,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 
 ### Notes, not checked
 
-The designer called these "meh" as targets; they are kept as notes, not rules, and nothing checks them:
+The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda meh you can just clean them up etc" (D-1100 point 18). They are notes, not rules, and nothing checks them:
 - **Consumable counts a game** (Common 50-100 down to Mythic about 1 in 20 games; D-0970, D-0972, D-0973).
 - **Raise-to-4★ supply:** about two raise-to-4★ items a run, a 5★ raise about never (D-0952, D-0953).
 - **Home goods are the norm;** the Market is the dear path (D-0916).
@@ -630,7 +634,7 @@ The designer called these "meh" as targets; they are kept as notes, not rules, a
 
 `balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
 - **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` `PRESTIGE_BUILDINGS` `MAX_LEVEL`.
-- **The designer's:** `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 240%, D-1079) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18, D-1079) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1).
+- **The designer's:** `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1).
 - **Claude's** (open to the designer): `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_ORDER` `WALK_MAKERS` (the walkthrough's plan, D-1045, D-1050, D-1055) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `TRAIT_SHARE` `OLD_MORALE_POINTS` (D-1054) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `UNKNOWN_PER_LEVEL` `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
 
 ## 4. The Core Balancing Table
@@ -1332,9 +1336,7 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 ## 6. Open questions for the designer
 
 Only what no ruling settles yet:
-1. **The Morale staff's Effectiveness in production.** The Morale staff work at the row's Effectiveness less the toggles' share (R12). Does the company's production count them at that lower Effectiveness? If so, the `sum` check must count it (the gap is 3 / 29.8 / 104 WP at Lv 11 / 16 / 21; audit A).
-2. **Target completeness** (R36). The paper has read no completeness since D-1055 (Claude's call alone, when the items moved to the Lv 3 anchor). Restore it, or retire it?
-3. **The Prestige a purchase holds** (R40). The designer's words read the tier peaks' Prestige; pass 1 moved to the tier's tightest level so the early levels could hold their purchases. Which stays?
-4. **A Material made outside loot** (R76): half the easy quest's reward (as before) or 30% (since D-1100)?
-5. **Tier-3 goods from loot at Lv 2.** A pull deals goods of tier T once the base's top building is at T − 1 (Claude's reading of the first tier step, D-1099 point 7); with the T2 step bought in T1 (D-1079), tier-3 goods can drop from Lv 2. Is that meant?
-6. **Lv 21's Effectiveness is 240%** while the tier steps stop at 30% (no T5 step yet; Claude's, D-1079 point 3).
+1. **Target completeness** (R36). Asked again 2026-11-22 in plainer words: the designer's 11-18 number for how much of a tier's Morale things a player needs done to level up; since D-1055 the paper gets that from the walkthrough instead (what a merc has turned on by each level).
+2. **Tier-3 goods from loot at Lv 2.** A pull deals goods of tier T once the base's top building is at T − 1 (D-1099 point 7); with the T2 step bought in T1 (D-1079), tier-3 goods can drop from Lv 2. Is that meant?
+
+Settled 2026-11-22: production counts the Morale staff at the Effectiveness they work at (real output, Claude's: a derivation); a Material made outside loot is worth the easy quest's loot part (1 − 70%, derived); the Prestige a purchase holds reads the tier peaks (D-1100 point 16); Lv 21 is 250% (D-1100 point 17).
