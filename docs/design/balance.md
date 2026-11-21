@@ -241,19 +241,19 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "the morale share at level 1 and 2 should be more than 100% then. it is compensated by starting goods." (D-1045); "the level 1/2 part should be smoothed out by starting stock/gold" (2026-11-18); "didnt we had a long discussion before where we are OK with early games (level 1-2) being "negative", i.e., the suprlus is negative, since its covered by starting goods?" / "yes take today." (D-1100 point 8).
 - **Reads:** Lv 1-2 (and Lv 3+ for the floor); the opening block.
 - **Check:** `R24`: a surplus under 0 only at Lv 1-2; from the written opening no good and no gold goes under 0 on the T1 ledgers (the opening is each good's lowest point before the Market's stall, Lv 1-2).
-- **Status:** holds (E-0383): Lv 1 Morale 121%, surplus −23%; Lv 2 81% + Prestige 24%, −7%; Lv 3 0%; Lv 4-6 +4 / +8 / +21%. On the T1 ledger the opening's lowest points are reached at Lv 1-2; from Lv 3 the squad works at home a week a good would run short (D-1100 point 23), so no good runs short.
+- **Status:** holds (E-0383): Lv 1 Morale 121%, surplus −23%; Lv 2 81% + Prestige 24%, −7%; Lv 3 0%; Lv 4-6 +4 / +8 / +21%. On the T1 ledger the squad's week counts as goods every week (R1, D-1100 point 23), and from the written opening no good and no gold goes under 0.
 
 **R25. The opening is a ledger by good:** each good's opening stock is its lowest point; no good runs under 0; food, water and wood from Lv 1, herbs next, linen last; no linen and no herbs at the start; the Market's stall only once the Market stands.
 - Designer: "the idea is 1-6 starts with just food, water, wood. then add herbs. then add linen (the order of herb/linen doesnt matter)" (D-1052); "(1) start with 0 linen and make it "normal" for when starting out to be missing out of linen needs." and "to smooth out early game, i think i also want to make herbs by default have zero stock." (D-1046).
 - **Reads:** Lv 1-6, the opening block.
 - **Check:** `R25` (no herbs or linen at the start; no stall goods on the table or the ledger before the Market stands).
-- **Status:** holds (E-0383): the walkthrough buys the Market at Lv 2, its stall from Lv 3 (`WALK_MARKET`, Claude's), and the stall buys only what the row says it buys: the purchases' goods part past the pull's goods (D-1087 point 2). The squad's gold never buys Morale goods (D-1100 point 23).
+- **Status:** holds (E-0383): the walkthrough buys the Market at Lv 2, its stall from Lv 3 (`WALK_MARKET`, Claude's); the stall buys only the purchases' goods part past the pull's goods (D-1087 point 2), never Morale goods (D-1100 point 23).
 
 **R26. Starting wood is about 10** (10, or the derived value if it is higher); the other starting goods as derived.
 - Designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i suggest starting with 10 wood as starting point." (D-1100 point 5).
 - **Reads:** the opening's starting stock.
 - **Check:** `R26` (the written starting wood = max(`START_WOOD`, the derived lowest point)).
-- **Status:** holds (E-0383): `START_WOOD` 10 (the designer's); the derived lowest point is 6.9.
+- **Status:** holds (E-0383): `START_WOOD` 10 (the designer's); the derived lowest point is 6.0.
 
 **R27. A path a player can skip stays viable;** the paper models the standard path.
 - Designer: "a company can FORGO linen if they instead tunnel focus to, say, mess hall upgrade and providing T2 goods early. but yea for balancing do the above instead." (D-1045).
@@ -394,7 +394,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "WP pays for progress from quest surplus and other "side incomes", e.g., request boards, relic requests." (2026-11-18); "(1) why does gold become morale? but yes generally through market with markup, but i thought the main way isnt by converting gold." (D-1100 point 10).
 - **Reads:** every row's "Progress WP a week".
 - **Check:** `R47` (progress = the surplus's gold + side incomes + the pull's goods + things in kind, less only the stall's markup on the purchases' goods part past the pull's goods, D-1087 point 2).
-- **Status:** holds (E-0383): 5.12 / 16.5 / 87.6 / 280.9 WP at Lv 3 / 9 / 14 / 19 (was 11.2 / 33.3 / 150.1 / 456.5). The table never buys goods with the squad's gold (D-1100 point 23, the designer: "DO NOT FACTOR THIS IN ... player has agency so if theyre short on goods theyll just not go on quests"): on the T1 ledger the squad works at home a week its goods would run short (from Lv 3, 18 of T1's 31 weeks: Lv 3 98%, Lv 4 89%, Lv 5 74%, Lv 6 10% of their weeks), and a home week makes no purchase, so T1 makes 20 of its 48 planned purchases (section 6).
+- **Status:** holds (E-0383): 5.12 / 16.5 / 87.6 / 280.9 WP at Lv 3 / 9 / 14 / 19 (was 11.2 / 33.3 / 150.1 / 456.5). The table never buys goods with the squad's gold (D-1100 point 23, the designer: "DO NOT FACTOR THIS IN ... player has agency so if theyre short on goods theyll just not go on quests"): on the T1 ledger the squad's WP is hands on the makers every week (its 1x part as goods, split by need like the producers') and its quest's surplus over 1x is progress every week; no stall purchase of Morale goods, no markup, no week at home.
 
 **R48. Progress grows; its share of the company's week may dip inside a tier.** The table's progress is one quest a week and the side incomes pegged to it; in play the Contracts Office, relic forging and captive selling are progress too, so the company has more progress "slots" than the table's one quest, and the in-tier dip is fine.
 - Designer: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same" (2026-11-18); "(1) its fine. in practice you get more "slots", since contract office, relic forging, and captive selling is progress too. do write there." (D-1100 point 22).
@@ -711,13 +711,12 @@ The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by g
 <!-- balance:opening:start -->
 |  | Value | How (every term a row's) |
 |---|---|---|
-| Starting gold | 45 | the lowest point of T1's gold on the ledgers below: the card's and the pull's gold on a quest week (the squad's 1x part is gold in hand) and the side incomes, against two T1 purchases a week's gold part (2.9 WP: 2 x 17 gold), the purchases' wood the row buys at the stall from Lv 3 (D-1087 point 2) and the wages, so gold never goes under 0 |
-| Starting wood (the Hygiene draw and the purchases' goods part) | 10 WP | the larger of START_WOOD (10, the designer's, R26) and wood's lowest point (6.9 WP; the purchases' goods part 1.5 WP a week: 2 x 0.9 wood) |
-| Starting goods (the ration goods drawn: not linen, not herbs) | 7.0 WP | each good's lowest point (reached at Lv 1-2: from Lv 3 the squad works at home a week a good would run short): its draw less its makers' work and the pull's goods of it (the T1 goods by maker, below; the opening Scribe off Lv 1's producers) |
-| The squad at home (D-1100 point 23) | 18 of T1's 29 weeks | from Lv 3, a week its goods would run short the squad works the makers instead of a quest (no quest pay that week); the level ledger's share of each level's weeks: Lv 1 0%, Lv 2 0%, Lv 3 98%, Lv 4 89%, Lv 5 74%, Lv 6 10%. The squad's gold never buys Morale goods |
-| Starting stock | 3.44 vegetables, 3.52 water, 10 wood, 0 herbs, 0 linen | at each good's value |
-| Goods left at the T1 peak | 9.5 WP | the T1 surplus column's goods on the level ledger; drawn at Lv 7 over its weeks (0.04 WP a merc-week on top of its row's goods, counted in Lv 8's threshold) |
-| Gold at the T1 peak | 1126 | carried into T2: its price is pinned at its middle row, so its early levels need it (the T2 walkthrough); no separate tier-upgrade sink |
+| Starting gold | 90 | the lowest point of T1's gold on the ledgers below (a week's spending before its pay): the quest's surplus gold over its 1x part and the side incomes, against two T1 purchases a week's gold part (2.9 WP: 2 x 17 gold), the purchases' wood the row buys at the stall from Lv 3 (D-1087 point 2) and the wages, so gold never goes under 0 |
+| Starting wood (the Hygiene draw and the purchases' goods part) | 10 WP | the larger of START_WOOD (10, the designer's, R26) and wood's lowest point (6.0 WP; the purchases' goods part 1.5 WP a week: 2 x 0.9 wood) |
+| Starting goods (the ration goods drawn: not linen, not herbs) | 7.6 WP | each good's lowest point: its draw less its makers' work (the producers and the squad, its 1x part as goods, R1) and the pull's goods of it (the T1 goods by maker, below; the opening Scribe off Lv 1's producers) |
+| Starting stock | 2.73 vegetables, 4.9 water, 10 wood, 0 herbs, 0 linen | at each good's value |
+| Goods left at the T1 peak | 76.6 WP | the T1 surplus column's goods on the level ledger; drawn at Lv 7 over its weeks (0.30 WP a merc-week on top of its row's goods, counted in Lv 8's threshold) |
+| Gold at the T1 peak | 172 | carried into T2: its price is pinned at its middle row, so its early levels need it (the T2 walkthrough); no separate tier-upgrade sink |
 | Manpower limit at the start | 5 | the Lv 1 row; rung 0 adds 2 |
 | Rooms | 4 / 8 / 18 / 27 / 34 | at build, then each tier's cap: the manpower row at Lv 2 and at each peak |
 
@@ -725,87 +724,87 @@ The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by g
 
 | Lv | From week | Weeks | Mercs (squad / Scribes / producers); the rungs' limit at its reach | Need buildings serving (out: no good yet) | Purchases this level (before) | Goods made a week (WP) | Drawn a merc-week (the item x needs drawn) | A tier-1 item's draw (WP) | Home cover | Morale a merc gets | Morale to reach the next level | A gloomy merc (−1 / −2 old points, a trait 10% / 20% of the next level's Morale): as is; with the next need building early | With no linen ever: Morale | Prestige held / in use at the end | Gold at the start | Stock at the start (WP) | XP to next: a quester's quests / a home worker's weeks |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 1 | 4 (1 / 1 / 2); 5 | 1 (Clothing, Medicine out: −2.0) | 1.7 (0) | 2 | 1.21 | 0.405 | 100% | 2.0 | 2 | 1.8 (short) / 1.6 (short); 5.9 / 5.7 | 2.0 | 14 / 3 | 45 | 17.0 | 15: 1 quests / 1 weeks |
-| 2 | 1 | 2 | 4 (2 / 1 / 1); 5 | 2 (Clothing, Medicine out: −2.0) | 3.4 (1.7) | 1.5 | 1.21 | 0.405 | 100% | 6.1 | 6 | 5.5 (short) / 4.9 (short); 9.5 / 8.9 | 6.1 | 19 / 9 | 33 | 12.6 | 32: 1.8 quests / 2.0 weeks |
-| 3 | 3 | 4 | 5 (2 / 1 / 2); 7 | 3 (Clothing out: −2.0) | 6.8 (5.1) | 8.1 | 1.62 | 0.405 | 100% | 10.1 | 10 | 9.1 (short) / 8.1 (short); 13.2 / 12.2 | 10.1 | 51 / 20 | 90 | 3.6 | 66: 3.5 quests / 4 weeks |
-| 4 | 7 | 7.1 | 6 (2 / 2 / 2); 8 | 4 (Clothing out: −2.0) | 12.1 (11.8) | 9.9 | 1.62 | 0.405 | 100% | 14.2 | 14 | 12.8 (short) / 11.4 (short); 16.8 / 15.4 | 14.2 | 62 / 41 | 162 | 3.7 | 123: 6.3 quests / 7.1 weeks |
-| 5 | 14.1 | 7.1 | 7 (2 / 2 / 3); 8 | 5 | 12.1 (23.9) | 14.6 | 2.02 | 0.405 | 100% | 20.2 | 19 | 18.3 (short) / 16.4 (short); 22.4 / 20.5 | 14.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 74 / 61 | 303 | 4.8 | 128: 6.2 quests / 7.1 weeks |
-| 6 | 21.3 | 7.1 | 8 (2 / 2 / 4); 8 | 6 | 12.1 (35.9) | 16.4 | 2.02 | 0.405 | 100% | 24.3 | 24 | 21.9 (short) / 19.5 (short); 21.9 (short) / 19.5 (short) | 18.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 94 / 82 | 536 | 7.6 | 134: 6.3 quests / 7.1 weeks |
+| 1 | 0 | 1 | 4 (1 / 1 / 2); 5 | 1 (Clothing, Medicine out: −2.0) | 1.7 (0) | 3 | 1.21 | 0.405 | 100% | 2.0 | 2 | 1.8 (short) / 1.6 (short); 5.9 / 5.7 | 2.0 | 14 / 3 | 90 | 17.6 | 15: 1 quests / 1 weeks |
+| 2 | 1 | 2 | 4 (2 / 1 / 1); 5 | 2 (Clothing, Medicine out: −2.0) | 3.4 (1.7) | 4.5 | 1.21 | 0.405 | 100% | 6.1 | 6 | 5.5 (short) / 4.9 (short); 9.5 / 8.9 | 6.1 | 19 / 9 | 68 | 14.2 | 32: 1.8 quests / 2.0 weeks |
+| 3 | 3 | 4 | 5 (2 / 1 / 2); 7 | 3 (Clothing out: −2.0) | 6.8 (5.1) | 8.2 | 1.62 | 0.405 | 100% | 10.1 | 10 | 9.1 (short) / 8.1 (short); 13.2 / 12.2 | 10.1 | 51 / 20 | 65 | 11.2 | 66: 3.5 quests / 4 weeks |
+| 4 | 7 | 7.1 | 6 (2 / 2 / 2); 8 | 4 (Clothing out: −2.0) | 12.1 (11.8) | 10.5 | 1.62 | 0.405 | 100% | 14.2 | 14 | 12.8 (short) / 11.4 (short); 16.8 / 15.4 | 14.2 | 62 / 41 | 65 | 9.4 | 123: 6.3 quests / 7.1 weeks |
+| 5 | 14.1 | 7.1 | 7 (2 / 2 / 3); 8 | 5 | 12.1 (23.9) | 16.3 | 2.02 | 0.405 | 100% | 20.2 | 19 | 18.3 (short) / 16.4 (short); 22.4 / 20.5 | 14.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 74 / 61 | 48 | 12.0 | 128: 6.2 quests / 7.1 weeks |
+| 6 | 21.3 | 7.1 | 8 (2 / 2 / 4); 8 | 6 | 12.1 (35.9) | 23.3 | 2.02 | 0.405 | 100% | 24.3 | 24 | 21.9 (short) / 19.5 (short); 21.9 (short) / 19.5 (short) | 18.2 (short: linen, or the Morale another way, e.g. T2 goods early) | 94 / 82 | 82 | 25.5 | 134: 6.3 quests / 7.1 weeks |
 
-**The T1 goods by maker** (D-1050, D-1053, R80): each basic good a week, WP: drawn (the mercs' items or rations, wood with the purchases' goods part of 1.5) = made (the producers on its standing makers, in proportion to its draw less the pull's goods of it) + the pull's goods of it (each looted good as itself, D-1100 point 11; wood also the purchases' wood the row buys at the stall from Lv 3) + the stock; from Lv 3 the squad works at home the share of the level's weeks that leaves no good short (its WP on the makers, no quest pay those weeks, D-1100 point 23). The opening holds each good's lowest point.
+**The T1 goods by maker** (D-1050, D-1053, R80): each basic good a week, WP: drawn (the mercs' items or rations, wood with the purchases' goods part of 1.5) = made (the producers and the squad on its standing makers, in proportion to its draw less the pull's goods of it: the squad's week counts as goods one for one, R1, D-1100 point 23) + the pull's goods of it (each looted good as itself, D-1100 point 11; wood also the purchases' wood the row buys at the stall from Lv 3) + the stock. The opening holds each good's lowest point.
 
-| Lv | Makers standing | Producers' WP / the pull's T1 goods WP | vegetables: drawn / made / pull; stock start → end | water: drawn / made / pull; stock start → end | wood: drawn / made / pull; stock start → end | herbs: drawn / made / pull; stock start → end | linen: drawn / made / pull; stock start → end | Squad at home (share of the weeks) |
+| Lv | Makers standing | Producers' and the squad's WP / the pull's T1 goods WP | vegetables: drawn / made / pull; stock start → end | water: drawn / made / pull; stock start → end | wood: drawn / made / pull; stock start → end | herbs: drawn / made / pull; stock start → end | linen: drawn / made / pull; stock start → end |
+|---|---|---|---|---|---|---|---|
+| 1 | Work Yard, Farm | 3 / 0 | 1.62 / 0.76 / 0; 2.7 → 1.9 | 1.62 / 0.76 / 0; 4.9 → 4.0 | 3.14 / 1.48 / 0; 10 → 8.3 | not drawn; 0 → 0 | not drawn; 0 → 0 |
+| 2 | Work Yard, Farm | 4.50 / 0.38 | 1.62 / 1.13 / 0.08; 1.9 → 1.1 | 1.62 / 1.13 / 0.08; 4.0 → 3.2 | 3.14 / 2.24 / 0.08; 8.3 → 6.7 | not drawn; 0 → 0.2 | not drawn; 0 → 0.1 |
+| 3 | Work Yard, Farm, Hunter's Lodge | 8.20 / 0.95 | 2.02 / 1.75 / 0.11; 1.1 → 0.4 | 2.02 / 1.75 / 0.11; 3.2 → 2.6 | 3.55 / 2.78 / 0.51; 6.7 → 5.7 | 2.02 / 1.91 / 0.11; 0.2 → 0.2 | not drawn; 0.1 → 0.5 |
+| 4 | Work Yard, Farm, Hunter's Lodge | 10.50 / 1.11 | 2.43 / 2.38 / 0.12; 0.4 → 1.0 | 2.43 / 2.38 / 0.12; 2.6 → 3.1 | 3.95 / 3.43 / 0.64; 5.7 → 6.5 | 2.43 / 2.31 / 0.12; 0.2 → 0.2 | not drawn; 0.5 → 1.3 |
+| 5 | Work Yard, Farm, Hunter's Lodge, Tailor (+ the Farm's flax) | 16.13 / 1.33 | 2.83 / 3.20 / 0.16; 1.0 → 4.7 | 2.83 / 3.20 / 0.16; 3.1 → 6.9 | 4.36 / 4.36 / 0.71; 6.5 → 11.6 | 2.83 / 2.67 / 0.16; 0.2 → 0.2 | 2.83 / 2.83 / 0.14; 1.3 → 2.2 |
+| 6 | Work Yard, Farm, Hunter's Lodge, Tailor (+ the Farm's flax) | 23.10 / 1.63 | 3.24 / 5.18 / 0.20; 4.7 → 19.9 | 3.24 / 5.18 / 0.20; 6.9 → 22.1 | 4.76 / 6.64 / 0.86; 11.6 → 31.1 | 3.24 / 3.04 / 0.20; 0.2 → 0.2 | 3.24 / 3.21 / 0.18; 2.2 → 3.3 |
+
+**The T1 opening week by week, whole producers** (D-1054): each week every producer works one standing maker, the one whose goods hold the fewest weeks of their net draw (herbs and linen first until their week is covered: no opening stock); researched makers stand from week 2; the squad's members are hands among them (its 1x part as goods). Stock from the written opening (WP); the opening holds each good's lowest point of this ledger (from a zero stock) or the level ledger above.
+
+| Week | Lv | Producers' work by maker (WP) | vegetables | water | wood | herbs | linen | Gold |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Work Yard, Farm | 2 / 0 | 1.62 / 0.51 / 0; 3.4 → 2.3 | 1.62 / 0.51 / 0; 3.5 → 2.4 | 3.14 / 0.98 / 0; 10 → 7.8 | not drawn; 0 → 0 | not drawn; 0 → 0 | 0% |
-| 2 | Work Yard, Farm | 1.50 / 0.38 | 1.62 / 0.38 / 0.08; 2.3 → 0.0 | 1.62 / 0.38 / 0.08; 2.4 → 0.1 | 3.14 / 0.75 / 0.08; 7.8 → 3.2 | not drawn; 0 → 0.2 | not drawn; 0 → 0.1 | 0% |
-| 3 | Work Yard, Farm, Hunter's Lodge | 4.10 / 0.02 | 2.02 / 2.03 / 0.00; 0.0 → 0.1 | 2.02 / 2.03 / 0.00; 0.1 → 0.1 | 3.55 / 2.04 / 0.01; 3.2 → 3.2 | 2.02 / 2.02 / 0.00; 0.2 → 0.2 | not drawn; 0.1 → 0.1 | 98% |
-| 4 | Work Yard, Farm, Hunter's Lodge | 5.25 / 0.12 | 2.43 / 2.49 / 0.01; 0.1 → 0.6 | 2.43 / 2.49 / 0.01; 0.1 → 0.6 | 3.95 / 2.53 / 0.07; 3.2 → 3.2 | 2.43 / 2.42 / 0.01; 0.2 → 0.2 | not drawn; 0.1 → 0.2 | 89% |
-| 5 | Work Yard, Farm, Hunter's Lodge, Tailor (+ the Farm's flax) | 9.67 / 0.34 | 2.83 / 2.92 / 0.04; 0.6 → 1.5 | 2.83 / 2.92 / 0.04; 0.6 → 1.6 | 4.36 / 3.04 / 0.18; 3.2 → 3.2 | 2.83 / 2.79 / 0.04; 0.2 → 0.2 | 2.83 / 2.94 / 0.03; 0.2 → 1.2 | 74% |
-| 6 | Work Yard, Farm, Hunter's Lodge, Tailor (+ the Farm's flax) | 15.40 / 1.46 | 3.24 / 3.11 / 0.18; 1.5 → 1.9 | 3.24 / 3.11 / 0.18; 1.6 → 1.9 | 4.76 / 3.83 / 0.77; 3.2 → 3.2 | 3.24 / 3.06 / 0.18; 0.2 → 0.2 | 3.24 / 3.23 / 0.16; 1.2 → 2.3 | 10% |
+| 1 | 1 | Work Yard 3 | 1.11 | 4.30 | 8.84 | 0 | 0 | 68 |
+| 2 | 2 | Farm 4.50 | 4.07 | 2.76 | 5.78 | 0.08 | 0.06 | 66 |
+| 3 | 2 | Work Yard 3, Farm 1.50 | 4.03 | 2.23 | 4.71 | 0.16 | 0.11 | 65 |
+| 4 | 3 | Hunter's Lodge 4.10, Work Yard 2.05, Farm 2.05 | 4.17 | 1.11 | 2.94 | 2.35 | 0.21 | 65 |
+| 5 | 3 | Work Yard 4.10, Hunter's Lodge 2.05, Farm 2.05 | 4.31 | 0.78 | 2.42 | 2.48 | 0.32 | 65 |
+| 6 | 3 | Work Yard 6.15, Hunter's Lodge 2.05 | 2.39 | 1.25 | 3.16 | 2.62 | 0.42 | 65 |
+| 7 | 3 | Work Yard 4.10, Farm 2.05, Hunter's Lodge 2.05 | 2.53 | 0.92 | 2.64 | 2.76 | 0.52 | 65 |
+| 8 | 4 | Work Yard 5.25, Farm 2.63, Hunter's Lodge 2.63 | 2.85 | 0.77 | 2.42 | 3.08 | 0.62 | 63 |
+| 9 | 4 | Work Yard 5.25, Farm 2.63, Hunter's Lodge 2.63 | 3.17 | 0.61 | 2.20 | 3.39 | 0.73 | 60 |
+| 10 | 4 | Work Yard 5.25, Farm 2.63, Hunter's Lodge 2.63 | 3.49 | 0.46 | 1.98 | 3.71 | 0.83 | 58 |
+| 11 | 4 | Work Yard 5.25, Farm 2.63, Hunter's Lodge 2.63 | 3.81 | 0.31 | 1.76 | 4.03 | 0.93 | 55 |
+| 12 | 4 | Work Yard 5.25, Farm 2.63, Hunter's Lodge 2.63 | 4.13 | 0.16 | 1.54 | 4.35 | 1.03 | 53 |
+| 13 | 4 | Work Yard 5.25, Farm 2.63, Hunter's Lodge 2.63 | 4.45 | 0.01 | 1.33 | 4.67 | 1.14 | 51 |
+| 14 | 4 | Work Yard 7.88, Farm 2.63 | 4.76 | 0.93 | 2.65 | 2.37 | 1.24 | 48 |
+| 15 | 4 | Work Yard 5.25, Hunter's Lodge 2.63, Farm 2.63 | 5.08 | 0.78 | 2.44 | 2.69 | 1.34 | 46 |
+| 16 | 5 | Tailor (+ the Farm's flax) 6.45, Work Yard 6.45, Hunter's Lodge 3.22 | 2.41 | 0.83 | 2.51 | 3.24 | 5.41 | 51 |
+| 17 | 5 | Work Yard 6.45, Farm 3.22, Hunter's Lodge 3.22, Tailor (+ the Farm's flax) 3.22 | 2.96 | 0.89 | 2.59 | 3.79 | 6.10 | 55 |
+| 18 | 5 | Work Yard 6.45, Farm 3.22, Hunter's Lodge 3.22, Tailor (+ the Farm's flax) 3.22 | 3.51 | 0.94 | 2.66 | 4.34 | 6.79 | 60 |
+| 19 | 5 | Work Yard 9.67, Farm 3.22, Hunter's Lodge 3.22 | 4.06 | 2.37 | 4.60 | 4.89 | 4.09 | 65 |
+| 20 | 5 | Work Yard 6.45, Tailor (+ the Farm's flax) 3.22, Farm 3.22, Hunter's Lodge 3.22 | 4.61 | 2.42 | 4.68 | 5.44 | 4.78 | 70 |
+| 21 | 5 | Work Yard 6.45, Farm 3.22, Tailor (+ the Farm's flax) 3.22, Hunter's Lodge 3.22 | 5.16 | 2.48 | 4.75 | 5.99 | 5.46 | 75 |
+| 22 | 5 | Work Yard 6.45, Farm 3.22, Tailor (+ the Farm's flax) 3.22, Hunter's Lodge 3.22 | 5.71 | 2.53 | 4.83 | 6.54 | 6.15 | 79 |
+| 23 | 6 | Work Yard 7.70, Farm 7.70, Tailor (+ the Farm's flax) 3.85, Hunter's Lodge 3.85 | 10.37 | 2.86 | 5.25 | 7.35 | 7.14 | 92 |
+| 24 | 6 | Work Yard 11.55, Tailor (+ the Farm's flax) 3.85, Hunter's Lodge 3.85, Farm 3.85 | 11.18 | 4.88 | 7.84 | 8.16 | 8.12 | 105 |
+| 25 | 6 | Work Yard 7.70, Tailor (+ the Farm's flax) 7.70, Hunter's Lodge 3.85, Farm 3.85 | 11.99 | 5.21 | 8.27 | 8.97 | 13.15 | 117 |
+| 26 | 6 | Work Yard 11.55, Hunter's Lodge 7.70, Farm 3.85 | 12.80 | 7.23 | 10.86 | 13.62 | 10.09 | 130 |
+| 27 | 6 | Work Yard 7.70, Tailor (+ the Farm's flax) 7.70, Farm 3.85, Hunter's Lodge 3.85 | 13.60 | 7.56 | 11.28 | 14.43 | 15.12 | 142 |
+| 28 | 6 | Work Yard 11.55, Farm 3.85, Hunter's Lodge 3.85, Tailor (+ the Farm's flax) 3.85 | 14.41 | 9.58 | 13.87 | 15.24 | 16.11 | 155 |
+| 29 | 6 | Work Yard 11.55, Farm 3.85, Hunter's Lodge 3.85, Tailor (+ the Farm's flax) 3.85 | 15.22 | 11.60 | 16.46 | 16.05 | 17.09 | 168 |
 
-**The T1 opening week by week, whole producers** (D-1054): each week every producer works one standing maker, the one whose goods hold the fewest weeks of their net draw (herbs and linen first until their week is covered: no opening stock); researched makers stand from week 2; from Lv 3 a week a good would run short the squad works at home (whole people on the makers, no quest pay). Stock from the written opening (WP); the opening holds each good's lowest point of this ledger (from a zero stock) or the level ledger above.
-
-| Week | Lv | Producers' work by maker (WP) | vegetables | water | wood | herbs | linen | The squad | Gold |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | Work Yard 2 | 1.82 | 2.58 | 8.18 | 0 | 0 | quest | 33 |
-| 2 | 2 | Farm 1.50 | 1.78 | 1.04 | 5.12 | 0.08 | 0.06 | quest | 61 |
-| 3 | 2 | Work Yard 1.50 | 0.24 | 0.01 | 3.05 | 0.16 | 0.11 | quest | 90 |
-| 4 | 3 | Hunter's Lodge 2.05, Work Yard 4.10, Farm 2.05 | 0.27 | 0.03 | 3.08 | 0.19 | 0.11 | at home | 107 |
-| 5 | 3 | Hunter's Lodge 2.05, Work Yard 4.10, Farm 2.05 | 0.30 | 0.06 | 3.11 | 0.21 | 0.11 | at home | 125 |
-| 6 | 3 | Hunter's Lodge 2.05, Work Yard 4.10, Farm 2.05 | 0.32 | 0.08 | 3.13 | 0.24 | 0.11 | at home | 143 |
-| 7 | 3 | Hunter's Lodge 2.05, Work Yard 4.10, Farm 2.05 | 0.35 | 0.11 | 3.16 | 0.26 | 0.11 | at home | 161 |
-| 8 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 0.54 | 0.30 | 3.35 | 0.46 | 0.11 | at home | 177 |
-| 9 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 0.74 | 0.50 | 3.55 | 0.66 | 0.11 | at home | 193 |
-| 10 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 0.93 | 0.70 | 3.75 | 0.85 | 0.11 | at home | 209 |
-| 11 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 1.13 | 0.89 | 3.94 | 1.05 | 0.11 | at home | 225 |
-| 12 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 1.33 | 1.09 | 4.14 | 1.24 | 0.11 | at home | 241 |
-| 13 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 1.52 | 1.28 | 4.33 | 1.44 | 0.11 | at home | 257 |
-| 14 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 1.72 | 1.48 | 4.53 | 1.64 | 0.11 | at home | 273 |
-| 15 | 4 | Hunter's Lodge 2.63, Work Yard 5.25, Farm 2.63 | 1.91 | 1.68 | 4.73 | 1.83 | 0.11 | at home | 289 |
-| 16 | 5 | Hunter's Lodge 3.22, Tailor (+ the Farm's flax) 6.45, Work Yard 3.22, Farm 3.22 | 2.31 | 0.45 | 3.50 | 2.22 | 4.05 | at home | 309 |
-| 17 | 5 | Hunter's Lodge 3.22, Work Yard 6.45, Farm 3.22, Tailor (+ the Farm's flax) 3.22 | 2.70 | 0.85 | 3.89 | 2.61 | 4.60 | at home | 329 |
-| 18 | 5 | Hunter's Lodge 3.22, Work Yard 6.45, Farm 3.22, Tailor (+ the Farm's flax) 3.22 | 3.09 | 1.24 | 4.29 | 3.01 | 5.15 | at home | 349 |
-| 19 | 5 | Work Yard 6.45, Hunter's Lodge 3.22, Farm 3.22, Tailor (+ the Farm's flax) 3.22 | 3.48 | 1.63 | 4.68 | 3.40 | 5.71 | at home | 369 |
-| 20 | 5 | Work Yard 3.22, Hunter's Lodge 3.22, Farm 3.22 | 4.03 | 0.32 | 2.89 | 3.95 | 3.01 | quest | 438 |
-| 21 | 5 | Work Yard 6.45, Tailor (+ the Farm's flax) 3.22 | 1.35 | 0.37 | 2.97 | 1.27 | 3.69 | quest | 508 |
-| 22 | 5 | Hunter's Lodge 3.22, Work Yard 6.45, Farm 3.22, Tailor (+ the Farm's flax) 3.22 | 1.75 | 0.77 | 3.36 | 1.66 | 4.25 | at home | 528 |
-| 23 | 6 | Hunter's Lodge 7.70, Work Yard 7.70, Farm 3.85, Tailor (+ the Farm's flax) 3.85 | 2.36 | 1.38 | 3.97 | 6.12 | 5.05 | at home | 552 |
-| 24 | 6 | Work Yard 7.70, Farm 3.85, Tailor (+ the Farm's flax) 3.85 | 3.17 | 1.71 | 4.40 | 3.08 | 6.04 | quest | 642 |
-| 25 | 6 | Work Yard 7.70, Hunter's Lodge 3.85, Farm 3.85 | 3.97 | 2.04 | 4.82 | 3.89 | 2.98 | quest | 731 |
-| 26 | 6 | Tailor (+ the Farm's flax) 3.85, Work Yard 3.85, Hunter's Lodge 3.85, Farm 3.85 | 4.78 | 0.68 | 3.08 | 4.70 | 3.96 | quest | 821 |
-| 27 | 6 | Work Yard 7.70, Tailor (+ the Farm's flax) 3.85, Hunter's Lodge 3.85 | 1.74 | 1.02 | 3.51 | 5.51 | 4.95 | quest | 910 |
-| 28 | 6 | Work Yard 7.70, Farm 3.85, Tailor (+ the Farm's flax) 3.85 | 2.55 | 1.35 | 3.93 | 2.47 | 5.94 | quest | 1000 |
-| 29 | 6 | Hunter's Lodge 3.85, Work Yard 7.70, Farm 3.85 | 3.36 | 1.68 | 4.36 | 3.28 | 2.88 | quest | 1090 |
-
-**The paper walkthrough of T2** (D-1048, D-1049): 25.8 weeks a level (T2's 197 purchases x 0.8 bought by the peak / 1.22 tree purchases a week (1.5 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (the producers' and the squad's WP, R1; items at 1.32 WP a tier-2 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 9) and catch up; the gold left at the peak (2162) carries into T3's first buys.
+**The paper walkthrough of T2** (D-1048, D-1049): 25.8 weeks a level (T2's 197 purchases x 0.8 bought by the peak / 1.22 tree purchases a week (1.5 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (the producers' and the squad's WP, R1; items at 1.32 WP a tier-2 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 9) and catch up; the gold left at the peak (1208) carries into T3's first buys.
 
 | Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7 | 28.4 | 25.8 | 10 → 12 (8; 10) | 2 / 0 / 2 / 6 | 31.5 (0) | 7.8 / 5.4 / 11.6 | 18% = 12% + 5% + 1% + 0% | 3.73 (1.3) | 78% / 20% / 0% | 37.3 → 31 | 1126 → 573 | 178 / 161 |
-| 8 | 54.2 | 25.8 | 12 → 14 (8; 12) | 2 / 0 / 3 / 7 | 31.5 (0) | 7.8 / 5.4 / 11.6 | 26% = 14% + 10% + 2% + 0% | 4.09 (1.6) | 72% / 26% / 0% | 40.9 → 38 | 573 → 382 | 216 / 216 |
-| 9 | 80.0 | 25.8 | 14 → 16 (9; 14) | 2 / 0 / 3 / 9 | 31.5 (0) | 7.8 / 5.4 / 11.6 | 34% = 16% + 15% + 3% + 0% | 5.05 (2.3) | 75% / 23% / 0% | 50.5 → 46 | 382 → 547 | 346 / 319 |
-| 10 | 105.9 | 25.8 | 16 → 18 (8; 16) | 2 / 1 / 4 / 9 | 31.5 (0) | 7.8 / 5.4 / 11.6 | 42% = 18% + 20% + 4% + 0% | 5.03 (2.3) | 70% / 28% / 0% | 54.5 → 54 | 547 → 1122 | 407 / 398 |
-| 11 | 131.7 | 25.8 | 18 → 19 (9; 18) | 2 / 2 / 4 / 10 | 31.5 (0) | 7.8 / 5.4 / 11.6 | 50% = 20% + 25% + 5% + 0% | 5.60 (2.7) | 73% / 26% / 0% | 64.3 → 63 | 1122 → 2162 | 499 / 478 |
+| 7 | 28.4 | 25.8 | 10 → 12 (8; 10) | 2 / 0 / 2 / 6 | 26.3 (5.2) | 7.8 / 5.4 / 11.6 | 18% = 12% + 5% + 1% + 0% | 3.99 (1.5) | 78% / 20% / 0% | 39.9 → 31 | 172 → 0 | 178 / 148 |
+| 8 | 54.2 | 25.8 | 12 → 14 (8; 12) | 2 / 0 / 3 / 7 | 28.9 (7.8) | 7.8 / 5.4 / 11.6 | 26% = 14% + 10% + 2% + 0% | 4.09 (1.6) | 72% / 26% / 0% | 40.9 → 38 | 0 → 0 | 216 / 216 |
+| 9 | 80.0 | 25.8 | 14 → 16 (9; 14) | 2 / 0 / 3 / 9 | 33.8 (5.6) | 7.8 / 5.4 / 11.6 | 34% = 16% + 15% + 3% + 0% | 5.05 (2.3) | 75% / 23% / 0% | 50.5 → 46 | 0 → 0 | 346 / 305 |
+| 10 | 105.9 | 25.8 | 16 → 18 (8; 16) | 2 / 1 / 4 / 9 | 37.1 (0) | 7.8 / 5.4 / 11.6 | 42% = 18% + 20% + 4% + 0% | 5.03 (2.3) | 70% / 28% / 0% | 54.5 → 54 | 0 → 168 | 407 / 398 |
+| 11 | 131.7 | 25.8 | 18 → 19 (9; 18) | 2 / 2 / 4 / 10 | 31.5 (0) | 7.8 / 5.4 / 11.6 | 50% = 20% + 25% + 5% + 0% | 5.60 (2.7) | 73% / 26% / 0% | 64.3 → 63 | 168 → 1208 | 499 / 478 |
 
-**The paper walkthrough of T3** (D-1048, D-1049): 43.6 weeks a level (T3's 202 purchases x 0.8 bought by the peak / 0.74 tree purchases a week (1 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (the producers' and the squad's WP, R1; items at 2.84 WP a tier-3 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 14) and catch up; the gold left at the peak (52) carries into T4's first buys.
+**The paper walkthrough of T3** (D-1048, D-1049): 43.6 weeks a level (T3's 202 purchases x 0.8 bought by the peak / 0.74 tree purchases a week (1 less the Unknown drops, D-1058) / 5 levels); a rung every 3 weeks brings the manpower; a merc draws its row's goods (the producers' and the squad's WP, R1; items at 2.84 WP a tier-3 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 14) and catch up; the gold left at the peak (0) carries into T4's first buys.
 
 | Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12 | 157.5 | 43.6 | 19 → 21 (15; 19) | 3 / 2 / 4 / 10 | 27.8 (4.6) | 7.8 / 6.6 / 10 | 64% = 22% + 34% + 8% + 0% | 6.75 (1.7) | 73% / 25% / 0% | 76.4 → 73 | 2162 → 0 | 754 / 744 |
-| 13 | 201.1 | 43.6 | 21 → 23 (14; 21) | 3 / 2 / 5 / 11 | 27.7 (9.1) | 7.8 / 6.6 / 10 | 78% = 24% + 43% + 11% + 0% | 7.50 (1.9) | 69% / 29% / 0% | 84.0 → 83 | 0 → 0 | 891 / 891 |
-| 14 | 244.7 | 43.6 | 23 → 25 (15; 23) | 3 / 3 / 5 / 12 | 31.5 (10.0) | 7.8 / 6.6 / 10 | 92% = 26% + 52% + 14% + 0% | 8.44 (2.3) | 71% / 28% / 0% | 98.1 → 93 | 0 → 0 | 1253 / 1253 |
-| 15 | 288.3 | 43.6 | 25 → 27 (14; 25) | 3 / 4 / 6 / 12 | 34.7 (7.6) | 7.8 / 6.6 / 10 | 106% = 28% + 61% + 17% + 0% | 8.60 (2.3) | 67% / 32% / 0% | 104.6 → 104 | 0 → 0 | 1445 / 1445 |
-| 16 | 331.9 | 43.6 | 27 → 28 (15; 27) | 3 / 5 / 6 / 13 | 40.0 (0) | 7.8 / 6.6 / 10 | 120% = 30% + 70% + 20% + 0% | 9.63 (2.7) | 68% / 30% / 0% | 119.9 → 118 | 0 → 52 | 2033 / 2026 |
+| 12 | 157.5 | 43.6 | 19 → 21 (15; 19) | 3 / 2 / 4 / 10 | 26.1 (6.2) | 7.8 / 6.6 / 10 | 64% = 22% + 34% + 8% + 0% | 6.75 (1.7) | 73% / 25% / 0% | 76.4 → 73 | 1208 → 0 | 754 / 728 |
+| 13 | 201.1 | 43.6 | 21 → 23 (14; 21) | 3 / 2 / 5 / 11 | 27.7 (10.8) | 7.8 / 6.6 / 10 | 78% = 24% + 43% + 11% + 0% | 7.50 (1.9) | 69% / 29% / 0% | 84.0 → 83 | 0 → 0 | 891 / 891 |
+| 14 | 244.7 | 43.6 | 23 → 25 (15; 23) | 3 / 3 / 5 / 12 | 31.5 (11.6) | 7.8 / 6.6 / 10 | 92% = 26% + 52% + 14% + 0% | 8.44 (2.3) | 71% / 28% / 0% | 98.1 → 93 | 0 → 0 | 1253 / 1253 |
+| 15 | 288.3 | 43.6 | 25 → 27 (14; 25) | 3 / 4 / 6 / 12 | 34.7 (9.3) | 7.8 / 6.6 / 10 | 106% = 28% + 61% + 17% + 0% | 8.60 (2.3) | 67% / 32% / 0% | 104.6 → 104 | 0 → 0 | 1445 / 1445 |
+| 16 | 331.9 | 43.6 | 27 → 28 (15; 27) | 3 / 5 / 6 / 13 | 40.1 (1.5) | 7.8 / 6.6 / 10 | 120% = 30% + 70% + 20% + 0% | 9.63 (2.7) | 68% / 30% / 0% | 119.9 → 118 | 0 → 0 | 2033 / 2012 |
 
 **The paper walkthrough of T4** (D-1048, D-1049): 80.4 weeks a level (T4's 143 purchases x 0.8 bought by the peak / 0.36 tree purchases a week (0.5 less the Unknown drops, D-1058) / 4 levels; Lv 20 twice (the grind), Lv 21 the cap); a rung every 3 weeks brings the manpower; a merc draws its row's goods (the producers' and the squad's WP, R1; items at 5.89 WP a tier-4 option, or a lower good raised by [+]); purchases wait on gold early (the price is pinned at Lv 19) and catch up; the gold left at the peak (0) is the end game's: T4 gold levels.
 
 | Lv | From week | Weeks | Mercs → next (rungs; the limit the rungs paid give at its reach) | Squad / Morale staff / Prestige staff / producers | Purchases (backlog after) | A level: need items / toggles / tier steps | Effectiveness: target = steps + toggles + relics + gold levels | Drawn a merc-week (tier items on) | Morale / Prestige / surplus share | Morale a merc gets → next level needs | Gold start → end (its use: purchases) | Prestige held / in use |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 17 | 375.5 | 80.4 | 28 → 29 (26; 28) | 3 / 5 / 7 / 13 | 19.0 (9.6) | 8 / 6 / 0 | 146% = 30% + 83% + 25% + 8% | 10.64 (1.5) | 64% / 35% / 0% | 132.6 → 132 | 52 → 0 | 2402 / 2374 |
-| 18 | 455.9 | 80.4 | 29 → 30 (27; 29) | 3 / 5 / 7 / 14 | 21.6 (16.6) | 8 / 6 / 0 | 172% = 30% + 96% + 30% + 16% | 12.79 (1.8) | 65% / 34% / 0% | 156.7 → 150 | 0 → 0 | 3205 / 2769 |
-| 19 | 536.3 | 80.4 | 30 → 32 (27; 30) | 3 / 5 / 8 / 14 | 24.4 (20.9) | 8 / 6 / 0 | 198% = 30% + 109% + 35% + 24% | 13.81 (2.0) | 61% / 38% / 0% | 169.6 → 169 | 0 → 0 | 3688 / 3215 |
-| 20 | 616.7 | 160.8 | 32 → 34 (54; 32) | 3 / 6 / 8 / 15 | 55.1 (22.9) | 8 / 6 / 0 | 224% = 30% + 122% + 40% + 32% | 15.75 (2.3) | 62% / 36% / 0% | 197.3 → 197 | 0 → 0 | 4735 / 4224 |
-| 21 | 777.4 | 0 | 34 → 34 (0; 34) | 3 / 7 / 9 / 15 | 0 (22.9) | 8 / 6 / 0 | 250% = 30% + 135% + 45% + 40% | 16.26 (2.4) | 60% / 39% / 0% | 211.3 → cap | 0 → 0 | 4735 / 4224 |
+| 17 | 375.5 | 80.4 | 28 → 29 (26; 28) | 3 / 5 / 7 / 13 | 19.0 (9.6) | 8 / 6 / 0 | 146% = 30% + 83% + 25% + 8% | 10.64 (1.5) | 64% / 35% / 0% | 132.6 → 132 | 0 → 0 | 2402 / 2359 |
+| 18 | 455.9 | 80.4 | 29 → 30 (27; 29) | 3 / 5 / 7 / 14 | 21.6 (16.7) | 8 / 6 / 0 | 172% = 30% + 96% + 30% + 16% | 12.79 (1.8) | 65% / 34% / 0% | 156.7 → 150 | 0 → 0 | 3205 / 2754 |
+| 19 | 536.3 | 80.4 | 30 → 32 (27; 30) | 3 / 5 / 8 / 14 | 24.4 (20.9) | 8 / 6 / 0 | 198% = 30% + 109% + 35% + 24% | 13.81 (2.0) | 61% / 38% / 0% | 169.6 → 169 | 0 → 0 | 3688 / 3200 |
+| 20 | 616.7 | 160.8 | 32 → 34 (54; 32) | 3 / 6 / 8 / 15 | 55.1 (23.0) | 8 / 6 / 0 | 224% = 30% + 122% + 40% + 32% | 15.75 (2.3) | 62% / 36% / 0% | 197.3 → 197 | 0 → 0 | 4735 / 4209 |
+| 21 | 777.4 | 0 | 34 → 34 (0; 34) | 3 / 7 / 9 / 15 | 0 (23.0) | 8 / 6 / 0 | 250% = 30% + 135% + 45% + 40% | 16.26 (2.4) | 60% / 39% / 0% | 211.3 → cap | 0 → 0 | 4735 / 4209 |
 
 **The old numbers reproduce the stall:** every tier-1 item drew the peak's 1.2 WP from Lv 1 (a ration 0.025 on top) and Lv 2 asked 10 Morale. The game's Lv 1 is 3 mercs with one producer (a quester and a Scribe), so the company drew 3.6 WP of vegetables a week against 1 made: the 15 vegetables lasted 5.8 weeks, a home worker needed 4.9 weeks of XP, and once the stock was out the Mess Hall gave 3.3 Morale against 10: nobody past Lv 1-2 (seeds 3 and 7, weeks 5-6).
 <!-- balance:opening:end -->
@@ -1348,8 +1347,7 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 
 Only what no ruling settles yet (E-0383's fix pass):
 1. **Forced boxes at Uncommon** (R61). With gold at Rare (D-1100 point 24), a box is still the only thing that fits an Uncommon or Uncommon+ roll on a small budget (no gold sits there; the tier-3 and tier-4 goods of those cells wait for T2 / T3): easy deals a forced box in 10% of its pulls at Lv 1-3, medium 27 / 12 / 18 / 21 / 11% at Lv 2-6. None at Epic or above.
-2. **T1's weekly quest** (the designer is choosing): the walkthrough plays medium from Lv 2 at 80% odds with a one-item pack, but no step buys the Arsenal. With easy through Lv 6 the T1 rows read progress 0.69 / 2.21 / 3.09 / 4.28 / 5.53 / 6.86 WP at Lv 1-6 (medium: 0.69 / 3.93 / 5.12 / 6.35 / 7.85 / 9.37), the T1 price 1.55 WP (10 gold + 0.5 wood; medium 2.56, 17 gold + 0.9 wood), starting gold 25 (medium 45), stock 3.37 vegetables, 3.41 water, 10 wood (medium 3.44 / 3.52 / 10); the squad at home 16 of T1's weeks (medium 18).
-3. **The squad at home in T1** (R47, D-1100 point 23): with X1 at 0.405 the T1 makers alone cannot feed the draw, so from Lv 3 the squad works at home most weeks (Lv 3 98%, Lv 4 89%, Lv 5 74%, Lv 6 10%), and T1 makes 20 of its 48 planned purchases. Shown, not settled: is that the T1 you want?
-4. **The Inn's k** (R70, Claude's reading): the engine reads the building's Effectiveness with its toggles at what they show (250% + the toggles' net 135% = 385% at Lv 21), so k is 0.071 for +300% there; 0.109 would give +462% with the toggles on.
+2. **T1's weekly quest** (the designer is choosing): the walkthrough plays medium from Lv 2 at 80% odds with a one-item pack, but no step buys the Arsenal. With easy through Lv 6 the T1 rows read progress 0.69 / 2.21 / 3.09 / 4.28 / 5.53 / 6.86 WP at Lv 1-6 (medium: 0.69 / 3.93 / 5.12 / 6.35 / 7.85 / 9.37), the T1 price 1.55 WP (10 gold + 0.5 wood; medium 2.56, 17 gold + 0.9 wood), starting gold 50 (medium 90), stock 1.69 vegetables, 4.05 water, 10 wood (medium 2.73 / 4.9 / 10).
+3. **The Inn's k** (R70, Claude's reading): the engine reads the building's Effectiveness with its toggles at what they show (250% + the toggles' net 135% = 385% at Lv 21), so k is 0.071 for +300% there; 0.109 would give +462% with the toggles on.
 
 Settled 2026-11-22: production counts the Morale staff at the Effectiveness they work at (real output, Claude's: a derivation); a Material made outside loot is worth the easy quest's loot part (1 − 70%, derived); the Prestige a purchase holds reads the tier peaks (D-1100 point 16); Lv 21 is 250% (D-1100 point 17); target completeness is a guideline (R36, D-1100 point 20); tier-3 goods wait for T2 (R84, D-1100 point 21); the in-tier dip in the progress share is fine (R48, D-1100 point 22); the table never buys goods with the squad's gold (D-1100 point 23); gold at Rare (D-1100 point 24); the 1★ Random and Specific Skill XP items at half (D-1100 point 25).

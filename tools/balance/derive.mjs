@@ -608,10 +608,11 @@ function deriveOnce(C) {
   // (designer: "the level 1/2 part should be smoothed out by starting stock/gold"). A physical ledger of what a company that plays the table
   // holds: each good's draw against its makers' work and the goods the quest's pull deals of it (each looted good as itself, R80, D-1100
   // point 11), the purchases' goods part in wood (past the pull's goods bought at the stall once the Market stands, as the row has it, D-1087
-  // point 2, R25); gold against the purchases' gold part and the wages. The Core Balancing Table counts the squad's week as Morale one for
-  // one (R1); its gold never buys Morale goods (D-1100 point 23, the designer: "DO NOT FACTOR THIS IN ... player has agency so if theyre short
-  // on goods theyll just not go on quests"): from Lv 3 (Lv 1-2 are the opening's, R24), a week its goods would run short the squad does not
-  // quest and works the makers at home (its WP as hands, no quest pay that week)
+  // point 2, R25); gold against the purchases' gold part and the wages. The squad's week counts as goods one for one every week, as the
+  // Core Balancing Table counts it in production (R1): its WP is hands on the makers, split by need like the producers' (the quest's 1x
+  // part), and the quest's surplus over 1x is progress every week (its gold on the gold ledger). The gold-to-goods question is not modelled
+  // (D-1100 point 23, the designer: "DO NOT FACTOR THIS IN ... player has agency so if theyre short on goods theyll just not go on quests"):
+  // no stall purchase of Morale goods, no markup, no week at home
   const ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'];
   const openScribe = L => Math.max(0, lerp(T.PRESTIGE_STAFF, 2) - row(L).pStaff);
   // the T1 purchase as written (section 9's price row, D-1053): its goods part in wood, its gold part in gold, PURCHASES[0] a week
@@ -626,16 +627,13 @@ function deriveOnce(C) {
   // of it with the input's hands counted (WALK_MAKERS' Clothing is the Tailor with the Farm's flax), a gathered good 1 WP a hand
   const perHand = g => (goods[g] && !goods[g].raw ? 1 + T.PRODUCTION_BONUS : 1);
   const wagesWp = r => (r.m * Math.round(wagePerW * r.base)) / T.WP_TO_GOLD;
-  const HOME_FROM = 3; // R24: Lv 1 and Lv 2 may run short (the opening pays); from Lv 3 on the squad stays home a week its goods would run short
   const opening = t1.map(L => { const r = row(L), w = D.weeks[L - 1], i = L - 1;
     const drawn = Object.keys(NEED_GOOD).filter(n => !mo.outNeeds[i].includes(n));
     const standing = new Set([T.WALK_MAKERS.start, ...T.WALK_ORDER.slice(0, mo.served[i]).map(n => T.WALK_MAKERS[n]).filter(Boolean)]);
-    const hands = (r.producers - openScribe(L)) * r.p - r.pGoods, need = {}, pull = {};
+    const hands = (r.producers - openScribe(L) + r.squad) * r.p - r.pGoods, need = {}, pull = {}; // the producers and the squad (its 1x part as goods, R1)
     for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1 + (NEED_GOOD[n] === 'wood' ? buyGoods : 0); // the purchases' goods part is wood in T1, drawn as a purchase is made
     for (const g of ration) pull[g] = (r.wq.t1?.[g] ?? 0) + (g === 'wood' ? r.stallGoods : 0); // R80: the pull's goods of each kind (won or banked, R64); the row's stall wood (D-1087 point 2)
     const staffed = drawn.filter(n => standing.has(T.WALK_MAKERS[n])).map(n => NEED_GOOD[n]);
-    // a home week makes no purchase: no quest pays its gold, so its gold part and its wood wait (the purchases are made on quest weeks)
-    const needHome = { ...need }; if (needHome.wood != null) needHome.wood -= buyGoods;
     const alloc = (h, from, need) => { const made = {}, net = {}, want = g => Math.max(0, need[g] - from[g]);
       // a good the opening holds none of (OPENING_OUT: herbs, linen, D-1046) is staffed first once its maker stands: it has no stock to draw on
       const first = staffed.filter(g => T.OPENING_OUT.some(n => NEED_GOOD[n] === g)), rest = staffed.filter(g => !first.includes(g));
@@ -644,31 +642,24 @@ function deriveOnce(C) {
       for (const g of rest) made[g] = wantRest > 0 ? (left * want(g)) / wantRest : 0;
       for (const g of ration) { made[g] = (made[g] ?? 0) * perHand(g); net[g] = made[g] + from[g] - (need[g] ?? 0); } // a made good (linen) counts its inputs' hands too (D-1055)
       return { made, net }; };
-    const none = Object.fromEntries(ration.map(g => [g, 0]));
-    const q = alloc(hands, pull, need), hm = alloc(hands + r.squad * r.p, none, needHome), shortAt = f => sum(ration.map(g => Math.max(0, -((1 - f) * q.net[g] + f * hm.net[g]))));
-    // the share of the level's weeks the squad works at home: the least that leaves no good short (all of them if even that cannot)
-    let home = 0;
-    if (L >= HOME_FROM && shortAt(0) > 1e-9) { if (shortAt(1) > 1e-9) home = 1; else { let lo = 0, hi = 1; for (let k = 0; k < 40; k++) { const m = (lo + hi) / 2; if (shortAt(m) > 1e-9) lo = m; else hi = m; } home = hi; } }
-    const madeBy = Object.fromEntries(ration.map(g => [g, (1 - home) * q.made[g] + home * hm.made[g]])), netBy = Object.fromEntries(ration.map(g => [g, (1 - home) * q.net[g] + home * hm.net[g]]));
-    const fromQuest = Object.fromEntries(ration.map(g => [g, (1 - home) * pull[g]]));
-    // the gold a week: on a quest week the card's gold and the pull's (the 1x part's gold is gold in hand) less the pack, less the purchases'
-    // gold part and the stall's wood at the markup; every week the side incomes less the wages (D-1045's opening pays the early rows' too)
-    const questGold = r.wq.goldGross - buyGold - r.stallGoods * mk1, base = r.side - wagesWp(r);
-    // a week's spending comes before its pay (a purchase is made in the week, the quest pays at its end): the ledger's low reads it
-    const spendQuest = buyGold + r.stallGoods * mk1 + wagesWp(r), spendHome = wagesWp(r);
-    return { L, w, made: sum(Object.values(madeBy)), hands, quest: sum(Object.values(fromQuest)), need, needHome, pull, none, q, hm, home, fromQuest, madeBy, netBy, standing: [...standing],
-      questGold, base, spendQuest, spendHome, goldIn: (1 - home) * questGold + base, short: sum(ration.map(g => Math.max(0, -netBy[g]))) }; });
+    const { made: madeBy, net: netBy } = alloc(hands, pull, need), fromQuest = pull;
+    // the gold a week: the quest's surplus gold over its 1x part (the 1x part is the squad's goods above: counted once, R83) and the side
+    // incomes, less the purchases' gold part, the row's stall wood at the markup (D-1087 point 2) and the wages (D-1045's opening pays the
+    // early rows' wages too). A week's spending comes before its pay (a purchase is made in the week, the quest pays at its end)
+    const spend = buyGold + r.stallGoods * mk1 + wagesWp(r), goldIn = r.wq.goldPart + r.side - spend;
+    return { L, w, made: sum(Object.values(madeBy)), hands, quest: sum(Object.values(fromQuest)), need, pull, fromQuest, madeBy, netBy, standing: [...standing],
+      spend, goldIn, short: sum(ration.map(g => Math.max(0, -netBy[g]))) }; });
   // D-1054 (E-0376 round 5's final run: the water and wood ran out in week 3 and Morale fell under Lv 2's support): the level ledger
   // averages a producer over the makers; the game has WHOLE producers, one maker each a week, and a researched maker stands from week 2
   // (research needs the Prestige the Library's Scribe holds at the end of week 1). The weekly ledger: each week every producer works the
   // standing maker whose goods hold the fewest weeks of their net draw (a sensible player), the Work Yard's work split over water and wood
-  // by draw; the pull's goods arrive as on the level ledger; from Lv 3 a week a good would run short the squad works at home instead (its
-  // whole people on the makers). Each good's opening is the lowest point of either ledger.
+  // by draw (the squad's members among them, its 1x part as goods); the pull's goods arrive as on the level ledger. Each good's opening is
+  // the lowest point of either ledger.
   const tEnd = Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9);
   const makerGoods = mk => Object.keys(NEED_GOOD).filter(n => T.WALK_MAKERS[n] === mk).map(n => NEED_GOOD[n]);
-  const runWeekly = (st0, gold0) => { const st = { ...st0 }, lo = Object.fromEntries(ration.map(g => [g, Math.min(0, st0[g])])), out = []; let gold = gold0, goldLo = gold0, homeWeeks = 0;
+  const runWeekly = (st0, gold0) => { const st = { ...st0 }, lo = Object.fromEntries(ration.map(g => [g, Math.min(0, st0[g])])), out = []; let gold = gold0, goldLo = gold0;
     for (let wk = 0; wk < tEnd; wk++) {
-      const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.round(r.producers - openScribe(L));
+      const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.round(r.producers - openScribe(L)) + r.squad;
       const standing = o.standing.filter(mk => mk === T.WALK_MAKERS.start || wk >= 1), drawnG = Object.keys(o.need);
       const week = (n, from, need) => { const work = {}, net = g => (need[g] ?? 0) - (from[g] ?? 0);
         for (let k = 0; k < n; k++) { // each hand to the standing maker whose drawn goods hold the fewest weeks of net draw (plus the work already sent there; a good the opening holds none of, herbs and linen, first until its week is covered)
@@ -680,18 +671,16 @@ function deriveOnce(C) {
         for (const [mk, w] of Object.entries(work)) { const gs = makerGoods(mk).filter(g => drawnG.includes(g)), tot = sum(gs.map(g => Math.max(1e-9, net(g)))); for (const g of gs) made[g] = (made[g] ?? 0) + (w * Math.max(1e-9, net(g)) * perHand(g)) / tot; }
         const end = Object.fromEntries(ration.map(g => [g, st[g] + (made[g] ?? 0) + (from[g] ?? 0) - (need[g] ?? 0)]));
         return { work, made, end }; };
-      let x = week(n0, o.pull, o.need), home = false;
-      if (L >= HOME_FROM && ration.some(g => x.end[g] < -1e-9)) { x = week(n0 + r.squad, o.none, o.needHome); home = true; homeWeeks++; } // short: the squad works at home this week (D-1100 point 23)
+      const x = week(n0, o.pull, o.need);
       for (const g of ration) { st[g] = x.end[g]; lo[g] = Math.min(lo[g], st[g]); }
-      const spend = home ? o.spendHome : o.spendQuest; goldLo = Math.min(goldLo, gold - spend);
-      gold += (home ? 0 : o.questGold) + o.base;
-      out.push({ week: wk + 1, L, work: { ...x.work }, made: x.made, home, stock: { ...st }, gold });
+      goldLo = Math.min(goldLo, gold - o.spend); gold += o.goldIn;
+      out.push({ week: wk + 1, L, work: { ...x.work }, made: x.made, stock: { ...st }, gold });
     }
-    return { weeks: out, lo, goldLo, gold, homeWeeks }; };
+    return { weeks: out, lo, goldLo, gold }; };
   const runLevels = (st0, gold0) => { const st = { ...st0 }, lo = Object.fromEntries(ration.map(g => [g, Math.min(0, st0[g])])), out = []; let gold = gold0, goldLo = gold0;
     for (const o of opening) { const start = { ...st }, g0 = gold;
       for (const g of ration) { st[g] += o.w * (o.netBy[g] ?? 0); lo[g] = Math.min(lo[g], st[g]); }
-      goldLo = Math.min(goldLo, g0 - ((1 - o.home) * o.spendQuest + o.home * o.spendHome)); // the level's first week's spending before its pay
+      goldLo = Math.min(goldLo, g0 - o.spend); // the level's first week's spending before its pay
       gold += o.w * o.goldIn; goldLo = Math.min(goldLo, gold, g0 + Math.min(0, o.w * o.goldIn));
       out.push({ L: o.L, start, end: { ...st }, goldStart: g0, gold }); }
     return { levels: out, lo, goldLo, gold }; };
@@ -703,9 +692,14 @@ function deriveOnce(C) {
   // the stock as written: each good's lowest point rounded up (D-1055); wood at least START_WOOD (R26, D-1100 point 5)
   const stockUnits = Object.fromEntries(ration.map(g => [g, Math.ceil((byGood[g] / val(g)) * 100 - 1e-9) / 100]));
   stockUnits.wood = Math.max(T.START_WOOD, stockUnits.wood);
-  const stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)]));
+  // the weekly ledger's producers follow the stock (a sensible player staffs what runs short), so a run from the written stock can dip where
+  // the run from none did not: each good is raised by its dip until neither ledger dips (a fixed point; the stock as written, R24)
+  let stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)])), wk1 = runWeekly(stockWp0, 0), lv1 = runLevels(stockWp0, 0);
+  for (let k = 0; k < 20 && ration.some(g => !T.OPENING_OUT.some(x => NEED_GOOD[x] === g) && Math.min(wk1.lo[g], lv1.lo[g]) < -1e-6); k++) {
+    for (const g of ration) if (!T.OPENING_OUT.some(x => NEED_GOOD[x] === g)) { const dip = -Math.min(0, wk1.lo[g], lv1.lo[g]); if (dip > 0) stockUnits[g] = Math.ceil(((stockWp0[g] + dip) / val(g)) * 100 - 1e-9) / 100; }
+    stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)])); wk1 = runWeekly(stockWp0, 0); lv1 = runLevels(stockWp0, 0);
+  }
   // gold: the lowest point of either ledger run from the written stock (it never goes under 0), to the 5 gold
-  const wk1 = runWeekly(stockWp0, 0), lv1 = runLevels(stockWp0, 0);
   const startGold = Math.ceil((-Math.min(0, wk1.goldLo, lv1.goldLo) * T.WP_TO_GOLD) / 5) * 5;
   D.weekly = wk1.weeks.map(w => ({ ...w, gold: w.gold + startGold / T.WP_TO_GOLD }));
   D.ledgerCheck = { stockLo: Math.min(...ration.map(g => Math.min(wk1.lo[g], lv1.lo[g]))), goldLo: Math.min(wk1.goldLo, lv1.goldLo) * T.WP_TO_GOLD + startGold}; // R24: from the written opening no good under 0, gold never under 0
@@ -713,7 +707,6 @@ function deriveOnce(C) {
   opening.forEach((o, i) => { const l = lv1.levels[i]; o.stockStart = l.start; o.stockEnd = l.end; o.gold = l.gold - l.goldStart; });
   const woodWp = stockWp0.wood, goodsWp = sum(Object.values(stockWp0)) - woodWp;
   D.walkMakers = opening.map(o => o.standing); D.walkHands = opening.map(o => o.hands); D.walkQuest = opening.map(o => o.quest);
-  D.homeT1 = { weeks: wk1.homeWeeks, levels: opening.map(o => o.home), buys: sum(opening.map(o => o.w * (1 - o.home))) * D.treePer[0], planned: sum(opening.map(o => o.w)) * D.treePer[0] }; // D-1100 point 23: the weeks the squad works at home on the weekly ledger; each level's share on the level ledger
   // the gold left at the T1 peak is not idle: T2's price is pinned at its middle row, so its early levels need it (the T2 walkthrough).
   // So no separate tier-upgrade sink (the designer's "gold isnks" idea, D-1046 point 2b): on paper T1's late gold is T2's early gold
   const leftT1 = startGold + lv1.gold * T.WP_TO_GOLD;
@@ -772,7 +765,7 @@ function deriveOnce(C) {
       gloomy: [1, 2].map(k => T.POINTS_PER_WP * (mo.gets[L - 1] + (mo.served[L - 1] < T.WALK_ORDER.length ? X1 : 0)) - k * T.TRAIT_SHARE * mo.forLevel[L + 1]), // D-1054: a trait is a share of the next level's Morale
       gloomyBare: [1, 2].map(k => T.POINTS_PER_WP * mo.gets[L - 1] - k * T.TRAIT_SHARE * mo.forLevel[L + 1]) };
     const o = opening[L - 1]; bought += buys; gold += o.gold * T.WP_TO_GOLD; stockWp = sum(Object.values(o.stockEnd));
-    out.goldEnd = gold; out.stockEnd = stockWp; out.ledger = { need: o.need, made: o.madeBy, quest: o.fromQuest, pull: o.pull, start: o.stockStart, end: o.stockEnd, home: o.home };
+    out.goldEnd = gold; out.stockEnd = stockWp; out.ledger = { need: o.need, made: o.madeBy, quest: o.fromQuest, pull: o.pull, start: o.stockStart, end: o.stockEnd };
     return out; });
   // the old numbers (pass 1's first write): every tier-1 item drew the peak's 1.2 WP from Lv 1, a ration 0.025 on top, Lv 2 asked 10 Morale;
   // the game's Lv 1: a quester, a Scribe and one producer of 3, the 15 vegetables' bridge
