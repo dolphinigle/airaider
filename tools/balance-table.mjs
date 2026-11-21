@@ -9,7 +9,8 @@
 //   node tools/balance-table.mjs --fresh       re-read the engine's content (it is cached by the sources' change times)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { loadContent, ROOT } from './balance/content.mjs';
+import { loadContent, ROOT, V5 } from './balance/content.mjs';
+import { apply as applyParams } from './balance/params-edit.mjs';
 import { derive } from './balance/derive.mjs';
 import { BLOCKS, render } from './balance/tables.mjs';
 import { writes } from './balance/writes.mjs';
@@ -63,6 +64,9 @@ if (flag('--trace')) {
   console.log(`| (hand-set, not written) events.freeGoodsWp ${C.P.events?.freeGoodsWp ?? '-'}, base.seedUnits ${C.P.base.seedUnits} | hand-set | Claude's / the design's: an event's payoff (outside the key table, like the ladder's prizes), a yield upgrade's seed units (D-0305, D-0308): listed for the designer (D-1055) |`);
   console.log(`| data/balance.json itemValueWp | ${short(D.items.tierWp)} | balance-numbers.md "items": ITEM_WP x the merc WP at each tier's middle level |`);
 } else if (flag('--check')) {
+  // round 3 (E-0382 audit): the written params are the derivation's: a balance-apply --dry-run would change nothing (run balance-apply on a miss)
+  { const rep = applyParams(readFileSync(join(V5, 'src/engine/params.ts'), 'utf8'), ops).report.filter(r => r.state === 'set' || r.state === 'new');
+    if (rep.length) D.indicators.push({ key: 'apply', text: `params.ts differs from the derivation in ${rep.length} key${rep.length === 1 ? '' : 's'}: ${rep.map(r => r.path).slice(0, 8).join(', ')}`, fix: 'node tools/balance-apply.mjs (then --dry-run is empty)' }); }
   console.log(render(D, 'indicators'));
   process.exit(D.indicators.length ? 1 : 0);
 } else if (flag('--doc')) {

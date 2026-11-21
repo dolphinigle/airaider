@@ -301,6 +301,7 @@ describe('a run (quests.md "A run")', () => {
     const m = s.roster.mercs[0]!;
     for (const kind of ['grow', 'shrink', 'fail'] as const) {
       const q = clone(s.quest.board[1]!);
+      for (const n of q.nodes) if (n.kind === 'fight') n.gold = 20; // a line with gold to shrink (E-0382: a T1 easy card's gold part is small)
       const out = { kind, amount: kind === 'fail' ? 0 : 7 };
       q.nodes = [{ kind: 'check', skill: 'Athletics', pass: out, fail: out, drop: null }, ...q.nodes];
       const x = withRun(s, q, [m.id]);
@@ -322,7 +323,7 @@ describe('a run (quests.md "A run")', () => {
     const s = hardGame(24);
     const q = clone(s.quest.board.find(q => q.difficulty === 'hard')!);
     const m = s.roster.mercs[0]!;
-    const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop)!.drop!;
+    const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop && n.drop.kind !== 'box')!.drop!; // a box's gold comes home with the quest's
     // two fights, the first holding a drop, then the rest
     q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 11, drop };
     q.mods = []; q.level = 1; // E-0371: a fight the squad wins (the harsher mods can take this one)

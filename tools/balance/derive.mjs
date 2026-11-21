@@ -146,11 +146,16 @@ export function derive(C) {
   let D = deriveOnce(C), last = null, weights = Object.fromEntries(C.loot.rows.map(r => [r.row, r.weight]));
   const cache = new Map();
   const key = X => [...X.priceWp, X.unknown.base0, X.unknown.step0, ...Object.values(X.loot?.questGold ?? {}).flat()], wkey = X => Object.values(X.loot?.game ?? {});
+  // round 3 (the audit): the fit converges ON its targets (each count within the 3% deadband), so a fresh apply re-derives what it wrote
+  const fitOk = X => !LM || !X.loot || [['rec', X.loot.target.rec], ['cap', 0.5 * X.loot.game.rec], ['mat', X.loot.target.mat]].every(([k, t]) => Math.abs(X.loot.game[k] - t) <= 0.03 * Math.max(1, t) || (k !== 'mat' && X.loot.weights[k === 'rec' ? 'recruit' : 'captive'] <= X.loot.floor + 1e-12));
   // converged: the prices and the Unknown fit to 0.1%, the tickets a game loot deals to 1%
-  for (let i = 0, lw = null; i < 40 && (last == null || key(D).some((x, k) => Math.abs(x - last[k]) > 1e-3 * Math.abs(x)) || wkey(D).some((x, k) => Math.abs(x - lw[k]) > 1e-2 * Math.abs(x))); i++) {
+  for (let i = 0, lw = null; i < 80 && (last == null || key(D).some((x, k) => Math.abs(x - last[k]) > 1e-3 * Math.abs(x)) || wkey(D).some((x, k) => Math.abs(x - lw[k]) > 1e-2 * Math.abs(x)) || !fitOk(D)); i++) {
     lw = wkey(D);
+    // round 3 (the audit): the weights move only once the prices and the coin splits have settled (a fresh apply starts from the written
+    // weights, and early passes read the first pass's 0.5 splits), so the fit lands where the last apply left it
+    const settled = last != null && QG != null && key(D).every((x, k) => Math.abs(x - last[k]) <= 1e-3 * Math.abs(x));
     last = key(D);
-    if (D.lootFit) weights = { ...weights, ...D.lootFit.next };
+    if (D.lootFit && settled) weights = { ...weights, ...D.lootFit.next };
     if (D.loot?.questGold) QG = D.loot.questGold;
     const goodGold = [0, 1, 2, 3, 4].map(t => Object.values(D.goods).filter(g => g.tier === t).map(g => Math.round(g.value * T.WP_TO_GOLD * 100) / 100).sort((a, b) => a - b));
     const er = Array.from({ length: T.MAX_LEVEL }, (_, k) => Math.round(quest('easy', k + 1).budget * T.WP_TO_GOLD)); // the written P.loot.easyReward (writes.mjs)
@@ -211,7 +216,7 @@ function deriveOnce(C) {
   // budget left it takes), else the ladder's relic (a Material made outside the loot: an easy quest's loot half at the level, outsideValue);
   // forged with one pick (the Type, x (1 - pickCut)) and the Forge's upgrades bought by then (x (1 + forgeUpgradeValue x their share: one a
   // tier, Claude's: those of its tier and below)). The Value bands are the written P.relic.valueRows (writes.mjs, the same quest()).
-  { const R = C.P.relic, valueRows = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round((quest('nightmare', T.MAX_LEVEL).budget * T.WP_TO_GOLD) / 2)];
+  { const R = C.P.relic, valueRows = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(quest('nightmare', T.MAX_LEVEL).budget * T.WP_TO_GOLD * T.COIN_SHARE.nightmare)]; // 5★: a whole nightmare quest's coin (D-1099 point 16)
     const ups = (C.buildings.find(b => b.name === 'Forge')?.nodes ?? []).filter(n => n.kind === 'special');
     D.relicValue = L => { const r = row(L), un = lootUnlocks(L), lt = r.wq.loot, fromLoot = un.forge && lt.mat > 1e-9;
       const raw = fromLoot ? (lt.matV / lt.mat) * T.WP_TO_GOLD : Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - (QG?.easy?.[tierOf(L) - 1] ?? 0.5))); // outsideValue: the easy card's loot part
@@ -878,6 +883,8 @@ function deriveOnce(C) {
   if (PREVFIT) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) if (kk !== 'captive' && lo.game[k] > lo.target[k] && W0[kk] < 0.75 * PREVFIT.w[kk] && lo.game[k] > 0.98 * PREVFIT.game[k]) { lo.next[kk] = lo.floor; if (kk === 'recruit') lo.next.captive = Math.max(1e-7, lo.next.captive * (lo.floor / W0.recruit)); }
   PREVFIT = { w: W0, game: lo.game };
   if (!LM) lo.next = { recruit: W0.recruit, captive: W0.captive, material: W0.material }; // the first pass has no model: no counts yet
+  // round 3 (the audit): a deadband, so a fresh apply re-derives the weights it wrote: a count within 3% of its target keeps its weight (the written weights carry 3 figures)
+  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) { const tg = k === 'cap' ? 0.5 * lo.game.rec : lo.target[k]; if (Math.abs(lo.game[k] - tg) <= 0.03 * Math.max(1e-9, tg)) lo.next[kk] = W0[kk]; }
   D.lootFit = { next: lo.next };
   { const tot = lo.game.rec + lo.game.cap + lo.game.mat; D.unknownKinds = { recruit: r2((100 * lo.game.rec) / tot), captive: r2((100 * lo.game.cap) / tot), material: r2((100 * lo.game.mat) / tot) }; } // the kinds' shares of the tickets loot deals a game (forge.ts drawKind)
   lo.weights = W0;
@@ -906,8 +913,11 @@ function deriveOnce(C) {
   // 10 XP a WP; budget = that x 1.75 x (1 + the Hall's E, the row's target); the bonus over the captive's price (mult - 1) x the ask;
   // its weeks the lessons back to back below Lv 11, side by side from Lv 11 (two Trainers). The pillar's place: a Trainer-week's surplus
   // against a quester-week's (the weekly quest's expected surplus / its squad), the squad column's "about the same per WP" (captives.md)
-  lo.requests = [6, 11, 16, 21].map(L => { const w = lerp({ 1: 2, 11: 3, 21: 4 }, L), xp = w * 10 * (P(L) - P(1)), askWp = (2 * xp) / 10, m = (C.P.broker?.mult ?? {}).easy ?? 1.75, r = row(L);
-    const budget = askWp * m * (1 + r.eff), weeks = L < 11 ? 2 * w : w, trainers = L < 11 ? 1 : 2, bonus = budget - askWp;
+  // round 3 (the audit): one lesson's weeks are the engine's lessonWeeksAt (P.training.lessonWeeks: 1 + 0.05 a level below Lv 11, 3 + 0.1 a
+  // level from it), XP(L) = round(w(L) x xpPerWp x (WP(L) - WP(1))) as skillXpTo; the ask's weeks askWeeks (back to back below Lv 11)
+  const LW = C.P.training.lessonWeeks, wAt = L => (L < LW.at ? LW.low + LW.lowPerLevel * (L - 1) : LW.high + LW.highPerLevel * (L - LW.at)), xpPer = C.P.training.xpPerWp ?? 10;
+  lo.requests = [6, 11, 16, 21].map(L => { const w = wAt(L), xp = Math.round(w * xpPer * (P(L) - P(1))), askWp = (2 * xp) / xpPer, m = (C.P.broker?.mult ?? {}).easy ?? 1.75, r = row(L);
+    const budget = askWp * m * (1 + r.eff), weeks = L < LW.at ? 2 * w : w, trainers = L < LW.at ? 1 : 2, bonus = budget - askWp;
     return { L, xp, askWp, budget, gold: budget * T.WP_TO_GOLD, weeks, trainers, perTrainerWeek: bonus / (weeks * trainers), perQuester: r.wq.expected / r.squad }; });
   // the Inn's and the Captive Market's ticket IR (D-1099 points 13 to 15): IR = k x the staff's base WP x the Effectiveness bonus; k so a
   // one-worker building at the Lv 21 row (base WP BASE(21), the no-toggle buildings' Effectiveness: the row less its toggles) gives INN_IR_TOP
@@ -919,13 +929,25 @@ function deriveOnce(C) {
   // (easy and medium at all four, hard from T3, nightmare T4), one a tier: the pull's gold share falls as the budget grows (small budgets fit
   // fewer things), so one split a difficulty missed T1 by 4 points (the first round-2 check); a tier below its first takes its first's; requests keep half
   lo.questGold = {}; lo.coin = {};
-  for (const d of Object.keys(T.QUEST)) { const Ls = T.TIER_MID.filter(L => tierOf(L) >= T.QUEST[d].from), sv = [];
-    for (const L of Ls) { const q0 = quest(d, L); let sh = 0.5;
-      for (let k = 0; k < 8; k++) { const lt = lootWp(d, q0.budget * (1 - sh), q0.Lc), g = lt.gold / Math.max(1e-9, q0.budget * (1 - sh)); sh = Math.min(1, Math.max(0, (T.COIN_SHARE[d] - g) / (1 - g))); }
-      sv.push(sh); }
-    lo.questGold[d] = [1, 2, 3, 4].map(t => { const i = Ls.findIndex(L => tierOf(L) === t); return r3(sv[Math.max(0, i)]); });
-    lo.coin[d] = Ls.map(L => { const q0 = quest(d, L); return { L, coin: q0.coin }; }); }
-  if (LM && QG) for (const d of Object.keys(T.QUEST)) for (const x of lo.coin[d]) if (Math.abs(x.coin - T.COIN_SHARE[d]) > 0.03) bad('coin', `${d} at Lv ${x.L}: the coin is ${Math.round(100 * x.coin)}% of the reward, the designer's ${Math.round(100 * T.COIN_SHARE[d])}%`, 'COIN_SHARE (one split a difficulty)');
+  // round 3 (the audit): a tier's split is fitted where the difficulty is PLAYED, the levels whose weekly quest it is (weeks-weighted mean of
+  // each level's solved split; easy at Lv 1); a tier where it is never the weekly quest takes its middle row (its cards are still dealt).
+  // The indicator reads the coin at every played level
+  // the split by bisection on coin(s) = s + (1 - s) x g((1 - s) x budget) (a small pull pays mostly gold, so the fixed point s = (c - g) / (1 - g)
+  // oscillated at Lv 1); at s = 0 a coin over the target leaves the split at 0 (the indicator reads the rest)
+  const solve = (d, L) => { const q0 = quest(d, L), coin = sh => { const b = q0.budget * (1 - sh); return sh + (b > 0 ? lootWp(d, b, q0.Lc).gold / q0.budget : 0); };
+    if (coin(0) >= T.COIN_SHARE[d]) return 0;
+    let lo = 0, hi = 1; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; if (coin(m) < T.COIN_SHARE[d]) lo = m; else hi = m; }
+    return (lo + hi) / 2; };
+  for (const d of Object.keys(T.QUEST)) {
+    lo.questGold[d] = [1, 2, 3, 4].map(t => { const played = LEVELS.filter(L => tierOf(L) === t && row(L).wq.d === d && weeksAt(L) > 0);
+      if (played.length) { const w = played.map(weeksAt), sv = played.map(L => solve(d, L)); return r3(sum(sv.map((x, i) => x * w[i])) / sum(w)); }
+      return tierOf(T.TIER_MID[t - 1]) >= T.QUEST[d].from || t === 1 ? r3(solve(d, T.TIER_MID[t - 1])) : null; });
+    const first = lo.questGold[d].find(x => x != null); lo.questGold[d] = lo.questGold[d].map(x => x ?? first);
+    lo.coin[d] = LEVELS.filter(L => row(L).wq.d === d).map(L => ({ L, coin: row(L).wq.coin })); }
+  if (LM && QG) for (const d of Object.keys(T.QUEST)) for (const x of lo.coin[d]) if (Math.abs(x.coin - T.COIN_SHARE[d]) > 0.03) bad('coin', `${d} at Lv ${x.L} (its weekly quest): the coin is ${r1(100 * x.coin)}% of the reward, the designer's ${Math.round(100 * T.COIN_SHARE[d])}%`, 'COIN_SHARE (one split a difficulty and tier)');
+  // round 3 (the audit): the Material supply against the relic slots by tier (loot + the ladder's Materials and relics, against the anchor relics)
+  lo.matSupply = [2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat + (t < fT ? 0 : 0), ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, need: lo.relicsAt[t - 1] }));
+  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) bad('relics', `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}) against the ${r1(x.need)} the split's anchors put in the slots`, 'the Material weight (fitted on the game total)'); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 

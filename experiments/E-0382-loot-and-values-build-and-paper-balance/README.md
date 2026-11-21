@@ -118,4 +118,17 @@ One sanity run, not a tuning input (`bench --quick`, seeds 1-2 x 60 then 1 x 120
 
 **Flags left:** the captive reading (half the recruits loot deals, as the coordinator kept). The coin drifts between the tier middles: easy 80% at Lv 1, medium 55% at Lv 6, because the pull's gold share is not constant in a tier; one split a tier is the table's grain.
 
+### Step 4, round 3 (agent 4, 2026-11-22): the audit's mechanical findings
+
+**`--check`:** two indicators, both new and only reported, not retuned. They are the Material supply against the relic slots by tier, and the Material fit's method is the designer's: T3 44.2 (loot 38.2 + ladder 6) against 60.6; T4 85.4 (75.4 + 10) against 67.6; T2 within 10%. **A fresh apply is idempotent:** `--check` now flags params.ts differing from the derivation, and after the last apply it differs in nothing (one key moved on that write: `unknownKinds`, by 0.01). Tests: 1017 pass, 70 skipped, typecheck clean. The WP golden was regenerated (first change seed 1 week 1 start: starting gold 140 -> 135).
+
+**The fixes:**
+1. **The captive request budget** reads the engine's `lessonWeeksAt` / `skillXpTo`. An easy ask at Lv 6 is 2 x 36 XP x 1.75 x 1.10 = 139 gold over 2.5 weeks (was 274 / 5); Lv 11 / 16 / 21 are unchanged (1,260 / 4,774 / 17,326). A Trainer-week's surplus at Lv 6 is 2.7 WP (a quester-week 7.6).
+2. **The coin share**, fitted where each difficulty is PLAYED (the weeks-weighted mean of each played level's split in its tier; a tier it is never the weekly quest in takes its middle row), solved by bisection. The old fixed point oscillated at Lv 1. The new indicator reads every played level. Readings: easy Lv 1 70.0%. Medium Lv 2-11: 62.3 / 61.8 / 61.0 / 58.0 / 57.4 / 59.3 / 60.0 / 60.1 / 60.3 / 60.3%. Hard Lv 12-16: 50.2 / 49.8 / 49.5 / 50.0 / 48.5%. Nightmare Lv 17-21: 39.4 / 39.9 / 40.0 / 40.4 / 40.4%. All within 3 points, so one split a tier holds: easy [0.125, 0.516, 0.526, 0.531], medium [0.384, 0.422, 0.44, 0.455], hard [0.301, 0.301, 0.344, 0.318], nightmare [0.23, 0.23, 0.23, 0.175].
+3. **Idempotent apply.** The weights move only once the prices and the splits settle. A count within 3% of its target keeps its written weight, and the loop runs until the counts sit on their targets. Weights: recruit 0.0022, captive 0.00399, Material 0.0992; tickets a game 8.8 / 4.36 / 141.2 against 9 / 4.4 / 140.4.
+4. **Stale text** fixed: loot/index.ts (inBox, openBox), the params boxTopIr comment, loot.mjs (3 points), captives.md (`broker.minLevel` 2 is Claude's). **The 5★ Value band** re-derived on its rule, "a whole nightmare quest's gold reward at the top": since D-1099 point 16 that is its coin, 40% of the Lv 21 nightmare reward, so 2,553 gold (was its gold half, 3,191). relics.md updated.
+5. **`quest.unknownKinds`**, a new trace row: 5.70 / 2.82 / 91.47 = each kind's share of the tickets loot deals a game. So the Market's Unknown wares and the events' free Unknown (`drawKind`) are about 91% Materials once the Forge stands. Flagged as a side effect of the fitted counts.
+
+Other values re-derived on this pass: one price a tier 60 / 246 / 1,703 / 10,105 gold; Lv 21 about week 726; `relicModByStar` 0.047 / 0.062 / 0.092 / 0.136 / 0.196 (the lower 5★ band moves the anchors' Value stars).
+
 ## Verdict

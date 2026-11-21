@@ -33,7 +33,7 @@ export interface LootOpts {
   from: Ticket['from'];    // where its Unknowns say they came from
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
   leanMult?: number;       // the lean's multiplier (P.loot.leanMult; the War Room's super lean P.loot.superLeanMult)
-  inBox?: boolean;         // a lootbox's contents: no gold row and no box (D-1099 point 2)
+  inBox?: boolean;         // a lootbox's contents: no box row (D-1099 points 2, 20: gold is drawn inside)
 }
 /** A pull: the things and the gold the rest was paid in. */
 export interface LootPull { drops: Drop[]; gold: number }
@@ -71,7 +71,7 @@ function fit(o: LootOption, price: number, left: number): number | null {
   }
 }
 
-/** A lootbox's contents: a pull on its worth at its star's increased rarity, capped at Mythic, no gold or box inside (D-1099 point 2). */
+/** A lootbox's contents: a pull on its worth at its star's increased rarity, capped at Mythic, never a box inside; gold is drawn like any pull's (D-1099 points 2, 20). */
 export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'>): Lootbox {
   const inner = loot(s, worth, { cap: P.loot.boxCap, ir: boxIr(star), level: o.level, from: o.from, inBox: true });
   const best = Math.max(0, ...inner.drops.map(d => d.tier));

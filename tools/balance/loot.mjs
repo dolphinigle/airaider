@@ -54,7 +54,7 @@ export function lootModel(C, o) {
     })])) }));
   const fits = (x, B) => (x.all ? B >= 1 : x.costs ? x.costs[0] <= B : x.cost <= B); // goods: checked in draw() on the row's price
   const unlocked = (p, r, x) => (r.unlock === 'goods' ? x.thing !== 'goods' || x.goodsTier <= p.goodsMax : r.unlock === 'prison' ? p.pens : r.unlock === 'forge' ? p.forge : true);
-  // Gauss-Legendre (5 points) over the uniform ±variance
+  // Gauss-Legendre (3 points, below) over the uniform ±variance
   const GL = [[-0.7745966692, 0.5555555556], [0, 0.8888888889], [0.7745966692, 0.5555555556]].map(([x, w]) => [1 + vari * x, w / 2]); // Gauss-Legendre (3 points) over the uniform ±variance
   const GN = 110, GMAX = 2e7, lg = Math.log(GMAX) / (GN - 1), grid = Array.from({ length: GN }, (_, i) => Math.exp(i * lg));
   const profiles = new Map();
