@@ -187,6 +187,14 @@ The designer, verbatim: "IDEA (dont implement yet): some event should involve ce
 
 The designer, verbatim: "eventually we also want to add leans to contract offices." Leans like the War Room's targeting and the Inn's and the Captive Market's notices (D-1068), on the Contracts Office's board (which offers it deals). Not designed.
 
+## FT-021 — Quest text nobody reads: rework or remove
+
+**Status:** designer note, later · **Reported:** 2026-11-21 (the NEW GAME playtest)
+
+The designer, verbatim: "quest text is read by nobody, so probably need to rework or just remove it or something, its wasted ai tokens."
+
+Claude's note, for when this is picked up: the quest card call (`v5/src/ai/prompts/quest.ts`, one call per board quest) does more than write the title and hook. It also picks the fight twists and check skills from the engine's deal, the Weak/Resist pair for Unknown foes, and names the foes and the boss, and the run call reads those names. Cutting the text means the engine picks those itself and the run call gets them from the engine. Not decided.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
