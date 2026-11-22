@@ -6,7 +6,7 @@ The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance docum
 **Contents**
 1. Start here: how a pass runs, how a ruling enters, the tools
 2. Core principles
-3. The rules (R1 to R87), then "Notes, not checked" and "Who sets each tunable"
+3. The rules (R1 to R92), then "Notes, not checked" and "Who sets each tunable"
 4. The Core Balancing Table, and `--check`'s indicators
 5. Derived blocks
 6. Open questions for the designer
@@ -253,7 +253,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i suggest starting with 10 wood as starting point." (D-1100 point 5).
 - **Reads:** the opening's starting stock.
 - **Check:** `R26` (the written starting wood = max(`START_WOOD`, the derived lowest point)).
-- **Status:** holds (E-0383): `START_WOOD` 10 (the designer's); the derived lowest point is 5.3 (D-1101: the weekly ledger counts whole hands, never more than the row's company).
+- **Status:** holds (E-0383): `START_WOOD` 10 (the designer's); the derived lowest point is 5.4 (D-1101: the weekly ledger counts whole hands, never more than the row's company).
 
 **R27. A path a player can skip stays viable;** the paper models the standard path.
 - Designer: "a company can FORGO linen if they instead tunnel focus to, say, mess hall upgrade and providing T2 goods early. but yea for balancing do the above instead." (D-1045).
@@ -364,7 +364,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "shouldnt the item share be part of the calc? for example, say on medium 6. it has a battle item costing 1/4 of the merc wp right? so the calc should be: (2 x 7.2 + 1/4 * 7.2) x 2.5?" / "ok still too high. how about 1.75, 2x, 2.25, and 2.5x?" / "nvm two T1 and one T3 is the way" / "nightmare odds should be fixed is all" (2026-11-18); "war room effectiveness should be change to nicrease the reward budget instead" (D-1019); "pls rebalance the core balancing table so that quests on MEDIUM difficulty is balanced assuming all mercs there are given an item, for hard, two mercs with T1 item and one with T3, for nightmare, one T1, one T3, and one T4. afaik on medium its currently balanced by only having an item on one merc." (D-1104).
 - **Reads:** the threat's row and its squad (R9); `QUEST`; the quests block.
 - **Check:** `R42` (each difficulty's budget at Lv 3 / 9 / 14 / 19 by the formula, the pack computed apart; the multipliers, packs and medium's per-merc pack are the table's; a packed difficulty's pack is one item a merc of the squad at every level it can be packed).
-- **Status:** holds (D-1104): medium's pack 2 T1 at squad 2 (was one in all): its budget at Lv 6 20.1 WP (201 gold, was 17.7 / 177), at Lv 11 45.6 (456, was 40.8 / 408); its expected surplus 7.5 / 16.8 WP (was 6.6 / 15.1).
+- **Status:** holds (D-1104): medium's pack 2 T1 at squad 2 (was one in all): in the quests block (medium is dealt from Lv 7, R44) its budget at Lv 6 20.1 WP (201 gold, was 17.7 / 177), at Lv 11 45.6 (456, was 40.8 / 408); its expected surplus 7.5 / 16.8 WP (was 6.6 / 15.1).
 
 **R43. A battle item's budget is ⅓ / ⅓ / 1.3 / 4.2 of a merc's WP by tier, its value read at the tier's middle row;** the T3 and T4 shares are raised from 1× and 3× for the Arsenal's discount.
 - Designer: "let's make T1 and T2 share at 1/3 of a merc Wp, T3 at 1x merc WP, and T4 and 3x merc WP." / "if it makes quest reward too low you can increase the T3/T4 WP cost multiplier" (2026-11-18).
@@ -400,13 +400,13 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "the progress WP should get increasingly higher, and the percentage should not drop, ideally should remain roughly the same" (2026-11-18); "(1) its fine. in practice you get more "slots", since contract office, relic forging, and captive selling is progress too. do write there." (D-1100 point 22).
 - **Reads:** every row's "Progress WP a week" and "Progress / company WP".
 - **Check:** `R35` (the progress never falls); the share is shown in the Core Balancing Table, not an indicator.
-- **Status:** holds (D-1100 point 22): the share is 44% at Lv 2 to 22% at Lv 6, 27% → 15% over T2 (D-1104; was 24% → 13%), 33% → 24% over T3, 28% → 20% over T4 (D-1101 point 5).
+- **Status:** holds (D-1100 point 22): the share is 42% at Lv 2 to 21% at Lv 6, 27% → 15% over T2, 31% → 22% over T3, 28% → 20% over T4 (D-1104; T2 was 24% → 13%).
 
 **R49. Purchases a week are 2 / 1.5 / 1 / ½ in T1-T4; a purchase's total price (gold + goods) = the progress a week ÷ purchases a week at its tier's middle row, one price a tier.** The goods are inside the price (a third, Claude's).
 - Designer: "so you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week" in that table." / "ok try 2 / 1.5 / 1 / 0.5." / "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)" (2026-11-18; "ok try …" 2026-11-19).
 - **Reads:** Lv 3 / 9 / 14 / 19; the prices block.
 - **Check:** `R49` (`PURCHASES`; each tier's goods part + gold part = its price).
-- **Status:** holds (D-1104): 1.52 / 12.0 / 79.6 / 420.1 WP, 15 / 120 / 796 / 4,201 gold (T2 was 10.7 / 107 with medium's one T1 in all). T4's weeks a level 83.8 → 96.9 (the goods past the goods part left out of progress).
+- **Status:** holds (D-1104): 1.52 / 12.0 / 79.6 / 420.1 WP, 15 / 120 / 796 / 4,201 gold (T2 was 10.7 / 107 with medium's one T1 in all). T4's weeks a level 96.4 (was 83.8 before the goods past the goods part were left out of progress).
 
 **R50. Weeks a level are derived from the purchases a level opens, never set, except Lv 1-3 (R28, D-1079 point 1); game length is not a target; the soft cap is 20 and Lv 21 is a grind** (twice Lv 20's weeks, Claude's).
 - Designer: "game length is fine", "longer better as long as progress i amde", "that was the old AI who set it. length of game ISNT a target." / "level soft cap should remain 20. 21 is achievable with grind" (D-1032).
@@ -480,7 +480,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "(5) yes thats too much boxes??? boxs should appear as reward like 10% of the time or less." (D-1100 point 14); "i keep getting RARE lootboxes from easy. change easy so it can no longer drop rate, and just max at uncommon" (D-1100); "i think GOLD should be a TIER of its own under common, its GOLD. then factor in the GOLD PROBABILITY so everything should feel the same" / "so lootbox contains nothing but gold has no rarity but the "gold" rarity with fixed percentage or something" / "make it: 50%, 40%, 25%, 10% i think." (D-1100 point 28) (the roll-down past a box-only rarity to Gold is Claude's, shown in the Quest Reward Simulator).
 - **Reads:** every difficulty at every level the table plays it, and the Supplies; the loot block's "Lootboxes a week".
 - **Check:** `R61`: no difficulty, at any level the table plays it, and no Supply deals a box in more than `BOX_SHARE` of its pulls; no forced box ever (only a box fits the rarity drawn).
-- **Status:** holds (E-0383): the box row's weight 0.333, read at every level the board deals a difficulty (the engine's unlock): easy 4.6-7.3% of its quests (Lv 1-21), medium 6.1-7.3% (from Lv 7), hard 8.1-8.9% (from Lv 12), nightmare 10.1-10.2% (from Lv 17, the fit's binding case within its 3% band); a Supply at most 7.3%. No forced box. Loot deals 129 boxes a game.
+- **Status:** holds (E-0383): the box row's weight 0.323 (0.333 at E-0383), read at every level the board deals a difficulty (the engine's unlock): easy 4.6-7.3% of its quests (Lv 1-21), medium 6.1-7.3% (from Lv 7), hard 8.1-8.9% (from Lv 12), nightmare 10.1-10.2% (from Lv 17, the fit's binding case within its 3% band); a Supply at most 7.3%. No forced box. Loot deals 126.1 boxes a game (D-1104's print; the ranges are E-0383's).
 
 **R62. A thing's price from the budget, per gold of its value:** goods 0.8, recruit, captive and Material tickets 1.0, Skill XP and every item 1.0, a lootbox 0.9; gold is no row (R56).
 - Designer: "recruit and captiev tickets should be 1.0 multiplier with the new system, theyre very cheap. material ticket should be 1.0. skill xp should be 1.0 all the items should be 1.0. lootbox should be 0.9." (D-1098 point 36); "i think GOLD should be a TIER of its own under common" (D-1100 point 28).
@@ -492,7 +492,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "captive, recruit and material ticket weighting should be tuned by balancer so that they hit its rarity goal (the how many we want per game thing)." (D-1098 point 37); "lets put captive tickets per game to be half of mercs for now." (D-1099 point 11); "3 is fine, material scarcty is fine." (D-1099 point 24).
 - **Reads:** the whole game; the loot block's ticket table.
 - **Check:** `R63` (the engine runs the fitted weights, within 3%; and a count off its target).
-- **Status:** holds (E-0383, applied): 0.0707 / 0.106 / 1.01 deal 29.3 recruits, 14.6 captives and 142 Materials a game (the targets 29 / 14.6 / 137.4, within 3%: Materials +2.99%).
+- **Status:** holds (D-1104's print): 0.0707 / 0.106 / 0.969 deal 29.5 recruits, 14.8 captives and 137.7 Materials a game (the targets 29 / 14.8 / 137.4, within 3%).
 
 **R64. The drops a loss keeps on paper are what the engine banks.** One drop sits on the boss node and is banked only on a win (the table models the engine, D-1055).
 - Designer: none; the engine's rule (Claude's derivation).
@@ -568,7 +568,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "in genearl it should be derived from quest reward result, e.g., 5* is like a full nightmare gold reward at 5*." / "value star should be fixed gold band yeah, with 5* being extmreley, extmreley hard to get. most of the games youll stuck with 4* at most." (D-1096); "its fine that not even 21 can get 5* materia value." (D-1099 point 26).
 - **Reads:** Lv 1 / 6 / 11 / 16 easy, Lv 21 nightmare (its whole budget).
 - **Check:** `R75` (the bands as written; the mean Lv 21 Material at most 4★).
-- **Status:** holds (E-0383): the 5★ band is 6,569 gold (a nightmare's whole budget at Lv 21; was 2,553, its coin under D-1099); the mean Lv 21 Material is 3,382, 4★.
+- **Status:** holds (E-0383): the 5★ band is 6,569 gold (a nightmare's whole budget at Lv 21; was 2,553, its coin under D-1099); the mean Lv 21 Material is 3,374, 4★ (D-1104's print).
 
 **R76. A Material made outside loot is worth the easy quest's loot part, 1 − 70% of its reward** (Claude's derivation, D-1100 point 19), in every place that prices one.
 - Designer: none (the formula follows D-1100 point 1's flat split).
@@ -1381,5 +1381,6 @@ Only what no ruling settles yet (E-0383's fix pass):
 1. *(settled: the Forge's Effectiveness does nothing for now, D-1102 point 11)*
 2. **The 5★ band reads the nightmare's whole budget** (R75, Claude's reading): 6,569 gold at Lv 21; its gold alone (3,402) let the mean Lv 21 Material reach 5★ under the Gold tier.
 3. **Recruits in T1: answered, the follow-up is open** (D-1100 point 31, the designer: "yes inn is the main early hiring source"). Loot and the Prestige ladder deliver about 1.9 recruits by Lv 6 against the 5 the manpower rows need, because the walkthrough never staffs the Inn. To do on paper: the T1-T3 walkthroughs staff the Inn for the hires the manpower rows need, and the loot recruit weight is refit to what is left.
+4. **Squads of three in T2** (D-1104's audit): the engine opens squad 3 with the War Room's tier-2 Squads of three upgrade and a third fighter (D-0940), and the paper counts that upgrade as a T2 purchase, but R9's squad is 2 to Lv 11. A T2 medium card at squad 3 prices 3 mercs and, with D-1104, 3 T1 items (about 68 WP at Lv 11 against the table's 45.6); a hard or nightmare card at squad 2 still prices three items. Is squad 3 a T3 thing (the upgrade moves to War Room tier 3), or does R9's squad reach 3 inside T2?
 
 Settled 2026-11-22: the War Room's Medium quests upgrade at tier 2 (E-0383, following D-1100 point 26); production counts the Morale staff at the Effectiveness they work at (real output, Claude's: a derivation); a Material made outside loot is worth the easy quest's loot part (1 − 70%, derived); the Prestige a purchase holds reads the tier peaks (D-1100 point 16); Lv 21 is 250% (D-1100 point 17); target completeness is a guideline (R36, D-1100 point 20); tier-3 goods wait for T2 (R84, D-1100 point 21); the in-tier dip in the progress share is fine (R48, D-1100 point 22); the table never buys goods with the squad's gold (D-1100 point 23); the 1★ Random and Specific Skill XP items at half (D-1100 point 25); easy through T1 (R44, R85, D-1100 point 26); Gold is a rarity tier of its own (R56, R61, D-1100 point 28; points 24 and 27 superseded); nightmare's Skill XP at 4★ (R66, D-1100 point 29); the old Unknown worth retired (dead code, E-0383).

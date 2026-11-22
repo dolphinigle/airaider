@@ -152,7 +152,8 @@ describe('params follow docs/design/balance.md', () => {
     const s = newGame({ seed: 1 }), q = P.quest, wp = (L: number): number => P.base.wpBase + q.wpPerLevel * (L - 1); // no War Room Effectiveness, no Arsenal
     expect(questWp(s, 6)).toBeCloseTo(wp(6));
     expect(questBudget(s, 1, 'easy', questWp(s, 1))).toBe(Math.round(wp(1) * q.mult.easy! * P.base.wpToGold)); // easy: no pack
-    expect(questBudget(s, 2, 'medium', questWp(s, 6))).toBe(Math.round((2 * wp(6) + q.itemWp[0]! * wp(6)) * q.mult.medium! * P.base.wpToGold)); // one T1 item
+    expect(questBudget(s, 2, 'medium', questWp(s, 6))).toBe(Math.round((2 * wp(6) + 2 * q.itemWp[0]! * wp(6)) * q.mult.medium! * P.base.wpToGold)); // D-1104: one T1 item a merc
+    expect(questBudget(s, 3, 'medium', questWp(s, 12))).toBe(Math.round((3 + 3 * q.itemWp[0]!) * wp(12) * q.mult.medium! * P.base.wpToGold)); // a squad of 3: three T1
     expect(questBudget(s, 3, 'hard', questWp(s, 12))).toBe(Math.round((3 + 2 * q.itemWp[0]! + q.itemWp[2]!) * wp(12) * q.mult.hard! * P.base.wpToGold)); // two T1, one T3
     expect(questBudget(s, 3, 'nightmare', questWp(s, 17))).toBe(Math.round((3 + q.itemWp[0]! + q.itemWp[2]! + q.itemWp[3]!) * wp(17) * q.mult.nightmare! * P.base.wpToGold)); // one T1/T2, one T3, one T4
   });
