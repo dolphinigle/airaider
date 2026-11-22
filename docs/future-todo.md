@@ -220,6 +220,14 @@ The designer, verbatim: "(btw, add ideas for events: - enemy at gates: one of th
 - **Enemy at the Gates:** as an event, one of the week's quests becomes a difficult quest. Leaving it undone has a penalty, for example a bad event the next week.
 - It is a case of FT-013's "quests that cause a bad event when ignored", made into an event. With FT-023's forecasts and calendar the player could see it coming and get ready for it.
 
+## FT-025 — Redo the research screen: more gamey
+
+**Status:** designer note, later · **Reported:** 2026-11-22 (D-1103 point 20)
+
+The designer, verbatim: "pls add todo to redo the research screen, its not very gamey yet. ui is not great, have to redo it later"
+
+The research screen ([design/research-screen.md](design/research-screen.md)) works but does not feel like a game yet: redo its UI later (gamified, not a spreadsheet: icons, one key number, a visible goal).
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

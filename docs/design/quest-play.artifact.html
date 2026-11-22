@@ -95,12 +95,28 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 }
 </style>
 
+<style>
+.part { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border-radius: 12px; background: var(--panel); border: 2px solid var(--ink); }
+.part.later { border-color: var(--line); border-style: dashed; }
+.part .eyebrow { color: var(--ink); }
+.part h2 { font-size: 34px; }
+.v { display: inline-flex; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.v.good { color: var(--safe); background: var(--safe-soft); }
+.v.issue { color: var(--risk); background: var(--risk-soft); }
+.v.mixed { color: var(--gold); background: var(--gold-soft); }
+td .tag { margin-top: 4px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+.fact { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 0; font-size: 14px; }
+.fact .k { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.fact ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; }
+</style>
+
 <div class="wrap">
 
 <header>
   <span class="eyebrow">airaider v5 · key design document · D-1103 · 2026-11-22</span>
   <h1>Quest Play</h1>
-  <p class="lede">What happens between sending the squad and its return: the checks and the fights. The quest's rewards are done; this document covers how the quest plays, what the player watches and what makes it fun. It is the working draft for the enemy and battle design, iterated with the designer as the Quest Rework was.</p>
+  <p class="lede">What happens between sending the squad and its return: the fights and the skill checks. The quest's rewards are done. <b>Part 1, now:</b> the core rules of combat and of skill checks, what we have and whether it is good enough. <b>Part 2, the final phase after the events:</b> how it is shown, so that it looks cool.</p>
   <div class="legend">
     <span class="tag dec">decided</span> the designer has ruled
     <span class="tag des">designer's idea</span> the designer's direction, not yet a ruling
@@ -108,18 +124,13 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <span class="tag open">open</span> not decided yet
   </div>
   <nav aria-label="Sections">
-    <a href="#scope">Scope</a>
-    <a href="#today">A quest today</a>
-    <a href="#feedback">The feedback</a>
-    <a href="#questions">The two questions</a>
-    <a href="#core">Core rules</a>
-    <a href="#concept">The core concept</a>
-    <a href="#checks">Checks</a>
-    <a href="#foes">Foes</a>
-    <a href="#mods">Attack mods</a>
-    <a href="#watch">Watching a fight</a>
-    <a href="#art">Offline and online</a>
-    <a href="#lessons">Lessons</a>
+    <a href="#scope">Scope and phases</a>
+    <a href="#system">Combat now</a>
+    <a href="#verdict">Is it good enough?</a>
+    <a href="#rulings">Combat rulings</a>
+    <a href="#checks">Skill checks</a>
+    <a href="#watch">Part 2: presentation</a>
+    <a href="#art">Foe art</a>
     <a href="#open">Open questions</a>
   </nav>
 </header>
@@ -127,11 +138,13 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 <section id="scope">
   <div class="sec-head">
     <span class="eyebrow">1 · What this covers</span>
-    <h2>The quest itself, not its rewards <span class="tag des">designer · 2026-11-22</span></h2>
+    <h2>The quest itself, not its rewards <span class="tag dec">designer</span></h2>
   </div>
   <blockquote>
     <cite>The designer, 2026-11-22, verbatim</cite>
     <span>"So first, you understand this is ORTHOGONAL to rewards right? quest reward etc is finished, whats not finished is what happens during quest itself, for example, how to make skill checks fun, how to make battles fun to watch, things like that."</span>
+    <span>"ok actually, pls put PRESENTATIONAL ISSUES / IMPROVEMENTS for combat into the FINAL phase of combat adjustment, to be done after we do / fix events."</span>
+    <span>"ok. next, lets get the combat design and skill check design first, not presentational. let's start with combat design, pls put in artifact the currnet combat system, and if its good or no / suggested improvements etc"</span>
   </blockquote>
   <div class="split">
     <div class="half">
@@ -141,218 +154,284 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
         <li>The value budget, drops, loot, consumables</li>
         <li>Battle items: packing, goods paid, counters (Quest Rework)</li>
         <li>The enemy budget: how much foe a quest holds</li>
-        <li>Injuries and healing</li>
       </ul>
     </div>
     <div class="half here">
       <span class="k">This document</span>
       <ul>
-        <li>How a check plays and why it is fun</li>
-        <li>How a fight looks and why it is fun to watch</li>
-        <li>Who the foes are: their looks, rules and bosses</li>
-        <li>Attack mods the player can see and understand</li>
-        <li>Pace: how long a quest takes to watch</li>
-        <li>Foe art, offline (fixed) and online (made on the fly)</li>
+        <li><b>Now:</b> the combat rules, the foes, the skill check rules</li>
+        <li><b>After the events:</b> effects, sound, corpses, icons, pace of playback, foe art</li>
       </ul>
     </div>
   </div>
   <ul class="rules">
-    <li class="dec"><b>When: the combat's presentation is its final phase, after the events.</b> The designer, 2026-11-22, verbatim: "ok actually, pls put PRESENTATIONAL ISSUES / IMPROVEMENTS for combat into the FINAL phase of combat adjustment, to be done after we do / fix events." The event design comes first. This document holds the presentation work until then. <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with it, since it plays on the same stage.</li>
-    <li class="pro"><b>The quest's numbers stay as they are.</b> Its enemy budget, odds and pay are balanced. Changes here should change what the player sees and decides without moving the quest's worth. Where a change must move a number (fewer attack mods, for example), the balance paper re-derives it.</li>
+    <li class="dec"><b>Order of work:</b> the core combat design, then the skill check design (Part 1), then the event design, then the presentation as the final phase of the combat work (Part 2). <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with Part 2.</li>
+    <li class="dec"><b>No input once the quest is sent: a key concept to keep.</b> The player acts before it: the squad, its order, its pack. The reason: the next week is generated behind the scenes while the quest plays (the designer: "key concepts to keep: "no input once quest is sent", because we are generating next week behind the scene"; D-0289, D-0305, D-0730).</li>
+    <li class="pro"><b>The quest's worth stays as it is.</b> Where a change moves a number, the balance paper re-derives it so the quest's odds and pay hold.</li>
   </ul>
 </section>
 
-<section id="today">
+<div class="part">
+  <span class="eyebrow">Part 1 · now</span>
+  <h2>The core rules</h2>
+  <p class="note">Combat first, then skill checks. Rules only; how they look is Part 2.</p>
+</div>
+
+<section id="system">
   <div class="sec-head">
-    <span class="eyebrow">2 · As built</span>
-    <h2>A quest today</h2>
+    <span class="eyebrow">2 · As built (combat.md)</span>
+    <h2>The combat system now</h2>
   </div>
-  <div class="route" role="img" aria-label="A medium quest: home, fight, check, fight, check, boss fight, home">
-    <div class="node home"><span class="dot">⌂</span><span class="lab"><b>Depart</b>squad, order, pack</span></div><span class="link"></span>
+
+  <h3>A quest's line</h3>
+  <div class="route" role="img" aria-label="A medium quest: depart, fight, check, check, boss fight, return">
+    <div class="node home"><span class="dot">⌂</span><span class="lab"><b>Depart</b>quest, squad, order, pack</span></div><span class="link"></span>
     <div class="node fight"><span class="dot">F</span><span class="lab"><b>Fight</b>autobattle</span></div><span class="link"></span>
     <div class="node check"><span class="dot">C</span><span class="lab"><b>Check</b>one skill, one roll</span></div><span class="link"></span>
-    <div class="node check"><span class="dot">C</span><span class="lab"><b>Check</b>±gold or fail</span></div><span class="link"></span>
-    <div class="node boss"><span class="dot">B</span><span class="lab"><b>Boss fight</b>bigger numbers</span></div><span class="link"></span>
+    <div class="node check"><span class="dot">C</span><span class="lab"><b>Check</b></span></div><span class="link"></span>
+    <div class="node boss"><span class="dot">B</span><span class="lab"><b>Boss fight</b>the last fight</span></div><span class="link"></span>
     <div class="node home"><span class="dot">⌂</span><span class="lab"><b>Return</b>reward card</span></div>
   </div>
-  <p class="note">A medium quest has 2 fights and 2 checks; easy has 2 and 1, hard 3 and 1. The last fight holds the boss.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Difficulty</th><th>Fights</th><th>Checks</th><th>Squad</th><th>Battle mod star</th></tr></thead>
+      <tbody>
+        <tr><td>Easy</td><td class="num">1</td><td class="num">1</td><td>up to 2</td><td class="num">1★</td></tr>
+        <tr><td>Medium</td><td class="num">2</td><td class="num">2</td><td>up to 3</td><td class="num">1–1½★</td></tr>
+        <tr><td>Hard</td><td class="num">2</td><td class="num">1</td><td>up to 3</td><td class="num">3★</td></tr>
+        <tr><td>Nightmare</td><td class="num">3</td><td class="num">1</td><td>up to 3</td><td class="num">4★ + an elite mod</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The last fight holds the boss. The squad grows 1 → 2 with levels and to 3 with the War Room's Squads of Three. HP carries between fights, each won fight heals 15% of max HP, and 0 HP means out of the fight with one injury (the fourth kills).</p>
+
+  <h3>The fight</h3>
+  <div class="facts">
+    <div class="fact">
+      <span class="k">Timing</span>
+      <ul>
+        <li>Live, on a 0.1 s step</li>
+        <li>One attack on one timer for every unit</li>
+        <li>A merc's first attack at ⅔ of its cooldown</li>
+        <li>Foes every 3 s, the boss every 4 s</li>
+        <li>From 30 s (boss 40 s) foe hits grow 9% a second; 240 s is a loss</li>
+      </ul>
+    </div>
+    <div class="fact">
+      <span class="k">Targets and places</span>
+      <ul>
+        <li>Single attacks hit the front foe</li>
+        <li>Foes always hit the front merc</li>
+        <li>The player sets the order; the front is the first living merc</li>
+        <li>2 to 4 foes (Swarm 5, Single target 1)</li>
+      </ul>
+    </div>
+    <div class="fact">
+      <span class="k">A merc's attack</span>
+      <ul>
+        <li>Its class (from its best combat skill) + one move + 0 to 5 mods</li>
+        <li>Hit = %/s × cooldown × the level's base damage</li>
+        <li>No combat skill: an improvised attack at half</li>
+        <li>Moves and mods are dealt; the AI picks and names them</li>
+      </ul>
+    </div>
+    <div class="fact">
+      <span class="k">Damage</span>
+      <ul>
+        <li>Six types: Physical, Spirit, Fire, Frost, Lightning, Dark</li>
+        <li>Weak ×2; Resist ×0.7 (1★) down to ×0.01 (5★)</li>
+        <li>Crit 5% (Keen +10%), ×2</li>
+        <li>Mercs dodge (trait, Evasive mod); foes have no dodge</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Classes</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Class</th><th>Attribute</th><th>Attack</th><th>Built in</th><th>Place</th><th>Cooldown, %/s</th></tr></thead>
+      <tbody>
+        <tr><td>Melee</td><td>STR</td><td>the front foe</td><td>Tough: takes 20% less</td><td>+10% in front, −10% behind</td><td class="num">2.4 s, 160</td></tr>
+        <tr><td>Ranged</td><td>DEX</td><td>the front foe</td><td>never dodged</td><td>−10% in front, +10% behind</td><td class="num">1.5 s, 195</td></tr>
+        <tr><td>Magic</td><td>INT</td><td>every foe, in its element</td><td>its element is its damage type</td><td>none</td><td class="num">5 s, 110 each</td></tr>
+        <tr><td>Spirit</td><td>CHA</td><td>the front foe, Spirit damage</td><td>its move helps the squad</td><td>none</td><td class="num">3.5 s, 110</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Moves (one a merc)</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Class</th><th>Moves</th></tr></thead>
+      <tbody>
+        <tr><td>Melee</td><td>Guarded Strike (takes 40% less) · Cleaving Strike (also hits the next foe for half) · Quick Strikes (twice as fast, half the hit) · Counter Strike (struck, hits back 35%) · Furious Strike (harder the more hurt)</td></tr>
+        <tr><td>Ranged</td><td>Quick Shots · Heavy Shot (slow, heavy) · Double Shot (the front two foes) · Finishing Shot (the foe with least HP) · Staggering Shot (knocks the target's attack bar back 0.7 s)</td></tr>
+        <tr><td>Magic</td><td>Blast (the biggest) · Staggering Blast (every foe's bar back 0.6 s) · Quick Blasts (half, twice as often) · Withering Blast (no healing for 6 s)</td></tr>
+        <tr><td>Spirit</td><td>Mending Strike (heals the most hurt) · Soothing Strike (heals every hurt fighter a little) · Warding Strike (the front blocks part of its next hit) · Rallying Strike (pushes the others' attack bars forward)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Attack mods</h3>
+  <p>Fifteen: to X (element +8%), Potent (+10% damage), Keen (+10% crit), Quick (−10% cooldown), Heavy (+50% cooldown, +65% damage), Charging (+20% for 7 s), Slow Start (−20% for 7 s, then +20%), Guarded (−10% taken), Evasive (+10% dodge), Cleaving (10% to the other foes), Focused (+30% on a lone foe), Accurate (never dodged), Warded (no Thorns), Wounding (no healing 3 s), Slayer (+30% on bosses). Count by the skill's star: 1★ 0 or 1, 2★ mostly 1, 3★ mostly 2, 4★ mostly 3, 5★ mostly 4.</p>
+
+  <h3>Foes</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Family</th><th>Weak</th><th>Resist</th></tr></thead>
+      <tbody>
+        <tr><td>Undead</td><td>Fire</td><td>Frost</td></tr>
+        <tr><td>Eldritch</td><td>Physical</td><td>Dark</td></tr>
+        <tr><td>Construct</td><td>Lightning</td><td>Physical</td></tr>
+        <tr><td>Beast</td><td>Frost</td><td>Lightning</td></tr>
+        <tr><td>Humanoid</td><td>Dark</td><td>Fire</td></tr>
+        <tr><td>Unknown</td><td colspan="2">a dealt pair, or none</td></tr>
+      </tbody>
+    </table>
+  </div>
   <ul class="rules">
-    <li class="dec"><b>No input once the quest is sent: a key concept to keep.</b> The player acts before it: the squad, its order, its pack. The quest plays to its end with no click (D-0289, D-0305; no Retreat, D-0730). The reason: the next week is generated behind the scenes while the quest plays (the designer, 2026-11-22: "key concepts to keep: "no input once quest is sent", because we are generating next week behind the scene").</li>
-    <li class="dec"><b>A check names one skill and the engine sends the squad's best merc for it.</b> It passes on one roll: 70% when the merc's skill is at the quest's level, 5 to 95% overall. A pass adds 10% of the budget as gold; a fail takes 5%, or on rare medium and hard checks ends the quest. Nothing carries to a later fight (D-0305, D-0308, D-0324).</li>
-    <li class="dec"><b>A fight is an autobattle with fixed places.</b> Each unit has one attack on one timer. Single attacks hit the front foe, and foes hit the front merc. HP carries between fights (D-0556, D-0315).</li>
-    <li class="dec"><b>A foe is a name on its family's one sprite.</b> Every foe in a fight has the same HP, hit and timer. The boss is the same with bigger numbers. Six families, each with a fixed Weak and Resist (D-0310).</li>
-    <li class="dec"><b>Battle mods are quest-wide</b> (Thorns, Evasive, Regenerating and the rest). They are printed on the card, but nothing on the stage shows which foe has one or when it fires.</li>
-    <li class="dec"><b>An attack has 0 to 5 mods by its star,</b> most of them +10%, shown as emoji (combat.md "Mods").</li>
-    <li class="dec"><b>Pace:</b> a normal fight takes about 14 s of fight time, about 21 s to watch at 1x. Every hit is held as a beat: wind-up, strike, flash, knock-back, the number (D-0575, D-0592).</li>
+    <li class="dec"><b>Every foe in a fight is the same:</b> one HP, one hit, one timer, from the quest level's table and its share of the enemy budget. A foe's hit has no type.</li>
+    <li class="dec"><b>The boss is the same with bigger numbers:</b> no rule of its own.</li>
+  </ul>
+
+  <h3>Battle mods (the quest's traits, on every foe)</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Mod</th><th>1★ → 5★</th><th>Switched off by</th></tr></thead>
+      <tbody>
+        <tr><td>Regenerating</td><td>heal 5 → 80% of max HP a second</td><td>Withering rite</td></tr>
+        <tr><td>Vampiric</td><td>heal 10 → 160% of the damage they deal</td><td>Venom</td></tr>
+        <tr><td>Evasive</td><td>the next hit on each foe cut 40 → 95%</td><td>Paralytic poison</td></tr>
+        <tr><td>Thorns</td><td>Melee and Ranged hits hurt the attacker 50 → 800% of a foe hit</td><td>Corrosive poison</td></tr>
+        <tr><td>Mirrored</td><td>the same for Magic and Spirit</td><td>Null ward</td></tr>
+        <tr><td>Volatile</td><td>a slain foe bursts on the front merc, 10 → 160% of its max HP</td><td>Numbing poison</td></tr>
+        <tr><td>Ethereal</td><td>30 → 95% less Physical damage</td><td>Soulbane poison</td></tr>
+        <tr><td>Venomous</td><td>hits poison a merc 2 → 32% of max HP a second</td><td>Purifying incense</td></tr>
+        <tr><td>Ambush</td><td>the squad at half speed for 3 → 20 s</td><td>Vigil charm</td></tr>
+        <tr><td>Swarm</td><td>5 foes, the first a Guardian with 2 → 12× HP</td><td>bombs, Explosion</td></tr>
+        <tr><td>Single target</td><td>one foe with the whole strength</td><td>(helps: Arcana, Whetstone)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Nightmare adds one elite mod (Undying, Ironclad, Frenzied, Herculean), softened by its item. Each merc packs one battle item: the basics (Bandages, Whetstone, Healing draught …), bombs and scrolls as extra shots, the poisons that switch off the mod of the foe they hit, the blessings that switch off a mod for the whole quest.</p>
+
+  <h3>What the player decides</h3>
+  <ul class="rules">
+    <li class="dec"><b>All before departure:</b> which quest; which mercs (their classes, the element they bring, the check skills they hold); their order (who stands in front); the pack (an item each, read against the card's battle mods and family). The odds ring shows the result before sending.</li>
   </ul>
 </section>
 
-<section id="feedback">
+<section id="verdict">
   <div class="sec-head">
-    <span class="eyebrow">3 · Playtest 2</span>
-    <h2>The designer's feedback <span class="tag des">D-1103</span></h2>
+    <span class="eyebrow">3 · Claude's assessment</span>
+    <h2>Is it good enough? <span class="tag pro">proposal</span></h2>
   </div>
-  <blockquote>
-    <cite>The designer, 2026-11-22, verbatim</cite>
-    <span>"(1) enemy images are basically placeholders right now. (2) this ties to abilities, need to be rebalanced and have less mods (eg -1), and in particular the mods have be to rebalanced and made more visible (with icons hoverable etc so players know what they are). battles are still a bit too slow atm."</span>
-    <span>"(4) pls think and propose enemy design / battle design concepts. in particular, we want offline and online version. pls design for both (the online one that generate enemy images on the fly won't be coded yet but it'll eventually be)."</span>
-    <span>"openai: not yet. we will design first."</span>
-  </blockquote>
+  <p><b>Mostly yes.</b> The rules suit a fight with no input, and the real choice (who goes and what they carry, read against the card) is a good one. The weak spot is the foe side: it is flat, so the fight has no shape inside it.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Part</th><th>Verdict</th><th>Why</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td>One attack, one timer, fixed targets</td><td><span class="v good">good</span></td><td>Easy to follow; the odds can be shown before sending and they hold.</td><td>Keep.</td></tr>
+        <tr><td>How many actions</td><td><span class="v issue">issue</span></td><td>About 30 to 40 actions in a 14 s normal fight. No single hit can be a moment.</td><td>Fewer, bigger actions. <span class="tag dec">decided</span></td></tr>
+        <tr><td>Foes</td><td><span class="v issue">issue</span></td><td>All alike in a fight, so kill order never matters and the target-picking moves (Finishing Shot, Double Shot, Cleaving Strike, Magic's hit-all) have nothing to choose between. The biggest gap.</td><td>Make foes differ with rules we have (section 4). <span class="tag open">open</span></td></tr>
+        <tr><td>The boss</td><td><span class="v issue">issue</span></td><td>Bigger numbers only, so it asks nothing new. Earlier work found a boss works as a frame plus one rule whose answer is a target the squad can kill.</td><td>Give the boss something to answer (section 4, option c). <span class="tag open">open</span></td></tr>
+        <tr><td>Classes and the place bonus</td><td><span class="v good">good</span></td><td>Four clear jobs; the front takes the hits.</td><td>Keep. The order is nearly always the same answer (Melee in front, Ranged behind); foes that differ can give it more weight.</td></tr>
+        <tr><td>Moves</td><td><span class="v mixed">good, idle</span></td><td>They give each merc its identity, but the ones that pick targets have nothing to pick between.</td><td>Keep all (designer). Foes that differ give them work.</td></tr>
+        <tr><td>Attack mods</td><td><span class="v good">keep</span></td><td>The designer: power is not the problem; a geared, trained unit must pay off by looking cool.</td><td>Keep all; Part 2 shows them. One fewer a star? <span class="tag open">open</span></td></tr>
+        <tr><td>Weak and Resist by family</td><td><span class="v good">good</span></td><td>The clearest matchup: the family on the card tells what to bring. Melee and Ranged are Physical unless a mod converts them, so the element choice is mostly a Magic choice.</td><td>Keep.</td></tr>
+        <tr><td>Battle mods and their counters</td><td><span class="v good">good</span></td><td>The pack is a real choice. At high stars a mod is pass or fail by its counter, as meant for nightmare. They sit on every foe at once.</td><td>Keep; see section 4 option b (on some foes).</td></tr>
+        <tr><td>Crits and dodge</td><td><span class="v good">good</span></td><td>A little chance keeps the outcome uncertain without taking it from the player's choice.</td><td>Keep.</td></tr>
+        <tr><td>The clock and the 240 s stop</td><td><span class="v good">good</span></td><td>A safety a normal squad rarely meets.</td><td>Keep.</td></tr>
+        <tr><td>HP carry, heal 15%, injuries</td><td><span class="v good">good</span></td><td>Wear across fights makes long quests and Spirit matter.</td><td>Keep.</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
-<section id="questions">
+<section id="rulings">
   <div class="sec-head">
-    <span class="eyebrow">4 · The core of it</span>
-    <h2>Make watching fun <span class="tag des">designer · 2026-11-22</span></h2>
+    <span class="eyebrow">4 · With the designer</span>
+    <h2>Combat rulings and open work</h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim, on Claude's three points</cite>
+    <span>"(1) agree. (2) yea this has to be thought about. (3) no thats not true. we dont want fewer things to read on units, we want units we've bgeared / trained to PAY OFF by looking cool etc."</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="dec"><b>1. Fewer, bigger actions.</b> Attacks become about twice as slow and twice as big, damage a second kept: about 15 to 20 actions a normal fight, each readable. Numbers only; the balance paper re-derives it.</li>
+    <li class="dec"><b>3. Units keep everything they carry.</b> No mods or moves are cut. A merc that was geared and trained should look stronger in the fight (Part 2).</li>
+    <li class="open"><b>2. The foes are all the same: to think through.</b> Options, each using rules we already have:</li>
+  </ul>
+  <ul class="rules">
+    <li class="pro"><b>a. Foe roles from the numbers we have.</b> The fight's foe strength is split unevenly: a brute (more HP, a slow heavy hit), skirmishers (little HP, fast small hits), a wall (much HP, a small hit). The total stays inside the enemy budget. A brute in front tests the Melee tank; skirmishers behind give Finishing Shot and Magic their job.</li>
+    <li class="pro"><b>b. A battle mod sits on some foes, not all.</b> The Thorns foe, the Regenerating foe. Its rule works while that foe lives, so killing it first matters. The poisons already switch off the mod of the foe they hit, so they fit as they are. Fewer carriers means less bite, so the mod's star or the budget is re-derived on paper.</li>
+    <li class="pro"><b>c. The boss carries one of the quest's battle mods at a higher star,</b> in place of bigger numbers only.</li>
+    <li class="pro"><b>d. Each family has its own mix of roles:</b> beasts many fast skirmishers, constructs a few walls, undead with the regenerating ones. One data row a family, so the family on the card tells the player what to bring.</li>
+    <li class="pro"><b>Claude's lean: a and b together, with c for the boss.</b> Kill order starts to matter, the target-picking moves get work, and the order of the squad carries more weight, all with rules already in the engine.</li>
+    <li class="open"><b>A known trap (findings):</b> foe threat counted only by damage under-prices walls. Option a needs the threat to count HP and hits together.</li>
+    <li class="open"><b>On hold, Claude's earlier proposal:</b> foes as species with one rule each, placed by role (walls in front, menders behind), and boss rules with a killable answer (Guardians, Summoner, Totem, Enrage). It adds rules, so it waits on the designer after "i dont think you need more mechanics".</li>
+    <li class="open"><b>One fewer mod a star?</b> The designer asked for it in the playtest feedback ("less mods (eg -1)"), before point 3. Does it still stand? If so, each mod grows so an attack's total is kept.</li>
+  </ul>
+</section>
+
+<section id="checks">
+  <div class="sec-head">
+    <span class="eyebrow">5 · Next</span>
+    <h2>Skill checks <span class="tag open">to design after combat</span></h2>
+  </div>
+  <h3>As built</h3>
+  <ul class="rules">
+    <li class="dec"><b>A check names one skill; the engine sends the squad's merc with the highest level in it.</b> That level is the skill's effective level × (1 + 5% × (attribute − 10)); the skill's stars do not count.</li>
+    <li class="dec"><b>One roll:</b> pass = 70% + 65% × (that level ÷ the quest level − 1), held to 5 to 95%. Trained to the quest's level: 70%; at half the level: 38%; without the skill: 5%.</li>
+    <li class="dec"><b>Outcomes:</b> a pass adds 10% of the quest's budget as gold; a fail takes 5%, or, rarely on medium and hard, ends the quest (only where the board's squad passes at least half the time). Nothing carries into a later fight.</li>
+    <li class="dec"><b>The skills lean on the squad:</b> most checks ask a skill the board's own squad holds; the rest a skill someone on the roster holds.</li>
+  </ul>
+  <h3>The designer's direction so far</h3>
+  <ul class="rules">
+    <li class="des"><b>The obstacle and its reward vary together.</b> The designer, verbatim: "and should have other varieties of rewards. for example, a negotiation check image is an NPC, and the reward is recruit ticket." The skill sets the obstacle (a chest, an NPC …) and the obstacle sets the kind of reward (gold or goods; a recruit ticket). <span class="tag pro">Claude's reading</span> A pass keeps its worth, 10% of the budget, paid in that kind.</li>
+    <li class="des"><b>Shown as the merc's attribute against the difficulty, then the roll, and the outcome animated on the obstacle</b> (a chest opens into its rewards). That is presentation: Part 2.</li>
+  </ul>
+</section>
+
+<div class="part later" id="watch">
+  <span class="eyebrow">Part 2 · the final phase, after the events</span>
+  <h2>Presentation</h2>
+  <p class="note">Held here until then. The designer's rulings so far, and the research behind them (E-0385).</p>
+</div>
+
+<section>
+  <div class="sec-head">
+    <span class="eyebrow">6 · Make watching fun</span>
+    <h2>It has to look cool <span class="tag dec">designer</span></h2>
   </div>
   <blockquote>
     <cite>The designer, 2026-11-22, verbatim</cite>
     <span>"honestly i think games like Limbus Company also has simple autobattle, but what makes it fun is the fight is satisfying to watch, we are missing that mainly. so its mainly how do we make watching it fun."</span>
     <span>"so for example, key issue now is say we have a merc that deals fire damage vs a monster weak to fire. its not satisfying because its not shown it being "effective" (or not readable), and lack of animations (eg flame effects)."</span>
-  </blockquote>
-  <ul class="rules">
-    <li class="des"><b>The goal is that it looks cool.</b> The designer, 2026-11-22, verbatim: "the main draw of limbus animation is that it LOOKS COOL." Readability supports it, but the draw is the spectacle: a strong unit's attack should look impressive.</li>
-    <li class="des"><b>The fight's rules stay simple; the work is making it satisfying to watch,</b> as in Limbus Company. That is mainly what the game is missing.</li>
-    <li class="des"><b>What the prototype needs is the core concept, not polish.</b> The designer, 2026-11-22, verbatim: "note that we are in still in prototype v5. we want the core concepts done. For example, right now workplace assignemnt etc doesnt feel satisfying, but im not worried, we can make them look very nice and satisfying once we finish the prototype. for battles, we DONT have the core concept done on how to make them satifsying". Workplace assignment has a core concept and only needs polish later. Battles have no idea yet of what makes watching one satisfying. The first job is that idea, one that works even with placeholder art. Effects, shake and sound come after the prototype.</li>
-    <li class="des"><b>The key example: a merc's fire attack on a foe weak to fire.</b> Today the stage does not show the hit as effective, so it can't be read, and there is no flame effect. A good matchup must look and feel good when it lands. A bad one (a Resist) should read just as clearly.</li>
-    <li class="dec"><b>Research done (E-0385):</b> twelve games where the player watches the fight, Limbus Company first (section 5). The designer: no new mechanics, presentation is enough, after Darkest Dungeon.</li>
-  </ul>
-  <div class="qs">
-    <div class="q">
-      <span class="eyebrow">Checks</span>
-      <span class="big">How do we make skill checks fun?</span>
-      <p class="now"><b>Today:</b> a percentage and one roll. The merc who goes is chosen for the player, and the outcome is a gold number. There is nothing to watch and nothing to decide on the road. The only decision comes earlier, when the player picks a squad that holds the skill.</p>
-    </div>
-    <div class="q">
-      <span class="eyebrow">Battles</span>
-      <span class="big">How do we make battles fun to watch?</span>
-      <p class="now"><b>Today:</b> identical foes, invisible rules, many small mods nobody feels, and a slow beat on every hit. A fight looks the same whichever squad was picked, so the player can't see their choices paying off.</p>
-    </div>
-  </div>
-  <ul class="rules">
-    <li class="pro"><b>One test for both:</b> watching should show the player why the choices they made at departure worked or failed. In a fight: the Cleaver dropped the guards, the Mender behind needed Magic. In a check: the lockpick was the reason the squad got through. Settled rules stay: no input during the quest, AI text is flavor and facts are shown as data, no guessing games.</li>
-  </ul>
-</section>
-
-<section id="core">
-  <div class="sec-head">
-    <span class="eyebrow">Now · the core combat design</span>
-    <h2>Is the current system good enough? <span class="tag des">designer · 2026-11-22</span></h2>
-  </div>
-  <blockquote>
-    <cite>The designer, 2026-11-22, verbatim</cite>
-    <span>"the ones we want to design now is the core combat design. for example, does the current system we have is it good enough?"</span>
-    <span>On Claude's three points: "(1) agree. (2) yea this has to be thought about. (3) no thats not true. we dont want fewer things to read on units, we want units we've bgeared / trained to PAY OFF by looking cool etc."</span>
-  </blockquote>
-  <ul class="rules">
-    <li class="pro"><b>Kept as it is (Claude's reading):</b> no input, one attack on one timer for each unit, fixed targets and places, the classes and the place bonus, the family's Weak and Resist, battle mods with item counters, elite mods. The real decision is before departure: the classes and element brought, the order, the pack.</li>
-    <li class="dec"><b>1. Fewer, bigger actions.</b> A normal fight is about 30 to 40 actions in 14 s, so no hit can be a moment. Attacks become about twice as slow and twice as big, with damage per second kept: about 15 to 20 actions in a normal fight, each one readable. It changes numbers only, and the balance paper re-derives it.</li>
-    <li class="open"><b>2. The foes are all the same: to think through.</b> Every foe in a fight has the same HP, hit and timer, and the battle mods sit on all of them. So kill order never matters, and the moves built for choosing a target (Finishing Shot, Double Shot, Magic's hit-all) have nothing to choose between. Options below, each using rules we already have.</li>
-    <li class="dec"><b>3. Units keep everything they carry; what they carry must pay off by looking cool.</b> No mods or moves are cut. A merc that was geared and trained should look stronger in the fight. Every mod, move and star shows when it works, and a strong unit looks it. That is presentation (the final phase).</li>
-  </ul>
-  <h3>Options for point 2 <span class="tag pro">proposal</span></h3>
-  <ul class="rules">
-    <li class="pro"><b>a. Foe roles from the numbers we have.</b> The fight's foe strength is split unevenly: a brute (more HP, a slow heavy hit), skirmishers (little HP, fast small hits), a wall (much HP, a small hit). The total stays inside the enemy budget. A brute in front tests the Melee tank. Skirmishers behind give Finishing Shot and Magic their job.</li>
-    <li class="pro"><b>b. A battle mod sits on some foes, not all.</b> The Thorns foe, the Regenerating foe. Its rule works while that foe lives, so killing it first matters. The poisons already switch off the mod of the foe they hit, so they fit as they are. Fewer carriers means less bite, so the mod's star or the budget is re-derived on paper.</li>
-    <li class="pro"><b>c. The boss carries one of the quest's battle mods at a higher star,</b> in place of bigger numbers only.</li>
-    <li class="pro"><b>d. Each family has its own mix of roles:</b> beasts many fast skirmishers, constructs a few walls, undead with the regenerating ones. One data row a family, so the family on the card tells the player what to bring.</li>
-    <li class="open"><b>A known trap (findings):</b> foe threat counted only by damage under-prices walls. Option a needs the threat to count HP and hits together.</li>
-  </ul>
-</section>
-
-<section id="concept">
-  <div class="sec-head">
-    <span class="eyebrow">5 · What the player watches for</span>
-    <h2>The core concept <span class="tag dec">presentation only · designer</span></h2>
-  </div>
-  <p><b>What the research found.</b> The fights that are fun to watch with no input share one idea. The fight shows a choice made before it paying off as it happens, and a few big moments stand out against many small ones. Effects and shake make those moments land, but they can't create them. Our fight has the shape of polish already (a held beat) but no structure for it to carry. Every hit is held the same way, so no moment is big.</p>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Game</th><th>What it shows</th><th>The idea under it</th></tr></thead>
-      <tbody>
-        <tr><td>Limbus Company</td><td>Clashes: the odds are rated first (Favored, Struggling), then the coins flip one by one. Every hit carries a word (Fatal, Weak, Endure, Ineffective). Stagger lines sit on the HP bar.</td><td>Suspense before the outcome, and every hit labelled</td></tr>
-        <tr><td>Honkai: Star Rail</td><td>Weakness icons on each foe. Only matching hits drain its toughness bar, and emptying it is a Weakness Break.</td><td>A goal you can see, then a payoff event</td></tr>
-        <tr><td>Pokémon</td><td>"It's super effective!", its own sound and a bigger hit</td><td>A good matchup is announced out loud</td></tr>
-        <tr><td>Darkest Dungeon</td><td>The zoom and the narrator line. Players mod the zoom out of normal hits and keep it for crits.</td><td>Only the big moments are held</td></tr>
-        <tr><td>Backpack Battles, Balatro, TFT</td><td>Your build fires one step at a time, then a card shows who did what</td><td>Your choice made before the fight, seen working</td></tr>
-        <tr><td>Gacha auto modes</td><td>Players speed them up or skip them</td><td>When nothing is uncertain and nothing you chose is on show, people skip</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <blockquote>
-    <cite>The designer, 2026-11-22, verbatim, on the three candidates (Break, clashes, rhythm and words)</cite>
+    <span>"same with mods, its not the mod power thats issue, its mostly presentational issues"</span>
     <span>"meh all of your suggestions sounds weak. i dont think you need more mechanics. i think presentatinoal is enoguh, eg see darkest dungeon."</span>
+    <span>"fight: i think we're mainly missing effects, sound, and presentational such as corpses yeah." · "eg. boss monsters can have glowing auras, etc"</span>
+    <span>"the main draw of limbus animation is that it LOOKS COOL."</span>
   </blockquote>
   <ul class="rules">
-    <li class="dec"><b>No new mechanics: presentation is enough, after Darkest Dungeon.</b> Break, clashes and the rest are dropped. The fight keeps its rules. The work is in how it is shown.</li>
-    <li class="des"><b>The fight mainly lacks effects, sound, and things like corpses.</b> The designer, 2026-11-22, verbatim: "fight: i think we're mainly missing effects, sound, and presentational such as corpses yeah." That gives three parts: effects on hits (by element and kind of attack), sound, and the aftermath staying visible (a fallen foe leaves its corpse on the stage).</li>
-    <li class="des"><b>Effects also mark who a unit is.</b> The designer, 2026-11-22, verbatim: "eg. boss monsters can have glowing auras, etc". A boss carries a glowing aura, so it reads as the big threat before it strikes. Such unit effects (an aura, and the like) are presentation laid over the sprite, separate from the hit effects.</li>
-    <li class="open"><b>What Darkest Dungeon shows that we don't (Claude's reading):</b> each skill has its own big illustrated pose, and the two units lunge to the middle large on screen. Every skill has its own effect (blood spray, holy light, fire). Bold words in colour sit over heads (CRIT, DODGE, Bleed, Stun). The sound is heavy, with a sting on a crit. Consequences stay visible: corpses stay in place, Death's Door. We copied its beat (wind-up, strike, hold, push-in) but not these.</li>
-</ul>
-</section>
-
-<section id="checks">
-  <div class="sec-head">
-    <span class="eyebrow">6 · Skill checks</span>
-    <h2>Checks <span class="tag open">open · to design together</span></h2>
-  </div>
-  <blockquote>
-    <cite>The designer, 2026-11-22, verbatim</cite>
-    <span>"check should indeed show attribute vs the difficulty, as well as the "roll""</span>
-  </blockquote>
-  <ul class="rules">
-    <li class="des"><b>A check shows the merc's number against the check's difficulty, then the roll.</b> The merc steps up, its attribute and skill stand against the difficulty, and the roll plays out on screen to pass or fail. The rule stays the same; only how it is shown changes. This is presentation, as with the fights.</li>
-    <li class="open"><b>A check as a scene.</b> The merc who takes it steps forward on the stage and works the obstacle (a locked gate, a rope bridge, a guard to talk past), drawn as its own short beat.</li>
-    <li class="open"><b>Who goes is the player's choice, made before departure.</b> The card already names each check's skill. The squad picker could show each check's odds by merc, so packing a specialist is a visible decision that pays off on the road.</li>
-    <li class="des"><b>The outcome is animated on the obstacle.</b> The designer, 2026-11-22, verbatim: "outcome should be animated yea, for example, say obstacle is treasure chest. then if the check pass, it unlocks into rewards." So a chest check that passes opens, and its reward spills out (the gold it adds). A fail plays the obstacle's fail on the same prop, for example the lock holds. The outcomes stay the same (D-0305: gold up, gold down, or the quest ends). Only how they are shown changes.</li>
-    <li class="des"><b>The obstacle and its reward vary together.</b> The designer, 2026-11-22, verbatim: "and should have other varieties of rewards. for example, a negotiation check image is an NPC, and the reward is recruit ticket." The check's skill picks its obstacle, and the obstacle picks its kind of reward: a chest (lockpicking) gives gold or goods, an NPC (negotiation) gives a recruit ticket, and so on. <span class="tag pro">Claude's reading</span> A pass keeps its worth, 10% of the quest's budget, paid in the obstacle's kind of reward, so the quest's value is unchanged.</li>
-  </ul>
-</section>
-
-<section id="foes">
-  <div class="sec-head">
-    <span class="eyebrow">7 · Who the squad fights</span>
-    <h2>Foes and bosses <span class="tag pro">proposal · on hold: no new mechanics?</span></h2>
-  </div>
-  <ul class="rules">
-    <li class="pro"><b>A foe is a species: a look plus at most one rule.</b> Eight battle mods move from the quest onto foes: Thorns, Mirrored, Evasive, Ethereal, Vampiric, Venomous and Volatile, and Regenerating as a Mender that heals the pack. A rule works while the foe that carries it lives. Plain foes (no rule) fill out the line. Swarm, Single target and Ambush stay as fight shapes on the card.</li>
-    <li class="pro"><b>Place is part of the rule.</b> Walls (Thorns, Ethereal, Evasive) stand in front, support (Mender, Vampiric) behind. Reaching the back takes Magic, Double Shot, Finishing Shot or bombs, so kill order becomes a choice the player makes through the squad.</li>
-    <li class="pro"><b>Each family deals its own 4 or 5 rules,</b> so the family on the card tells the player what to bring. Weak and Resist stay. Every foe keeps the same HP and hit: variety is look and rule, with no new threat formula.</li>
-    <li class="pro"><b>A boss is a big foe plus one boss rule whose answer is a target the squad can kill:</b> Guardians (two guards in front, half damage to the boss while one lives), Summoner (a plain foe joins the front every 8 s), Totem (a totem behind heals the boss), Enrage (below half HP it attacks twice as fast). Elite mods (nightmare) stay.</li>
-  </ul>
-</section>
-
-<section id="mods">
-  <div class="sec-head">
-    <span class="eyebrow">8 · The merc side</span>
-    <h2>Attack mods <span class="tag pro">proposal · D-1103</span></h2>
-  </div>
-  <ul class="rules">
-    <li class="des"><b>The problem with the mods is how they are shown, not how strong they are.</b> The designer, 2026-11-22, verbatim: "same with mods, its not the mod power thats issue, its mostly presentational issues". A mod should be seen when it fires, as an effective hit should.</li>
-    <li class="des"><b>Fewer mods, visible with hoverable icons</b> (the designer, D-1103: "less mods (eg -1)").</li>
-    <li class="dec"><b>No mods or moves cut; a geared and trained unit pays off by looking cool</b> (the designer, 2026-11-22: "we dont want fewer things to read on units, we want units we've bgeared / trained to PAY OFF by looking cool etc.").</li>
-    <li class="open"><b>One fewer mod at every star?</b> 1★ none, up to 5★ with 3 or 4. Cutting Heavy, Charging and Slow Start from the list is dropped (point 3 above). Whether the count still drops by one is open.</li>
-    <li class="open"><b>Mod power stays as it is, since power is not the problem.</b> If there is one fewer mod at each star, each one gets bigger so an attack's total stays the same (about +15% where it is +10% now), and the foes need no refit. The balance paper sets the numbers.</li>
-    <li class="pro"><b>Each mod and foe rule gets a painted icon</b> (the trait-icon recipe). It shows on the attack tile, in the squad picker and over the unit on the stage, where it flashes when it fires. Hovering shows the name and numbers. The text UI prints the name and a one-line rule. The matchup chips say which mod answers which foe.</li>
-  </ul>
-</section>
-
-<section id="watch">
-  <div class="sec-head">
-    <span class="eyebrow">9 · Pace</span>
-    <h2>Watching a fight <span class="tag pro">proposal · D-1103</span></h2>
-  </div>
-  <ul class="rules">
-    <li class="des"><b>Battles are still a bit too slow</b> (the designer).</li>
-    <li class="pro"><b>Speed through playback first; the fight itself stays as it is.</b> Hit-stop is tiered by the size of the moment and freezes only the attacker and target (after Sakurai, the Darkest Dungeon mods and DMC5; E-0385). A normal hit gets 3 frames, about 50 ms, and the fight clock keeps running. A Weak hit gets 6 frames with a small shake. A crit gets 10 frames with a short push-in. A down, a Break or the last blow gets the one full held beat (dim, push-in, 0.4 to 0.6 s). A normal fight then takes about 15 s to watch at 1x. 2x is the default and is remembered, about 8 s. A Skip button goes to the result card.</li>
-    <li class="pro"><b>If it is still slow,</b> make fights shorter in the engine: both sides' damage goes up together, set on paper.</li>
+    <li class="dec"><b>The draw is that it looks cool.</b> Readability serves it. A geared and trained merc's attack should look impressive.</li>
+    <li class="dec"><b>No new mechanics for the spectacle; presentation is enough, after Darkest Dungeon.</b> Claude's Break, clashes and rhythm proposals are dropped.</li>
+    <li class="des"><b>Mainly missing: effects, sound, and the aftermath (corpses).</b> Hit effects by element and kind of attack. Unit effects over the sprite, such as a boss's glowing aura. A fallen foe's corpse stays on the stage.</li>
+    <li class="des"><b>A good matchup looks good when it lands:</b> a fire hit on a fire-weak foe reads as effective and burns; a resisted hit reads just as clearly.</li>
+    <li class="des"><b>Mods show when they fire,</b> with an icon you can hover for the name and numbers.</li>
+    <li class="des"><b>A check shows the merc's attribute against the difficulty, then the roll;</b> the outcome plays on the obstacle (the designer: "say obstacle is treasure chest. then if the check pass, it unlocks into rewards.").</li>
+    <li class="des"><b>Battles are still a bit too slow.</b> Part 1's fewer, bigger actions helps. <span class="tag pro">Claude</span> The held beat only on big moments (a crit, a down, the last blow), the rest quick; 2x by default; a Skip to the result card.</li>
+    <li class="open"><b>What Darkest Dungeon shows that we don't (Claude's reading):</b> a big illustrated pose for each skill, the two units lunging to the middle, an effect for each skill, bold coloured words over heads, heavy sound with a sting on a crit, corpses left in place. We copied its beat (wind-up, strike, hold, push-in) but not these.</li>
   </ul>
   <div class="scroll">
     <table>
-      <thead><tr><th>Fight</th><th>Fight time</th><th>Watched today (1x)</th><th>Target watched</th></tr></thead>
+      <thead><tr><th>Game (E-0385)</th><th>What it shows</th></tr></thead>
       <tbody>
-        <tr><td>Normal, 3 v 3</td><td class="num">≈ 14 s</td><td class="num">≈ 21 s</td><td class="num">≈ 8 s</td></tr>
-        <tr><td>Boss</td><td class="num">≈ 21 s</td><td class="num">≈ 31 s</td><td class="num">≈ 12 s</td></tr>
+        <tr><td>Limbus Company</td><td>Every hit carries a word (Fatal, Weak, Endure, Ineffective); big skill animations; clashes rated before the coins flip.</td></tr>
+        <tr><td>Honkai: Star Rail</td><td>Weakness icons on each foe; a Weakness Break with its element's effect.</td></tr>
+        <tr><td>Pokémon</td><td>"It's super effective!", its own sound, a bigger hit.</td></tr>
+        <tr><td>Darkest Dungeon</td><td>The zoom and the narrator; players mod the zoom out of normal hits and keep it for crits.</td></tr>
+        <tr><td>Pokémon, GBA Fire Emblem</td><td>Element effects are separate from the unit art and shared by every unit.</td></tr>
       </tbody>
     </table>
   </div>
@@ -360,49 +439,28 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="art">
   <div class="sec-head">
-    <span class="eyebrow">10 · Foe art</span>
-    <h2>Offline and online <span class="tag pro">proposal · D-1103</span></h2>
+    <span class="eyebrow">7 · Art</span>
+    <h2>Foe art, offline and online <span class="tag pro">proposal</span></h2>
   </div>
   <ul class="rules">
+    <li class="des"><b>The foe images are placeholders</b> (the designer); <b>offline and online versions,</b> the online one making foe images on the fly, designed now and coded later.</li>
     <li class="dec"><b>No OpenAI spend until the design is settled</b> (D-1103 point 6).</li>
-    <li class="pro"><b>Elements are shared effects, not unit animation.</b> Pokémon and GBA Fire Emblem keep move effects apart from the unit art. Here that means one impact effect per element (flame, frost, spark, poison, holy light, a few frames each), played on the target whoever struck, plus a lingering burn or poison on the foe. About 5 or 6 small sheets cover the whole game, and the unit only has to swing.</li>
-    <li class="pro"><b>Offline: a fixed bestiary drawn once.</b> Each family gets 2 plain foes, one foe per rule, 2 bosses, and totem and guard props. Unknown borrows from all the families. That is about 45 sheets on the merc recipe, about $1 on Batch. Names come from authored lists; with the AI on, the card call renames them from the premise.</li>
-    <li class="pro"><b>Online (designed now, coded later).</b> The engine deals every rule and number: AI-composed foes broke the threat budget by up to 1.6x (E-0012). When a card is dealt a week ahead, the card call names each foe and writes one look line that shows its rule. The image call then draws the sheet on a fixed foe template. Until the art is done, or if it fails, the bestiary's species of the same family and rule stands in.</li>
-    <li class="pro"><b>Each made foe joins the save's bestiary.</b> New cards reuse a known foe about 2 times in 3, so a week needs 1 to 3 new sheets (about $0.05 to $0.15). Bosses are always new and named from the premise. An idea: a boss that wipes the squad comes back named and a star stronger until it is beaten (a nemesis).</li>
+    <li class="pro"><b>Elements are shared effects, not unit animation:</b> one impact effect per element (flame, frost, spark, poison, holy light), played on the target whoever struck, and a lingering burn or poison. About 5 or 6 small sheets.</li>
+    <li class="pro"><b>Offline: a fixed bestiary drawn once.</b> Per family its plain foes and bosses (and the roles of section 4, once chosen). Unknown borrows from all. About 45 sheets on the merc recipe, about $1 on Batch. Names from authored lists; with the AI on, the card call renames them from the premise.</li>
+    <li class="pro"><b>Online (designed now, coded later):</b> the engine deals every rule and number (AI-composed foes broke the threat budget by up to 1.6×, E-0012). When a card is dealt a week ahead, the card call names each foe and writes one look line; the image call draws the sheet on a fixed foe template; the bestiary's foe of the same family stands in until it is done or if it fails. Each made foe joins the save's bestiary and is reused about 2 times in 3 (1 to 3 new sheets a week, about $0.05 to $0.15). Bosses always new. An idea: a boss that wipes the squad returns named and a star stronger until beaten.</li>
   </ul>
-</section>
-
-<section id="lessons">
-  <div class="sec-head">
-    <span class="eyebrow">11 · From earlier work</span>
-    <h2>Lessons that apply</h2>
-  </div>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Worked</th><th>Did not work</th></tr></thead>
-      <tbody>
-        <tr><td>A fixed foe roster for each family</td><td>The AI composing foes and their mechanics (E-0012: threat up to 1.6x the budget)</td></tr>
-        <tr><td>A foe that sustains the pack passively makes kill order a decision</td><td>Foe threat counted only by damage, which under-prices walls</td></tr>
-        <tr><td>A boss as a frame plus one rule whose answer is a target the squad can kill</td><td>Boss rules that ask for nothing beyond default play</td></tr>
-        <tr><td>Picking the squad by foe type is a real choice</td><td>Hidden-answer guessing (the AI has no intention behind content)</td></tr>
-      </tbody>
-    </table>
-  </div>
 </section>
 
 <section id="open">
   <div class="sec-head">
-    <span class="eyebrow">12 · For the designer</span>
+    <span class="eyebrow">8 · For the designer</span>
     <h2>Open questions <span class="tag open">open</span></h2>
   </div>
   <ul class="rules">
-    <li class="open"><b>Presentation:</b> effects, sound and corpses first (the designer). Next, how each one is drawn and made.</li>
-    <li class="open"><b>Do the foe and boss proposals (section 7) go too,</b> as new mechanics?</li>
-    <li class="open"><b>Checks:</b> what should a fun check feel like? Section 6 is only a starting point.</li>
-    <li class="open"><b>Foes:</b> should the battle mods move onto foes as species with a rule (section 7)?</li>
-    <li class="open"><b>Bosses:</b> one boss rule each, from Guardians, Summoner, Totem and Enrage?</li>
-    <li class="open"><b>Attack mods:</b> power is not the problem (the designer). Does one fewer mod at each star still stand, for readability, with the total power kept?</li>
-    <li class="open"><b>Pace:</b> speed by playback first, or shorter fights in the engine as well?</li>
+    <li class="open"><b>Foes (now):</b> which of a to d (section 4)? Claude leans to a and b, with c for the boss.</li>
+    <li class="open"><b>Mods (now):</b> does one fewer mod a star still stand?</li>
+    <li class="open"><b>Skill checks (next):</b> the rules after combat: the kinds of obstacle and reward, and who goes.</li>
+    <li class="open"><b>Presentation (after the events):</b> how the effects, sound and corpses are drawn and made.</li>
   </ul>
 </section>
 
