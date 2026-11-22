@@ -238,7 +238,7 @@ The designer, verbatim: "remove targeting mods for now, we have enough. can revi
 
 **Status:** later (D-1103 point 156) · **Reported:** 2026-11-23
 
-The designer, verbatim: "so order is, engine picks athe prize first (not all prizes are allowed, it picks whats allowed to be in skill checks, i.e., the ones that has \"entries\" in the prize -> node). also add a todo later: \"quest location\" also probably needs images etc. anyways ill leave the node table etc to you overnight. try to make it so every skill can appear there. is there anything else before i let u work overnight?" A quest's location (where the line of fights and checks plays) probably needs its own images, like the obstacle nodes' (point 155). To design with the node images.
+The designer, verbatim: "so order is, engine picks athe prize first (not all prizes are allowed, it picks whats allowed to be in skill checks, i.e., the ones that has “entries“ in the prize -> node). also add a todo later: “quest location“ also probably needs images etc. anyways ill leave the node table etc to you overnight. try to make it so every skill can appear there. is there anything else before i let u work overnight?" A quest's location (where the line of fights and checks plays) probably needs its own images, like the obstacle nodes' (point 155). To design with the node images.
 
 ## Source and priority
 
