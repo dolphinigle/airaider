@@ -298,18 +298,18 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="pro"><b>What the merc takes:</b> each foe hits for as long as it lives, so the damage taken = d<sub>1</sub>t<sub>1</sub> + d<sub>2</sub>t<sub>2</sub> + … + d<sub>Z</sub>t<sub>Z</sub>.</li>
     <li class="pro"><b>The foe budget is that damage, in HP:</b> B = Σ (a foe's damage a second × the seconds it lives). A budget of 100 means the foes deal 100 damage to the squad before they all fall. Each foe's cost is its own damage dealt, so a foe behind others costs more for the same damage a second: it lives longer.</li>
     <li class="pro"><b>Who wins:</b> the merc wins if B &lt; X, and ends with X − B HP. The margin R = X ÷ B is what luck turns into odds (5c): the target odds set R, so <b>B = X ÷ R</b>. Easy's 95% asks R = 1.64: the foes take 61% of the merc's HP.</li>
-    <li class="pro"><b>Splitting it among Z equal foes:</b> one free choice is left, the fight's length T (how long the merc takes to kill them all). The foes' total HP = T × Y, so <b>each foe's HP = T × Y ÷ Z</b>. Foe <i>i</i> lives i × T ÷ Z, so B = d × T × (Z + 1) ÷ 2, and <b>each foe's damage a second = 2B ÷ (T × (Z + 1))</b>.</li>
+    <li class="pro"><b>Splitting it among Z equal foes:</b> the fight's expected length T sets HP against damage (the designer, point 57: <b>10 s a normal fight, 20 s a boss fight</b>). The merc must cut through all the foes' HP in T, so the foes' total HP = T × Y and <b>each foe's HP = T × Y ÷ Z</b>. Foe <i>i</i> lives i × T ÷ Z, so B = d × T × (Z + 1) ÷ 2, and <b>each foe's damage a second = 2B ÷ (T × (Z + 1))</b>. A foe's HP : damage is derived from these, never set.</li>
     <li class="pro"><b>What the count does:</b> on the same budget, more foes each hit softer but hit harder together, since the front ones die early and stop hitting. One foe deals the budget over the whole fight; Z foes deal on average (Z + 1) ÷ 2Z of their total for it.</li>
   </ol>
-  <p class="note">A Lv 1 merc (X = 100, Y = 10) on easy: R = 1.64, so B = 61 HP; T = 14 s, so the foes' HP totals 140.</p>
+  <p class="note">A Lv 1 merc (X = 100, Y = 10) on easy, a normal fight: R = 1.64, so B = 61 HP; T = 10 s, so the foes' HP totals 100.</p>
   <div class="scroll">
     <table>
-      <thead><tr><th class="num">Foes Z</th><th class="num">HP each</th><th class="num">Damage a second each</th><th class="num">Together</th><th class="num">Damage dealt (B)</th></tr></thead>
+      <thead><tr><th class="num">Foes Z</th><th class="num">HP each</th><th class="num">Damage a second each</th><th class="num">Together</th><th class="num">HP : damage (derived)</th><th class="num">Damage dealt (B)</th></tr></thead>
       <tbody>
-        <tr><td class="num">1</td><td class="num">140</td><td class="num">4.36</td><td class="num">4.4</td><td class="num">61</td></tr>
-        <tr><td class="num">2</td><td class="num">70</td><td class="num">2.90</td><td class="num">5.8</td><td class="num">61</td></tr>
-        <tr><td class="num">3</td><td class="num">47</td><td class="num">2.18</td><td class="num">6.5</td><td class="num">61</td></tr>
-        <tr><td class="num">4</td><td class="num">35</td><td class="num">1.74</td><td class="num">7.0</td><td class="num">61</td></tr>
+        <tr><td class="num">1</td><td class="num">100</td><td class="num">6.10</td><td class="num">6.1</td><td class="num">16.4 : 1</td><td class="num">61</td></tr>
+        <tr><td class="num">2</td><td class="num">50</td><td class="num">4.07</td><td class="num">8.1</td><td class="num">12.3 : 1</td><td class="num">61</td></tr>
+        <tr><td class="num">3</td><td class="num">33</td><td class="num">3.05</td><td class="num">9.1</td><td class="num">10.9 : 1</td><td class="num">61</td></tr>
+        <tr><td class="num">4</td><td class="num">25</td><td class="num">2.44</td><td class="num">9.8</td><td class="num">10.2 : 1</td><td class="num">61</td></tr>
       </tbody>
     </table>
   </div>
@@ -345,7 +345,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ul class="rules">
     <li class="pro"><b>The squad's WP</b> = n × WP(L), WP(L) = 1 + 0.5 × (L − 1) (R2). <b>The gap</b> is solved once from the goal's odds (5c step 6). With as many foes as mercs it is exact; another count adjusts by √(c(m) ÷ c(n)).</li>
     <li class="pro"><b>A hard quest, 3 mercs at Lv 10:</b> WP(10) = 5.5, the squad 16.5 WP. Dealt with 2 fights: 16.5 ÷ 1.38 = <b>12.0 WP a fight</b>. Dealt with 3: 16.5 ÷ 1.57 = <b>10.5 WP a fight</b>. The foes in each fight are as strong as 12 (or 10.5) WP of mercs.</li>
-    <li class="pro"><b>Its split</b> (T = 14 s, three foes of 4 WP each): the squad deals 3 × 55 = 165 a second, so the foes' HP = 14 × 165 = 2,310, 770 each; each foe's damage = 4² × 1,000 ÷ 770 = 20.7 a second. A Lv 10 merc for comparison: 550 HP, 55 a second. A 4 WP foe is a Lv 7 merc's strength, built tougher and weaker-hitting.</li>
+    <li class="pro"><b>Its split</b> (T = 10 s, three foes of 4 WP each): the squad deals 3 × 55 = 165 a second, so the foes' HP = 10 × 165 = 1,650, 550 each; each foe's damage = 4² × 1,000 ÷ 550 = 29.1 a second. A Lv 10 merc for comparison: 550 HP, 55 a second. A 4 WP foe is a Lv 7 merc's strength, as tough as a Lv 10 merc and hitting about half as hard.</li>
     <li class="pro"><b>The squad that is sent sets it,</b> so the card is priced against the squad the board deals it for; a squad a level higher meets the same foes at WP(L + 1) ÷ WP(L) the strength.</li>
   </ul>
 
@@ -353,8 +353,8 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ul class="rules">
     <li class="pro"><b>The squad:</b> 2 mercs of WP 3.5 (350 HP, 35 a second): 7 WP.</li>
     <li class="pro"><b>The budget:</b> easy's gap is 1.28, so 7 ÷ 1.28 = 5.46 WP; as three foes against two mercs, × √(¾ ÷ ⅔) = 5.8 WP, 1.93 each.</li>
-    <li class="pro"><b>The split,</b> at T = 14 s: the foes' HP = 14 × 70 = 980, 327 each; each foe's damage = 1.93² × 1,000 ÷ 327 = 11.4 a second.</li>
-    <li class="pro"><b>The check:</b> the squad's worth 700 × 70 × ¾ = 36,750; the foes' 980 × 34.3 × ⅔ = 22,400; R = 1.64; Φ(ln 1.64 ÷ 0.3) = 95%.</li>
+    <li class="pro"><b>The split,</b> at T = 10 s: the foes' HP = 10 × 70 = 700, 233 each; each foe's damage = 1.93² × 1,000 ÷ 233 = 16.0 a second.</li>
+    <li class="pro"><b>The check:</b> the squad's worth 700 × 70 × ¾ = 36,750; the foes' 700 × 48.0 × ⅔ = 22,400; R = 1.64; Φ(ln 1.64 ÷ 0.3) = 95%.</li>
   </ul>
   <div class="scroll">
     <table>
@@ -373,7 +373,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <h3>5f · The only numbers it needs</h3>
   <ul class="rules">
     <li class="pro"><b>σ, the luck:</b> 0.3 (Claude's). It is how far a fight can swing; it sets every R above.</li>
-    <li class="pro"><b>T, the fight's length:</b> later (point 51); 14 s stands in. It moves no odds, only how the budget splits into HP and damage.</li>
+    <li class="dec"><b>T, the fight's length:</b> 10 s a normal fight, 20 s a boss fight (the designer, point 57). It moves no odds; it is what sets a foe's HP against its damage.</li>
     <li class="pro"><b>The Lv 1 merc:</b> 100 HP and 10 a second. Units only.</li>
     <li class="dec">Everything else is read from the Core Balancing Table: the odds and the pack (R42), the squad (R9), the growth (R2), the fights per quest (point 49).</li>
   </ul>
