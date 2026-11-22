@@ -6,7 +6,7 @@
 
 ## In flight
 
-- **Enemy and battle design (D-1103 point 3), next:** the designer's feedback: the foe images are placeholders; an attack's mods one fewer, rebalanced, each with a hoverable icon; battles still too slow; an offline (fixed art) and an online (foe images made on the fly, designed now, coded later) version. the key design document is the artifact "Quest Play" (D-1103 point 8: the quest's play, checks and fights, not its rewards; source `docs/design/quest-play.artifact.html`), with Claude's D-1103 proposal in it and its questions open; no OpenAI spend until the design is settled (D-1103 point 6). After the compact: re-read D-1103, combat.md, quests.md "Battle items" and the findings' foe lessons, then begin the design with the designer. Later with the events: forecasts and a calendar (FT-023).
+- **Enemy and battle design (D-1103), designed as presentation, built last:** the key design document is the artifact "Quest Play" (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka, source `docs/design/quest-play.artifact.html`). The designer: no input once a quest is sent; no new fight mechanics, presentation is enough, after Darkest Dungeon (effects, sound, corpses, a boss's aura); a check shows attribute vs difficulty and the roll, its outcome animated on its obstacle, the obstacle and its reward varying together (a negotiation NPC pays a recruit ticket); the mods' problem is presentation (D-1103 points 8-16; research E-0385). **That presentation is the final phase of the combat work, after the events** (point 17). Open with it: one fewer mod a star still wanted? the foe and boss rule proposals cut? No OpenAI spend until designed (point 6).
 
 - **Playtest 1 of the loot rework, fixed and the paper redone (D-1100 points 1-32, E-0383; 2026-11-22).** Rewards pay a flat 70/60/50/40% gold share, the rest to the loot engine (2 draws); Gold is its own rarity (50/40/25/10% a draw by difficulty); rarity tables by difficulty; easy weekly quest through T1, Medium quests at War Room tier 2; boxes at most about 10% of quests, never forced; Skill XP 4★ for nightmare from Lv 17; starting wood 10. **One balance document now:** [balance.md](design/balance.md) (12 core principles, rules R1-R86 each with the designer's words, the row it reads and its `--check`; the Core Balancing Table); history in [archive/balance-history.md](archive/balance-history.md). `--check` clean, 1019 tests pass. Known: a player who buys War Room tier 2 in T1 gets medium cards whose boxes run 12-16%; late nightmare Skill XP reaches 4.5-5★ at Lv 20-21 (designer to judge in play); the week preview does not foresee the Prestige ladder's goods.
 
@@ -16,7 +16,7 @@
 
 ## Next
 
-- **The designer's core issues for v5 after playtest 2 (D-1102 point 1): enemy design (in flight), then event design.**
+- **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 
 - **First: the loot and values rework,** step by step per [design/loot-and-values-plan.md](design/loot-and-values-plan.md).
 
