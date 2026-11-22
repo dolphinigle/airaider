@@ -343,7 +343,7 @@ describe('a run (quests.md "A run")', () => {
     const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop && n.drop.kind !== 'box')!.drop!; // a box's gold comes home with the quest's
     // two fights, the first holding a drop, then the rest
     q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 11, drop };
-    q.mods = []; q.level = 1; // E-0371: a fight the squad wins (the harsher mods can take this one)
+    q.mods = []; q.level = 1; q.size = 1; // E-0371: a fight the squad wins (the harsher mods can take this one); D-1105: a one-merc run's foes (a hard card asks 3)
     const x = withRun(s, q, [m.id]);
     advanceRun(x, []);
     const run = x.quest.run!;

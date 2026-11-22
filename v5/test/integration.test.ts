@@ -72,8 +72,10 @@ describe('seams', () => {
 
   it('both battle skills gain XP from a fight, fired or not (D-0298, combat.md "Skill XP")', () => {
     // D-1102 point 7: an easy quest opens on its check, so the run is a medium's (a fight first), sent by hand and past that fight
-    let s = hardGame(5);
+    // D-1105: a medium card takes three, so the fixture is a seed with two fighters among the starters and a mod-free card (a fight it wins)
+    let s = hardGame(7);
     const q = s.quest.board.find(x => x.difficulty === 'medium')!;
+    q.mods = [];
     expect(q.nodes[0]!.kind).toBe('fight');
     for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as Command[]) s = step(s, cmd).state;
     s = step(s, choices(s).find(c => c.id === 'go')!.cmd).state;
