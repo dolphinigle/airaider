@@ -112,6 +112,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <a href="#today">A quest today</a>
     <a href="#feedback">The feedback</a>
     <a href="#questions">The two questions</a>
+    <a href="#core">Core rules</a>
     <a href="#concept">The core concept</a>
     <a href="#checks">Checks</a>
     <a href="#foes">Foes</a>
@@ -232,6 +233,32 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
   </ul>
 </section>
 
+<section id="core">
+  <div class="sec-head">
+    <span class="eyebrow">Now · the core combat design</span>
+    <h2>Is the current system good enough? <span class="tag des">designer · 2026-11-22</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"the ones we want to design now is the core combat design. for example, does the current system we have is it good enough?"</span>
+    <span>On Claude's three points: "(1) agree. (2) yea this has to be thought about. (3) no thats not true. we dont want fewer things to read on units, we want units we've bgeared / trained to PAY OFF by looking cool etc."</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="pro"><b>Kept as it is (Claude's reading):</b> no input, one attack on one timer for each unit, fixed targets and places, the classes and the place bonus, the family's Weak and Resist, battle mods with item counters, elite mods. The real decision is before departure: the classes and element brought, the order, the pack.</li>
+    <li class="dec"><b>1. Fewer, bigger actions.</b> A normal fight is about 30 to 40 actions in 14 s, so no hit can be a moment. Attacks become about twice as slow and twice as big, with damage per second kept: about 15 to 20 actions in a normal fight, each one readable. It changes numbers only, and the balance paper re-derives it.</li>
+    <li class="open"><b>2. The foes are all the same: to think through.</b> Every foe in a fight has the same HP, hit and timer, and the battle mods sit on all of them. So kill order never matters, and the moves built for choosing a target (Finishing Shot, Double Shot, Magic's hit-all) have nothing to choose between. Options below, each using rules we already have.</li>
+    <li class="dec"><b>3. Units keep everything they carry; what they carry must pay off by looking cool.</b> No mods or moves are cut. A merc that was geared and trained should look stronger in the fight. Every mod, move and star shows when it works, and a strong unit looks it. That is presentation (the final phase).</li>
+  </ul>
+  <h3>Options for point 2 <span class="tag pro">proposal</span></h3>
+  <ul class="rules">
+    <li class="pro"><b>a. Foe roles from the numbers we have.</b> The fight's foe strength is split unevenly: a brute (more HP, a slow heavy hit), skirmishers (little HP, fast small hits), a wall (much HP, a small hit). The total stays inside the enemy budget. A brute in front tests the Melee tank. Skirmishers behind give Finishing Shot and Magic their job.</li>
+    <li class="pro"><b>b. A battle mod sits on some foes, not all.</b> The Thorns foe, the Regenerating foe. Its rule works while that foe lives, so killing it first matters. The poisons already switch off the mod of the foe they hit, so they fit as they are. Fewer carriers means less bite, so the mod's star or the budget is re-derived on paper.</li>
+    <li class="pro"><b>c. The boss carries one of the quest's battle mods at a higher star,</b> in place of bigger numbers only.</li>
+    <li class="pro"><b>d. Each family has its own mix of roles:</b> beasts many fast skirmishers, constructs a few walls, undead with the regenerating ones. One data row a family, so the family on the card tells the player what to bring.</li>
+    <li class="open"><b>A known trap (findings):</b> foe threat counted only by damage under-prices walls. Option a needs the threat to count HP and hits together.</li>
+  </ul>
+</section>
+
 <section id="concept">
   <div class="sec-head">
     <span class="eyebrow">5 · What the player watches for</span>
@@ -302,7 +329,8 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
   <ul class="rules">
     <li class="des"><b>The problem with the mods is how they are shown, not how strong they are.</b> The designer, 2026-11-22, verbatim: "same with mods, its not the mod power thats issue, its mostly presentational issues". A mod should be seen when it fires, as an effective hit should.</li>
     <li class="des"><b>Fewer mods, visible with hoverable icons</b> (the designer, D-1103: "less mods (eg -1)").</li>
-    <li class="pro"><b>One fewer mod at every star:</b> 1★ none, up to 5★ with 3 or 4. The list is cut to the 12 that visibly do something. Some add power (Potent, Quick, Keen, Guarded, Evasive). The others answer a foe rule (Accurate, Warded, Wounding, Cleaving, Focused, Slayer, the element conversion). Heavy, Charging and Slow Start are cut.</li>
+    <li class="dec"><b>No mods or moves cut; a geared and trained unit pays off by looking cool</b> (the designer, 2026-11-22: "we dont want fewer things to read on units, we want units we've bgeared / trained to PAY OFF by looking cool etc.").</li>
+    <li class="open"><b>One fewer mod at every star?</b> 1★ none, up to 5★ with 3 or 4. Cutting Heavy, Charging and Slow Start from the list is dropped (point 3 above). Whether the count still drops by one is open.</li>
     <li class="open"><b>Mod power stays as it is, since power is not the problem.</b> If there is one fewer mod at each star, each one gets bigger so an attack's total stays the same (about +15% where it is +10% now), and the foes need no refit. The balance paper sets the numbers.</li>
     <li class="pro"><b>Each mod and foe rule gets a painted icon</b> (the trait-icon recipe). It shows on the attack tile, in the squad picker and over the unit on the stage, where it flashes when it fires. Hovering shows the name and numbers. The text UI prints the name and a one-line rule. The matchup chips say which mod answers which foe.</li>
   </ul>
