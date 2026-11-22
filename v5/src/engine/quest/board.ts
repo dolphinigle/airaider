@@ -97,14 +97,16 @@ export function nextSquadStep(s: GameState): SquadStep | null {
  * War Room's Effectiveness: the War Room is the squad's building). A company that neglects the War Room earns quests at base WP.
  */
 export const questWp = (s: GameState, level: number): number => (P.base.wpBase + P.quest.wpPerLevel * (level - 1)) * (1 + buildingEff(s, 'War Room'));
-/** D-1019: the difficulty's balanced pack in merc WP (P.quest.pack's tiers at P.quest.itemWp), before the Arsenal's discount. */
-export const packWp = (difficulty: Difficulty): number => (P.quest.pack[difficulty] ?? []).reduce((a, tier) => a + (P.quest.itemWp[tier - 1] ?? 0), 0);
+/** D-1019: the difficulty's balanced pack in merc WP (P.quest.pack's tiers at P.quest.itemWp), before the Arsenal's discount; a
+ *  P.quest.packPerMerc pack is carried by each merc of a squad of `size` (D-1104: medium one T1 a merc). */
+export const packWp = (difficulty: Difficulty, size: number): number =>
+  (P.quest.pack[difficulty] ?? []).reduce((a, tier) => a + (P.quest.itemWp[tier - 1] ?? 0), 0) * (P.quest.packPerMerc[difficulty] ? size : 1);
 /**
  * A quest's value budget in gold (D-0305, D-1019; balance-numbers.md "Quest reward budgets"): (mercs × a merc's WP + the balanced
  * pack's items ÷ the Arsenal's E) × the difficulty's multiplier, at the peg. `wp`: the merc's WP (questWp; a dealt card's own, Quest.wp).
  */
 export function questBudget(s: GameState, size: number, difficulty: Difficulty, wp: number): number {
-  return Math.round((size * wp + (packWp(difficulty) * wp) / arsenalE(s)) * (P.quest.mult[difficulty] ?? 1) * P.base.wpToGold);
+  return Math.round((size * wp + (packWp(difficulty, size) * wp) / arsenalE(s)) * (P.quest.mult[difficulty] ?? 1) * P.base.wpToGold);
 }
 
 /**

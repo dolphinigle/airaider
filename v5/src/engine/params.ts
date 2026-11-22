@@ -629,6 +629,7 @@ export const P = {
     wpPerLevel: 0.5, // balance-numbers.md "key-table": the key table's increment; was 1.0
     mult: { easy: 1.75, medium: 2, hard: 2.25, nightmare: 2.5 } as Record<string, number>, // balance-numbers.md "quests": the difficulty's multiplier
     pack: { easy: [], medium: [1], hard: [1, 1, 3], nightmare: [1, 3, 4] } as Record<string, number[]>, // balance-numbers.md "quests": the balanced pack's item tiers
+    packPerMerc: { easy: false, medium: false, hard: false, nightmare: false } as Record<string, boolean>, // D-1104: the balanced pack is carried by each merc of the card's squad
     itemWp: [1 / 3, 1 / 3, 1.3, 4.2] as number[], // balance-numbers.md "items": a battle item's goods in a merc's WP by tier, before the Arsenal's discount
     // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
     // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)

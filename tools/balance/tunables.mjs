@@ -100,8 +100,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
 
   // ---- quests (designer's one quest table)
-  QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1], odds: 0.8, from: 1 },
-    hard: { mult: 2.25, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 2.5, pack: [1, 3, 4], odds: 0.6, from: 4 } }, // pack: the balanced pack's item tiers; from: the tier it can be packed
+  // pack: the balanced pack's item tiers; perMerc: the pack is carried by each merc of the squad (D-1104: medium one T1 a merc, was one T1
+  // in all); from: the tier it can be packed
+  QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1], perMerc: true, odds: 0.8, from: 1 },
+    hard: { mult: 2.25, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 2.5, pack: [1, 3, 4], odds: 0.6, from: 4 } },
   ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
 
   // ---- time and progress (designer)
