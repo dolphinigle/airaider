@@ -203,6 +203,14 @@ The designer, verbatim: "put in TODO: for the offline version we probably want m
 
 The fixed offline set is one sheet per race × gender × top skill, so a merc wears its top skill's work pose (work A/B) even while it works another Job. Several work sprites a sheet (one per likely Job, or per Job group) would let one sheet serve a merc at more Jobs. Not designed: how many, which Jobs, and the sheet layout (the D-0565 5x3 grid holds two work frames).
 
+## FT-023 — Events: forecasts and a calendar
+
+**Status:** designer note, later (with the event design) · **Reported:** 2026-11-22 (D-1103 point 7)
+
+The designer, verbatim: "btw add todo later for events to add FORECASTS and CALENDAR so shortages etc are predictable."
+
+Events (winter's halt, shortages and the rest) shown ahead: a forecast of what is coming and a calendar of the known dates, so the player can stock up and plan instead of being hit. Not designed; part of the event design (D-1102 point 1).
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
