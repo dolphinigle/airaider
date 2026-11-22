@@ -160,16 +160,16 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
         <tr><td>Speed</td><td>Heavy Attack deals 105 (its big hits whiff on overkill), Quick Attack 95, Attack 100</td><td><span class="tag dec">the designer, point 95</span></td></tr>
         <tr><td>The front and the next for half</td><td>the second target counts half</td><td><span class="tag dec">D-0306's two targets × 1.5; cleave's bonus (point 51)</span></td></tr>
         <tr><td>The front two</td><td>× 1.5</td><td><span class="tag dec">D-0306</span></td></tr>
-        <tr><td>Every merc</td><td>× 2 the per-target %</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Every foe</td><td>× 2 the per-target %</td><td><span class="tag dec">D-0306</span></td></tr>
         <tr><td><b>Prevent X</b>: a block on its own next hit taken</td><td>X: the block is X% of its HPS × its own cooldown, taken off the next hit. Against the reference foe's hit at its own speed that is X% less from the next attack.</td><td>the designer's Guardian (point 91); a flat block, so its worth does not change with who hits</td></tr>
-        <tr><td><b>Ward X</b>: the same block on the front ally</td><td>X, as Prevent</td><td>Prevent given away</td></tr>
+        <tr><td><b>Ward X</b>: the same block on the front ally</td><td>X, as Prevent</td><td>Prevent given to an ally</td></tr>
         <tr><td><b>Heal X</b> the most hurt ally, or itself</td><td>X: heals X% of its HPS a second, as one heal a hit</td><td>R92; wasted past the damage taken</td></tr>
         <tr><td><b>Strike back X</b> (Spikes)</td><td>X: once a cooldown, the first time it is struck after its own hit, it deals X% of its hit back. A front unit is struck at least once a cooldown, so it is worth X exactly. <b>No animation on the strike back</b> (impl note).</td><td>once a cooldown, so it does not grow with the number of attackers</td></tr>
-        <tr><td><b>Knock back q</b>: the target's attack bar back by q of the user's own cooldown, in seconds</td><td>on one: q × 100; on every merc: q × 100 × 3</td><td>the target loses q of its time whatever its speed: a slow user knocks back further, so a Rogue loses as much as a Heavyweight (point 91's fix)</td></tr>
-        <tr><td><b>Weak w</b>: deals w% less for a cooldown</td><td>on one merc: w; on every merc: w × 3</td><td>the damage it stops a second, in the user's HPS (1 : 1 at k = 1)</td></tr>
-        <tr><td><b>Marked m</b>: the merc takes m% more from every foe for a cooldown</td><td>m × (the foes' damage ÷ its own): with two plain foes beside it, m × (1 + 2 ÷ its damage ×)</td><td>the damage it adds a second, in its own DPS</td></tr>
-        <tr><td><b>Strength s</b>: an ally deals s% more for a cooldown</td><td>on one: s × (the ally's damage × ÷ its own); on every other foe: s × (2 ÷ its own damage ×)</td><td>the damage it adds a second</td></tr>
-        <tr><td><b>Rally q</b>: the other foes' bars forward by q of the user's cooldown</td><td>q × 100 × (2 ÷ its own damage ×)</td><td>the allies gain q of their time</td></tr>
+        <tr><td><b>Knock back q</b>: the target's attack bar back by q of the user's own cooldown, in seconds</td><td>on one: q × 100; on every foe: q × 100 × 3</td><td>the target loses q of its time whatever its speed: a slow user knocks back further, so a Rogue loses as much as a Heavyweight (point 91's fix)</td></tr>
+        <tr><td><b>Weak w</b>: deals w% less for a cooldown</td><td>on one foe: w; on every foe: w × 3</td><td>the damage it stops a second, in the user's HPS (1 : 1 at k = 1)</td></tr>
+        <tr><td><b>Marked m</b>: a foe takes m% more from every ally for a cooldown</td><td>m × (the allies' damage ÷ its own): with two plain allies beside it, m × (1 + 2 ÷ its damage ×)</td><td>the damage it adds a second, in its own DPS</td></tr>
+        <tr><td><b>Strength s</b>: an ally deals s% more for a cooldown</td><td>on one: s × (the ally's damage × ÷ its own); on every other ally: s × (2 ÷ its own damage ×)</td><td>the damage it adds a second</td></tr>
+        <tr><td><b>Rally q</b>: the other allies' bars forward by q of the user's cooldown</td><td>q × 100 × (2 ÷ its own damage ×)</td><td>the allies gain q of their time</td></tr>
         <tr><td><b>Standard sizes</b> (the designer, point 94: "effect sizes should be standardized. if you need several types, make like "strength' and "strength+"")</td><td><b>Weak</b> 15% (Weak+ 30%) · <b>Strength</b> 15% (Strength+ 30%) · <b>Marked</b> 10% · <b>Knock back</b> 10% of the user's cooldown · <b>Rally</b> 10% · <b>Block</b> 20 (Block+ 40) · <b>Heal</b> 20 · <b>Strike back</b> 35 · <b>DoT</b>: a DoT is 60% hit and 40% damage over 3 s, a Pure DoT 20% and 80% (point 100) · <b>Brace</b> 10% less from the next hit (the one % block, for flavour, point 94). The damage part takes what the effect leaves of 100.</td><td>an effect's worth still depends on whom it helps (a Support Mage's Rally is worth more than a Bruiser's would be), so the damage part moves, never the effect's size</td></tr>
         <tr><td><b>Whiff</b>: an effect that can be wasted gets more, so its expected worth stays (the designer, point 93)</td><td>its size ÷ (1 − its whiff share). <b>Waits for a later payoff</b> (Prevent, Ward, Spikes, Weak, Marked, Strength): lost when the unit or its target dies before it pays, half a cooldown a life on average, c ÷ 2L = 10%. <b>A bar push</b> (Knock back, Rally): wasted past an empty or a full bar, about q ÷ 2 of its size: 5%. <b>A heal</b>: wasted before any damage is taken, c ÷ 4L = 5%. <b>DoT</b>: its ticks after the target dies, 10% (the designer, point 96; the math gave 3 s ÷ 2L = 15%).</td><td>L, a unit's average life in the reference fight, is 10 s (derived: the three foes and the three mercs fall at 3.3, 8.3 and 18.3 s); c, the normal cooldown, is taken at 2 s, the shortest R94's whole numbers allow, until the combat rework sets it</td></tr>
                 <tr><td><b>Berserk</b>: × (1 + 0.9 × the share of HP lost)</td><td>its base × 1.45, the average over a life lost at an even rate</td><td>its damage averaged</td></tr>
@@ -184,7 +184,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 
 <section id="abilities">
   <div class="sec-head"><span class="eyebrow">5</span><h2>The abilities <span class="tag pro">Claude's draft</span></h2></div>
-  <p><b><span id="abcount"></span> abilities, one row an effect</b>, generic names (the AI names a foe's or a merc's own). Each row adds its parts to its worth, against the reference fight; the archetypes that use it are listed.</p>
+  <p><b><span id="abcount"></span> abilities, one row an effect</b>, generic names (the AI names a foe's or a merc's own), <b>written from a merc's side</b>: "foe" is the other side, "ally" its own (point 104). A foe using one reads it mirrored. Each row adds its parts to its worth, against the reference fight; the archetypes that use it are listed.</p>
   <div class="scroll"><table class="abil"><thead><tr><th>Ability</th><th>Rule</th><th>Parts → worth</th><th class="num">Worth</th><th>Used by</th><th>Was</th></tr></thead><tbody id="abtable"></tbody></table></div>
 </section>
 
@@ -235,33 +235,33 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <script>
 // Abilities: parts are [label, %/s dealt or effect size, worth]. Worth sums to the ability's budget (D-0306: 100%/s, 85-115).
 const AB = {
-  attack:    { n: "Attack", r: "a hit on the front merc, at the normal cooldown", p: [["damage", 100, 100]], was: "Strike, Javelin, Flame Blade" },
-  heavy: { n: "Heavy Attack", r: "slow, big hits on the front merc: twice the cooldown, twice the hit; 5% more for its overkill", p: [["damage (overkill whiff, + 5%)", 105, 105]], was: "Crushing Blow, Aimed Shot, Arcane Bolt" },
-  quick: { n: "Quick Attack", r: "fast, small hits on the front merc: half the cooldown, half the hit; 5% less, since it wastes less", p: [["damage (− 5%)", 95, 95]], was: "Flurry, Volley, Wolf" },
-  cleave:    { n: "Cleave", r: "the front merc, and the next for half", p: [["front", 80, 80], ["next (counts half)", 40, 20]], was: "Sweeping Blow, Firebomb, Arc Slash, Bear" },
-  slowcleave: { n: "Slow Cleave", r: "slow: twice the cooldown and the hit; the front merc, and the next for half; 5% more, as Heavy Attack", p: [["front", 84, 84], ["next (counts half)", 42, 21]], was: "" },
-  double:    { n: "Double Attack", r: "the front two mercs", p: [["each of two (× 1.5)", 67, 100]], was: "Double Shot" },
-  area:      { n: "Area Attack", r: "every merc", p: [["each merc (× 2)", 50, 100]], was: "Blast, Quick Blasts" },
-  slowarea: { n: "Slow Area Attack", r: "slow: twice the cooldown and the hit, every merc; 5% more, as Heavy Attack", p: [["each merc (× 2)", 52.5, 105]], was: "" },
-  stun: { n: "Stun", r: "Knock back: the front merc's attack bar back 10% of its own cooldown", p: [["damage", 90.5, 90.5], ["Knock back 10, whiffs 5% (× 100)", 10, 9.5]], was: "Stunning Blow, Pinning Shot, Net, Boar" },
-  areastun: { n: "Area Stun", r: "every merc, each Knocked back 10% of its own cooldown", p: [["each merc (× 2)", 36, 71.5], ["Knock back 10, all, whiffs 5% (× 100 × 3)", 10, 28.5]], was: "Daze" },
-  weaken: { n: "Weaken", r: "the front merc is Weak (deals 15% less) for a cooldown", p: [["damage", 86.5, 86.5], ["Weak 15, one, whiffs 10%", 15, 13.5]], was: "Choking Bomb" },
-  areaweak: { n: "Area Weaken", r: "every merc, all Weak (deal 15% less) for a cooldown", p: [["each merc (× 2)", 30, 59.5], ["Weak 15, all (× 3), whiffs 10%", 15, 40.5]], was: "Enfeeble" },
-  mark: { n: "Mark", r: "the front merc is Marked (takes 10% more from every foe) for a cooldown", p: [["damage: a Witch 76, a Hexer 65", "76 / 65", "76 / 65.3"], ["Marked 10 × (1 + 2 ÷ its damage ×), whiffs 10%: a Witch 24, a Hexer 34.7", 10, "24 / 34.7"]], was: "Curse", sum: 100 },
+  attack:    { n: "Attack", r: "a hit on the front foe, at the normal cooldown", p: [["damage", 100, 100]], was: "Strike, Javelin, Flame Blade" },
+  heavy: { n: "Heavy Attack", r: "slow, big hits on the front foe: twice the cooldown, twice the hit; 5% more for its overkill", p: [["damage (overkill whiff, + 5%)", 105, 105]], was: "Crushing Blow, Aimed Shot, Arcane Bolt" },
+  quick: { n: "Quick Attack", r: "fast, small hits on the front foe: half the cooldown, half the hit; 5% less, since it wastes less", p: [["damage (− 5%)", 95, 95]], was: "Flurry, Volley, Wolf" },
+  cleave:    { n: "Cleave", r: "the front foe, and the next for half", p: [["front", 80, 80], ["next (counts half)", 40, 20]], was: "Sweeping Blow, Firebomb, Arc Slash, Bear" },
+  slowcleave: { n: "Slow Cleave", r: "slow: twice the cooldown and the hit; the front foe, and the next for half; 5% more, as Heavy Attack", p: [["front", 84, 84], ["next (counts half)", 42, 21]], was: "" },
+  double:    { n: "Double Attack", r: "the front two foes", p: [["each of two (× 1.5)", 67, 100]], was: "Double Shot" },
+  area:      { n: "Area Attack", r: "every foe", p: [["each foe (× 2)", 50, 100]], was: "Blast, Quick Blasts" },
+  slowarea: { n: "Slow Area Attack", r: "slow: twice the cooldown and the hit, every foe; 5% more, as Heavy Attack", p: [["each foe (× 2)", 52.5, 105]], was: "" },
+  stun: { n: "Stun", r: "Knock back: the front foe's attack bar back 10% of its own cooldown", p: [["damage", 90.5, 90.5], ["Knock back 10, whiffs 5% (× 100)", 10, 9.5]], was: "Stunning Blow, Pinning Shot, Net, Boar" },
+  areastun: { n: "Area Stun", r: "every foe, each Knocked back 10% of its own cooldown", p: [["each foe (× 2)", 36, 71.5], ["Knock back 10, all, whiffs 5% (× 100 × 3)", 10, 28.5]], was: "Daze" },
+  weaken: { n: "Weaken", r: "the front foe is Weak (deals 15% less) for a cooldown", p: [["damage", 86.5, 86.5], ["Weak 15, one, whiffs 10%", 15, 13.5]], was: "Choking Bomb" },
+  areaweak: { n: "Area Weaken", r: "every foe, all Weak (deal 15% less) for a cooldown", p: [["each foe (× 2)", 30, 59.5], ["Weak 15, all (× 3), whiffs 10%", 15, 40.5]], was: "Enfeeble" },
+  mark: { n: "Mark", r: "the front foe is Marked (takes 10% more from every ally) for a cooldown", p: [["damage: a Witch 76, a Hexer 65", "76 / 65", "76 / 65.3"], ["Marked 10 × (1 + 2 ÷ its damage ×), whiffs 10%: a Witch 24, a Hexer 34.7", 10, "24 / 34.7"]], was: "Curse", sum: 100 },
   guard: { n: "Guard", r: "Block: 20% of its HPS × its cooldown off the next hit it takes", p: [["damage", 82, 82], ["Block 20, whiffs 10%", 20, 18]], was: "Bulwark, Guarded Throw, Spell Guard" },
   wall: { n: "Shield Wall", r: "Block+: 40% of its HPS × its cooldown off the next hit it takes", p: [["damage", 64, 64], ["Block+ 40, whiffs 10%", 40, 36]], was: "Shield Wall, Holy Shield" },
   brace: { n: "Brace", r: "takes 10% less from the next hit (a % block, for flavour)", p: [["damage", 91, 91], ["10% of a normal hit, whiffs 10%", 10, 9]], was: "" },
   spikes: { n: "Spikes", r: "once a cooldown, struck, deals 35% of its hit back (no animation)", p: [["damage", 68.5, 68.5], ["Strike back 35, whiffs 10%", 35, 31.5]], was: "Spiked Guard" },
   selfheal: { n: "Self Heal", r: "each hit Heals itself 20% of its HPS", p: [["damage", 81, 81], ["Heal 20, whiffs 5%", 20, 19]], was: "Second Wind, Smite" },
-  heal: { n: "Heal", r: "each hit Heals the most hurt foe 20% of its HPS", p: [["damage", 81, 81], ["Heal 20, whiffs 5%", 20, 19]], was: "Regrowth" },
-  ward: { n: "Ward", r: "the front foe gets a Block: 20% of its HPS × its cooldown off its next hit", p: [["damage", 82, 82], ["Block 20, whiffs 10%", 20, 18]], was: "Bark Skin" },
-  rally: { n: "Rally", r: "pushes the other foes' bars forward 10% of its cooldown; worth more the less its user hits: a Support Mage 62 damage + 38, an Animal Master 81 + 19", p: [["damage (a Support Mage)", 62, 62], ["Rally 10 (× 100 × 2 ÷ 0.5), whiffs 5%", 10, 38]], was: "Rallying Call" },
-  inspire: { n: "Inspire", r: "every other foe has Strength (deals 15% more) for a cooldown", p: [["damage", 55, 55], ["Strength 15, all (× 2 ÷ 0.6), whiffs 10%", 15, 45]], was: "Aura of Valor" },
-  empower: { n: "Empower", r: "another foe has Strength (deals 15% more) for a cooldown", p: [["damage", 85, 85], ["Strength 15, one (× 1 ÷ 0.9), whiffs 10%", 15, 15]], was: "Tonic" },
+  heal: { n: "Heal", r: "each hit Heals the most hurt ally 20% of its HPS", p: [["damage", 81, 81], ["Heal 20, whiffs 5%", 20, 19]], was: "Regrowth" },
+  ward: { n: "Ward", r: "the front ally gets a Block: 20% of its HPS × its cooldown off its next hit", p: [["damage", 82, 82], ["Block 20, whiffs 10%", 20, 18]], was: "Bark Skin" },
+  rally: { n: "Rally", r: "pushes the other allies' bars forward 10% of its cooldown; worth more the less its user hits: a Support Mage 62 damage + 38, an Animal Master 81 + 19", p: [["damage (a Support Mage)", 62, 62], ["Rally 10 (× 100 × 2 ÷ 0.5), whiffs 5%", 10, 38]], was: "Rallying Call" },
+  inspire: { n: "Inspire", r: "every other ally has Strength (deals 15% more) for a cooldown", p: [["damage", 55, 55], ["Strength 15, all (× 2 ÷ 0.6), whiffs 10%", 15, 45]], was: "Aura of Valor" },
+  empower: { n: "Empower", r: "another ally has Strength (deals 15% more) for a cooldown", p: [["damage", 85, 85], ["Strength 15, one (× 1 ÷ 0.9), whiffs 10%", 15, 15]], was: "Tonic" },
   dot: { n: "DoT", r: "60% a hit now, 40% damage over the next 3 s", p: [["now", 60, 60], ["DoT 44, whiffs 10%", 44.4, 40]], was: "Bleeding Cut, Hex Bolt, Viper" },
   puredot: { n: "Pure DoT", r: "20% a light hit, 80% damage over the next 3 s", p: [["now", 20, 20], ["DoT 89, whiffs 10%", 88.9, 80]], was: "DoT+" },
   slowpuredot: { n: "Slow Pure DoT", r: "slow cast: twice the cooldown and the hit; 20% a light hit, 80% over time; 5% more, as Heavy Attack", p: [["now", 21, 21], ["DoT 93, whiffs 10%", 93.3, 84]], was: "Slow DoT+" },
-  areadot: { n: "Area DoT", r: "every merc, the Pure DoT split: a light hit and damage over the next 3 s", p: [["each merc: now (× 2)", 10, 20], ["each merc: DoT 44 (× 2), whiffs 10%", 44.4, 80]], was: "" },
+  areadot: { n: "Area DoT", r: "every foe, the Pure DoT split: a light hit and damage over the next 3 s", p: [["each foe: now (× 2)", 10, 20], ["each foe: DoT 44 (× 2), whiffs 10%", 44.4, 80]], was: "" },
   berserk:   { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP (× 1.45 averaged)", 70, 100]], was: "Berserk" },
 };
 // Archetypes: ranks per rank 1-4 (S strong, w weak, - none).
