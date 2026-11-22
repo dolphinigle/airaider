@@ -224,6 +224,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
   const quietWeek = (): GameState => { const s = plainWeek(); s.raised = []; s.report!.morale = [];
     for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0;
     s.report!.used = {}; s.report!.net = {}; s.quest.run = null as never;
+    s.report!.xp = {}; s.report!.skillUps = []; // D-1104: the auto-played week can hold a level-up (seed 6's week 3 with the 75 starting gold)
     s.roster.tickets = s.roster.tickets.filter(t => t.week !== s.report!.week);
     if (s.contracts) s.contracts.offers = (s.contracts.offers ?? []).filter(o => o.status !== 'done');
     return s; };

@@ -13,6 +13,7 @@
 // And for E-0376 (2026-11-19, balance pass 1: every number re-derived from the key table, D-1019 to D-1043): a new game, every snapshot changes from week 1.
 // And for D-1097 to D-1099 (2026-11-22, the loot build): a quest pays half gold and half a loot pull; the first change on every seed is week 1 done (the week-1 quest's pay: gold and goods); regenerated; no seed stuck in 60 weeks.
 // And for D-1094 to D-1096 (2026-11-22, the captives build): a unit's level is its top skill (no character XP), one lesson rule at both training buildings, organic skill XP by the key table's weeks, the Contracts Office without its Broker, the Inn's ticket star from the loot odds: first changes seed 1 week 14 done, 2 week 48 end, 3 week 3 done, 4 week 6 done, 5 week 3 done, 6 week 3 done (the skill levels a worker reaches move its work, and the Broker's gold is gone); regenerated.
+// And for D-1104 (2026-11-22): medium's balanced pack one T1 item a merc (P.quest.packPerMerc), the Core Balancing Table re-derived: the first change on every seed is week 1 start (gold 55 -> 75: the T2 progress raises the wage to 0.26 a point of base work, 1 gold a merc from Lv 3, and the opening's lowest point); regenerated.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';

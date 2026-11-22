@@ -80,6 +80,7 @@ export function writes(D, C) {
     { path: 'quest.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: the key table's increment`, from: A },
     { path: 'quest.mult', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.mult])), cite: `${doc('quests')}: the difficulty's multiplier`, from: A },
     { path: 'quest.pack', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.pack])), cite: `${doc('quests')}: the balanced pack's item tiers`, from: A },
+    { path: 'quest.packPerMerc', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, !!q.perMerc])), cite: `${doc('quests')}: the balanced pack is carried by each merc of the card's squad (D-1104: medium one T1 a merc)`, from: A },
     { path: 'quest.itemWp', value: T.ITEM_WP, cite: `${doc('items')}: a battle item's goods in a merc's WP by tier, before the Arsenal's discount`, from: A },
     { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025, D-1085: the Market's goods markup by tier`, from: A },
     { path: 'quest.squadSize', value: [1, 2].map(n => [LEVELS_FIRST(n), n]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches the first level whose row's squad is n (SQUAD; squad 3 is the War Room's upgrade, D-0940)` },

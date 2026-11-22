@@ -71,10 +71,11 @@ export function lootWp(d, budgetWp, L) {
  * pack it took (D-1058); its gold part is the gold half and the pull's gold; its goods the pull's goods at home value; the rest in kind
  * (tickets, items). `spent` is the squad's own week and the pack.
  */
+/** R42 (D-1104): the balanced pack's item tiers for a squad of n: a perMerc pack is carried by each merc (medium one T1 a merc). */
+export const packTiers = (d, n) => (T.QUEST[d].perMerc ? Array.from({ length: n }, () => T.QUEST[d].pack).flat() : T.QUEST[d].pack);
 export function quest(d, L) {
   const q = T.QUEST[d], p = P(L), n = T.SQUAD(L), off = QP?.levelOffset?.[d] ?? 0, Lc = Math.min(T.MAX_LEVEL, Math.max(1, L + off)), pc = P(Lc);
-  const itAt = (dd, x) => sum(T.QUEST[dd].pack.map(t => T.ITEM_WP[t - 1] * x)) / ARSENAL_E(Lc);
-  const it = itAt(d, pc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
+  const it = sum(packTiers(d, n).map(t => T.ITEM_WP[t - 1] * pc)) / ARSENAL_E(Lc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
   const fights = QP?.length?.[d]?.fights ?? 1, lossKeep = QP ? (fights - 1) / (2 * fights) : 0, payF = q.odds + (1 - q.odds) * lossKeep;
   const share = T.COIN_SHARE[d], half = budget * share, lt = lootWp(d, budget - half, Lc); // D-1100 (D-1099 point 16): the card pays COIN_SHARE of its budget in gold, the rest goes to the loot engine
   // E-0383 (R64): the drops a loss keeps are what the engine banks. The board puts one drop on the boss node (banked only on a win) and the
