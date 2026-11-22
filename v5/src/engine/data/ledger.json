@@ -5909,7 +5909,7 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder: the tier-2 Medium quests upgrade makes the board four cards, two easy and two medium, the tier-3 Hard quests upgrade adds the weekly hard quest (one easy, two medium, one hard), the Squads of three upgrade opens quests for three (never the easy one), the tier-4 Nightmare quests upgrade a standing nightmare quest and a second hard card (five cards: one easy, one medium, two hard, one nightmare). Its toggles draw quest supplies, on its squad's base work."
+    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder: the tier-2 Medium quests upgrade makes the board four cards, two easy and two medium, the tier-3 Hard quests upgrade adds the weekly hard quest (one easy, two medium, one hard), medium and harder quests ask a squad of three and easy two, the tier-4 Nightmare quests upgrade a standing nightmare quest and a second hard card (five cards: one easy, one medium, two hard, one nightmare). Its toggles draw quest supplies, on its squad's base work."
    },
    "upgrades": [
     {
@@ -5920,11 +5920,6 @@
     {
      "kind": "special",
      "name": "Reward targeting (pick gold, relic, captive or material)",
-     "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Squads of three",
      "tier": 2
     },
     {

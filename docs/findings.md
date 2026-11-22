@@ -275,6 +275,6 @@ Rules:
 - **Is OpenAI's realtime voice the best for merc voices?** Others rank higher on a blind leaderboard; untested by our ears. (E-0292)
 - **The late game: gold idles over 2,000 on half the seed-weeks after week 120.** (E-0353)
 - **Can a markup make home goods the norm?** (E-0364, D-0916)
-- **Why do Squads of three cost 3-5 rungs by week 120?** (E-0367, D-0940)
+- **Why do Squads of three cost 3-5 rungs by week 120?** (E-0367, D-0940; moot since D-1105: the upgrade is gone, medium and harder cards always take three)
 - **The auto-player never builds the Shrine, so charms come only from the Market.** (E-0373, D-1009)
 - **AI music: pre-made instrumental loops are viable.** Eleven Music is the cleanest route (licensed training, API); Suno sounds best but has no API and faces lawsuits; Udio cannot export; ACE-Step 1.5 is the open fallback. Quality has not been heard yet (E-0377)

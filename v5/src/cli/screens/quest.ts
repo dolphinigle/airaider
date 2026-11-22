@@ -101,7 +101,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits): ${Math.round(questGold(sel) * goldMult(ms))} gold on a win` : 'Plan: none yet (pick a quest or skip)');
     if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds
     const step = nextSquadStep(s);
-    if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // D-0940: squad 3 by the War Room's upgrade
+    if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // the easy squad's step (D-1105: medium and harder cards always take 3)
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}`);
     out.push('Squad picker:', ...s.roster.mercs.map((m, i) => `${mercLine(s, m, i + 1)}${sel && chipText(s, m, sel) ? `\n     on ${sel.title}: ${chipText(s, m, sel)}` : ''}`)); // D-0561 item 9: the matchup chips
     return out;

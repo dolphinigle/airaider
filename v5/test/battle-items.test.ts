@@ -307,10 +307,10 @@ describe('D-0991, D-0984: the board grows by the War Room\'s upgrades; easy ques
     expect(board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
     expect(board.filter(q => q.stands != null).map(q => q.difficulty)).toEqual(['nightmare']); // only the nightmare stands
   });
-  it('an easy card asks a squad of at most two; the others the squad size', () => {
-    expect(cardSize('easy', 3)).toBe(2);
-    expect(cardSize('medium', 3)).toBe(3);
-    expect(cardSize('easy', 1)).toBe(1);
+  it('an easy card asks the easy squad (two), the others always three (D-1105)', () => {
+    const s = openNightmare(newGame({ seed: 4 }));
+    expect(makeBoard(s).map(q => q.size)).toEqual([cardSize('easy', s), 3, 3, 3, 3]);
+    expect(cardSize('easy', s)).toBeLessThanOrEqual(2);
   });
 });
 
@@ -319,12 +319,12 @@ describe('D-1097, D-1098: consumable values by level and the rarity scale', () =
     const xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
     const k = P.loot.skillXpScale.specific!, er = (L: number) => P.loot.easyReward[L - 1]!; // D-1100 point 29: the form's derived scale (4★ = a nightmare's mean loot part at Lv 19)
     expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([1, 6, 11, 16, 21].map((L, i) => Math.round(er(L) * k * (i === 0 ? P.loot.skillXpOneStar : 1)))); // the 1★ half (D-1100 point 25)
-    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([25, 320, 773, 2448, 5055]); // E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([38, 480, 1158, 2448, 5054]); // D-1105 (easy at 2 from Lv 12: the easy reward at the 4★ level fell, the scale rose): was 25 / 320 / 773 / 2448 / 5055; E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
     expect(itemGold(xp(2.5))).toBe(Math.round(k * er(Math.round((6 + 11) / 2))));
     expect(itemGold({ kind: 'heal', form: 'one' })).toBe(113); // 2★, Lv 6 (D-1097 point 20)
     expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(273); // Lv 11 (point 25)
-    expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1786);
-    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 773 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
+    expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1191); // Lv 21's easy reward (D-1105: easy at 2, was 1786 at 3)
+    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 1158 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

@@ -54,7 +54,7 @@ describe('rarity (D-0971 to D-0975)', () => {
   });
   it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
     const it = (star: number) => ({ kind: 'skillXp' as const, form: 'random' as const, star });
-    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([34, 270, 741]); // the Random scale (D-1100 point 29, anchored at Lv 17's lowest nightmare draw) x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25)
+    expect([1, 2, 3].map(x => xpOf(it(x)))).toEqual([45, 360, 990]); // D-1105: was 34 / 270 / 741 (the scale reached its x5 cap once easy priced 2 mercs at Lv 17); the Random scale (D-1100 point 29, anchored at Lv 17's lowest nightmare draw) x the easy reward at Lv 1, 4, 9; a 1★ Random one half (D-1100 point 25)
     expect(xpOf(it(2))).toBe(itemValue(it(2)));
   });
 });

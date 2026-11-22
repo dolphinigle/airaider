@@ -67,13 +67,13 @@ function projectedRun(s: GameState, b: BuildingState, act: Record<string, number
     .reduce((a, t) => a + (ne[t.id] ?? 1) * toggleShown(toggleLevel(b, t, act)), 0);
 }
 
-/** D-1026 (quest/board.ts SQUAD3_NODE; base cannot import quest): the War Room's upgrade that opens squads of three. */
-const SQUAD3 = 'special:Squads of three';
+/** D-1105 (quest/board.ts MEDIUM_NODE; base cannot import quest): the War Room's upgrade that deals medium cards, a squad of three. */
+const MEDIUM = 'special:Medium quests';
 const WAR_ROOM = 'War Room', OFFICE = 'Contracts Office', BROKER = "Broker's Hall"; // D-1094 point 35: the Hall has no Job, its toggles on P.base.brokerW
 /** D-1026, D-1040: the War Room's W, its squad's base WP: the base work (workW at its level) of each of the company's best mercs by
- *  level, as many as its squad holds (two; three once Squads of three runs). */
+ *  level, as many as its weekly squad holds (two; three once Medium quests deals cards of three, D-1105). */
 export function squadW(s: GameState, act: Record<string, number>): number {
-  return s.roster.mercs.map(m => m.level).sort((a, b) => b - a).slice(0, act[SQUAD3] ? 3 : 2).reduce((a, l) => a + workW(l), 0);
+  return s.roster.mercs.map(m => m.level).sort((a, b) => b - a).slice(0, act[MEDIUM] ? 3 : 2).reduce((a, l) => a + workW(l), 0);
 }
 /** D-1026: the W of the two buildings whose toggles are not charged on their workers' work: the War Room's squad's base WP, the
  *  Contracts Office's side income at 0 Effectiveness by its tier (P.base.officeW); null for every other building. */

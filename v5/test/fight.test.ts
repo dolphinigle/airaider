@@ -576,7 +576,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
   it('C24: a merc at 0 HP gains 1 injury and starts the next fight at 1 HP (+ D-0324\'s heal after a won fight)', () => {
     let seen = 0;
     for (let seed = 1; seed <= 30 && seen < 2; seed++) {
-      let s = inRun(seed, 6, 2, true);
+      let s = inRun(seed, 4, 2, true); // D-1105 moved the board's dice (a medium card's check deal reads a squad of 3): Lv 4 foes leave seeds where a downed merc's squad wins
       for (let k = 0; k < 12 && !s.quest.run!.result; k++) {
         const isFight = s.quest.run!.quest.nodes[s.quest.run!.at]!.kind === 'fight';
         const before = Object.fromEntries(s.roster.mercs.map(m => [m.id, m.injuries.length]));

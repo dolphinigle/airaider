@@ -23,8 +23,6 @@ export const HARD_NODE = 'special:Hard quests';
 /** D-0991 (the Quest Rework's ladder): the War Room's upgrade that brings medium quests onto the board. */
 export const MEDIUM_NODE = 'special:Medium quests';
 export const NIGHTMARE_NODE = 'special:Nightmare quests';
-/** D-0940: the War Room's upgrade that opens quests for three. */
-export const SQUAD3_NODE = 'special:Squads of three';
 const warRoomRuns = (s: GameState, id: string): boolean => { const b = s.base.buildings['War Room']; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
 /** D-0804: the weekly board holds the hard quest while the Hard quests upgrade is bought and running (D-0801 item 3). */
 export const hardOpen = (s: GameState): boolean => warRoomRuns(s, HARD_NODE);
@@ -45,8 +43,6 @@ export function weeklyDiffs(s: GameState): Difficulty[] {
 }
 /** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
-/** D-0940: squads of three open while the Squads of three upgrade is bought and running. */
-export const squad3Open = (s: GameState): boolean => warRoomRuns(s, SQUAD3_NODE);
 /** D-1099 point 17: the War Room's tier-4 Super lean upgrade: a ticked kind's row weighs P.loot.superLeanMult (5x) instead of P.loot.leanMult (3x). */
 export const SUPER_LEAN_NODE = 'special:Super lean';
 export const leanMult = (s: GameState): number => (warRoomRuns(s, SUPER_LEAN_NODE) ? P.loot.superLeanMult : P.loot.leanMult);
@@ -61,35 +57,32 @@ export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands ==
 export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'];
 
 /**
- * Squad size by the game's progress, 1 → 2 → 3 (D-0293), never above the roster. balance.md (E-0039 r4): size 2 once the 2nd best
- * fighter (merc level, battle skill held) reaches its row's level. D-0940: size 3 once the War Room's Squads of three upgrade runs
- * and the roster holds three fighters (no level asked).
+ * The easy squad's size by the game's progress, 1 → 2 (D-0293), never above the roster. balance.md (E-0039 r4): size 2 once the 2nd
+ * best fighter (merc level, battle skill held) reaches its row's level (P.quest.squadSize).
  */
-/** D-0984: an easy quest asks a squad of at most two, whatever the War Room's upgrades. */
-export const cardSize = (d: Difficulty, size: 1 | 2 | 3): 1 | 2 | 3 => (d === 'easy' ? (Math.min(2, size) as 1 | 2) : size);
 const fighterLevels = (s: GameState): number[] => s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
-export function squadSize(s: GameState): 1 | 2 | 3 {
+export function squadSize(s: GameState): 1 | 2 {
   const lv = fighterLevels(s);
   let size = 1;
   for (const [level, n] of P.quest.squadSize) if ((lv[n - 1] ?? (n === 1 ? 1 : 0)) >= level) size = n;
-  if (squad3Open(s) && lv.length >= 3) size = 3;
-  return Math.max(1, Math.min(3, size, s.roster.mercs.length)) as 1 | 2 | 3;
+  return Math.max(1, Math.min(2, size, s.roster.mercs.length)) as 1 | 2;
 }
+/** D-1105 (the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests"): a card's squad is its
+ *  difficulty's: easy the easy squad (squadSize: 2, 1 before the 2nd fighter's step), medium and harder always 3 (replaces D-0940's upgrade). */
+export const cardSize = (d: Difficulty, s: GameState): 1 | 2 | 3 => (d === 'easy' ? squadSize(s) : 3);
+/** The squad the board's world level reads (D-0521): its largest card's, three once the War Room deals medium or harder cards. */
+export const worldSquad = (s: GameState): 1 | 2 | 3 => (mediumOpen(s) || hardOpen(s) || nightmareOpen(s) ? 3 : squadSize(s));
 
 /** The next squad-size step in words for both UIs: `line` follows "Next squad size: N", `short` labels the locked seat. */
 export interface SquadStep { size: number; line: string; short: string }
-/** Read helper (board): the next squad-size step and how far the roster is from it, so the player sees the goal
- *  (E-0039 playtest r5: a step came with nothing on screen saying so). D-0940: squad 3's step is the War Room's upgrade. */
+/** Read helper (board): the easy squad's next step and how far the roster is from it, so the player sees the goal
+ *  (E-0039 playtest r5: a step came with nothing on screen saying so). D-1105: none past 2 (the third seat is a medium+ card's). */
 export function nextSquadStep(s: GameState): SquadStep | null {
   const size = squadSize(s), lv = fighterLevels(s);
   const row = P.quest.squadSize.find(([, n]) => n > size);
-  if (row) { const [level, n] = row; return { size: n, line: `once a ${n === 2 ? '2nd' : `${n}th`} fighter reaches Lv ${level} (now Lv ${lv[n - 1] ?? 0})`, short: `Lv ${level} fighter opens this` }; }
-  if (size >= 3) return null;
-  if (!squad3Open(s)) {
-    const tier = treeOf('War Room').find(x => x.id === SQUAD3_NODE)?.tier ?? 2;
-    return { size: 3, line: `with the War Room's Squads of Three upgrade (War Room tier ${tier})${lv.length < 3 ? ` and a 3rd fighter (you have ${lv.length})` : ''}`, short: 'Squads of Three opens this' };
-  }
-  return { size: 3, line: `once a 3rd fighter joins (you have ${lv.length})`, short: 'a 3rd fighter opens this' };
+  if (!row) return null;
+  const [level, n] = row;
+  return { size: n, line: `once a ${n === 2 ? '2nd' : `${n}th`} fighter reaches Lv ${level} (now Lv ${lv[n - 1] ?? 0})`, short: `Lv ${level} fighter opens this` };
 }
 
 /**
@@ -97,16 +90,16 @@ export function nextSquadStep(s: GameState): SquadStep | null {
  * War Room's Effectiveness: the War Room is the squad's building). A company that neglects the War Room earns quests at base WP.
  */
 export const questWp = (s: GameState, level: number): number => (P.base.wpBase + P.quest.wpPerLevel * (level - 1)) * (1 + buildingEff(s, 'War Room'));
-/** D-1019: the difficulty's balanced pack in merc WP (P.quest.pack's tiers at P.quest.itemWp), before the Arsenal's discount; a
- *  P.quest.packPerMerc pack is carried by each merc of a squad of `size` (D-1104: medium one T1 a merc). */
-export const packWp = (difficulty: Difficulty, size: number): number =>
-  (P.quest.pack[difficulty] ?? []).reduce((a, tier) => a + (P.quest.itemWp[tier - 1] ?? 0), 0) * (P.quest.packPerMerc[difficulty] ? size : 1);
+/** D-1019: the difficulty's balanced pack in merc WP (P.quest.pack's tiers at P.quest.itemWp), before the Arsenal's discount: one item
+ *  a merc of its squad (D-1104; D-1105: medium three T1). */
+export const packWp = (difficulty: Difficulty): number =>
+  (P.quest.pack[difficulty] ?? []).reduce((a, tier) => a + (P.quest.itemWp[tier - 1] ?? 0), 0);
 /**
  * A quest's value budget in gold (D-0305, D-1019; balance-numbers.md "Quest reward budgets"): (mercs × a merc's WP + the balanced
  * pack's items ÷ the Arsenal's E) × the difficulty's multiplier, at the peg. `wp`: the merc's WP (questWp; a dealt card's own, Quest.wp).
  */
 export function questBudget(s: GameState, size: number, difficulty: Difficulty, wp: number): number {
-  return Math.round((size * wp + (packWp(difficulty, size) * wp) / arsenalE(s)) * (P.quest.mult[difficulty] ?? 1) * P.base.wpToGold);
+  return Math.round((size * wp + (packWp(difficulty) * wp) / arsenalE(s)) * (P.quest.mult[difficulty] ?? 1) * P.base.wpToGold);
 }
 
 /**
@@ -301,14 +294,14 @@ function standingNightmare(s: GameState, last: Run | null): Quest | null {
  * P.quest.nightmareWeeks weeks. `last`: the run of the week that just ended (null on the first board, or with no quest sent).
  */
 export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
-  const size = squadSize(s), world = worldLevel(s, size), squad = boardSquad(s, size);
+  const size = worldSquad(s), world = worldLevel(s, size), squad = boardSquad(s, 3);
   // D-1102 point 8 (the designer: "remove the \"level of quest go down by 1\" when you do nothing. you can control the level if too high by
   // reducing prestige enough."): the board is made at the world level; a week with no quest sent no longer eases it (was D-0750)
   const level = world;
-  const two = boardSquad(s, cardSize('easy', size));
-  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, size), level, d === 'easy' ? two : squad)); // D-0991, D-0984
+  const two = boardSquad(s, squadSize(s));
+  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad)); // D-0991, D-1105
   const standing = standingNightmare(s, last);
-  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, squad) : null;
+  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', cardSize('nightmare', s), world, squad) : null;
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
@@ -329,7 +322,7 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
   const tierOf = (id: string): number => treeOf('War Room').find(x => x.id === id)?.tier ?? 1; // D-1006: the ladder's tiers, from the goods page
   if (!on('medium') && !on('hard')) out.push(mediumOpen(s)
     ? { difficulty: 'medium', title: 'Medium quest', line: "Medium Quests bought: a medium quest comes with next week's board", next: true }
-    : { difficulty: 'medium', title: 'Medium quest', line: "Opens with the War Room's Medium Quests upgrade. Medium and harder quests pay more; battle items (the Arsenal) ease them", next: false });
+    : { difficulty: 'medium', title: 'Medium quest', line: "Opens with the War Room's Medium Quests upgrade. Medium and harder quests pay more and take a squad of three; battle items (the Arsenal) ease them", next: false });
   if (!on('hard')) out.push(hardOpen(s)
     ? { difficulty: 'hard', title: 'Hard quest', line: 'Hard Quests bought: a hard quest comes with next week\'s board', next: true }
     : { difficulty: 'hard', title: 'Hard quest', line: `Opens with the War Room's Hard Quests upgrade (War Room tier ${tierOf(HARD_NODE)})`, next: false });

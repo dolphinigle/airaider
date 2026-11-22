@@ -151,7 +151,7 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
     const s = rich();
     const lv = s.roster.mercs.map(m => m.level).sort((a, b) => b - a);
     expect(squadW(s, {})).toBeCloseTo(workW(lv[0]!) + workW(lv[1]!));
-    expect(squadW(s, { 'special:Squads of three': 1 })).toBeCloseTo(workW(lv[0]!) + workW(lv[1]!) + workW(lv[2]!));
+    expect(squadW(s, { 'special:Medium quests': 1 })).toBeCloseTo(workW(lv[0]!) + workW(lv[1]!) + workW(lv[2]!));
     buy(s, 'War Room', 't2', 'toggle:Climbing gear');
     const W = toggleWork(s, 'War Room');
     expect(W).toBeCloseTo(squadW(s, activeNodes(s, s.base.buildings['War Room']!)));

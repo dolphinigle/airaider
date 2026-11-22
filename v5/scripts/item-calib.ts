@@ -52,7 +52,7 @@ const t0 = Date.now();
 for (const f of files) {
   const s = structuredClone(JSON.parse(readFileSync(f, 'utf8')) as GameState);
   unlock(s, 4);
-  const w = s.base.buildings['War Room']!; w.tier = 4; for (const n of ['t2', 't3', 't4', 'special:Medium quests', 'special:Hard quests', 'special:Nightmare quests', 'special:Squads of three']) w.nodes[n] = 1;
+  const w = s.base.buildings['War Room']!; w.tier = 4; for (const n of ['t2', 't3', 't4', 'special:Medium quests', 'special:Hard quests', 'special:Nightmare quests']) w.nodes[n] = 1;
   for (const g of new Set(BATTLE_ITEMS.flatMap(d => d.goods))) s.stock[g] = 999;
   const fighters = s.roster.mercs.filter(m => m.battle.length && m.injuries.length < 2).sort((x, y) => y.level - x.level).slice(0, 5);
   for (let k = 0; k < boards; k++) {

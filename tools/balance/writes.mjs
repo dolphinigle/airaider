@@ -3,7 +3,7 @@
 import { T } from './tunables.mjs';
 import { quest } from './derive.mjs';
 
-const LEVELS_FIRST = n => { for (let L = 1; L <= T.MAX_LEVEL; L++) if (T.SQUAD(L) >= n) return L; return T.MAX_LEVEL; };
+const LEVELS_FIRST = n => { for (let L = 1; L <= T.MAX_LEVEL; L++) if (T.SQUAD('easy', L) >= n) return L; return T.MAX_LEVEL; };
 export function writes(D, C) {
   const P0 = C.P;
   const r2 = x => Math.round(x * 100) / 100, r3 = x => Math.round(x * 1000) / 1000;
@@ -80,10 +80,9 @@ export function writes(D, C) {
     { path: 'quest.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: the key table's increment`, from: A },
     { path: 'quest.mult', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.mult])), cite: `${doc('quests')}: the difficulty's multiplier`, from: A },
     { path: 'quest.pack', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.pack])), cite: `${doc('quests')}: the balanced pack's item tiers`, from: A },
-    { path: 'quest.packPerMerc', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, !!q.perMerc])), cite: `${doc('quests')}: the balanced pack is carried by each merc of the card's squad (D-1104: medium one T1 a merc)`, from: A },
     { path: 'quest.itemWp', value: T.ITEM_WP, cite: `${doc('items')}: a battle item's goods in a merc's WP by tier, before the Arsenal's discount`, from: A },
     { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025, D-1085: the Market's goods markup by tier`, from: A },
-    { path: 'quest.squadSize', value: [1, 2].map(n => [LEVELS_FIRST(n), n]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches the first level whose row's squad is n (SQUAD; squad 3 is the War Room's upgrade, D-0940)` },
+    { path: 'quest.squadSize', value: [1, 2].map(n => [LEVELS_FIRST(n), n]), cite: `${doc('key-table')}: squad n once the n-th fighter reaches the first level whose easy squad is n (SQUAD; medium and harder ask 3, D-1105)` },
     { path: 'contracts.byTier', value: P0.contracts.byTier.map((r, i) => ({ ...r, offers: T.OFFERS[i] })), cite: `${doc('office')}: offers a week by tier (OFFERS); the kinds and goods tiers are the design's (D-0644, D-1055)` },
     { path: 'items.tierStep', value: T.STEPS[6], cite: `${doc('effectiveness')}: the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)` },
     { path: 'captives.controlPerWp', value: T.THRALLS_PER_MASTER, cite: `${doc('morale')}: THRALLS_PER_MASTER, the designer's 1 master : 4 thralls (D-1060): Control = this x the masters' WP at the Torture Chamber's Effectiveness (D-1063); a master at the row with the Chamber's toggles on handles 4 (1 + E + tog) / (1 + E) thralls of its level (E the row's Effectiveness, tog its toggles' net), the group netting at least 4/3 of the mercs (D-1065)` },

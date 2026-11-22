@@ -16,7 +16,7 @@ import type { Choice, ContractsCommand, ContractsState, GameEvent, GameState, Lo
 import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, buildingEff, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
-import { squadSize, worldLevel } from '../quest/board';
+import { worldLevel, worldSquad } from '../quest/board';
 import { isLocked, baseLevel, gainSkillXp, organicXp } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
@@ -53,7 +53,7 @@ export const effTarget = (level: number): number => rowAt(P.contracts.effTarget,
  */
 export interface OfficePay { level: number; eff: number; target: number; wp: number; gold: number }
 export function officePay(s: GameState): OfficePay {
-  const c = P.contracts, level = worldLevel(s, squadSize(s)), eff = buildingEff(s, OFFICE), target = effTarget(level);
+  const c = P.contracts, level = worldLevel(s, worldSquad(s)), eff = buildingEff(s, OFFICE), target = effTarget(level);
   const wp = (c.surplusWp[Math.min(c.surplusWp.length, Math.max(1, level)) - 1] ?? 0) * (1 + eff) / (1 + target);
   return { level, eff, target, wp, gold: Math.round(wp * P.base.wpToGold) };
 }
