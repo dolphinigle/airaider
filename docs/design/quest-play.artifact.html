@@ -290,7 +290,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
       </tbody>
     </table>
   </div>
-  <p class="note">From R9 (the squad), R42 (the odds and the pack), R44 (the weekly quest) and the quest's length and mods as built. <b>The odds are the difficulty's at every level</b> (the designer, point 47: a medium is 80% at Lv 10 and at Lv 20). Which quest the table's walkthrough takes each week (R44) plays no part. The squad is the level's (R9: 1 at Lv 1, 2 from Lv 2, 3 from Lv 12), so the table prices each difficulty on every row against that row's squad.</p>
+  <p class="note">From R9 (the squad), R42 (the odds and the pack), R44 (the weekly quest) and the quest's length and mods as built. <b>The odds are the difficulty's at every level</b> (the designer, point 47: a medium is 80% at Lv 10 and at Lv 20). Which quest the table's walkthrough takes each week (R44) plays no part. The squad is the level's (R9: 1 at Lv 1, 2 from Lv 2, 3 from Lv 12), so the table prices each difficulty on every row against that row's squad. <b>Every card sits at the squad's level:</b> the level offset (easy one under, hard and nightmare one over) is dropped, and the difficulty is carried by the derived line alone (point 51).</p>
 
   <h3>5b · The tunables: the only numbers a pass moves</h3>
   <div class="scroll">
@@ -299,15 +299,15 @@ code { font-family: var(--mono); font-size: 12.5px; }
       <tbody>
         <tr><td class="num">T1</td><td><b>Growth a level</b></td><td>× 1.2 HP and × 1.2 damage</td><td>kept: D-0297's formula, the fight's spine as R2's 0.5 a level is the work's. Relic combat levels already read it (ln 1.2)</td></tr>
         <tr><td class="num">T2</td><td><b>A bare Lv 1 merc</b></td><td>100 HP; 10 damage a second at 100%/s</td><td>kept: units only</td></tr>
-        <tr><td class="num">T3</td><td><b>A fight's length</b></td><td>14 s normal, 21 s with a boss</td><td>the designer's target (D-0575's pace, as built). It splits a line's worth into HP and damage</td></tr>
+        <tr><td class="num">T3</td><td><b>A fight's length</b></td><td>later (point 51); placeholder 14 s normal, 21 s with a boss, as built</td><td>the designer, a tunable to figure out later. It splits a line's worth into HP and damage, and does not move the odds</td></tr>
         <tr><td class="num">T4</td><td><b>Actions a merc in a normal fight</b></td><td>later (point 50)</td><td>the designer, with the combat rework (point 48). Not needed for the budget: the worth reads damage a second, and the actions only set its tempo</td></tr>
         <tr><td class="num">T5</td><td><b>The odds curve</b></td><td>win = 1 ÷ (1 + (ratio ÷ 1.5)<sup>−3</sup>)</td><td>the engine's, measured (E-0039, 22,000 sim fights): a fact of the engine, not a balance number. Re-measured once after the rebuild</td></tr>
         <tr><td class="num">T6</td><td><b>HP carried</b></td><td>a won fight heals 15%</td><td>kept (D-0324)</td></tr>
-        <tr><td class="num">T7</td><td><b>The squad in a fight</b></td><td>3 mercs; 4 only in special events</td><td>the designer (point 49). Against R9's 1 / 2 / 3 by level: open, 5h</td></tr>
+        <tr><td class="num">T7</td><td><b>The squad in a fight</b></td><td>the existing design: R9's 1 at Lv 1, 2 from Lv 2, 3 from Lv 12; 4 only in special events</td><td>the designer (points 49, 51)</td></tr>
         <tr><td class="num">T8</td><td><b>Base damage from the ability's skill</b></td><td>the skill's level × its attribute, on the level table</td><td>the designer (point 49), as built</td></tr>
-        <tr><td class="num">T9</td><td><b>Every ability about the same damage a second</b></td><td>its other effects converted to damage a second</td><td>the designer (point 49)</td></tr>
-        <tr><td class="num">T10</td><td><b>Damage a second to healing</b></td><td>a fixed rate: derived, about 0.3 healing a second for 1 damage a second</td><td>the designer that there is one rate (point 49); its value derived (5c step 4)</td></tr>
-        <tr><td class="num">T11</td><td><b>The six pricing inputs</b></td><td>5h below</td><td>the designer: targets with no formula</td></tr>
+        <tr><td class="num">T9</td><td><b>Abilities roughly equal, by the ability budget</b></td><td>D-0306's table: every ability on one worth, with its bonuses and costs (area, cleave, two foes, never dodged, heals, timed states, tokens)</td><td>the designer (D-0306, points 49, 51). Its multipliers re-derived from the worth: 5c step 10</td></tr>
+        <tr><td class="num">T10</td><td><b>Damage to healing</b></td><td>one rate: D-0306 counts a heal like damage (1 : 1); the worth gives about 0.3 healing for 1 damage, capped at the damage taken</td><td>the designer that there is one rate (point 49); which value: 5h</td></tr>
+        <tr><td class="num">T11</td><td><b>The pricing inputs</b></td><td>5h below</td><td>input 1 the designer's; the rest Claude's, standing unless the designer objects</td></tr>
       </tbody>
     </table>
   </div>
@@ -315,7 +315,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <h3>5c · The derivation, in order <span class="tag pro">Claude</span></h3>
   <ol class="rules">
     <li class="pro"><b>The reference merc a level.</b> Its level; its star from the star cap, ★ = (L − 1) ÷ 4, the least that lets its skill reach its level (2.5★ at Lv 11, 5★ at Lv 21: the Core Balancing Table's own note); its skill at its level plus its room relic's combat levels; CON 10; its ability mods at the star's mean count, +10% each; its base damage from its ability's skill (T8), and since every ability deals about the same (T9), one average ability stands for all, at the nominal 200%/s. It gives the merc's eHP and eDPS.</li>
-    <li class="pro"><b>The reference squad:</b> 3 of that merc (T7), plus any pack item that is not a counter, at its eHP or eDPS share.</li>
+    <li class="pro"><b>The reference squad:</b> the row's squad of that merc (T7: R9), plus any pack item that is not a counter, at its eHP or eDPS share.</li>
     <li class="pro"><b>The ratio each difficulty needs.</b> The ratio is the squad's time to fall over its time to kill. It is solved so the odds over the quest's fights, with HP carried, meet the goal. On today's curve, a normal fight needs: easy 4.8 (its one fight is the boss's), medium 3.5, hard 3.0 over 2 fights and 3.4 over 3 (each length solved apart, so hard is 70% either way), nightmare 3.1.</li>
     <li class="pro"><b>The healing rate</b> (T10) falls out of the worth. The worth is HP × damage a second, so 1 more damage a second adds the squad's HP to it, and 1 healing a second adds its damage × the fight's length. Equal worth: 1 damage a second = HP ÷ (damage × length) healing a second = 860 ÷ (207 × 14) ≈ 0.30 at the reference squad, the same at every level since HP and damage both grow × 1.2. Damage prevented (a cut, a block) counts as healing. A heal is capped at the damage the squad takes, so a pure healer is worth less than the rate says: Spirit abilities deal damage and heal a share (today Mending Strike heals 20% of its hit).</li>
     <li class="pro"><b>The line's worth.</b> The line's eHP × eDPS is the squad's divided by the ratio, and the length splits it: the line's eHP is the squad's eDPS × the length, its eDPS the squad's eHP ÷ (ratio × length), with the term for foes dying one by one.</li>
@@ -324,7 +324,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="pro"><b>The versions.</b> An elite or a boss is its archetype plus its enemy mods (input 3), each priced as eHP or eDPS, and paid from the same line, so the foes beside it shrink. The boss fight's 1.2 share becomes its boss's enemy mods.</li>
     <li class="pro"><b>The foes' ability mods:</b> the count at the difficulty's star, +10% each, in the line's price.</li>
     <li class="pro"><b>The quest mods: the mod budget.</b> With the balanced pack every mod is answered, so the line is priced plain. Unanswered, a mod bites by input 1, and each mod's star values are solved to that bite at its difficulty's star. Halving the odds asks the squad's worth × 0.63 on medium, × 0.70 hard, × 0.79 nightmare. Easy has no pack, so its one 1★ mod is in the line's price.</li>
-    <li class="pro"><b>The merc abilities:</b> each priced as eHP or eDPS (the levers' "priced as"), its other effects turned into damage a second at the fixed rates, its %/s solved so it deals about the same as every other (T9). This replaces D-0582's benched move parity.</li>
+    <li class="pro"><b>The merc and foe abilities, by the ability budget</b> (D-0306, from v4's): every ability on one worth, its bonuses paid for. D-0306's multipliers were set by hand (E-0029) and are re-derived from the worth: hitting every foe is worth the foes alive on average while the line dies, (n + 1) ÷ 2, which is D-0306's ×2 for three foes; a cleave or a second target by the same count; never dodged by the dodge it skips. Each ability's %/s is then solved so its worth is on budget. This replaces D-0582's benched move parity.</li>
     <li class="pro"><b>Power</b> reads the same worth, so a quest's target power is the line's worth × the ratio.</li>
     <li class="open"><b>The one real risk: pieces that multiply.</b> A Mender behind a Tank, both with Regenerating, is worth far more than each priced alone, and two Snipers behind two Tanks may be unanswerable without reach. The guards: the line is priced whole, in rank order (what the back deals while the front is chewed through), and the spawn limit (input 6).</li>
   </ol>
@@ -351,7 +351,8 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="pro">Only while the designer plays: the odds ring (the sim) against the paper; a gap goes back to the paper.</li>
   </ul>
 
-  <h3>5h · The inputs to settle <span class="tag open">open</span></h3>
+  <h3>5h · The inputs: two questions for the designer, the rest Claude's <span class="tag open">open</span></h3>
+  <p class="note">Each is a number the math needs that no formula gives. Inputs 1 and 7 are design targets; inputs 2, 3, 5 and 6 are content details Claude sets (they stand unless the designer objects); input 4 is settled ("we dont want fewer things to read on units").</p>
   <div class="scroll">
     <table>
       <thead><tr><th>#</th><th>Input</th><th>Claude recommends</th></tr></thead>
@@ -362,9 +363,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
         <tr><td class="num">4</td><td><b>One fewer ability mod a star?</b> (asked in playtest 2's feedback, before "we dont want fewer things to read on units")</td><td>Keep today's count table</td></tr>
         <tr><td class="num">5</td><td><b>What the card shows of the line</b></td><td>The family, the count, the quest mods and the spawns' archetypes; the rest when the fight opens</td></tr>
         <tr><td class="num">6</td><td><b>The spawn limit</b></td><td>A cap a line on each archetype (a Mender 1, the others 2). A spawn that names an archetype may pass its cap, at a higher price</td></tr>
-        <tr><td class="num">7</td><td><b>The squad of 3 against R9</b> (the Core Balancing Table's squad: 1 at Lv 1, 2 from Lv 2, 3 from Lv 12 with the War Room's upgrade)</td><td>Open: does 3 replace R9 at every level, or is 3 the design's squad while smaller early squads fight a line priced for their own size?</td></tr>
-        <tr><td class="num">8</td><td><b>The card's level offset</b> (easy one level under the squad, hard and nightmare one over)</td><td>Drop it: every card at the squad's level, the difficulty carried by the derived line alone (D-0604: "the increased difficulty shouldnt come from the length but from higher enemy budget")</td></tr>
-        <tr><td class="num">9</td><td><b>The fight's length</b> (T3), which splits the line's worth into HP and damage</td><td>Keep 14 s normal, 21 s with a boss, as built</td></tr>
+        <tr><td class="num">7</td><td><b>The damage-to-healing rate</b> (T10): D-0306 counts a heal like damage, 1 : 1</td><td>Derive it from the worth: about 0.3 healing for 1 damage, capped at the damage the squad takes (a heal is worth more a point than a hit, until nothing is left to heal)</td></tr>
       </tbody>
     </table>
   </div>
