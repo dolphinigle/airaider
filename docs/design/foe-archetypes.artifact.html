@@ -115,7 +115,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <li class="dec"><b>An archetype is a foe's role under a class.</b> It has four parts: the <b>ranks</b> it wants (strongly or weakly), its <b>shape</b> (HP × and damage × against the plain foe), an <b>ability pool</b> (one ability dealt to each foe), and the <b>job</b> it does in the line.</li>
     <li class="dec"><b>Four archetypes a class</b> (the designer, point 89), sixteen in all; no dedicated healer, and a <b>minion</b> version for the many small bodies (point 90).</li>
     <li class="dec"><b>Foes fight by the mercs' rules:</b> every foe ability is a merc ability or its mirror, and a new one is a candidate merc ability. The mercs' abilities are chosen from these later.</li>
-    <li class="dec"><b>No archetype needs a specific counter.</b> Anything that does is a quest mod, shown on the card. An archetype is beaten by a general answer.</li>
+    <li class="dec"><b>Archetypes are presentation, not counters</b> (the designer, point 101: "theyre too general to make counters for"). They give a fight its variety and its look; no archetype is built to be answered. Counters are the quest mods' job, shown on the card.</li>
     <li class="dec"><b>Abilities hit the front;</b> targeting past it is a mod, not an ability (point 91).</li>
     <li class="pro"><b>Speed is an ability's:</b> Heavy Attack (twice the normal cooldown, twice the hit) and Quick Attack (half and half) stand apart from Attack; every other ability is at the normal cooldown. The normal cooldown waits for the combat rework (at × 5 damage, whole numbers want a hit every 2 s or slower, R94).</li>
     <li class="pro"><b>Magic's "hits every foe" moves from the class to the abilities</b> (rebuilt on the designer's "rebuild it", point 90). Magic is typed, elemental damage; an Evoker's or Hexer's ability hits the whole squad, an Arcanist's one target, a Spellsword's the front. The mercs' Magic class follows (one system).</li>
@@ -311,7 +311,7 @@ CLS.forEach(c => {
       <div class="ranks">${ranks}</div>
       <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:${a.hp * 50}%"></i></div>${a.hp.toFixed(1)}</div><div class="dial">Damage ×<div class="bar"><i style="width:${a.dm * 50}%"></i></div>${a.dm.toFixed(1)}</div></div>
       <ul class="pool">${pool}</ul>
-      <div class="answer"><b>Answer:</b> ${a.ans}</div><span class="like">Like: ${a.like}.</span></article>`));
+      <span class="like">Like: ${a.like}.</span></article>`));
   });
   host.appendChild(grid);
 });
