@@ -112,6 +112,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <a href="#today">A quest today</a>
     <a href="#feedback">The feedback</a>
     <a href="#questions">The two questions</a>
+    <a href="#concept">The core concept</a>
     <a href="#checks">Checks</a>
     <a href="#foes">Foes</a>
     <a href="#mods">Attack mods</a>
@@ -211,7 +212,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <li class="des"><b>The fight's rules stay simple; the work is making it satisfying to watch,</b> as in Limbus Company. That is mainly what the game is missing.</li>
     <li class="des"><b>What the prototype needs is the core concept, not polish.</b> The designer, 2026-11-22, verbatim: "note that we are in still in prototype v5. we want the core concepts done. For example, right now workplace assignemnt etc doesnt feel satisfying, but im not worried, we can make them look very nice and satisfying once we finish the prototype. for battles, we DONT have the core concept done on how to make them satifsying". Workplace assignment has a core concept and only needs polish later. Battles have no idea yet of what makes watching one satisfying. The first job is that idea, one that works even with placeholder art. Effects, shake and sound come after the prototype.</li>
     <li class="des"><b>The key example: a merc's fire attack on a foe weak to fire.</b> Today the stage does not show the hit as effective, so it can't be read, and there is no flame effect. A good matchup must look and feel good when it lands. A bad one (a Resist) should read just as clearly.</li>
-    <li class="open"><b>Research running:</b> what makes autobattles satisfying to watch, starting with Limbus Company, and how games show an effective hit (E-0385).</li>
+    <li class="dec"><b>Research done (E-0385):</b> twelve games where the player watches the fight, Limbus Company first. Section 5 gives the findings and the core concept proposed from them.</li>
   </ul>
   <div class="qs">
     <div class="q">
@@ -230,9 +231,40 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
   </ul>
 </section>
 
+<section id="concept">
+  <div class="sec-head">
+    <span class="eyebrow">5 · What the player watches for</span>
+    <h2>The core concept <span class="tag pro">proposal · E-0385</span></h2>
+  </div>
+  <p><b>What the research found.</b> The fights that are fun to watch with no input share one idea. The fight shows a choice made before it paying off as it happens, and a few big moments stand out against many small ones. Effects and shake make those moments land, but they can't create them. Our fight has the shape of polish already (a held beat) but no structure for it to carry. Every hit is held the same way, so no moment is big.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Game</th><th>What it shows</th><th>The idea under it</th></tr></thead>
+      <tbody>
+        <tr><td>Limbus Company</td><td>Clashes: the odds are rated first (Favored, Struggling), then the coins flip one by one. Every hit carries a word (Fatal, Weak, Endure, Ineffective). Stagger lines sit on the HP bar.</td><td>Suspense before the outcome, and every hit labelled</td></tr>
+        <tr><td>Honkai: Star Rail</td><td>Weakness icons on each foe. Only matching hits drain its toughness bar, and emptying it is a Weakness Break.</td><td>A goal you can see, then a payoff event</td></tr>
+        <tr><td>Pokémon</td><td>"It's super effective!", its own sound and a bigger hit</td><td>A good matchup is announced out loud</td></tr>
+        <tr><td>Darkest Dungeon</td><td>The zoom and the narrator line. Players mod the zoom out of normal hits and keep it for crits.</td><td>Only the big moments are held</td></tr>
+        <tr><td>Backpack Battles, Balatro, TFT</td><td>Your build fires one step at a time, then a card shows who did what</td><td>Your choice made before the fight, seen working</td></tr>
+        <tr><td>Gacha auto modes</td><td>Players speed them up or skip them</td><td>When nothing is uncertain and nothing you chose is on show, people skip</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>Three candidates</h3>
+  <ul class="rules">
+    <li class="pro"><b>A. Break.</b> Each foe shows its Weak element and a Break bar. Only hits that match fill it, each with a WEAK word and a big reaction. When the bar is full the foe is <b>Broken</b>: the word in large type, its hurt pose held, no attacks for a few seconds, and more damage taken. Every fight gets a shape, chip, chip, BREAK, collapse, and the squad the player sent is visibly why the fight turned. That answers the fire-on-fire-weak example directly.</li>
+    <li class="pro"><b>B. Clashes (Limbus).</b> When a merc and a foe strike at nearly the same moment, both show a power roll over their heads. The loser's blow is cancelled and the winner strikes. It gives the most suspense, but it adds chance the player didn't shape. Riot names outcomes like that as feeling bad.</li>
+    <li class="pro"><b>C. Rhythm and arc (presentation only).</b> Quick small hits, with the hold kept for the few big beats. Before the fight, a forecast word (Favored, Even, Struggling). During it, a word on every hit that a rule touched (WEAK, RESIST, CRIT, DODGE, and each mod by name). At the end, a slow final blow and a result card with each merc's damage and Weak hits. No rule changes.</li>
+    <li class="pro"><b>Claude's pick: A on top of C.</b> C is needed whatever else is chosen, because holding every hit has to go. A is the idea the fight is missing: it turns picking the right squad, the player's only play, into the moment the player watches for. B can wait.</li>
+    <li class="pro"><b>Option: every right answer fills the bar.</b> A mod or item that answers a foe's rule also fills its Break bar: Accurate on an Evasive foe, Warded on a Venomous one, the poison that switches a rule off. Then one picture covers the element, the mods and the pack, and the hit words show which answer did it. Kept simpler, only the Weak element fills it.</li>
+    <li class="pro"><b>The words are nearly free.</b> The engine already tags every hit with the rules that fired (crit, weak, resists, ward, cleave, thorns, each mod's name). The stage only has to show the tag. This is what makes mods visible when they fire.</li>
+    <li class="open"><b>Break moves numbers.</b> A Broken foe taking more damage and skipping attacks makes Weak worth more. The balance paper re-derives it so the quest's odds and worth stay the same.</li>
+  </ul>
+</section>
+
 <section id="checks">
   <div class="sec-head">
-    <span class="eyebrow">5 · Skill checks</span>
+    <span class="eyebrow">6 · Skill checks</span>
     <h2>Checks <span class="tag open">open · to design together</span></h2>
   </div>
   <p>Not yet proposed. Starting thoughts, for the conversation:</p>
@@ -245,7 +277,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="foes">
   <div class="sec-head">
-    <span class="eyebrow">6 · Who the squad fights</span>
+    <span class="eyebrow">7 · Who the squad fights</span>
     <h2>Foes and bosses <span class="tag pro">proposal · D-1103</span></h2>
   </div>
   <ul class="rules">
@@ -258,7 +290,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="mods">
   <div class="sec-head">
-    <span class="eyebrow">7 · The merc side</span>
+    <span class="eyebrow">8 · The merc side</span>
     <h2>Attack mods <span class="tag pro">proposal · D-1103</span></h2>
   </div>
   <ul class="rules">
@@ -272,12 +304,12 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="watch">
   <div class="sec-head">
-    <span class="eyebrow">8 · Pace</span>
+    <span class="eyebrow">9 · Pace</span>
     <h2>Watching a fight <span class="tag pro">proposal · D-1103</span></h2>
   </div>
   <ul class="rules">
     <li class="des"><b>Battles are still a bit too slow</b> (the designer).</li>
-    <li class="pro"><b>Speed through playback first; the fight itself stays as it is.</b> The held beat plays only on a crit, a down, a boss hit or a rule firing. 2x is the default and is remembered. A Skip button goes to the result card. The target is about 8 s to watch a normal fight and 12 s for a boss.</li>
+    <li class="pro"><b>Speed through playback first; the fight itself stays as it is.</b> Hit-stop is tiered by the size of the moment and freezes only the attacker and target (after Sakurai, the Darkest Dungeon mods and DMC5; E-0385). A normal hit gets 3 frames, about 50 ms, and the fight clock keeps running. A Weak hit gets 6 frames with a small shake. A crit gets 10 frames with a short push-in. A down, a Break or the last blow gets the one full held beat (dim, push-in, 0.4 to 0.6 s). A normal fight then takes about 15 s to watch at 1x. 2x is the default and is remembered, about 8 s. A Skip button goes to the result card.</li>
     <li class="pro"><b>If it is still slow,</b> make fights shorter in the engine: both sides' damage goes up together, set on paper.</li>
   </ul>
   <div class="scroll">
@@ -293,11 +325,12 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="art">
   <div class="sec-head">
-    <span class="eyebrow">9 · Foe art</span>
+    <span class="eyebrow">10 · Foe art</span>
     <h2>Offline and online <span class="tag pro">proposal · D-1103</span></h2>
   </div>
   <ul class="rules">
     <li class="dec"><b>No OpenAI spend until the design is settled</b> (D-1103 point 6).</li>
+    <li class="pro"><b>Elements are shared effects, not unit animation.</b> Pokémon and GBA Fire Emblem keep move effects apart from the unit art. Here that means one impact effect per element (flame, frost, spark, poison, holy light, a few frames each), played on the target whoever struck, plus a lingering burn or poison on the foe. About 5 or 6 small sheets cover the whole game, and the unit only has to swing.</li>
     <li class="pro"><b>Offline: a fixed bestiary drawn once.</b> Each family gets 2 plain foes, one foe per rule, 2 bosses, and totem and guard props. Unknown borrows from all the families. That is about 45 sheets on the merc recipe, about $1 on Batch. Names come from authored lists; with the AI on, the card call renames them from the premise.</li>
     <li class="pro"><b>Online (designed now, coded later).</b> The engine deals every rule and number: AI-composed foes broke the threat budget by up to 1.6x (E-0012). When a card is dealt a week ahead, the card call names each foe and writes one look line that shows its rule. The image call then draws the sheet on a fixed foe template. Until the art is done, or if it fails, the bestiary's species of the same family and rule stands in.</li>
     <li class="pro"><b>Each made foe joins the save's bestiary.</b> New cards reuse a known foe about 2 times in 3, so a week needs 1 to 3 new sheets (about $0.05 to $0.15). Bosses are always new and named from the premise. An idea: a boss that wipes the squad comes back named and a star stronger until it is beaten (a nemesis).</li>
@@ -306,7 +339,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="lessons">
   <div class="sec-head">
-    <span class="eyebrow">10 · From earlier work</span>
+    <span class="eyebrow">11 · From earlier work</span>
     <h2>Lessons that apply</h2>
   </div>
   <div class="scroll">
@@ -324,12 +357,13 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 
 <section id="open">
   <div class="sec-head">
-    <span class="eyebrow">11 · For the designer</span>
+    <span class="eyebrow">12 · For the designer</span>
     <h2>Open questions <span class="tag open">open</span></h2>
   </div>
   <ul class="rules">
-    <li class="open"><b>Checks:</b> what should a fun check feel like? Section 5 is only a starting point.</li>
-    <li class="open"><b>Foes:</b> should the battle mods move onto foes as species with a rule (section 6)?</li>
+    <li class="open"><b>The core concept:</b> Break on top of the rhythm and the words (A on C), or another? If Break, does only the Weak element fill the bar, or every right answer?</li>
+    <li class="open"><b>Checks:</b> what should a fun check feel like? Section 6 is only a starting point.</li>
+    <li class="open"><b>Foes:</b> should the battle mods move onto foes as species with a rule (section 7)?</li>
     <li class="open"><b>Bosses:</b> one boss rule each, from Guardians, Summoner, Totem and Enrage?</li>
     <li class="open"><b>Attack mods:</b> power is not the problem (the designer). Does one fewer mod at each star still stand, for readability, with the total power kept?</li>
     <li class="open"><b>Pace:</b> speed by playback first, or shorter fights in the engine as well?</li>

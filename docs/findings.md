@@ -34,6 +34,7 @@ Rules:
 - **Stars as rarity: a small body bump, mods carry the threat, paid from the budget.** On-top stars by level are a hidden tax; about ×1.1 a star on the quest budget ladders on-level wins from 96% to 65%. (E-0012, E-0013, D-0131)
 - **A boss is a frame plus one rule, and the rule's answer is a killable target.** Size 2, two shown actions, 1.5 packs of HP and escorts pass; every boss answer that paid was a target, not a tool. (E-0012, D-0117)
 - **Prevent locks by a rule, not by odds.** A 2-round stun-proof window after a stun gave 0 locks; cap stunners per pack. (E-0012)
+- **A watch-only fight is fun when it shows the pre-fight choice paying off, with a few big moments against many small ones.** Limbus labels every hit (Fatal, Weak, Ineffective) and rates a clash before the coins flip; Star Rail's weakness bar ends in a Break; Darkest Dungeon players mod the zoom out of every hit but crits. Polish lands such moments but cannot make them; holding every hit the same makes none big. (E-0385)
 - **Foe kits dealt from merc skills, one effect per mod, at most one damage mod.** A dealt foe sits within ±15% of a hand kit; one-mod-one-effect was the only rule that cut big hits. (E-0012)
 - **Removal is not punishment: a merc taken out of action is untargetable by everything.** (E-0012)
 - **Passive, large foe sustain in a small pack makes kill order a decision.** A back-rank healer: kill-first pays in packs of 3 or fewer, neutral in 4+. (E-0012, D-0118)
