@@ -646,6 +646,40 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R87` (seven raises 2★ to 5★ in rising rungs, each a consumable rung); balance-apply writes `P.prestige.ladder.raises`.
 - **Status:** holds: rungs 39 (2★), 62 (2½★), 91 (3★), 119 (3½★), 185 (4★), 278 (4½★), 279 (5★).
 
+### 3.12 The fight
+
+The fight's budget is designed from the fundamentals up (D-1103 points 46-61; the key page is Quest Play, claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka, source `docs/design/quest-play.artifact.html`). The engine's combat numbers were never decided and are no input (D-1103 point 52: the class rows' %/s and cooldowns, the moves' numbers, the foe table and scales, the enemy budgets, the squad-size factor, the mod threats, the boss share, the mods' star values, the estimate's calibration, the 1.2 a level). Pen and paper; the combat paper is not built yet.
+
+**R88. A fight's goal is R42's odds, the same at every level;** fights a quest: easy 1, medium 2, hard 2 or 3 at random (each length priced apart), nightmare 3; every card at the squad's level (no level offset); the squad is R9's (4 only in special events).
+- Designer: "the iwn odds have nothing to do with the "weekly at" level, correct? for example, at level 10 and at level 20 the win odds for medium should still be 80%" (D-1103 point 47); "number of combats in quests: easy = 1, medium = 2, hard = 2/3 (random), nightmare = 3" (point 49); "squad of 3: pls ust follow existing design. - drop level offset." (point 51).
+- **Reads:** `QUEST` (R42); the squad (R9).
+- **Check:** not on paper yet (the combat paper).
+- **Status:** accepted; the engine still deals hard 2 fights and the level offsets.
+
+**R89. The foe budget is the damage the foes deal before they fall:** B = Σ (a foe's damage a second × the seconds it lives); against one merc of HP X and damage a second Y, foe i (from the front) lives (h₁ + … + hᵢ) ÷ Y. The merc wins if B < X, ending on X − B; the target odds set the margin R = X ÷ B, so B = X ÷ R.
+- Designer: "come back to the definition of merc HP, merc DPS, enemy HP, enemy DPS< enemy count. pls math out, say we have ONE merc, with X HP, and Y DPS. if we want to have Z enemies, how to allocate HP and DPSes to them?" (D-1103 point 56); "ok sounds good. first record these" (point 61).
+- **Reads:** the merc's HP and damage; R88's odds; the margin R from the odds (Claude's: p = Φ(ln R ÷ σ), σ = 0.3, open: easy R 1.64).
+- **Check:** not on paper yet.
+- **Status:** accepted (one merc); a squad of several mercs is next.
+
+**R90. Merc damage converts to foe HP by the fight's expected length:** the foes' total HP = T × the squad's damage a second, T = 10 s a normal fight, 20 s a boss fight. For Z equal foes: each foe's HP = T × Y ÷ Z, each foe's damage a second = 2B ÷ (T × (Z + 1)). A foe's HP : damage is derived, never set.
+- Designer: "hp:dps should be DERIVED by the "expected length" of the fight. we want fights to last 10 seconds for non boss, 20 for boss," (D-1103 point 57); "DPS to HP conversion is, merc DPS to ENEMY hp, not merc hp." (point 58).
+- **Reads:** the merc's damage a second; R89's B.
+- **Check:** not on paper yet.
+- **Status:** accepted.
+
+**R91. Merc HP is balanced separately; merc damage comes from the ability's skill.** Neither is derived from the other.
+- Designer: "base DPS should be DERIVED from the skill that the ability is derived from, correct?" (D-1103 point 49); "merc hp i think should be balanced separately" (point 58).
+- **Reads:** the skill's level and attribute.
+- **Check:** not on paper yet.
+- **Status:** accepted; merc HP's own balance is open (Claude's stand-in for examples: 100 × base WP).
+
+**R92. Healing equals damage at the edge of the win:** 1 damage a second converts to (the merc's HP ÷ the foes' total HP) = X ÷ (T × Y) healing a second, so a merc that wins on exactly 1 HP at full damage still ends on 1 HP when it trades damage for healing, the fight only longer. Healing past the damage taken is wasted; a damage cut or a block counts as healing.
+- Designer: "the healing multiplier should be so that its "equal" to DPS, i.e., say you have a full DPS without healing, and it wins win exaclty 1 hp left. then with healing, yous hould still have exaclty 1 hp left, with the fight dragging out. what is the multiplier if this is the case?" (D-1103 point 60).
+- **Reads:** the merc's HP and damage; R90's T.
+- **Check:** not on paper yet (worked: 100 HP, 10 a second, 10 s, multiplier 1).
+- **Status:** accepted.
+
 ### Notes, not checked
 
 The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda meh you can just clean them up etc" (D-1100 point 18). They are notes, not rules, and nothing checks them:
