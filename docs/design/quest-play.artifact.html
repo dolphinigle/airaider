@@ -292,7 +292,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <p class="note">From R9 (the squad), R42 (the odds and the pack), R44 (the weekly quest) and the quest's length and mods as built. <b>The odds are the difficulty's at every level</b> (the designer, point 47: a medium is 80% at Lv 10 and at Lv 20). Which quest the table's walkthrough takes each week (R44) plays no part. The squad is the level's (R9: 1 at Lv 1, 2 from Lv 2, 3 from Lv 12), so the table prices each difficulty on every row against that row's squad. <b>Every card sits at the squad's level:</b> the level offset (easy one under, hard and nightmare one over) is dropped, and the difficulty is carried by the derived line alone (point 51).</p>
 
   <h3>5b · Fundamentals: one merc against Z foes <span class="tag pro">Claude</span></h3>
-  <p>The definitions: the merc has HP <i>X</i> and damage a second <i>Y</i>. Foe <i>i</i>, counted from the front, has HP <i>h<sub>i</sub></i> and damage a second <i>d<sub>i</sub></i>. Every unit hits the other side's front; the merc kills the foes one at a time; damage a second is steady.</p>
+  <p>The definitions: the merc has HP <i>X</i> and damage a second <i>Y</i>. Foe <i>i</i>, counted from the front, has HP <i>h<sub>i</sub></i> and damage a second <i>d<sub>i</sub></i>. Every unit hits the other side's front; the merc kills the foes one at a time; damage a second is steady. <b>The two conversions</b> (point 58): the merc's damage sets the foes' HP (× the fight's length), and the merc's HP sets the foes' damage (÷ the margin, over the fight's length). Merc HP and merc damage are balanced separately; neither is derived from the other.</p>
   <ol class="rules">
     <li class="pro"><b>How long each foe lives:</b> foe <i>i</i> dies once the merc has cut through its HP and the HP of every foe in front of it: t<sub>i</sub> = (h<sub>1</sub> + … + h<sub>i</sub>) ÷ Y.</li>
     <li class="pro"><b>What the merc takes:</b> each foe hits for as long as it lives, so the damage taken = d<sub>1</sub>t<sub>1</sub> + d<sub>2</sub>t<sub>2</sub> + … + d<sub>Z</sub>t<sub>Z</sub>.</li>
@@ -301,7 +301,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="pro"><b>Splitting it among Z equal foes:</b> the fight's expected length T sets HP against damage (the designer, point 57: <b>10 s a normal fight, 20 s a boss fight</b>). The merc must cut through all the foes' HP in T, so the foes' total HP = T × Y and <b>each foe's HP = T × Y ÷ Z</b>. Foe <i>i</i> lives i × T ÷ Z, so B = d × T × (Z + 1) ÷ 2, and <b>each foe's damage a second = 2B ÷ (T × (Z + 1))</b>. A foe's HP : damage is derived from these, never set.</li>
     <li class="pro"><b>What the count does:</b> on the same budget, more foes each hit softer but hit harder together, since the front ones die early and stop hitting. One foe deals the budget over the whole fight; Z foes deal on average (Z + 1) ÷ 2Z of their total for it.</li>
   </ol>
-  <p class="note">A Lv 1 merc (X = 100, Y = 10) on easy, a normal fight: R = 1.64, so B = 61 HP; T = 10 s, so the foes' HP totals 100.</p>
+  <p class="note">A merc of X = 100 HP and Y = 10 a second on easy, a normal fight: R = 1.64, so B = 61 HP; T = 10 s, so the foes' HP totals 100.</p>
   <div class="scroll">
     <table>
       <thead><tr><th class="num">Foes Z</th><th class="num">HP each</th><th class="num">Damage a second each</th><th class="num">Together</th><th class="num">HP : damage (derived)</th><th class="num">Damage dealt (B)</th></tr></thead>
@@ -319,22 +319,22 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ol class="rules">
     <li class="pro"><b>A side's worth = its total HP × its total damage a second × its count factor.</b> The count factor is c(k) = (k + 1) ÷ 2k: a side loses its units one at a time, so its damage falls as it fights. A lone unit keeps all of it (c = 1); two keep ¾ on average, three ⅔, four ⅝. (Lanchester's square law, for units that fall one by one.)</li>
     <li class="pro"><b>The ratio R = the squad's worth ÷ the foes'.</b> At R = 1 the fight is even.</li>
-    <li class="pro"><b>Strength, in WP:</b> a unit's strength is √(its HP × its damage a second ÷ 1,000), and a side's strength is its units' strengths added up (the square law: strength adds, worth is strength squared). A merc's strength is its WP (step 8), so <b>a foe budget of 100 means foes as strong as 100 WP of mercs: an even, 50% fight for a squad of 100 WP</b> of the same count. The count factor is the one correction: more foes than mercs need a little less strength each to match, fewer need more (strength × √(c(m) ÷ c(n)) when the counts differ).</li>
+    <li class="pro"><b>Strength, in WP:</b> a unit's strength is √(its HP × its damage a second ÷ 1,000), and a side's strength is its units' strengths added up (the square law: strength adds, worth is strength squared). With merc HP standing in at 100 × WP, a merc's strength is its WP (step 8), so <b>a foe budget of 100 means foes as strong as 100 WP of mercs: an even, 50% fight for a squad of 100 WP</b> of the same count. The count factor is the one correction: more foes than mercs need a little less strength each to match, fewer need more (strength × √(c(m) ÷ c(n)) when the counts differ).</li>
     <li class="pro"><b>The odds: p = Φ(ln R ÷ σ),</b> where σ is the fight's luck (the foes' form and the crits). With σ = 0.3, an even fight wins 50% and a side 35% stronger 84%.</li>
     <li class="pro"><b>HP carried:</b> a won fight costs about 1 ÷ R of the HP the squad came in with, and heals 15% after (D-0324). The next fight's R is the squad's worth at the HP it has left.</li>
     <li class="pro"><b>The budget: the foes' worth = the squad's worth ÷ the R that meets the goal over the quest's fights.</b> Solved: easy 1.64; medium 2.00; hard 1.90 over 2 fights, 2.45 over 3; nightmare 2.38 a fight. <b>How:</b> one fight inverts step 4, R = e<sup>σ × Φ⁻¹(p)</sup> (easy: e<sup>0.3 × 1.645</sup> = 1.64). Several fights: the quest's odds are the fights' odds multiplied, each fight at R × the HP share the squad brings in (step 5), and R is the one number that makes the product the goal. Medium at R = 2.00: fight 1 Φ(ln 2 ÷ 0.3) = 99%, the squad leaves with 1 − ½ + 0.15 = 65%; fight 2 at 2 × 0.65 = 1.30, Φ(ln 1.3 ÷ 0.3) = 81%; 99% × 81% = 80%.</li>
     <li class="pro"><b>The split.</b> The fight's length T splits the budget into HP and damage: the foes' total HP = T × the squad's damage a second, and their total damage = the budget ÷ (their total HP × c(m)). The count shares the totals evenly. More foes on the same budget: each is smaller, and together they deal more, since they lose it sooner.</li>
-    <li class="pro"><b>Growth, from the Core Balancing Table:</b> a merc's strength in a fight is its base WP, R2's 1 + 0.5 a level, the same number that prices it at work. So its HP and its damage each grow with its WP (HP = 100 × WP, damage = 10 × WP a second), its HP × damage with WP², and twice the WP fights twice as strong, whether as two mercs or one better one. The fight's length and a merc's HP against its damage hold at every level. The row's Effectiveness (stars' mods, relics, gear, items) comes in with the expansion. This replaces the 1.2 a level (point 53).</li>
+    <li class="pro"><b>Growth, from the Core Balancing Table:</b> a merc's damage a second grows with its base WP, R2's 1 + 0.5 a level, the same number that prices it at work: 10 × WP a second (from its ability's skill, point 49). <b>Merc HP is balanced separately</b> (point 58), so its growth is open; the examples below stand it in at 100 × WP. The row's Effectiveness (stars' mods, relics, gear, items) comes in with the expansion. This replaces the 1.2 a level (point 53).</li>
   </ol>
   <div class="scroll">
     <table>
-      <thead><tr><th>Level</th><th class="num">Base WP (R2) = strength</th><th class="num">Merc HP</th><th class="num">Merc damage a second</th><th class="num">One level up is</th></tr></thead>
+      <thead><tr><th>Level</th><th class="num">Base WP (R2) = strength</th><th class="num">Merc damage a second</th><th class="num">Merc HP (stand-in, balanced separately)</th><th class="num">One level up is</th></tr></thead>
       <tbody>
-        <tr><td class="num">1</td><td class="num">1</td><td class="num">100</td><td class="num">10</td><td class="num">× 1.50 as strong</td></tr>
-        <tr><td class="num">6</td><td class="num">3.5</td><td class="num">350</td><td class="num">35</td><td class="num">× 1.14 as strong</td></tr>
-        <tr><td class="num">11</td><td class="num">6</td><td class="num">600</td><td class="num">60</td><td class="num">× 1.08 as strong</td></tr>
-        <tr><td class="num">16</td><td class="num">8.5</td><td class="num">850</td><td class="num">85</td><td class="num">× 1.06 as strong</td></tr>
-        <tr><td class="num">21</td><td class="num">11</td><td class="num">1,100</td><td class="num">110</td><td class="num">× 1.05 as strong</td></tr>
+        <tr><td class="num">1</td><td class="num">1</td><td class="num">10</td><td class="num">100</td><td class="num">× 1.50 as strong</td></tr>
+        <tr><td class="num">6</td><td class="num">3.5</td><td class="num">35</td><td class="num">350</td><td class="num">× 1.14 as strong</td></tr>
+        <tr><td class="num">11</td><td class="num">6</td><td class="num">60</td><td class="num">600</td><td class="num">× 1.08 as strong</td></tr>
+        <tr><td class="num">16</td><td class="num">8.5</td><td class="num">85</td><td class="num">850</td><td class="num">× 1.06 as strong</td></tr>
+        <tr><td class="num">21</td><td class="num">11</td><td class="num">110</td><td class="num">1,100</td><td class="num">× 1.05 as strong</td></tr>
       </tbody>
     </table>
   </div>
@@ -374,7 +374,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ul class="rules">
     <li class="pro"><b>σ, the luck:</b> 0.3 (Claude's). It is how far a fight can swing; it sets every R above.</li>
     <li class="dec"><b>T, the fight's length:</b> 10 s a normal fight, 20 s a boss fight (the designer, point 57). It moves no odds; it is what sets a foe's HP against its damage.</li>
-    <li class="pro"><b>The Lv 1 merc:</b> 100 HP and 10 a second. Units only.</li>
+    <li class="pro"><b>The Lv 1 merc's damage:</b> 10 a second, a unit. <b>Merc HP:</b> balanced separately (point 58); 100 × WP stands in.</li>
     <li class="dec">Everything else is read from the Core Balancing Table: the odds and the pack (R42), the squad (R9), the growth (R2), the fights per quest (point 49).</li>
   </ul>
 
