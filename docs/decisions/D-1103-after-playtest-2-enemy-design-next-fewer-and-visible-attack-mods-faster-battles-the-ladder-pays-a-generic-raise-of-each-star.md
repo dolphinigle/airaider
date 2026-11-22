@@ -140,6 +140,7 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 116. **The Frontline Mage 0.55 : 0.45.** The designer, verbatim: "frontline mage 0.45 0.55" then "0.55 0.45*" So 0.55 HP : 0.45 damage. Foe Archetypes v32.
 117. **The Hexer 0.4 : 0.6.** The designer, verbatim: "hexer 0.4 0.6" Its Mark re-priced: damage 76, Marked 24 (its damage now 1.2 × the plain foe's). Foe Archetypes v33.
 118. **The Thrower 0.5 : 0.5.** The designer, verbatim: "thrower 0.5 0.5" Foe Archetypes v34.
+119. **The Rogue can stand in rank 3.** The designer, verbatim: "rogue can be placed at 3" So its ranks are 1 weakly, 2 strongly, 3 weakly (the weak want Claude's). Foe Archetypes v35.
 
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
