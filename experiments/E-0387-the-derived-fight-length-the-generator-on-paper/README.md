@@ -1,0 +1,49 @@
+---
+id: E-0387
+title: The derived fight length, the generator on paper, then built into the game
+date: 2026-11-23
+status: running
+type: sim
+question: Does R100 with the derived fight length (HP ÷ λ, damage × λ, the mix by R89's threat sum, no per-fight solve) put every dealt line on its length and on the wipe edge, and how does the built game play at the table's numbers?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer (D-1103 point 143), verbatim: "we want everything to be derived from math, not from \"live testing\" or this \"bench\". thats not finding the root cause???" and, for when the generator is implemented, "u should figure out the root casue in the math and do that." Then the overnight scope (point 160): "simulate / implement / paper check the system, and tune it until it reaches a good playable state", the non-presentational part only (point 162).
+
+## Setup
+
+- `edge.py`: the plain line's edge, worked event to event (no time step): N equal mercs at the state the earlier fights leave (each normal fight deals the share s of the squad's max HP to the front merc, the survivors heal 15%), Z equal foes; the foes' damage a second at which the squad falls exactly as the last foe does (k) and the fight's length over T (λ). The derived table, by N, Z and the fights before it.
+- `paper.py`: E-0386's dealing (by-version ability mods, starred mods on the leads, weights with the version bonus 0.5 a step, the roll 0.9-1.1, the spread by weight, the archetype split), with E-0386's per-fight solve replaced by the derivation (`derive`): HP = (B ÷ λ) × HP points ÷ the line's; damage = u × damage points, u matching the plain line's R89 threat sum (Σ damage × the HP at and in front of each foe). Normal fights: k = 2sN ÷ (Z + 1), λ = 1. `python3 paper.py <bonus> <seed>`.
+- `spread.py`: 300 seeds × six quest shapes (easy Lv 1 alone, easy Lv 6 with 2, medium Lv 11, hard Lv 16 at 2 and 3 fights, nightmare Lv 21), continuous stepping (foes hit the front merc, mercs the front foe). A check of the formula, not a tuning loop.
+- `types.json`: the 22 enemy types and their archetype leanings (D-1103 points 144-152; the leanings Claude's), the source the page and the engine share.
+- `build-spec.md`: the engine build's brief (Builds 1-3).
+
+## Results (paper)
+
+The table at s = 15% (k, λ; the last fight, by the fights before it):
+
+| Fights | N | Z = 2 | Z = 3 | Z = 4 |
+|---|---|---|---|---|
+| 1 | 1 | 0.667, 1 | 0.5, 1 | 0.4, 1 |
+| 1 | 2 | 1.0, 1.5 | 0.75, 1.5 | 0.6, 1.528 |
+| 1 | 3 | 1.333, 1.687 | 1.0, 1.833 | 0.8, 1.833 |
+| 2 | 2 | 0.9, 1.528 | 0.675, 1.537 | 0.54, 1.559 |
+| 2 | 3 | 1.133, 1.787 | 0.85, 1.907 | 0.68, 1.925 |
+| 3 | 2 | 0.8, 1.562 | 0.6, 1.583 | 0.48, 1.597 |
+| 3 | 3 | 0.933, 1.929 | 0.7, 2.012 | 0.56, 2.045 |
+
+The plain line with fresh mercs reproduces R97's k and the closed forms (λ = 2N ÷ (N + 1) for one foe, H_N for N against N).
+
+`spread.py`: every normal fight lasts exactly its 10 s and deals exactly 15%; every last fight ends on the wipe edge (all 1,800 last fights: the squad on 0 as the last foe falls; × 0.995 on the foes' damage leaves the squad 1% of its HP, × 1.005 wipes it), so matching the R89 threat sum to the plain line's at λ is exact for any dealt line in this model, not an approximation. Its length moves with the mix: 0.85-1.16 × T, mean 0.93-0.96.
+
+## Build
+
+Builds 1-3 per `build-spec.md` (results below when they land).
+
+## Verdict
+
+(pending)

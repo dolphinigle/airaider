@@ -150,7 +150,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
 
   <h3>The quest and the fight</h3>
   <ul class="rules">
-    <li class="dec"><b>The quest line stays as built:</b> fights by difficulty (point 49: easy 1, medium 2, hard 2 or 3 at random, nightmare 3; checks as built: easy 1, medium 2, hard 1, nightmare 1), with the boss in the last fight. HP carries between fights, and a won fight heals 15%. A merc at 0 HP is out with an injury, and the 4th injury kills it; a wipe ends the quest. The odds ring simulates the real fights before sending.</li>
+    <li class="dec"><b>The quest line stays as built:</b> fights by difficulty (point 49: easy 1, medium 2, hard 2 or 3 at random, nightmare 3; checks easy 1, medium 1-2, hard 2-3, nightmare 2-3, point 158), with the boss in the last fight. HP carries between fights, and a won fight heals 15%. A merc at 0 HP is out with an injury, and the 4th injury kills it; a wipe ends the quest. The odds ring simulates the real fights before sending.</li>
     <li class="dec"><b>The core mirrors Loop Hero</b> (point 25). Each unit has one ability on one live timer. A foe hits the front merc by default, and a merc hits the front foe; an ability may aim elsewhere (targeting). Damage is typed: Weak ×2, Resist by its star, crit 5% ×2. <b>No dodging</b> (point 108): evasion is gone from the game; damage cuts are a Block on the next hit. The clock (foe hits grow from 30 s, 40 s in a boss fight) and the 240 s loss stay.</li>
     <li class="dec"><b>Melee has no built-in Tough</b> (point 22, built).</li>
     <li class="dec"><b>Foes have roles; a boss is a souped-up archetype,</b> and a hard or nightmare fight may hold several bosses (point 25).</li>
@@ -220,14 +220,52 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="dec"><b>The guaranteed foes first,</b> each in its strongest rank: the boss or bosses.</li>
     <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1, none 0) × its family's weight.</li>
     <li class="dec"><b>Each foe's version, then its mods.</b></li>
-    <li class="pro"><b>The fight's budget is spread by weight</b> (balance.md R100; Claude's, the designer's trust, point 142). Every foe starts at weight 1; its version raises it (an elite × 1.5, a boss × 2) and its mods multiply their part (an ability mod × 1.1 on damage, a starred mod × f(★) on its part); a roll of 0.9-1.1 last. A foe's share = the budget × its weight ÷ the line's, split into HP and damage by its archetype (a Guardian's 50: 35 HP, 15 damage). More mods leave a smaller base before multipliers, the total after them the budget. Then the fight is stepped on paper and two numbers set: the damage, so it deals its share, and the HP, so it lasts its length (10 s, easy 12 s, the boss fight 20 s). Counter mods sit outside the budget.</li>
+    <li class="pro"><b>The fight's budget is spread by weight</b> (balance.md R100; Claude's, the designer's trust, point 142). Every foe starts at weight 1; its version raises it (an elite × 1.5, a boss × 2) and its mods multiply their part (an ability mod × 1.1 on damage, a starred mod × f(★) on its part); a roll of 0.9-1.1 last. A foe's share = the budget × its weight ÷ the line's, split into HP and damage points by its archetype (a Guardian's 50: 35 HP, 15 damage). More mods leave a smaller base before multipliers, the total after them the budget. <b>Then the derived length</b> (point 143, E-0387): at the wipe edge mercs fall one by one, so a plain line lasts λ × its length (λ = 2N ÷ (N + 1) for one foe, 1 + ½ + … + 1/N for N against N); the foes' HP is the budget ÷ λ, shared by HP points, and their damage is the plain line's × λ, matched through R89's threat sum. A normal fight deals a tunable share of the squad's HP (15%) in exactly 10 s; the last fight sits on the wipe edge. No per-fight solve. Counter mods sit outside the budget.</li>
   </ol>
 
   <h3>Skill checks</h3>
   <ul class="rules">
-    <li class="dec"><b>The rule is unchanged:</b> the squad's best merc in the skill goes (effective level × (1 + 5% × (attribute − 10))). It passes at 70% + 65% × (its level ÷ the quest level − 1), from 5 to 95%. A pass adds 10% of the budget, and a fail takes 5% or rarely ends the quest.</li>
-    <li class="dec"><b>The obstacle and its reward vary together</b> (point 15): a chest for Lockpicking pays gold or goods; a negotiation NPC pays a recruit ticket. <span class="tag pro">Claude</span> A pass keeps its worth, paid in the obstacle's kind of reward.</li>
+    <li class="dec"><b>The odds are unchanged:</b> the squad's best merc in the skill goes (effective level × (1 + 5% × (attribute − 10))). It passes at 70% + 65% × (its level ÷ the quest level − 1), from 5 to 95%.</li>
+    <li class="dec"><b>Checks a quest</b> (point 158): easy 1, medium 1-2, hard 2-3, nightmare 2-3, the count rolled and shown on the card. The first is the <b>reward check</b>; the rest are <b>deterrents</b> (point 154).</li>
+    <li class="dec"><b>The reward check guards a piece of the quest's own reward</b> (points 153-156). The engine picks the prize first: the quest's most valuable loot piece among the kinds with a node below, else 30% of the quest's reward budget in gold. Then the prize's node, then the skill among the node's options by the check lean (a skill the squad passes at least half the time, else one someone on the roster holds; the deal as built, <code>checkSkillDeal</code>). A pass takes the prize; a fail loses it. The AI writes the line when the card is dealt; one image a node, later (point 155).</li>
+    <li class="dec"><b>Deterrents</b> (point 154): a hazard node on the same table; a fail costs HP, or rarely ends the quest. <span class="tag pro">Claude</span> The HP: each merc loses 15% of its max HP, a normal fight's damage share (the tunable, R100), so a failed hazard costs what one more fight would; the quest ends on a fail at the built rate (<code>checkFailChance</code> 15%) on hard and nightmare only.</li>
+    <li class="dec"><b>Fights drop gold only, the boss fight's loot moves to a treasure node after it</b> (points 153-154): the intermediate fights' share of the reward is gold; the rest of the reward, the prize excepted, is shown opening from the treasure node (presentation only).</li>
   </ul>
+  <h4>The reward nodes <span class="tag pro">Claude's, the designer's trust (point 156)</span></h4>
+  <div class="scroll"><table><thead><tr><th>Prize</th><th>Node</th><th>Skill options</th></tr></thead><tbody>
+    <tr><td rowspan="6">Gold (30% of the reward budget; the fallback)</td><td>Strongbox</td><td>Roguery, Smithing, Athletics</td></tr>
+    <tr><td>Toll keeper</td><td>Negotiation, Intimidation, Leadership</td></tr>
+    <tr><td>Buried cache</td><td>Survival, Mining, Nature</td></tr>
+    <tr><td>Fair's contest</td><td>Artistry, Cooking, Tailoring</td></tr>
+    <tr><td>Stranded caravan</td><td>Animal Handling, Crafting, Doctor</td></tr>
+    <tr><td>Coded ledger</td><td>Lore, Alchemy</td></tr>
+    <tr><td rowspan="2">Lootbox</td><td>Locked chest</td><td>Roguery, Smithing, Crafting</td></tr>
+    <tr><td>Sunken chest</td><td>Athletics, Survival</td></tr>
+    <tr><td rowspan="2">Recruit Unknown</td><td>Stranger in need</td><td>Doctor, Cooking, Negotiation</td></tr>
+    <tr><td>Would-be recruit</td><td>Leadership, Intimidation, Artistry</td></tr>
+    <tr><td>Captive Unknown</td><td>Cornered fugitive</td><td>Intimidation, Survival, Animal Handling, Roguery</td></tr>
+    <tr><td rowspan="2">Material Unknown</td><td>Ancient vault</td><td>Lore, Mining, Smithing</td></tr>
+    <tr><td>Relic seller</td><td>Negotiation, Lore</td></tr>
+    <tr><td>Raise, Add skill, Skill XP</td><td>A master's library</td><td>Lore, Artistry, Leadership</td></tr>
+    <tr><td>Heal</td><td>Apothecary's cabinet</td><td>Alchemy, Doctor, Nature</td></tr>
+    <tr><td>Attribute trade, Reroll attack, Annul</td><td>Old shrine</td><td>Lore, Artistry, Alchemy</td></tr>
+    <tr><td>Goods</td><td>Stores</td><td>the good's home skill (its gatherer's or maker's, the ledger), Athletics</td></tr>
+  </tbody></table></div>
+  <p class="note">Every one of the seventeen work skills has a gold node, so no skill is starved when the quest's loot is all gold; the other kinds add each skill a second or third place. Every kind of prize has a node, so the prize is the most valuable piece whenever the reward has one.</p>
+  <h4>The hazard nodes (deterrents) <span class="tag pro">Claude's</span></h4>
+  <div class="scroll"><table><thead><tr><th>Hazard</th><th>Skill options</th></tr></thead><tbody>
+    <tr><td>Rope bridge</td><td>Athletics, Crafting, Survival</td></tr>
+    <tr><td>Rockslide</td><td>Mining, Athletics</td></tr>
+    <tr><td>Fouled well</td><td>Alchemy, Doctor, Nature</td></tr>
+    <tr><td>Sucking bog</td><td>Nature, Survival, Animal Handling</td></tr>
+    <tr><td>Checkpoint</td><td>Negotiation, Intimidation, Roguery</td></tr>
+    <tr><td>Trapped hall</td><td>Roguery, Crafting, Lore</td></tr>
+    <tr><td>Freezing pass</td><td>Tailoring, Survival, Cooking</td></tr>
+    <tr><td>Spooked mounts</td><td>Animal Handling, Leadership</td></tr>
+    <tr><td>Sealed door</td><td>Lore, Smithing, Artistry</td></tr>
+    <tr><td>Long night watch</td><td>Leadership, Cooking, Artistry</td></tr>
+  </tbody></table></div>
+  <p class="note">The hazards cover all seventeen skills too. The engine deals a hazard by the same lean (the skill first among those the squad passes, then a hazard that holds it).</p>
 </section>
 
 <section id="levers">
@@ -282,10 +320,10 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <table>
       <thead><tr><th>Difficulty</th><th>Fights + checks</th><th>Balanced pack</th><th>Quest mods</th><th>Quests winnable with the pack</th></tr></thead>
       <tbody>
-        <tr><td><b>Easy</b></td><td class="num">1 (the boss) + 1</td><td>none</td><td>1 at 1★</td><td class="num">~95%</td></tr>
-        <tr><td><b>Medium</b></td><td class="num">2 + 2</td><td>three T1 (one a merc)</td><td>1 at 1-1½★</td><td class="num">~80%</td></tr>
-        <tr><td><b>Hard</b></td><td class="num">2 or 3 + 1</td><td>two T1 + one T3</td><td>2 at 2½-3½★</td><td class="num">~70%</td></tr>
-        <tr><td><b>Nightmare</b></td><td class="num">3 + 1</td><td>T1/T2 + T3 + T4</td><td>2 at 3½-4½★, and the elite's</td><td class="num">~60%</td></tr>
+        <tr><td><b>Easy</b></td><td class="num">1 (the elite) + 1</td><td>none</td><td>1 at 1★</td><td class="num">~95%</td></tr>
+        <tr><td><b>Medium</b></td><td class="num">2 + 1-2</td><td>three T1 (one a merc)</td><td>1 at 1-1½★</td><td class="num">~80%</td></tr>
+        <tr><td><b>Hard</b></td><td class="num">2 or 3 + 2-3</td><td>two T1 + one T3</td><td>2 at 2½-3½★</td><td class="num">~70%</td></tr>
+        <tr><td><b>Nightmare</b></td><td class="num">3 + 2-3</td><td>T1/T2 + T3 + T4</td><td>2 at 3½-4½★, and the elite's</td><td class="num">~60%</td></tr>
       </tbody>
     </table>
   </div>
@@ -417,9 +455,9 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="open"><b>The foe abilities, then the mercs' subset</b> (Bulwark and Pick Off are merc candidates).</li>
     <li class="dec"><b>The enemy mods, done</b> (point 131) on the artifact "Enemy Mods" (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG): starred Tough / Strong / Fast on the relic curve; T3 and T4 counter mods, each disabled by its item, which then deals +20% / +30% to the foes with it (points 121-122).</li>
     <li class="dec"><b>The quest mods, done</b> (point 134: "remove targeting mods for now, we have enough. can revisit them later if needed. easy and medium are plain."). A quest mod is a T3 or T4 counter mod with its item, on the artifact "Enemy Mods": easy and medium cards are plain, hard shows one T3 (every foe), nightmare one T3 and one T4 (the elites). The spawn mods are gone (points 132-133); the targeting mods and Taunt are held for later (future-todo FT-026).</li>
-    <li class="open"><b>Each family's archetype weights.</b></li>
+    <li class="dec"><b>Each enemy type's archetype weights:</b> done (the designer, point 152: "for the leanings, ill leave it to you"), on Foe Archetypes section 6.</li>
     <li class="open"><b>The levers marked unknown,</b> placed as the archetypes are written (condition included).</li>
-    <li class="open"><b>Check obstacles and their rewards,</b> one per skill. Draft: Lockpicking a chest (gold or goods), Negotiation a stranger (a recruit ticket), Survival a hunting trail (food goods), Lore an old shrine (a relic share or Prestige), Athletics a ruined bridge (gold), Medicine a wounded traveller (a recruit ticket or Morale).</li>
+    <li class="dec"><b>Check obstacles and their rewards:</b> done (points 153-158), section 3 "Skill checks": one reward check on the quest's best piece, deterrent hazards, every skill on a gold node.</li>
   </ul>
 </section>
 
