@@ -75,7 +75,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
 <div class="wrap">
 
 <header>
-  <span class="eyebrow">airaider v5 · key design document · D-1103 points 8-44 · 2026-11-22</span>
+  <span class="eyebrow">airaider v5 · key design document · D-1103 points 8-46 · 2026-11-22</span>
   <h1>Quest Play</h1>
   <p class="lede">What happens between sending the squad and its return: the fights and the skill checks. The rewards are done and out of scope (the designer: "ORTHOGONAL to rewards"). This page holds only what stands now. The history, and the designer's words verbatim, are in D-1103.</p>
   <div class="legend">
@@ -151,7 +151,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
 
   <h3>The quest and the fight</h3>
   <ul class="rules">
-    <li class="dec"><b>The quest line stays as built:</b> fights and checks by difficulty (easy 2 fights + 1 check, medium 2 + 2, hard 3 + 1, nightmare 3 + 1), with the boss in the last fight. HP carries between fights, and a won fight heals 15%. A merc at 0 HP is out with an injury, and the 4th injury kills it; a wipe ends the quest. The odds ring simulates the real fights before sending.</li>
+    <li class="dec"><b>The quest line stays as built:</b> fights and checks by difficulty (D-1102 point 7: easy 1 fight + 1 check, medium 2 + 2, hard 2 + 1, nightmare 3 + 1), with the boss in the last fight. HP carries between fights, and a won fight heals 15%. A merc at 0 HP is out with an injury, and the 4th injury kills it; a wipe ends the quest. The odds ring simulates the real fights before sending.</li>
     <li class="dec"><b>The core mirrors Loop Hero</b> (point 25). Each unit has one ability on one live timer. A foe hits the front merc by default, and a merc hits the front foe; an ability may aim elsewhere (targeting). Damage is typed: Weak ×2, Resist by its star, crit 5% ×2, and mercs can dodge. The clock (foe hits grow from 30 s, 40 s in a boss fight) and the 240 s loss stay.</li>
     <li class="dec"><b>Fewer, bigger actions</b> (point 18): about twice as slow and twice as big, with damage a second kept, so about 15 to 20 actions a normal fight. <span class="tag pro">Claude</span> Since damage a second is kept, a fight lasts as long as now (about 14 s normal, 21 s with a boss, in fight time). "Battles are a bit too slow" is answered in the playback (presentation).</li>
     <li class="dec"><b>Melee has no built-in Tough</b> (point 22, built). Guarded Strike keeps its 40%.</li>
@@ -275,11 +275,79 @@ code { font-family: var(--mono); font-size: 12.5px; }
 <section id="pricing">
   <div class="sec-head">
     <span class="eyebrow">5 · Next</span>
-    <h2>Pricing: the math of the fight <span class="tag open">next</span></h2>
+    <h2>Pricing: the Combat Balancing Table <span class="tag pro">Claude's proposal</span></h2>
   </div>
-  <p>The designer: "we want to MATH this out, like how we balance the rest of the game" and "instead of full content, i think we want to figure out balancing first." It is worked on the quick pass's content, by balance.md's method: derive and never invent, pen and paper, every number tracing to a row of the Core Balancing Table, and no benching until the designer plays.</p>
+  <p>The designer (point 46): "we want a similar system here. start with the goal: the goal is DERIVED, from that core balancing table … Then, we need the core table, from which everything, including merc hp, merc dps, enemy hp, enemy dps, mod budget, evertyhging can be derived." So the fight is balanced the way the rest of the game is: a goal read from the Core Balancing Table, a short list of tunables, one table a level that everything else is derived from, and checks. It lives in <code>tools/balance/</code> beside the rest, its table is generated into balance.md, and the same apply writes it into the game. Pen and paper; no benching until the designer plays.</p>
 
-  <h3>The inputs to settle first <span class="tag open">open</span></h3>
+  <h3>5a · The goal, read from the Core Balancing Table <span class="tag dec">derived</span></h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Difficulty</th><th>Weekly at</th><th>Squad</th><th>Fights + checks</th><th>Balanced pack</th><th>Quest mods</th><th>Win odds with the pack</th></tr></thead>
+      <tbody>
+        <tr><td><b>Easy</b></td><td class="num">Lv 1-6</td><td class="num">1, then 2</td><td class="num">1 (the boss) + 1</td><td>none</td><td>1 at 1★</td><td class="num">~95%</td></tr>
+        <tr><td><b>Medium</b></td><td class="num">Lv 7-11</td><td class="num">2</td><td class="num">2 + 2</td><td>one T1</td><td>1 at 1-1½★</td><td class="num">~80%</td></tr>
+        <tr><td><b>Hard</b></td><td class="num">Lv 12-16</td><td class="num">3</td><td class="num">2 + 1</td><td>two T1 + one T3</td><td>2 at 2½-3½★</td><td class="num">~70%</td></tr>
+        <tr><td><b>Nightmare</b></td><td class="num">Lv 17-21</td><td class="num">3</td><td class="num">3 + 1</td><td>T1/T2 + T3 + T4</td><td>2 at 3½-4½★, and the elite's</td><td class="num">~60%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">From R9 (the squad), R42 (the odds and the pack), R44 (the weekly quest) and the quest's length and mods as built. Each difficulty is priced at every level the board deals it, not only on its weekly rows. The squad is the row's: a card's foes are priced against the squad of its own level.</p>
+
+  <h3>5b · The tunables: the only numbers a pass moves</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>#</th><th>Tunable</th><th>Value</th><th>Who sets it</th></tr></thead>
+      <tbody>
+        <tr><td class="num">T1</td><td><b>Growth a level</b></td><td>× 1.2 HP and × 1.2 damage</td><td>kept: D-0297's formula, the fight's spine as R2's 0.5 a level is the work's. Relic combat levels already read it (ln 1.2)</td></tr>
+        <tr><td class="num">T2</td><td><b>A bare Lv 1 merc</b></td><td>100 HP; 10 damage a second at 100%/s</td><td>kept: units only</td></tr>
+        <tr><td class="num">T3</td><td><b>A fight's length</b></td><td>14 s normal, 21 s with a boss</td><td>the designer's target (D-0575's pace, as built). It splits a line's worth into HP and damage</td></tr>
+        <tr><td class="num">T4</td><td><b>Actions a normal fight</b></td><td>about 15-20</td><td>the designer (point 18). It sets the cooldowns and foe timers</td></tr>
+        <tr><td class="num">T5</td><td><b>The odds curve</b></td><td>win = 1 ÷ (1 + (ratio ÷ 1.5)<sup>−3</sup>)</td><td>the engine's, measured (E-0039, 22,000 sim fights): a fact of the engine, not a balance number. Re-measured once after the rebuild</td></tr>
+        <tr><td class="num">T6</td><td><b>HP carried</b></td><td>a won fight heals 15%</td><td>kept (D-0324)</td></tr>
+        <tr><td class="num">T7</td><td><b>The six pricing inputs</b></td><td>5h below</td><td>the designer: targets with no formula</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>5c · The derivation, in order <span class="tag pro">Claude</span></h3>
+  <ol class="rules">
+    <li class="pro"><b>The reference merc a level.</b> Its level; its star from the star cap, ★ = (L − 1) ÷ 4, the least that lets its skill reach its level (2.5★ at Lv 11, 5★ at Lv 21: the Core Balancing Table's own note); its skill at its level plus its room relic's combat levels; CON 10; its ability mods at the star's mean count, +10% each; an average ability at the nominal 200%/s. It gives the merc's eHP and eDPS.</li>
+    <li class="pro"><b>The reference squad:</b> the row's squad size (R9) of that merc, plus any pack item that is not a counter, at its eHP or eDPS share.</li>
+    <li class="pro"><b>The ratio each difficulty needs.</b> The ratio is the squad's time to fall over its time to kill. It is solved so the odds over the quest's fights, with HP carried, meet the goal. On today's curve, a normal fight needs: easy 4.8 (its one fight is the boss's), medium 3.5, hard 3.0, nightmare 3.1.</li>
+    <li class="pro"><b>The line's worth.</b> The line's eHP × eDPS is the squad's divided by the ratio, and the length splits it: the line's eHP is the squad's eDPS × the length, its eDPS the squad's eHP ÷ (ratio × length), with the term for foes dying one by one.</li>
+    <li class="pro"><b>The plain foe:</b> the line divided by the count. This is the foe table, HP and damage a level, derived in place of D-0297's hand-tuned one.</li>
+    <li class="pro"><b>The archetypes.</b> Each archetype's worth, its ability priced in, equals the plain foe's. The designer's shape sets one dial (how much HP); the table derives the other. Today's dials are a first guess: Tank 2.0 × 0.5 = 1, Bruiser 1.2 × 1.0 = 1.2, Sniper 0.6 × 1.6 = 0.96, Mender 0.8 × 0.4 = 0.32 before its healing.</li>
+    <li class="pro"><b>The versions.</b> An elite or a boss is its archetype plus its enemy mods (input 3), each priced as eHP or eDPS, and paid from the same line, so the foes beside it shrink. The boss fight's 1.2 share becomes its boss's enemy mods.</li>
+    <li class="pro"><b>The foes' ability mods:</b> the count at the difficulty's star, +10% each, in the line's price.</li>
+    <li class="pro"><b>The quest mods: the mod budget.</b> With the balanced pack every mod is answered, so the line is priced plain. Unanswered, a mod bites by input 1, and each mod's star values are solved to that bite at its difficulty's star. Halving the odds asks the squad's worth × 0.63 on medium, × 0.70 hard, × 0.79 nightmare. Easy has no pack, so its one 1★ mod is in the line's price.</li>
+    <li class="pro"><b>The merc abilities:</b> each priced as eHP or eDPS (the levers' "priced as"), its %/s solved so its worth equals its class's middle. This replaces D-0582's benched move parity.</li>
+    <li class="pro"><b>Power</b> reads the same worth, so a quest's target power is the line's worth × the ratio.</li>
+    <li class="open"><b>The one real risk: pieces that multiply.</b> A Mender behind a Tank, both with Regenerating, is worth far more than each priced alone, and two Snipers behind two Tanks may be unanswerable without reach. The guards: the line is priced whole, in rank order (what the back deals while the front is chewed through), and the spawn limit (input 6).</li>
+  </ol>
+
+  <h3>5d · The table: one row a level, Lv 1 to 22</h3>
+  <p>The columns: the level and tier; the reference merc's star, skill level, mods, eHP and eDPS; the squad's size, eHP and eDPS; for each difficulty dealt at the level, the ratio, the line's eHP and eDPS, the plain foe's HP and damage a second, its hit (damage × timer), the paper's odds with the pack and unanswered; the actions a fight and its length.</p>
+
+  <h3>5e · One row by hand: Lv 9, medium</h3>
+  <ul class="rules">
+    <li class="pro"><b>The merc:</b> 430 HP; 43 base × 200% × 1.145 (1.45 mods at 2★) × 1.05 (crit) = 103 a second. <b>The squad of 2:</b> 860 HP, 207 a second.</li>
+    <li class="pro"><b>The line,</b> at ratio 3.5 over 14 s: 2,900 HP; 860 ÷ (3.5 × 14) = 17.6 a second, 23 with the dying-one-by-one term and today's calibration.</li>
+    <li class="pro"><b>Today's benched numbers</b> for the same fight: 2,732 HP and 27 a second. HP lands within 6%, damage within 15%: the table reproduces the benched game from first principles, and the gap is the paper's first job (principle 5).</li>
+  </ul>
+
+  <h3>5f · What it replaces <span class="tag open">flagged</span></h3>
+  <p>Every one of these was set by hand or by a bench, and each becomes a derived column: the foe table (D-0297), the foe scales 0.367 and 3 (E-0207, D-0575, D-0582), the enemy budgets (E-0372), the squad-size factor (E-0217), the mod threats (E-0372), the boss fight's 1.2 share, the merc moves' %/s (D-0582), and the estimate's calibration table.</p>
+
+  <h3>5g · The checks</h3>
+  <ul class="rules">
+    <li class="pro">Each difficulty's paper odds at Lv 1 / 6 / 11 / 16 / 21 within 2 points of the goal.</li>
+    <li class="pro">Each archetype and each ability within 5% of the plain worth.</li>
+    <li class="pro">Each quest mod, unanswered at its star, within 2 points of the bite.</li>
+    <li class="pro">A fight's length and actions inside their targets; every written number traced to a column.</li>
+    <li class="pro">Only while the designer plays: the odds ring (the sim) against the paper; a gap goes back to the paper.</li>
+  </ul>
+
+  <h3>5h · The inputs to settle <span class="tag open">open</span></h3>
   <div class="scroll">
     <table>
       <thead><tr><th>#</th><th>Input</th><th>Claude recommends</th></tr></thead>
@@ -294,17 +362,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     </table>
   </div>
 
-  <h3>The method <span class="tag pro">Claude</span></h3>
-  <ul class="rules">
-    <li class="pro"><b>The reference squad</b> at each quest level and tier: its size, levels and stars, an average ability and average ability mods.</li>
-    <li class="pro"><b>A unit's worth is eHP × eDPS against the other side.</b> Every ability, mod, version and dial turns into one of the two (the Levers' "priced as"). Examples: a tank's cut as HP; a sniper's DPS counted for as long as it lives behind the front; a mender's healing as HP over the fight; Pick Off at its worth against the squad's weakest merc. Lean: the shown Power reads the same worth, so the quest's target power (presentation) is the same number.</li>
-    <li class="pro"><b>The line is priced whole:</b> the line's total eHP × total eDPS, against the reference squad. The budget then scales the whole line by one number, and the dials keep each archetype's share.</li>
-    <li class="pro"><b>Quest mods:</b> a side-wide mod as a multiplier on whoever has it, at its unanswered worth (input 1); a spawn as its archetype or combo.</li>
-    <li class="pro"><b>The enemy budget by difficulty, solved from R42's odds targets</b> (easy ~95%, medium ~80%, hard ~70%, nightmare ~60% with the balanced pack). The fight's spread (the foes' form, ±30%) turns a paper margin into odds. HP carries over the quest's fights, so the quest is priced fight by fight. The odds ring checks the paper.</li>
-    <li class="pro"><b>The foe level table derived from the mercs' table,</b> instead of set by hand. <b>Flagged:</b> it replaces D-0297's hand-tuned table, the benched foe scales (E-0207) and the benched enemy budgets (E-0372).</li>
-    <li class="pro"><b>Re-derived once:</b> fewer, bigger actions (cooldowns and timers ×2, hits ×2), and Melee without its Tough (a Melee front now takes 25% more).</li>
-    <li class="open"><b>The one real risk: pieces that multiply.</b> A Mender behind a Tank, both with Regenerating, is worth far more than the three priced alone, and two Snipers behind two Tanks may be unanswerable without reach. The guards: price the line whole, and the spawn limit (input 6).</li>
-  </ul>
+  <p class="note">Input 1 on easy: easy has no pack, so its mod is never answered and is priced into its 95%. The fewer, bigger actions (point 18) and Melee without its Tough (point 22) enter through T4 and the class rows, so they need no separate refit.</p>
 </section>
 
 <section id="built">
