@@ -40,6 +40,23 @@ The plain line with fresh mercs reproduces R97's k and the closed forms (λ = 2N
 
 `spread.py`: every normal fight lasts exactly its 10 s and deals exactly 15%; every last fight ends on the wipe edge (all 1,800 last fights: the squad on 0 as the last foe falls; × 0.995 on the foes' damage leaves the squad 1% of its HP, × 1.005 wipes it), so matching the R89 threat sum to the plain line's at λ is exact for any dealt line in this model, not an approximation. Its length moves with the mix: 0.85-1.16 × T, mean 0.93-0.96.
 
+### The power bands (`power.py`, `bands.py`)
+
+A squad p × the table's damage a second against the derived lines (200 seeds a shape, continuous stepping, outcomes nearly
+deterministic):
+
+| Shape | lose | all N down | N − 1 down | 1 down | none down |
+|---|---|---|---|---|---|
+| easy Lv 1, 1 merc | p < 1 | p = 1 | – | – | p > 1 |
+| easy Lv 6, 2 mercs | p < 1 | p = 1 | – | 1.0-1.5 | ≥ 1.5 |
+| medium Lv 11, hard Lv 16 (2 fights), 3 mercs | p < 1 | p = 1 | 1.0-1.18 | 1.18-1.87 | ≥ 1.87 |
+| hard Lv 16 (3 fights), nightmare Lv 21, 3 mercs | p < 1 | p = 1 | 1.0-1.17 | 1.17-1.77 | ≥ 1.77 |
+
+At the bare wipe edge every balanced quest of 3 costs 2-3 injuries (−4 to an attribute each, a fee to heal, the 4th kills):
+not playable. R95 already allows "a slight multiplier" (point 84) and says "a balanced fight may cost one": × 1 ÷ 1.18 ≈
+**0.85 on the last fight's damage** (`edgeMargin`) puts the balanced squad at one injury, and a squad below 0.85 × the
+table loses. Claude's reading, flagged.
+
 ## Build
 
 Builds 1-3 per `build-spec.md` (results below when they land).
