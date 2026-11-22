@@ -3,17 +3,17 @@ You write text for a fantasy mercenary game. Plain, concrete words. The game sho
 
 === user
 Astrid Berg, a mercenary: Nordic or Slavic human woman.
-Personality: Wrathful.
+Personality: Stubborn, Diligent, Craven.
 They fight as Magic: slow blasts that hit every foe.
 
-style: the flavour of their magic, from: Fire, Dark, Elemental.
-element: what their magic deals, from: Fire, Dark.
+style: the flavour of their magic, from: Frost, Dark, Elemental.
+element: what their magic deals, from: Frost, Dark.
 weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
 move: the move that fits them best:
-- Quick Blasts: half the blast, twice as often
 - Withering Blast: foes it hits cannot heal for a while
-- Staggering Blast: knocks every foe's attack bar back
-mods: the touch that shapes the move, from: Evasive (dodges more), Heavy (slow but huge).
+- Blast: the biggest blast
+- Quick Blasts: half the blast, twice as often
+mods: two different touches that shape the move, from: Accurate (never misses), Quick (faster), Focused (strong against a lone foe), Evasive (dodges more).
 name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
 
 === schema
@@ -32,7 +32,7 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "style": {
    "type": "string",
    "enum": [
-    "Fire",
+    "Frost",
     "Dark",
     "Elemental"
    ]
@@ -40,7 +40,7 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "element": {
    "type": "string",
    "enum": [
-    "Fire",
+    "Frost",
     "Dark"
    ]
   },
@@ -50,9 +50,9 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "move": {
    "type": "string",
    "enum": [
-    "Quick Blasts",
     "Withering Blast",
-    "Staggering Blast"
+    "Blast",
+    "Quick Blasts"
    ]
   },
   "mods": {
@@ -60,12 +60,14 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
    "items": {
     "type": "string",
     "enum": [
-     "Evasive",
-     "Heavy"
+     "Accurate",
+     "Quick",
+     "Focused",
+     "Evasive"
     ]
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 2,
+   "maxItems": 2
   },
   "name": {
    "type": "string"

@@ -177,33 +177,20 @@ describe('D-0556 item 1: the classes', () => {
     for (const m of ['quick-shots', 'blast', 'mending-strike']) expect(taken(m).amount, m).toBeCloseTo(10, 1);
   });
 
-  it('Ranged is never dodged: Evasive\'s cut takes a plain hit, never a Ranged one, and renews on its clock (D-1000: both by its star)', () => {
-    const at = (star: number) => (m: FightMerc) => acts(run(fin([m], [foe('x', 1e6, 0.01)], { mods: ['Evasive'], stars: { Evasive: star }, upTo: 9 })).events, 'a');
-    const first = at(4), cut = starValue('Evasive cut', 4);
-    expect([cut, starValue('Evasive every', 4)]).toEqual([0.9, 2]);
-    const melee = first(fm('a', 'cleaving-strike')), full = fm('a', 'cleaving-strike').hit;
-    // a 2.4 s Melee swing at 1.6 / 4.0 / 6.4 s: each meets a shield (4★: renewed every 2 s)
-    for (const k of [0, 1, 2]) expect(melee[k]!.hits[0]!.amount).toBeCloseTo(full * (1 - cut), 1);
-    // 1★: a 40% cut, back every 5 s: the 4.0 s swing lands whole
-    const one = at(1)(fm('a', 'cleaving-strike'));
-    expect(one[0]!.hits[0]!.amount).toBeCloseTo(full * (1 - starValue('Evasive cut', 1)), 1);
-    expect(one[1]!.hits[0]!.amount).toBeCloseTo(full, 1);
-    // a fast striker spends the shield and lands the next hit before the renewal
-    const quick = first(fm('a', 'quick-strikes')), qfull = fm('a', 'quick-strikes').hit;
-    expect(quick.some(a => Math.abs(a.hits[0]!.amount - qfull) < 0.2)).toBe(true);
-    expect(melee.some(a => a.hits[0]!.tags.some(t => t.startsWith('evasive')))).toBe(true);
-    for (const a of first(fm('a', 'quick-shots'))) expect(a.hits[0]!.amount).toBeCloseTo(Math.round(fm('a', 'quick-shots').hit * 10) / 10, 1); // shown to a tenth (29.25 → 29.3)
-    // Accurate makes a plain hit sure
-    for (const a of first(fm('a', 'cleaving-strike', { mods: [{ mod: 'Accurate' }] }))) expect(a.hits[0]!.amount).toBeCloseTo(full, 1);
+  it('no dodging (D-1103 point 108): every hit lands whole, Melee and Ranged alike, Accurate or not (Evasive is gone with its mod, R99)', () => {
+    const first = (m: FightMerc) => acts(run(fin([m], [foe('x', 1e6, 0.01)], { upTo: 9 })).events, 'a');
+    for (const m of [fm('a', 'cleaving-strike'), fm('a', 'quick-strikes'), fm('a', 'cleaving-strike', { mods: [{ mod: 'Accurate' }] })])
+      for (const x of first(m)) { expect(x.hits[0]!.amount).toBeCloseTo(m.hit, 1); expect(x.hits[0]!.tags.some(t => t.startsWith('evasive'))).toBe(false); }
+    for (const x of first(fm('a', 'quick-shots'))) expect(x.hits[0]!.amount).toBeCloseTo(Math.round(fm('a', 'quick-shots').hit * 10) / 10, 1); // shown to a tenth (29.25 → 29.3)
   });
 
-  it('D-1001: Thorns hurts Melee and Ranged hitters on each foe they hit, Mirrored the Magic and Spirit ones; Warded never; both by star', () => {
-    const reflect = (m: FightMerc, mod: 'Thorns' | 'Mirrored', star = 1) => acts(run(fin([m], [foe('x', 1e6, 5), foe('y', 1e6, 5)], { mods: [mod], stars: { [mod]: star }, upTo: 10 })).events, 'a')
+  it('R99: Thorns hurts Melee and Ranged hitters on each foe they hit, Mirrored the Magic and Spirit ones, ¾ of that foe\'s hit (no stars); Warded never', () => {
+    const reflect = (m: FightMerc, mod: 'Thorns' | 'Mirrored') => acts(run(fin([m], [foe('x', 1e6, 5), foe('y', 1e6, 5)], { mods: [mod], upTo: 10 })).events, 'a')
       .flatMap(a => a.hits.filter(h => h.tags.includes('thorns')));
     const melee = reflect(fm('a', 'guarded-strike', { hp: 1e6, maxHp: 1e6 }), 'Thorns');
     expect(melee.length).toBeGreaterThan(0);
-    expect(melee[0]!.amount).toBeCloseTo(starValue('Thorns', 1) * 5 * (1 - P.fight.moves['guarded-strike']!.tough!), 2);
-    expect(reflect(fm('a', 'guarded-strike', { hp: 1e6, maxHp: 1e6 }), 'Thorns', 3)[0]!.amount).toBeCloseTo(starValue('Thorns', 3) * 5 * (1 - P.fight.moves['guarded-strike']!.tough!), 2);
+    expect(P.fight.counter.reflect).toBe(0.75);
+    expect(melee[0]!.amount).toBeCloseTo(0.75 * 5 * (1 - P.fight.moves['guarded-strike']!.tough!), 1); // shown to a tenth
     expect(reflect(fm('a', 'cleaving-strike', { hp: 1e6, maxHp: 1e6 }), 'Thorns').length).toBe(2 * reflect(fm('a', 'guarded-strike', { hp: 1e6, maxHp: 1e6 }), 'Thorns').length); // the cleave touches the next foe too
     expect(reflect(fm('a', 'quick-shots', { hp: 1e6, maxHp: 1e6 }), 'Thorns').length).toBeGreaterThan(0); // D-1001: Ranged hits are reflected now
     for (const m of ['blast', 'mending-strike']) expect(reflect(fm('a', m), 'Thorns'), m).toEqual([]);
@@ -364,9 +351,9 @@ describe('D-0294, D-0561 item 4: mods on the one attack', () => {
     expect(acts(run(fin([heavy], [foe('x', 1e6, 0.01)], { upTo: 5 })).events, heavy.id)[0]!.hits[0]!.amount).toBeCloseTo(plain.hit * (1 + P.fight.mods.heavyDmg), 1);
   });
 
-  it('Cleaving sends 10% of the hit to every foe the attack missed (never cut by Evasive); Wounding stops healing', () => {
+  it('Cleaving sends 10% of the hit to every foe the attack missed; Wounding stops healing', () => {
     const m = fm('a', 'guarded-strike', { mods: [{ mod: 'Cleaving' }] });
-    const a = acts(run(fin([m], [foe('x', 1e6, 0.01), foe('y', 1e6, 0.01), foe('z', 1e6, 0.01)], { mods: ['Evasive'], upTo: 3 })).events, 'a')[0]!;
+    const a = acts(run(fin([m], [foe('x', 1e6, 0.01), foe('y', 1e6, 0.01), foe('z', 1e6, 0.01)], { upTo: 3 })).events, 'a')[0]!;
     expect(a.hits.map(h => h.to)).toEqual(['x', 'y', 'z']);
     for (const h of a.hits.slice(1)) expect(h.amount).toBeCloseTo(m.hit * P.fight.mods.cleaving, 1);
     const w = run(fin([fm('a', 'quick-strikes', { mods: [{ mod: 'Wounding' }], hit: 30000 })], [foe('x', 1e6, 0.01)], { mods: ['Regenerating'], upTo: 9 }));
@@ -432,7 +419,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
   });
 
   it('the text UI logs each action as one line with its reason tags; quiet runs draw no events but the end and play the same', () => {
-    const i = fin([fm('a', 'cleaving-strike', { crit: 0.5, damageTaken: 0.8 }), fm('b', 'quick-shots')], [foe('x', 600, 2), foe('y', 600, 2)], { mods: ['Thorns', 'Evasive'], weak: 'Physical' });
+    const i = fin([fm('a', 'cleaving-strike', { crit: 0.5, damageTaken: 0.8 }), fm('b', 'quick-shots')], [foe('x', 600, 2), foe('y', 600, 2)], { mods: ['Thorns'], weak: 'Physical' });
     const r = run(i), q = runFight(i, seedRng(1), { quiet: true });
     expect(q.events.map(e => e.t)).toEqual(['fightEnd']);
     expect(q.mercs).toEqual(r.mercs);
@@ -440,7 +427,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
     const lines = acts(r.events).map(a => eventLine(a));
     for (const l of lines) { expect(l).toMatch(/^\d+\.\ds /); expect(l.split('\n')).toHaveLength(1); }
     const all = lines.join('\n');
-    for (const tag of ['thorns', 'evasive', 'weak to Physical', 'cleave', 'guarded', 'crit']) expect(all, tag).toContain(tag);
+    for (const tag of ['thorns', 'weak to Physical', 'cleave', 'guarded', 'crit']) expect(all, tag).toContain(tag);
   });
 
   it('a merc at 0 HP leaves the fight downed; every merc out is a wipe', () => {
@@ -455,10 +442,9 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
 describe('combat.md: foes and battle mods', () => {
   const boards = (): Quest[] => Array.from({ length: 40 }, (_, i) => hardGame(100 + i).quest.board).flat(); // D-0804: the hard quest on (its Immune, its three fights)
 
-  it('C17, E-0387 section 4: every fight holds 2-4 foes; no mod moves the count (Swarm and Single target are not dealt)', () => {
+  it('C17, E-0387 section 4: every fight holds 2-4 foes; no mod moves the count (R99: the counter mods only, Swarm and Single target gone)', () => {
     for (const q of boards()) {
-      expect(q.mods).not.toContain('Swarm');
-      expect(q.mods).not.toContain('Single target');
+      expect(q.mods.length).toBe(P.quest.modsPerQuest[q.difficulty]);
       q.nodes.forEach((n, i) => {
         if (n.kind !== 'fight') return;
         expect(makeFoes(q, i).length).toBe(n.foes);
@@ -515,16 +501,14 @@ describe('combat.md: foes and battle mods', () => {
 describe('D-0561 item 9: the matchup chips', () => {
   const q = (o: Partial<Quest>): Pick<Quest, 'mods' | 'weak' | 'resist' | 'immune' | 'difficulty'> => ({ mods: [], weak: null, resist: null, immune: false, difficulty: 'medium', ...o });
   const chips = (move: string, qq: ReturnType<typeof q>, o: Partial<FightMerc> = {}) => matchups(fm('a', move, o), qq).map(c => `${c.good ? '+' : '-'}${c.trait}`);
-  it('read the fight\'s own rules: Magic on Swarm, Ranged on Evasive, Melee and Ranged hurt by Thorns, Magic by Mirrored, types on Weak and Resist (D-1001)', () => {
-    expect(chips('blast', q({ mods: ['Swarm'] }))).toEqual(['+Swarm']);
-    expect(chips('blast', q({ mods: ['Single target'] }))).toEqual(['-Single target']);
-    expect(chips('blast', q({ mods: ['Evasive'] }))).toEqual(['-Evasive']);
-    expect(chips('quick-shots', q({ mods: ['Evasive', 'Thorns'] }))).toEqual(['+Evasive', '-Thorns']);
+  it('read the fight\'s own rules: Melee and Ranged hurt by Thorns and Ethereal, Magic by Mirrored, healers on Vampiric and touched foes, types on Weak and Resist (R99)', () => {
+    expect(chips('quick-shots', q({ mods: ['Thorns'] }))).toEqual(['-Thorns']);
     expect(chips('blast', q({ mods: ['Thorns'] }))).toEqual(['+Thorns']);
     expect(chips('blast', q({ mods: ['Mirrored'] }))).toEqual(['-Mirrored']);
     expect(chips('guarded-strike', q({ mods: ['Ethereal'] }))).toEqual(['-Ethereal']);
-    expect(chips('blast', q({ mods: ['Swarm'] }), { type: 'Fire' })).toEqual(['+Swarm']);
-    expect(chips('guarded-strike', q({ mods: ['Swarm'] }))).toEqual(['-Swarm']);
+    expect(chips('blast', q({ mods: ['Ethereal'] }))).toEqual(['+Ethereal']);
+    expect(chips('mending-strike', q({ mods: ['Fire-touched'] }))).toEqual(['+Fire-touched']);
+    expect(chips('guarded-strike', q({ mods: ['Iron-skinned'] }))).toEqual([]);
     expect(chips('guarded-strike', q({ mods: ['Thorns'] }))).toEqual(['-Thorns']);
     expect(chips('guarded-strike', q({ mods: ['Thorns'] }), { mods: [{ mod: 'Warded' }] })).toEqual(['+Thorns']);
     expect(chips('withering-blast', q({ mods: ['Regenerating'] }))).toEqual(['+Regenerating']);
@@ -532,7 +516,8 @@ describe('D-0561 item 9: the matchup chips', () => {
     expect(chips('blast', q({ weak: 'Frost', resist: 'Chaos' }), { type: 'Chaos' })).toEqual(['-Resists Dark']);
     expect(chips('mending-strike', q({ difficulty: 'hard', weak: 'Physical', resist: 'Fire' }))).toEqual(['+Long quest']);
     expect(chips('guarded-strike', q({}))).toEqual([]);
-    expect(traitWants(q({ mods: ['Swarm', 'Evasive'], weak: 'Chaos', resist: 'Fire' })).map(w => w.trait)).toEqual(['Swarm', 'Evasive', 'Weak to Dark', 'Resists Fire']);
+    expect(traitWants(q({ mods: ['Thorns'], weak: 'Chaos', resist: 'Fire' })).map(w => w.trait)).toEqual(['Thorns', 'Weak to Dark', 'Resists Fire']);
+    expect(traitWants(q({ mods: ['Thorns'] }))[0]!.wants).toContain('Coating: Corrosive (Melee) answers it'); // R99: the card names the counter
   });
 });
 
@@ -684,7 +669,7 @@ describe('Power and the estimate', () => {
   });
 
   it('runs cheaply: 1,000 three-merc fights well under a few seconds', () => {
-    const i = fin([fm('a', 'quick-strikes'), fm('b', 'double-shot'), fm('c', 'soothing-strike')], [foe('x', 600, 3), foe('y', 600, 3), foe('z', 600, 3), foe('w', 600, 3), foe('v', 600, 3)], { mods: ['Evasive', 'Regenerating'] });
+    const i = fin([fm('a', 'quick-strikes'), fm('b', 'double-shot'), fm('c', 'soothing-strike')], [foe('x', 600, 3), foe('y', 600, 3), foe('z', 600, 3), foe('w', 600, 3), foe('v', 600, 3)], { mods: ['Regenerating'] });
     const t0 = performance.now();
     for (let k = 0; k < 1000; k++) runFight(i, seedRng(k), { quiet: true });
     expect(performance.now() - t0).toBeLessThan(5000);

@@ -650,8 +650,8 @@ export const P = {
     worldPerRung: 0.072, // balance-numbers.md "misc": the game's rungs spread over its levels; was 0.071
     worldClampDown: 0, // balance-numbers.md "quests": the budget is read at the squad's level, never under it; was 1
     worldClampUp: 1,
-    // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
-    levelOffset: { easy: -1, medium: 0, hard: 1, nightmare: 1 } as Record<string, number>, // D-0804: the nightmare at hard's offset, on the world level of the week it was dealt (never eased, D-0750); its foe budget makes it harder
+    // R88 (D-1103 point 51, the designer: "drop level offset"; E-0387 build spec section 9): every card at the world level (the squad's); the
+    // difficulty lives in the foe generator and the pack (R93). Was levelOffset { easy −1, medium 0, hard +1, nightmare +1 } (D-0520, D-0804)
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds); D-0428: a
@@ -660,10 +660,12 @@ export const P = {
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
     unknownKinds: { recruit: 16.44, captive: 8.13, material: 75.44 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 16.23, captive: 8.15, material: 75.62 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
-    modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
-    // D-1000, D-1006 (Claude's reading of "half a star of spread"): each starred mod's star on a card (and its Resist's), drawn evenly
-    // from its difficulty's list: easy 1★, medium 1 to 1½★, hard 3★ and nightmare 4★ with half a star either way. D-1000: Immune folds
-    // into Resist's top stars (no Immune roll)
+    // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
+    // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
+    modsPerQuest: { easy: 0, medium: 0, hard: 1, nightmare: 1 } as Record<string, number>,
+    // D-1000, D-1006 (Claude's reading of "half a star of spread"): the enemy type's Resist star on a card (the one star left: R99, the counter
+    // mods have none), drawn evenly from its difficulty's list: easy 1★, medium 1 to 1½★, hard 3★ and nightmare 4★ with half a star either
+    // way. D-1000: Immune folds into Resist's top stars (no Immune roll)
     modStar: { easy: [1], medium: [1, 1.5], hard: [2.5, 3, 3.5], nightmare: [3.5, 4, 4.5] } as Record<string, number[]>,
     // D-0324: checks ignore the skill's stars; the skill's attribute counts through the D-0325 level (roster.skillAttr).
     // quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (that level ÷ quest
@@ -682,10 +684,7 @@ export const P = {
     checkFailChance: 0.15,   // sketch: the fail outcome is "the quest fails" this often; D-1103 point 154 (R101): a deterrent only, on hard and nightmare only
     chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
     traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
-    modDeal: 4,              // D-0310: the battle mods come from an even-threat deal of about 4 (the boss is in every quest's last fight)
-    // mods that never share a quest: Swarm / Single target set the foe count (D-0295); E-0039 r5: Regenerating with Single target
-    // or Evasive stalls any squad without a Wounding answer (hard read 0% or ~100% by its mods more than its level, playtest 4)
-    modApart: [['Swarm', 'Single target'], ['Regenerating', 'Single target'], ['Regenerating', 'Evasive']] as [string, string][],
+    modDeal: 4,              // D-0310: the T3 counter mod is picked (by the card call) from an even deal of about 4
     // quests.md Open details "Check skills" (E-0039 r5, Claude's reading), D-1103 point 155 (R101: the engine picks the prize, then the node,
     // then the skill by this lean): a check takes a skill the board's own squad (the strongest of the card's size) answers, at random among
     // them, else one someone on the roster answers (bring a specialist), else any of the node's (playtest 4: ~3 in 4 checks asked a skill
@@ -731,8 +730,10 @@ innRows: [
     // D-0575 (fights at two thirds of their length): 45 / 60 s → 30 / 40 s and 6% → 9% a second (the stall past it ends in two thirds
     // of the time too); the hard stop is a safety, kept
     clockAt: 30, clockBoss: 40, clockRate: 0.09, hardStop: 240,
-    formSpread: 0.3,         // E-0043 r8b (combat.md Open details "Form"): the sd of the log of a fight's foe-hit factor (log-uniform);
-                             //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
+    // R88 / R95 ("a winnable quest is won for sure", no in-fight luck budgeted; D-1103 point 82: "80% of that quests have 100% chance, the
+    // other 20% has 0% chance"; E-0387 build spec section 9): 0, every fight at its derived strength (crits stay). Was 0.3 (E-0043 r8b, the
+    // sd of the log of a fight's foe-hit factor, log-uniform, to spread the odds); tests that set it keep doing so
+    formSpread: 0,
     // D-0575: the opening keeps its share of the shorter fight: a merc's first attack comes after its cooldown × this (was one
     // full cooldown: a Magic merc's first cast at 5 s of a 13.6 s fight), a foe's within its timer × this (was within one timer)
     opening: 2 / 3,
@@ -740,21 +741,20 @@ innRows: [
     critMult: 2,
     noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves); D-0575 kept: it bridges
                              //   the gap between a merc's hits and cooldowns stay (Withering Blast's 6 s at 4 s: Magic on Regenerating 24% → 16%)
-    // D-1000, D-1001, D-1003: every starred mod's bite at 1★ to 5★ (a half star reads halfway, starAt); the star is on the card (Quest.stars).
-    // Regenerating: a foe heals this share of its max HP a second (was a flat 9%). Vampiric: a foe heals this share of the damage its hit
-    // deals. Evasive: the next hit on a foe cut by `cut`, back every `every` s (was 90% every 2.5 s). Thorns: a Melee or Ranged hit on a foe
-    // hurts its attacker this share of the foe's hit (was 1, Melee only); Mirrored: the same for Magic and Spirit hits. Volatile: a slain
-    // foe bursts on the front merc for this share of its max HP. Ethereal: physical damage taken cut by this share. Venomous: a foe's hit
-    // poisons the merc for this share of its max HP a second (P.fight.venomSeconds). Ambush: the squad at half speed for the first s.
-    // Swarm: its first foe is a Guardian with this many times a normal foe's HP (the other four as before). Resist: the resisted
-    // element's damage x this (D-1000: Immune folds into the top stars).
-    modStars: {
-      Regenerating: [0.05, 0.1, 0.2, 0.4, 0.8], Vampiric: [0.1, 0.2, 0.4, 0.8, 1.6],
-      'Evasive cut': [0.4, 0.6, 0.8, 0.9, 0.95], 'Evasive every': [5, 4, 3, 2, 1],
-      Thorns: [0.5, 1, 2, 4, 8], Mirrored: [0.5, 1, 2, 4, 8], Volatile: [0.1, 0.2, 0.4, 0.8, 1.6], Ethereal: [0.3, 0.5, 0.7, 0.85, 0.95],
-      Venomous: [0.02, 0.04, 0.08, 0.16, 0.32], Ambush: [3, 5, 8, 12, 20], Swarm: [2, 3, 5, 8, 12], Resist: [0.7, 0.5, 0.3, 0.1, 0.01],
-    } as Record<string, number[]>,
-    venomSeconds: 3,         // D-1001 (Claude's): a Venomous foe's poison on a merc lasts this long after its last hit (a foe's timer)
+    // D-1000: the enemy type's Resist at 1★ to 5★ (a half star reads halfway, starAt; the star on the card, Quest.stars): the resisted
+    // element's damage x this (Immune folds into the top stars). R99: the counter mods have no stars (their tables are gone: P.fight.counter)
+    modStars: { Resist: [0.7, 0.5, 0.3, 0.1, 0.01] } as Record<string, number[]>,
+    // R99, Enemy Mods section 4 (each set to the danger budget, T3 as if the squad needed +50% Effectiveness, on the reference fight):
+    //   regen: Regenerating, each foe heals by itself this × the squad's mean merc damage a second, every second (the designer: "each one
+    //     independently, from the merc's DPS"; 100%, the reference fight's: three mercs on the front foe take 3, it heals 1)
+    //   vampDiv: Vampiric, the damage the foes deal heals the most hurt foe (1 + E) ÷ this of it (E the balanced squad's combat Effectiveness, R93)
+    //   reflect: Thorns (a Melee or Ranged hit) and Mirrored (a Magic or Spirit hit) hurt the attacker this × that foe's hit (priced on two
+    //     mercs of three, from the designer's Ethereal)
+    //   ethereal: the foes take this × Melee and Ranged damage (the designer: "halve it")
+    //   touched: Fire-, Frost-, Storm-touched: the foes' damage is that element, × this (the designer's example, point 76)
+    //   skin: Iron-, Hex-, Radiant-skinned: each foe takes this × all damage until a bomb of its element hits it (the danger budget, × 1.5)
+    //   Ambush: the squad at half speed (ambushSpeed) for the first P.foes.length.normal s of each fight, .boss in the boss fight (R90's 10 / 20 s)
+    counter: { regen: 1, vampDiv: 3, reflect: 0.75, ethereal: 0.5, touched: 1.5, skin: 2 / 3 },
     ambushSpeed: 0.5,        // D-1001: "mercs 1/2 slower for the first x seconds"
     typeWeak: 2,             // D-1000: Weakness is a flat x2 (was 1.5); Resist reads its star (modStars.Resist)
     // E-0387: the foe table's scales, the foe timers and the boss's shares are gone (fight/foes.ts derives every foe)
@@ -876,7 +876,7 @@ innRows: [
     // D-0582: refit at foe hits 3.0 with D-0583's place passive in the estimate (it read 0.98 to 1.05; now 0.99 to 1)
     estimateCal: {
       'squad 1': [1.15, 1.17], 'squad 2': [1.09, 1.15], 'squad 3': [1.1, 1.41],
-      Swarm: [0.97, 0.93], 'Single target': [0.99, 1.03], Evasive: [1.07, 0.96], Thorns: [1, 0.91], Regenerating: [1.07, 0.98],
+      Thorns: [1, 0.91], Regenerating: [1.07, 0.98], // E-0387 Build 3: Swarm, Single target and Evasive gone with their mods
     } as Record<string, [number, number]>,
     // E-0387 build spec section 1 (R91, R94): a merc in a fight: max HP = wpHp × base WP at its working level (× CON, attrHp); damage a
     // second = wpDps × base WP at its ability level (× Tall/Short, × its room relic's Effectiveness). Replace the level table's mercHp / mercDps.
@@ -1037,25 +1037,24 @@ innRows: [
     tierStep: 0.1, // balance-numbers.md "effectiveness": the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)
     // D-1019, D-1035: an item's upkeep is its tier's share of a merc's WP on the quest (P.quest.itemWp) in its good's value, x 1/E; a two-good item splits it half and half
     easySlots: true,         // D-1001: easy quests may carry items (nothing forbids it; they are easy, so the player rarely bothers)
-    bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
-    whetstone: 0.25,         // D-0983: +25% damage all quest
-    jack: 0.25,              // D-0983: +25% max HP all quest
+    // R93 (E-0387, derived: the fight rests on HP × damage, so +10% of either is +10%, read at medium, the pack's difficulty, 2 fights):
+    bandages: 0.1,           //   +10% of max HP over the quest, this ÷ (fights − 1) more at each between-fight heal (on top of P.fight.healAfterFight); was 20% each
+    whetstone: 0.1,          //   +10% damage all quest (was 25%)
+    jack: 0.1,               //   +10% max HP all quest (was 25%)
     map: 0.1,                // D-1103 (E-0387 build spec section 7, the T1 / T2 rule at +10%): its carrier checks at effective level × (1 + this); was +30% on the odds (D-0982)
-    draughtBelow: 0.5, draughtHeal: 0.5, // D-0982: once a quest, below 50% HP, heals 50% of max HP
-    saltsHp: 0.3,            // the artifact: once a quest, at 0 HP it stands up at 30% HP and takes no injury
-    // D-0983: a Bomb or a Scroll adds about 20% to its carrier's damage. Each fires every `cd` s (its first at cd x P.fight.opening);
-    // a hit = share x the carrier's damage a second on one target (hit / cooldown) x cd. Bombs and Explosion hit every foe (perFoe each,
-    // so a swarm pays most: Ranged single-target at 3 foes about +24%); Arcana hits the strongest foe (the boss) for `arcana`
-    itemCd: 6, bombPerFoe: 0.08, explosionPerFoe: 0.2, arcana: 0.6,
-    // D-1001 (Claude's numbers, to the balancer): a Melee poison's debuff on the foe its carrier hits: `poisonDps` x the carrier's hit a
-    // second in the poison's element, for `poisonSeconds` after the last hit (refreshed by each hit), and that foe's mod off meanwhile
-    poisonDps: 0.2, poisonSeconds: 5,
-    // D-1003: the Spirit blessings, quest-wide for the whole squad (even with the carrier down): Withering rite +10% max HP, Purifying
-    // incense +20% Melee and Ranged damage, Vigil charm +10% attack speed, Null ward +20% Magic and Spirit damage
-    blessHp: 0.1, blessPhysical: 0.2, blessSpeed: 0.1, blessMagic: 0.2,
-    // D-0982: the elite mods, [full, softened]: Undying rises at this share of max HP; Ironclad takes this share less damage; Frenzied
-    // attacks this many times as fast; Herculean hits this many times as hard
-    elite: { Undying: [1, 0.3], Ironclad: [0.6, 0.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,
+    draughtBelow: 0.5, draughtHeal: 0.1, // R93: once a quest, below 50% HP, heals 10% of max HP (was 50%)
+    saltsHp: 0.1,            // R93: once a quest, at 0 HP it stands up at 10% HP and takes no injury (was 30%)
+    // R99 (Enemy Mods sections 3-5): the counters, squad-wide, all quest, carrier down or not, only on a quest with their mod.
+    //   t3Gain: a T3 counter disables its mod and the squad deals this much more to the foes with it (point 122: "t3 20%")
+    //   ward: a ward scroll: the squad takes this × its touched element (point 126: 1.5 × 5/9 = 1 ÷ 1.2, worth +20%; no t3Gain)
+    //   bomb: its first throw opens each fight and breaks every foe's skin; then a throw every bombEvery s hits every foe for bombShare ×
+    //     the squad's damage a second × bombEvery (a whole number), × bombSkin on a broken skin of its element (5% × 2 all-target × 2 = 20%; no t3Gain)
+    //   t4Gain: a T4 counter mitigates its mod and the squad deals this much more to the foes with it (R99: 1.3 ÷ 1.69 = 1 ÷ 1.3, worth +30%)
+    t3Gain: 0.2, ward: 5 / 9, bombShare: 0.05, bombEvery: 2, bombSkin: 2, t4Gain: 0.69,
+    // D-0982, Enemy Mods section 5 (point 129): the elite mods, [left on, mitigated]: Undying rises at this share of max HP; Ironclad takes
+    // this share of every hit (½, mitigated 1 ÷ 1.3; was 60% less, 30% softened); Frenzied attacks this many times as fast; Herculean hits
+    // this many times as hard (today's softeners' 30%)
+    elite: { Undying: [1, 0.3], Ironclad: [0.5, 1 / 1.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,
   },
 
   // ------------------------------------------------------------ AI (stage 6)

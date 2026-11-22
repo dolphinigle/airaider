@@ -8,7 +8,7 @@ speaker: the id of the merc who speaks (the examples show names). Each bubble is
 In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
 
 Examples from another quest:
-n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+n2 (Locked chest, a Roguery check): Umber tried it and failed: the prize is lost, the quest goes on. Umber: Blasted lock. Sorry.
 Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
 
 === user
@@ -16,9 +16,8 @@ Quest: Hunt in the sunken chapel. Slimes gather near the sunken chapel.
 Place: the sunken chapel. Foes: Slimes.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n1 (Leadership check): Ines tried it and failed: less reward, the quest goes on.
-n2 (fight with Elite Slime Balanced Fighter, Slime Heavyweight): won; Ines was left badly hurt.
-End: the quest was done; brought home part of the purse.
+n2 (fight with Elite Slime Thrower, Slime Support Mage): won.
+End: the quest was done; brought home the full purse.
 Home talk, m1: what they want back at the fort.
 
 === schema
@@ -26,44 +25,10 @@ Home talk, m1: what they want back at the fort.
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "n1",
   "n2",
   "reward"
  ],
  "properties": {
-  "n1": {
-   "type": "object",
-   "additionalProperties": false,
-   "required": [
-    "after"
-   ],
-   "properties": {
-    "after": {
-     "type": "array",
-     "items": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-       "speaker",
-       "text"
-      ],
-      "properties": {
-       "speaker": {
-        "type": "string",
-        "enum": [
-         "m1"
-        ]
-       },
-       "text": {
-        "type": "string"
-       }
-      }
-     },
-     "minItems": 1,
-     "maxItems": 1
-    }
-   }
-  },
   "n2": {
    "type": "object",
    "additionalProperties": false,

@@ -63,7 +63,7 @@ describe('D-0804: the standing nightmare', () => {
     const b = makeBoard(s), n = b.find(q => q.difficulty === 'nightmare')!, h = b.find(q => q.difficulty === 'hard')!;
     expect(b.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
     const world = worldLevel(s, squadSize(s));
-    expect(n.level).toBe(Math.max(1, world + P.quest.levelOffset.nightmare!));
+    expect(n.level).toBe(Math.max(1, world)); // R88: no level offset
     expect(n.eased).toBeUndefined();
     expect(h.eased).toBe(world - Math.max(1, world - 2));
     const within = (k: number, [lo, hi]: [number, number]): void => { expect(k).toBeGreaterThanOrEqual(lo); expect(k).toBeLessThanOrEqual(hi); };

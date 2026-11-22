@@ -83,7 +83,7 @@ export function questRequest(s: GameState, q: Quest): void {
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: 0 }, // D-1103 point 155: the engine picks the checks' skills; the card narrates
     pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
-    goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS),
+    goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, foes: q.foeNames,
       boss: q.bossName, ...(q.family === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
@@ -323,12 +323,11 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
   };
   switch (req.kind) {
     case 'quest': {
-      const mods = pickN(out.mods, req.mods.deal, req.mods.n);
-      f('mods', mods && !(mods.includes('Swarm') && mods.includes('Single target')) ? mods : null); // they set the foe count (D-0310)
+      if (req.mods.n) f('mods', pickN(out.mods, req.mods.deal, req.mods.n)); // R99: hard and nightmare pick their one counter mod; easy and medium none
       if (req.checks.n) f('checks', pickN(out.checks, req.checks.deal, req.checks.n));
       if (req.pairs) f('pair', pickOne(out.pair, req.pairs));
       each('foes', req.foes, x => nameOf(x, 24, 3));
-      f('boss', nameOf(out.boss, 28, 3));
+      if (req.boss !== false) f('boss', nameOf(out.boss, 28, 3)); // E-0387 section 9: easy asks no boss name
       f('title', line(out.title, 40, { min: 3 }));
       f('hook', line(out.hook, 160, { min: 10 }));
       if (req.drops.length) each('drops', req.drops.length, x => line(x, 70, { min: 4 })?.replace(/\.$/, '').replace(/^A /, 'a ') ?? null); // E-0040: a phrase in a list
@@ -481,7 +480,7 @@ function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>
 function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[], ok: Record<string, unknown>, picks: boolean, quiet: boolean, ev: GameEvent[]): void {
   if (!q.deal) return;
   if (picks) {
-    if (ok.mods) q.mods = ok.mods as BattleMod[]; // E-0387: no mod moves the foe count (Swarm and Single target are not dealt)
+    if (ok.mods) q.mods = ok.mods as BattleMod[]; // R99: the counter mod the card call picked from the deal
     if (typeof ok.pair === 'string' && req.pairs) {
       const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
       [q.weak, q.resist] = p ?? [null, null];

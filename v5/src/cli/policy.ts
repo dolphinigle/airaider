@@ -2064,22 +2064,14 @@ const itemGoods = (s: GameState): Set<string> => memo(ITEM_GOODS, s, () => {
 });
 
 /**
- * The items worth trying on a merc for this card: what it can carry, less the ones the card gives no use. D-1001, D-1003: a poison or
- * a blessing only for a mod on the card (Purifying incense also for its damage when Melee or Ranged squadmates go), the bomb of the
- * card's Weak (else one the foes do not resist), a softener for its elite mod, the Map with a check on the line.
+ * The items worth trying on a merc for this card: what it can carry, less the ones the card gives no use. R99: a T3 counter (coating,
+ * charm, ward scroll, bomb) only for its mod on the card (it does nothing elsewhere), a T4 item for its elite mod, the Map with a check on the line.
  */
-function itemTries(s: GameState, q: GameState['quest']['board'][number], m: Merc, squad: string[]): BattleItemDef[] {
+function itemTries(s: GameState, q: GameState['quest']['board'][number], m: Merc, _squad: string[]): BattleItemDef[] {
   const out: BattleItemDef[] = [], mods = new Set(q.mods as string[]);
-  const mates = squad.filter(id => id !== m.id).map(id => s.roster.mercs.find(x => x.id === id)?.battle[0]?.skill);
-  let bomb = false;
   for (const d of unlockedItems(s)) {
     if (!canCarry(m, d)) continue;
-    if (d.effect === 'bomb') { // the bomb of the card's Weak; else one bomb the foes do not resist
-      if (q.weak === d.type || (!bomb && !BATTLE_ITEMS.some(x => x.effect === 'bomb' && x.type === q.weak) && d.type !== q.resist)) { out.push(d); bomb = true; }
-      continue;
-    }
-    if (d.effect === 'poison' && !mods.has(d.mod!)) continue;
-    if (d.effect === 'blessing' && !mods.has(d.mod!) && !(d.id === 'purifying' && mates.some(c => c === 'Melee' || c === 'Ranged'))) continue;
+    if (d.mod && !mods.has(d.mod)) continue;
     if (d.effect === 'soften' && q.elite !== d.elite) continue;
     if (d.effect === 'map' && !q.nodes.some(x => x.kind === 'check')) continue;
     out.push(d);

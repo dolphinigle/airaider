@@ -1,15 +1,18 @@
-// D-1000 to D-1006: the quest mods' stars, the new mods, the Swarm's Guardian, the Melee poisons, the Spirit blessings, the item tags on
-// the quest screen, the War Room ladder, easy cards' slots and the run's tally (the Quest Rework artifact v18, sections 2, 7 and 8).
+// R99 (Enemy Mods sections 3-6, D-1103 points 121-134; E-0387 build spec section 8): the quest mods are the counter mods only, on every
+// foe, no stars: hard one T3, nightmare one T3 and one T4, easy and medium none. Each bites at its fixed number left on; its counter
+// (squad-wide, all quest, carrier down or not, only on a quest with its mod) disables a T3 and the squad deals +20% (the ward scroll cuts
+// its element instead, the bomb breaks the skin and hits every foe), a T4 is mitigated to × 1.3 and the squad deals +69%. Also: the item
+// tags on the quest screen, the War Room ladder, easy cards' slots and the run's tally.
 import { describe, expect, it } from 'vitest';
 import { P, itemLabel, newGame, rarityWord } from '../src/engine/index';
 import type { FightInput, FightMerc, FightResult, Foe, GameState, Quest } from '../src/engine/types';
 import { runFight } from '../src/engine/fight/sim';
-import { blessingsOf, fightLine, makeFoes, modChips, questMaxHp, starValue } from '../src/engine/fight';
+import { balancedMerc, effectiveness, modChips, starValue } from '../src/engine/fight';
 import { makeBoard, weeklyDiffs } from '../src/engine/quest/board';
 import { answers } from '../src/engine/quest/items';
 import { makeBuilding } from '../src/engine/base';
 import { seedRng } from '../src/engine/rng';
-import { BATTLE_ITEMS, STARRED_MODS } from '../src/engine/data';
+import { BATTLE_ITEMS, BATTLE_MODS, ELITE_MODS, MOD_ANSWERS, STARRED_MODS } from '../src/engine/data';
 import { tallyLine } from '../src/cli/screens/quest';
 import { hardGame, mediumGame, openHard, openMedium, openNightmare } from './unlock-helpers';
 
@@ -20,193 +23,155 @@ const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 500,
 const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [merc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, ...o });
 const run = (o: Partial<FightInput>, seed = 3): FightResult => runFight(fight(o), seedRng(seed));
 const healOf = (r: FightResult, id = 'f'): number => r.events.filter(e => e.t === 'heal' && e.unit === id).reduce((a, e) => a + (e.t === 'heal' ? e.amount : 0), 0);
-const hurtOf = (r: FightResult, id: string, cause?: RegExp): number => r.events.filter(e => e.t === 'hurt' && e.unit === id && (!cause || cause.test(e.cause))).reduce((a, e) => a + (e.t === 'hurt' ? e.amount : 0), 0);
-const firstHitOn = (r: FightResult, by: string, on: string) => r.events.flatMap(e => (e.t === 'act' && e.unit === by ? e.hits.filter(h => h.to === on) : []))[0];
+const hitsBy = (r: FightResult, by: string, on?: string) => r.events.flatMap(e => (e.t === 'act' && e.unit === by && e.kind !== 'item' ? e.hits.filter(h => (on ? h.to === on : !h.tags.includes('thorns'))) : []));
+const hitsOn = (r: FightResult, id: string) => r.events.flatMap(e => (e.t === 'act' && e.side === 'foe' ? e.hits.filter(h => h.to === id) : []));
+const big = (o: Partial<Foe> = {}): Foe => foe('f', { hp: 1e6, maxHp: 1e6, hit: 0.01, ...o });
+/** A pack carried by somebody not in the fight: the counters are squad-wide, carrier down or not. */
+const away = (item: string): Record<string, string> => ({ elsewhere: item });
 
-describe('D-1000, D-1006: every starred mod has a star by difficulty', () => {
-  it('the per-star tables are the artifact\'s; a half star reads halfway', () => {
-    expect(P.fight.modStars.Regenerating).toEqual([0.05, 0.1, 0.2, 0.4, 0.8]);
-    expect(P.fight.modStars.Resist).toEqual([0.7, 0.5, 0.3, 0.1, 0.01]);
-    expect(P.fight.modStars.Swarm).toEqual([2, 3, 5, 8, 12]);
-    expect(starValue('Regenerating', 1.5)).toBeCloseTo(0.075);
-    expect(starValue('Ambush', 4.5)).toBeCloseTo(16);
-    expect(starValue('Thorns', 9)).toBe(8);
-  });
-  it('easy cards deal 1★, medium 1 to 1½★, hard 2½ to 3½★, nightmare 3½ to 4½★, the Resist too; every dealt starred mod has one', () => {
+describe('R99: the quest mods are the counter mods, on every foe, no stars', () => {
+  it('easy and medium none, hard one T3, nightmare one T3 and one T4; the only star left is the enemy type\'s Resist', () => {
     const seen: Record<string, number[]> = {};
-    for (let k = 0; k < 25; k++) {
-      const s = openNightmare(newGame({ seed: 40 + k }));
-      for (const q of makeBoard(s)) {
+    for (let k = 0; k < 20; k++) {
+      for (const q of makeBoard(openNightmare(newGame({ seed: 40 + k })))) {
+        expect(q.mods.length, q.difficulty).toBe({ easy: 0, medium: 0, hard: 1, nightmare: 1 }[q.difficulty]);
+        for (const m of q.mods) expect(BATTLE_MODS).toContain(m);
+        expect(!!q.elite).toBe(q.difficulty === 'nightmare');
+        if (q.elite) expect(ELITE_MODS).toContain(q.elite);
         for (const [m, st] of Object.entries(q.stars ?? {})) { expect((STARRED_MODS as readonly string[]).includes(m)).toBe(true); (seen[q.difficulty] ??= []).push(st!); }
-        for (const m of q.mods) if (m !== 'Single target' && m !== 'Boss') expect(q.stars?.[m as 'Swarm']).toBeDefined();
-        if (q.resist) expect(q.stars?.Resist).toBeDefined();
-        expect(q.immune).toBe(false); // D-1000: Immune folds into Resist's top stars
       }
     }
+    expect(STARRED_MODS).toEqual(['Resist']);
     expect(new Set(seen.easy)).toEqual(new Set([1]));
-    expect(new Set(seen.medium)).toEqual(new Set([1, 1.5]));
     expect(new Set(seen.hard)).toEqual(new Set([2.5, 3, 3.5]));
-    expect(new Set(seen.nightmare)).toEqual(new Set([3.5, 4, 4.5]));
+    expect(starValue('Resist', 1.5)).toBeCloseTo(0.6);
   });
-  it('the card\'s chips carry each mod\'s star and its bite in words; Single target none', () => {
-    const q = { mods: ['Regenerating', 'Single target'], stars: { Regenerating: 3 } } as Pick<Quest, 'mods' | 'stars'>;
-    expect(modChips(q)).toEqual([{ mod: 'Regenerating', star: 3, text: 'foes heal 20% of their max HP a second' }, { mod: 'Single target', star: null, text: 'one big foe' }]);
+  it('the T3 list: Regenerating, Vampiric, Thorns, Mirrored, Ethereal, Ambush, the three touched and the three skinned; every one has its one counter', () => {
+    expect(BATTLE_MODS).toEqual(['Regenerating', 'Vampiric', 'Thorns', 'Mirrored', 'Ethereal', 'Ambush', 'Fire-touched', 'Frost-touched', 'Storm-touched', 'Iron-skinned', 'Hex-skinned', 'Radiant-skinned']);
+    for (const m of BATTLE_MODS) expect(MOD_ANSWERS[m]!.counters, m).toHaveLength(1);
+    expect(ELITE_MODS.map(e => BATTLE_ITEMS.find(d => d.elite === e)!.id)).toEqual(['turn-undead', 'melting', 'incense', 'smoke']);
   });
-});
-
-describe('D-1000, D-1001: each mod bites by its star', () => {
-  const lazy = merc('a', { hit: 30, cooldown: 3 }); // a slow hitter: the foe lives long enough to show its mod
-  it('Regenerating: foes heal their star\'s share of max HP a second', () => {
-    // 100 damage a second on a 1000 HP foe: 1★ heals 50 a second (won), 3★ 200 (it outheals the squad: the hard stop)
-    const at = (star: number) => run({ mercs: [merc('a', { hit: 100, cooldown: 1, cls: 'Spirit', move: 'mending-strike' })], foes: [foe('f', { hp: 1000, maxHp: 1000, hit: 0.1 })], mods: ['Regenerating'], stars: { Regenerating: star } });
-    expect(at(1).won).toBe(true);
-    expect(at(1).seconds).toBeGreaterThan(run({ mercs: [merc('a', { hit: 100, cooldown: 1, cls: 'Spirit', move: 'mending-strike' })], foes: [foe('f', { hp: 1000, maxHp: 1000, hit: 0.1 })] }).seconds);
-    expect(at(3).outcome).toBe('stall');
-  });
-  it('Vampiric: a foe drinks its star\'s share of the damage its hit deals', () => {
-    const at = (star: number) => healOf(run({ mercs: [lazy], foes: [foe('f', { hp: 4000, maxHp: 4000, hit: 40 })], mods: ['Vampiric'], stars: { Vampiric: star } }));
-    expect(at(1)).toBeGreaterThan(0);
-    expect(at(3)).toBeGreaterThan(at(1) * 3);
-  });
-  it('Volatile: a slain foe bursts on the front merc for its star\'s share of its max HP', () => {
-    const at = (star: number) => hurtOf(run({ mercs: [merc('a', { hit: 600 })], foes: [foe('f', { hp: 500, maxHp: 500, hit: 0 })], mods: ['Volatile'], stars: { Volatile: star } }), 'a', /Volatile/);
-    expect(at(1)).toBeCloseTo(50, 0);
-    expect(at(3)).toBeCloseTo(200, 0);
-  });
-  it('Ethereal: physical damage cut by its star\'s share; elemental damage whole', () => {
-    const hit = (o: Partial<FightMerc>, star: number | null) => firstHitOn(run({ mercs: [merc('a', o)], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })], ...(star ? { mods: ['Ethereal'], stars: { Ethereal: star } } : {}) }), 'a', 'f')!.amount;
-    const whole = hit({}, null);
-    expect(hit({}, 1)).toBeCloseTo(whole * 0.7, 0);
-    expect(hit({}, 3)).toBeCloseTo(whole * 0.3, 0);
-    expect(hit({ type: 'Fire' }, 3)).toBeCloseTo(whole, 1);
-  });
-  it('Venomous: a foe\'s hit poisons the merc for its star\'s share of max HP a second', () => {
-    const tick = (star: number): number => { const e = run({ mercs: [merc('a', { hit: 1 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6, hit: 1 })], mods: ['Venomous'], stars: { Venomous: star } }).events.find(x => x.t === 'hurt' && x.unit === 'a'); return e?.t === 'hurt' ? e.amount : 0; };
-    expect(tick(1)).toBeCloseTo(starValue('Venomous', 1) * 1000, 1);
-    expect(tick(3)).toBeCloseTo(starValue('Venomous', 3) * 1000, 1);
-  });
-  it('Ambush: the squad acts at half speed for its star\'s seconds', () => {
-    const firstAt = (star: number) => run({ mercs: [merc('a', { cooldown: 3 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })], mods: ['Ambush'], stars: { Ambush: star } }).events.find(e => e.t === 'act' && e.unit === 'a')!.at;
-    const plain = run({ mercs: [merc('a', { cooldown: 3 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })] }).events.find(e => e.t === 'act' && e.unit === 'a')!.at;
-    expect(plain).toBeCloseTo(2, 1); // cooldown x the opening
-    expect(firstAt(1)).toBeCloseTo(3.5, 1); // 1★: 3 s at half speed give 1.5 s of the squad's clock; the 2 s first swing comes at 3.5 s
-    expect(firstAt(3)).toBeCloseTo(4, 1);   // 3★: 8 s at half speed: the first swing at 4 s
-    expect(run({ mercs: [merc('a', { cooldown: 3 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })], mods: ['Ambush'], stars: { Ambush: 1 } }).events.filter(e => e.t === 'act' && e.unit === 'a').map(e => e.at).slice(0, 3)).toEqual([3.5, 6.5, 9.5]);
+  it('the card\'s chips carry no star and the bite in whole numbers at the card (Regenerating from the balanced merc, Vampiric (1 + E) ÷ 3)', () => {
+    const q = { mods: ['Regenerating', 'Vampiric'], difficulty: 'hard', level: 16 } as Pick<Quest, 'mods' | 'difficulty' | 'level'>;
+    const [rg, vp] = modChips(q);
+    expect(rg).toMatchObject({ mod: 'Regenerating', star: null });
+    expect(rg!.text).toContain(`about ${Math.round(balancedMerc('hard', 16).Y)} a second`);
+    expect(vp!.text).toContain('63%'); // Enemy Mods section 4: 63% at hard Lv 16
+    expect(Math.round((1 + effectiveness('nightmare', 21)) / 3 * 100)).toBe(93); // and 93% at nightmare Lv 21
   });
 });
 
-describe('D-1001: the Swarm\'s Guardian', () => {
-  const swarm = (star: number): Quest => { const s = hardGame(5), q = s.quest.board.find(x => x.difficulty === 'hard')!; q.mods = ['Swarm']; q.stars = { Swarm: star }; q.nodes.forEach(n => { if (n.kind === 'fight') n.foes = 5; }); return q; };
-  it('E-0387 section 4 (point 132): Swarm no longer moves the line: a card carrying it keeps its dealt foes (2-4, no Guardian; its removal is Build 3\'s)', () => {
-    const q = hardGame(5).quest.board.find(x => x.difficulty === 'hard')!, plain = q.nodes.map((n, i) => makeFoes(q, i));
-    const sw = { ...q, mods: ['Swarm'], stars: { Swarm: 5 } } as Quest;
-    q.nodes.forEach((n, i) => { if (n.kind === 'fight') { expect(makeFoes(sw, i)).toEqual(plain[i]); expect(plain[i]!.some(f => f.guard)).toBe(false); } });
-    expect(starValue('Swarm', 1)).toBeGreaterThan(0); // its star table stays for the sim's Guardian rule below
+describe('R99: each T3 counter mod left on, at its number', () => {
+  it('Regenerating: each foe heals by itself the squad\'s mean merc damage a second', () => {
+    const r = run({ mercs: [merc('a', { hit: 30, cooldown: 3 }), merc('b', { hit: 60, cooldown: 3 })], foes: [big()], mods: ['Regenerating'] });
+    const first = r.events.find(e => e.t === 'heal' && e.unit === 'f');
+    expect(first && first.t === 'heal' && first.amount).toBe(15); // (10 + 20) ÷ 2 a second
+    expect(run({ mercs: [merc('a', { hit: 30, cooldown: 3 })], foes: [big()] }).events.some(e => e.t === 'heal')).toBe(false);
   });
-  it('a single-target hitter strikes the Guardian first; a bomb hits every foe past it; Arcana the foe with the most HP', () => {
-    const fs = [foe('g', { hp: 2500, maxHp: 2500, guard: true }), foe('b1'), foe('b2'), foe('b3'), foe('b4')];
-    const r = run({ mercs: [merc('a'), merc('r', { cls: 'Ranged', move: 'quick-shots', item: 'bomb-fire' }), merc('m', { cls: 'Magic', move: 'blast', type: 'Frost', item: 'arcana' })], foes: fs, mods: ['Swarm'] });
-    expect(r.events.find(e => e.t === 'act' && e.unit === 'a' && e.kind === 'attack')!.t === 'act' && (r.events.find(e => e.t === 'act' && e.unit === 'a' && e.kind === 'attack') as { hits: { to: string }[] }).hits[0]!.to).toBe('g');
-    const bomb = r.events.find(e => e.t === 'act' && e.unit === 'r' && e.kind === 'item') as { hits: { to: string }[] };
-    expect(bomb.hits.map(h => h.to)).toEqual(['g', 'b1', 'b2', 'b3', 'b4']);
-    const arc = r.events.find(e => e.t === 'act' && e.unit === 'm' && e.kind === 'item') as { hits: { to: string }[] };
-    expect(arc.hits.map(h => h.to)).toEqual(['g']);
+  it('Vampiric: the damage the foes deal heals the most hurt foe (1 + E) ÷ 3 of it, E the balanced squad\'s at the card', () => {
+    // the merc hits the front foe f; g hits the merc for 30: f, the hurt one, drinks
+    const at = (difficulty?: string) => run({ mercs: [merc('a', { hit: 50, cooldown: 1.5 })], foes: [big({ id: 'f' }), big({ id: 'g', name: 'g', hit: 30, timer: 2 })], mods: ['Vampiric'], ...(difficulty ? { difficulty } : {}) });
+    const r = at(), drinks = r.events.filter(e => e.t === 'heal' && e.unit === 'f');
+    expect(drinks.length).toBeGreaterThan(0);
+    expect(drinks[0]!.t === 'heal' && drinks[0]!.amount).toBe(10); // 30 ÷ 3 (no card: E 0)
+    expect(healOf(r, 'g')).toBe(0); // pooled to the most hurt foe
+    const hard = at('hard').events.find(e => e.t === 'heal' && e.unit === 'f');
+    expect(hard && hard.t === 'heal' && hard.amount).toBe(Math.round(30 * (1 + effectiveness('hard', 5)) / 3));
   });
-});
-
-describe('D-1001: the Melee poisons: the carrier\'s hits debuff the foe hit (its element a second, its mod off while it lasts)', () => {
-  const big = (o: Partial<Foe> = {}) => foe('f', { hp: 1e5, maxHp: 1e5, ...o });
-  it('each poison deals its element a second, P.items.poisonDps x the carrier\'s hit, for P.items.poisonSeconds after the last hit; a Weak element x2', () => {
-    for (const d of BATTLE_ITEMS.filter(x => x.effect === 'poison')) {
-      const r = run({ mercs: [merc('a', { item: d.id, cooldown: 100 })], foes: [big()] }); // one hit, then the poison alone
-      const ticks = r.events.filter(e => e.t === 'hurt' && e.unit === 'f');
-      expect(ticks.length, d.id).toBe(P.items.poisonSeconds);
-      expect(ticks[0]!.t === 'hurt' && ticks[0]!.amount).toBeCloseTo(P.items.poisonDps * 20, 1);
-      const weak = run({ mercs: [merc('a', { item: d.id, cooldown: 100 })], foes: [big()], weak: d.type! });
-      expect(hurtOf(weak, 'f')).toBeCloseTo(2 * hurtOf(r, 'f'), 0);
-    }
+  it('Ethereal: the foes take half from Melee and Ranged; Magic and Spirit whole', () => {
+    const first = (o: Partial<FightMerc>, on: boolean) => hitsBy(run({ mercs: [merc('a', o)], foes: [big()], ...(on ? { mods: ['Ethereal'] } : {}) }), 'a')[0]!.amount;
+    expect(first({}, true)).toBeCloseTo(first({}, false) * 0.5, 1);
+    expect(first({ cls: 'Ranged', move: 'quick-shots' }, true)).toBeCloseTo(first({ cls: 'Ranged', move: 'quick-shots' }, false) * 0.5, 1);
+    expect(first({ cls: 'Magic', move: 'blast', type: 'Fire' }, true)).toBeCloseTo(first({ cls: 'Magic', move: 'blast', type: 'Fire' }, false), 1);
   });
-  it('Venom: the foe it poisoned cannot drink life (Vampiric)', () => {
-    const drink = (item?: string) => healOf(run({ mercs: [merc('a', { ...(item ? { item } : {}), cooldown: 1.5 })], foes: [big({ hit: 40 })], mods: ['Vampiric'], stars: { Vampiric: 3 } }));
-    expect(drink()).toBeGreaterThan(0);
-    expect(drink('venom')).toBeLessThan(drink() * 0.3);
+  it('Ambush: the squad at half speed for the first 10 s of each fight, 20 s in the boss fight', () => {
+    const acts = (o: Partial<FightInput>) => run({ mercs: [merc('a', { cooldown: 3 })], foes: [big()], ...o }).events.filter(e => e.t === 'act' && e.unit === 'a').map(e => e.at).slice(0, 4);
+    expect(acts({})[0]).toBeCloseTo(2, 1); // cooldown × the opening
+    acts({ mods: ['Ambush'] }).slice(0, 3).forEach((t, i) => expect(t).toBeCloseTo([4, 10, 13][i]!, 1)); // 2 s of the squad's clock take 4 s; 10 s give 5
+    acts({ mods: ['Ambush'], foes: [big({ boss: true })] }).forEach((t, i) => expect(t).toBeCloseTo([4, 10, 16, 21][i]!, 1));
   });
-  it('Paralytic Poison: the foe it poisoned cannot evade; the first hit already lands whole', () => {
-    const hits = (item?: string) => run({ mercs: [merc('a', { ...(item ? { item } : {}), cooldown: 1 })], foes: [big()], mods: ['Evasive'], stars: { Evasive: 4 } }).events.flatMap(e => (e.t === 'act' && e.unit === 'a' ? e.hits : []));
-    expect(hits().some(h => h.tags.some(t => t.startsWith('evasive')))).toBe(true);
-    expect(hits('paralytic').some(h => h.tags.some(t => t.startsWith('evasive')))).toBe(false);
+  it('Fire-touched: the foes\' damage × 1.5; the Fire ward scroll packed: × 1.5 × 5/9 (1 ÷ 1.2)', () => {
+    const taken = (o: Partial<FightInput>) => hitsOn(run({ mercs: [merc('a', { hit: 1, cooldown: 100 })], foes: [big({ hit: 18 })], ...o }), 'a')[0]!.amount;
+    expect(taken({})).toBe(18);
+    expect(taken({ mods: ['Fire-touched'] })).toBe(27);
+    expect(taken({ mods: ['Fire-touched'], pack: away('ward-fire') })).toBe(15);
+    expect(taken({ mods: ['Fire-touched'], pack: away('ward-frost') })).toBe(27); // another element's scroll does nothing
   });
-  it('Corrosive Poison: the foe it poisoned has no thorns', () => {
-    const thorns = (item?: string) => run({ mercs: [merc('a', { ...(item ? { item } : {}), cooldown: 1 })], foes: [big()], mods: ['Thorns'] }).events.flatMap(e => (e.t === 'act' && e.unit === 'a' ? e.hits.filter(h => h.tags.includes('thorns')) : []));
-    expect(thorns().length).toBeGreaterThan(5);
-    expect(thorns('corrosive')).toEqual([]);
-  });
-  it('Numbing Poison: the foe it poisoned does not burst (Volatile)', () => {
-    const burst = (item?: string) => hurtOf(run({ mercs: [merc('a', { hit: 300, ...(item ? { item } : {}) })], foes: [foe('f', { hp: 500, maxHp: 500 }), foe('g', { hp: 500, maxHp: 500 })], mods: ['Volatile'], stars: { Volatile: 3 } }), 'a', /Volatile/);
-    expect(burst()).toBeGreaterThan(0);
-    expect(burst('numbing')).toBe(0);
-  });
-  it('Soulbane Poison: the foe it poisoned turns solid (Ethereal off)', () => {
-    const hitsOn = (item?: string, on = true) => run({ mercs: [merc('a', { ...(item ? { item } : {}), cooldown: 1 })], foes: [big()], ...(on ? { mods: ['Ethereal'], stars: { Ethereal: 3 } } : {}) }).events.flatMap(e => (e.t === 'act' && e.unit === 'a' ? e.hits : []));
-    const whole = hitsOn(undefined, false)[1]!.amount;
-    expect(hitsOn()[1]!.amount).toBeCloseTo(whole * 0.3, 0);
-    expect(hitsOn('soulbane')[1]!.amount).toBeCloseTo(whole, 1);
+  it('Iron-skinned: each foe takes ⅔ of all damage until its bomb breaks it; the Shrapnel Bomb breaks every skin as the fight opens, then hits every foe every 2 s, × 2 on the broken skin', () => {
+    const r0 = run({ mercs: [merc('a', { hit: 30 })], foes: [big()] }), whole = hitsBy(r0, 'a')[0]!.amount;
+    expect(hitsBy(run({ mercs: [merc('a', { hit: 30 })], foes: [big()], mods: ['Iron-skinned'] }), 'a')[0]!.amount).toBeCloseTo(whole * 2 / 3, 1);
+    const r = run({ mercs: [merc('a', { hit: 30 }), merc('b', { cls: 'Ranged', move: 'quick-shots', hit: 30, cooldown: 1.5 })], foes: [big(), big({ id: 'g', name: 'g' })], mods: ['Iron-skinned'], pack: { b: 'bomb-physical' } });
+    expect(hitsBy(r, 'a')[0]!.amount).toBeCloseTo(whole, 1); // the skin broke at the start
+    const throws = r.events.filter(e => e.t === 'act' && e.kind === 'item');
+    expect(throws[0]!.at).toBe(0);
+    expect(throws[0]!.t === 'act' && throws[0]!.hits).toEqual([]); // the first throw breaks the skins
+    const second = throws[1]!;
+    expect(second.at).toBeCloseTo(2, 5);
+    // 5% × the squad's damage a second (15 + 20) × 2 s, a whole 4 (3.5 rounded), × 2 on the broken skin, on every foe
+    expect(second.t === 'act' && second.hits.map(h => [h.to, h.amount])).toEqual([['f', 8], ['g', 8]]);
+    // a bomb of another element breaks nothing and does nothing
+    expect(run({ mercs: [merc('a', { hit: 30 })], foes: [big()], mods: ['Iron-skinned'], pack: away('bomb-spirit') }).events.some(e => e.t === 'act' && e.kind === 'item')).toBe(false);
   });
 });
 
-describe('D-1003: the Spirit blessings: quest-wide, the whole squad, even with the carrier down; a counter and a buff each', () => {
-  const s0 = (): GameState => newGame({ seed: 3 });
-  it('Withering rite: foes cannot regenerate; +10% max HP for every merc', () => {
-    const regen = (bless?: string[]) => healOf(run({ mercs: [merc('a', { hit: 30, cooldown: 3 })], foes: [foe('f', { hp: 4000, maxHp: 4000, hit: 0.1 })], mods: ['Regenerating'], stars: { Regenerating: 3 }, ...(bless ? { bless } : {}) }));
-    expect(regen()).toBeGreaterThan(0);
-    expect(regen(['withering'])).toBe(0);
-    const s = s0(), [a, b] = s.roster.mercs as [GameState['roster']['mercs'][number], GameState['roster']['mercs'][number]];
-    expect(questMaxHp(a, undefined, { [b.id]: 'withering' })).toBe(Math.round(questMaxHp(a) * 1.1));
-  });
-  it('Purifying incense: no poison from Venomous foes; +20% Melee and Ranged damage', () => {
-    const venom = (bless?: string[]) => hurtOf(run({ mercs: [merc('a', { hit: 1 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6, hit: 1 })], mods: ['Venomous'], stars: { Venomous: 3 }, ...(bless ? { bless } : {}) }), 'a', /Venomous/);
-    expect(venom()).toBeGreaterThan(0);
-    expect(venom(['purifying'])).toBe(0);
-  });
-  it('Vigil charm: no Ambush slow; +10% attack speed', () => {
-    const first = (bless?: string[]) => run({ mercs: [merc('a', { cooldown: 3 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })], mods: ['Ambush'], stars: { Ambush: 3 }, ...(bless ? { bless } : {}) }).events.find(e => e.t === 'act' && e.unit === 'a')!.at;
-    expect(first()).toBeCloseTo(4, 1);
-    expect(first(['vigil'])).toBeCloseTo(2, 1);
-  });
-  it('Null ward: no magic reflection (Mirrored); +20% Magic and Spirit damage', () => {
-    const mirror = (bless?: string[]) => run({ mercs: [merc('a', { cls: 'Magic', move: 'blast', type: 'Fire', cooldown: 1 })], foes: [foe('f', { hp: 1e6, maxHp: 1e6 })], mods: ['Mirrored'], ...(bless ? { bless } : {}) }).events.flatMap(e => (e.t === 'act' && e.unit === 'a' ? e.hits.filter(h => h.tags.includes('thorns')) : []));
+describe('R99: a T3 counter disables its mod and the squad deals +20% to the foes with it; squad-wide, carrier down or not', () => {
+  it('each coating and charm switches its own mod off, packed by a merc not in the fight', () => {
+    const mirror = (pack?: Record<string, string>) => hitsBy(run({ mercs: [merc('a', { cls: 'Magic', move: 'blast', type: 'Fire', cooldown: 1 })], foes: [big()], mods: ['Mirrored'], ...(pack ? { pack } : {}) }), 'a', 'a');
     expect(mirror().length).toBeGreaterThan(0);
-    expect(mirror(['nullward'])).toEqual([]);
+    expect(mirror(away('nullward'))).toEqual([]);
+    const thorns = (pack?: Record<string, string>) => hitsBy(run({ mercs: [merc('a', { cooldown: 1 })], foes: [big()], mods: ['Thorns'], ...(pack ? { pack } : {}) }), 'a', 'a');
+    expect(thorns().length).toBeGreaterThan(0);
+    expect(thorns(away('corrosive'))).toEqual([]);
+    const regen = (pack?: Record<string, string>) => healOf(run({ mercs: [merc('a', { hit: 30, cooldown: 3 })], foes: [big()], mods: ['Regenerating'], ...(pack ? { pack } : {}) }));
+    expect(regen()).toBeGreaterThan(0);
+    expect(regen(away('withering'))).toBe(0);
+    const drink = (pack?: Record<string, string>) => healOf(run({ mercs: [merc('a', { hit: 50, cooldown: 1.5 })], foes: [big(), big({ id: 'g', name: 'g', hit: 30, timer: 2 })], mods: ['Vampiric'], ...(pack ? { pack } : {}) }));
+    expect(drink()).toBeGreaterThan(0);
+    expect(drink(away('venom'))).toBe(0);
+    const slow = (pack?: Record<string, string>) => run({ mercs: [merc('a', { cooldown: 3 })], foes: [big()], mods: ['Ambush'], ...(pack ? { pack } : {}) }).events.find(e => e.t === 'act' && e.unit === 'a')!.at;
+    expect(slow()).toBeCloseTo(4, 1);
+    expect(slow(away('vigil'))).toBeCloseTo(2, 1);
   });
-  it('the buffs lift every merc of the class from the whole pack, the carrier\'s blessing counted while it is out of the line', () => {
-    const s = s0(), ms = s.roster.mercs, hp = Object.fromEntries(ms.map(m => [m.id, 50]));
-    const carrier = ms[0]!, others = ms.slice(1);
-    const bare = fightLine(s, others, hp), pack = { [carrier.id]: 'purifying' };
-    const lifted = fightLine(s, others, hp, pack); // the carrier is not in the line (down): its blessing still counts
-    others.forEach((m, i) => {
-      const phys = bare[i]!.cls === 'Melee' || bare[i]!.cls === 'Ranged';
-      expect(Math.abs(lifted[i]!.hit - bare[i]!.hit * (phys ? 1 + P.items.blessPhysical : 1)), m.name).toBeLessThanOrEqual(0.5); // R94: whole hits
-    });
-    expect(fightLine(s, others, hp, { [carrier.id]: 'vigil' }).map(f => f.cooldown)).toEqual(bare.map(f => f.cooldown / (1 + P.items.blessSpeed)));
-    const nw = fightLine(s, others, hp, { [carrier.id]: 'nullward' });
-    others.forEach((_, i) => expect(Math.abs(nw[i]!.hit - bare[i]!.hit * (bare[i]!.cls === 'Magic' || bare[i]!.cls === 'Spirit' ? 1 + P.items.blessMagic : 1))).toBeLessThanOrEqual(0.5));
-    expect(blessingsOf({ a: 'purifying', b: 'purifying', c: 'whetstone' })).toEqual(['purifying']); // one blessing counts once
+  it('the squad deals +20% to the foes with the countered mod (Soulbane: Ethereal off and × 1.2); packed against another mod it does nothing', () => {
+    const first = (o: Partial<FightInput>) => hitsBy(run({ mercs: [merc('a', { hit: 50 })], foes: [big()], ...o }), 'a')[0]!.amount;
+    const whole = first({});
+    expect(first({ mods: ['Ethereal'], pack: away('soulbane') })).toBeCloseTo(whole * 1.2, 1);
+    expect(first({ mods: ['Thorns'], pack: away('corrosive') })).toBeCloseTo(whole * 1.2, 1);
+    expect(first({ mods: ['Thorns'], pack: away('soulbane') })).toBeCloseTo(whole, 1);
+    expect(first({ pack: away('soulbane') })).toBeCloseTo(whole, 1);
   });
 });
 
-describe('D-1001: the quest screen tags each packable item "counters" or "helps" for the card\'s mods', () => {
-  it('the direct counter of each starred mod counters it; the artifact\'s indirect help helps; the elite mod\'s softener counters it', () => {
+describe('R99: a T4 counter mitigates its elite mod to × 1.3 and the squad deals +69% (worth +30%)', () => {
+  it('Ironclad: the foes take ½, mitigated 1 ÷ 1.3, and +69% on top (× 1.3 in all); Herculean and Frenzied × 2, mitigated × 1.3; Undying rises at full HP, mitigated at 30%', () => {
+    const first = (o: Partial<FightInput>) => hitsBy(run({ mercs: [merc('a', { hit: 100 })], foes: [big()], ...o }), 'a')[0]!.amount;
+    const whole = first({});
+    expect(first({ elite: 'Ironclad' })).toBeCloseTo(whole * 0.5, 1);
+    expect(first({ elite: 'Ironclad', soft: true })).toBeCloseTo(whole / 1.3 * 1.69, 1);
+    expect(first({ elite: 'Herculean', soft: true })).toBeCloseTo(whole * 1.69, 1);
+    const taken = (o: Partial<FightInput>) => hitsOn(run({ mercs: [merc('a', { hit: 1, cooldown: 100 })], foes: [big({ hit: 20 })], ...o }), 'a')[0]!.amount;
+    expect(taken({ elite: 'Herculean' })).toBe(40);
+    expect(taken({ elite: 'Herculean', soft: true })).toBe(26);
+    const timer = (o: Partial<FightInput>) => { const r = run({ mercs: [merc('a', { hit: 1, cooldown: 100 })], foes: [big({ hit: 20, timer: 2.6 })], ...o }); const [x, y] = r.events.filter(e => e.t === 'act' && e.side === 'foe').map(e => e.at); return y! - x!; };
+    expect(timer({ elite: 'Frenzied' })).toBeCloseTo(1.3, 1);
+    expect(timer({ elite: 'Frenzied', soft: true })).toBeCloseTo(2, 1);
+    const rise = (soft: boolean): number => { const e = run({ mercs: [merc('a', { hit: 600 })], foes: [foe('f', { hp: 500, maxHp: 500, hit: 0 })], elite: 'Undying', soft }).events.find(x => x.t === 'heal' && /rises again/.test(x.text)); return e?.t === 'heal' ? e.hp : 0; };
+    expect(rise(false)).toBe(500);
+    expect(rise(true)).toBe(150);
+  });
+});
+
+describe('R99: the quest screen tags each packable item "counters" for the card\'s mod', () => {
+  it('each T3 item counters its own mod only; the T4 item counters its elite mod', () => {
     const s = hardGame(9), q = s.quest.board.find(x => x.difficulty === 'hard')!;
-    const tag = (mod: string, id: string) => { q.mods = [mod as 'Swarm']; return answers(s, q, BATTLE_ITEMS.find(d => d.id === id)!); };
-    const pairs: [string, string][] = [['Regenerating', 'withering'], ['Vampiric', 'venom'], ['Evasive', 'paralytic'], ['Thorns', 'corrosive'], ['Mirrored', 'nullward'], ['Volatile', 'numbing'], ['Ethereal', 'soulbane'], ['Venomous', 'purifying'], ['Ambush', 'vigil'], ['Swarm', 'bomb-frost'], ['Swarm', 'explosion']];
-    for (const [mod, id] of pairs) expect(tag(mod, id).counters, `${id} on ${mod}`).toContain(mod);
-    expect(tag('Regenerating', 'arcana')).toMatchObject({ counters: [], helps: ['Regenerating'] });
-    expect(tag('Evasive', 'bomb-fire').helps).toContain('Evasive');
-    expect(tag('Venomous', 'draught').helps).toContain('Venomous');
-    expect(tag('Ambush', 'jack').helps).toContain('Ambush');
-    expect(tag('Thorns', 'venom')).toMatchObject({ counters: [], helps: [] });
+    for (const d of BATTLE_ITEMS.filter(x => x.mod)) {
+      q.mods = [d.mod!];
+      expect(answers(s, q, d).counters, d.id).toEqual([d.mod]);
+      for (const o of BATTLE_ITEMS.filter(x => x.mod && x.mod !== d.mod)) expect(answers(s, q, o).counters, `${o.id} on ${d.mod}`).toEqual([]);
+    }
     q.mods = []; q.elite = 'Ironclad';
     expect(answers(s, q, BATTLE_ITEMS.find(d => d.id === 'melting')!).counters).toEqual(['Ironclad']);
+    expect(answers(s, q, BATTLE_ITEMS.find(d => d.id === 'smoke')!).counters).toEqual([]);
   });
 });
 

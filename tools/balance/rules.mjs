@@ -127,9 +127,10 @@ export function checkRules(D, C, ops) {
     if (!ok.includes(r.wq.d) || ok.some(d => quest(d, r.L).expected > r.wq.expected + 1e-9)) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} is not the best the company can pack for`, 'weeklyQuest');
     if (r.L < D.boardFrom[r.wq.d]) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} comes before the board deals it (Lv ${D.boardFrom[r.wq.d]}, its War Room upgrade's tier)`, 'WALK_MEDIUM or the War Room tree'); }
   // R45: the surplus over the 1x part, against quantities computed apart: the 1x part from the squad, the card's level and the pack (R42's
-  // formula), the gold's keep from the engine's fights (P.quest.length), the drops' keep from the board's placing (one drop on the boss node)
+  // formula), the gold's keep from the engine's fights (P.quest.length, read as derive.mjs quest() reads it: absent since E-0387 Build 2 moved it to
+  // P.foes.fights, so 1 fight, no keep, until the paper models the new line), the drops' keep from the board's placing (one drop on the boss node)
   for (const r of D.rows) { const q = r.wq, d = q.d, Lc = q.Lc, oneX = T.SQUAD(d, r.L) * P(Lc) + packAt(d) * P(Lc) / ARSENAL_E(Lc);
-    const f = C.P.quest.length[d].fights, keep = (f - 1) / (2 * f), odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
+    const f = C.P.quest.length?.[d]?.fights ?? 1, keep = (f - 1) / (2 * f), odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
     const dropF = dv > 1e-12 ? odds + ((1 - odds) * keep * (lt.mv / 2)) / dv : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv;
     if (!near(q.expected, pay - oneX, 1e-6)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)}, its pay over the 1x part computed apart ${r2(pay - oneX)}`, 'quest()');
     if (q.expected > q.win + 1e-9 || q.win > T.QUEST[d].mult * oneX * 1.5) bad('R45', `Lv ${r.L}: the expected surplus ${r2(q.expected)} over the win's ${r2(q.win)}, or the win over the budget`, 'quest()'); }

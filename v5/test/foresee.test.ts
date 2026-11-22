@@ -132,10 +132,10 @@ describe('D-1075 the intro and the boss on the way home', () => {
 
 describe('designer 2026-11-20: mercs comment on the battle items they packed, when they take effect', () => {
   const ITEM_LINES = ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'];
-  /** seed 3's first quest (seed 1's draught no longer fires once the loot reshuffled the dice, D-1098; seed 2's once E-0383's numbers did) with a Healing draught, a Fire Bomb and Smelling salts packed, foreseen again with the pack */
+  /** seed 3's first quest (seed 1's draught no longer fires once the loot reshuffled the dice, D-1098; seed 2's once E-0383's numbers did) with a Healing draught, a Shrapnel Bomb and Smelling salts packed, foreseen again with the pack; R99: the bomb works only on a quest with its skin, so the card is Iron-skinned */
   function packed(): GameState {
     const s = depart(3), run = s.quest.run!, [a, b, c] = run.squad as [string, string, string];
-    run.items = { [a]: 'draught', [b]: 'bomb-fire', [c]: 'salts' }; run.spent = {};
+    run.items = { [a]: 'draught', [b]: 'bomb-physical', [c]: 'salts' }; run.spent = {}; run.quest.mods = ['Iron-skinned'];
     run.foreseen = foresee(s);
     return s;
   }
@@ -149,10 +149,10 @@ describe('designer 2026-11-20: mercs comment on the battle items they packed, wh
     const drank = run.facts!.find(n => n.items?.some(x => x.unit === a && x.item === 'draught'))!;
     expect(drank).toBeTruthy();
     expect(run.facts!.filter(n => n.items?.some(x => x.item === 'draught'))).toHaveLength(1); // once a quest
-    expect(run.facts!.filter(n => n.kind === 'fight').every(n => n.items?.some(x => x.unit === b && x.item === 'bomb-fire'))).toBe(true); // a bomb every fight
+    expect(run.facts!.filter(n => n.kind === 'fight').every(n => n.items?.some(x => x.unit === b && x.item === 'bomb-physical'))).toBe(true); // a bomb every fight
     const words = factWords(s, drank, run.quest.bossName);
     expect(words).toContain(`${callName(s, run.squad, a)} drank the Healing draught`);
-    expect(words).toContain(`${callName(s, run.squad, b)} threw the Fire Bomb`);
+    expect(words).toContain(`${callName(s, run.squad, b)} threw the Shrapnel Bomb`);
     expect(speaksAfter(s, run, drank)).toBe(true); // a once-a-quest item used up: the node speaks
   });
 
@@ -163,7 +163,7 @@ describe('designer 2026-11-20: mercs comment on the battle items they packed, wh
     const used = stockAfter(s, run, fight({ items: [{ unit: a, item: 'draught' }] }));
     expect(used[0]).toMatchObject({ speaker: a });
     expect(ITEM_LINES).toContain(used[0]!.text);
-    const bomb = stockAfter(s, run, fight({ items: [{ unit: b, item: 'bomb-fire' }] }));
+    const bomb = stockAfter(s, run, fight({ items: [{ unit: b, item: 'bomb-physical' }] }));
     expect(bomb.some(l => l.speaker === b && ITEM_LINES.includes(l.text))).toBe(true);
     const down = stockAfter(s, run, fight({ down: [{ unit: b, injury: 'Broken Arm', dead: false }], items: [{ unit: a, item: 'draught' }] }));
     expect(ITEM_LINES).not.toContain(down[0]!.text);

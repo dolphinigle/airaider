@@ -39,11 +39,11 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `     ${q.hook}`,
     // E-0387: each fight's foes as dealt: name, version and archetype, ability, mods, HP and hit
     ...q.nodes.flatMap((n, k) => (n.kind === 'fight' ? [`     node ${k + 1} foes: ${makeFoes(q, k).map(foeText).join(' | ')}`] : [])),
-    `     mods: ${modChips(q).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`,
+    `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`, // R99: the counter mods, on every foe, no stars
     `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}`).join(' → ')}`,
-    ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) softens it for the whole squad`] : []), // D-0982
+    ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) answers it for the whole squad: ${eliteLine(q)!.answered}`] : []), // D-0982, R99
     `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}${q.difficulty === 'easy' ? '; easy: rarely worth it' : ''}` : 'none'}`, // D-0991, D-1001
   ];
   if (picked) {
@@ -117,9 +117,9 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
-      `Mods: ${modChips(run.quest).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''}`).join(' · ') || 'none'}`,
+      `Mods: ${modChips(run.quest).map(c => `${c.mod}${(run.items && Object.values(run.items).some(i => BATTLE_ITEM[i]?.mod === c.mod)) ? ' (answered)' : ''}`).join(' · ') || 'none'}`,
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
-      ...(run.items ? [`Packed: ${Object.entries(run.items).map(([u, i]) => `${unitName(s, u)} ${BATTLE_ITEM[i]?.name}${run.spent?.[u] ? ' (used)' : ''}`).join(' · ')}${run.quest.elite ? ` · ${run.quest.elite} ${run.soft ? 'softened' : 'in full'}` : ''} · upkeep ${packText(run.upkeep ?? {})}`] : run.quest.elite ? [`Elite: ${run.quest.elite} in full (no softener packed)`] : []),
+      ...(run.items ? [`Packed: ${Object.entries(run.items).map(([u, i]) => `${unitName(s, u)} ${BATTLE_ITEM[i]?.name}${run.spent?.[u] ? ' (used)' : ''}`).join(' · ')}${run.quest.elite ? ` · ${run.quest.elite} ${run.soft ? 'mitigated' : 'in full'}` : ''} · upkeep ${packText(run.upkeep ?? {})}`] : run.quest.elite ? [`Elite: ${run.quest.elite} in full (its T4 item not packed)`] : []),
       ...run.log.slice(-8).map(l => '  ' + l),
       ...nextCheck(s),
     ];

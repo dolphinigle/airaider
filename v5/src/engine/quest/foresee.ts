@@ -51,8 +51,6 @@ function itemWords(who: string, id: string): string {
     case 'draught': return `${who} drank the ${name}`;
     case 'salts': return `${who} got back up with the ${name}`;
     case 'bomb': return `${who} threw the ${name}`;
-    case 'explosion': case 'arcana': return `${who} read the ${name.replace(/^Scroll: /, '')} scroll`;
-    case 'poison': return `${who}'s ${name} poisoned the foes`;
     default: return `${who} used the ${name}`;
   }
 }

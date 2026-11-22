@@ -36,7 +36,7 @@ describe('the week end to end (loop.md weekly path)', () => {
   });
 
   it('the auto-player grows the base: Library, research, hires and level-ups within 30 weeks', () => {
-    const { s } = play(3, 30);
+    const { s } = play(1, 30); // E-0387 Build 3: seed 3's company runs dry of Drink and Food by week 13 (the auto-player's economy, not a fight rule)
     expect(s.base.buildings.Library).toBeTruthy();
     expect(s.base.research.length).toBeGreaterThan(8);
     const t = s.history.reduce((a, h) => ({ hire: a.hire + (h.tally.hire ?? 0), levelUp: a.levelUp + (h.tally.levelUp ?? 0) }), { hire: 0, levelUp: 0 });

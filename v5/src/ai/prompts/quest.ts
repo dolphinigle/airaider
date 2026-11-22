@@ -17,9 +17,11 @@ export function questPrompt(r: QuestReq): AiPrompt {
   const lines = [
     `A quest card on the company's board. Foes: ${FAMILY[r.family] ?? r.family}. Place: ${r.place}. The card may mention ${r.atoms.join(' or ')}, as things found there.`,
     '',
-    `mods: the ${r.mods.n === 1 ? 'fight twist that fits' : `${num(r.mods.n)} fight twists that fit`} best, from: ${list(r.mods.deal.map(m => gloss(m, BATTLE_MOD)))}.${r.mods.n > 1 && r.mods.deal.includes('Swarm') && r.mods.deal.includes('Single target') ? ' Pick Swarm or Single target, not both.' : ''}`,
   ];
-  props.mods = arr(strEnum(r.mods.deal), r.mods.n);
+  if (r.mods.n) { // R99: hard and nightmare pick their counter mod; easy and medium are plain (point 134)
+    lines.push(`mods: the ${r.mods.n === 1 ? 'fight twist that fits' : `${num(r.mods.n)} fight twists that fit`} best, from: ${list(r.mods.deal.map(m => gloss(m, BATTLE_MOD)))}.`);
+    props.mods = arr(strEnum(r.mods.deal), r.mods.n);
+  }
   if (r.checks.n) {
     lines.push(`checks: the ${r.checks.n === 1 ? 'skill' : `${num(r.checks.n)} skills`} the squad uses on the way, fitting the place, from: ${list(r.checks.deal.map(k => gloss(k)))}.`);
     props.checks = arr(strEnum(r.checks.deal), r.checks.n);
@@ -30,11 +32,11 @@ export function questPrompt(r: QuestReq): AiPrompt {
   }
   lines.push(
     `foes: ${num(r.foes)} different foe names, singular, one to three words each, as "Bone Hound".`,
-    `boss: the boss's name, one to three words, built on the word ${r.bossWord}.`,
+    ...(r.boss !== false ? [`boss: the boss's name, one to three words, built on the word ${r.bossWord}.`] : []), // E-0387 section 9: easy has no boss
     "title: the card's headline, two to four words naming the foes, the place or the prize.",
     `hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: ${r.goal}. As: "${CRIER[hash(r.id) % CRIER.length]}"`,
   );
-  Object.assign(props, { foes: arr(str, r.foes), boss: str, title: str, hook: str });
+  Object.assign(props, { foes: arr(str, r.foes), ...(r.boss !== false ? { boss: str } : {}), title: str, hook: str });
   if (r.drops.length) {
     // D-0466: a find's Guaranteed leans are given facts the line may name; X2 (zero-context check): finds apart with semicolons and a
     // find's leans joined by "and", so a lean never reads as another find; a gender after the kind, a race, body word or Type before it

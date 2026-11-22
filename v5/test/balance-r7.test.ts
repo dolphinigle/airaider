@@ -61,13 +61,13 @@ describe('E-0039 r7: even-threat battle mods and the Regenerating stall', () => 
 
   it('R99 (E-0387 section 5): a counter mod sits outside the budget: it leaves the foes as dealt', () => {
     const at = q0.nodes.findIndex(n => n.kind === 'fight'), hp = (q: Quest): number => makeFoes(q, at).reduce((a, f) => a + f.hp, 0);
-    expect(hp({ ...q0, mods: ['Volatile'] } as Quest)).toBe(hp({ ...q0, mods: [] }));
+    expect(hp({ ...q0, mods: ['Thorns'] } as Quest)).toBe(hp({ ...q0, mods: [] }));
   });
 
-  it('the estimate reads a stall when the squad cannot outpace a lone foe\'s regeneration', () => {
-    const squad = boardSquad(s, q0.size).map(m => fightMerc(s, m, maxHp(m)));
+  it('the estimate reads a stall when the squad cannot outpace a lone foe\'s regeneration (R99: a merc\'s own damage a second, here against a Resist)', () => {
+    const squad = boardSquad(s, q0.size).slice(0, 1).map(m => fightMerc(s, m, maxHp(m)));
     const foes = makeFoes({ ...q0, mods: ['Regenerating'] }, q0.nodes.findIndex(n => n.kind === 'fight')).map(f => ({ ...f, hp: f.hp * 100, maxHp: f.maxHp * 100 }));
-    const e = estimateFight({ level: q0.level, mods: ['Regenerating'], weak: null, resist: null, immune: false, mercs: squad, foes });
+    const e = estimateFight({ level: q0.level, mods: ['Regenerating'], weak: null, resist: squad[0]!.type, stars: { Resist: 2 }, immune: false, mercs: squad, foes });
     expect(e.note).toBe('stalls');
     expect(e.win).toBe(0);
   });

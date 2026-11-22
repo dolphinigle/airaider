@@ -39,10 +39,10 @@ export interface FoeStarMod { mod: 'Tough' | 'Resistant' | 'Strong' | 'Fast' | '
  * A foe in a fight. `hit`: its ability's 100% hit (whole, R94), `timer` its cooldown, both after its static mods (Potent, Heavy, Quick,
  * Strong, Fast). E-0387 (fight/foes.ts dealLine): `arch` its archetype, `ver` its version, `ability` its Foe Archetypes ability id, `mods` its
  * ability mods, `starred` its starred mods; `taken` the share of every hit it takes (Resistant: 1 ÷ f), `poison` its hits' DoT share
- * (starred Poisonous). A hand-built foe without them is a plain Attack. guard: D-1001, the Swarm's Guardian.
+ * (starred Poisonous). A hand-built foe without them is a plain Attack.
  */
 export interface Foe {
-  id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean; guard?: boolean;
+  id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean;
   arch?: string; ver?: FoeVersion; ability?: string; mods?: string[]; starred?: FoeStarMod[]; taken?: number; poison?: number;
 }
 
@@ -50,15 +50,16 @@ export interface FightInput {
   level: number;           // the quest level (foe table row)
   mercs: FightMerc[];      // in squad order; the front is the first living one
   foes: Foe[];             // in line order
-  mods: BattleMod[];       // the quest's battle mods
+  mods: BattleMod[];       // the quest's counter mods (R99: on every foe)
+  difficulty?: string;     // the card's difficulty: Vampiric's E (R93's balanced squad at the card; absent: E 0)
   weak: DamageType | null;
   resist: DamageType | null;
   immune?: boolean;        // unused since D-1000 (Immune folds into Resist's stars)
-  stars?: Partial<Record<StarredMod, number>>; // D-1000: each starred mod's star (absent: 1★)
-  bless?: string[];        // D-1003: the squad's Spirit blessings (item ids), quest-wide even with the carrier down: their mods are off
+  stars?: Partial<Record<StarredMod, number>>; // D-1000: the Resist's star (absent: 1★)
+  pack?: Record<string, string>; // R99: the squad's whole pack (merc id -> item id): the T3 counters work squad-wide, carrier down or not
   boss?: boolean;          // a boss fight: the clock starts later (D-0561 item 6)
   elite?: EliteMod;        // D-0982: the nightmare's elite mod
-  soft?: boolean;          // D-0990: softened by the squad's T4 item
+  soft?: boolean;          // D-0990, R99: mitigated by the squad's T4 item (× 1.3, and the squad deals +69%)
 }
 
 export type FightOutcome = 'win' | 'wipe' | 'stall';
@@ -118,9 +119,9 @@ export type FightEvent =
   // one action: `unit` attacked (a counter: struck back when hit) with `move`; `next` its attack bar's new ready time; `tags` the
   // action's own rules ('all', 'two', 'weakest', 'rage', a mod); text: the one log line (D-0556 item 8: a reason tag when a rule fired)
   | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter' | 'item'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
-  // a heal outside an action: a Regenerating foe's (once a second), or D-0324's patch-up after a won fight (quest/run.ts)
+  // a heal outside an action: a Regenerating foe's (once a second), a Vampiric drink, or D-0324's patch-up after a won fight (quest/run.ts)
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
-  // D-1001: damage outside an action: a Melee poison's tick on a foe, a Venomous foe's poison on a merc, a Volatile foe's burst (cause: what did it)
+  // damage outside an action: a foe's DoT tick on a merc (cause: what did it)
   | { t: 'hurt'; at: number; unit: string; side: 'merc' | 'foe'; amount: number; hp: number; cause: string; text: string }
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }
   // the clock starts: from now every foe hit grows (D-0561 item 6)

@@ -17,7 +17,7 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, foeText, checkPreview, checkStakeText, dropWords, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, foeText, checkPreview, checkStakeText, dropWords, choices, improvisedText, itemLabel, maxHp, modLabel, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, goodIcon, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
 import { StarRow } from '../icons';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
@@ -252,16 +252,16 @@ function Overhead({ a, fight, alt, children }: { a: Actor; fight: boolean; alt: 
 /**
  * The one reason tag a hit floats (D-0556 item 8): only where a rule changed the outcome in a way the player should notice. The
  * static mods the events tag on every hit (Potent, Keen, Slayer…) stay on the name plate's tip. A type tag shows on an action's
- * first hit only (a Magic cast hits every foe). `sure`: a hit that met an Evasive foe's guard and went through (Ranged, Accurate).
+ * first hit only (a Magic cast hits every foe). R99: a counter mod's tag (Ethereal, a skin, a broken skin).
  */
-function reasonTag(h: FightHit, first: boolean, counter: boolean, sure: boolean): string | undefined {
+function reasonTag(h: FightHit, first: boolean, counter: boolean): string | undefined {
   const has = (p: string): boolean => h.tags.some(t => t.startsWith(p));
   if (first && has('immune')) return 'Immune';
   if (first && has('weak to')) return 'Weak!';
   if (first && has('resists')) return 'Resists';
-  if (has('evasive')) return `Evasive ${h.tags.find(t => t.startsWith('evasive'))!.slice('evasive '.length)}`; // D-1000: its cut by star
   if (first && has('ethereal')) return 'Ethereal';
-  if (sure) return 'Never dodged';
+  if (has('broken skin')) return 'Broken skin!';
+  if (first && has('skin')) return 'Skin';
   if (has('ward')) return 'Ward';
   if (h.tags.includes('thorns')) return 'Thorns';
   if (h.tags.includes('cleave')) return 'Cleave';
@@ -340,7 +340,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
     ms: 0, f0: 0, frame: 0, hold: false, motion: null as ((ms: number) => void) | null,
     waits: [] as { at: number; ok: () => void }[], timers: [] as { at: number; fn: () => void }[],
     max: {} as Record<string, number>, foes: [] as string[], bosses: new Set<string>(), fell: new Set<string>(),
-    out: new Set<string>(), shield: new Set<string>(), renew: 0, popN: {} as Record<string, number>,
+    out: new Set<string>(), popN: {} as Record<string, number>,
   });
   ctl.current.speed = prefs.speed;
   const carded = !!card.openId; // the designer: a merc's card opens during the watch (read-only); the watch holds while it is open
@@ -562,7 +562,6 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
       }
       c.f0 = c.ms; // the fight's clock starts once the foes stand
       const bank = (): void => { const b = after_.quest.run?.banked; if (b) setLoot(b); }; // the loot counter ticks at the node's bank beat
-      const evasive = run.quest.mods.includes('Evasive'), every = modValue(run.quest, 'Evasive every', 'Evasive'); // D-1000: by star
       for (const [k, e] of events.entries()) {
         if (tk.dead) return;
         if ('at' in e && typeof e.at === 'number') await sleep(c.f0 + e.at * 1000 - c.ms); // on the fight's clock, which stands still in every beat's hold (D-0592)
@@ -577,8 +576,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
             c.max = Object.fromEntries(e.units.map(u => [u.id, u.maxHp]));
             c.foes = e.units.filter(u => u.side === 'foe').map(u => u.id);
             c.out = new Set(e.units.filter(u => u.hp <= 0).map(u => u.id));
-            c.shield = new Set(evasive ? c.foes.filter(id => !c.out.has(id)) : []);
-            c.renew = 0; c.popN = {}; c.fell = new Set();
+            c.popN = {}; c.fell = new Set();
             setActors(as => as.map(a => { const u = units.get(a.id); return u ? { ...a, hp: u.hp, max: u.maxHp, cls: u.cls ?? null, move: u.moveName, t0: 0, t1: Math.max(0.1, u.first), fx: undefined, glint: undefined } : a; }));
             setFight({ clockAt: e.clockAt, rate: null });
             break;
@@ -586,23 +584,9 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
           case 'act': { // D-0561 item 14: one action, its hits and its help
             const counter = e.kind === 'counter', foeAct = e.side === 'foe';
             if (e.kind === 'attack') patch(e.unit, () => ({ t0: e.at, t1: Math.max(e.at + 0.1, e.next) })); // the attack bar restarts (D-0977: an item's shot is on its own timer)
-            // Evasive's guard (the engine's rule, read back): up on every foe at the start and every few seconds; a plain hit spends
-            // it (tagged), a sure hit (Ranged, Accurate) goes through and leaves it up, a splash never meets it
-            if (evasive && !foeAct) {
-              const m = Math.floor((e.at + 1e-6) / every);
-              if (m > c.renew) { c.renew = m; c.shield = new Set(c.foes.filter(id => !c.out.has(id))); }
-            }
             const main = e.hits.find(h => !h.tags.includes('thorns'));
             const motion = counter ? 'lunge' : foeAct ? 'lunge' : motionOf(e.cls);
-            const shown = e.hits.map((h, i) => {
-              const onFoe = !foeAct && !h.tags.includes('thorns'), splash = h.tags.includes('Cleaving');
-              let sure = false;
-              if (onFoe && c.shield.has(h.to) && !splash && !h.dodged) {
-                if (h.tags.some(t => t.startsWith('evasive'))) c.shield.delete(h.to);
-                else sure = true;
-              }
-              return { h, tag: reasonTag(h, i === 0, counter, sure), onMerc: foeAct || h.tags.includes('thorns') };
-            });
+            const shown = e.hits.map((h, i) => ({ h, tag: reasonTag(h, i === 0, counter), onMerc: foeAct || h.tags.includes('thorns') }));
             await beat(e, main, motion, shown); // D-0592: the next event waits for this beat
             break;
           }
@@ -612,7 +596,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
           case 'down': { // the beat that killed it already showed the fall and its cue (D-0592); any other down falls now
             patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' }));
             if (e.side === 'merc' && !c.fell.has(e.unit)) sfx('death');
-            c.out.add(e.unit); c.shield.delete(e.unit); say(e.text, e.side === 'merc' ? 'bad' : ''); break;
+            c.out.add(e.unit); say(e.text, e.side === 'merc' ? 'bad' : ''); break;
           }
           case 'fightEnd': {
             const won = e.outcome === 'win';

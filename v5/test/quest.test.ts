@@ -98,9 +98,7 @@ describe('the quest card (quests.md "The quest card")', () => {
         // E-0387 section 5: one name a non-boss foe of the whole quest, in line order (the card call replaces them in order)
         expect(q.foeNames.length).toBe(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.line!.filter(f => !f.boss).length : 0), 0));
         expect([1, 2, 3]).toContain(q.size);
-        expect(q.mods.length).toBeGreaterThanOrEqual(1);
-        expect(q.mods).not.toContain('Boss');
-        expect(q.mods.includes('Swarm') && q.mods.includes('Single target')).toBe(false);
+        expect(q.mods.length).toBe(P.quest.modsPerQuest[q.difficulty]); // R99: easy and medium plain, hard and nightmare one counter mod
         const [f0, f1] = P.foes.fights[q.difficulty]!, nf = q.nodes.filter(n => n.kind === 'fight').length;
         expect(nf).toBeGreaterThanOrEqual(f0); expect(nf).toBeLessThanOrEqual(f1); // R88
         const [lo, hi] = P.quest.checkCount[q.difficulty]!, cs = q.nodes.filter(n => n.kind === 'check').length; // D-1103 point 158
@@ -330,7 +328,7 @@ describe('a run (quests.md "A run")', () => {
       P.quest.checkClamp = pass ? [1, 1] : [0, 0]; // the check's draw forced
       advanceRun(x, []);
       P.quest.checkClamp = clamp;
-      const run = x.quest.run!, mx = questMaxHp(m, undefined, undefined);
+      const run = x.quest.run!, mx = questMaxHp(m);
       expect(run.injuries).toEqual({});
       expect(run.quest.nodes).toEqual(before.quest.nodes); // no later node changes
       if (node.prize) {

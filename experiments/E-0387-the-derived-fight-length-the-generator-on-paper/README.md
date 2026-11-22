@@ -91,6 +91,17 @@ Builds 1-3 per `build-spec.md`, each an Opus agent, typecheck clean and the full
   the edge's margin. So `formSpread` goes to 0 (R88 / R95: a winnable quest is won for sure; Build 3).
 - **The auto-player after the merge** (the golden's six seeds × 60 weeks, a look, no tuning): one seed empties its company
   by week 20 (Drink, then Food), as 2-3 of 6 did on main before tonight (NOW.md); quests won 15-59 a seed, nearly all.
+- **Build 3, the counter mods and items** (fix/inline; D-1108 its engine choices): the T3 / T4 counter mods only, on every foe
+  (hard one T3, nightmare one T3 and one T4, easy and medium none, no stars but the type's Resist); the counters squad-wide
+  from the whole pack; the item list rebuilt (coatings, charms, ward scrolls, bombs, T4s); T1 / T2 at +10%; `formSpread` 0;
+  no card level offsets; easy cards ask no boss name.
+- **The confirming run after Build 3** (`confirm-build3.ts`: the real sim, the table's balanced squad with R42's pack as items,
+  its own damage Y ÷ the pack, 3 quests a difficulty at Lv 6/11/16/21, report only, no tuning): easy won 7/12 (1.08 downs a
+  quest, HP left 20%; all three Lv 21 quests and one each at Lv 6 and 16 wiped in the 12 s fight, now with no form factor);
+  medium 12/12 (1.58 downs, 27% left); hard with its counter 12/12 (1.5 downs, 28% left), without it 0/12; nightmare with its
+  counters 8/12 (2.08 downs, 16% left; the four losses all boss fights under Ironclad or Undying, Herculean and Frenzied won
+  every one), without them 0/12. Normal fights 8.5-14 s with the pack, boss fights 11-25 s; without the counters fights
+  ran to 17-39 s on average.
 
 
 ## Verdict

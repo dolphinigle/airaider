@@ -1,8 +1,8 @@
-// Writes the game test/gui/mods.mjs loads (D-1000 to D-1003, D-1002): quest cards with starred mod chips, the item picker's counters/helps
-// tags, then a run whose big tally ticks up.
+// Writes the game test/gui/mods.mjs loads (R99, D-1002): quest cards with counter mod chips, the item picker's counters tags, then a run
+// whose big tally ticks up.
 //   npx tsx test/gui/mods-save.ts <dir>  →  <dir>/mods.json: seed 4 played by the auto-player to week 30, then on the quest board with the
 //   Arsenal at tier 3 (every T1-T3 unlock), every item good in stock, the War Room's ladder open to the nightmare, the medium card dealt
-//   Ambush 1½★ and Evasive 1★ (Vigil charm and Paralytic Poison counter them; the Padded jack and the bombs help), picked and filled.
+//   Ambush (R99: the Vigil charm counters it), picked and filled.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { BATTLE_ITEMS, choices, newGame, step } from '../../src/engine';
@@ -25,9 +25,9 @@ s.events.active = [];
 s.quest.board = makeBoard(s);
 s.quest.plan = { quest: null, squad: [] };
 const q = s.quest.board.find(x => x.difficulty === 'medium')!;
-q.mods = ['Ambush', 'Evasive']; q.stars = { ...q.stars, Ambush: 1.5, Evasive: 1 };
+q.mods = ['Ambush'];
 q.level = Math.max(1, q.level - 2); // a run the squad wins, so the tally fills
 s = step(s, { t: 'selectQuest', quest: q.id }).state;
 s = step(s, { t: 'fillSquad' }).state;
 writeFileSync(join(dir, 'mods.json'), JSON.stringify(s));
-console.log(JSON.stringify({ save: join(dir, 'mods.json'), cards: s.quest.board.map(x => `${x.difficulty}: ${x.mods.map(m => `${m} ${x.stars?.[m as 'Swarm'] ?? ''}`).join(', ')}`), squad: s.quest.plan.squad.map(id => s.roster.mercs.find(m => m.id === id)?.battle[0]?.skill ?? 'none') }));
+console.log(JSON.stringify({ save: join(dir, 'mods.json'), cards: s.quest.board.map(x => `${x.difficulty}: ${x.mods.join(', ')}`), squad: s.quest.plan.squad.map(id => s.roster.mercs.find(m => m.id === id)?.battle[0]?.skill ?? 'none') }));

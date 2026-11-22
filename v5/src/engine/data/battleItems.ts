@@ -1,18 +1,21 @@
-// engine/data/battleItems.ts: the battle items the Arsenal unlocks (D-0977, D-0978, D-0981 to D-0985, D-0989, D-0990, D-0993, D-1001, D-1003, D-1006; the
-// Quest Rework artifact docs/design/quest-rework.artifact.html, section 7). Hand-written content: names, who carries, the goods each
-// uses, the Arsenal upgrade that unlocks it and what it answers on a quest card. Battle items are NOT goods (D-0993): nothing is
-// stocked; a picked item's upkeep comes out of the week's stock (quest/items.ts). Every number lives in P.items.
+// engine/data/battleItems.ts: the battle items the Arsenal unlocks (D-0977, D-0978, D-0981 to D-0985, D-0989, D-0990, D-0993, D-1006; Enemy
+// Mods sections 3-6, docs/design/enemy-mods.artifact.html; balance.md R93, R99). Hand-written content: names, who carries, the goods each
+// uses, the Arsenal upgrade that unlocks it and the mod it answers. Battle items are NOT goods (D-0993): nothing is stocked; a picked
+// item's upkeep comes out of the week's stock (quest/items.ts). Every number lives in P.items.
 
 import type { BattleMod, BattleSkill, DamageType } from './content';
 
-/** D-0982: the nightmare's four elite mods; one on every nightmare quest, softened (never removed) by one T4 item. */
+/** D-0982, Enemy Mods section 5: the nightmare's four T4 elite mods, one on every nightmare quest, on every foe; mitigated (never removed) by its T4 item. */
 export const ELITE_MODS = ['Undying', 'Ironclad', 'Frenzied', 'Herculean'] as const;
 export type EliteMod = (typeof ELITE_MODS)[number];
 
-/** What an item does in the engine (fight/sim.ts, fight/index.ts fightLine, quest/run.ts read it). */
-export type ItemEffect =
-  | 'bandages' | 'whetstone' | 'jack' | 'map' | 'draught' | 'salts'
-  | 'bomb' | 'explosion' | 'arcana' | 'poison' | 'blessing' | 'soften';
+/**
+ * What an item does in the engine (fight/sim.ts, fight/index.ts fightLine, quest/run.ts read it). T1 / T2 on their carrier (R93: +10%
+ * each); the T3 and T4 counters squad-wide, all quest, carrier down or not, only on a quest with their mod (Enemy Mods section 1):
+ * `counter` disables its T3 mod and the squad deals +20% to the foes with it; `ward` (a ward scroll) the squad takes 5/9 of its touched
+ * element; `bomb` breaks its skin and hits every foe on its own timer; `soften` mitigates the T4 mod to × 1.3 and the squad deals +69%.
+ */
+export type ItemEffect = 'bandages' | 'whetstone' | 'jack' | 'map' | 'draught' | 'salts' | 'counter' | 'ward' | 'bomb' | 'soften';
 
 export interface BattleItemDef {
   id: string;
@@ -20,83 +23,76 @@ export interface BattleItemDef {
   tier: 1 | 2 | 3 | 4;
   /** Who may carry it: anyone (an improviser too, D-0631), or one fighting class (the merc's fighting skill). */
   who: 'any' | BattleSkill;
-  /** D-0983, D-1006: the goods it uses (T1 cheap goods; a T4 softener an essence plus one other good, the price split half and half). */
+  /** D-0983, D-1006: the goods it uses (T1 cheap goods; a T4 an essence plus one other good, the price split half and half). */
   goods: string[];
   /** The Arsenal upgrade (its card's special label) that unlocks it; a T3 group shares one (D-0982). */
   unlock: string;
   effect: ItemEffect;
-  /** bomb, poison: its element. */
+  /** ward, bomb: its element. */
   type?: DamageType;
-  /** D-1001, D-1003: the starred mod it switches off (a poison on the foe its carrier hits, a blessing quest-wide). */
+  /** A T3 item: the counter mod it answers (Enemy Mods section 4). */
   mod?: BattleMod;
+  /** A T4 item: the elite mod it mitigates (section 5). */
   elite?: EliteMod;
   /** One line in plain words (the picker and the text UI). */
   text: string;
 }
 
-const bomb = (type: DamageType, name: string): BattleItemDef => ({
-  id: `bomb-${type.toLowerCase()}`, name, tier: 3, who: 'Ranged', goods: ['bombs'], unlock: 'Bombs', effect: 'bomb', type,
-  text: `an extra ${type === 'Chaos' ? 'Dark' : type} attack on every foe on its own timer, from the carrier's Ranged skill; never dodged`,
+/** Enemy Mods section 4: a Melee coating (on poison goods, as Coating: Melting): its mod off, +20% to the foes with it. */
+const coating = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
+  id, name, tier: 3, who: 'Melee', goods: ['poison'], unlock: 'Poisons', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +20% damage to them`,
 });
-/** D-1001: a Melee poison: the carrier's hits poison the foe hit (its element a second, its mod off while it lasts). */
-const poison = (id: string, name: string, type: DamageType, mod: BattleMod, off: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Melee', goods: ['poison'], unlock: 'Poisons', effect: 'poison', type, mod,
-  text: `its hits poison the foe: ${type === 'Chaos' ? 'Dark' : type} damage a second and ${off} while it lasts`,
+/** A Spirit charm (on charms, D-1009): its mod off, +20% to the foes with it. */
+const charm = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
+  id, name, tier: 3, who: 'Spirit', goods: ['charms'], unlock: 'Blessings', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +20% damage to them`,
 });
-/** D-1003: a Spirit blessing: quest-wide, the whole squad, even with its carrier down: a counter and a buff. D-1009: on charms (was belts and clasps). */
-const blessing = (id: string, name: string, mod: BattleMod, text: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Spirit', goods: ['charms'], unlock: 'Blessings', effect: 'blessing', mod, text: `the whole squad, all quest: ${text}`,
+/** A Magic ward scroll (on magic scrolls): the squad takes 5/9 of its element (points 126, 128). */
+const ward = (type: DamageType, label: string, mod: BattleMod): BattleItemDef => ({
+  id: `ward-${type.toLowerCase()}`, name: `${label} ward scroll`, tier: 3, who: 'Magic', goods: ['magic scrolls'], unlock: 'Scrolls', effect: 'ward', type, mod,
+  text: `the whole squad, all quest: takes 44% less ${label} damage from ${mod} foes`,
+});
+/** A Ranged bomb (on bombs, points 125, 128): its first throw breaks every foe's skin, then a throw every 2 s hits every foe. */
+const bomb = (type: DamageType, name: string, mod: BattleMod): BattleItemDef => ({
+  id: `bomb-${type.toLowerCase()}`, name, tier: 3, who: 'Ranged', goods: ['bombs'], unlock: 'Bombs', effect: 'bomb', type, mod,
+  text: `the whole squad, all quest: breaks the ${mod} foes' skin at the start of each fight, then hits every foe every 2 s (double on the broken skin)`,
 });
 
 export const BATTLE_ITEMS: BattleItemDef[] = [
-  // T1: between fights, general buffs (D-0981, D-0983); D-1006: on cheap goods
-  { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 20% more of its max HP after each fight' },
-  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+25% damage all quest' },
-  { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+25% max HP all quest' },
-  // T2: reactive, in the fight
+  // T1: general buffs on the carrier (D-0981, D-0983; R93: +10% each); D-1006: on cheap goods
+  { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 10% more of its max HP over the quest, shared over the heals between its fights' },
+  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+10% damage all quest' },
+  { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+10% max HP all quest' },
+  // T2: reactive
   { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+10% level on any check it takes' },
-  { id: 'draught', name: 'Healing draught', tier: 2, who: 'any', goods: ['potion'], unlock: 'Healing draught', effect: 'draught', text: 'once a quest, below 50% HP, heals 50% of its max HP' },
-  { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 30% HP with no injury' },
-  // T3: one group a class (D-1001, D-1003)
-  bomb('Fire', 'Fire Bomb'), bomb('Frost', 'Frost Bomb'), bomb('Lightning', 'Lightning Bomb'), bomb('Spirit', 'Spirit Bomb'), bomb('Chaos', 'Dark Bomb'),
-  { id: 'explosion', name: 'Scroll: Explosion', tier: 3, who: 'Magic', goods: ['magic scrolls'], unlock: 'Scrolls', effect: 'explosion', text: "an extra attack on every foe in the caster's element, on its own timer; never dodged" },
-  { id: 'arcana', name: 'Scroll: Arcana', tier: 3, who: 'Magic', goods: ['magic scrolls'], unlock: 'Scrolls', effect: 'arcana', text: "an extra big hit on the foe with the most HP in the caster's element, on its own timer; never dodged" },
-  poison('venom', 'Venom', 'Chaos', 'Vampiric', "it can't drink life (Vampiric)"),
-  poison('paralytic', 'Paralytic Poison', 'Lightning', 'Evasive', "it can't evade (Evasive)"),
-  poison('corrosive', 'Corrosive Poison', 'Fire', 'Thorns', 'no thorns (Thorns)'),
-  poison('numbing', 'Numbing Poison', 'Frost', 'Volatile', 'no burst when it dies (Volatile)'),
-  poison('soulbane', 'Soulbane Poison', 'Spirit', 'Ethereal', 'it turns solid (Ethereal)'),
-  blessing('withering', 'Withering rite', 'Regenerating', "foes can't regenerate; +10% max HP"),
-  blessing('purifying', 'Purifying incense', 'Venomous', 'no poison from foes; +20% Melee and Ranged damage'),
-  blessing('vigil', 'Vigil charm', 'Ambush', 'no Ambush slow; +10% attack speed'),
-  blessing('nullward', 'Null ward', 'Mirrored', 'no magic reflection (Mirrored); +20% Magic and Spirit damage'),
-  // T4: soften the nightmare's elite mod, for the whole squad all quest (D-0990); D-1003: the Ironclad one renamed Coating: Melting
-  { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Magic', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 30% HP, not 100%' },
-  { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'poison'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 30% less damage, not 60%' },
-  { id: 'incense', name: 'Chilling incense', tier: 4, who: 'Spirit', goods: ['frost essence', 'fragrance'], unlock: 'Chilling incense', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 30% faster, not twice as fast' },
-  { id: 'smoke', name: 'Blinding smoke', tier: 4, who: 'Ranged', goods: ['dark essence', 'bombs'], unlock: 'Blinding smoke', effect: 'soften', elite: 'Herculean', text: 'Herculean foes deal 30% more damage, not double' },
+  { id: 'draught', name: 'Healing draught', tier: 2, who: 'any', goods: ['potion'], unlock: 'Healing draught', effect: 'draught', text: 'once a quest, below 50% HP, heals 10% of its max HP' },
+  { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 10% HP with no injury' },
+  // T3: three counters a class (Enemy Mods section 4): Melee coatings, Spirit charms, Magic ward scrolls, Ranged bombs
+  coating('venom', 'Coating: Venom', 'Vampiric', 'foes cannot drink life (Vampiric)'),
+  coating('corrosive', 'Coating: Corrosive', 'Thorns', 'no thorns (Thorns)'),
+  coating('soulbane', 'Coating: Soulbane', 'Ethereal', 'the foes turn solid (Ethereal)'),
+  charm('withering', 'Withering rite', 'Regenerating', 'foes cannot regenerate (Regenerating)'),
+  charm('nullward', 'Null ward', 'Mirrored', 'no magic reflection (Mirrored)'),
+  charm('vigil', 'Vigil charm', 'Ambush', 'no Ambush slow (Ambush)'),
+  ward('Fire', 'Fire', 'Fire-touched'), ward('Frost', 'Frost', 'Frost-touched'), ward('Lightning', 'Storm', 'Storm-touched'),
+  bomb('Physical', 'Shrapnel Bomb', 'Iron-skinned'), bomb('Spirit', 'Spirit Bomb', 'Hex-skinned'), bomb('Chaos', 'Dark Bomb', 'Radiant-skinned'),
+  // T4: mitigate the nightmare's elite mod to × 1.3, the squad deals +69% to its foes (section 5); D-1003: the Ironclad one Coating: Melting
+  { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Magic', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 30% HP, not 100%; +69% damage to them' },
+  { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'poison'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 23% less damage, not half; +69% damage to them' },
+  { id: 'incense', name: 'Chilling incense', tier: 4, who: 'Spirit', goods: ['frost essence', 'fragrance'], unlock: 'Chilling incense', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 30% faster, not twice as fast; +69% damage to them' },
+  { id: 'smoke', name: 'Blinding smoke', tier: 4, who: 'Ranged', goods: ['dark essence', 'bombs'], unlock: 'Blinding smoke', effect: 'soften', elite: 'Herculean', text: 'Herculean foes deal 30% more damage, not double; +69% damage to them' },
 ];
 export const BATTLE_ITEM: Record<string, BattleItemDef> = Object.fromEntries(BATTLE_ITEMS.map(x => [x.id, x]));
 
-/** D-0982: what each elite mod does, in words (the card shows it in red with its softener). */
+/** Enemy Mods section 5: what each elite mod does left on, in words (the card shows it in red with its T4 item). */
 export const ELITE_TEXT: Record<EliteMod, string> = {
-  Undying: 'foes rise again at 100% HP', Ironclad: 'foes take 60% less damage', Frenzied: 'foes attack twice as fast', Herculean: 'foes deal double damage',
+  Undying: 'each foe rises once at full HP', Ironclad: 'foes take half damage', Frenzied: 'foes attack twice as fast', Herculean: 'foes deal double damage',
 };
 
 /**
- * D-1001, D-1003 (the Quest Rework artifact v18, section 7's mod table): what answers each card trait. `counters` switch it off (or,
- * Swarm and Resist, beat it head on); `helps` the artifact's indirect help. The quest screen tags a packable item with them.
+ * R99, Enemy Mods sections 4-6 (point 134): what answers each counter mod on a card: its one T3 item (`counters`); `helps` the items
+ * that help without answering it (none: a counter mod needs its answer; leaving the classes it hurts at home is the other answer).
+ * The quest screen tags a packable item with them.
  */
-export const MOD_ANSWERS: Record<string, { counters: string[]; helps: string[] }> = {
-  Regenerating: { counters: ['withering'], helps: ['arcana'] },
-  Vampiric: { counters: ['venom'], helps: [] },
-  Evasive: { counters: ['paralytic'], helps: ['bomb', 'explosion', 'arcana'] },
-  Thorns: { counters: ['corrosive'], helps: ['bomb', 'explosion', 'arcana'] },
-  Mirrored: { counters: ['nullward'], helps: [] },
-  Volatile: { counters: ['numbing'], helps: ['jack'] },
-  Ethereal: { counters: ['soulbane'], helps: ['bomb', 'explosion', 'arcana', 'nullward'] },
-  Venomous: { counters: ['purifying'], helps: ['draught', 'bandages'] },
-  Ambush: { counters: ['vigil'], helps: ['jack', 'salts'] },
-  Swarm: { counters: ['bomb', 'explosion'], helps: [] },
-  'Single target': { counters: [], helps: ['arcana', 'whetstone', 'draught'] },
-};
+export const MOD_ANSWERS: Record<string, { counters: string[]; helps: string[] }> = Object.fromEntries(
+  BATTLE_ITEMS.filter(d => d.mod).map(d => [d.mod!, { counters: [d.id], helps: [] }]),
+);

@@ -11,8 +11,8 @@ export const SKILL_ICON: Record<string, string> = { ...SKILL_GLYPH, ...BATTLE_GL
 export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '🔥', Frost: '❄️', Lightning: '⚡', Chaos: '🌀', Spirit: '💫' };
 export const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
 export const MOD_ICON: Record<string, string> = {
-  Swarm: '🐜', 'Single target': '🎯', Evasive: '💨', Thorns: '🌵', Regenerating: '💚', Boss: '👑',
-  Vampiric: '🦇', Venomous: '🐍', Ambush: '🕸️', Volatile: '💥', Mirrored: '🪞', Ethereal: '👻', // D-1001
+  Thorns: '🌵', Regenerating: '💚', Vampiric: '🦇', Ambush: '🕸️', Mirrored: '🪞', Ethereal: '👻', // R99: the T3 counter mods
+  'Fire-touched': '🔥', 'Frost-touched': '❄️', 'Storm-touched': '⚡', 'Iron-skinned': '🛡️', 'Hex-skinned': '🔮', 'Radiant-skinned': '🌟',
 };
 const GOOD_ICON: Record<string, string> = {
   vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', fertilizer: '🪱',

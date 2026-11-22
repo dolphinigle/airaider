@@ -17,7 +17,7 @@ describe('D-1102 point 8: skipping the quest no longer eases the threat', () => 
     s = go(s, { t: 'skipQuest' }, { t: 'endWeek' });
     const p = med(s.prep!.board);
     expect(p.eased).toBeUndefined();
-    expect(p.level).toBe(Math.max(1, worldLevel(s, squadSize(s)) + (P.quest.levelOffset.medium ?? 0)));
+    expect(p.level).toBe(Math.max(1, worldLevel(s, squadSize(s)))); // R88: every card at the world level (no level offset)
   });
 
   it('the End week summary has no easing line', () => {

@@ -138,7 +138,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
       {q.stands != null && <Stays s={s} q={q} />}
-      {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · softened by {el.softener} ({el.who})</span>}
+      {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · {el.softener} ({el.who}) answers it: {el.answered}</span>}
       <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>
       {checkPreview(s, q, sq, packOf(s, q)).map((c, i) => ( // D-1103 points 153-154: each check's node, skill, odds and stake as plain text (text-UI parity)
         <span key={`ck${i}`} className="qb-slotsline" data-testid="check-line">{c.prize ? '🎁' : '⚠'} {c.place} · {c.skill} {c.unit ? `${c.name.split(' ')[0]} ${pct(c.chance)}` : 'nobody has it'} · {c.stake}</span>

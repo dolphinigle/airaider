@@ -52,7 +52,7 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
   // D-0993: the pack departs as planned while the stock still covers it; its upkeep is drawn as the week resolves (runHomeWork)
   const items = packAtDeparture(s, quest, ev), upkeep = packCost(s, quest, items);
   s.quest.run = {
-    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id], items)])), // D-0406: Dread Fog starts the squad at half HP
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id])])), // D-0406: Dread Fog starts the squad at half HP
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [],
     ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
@@ -126,7 +126,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     // whole HP (E-0039 playtest r5: the run line read 235.75 HP); shown as a heal event (GUI) and a run log line (both UIs)
     const end = res.events.at(-1)?.at ?? 0, healed: string[] = [];
     for (const m of living(s, run)) {
-      const it = run.items?.[m.id], mx = questMaxHp(m, it, run.items), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it) * mx)); // D-0983: the Bandages, the Padded jack
+      const it = run.items?.[m.id], mx = questMaxHp(m, it), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it, q.nodes.filter(x => x.kind === 'fight').length, q.nodes.slice(idx + 1).some(x => x.kind === 'fight')) * mx)); // D-0983, R93: the Bandages, the Padded jack
       run.hp[m.id] = hp;
       if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).` }); healed.push(`${m.name} +${hp - was} HP`); }
     }
@@ -174,8 +174,7 @@ function itemsFired(res: FightResult, items: Record<string, string> | undefined)
   return res.mercs.flatMap(m => {
     const id = items[m.id], d = id ? BATTLE_ITEM[id] : undefined;
     if (!id || !d) return [];
-    const fired = !!m.spent || res.events.some(e => (e.t === 'act' && e.kind === 'item' && e.unit === m.id)
-      || (d.effect === 'poison' && e.t === 'hurt' && e.side === 'foe' && e.cause.split(', ').includes(d.name)));
+    const fired = !!m.spent || res.events.some(e => e.t === 'act' && e.kind === 'item' && e.unit === m.id);
     return fired ? [{ unit: m.id, item: id }] : [];
   });
 }
@@ -200,7 +199,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   else {
     const lost: string[] = [];
     for (const x of alive) {
-      const mx = questMaxHp(x, run.items?.[x.id], run.items), was = run.hp[x.id] ?? 1, hp = Math.max(1, was - Math.round(P.foes.fightShare * mx));
+      const mx = questMaxHp(x, run.items?.[x.id]), was = run.hp[x.id] ?? 1, hp = Math.max(1, was - Math.round(P.foes.fightShare * mx));
       run.hp[x.id] = hp;
       lost.push(`${x.name} −${was - hp} HP (${hp}/${mx})`);
     }

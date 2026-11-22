@@ -24,6 +24,7 @@ export interface QuestReq extends ReqBase {
   // (D-0466, D-0467): `leans` the skills and qualities it is known for, `is` what it is (X2: a race or body word, a gender, a Material's Type)
   drops: { kind: string; star: string; leans: string[]; is?: string[] }[];
   goal: string; bossWord: string;                // hashed atoms for the hook's job and the boss's name (E-0040: variety)
+  boss: boolean;                                 // the card has a boss to name (E-0387 section 9: easy has none, point 136)
 }
 
 /** A quest run (D-0309): lines in the order the run shows them. */

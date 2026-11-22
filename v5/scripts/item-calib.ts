@@ -92,7 +92,7 @@ for (const f of files) {
       };
       add(rows[q.difficulty] ??= row());
       if (process.env.BYMOD) for (const md of [...q.mods, ...(q.resist ? ['Resist'] : [])]) add(byMod[`${q.difficulty} ${md}`] ??= row());
-      if (process.env.VERBOSE) console.log(`${f.split('/').pop()} b${k} ${q.difficulty}${q.elite ? '/' + q.elite : ''} Lv${q.level} sz${q.size} ${q.family} ${q.mods.map(m => `${m}${q.stars?.[m as 'Swarm'] ?? ''}`).join('+')} weak ${q.weak} res ${q.resist}${q.stars?.Resist ?? ''}: ${[e0.win, b0.win, wrong, right, match].map(x => Math.round(x * 100)).join(' / ')} inj ${(e0.downs / q.size).toFixed(2)}/${(b0.downs / q.size).toFixed(2)} pack ${Object.values(pk.items).join(',')} basics ${Object.values(bk.items).join(',')} · squad ${e.squad.map(id => { const m = s.roster.mercs.find(x => x.id === id)!; return `${m.battle[0]?.skill ?? 'imp'}${m.level}`; }).join(' ')}`);
+      if (process.env.VERBOSE) console.log(`${f.split('/').pop()} b${k} ${q.difficulty}${q.elite ? '/' + q.elite : ''} Lv${q.level} sz${q.size} ${q.family} ${q.mods.join('+')} weak ${q.weak} res ${q.resist}${q.stars?.Resist ?? ''}: ${[e0.win, b0.win, wrong, right, match].map(x => Math.round(x * 100)).join(' / ')} inj ${(e0.downs / q.size).toFixed(2)}/${(b0.downs / q.size).toFixed(2)} pack ${Object.values(pk.items).join(',')} basics ${Object.values(bk.items).join(',')} · squad ${e.squad.map(id => { const m = s.roster.mercs.find(x => x.id === id)!; return `${m.battle[0]?.skill ?? 'imp'}${m.level}`; }).join(' ')}`);
     }
   }
 }

@@ -10,7 +10,7 @@ import { buildTier, goodValue, nodeCost, nodeDef, treeOf } from '../src/engine/b
 import { makeBuilding } from '../src/engine/base';
 import balanceJson from '../src/engine/data/balance.json';
 import { runFight } from '../src/engine/fight/sim';
-import { fightLine, questMaxHp, softens } from '../src/engine/fight';
+import { fightLine, healShare, questMaxHp, softens } from '../src/engine/fight';
 import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
 import { arsenalE, canPack, itemCost, itemOptions, itemSlots, packCost, unlockedItems } from '../src/engine/quest/items';
 import { checkChance } from '../src/engine/quest/run';
@@ -88,9 +88,9 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(LEDGER.prestige.Museum!.find(r => r.tier === 3)).toMatchObject({ label: 'Talismans', goods: ['charms'] });
     expect(toggles('Pasture').find(x => x[0] === 'Salt Lick')).toEqual(['Salt Lick', 3, ['salt']]);
   });
-  it('charms go to the Museum\'s Talismans, the Common Room\'s Fortune Telling (D-1015), spirit essence and the four Spirit blessings only', () => {
-    const blessings = BATTLE_ITEMS.filter(d => d.effect === 'blessing');
-    expect(blessings).toHaveLength(4);
+  it('charms go to the Museum\'s Talismans, the Common Room\'s Fortune Telling (D-1015), spirit essence and the three Spirit charms only (R99)', () => {
+    const blessings = BATTLE_ITEMS.filter(d => d.who === 'Spirit' && d.tier === 3);
+    expect(blessings.map(d => d.id)).toEqual(['withering', 'nullward', 'vigil']);
     for (const d of blessings) expect(d).toMatchObject({ who: 'Spirit', goods: ['charms'], unlock: 'Blessings' });
     expect(BATTLE_ITEMS.filter(d => d.goods.includes('charms')).map(d => d.id)).toEqual(blessings.map(d => d.id));
     expect(BATTLE_ITEMS.some(d => d.goods.includes('belts and clasps'))).toBe(false);
@@ -127,7 +127,7 @@ describe('D-0978: the Arsenal', () => {
   });
   it('one upgrade a T1, T2 or T4 item, one a whole T3 group; only bought upgrades unlock', () => {
     const s = arsenal(newGame({ seed: 2 }), 3, ['Bandages', 'Bombs']);
-    expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'bomb-fire', 'bomb-frost', 'bomb-lightning', 'bomb-spirit', 'bomb-chaos']);
+    expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'bomb-physical', 'bomb-spirit', 'bomb-chaos']); // R99: Shrapnel, Spirit, Dark
   });
   it('its E divides each item\'s goods (x 1/E), as the Warehouse\'s does', () => {
     const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { wp: 10 } as Quest, d = BATTLE_ITEM.bandages!; // D-1019: an item's upkeep is its tier's share of a merc's WP on the card
@@ -225,14 +225,22 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
   });
 });
 
-describe('D-0983: the items in the fight', () => {
+describe('D-0983, R93: the items in the fight (T1 / T2 at +10% on the carrier)', () => {
   const mercOf = (s: GameState): Merc => s.roster.mercs[0]!;
-  it('the Whetstone adds 25% to its carrier\'s hit; the Padded jack 25% max HP', () => {
+  it('the Whetstone adds 10% to its carrier\'s hit; the Padded jack 10% max HP', () => {
     const s = newGame({ seed: 3 }), m = mercOf(s), hp = { [m.id]: 50 };
     const bare = fightLine(s, [m], hp)[0]!;
-    expect(fightLine(s, [m], hp, { [m.id]: 'whetstone' })[0]!.hit).toBeCloseTo(bare.hit * 1.25);
+    expect(fightLine(s, [m], hp, { [m.id]: 'whetstone' })[0]!.hit).toBe(Math.max(1, Math.round(bare.hit * 1.1)));
     expect(fightLine(s, [m], hp, { [m.id]: 'jack' })[0]!.maxHp).toBe(questMaxHp(m, 'jack'));
-    expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * 1.25));
+    expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * 1.1));
+    expect([P.items.whetstone, P.items.jack]).toEqual([0.1, 0.1]);
+  });
+  it('Bandages: 10% of max HP over the quest, 10% ÷ (fights − 1) more at each between-fight heal', () => {
+    expect(healShare('bandages', 2, true)).toBeCloseTo(P.fight.healAfterFight + 0.1, 9); // medium's one heal between
+    expect(healShare('bandages', 3, true)).toBeCloseTo(P.fight.healAfterFight + 0.05, 9); // a 3-fight quest's two
+    expect(healShare('bandages', 3, false)).toBe(P.fight.healAfterFight); // after the last fight: no fight follows
+    expect(healShare('bandages', 1, false)).toBe(P.fight.healAfterFight); // easy's one fight: no heal between
+    expect(healShare('whetstone', 3, true)).toBe(P.fight.healAfterFight);
   });
   it('the Map: its carrier takes the check at effective level × 1.1 (E-0387 build spec section 7, the T1 / T2 +10%; was +30% on the odds)', () => {
     const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;
@@ -242,24 +250,27 @@ describe('D-0983: the items in the fight', () => {
     expect(checkChance(m, 'Lore', 12, 'map')).toBeCloseTo(at(effLevel(m, 'Lore') * (1 + P.items.map)), 9);
     expect(P.items.map).toBe(0.1);
   });
-  it('Smelling salts stand the carrier up once at 30% HP, no injury; the Healing draught heals 50% once below 50%', () => {
+  it('Smelling salts stand the carrier up once at 10% HP, no injury; the Healing draught heals 10% once below 50%', () => {
     const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });
     const salts = runFight(fight({ mercs: [plainMerc('a', { item: 'salts' })], foes: [big] }), seedRng(1));
-    expect(salts.events.some(e => e.t === 'heal' && /Smelling salts/.test(e.text))).toBe(true);
+    const up = salts.events.find(e => e.t === 'heal' && /Smelling salts/.test(e.text));
+    expect(up && up.t === 'heal' && up.hp).toBe(10);
     expect(salts.mercs[0]!.spent).toBe(true);
     const spentAlready = runFight(fight({ mercs: [plainMerc('a', { item: 'salts', spent: true })], foes: [big] }), seedRng(1));
     expect(spentAlready.events.some(e => e.t === 'heal' && /Smelling salts/.test(e.text))).toBe(false);
     const dr = runFight(fight({ mercs: [plainMerc('a', { item: 'draught' })], foes: [foe('f', { hp: 5000, maxHp: 5000, hit: 20, timer: 1 })] }), seedRng(1), {});
-    expect(dr.events.some(e => e.t === 'heal' && /Healing draught/.test(e.text))).toBe(true);
+    const sip = dr.events.find(e => e.t === 'heal' && /Healing draught/.test(e.text));
+    expect(sip && sip.t === 'heal' && sip.amount).toBe(10);
   });
-  it('a Bomb fires on its own timer, in its element, at every foe; a Scroll: Arcana hits the strongest foe', () => {
-    const r = runFight(fight({ mercs: [plainMerc('a', { cls: 'Ranged', item: 'bomb-fire' })], foes: [foe('f1'), foe('f2'), foe('f3')], weak: 'Fire' }), seedRng(2));
-    const shot = r.events.find(e => e.t === 'act' && e.kind === 'item');
-    expect(shot && shot.t === 'act' && shot.type).toBe('Fire');
-    expect(shot && shot.t === 'act' && shot.hits.length).toBe(3);
-    const ar = runFight(fight({ mercs: [plainMerc('a', { cls: 'Magic', type: 'Frost', item: 'arcana' })], foes: [foe('f1'), foe('boss', { hp: 900, maxHp: 900, boss: true })] }), seedRng(2));
-    const a = ar.events.find(e => e.t === 'act' && e.kind === 'item');
-    expect(a && a.t === 'act' && a.hits.map(h => h.to)).toEqual(['boss']);
+  it('R99: the T3 counters on their goods (coatings, charms, ward scrolls, bombs); the old poisons, Purifying incense, Explosion, Arcana and the element bombs gone', () => {
+    const t3 = BATTLE_ITEMS.filter(d => d.tier === 3);
+    expect(t3.map(d => [d.who, d.goods[0], d.unlock])).toEqual([
+      ...Array(3).fill(['Melee', 'poison', 'Poisons']), ...Array(3).fill(['Spirit', 'charms', 'Blessings']),
+      ...Array(3).fill(['Magic', 'magic scrolls', 'Scrolls']), ...Array(3).fill(['Ranged', 'bombs', 'Bombs'])]);
+    for (const id of ['paralytic', 'numbing', 'purifying', 'explosion', 'arcana', 'bomb-fire', 'bomb-frost', 'bomb-lightning']) expect(BATTLE_ITEM[id], id).toBeUndefined();
+    // a bomb packed on a quest without its skin does nothing
+    const r = runFight(fight({ mercs: [plainMerc('a', { cls: 'Ranged', item: 'bomb-physical' })], foes: [foe('f1'), foe('f2')], pack: { a: 'bomb-physical' } }), seedRng(2));
+    expect(r.events.some(e => e.t === 'act' && e.kind === 'item')).toBe(false);
   });
 });
 
@@ -270,7 +281,7 @@ describe('D-0982, D-0990: the nightmare\'s elite mods', () => {
     expect(ELITE_MODS).toContain(b.find(q => q.difficulty === 'nightmare')!.elite);
     expect(b.filter(q => q.difficulty !== 'nightmare').every(q => !q.elite)).toBe(true);
   });
-  it('Ironclad cuts the damage foes take, Undying foes rise again, Frenzied and Herculean hit harder; a softener (any squad carrier) softens it', () => {
+  it('Ironclad cuts the damage foes take, Undying foes rise again, Frenzied and Herculean hit harder; its T4 item (any squad carrier) mitigates it', () => {
     const one = (o: Partial<FightInput>) => runFight(fight({ foes: [foe('f', { hp: 400, maxHp: 400, hit: 1 })], ...o }), seedRng(5));
     const plain = one({});
     expect(one({ elite: 'Ironclad' }).seconds).toBeGreaterThan(plain.seconds);

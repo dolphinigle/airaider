@@ -18,11 +18,10 @@ export const FAMILY: Record<string, string> = {
 };
 /** D-0295: battle mods as the fight twist they make */
 export const BATTLE_MOD: Record<string, string> = {
-  Swarm: 'many weak foes', 'Single target': 'one big foe', Evasive: 'foes that are hard to hit', Thorns: 'foes that hurt whoever hits them',
-  Regenerating: 'foes that heal', Boss: 'a boss',
-  // D-1001: the new mods
-  Vampiric: 'foes that drink life', Venomous: 'foes with poisoned hits', Ambush: 'foes that strike first', Volatile: 'foes that burst when slain',
-  Mirrored: 'foes that reflect spells', Ethereal: 'ghostly foes',
+  // R99: the T3 counter mods
+  Thorns: 'foes that hurt whoever hits them', Regenerating: 'foes that heal', Vampiric: 'foes that drink life', Ambush: 'foes that strike first',
+  Mirrored: 'foes that reflect spells', Ethereal: 'ghostly foes', 'Fire-touched': 'foes that hit with fire', 'Frost-touched': 'foes that hit with frost',
+  'Storm-touched': 'foes that hit with lightning', 'Iron-skinned': 'foes with iron skin', 'Hex-skinned': 'foes with hexed skin', 'Radiant-skinned': 'foes with radiant skin',
 };
 /** D-0298: what each non-battle skill is about, so a check or a pick reads as a scene */
 export const SKILL: Record<string, string> = {

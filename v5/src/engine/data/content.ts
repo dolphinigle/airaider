@@ -161,11 +161,18 @@ export const FAMILY_TYPES: Record<Exclude<Family, 'Unknown'>, { weak: DamageType
   Beast: { weak: 'Frost', resist: 'Lightning' }, Humanoid: { weak: 'Chaos', resist: 'Fire' },
 };
 
-/** D-0295, D-1000, D-1001: the battle mods a quest carries (the family's Weak/Resist sit on the quest separately; Warded was cut). */
-export const BATTLE_MODS = ['Swarm', 'Single target', 'Evasive', 'Thorns', 'Regenerating', 'Vampiric', 'Venomous', 'Ambush', 'Volatile', 'Mirrored', 'Ethereal', 'Boss'] as const;
+/**
+ * R99, Enemy Mods section 4 (D-1103 points 121-134): the quest mods are the T3 counter mods only, no stars, on every foe of the quest:
+ * one on every hard and nightmare card, none on easy and medium (the nightmare's T4 sits on Quest.elite). Swarm, Single target,
+ * Evasive, Volatile and Venomous are gone (points 108, 123, 132, 134). The enemy type's Weak / Resist sit on the quest separately.
+ */
+export const BATTLE_MODS = ['Regenerating', 'Vampiric', 'Thorns', 'Mirrored', 'Ethereal', 'Ambush', 'Fire-touched', 'Frost-touched', 'Storm-touched', 'Iron-skinned', 'Hex-skinned', 'Radiant-skinned'] as const;
 export type BattleMod = (typeof BATTLE_MODS)[number];
-/** D-1000, D-1001: the mods with a star (1-5, half stars between), plus the family's Resist; Single target, the boss and Weakness (a flat x2) have none. */
-export const STARRED_MODS = ['Swarm', 'Evasive', 'Thorns', 'Regenerating', 'Vampiric', 'Venomous', 'Ambush', 'Volatile', 'Mirrored', 'Ethereal', 'Resist'] as const;
+/** Enemy Mods section 4 (point 128): a touched mod's element (the foes' damage, × 1.5); a skin's element (only that element's bomb breaks it). Storm = Lightning, Dark = Chaos. */
+export const TOUCHED: Partial<Record<BattleMod, DamageType>> = { 'Fire-touched': 'Fire', 'Frost-touched': 'Frost', 'Storm-touched': 'Lightning' };
+export const SKINNED: Partial<Record<BattleMod, DamageType>> = { 'Iron-skinned': 'Physical', 'Hex-skinned': 'Spirit', 'Radiant-skinned': 'Chaos' };
+/** D-1000: the one star left on a card: the enemy type's Resist (R99: the counter mods have none). */
+export const STARRED_MODS = ['Resist'] as const;
 export type StarredMod = (typeof STARRED_MODS)[number];
 
 /** D-0294 (D-0556 version 3: Leech deleted): the mods on a fighter's one attack. 'to X' conversions are written `{ mod: 'to', type }`. */

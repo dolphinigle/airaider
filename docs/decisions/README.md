@@ -964,4 +964,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1105](D-1105-the-squad-is-the-difficulty-s-easy-2-medium-and-harder-alway.md) | "The squad is the difficulty's: easy 2, medium and harder always 3; the War Room's Squads of three upgrade removed" | accepted, amended by D-1106 | designer | 2026-11-22 |
 | [D-1106](D-1106-week-1-s-easy-quest-takes-one-merc.md) | "Week 1's easy quest takes one merc; the easy squad is 2 from the second fighter's Lv 2" | accepted | designer | 2026-11-23 |
 | [D-1107](D-1107-the-checks-build-engine-choices-for-the-reward-check-the-haz.md) | "The checks build: engine choices for the reward check, the hazards and the treasure node" | accepted | claude | 2026-11-23 |
+| [D-1108](D-1108-the-counter-mods-build-engine-choices-for-the-t3-and-t4-coun.md) | "The counter mods build: engine choices for the T3 and T4 counters, the new item list and Build 3's extras" | accepted | claude | 2026-11-23 |
 <!-- index:end -->

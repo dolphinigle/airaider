@@ -27,7 +27,7 @@ function sums(st: GameState): void {
 }
 
 describe('D-0740 the goods breakdown', () => {
-  const s = playTo(3, 21); // D-1101 point 1 moved the rungs: week 21 has need and tile lines (week 24 no longer on seed 3); a seed whose company stands at week 21 (E-0387 Builds 1-2: seed 2's runs dry of Drink by then)
+  const s = playTo(2, 21); // D-1101 point 1 moved the rungs: week 21 has need and tile lines; a seed whose company stands at week 21 (E-0387 Build 3: seed 3's company runs dry of Drink and Food by week 13, seed 2 stands again)
 
   it('every good\'s lines sum to its made and used: last week and this week\'s projection', () => {
     sums(s);

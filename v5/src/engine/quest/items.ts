@@ -5,11 +5,10 @@
 // cover cannot be picked. Pure reads plus the packItem command; the fight effects are fight/sim.ts and quest/run.ts.
 
 import { P } from '../params';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, typeLabel, type BattleItemDef } from '../data';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, type BattleItemDef } from '../data';
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
 import { err, findMerc } from '../util';
 import { attackOf } from '../roster';
-import { attackType } from '../fight';
 import { activeNodes, activeTier, buildingRelicMod, goodValue } from '../base';
 import { madeAt } from '../stock';
 
@@ -79,10 +78,9 @@ export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, 
 }
 
 /**
- * D-1001, D-1003 (the artifact section 7): what an item does for this card, as tags both UIs show (D-0467: data, not text).
- * `counters`: the starred mods it switches off (a poison, a blessing; Swarm: a bomb or Explosion hits every foe past the Guardian;
- * Resist: a bomb of another element while someone's own attack is resisted), the nightmare's elite mod for its softener; `helps`:
- * the indirect help (MOD_ANSWERS), the Weak element's bomb, a long quest, a risky check, a merc on its last injury.
+ * R99 (Enemy Mods sections 4-6): what an item does for this card, as tags both UIs show (D-0467: data, not text). `counters`: the
+ * card's counter mod its T3 item answers (MOD_ANSWERS), the nightmare's elite mod for its T4 item; `helps`: a long quest, a risky
+ * check, a merc on its last injury.
  */
 export interface ItemAnswers { counters: string[]; helps: string[] }
 export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string): ItemAnswers {
@@ -93,11 +91,6 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
     if (a.counters.some(key)) counters.push(mod);
     else if (a.helps.some(key)) helps.push(mod);
   }
-  if (d.effect === 'bomb' && q.resist && d.type !== q.resist) {
-    const resisted = s.quest.plan.squad.some(id => { const m = findMerc(s, id); return !!m && m.battle.length > 0 && attackType(m) === q.resist; });
-    if (resisted) counters.push(`Resist: ${typeLabel(q.resist)}`);
-  }
-  if (d.effect === 'bomb' && q.weak === d.type) helps.push(`Weak: ${typeLabel(d.type)}`);
   if (d.effect === 'soften' && q.elite === d.elite) counters.push(q.elite!);
   const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
   if ((d.effect === 'bandages' || d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
@@ -118,11 +111,11 @@ export function itemOptions(s: GameState, unit: string): ItemOption[] {
   });
 }
 
-/** D-0982: the quest card's elite mod line (red on the card): the mod, what it does, its softener and the class that carries it. */
-export function eliteLine(q: Pick<Quest, 'elite'>): { mod: string; text: string; softener: string; who: string } | null {
+/** D-0982, R99: the quest card's elite mod line (red on the card): the mod, what it does, its T4 item, the class that carries it and what it does answered. */
+export function eliteLine(q: Pick<Quest, 'elite'>): { mod: string; text: string; softener: string; who: string; answered: string } | null {
   if (!q.elite) return null;
   const d = BATTLE_ITEMS.find(x => x.elite === q.elite)!;
-  return { mod: q.elite, text: ELITE_TEXT[q.elite], softener: d.name, who: d.who };
+  return { mod: q.elite, text: ELITE_TEXT[q.elite], softener: d.name, who: d.who, answered: d.text };
 }
 
 /** The plan's items, kept to the squad and what still packs (a merc left, a good ran out): what departs (startRun). */

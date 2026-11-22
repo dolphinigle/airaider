@@ -60,7 +60,8 @@ describe('requests and prompts (ui-ai.md)', () => {
     expect(kinds.filter(k => k === 'recruit').length).toBe(3);
     expect(kinds.filter(k => k === 'quest').length).toBe(3); // D-0991: three easy cards as built
     expect(new Set(aiRequests(s).map(r => r.id)).size).toBe(aiRequests(s).length);
-    for (const q of s.quest.board) expect(q.deal?.mods.length).toBeGreaterThan(0);
+    for (const q of s.quest.board) expect(q.deal?.mods.length).toBe(0); // R99: easy cards are plain (no counter mod dealt)
+    for (const r of aiRequests(s)) if (r.kind === 'quest') { expect(r.mods.n).toBe(0); expect(r.boss).toBe(false); expect(promptFor(r).user).not.toMatch(/^(mods|boss):/m); } // E-0387 section 9: no boss on easy
     for (const m of s.roster.mercs) expect(m.deal).toBeTruthy();
   });
 
@@ -112,11 +113,16 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const s = newGame({ seed: 9 }), req = aiRequests(s).find(r => r.kind === 'quest')!;
     if (req.kind !== 'quest') throw new Error('no quest');
     const q0 = s.quest.board.find(q => q.id === req.ref)!;
-    const out = { ...(fakeOut(promptFor(req).schema as Sc) as Record<string, unknown>), mods: ['Dragons'], title: 'The 3 Bridges', hook: 'Burn the <b>nest</b>!', boss: 'Old Moss-Back' };
-    expect(checkReply(req, out).bad).toEqual(expect.arrayContaining(['mods', 'title', 'hook']));
+    const fake = fakeOut(promptFor(req).schema as Sc) as Record<string, unknown>;
+    const out = { ...fake, mods: ['Dragons'], title: 'The 3 Bridges', hook: 'Burn the <b>nest</b>!', boss: 'Old Moss-Back' };
+    expect(checkReply(req, out).bad).toEqual(expect.arrayContaining(['title', 'hook']));
+    // R99, E-0387 section 9: an easy card asks no mod and no boss, so neither is checked; a hard card's request picks its one counter mod off the deal
+    expect(checkReply(req, out).bad).not.toContain('mods');
+    expect(checkReply({ ...req, mods: { deal: ['Thorns', 'Ambush'], n: 1 }, boss: true }, out).bad).toEqual(expect.arrayContaining(['mods', 'title', 'hook']));
+    expect(checkReply({ ...req, mods: { deal: ['Thorns', 'Ambush'], n: 1 }, boss: true }, { ...out, mods: ['Ambush'] }).ok.mods).toEqual(['Ambush']);
     const after = step(s, { t: 'aiText', id: req.id, out }).state, q = after.quest.board.find(x => x.id === req.ref)!;
-    expect([q.mods, q.title, q.hook]).toEqual([q0.mods, q0.title, q0.hook]); // the fallbacks stand
-    expect(q.bossName).toBe('Old Moss-Back');                                 // the good field lands
+    expect([q.mods, q.title, q.hook, q.bossName]).toEqual([q0.mods, q0.title, q0.hook, q0.bossName]); // the fallbacks stand (no boss asked on easy)
+    expect(q.foeNames[0]).toBe((fake.foes as string[])[0]);                    // the good field lands
     expect(aiRequests(after).some(r => r.id === req.id)).toBe(false);         // one call per artifact
   });
 

@@ -44,8 +44,8 @@ describe('E-0039 r5: checks', () => {
     expect(squadOnes / all).toBeGreaterThan(0.6);
   }, 120000);
 
-  it('the stall pairs and Swarm / Single target never share a quest', () => {
-    for (const q of qs) for (const [a, b] of P.quest.modApart) expect(q.mods.includes(a as never) && q.mods.includes(b as never)).toBe(false);
+  it('R99: a quest carries its difficulty\'s counter mods only (hard and nightmare one, easy and medium none): no two mods ever share a quest', () => {
+    for (const q of qs) expect(q.mods.length).toBe(P.quest.modsPerQuest[q.difficulty]);
   });
 
   it('a goods drop is at most its card\'s loot part (D-1099 point 16: the rest of the budget after its gold part), the variance in, or one unit', () => {

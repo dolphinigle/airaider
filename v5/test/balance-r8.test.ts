@@ -68,7 +68,7 @@ describe('E-0043 r8a: the shown odds', () => {
 
   it('a quiet fight plays exactly as a logged one', () => {
     const s = newGame({ seed: 8 }), q = s.quest.board[1]!, m = s.roster.mercs.find(x => x.battle.length)!;
-    for (const mods of [[], ['Evasive'], ['Regenerating'], ['Swarm', 'Thorns']] as const) {
+    for (const mods of [[], ['Thorns'], ['Regenerating'], ['Ambush'], ['Iron-skinned'], ['Vampiric']] as const) {
       const input: FightInput = { level: q.level + 1, mods: [...mods], weak: null, resist: null, immune: false, mercs: [fightMerc(s, m, maxHp(m))], foes: makeFoes({ ...q, mods: [...mods] }, 0) };
       for (let k = 0; k < 5; k++) {
         const a = runFight(input, seedRng(k)), b = runFight(input, seedRng(k), { quiet: true });

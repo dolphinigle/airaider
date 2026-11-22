@@ -201,11 +201,11 @@ export function worldLevel(s: GameState, size: number): number {
  * squad's fighting level now, and the rungs until the world rises (projected from worldFromRungs; null while the clamp holds it).
  */
 export function worldView(s: GameState): { threat: number; full: number; band: number; risesIn: number | null; line: string } | null {
-  // D-0991: a board of three easy cards reads the threat off an easy card (its offset taken back)
+  // D-0991: a board of three easy cards reads the threat off an easy card (R88: every card at the world level)
   const med = s.quest.board.find(q => q.difficulty === 'medium') ?? s.quest.board.find(q => q.difficulty === 'hard') ?? s.quest.board.find(q => q.difficulty === 'easy');
   if (!med) return null;
   // `threat` the level the board's quests are made at; `full` the world level before D-0750's easing (they differ after skipped weeks)
-  const threat = Math.max(1, med.level - (P.quest.levelOffset[med.difficulty] ?? 0)), full = threat + (med.eased ?? 0), rungs = rungsPaid(s), weeks = s.quest.skipped ?? 0;
+  const threat = Math.max(1, med.level), full = threat + (med.eased ?? 0), rungs = rungsPaid(s), weeks = s.quest.skipped ?? 0;
   let risesIn: number | null = null;
   if (worldFromRungs(rungs) === full) { let n = 1; while (worldFromRungs(rungs + n) <= full && n < 100) n++; risesIn = n; }
   const band = squadLevel(s, med.size);
@@ -224,7 +224,7 @@ export const questTier = levelTier;
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
 function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[]): Quest {
   const r = s.rng, q = P.quest;
-  const id = newId(s, 'q'), level = Math.max(1, baseLevel + (q.levelOffset[difficulty] ?? 0));
+  const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
   // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
   // keeps D-0310's deal of about 3 ordered pairs or none, of Physical, Fire, Frost, Lightning and Chaos (never Spirit, point 144)
   const type = pick(r, ENEMY_TYPES), family = artFamily(type.name);
@@ -237,17 +237,10 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     [weak, resist] = p ?? [null, null];
   } else [weak, resist] = [elementType(type.weak), elementType(type.resist)];
   const immune = false; // D-1000: Immune folds into Resist's top stars (no Immune roll)
-  // D-0295, D-0310: battle mods picked from a deal of about 4; the boss is in every last fight, so it is not dealt;
-  // the pairs in P.quest.modApart never share a quest (Swarm / Single target set the foe count; r5: the stall pairs).
-  // E-0387 section 4: no mod moves the foe count (point 132), so Swarm and Single target are no longer dealt (their removal is Build 3's)
-  const deal = shuffle(r, BATTLE_MODS.filter(m => m !== 'Boss' && m !== 'Swarm' && m !== 'Single target')).slice(0, q.modDeal);
-  const mods: BattleMod[] = [];
-  const apart = (a: string, b: string): boolean => q.modApart.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
-  for (const m of deal) {
-    if (mods.length >= (q.modsPerQuest[difficulty] ?? 1)) break;
-    if (mods.some(x => apart(x, m))) continue;
-    mods.push(m);
-  }
+  // R99 (Enemy Mods section 1): the T3 counter mods, from an even deal of about 4 (D-0310; the card call may pick another from the deal):
+  // hard and nightmare one, easy and medium none (P.quest.modsPerQuest; the nightmare's T4 is quest.elite below)
+  const n = q.modsPerQuest[difficulty] ?? 0, deal = n ? shuffle(r, [...BATTLE_MODS]).slice(0, q.modDeal) : [];
+  const mods: BattleMod[] = deal.slice(0, n);
   // the line (D-0305): fights and checks in order, the last a boss fight; checks sit between fights (D-1103 point 158: their count rolled
   // here, shown on the card; dealChecks gives them their nodes once the reward is pulled), then the treasure node (point 153)
   // R88 (E-0387 section 4): fights easy 1, medium 2, hard 2 or 3 at random, nightmare 3 (P.foes.fights)
@@ -272,9 +265,9 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) check();
   }
   nodes.push({ kind: 'treasure', gold: 0, drops: [] });
-  // D-1000: a star for every dealt starred mod (an AI swap from the deal keeps one) and the Resist, from the difficulty's list
+  // D-1000: the Resist's star from the difficulty's list (R99: the counter mods have none)
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
-  for (const m of [...deal, 'Resist'] as string[]) if ((STARRED_MODS as readonly string[]).includes(m)) stars[m as StarredMod] = pick(r, starList);
+  for (const m of STARRED_MODS) stars[m] = pick(r, starList);
   const quest: Quest = {
     id, difficulty, level, size, family, foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
