@@ -128,6 +128,7 @@ td .tag { margin-top: 4px; }
     <a href="#core">1 · Core system</a>
     <a href="#levers">2 · Levers</a>
     <a href="#archetypes">2 · Enemy archetypes</a>
+    <a href="#quick">2 · Quick pass</a>
     <a href="#content">2 · Content lists</a>
     <a href="#pricing">3 · Pricing</a>
     <a href="#watch">4 · Presentation</a>
@@ -459,6 +460,79 @@ td .tag { margin-top: 4px; }
     <li class="dec"><b>Three versions of each foe: normal, elite, boss.</b> The designer, 2026-11-22, verbatim: "yea enemy have three versions i think, normal, elite, boss". Each has its own sprite; the count is presentation (step 4). <span class="tag pro">Claude's reading</span> The version sets the rarity: a normal foe at the quest's rarity, an elite a step rarer, a boss two steps; the mods follow the rarity.</li>
     <li class="dec"><b>Families lean to certain archetypes,</b> and may lack some. The designer, 2026-11-22, verbatim: "i think you can make families lean to certain archetypes" · "eg demon family have no healing archetype maybe". <span class="tag pro">Claude's reading</span> The archetypes are shared; each family has a weight for each (0 means it never deals that one), used in the rank filling. The family adds its look and its Weak and Resist.</li>
     <li class="open" hidden><b>Do archetypes belong to a family</b> (an Undead tank, a Beast tank), or are they shared with the family adding only its look and its Weak and Resist?</li>
+  </ul>
+</section>
+
+<section id="quick">
+  <div class="sec-head">
+    <span class="eyebrow">Step 2 · content, quick pass</span>
+    <h2>Quick pass: does it all fit? <span class="tag pro">Claude's draft</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"yup sure. i think we want to do a quick pass on everything first, then do a final pass later. the quick pass is just to get to see if everything works out. for example, you design archetype now (give like 4), for each design abilities. THen after that, you design mods for both quest, enemy mod, and ability mods? do we want ability mods or fold it to enemy mod for example. does quest mod affect enemy mod? things like that. Then anything else in (2). goal is we want to know if balancing budget is possible"</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="dec"><b>The counter test is for foe mods;</b> the mercs' mods (Potent, Keen, Quick …) stay as they are ("yup sure").</li>
+    <li class="dec"><b>A quick pass over all the content first, a final pass later.</b> The quick pass only checks that everything fits and that a budget can price it.</li>
+  </ul>
+
+  <h3>A. Four archetypes and their abilities</h3>
+  <p class="note">Dials around 1 against the quest level's plain foe. Each foe is dealt one ability from its archetype's pool. Ranks: S strongly, w weakly.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Archetype</th><th>Class</th><th>Ranks 1 · 2 · 3 · 4</th><th>HP ×</th><th>DPS ×</th><th>Abilities (one dealt)</th><th>Its job</th></tr></thead>
+      <tbody>
+        <tr><td><b>Tank</b></td><td>Melee</td><td class="num">S · w · – · –</td><td class="num">2.0</td><td class="num">0.5</td><td><b>Shield Wall</b>: takes 40% less (Guarded Strike) · <b>Spiked Guard</b>: struck, hits back 35% (Counter Strike) · <b>Bulwark</b>: the squad's aimed hits (the weakest, the front two) land on it instead (Protect)</td><td>holds the front so what stands behind lives</td></tr>
+        <tr><td><b>Bruiser</b></td><td>Melee</td><td class="num">S · S · – · –</td><td class="num">1.2</td><td class="num">1.0</td><td><b>Heavy Blow</b>: slow, big hits · <b>Cleave</b>: the front merc and the next for half (Cleaving Strike) · <b>Berserk</b>: harder the more hurt (Furious Strike)</td><td>the plain fighter; the line's middle weight</td></tr>
+        <tr><td><b>Sniper</b></td><td>Ranged</td><td class="num">– · w · S · S</td><td class="num">0.6</td><td class="num">1.6</td><td><b>Aimed Shot</b>: big hits on the front merc · <b>Pick Off</b>: hits the merc with the least HP · <b>Pinning Shot</b>: knocks its target's attack bar back (Staggering Shot)</td><td>big damage from behind, safe while the front stands</td></tr>
+        <tr><td><b>Mender</b></td><td>Spirit</td><td class="num">– · w · S · S</td><td class="num">0.8</td><td class="num">0.4</td><td><b>Mend</b>: heals the most hurt foe (Mending Strike) · <b>Ward</b>: the front foe blocks part of its next hit (Warding Strike) · <b>War Chant</b>: pushes the other foes' attack bars forward (Rallying Strike)</td><td>keeps the line alive; kill it first or outdamage it</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>Every ability is a merc ability or a mirror of one</b> (the superset rule): only Bulwark and Pick Off are new, and both are candidates for mercs later (a merc tank; a merc assassin).</li>
+    <li class="pro"><b>The answers the squad can bring:</b> to the tank, damage that goes past the front (Magic, Double Shot, bombs) or simply a lot of it; to the sniper and the mender, reach past the front (Magic, Finishing Shot, Double Shot, bombs) or a fast kill of the front; to Pick Off, Taunt (a battle item or a mod on a merc: the foes' aimed hits land on it).</li>
+    <li class="pro"><b>Versions.</b> Normal: the quest's rarity. Elite: one step rarer, bigger (dials × about 1.5), and it always carries a foe mod. Boss: two steps rarer, much bigger (× about 3), carries the quest's mods. Sizes are the math's.</li>
+  </ul>
+
+  <h3>B. Mods: quest mods, foe mods, ability mods</h3>
+  <ul class="rules">
+    <li class="pro"><b>Fold the foes' ability mods into foe mods.</b> A foe has one ability, so a mod on its ability and a mod on the foe are the same thing. By the counter test, a plain boost (Potent's +10%) needs no counter, so on a foe it is not a mod at all: it is size, and size comes from the version (elite, boss). So a foe has <b>one list, foe mods, each with its counter</b>. The mercs keep their ability mods as they are.</li>
+    <li class="pro"><b>A quest mod sets the foe mods, never the other way.</b> The squad is packed before it leaves, so anything that needs a specific counter must be on the card. So a foe mod is only ever one of the card's quest mods. No foe carries a mod the card does not show.</li>
+    <li class="pro"><b>Quest mods come in four types,</b> each shown on the card:</li>
+  </ul>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Type</th><th>What it does</th><th>Examples (from today's)</th><th>Counter</th></tr></thead>
+      <tbody>
+        <tr><td><b>Side-wide</b></td><td>Every foe has it</td><td>Ambush (the squad at half speed early); Fire-touched ("enemies deal Fire damage and +50% damage", the designer's)</td><td>Vigil charm; a Fire-resist potion</td></tr>
+        <tr><td><b>Carried</b></td><td>Some foes carry it: every elite and boss, and normals by the mod's star. It works while its carrier lives</td><td>Thorns, Mirrored, Evasive, Ethereal, Regenerating, Vampiric, Venomous, Volatile; at nightmare the elite four (Undying, Ironclad, Frenzied, Herculean)</td><td>the poisons, blessings and softeners as today</td></tr>
+        <tr><td><b>Spawn</b></td><td>Guarantees an archetype in the line</td><td>new: "Sniper nest" (a Sniper at rank 3), "Field medic" (a Mender), "Shield line" (two Tanks)</td><td>the archetype's answer (reach, burst)</td></tr>
+        <tr><td><b>Shape</b></td><td>Sets the count</td><td>Swarm (5 foes, a Tank-like Guardian in front), Single target (1 foe)</td><td>bombs; Arcana, Whetstone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>Carried mods replace "on every foe at once".</b> This is the core's option b, now with rarity deciding who carries it. Killing the Thorns carrier first becomes a choice; a poison on the foe it hits still switches that foe's mod off.</li>
+    <li class="pro"><b>Families lean:</b> each family weights the four archetypes (Undead: Tanks and Menders; Beast: Bruisers, no Mender; Construct: Tanks; Humanoid: all four; Eldritch: Snipers, no Tank) and keeps its Weak and Resist.</li>
+  </ul>
+
+  <h3>C. The rest of step 2, in brief</h3>
+  <ul class="rules">
+    <li class="pro"><b>Battle items:</b> every foe mod keeps a counter item (today's list), plus the new ones the levers ask for: Taunt (a merc takes the aimed hits), a Fire-resist potion (and one an element).</li>
+    <li class="pro"><b>Check obstacles:</b> one obstacle a skill, its reward kind: Lockpicking a chest (gold or goods), Negotiation a stranger (a recruit ticket), Survival a hunting trail (food goods), Lore an old shrine (a relic share or Prestige), Athletics a ruined bridge (gold), Medicine a wounded traveller (a recruit ticket or Morale). The kinds and their worth: the final pass.</li>
+    <li class="pro"><b>Merc abilities:</b> after the foe abilities (point 37), chosen from them.</li>
+  </ul>
+
+  <h3>D. Can a budget price it? <span class="tag pro">Claude's check</span></h3>
+  <p><b>Yes, with one method.</b> Today the budget scales a line of equal foes by HP and damage together. The same works for a mixed line if the whole fight is priced, not each foe alone:</p>
+  <ul class="rules">
+    <li class="pro"><b>A fight's threat ≈ the line's total effective HP × its total effective DPS,</b> against a reference squad at that level (the paper's standard squad). The budget then scales the whole line by one number, as now. The dials keep each archetype's share.</li>
+    <li class="pro"><b>Each piece turns into effective HP or DPS against that squad:</b> a tank's HP and cut as HP; a sniper's DPS counted for as long as it lives behind the front (longer behind a tank); a mender's healing as HP over the fight's length; a carried mod at its unanswered worth (the empty squad mostly loses, the right pack wins, as the budgets are set today); a side-wide mod as a multiplier; a spawn mod as its archetype; Pick Off at its worth against the reference squad's weakest merc.</li>
+    <li class="pro"><b>The odds ring checks it.</b> It simulates the real fight with the real squad, so where the paper's price is off for a given squad, the shown odds stay true.</li>
+    <li class="open"><b>The one real risk: pieces that multiply.</b> A Mender behind a Tank, with Regenerating on both, is worth far more than the three priced alone; a line of two Snipers behind two Tanks may be unanswerable without reach. Two guards: price the line as a whole (above), and a fill rule of at most one Mender and at most two of any archetype in a normal fight.</li>
+    <li class="open"><b>Hard to price, kept out of the quick pass:</b> Summon, Split, Displace, Vengeance. They change the line mid-fight, so their worth depends on timing. Bosses only, if at all, and the sim decides.</li>
   </ul>
 </section>
 
