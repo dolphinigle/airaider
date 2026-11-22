@@ -114,7 +114,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
   <div class="sec-head"><span class="eyebrow">1</span><h2>The concept: an archetype is a role, and the budget prices it</h2></div>
   <ul class="rules">
     <li class="dec"><b>An archetype is a foe's role under a class.</b> It has four parts: the <b>ranks</b> it wants (strongly or weakly), its <b>split</b> (the share of its budget that goes to HP and to damage: they sum to 1, damage at least 0.25 so no fight runs forever, HP at least 0.15; point 105), an <b>ability pool</b> (one ability dealt to each foe), and the <b>job</b> it does in the line.</li>
-    <li class="dec"><b>Four archetypes a class</b> (the designer, point 89), sixteen in all; no dedicated healer, and a <b>minion</b> version for the many small bodies (point 90).</li>
+    <li class="dec"><b>Four archetypes a class</b> (the designer, point 89), sixteen in all; no dedicated healer. The minion version is removed (the designer, point 140).</li>
     <li class="dec"><b>Foes fight by the mercs' rules:</b> every foe ability is a merc ability or its mirror, and a new one is a candidate merc ability. The mercs' abilities are chosen from these later.</li>
     <li class="dec"><b>Archetypes are presentation, not counters</b> (the designer, point 101: "theyre too general to make counters for"). They give a fight its variety and its look; no archetype is built to be answered. Counters are the quest mods' job, shown on the card.</li>
     <li class="dec"><b>Abilities hit the front;</b> targeting past it is a mod, not an ability (point 91).</li>
@@ -135,12 +135,11 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 </section>
 
 <section id="versions">
-  <div class="sec-head"><span class="eyebrow">3</span><h2>Versions: minion, normal, elite, boss</h2></div>
+  <div class="sec-head"><span class="eyebrow">3</span><h2>Versions: normal, elite, boss</h2></div>
   <div class="scroll">
     <table>
       <thead><tr><th>Version</th><th>What it is</th><th>Its size</th><th>Status</th></tr></thead>
       <tbody>
-        <tr><td><b>Minion</b></td><td>Any archetype as a small body: a spawn's adds. A big single hit is mostly wasted on one; area and cleave clear them.</td><td>HP and damage × about ⅓ of its archetype</td><td><span class="tag dec">version, point 90</span> <span class="tag pro">size Claude's</span></td></tr>
         <tr><td><b>Normal</b></td><td>The archetype as written, at the quest's rarity.</td><td>× 1</td><td><span class="tag dec">decided</span></td></tr>
         <tr><td><b>Elite</b></td><td>One rarity step up; always carries an enemy mod. None on easy, sometimes on medium, guaranteed on hard and nightmare (point 136).</td><td>takes more of the same budget, so the foes beside it are smaller</td><td><span class="tag dec">decided</span></td></tr>
         <tr><td><b>Boss</b></td><td>A souped-up archetype, two rarity steps up; always the +HP size mod; carries the quest's mods. A hard or nightmare fight may hold several. No boss on easy (point 136).</td><td>bigger by its enemy mods; the boss fight lasts 20 s and hits no harder (R97)</td><td><span class="tag dec">decided</span></td></tr>
@@ -267,7 +266,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <tr><td><b>Slay the Spire</b></td><td>Small packs with clear jobs: Centurion and Mystic (a defender and a buffer-healer), the Gremlin Gang (a shield gremlin, a wizard charging one big hit). Every foe shows its next move.</td><td>Pairs that make each other stronger; telegraphed threats.</td></tr>
     <tr><td><b>Loop Hero</b></td><td>A foe is a stat block plus one trait (vampirism, evasion, counter, regeneration) on a live attack timer.</td><td>One ability a foe on a timer: our core.</td></tr>
     <tr><td><b>Battle Brothers</b></td><td>A shield wall in front, polearms in the second line reaching past it, archers behind; berserkers hit harder as the fight goes.</td><td>Berserk; the Thrower in the front line.</td></tr>
-    <tr><td><b>Wildfrost</b></td><td>Units on attack counters, the front taking the hits; small units soak a big hit.</td><td>The minion version.</td></tr>
+    <tr><td><b>Wildfrost</b></td><td>Units on attack counters, the front taking the hits; small units soak a big hit.</td><td>The minion version (removed, point 140).</td></tr>
   </tbody></table></div>
 </section>
 
@@ -277,7 +276,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <li class="open"><b>The math in section 4</b>, above all: the HPS convention for foes (100 HPS = the merc's damage a second), Prevent as a flat block on the next hit, Spikes once a cooldown, Knock back measured in the user's cooldown, Weak on all × 3.</li>
     <li class="open"><b>The whiff math</b> (section 4) uses c = 2 s, the shortest cooldown whole numbers allow; a longer one raises every whiff share.</li>
     <li class="open"><b>The Magic split</b> (section 1) changes the mercs' Magic class too.</li>
-    <li class="open"><b>The splits, ranks, family weights and the minion's ⅓</b> are Claude's. A split need not keep a foe as dangerous as the plain one: the line is scaled to the edge as a whole (R89), so a lopsided foe is priced there.</li>
+    <li class="open"><b>The splits, ranks, family weights</b> are Claude's. A split need not keep a foe as dangerous as the plain one: the line is scaled to the edge as a whole (R89), so a lopsided foe is priced there.</li>
     <li class="open"><b>Later, not in this set:</b> roles that change the line mid-fight (a real summoned pet, an exploder, a corpse), bosses only if at all.</li>
   </ul>
 </section>
@@ -321,7 +320,7 @@ const AB = {
 const CLS = [
   { k: "melee", n: "Melee", note: "hits the front merc", a: [
     { n: "Guardian", role: "tank", rk: "Sw--", hp: 0.75, job: "Holds the front so what stands behind it lives.", pool: ["wall", "guard", "spikes", "brace"], ans: "damage past the front (area, cleave), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
-    { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 0.40, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["heavy", "slowcleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
+    { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 0.40, job: "Hits rarely and hard; a big hit is wasted on overkill.", pool: ["heavy", "slowcleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
     { n: "Rogue", role: "fast hits", rk: "wSw-", hp: 0.30, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "dot", "berserk", "execute"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
     { n: "Balanced Fighter", role: "fighter", rk: "SS--", hp: 0.60, job: "The plain fighter, the yardstick the others are read against.", pool: ["attack", "cleave", "berserk"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
   ]},
