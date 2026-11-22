@@ -2,10 +2,10 @@
 id: E-0387
 title: The derived fight length, the generator on paper, then built into the game
 date: 2026-11-23
-status: running
+status: done
 type: sim
 question: Does R100 with the derived fight length (HP ÷ λ, damage × λ, the mix by R89's threat sum, no per-fight solve) put every dealt line on its length and on the wipe edge, and how does the built game play at the table's numbers?
-verdict:
+verdict: The derived length (HP ÷ λ, damage × λ, the mix by the R89 threat sum, k in closed form) puts every dealt line on the wipe edge exactly on paper with no per-fight solve; built into the game in three builds (fight core, checks, counter mods and items); edgeMargin 0.85 for one injury at the balanced squad (flagged); the real sim wins medium and hard 12 of 12 with the pack, nightmare 8 of 12, easy 7 of 12 (big-hit variance in short two-merc fights); the economy around the new quests not yet re-derived.
 decisions: [D-1103]
 commit:
 ---
@@ -106,4 +106,23 @@ Builds 1-3 per `build-spec.md`, each an Opus agent, typecheck clean and the full
 
 ## Verdict
 
-(pending)
+**The derived fight length works, exactly on paper; the mechanics are in the game for the designer's playthrough.** R97's
+broken length was one wrong assumption (N mercs × the whole fight; at the edge they fall one by one, so the plain line runs
+λ × T). HP ÷ λ and damage × λ, the mix matched through R89's threat sum, put every dealt line on the wipe edge in the paper's
+model (proved by the audit: the end state rests only on the threat sum), with k in closed form, so no per-fight solve
+remains. Normal fights last exactly T and deal exactly their share.
+
+At the bare wipe edge a balanced quest of 3 costs 2-3 injuries, so `edgeMargin` 0.85 (R95's "slight multiplier", read off the
+power bands as the start of the one-injury band) is on, flagged. The real sim, the table's squad with its pack: medium 12 of
+12 and hard 12 of 12 won (about 1.5 downs a quest), hard and nightmare lose every quest with the counter missing (R99's
+"devastating"), nightmare 8 of 12 with both counters (the 4 losses all under Ironclad or Undying; the T4 math checks out in
+the code, the cause not yet reproduced on paper), easy (2 mercs, one 12 s fight) 7 of 12: a few big hits decide a short
+two-merc fight (one Keen crit on an Execute Sniper took 43% of a merc), a granularity the continuous paper does not model.
+Week 1's one-merc easy won 5 of 6. With the margin only the front merc falls, so last fights run short (boss 13-16 s at
+nightmare, not 20).
+
+Open, for the designer (balance.md section 6, points 5-9): the margin; a failed deterrent eats it; a failed reward check
+lowers the expected pay (the auto-player's company empties on 1 of 6 seeds, as 2-3 did on main before); the Map's pack
+slot; the dealt line's length. Also: easy's variance and nightmare's Ironclad / Undying losses; the balance paper still
+models a quest as one fight and is not re-applied (`--check` 24 keys differ, 20 before; the 4 new from the dropped level
+offset), so the economy around the new quests is the next pass.

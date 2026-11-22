@@ -162,6 +162,9 @@ Rules:
 
 - **Step a budget rule through real foe lines on paper before settling its numbers.** A weighting rule that looked sound in words (mods raise a foe's weight, the budget spread by weight) left elites at 1.1-1.2x a normal foe on easy and medium once real lines were dealt, because normal foes carry ability mods too; the same pass showed boss fights running 31-41 s against a 20 s budget (mercs fall mid-fight). A stepped paper script over 20 seeds with each tunable swept shows the designer the end numbers to choose from (E-0386).
 
+- **When a fight runs long at the edge, divide the foes' HP by λ and multiply their damage by λ, never solve each fight.** At the wipe edge mercs fall one by one, so a plain line lasts λ × its length (λ = 2N ÷ (N + 1) for one foe, H_N for N against N); scaling HP by 1 ÷ λ and damage by λ replays the same fight λ times faster with the same outcome, and matching each dealt line's R89 threat sum to the plain line's lands every line exactly on the edge in the continuous model, with k in closed form. The real sim then differs only by big-hit granularity in short fights (E-0387).
+- **At the wipe edge a squad of three wins with everyone down; one injury needs about × 1.18 its power and none about × 1.8.** So the edge alone is not a playable balance point; the margin that sets the balanced squad's injuries is read off the paper's power bands (E-0387).
+
 ## Doesn't work
 
 - **An audit that checks numbers against their own formulas misses broken rules.** Two passes and two audits kept the squad's WP out of the Core Balancing Table's consumption (since E-0380) and read "easy is 70% gold" as a total to fit; `--check` stayed clean because its share check divided by consumption itself. Rules scattered over about 60 decision records invited it. (E-0383)
