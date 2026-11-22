@@ -18,7 +18,7 @@ export const BLOCKS = {
     f(r.moraleMerc, 2), D.morale.forLevel[r.L], cap(r.wq.d), f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progress), pct(r.progress / r.company), f(r.per, 2), f(D.priceWp[r.tier - 1]), D.priceGold[r.tier - 1],
     `${f(r.needMult, 2)}x (has ${r.wq.mult}x)`, f(D.weeks[r.L - 1]), Math.round(D.reach[r.L - 1])])),
 
-  quests: D => md(['Quest', 'Threat Lv', 'Merc WP', 'Mercs', 'Mercs x WP', 'Items', 'Multiplier', 'Budget (WP)', 'Gold', 'Items\' share', 'Of the company\'s week', 'Win odds', 'Surplus on a win', 'Surplus expected', 'Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382)'],
+  quests: D => md(['Quest', 'Threat Lv', 'Merc WP', 'Mercs', 'Mercs x WP', 'Items', 'Multiplier', 'Budget (WP)', 'Gold', 'Items\' share', 'Of the company\'s week', 'Quests winnable with the pack', 'Surplus on a win', 'Surplus expected', 'Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382)'],
     [['easy', 6], ['medium', 6], ['medium', 11], ['hard', 12], ['hard', 16], ['nightmare', 17], ['nightmare', 21]].map(([d, L]) => { const q = quest(d, L); return [cap(d), L, f(q.p, 2), q.n, f(q.n * q.p), q.it ? f(q.it) : '-', `${q.mult}x`, f(q.budget), Math.round(q.budget * T.WP_TO_GOLD), pct(q.it / q.spent), pct(q.budget / D.rows[L - 1].company), pct(q.odds), f(q.win), f(q.expected), `${f(q.loot.value / Math.max(1e-9, q.budget / 2), 2)}: ${pct(q.loot.gold / Math.max(1e-9, q.loot.value))} / ${pct(q.loot.goods / Math.max(1e-9, q.loot.value))} / ${pct(q.loot.kind / Math.max(1e-9, q.loot.value))}`]; })),
 
   loot: D => { const lo = D.loot, sel = [1, 2, 3, 6, 7, 9, 11, 12, 14, 16, 17, 19, 21];

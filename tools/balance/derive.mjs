@@ -94,10 +94,10 @@ export function quest(d, L) {
  *  a Material's Value bands, the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole
  *  budget (Claude's reading, E-0383: its gold alone let the mean Lv 21 Material reach 5★ under the Gold tier). */
 export const valueBands = () => { const nm = quest('nightmare', T.MAX_LEVEL); return [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)]; };
-/** One quest a week: the one with the best expected surplus among those the company can pack for; medium once the walkthrough has bought
- *  the War Room's Medium quests upgrade (WALK_MEDIUM: the board deals no medium card before it, D-0991). */
 /** R9 (D-1105): the row's squad, its weekly quest's. */
 export const rowSquad = L => weeklyQuest(L).n;
+/** One quest a week: the one with the best expected surplus among those the company can pack for; medium once the walkthrough has bought
+ *  the War Room's Medium quests upgrade (WALK_MEDIUM: the board deals no medium card before it, D-0991). */
 export const weeklyQuest = L => Object.keys(T.QUEST).filter(d => tierOf(L) >= T.QUEST[d].from && (d !== MED || L >= T.WALK_MEDIUM)).map(d => quest(d, L)).reduce((a, q) => (q.expected > a.expected ? q : a)); // the whole surplus (D-1058)
 
 // ------------------------------------------------------------ 1. the key table

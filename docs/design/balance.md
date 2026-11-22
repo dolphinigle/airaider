@@ -135,10 +135,10 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R8` (the designer's manpower rows and the Lv 16 / 21 splits; manpower never falls; no row under 0 producers).
 - **Status:** holds.
 
-**R9. The squad is the quest's difficulty's: easy 2 (1 at Lv 1), medium, hard and nightmare always 3; the row's squad column is its weekly quest's squad (R44), all the gold-gaining work** (quests and captive lessons, up to 3 units). With R44's weekly quest the column is 1 at Lv 1, 2 at Lv 2-6 (easy), 3 from Lv 7 (medium, then hard and nightmare). A 4th merc is special events only (R88).
+**R9. The squad is the quest's difficulty's: easy 2 (1 at Lv 1: Claude's, kept from the old row pending section 6 point 4), medium, hard and nightmare always 3; the row's squad column is its weekly quest's squad (R44), all the gold-gaining work** (quests and captive lessons, up to 3 units). With R44's weekly quest the column is 1 at Lv 1, 2 at Lv 2-6 (easy), 3 from Lv 7 (medium, then hard and nightmare). A 4th merc is special events only (R88).
 - Designer: "medium pack agnet: make hard/nightmare not possible to do with two mercs." / "> paper prices easy at 3 mercs from lv 12 -- fix this" / "easy always 2" / "ok i think you should REMOVE the "upgrade" that unlocks merc third slot. instead, merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests." / "so third slot is "unlocked" when you pick a medium+ quest" / "anyways just do that." (D-1105); "so for the pillar just fold into the squad one, assume player spend 3 units on "gold gaining activies" basically." (D-1094 point 36a).
 - **Reads:** `SQUAD` (by difficulty and level); every row's weekly quest.
-- **Check:** `R9` (each difficulty's squad at every level is the ruling's; the row's squad is its weekly quest's).
+- **Check:** `R9` (each difficulty's squad at every level is the ruling's, Lv 1's 1 Claude's; the row's squad is its weekly quest's, true by construction: keyRow reads `wq.n`).
 - **Status:** holds (D-1105): replaces the rows 1 / 2 / 3-from-Lv 12 and the War Room's Squads of three upgrade (D-0940, removed; the 2026-11-18 reading "for 11 its still T2 and hence squad is likely still 2" read the squad by tier, the ruling reads it by difficulty). T2's row squad 2 → 3 (its weekly medium); easy is priced at 2 from Lv 12 (was 3). Lv 1's squad of 1 is section 6's question 4.
 
 **R10. Producers are what the goods need, never what is left over;** the worker places bought follow from the goods (D-1069 point 4).
@@ -480,7 +480,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "(5) yes thats too much boxes??? boxs should appear as reward like 10% of the time or less." (D-1100 point 14); "i keep getting RARE lootboxes from easy. change easy so it can no longer drop rate, and just max at uncommon" (D-1100); "i think GOLD should be a TIER of its own under common, its GOLD. then factor in the GOLD PROBABILITY so everything should feel the same" / "so lootbox contains nothing but gold has no rarity but the "gold" rarity with fixed percentage or something" / "make it: 50%, 40%, 25%, 10% i think." (D-1100 point 28) (the roll-down past a box-only rarity to Gold is Claude's, shown in the Quest Reward Simulator).
 - **Reads:** every difficulty at every level the table plays it, and the Supplies; the loot block's "Lootboxes a week".
 - **Check:** `R61`: no difficulty, at any level the table plays it, and no Supply deals a box in more than `BOX_SHARE` of its pulls; no forced box ever (only a box fits the rarity drawn).
-- **Status:** holds (E-0383): the box row's weight 0.323 (0.333 at E-0383), read at every level the board deals a difficulty (the engine's unlock): easy 4.6-7.3% of its quests (Lv 1-21), medium 6.1-7.3% (from Lv 7), hard 8.1-8.9% (from Lv 12), nightmare 10.1-10.2% (from Lv 17, the fit's binding case within its 3% band); a Supply at most 7.3%. No forced box. Loot deals 124.5 boxes a game (D-1105's print, the fit's binding case now nightmare at Lv 19; the ranges are E-0383's).
+- **Status:** holds (E-0383): the box row's weight 0.323 (0.333 at E-0383), read at every level the board deals a difficulty (the engine's unlock): easy 0-8.1% of its quests (Lv 1-21), medium 6.0-7.0% (from Lv 7), hard 7.9-8.5% (from Lv 12), nightmare 9.9% (from Lv 17, the fit's binding case within its 3% band); a Supply at most 8.1% (D-1105's probe of the paper's `loot.boxAt`; no block prints them). No forced box. Loot deals 124.5 boxes a game (D-1105's print, the fit's binding case now nightmare at Lv 19; the ranges are E-0383's).
 
 **R62. A thing's price from the budget, per gold of its value:** goods 0.8, recruit, captive and Material tickets 1.0, Skill XP and every item 1.0, a lootbox 0.9; gold is no row (R56).
 - Designer: "recruit and captiev tickets should be 1.0 multiplier with the new system, theyre very cheap. material ticket should be 1.0. skill xp should be 1.0 all the items should be 1.0. lootbox should be 0.9." (D-1098 point 36); "i think GOLD should be a TIER of its own under common" (D-1100 point 28).
@@ -692,12 +692,12 @@ The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda m
 - **Consumable counts a game** (Common 50-100 down to Mythic about 1 in 20 games; D-0970, D-0972, D-0973).
 - **Raise-to-4★ supply:** about two raise-to-4★ items a run, a 5★ raise about never (D-0952, D-0953).
 - **Home goods are the norm;** the Market is the dear path (D-0916).
-- **The soft push:** no difficulty requires the Arsenal or any item; the low odds without them are the only push (D-0979).
+- **The soft push:** no difficulty requires the Arsenal or any item; the smaller share of winnable quests without them is the only push (D-0979; R42's last column).
 
 ### Who sets each tunable
 
 `balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
-- **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` `PRESTIGE_BUILDINGS` `MAX_LEVEL`.
+- **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` (its Lv 1 value Claude's, section 6 point 4) `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` `PRESTIGE_BUILDINGS` `MAX_LEVEL`.
 - **The designer's:** `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14).
 - **Claude's** (open to the designer): `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_MARKET` `WALK_ORDER` `WALK_MAKERS` (the walkthrough's plan, D-1045, D-1050, D-1055; `WALK_MARKET` E-0383) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `OLD_MORALE_POINTS` (D-1054) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
 
@@ -960,7 +960,7 @@ One price a tier at its middle row (R49), its goods and gold parts; the office's
 The quest budgets (R42, R43, R45), the loot on paper (R56-R67), the ticket counts, the box rungs (R78), the Value anchors (R75), the captive requests (R54) and the Inn's rarity (R70).
 
 <!-- balance:quests:start -->
-| Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items' share | Of the company's week | Win odds | Surplus on a win | Surplus expected | Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382) |
+| Quest | Threat Lv | Merc WP | Mercs | Mercs x WP | Items | Multiplier | Budget (WP) | Gold | Items' share | Of the company's week | Quests winnable with the pack | Surplus on a win | Surplus expected | Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Easy | 6 | 3.85 | 2 | 7.7 | - | 1.75x | 11.3 | 113 | 0% | 37% | 95% | 5.2 | 4.6 | 0.66: 55% / 44% / 1% |
 | Medium | 6 | 3.85 | 3 | 11.6 | 3.5 | 2x | 30.1 | 301 | 23% | 98% | 80% | 16.1 | 11.2 | 0.87: 52% / 35% / 13% |
@@ -1385,7 +1385,7 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 
 Only what no ruling settles yet (E-0383's fix pass):
 1. *(settled: the Forge's Effectiveness does nothing for now, D-1102 point 11)*
-2. **The 5★ band reads the nightmare's whole budget** (R75, Claude's reading): 6,569 gold at Lv 21; its gold alone (3,402) let the mean Lv 21 Material reach 5★ under the Gold tier.
+2. **The 5★ band reads the nightmare's whole budget** (R75, Claude's reading): 6,569 gold at Lv 21; its gold alone (3,427) let the mean Lv 21 Material reach 5★ under the Gold tier.
 3. **Recruits in T1: answered, the follow-up is open** (D-1100 point 31, the designer: "yes inn is the main early hiring source"). Loot and the Prestige ladder deliver about 1.9 recruits by Lv 6 against the 5 the manpower rows need, because the walkthrough never staffs the Inn. To do on paper: the T1-T3 walkthroughs staff the Inn for the hires the manpower rows need, and the loot recruit weight is refit to what is left.
 4. **The squad at Lv 1** (D-1105): the ruling says "easy always 2", while R9 keeps the paper's Lv 1 squad of 1 and the engine keeps its first step (the easy squad is 1 until a 2nd fighter reaches Lv 2, `P.quest.squadSize`). Does the first week's easy quest take 2 mercs (the Lv 1 row's squad 2, the engine's step gone), or does Lv 1 stay at 1?
 5. **A medium or harder card with fewer than three mercs free** (D-1105): the board still deals it (by the War Room's upgrades) and it cannot be picked until three mercs can go (the GUI's "not enough mercs free"; the text UI leaves it unnumbered). The paper never meets it (the company is 4 from Lv 1, 10 from Lv 7). Keep dealing it, or deal an easy card in its place while the company cannot send three?
