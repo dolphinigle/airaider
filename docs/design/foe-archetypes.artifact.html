@@ -258,7 +258,7 @@ const AB = {
   rally: { n: "Rally", r: "pushes the other foes' bars forward 10% of its cooldown", p: [["damage", 62, 62], ["Rally 10 (× 100 × 2 ÷ 0.5), whiffs 5%", 10, 38]], was: "Rallying Call" },
   inspire: { n: "Inspire", r: "every other foe has Strength (deals 15% more) for a cooldown", p: [["damage", 55, 55], ["Strength 15, all (× 2 ÷ 0.6), whiffs 10%", 15, 45]], was: "Aura of Valor" },
   empower: { n: "Empower", r: "another foe has Strength (deals 15% more) for a cooldown", p: [["damage", 85, 85], ["Strength 15, one (× 1 ÷ 0.9), whiffs 10%", 15, 15]], was: "Tonic" },
-  bleed: { n: "DoT", r: "a hit now and damage over time (DoT) 70 over the next 3 s", p: [["now", 37, 37], ["DoT 70, whiffs 10%", 70, 63]], was: "Bleeding Cut, Hex Bolt, Viper" },
+  dot: { n: "DoT", r: "a hit now and damage over time (DoT) 70 over the next 3 s", p: [["now", 37, 37], ["DoT 70, whiffs 10%", 70, 63]], was: "Bleeding Cut, Hex Bolt, Viper" },
   dotplus: { n: "DoT+", r: "a light hit, and most of its damage over the next 3 s", p: [["now", 10, 10], ["DoT+ 100, whiffs 10%", 100, 90]], was: "" },
   slowdotplus: { n: "Slow DoT+", r: "slow cast: twice the cooldown, a light hit and twice the DoT+; 5% more, as Heavy Attack", p: [["now", 10, 10], ["DoT+ 105, whiffs 10%", 105, 94.5]], was: "", sum: 105 },
   berserk:   { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP (× 1.45 averaged)", 70, 100]], was: "Berserk" },
@@ -268,12 +268,12 @@ const CLS = [
   { k: "melee", n: "Melee", note: "hits the front merc", a: [
     { n: "Guardian", role: "tank", rk: "Sw--", hp: 2.0, dm: 0.5, job: "Holds the front so what stands behind it lives.", pool: ["wall", "guard", "spikes", "brace"], ans: "damage past the front (area, cleave), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
     { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 1.4, dm: 1.0, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["heavy", "slowcleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
-    { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.6, dm: 1.6, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "bleed", "berserk"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
+    { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.6, dm: 1.6, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "dot", "berserk"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
     { n: "Bruiser", role: "fighter", rk: "SS--", hp: 1.2, dm: 1.0, job: "The plain fighter, the yardstick the others are read against.", pool: ["attack", "cleave", "berserk"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
   ]},
   { k: "ranged", n: "Ranged", note: "shoots the front merc, from rank 2 back unless said", a: [
     { n: "Sniper", role: "slow shots", rk: "-wSS", hp: 0.6, dm: 1.6, job: "Big single shots from the back, safe while the front stands.", pool: ["heavy", "stun", "double"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
-    { n: "Archer", role: "fast shots", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind.", pool: ["quick", "double", "bleed"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
+    { n: "Archer", role: "fast shots", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind.", pool: ["quick", "double", "dot"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
     { n: "Thrower", role: "front-line ranged", rk: "SSw-", hp: 1.3, dm: 0.8, job: "Stands in front and throws; sturdier than a shooter.", pool: ["attack", "guard", "stun"], ans: "raw power; it has no one to hide behind.", like: "Battle Brothers' javelin throwers" },
     { n: "Alchemist", role: "bombs", rk: "-wSS", hp: 0.8, dm: 0.9, job: "Bombs that splash or weaken; brews for its own side.", pool: ["cleave", "weaken", "empower", "dotplus"], ans: "reach the back.", like: "DD's Plague Doctor, turned foe" },
   ]},
@@ -287,7 +287,7 @@ const CLS = [
     { n: "Druid", role: "buffs, small heal", rk: "-SSw", hp: 0.9, dm: 0.5, job: "Speeds and shields the line, heals a little.", pool: ["rally", "ward", "heal"], ans: "kill it first, or outdamage it.", like: "StS's Mystic" },
     { n: "Witch", role: "curses", rk: "-wSS", hp: 0.6, dm: 1.2, job: "Marks, burns, or hits the whole squad.", pool: ["mark", "dot", "area", "slowdotplus"], ans: "reach the back.", like: "DD's cultists" },
     { n: "Paladin", role: "tank, buffs", rk: "Sw--", hp: 1.8, dm: 0.6, job: "Holds the front, heals itself, lifts the line behind it.", pool: ["wall", "selfheal", "inspire"], ans: "damage past the front, or burst it down.", like: "StS's Centurion with the Mystic's buff" },
-    { n: "Animal Master", role: "flexible", rk: "wSSw", hp: 1.0, dm: 1.0, job: "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's.", pool: ["quick", "cleave", "stun", "bleed", "ward"], ans: "depends on the animal, shown before the fight.", like: "D-0306's animal companion with five" },
+    { n: "Animal Master", role: "flexible", rk: "wSSw", hp: 1.0, dm: 1.0, job: "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's.", pool: ["quick", "cleave", "stun", "dot", "ward"], ans: "depends on the animal, shown before the fight.", like: "D-0306's animal companion with five" },
   ]},
 ];
 const FAM = { // Humanoid, Beast, Undead, Construct, Eldritch, Unknown
