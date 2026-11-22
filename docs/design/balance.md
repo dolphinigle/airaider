@@ -656,15 +656,15 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** not on paper yet (the combat paper).
 - **Status:** accepted; the engine still deals hard 2 fights and the level offsets.
 
-**R89. The foe budget is the damage the foes deal before they fall:** B = Σ (a foe's damage a second × the seconds it lives); against one merc of HP X and damage a second Y, foe i (from the front) lives (h₁ + … + hᵢ) ÷ Y. The merc wins if B < X, ending on X − B; the target odds set the margin R = X ÷ B, so B = X ÷ R.
-- Designer: "come back to the definition of merc HP, merc DPS, enemy HP, enemy DPS< enemy count. pls math out, say we have ONE merc, with X HP, and Y DPS. if we want to have Z enemies, how to allocate HP and DPSes to them?" (D-1103 point 56); "ok sounds good. first record these" (point 61).
-- **Reads:** the merc's HP and damage; R88's odds; the margin R from the odds (Claude's: p = Φ(ln R ÷ σ), σ = 0.3, open: easy R 1.64).
+**R89. The fight's relationships, one merc against Z foes:** foe i (from the front) lives tᵢ = (h₁ + … + hᵢ) ÷ Y; the merc takes D = Σ dᵢ × tᵢ, the damage the foes deal before they fall; it wins if D < X, ending on X − D. What the foe budget is, and how a margin becomes odds, are not decided (D-1103 point 62).
+- Designer: "come back to the definition of merc HP, merc DPS, enemy HP, enemy DPS< enemy count. pls math out, say we have ONE merc, with X HP, and Y DPS. if we want to have Z enemies, how to allocate HP and DPSes to them?" (D-1103 point 56); "no foe budget isnt decided yet??? didnt we just started from understanding the relationship between merc hp, enemy, merc dps, and enemy dps???" (point 62).
+- **Reads:** the merc's HP and damage; the foes' HP, damage and order.
 - **Check:** not on paper yet.
-- **Status:** accepted (one merc); a squad of several mercs is next.
+- **Status:** accepted as the relationships; a squad of several mercs is next.
 
-**R90. Merc damage converts to foe HP by the fight's expected length:** the foes' total HP = T × the squad's damage a second, T = 10 s a normal fight, 20 s a boss fight. For Z equal foes: each foe's HP = T × Y ÷ Z, each foe's damage a second = 2B ÷ (T × (Z + 1)). A foe's HP : damage is derived, never set.
+**R90. Merc damage converts to foe HP by the fight's expected length:** the foes' total HP = T × the squad's damage a second, T = 10 s a normal fight, 20 s a boss fight. For Z equal foes: each foe's HP = T × Y ÷ Z, each foe's damage a second = 2D ÷ (T × (Z + 1)) for the damage D they are to deal (R89). A foe's HP : damage is derived, never set.
 - Designer: "hp:dps should be DERIVED by the "expected length" of the fight. we want fights to last 10 seconds for non boss, 20 for boss," (D-1103 point 57); "DPS to HP conversion is, merc DPS to ENEMY hp, not merc hp." (point 58).
-- **Reads:** the merc's damage a second; R89's B.
+- **Reads:** the merc's damage a second; R89's D.
 - **Check:** not on paper yet.
 - **Status:** accepted.
 
