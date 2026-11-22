@@ -855,7 +855,7 @@ innRows: [
       convert: 0.08, potent: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 7,
       slowStart: 0.2, guarded: 0.1, evasive: 0.1, cleaving: 0.1, focused: 0.3, slayer: 0.3,
     },
-    traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298
+    traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298; shortDodge and mods.evasive are inert: no dodging (D-1103 point 108, E-0387 section 1)
     modPower: 0.1,           // D-0294: a mod is worth about +10% damage (Power counts each at this; combat.md Open details "Power")
     estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
     estimateGuessSeconds: 14, // D-0561 item 7: a normal fight lasts about 20 s (the estimate's first guess for time-limited mods); D-0575: 14 s

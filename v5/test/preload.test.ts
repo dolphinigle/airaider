@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, aiRequests, choices, estimateQuest, newGame, shownSquad, step } from '../src/engine/index';
 import type { Command, GameState, QuestReq, RecruitReq, Ticket } from '../src/engine/types';
-import { prepareUnit } from '../src/engine/roster';
+import { newTicket, prepareUnit } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 
 const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
@@ -160,11 +160,10 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
 
   it('the squad departs carrying the quest\'s Unknowns: their recruits are rolled then and are the ones met on the Reward screen', () => {
     for (let seed = 1; seed <= 12; seed++) {
-      const easy = P.quest.mult.easy!;
-      P.quest.mult.easy = 4 * easy; // D-1019: a week-1 easy card's budget (about 18 gold) holds no Unknown; this test wants a card with a unit drop
-      const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test wants a ticket on a node
-      const s = depart(seed), run = s.quest.run!;
-      P.quest.mult.easy = easy; P.loot.ticketWeights = tw;
+      // E-0387: the fixture builds the drop it needs (a loot pull rarely puts a unit ticket on a node, E-0382): a recruit on the card's last node
+      const s0 = newGame({ seed }), q = s0.quest.board[1]!;
+      q.nodes.at(-1)!.drop = { kind: 'ticket', ticket: newTicket(s0, 'recruit', 2, q.level, 'quest'), value: 0, tier: 0 };
+      const s = go(s0, { t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }), run = s.quest.run!;
       const ts = run.quest.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind !== 'material' ? [n.drop.ticket] : []));
       if (!ts.length) continue;
       for (const t of ts) expect(s.roster.hidden?.[t.id]).toBeTruthy();
@@ -175,6 +174,6 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
       expect(met.skills).toEqual(want.skills);
       return;
     }
-    throw new Error('no departure with a unit drop banked in seeds 1-12');
+    throw new Error('no won departure with a unit drop in seeds 1-12');
   });
 });

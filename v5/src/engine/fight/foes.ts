@@ -119,9 +119,9 @@ export function fightSlots(d: Difficulty, fights: number, elites: boolean[]): Fi
  * base is the derived damage ÷ that factor (Potent, Strong, Heavy and Fast are folded into its hit and cooldown here; the rest the sim plays).
  */
 export function dealLine(rng: RngState, q: Pick<Quest, 'difficulty' | 'level' | 'size' | 'foeRoll'> & { foeType?: string }, node: number, slot: FightSlot, fights: number): Foe[] {
-  const F = P.foes, d = q.difficulty, N = q.size, Z = int(rng, F.count[0], F.count[1]);
+  const F = P.foes, d = q.difficulty, N = q.size, Z = int(rng, F.count[0], F.count[1]), L = Math.max(1, q.level);
   const line = dealRanks(rng, Z, d, slot.lead, q.foeType ?? 'Unknown');
-  const { X, Y } = balancedMerc(d, q.level);
+  const { X, Y } = balancedMerc(d, L);
   const leeway = d === 'easy' ? F.leeway[0] + (F.leeway[1] - F.leeway[0]) * float(rng) : 1;
   const B = N * Y * slot.T * leeway * (q.foeRoll ?? 1);
   // spread (paper.py build)

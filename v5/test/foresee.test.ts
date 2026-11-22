@@ -16,6 +16,7 @@ function depart(seed: number, qi = 0, size: 1 | 2 | 3 = 3, up = 0): GameState {
   let s = qi >= 2 ? hardGame(seed) : newGame({ seed }); // D-0804: the hard card (index 2) needs the War Room's Hard quests
   const q = s.quest.board[qi]!;
   q.size = size; q.level += up;
+  for (const n of q.nodes) if (n.kind === 'fight') delete n.line; // E-0387: the foes re-dealt (makeFoes' seeded line) for this squad and level
   for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
   if (!s.quest.run) throw new Error(`seed ${seed}: no run`);
   return s;
@@ -116,7 +117,8 @@ describe('D-1075 the intro and the boss on the way home', () => {
   });
   it('a boss felled easily or after a hard fight, or a boss that won, is a topic on the way home', () => {
     const seen = new Set<string>();
-    for (let seed = 1; seed <= 20; seed++) for (const [qi, up] of [[0, 0], [1, 4], [2, 8]] as const) {
+    // E-0387 section 4: easy quests have no boss (an elite-led fight), so the boss is read on the medium and hard cards
+    for (let seed = 1; seed <= 20; seed++) for (const [qi, up] of [[2, 0], [3, -2], [3, -4]] as const) { // the hard card a few levels down, so its boss is reached
       const s = depart(seed, qi, 3, up), run = s.quest.run!, f = run.foreseen!;
       const boss = f.nodes.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
       const all = Object.values(endTalk(s, run)).map(t => t.topic);
