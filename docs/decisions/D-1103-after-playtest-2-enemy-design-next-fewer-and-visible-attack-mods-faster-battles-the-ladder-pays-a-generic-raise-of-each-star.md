@@ -29,6 +29,7 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 6. **No OpenAI spend yet: the enemy design is designed first.** The designer, verbatim: "openai: not yet. we will design first."
 7. **TODO: events get forecasts and a calendar,** so shortages and the like are predictable (future-todo.md FT-023). The designer, verbatim: "btw add todo later for events to add FORECASTS and CALENDAR so shortages etc are predictable."
+8. **The enemy and battle design is about the quest's play, not its rewards; its key design document is the artifact "Quest Play",** https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka (source `docs/design/quest-play.artifact.html`), iterated with the designer as the Quest Rework was. The designer, 2026-11-22, verbatim: "ok first create an artifact that will serve as the key design document for enemy / battle designs. So first, you understand this is ORTHOGONAL to rewards right? quest reward etc is finished, whats not finished is what happens during quest itself, for example, how to make skill checks fun, how to make battles fun to watch, things like that. understand?" Skill checks are in scope with the fights.
 
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 

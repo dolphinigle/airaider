@@ -1,0 +1,327 @@
+<title>Quest Play</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column, the Quest Rework document's look. Every rule carries a status tag. The quest is drawn as its node line, departure to return. */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6;
+  --risk: #b23a2e; --risk-soft: #f6dedb; --info: #3c5a99; --info-soft: #e1e8f6;
+  --des: #7a3fb0; --des-soft: #efe3fa;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --des: #c59af0; --des-soft: #2e2140; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --des: #c59af0; --des-soft: #2e2140; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 940px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 21px; }
+p { margin: 0; max-width: 78ch; }
+header, section { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+nav a { color: var(--info); text-decoration: none; border-bottom: 1px solid transparent; }
+nav a:hover, nav a:focus-visible { border-bottom-color: var(--info); outline: none; }
+.tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 2px; }
+.tag.dec { color: var(--safe); background: var(--safe-soft); }
+.tag.des { color: var(--des); background: var(--des-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.open { color: var(--info); background: var(--info-soft); }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 78ch; }
+.rules li.dec { border-left-color: var(--safe); }
+.rules li.des { border-left-color: var(--des); }
+.rules li.pro { border-left-color: var(--gold); }
+.rules li.open { border-left-color: var(--info); }
+.rules b { font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--des); background: var(--des-soft); border-radius: 0 10px 10px 0; display: flex; flex-direction: column; gap: 8px; max-width: 82ch; }
+blockquote cite { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; font-style: normal; color: var(--des); }
+blockquote span { font-size: 14px; }
+
+/* the scope split */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.half { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.half.here { border: 2px solid var(--gold); }
+.half .k { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.half ul { margin: 0; padding-left: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+
+/* the node line */
+.route { display: flex; align-items: stretch; gap: 0; overflow-x: auto; padding-bottom: 4px; }
+.node { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 6px; width: 112px; text-align: center; }
+.node .dot { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 17px; border: 2px solid var(--c); color: var(--c); background: color-mix(in srgb, var(--c) 12%, var(--panel)); }
+.node.home { --c: var(--muted); } .node.fight { --c: var(--risk); } .node.check { --c: var(--info); } .node.boss { --c: var(--risk); }
+.node.boss .dot { width: 54px; height: 54px; border-width: 4px; border-style: double; }
+.node .lab { font-size: 12px; color: var(--muted); line-height: 1.3; }
+.node .lab b { color: var(--ink); font-weight: 600; display: block; font-size: 13px; }
+.link { flex: 1 0 18px; align-self: center; height: 2px; background: var(--line); margin-top: -26px; min-width: 18px; }
+
+/* the two questions */
+.qs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.q { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.q .big { font-family: var(--display); font-size: 24px; font-weight: 600; line-height: 1.15; }
+.q .now { font-size: 14px; color: var(--muted); }
+.q .now b { color: var(--ink); font-weight: 600; }
+
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scroll { overflow-x: auto; }
+
+@media (max-width: 640px) {
+  h1 { font-size: 36px; } h2 { font-size: 26px; }
+  .split, .qs { grid-template-columns: 1fr; }
+}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">airaider v5 · key design document · D-1103 · 2026-11-22</span>
+  <h1>Quest Play</h1>
+  <p class="lede">What happens between sending the squad and its return: the checks and the fights. The quest's rewards are done; this document covers how the quest plays, what the player watches and what makes it fun. It is the working draft for the enemy and battle design, iterated with the designer as the Quest Rework was.</p>
+  <div class="legend">
+    <span class="tag dec">decided</span> the designer has ruled
+    <span class="tag des">designer's idea</span> the designer's direction, not yet a ruling
+    <span class="tag pro">proposal</span> Claude's draft, for the designer to review
+    <span class="tag open">open</span> not decided yet
+  </div>
+  <nav aria-label="Sections">
+    <a href="#scope">Scope</a>
+    <a href="#today">A quest today</a>
+    <a href="#feedback">The feedback</a>
+    <a href="#questions">The two questions</a>
+    <a href="#checks">Checks</a>
+    <a href="#foes">Foes</a>
+    <a href="#mods">Attack mods</a>
+    <a href="#watch">Watching a fight</a>
+    <a href="#art">Offline and online</a>
+    <a href="#lessons">Lessons</a>
+    <a href="#open">Open questions</a>
+  </nav>
+</header>
+
+<section id="scope">
+  <div class="sec-head">
+    <span class="eyebrow">1 · What this covers</span>
+    <h2>The quest itself, not its rewards <span class="tag des">designer · 2026-11-22</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"So first, you understand this is ORTHOGONAL to rewards right? quest reward etc is finished, whats not finished is what happens during quest itself, for example, how to make skill checks fun, how to make battles fun to watch, things like that."</span>
+  </blockquote>
+  <div class="split">
+    <div class="half">
+      <span class="k">Settled, out of scope</span>
+      <ul>
+        <li>The board, the card, difficulty and pay</li>
+        <li>The value budget, drops, loot, consumables</li>
+        <li>Battle items: packing, goods paid, counters (Quest Rework)</li>
+        <li>The enemy budget: how much foe a quest holds</li>
+        <li>Injuries and healing</li>
+      </ul>
+    </div>
+    <div class="half here">
+      <span class="k">This document</span>
+      <ul>
+        <li>How a check plays and why it is fun</li>
+        <li>How a fight looks and why it is fun to watch</li>
+        <li>Who the foes are: their looks, rules and bosses</li>
+        <li>Attack mods the player can see and understand</li>
+        <li>Pace: how long a quest takes to watch</li>
+        <li>Foe art, offline (fixed) and online (made on the fly)</li>
+      </ul>
+    </div>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>The quest's numbers stay as they are.</b> Its enemy budget, odds and pay are balanced. Changes here should change what the player sees and decides without moving the quest's worth. Where a change must move a number (fewer attack mods, for example), the balance paper re-derives it.</li>
+  </ul>
+</section>
+
+<section id="today">
+  <div class="sec-head">
+    <span class="eyebrow">2 · As built</span>
+    <h2>A quest today</h2>
+  </div>
+  <div class="route" role="img" aria-label="A medium quest: home, fight, check, fight, check, boss fight, home">
+    <div class="node home"><span class="dot">⌂</span><span class="lab"><b>Depart</b>squad, order, pack</span></div><span class="link"></span>
+    <div class="node fight"><span class="dot">F</span><span class="lab"><b>Fight</b>autobattle</span></div><span class="link"></span>
+    <div class="node check"><span class="dot">C</span><span class="lab"><b>Check</b>one skill, one roll</span></div><span class="link"></span>
+    <div class="node check"><span class="dot">C</span><span class="lab"><b>Check</b>±gold or fail</span></div><span class="link"></span>
+    <div class="node boss"><span class="dot">B</span><span class="lab"><b>Boss fight</b>bigger numbers</span></div><span class="link"></span>
+    <div class="node home"><span class="dot">⌂</span><span class="lab"><b>Return</b>reward card</span></div>
+  </div>
+  <p class="note">A medium quest has 2 fights and 2 checks; easy has 2 and 1, hard 3 and 1. The last fight holds the boss.</p>
+  <ul class="rules">
+    <li class="dec"><b>No input once the quest is sent.</b> The player acts before it: the squad, its order, its pack. The quest plays to its end with no click (D-0289, D-0305; no Retreat, D-0730).</li>
+    <li class="dec"><b>A check names one skill and the engine sends the squad's best merc for it.</b> It passes on one roll: 70% when the merc's skill is at the quest's level, 5 to 95% overall. A pass adds 10% of the budget as gold; a fail takes 5%, or on rare medium and hard checks ends the quest. Nothing carries to a later fight (D-0305, D-0308, D-0324).</li>
+    <li class="dec"><b>A fight is an autobattle with fixed places.</b> Each unit has one attack on one timer. Single attacks hit the front foe, and foes hit the front merc. HP carries between fights (D-0556, D-0315).</li>
+    <li class="dec"><b>A foe is a name on its family's one sprite.</b> Every foe in a fight has the same HP, hit and timer. The boss is the same with bigger numbers. Six families, each with a fixed Weak and Resist (D-0310).</li>
+    <li class="dec"><b>Battle mods are quest-wide</b> (Thorns, Evasive, Regenerating and the rest). They are printed on the card, but nothing on the stage shows which foe has one or when it fires.</li>
+    <li class="dec"><b>An attack has 0 to 5 mods by its star,</b> most of them +10%, shown as emoji (combat.md "Mods").</li>
+    <li class="dec"><b>Pace:</b> a normal fight takes about 14 s of fight time, about 21 s to watch at 1x. Every hit is held as a beat: wind-up, strike, flash, knock-back, the number (D-0575, D-0592).</li>
+  </ul>
+</section>
+
+<section id="feedback">
+  <div class="sec-head">
+    <span class="eyebrow">3 · Playtest 2</span>
+    <h2>The designer's feedback <span class="tag des">D-1103</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"(1) enemy images are basically placeholders right now. (2) this ties to abilities, need to be rebalanced and have less mods (eg -1), and in particular the mods have be to rebalanced and made more visible (with icons hoverable etc so players know what they are). battles are still a bit too slow atm."</span>
+    <span>"(4) pls think and propose enemy design / battle design concepts. in particular, we want offline and online version. pls design for both (the online one that generate enemy images on the fly won't be coded yet but it'll eventually be)."</span>
+    <span>"openai: not yet. we will design first."</span>
+  </blockquote>
+</section>
+
+<section id="questions">
+  <div class="sec-head">
+    <span class="eyebrow">4 · The core of it</span>
+    <h2>The two questions <span class="tag open">open</span></h2>
+  </div>
+  <div class="qs">
+    <div class="q">
+      <span class="eyebrow">Checks</span>
+      <span class="big">How do we make skill checks fun?</span>
+      <p class="now"><b>Today:</b> a percentage and one roll. The merc who goes is chosen for the player, and the outcome is a gold number. There is nothing to watch and nothing to decide on the road. The only decision comes earlier, when the player picks a squad that holds the skill.</p>
+    </div>
+    <div class="q">
+      <span class="eyebrow">Battles</span>
+      <span class="big">How do we make battles fun to watch?</span>
+      <p class="now"><b>Today:</b> identical foes, invisible rules, many small mods nobody feels, and a slow beat on every hit. A fight looks the same whichever squad was picked, so the player can't see their choices paying off.</p>
+    </div>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>One test for both:</b> watching should show the player why the choices they made at departure worked or failed. In a fight: the Cleaver dropped the guards, the Mender behind needed Magic. In a check: the lockpick was the reason the squad got through. Settled rules stay: no input during the quest, AI text is flavor and facts are shown as data, no guessing games.</li>
+  </ul>
+</section>
+
+<section id="checks">
+  <div class="sec-head">
+    <span class="eyebrow">5 · Skill checks</span>
+    <h2>Checks <span class="tag open">open · to design together</span></h2>
+  </div>
+  <p>Not yet proposed. Starting thoughts, for the conversation:</p>
+  <ul class="rules">
+    <li class="open"><b>A check as a scene.</b> The merc who takes it steps forward on the stage and works the obstacle (a locked gate, a rope bridge, a guard to talk past), drawn as its own short beat. The roll shows as a bar filling against the target, with the merc's level and attribute visible as the reason.</li>
+    <li class="open"><b>Who goes is the player's choice, made before departure.</b> The card already names each check's skill. The squad picker could show each check's odds by merc, so packing a specialist is a visible decision that pays off on the road.</li>
+    <li class="open"><b>Outcomes the player can see.</b> Today a pass is gold. A pass could show a found thing on the node (a chest opened, a shortcut that skips a fight's hardest foe). This must keep to D-0305: immediate impact only, nothing carried into a later fight, unless the designer reopens that.</li>
+  </ul>
+</section>
+
+<section id="foes">
+  <div class="sec-head">
+    <span class="eyebrow">6 · Who the squad fights</span>
+    <h2>Foes and bosses <span class="tag pro">proposal · D-1103</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>A foe is a species: a look plus at most one rule.</b> Eight battle mods move from the quest onto foes: Thorns, Mirrored, Evasive, Ethereal, Vampiric, Venomous and Volatile, and Regenerating as a Mender that heals the pack. A rule works while the foe that carries it lives. Plain foes (no rule) fill out the line. Swarm, Single target and Ambush stay as fight shapes on the card.</li>
+    <li class="pro"><b>Place is part of the rule.</b> Walls (Thorns, Ethereal, Evasive) stand in front, support (Mender, Vampiric) behind. Reaching the back takes Magic, Double Shot, Finishing Shot or bombs, so kill order becomes a choice the player makes through the squad.</li>
+    <li class="pro"><b>Each family deals its own 4 or 5 rules,</b> so the family on the card tells the player what to bring. Weak and Resist stay. Every foe keeps the same HP and hit: variety is look and rule, with no new threat formula.</li>
+    <li class="pro"><b>A boss is a big foe plus one boss rule whose answer is a target the squad can kill:</b> Guardians (two guards in front, half damage to the boss while one lives), Summoner (a plain foe joins the front every 8 s), Totem (a totem behind heals the boss), Enrage (below half HP it attacks twice as fast). Elite mods (nightmare) stay.</li>
+  </ul>
+</section>
+
+<section id="mods">
+  <div class="sec-head">
+    <span class="eyebrow">7 · The merc side</span>
+    <h2>Attack mods <span class="tag pro">proposal · D-1103</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="des"><b>Fewer mods, rebalanced, visible with hoverable icons</b> (the designer: "less mods (eg -1)").</li>
+    <li class="pro"><b>One fewer mod at every star:</b> 1★ none, up to 5★ with 3 or 4. The list is cut to the 12 that visibly do something. Some add power (Potent, Quick, Keen, Guarded, Evasive). The others answer a foe rule (Accurate, Warded, Wounding, Cleaving, Focused, Slayer, the element conversion). Heavy, Charging and Slow Start are cut.</li>
+    <li class="pro"><b>Each mod gets bigger</b> (about +15% where it is +10% now), so an attack's total mod worth at each star stays the same and the foes need no refit. The balance paper sets the numbers.</li>
+    <li class="pro"><b>Each mod and foe rule gets a painted icon</b> (the trait-icon recipe). It shows on the attack tile, in the squad picker and over the unit on the stage, where it flashes when it fires. Hovering shows the name and numbers. The text UI prints the name and a one-line rule. The matchup chips say which mod answers which foe.</li>
+  </ul>
+</section>
+
+<section id="watch">
+  <div class="sec-head">
+    <span class="eyebrow">8 · Pace</span>
+    <h2>Watching a fight <span class="tag pro">proposal · D-1103</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="des"><b>Battles are still a bit too slow</b> (the designer).</li>
+    <li class="pro"><b>Speed through playback first; the fight itself stays as it is.</b> The held beat plays only on a crit, a down, a boss hit or a rule firing. 2x is the default and is remembered. A Skip button goes to the result card. The target is about 8 s to watch a normal fight and 12 s for a boss.</li>
+    <li class="pro"><b>If it is still slow,</b> make fights shorter in the engine: both sides' damage goes up together, set on paper.</li>
+  </ul>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Fight</th><th>Fight time</th><th>Watched today (1x)</th><th>Target watched</th></tr></thead>
+      <tbody>
+        <tr><td>Normal, 3 v 3</td><td class="num">≈ 14 s</td><td class="num">≈ 21 s</td><td class="num">≈ 8 s</td></tr>
+        <tr><td>Boss</td><td class="num">≈ 21 s</td><td class="num">≈ 31 s</td><td class="num">≈ 12 s</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="art">
+  <div class="sec-head">
+    <span class="eyebrow">9 · Foe art</span>
+    <h2>Offline and online <span class="tag pro">proposal · D-1103</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>No OpenAI spend until the design is settled</b> (D-1103 point 6).</li>
+    <li class="pro"><b>Offline: a fixed bestiary drawn once.</b> Each family gets 2 plain foes, one foe per rule, 2 bosses, and totem and guard props. Unknown borrows from all the families. That is about 45 sheets on the merc recipe, about $1 on Batch. Names come from authored lists; with the AI on, the card call renames them from the premise.</li>
+    <li class="pro"><b>Online (designed now, coded later).</b> The engine deals every rule and number: AI-composed foes broke the threat budget by up to 1.6x (E-0012). When a card is dealt a week ahead, the card call names each foe and writes one look line that shows its rule. The image call then draws the sheet on a fixed foe template. Until the art is done, or if it fails, the bestiary's species of the same family and rule stands in.</li>
+    <li class="pro"><b>Each made foe joins the save's bestiary.</b> New cards reuse a known foe about 2 times in 3, so a week needs 1 to 3 new sheets (about $0.05 to $0.15). Bosses are always new and named from the premise. An idea: a boss that wipes the squad comes back named and a star stronger until it is beaten (a nemesis).</li>
+  </ul>
+</section>
+
+<section id="lessons">
+  <div class="sec-head">
+    <span class="eyebrow">10 · From earlier work</span>
+    <h2>Lessons that apply</h2>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Worked</th><th>Did not work</th></tr></thead>
+      <tbody>
+        <tr><td>A fixed foe roster for each family</td><td>The AI composing foes and their mechanics (E-0012: threat up to 1.6x the budget)</td></tr>
+        <tr><td>A foe that sustains the pack passively makes kill order a decision</td><td>Foe threat counted only by damage, which under-prices walls</td></tr>
+        <tr><td>A boss as a frame plus one rule whose answer is a target the squad can kill</td><td>Boss rules that ask for nothing beyond default play</td></tr>
+        <tr><td>Picking the squad by foe type is a real choice</td><td>Hidden-answer guessing (the AI has no intention behind content)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="open">
+  <div class="sec-head">
+    <span class="eyebrow">11 · For the designer</span>
+    <h2>Open questions <span class="tag open">open</span></h2>
+  </div>
+  <ul class="rules">
+    <li class="open"><b>Checks:</b> what should a fun check feel like? Section 5 is only a starting point.</li>
+    <li class="open"><b>Foes:</b> should the battle mods move onto foes as species with a rule (section 6)?</li>
+    <li class="open"><b>Bosses:</b> one boss rule each, from Guardians, Summoner, Totem and Enrage?</li>
+    <li class="open"><b>Attack mods:</b> one fewer at each star with 12 bigger mods and the total kept, or weaker attacks overall and a foe refit?</li>
+    <li class="open"><b>Pace:</b> speed by playback first, or shorter fights in the engine as well?</li>
+  </ul>
+</section>
+
+</div>
