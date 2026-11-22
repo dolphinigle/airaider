@@ -174,7 +174,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
   </div>
   <p class="note">A medium quest has 2 fights and 2 checks; easy has 2 and 1, hard 3 and 1. The last fight holds the boss.</p>
   <ul class="rules">
-    <li class="dec"><b>No input once the quest is sent.</b> The player acts before it: the squad, its order, its pack. The quest plays to its end with no click (D-0289, D-0305; no Retreat, D-0730).</li>
+    <li class="dec"><b>No input once the quest is sent: a key concept to keep.</b> The player acts before it: the squad, its order, its pack. The quest plays to its end with no click (D-0289, D-0305; no Retreat, D-0730). The reason: the next week is generated behind the scenes while the quest plays (the designer, 2026-11-22: "key concepts to keep: "no input once quest is sent", because we are generating next week behind the scene").</li>
     <li class="dec"><b>A check names one skill and the engine sends the squad's best merc for it.</b> It passes on one roll: 70% when the merc's skill is at the quest's level, 5 to 95% overall. A pass adds 10% of the budget as gold; a fail takes 5%, or on rare medium and hard checks ends the quest. Nothing carries to a later fight (D-0305, D-0308, D-0324).</li>
     <li class="dec"><b>A fight is an autobattle with fixed places.</b> Each unit has one attack on one timer. Single attacks hit the front foe, and foes hit the front merc. HP carries between fights (D-0556, D-0315).</li>
     <li class="dec"><b>A foe is a name on its family's one sprite.</b> Every foe in a fight has the same HP, hit and timer. The boss is the same with bigger numbers. Six families, each with a fixed Weak and Resist (D-0310).</li>
@@ -200,8 +200,18 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 <section id="questions">
   <div class="sec-head">
     <span class="eyebrow">4 · The core of it</span>
-    <h2>The two questions <span class="tag open">open</span></h2>
+    <h2>Make watching fun <span class="tag des">designer · 2026-11-22</span></h2>
   </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"honestly i think games like Limbus Company also has simple autobattle, but what makes it fun is the fight is satisfying to watch, we are missing that mainly. so its mainly how do we make watching it fun."</span>
+    <span>"so for example, key issue now is say we have a merc that deals fire damage vs a monster weak to fire. its not satisfying because its not shown it being "effective" (or not readable), and lack of animations (eg flame effects)."</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="des"><b>The fight's rules stay simple; the work is making it satisfying to watch,</b> as in Limbus Company. That is mainly what the game is missing.</li>
+    <li class="des"><b>The key example: a merc's fire attack on a foe weak to fire.</b> Today the stage does not show the hit as effective, so it can't be read, and there is no flame effect. A good matchup must look and feel good when it lands. A bad one (a Resist) should read just as clearly.</li>
+    <li class="open"><b>Research running:</b> what makes autobattles satisfying to watch, starting with Limbus Company, and how games show an effective hit (E-0385).</li>
+  </ul>
   <div class="qs">
     <div class="q">
       <span class="eyebrow">Checks</span>
@@ -251,9 +261,10 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <h2>Attack mods <span class="tag pro">proposal · D-1103</span></h2>
   </div>
   <ul class="rules">
-    <li class="des"><b>Fewer mods, rebalanced, visible with hoverable icons</b> (the designer: "less mods (eg -1)").</li>
+    <li class="des"><b>The problem with the mods is how they are shown, not how strong they are.</b> The designer, 2026-11-22, verbatim: "same with mods, its not the mod power thats issue, its mostly presentational issues". A mod should be seen when it fires, as an effective hit should.</li>
+    <li class="des"><b>Fewer mods, visible with hoverable icons</b> (the designer, D-1103: "less mods (eg -1)").</li>
     <li class="pro"><b>One fewer mod at every star:</b> 1★ none, up to 5★ with 3 or 4. The list is cut to the 12 that visibly do something. Some add power (Potent, Quick, Keen, Guarded, Evasive). The others answer a foe rule (Accurate, Warded, Wounding, Cleaving, Focused, Slayer, the element conversion). Heavy, Charging and Slow Start are cut.</li>
-    <li class="pro"><b>Each mod gets bigger</b> (about +15% where it is +10% now), so an attack's total mod worth at each star stays the same and the foes need no refit. The balance paper sets the numbers.</li>
+    <li class="open"><b>Mod power stays as it is, since power is not the problem.</b> If there is one fewer mod at each star, each one gets bigger so an attack's total stays the same (about +15% where it is +10% now), and the foes need no refit. The balance paper sets the numbers.</li>
     <li class="pro"><b>Each mod and foe rule gets a painted icon</b> (the trait-icon recipe). It shows on the attack tile, in the squad picker and over the unit on the stage, where it flashes when it fires. Hovering shows the name and numbers. The text UI prints the name and a one-line rule. The matchup chips say which mod answers which foe.</li>
   </ul>
 </section>
@@ -319,7 +330,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <li class="open"><b>Checks:</b> what should a fun check feel like? Section 5 is only a starting point.</li>
     <li class="open"><b>Foes:</b> should the battle mods move onto foes as species with a rule (section 6)?</li>
     <li class="open"><b>Bosses:</b> one boss rule each, from Guardians, Summoner, Totem and Enrage?</li>
-    <li class="open"><b>Attack mods:</b> one fewer at each star with 12 bigger mods and the total kept, or weaker attacks overall and a foe refit?</li>
+    <li class="open"><b>Attack mods:</b> power is not the problem (the designer). Does one fewer mod at each star still stand, for readability, with the total power kept?</li>
     <li class="open"><b>Pace:</b> speed by playback first, or shorter fights in the engine as well?</li>
   </ul>
 </section>
