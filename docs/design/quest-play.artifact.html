@@ -179,6 +179,7 @@ td .tag { margin-top: 4px; }
     <cite>The designer, 2026-11-22, verbatim</cite>
     <span>"ok pls separate between: "core system" (eg the timer, attack shaving battle mods, enemy principles such as how many enemies, etc), "content", e.g., foe types, list of battle mods, etc , and "presentational". we want to do that in that order. pls start with core system in the document, we want to check if it holds up / need changes."</span>
   </blockquote>
+  <p class="note"><b>Designer, after this review:</b> the core mirrors Loop Hero and works; the changes are foe roles, bosses as souped-up roles, battle mod types, and the pace.</p>
   <p><b>The short answer:</b> the core holds up. It suits a fight with no input, and its choice (who goes, in what order, carrying what, read against the card) is a good one. Two rules need changing. The pace (decided: fewer, bigger actions) and the enemy principle that every foe in a fight is the same (open), which leaves the fight with no shape inside it.</p>
   <div class="route" role="img" aria-label="A medium quest: depart, fight, check, check, boss fight, return">
     <div class="node home"><span class="dot">⌂</span><span class="lab"><b>Depart</b>quest, squad, order, pack</span></div><span class="link"></span>
@@ -226,10 +227,10 @@ td .tag { margin-top: 4px; }
       <tbody>
         <tr><td>How much foe</td><td>One enemy budget a difficulty, shared over the quest's fights; the boss fight takes 1.2 shares</td><td><span class="v good">holds</span></td><td>Keep</td></tr>
         <tr><td>How many foes</td><td>2 to 4 a fight (Swarm 5, Single target 1)</td><td><span class="v good">holds</span></td><td>Keep</td></tr>
-        <tr><td>What a foe is</td><td><b>Every foe in a fight is the same:</b> one HP, one hit, one timer from the quest level's table and the budget share</td><td><span class="v issue">change</span></td><td>Kill order never matters, and the moves that pick a target have nothing to pick between. Foes should differ (options below) <span class="tag open">open</span></td></tr>
-        <tr><td>The boss</td><td>The same foe with bigger numbers and a 4 s timer; no rule of its own</td><td><span class="v issue">change</span></td><td>It asks nothing new. Earlier work found a boss works as a frame plus one rule whose answer is a target the squad can kill <span class="tag open">open</span></td></tr>
+        <tr><td>What a foe is</td><td><b>Every foe in a fight is the same:</b> one HP, one hit, one timer from the quest level's table and the budget share</td><td><span class="v issue">change</span></td><td><b>Foe roles</b> (a tank in front, a damage dealer at the back …) <span class="tag dec">decided</span></td></tr>
+        <tr><td>The boss</td><td>The same foe with bigger numbers and a 4 s timer; no rule of its own</td><td><span class="v issue">change</span></td><td><b>A souped-up version of a role;</b> several in a hard or nightmare fight <span class="tag dec">decided</span></td></tr>
         <tr><td>Family</td><td>One a quest, shown on the card; it fixes a Weak and a Resist</td><td><span class="v good">holds</span></td><td>Keep: the family tells what to bring</td></tr>
-        <tr><td>Battle mods</td><td>The quest's traits, on every foe at once; starred by difficulty (easy 1★ … nightmare 4★); each has an item that switches it off; nightmare adds an elite mod</td><td><span class="v mixed">holds, one question</span></td><td>Keep the counters. On every foe, or on some foes only? (option b) <span class="tag open">open</span></td></tr>
+        <tr><td>Battle mods</td><td>The quest's traits, on every foe at once; starred by difficulty (easy 1★ … nightmare 4★); each has an item that switches it off; nightmare adds an elite mod</td><td><span class="v mixed">change</span></td><td><b>Several types:</b> some buff the whole enemy side (Ambush), some guarantee a role spawns <span class="tag des">designer</span>. Keep the counters</td></tr>
         <tr><td>Battle items</td><td>One a merc, paid in goods; extra shots, poisons on the foe hit, quest-wide blessings</td><td><span class="v good">holds</span></td><td>Keep (Quest Rework)</td></tr>
       </tbody>
     </table>
@@ -260,7 +261,22 @@ td .tag { margin-top: 4px; }
     <li class="dec"><b>Melee has no built-in Tough</b> (it took 20% less damage). Guarded Strike keeps its 40%.</li>
   </ul>
 
-  <h3>Options for the foes and the boss <span class="tag pro">proposal</span></h3>
+  <h3>Foe roles and battle mod types <span class="tag dec">designer</span></h3>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"(1) we want FOE ROLES for sure. for example, "big dps from behind", "tank", etc. bosses are just souped up versions of those. We can have a fight with multiple bosses for hard/nightmare. (2) mods on quests become several types. some mods are like "buff the entire enemy", e.g., ambush. Some mods guarantee certain archetypes to spawn. (3) our system is mirroring loop hero, and i think it works well. what do you think? so core system wise we dont have to change, or do you think its not good?"</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="dec"><b>Foes have roles,</b> such as a big damage dealer at the back, or a tank in front.</li>
+    <li class="dec"><b>A boss is a souped-up version of a role.</b> A hard or nightmare fight can hold several bosses.</li>
+    <li class="des"><b>Battle mods come in types.</b> Some buff the whole enemy side (Ambush). Some guarantee that certain roles spawn.</li>
+    <li class="dec"><b>The core mirrors Loop Hero and works:</b> no change to the core beyond the foe roles, the mod types and the pace.</li>
+    <li class="pro"><b>Claude: foes use the mercs' rules.</b> A foe role is a class and a move from the table the mercs already use. A tank is Melee with Guarded Strike in front, the damage dealer at the back is Ranged with Heavy Shot, a caster is Magic hitting every merc, a healer is Spirit with Mending Strike. One system for both sides, so the rules and the matchups read the same both ways. The roles are then content: which class and move, and which a family deals.</li>
+    <li class="pro"><b>Claude: one targeting question.</b> Today every foe hits the front merc, so a back damage dealer still hits the front, and order means only "who takes the hits". If a role may hit the back (a Ranged foe aiming at the last merc, as mercs' Finishing Shot picks the weakest), the squad's order gets real weight: shield your Magic merc or not.</li>
+    <li class="pro"><b>Claude: the budget must price the role and the place.</b> A damage dealer protected behind a tank deals more over a fight than the same foe in front. The paper splits each fight's budget by role, and counts HP and hits together (the walls trap in the findings).</li>
+  </ul>
+
+  <h3>Earlier options for the foes and the boss <span class="tag pro">proposal</span></h3>
   <ul class="rules">
     <li class="pro"><b>a. Foe roles from the numbers we have.</b> The fight's foe strength is split unevenly: a brute (more HP, a slow heavy hit), skirmishers (little HP, fast small hits), a wall (much HP, a small hit), inside the same budget. A brute in front tests the front merc; skirmishers behind give Finishing Shot and Magic their job.</li>
     <li class="pro"><b>b. A battle mod sits on some foes, not all.</b> Its rule works while that foe lives, so killing it first matters. The poisons already switch off the mod of the foe they hit. Fewer carriers means less bite, so the mod's star or the budget is re-derived on paper.</li>
