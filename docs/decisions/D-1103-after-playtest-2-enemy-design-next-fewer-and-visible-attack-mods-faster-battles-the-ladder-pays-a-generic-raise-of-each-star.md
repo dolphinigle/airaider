@@ -23,7 +23,7 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
    - "enemy images are basically placeholders right now";
    - "this ties to abilities, need to be rebalanced and have less mods (eg -1), and in particular the mods have be to rebalanced and made more visible (with icons hoverable etc so players know what they are)": an attack's mod count one lower (the example), the mods rebalanced, each with a hoverable icon;
    - "battles are still a bit too slow atm".
-   Claude's proposal follows in the conversation; the designer rules on it (a later record).
+   Claude's proposal: the section below; the designer rules on it (a later record).
 4. **The Prestige ladder pays one generic raise (Raise any skill, +½★ up to its star) of each star 2★ to 5★, once each,** in place of a consumable rung's drawn consumable. Built: `P.prestige.ladder.raises`, written by the paper (balance.md R87): each on the first consumable rung paid at or after the reach of the raise's own level (`P.loot.itemLevel` 'raise:generic'), the two Lv 21 raises on the game's last two consumable rungs: rungs 39 (2★), 62 (2½★), 91 (3★), 119 (3½★), 185 (4★), 278 (4½★), 279 (5★). Claude's: "each star level from 2* to 5*" read as the half stars too (seven raises); the 2★ generic raise exists only on the ladder (loot deals 2½★ up), its level the specific 2★'s cap level (9) + 2 as the other generic stars, its rarity a tier under the 2½★'s (Epic). A test (`ladder-raises.test.ts`).
 5. **TODO: several work sprites a unit sheet for the offline version** (future-todo.md FT-022).
 
