@@ -695,14 +695,15 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 **R95. The foe budget = the balanced foe's HP, an engine number; a winnable quest is a sure win at the edge, no luck budgeted; the foe hits the front merc, a wipe loses; easy's budget × a random leeway 0.8 to 1.0.** R42's share is the share of a difficulty's quests winnable with the balanced pack; the rest are not winnable. A fallen merc is out with an injury (the quest line as built), and a balanced fight may cost one. Archetypes later turn a budget into HP and damage by their own multipliers, and mods spend it; their effects multiply, so the budget is spent multiplicatively.
 - Designer: "budget multiplier doesnt really matter tbh, its NOT VISIBLE to the player." and "(2) sure." (the budget = the balanced foe's HP, Claude's pick); "the "80% odd" is incorrect. it means that 80% of that quests have 100% chance, the other 20% has 0% chance … so luck thing should not be budgeted."; "the effects on this enemy mods etc are MULTIPLICATIVE with each other, so budget also consumed multiplicatively this way."; "yes use foe hitting front merc by default. the consequence is fine. for EASY, we want to give a "leeway" multiplier … a random number from 0.8 to 1.0" (D-1103 point 82).
 - **Reads:** R89-R94; the squad (R9); the quest line (HP carries between fights, a won fight heals 15%).
-- **Check:** not on paper yet. Claude's derivations, open to the designer: the balanced fight is the wipe edge (the squad's last merc ends on 0 after the quest's fights), the only point without luck; what makes the other quests not winnable is not decided.
-- **Status:** accepted as ruled; the edge and the leeway's base are open.
+- **The edge:** the balanced fight is the wipe edge, the squad's last merc ending on 0 after the quest's fights; a later simulation may add a slight multiplier to each. A squad under the fight's budget likely loses, over it likely wins: a tendency, not a hard rule (D-1103 point 84: "if you have LESS wp than the fight is budgeted, you likely lose. toerwise likelyw in. dont bother with making sure this is hard rule"). What makes the other quests unwinnable is not designed; the leeway's base (at the wipe edge easy's front merc takes 1.5 × u² of its HP) is left for later.
+- **Check:** not on paper yet.
+- **Status:** accepted.
 
 **R96. The budget drives the reward:** the engine rolls the quest (difficulty, level, …), then its budget; the enemy generator builds the foes from the budget; the reward is a function of the budget that keeps the Core Balancing Table's rewards. The rolled variance moves the foes' strength a little (about ±5%) as well as the reward.
 - Designer: "reward should be a function of the budget. … the variance should also vary the enemy strength, not just the rweard. just a little, e.g., +- 5%" (D-1103 point 83).
 - **Reads:** R42-R45 (the rewards); R95.
 - **Check:** not on paper yet.
-- **Status:** accepted; how ±5% sits with the edge (R95) is open.
+- **Status:** accepted; a +5% roll at the edge is left as it is (D-1103 point 84).
 
 ### Notes, not checked
 

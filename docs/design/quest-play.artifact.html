@@ -363,7 +363,36 @@ code { font-family: var(--mono); font-size: 12.5px; }
   </div>
   <p class="note">The balanced foe's HP, one merc, a normal fight: 10 s × the merc's damage a second (R90, R94). A boss fight doubles it; a squad of N mercs multiplies it by N (R90 counts the squad's damage).</p>
   <ul class="rules">
-    <li class="open"><b>Open (Claude's derivations, to the designer):</b> the balanced fight is the wipe edge, the only point without luck; what makes a difficulty's other quests not winnable; the leeway's base (at the wipe edge a squad of 2's front merc takes 1.5 × its HP, so a leeway u on the budget leaves 1.5 × u², and no injury needs u ≤ 0.82); how ±5% sits with the edge.</li>
+    <li class="dec"><b>The balanced fight is the wipe edge</b> (point 84): the squad's last merc ends on 0 after the quest's fights; a later simulation may add a slight multiplier. Under the fight's budget a squad likely loses, over it likely wins: a tendency, not a hard rule.</li>
+    <li class="dec"><b>Left for later</b> (point 84): what makes the other quests unwinnable; the leeway's base (at the wipe edge easy's front merc takes 1.5 × u² of its HP); a +5% roll at the edge.</li>
+  </ul>
+
+  <h3>5i · Several mercs, several foes, several fights <span class="tag pro">Claude's derivation</span></h3>
+  <p>From R89, R90 and R95: N equal mercs (HP X, damage Y each), Z equal foes, the foes hit the front merc, a fallen merc is out, HP carries and a won fight heals 15% of max HP (D-0324), the balanced quest ends on the wipe edge. <b>The budget = the foes' total HP = N × the one-merc budget</b>, whatever Z: each foe's HP = the budget ÷ Z. What the shape changes is the foes' damage: <b>each foe's damage a second = k × X ÷ T</b>.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>One fight: k</th><th class="num">Z = 1</th><th class="num">2</th><th class="num">3</th><th class="num">4</th><th class="num">5</th></tr></thead>
+      <tbody>
+        <tr><td>N = 1</td><td class="num">1</td><td class="num">0.67</td><td class="num">0.5</td><td class="num">0.4</td><td class="num">0.33</td></tr>
+        <tr><td>N = 2</td><td class="num">1.5</td><td class="num">1</td><td class="num">0.75</td><td class="num">0.6</td><td class="num">0.5</td></tr>
+        <tr><td>N = 3</td><td class="num">2</td><td class="num">1.33</td><td class="num">1</td><td class="num">0.8</td><td class="num">0.67</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">One fight: <b>k = (N + 1) ÷ (Z + 1)</b> exactly. More mercs soak more (the line falls one at a time, the squad's damage dropping with each); more foes each hit softer, but together harder (Z × k grows), since the front ones die early.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>k for the quest's fights, equal fights</th><th class="num">1 fight</th><th class="num">2 fights</th><th class="num">3 fights</th></tr></thead>
+      <tbody>
+        <tr><td>N = 1, Z = 1</td><td class="num">1</td><td class="num">0.575</td><td class="num">0.433</td></tr>
+        <tr><td>N = 2, Z = 1</td><td class="num">1.5</td><td class="num">0.825</td><td class="num">0.575</td></tr>
+        <tr><td>N = 3, Z = 1</td><td class="num">2</td><td class="num">1</td><td class="num">0.75</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">For Z foes, k scales by 2 ÷ (Z + 1) in every column. Worked by stepping through each fall (scratch script, no sim).</p>
+  <ul class="rules">
+    <li class="open"><b>Needs the designer:</b> how a quest's damage is split between its fights (the table assumes each fight deals the same; the boss fight lasts 20 s, so equal damage a second would give it twice a normal fight's); merc HP X (R91) to turn k into numbers.</li>
   </ul>
 
   <h3>5f · Then expand, one piece at a time</h3>
