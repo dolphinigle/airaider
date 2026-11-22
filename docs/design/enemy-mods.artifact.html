@@ -75,7 +75,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <section id="concept">
   <div class="sec-head"><span class="eyebrow">1</span><h2>Concept</h2></div>
   <div class="flow">
-    <div><span class="k">Starred mod</span><b>Strength, in the budget</b><span>An ability mod, amplified: Tough, Resistant, Strong, Fast, Poisonous and the rest. Each multiplies one of the foe's budgets (HP or damage) by its star. It is never countered, only flavour to make foes scary, and the fight's budget pays for it, so the foes beside it are smaller.</span></div>
+    <div><span class="k">Starred mod</span><b>Strength, in the budget</b><span>An ability mod, amplified: Tough, Resistant, Strong, Fast and Poisonous. Each multiplies one of the foe's budgets (HP or damage) by its star. It is never countered, only flavour to make foes scary, and the fight's budget pays for it, so the foes beside it are smaller.</span></div>
     <div><span class="k">Counter mod · T3 / T4</span><b>A threat, outside the budget</b><span>It has no stars and a fixed effect, priced by a danger budget: T3 as if the squad needed +50% Effectiveness, T4 +100%. Unanswered, it is devastating. Its counter item switches it off and deals more damage to the foes with it: +20% for a T3, +30% for a T4.</span></div>
     <div><span class="k">Counter item</span><b>The answer you pack</b><span>A T3 or T4 battle item that works only on a quest with its mod. It is the reason the balanced pack's Effectiveness exists.</span></div>
   </div>
@@ -98,7 +98,6 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
       <tr><td><b>The budget ×</b></td><td class="num">1.2</td><td class="num">1.23</td><td class="num">1.31</td><td class="num">1.45</td><td class="num">1.65</td><td class="num">1.9</td><td class="num">2.21</td><td class="num">2.58</td><td class="num">3.0</td></tr>
       <tr><td>Poisonous: DoT of its hit</td><td class="num">22%</td><td class="num">25%</td><td class="num">35%</td><td class="num">50%</td><td class="num">72%</td><td class="num">100%</td><td class="num">135%</td><td class="num">175%</td><td class="num">222%</td></tr>
       <tr><td>Resistant: less damage taken</td><td class="num">17%</td><td class="num">19%</td><td class="num">24%</td><td class="num">31%</td><td class="num">39%</td><td class="num">47%</td><td class="num">55%</td><td class="num">61%</td><td class="num">67%</td></tr>
-      <tr><td>Berserking, Executioner: b</td><td class="num">0.44</td><td class="num">0.5</td><td class="num">0.69</td><td class="num">1.0</td><td class="num">1.43</td><td class="num">1.99</td><td class="num">2.67</td><td class="num">3.47</td><td class="num">4.4</td></tr>
     </tbody>
   </table></div>
   <div class="scroll"><table>
@@ -109,12 +108,10 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
       <tr><td><b>Strong</b></td><td>Potent</td><td>hit × f</td><td>damage</td><td><span class="tag dec">designer</span></td></tr>
       <tr><td><b>Fast</b></td><td>Quick</td><td>cooldown ÷ f</td><td>damage</td><td><span class="tag dec">designer</span></td></tr>
       <tr><td><b>Poisonous</b></td><td>Poisonous (DoT 11)</td><td>its hits also deal a DoT of 1.1 × (f − 1) of the hit (the 10% whiff included): 22% at 1★, 222% at 5★</td><td>damage</td><td><span class="tag dec">designer's example</span></td></tr>
-      <tr><td><b>Berserking</b></td><td>Berserking</td><td>damage × (1 + b × the share of its own HP lost), b = 2.2 × (f − 1)</td><td>damage</td><td><span class="tag pro">Claude</span></td></tr>
-      <tr><td><b>Executioner</b></td><td>Executioner</td><td>damage × (1 + b × the share of its target's HP lost)</td><td>damage</td><td><span class="tag pro">Claude</span></td></tr>
     </tbody>
   </table></div>
   <ul class="rules">
-    <li class="pro"><b>Left out, with the reason:</b> Keen, Stunning and Weakening stop scaling (crit chance and Weak cap at 100%, and a merc knocked back past its own cooldown loses nothing more); Guarded, as Resistant covers a damage cut; Leeching, as Vampiric is its counter mod; Element, as the element mods are counter mods; Heavy, Slow Start and Lumbering, as amplified they are Strong with a shape.</li>
+    <li class="pro"><b>Left out, with the reason:</b> Berserking and Executioner (the designer, point 124); Keen, Stunning and Weakening stop scaling (crit chance and Weak cap at 100%, and a merc knocked back past its own cooldown loses nothing more); Guarded, as Resistant covers a damage cut; Leeching, as Vampiric is its counter mod; Element, as the element mods are counter mods; Heavy, Slow Start and Lumbering, as amplified they are Strong with a shape.</li>
     <li class="pro"><b>Venomous leaves the counter mods</b>: a DoT on foe hits is now starred Poisonous (point 123's example), and Purifying incense goes with it.</li>
     <li class="dec"><b>A boss always has Tough</b> (Quest Play section 3: "a boss always has the +HP size mod").</li>
     <li class="pro"><b>Who carries them:</b> the elites and the bosses; normal foes carry only ability mods. The count and star are Quest Play 5a's quest-mod column, which moves here: easy 1 at 1★ (the boss's Tough), medium 1 at 1-1½★, hard 2 at 2½-3½★, nightmare 2 at 3½-4½★. A boss carries Tough and the next one; an elite carries one.</li>
