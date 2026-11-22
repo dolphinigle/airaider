@@ -34,6 +34,8 @@ A lead's share over the mean normal foe's in its fight (20 seeds):
 - Hits (per 2 s, share of a merc's HP): normal fights' foes at most 6-12% (15% share), boss-fight leads 17-32%.
 - Sample, nightmare Lv 21, bonus 0, seed 1: mercs 550 HP, 153 a second; boss Animal Master (Tough 4★, Strong 4★, 4 ability mods) 3,785 HP, 37 a second (74 a hit, 13% of a merc); its two normal foes 1,454 / 1,903 HP, 19 / 18.5 a second.
 
+**Rerun, ability mods by version** (`paper_byversion.py`, after the designer's point 141: a normal foe on the 1★ odds, an elite on the 2★, a boss on the 3★): the leads' share over a normal foe, bonus 0: easy elite 1.14, medium 1.19 / 1.35, hard 1.41 / 1.83, nightmare 1.70 / 2.66; bonus 0.5: 1.70, 1.79 / 2.69, 2.12 / 3.67, 2.56 / 5.32. Normal fights 8.3-8.7 s (were 7-8 s), boss fights 32-43 s.
+
 ## Verdict
 
 The method works on paper with real numbers. The open choice is the version bonus (0 makes easy and medium leads near-normal; 1 makes nightmare bosses about 70% of their fight); the fights' lengths and the normal fights' share are tunables to set when the designer asks for tuning.
