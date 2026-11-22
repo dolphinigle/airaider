@@ -72,7 +72,26 @@ fill by the type's lean); `spread.py` unchanged in result.
 
 ## Build
 
-Builds 1-3 per `build-spec.md` (results below when they land).
+Builds 1-3 per `build-spec.md`, each an Opus agent, typecheck clean and the full suite green before merge.
+
+- **Build 1, the fight core** (fix/inline 55cde6473, 7b3e7bb9b, 842fcd22e, 54bb35c9e): `data/foes.json` parsed from the Foe
+  Archetypes page by `scripts/port-data.mjs` (29 abilities, 16 archetypes, 22 types, no number retyped); `fight/edge.ts`
+  (the closed-form k and one walk for λ; equal to `edge.py` on every entry checked); `fight/foes.ts` the generator (paper.py
+  ported; a foe's mod factor folded into its stored hit and won back by the sim, so nothing counts twice); the merc at 50 ×
+  base WP HP and 5 × base WP damage, moves at R94 with their in-class parity, Magic's every-foe ½ each, no dodge; the sim
+  plays all 29 abilities, seven foe ability mods, the five starred mods; the enemy type on the card; easy one elite-led
+  12 s fight; the foes dealt with the card and stored on each fight node. The dead foe table and its scales removed.
+- **Build 2, the checks** (code/checks fab34169a, merged 76e207bc4; D-1107 its engine choices): the check count rolled on
+  the card; the prize carved from the pull (else 30% of the budget in gold); node and skill by the lean; hazards (15% HP
+  each, `P.foes.fightShare`; the quest-ending fail on hard and nightmare); fights pay gold only; a treasure node after the
+  boss; the old check gold rule removed.
+- **The confirming run after Build 1** (the real sim, the table's balanced squad, 3 quests a difficulty and level, report
+  only): normal fights 10-12 s; boss fights 13-26 s, mostly under 20; medium, hard and nightmare won with 1-2 downs (one Lv 11
+  hard wipe), squad HP left 16-67%; easy lost about a third, to the sim's form factor (foe hits × e^U, U ±0.52), wider than
+  the edge's margin. So `formSpread` goes to 0 (R88 / R95: a winnable quest is won for sure; Build 3).
+- **The auto-player after the merge** (the golden's six seeds × 60 weeks, a look, no tuning): one seed empties its company
+  by week 20 (Drink, then Food), as 2-3 of 6 did on main before tonight (NOW.md); quests won 15-59 a seed, nearly all.
+
 
 ## Verdict
 
