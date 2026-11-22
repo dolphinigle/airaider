@@ -672,7 +672,7 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - Designer: "base DPS should be DERIVED from the skill that the ability is derived from, correct?" (D-1103 point 49); "merc hp i think should be balanced separately" (point 58).
 - **Reads:** the skill's level and attribute.
 - **Check:** not on paper yet.
-- **Status:** accepted; merc HP's own balance is open (Claude's stand-in for examples: 100 × base WP).
+- **Status:** accepted; merc HP's own balance is open.
 
 **R92. Healing equals damage at the edge of the win:** 1 damage a second converts to (the merc's HP ÷ the foes' total HP) = X ÷ (T × Y) healing a second, so a merc that wins on exactly 1 HP at full damage still ends on 1 HP when it trades damage for healing, the fight only longer. Healing past the damage taken is wasted; a damage cut or a block counts as healing.
 - Designer: "the healing multiplier should be so that its "equal" to DPS, i.e., say you have a full DPS without healing, and it wins win exaclty 1 hp left. then with healing, yous hould still have exaclty 1 hp left, with the fight dragging out. what is the multiplier if this is the case?" (D-1103 point 60).
