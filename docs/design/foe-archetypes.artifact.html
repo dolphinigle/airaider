@@ -102,6 +102,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <a href="#versions">3 · Versions</a>
     <a href="#budget">4 · The ability budget</a>
     <a href="#abilities">5 · The abilities</a>
+    <a href="#mods">5b · Ability mods</a>
     <a href="#families">6 · Families</a>
     <a href="#order">7 · Order in the line</a>
     <a href="#games">8 · What other games do</a>
@@ -186,6 +187,38 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
   <div class="sec-head"><span class="eyebrow">5</span><h2>The abilities <span class="tag pro">Claude's draft</span></h2></div>
   <p><b><span id="abcount"></span> abilities, one row an effect</b>, generic names (the AI names a foe's or a merc's own), <b>written from a merc's side</b>: "foe" is the other side, "ally" its own (point 104). A foe using one reads it mirrored. Each row adds its parts to its worth, against the reference fight; the archetypes that use it are listed.</p>
   <div class="scroll"><table class="abil"><thead><tr><th>Ability</th><th>Rule</th><th>Parts → worth</th><th class="num">Worth</th><th>Used by</th><th>Was</th></tr></thead><tbody id="abtable"></tbody></table></div>
+</section>
+
+<section id="mods">
+  <div class="sec-head"><span class="eyebrow">5b</span><h2>Ability mods <span class="tag pro">Claude's draft on the designer's rule (point 106)</span></h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Each mod adds about 10%</b> (D-0294, the designer, point 106): a mod on an ability is worth 10 on its 100. <b>On a foe it adds 10% to its damage budget</b>, and mods multiply (× 1.1 each, budget spent multiplicatively, point 82): the generator counts a modded foe's damage × 1.1ⁿ in the line's sum, so the mods are paid out of the fight's budget, never free.</li>
+    <li class="dec"><b>One pool for mercs and foes</b>; a merc's mods are its build, a foe's are flavour and its share of the budget. On a merc they are R93's ability-mod Effectiveness (+10% each).</li>
+    <li class="pro"><b>How many:</b> a merc's by its combat skill's star (the count table, D-0294, D-0308); a foe's from the same table at the difficulty's star, the same for every version (Claude's reading, kept from Quest Play).</li>
+    <li class="pro"><b>Priced by section 4's math,</b> each mod's size set so it is worth 10, whiffs included. Targeting and never-dodged moved here from the abilities (point 91).</li>
+  </ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Mod</th><th>What it does</th><th>Why it is worth 10</th><th>Not dealt to</th></tr></thead>
+    <tbody>
+      <tr><td><b>Potent</b></td><td>+10% damage</td><td>10% of 100</td><td>—</td></tr>
+      <tr><td><b>Quick</b></td><td>cooldown × 0.91</td><td>+10% hits a second</td><td>—</td></tr>
+      <tr><td><b>Keen</b></td><td>+10% crit chance (a crit is × 2)</td><td>+10% damage on average</td><td>—</td></tr>
+      <tr><td><b>Heavy</b></td><td>cooldown × 1.5, hit × 1.65</td><td>+10% damage a second, in bigger hits</td><td>Quick Attack (they cancel)</td></tr>
+      <tr><td><b>Charging</b></td><td>+25% damage in the fight's first 7 s</td><td>the first 7 s are about 40% of the reference fight (18 s)</td><td>—</td></tr>
+      <tr><td><b>Focused</b></td><td>+18% against a lone foe</td><td>the last foe stands alone about 55% of the reference fight</td><td>area abilities</td></tr>
+      <tr><td><b>Splash</b></td><td>20% of the hit to the next foe too</td><td>the next target counts half: 20 × ½</td><td>area abilities, Cleave, Double Attack</td></tr>
+      <tr><td><b>Accurate</b></td><td>never dodged</td><td>× 1.1 (D-0306)</td><td>Ranged (built in)</td></tr>
+      <tr><td><b>Finisher</b></td><td>hits the foe with the least HP; −10% damage</td><td>aimed at the weakest is worth 20 (v4's targeting price), less the 10 it gives up</td><td>area abilities</td></tr>
+      <tr><td><b>Guarded</b></td><td>Block 11 on its own next hit taken</td><td>11 less its 10% whiff</td><td>—</td></tr>
+      <tr><td><b>Evasive</b></td><td>+10% dodge</td><td>X% dodge is worth X (D-0306)</td><td>—</td></tr>
+      <tr><td><b>Weakening</b></td><td>the foe it hits is Weak (15% less) for half a cooldown</td><td>Weak 15 at half the uptime, less its whiff: about 7; with +3% damage, 10</td><td>Weaken, Area Weaken</td></tr>
+      <tr><td><b>Element</b></td><td>its damage becomes Fire, Frost, Lightning or Dark; +10%</td><td>+10% damage; the type's Weak ×2 or Resist is the card's family, shown before the fight</td><td>Magic (its element is set)</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="rules">
+    <li class="open"><b>Left out, for the designer:</b> Wounding (the foes it hits cannot heal: its worth is the healing it stops, nothing against a line with no healer, so it is a counter, a quest-mod item's job rather than a mod's), Slayer (+X to elites and bosses: its worth depends on how many there are), Warded and the Thorns answers (Thorns is a quest mod now; its counter is an item), Slow Start (worth about 4, too small).</li>
+    <li class="open"><b>Charging's 7 s and Focused's 55%</b> read the reference fight (the foes fall at 3.3, 8.3 and 18.3 s); a different cooldown or fight length moves them.</li>
+  </ul>
 </section>
 
 <section id="families">
