@@ -291,8 +291,29 @@ code { font-family: var(--mono); font-size: 12.5px; }
   </div>
   <p class="note">From R9 (the squad), R42 (the odds and the pack), R44 (the weekly quest) and the quest's length and mods as built. <b>The odds are the difficulty's at every level</b> (the designer, point 47: a medium is 80% at Lv 10 and at Lv 20). Which quest the table's walkthrough takes each week (R44) plays no part. The squad is the level's (R9: 1 at Lv 1, 2 from Lv 2, 3 from Lv 12), so the table prices each difficulty on every row against that row's squad. <b>Every card sits at the squad's level:</b> the level offset (easy one under, hard and nightmare one over) is dropped, and the difficulty is carried by the derived line alone (point 51).</p>
 
-  <h3>5b · The bare fight: six numbers</h3>
-  <p>Merc HP <i>h</i> and damage a second <i>d</i>, the squad's size <i>n</i> (R9); the foes' count <i>m</i>, HP <i>H</i> and damage a second <i>D</i>. Every unit hits the other side's front; the front falls, the next steps up.</p>
+  <h3>5b · Fundamentals: one merc against Z foes <span class="tag pro">Claude</span></h3>
+  <p>The definitions: the merc has HP <i>X</i> and damage a second <i>Y</i>. Foe <i>i</i>, counted from the front, has HP <i>h<sub>i</sub></i> and damage a second <i>d<sub>i</sub></i>. Every unit hits the other side's front; the merc kills the foes one at a time; damage a second is steady.</p>
+  <ol class="rules">
+    <li class="pro"><b>How long each foe lives:</b> foe <i>i</i> dies once the merc has cut through its HP and the HP of every foe in front of it: t<sub>i</sub> = (h<sub>1</sub> + … + h<sub>i</sub>) ÷ Y.</li>
+    <li class="pro"><b>What the merc takes:</b> each foe hits for as long as it lives, so the damage taken = d<sub>1</sub>t<sub>1</sub> + d<sub>2</sub>t<sub>2</sub> + … + d<sub>Z</sub>t<sub>Z</sub>.</li>
+    <li class="pro"><b>The foe budget is that damage, in HP:</b> B = Σ (a foe's damage a second × the seconds it lives). A budget of 100 means the foes deal 100 damage to the squad before they all fall. Each foe's cost is its own damage dealt, so a foe behind others costs more for the same damage a second: it lives longer.</li>
+    <li class="pro"><b>Who wins:</b> the merc wins if B &lt; X, and ends with X − B HP. The margin R = X ÷ B is what luck turns into odds (5c): the target odds set R, so <b>B = X ÷ R</b>. Easy's 95% asks R = 1.64: the foes take 61% of the merc's HP.</li>
+    <li class="pro"><b>Splitting it among Z equal foes:</b> one free choice is left, the fight's length T (how long the merc takes to kill them all). The foes' total HP = T × Y, so <b>each foe's HP = T × Y ÷ Z</b>. Foe <i>i</i> lives i × T ÷ Z, so B = d × T × (Z + 1) ÷ 2, and <b>each foe's damage a second = 2B ÷ (T × (Z + 1))</b>.</li>
+    <li class="pro"><b>What the count does:</b> on the same budget, more foes each hit softer but hit harder together, since the front ones die early and stop hitting. One foe deals the budget over the whole fight; Z foes deal on average (Z + 1) ÷ 2Z of their total for it.</li>
+  </ol>
+  <p class="note">A Lv 1 merc (X = 100, Y = 10) on easy: R = 1.64, so B = 61 HP; T = 14 s, so the foes' HP totals 140.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th class="num">Foes Z</th><th class="num">HP each</th><th class="num">Damage a second each</th><th class="num">Together</th><th class="num">Damage dealt (B)</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1</td><td class="num">140</td><td class="num">4.36</td><td class="num">4.4</td><td class="num">61</td></tr>
+        <tr><td class="num">2</td><td class="num">70</td><td class="num">2.90</td><td class="num">5.8</td><td class="num">61</td></tr>
+        <tr><td class="num">3</td><td class="num">47</td><td class="num">2.18</td><td class="num">6.5</td><td class="num">61</td></tr>
+        <tr><td class="num">4</td><td class="num">35</td><td class="num">1.74</td><td class="num">7.0</td><td class="num">61</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">A squad of several mercs is the same sum on its side (its mercs fall one at a time too, and its damage drops with each), worked next once this stands. The sections below build on it.</p>
 
   <h3>5c · The system <span class="tag pro">Claude</span></h3>
   <ol class="rules">
