@@ -211,6 +211,15 @@ The designer, verbatim: "btw add todo later for events to add FORECASTS and CALE
 
 Events (winter's halt, shortages and the rest) shown ahead: a forecast of what is coming and a calendar of the known dates, so the player can stock up and plan instead of being hit. Not designed; part of the event design (D-1102 point 1).
 
+## FT-024 — Event idea: Enemy at the Gates
+
+**Status:** designer idea, later (with the event design) · **Reported:** 2026-11-22 (D-1103 point 11)
+
+The designer, verbatim: "(btw, add ideas for events: - enemy at gates: one of the quests become a difficult quest that if you do not do have a penalty, eg., cause a bad event to occur the next week)"
+
+- **Enemy at the Gates:** as an event, one of the week's quests becomes a difficult quest. Leaving it undone has a penalty, for example a bad event the next week.
+- It is a case of FT-013's "quests that cause a bad event when ignored", made into an event. With FT-023's forecasts and calendar the player could see it coming and get ready for it.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
