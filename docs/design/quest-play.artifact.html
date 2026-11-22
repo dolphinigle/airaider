@@ -116,7 +116,7 @@ td .tag { margin-top: 4px; }
 <header>
   <span class="eyebrow">airaider v5 · key design document · D-1103 · 2026-11-22</span>
   <h1>Quest Play</h1>
-  <p class="lede">What happens between sending the squad and its return: the fights and the skill checks. The quest's rewards are done. Four steps, in this order: <b>1. the core system</b> (the timer, attacks, battle mods, the enemy principles), <b>2. pricing</b> (what each foe, version and mod is worth against the budget), <b>3. the content</b> (foe archetypes, the lists of moves, mods and battle mods), <b>4. the presentation</b>, the final phase after the events, so that it looks cool.</p>
+  <p class="lede">What happens between sending the squad and its return: the fights and the skill checks. The quest's rewards are done. Four steps, in this order: <b>1. the core system</b> (the timer, attacks, battle mods, the enemy principles), <b>2. the content</b> (foe archetypes, the lists of moves, mods and battle mods), <b>3. pricing</b> (what each foe, version and mod is worth against the budget), <b>4. the presentation</b>, the final phase after the events, so that it looks cool.</p>
   <div class="legend">
     <span class="tag dec">decided</span> the designer has ruled
     <span class="tag des">designer's idea</span> the designer's direction, not yet a ruling
@@ -126,9 +126,9 @@ td .tag { margin-top: 4px; }
   <nav aria-label="Sections">
     <a href="#scope">Scope and phases</a>
     <a href="#core">1 · Core system</a>
-    <a href="#pricing">2 · Pricing</a>
-    <a href="#archetypes">3 · Enemy archetypes</a>
-    <a href="#content">3 · Content lists</a>
+    <a href="#archetypes">2 · Enemy archetypes</a>
+    <a href="#content">2 · Content lists</a>
+    <a href="#pricing">3 · Pricing</a>
     <a href="#watch">4 · Presentation</a>
     <a href="#art">Foe art</a>
     <a href="#open">Open questions</a>
@@ -160,14 +160,14 @@ td .tag { margin-top: 4px; }
       <span class="k">This document</span>
       <ul>
         <li><b>1. Core system (now):</b> the timer, attacks, battle mods, the enemy principles, the check rules</li>
-        <li><b>2. Pricing:</b> what each foe, version and mod is worth against the enemy budget</li>
-        <li><b>3. Content:</b> foe types, the lists of classes, moves, mods, battle mods, check obstacles</li>
+        <li><b>2. Content:</b> foe types, the lists of classes, moves, mods, battle mods, check obstacles</li>
+        <li><b>3. Pricing:</b> what each foe, version and mod is worth against the enemy budget</li>
         <li><b>4. Presentation (after the events):</b> effects, sound, corpses, icons, target power, foe art</li>
       </ul>
     </div>
   </div>
   <ul class="rules">
-    <li class="dec"><b>Order of work:</b> the core system, then pricing, then the content, for combat and skill checks; then the event design; then the presentation as the final phase of the combat work. <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with Part 2.</li>
+    <li class="dec"><b>Order of work:</b> the core system, then the content, then pricing, for combat and skill checks; then the event design; then the presentation as the final phase of the combat work. <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with Part 2.</li>
     <li class="dec"><b>No input once the quest is sent: a key concept to keep.</b> The player acts before it: the squad, its order, its pack. The reason: the next week is generated behind the scenes while the quest plays (the designer: "key concepts to keep: "no input once quest is sent", because we are generating next week behind the scene"; D-0289, D-0305, D-0730).</li>
     <li class="pro"><b>The quest's worth stays as it is.</b> Where a change moves a number, the balance paper re-derives it so the quest's odds and pay hold.</li>
   </ul>
@@ -292,29 +292,9 @@ td .tag { margin-top: 4px; }
   </ul>
 </section>
 
-<section id="pricing">
-  <div class="sec-head">
-    <span class="eyebrow">Step 2 · after the core, before the content</span>
-    <h2>Pricing <span class="tag dec">designer</span></h2>
-  </div>
-  <blockquote>
-    <cite>The designer, 2026-11-22, verbatim</cite>
-    <span>"pricing is a step after 91) and before (2), pls add"</span>
-  </blockquote>
-  <p>How much each part of a fight is worth, so the quest's enemy budget buys a fair line whatever it holds. It comes after the core system and before the content, so every archetype and mod is written against a price.</p>
-  <ul class="rules">
-    <li class="pro"><b>A foe's price:</b> its HP × its hit × a factor for its rank, plus its mods' worth. A foe behind a tank lives longer, so it deals more and costs more. HP and hits count together: threat counted only by damage under-prices tanks (the findings).</li>
-    <li class="pro"><b>The playstyle dials are priced,</b> so a tank (HP 2.0, hit 0.5) and a rogue (HP 0.6, hit 1.6) each cost what they are worth beside the other.</li>
-    <li class="pro"><b>The versions are priced:</b> an elite and a boss cost their rarity's mods and their size; a fight with several bosses takes the boss fight's share.</li>
-    <li class="pro"><b>The battle mods are priced by type:</b> a buff to the whole enemy side, a guaranteed archetype, a change of aim, each with its counter item.</li>
-    <li class="pro"><b>The two core changes re-derive here, once:</b> fewer, bigger actions, and Melee without its 20% Tough.</li>
-    <li class="pro"><b>On paper, then built.</b> The balance paper sets the factors from the enemy budget it already has; the odds ring (which simulates the real fight) checks them.</li>
-  </ul>
-</section>
-
 <section id="archetypes">
   <div class="sec-head">
-    <span class="eyebrow">Step 3 · content, first</span>
+    <span class="eyebrow">Step 2 · content, first</span>
     <h2>Enemy archetypes <span class="tag des">designer · 2026-11-22</span></h2>
   </div>
   <blockquote>
@@ -323,7 +303,6 @@ td .tag { margin-top: 4px; }
   </blockquote>
   <ul class="rules">
     <li class="des"><b>An archetype has a list of abilities it can use, with mods chosen as for mercs,</b> from the same lists, and the mod count set by the foe's rarity as a merc's is by its star.</li>
-    <li class="des"><b>Each archetype has a sprite for each of its rarities.</b></li>
     <li class="des"><b>A foe's mods are picked by the AI to suit the name it gives the foe.</b> The designer, 2026-11-22, verbatim: "the monstesr can have mods too that ai pick to suit what it names. for exaple, can have a "tough" mod that increase its hp. this is already built / designed or nto?" <span class="tag pro">Claude</span> Not built for foes: a foe today has no mods of its own (only the quest's battle mods). The mercs' way is built and can be reused as it is: the engine deals about twice the count from equal-price mods, and the AI picks and names them in one call. A mod that adds HP ("Tough") is new to the list; the mercs have none (Tough is a merc trait, +10 CON).</li>
     <li class="des"><b>Battle ranks:</b> rank 1 is the front. Each archetype has the ranks it can stand in, strongly or weakly: a tank strongly 1 and weakly 2; a melee bruiser 1 and 2.</li>
     <li class="des"><b>Each archetype has a playstyle:</b> a melee bruiser has fairly good defence and attack; a melee rogue low defence and high attack.</li>
@@ -367,14 +346,14 @@ td .tag { margin-top: 4px; }
     </table>
   </div>
   <ul class="rules">
-    <li class="dec"><b>Three versions of each foe: normal, elite, boss,</b> each with its own sprite. The designer, 2026-11-22, verbatim: "yea enemy have three versions i think, normal, elite, boss". With 6 families × 5 archetypes × 3 versions that is 90 sheets (about $2 on Batch at the merc recipe; no spend until designed). <span class="tag pro">Claude's reading</span> The version sets the rarity: a normal foe at the quest's rarity, an elite a step rarer, a boss two steps; the mods follow the rarity.</li>
+    <li class="dec"><b>Three versions of each foe: normal, elite, boss.</b> The designer, 2026-11-22, verbatim: "yea enemy have three versions i think, normal, elite, boss". Each has its own sprite; the count is presentation (step 4). <span class="tag pro">Claude's reading</span> The version sets the rarity: a normal foe at the quest's rarity, an elite a step rarer, a boss two steps; the mods follow the rarity.</li>
     <li class="open"><b>Do archetypes belong to a family</b> (an Undead tank, a Beast tank), or are they shared with the family adding only its look and its Weak and Resist?</li>
   </ul>
 </section>
 
 <section id="content">
   <div class="sec-head">
-    <span class="eyebrow">Step 3 · content, the rest</span>
+    <span class="eyebrow">Step 2 · content, the rest</span>
     <h2>Content <span class="tag open">next</span></h2>
   </div>
   <p>The lists the core system runs on: what each class, move, mod, family, battle mod and check obstacle is. Listed as built, to review once the core is settled.</p>
@@ -456,6 +435,26 @@ td .tag { margin-top: 4px; }
   </ul>
 </section>
 
+<section id="pricing">
+  <div class="sec-head">
+    <span class="eyebrow">Step 3 · after the content, before the presentation</span>
+    <h2>Pricing <span class="tag dec">designer</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"pricing is a step after 91) and before (2), pls add" · "or rather, its after (2) and before (3)"</span>
+  </blockquote>
+  <p>How much each part of a fight is worth, so the quest's enemy budget buys a fair line whatever it holds. It comes after the content and before the presentation: once the archetypes, versions and mods are written, each is priced.</p>
+  <ul class="rules">
+    <li class="pro"><b>A foe's price:</b> its HP × its hit × a factor for its rank, plus its mods' worth. A foe behind a tank lives longer, so it deals more and costs more. HP and hits count together: threat counted only by damage under-prices tanks (the findings).</li>
+    <li class="pro"><b>The playstyle dials are priced,</b> so a tank (HP 2.0, hit 0.5) and a rogue (HP 0.6, hit 1.6) each cost what they are worth beside the other.</li>
+    <li class="pro"><b>The versions are priced:</b> an elite and a boss cost their rarity's mods and their size; a fight with several bosses takes the boss fight's share.</li>
+    <li class="pro"><b>The battle mods are priced by type:</b> a buff to the whole enemy side, a guaranteed archetype, a change of aim, each with its counter item.</li>
+    <li class="pro"><b>The two core changes re-derive here, once:</b> fewer, bigger actions, and Melee without its 20% Tough.</li>
+    <li class="pro"><b>On paper, then built.</b> The balance paper sets the factors from the enemy budget it already has; the odds ring (which simulates the real fight) checks them.</li>
+  </ul>
+</section>
+
 <div class="part later" id="watch">
   <span class="eyebrow">Step 4 · the final phase, after the events</span>
   <h2>Presentation</h2>
@@ -509,6 +508,7 @@ td .tag { margin-top: 4px; }
   <ul class="rules">
     <li class="des"><b>The foe images are placeholders</b> (the designer); <b>offline and online versions,</b> the online one making foe images on the fly, designed now and coded later.</li>
     <li class="dec"><b>No OpenAI spend until the design is settled</b> (D-1103 point 6).</li>
+    <li class="dec"><b>A sprite for each archetype's version</b> (normal, elite, boss), counted here (the designer: "sprite count is definitely at (3)"). With 6 families × 5 archetypes × 3 versions, about 90 sheets, about $2 on Batch at the merc recipe.</li>
     <li class="pro"><b>Elements are shared effects, not unit animation:</b> one impact effect per element (flame, frost, spark, poison, holy light), played on the target whoever struck, and a lingering burn or poison. About 5 or 6 small sheets.</li>
     <li class="pro"><b>Offline: a fixed bestiary drawn once.</b> Per family its plain foes and bosses (and the roles of the core, once chosen). Unknown borrows from all. About 45 sheets on the merc recipe, about $1 on Batch. Names from authored lists; with the AI on, the card call renames them from the premise.</li>
     <li class="pro"><b>Online (designed now, coded later):</b> the engine deals every rule and number (AI-composed foes broke the threat budget by up to 1.6×, E-0012). When a card is dealt a week ahead, the card call names each foe and writes one look line; the image call draws the sheet on a fixed foe template; the bestiary's foe of the same family stands in until it is done or if it fails. Each made foe joins the save's bestiary and is reused about 2 times in 3 (1 to 3 new sheets a week, about $0.05 to $0.15). Bosses always new. An idea: a boss that wipes the squad returns named and a star stronger until beaten.</li>
