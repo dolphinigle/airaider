@@ -732,7 +732,7 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - Designer: see D-1103 points 135-142 (verbatim there).
 - **Reads:** R89, R95-R99; Foe Archetypes (splits, ranks); combat.md's mod count odds.
 - **Check:** E-0386's `paper_fixed.py`: every fight lasts its length exactly (20 seeds, five quests); the last fight ends the squad on 0.
-- **Status:** Claude's (point 142). Tunables: the version bonus, the roll, the count range, the normal fights' share, the fight lengths. Replaces R97's "every fight deals the same share" and its HP = the squad's damage × the length (R97 overstates HP 1.33-1.83 × for 2-3 mercs at the edge).
+- **Status:** Claude's (point 142); step 4's per-fight solve is to be replaced by the derived λ table (D-1103 point 143, later: HP ÷ λ, damage × λ, λ = 2N ÷ (N + 1) for one foe, H_N for N against N). Tunables: the version bonus, the roll, the count range, the normal fights' share, the fight lengths. Replaces R97's "every fight deals the same share" and its HP = the squad's damage × the length (R97 overstates HP 1.33-1.83 × for 2-3 mercs at the edge).
 
 ### Notes, not checked
 
