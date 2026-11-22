@@ -138,6 +138,7 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 114. **The Support Mage hits more.** The designer, verbatim: "support mage should be 0.4 0.6" So 0.4 HP : 0.6 damage; its Rally re-priced (damage 84, Rally 16, since its own damage is now 1.2 × the plain foe's). Foe Archetypes v30.
 115. **The Paladin 0.7 : 0.3.** The designer, verbatim: "paladin 0.7 0.3" Its Inspire re-priced: damage 55, Strength on all 45 (its damage now 0.6 × the plain foe's). Foe Archetypes v31.
 116. **The Frontline Mage 0.55 : 0.45.** The designer, verbatim: "frontline mage 0.45 0.55" then "0.55 0.45*" So 0.55 HP : 0.45 damage. Foe Archetypes v32.
+117. **The Hexer 0.4 : 0.6.** The designer, verbatim: "hexer 0.4 0.6" Its Mark re-priced: damage 76, Marked 24 (its damage now 1.2 × the plain foe's). Foe Archetypes v33.
 
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
