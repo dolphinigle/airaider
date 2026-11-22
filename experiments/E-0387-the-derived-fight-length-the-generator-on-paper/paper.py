@@ -30,7 +30,8 @@ def foe(arch, ver, diff):
     steps = {"normal":0,"elite":1,"boss":2}[ver]
     n_ab = pick(ODDS[min(5, (1 if VBYVER else st)+steps)]); hm, dm = 1.0, 1.1**n_ab; mods = [f"{n_ab} ability"]
     starred = [] if ver=="normal" else (["Tough"] if ver=="elite" and False else [])
-    if ver == "boss": starred = ["Tough", R.choice(["Tough","Resistant","Strong","Fast","Poisonous"])]
+    COUNT = {"easy":1,"medium":1,"hard":2,"nightmare":2}[diff]   # R98 / Enemy Mods 2: the starred count by difficulty
+    if ver == "boss": starred = ["Tough"] + R.sample(["Resistant","Strong","Fast","Poisonous"], COUNT-1)
     if ver == "elite": starred = [R.choice(["Tough","Resistant","Strong","Fast","Poisonous"])]
     if diff == "easy" and ver == "elite": starred = ["Tough"]   # easy's 1 starred mod: the leader's Tough
     for m in starred:
@@ -39,14 +40,19 @@ def foe(arch, ver, diff):
         else: dm *= k
     w = (1 + steps*BONUS) * (h*hm + (1-h)*dm) * R.uniform(0.9, 1.1)
     return dict(arch=arch, ver=ver, h=h, hm=hm, dm=dm, w=w, mods=mods, res=[m for m in starred if m=="Resistant"])
+import json, os
+TYPES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "types.json")))
+ARCHNAME = {"Area Wizard":"Area Damage Wizard","Single Wizard":"Single Target Wizard"}
+TYPE = None
+def lean(a): return TYPE["lean"][ARCHNAME.get(a, a)] if TYPE else 1
 def line(Z, diff, lead):
     ranks = [None]*Z
     if lead:
         cands = [a for a,(h,rk) in ARCH.items() if any(rk[i]=="S" for i in range(Z))]
-        a = R.choice(cands); i = next(i for i in range(Z) if ARCH[a][1][i]=="S"); ranks[i] = foe(a, lead, diff)
+        a = pick([(c, lean(c)/sum(lean(x) for x in cands)) for c in cands]); i = next(i for i in range(Z) if ARCH[a][1][i]=="S"); ranks[i] = foe(a, lead, diff)
     for i in range(Z):
         if ranks[i]: continue
-        pool = [(a, WANT[rk[i]]) for a,(h,rk) in ARCH.items() if WANT[rk[i]]]
+        pool = [(a, WANT[rk[i]]*lean(a)) for a,(h,rk) in ARCH.items() if WANT[rk[i]]]
         tot = sum(p for _,p in pool); a = pick([(a, p/tot) for a,p in pool]); ranks[i] = foe(a, "normal", diff)
     return ranks
 def fight(F, mercs, Y, dps):  # continuous stepping: foes hit the front merc, mercs hit the front foe
@@ -77,7 +83,9 @@ def derive(F, N, T, B, X, kl):
 def quest(diff, lv, nfights, N, show=True):
     wp = WP[lv]; X = 50*wp; Y = 5*wp*(1+E[diff][LV.index(lv)]); mercs = [X]*N
     if show: print(f"\n=== {diff.upper()} Lv {lv}: squad {N} x (HP {X:.0f}, DPS {Y:.1f}), {nfights} fight(s) [bonus {BONUS:g}, seed {SEED}]")
-    plan = [("elite", 12)] if diff=="easy" else [("elite" if diff!="medium" or j==0 else None, 10) for j in range(nfights-1)] + [("boss", 20)]
+    global TYPE; TYPE = R.choice(TYPES)
+    medium_elite = R.random() < 0.5   # R100: medium one elite in half the quests, in its first normal fight
+    plan = [("elite", 12)] if diff=="easy" else [("elite" if diff!="medium" or (j==0 and medium_elite) else None, 10) for j in range(nfights-1)] + [("boss", 20)]
     out = []
     for j,(lead,T) in enumerate(plan):
         last = j == len(plan)-1; Z = R.randint(2, 4); F = line(Z, diff, lead); B = N*T*Y; build(F, B)

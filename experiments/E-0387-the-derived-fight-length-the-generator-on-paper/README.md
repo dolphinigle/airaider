@@ -57,6 +57,19 @@ not playable. R95 already allows "a slight multiplier" (point 84) and says "a ba
 **0.85 on the last fight's damage** (`edgeMargin`) puts the balanced squad at one injury, and a squad below 0.85 × the
 table loses. Claude's reading, flagged.
 
+### The audit (item 4, a fresh zero-context Opus agent)
+
+Twenty findings; the core held (the k / λ table recomputed, the exact edge proved: the end state rests only on the threat
+sum; the 20 pairs; every skill and loot kind on a node). Fixed, derived: the T4 on every foe (R99, not "the elites");
+merc moves priced at R94's damage with their in-class parity (the class rows' %/s are written off, point 52); a
+text-only mod weighs × 1.0; k's closed form, k = 2 Σ_j (n − j + 1) h_j ÷ (N (Z + 1)) (`edge.py` `k_closed`, equal to the
+walk within 1e-12), so the table needs no bisection; Bandages 10% ÷ (fights − 1) a heal; the reward node chosen among
+those holding a skill the lean allows; stale text (equal shares, the foe table, families, the 5a column, the Versions
+rows, the sheet count, labels). Open, for the designer (balance.md section 6, points 5-9): the edge margin; a failed
+deterrent eats the margin; a failed reward check lowers the expected pay; the Map's pack slot; the dealt line's length
+0.93-0.96 × T. `paper.py` now follows R100 exactly (medium's elite in half the quests, the medium boss Tough only, the
+fill by the type's lean); `spread.py` unchanged in result.
+
 ## Build
 
 Builds 1-3 per `build-spec.md` (results below when they land).

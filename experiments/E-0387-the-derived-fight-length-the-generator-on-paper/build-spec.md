@@ -21,8 +21,7 @@ Build 1 is sections 1-6; Build 2 section 7; Build 3 section 8.
 - **Damage a second = 5 × base WP at its ability level** (`abilityLevel`), × Tall/Short as built, × the room relic's
   Effectiveness if the merc has one in the fight today (else none). The ability mods, battle items and quest-mod
   counters are realised by the sim's own rules (each ~+10%), so they are NOT multiplied in again.
-- The moves keep their rules. Their hit = (move %/s ÷ 160) × cooldown × that damage a second: the Melee class row (160%/s,
-  the plain front hit) is the 100% reference, so a move's relative %/s (D-0582's parity) stays (Claude's reading, flag it).
+- The moves keep their rules. **Audit fix:** every class's plain move deals R94's damage a second (D-0306: every ability worth 100; the class rows' %/s are written off, point 52); a move keeps only its parity inside its class: its damage a second = R94's × (move %/s ÷ its class row's %/s); a move hitting every foe (Magic's `all`) deals that ÷ 2 to each (D-0306's × 2 for every foe). Hit = that × its cooldown. Spirit's help stays on top (Claude's reading, flagged).
 - **No dodging** (D-1103 point 108): merc dodge is 0 (the Short trait's dodge and the Evasive mod do nothing in the fight;
   leave their text but mark them inert, or drop the dodge part only). Foes never dodge.
 - Whole numbers (R94): HP and hits are rounded to integers when the line is built.
@@ -57,7 +56,7 @@ Build 1 is sections 1-6; Build 2 section 7; Build 3 section 8.
   the `pct` given for each part.
 - **Ability mods on foes** (5b): implement Potent (+10% hit), Keen (+10% crit), Quick (cooldown × 0.917), Heavy (cooldown ×
   1.5, hit × 1.68), Guarded (Block 11 on own next hit), Leeching (heals itself 10.5% of its HPS each hit), Poisonous (DoT 11
-  over 3 s each hit). Others in the pool may be text-only flavour for now (flag). Count by version (point 141): a normal foe
+  over 3 s each hit). Any other pool mod left text-only weighs × 1.0 in the generator, not × 1.1 (R100 step 2: a mod weighs what it does; audit fix). Count by version (point 141): a normal foe
   on the 1★ odds, an elite the 2★, a boss the 3★ of combat.md's ability-mod count table (paper.py `ODDS`).
 - **Starred mods** (R98, Enemy Mods section 2): f(★) = 1.2 + 1.8 × ((★ − 1) ÷ 4)². Tough: HP × f. Resistant: takes 1 ÷ f of
   every hit (its HP shown is HP ÷ f, so its effective HP is the generator's). Strong: hit × f. Fast: cooldown ÷ f.
@@ -96,8 +95,7 @@ For each fight of the quest, with the balanced merc of its difficulty and level 
   × λ ÷ T.
   - A normal fight: k = 2 × s × N ÷ (Z + 1), λ = 1 (it deals the share s of the squad's max HP, `P.foes.fightShare`,
     tunable, 0.15; nobody falls).
-  - The last fight (easy's only fight too): k, λ = the plain line's edge at the squad's state, from `edge.py`'s `last(N, Z,
-    fights, s)`: port it as `fight/edge.ts`, a pure function memoized by its arguments (the derived table, like R97's k;
+  - The last fight (easy's only fight too): k, λ = the plain line's edge at the squad's state, from the closed form (audit): k = 2 × Σ_j (n − j + 1) × h_j ÷ (N × (Z + 1)), h_j the HP shares front to back at the fight's start (`edge.py` `state`), n alive; λ = one event walk of the plain line at that k ÷ T; `fight/edge.ts`, a pure function memoized by its arguments (the derived table, like R97's k;
     it is computed on the plain line only, never on the dealt line). Then × `P.foes.edgeMargin` (tunable, default 1) on
     the last fight's damage only (R95: "a later simulation may add a slight multiplier").
   - Counter mods (quest mods) are outside the budget: nothing above sees them.
@@ -137,7 +135,7 @@ For each fight of the quest, with the balanced merc of its difficulty and level 
 ## 8. The quest mods and battle items (Build 3; Enemy Mods sections 3-6, R99)
 
 - Quest mods are the counter mods only: easy and medium none; hard one T3 on every foe; nightmare one T3 (every foe) and
-  one T4 (the elites and the boss). Remove Swarm, Single target, Evasive, Volatile, Venomous and the starred quest-mod
+  one T4 (every foe: Enemy Mods section 5, R99; audit fix). Remove Swarm, Single target, Evasive, Volatile, Venomous and the starred quest-mod
   stars (counter mods have no stars). The T3 list: Regenerating (each foe heals 100% of the squad's mean merc damage a
   second, every second, by itself), Vampiric (the damage the foes deal heals the most hurt foe (1 + E) ÷ 3 of it, E the
   balanced squad's combat Effectiveness at the card), Thorns (a Melee or Ranged hit hurts its attacker ¾ of that foe's
@@ -155,7 +153,7 @@ For each fight of the quest, with the balanced merc of its difficulty and level 
   squad deals +69% to the foes with it. Remove the old poisons, blessings' own buffs, Purifying incense, Paralytic,
   Numbing, Explosion, Arcana, the Fire / Frost / Lightning Bombs.
 - T1 / T2 at +10% on their carrier (E-0387, derived): Whetstone +10% damage, Padded jack +10% max HP, Bandages +10% of max
-  HP more after each fight, Healing draught once a quest below 50% HP heals 10% of max HP, Smelling salts once a quest at
+  HP over the quest, 10% ÷ (fights − 1) more at each between-fight heal, Healing draught once a quest below 50% HP heals 10% of max HP, Smelling salts once a quest at
   0 HP stands up at 10% HP with no injury, Map +10% effective level on its carrier's checks.
 - The Arsenal's unlocks and the goods each item uses: keep the groups (coatings on poison goods, charms on charms, ward
   scrolls on magic scrolls, bombs on bombs); the ledger and production chains change only as the item list does.
@@ -164,7 +162,7 @@ For each fight of the quest, with the balanced merc of its difficulty and level 
 ## Tunables (new, in P, each with a comment citing its rule)
 
 `P.foes.versionBonus` 0.5, `P.foes.roll` [0.9, 1.1], `P.foes.count` [2, 4], `P.foes.fightShare` 0.15, `P.foes.edgeMargin` 1,
-`P.foes.length` { normal 10, easy 12, boss 20 }, `P.foes.cooldown` 2, `P.foes.mediumElite` 0.5.
+`P.foes.length` { normal 10, easy 12, boss 20 }, `P.foes.cooldown` 2 (Claude's, open: Foe Archetypes waits for the combat rework), `P.foes.mediumElite` 0.5.
 
 ## Machine and repo rules
 

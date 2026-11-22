@@ -27,3 +27,12 @@ def last(N, Z, fights, share):
         lo,hi=(m,hi) if (fl==0 and left>0) else (lo,m)
     L,_,_=fight(h,1.0,Z,F,lo*(1-1e-9))
     return lo*T, L/T
+
+def k_closed(N, Z, fights, share):
+    """The audit's closed form (E-0387): k = 2 x sum_j (n - j + 1) h_j / (N (Z + 1)), h_j the HP shares front to back, n alive."""
+    h = state(N, fights, share); n = len(h)
+    return 2*sum((n-j)*x for j, x in enumerate(h)) / (N*(Z+1))
+
+if __name__ == "__main__":
+    worst = max(abs(k_closed(N, Z, F, 0.15) - last(N, Z, F, 0.15)[0]) for N in (1,2,3,4) for Z in (1,2,3,4) for F in (1,2,3))
+    print("closed form k against the walk, worst difference:", worst)

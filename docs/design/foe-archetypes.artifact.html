@@ -125,7 +125,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
   <div class="flow">
     <div><span class="k">1 · count</span><b>How many foes</b><span>Random, about 2 to 4, the same for every difficulty (point 136); no mod moves it (Swarm and Single target removed, point 132).</span></div>
     <div><span class="k">2 · fill</span><b>Who stands where</b><span>Guaranteed foes first, in their strongest rank; then each empty rank, front to back, drawn by rank want (strong 3, weak 1) × the enemy type's weight.</span></div>
-    <div><span class="k">3 · scale</span><b>To the budget</b><span>The fight's budget is spread by weight; the HP is the budget ÷ λ (the derived fight length) and the damage the plain line's, matched by the R89 threat sum, so every line sits on the wipe edge (R100, E-0387). No archetype has a budget of its own.</span></div>
+    <div><span class="k">3 · scale</span><b>To the budget</b><span>The fight's budget is spread by weight; the HP is the budget ÷ λ (the derived fight length) and the damage the plain line's, matched by the R89 threat sum, so a normal fight deals its share in its length and the last fight sits on the wipe edge (R100, E-0387). No archetype has a budget of its own.</span></div>
   </div>
 </section>
 
@@ -142,8 +142,8 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
       <thead><tr><th>Version</th><th>What it is</th><th>Its size</th><th>Status</th></tr></thead>
       <tbody>
         <tr><td><b>Normal</b></td><td>The archetype as written, at the quest's rarity.</td><td>× 1</td><td><span class="tag dec">decided</span></td></tr>
-        <tr><td><b>Elite</b></td><td>One rarity step up; always carries an enemy mod. None on easy, sometimes on medium, guaranteed on hard and nightmare (point 136).</td><td>takes more of the same budget, so the foes beside it are smaller</td><td><span class="tag dec">decided</span></td></tr>
-        <tr><td><b>Boss</b></td><td>A souped-up archetype, two rarity steps up; always the +HP size mod; carries the quest's mods. A hard or nightmare fight may hold several. No boss on easy (point 136).</td><td>bigger by its enemy mods; the boss fight lasts 20 s and hits no harder (R97)</td><td><span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Elite</b></td><td>One rarity step up; always carries an enemy mod. On easy it leads the one fight in the boss's place (12 s, point 138); otherwise elites come sometimes on medium, always on hard and nightmare (point 136; Claude's: medium one in half the quests, hard and nightmare one in each normal fight, point 143).</td><td>takes more of the same budget, so the foes beside it are smaller</td><td><span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Boss</b></td><td>A souped-up archetype, two rarity steps up; always the +HP size mod (Tough) and the rest of the quest's starred mods; the quest's counter mods are on every foe (R99). A hard or nightmare fight may hold several. No boss on easy (point 136).</td><td>bigger by its enemy mods; the boss fight lasts 20 s; its damage from R100's edge (R97's equal shares lapsed, point 135)</td><td><span class="tag dec">decided</span></td></tr>
       </tbody>
     </table>
   </div>
@@ -243,9 +243,9 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <section id="families">
   <div class="sec-head"><span class="eyebrow">6</span><h2>Enemy types weight the archetypes <span class="tag dec">types: designer</span> <span class="tag pro">leanings: Claude</span></h2></div>
   <p>Twenty-two enemy types (the designer, D-1103 points 144-152): twenty on the twenty ordered Resist / Weak pairs of Physical, Fire, Frost, Storm and Dark, each element the Resist of four types and the Weakness of four (Spirit has neither, point 144); Bandits with neither; and Unknown, dealt a pair each quest and drawn on the other types' sheets (point 146). An enemy type is today's family: it sets the quest's Weak and Resist and its look.</p>
-  <p>Each type weights the sixteen archetypes from 1 (rare) to 3 (common), multiplied by the rank want when the line is filled. Every weight is at least 1, since every (type, archetype, version) has its own sprite sheet (point 152): 21 drawn types × 16 × 3 = 1,008 sheets. The human-role types (marked <b>mixed</b>) field all nine peoples of the game.</p>
+  <p>Each type weights the sixteen archetypes from 1 (rare) to 3 (common), multiplied by the rank want when the line is filled. Every weight is at least 1, since every (type, archetype, version) has its own sprite sheet (point 152): 21 drawn types × 16 × 3 = 1,008 sheets. <span class="tag pro">Claude</span> The human-role types (marked <b>mixed</b>) field all nine peoples of the game (Claude's reading, point 149).</p>
   <div class="scroll"><table class="types"><thead><tr><th>Type</th><th>Resists</th><th>Weak to</th><th class="num">Gu</th><th class="num">He</th><th class="num">Ro</th><th class="num">Ba</th><th class="num">Sn</th><th class="num">Sh</th><th class="num">Th</th><th class="num">Al</th><th class="num">Hx</th><th class="num">Ar</th><th class="num">St</th><th class="num">Fm</th><th class="num">Su</th><th class="num">Wi</th><th class="num">Pa</th><th class="num">An</th></tr></thead><tbody id="typetable"></tbody></table></div>
-  <p class="note">Columns: Gu Guardian, He Heavyweight, Ro Rogue, Ba Balanced Fighter (Melee) · Sn Sniper, Sh Shooter, Th Thrower, Al Alchemist (Ranged) · Hx Hexer, Ar Area Damage Wizard, St Single Target Wizard, Fm Frontline Mage (Magic) · Su Support Mage, Wi Witch, Pa Paladin, An Animal Master (Spirit). Left out (point 150-151): Zombies, Devils, Plagued husks, Golems, Elementals, Void entities, Mercenaries, Citizens, Gladiators.</p>
+  <p class="note">Columns: Gu Guardian, He Heavyweight, Ro Rogue, Ba Balanced Fighter (Melee) · Sn Sniper, Sh Shooter, Th Thrower, Al Alchemist (Ranged) · Hx Hexer, Ar Area Damage Wizard, St Single Target Wizard, Fm Frontline Mage (Magic) · Su Support Mage, Wi Witch, Pa Paladin, An Animal Master (Spirit). Left out (points 150-151): Zombies, Devils, Plagued husks, Golems, Elementals, Void entities, Mercenaries, Citizens, Gladiators; Mind-controlled warriors are read as the Ensorcelled thralls (Claude's reading of point 151).</p>
 </section>
 
 <section id="order">
@@ -256,7 +256,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <tr><td>Rogue, Rogue, Rogue, Guardian</td><td class="num">6.7</td><td>the Rogues die first; the soft-hitting wall lives longest</td></tr>
   </tbody></table></div>
   <ul class="rules">
-    <li class="pro"><b>The wall in front is 1.8 × as dangerous,</b> so the generator scales the wall-in-back line up by √1.8 ≈ 1.34 to sit on the same edge (HP and damage both grow, so the threat grows by the square).</li>
+    <li class="pro"><b>The wall in front is 1.8 × as dangerous,</b> so the generator keeps the wall-in-back line's HP (the budget ÷ λ) and raises its damage × 1.8 to sit on the same edge (R100 step 4: the threat sum is matched through the damage).</li>
     <li class="open"><b>The mercs' side is the same sum</b> (the designer: "later probably need to figure out how to make a squad budgeted properly"), worked later.</li>
   </ul>
 </section>

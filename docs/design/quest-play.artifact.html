@@ -161,7 +161,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <table>
       <thead><tr><th>Part</th><th>A merc</th><th>A foe</th></tr></thead>
       <tbody>
-        <tr><td><b>Base</b> (HP, DPS)</td><td>merc level and CON; skill level</td><td>the quest level's foe table × its archetype's two dials, HP × and DPS × <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Base</b> (HP, DPS)</td><td>merc level and CON; skill level</td><td>the fight's budget spread by weight and split by its archetype (R100; the foe table is written off, point 52) <span class="tag pro">Claude, R100</span></td></tr>
         <tr><td><b>Kind</b></td><td>its class (from its top combat skill)</td><td>its archetype, a role under a class <span class="tag dec">decided</span></td></tr>
         <tr><td><b>Ability</b> (one)</td><td>one of its class's abilities</td><td>one dealt from its archetype's pool <span class="tag dec">decided</span></td></tr>
         <tr><td><b>Ability mods</b></td><td>as today, their count by its skill's star</td><td>the same pool and 10% rule, for flavour <span class="tag dec">decided</span>. <span class="tag pro">Claude</span> Their count goes by the version (point 141): a normal foe none or one, an elite and a boss more.</td></tr>
@@ -174,7 +174,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ul class="rules">
     <li class="dec"><b>Defence is HP. DPS is the measure</b> that foes and merc abilities are balanced by (points 28, 33).</li>
     <li class="dec"><b>The merc abilities are redone:</b> the foe abilities are designed first, then the mercs' are chosen from them (point 37).</li>
-    <li class="dec"><b>Families weight the archetypes,</b> and a weight of 0 means never (a demon family with no healer). Each family keeps its look and its Weak and Resist (point 32).</li>
+    <li class="dec"><b>Enemy types weight the archetypes</b> (was families, points 32, 144-152): every weight at least 1, since every combination has a sheet (point 152). Each type keeps its look and its Weak and Resist.</li>
     <li class="pro"><b>A rank is a place among the living:</b> when the front falls, the line steps up, as today. A rank's want only decides where a foe is placed; foes get no place bonus for now. The mercs keep their class's ±10% place bonus.</li>
   </ul>
 
@@ -218,7 +218,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ol class="rules">
     <li class="dec"><b>The count:</b> random, about 2 to 4, the same for every difficulty (the designer, point 136). Swarm and Single target are removed (point 132), so no mod moves it.</li>
     <li class="dec"><b>The guaranteed foes first,</b> each in its strongest rank: the boss or bosses.</li>
-    <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1, none 0) × its family's weight.</li>
+    <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1, none 0) × its enemy type's weight.</li>
     <li class="dec"><b>Each foe's version, then its mods.</b></li>
     <li class="pro"><b>The fight's budget is spread by weight</b> (balance.md R100; Claude's, the designer's trust, point 142). Every foe starts at weight 1; its version raises it (an elite × 1.5, a boss × 2) and its mods multiply their part (an ability mod × 1.1 on damage, a starred mod × f(★) on its part); a roll of 0.9-1.1 last. A foe's share = the budget × its weight ÷ the line's, split into HP and damage points by its archetype (a Guardian's 50: 35 HP, 15 damage). More mods leave a smaller base before multipliers, the total after them the budget. <b>Then the derived length</b> (point 143, E-0387): at the wipe edge mercs fall one by one, so a plain line lasts λ × its length (λ = 2N ÷ (N + 1) for one foe, 1 + ½ + … + 1/N for N against N); the foes' HP is the budget ÷ λ, shared by HP points, and their damage is the plain line's × λ, matched through R89's threat sum. A normal fight deals a tunable share of the squad's HP (15%) in exactly 10 s; the last fight sits on the wipe edge. No per-fight solve. Counter mods sit outside the budget.</li>
   </ol>
@@ -278,9 +278,9 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <table>
       <thead><tr><th>Lever</th><th>Comes as</th><th>Priced as</th><th>Built today in</th></tr></thead>
       <tbody>
-        <tr><td><b>HP</b> (defence)</td><td><span class="v good">global</span></td><td>HP</td><td>merc level and CON; the foe table; Padded jack; the Swarm's Guardian</td></tr>
+        <tr><td><b>HP</b> (defence)</td><td><span class="v good">global</span></td><td>HP</td><td>merc level and CON; the generator (R100); Padded jack; Tough, Resistant</td></tr>
         <tr><td><b>DPS</b> (the measure)</td><td><span class="v good">global</span></td><td>DPS</td><td>class and ability %/s; Potent; Whetstone; Herculean; improvised ×0.5</td></tr>
-        <tr><td><b>Rank</b></td><td><span class="v good">global</span></td><td>through targeting: who is hit</td><td>the archetypes; the Swarm's Guardian in front</td></tr>
+        <tr><td><b>Rank</b></td><td><span class="v good">global</span></td><td>through targeting: who is hit</td><td>the archetypes' rank wants</td></tr>
         <tr><td><b>Tempo</b></td><td><span class="v good">part of every ability</span> <span class="tag pro">Claude</span></td><td>none (the DPS's shape)</td><td>each ability's cooldown; Quick, Heavy; Frenzied</td></tr>
         <tr><td><b>Damage type</b></td><td><span class="v good">part of every ability</span>; typed foe damage is a quest mod</td><td>the matchup (Weak, Resist)</td><td>class types, to X, Magic's element, family Weak and Resist; "enemies deal Fire damage +50%" answered by a Fire-resist potion</td></tr>
         <tr><td><b>Timing</b></td><td><span class="v mixed">mod only</span> <span class="tag dec">decided</span></td><td>DPS over the fight's length</td><td>Charging, Slow Start, Ambush, the clock</td></tr>
@@ -320,17 +320,17 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <table>
       <thead><tr><th>Difficulty</th><th>Fights + checks</th><th>Balanced pack</th><th>Quest mods</th><th>Quests winnable with the pack</th></tr></thead>
       <tbody>
-        <tr><td><b>Easy</b></td><td class="num">1 (the elite) + 1</td><td>none</td><td>1 at 1★</td><td class="num">~95%</td></tr>
-        <tr><td><b>Medium</b></td><td class="num">2 + 1-2</td><td>three T1 (one a merc)</td><td>1 at 1-1½★</td><td class="num">~80%</td></tr>
-        <tr><td><b>Hard</b></td><td class="num">2 or 3 + 2-3</td><td>two T1 + one T3</td><td>2 at 2½-3½★</td><td class="num">~70%</td></tr>
-        <tr><td><b>Nightmare</b></td><td class="num">3 + 2-3</td><td>T1/T2 + T3 + T4</td><td>2 at 3½-4½★, and the elite's</td><td class="num">~60%</td></tr>
+        <tr><td><b>Easy</b></td><td class="num">1 (the elite) + 1</td><td>none</td><td>none (starred: the elite's Tough 1★)</td><td class="num">~95%</td></tr>
+        <tr><td><b>Medium</b></td><td class="num">2 + 1-2</td><td>three T1 (one a merc)</td><td>none (starred: 1 at 1-1½★)</td><td class="num">~80%</td></tr>
+        <tr><td><b>Hard</b></td><td class="num">2 or 3 + 2-3</td><td>two T1 + one T3</td><td>one T3 (starred: 2 at 2½-3½★)</td><td class="num">~70%</td></tr>
+        <tr><td><b>Nightmare</b></td><td class="num">3 + 2-3</td><td>T1/T2 + T3 + T4</td><td>one T3 and one T4 (starred: 2 at 3½-4½★)</td><td class="num">~60%</td></tr>
       </tbody>
     </table>
   </div>
   <p class="note">From R9 (the squad), R42 (the winnable share and the pack), R44 (the weekly quest) and the quest's length and mods as built. <b>The winnable share is the difficulty's at every level</b> (the designer, point 47: a medium is 80% at Lv 10 and at Lv 20; point 82: 80% of medium quests are winnable, the rest are not). Which quest the table's walkthrough takes each week (R44) plays no part. The squad is the difficulty's (R9, D-1105: easy 2, medium and harder exactly 3, the third slot opening on a medium+ card), so the table prices each difficulty against its own squad. <b>Every card sits at the squad's level:</b> the level offset (easy one under, hard and nightmare one over) is dropped, and the difficulty is carried by the derived line alone (point 51).</p>
 
   <h3>5b · Fundamentals: one merc against Z foes <span class="tag dec">the relationships, point 61; balance.md R88-R92</span> <span class="tag open">the budget open, point 62</span></h3>
-  <p>The definitions: the merc has HP <i>X</i> and damage a second <i>Y</i>. Foe <i>i</i>, counted from the front, has HP <i>h<sub>i</sub></i> and damage a second <i>d<sub>i</sub></i>. Every unit hits the other side's front; the merc kills the foes one at a time; damage a second is steady. <b>The two conversions</b> (point 58): the merc's damage sets the foes' HP (× the fight's length), and the merc's HP bounds the damage the foes may deal. Merc HP and merc damage are balanced separately; neither is derived from the other.</p>
+  <p>The definitions: the merc has HP <i>X</i> and damage a second <i>Y</i>. Foe <i>i</i>, counted from the front, has HP <i>h<sub>i</sub></i> and damage a second <i>d<sub>i</sub></i>. Every unit hits the other side's front; the merc kills the foes one at a time; damage a second is steady. <b>The two conversions</b> (point 58): the merc's damage sets the foes' HP (× the fight's length), and the merc's HP bounds the damage the foes may deal. Merc HP was first to be balanced separately (point 58); points 86-88 then set it as 10 × the base damage a second (R91).</p>
   <ol class="rules">
     <li class="pro"><b>How long each foe lives:</b> foe <i>i</i> dies once the merc has cut through its HP and the HP of every foe in front of it: t<sub>i</sub> = (h<sub>1</sub> + … + h<sub>i</sub>) ÷ Y.</li>
     <li class="pro"><b>What the merc takes:</b> each foe hits for as long as it lives, so the damage taken = d<sub>1</sub>t<sub>1</sub> + d<sub>2</sub>t<sub>2</sub> + … + d<sub>Z</sub>t<sub>Z</sub>.</li>
@@ -338,7 +338,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="pro"><b>Who wins:</b> the merc wins if D &lt; X, and ends with X − D HP. No luck is budgeted: a quest is winnable or it is not (point 82, 5h).</li>
     <li class="pro"><b>Splitting it among Z equal foes:</b> the fight's expected length T sets HP against damage (the designer, point 57: <b>10 s a normal fight, 20 s a boss fight</b>). The merc must cut through all the foes' HP in T, so the foes' total HP = T × Y and <b>each foe's HP = T × Y ÷ Z</b>. Foe <i>i</i> lives i × T ÷ Z, so D = d × T × (Z + 1) ÷ 2, and <b>each foe's damage a second = 2D ÷ (T × (Z + 1))</b> for the damage D they are to deal. A foe's HP : damage is derived from these, never set.</li>
     <li class="pro"><b>What the count does:</b> for the same damage dealt, more foes each hit softer but hit harder together, since the front ones die early and stop hitting.</li>
-    <li class="pro"><b>The link between merc damage and merc HP is healing</b> (point 59). A merc healing h a second over the fight adds h × T to its HP. At the edge of the win the merc takes exactly X; giving up ΔY of damage for h of healing keeps it there when X × ΔY = h × the foes' HP = h × T × Y: <b>1 damage a second = X ÷ (T × Y) healing a second</b>, that is, the merc's HP ÷ the foes' total HP. The designer's definition (point 60): a merc that wins with exactly 1 HP left at full damage still ends on exactly 1 HP when it trades damage for healing at this rate, the fight only dragging out. Check, 100 HP, 10 a second, one foe of 100 HP hitting 10 a second: at full damage the fight lasts 10 s and deals 100. Trading 2 damage for 2 healing: 8 a second, 12.5 s, 125 taken, 25 healed, 100 net. With 100 HP, 10 a second and 10 s, that is 1 : 1, D-0306's "a heal counts like damage". Healing is capped at the damage the merc takes; past that it is wasted. A damage cut or a block counts as healing. Since merc HP is balanced separately, the rate follows from it.</li>
+    <li class="pro"><b>The link between merc damage and merc HP is healing</b> (point 59). A merc healing h a second over the fight adds h × T to its HP. At the edge of the win the merc takes exactly X; giving up ΔY of damage for h of healing keeps it there when X × ΔY = h × the foes' HP = h × T × Y: <b>1 damage a second = X ÷ (T × Y) healing a second</b>, that is, the merc's HP ÷ the foes' total HP. The designer's definition (point 60): a merc that wins with exactly 1 HP left at full damage still ends on exactly 1 HP when it trades damage for healing at this rate, the fight only dragging out. Check, 100 HP, 10 a second, one foe of 100 HP hitting 10 a second: at full damage the fight lasts 10 s and deals 100. Trading 2 damage for 2 healing: 8 a second, 12.5 s, 125 taken, 25 healed, 100 net. With 100 HP, 10 a second and 10 s, that is 1 : 1, D-0306's "a heal counts like damage". Healing is capped at the damage the merc takes; past that it is wasted. A damage cut or a block counts as healing. Merc HP is 10 × the base damage a second (R91), so the rate follows from it.</li>
   </ol>
   <p class="note">A squad of several mercs is the same sum on its side (its mercs fall one at a time too, and its damage drops with each), worked next.</p>
 
@@ -430,7 +430,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   </div>
   <p class="note">For Z foes, k scales by 2 ÷ (Z + 1) in every column. Worked by stepping through each fall (scratch script, no sim).</p>
   <ul class="rules">
-    <li class="dec"><b>Every fight of a quest deals the same share</b> (point 85: the boss "doesnt hit as hard"): the boss fight's foes have twice the HP (20 s) and half the damage a second. The system is the core balance's model.</li>
+    <li class="pro"><b>The fights' shares, superseded</b> (point 135: "each fight does not deal an equal share of damage"): a normal fight deals a tunable share s of the squad's HP (15%), the last fight the wipe edge, and the boss fight lasts 20 s; R100 sets HP ÷ λ and damage × λ (point 143, E-0387). The table above is R97's, kept as the derivation's start.</li>
     <li class="dec"><b>Merc HP = a multiplier × base WP × 5, before combat Effectiveness</b> (points 86-87), so foe HP outgrows merc HP: foe HP ÷ merc HP = 1 + combat Effectiveness in a normal fight (1.05 at Lv 1 easy, 2.78 at Lv 21 nightmare), and the foes' damage grows with merc HP. <b>10×</b> (point 88): 50 / 175 / 300 / 425 / 550 HP at Lv 1 / 6 / 11 / 16 / 21.</li>
   </ul>
 
@@ -451,10 +451,10 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <h2>The full content pass</h2>
   </div>
   <ul class="rules">
-    <li class="open"><b>The archetype list,</b> each with its ranks, dials and ability pool. The quick pass has four; the designer named a melee Rogue (low defence, high attack), and a Magic Caster that hits every merc is a candidate.</li>
-    <li class="open"><b>The foe abilities, then the mercs' subset</b> (Bulwark and Pick Off are merc candidates).</li>
-    <li class="dec"><b>The enemy mods, done</b> (point 131) on the artifact "Enemy Mods" (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG): starred Tough / Strong / Fast on the relic curve; T3 and T4 counter mods, each disabled by its item, which then deals +20% / +30% to the foes with it (points 121-122).</li>
-    <li class="dec"><b>The quest mods, done</b> (point 134: "remove targeting mods for now, we have enough. can revisit them later if needed. easy and medium are plain."). A quest mod is a T3 or T4 counter mod with its item, on the artifact "Enemy Mods": easy and medium cards are plain, hard shows one T3 (every foe), nightmare one T3 and one T4 (the elites). The spawn mods are gone (points 132-133); the targeting mods and Taunt are held for later (future-todo FT-026).</li>
+    <li class="dec"><b>The archetype list:</b> sixteen, done on Foe Archetypes (points 89-105).</li>
+    <li class="open"><b>The foe abilities, then the mercs' subset:</b> the foe abilities are on Foe Archetypes section 5 (Bulwark and Pick Off out, point 91); the mercs' subset waits.</li>
+    <li class="dec"><b>The enemy mods, done</b> (point 131) on the artifact "Enemy Mods" (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG): starred Tough / Resistant / Strong / Fast / Poisonous on the relic curve; T3 and T4 counter mods, each disabled by its item, which then deals +20% / +30% to the foes with it (points 121-122).</li>
+    <li class="dec"><b>The quest mods, done</b> (point 134: "remove targeting mods for now, we have enough. can revisit them later if needed. easy and medium are plain."). A quest mod is a T3 or T4 counter mod with its item, on the artifact "Enemy Mods": easy and medium cards are plain, hard shows one T3 (every foe), nightmare one T3 and one T4, each on every foe (Enemy Mods sections 4-5, R99; "the elites" was Claude's slip, the T4 is the "elite mod" by name only, D-0982). The spawn mods are gone (points 132-133); the targeting mods and Taunt are held for later (future-todo FT-026).</li>
     <li class="dec"><b>Each enemy type's archetype weights:</b> done (the designer, point 152: "for the leanings, ill leave it to you"), on Foe Archetypes section 6.</li>
     <li class="open"><b>The levers marked unknown,</b> placed as the archetypes are written (condition included).</li>
     <li class="dec"><b>Check obstacles and their rewards:</b> done (points 153-158), section 3 "Skill checks": one reward check on the quest's best piece, deterrent hazards, every skill on a gold node.</li>
@@ -478,7 +478,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="dec"><b>A quest shows its target power</b> beside the power being sent (point 24). <span class="tag pro">Claude</span> It is the squad Power that wins at a set share of the time, read from the same odds (and from pricing's worth).</li>
     <li class="pro"><b>Speed:</b> hold the beat only on big moments (a crit, a down, the last blow), play 2x by default, and add a Skip to the result card.</li>
     <li class="pro"><b>What Darkest Dungeon shows that we don't:</b> a big pose for each skill, the two units lunging to the middle, an effect for each skill, bold words over heads, heavy sound with a sting on a crit, corpses in place.</li>
-    <li class="dec"><b>Foe art:</b> a sprite for each archetype's version, about 90 sheets (6 families × 5 archetypes × 3 versions), about $2 on Batch. The count is presentation's (point 31). No OpenAI spend until the design is settled (point 6).</li>
+    <li class="dec"><b>Foe art:</b> a sprite for each archetype's version, 1,008 sheets (21 drawn enemy types × 16 archetypes × 3 versions, points 144-152), about $13 on Batch. The count is presentation's (point 31). No OpenAI spend until the design is settled (point 6).</li>
     <li class="pro"><b>Element effects are shared, not unit animation:</b> one impact effect per element, played on the target, plus a lingering burn or poison. About 5 or 6 small sheets.</li>
     <li class="pro"><b>Online foe art (designed, coded later):</b> the engine deals every rule and number. The card call names each foe and writes one look line, and the image call draws its sheet on a fixed template, with the offline foe standing in until it is done. Made foes join the save's bestiary and are reused about 2 times in 3. Bosses are always new; a boss that wipes the squad may return a star stronger.</li>
   </ul>
