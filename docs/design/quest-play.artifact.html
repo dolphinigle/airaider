@@ -326,20 +326,20 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <h3>5d · Battle items' Effectiveness by difficulty <span class="tag dec">designer, points 74, 76, 78</span></h3>
   <p><b>Easy 0%, medium 10%, hard 20%, nightmare 30%.</b> Battle items go by difficulty and do not scale with level. How an item gets there (point 76): an unconditional T1 or T2 item carries a generic share; a T3 or T4 item carries its share when it counters the exact mechanic (the designer's example: a foe with fire damage and +50% damage, and a potion that halves fire damage: 1.5 × 0.5 = 0.75).</p>
 
-  <h3>5e · The squad's combat Effectiveness: the merc's (by level) + the items' (by difficulty)</h3>
+  <h3>5e · The squad's combat Effectiveness: the merc's × the items' <span class="tag dec">designer, point 79</span></h3>
+  <p>The items' Effectiveness is an extra multiplier, not points added: (1 + the merc's own) × (1 + the items'). The merc's own adds its sources (relic + mods) as R17 adds the work's.</p>
   <div class="scroll">
     <table>
-      <thead><tr><th class="num">Lv</th><th class="num">Merc's own</th><th class="num">Easy (+0%)</th><th class="num">Medium (+10%)</th><th class="num">Hard (+20%)</th><th class="num">Nightmare (+30%)</th></tr></thead>
+      <thead><tr><th class="num">Lv</th><th class="num">Merc's own</th><th class="num">Easy (× 1)</th><th class="num">Medium (× 1.1)</th><th class="num">Hard (× 1.2)</th><th class="num">Nightmare (× 1.3)</th></tr></thead>
       <tbody>
-        <tr><td class="num">1</td><td class="num">5%</td><td class="num">5%</td><td class="num">15%</td><td class="num">25%</td><td class="num">35%</td></tr>
-        <tr><td class="num">6</td><td class="num">9.5%</td><td class="num">9.5%</td><td class="num">19.5%</td><td class="num">29.5%</td><td class="num">39.5%</td></tr>
-        <tr><td class="num">11</td><td class="num">22%</td><td class="num">22%</td><td class="num">32%</td><td class="num">42%</td><td class="num">52%</td></tr>
-        <tr><td class="num">16</td><td class="num">44%</td><td class="num">44%</td><td class="num">54%</td><td class="num">64%</td><td class="num">74%</td></tr>
-        <tr><td class="num">21</td><td class="num">63.5%</td><td class="num">63.5%</td><td class="num">73.5%</td><td class="num">83.5%</td><td class="num">93.5%</td></tr>
+        <tr><td class="num">1</td><td class="num">5%</td><td class="num">5%</td><td class="num">15.5%</td><td class="num">26%</td><td class="num">36.5%</td></tr>
+        <tr><td class="num">6</td><td class="num">9.5%</td><td class="num">9.5%</td><td class="num">20.5%</td><td class="num">31.4%</td><td class="num">42.4%</td></tr>
+        <tr><td class="num">11</td><td class="num">22%</td><td class="num">22%</td><td class="num">34.2%</td><td class="num">46.4%</td><td class="num">58.6%</td></tr>
+        <tr><td class="num">16</td><td class="num">44%</td><td class="num">44%</td><td class="num">58.4%</td><td class="num">72.8%</td><td class="num">87.2%</td></tr>
+        <tr><td class="num">21</td><td class="num">63.5%</td><td class="num">63.5%</td><td class="num">79.9%</td><td class="num">96.2%</td><td class="num">112.6%</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="note">The merc's own (relic + mods, 5c): 5 / 9.5 / 22 / 44 / 63.5%. Added, as R17 adds the work's sources.</p>
 
   <h3>5f · Then expand, one piece at a time</h3>
   <ul class="rules">
