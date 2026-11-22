@@ -1,0 +1,190 @@
+<title>Enemy Mods</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Same look as Quest Play and Foe Archetypes. Every rule carries a status: decided (the designer), Claude's proposal, open. The designer's words verbatim: D-1103. */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6;
+  --risk: #b23a2e; --risk-soft: #f6dedb; --info: #3c5a99; --info-soft: #e1e8f6;
+  --melee: #b5532a; --ranged: #2f7d4f; --magic: #6a48b8; --spirit: #a07a10;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --melee: #ee8a5c; --ranged: #6cc690; --magic: #b39af0; --spirit: #e8c25a; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --melee: #ee8a5c; --ranged: #6cc690; --magic: #b39af0; --spirit: #e8c25a; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 23px; }
+p { margin: 0; max-width: 78ch; }
+header, section { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+a { color: var(--info); text-decoration: none; } a:hover { text-decoration: underline; }
+.tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 2px; }
+.tag.dec { color: var(--safe); background: var(--safe-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.open { color: var(--info); background: var(--info-soft); }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 82ch; }
+.rules li.dec { border-left-color: var(--safe); } .rules li.pro { border-left-color: var(--gold); } .rules li.open { border-left-color: var(--info); }
+.rules b { font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: center; }
+.scroll { overflow-x: auto; }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.flow > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 14px; }
+.flow .k { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.who { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; font-weight: 500; }
+.who.melee { color: var(--melee); } .who.ranged { color: var(--ranged); } .who.magic { color: var(--magic); } .who.spirit { color: var(--spirit); }
+.bite { color: var(--risk); font-weight: 600; }
+.gain { color: var(--safe); font-weight: 600; }
+.formula { font-family: var(--mono); font-size: 13.5px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; overflow-x: auto; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 point 121</span>
+  <h1>Enemy Mods</h1>
+  <p class="lede">What makes a foe stronger, and the battle items that answer it. Two kinds: <b>starred mods</b>, with no counter, which spend the fight's budget; and <b>counter mods</b>, with no stars, which sit outside the budget, hit hard when unanswered and give the squad the pack's Effectiveness when their counter is packed.</p>
+  <div class="legend"><span class="tag dec">decided</span> the designer's ruling · <span class="tag pro">Claude</span> Claude's draft, awaiting the designer · <span class="tag open">open</span> a question</div>
+  <nav><a href="#concept">1 · Concept</a><a href="#starred">2 · Starred mods</a><a href="#price">3 · Pricing a counter</a><a href="#t3">4 · T3 counter mods</a><a href="#t4">5 · T4 elite mods</a><a href="#changes">6 · Changes to today's items</a><a href="#ask">7 · For the designer</a></nav>
+</header>
+
+<section id="concept">
+  <div class="sec-head"><span class="eyebrow">1</span><h2>Concept</h2></div>
+  <div class="flow">
+    <div><span class="k">Starred mod</span><b>Strength, in the budget</b><span>Tough, Strong, Fast. Each multiplies one of the foe's budgets (HP or damage) by its star. It has no counter and the fight's budget pays for it, so the foes beside it are smaller.</span></div>
+    <div><span class="k">Counter mod · T3 / T4</span><b>A threat, outside the budget</b><span>It has no stars and a fixed effect, priced as a bite on the fight. Unanswered, it is devastating. Its counter item switches it off and gives the squad the pack's Effectiveness for that tier.</span></div>
+    <div><span class="k">Counter item</span><b>The answer you pack</b><span>A T3 or T4 battle item that works only on a quest with its mod. It is the reason the balanced pack's Effectiveness exists.</span></div>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>The two kinds</b> (point 121): "Enemy mods are divided into those with counters (T3/T4 mods), and those without. The ones without have stars, the ones with don't." A starred mod multiplies a budget (Tough 1★: +20% HP, its HP budget × 1.2). A counter mod has "a fixed, devastating effect if not countered", and countered it gives "that amount of extra efficiency" from the efficiency table.</li>
+    <li class="dec"><b>A starred mod is paid by the fight's budget</b> (point 41, Quest Play section 4): there is no separate elite budget. The generator scales the whole line to the wipe edge, so a Tough elite takes more of the budget.</li>
+    <li class="dec"><b>A counter test decides the kind</b> (points 36, 40): a mod that needs a specific answer is shown on the card and is a counter mod. One that needs none is starred.</li>
+    <li class="pro"><b>A counter mod is never paid by the budget.</b> The foes are priced against the squad with its balanced pack (R93). The pack's T3 or T4 share only exists if its counter meets its mod, so a counter mod is how that share reaches the squad. The pack: hard two T1 + one T3; nightmare T1/T2 + T3 + T4 (R42).</li>
+    <li class="pro"><b>So every hard quest carries one T3 counter mod, and every nightmare quest one T3 and one T4</b> (the elite mod). Easy and medium carry none: their packs hold no T3 or T4.</li>
+  </ul>
+</section>
+
+<section id="starred">
+  <div class="sec-head"><span class="eyebrow">2</span><h2>Starred mods: no counter</h2></div>
+  <div class="scroll"><table>
+    <thead><tr><th>Mod</th><th>What it multiplies</th><th>What the player sees</th><th></th></tr></thead>
+    <tbody>
+      <tr><td><b>Tough</b></td><td>its HP budget × f(★)</td><td>a bigger HP bar</td><td><span class="tag dec">designer</span></td></tr>
+      <tr><td><b>Strong</b></td><td>its damage budget × f(★), through the hit</td><td>bigger hits, same rhythm</td><td><span class="tag dec">designer</span></td></tr>
+      <tr><td><b>Fast</b></td><td>its damage budget × f(★), through the cooldown (cooldown ÷ f)</td><td>the same hit, more often</td><td><span class="tag dec">designer</span></td></tr>
+    </tbody>
+  </table></div>
+  <p>f(★) runs from the designer's anchors: <b>1★ × 1.2 to 5★ × 3.0</b> (point 40: "5* is like +200% HP, while 1* is like +20% HP"). The steps between are not set. Three ways through the two anchors:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Curve</th><th class="num">1★</th><th class="num">2★</th><th class="num">3★</th><th class="num">4★</th><th class="num">5★</th><th>Where it comes from</th></tr></thead>
+    <tbody>
+      <tr><td><b>The relic curve</b> <span class="tag pro">Claude's lean</span></td><td class="num">+20%</td><td class="num">+31%</td><td class="num">+65%</td><td class="num">+121%</td><td class="num">+200%</td><td>the shape the relics' star table already uses (D-1046's quadratic, 5 / 6 / 9 / 14 / 20%), so no new formula</td></tr>
+      <tr><td>Even steps</td><td class="num">+20%</td><td class="num">+65%</td><td class="num">+110%</td><td class="num">+155%</td><td class="num">+200%</td><td>linear</td></tr>
+      <tr><td>Even multiples</td><td class="num">+20%</td><td class="num">+51%</td><td class="num">+90%</td><td class="num">+139%</td><td class="num">+200%</td><td>each star × 1.26, matching "the budget is spent multiplicatively"</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="rules">
+    <li class="dec"><b>A boss always has Tough</b> (Quest Play section 3: "a boss always has the +HP size mod").</li>
+    <li class="pro"><b>Who carries them:</b> the elites and the bosses. Normal foes carry only ability mods. The count and star are Quest Play 5a's quest-mod column, which moves here: easy 1 at 1★ (the boss's Tough), medium 1 at 1-1½★, hard 2 at 2½-3½★, nightmare 2 at 3½-4½★. A boss carries Tough plus the next one; an elite carries one.</li>
+    <li class="pro"><b>Stacking:</b> two starred mods on one foe multiply (Tough 3★ and Strong 3★: HP × 1.65 and damage × 1.65). Strong and Fast both feed the damage budget, so a foe never carries both.</li>
+    <li class="pro"><b>Whole numbers</b> (R94): Fast's cooldown and Strong's hit round to whole numbers before the line is scaled.</li>
+  </ul>
+</section>
+
+<section id="price">
+  <div class="sec-head"><span class="eyebrow">3</span><h2>Pricing a counter mod</h2></div>
+  <p>R89's threat is each foe's damage × the HP it and the foes in front of it hold. Every lever multiplies it: double a foe's HP, its damage or its speed and the threat doubles. On the squad's side, its Effectiveness divides the threat. So every counter mod is priced as one number, its <b>bite M</b>: the threat × M when the mod is unanswered.</p>
+  <div class="formula">unanswered: the fight × M, and the squad also lacks the counter's c&nbsp;&nbsp;→ the squad is short (1 + c) × M<br>answered: the mod is off, and the squad gains c&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ the priced fight, at the wipe edge</div>
+  <ul class="rules">
+    <li class="pro"><b>The bite: T3 M = 1.5, T4 M = 2.</b> T3's 1.5 is the designer's own example (point 76: "FIRE DAMAGE CONVERSION and +50% damage"). T4's 2 is today's elite mods: double damage, twice as fast, rise again at full HP.</li>
+    <li class="pro"><b>The counter switches the mod off and gives the squad c</b> (today's blessings already work this way: "foes can't regenerate; +10% max HP"). Its gain is given as more damage or more max HP; the two are worth the same, since either divides the threat by 1 + c. It works squad-wide, all quest, even with its carrier down, and only on a quest with its mod. Packed against anything else it does nothing.</li>
+    <li class="open"><b>c, the counter's Effectiveness</b>, is the one number this page cannot derive alone (section 7, question 1). With Claude's lean, T3 c = +20% and T4 c = +30%. Unanswered, a hard quest is then 1.8× short, a nightmare 2.6× short on its elite mod and 4.7× short with both missing.</li>
+    <li class="pro"><b>Each mod's numbers are set so its bite is M</b> on the reference fight (3 mercs against 3 foes, the whole squad affected, every foe carrying it). The player sees a fixed effect, never a star. Some mods hit only some classes (Thorns, Mirrored, Ethereal): leaving those classes at home is also an answer, and the generator knows the bite the squad would really face.</li>
+  </ul>
+</section>
+
+<section id="t3">
+  <div class="sec-head"><span class="eyebrow">4</span><h2>T3 counter mods <span class="tag pro">Claude's draft</span></h2></div>
+  <p>A bite of × 1.5 each; on every foe of the quest. Counter: the mod is off and the squad gains c (+20% with Claude's lean).</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Mod</th><th>Unanswered (bite × 1.5)</th><th>Counter item</th><th>Countered</th></tr></thead>
+    <tbody>
+      <tr><td><b>Regenerating</b></td><td class="bite">the foes heal ⅓ of the squad's damage a second between them, the most hurt first (33 HPS by the foe convention)</td><td><span class="who spirit">Spirit</span> Withering rite · charms</td><td class="gain">no regeneration; the squad +20% max HP</td></tr>
+      <tr><td><b>Vampiric</b></td><td class="bite">each foe heals (1 + E) ÷ 3 of the damage it deals: 63% at hard Lv 16, 93% at nightmare Lv 21 (E the squad's combat Effectiveness with the pack, Claude's lean)</td><td><span class="who melee">Melee</span> Venom · poison</td><td class="gain">no life drinking; the squad +20% damage</td></tr>
+      <tr><td><b>Thorns</b></td><td class="bite">a Melee or Ranged hit on a foe hurts its attacker for ½ of that foe's hit (no animation, as Spikes)</td><td><span class="who melee">Melee</span> Corrosive Poison · poison</td><td class="gain">no thorns; the squad +20% damage</td></tr>
+      <tr><td><b>Mirrored</b></td><td class="bite">a Magic or Spirit hit on a foe hurts its caster for ½ of that foe's hit</td><td><span class="who spirit">Spirit</span> Null ward · charms</td><td class="gain">no reflection; the squad +20% damage</td></tr>
+      <tr><td><b>Ethereal</b></td><td class="bite">the foes take ⅓ less from Melee and Ranged</td><td><span class="who melee">Melee</span> Soulbane Poison · poison</td><td class="gain">the foes turn solid; the squad +20% damage</td></tr>
+      <tr><td><b>Volatile</b></td><td class="bite">a slain foe bursts on the front merc for 2½ times its hit</td><td><span class="who melee">Melee</span> Numbing Poison · poison</td><td class="gain">no bursts; the squad +20% max HP</td></tr>
+      <tr><td><b>Venomous</b></td><td class="bite">each foe hit also poisons for 55% of the hit over 3 s (half, plus the DoT's 10% whiff bonus)</td><td><span class="who spirit">Spirit</span> Purifying incense · charms</td><td class="gain">no poison; the squad +20% max HP</td></tr>
+      <tr><td><b>Ambush</b></td><td class="bite">the squad acts at half speed for the first 10 s of each fight (20 s in the boss fight): a normal fight runs 15 s, not 10</td><td><span class="who spirit">Spirit</span> Vigil charm · charms</td><td class="gain">no slow; the squad +20% damage, as speed</td></tr>
+      <tr><td><b>Fire-, Frost-, Storm-, Dark-touched</b></td><td class="bite">the foes deal their damage as that element, +50% (the designer's example)</td><td><span class="who magic">Magic</span> Ward scroll of that element · magic scrolls</td><td class="gain">the squad takes 45% less of that element (1.5 × 0.55 = 1 ÷ 1.2)</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="rules">
+    <li class="pro"><b>The element pair is the designer's example</b> (point 76), made Magic's group. It replaces Magic's old T3s, whose job was the spawn mods (section 6). A quest-wide element mod also overrides the Element ability mod (Foe Archetypes, point 108).</li>
+    <li class="pro"><b>The groups by class:</b> Melee 4 poisons, Spirit 4 charms, Magic 4 ward scrolls. Ranged's T3 group (bombs) waits for the spawn mods.</li>
+    <li class="pro"><b>Reference numbers:</b> Thorns' ½, Volatile's 2½ and Ambush's 10 s come from the reference fight (3 against 3, a 2 s cooldown, each unit living 10 s on average, so each foe lands about 5 hits). The engine sets each fight's numbers so the bite stays at 1.5, and the card shows them as whole numbers.</li>
+  </ul>
+</section>
+
+<section id="t4">
+  <div class="sec-head"><span class="eyebrow">5</span><h2>T4 elite mods <span class="tag pro">Claude's draft</span></h2></div>
+  <p>One on every nightmare quest (D-0982); a bite of × 2 each, on every foe. Counter: the mod is off and the squad gains c (+30% with Claude's lean). Today a T4 item only softens its mod ("rise again at 30%, not 100%"); priced this way, it switches the mod off and gives c instead.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Elite mod</th><th>Unanswered (bite × 2)</th><th>Counter item</th><th>Countered</th></tr></thead>
+    <tbody>
+      <tr><td><b>Herculean</b></td><td class="bite">the foes deal double damage</td><td><span class="who ranged">Ranged</span> Blinding smoke · dark essence + bombs</td><td class="gain">normal damage; the squad +30% max HP</td></tr>
+      <tr><td><b>Frenzied</b></td><td class="bite">the foes attack twice as fast</td><td><span class="who spirit">Spirit</span> Chilling incense · frost essence + fragrance</td><td class="gain">normal speed; the squad +30% max HP</td></tr>
+      <tr><td><b>Ironclad</b></td><td class="bite">the foes take half damage (was 60% less: × 2.5)</td><td><span class="who melee">Melee</span> Coating: Melting · fire essence + poison</td><td class="gain">full damage; the squad +30% damage</td></tr>
+      <tr><td><b>Undying</b></td><td class="bite">each foe rises once at full HP</td><td><span class="who magic">Magic</span> Turn undead scroll · spirit essence + magic scrolls</td><td class="gain">they stay down; the squad +30% damage</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="changes">
+  <div class="sec-head"><span class="eyebrow">6</span><h2>Changes to today's items</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Evasive goes, with Paralytic Poison</b> (point 108: no dodging in the game).</li>
+    <li class="pro"><b>The poisons, blessings and softeners become one rule:</b> switch the mod off, give c. Today the poisons act only on the foe their carrier hits, the blessings add +10% or +20% of their own, and the T4s soften. Now each works squad-wide, all quest.</li>
+    <li class="pro"><b>The unconditional T1 / T2 items give +10% each on their carrier</b>, read from medium's pack: three T1, one a merc, × 1.1 in all (R93). Whetstone is +10% damage, Padded jack +10% max HP; Bandages, Map, the Healing draught and Smelling salts are to be re-priced to the same +10%. That is a later pass, on the T1 / T2 list.</li>
+    <li class="open"><b>Parked for the spawn mods:</b> Swarm and Single target with Ranged's bombs and Magic's Scroll: Explosion and Scroll: Arcana; the mods that aim foe hits elsewhere (point 26) with Taunt. A spawn mod changes the line's shape, which the generator already scales to the wipe edge, so it needs its own pricing.</li>
+    <li class="open"><b>Parked:</b> a counter mod on only some foes ("Thorns on the elites and bosses", point 39). Its bite is smaller than on every foe, so its numbers would have to be bigger to stay devastating.</li>
+  </ul>
+</section>
+
+<section id="ask">
+  <div class="sec-head"><span class="eyebrow">7</span><h2>For the designer</h2></div>
+  <ol class="rules">
+    <li class="open"><b>Question 1: c, "that amount".</b> R93's battle-item column (medium × 1.1, hard × 1.2, nightmare × 1.3) is the whole pack's. Medium's three T1 make a T1 worth +10% on its carrier. Two readings:
+      <br><b>(A) Claude's lean:</b> a T3 counter gives hard's +20% and a T4 nightmare's +30%, squad-wide. Then the pack's column becomes the product of its items: medium × 1.1, hard × 1.28 (was 1.2), nightmare × 1.61 (was 1.3). The foe budgets for hard and nightmare rise to match: hard Lv 16 752 → 802 a merc, nightmare Lv 21 1,235 → 1,531.
+      <br><b>(B)</b> R93 stands, and the counters get what the T1s leave: T3 +12.5%, T4 +11.8%. Then a T4 is worth no more than a T3, though it costs 3.2 times as much (R43).</li>
+    <li class="open"><b>Question 2: the star curve</b> between 1★ +20% and 5★ +200% (section 2). Claude's lean: the relic curve, since it reuses a formula the game already has.</li>
+    <li class="open"><b>Question 3: the bites.</b> Are T3 × 1.5 and T4 × 2 right? They make an unanswered T3 unwinnable (1.8× short) rather than the "about half the odds" of point 53. Since the quests are binary (winnable or not, no luck budgeted), "half" has no direct reading, and the new ruling says "devastating".</li>
+    <li class="open"><b>Also Claude's, for your review:</b> who carries the starred mods (the elites and bosses, on 5a's count and star); the counters squad-wide and all quest; which class carries each counter; the gains' form (damage or max HP); Magic's new ward scrolls; the parked spawn mods.</li>
+  </ol>
+</section>
+</div>
