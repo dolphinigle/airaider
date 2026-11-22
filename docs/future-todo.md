@@ -228,6 +228,12 @@ The designer, verbatim: "pls add todo to redo the research screen, its not very 
 
 The research screen ([design/research-screen.md](design/research-screen.md)) works but does not feel like a game yet: redo its UI later (gamified, not a spreadsheet: icons, one key number, a visible goal).
 
+## FT-026 — Targeting quest mods: foes that aim their hits past the front merc
+
+**Status:** held for later (D-1103 point 134) · **Reported:** 2026-11-23
+
+The designer, verbatim: "remove targeting mods for now, we have enough. can revisit them later if needed. easy and medium are plain." Earlier (D-1103 point 26): "we can later (put in writing for when we design them) add mods that cause attacks to hit mercs differently, e.g., \"hit the merc with the lowest hp\". we can add a battle item to counter it". Claude's proposal when it comes back: an ordinary T3 counter mod on the danger budget (+50% left on; its item, Taunt or similar, disables it and deals +20%, R99), one more option for the hard card's T3 slot. The pages: the artifact "Enemy Mods", balance.md R99.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
