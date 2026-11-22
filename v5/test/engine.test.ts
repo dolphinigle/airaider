@@ -159,7 +159,7 @@ describe('params follow docs/design/balance.md', () => {
   });
   it('E-0387 (R100): a one-fight quest\'s foes hold the derived budget: HP N x Y x T x leeway x roll ÷ λ, the balanced merc\'s numbers', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, size: 2 as const, difficulty: 'easy' as const, mods: [] };
-    q.nodes = [{ kind: 'fight', foes: 3, boss: false, gold: 0, drop: null }];
+    q.nodes = [{ kind: 'fight', foes: 3, boss: false, gold: 0 }];
     const foes = makeFoes(q, 0, s.rng), { Y } = balancedMerc('easy', 10), [, lam] = edgeLast(2, foes.length, 1, P.foes.fightShare, P.fight.healAfterFight);
     const hp = foes.reduce((a, f) => a + f.hp / (f.taken ?? 1), 0), B = 2 * Y * P.foes.length.easy! * (q.foeRoll ?? 1); // Resistant shows HP ÷ f
     expect(hp).toBeGreaterThanOrEqual((B * P.foes.leeway[0]) / lam - foes.length); // whole numbers: within a point a foe

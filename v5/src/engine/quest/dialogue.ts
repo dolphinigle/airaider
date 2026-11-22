@@ -6,6 +6,8 @@ import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { bestSkill } from '../roster';
 
+/** The nodes that may speak: the line before its treasure node (D-1103 point 153: the treasure has no roll and no bubble). */
+export const speakingLength = (q: { nodes: readonly { kind: string }[] }): number => q.nodes.filter(n => n.kind !== 'treasure').length;
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
   if (!count) return [];
   const earlier = Array.from({ length: count - 1 }, (_, i) => i)
@@ -19,7 +21,7 @@ export function ensureDialogue(s: GameState, run: Run): void {
   if (run.dialogue) return;
   const first = run.squad[0] ?? '';
   run.dialogue = {};
-  for (const i of dialogueNodes(s.seed, run.quest.id, run.quest.nodes.length)) {
+  for (const i of dialogueNodes(s.seed, run.quest.id, speakingLength(run.quest))) {
     const node = run.quest.nodes[i]!, key = `${s.seed}:${run.quest.id}:${i}:voice`;
     const d: EncounterDialogue = node.kind === 'fight'
       ? { before: [{ speaker: first, text: node.boss ? "That's the one we're here for." : hashPick(key, ['Stay close.', 'Here they come.', 'Watch the flank.']) }] }
@@ -38,7 +40,7 @@ const usedUp = (f: NodeFacts): { unit: string; item: string }[] => (f.items ?? [
 /** D-0599: a node speaks after it when it is one of the run's speaking nodes (D-0358), a merc went down there, a check failed or a
  *  once-a-quest item was used up (designer 2026-11-20: items commented on "esp. when they trigger"). */
 export const speaksAfter = (s: GameState, run: Run, f: NodeFacts): boolean =>
-  dialogueNodes(s.seed, run.quest.id, run.quest.nodes.length).includes(f.index) || !!f.down?.length || (f.kind === 'check' && !f.passed) || !!usedUp(f).length;
+  dialogueNodes(s.seed, run.quest.id, speakingLength(run.quest)).includes(f.index) || !!f.down?.length || (f.kind === 'check' && !f.passed) || !!usedUp(f).length;
 /** two facts records alike (the real node played as foreseen) */
 const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!a && !!b && JSON.stringify(a) === JSON.stringify(b);
 

@@ -5,7 +5,8 @@
 import { P, levelValue } from '../params';
 import { chance, float, int, pick, shuffle } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, STARRED_MODS, WORK_SKILLS, artFamily, elementType, type BattleMod, type DamageType, type SkillName, type StarredMod } from '../data';
-import type { CheckOutcome, Difficulty, GameState, Merc, Quest, QuestNode, Run, TargetKind } from '../types';
+import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind } from '../types';
+import { HAZARD_PLACES, prizeKind, prizePlaces, type CheckPlace } from '../data/checks';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
@@ -112,25 +113,54 @@ export const boardSquad = (s: GameState, size: number): Merc[] =>
   [...s.roster.mercs].sort((a, b) => Number(b.battle.length > 0) - Number(a.battle.length > 0) || power(s, b) - power(s, a) || b.level - a.level).slice(0, size);
 
 /**
- * quests.md Open details "Check skills" (Claude's reading, E-0039 r5, r7): the check-skill deal leads with up to
- * P.quest.checkSquadDeal skills the board's squad answers (passes at least checkSquadMin), drawn at random from all it answers
- * (r7: the top two by odds made nearly every check Nature or Athletics, playtest 5); the rest are skills someone on the roster
- * answers (bring a specialist), never a skill nobody holds (E-0043 r8b). `best` is that squad's odds per skill.
+ * The check lean (quests.md Open details "Check skills", E-0039 r5, r7; D-1103 point 155, R101): among a node's skill options, a skill
+ * the board's squad answers (passes at least P.quest.checkSquadMin), at random among them; else one someone on the roster answers (bring
+ * a specialist, E-0043 r8b); else any of them. Within a step a skill the quest's other checks took goes last (Claude's: no repeats while
+ * another fits). `best` is that squad's odds per skill.
  */
-function checkDeal(s: GameState, squad: Merc[], level: number): { squadPart: SkillName[]; rest: SkillName[]; best: (k: SkillName) => number } {
-  const q = P.quest;
+function checkLean(s: GameState, squad: Merc[], level: number): { best: (k: SkillName) => number; skill: (options: readonly SkillName[]) => SkillName; place: <T extends CheckPlace>(places: readonly T[]) => T } {
+  const q = P.quest, used = new Set<SkillName>();
   const oddsOf = (ms: Merc[]) => (k: SkillName): number => Math.max(0, ...ms.map(m => checkChance(m, k, level)));
   const best = oddsOf(squad), anyone = oddsOf(s.roster.mercs);
-  const ranked = shuffle(s.rng, WORK_SKILLS).sort((a, b) => best(b) - best(a)); // ties fall in random order
-  const answered = ranked.filter(k => best(k) >= q.checkSquadMin);
-  // a squad that answers fewer than two takes the roster's answers next (bring a specialist), then its own best odds
-  const fallback = [...answered, ...ranked.filter(k => !answered.includes(k) && anyone(k) >= q.checkSquadMin), ...ranked.filter(k => !answered.includes(k))];
-  const squadPart = shuffle(s.rng, answered.length >= 2 ? answered : [...new Set(fallback)].slice(0, 2)).slice(0, q.checkSquadDeal);
-  // E-0043 r8b: the rest are only skills someone on the roster answers, so every check is one the player can answer by bringing
-  // that merc (E-0042: the random fill named skills nobody held, 5% checks at 48–84 g each, a recurring tax); none: squad skills only
-  const others = ranked.filter(k => !squadPart.includes(k));
-  const rest = shuffle(s.rng, others.filter(k => anyone(k) >= q.checkSquadMin)).slice(0, Math.max(0, q.checkSkillDeal - squadPart.length));
-  return { squadPart, rest, best };
+  const step = (k: SkillName): number => (best(k) >= q.checkSquadMin ? 0 : anyone(k) >= q.checkSquadMin ? 1 : 2); // the lean's step: squad, roster, any
+  const skill = (options: readonly SkillName[]): SkillName => {
+    const top = Math.min(...options.map(step)), at = options.filter(k => step(k) === top);
+    const fresh = at.filter(k => !used.has(k)), k = pick(s.rng, fresh.length ? fresh : at);
+    used.add(k);
+    return k;
+  };
+  // the coordinator's audit (E-0043 r8b, "never a skill nobody holds"): of a prize's nodes, one at random among those holding a skill at
+  // the lean's best step (a skill the squad answers, else one the roster answers), else any of them
+  const place = <T extends CheckPlace>(places: readonly T[]): T => {
+    const of = (x: T): number => Math.min(...x.skills.map(step)), top = Math.min(...places.map(of));
+    return pick(s.rng, places.filter(x => of(x) === top));
+  };
+  return { best, skill, place };
+}
+
+/**
+ * D-1103 points 153-158 (R101; Quest Play "Skill checks"): the quest's checks once its reward is pulled. The first is the reward check:
+ * its prize picks the node (where the kind has several, one at random among those the lean answers best: checkLean's place), the lean its
+ * skill among the node's. The rest are deterrents: the
+ * lean picks the skill among every hazard's, then a hazard that holds it (one the quest has not used first); on hard and nightmare one
+ * ends the quest on a fail at P.quest.checkFailChance (as built, only on a skill the board's squad passes at least gateMinChance).
+ */
+function dealChecks(s: GameState, q: Quest, squad: Merc[], prize: CheckPrize): void {
+  const r = s.rng, P_ = P.quest, lean = checkLean(s, squad, q.level), hazards = new Set<string>();
+  const all = [...new Set(HAZARD_PLACES.flatMap(h => h.skills))];
+  q.nodes.filter((n): n is Extract<QuestNode, { kind: 'check' }> => n.kind === 'check').forEach((n, i) => {
+    if (i === 0) {
+      const place = lean.place(prizePlaces(prize.kind === 'gold' ? 'gold' : prizeKind(prize.drop), prize.kind === 'drop' && prize.drop.kind === 'goods' ? prize.drop.good : undefined));
+      Object.assign(n, { prize, place: place.name, skill: lean.skill(place.skills), ends: false });
+      return;
+    }
+    const skill = lean.skill(all), holds = HAZARD_PLACES.filter(h => (h.skills as readonly SkillName[]).includes(skill)), fresh = holds.filter(h => !hazards.has(h.name));
+    const place = pick(r, fresh.length ? fresh : holds);
+    hazards.add(place.name);
+    const ends = longQuest(q.difficulty) && chance(r, P_.checkFailChance) && lean.best(skill) >= P_.gateMinChance;
+    Object.assign(n, { prize: null, place: place.name, skill, ends });
+  });
+  if (q.deal) q.deal.skills = q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []));
 }
 
 /** A merc's fighting strength at a (decimal) level: HP × damage a second from the level table (D-0297), so strength means map back to a level. */
@@ -218,29 +248,18 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     if (mods.some(x => apart(x, m))) continue;
     mods.push(m);
   }
-  // the line (D-0305): fights and checks in order, the last a boss fight; checks sit between fights
-  // R88 (E-0387 section 4): fights easy 1, medium 2, hard 2 or 3 at random, nightmare 3 (P.foes.fights); the checks' count as built (Build 2)
-  const [f0, f1] = P.foes.fights[difficulty] ?? [1, 1], len = { fights: int(r, f0, f1), checks: q.length[difficulty]!.checks };
-  const cd = checkDeal(s, squad, level), skills = [...cd.squadPart, ...cd.rest];
-  let si = 0, ri = 0; // each check: a squad skill (checkSquadSkill), else one of the rest of the deal (quests.md Open details)
-  const nextSkill = (): SkillName => (cd.rest.length && (si >= cd.squadPart.length || !chance(r, q.checkSquadSkill)) ? cd.rest[ri++ % cd.rest.length]! : cd.squadPart[si++ % cd.squadPart.length]!);
+  // the line (D-0305): fights and checks in order, the last a boss fight; checks sit between fights (D-1103 point 158: their count rolled
+  // here, shown on the card; dealChecks gives them their nodes once the reward is pulled), then the treasure node (point 153)
+  // R88 (E-0387 section 4): fights easy 1, medium 2, hard 2 or 3 at random, nightmare 3 (P.foes.fights)
+  const [f0, f1] = P.foes.fights[difficulty] ?? [1, 1], len = { fights: int(r, f0, f1) }, checks = int(r, ...(q.checkCount[difficulty] ?? [1, 1]));
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
-  shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < len.checks) after[g]!++; });
-  if (len.checks > gaps) after[gaps - 1]! += len.checks - gaps;
+  shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < checks) after[g]!++; });
+  if (checks > gaps) after[gaps - 1]! += checks - gaps;
   const wp = questWp(s, level), budget = questBudget(s, size, difficulty, wp);
   const nodes: QuestNode[] = [];
-  const check = (): void => {
-      const amount = Math.round(budget * q.checkReward), skill = nextSkill();
-      // E-0043 r8b: a failed check costs a fair stake, P.quest.checkStake of what a pass adds (E-0042: an even ±10% made every
-      // unanswered check a third of a medium's gold)
-      // quests.md Open details: pass grows the reward, fail shrinks it, or on medium and hard, rarely, fails the quest; r5: only
-      // a check the board's squad passes at least gateMinChance (D-0305: a check that can fail the quest is answerable)
-      const gate = difficulty !== 'easy' && chance(r, q.checkFailChance) && cd.best(skill) >= q.gateMinChance;
-      const fail: CheckOutcome = gate ? { kind: 'fail', amount: 0 } : { kind: 'shrink', amount: Math.round(amount * q.checkStake) };
-      nodes.push({ kind: 'check', skill, pass: { kind: 'grow', amount }, fail, drop: null });
-  };
+  const check = (): void => { nodes.push({ kind: 'check', skill: 'Athletics', place: '', prize: null, ends: false }); };
   // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles"): a one-fight quest's checks come before its boss
-  if (len.fights === 1) for (let k = 0; k < len.checks; k++) check();
+  if (len.fights === 1) for (let k = 0; k < checks; k++) check();
   // E-0387 section 4: the leads: easy's one fight an elite's (no boss); medium+ the boss in the last fight, an elite in each normal fight on
   // hard and nightmare, in the first normal fight of P.foes.mediumElite of medium quests (Claude's, point 143)
   const medElite = difficulty === 'medium' && chance(r, P.foes.mediumElite);
@@ -249,9 +268,10 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const deal0 = { difficulty, level, size, foeType: type.name, foeRoll };
   for (let i = 0; i < len.fights; i++) {
     const slot = slots[i]!, line = dealLine(r, deal0, nodes.length, slot, len.fights);
-    nodes.push({ kind: 'fight', foes: line.length, boss: slot.lead === 'boss', ...(slot.lead === 'elite' ? { elite: true } : {}), gold: 0, drop: null, line });
+    nodes.push({ kind: 'fight', foes: line.length, boss: slot.lead === 'boss', ...(slot.lead === 'elite' ? { elite: true } : {}), gold: 0, line });
     for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) check();
   }
+  nodes.push({ kind: 'treasure', gold: 0, drops: [] });
   // D-1000: a star for every dealt starred mod (an AI swap from the deal keeps one) and the Resist, from the difficulty's list
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
   for (const m of [...deal, 'Resist'] as string[]) if ((STARRED_MODS as readonly string[]).includes(m)) stars[m as StarredMod] = pick(r, starList);
@@ -261,30 +281,37 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
-  // ui-ai.md: the quest card call picks from these (engine/text/ai.ts); D-0721: the skills a quest-ending check may take, so a swap re-checks it
-  quest.deal = questDeal(s, quest, deal, skills, pairs, skills.filter(k => cd.best(k) >= q.gateMinChance));
+  // ui-ai.md: the quest card call picks from these (engine/text/ai.ts); the check skills are the engine's (dealChecks, D-1103 point 155)
+  quest.deal = questDeal(s, quest, deal, [], pairs);
   return quest;
 }
 
 /**
  * A card's reward (D-1097 points 13, 14: "quests hould decide it ... half of it to be gold, then the other half is given to the LOOT
  * engine"): half its value (the budget) is gold; the other half is a loot pull (engine/loot) at the difficulty's rarity cap and
- * increased rarity (D-1098 points 3, 13), the War Room's ticked kinds leaning their rows (D-1099 point 6). The pull's things sit on
- * nodes (the boss's node holds the first); the gold it paid joins the fights' gold. The fights' gold is the gold half less the checks'
- * expected net (D-1055) plus the pull's gold, split evenly over the fights (quests.md Open details "Gold on the line").
+ * increased rarity (D-1098 points 3, 13), the War Room's ticked kinds leaning their rows (D-1099 point 6). D-1103 points 153-156 (R101):
+ * the pull's most valuable piece is the reward check's prize (none: P.quest.prizeGold of the budget in gold, off the gold); the gold
+ * (the gold half and the pull's) is split evenly over the fights, the intermediate fights paying theirs as they are won (gold only,
+ * point 154) and the last fight's share going with every other piece to the treasure node after it. The paid total is unchanged.
  */
-function fillRewards(s: GameState, q: Quest, tilt: readonly string[]): void {
+function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Merc[]): void {
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
   const half = Math.round(q.budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
   const pull = loot(s, q.budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
-  const order = shuffle(s.rng, pull.drops);
-  const others = shuffle(s.rng, q.nodes.map((_, i) => i).slice(0, -1));
-  order.forEach((d, i) => { q.nodes[i === 0 ? q.nodes.length - 1 : others[i - 1]!]!.drop = d; });
   q.targeted = tilt.length > 0;
-  const left = Math.max(0, half - checksNet(q) + pull.gold);
+  const drops = [...pull.drops];
+  let left = Math.max(0, half + pull.gold), prize: CheckPrize | null = null;
+  if (q.nodes.some(n => n.kind === 'check')) {
+    const top = drops.reduce<Drop | null>((a, d) => (!a || d.value > a.value ? d : a), null);
+    if (top) { drops.splice(drops.indexOf(top), 1); prize = { kind: 'drop', drop: top }; }
+    else { const amount = Math.min(left, Math.round(q.budget * P.quest.prizeGold)); left -= amount; prize = { kind: 'gold', amount }; }
+    dealChecks(s, q, squad, prize);
+  }
   const fights = q.nodes.filter(n => n.kind === 'fight');
-  const each = Math.floor(left / fights.length);
-  fights.forEach((n, i) => { if (n.kind === 'fight') n.gold = each + (i === fights.length - 1 ? left - each * fights.length : 0); });
+  const each = Math.floor(left / fights.length), last = left - each * (fights.length - 1);
+  fights.forEach((n, i) => { if (n.kind === 'fight') n.gold = i === fights.length - 1 ? 0 : each; });
+  const chest = q.nodes.find(n => n.kind === 'treasure');
+  if (chest?.kind === 'treasure') { chest.gold = last; chest.drops = drops; }
 }
 
 /**
@@ -316,7 +343,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
-  for (const q of made) fillRewards(s, q, tilt);
+  for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad);
   const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
   for (const q of made) Object.assign(q, stamp);
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
@@ -343,13 +370,19 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
   return out;
 }
 
-/** D-1055: a quest's checks at their expected net gold: a pass's gain at P.quest.checkAt (the odds at the quest's level) less a fail's stake. */
-export const checksNet = (q: Quest): number =>
-  Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'check' ? n.pass.amount * P.quest.checkAt - (n.fail.kind === 'shrink' ? n.fail.amount : 0) * (1 - P.quest.checkAt) : 0), 0));
-/** Sum of a quest's drop values, gold and its checks' expected net: its budget as generated, give or take the loot's ±10% a draw (D-1098 point 32). */
-export const questValue = (q: Quest): number =>
-  q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0) + checksNet(q);
+/** A quest's loot pieces in line order: the reward check's prize first, then the treasure's (both UIs' drop chips, the card call's lines). */
+export const questDrops = (q: Quest): Drop[] =>
+  q.nodes.flatMap(n => (n.kind === 'check' ? (n.prize?.kind === 'drop' ? [n.prize.drop] : []) : n.kind === 'treasure' ? n.drops : []));
+/** A quest's gold for a full win, every check passed (before Favourable Omens and the squad's CHA): the fights', the treasure's and a gold prize. */
+export const lineGold = (q: Quest): number =>
+  q.nodes.reduce((a, n) => a + (n.kind === 'check' ? (n.prize?.kind === 'gold' ? n.prize.amount : 0) : n.gold), 0);
+/** Sum of a quest's drop values and gold: its budget as generated, give or take the loot's ±10% a draw (D-1098 point 32). */
+export const questValue = (q: Quest): number => questDrops(q).reduce((a, d) => a + d.value, 0) + lineGold(q);
 /** A card's reward in words, both UIs: its gold for a full win (before the squad's CHA) and each drop as dealt: "80 gold + 10 wood + a 1★ recruit Unknown". */
 export { dropWords } from '../loot';
-export const rewardText = (q: Quest): string => [`${questGold(q)} gold`, ...q.nodes.flatMap(n => (n.drop ? [dropWords(n.drop)] : []))].join(' + ');
-export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens
+export const rewardText = (q: Quest): string => [`${questGold(q)} gold`, ...questDrops(q).map(dropWords)].join(' + ');
+export const questGold = (q: Quest): number => Math.round(lineGold(q) * (q.goldMult ?? 1)); // D-0406: Favourable Omens
+/** A check's stake in words, both UIs (D-1103 point 154): the reward check's prize ("prize: a 2★ lootbox"), a hazard's fail. */
+export const checkStakeText = (n: Extract<QuestNode, { kind: 'check' }>): string =>
+  n.prize ? `prize: ${n.prize.kind === 'gold' ? `${n.prize.amount} gold` : dropWords(n.prize.drop)} (a fail loses it)`
+    : `hazard: a fail ${n.ends ? 'ends the quest' : `costs each merc ${Math.round(P.foes.fightShare * 100)}% HP`}`;

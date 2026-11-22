@@ -66,8 +66,9 @@ describe('D-0804: the standing nightmare', () => {
     expect(n.level).toBe(Math.max(1, world + P.quest.levelOffset.nightmare!));
     expect(n.eased).toBeUndefined();
     expect(h.eased).toBe(world - Math.max(1, world - 2));
-    expect(n.nodes.filter(x => x.kind === 'fight')).toHaveLength(P.quest.length.hard!.fights);
-    expect(n.nodes.filter(x => x.kind === 'check')).toHaveLength(P.quest.length.hard!.checks);
+    const within = (k: number, [lo, hi]: [number, number]): void => { expect(k).toBeGreaterThanOrEqual(lo); expect(k).toBeLessThanOrEqual(hi); };
+    within(n.nodes.filter(x => x.kind === 'fight').length, P.foes.fights.nightmare!); // R88 (E-0387: P.quest.length moved to P.foes.fights)
+    within(n.nodes.filter(x => x.kind === 'check').length, P.quest.checkCount.nightmare!); // D-1103 point 158
     expect(n.stands).toBe(s.week + P.quest.nightmareWeeks - 1);
     expect(questBudget(s, n.size, 'nightmare', n.wp)).toBeGreaterThan(questBudget(s, n.size, 'hard', n.wp));
     expect(n.budget).toBe(questBudget(s, n.size, 'nightmare', n.wp));

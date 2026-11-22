@@ -113,7 +113,7 @@ describe('BT-003: the odds read as sims, and a small squad meets stronger foes',
   });
   it('E-0387 (R100): a squad of 3 meets the same dealt line with 3x the budget, ÷ its own λ (the plain line\'s edge)', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[0]!, level: 5, size: 1 as const, difficulty: 'medium' as const, mods: [], foeRoll: 1 };
-    q.nodes = [{ kind: 'fight', foes: 2, boss: true, gold: 0, drop: null }];
+    q.nodes = [{ kind: 'fight', foes: 2, boss: true, gold: 0 }];
     const one = makeFoes(q, 0), three = makeFoes({ ...q, size: 3 as const }, 0), sum = (fs: typeof one) => fs.reduce((a, f) => a + f.hp, 0);
     expect(three.map(f => f.arch)).toEqual(one.map(f => f.arch)); // the line is dealt before the budget
     const lam = (n: number) => edgeLast(n, one.length, 1, P.foes.fightShare, P.fight.healAfterFight)[1];

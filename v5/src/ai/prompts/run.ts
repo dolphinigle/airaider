@@ -34,7 +34,7 @@ function beforePrompt(r: RunReq): AiPrompt {
   const situations = r.speaking.map(i => {
     const node = r.nodes[i]!, key = `n${i + 1}`;
     props[key] = obj({ before: arr(obj({ speaker: strEnum([...(node.kind === 'check' ? ['actor'] : []), ...ids]), text: str }), 1, 1) });
-    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.skill} check; a fail ${node.endsQuest ? 'ends the quest' : 'costs reward, the quest goes on'}`}.`;
+    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? `${node.place}, a ` : ''}${node.skill} check; a fail ${node.endsQuest ? 'ends the quest' : node.prize ? 'loses the prize there' : 'hurts the squad, the quest goes on'}`}.`;
   });
   const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
   props.intro = arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1); // D-1075
@@ -58,7 +58,7 @@ function afterPrompt(r: RunReq): AiPrompt {
     'In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.',
     ['Examples from another quest:',
       ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
-      'n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.',
+      'n2 (Locked chest, a Roguery check): Umber tried it and failed: the prize is lost, the quest goes on. Umber: Blasted lock. Sorry.',
       'Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.'].join('\n'),
   ].join('\n\n'), user: [...header(r), ...a.facts, a.end, ...r.party.filter(m => a.talk?.[m.id]).map(m => `Home talk, ${m.id}: ${a.talk![m.id]}.`)].join('\n'), schema: obj(props) };
 }

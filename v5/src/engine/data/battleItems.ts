@@ -54,7 +54,7 @@ export const BATTLE_ITEMS: BattleItemDef[] = [
   { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+25% damage all quest' },
   { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+25% max HP all quest' },
   // T2: reactive, in the fight
-  { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+30% on any check it takes' },
+  { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+10% level on any check it takes' },
   { id: 'draught', name: 'Healing draught', tier: 2, who: 'any', goods: ['potion'], unlock: 'Healing draught', effect: 'draught', text: 'once a quest, below 50% HP, heals 50% of its max HP' },
   { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 30% HP with no injury' },
   // T3: one group a class (D-1001, D-1003)

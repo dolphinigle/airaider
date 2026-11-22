@@ -9,6 +9,7 @@ import { clone, findMerc } from '../util';
 import { starWord } from '../text';
 import { BATTLE_ITEM } from '../data';
 import { advanceRun } from './run';
+import { lineGold } from './board';
 import { callName } from './dialogue';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', material: 'unidentified Material' };
@@ -29,7 +30,7 @@ export function foreseeCopy(s: GameState): { foreseen: NonNullable<Run['foreseen
   const run = c.quest.run!;
   delete run.foreseen;
   for (let i = 0; i <= run.quest.nodes.length && !run.result; i++) advanceRun(c, []);
-  const purse = s.quest.run!.quest.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0), got = run.banked.gold;
+  const purse = lineGold(s.quest.run!.quest), got = run.banked.gold;
   const finds = [
     ...run.banked.tickets.map(t => `${t.star >= 2 ? `a ${starWord(t.star)} ` : 'a '}${KIND_WORD[t.kind] ?? t.kind}`.replace(/^a (?=[aeiou])/i, 'an ')),
     ...Object.keys(run.banked.goods),
@@ -60,7 +61,7 @@ function itemWords(who: string, id: string): string {
 export function factWords(s: GameState, f: NodeFacts, boss: string): string {
   const n = (id: string): string => first(s, id), items = (f.items ?? []).map(x => itemWords(n(x.unit), x.item));
   if (f.kind === 'check') {
-    return `${n(f.actor ?? '')} tried it and ${f.passed ? 'pulled it off: more reward' : f.ends ? 'failed: the quest is over' : 'failed: less reward, the quest goes on'}${items.map(x => `; ${x}`).join('')}.`;
+    return `${n(f.actor ?? '')} tried it and ${f.passed ? (f.prize ? 'pulled it off: the prize is theirs' : 'pulled it off: the squad got through') : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : 'failed: the squad got hurt, the quest goes on'}${items.map(x => `; ${x}`).join('')}.`;
   }
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
   for (const d of f.down ?? []) out.push(d.dead ? `${n(d.unit)} went down and died` : `${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);

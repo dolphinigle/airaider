@@ -7,6 +7,7 @@ import { makeBoard } from '../src/engine/quest/board';
 import { dealNow } from '../src/engine/events/director';
 import { EVENTS } from '../src/engine/events/data';
 import type { GameState, Ticket } from '../src/engine/types';
+import { questDrops } from '../src/engine/quest/board';
 
 const levelled = (seed: number): GameState => {
   const s = newGame({ seed });
@@ -30,7 +31,7 @@ describe('every recruit starts at Lv 1', () => {
     s.base.output.Market = 1;
     const got: Ticket[] = [];
     for (let i = 0; i < 300; i++) for (const w of restockMarket(s)) if (w.ticket) got.push(w.ticket);
-    for (let i = 0; i < 40; i++) for (const q of makeBoard(s)) for (const n of q.nodes) if (n.drop?.kind === 'ticket') got.push(n.drop.ticket);
+    for (let i = 0; i < 40; i++) for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') got.push(d.ticket);
     const free = EVENTS.find(e => e.effect.kind === 'freeUnknown')!, rec = EVENTS.find(e => e.effect.kind === 'freeRecruit')!;
     for (let i = 0; i < 40; i++) { dealNow(s, free, []); dealNow(s, rec, []); }
     got.push(...s.roster.tickets);

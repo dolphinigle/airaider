@@ -21,7 +21,7 @@ function onRun(s0: GameState, pick: (q: Quest, i: number) => boolean): GameState
 /** The real run of `q` with `squad` from `s` (a copy), checks never ending it: true if every fight is won. */
 function realRun(s0: GameState, q: Quest, squad: string[], seed: number): boolean {
   const s: GameState = { ...clone(s0), rng: seedRng(seed) };
-  for (const n of s.quest.board.find(x => x.id === q.id)!.nodes) if (n.kind === 'check') n.fail = { kind: 'shrink', amount: 0 };
+  for (const n of s.quest.board.find(x => x.id === q.id)!.nodes) if (n.kind === 'check') n.ends = false;
   s.quest.plan = { quest: q.id, squad };
   startRun(s, []);
   while (!s.quest.run!.result) advanceRun(s, []);

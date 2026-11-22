@@ -5,6 +5,7 @@ import { P, aiRequests, choices, estimateQuest, newGame, shownSquad, step } from
 import type { Command, GameState, QuestReq, RecruitReq, Ticket } from '../src/engine/types';
 import { newTicket, prepareUnit } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
+import { questDrops } from '../src/engine/quest/board';
 
 const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
 /** a new game whose first End week sends board quest `qi` with a filled squad (the run not played yet) */
@@ -75,15 +76,15 @@ describe('D-0721 part 2: facts freeze when shown', () => {
   };
   const questReq = (s: GameState, id: string) => aiRequests(s).find(r => r.id === `quest:${id}`) as QuestReq;
 
-  it('an answer on a prepared quest sets its twists and checks; on a shown quest it writes the text only, the odds unmoved', () => {
-    const s = depart(2), pq = s.prep!.board.find(q => questReq(s, q.id).checks.n)!;
+  it('an answer on a prepared quest sets its twists (the checks stay the engine\'s, D-1103 point 155); on a shown quest it writes the text only, the odds unmoved', () => {
+    const s = depart(2), pq = s.prep!.board[0]!;
     const pr = questReq(s, pq.id), out = reply(pr, 'Ash and Ember');
     const s1 = go(s, { t: 'aiText', id: pr.id, out }), q1 = s1.prep!.board.find(q => q.id === pq.id)!;
     expect(q1.mods).toEqual(out.mods);
-    expect(q1.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []))[0]).toBe((out.checks as string[])[0]);
+    expect(q1.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []))).toEqual(pq.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])));
     expect(q1.title).toBe('Ash and Ember');
 
-    const w = newGame({ seed: 2 }), sq = w.quest.board.find(q => questReq(w, q.id).checks.n)!; // week 1's board is shown from the start
+    const w = newGame({ seed: 2 }), sq = w.quest.board[0]!; // week 1's board is shown from the start
     const sr = questReq(w, sq.id), squad = shownSquad(w, sq), odds = estimateQuest(w, sq, squad);
     const w1 = go(w, { t: 'aiText', id: sr.id, out: reply(sr, 'Ash and Ember') }), q2 = w1.quest.board.find(q => q.id === sq.id)!;
     expect(q2.title).toBe('Ash and Ember');
@@ -91,22 +92,11 @@ describe('D-0721 part 2: facts freeze when shown', () => {
     expect(estimateQuest(w1, q2, squad)).toEqual(odds);
   });
 
-  it('a check swapped on a prepared quest stays quest-ending only on a skill the board squad passes at least half the time', () => {
-    const s = depart(2), pq = s.prep!.board.find(q => questReq(s, q.id).checks.n >= 1)!, r = questReq(s, pq.id);
-    const at = pq.nodes.findIndex(n => n.kind === 'check'), node = pq.nodes[at]!;
-    if (node.kind !== 'check') throw new Error('check');
-    const other = r.checks.deal.find(k => k !== node.skill)!;
-    const land = (gate: string[]) => {
-      const x = clone(s), q = x.prep!.board.find(y => y.id === pq.id)!, n = q.nodes[at]!;
-      if (n.kind !== 'check') throw new Error('check');
-      n.fail = { kind: 'fail', amount: 0 };
-      q.deal!.gate = gate as typeof node.skill[];
-      const y = go(x, { t: 'aiText', id: r.id, out: { checks: [other, ...r.checks.deal.filter(k => k !== other)].slice(0, r.checks.n), title: 'Gate Test' } });
-      return y.prep!.board.find(z => z.id === pq.id)!.nodes[at]!;
-    };
-    const kept = land([other]), lost = land([node.skill]);
-    expect(kept.kind === 'check' && [kept.skill, kept.fail.kind]).toEqual([other, 'fail']);
-    expect(lost.kind === 'check' && [lost.skill, lost.fail.kind]).toEqual([other, 'shrink']);
+  it('D-1103 point 155: the card call asks no check skills (the engine picks the prize, the node, the skill); a reply naming some moves nothing', () => {
+    const s = depart(2), pq = s.prep!.board[0]!, r = questReq(s, pq.id);
+    expect(r.checks.n).toBe(0);
+    const y = go(s, { t: 'aiText', id: r.id, out: { checks: ['Lore'], title: 'Gate Test' } });
+    expect(y.prep!.board.find(z => z.id === pq.id)!.nodes).toEqual(pq.nodes);
   });
 });
 
@@ -160,11 +150,11 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
 
   it('the squad departs carrying the quest\'s Unknowns: their recruits are rolled then and are the ones met on the Reward screen', () => {
     for (let seed = 1; seed <= 12; seed++) {
-      // E-0387: the fixture builds the drop it needs (a loot pull rarely puts a unit ticket on a node, E-0382): a recruit on the card's last node
-      const s0 = newGame({ seed }), q = s0.quest.board[1]!;
-      q.nodes.at(-1)!.drop = { kind: 'ticket', ticket: newTicket(s0, 'recruit', 2, q.level, 'quest'), value: 0, tier: 0 };
+      // E-0387: the fixture builds the drop it needs (a loot pull rarely puts a unit ticket on a node, E-0382): a recruit in the card's treasure (D-1103 point 153)
+      const s0 = newGame({ seed }), q = s0.quest.board[1]!, chest = q.nodes.find(n => n.kind === 'treasure');
+      if (chest?.kind === 'treasure') chest.drops.push({ kind: 'ticket', ticket: newTicket(s0, 'recruit', 2, q.level, 'quest'), value: 0, tier: 0 });
       const s = go(s0, { t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }), run = s.quest.run!;
-      const ts = run.quest.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind !== 'material' ? [n.drop.ticket] : []));
+      const ts = questDrops(run.quest).flatMap(d => (d.kind === 'ticket' && d.ticket.kind !== 'material' ? [d.ticket] : []));
       if (!ts.length) continue;
       for (const t of ts) expect(s.roster.hidden?.[t.id]).toBeTruthy();
       const r = go(s, { t: 'goAll' });

@@ -31,7 +31,7 @@ export interface RunReq extends ReqBase {
   kind: 'run';
   title: string; hook: string; family: string; place: string;
   foes: string[]; boss: string;
-  nodes: ({ kind: 'fight'; boss: boolean; foes?: string[] } | { kind: 'check'; skill: string; endsQuest?: boolean })[]; // foes: E-0387, the fight's own foes (not the boss)
+  nodes: ({ kind: 'fight'; boss: boolean; foes?: string[] } | { kind: 'check'; skill: string; place?: string; prize?: boolean; endsQuest?: boolean })[]; // foes: E-0387, the fight's own foes (not the boss); a check: its node's name, the reward check (prize) or a hazard (D-1103 point 154)
   party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[] }[];
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and

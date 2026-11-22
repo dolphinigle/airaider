@@ -8,10 +8,10 @@ import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '
 import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
-import { makeFoes } from '../src/engine/fight';
+import { makeFoes, questMaxHp } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questTier, questValue, rewardText, startRun } from '../src/engine/quest';
 import { renderScreen } from '../src/cli/screen';
-import { checksNet } from '../src/engine/quest/board';
+import { lineGold, questDrops } from '../src/engine/quest/board';
 import { plainTicketValue } from '../src/engine/roster';
 import { itemGold } from '../src/engine/inventory';
 
@@ -101,18 +101,21 @@ describe('the quest card (quests.md "The quest card")', () => {
         expect(q.mods.length).toBeGreaterThanOrEqual(1);
         expect(q.mods).not.toContain('Boss');
         expect(q.mods.includes('Swarm') && q.mods.includes('Single target')).toBe(false);
-        const len = P.quest.length[q.difficulty]!, [f0, f1] = P.foes.fights[q.difficulty]!, nf = q.nodes.filter(n => n.kind === 'fight').length;
+        const [f0, f1] = P.foes.fights[q.difficulty]!, nf = q.nodes.filter(n => n.kind === 'fight').length;
         expect(nf).toBeGreaterThanOrEqual(f0); expect(nf).toBeLessThanOrEqual(f1); // R88
-        expect(q.nodes.filter(n => n.kind === 'check')).toHaveLength(len.checks);
-        expect(q.nodes.every(n => n.kind === 'fight' || n.kind === 'check')).toBe(true);
-        const last = q.nodes.at(-1)!;
+        const [lo, hi] = P.quest.checkCount[q.difficulty]!, cs = q.nodes.filter(n => n.kind === 'check').length; // D-1103 point 158
+        expect(cs).toBeGreaterThanOrEqual(lo); expect(cs).toBeLessThanOrEqual(hi);
+        expect(q.nodes.every(n => n.kind === 'fight' || n.kind === 'check' || n.kind === 'treasure')).toBe(true);
+        const last = q.nodes.at(-2)!; // D-1103 point 153: the treasure follows the last fight
+        expect(q.nodes.at(-1)!.kind).toBe('treasure');
         expect(last.kind).toBe('fight');
         // E-0387 section 4: easy's one fight is elite-led, no boss; medium and harder end in the boss fight
         expect(q.nodes.filter(n => n.kind === 'fight' && n.boss)).toHaveLength(q.difficulty === 'easy' ? 0 : 1);
         if (q.difficulty !== 'easy') expect(last.kind === 'fight' && last.boss).toBe(true);
         for (const n of q.nodes) if (n.kind === 'check') expect(n.skill).toBeTruthy();
         if (q.foeType !== 'Unknown' && q.foeType !== 'Bandits') expect(q.weak && q.resist).toBeTruthy();
-        if (q.nodes.some(n => n.drop)) expect(last.drop).not.toBeNull(); // the boss's node always holds one
+        // D-1103 point 154: the first check is the reward check (its prize), the rest hazards; no fight holds a piece
+        q.nodes.filter(n => n.kind === 'check').forEach((n, i) => { if (n.kind === 'check') { expect(!!n.prize).toBe(i === 0); expect(n.place).toBeTruthy(); } });
       }
     }
   });
@@ -125,11 +128,11 @@ describe('the quest card (quests.md "The quest card")', () => {
       for (const q of makeBoard(s)) {
         seen.add(q.difficulty);
         const fights = q.nodes.filter(n => n.kind === 'fight').length;
-        if (q.difficulty === 'easy') expect(shape(q)).toEqual(['check', 'elite']); // point 138: easy an elite in a 12 s fight, no boss
+        if (q.difficulty === 'easy') expect(shape(q)).toEqual(['check', 'elite', 'treasure']); // point 138: easy an elite in a 12 s fight, no boss; D-1103 point 153: the treasure after it
         else {
           expect(fights).toBeGreaterThanOrEqual({ medium: 2, hard: 2, nightmare: 3 }[q.difficulty]); // "hard = 2/3 (random), nightmare = 3"
           expect(fights).toBeLessThanOrEqual({ medium: 2, hard: 3, nightmare: 3 }[q.difficulty]);
-          expect(shape(q).at(-1)).toBe('boss');
+          expect(shape(q).slice(-2)).toEqual(['boss', 'treasure']);
           if (q.difficulty !== 'medium') expect(shape(q).filter(x => x === 'fight')).toHaveLength(0); // point 143: an elite in every normal fight
         }
       }
@@ -162,11 +165,11 @@ describe('the value budget (quests.md "The value budget")', () => {
       for (const b of boards(s, 40)) for (const q of b) {
         const half = q.budget - Math.round(q.budget / 2), drift = half * (Math.pow(1 + P.loot.variance, P.loot.draws) - 1) + 2;
         expect(Math.abs(questValue(q) - q.budget)).toBeLessThanOrEqual(drift);
-        expect(q.nodes.filter(n => n.drop).length).toBeLessThanOrEqual(P.loot.draws); // the third non-gold draw ends the pull
-        for (const n of q.nodes) {
-          if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
-          if (n.drop?.kind === 'goods') { goods++; expect(n.drop.value).toBe(Math.round(n.drop.qty * goodValue(n.drop.good) * P.base.wpToGold * 0.8)); }
-          if (n.drop) expect(n.drop.tier).toBeLessThanOrEqual(2 * Math.max(...P.loot.odds[q.difficulty]!.map((x: number, i: number) => (x > 0 ? i : 0))) + 2); // the difficulty's top word caps the rarity (D-1100; Mythic's tiers end at 12)
+        expect(questDrops(q).length).toBeLessThanOrEqual(P.loot.draws); // the third non-gold draw ends the pull
+        for (const n of q.nodes) if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
+        for (const d of questDrops(q)) {
+          if (d.kind === 'goods') { goods++; expect(d.value).toBe(Math.round(d.qty * goodValue(d.good) * P.base.wpToGold * 0.8)); }
+          expect(d.tier).toBeLessThanOrEqual(2 * Math.max(...P.loot.odds[q.difficulty]!.map((x: number, i: number) => (x > 0 ? i : 0))) + 2); // the difficulty's top word caps the rarity (D-1100; Mythic's tiers end at 12)
         }
       }
     }
@@ -223,7 +226,7 @@ describe('the War Room (quests.md "The War Room")', () => {
     const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // the fitted captive weight is tiny: read the lean on the designer's first weights
     const s = t2(pens(newGame({ seed: 14 })));
     levelUp(s, 10);
-    const captives = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive' ? [n.drop.ticket] : [])));
+    const captives = (bs: Quest[][]) => bs.flat().flatMap(q => questDrops(q).flatMap(d => (d.kind === 'ticket' && d.ticket.kind === 'captive' ? [d.ticket] : [])));
     const plain = captives(boards(s, 60));
     const tilted = captives(boards(s, 60, x => { x.quest.target = { kinds: ['captive'] }; }));
     expect(tilted.length).toBeGreaterThan(plain.length);
@@ -274,7 +277,7 @@ describe('a run (quests.md "A run")', () => {
     expect(checker([a!, b!, c!], 'Lore')?.id).toBe(b!.id);
     const q = clone(s.quest.board[0]!);
     q.size = 3;
-    q.nodes = [{ kind: 'check', skill: 'Lore', pass: { kind: 'grow', amount: 5 }, fail: { kind: 'shrink', amount: 5 }, drop: null }, ...q.nodes];
+    q.nodes = [{ kind: 'check', skill: 'Lore', place: 'Trapped hall', prize: null, ends: false }, ...q.nodes];
     const x = withRun(s, q, [a!.id, b!.id, c!.id]);
     const ev: GameEvent[] = [];
     advanceRun(x, ev);
@@ -306,46 +309,63 @@ describe('a run (quests.md "A run")', () => {
     }
   });
 
-  it('12. a check\'s outcome is only grow, shrink or fail; it touches no HP or later fight', () => {
+  it('12. D-1103 points 153-154 (R101): the reward check banks its prize on a pass and loses it on a fail, nothing else; a hazard\'s fail costs each merc 15% of its max HP, or ends the quest', () => {
     const s = newGame({ seed: 23 });
-    const m = s.roster.mercs[0]!;
-    for (const kind of ['grow', 'shrink', 'fail'] as const) {
+    const m = s.roster.mercs[0]!, clamp = P.quest.checkClamp;
+    const prize = { kind: 'goods' as const, good: 'wood', qty: 7, value: 7, tier: 0 };
+    type Ck = Extract<Quest['nodes'][number], { kind: 'check' }>;
+    const cases: [Ck, boolean][] = [
+      [{ kind: 'check', skill: 'Athletics', place: 'Stores', prize: { kind: 'drop', drop: prize }, ends: false }, true],
+      [{ kind: 'check', skill: 'Athletics', place: 'Stores', prize: { kind: 'drop', drop: prize }, ends: false }, false],
+      [{ kind: 'check', skill: 'Athletics', place: 'Strongbox', prize: { kind: 'gold', amount: 9 }, ends: false }, true],
+      [{ kind: 'check', skill: 'Athletics', place: 'Rope bridge', prize: null, ends: false }, true],
+      [{ kind: 'check', skill: 'Athletics', place: 'Rope bridge', prize: null, ends: false }, false],
+      [{ kind: 'check', skill: 'Athletics', place: 'Rope bridge', prize: null, ends: true }, false],
+    ];
+    for (const [node, pass] of cases) {
       const q = clone(s.quest.board[1]!);
-      for (const n of q.nodes) if (n.kind === 'fight') n.gold = 20; // a line with gold to shrink (E-0382: a T1 easy card's gold part is small)
-      const out = { kind, amount: kind === 'fail' ? 0 : 7 };
-      q.nodes = [{ kind: 'check', skill: 'Athletics', pass: out, fail: out, drop: null }, ...q.nodes];
+      q.nodes = [node, ...q.nodes];
       const x = withRun(s, q, [m.id]);
       const before = clone(x.quest.run!);
+      P.quest.checkClamp = pass ? [1, 1] : [0, 0]; // the check's draw forced
       advanceRun(x, []);
-      const run = x.quest.run!;
-      expect(run.hp).toEqual(before.hp);
+      P.quest.checkClamp = clamp;
+      const run = x.quest.run!, mx = questMaxHp(m, undefined, undefined);
       expect(run.injuries).toEqual({});
-      const goldOnLine = (r: typeof run) => r.banked.gold + r.quest.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
-      if (kind === 'grow') { expect(run.banked.gold).toBe(7); expect(run.result).toBeNull(); }
-      if (kind === 'shrink') { expect(goldOnLine(run)).toBe(goldOnLine(before) - 7); expect(run.result).toBeNull(); }
-      if (kind === 'fail') expect(run.result).toBe('failed');
-      // nothing else on the later nodes changed but their gold
-      expect(run.quest.nodes.map(n => ({ ...n, gold: 0 }))).toEqual(before.quest.nodes.map(n => ({ ...n, gold: 0 })));
+      expect(run.quest.nodes).toEqual(before.quest.nodes); // no later node changes
+      if (node.prize) {
+        expect(run.hp).toEqual(before.hp);
+        expect(run.result).toBeNull();
+        expect(run.banked.goods.wood ?? 0).toBe(pass && node.prize.kind === 'drop' ? 7 : 0);
+        expect(run.banked.gold).toBe(pass && node.prize.kind === 'gold' ? 9 : 0);
+      } else if (pass) { expect(run.hp).toEqual(before.hp); expect(run.result).toBeNull(); }
+      else if (node.ends) expect(run.result).toBe('failed');
+      else { expect(run.hp[m.id]).toBe(Math.max(1, before.hp[m.id]! - Math.round(P.foes.fightShare * mx))); expect(run.result).toBeNull(); }
     }
   });
 
-  it('13. a run that ends early (a wipe) keeps every drop on passed nodes plus the gold for each fight cleared', () => {
+  it('13. a run that ends early (a wipe) keeps a prize won and the gold for each fight cleared; the treasure past it is not reached', () => {
     const s = hardGame(24);
     const q = clone(s.quest.board.find(q => q.difficulty === 'hard')!);
-    const m = s.roster.mercs[0]!;
-    const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop && n.drop.kind !== 'box')!.drop!; // a box's gold comes home with the quest's
-    // two fights, the first holding a drop, then the rest
-    q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 11, drop };
+    const m = s.roster.mercs[0]!, clamp = P.quest.checkClamp;
+    const drop = s.quest.board.flatMap(questDrops).find(d => d.kind !== 'box')!; // a box's gold comes home with the quest's
+    const rest = { kind: 'goods' as const, good: 'stone', qty: 3, value: 3, tier: 0 };
+    // the reward check holding the piece, a fight, then the treasure
+    q.nodes = [{ kind: 'check', skill: 'Athletics', place: 'Sunken chest', prize: { kind: 'drop', drop }, ends: false }, { kind: 'fight', foes: 2, boss: true, gold: 11 }, { kind: 'treasure', gold: 50, drops: [rest] }];
     q.mods = []; q.level = 1; q.size = 1; // E-0371: a fight the squad wins (the harsher mods can take this one); D-1105: a one-merc run's foes (a hard card asks 3)
     const x = withRun(s, q, [m.id]);
+    P.quest.checkClamp = [1, 1];
+    advanceRun(x, []);
+    P.quest.checkClamp = clamp;
     advanceRun(x, []);
     const run = x.quest.run!;
-    run.result = 'wipe'; // the squad goes down at the next node
+    if (run.result === 'wipe') return; // a lost fight banks nothing from it
+    run.result = 'wipe'; // the squad goes down before the treasure
     expect(run.banked.gold).toBe(11);
+    expect(run.banked.goods.stone ?? 0).toBe(0);
     if (drop.kind === 'ticket') expect(run.banked.tickets.map(t => t.id)).toEqual([drop.ticket.id]);
-    else if (drop.kind === 'goods') expect(Object.keys(run.banked.goods)).toEqual([drop.good]);
+    else if (drop.kind === 'goods') expect(run.banked.goods[drop.good]).toBe(drop.qty);
     else if (drop.kind === 'item') expect(run.banked.items).toEqual([drop.item]);
-    else expect(run.banked.boxes).toEqual([drop.box]);
     const gold0 = x.gold;
     bankRun(x, []);
     expect(x.gold - gold0).toBe(run.paid);
@@ -370,15 +390,15 @@ describe('a run (quests.md "A run")', () => {
     const s = openHard(newGame({ seed: 25 }));
     levelUp(s, 10);
     let found: Quest | undefined;
-    for (let k = 0; !found && k < 40; k++) { s.quest.board = makeBoard(s); found = s.quest.board.find(x => x.nodes.some(n => n.drop?.kind === 'goods')); } // a board with a goods drop (D-1100 point 28's Gold tier deals fewer)
+    for (let k = 0; !found && k < 40; k++) { s.quest.board = makeBoard(s); found = s.quest.board.find(x => questDrops(x).some(d => d.kind === 'goods')); } // a board with a goods drop (D-1100 point 28's Gold tier deals fewer)
     const q = found!, m = s.roster.mercs[0]!;
     m.attrs.CHA = 150; // CHA 15 and Greedy: a factor above 1 on the gold
     m.traits = m.traits.filter(t => t.kind !== 'personality' && t.kind !== 'mood').concat({ kind: 'personality', name: 'Greedy' });
     const cha = goldMult([m]);
     expect(cha).toBeGreaterThan(1);
     const x = withRun(s, q, [m.id]), run = x.quest.run!;
-    const drops = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
-    run.banked = { gold: q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0), goods: {}, tickets: [] };
+    const drops = questDrops(q);
+    run.banked = { gold: lineGold(q), goods: {}, tickets: [] };
     for (const d of drops) if (d.kind === 'goods') run.banked.goods[d.good] = (run.banked.goods[d.good] ?? 0) + d.qty; else if (d.kind === 'ticket') run.banked.tickets.push(d.ticket);
     run.result = 'win';
     const g0 = x.gold, st0 = { ...x.stock }, t0 = x.roster.tickets.length;

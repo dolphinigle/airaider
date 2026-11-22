@@ -4,7 +4,7 @@
 
 import type { Drop, GameState } from '../types';
 import { estimateQuest } from '../fight';
-import { dropWords, gateChance, questGold } from '../quest';
+import { dropWords, gateChance, questDrops, questGold } from '../quest';
 import { ticketShown } from '../roster/tickets';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
@@ -58,7 +58,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
     .map(g => ({ ...g, short: g.low || shortGoods.has(g.good) }))
     .sort((a, b) => Number(b.short) - Number(a.short) || Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), sq = s.quest.plan.squad;
-  const est = q ? estimateQuest(s, q, sq) : null, drops = q ? q.nodes.flatMap(n => (n.drop ? [n.drop] : [])) : [];
+  const est = q ? estimateQuest(s, q, sq) : null, drops = q ? questDrops(q) : [];
   const quest = q && est ? {
     title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q),
     fights: q.nodes.filter(n => n.kind === 'fight').length, checks: q.nodes.filter(n => n.kind === 'check').length,

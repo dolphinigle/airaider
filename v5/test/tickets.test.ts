@@ -158,7 +158,8 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
       for (const l of m.leans ?? []) {
         if (l.strength === 'guaranteed') expect(l.hit).toBe(true);
         if (l.hit && l.group === 'Skill') expect(m.skills[l.name as SkillName]).toBeTruthy();
-        if (l.hit && isB(l)) expect(m.battle.some(b => b.skill === l.name)).toBe(true);
+        // the lean's combat skill fights unless a higher-star combat skill does (D-0585: the higher star fights; fightingSkill)
+        if (l.hit && isB(l)) expect(m.battle.some(b => b.skill === l.name) || (m.skills[m.battle[0]!.skill as SkillName]?.star ?? 0) > (m.skills[l.name as SkillName]?.star ?? 0)).toBe(true);
       }
     }
   });

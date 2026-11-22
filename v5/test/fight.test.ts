@@ -481,7 +481,7 @@ describe('combat.md: foes and battle mods', () => {
   it('C22, E-0387 (R100): a fight\'s HP is its budget ÷ λ and its damage the plain line\'s threat (R89\'s sum) at k x λ; the boss is the card\'s', () => {
     const q = newGame({ seed: 9 }).quest.board[1]!;
     Object.assign(q, { size: 3, level: 8, difficulty: 'hard', mods: [], foeRoll: 1 });
-    q.nodes = [{ kind: 'fight', foes: 4, boss: false, elite: true, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
+    q.nodes = [{ kind: 'fight', foes: 4, boss: false, elite: true, gold: 0 }, { kind: 'fight', foes: 3, boss: true, gold: 0 }];
     const { X, Y } = balancedMerc('hard', 8), s0 = P.foes.fightShare;
     const normal = makeFoes(q, 0), B = 3 * Y * P.foes.length.normal!, eff = (f: Foe) => f.hp / (f.taken ?? 1);
     expect(normal.reduce((a, f) => a + eff(f), 0)).toBeCloseTo(B, -1); // λ = 1 in a normal fight

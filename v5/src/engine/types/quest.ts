@@ -26,14 +26,21 @@ export type Drop =
  */
 export interface Lootbox { star: number; worth: number; contents: Drop[]; gold: number; best: number; prestige?: { at: number; standing: string } } // prestige: a Prestige box rung's, the milestone its reveal opens with (D-1102 point 9)
 
-/** D-0305: a check's outcome is only one of these; no effect reaches a later fight. amount: gold added or removed. */
-export interface CheckOutcome { kind: 'grow' | 'shrink' | 'fail'; amount: number }
+/** D-1103 points 153-156 (R101): the reward check's prize: the quest's most valuable loot piece, taken out of its reward, or gold (30% of
+ *  the budget, P.quest.prizeGold, when the reward has no piece). A pass banks it; a fail loses it. */
+export type CheckPrize = { kind: 'drop'; drop: Drop } | { kind: 'gold'; amount: number };
 
+/**
+ * The line's nodes (D-0305). D-1103 points 153-154: a fight pays gold only (banked as it is won); a check is the reward check (its
+ * `prize`) or a deterrent (prize null: a hazard; its fail costs each merc P.foes.fightShare of its max HP, or ends the quest when
+ * `ends`); the treasure node after the last fight holds the rest of the reward (no roll: reaching it banks it).
+ */
 export type QuestNode =
-  // gold banked when the fight is won; E-0387: `line` its foes as dealt with the card (fight/foes.ts dealLine; names from the card's, makeFoes),
-  // `elite` an elite leads it (easy's one fight; hard and nightmare every normal fight; medium's first at P.foes.mediumElite)
-  | { kind: 'fight'; foes: number; boss: boolean; gold: number; drop: Drop | null; elite?: boolean; line?: Foe[] }
-  | { kind: 'check'; skill: SkillName; pass: CheckOutcome; fail: CheckOutcome; drop: Drop | null };
+  // gold banked when the fight is won (D-1103 point 154: gold only); E-0387: `line` its foes as dealt with the card (fight/foes.ts dealLine;
+  // names from the card's, makeFoes), `elite` an elite leads it (easy's one fight; hard and nightmare every normal fight; medium's first at P.foes.mediumElite)
+  | { kind: 'fight'; foes: number; boss: boolean; gold: number; elite?: boolean; line?: Foe[] }
+  | { kind: 'check'; skill: SkillName; place: string; prize: CheckPrize | null; ends: boolean }
+  | { kind: 'treasure'; gold: number; drops: Drop[] };
 
 /** One quest card (quests.md "The quest card"). */
 export interface Quest {
@@ -70,11 +77,10 @@ export interface Quest {
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
 export interface QuestDeal {
   mods: BattleMod[];       // battle mods dealt (about 4); the card holds mods.length of them
-  skills: SkillName[];     // check skills dealt (about 5); the checks take from them in order
+  skills: SkillName[];     // the checks' skills as the engine picked them (D-1103 point 155: the engine picks, the card call narrates)
   pairs: ([DamageType, DamageType] | null)[]; // Unknown only: Weak/Resist pairs dealt, null = none
   place: string;           // a place word
   atoms: string[];         // two keyword atoms
-  gate?: SkillName[];      // D-0721: the dealt skills the board's squad passes at least P.quest.gateMinChance; a quest-ending check takes one of these
 }
 
 /** D-0358: speaker IDs are mercs, or "actor" for the actual check performer (a `before` line only). */
@@ -97,6 +103,7 @@ export interface EncounterDialogue {
  */
 export interface NodeFacts {
   index: number; kind: 'fight' | 'check';
+  prize?: boolean;         // a check: the reward check (its prize won or lost), else a hazard
   outcome?: 'win' | 'wipe' | 'stall';
   down?: { unit: string; injury: string; dead: boolean }[];
   top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
@@ -125,7 +132,7 @@ export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed'; // 'retreat': a f
  * One check as it resolved (the Reward screen's checks summary): the node's index, its skill, the merc who tried it, the odds,
  * the outcome, and whether that outcome ended the quest (a failed check whose fail is "the quest fails"). Display only.
  */
-export interface CheckResult { node: number; skill: string; unit: string; chance: number; pass: boolean; ends: boolean }
+export interface CheckResult { node: number; skill: string; unit: string; chance: number; pass: boolean; ends: boolean; place?: string; prize?: string; hurt?: number } // place: the node's name; prize: the reward check's prize in words; hurt: a failed hazard's HP off each merc (D-1103 point 154)
 
 /** A quest in progress (and, once ended, the Reward screen's record). */
 export interface Run {
@@ -202,7 +209,7 @@ export type QuestEvent =
   | { t: 'speech'; unit: string; line: string; index: number; moment: 'intro' | 'before' | 'after'; text: string } // intro: D-1075, as the squad sets out
   | { t: 'board'; text: string }
   | { t: 'depart'; quest: string; text: string }
-  | { t: 'node'; index: number; kind: 'fight' | 'check'; text: string }
+  | { t: 'node'; index: number; kind: 'fight' | 'check' | 'treasure'; text: string }
   | { t: 'check'; skill: string; unit: string; chance: number; passed: boolean; text: string }
   | { t: 'drop'; drop: Drop; text: string }
   | { t: 'box'; box: Lootbox; text: string }   // D-1099: a lootbox opened (both UIs' reveal)

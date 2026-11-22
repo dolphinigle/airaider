@@ -51,7 +51,7 @@ describe('E-0039 r7: checks', () => {
 
   it('every gate is a check the board\'s squad passes at least gateMinChance', () => {
     const best = (q: Quest, k: string): number => Math.max(...boardSquad(s, q.size).map(m => checkChance(m, k as never, q.level)));
-    for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(best(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
+    for (const { q, n } of checks) if (n.ends) expect(best(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
   });
 });
 

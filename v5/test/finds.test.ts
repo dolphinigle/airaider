@@ -14,6 +14,7 @@ import { renderScreen } from '../src/cli/screen';
 import { clone } from '../src/engine/util';
 import { EVENT_BY_ID, dealNow } from '../src/engine/events/director';
 import type { GameEvent, GameState, Ticket } from '../src/engine/types';
+import { questDrops } from '../src/engine/quest/board';
 
 const YARD = 'Captive Yard';
 const finds = (ev: GameEvent[]) => ev.filter((e): e is Extract<GameEvent, { t: 'find' }> => e.t === 'find');
@@ -25,7 +26,7 @@ function boardTickets(s: GameState, n: number): { tickets: Ticket[]; slots: numb
   openHard(s); // D-0804: the hard quest on, its three drop slots counted
   for (let i = 0; i < n; i++) for (const q of makeBoard(s)) {
     slots += P.loot.draws; // D-1098 point 30: at most three things a pull
-    for (const node of q.nodes) if (node.drop) { filled++; if (node.drop.kind === 'ticket') out.push(node.drop.ticket); }
+    for (const d of questDrops(q)) { filled++; if (d.kind === 'ticket') out.push(d.ticket); }
   }
   return { tickets: out, slots, gold: slots - filled };
 }

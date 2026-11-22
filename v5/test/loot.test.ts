@@ -122,15 +122,16 @@ describe('a lootbox is opened the moment it is won (D-1099 points 1, 8)', () => 
     const got = (s.inv?.stacks.length ?? 0) - items0 + s.roster.tickets.length - tickets0;
     expect(got).toBeGreaterThanOrEqual(0);
   });
-  it('a quest\'s box opens on its node: its contents banked with the run, never held', () => {
+  it('a quest\'s box opens on its node (D-1103 point 153: the treasure after the last fight): its contents banked with the run, never held', () => {
     const s = newGame({ seed: 13 }), q = clone(s.quest.board[0]!), m = s.roster.mercs[0]!;
     q.mods = []; q.level = 1;
-    q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 5, drop: boxDrop(s, 2, 200) };
+    q.nodes = [{ kind: 'fight', foes: 2, boss: true, gold: 5 }, { kind: 'treasure', gold: 0, drops: [boxDrop(s, 2, 200)] }];
     s.quest.run = { quest: q, squad: [m.id], at: 0, hp: { [m.id]: m.hp }, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [] };
     const ev: GameEvent[] = [];
     advanceRun(s, ev);
     const run = s.quest.run!;
     if (run.result === 'wipe') return; // a lost first fight banks nothing
+    advanceRun(s, ev);
     expect(run.banked.boxes).toHaveLength(1);
     expect(s.opened).toHaveLength(1);
     expect(ev.some(e => e.t === 'box')).toBe(true);

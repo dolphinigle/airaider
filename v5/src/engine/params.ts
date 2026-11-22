@@ -641,7 +641,7 @@ export const P = {
     // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles. in general, lets make easy = 1 fight, medium
     // and hard = 2 fights, nightmare = 3 fights."): easy 1 fight (the boss) + 1 check before it, medium 2 + 2, hard 2 + 1, nightmare 3 + 1;
     // each quest's enemyBudget (the whole quest's foe, D-0604) unchanged, split over its fights
-    length: { easy: { fights: 1, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 2, checks: 1 }, nightmare: { fights: 3, checks: 1 } } as Record<string, { fights: number; checks: number }>,
+    // E-0387 (R88, R101): the line's length moved: the fights a quest are P.foes.fights, its checks P.quest.checkCount (was length: { fights, checks })
     // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
     // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
@@ -672,24 +672,25 @@ export const P = {
     checkAt: 0.7,
     checkSlope: 0.65,
     checkClamp: [0.05, 0.95],
-    checkReward: 0.1,        // quests.md Open details: a pass adds 10% of the budget as gold
-    checkStake: 0.5,         // E-0043 r8b (Claude's reading): a failed check's cut is this × a pass's gain (5% of the budget), a fair
-                             //   stake for a check the squad can't answer (E-0042: ±10% made every 5% check cost 48–84 g, a third of a medium's gold)
-    checkFailChance: 0.15,   // sketch: medium/hard, the fail outcome is "the quest fails" this often
+    // D-1103 points 153-158 (balance.md R101; Quest Play "Skill checks"): the checks a quest, rolled when the card is dealt and shown on it
+    // (point 158): easy 1, medium 1-2, hard 2-3, nightmare 2-3. The first is the reward check, the rest deterrents (point 154). Replaces
+    // length's checks and the old check gold (a pass +10% of the budget, a fail −5%: checkReward, checkStake, gone)
+    checkCount: { easy: [1, 1], medium: [1, 2], hard: [2, 3], nightmare: [2, 3] } as Record<string, [number, number]>,
+    prizeGold: 0.3,          // D-1103 point 154 (R101): a reward with no loot piece puts 30% of the quest's budget in gold on its reward check
+    // D-1103 point 154 (R101; Claude's, a normal fight's damage share): a failed deterrent costs each merc of the squad P.foes.fightShare of its
+    // max HP (R100's s; never below 1 HP: Claude's, flagged)
+    checkFailChance: 0.15,   // sketch: the fail outcome is "the quest fails" this often; D-1103 point 154 (R101): a deterrent only, on hard and nightmare only
     chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
     traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
     modDeal: 4,              // D-0310: the battle mods come from an even-threat deal of about 4 (the boss is in every quest's last fight)
     // mods that never share a quest: Swarm / Single target set the foe count (D-0295); E-0039 r5: Regenerating with Single target
     // or Evasive stalls any squad without a Wounding answer (hard read 0% or ~100% by its mods more than its level, playtest 4)
     modApart: [['Swarm', 'Single target'], ['Regenerating', 'Single target'], ['Regenerating', 'Evasive']] as [string, string][],
-    checkSkillDeal: 5,       // ui-ai.md: a check-skill deal of about 5 (non-battle skills); the checks take from it
-    // quests.md Open details "Check skills" (E-0039 r5, Claude's reading): the deal leads with the skills the board's own squad
-    // (the strongest of the card's size) passes best, so a check is usually the squad's to answer (playtest 4: ~3 in 4 checks asked
-    // a skill nobody in a 2–3 fighter squad held, 5–15% losses); a "fails quest" gate only on a check that squad passes this often
-    checkSquadDeal: 3,       //   of the deal, up to this many are skills the squad answers, drawn at random among them (r7: the top 3 by
-                             //   odds made nearly every check Nature or Athletics, playtest 5); the rest are skills the roster answers, then random
+    // quests.md Open details "Check skills" (E-0039 r5, Claude's reading), D-1103 point 155 (R101: the engine picks the prize, then the node,
+    // then the skill by this lean): a check takes a skill the board's own squad (the strongest of the card's size) answers, at random among
+    // them, else one someone on the roster answers (bring a specialist), else any of the node's (playtest 4: ~3 in 4 checks asked a skill
+    // nobody in a 2–3 fighter squad held, 5–15% losses); a "fails quest" gate only on a check that squad passes this often
     checkSquadMin: 0.5,      //   E-0039 r7: a skill the squad (or the roster) "answers" is one it passes at least this often (at 0.3 half the checks read 20–50%)
-    checkSquadSkill: 0.7,    //   each check takes a squad skill this often (else one of the rest: bring a specialist)
     gateMinChance: 0.5,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
                              //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
@@ -1039,7 +1040,7 @@ innRows: [
     bandages: 0.2,           // D-0983: heals 20% more of max HP after each fight (on top of P.fight.healAfterFight)
     whetstone: 0.25,         // D-0983: +25% damage all quest
     jack: 0.25,              // D-0983: +25% max HP all quest
-    map: 0.3,                // D-0982: +30% on a check it takes (added to the odds, clamped as checks are)
+    map: 0.1,                // D-1103 (E-0387 build spec section 7, the T1 / T2 rule at +10%): its carrier checks at effective level × (1 + this); was +30% on the odds (D-0982)
     draughtBelow: 0.5, draughtHeal: 0.5, // D-0982: once a quest, below 50% HP, heals 50% of max HP
     saltsHp: 0.3,            // the artifact: once a quest, at 0 HP it stands up at 30% HP and takes no injury
     // D-0983: a Bomb or a Scroll adds about 20% to its carrier's damage. Each fires every `cd` s (its first at cd x P.fight.opening);
