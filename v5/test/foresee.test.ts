@@ -118,8 +118,8 @@ describe('D-1075 the intro and the boss on the way home', () => {
   it('a boss felled easily or after a hard fight, or a boss that won, is a topic on the way home', () => {
     const seen = new Set<string>();
     // E-0387 section 4: easy quests have no boss (an elite-led fight), so the boss is read on the medium and hard cards
-    for (let seed = 1; seed <= 20; seed++) for (const [qi, up] of [[2, 0], [3, -2], [3, -4]] as const) { // the hard card a few levels down, so its boss is reached
-      const s = depart(seed, qi, 3, up), run = s.quest.run!, f = run.foreseen!;
+    for (let seed = 1; seed <= 20; seed++) for (const [qi, size] of [[2, 3], [2, 2], [3, 3]] as const) { // the medium cards (squads of 3 and 2) and the hard one
+      const s = depart(seed, qi, size, 0), run = s.quest.run!, f = run.foreseen!;
       const boss = f.nodes.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
       const all = Object.values(endTalk(s, run)).map(t => t.topic);
       for (const t of all) seen.add(t);
