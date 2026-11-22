@@ -239,8 +239,10 @@ const AB = {
   heavy: { n: "Heavy Attack", r: "slow, big hits on the front merc: twice the cooldown, twice the hit; 5% more for its overkill", p: [["damage (overkill whiff, + 5%)", 105, 105]], was: "Crushing Blow, Aimed Shot, Arcane Bolt" },
   quick: { n: "Quick Attack", r: "fast, small hits on the front merc: half the cooldown, half the hit; 5% less, since it wastes less", p: [["damage (− 5%)", 95, 95]], was: "Flurry, Volley, Wolf" },
   cleave:    { n: "Cleave", r: "the front merc, and the next for half", p: [["front", 80, 80], ["next (counts half)", 40, 20]], was: "Sweeping Blow, Firebomb, Arc Slash, Bear" },
+  slowcleave: { n: "Slow Cleave", r: "slow: twice the cooldown and the hit; the front merc, and the next for half; 5% more, as Heavy Attack", p: [["front", 84, 84], ["next (counts half)", 42, 21]], was: "" },
   double:    { n: "Double Attack", r: "the front two mercs", p: [["each of two (× 1.5)", 67, 100]], was: "Double Shot" },
   area:      { n: "Area Attack", r: "every merc", p: [["each merc (× 2)", 50, 100]], was: "Blast, Quick Blasts" },
+  slowarea: { n: "Slow Area Attack", r: "slow: twice the cooldown and the hit, every merc; 5% more, as Heavy Attack", p: [["each merc (× 2)", 52.5, 105]], was: "" },
   stun: { n: "Stun", r: "Knock back: the front merc's attack bar back 10% of its own cooldown", p: [["damage", 90.5, 90.5], ["Knock back 10, whiffs 5% (× 100)", 10, 9.5]], was: "Stunning Blow, Pinning Shot, Net, Boar" },
   areastun: { n: "Area Stun", r: "every merc, each Knocked back 10% of its own cooldown", p: [["each merc (× 2)", 36, 71.5], ["Knock back 10, all, whiffs 5% (× 100 × 3)", 10, 28.5]], was: "Daze" },
   weaken: { n: "Weaken", r: "the front merc is Weak (deals 15% less) for a cooldown", p: [["damage", 86.5, 86.5], ["Weak 15, one, whiffs 10%", 15, 13.5]], was: "Choking Bomb" },
@@ -265,7 +267,7 @@ const AB = {
 const CLS = [
   { k: "melee", n: "Melee", note: "hits the front merc", a: [
     { n: "Guardian", role: "tank", rk: "Sw--", hp: 2.0, dm: 0.5, job: "Holds the front so what stands behind it lives.", pool: ["wall", "guard", "spikes", "brace"], ans: "damage past the front (area, cleave), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
-    { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 1.4, dm: 1.0, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["heavy", "cleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
+    { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 1.4, dm: 1.0, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["heavy", "slowcleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
     { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.6, dm: 1.6, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "bleed", "berserk"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
     { n: "Bruiser", role: "fighter", rk: "SS--", hp: 1.2, dm: 1.0, job: "The plain fighter, the yardstick the others are read against.", pool: ["attack", "cleave", "berserk"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
   ]},
@@ -277,7 +279,7 @@ const CLS = [
   ]},
   { k: "magic", n: "Magic", note: "typed, elemental damage; the ability says what it hits", a: [
     { n: "Hexer", role: "debuffs", rk: "-wSS", hp: 0.7, dm: 0.7, job: "Weakens and slows the whole squad; barely hurts on its own.", pool: ["areaweak", "areastun", "mark"], ans: "kill it early; the debuffs end a cooldown after it.", like: "DD's Bone Courtier" },
-    { n: "Evoker", role: "area", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["area", "cleave", "bleed"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
+    { n: "Evoker", role: "area", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["area", "slowarea", "cleave", "dot"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
     { n: "Arcanist", role: "focused", rk: "-wSS", hp: 0.6, dm: 1.5, job: "One big bolt at the front merc.", pool: ["heavy", "stun", "weaken", "slowdotplus"], ans: "reach the back; a high-HP front.", like: "StS's Gremlin Wizard" },
     { n: "Spellsword", role: "melee caster", rk: "SS--", hp: 1.1, dm: 1.1, job: "Fights in front with an elemental blade.", pool: ["attack", "cleave", "guard", "brace"], ans: "raw power, or resisting its element.", like: "a battlemage" },
   ]},
