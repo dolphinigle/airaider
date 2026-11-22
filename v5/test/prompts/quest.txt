@@ -2,11 +2,11 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A quest card on the company's board. Foes: the undead. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
+A quest card on the company's board. Foes: Slimes. Place: the sunken chapel. The card may mention cradle or reeds, as things found there.
 
-mods: the fight twist that fits best, from: Vampiric (foes that drink life), Evasive (foes that are hard to hit), Mirrored (foes that reflect spells), Ambush (foes that strike first).
-checks: the skill the squad uses on the way, fitting the place, from: Athletics (climbing and running), Leadership (leading people), Nature (plants and weather), Smithing (metal and forges), Tailoring (cloth and sewing).
-foes: three different foe names, singular, one to three words each, as "Bone Hound".
+mods: the fight twist that fits best, from: Mirrored (foes that reflect spells), Ambush (foes that strike first), Thorns (foes that hurt whoever hits them), Venomous (foes with poisoned hits).
+checks: the skill the squad uses on the way, fitting the place, from: Leadership (leading people), Athletics (climbing and running), Tailoring (cloth and sewing), Nature (plants and weather), Cooking (food).
+foes: two different foe names, singular, one to three words each, as "Bone Hound".
 boss: the boss's name, one to three words, built on the word Captain.
 title: the card's headline, two to four words naming the foes, the place or the prize.
 hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: escort someone through. As: "Bandits infest a deep cave rumoured full of riches!"
@@ -31,10 +31,10 @@ drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (w
    "items": {
     "type": "string",
     "enum": [
-     "Vampiric",
-     "Evasive",
      "Mirrored",
-     "Ambush"
+     "Ambush",
+     "Thorns",
+     "Venomous"
     ]
    },
    "minItems": 1,
@@ -45,11 +45,11 @@ drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (w
    "items": {
     "type": "string",
     "enum": [
-     "Athletics",
      "Leadership",
+     "Athletics",
+     "Tailoring",
      "Nature",
-     "Smithing",
-     "Tailoring"
+     "Cooking"
     ]
    },
    "minItems": 1,
@@ -60,8 +60,8 @@ drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (w
    "items": {
     "type": "string"
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   },
   "boss": {
    "type": "string"

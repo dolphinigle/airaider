@@ -34,7 +34,7 @@ function beforePrompt(r: RunReq): AiPrompt {
   const situations = r.speaking.map(i => {
     const node = r.nodes[i]!, key = `n${i + 1}`;
     props[key] = obj({ before: arr(obj({ speaker: strEnum([...(node.kind === 'check' ? ['actor'] : []), ...ids]), text: str }), 1, 1) });
-    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${r.foes.join(', ')}` : `${node.skill} check; a fail ${node.endsQuest ? 'ends the quest' : 'costs reward, the quest goes on'}`}.`;
+    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.skill} check; a fail ${node.endsQuest ? 'ends the quest' : 'costs reward, the quest goes on'}`}.`;
   });
   const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
   props.intro = arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1); // D-1075

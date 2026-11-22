@@ -12,13 +12,13 @@ n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. U
 Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
 
 === user
-Quest: Hunt in the sunken chapel. Undead foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: the undead.
+Quest: Hunt in the sunken chapel. Slimes gather near the sunken chapel.
+Place: the sunken chapel. Foes: Slimes.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n2 (Athletics check): Ines tried it and pulled it off: more reward.
-n3 (final fight, with the boss Lich): won; Ines landed the killing blow on the boss, Lich; nobody got badly hurt.
-End: the quest was done; brought home the full purse.
+n1 (Leadership check): Ines tried it and failed: less reward, the quest goes on.
+n2 (fight with Elite Slime Balanced Fighter, Slime Heavyweight): won; Ines was left badly hurt.
+End: the quest was done; brought home part of the purse.
 Home talk, m1: what they want back at the fort.
 
 === schema
@@ -26,12 +26,12 @@ Home talk, m1: what they want back at the fort.
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "n1",
   "n2",
-  "n3",
   "reward"
  ],
  "properties": {
-  "n2": {
+  "n1": {
    "type": "object",
    "additionalProperties": false,
    "required": [
@@ -64,7 +64,7 @@ Home talk, m1: what they want back at the fort.
     }
    }
   },
-  "n3": {
+  "n2": {
    "type": "object",
    "additionalProperties": false,
    "required": [

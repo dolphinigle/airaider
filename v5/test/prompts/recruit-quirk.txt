@@ -2,22 +2,21 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a Nordic or Slavic human woman, once a sailor. How they were met: a drifter from the salt marsh.
-Traits: Beautiful, Skinny, Scarred, Deceitful, Stubborn.
+A character's card: a Nordic or Slavic human woman, once an entertainer. How they were met: a drifter from the salt marsh.
+Traits: Wrathful.
 Speech quirk: often ends a line with ", friend".
-They already know Doctor (wounds and sickness), Roguery (locks, traps and sneaking).
+They already know Doctor (wounds and sickness).
 They fight with Magic (battle spells).
-work: the other skill that fits them best, from: Survival (tracking and the wild), Lore (old writing and riddles).
-room: their room's style, from: Martial, Rustic, Medieval.
-background: their exact former trade in one or two words, a specific kind of sailor.
+room: their room's style, from: Japanese, Rustic, Martial.
+background: their exact former trade in one or two words, a specific kind of entertainer.
 name: a given name that fits them, starting with Ya.
 Archetypes that fit them, and how each talks:
-- manipulator: smooth and agreeable; says what you want to hear, then asks a favour
-- secret pervert: prim and polite; blushes and changes the subject too fast
-- trickster: playful and sly, giggles; hints they have pulled a little prank
-- zealot: fervent; brings their god into everything
-- know-it-all: lecturing, "actually"; corrects the small things you say
-- disciplinarian: clipped; points out mess, lateness and slouching
+- delinquent: slouching, "yeah"; will not do extra work
+- blood knight: cheerful about fighting; bored by anything that isn't a fight
+- grump: gruff, grumbles "bah"; complains about the noise and the cold
+- hot-blooded: loud and fired up; makes big promises at the top of their voice
+- mood swinger: laughing, then sulking; everything is the best or the worst
+- curmudgeon: crotchety and long-winded; sure things used to be better
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -38,7 +37,6 @@ Remark: My feet hurt from all that walking.
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
   "room",
   "background",
   "name",
@@ -52,24 +50,12 @@ Remark: My feet hurt from all that walking.
   "lines"
  ],
  "properties": {
-  "work": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Survival",
-     "Lore"
-    ]
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
   "room": {
    "type": "string",
    "enum": [
-    "Martial",
+    "Japanese",
     "Rustic",
-    "Medieval"
+    "Martial"
    ]
   },
   "background": {
@@ -83,12 +69,12 @@ Remark: My feet hurt from all that walking.
    "items": {
     "type": "string",
     "enum": [
-     "manipulator",
-     "secret pervert",
-     "trickster",
-     "zealot",
-     "know-it-all",
-     "disciplinarian"
+     "delinquent",
+     "blood knight",
+     "grump",
+     "hot-blooded",
+     "mood swinger",
+     "curmudgeon"
     ]
    },
    "minItems": 1,
@@ -100,12 +86,12 @@ Remark: My feet hurt from all that walking.
   "voice": {
    "type": "string",
    "enum": [
-    "manipulator",
-    "secret pervert",
-    "trickster",
-    "zealot",
-    "know-it-all",
-    "disciplinarian"
+    "delinquent",
+    "blood knight",
+    "grump",
+    "hot-blooded",
+    "mood swinger",
+    "curmudgeon"
    ]
   },
   "speech": {

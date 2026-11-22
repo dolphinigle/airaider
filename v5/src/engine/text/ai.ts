@@ -16,6 +16,7 @@
 import { P } from '../params';
 import { endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords } from '../quest/foresee';
+import { makeFoes } from '../fight';
 import { seedRng } from '../rng';
 import {
   ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
@@ -57,6 +58,8 @@ const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind ===
 
 // ------------------------------------------------------------ deals the engine adds by hash (never the rng)
 
+/** E-0387: a fight's own foes by name, the boss left out (the boss line names it), each name once. */
+const fightFoes = (q: Quest, i: number): string[] => [...new Set(makeFoes(q, i).filter(f => !f.boss).map(f => f.name.replace(/ \d+$/, '')))];
 /** D-0310: the quest card's deals: the engine's own (mods, skills, pairs) and its words (the fallback's place, two atoms). */
 export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[], gate: SkillName[] = []): QuestDeal {
   const place = questPlace(s, q);
@@ -119,7 +122,7 @@ export function runAfterRequest(s: GameState, run: Run): void {
     if (!speaksAfter(s, run, n) || run.squad.every(id => deadBy.has(id))) continue;
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
-    facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${q.foeNames.join(', ')}` : `${node.skill} check`}): ${factWords(s, n, q.bossName)}`);
+    facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : `${node.skill} check`}): ${factWords(s, n, q.bossName)}`);
   }
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad.filter(id => !deadBy.has(id)), talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
@@ -150,7 +153,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.foeType ?? q.family, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
-    nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
+    nodes: q.nodes.map((n, i) => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i) } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) };

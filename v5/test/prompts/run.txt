@@ -3,20 +3,18 @@ Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad
 
 intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
 
-Examples from another quest:
+An example from another quest:
 intro: Lior: Bandits again? Easy money.
 n1 (fight with a bandit captain): Lior: Stay close, Isolde.
-n2 (Crafting check): actor: Give me a moment with this winch.
 
 === user
-Quest: Hunt in the sunken chapel. Undead foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: the undead.
+Quest: Hunt in the sunken chapel. Slimes gather near the sunken chapel.
+Place: the sunken chapel. Foes: Slimes.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n2: Athletics check; a fail costs reward, the quest goes on.
-n3: final fight, with the boss Lich.
+n2: fight with Elite Slime Balanced Fighter, Slime Heavyweight.
 
 === schema
 {
@@ -24,45 +22,10 @@ n3: final fight, with the boss Lich.
  "additionalProperties": false,
  "required": [
   "n2",
-  "n3",
   "intro"
  ],
  "properties": {
   "n2": {
-   "type": "object",
-   "additionalProperties": false,
-   "required": [
-    "before"
-   ],
-   "properties": {
-    "before": {
-     "type": "array",
-     "items": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-       "speaker",
-       "text"
-      ],
-      "properties": {
-       "speaker": {
-        "type": "string",
-        "enum": [
-         "actor",
-         "m1"
-        ]
-       },
-       "text": {
-        "type": "string"
-       }
-      }
-     },
-     "minItems": 1,
-     "maxItems": 1
-    }
-   }
-  },
-  "n3": {
    "type": "object",
    "additionalProperties": false,
    "required": [
