@@ -211,11 +211,27 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
       <tr><td><b>Stunning</b></td><td>Knock back the foe it hits 10% of its own cooldown</td><td>Knock back 10, less its 5% whiff: 9.5</td><td>single-target abilities only (the designer's)</td></tr>
       <tr><td><b>Weakening</b></td><td>the foe it hits is Weak (15% less) for ¾ of a cooldown</td><td>Weak 15 at ¾ of the time, less its whiff: 10</td><td>not Weaken, Area Weaken</td></tr>
       <tr><td><b>Strengthening</b></td><td>another ally has Strength (15% more) for ¾ of a cooldown</td><td>Strength 15 at ¾ of the time, less its whiff: 10 (a plain ally and user)</td><td>not Empower, Inspire</td></tr>
-      <tr><td><b>Berserking</b></td><td>× (1 + 0.2 × the share of its own HP lost)</td><td>+10% averaged over a life lost at an even rate</td><td>not Berserk</td></tr>
-      <tr><td><b>Executioner</b></td><td>× (1 + 0.2 × the share of the target's HP lost)</td><td>+10% averaged over the target's life</td><td>not Execute</td></tr>
+      <tr><td><b>Berserking</b></td><td>× (1 + 0.22 × the share of its own HP lost)</td><td>+11% averaged over a life lost at an even rate, less its 10% whiff (the bonus comes late, so a short life or an early win loses it): 10</td><td>not Berserk</td></tr>
+      <tr><td><b>Executioner</b></td><td>× (1 + 0.22 × the share of the target's HP lost)</td><td>+11% averaged over the target's life, less its 10% whiff (its biggest hits land on a nearly dead foe, so more is overkill): 10</td><td>not Execute</td></tr>
       <tr><td><b>Element</b></td><td>its damage becomes Fire, Frost, Lightning or Dark; +10%</td><td>+10% damage; the family's Weak ×2 or Resist is on the card</td><td><b>almost always Magic</b>: it sets a Magic unit's element (point 108). A quest-wide element mod (Fire-touched) overrides it.</td></tr>
     </tbody>
   </table></div>
+  <h3>Passive mods: mercs only <span class="tag dec">the designer, point 109</span></h3>
+  <p>A passive mod adds an effect to the merc itself and does not touch its ability; never dealt to foes.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Mod</th><th>What it does</th><th>What +1 gives (mercs.md)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Strong</b></td><td>+1 STR</td><td>every STR skill works at +5% (Melee's damage among them)</td></tr>
+      <tr><td><b>Dexterous</b></td><td>+1 DEX</td><td>every DEX skill +5% (Ranged's damage among them)</td></tr>
+      <tr><td><b>Clever</b></td><td>+1 INT</td><td>every INT skill +5% (Magic's damage among them), and +1% to every non-combat skill</td></tr>
+      <tr><td><b>Charming</b></td><td>+1 CHA</td><td>every CHA skill +5% (Spirit's damage among them), and +1% quest gold</td></tr>
+      <tr><td><b>Hardy</b></td><td>+1 CON</td><td>every CON skill +5%, and +1% HP</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="rules">
+    <li class="open"><b>Does a passive mod take one of the merc's mod slots?</b> If it does, a merc's combat Effectiveness (R93, +10% a mod) falls when it rolls one, since +1 is about +5% to its class skill; if it is dealt on top, R93 stands. Claude's lean: on top, from its own small chance.</li>
+    <li class="pro"><b>Names</b> are Claude's (the designer's "strong/dexterous/..."): Clever, Charming and Hardy for INT, CHA and CON.</li>
+  </ul>
   <ul class="rules">
     <li class="dec"><b>Removed</b> (point 108): Charging, Focused, Splash, Finisher, Evasive, Accurate.</li>
     <li class="open"><b>Still out, for the designer:</b> Wounding (cannot heal: a counter, an item's job), Slayer (its worth depends on the elites and bosses), Warded (answers Thorns, now a quest mod), Slow Start (worth about 4).</li>
@@ -296,8 +312,8 @@ const AB = {
   puredot: { n: "Pure DoT", r: "20% a light hit, 80% damage over the next 3 s", p: [["now", 20, 20], ["DoT 89, whiffs 10%", 88.9, 80]], was: "DoT+" },
   slowpuredot: { n: "Slow Pure DoT", r: "slow cast: twice the cooldown and the hit; 20% a light hit, 80% over time; 5% more, as Heavy Attack", p: [["now", 21, 21], ["DoT 93, whiffs 10%", 93.3, 84]], was: "Slow DoT+" },
   areadot: { n: "Area DoT", r: "every foe, the Pure DoT split: a light hit and damage over the next 3 s", p: [["each foe: now (× 2)", 10, 20], ["each foe: DoT 44 (× 2), whiffs 10%", 44.4, 80]], was: "" },
-  execute: { n: "Execute", r: "harder the more hurt the foe it hits: × (1 + 0.9 × the share of its HP lost)", p: [["damage at the foe's full HP (× 1.45 averaged)", 70, 100]], was: "" },
-  berserk:   { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP (× 1.45 averaged)", 70, 100]], was: "Berserk" },
+  execute: { n: "Execute", r: "harder the more hurt the foe it hits: × (1 + 0.9 × the share of its HP lost)", p: [["damage at the foe's full HP 77 (× 1.45 averaged)", 77, 111.7], ["whiff 10%: its big hits overkill", "", -11.7]], was: "" },
+  berserk: { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP 77 (× 1.45 averaged)", 77, 111.7], ["whiff 10%: the bonus comes late", "", -11.7]], was: "Berserk" },
 };
 // Archetypes: ranks per rank 1-4 (S strong, w weak, - none).
 const CLS = [
