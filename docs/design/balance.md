@@ -668,7 +668,7 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** not on paper yet.
 - **Status:** accepted.
 
-**R91. Merc HP is balanced separately; merc damage comes from the ability's skill.** Neither is derived from the other.
+**R91. Merc damage comes from the ability's skill; merc HP = a multiplier × merc damage a second** (D-1103 point 86: "merc HP just put another multiplier from merc DPS to merc HP. eg 100x" "or 10x"; the multiplier, and whether it reads the damage before or after combat Effectiveness, are open).
 - Designer: "base DPS should be DERIVED from the skill that the ability is derived from, correct?" (D-1103 point 49); "merc hp i think should be balanced separately" (point 58).
 - **Reads:** the skill's level and attribute.
 - **Check:** not on paper yet.
@@ -704,6 +704,12 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Reads:** R42-R45 (the rewards); R95.
 - **Check:** not on paper yet.
 - **Status:** accepted; a +5% roll at the edge is left as it is (D-1103 point 84).
+
+**R97. Several mercs, foes and fights (the core balance's model):** the fight's budget = the foes' total HP = N × the one-merc budget (R90, R95), each of Z equal foes holds the budget ÷ Z; each foe's damage a second = k × the merc's HP ÷ T, with one fight k = (N + 1) ÷ (Z + 1). Over a quest's fights (HP carries, the survivors heal 15% of max HP between fights, a fallen merc stays out, D-0324) every fight deals the same share, and k falls to (one foe; Z foes × 2 ÷ (Z + 1)): N = 1: 1 / 0.575 / 0.433 at 1 / 2 / 3 fights; N = 2: 1.5 / 0.825 / 0.575; N = 3: 2 / 1 / 0.75. The boss fight's foes have twice the HP (20 s) and half the damage a second (k read with the fight's own T).
+- Designer: "ok its fine ish. -- "boss fight lasts 20s rather than 10" works like this: it doesnt hit as hard. each quest may have several battles, and you only heal 15% between fights. so youll have to adjust the budget to fit this. same here. these system is just in place for the CORE balance." (D-1103 point 85).
+- **Reads:** R89, R90, R95; the quest line (D-0324's 15%).
+- **Check:** not on paper yet (worked by stepping through each fall, Quest Play 5i).
+- **Status:** accepted for the core balance.
 
 ### Notes, not checked
 

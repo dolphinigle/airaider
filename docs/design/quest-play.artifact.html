@@ -367,7 +367,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="dec"><b>Left for later</b> (point 84): what makes the other quests unwinnable; the leeway's base (at the wipe edge easy's front merc takes 1.5 × u² of its HP); a +5% roll at the edge.</li>
   </ul>
 
-  <h3>5i · Several mercs, several foes, several fights <span class="tag pro">Claude's derivation</span></h3>
+  <h3>5i · Several mercs, several foes, several fights <span class="tag dec">for the core balance, point 85; balance.md R97</span></h3>
   <p>From R89, R90 and R95: N equal mercs (HP X, damage Y each), Z equal foes, the foes hit the front merc, a fallen merc is out, HP carries and a won fight heals 15% of max HP (D-0324), the balanced quest ends on the wipe edge. <b>The budget = the foes' total HP = N × the one-merc budget</b>, whatever Z: each foe's HP = the budget ÷ Z. What the shape changes is the foes' damage: <b>each foe's damage a second = k × X ÷ T</b>.</p>
   <div class="scroll">
     <table>
@@ -392,7 +392,8 @@ code { font-family: var(--mono); font-size: 12.5px; }
   </div>
   <p class="note">For Z foes, k scales by 2 ÷ (Z + 1) in every column. Worked by stepping through each fall (scratch script, no sim).</p>
   <ul class="rules">
-    <li class="open"><b>Needs the designer:</b> how a quest's damage is split between its fights (the table assumes each fight deals the same; the boss fight lasts 20 s, so equal damage a second would give it twice a normal fight's); merc HP X (R91) to turn k into numbers.</li>
+    <li class="dec"><b>Every fight of a quest deals the same share</b> (point 85: the boss "doesnt hit as hard"): the boss fight's foes have twice the HP (20 s) and half the damage a second. The system is the core balance's model.</li>
+    <li class="open"><b>Merc HP = a multiplier × merc damage a second</b> (point 86: 10× or 100×); the multiplier, and whether it reads the damage before or after combat Effectiveness, are with the designer.</li>
   </ul>
 
   <h3>5f · Then expand, one piece at a time</h3>
