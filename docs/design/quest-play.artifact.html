@@ -315,6 +315,33 @@ td .tag { margin-top: 4px; }
     <cite>The designer, 2026-11-22, verbatim</cite>
     <span>"ok next: designing what "levers" like defence, attack that enemies can have. first pls prpose, foir global i start with HP and DPS. dps i think is the best metric for this, and we are going to use this to balance merc skills too. oh yeah we might as well re-balance/re-do merc abilities while fixing this."</span>
   </blockquote>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim, on the levers</cite>
+    <span>"budgeting: pls postpone. we want to MATH this out, like how we balance the rest of the game. we do concepts first now. levers: hp, dps, tempo, damage type (probably as ability leans. this is a GOOD idea for battle items: for example, if it is known that  acertain quest deals FIRE damage, we can add potion that reduce fire damage). timing is mod only yea. reach is "incorrect" i think, reach should be TARGETING instead, eg target weakest enemy, etc. this is to allow TAUNT as a "battle item" or "mod", another "counter". condition is unclear if its archetype only or mod/battle item only, we'll have to see in content later. i think u want a PRINCIPLE to dettmienr if something is global, archetype only, or mod only, pls propose this principle first."</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="dec"><b>Pricing is postponed: it is worked out in the math later,</b> as the rest of the game is balanced. Concepts first. The "priced as" column is a note for that math, not a ruling.</li>
+    <li class="dec"><b>Global levers: HP, DPS, tempo, damage type.</b> Damage type probably as ability leans.</li>
+    <li class="des"><b>Typed foe damage opens battle items:</b> a quest known to deal Fire damage can be answered by a potion that cuts Fire damage. (A foe's hit is untyped today.)</li>
+    <li class="dec"><b>Timing is mod only.</b></li>
+    <li class="dec"><b>Reach becomes Targeting:</b> whom an ability hits (the front, the weakest, every foe …). Targeting can then be countered: Taunt as a battle item or a mod.</li>
+    <li class="open"><b>Condition:</b> archetype only, or mod and battle item only, is settled with the content.</li>
+  </ul>
+
+  <h3>The principle: global, archetype only, or mod <span class="tag pro">proposal</span></h3>
+  <p>One question for each lever, asked in order. The first yes places it.</p>
+  <ol class="rules">
+    <li class="pro"><b>Does every unit need a value of it to fight at all? → Global.</b> The core reads it for every unit, mercs and foes alike: HP, DPS, tempo, damage type, rank. A unit cannot lack it; archetypes and mods only move its value (a tank's HP up, a Quick mod's tempo).</li>
+    <li class="pro"><b>Does it give the unit a job for its side, or against the other side's shape? → Archetype only.</b> It acts on other units or on the line: healing allies, speeding allies, shielding or taunting for others, summoning, targeting other than the front. It is what you would name the archetype by. If any unit could roll it, the card would stop telling the player what is coming, and the archetype would stop meaning anything.</li>
+    <li class="pro"><b>Does it make the unit better at its own job, or patch one of its weaknesses? → Mod.</b> It acts on the unit itself and fits any archetype: more damage, crit, speed, a damage cut, dodge, a sure hit, a timing curve, a condition bonus. It rolls with the mod count, so a geared, trained unit pays off.</li>
+  </ol>
+  <ul class="rules">
+    <li class="pro"><b>Tier is a separate dial, not a fourth box.</b> Anything that alone can decide a fight (rising after going down, splitting, summoning, a big damage cut) appears only from elite up, whatever its box.</li>
+    <li class="pro"><b>Every lever a foe can have has an answer the player can bring:</b> a battle item, or a merc mod or ability that counters it (Taunt against targeting, a Fire potion against Fire damage, a poison against a battle mod). The quest card shows what is coming, so the pack is a choice.</li>
+    <li class="pro"><b>Mercs and foes use the same principle:</b> a merc's combat skill gives it an archetype's job, its star gives its mods. The merc abilities redo follows it.</li>
+    <li class="pro"><b>Battle mods sit beside it:</b> a buff to the whole enemy side (Ambush), or a guarantee that an archetype spawns. They are the quest's, not a unit's.</li>
+  </ul>
+  <h3>The earlier proposal, to be redone by the principle</h3>
   <ul class="rules">
     <li class="dec"><b>Two global levers: HP and DPS.</b> HP is defence. DPS (damage a second) is the measure everything is balanced by, foes and merc abilities alike.</li>
     <li class="des"><b>The merc abilities are redone and rebalanced with the same levers.</b></li>
@@ -323,7 +350,7 @@ td .tag { margin-top: 4px; }
   </ul>
   <div class="scroll">
     <table>
-      <thead><tr><th>Lever</th><th>What it is</th><th>Priced as</th><th>Everything built that uses it</th><th>Comes as <span class="tag pro">proposal</span></th></tr></thead>
+      <thead><tr><th>Lever</th><th>What it is</th><th>Priced as (for the math, later)</th><th>Everything built that uses it</th><th>Comes as <span class="tag pro">proposal, redo by the principle</span></th></tr></thead>
       <tbody>
         <tr><td colspan="5"><b>Global (every unit)</b></td></tr>
         <tr><td>HP</td><td>How much damage downs it (defence)</td><td>HP</td><td>merc level and CON; foe table; Padded jack +25%; the Swarm's Guardian 2–12×</td><td><span class="v good">built in</span><br><span class="note"></span></td></tr>
@@ -331,9 +358,9 @@ td .tag { margin-top: 4px; }
         <tr><td colspan="5"><b>The shape of the DPS (how it plays, not what it is worth)</b></td></tr>
         <tr><td>Tempo</td><td>Many small hits or few big ones for the same DPS</td><td>none</td><td>Quick Strikes, Quick Shots, Quick Blasts, Heavy Shot; Quick, Heavy; Tall; Frenzied ×2 (with its DPS)</td><td><span class="v good">built in</span> <span class="v good">random, any tier</span><br><span class="note">the ability sets it; Quick, Heavy roll as mods</span></td></tr>
         <tr><td>Damage type</td><td>Physical, Spirit, Fire, Frost, Lightning, Dark</td><td>none: the matchup (Weak ×2, Resist)</td><td>class types; to X; Magic's element; the family's Weak and Resist; bombs' elements</td><td><span class="v good">built in</span> <span class="v good">random, any tier</span><br><span class="note">the class or ability; to X rolls as a mod</span></td></tr>
-        <tr><td>Timing <span class="tag pro">added</span></td><td>DPS that changes over the fight: an opening, a ramp, a late surge</td><td>DPS over the fight's length</td><td>Charging, Slow Start; Ambush (squad at half speed early); the clock (foe hits grow from 30 s); the first attack at ⅔ cooldown</td><td><span class="v mixed">mod only</span> <span class="v mixed">battle mod</span><br><span class="note">Charging, Slow Start as mods; Ambush as a battle mod</span></td></tr>
+        <tr><td>Timing <span class="tag dec">mod only</span></td><td>DPS that changes over the fight: an opening, a ramp, a late surge</td><td>DPS over the fight's length</td><td>Charging, Slow Start; Ambush (squad at half speed early); the clock (foe hits grow from 30 s); the first attack at ⅔ cooldown</td><td><span class="v mixed">mod only</span> <span class="v mixed">battle mod</span><br><span class="note">Charging, Slow Start as mods; Ambush as a battle mod</span></td></tr>
         <tr><td colspan="5"><b>Ability levers (each priced as eHP or eDPS)</b></td></tr>
-        <tr><td>Reach</td><td>Whom it hits: the front, the next too, the front two, every foe, the weakest</td><td>DPS × the targets it reaches</td><td>Cleaving Strike, Cleaving; Double Shot; Blast and Magic's every-foe hit; Finishing Shot; Bombs and Explosion (every foe); Arcana (the most HP)</td><td><span class="v mixed">archetype only</span> <span class="v good">random, any tier</span><br><span class="note">the ability; Cleaving rolls as a mod</span></td></tr>
+        <tr><td>Targeting <span class="tag dec">was Reach</span></td><td>Whom it hits: the front (the default), the next too, the front two, every foe, the weakest, the most HP. Countered by Taunt</td><td>DPS × the targets it reaches</td><td>Cleaving Strike, Cleaving; Double Shot; Blast and Magic's every-foe hit; Finishing Shot; Bombs and Explosion (every foe); Arcana (the most HP)</td><td><span class="v mixed">archetype only</span> <span class="v good">random, any tier</span><br><span class="note">the ability; Cleaving rolls as a mod</span></td></tr>
         <tr><td>Condition <span class="tag pro">added</span></td><td>More effect while something holds</td><td>DPS or eHP × how often it holds</td><td>Focused (a lone foe), Slayer (bosses), Furious Strike (its own HP lost); Healing draught (below 50%)</td><td><span class="v mixed">archetype only</span> <span class="v good">random, any tier</span><br><span class="note">Focused, Slayer roll as mods; Furious Strike</span></td></tr>
         <tr><td>Damage cut</td><td>Takes a share less from each hit, of every type or one type</td><td>eHP = HP ÷ (1 − cut)</td><td>Guarded Strike, Guarded; Ironclad; Ethereal (Physical only); Resist</td><td><span class="v mixed">archetype only</span> <span class="v good">random, any tier</span> <span class="v issue">high tiers only</span><br><span class="note">Guarded Strike; Guarded rolls; Ironclad-size cuts only elite and boss</span></td></tr>
         <tr><td>Dodge</td><td>A chance a hit misses it</td><td>eHP = HP ÷ (1 − dodge)</td><td>the Evasive mod, Short (mercs)</td><td><span class="v mixed">mod only</span><br><span class="note">only the Evasive mod (and a trait)</span></td></tr>
@@ -519,12 +546,13 @@ td .tag { margin-top: 4px; }
 <section id="pricing">
   <div class="sec-head">
     <span class="eyebrow">Step 3 · after the content, before the presentation</span>
-    <h2>Pricing <span class="tag dec">designer</span></h2>
+    <h2>Pricing <span class="tag dec">postponed: math later</span></h2>
   </div>
   <blockquote>
     <cite>The designer, 2026-11-22, verbatim</cite>
     <span>"pricing is a step after 91) and before (2), pls add" · "or rather, its after (2) and before (3)"</span>
   </blockquote>
+  <p class="note">The designer: "budgeting: pls postpone. we want to MATH this out, like how we balance the rest of the game. we do concepts first now."</p>
   <p>How much each part of a fight is worth, so the quest's enemy budget buys a fair line whatever it holds. It comes after the content and before the presentation: once the archetypes, versions and mods are written, each is priced.</p>
   <ul class="rules">
     <li class="pro"><b>A foe's price:</b> its HP × its hit × a factor for its rank, plus its mods' worth. A foe behind a tank lives longer, so it deals more and costs more. HP and hits count together: threat counted only by damage under-prices tanks (the findings).</li>
