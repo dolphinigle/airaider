@@ -280,7 +280,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <h3>5a · The goal, read from the Core Balancing Table <span class="tag dec">derived</span></h3>
   <div class="scroll">
     <table>
-      <thead><tr><th>Difficulty</th><th>Fights + checks</th><th>Balanced pack</th><th>Quest mods</th><th>Win odds with the pack</th></tr></thead>
+      <thead><tr><th>Difficulty</th><th>Fights + checks</th><th>Balanced pack</th><th>Quest mods</th><th>Quests winnable with the pack</th></tr></thead>
       <tbody>
         <tr><td><b>Easy</b></td><td class="num">1 (the boss) + 1</td><td>none</td><td>1 at 1★</td><td class="num">~95%</td></tr>
         <tr><td><b>Medium</b></td><td class="num">2 + 2</td><td>one T1 a merc</td><td>1 at 1-1½★</td><td class="num">~80%</td></tr>
@@ -296,8 +296,8 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ol class="rules">
     <li class="pro"><b>How long each foe lives:</b> foe <i>i</i> dies once the merc has cut through its HP and the HP of every foe in front of it: t<sub>i</sub> = (h<sub>1</sub> + … + h<sub>i</sub>) ÷ Y.</li>
     <li class="pro"><b>What the merc takes:</b> each foe hits for as long as it lives, so the damage taken = d<sub>1</sub>t<sub>1</sub> + d<sub>2</sub>t<sub>2</sub> + … + d<sub>Z</sub>t<sub>Z</sub>.</li>
-    <li class="pro"><b>The damage the foes deal, in HP:</b> D = Σ (a foe's damage a second × the seconds it lives). A foe behind others deals more for the same damage a second: it lives longer. <i>What the foe budget is, is not decided yet</i> (point 62).</li>
-    <li class="pro"><b>Who wins:</b> the merc wins if D &lt; X, and ends with X − D HP. How a margin X ÷ D turns into odds (luck) is open.</li>
+    <li class="pro"><b>The damage the foes deal, in HP:</b> D = Σ (a foe's damage a second × the seconds it lives). A foe behind others deals more for the same damage a second: it lives longer. The foe budget: 5h.</li>
+    <li class="pro"><b>Who wins:</b> the merc wins if D &lt; X, and ends with X − D HP. No luck is budgeted: a quest is winnable or it is not (point 82, 5h).</li>
     <li class="pro"><b>Splitting it among Z equal foes:</b> the fight's expected length T sets HP against damage (the designer, point 57: <b>10 s a normal fight, 20 s a boss fight</b>). The merc must cut through all the foes' HP in T, so the foes' total HP = T × Y and <b>each foe's HP = T × Y ÷ Z</b>. Foe <i>i</i> lives i × T ÷ Z, so D = d × T × (Z + 1) ÷ 2, and <b>each foe's damage a second = 2D ÷ (T × (Z + 1))</b> for the damage D they are to deal. A foe's HP : damage is derived from these, never set.</li>
     <li class="pro"><b>What the count does:</b> for the same damage dealt, more foes each hit softer but hit harder together, since the front ones die early and stop hitting.</li>
     <li class="pro"><b>The link between merc damage and merc HP is healing</b> (point 59). A merc healing h a second over the fight adds h × T to its HP. At the edge of the win the merc takes exactly X; giving up ΔY of damage for h of healing keeps it there when X × ΔY = h × the foes' HP = h × T × Y: <b>1 damage a second = X ÷ (T × Y) healing a second</b>, that is, the merc's HP ÷ the foes' total HP. The designer's definition (point 60): a merc that wins with exactly 1 HP left at full damage still ends on exactly 1 HP when it trades damage for healing at this rate, the fight only dragging out. Check, 100 HP, 10 a second, one foe of 100 HP hitting 10 a second: at full damage the fight lasts 10 s and deals 100. Trading 2 damage for 2 healing: 8 a second, 12.5 s, 125 taken, 25 healed, 100 net. With 100 HP, 10 a second and 10 s, that is 1 : 1, D-0306's "a heal counts like damage". Healing is capped at the damage the merc takes; past that it is wasted. A damage cut or a block counts as healing. Since merc HP is balanced separately, the rate follows from it.</li>
@@ -340,6 +340,31 @@ code { font-family: var(--mono); font-size: 12.5px; }
       </tbody>
     </table>
   </div>
+
+  <h3>5h · The foe budget, one foe against one merc <span class="tag dec">designer, points 82-83; balance.md R94-R96</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>Merc damage a second = base WP × 5 × (1 + combat Effectiveness)</b>, and every HP and damage number is a whole number (R94).</li>
+    <li class="dec"><b>The odds are a share of quests, not luck:</b> medium's 80% means 80% of medium quests are winnable with the balanced pack (won for sure) and 20% are not. No luck is budgeted (R95).</li>
+    <li class="dec"><b>The foe hits the front merc;</b> a wipe loses; a fallen merc is out with an injury, and a balanced fight may cost one. <b>Easy's budget × a random leeway, 0.8 to 1.0,</b> against the injury.</li>
+    <li class="dec"><b>The budget = the balanced foe's HP,</b> an engine number the player never sees. Archetypes turn a budget into HP and damage by their own multipliers, mods spend it, and since their effects multiply, the budget is spent multiplicatively.</li>
+    <li class="dec"><b>The budget drives the reward</b> (R96): the engine rolls the quest, then its budget; the enemy generator builds the foes from it; the reward is a function of the budget that keeps the Core Balancing Table's rewards. The rolled variance moves the foes about ±5% too.</li>
+  </ul>
+  <div class="scroll">
+    <table>
+      <thead><tr><th class="num">Lv</th><th class="num">Easy</th><th class="num">Medium</th><th class="num">Hard</th><th class="num">Nightmare</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1</td><td class="num">53</td><td class="num">58</td><td class="num">63</td><td class="num">68</td></tr>
+        <tr><td class="num">6</td><td class="num">192</td><td class="num">211</td><td class="num">230</td><td class="num">249</td></tr>
+        <tr><td class="num">11</td><td class="num">368</td><td class="num">404</td><td class="num">441</td><td class="num">478</td></tr>
+        <tr><td class="num">16</td><td class="num">627</td><td class="num">690</td><td class="num">752</td><td class="num">815</td></tr>
+        <tr><td class="num">21</td><td class="num">950</td><td class="num">1045</td><td class="num">1140</td><td class="num">1235</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The balanced foe's HP, one merc, a normal fight: 10 s × the merc's damage a second (R90, R94). A boss fight doubles it; a squad of N mercs multiplies it by N (R90 counts the squad's damage).</p>
+  <ul class="rules">
+    <li class="open"><b>Open (Claude's derivations, to the designer):</b> the balanced fight is the wipe edge, the only point without luck; what makes a difficulty's other quests not winnable; the leeway's base (at the wipe edge a squad of 2's front merc takes 1.5 × its HP, so a leeway u on the budget leaves 1.5 × u², and no injury needs u ≤ 0.82); how ±5% sits with the edge.</li>
+  </ul>
 
   <h3>5f · Then expand, one piece at a time</h3>
   <ul class="rules">

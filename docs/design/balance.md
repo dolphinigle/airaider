@@ -650,13 +650,13 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 
 The fight's budget is designed from the fundamentals up (D-1103 points 46-61; the key page is Quest Play, claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka, source `docs/design/quest-play.artifact.html`). The engine's combat numbers were never decided and are no input (D-1103 point 52: the class rows' %/s and cooldowns, the moves' numbers, the foe table and scales, the enemy budgets, the squad-size factor, the mod threats, the boss share, the mods' star values, the estimate's calibration, the 1.2 a level). Pen and paper; the combat paper is not built yet.
 
-**R88. A fight's goal is R42's odds, the same at every level;** fights a quest: easy 1, medium 2, hard 2 or 3 at random (each length priced apart), nightmare 3; every card at the squad's level (no level offset); the squad is R9's (4 only in special events).
+**R88. A fight's goal is R42's share of winnable quests, the same at every level** (a winnable quest is won for sure, the rest are not; no luck, R95); fights a quest: easy 1, medium 2, hard 2 or 3 at random (each length priced apart), nightmare 3; every card at the squad's level (no level offset); the squad is R9's (4 only in special events).
 - Designer: "the iwn odds have nothing to do with the "weekly at" level, correct? for example, at level 10 and at level 20 the win odds for medium should still be 80%" (D-1103 point 47); "number of combats in quests: easy = 1, medium = 2, hard = 2/3 (random), nightmare = 3" (point 49); "squad of 3: pls ust follow existing design. - drop level offset." (point 51).
 - **Reads:** `QUEST` (R42); the squad (R9).
 - **Check:** not on paper yet (the combat paper).
 - **Status:** accepted; the engine still deals hard 2 fights and the level offsets.
 
-**R89. The fight's relationships, one merc against Z foes:** foe i (from the front) lives tᵢ = (h₁ + … + hᵢ) ÷ Y; the merc takes D = Σ dᵢ × tᵢ, the damage the foes deal before they fall; it wins if D < X, ending on X − D. What the foe budget is, and how a margin becomes odds, are not decided (D-1103 point 62).
+**R89. The fight's relationships, one merc against Z foes:** foe i (from the front) lives tᵢ = (h₁ + … + hᵢ) ÷ Y; the merc takes D = Σ dᵢ × tᵢ, the damage the foes deal before they fall; it wins if D < X, ending on X − D. The foe budget is R95; no margin becomes odds, since no luck is budgeted (D-1103 point 82).
 - Designer: "come back to the definition of merc HP, merc DPS, enemy HP, enemy DPS< enemy count. pls math out, say we have ONE merc, with X HP, and Y DPS. if we want to have Z enemies, how to allocate HP and DPSes to them?" (D-1103 point 56); "no foe budget isnt decided yet??? didnt we just started from understanding the relationship between merc hp, enemy, merc dps, and enemy dps???" (point 62).
 - **Reads:** the merc's HP and damage; the foes' HP, damage and order.
 - **Check:** not on paper yet.
@@ -685,6 +685,24 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Reads:** R72's anchors; the mod count table by star; the star cap; the difficulty.
 - **Check:** not on paper yet (the combat paper).
 - **Status:** accepted; at each difficulty's own tier: easy 5-9.5%, medium 34.7% (Lv 11), hard 77% (Lv 16), nightmare 124.5% (Lv 21).
+
+**R94. A merc's damage a second = its base WP × 5 × (1 + its combat Effectiveness, R93); every HP and damage number is a whole number.** So a Lv 1 merc deals 5.25 a second at easy, a Lv 21 merc 95 to 123.5.
+- Designer: "damage numbers / hp etc are NOT FLOATING and are ALL INTEGERS, so make sure it is sufficient for that." and "ok put multiplier as 5 then for wp -> dps." (D-1103 point 82).
+- **Reads:** R2's base WP; R93.
+- **Check:** not on paper yet. Whole numbers show one +10% ability mod on a hit only when a Lv 1 hit is at least 10, so at ×5 a hit every 2 s or slower (Claude's derivation; the hit timing waits for the combat rework).
+- **Status:** accepted.
+
+**R95. The foe budget = the balanced foe's HP, an engine number; a winnable quest is a sure win at the edge, no luck budgeted; the foe hits the front merc, a wipe loses; easy's budget × a random leeway 0.8 to 1.0.** R42's share is the share of a difficulty's quests winnable with the balanced pack; the rest are not winnable. A fallen merc is out with an injury (the quest line as built), and a balanced fight may cost one. Archetypes later turn a budget into HP and damage by their own multipliers, and mods spend it; their effects multiply, so the budget is spent multiplicatively.
+- Designer: "budget multiplier doesnt really matter tbh, its NOT VISIBLE to the player." and "(2) sure." (the budget = the balanced foe's HP, Claude's pick); "the "80% odd" is incorrect. it means that 80% of that quests have 100% chance, the other 20% has 0% chance … so luck thing should not be budgeted."; "the effects on this enemy mods etc are MULTIPLICATIVE with each other, so budget also consumed multiplicatively this way."; "yes use foe hitting front merc by default. the consequence is fine. for EASY, we want to give a "leeway" multiplier … a random number from 0.8 to 1.0" (D-1103 point 82).
+- **Reads:** R89-R94; the squad (R9); the quest line (HP carries between fights, a won fight heals 15%).
+- **Check:** not on paper yet. Claude's derivations, open to the designer: the balanced fight is the wipe edge (the squad's last merc ends on 0 after the quest's fights), the only point without luck; what makes the other quests not winnable is not decided.
+- **Status:** accepted as ruled; the edge and the leeway's base are open.
+
+**R96. The budget drives the reward:** the engine rolls the quest (difficulty, level, …), then its budget; the enemy generator builds the foes from the budget; the reward is a function of the budget that keeps the Core Balancing Table's rewards. The rolled variance moves the foes' strength a little (about ±5%) as well as the reward.
+- Designer: "reward should be a function of the budget. … the variance should also vary the enemy strength, not just the rweard. just a little, e.g., +- 5%" (D-1103 point 83).
+- **Reads:** R42-R45 (the rewards); R95.
+- **Check:** not on paper yet.
+- **Status:** accepted; how ±5% sits with the edge (R95) is open.
 
 ### Notes, not checked
 
