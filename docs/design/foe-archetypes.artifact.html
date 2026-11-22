@@ -122,7 +122,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <li class="pro"><b>Magic's "hits every foe" moves from the class to the abilities</b> (rebuilt on the designer's "rebuild it", point 90). Magic is typed, elemental damage; an Area Damage Wizard's or Hexer's ability hits the whole squad, an Single Target Wizard's one target, a Frontline Mage's the front. The mercs' Magic class follows (one system).</li>
   </ul>
   <div class="flow">
-    <div><span class="k">1 · count</span><b>How many foes</b><span>About 2 to 4 by difficulty; a spawn mod moves it (Swarm 5 minions, Single target 1).</span></div>
+    <div><span class="k">1 · count</span><b>How many foes</b><span>About 2 to 4 by difficulty; no mod moves it (Swarm and Single target removed, point 132).</span></div>
     <div><span class="k">2 · fill</span><b>Who stands where</b><span>Guaranteed foes first, in their strongest rank; then each empty rank, front to back, drawn by rank want (strong 3, weak 1) × the family's weight.</span></div>
     <div><span class="k">3 · scale</span><b>To the budget</b><span>The whole line is scaled by one number until it sits on the wipe edge (R95, R97), its threat the R89 sum. No archetype has a budget of its own.</span></div>
   </div>
@@ -140,7 +140,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <table>
       <thead><tr><th>Version</th><th>What it is</th><th>Its size</th><th>Status</th></tr></thead>
       <tbody>
-        <tr><td><b>Minion</b></td><td>Any archetype as a small body: the Swarm mod's five, a spawn's adds. A big single hit is mostly wasted on one; area and cleave clear them.</td><td>HP and damage × about ⅓ of its archetype</td><td><span class="tag dec">version, point 90</span> <span class="tag pro">size Claude's</span></td></tr>
+        <tr><td><b>Minion</b></td><td>Any archetype as a small body: a spawn's adds. A big single hit is mostly wasted on one; area and cleave clear them.</td><td>HP and damage × about ⅓ of its archetype</td><td><span class="tag dec">version, point 90</span> <span class="tag pro">size Claude's</span></td></tr>
         <tr><td><b>Normal</b></td><td>The archetype as written, at the quest's rarity.</td><td>× 1</td><td><span class="tag dec">decided</span></td></tr>
         <tr><td><b>Elite</b></td><td>One rarity step up; always carries an enemy mod.</td><td>takes more of the same budget, so the foes beside it are smaller</td><td><span class="tag dec">decided</span></td></tr>
         <tr><td><b>Boss</b></td><td>A souped-up archetype, two rarity steps up; always the +HP size mod; carries the quest's mods. A hard or nightmare fight may hold several.</td><td>bigger by its enemy mods; the boss fight lasts 20 s and hits no harder (R97)</td><td><span class="tag dec">decided</span></td></tr>

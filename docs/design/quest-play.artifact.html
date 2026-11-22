@@ -133,7 +133,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
         <tr><td><b>Ability</b></td><td>What a unit uses in a fight: its one attack and that attack's rule (combat.md and the code call it a "move")</td><td>Cleaving Strike, Heavy Shot, Mending Strike</td></tr>
         <tr><td><b>Ability mod</b></td><td>A modifier on a unit's ability, by the small 10% rule. The same pool for mercs and foes; on a foe it is flavour</td><td>Potent, Keen, Quick</td></tr>
         <tr><td><b>Enemy mod</b></td><td>A mod on a foe that makes it stronger, with stars; some are set by a quest mod</td><td>+HP ("Tough"), Thorns on an elite</td></tr>
-        <tr><td><b>Quest mod</b> (was battle mod)</td><td>A trait of the quest, shown on the card: side-wide or spawn</td><td>Ambush, Thorns on the elites, Swarm</td></tr>
+        <tr><td><b>Quest mod</b> (was battle mod)</td><td>A trait of the quest, shown on the card: side-wide or spawn</td><td>Ambush, Thorns on the elites, Field medic</td></tr>
         <tr><td><b>Archetype</b></td><td>A foe's role under a class (a class holds many)</td><td>Tank and Bruiser (Melee), Sniper (Ranged)</td></tr>
         <tr><td><b>Version</b></td><td>Normal, elite or boss</td><td></td></tr>
         <tr><td><b>Battle rank</b></td><td>A place in the line, rank 1 the front</td><td></td></tr>
@@ -201,7 +201,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <table>
       <thead><tr><th>Kind</th><th>What it is</th><th>Its job</th><th>Size</th><th>Examples</th></tr></thead>
       <tbody>
-        <tr><td><b>1. Quest mod</b></td><td>The quest's trait, on the card, in two forms. <b>Side-wide:</b> an effect on the enemy side, with who has it (every foe, the elites and bosses, or a rank). <b>Spawn:</b> who is in the line (a guaranteed archetype, or the count)</td><td>the challenge the player reads and packs for</td><td>starred by difficulty, as today</td><td>Ambush; Fire-touched; Thorns on the elites and bosses; Sniper nest, Field medic, Shield line; Swarm, Single target</td></tr>
+        <tr><td><b>1. Quest mod</b></td><td>The quest's trait, on the card, in two forms. <b>Side-wide:</b> an effect on the enemy side, with who has it (every foe, the elites and bosses, or a rank). <b>Spawn:</b> who is in the line (a guaranteed archetype)</td><td>the challenge the player reads and packs for</td><td>no stars: a counter mod has a fixed effect (Enemy Mods, R99)</td><td>Ambush; Fire-touched; Thorns on the elites and bosses; Sniper nest, Field medic, Shield line</td></tr>
         <tr><td><b>2. Enemy mod</b></td><td>A mod on a foe</td><td>strength: what makes a foe, an elite or a boss stronger</td><td>starred: +HP 20% at 1★ to 200% at 5★</td><td>+HP; Thorns or Regenerating when a quest mod sets it</td></tr>
         <tr><td><b>3. Ability mod</b></td><td>A mod on a unit's ability, the same pool for mercs and foes</td><td>a merc's build; a foe's flavour</td><td>the small rule, about 10% each</td><td>Potent, Keen, Quick, Guarded, Slayer</td></tr>
       </tbody>
@@ -216,7 +216,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
 
   <h3>The line: count first, then fill <span class="tag dec">designer, points 30, 41</span></h3>
   <ol class="rules">
-    <li class="dec"><b>The count:</b> by difficulty, about 2 to 4. A spawn mod moves it (Swarm 5, Single target 1).</li>
+    <li class="dec"><b>The count:</b> by difficulty, about 2 to 4. Swarm and Single target are removed (point 132), so no mod moves it.</li>
     <li class="dec"><b>The guaranteed foes first,</b> each in its strongest rank: the boss or bosses, and a spawn's archetype.</li>
     <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1, none 0) × its family's weight.</li>
     <li class="dec"><b>Each foe's version, then its mods.</b></li>
@@ -267,7 +267,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
       </tbody>
     </table>
   </div>
-  <p class="note">The shape of a fight (the count, Swarm, Single target, the versions, guaranteed archetypes) is the fill's, not a unit lever. Checked against everything built (point 33).</p>
+  <p class="note">The shape of a fight (the count, the versions, guaranteed archetypes) is the fill's, not a unit lever. Checked against everything built (point 33).</p>
 </section>
 
 <section id="pricing">
