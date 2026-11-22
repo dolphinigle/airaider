@@ -298,51 +298,52 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <ol class="rules">
     <li class="pro"><b>A side's worth = its total HP × its total damage a second × its count factor.</b> The count factor is c(k) = (k + 1) ÷ 2k: a side loses its units one at a time, so its damage falls as it fights. A lone unit keeps all of it (c = 1); two keep ¾ on average, three ⅔, four ⅝. (Lanchester's square law, for units that fall one by one.)</li>
     <li class="pro"><b>The ratio R = the squad's worth ÷ the foes'.</b> At R = 1 the fight is even.</li>
+    <li class="pro"><b>Strength, in WP:</b> a unit's strength is √(its HP × its damage a second ÷ 1,000), and a side's strength is its units' strengths added up (the square law: strength adds, worth is strength squared). A merc's strength is its WP (step 8), so <b>a foe budget of 100 means foes as strong as 100 WP of mercs: an even, 50% fight for a squad of 100 WP</b> of the same count. The count factor is the one correction: more foes than mercs need a little less strength each to match, fewer need more (strength × √(c(m) ÷ c(n)) when the counts differ).</li>
     <li class="pro"><b>The odds: p = Φ(ln R ÷ σ),</b> where σ is the fight's luck (the foes' form and the crits). With σ = 0.3, an even fight wins 50% and a side 35% stronger 84%.</li>
     <li class="pro"><b>HP carried:</b> a won fight costs about 1 ÷ R of the HP the squad came in with, and heals 15% after (D-0324). The next fight's R is the squad's worth at the HP it has left.</li>
-    <li class="pro"><b>The budget: the foes' worth = the squad's worth ÷ the R that meets the goal over the quest's fights.</b> Solved: easy 1.64; medium 2.00; hard 1.90 over 2 fights, 2.45 over 3; nightmare 2.38 a fight. <b>How:</b> one fight inverts step 3, R = e<sup>σ × Φ⁻¹(p)</sup> (easy: e<sup>0.3 × 1.645</sup> = 1.64). Several fights: the quest's odds are the fights' odds multiplied, each fight at R × the HP share the squad brings in (step 4), and R is the one number that makes the product the goal. Medium at R = 2.00: fight 1 Φ(ln 2 ÷ 0.3) = 99%, the squad leaves with 1 − ½ + 0.15 = 65%; fight 2 at 2 × 0.65 = 1.30, Φ(ln 1.3 ÷ 0.3) = 81%; 99% × 81% = 80%.</li>
+    <li class="pro"><b>The budget: the foes' worth = the squad's worth ÷ the R that meets the goal over the quest's fights.</b> Solved: easy 1.64; medium 2.00; hard 1.90 over 2 fights, 2.45 over 3; nightmare 2.38 a fight. <b>How:</b> one fight inverts step 4, R = e<sup>σ × Φ⁻¹(p)</sup> (easy: e<sup>0.3 × 1.645</sup> = 1.64). Several fights: the quest's odds are the fights' odds multiplied, each fight at R × the HP share the squad brings in (step 5), and R is the one number that makes the product the goal. Medium at R = 2.00: fight 1 Φ(ln 2 ÷ 0.3) = 99%, the squad leaves with 1 − ½ + 0.15 = 65%; fight 2 at 2 × 0.65 = 1.30, Φ(ln 1.3 ÷ 0.3) = 81%; 99% × 81% = 80%.</li>
     <li class="pro"><b>The split.</b> The fight's length T splits the budget into HP and damage: the foes' total HP = T × the squad's damage a second, and their total damage = the budget ÷ (their total HP × c(m)). The count shares the totals evenly. More foes on the same budget: each is smaller, and together they deal more, since they lose it sooner.</li>
-    <li class="pro"><b>Growth, from the Core Balancing Table:</b> a merc's worth in a fight (HP × damage) is its base WP, R2's 1 + 0.5 a level, the same number that prices it at work. HP and damage each grow as its square root, so the fight's length and a merc's HP against its damage hold at every level. The row's Effectiveness (stars' mods, relics, gear, items) comes in with the expansion, as the fight's own Effectiveness. This replaces the 1.2 a level (point 53).</li>
+    <li class="pro"><b>Growth, from the Core Balancing Table:</b> a merc's strength in a fight is its base WP, R2's 1 + 0.5 a level, the same number that prices it at work. So its HP and its damage each grow with its WP (HP = 100 × WP, damage = 10 × WP a second), its HP × damage with WP², and twice the WP fights twice as strong, whether as two mercs or one better one. The fight's length and a merc's HP against its damage hold at every level. The row's Effectiveness (stars' mods, relics, gear, items) comes in with the expansion. This replaces the 1.2 a level (point 53).</li>
   </ol>
   <div class="scroll">
     <table>
-      <thead><tr><th>Level</th><th class="num">Base WP (R2)</th><th class="num">Merc HP</th><th class="num">Merc damage a second</th><th class="num">One level up is worth</th></tr></thead>
+      <thead><tr><th>Level</th><th class="num">Base WP (R2) = strength</th><th class="num">Merc HP</th><th class="num">Merc damage a second</th><th class="num">One level up is</th></tr></thead>
       <tbody>
-        <tr><td class="num">1</td><td class="num">1</td><td class="num">100</td><td class="num">10.0</td><td class="num">× 1.50</td></tr>
-        <tr><td class="num">6</td><td class="num">3.5</td><td class="num">187</td><td class="num">18.7</td><td class="num">× 1.14</td></tr>
-        <tr><td class="num">11</td><td class="num">6</td><td class="num">245</td><td class="num">24.5</td><td class="num">× 1.08</td></tr>
-        <tr><td class="num">16</td><td class="num">8.5</td><td class="num">292</td><td class="num">29.2</td><td class="num">× 1.06</td></tr>
-        <tr><td class="num">21</td><td class="num">11</td><td class="num">332</td><td class="num">33.2</td><td class="num">× 1.05</td></tr>
+        <tr><td class="num">1</td><td class="num">1</td><td class="num">100</td><td class="num">10</td><td class="num">× 1.50 as strong</td></tr>
+        <tr><td class="num">6</td><td class="num">3.5</td><td class="num">350</td><td class="num">35</td><td class="num">× 1.14 as strong</td></tr>
+        <tr><td class="num">11</td><td class="num">6</td><td class="num">600</td><td class="num">60</td><td class="num">× 1.08 as strong</td></tr>
+        <tr><td class="num">16</td><td class="num">8.5</td><td class="num">850</td><td class="num">85</td><td class="num">× 1.06 as strong</td></tr>
+        <tr><td class="num">21</td><td class="num">11</td><td class="num">1,100</td><td class="num">110</td><td class="num">× 1.05 as strong</td></tr>
       </tbody>
     </table>
   </div>
 
   <h3>5d · The budget formula <span class="tag pro">Claude</span></h3>
-  <p>A merc's HP × damage is 100 × 10 × its base WP, so a squad of <i>n</i> equal mercs is worth 1,000 × WP × <i>n</i>² × c(<i>n</i>) = 1,000 × WP × <i>n</i>(<i>n</i> + 1) ÷ 2. Counted in Lv 1 mercs (a worth of 1,000), one fight's budget is:</p>
-  <p style="font-family: var(--mono); font-size: 16px;">budget a fight = WP(L) × n(n + 1) ÷ 2 ÷ R(difficulty, fights)</p>
+  <p>The difficulty is a strength gap: the squad's strength ÷ the foes' = √R. Easy 1.28, medium 1.41, hard 1.38 (2 fights) or 1.57 (3), nightmare 1.54. So:</p>
+  <p style="font-family: var(--mono); font-size: 16px;">foe budget a fight (WP) = the squad's WP ÷ the gap</p>
   <ul class="rules">
-    <li class="pro"><b>WP(L)</b> = 1 + 0.5 × (L − 1), the merc's base WP (R2). <b>n</b> = the squad's size. <b>R</b> = the table in 5c step 5, solved once from the goal's odds: easy 1.64; medium 2.00; hard 1.90 (2 fights) or 2.45 (3); nightmare 2.38.</li>
-    <li class="pro"><b>A hard quest, 3 mercs at Lv 10:</b> WP = 1 + 0.5 × 9 = 5.5; the squad = 5.5 × 6 = 33. Dealt with 2 fights: 33 ÷ 1.90 = <b>17.4 a fight</b> (34.7 the quest). Dealt with 3: 33 ÷ 2.45 = <b>13.5 a fight</b> (40.4 the quest).</li>
-    <li class="pro"><b>Its split</b> (T = 14 s, three foes): the foes' HP = 14 × the squad's 70.4 a second = 985, so 328 HP each. Their damage = 17,400 ÷ (985 × ⅔) = 26.4 a second, 8.8 each (2 fights); 20.5 and 6.8 each (3 fights).</li>
-    <li class="pro"><b>The squad that is sent sets it,</b> so the card is priced against the squad the board deals it for (its size and level); a squad sent above or below that level meets the same foes at its own worth, a level worth × WP(L + 1) ÷ WP(L).</li>
+    <li class="pro"><b>The squad's WP</b> = n × WP(L), WP(L) = 1 + 0.5 × (L − 1) (R2). <b>The gap</b> is solved once from the goal's odds (5c step 6). With as many foes as mercs it is exact; another count adjusts by √(c(m) ÷ c(n)).</li>
+    <li class="pro"><b>A hard quest, 3 mercs at Lv 10:</b> WP(10) = 5.5, the squad 16.5 WP. Dealt with 2 fights: 16.5 ÷ 1.38 = <b>12.0 WP a fight</b>. Dealt with 3: 16.5 ÷ 1.57 = <b>10.5 WP a fight</b>. The foes in each fight are as strong as 12 (or 10.5) WP of mercs.</li>
+    <li class="pro"><b>Its split</b> (T = 14 s, three foes of 4 WP each): the squad deals 3 × 55 = 165 a second, so the foes' HP = 14 × 165 = 2,310, 770 each; each foe's damage = 4² × 1,000 ÷ 770 = 20.7 a second. A Lv 10 merc for comparison: 550 HP, 55 a second. A 4 WP foe is a Lv 7 merc's strength, built tougher and weaker-hitting.</li>
+    <li class="pro"><b>The squad that is sent sets it,</b> so the card is priced against the squad the board deals it for; a squad a level higher meets the same foes at WP(L + 1) ÷ WP(L) the strength.</li>
   </ul>
 
   <h3>5e · By hand: easy at Lv 6</h3>
   <ul class="rules">
-    <li class="pro"><b>The squad:</b> 2 mercs of 187 HP and 18.7 a second. Worth = 374 × 37.4 × ¾ = 10,500.</li>
-    <li class="pro"><b>The budget:</b> easy's R is 1.64, so the foes are worth 10,500 ÷ 1.64 = 6,410.</li>
-    <li class="pro"><b>The split,</b> at T = 14 s: the foes' HP = 14 × 37.4 = 524; their damage = 6,410 ÷ (524 × ⅔) = 18.4 a second. Three foes: 175 HP and 6.1 a second each.</li>
-    <li class="pro"><b>The check:</b> the squad kills them in 14 s and would itself fall in about 31 s; Φ(ln 1.64 ÷ 0.3) = 95%.</li>
+    <li class="pro"><b>The squad:</b> 2 mercs of WP 3.5 (350 HP, 35 a second): 7 WP.</li>
+    <li class="pro"><b>The budget:</b> easy's gap is 1.28, so 7 ÷ 1.28 = 5.46 WP; as three foes against two mercs, × √(¾ ÷ ⅔) = 5.8 WP, 1.93 each.</li>
+    <li class="pro"><b>The split,</b> at T = 14 s: the foes' HP = 14 × 70 = 980, 327 each; each foe's damage = 1.93² × 1,000 ÷ 327 = 11.4 a second.</li>
+    <li class="pro"><b>The check:</b> the squad's worth 700 × 70 × ¾ = 36,750; the foes' 980 × 34.3 × ⅔ = 22,400; R = 1.64; Φ(ln 1.64 ÷ 0.3) = 95%.</li>
   </ul>
   <div class="scroll">
     <table>
-      <thead><tr><th>Quest</th><th class="num">R a fight</th><th>Each fight's odds (the HP it starts with)</th><th class="num">The quest</th></tr></thead>
+      <thead><tr><th>Quest</th><th class="num">R a fight (gap √R)</th><th>Each fight's odds (the HP it starts with)</th><th class="num">The quest</th></tr></thead>
       <tbody>
-        <tr><td>Easy</td><td class="num">1.64</td><td>95% (100%)</td><td class="num">95%</td></tr>
-        <tr><td>Medium</td><td class="num">2.00</td><td>99% (100%) · 81% (65%)</td><td class="num">80%</td></tr>
-        <tr><td>Hard, 2 fights</td><td class="num">1.90</td><td>98% (100%) · 71% (62%)</td><td class="num">70%</td></tr>
-        <tr><td>Hard, 3 fights</td><td class="num">2.45</td><td>100% (100%) · 98% (74%) · 72% (48%)</td><td class="num">70%</td></tr>
-        <tr><td>Nightmare</td><td class="num">2.38</td><td>100% (100%) · 97% (73%) · 62% (46%)</td><td class="num">60%</td></tr>
+        <tr><td>Easy</td><td class="num">1.64 (1.28)</td><td>95% (100%)</td><td class="num">95%</td></tr>
+        <tr><td>Medium</td><td class="num">2.00 (1.41)</td><td>99% (100%) · 81% (65%)</td><td class="num">80%</td></tr>
+        <tr><td>Hard, 2 fights</td><td class="num">1.90 (1.38)</td><td>98% (100%) · 71% (62%)</td><td class="num">70%</td></tr>
+        <tr><td>Hard, 3 fights</td><td class="num">2.45 (1.57)</td><td>100% (100%) · 98% (74%) · 72% (48%)</td><td class="num">70%</td></tr>
+        <tr><td>Nightmare</td><td class="num">2.38 (1.54)</td><td>100% (100%) · 97% (73%) · 62% (46%)</td><td class="num">60%</td></tr>
       </tbody>
     </table>
   </div>
