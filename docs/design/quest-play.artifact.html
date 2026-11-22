@@ -165,7 +165,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
         <tr><td><b>Kind</b></td><td>its class (from its top combat skill)</td><td>its archetype, a role under a class <span class="tag dec">decided</span></td></tr>
         <tr><td><b>Ability</b> (one)</td><td>one of its class's abilities</td><td>one dealt from its archetype's pool <span class="tag dec">decided</span></td></tr>
         <tr><td><b>Ability mods</b></td><td>as today, their count by its skill's star</td><td>the same pool and 10% rule, for flavour <span class="tag dec">decided</span>. <span class="tag pro">Claude</span> Their count comes from the mercs' table at the difficulty's star, the same for every version.</td></tr>
-        <tr><td><b>Enemy mods</b></td><td>none</td><td>its strength: starred (+HP from +20% at 1★ to +200% at 5★), picked by the AI to suit the name it gives, plus any a quest mod sets <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Enemy mods</b></td><td>none</td><td>its strength: starred (+HP from +20% at 1★ to +200% at 5★), dealt by the engine, plus any a quest mod sets; the AI then names the whole set of foes in one call (point 136) <span class="tag dec">decided</span></td></tr>
         <tr><td><b>Version</b></td><td>none</td><td>normal, elite or boss, each with its own sprite. An elite or boss is stronger by enemy mods; a boss always has the +HP size mod <span class="tag dec">decided</span></td></tr>
         <tr><td><b>Rank</b></td><td>its place in the squad's order</td><td>battle ranks 1 to 4. Each archetype wants some ranks strongly or weakly <span class="tag dec">decided</span></td></tr>
       </tbody>
@@ -216,7 +216,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
 
   <h3>The line: count first, then fill <span class="tag dec">designer, points 30, 41</span></h3>
   <ol class="rules">
-    <li class="dec"><b>The count:</b> by difficulty, about 2 to 4. Swarm and Single target are removed (point 132), so no mod moves it.</li>
+    <li class="dec"><b>The count:</b> random, about 2 to 4, the same for every difficulty (the designer, point 136). Swarm and Single target are removed (point 132), so no mod moves it.</li>
     <li class="dec"><b>The guaranteed foes first,</b> each in its strongest rank: the boss or bosses.</li>
     <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1, none 0) × its family's weight.</li>
     <li class="dec"><b>Each foe's version, then its mods.</b></li>
