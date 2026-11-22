@@ -117,7 +117,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <li class="dec"><b>Foes fight by the mercs' rules:</b> every foe ability is a merc ability or its mirror, and a new one is a candidate merc ability. The mercs' abilities are chosen from these later.</li>
     <li class="dec"><b>No archetype needs a specific counter.</b> Anything that does is a quest mod, shown on the card. An archetype is beaten by a general answer.</li>
     <li class="dec"><b>Abilities hit the front;</b> targeting past it is a mod, not an ability (point 91).</li>
-    <li class="pro"><b>Speed is the archetype's:</b> slow (twice the normal cooldown), normal, or fast (half). The normal cooldown waits for the combat rework (at × 5 damage, whole numbers want a hit every 2 s or slower, R94).</li>
+    <li class="pro"><b>Speed is an ability's:</b> Heavy Attack (twice the normal cooldown, twice the hit) and Quick Attack (half and half) stand apart from Attack; every other ability is at the normal cooldown. The normal cooldown waits for the combat rework (at × 5 damage, whole numbers want a hit every 2 s or slower, R94).</li>
     <li class="pro"><b>Magic's "hits every foe" moves from the class to the abilities</b> (rebuilt on the designer's "rebuild it", point 90). Magic is typed, elemental damage; an Evoker's or Hexer's ability hits the whole squad, an Arcanist's one target, a Spellsword's the front. The mercs' Magic class follows (one system).</li>
   </ul>
   <div class="flow">
@@ -157,7 +157,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
       <thead><tr><th>Part</th><th>Its worth</th><th>Why</th></tr></thead>
       <tbody>
         <tr><td>Damage to the front target</td><td>its % of DPS</td><td><span class="tag dec">D-0306</span></td></tr>
-        <tr><td>Speed</td><td>none: speed is the archetype's (slow, normal, fast), not the ability's</td><td><span class="tag dec">D-0306: speed is free</span></td></tr>
+        <tr><td>Speed</td><td>none: Heavy Attack and Quick Attack deal the same a second as Attack, in bigger or smaller hits</td><td><span class="tag dec">D-0306: speed is free</span></td></tr>
         <tr><td>The front and the next for half</td><td>the second target counts half</td><td><span class="tag dec">D-0306's two targets × 1.5; cleave's bonus (point 51)</span></td></tr>
         <tr><td>The front two</td><td>× 1.5</td><td><span class="tag dec">D-0306</span></td></tr>
         <tr><td>Every merc</td><td>× 2 the per-target %</td><td><span class="tag dec">D-0306</span></td></tr>
@@ -222,7 +222,6 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
   <div class="sec-head"><span class="eyebrow">9</span><h2>For the designer</h2></div>
   <ul class="rules">
     <li class="open"><b>The math in section 4</b>, above all: the HPS convention for foes (100 HPS = the merc's damage a second), Prevent as a flat block on the next hit, Spikes once a cooldown, Knock back measured in the user's cooldown, Weak on all × 3.</li>
-    <li class="open"><b>Speed moved to the archetype</b> (Heavyweight, Sniper, Arcanist slow; Rogue, Archer fast), so an ability is only its effect.</li>
     <li class="open"><b>The Magic split</b> (section 1) changes the mercs' Magic class too.</li>
     <li class="open"><b>Shapes, ranks, family weights and the minion's ⅓</b> are Claude's.</li>
     <li class="open"><b>Later, not in this set:</b> roles that change the line mid-fight (a real summoned pet, an exploder, a corpse), bosses only if at all.</li>
@@ -234,7 +233,9 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <script>
 // Abilities: parts are [label, %/s dealt or effect size, worth]. Worth sums to the ability's budget (D-0306: 100%/s, 85-115).
 const AB = {
-  attack:    { n: "Attack", r: "a hit on the front merc", p: [["damage", 100, 100]], was: "Strike, Crushing Blow, Flurry, Aimed Shot, Volley, Javelin, Arcane Bolt, Flame Blade, Wolf" },
+  attack:    { n: "Attack", r: "a hit on the front merc, at the normal cooldown", p: [["damage", 100, 100]], was: "Strike, Javelin, Flame Blade" },
+  heavy:     { n: "Heavy Attack", r: "slow, big hits on the front merc: twice the cooldown, twice the hit", p: [["damage", 100, 100]], was: "Crushing Blow, Aimed Shot, Arcane Bolt" },
+  quick:     { n: "Quick Attack", r: "fast, small hits on the front merc: half the cooldown, half the hit", p: [["damage", 100, 100]], was: "Flurry, Volley, Wolf" },
   cleave:    { n: "Cleave", r: "the front merc, and the next for half", p: [["front", 80, 80], ["next (counts half)", 40, 20]], was: "Sweeping Blow, Firebomb, Arc Slash, Bear" },
   double:    { n: "Double Attack", r: "the front two mercs", p: [["each of two (× 1.5)", 67, 100]], was: "Double Shot" },
   area:      { n: "Area Attack", r: "every merc", p: [["each merc (× 2)", 50, 100]], was: "Blast, Quick Blasts" },
@@ -255,31 +256,31 @@ const AB = {
   bleed:     { n: "Bleed", r: "a hit now and damage over the next 3 s", p: [["now", 40, 40], ["over 3 s (counts 0.85)", 70, 60]], was: "Bleeding Cut, Hex Bolt, Viper" },
   berserk:   { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP (× 1.45 averaged)", 70, 100]], was: "Berserk" },
 };
-// Archetypes: ranks per rank 1-4 (S strong, w weak, - none); sp: the archetype's speed.
+// Archetypes: ranks per rank 1-4 (S strong, w weak, - none).
 const CLS = [
   { k: "melee", n: "Melee", note: "hits the front merc", a: [
-    { n: "Guardian", role: "tank", sp: "normal", rk: "Sw--", hp: 2.0, dm: 0.5, job: "Holds the front so what stands behind it lives.", pool: ["wall", "guard", "spikes"], ans: "damage past the front (area, cleave), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
-    { n: "Heavyweight", role: "slow, big hits", sp: "slow", rk: "SS--", hp: 1.4, dm: 1.0, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["attack", "cleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
-    { n: "Rogue", role: "fast hits", sp: "fast", rk: "wS--", hp: 0.6, dm: 1.6, job: "Low defence, high attack: hits fast and dies fast.", pool: ["attack", "bleed", "berserk"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
-    { n: "Bruiser", role: "fighter", sp: "normal", rk: "SS--", hp: 1.2, dm: 1.0, job: "The plain fighter, the yardstick the others are read against.", pool: ["attack", "cleave", "berserk"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
+    { n: "Guardian", role: "tank", rk: "Sw--", hp: 2.0, dm: 0.5, job: "Holds the front so what stands behind it lives.", pool: ["wall", "guard", "spikes"], ans: "damage past the front (area, cleave), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
+    { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 1.4, dm: 1.0, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["heavy", "cleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
+    { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.6, dm: 1.6, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "bleed", "berserk"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
+    { n: "Bruiser", role: "fighter", rk: "SS--", hp: 1.2, dm: 1.0, job: "The plain fighter, the yardstick the others are read against.", pool: ["attack", "cleave", "berserk"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
   ]},
   { k: "ranged", n: "Ranged", note: "shoots the front merc, from rank 2 back unless said", a: [
-    { n: "Sniper", role: "slow shots", sp: "slow", rk: "-wSS", hp: 0.6, dm: 1.6, job: "Big single shots from the back, safe while the front stands.", pool: ["attack", "stun", "double"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
-    { n: "Archer", role: "fast shots", sp: "fast", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind.", pool: ["attack", "double", "bleed"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
-    { n: "Thrower", role: "front-line ranged", sp: "normal", rk: "SSw-", hp: 1.3, dm: 0.8, job: "Stands in front and throws; sturdier than a shooter.", pool: ["attack", "guard", "stun"], ans: "raw power; it has no one to hide behind.", like: "Battle Brothers' javelin throwers" },
-    { n: "Alchemist", role: "bombs", sp: "normal", rk: "-wSS", hp: 0.8, dm: 0.9, job: "Bombs that splash or weaken; brews for its own side.", pool: ["cleave", "weaken", "empower"], ans: "reach the back.", like: "DD's Plague Doctor, turned foe" },
+    { n: "Sniper", role: "slow shots", rk: "-wSS", hp: 0.6, dm: 1.6, job: "Big single shots from the back, safe while the front stands.", pool: ["heavy", "stun", "double"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
+    { n: "Archer", role: "fast shots", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind.", pool: ["quick", "double", "bleed"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
+    { n: "Thrower", role: "front-line ranged", rk: "SSw-", hp: 1.3, dm: 0.8, job: "Stands in front and throws; sturdier than a shooter.", pool: ["attack", "guard", "stun"], ans: "raw power; it has no one to hide behind.", like: "Battle Brothers' javelin throwers" },
+    { n: "Alchemist", role: "bombs", rk: "-wSS", hp: 0.8, dm: 0.9, job: "Bombs that splash or weaken; brews for its own side.", pool: ["cleave", "weaken", "empower"], ans: "reach the back.", like: "DD's Plague Doctor, turned foe" },
   ]},
   { k: "magic", n: "Magic", note: "typed, elemental damage; the ability says what it hits", a: [
-    { n: "Hexer", role: "debuffs", sp: "normal", rk: "-wSS", hp: 0.7, dm: 0.7, job: "Weakens and slows the whole squad; barely hurts on its own.", pool: ["areaweak", "areastun", "mark"], ans: "kill it early; the debuffs end a cooldown after it.", like: "DD's Bone Courtier" },
-    { n: "Evoker", role: "area", sp: "normal", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["area", "cleave", "bleed"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
-    { n: "Arcanist", role: "focused", sp: "slow", rk: "-wSS", hp: 0.6, dm: 1.5, job: "One big bolt at the front merc.", pool: ["attack", "stun", "weaken"], ans: "reach the back; a high-HP front.", like: "StS's Gremlin Wizard" },
-    { n: "Spellsword", role: "melee caster", sp: "normal", rk: "SS--", hp: 1.1, dm: 1.1, job: "Fights in front with an elemental blade.", pool: ["attack", "cleave", "guard"], ans: "raw power, or resisting its element.", like: "a battlemage" },
+    { n: "Hexer", role: "debuffs", rk: "-wSS", hp: 0.7, dm: 0.7, job: "Weakens and slows the whole squad; barely hurts on its own.", pool: ["areaweak", "areastun", "mark"], ans: "kill it early; the debuffs end a cooldown after it.", like: "DD's Bone Courtier" },
+    { n: "Evoker", role: "area", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["area", "cleave", "bleed"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
+    { n: "Arcanist", role: "focused", rk: "-wSS", hp: 0.6, dm: 1.5, job: "One big bolt at the front merc.", pool: ["heavy", "stun", "weaken"], ans: "reach the back; a high-HP front.", like: "StS's Gremlin Wizard" },
+    { n: "Spellsword", role: "melee caster", rk: "SS--", hp: 1.1, dm: 1.1, job: "Fights in front with an elemental blade.", pool: ["attack", "cleave", "guard"], ans: "raw power, or resisting its element.", like: "a battlemage" },
   ]},
   { k: "spirit", n: "Spirit", note: "its help rides on its hit, and never reaches another Spirit foe", a: [
-    { n: "Druid", role: "buffs, small heal", sp: "normal", rk: "-SSw", hp: 0.9, dm: 0.5, job: "Speeds and shields the line, heals a little.", pool: ["rally", "ward", "heal"], ans: "kill it first, or outdamage it.", like: "StS's Mystic" },
-    { n: "Witch", role: "curses", sp: "normal", rk: "-wSS", hp: 0.6, dm: 1.2, job: "Marks, burns, or hits the whole squad.", pool: ["mark", "bleed", "area"], ans: "reach the back.", like: "DD's cultists" },
-    { n: "Paladin", role: "tank, buffs", sp: "normal", rk: "Sw--", hp: 1.8, dm: 0.6, job: "Holds the front, heals itself, lifts the line behind it.", pool: ["wall", "selfheal", "inspire"], ans: "damage past the front, or burst it down.", like: "StS's Centurion with the Mystic's buff" },
-    { n: "Animal Master", role: "flexible", sp: "normal", rk: "wSSw", hp: 1.0, dm: 1.0, job: "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's.", pool: ["attack", "cleave", "stun", "bleed", "ward"], ans: "depends on the animal, shown before the fight.", like: "D-0306's animal companion with five" },
+    { n: "Druid", role: "buffs, small heal", rk: "-SSw", hp: 0.9, dm: 0.5, job: "Speeds and shields the line, heals a little.", pool: ["rally", "ward", "heal"], ans: "kill it first, or outdamage it.", like: "StS's Mystic" },
+    { n: "Witch", role: "curses", rk: "-wSS", hp: 0.6, dm: 1.2, job: "Marks, burns, or hits the whole squad.", pool: ["mark", "bleed", "area"], ans: "reach the back.", like: "DD's cultists" },
+    { n: "Paladin", role: "tank, buffs", rk: "Sw--", hp: 1.8, dm: 0.6, job: "Holds the front, heals itself, lifts the line behind it.", pool: ["wall", "selfheal", "inspire"], ans: "damage past the front, or burst it down.", like: "StS's Centurion with the Mystic's buff" },
+    { n: "Animal Master", role: "flexible", rk: "wSSw", hp: 1.0, dm: 1.0, job: "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's.", pool: ["quick", "cleave", "stun", "bleed", "ward"], ans: "depends on the animal, shown before the fight.", like: "D-0306's animal companion with five" },
   ]},
 ];
 const FAM = { // Humanoid, Beast, Undead, Construct, Eldritch, Unknown
@@ -298,7 +299,7 @@ CLS.forEach(c => {
   c.a.forEach(a => {
     const ranks = [...a.rk].map((x, i) => `<span class="${x === "-" ? "" : x}">${i + 1}</span>`).join("");
     const pool = a.pool.map(id => `<li><a href="#ab-${id}">${AB[id].n}</a>: ${AB[id].r}</li>`).join("");
-    grid.appendChild(el(`<article class="card ${c.k}"><h4>${a.n} <span class="role">${a.role} · ${a.sp}</span></h4><span class="job">${a.job}</span>
+    grid.appendChild(el(`<article class="card ${c.k}"><h4>${a.n} <span class="role">${a.role}</span></h4><span class="job">${a.job}</span>
       <div class="ranks">${ranks}</div>
       <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:${a.hp * 50}%"></i></div>${a.hp.toFixed(1)}</div><div class="dial">Damage ×<div class="bar"><i style="width:${a.dm * 50}%"></i></div>${a.dm.toFixed(1)}</div></div>
       <ul class="pool">${pool}</ul>
