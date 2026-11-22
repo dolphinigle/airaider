@@ -1,0 +1,2108 @@
+[
+ {
+  "icon": "background-apprentice",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.141,
+  "bboxCentreOffset": [
+   0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-artisan",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.427,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-assassin",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.202,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-bandit",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.324,
+  "bboxCentreOffset": [
+   0.0,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-cook",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.534,
+  "bboxCentreOffset": [
+   -0.004,
+   0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-courtier",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.38,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.006
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-entertainer",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.455,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-farmer",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.349,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.006
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-freed-thrall",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.375,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-hunter",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.339,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-knight",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.496,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-laborer",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.441,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-mercenary",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.367,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-merchant",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.552,
+  "bboxCentreOffset": [
+   -0.02,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-monk",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.362,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-noble",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.451,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-officer",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.389,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-physician",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.486,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-priest",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.319,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-sailor",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.323,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-scholar",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.636,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-shaman",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.251,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-smith",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.287,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-soldier",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.468,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-thief",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.438,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-thug",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.273,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-witch",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.22,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "background-wizard",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.437,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-beautiful",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.361,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-clever",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.471,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-clumsy",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.349,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-dim",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.309,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-dim-2",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.616,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-fat",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.583,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-frail",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.457,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-handsome",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.271,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-nimble",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.35,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-short",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.55,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-skinny",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.229,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-strong",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.498,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-tall",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.364,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-tough",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.6,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-ugly",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.576,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-very-beautiful",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.532,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-very-handsome",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.329,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-very-ugly",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.622,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "body-weak",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.212,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "gender-man",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.435,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "gender-woman",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.327,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mark-scarred",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.66,
+  "bboxCentreOffset": [
+   -0.008,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mark-scarred-2",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.668,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mark-sharp-eyed",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.37,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mood-depressive",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.484,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mood-optimist",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.384,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mood-pessimist",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.609,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "mood-sanguine",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.659,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-brave",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.584,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-calm",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.501,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-chaste",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.476,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-craven",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.484,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-cruel",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.436,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-cynical",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.395,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-deceitful",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.499,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-diligent",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.393,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-fickle",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.49,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-greedy",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.619,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-gregarious",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.348,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-honest",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.295,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.006
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-humble",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.373,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-humble-2",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.49,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-kind",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.508,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-lazy",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.595,
+  "bboxCentreOffset": [
+   0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-lustful",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.341,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-patient",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.59,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-proud",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.581,
+  "bboxCentreOffset": [
+   0.0,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-quiet",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.459,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-reckless",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.29,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-stubborn",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.451,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-temperate",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.473,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-wrathful",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.524,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "personality-zealous",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.244,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-catfolk",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.572,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-dragonkin",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.447,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-easterner",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.474,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-elf",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.38,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-northerner",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.484,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-orc",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.445,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-southerner",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.488,
+  "bboxCentreOffset": [
+   0.0,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-westerner",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.649,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "race-wolfkin",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.543,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-animal-companion",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.359,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-beast-form",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.577,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-blood",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.345,
+  "bboxCentreOffset": [
+   0.0,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-bow",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.331,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-crossbow",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.318,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-dark",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.415,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 59,
+  "magentaShare": 0.0022
+ },
+ {
+  "icon": "style-draconic",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.56,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-dual-wield",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.321,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-elemental",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.363,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 6,
+  "magentaShare": 0.0003
+ },
+ {
+  "icon": "style-fae",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.442,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-faith",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.518,
+  "bboxCentreOffset": [
+   -0.002,
+   0.008
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-fire",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.355,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-firearm",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.27,
+  "bboxCentreOffset": [
+   -0.006,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-frost",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.326,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-holy",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.399,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-lightning",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.282,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-natural-weapons",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.387,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-nature",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.423,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-polearm",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.167,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-single-weapon",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.159,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-throwing",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.314,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-two-handed-graceful",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.142,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-two-handed-heavy",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.255,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-unarmed",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.484,
+  "bboxCentreOffset": [
+   -0.002,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-unorthodox",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.222,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-unorthodox-2",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.384,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "style-weapon-and-shield",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.492,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ }
+]

@@ -1,0 +1,426 @@
+[
+  {
+    "at": "2026-11-21T17:33:12.032Z",
+    "sheet": "a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "direct",
+    "status": 200,
+    "usage": {
+      "input_tokens": 430,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 430
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 626
+    },
+    "cost": 0.00803,
+    "ms": 18175,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T17:34:02.884Z",
+    "sheet": "a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "direct",
+    "status": 200,
+    "usage": {
+      "input_tokens": 409,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 409
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 605
+    },
+    "cost": 0.00792,
+    "ms": 12919,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T17:34:43.393Z",
+    "sheet": "a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "direct",
+    "status": 200,
+    "usage": {
+      "input_tokens": 443,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 443
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 639
+    },
+    "cost": 0.00809,
+    "ms": 16681,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T17:35:12.400Z",
+    "sheet": "a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "direct",
+    "status": 200,
+    "usage": {
+      "input_tokens": 443,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 443
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 639
+    },
+    "cost": 0.00809,
+    "ms": 14021,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:00.330Z",
+    "sheet": "b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 435,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 435
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 631
+    },
+    "syncPrice": 0.00805,
+    "cost": 0.00403,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:03.065Z",
+    "sheet": "c",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 403,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 403
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 599
+    },
+    "syncPrice": 0.00789,
+    "cost": 0.00395,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:03.587Z",
+    "sheet": "d",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 408,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 408
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 604
+    },
+    "syncPrice": 0.00792,
+    "cost": 0.00396,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:04.154Z",
+    "sheet": "e",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 398,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 398
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 594
+    },
+    "syncPrice": 0.00787,
+    "cost": 0.00394,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:04.702Z",
+    "sheet": "f",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 375,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 375
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 571
+    },
+    "syncPrice": 0.00775,
+    "cost": 0.00388,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:05.235Z",
+    "sheet": "g",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 379,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 379
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 575
+    },
+    "syncPrice": 0.00777,
+    "cost": 0.00389,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:05.770Z",
+    "sheet": "h",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 386,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 386
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 582
+    },
+    "syncPrice": 0.00781,
+    "cost": 0.00391,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:06.346Z",
+    "sheet": "i",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 385,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 385
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 581
+    },
+    "syncPrice": 0.00781,
+    "cost": 0.0039,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:06.923Z",
+    "sheet": "j",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 381,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 381
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 577
+    },
+    "syncPrice": 0.00779,
+    "cost": 0.00389,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:07.470Z",
+    "sheet": "k",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 390,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 390
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 586
+    },
+    "syncPrice": 0.00783,
+    "cost": 0.00392,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:07.972Z",
+    "sheet": "l",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 380,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 380
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 576
+    },
+    "syncPrice": 0.00778,
+    "cost": 0.00389,
+    "minutes": 269.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-21T22:06:08.517Z",
+    "sheet": "m",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "mode": "batch",
+    "batch": "batch_6b01d68e7950819089ae7b7bf87e56b7",
+    "status": 200,
+    "usage": {
+      "input_tokens": 401,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 401
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 597
+    },
+    "syncPrice": 0.00788,
+    "cost": 0.00394,
+    "minutes": 269.4,
+    "ok": true
+  }
+]
