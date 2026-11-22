@@ -323,31 +323,42 @@ td .tag { margin-top: 4px; }
   </ul>
   <div class="scroll">
     <table>
-      <thead><tr><th>Lever</th><th>What it is</th><th>Priced as</th><th>Today</th></tr></thead>
+      <thead><tr><th>Lever</th><th>What it is</th><th>Priced as</th><th>Everything built that uses it</th></tr></thead>
       <tbody>
         <tr><td colspan="4"><b>Global (every unit)</b></td></tr>
-        <tr><td>HP</td><td>How much damage downs it (defence)</td><td>HP</td><td>mercs by level and CON; foes by the table</td></tr>
-        <tr><td>DPS</td><td>Damage it deals a second</td><td>DPS</td><td>mercs %/s; foes hit ÷ 3 s</td></tr>
-        <tr><td colspan="4"><b>The shape of the DPS (changes how it plays, not what it is worth)</b></td></tr>
-        <tr><td>Tempo</td><td>Many small hits or few big ones, for the same DPS</td><td>none (fewer, bigger is the default)</td><td>Quick Strikes, Heavy Shot</td></tr>
-        <tr><td>Damage type</td><td>Physical, Spirit, Fire, Frost, Lightning, Dark</td><td>none: the matchup (Weak ×2, Resist)</td><td>mercs typed; a foe's hit untyped</td></tr>
+        <tr><td>HP</td><td>How much damage downs it (defence)</td><td>HP</td><td>merc level and CON; foe table; Padded jack +25%; the Swarm's Guardian 2–12×</td></tr>
+        <tr><td>DPS</td><td>Damage it deals a second</td><td>DPS</td><td>class and ability %/s; Potent; Whetstone +25%; Herculean ×2; Tall, Short; improvised ×0.5</td></tr>
+        <tr><td colspan="4"><b>The shape of the DPS (how it plays, not what it is worth)</b></td></tr>
+        <tr><td>Tempo</td><td>Many small hits or few big ones for the same DPS</td><td>none</td><td>Quick Strikes, Quick Shots, Quick Blasts, Heavy Shot; Quick, Heavy; Tall; Frenzied ×2 (with its DPS)</td></tr>
+        <tr><td>Damage type</td><td>Physical, Spirit, Fire, Frost, Lightning, Dark</td><td>none: the matchup (Weak ×2, Resist)</td><td>class types; to X; Magic's element; the family's Weak and Resist; bombs' elements</td></tr>
+        <tr><td>Timing <span class="tag pro">added</span></td><td>DPS that changes over the fight: an opening, a ramp, a late surge</td><td>DPS over the fight's length</td><td>Charging, Slow Start; Ambush (squad at half speed early); the clock (foe hits grow from 30 s); the first attack at ⅔ cooldown</td></tr>
         <tr><td colspan="4"><b>Ability levers (each priced as eHP or eDPS)</b></td></tr>
-        <tr><td>Reach</td><td>Whom it hits: the front, the front two, every foe, the weakest, the back</td><td>DPS × the targets it reaches</td><td>Cleaving, Double Shot, Blast, Finishing Shot</td></tr>
-        <tr><td>Damage cut</td><td>Takes a share less from each hit</td><td>eHP = HP ÷ (1 − cut)</td><td>Guarded Strike, Guarded</td></tr>
-        <tr><td>Dodge</td><td>A chance a hit misses it</td><td>eHP = HP ÷ (1 − dodge)</td><td>Evasive (mercs), the Evasive battle mod</td></tr>
-        <tr><td>Healing</td><td>HP given back a second, to itself or its side</td><td>eHP over the fight's length</td><td>Mending, Soothing, Regenerating, Vampiric</td></tr>
-        <tr><td>Shield</td><td>Blocks part of a coming hit</td><td>eHP</td><td>Warding Strike</td></tr>
-        <tr><td>Haste</td><td>Speeds its side's attacks</td><td>its side's DPS + x%</td><td>Rallying Strike</td></tr>
-        <tr><td>Disruption</td><td>Slows the other side's attacks or stops their healing</td><td>the other side's DPS − x%, or their healing off</td><td>Staggering Shot and Blast, Withering, Wounding</td></tr>
-        <tr><td>Crit</td><td>A chance of a double hit</td><td>DPS × (1 + chance)</td><td>5% base, Keen</td></tr>
-        <tr><td>Reflect</td><td>Hurts who hits it</td><td>DPS returned</td><td>Counter Strike, Thorns, Mirrored</td></tr>
-        <tr><td>On down</td><td>Bursts or acts when it falls</td><td>a one-off hit</td><td>Volatile</td></tr>
+        <tr><td>Reach</td><td>Whom it hits: the front, the next too, the front two, every foe, the weakest</td><td>DPS × the targets it reaches</td><td>Cleaving Strike, Cleaving; Double Shot; Blast and Magic's every-foe hit; Finishing Shot; Bombs and Explosion (every foe); Arcana (the most HP)</td></tr>
+        <tr><td>Condition <span class="tag pro">added</span></td><td>More effect while something holds</td><td>DPS or eHP × how often it holds</td><td>Focused (a lone foe), Slayer (bosses), Furious Strike (its own HP lost); Healing draught (below 50%)</td></tr>
+        <tr><td>Damage cut</td><td>Takes a share less from each hit, of every type or one type</td><td>eHP = HP ÷ (1 − cut)</td><td>Guarded Strike, Guarded; Ironclad; Ethereal (Physical only); Resist</td></tr>
+        <tr><td>Dodge</td><td>A chance a hit misses it</td><td>eHP = HP ÷ (1 − dodge)</td><td>the Evasive mod, Short (mercs)</td></tr>
+        <tr><td>Shield</td><td>Blocks part of the next hit, once or renewing</td><td>eHP</td><td>Warding Strike; the Evasive battle mod (the next hit on each foe cut, renewing)</td></tr>
+        <tr><td>Healing</td><td>HP given back: a second, from its damage, in a burst, or after a fight</td><td>eHP over the fight</td><td>Mending, Soothing; Regenerating; Vampiric (from damage); Healing draught (burst); Bandages and the 15% after a fight</td></tr>
+        <tr><td>Damage over time <span class="tag pro">added</span></td><td>A hit that keeps hurting for a while</td><td>DPS</td><td>Venomous (on mercs); the five Melee poisons (on foes)</td></tr>
+        <tr><td>Haste</td><td>Speeds its side's attacks</td><td>its side's DPS + x%</td><td>Rallying Strike; Vigil charm</td></tr>
+        <tr><td>Disruption</td><td>Slows the other side or stops its healing</td><td>the other side's DPS − x%, or its healing off</td><td>Staggering Shot and Blast; Withering Blast, Wounding; Ambush (against the squad)</td></tr>
+        <tr><td>Crit</td><td>A chance of a double hit</td><td>DPS × (1 + chance)</td><td>5% base; Keen; Sharp-eyed</td></tr>
+        <tr><td>Reflect</td><td>Hurts who hits it, by the kind of hit</td><td>DPS returned</td><td>Counter Strike; Thorns (Melee and Ranged hits); Mirrored (Magic and Spirit)</td></tr>
+        <tr><td>Sure hit <span class="tag pro">added</span></td><td>Its hits ignore a defence of the other side: dodge, shield, reflect</td><td>the other side's lever not counted</td><td>Ranged (never dodged, never touches); Accurate; Warded (no Thorns); bombs and scrolls (never dodged, no thorns)</td></tr>
+        <tr><td>On down</td><td>Acts when it falls: bursts, rises, or stands up</td><td>a one-off hit, or eHP</td><td>Volatile (bursts); Undying (rises); Smelling salts (stands up at 30%)</td></tr>
+        <tr><td>Switch off <span class="tag pro">added</span></td><td>Turns off one rule of the other side</td><td>that rule's worth</td><td>the poisons (the hit foe's battle mod); the blessings (one mod, quest-wide); the elite softeners</td></tr>
+        <tr><td>Extra shots <span class="tag pro">added</span></td><td>A second source of damage on its own timer</td><td>DPS</td><td>Bombs, Scrolls (every 6 s)</td></tr>
+        <tr><td>Limits <span class="tag pro">added</span></td><td>What a unit cannot do or is open to</td><td>a cost against its worth</td><td>Melee and every touching hit take Thorns; a Spirit merc is never healed or warded</td></tr>
         <tr><td colspan="4"><b>Placement (matchup, not worth)</b></td></tr>
-        <tr><td>Rank</td><td>The ranks it may stand in, strongly or weakly</td><td>none; its price's rank factor (step 3)</td><td>new: archetypes</td></tr>
-        <tr><td>Place bonus</td><td>More or less damage by where it stands</td><td>DPS ± x%</td><td>the class's ±10%</td></tr>
+        <tr><td>Rank</td><td>The ranks it may stand in, strongly or weakly</td><td>its price's rank factor (step 3)</td><td>new: archetypes; today only the Swarm's Guardian in front</td></tr>
+        <tr><td>Place bonus</td><td>More or less damage by where it stands</td><td>DPS ± x%</td><td>the class's ±10% (Melee in front, Ranged behind)</td></tr>
       </tbody>
     </table>
   </div>
+  <ul class="rules">
+    <li class="pro"><b>Checked against everything built</b> (the designer: "for levelr do check existing mods / enemies to ensure everythign there is included already"): the 15 mods, the 18 abilities, the four class rules, the combat traits (Tall, Short, Sharp-eyed), the 13 battle mods, the 4 elite mods, the battle items and the clock each sit on a lever above. The check added seven levers: timing, condition, damage over time, sure hit, switch off, extra shots and limits.</li>
+    <li class="pro"><b>Not unit levers: the shape of a fight.</b> The foe count, Swarm (5 foes, a Guardian), Single target (1 foe), the boss and elite versions and the guaranteed archetypes set who is in the fight, not what one unit has. They belong to the fill (the core). The Map (+30% on a check) is a check lever, not a fight one.</li>
+  </ul>
   <ul class="rules">
     <li class="open"><b>For the designer:</b> is this the right list? Anything to cut or add? Should the shown Power become the same eHP × eDPS worth (one number for a merc, a foe, a squad and a quest's target)?</li>
   </ul>
