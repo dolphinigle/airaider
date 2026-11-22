@@ -809,7 +809,7 @@ innRows: [
     // D-0583 (designer): front: the hit × (1 + front) while the merc is the first living one (the front, the one the foes hit; a
     // merc alone is at the front), × (1 − front) behind it; Melee +10% at the front, Ranged +10% behind
     classes: {
-      Melee: { cd: 2.4, pct: 160, tough: 0.2, touch: true, front: 0.1 }, // E-0207: tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (one-class squads within
+      Melee: { cd: 2.4, pct: 160, touch: true, front: 0.1 }, // D-1103 point 22 (designer: "remove this "takes 20% less" from melee"): no class Tough (was 0.2; E-0207: 0.25 → 0.2), Guarded Strike keeps its 40%. E-0207: Ranged 180 → 205, Magic 70 → 110 (one-class squads within
       Ranged: { cd: 1.5, pct: 195, sure: true, front: -0.1 },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
       // D-0582 move parity: Ranged 205 → 195 (Quick Shots and Heavy Shot, the class row's moves, ran 20 and 19 points over the
       // class's middle move at L5; balance.ts --moves: Quick Shots 64 → 58%, Heavy Shot 63 → 50%; with the three moves below, three Ranged 50 → 55% at L5, 68 → 74% at L12)

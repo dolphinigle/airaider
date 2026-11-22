@@ -33,7 +33,7 @@ A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the firs
 
 | Class | Attribute | Its one attack | Built in | Place in the squad (D-0583) | Cooldown, %/s (E-0207) |
 |---|---|---|---|---|---|
-| Melee | STR | hits the front foe; Thorns reflects it | Tough: takes 20% less damage | +10% damage at the front, −10% behind | 2.4 s, 160 |
+| Melee | STR | hits the front foe; Thorns reflects it | none (D-1103 point 22, the designer: "remove this "takes 20% less" from melee, thats never discussed with me. its overcoding for now"; was Tough: 20% less) | +10% damage at the front, −10% behind | 2.4 s, 160 |
 | Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); Thorns reflects it (D-1001) | −10% damage at the front, +10% behind | 1.5 s, 195 (D-0582, was 205) |
 | Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | none | 5 s, 110 to each foe |
 | Spirit | CHA | hits the front foe (Spirit damage, D-0633) | its move helps the squad; a Spirit merc is never healed or warded | none | 3.5 s, 110 |
@@ -49,7 +49,7 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 
 | Class | Move (plain name) | Its rule | Numbers |
 |---|---|---|---|
-| Melee | Guarded Strike | takes 40% less instead of 20% | 135%/s |
+| Melee | Guarded Strike | takes 40% less | 135%/s |
 | | Cleaving Strike | the swing also hits the next foe for half (it touches that foe too) | 125%/s |
 | | Quick Strikes | twice as fast, half the hit | 1.2 s |
 | | Counter Strike | struck by a foe, strikes it back for 35% of its hit | 120%/s |
@@ -69,7 +69,7 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 | | Rallying Strike | pushes the others' attack bars forward 20% of their cooldown (D-0582, was 16%) | 100%/s |
 
 - **Spirit's help rides on its attack** (D-0556 item 11): no heal without a hit; help never reaches a Spirit merc (heals, wards and rallies); a new ward replaces the old one.
-- **A merc with no combat skill improvises** (D-0631, the designer: "the improvised skill should be from the same pool as original, just at half effectiveness"): it is dealt an attack the way a fighter is (a class from its best skill's attribute, three moves of that class's pool, mods by its best skill's star, two elements for Magic; hashed from the seed and the merc, no rng draw; dealt once, again only when the reveal call's picks change its skills), and the AI picks and names it in the same fight call (no style, no weapon: its look stays its work skill's). It fights at its best skill's level, and everything the attack does is × `P.fight.improvised` (0.5): its hit, so its damage, heals, wards, counters and cleaves; its class's and move's Tough; its pushes, rallies and Withering Blast's no-heal time. Its mods' own effects (Guarded, Evasive, Quick, Keen, Accurate, Wounding's 3 s) and the place passive are not halved (they act on the halved hit or are the mods' own). It is no combat skill: no battle state, no style trait; the art, the top skill, the fighter counts and the squad rules read it as none. Both UIs show it as any attack, with IMPROVISED and −50%.
+- **A merc with no combat skill improvises** (D-0631, the designer: "the improvised skill should be from the same pool as original, just at half effectiveness"): it is dealt an attack the way a fighter is (a class from its best skill's attribute, three moves of that class's pool, mods by its best skill's star, two elements for Magic; hashed from the seed and the merc, no rng draw; dealt once, again only when the reveal call's picks change its skills), and the AI picks and names it in the same fight call (no style, no weapon: its look stays its work skill's). It fights at its best skill's level, and everything the attack does is × `P.fight.improvised` (0.5): its hit, so its damage, heals, wards, counters and cleaves; its move's Tough (Guarded Strike); its pushes, rallies and Withering Blast's no-heal time. Its mods' own effects (Guarded, Evasive, Quick, Keen, Accurate, Wounding's 3 s) and the place passive are not halved (they act on the halved hit or are the mods' own). It is no combat skill: no battle state, no style trait; the art, the top skill, the fighter counts and the squad rules read it as none. Both UIs show it as any attack, with IMPROVISED and −50%.
 
 ## Mods
 
@@ -143,7 +143,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 
 ## Foes
 
-- **A foe is a name and a look:** one attack on a timer (3 s, the boss 4 s), hitting the front merc; no roles, kits or AI (D-0310, D-0315, D-0556 item 6). Its hit has no type; dodge, Tough, Guarded and a ward cut it; the clock grows it.
+- **A foe is a name and a look:** one attack on a timer (3 s, the boss 4 s), hitting the front merc; no roles, kits or AI (D-0310, D-0315, D-0556 item 6). Its hit has no type; dodge, Guarded Strike's Tough, the Guarded mod and a ward cut it; the clock grows it.
 - **Families: Humanoid, Beast, Undead, Construct, Eldritch, Unknown.** A quest has one, shown on its card (D-0310). Each fixes a Weak and a Resist:
 
 | Family | Weak | Resist |
@@ -217,7 +217,7 @@ None.
 3. Each unit has one attack on one timer; a merc's first comes after two thirds of its cooldown, a foe's within two thirds of its timer (D-0575); no queue, no tokens (D-0556 item 2).
 4. Every single-target attack hits the first living foe; Magic hits every foe; Double Shot the front two; Finishing Shot the weakest; foes hit the first living merc (D-0556, D-0315).
 5. A hit is %/s × the move's cooldown × base damage, before mods, crits and types (D-0561 item 1).
-6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit is Spirit (D-0633) and its help rides on it, never reaching a Spirit merc (D-0556).
+6. Melee has no class Tough (D-1103 point 22; Guarded Strike takes 40% less); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit is Spirit (D-0633) and its help rides on it, never reaching a Spirit merc (D-0556).
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
 9. A merc has 0, 1 or 2 combat skills and only the higher star fights; a merc with none improvises with its best skill: a move from its class pool at half effectiveness (D-0556 item 1, D-0585, D-0631).

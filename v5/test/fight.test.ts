@@ -169,11 +169,11 @@ describe('D-0556 item 1: the classes', () => {
     expect(targets('finishing-shot')).toEqual(['y']);
   });
 
-  it('Melee is Tough (takes less); Guarded Strike takes more off; other classes take it whole', () => {
+  it('Guarded Strike takes less; Melee has no class Tough (D-1103 point 22); other classes take it whole', () => {
     const taken = (move: string) => hitsOn(run(fin([fm('a', move, { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1e6, 10)], { upTo: 4 })).events, 'a', 'x')[0]!;
-    expect(taken('cleaving-strike').amount).toBeCloseTo(10 * (1 - P.fight.classes.Melee!.tough!), 1);
-    expect(taken('cleaving-strike').tags.some(t => t.startsWith('tough'))).toBe(true);
+    expect(taken('cleaving-strike').amount).toBeCloseTo(10, 1);
     expect(taken('guarded-strike').amount).toBeCloseTo(10 * (1 - P.fight.moves['guarded-strike']!.tough!), 1);
+    expect(taken('guarded-strike').tags.some(t => t.startsWith('tough'))).toBe(true);
     for (const m of ['quick-shots', 'blast', 'mending-strike']) expect(taken(m).amount, m).toBeCloseTo(10, 1);
   });
 
@@ -432,7 +432,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
   });
 
   it('the text UI logs each action as one line with its reason tags; quiet runs draw no events but the end and play the same', () => {
-    const i = fin([fm('a', 'cleaving-strike', { crit: 0.5 }), fm('b', 'quick-shots')], [foe('x', 600, 2), foe('y', 600, 2)], { mods: ['Thorns', 'Evasive'], weak: 'Physical' });
+    const i = fin([fm('a', 'cleaving-strike', { crit: 0.5, damageTaken: 0.8 }), fm('b', 'quick-shots')], [foe('x', 600, 2), foe('y', 600, 2)], { mods: ['Thorns', 'Evasive'], weak: 'Physical' });
     const r = run(i), q = runFight(i, seedRng(1), { quiet: true });
     expect(q.events.map(e => e.t)).toEqual(['fightEnd']);
     expect(q.mercs).toEqual(r.mercs);
@@ -440,7 +440,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
     const lines = acts(r.events).map(a => eventLine(a));
     for (const l of lines) { expect(l).toMatch(/^\d+\.\ds /); expect(l.split('\n')).toHaveLength(1); }
     const all = lines.join('\n');
-    for (const tag of ['thorns', 'evasive', 'weak to Physical', 'cleave', 'tough', 'crit']) expect(all, tag).toContain(tag);
+    for (const tag of ['thorns', 'evasive', 'weak to Physical', 'cleave', 'guarded', 'crit']) expect(all, tag).toContain(tag);
   });
 
   it('a merc at 0 HP leaves the fight downed; every merc out is a wipe', () => {
