@@ -46,3 +46,11 @@ Tiers are 1–4 everywhere (tier 5 is after v5). Goods are named by their lowerc
 ## balance.json ← tools/balance (generated)
 
 Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/balance/derive.mjs`; docs/design/balance-numbers.md "Goods"). **Never edit by hand**: move a tunable in `tools/balance/tunables.mjs` and re-run. `goods[name]`: `value` (WP a unit), `size` (the unit against the standard one) and `sources[]`, one per recipe: `{building, recipe, inputs: {good: units a unit made}, work}` (WP of work a unit). `base/tree.ts` reads it (`goodValue`, `unitWork`, `inputUnits`).
+
+## foes.json ← docs/design/foe-archetypes.artifact.html (E-0387)
+
+| field | from | meaning |
+|---|---|---|
+| `abilities` | AB | `{id: {name, rule, parts, byArch?, scale?}}`: the 29 foe abilities. `parts[]` `{label, pct, worth}`: the first part is the damage %/s (of the foe's damage a second), the second its effect's size (Block 20, Weak 15, a DoT's 44.4, a cleave's next-foe 40); `pct` null where the page gives none. `byArch`: the damage %/s by archetype where the page names one each (Mark, Rally). `scale`: Berserk's and Execute's 0.9. The rules each id plays are `fight/foes.ts` `FOE_RULES`. |
+| `archetypes[]` | CLS | `{name, cls, role, ranks, hp, pool, job}`: the sixteen archetypes. `ranks` four letters for ranks 1-4 (S strong, w weak, - none); `hp` the HP share (damage share 1 − hp); `pool` ability ids. |
+| `types[]` | TYPES | `{name, resist, weak, people, look, lean}`: the 22 enemy types; `resist`/`weak` in the page's words (Storm, Dark: `elementType` maps them to Lightning, Chaos); `lean` 1-3 by archetype name. |

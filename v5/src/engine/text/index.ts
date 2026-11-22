@@ -4,6 +4,7 @@
 
 import type { GameState, Lean, Quest, Ticket } from '../types';
 import { hash, hashPick } from '../util';
+import { defaultFoeName } from '../fight/foes';
 import { raceWord } from '../data';
 
 export {
@@ -58,9 +59,9 @@ const PLACES = ['the salt marsh', 'the old mill', 'the north road', 'the sunken 
 const GOALS = ['Clear', 'Scout', 'Raid', 'Escort through', 'Hunt in', 'Secure'];
 
 /** A quest card's fallback title and hook (stage 6: the quest card call writes them). TODO(text): v4's tone (D-0309). */
-export function questText(s: GameState, q: Pick<Quest, 'id' | 'family' | 'difficulty'>): { title: string; hook: string } {
+export function questText(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'difficulty'>): { title: string; hook: string } {
   const place = questPlace(s, q);
-  return { title: `${hashPick(`${s.seed}:${q.id}:g`, GOALS)} ${place}`, hook: `${q.family} foes gather near ${place}.` };
+  return { title: `${hashPick(`${s.seed}:${q.id}:g`, GOALS)} ${place}`, hook: `${q.foeType} gather near ${place}.` };
 }
 /** The quest's place (the fallback title's, and the word the quest card call is dealt). */
 export const questPlace = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:p`, PLACES);
@@ -74,10 +75,15 @@ const FOES: Record<string, { foes: string[]; boss: string[] }> = {
   Unknown: { foes: ['Thing', 'Stalker', 'Mimic', 'Shape', 'Lurker'], boss: ['Nameless One', 'The Hunger', 'Veiled Horror'] },
 };
 
-/** A quest's fallback foe names (2–3) and boss name, from its family (D-0310: the quest card call names them in stage 6). */
-export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family'>): { foeNames: string[]; bossName: string } {
-  const t = FOES[q.family] ?? FOES.Unknown!, n = 2 + (hash(`${s.seed}:${q.id}:n`) % 2), start = hash(`${s.seed}:${q.id}:f`) % t.foes.length;
-  return { foeNames: Array.from({ length: n }, (_, i) => t.foes[(start + i) % t.foes.length]!), bossName: hashPick(`${s.seed}:${q.id}:b`, t.boss) };
+/**
+ * A quest's fallback foe names and boss name (D-0310: the quest card call names them). E-0387 section 5: every foe but the boss, in line
+ * order fight by fight, is named its type's singular + archetype ("Skeleton Guardian"); the card call's names replace them in order. The
+ * boss's fallback name comes from its art family's list.
+ */
+export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family' | 'foeType' | 'nodes'>): { foeNames: string[]; bossName: string } {
+  const t = FOES[q.family] ?? FOES.Unknown!;
+  const foeNames = q.nodes.flatMap(n => (n.kind === 'fight' ? (n.line ?? []).filter(f => !f.boss).map(f => defaultFoeName(q.foeType, f.arch)) : []));
+  return { foeNames, bossName: hashPick(`${s.seed}:${q.id}:b`, t.boss) };
 }
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');

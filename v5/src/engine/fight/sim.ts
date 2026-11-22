@@ -10,6 +10,7 @@ import { chance, float, type RngState } from '../rng';
 import { BATTLE_ITEM, typeLabel, type BattleItemDef, type BattleMod, type DamageType } from '../data';
 import type { FightEvent, FightHelp, FightHit, FightInput, FightMerc, FightOutcome, FightResult, FightStat, FightUnit, Foe } from '../types';
 import { rulesFor, type Rules } from './classes';
+import { foeAbility, foeParts, foeRule, type FoeRule } from './foes';
 import { modValue } from './mods';
 
 const EPS = 1e-6;
@@ -23,10 +24,14 @@ interface ModFlags {
 }
 // D-0977: `it` the battle item it carries; `itemNext` an attack item's next shot; `spent` its once-a-quest item used (now or before).
 // D-1001: `next` and `itemNext` run on the squad's clock (Ambush slows it); `venom` a Venomous foe's poison on it (until, HP a second)
-interface MercRt { m: FightMerc; r: Rules; fl: ModFlags; hp: number; out: boolean; downed: boolean; next: number; ward: number; wardBy: MercRt | null; dealt: number; taken: number; healed: number; it?: BattleItemDef; itemNext: number; spent: boolean; usedNow: boolean; venom: { until: number; dps: number } | null }
+// E-0387: a foe ability's marks on a merc: `weak` deals less, `mark` takes more, each until a time; `dots` the damage over time on it (each a total left, paid in equal ticks once a second)
+interface Timed { until: number; k: number }
+interface MercRt { m: FightMerc; r: Rules; fl: ModFlags; hp: number; out: boolean; downed: boolean; next: number; ward: number; wardBy: MercRt | null; dealt: number; taken: number; healed: number; it?: BattleItemDef; itemNext: number; spent: boolean; usedNow: boolean; venom: { until: number; dps: number } | null; weak: Timed | null; mark: Timed | null; dots: { left: number; per: number }[] }
 // D-1001: `pois` the Melee poisons on it, by item id (until, damage a second, its element and mod, the carrier credited); D-0982: `rose` an Undying foe that rose once
 interface Poison { until: number; dps: number; type: DamageType; mod: BattleMod; by: MercRt; name: string }
-interface FoeRt { f: Foe; hp: number; out: boolean; next: number; noHealUntil: number; shield: boolean; healAcc: number; pois: Record<string, Poison>; rose?: boolean }
+// E-0387: `rule`/`parts` its ability's; `block` a flat Block off its next hit taken, `brace` a share off it; `str` its Strength (deals more until);
+// `spikes` armed by its own hit, spent by the first strike on it; `crit` its Keen chance
+interface FoeRt { f: Foe; hp: number; out: boolean; next: number; noHealUntil: number; shield: boolean; healAcc: number; pois: Record<string, Poison>; rose?: boolean; rule: FoeRule; parts: [number, number]; block: number; brace: number; str: Timed | null; spikes: boolean; crit: number }
 
 function modFlags(m: FightMerc): ModFlags {
   const M = P.fight.mods, has = (n: string): boolean => m.mods.some(x => x.mod === n);
@@ -72,7 +77,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       m, r: rulesFor(m), fl: modFlags(m), hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false,
       next: m.cooldown * F.opening, // a merc's first attack comes after its cooldown × P.fight.opening (D-0575: two thirds)
       ward: 0, wardBy: null, dealt: 0, taken: 0, healed: 0,
-      ...(it ? { it } : {}), itemNext: I.itemCd * F.opening, spent: !!m.spent, usedNow: false, venom: null, // D-0983: an attack item's first shot after its cd × the opening
+      ...(it ? { it } : {}), itemNext: I.itemCd * F.opening, spent: !!m.spent, usedNow: false, venom: null, weak: null, mark: null, dots: [], // D-0983: an attack item's first shot after its cd × the opening
     };
   });
   const shoots = (u: MercRt): boolean => !!u.it && (u.it.effect === 'bomb' || u.it.effect === 'explosion' || u.it.effect === 'arcana');
@@ -80,7 +85,14 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   const form = Math.exp(F.formSpread * Math.sqrt(3) * (2 * float(rng) - 1));
   // D-0315: each foe's first timer starts at a random offset, so its first hit lands within its timer × P.fight.opening, then on its timer
   // D-0982: Frenzied foes attack on a shorter timer, Herculean ones hit harder
-  const foes: FoeRt[] = input.foes.map(f => { const g = form === 1 && frenzy === 1 && herc === 1 ? f : { ...f, hit: f.hit * form * herc, timer: f.timer / frenzy }; return { f: g, hp: f.hp, out: f.hp <= 0, next: g.timer * F.opening * (1 - float(rng)), noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0, pois: {} }; });
+  const foes: FoeRt[] = input.foes.map(f => {
+    const g = form === 1 && frenzy === 1 && herc === 1 ? f : { ...f, hit: f.hit * form * herc, timer: f.timer / frenzy };
+    return { f: g, hp: f.hp, out: f.hp <= 0, next: g.timer * F.opening * (1 - float(rng)), noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0, pois: {},
+      rule: foeRule(f), parts: foeParts(f), block: 0, brace: 0, str: null, spikes: false, crit: f.mods?.includes('Keen') ? P.foes.abilityMods.Keen!.crit! : 0 };
+  });
+  // E-0387 section 3: a foe's HPS (its heals' and blocks' unit): 100 HPS = the squad's mean merc damage a second (the mercs who start the fight; Claude's reading, flagged)
+  const startMercs = input.mercs.filter(m => m.hp > 0), hps = startMercs.length ? startMercs.reduce((a, m) => a + m.hit / m.cooldown, 0) / startMercs.length : 0;
+  const AM = P.foes.abilityMods, live = (x: Timed | null, t: number): number => (x && x.until > t + EPS ? x.k : 0);
   const lone = foes.length === 1; // Focused counts only in fights that started with one foe
   const boss = input.foes.some(f => f.boss), clockAt = boss ? F.clockBoss : F.clockAt;
   const up = (x: { out: boolean }): boolean => !x.out;
@@ -163,6 +175,10 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       if (!sure) { dmg *= 1 - evCut; fo.shield = false; quiet || tags.push(`evasive −${Math.round(evCut * 100)}%`); }
       else if (u.fl.accurate && !u.r.sure && !quiet) tags.push('Accurate');
     }
+    // E-0387: Resistant takes its share of every hit; a Brace, then a Block, come off the next hit taken (damage cuts multiply, then the flat block)
+    dmg *= fo.f.taken ?? 1;
+    if (fo.brace > 0) { dmg *= 1 - fo.brace; quiet || tags.push(`brace −${Math.round(fo.brace * 100)}%`); fo.brace = 0; }
+    if (fo.block > 0) { const b = Math.min(dmg, fo.block); dmg -= b; fo.block = 0; quiet || tags.push(`block −${num(b)}`); }
     dmg = Math.min(dmg, fo.hp);
     fo.hp -= dmg; u.dealt += dmg;
     const down = fo.hp <= EPS;
@@ -191,6 +207,13 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
    */
   function thorns(t: number, u: MercRt, fo: FoeRt, hits: FightHit[], actTags: string[]): void {
     if (u.out) return;
+    // E-0387: Spikes: once a cooldown (armed by its own hit), struck, it deals its share of its hit back to the striker
+    if (fo.spikes && !fo.out) {
+      fo.spikes = false;
+      const h = hurtMerc(u, fo.parts[1] * fo.f.hit * clock(t) * u.m.damageTaken, ['thorns', 'spikes'], false);
+      hits.push(h);
+      if (h.down) { downMerc(t, u); return; } else draught(t, u);
+    }
     const phys = u.m.cls === 'Melee' || u.m.cls === 'Ranged', mod = phys ? 'Thorns' : 'Mirrored';
     if (!mods.has(mod) || (phys && offOn(fo, 'Thorns', t))) return;
     if (u.fl.warded) { if (!actTags.includes('Warded')) actTags.push('Warded'); return; }
@@ -224,7 +247,8 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     const crit = !counter && chance(rng, u.m.crit + fl.keen);
     if (crit && fl.keen) tags.push('Keen');
     const sure = !!R.sure || fl.accurate;
-    const base = hit * (counter ? counter.share : 1) * (crit ? F.critMult : 1);
+    const base = hit * (counter ? counter.share : 1) * (crit ? F.critMult : 1) * (1 - live(u.weak, t)); // E-0387: Weak (a foe's Weaken) deals less
+    if (live(u.weak, t) && !quiet) tags.push(`weak −${Math.round(live(u.weak, t) * 100)}%`);
     const strike = (fo: FoeRt, raw: number, extra: string[], splash = false): FightHit => {
       const slay = fl.slayer && fo.f.boss ? M.slayer : 0;
       if (slay) extra.push('Slayer');
@@ -278,30 +302,80 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     }
   }
 
-  /** D-0315: a foe's one timed attack on the front merc, untyped; dodge rolled; Tough and Guarded cut it; a ward soaks it; the clock grows it. */
+  /** E-0387: a foe heals another foe (or itself) `amt`, capped at its max HP; the heal rides on its action as help. */
+  function foeHeal(x: FoeRt, amt: number, help: FightHelp[]): void {
+    const h = Math.min(amt, x.f.maxHp - x.hp);
+    if (h <= 0.01 || x.out) return;
+    x.hp += h;
+    help.push({ kind: 'heal', to: x.f.id, amount: r1(h), hp: Math.round(x.hp) });
+  }
+  /**
+   * D-0315, E-0387 (Foe Archetypes section 5, the build spec section 3): a foe's one timed action, its ability: the damage part on its reach
+   * (the front merc; the front and the next; the front two; every merc), × its Strength, Berserk or Execute, a Keen crit, the clock; each
+   * target's damage taken (Tough, Guarded), its Mark; a ward soaks it. Then the ability's effect (Knock back, Weak, Mark, Block, Brace, Spikes,
+   * a heal, Ward, Rally, Strength, a DoT), its ability mods (Guarded, Leeching, Poisonous) and a starred Poisonous. No dodging (point 108).
+   */
   function attack(t: number, fo: FoeRt): void {
-    const u = mercs.find(up);
-    if (!u) return;
-    const c = clock(t), tags: string[] = [];
+    const front = mercs.find(up);
+    if (!front) return;
+    const R = fo.rule, [p0, p1] = fo.parts, c = clock(t), tags: string[] = [], help: FightHelp[] = [], hits: FightHit[] = [], now = mc(t);
     if (c > 1 && !quiet) tags.push(`clock ×${r1(c)}`);
-    let h: FightHit;
-    if (chance(rng, u.m.dodge)) h = { to: u.m.id, amount: 0, hp: Math.round(u.hp), tags, dodged: true };
-    else {
-      if (u.m.damageTaken < 1 - EPS && !quiet) tags.push(u.r.tough ? `tough −${Math.round((1 - u.m.damageTaken) * 100)}%` : `guarded −${Math.round((1 - u.m.damageTaken) * 100)}%`);
-      h = hurtMerc(u, fo.f.hit * c * u.m.damageTaken, tags, true);
-    }
-    // D-1001: Venomous: a hit that lands poisons the merc (Purifying incense removes the mod); Vampiric: the foe drinks a share of its damage
-    if (!h.dodged && mods.has('Venomous') && !u.out) { u.venom = { until: t + F.venomSeconds, dps: venomK * u.m.maxHp }; if (!quiet) h.tags.push('venom'); }
+    const strength = live(fo.str, t), crit = chance(rng, fo.crit);
+    if (strength && !quiet) tags.push(`strength +${Math.round(strength * 100)}%`);
+    if (crit && !quiet) tags.push('crit');
+    const ab = foeAbility(fo.f), scale = ab.scale ?? 0;
+    let mult = c * (1 + strength) * (crit ? F.critMult : 1);
+    if (R.scale === 'own') mult *= 1 + scale * (1 - fo.hp / fo.f.maxHp);
+    const alive = livingMercs();
+    const reach: [MercRt, number][] = R.reach === 'all' ? alive.map(u => [u, p0]) : R.reach === 'two' ? alive.slice(0, 2).map(u => [u, p0])
+      : R.reach === 'cleave' ? alive.slice(0, 2).map((u, i) => [u, i ? p1 : p0]) : [[front, p0]];
+    const poison = (fo.f.mods?.includes('Poisonous') ? AM.Poisonous!.dot! : 0) + (fo.f.poison ?? 0);
     let drank = 0;
-    if (!h.dodged && h.amount > 0 && mods.has('Vampiric') && !offOn(fo, 'Vampiric', t)) { drank = Math.min(fo.f.maxHp - fo.hp, vamp * h.amount); fo.hp += drank; }
-    if (h.down) downMerc(t, u); else draught(t, u);
+    for (const [u, share] of reach) {
+      if (u.out) continue;
+      const exe = R.scale === 'target' ? 1 + scale * (1 - u.hp / u.m.maxHp) : 1, mk = live(u.mark, t);
+      const raw = fo.f.hit * share * mult * exe * u.m.damageTaken * (1 + mk), tg: string[] = quiet ? [] : [...tags];
+      if (!quiet && u.m.damageTaken < 1 - EPS) tg.push(u.r.tough ? `tough −${Math.round((1 - u.m.damageTaken) * 100)}%` : `guarded −${Math.round((1 - u.m.damageTaken) * 100)}%`);
+      if (!quiet && mk) tg.push(`marked +${Math.round(mk * 100)}%`);
+      const h = hurtMerc(u, raw, tg, true);
+      hits.push(h);
+      // the DoTs: the ability's own (the second part's share of the hit), the Poisonous mod's and a starred Poisonous's, each over P.foes.dotSeconds
+      const dot = (R.fx === 'dot' ? (fo.f.hit * p1 * mult * u.m.damageTaken * (1 + mk)) : 0) + poison * raw;
+      if (dot > 0 && !u.out && !h.down) { u.dots.push({ left: dot, per: dot / P.foes.dotSeconds }); quiet || h.tags.push('DoT'); }
+      // D-1001: Venomous: a hit on the front merc poisons it (Purifying incense removes the mod); Vampiric: the foe drinks a share of its damage
+      if (u === front && mods.has('Venomous') && !u.out) { u.venom = { until: t + F.venomSeconds, dps: venomK * u.m.maxHp }; if (!quiet) h.tags.push('venom'); }
+      if (h.amount > 0 && mods.has('Vampiric') && !offOn(fo, 'Vampiric', t)) drank += vamp * h.amount;
+      // the debuffs on the hit merc(s): Knock back (its bar back p1 of the foe's cooldown), Weak, Mark (for the foe's cooldown)
+      if (!u.out && (R.fxAll || u === front)) {
+        if (R.fx === 'knock') { u.next = Math.min(u.next + p1 * fo.f.timer, now + u.m.cooldown); help.push({ kind: 'push', to: u.m.id, next: r1(tm(u.next)) }); }
+        if (R.fx === 'weak') u.weak = { until: t + fo.f.timer, k: p1 };
+        if (R.fx === 'mark') u.mark = { until: t + fo.f.timer, k: p1 };
+      }
+      if (h.down) downMerc(t, u); else draught(t, u);
+    }
+    if (drank > 0) { drank = Math.min(fo.f.maxHp - fo.hp, drank); fo.hp += drank; }
+    // the effects on its own side (help rides on its action, as the mercs' Spirit help)
+    const others = livingFoes().filter(x => x !== fo), give = p1 * hps * fo.f.timer; // "X%" of its HPS, × its cooldown (one heal or block a hit)
+    if (R.fx === 'block') { fo.block = give; help.push({ kind: 'ward', to: fo.f.id, amount: r1(give) }); }
+    if (R.fx === 'ward') { const x = livingFoes()[0]!; x.block = give; help.push({ kind: 'ward', to: x.f.id, amount: r1(give) }); }
+    if (R.fx === 'brace') fo.brace = p1;
+    if (R.fx === 'spikes') fo.spikes = true;
+    if (R.fx === 'selfheal') foeHeal(fo, give, help);
+    if (R.fx === 'heal') { const x = livingFoes().filter(y => y.hp < y.f.maxHp - EPS).sort((a, b) => a.hp / a.f.maxHp - b.hp / b.f.maxHp)[0]; if (x) foeHeal(x, give, help); }
+    if (R.fx === 'rally') for (const x of others) { x.next = Math.max(t, x.next - p1 * fo.f.timer); help.push({ kind: 'rally', to: x.f.id, next: r1(x.next) }); }
+    if (R.fx === 'inspire') for (const x of others) x.str = { until: t + fo.f.timer, k: p1 };
+    if (R.fx === 'empower' && others[0]) others[0].str = { until: t + fo.f.timer, k: p1 }; // "another ally": the front-most other (Claude's, flagged)
+    // its ability mods: Guarded (a Block on its own next hit), Leeching (heals itself)
+    if (fo.f.mods?.includes('Guarded')) fo.block += AM.Guarded!.block! * hps * fo.f.timer;
+    if (fo.f.mods?.includes('Leeching')) foeHeal(fo, AM.Leeching!.heal! * hps * fo.f.timer, help);
     if (!quiet) {
-      events.push({ t: 'act', at: r1(t), unit: fo.f.id, side: 'foe', kind: 'attack', move: 'attack', hits: [h], help: [], next: r1(fo.next + fo.f.timer), tags: [], text: line(t, fo.f.name, 'attack', [h], [], []) });
+      const move = ab.name;
+      events.push({ t: 'act', at: r1(t), unit: fo.f.id, side: 'foe', kind: 'attack', move, hits, help, next: r1(fo.next + fo.f.timer), tags: [], text: line(t, fo.f.name, move, hits, help, []) });
       if (drank >= 0.5) events.push({ t: 'heal', at: r1(t), unit: fo.f.id, amount: Math.round(drank), hp: Math.round(fo.hp), text: `${ts(t)} ${fo.f.name} drinks ${Math.round(drank)} (Vampiric).` });
       flush();
     }
     // Counter Strike (D-0556 item 13a): struck, it strikes back at the foe that hit it, a share of its hit
-    if (!u.out && !fo.out && u.r.counter && !h.dodged) act(t, u, { share: u.r.counter, at: fo });
+    if (!front.out && !fo.out && front.r.counter && hits.some(h => h.to === front.m.id)) act(t, front, { share: front.r.counter, at: fo });
   }
 
   /** D-0977, D-0983: an attack item's shot on its own timer, from its carrier's damage a second (a Bomb in its element, a Scroll in the caster's). */
@@ -326,11 +400,21 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       const on = Object.entries(fo.pois).filter(([, p]) => p.until > t + EPS);
       if (!on.length) continue;
       let sum = 0;
-      for (const [, p] of on) { const d = Math.min(fo.hp, p.dps * typeMult(p.type, fo, t) * ironclad); fo.hp -= d; p.by.dealt += d; sum += d; }
+      for (const [, p] of on) { const d = Math.min(fo.hp, p.dps * typeMult(p.type, fo, t) * ironclad * (fo.f.taken ?? 1)); fo.hp -= d; p.by.dealt += d; sum += d; }
       const down = fo.hp <= EPS;
       if (down) fo.hp = 0;
       quiet || events.push({ t: 'hurt', at: r1(t), unit: fo.f.id, side: 'foe', amount: r1(sum), hp: Math.round(fo.hp), cause: on.map(([, p]) => p.name).join(', '), text: `${ts(t)} ${fo.f.name} −${num(sum)} (${on.map(([, p]) => p.name).join(', ')}) (${hpText(fo.hp, fo.f.maxHp)}).` });
       if (down) downFoe(t, fo);
+      flush();
+    }
+    for (const u of mercs) { // E-0387: the foes' DoTs, a tick of each a second until paid
+      if (u.out || !u.dots.length) continue;
+      const amt = u.dots.reduce((a, d) => a + Math.min(d.left, d.per), 0);
+      for (const d of u.dots) d.left -= Math.min(d.left, d.per);
+      u.dots = u.dots.filter(d => d.left > EPS);
+      const h = hurtMerc(u, amt, ['DoT'], false);
+      quiet || events.push({ t: 'hurt', at: r1(t), unit: u.m.id, side: 'merc', amount: h.amount, hp: h.hp, cause: 'DoT', text: `${ts(t)} ${u.m.name} −${num(h.amount)} (DoT) (${hpText(h.hp, u.m.maxHp)}).` });
+      if (h.down) downMerc(t, u); else draught(t, u);
       flush();
     }
     for (const u of mercs) {
@@ -349,7 +433,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   // E-0043 r8a (speed only): with no foe regenerating, a tick where no unit acts changes nothing, so the loop jumps to a tick or
   // two before the next one that can (Evasive's renewal, the clock's start and, D-1001, the next second while a poison runs, included)
   const skip = !mods.has('Regenerating');
-  const dots = (k: number): boolean => foes.some(fo => !fo.out && Object.values(fo.pois).some(p => p.until > k * dt + EPS)) || mercs.some(u => !u.out && !!u.venom && u.venom.until > k * dt + EPS);
+  const dots = (k: number): boolean => foes.some(fo => !fo.out && Object.values(fo.pois).some(p => p.until > k * dt + EPS)) || mercs.some(u => !u.out && ((!!u.venom && u.venom.until > k * dt + EPS) || u.dots.length > 0));
   const quietUntil = (k: number): number => {
     let x = Infinity;
     for (const u of mercs) if (!u.out) x = Math.min(x, tm(u.next), shoots(u) ? tm(u.itemNext) : Infinity);

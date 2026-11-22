@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, nextRung, oddsText, rung, rungFor, rungsPaid, step, topBar } from '../src/engine';
 import { boxRung, claimRungs } from '../src/engine/base';
-import { makeFoes } from '../src/engine/fight';
+import { edgeLast, makeFoes } from '../src/engine/fight';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -111,14 +111,15 @@ describe('BT-003: the odds read as sims, and a small squad meets stronger foes',
     expect(oddsText({ win: 0.5, sims: { won: 32, of: 64 } })).toBe('50% (32 of 64 sims)');
     expect(oddsText({ win: 0.71 })).toBe('71%');
   });
-  it('the foes of a squad of 1 are P.quest.sizeThreat[0] x the table, per member', () => {
-    const s = newGame({ seed: 1 }), q = { ...s.quest.board[0]!, level: 5, star: 1, size: 1 as const, difficulty: 'easy' as const, mods: [] };
-    q.nodes = [{ kind: 'fight', foes: 2, boss: false, gold: 0, drop: null }];
-    const one = makeFoes(q, 0).reduce((a, f) => a + f.hp, 0);
-    const three = makeFoes({ ...q, size: 3 as const }, 0).reduce((a, f) => a + f.hp, 0);
-    expect(one / (three / 3)).toBeCloseTo(P.quest.sizeThreat[0]! / P.quest.sizeThreat[2]!, 1);
-    expect(P.quest.sizeThreat[0]!).toBeGreaterThanOrEqual(P.quest.sizeThreat[2]!); // E-0207: a solo merc's foes no longer stronger a member (one attack since D-0556)
+  it('E-0387 (R100): a squad of 3 meets the same dealt line with 3x the budget, ÷ its own λ (the plain line\'s edge)', () => {
+    const s = newGame({ seed: 1 }), q = { ...s.quest.board[0]!, level: 5, size: 1 as const, difficulty: 'medium' as const, mods: [], foeRoll: 1 };
+    q.nodes = [{ kind: 'fight', foes: 2, boss: true, gold: 0, drop: null }];
+    const one = makeFoes(q, 0), three = makeFoes({ ...q, size: 3 as const }, 0), sum = (fs: typeof one) => fs.reduce((a, f) => a + f.hp, 0);
+    expect(three.map(f => f.arch)).toEqual(one.map(f => f.arch)); // the line is dealt before the budget
+    const lam = (n: number) => edgeLast(n, one.length, 1, P.foes.fightShare, P.fight.healAfterFight)[1];
+    expect(sum(three) / sum(one)).toBeCloseTo((3 * lam(1)) / lam(3), 1);
   });
+
   it('the board pays for risk: the multiplier 1.75 / 2 / 2.25 / 2.5 by difficulty (D-1019, the one quest table)', () => {
     expect(P.quest.mult).toEqual({ easy: 1.75, medium: 2, hard: 2.25, nightmare: 2.5 });
   });

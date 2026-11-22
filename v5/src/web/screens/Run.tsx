@@ -17,7 +17,7 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, foeText, checkPreview, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, goodIcon, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
 import { StarRow } from '../icons';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
@@ -31,7 +31,7 @@ import { SkillIcon } from '../SkillIcon';
 
 interface Actor {
   id: string; name: string; side: 'merc' | 'foe' | 'prop'; hp: number; max: number; pose: Act; down: boolean; x: number;
-  boss?: boolean; merc?: Merc; family?: string; prop?: string; tokens: string[]; leaving?: boolean;
+  boss?: boolean; merc?: Merc; family?: string; prop?: string; tokens: string[]; leaving?: boolean; info?: string; // info: a foe's line as dealt (E-0387, foeText)
   // in a fight (fightStart): the class and move on the name plate, the attack bar from t0 to t1 (fight seconds); fx: the bar's
   // last jump (push back, rally forward) and glint a ward's shine, each keyed so it replays
   cls?: string | null; move?: string; t0?: number; t1?: number; fx?: { kind: 'push' | 'rally'; key: number }; glint?: number;
@@ -278,6 +278,7 @@ const motionOf = (cls: string | null | undefined): 'lunge' | 'bolt' | 'wave' => 
 /** The name plate's tip: who, the class, the move and the mods on its one attack (D-0631: an improvised one says so, −50%). */
 function plateTip(a: Actor): string[] {
   const b = a.merc && attackOf(a.merc), imp = !!a.merc && !a.merc.battle.length;
+  if (a.side === 'foe' && a.info) return a.info.split(' · ');
   return [a.name, `${a.cls ?? ''}: ${a.move ?? ''}`, imp ? `Improvised with ${bestSkill(a.merc!)}: ${improvisedText()}` : null, b?.mods.length ? `Mods: ${b.mods.map(modLabel).join(', ')}` : null, (!imp && a.merc && styleOf(a.merc)?.skin) || null].filter((x): x is string => !!x);
 }
 
@@ -554,7 +555,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         setNodeNow(idx);
         if (node.kind === 'fight' && foes) {
           c.bosses = new Set(foes.filter(f => f.boss).map(f => f.id));
-          await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, family: run.quest.family, tokens: [] })));
+          await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, family: run.quest.family, info: foeText(f), tokens: [] })));
           if (node.boss) setBanner(`Boss: ${run.quest.bossName}`); // the banner shows beats only; the foes' names are on hover
         } else if (node.kind === 'check') {
           await travel([{ id: 'prop', name: node.skill, side: 'prop', hp: 0, max: 0, pose: 'idle', down: false, x: 66, prop: checkProp(node.skill), tokens: [] }]);
@@ -696,7 +697,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
   ));
   const foeIdx = (id: string): number => foesShown.findIndex(f => f.id === id); // four or more foes: every other one's bars sit higher
   const lines = log.flatMap(l => { const t = shownLine(l.text); return t == null ? [] : [{ ...l, text: t }]; });
-  const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.family}`, q.weak ? `weak to ${typeLabel(q.weak)}, ${q.immune ? 'immune to' : 'resists'} ${typeLabel(q.resist)}` : null];
+  const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.foeType}`, q.weak ? `weak to ${typeLabel(q.weak)}, ${q.immune ? 'immune to' : 'resists'} ${typeLabel(q.resist)}` : null];
   return (
     <section className="screen run">
       <div className="r-top" data-testid="run-top">

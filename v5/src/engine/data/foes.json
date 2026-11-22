@@ -1,0 +1,1225 @@
+{
+ "source": "docs/design/foe-archetypes.artifact.html",
+ "abilities": {
+  "attack": {
+   "name": "Attack",
+   "rule": "a hit on the front foe, at the normal cooldown",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 100,
+     "worth": 100
+    }
+   ]
+  },
+  "heavy": {
+   "name": "Heavy Attack",
+   "rule": "slow, big hits on the front foe: twice the cooldown, twice the hit; 5% more for its overkill",
+   "parts": [
+    {
+     "label": "damage (overkill whiff, + 5%)",
+     "pct": 105,
+     "worth": 105
+    }
+   ]
+  },
+  "quick": {
+   "name": "Quick Attack",
+   "rule": "fast, small hits on the front foe: half the cooldown, half the hit; 5% less, since it wastes less",
+   "parts": [
+    {
+     "label": "damage (− 5%)",
+     "pct": 95,
+     "worth": 95
+    }
+   ]
+  },
+  "cleave": {
+   "name": "Cleave",
+   "rule": "the front foe, and the next for half",
+   "parts": [
+    {
+     "label": "front",
+     "pct": 80,
+     "worth": 80
+    },
+    {
+     "label": "next (counts half)",
+     "pct": 40,
+     "worth": 20
+    }
+   ]
+  },
+  "slowcleave": {
+   "name": "Slow Cleave",
+   "rule": "slow: twice the cooldown and the hit; the front foe, and the next for half; 5% more, as Heavy Attack",
+   "parts": [
+    {
+     "label": "front",
+     "pct": 84,
+     "worth": 84
+    },
+    {
+     "label": "next (counts half)",
+     "pct": 42,
+     "worth": 21
+    }
+   ]
+  },
+  "double": {
+   "name": "Double Attack",
+   "rule": "the front two foes",
+   "parts": [
+    {
+     "label": "each of two (× 1.5)",
+     "pct": 67,
+     "worth": 100
+    }
+   ]
+  },
+  "area": {
+   "name": "Area Attack",
+   "rule": "every foe",
+   "parts": [
+    {
+     "label": "each foe (× 2)",
+     "pct": 50,
+     "worth": 100
+    }
+   ]
+  },
+  "slowarea": {
+   "name": "Slow Area Attack",
+   "rule": "slow: twice the cooldown and the hit, every foe; 5% more, as Heavy Attack",
+   "parts": [
+    {
+     "label": "each foe (× 2)",
+     "pct": 52.5,
+     "worth": 105
+    }
+   ]
+  },
+  "stun": {
+   "name": "Stun",
+   "rule": "Knock back: the front foe's attack bar back 10% of its own cooldown",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 90.5,
+     "worth": 90.5
+    },
+    {
+     "label": "Knock back 10, whiffs 5% (× 100)",
+     "pct": 10,
+     "worth": 9.5
+    }
+   ]
+  },
+  "areastun": {
+   "name": "Area Stun",
+   "rule": "every foe, each Knocked back 10% of its own cooldown",
+   "parts": [
+    {
+     "label": "each foe (× 2)",
+     "pct": 36,
+     "worth": 71.5
+    },
+    {
+     "label": "Knock back 10, all, whiffs 5% (× 100 × 3)",
+     "pct": 10,
+     "worth": 28.5
+    }
+   ]
+  },
+  "weaken": {
+   "name": "Weaken",
+   "rule": "the front foe is Weak (deals 15% less) for a cooldown",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 86.5,
+     "worth": 86.5
+    },
+    {
+     "label": "Weak 15, one, whiffs 10%",
+     "pct": 15,
+     "worth": 13.5
+    }
+   ]
+  },
+  "areaweak": {
+   "name": "Area Weaken",
+   "rule": "every foe, all Weak (deal 15% less) for a cooldown",
+   "parts": [
+    {
+     "label": "each foe (× 2)",
+     "pct": 30,
+     "worth": 59.5
+    },
+    {
+     "label": "Weak 15, all (× 3), whiffs 10%",
+     "pct": 15,
+     "worth": 40.5
+    }
+   ]
+  },
+  "mark": {
+   "name": "Mark",
+   "rule": "the front foe is Marked (takes 10% more from every ally) for a cooldown",
+   "parts": [
+    {
+     "label": "damage: a Witch 77, a Hexer 76",
+     "pct": null,
+     "worth": null
+    },
+    {
+     "label": "Marked 10 × (1 + 2 ÷ its damage ×), whiffs 10%: a Witch 23, a Hexer 24",
+     "pct": 10,
+     "worth": null
+    }
+   ],
+   "byArch": {
+    "Witch": 77,
+    "Hexer": 76
+   }
+  },
+  "guard": {
+   "name": "Guard",
+   "rule": "Block: 20% of its HPS × its cooldown off the next hit it takes",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 82,
+     "worth": 82
+    },
+    {
+     "label": "Block 20, whiffs 10%",
+     "pct": 20,
+     "worth": 18
+    }
+   ]
+  },
+  "wall": {
+   "name": "Shield Wall",
+   "rule": "Block+: 40% of its HPS × its cooldown off the next hit it takes",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 64,
+     "worth": 64
+    },
+    {
+     "label": "Block+ 40, whiffs 10%",
+     "pct": 40,
+     "worth": 36
+    }
+   ]
+  },
+  "brace": {
+   "name": "Brace",
+   "rule": "takes 10% less from the next hit (a % block, for flavour)",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 91,
+     "worth": 91
+    },
+    {
+     "label": "10% of a normal hit, whiffs 10%",
+     "pct": 10,
+     "worth": 9
+    }
+   ]
+  },
+  "spikes": {
+   "name": "Spikes",
+   "rule": "once a cooldown, struck, deals 35% of its hit back (no animation)",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 68.5,
+     "worth": 68.5
+    },
+    {
+     "label": "Strike back 35, whiffs 10%",
+     "pct": 35,
+     "worth": 31.5
+    }
+   ]
+  },
+  "selfheal": {
+   "name": "Self Heal",
+   "rule": "each hit Heals itself 20% of its HPS",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 81,
+     "worth": 81
+    },
+    {
+     "label": "Heal 20, whiffs 5%",
+     "pct": 20,
+     "worth": 19
+    }
+   ]
+  },
+  "heal": {
+   "name": "Heal",
+   "rule": "each hit Heals the most hurt ally 20% of its HPS",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 81,
+     "worth": 81
+    },
+    {
+     "label": "Heal 20, whiffs 5%",
+     "pct": 20,
+     "worth": 19
+    }
+   ]
+  },
+  "ward": {
+   "name": "Ward",
+   "rule": "the front ally gets a Block: 20% of its HPS × its cooldown off its next hit",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 82,
+     "worth": 82
+    },
+    {
+     "label": "Block 20, whiffs 10%",
+     "pct": 20,
+     "worth": 18
+    }
+   ]
+  },
+  "rally": {
+   "name": "Rally",
+   "rule": "pushes the other allies' bars forward 10% of its cooldown; worth more the less its user hits: a Support Mage 84 damage + 16, an Animal Master 81 + 19",
+   "parts": [
+    {
+     "label": "damage (a Support Mage)",
+     "pct": 84,
+     "worth": 84
+    },
+    {
+     "label": "Rally 10 (× 100 × 2 ÷ 1.2), whiffs 5%",
+     "pct": 10,
+     "worth": 16
+    }
+   ],
+   "byArch": {
+    "Support Mage": 84,
+    "Animal Master": 81
+   }
+  },
+  "inspire": {
+   "name": "Inspire",
+   "rule": "every other ally has Strength (deals 15% more) for a cooldown",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 55,
+     "worth": 55
+    },
+    {
+     "label": "Strength 15, all (× 2 ÷ 0.6), whiffs 10%",
+     "pct": 15,
+     "worth": 45
+    }
+   ]
+  },
+  "empower": {
+   "name": "Empower",
+   "rule": "another ally has Strength (deals 15% more) for a cooldown",
+   "parts": [
+    {
+     "label": "damage",
+     "pct": 88,
+     "worth": 88
+    },
+    {
+     "label": "Strength 15, one (× 1 ÷ 1.1), whiffs 10%",
+     "pct": 15,
+     "worth": 12
+    }
+   ]
+  },
+  "dot": {
+   "name": "DoT",
+   "rule": "60% a hit now, 40% damage over the next 3 s",
+   "parts": [
+    {
+     "label": "now",
+     "pct": 60,
+     "worth": 60
+    },
+    {
+     "label": "DoT 44, whiffs 10%",
+     "pct": 44.4,
+     "worth": 40
+    }
+   ]
+  },
+  "puredot": {
+   "name": "Pure DoT",
+   "rule": "20% a light hit, 80% damage over the next 3 s",
+   "parts": [
+    {
+     "label": "now",
+     "pct": 20,
+     "worth": 20
+    },
+    {
+     "label": "DoT 89, whiffs 10%",
+     "pct": 88.9,
+     "worth": 80
+    }
+   ]
+  },
+  "slowpuredot": {
+   "name": "Slow Pure DoT",
+   "rule": "slow cast: twice the cooldown and the hit; 20% a light hit, 80% over time; 5% more, as Heavy Attack",
+   "parts": [
+    {
+     "label": "now",
+     "pct": 21,
+     "worth": 21
+    },
+    {
+     "label": "DoT 93, whiffs 10%",
+     "pct": 93.3,
+     "worth": 84
+    }
+   ]
+  },
+  "areadot": {
+   "name": "Area DoT",
+   "rule": "every foe, the Pure DoT split: a light hit and damage over the next 3 s",
+   "parts": [
+    {
+     "label": "each foe: now (× 2)",
+     "pct": 10,
+     "worth": 20
+    },
+    {
+     "label": "each foe: DoT 44 (× 2), whiffs 10%",
+     "pct": 44.4,
+     "worth": 80
+    }
+   ]
+  },
+  "execute": {
+   "name": "Execute",
+   "rule": "harder the more hurt the foe it hits: × (1 + 0.9 × the share of its HP lost)",
+   "parts": [
+    {
+     "label": "damage at the foe's full HP 77 (× 1.45 averaged)",
+     "pct": 77,
+     "worth": 111.7
+    },
+    {
+     "label": "whiff 10%: its big hits overkill",
+     "pct": null,
+     "worth": -11.7
+    }
+   ],
+   "scale": 0.9
+  },
+  "berserk": {
+   "name": "Berserk",
+   "rule": "harder the more hurt: × (1 + 0.9 × the share of HP lost)",
+   "parts": [
+    {
+     "label": "damage at full HP 77 (× 1.45 averaged)",
+     "pct": 77,
+     "worth": 111.7
+    },
+    {
+     "label": "whiff 10%: the bonus comes late",
+     "pct": null,
+     "worth": -11.7
+    }
+   ],
+   "scale": 0.9
+  }
+ },
+ "archetypes": [
+  {
+   "name": "Guardian",
+   "cls": "Melee",
+   "role": "tank",
+   "ranks": "Sw--",
+   "hp": 0.75,
+   "pool": [
+    "wall",
+    "guard",
+    "spikes",
+    "brace"
+   ],
+   "job": "Holds the front so what stands behind it lives."
+  },
+  {
+   "name": "Heavyweight",
+   "cls": "Melee",
+   "role": "slow, big hits",
+   "ranks": "SS--",
+   "hp": 0.4,
+   "pool": [
+    "heavy",
+    "slowcleave",
+    "stun"
+   ],
+   "job": "Hits rarely and hard; a big hit is wasted on overkill."
+  },
+  {
+   "name": "Rogue",
+   "cls": "Melee",
+   "role": "fast hits",
+   "ranks": "wSw-",
+   "hp": 0.3,
+   "pool": [
+    "quick",
+    "dot",
+    "berserk",
+    "execute"
+   ],
+   "job": "Low defence, high attack: hits fast and dies fast."
+  },
+  {
+   "name": "Balanced Fighter",
+   "cls": "Melee",
+   "role": "fighter",
+   "ranks": "SS--",
+   "hp": 0.6,
+   "pool": [
+    "attack",
+    "cleave",
+    "berserk"
+   ],
+   "job": "The plain fighter, the yardstick the others are read against."
+  },
+  {
+   "name": "Sniper",
+   "cls": "Ranged",
+   "role": "slow shots",
+   "ranks": "-wSS",
+   "hp": 0.2,
+   "pool": [
+    "heavy",
+    "stun",
+    "double",
+    "execute"
+   ],
+   "job": "Big single shots from the back, safe while the front stands."
+  },
+  {
+   "name": "Shooter",
+   "cls": "Ranged",
+   "role": "fast shots",
+   "ranks": "-SSw",
+   "hp": 0.35,
+   "pool": [
+    "quick",
+    "double",
+    "dot"
+   ],
+   "job": "Steady fire from behind."
+  },
+  {
+   "name": "Thrower",
+   "cls": "Ranged",
+   "role": "front-line ranged",
+   "ranks": "SSw-",
+   "hp": 0.5,
+   "pool": [
+    "attack",
+    "guard",
+    "stun"
+   ],
+   "job": "Stands in front and throws; sturdier than a shooter."
+  },
+  {
+   "name": "Alchemist",
+   "cls": "Ranged",
+   "role": "bombs",
+   "ranks": "-wSS",
+   "hp": 0.45,
+   "pool": [
+    "areadot",
+    "weaken",
+    "empower",
+    "puredot"
+   ],
+   "job": "Bombs that poison an area or weaken; brews for its own side."
+  },
+  {
+   "name": "Hexer",
+   "cls": "Magic",
+   "role": "debuffs",
+   "ranks": "-wSS",
+   "hp": 0.4,
+   "pool": [
+    "areaweak",
+    "areastun",
+    "mark"
+   ],
+   "job": "Weakens and slows the whole squad while it hurts."
+  },
+  {
+   "name": "Area Damage Wizard",
+   "cls": "Magic",
+   "role": "area",
+   "ranks": "--SS",
+   "hp": 0.25,
+   "pool": [
+    "area",
+    "slowarea",
+    "cleave",
+    "dot"
+   ],
+   "job": "Hits every merc at once: a glass cannon at the back."
+  },
+  {
+   "name": "Single Target Wizard",
+   "cls": "Magic",
+   "role": "focused",
+   "ranks": "-wSS",
+   "hp": 0.3,
+   "pool": [
+    "heavy",
+    "stun",
+    "weaken",
+    "slowpuredot"
+   ],
+   "job": "One big bolt at the front merc."
+  },
+  {
+   "name": "Frontline Mage",
+   "cls": "Magic",
+   "role": "melee caster",
+   "ranks": "SS--",
+   "hp": 0.55,
+   "pool": [
+    "attack",
+    "cleave",
+    "guard",
+    "brace"
+   ],
+   "job": "Fights in front with an elemental blade."
+  },
+  {
+   "name": "Support Mage",
+   "cls": "Spirit",
+   "role": "buffs, small heal",
+   "ranks": "-SSw",
+   "hp": 0.4,
+   "pool": [
+    "rally",
+    "ward",
+    "heal"
+   ],
+   "job": "Speeds and shields the line, heals a little."
+  },
+  {
+   "name": "Witch",
+   "cls": "Spirit",
+   "role": "curses",
+   "ranks": "-wSS",
+   "hp": 0.35,
+   "pool": [
+    "mark",
+    "dot",
+    "area",
+    "slowpuredot",
+    "areadot"
+   ],
+   "job": "Marks, burns, or hits the whole squad."
+  },
+  {
+   "name": "Paladin",
+   "cls": "Spirit",
+   "role": "tank, buffs",
+   "ranks": "Sw--",
+   "hp": 0.7,
+   "pool": [
+    "wall",
+    "selfheal",
+    "inspire"
+   ],
+   "job": "Holds the front, heals itself, lifts the line behind it."
+  },
+  {
+   "name": "Animal Master",
+   "cls": "Spirit",
+   "role": "flexible",
+   "ranks": "wSSw",
+   "hp": 0.5,
+   "pool": [
+    "quick",
+    "cleave",
+    "stun",
+    "dot",
+    "ward",
+    "heal",
+    "rally",
+    "weaken"
+   ],
+   "job": "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's."
+  }
+ ],
+ "types": [
+  {
+   "name": "Ogres",
+   "resist": "Frost",
+   "weak": "Fire",
+   "people": false,
+   "look": "hulking brutes with thick hide, clubs and boulders, an ogre shaman, war beasts",
+   "lean": {
+    "Guardian": 2,
+    "Heavyweight": 3,
+    "Rogue": 1,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 2,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 2
+   }
+  },
+  {
+   "name": "Vampires",
+   "resist": "Dark",
+   "weak": "Fire",
+   "people": false,
+   "look": "pale nobles and their thralls: quick claws, blood magic, bats and wolves",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 3,
+    "Balanced Fighter": 2,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 2,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 2,
+    "Support Mage": 1,
+    "Witch": 3,
+    "Paladin": 1,
+    "Animal Master": 2
+   }
+  },
+  {
+   "name": "Skeletons",
+   "resist": "Frost",
+   "weak": "Physical",
+   "people": false,
+   "look": "skeleton shields and bone archers, raised by necromancers",
+   "lean": {
+    "Guardian": 3,
+    "Heavyweight": 2,
+    "Rogue": 1,
+    "Balanced Fighter": 3,
+    "Sniper": 2,
+    "Shooter": 3,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 3,
+    "Area Damage Wizard": 2,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 2
+   }
+  },
+  {
+   "name": "Ghosts",
+   "resist": "Physical",
+   "weak": "Storm",
+   "people": false,
+   "look": "the restless dead: wraiths, banshees, wailing shades",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 3,
+    "Balanced Fighter": 1,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 3,
+    "Area Damage Wizard": 2,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 1,
+    "Support Mage": 2,
+    "Witch": 3,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Constructs",
+   "resist": "Fire",
+   "weak": "Storm",
+   "people": false,
+   "look": "clockwork machines: plated walls, turrets, flamers",
+   "lean": {
+    "Guardian": 3,
+    "Heavyweight": 3,
+    "Rogue": 1,
+    "Balanced Fighter": 2,
+    "Sniper": 2,
+    "Shooter": 3,
+    "Thrower": 2,
+    "Alchemist": 2,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 2,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Gargoyles",
+   "resist": "Storm",
+   "weak": "Physical",
+   "people": false,
+   "look": "gargoyles and living statues: stone walls, crushing fists, warding idols",
+   "lean": {
+    "Guardian": 3,
+    "Heavyweight": 3,
+    "Rogue": 1,
+    "Balanced Fighter": 2,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 2,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 2,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 3,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Spirits",
+   "resist": "Physical",
+   "weak": "Dark",
+   "people": false,
+   "look": "nature and ancestor spirits: wisps, totems, spirit animals",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 2,
+    "Balanced Fighter": 1,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 2,
+    "Area Damage Wizard": 2,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 1,
+    "Support Mage": 3,
+    "Witch": 2,
+    "Paladin": 2,
+    "Animal Master": 3
+   }
+  },
+  {
+   "name": "Slimes",
+   "resist": "Physical",
+   "weak": "Frost",
+   "people": false,
+   "look": "oozes and jellies: engulfing blobs, acid spitters",
+   "lean": {
+    "Guardian": 3,
+    "Heavyweight": 2,
+    "Rogue": 2,
+    "Balanced Fighter": 2,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 2,
+    "Alchemist": 3,
+    "Hexer": 1,
+    "Area Damage Wizard": 2,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Demons",
+   "resist": "Fire",
+   "weak": "Frost",
+   "people": false,
+   "look": "muscular brutes from below: horned bruisers, hellfire blades",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 3,
+    "Rogue": 2,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 2,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 3,
+    "Support Mage": 1,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Cultists",
+   "resist": "Fire",
+   "weak": "Physical",
+   "people": true,
+   "look": "robed fanatics: hexes, fire rites, sacrificial knives",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 2,
+    "Balanced Fighter": 1,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 2,
+    "Hexer": 3,
+    "Area Damage Wizard": 2,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 1,
+    "Support Mage": 2,
+    "Witch": 3,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Eldritch",
+   "resist": "Dark",
+   "weak": "Physical",
+   "people": false,
+   "look": "tentacled things from beyond: watching eyes, mind blasts",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 2,
+    "Balanced Fighter": 1,
+    "Sniper": 3,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 3,
+    "Area Damage Wizard": 3,
+    "Single Target Wizard": 3,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Ensorcelled thralls",
+   "resist": "Dark",
+   "weak": "Storm",
+   "people": true,
+   "look": "spellbound fighters with empty eyes, driven by an unseen will",
+   "lean": {
+    "Guardian": 2,
+    "Heavyweight": 2,
+    "Rogue": 2,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 2,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Soldiers",
+   "resist": "Fire",
+   "weak": "Dark",
+   "people": true,
+   "look": "a drilled company: shield line, crossbows, sergeants, a chaplain",
+   "lean": {
+    "Guardian": 3,
+    "Heavyweight": 2,
+    "Rogue": 1,
+    "Balanced Fighter": 3,
+    "Sniper": 2,
+    "Shooter": 3,
+    "Thrower": 2,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 2,
+    "Witch": 1,
+    "Paladin": 2,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Tribesmen",
+   "resist": "Storm",
+   "weak": "Dark",
+   "people": true,
+   "look": "tribal warriors: spears and javelins, shamans, war hounds",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 2,
+    "Rogue": 2,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 3,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 2,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 3
+   }
+  },
+  {
+   "name": "Inquisitors",
+   "resist": "Dark",
+   "weak": "Frost",
+   "people": true,
+   "look": "zealous witch hunters: holy knights, crossbows, burning blades",
+   "lean": {
+    "Guardian": 2,
+    "Heavyweight": 1,
+    "Rogue": 1,
+    "Balanced Fighter": 2,
+    "Sniper": 2,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 3,
+    "Support Mage": 2,
+    "Witch": 1,
+    "Paladin": 3,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Insects",
+   "resist": "Physical",
+   "weak": "Fire",
+   "people": false,
+   "look": "insects and arachnids: carapace walls, stingers, venom sacs",
+   "lean": {
+    "Guardian": 2,
+    "Heavyweight": 2,
+    "Rogue": 3,
+    "Balanced Fighter": 2,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 1,
+    "Alchemist": 3,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Plants",
+   "resist": "Storm",
+   "weak": "Fire",
+   "people": false,
+   "look": "walking thorns and carnivorous blooms: vine walls, spore pods",
+   "lean": {
+    "Guardian": 3,
+    "Heavyweight": 1,
+    "Rogue": 1,
+    "Balanced Fighter": 1,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 2,
+    "Alchemist": 3,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 2,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Mermen",
+   "resist": "Frost",
+   "weak": "Storm",
+   "people": false,
+   "look": "sea folk: trident fighters, net throwers, tide callers",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 1,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 3,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 2,
+    "Support Mage": 2,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 2
+   }
+  },
+  {
+   "name": "Beasts",
+   "resist": "Frost",
+   "weak": "Dark",
+   "people": false,
+   "look": "wild animals: wolves, bears, boars and their pack leaders",
+   "lean": {
+    "Guardian": 2,
+    "Heavyweight": 3,
+    "Rogue": 3,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 2
+   }
+  },
+  {
+   "name": "Dragons",
+   "resist": "Storm",
+   "weak": "Frost",
+   "people": false,
+   "look": "drakes and wyverns with their kobold broods: fire breath, claws",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 3,
+    "Rogue": 1,
+    "Balanced Fighter": 2,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 3,
+    "Single Target Wizard": 2,
+    "Frontline Mage": 2,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Bandits",
+   "resist": null,
+   "weak": null,
+   "people": true,
+   "look": "outlaws of every people: cutthroats, archers, thugs",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 2,
+    "Rogue": 3,
+    "Balanced Fighter": 3,
+    "Sniper": 2,
+    "Shooter": 3,
+    "Thrower": 2,
+    "Alchemist": 2,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  },
+  {
+   "name": "Unknown",
+   "resist": null,
+   "weak": null,
+   "people": false,
+   "look": "dealt a Resist / Weak pair each quest; borrows the other types' sheets (point 146)",
+   "lean": {
+    "Guardian": 1,
+    "Heavyweight": 1,
+    "Rogue": 1,
+    "Balanced Fighter": 1,
+    "Sniper": 1,
+    "Shooter": 1,
+    "Thrower": 1,
+    "Alchemist": 1,
+    "Hexer": 1,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 1,
+    "Paladin": 1,
+    "Animal Master": 1
+   }
+  }
+ ]
+}

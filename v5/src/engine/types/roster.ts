@@ -95,7 +95,8 @@ export interface Merc {
  * never edited by hand (Relic.slot stays the one record of where a relic sits).
  */
 /** D-0457: the effect, every value in whole tenths (a skill's level +0.4 is 4, an attribute's +0.5 is 5). */
-export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>> }
+/** A room relic's effect: work skills in tenths of a level, attributes in tenths; `fight` a Combat or Magic quality's Effectiveness on that class's fight damage (E-0387). */
+export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>>; fight?: Partial<Record<BattleSkill, number>> }
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
 export interface MercDeal {

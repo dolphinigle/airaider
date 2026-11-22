@@ -3,6 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (the one attack's hit, cooldown, type). Reads engine helpers only.
 
 import type { GameState, Merc, Quest } from '../../engine/types';
+import { foeText } from '../../engine/index';
 import { estimateQuest, fightMerc, fighterView, gateChance, matchups, maxHp, nextFight, oddsText, packOf, power, restClear, shownSquad } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
@@ -38,7 +39,7 @@ export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> 
     }
     const e = f.estimate;
     return [
-      `Next fight (node ${f.node + 1}): ${f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}`,
+      `Next fight (node ${f.node + 1}): ${f.foes.map(foeText).join(' | ')}`,
       `  odds ${oddsText(e)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}${clear}`,
     ];
   },

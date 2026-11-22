@@ -148,9 +148,9 @@ export function effLevelText(m: Merc, skill: SkillName): string {
 /** D-0390: the level a unit works and fights at: its real level, held down to what Morale (Terror) supports (the real level and the wage stay). */
 export const workingLevel = (m: Merc): number => Math.min(m.level, supported(m));
 
-/** HP from the working level (D-0390) and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
+/** HP from the working level (D-0390) and CON (R91: P.fight.wpHp × base WP at it; CON +1% a point from 10). */
 export function maxHp(m: Merc): number {
-  return Math.round(levelRow(workingLevel(m)).mercHp * (1 + P.fight.attrHp * attrFrom10(m, 'CON')));
+  return Math.round(P.fight.wpHp * workW(workingLevel(m)) * (1 + P.fight.attrHp * attrFrom10(m, 'CON'))); // E-0387 section 1 (R91): 50 × base WP
 }
 
 /** Weekly wage = round(2 × W(level)) (balance.md; D-0291: rises with level), Temperate −20% / Greedy +20% (D-0298). Thralls draw none (mercs.md Open details). */
@@ -539,7 +539,10 @@ export function roomEffect(relic: Relic, level = 1): WornEffect {
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    const tenths = Math.round((isWorkSkill(q.value) ? roomSkillTenths(star, level) : roomCombatTenths(star, level)) * vb); // D-1062: ÷ (1 + E) on work skills only
+    // E-0387 section 1: a Combat or Magic quality is the room relic's Effectiveness on its classes' fight damage (its star's share, × Value's
+    // bonus), no longer working levels (the level table's 1.2 a level is gone from the fight); a work skill's stays levels (D-1062: ÷ (1 + E))
+    if (!isWorkSkill(q.value)) { const share = relicShare(star) * vb; for (const sk of skills) (out.fight ??= {})[sk as BattleSkill] = (out.fight?.[sk as BattleSkill] ?? 0) + share; continue; }
+    const tenths = Math.round(roomSkillTenths(star, level) * vb);
     for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + tenths;
   }
   return out;
@@ -552,7 +555,7 @@ export function roomEffectText(relic: Relic, m?: Merc): string {
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(Math.round(roomCombatTenths(effStar(x, relic.craftsmanship), m?.level ?? 1) * vb))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
+    ...q.map(x => `+${Math.round(relicShare(effStar(x, relic.craftsmanship)) * vb * 1000) / 10}% ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'} damage`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';

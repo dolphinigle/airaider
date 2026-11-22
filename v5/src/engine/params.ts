@@ -652,42 +652,14 @@ export const P = {
     worldClampUp: 1,
     // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
     levelOffset: { easy: -1, medium: 0, hard: 1, nightmare: 1 } as Record<string, number>, // D-0804: the nightmare at hard's offset, on the world level of the week it was dealt (never eased, D-0750); its foe budget makes it harder
-    // D-0604 (designer: "the increased difficulty shouldnt come from the length but from higher enemy \"budget\""): the enemy budget,
-    // how much foe the WHOLE quest holds, in plain fights. A plain fight is the level table row's foeHp and foeDps × squad size (with
-    // the mods' modThreat, sizeThreat, foeHpScale and foeHitScale, as every fight), HP and damage together: a fight's share scales
-    // both. Each normal fight takes budget ÷ (normal fights + bossShare), the boss fight bossShare of that (fight/index.ts fightShare).
-    // Replaces difficultyThreat (easy 1, medium 0.97, hard 0.92 a fight, with 2 / 3 / 4 fights and the boss fight's HP × 1.4: about
-    // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0217: fitted to the odds the game had (see there)
-    // at the card's own level (easy a level under the world, hard one over): about 2.25 / 2.4 / 3.0 at the world level, 1 / 1.07 / 1.33 of easy's
-    // E-0220: hard 2.5 -> 2.4. After improvised attacks (D-0631), Spirit as a damage type (D-0633) and the auto-player's Prestige fix,
-    // hard at 2.5 read won 85-86% (the target's floor) and its shown odds 40% in bench weeks 41-80 (target 50-62%); at 2.4 won 90-91%,
-    // odds 57%, hard 38-55% of the takes by 30-week band (was 13-37%), rungs at 120 39.3 (37.7). Fixed squads: 0.1 of budget is about
-    // 10 points of a plain squad's hard odds. Deaths stay near 0 at any budget the won line allows (a rule, not this number: E-0220)
-    // E-0240 (D-0644: easy 2 fights, hard 3): easy 2.7 -> 1.9, medium 2.4 -> 2.3, hard 2.4 -> 2.8. A fight's foe is the budget's
-    // share, so easy's two fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three
-    // at 2.4 each two thirds of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120); medium's
-    // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
-    // E-0368 (D-0917): hard 2.8 -> 3.2, nightmare 3.3 -> 3.5: with the flat Morale price the squads level faster and hard's shown odds in
-    // weeks 41-80 read 79-83% at 3.0 (window 50-62%), nightmare 51-58% (aim 27-42% to week 120); 0.1 is about 10 points of a plain squad's odds (E-0220)
-    // E-0370 (the quest rework, D-0991): medium 2.3 -> 3.0 and hard 3.2 -> 3.4, so the right pack is what carries a squad (packed odds medium 83%,
-    // hard about 59% on the calibration states; empty 72% / 47%); nightmare 3.5 -> 3.0 (its elite mod is the threat now: empty 15%, packed 35%)
-    enemyBudget: { easy: 1.7, medium: 3.4, hard: 2.9, nightmare: 2.6 } as Record<string, number>, // E-0372 (the starred mods, D-1000): hard 3.3 -> 2.9, nightmare 2.9 -> 2.6, so the right counters read near the targets (hard 68%, nightmare 48%) // E-0362: 2.8 kept (wk 41-80 hard 63.2% on main, 66.2% with the new habits, 6 x 120; 2.85 read 67.5%: inside the noise, so no move) // E-0355: hard 2.75 -> 2.8 (at 2.75 hard's shown odds wk 41-80 read 60.7-72.2% over five runs against the 50-62% window; at 2.8 56.6 / 63.3 / 61.2% on 6 x 120, 12 x 60, 3 x 240, won 92-94%) // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
-    bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
-    // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
-    // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
-    // E-0207 follow-up (D-0556): squad 1 1.4 -> 1: the founder now has one attack (was two abilities on two 4★ skills), so a solo fight ran
-    // 1.4x long: week-1 solo quests reached the clock in 6 to 53% of fights by move (Guarded Strike 38-53%), at 1 in 2 to 29%
-    // E-0217 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
-    // damage, so at 1.12 its shown medium / hard odds fell to 62 / 26% in weeks 1-20 (main 75 / 35%); at 1.06 73 / 35%
-    sizeThreat: [1, 1.06, 1] as number[],
     // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds); D-0428: a
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
     unknownKinds: { recruit: 16.44, captive: 8.13, material: 75.44 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 16.23, captive: 8.15, material: 75.62 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
-    foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     // D-1000, D-1006 (Claude's reading of "half a star of spread"): each starred mod's star on a card (and its Resist's), drawn evenly
     // from its difficulty's list: easy 1★, medium 1 to 1½★, hard 3★ and nightmare 4★ with half a star either way. D-1000: Immune folds
@@ -784,23 +756,7 @@ innRows: [
     venomSeconds: 3,         // D-1001 (Claude's): a Venomous foe's poison on a merc lasts this long after its last hit (a foe's timer)
     ambushSpeed: 0.5,        // D-1001: "mercs 1/2 slower for the first x seconds"
     typeWeak: 2,             // D-1000: Weakness is a flat x2 (was 1.5); Resist reads its star (modStars.Resist)
-    swarmFoes: 5,            // D-0295; D-1000: Swarm stays at most 5 foes
-    foeTimer: 3,             // balance.md, D-0561 item 7: each foe hits on a 3 s timer
-    bossTimer: 4,            //   the boss on 4 s
-    bossShares: 2,           // balance.md: a boss takes two shares of the fight's totals
-    // D-0561 item 7: the foe table's two scales, so fights land at the toy's pace (a normal fight 15 to 25 s, a boss 25 to 35 s) with the win rate by quest level near main's
-    // E-0207: HP 0.55 (auto-played games' normal fights 18 to 21 s mean, were 30 to 38 at 1); hits 2.0 (1 ÷ 0.55 = 1.82 kept the foes'
-    // damage a fight but the quick bench ran easier than main with Spirit's heals: medium board odds 93% against main's 75% in weeks
-    // 41-80, quest gold 911 against 459 a week in 31-60; at 2.2 a little harder than main: medium 74%, 21 / 18 rungs against 24 / 26)
-    // D-0575 (the designer: "everything to hit a bit harder so combats end sooner, maybe 2/3"): HP 0.55 → 0.367 (× 2/3), hits 2 → 3
-    // (× 1.5) → 2.8 → 2.9 (E-0207 "D-0575 pace": with the opening scaled, games.ts seeds 1-4 x 60 won hard quests 79% at 3.0 against
-    // 90% before the pace, 96% at 2.8; the quick bench then ran richer than main at 2.8 (quest gold wk 31-60 703 against 546) and at
-    // 2.9 (757); the coordinator's two steps used, left at 2.9)
-    // D-0582 (after Spirit's help, the Magic and slow-move prices and D-0583's place passive): 2.9 → 3.0. games.ts seeds 1-4 x 60
-    // at 2.9: hard 89%, medium 94%, normal fights 13.1 s, boss 20.0 s (every line met) but the quick bench ran rich (quest gold wk
-    // 31-60 770 / 891 a week against main 694d104a's 546 / 453); at 3.0: hard 92%, medium 93%, normal 11.8 s, boss 18.9 s, bench
-    // gold 641 (+17%) / 774 (+71%): nearer main, the 1 x 120 seed still rich (the two bench runs used)
-    foeHpScale: 0.367, foeHitScale: 3,
+    // E-0387: the foe table's scales, the foe timers and the boss's shares are gone (fight/foes.ts derives every foe)
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
     // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
     // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive
@@ -907,12 +863,6 @@ innRows: [
     // estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill. E-0039 r4: fit by calib.ts
     // to 22,000 sim fights (real squads, first fights and HP-carried later ones; was 3.5 / 1.4 from 600)
     estimateSteep: 3, estimateMid: 1.5,
-    // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod on a quest multiplies its foes' HP and damage by this,
-    // measured on the sim with the auto-player's squads (modwin.ts) so each mod's quests win about alike
-    // (r7 at 1 each, sim, fights only: hard Swarm 76%, Single target 37%, all 55%; medium Swarm 95%, Regenerating 57%, all 80%)
-    // E-0372 (D-1000, D-1001: the starred mods bite on their own now; the old fit, Swarm 1.5, Evasive 0.96, Thorns 1.09, Regenerating 0.745,
-    // is gone): Volatile and Venomous kill a packed squad before their counter engages (hard right 2% / 18% at 1), so their foes are smaller
-    modThreat: { 'Single target': 0.86, Volatile: 0.6, Venomous: 0.75 } as Record<string, number>,
     // E-0043 r8a: the shown odds (board, run screen, auto-player) play the real fight out this many times with HP carried
     // (fight/index.ts playOut; local seeds, never s.rng), stopping at the first count (or half the runs) when every run so far won or every
     // one lost; the analytic estimate below under-read a fight's HP cost 1.3–2.3× (E-0042) and its bins sat up to 20 points off
@@ -927,6 +877,52 @@ innRows: [
       'squad 1': [1.15, 1.17], 'squad 2': [1.09, 1.15], 'squad 3': [1.1, 1.41],
       Swarm: [0.97, 0.93], 'Single target': [0.99, 1.03], Evasive: [1.07, 0.96], Thorns: [1, 0.91], Regenerating: [1.07, 0.98],
     } as Record<string, [number, number]>,
+    // E-0387 build spec section 1 (R91, R94): a merc in a fight: max HP = wpHp × base WP at its working level (× CON, attrHp); damage a
+    // second = wpDps × base WP at its ability level (× Tall/Short, × its room relic's Effectiveness). Replace the level table's mercHp / mercDps.
+    wpHp: 50,                // R91 (D-1103 points 86-88): merc HP = 10 × its damage a second before Effectiveness = 50 × base WP
+    wpDps: 5,                // R94 (D-1103 point 82): "put multiplier as 5 then for wp -> dps"
+  },
+
+  // ------------------------------------------------------------ the foe generator (R88-R100 with the derived length, D-1103 points 132-162; E-0387 build spec sections 2-5)
+  // The foes of every fight are dealt with the quest card (R100 step 1) and derived on paper from the balanced merc of its difficulty and
+  // level (R93-R94): no foe table, no enemy budget, no squad-size or mod threat (the counter mods sit outside the budget, R99).
+  foes: {
+    versionBonus: 0.5,       // R100 step 2 (Claude's, D-1103 point 142): a foe's weight × (1 + this a rarity step): normal 1, elite 1.5, boss 2
+    roll: [0.9, 1.1] as [number, number],   // R100 step 2 (D-1103 point 139): each foe's weight × uniform(roll)
+    count: [2, 4] as [number, number],      // R100 step 1 (point 136): foes a fight, random, every difficulty; no mod moves it (point 132)
+    fightShare: 0.15,        // R100 step 4 (Claude's 15%): a normal fight deals this share of the squad's max HP (nobody falls)
+    // R100 step 5 / R95 ("a later simulation may add a slight multiplier"), E-0387 power bands: × 1 ÷ 1.18 puts the balanced squad at one
+    // injury (R95 "a balanced fight may cost one"); Claude's reading, flagged. On the last fight's foe damage only (easy's one fight too)
+    edgeMargin: 0.85,
+    length: { normal: 10, easy: 12, boss: 20 } as Record<string, number>, // R90 (D-1103 point 57: 10 s, a boss 20 s); point 138: easy's elite-led fight 12 s
+    cooldown: 2,             // Claude's, open (Foe Archetypes: waits for the combat rework): section 4's reference c, the shortest R94's whole numbers allow; a foe ability's normal cooldown
+    slowCd: 2, quickCd: 0.5, // Foe Archetypes sections 1, 5: Heavy Attack and the Slow variants twice the cooldown (and so twice the hit), Quick Attack half
+    mediumElite: 0.5,        // R100 step 1 (point 136: "sometimes on medium"; Claude's, point 143): a medium quest has an elite (in its first normal fight) this often
+    fights: { easy: [1, 1], medium: [2, 2], hard: [2, 3], nightmare: [3, 3] } as Record<string, [number, number]>, // R88 (D-1103 point 49): hard 2 or 3 at random
+    leeway: [0.8, 1] as [number, number],   // R95 (D-1103 point 82): easy's budget × uniform(leeway)
+    questRoll: [0.95, 1.05] as [number, number], // R96 (point 83): the quest's ±5% roll on its foes (the reward has no roll of its own, so its own)
+    // R93: the balanced merc's combat Effectiveness E(d, L) = (1 + relic) × (1 + modWorth × mods) × pack − 1, relic and mods linear between
+    // the jump levels (principle 12), clamped at the ends: the room relic 0 / 0 / 2.5 / 10 / 22.5%, the ability mods 0.5 / 0.95 / 1.95 / 3.41 / 4.1
+    eLevels: [1, 6, 11, 16, 21] as number[],
+    relic: [0, 0, 0.025, 0.1, 0.225] as number[],
+    mods: [0.5, 0.95, 1.95, 3.41, 4.1] as number[],
+    modWorth: 0.1,           // D-0294, point 106: an ability mod is worth +10% (also a foe's ability mod on its damage weight, point 135)
+    pack: { easy: 1, medium: 1.1, hard: 1.28, nightmare: 1.612 } as Record<string, number>, // R93: the balanced pack by difficulty
+    rankWant: { S: 3, w: 1, '-': 0 } as Record<string, number>, // Foe Archetypes section 1 step 2: strong 3, weak 1
+    modStar: { normal: 1, elite: 2, boss: 3 } as Record<string, number>, // point 141: a foe's ability-mod count from P.fight.modOdds at this star by version
+    // Enemy Mods section 2 (R98): starred mods by difficulty: how many the quest deals and their stars (half steps, rolled per mod)
+    starred: { easy: { n: 1, stars: [1, 1] }, medium: { n: 1, stars: [1, 1.5] }, hard: { n: 2, stars: [2.5, 3.5] }, nightmare: { n: 2, stars: [3.5, 4.5] } } as Record<string, { n: number; stars: [number, number] }>,
+    starCurve: [1.2, 1.8] as [number, number], // R98: f(★) = 1.2 + 1.8 × ((★ − 1) ÷ 4)², the relic curve
+    poisonStar: 1.1,         // R98: starred Poisonous adds a DoT of 1.1 × (f − 1) of the hit (whiff included)
+    dotSeconds: 3,           // Foe Archetypes section 4 (point 100): a DoT runs over the next 3 s
+    // Foe Archetypes 5b (points 106, 110): the ability mods a foe is dealt, each worth about +10%: Potent +10% hit, Keen +10% crit (× critMult),
+    // Quick cooldown × 0.917, Heavy cooldown × 1.5 and hit × 1.68, Guarded Block 11 (of its HPS × cooldown) on its own next hit taken,
+    // Leeching heals itself 10.5% of its HPS each hit, Poisonous a DoT of 11% of the hit over dotSeconds. The pool's other mods (Stunning,
+    // Weakening, Strengthening, Berserking, Executioner, Slow Start, Lumbering, Element) are not dealt to foes yet (Claude's, flagged)
+    abilityMods: {
+      Potent: { hit: 1.1 }, Keen: { crit: 0.1 }, Quick: { cd: 0.917 }, Heavy: { cd: 1.5, hit: 1.68 },
+      Guarded: { block: 0.11 }, Leeching: { heal: 0.105 }, Poisonous: { dot: 0.11 },
+    } as Record<string, { hit?: number; crit?: number; cd?: number; block?: number; heal?: number; dot?: number }>,
   },
 
   // ------------------------------------------------------------ loot: a budget becomes things (docs/design/loot.md; D-1097, D-1098, D-1099; engine/loot)

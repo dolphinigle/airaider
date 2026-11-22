@@ -4,6 +4,7 @@ import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types
 import { typeLabel } from '../../engine/data';
 import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
+import { foeText, makeFoes } from '../../engine/index';
 import { metLines } from './roster';
 import { chipText } from './fight';
 
@@ -16,7 +17,7 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const starWord = (star: number): string => `★${star} ${starRarity(star)}`;
 
 function nodeText(n: QuestNode): string {
-  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : 'Fight'} (${n.foes} foes, ${n.gold}g)`;
+  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : n.elite ? 'Elite fight' : 'Fight'} (${n.foes} foes, ${n.gold}g)`;
   const fail = n.fail.kind === 'fail' ? 'FAILS QUEST' : `−${n.fail.amount}g`;
   return `${n.skill} check (pass +${n.pass.amount}g / fail ${fail})`;
 }
@@ -32,9 +33,11 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
   const rs = q.resist ? modStar(q, 'Resist') : 0;
   const type = q.weak || q.resist ? ` · ${q.weak ? `weak ${typeLabel(q.weak)} (x${P.fight.typeWeak})` : ''}${q.weak && q.resist ? ', ' : ''}${q.resist ? `resists ${typeLabel(q.resist)} ${starWord(rs)} (${modText('Resist', rs)})` : ''}` : ' · no weak/resist';
   const out = [
-    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
+    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · ${q.foeType}${type}${q.targeted ? ' · TARGETED' : ''}`,
     ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
-    `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
+    `     ${q.hook}`,
+    // E-0387: each fight's foes as dealt: name, version and archetype, ability, mods, HP and hit
+    ...q.nodes.flatMap((n, k) => (n.kind === 'fight' ? [`     node ${k + 1} foes: ${makeFoes(q, k).map(foeText).join(' | ')}`] : [])),
     `     mods: ${modChips(q).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`,
     `     REWARD on a win: ${rewardText(q)} (the gold banked fight by fight, × the squad's CHA; each find on its node)`,
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7

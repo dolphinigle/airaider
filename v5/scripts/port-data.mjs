@@ -1,6 +1,7 @@
 // npm run port-data: port the v5 design pages' data into clean JSON for the engine.
 //   docs/production-chains.html → src/engine/data/ledger.json   (goods, needs, dreads, Prestige toggles, building cards)
 //   docs/research-mock.html     → src/engine/data/research.json  (research tree, building trees)
+//   docs/design/foe-archetypes.artifact.html → src/engine/data/foes.json (foe abilities, archetypes, enemy types)
 // How: take each page's inline <script>, cut out the top-level declarations we need (consts and the helpers they call,
 // found by name and ended by a bracket scanner that skips strings and comments), evaluate only those in a node:vm
 // sandbox with a stub document/window (no render code runs), then normalize positional arrays into named fields.
@@ -217,6 +218,26 @@ for (const [b, t] of Object.entries(trees)) {
 }
 const research = { source: 'docs/research-mock.html', sections, trees, genericTree };
 
+// ---------- design/foe-archetypes.artifact.html → foes.json (D-1103 points 89-152; the build spec E-0387) ----------
+// AB: the abilities (each part [label, %/s, worth]); CLS: the sixteen archetypes by class; TYPES: the 22 enemy types and their leanings.
+// Where a part's %/s is per archetype (Mark "77 / 76", Rally's damage in its rule text), the page names each archetype's number in
+// words ("a Witch 77, a Hexer 76"): read them as `byArch` (the archetype's damage %/s), so no number is typed here.
+const FA = 'design/foe-archetypes.artifact.html';
+const F = plain(load(FA, ['AB', 'CLS', 'TYPES']));
+const perArch = text => Object.fromEntries([...String(text).matchAll(/\ban? ([A-Z][A-Za-z ]+?) (\d+(?:\.\d+)?)\b/g)].map(m => [m[1], +m[2]]));
+const abilities = Object.fromEntries(Object.entries(F.AB).map(([id, a]) => {
+  const parts = a.p.map(([label, pct, worth]) => ({ label, pct: typeof pct === 'number' ? pct : null, worth: typeof worth === 'number' ? worth : null }));
+  const byArch = typeof a.p[0][1] === 'string' ? perArch(a.p[0][0]) : /an? [A-Z][A-Za-z ]+ \d+ damage/.test(a.r) ? perArch(a.r) : null;
+  const scale = /× \(1 \+ ([\d.]+) ×/.exec(a.r); // Berserk and Execute: × (1 + 0.9 × the share of HP lost)
+  if (parts[0].pct == null && !byArch) warn(FA, `${id}: no damage %/s`);
+  return [id, { name: a.n, rule: a.r, parts, ...(byArch ? { byArch } : {}), ...(scale ? { scale: +scale[1] } : {}) }];
+}));
+const CLASS = { melee: 'Melee', ranged: 'Ranged', magic: 'Magic', spirit: 'Spirit' };
+const archetypes = F.CLS.flatMap(c => c.a.map(a => ({ name: a.n, cls: CLASS[c.k], role: a.role, ranks: a.rk, hp: a.hp, pool: a.pool, job: a.job })));
+for (const a of archetypes) for (const id of a.pool) if (!abilities[id]) warn(FA, `${a.name}: pool ability ${id} not in AB`);
+for (const t of F.TYPES) for (const a of archetypes) if (!(t.lean[a.name] >= 1)) warn(FA, `${t.name}: no lean for ${a.name}`);
+const foes = { source: `docs/${FA}`, abilities, archetypes, types: F.TYPES };
+
 // ---------- write ----------
 // The pages cite their records ("(D-0427)", "upgrade (D-0799):"); the game shows this text to the player, who never sees a record
 // id, so every string value loses its ids here: an id alone in brackets drops with the brackets, "(D-0574: the one Magic building)"
@@ -237,7 +258,9 @@ mkdirSync(OUT, { recursive: true });
 const write = (f, j) => writeFileSync(resolve(OUT, f), JSON.stringify(clean(j), null, 1) + '\n');
 write('ledger.json', ledger);
 write('research.json', research);
+write('foes.json', foes);
 
 console.log(`ledger.json    ${buildings.length} buildings in ${categories.length} categories · ${goods.length} goods (${goods.filter(g => g.raw).length} gathered) · ${Object.keys(needs).length} needs · ${Object.keys(dreads).length} dreads · ${Object.keys(prestige).length} Prestige buildings`);
 console.log(`research.json  ${sections.length} sections · ${rIds.length} research nodes · ${Object.keys(trees).length} building trees (${Object.values(trees).reduce((a, t) => a + t.length, 0)} nodes) + generic tree (${genericTree.length})`);
+console.log(`foes.json      ${Object.keys(abilities).length} abilities · ${archetypes.length} archetypes · ${F.TYPES.length} enemy types`);
 if (warnings.length) { console.log(`\n${warnings.length} data notes:`); for (const w of warnings) console.log('  - ' + w); }

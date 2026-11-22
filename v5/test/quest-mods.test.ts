@@ -97,18 +97,11 @@ describe('D-1000, D-1001: each mod bites by its star', () => {
 
 describe('D-1001: the Swarm\'s Guardian', () => {
   const swarm = (star: number): Quest => { const s = hardGame(5), q = s.quest.board.find(x => x.difficulty === 'hard')!; q.mods = ['Swarm']; q.stars = { Swarm: star }; q.nodes.forEach(n => { if (n.kind === 'fight') n.foes = 5; }); return q; };
-  it('five foes, the first a Guardian with the star\'s times a normal foe\'s HP; the boss stands behind it', () => {
-    for (const star of [1, 3, 5]) {
-      const q = swarm(star);
-      const fs = makeFoes(q, 0), plain = fs.find(f => !f.guard && !f.boss)!;
-      expect(fs).toHaveLength(5);
-      expect(fs[0]!.guard).toBe(true);
-      expect(Math.abs(fs[0]!.hp / plain.hp / starValue('Swarm', star) - 1)).toBeLessThan(0.02);
-      expect(fs[0]!.hit).toBeCloseTo(plain.hit, 1);
-      const last = q.nodes.length - 1, boss = makeFoes(q, last);
-      expect(boss[0]!.guard).toBe(true);
-      expect(boss.findIndex(f => f.boss)).toBeGreaterThan(0);
-    }
+  it('E-0387 section 4 (point 132): Swarm no longer moves the line: a card carrying it keeps its dealt foes (2-4, no Guardian; its removal is Build 3\'s)', () => {
+    const q = hardGame(5).quest.board.find(x => x.difficulty === 'hard')!, plain = q.nodes.map((n, i) => makeFoes(q, i));
+    const sw = { ...q, mods: ['Swarm'], stars: { Swarm: 5 } } as Quest;
+    q.nodes.forEach((n, i) => { if (n.kind === 'fight') { expect(makeFoes(sw, i)).toEqual(plain[i]); expect(plain[i]!.some(f => f.guard)).toBe(false); } });
+    expect(starValue('Swarm', 1)).toBeGreaterThan(0); // its star table stays for the sim's Guardian rule below
   });
   it('a single-target hitter strikes the Guardian first; a bomb hits every foe past it; Arcana the foe with the most HP', () => {
     const fs = [foe('g', { hp: 2500, maxHp: 2500, guard: true }), foe('b1'), foe('b2'), foe('b3'), foe('b4')];
@@ -192,11 +185,11 @@ describe('D-1003: the Spirit blessings: quest-wide, the whole squad, even with t
     const lifted = fightLine(s, others, hp, pack); // the carrier is not in the line (down): its blessing still counts
     others.forEach((m, i) => {
       const phys = bare[i]!.cls === 'Melee' || bare[i]!.cls === 'Ranged';
-      expect(lifted[i]!.hit, m.name).toBeCloseTo(bare[i]!.hit * (phys ? 1 + P.items.blessPhysical : 1));
+      expect(Math.abs(lifted[i]!.hit - bare[i]!.hit * (phys ? 1 + P.items.blessPhysical : 1)), m.name).toBeLessThanOrEqual(0.5); // R94: whole hits
     });
     expect(fightLine(s, others, hp, { [carrier.id]: 'vigil' }).map(f => f.cooldown)).toEqual(bare.map(f => f.cooldown / (1 + P.items.blessSpeed)));
     const nw = fightLine(s, others, hp, { [carrier.id]: 'nullward' });
-    others.forEach((_, i) => expect(nw[i]!.hit).toBeCloseTo(bare[i]!.hit * (bare[i]!.cls === 'Magic' || bare[i]!.cls === 'Spirit' ? 1 + P.items.blessMagic : 1)));
+    others.forEach((_, i) => expect(Math.abs(nw[i]!.hit - bare[i]!.hit * (bare[i]!.cls === 'Magic' || bare[i]!.cls === 'Spirit' ? 1 + P.items.blessMagic : 1))).toBeLessThanOrEqual(0.5));
     expect(blessingsOf({ a: 'purifying', b: 'purifying', c: 'whetstone' })).toEqual(['purifying']); // one blessing counts once
   });
 });

@@ -8,6 +8,7 @@ import { DREADS, DREAD_KEY, OLD_SKILL_CLASS, isWorkSkill, isBattleSkill, type Sk
 export * from './content';
 export * from './icons';
 export * from './battleItems';
+export * from './foes';
 
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 

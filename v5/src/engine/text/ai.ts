@@ -477,7 +477,7 @@ function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>
 function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[], ok: Record<string, unknown>, picks: boolean, quiet: boolean, ev: GameEvent[]): void {
   if (!q.deal) return;
   if (picks) {
-    if (ok.mods) { const was = q.mods; q.mods = ok.mods as BattleMod[]; fixFoeCounts(s, q, was); }
+    if (ok.mods) q.mods = ok.mods as BattleMod[]; // E-0387: no mod moves the foe count (Swarm and Single target are not dealt)
     if (ok.checks) { const ks = ok.checks as SkillName[]; let i = 0; for (const n of q.nodes) if (n.kind === 'check') n.skill = ks[i++ % ks.length]!; regate(q); }
     if (typeof ok.pair === 'string' && req.pairs) {
       const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
@@ -504,17 +504,6 @@ function regate(q: Quest): void {
   }
 }
 
-/** D-0310: Swarm and Single target set every fight's foe count; leaving them, a fight takes a count in the usual range (hashed, no rng). */
-function fixFoeCounts(s: GameState, q: Quest, was: BattleMod[]): void {
-  const fixed = (ms: BattleMod[]): boolean => ms.includes('Swarm') || ms.includes('Single target');
-  const [lo, hi] = [P.quest.foeCount[0]!, P.quest.foeCount[1]!];
-  q.nodes.forEach((n, i) => {
-    if (n.kind !== 'fight') return;
-    if (q.mods.includes('Swarm')) n.foes = P.fight.swarmFoes;
-    else if (q.mods.includes('Single target')) n.foes = 1;
-    else if (fixed(was)) n.foes = lo + (hash(`${s.seed}:${q.id}:${i}:foes`) % (hi - lo + 1));
-  });
-}
 
 /** D-0358, D-0599: the bubbles land on nodes not played yet (a late reply never changes a played scene); the Reward lines until the
  *  run has ended (a reply landing after the Reward showed keeps its stock lines). */

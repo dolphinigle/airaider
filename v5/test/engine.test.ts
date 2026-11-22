@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, questBudget, questWp, step, wage, workW } from '../src/engine';
-import { fightShare, makeFoes } from '../src/engine/fight';
+import { balancedMerc, edgeLast, makeFoes } from '../src/engine/fight';
 import { sameCmd } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
@@ -157,13 +157,15 @@ describe('params follow docs/design/balance.md', () => {
     expect(questBudget(s, 3, 'hard', questWp(s, 12))).toBe(Math.round((3 + 2 * q.itemWp[0]! + q.itemWp[2]!) * wp(12) * q.mult.hard! * P.base.wpToGold)); // two T1, one T3
     expect(questBudget(s, 3, 'nightmare', questWp(s, 17))).toBe(Math.round((3 + q.itemWp[0]! + q.itemWp[2]! + q.itemWp[3]!) * wp(17) * q.mult.nightmare! * P.base.wpToGold)); // one T1/T2, one T3, one T4
   });
-  it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
-    const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat
-    q.nodes = [{ kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
-    const foes = makeFoes(q, 0, s.rng);
-    const k = P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes; D-0561 item 7: × the foe scales
-    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2 * k * P.fight.foeHpScale * fightShare(q, true), -1); // D-0604: × the fight's share of the enemy budget (a one-fight quest: all of it)
-    expect(foes.find(f => f.boss)!.hp).toBeCloseTo(2 * foes.find(f => !f.boss)!.hp, -1);
-    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2 * k * P.fight.foeHitScale * fightShare(q, true), 1);
+  it('E-0387 (R100): a one-fight quest\'s foes hold the derived budget: HP N x Y x T x leeway x roll ÷ λ, the balanced merc\'s numbers', () => {
+    const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, size: 2 as const, difficulty: 'easy' as const, mods: [] };
+    q.nodes = [{ kind: 'fight', foes: 3, boss: false, gold: 0, drop: null }];
+    const foes = makeFoes(q, 0, s.rng), { Y } = balancedMerc('easy', 10), [, lam] = edgeLast(2, foes.length, 1, P.foes.fightShare, P.fight.healAfterFight);
+    const hp = foes.reduce((a, f) => a + f.hp / (f.taken ?? 1), 0), B = 2 * Y * P.foes.length.easy! * (q.foeRoll ?? 1); // Resistant shows HP ÷ f
+    expect(hp).toBeGreaterThanOrEqual((B * P.foes.leeway[0]) / lam - foes.length); // whole numbers: within a point a foe
+    expect(hp).toBeLessThanOrEqual((B * P.foes.leeway[1]) / lam + foes.length);
+    expect(foes.filter(f => f.ver === 'elite')).toHaveLength(1); // easy: an elite-led fight, no boss
+    expect(foes.some(f => f.boss)).toBe(false);
   });
+
 });

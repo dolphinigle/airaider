@@ -9,6 +9,7 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
+  foeText, makeFoes,
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
@@ -94,7 +95,7 @@ function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
         const drop = n.drop ? `🎁 ${dropTip(n.drop)}` : null;
         if (n.kind === 'fight') {
           const fe = est.fights[f++];
-          const lines = [n.boss ? `☠ Boss fight: ${q.bossName}` : '⚔ Fight', `${n.foes} foes: ${q.foeNames.join(', ')}`,
+          const lines = [n.boss ? `☠ Boss fight: ${q.bossName}` : n.elite ? '⚔ Elite fight' : '⚔ Fight', ...makeFoes(q, i).map(foeText), // E-0387: each foe as dealt
             fe && fe.sims?.of ? `win ${pct(fe.win)} with ${first(s, sq)}, from ${fe.sims.of} test fights` : null, `🪙 ${n.gold} when won`, drop];
           return <NodeChip key={i} size="sm" icon={n.boss ? '☠' : '⚔'} corner={n.drop ? '🎁' : undefined} pct={fe?.sims?.of ? fe.win * 100 : undefined} tip={lines} />;
         }
@@ -127,7 +128,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
     </span>
     <span className="qb-art">
       <FoeArt key={q.family} q={q} />
-      <span className="qb-fam" {...tip([q.family, `boss ${q.bossName}`])}>{FAMILY_ICON[q.family]}</span>
+      <span className="qb-fam" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}>{FAMILY_ICON[q.family]}</span>
       <span className="qb-types">
         <TypeChips q={q} />
       </span>

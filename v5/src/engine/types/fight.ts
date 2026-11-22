@@ -31,7 +31,20 @@ export interface FightMerc {
   spent?: boolean;         // its once-a-quest item (draught, salts) was used in an earlier fight
 }
 
-export interface Foe { id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean; guard?: boolean } // guard: D-1001, the Swarm's Guardian
+/** E-0387: a foe's version (Foe Archetypes section 3): normal, elite (one rarity step), boss (two). */
+export type FoeVersion = 'normal' | 'elite' | 'boss';
+/** R98: a starred enemy mod on a foe and its star (Enemy Mods section 2). */
+export interface FoeStarMod { mod: 'Tough' | 'Resistant' | 'Strong' | 'Fast' | 'Poisonous'; star: number }
+/**
+ * A foe in a fight. `hit`: its ability's 100% hit (whole, R94), `timer` its cooldown, both after its static mods (Potent, Heavy, Quick,
+ * Strong, Fast). E-0387 (fight/foes.ts dealLine): `arch` its archetype, `ver` its version, `ability` its Foe Archetypes ability id, `mods` its
+ * ability mods, `starred` its starred mods; `taken` the share of every hit it takes (Resistant: 1 ÷ f), `poison` its hits' DoT share
+ * (starred Poisonous). A hand-built foe without them is a plain Attack. guard: D-1001, the Swarm's Guardian.
+ */
+export interface Foe {
+  id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean; guard?: boolean;
+  arch?: string; ver?: FoeVersion; ability?: string; mods?: string[]; starred?: FoeStarMod[]; taken?: number; poison?: number;
+}
 
 export interface FightInput {
   level: number;           // the quest level (foe table row)

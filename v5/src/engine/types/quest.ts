@@ -5,6 +5,7 @@ import type { BattleMod, DamageType, Family, SkillName, StarredMod } from '../da
 import type { EliteMod } from '../data/battleItems';
 import type { Item } from './inventory';
 import type { Ticket } from './roster';
+import type { Foe } from './fight';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
@@ -29,7 +30,9 @@ export interface Lootbox { star: number; worth: number; contents: Drop[]; gold: 
 export interface CheckOutcome { kind: 'grow' | 'shrink' | 'fail'; amount: number }
 
 export type QuestNode =
-  | { kind: 'fight'; foes: number; boss: boolean; gold: number; drop: Drop | null } // gold banked when the fight is won
+  // gold banked when the fight is won; E-0387: `line` its foes as dealt with the card (fight/foes.ts dealLine; names from the card's, makeFoes),
+  // `elite` an elite leads it (easy's one fight; hard and nightmare every normal fight; medium's first at P.foes.mediumElite)
+  | { kind: 'fight'; foes: number; boss: boolean; gold: number; drop: Drop | null; elite?: boolean; line?: Foe[] }
   | { kind: 'check'; skill: SkillName; pass: CheckOutcome; fail: CheckOutcome; drop: Drop | null };
 
 /** One quest card (quests.md "The quest card"). */
@@ -38,7 +41,9 @@ export interface Quest {
   difficulty: Difficulty;
   level: number;
   size: 1 | 2 | 3;         // squad size, set on the card (D-0293)
-  family: Family;
+  family: Family;          // the foes' art sheet: the enemy type's nearest family (data/foes.ts artFamily; no new images, E-0387)
+  foeType: string;         // E-0387 (D-1103 points 144-152): the enemy type (data/foes.ts ENEMY_TYPES); its Weak / Resist are the card's
+  foeRoll?: number;        // R96: the quest's ±5% roll on its foes' budget (P.foes.questRoll)
   weak: DamageType | null;
   resist: DamageType | null;
   immune: boolean;         // D-0310's Immune; D-1000: folded into Resist's top stars, so never dealt now (always false)

@@ -3,9 +3,9 @@
 // and injuries with the quest run, Power and the estimate. Every merc and fight is built explicitly (no auto-played weeks).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
-import { attackType, estimateFight, estimateQuest, fighterView, fightMerc, fightShare, makeFoes, matchups, power, rulesFor, rulesOf, runFight, starValue, traitWants } from '../src/engine/fight';
+import { attackType, balancedMerc, edgeLast, estimateFight, estimateQuest, fighterView, fightMerc, makeFoes, matchups, power, rulesFor, rulesOf, runFight, starValue, traitWants } from '../src/engine/fight';
 import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
-import { DAMAGE_TYPES, ELEMENTS, FAMILY_TYPES, MOVES, classMoves, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
+import { ARCHETYPE, DAMAGE_TYPES, ELEMENTS, ENEMY_TYPE, MOVES, artFamily, elementType, classMoves, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { hardGame } from './unlock-helpers';
 import { eventLine } from '../src/cli/screen';
@@ -455,53 +455,54 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
 describe('combat.md: foes and battle mods', () => {
   const boards = (): Quest[] => Array.from({ length: 40 }, (_, i) => hardGame(100 + i).quest.board).flat(); // D-0804: the hard quest on (its Immune, its three fights)
 
-  it('C17: Swarm fights have 5 foes, Single target fights 1, others 2–4', () => {
-    for (const q of boards()) q.nodes.forEach((n, i) => {
-      if (n.kind !== 'fight') return;
-      const foes = makeFoes(q, i);
-      expect(foes.length).toBe(n.foes);
-      if (q.mods.includes('Swarm')) expect(n.foes).toBe(5);
-      else if (q.mods.includes('Single target')) expect(n.foes).toBe(1);
-      else { expect(n.foes).toBeGreaterThanOrEqual(2); expect(n.foes).toBeLessThanOrEqual(4); }
-    });
-  });
-
-  it('C18: Weak, Resistant and Immune come from the family table; Unknown takes a dealt pair or none', () => {
+  it('C17, E-0387 section 4: every fight holds 2-4 foes; no mod moves the count (Swarm and Single target are not dealt)', () => {
     for (const q of boards()) {
-      if (q.family === 'Unknown') { if (q.weak) expect(q.resist).not.toBe(q.weak); else expect(q.resist).toBeNull(); }
-      else expect({ weak: q.weak, resist: q.resist }).toEqual(FAMILY_TYPES[q.family]);
-      if (q.immune) expect(['hard', 'nightmare']).toContain(q.difficulty); // D-0804: the nightmare is shaped like the hard quest
+      expect(q.mods).not.toContain('Swarm');
+      expect(q.mods).not.toContain('Single target');
+      q.nodes.forEach((n, i) => {
+        if (n.kind !== 'fight') return;
+        expect(makeFoes(q, i).length).toBe(n.foes);
+        expect(n.foes).toBeGreaterThanOrEqual(P.foes.count[0]);
+        expect(n.foes).toBeLessThanOrEqual(P.foes.count[1]);
+      });
     }
   });
 
-  it('C22: normal foes share HP, hit and timer from the level table × the foe scales (D-0561 item 7); the boss has bigger ones', () => {
-    const q = newGame({ seed: 9 }).quest.board[1]!;
-    q.size = 2; q.level = 8; q.difficulty = 'easy'; q.mods = [];
-    q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
-    const row = P.fight.table[7]!, g = 2 * P.quest.sizeThreat[1]!;
-    const plain = makeFoes(q, 0);
-    expect(new Set(plain.map(f => `${f.hp}/${f.hit}/${f.timer}`)).size).toBe(1);
-    const share = fightShare(q, false); // D-0604: the fight's share of the quest's enemy budget
-    expect(plain.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(row.foeHp * g * share * P.fight.foeHpScale, -1);
-    expect(plain[0]!.hit / plain[0]!.timer * 4).toBeCloseTo(row.foeDps * g * share * P.fight.foeHitScale, 0);
-    const bossFight = makeFoes(q, 1), boss = bossFight.find(f => f.boss)!, normal = bossFight.find(f => !f.boss)!;
-    expect(bossFight.filter(f => f.boss).length).toBe(1);
-    expect(boss.hp).toBeGreaterThan(normal.hp);
-    expect(boss.hit).toBeGreaterThan(normal.hit);
-    expect(boss.name).toBe(q.bossName);
+  it('C18, E-0387 section 2: Weak and Resist come from the enemy type (Storm = Lightning, Dark = Chaos); Unknown takes a dealt pair (never Spirit) or none; Bandits none', () => {
+    for (const q of boards()) {
+      const t = ENEMY_TYPE[q.foeType]!;
+      expect(t).toBeTruthy();
+      expect(q.family).toBe(artFamily(q.foeType));
+      if (q.foeType === 'Unknown') { if (q.weak) { expect(q.resist).not.toBe(q.weak); expect([q.weak, q.resist]).not.toContain('Spirit'); } else expect(q.resist).toBeNull(); }
+      else expect({ weak: q.weak, resist: q.resist }).toEqual({ weak: elementType(t.weak), resist: elementType(t.resist) });
+    }
   });
 
-  it('D-0295: the boss\'s place in the line depends on the boss, not always the back; the same quest gives the same line', () => {
-    const places = new Set<number>();
+  it('C22, E-0387 (R100): a fight\'s HP is its budget ÷ λ and its damage the plain line\'s threat (R89\'s sum) at k x λ; the boss is the card\'s', () => {
+    const q = newGame({ seed: 9 }).quest.board[1]!;
+    Object.assign(q, { size: 3, level: 8, difficulty: 'hard', mods: [], foeRoll: 1 });
+    q.nodes = [{ kind: 'fight', foes: 4, boss: false, elite: true, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
+    const { X, Y } = balancedMerc('hard', 8), s0 = P.foes.fightShare;
+    const normal = makeFoes(q, 0), B = 3 * Y * P.foes.length.normal!, eff = (f: Foe) => f.hp / (f.taken ?? 1);
+    expect(normal.reduce((a, f) => a + eff(f), 0)).toBeCloseTo(B, -1); // λ = 1 in a normal fight
+    expect(normal.filter(f => f.ver === 'elite')).toHaveLength(1);
+    const bossFight = makeFoes(q, 1), boss = bossFight.find(f => f.boss)!;
+    expect(bossFight.filter(f => f.boss)).toHaveLength(1);
+    expect(boss.name).toBe(q.bossName);
+    expect(boss.starred?.[0]?.mod).toBe('Tough');
+    const [k, lam] = edgeLast(3, bossFight.length, 2, s0, P.fight.healAfterFight);
+    expect(bossFight.reduce((a, f) => a + eff(f), 0)).toBeCloseTo((3 * Y * P.foes.length.boss!) / lam, -1);
+    expect(k).toBeGreaterThan(0); expect(X).toBe(P.fight.wpHp * (1 + 0.5 * 7));
+  });
+
+  it('E-0387 section 4: the lead stands in its archetype\'s strongest rank; the same quest gives the same line', () => {
     for (const q of boards()) q.nodes.forEach((n, i) => {
-      if (n.kind !== 'fight' || !n.boss) return;
-      const foes = makeFoes(q, i);
-      expect(foes.filter(f => f.boss)).toHaveLength(1);
+      if (n.kind !== 'fight') return;
+      const foes = makeFoes(q, i), lead = foes.findIndex(f => f.ver === 'boss' || f.ver === 'elite');
+      expect(foes.filter(f => f.boss)).toHaveLength(n.boss ? 1 : 0);
+      if (lead >= 0) expect(ARCHETYPE[foes[lead]!.arch!]!.ranks.indexOf('S')).toBe(lead);
       expect(foes.map(f => f.name)).toEqual(makeFoes(q, i).map(f => f.name));
-      if (foes.length >= 3) places.add(foes.findIndex(f => f.boss) / (foes.length - 1));
     });
-    expect(places.has(0)).toBe(true);
-    expect(places.has(1)).toBe(true);
   });
 
   it('C21: Regenerating foes heal over time', () => {
@@ -550,6 +551,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
       s = step(s, c!.cmd).state;
     }
     s.quest.run!.quest.level = level;
+    for (const n of s.quest.run!.quest.nodes) if (n.kind === 'fight') delete n.line; // E-0387: the foes re-dealt (makeFoes' seeded line) at this level and squad
     return s;
   }
   const go = (s: GameState): { s: GameState; ev: FightEvent[] } => { const r = step(s, choices(s).find(c => c.id === 'go')!.cmd); return { s: r.state, ev: r.events as FightEvent[] }; };
@@ -565,7 +567,8 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
         const r = go(s); s = r.s;
         if (!isFight) continue;
         const first = hitsOn(r.ev, id).find(h => !h.dodged);
-        if (fights++ > 0 && first && !s.quest.run!.injuries[id]?.length) { expect(first.hp).toBeCloseTo(before - first.amount, -0.5); seen++; }
+        // E-0387: the last fight sits on the wipe edge, so an injury there is the design (R95); the carry is read on its first hit either way
+        if (fights++ > 0 && first) { expect(first.hp).toBeCloseTo(before - first.amount, -0.5); seen++; }
       }
       for (let k = 0; k < 4 && s.phase !== 'plan'; k++) s = step(s, choices(s).find(c => c.id === 'next')!.cmd).state;
       for (const m of s.roster.mercs) expect(m.hp).toBe(maxHp(m));
@@ -627,9 +630,9 @@ describe('D-0631: an improvised attack at half effectiveness', () => {
       const [f, p] = pair(move);
       expect(p).toMatchObject({ improvised: true, cls: f.cls, move, cooldown: f.cooldown, skill: 'Mining', level: f.level });
       expect(f.improvised).toBeUndefined();
-      expect(p.hit, move).toBeCloseTo(f.hit * P.fight.improvised, 6);
+      expect(Math.abs(p.hit - f.hit * P.fight.improvised), move).toBeLessThanOrEqual(0.5); // R94: whole hits
       const first = (m: FightMerc) => acts(run(fin([m], [foe('x', 1e7, 0.01)], { upTo: 8 })).events, m.id)[0]!.hits[0]!.amount;
-      expect(first(p), move).toBeCloseTo(first(f) * P.fight.improvised, 0);
+      expect(Math.abs(first(p) - first(f) * P.fight.improvised), move).toBeLessThanOrEqual(1); // whole hits, halved
     }
   });
   it('its heal half, and its tough, push, rally and no-heal time (rulesFor)', () => {
@@ -649,12 +652,12 @@ describe('D-0631: an improvised attack at half effectiveness', () => {
 });
 
 describe('Power and the estimate', () => {
-  it('Power: an attack at 200%/s, an improvised one at half (about 20 and 10 at Lv 1); grows with level and mods', () => {
+  it('Power: an attack at 200%/s of R94\'s damage a second, an improvised one at half (about 10 and 5 at Lv 1); grows with level and mods', () => {
     const s = newGame({ seed: 5 });
-    expect(power(s, gameMerc(s, null, null))).toBe(10);
-    for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit'] as BattleSkill[]) expect(power(s, gameMerc(s, c, null)), c).toBe(20);
+    expect(power(s, gameMerc(s, null, null))).toBe(5);
+    for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit'] as BattleSkill[]) expect(power(s, gameMerc(s, c, null)), c).toBe(10);
     expect(power(s, gameMerc(s, 'Melee', 'guarded-strike', 8))).toBeGreaterThan(power(s, gameMerc(s, 'Melee', 'guarded-strike')) * 3);
-    expect(power(s, gameMerc(s, 'Melee', 'guarded-strike', 1, [{ mod: 'Potent' }]))).toBe(22);
+    expect(power(s, gameMerc(s, 'Melee', 'guarded-strike', 1, [{ mod: 'Potent' }]))).toBe(11);
   });
 
   it('estimateFight: draws no rng, rises with the squad, falls with the foes, and tracks the sim', () => {

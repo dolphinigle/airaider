@@ -6,14 +6,17 @@
 // Files: classes.ts (a fighter's rules: class row + move row, D-0561 item 1), sim.ts (runFight), matchup.ts (the quest
 // trait chips, D-0561 item 9), this file (inputs, Power, estimates).
 
-import { P, levelRow, levelValue } from '../params';
+import { P, workW } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { BATTLE_ITEM, CLASS_RULE, MOVES, typeLabel, type BattleSkill, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
 import { abilityLevel, attackOf, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { rulesFor, rulesOf } from './classes';
-import { modStar, modValue, starValue } from './mods';
+import { dealLine, defaultFoeName } from './foes';
+export { balancedMerc, dealLine, defaultFoeName, effectiveness, fightSlots, foeAbility, foeParts, foeRule, foeText, starF, FOE_RULES } from './foes';
+export { last as edgeLast, state as edgeState } from './edge';
+import { modValue } from './mods';
 export { modChips, modStar, modValue, modText, starValue, type ModChip } from './mods';
 
 import { runFight } from './sim';
@@ -31,24 +34,33 @@ export function attackType(m: Merc): DamageType {
 }
 
 /**
- * The fight's view of a merc at `hp` (D-0556, D-0561): its one attack at its fighting skill's level (the class skill; D-0631: an
- * improvised attack's at its best skill's, everything it does × P.fight.improvised), × its attribute factor (roster abilityLevel),
- * base damage from the level table × Tall/Short; the hit = %/s × the move's cooldown × base damage; the cooldown after Quick,
- * Heavy and Tall; damage taken after Tough (the class or move) and Guarded; dodge from Short and Evasive.
+ * The fight's view of a merc at `hp` (D-0556, D-0561; E-0387 section 1, R91, R94): its one attack at its fighting skill's level (the class
+ * skill; D-0631: an improvised attack's at its best skill's, everything it does × P.fight.improvised). Its damage a second = wpDps × base WP
+ * at its ability level (the attribute factor in) × Tall/Short × its room relic's Effectiveness on its class (none without one); the hit =
+ * moveShare × the move's cooldown × that damage a second, whole (R94). The ability mods, battle items and counters are the sim's to play, never multiplied in here. The cooldown after Quick, Heavy and
+ * Tall; damage taken after the move's Tough and Guarded; no dodging (D-1103 point 108: the Short trait's dodge and the Evasive mod are inert).
  */
+/**
+ * D-0306 worth 100, point 52, audit fix (E-0387): every class's plain move deals R94's damage a second (point 49: "abilities roughly deal the
+ * same DPS"; the class rows' %/s are written off); a move keeps only its parity inside its class (its %/s ÷ its class row's), and a move that
+ * hits every foe (Magic's `all`) deals half to each (D-0306's × 2 for every foe, the Area Attack's 50% a foe). Spirit's help rides on top as
+ * built (Claude's reading, flagged).
+ */
+export const moveShare = (cls: BattleSkill, R: { pct: number; all?: boolean }): number => (R.pct / (P.fight.classes[cls]?.pct ?? R.pct)) * (R.all ? 0.5 : 1);
 export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   const F = P.fight, T = F.traits, M = F.mods, b = attackOf(m)!, improvised = !m.battle.length, R = rulesFor({ move: b.move, improvised });
   const has = (n: string): boolean => b.mods.some(x => x.mod === n);
   const tall = hasTrait(m, 'Tall'), short = hasTrait(m, 'Short');
   const skill = improvised ? bestSkill(m) : b.skill, level = abilityLevel(m, skill);
-  const baseDps = levelValue(level, 'mercDps') * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0));
+  const relic = m.worn?.fight?.[b.skill] ?? 0; // E-0387 section 1: the room relic's Effectiveness, if the merc has one today
+  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic);
   return {
     id: m.id, name: m.name, hp, maxHp: maxHp(m),
     cls: b.skill, move: b.move, moveName: b.name, ...(improvised ? { improvised } : {}), skill, level,
-    hit: (R.pct / 100) * R.cd * baseDps * (improvised ? F.improvised : 1),
+    hit: Math.max(1, Math.round(moveShare(b.skill, R) * R.cd * dps * (improvised ? F.improvised : 1))),
     cooldown: R.cd * (has('Quick') ? 1 - M.quick : 1) * (has('Heavy') ? 1 + M.heavyCd : 1) * (tall ? 1 + T.tallCooldown : 1),
     type: attackType(m), mods: b.mods,
-    dodge: (short ? T.shortDodge : 0) + (has('Evasive') ? M.evasive : 0), // combat.md Open details: merc base dodge 0%
+    dodge: 0, // D-1103 point 108: no dodging
     damageTaken: (1 - (R.tough ?? 0)) * (has('Guarded') ? 1 - M.guarded : 1),
     crit: F.critChance + (hasTrait(m, 'Sharp-eyed') ? T.sharpCrit : 0),
   };
@@ -82,7 +94,7 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
     const phys = fm.cls === 'Melee' || fm.cls === 'Ranged';
     const lift = (def?.effect === 'whetstone' ? I.whetstone : 0) + (bless.has('purifying') && phys ? I.blessPhysical : 0) + (bless.has('nullward') && !phys ? I.blessMagic : 0);
     return {
-      ...fm, maxHp: questMaxHp(m, item, items), ...(item ? { item } : {}), hit: fm.hit * (1 + lift),
+      ...fm, maxHp: questMaxHp(m, item, items), ...(item ? { item } : {}), hit: Math.max(1, Math.round(fm.hit * (1 + lift))),
       cooldown: fm.cooldown / (bless.has('vigil') ? 1 + I.blessSpeed : 1), ...(spent?.[m.id] ? { spent: true } : {}),
     };
   });
@@ -131,57 +143,49 @@ export function fighterView(s: GameState, m: Merc): FighterView {
 /**
  * A merc's Power (D-0561 item 10, Claude's reading of D-0289): its attack at its plain-fight worth (P.fight.nominalPct: 200%/s)
  * × base damage (D-0631: an improvised attack's × P.fight.improvised, as its hit), each mod at +10% (D-0294), × its max HP
- * relative to a bare merc of its level. One relative number: about 20 for a bare Lv 1 fighter, about 10 for a merc with no combat skill.
+ * relative to a bare merc of its level (R91). One relative number: about 10 for a bare Lv 1 fighter, about 5 for a merc with no combat skill.
  */
 export function power(s: GameState, m: Merc): number {
   const fm = fightMerc(s, m, maxHp(m)), R = rulesOf(fm.move);
-  const baseDps = fm.hit / ((R.pct / 100) * R.cd);
+  const baseDps = fm.hit / (moveShare(fm.cls, R) * R.cd); // E-0387: its damage a second (R94's, before its move's parity)
   const dps = (P.fight.nominalPct / 100) * baseDps * (1 + P.fight.modPower * fm.mods.length);
-  return Math.round(dps * (fm.maxHp / levelRow(workingLevel(m)).mercHp));
+  return Math.round(dps * (fm.maxHp / (P.fight.wpHp * workW(workingLevel(m))))); // × its max HP relative to a bare merc of its level (R91)
 }
 
 /**
- * D-0604: one fight's share of its quest's enemy budget (P.quest.enemyBudget, in plain fights: the level row's foe HP and damage
- * × squad size): the budget ÷ (the quest's normal fights + bossShare × its boss fights), × bossShare in the boss fight. Scales the
- * fight's foe HP and damage together.
- */
-export function fightShare(q: Quest, boss: boolean): number {
-  const Q = P.quest, w = q.nodes.reduce((a, n) => a + (n.kind !== 'fight' ? 0 : n.boss ? Q.bossShare : 1), 0);
-  return ((Q.enemyBudget[q.difficulty] ?? 1) * (boss ? Q.bossShare : 1)) / Math.max(1, w);
-}
-
-/**
- * The foes of one fight node (D-0295, D-0297, D-0310, D-0315; balance.md "Foes by quest level"): the fight's totals are the
- * table row's foeHp and foeDps × squad size × 1.1^(★ − 1), shared by its foes, a boss taking two shares; each foe hits its
- * share of damage/s × its timer (3 s, boss 4 s). Count from the node (Swarm 5, Single target 1, else 2–4); the boss stands
- * in for one foe, so counts hold, at a place in the line set by its quest (combat.md Open details). Draws no rng: first timers are the fight's (sim.ts).
+ * The foes of one fight node (E-0387, R100): its line as dealt with the card (fight/foes.ts dealLine, kept on the node), named: each non-boss
+ * foe in line order takes the quest's next foe name (the card call's, else its type's singular + archetype), an elite's with "Elite", the
+ * boss the card's boss name; a name twice in one fight is numbered. A node with no line (a hand-built test quest) deals one now on a rng seeded
+ * from the quest and the node, so the estimate and the fight see the same line. D-0406: Quest Danger / Boon scale HP and hits (foeMult) and
+ * add copies of the line's first plain foe (foeExtra). The counter mods sit outside the budget (R99): nothing here reads them.
  */
 export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
-  const n = q.nodes[node], F = P.fight;
-  const count0 = n?.kind === 'fight' ? n.foes : 2, boss = n?.kind === 'fight' && n.boss;
-  // D-0406 Blood Moon: extra foes in every fight, each as strong as the others (the fight's totals grow with the count)
-  const extra = q.foeExtra ?? 0, count = count0 + extra;
-  // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod scales the foes' HP and damage by P.fight.modThreat, so
-  // no mod sets a quest's odds more than its level does (playtest 5: hard read 0–28% with Single target, 95–100% with Swarm)
-  // D-0604: and by its share of the quest's enemy budget (fightShare), which carries the difficulty
-  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), fightShare(q, boss)) * (P.quest.sizeThreat[q.size - 1] ?? 1) * (q.foeMult ?? 1); // BT-003: a small squad's foes are stronger per member (the founder alone out-fights the table); D-0406: Foul Weather, Blood Moon, Hero's Welcome
-  const shares = count + (boss ? F.bossShares - 1 : 0);
-  const row = levelRow(q.level), g = q.size * threat * (shares / (shares - extra)); // D-0406: the extra foes add to the totals
-  const names = q.foeNames.length ? q.foeNames : ['Foe'];
-  const plain = Array.from({ length: count - (boss ? 1 : 0) }, (_, i) => names[i % names.length]!);
-  // D-0295 ("boss doesnt necessarily sit at the back it depends on the boss"): the boss's place in the line comes from its
-  // quest, a stable hash of the quest id (combat.md Open details), so the estimate and the fight see the same line
-  // D-1001: a Swarm's first foe is its Guardian (the boss stands behind it), with starValue('Swarm') times a foe's HP; the rest deal the damage
-  const swarm = q.mods.includes('Swarm') && count > 1, guardHp = swarm ? starValue('Swarm', modStar(q, 'Swarm')) : 1;
-  const hash = [...q.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const bossAt = !boss ? -1 : swarm ? 1 + (hash % (count - 1)) : hash % count;
-  return Array.from({ length: count }, (_, i) => {
-    const isBoss = i === bossAt, guard = swarm && i === 0, share = (isBoss ? F.bossShares : 1) / shares, j = bossAt >= 0 && i > bossAt ? i - 1 : i;
-    const hp = Math.round(row.foeHp * g * share * F.foeHpScale * (guard ? guardHp : 1)), timer = isBoss ? F.bossTimer : F.foeTimer; // D-0561 item 7: the scales
-    const base = plain[j] ?? '', same = plain.filter(x => x === base).length; // a name used twice is numbered: Ghoul 1, Ghoul 2
-    const name = isBoss ? q.bossName || 'Boss' : guard ? `${base} Guardian` : same > 1 ? `${base} ${plain.slice(0, j + 1).filter(x => x === base).length}` : base;
-    return { id: `f${node}-${i}`, name, hp, maxHp: hp, hit: Math.round(row.foeDps * g * share * timer * F.foeHitScale * 10) / 10, timer, boss: isBoss, ...(guard ? { guard } : {}) };
+  const n = q.nodes[node];
+  if (n?.kind !== 'fight') return [];
+  const line = n.line ?? seededLine(q, node);
+  const before = q.nodes.slice(0, node).reduce((a, x, i) => a + (x.kind === 'fight' ? (x.line ?? seededLine(q, i)).filter(f => !f.boss).length : 0), 0);
+  let j = before;
+  const named = line.map(f => {
+    const own = f.boss ? q.bossName || 'Boss' : q.foeNames[j++] ?? defaultFoeName(q.foeType ?? 'Unknown', f.arch);
+    return { ...f, name: f.boss ? own : f.ver === 'elite' ? `Elite ${own}` : own };
   });
+  const extra = q.foeExtra ?? 0, plain = named.find(f => f.ver !== 'boss' && f.ver !== 'elite') ?? named[0];
+  const all = [...named, ...Array.from({ length: plain ? extra : 0 }, (_, i) => ({ ...plain!, id: `f${node}-x${i}` }))];
+  const k = q.foeMult ?? 1;
+  return all.map(f => {
+    const same = all.filter(x => x.name === f.name).length, nth = all.filter(x => x.name === f.name).indexOf(f) + 1;
+    const hp = k === 1 ? f.hp : Math.max(1, Math.round(f.hp * k));
+    return { ...f, name: same > 1 ? `${f.name} ${nth}` : f.name, hp, maxHp: hp, hit: k === 1 ? f.hit : Math.max(1, Math.round(f.hit * k)) };
+  });
+}
+/** A hand-built fight node's line, dealt on a rng seeded from the quest id and node (never s.rng). */
+function seededLine(q: Quest, node: number): Foe[] {
+  const n = q.nodes[node] as Extract<Quest['nodes'][number], { kind: 'fight' }>, L = P.foes.length;
+  const fights = q.nodes.filter(x => x.kind === 'fight').length, isLast = q.nodes.slice(node + 1).every(x => x.kind !== 'fight');
+  const lead = n.boss ? 'boss' as const : n.elite || q.difficulty === 'easy' || q.difficulty === 'hard' || q.difficulty === 'nightmare' ? 'elite' as const : null;
+  const T = n.boss ? L.boss! : q.difficulty === 'easy' ? L.easy! : L.normal!;
+  const rng = seedRng([...`${q.id}:${node}`].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 23));
+  return dealLine(rng, q, node, { lead, T, last: isLast }, fights);
 }
 
 // ------------------------------------------------------------ estimates (no rng drawn)
@@ -359,7 +363,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0), base = Object.fromEntries(line0.map(f => [f.id, f]));
   const soft = softens(q, items), bless = blessingsOf(items);
   const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, bless, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
-    P.fight, P.items, P.quest.enemyBudget, P.quest.bossShare, P.quest.sizeThreat, P.roster.maxInjuries]);
+    q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.maxInjuries]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));

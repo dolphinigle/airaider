@@ -8,7 +8,7 @@ import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '
 import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
-import { fightShare, makeFoes } from '../src/engine/fight';
+import { makeFoes } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questTier, questValue, rewardText, startRun } from '../src/engine/quest';
 import { renderScreen } from '../src/cli/screen';
 import { checksNet } from '../src/engine/quest/board';
@@ -95,67 +95,60 @@ describe('the quest card (quests.md "The quest card")', () => {
       expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(3); // D-0991: three easy cards as built; stage 6: each card asks for its AI text; with the AI off nobody answers
       for (const q of s.quest.board) {
         expect(q.title && q.hook && q.bossName).toBeTruthy();
-        expect(q.foeNames.length).toBeGreaterThanOrEqual(2);
-        expect(q.foeNames.length).toBeLessThanOrEqual(3);
+        // E-0387 section 5: one name a non-boss foe of the whole quest, in line order (the card call replaces them in order)
+        expect(q.foeNames.length).toBe(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.line!.filter(f => !f.boss).length : 0), 0));
         expect([1, 2, 3]).toContain(q.size);
         expect(q.mods.length).toBeGreaterThanOrEqual(1);
         expect(q.mods).not.toContain('Boss');
         expect(q.mods.includes('Swarm') && q.mods.includes('Single target')).toBe(false);
-        const len = P.quest.length[q.difficulty]!;
-        expect(q.nodes.filter(n => n.kind === 'fight')).toHaveLength(len.fights);
+        const len = P.quest.length[q.difficulty]!, [f0, f1] = P.foes.fights[q.difficulty]!, nf = q.nodes.filter(n => n.kind === 'fight').length;
+        expect(nf).toBeGreaterThanOrEqual(f0); expect(nf).toBeLessThanOrEqual(f1); // R88
         expect(q.nodes.filter(n => n.kind === 'check')).toHaveLength(len.checks);
         expect(q.nodes.every(n => n.kind === 'fight' || n.kind === 'check')).toBe(true);
         const last = q.nodes.at(-1)!;
-        expect(last.kind === 'fight' && last.boss).toBe(true);
-        expect(q.nodes.filter(n => n.kind === 'fight' && n.boss)).toHaveLength(1);
+        expect(last.kind).toBe('fight');
+        // E-0387 section 4: easy's one fight is elite-led, no boss; medium and harder end in the boss fight
+        expect(q.nodes.filter(n => n.kind === 'fight' && n.boss)).toHaveLength(q.difficulty === 'easy' ? 0 : 1);
+        if (q.difficulty !== 'easy') expect(last.kind === 'fight' && last.boss).toBe(true);
         for (const n of q.nodes) if (n.kind === 'check') expect(n.skill).toBeTruthy();
-        if (q.family !== 'Unknown') expect(q.weak && q.resist).toBeTruthy();
+        if (q.foeType !== 'Unknown' && q.foeType !== 'Bandits') expect(q.weak && q.resist).toBeTruthy();
         if (q.nodes.some(n => n.drop)) expect(last.drop).not.toBeNull(); // the boss's node always holds one
       }
     }
   });
 
-  it('D-1102 point 7: an easy quest is a check and its boss fight; medium and hard two fights, the nightmare three', () => {
-    const shape = (q: Quest) => q.nodes.map(n => (n.kind === 'fight' ? (n.boss ? 'boss' : 'fight') : n.kind));
+  it('R88 (E-0387 section 4): an easy quest is a check and its elite-led fight; medium two fights, hard two or three, the nightmare three, the last the boss\'s', () => {
+    const shape = (q: Quest) => q.nodes.map(n => (n.kind === 'fight' ? (n.boss ? 'boss' : n.elite ? 'elite' : 'fight') : n.kind));
     const seen = new Set<string>();
     for (let seed = 1; seed <= 10; seed++) {
       const s = openNightmare(newGame({ seed })); // easy, medium, hard, hard and a fresh nightmare
       for (const q of makeBoard(s)) {
         seen.add(q.difficulty);
         const fights = q.nodes.filter(n => n.kind === 'fight').length;
-        if (q.difficulty === 'easy') expect(shape(q)).toEqual(['check', 'boss']); // "for easy quests, just make it a skill check and boss battles"
-        else expect(fights).toBe({ medium: 2, hard: 2, nightmare: 3 }[q.difficulty]); // "medium and hard = 2 fights, nightmare = 3 fights"
-        expect(shape(q).at(-1)).toBe('boss');
+        if (q.difficulty === 'easy') expect(shape(q)).toEqual(['check', 'elite']); // point 138: easy an elite in a 12 s fight, no boss
+        else {
+          expect(fights).toBeGreaterThanOrEqual({ medium: 2, hard: 2, nightmare: 3 }[q.difficulty]); // "hard = 2/3 (random), nightmare = 3"
+          expect(fights).toBeLessThanOrEqual({ medium: 2, hard: 3, nightmare: 3 }[q.difficulty]);
+          expect(shape(q).at(-1)).toBe('boss');
+          if (q.difficulty !== 'medium') expect(shape(q).filter(x => x === 'fight')).toHaveLength(0); // point 143: an elite in every normal fight
+        }
       }
     }
     expect([...seen].sort()).toEqual(['easy', 'hard', 'medium', 'nightmare']);
   });
 
-  it('D-1102 point 7: a hard quest has two fights, an easy one one (its boss), and a larger enemy budget, shared over its fights, the boss the larger share', () => {
+  it('E-0387 (R100): a hard quest holds more foe than an easy one, its fights two or three, the easy one one', () => {
     const qs = boards(newGame({ seed: 2 }), 10).flat();
     const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight');
     const easy = qs.find(q => q.difficulty === 'easy')!, hard = qs.find(q => q.difficulty === 'hard')!;
-    expect(fights(hard).length).toBe(2); // D-1102 point 7: "medium and hard = 2 fights"
-    expect(fights(easy).length).toBe(1); // D-1102 point 7: "easy = 1 fight", the boss
-    expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy)); // the whole quest holds more foe (the card's level in: easy sits a level under, hard one over)
-    for (const q of [easy, hard]) { // the fights' shares sum to the budget; each fight's foe HP and damage scale with its share
-      const fs = fights(q);
-      expect(fs.reduce((a, n) => a + fightShare(q, n.kind === 'fight' && n.boss), 0)).toBeCloseTo(P.quest.enemyBudget[q.difficulty]!, 9);
-      expect(fightShare(q, true)).toBeCloseTo(P.quest.bossShare * fightShare(q, false), 9);
-    }
-    expect(fightShare(easy, true)).toBeCloseTo(P.quest.enemyBudget.easy!, 9); // D-1102 point 7: the easy quest's whole foe budget sits in its one (boss) fight
-    // the same plain boss fight at the same level: the hard quest's boss holds its share of the hard budget, the easy boss the whole easy budget
-    const same = { ...hard, level: easy.level, size: easy.size, mods: [], foeMult: 1, foeExtra: 0 }, plainEasy = { ...easy, mods: [], foeMult: 1, foeExtra: 0 };
-    const boss = (q: Quest) => q.nodes.findIndex(n => n.kind === 'fight' && n.boss);
-    const hp = (q: Quest) => makeFoes(q, boss(q)).reduce((a, f) => a + f.hp, 0); // the boss fight's foe HP (its total, whatever the foe count)
-    expect(hp(same) / hp(plainEasy)).toBeCloseTo(fightShare(hard, true) / fightShare(easy, true), 2);
+    expect([2, 3]).toContain(fights(hard).length);
+    expect(fights(easy).length).toBe(1);
+    expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy));
   });
 
-  it('battle mods set the foe count (Swarm 5, Single target 1, else 2–4)', () => {
+  it('E-0387 section 4: no battle mod sets the foe count: 2-4 in every fight (point 132)', () => {
     for (const b of boards(newGame({ seed: 2 }), 40)) for (const q of b) for (const n of q.nodes) if (n.kind === 'fight') {
-      if (q.mods.includes('Swarm')) expect(n.foes).toBe(P.fight.swarmFoes);
-      else if (q.mods.includes('Single target')) expect(n.foes).toBe(1);
-      else { expect(n.foes).toBeGreaterThanOrEqual(2); expect(n.foes).toBeLessThanOrEqual(4); }
+      expect(n.foes).toBeGreaterThanOrEqual(2); expect(n.foes).toBeLessThanOrEqual(4);
     }
   });
 });
@@ -180,7 +173,7 @@ describe('the value budget (quests.md "The value budget")', () => {
     expect(goods).toBeGreaterThan(0);
   });
 
-  it('5. a harder quest has a larger budget and a larger enemy budget; easy one fight, medium and hard two (D-1102 point 7)', () => {
+  it('5. a harder quest has a larger budget and more foe (R93\'s pack, R100); easy one fight, medium two, hard two or three (R88)', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = openHard(newGame({ seed: 9 })); // D-0804: the hard card on
       levelUp(s, level);
@@ -188,12 +181,12 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
-      expect([fights(e!), fights(m!), fights(h!)]).toEqual([1, 2, 2]); // D-1102 point 7: "easy = 1 fight, medium and hard = 2 fights"
+      expect([fights(e!), fights(m!)]).toEqual([1, 2]); expect([2, 3]).toContain(fights(h!)); // R88: "hard = 2/3 (random)"
       expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
       expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
       expect(questBudget(s, h!.size, 'nightmare', h!.wp)).toBeGreaterThan(questBudget(s, h!.size, 'hard', h!.wp)); // D-0804: the nightmare the richest, at hard's level
     }
-    expect(P.quest.enemyBudget.nightmare!).toBeGreaterThan(P.quest.enemyBudget.easy!); // E-0370: the nightmare's threat is its elite mod (D-0982), its budget under hard's
+    expect(P.foes.pack.nightmare!).toBeGreaterThan(P.foes.pack.hard!); // R93: the balanced pack grows with the difficulty, so the foes do
   });
 });
 

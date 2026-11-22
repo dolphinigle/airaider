@@ -3,12 +3,13 @@
 // numbers: balance.md "Quests".
 
 import { P, levelValue } from '../params';
-import { chance, int, pick, shuffle } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, FAMILIES, FAMILY_TYPES, STARRED_MODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName, type StarredMod } from '../data';
+import { chance, float, int, pick, shuffle } from '../rng';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, STARRED_MODS, WORK_SKILLS, artFamily, elementType, type BattleMod, type DamageType, type SkillName, type StarredMod } from '../data';
 import type { CheckOutcome, Difficulty, GameState, Merc, Quest, QuestNode, Run, TargetKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
+import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
 import { activeNodes, buildingEff, rungsPaid, treeOf } from '../base';
 import { questStamp } from '../events/read';
@@ -190,24 +191,26 @@ export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War R
 /** The tier of a quest's level (P.quest.tierStart): its build materials (P.base.costMaterials) are that tier's. */
 export const questTier = levelTier;
 
-/** One quest's skeleton: level, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
+/** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
 function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[]): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel + (q.levelOffset[difficulty] ?? 0));
-  // D-0310: the family fixes Weak and Resist; Unknown takes a pair from a deal of about 3 or none (fallback: the engine's pick)
-  const family = pick(r, FAMILIES) as Family;
+  // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
+  // keeps D-0310's deal of about 3 ordered pairs or none, of Physical, Fire, Frost, Lightning and Chaos (never Spirit, point 144)
+  const type = pick(r, ENEMY_TYPES), family = artFamily(type.name);
   let weak: DamageType | null, resist: DamageType | null;
   const pairs: ([DamageType, DamageType] | null)[] = [];
-  if (family === 'Unknown') {
+  if (type.name === 'Unknown') {
     pairs.push(null);
-    for (let i = 0; i < q.unknownPairDeal; i++) { const [w, x] = shuffle(r, DAMAGE_TYPES); pairs.push([w!, x!]); }
+    for (let i = 0; i < q.unknownPairDeal; i++) { const [w, x] = shuffle(r, DAMAGE_TYPES.filter(t => t !== 'Spirit')); pairs.push([w!, x!]); }
     const p = pick(r, pairs);
     [weak, resist] = p ?? [null, null];
-  } else ({ weak, resist } = FAMILY_TYPES[family]);
+  } else [weak, resist] = [elementType(type.weak), elementType(type.resist)];
   const immune = false; // D-1000: Immune folds into Resist's top stars (no Immune roll)
   // D-0295, D-0310: battle mods picked from a deal of about 4; the boss is in every last fight, so it is not dealt;
   // the pairs in P.quest.modApart never share a quest (Swarm / Single target set the foe count; r5: the stall pairs).
-  const deal = shuffle(r, BATTLE_MODS.filter(m => m !== 'Boss')).slice(0, q.modDeal);
+  // E-0387 section 4: no mod moves the foe count (point 132), so Swarm and Single target are no longer dealt (their removal is Build 3's)
+  const deal = shuffle(r, BATTLE_MODS.filter(m => m !== 'Boss' && m !== 'Swarm' && m !== 'Single target')).slice(0, q.modDeal);
   const mods: BattleMod[] = [];
   const apart = (a: string, b: string): boolean => q.modApart.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
   for (const m of deal) {
@@ -216,7 +219,9 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     mods.push(m);
   }
   // the line (D-0305): fights and checks in order, the last a boss fight; checks sit between fights
-  const len = q.length[difficulty]!, cd = checkDeal(s, squad, level), skills = [...cd.squadPart, ...cd.rest];
+  // R88 (E-0387 section 4): fights easy 1, medium 2, hard 2 or 3 at random, nightmare 3 (P.foes.fights); the checks' count as built (Build 2)
+  const [f0, f1] = P.foes.fights[difficulty] ?? [1, 1], len = { fights: int(r, f0, f1), checks: q.length[difficulty]!.checks };
+  const cd = checkDeal(s, squad, level), skills = [...cd.squadPart, ...cd.rest];
   let si = 0, ri = 0; // each check: a squad skill (checkSquadSkill), else one of the rest of the deal (quests.md Open details)
   const nextSkill = (): SkillName => (cd.rest.length && (si >= cd.squadPart.length || !chance(r, q.checkSquadSkill)) ? cd.rest[ri++ % cd.rest.length]! : cd.squadPart[si++ % cd.squadPart.length]!);
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
@@ -236,16 +241,22 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   };
   // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles"): a one-fight quest's checks come before its boss
   if (len.fights === 1) for (let k = 0; k < len.checks; k++) check();
+  // E-0387 section 4: the leads: easy's one fight an elite's (no boss); medium+ the boss in the last fight, an elite in each normal fight on
+  // hard and nightmare, in the first normal fight of P.foes.mediumElite of medium quests (Claude's, point 143)
+  const medElite = difficulty === 'medium' && chance(r, P.foes.mediumElite);
+  const slots = fightSlots(difficulty, len.fights, Array.from({ length: len.fights }, (_, j) => longQuest(difficulty) || (medElite && j === 0)));
+  const foeRoll = P.foes.questRoll[0] + (P.foes.questRoll[1] - P.foes.questRoll[0]) * float(r); // R96: the quest's ±5% roll on its foes
+  const deal0 = { difficulty, level, size, foeType: type.name, foeRoll };
   for (let i = 0; i < len.fights; i++) {
-    const foes = mods.includes('Swarm') ? P.fight.swarmFoes : mods.includes('Single target') ? 1 : int(r, q.foeCount[0]!, q.foeCount[1]!);
-    nodes.push({ kind: 'fight', foes, boss: i === len.fights - 1, gold: 0, drop: null });
+    const slot = slots[i]!, line = dealLine(r, deal0, nodes.length, slot, len.fights);
+    nodes.push({ kind: 'fight', foes: line.length, boss: slot.lead === 'boss', ...(slot.lead === 'elite' ? { elite: true } : {}), gold: 0, drop: null, line });
     for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) check();
   }
   // D-1000: a star for every dealt starred mod (an AI swap from the deal keeps one) and the Resist, from the difficulty's list
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
   for (const m of [...deal, 'Resist'] as string[]) if ((STARRED_MODS as readonly string[]).includes(m)) stars[m as StarredMod] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, size, family, weak, resist, immune, mods, stars, nodes, wp, budget,
+    id, difficulty, level, size, family, foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
