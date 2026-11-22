@@ -136,6 +136,7 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 112. **Slow Start and Lumbering step 2% a use.** Claude listed what was left (the passive-mod slot question; Wounding, Slayer, Warded out). The designer, verbatim: "ok make them 2% then" So Slow Start +2% a use up to +20% (+6% over a 5-use life), Lumbering +15%, −2% a use, down to +5% (+11%). Claude's reading: "them" is the two per-use steps. Foe Archetypes v27.
 113. **The Heavyweight hits, the Bruiser holds.** The designer, verbatim: "heavyweight should be damage 0.6 hp 0.4. hp 0.6 and damage 0.4 should be bruiser" So the Heavyweight is 0.4 HP : 0.6 damage, the Bruiser 0.6 : 0.4. Then: "change bruiser to balanced fighter" Foe Archetypes v29.
 114. **The Support Mage hits more.** The designer, verbatim: "support mage should be 0.4 0.6" So 0.4 HP : 0.6 damage; its Rally re-priced (damage 84, Rally 16, since its own damage is now 1.2 × the plain foe's). Foe Archetypes v30.
+115. **The Paladin 0.7 : 0.3.** The designer, verbatim: "paladin 0.7 0.3" Its Inspire re-priced: damage 55, Strength on all 45 (its damage now 0.6 × the plain foe's). Foe Archetypes v31.
 
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 

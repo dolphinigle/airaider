@@ -308,7 +308,7 @@ const AB = {
   heal: { n: "Heal", r: "each hit Heals the most hurt ally 20% of its HPS", p: [["damage", 81, 81], ["Heal 20, whiffs 5%", 20, 19]], was: "Regrowth" },
   ward: { n: "Ward", r: "the front ally gets a Block: 20% of its HPS × its cooldown off its next hit", p: [["damage", 82, 82], ["Block 20, whiffs 10%", 20, 18]], was: "Bark Skin" },
   rally: { n: "Rally", r: "pushes the other allies' bars forward 10% of its cooldown; worth more the less its user hits: a Support Mage 84 damage + 16, an Animal Master 81 + 19", p: [["damage (a Support Mage)", 84, 84], ["Rally 10 (× 100 × 2 ÷ 1.2), whiffs 5%", 10, 16]], was: "Rallying Call" },
-  inspire: { n: "Inspire", r: "every other ally has Strength (deals 15% more) for a cooldown", p: [["damage", 46, 46], ["Strength 15, all (× 2 ÷ 0.5), whiffs 10%", 15, 54]], was: "Aura of Valor" },
+  inspire: { n: "Inspire", r: "every other ally has Strength (deals 15% more) for a cooldown", p: [["damage", 55, 55], ["Strength 15, all (× 2 ÷ 0.6), whiffs 10%", 15, 45]], was: "Aura of Valor" },
   empower: { n: "Empower", r: "another ally has Strength (deals 15% more) for a cooldown", p: [["damage", 88, 88], ["Strength 15, one (× 1 ÷ 1.1), whiffs 10%", 15, 12]], was: "Tonic" },
   dot: { n: "DoT", r: "60% a hit now, 40% damage over the next 3 s", p: [["now", 60, 60], ["DoT 44, whiffs 10%", 44.4, 40]], was: "Bleeding Cut, Hex Bolt, Viper" },
   puredot: { n: "Pure DoT", r: "20% a light hit, 80% damage over the next 3 s", p: [["now", 20, 20], ["DoT 89, whiffs 10%", 88.9, 80]], was: "DoT+" },
@@ -340,7 +340,7 @@ const CLS = [
   { k: "spirit", n: "Spirit", note: "its help rides on its hit, and never reaches another Spirit foe", a: [
     { n: "Support Mage", role: "buffs, small heal", rk: "-SSw", hp: 0.40, job: "Speeds and shields the line, heals a little.", pool: ["rally", "ward", "heal"], ans: "kill it first, or outdamage it.", like: "StS's Mystic" },
     { n: "Witch", role: "curses", rk: "-wSS", hp: 0.35, job: "Marks, burns, or hits the whole squad.", pool: ["mark", "dot", "area", "slowpuredot", "areadot"], ans: "reach the back.", like: "DD's cultists" },
-    { n: "Paladin", role: "tank, buffs", rk: "Sw--", hp: 0.75, job: "Holds the front, heals itself, lifts the line behind it.", pool: ["wall", "selfheal", "inspire"], ans: "damage past the front, or burst it down.", like: "StS's Centurion with the Mystic's buff" },
+    { n: "Paladin", role: "tank, buffs", rk: "Sw--", hp: 0.70, job: "Holds the front, heals itself, lifts the line behind it.", pool: ["wall", "selfheal", "inspire"], ans: "damage past the front, or burst it down.", like: "StS's Centurion with the Mystic's buff" },
     { n: "Animal Master", role: "flexible", rk: "wSSw", hp: 0.50, job: "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's.", pool: ["quick", "cleave", "stun", "dot", "ward", "heal", "rally", "weaken"], ans: "depends on the animal, shown before the fight.", like: "D-0306's animal companion with five" },
   ]},
 ];
