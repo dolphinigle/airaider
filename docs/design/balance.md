@@ -709,7 +709,7 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - Designer: "ok its fine ish. -- "boss fight lasts 20s rather than 10" works like this: it doesnt hit as hard. each quest may have several battles, and you only heal 15% between fights. so youll have to adjust the budget to fit this. same here. these system is just in place for the CORE balance." (D-1103 point 85).
 - **Reads:** R89, R90, R95; the quest line (D-0324's 15%).
 - **Check:** not on paper yet (worked by stepping through each fall, Quest Play 5i).
-- **Status:** accepted for the core balance.
+- **Status:** accepted for the core balance; its fight length is broken for 2-3 mercs at the wipe edge (1.33-1.83 × T, E-0386), its equal shares lapsed (D-1103 point 135): the generator is R100.
 
 **R98. A starred enemy mod multiplies one of its foe's budgets by f(★) = 1.2 + 1.8 × ((★ − 1) ÷ 4)², the relic curve, half stars on it:** 1.2 / 1.23 / 1.31 / 1.45 / 1.65 / 1.9 / 2.21 / 2.58 / 3.0 at 1★ to 5★ by half stars. A starred mod is an ability mod amplified: worth f(★) − 1 where an ability mod is worth 0.1, so its effect is the ability mod's × (f(★) − 1) ÷ 0.1. On the HP budget: Tough (HP × f), Resistant (takes 1 ÷ f of every hit). On the damage budget: Strong (hit × f), Fast (cooldown ÷ f), Poisonous (a DoT of 1.1 × (f − 1) of the hit, whiff included). It is never countered, and the fight's budget pays for it (the line is scaled to the wipe edge).
 - Designer: "the ones that have stars for example have a Tough mod that MULTIPLIES its HP budget. for example tough one star is +20% hp and 1.2 hp budget, etc. similary a Strong mod that multipleis its damage budget, a Fast mod that multiplies its damage budget (by reducing its cooldown)." (D-1103 point 121); "5* is like +200% HP, while 1* is like +20% HP" (point 40); "relic curve (btw both curves have half stars too right?)" (point 122); "for these mods, take inspiration from ability mods and just amplify them. for eample, i can add a mod that make their attacks inflict additional dot damage (for these starred mods). basically starred mods are not meant to be countered and just flavor to make them scary. also add a Resistant mod that reduces damage taken and paid by hp mod multiplier." (point 123); "remove berserking and executioner." (point 124).
@@ -722,6 +722,17 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Reads:** R42 (the packs), R89 (the threat), R93.
 - **Check:** not on paper yet.
 - **Status:** accepted (the counter's +20% / +30%, the danger budget, Regenerating per foe, Ethereal halved); each mod's number at the reference (Regenerating 100% of a merc's damage a second, Thorns and Mirrored ¾ of the foe's hit on two mercs of three, Ambush 10 s) is Claude's derivation.
+
+**R100. The enemy generator (Claude's, the designer's trust, D-1103 point 142): deal the line, weigh it, spread the fight's budget by weight, then solve each fight's HP and damage on paper so it lasts its length and deals its share.**
+1. **Deal** (the engine, then one AI call names the whole set, point 136): the count random 2-4 for every difficulty; the lead first in its strongest rank (easy an elite in a 12 s fight, point 138; the boss fight's boss); each empty rank by rank want × family weight; elites none on easy, sometimes on medium, always on hard and nightmare (point 136); ability mods by version (a normal foe on the 1★ odds, an elite the 2★, a boss the 3★, point 141); starred mods on the leads (R98); the card's counter mods (R99, outside the budget).
+2. **Weigh:** every foe starts at 1 (point 139); its version × (1 + 0.5 a rarity step: an elite 1.5, a boss 2; Claude's); its mods multiply their part: weight = version × (HP share × its HP mods + damage share × its damage mods), an ability mod × 1.1 on damage (point 135), a starred mod × f(★) on its part (R98); then × a roll of 0.9-1.1 (point 139).
+3. **Spread:** a foe's share = the fight's budget × its weight ÷ the line's weight; it splits into HP and damage points by its own two parts (the designer's Guardian: 50 → 35 HP, 15 damage, point 137). More mods make the line heavier, so the base before multipliers is smaller and the total after them is the budget (point 142).
+4. **Solve on paper:** step the fight (foes hit the front merc, mercs the front foe, a fallen merc out, HP carried, the survivors healed 15% between fights) and set two numbers for the fight: the damage a point, so the fight deals its share (a normal fight a tunable share of the squad's max HP, Claude's 15%; the last fight the wipe edge), and the HP a point, so it lasts its length (10 s, easy's 12 s, a boss fight 20 s).
+5. **Finish:** whole numbers; the ±5% roll (R96).
+- Designer: see D-1103 points 135-142 (verbatim there).
+- **Reads:** R89, R95-R99; Foe Archetypes (splits, ranks); combat.md's mod count odds.
+- **Check:** E-0386's `paper_fixed.py`: every fight lasts its length exactly (20 seeds, five quests); the last fight ends the squad on 0.
+- **Status:** Claude's (point 142). Tunables: the version bonus, the roll, the count range, the normal fights' share, the fight lengths. Replaces R97's "every fight deals the same share" and its HP = the squad's damage × the length (R97 overstates HP 1.33-1.83 × for 2-3 mercs at the edge).
 
 ### Notes, not checked
 

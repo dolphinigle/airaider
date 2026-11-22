@@ -220,7 +220,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="dec"><b>The guaranteed foes first,</b> each in its strongest rank: the boss or bosses.</li>
     <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1, none 0) × its family's weight.</li>
     <li class="dec"><b>Each foe's version, then its mods.</b></li>
-    <li class="dec"><b>The fight's budget scales the whole line by one number</b> and pays for everything in it: the archetypes, the versions' enemy mods. There is no separate elite budget: an elite takes more of the budget, so the foes beside it are smaller. The boss fight is bigger by its boss's enemy mods.</li>
+    <li class="pro"><b>The fight's budget is spread by weight</b> (balance.md R100; Claude's, the designer's trust, point 142). Every foe starts at weight 1; its version raises it (an elite × 1.5, a boss × 2) and its mods multiply their part (an ability mod × 1.1 on damage, a starred mod × f(★) on its part); a roll of 0.9-1.1 last. A foe's share = the budget × its weight ÷ the line's, split into HP and damage by its archetype (a Guardian's 50: 35 HP, 15 damage). More mods leave a smaller base before multipliers, the total after them the budget. Then the fight is stepped on paper and two numbers set: the damage, so it deals its share, and the HP, so it lasts its length (10 s, easy 12 s, the boss fight 20 s). Counter mods sit outside the budget.</li>
   </ol>
 
   <h3>Skill checks</h3>

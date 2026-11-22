@@ -5,7 +5,7 @@ date: 2026-11-23
 status: done
 type: sim
 question: On the weighting system (D-1103 points 135-140), what HP and damage do real foe lines get, and how big are elites and bosses with mods only against a version bonus?
-verdict: The method runs end to end on paper; mods alone make an elite 1.1-1.7x and a boss 1.4-2.4x a normal foe's share (too small on easy and medium), a bonus of 0.5 a rarity step gives 1.7-2.5x and 2.7-4.7x, 1 gives 2.3-3.4x and 4.1-7.1x; boss fights run 31-41 s against their 20 s budget, normal fights 7-8 s.
+verdict: R97 breaks for 2-3 mercs (a plain line lasts 1.33-1.83 x its length at the wipe edge), fixed by solving each fight's HP for its length and damage for its share (R100); the method runs end to end on paper; mods alone make an elite 1.1-1.7x and a boss 1.4-2.4x a normal foe's share (too small on easy and medium), a bonus of 0.5 a rarity step gives 1.7-2.5x and 2.7-4.7x, 1 gives 2.3-3.4x and 4.1-7.1x; boss fights run 31-41 s against their 20 s budget, normal fights 7-8 s.
 decisions: [D-1103]
 commit:
 ---
@@ -35,6 +35,8 @@ A lead's share over the mean normal foe's in its fight (20 seeds):
 - Sample, nightmare Lv 21, bonus 0, seed 1: mercs 550 HP, 153 a second; boss Animal Master (Tough 4★, Strong 4★, 4 ability mods) 3,785 HP, 37 a second (74 a hit, 13% of a merc); its two normal foes 1,454 / 1,903 HP, 19 / 18.5 a second.
 
 **Rerun, ability mods by version** (`paper_byversion.py`, after the designer's point 141: a normal foe on the 1★ odds, an elite on the 2★, a boss on the 3★): the leads' share over a normal foe, bonus 0: easy elite 1.14, medium 1.19 / 1.35, hard 1.41 / 1.83, nightmare 1.70 / 2.66; bonus 0.5: 1.70, 1.79 / 2.69, 2.12 / 3.67, 2.56 / 5.32. Normal fights 8.3-8.7 s (were 7-8 s), boss fights 32-43 s.
+
+**Where the math broke** (the designer: "how come the numbers are way off? didnt we mathed this?"): stepping R97's own plain lines at the wipe edge, one merc lasts exactly T, but 2 mercs last 13.3-15.3 s and 3 mercs 15.0-18.3 s for T = 10: R97 sets the foes' HP to T × the whole squad's damage while mercs fall during the fight. **The fix** (`paper_fixed.py <bonus> <seed> fix`): each fight solves its HP so it lasts T and its damage so it deals its share. Bonus 0.5, 20 seeds: every fight 10.0 / 12.0 / 20.0 s exactly; hits (mean, max, share of a merc's HP): boss-fight leads 19-22% (up to 40%), easy's elite 16% (31%), normal fights' foes 4-6% (the 15% share). Sample, nightmare Lv 21: the boss Animal Master 3,317 HP, 69 a second (139 a hit, 25% of a merc).
 
 ## Verdict
 
