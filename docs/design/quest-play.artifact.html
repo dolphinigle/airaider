@@ -125,6 +125,9 @@ td .tag { margin-top: 4px; }
   </div>
   <nav aria-label="Sections">
     <a href="#scope">Scope and phases</a>
+    <a href="#settled">The core on one page</a>
+    <a href="#principles">Principles</a>
+    <a href="#missing">Still missing</a>
     <a href="#core">1 · Core system</a>
     <a href="#levers">2 · Levers</a>
     <a href="#archetypes">2 · Enemy archetypes</a>
@@ -175,7 +178,7 @@ td .tag { margin-top: 4px; }
       <tbody>
         <tr><td><b>Skill</b></td><td>What a merc has trained, with a level and stars. Used at work, in checks, and (the combat skills) to pick its class.</td><td>Survival, Lockpicking, Cooking; the combat skills Melee, Ranged, Magic, Spirit</td></tr>
         <tr><td><b>Ability</b></td><td>What a unit uses in a fight: its one attack and that attack's rule. A merc's comes from its combat skill, a foe's from its archetype. (combat.md calls it a "move" today.)</td><td>Cleaving Strike, Heavy Shot, Mending Strike</td></tr>
-        <tr><td><b>Mod</b></td><td>A modifier on an ability, its count set by the star (a merc) or the rarity (a foe)</td><td>Potent, Keen, Quick</td></tr>
+        <tr><td><b>Mod</b></td><td>A modifier on a unit's ability, its count set by the unit's star (a merc's skill star; a foe's version star)</td><td>Potent, Keen, Quick</td></tr>
         <tr><td><b>Battle mod</b></td><td>A trait of the quest, shown on the card</td><td>Ambush, Thorns, Swarm</td></tr>
       </tbody>
     </table>
@@ -188,9 +191,153 @@ td .tag { margin-top: 4px; }
   </ul>
 </section>
 
+<section id="settled">
+  <div class="sec-head">
+    <span class="eyebrow">The core design on one page · 2026-11-22 · before pricing</span>
+    <h2>Everything settled so far</h2>
+  </div>
+  <p>Every ruling of D-1103 points 8 to 42 in one place. The sections below keep the history and the reasoning; this is the design as it stands. <span class="tag dec">decided</span> marks the designer's rulings, <span class="tag pro">Claude's reading</span> the gaps Claude has filled in, which stand unless the designer objects.</p>
+
+  <h3>1. The quest and the fight</h3>
+  <ul class="rules">
+    <li class="dec"><b>No input once the quest is sent.</b> The player chooses the quest, the squad, its order and its pack, then watches.</li>
+    <li class="dec"><b>The quest line stays:</b> fights and checks by difficulty, with the boss in the last fight. HP carries between fights, and a won fight heals 15%. A merc at 0 HP is out with an injury, and the 4th injury kills it. The odds ring simulates the real fights.</li>
+    <li class="dec"><b>The core mirrors Loop Hero.</b> Each unit has one ability on one timer. A foe hits the front merc and a merc hits the front foe, unless its ability aims elsewhere. Damage is typed (Weak ×2, Resist by its star). The clock and the 240 s stop stay.</li>
+    <li class="dec"><b>Fewer, bigger actions:</b> about twice as slow and twice as big, with damage a second kept. That gives about 15 to 20 actions in a normal fight. <span class="tag pro">Claude's reading</span> Since damage a second is kept, a fight lasts as long as now (about 14 s normal, 21 s boss, fight time). "Too slow" is fixed in how it plays back (presentation).</li>
+    <li class="dec"><b>Melee has no built-in Tough</b> (built). Guarded Strike keeps its 40%.</li>
+  </ul>
+
+  <h3>2. A unit: what every merc and foe is made of</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Part</th><th>A merc</th><th>A foe</th></tr></thead>
+      <tbody>
+        <tr><td><b>Base</b> (HP, DPS)</td><td>merc level and CON; skill level</td><td>the quest level's table × its archetype's dials (HP ×, DPS ×) <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Kind</b></td><td>its class (from its top combat skill)</td><td>its <b>archetype</b>, a role under a class (Tank and Bruiser are Melee) <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Ability</b> (one)</td><td>one of its class's moves</td><td>one dealt from its archetype's pool. The foe abilities are the full set, and the mercs' are chosen from them later <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Star</b></td><td>its combat skill's star</td><td>set by its version: normal at the quest's star, elite +1, boss +2 <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Mods</b></td><td>its ability's mods, as today (Potent, Keen, Quick …), count by star <span class="tag dec">decided</span></td><td><b>plain mods</b>, dealt by its star and picked by the AI to suit its name (+HP from +20% at 1★ to +200% at 5★), plus the <b>counter mods</b> the card gives it <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Rank</b></td><td>its place in the squad's order</td><td>battle ranks 1 to 4 (1 is the front), each archetype wanting some ranks strongly or weakly <span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Look</b></td><td>its sheet</td><td>its family × archetype × version (about 90 sheets, presentation)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Defence is HP. DPS is the measure</b> that foes and merc abilities are balanced by.</li>
+    <li class="dec"><b>An elite or boss is made elite by its star and its mods,</b> like a merc. A boss always rolls a +HP size mod. A boss is a souped-up archetype, and a hard or nightmare fight may hold several.</li>
+    <li class="dec"><b>Families weight the archetypes</b> (a weight of 0 means never). Each keeps its look and its Weak and Resist.</li>
+  </ul>
+
+  <h3>3. The archetypes and abilities (quick pass)</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Archetype</th><th>Class</th><th>Ranks 1·2·3·4</th><th>HP ×</th><th>DPS ×</th><th>Ability pool (one dealt)</th></tr></thead>
+      <tbody>
+        <tr><td><b>Tank</b></td><td>Melee</td><td class="num">S · w · – · –</td><td class="num">2.0</td><td class="num">0.5</td><td>Shield Wall (takes 40% less) · Spiked Guard (struck, hits back 35%) · Bulwark (the squad's aimed hits land on it) <i>new</i></td></tr>
+        <tr><td><b>Bruiser</b></td><td>Melee</td><td class="num">S · S · – · –</td><td class="num">1.2</td><td class="num">1.0</td><td>Heavy Blow (slow, big) · Cleave (the front merc and the next for half) · Berserk (harder the more hurt)</td></tr>
+        <tr><td><b>Sniper</b></td><td>Ranged</td><td class="num">– · w · S · S</td><td class="num">0.6</td><td class="num">1.6</td><td>Aimed Shot (big, the front merc) · Pick Off (the merc with the least HP) <i>new</i> · Pinning Shot (its target's bar back)</td></tr>
+        <tr><td><b>Mender</b></td><td>Spirit</td><td class="num">– · w · S · S</td><td class="num">0.8</td><td class="num">0.4</td><td>Mend (heals the most hurt foe) · Ward (the front foe blocks part of its next hit) · War Chant (the others' bars forward)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The quick pass's content, which the designer accepted as good enough to test the budget on ("yup something like that is good"). The full content pass comes after pricing.</p>
+
+  <h3>4. Mods: one map</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Kind</th><th>Where it sits</th><th>Counter?</th><th>Shown before sending?</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td><b>Merc mod</b></td><td>a merc's ability</td><td>no</td><td>yes (the merc's card)</td><td>Potent, Keen, Quick, Guarded, Slayer: kept as they are</td></tr>
+        <tr><td><b>Plain foe mod</b></td><td>a foe, dealt by its star</td><td>no: flavour, or danger at high star</td><td>no, but the odds count it</td><td>+HP (a "Tough" foe), 20% at 1★ to 200% at 5★</td></tr>
+        <tr><td><b>Quest mod, side-wide</b></td><td>the enemy side, with who has it: every foe, the elites and bosses, or a rank</td><td>yes: a specific item</td><td>yes (the card)</td><td>Ambush, Fire-touched, Thorns on the elites and bosses, Regenerating on rank 1</td></tr>
+        <tr><td><b>Quest mod, spawn</b></td><td>who is in the line: a guaranteed archetype or the count (shape folded in)</td><td>the archetype's answer</td><td>yes (the card)</td><td>Sniper nest, Field medic, Shield line, Swarm, Single target</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>The lever principle.</b> Every unit needs it → global (HP, DPS, rank). It needs a specific counter to beat → a counter mod. Not every mod has a counter: plain mods with stars. Every other lever stays unknown until the content pass (targeting, damage cut, healing …).</li>
+    <li class="dec"><b>A counter mod is always on the card,</b> so the player can pack its answer. A "carried" mod is a side-wide mod that only some foes have.</li>
+    <li class="dec"><b>Spawn has limits.</b> Not every archetype may spawn without limit. A spawn the player can read and counter (a tank shielding frail foes) costs more of the same fight budget.</li>
+    <li class="pro"><b>Foe ability mods are folded into foe mods</b> (a foe has one ability, so a mod on its ability and a mod on the foe are the same). Timing is mod only. Targeting (was Reach) is countered by Taunt. Typed foe damage comes by a mod ("enemies deal Fire damage +50%", answered by a Fire-resist potion).</li>
+  </ul>
+
+  <h3>5. The line and its budget</h3>
+  <ol class="rules">
+    <li class="dec"><b>The count first:</b> 2 to 4 by difficulty, moved by a spawn mod (Swarm 5, Single target 1).</li>
+    <li class="dec"><b>The guaranteed foes,</b> each in its strongest rank: the boss or bosses, and a spawn's archetype.</li>
+    <li class="dec"><b>The empty ranks front to back,</b> each drawn by how much an archetype wants that rank (strong 3, weak 1) × its family's weight.</li>
+    <li class="dec"><b>Each foe's version and star, then its mods.</b></li>
+    <li class="dec"><b>The fight's budget scales the whole line by one number,</b> and pays for everything in it: the archetypes, the versions' mods, a spawn's combo. There is no separate elite budget. An elite takes more of the budget, so the foes beside it are smaller. The boss fight takes 1.2 shares, as today.</li>
+  </ol>
+
+  <h3>6. Skill checks</h3>
+  <ul class="rules">
+    <li class="dec"><b>The rule is unchanged:</b> the squad's best merc in the skill goes, and passes at 70% + 65% × (its level ÷ the quest level − 1), from 5 to 95%.</li>
+    <li class="dec"><b>The obstacle and its reward vary together</b> (a negotiation NPC pays a recruit ticket). <span class="tag pro">Claude's reading</span> A pass keeps its worth (10% of the budget), paid in the obstacle's kind. The kinds are content; the roll and the animated obstacle are presentation.</li>
+  </ul>
+</section>
+
+<section id="principles">
+  <div class="sec-head">
+    <span class="eyebrow">Why it is built this way</span>
+    <h2>The core principles</h2>
+  </div>
+  <ol class="rules">
+    <li class="dec"><b>No input once the quest is sent</b> (point 9). The next week is made behind the scenes while the quest plays. So every choice comes before departure, and anything that needs an answer must be known then.</li>
+    <li class="dec"><b>A counter must be knowable</b> (point 39). Whatever needs a specific counter is on the card. Whatever is not on the card needs no counter.</li>
+    <li class="dec"><b>The fun is watching, and it has to look cool</b> (points 12, 19). Presentation, not new mechanics, after Darkest Dungeon. It is the final phase, after the events.</li>
+    <li class="dec"><b>What a unit carries pays off</b> (point 18). Nothing is cut from a merc. Gear and training show in the fight.</li>
+    <li class="dec"><b>The core mirrors Loop Hero</b> (point 25): one ability, one timer, the front hit by default.</li>
+    <li class="dec"><b>One system for both sides</b> (points 27, 37, 41). Foes are built like mercs: abilities (the foes' are the full set), a star, and mods by star. An elite is a foe with a higher star, as a 4★ merc is a better merc.</li>
+    <li class="dec"><b>Global, counter, or plain</b> (points 36, 40). Every unit needs it → global. Beating it needs a specific counter → a counter mod on the card. Otherwise a plain starred mod, or unknown until the content pass.</li>
+    <li class="dec"><b>Count first, then fill; one budget pays for the line</b> (points 30, 41). Fights stay readable at 2 to 4 foes, and the math prices one thing: the line.</li>
+    <li class="dec"><b>HP is defence, DPS is the measure</b> (point 33).</li>
+    <li class="dec"><b>Balance by math</b> (points 35, 42; balance.md 1-4). Derive, never invent, with pen and paper. A number with no formula is the designer's target.</li>
+    <li class="dec"><b>Prototype: core concepts first,</b> with a quick pass on the content and a final pass later (points 10, 38).</li>
+  </ol>
+</section>
+
+<section id="missing">
+  <div class="sec-head">
+    <span class="eyebrow">Before pricing</span>
+    <h2>What the core still lacks <span class="tag open">for the designer</span></h2>
+  </div>
+  <p><b>The rules are complete enough to price, except for five points that are the designer's to rule.</b> The math needs each of them as a fixed input: two are targets with no formula, and three are rules that change what gets priced. Claude's recommendation is with each.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>#</th><th>Missing</th><th>Why pricing needs it</th><th>Claude recommends</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1</td><td><b>How hard an unanswered counter mod bites</b> (a target; today only "the empty squad mostly loses", D-0979)</td><td>It sets every counter mod's size at each star, and so how much the pack is worth</td><td>An unanswered counter mod <b>halves the difficulty's odds</b> (medium 80% → about 40%, hard 70% → 35%). Answered, the odds are R42's.</td></tr>
+        <tr><td class="num">2</td><td><b>Elites and bosses in each fight,</b> by difficulty (the designer: several bosses in hard or nightmare)</td><td>The star mix of a line sets how its budget is split</td><td>Easy: no elite, 1 boss. Medium: an elite in the boss fight, 1 boss. Hard: 1 elite a fight, 1 boss. Nightmare: 1 elite a fight, 2 bosses.</td></tr>
+        <tr><td class="num">3</td><td><b>Mod sizes: flat or starred?</b> The designer's +HP mod grows with its star (20% → 200%). A merc's mods are a flat +10%, with only the count growing.</td><td>It sets how fast a foe (and a merc) grows with star, the base of the elite and boss price</td><td>One system: <b>every mod is sized by its unit's star</b>. Foes start that way now. The mercs' mods move to it in the merc ability redo, priced by the same math.</td></tr>
+        <tr><td class="num">4</td><td><b>One fewer mod a star?</b> (open since playtest 2: "less mods (eg -1)", then "we dont want fewer things to read on units")</td><td>The mod count by star, for mercs and foes alike</td><td><b>Keep today's count table</b> (units pay off). If mods become starred (3), the count can stay and each mod still grows.</td></tr>
+        <tr><td class="num">5</td><td><b>What the card shows of the line</b></td><td>A hidden draw is priced at its average; a shown line is priced as drawn</td><td><b>The family, the count, the quest mods (with who has them) and the spawns' archetypes.</b> The rest of the line is drawn ahead but shown when the fight opens; the odds ring already counts it.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Filled in by Claude (stands unless the designer objects)</h3>
+  <ul class="rules">
+    <li class="pro"><b>The quest's star</b> is the difficulty's battle-mod star (easy 1★, medium 1 to 1½★, hard 2½ to 3½★, nightmare 3½ to 4½★), since quest stars are retired. So a normal foe has that star, an elite +1 and a boss +2, <b>capped at 5★</b>. At nightmare an elite and a boss both meet the cap; the boss then differs by its size mod and the boss fight's larger share.</li>
+    <li class="pro"><b>A foe's mod count</b> comes from the mercs' count table at its star, filled with plain mods. The card's counter mods come on top: they are the quest's, priced with the quest.</li>
+    <li class="pro"><b>A rank is a place among the living.</b> When the front falls, the line steps up, as today. A rank's want only places a foe; a foe gets no place bonus for now. The mercs keep their class place bonus.</li>
+    <li class="pro"><b>The spawn limit:</b> each archetype has a cap per line (a Mender 1, the others 2). A spawn that names an archetype may pass the cap (Shield line: two Tanks), and costs more of the budget.</li>
+    <li class="pro"><b>Tempo and damage type</b> are parts of every ability: its cooldown and its type. They shape the DPS and cost nothing themselves. A mod changes them (Quick; Fire-touched). A foe's hit stays untyped unless a mod types it.</li>
+  </ul>
+
+  <h3>What the pricing step itself decides (the math, not design)</h3>
+  <ul class="rules">
+    <li class="pro"><b>The reference squad</b> at each quest level and tier: its size, its levels and stars, and the average ability and mods.</li>
+    <li class="pro"><b>A unit's worth,</b> effective HP × effective DPS against that squad: every ability, mod, version and archetype dial turned into one of the two. <span class="tag pro">lean</span> The shown Power reads the same worth, so a quest's target power (presentation) is the same number.</li>
+    <li class="pro"><b>The line's price and the budget's one number:</b> the enemy budget at each difficulty, solved on paper from R42's odds targets. The fight's spread (the foes' form, ±30%) turns a margin into odds. The odds ring checks the result.</li>
+    <li class="pro"><b>The foe level table derived</b> from the mercs' table instead of hand-set. This is flagged: it replaces D-0297's hand-tuned table and the benched foe scales (E-0207) and enemy budgets (E-0372).</li>
+    <li class="pro"><b>Re-derived once:</b> fewer, bigger actions, and Melee without its Tough.</li>
+  </ul>
+</section>
+
 <section id="core">
   <div class="sec-head">
-    <span class="eyebrow">Step 1 · now</span>
+    <span class="eyebrow">Step 1 · settled (the history)</span>
     <h2>The core system: does it hold up? <span class="tag pro">Claude's assessment</span></h2>
   </div>
   <blockquote>
@@ -427,7 +574,7 @@ td .tag { margin-top: 4px; }
     <li class="dec"><b>A class holds many archetypes.</b> The designer, 2026-11-22, verbatim: "archetype shouldnt necessary be a merc class. rather, a merc class can encompass many archetypes. for example, melee merc can be tank or bruiser." The class is the broad kind (Melee, Ranged, Magic, Spirit: its attack and attribute); the archetype is the role under it (Melee: tank, bruiser, rogue). <span class="tag pro">Claude's reading</span> The same archetypes can describe mercs too: a Melee merc with Guarded Strike plays as a tank.</li>
     <li class="pro"><b>An archetype's numbers.</b> Its abilities come from its class's moves (a tank's from Guarded Strike, Counter Strike), and its playstyle is two dials around 1: <b>toughness</b> (HP ×) and <b>damage</b> (hit ×). <b>Defence is HP</b> <span class="tag dec">designer: "defence is HP yea"</span>; the moves and mods add what they already give (Guarded Strike, Guarded, Evasive). Example: bruiser HP 1.2, hit 1.0; rogue HP 0.6, hit 1.6; tank HP 2.0, hit 0.5.</li>
     <li class="pro"><b>Reused moves bring their aim with them.</b> A Magic foe's Blast hits every merc, a Double Shot the front two, a Finishing Shot the merc with the least HP. The default stays "hit the front merc"; the moves that aim elsewhere are the content the designer named (point 26), each with its counter item.</li>
-    <li class="pro"><b>Rarity from the quest.</b> A foe's rarity is set by the difficulty, like the battle mods' star, with a chance of a rarer one in the line (an elite). Its mods follow the mercs' count table. A boss is an archetype a step or two rarer, with the boss fight's budget share.</li>
+    <li class="pro"><b>Rarity from the quest.</b> <span class="tag dec">superseded by point 41: a star, not a rarity</span> A foe's star is the quest's, an elite's +1 and a boss's +2; its mods follow the mercs' count table. A boss takes the boss fight's budget share.</li>
   </ul>
 
   <h3>How many foes, and who stands where <span class="tag dec">designer: "how many foes thing is good yea"</span></h3>
@@ -457,7 +604,7 @@ td .tag { margin-top: 4px; }
     </table>
   </div>
   <ul class="rules">
-    <li class="dec"><b>Three versions of each foe: normal, elite, boss.</b> The designer, 2026-11-22, verbatim: "yea enemy have three versions i think, normal, elite, boss". Each has its own sprite; the count is presentation (step 4). <span class="tag pro">Claude's reading</span> The version sets the rarity: a normal foe at the quest's rarity, an elite a step rarer, a boss two steps; the mods follow the rarity.</li>
+    <li class="dec"><b>Three versions of each foe: normal, elite, boss.</b> The designer, 2026-11-22, verbatim: "yea enemy have three versions i think, normal, elite, boss". Each has its own sprite; the count is presentation (step 4). The version sets the star (point 41): a normal foe at the quest's star, an elite +1, a boss +2; the mods follow the star.</li>
     <li class="dec"><b>Families lean to certain archetypes,</b> and may lack some. The designer, 2026-11-22, verbatim: "i think you can make families lean to certain archetypes" · "eg demon family have no healing archetype maybe". <span class="tag pro">Claude's reading</span> The archetypes are shared; each family has a weight for each (0 means it never deals that one), used in the rank filling. The family adds its look and its Weak and Resist.</li>
     <li class="open" hidden><b>Do archetypes belong to a family</b> (an Undead tank, a Beast tank), or are they shared with the family adding only its look and its Weak and Resist?</li>
   </ul>
@@ -503,8 +650,8 @@ td .tag { margin-top: 4px; }
   <h3>B. Mods: quest mods, foe mods, ability mods</h3>
   <ul class="rules">
     <li class="dec"><b>Not every mod has a counter.</b> The designer, 2026-11-22, verbatim: "so i think NOT ALL MODS should have counter. some are just for flavor or just for making high star enemies dangerous. for example, a standard mod can be "+x% HP", and the mod should have stars, eg 5* is like +200% HP, while 1* is like +20% HP". So foe mods are of two kinds: <b>counter mods</b> (need a specific answer, so they must be on the card) and <b>plain mods</b> (flavour or danger, no counter, starred: +HP from +20% at 1★ to +200% at 5★; the AI picks them to suit the name it gives, such as a "Tough" foe). <span class="tag pro">Claude's reading</span> A plain mod needs no counter, so it can sit on the foe rather than the card; the odds still count it.</li>
-    <li class="pro"><b>Fold the foes' ability mods into foe mods</b> (amended: plain boosts are plain mods, not only size). A foe has one ability, so a mod on its ability and a mod on the foe are the same thing. By the counter test, a plain boost (Potent's +10%) needs no counter, so on a foe it is not a mod at all: it is size, and size comes from the version (elite, boss). So a foe has <b>one list, foe mods, each with its counter</b>. The mercs keep their ability mods as they are.</li>
-    <li class="pro"><b>A quest mod sets the foe mods, never the other way.</b> The squad is packed before it leaves, so anything that needs a specific counter must be on the card. So a foe mod is only ever one of the card's quest mods. No foe carries a mod the card does not show.</li>
+    <li class="pro"><b>Fold the foes' ability mods into foe mods.</b> A foe has one ability, so a mod on its ability and a mod on the foe are the same thing. A foe has one list of mods, of two kinds: plain mods (dealt by its star) and counter mods (from the card). The mercs keep their ability mods as they are.</li>
+    <li class="pro"><b>A quest mod sets the foe's counter mods, never the other way.</b> The squad is packed before it leaves, so anything that needs a specific counter must be on the card. A foe's counter mod is only ever one of the card's quest mods. Its plain mods need no counter, so they sit on the foe alone.</li>
     <li class="dec"><b>Quest mods come in two types,</b> each on the card. The designer, 2026-11-22, verbatim: "yup something like that is good. for mods: if carried one has counters, then its a quest mod no? otherwise players cant do anything to counter it since they dont know what the enemies are before hand? so is this just saying that for these mods, it doesnt affect all enemies, only elites / bosses / a few ranks? in that case its bascaillys ide wide isnt it? - spawn: yes, in particular, this means that not all archetype should be able to spawn without limit, or if the archetype is known and has counter (eg tank protecting frail enemies), it "increases" the enemy budget. fold shape to spawn i think, same thing."</li>
   </ul>
   <div class="scroll">
@@ -617,8 +764,7 @@ td .tag { margin-top: 4px; }
 
   <h3>Still to write</h3>
   <ul class="rules">
-    <li class="open"><b>Foe roles:</b> the list (a tank, a back damage dealer …), each role's class and move if foes use the mercs' table, the bosses as souped-up roles, and which roles a family deals.</li>
-    <li class="open"><b>Battle mods by type:</b> buffs to the whole enemy side (Ambush), mods that guarantee a role spawns, and mods that change whom foes hit ("the merc with the lowest HP"), each with its counter item.</li>
+    <li class="open"><b>The full content pass, after pricing:</b> the archetype list (the quick pass has four), each with its ability pool; the foe abilities, then the mercs' subset; the plain mod list with stars; the counter mods by type (side-wide with who has it, spawn), each with its item; Taunt and the element potions; each family's archetype weights.</li>
     <li class="open"><b>Check obstacles and their rewards:</b> one obstacle a skill (a chest for Lockpicking, an NPC for Negotiation …) and its kind of reward (gold or goods, a recruit ticket …).</li>
     <li class="open"><b>On hold, Claude's earlier proposal:</b> foes as species with one rule each, placed by role, and boss rules with a killable answer (Guardians, Summoner, Totem, Enrage). It adds rules, so it waits after "i dont think you need more mechanics".</li>
   </ul>
@@ -627,8 +773,9 @@ td .tag { margin-top: 4px; }
 <section id="pricing">
   <div class="sec-head">
     <span class="eyebrow">Step 3 · after the content, before the presentation</span>
-    <h2>Pricing <span class="tag dec">postponed: math later</span></h2>
+    <h2>Pricing <span class="tag dec">next: before the full content (point 42)</span></h2>
   </div>
+  <p class="note">The designer, 2026-11-22, verbatim: "then instead of full content, i think we want to figure out balancing first." It is worked out on the quick pass's content once the five points in <a href="#missing">What the core still lacks</a> are ruled. The bullets below are the earlier notes.</p>
   <blockquote>
     <cite>The designer, 2026-11-22, verbatim</cite>
     <span>"pricing is a step after 91) and before (2), pls add" · "or rather, its after (2) and before (3)"</span>
@@ -711,8 +858,8 @@ td .tag { margin-top: 4px; }
     <h2>Open questions <span class="tag open">open</span></h2>
   </div>
   <ul class="rules">
-    <li class="open"><b>Core (now):</b> does the core hold up as assessed? The foe and boss options a to d: Claude leans to a and b, with c for the boss.</li>
-    <li class="open"><b>Content (next):</b> does one fewer mod a star still stand? The foe types; the check obstacles and their rewards.</li>
+    <li class="open"><b>Before pricing (now):</b> the five points in <a href="#missing">What the core still lacks</a>: the unanswered counter's bite, elites and bosses a fight, starred mod sizes, one fewer mod a star, and what the card shows of the line.</li>
+    <li class="open"><b>Content (after pricing):</b> the full archetype, ability and mod lists; the check obstacles and their rewards.</li>
     <li class="open"><b>Presentation (after the events):</b> how the effects, sound and corpses are drawn and made.</li>
   </ul>
 </section>
