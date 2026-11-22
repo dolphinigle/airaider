@@ -418,6 +418,11 @@ export const P = {
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
       prizeBoxes: [[12, 2, 113], [24, 2, 160], [36, 2, 187], [48, 3, 611], [60, 3, 611], [72, 3, 700], [84, 3, 796], [96, 3, 897], [108, 4, 1056], [120, 4, 1622], [132, 4, 1622], [144, 4, 1622], [156, 4, 1855], [168, 4, 1855], [180, 4, 1855], [192, 4, 2100], [204, 4, 2100], [216, 4, 2356], [228, 4, 2356], [240, 4, 2356], [252, 4, 2356], [264, 4, 2356], [276, 4, 2356]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
+      // D-1103 point 3 (the designer: "make sur eprestige ladder gives one each of the genreric +1/2 star of each star level from 2* to 5*
+      // (all are only once so its fine)"): [rung, star]: consumable rungs that pay a generic raise (Raise any skill, +½★ up to its star) of
+      // each star 2★ to 5★ once, in place of their drawn consumable. Written by the paper: each the first consumable rung paid at or after
+      // the reach of the raise's own level (P.loot.itemLevel 'raise:generic'; R87)
+      raises: [[39, 2], [62, 2.5], [91, 3], [119, 3.5], [185, 4], [278, 4.5], [279, 5]] as [number, number][], // D-1103 point 3 (R87): [rung, star]: a generic raise of each star 2★ to 5★ once, each on the first consumable rung the paper pays at or after the reach of the raise's own level (P.loot.itemLevel 'raise:generic'); was []
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
@@ -975,7 +980,7 @@ innRows: [
       'skillXp:generic': { 1: 3, 2: 8, 3: 13, 4: 18, 5: 21 },
       'raise:specific': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 },
       'raise:volatile': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 },
-      'raise:generic': { 2.5: 13, 3: 15, 3.5: 17, 4: 19, 4.5: 21, 5: 21 },
+      'raise:generic': { 2: 11, 2.5: 13, 3: 15, 3.5: 17, 4: 19, 4.5: 21, 5: 21 }, // D-1103 point 3: the 2★ only for the ladder's fixed raise (loot deals 2½★ up), its level the specific 2★'s cap level (9) + 2 as the others
       'addSkill:craft': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       'addSkill:martial': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       'addSkill:volatile': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },

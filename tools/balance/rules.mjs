@@ -207,6 +207,9 @@ export function checkRules(D, C, ops) {
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 8 }) || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 8) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
+  // R87 (D-1103 point 3): one generic raise of each star 2★ to 5★, once each, on consumable rungs, in rising rungs
+  { const rz = lo.raises ?? [], c = C.P.prestige.ladder.cycle;
+    if (!eqJ(rz.map(x => x[1]), [2, 2.5, 3, 3.5, 4, 4.5, 5]) || rz.some((x, i) => (i && x[0] <= rz[i - 1][0]) || c[(x[0] - 1) % c.length] !== 'item')) bad('R87', `the ladder's raises ${JSON.stringify(rz)}`, 'the ladder'); }
   // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself: the per-good split the loot model keeps (K.t1)
   // sums to its tier-1 goods (K.g1, kept apart), and the ledger's credit is that split at the drops' keep
   for (const w of D.walk) { const L = w.L, q = row(L).wq, lt = q.loot, t1 = Object.values(lt.t1 ?? {}).reduce((a, x) => a + x, 0);

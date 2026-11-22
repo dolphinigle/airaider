@@ -126,6 +126,15 @@ export function itemTierOf(it: Item): number {
   for (const r of lootTable()) for (const [t, xs] of Object.entries(r.cells)) {
     if (xs.some(o => o.thing === 'item' && o.item.kind === it.kind && (o.item.form ?? '') === (it.form ?? '') && (o.budgetStar || o.item.star == null || o.item.star === it.star))) return Number(t);
   }
+  // D-1103 point 3: a star the table does not deal (the ladder's 2★ generic raise): its family's nearest dealt star's tier, a tier a half star
+  if (it.star != null) {
+    let best: [number, number] | null = null;
+    for (const r of lootTable()) for (const [t, xs] of Object.entries(r.cells)) for (const o of xs) {
+      if (o.thing !== 'item' || o.item.kind !== it.kind || (o.item.form ?? '') !== (it.form ?? '') || o.item.star == null) continue;
+      if (!best || Math.abs(o.item.star - it.star) < Math.abs(best[0] - it.star)) best = [o.item.star, Number(t)];
+    }
+    if (best) return Math.max(0, Math.min(RARITY.length - 1, best[1] + Math.round((it.star - best[0]) * 2)));
+  }
   return 0;
 }
 /** Every item option of the table by tier (the ladder's and the Warehouse gift's draws pick among them). */

@@ -943,7 +943,18 @@ function deriveOnce(C) {
         kind = dealt === 'relic' ? (firstRelic || !un.forge ? 'relic' : 'mat') : tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
         if (kind === 'box') { const L = lvAt(wk); lo.prizeBoxes.push([k, starAt(L), weekWorth(L)]); }
         if (dealt === 'relic') firstRelic = false; }
-      if (kind) { lo.ladder[kind]++; lo.ladder.byTier[t - 1][kind]++; } }); }
+      if (kind) { lo.ladder[kind]++; lo.ladder.byTier[t - 1][kind]++; } });
+    // D-1103 point 3 (R87): one generic raise of each star 2★ to 5★, each on the first consumable rung the paper pays at or after the reach
+    // of the raise's own level (P.loot.itemLevel 'raise:generic'), each rung used once; the raises of the last level (Lv 21, reached as the
+    // paper ends) take the game's last consumable rungs, in star order
+    const il = C.P.loot.itemLevel['raise:generic'], stars = [2, 2.5, 3, 3.5, 4, 4.5, 5];
+    const items = pr.rungPay.map((wk, j) => ({ wk, j })).filter(x => x.j > 0 && x.wk <= end + 1e-9 && c[(x.j - 1) % c.length] === 'item');
+    const lastN = stars.filter(st => il[st] >= T.MAX_LEVEL).length, tail = items.slice(-lastN);
+    lo.raises = [];
+    for (const st of stars) { const L = il[st];
+      const x = L >= T.MAX_LEVEL ? tail[stars.filter(y => il[y] >= T.MAX_LEVEL).indexOf(st)] : items.find(y => y.wk + 1e-9 >= D.reach[L - 1] && !lo.raises.some(r => r[0] === y.j));
+      if (!x) { bad('R87', `no consumable rung for the ${st}★ generic raise (Lv ${L})`, 'the ladder'); continue; }
+      lo.raises.push([x.j, st]); } }
   // the targets a game (D-1098 point 37, D-1099 points 9 and 11):
   // - recruits: the manpower the rows add over the game (the Lv 21 row less the starters) less the ladder's recruits (the Inn is a choice the
   //   walkthrough does not staff: a Recruiter's week bought instead of a producer's);

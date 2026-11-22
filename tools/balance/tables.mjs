@@ -34,7 +34,7 @@ export const BLOCKS = {
     '',
     md(['Box rung', 'After rung', 'At Lv (week)', 'Worth (gold): a week of progress there (D-1099 point 23)'], lo.boxes.map(b => [`${b.star}★`, b.after, `${b.L} (${f(b.week)})`, b.worth])),
     '',
-    `The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: ${lo.prizeBoxes.map(x => `[${x.join(', ')}]`).join(' ')}. The ladder's own tickets a game: ${lo.ladder.rec} recruits, ${lo.ladder.cap} captives, ${lo.ladder.mat} Materials, ${lo.ladder.relic} relics, ${lo.ladder.box} boxes.`,
+    `The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: ${lo.prizeBoxes.map(x => `[${x.join(', ')}]`).join(' ')}. The ladder's generic raises (D-1103 point 3, R87), [rung, star]: ${lo.raises.map(x => `[${x.join(', ')}]`).join(' ')}. The ladder's own tickets a game: ${lo.ladder.rec} recruits, ${lo.ladder.cap} captives, ${lo.ladder.mat} Materials, ${lo.ladder.relic} relics, ${lo.ladder.box} boxes.`,
     '',
     md(['Anchor Lv', 'Relic from', 'Its value (gold)', 'Value star', 'Value bonus (the share divides by it)'], [11, 16, 21].map(L => { const v = D.relicValue(L); return [L, v.fromLoot ? 'the weekly quest\'s Material' : 'the ladder (no Forge yet)', f(v.value, 0), `${v.star}★`, `x${f(v.bonus, 2)}`]; })),
     '',

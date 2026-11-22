@@ -195,6 +195,14 @@ The designer, verbatim: "quest text is read by nobody, so probably need to rewor
 
 Claude's note, for when this is picked up: the quest card call (`v5/src/ai/prompts/quest.ts`, one call per board quest) does more than write the title and hook. It also picks the fight twists and check skills from the engine's deal, the Weak/Resist pair for Unknown foes, and names the foes and the boss, and the run call reads those names. Cutting the text means the engine picks those itself and the run call gets them from the engine. Not decided.
 
+## FT-022 — Offline unit art: several work sprites a sheet
+
+**Status:** designer note, later · **Reported:** 2026-11-22 (D-1103 point 5)
+
+The designer, verbatim: "put in TODO: for the offline version we probably want multiple different work sprites so that the sprites are more useful on more mercs."
+
+The fixed offline set is one sheet per race × gender × top skill, so a merc wears its top skill's work pose (work A/B) even while it works another Job. Several work sprites a sheet (one per likely Job, or per Job group) would let one sheet serve a merc at more Jobs. Not designed: how many, which Jobs, and the sheet layout (the D-0565 5x3 grid holds two work frames).
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

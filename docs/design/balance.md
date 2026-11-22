@@ -6,7 +6,7 @@ The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance docum
 **Contents**
 1. Start here: how a pass runs, how a ruling enters, the tools
 2. Core principles
-3. The rules (R1 to R86), then "Notes, not checked" and "Who sets each tunable"
+3. The rules (R1 to R87), then "Notes, not checked" and "Who sets each tunable"
 4. The Core Balancing Table, and `--check`'s indicators
 5. Derived blocks
 6. Open questions for the designer
@@ -639,6 +639,12 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Reads:** the board's open difficulties; `P.loot.odds`.
 - **Check:** not on paper (events sit outside the table); the engine's `dealNow` (events/director.ts).
 - **Status:** holds: T1 events give 1★ 90%, 1.5★ 5.7%, 2★ 4.3% (a captive 1★ 95.7%, 1.5★ 4.3%).
+
+**R87. The ladder pays one generic raise (Raise any skill, +½★ up to its star) of each star 2★ to 5★, once each,** in place of a consumable rung's drawn consumable: each on the first consumable rung the paper pays at or after the reach of the raise's own level (`P.loot.itemLevel` 'raise:generic': 2★ Lv 11, 2½★ 13, 3★ 15, 3½★ 17, 4★ 19), and the two Lv 21 raises (4½★, 5★, Lv 21 reached as the paper ends) on the game's last two consumable rungs. The 2★ generic raise exists only here (loot deals 2½★ up); its level is the specific 2★'s cap level (9) + 2, as the other generic stars, and its rarity a tier under the 2½★'s (Epic). Claude's placement.
+- Designer: "make sur eprestige ladder gives one each of the genreric +1/2 star of each star level from 2* to 5* (all are only once so its fine)" (D-1103 point 3).
+- **Reads:** the paper's rung weeks (R41) and level reaches; `P.loot.itemLevel`.
+- **Check:** `R87` (seven raises 2★ to 5★ in rising rungs, each a consumable rung); balance-apply writes `P.prestige.ladder.raises`.
+- **Status:** holds: rungs 39 (2★), 62 (2½★), 91 (3★), 119 (3½★), 185 (4★), 278 (4½★), 279 (5★).
 
 ### Notes, not checked
 

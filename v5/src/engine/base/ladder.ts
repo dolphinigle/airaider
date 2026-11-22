@@ -54,7 +54,12 @@ export function rung(k: number): Rung {
   const L = P.prestige.ladder, at = rungAt(k), index = k;
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   const slot = L.cycle[(k - 1) % L.cycle.length]!;
-  if (slot === 'item') return { index, at, kind: 'item', amount: 1, star: 0, prize: false, text: 'a consumable' };
+  if (slot === 'item') {
+    // D-1103 point 3: a fixed generic raise of each star 2★ to 5★, once each, on the rungs the paper names (P.prestige.ladder.raises)
+    const rz = (L.raises ?? []).find(x => x[0] === k);
+    if (rz) { const item: Item = { kind: 'raise', form: 'generic', star: rz[1] }; return { index, at, kind: 'item', amount: 1, star: 0, prize: false, item, text: itemLabel(item) }; }
+    return { index, at, kind: 'item', amount: 1, star: 0, prize: false, text: 'a consumable' };
+  }
   const n = prizesBefore(k), dealt = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
   // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the cycle deals
@@ -90,7 +95,7 @@ export function rungFor(s: GameState, k: number): Rung {
   if (r.kind === 'captive' && !pensOpen(s)) return { ...r, kind: 'recruit', text: ticketText('recruit', r.star), note: 'a captive one once the pens stand' };
   if (r.kind === 'material' && !ticketKinds(s).includes('material')) return { ...r, kind: 'relic', text: `a ${starNum(r.star)} relic`, note: 'a Material once the Forge stands' };
   if (r.kind === 'item') {
-    const item = rungItem(s, k);
+    const item = r.item ?? rungItem(s, k); // D-1103 point 3: a fixed raise rung keeps its raise
     return { ...r, item, text: itemLabel(item), ...(inventoryOpen(s) ? {} : { note: 'kept until you build a Warehouse' }) };
   }
   return r;
