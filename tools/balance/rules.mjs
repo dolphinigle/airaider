@@ -40,8 +40,11 @@ export function checkRules(D, C, ops) {
   for (const [L, m] of Object.entries(MAN)) if (row(+L).m !== m) bad('R8', `Lv ${L}: manpower ${row(+L).m}, the designer's ${m}`, 'MANPOWER');
   for (const [L, sp] of [[16, [3, 13, 5, 6]], [21, [3, 15, 7, 9]]]) { const r = row(L); if (!eqJ([r.squad, r.producers, r.mStaff, r.pStaff], sp)) bad('R8', `Lv ${L}: squad / producers / Morale / Prestige staff ${[r.squad, r.producers, r.mStaff, r.pStaff].join(' / ')}, the designer's ${sp.join(' / ')}`, 'the staff rows'); }
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).m < row(L - 1).m) bad('R8', `Lv ${L}: manpower falls`, 'MANPOWER');
-  // R9: the squad
-  for (const L of LEVELS) if (T.SQUAD(L) !== (L === 1 ? 1 : L < 12 ? 2 : 3)) bad('R9', `Lv ${L}: squad ${T.SQUAD(L)}`, 'SQUAD');
+  // R9 (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests"): the squad is the
+  // difficulty's, easy 2 (1 at Lv 1), medium and harder 3, and the row's squad column is its weekly quest's
+  for (const L of LEVELS) for (const d of Object.keys(T.QUEST)) { const want = d === 'easy' ? (L === 1 ? 1 : 2) : 3;
+    if (T.SQUAD(d, L) !== want) { bad('R9', `Lv ${L}: ${d}'s squad ${T.SQUAD(d, L)}, the ruling's ${want}`, 'SQUAD'); break; } }
+  for (const r of D.rows) if (r.squad !== T.SQUAD(r.wq.d, r.L)) bad('R9', `Lv ${r.L}: the row's squad ${r.squad}, its weekly ${r.wq.d} quest's ${T.SQUAD(r.wq.d, r.L)}`, 'keyRow');
   // R10: the worker places read the Morale goods with the squad's WP in (T1: the walkthrough's draw)
   T.TIER_PEAK.forEach((L, i) => { if (!near(D.placesGoods[i], row(L).tier === 1 ? row(L).morale : (row(L).producers + row(L).squad) * row(L).p - row(L).pGoods)) bad('R10', `Lv ${L}: the places read ${r2(D.placesGoods[i])} WP of Morale goods`, 'derive.mjs places'); });
   // R11: the staff rows
@@ -108,17 +111,15 @@ export function checkRules(D, C, ops) {
   th.inc.forEach((x, i) => { if (!near(x, (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R38', `Y${i + 1} is not the mercs' formula`, 'the dread sizes'); });
   // R39: Defiance and Control
   if (W('captives.controlPerWp') !== 4) bad('R39', 'Control is not 4 x the masters\' WP', 'THRALLS_PER_MASTER');
-  // R42: the quest budget. The pack's items in merc WP a squad of n, computed apart from quest(): a perMerc pack is each merc's (D-1104)
-  const packAt = (d, n) => T.QUEST[d].pack.reduce((a, t) => a + T.ITEM_WP[t - 1], 0) * (T.QUEST[d].perMerc ? n : 1);
-  for (const d of Object.keys(T.QUEST)) for (const L of [3, 9, 14, 19]) { const q = quest(d, L), want = (q.n * P(q.Lc) + packAt(d, q.n) * P(q.Lc) / ARSENAL_E(q.Lc)) * T.QUEST[d].mult;
+  // R42: the quest budget. The pack's items in merc WP, computed apart from quest()
+  const packAt = d => T.QUEST[d].pack.reduce((a, t) => a + T.ITEM_WP[t - 1], 0);
+  for (const d of Object.keys(T.QUEST)) for (const L of [3, 9, 14, 19]) { const q = quest(d, L), want = (T.SQUAD(d, L) * P(q.Lc) + packAt(d) * P(q.Lc) / ARSENAL_E(q.Lc)) * T.QUEST[d].mult;
     if (!near(q.budget, want)) bad('R42', `${d} at Lv ${L}: budget ${r2(q.budget)}, the formula ${r2(want)}`, 'quest()'); }
-  if (!eqJ(Object.values(T.QUEST).map(q => q.mult), [1.75, 2, 2.25, 2.5]) || !eqJ(Object.values(T.QUEST).map(q => q.pack), [[], [1], [1, 1, 3], [1, 3, 4]])
-    || !eqJ(Object.values(T.QUEST).map(q => !!q.perMerc), [false, true, false, false])) bad('R42', 'the quest table moved', 'QUEST');
+  if (!eqJ(Object.values(T.QUEST).map(q => q.mult), [1.75, 2, 2.25, 2.5]) || !eqJ(Object.values(T.QUEST).map(q => q.pack), [[], [1, 1, 1], [1, 1, 3], [1, 3, 4]])) bad('R42', 'the quest table moved', 'QUEST');
   // R42 (D-1104: "all mercs there are given an item", hard "two mercs with T1 item and one with T3", nightmare "one T1, one T3, and one T4"):
-  // a packed difficulty's pack is one item a merc of the squad at every level it can be packed
+  // a packed difficulty's pack is one item a merc of its squad (R9) at every level it can be packed
   for (const d of Object.keys(T.QUEST)) { const q = T.QUEST[d]; if (!q.pack.length) continue;
-    for (const L of LEVELS) if (tierOf(L) >= q.from) { const items = q.pack.length * (q.perMerc ? T.SQUAD(L) : 1);
-      if (items !== T.SQUAD(L)) { bad('R42', `${d} at Lv ${L}: the balanced pack has ${items} items for a squad of ${T.SQUAD(L)}`, 'QUEST'); break; } } }
+    for (const L of LEVELS) if (tierOf(L) >= q.from && q.pack.length !== T.SQUAD(d, L)) { bad('R42', `${d} at Lv ${L}: the balanced pack has ${q.pack.length} items for a squad of ${T.SQUAD(d, L)}`, 'QUEST'); break; } }
   // R43: battle items
   if (!eqJ(T.ITEM_WP.map(x => r2(x)), [0.33, 0.33, 1.3, 4.2])) bad('R43', 'ITEM_WP moved', 'ITEM_WP');
   // R44: one quest a week, from what the company can pack for; never a difficulty before the board deals it (the engine's unlock, D.boardFrom)
@@ -127,7 +128,7 @@ export function checkRules(D, C, ops) {
     if (r.L < D.boardFrom[r.wq.d]) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} comes before the board deals it (Lv ${D.boardFrom[r.wq.d]}, its War Room upgrade's tier)`, 'WALK_MEDIUM or the War Room tree'); }
   // R45: the surplus over the 1x part, against quantities computed apart: the 1x part from the squad, the card's level and the pack (R42's
   // formula), the gold's keep from the engine's fights (P.quest.length), the drops' keep from the board's placing (one drop on the boss node)
-  for (const r of D.rows) { const q = r.wq, d = q.d, Lc = q.Lc, oneX = T.SQUAD(r.L) * P(Lc) + packAt(d, T.SQUAD(r.L)) * P(Lc) / ARSENAL_E(Lc);
+  for (const r of D.rows) { const q = r.wq, d = q.d, Lc = q.Lc, oneX = T.SQUAD(d, r.L) * P(Lc) + packAt(d) * P(Lc) / ARSENAL_E(Lc);
     const f = C.P.quest.length[d].fights, keep = (f - 1) / (2 * f), odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
     const dropF = dv > 1e-12 ? odds + ((1 - odds) * keep * (lt.mv / 2)) / dv : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv;
     if (!near(q.expected, pay - oneX, 1e-6)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)}, its pay over the 1x part computed apart ${r2(pay - oneX)}`, 'quest()');

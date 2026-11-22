@@ -34,7 +34,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // LIMIT the rungs give runs ahead of the company early (MANPOWER stays the company's size, the economy's row); past Lv 4 the limit is
   // the larger of this and MANPOWER. 8 by Lv 4 (week 7) is Claude's reading of "early"
   MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 8 },
-  SQUAD: L => (L === 1 ? 1 : L < 12 ? 2 : 3),                // 3 from T3 (Lv 12), the War Room's Squads of three
+  // the squad a quest asks, by its difficulty (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for
+  // medium/hard/nightmare quests"): easy 2 (1 at Lv 1, R9's old row, a question for the designer), medium and harder 3. The row's squad
+  // column is its weekly quest's (derive.mjs keyRow). Was L => 1 / 2 / 3 from Lv 12, the War Room's Squads of three (D-0940, removed)
+  SQUAD: (d, L) => (d === 'easy' ? (L === 1 ? 1 : 2) : 3),
   // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
@@ -100,9 +103,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
 
   // ---- quests (designer's one quest table)
-  // pack: the balanced pack's item tiers; perMerc: the pack is carried by each merc of the squad (D-1104: medium one T1 a merc, was one T1
-  // in all); from: the tier it can be packed
-  QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1], perMerc: true, odds: 0.8, from: 1 },
+  // pack: the balanced pack's item tiers, one item a merc of the difficulty's squad (D-1104: medium one T1 a merc; D-1105: medium's squad
+  // is always 3, so its pack is three T1 and the per-merc flag went); from: the tier it can be packed
+  QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1, 1, 1], odds: 0.8, from: 1 },
     hard: { mult: 2.25, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 2.5, pack: [1, 3, 4], odds: 0.6, from: 4 } },
   ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
 

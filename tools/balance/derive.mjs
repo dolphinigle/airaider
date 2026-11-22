@@ -71,11 +71,10 @@ export function lootWp(d, budgetWp, L) {
  * pack it took (D-1058); its gold part is the gold half and the pull's gold; its goods the pull's goods at home value; the rest in kind
  * (tickets, items). `spent` is the squad's own week and the pack.
  */
-/** R42 (D-1104): the balanced pack's item tiers for a squad of n: a perMerc pack is carried by each merc (medium one T1 a merc). */
-export const packTiers = (d, n) => (T.QUEST[d].perMerc ? Array.from({ length: n }, () => T.QUEST[d].pack).flat() : T.QUEST[d].pack);
 export function quest(d, L) {
-  const q = T.QUEST[d], p = P(L), n = T.SQUAD(L), off = QP?.levelOffset?.[d] ?? 0, Lc = Math.min(T.MAX_LEVEL, Math.max(1, L + off)), pc = P(Lc);
-  const it = sum(packTiers(d, n).map(t => T.ITEM_WP[t - 1] * pc)) / ARSENAL_E(Lc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
+  // D-1105: the squad is the difficulty's (easy 2, medium and harder 3; R9), its pack one item a merc (R42)
+  const q = T.QUEST[d], p = P(L), n = T.SQUAD(d, L), off = QP?.levelOffset?.[d] ?? 0, Lc = Math.min(T.MAX_LEVEL, Math.max(1, L + off)), pc = P(Lc);
+  const it = sum(q.pack.map(t => T.ITEM_WP[t - 1] * pc)) / ARSENAL_E(Lc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
   const fights = QP?.length?.[d]?.fights ?? 1, lossKeep = QP ? (fights - 1) / (2 * fights) : 0, payF = q.odds + (1 - q.odds) * lossKeep;
   const share = T.COIN_SHARE[d], half = budget * share, lt = lootWp(d, budget - half, Lc); // D-1100 (D-1099 point 16): the card pays COIN_SHARE of its budget in gold, the rest goes to the loot engine
   // E-0383 (R64): the drops a loss keeps are what the engine banks. The board puts one drop on the boss node (banked only on a win) and the
@@ -97,6 +96,8 @@ export function quest(d, L) {
 export const valueBands = () => { const nm = quest('nightmare', T.MAX_LEVEL); return [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)]; };
 /** One quest a week: the one with the best expected surplus among those the company can pack for; medium once the walkthrough has bought
  *  the War Room's Medium quests upgrade (WALK_MEDIUM: the board deals no medium card before it, D-0991). */
+/** R9 (D-1105): the row's squad, its weekly quest's. */
+export const rowSquad = L => weeklyQuest(L).n;
 export const weeklyQuest = L => Object.keys(T.QUEST).filter(d => tierOf(L) >= T.QUEST[d].from && (d !== MED || L >= T.WALK_MEDIUM)).map(d => quest(d, L)).reduce((a, q) => (q.expected > a.expected ? q : a)); // the whole surplus (D-1058)
 
 // ------------------------------------------------------------ 1. the key table
@@ -107,7 +108,8 @@ function keyRow(L) {
   // so the Prestige held follows the purchases a tier buys and the hold read at the peaks (R40) waits little mid-tier. D-1101 point 5
   // (the designer: "option 1 is fine."): not rounded to whole mercs (an average on paper), so Prestige held climbs evenly level to level
   // and the rungs priced on it pay a rung every RUNG_WEEKS (whole Scribes made it climb in lumps: +38 Lv 8 -> 9, +130 Lv 9 -> 10)
-  const squad = T.SQUAD(L), mStaff = convexInt(T.MORALE_STAFF, L), pStaff = lerp(T.PRESTIGE_STAFF, L),
+  // R9 (D-1105): the squad column is the weekly quest's squad (all the gold-gaining work): easy 2, medium and harder 3
+  const wq = weeklyQuest(L), squad = wq.n, mStaff = convexInt(T.MORALE_STAFF, L), pStaff = lerp(T.PRESTIGE_STAFF, L),
     producers = m - squad - mStaff - pStaff;
   const mEff = eff - tog, mStaffWp = mStaff * base * (1 + mEff);   // Morale buildings have no toggles: the row less the toggles' share (R12)
   const pStaffWp = pStaff * p, pGoods = pStaff * base * tog;        // a toggle's goods are its net x W (D-1024), turned into Prestige
@@ -116,7 +118,7 @@ function keyRow(L) {
   const production = (m - mStaff) * p + mStaffWp;
   // side incomes: SIDE_PEG of the weekly quest's surplus over its 1x part (R45, R46; D-1058): "for now peg side income to be half or a third
   // of quest surplus", "side income should NEVER exceed quest surplus"
-  const wq = weeklyQuest(L), side = L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, wq.expected) : 0,
+  const side = L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, wq.expected) : 0,
     // E-0382 step 4 (D-1097 point 14, loot.md): the weekly quest pays its surplus over 1x in gold (G, with the side incomes; the 1x part, the
     // squad's week, is consumption, R1), goods at home value (qGot) and things in kind (K: tickets, items). A purchase's goods part
     // (GOODS_SHARE of its price) is paid by the pull's goods first (a good from loot frees that much producer work, R80) and past them
@@ -431,7 +433,7 @@ function deriveOnce(C) {
   // tier's middle level draws TOGGLE_MIN units (the toggle table's own lower bound); the toggle's draw is its first step's net x the worker's W
   const TOGGLE_MIN = T.TOGGLE_MIN, togWp = {};
   for (const b of C.buildings) for (const n of b.nodes) if (n.kind === 'toggle' && !n.item && n.consumes?.[0]) {
-    const L = T.TIER_MID[n.tier - 1], W = b.name === 'War Room' ? T.SQUAD(L) * BASE(L) : BASE(L), wp = T.TOGGLE_NET[Math.max(0, n.tier - 2)] * W;
+    const L = T.TIER_MID[n.tier - 1], W = b.name === 'War Room' ? rowSquad(L) * BASE(L) : BASE(L), wp = T.TOGGLE_NET[Math.max(0, n.tier - 2)] * W;
     togWp[n.consumes[0]] = Math.min(togWp[n.consumes[0]] ?? Infinity, wp); }
   const goods = (D.goods = {});
   for (const g of C.goods) {
@@ -881,7 +883,7 @@ function deriveOnce(C) {
   // every output toggle in the tree: what one worker's building draws a week at each step, at that step's tier's middle level. A step is
   // a tier (T2 / T3 / T4: net 25 / 35 / 45%); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade
   ef.toggles = C.buildings.flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item).map(n => {
-    const W = L => (b.name === 'Contracts Office' ? D.office[tierOf(L) - 1].officeW : b.name === 'War Room' ? T.SQUAD(L) * BASE(L) : BASE(L)), g = n.consumes[0];
+    const W = L => (b.name === 'Contracts Office' ? D.office[tierOf(L) - 1].officeW : b.name === 'War Room' ? rowSquad(L) * BASE(L) : BASE(L)), g = n.consumes[0];
     return { building: b.name, name: n.label, tier: n.tier, good: g, goodTier: goods[g]?.tier, W: W(T.TIER_MID[n.tier - 1]), units: [2, 3, 4].map(step => (step >= n.tier ? r2((T.TOGGLE_NET[step - 2] * W(T.TIER_MID[step - 1])) / val(g)) : null)) };
   }));
   for (const t of ef.toggles) { const u = t.units.find(x => x != null); if (!(u >= 0.2 && u <= 60)) bad('R18', `${t.building}'s ${t.name} draws ${u} ${t.good} a week on one worker`, `${t.good}'s unit size`); }

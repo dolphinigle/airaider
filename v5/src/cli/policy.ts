@@ -25,7 +25,7 @@ import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, SQUAD3_NODE, FORGE, forgeSkill, forgerOf,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeSkill, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, reforgeDraft, valueStar, forgedValue, thingPrice,
@@ -90,7 +90,6 @@ export const HABITS = {
   itemCostShare: 0.5,     // ... and the odds it adds, times the pay, cover this share of the goods' value it takes (goods often sit idle)
   itemPacks: 2,           // E-0371: the packs' worth of each carried item's goods kept in stock, bought at the Market when short
   nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (the richest card, and a second hard)
-  squad3Want: 84,         // D-0940: the War Room's Squads of three upgrade, once three fighters are fit to go (a third seat on every card: more pay)
   nightmareLastWin: 0.4,  // E-0355 (D-0828: one try): in the nightmare's last week on the board the squad goes at these odds (it is lost unsent anyway); before it, at minWin like any card
   // E-0355 (D-0810, D-0812: both playstyles must work): 'some' plays as before; 'none' never builds the Prison (no pens, no
   // thralls); 'many' is a thrall company: the Quarters, the pens and the Torture Chamber early, cells before rooms, mercs held at manyMercs
@@ -531,7 +530,7 @@ export function mercScore(m: Merc): number {
 /** Fewer fighters fit to go (at most HABITS.maxInjuriesToGo injuries) than the squad needs, plus one to rotate. */
 function fighterShort(s: GameState): boolean {
   const fit = s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length;
-  return fit < squadSize(s) + 1;
+  return fit < worldSquad(s) + 1;
 }
 
 /** E-0368 (D-0937): the stars a recruit brings above the best holder of a built building's worker Job skill: the best one, at most 1. */
@@ -1749,7 +1748,7 @@ function seekWanted(s: GameState): string | null {
   // has the lowest star while it is under HABITS.seekStar (the bench saw the notice bought late and almost never naming a skill)
   // ... only while the squad has spare fighters (a work lean on every recruit starved seed 2's squad: hard's odds 4%, gold in debt)
   const fit = s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length;
-  if (fit < squadSize(s) + HABITS.seekFighterSpare) return null;
+  if (fit < worldSquad(s) + HABITS.seekFighterSpare) return null;
   let best: { k: string; star: number } | null = null;
   for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) {
     if (j.kind !== 'worker' || !j.skill || isBattleSkill(j.skill)) continue;
@@ -2336,11 +2335,6 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
   // D-1099 point 17: the Super lean once a reward kind is ticked (its lean then weighs 5x, not 3x), under the board's own upgrades
   if (n.id === SUPER_LEAN_NODE) return s.quest.target.kinds.length ? HABITS.nightmareWant - 20 : 0;
-  // D-0940: Squads of three once three fighters are fit to go, and the War Room's tier-2 step that opens it (E-0367: at the 70 of the
-  // way-to-Nightmare rule the step waited 30-70 weeks behind other buys with gold piling)
-  const squad3 = !bs.nodes[SQUAD3_NODE] && s.roster.mercs.filter(m => m.battle.length && m.injuries.length <= HABITS.maxInjuriesToGo).length >= 3;
-  if (n.id === SQUAD3_NODE) return squad3 ? HABITS.squad3Want : 0;
-  if (b === 'War Room' && kind === 'tier' && n.id === `t${treeOf(b).find(x => x.id === SQUAD3_NODE)?.tier}` && squad3) return HABITS.squad3Want;
   // D-0804, D-1006: the War Room's steps to the Nightmare quests upgrade's tier: wanted a little below it once Hard quests stands
   if (b === 'War Room' && kind === 'tier' && stepTo <= wrTier(NIGHTMARE_NODE) && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
   // D-1023: the supplies upgrade once a switched-on good of the building could rise a step (its good in stock or made at home); before the avenues' rule, so the War Room's and the office's wait for a toggle too
