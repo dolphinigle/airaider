@@ -317,7 +317,17 @@ code { font-family: var(--mono); font-size: 12.5px; }
     </table>
   </div>
 
-  <h3>5d · By hand: easy at Lv 6</h3>
+  <h3>5d · The budget formula <span class="tag pro">Claude</span></h3>
+  <p>A merc's HP × damage is 100 × 10 × its base WP, so a squad of <i>n</i> equal mercs is worth 1,000 × WP × <i>n</i>² × c(<i>n</i>) = 1,000 × WP × <i>n</i>(<i>n</i> + 1) ÷ 2. Counted in Lv 1 mercs (a worth of 1,000), one fight's budget is:</p>
+  <p style="font-family: var(--mono); font-size: 16px;">budget a fight = WP(L) × n(n + 1) ÷ 2 ÷ R(difficulty, fights)</p>
+  <ul class="rules">
+    <li class="pro"><b>WP(L)</b> = 1 + 0.5 × (L − 1), the merc's base WP (R2). <b>n</b> = the squad's size. <b>R</b> = the table in 5c step 5, solved once from the goal's odds: easy 1.64; medium 2.00; hard 1.90 (2 fights) or 2.45 (3); nightmare 2.38.</li>
+    <li class="pro"><b>A hard quest, 3 mercs at Lv 10:</b> WP = 1 + 0.5 × 9 = 5.5; the squad = 5.5 × 6 = 33. Dealt with 2 fights: 33 ÷ 1.90 = <b>17.4 a fight</b> (34.7 the quest). Dealt with 3: 33 ÷ 2.45 = <b>13.5 a fight</b> (40.4 the quest).</li>
+    <li class="pro"><b>Its split</b> (T = 14 s, three foes): the foes' HP = 14 × the squad's 70.4 a second = 985, so 328 HP each. Their damage = 17,400 ÷ (985 × ⅔) = 26.4 a second, 8.8 each (2 fights); 20.5 and 6.8 each (3 fights).</li>
+    <li class="pro"><b>The squad that is sent sets it,</b> so the card is priced against the squad the board deals it for (its size and level); a squad sent above or below that level meets the same foes at its own worth, a level worth × WP(L + 1) ÷ WP(L).</li>
+  </ul>
+
+  <h3>5e · By hand: easy at Lv 6</h3>
   <ul class="rules">
     <li class="pro"><b>The squad:</b> 2 mercs of 187 HP and 18.7 a second. Worth = 374 × 37.4 × ¾ = 10,500.</li>
     <li class="pro"><b>The budget:</b> easy's R is 1.64, so the foes are worth 10,500 ÷ 1.64 = 6,410.</li>
@@ -338,7 +348,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
   </div>
   <p class="note">With equal fights the risk sits in the last one, where the squad arrives hurt. That is where the boss goes, so the boss's share comes in with the expansion.</p>
 
-  <h3>5e · The only numbers it needs</h3>
+  <h3>5f · The only numbers it needs</h3>
   <ul class="rules">
     <li class="pro"><b>σ, the luck:</b> 0.3 (Claude's). It is how far a fight can swing; it sets every R above.</li>
     <li class="pro"><b>T, the fight's length:</b> later (point 51); 14 s stands in. It moves no odds, only how the budget splits into HP and damage.</li>
@@ -346,14 +356,14 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <li class="dec">Everything else is read from the Core Balancing Table: the odds and the pack (R42), the squad (R9), the growth (R2), the fights per quest (point 49).</li>
   </ul>
 
-  <h3>5f · Then expand, one piece at a time</h3>
+  <h3>5g · Then expand, one piece at a time</h3>
   <ul class="rules">
     <li class="open">Unequal units: the archetypes' HP and damage dials, the ranks (what the back deals while the front falls), the boss and the elites.</li>
     <li class="open">The mods: enemy mods, ability mods (+10% each, D-0294), quest mods and their counters. <b>The designer on an unpacked counter</b> (point 53): an unanswered T4 elite mod makes the quest near impossible; an unanswered T3 counter about halves the odds, so luck or a good fit elsewhere may still carry it.</li>
     <li class="open">The abilities by the ability budget (D-0306), healing included.</li>
   </ul>
 
-  <h3>5g · Starting fresh <span class="tag dec">designer, points 52, 53</span></h3>
+  <h3>5h · Starting fresh <span class="tag dec">designer, points 52, 53</span></h3>
   <p class="note">The engine's combat numbers were never decided (set by hand or by a bench), so none is an input: the class rows' %/s and cooldowns, the moves' numbers, the foe table and its scales, the enemy budgets, the squad-size factor, the mod threats, the boss fight's share, the quest mods' star values, the estimate's calibration and its odds curve, and the 1.2 a level.</p>
 </section>
 
