@@ -11,7 +11,7 @@ Read first: `docs/design/balance.md` section 3.12 (R88-R100), the artifacts' sou
 22 enemy types `TYPES`), `docs/design/enemy-mods.artifact.html`; the paper here: `paper.py`, `edge.py` (the reference
 implementation of the generator, exact on paper), `types.json` (the types and leanings).
 
-Build 1 is sections 1-6; Build 2 section 7; Build 3 section 8.
+Build 1 is sections 1-6; Build 2 section 7; Build 3 sections 8-9.
 
 ## 1. The merc in a fight (R91, R94)
 
@@ -158,6 +158,15 @@ For each fight of the quest, with the balanced merc of its difficulty and level 
 - The Arsenal's unlocks and the goods each item uses: keep the groups (coatings on poison goods, charms on charms, ward
   scrolls on magic scrolls, bombs on bombs); the ledger and production chains change only as the item list does.
 - Danger checks (R99) on the reference are Claude's derivations already on the page; implement the numbers as given.
+
+## 9. Build 3's extras (from Build 1's confirming run and R88)
+
+- **`P.fight.formSpread` 0** (derived, R88 / R95: "a winnable quest is won for sure", "no in-fight luck budgeted", the
+  designer's point 82: "80% of that quests have 100% chance, the other 20% has 0% chance"). The form factor (foe hits × e^U,
+  U ±0.52) was E-0043 r8b's way to spread the odds, which the ruling now forbids; Build 1's run lost a third of easy quests
+  to it at the edge. Crits stay. Tests that set it explicitly keep doing so.
+- **Drop the level offsets** (R88, the designer, point 51: "drop level offset"): every card at the squad's level.
+- **Easy cards ask for no boss name** (easy has no boss, point 136).
 
 ## Tunables (new, in P, each with a comment citing its rule)
 
