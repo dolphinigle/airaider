@@ -8,7 +8,7 @@
   --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
   --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6;
   --risk: #b23a2e; --risk-soft: #f6dedb; --info: #3c5a99; --info-soft: #e1e8f6;
-  --melee: #b5532a; --ranged: #2f7d4f; --magic: #6a48b8; --spirit: #b38a16;
+  --melee: #b5532a; --ranged: #2f7d4f; --magic: #6a48b8; --spirit: #a07a10;
   --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -26,29 +26,26 @@
 
 * { box-sizing: border-box; }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
-.wrap { max-width: 980px; margin: 0 auto; padding-block: 40px 72px;
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 72px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; flex-direction: column; gap: 44px; }
-h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
-h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 22px; }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 23px; } h4 { font-size: 20px; }
 p { margin: 0; max-width: 78ch; }
 header, section { display: flex; flex-direction: column; gap: 16px; }
 .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .lede { color: var(--muted); font-size: 16px; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
 nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
-nav a, a { color: var(--info); text-decoration: none; }
-nav a:hover, a:hover { text-decoration: underline; }
+a { color: var(--info); text-decoration: none; } a:hover { text-decoration: underline; }
 .tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 2px; }
 .tag.dec { color: var(--safe); background: var(--safe-soft); }
 .tag.pro { color: var(--gold); background: var(--gold-soft); }
 .tag.open { color: var(--info); background: var(--info-soft); }
 .sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
 .rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 80ch; }
-.rules li.dec { border-left-color: var(--safe); }
-.rules li.pro { border-left-color: var(--gold); }
-.rules li.open { border-left-color: var(--info); }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 82ch; }
+.rules li.dec { border-left-color: var(--safe); } .rules li.pro { border-left-color: var(--gold); } .rules li.open { border-left-color: var(--info); }
 .rules b { font-weight: 600; }
 .note { font-size: 13px; color: var(--muted); }
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
@@ -56,261 +53,289 @@ th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--lin
 th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
 td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: center; }
 .scroll { overflow-x: auto; }
-
-/* Concept: the generator's three steps */
 .flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
 .flow > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 14px; }
 .flow .k { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 
-/* Archetype cards */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
-.card { background: var(--panel); border: 1px solid var(--line); border-top: 5px solid var(--c, var(--line)); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.card.melee { --c: var(--melee); } .card.ranged { --c: var(--ranged); } .card.magic { --c: var(--magic); } .card.spirit { --c: var(--spirit); }
-.card h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-.card .cls { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
-.card .job { font-size: 14px; color: var(--muted); }
+.classhead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-left: 5px solid var(--c); padding-left: 10px; }
+.classhead.melee, .card.melee { --c: var(--melee); } .classhead.ranged, .card.ranged { --c: var(--ranged); }
+.classhead.magic, .card.magic { --c: var(--magic); } .classhead.spirit, .card.spirit { --c: var(--spirit); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.card h4 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.card .role { font-family: var(--mono); font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--c); }
+.card .job { font-size: 13.5px; color: var(--muted); }
 .ranks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
-.ranks span { text-align: center; font-family: var(--mono); font-size: 12px; padding: 4px 0; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
-.ranks span.S { background: var(--c); color: var(--panel); border-color: var(--c); font-weight: 500; }
+.ranks span { text-align: center; font-family: var(--mono); font-size: 11px; padding: 3px 0; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+.ranks span.S { background: var(--c); color: var(--panel); border-color: var(--c); }
 .ranks span.w { border: 1px dashed var(--c); color: var(--ink); }
-.dials { display: flex; flex-direction: column; gap: 5px; font-family: var(--mono); font-size: 12px; }
-.dial { display: grid; grid-template-columns: 62px 1fr 40px; align-items: center; gap: 8px; }
-.bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.dials { display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 11.5px; }
+.dial { display: grid; grid-template-columns: 58px 1fr 34px; align-items: center; gap: 6px; }
+.bar { height: 7px; background: var(--line); border-radius: 4px; overflow: hidden; }
 .bar i { display: block; height: 100%; background: var(--c); border-radius: 4px; }
-.pool { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
-.pool li b { font-weight: 600; }
-.pool .m { font-size: 12px; color: var(--muted); }
-.new { font-family: var(--mono); font-size: 10px; letter-spacing: .04em; text-transform: uppercase; color: var(--gold); background: var(--gold-soft); padding: 1px 6px; border-radius: 999px; }
-.answer { font-size: 13px; border-top: 1px solid var(--line); padding-top: 8px; }
+.pool { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; }
+.pool a { color: var(--ink); border-bottom: 1px dotted var(--muted); }
+.new { font-family: var(--mono); font-size: 9.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--gold); background: var(--gold-soft); padding: 1px 5px; border-radius: 999px; }
+.answer { font-size: 12.5px; border-top: 1px solid var(--line); padding-top: 6px; }
 .answer b { font-weight: 600; }
 .like { font-size: 12px; color: var(--muted); }
+.abil td:first-child { white-space: nowrap; }
+.abil .sum { font-weight: 600; }
+.abil tr:target { background: var(--gold-soft); }
 @media (max-width: 640px) { h1 { font-size: 36px; } h2 { font-size: 26px; } }
 </style>
 
 <div class="wrap">
 
 <header>
-  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 · 2026-11-22</span>
+  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 points 89-90 · 2026-11-22</span>
   <h1>Foe Archetypes</h1>
-  <p class="lede">The roles a foe can play in a fight: who stands in front, who hits from behind, who keeps the line alive. This page proposes the set. The fight's rules and its math are on <a href="https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka">Quest Play</a> (sections 3 and 5); the history and the designer's words verbatim are in D-1103.</p>
+  <p class="lede">The roles a foe can play in a fight, four to a class, and the abilities they fight with, each priced by the ability budget. The fight's rules and math are on <a href="https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka">Quest Play</a> (sections 3 and 5); the history and the designer's words verbatim are in D-1103.</p>
   <div class="legend">
     <span class="tag dec">decided</span> the designer has ruled
-    <span class="tag pro">Claude</span> Claude's proposal, for the designer to review
+    <span class="tag pro">Claude</span> Claude's draft, for the designer to review
     <span class="tag open">open</span> to settle
   </div>
   <nav aria-label="Sections">
     <a href="#concept">1 · The concept</a>
-    <a href="#games">2 · What other games do</a>
-    <a href="#set">3 · The set</a>
-    <a href="#families">4 · Families</a>
-    <a href="#order">5 · Order in the line</a>
-    <a href="#open">6 · For the designer</a>
+    <a href="#set">2 · The sixteen</a>
+    <a href="#versions">3 · Versions</a>
+    <a href="#budget">4 · The ability budget</a>
+    <a href="#abilities">5 · The abilities</a>
+    <a href="#families">6 · Families</a>
+    <a href="#order">7 · Order in the line</a>
+    <a href="#games">8 · What other games do</a>
+    <a href="#open">9 · For the designer</a>
   </nav>
 </header>
 
 <section id="concept">
   <div class="sec-head"><span class="eyebrow">1</span><h2>The concept: an archetype is a role, and the budget prices it</h2></div>
   <ul class="rules">
-    <li class="dec"><b>An archetype is a foe's role under a class</b> (Melee, Ranged, Magic, Spirit; a class holds many). It has four parts: the <b>ranks</b> it wants (strongly or weakly), its <b>shape</b> (HP × and damage × against the plain foe), an <b>ability pool</b> (one ability dealt to each foe), and the <b>job</b> it does in the line.</li>
-    <li class="dec"><b>Foes fight by the mercs' rules:</b> every foe ability is a merc ability or its mirror; a new one is a candidate merc ability. A boss is a souped-up archetype; elite and boss are versions, made stronger by enemy mods.</li>
-    <li class="dec"><b>No archetype needs a specific counter.</b> Anything that does is a quest mod, shown on the card. An archetype is beaten by a general answer: damage past the front, a lot of damage, or simply the squad's power.</li>
+    <li class="dec"><b>An archetype is a foe's role under a class.</b> It has four parts: the <b>ranks</b> it wants (strongly or weakly), its <b>shape</b> (HP × and damage × against the plain foe), an <b>ability pool</b> (one ability dealt to each foe), and the <b>job</b> it does in the line.</li>
+    <li class="dec"><b>Four archetypes a class</b> (the designer, point 89), sixteen in all; no dedicated healer, and a <b>minion</b> version for the many small bodies (point 90).</li>
+    <li class="dec"><b>Foes fight by the mercs' rules:</b> every foe ability is a merc ability or its mirror, and a new one is a candidate merc ability. The mercs' abilities are chosen from these later.</li>
+    <li class="dec"><b>No archetype needs a specific counter.</b> Anything that does is a quest mod, shown on the card. An archetype is beaten by a general answer.</li>
+    <li class="pro"><b>Magic's "hits every foe" moves from the class to the abilities</b> (rebuilt on the designer's "rebuild it", point 90). Magic is typed, elemental damage; an Evoker's or Hexer's ability hits the whole squad, an Arcanist's one target, a Spellsword's the front. The mercs' Magic class follows (one system).</li>
   </ul>
   <div class="flow">
-    <div><span class="k">1 · count</span><b>How many foes</b><span>About 2 to 4 by difficulty; a spawn mod moves it (Swarm 5, Single target 1).</span></div>
+    <div><span class="k">1 · count</span><b>How many foes</b><span>About 2 to 4 by difficulty; a spawn mod moves it (Swarm 5 minions, Single target 1).</span></div>
     <div><span class="k">2 · fill</span><b>Who stands where</b><span>Guaranteed foes first, in their strongest rank; then each empty rank, front to back, drawn by rank want (strong 3, weak 1) × the family's weight.</span></div>
-    <div><span class="k">3 · scale</span><b>To the budget</b><span>The whole line is scaled by one number until it sits on the wipe edge (R95, R97). Its threat is the R89 sum: each foe's damage × the HP of itself and every foe in front.</span></div>
+    <div><span class="k">3 · scale</span><b>To the budget</b><span>The whole line is scaled by one number until it sits on the wipe edge (R95, R97), its threat the R89 sum. No archetype has a budget of its own.</span></div>
   </div>
-  <p><b>So an archetype needs no budget of its own.</b> Its shape and its place are priced by the line's sum: HP is worth most in front (it shields everyone behind), damage most at the back (it lives longest). A tank in front of glass cannons comes out smaller per foe than the same foes in the wrong order, automatically (section 5).</p>
-</section>
-
-<section id="games">
-  <div class="sec-head"><span class="eyebrow">2</span><h2>What other games do <span class="tag pro">Claude</span></h2></div>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Game</th><th>How its foes are built</th><th>What we take</th></tr></thead>
-      <tbody>
-        <tr><td><b>Darkest Dungeon</b></td><td>Four ranks a side. Lines mix front bruisers (Brigand Cutthroat), back-rank shooters with one big hit (Bone Arbalist), fragile back-rank gunners who hit the whole party (Brigand Fusilier), and stress or debuff casters at the back (Madman, Bone Courtier). A slain foe can leave a corpse that keeps its rank filled, shielding the back.</td><td>Rank wants; fragile back-line damage; the choice "reach the back or outlast the front".</td></tr>
-        <tr><td><b>Slay the Spire</b></td><td>Small fixed packs with clear jobs: Centurion and Mystic (a defender and a healer-buffer), the Gremlin Gang (a Shield Gremlin shields the others, a Gremlin Wizard charges one big hit). Every foe shows its next move.</td><td>Pairs that make each other stronger; telegraphed threats, which our card already does.</td></tr>
-        <tr><td><b>Loop Hero</b></td><td>Each foe is a stat block plus one trait (vampirism, evasion, counter, regeneration) on a live attack timer.</td><td>One ability a foe; the timer; our core already mirrors it.</td></tr>
-        <tr><td><b>Battle Brothers</b></td><td>Formations: a shield wall in front, polearms in the second line reaching past it, archers behind; goblins skirmish, orc berserkers hit harder as the fight goes.</td><td>A second-rank melee that reaches past the front; Berserk.</td></tr>
-        <tr><td><b>Wildfrost</b></td><td>Units on attack counters, the front taking the hits; small units soak a big hit.</td><td>Many small bodies as a role: a big single hit is wasted on them.</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="note">The common thread: four to six roles carry almost every line, and the fun is in the pairs (a guard and what it guards, a healer and what it heals). So the set below is eight roles, each with a clear answer.</p>
 </section>
 
 <section id="set">
-  <div class="sec-head"><span class="eyebrow">3</span><h2>The set: eight archetypes <span class="tag pro">Claude</span></h2></div>
-  <p>The four from the quick pass (Guardian, was Tank; Bruiser; Sniper; Mender) keep their accepted shapes (point 39); four are new: the designer's Rogue, the Archer, the Caster and the Swarmling. Shapes are against the plain foe (1 × HP, 1 × damage); the line's scale sets the real numbers. Ranks: <b>filled</b> strongly wanted, <b>dashed</b> weakly.</p>
+  <div class="sec-head"><span class="eyebrow">2</span><h2>The sixteen <span class="tag pro">Claude's draft of the designer's list</span></h2></div>
+  <p>The designer's roles (point 89), filled in. Shapes are against the plain foe (1 × HP, 1 × damage); the line's scale sets the real numbers. Ranks: <b>filled</b> strongly wanted, <b>dashed</b> weakly. Each ability links to its price in section 5.</p>
+  <div id="classes"></div>
+</section>
 
-  <div class="cards">
-
-    <article class="card melee">
-      <h3>Guardian <span class="cls">Melee · tank</span></h3>
-      <span class="job">Holds the front so what stands behind it lives.</span>
-      <div class="ranks"><span class="S">1</span><span class="w">2</span><span>3</span><span>4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:100%"></i></div>2.0</div><div class="dial">Damage ×<div class="bar"><i style="width:25%"></i></div>0.5</div></div>
-      <ul class="pool">
-        <li><b>Shield Wall</b>: takes 40% less <span class="m">· Guarded Strike</span></li>
-        <li><b>Spiked Guard</b>: struck, strikes back 35% <span class="m">· Counter Strike</span></li>
-        <li><b>Bulwark</b>: the squad's aimed hits land on it <span class="new">new</span> <span class="m">· a merc tank later</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> damage past the front (Magic, Double Shot, Cleave), or so much damage the wall falls fast.</div>
-      <span class="like">Like: DD's shield-bearers, StS's Centurion.</span>
-    </article>
-
-    <article class="card melee">
-      <h3>Bruiser <span class="cls">Melee · fighter</span></h3>
-      <span class="job">The plain fighter, the line's middle weight.</span>
-      <div class="ranks"><span class="S">1</span><span class="S">2</span><span>3</span><span>4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:60%"></i></div>1.2</div><div class="dial">Damage ×<div class="bar"><i style="width:50%"></i></div>1.0</div></div>
-      <ul class="pool">
-        <li><b>Heavy Blow</b>: slow, big hits <span class="m">· mirrors Heavy Shot</span></li>
-        <li><b>Cleave</b>: the front merc and the next for half <span class="m">· Cleaving Strike</span></li>
-        <li><b>Berserk</b>: harder the more hurt <span class="m">· Furious Strike</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> none special; it is the yardstick the others are read against.</div>
-      <span class="like">Like: DD's Cutthroat, Battle Brothers' orc berserkers.</span>
-    </article>
-
-    <article class="card melee">
-      <h3>Rogue <span class="cls">Melee · striker</span></h3>
-      <span class="job">Low defence, high attack (the designer's): hits hard and dies fast.</span>
-      <div class="ranks"><span class="w">1</span><span class="S">2</span><span>3</span><span>4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:30%"></i></div>0.6</div><div class="dial">Damage ×<div class="bar"><i style="width:80%"></i></div>1.6</div></div>
-      <ul class="pool">
-        <li><b>Flurry</b>: twice as fast, half the hit <span class="m">· Quick Strikes</span></li>
-        <li><b>Backstab</b>: from rank 2, hits the second merc instead of the front <span class="new">new</span> <span class="m">· a merc assassin later</span></li>
-        <li><b>Frenzy</b>: harder the more hurt <span class="m">· Furious Strike</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> kill it first (it is frail), or a sturdy second merc against Backstab.</div>
-      <span class="like">Like: Battle Brothers' second-line polearms (reaching past the front), DD's bleeders.</span>
-    </article>
-
-    <article class="card ranged">
-      <h3>Archer <span class="cls">Ranged · volley</span></h3>
-      <span class="job">Steady fire from behind, spread over the front two.</span>
-      <div class="ranks"><span>1</span><span class="w">2</span><span class="S">3</span><span class="w">4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:35%"></i></div>0.7</div><div class="dial">Damage ×<div class="bar"><i style="width:65%"></i></div>1.3</div></div>
-      <ul class="pool">
-        <li><b>Volley</b>: fast, small shots <span class="m">· Quick Shots</span></li>
-        <li><b>Spread Shot</b>: hits the front two mercs <span class="m">· Double Shot</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> reach past the front, or a front two that can both take hits.</div>
-      <span class="like">Like: DD's Fusilier (fragile, hits many), Battle Brothers' archers.</span>
-    </article>
-
-    <article class="card ranged">
-      <h3>Sniper <span class="cls">Ranged · marksman</span></h3>
-      <span class="job">Big single hits from the back, safe while the front stands.</span>
-      <div class="ranks"><span>1</span><span>2</span><span class="S">3</span><span class="S">4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:30%"></i></div>0.6</div><div class="dial">Damage ×<div class="bar"><i style="width:80%"></i></div>1.6</div></div>
-      <ul class="pool">
-        <li><b>Aimed Shot</b>: slow, big hits on the front merc <span class="m">· Heavy Shot</span></li>
-        <li><b>Pick Off</b>: hits the merc with the least HP <span class="m">· mirrors Finishing Shot</span></li>
-        <li><b>Pinning Shot</b>: knocks its target's attack bar back <span class="m">· Staggering Shot</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> reach the back (Magic, Finishing Shot, Double Shot, bombs), or kill the front fast.</div>
-      <span class="like">Like: DD's Bone Arbalist, StS's Gremlin Wizard.</span>
-    </article>
-
-    <article class="card magic">
-      <h3>Caster <span class="cls">Magic · area</span></h3>
-      <span class="job">Hits every merc at once (Magic's class rule): a glass cannon at the back.</span>
-      <div class="ranks"><span>1</span><span class="w">2</span><span class="S">3</span><span class="S">4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:25%"></i></div>0.5</div><div class="dial">Damage ×<div class="bar"><i style="width:50%"></i></div>1.0</div></div>
-      <ul class="pool">
-        <li><b>Blast</b>: the biggest blast <span class="m">· Blast</span></li>
-        <li><b>Quick Blasts</b>: half the blast, twice as often <span class="m">· Quick Blasts</span></li>
-        <li><b>Dazing Blast</b>: knocks every merc's attack bar back <span class="m">· Staggering Blast</span></li>
-        <li><b>Hex</b>: the mercs it hits cannot heal for a while <span class="m">· Withering Blast</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> reach the back; its damage is spread, so the squad's total HP matters more than the front's.</div>
-      <span class="like">Like: DD's Madman and Courtier at the back; the designer's "Magic Caster that hits every merc".</span>
-    </article>
-
-    <article class="card spirit">
-      <h3>Mender <span class="cls">Spirit · support</span></h3>
-      <span class="job">Keeps the line alive; kill it first or outdamage it.</span>
-      <div class="ranks"><span>1</span><span class="w">2</span><span class="S">3</span><span class="S">4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:40%"></i></div>0.8</div><div class="dial">Damage ×<div class="bar"><i style="width:20%"></i></div>0.4</div></div>
-      <ul class="pool">
-        <li><b>Mend</b>: heals the most hurt foe <span class="m">· Mending Strike</span></li>
-        <li><b>Soothe</b>: heals every hurt foe a little <span class="m">· Soothing Strike</span></li>
-        <li><b>Ward</b>: the front foe blocks part of its next hit <span class="m">· Warding Strike</span></li>
-        <li><b>War Chant</b>: pushes the others' attack bars forward <span class="m">· Rallying Strike</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> reach the back, burst the front faster than it heals, or Hex-like no-heal effects.</div>
-      <span class="like">Like: StS's Mystic.</span>
-    </article>
-
-    <article class="card melee">
-      <h3>Swarmling <span class="cls">Melee · fodder</span></h3>
-      <span class="job">Many small bodies: a big single hit is mostly wasted on one.</span>
-      <div class="ranks"><span class="w">1</span><span class="w">2</span><span class="w">3</span><span class="w">4</span></div>
-      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:18%"></i></div>0.35</div><div class="dial">Damage ×<div class="bar"><i style="width:18%"></i></div>0.35</div></div>
-      <ul class="pool">
-        <li><b>Nip</b>: twice as fast, half the hit <span class="m">· Quick Strikes</span></li>
-      </ul>
-      <div class="answer"><b>Answer:</b> hits that touch many (Magic, Cleave, Double Shot); slow heavy hitters suffer.</div>
-      <span class="like">Like: StS's louses and gremlins, Wildfrost's small units. The Swarm quest mod's filler.</span>
-    </article>
-
+<section id="versions">
+  <div class="sec-head"><span class="eyebrow">3</span><h2>Versions: minion, normal, elite, boss</h2></div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Version</th><th>What it is</th><th>Its size</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><b>Minion</b></td><td>Any archetype as a small body: the Swarm mod's five, a spawn's adds. A big single hit is mostly wasted on one; area and cleave clear them.</td><td>HP and damage × about ⅓ of its archetype</td><td><span class="tag dec">version, point 90</span> <span class="tag pro">size Claude's</span></td></tr>
+        <tr><td><b>Normal</b></td><td>The archetype as written, at the quest's rarity.</td><td>× 1</td><td><span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Elite</b></td><td>One rarity step up; always carries an enemy mod.</td><td>takes more of the same budget, so the foes beside it are smaller</td><td><span class="tag dec">decided</span></td></tr>
+        <tr><td><b>Boss</b></td><td>A souped-up archetype, two rarity steps up; always the +HP size mod; carries the quest's mods. A hard or nightmare fight may hold several.</td><td>bigger by its enemy mods; the boss fight lasts 20 s and hits no harder (R97)</td><td><span class="tag dec">decided</span></td></tr>
+      </tbody>
+    </table>
   </div>
-  <ul class="rules">
-    <li class="pro"><b>Every class has a home:</b> Melee three (Guardian, Bruiser, Rogue) plus the Swarmling, Ranged two, Magic one, Spirit one. Two foe abilities are new (Bulwark, Backstab); both are candidate merc abilities.</li>
-    <li class="pro"><b>Each archetype's ability is priced by the ability budget</b> (D-0306): a Double Shot or a Blast spreads the same worth over more targets. The shape is the archetype's; the ability does not move it.</li>
-  </ul>
+</section>
+
+<section id="budget">
+  <div class="sec-head"><span class="eyebrow">4</span><h2>The ability budget (D-0306)</h2></div>
+  <p><b>Every ability is worth 100%/s, on budget 85-115%/s</b>, where 100%/s is the unit's whole damage a second at one target. Worth is value per second; a hit's size is its %/s × its cooldown. The archetype's shape scales the unit; the ability splits that unit between damage and its effect.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Part</th><th>Its worth</th><th>From</th></tr></thead>
+      <tbody>
+        <tr><td>Damage to one target</td><td>its %/s</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Speed (fast small hits, slow big ones)</td><td>free: each pays for itself against something</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Two targets</td><td>× 1.5 (a splash on the next: the second counts half; "cleaving attack ofc gets bonus budget", point 51)</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Every target</td><td>× 2 the per-target %/s</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Random targets</td><td>× 0.8 (a drawback: may deal 125%/s)</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Never dodged</td><td>× 1.1</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Weak (deals 15% less) or Strength (deals 15% more)</td><td>15%/s on one, × 2 on every one (at a cooldown of 5 s or less; above it × 5 ÷ the cooldown)</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Takes X% less, or X% dodge (passive)</td><td>X%/s</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Cannot heal</td><td>25%/s while it lasts</td><td><span class="tag dec">D-0306</span></td></tr>
+        <tr><td>Healing, a block, a damage cut</td><td>its %, like damage (1 : 1, R92)</td><td><span class="tag dec">D-0306, R92</span></td></tr>
+        <tr><td>Attack bar pushed back (a foe) or forward (an ally) by p of its cooldown</td><td>p × the damage it stops or adds: p%/s on one, × 2 on every one</td><td><span class="tag pro">Claude: a new mechanic priced first, by D-0306's value per second</span></td></tr>
+        <tr><td>Aimed at the merc with the least HP</td><td>+20%/s (it finishes mercs, cutting the squad's damage sooner)</td><td><span class="tag pro">Claude: v4's targeting price, 20</span></td></tr>
+        <tr><td>Damage over time</td><td>the delayed part counts ⅔</td><td><span class="tag pro">Claude: v4's delay rule</span></td></tr>
+        <tr><td>Marked: takes 15% more from every foe</td><td>15%/s, as Weak's mirror</td><td><span class="tag pro">Claude</span></td></tr>
+        <tr><td>Takes the squad's aimed hits</td><td>20%/s, the aimed price it cancels</td><td><span class="tag pro">Claude</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Why the units line up: a balanced line deals the front merc about its own damage a second (R97, k ≈ 1 with merc HP = 10 × its base damage, R91), so "takes 40% less" on the front saves about 40% of a merc's damage a second, the same unit as a hit. A Spirit foe's help rides on its hit and never reaches another Spirit foe, as for mercs.</p>
+</section>
+
+<section id="abilities">
+  <div class="sec-head"><span class="eyebrow">5</span><h2>The abilities <span class="tag pro">Claude's draft</span></h2></div>
+  <p><b><span id="abcount"></span> abilities</b>, many sharing a rule under another name (Pick Off, Seeking Bolt, Evil Eye and Hawk are one rule). Each row adds its parts to its worth; all sit on 100%/s. Speed is slow (twice the normal cooldown), normal, or fast (half); the normal cooldown waits for the combat rework (at × 5 damage, whole numbers want a hit every 2 s or slower, R94).</p>
+  <div class="scroll"><table class="abil"><thead><tr><th>Ability</th><th>Rule</th><th>Speed</th><th>Parts (%/s → worth)</th><th class="num">Worth</th><th>Used by</th><th>Mirrors</th></tr></thead><tbody id="abtable"></tbody></table></div>
 </section>
 
 <section id="families">
-  <div class="sec-head"><span class="eyebrow">4</span><h2>Families weight the archetypes <span class="tag pro">Claude</span></h2></div>
-  <p>A weight from 0 (never) to 3 (common), multiplied by the rank want when the line is filled (decided: a family weights the archetypes and keeps its look, Weak and Resist). The quick pass's leans are kept: Undead Tanks and Menders, Beast Bruisers and no Mender, Construct Tanks, Humanoid all, Eldritch Snipers and no Tank.</p>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Archetype</th><th class="num">Humanoid</th><th class="num">Beast</th><th class="num">Undead</th><th class="num">Construct</th><th class="num">Eldritch</th><th class="num">Unknown</th></tr></thead>
-      <tbody>
-        <tr><td>Guardian</td><td class="num">2</td><td class="num">1</td><td class="num">3</td><td class="num">3</td><td class="num">0</td><td class="num">1</td></tr>
-        <tr><td>Bruiser</td><td class="num">3</td><td class="num">3</td><td class="num">2</td><td class="num">3</td><td class="num">1</td><td class="num">1</td></tr>
-        <tr><td>Rogue</td><td class="num">3</td><td class="num">3</td><td class="num">1</td><td class="num">0</td><td class="num">2</td><td class="num">1</td></tr>
-        <tr><td>Archer</td><td class="num">3</td><td class="num">0</td><td class="num">2</td><td class="num">2</td><td class="num">0</td><td class="num">1</td></tr>
-        <tr><td>Sniper</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">3</td><td class="num">1</td></tr>
-        <tr><td>Caster</td><td class="num">2</td><td class="num">0</td><td class="num">3</td><td class="num">1</td><td class="num">3</td><td class="num">1</td></tr>
-        <tr><td>Mender</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">1</td></tr>
-        <tr><td>Swarmling</td><td class="num">1</td><td class="num">3</td><td class="num">3</td><td class="num">2</td><td class="num">3</td><td class="num">1</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="note">In words: Humanoids are the full toolbox; Beasts are packs of fighters and biters with no shooters or casters; Undead are walls, hordes and necromancers; Constructs are walls and turrets; the Eldritch are snipers, casters and spawn with no wall; the Unknown is even.</p>
+  <div class="sec-head"><span class="eyebrow">6</span><h2>Families weight the archetypes <span class="tag pro">Claude</span></h2></div>
+  <p>A weight from 0 (never) to 3 (common), multiplied by the rank want when the line is filled. The quick pass's leans are kept (Undead walls and casters, Beast fighters and no caster, Construct walls, Humanoid all, Eldritch snipers and no wall).</p>
+  <div class="scroll"><table><thead><tr><th>Archetype</th><th class="num">Humanoid</th><th class="num">Beast</th><th class="num">Undead</th><th class="num">Construct</th><th class="num">Eldritch</th><th class="num">Unknown</th></tr></thead><tbody id="famtable"></tbody></table></div>
+  <p class="note">In words: Humanoids are the full toolbox; Beasts are fighters, biters and pack leaders with no shooters or casters; Undead are walls, death knights, hexers and witches; Constructs are walls, turrets and plated knights; the Eldritch are snipers, casters and curses with no wall; the Unknown is even.</p>
 </section>
 
 <section id="order">
-  <div class="sec-head"><span class="eyebrow">5</span><h2>Order in the line is priced by the sum <span class="tag pro">Claude's derivation</span></h2></div>
-  <p>The designer's example: one tank and three frail attackers, the tank in front or at the back. With the shapes above (a Guardian 2.0 HP × / 0.5 damage ×, three Rogues 0.6 / 1.6), the R89 sum (each foe's damage × the HP of itself and every foe in front) gives:</p>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Line, front to back</th><th class="num">Threat (the sum)</th><th>Why</th></tr></thead>
-      <tbody>
-        <tr><td>Guardian, Rogue, Rogue, Rogue</td><td class="num">16.4</td><td>the Rogues live behind the wall, hitting all the while</td></tr>
-        <tr><td>Rogue, Rogue, Rogue, Guardian</td><td class="num">7.7</td><td>the Rogues die first; the wall, hitting softly, lives longest</td></tr>
-      </tbody>
-    </table>
-  </div>
+  <div class="sec-head"><span class="eyebrow">7</span><h2>Order in the line is priced by the sum <span class="tag pro">Claude's derivation</span></h2></div>
+  <p>The designer's example: one tank and three frail attackers. With a Guardian (2.0 HP × / 0.5 damage ×) and three Rogues (0.6 / 1.6), the R89 sum (each foe's damage × the HP of itself and every foe in front):</p>
+  <div class="scroll"><table><thead><tr><th>Line, front to back</th><th class="num">Threat</th><th>Why</th></tr></thead><tbody>
+    <tr><td>Guardian, Rogue, Rogue, Rogue</td><td class="num">16.4</td><td>the Rogues live behind the wall, hitting all the while</td></tr>
+    <tr><td>Rogue, Rogue, Rogue, Guardian</td><td class="num">7.7</td><td>the Rogues die first; the soft-hitting wall lives longest</td></tr>
+  </tbody></table></div>
   <ul class="rules">
-    <li class="pro"><b>The wall in front is 2.1 × as dangerous,</b> so to sit on the same edge the generator scales the wall-in-back line up by √2.1 ≈ 1.46 (HP and damage both grow, so the threat grows by the square). Nothing else is needed: a fill that puts archetypes in their wanted ranks is priced right, and so is one that does not.</li>
-    <li class="open"><b>The mercs' side is the same sum</b> (the designer: "later probably need to figure out how to make a squad budgeted properly"): a merc squad's order changes what it can beat in the same way. That is the squad's budget, worked later.</li>
+    <li class="pro"><b>The wall in front is 2.1 × as dangerous,</b> so the generator scales the wall-in-back line up by √2.1 ≈ 1.46 to sit on the same edge (HP and damage both grow, so the threat grows by the square).</li>
+    <li class="open"><b>The mercs' side is the same sum</b> (the designer: "later probably need to figure out how to make a squad budgeted properly"), worked later.</li>
   </ul>
 </section>
 
+<section id="games">
+  <div class="sec-head"><span class="eyebrow">8</span><h2>What other games do <span class="tag pro">Claude</span></h2></div>
+  <div class="scroll"><table><thead><tr><th>Game</th><th>How its foes are built</th><th>What we take</th></tr></thead><tbody>
+    <tr><td><b>Darkest Dungeon</b></td><td>Four ranks a side. Front bruisers (Brigand Cutthroat), back-rank shooters with one big hit (Bone Arbalist), fragile gunners who hit the whole party (Brigand Fusilier), stress and debuff casters at the back (Madman, Bone Courtier); a slain foe's corpse keeps its rank filled.</td><td>Rank wants; fragile back-line damage; "reach the back or outlast the front".</td></tr>
+    <tr><td><b>Slay the Spire</b></td><td>Small packs with clear jobs: Centurion and Mystic (a defender and a buffer-healer), the Gremlin Gang (a shield gremlin, a wizard charging one big hit). Every foe shows its next move.</td><td>Pairs that make each other stronger; telegraphed threats.</td></tr>
+    <tr><td><b>Loop Hero</b></td><td>A foe is a stat block plus one trait (vampirism, evasion, counter, regeneration) on a live attack timer.</td><td>One ability a foe on a timer: our core.</td></tr>
+    <tr><td><b>Battle Brothers</b></td><td>A shield wall in front, polearms in the second line reaching past it, archers behind; berserkers hit harder as the fight goes.</td><td>Second-rank melee (Backstab); Berserk; the Thrower in the front line.</td></tr>
+    <tr><td><b>Wildfrost</b></td><td>Units on attack counters, the front taking the hits; small units soak a big hit.</td><td>The minion version.</td></tr>
+  </tbody></table></div>
+</section>
+
 <section id="open">
-  <div class="sec-head"><span class="eyebrow">6</span><h2>For the designer</h2></div>
+  <div class="sec-head"><span class="eyebrow">9</span><h2>For the designer</h2></div>
   <ul class="rules">
-    <li class="open"><b>The set:</b> eight, or fewer? The Archer and the Sniper could fold into one Ranged archetype; the Swarmling could be a version (a "minion") rather than an archetype.</li>
-    <li class="open"><b>The two new abilities:</b> Bulwark (the squad's aimed hits land on the Guardian) and Backstab (a Rogue in rank 2 hits the second merc).</li>
-    <li class="open"><b>The shapes and the family weights</b> are Claude's; the four accepted ones are carried from the quick pass.</li>
-    <li class="open"><b>Later, not in this set:</b> roles that change the line mid-fight (a Summoner, an Exploder, a foe that leaves a corpse), bosses only if at all, since their worth depends on timing.</li>
+    <li class="open"><b>The five new prices</b> in section 4 (bar push and pull, aimed at the weakest, damage over time, Marked, taking aimed hits): they price mechanics D-0306 never priced.</li>
+    <li class="open"><b>The new abilities</b> (marked new): Bulwark, Backstab, Bleeding Cut, Hex Bolt, Curse, Choking Bomb, Enfeeble, Aura of Valor, Flame Blade. Each is a candidate merc ability.</li>
+    <li class="open"><b>Magic's split</b> (section 1) changes the mercs' Magic class too.</li>
+    <li class="open"><b>Shapes, ranks, family weights and the minion's ⅓</b> are Claude's.</li>
+    <li class="open"><b>Later, not in this set:</b> roles that change the line mid-fight (a real summoned pet, an exploder, a corpse), bosses only if at all.</li>
   </ul>
 </section>
 
 </div>
+
+<script>
+// Abilities: parts are [label, %/s dealt or effect size, worth]. Worth sums to the ability's budget (D-0306: 100%/s, 85-115).
+const AB = {
+  strike:     { n: "Strike", r: "a plain hit on the front merc", s: "normal", p: [["hit", 100, 100]], m: "the class attack" },
+  crushing:   { n: "Crushing Blow", r: "slow, big hits on the front merc", s: "slow", p: [["hit", 100, 100]], m: "Heavy Shot" },
+  flurry:     { n: "Flurry", r: "fast, small hits on the front merc", s: "fast", p: [["hit", 100, 100]], m: "Quick Strikes" },
+  sweeping:   { n: "Sweeping Blow", r: "slow; the front merc, and the next for half", s: "slow", p: [["front", 80, 80], ["next (counts half)", 40, 20]], m: "Cleaving Strike" },
+  stunning:   { n: "Stunning Blow", r: "slow; knocks the front merc's attack bar back 20% of its cooldown", s: "slow", p: [["hit", 80, 80], ["bar back 20%", 20, 20]], m: "Staggering Shot" },
+  berserk:    { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost); averages × 1.45 over its life", s: "normal", p: [["hit, 70 at full HP", 70, 100]], m: "Furious Strike" },
+  secondwind: { n: "Second Wind", r: "each hit heals itself", s: "normal", p: [["hit", 80, 80], ["self-heal", 20, 20]], m: "Mending Strike (on itself)" },
+  backstab:   { n: "Backstab", r: "from rank 2, hits the second merc instead of the front", s: "normal", p: [["hit", 100, 100]], m: "", nw: true },
+  bleed:      { n: "Bleeding Cut", r: "a cut now, a bleed over the next few seconds", s: "fast", p: [["now", 40, 40], ["over time (counts ⅔)", 90, 60]], m: "", nw: true },
+  shieldwall: { n: "Shield Wall", r: "takes 40% less", s: "normal", p: [["hit", 60, 60], ["takes 40% less", 40, 40]], m: "Guarded Strike" },
+  spiked:     { n: "Spiked Guard", r: "struck, strikes back 35% of the hit", s: "normal", p: [["hit", 65, 65], ["strikes back 35%", 35, 35]], m: "Counter Strike" },
+  bulwark:    { n: "Bulwark", r: "the squad's aimed hits (past the front) land on it", s: "normal", p: [["hit", 80, 80], ["takes the aimed hits", 20, 20]], m: "", nw: true },
+  aimed:      { n: "Aimed Shot", r: "slow, big shots at the front merc", s: "slow", p: [["hit", 100, 100]], m: "Heavy Shot" },
+  pickoff:    { n: "Pick Off", r: "hits the merc with the least HP", s: "normal", p: [["hit", 80, 80], ["aimed at the weakest", 20, 20]], m: "Finishing Shot" },
+  pinning:    { n: "Pinning Shot", r: "knocks its target's attack bar back 20% of its cooldown", s: "normal", p: [["hit", 80, 80], ["bar back 20%", 20, 20]], m: "Staggering Shot" },
+  volley:     { n: "Volley", r: "fast, small shots at the front merc", s: "fast", p: [["hit", 100, 100]], m: "Quick Shots" },
+  double:     { n: "Double Shot", r: "hits the front two mercs", s: "normal", p: [["each of two (× 1.5)", 67, 100]], m: "Double Shot" },
+  rain:       { n: "Arrow Rain", r: "several small hits, each at a random merc", s: "normal", p: [["random hits (× 0.8)", 125, 100]], m: "random hits (D-0306)" },
+  javelin:    { n: "Javelin", r: "a thrown hit on the front merc, from any rank", s: "normal", p: [["hit", 100, 100]], m: "the class attack" },
+  guardthrow: { n: "Guarded Throw", r: "throws from behind a shield: takes 20% less", s: "normal", p: [["hit", 80, 80], ["takes 20% less", 20, 20]], m: "Guarded Strike" },
+  net:        { n: "Net", r: "knocks the front merc's attack bar back 20% of its cooldown", s: "normal", p: [["hit", 80, 80], ["bar back 20%", 20, 20]], m: "Staggering Shot" },
+  firebomb:   { n: "Firebomb", r: "the front merc, and the next for half", s: "normal", p: [["front", 80, 80], ["next (counts half)", 40, 20]], m: "Cleaving Strike" },
+  choking:    { n: "Choking Bomb", r: "the merc it hits is Weak (deals 15% less) for a while", s: "normal", p: [["hit", 85, 85], ["Weak on one", 15, 15]], m: "", nw: true },
+  tonic:      { n: "Tonic", r: "each throw gives another foe Strength (deals 15% more)", s: "normal", p: [["hit", 85, 85], ["Strength on one", 15, 15]], m: "Rallying Strike's kind" },
+  enfeeble:   { n: "Enfeeble", r: "hits every merc; all are Weak for a while", s: "normal", p: [["every merc (× 2)", 35, 70], ["Weak on all (× 2)", 15, 30]], m: "", nw: true },
+  wither:     { n: "Wither", r: "hits every merc; they cannot heal for a while", s: "normal", p: [["every merc (× 2)", 25, 50], ["cannot heal, all (× 2)", 25, 50]], m: "Withering Blast" },
+  daze:       { n: "Daze", r: "hits every merc; knocks their attack bars back 15%", s: "normal", p: [["every merc (× 2)", 35, 70], ["bars back 15%, all (× 2)", 15, 30]], m: "Staggering Blast" },
+  blast:      { n: "Blast", r: "hits every merc", s: "slow", p: [["every merc (× 2)", 50, 100]], m: "Blast" },
+  quickblast: { n: "Quick Blasts", r: "hits every merc, half the blast twice as often", s: "normal", p: [["every merc (× 2)", 50, 100]], m: "Quick Blasts" },
+  chain:      { n: "Chain Lightning", r: "several small bolts, each at a random merc", s: "normal", p: [["random hits (× 0.8)", 125, 100]], m: "random hits (D-0306)" },
+  bolt:       { n: "Arcane Bolt", r: "slow, big bolts at the front merc", s: "slow", p: [["hit", 100, 100]], m: "Blast, at one target" },
+  truebolt:   { n: "True Bolt", r: "never dodged", s: "normal", p: [["hit (× 1.1)", 91, 100]], m: "Accurate" },
+  seeking:    { n: "Seeking Bolt", r: "hits the merc with the least HP", s: "normal", p: [["hit", 80, 80], ["aimed at the weakest", 20, 20]], m: "Finishing Shot" },
+  flameblade: { n: "Flame Blade", r: "an elemental hit on the front merc, from the front", s: "normal", p: [["hit", 100, 100]], m: "", nw: true },
+  arcslash:   { n: "Arc Slash", r: "the front merc, and the next for half, elemental", s: "normal", p: [["front", 80, 80], ["next (counts half)", 40, 20]], m: "Cleaving Strike" },
+  spellguard: { n: "Spell Guard", r: "takes 20% less", s: "normal", p: [["hit", 80, 80], ["takes 20% less", 20, 20]], m: "Guarded Strike" },
+  rally:      { n: "Rallying Call", r: "each hit pushes the other foes' attack bars forward 15%", s: "normal", p: [["hit", 70, 70], ["bars forward 15%, all (× 2)", 15, 30]], m: "Rallying Strike" },
+  bark:       { n: "Bark Skin", r: "the front foe blocks 25% of its next hit", s: "normal", p: [["hit", 75, 75], ["block 25%", 25, 25]], m: "Warding Strike" },
+  regrowth:   { n: "Regrowth", r: "each hit heals the most hurt foe a little", s: "normal", p: [["hit", 75, 75], ["heal", 25, 25]], m: "Mending Strike" },
+  curse:      { n: "Curse", r: "the merc it hits is Marked: takes 15% more from every foe for a while", s: "normal", p: [["hit", 85, 85], ["Marked", 15, 15]], m: "", nw: true },
+  hexbolt:    { n: "Hex Bolt", r: "a bolt now, a curse that burns over the next few seconds", s: "normal", p: [["now", 40, 40], ["over time (counts ⅔)", 90, 60]], m: "", nw: true },
+  evileye:    { n: "Evil Eye", r: "hits the merc with the least HP", s: "normal", p: [["hit", 80, 80], ["aimed at the weakest", 20, 20]], m: "Finishing Shot" },
+  holyshield: { n: "Holy Shield", r: "takes 30% less", s: "normal", p: [["hit", 70, 70], ["takes 30% less", 30, 30]], m: "Guarded Strike" },
+  aura:       { n: "Aura of Valor", r: "every other foe has Strength (deals 15% more)", s: "normal", p: [["hit", 70, 70], ["Strength on all (× 2)", 15, 30]], m: "", nw: true },
+  smite:      { n: "Smite", r: "each hit heals itself", s: "normal", p: [["hit", 80, 80], ["self-heal", 20, 20]], m: "Mending Strike (on itself)" },
+  hawk:       { n: "Hawk", r: "its hawk hits the merc with the least HP", s: "normal", p: [["hit", 80, 80], ["aimed at the weakest", 20, 20]], m: "Finishing Shot" },
+  bear:       { n: "Bear", r: "its bear mauls the front merc, and the next for half", s: "normal", p: [["front", 80, 80], ["next (counts half)", 40, 20]], m: "Cleaving Strike" },
+  wolf:       { n: "Wolf", r: "its wolf bites fast", s: "fast", p: [["hit", 100, 100]], m: "Quick Strikes" },
+  boar:       { n: "Boar", r: "its boar knocks the front merc's attack bar back 20%", s: "normal", p: [["hit", 80, 80], ["bar back 20%", 20, 20]], m: "Staggering Shot" },
+  viper:      { n: "Viper", r: "its viper bites now and poisons over the next few seconds", s: "normal", p: [["now", 40, 40], ["over time (counts ⅔)", 90, 60]], m: "Bleeding Cut" },
+};
+// Archetypes: ranks per rank 1-4 (S strong, w weak, - none).
+const CLS = [
+  { k: "melee", n: "Melee", note: "hits the front merc", a: [
+    { n: "Guardian", role: "tank", rk: "Sw--", hp: 2.0, dm: 0.5, job: "Holds the front so what stands behind it lives.", pool: ["shieldwall", "spiked", "bulwark"], ans: "damage past the front (area, Cleave, Double Shot), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
+    { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 1.4, dm: 1.0, job: "Hits rarely and hard; a big hit wasted on a minion, blunted by little.", pool: ["crushing", "sweeping", "stunning"], ans: "a sturdy front merc; minions in its way waste its hits (on the mercs' side, a Guardian).", like: "Battle Brothers' two-handers" },
+    { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.6, dm: 1.6, job: "Low defence, high attack: hits fast and dies fast.", pool: ["flurry", "backstab", "bleed"], ans: "kill it first, it is frail; a sturdy second merc against Backstab.", like: "DD's Cutthroat, Battle Brothers' second-line reach" },
+    { n: "Bruiser", role: "fighter", rk: "SS--", hp: 1.2, dm: 1.0, job: "The plain fighter, the yardstick the others are read against.", pool: ["strike", "berserk", "secondwind"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
+  ]},
+  { k: "ranged", n: "Ranged", note: "shoots the front merc, from rank 2 back unless said", a: [
+    { n: "Sniper", role: "slow shots", rk: "-wSS", hp: 0.6, dm: 1.6, job: "Big single shots from the back, safe while the front stands.", pool: ["aimed", "pickoff", "pinning"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
+    { n: "Archer", role: "fast shots", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind, often spread.", pool: ["volley", "double", "rain"], ans: "reach the back; a squad whose whole line can take hits.", like: "DD's Fusilier, Battle Brothers' archers" },
+    { n: "Thrower", role: "front-line ranged", rk: "SSw-", hp: 1.3, dm: 0.8, job: "Stands in front and throws; sturdier than a shooter.", pool: ["javelin", "guardthrow", "net"], ans: "raw power; it has no one to hide behind.", like: "Battle Brothers' javelin throwers" },
+    { n: "Alchemist", role: "bombs", rk: "-wSS", hp: 0.8, dm: 0.9, job: "Damages and debuffs one spot; brews for its own side.", pool: ["firebomb", "choking", "tonic"], ans: "reach the back; its debuffs fall on one merc at a time.", like: "DD's Plague Doctor, turned foe" },
+  ]},
+  { k: "magic", n: "Magic", note: "typed, elemental damage; the target is the ability's", a: [
+    { n: "Hexer", role: "debuffs", rk: "-wSS", hp: 0.7, dm: 0.7, job: "Weakens the whole squad; barely hurts on its own.", pool: ["enfeeble", "wither", "daze"], ans: "kill it early; the debuffs end with it.", like: "DD's Bone Courtier" },
+    { n: "Evoker", role: "area", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["blast", "quickblast", "chain"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
+    { n: "Arcanist", role: "focused", rk: "-wSS", hp: 0.6, dm: 1.5, job: "One big bolt at one merc.", pool: ["bolt", "truebolt", "seeking"], ans: "reach the back; a high-HP front.", like: "StS's Gremlin Wizard" },
+    { n: "Spellsword", role: "melee caster", rk: "SS--", hp: 1.1, dm: 1.1, job: "Fights in front with an elemental blade.", pool: ["flameblade", "arcslash", "spellguard"], ans: "raw power, or resisting its element.", like: "a battlemage" },
+  ]},
+  { k: "spirit", n: "Spirit", note: "its help rides on its hit, and never reaches another Spirit foe", a: [
+    { n: "Druid", role: "buffs, small heal", rk: "-SSw", hp: 0.9, dm: 0.5, job: "Speeds and shields the line, heals a little.", pool: ["rally", "bark", "regrowth"], ans: "kill it first, or outdamage it.", like: "StS's Mystic" },
+    { n: "Witch", role: "curses", rk: "-wSS", hp: 0.6, dm: 1.2, job: "Damage that marks, burns over time, or finds the weakest.", pool: ["curse", "hexbolt", "evileye"], ans: "reach the back; spread HP so no merc is the weak one.", like: "DD's cultists" },
+    { n: "Paladin", role: "tank, buffs", rk: "Sw--", hp: 1.8, dm: 0.6, job: "Holds the front and lifts the line behind it.", pool: ["holyshield", "aura", "smite"], ans: "damage past the front, or burst it down.", like: "StS's Centurion with the Mystic's buff" },
+    { n: "Animal Master", role: "flexible", rk: "wSSw", hp: 1.0, dm: 1.0, job: "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's.", pool: ["hawk", "bear", "wolf", "boar", "viper"], ans: "depends on the animal, shown before the fight.", like: "D-0306's animal companion with five" },
+  ]},
+];
+const FAM = { // Humanoid, Beast, Undead, Construct, Eldritch, Unknown
+  Guardian: [2,1,3,3,0,1], Heavyweight: [2,3,2,3,1,1], Rogue: [3,3,1,0,2,1], Bruiser: [3,3,2,3,1,1],
+  Sniper: [2,1,1,2,3,1], Archer: [3,0,2,2,0,1], Thrower: [2,1,1,2,0,1], Alchemist: [2,0,0,1,1,1],
+  Hexer: [2,0,3,0,3,1], Evoker: [2,0,2,1,3,1], Arcanist: [2,0,1,2,3,1], Spellsword: [2,0,2,1,1,1],
+  Druid: [1,1,0,0,0,1], Witch: [2,0,3,0,3,1], Paladin: [2,0,1,2,0,1], "Animal Master": [2,2,1,1,1,1],
+};
+const usedBy = {};
+CLS.forEach(c => c.a.forEach(a => a.pool.forEach(id => (usedBy[id] = usedBy[id] || []).push(a.n))));
+const el = (h) => { const t = document.createElement("template"); t.innerHTML = h.trim(); return t.content.firstChild; };
+const host = document.getElementById("classes");
+CLS.forEach(c => {
+  host.appendChild(el(`<div class="classhead ${c.k}"><h3>${c.n}</h3><span class="note">${c.note}</span></div>`));
+  const grid = el(`<div class="cards"></div>`);
+  c.a.forEach(a => {
+    const ranks = [...a.rk].map((x, i) => `<span class="${x === "-" ? "" : x}">${i + 1}</span>`).join("");
+    const pool = a.pool.map(id => `<li><a href="#ab-${id}">${AB[id].n}</a>: ${AB[id].r}${AB[id].nw ? ' <span class="new">new</span>' : ""}</li>`).join("");
+    grid.appendChild(el(`<article class="card ${c.k}"><h4>${a.n} <span class="role">${a.role}</span></h4><span class="job">${a.job}</span>
+      <div class="ranks">${ranks}</div>
+      <div class="dials"><div class="dial">HP ×<div class="bar"><i style="width:${a.hp * 50}%"></i></div>${a.hp.toFixed(1)}</div><div class="dial">Damage ×<div class="bar"><i style="width:${a.dm * 50}%"></i></div>${a.dm.toFixed(1)}</div></div>
+      <ul class="pool">${pool}</ul>
+      <div class="answer"><b>Answer:</b> ${a.ans}</div><span class="like">Like: ${a.like}.</span></article>`));
+  });
+  host.appendChild(grid);
+});
+const tb = document.getElementById("abtable");
+Object.entries(AB).forEach(([id, a]) => {
+  const parts = a.p.map(([l, pct, w]) => `${l} ${pct} → ${w}`).join("; ");
+  const worth = a.p.reduce((s, x) => s + x[2], 0);
+  tb.appendChild(el(`<tr id="ab-${id}"><td><b>${a.n}</b>${a.nw ? ' <span class="new">new</span>' : ""}</td><td>${a.r}</td><td>${a.s}</td><td>${parts}</td><td class="num sum">${worth}</td><td>${(usedBy[id] || []).join(", ")}</td><td>${a.m || "—"}</td></tr>`));
+});
+document.getElementById("abcount").textContent = Object.keys(AB).length;
+const ft = document.getElementById("famtable");
+Object.entries(FAM).forEach(([n, w]) => ft.appendChild(el(`<tr><td>${n}</td>${w.map(x => `<td class="num">${x}</td>`).join("")}</tr>`)));
+</script>
