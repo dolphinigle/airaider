@@ -118,7 +118,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <li class="dec"><b>Archetypes are presentation, not counters</b> (the designer, point 101: "theyre too general to make counters for"). They give a fight its variety and its look; no archetype is built to be answered. Counters are the quest mods' job, shown on the card.</li>
     <li class="dec"><b>Abilities hit the front;</b> targeting past it is a mod, not an ability (point 91).</li>
     <li class="pro"><b>Speed is an ability's:</b> Heavy Attack (twice the normal cooldown, twice the hit) and Quick Attack (half and half) stand apart from Attack; every other ability is at the normal cooldown. The normal cooldown waits for the combat rework (at × 5 damage, whole numbers want a hit every 2 s or slower, R94).</li>
-    <li class="pro"><b>Magic's "hits every foe" moves from the class to the abilities</b> (rebuilt on the designer's "rebuild it", point 90). Magic is typed, elemental damage; an Evoker's or Hexer's ability hits the whole squad, an Arcanist's one target, a Spellsword's the front. The mercs' Magic class follows (one system).</li>
+    <li class="pro"><b>Magic's "hits every foe" moves from the class to the abilities</b> (rebuilt on the designer's "rebuild it", point 90). Magic is typed, elemental damage; an Area Damage Wizard's or Hexer's ability hits the whole squad, an Single Target Wizard's one target, a Frontline Mage's the front. The mercs' Magic class follows (one system).</li>
   </ul>
   <div class="flow">
     <div><span class="k">1 · count</span><b>How many foes</b><span>About 2 to 4 by difficulty; a spawn mod moves it (Swarm 5 minions, Single target 1).</span></div>
@@ -274,15 +274,15 @@ const CLS = [
   ]},
   { k: "ranged", n: "Ranged", note: "shoots the front merc, from rank 2 back unless said", a: [
     { n: "Sniper", role: "slow shots", rk: "-wSS", hp: 0.6, dm: 1.6, job: "Big single shots from the back, safe while the front stands.", pool: ["heavy", "stun", "double"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
-    { n: "Archer", role: "fast shots", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind.", pool: ["quick", "double", "dot"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
+    { n: "Shooter", role: "fast shots", rk: "-SSw", hp: 0.7, dm: 1.3, job: "Steady fire from behind.", pool: ["quick", "double", "dot"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
     { n: "Thrower", role: "front-line ranged", rk: "SSw-", hp: 1.3, dm: 0.8, job: "Stands in front and throws; sturdier than a shooter.", pool: ["attack", "guard", "stun"], ans: "raw power; it has no one to hide behind.", like: "Battle Brothers' javelin throwers" },
     { n: "Alchemist", role: "bombs", rk: "-wSS", hp: 0.8, dm: 0.9, job: "Bombs that splash or weaken; brews for its own side.", pool: ["cleave", "weaken", "empower", "puredot", "areadot"], ans: "reach the back.", like: "DD's Plague Doctor, turned foe" },
   ]},
   { k: "magic", n: "Magic", note: "typed, elemental damage; the ability says what it hits", a: [
     { n: "Hexer", role: "debuffs", rk: "-wSS", hp: 0.7, dm: 0.7, job: "Weakens and slows the whole squad; barely hurts on its own.", pool: ["areaweak", "areastun", "mark"], ans: "kill it early; the debuffs end a cooldown after it.", like: "DD's Bone Courtier" },
-    { n: "Evoker", role: "area", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["area", "slowarea", "cleave", "dot"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
-    { n: "Arcanist", role: "focused", rk: "-wSS", hp: 0.6, dm: 1.5, job: "One big bolt at the front merc.", pool: ["heavy", "stun", "weaken", "slowpuredot"], ans: "reach the back; a high-HP front.", like: "StS's Gremlin Wizard" },
-    { n: "Spellsword", role: "melee caster", rk: "SS--", hp: 1.1, dm: 1.1, job: "Fights in front with an elemental blade.", pool: ["attack", "cleave", "guard", "brace"], ans: "raw power, or resisting its element.", like: "a battlemage" },
+    { n: "Area Damage Wizard", role: "area", rk: "--SS", hp: 0.5, dm: 1.0, job: "Hits every merc at once: a glass cannon at the back.", pool: ["area", "slowarea", "cleave", "dot"], ans: "reach the back; the squad's total HP matters more than the front's.", like: "the designer's \"Magic Caster that hits every merc\"" },
+    { n: "Single Target Wizard", role: "focused", rk: "-wSS", hp: 0.6, dm: 1.5, job: "One big bolt at the front merc.", pool: ["heavy", "stun", "weaken", "slowpuredot"], ans: "reach the back; a high-HP front.", like: "StS's Gremlin Wizard" },
+    { n: "Frontline Mage", role: "melee caster", rk: "SS--", hp: 1.1, dm: 1.1, job: "Fights in front with an elemental blade.", pool: ["attack", "cleave", "guard", "brace"], ans: "raw power, or resisting its element.", like: "a battlemage" },
   ]},
   { k: "spirit", n: "Spirit", note: "its help rides on its hit, and never reaches another Spirit foe", a: [
     { n: "Druid", role: "buffs, small heal", rk: "-SSw", hp: 0.9, dm: 0.5, job: "Speeds and shields the line, heals a little.", pool: ["rally", "ward", "heal"], ans: "kill it first, or outdamage it.", like: "StS's Mystic" },
@@ -293,8 +293,8 @@ const CLS = [
 ];
 const FAM = { // Humanoid, Beast, Undead, Construct, Eldritch, Unknown
   Guardian: [2,1,3,3,0,1], Heavyweight: [2,3,2,3,1,1], Rogue: [3,3,1,0,2,1], Bruiser: [3,3,2,3,1,1],
-  Sniper: [2,1,1,2,3,1], Archer: [3,0,2,2,0,1], Thrower: [2,1,1,2,0,1], Alchemist: [2,0,0,1,1,1],
-  Hexer: [2,0,3,0,3,1], Evoker: [2,0,2,1,3,1], Arcanist: [2,0,1,2,3,1], Spellsword: [2,0,2,1,1,1],
+  Sniper: [2,1,1,2,3,1], Shooter: [3,0,2,2,0,1], Thrower: [2,1,1,2,0,1], Alchemist: [2,0,0,1,1,1],
+  Hexer: [2,0,3,0,3,1], "Area Damage Wizard": [2,0,2,1,3,1], "Single Target Wizard": [2,0,1,2,3,1], "Frontline Mage": [2,0,2,1,1,1],
   Druid: [1,1,0,0,0,1], Witch: [2,0,3,0,3,1], Paladin: [2,0,1,2,0,1], "Animal Master": [2,2,1,1,1,1],
 };
 const usedBy = {};
