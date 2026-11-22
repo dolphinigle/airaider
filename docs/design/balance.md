@@ -342,7 +342,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "the rule is we use 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels. this is because theyre the "jump" levels" (D-1100 point 16).
 - **Reads:** Lv 6 / 11 / 16 / 21, smoothed over the levels between.
 - **Check:** `R40`: a tier's hold = the Prestige held at its peak's end, less what the lower tiers' purchases hold, over the holding purchases it buys; a tier never holds less than the one below; on the walkthrough a holding purchase is bought once the Prestige held covers it (the engine's gate), in use never over held, and at each peak at most one purchase still waits.
-- **Status:** holds (E-0383): 2 / 3 / 10 / 23 Prestige by tier (D-1101 point 5; was pass 1's 1 / 2 / 7 / 28, read at the tightest level). Mid-tier the walkthrough waits on Prestige: no T2 purchase and at most 10.2 T3 purchases wait, none at the peaks. The Prestige staff are smoothed linearly between the jump levels (R11).
+- **Status:** holds (E-0383): 2 / 3 / 10 / 23 Prestige by tier (D-1101 point 5; was pass 1's 1 / 2 / 7 / 28, read at the tightest level). Mid-tier the walkthrough waits on Prestige: no T2 purchase and at most 10.2 T3 purchases wait, none at the peaks. The Prestige staff are smoothed linearly between the jump levels (R11). It reads the held at the end of each peak level (the next row's start), Claude's choice (D-1102 point 12, the designer: "up to u"): a tier's purchases are bought through its peak, so the held at its end covers them.
 
 **R41. The Prestige ladder is an outside bonus:** its prizes sit outside the progress and the quest budget; a rung lands about every 3 weeks at every level; the manpower the rungs give is the row's manpower at the level reached. **A rung's price is the Prestige held the week it falls due** (the rows' held, linear in weeks between the levels' reach; the Prestige staff smoothed, R11), so prices and pacing are both even.
 - Designer: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks." (2026-11-18); "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "there are some really weird ones too like 19 20 23 50 51???" (D-1101 point 1); "option 1 is fine." (D-1101 point 5).
@@ -1338,7 +1338,7 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 ## 6. Open questions for the designer
 
 Only what no ruling settles yet (E-0383's fix pass):
-1. **The Forge's Effectiveness** (a worker audit, D-1101): the Forge's tier steps and upgrades raise its Effectiveness, but no output reads it (the relic's value takes only a small bonus from the share of upgrades bought, D-1099 point 12). Should the Forge's Effectiveness do something?
+1. *(settled: the Forge's Effectiveness does nothing for now, D-1102 point 11)*
 2. **The 5★ band reads the nightmare's whole budget** (R75, Claude's reading): 6,569 gold at Lv 21; its gold alone (3,402) let the mean Lv 21 Material reach 5★ under the Gold tier.
 3. **Recruits in T1: answered, the follow-up is open** (D-1100 point 31, the designer: "yes inn is the main early hiring source"). Loot and the Prestige ladder deliver about 1.9 recruits by Lv 6 against the 5 the manpower rows need, because the walkthrough never staffs the Inn. To do on paper: the T1-T3 walkthroughs staff the Inn for the hires the manpower rows need, and the loot recruit weight is refit to what is left.
 
