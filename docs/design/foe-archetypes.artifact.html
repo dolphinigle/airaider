@@ -178,7 +178,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     </table>
   </div>
   <ul class="rules">
-    <li class="dec"><b>Out of the abilities</b> (point 91): any targeting past the front (the weakest, the second merc, random targets) and never-dodged are mods; "cannot heal" (Wither) is a mod.</li>
+    <li class="dec"><b>Out of the abilities</b> (point 91): any targeting past the front (the weakest, the second merc, random targets) is out; "cannot heal" (Wither) is a mod; dodging is gone from the game (point 108).</li>
     <li class="pro"><b>D-0306's flat token prices are replaced by the math:</b> Weak on every merc is × 3 (the squad), not × 2; Strength and Rally scale with the allies' damage against the user's own.</li>
   </ul>
 </section>
@@ -190,34 +190,35 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 </section>
 
 <section id="mods">
-  <div class="sec-head"><span class="eyebrow">5b</span><h2>Ability mods <span class="tag pro">Claude's draft on the designer's rule (point 106)</span></h2></div>
+  <div class="sec-head"><span class="eyebrow">5b</span><h2>Ability mods <span class="tag pro">Claude's draft on the designer's rules (points 106, 108)</span></h2></div>
   <ul class="rules">
-    <li class="dec"><b>Each mod adds about 10%</b> (D-0294, the designer, point 106): a mod on an ability is worth 10 on its 100. <b>On a foe it adds 10% to its damage budget</b>, and mods multiply (× 1.1 each, budget spent multiplicatively, point 82): the generator counts a modded foe's damage × 1.1ⁿ in the line's sum, so the mods are paid out of the fight's budget, never free.</li>
-    <li class="dec"><b>One pool for mercs and foes</b>; a merc's mods are its build, a foe's are flavour and its share of the budget. On a merc they are R93's ability-mod Effectiveness (+10% each).</li>
-    <li class="pro"><b>How many:</b> a merc's by its combat skill's star (the count table, D-0294, D-0308); a foe's from the same table at the difficulty's star, the same for every version (Claude's reading, kept from Quest Play).</li>
-    <li class="pro"><b>Priced by section 4's math,</b> each mod's size set so it is worth 10, whiffs included. Targeting and never-dodged moved here from the abilities (point 91).</li>
+    <li class="dec"><b>Each mod adds about 10%</b> (D-0294, point 106): worth 10 on an ability's 100. <b>On a foe it adds 10% to its damage budget</b>, and mods multiply (× 1.1 each, point 82): the generator counts a modded foe's damage × 1.1ⁿ in the line's sum, so mods are paid out of the fight's budget.</li>
+    <li class="dec"><b>One pool for mercs and foes</b>; a merc's mods are its build (R93's ability-mod Effectiveness, +10% each), a foe's its flavour and its share of the budget.</li>
+    <li class="dec"><b>No dodging in the game</b> (point 108): evasion is gone; damage cuts are a Block, "the next hit takes X less".</li>
+    <li class="dec"><b>Whiffs get their bonus</b> (point 93): Heavy more, Quick a little less, Poisonous and Leeching sized up.</li>
+    <li class="pro"><b>How many:</b> a merc's by its combat skill's star (the count table, D-0294, D-0308); a foe's from the same table at the difficulty's star (Claude's reading).</li>
   </ul>
   <div class="scroll"><table>
-    <thead><tr><th>Mod</th><th>What it does</th><th>Why it is worth 10</th><th>Not dealt to</th></tr></thead>
+    <thead><tr><th>Mod</th><th>What it does</th><th>Why it is worth about 10</th><th>Dealt to</th></tr></thead>
     <tbody>
-      <tr><td><b>Potent</b></td><td>+10% damage</td><td>10% of 100</td><td>—</td></tr>
-      <tr><td><b>Quick</b></td><td>cooldown × 0.91</td><td>+10% hits a second</td><td>—</td></tr>
-      <tr><td><b>Keen</b></td><td>+10% crit chance (a crit is × 2)</td><td>+10% damage on average</td><td>—</td></tr>
-      <tr><td><b>Heavy</b></td><td>cooldown × 1.5, hit × 1.65</td><td>+10% damage a second, in bigger hits</td><td>Quick Attack (they cancel)</td></tr>
-      <tr><td><b>Charging</b></td><td>+25% damage in the fight's first 7 s</td><td>the first 7 s are about 40% of the reference fight (18 s)</td><td>—</td></tr>
-      <tr><td><b>Focused</b></td><td>+18% against a lone foe</td><td>the last foe stands alone about 55% of the reference fight</td><td>area abilities</td></tr>
-      <tr><td><b>Splash</b></td><td>20% of the hit to the next foe too</td><td>the next target counts half: 20 × ½</td><td>area abilities, Cleave, Double Attack</td></tr>
-      <tr><td><b>Accurate</b></td><td>never dodged</td><td>× 1.1 (D-0306)</td><td>Ranged (built in)</td></tr>
-      <tr><td><b>Finisher</b></td><td>hits the foe with the least HP; −10% damage</td><td>aimed at the weakest is worth 20 (v4's targeting price), less the 10 it gives up</td><td>area abilities</td></tr>
-      <tr><td><b>Guarded</b></td><td>Block 11 on its own next hit taken</td><td>11 less its 10% whiff</td><td>—</td></tr>
-      <tr><td><b>Evasive</b></td><td>+10% dodge</td><td>X% dodge is worth X (D-0306)</td><td>—</td></tr>
-      <tr><td><b>Weakening</b></td><td>the foe it hits is Weak (15% less) for half a cooldown</td><td>Weak 15 at half the uptime, less its whiff: about 7; with +3% damage, 10</td><td>Weaken, Area Weaken</td></tr>
-      <tr><td><b>Element</b></td><td>its damage becomes Fire, Frost, Lightning or Dark; +10%</td><td>+10% damage; the type's Weak ×2 or Resist is the card's family, shown before the fight</td><td>Magic (its element is set)</td></tr>
+      <tr><td><b>Potent</b></td><td>+10% damage</td><td>10% of 100</td><td>any</td></tr>
+      <tr><td><b>Keen</b></td><td>+10% crit chance (a crit is × 2)</td><td>+10% damage on average</td><td>any</td></tr>
+      <tr><td><b>Quick</b></td><td>cooldown × 0.95</td><td>+5%: smaller hits waste less (point 108, as Quick Attack)</td><td>not Quick Attack</td></tr>
+      <tr><td><b>Heavy</b></td><td>cooldown × 1.5, hit × 1.73</td><td>+15%: 10 and a 5 whiff bonus for overkill (point 108, as Heavy Attack)</td><td>not Quick Attack</td></tr>
+      <tr><td><b>Guarded</b></td><td>Block 11 on its own next hit taken</td><td>11 less its 10% whiff</td><td>any</td></tr>
+      <tr><td><b>Leeching</b></td><td>each hit Heals itself 10.5% of its HPS</td><td>Heal 10 (the designer's) and its 5% whiff</td><td>any</td></tr>
+      <tr><td><b>Poisonous</b></td><td>each hit adds DoT 11 over 3 s</td><td>10% as DoT (the designer's) and its 10% whiff</td><td>any</td></tr>
+      <tr><td><b>Stunning</b></td><td>Knock back the foe it hits 10% of its own cooldown</td><td>Knock back 10, less its 5% whiff: 9.5</td><td>single-target abilities only (the designer's)</td></tr>
+      <tr><td><b>Weakening</b></td><td>the foe it hits is Weak (15% less) for ¾ of a cooldown</td><td>Weak 15 at ¾ of the time, less its whiff: 10</td><td>not Weaken, Area Weaken</td></tr>
+      <tr><td><b>Strengthening</b></td><td>another ally has Strength (15% more) for ¾ of a cooldown</td><td>Strength 15 at ¾ of the time, less its whiff: 10 (a plain ally and user)</td><td>not Empower, Inspire</td></tr>
+      <tr><td><b>Berserking</b></td><td>× (1 + 0.2 × the share of its own HP lost)</td><td>+10% averaged over a life lost at an even rate</td><td>not Berserk</td></tr>
+      <tr><td><b>Executioner</b></td><td>× (1 + 0.2 × the share of the target's HP lost)</td><td>+10% averaged over the target's life</td><td>not Execute</td></tr>
+      <tr><td><b>Element</b></td><td>its damage becomes Fire, Frost, Lightning or Dark; +10%</td><td>+10% damage; the family's Weak ×2 or Resist is on the card</td><td><b>almost always Magic</b>: it sets a Magic unit's element (point 108). A quest-wide element mod (Fire-touched) overrides it.</td></tr>
     </tbody>
   </table></div>
   <ul class="rules">
-    <li class="open"><b>Left out, for the designer:</b> Wounding (the foes it hits cannot heal: its worth is the healing it stops, nothing against a line with no healer, so it is a counter, a quest-mod item's job rather than a mod's), Slayer (+X to elites and bosses: its worth depends on how many there are), Warded and the Thorns answers (Thorns is a quest mod now; its counter is an item), Slow Start (worth about 4, too small).</li>
-    <li class="open"><b>Charging's 7 s and Focused's 55%</b> read the reference fight (the foes fall at 3.3, 8.3 and 18.3 s); a different cooldown or fight length moves them.</li>
+    <li class="dec"><b>Removed</b> (point 108): Charging, Focused, Splash, Finisher, Evasive, Accurate.</li>
+    <li class="open"><b>Still out, for the designer:</b> Wounding (cannot heal: a counter, an item's job), Slayer (its worth depends on the elites and bosses), Warded (answers Thorns, now a quest mod), Slow Start (worth about 4).</li>
   </ul>
 </section>
 
@@ -295,6 +296,7 @@ const AB = {
   puredot: { n: "Pure DoT", r: "20% a light hit, 80% damage over the next 3 s", p: [["now", 20, 20], ["DoT 89, whiffs 10%", 88.9, 80]], was: "DoT+" },
   slowpuredot: { n: "Slow Pure DoT", r: "slow cast: twice the cooldown and the hit; 20% a light hit, 80% over time; 5% more, as Heavy Attack", p: [["now", 21, 21], ["DoT 93, whiffs 10%", 93.3, 84]], was: "Slow DoT+" },
   areadot: { n: "Area DoT", r: "every foe, the Pure DoT split: a light hit and damage over the next 3 s", p: [["each foe: now (× 2)", 10, 20], ["each foe: DoT 44 (× 2), whiffs 10%", 44.4, 80]], was: "" },
+  execute: { n: "Execute", r: "harder the more hurt the foe it hits: × (1 + 0.9 × the share of its HP lost)", p: [["damage at the foe's full HP (× 1.45 averaged)", 70, 100]], was: "" },
   berserk:   { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP (× 1.45 averaged)", 70, 100]], was: "Berserk" },
 };
 // Archetypes: ranks per rank 1-4 (S strong, w weak, - none).
@@ -302,11 +304,11 @@ const CLS = [
   { k: "melee", n: "Melee", note: "hits the front merc", a: [
     { n: "Guardian", role: "tank", rk: "Sw--", hp: 0.75, job: "Holds the front so what stands behind it lives.", pool: ["wall", "guard", "spikes", "brace"], ans: "damage past the front (area, cleave), or so much damage the wall falls fast.", like: "DD's shield-bearers, StS's Centurion" },
     { n: "Heavyweight", role: "slow, big hits", rk: "SS--", hp: 0.60, job: "Hits rarely and hard; a big hit is wasted on a minion.", pool: ["heavy", "slowcleave", "stun"], ans: "a sturdy front merc; a block on the next hit stops much of a big one.", like: "Battle Brothers' two-handers" },
-    { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.30, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "dot", "berserk"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
+    { n: "Rogue", role: "fast hits", rk: "wS--", hp: 0.30, job: "Low defence, high attack: hits fast and dies fast.", pool: ["quick", "dot", "berserk", "execute"], ans: "kill it first, it is frail.", like: "DD's Cutthroat" },
     { n: "Bruiser", role: "fighter", rk: "SS--", hp: 0.55, job: "The plain fighter, the yardstick the others are read against.", pool: ["attack", "cleave", "berserk"], ans: "none special: raw power.", like: "Battle Brothers' orc berserkers" },
   ]},
   { k: "ranged", n: "Ranged", note: "shoots the front merc, from rank 2 back unless said", a: [
-    { n: "Sniper", role: "slow shots", rk: "-wSS", hp: 0.20, job: "Big single shots from the back, safe while the front stands.", pool: ["heavy", "stun", "double"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
+    { n: "Sniper", role: "slow shots", rk: "-wSS", hp: 0.20, job: "Big single shots from the back, safe while the front stands.", pool: ["heavy", "stun", "double", "execute"], ans: "reach the back, or kill the front fast.", like: "DD's Bone Arbalist" },
     { n: "Shooter", role: "fast shots", rk: "-SSw", hp: 0.35, job: "Steady fire from behind.", pool: ["quick", "double", "dot"], ans: "reach the back.", like: "DD's Fusilier, Battle Brothers' archers" },
     { n: "Thrower", role: "front-line ranged", rk: "SSw-", hp: 0.60, job: "Stands in front and throws; sturdier than a shooter.", pool: ["attack", "guard", "stun"], ans: "raw power; it has no one to hide behind.", like: "Battle Brothers' javelin throwers" },
     { n: "Alchemist", role: "bombs", rk: "-wSS", hp: 0.45, job: "Bombs that poison an area or weaken; brews for its own side.", pool: ["areadot", "weaken", "empower", "puredot"], ans: "reach the back.", like: "DD's Plague Doctor, turned foe" },
