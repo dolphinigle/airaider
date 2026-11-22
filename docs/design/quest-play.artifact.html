@@ -126,7 +126,8 @@ td .tag { margin-top: 4px; }
   <nav aria-label="Sections">
     <a href="#scope">Scope and phases</a>
     <a href="#core">1 · Core system</a>
-    <a href="#content">2 · Content</a>
+    <a href="#archetypes">2 · Enemy archetypes</a>
+    <a href="#content">2 · Content lists</a>
     <a href="#watch">3 · Presentation</a>
     <a href="#art">Foe art</a>
     <a href="#open">Open questions</a>
@@ -289,9 +290,69 @@ td .tag { margin-top: 4px; }
   </ul>
 </section>
 
+<section id="archetypes">
+  <div class="sec-head">
+    <span class="eyebrow">3 · Step 2 · content, first</span>
+    <h2>Enemy archetypes <span class="tag des">designer · 2026-11-22</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"ok lets design enemy archetypes first. thats basically (1) so from what i understand, we want to have enemy archetypes. The archetypes have list of abilities they can use, with mod choices (same as merc, should reuse / use the same, the mod choice depends on the enemy rarity same as mercs) (i think for content, we want: for each enemy archetype, a sprite for each of its rarity too). (2) they have places they can be placed at (lets name the locations as battle ranks, with rank 1 = front) (pls think how to determine number of enemies, is it determined up front then we fill?). for example, tank archetypes want strong 1 and weak 2. melee bruiser rank 1 and 2. etc. archetypes also have "playstyles". for example, melee bruiser have realtively good defenses and attack. melee rogue has low defense but high attack, etc. what do you think of this design? as said before, bosses for now are just souped up version of an archetype"</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="des"><b>An archetype has a list of abilities it can use, with mods chosen as for mercs,</b> from the same lists, and the mod count set by the foe's rarity as a merc's is by its star.</li>
+    <li class="des"><b>Each archetype has a sprite for each of its rarities.</b></li>
+    <li class="des"><b>A foe's mods are picked by the AI to suit the name it gives the foe.</b> The designer, 2026-11-22, verbatim: "the monstesr can have mods too that ai pick to suit what it names. for exaple, can have a "tough" mod that increase its hp. this is already built / designed or nto?" <span class="tag pro">Claude</span> Not built for foes: a foe today has no mods of its own (only the quest's battle mods). The mercs' way is built and can be reused as it is: the engine deals about twice the count from equal-price mods, and the AI picks and names them in one call. A mod that adds HP ("Tough") is new to the list; the mercs have none (Tough is a merc trait, +10 CON).</li>
+    <li class="des"><b>Battle ranks:</b> rank 1 is the front. Each archetype has the ranks it can stand in, strongly or weakly: a tank strongly 1 and weakly 2; a melee bruiser 1 and 2.</li>
+    <li class="des"><b>Each archetype has a playstyle:</b> a melee bruiser has fairly good defence and attack; a melee rogue low defence and high attack.</li>
+    <li class="dec"><b>A boss is a souped-up version of an archetype</b> (for now).</li>
+  </ul>
+
+  <h3>Claude's view <span class="tag pro">proposal</span></h3>
+  <ul class="rules">
+    <li class="pro"><b>It works, and it is a proven model.</b> Darkest Dungeon's foes are built the same way: a type with its ranks and its skills. Reusing the mercs' abilities and mods keeps one system on both sides. The fight finally gets a shape: a tank in front shields what stands behind it, and when the front falls the next rank steps up (the front is already the first living foe).</li>
+    <li class="pro"><b>One ability a foe, as a merc.</b> The core gives every unit one attack on one timer. So "a list of abilities it can use" works as a merc's moves do: the archetype holds a pool and each foe is dealt one from it.</li>
+    <li class="pro"><b>An archetype is a class plus a playstyle.</b> Its class comes from the mercs' four (Melee, Ranged, Magic, Spirit), its pool from that class's moves, and its playstyle is two dials around 1: <b>toughness</b> (HP ×) and <b>damage</b> (hit ×). Mercs have no defence stat, so "defence" is HP, plus what the moves and mods already give (Guarded Strike, Guarded, Evasive). Example: bruiser HP 1.2, hit 1.0; rogue HP 0.6, hit 1.6; tank HP 2.0, hit 0.5.</li>
+    <li class="pro"><b>Reused moves bring their aim with them.</b> A Magic foe's Blast hits every merc, a Double Shot the front two, a Finishing Shot the merc with the least HP. The default stays "hit the front merc"; the moves that aim elsewhere are the content the designer named (point 26), each with its counter item.</li>
+    <li class="pro"><b>Rarity from the quest.</b> A foe's rarity is set by the difficulty, like the battle mods' star, with a chance of a rarer one in the line (an elite). Its mods follow the mercs' count table. A boss is an archetype a step or two rarer, with the boss fight's budget share.</li>
+  </ul>
+
+  <h3>How many foes, and who stands where <span class="tag pro">proposal</span></h3>
+  <p><b>Count first, then fill.</b> The count is set up front and the ranks are filled from it. The quest's budget then sets how strong the line is as a whole.</p>
+  <ol class="rules">
+    <li class="pro"><b>The count:</b> by difficulty, about 2 to 4, with the battle mods able to move it (Swarm 5, Single target 1).</li>
+    <li class="pro"><b>The guaranteed foes first:</b> the boss, and any archetype a battle mod guarantees, each in its strongest rank.</li>
+    <li class="pro"><b>Then the ranks front to back:</b> for each empty rank, an archetype from the quest's family drawn by how much it wants that rank (strong 3, weak 1, none 0).</li>
+    <li class="pro"><b>Each foe's rarity, then its mods.</b></li>
+    <li class="pro"><b>The budget scales the whole line by one number,</b> so each archetype keeps its playstyle against the others (the rogue always hits harder than the tank beside it), and the fight costs what the budget says.</li>
+  </ol>
+  <ul class="rules">
+    <li class="pro"><b>Why count first.</b> The other way, buying foes until the budget runs out, makes the count swing from fight to fight and leaves budget over. Count first keeps fights at 2 to 4, readable, with Swarm and Single target as clear shapes. The budget already scales foes today.</li>
+    <li class="pro"><b>Each foe's price:</b> its HP × its hit × a factor for its rank (a foe behind a tank lives longer, so it deals more), plus its mods' worth. The balance paper sets the factors. Foe threat counted only by damage under-prices tanks (the findings).</li>
+    <li class="pro"><b>The card shows the line</b> (rank 1 Tank, rank 2 Bruiser, rank 3 Caster), so picking the squad means reading it: who can reach rank 3?</li>
+  </ul>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Archetype (examples)</th><th>Class</th><th>Rank 1</th><th>Rank 2</th><th>Rank 3</th><th>Rank 4</th><th>Playstyle</th></tr></thead>
+      <tbody>
+        <tr><td>Tank <span class="tag des">designer</span></td><td>Melee</td><td>strong</td><td>weak</td><td></td><td></td><td>very tough, weak hit</td></tr>
+        <tr><td>Bruiser <span class="tag des">designer</span></td><td>Melee</td><td>yes</td><td>yes</td><td></td><td></td><td>fairly good defence and attack</td></tr>
+        <tr><td>Rogue <span class="tag des">designer</span></td><td>Melee</td><td>yes</td><td>yes</td><td></td><td></td><td>low defence, high attack</td></tr>
+        <tr><td>Sniper</td><td>Ranged</td><td></td><td>weak</td><td>strong</td><td>strong</td><td>frail, big hits from the back</td></tr>
+        <tr><td>Caster</td><td>Magic</td><td></td><td></td><td>strong</td><td>strong</td><td>frail, hits every merc</td></tr>
+        <tr><td>Mender</td><td>Spirit</td><td></td><td>weak</td><td>strong</td><td>strong</td><td>keeps the line alive</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="rules">
+    <li class="open"><b>Sprites:</b> one a rarity for each archetype, and each family has its own looks. With 6 families × 5 archetypes × 5 rarities that is 150 sheets (about $3 to $4 on Batch at the merc recipe; no spend until designed). Three visual tiers (common, elite, champion) would cut it to 90.</li>
+    <li class="open"><b>Do archetypes belong to a family</b> (an Undead tank, a Beast tank), or are they shared with the family adding only its look and its Weak and Resist?</li>
+  </ul>
+</section>
+
 <section id="content">
   <div class="sec-head">
-    <span class="eyebrow">3 · Step 2 of 3 · after the core</span>
+    <span class="eyebrow">4 · Step 2 · content, the rest</span>
     <h2>Content <span class="tag open">next</span></h2>
   </div>
   <p>The lists the core system runs on: what each class, move, mod, family, battle mod and check obstacle is. Listed as built, to review once the core is settled.</p>
