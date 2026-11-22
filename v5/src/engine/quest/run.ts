@@ -7,6 +7,7 @@ import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run, Ticket } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightInput, fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
+import { checkStakeText, questDrops } from './board';
 import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
 import { boxText, dropLabel, noteBox } from '../loot';
@@ -29,11 +30,11 @@ export function goldMult(mercs: Merc[]): number {
 /**
  * D-0324: a check ignores the skill's stars; the skill's attribute counts, through D-0325's level (roster `effLevel`).
  * quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (level ÷ quest level − 1),
- * clamped 5–95%.
+ * clamped 5–95%. The Map: its carrier's level × (1 + P.items.map) (E-0387 build spec section 7: +10%, the T1 / T2 rule).
  */
 export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string): number {
-  const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? P.items.map : 0; // D-0982: the Map, +30% on a check its carrier takes
-  return clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1) + map, q.checkClamp[0]!, q.checkClamp[1]!);
+  const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? 1 + P.items.map : 1;
+  return clamp(q.checkAt + q.checkSlope * ((effLevel(m, skill) * map) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
 /** D-0305, D-0308, D-0324: the engine sends the squad's merc with the highest D-0325 level (the best odds at any quest level), then squad order. */
@@ -60,7 +61,7 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
   // D-0721 part 3: the squad carries the quest's Unknowns: each unit one's recruit is rolled now (hidden), its AI calls asked
-  for (const n of s.quest.run.quest.nodes) for (const t of dropTickets(n.drop)) prepareUnit(s, t);
+  for (const d of questDrops(s.quest.run.quest)) for (const t of dropTickets(d)) prepareUnit(s, t);
   const f = foreseeCopy(s);
   s.quest.run.foreseen = f.foreseen; // D-0599: the whole run played on a copy; the real state is untouched
   runAfterRequest(s, s.quest.run);   // D-0599: the lines after each node and the way home, from the foreseen facts
@@ -90,23 +91,6 @@ function bankDrop(s: GameState, run: Run, d: Drop | null, ev: GameEvent[]): void
   run.log.push(text);
   ev.push({ t: 'drop', drop: d, text });
   bankThing(s, run, d, ev);
-}
-
-/**
- * A check's "reward shrinks" (D-0305): the cut comes off the banked gold first, then the gold still on the line (later fights,
- * last first).
- */
-function shrink(run: Run, amount: number): number {
-  let left = amount;
-  const cut = Math.min(run.banked.gold, left);
-  run.banked.gold -= cut; left -= cut;
-  for (let i = run.quest.nodes.length - 1; i >= run.at && left > 0; i--) {
-    const n = run.quest.nodes[i]!;
-    if (n.kind !== 'fight') continue;
-    const c = Math.min(n.gold, left);
-    n.gold -= c; left -= c;
-  }
-  return amount - left;
 }
 
 /**
@@ -147,9 +131,8 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
       if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).` }); healed.push(`${m.name} +${hp - was} HP`); }
     }
     run.fightsWon++;
-    run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won
-    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}: +${node.gold} gold.${healed.length ? ` Patched up after it: ${healed.join(', ')}.` : ''}`);
-    bankDrop(s, run, node.drop, ev);
+    run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won (D-1103 point 154: gold only)
+    run.log.push(`Fight ${idx + 1} won${node.boss ? ` (${q.bossName})` : ''}${node.gold ? `: +${node.gold} gold` : ''}.${healed.length ? ` Patched up after it: ${healed.join(', ')}.` : ''}`);
   } else if (res.outcome === 'wipe') {
     run.result = 'wipe';
   } else {
@@ -197,29 +180,60 @@ function itemsFired(res: FightResult, items: Record<string, string> | undefined)
   });
 }
 
-/** A check node (D-0305, D-0308): the best merc in its skill tries; the outcome is immediate only (grow, shrink or fail). */
+/**
+ * A check node (D-0305, D-0308): the best merc in its skill tries. D-1103 points 153-154 (R101): the reward check's pass banks its prize,
+ * a fail loses it; a hazard's fail costs each living merc P.quest.hazardHp of its max HP (never below 1 HP: Claude's), or ends the quest
+ * when it `ends`. Nothing else changes on a pass or a fail.
+ */
 function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const node = run.quest.nodes[idx]!;
   if (node.kind !== 'check') return;
-  const m = checker(living(s, run), node.skill);
+  const alive = living(s, run), m = checker(alive, node.skill);
   if (!m) { run.result = 'wipe'; return; }
   const p = checkChance(m, node.skill, run.quest.level, run.items?.[m.id]), passed = chance(s.rng, p);
   (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
-  const out = passed ? node.pass : node.fail;
-  let what: string;
-  if (out.kind === 'grow') { run.banked.gold += out.amount; what = `reward +${out.amount} gold`; }
-  else if (out.kind === 'shrink') what = `reward −${shrink(run, out.amount)} gold`;
-  else { run.result = 'failed'; what = 'the quest fails'; }
+  const prize = node.prize ? (node.prize.kind === 'gold' ? `${node.prize.amount} gold` : dropText(node.prize.drop)) : undefined;
+  let what: string, hurt: number | undefined;
+  if (node.prize) what = passed ? `the prize is theirs: ${prize}` : `the prize is lost: ${prize}`;
+  else if (passed) what = 'the squad gets through';
+  else if (node.ends) { run.result = 'failed'; what = 'the quest fails'; }
+  else {
+    const lost: string[] = [];
+    for (const x of alive) {
+      const mx = questMaxHp(x, run.items?.[x.id], run.items), was = run.hp[x.id] ?? 1, hp = Math.max(1, was - Math.round(P.quest.hazardHp * mx));
+      run.hp[x.id] = hp;
+      lost.push(`${x.name} −${was - hp} HP (${hp}/${mx})`);
+    }
+    hurt = P.quest.hazardHp;
+    what = `the squad is hurt: ${lost.join(', ')}`;
+  }
   // the Reward screen's checks summary, from the values above (no rule reads it, no rng draw)
-  (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed' });
+  (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed', place: node.place, ...(prize ? { prize } : {}), ...(hurt ? { hurt } : {}) });
   const map = run.items?.[m.id] && BATTLE_ITEM[run.items[m.id]!]?.effect === 'map' ? [{ unit: m.id, item: run.items[m.id]! }] : []; // the Map, on its carrier's check
-  (run.facts ??= []).push({ index: idx, kind: 'check', skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
-  const text = `${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
+  (run.facts ??= []).push({ index: idx, kind: 'check', ...(node.prize ? { prize: true } : {}), skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
+  const text = `${node.place}: ${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
   speakAfter(s, run, idx, ev);
-  if (!run.result) bankDrop(s, run, node.drop, ev);
+  if (node.prize && passed) { if (node.prize.kind === 'gold') run.banked.gold += node.prize.amount; else bankDrop(s, run, node.prize.drop, ev); }
 }
+
+/** D-1103 point 153 (R101): the treasure node after the last fight: no roll; reaching it banks the rest of the reward, its gold and its pieces. */
+function playTreasure(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
+  const node = run.quest.nodes[idx]!;
+  if (node.kind !== 'treasure') return;
+  run.banked.gold += node.gold;
+  const text = `Treasure: ${[`${node.gold} gold`, ...node.drops.map(dropText)].join(', ')}.`;
+  run.log.push(text);
+  ev.push({ t: 'info', text });
+  for (const d of node.drops) bankDrop(s, run, d, ev);
+}
+
+/** The node in words, both UIs' run line and the node event: "Strongbox: Roguery check", "boss fight (Gravemaw)", "treasure". */
+export const nodeWords = (q: Quest, i: number): string => {
+  const n = q.nodes[i]!;
+  return n.kind === 'check' ? `${n.place}: ${n.skill} check (${checkStakeText(n)})` : n.kind === 'treasure' ? 'treasure' : n.boss ? `boss fight (${q.bossName})` : `fight (${n.foes} foes)`;
+};
 
 /**
  * Play the next node; the run resolves on its own (D-0305). Sets run.result when the line ends, the squad wipes or a check
@@ -229,12 +243,13 @@ export function advanceRun(s: GameState, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || run.result) return;
   const node = run.quest.nodes[run.at]!, idx = run.at;
-  ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
+  ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${nodeWords(run.quest, idx)}.` });
   ensureDialogue(s, run);
   const actor = node.kind === 'check' ? checker(living(s, run), node.skill)?.id ?? '' : '';
   if (idx === 0) speakIntro(s, run, ev); // D-1075: the squad's words on the quest as it sets out
   speakNode(s, run, idx, 'before', ev, actor);
   if (node.kind === 'fight') { playFight(s, run, idx, ev); speakAfter(s, run, idx, ev); }
+  else if (node.kind === 'treasure') playTreasure(s, run, idx, ev);
   else playCheck(s, run, idx, ev);
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) {

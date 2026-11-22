@@ -113,7 +113,7 @@ describe('BT-003: the odds read as sims, and a small squad meets stronger foes',
   });
   it('the foes of a squad of 1 are P.quest.sizeThreat[0] x the table, per member', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[0]!, level: 5, star: 1, size: 1 as const, difficulty: 'easy' as const, mods: [] };
-    q.nodes = [{ kind: 'fight', foes: 2, boss: false, gold: 0, drop: null }];
+    q.nodes = [{ kind: 'fight', foes: 2, boss: false, gold: 0 }];
     const one = makeFoes(q, 0).reduce((a, f) => a + f.hp, 0);
     const three = makeFoes({ ...q, size: 3 as const }, 0).reduce((a, f) => a + f.hp, 0);
     expect(one / (three / 3)).toBeCloseTo(P.quest.sizeThreat[0]! / P.quest.sizeThreat[2]!, 1);

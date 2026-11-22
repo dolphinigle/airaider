@@ -1,5 +1,5 @@
 // The quest card call (D-0310; v4's quest call, designer 2026-10-25: one plain crier's line; D-0624: one crier sample dealt): one call per board quest. The
-// engine deals the battle mods, the check skills, for Unknown the Weak/Resist pairs, a place and two word atoms; the model picks,
+// engine deals the battle mods, for Unknown the Weak/Resist pairs, a place and two word atoms (D-1103 point 155: the checks' skills are the engine's, n 0); the model picks,
 // names the foes and the boss, writes title and hook and a line per Unknown the quest drops. The run call later reads the title,
 // hook and names, so what the card says carries into the run.
 

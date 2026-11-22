@@ -15,6 +15,7 @@ import { idleUnits, resolveWeek } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
 import { clone, idNum } from '../src/engine/util';
 import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/engine/types';
+import { questDrops } from '../src/engine/quest/board';
 
 const QUARTERS = 'Prison', OFFICE = 'Contracts Office';
 const pick = (s: GameState, pred: (c: Choice) => boolean): Choice => { const c = choices(s).find(pred); if (!c) throw new Error('no such choice'); return c; };
@@ -56,7 +57,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     for (let i = 0; i < 40; i++) {
       expect(drawKind(s)).not.toBe('captive');
       for (const w of restockMarket(s)) if (w.ticket) expect(w.ticket.kind).not.toBe('captive');
-      for (const q of makeBoard(s)) for (const n of q.nodes) if (n.drop?.kind === 'ticket') expect(n.drop.ticket.kind).not.toBe('captive');
+      for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') expect(d.ticket.kind).not.toBe('captive');
     }
     const k = Array.from({ length: 24 }, (_, i) => i).find(i => rung(i).kind === 'captive')!; // D-1028: the first captive prize is a recruit, so the second
     expect(rungFor(s, k)).toMatchObject({ kind: 'recruit', star: rung(k).star }); // D-0426 item 4: a prize keeps its star

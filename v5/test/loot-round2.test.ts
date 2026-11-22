@@ -5,7 +5,7 @@ import { P, newGame, leanMult, SUPER_LEAN_NODE } from '../src/engine';
 import { activeNodes, buildTier, makeBuilding, treeOf } from '../src/engine/base';
 import { loot, openBox, tierOdds } from '../src/engine/loot';
 import { claimRungs, rung, rungAt } from '../src/engine/base';
-import { makeBoard } from '../src/engine/quest';
+import { lineGold, makeBoard } from '../src/engine/quest';
 
 describe('D-1099 round 2', () => {
   it('point 16, D-1100: a card pays its difficulty\'s gold share (70 / 60 / 50 / 40%) in gold; the rest goes to loot', () => {
@@ -13,8 +13,8 @@ describe('D-1099 round 2', () => {
     expect(P.loot.draws).toBe(2); // D-1100: at most two things that are not gold
     const s = newGame({ seed: 3 });
     for (const q of makeBoard(s)) {
-      const gold = q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
-      expect(gold).toBeGreaterThanOrEqual(Math.round(q.budget * P.loot.questGold[q.difficulty]!) * 0.5); // the gold part, less the checks' net
+      // the gold part in full (D-1103 points 153-154: the fights', the treasure's and a gold prize; the old checks' net is gone)
+      expect(lineGold(q)).toBeGreaterThanOrEqual(Math.round(q.budget * P.loot.questGold[q.difficulty]!));
     }
   });
   it('point 17: a lean triples its row; the War Room\'s tier-4 Super lean makes it 5x', () => {

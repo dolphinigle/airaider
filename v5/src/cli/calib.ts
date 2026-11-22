@@ -27,7 +27,7 @@ const boardSquad = (s: GameState, size: number): string[] =>
 function playRun(s0: GameState, q: Quest, squad: string[], seed: number, nodeOdds: [number, number][] | null): { win: boolean; injuries: number } {
   const s: GameState = { ...s0, rng: seedRng(seed), roster: clone(s0.roster), base: clone(s0.base), quest: clone(s0.quest), ai: { requests: [] }, tally: {} };
   const board = s.quest.board.find(x => x.id === q.id)!;
-  for (const n of board.nodes) if (n.kind === 'check' && n.fail.kind === 'fail') n.fail = { kind: 'shrink', amount: 0 };
+  for (const n of board.nodes) if (n.kind === 'check') n.ends = false;
   s.quest.plan = { quest: q.id, squad: [...squad] };
   const ev: GameEvent[] = [];
   startRun(s, ev);

@@ -16,6 +16,7 @@
 import { P } from '../params';
 import { endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords } from '../quest/foresee';
+import { questDrops } from '../quest/board';
 import { seedRng } from '../rng';
 import {
   ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
@@ -58,9 +59,9 @@ const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind ===
 // ------------------------------------------------------------ deals the engine adds by hash (never the rng)
 
 /** D-0310: the quest card's deals: the engine's own (mods, skills, pairs) and its words (the fallback's place, two atoms). */
-export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[], gate: SkillName[] = []): QuestDeal {
+export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[]): QuestDeal {
   const place = questPlace(s, q);
-  return { mods: [...mods], skills: [...skills], pairs, place, atoms: hashDeal(`${s.seed}:${q.id}:atoms`, ATOMS, 2), gate: [...gate] };
+  return { mods: [...mods], skills: [...skills], pairs, place, atoms: hashDeal(`${s.seed}:${q.id}:atoms`, ATOMS, 2) };
 }
 /** D-0299: a room's Style deal beside the engine's pick: one of its race's Styles where it has another, the rest any Style. */
 export function styleDeal(key: string, race: Race, own: string): string[] {
@@ -73,16 +74,15 @@ export function styleDeal(key: string, race: Race, own: string): string[] {
 export function questRequest(s: GameState, q: Quest): void {
   const d = q.deal;
   if (!d) return;
-  const checks = q.nodes.filter(n => n.kind === 'check').length;
   put(s, {
     id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
     family: q.family, place: d.place, atoms: d.atoms,
-    mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: Math.min(checks, d.skills.length) },
+    mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: 0 }, // D-1103 point 155: the engine picks the checks' skills; the card narrates
     pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS),
     fallback: {
-      title: q.title, hook: q.hook, mods: q.mods, checks: q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])).slice(0, d.skills.length), foes: q.foeNames,
+      title: q.title, hook: q.hook, mods: q.mods, foes: q.foeNames,
       boss: q.bossName, ...(q.family === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
     },
   });
@@ -96,7 +96,7 @@ const isWords = (ls: readonly Lean[] | undefined): string[] =>
 /** a found quality that came from one of the Material's leans that applied (D-0466) */
 const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.kind !== 'Type' && l.group === q.group && l.name === q.value); // a Skill lean that applied is given too (relics.md section 1)
 /** a quest's Unknown drops in node order (the card's drop lines) */
-const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket] : []));
+const questTickets = (q: Quest): Ticket[] => questDrops(q).flatMap(d => (d.kind === 'ticket' ? [d.ticket] : []));
 
 /** D-0309, D-0599: at departure (quest/run.ts startRun): the before lines (the call the plan already made, handed over when the
  *  prompts match). */
@@ -119,7 +119,7 @@ export function runAfterRequest(s: GameState, run: Run): void {
     if (!speaksAfter(s, run, n) || run.squad.every(id => deadBy.has(id))) continue;
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
-    facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${q.foeNames.join(', ')}` : `${node.skill} check`}): ${factWords(s, n, q.bossName)}`);
+    facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${q.foeNames.join(', ')}` : node.kind === 'check' ? `${node.place}, a ${node.skill} check` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
   }
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad.filter(id => !deadBy.has(id)), talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
@@ -150,7 +150,8 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
-    nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
+    // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'
+    nodes: q.nodes.flatMap((n): RunReq['nodes'] => (n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss }] : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends }] : [])),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) };
@@ -478,7 +479,6 @@ function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[],
   if (!q.deal) return;
   if (picks) {
     if (ok.mods) { const was = q.mods; q.mods = ok.mods as BattleMod[]; fixFoeCounts(s, q, was); }
-    if (ok.checks) { const ks = ok.checks as SkillName[]; let i = 0; for (const n of q.nodes) if (n.kind === 'check') n.skill = ks[i++ % ks.length]!; regate(q); }
     if (typeof ok.pair === 'string' && req.pairs) {
       const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
       [q.weak, q.resist] = p ?? [null, null];
@@ -493,15 +493,6 @@ function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[],
   const drops = (ok.drops as (string | null)[] | undefined) ?? [];
   questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
   if (!quiet) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown
-}
-
-/** D-0721 (quests.md Open details "Check skills"): after the AI swapped a prepared quest's check skills, a quest-ending check stays one
- *  only on a skill the board's squad passes at least P.quest.gateMinChance (the deal's `gate`); else its fail shrinks the reward. */
-function regate(q: Quest): void {
-  for (const n of q.nodes) {
-    if (n.kind !== 'check' || n.fail.kind !== 'fail' || (q.deal?.gate ?? []).includes(n.skill)) continue;
-    n.fail = { kind: 'shrink', amount: Math.round((n.pass.kind === 'grow' ? n.pass.amount : 0) * P.quest.checkStake) };
-  }
 }
 
 /** D-0310: Swarm and Single target set every fight's foe count; leaving them, a fight takes a count in the usual range (hashed, no rng). */

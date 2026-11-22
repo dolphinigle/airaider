@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openRooms } from './unlock-helpers';
 import { aiRequests, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
-import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
+import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, speakNode, speakingLength } from '../src/engine/quest/dialogue';
 import { eventLine } from '../src/cli/screen';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { unlabel } from '../src/engine/text/ai';
@@ -59,7 +59,7 @@ describe('D-0358 sparse dialogue', () => {
     // a quest whose check is one of its speaking nodes, whatever shape the board deals (D-0604 changed the node counts; D-1102 point 7: an
     // easy quest is a check and its boss, its boss the only speaker, so the search reads boards with the medium and hard cards on)
     let s = hardGame(1);
-    const speaking = (q: { id: string; nodes: { kind: string }[] }, k: number): boolean => q.nodes[k]!.kind === 'check' && dialogueNodes(s.seed, q.id, q.nodes.length).includes(k);
+    const speaking = (q: { id: string; nodes: { kind: string }[] }, k: number): boolean => q.nodes[k]!.kind === 'check' && dialogueNodes(s.seed, q.id, speakingLength(q)).includes(k); // D-1103 point 153: the treasure never speaks
     const has = (x: GameState) => x.quest.board.find(q => q.nodes.some((_, k) => speaking(q, k)));
     for (let seed = 2; !has(s) && seed < 200; seed++) s = hardGame(seed);
     const q = has(s)!;

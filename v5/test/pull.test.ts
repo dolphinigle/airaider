@@ -176,8 +176,9 @@ describe('X2: the quest card call gets each find\'s Guaranteed leans as given fa
   it('the request splits a ticket\'s Guaranteed Trait leans (is) from its skill and quality leans (leans); Probably and Maybe ones stay chips only', async () => {
     const { questRequest } = await import('../src/engine/text');
     const s = plan(newGame({ seed: 8 }), 'board'), qu = s.quest.board[0]!;
-    const node = qu.nodes.find(n => n.drop?.kind === 'ticket') ?? qu.nodes[0]!;
-    node.drop = { kind: 'ticket', value: 0, tier: 0, ticket: newTicket(s, 'recruit', 1, 1, 'quest', [{ group: 'Skill', name: 'Doctor', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'maybe' }]) };
+    const chest = qu.nodes.find(n => n.kind === 'treasure');
+    if (chest?.kind !== 'treasure') throw new Error('no treasure node');
+    chest.drops = [{ kind: 'ticket', value: 0, tier: 0, ticket: newTicket(s, 'recruit', 1, 1, 'quest', [{ group: 'Skill', name: 'Doctor', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'maybe' }]) }];
     s.ai.requests = [];
     questRequest(s, qu);
     const r = s.ai.requests.find(x => x.kind === 'quest');

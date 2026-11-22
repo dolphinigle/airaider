@@ -163,7 +163,7 @@ describe('E-0039 playtest r4 fixes', () => {
     for (const q of s.quest.board) {
       const gates = checkPreview(s, q, squad).filter(c => c.failsQuest);
       expect(gateChance(s, q, squad)).toBeCloseTo(gates.reduce((p, c) => p * c.chance, 1), 9);
-      q.nodes.forEach(n => { if (n.kind === 'check') n.fail = { kind: 'fail' } as typeof n.fail; });
+      q.nodes.forEach(n => { if (n.kind === 'check') n.ends = true; });
       const all = checkPreview(s, q, squad);
       if (all.length) expect(gateChance(s, q, squad)).toBeLessThan(1);
     }

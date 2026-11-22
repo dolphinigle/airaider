@@ -31,8 +31,7 @@ function run2(seed: number, nodes = 3): { s: GameState; a: string; b: string } {
   const s = newGame({ seed });
   const q: Quest = clone(s.quest.board[1]!);
   q.size = 2;
-  q.nodes = Array.from({ length: nodes }, (_, i) => ({ kind: 'fight' as const, foes: 2, boss: i === nodes - 1, gold: 10, drop: null }));
-  q.nodes[0]!.drop = s.quest.board.flatMap(x => x.nodes).find(n => n.drop)?.drop ?? null;
+  q.nodes = Array.from({ length: nodes }, (_, i) => ({ kind: 'fight' as const, foes: 2, boss: i === nodes - 1, gold: 10 }));
   s.quest.board = [q];
   const [a, b] = s.roster.mercs.map(m => m.id);
   s.quest.plan = { quest: q.id, squad: [a!, b!] };
@@ -130,10 +129,10 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
 });
 
 describe('the run keeps each check as it resolved (the Reward screen\'s checks summary)', () => {
-  /** run2 with a check in front: pass grows, fail ends the quest. */
+  /** run2 with a check in front: a hazard whose fail ends the quest (D-1103 point 154). */
   function withCheck(seed: number): ReturnType<typeof run2> {
     const r = run2(seed);
-    r.s.quest.run!.quest.nodes.unshift({ kind: 'check', skill: 'Nature', pass: { kind: 'grow', amount: 5 }, fail: { kind: 'fail', amount: 0 }, drop: null });
+    r.s.quest.run!.quest.nodes.unshift({ kind: 'check', skill: 'Nature', place: 'Sucking bog', prize: null, ends: true });
     return r;
   }
 
@@ -148,7 +147,7 @@ describe('the run keeps each check as it resolved (the Reward screen\'s checks s
       expect(s.rng).toEqual(rng); // the record adds no draw
       const c = run.checks!;
       expect(c).toHaveLength(1);
-      expect(c[0]).toEqual({ node: 0, skill: 'Nature', unit: m.id, chance: p, pass: expected, ends: !expected });
+      expect(c[0]).toEqual({ node: 0, skill: 'Nature', unit: m.id, chance: p, pass: expected, ends: !expected, place: 'Sucking bog' });
       const e = ev.find(x => x.t === 'check');
       expect(e && e.t === 'check' && e.passed).toBe(expected);
       expect(run.result).toBe(expected ? null : 'failed');
@@ -169,7 +168,7 @@ describe('the run keeps each check as it resolved (the Reward screen\'s checks s
     expect(a.quest.run!.log).toEqual(b.quest.run!.log);
     const c = a.quest.run!.checks![0]!, name = a.roster.mercs.find(m => m.id === c.unit)!.name;
     expect(a.phase).toBe('reward');
-    expect(renderScreen(a, choices(a))).toContain(`Checks: 🌿 Nature ${name} ${Math.round(c.chance * 100)}% ${c.pass ? 'passed' : 'failed'}`);
+    expect(renderScreen(a, choices(a))).toContain(`Checks: Sucking bog: 🌿 Nature ${name} ${Math.round(c.chance * 100)}% ${c.pass ? 'passed' : 'failed'}`);
   });
 
   it('an old save\'s run with no checks field still renders the Reward screen', () => {
@@ -186,7 +185,7 @@ describe('restClear: the rest-of-quest odds both run screens show (the fights le
   /** run2 (3 fights) with a quest-ending check after each of the first two fights. */
   function gated(seed: number): ReturnType<typeof run2> {
     const r = run2(seed), nodes = r.s.quest.run!.quest.nodes;
-    const ck = (skill: 'Nature') => ({ kind: 'check' as const, skill, pass: { kind: 'grow' as const, amount: 5 }, fail: { kind: 'fail' as const, amount: 0 }, drop: null });
+    const ck = (skill: 'Nature') => ({ kind: 'check' as const, skill, place: 'Sucking bog', prize: null, ends: true });
     nodes.splice(2, 0, ck('Nature')); // fight, fight, check, fight
     nodes.splice(1, 0, ck('Nature')); // fight, check, fight, check, fight
     return r;

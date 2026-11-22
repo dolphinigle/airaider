@@ -105,7 +105,7 @@ describe('D-1001: the Swarm\'s Guardian', () => {
       expect(fs[0]!.guard).toBe(true);
       expect(Math.abs(fs[0]!.hp / plain.hp / starValue('Swarm', star) - 1)).toBeLessThan(0.02);
       expect(fs[0]!.hit).toBeCloseTo(plain.hit, 1);
-      const last = q.nodes.length - 1, boss = makeFoes(q, last);
+      const last = q.nodes.findIndex(n => n.kind === 'fight' && n.boss), boss = makeFoes(q, last); // D-1103 point 153: the treasure follows the boss fight
       expect(boss[0]!.guard).toBe(true);
       expect(boss.findIndex(f => f.boss)).toBeGreaterThan(0);
     }

@@ -4,7 +4,7 @@
 //   card carrying a material slot picked and its squad filled; <dir>/pay-reward.json: that quest sent and played to the Reward screen.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { choices, newGame, step } from '../../src/engine';
+import { choices, newGame, questDrops, step } from '../../src/engine';
 import { autoPick } from '../../src/cli/policy';
 
 const dir = process.argv[2] ?? '.';
@@ -14,7 +14,7 @@ while (s.week < 6) { const c = autoPick(s, choices(s)); if (!c) break; s = step(
 while (!(s.phase === 'plan' && s.screen.name === 'board')) { const c = autoPick(s, choices(s)); if (!c) break; s = step(s, c.cmd).state; }
 s.events.active = [];
 s.quest.plan = { quest: null, squad: [] };
-const q = s.quest.board.find(x => x.nodes.some(n => n.drop?.kind === 'goods')) ?? s.quest.board[0]!;
+const q = s.quest.board.find(x => questDrops(x).some(d => d.kind === 'goods')) ?? s.quest.board[0]!;
 s = step(s, { t: 'selectQuest', quest: q.id }).state;
 s = step(s, { t: 'fillSquad' }).state;
 writeFileSync(join(dir, 'pay-board.json'), JSON.stringify(s));
@@ -26,4 +26,4 @@ for (let i = 0; i < 400 && r.screen.name !== 'reward'; i++) {
 }
 writeFileSync(join(dir, 'pay-reward.json'), JSON.stringify(r));
 const run = r.quest.run;
-console.log(JSON.stringify({ drops: q.nodes.flatMap(n => (n.drop ? [n.drop.kind === 'goods' ? `${n.drop.qty} ${n.drop.good}` : n.drop.kind === 'ticket' ? n.drop.ticket.kind : n.drop.kind] : [])), screen: r.screen.name, result: run?.result, paid: run?.paid, banked: run?.banked.goods }));
+console.log(JSON.stringify({ drops: questDrops(q).map(d => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.kind === 'ticket' ? d.ticket.kind : d.kind)), screen: r.screen.name, result: run?.result, paid: run?.paid, banked: run?.banked.goods }));

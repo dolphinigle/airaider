@@ -16,6 +16,7 @@ import type { AiRequest, ForgeDraft, GameEvent, GameState, LeanResult, Material,
 import { materialLead, materialName, materialRequest } from '../src/engine/text';
 import { materialPrompt } from '../src/ai/prompts/material';
 import { easyReward, unitTicketValue } from '../src/engine/loot';
+import { questDrops } from '../src/engine/quest/board';
 
 /** D-0466: a Material's Type lean and Skill lean. */
 const T = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ group: 'Trait', kind: 'Type', name, strength, hit: true });
@@ -131,7 +132,7 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
     s.base.buildings.Market = makeBuilding('Market', 9);
     for (let i = 0; i < 40; i++) {
       for (const w of restockMarket(s)) if (w.ticket) expect(w.ticket.kind).not.toBe('material');
-      for (const q of makeBoard(s)) for (const n of q.nodes) if (n.drop?.kind === 'ticket') expect(n.drop.ticket.kind).not.toBe('material');
+      for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') expect(d.ticket.kind).not.toBe('material');
     }
     s.base.buildings.Smithy = makeBuilding('Smithy', 10);
     expect(ticketKinds(s)).toEqual(['recruit']); // D-0802, D-0803: the Smithy has nothing to do with the forge

@@ -16,26 +16,27 @@ import { CAPTIVE_MARKET, awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
-import { TARGET_KINDS, makeBoard, questGold, rewardText, targetingOpen } from './board';
-import { advanceRun, checkChance, checker, goldMult } from './run';
+import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
+import { advanceRun, checkChance, checker, goldMult, nodeWords } from './run';
 import { bark } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
 export { dropWords, questTier, rewardText } from './board';
-export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
-export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
+export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, questDrops, lineGold, checkStakeText, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { advanceRun, bankRun, checkChance, checker, goldMult, nodeWords, startRun } from './run';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
 /** `level` is the goer's skill with its attribute counted ("1 (1.1 with INT 11)", D-0324, D-0325): the line both UIs show by the odds. */
-export function checkPreview(s: GameState, quest: Quest, squad: string[], items = packOf(s, quest)): { skill: string; unit: string | null; name: string; level: string; chance: number; failsQuest: boolean }[] {
+/** D-1103 points 153-154: `place` the node's name, `stake` what rides on it in words (the prize, or the hazard's fail), `prize` the reward check. */
+export function checkPreview(s: GameState, quest: Quest, squad: string[], items = packOf(s, quest)): { skill: string; unit: string | null; name: string; level: string; chance: number; failsQuest: boolean; place: string; stake: string; prize: boolean }[] {
   const ms = squad.map(id => findMerc(s, id)!).filter(Boolean);
   return quest.nodes.flatMap(n => {
     if (n.kind !== 'check') return [];
     const m = checker(ms, n.skill);
-    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level, items?.[m.id]) : 0, failsQuest: n.fail.kind === 'fail' }];
+    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level, items?.[m.id]) : 0, failsQuest: n.ends, place: n.place, stake: checkStakeText(n), prize: !!n.prize }];
   });
 }
 
@@ -129,7 +130,7 @@ export function questChoices(s: GameState): Choice[] {
   }
   if (s.phase === 'run' && sc === 'run' && q.run && !q.run.result) {
     const run = q.run, n = run.quest.nodes[run.at]!;
-    out.push({ id: 'go', label: `On to node ${run.at + 1}/${run.quest.nodes.length}: ${n.kind === 'check' ? `${n.skill} check` : n.boss ? 'boss fight' : 'fight'}`, cmd: { t: 'go' } });
+    out.push({ id: 'go', label: `On to node ${run.at + 1}/${run.quest.nodes.length}: ${n.kind === 'check' ? `${n.place}, ${n.skill} check` : n.kind === 'treasure' ? 'the treasure' : n.boss ? 'boss fight' : 'fight'}`, cmd: { t: 'go' } });
     out.push({ id: 'goall', label: 'Play the rest of the quest', cmd: { t: 'goAll' } });
   }
   if (s.phase === 'plan' && sc === 'market') {

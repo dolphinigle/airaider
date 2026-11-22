@@ -99,7 +99,7 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
   }
   if (d.effect === 'bomb' && q.weak === d.type) helps.push(`Weak: ${typeLabel(d.type)}`);
   if (d.effect === 'soften' && q.elite === d.elite) counters.push(q.elite!);
-  const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.fail.kind === 'fail');
+  const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
   if ((d.effect === 'bandages' || d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
   if (d.effect === 'map' && gate) helps.push('risky check');
   if (d.effect === 'salts') { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next injury kills'); }

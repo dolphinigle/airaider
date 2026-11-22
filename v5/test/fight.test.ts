@@ -477,7 +477,7 @@ describe('combat.md: foes and battle mods', () => {
   it('C22: normal foes share HP, hit and timer from the level table × the foe scales (D-0561 item 7); the boss has bigger ones', () => {
     const q = newGame({ seed: 9 }).quest.board[1]!;
     q.size = 2; q.level = 8; q.difficulty = 'easy'; q.mods = [];
-    q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
+    q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0 }, { kind: 'fight', foes: 3, boss: true, gold: 0 }];
     const row = P.fight.table[7]!, g = 2 * P.quest.sizeThreat[1]!;
     const plain = makeFoes(q, 0);
     expect(new Set(plain.map(f => `${f.hp}/${f.hit}/${f.timer}`)).size).toBe(1);

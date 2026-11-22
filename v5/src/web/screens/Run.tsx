@@ -17,7 +17,7 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, checkPreview, checkStakeText, dropWords, choices, improvisedText, itemLabel, maxHp, modLabel, modValue, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, goodIcon, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
 import { StarRow } from '../icons';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
@@ -89,8 +89,6 @@ function foeNames(foes: readonly Foe[]): string {
   for (const f of foes) { const k = f.boss ? `☠ ${f.name}` : f.name.replace(/ \d+$/, ''); n.set(k, (n.get(k) ?? 0) + 1); }
   return [...n].sort((a, b) => Number(b[0].startsWith('☠')) - Number(a[0].startsWith('☠'))).map(([k, c]) => (c > 1 ? `${k} ×${c}` : k)).join(', ');
 }
-/** A check's pass or fail as the path's tips and the Ring's tip say it (the engine's CheckOutcome, D-0305). */
-const outcome = (o: { kind: 'grow' | 'shrink' | 'fail'; amount: number }): string => (o.kind === 'fail' ? 'ends the quest' : `${o.kind === 'grow' ? '+' : '−'}${o.amount} 🪙`);
 /** An HP cost in round words: about 596 reads ~600 (display rounding only). */
 const roughHp = (n: number): number => (n >= 100 ? Math.round(n / 50) * 50 : Math.round(n / 10) * 10);
 
@@ -107,11 +105,11 @@ const Odds = memo(function Odds({ s }: { s: GameState }) {
     const e = nf.estimate;
     lines.push(`Next: ${foeNames(nf.foes)}`, `about ${Math.round(e.seconds)} s, expect to lose ~${roughHp(e.hpLost)} HP`);
   } else if (ck && n.kind === 'check') {
-    lines.push(ck.unit ? `${ck.name.split(' ')[0]} tries it` : 'nobody in the squad has it', `pass ${outcome(n.pass)}, fail ${outcome(n.fail)}`);
+    lines.push(ck.unit ? `${ck.name.split(' ')[0]} tries it` : 'nobody in the squad has it', ck.stake);
   }
   if (clear == null && !ck) return null;
   const odds = ck ? ck.chance : clear!;
-  const head = ck ? `Next: ${SKILL_ICON[ck.skill] ?? ''} ${ck.skill} check ${pct(ck.chance)}` : `Clear the rest: ${pct(clear!)}`;
+  const head = ck ? `Next: ${SKILL_ICON[ck.skill] ?? ''} ${ck.place}, ${ck.skill} check ${pct(ck.chance)}` : `Clear the rest: ${pct(clear!)}`;
   const after = ck && clear != null ? `then clear the rest: ${pct(clear)}` : null;
   const gateLine = gateAfter < 1 ? `the checks ahead that end it pass ${pct(gateAfter)}` : null;
   const risk = rest ? [rest.hurt >= 0.05 ? `someone goes down in ${pct(rest.hurt)} of runs` : null, rest.dies >= 0.01 ? `a merc dies in ${pct(rest.dies)} of runs` : null] : [];
@@ -139,16 +137,17 @@ const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run
         const endedHere = i === run.at - 1 && (run.result === 'wipe' || run.result === 'failed');
         const failed = i < played && (n.kind === 'fight' ? i === lostFight : done ? !done.pass : endedHere);
         const state: ChipState = failed ? 'failed' : i < played ? 'done' : !ended && i === at ? 'current' : 'ahead';
-        const drop = n.drop ? '🎁 a drop' : null;
         let chip;
         if (n.kind === 'fight') {
-          chip = <NodeChip size="sm" state={state} icon={n.boss ? '☠' : '⚔'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : undefined}
-            tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', failed ? 'lost' : state === 'done' ? 'won' : null, `${n.foes} foes`, `🪙 ${n.gold} when won`, drop]} />;
+          chip = <NodeChip size="sm" state={state} icon={n.boss ? '☠' : '⚔'} mark={failed ? '✗' : undefined}
+            tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', failed ? 'lost' : state === 'done' ? 'won' : null, `${n.foes} foes`, n.gold ? `🪙 ${n.gold} when won` : null]} />;
+        } else if (n.kind === 'treasure') { // D-1103 point 153: the rest of the reward, banked when it is reached
+          chip = <NodeChip size="sm" state={state} icon="💰" tip={['💰 Treasure', state === 'done' ? 'opened' : 'after the last fight', `🪙 ${n.gold}`, ...n.drops.map(d => `🎁 ${dropWords(d)}`)]} />;
         } else {
           const c = preview[k]; k++;
-          chip = <NodeChip size="sm" state={state} icon={<SkillIcon skill={n.skill} />} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
-            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? (run.result === 'failed' ? 'failed' : 'nobody left to try it') : state === 'done' ? 'played' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
-              `pass ${outcome(n.pass)}`, `fail ${outcome(n.fail)}`, drop]} />;
+          chip = <NodeChip size="sm" state={state} icon={<SkillIcon skill={n.skill} />} corner={n.prize ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
+            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.place}: ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? (run.result === 'failed' ? 'failed' : 'nobody left to try it') : state === 'done' ? 'played' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
+              checkStakeText(n)]} />;
         }
         return (
           <span key={i} className={`r-node${i === here ? ' here' : ''}${state === 'done' ? ' done' : failed ? ' failed' : ''}`}>
@@ -557,7 +556,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
           await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, family: run.quest.family, tokens: [] })));
           if (node.boss) setBanner(`Boss: ${run.quest.bossName}`); // the banner shows beats only; the foes' names are on hover
         } else if (node.kind === 'check') {
-          await travel([{ id: 'prop', name: node.skill, side: 'prop', hp: 0, max: 0, pose: 'idle', down: false, x: 66, prop: checkProp(node.skill), tokens: [] }]);
+          await travel([{ id: 'prop', name: `${node.place}: ${node.skill}`, side: 'prop', hp: 0, max: 0, pose: 'idle', down: false, x: 66, prop: checkProp(node.skill), tokens: [] }]);
         }
       }
       c.f0 = c.ms; // the fight's clock starts once the foes stand

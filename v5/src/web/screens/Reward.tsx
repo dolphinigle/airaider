@@ -27,7 +27,6 @@ import { SkillIcon } from '../SkillIcon';
 import { SkillXpBlock } from './SkillXpBlock';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
-const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
 const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
 
 /** A ticket face down (the pull screen's card back): kind icon, its star, the leans it promises; Open is its listed reveal choice. */
@@ -82,8 +81,9 @@ function Checks({ s }: { s: GameState }) {
     <div className="rw-checks" data-testid="checks">
       {cs.map((c, i) => {
         const n = run.quest.nodes[c.node], m = unitById(s, c.unit), who = nameOf(s, c.unit);
-        const lines = [`${SKILL_ICON[c.skill] ?? ''} ${c.skill} check: ${c.pass ? 'passed' : 'failed'}`, `${who} at ${pct(c.chance)}`,
-          n?.kind === 'check' ? (c.pass ? `pass: ${outcome(n.pass)}` : `fail: ${outcome(n.fail)}`) : null, c.ends ? '☠ it ended the quest' : null];
+        // D-1103 point 154: what rode on it: the prize won or lost, a hazard's HP or the quest's end
+        const lines = [`${SKILL_ICON[c.skill] ?? ''} ${n?.kind === 'check' ? `${n.place}: ` : ''}${c.skill} check: ${c.pass ? 'passed' : 'failed'}`, `${who} at ${pct(c.chance)}`,
+          c.prize ? `🎁 ${c.prize} ${c.pass ? 'won' : 'lost'}` : c.hurt ? `each merc −${pct(c.hurt)} HP` : null, c.ends ? '☠ it ended the quest' : null];
         return (
           <span key={i} className={`rw-check ${c.pass ? 'pass' : 'fail'}`} data-pass={c.pass ? '1' : '0'}>
             <NodeChip icon={<SkillIcon skill={c.skill} />} state="done" pct={c.chance * 100} corner={c.pass ? '✓' : '✗'} mark={c.ends ? '☠' : undefined} tip={lines} />

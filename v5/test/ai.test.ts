@@ -17,6 +17,7 @@ import { abilitiesRequest, checkReply } from '../src/engine/text';
 import { ELEMENT_STYLE, MOVES, typeLabel } from '../src/engine/data';
 import { bestSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
+import { questDrops } from '../src/engine/quest/board';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
 const NAMES = ['Brann', 'Corla', 'Dessa', 'Edrin', 'Fask', 'Gorm', 'Hilde', 'Ivo', 'Jessa', 'Korrin', 'Lusk', 'Mareth', 'Nyla', 'Osk', 'Pell'];
@@ -119,21 +120,23 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(aiRequests(after).some(r => r.id === req.id)).toBe(false);         // one call per artifact
   });
 
-  it('quest picks land on the card: battle mods, check skills, names, drop lines (D-0721: a card of the week prepared at End week)', () => {
+  it('quest picks land on the card: battle mods, names, drop lines; the check skills stay the engine\'s (D-0721: a card of the week prepared at End week; D-1103 point 155)', () => {
     const easy = P.quest.mult.easy!;
     P.quest.mult.easy = 4 * easy; // D-1019: a week-2 easy card's budget (about 18 gold) holds no Unknown; this test wants a card with a drop
     const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test wants a ticket on a node
     const games = Array.from({ length: 60 }, (_, i) => [{ t: 'skipQuest' }, { t: 'endWeek' }].reduce((g, c) => step(g, c as Command).state, newGame({ seed: i + 1 })));
     P.quest.mult.easy = easy; P.loot.ticketWeights = tw;
-    const prepared = (g: GameState, r: AiRequest): boolean => r.kind === 'quest' && r.drops.length > 0 && r.checks.n > 0 && !!g.prep?.board.some(q => q.id === r.ref);
+    const prepared = (g: GameState, r: AiRequest): boolean => r.kind === 'quest' && r.drops.length > 0 && !!g.prep?.board.some(q => q.id === r.ref);
     const s = games.find(g => aiRequests(g).some(r => prepared(g, r)))!;
     const req = aiRequests(s).find(r => prepared(s, r))!;
-    if (req.kind !== 'quest') throw new Error('no quest with drops and checks');
+    if (req.kind !== 'quest') throw new Error('no quest with drops');
+    expect(req.checks.n).toBe(0);
+    const skills0 = s.prep!.board.find(x => x.id === req.ref)!.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []));
     const out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
     const q = step(s, { t: 'aiText', id: req.id, out }).state.prep!.board.find(x => x.id === req.ref)!;
     if (checkReply(req, out).ok.mods) expect(q.mods).toEqual(out.mods);
-    expect(q.nodes.filter(n => n.kind === 'check').map(n => n.kind === 'check' && n.skill)[0]).toBe((out.checks as string[])[0]);
-    expect(q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket.text] : []))[0]).toContain('a cold wind moves through the reeds') // E-0040: a drop line lands as a phrase;
+    expect(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []))).toEqual(skills0);
+    expect(questDrops(q).flatMap(d => (d.kind === 'ticket' ? [d.ticket.text] : []))[0]).toContain('a cold wind moves through the reeds') // E-0040: a drop line lands as a phrase;
     expect(q.title).toBe('Reeds and Bones');
   });
 

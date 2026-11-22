@@ -2,7 +2,7 @@
 // the goods and their buildings, the Arsenal, packing on the quest screen with the upkeep from the week's stock, the items in the
 // fight, the nightmare's elite mods, the board's ladder, easy quests of two, the drops and the rarity scale.
 import { describe, expect, it } from 'vitest';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, effLevel, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
 import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
 import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
@@ -234,9 +234,13 @@ describe('D-0983: the items in the fight', () => {
     expect(fightLine(s, [m], hp, { [m.id]: 'jack' })[0]!.maxHp).toBe(questMaxHp(m, 'jack'));
     expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * 1.25));
   });
-  it('the Map adds 30% to the check its carrier takes', () => {
-    const m = newGame({ seed: 3 }).roster.mercs[0]!;
-    expect(checkChance(m, 'Lore', 30, 'map')).toBeCloseTo(Math.min(0.95, checkChance(m, 'Lore', 30) + 0.3));
+  it('the Map: its carrier takes the check at effective level × 1.1 (E-0387 build spec section 7, the T1 / T2 +10%; was +30% on the odds)', () => {
+    const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;
+    m.skills.Lore = { star: 2, level: 10, xp: 0 };
+    const at = (lv: number): number => Math.min(Q.checkClamp[1]!, Math.max(Q.checkClamp[0]!, Q.checkAt + Q.checkSlope * (lv / 12 - 1)));
+    expect(checkChance(m, 'Lore', 12)).toBeCloseTo(at(effLevel(m, 'Lore')), 9);
+    expect(checkChance(m, 'Lore', 12, 'map')).toBeCloseTo(at(effLevel(m, 'Lore') * (1 + P.items.map)), 9);
+    expect(P.items.map).toBe(0.1);
   });
   it('Smelling salts stand the carrier up once at 30% HP, no injury; the Healing draught heals 50% once below 50%', () => {
     const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });

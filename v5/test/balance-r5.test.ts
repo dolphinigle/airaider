@@ -8,7 +8,7 @@ import { clone } from '../src/engine/util';
 import { GOODS } from '../src/engine/data';
 import { autoPick } from '../src/cli/policy';
 import { checkChance, makeBoard, questBudget } from '../src/engine/quest';
-import { boardSquad } from '../src/engine/quest/board';
+import { boardSquad, questDrops } from '../src/engine/quest/board';
 import { NEED_OF, goodValue, liftDims, makeBuilding, needItems } from '../src/engine/base';
 import { applyEff } from '../src/engine/base/rules';
 
@@ -39,7 +39,7 @@ describe('E-0039 r5: checks', () => {
       const checks = gqs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
       all += checks.length;
       squadOnes += checks.filter(({ q, n }) => bestIn(q, n.skill) > none(q) + 1e-9).length;
-      for (const { q, n } of checks) if (n.fail.kind === 'fail') expect(bestIn(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
+      for (const { q, n } of checks) if (n.ends) expect(bestIn(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
     }
     expect(squadOnes / all).toBeGreaterThan(0.6);
   }, 120000);
@@ -50,8 +50,8 @@ describe('E-0039 r5: checks', () => {
 
   it('a goods drop is at most its card\'s loot part (D-1099 point 16: the rest of the budget after its gold part), the variance in, or one unit', () => {
     const tierOf = (L: number): number => P.quest.tierStart.filter(l => L >= l).length || 1;
-    for (const q of qs) for (const n of q.nodes) if (n.drop?.kind === 'goods' && !q.targeted)
-      expect(n.drop.value).toBeLessThanOrEqual(Math.max((q.budget - Math.round(q.budget * P.loot.questGold[q.difficulty]!)) * 1.1 ** 3 + 0.5, Math.round(goodValue(n.drop.good) * P.base.wpToGold))); // the value is rounded
+    for (const q of qs) for (const d of questDrops(q)) if (d.kind === 'goods' && !q.targeted)
+      expect(d.value).toBeLessThanOrEqual(Math.max((q.budget - Math.round(q.budget * P.loot.questGold[q.difficulty]!)) * 1.1 ** 3 + 0.5, Math.round(goodValue(d.good) * P.base.wpToGold))); // the value is rounded
   });
 });
 

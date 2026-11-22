@@ -19,7 +19,7 @@
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, itemTargets, unitOf, type UseTarget } from '../engine/index';
-import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
+import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, questDrops, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
@@ -751,8 +751,13 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
   // E-0043 r8a: the shown odds play the fight out (costly), so the analytic estimate ranks every combination first and the
   // shown odds judge the best few
   const value = (squad: string[], e: { win: number; downs: number; dies?: number }): Pick => {
-    // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
-    const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward * P.quest.checkStake), 0);
+    // D-1103 points 153-154: each check's loss at its fail odds, as a share of the budget: the reward check its prize's value, a hazard
+    // that ends the quest the whole quest; a hurting hazard 0 here (its HP is not priced in gold: Claude's, flagged)
+    const cks = q.nodes.flatMap(n => (n.kind === 'check' ? [n] : []));
+    const checks = checkPreview(s, q, squad).reduce((a, c, i) => {
+      const n = cks[i]!, stake = n.prize ? (n.prize.kind === 'gold' ? n.prize.amount : n.prize.drop.value) / Math.max(1, q.budget) : n.ends ? 1 : 0;
+      return a - (1 - c.chance) * stake;
+    }, 0);
     const away = awayCost(s, squad), held = Math.max(1, s.base.prestige.held);
     const dim = dimShare(s, away.prestige);
     // BT-002/BT-001 (E-0068): a squad that takes the only hand off a need building or a Prestige building costs the whole base that week
@@ -837,9 +842,8 @@ export function chooseQuest(s: GameState): Chosen | null {
 /** D-0452 item 3: a quest's drops of a ration good the stock runs short of (under twice rationBuyFor of its need's draw) count again, HABITS.rationDropBonus x their value. */
 function rationDropValue(s: GameState, q: GameState['quest']['board'][number]): number {
   let v = 0;
-  for (const n of q.nodes) {
-    const d = n.drop;
-    if (d?.kind !== 'goods') continue;
+  for (const d of questDrops(q)) {
+    if (d.kind !== 'goods') continue;
     const need = rationDraws(s).get(d.good)?.need;
     if (need && rationWeeks(s, need) < 2 * rationBuyFor(s, need)) v += HABITS.rationDropBonus * d.value;
   }

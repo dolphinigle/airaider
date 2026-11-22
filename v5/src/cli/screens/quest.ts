@@ -15,10 +15,11 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 /** D-1000: a mod's star as the text UI writes it: "★3 Rare" (the GUI colours the chip's stars by the same rarity, D-0996). */
 const starWord = (star: number): string => `★${star} ${starRarity(star)}`;
 
+/** D-1103 points 153-154: a fight pays gold only; a check names its node, skill and stake; the treasure holds the rest of the reward. */
 function nodeText(n: QuestNode): string {
-  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : 'Fight'} (${n.foes} foes, ${n.gold}g)`;
-  const fail = n.fail.kind === 'fail' ? 'FAILS QUEST' : `−${n.fail.amount}g`;
-  return `${n.skill} check (pass +${n.pass.amount}g / fail ${fail})`;
+  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : 'Fight'} (${n.foes} foes${n.gold ? `, ${n.gold}g` : ''})`;
+  if (n.kind === 'treasure') return `TREASURE (${[`${n.gold}g`, ...n.drops.map(dropText)].join(', ')})`;
+  return `${n.place}: ${n.skill} check (${n.prize ? `PRIZE ${n.prize.kind === 'gold' ? `${n.prize.amount}g` : dropText(n.prize.drop)}, a fail loses it` : n.ends ? 'hazard: a fail ENDS THE QUEST' : `hazard: a fail costs each merc ${pct(P.quest.hazardHp)} HP`})`;
 }
 
 /** D-0804, D-0828: a standing nightmare's clock in words: the weeks it has left and what replaces it (one try). */
@@ -36,15 +37,15 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
     `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
     `     mods: ${modChips(q).map(c => `${c.mod}${c.star ? ` ${starWord(c.star)}` : ''} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`,
-    `     REWARD on a win: ${rewardText(q)} (the gold banked fight by fight, × the squad's CHA; each find on its node)`,
+    `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
-    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
+    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}`).join(' → ')}`,
     ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) softens it for the whole squad`] : []), // D-0982
     `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}${q.difficulty === 'easy' ? '; easy: rarely worth it' : ''}` : 'none'}`, // D-0991, D-1001
   ];
   if (picked) {
     const pv = checkPreview(s, q, s.quest.plan.squad);
-    if (pv.length && s.quest.plan.squad.length) out.push(`     checks: ${pv.map(c => `${c.skill}: ${c.name} at ${c.level} → ${pct(c.chance)}${c.failsQuest ? ' (fail ends it)' : ''}`).join(' · ')}`);
+    if (pv.length && s.quest.plan.squad.length) out.push(`     checks: ${pv.map(c => `${c.place} (${c.skill}): ${c.name} at ${c.level} → ${pct(c.chance)}, ${c.stake}`).join(' · ')}`);
   }
   return out;
 }
@@ -82,13 +83,13 @@ function nextCheck(s: GameState): string[] {
   if (!run || run.result || n?.kind !== 'check') return [];
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
   const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
-  return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)} ${nodeText(n).replace(/^.*\(/, '(')}`] : [];
+  return c ? [`Next check (node ${run.at + 1}): ${c.place}, ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)}; ${c.stake}`] : [];
 }
 
 /** The Reward screen's checks summary (the designer, NOW.md: "the reward for quest should have summary of failed/success checks too"). */
 function checksLine(s: GameState): string[] {
   const cs = s.quest.run?.checks ?? [];
-  return cs.length ? [`Checks: ${cs.map(c => `${skillGlyph(c.skill)} ${c.skill} ${unitName(s, c.unit)} ${pct(c.chance)} ${c.pass ? 'passed' : 'failed'}`).join(' · ')}`] : [];
+  return cs.length ? [`Checks: ${cs.map(c => `${c.place ? `${c.place}: ` : ''}${skillGlyph(c.skill)} ${c.skill} ${unitName(s, c.unit)} ${pct(c.chance)} ${c.pass ? 'passed' : 'failed'}${c.prize ? ` (prize ${c.prize} ${c.pass ? 'won' : 'lost'})` : c.ends ? ' (the quest ended)' : c.hurt ? ` (each merc −${pct(c.hurt)} HP)` : ''}`).join(' · ')}`] : [];
 }
 
 export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -109,7 +110,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   run: s => {
     const run = s.quest.run;
     if (!run) return ['(no run)'];
-    const line = run.quest.nodes.map((n, i) => `${i === run.at ? '▶' : i < run.at ? '✓' : ' '}${n.kind === 'fight' ? (n.boss ? 'BOSS' : 'F') : `C:${n.skill}`}${n.drop ? '*' : ''}`).join(' ');
+    const line = run.quest.nodes.map((n, i) => `${i === run.at ? '▶' : i < run.at ? '✓' : ' '}${n.kind === 'fight' ? (n.boss ? 'BOSS' : 'F') : n.kind === 'treasure' ? 'TREASURE' : `C:${n.skill}${n.prize ? '*' : ''}`}`).join(' ');
     return [
       tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
