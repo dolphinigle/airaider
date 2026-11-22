@@ -65,7 +65,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 
 <div class="wrap">
 <header>
-  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 points 121-128</span>
+  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 points 121-130</span>
   <h1>Enemy Mods</h1>
   <p class="lede">What makes a foe stronger, and the battle items that answer it. Two kinds: <b>starred mods</b>, with no counter, which spend the fight's budget; and <b>counter mods</b>, with no stars, which sit outside the budget, hit hard when unanswered and give the squad the pack's Effectiveness when their counter is packed.</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling · <span class="tag pro">Claude</span> Claude's draft, awaiting the designer · <span class="tag open">open</span> a question</div>
@@ -144,7 +144,6 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
       <tr><td><b>Thorns</b></td><td class="bite">a Melee or Ranged hit on a foe hurts its attacker for ¾ of that foe's hit (no animation, as Spikes)</td><td><span class="who melee">Melee</span> Coating: Corrosive · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
       <tr><td><b>Mirrored</b></td><td class="bite">a Magic or Spirit hit on a foe hurts its caster for ¾ of that foe's hit</td><td><span class="who spirit">Spirit</span> Null ward · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
       <tr><td><b>Ethereal</b></td><td class="bite">the foes take half damage from Melee and Ranged <span class="tag dec">designer</span></td><td><span class="who melee">Melee</span> Coating: Soulbane · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Volatile</b></td><td class="bite">a slain foe bursts on the front merc for 2½ times its hit</td><td><span class="who melee">Melee</span> Coating: Numbing · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
       <tr><td><b>Ambush</b></td><td class="bite">the squad acts at half speed for the first 10 s of each fight (20 s in the boss fight): a normal fight runs 15 s, not 10</td><td><span class="who spirit">Spirit</span> Vigil charm · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
       <tr><td><b>Fire-, Frost-, Storm-touched</b> <span class="tag dec">designer, point 128</span></td><td class="bite">the foes deal their damage as that element, +50% (the designer's example, point 76)</td><td><span class="who magic">Magic</span> Ward scroll of that element · magic scrolls</td><td class="gain">the squad takes 5/9 of that element (44% less): 1.5 × 5/9 = 1 ÷ 1.2, worth exactly +20% Effectiveness <span class="tag dec">designer, point 126</span></td></tr>
       <tr><td><b>Iron-skinned</b> (Physical), <b>Hex-skinned</b> (Spirit), <b>Radiant-skinned</b> (Dark) <span class="tag dec">designer, point 128</span></td><td class="bite">a skin: the foe takes ⅔ of all damage until a bomb of its element hits it, and <b>only a bomb breaks it</b>: a merc's hit of that element does not; then the skin is gone and it takes × 2 from that element's bombs <span class="tag dec">designer, points 125, 128</span></td><td><span class="who ranged">Ranged</span> Shrapnel Bomb (Physical), Spirit Bomb or Dark Bomb · bombs</td><td class="gain">its first throw opens each fight and breaks every foe's skin; then each throw hits every foe for 5% of the squad's damage a second, × 2 on the broken skin, worth +20% (all-target hits count × 2: 5% × 2 × 2 = 20%)</td></tr>
@@ -156,21 +155,21 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
     <li class="pro"><b>After the break, only the bombs take the × 2</b> (Claude's reading of "take more FIRE damage only", point 125): with Physical and Spirit skins, a Weak open to every merc's hit would double most squads' damage, far past the counter's +20%. So the broken skin doubles its own element's bombs, and the price holds whatever the squad.</li>
     <li class="pro"><b>Regenerating at 100% of a merc's damage</b> is the reference fight's number (three mercs on the front foe). The engine sets it from the squad's average merc damage a second, a whole number on the card ("each foe heals 40 a second").</li>
     <li class="pro"><b>Vampiric stays pooled</b> (to the most hurt foe), so it differs from Regenerating: a foe at full HP would waste its own drink.</li>
-    <li class="pro"><b>The groups by class:</b> Melee 4 coatings (the designer's word, point 122; on poison goods, as Coating: Melting), Spirit 3 charms, Magic 3 ward scrolls: Fire, Frost, Storm (points 126, 128), Ranged 3 bombs: Shrapnel, Spirit, Dark (points 125, 128). The Fire, Frost and Lightning Bombs go.</li>
+    <li class="pro"><b>The groups by class:</b> Melee 3 coatings (the designer's word, point 122; on poison goods, as Coating: Melting), Spirit 3 charms, Magic 3 ward scrolls: Fire, Frost, Storm (points 126, 128), Ranged 3 bombs: Shrapnel, Spirit, Dark (points 125, 128). The Fire, Frost and Lightning Bombs go.</li>
     <li class="pro"><b>A quest-wide element mod also overrides the Element ability mod</b> (Foe Archetypes, point 108).</li>
   </ul>
 </section>
 
 <section id="t4">
-  <div class="sec-head"><span class="eyebrow">5</span><h2>T4 elite mods <span class="tag pro">Claude's draft</span></h2></div>
-  <p>One on every nightmare quest (D-0982); danger +100%, the squad needs × 2, on every foe. Counter: the mod is off and the squad deals +30% damage to the foes with it. Today a T4 item only softens its mod ("rise again at 30%, not 100%"); priced this way, it switches the mod off and gives c instead.</p>
+  <div class="sec-head"><span class="eyebrow">5</span><h2>T4 elite mods: danger +100%, mitigated</h2></div>
+  <p>One on every nightmare quest (D-0982); danger +100%, the squad needs × 2, on every foe. Counter <span class="tag dec">designer, point 129</span>: <b>it mitigates the mod, never disables it</b>, and the squad deals more damage to the foes with it, together worth exactly +30% Effectiveness. The mod drops from × 2 to × 1.3 (today's softeners' 30%), so the squad deals <b>+69%</b>: 1.3 ÷ 1.69 = 1 ÷ 1.3. (The designer's example, × 1.3 and +60%, nets 1.3 ÷ 1.6 = 1 ÷ 1.23, so the gain is raised to 69% to hit +30% exactly.)</p>
   <div class="scroll"><table>
     <thead><tr><th>Elite mod</th><th>Left on (the squad needs × 2)</th><th>Counter item</th><th>Countered</th></tr></thead>
     <tbody>
-      <tr><td><b>Herculean</b></td><td class="bite">the foes deal double damage</td><td><span class="who ranged">Ranged</span> Blinding smoke · dark essence + bombs</td><td class="gain">disables it; +30% damage to the foes with it</td></tr>
-      <tr><td><b>Frenzied</b></td><td class="bite">the foes attack twice as fast</td><td><span class="who spirit">Spirit</span> Chilling incense · frost essence + fragrance</td><td class="gain">disables it; +30% damage to the foes with it</td></tr>
-      <tr><td><b>Ironclad</b></td><td class="bite">the foes take half damage (was 60% less: × 2.5)</td><td><span class="who melee">Melee</span> Coating: Melting · fire essence + poison</td><td class="gain">disables it; +30% damage to the foes with it</td></tr>
-      <tr><td><b>Undying</b></td><td class="bite">each foe rises once at full HP</td><td><span class="who magic">Magic</span> Turn undead scroll · spirit essence + magic scrolls</td><td class="gain">disables it; +30% damage to the foes with it</td></tr>
+      <tr><td><b>Herculean</b></td><td class="bite">the foes deal double damage</td><td><span class="who ranged">Ranged</span> Blinding smoke · dark essence + bombs</td><td class="gain">they deal 30% more, not double; +69% damage to them</td></tr>
+      <tr><td><b>Frenzied</b></td><td class="bite">the foes attack twice as fast</td><td><span class="who spirit">Spirit</span> Chilling incense · frost essence + fragrance</td><td class="gain">they attack 30% faster, not twice as fast; +69% damage to them</td></tr>
+      <tr><td><b>Ironclad</b></td><td class="bite">the foes take half damage (was 60% less: × 2.5)</td><td><span class="who melee">Melee</span> Coating: Melting · fire essence + poison</td><td class="gain">they take 1 ÷ 1.3 (23% less), not half; +69% damage to them</td></tr>
+      <tr><td><b>Undying</b></td><td class="bite">each foe rises once at full HP</td><td><span class="who magic">Magic</span> Turn undead scroll · spirit essence + magic scrolls</td><td class="gain">they rise at 30% HP, not full; +69% damage to them</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -179,7 +178,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
   <div class="sec-head"><span class="eyebrow">6</span><h2>Changes to today's items</h2></div>
   <ul class="rules">
     <li class="dec"><b>Evasive goes, with Paralytic Poison</b> (point 108: no dodging in the game).</li>
-    <li class="dec"><b>The poisons, blessings and softeners become one rule</b> (point 122): disable the mod, +20% (T3) or +30% (T4) damage to the foes with it. Today the poisons act only on the foe their carrier hits, the blessings add +10% or +20% of their own, and the T4s soften. The Melee poisons become coatings.</li>
+    <li class="dec"><b>The poisons, blessings and softeners become one rule</b> (points 122, 129): a T3 disables its mod and deals +20% to the foes with it; a T4 mitigates its mod to × 1.3 and deals +69%, worth +30%. Today the poisons act only on the foe their carrier hits, the blessings add +10% or +20% of their own, and the T4s soften. The Melee poisons become coatings.</li>
     <li class="pro"><b>The unconditional T1 / T2 items give +10% each on their carrier</b>, read from medium's pack: three T1, one a merc, × 1.1 in all (R93). Whetstone is +10% damage, Padded jack +10% max HP; Bandages, Map, the Healing draught and Smelling salts are to be re-priced to the same +10%. That is a later pass, on the T1 / T2 list.</li>
     <li class="open"><b>Parked for the spawn mods:</b> Swarm and Single target with Magic's Scroll: Explosion and Scroll: Arcana; the mods that aim foe hits elsewhere (point 26) with Taunt. A spawn mod changes the line's shape, which the generator already scales to the wipe edge, so it needs its own pricing.</li>
     <li class="open"><b>Parked:</b> a counter mod on only some foes ("Thorns on the elites and bosses", point 39). Its bite is smaller than on every foe, so its numbers would have to be bigger to stay devastating.</li>
@@ -189,7 +188,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <section id="ask">
   <div class="sec-head"><span class="eyebrow">7</span><h2>For the designer</h2></div>
   <ol class="rules">
-    <li class="dec"><b>Settled</b> (points 122-128): the ward scrolls on the designer's +50% example (Fire, Frost, Storm); the skins (Physical, Spirit, Dark), broken only by their bombs; damage cuts multiply; T3 +20%, T4 +30%; the relic curve, half stars on it; starred mods are amplified ability mods; Resistant; the danger budget, T3 +50% and T4 +100%; Regenerating per foe from a merc's damage a second; Ethereal halves.</li>
+    <li class="dec"><b>Settled</b> (points 122-130): three T3 items a class, Volatile gone; the T4 items mitigate (× 1.3, +69%); the ward scrolls on the designer's +50% example (Fire, Frost, Storm); the skins (Physical, Spirit, Dark), broken only by their bombs; damage cuts multiply; T3 +20%, T4 +30%; the relic curve, half stars on it; starred mods are amplified ability mods; Resistant; the danger budget, T3 +50% and T4 +100%; Regenerating per foe from a merc's damage a second; Ethereal halves.</li>
     <li class="open"><b>Claude's derivations, for your review:</b> class mods priced on two mercs of three (from your Ethereal), so Thorns and Mirrored reflect ¾ of the foe's hit; Regenerating at 100% of a merc's damage; Venomous folded into starred Poisonous; the starred mods left out (section 2).</li>
     <li class="open"><b>Also Claude's:</b> who carries the starred mods (the elites and bosses, on 5a's count and star); the counters working squad-wide and all quest; which class carries each counter; Magic's new ward scrolls; the parked spawn mods.</li>
   </ol>
