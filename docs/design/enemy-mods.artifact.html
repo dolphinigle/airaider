@@ -65,7 +65,7 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 
 <div class="wrap">
 <header>
-  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 points 121-122</span>
+  <span class="eyebrow">airaider v5 · quest play, step 4: content · D-1103 points 121-123</span>
   <h1>Enemy Mods</h1>
   <p class="lede">What makes a foe stronger, and the battle items that answer it. Two kinds: <b>starred mods</b>, with no counter, which spend the fight's budget; and <b>counter mods</b>, with no stars, which sit outside the budget, hit hard when unanswered and give the squad the pack's Effectiveness when their counter is packed.</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling · <span class="tag pro">Claude</span> Claude's draft, awaiting the designer · <span class="tag open">open</span> a question</div>
@@ -75,8 +75,8 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <section id="concept">
   <div class="sec-head"><span class="eyebrow">1</span><h2>Concept</h2></div>
   <div class="flow">
-    <div><span class="k">Starred mod</span><b>Strength, in the budget</b><span>Tough, Strong, Fast. Each multiplies one of the foe's budgets (HP or damage) by its star. It has no counter and the fight's budget pays for it, so the foes beside it are smaller.</span></div>
-    <div><span class="k">Counter mod · T3 / T4</span><b>A threat, outside the budget</b><span>It has no stars and a fixed effect, priced as a bite on the fight. Unanswered, it is devastating. Its counter item switches it off and deals more damage to the foes with it: +20% for a T3, +30% for a T4.</span></div>
+    <div><span class="k">Starred mod</span><b>Strength, in the budget</b><span>An ability mod, amplified: Tough, Resistant, Strong, Fast, Poisonous and the rest. Each multiplies one of the foe's budgets (HP or damage) by its star. It is never countered, only flavour to make foes scary, and the fight's budget pays for it, so the foes beside it are smaller.</span></div>
+    <div><span class="k">Counter mod · T3 / T4</span><b>A threat, outside the budget</b><span>It has no stars and a fixed effect, priced by a danger budget: T3 as if the squad needed +50% Effectiveness, T4 +100%. Unanswered, it is devastating. Its counter item switches it off and deals more damage to the foes with it: +20% for a T3, +30% for a T4.</span></div>
     <div><span class="k">Counter item</span><b>The answer you pack</b><span>A T3 or T4 battle item that works only on a quest with its mod. It is the reason the balanced pack's Effectiveness exists.</span></div>
   </div>
   <ul class="rules">
@@ -89,72 +89,82 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 </section>
 
 <section id="starred">
-  <div class="sec-head"><span class="eyebrow">2</span><h2>Starred mods: no counter</h2></div>
-  <div class="scroll"><table>
-    <thead><tr><th>Mod</th><th>What it multiplies</th><th>What the player sees</th><th></th></tr></thead>
-    <tbody>
-      <tr><td><b>Tough</b></td><td>its HP budget × f(★)</td><td>a bigger HP bar</td><td><span class="tag dec">designer</span></td></tr>
-      <tr><td><b>Strong</b></td><td>its damage budget × f(★), through the hit</td><td>bigger hits, same rhythm</td><td><span class="tag dec">designer</span></td></tr>
-      <tr><td><b>Fast</b></td><td>its damage budget × f(★), through the cooldown (cooldown ÷ f)</td><td>the same hit, more often</td><td><span class="tag dec">designer</span></td></tr>
-    </tbody>
-  </table></div>
+  <div class="sec-head"><span class="eyebrow">2</span><h2>Starred mods: an ability mod, amplified</h2></div>
+  <p><b>Take an ability mod and amplify it</b> <span class="tag dec">designer, point 123</span>: an ability mod is worth 10, × 1.1 of its budget; a starred mod is worth f(★) − 1, so its effect is the ability mod's × (f(★) − 1) ÷ 0.1, twice the ability mod at 1★ and twenty times at 5★. "Starred mods are not meant to be countered and just flavor to make them scary."</p>
   <p>f(★) runs from the designer's anchors, <b>1★ × 1.2 to 5★ × 3.0</b> (point 40), on <b>the relic curve</b> <span class="tag dec">designer, point 122</span>: the shape the relics' star table already uses (D-1046's quadratic, 5 / 6 / 9 / 14 / 20%). <b>f(★) = 1.2 + 1.8 × ((★ − 1) ÷ 4)²</b>, so half stars read the same curve.</p>
   <div class="scroll"><table>
     <thead><tr><th>Star</th><th class="num">1★</th><th class="num">1½★</th><th class="num">2★</th><th class="num">2½★</th><th class="num">3★</th><th class="num">3½★</th><th class="num">4★</th><th class="num">4½★</th><th class="num">5★</th></tr></thead>
     <tbody>
       <tr><td><b>The budget ×</b></td><td class="num">1.2</td><td class="num">1.23</td><td class="num">1.31</td><td class="num">1.45</td><td class="num">1.65</td><td class="num">1.9</td><td class="num">2.21</td><td class="num">2.58</td><td class="num">3.0</td></tr>
+      <tr><td>Poisonous: DoT of its hit</td><td class="num">22%</td><td class="num">25%</td><td class="num">35%</td><td class="num">50%</td><td class="num">72%</td><td class="num">100%</td><td class="num">135%</td><td class="num">175%</td><td class="num">222%</td></tr>
+      <tr><td>Resistant: less damage taken</td><td class="num">17%</td><td class="num">19%</td><td class="num">24%</td><td class="num">31%</td><td class="num">39%</td><td class="num">47%</td><td class="num">55%</td><td class="num">61%</td><td class="num">67%</td></tr>
+      <tr><td>Berserking, Executioner: b</td><td class="num">0.44</td><td class="num">0.5</td><td class="num">0.69</td><td class="num">1.0</td><td class="num">1.43</td><td class="num">1.99</td><td class="num">2.67</td><td class="num">3.47</td><td class="num">4.4</td></tr>
+    </tbody>
+  </table></div>
+  <div class="scroll"><table>
+    <thead><tr><th>Starred mod</th><th>Amplifies</th><th>What it does at f(★)</th><th>Its budget</th><th></th></tr></thead>
+    <tbody>
+      <tr><td><b>Tough</b></td><td>(none)</td><td>HP × f</td><td>HP</td><td><span class="tag dec">designer</span></td></tr>
+      <tr><td><b>Resistant</b></td><td>Guarded, as a share</td><td>takes 1 ÷ f of every hit (17% less at 1★, 67% at 5★)</td><td>HP, paid by the HP multiplier</td><td><span class="tag dec">designer</span></td></tr>
+      <tr><td><b>Strong</b></td><td>Potent</td><td>hit × f</td><td>damage</td><td><span class="tag dec">designer</span></td></tr>
+      <tr><td><b>Fast</b></td><td>Quick</td><td>cooldown ÷ f</td><td>damage</td><td><span class="tag dec">designer</span></td></tr>
+      <tr><td><b>Poisonous</b></td><td>Poisonous (DoT 11)</td><td>its hits also deal a DoT of 1.1 × (f − 1) of the hit (the 10% whiff included): 22% at 1★, 222% at 5★</td><td>damage</td><td><span class="tag dec">designer's example</span></td></tr>
+      <tr><td><b>Berserking</b></td><td>Berserking</td><td>damage × (1 + b × the share of its own HP lost), b = 2.2 × (f − 1)</td><td>damage</td><td><span class="tag pro">Claude</span></td></tr>
+      <tr><td><b>Executioner</b></td><td>Executioner</td><td>damage × (1 + b × the share of its target's HP lost)</td><td>damage</td><td><span class="tag pro">Claude</span></td></tr>
     </tbody>
   </table></div>
   <ul class="rules">
+    <li class="pro"><b>Left out, with the reason:</b> Keen, Stunning and Weakening stop scaling (crit chance and Weak cap at 100%, and a merc knocked back past its own cooldown loses nothing more); Guarded, as Resistant covers a damage cut; Leeching, as Vampiric is its counter mod; Element, as the element mods are counter mods; Heavy, Slow Start and Lumbering, as amplified they are Strong with a shape.</li>
+    <li class="pro"><b>Venomous leaves the counter mods</b>: a DoT on foe hits is now starred Poisonous (point 123's example), and Purifying incense goes with it.</li>
     <li class="dec"><b>A boss always has Tough</b> (Quest Play section 3: "a boss always has the +HP size mod").</li>
-    <li class="pro"><b>Who carries them:</b> the elites and the bosses. Normal foes carry only ability mods. The count and star are Quest Play 5a's quest-mod column, which moves here: easy 1 at 1★ (the boss's Tough), medium 1 at 1-1½★, hard 2 at 2½-3½★, nightmare 2 at 3½-4½★. A boss carries Tough plus the next one; an elite carries one.</li>
-    <li class="pro"><b>Stacking:</b> two starred mods on one foe multiply (Tough 3★ and Strong 3★: HP × 1.65 and damage × 1.65). Strong and Fast both feed the damage budget, so a foe never carries both.</li>
-    <li class="pro"><b>Whole numbers</b> (R94): Fast's cooldown and Strong's hit round to whole numbers before the line is scaled.</li>
+    <li class="pro"><b>Who carries them:</b> the elites and the bosses; normal foes carry only ability mods. The count and star are Quest Play 5a's quest-mod column, which moves here: easy 1 at 1★ (the boss's Tough), medium 1 at 1-1½★, hard 2 at 2½-3½★, nightmare 2 at 3½-4½★. A boss carries Tough and the next one; an elite carries one.</li>
+    <li class="pro"><b>Stacking:</b> starred mods on one foe multiply, as the budget is spent (Tough 3★ and Strong 3★: HP × 1.65, damage × 1.65). A foe never carries the same one twice.</li>
+    <li class="pro"><b>Whole numbers</b> (R94): every hit, cooldown and DoT tick rounds to a whole number before the line is scaled.</li>
   </ul>
 </section>
 
 <section id="price">
-  <div class="sec-head"><span class="eyebrow">3</span><h2>Pricing a counter mod</h2></div>
-  <p>R89's threat is each foe's damage × the HP it and the foes in front of it hold. Every lever multiplies it: double a foe's HP, its damage or its speed and the threat doubles. On the squad's side, its Effectiveness divides the threat. So every counter mod is priced as one number, its <b>bite M</b>: the threat × M when the mod is unanswered.</p>
-  <div class="formula">unanswered: the fight × M, and the squad also lacks the counter's c&nbsp;&nbsp;→ the squad is short (1 + c) × M<br>answered: the mod is off, and the squad gains c&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ the priced fight, at the wipe edge</div>
+  <div class="sec-head"><span class="eyebrow">3</span><h2>Pricing a counter mod: the danger budget</h2></div>
+  <p><b>The danger budget</b> <span class="tag dec">designer, point 123</span>: a counter mod left on is priced as if the squad needed more Effectiveness to win, <b>T3 +50%, T4 +100%</b>. R89's threat is each foe's damage × the HP it and the foes in front of it hold, and Effectiveness divides it, so a T3 mod multiplies the threat by 1.5 and a T4 by 2.</p>
+  <div class="formula">left on: the squad needs × 1.5 (T3) or × 2 (T4), and it also lacks the counter's +20% or +30%<br>disabled: the priced fight, and the squad deals +20% (T3) or +30% (T4) to the foes with it</div>
   <ul class="rules">
-    <li class="pro"><b>The bite: T3 M = 1.5, T4 M = 2.</b> T3's 1.5 is the designer's own example (point 76: "FIRE DAMAGE CONVERSION and +50% damage"). T4's 2 is today's elite mods: double damage, twice as fast, rise again at full HP.</li>
     <li class="dec"><b>A counter disables its mod and deals c more damage to the foes with it: T3 c = +20%, T4 c = +30%</b> (point 122: "t3 20%. t4 30%. for example, t3 coating can be: deal 20% more damage to enemies with thorn and disable it"). So the pack's factor is the product of its items: medium × 1.1, <b>hard × 1.28, nightmare × 1.61</b> (was 1.2 and 1.3), and the hard and nightmare foe budgets rise with it (R93, Quest Play 5h).</li>
     <li class="pro"><b>The counter works for the whole squad, all quest, even with its carrier down</b>, and only on a quest with its mod. Packed against anything else it does nothing.</li>
-    <li class="pro"><b>Unanswered</b>, the squad faces the bite and lacks the counter's c: a hard quest is 1.5 × 1.2 = 1.8× too strong, a nightmare 2 × 1.3 = 2.6× on its elite mod, 4.7× with both missing.</li>
-    <li class="pro"><b>Each mod's numbers are set so its bite is M</b> on the reference fight (3 mercs against 3 foes, the whole squad affected, every foe carrying it). The player sees a fixed effect, never a star. Some mods hit only some classes (Thorns, Mirrored, Ethereal): leaving those classes at home is also an answer, and the generator knows the bite the squad would really face.</li>
+    <li class="pro"><b>Unanswered</b>, a hard quest is 1.5 × 1.2 = 1.8× too strong, a nightmare 2 × 1.3 = 2.6× on its elite mod, 4.7× with both missing.</li>
+    <li class="pro"><b>Each mod's numbers are set so its danger is exactly its budget</b> on the reference fight: 3 mercs against 3 foes, every foe carrying the mod, a 2 s cooldown, each unit living 10 s on average (each foe lands about 5 hits). The player sees a fixed effect, never a star, and the card shows whole numbers.</li>
+    <li class="pro"><b>A mod that hits only some classes is priced on two mercs of three</b>, read from the designer's Ethereal (point 123: "halve it"): halving two mercs' damage of three leaves (2 × ½ + 1) ÷ 3 = ⅔, exactly × 1.5. Thorns and Mirrored follow the same base. Leaving those classes at home is also an answer.</li>
   </ul>
 </section>
 
 <section id="t3">
-  <div class="sec-head"><span class="eyebrow">4</span><h2>T3 counter mods <span class="tag pro">Claude's draft</span></h2></div>
-  <p>A bite of × 1.5 each; on every foe of the quest. Counter: the mod is off and the squad deals +20% damage to the foes with it.</p>
+  <div class="sec-head"><span class="eyebrow">4</span><h2>T3 counter mods: danger +50%</h2></div>
+  <p>On every foe of the quest; one on every hard and nightmare quest. Counter: the mod is off and the squad deals +20% damage to the foes with it.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Mod</th><th>Unanswered (bite × 1.5)</th><th>Counter item</th><th>Countered</th></tr></thead>
+    <thead><tr><th>Mod</th><th>Left on (the squad needs × 1.5)</th><th>Counter item</th><th>Countered</th></tr></thead>
     <tbody>
-      <tr><td><b>Regenerating</b></td><td class="bite">the foes heal ⅓ of the squad's damage a second between them, the most hurt first (33 HPS by the foe convention)</td><td><span class="who spirit">Spirit</span> Withering rite · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Vampiric</b></td><td class="bite">each foe heals (1 + E) ÷ 3 of the damage it deals: 63% at hard Lv 16, 93% at nightmare Lv 21 (E the squad's combat Effectiveness with the pack, Claude's lean)</td><td><span class="who melee">Melee</span> Coating: Venom · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Thorns</b></td><td class="bite">a Melee or Ranged hit on a foe hurts its attacker for ½ of that foe's hit (no animation, as Spikes)</td><td><span class="who melee">Melee</span> Coating: Corrosive · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Mirrored</b></td><td class="bite">a Magic or Spirit hit on a foe hurts its caster for ½ of that foe's hit</td><td><span class="who spirit">Spirit</span> Null ward · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Ethereal</b></td><td class="bite">the foes take ⅓ less from Melee and Ranged</td><td><span class="who melee">Melee</span> Coating: Soulbane · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
+      <tr><td><b>Regenerating</b></td><td class="bite">each foe heals by itself, every second, 100% of a merc's damage a second (the squad of 3 on one foe: it takes 3, heals 1, so it lives 1.5× as long) <span class="tag dec">designer: each one independently, from the merc's DPS</span></td><td><span class="who spirit">Spirit</span> Withering rite · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
+      <tr><td><b>Vampiric</b></td><td class="bite">the damage the foes deal heals the most hurt foe, (1 + E) ÷ 3 of it: 63% at hard Lv 16, 93% at nightmare Lv 21 (E the squad's combat Effectiveness with its pack)</td><td><span class="who melee">Melee</span> Coating: Venom · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
+      <tr><td><b>Thorns</b></td><td class="bite">a Melee or Ranged hit on a foe hurts its attacker for ¾ of that foe's hit (no animation, as Spikes)</td><td><span class="who melee">Melee</span> Coating: Corrosive · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
+      <tr><td><b>Mirrored</b></td><td class="bite">a Magic or Spirit hit on a foe hurts its caster for ¾ of that foe's hit</td><td><span class="who spirit">Spirit</span> Null ward · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
+      <tr><td><b>Ethereal</b></td><td class="bite">the foes take half damage from Melee and Ranged <span class="tag dec">designer</span></td><td><span class="who melee">Melee</span> Coating: Soulbane · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
       <tr><td><b>Volatile</b></td><td class="bite">a slain foe bursts on the front merc for 2½ times its hit</td><td><span class="who melee">Melee</span> Coating: Numbing · poison</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Venomous</b></td><td class="bite">each foe hit also poisons for 55% of the hit over 3 s (half, plus the DoT's 10% whiff bonus)</td><td><span class="who spirit">Spirit</span> Purifying incense · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
       <tr><td><b>Ambush</b></td><td class="bite">the squad acts at half speed for the first 10 s of each fight (20 s in the boss fight): a normal fight runs 15 s, not 10</td><td><span class="who spirit">Spirit</span> Vigil charm · charms</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
-      <tr><td><b>Fire-, Frost-, Storm-, Dark-touched</b></td><td class="bite">the foes deal their damage as that element, +50% (the designer's example)</td><td><span class="who magic">Magic</span> Ward scroll of that element · magic scrolls</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
+      <tr><td><b>Fire-, Frost-, Storm-, Dark-touched</b></td><td class="bite">the foes deal their damage as that element, +50% (the designer's example, point 76)</td><td><span class="who magic">Magic</span> Ward scroll of that element · magic scrolls</td><td class="gain">disables it; +20% damage to the foes with it</td></tr>
     </tbody>
   </table></div>
   <ul class="rules">
-    <li class="pro"><b>The element pair is the designer's example</b> (point 76: +50% as fire, a potion that halves it), on the one counter rule now, made Magic's group. It replaces Magic's old T3s, whose job was the spawn mods (section 6). A quest-wide element mod also overrides the Element ability mod (Foe Archetypes, point 108).</li>
-    <li class="pro"><b>The groups by class:</b> Melee 4 coatings (the designer's word, point 122; on poison goods, as Coating: Melting), Spirit 4 charms, Magic 4 ward scrolls. Ranged's T3 group (bombs) waits for the spawn mods.</li>
-    <li class="pro"><b>Reference numbers:</b> Thorns' ½, Volatile's 2½ and Ambush's 10 s come from the reference fight (3 against 3, a 2 s cooldown, each unit living 10 s on average, so each foe lands about 5 hits). The engine sets each fight's numbers so the bite stays at 1.5, and the card shows them as whole numbers.</li>
+    <li class="pro"><b>Regenerating at 100% of a merc's damage</b> is the reference fight's number (three mercs on the front foe). The engine sets it from the squad's average merc damage a second, a whole number on the card ("each foe heals 40 a second").</li>
+    <li class="pro"><b>Vampiric stays pooled</b> (to the most hurt foe), so it differs from Regenerating: a foe at full HP would waste its own drink.</li>
+    <li class="pro"><b>The groups by class:</b> Melee 4 coatings (the designer's word, point 122; on poison goods, as Coating: Melting), Spirit 3 charms, Magic 4 ward scrolls. Ranged's T3 group (bombs) waits for the spawn mods.</li>
+    <li class="pro"><b>A quest-wide element mod also overrides the Element ability mod</b> (Foe Archetypes, point 108).</li>
   </ul>
 </section>
 
 <section id="t4">
   <div class="sec-head"><span class="eyebrow">5</span><h2>T4 elite mods <span class="tag pro">Claude's draft</span></h2></div>
-  <p>One on every nightmare quest (D-0982); a bite of × 2 each, on every foe. Counter: the mod is off and the squad deals +30% damage to the foes with it. Today a T4 item only softens its mod ("rise again at 30%, not 100%"); priced this way, it switches the mod off and gives c instead.</p>
+  <p>One on every nightmare quest (D-0982); danger +100%, the squad needs × 2, on every foe. Counter: the mod is off and the squad deals +30% damage to the foes with it. Today a T4 item only softens its mod ("rise again at 30%, not 100%"); priced this way, it switches the mod off and gives c instead.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Elite mod</th><th>Unanswered (bite × 2)</th><th>Counter item</th><th>Countered</th></tr></thead>
+    <thead><tr><th>Elite mod</th><th>Left on (the squad needs × 2)</th><th>Counter item</th><th>Countered</th></tr></thead>
     <tbody>
       <tr><td><b>Herculean</b></td><td class="bite">the foes deal double damage</td><td><span class="who ranged">Ranged</span> Blinding smoke · dark essence + bombs</td><td class="gain">disables it; +30% damage to the foes with it</td></tr>
       <tr><td><b>Frenzied</b></td><td class="bite">the foes attack twice as fast</td><td><span class="who spirit">Spirit</span> Chilling incense · frost essence + fragrance</td><td class="gain">disables it; +30% damage to the foes with it</td></tr>
@@ -178,8 +188,8 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 <section id="ask">
   <div class="sec-head"><span class="eyebrow">7</span><h2>For the designer</h2></div>
   <ol class="rules">
-    <li class="dec"><b>Settled</b> (point 122): T3 +20%, T4 +30%; the relic curve, half stars on it.</li>
-    <li class="open"><b>How hard an unanswered counter mod hits</b> (Claude's numbers, for your review). Regenerating unanswered makes the foes last 1.5× as long; an elite mod (double damage, say) makes them 2× as strong. The squad also lacks the counter's +20% or +30%. So a hard quest without its counter is about 1.8× too strong and cannot be won; a nightmare without its T4 item, 2.6×. Is that the "devastating" you mean, or should it hurt less?</li>
+    <li class="dec"><b>Settled</b> (points 122-123): T3 +20%, T4 +30%; the relic curve, half stars on it; starred mods are amplified ability mods; Resistant; the danger budget, T3 +50% and T4 +100%; Regenerating per foe from a merc's damage a second; Ethereal halves.</li>
+    <li class="open"><b>Claude's derivations, for your review:</b> class mods priced on two mercs of three (from your Ethereal), so Thorns and Mirrored reflect ¾ of the foe's hit; Regenerating at 100% of a merc's damage; Venomous folded into starred Poisonous; the starred mods left out (section 2).</li>
     <li class="open"><b>Also Claude's:</b> who carries the starred mods (the elites and bosses, on 5a's count and star); the counters working squad-wide and all quest; which class carries each counter; Magic's new ward scrolls; the parked spawn mods.</li>
   </ol>
 </section>
