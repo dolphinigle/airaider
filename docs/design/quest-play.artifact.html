@@ -126,6 +126,7 @@ td .tag { margin-top: 4px; }
   <nav aria-label="Sections">
     <a href="#scope">Scope and phases</a>
     <a href="#core">1 · Core system</a>
+    <a href="#levers">2 · Levers</a>
     <a href="#archetypes">2 · Enemy archetypes</a>
     <a href="#content">2 · Content lists</a>
     <a href="#pricing">3 · Pricing</a>
@@ -166,6 +167,19 @@ td .tag { margin-top: 4px; }
       </ul>
     </div>
   </div>
+  <h3>Terms <span class="tag dec">designer</span></h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Term</th><th>Means</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td><b>Skill</b></td><td>What a merc has trained, with a level and stars. Used at work, in checks, and (the combat skills) to pick its class.</td><td>Survival, Lockpicking, Cooking; the combat skills Melee, Ranged, Magic, Spirit</td></tr>
+        <tr><td><b>Ability</b></td><td>What a unit uses in a fight: its one attack and that attack's rule. A merc's comes from its combat skill, a foe's from its archetype. (combat.md calls it a "move" today.)</td><td>Cleaving Strike, Heavy Shot, Mending Strike</td></tr>
+        <tr><td><b>Mod</b></td><td>A modifier on an ability, its count set by the star (a merc) or the rarity (a foe)</td><td>Potent, Keen, Quick</td></tr>
+        <tr><td><b>Battle mod</b></td><td>A trait of the quest, shown on the card</td><td>Ambush, Thorns, Swarm</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The designer, 2026-11-22, verbatim: "also pls be very clear the diff between skill and abilities so we dont confuse. term: skill is like survival, abilities is what combat uses"</p>
   <ul class="rules">
     <li class="dec"><b>Order of work:</b> the core system, then the content, then pricing, for combat and skill checks; then the event design; then the presentation as the final phase of the combat work. <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with Part 2.</li>
     <li class="dec"><b>No input once the quest is sent: a key concept to keep.</b> The player acts before it: the squad, its order, its pack. The reason: the next week is generated behind the scenes while the quest plays (the designer: "key concepts to keep: "no input once quest is sent", because we are generating next week behind the scene"; D-0289, D-0305, D-0730).</li>
@@ -289,6 +303,53 @@ td .tag { margin-top: 4px; }
     <li class="pro"><b>d. Each family has its own mix of roles</b> (one data row a family), so the family tells what to bring.</li>
     <li class="pro"><b>Claude's lean: a and b, with c for the boss.</b> Kill order starts to matter, the target-picking moves get work, and the squad's order carries weight, all with rules the engine already has. Which roles and which mods each family deals is content (step 2).</li>
     <li class="open"><b>A known trap (findings):</b> foe threat counted only by damage under-prices walls, so roles need the threat to count HP and hits together.</li>
+  </ul>
+</section>
+
+<section id="levers">
+  <div class="sec-head">
+    <span class="eyebrow">Step 2 · content, the levers</span>
+    <h2>Levers: what a unit can have <span class="tag pro">proposal</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"ok next: designing what "levers" like defence, attack that enemies can have. first pls prpose, foir global i start with HP and DPS. dps i think is the best metric for this, and we are going to use this to balance merc skills too. oh yeah we might as well re-balance/re-do merc abilities while fixing this."</span>
+  </blockquote>
+  <ul class="rules">
+    <li class="dec"><b>Two global levers: HP and DPS.</b> HP is defence. DPS (damage a second) is the measure everything is balanced by, foes and merc abilities alike.</li>
+    <li class="des"><b>The merc abilities are redone and rebalanced with the same levers.</b></li>
+    <li class="pro"><b>One measure for every other lever.</b> Each lever below is priced as extra HP or extra DPS: effective HP (eHP) and effective DPS (eDPS). A unit's worth is then eHP × eDPS. That price is the pricing step's (step 3), and the shown Power and a quest's target Power can read the same number.</li>
+    <li class="pro"><b>Mercs and foes share the levers.</b> Today a merc's ability is already written in DPS: its hit is %/s × cooldown × the level's base damage. A foe uses the same form with its own base from the quest level's table, and its archetype's dials multiply its HP and its DPS.</li>
+  </ul>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Lever</th><th>What it is</th><th>Priced as</th><th>Today</th></tr></thead>
+      <tbody>
+        <tr><td colspan="4"><b>Global (every unit)</b></td></tr>
+        <tr><td>HP</td><td>How much damage downs it (defence)</td><td>HP</td><td>mercs by level and CON; foes by the table</td></tr>
+        <tr><td>DPS</td><td>Damage it deals a second</td><td>DPS</td><td>mercs %/s; foes hit ÷ 3 s</td></tr>
+        <tr><td colspan="4"><b>The shape of the DPS (changes how it plays, not what it is worth)</b></td></tr>
+        <tr><td>Tempo</td><td>Many small hits or few big ones, for the same DPS</td><td>none (fewer, bigger is the default)</td><td>Quick Strikes, Heavy Shot</td></tr>
+        <tr><td>Damage type</td><td>Physical, Spirit, Fire, Frost, Lightning, Dark</td><td>none: the matchup (Weak ×2, Resist)</td><td>mercs typed; a foe's hit untyped</td></tr>
+        <tr><td colspan="4"><b>Ability levers (each priced as eHP or eDPS)</b></td></tr>
+        <tr><td>Reach</td><td>Whom it hits: the front, the front two, every foe, the weakest, the back</td><td>DPS × the targets it reaches</td><td>Cleaving, Double Shot, Blast, Finishing Shot</td></tr>
+        <tr><td>Damage cut</td><td>Takes a share less from each hit</td><td>eHP = HP ÷ (1 − cut)</td><td>Guarded Strike, Guarded</td></tr>
+        <tr><td>Dodge</td><td>A chance a hit misses it</td><td>eHP = HP ÷ (1 − dodge)</td><td>Evasive (mercs), the Evasive battle mod</td></tr>
+        <tr><td>Healing</td><td>HP given back a second, to itself or its side</td><td>eHP over the fight's length</td><td>Mending, Soothing, Regenerating, Vampiric</td></tr>
+        <tr><td>Shield</td><td>Blocks part of a coming hit</td><td>eHP</td><td>Warding Strike</td></tr>
+        <tr><td>Haste</td><td>Speeds its side's attacks</td><td>its side's DPS + x%</td><td>Rallying Strike</td></tr>
+        <tr><td>Disruption</td><td>Slows the other side's attacks or stops their healing</td><td>the other side's DPS − x%, or their healing off</td><td>Staggering Shot and Blast, Withering, Wounding</td></tr>
+        <tr><td>Crit</td><td>A chance of a double hit</td><td>DPS × (1 + chance)</td><td>5% base, Keen</td></tr>
+        <tr><td>Reflect</td><td>Hurts who hits it</td><td>DPS returned</td><td>Counter Strike, Thorns, Mirrored</td></tr>
+        <tr><td>On down</td><td>Bursts or acts when it falls</td><td>a one-off hit</td><td>Volatile</td></tr>
+        <tr><td colspan="4"><b>Placement (matchup, not worth)</b></td></tr>
+        <tr><td>Rank</td><td>The ranks it may stand in, strongly or weakly</td><td>none; its price's rank factor (step 3)</td><td>new: archetypes</td></tr>
+        <tr><td>Place bonus</td><td>More or less damage by where it stands</td><td>DPS ± x%</td><td>the class's ±10%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="rules">
+    <li class="open"><b>For the designer:</b> is this the right list? Anything to cut or add? Should the shown Power become the same eHP × eDPS worth (one number for a merc, a foe, a squad and a quest's target)?</li>
   </ul>
 </section>
 
