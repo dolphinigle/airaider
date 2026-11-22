@@ -116,7 +116,7 @@ td .tag { margin-top: 4px; }
 <header>
   <span class="eyebrow">airaider v5 · key design document · D-1103 · 2026-11-22</span>
   <h1>Quest Play</h1>
-  <p class="lede">What happens between sending the squad and its return: the fights and the skill checks. The quest's rewards are done. Three steps, in this order: <b>1. the core system</b> (the timer, attacks, battle mods, the enemy principles), <b>2. the content</b> (foe types, the lists of moves, mods and battle mods), <b>3. the presentation</b>, the final phase after the events, so that it looks cool.</p>
+  <p class="lede">What happens between sending the squad and its return: the fights and the skill checks. The quest's rewards are done. Four steps, in this order: <b>1. the core system</b> (the timer, attacks, battle mods, the enemy principles), <b>2. pricing</b> (what each foe, version and mod is worth against the budget), <b>3. the content</b> (foe archetypes, the lists of moves, mods and battle mods), <b>4. the presentation</b>, the final phase after the events, so that it looks cool.</p>
   <div class="legend">
     <span class="tag dec">decided</span> the designer has ruled
     <span class="tag des">designer's idea</span> the designer's direction, not yet a ruling
@@ -126,9 +126,10 @@ td .tag { margin-top: 4px; }
   <nav aria-label="Sections">
     <a href="#scope">Scope and phases</a>
     <a href="#core">1 · Core system</a>
-    <a href="#archetypes">2 · Enemy archetypes</a>
-    <a href="#content">2 · Content lists</a>
-    <a href="#watch">3 · Presentation</a>
+    <a href="#pricing">2 · Pricing</a>
+    <a href="#archetypes">3 · Enemy archetypes</a>
+    <a href="#content">3 · Content lists</a>
+    <a href="#watch">4 · Presentation</a>
     <a href="#art">Foe art</a>
     <a href="#open">Open questions</a>
   </nav>
@@ -159,13 +160,14 @@ td .tag { margin-top: 4px; }
       <span class="k">This document</span>
       <ul>
         <li><b>1. Core system (now):</b> the timer, attacks, battle mods, the enemy principles, the check rules</li>
-        <li><b>2. Content:</b> foe types, the lists of classes, moves, mods, battle mods, check obstacles</li>
-        <li><b>3. Presentation (after the events):</b> effects, sound, corpses, icons, target power, foe art</li>
+        <li><b>2. Pricing:</b> what each foe, version and mod is worth against the enemy budget</li>
+        <li><b>3. Content:</b> foe types, the lists of classes, moves, mods, battle mods, check obstacles</li>
+        <li><b>4. Presentation (after the events):</b> effects, sound, corpses, icons, target power, foe art</li>
       </ul>
     </div>
   </div>
   <ul class="rules">
-    <li class="dec"><b>Order of work:</b> the core system, then the content, for combat and skill checks; then the event design; then the presentation as the final phase of the combat work. <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with Part 2.</li>
+    <li class="dec"><b>Order of work:</b> the core system, then pricing, then the content, for combat and skill checks; then the event design; then the presentation as the final phase of the combat work. <span class="tag pro">Claude's reading</span> The checks' presentation (the roll, the animated obstacle) goes with Part 2.</li>
     <li class="dec"><b>No input once the quest is sent: a key concept to keep.</b> The player acts before it: the squad, its order, its pack. The reason: the next week is generated behind the scenes while the quest plays (the designer: "key concepts to keep: "no input once quest is sent", because we are generating next week behind the scene"; D-0289, D-0305, D-0730).</li>
     <li class="pro"><b>The quest's worth stays as it is.</b> Where a change moves a number, the balance paper re-derives it so the quest's odds and pay hold.</li>
   </ul>
@@ -173,7 +175,7 @@ td .tag { margin-top: 4px; }
 
 <section id="core">
   <div class="sec-head">
-    <span class="eyebrow">2 · Step 1 of 3 · now</span>
+    <span class="eyebrow">Step 1 · now</span>
     <h2>The core system: does it hold up? <span class="tag pro">Claude's assessment</span></h2>
   </div>
   <blockquote>
@@ -290,9 +292,29 @@ td .tag { margin-top: 4px; }
   </ul>
 </section>
 
+<section id="pricing">
+  <div class="sec-head">
+    <span class="eyebrow">Step 2 · after the core, before the content</span>
+    <h2>Pricing <span class="tag dec">designer</span></h2>
+  </div>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"pricing is a step after 91) and before (2), pls add"</span>
+  </blockquote>
+  <p>How much each part of a fight is worth, so the quest's enemy budget buys a fair line whatever it holds. It comes after the core system and before the content, so every archetype and mod is written against a price.</p>
+  <ul class="rules">
+    <li class="pro"><b>A foe's price:</b> its HP × its hit × a factor for its rank, plus its mods' worth. A foe behind a tank lives longer, so it deals more and costs more. HP and hits count together: threat counted only by damage under-prices tanks (the findings).</li>
+    <li class="pro"><b>The playstyle dials are priced,</b> so a tank (HP 2.0, hit 0.5) and a rogue (HP 0.6, hit 1.6) each cost what they are worth beside the other.</li>
+    <li class="pro"><b>The versions are priced:</b> an elite and a boss cost their rarity's mods and their size; a fight with several bosses takes the boss fight's share.</li>
+    <li class="pro"><b>The battle mods are priced by type:</b> a buff to the whole enemy side, a guaranteed archetype, a change of aim, each with its counter item.</li>
+    <li class="pro"><b>The two core changes re-derive here, once:</b> fewer, bigger actions, and Melee without its 20% Tough.</li>
+    <li class="pro"><b>On paper, then built.</b> The balance paper sets the factors from the enemy budget it already has; the odds ring (which simulates the real fight) checks them.</li>
+  </ul>
+</section>
+
 <section id="archetypes">
   <div class="sec-head">
-    <span class="eyebrow">3 · Step 2 · content, first</span>
+    <span class="eyebrow">Step 3 · content, first</span>
     <h2>Enemy archetypes <span class="tag des">designer · 2026-11-22</span></h2>
   </div>
   <blockquote>
@@ -329,7 +351,6 @@ td .tag { margin-top: 4px; }
   </ol>
   <ul class="rules">
     <li class="dec"><b>Why count first.</b> The other way, buying foes until the budget runs out, makes the count swing from fight to fight and leaves budget over. Count first keeps fights at 2 to 4, readable, with Swarm and Single target as clear shapes. The budget already scales foes today.</li>
-    <li class="pro"><b>Each foe's price:</b> its HP × its hit × a factor for its rank (a foe behind a tank lives longer, so it deals more), plus its mods' worth. The balance paper sets the factors. Foe threat counted only by damage under-prices tanks (the findings).</li>
     <li class="pro"><b>The card shows the line</b> (rank 1 Tank, rank 2 Bruiser, rank 3 Caster), so picking the squad means reading it: who can reach rank 3?</li>
   </ul>
   <div class="scroll">
@@ -353,7 +374,7 @@ td .tag { margin-top: 4px; }
 
 <section id="content">
   <div class="sec-head">
-    <span class="eyebrow">4 · Step 2 · content, the rest</span>
+    <span class="eyebrow">Step 3 · content, the rest</span>
     <h2>Content <span class="tag open">next</span></h2>
   </div>
   <p>The lists the core system runs on: what each class, move, mod, family, battle mod and check obstacle is. Listed as built, to review once the core is settled.</p>
@@ -430,14 +451,13 @@ td .tag { margin-top: 4px; }
   <ul class="rules">
     <li class="open"><b>Foe roles:</b> the list (a tank, a back damage dealer …), each role's class and move if foes use the mercs' table, the bosses as souped-up roles, and which roles a family deals.</li>
     <li class="open"><b>Battle mods by type:</b> buffs to the whole enemy side (Ambush), mods that guarantee a role spawns, and mods that change whom foes hit ("the merc with the lowest HP"), each with its counter item.</li>
-    <li class="open"><b>The budget by role and place</b> (Claude): a damage dealer behind a tank is priced above the same foe in front; HP and hits counted together.</li>
     <li class="open"><b>Check obstacles and their rewards:</b> one obstacle a skill (a chest for Lockpicking, an NPC for Negotiation …) and its kind of reward (gold or goods, a recruit ticket …).</li>
     <li class="open"><b>On hold, Claude's earlier proposal:</b> foes as species with one rule each, placed by role, and boss rules with a killable answer (Guardians, Summoner, Totem, Enrage). It adds rules, so it waits after "i dont think you need more mechanics".</li>
   </ul>
 </section>
 
 <div class="part later" id="watch">
-  <span class="eyebrow">Step 3 of 3 · the final phase, after the events</span>
+  <span class="eyebrow">Step 4 · the final phase, after the events</span>
   <h2>Presentation</h2>
   <p class="note">Held here until then. The designer's rulings so far, and the research behind them (E-0385).</p>
 </div>
