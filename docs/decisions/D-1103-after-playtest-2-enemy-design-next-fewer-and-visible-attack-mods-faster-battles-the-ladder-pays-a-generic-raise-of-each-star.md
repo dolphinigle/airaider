@@ -120,6 +120,7 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 96. **Bleed's whiff is 10%.** The designer, verbatim: "bleed budget lower to 10" So Bleed 70 over 3 s counts 0.9 (63), the hit now 37. Then: "also rename bleed to dot instead" So the ability is DoT (damage over time). Foe Archetypes v6.
 97. **An ability that is mostly DoT.** The designer, verbatim: "all abilities still do damage right?" (yes: every ability has a hit) then "there should be a skill that deals little damage and most through dot" So DoT+: a hit of 10 and DoT+ 100 over 3 s (counts 0.9, 90), on the Alchemist. Then: "it has two variations, a normal one and a slow cast one" So also Slow DoT+: twice the cooldown, the light hit and twice the DoT+, 5% more (as Heavy Attack, point 95), on the Witch and the Arcanist. Foe Archetypes v9.
 98. **Area Attack and Cleave each get a slow version.** The designer, verbatim: "area attack should have a normal and slow variant, same with cleave" So Slow Area Attack (52.5 to every merc, 105) on the Evoker and Slow Cleave (84 and 42, 105) on the Heavyweight, each twice the cooldown and the hit and 5% more, as Heavy Attack. Foe Archetypes v10.
+99. **Area DoT.** The designer, verbatim: "add area dot" So Area DoT: every merc a light hit (5) and DoT 50 (half a DoT+) over 3 s, counted × 2 for every merc, the DoT whiffing 10%: 100; on the Witch and the Alchemist. Foe Archetypes v12.
 
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
