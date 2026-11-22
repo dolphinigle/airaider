@@ -680,6 +680,12 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** not on paper yet (worked: 100 HP, 10 a second, 10 s, multiplier 1).
 - **Status:** accepted.
 
+**R93. A squad's combat Effectiveness = (1 + its room relic) × (1 + its ability mods) × (1 + its battle items): in a fight every factor multiplies.** The merc's own by level: the room relic 0 / 0 / 2.5 / 10 / 22.5% at Lv 1 / 6 / 11 / 16 / 21 (the merc's half of R72's anchors, "one in the building, one in the merc"; Lv 11's single 1★ relic halved is Claude's reading); the ability mods +10% each at the count table's mean at the star the star cap needs (1 / 1½ / 2½ / 4 / 5★: 0.5 / 0.95 / 1.95 / 3.41 / 4.1 mods, D-0294, D-0298), one factor 1 + 10% × the count (Claude's reading); together 5 / 9.5 / 22.5 / 47.5 / 72.7%. The battle items by difficulty, not by level: easy 0, medium 10, hard 20, nightmare 30%. Attributes and traits are static, Morale's cap, injuries and a short start only lower: none is a source. An ability gives none (it is on the ability budget, D-0306). The work's sources still add (R17).
+- Designer: "so effectivenses is just relic + mods i think." and "thats good." (D-1103 points 71-72); "battle items is PER difficulty, and DOES NOT SCALE WITH LEVEL." (point 71); "yes it should stay at 10/20/30" (point 78); "its an EXTRA MULTIPLICATIVE MULTPLIER" (point 79); "actually for combat i think the factors above are all multiplicative with each other" (point 80). How an item reaches its share: an unconditional T1 / T2 item a generic share, a T3 / T4 item when it counters the exact mechanic (point 76).
+- **Reads:** R72's anchors; the mod count table by star; the star cap; the difficulty.
+- **Check:** not on paper yet (the combat paper).
+- **Status:** accepted; at each difficulty's own tier: easy 5-9.5%, medium 34.7% (Lv 11), hard 77% (Lv 16), nightmare 124.5% (Lv 21).
+
 ### Notes, not checked
 
 The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda meh you can just clean them up etc" (D-1100 point 18). They are notes, not rules, and nothing checks them:
