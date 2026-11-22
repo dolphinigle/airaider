@@ -45,9 +45,9 @@
 .rs-switch .btn { min-height: 40px; }
 .rs-switch .btn.on { background: var(--ink); color: var(--panel); }
 
-/* the rail */
-.rs-rail { display: grid; gap: var(--s2); position: sticky; top: var(--s2); max-height: calc(100vh - 2 * var(--s4)); overflow-y: auto; padding-right: var(--s1); }
-.k-drawer .rs-rail { position: static; max-height: none; }
+/* the rail: it runs down the page with the tree, no scroll box of its own (a sticky, viewport-tall box started below the top bar,
+   so its scrollbar sat off screen until the page was scrolled down; the designer: "a scrollbar that you have to scroll down to see") */
+.rs-rail { display: grid; gap: var(--s2); align-content: start; }
 .rs-rmap { min-height: 36px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); color: var(--ink); font: 600 var(--t-sm) var(--body); cursor: pointer; text-align: left; padding: 0 var(--s2); }
 .rs-rmap.on { background: var(--ink); color: var(--panel); }
 .rs-rlane { display: grid; gap: 2px; }
