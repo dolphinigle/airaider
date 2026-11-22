@@ -668,7 +668,7 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** not on paper yet.
 - **Status:** accepted.
 
-**R91. Merc damage comes from the ability's skill; merc HP = a multiplier × merc damage a second** (D-1103 point 86: "merc HP just put another multiplier from merc DPS to merc HP. eg 100x" "or 10x"), read before combat Effectiveness: merc HP = the multiplier × base WP × 5 (point 87: "it should be before yes. so in general, enemy hp scales FASTER than merc hp"), so foe HP ÷ merc HP = 1 + combat Effectiveness in a normal fight. The multiplier (10× recommended, healing then 1 : 1) is open.
+**R91. Merc damage comes from the ability's skill; merc HP = a multiplier × merc damage a second** (D-1103 point 86: "merc HP just put another multiplier from merc DPS to merc HP. eg 100x" "or 10x"), read before combat Effectiveness: merc HP = the multiplier × base WP × 5 (point 87: "it should be before yes. so in general, enemy hp scales FASTER than merc hp"), so foe HP ÷ merc HP = 1 + combat Effectiveness in a normal fight. The multiplier is 10× (point 88: "ok"): merc HP = 50 × base WP, 50 / 175 / 300 / 425 / 550 at Lv 1 / 6 / 11 / 16 / 21; R92's healing 1 : 1 in a 10 s fight.
 - Designer: "base DPS should be DERIVED from the skill that the ability is derived from, correct?" (D-1103 point 49); "merc hp i think should be balanced separately" (point 58).
 - **Reads:** the skill's level and attribute.
 - **Check:** not on paper yet.
