@@ -212,7 +212,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <li class="des"><b>The fight's rules stay simple; the work is making it satisfying to watch,</b> as in Limbus Company. That is mainly what the game is missing.</li>
     <li class="des"><b>What the prototype needs is the core concept, not polish.</b> The designer, 2026-11-22, verbatim: "note that we are in still in prototype v5. we want the core concepts done. For example, right now workplace assignemnt etc doesnt feel satisfying, but im not worried, we can make them look very nice and satisfying once we finish the prototype. for battles, we DONT have the core concept done on how to make them satifsying". Workplace assignment has a core concept and only needs polish later. Battles have no idea yet of what makes watching one satisfying. The first job is that idea, one that works even with placeholder art. Effects, shake and sound come after the prototype.</li>
     <li class="des"><b>The key example: a merc's fire attack on a foe weak to fire.</b> Today the stage does not show the hit as effective, so it can't be read, and there is no flame effect. A good matchup must look and feel good when it lands. A bad one (a Resist) should read just as clearly.</li>
-    <li class="dec"><b>Research done (E-0385):</b> twelve games where the player watches the fight, Limbus Company first. Section 5 gives the findings and the core concept proposed from them.</li>
+    <li class="dec"><b>Research done (E-0385):</b> twelve games where the player watches the fight, Limbus Company first (section 5). The designer: no new mechanics, presentation is enough, after Darkest Dungeon.</li>
   </ul>
   <div class="qs">
     <div class="q">
@@ -234,7 +234,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 <section id="concept">
   <div class="sec-head">
     <span class="eyebrow">5 · What the player watches for</span>
-    <h2>The core concept <span class="tag pro">proposal · E-0385</span></h2>
+    <h2>The core concept <span class="tag dec">presentation only · designer</span></h2>
   </div>
   <p><b>What the research found.</b> The fights that are fun to watch with no input share one idea. The fight shows a choice made before it paying off as it happens, and a few big moments stand out against many small ones. Effects and shake make those moments land, but they can't create them. Our fight has the shape of polish already (a held beat) but no structure for it to carry. Every hit is held the same way, so no moment is big.</p>
   <div class="scroll">
@@ -250,16 +250,14 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
       </tbody>
     </table>
   </div>
-  <h3>Three candidates</h3>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim, on the three candidates (Break, clashes, rhythm and words)</cite>
+    <span>"meh all of your suggestions sounds weak. i dont think you need more mechanics. i think presentatinoal is enoguh, eg see darkest dungeon."</span>
+  </blockquote>
   <ul class="rules">
-    <li class="pro"><b>A. Break.</b> Each foe shows its Weak element and a Break bar. Only hits that match fill it, each with a WEAK word and a big reaction. When the bar is full the foe is <b>Broken</b>: the word in large type, its hurt pose held, no attacks for a few seconds, and more damage taken. Every fight gets a shape, chip, chip, BREAK, collapse, and the squad the player sent is visibly why the fight turned. That answers the fire-on-fire-weak example directly.</li>
-    <li class="pro"><b>B. Clashes (Limbus).</b> When a merc and a foe strike at nearly the same moment, both show a power roll over their heads. The loser's blow is cancelled and the winner strikes. It gives the most suspense, but it adds chance the player didn't shape. Riot names outcomes like that as feeling bad.</li>
-    <li class="pro"><b>C. Rhythm and arc (presentation only).</b> Quick small hits, with the hold kept for the few big beats. Before the fight, a forecast word (Favored, Even, Struggling). During it, a word on every hit that a rule touched (WEAK, RESIST, CRIT, DODGE, and each mod by name). At the end, a slow final blow and a result card with each merc's damage and Weak hits. No rule changes.</li>
-    <li class="pro"><b>Claude's pick: A on top of C.</b> C is needed whatever else is chosen, because holding every hit has to go. A is the idea the fight is missing: it turns picking the right squad, the player's only play, into the moment the player watches for. B can wait.</li>
-    <li class="pro"><b>Option: every right answer fills the bar.</b> A mod or item that answers a foe's rule also fills its Break bar: Accurate on an Evasive foe, Warded on a Venomous one, the poison that switches a rule off. Then one picture covers the element, the mods and the pack, and the hit words show which answer did it. Kept simpler, only the Weak element fills it.</li>
-    <li class="pro"><b>The words are nearly free.</b> The engine already tags every hit with the rules that fired (crit, weak, resists, ward, cleave, thorns, each mod's name). The stage only has to show the tag. This is what makes mods visible when they fire.</li>
-    <li class="open"><b>Break moves numbers.</b> A Broken foe taking more damage and skipping attacks makes Weak worth more. The balance paper re-derives it so the quest's odds and worth stay the same.</li>
-  </ul>
+    <li class="dec"><b>No new mechanics: presentation is enough, after Darkest Dungeon.</b> Break, clashes and the rest are dropped. The fight keeps its rules. The work is in how it is shown.</li>
+    <li class="open"><b>What Darkest Dungeon shows that we don't (to study):</b> each skill has its own big illustrated pose, and the two units lunge to the middle large on screen. Every skill has its own effect (blood spray, holy light, fire). Bold words in colour sit over heads (CRIT, DODGE, Bleed, Stun). The sound is heavy, with a sting on a crit. Consequences stay visible: corpses stay in place, Death's Door. We copied its beat (wind-up, strike, hold, push-in) but not these.</li>
+</ul>
 </section>
 
 <section id="checks">
@@ -267,9 +265,13 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <span class="eyebrow">6 · Skill checks</span>
     <h2>Checks <span class="tag open">open · to design together</span></h2>
   </div>
-  <p>Not yet proposed. Starting thoughts, for the conversation:</p>
+  <blockquote>
+    <cite>The designer, 2026-11-22, verbatim</cite>
+    <span>"check should indeed show attribute vs the difficulty, as well as the "roll""</span>
+  </blockquote>
   <ul class="rules">
-    <li class="open"><b>A check as a scene.</b> The merc who takes it steps forward on the stage and works the obstacle (a locked gate, a rope bridge, a guard to talk past), drawn as its own short beat. The roll shows as a bar filling against the target, with the merc's level and attribute visible as the reason.</li>
+    <li class="des"><b>A check shows the merc's number against the check's difficulty, then the roll.</b> The merc steps up, its attribute and skill stand against the difficulty, and the roll plays out on screen to pass or fail. The rule stays the same; only how it is shown changes. This is presentation, as with the fights.</li>
+    <li class="open"><b>A check as a scene.</b> The merc who takes it steps forward on the stage and works the obstacle (a locked gate, a rope bridge, a guard to talk past), drawn as its own short beat.</li>
     <li class="open"><b>Who goes is the player's choice, made before departure.</b> The card already names each check's skill. The squad picker could show each check's odds by merc, so packing a specialist is a visible decision that pays off on the road.</li>
     <li class="open"><b>Outcomes the player can see.</b> Today a pass is gold. A pass could show a found thing on the node (a chest opened, a shortcut that skips a fight's hardest foe). This must keep to D-0305: immediate impact only, nothing carried into a later fight, unless the designer reopens that.</li>
   </ul>
@@ -278,7 +280,7 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
 <section id="foes">
   <div class="sec-head">
     <span class="eyebrow">7 · Who the squad fights</span>
-    <h2>Foes and bosses <span class="tag pro">proposal · D-1103</span></h2>
+    <h2>Foes and bosses <span class="tag pro">proposal · on hold: no new mechanics?</span></h2>
   </div>
   <ul class="rules">
     <li class="pro"><b>A foe is a species: a look plus at most one rule.</b> Eight battle mods move from the quest onto foes: Thorns, Mirrored, Evasive, Ethereal, Vampiric, Venomous and Volatile, and Regenerating as a Mender that heals the pack. A rule works while the foe that carries it lives. Plain foes (no rule) fill out the line. Swarm, Single target and Ambush stay as fight shapes on the card.</li>
@@ -361,7 +363,8 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
     <h2>Open questions <span class="tag open">open</span></h2>
   </div>
   <ul class="rules">
-    <li class="open"><b>The core concept:</b> Break on top of the rhythm and the words (A on C), or another? If Break, does only the Weak element fill the bar, or every right answer?</li>
+    <li class="open"><b>Presentation:</b> what in Darkest Dungeon's fights should ours take first?</li>
+    <li class="open"><b>Do the foe and boss proposals (section 7) go too,</b> as new mechanics?</li>
     <li class="open"><b>Checks:</b> what should a fun check feel like? Section 6 is only a starting point.</li>
     <li class="open"><b>Foes:</b> should the battle mods move onto foes as species with a rule (section 7)?</li>
     <li class="open"><b>Bosses:</b> one boss rule each, from Guardians, Summoner, Totem and Enrage?</li>
