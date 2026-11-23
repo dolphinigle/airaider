@@ -6,24 +6,18 @@
 
 ## In flight
 
-- **Quest play: built for the designer's playthrough (D-1103 points 160-162; E-0387, D-1107, D-1108), on main.** In the game: the 22 enemy types, the archetypes and abilities, R100's generator with the derived length, the checks, the counter mods and their items (the full list: E-0387). Pages: Quest Play v86 (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka), Foe Archetypes v41 (https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7), Enemy Mods v14 (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG); balance.md R93, R100, R101. The real sim with the table's squad and pack: medium and hard 12 / 12 won (about 1.5 downs), nightmare 8 / 12 (losses under Ironclad / Undying, cause not yet on paper), easy 7 / 12 (big hits in a short two-merc fight), week 1's one-merc easy 5 / 6. Presentation is not designed (point 162); no images made.
+- **Quest play: built for the designer's playthrough (D-1103 points 160-162; E-0387, D-1107, D-1108), on main.** The full list: E-0387; the one ability system D-1109; hits in steps D-1111 (E-0392: easy, medium, hard packed 12/12, nightmare packed 10/12). Pages: Quest Play (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka), Foe Archetypes (https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7), Enemy Mods (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG); balance.md R93, R100-R102.
 
-- **Playtest 1 of the loot rework** (D-1100, E-0383): fixed, and the paper redone in [balance.md](design/balance.md). Its open items are in balancer-todo.md.
-
-- **Playtest 2 (D-1101, D-1102; 2026-11-21/22), all merged;** its fixes are in those records. Open: the auto-player's company empties on 2-3 of 6 seeds by week 25 (main too).
+- **Loot playtest 1 and playtest 2** (D-1100 to D-1102): fixed and merged; open items in balancer-todo.md. The auto-player's company still empties on 2-3 of 6 seeds by week 25.
 
 ## Next
 
+- **After the compaction: design places and quest backgrounds (D-1103 point 180; FT-027).** The designer, verbatim: "i think next instead is designing places AND quest bakcgrounds. right now everything uses the same background forest which is definitely placeholder right? we want to fix it."
+  - **Today:** one forest, `v5/public/img/ground.jpg`, behind every run, check and the start screen (`.qground` in web/styles.css). A quest's place is only a word: eight in `engine/text/index.ts` PLACES, hashed per quest, fed to the card and run prompts. The check places (data/checks.ts REWARD_PLACES, HAZARD_PLACES) and the guarded sources (point 177) have no images; the mock (E-0394) used the chest, trap and a captive's sprite.
+  - **Start by proposing, no images yet** (points 157, 159): what a place is (enemy type × terrain, or its own list?), how backgrounds vary along a route (per quest or per node), how check places and guarded sources sit in a scene (props on the background, as in the mock), the art rules (side-view band, ground line ~6% up). Survey real games first, games list first (Darkest Dungeon, Slay the Spire, others).
 - **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
-- **The enemy sheet's third layout (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod):** clean on all five, but the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse); then the other 17 types and the game wiring.
-- **Done:** D-1111, the step waste (E-0392, audited; the 3-fight edge is 4-7% off, cause open).
-- **The designer's order (D-1103 point 164):**
-  1. The designer's quest-difficulty playtest.
-  2. The foe sprites: E-0388 done (21 of 22 in the game; Spirits on its family art; gallery https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw); the second layout's samples (E-0391) wait on the designer.
-  3. The skill checks' images.
-  4. Presentation, last. Its effects are researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS), proven doable; its three questions wait for that phase (point 173).
-
-  The one ability / mod system is built (D-1109); `Quest.family` is removed (D-1110).
+- **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
+- **Effects:** researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); its three questions wait for the presentation (point 173).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 
