@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1112, E-0399 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1113, E-0399 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -19,7 +19,7 @@
     - **Settled:**
       - ten location types (Wilderness, Mountains / Frozen North, Caves / Undercity, Waterside, Wastes, Ruins, Settlement, Stronghold, Sanctum, Otherworld);
       - LOCATION = (location type, enemy type); rooms walked one by one; method B (a code-filled sky); anime film style;
-      - hazards: a share of a fight's budget (Healing, Strengthen, Injure, Weaken); specials Gate, Wound;
+      - hazards: a share of a fight's budget (Healing, Strengthen, Injure, Weaken); specials Gate, Wound (D-1112's star);
       - items can be prizes, capped at 40% of the budget.
     - **The prize list (point 215):** gold, loot box, recruit, captive and Material tickets, goods, a valuable item.
     - **Versions 13-24 (points 216-229):** the 220 LOCATIONS; curio types; a LOCATION's curios (what each holds, 1-4 skills, two states) and 12 rooms (curio types; hosts); brief and checker in `curios/`; one particle system (its page is in the docs map).
