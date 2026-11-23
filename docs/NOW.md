@@ -14,6 +14,8 @@
 
 ## Next
 
+- **The designer's order (D-1103 point 164):** (1) the designer's quest-difficulty playtest (Claude's reminder: memory `quest-difficulty-state`, E-0387, balance.md R100 / R101, section 6 points 5-9); (2) the foe sprites by Batch, after designing with the designer how a sprite looks and what the enemies are (point 159); (3) the skill checks' images; (4) presentation, last. **Also to build: the one ability / mod system (point 165, R102):** the mercs on the new abilities (each class every ability of its four archetypes' pools: Melee 13, Ranged 12, Magic 14, Spirit 15), the 5b mod pool and the passives, one name set, priced on one rule for both sides; the AI names merc abilities only.
+
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 
 - **First: the loot and values rework,** step by step per [design/loot-and-values-plan.md](design/loot-and-values-plan.md).
