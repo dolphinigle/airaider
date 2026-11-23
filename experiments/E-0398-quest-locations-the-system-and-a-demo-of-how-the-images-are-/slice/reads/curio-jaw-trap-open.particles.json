@@ -1,0 +1,15 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [],
+ "dropped": [
+  {
+   "type": "leaves",
+   "x": 0.535,
+   "y": 0.32,
+   "w": 0.15,
+   "h": 0.31,
+   "color": "#7fae3e",
+   "why": "an ambient room effect on a prop"
+  }
+ ]
+}

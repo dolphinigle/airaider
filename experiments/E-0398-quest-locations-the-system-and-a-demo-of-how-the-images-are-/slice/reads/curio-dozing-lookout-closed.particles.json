@@ -1,5 +1,22 @@
 {
  "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
- "sources": [],
+ "sources": [
+  {
+   "type": "sleep",
+   "x": 0.64,
+   "y": 0.33,
+   "w": 0.22,
+   "h": 0.22,
+   "color": "#cfe3ff"
+  },
+  {
+   "type": "breath",
+   "x": 0.6,
+   "y": 0.39,
+   "w": 0.05,
+   "h": 0.05,
+   "color": "#e8f4ff"
+  }
+ ],
  "dropped": []
 }

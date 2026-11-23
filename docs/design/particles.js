@@ -7,7 +7,12 @@
  *      (`<image>.particles.json`: { sources: [{ type, x, y, w, h, color }] }, x/y the centre and w/h the size, all as
  *      fractions of the image) and checked by code (tools/particles-read.mjs);
  *   3. the renderer: Particles.emitters(sources) -> { step(dt, env), draw(ctx, box, env) }, env.dark 0 (noon) .. 1 (night).
- * Plain canvas 2D with additive glow; the shipped renderer (WebGL, bloom: E-0397) takes the same sources and env.
+ * THE TYPE LIST IS THE GAME'S WHOLE LIST (D-1103 point 236): every kind of source any room, curio, sprite or building will show.
+ * When an image needs a kind that is not here, add a type here (one row and one effect); never fork a second list.
+ * THE EFFECTS HERE ARE STAND-INS: plain canvas 2D with additive glow, to judge placement and timing. When the real game is built,
+ * REBUILD THE EFFECTS (how each type looks) at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles,
+ * bloom, trails), but KEEP THE SYSTEM: the type list, the read and its prompt, the saved .particles.json sources and the
+ * emitters(sources) -> step / draw(box, { dark }) interface.
  * Works in a page (window.Particles) and in Node (require).
  */
 (function (root) {
@@ -25,6 +30,23 @@
     mist:      { glow: false, area: true,  color: '#dfe8f0', label: 'Mist',      sources: 'low ground, a gully, water, a bog',                        effect: 'a low band drifting slowly' },
     water:     { glow: false, area: true,  color: '#e8f6ff', label: 'Water',     sources: 'a stream, a pool, a ford, a wet wall',                     effect: 'glints and sparkles on the surface' },
     ash:       { glow: false, area: true,  color: '#b8aca4', label: 'Ash',       sources: 'a burning or burned place',                                effect: 'cinders drifting down' },
+    // point 236: the rest of the game's list (all ten location types, the 22 enemy types, curios, sprites, buildings)
+    lava:      { glow: true,  area: true,  color: '#ff6a1a', label: 'Lava',      sources: 'molten rock, a lava pool or crack, a smelting crucible',   effect: 'a breathing red-orange glow, blobs welling up' },
+    sparks:    { glow: true,  area: false, color: '#cfefff', label: 'Sparks',    sources: 'a broken machine, a lightning rod, a grinding wheel, live runes', effect: 'short bright bursts of sparks' },
+    rays:      { glow: true,  area: true,  color: '#fff1c4', label: 'Rays',      sources: 'light through a window, a roof hole, stained glass, a holy altar', effect: 'slanted beams of light, gently breathing' },
+    frost:     { glow: false, area: true,  color: '#e9f7ff', label: 'Frost',     sources: 'ice, frozen walls, icicles, a frozen lake',                effect: 'cold glints twinkling' },
+    steam:     { glow: false, area: false, color: '#f2f4f6', label: 'Steam',     sources: 'a vent, a hot spring, a kettle, a quenching trough, pipes', effect: 'white puffs rising fast and fading' },
+    petals:    { glow: false, area: true,  color: '#f4a9c8', label: 'Petals',    sources: 'blossoming trees, giant blooms, a fey garden',             effect: 'petals drifting down' },
+    spores:    { glow: false, area: true,  color: '#d7e38a', label: 'Spores',    sources: 'puffballs, rot, a spore cloud, a giant plant',             effect: 'motes drifting slowly upward' },
+    dust:      { glow: false, area: true,  color: '#cdb89a', label: 'Dust',      sources: 'a crumbling wall or ceiling, a sand slope, a dusty road',  effect: 'grit trickling down or blowing across' },
+    drips:     { glow: false, area: false, color: '#bfe3ff', label: 'Drips',     sources: 'a wet cave roof, a sewer pipe, a bleeding wall, slime',    effect: 'drops falling and splashing' },
+    spray:     { glow: false, area: true,  color: '#ffffff', label: 'Spray',     sources: 'a waterfall\'s foot, surf on rocks, a fountain',            effect: 'white droplets thrown up and falling' },
+    bubbles:   { glow: false, area: true,  color: '#c6f0c0', label: 'Bubbles',   sources: 'a bog, a slime pool, a cauldron, an alchemist\'s flask',   effect: 'bubbles rising and popping' },
+    snow:      { glow: false, area: true,  color: '#ffffff', label: 'Snow',      sources: 'snow blown off a ledge, a drift, a snowy roof',            effect: 'flakes blowing off and drifting' },
+    shadow:    { glow: false, area: true,  color: '#2a1838', label: 'Shadow',    sources: 'a cursed or eldritch thing, a rift, a dark altar',         effect: 'dark wisps curling upward' },
+    sleep:     { glow: false, unlit: true, area: false, color: '#f4f6ff', label: 'Sleep',     sources: 'the head of someone asleep: a dozing guard, a sleeping beast', effect: 'Z letters floating up and fading' },
+    breath:    { glow: false, area: false, color: '#ffffff', label: 'Breath',    sources: 'the mouth or nose of a sleeper, or of anyone in the cold', effect: 'a small puff, slow and regular, like breathing' },
+    flock:     { glow: false, area: true,  color: '#1f1f26', label: 'Flock',     sources: 'bats under a roof, crows over a ruin, gulls by the sea',   effect: 'small dark shapes flitting about' },
   };
 
   const READ_PROMPT = (kind) => [
@@ -58,10 +80,10 @@
     const src = (sources || []).filter((s) => TYPES[s.type]).map((s, i) => ({ ...s, color: s.color || TYPES[s.type].color, i, acc: 0 }));
     // area types keep a fixed population of members; point types spawn
     for (const s of src) {
-      const pop = { fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7 }[s.type] || 0;
+      const pop = { fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7, frost: 18, rays: 3, flock: 6, lava: 6 }[s.type] || 0;
       for (let k = 0; k < pop; k++) live.push({ s, x: s.x + (hash(k + s.i * 31) - 0.5) * s.w, y: s.y + (hash(k * 7 + s.i) - 0.5) * s.h, seed: hash(k * 13 + s.i * 3) * 100, age: 0, life: Infinity, fixed: true });
     }
-    const RATE = { flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6 };
+    const RATE = { flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6, sparks: 6, steam: 4, petals: 0.6, spores: 1.2, dust: 8, drips: 2, spray: 14, bubbles: 2, snow: 3, shadow: 2.5, lava: 1, sleep: 0.7, breath: 0.45 };
     function spawn(s) {
       const r = hash(++n), r2 = hash(n * 3.1);
       const p = { s, x: s.x + (r - 0.5) * s.w, y: s.y + (r2 - 0.5) * s.h, age: 0, seed: r * 100 };
@@ -71,6 +93,19 @@
       if (s.type === 'leaves') Object.assign(p, { y: s.y - s.h / 2, vx: 0.03 + (r2 - 0.5) * 0.04, vy: 0.08 + r * 0.05, life: 9, size: 0.8 + r2 * 0.7 });
       if (s.type === 'ash') Object.assign(p, { y: s.y - s.h / 2, vx: 0.01 + (r2 - 0.5) * 0.02, vy: 0.05 + r * 0.04, life: 9, size: 0.6 + r2 * 0.6 });
       if (s.type === 'magic') Object.assign(p, { vx: 0, vy: -0.01, life: 2 + r, size: 0.5 });
+      if (s.type === 'sparks') Object.assign(p, { x: s.x, y: s.y, vx: (r - 0.5) * 0.25, vy: (r2 - 0.8) * 0.2, life: 0.25 + r * 0.25, size: 0.5 });
+      if (s.type === 'steam') Object.assign(p, { y: s.y - s.h * 0.3, vx: (r2 - 0.5) * 0.01, vy: -0.06 - r * 0.03, life: 1.4 + r, size: 1 });
+      if (s.type === 'petals') Object.assign(p, { y: s.y - s.h / 2, vx: 0.02 + (r2 - 0.5) * 0.03, vy: 0.05 + r * 0.03, life: 10, size: 0.7 + r2 * 0.4 });
+      if (s.type === 'spores') Object.assign(p, { vx: (r2 - 0.5) * 0.008, vy: -0.01 - r * 0.01, life: 5 + r * 3, size: 0.5 });
+      if (s.type === 'dust') Object.assign(p, s.w > s.h * 2 ? { vx: 0.06 + r * 0.04, vy: (r2 - 0.5) * 0.01, life: 4, size: 0.4 } : { y: s.y - s.h / 2, vx: (r2 - 0.5) * 0.004, vy: 0.08 + r * 0.06, life: 3, size: 0.35 });
+      if (s.type === 'drips') Object.assign(p, { x: s.x + (r - 0.5) * s.w, y: s.y, vx: 0, vy: 0.25, life: 0.6 + r * 0.3, size: 0.4 });
+      if (s.type === 'spray') Object.assign(p, { y: s.y + s.h * 0.3, vx: (r2 - 0.5) * 0.08, vy: -0.08 - r * 0.08, life: 0.9, size: 0.5, g: 0.25 });
+      if (s.type === 'bubbles') Object.assign(p, { vx: 0, vy: -0.015 - r * 0.01, life: 1.2 + r, size: 0.4 + r2 * 0.5 });
+      if (s.type === 'snow') Object.assign(p, { vx: 0.05 + r2 * 0.04, vy: 0.03 + r * 0.03, life: 6, size: 0.4 + r2 * 0.4 });
+      if (s.type === 'shadow') Object.assign(p, { vx: (r2 - 0.5) * 0.01, vy: -0.025 - r * 0.015, life: 2.5 + r, size: 1 });
+      if (s.type === 'sleep') Object.assign(p, { x: s.x, y: s.y - s.h * 0.4, vx: -0.03, vy: -0.08, life: 2.6, size: 0.8 + r * 0.4 });
+      if (s.type === 'breath') Object.assign(p, { x: s.x, y: s.y, vx: -0.02, vy: -0.006, life: 1.6, size: 1 });
+      if (s.type === 'lava') Object.assign(p, { y: s.y + s.h * 0.2, vx: 0, vy: -0.02, life: 0.8 + r * 0.6, size: 0.6 + r2 * 0.6 });
       if (s.type === 'fungi') Object.assign(p, { vx: (r2 - 0.5) * 0.006, vy: -0.008 - r * 0.006, life: 3 + r * 2, size: 0.4 });
       live.push(p);
     }
@@ -83,6 +118,7 @@
           const p = live[i]; p.age += dt;
           if (p.fixed) continue;
           if (p.s.type === 'leaves') p.vx += Math.sin(t * 2 + p.seed) * 0.0004;
+          if (p.g) p.vy += p.g * dt;
           p.x += (p.vx || 0) * dt; p.y += (p.vy || 0) * dt;
           if (p.age > p.life) live.splice(i, 1);
         }
@@ -97,15 +133,15 @@
         for (const s of src) {
           const T = TYPES[s.type]; if (!T.glow || s.type === 'fungi') continue;
           const flick = s.type === 'flame' ? 0.85 + 0.15 * Math.sin(t * 17 + s.i) * Math.sin(t * 7.3 + s.i * 2) : s.type === 'magic' || s.type === 'fungi' ? 0.75 + 0.25 * Math.sin(t * 1.6 + s.i) : 1;
-          const a = { flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, wisps: 0, fireflies: 0 }[s.type] * flick;
+          const a = ({ flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, lava: (0.45 + 0.55 * dark) * (0.8 + 0.2 * Math.sin(t * 1.1 + s.i)), sparks: 0.15 + 0.4 * dark }[s.type] ?? 0) * flick;
           if (a <= 0.01) continue;
-          const sp = glowSprite(s.color), R = Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5);
+          const sp = glowSprite(s.color), R = Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : T.area ? 0.75 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5);
           ctx.globalAlpha = Math.min(1, a);
           if (sp) ctx.drawImage(sp, X(s.x) - R, Y(s.y) - R, R * 2, R * 2);
         }
         // 2. the particles
         for (const p of live) {
-          const s0 = p.s, k = s0.type, T = TYPES[k], x = X(p.x), y = Y(p.y), s = T.glow ? s0 : { ...s0, color: lit(s0.color, dark) };
+          const s0 = p.s, k = s0.type, T = TYPES[k], x = X(p.x), y = Y(p.y), s = T.glow || T.unlit ? s0 : { ...s0, color: lit(s0.color, dark) }; // unlit: a readable cue (sleep), never dimmed by the hour
           const life = p.life === Infinity ? 1 : 1 - p.age / p.life;
           ctx.globalCompositeOperation = T.glow ? 'lighter' : 'source-over';
           if (k === 'flame') { ctx.globalAlpha = life * 0.9; const sp = glowSprite(s.color), r = U * 0.9 * p.size * (0.5 + life); if (sp) ctx.drawImage(sp, x - r, y - r, r * 2, r * 2); }
@@ -118,6 +154,22 @@
           else if (k === 'ash') { ctx.globalAlpha = Math.min(1, life * 3) * 0.7; ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(x, y, U * 0.5 * p.size, U * 0.5 * p.size); }
           else if (k === 'motes') { const a = (1 - dark) * 0.55 * (0.5 + 0.5 * Math.sin(t * 0.8 + p.seed)); if (a < 0.02) continue; ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); const jx = x + Math.sin(t * 0.3 + p.seed) * U * 1.5, jy = y + Math.cos(t * 0.25 + p.seed) * U * 1.5; ctx.fillRect(jx, jy, U * 0.18, U * 0.18); }
           else if (k === 'mist') { ctx.globalAlpha = 0.12 + 0.06 * dark; const jx = x + Math.sin(t * 0.08 + p.seed) * s.w * box.w * 0.3, r = s.h * box.h * 0.7 + U * 2; ctx.save(); ctx.translate(jx, y); ctx.scale(2.2, 1); const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, rgba(s.color, 0.9)); g.addColorStop(1, rgba(s.color, 0)); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill(); ctx.restore(); }
+          else if (k === 'sparks') { ctx.globalAlpha = life; ctx.strokeStyle = rgba(s.color, 1); ctx.lineWidth = U * 0.35; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - (p.vx || 0) * box.w * 0.12, y - (p.vy || 0) * box.h * 0.12); ctx.stroke(); }
+          else if (k === 'lava') { if (p.fixed) continue; ctx.globalAlpha = life * 0.8; const sp = glowSprite(s.color), r = U * 2 * p.size; if (sp) ctx.drawImage(sp, x - r, y - r, r * 2, r * 2); }
+          else if (k === 'rays') { if (!p.fixed) continue; const a = (0.18 + 0.1 * Math.sin(t * 0.5 + p.seed)) * (0.5 + 0.5 * Math.max(1 - dark, dark * 0.8)); const bx = X(s.x - s.w / 2) + (p.seed % 1) * s.w * box.w, top = Y(s.y - s.h / 2), bot = Y(s.y + s.h / 2), wd = s.w * box.w * 0.18;
+            const gr = ctx.createLinearGradient(0, top, 0, bot); gr.addColorStop(0, rgba(s.color, a)); gr.addColorStop(1, rgba(s.color, 0)); ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(bx, top); ctx.lineTo(bx + wd, top); ctx.lineTo(bx + wd * 2.2, bot); ctx.lineTo(bx + wd * 1.2, bot); ctx.fill(); }
+          else if (k === 'frost') { const b = Math.max(0, Math.sin(t * 1.7 + p.seed * 4)); const a = Math.pow(b, 5) * 0.95; if (a < 0.03) continue; ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(x - U * 1.4, y - U * 0.15, U * 2.8, U * 0.3); ctx.fillRect(x - U * 0.15, y - U * 1.4, U * 0.3, U * 2.8); }
+          else if (k === 'steam' || k === 'shadow') { ctx.globalAlpha = (k === 'steam' ? 0.3 : 0.35) * life; ctx.fillStyle = rgba(s.color, 1); const r = U * (1 + (1 - life) * (k === 'steam' ? 3 : 2)); ctx.beginPath(); ctx.arc(x + (k === 'shadow' ? Math.sin(t * 2 + p.seed) * U : 0), y, r, 0, 7); ctx.fill(); }
+          else if (k === 'petals') { ctx.globalAlpha = Math.min(1, life * 3) * 0.9; ctx.fillStyle = rgba(s.color, 1); ctx.save(); ctx.translate(x + Math.sin(t * 1.3 + p.seed) * U, y); ctx.rotate(t * 2 + p.seed); ctx.beginPath(); ctx.ellipse(0, 0, U * 1.4 * p.size, U * 0.8 * p.size, 0, 0, 7); ctx.fill(); ctx.restore(); }
+          else if (k === 'spores' || k === 'dust' || k === 'snow') { ctx.globalAlpha = Math.min(1, life * 2) * (k === 'dust' ? 0.6 : 0.85); ctx.fillStyle = rgba(s.color, 1); const r = U * (k === 'snow' ? 0.5 : 0.5) * (p.size + 0.5); ctx.beginPath(); ctx.arc(x + (k === 'snow' ? Math.sin(t * 1.5 + p.seed) * U * 0.8 : 0), y, r, 0, 7); ctx.fill(); }
+          else if (k === 'drips') { ctx.globalAlpha = 0.9; ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.ellipse(x, y, U * 0.45, U * 0.8, 0, 0, 7); ctx.fill(); }
+          else if (k === 'spray') { ctx.globalAlpha = life * 0.85; ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.arc(x, y, U * 0.6, 0, 7); ctx.fill(); }
+          else if (k === 'bubbles') { ctx.globalAlpha = life < 0.12 ? life * 6 : 0.75; ctx.strokeStyle = rgba(s.color, 1); ctx.lineWidth = U * 0.3; ctx.beginPath(); ctx.arc(x, y, U * 1.4 * p.size * (life < 0.12 ? 1.6 : 1), 0, 7); ctx.stroke(); }
+          else if (k === 'flock') { const jx = x + Math.sin(t * 0.6 + p.seed) * s.w * box.w * 0.45, jy = y + Math.sin(t * 1.1 + p.seed * 3) * s.h * box.h * 0.35, f = Math.sin(t * 12 + p.seed * 9) * U * 0.5;
+            ctx.globalAlpha = 0.9; ctx.strokeStyle = rgba(s.color, 1); ctx.lineWidth = U * 0.45; ctx.beginPath(); ctx.moveTo(jx - U * 2.4, jy - f * 2.4); ctx.lineTo(jx, jy); ctx.lineTo(jx + U * 2.4, jy - f * 2.4); ctx.stroke(); }
+          else if (k === 'sleep') { const age = 1 - life; ctx.globalAlpha = Math.min(1, life * 2.5) * 0.95; ctx.fillStyle = rgba(s.color, 1); ctx.strokeStyle = 'rgba(30,34,60,.6)'; ctx.lineWidth = U * 0.6;
+            ctx.font = `800 ${Math.round(U * (5 + age * 6) * p.size)}px system-ui, sans-serif`; const zx = x + Math.sin(t * 2 + p.seed) * U * 0.8; ctx.strokeText('z', zx, y); ctx.fillText('z', zx, y); }
+          else if (k === 'breath') { const age = 1 - life; ctx.globalAlpha = 0.45 * life; ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.arc(x, y, U * (0.6 + age * 1.6), 0, 7); ctx.fill(); }
           else if (k === 'water') { const b = Math.max(0, Math.sin(t * 3 + p.seed * 5)); const a = Math.pow(b, 4) * (1 - 0.4 * dark); if (a < 0.03) continue; ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(x - U * 0.8, y - U * 0.1, U * 1.6, U * 0.2); ctx.fillRect(x - U * 0.1, y - U * 0.5, U * 0.2, U * 1); }
         }
         ctx.restore();

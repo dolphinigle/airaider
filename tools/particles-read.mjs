@@ -65,7 +65,7 @@ function check(img, sources) {
   const kept = [], dropped = [];
   const ok0 = sources.filter((s) => {
     const why = !Particles.TYPES[s.type] ? 'unknown type'
-      : /^prop/.test(kind) && ['fireflies', 'leaves', 'motes', 'mist', 'ash'].includes(s.type) ? 'an ambient room effect on a prop' : ![s.x, s.y, s.w, s.h].every((v) => typeof v === 'number' && v >= 0 && v <= 1) ? 'out of the image'
+      : /^prop/.test(kind) && ['fireflies', 'leaves', 'motes', 'mist', 'ash', 'snow', 'petals', 'flock', 'rays'].includes(s.type) ? 'an ambient room effect on a prop' : ![s.x, s.y, s.w, s.h].every((v) => typeof v === 'number' && v >= 0 && v <= 1) ? 'out of the image'
       : s.w * s.h > 0.6 ? 'too large' : !/^#[0-9a-f]{6}$/i.test(s.color || '') ? 'bad colour' : '';
     if (why) dropped.push({ ...s, why });
     return !why;
@@ -74,7 +74,7 @@ function check(img, sources) {
   const st = JSON.parse(execFileSync('python3', ['-I', statsPy, img, JSON.stringify(ok0.map((s) => [s.x, s.y, Math.max(s.w, 0.02), Math.max(s.h, 0.02)]))], { encoding: 'utf8' }));
   ok0.forEach((s, i) => {
     const [lum, mag, warm, sat] = st[i], T = Particles.TYPES[s.type];
-    const fiery = ['flame', 'embers', 'window'].includes(s.type), cool = ['magic', 'fungi'].includes(s.type);
+    const fiery = ['flame', 'embers', 'window', 'lava'].includes(s.type), cool = ['magic', 'fungi'].includes(s.type);
     const why = mag > 0.9 && !T.area ? 'on the empty magenta background'
       : fiery && (warm < 0.45 || lum < 0.55) ? 'no bright warm pixel there'
       : cool && (sat < 0.4 || lum < 0.45) ? 'no bright coloured pixel there' : '';

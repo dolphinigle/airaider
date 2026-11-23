@@ -98,7 +98,7 @@
     "Intimidation"
    ],
    "size": "medium",
-   "opened": "the same wooden crate with a coil of cut rope, the brass signal horn and the spear left by it, nobody there"
+   "opened": "the same muscular guard now awake, sitting against the crate tied up hand and foot with rope, a cloth gag in his mouth, glaring, the horn and spear on the ground beside him"
   },
   {
    "name": "Lightning-struck oak",
@@ -213,20 +213,20 @@
    "opened": "the same felled trunks rolled apart, a clear gap through the middle"
   },
   {
-   "name": "Hidden archer's blind",
+   "name": "Jaw-trap",
    "holds": [
     "wound"
    ],
-   "type": "Lurker",
+   "type": "Trap",
    "form": "object",
-   "look": "a low hide of woven branches and brush on the ground, the dark shape of an archer drawing a bow through a gap",
+   "look": "a big rusted iron jaw-trap lying open on a small patch of fallen leaves, its jagged teeth up, a short chain staked to the ground",
    "skills": [
-    "Ranged",
+    "Roguery",
     "Survival",
-    "Magic"
+    "Nature"
    ],
-   "size": "medium",
-   "opened": "the same hide of woven branches torn open and empty, a dropped bow inside"
+   "size": "small",
+   "opened": "the same rusted jaw-trap snapped shut on a thick stick, harmless, its chain still staked down"
   }
  ],
  "rooms": [
@@ -239,7 +239,7 @@
     "Storage",
     "Vermin",
     "Barrier",
-    "Lurker"
+    "Trap"
    ],
    "hosts": [
     "curio",
@@ -266,7 +266,7 @@
     "Capture",
     "Arms cache",
     "Vermin",
-    "Lurker"
+    "Trap"
    ],
    "hosts": [
     "curio",
@@ -347,7 +347,7 @@
    "look": "the walking ground is a narrow dirt path; behind it and at the sides dense thorny scrub, low branches arching overhead",
    "curioTypes": [
     "Vermin",
-    "Lurker",
+    "Trap",
     "Lucky find"
    ],
    "hosts": [

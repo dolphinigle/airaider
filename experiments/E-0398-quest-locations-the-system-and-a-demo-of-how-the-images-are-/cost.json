@@ -1697,5 +1697,47 @@
    "total_tokens": 1603
   },
   "cost": 0.02525
+ },
+ {
+  "at": "2026-11-23T19:45:53.100Z",
+  "round": "slice",
+  "tag": "slice/raw-c/sheet-dozing-lookout.png",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 988,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 476
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1616
+  },
+  "cost": 0.02532
+ },
+ {
+  "at": "2026-11-23T19:48:41.702Z",
+  "round": "slice",
+  "tag": "slice/raw-c/sheet-jaw-trap.png",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 964,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 452
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1592
+  },
+  "cost": 0.0252
  }
 ]

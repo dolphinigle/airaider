@@ -63,18 +63,19 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     <li><b>Built once, used everywhere</b> (point 229): rooms, curio images in both states (point 231), merc sprites, later building images. The frame anchors (point 194) and the battle VFX (E-0397) are part of it.</li>
     <li><b>Images are not designed around particles</b> (point 229): a prompt describes the thing as it is, and the particles are added after, from the image, wherever it has a source. Many images have none.</li>
     <li><b>Three parts, one source file</b> (<code>docs/design/particles.js</code>): the <b>types</b> (each one code effect), the <b>read</b> (what Haiku is asked, and the code checks) and the <b>renderer</b>.</li>
-    <li class="pro"><b>The renderer here is plain canvas 2D with additive glow.</b> The shipped one is E-0397's WebGL with bloom, fed the same sources and the same darkness. <span class="tag pro">Claude's</span></li>
+    <li><b>The type list is the game's whole list</b> (point 236): every kind of source any room, curio, sprite or building will show. When an image needs a kind that isn't here, a type is added here, one row and one effect; there is never a second list.</li>
+    <li><b>The effects on this page are stand-ins</b> (point 236): plain canvas 2D with additive glow, to judge placement and timing. <b>When the real game is built, the effects are rebuilt</b> at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles, bloom, trails). <b>The system is kept:</b> the type list, the read and its prompt, the saved <code>.particles.json</code> sources, and the emitters interface.</li>
   </ul>
 </section>
 
 <section>
-  <div class="sec-head"><h2>The thirteen types, live</h2></div>
+  <div class="sec-head"><h2>The types, live</h2></div>
   <div class="tools">
     <label>Hour <input type="range" id="dark" min="0" max="100" value="70"></label> <span id="dark-v" class="note"></span>
   </div>
   <div class="grid" id="tiles"></div>
   <div class="scroll"><table><thead><tr><th>Type</th><th>Glows</th><th>Kind</th><th>Its sources</th><th>The effect</th></tr></thead><tbody id="types"></tbody></table></div>
-  <p class="note">The darkness runs from 0 at noon to 1 at night. Flames and glows strengthen with it, fireflies and wisps come out with it, and motes in a light shaft fade out with it. A point source spawns particles at its spot (a torch). An area source fills its box (fireflies over the reeds).</p>
+  <p class="note">The darkness runs from 0 at noon to 1 at night. Flames and glows strengthen with it, fireflies and wisps come out with it, and motes in a light shaft fade out with it. A point source spawns particles at its spot (a torch). An area source fills its box (fireflies over the reeds). Each tile draws its source as a plain shape at most; the real images give the scene.</p>
 </section>
 
 <section>
@@ -124,6 +125,11 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     magic: [{ x: .5, y: .5, w: .05, h: .08 }], fungi: [{ x: .5, y: .72, w: .4, h: .08 }], wisps: [{ x: .5, y: .45, w: .7, h: .4 }],
     fireflies: [{ x: .5, y: .62, w: .8, h: .25 }], smoke: [{ x: .5, y: .55, w: .06, h: .06 }], leaves: [{ x: .5, y: .2, w: .9, h: .2 }],
     motes: [{ x: .5, y: .45, w: .25, h: .6 }], mist: [{ x: .5, y: .75, w: .9, h: .12 }], water: [{ x: .5, y: .82, w: .8, h: .1 }], ash: [{ x: .5, y: .2, w: .9, h: .2 }],
+    lava: [{ x: .5, y: .8, w: .6, h: .1 }], sparks: [{ x: .5, y: .5, w: .03, h: .03 }], rays: [{ x: .45, y: .4, w: .5, h: .7 }], frost: [{ x: .5, y: .6, w: .8, h: .4 }],
+    steam: [{ x: .5, y: .65, w: .06, h: .05 }], petals: [{ x: .5, y: .2, w: .9, h: .2 }], spores: [{ x: .5, y: .7, w: .6, h: .2 }], dust: [{ x: .5, y: .2, w: .1, h: .05 }],
+    drips: [{ x: .5, y: .12, w: .3, h: .02 }], spray: [{ x: .5, y: .72, w: .3, h: .08 }], bubbles: [{ x: .5, y: .8, w: .5, h: .08 }], snow: [{ x: .3, y: .25, w: .5, h: .15 }],
+    shadow: [{ x: .5, y: .65, w: .3, h: .1 }], flock: [{ x: .5, y: .35, w: .8, h: .35 }],
+    sleep: [{ x: .5, y: .5, w: .05, h: .05 }], breath: [{ x: .45, y: .55, w: .03, h: .03 }],
   };
   const grid = document.getElementById('tiles'), scenes = [];
   for (const k of Object.keys(T)) {
