@@ -199,3 +199,5 @@ B3 (E-0145, E-0146; who-left log in `experiments/E-0144-…/diag-bench2.ts`): di
 ## Easy quests: risky for non-combat mercs; good mercs more rewarding (designer, 2026-11-20)
 
 The designer, verbatim: "add todo: balancing easy quests so it should still be risky if you are sending non combat mercs, and to figure out way to make sending good mercs a bit more rewarding." For the combat balance step (balance.md section 0 item 6): an easy quest's odds should still punish a squad of non-fighters, and a stronger squad should earn more than the same quest's pay (a reward that grows with the squad's quality, inside the quest budget).
+
+- **From NOW (2026-11-23, the loot rework playtest 1, D-1100 / E-0383):** War Room tier 2 bought in T1 gives medium cards whose boxes run 12-16%; late nightmare Skill XP 4.5-5★ at Lv 20-21 (the designer to judge in play); the week preview does not foresee the ladder's goods.
