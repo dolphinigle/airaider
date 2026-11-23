@@ -80,6 +80,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 <section>
   <div class="sec-head"><h2>The read: once per image <span class="tag">decided</span></h2></div>
   <ul class="rules">
+    <li><b>Always a cheap model</b> (point 233): Haiku now, about $0.0037 a read at API rates (measured); in the shipped game, the provider's cheapest vision model. Never the model that writes the quest texts, never a premium one.</li>
     <li><b>Who:</b> Haiku, through the Claude CLI on the subscription (<code>node tools/particles-read.mjs &lt;kind&gt; &lt;image&gt;…</code>). It runs once, at import, and never while the game plays.</li>
     <li><b>How:</b> the image gets a labelled grid (lines every tenth, numbered 0-10, E-0396's method for reading points), and Haiku answers with JSON.</li>
     <li><b>The answer is saved beside the image</b> as <code>&lt;image&gt;.particles.json</code>: <code>{ sources: [{ type, x, y, w, h, color }] }</code>. x and y are the centre, w and h the size, all as fractions of the image.</li>
@@ -113,7 +114,9 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 <script>/* The central particle system (D-1103 points 228-229, 231): built once, used by every image the game shows
  * (rooms, curios, merc sprites, later buildings). Three parts:
  *   1. TYPES: the particle types, each one code effect (glowing or not, a point or an area);
- *   2. READ_PROMPT: what the cheap vision model (Haiku) is asked, once per image; its answer is saved with the image
+ *   2. READ_PROMPT: what the cheap vision model (Haiku) is asked, once per image. ALWAYS A CHEAP MODEL (D-1103 point 233): Haiku now
+ *      ($0.0037 a read at API rates, measured), the provider's cheapest vision model in the shipped game; never the model that writes
+ *      quest texts or any premium one; its answer is saved with the image
  *      (`<image>.particles.json`: { sources: [{ type, x, y, w, h, color }] }, x/y the centre and w/h the size, all as
  *      fractions of the image) and checked by code (tools/particles-read.mjs);
  *   3. the renderer: Particles.emitters(sources) -> { step(dt, env), draw(ctx, box, env) }, env.dark 0 (noon) .. 1 (night).

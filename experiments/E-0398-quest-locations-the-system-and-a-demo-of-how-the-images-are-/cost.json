@@ -1501,5 +1501,180 @@
    "total_tokens": 751
   },
   "cost": 0.01131
+ },
+ {
+  "at": "2026-11-23T19:27:56.157Z",
+  "round": "slice",
+  "tag": "slice/raw-b/sheet-fouled-water-trough.png",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 357,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 357
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 985
+  },
+  "cost": 0.02063
+ },
+ {
+  "at": "2026-11-23T19:30:07.150Z",
+  "round": "slice",
+  "tag": "sheet-hollow-tree-drop",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 997,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 485
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  "cost": 0.02536
+ },
+ {
+  "at": "2026-11-23T19:30:09.206Z",
+  "round": "slice",
+  "tag": "sheet-bandit-about-to-quit",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 993,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 481
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1621
+  },
+  "cost": 0.02534
+ },
+ {
+  "at": "2026-11-23T19:30:09.349Z",
+  "round": "slice",
+  "tag": "sheet-toll-box",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 980,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 468
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1608
+  },
+  "cost": 0.02528
+ },
+ {
+  "at": "2026-11-23T19:30:13.384Z",
+  "round": "slice",
+  "tag": "sheet-lightning-struck-oak",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 991,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 479
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1619
+  },
+  "cost": 0.02533
+ },
+ {
+  "at": "2026-11-23T19:30:31.791Z",
+  "round": "slice",
+  "tag": "sheet-charcoal-burner-s-fire",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 985,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 473
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1613
+  },
+  "cost": 0.0253
+ },
+ {
+  "at": "2026-11-23T19:30:33.189Z",
+  "round": "slice",
+  "tag": "sheet-robbers-arms-cache",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 981,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 469
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1609
+  },
+  "cost": 0.02528
+ },
+ {
+  "at": "2026-11-23T19:30:35.723Z",
+  "round": "slice",
+  "tag": "sheet-felled-tree-barricade",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 983,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 471
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1611
+  },
+  "cost": 0.02529
  }
 ]

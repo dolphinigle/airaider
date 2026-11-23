@@ -11,6 +11,7 @@ const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', RUN_CAP = 1.2;
 const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
 const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
 const LOCF = path.join(here, 'curios/out/wilderness/bandits.json');
+const STYLE_PNG = path.join(here, '../E-0393-enemy-sprite-sheets-third-layout-narrow-corpse-pile-battle-c/style-ref.png'); // the sprites' style (point 233)
 const loc = JSON.parse(fs.readFileSync(LOCF, 'utf8'));
 const inp = JSON.parse(fs.readFileSync(path.join(here, 'curios/input.json'), 'utf8'))[loc.locationType].find((x) => x.enemy === loc.enemy);
 const dir = path.join(here, process.env.OUT || 'slice/raw-b'); fs.mkdirSync(dir, { recursive: true }); // round B: text-only rooms, transparent curio sheets
@@ -29,7 +30,8 @@ async function draw(id, prompt, size, inputPng) {
   if (inputPng) {
     const fd = new FormData();
     fd.append('model', MODEL); fd.append('prompt', prompt); fd.append('size', size); fd.append('quality', Q);
-    fd.append('image[]', new Blob([fs.readFileSync(inputPng)], { type: 'image/png' }), 'room1.png');
+    fd.append('image[]', new Blob([fs.readFileSync(inputPng)], { type: 'image/png' }), 'ref.png');
+    if (size === '1536x1536') { fd.append('background', 'transparent'); fd.append('output_format', 'png'); }
     r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
   } else {
     r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
@@ -55,6 +57,6 @@ if (what === 'curios') {
   const cs = loc.curios, pairs = [];
   for (let i = 0; i < cs.length; i += 2) pairs.push([cs[i], cs[i + 1] || cs[0]]);
   fs.writeFileSync(path.join(dir, 'sheets.json'), JSON.stringify(pairs.map(([a, b]) => ({ id: 'sheet-' + slug(a.name), top: a.name, bottom: b.name })), null, 1));
-  await pool(pairs.map(([a, b]) => () => draw('sheet-' + slug(a.name), curioSheetPrompt(a, b), '1536x1536')));
+  await pool(pairs.map(([a, b]) => () => draw('sheet-' + slug(a.name), curioSheetPrompt(a, b), '1536x1536', STYLE_PNG)));
 }
 console.log('this run $' + runSpent.toFixed(4));

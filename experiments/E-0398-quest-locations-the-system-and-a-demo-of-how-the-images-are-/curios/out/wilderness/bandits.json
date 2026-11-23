@@ -181,20 +181,20 @@
    "opened": "the same tarp thrown right back, the pile thinned out, a few bolts scattered beside it"
   },
   {
-   "name": "Fouled stream",
+   "name": "Fouled water trough",
    "holds": [
     "weaken"
    ],
    "type": "Sickness",
-   "form": "ground",
-   "look": "a strip of brown, scummy stream water across the ground, animal bones and offal on its bank",
+   "form": "object",
+   "look": "a long wooden water trough full of brown, scummy water, flies over it, animal bones and offal heaped beside it",
    "skills": [
     "Nature",
     "Alchemy",
     "Doctor"
    ],
-   "size": "large",
-   "opened": "the same strip of stream with the offal and bones cleared away, the water running clearer"
+   "size": "medium",
+   "opened": "the same wooden trough tipped on its side and emptied, the bones and offal cleared away"
   },
   {
    "name": "Felled-tree barricade",

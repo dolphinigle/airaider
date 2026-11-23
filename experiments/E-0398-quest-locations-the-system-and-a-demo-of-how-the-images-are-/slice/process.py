@@ -7,6 +7,7 @@ from PIL import Image
 import numpy as np
 # round B: text-only rooms, transparent curio sheets
 E = sys.argv[1]; R = os.path.join(E, 'slice', 'raw-b'); C = os.path.join(E, 'slice', 'cut'); os.makedirs(C, exist_ok=True)
+RS = os.path.join(E, 'slice', sys.argv[2] if len(sys.argv) > 2 else 'raw-b')  # the curio sheets' round (raw-c: the sprites' style, point 233)
 slug = lambda s: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', s.lower()))
 
 def key(im):
@@ -25,9 +26,10 @@ def key(im):
 report = {'curios': {}, 'rooms': {}}
 loc = json.load(open(os.path.join(E, 'curios', 'out', 'wilderness', 'bandits.json')))
 by = {c['name']: c for c in loc['curios']}
-for sh in json.load(open(os.path.join(R, 'sheets.json'))):
-    im = Image.open(os.path.join(R, sh['id'] + '.png')).convert('RGBA'); W, H = im.size
+for sh in json.load(open(os.path.join(RS, 'sheets.json'))):
+    im = Image.open(os.path.join(RS, sh['id'] + '.png')).convert('RGBA'); W, H = im.size
     for row, name in [(0, sh['top']), (1, sh['bottom'])]:
+        if not name: continue  # an empty row (a one-curio sheet, or a curio replaced, point 233)
         cells = []
         for col in (0, 1):
             q = im.crop((col * W // 2, row * H // 2, (col + 1) * W // 2, (row + 1) * H // 2))

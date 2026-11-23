@@ -3,22 +3,22 @@
  "sources": [
   {
    "type": "smoke",
-   "x": 0.76,
-   "y": 0.74,
-   "w": 0.08,
-   "h": 0.12,
-   "color": "#9a9a9a"
+   "x": 0.75,
+   "y": 0.64,
+   "w": 0.06,
+   "h": 0.16,
+   "color": "#6e6e6e"
   }
  ],
  "dropped": [
   {
-   "type": "embers",
-   "x": 0.73,
-   "y": 0.815,
-   "w": 0.14,
-   "h": 0.07,
-   "color": "#ff7a2e",
-   "why": "no bright warm pixel there"
+   "type": "ash",
+   "x": 0.74,
+   "y": 0.8,
+   "w": 0.28,
+   "h": 0.21,
+   "color": "#d8d4cc",
+   "why": "an ambient room effect on a prop"
   }
  ]
 }

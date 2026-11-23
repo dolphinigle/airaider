@@ -7,7 +7,8 @@ const KEYS = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'ite
 const PRIZES = KEYS.slice(0, 7), HAZARDS = KEYS.slice(7);
 const SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit', 'Nature', 'Athletics', 'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Artistry', 'Negotiation',
   'Leadership', 'Intimidation', 'Lore', 'Smithing', 'Roguery', 'Animal Handling', 'Doctor', 'Alchemy', 'Survival'];
-const FORMS = ['object', 'person', 'ground'], HOSTS = ['curio', 'fight', 'boss'];
+const FORMS = ['object', 'person'], // no ground curios (point 233)
+      HOSTS = ['curio', 'fight', 'boss'];
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const dir = process.argv[2];

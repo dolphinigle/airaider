@@ -27,14 +27,16 @@ export function roomPrompt(loc, room, first, signs, line, i = 0) {
 }
 
 // a curio sheet (point 231): four quadrants, a row a curio, unopened then opened; cut out on magenta; placed by the game on a room's walking ground
+// the curios take the sprites' art style (point 233), the mercs' style strip (E-0393 style-ref.png) as the input image, not the rooms' painting
+const CURIO_STYLE = 'Art style: props for a Japanese anime mobile gacha game, drawn to match the game\'s character sprites: clean anime art with crisp lineart, cel shading in flat colour areas with one soft shadow tone, bright clear colours. The input image shows four of the game\'s hero sprites, a style reference only: match their line, shading and colouring; the picture shows only the props described below.';
 const SIZE_WORD = { small: 'a small thing, knee to waist high', medium: 'about a person\'s size', large: 'large, a little taller and wider than a person' };
 export function curioSheetPrompt(a, b) {
   const row = (c, which) => `${which} row, ${c.name.toLowerCase()} (${SIZE_WORD[c.size]}): the left cell shows ${c.look}; the right cell shows ${c.opened}.`;
   return [
-    STYLE.replace('background,', 'prop, to stand in its painted backgrounds,'), PALETTE.replace('the whole place', 'these props'),
+    CURIO_STYLE, PALETTE.replace('the whole place', 'these props'),
     'This picture is a sheet of four separate cut-out game props in a 2 × 2 grid: each cell is one quarter of the picture, and wide empty gaps lie between the cells. The background is fully transparent: no floor, no ground band, no scenery, no sky, no glow or vignette, only a small soft shadow right under each prop.',
     row(a, 'The top'), row(b, 'The bottom'),
-    'Each prop is seen side-on at standing height, as it will stand on the ground of a side-on game stage: whole, centred in its cell, its base on the lower part of the cell, never touching the cell\'s edges. The two cells of a row are the same prop at the same size, position and view; only its state changes. No text, no labels, no frames or grid lines. Lit by plain, even daylight. Any person shown is an adult, kept unspecific: face hidden by a hood, hair or shadow.',
+    'Each prop is seen side-on at standing height, as it will stand on the ground of a side-on game stage: whole, centred in its cell, its base on the lower part of the cell, never touching the cell\'s edges. The two cells of a row are the same prop at the same size, position and view; only its state changes. No text, no labels, no frames or grid lines. Lit by plain, even daylight. Any person shown is an adult, kept unspecific (face hidden by a hood, hair or shadow) and attractive in the game\'s way: a man is a broad-shouldered, muscular hunk, a woman curvy and fit; tasteful and non-explicit.',
   ].join(' ');
 }
 

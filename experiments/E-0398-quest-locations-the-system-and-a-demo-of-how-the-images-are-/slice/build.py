@@ -24,7 +24,7 @@ A = json.loads(subprocess.run(['node', '-e', 'const fs=require("fs");const A=new
     os.path.join(E, 'assets.js')], capture_output=True, text=True, check=True).stdout)
 log = json.load(open(os.path.join(E, 'cost.json')))
 sl = [e for e in log if e.get('round') == 'slice']
-cost = f"{len(sl)} images drawn for the slice (round A and B, the trials and the retry), ${sum(e['cost'] for e in sl):.2f} in all, direct (a trial)."
+cost = f"{len(sl)} images drawn for the slice (rounds A to C, the trials and the retries), ${sum(e['cost'] for e in sl):.2f} in all, direct (a trial)."
 # the designer (E-0398 v26): the wolfkin two-hander replaces the demo's Brann; his game frames, halved to the demo's 320 x 256 cell
 WK = os.path.join(E, '..', '..', 'v5', 'public', 'img', 'units', 'wolfkin-man')
 for fr in ('idle', 'walk', 'walk-b', 'attack', 'celebrate'):

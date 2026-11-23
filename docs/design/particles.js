@@ -1,7 +1,9 @@
 /* The central particle system (D-1103 points 228-229, 231): built once, used by every image the game shows
  * (rooms, curios, merc sprites, later buildings). Three parts:
  *   1. TYPES: the particle types, each one code effect (glowing or not, a point or an area);
- *   2. READ_PROMPT: what the cheap vision model (Haiku) is asked, once per image; its answer is saved with the image
+ *   2. READ_PROMPT: what the cheap vision model (Haiku) is asked, once per image. ALWAYS A CHEAP MODEL (D-1103 point 233): Haiku now
+ *      ($0.0037 a read at API rates, measured), the provider's cheapest vision model in the shipped game; never the model that writes
+ *      quest texts or any premium one; its answer is saved with the image
  *      (`<image>.particles.json`: { sources: [{ type, x, y, w, h, color }] }, x/y the centre and w/h the size, all as
  *      fractions of the image) and checked by code (tools/particles-read.mjs);
  *   3. the renderer: Particles.emitters(sources) -> { step(dt, env), draw(ctx, box, env) }, env.dark 0 (noon) .. 1 (night).

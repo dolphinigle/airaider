@@ -1,6 +1,7 @@
 // The central particle system's vision read (D-1103 points 228-229, 231; docs/design/particles.js):
 // once per image, a cheap vision model (Haiku, through the Claude CLI on the subscription) lists the image's particle sources;
 // code checks them, and the answer is saved beside the image as <image>.particles.json. No AI runs while the game plays.
+// Always a CHEAP model (D-1103 point 233): Haiku here; in the shipped game the provider's cheapest vision model, never the quest-text model.
 //   node tools/particles-read.mjs <kind> <image.png>...     kind: "room background" | "prop on a magenta background" | "character sprite"
 // An image that already has its .particles.json is skipped. Runs two reads at a time (machine limits).
 import fs from 'node:fs';
@@ -63,7 +64,8 @@ const statsPy = path.join(work, 'stats.py'); fs.writeFileSync(statsPy, STATS);
 function check(img, sources) {
   const kept = [], dropped = [];
   const ok0 = sources.filter((s) => {
-    const why = !Particles.TYPES[s.type] ? 'unknown type' : ![s.x, s.y, s.w, s.h].every((v) => typeof v === 'number' && v >= 0 && v <= 1) ? 'out of the image'
+    const why = !Particles.TYPES[s.type] ? 'unknown type'
+      : /^prop/.test(kind) && ['fireflies', 'leaves', 'motes', 'mist', 'ash'].includes(s.type) ? 'an ambient room effect on a prop' : ![s.x, s.y, s.w, s.h].every((v) => typeof v === 'number' && v >= 0 && v <= 1) ? 'out of the image'
       : s.w * s.h > 0.6 ? 'too large' : !/^#[0-9a-f]{6}$/i.test(s.color || '') ? 'bad colour' : '';
     if (why) dropped.push({ ...s, why });
     return !why;
