@@ -8,7 +8,7 @@
 
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
-import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
+import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
 import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
@@ -51,9 +51,9 @@ function Peek({ m }: { m: Merc }) {
   return (
     <span className="ro-peek" aria-hidden="true">
       <span className="ro-prow">
-        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, skillAttrText(b.skill), styleText(m)]} />)}
+        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${ABILITY_WORDS[b.ability] ?? ''}`, skillAttrText(b.skill), styleText(m)]} />)}
         {!m.battle.length && m.improvised && <Chip size="sm" icon={<SkillIcon skill={bestSkill(m)} />} n={trainedLevel(m, bestSkill(m))} text="improvised"
-          tip={[`${m.improvised.skill}: ${m.improvised.name}`, `${MOVES[m.improvised.move]?.rule ?? ''}`, `Improvised with ${bestSkill(m)}: ${improvisedText()}`]} />}
+          tip={[`${m.improvised.skill}: ${m.improvised.name}`, `${ABILITY_WORDS[m.improvised.ability] ?? ''}`, `Improvised with ${bestSkill(m)}: ${improvisedText()}`]} />}
       </span>
       <span className="ro-prow">
         {bestWork(m).map(k => {

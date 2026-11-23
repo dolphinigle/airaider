@@ -175,9 +175,16 @@ export const SKINNED: Partial<Record<BattleMod, DamageType>> = { 'Iron-skinned':
 export const STARRED_MODS = ['Resist'] as const;
 export type StarredMod = (typeof STARRED_MODS)[number];
 
-/** D-0294 (D-0556 version 3: Leech deleted): the mods on a fighter's one attack. 'to X' conversions are written `{ mod: 'to', type }`. */
-export const ABILITY_MODS = ['Potent', 'Keen', 'Quick', 'Heavy', 'Charging', 'Slow Start', 'Guarded', 'Evasive', 'Cleaving', 'Focused', 'Accurate', 'Warded', 'Wounding', 'Slayer'] as const;
-export type AbilityModName = (typeof ABILITY_MODS)[number];
+/**
+ * Foe Archetypes 5b (R102, D-1109): the ability mods, one pool for foes and mercs, each worth about +10% (their numbers P.foes.abilityMods).
+ * Element is written `{ mod: 'to', type }` (today's conversion). The passive mods (mercs only, points 109, 120) give +1 to an attribute
+ * and take a mod slot, at most one a merc. Charging, Focused, Evasive, Accurate, Cleaving, Warded, Wounding and Slayer are deleted.
+ */
+export const ABILITY_MODS = ['Potent', 'Keen', 'Quick', 'Heavy', 'Guarded', 'Leeching', 'Poisonous', 'Stunning', 'Weakening', 'Strengthening', 'Berserking', 'Executioner', 'Slow Start', 'Lumbering'] as const;
+export const PASSIVE_MODS = { Strong: 'STR', Dexterous: 'DEX', Clever: 'INT', Charming: 'CHA', Hardy: 'CON' } as const satisfies Record<string, Attr>;
+export type PassiveModName = keyof typeof PASSIVE_MODS;
+export type AbilityModName = (typeof ABILITY_MODS)[number] | PassiveModName;
+export const isPassive = (mod: string): mod is PassiveModName => mod in PASSIVE_MODS;
 
 /** D-0561 item 5: a damage type as the player reads it (Chaos is shown as Dark everywhere; the label only). D-0633: no type ('' , a foe's hit) prints nothing. */
 export const typeLabel = (t: DamageType | null | undefined): string => (t === 'Chaos' ? 'Dark' : t ?? '');
@@ -185,39 +192,35 @@ export const typeLabel = (t: DamageType | null | undefined): string => (t === 'C
 export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const satisfies readonly DamageType[];
 
 /**
- * D-0556 item 13a, version 4: the 18 moves, each class with its own pool (plain names; the AI renames them in game; D-0631: a merc
- * with no combat skill is dealt one too, improvised). A move is its class's rule with one twist; its numbers are P.fight.moves (the toy's
- * docs/mocks/combat-overhaul/core.js STYLES), the class's P.fight.classes. `rule` is the twist in plain words for both UIs and the AI.
+ * R102, D-1109: each ability in plain words, no numbers (both UIs and the fight call; the generic name is FOE_ABILITIES' and the AI names a
+ * merc's own). Written from the user's side: "foe" the other side, "ally" its own.
  */
-export const MOVES: Record<string, { cls: BattleSkill; name: string; rule: string }> = {
-  'guarded-strike': { cls: 'Melee', name: 'Guarded Strike', rule: 'takes less damage (40% less)' },
-  'cleaving-strike': { cls: 'Melee', name: 'Cleaving Strike', rule: 'the swing also hits the next foe for half' },
-  'quick-strikes': { cls: 'Melee', name: 'Quick Strikes', rule: 'twice as fast, half the hit' },
-  'counter-strike': { cls: 'Melee', name: 'Counter Strike', rule: 'strikes back when it is hit' },
-  'furious-strike': { cls: 'Melee', name: 'Furious Strike', rule: 'hits harder the more hurt it is' },
-  'quick-shots': { cls: 'Ranged', name: 'Quick Shots', rule: 'fast, small shots' },
-  'heavy-shot': { cls: 'Ranged', name: 'Heavy Shot', rule: 'slow, heavy shots' },
-  'double-shot': { cls: 'Ranged', name: 'Double Shot', rule: 'hits the front two foes' },
-  'finishing-shot': { cls: 'Ranged', name: 'Finishing Shot', rule: 'picks off the weakest foe' },
-  'staggering-shot': { cls: 'Ranged', name: 'Staggering Shot', rule: "knocks the target's attack bar back" },
-  blast: { cls: 'Magic', name: 'Blast', rule: 'the biggest blast' },
-  'staggering-blast': { cls: 'Magic', name: 'Staggering Blast', rule: "knocks every foe's attack bar back" },
-  'quick-blasts': { cls: 'Magic', name: 'Quick Blasts', rule: 'half the blast, twice as often' },
-  'withering-blast': { cls: 'Magic', name: 'Withering Blast', rule: 'foes it hits cannot heal for a while (6 s)' },
-  'mending-strike': { cls: 'Spirit', name: 'Mending Strike', rule: 'heals the most hurt fighter' },
-  'soothing-strike': { cls: 'Spirit', name: 'Soothing Strike', rule: 'heals every hurt fighter a little' },
-  'warding-strike': { cls: 'Spirit', name: 'Warding Strike', rule: 'blocks part of the next hit on the front fighter' },
-  'rallying-strike': { cls: 'Spirit', name: 'Rallying Strike', rule: "pushes the others' attack bars forward" },
+export const ABILITY_WORDS: Record<string, string> = {
+  attack: 'a steady hit on the front foe', heavy: 'slow, heavy hits on the front foe', quick: 'fast, light hits on the front foe',
+  cleave: 'hits the front foe and the next one for half', slowcleave: 'slow, heavy swings at the front foe and the next one for half',
+  double: 'hits the front two foes', area: 'hits every foe', slowarea: 'slow, heavy blasts at every foe',
+  stun: "hits the front foe and knocks its attack back", areastun: "hits every foe and knocks their attacks back",
+  weaken: 'hits the front foe and weakens its hits for a while', areaweak: 'hits every foe and weakens their hits for a while',
+  mark: 'marks the front foe to take more from every ally', guard: 'hits, then blocks part of the next hit it takes',
+  wall: 'lighter hits, then blocks much of the next hit it takes', brace: 'hits, then takes a little less from the next hit',
+  spikes: 'hits, and strikes back the first time it is struck', selfheal: 'hits, and heals itself', heal: 'hits, and heals the most hurt ally',
+  ward: 'hits, and blocks part of the next hit on the front ally', rally: "hits, and speeds up the other allies' attacks",
+  inspire: 'lighter hits that make every other ally hit harder for a while', empower: 'hits, and makes another ally hit harder for a while',
+  dot: 'a hit that keeps hurting for a few seconds', puredot: 'a light hit that keeps hurting for a few seconds',
+  slowpuredot: 'slow, a light hit that keeps hurting for a few seconds', areadot: 'light hits on every foe that keep hurting for a few seconds',
+  execute: 'hits harder the more hurt the foe is', berserk: 'hits harder the more hurt it is',
 };
-/** D-0556 item 1: each class's one rule in plain words (both UIs and the AI). */
+/**
+ * D-0556 item 1, D-1109: each class's rule in plain words (both UIs and the fight call): what the counter mods read by class (Thorns on
+ * Melee and Ranged, Mirrored on Magic and Spirit, Ethereal halves Melee and Ranged) and Spirit's D-0556 item 11b. What a merc hits is its
+ * ability's, not its class's (R102); the place passive (D-0583) is placeRule's.
+ */
 export const CLASS_RULE: Record<BattleSkill, string> = {
-  Melee: 'hits the front foe; Thorns reflects it',
-  Ranged: 'fast shots at the front foe; never dodged, never touches',
-  Magic: 'slow blasts that hit every foe',
-  Spirit: 'a weaker hit on the front foe that also helps the squad; never healed itself',
+  Melee: 'close combat; Thorns reflects it',
+  Ranged: 'shots from range; Thorns reflects it',
+  Magic: 'elemental spells; Mirrored reflects them',
+  Spirit: 'spirit power that strikes and helps; its help never reaches another Spirit fighter; Mirrored reflects it',
 };
-/** The moves a class is dealt from (D-0556 version 4: its own pool). */
-export const classMoves = (cls: BattleSkill): string[] => Object.keys(MOVES).filter(k => MOVES[k]!.cls === cls);
 
 /** D-0556 version 4, D-0576: each class's fight styles (flavour only, no rule; every class has Unorthodox). */
 export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {

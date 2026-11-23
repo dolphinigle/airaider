@@ -6,8 +6,8 @@ import type { AbilityMod } from './roster';
 import type { EliteMod } from '../data/battleItems';
 
 /**
- * A merc as the fight sees it (D-0556, D-0561): one attack on one timer, everything precomputed from the merc (level, attribute
- * factor, traits, mods). Its rules are its class row with its move's laid over it (fight/classes.ts rulesOf(move)).
+ * A merc as the fight sees it (D-0556, D-0561; R102, D-1109): one ability on one timer, the same ability and mod system as a foe's,
+ * everything precomputed from the merc (level, attribute factor, traits, relic, the folded mods).
  */
 export interface FightMerc {
   id: string;
@@ -15,18 +15,17 @@ export interface FightMerc {
   hp: number;
   maxHp: number;
   cls: BattleSkill;        // its class (D-0631: an improvised attack's too)
-  move: string;            // content.ts MOVES id
-  moveName: string;        // the move's shown name
-  improvised?: boolean;    // D-0631: no combat skill: everything it does × P.fight.improvised (its hit here; fight/classes.ts rulesFor the rest)
+  ability: string;         // its ability: a FOE_ABILITIES id ('cleave'), from its class's pool (CLASS_ABILITIES)
+  moveName: string;        // its ability's shown name (the AI's; the generic name until it lands)
+  improvised?: boolean;    // D-0631: no combat skill: everything it does × P.fight.improvised (its damage a second here; its effects' sizes in the sim)
   skill: SkillName;        // the skill it fights with: its class skill, else its best skill (D-0556 item 1)
   level: number;           // that skill's fighting level (trained, the attribute factor in, floor 1)
-  hit: number;             // one attack's hit on its main target before mods, crits and types: %/s × the move's cooldown × base damage
-  cooldown: number;        // seconds, after Quick, Heavy and Tall
-  type: DamageType;        // after a conversion (D-0633: a Spirit hit is Spirit)
-  mods: AbilityMod[];
-  dodge: number;           // 0..1 from mods and traits (base 0)
-  damageTaken: number;     // multiplier from the class's Tough, the move and the Guarded mod (1 = none)
-  crit: number;            // crit chance
+  dps: number;             // R94: its damage a second (wpDps × base WP × traits × relic, × the Whetstone, × improvised): its 100 HPS (Foe Archetypes section 4)
+  hit: number;             // the ability's 100% hit, whole (R94): dps × the ability's cooldown × Potent, Heavy, Element; the sim takes each part's share
+  cooldown: number;        // seconds: the ability's (P.foes.cooldown × slowCd or quickCd), × Quick, Heavy and Tall
+  type: DamageType;        // after an Element (D-0633: a Spirit hit is Spirit)
+  mods: AbilityMod[];      // its ability and passive mods (the sim plays the ability mods not folded in above)
+  crit: number;            // crit chance (Keen and Sharp-eyed in)
   item?: string;           // D-0977: the battle item it carries (data/battleItems id); its hit, max HP and the blessings' buffs already counted in
   spent?: boolean;         // its once-a-quest item (draught, salts) was used in an earlier fight
 }
@@ -96,12 +95,12 @@ export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: nu
 /** D-0561 item 14: a unit as the stage draws it at the start: side, place, HP, its timer (cooldown) and when its first attack comes. */
 export interface FightUnit {
   id: string; name: string; side: 'merc' | 'foe'; hp: number; maxHp: number; cooldown: number; first: number;
-  cls?: BattleSkill | null; move?: string; moveName?: string; type?: DamageType | null; boss?: boolean;
+  cls?: BattleSkill | null; ability?: string; moveName?: string; type?: DamageType | null; boss?: boolean;
 }
 /**
  * One target of an action: the damage after everything, its HP after, and the reason tags of every rule that fired on it
- * ('crit', 'tough', 'evasive', 'weak', 'resist', 'immune', 'ward', 'cleave', 'thorns', 'clock', a mod's name such as 'Potent').
- * A dodged hit has amount 0 and dodged true. `to` may be the attacker itself (its Thorns).
+ * ('crit', 'block', 'brace', 'weak', 'resist', 'ward', 'cleave', 'thorns', 'clock', a mod's name such as 'Potent').
+ * A dodged hit has amount 0 and dodged true (unused: no dodging). `to` may be the attacker itself (its Thorns).
  */
 export interface FightHit { to: string; amount: number; hp: number; tags: string[]; crit?: boolean; dodged?: boolean; down?: boolean }
 /**
@@ -116,12 +115,12 @@ export type FightHelp =
 export type FightEvent =
   // the fight's start: every unit in its place with its timer, and when the clock starts (D-0561 items 6, 14)
   | { t: 'fightStart'; at: number; units: FightUnit[]; clockAt: number; text: string }
-  // one action: `unit` attacked (a counter: struck back when hit) with `move`; `next` its attack bar's new ready time; `tags` the
+  // one action: `unit` used its ability, named `move` (a merc's own name, a foe's generic); `next` its attack bar's new ready time; `tags` the
   // action's own rules ('all', 'two', 'weakest', 'rage', a mod); text: the one log line (D-0556 item 8: a reason tag when a rule fired)
   | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter' | 'item'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
   // a heal outside an action: a Regenerating foe's (once a second), a Vampiric drink, or D-0324's patch-up after a won fight (quest/run.ts)
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
-  // damage outside an action: a foe's DoT tick on a merc (cause: what did it)
+  // damage outside an action: a DoT tick, on a merc or a foe (cause: what did it)
   | { t: 'hurt'; at: number; unit: string; side: 'merc' | 'foe'; amount: number; hp: number; cause: string; text: string }
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }
   // the clock starts: from now every foe hit grows (D-0561 item 6)

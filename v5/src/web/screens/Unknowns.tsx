@@ -8,7 +8,7 @@
 
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { MOVES, typeLabel, ATTRS } from '../../engine/data';
+import { ABILITY_WORDS, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
   attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
@@ -62,7 +62,7 @@ function Abilities({ m }: { m: Merc }) {
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? bestSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', imp ? `Improvised with ${bestSkill(m)}: ${improvisedText()}` : styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />}
+      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? bestSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, ABILITY_WORDS[b.ability] ?? '', imp ? `Improvised with ${bestSkill(m)}: ${improvisedText()}` : styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />}
     </span>
   );
 }

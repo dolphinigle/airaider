@@ -1,11 +1,13 @@
 // A merc's fight call (D-0561 item 8; v5's ability call, one a merc): after the reveal lands. A fighter: the engine deals three
-// styles (flavour), a Magic merc's two dealt elements (D-0562), three moves of its class (plain name and rule) and a mod offer;
+// styles (flavour), a Magic merc's two dealt elements (D-0562), three abilities of its class (R102: the generic name and its rule in
+// plain words) and a mod offer;
 // the model picks the style (and the element), names the weapon or focus, picks the move and its mods, and names the move. D-0631: a
 // merc with no combat skill gets the same call for its improvised attack, told the skill it uses, with no style or weapon.
 // D-0335: the name comes from the move, picked by the merc's personality; `who` carries no trade.
 
 import type { AbilitiesReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
+import { isPassive } from '../../engine/data';
 import { SYSTEM, arr, gloss, list, modGloss, num, obj, str, strEnum, type Schema } from './common';
 
 /** what a class's weapon field names, by class */
@@ -32,7 +34,8 @@ export function abilitiesPrompt(r: AbilitiesReq): AiPrompt {
   ];
   Object.assign(props, { ...(styled ? { style: strEnum(r.styles) } : {}), ...(r.elements.length ? { element: strEnum(r.elements) } : {}), ...(styled ? { weapon: str } : {}), move: strEnum(r.deal.map(d => d.name)) });
   if (r.take) {
-    lines.push(`mods: ${r.take === 1 ? 'the touch that shapes' : `${num(r.take)} different touches that shape`} the move, from: ${list(r.offer.map(modGloss))}.${r.offer.filter(o => o.startsWith('to ')).length > 1 ? ' At most one "to".' : ''}`);
+    const once = [r.offer.filter(o => o.startsWith('to ')).length > 1 ? '"to"' : '', r.take > 1 && r.offer.filter(isPassive).length > 1 ? `of ${r.offer.filter(isPassive).join(', ')}` : ''].filter(Boolean);
+    lines.push(`mods: ${r.take === 1 ? 'the touch that shapes' : `${num(r.take)} different touches that shape`} the move, from: ${list(r.offer.map(modGloss))}.${once.map(x => ` At most one ${x}.`).join('')}`);
     props.mods = arr(strEnum(r.offer), r.take);
   }
   lines.push(NAMING);

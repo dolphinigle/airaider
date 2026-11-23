@@ -1,7 +1,7 @@
 // Shared text helpers for the per-system screen renderers. Reads state only; no rules here.
 
 import type { GameState, Merc } from '../../engine/types';
-import { JOBS, MOVES, SKILL_ATTR, isBattleSkill, type SkillName } from '../../engine/data';
+import { FOE_ABILITIES, JOBS, SKILL_ATTR, isBattleSkill, type SkillName } from '../../engine/data';
 import { P, supported, attackOf, jobWho, lockText, bestSkill, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, starRarity, skillXpGroups, skillXpText } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
@@ -37,9 +37,9 @@ export function xpTag(m: Merc): string {
 }
 
 export function mercLine(s: GameState, m: Merc, n?: number): string {
-  // D-0556: the merc's one attack: its class and move (D-0631: an improvised one the same, on its best skill at −50%)
+  // D-0556: the merc's one attack: its class and ability (R102: its own name, the generic one after it) (D-0631: an improvised one the same, on its best skill at −50%)
   const b = attackOf(m), sk = m.battle.length || !b ? b?.skill : bestSkill(m);
-  const bs = !b ? 'no attack' : `${b.skill} ${starText(m.skills[sk!]?.star ?? 1)} · ${b.name}${b.name !== MOVES[b.move]?.name ? ` (${MOVES[b.move]?.name})` : ''}${m.battle.length ? '' : ` · IMPROVISED with ${sk}, ${improvisedText()}`}`;
+  const bs = !b ? 'no attack' : `${b.skill} ${starText(m.skills[sk!]?.star ?? 1)} · ${b.name}${b.name !== FOE_ABILITIES[b.ability]?.name ? ` (${FOE_ABILITIES[b.ability]?.name})` : ''}${m.battle.length ? '' : ` · IMPROVISED with ${sk}, ${improvisedText()}`}`;
   const work = Object.entries(m.skills).sort((a, b) => Number(m.battle.some(x => x.skill === b[0])) - Number(m.battle.some(x => x.skill === a[0])) || b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).map(([k, v]) => `${m.battle.some(b => b.skill === k) ? '[B] ' : isBattleSkill(k) ? '[no fight] ' : ''}${k} (${SKILL_ATTR[k as SkillName]}) ${starText(v!.star)} Lv ${v!.level}`);
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(40)}${work[i + 1] ?? ''}`);

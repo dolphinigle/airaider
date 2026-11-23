@@ -21,23 +21,23 @@ export interface Trait { kind: TraitKind; name: string; skin?: string; skill?: B
 /** D-0305: an injury trait, −4 to one attribute until healed by the Infirmary's Patient Job. */
 export interface Injury { name: string; attr: Attr; week: number } // D-0671: a bed heals one a week for its fee (no work counted)
 
-/** D-0294: one mod on a fighter's attack; a conversion is { mod: 'to', type }. */
+/** D-0294, D-1109: one mod on a fighter's ability (Foe Archetypes 5b) or a passive (+1 to an attribute); an Element is { mod: 'to', type }. */
 export interface AbilityMod { mod: AbilityModName | 'to'; type?: DamageType }
 
 /**
- * D-0556 item 13, D-0561: a merc's combat skill is its class, with three things on it: the move (the rule: dealt three from the
- * class's own pool, the AI picks and names it) and the mods (on the one attack; count by the skill's star). Its style is a trait
+ * D-0556 item 13, D-0561, R102: a merc's combat skill is its class, with three things on it: the ability (dealt three from the class's
+ * merc pool, CLASS_ABILITIES; the AI picks and names it) and the mods (5b's and the passives; count by the skill's star). Its style is a trait
  * (D-0584: kind 'style', dealt three here, the AI picks one and names the exact weapon or school as its skin). A Magic merc's
  * damage type is dealt and kept for life.
  */
 export interface BattleSkillState {
   skill: BattleSkill;      // the class
-  move: string;            // content.ts MOVES id ('cleaving-strike')
+  ability: string;         // a FOE_ABILITIES id ('cleave'): one ability set for foes and mercs (R102)
   mods: AbilityMod[];
-  name: string;            // the move's shown name (plain generic; the AI renames it)
+  name: string;            // the ability's shown name (the generic FOE_ABILITIES name; the AI renames it)
   type?: DamageType;       // D-0562: a Magic merc's element, the fight call's pick of the two dealt (the first until it lands; Chaos is shown as Dark)
-  open?: boolean;          // D-0973: a consumable redid this attack: the AI's picks (move, mods, name) stay open until its abilities reply lands
-  deal?: { moves: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt moves, mod offer and count, styles (the first is the engine's pick), a Magic merc's two elements (the AI picks)
+  open?: boolean;          // D-0973: a consumable redid this attack: the AI's picks (ability, mods, name) stay open until its abilities reply lands
+  deal?: { abilities: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt abilities, mod offer and count, styles (the first is the engine's pick), a Magic merc's two elements (the AI picks)
 }
 
 /** A merc; a thrall is the same shape with thrall: true (D-0299: a merc that can't quest; D-0428 renamed the shipped captive). */

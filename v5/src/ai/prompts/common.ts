@@ -33,11 +33,13 @@ export const SKILL: Record<string, string> = {
   Melee: 'close combat, with weapons or bare hands', Ranged: 'bows, slings and thrown weapons', Magic: 'battle spells',
   Spirit: 'holy, nature or fae powers that strike and help',
 };
-/** D-0294: ability mods as feel words (combat.md's table, numbers left out) */
+/** D-0294, D-1109: ability mods (Foe Archetypes 5b) and the passive mods as feel words (numbers left out) */
 export const MOD: Record<string, string> = {
-  Potent: 'more damage', Keen: 'more crits', Quick: 'faster', Heavy: 'slow but huge', Charging: 'strong early in the fight',
-  'Slow Start': 'weak at first, strong later', Guarded: 'takes less damage', Evasive: 'dodges more', Cleaving: 'spills onto every foe',
-  Focused: 'strong against a lone foe', Accurate: 'never misses', Warded: 'ignores thorns', Wounding: 'stops foes healing', Slayer: 'strong against bosses',
+  Potent: 'more damage', Keen: 'more crits', Quick: 'faster', Heavy: 'slow but huge', Guarded: 'blocks part of the next hit',
+  Leeching: 'heals itself as it hits', Poisonous: 'its hits poison', Stunning: "knocks the foe's attack back", Weakening: 'weakens the foe it hits',
+  Strengthening: 'makes an ally hit harder', Berserking: 'stronger as it gets hurt', Executioner: 'stronger against hurt foes',
+  'Slow Start': 'grows stronger with each hit', Lumbering: 'strong at first, then fading',
+  Strong: 'a stronger body', Dexterous: 'quicker hands', Clever: 'sharper wits', Charming: 'more charm', Hardy: 'a tougher body',
 };
 export const modGloss = (m: string): string => (m.startsWith('to ') ? `${m} (turns it to ${m.slice(3).toLowerCase()})` : MOD[m] ? `${m} (${MOD[m]})` : m);
 /** "Roguery (locks, traps and sneaking)" */

@@ -493,7 +493,7 @@ export const P = {
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
-    moveDeal: 3,             // D-0556 item 13a: the engine deals three moves from the class's own pool; one is picked
+    moveDeal: 3,             // D-0556 item 13a, D-1109: the engine deals three abilities from the class's merc pool (CLASS_ABILITIES); one is picked
     styleDeal: 3,            // D-0556 item 13c, D-0561 item 5: three fight styles dealt (a Magic merc: its type's own and two that fit)
     // D-0826 (the designer: "they should make humans more common in general, i think all of them are equally common"): how often each
     // race is dealt (the roll, a ticket's race lean, a Captive buyer's race ask); every race alike, so humans are 4 in 9
@@ -739,8 +739,6 @@ innRows: [
     opening: 2 / 3,
     critChance: 0.05,        // combat.md sketch
     critMult: 2,
-    noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves); D-0575 kept: it bridges
-                             //   the gap between a merc's hits and cooldowns stay (Withering Blast's 6 s at 4 s: Magic on Regenerating 24% → 16%)
     // D-1000: the enemy type's Resist at 1★ to 5★ (a half star reads halfway, starAt; the star on the card, Quest.stars): the resisted
     // element's damage x this (Immune folds into the top stars). R99: the counter mods have no stars (their tables are gone: P.fight.counter)
     modStars: { Resist: [0.7, 0.5, 0.3, 0.1, 0.01] } as Record<string, number[]>,
@@ -759,60 +757,14 @@ innRows: [
     typeWeak: 2,             // D-1000: Weakness is a flat x2 (was 1.5); Resist reads its star (modStars.Resist)
     // E-0387: the foe table's scales, the foe timers and the boss's shares are gone (fight/foes.ts derives every foe)
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
-    // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
-    // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive
-    // does not cut it), all (hits every foe), touch (a hit that lands touches: Thorns).
-    // D-0583 (designer): front: the hit × (1 + front) while the merc is the first living one (the front, the one the foes hit; a
-    // merc alone is at the front), × (1 − front) behind it; Melee +10% at the front, Ranged +10% behind
-    classes: {
-      Melee: { cd: 2.4, pct: 160, touch: true, front: 0.1 }, // D-1103 point 22 (designer: "remove this "takes 20% less" from melee"): no class Tough (was 0.2; E-0207: 0.25 → 0.2), Guarded Strike keeps its 40%. E-0207: Ranged 180 → 205, Magic 70 → 110 (one-class squads within
-      Ranged: { cd: 1.5, pct: 195, sure: true, front: -0.1 },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
-      // D-0582 move parity: Ranged 205 → 195 (Quick Shots and Heavy Shot, the class row's moves, ran 20 and 19 points over the
-      // class's middle move at L5; balance.ts --moves: Quick Shots 64 → 58%, Heavy Shot 63 → 50%; with the three moves below, three Ranged 50 → 55% at L5, 68 → 74% at L12)
-      Magic: { cd: 5, pct: 110, all: true },
-      Spirit: { cd: 3.5, pct: 110 },
-    } as Record<string, MoveRules>,
-    // D-0556 item 13a, D-0561 item 1: each move's row, laid over its class's (the toy's STYLES; content.ts MOVES has names and rules).
-    //   cleave: the next foe takes this share of the hit; counter: strikes back when hit for this share; rage: × (1 + rage × the
-    //   share of HP lost); two: the front two foes; weakest: the foe with the least HP; push: knocks each foe hit's attack bar back
-    //   this many s; noHeal: foes hit cannot heal this many s; heal: the most hurt fighter healed this share of the hit; regrow:
-    //   every hurt fighter healed this share; ward: the front fighter blocks this share of the hit off its next hit taken; rally:
-    //   the others' attack bars pushed forward this share of their cooldown. Help never reaches a Spirit merc (D-0556 item 11b).
-    moves: {
-      // D-0582: 135 → 140 (solo.ts at 1.5★: the clock 16% → 15%) → 135 (the coordinator: D-0583's place passive meets the solo line
-      // at 135, 13%; three of it 68 → 61% at L5, 91 → 84% at L12 against the Melee middle 57 / 77)
-      'guarded-strike': { tough: 0.4, pct: 135 },
-      'cleaving-strike': { cleave: 0.5, pct: 125 },
-      'quick-strikes': { cd: 1.2 },
-      'counter-strike': { counter: 0.35, pct: 120 },
-      'furious-strike': { rage: 0.9, pct: 130 },
-      'quick-shots': {},
-      'heavy-shot': { cd: 4 },
-      // D-0582 move parity (balance.ts --moves, three of it, L5 / L12): Double Shot 115 → 130 (44 → 59% / 62 → 77%), Finishing Shot
-      // 170 → 190 (41 → 51% / 56 → 70%), Staggering Shot 135 → 150 (44 → 60% / 65 → 76%): every Ranged move within 8 of the middle
-      'double-shot': { two: true, pct: 130 },
-      'finishing-shot': { weakest: true, cd: 2, pct: 190 },
-      'staggering-shot': { push: 0.7, cd: 2, pct: 150 },
-      blast: {},
-      // D-0582: Staggering Blast 52 → 85 and Withering Blast 60 → 90, the range's edges (solo.ts weeks 1-8 at 1.5★: the clock 40 → 23%
-      // and 25 → 19%, won 75 → 88% and 82 → 91%; the 15% line is not met inside the range: a Magic merc alone against a boss);
-      // 3 Magic on balance.ts's plain fight 46 → 67% against 3 Melee's 59 (L12: 62 → 85 against 79), the class pct left at 110
-      'staggering-blast': { push: 0.6, pct: 85 },
-      'quick-blasts': { cd: 2.5 },
-      'withering-blast': { noHeal: 6, pct: 90 }, // D-0575: the 6 s kept (it bridges the 5 s cooldown; at 4 s Magic on Regenerating won 16%, not 24%)
-      // D-0575: Spirit's help × 1.5 (heal 0.1, regrow 0.045, ward 0.15), as the foes' hits against merc HP: the same share given back
-      // D-0582: × 4/3 (heal 0.15 → 0.2, regrow 0.0675 → 0.09, ward 0.225 → 0.3, rally 0.16 → 0.2): a Mending heal 5.8% → 7.7% of an
-      // equal-level merc's HP; balance.ts plain fight: 2 Melee + Spirit 54 → 61% against 3 Melee's 59% (L12: 74 → 77 against 79),
-      // Melee + 2 Spirit 41 → 45% (L12: 58 → 62), so two healers stay under one
-      'mending-strike': { heal: 0.2 },
-      'soothing-strike': { regrow: 0.09 },
-      'warding-strike': { ward: 0.2 }, // D-0582 move parity: 0.3 → 0.2, the range's edge (2 Melee + it 80 → 69% at L5, 94 → 85% at L12; the Spirit middle 60 / 78)
-      'rallying-strike': { rally: 0.2, pct: 100 },
-    } as Record<string, MoveRules>,
+    // D-0583 (designer): the place passive by class: the hit × (1 + this) while the merc is the first living one (the front, the one the
+    // foes hit; a merc alone is at the front), × (1 − this) behind it; Melee +10% at the front, Ranged +10% behind. D-1109: the class rows'
+    // other numbers (cd, pct, tough, all; the moves' rows) are gone with the 18 moves: a merc fights with an ability (R102, P.foes.abilityMods)
+    place: { Melee: 0.1, Ranged: -0.1 } as Record<string, number>,
     nominalPct: 200,         // D-0556 item 9, D-0561 item 10: Power counts an attack at 200%/s (an improvised one at half: its hit is)
-    // D-0631 (designer: "half effectiveness (eg half dmage, half healing, etc)"): a merc with no combat skill fights with an attack
-    // dealt from a class's own pool, everything it does × this: its hit (so its damage, heals, wards, counters and cleaves), its
-    // class's and move's tough, its pushes, rallies and no-heal time (fight/classes.ts rulesFor); it replaced the plain hit's half
+    // D-0631 (designer: "half effectiveness (eg half dmage, half healing, etc)"): a merc with no combat skill fights with an ability
+    // dealt from a class's own pool, everything it does × this: its damage a second (so its hits, heals, blocks and DoTs) and, in the sim,
+    // its effects' sizes (knock back, Weak, Mark, Brace, Rally, Strength; D-1109)
     improvised: 0.5,
     // D-0297: the hand-tuned table per level (balance.md "Foes by quest level"; generated from g(L) = 1.2^(L−1) × lead(L),
     // lead = 1 + 0.02(L − 3) past Lv 3, then tuned by hand). Index L − 1.
@@ -850,13 +802,7 @@ innRows: [
       1: [50, 50], 1.5: [20, 65, 15], 2: [0, 60, 35, 5], 2.5: [0, 25, 55, 20], 3: [0, 0, 55, 40, 5], 3.5: [0, 0, 20, 60, 20],
       4: [0, 0, 0, 60, 39, 1], 4.5: [0, 0, 0, 20, 77, 3], 5: [0, 0, 0, 0, 90, 10],
     } as Record<number, number[]>,
-    // combat.md sketch (D-0294): mod values
-    mods: {
-      // D-0575: chargeSeconds 10 → 7 (Charging's and Slow Start's opening keeps its share of the shorter fight)
-      convert: 0.08, potent: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 7,
-      slowStart: 0.2, guarded: 0.1, evasive: 0.1, cleaving: 0.1, focused: 0.3, slayer: 0.3,
-    },
-    traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298; shortDodge and mods.evasive are inert: no dodging (D-1103 point 108, E-0387 section 1)
+    traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298; shortDodge is inert: no dodging (D-1103 point 108, E-0387 section 1)
     modPower: 0.1,           // D-0294: a mod is worth about +10% damage (Power counts each at this; combat.md Open details "Power")
     estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
     estimateGuessSeconds: 14, // D-0561 item 7: a normal fight lasts about 20 s (the estimate's first guess for time-limited mods); D-0575: 14 s
@@ -916,14 +862,23 @@ innRows: [
     starCurve: [1.2, 1.8] as [number, number], // R98: f(★) = 1.2 + 1.8 × ((★ − 1) ÷ 4)², the relic curve
     poisonStar: 1.1,         // R98: starred Poisonous adds a DoT of 1.1 × (f − 1) of the hit (whiff included)
     dotSeconds: 3,           // Foe Archetypes section 4 (point 100): a DoT runs over the next 3 s
-    // Foe Archetypes 5b (points 106, 110): the ability mods a foe is dealt, each worth about +10%: Potent +10% hit, Keen +10% crit (× critMult),
-    // Quick cooldown × 0.917, Heavy cooldown × 1.5 and hit × 1.68, Guarded Block 11 (of its HPS × cooldown) on its own next hit taken,
-    // Leeching heals itself 10.5% of its HPS each hit, Poisonous a DoT of 11% of the hit over dotSeconds. The pool's other mods (Stunning,
-    // Weakening, Strengthening, Berserking, Executioner, Slow Start, Lumbering, Element) are not dealt to foes yet (Claude's, flagged)
+    // Foe Archetypes 5b (points 106, 110; R102: one table for foes and mercs, D-1109), each mod worth about +10%: Potent +10% hit, Keen +10%
+    // crit (× critMult), Quick cooldown × 0.917, Heavy cooldown × 1.5 and hit × 1.68 (these three folded into the hit and cooldown by the builders,
+    // dealLine and fightMerc), Guarded a Block of 11% of its HPS × its cooldown on its own next hit taken, Leeching heals itself 10.5% of its HPS
+    // × its cooldown each use, Poisonous a DoT of 11% of each hit over dotSeconds, Stunning knocks the target's bar back 10% of its own cooldown,
+    // Weakening the target Weak 15% for ¾ of its cooldown, Strengthening another ally Strength 15% for ¾ of its cooldown, Berserking and
+    // Executioner × (1 + 0.22 × the share of HP lost: its own, the target's), Slow Start +2% a use up to +20%, Lumbering +15% falling 2% a use
+    // to +5%, Element its damage an element at +10% (a merc's 'to X'; folded into the hit). The sim plays the rest for both sides
     abilityMods: {
       Potent: { hit: 1.1 }, Keen: { crit: 0.1 }, Quick: { cd: 0.917 }, Heavy: { cd: 1.5, hit: 1.68 },
       Guarded: { block: 0.11 }, Leeching: { heal: 0.105 }, Poisonous: { dot: 0.11 },
-    } as Record<string, { hit?: number; crit?: number; cd?: number; block?: number; heal?: number; dot?: number }>,
+      Stunning: { knock: 0.1 }, Weakening: { weak: 0.15, time: 0.75 }, Strengthening: { str: 0.15, time: 0.75 },
+      Berserking: { scale: 0.22 }, Executioner: { scale: 0.22 }, 'Slow Start': { step: 0.02, max: 0.2 }, Lumbering: { start: 0.15, step: -0.02, min: 0.05 },
+      Element: { hit: 1.1 },
+    } as Record<string, { hit?: number; crit?: number; cd?: number; block?: number; heal?: number; dot?: number; knock?: number; weak?: number; str?: number; time?: number; scale?: number; step?: number; max?: number; start?: number; min?: number }>,
+    // E-0387 (balanced on paper; D-1109 leaves it): the ability mods the foe generator deals, today's seven. The full pool could be dealt to
+    // foes now that the sim plays every mod on both sides; not done until the paper prices it (flagged in D-1109)
+    dealtMods: ['Potent', 'Keen', 'Quick', 'Heavy', 'Guarded', 'Leeching', 'Poisonous'] as string[],
   },
 
   // ------------------------------------------------------------ loot: a budget becomes things (docs/design/loot.md; D-1097, D-1098, D-1099; engine/loot)
@@ -1092,12 +1047,6 @@ innRows: [
 
 export type Params = typeof P;
 
-/** D-0561 item 1: a class or move row (P.fight.classes, P.fight.moves): a fighter's rules are its class row with its move's laid over it. */
-export interface MoveRules {
-  cd?: number; pct?: number; tough?: number; sure?: boolean; all?: boolean; touch?: boolean; front?: number;
-  cleave?: number; counter?: number; rage?: number; two?: boolean; weakest?: boolean; push?: number; noHeal?: number;
-  heal?: number; regrow?: number; ward?: number; rally?: number;
-}
 
 /** D-0302 / balance.md: worker output W at a skill level (decimal levels read unrounded, D-0298). */
 export const workW = (skill: number): number => P.base.wpBase + P.base.wpPerLevel * (skill - 1);

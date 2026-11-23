@@ -6,7 +6,8 @@
 
 import { P, workW } from '../params';
 import { float, int, pick, type RngState } from '../rng';
-import { ARCHETYPE, ARCHETYPES, ENEMY_TYPE, FOE_ABILITIES, typeSingular, type FoeAbility } from '../data';
+import { ARCHETYPE, ARCHETYPES, ENEMY_TYPE, typeSingular, type FoeAbility } from '../data';
+import { abilityCd, abilityOf, partsOf, ruleOf, type FoeRule } from './abilities';
 import type { Difficulty, Foe, FoeStarMod, FoeVersion, Quest } from '../types';
 import { last } from './edge';
 
@@ -23,34 +24,14 @@ export function effectiveness(d: Difficulty, L: number): number {
 export const balancedMerc = (d: Difficulty, L: number): { X: number; Y: number } =>
   ({ X: P.fight.wpHp * workW(L), Y: P.fight.wpDps * workW(L) * (1 + effectiveness(d, L)) });
 
-// ------------------------------------------------------------ the abilities' rules (Foe Archetypes section 5; the build spec section 3)
+// ------------------------------------------------------------ the abilities (one system with the mercs', fight/abilities.ts; R102)
 
-/** What an ability does beside its damage part: its effect, read with the ability's second part's %/s. */
-export type FoeFx = 'knock' | 'weak' | 'mark' | 'block' | 'brace' | 'spikes' | 'selfheal' | 'heal' | 'ward' | 'rally' | 'inspire' | 'empower' | 'dot';
-/** reach: who its damage part hits (the front merc; the front and the next, the second part's %/s; the front two; every merc); fxAll: its effect on every merc; speed: slow (× slowCd) or quick (× quickCd); scale: Berserk (its own HP lost) or Execute (the target's). */
-export interface FoeRule { reach: 'front' | 'cleave' | 'two' | 'all'; fx?: FoeFx; fxAll?: boolean; speed?: 'slow' | 'quick'; scale?: 'own' | 'target' }
-export const FOE_RULES: Record<string, FoeRule> = {
-  attack: { reach: 'front' }, heavy: { reach: 'front', speed: 'slow' }, quick: { reach: 'front', speed: 'quick' },
-  cleave: { reach: 'cleave' }, slowcleave: { reach: 'cleave', speed: 'slow' }, double: { reach: 'two' },
-  area: { reach: 'all' }, slowarea: { reach: 'all', speed: 'slow' },
-  stun: { reach: 'front', fx: 'knock' }, areastun: { reach: 'all', fx: 'knock', fxAll: true },
-  weaken: { reach: 'front', fx: 'weak' }, areaweak: { reach: 'all', fx: 'weak', fxAll: true }, mark: { reach: 'front', fx: 'mark' },
-  guard: { reach: 'front', fx: 'block' }, wall: { reach: 'front', fx: 'block' }, brace: { reach: 'front', fx: 'brace' }, spikes: { reach: 'front', fx: 'spikes' },
-  selfheal: { reach: 'front', fx: 'selfheal' }, heal: { reach: 'front', fx: 'heal' }, ward: { reach: 'front', fx: 'ward' }, rally: { reach: 'front', fx: 'rally' },
-  inspire: { reach: 'front', fx: 'inspire' }, empower: { reach: 'front', fx: 'empower' },
-  dot: { reach: 'front', fx: 'dot' }, puredot: { reach: 'front', fx: 'dot' }, slowpuredot: { reach: 'front', fx: 'dot', speed: 'slow' }, areadot: { reach: 'all', fx: 'dot', fxAll: true },
-  execute: { reach: 'front', scale: 'target' }, berserk: { reach: 'front', scale: 'own' },
-};
+export { FOE_RULES, type FoeFx, type FoeRule } from './abilities';
 /** A foe's ability (absent on a hand-built foe: a plain Attack). */
-export const foeAbility = (f: Pick<Foe, 'ability'>): FoeAbility => FOE_ABILITIES[f.ability ?? 'attack'] ?? FOE_ABILITIES.attack!;
-export const foeRule = (f: Pick<Foe, 'ability'>): FoeRule => FOE_RULES[f.ability ?? 'attack'] ?? FOE_RULES.attack!;
-/** An ability's two parts as shares: [the damage part's (the archetype's own where the page gives one), the second part's]. */
-export function foeParts(f: Pick<Foe, 'ability' | 'arch'>): [number, number] {
-  const a = foeAbility(f), p0 = (f.arch ? a.byArch?.[f.arch] : undefined) ?? a.parts[0]?.pct ?? Object.values(a.byArch ?? {})[0] ?? 100;
-  return [p0 / 100, (a.parts[1]?.pct ?? 0) / 100];
-}
-/** The ability's cooldown: the normal one, × slowCd for Heavy and the Slow variants, × quickCd for Quick Attack. */
-const abilityCd = (id: string): number => P.foes.cooldown * (FOE_RULES[id]?.speed === 'slow' ? P.foes.slowCd : FOE_RULES[id]?.speed === 'quick' ? P.foes.quickCd : 1);
+export const foeAbility = (f: Pick<Foe, 'ability'>): FoeAbility => abilityOf(f.ability);
+export const foeRule = (f: Pick<Foe, 'ability'>): FoeRule => ruleOf(f.ability);
+/** A foe ability's two parts as shares (its archetype's own damage part where the page gives one). */
+export const foeParts = (f: Pick<Foe, 'ability' | 'arch'>): [number, number] => partsOf(f.ability, f.arch);
 
 // ------------------------------------------------------------ dealing a fight's line (R100 step 1)
 
@@ -71,7 +52,7 @@ function dealFoe(rng: RngState, arch: string, ver: FoeVersion, d: Difficulty): D
   const A = ARCHETYPE[arch]!, F = P.foes, ability = pick(rng, A.pool);
   // point 141: the ability-mod count on its version's row of the count table; never twice the same, Quick and Heavy not on Quick Attack (5b)
   const odds = P.fight.modOdds[F.modStar[ver] ?? 1] ?? [100], n = pickW(rng, odds.map((_, i) => i), i => odds[i]!);
-  const pool = Object.keys(F.abilityMods).filter(m => !(ability === 'quick' && (m === 'Quick' || m === 'Heavy')));
+  const pool = F.dealtMods.filter(m => !(ability === 'quick' && (m === 'Quick' || m === 'Heavy'))); // D-1109: today's seven, as balanced on paper
   const mods: string[] = [];
   for (let i = 0; i < n && pool.length; i++) mods.push(pool.splice(int(rng, 0, pool.length - 1), 1)[0]!);
   // the build spec section 3: an elite carries one starred mod (easy's: Tough), a boss Tough and the rest of the quest's count; never one twice
@@ -116,7 +97,7 @@ export function fightSlots(d: Difficulty, fights: number, elites: boolean[]): Fi
  * and damage points; HP = (B ÷ λ) × its HP points ÷ the line's; damage a second = u × its damage points, u matching the plain line's threat
  * d_ref × B × (Z + 1) ÷ 2λ (R89's sum: each foe's damage × the HP at and in front of it), d_ref = k × X × λ ÷ T; k, λ the plain line's edge in
  * the last fight (× edgeMargin on its damage), else k = 2sN ÷ (Z + 1), λ = 1. The foe's mods then realise its damage-part factor, so its
- * base is the derived damage ÷ that factor (Potent, Strong, Heavy and Fast are folded into its hit and cooldown here; the rest the sim plays).
+ * base is the derived damage ÷ that factor (Potent, Element, Strong, Heavy, Quick and Fast are folded into its hit and cooldown here, as fightMerc does a merc's; the rest the sim plays).
  */
 export function dealLine(rng: RngState, q: Pick<Quest, 'difficulty' | 'level' | 'size' | 'foeRoll'> & { foeType?: string }, node: number, slot: FightSlot, fights: number): Foe[] {
   const F = P.foes, d = q.difficulty, N = q.size, Z = int(rng, F.count[0], F.count[1]), L = Math.max(1, q.level);
@@ -137,7 +118,7 @@ export function dealLine(rng: RngState, q: Pick<Quest, 'difficulty' | 'level' | 
     const dps = ((target / Sum) * pts[i]!.Dp * margin) / x.dm, M = F.abilityMods, has = (m: string): boolean => x.mods.includes(m);
     const f = (m: FoeStarMod['mod']): number => { const st = x.starred.find(y => y.mod === m); return st ? starF(st.star) : 1; };
     const cd = abilityCd(x.ability) * (has('Quick') ? M.Quick!.cd! : 1) * (has('Heavy') ? M.Heavy!.cd! : 1) / f('Fast');
-    const hit = Math.max(1, Math.round(dps * abilityCd(x.ability) * (has('Potent') ? M.Potent!.hit! : 1) * (has('Heavy') ? M.Heavy!.hit! : 1) * f('Strong')));
+    const hit = Math.max(1, Math.round(dps * abilityCd(x.ability) * (has('Potent') ? M.Potent!.hit! : 1) * (has('Heavy') ? M.Heavy!.hit! : 1) * (has('Element') ? M.Element!.hit! : 1) * f('Strong')));
     const res = f('Resistant'), hp = Math.max(1, Math.round(HP[i]! / res)), pois = x.starred.some(y => y.mod === 'Poisonous') ? F.poisonStar * (f('Poisonous') - 1) : 0;
     return {
       id: `f${node}-${i}`, name: '', hp, maxHp: hp, hit, timer: Math.round(cd * 1000) / 1000, boss: x.ver === 'boss',
