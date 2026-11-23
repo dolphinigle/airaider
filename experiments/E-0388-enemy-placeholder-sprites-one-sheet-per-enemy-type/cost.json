@@ -587,5 +587,230 @@
   },
   "syncPrice": 0.02823,
   "cost": 0.01412
+ },
+ {
+  "at": "2026-11-23T04:26:22.837Z",
+  "run": "cmp5",
+  "tag": "greenskins-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bf76a4a08190b4136d90731c69d3",
+  "usage": {
+   "input_tokens": 3244,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1388
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3622
+  },
+  "syncPrice": 0.03313,
+  "cost": 0.01656
+ },
+ {
+  "at": "2026-11-23T04:26:22.850Z",
+  "run": "cmp5",
+  "tag": "beasts-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bf76a4a08190b4136d90731c69d3",
+  "usage": {
+   "input_tokens": 2995,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1139
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3373
+  },
+  "syncPrice": 0.03188,
+  "cost": 0.01594
+ },
+ {
+  "at": "2026-11-23T04:26:22.857Z",
+  "run": "cmp5",
+  "tag": "skeletons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bf76a4a08190b4136d90731c69d3",
+  "usage": {
+   "input_tokens": 3111,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1255
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3489
+  },
+  "syncPrice": 0.03246,
+  "cost": 0.01623
+ },
+ {
+  "at": "2026-11-23T04:26:22.861Z",
+  "run": "cmp5",
+  "tag": "slimes-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bf76a4a08190b4136d90731c69d3",
+  "usage": {
+   "input_tokens": 3017,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1161
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3395
+  },
+  "syncPrice": 0.03199,
+  "cost": 0.016
+ },
+ {
+  "at": "2026-11-23T04:26:22.870Z",
+  "run": "cmp5",
+  "tag": "dragons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bf76a4a08190b4136d90731c69d3",
+  "usage": {
+   "input_tokens": 3044,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1188
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3422
+  },
+  "syncPrice": 0.03213,
+  "cost": 0.01606
+ },
+ {
+  "at": "2026-11-23T04:26:37.425Z",
+  "run": "cmp5",
+  "tag": "greenskins-splash",
+  "quality": "medium",
+  "batch": "batch_6b03bb8260e88190aee95c89711d14d9",
+  "usage": {
+   "input_tokens": 816,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 816
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1255
+  },
+  "syncPrice": 0.01725,
+  "cost": 0.00863,
+  "relogged": true
+ },
+ {
+  "at": "2026-11-23T04:26:37.435Z",
+  "run": "cmp5",
+  "tag": "beasts-splash",
+  "quality": "medium",
+  "batch": "batch_6b03bb8260e88190aee95c89711d14d9",
+  "usage": {
+   "input_tokens": 730,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 730
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1169
+  },
+  "syncPrice": 0.01682,
+  "cost": 0.00841,
+  "relogged": true
+ },
+ {
+  "at": "2026-11-23T04:26:37.437Z",
+  "run": "cmp5",
+  "tag": "skeletons-splash",
+  "quality": "medium",
+  "batch": "batch_6b03bb8260e88190aee95c89711d14d9",
+  "usage": {
+   "input_tokens": 786,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 786
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1225
+  },
+  "syncPrice": 0.0171,
+  "cost": 0.00855,
+  "relogged": true
+ },
+ {
+  "at": "2026-11-23T04:26:37.440Z",
+  "run": "cmp5",
+  "tag": "slimes-splash",
+  "quality": "medium",
+  "batch": "batch_6b03bb8260e88190aee95c89711d14d9",
+  "usage": {
+   "input_tokens": 726,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 726
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1165
+  },
+  "syncPrice": 0.0168,
+  "cost": 0.0084,
+  "relogged": true
+ },
+ {
+  "at": "2026-11-23T04:26:37.446Z",
+  "run": "cmp5",
+  "tag": "dragons-splash",
+  "quality": "medium",
+  "batch": "batch_6b03bb8260e88190aee95c89711d14d9",
+  "usage": {
+   "input_tokens": 759,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 759
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1198
+  },
+  "syncPrice": 0.01697,
+  "cost": 0.00848,
+  "relogged": true
  }
 ]

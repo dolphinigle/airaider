@@ -164,6 +164,7 @@ Rules:
 
 - **When a fight runs long at the edge, divide the foes' HP by λ and multiply their damage by λ, never solve each fight.** At the wipe edge mercs fall one by one, so a plain line lasts λ × its length (λ = 2N ÷ (N + 1) for one foe, H_N for N against N); scaling HP by 1 ÷ λ and damage by λ replays the same fight λ times faster with the same outcome, and matching each dealt line's R89 threat sum to the plain line's lands every line exactly on the edge in the continuous model, with k in closed form. The real sim then differs only by big-hit granularity in short fights (E-0387).
 - **At the wipe edge a squad of three wins with everyone down; one injury needs about × 1.18 its power and none about × 1.8.** So the edge alone is not a playable balance point; the margin that sets the balanced squad's injuries is read off the paper's power bands (E-0387).
+- **A style strip of cut merc sprites as an extra input image keeps foe sheets in the mercs' style without a splash.** Four cut merc idle frames on grey (E-0388 style-ref.png), sent after the height template and named a style reference only, held the mercs' head-to-body proportions and put the head on the template's line; text and template alone drew about 5.5 heads tall (mercs: 4) and the model even moved the head line. No human traits leaked onto monsters (slime, bear, mantis, eye-horror). (E-0388)
 
 ## Doesn't work
 
@@ -247,6 +248,7 @@ Rules:
 - **Dealing a skill check nobody holds is a hidden tax.** The random fill made 5% checks a recurring 48-84 g cost; deal only skills the company has. (E-0043)
 - **Battle-skill XP at 4 a fight leaves battle skills about 5 levels behind merc levels.** (E-0039)
 - **A key row that counts the squad's quest WP as Morale goods one for one does not sum in play.** Gold becomes goods only at the Market's markup (2-5x) and a new game has no Market; with a level asking the row's whole Morale make, one imperfect week froze every bar (seeds 3 and 7 sat at Lv 1-2 for ten weeks). Count the markup as its own column and ask a level 80% of the row. (E-0376)
+- **Organic, glowing foe figures sometimes come back on a dark teal glow background instead of the asked magenta.** 2 of 27 E-0388 sheets (the antlered forest spirit sprite-only, the grizzly with its splash): the key leaves a teal box in every frame and the figure ignores the head line, so the sheet is unusable as cut. (E-0388)
 
 ## Open
 

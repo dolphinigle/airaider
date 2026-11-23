@@ -2,12 +2,12 @@
 id: E-0388
 title: Enemy placeholder sprites, one sheet per enemy type
 date: 2026-11-23
-status: running
+status: done
 type: lab
 question: What does one placeholder sprite sheet per enemy type hold (poses, layout, height line), so the 21 drawn types can go to the Batch API?
-verdict:
+verdict: "21 of 22 types have a sprite-only sheet in the game ($0.57 in all); the sprite-only path (template + a strip of cut merc sprites) matches the mercs' look, Spirits drew a teal background and stays on its family art, and the five splash-version sheets wait for the designer's comparison"
 decisions: [D-1103]
-commit:
+commit: 9f3517984
 ---
 
 ## Question
@@ -75,5 +75,50 @@ The designer's answer (point 169) replaced the layout below: no taunt, no walk, 
 
 **Cutter test (the trial sheets).** All eight boxes found on all three sheets. The orc's drawn drop shadow came out dark magenta under the feet; the cutter now keys magenta-hued pixels out of the bottom 6% of the figure.
 
+**The set (Batch API, run `set`: 22 sprite-only sheets with the template and the style strip, $0.313).** All 22 came back in about 25 minutes. The cutter found all eight boxes on every sheet. Contact sheet: `samples/contact-22.jpg`. Seen in passing (no per-sheet review, no re-rolls, per the designer):
+- **Spirits (antlered forest spirit): unusable.** The sheet came back on a dark teal glow background instead of magenta, and the figure fills its box, ignoring the head line. Cut, every frame carries a teal box, so it is **not wired**: Spirits keeps its old family art. Proposed re-roll: this one sheet (about $0.015 on Batch), the body line made less glowy ("its body softly lit", not "glowing softly from within").
+- Inquisitors: the wind-up's flaming sword touches the canvas top (14 px). Fine for a placeholder.
+- The other 20 look on model: wind-ups inside their boxes, corpses compact in their slots (bones, a puddle, a stone heap, a coiled drake, slumped people), cast pairs readable.
+
+**The five-type comparison (run `cmp5`: Greenskins, Beasts, Skeletons, Slimes, Dragons; a splash, then the sheet with the template and the splash, as for the mercs; $0.123).** Images: `samples/compare-<type>.jpg` and `samples/compare-all.jpg` (splash | sheet with the splash | sheet without). Not wired. Seen in passing: the with-splash sheets copy the splash's richer, grittier rendering (the skeleton's tattered tabard, the slime's glossy core), so they read a notch more detailed than the merc sprites; the sprite-only sheets are cleaner and closer to the mercs' mini look. The with-splash grizzly drew the same teal glow background as Spirits (2 of 27 sheets in all have it).
+
+**In the game (branch `code/foe-sprites`).** `cut-foe-sheets.py set` wrote 21 types × 9 files (eight frames and the face) to `v5/public/img/units/foes/type/` (a folder of its own: the type slugs Eldritch and Unknown are also the old family sheets' names, and the first cut overwrote them; restored). `look.ts` keys foe art by the quest's `foeType` (`foePlay`, `foeFrames`, `foeTypeImg`, `foeCasts`), with the old family art as the fallback for a type without a sheet (Spirits today):
+- idle loops base-1 and base-2; foes enter in base-1 while the ground scrolls (no walk frame);
+- the beat's wind-up and blow are the attack pair, or the cast pair for a foe whose archetype is Magic or Spirit or whose ability works by an effect (heal, self-heal, ward, rally, inspire, empower, weaken, area weaken, mark, area, slow area, area stun, area DoT, pure DoT, slow pure DoT);
+- hurt is damaged; a downed foe lies as its corpse in its slot, its bars hidden (it no longer fades out);
+- the sprite (`ui.tsx FoeSprite`) is a 640 × 768 canvas at the v3 mercs' scale, so each foe's drawn height reads true beside the mercs; a boss is 1.3× bigger. The stage mirrors it; the wide frames stand on the box's right edge, so the mirrored body stays put and the reach runs left.
+- The quest card shows the type's face (cut from base-1's head), else its idle. Run.tsx preloads all eight frames.
+- Checks: typecheck clean; `test/gui/foes.mjs` on port 5199 (AI off, `/ai/` aborted): the poster shows the Demons face; on the stage the foes walk in, a demon's cast blasts left with its body in place, a hurt foe, a corpse kneeling in its slot; no broken image, no console error. No suite or golden run (art and UI only).
+
+**Spend: $0.566 in all (`cost.json`, 37 calls):** trials $0.130 direct (5 sheets), the set $0.313, the comparison $0.123 (5 splashes $0.043, 5 sheets $0.081). Two pollers wrote `cost.json` at once and dropped the five splash lines; they were re-logged from the batch's output file (`relogged: true`).
+
+## The 22 figures
+
+| Type | Figure | Height |
+|---|---|---|
+| Greenskins | orc bruiser, cleaver-axe, fire bomb | 205 cm |
+| Vampires | vampire noblewoman, claws, blood-light magic | 178 cm |
+| Skeletons | skeleton warrior, short sword and round shield | 180 cm |
+| Ghosts | hooded wraith with a lantern | 195 cm |
+| Constructs | clockwork automaton, tower shield and flamer | 230 cm |
+| Gargoyles | stone gargoyle, stone fists | 210 cm |
+| Spirits | antlered forest spirit with a crystal staff (not wired) | 200 cm |
+| Slimes | green slime in a rusty helmet | 130 cm |
+| Demons | horned demon brute, hellfire greatsword | 225 cm |
+| Cultists | robed cultist, ritual dagger and hex fire | 170 cm |
+| Eldritch | floating eye-and-tentacle watcher | 200 cm |
+| Ensorcelled thralls | spellbound swordsman with puppet strings of light | 182 cm |
+| Soldiers | shield-line soldier, arming sword and kite shield | 183 cm |
+| Tribesmen | tribal spear warrior with javelins and a bone rattle | 188 cm |
+| Inquisitors | inquisitor knight, burning longsword | 176 cm |
+| Insects | giant mantis | 200 cm |
+| Plants | carnivorous bloom on root legs | 190 cm |
+| Mermen | merman trident fighter | 190 cm |
+| Beasts | grizzly bear on its hind legs | 240 cm |
+| Dragons | rearing red drake | 270 cm |
+| Bandits | outlaw cutthroat with two curved daggers | 172 cm |
+| Unknown | hooded, masked stranger with a curved blade | 180 cm |
 
 ## Verdict
+
+The merc pipeline carries over to the foe sheet: the two-row layout, the taller boxes, the narrow corpse and the cast pair all drew as asked on 20 of 22 sprite-only sheets. Without a splash, text and template alone drift from the mercs' look (taller proportions, the head line moved); a strip of cut merc sprites as a second input image fixes that for about $0.002 a sheet. 21 types are in the game, keyed by enemy type with the family art as the fallback. For the designer: the splash comparison on five types, and one re-roll to pick (Spirits).
