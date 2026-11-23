@@ -174,8 +174,13 @@ mark.vo { background: #cfe6d6; color: var(--ink); border-radius: 3px; padding: 0
 code { font: 500 .9em var(--mono); }
 
 /* the hoard in the background (D-1103 point 176) */
-.prop.far { z-index: 0; } .prop.prisoner img { filter: brightness(.22) saturate(0) drop-shadow(0 0 3px #c08cf0) drop-shadow(0 0 10px rgba(192,140,240,.8)); } .prop.far img { filter: brightness(.88) saturate(.9) drop-shadow(0 0 10px rgba(232,194,90,.55)); }
+.prop { transition: left 1.2s cubic-bezier(.3,.1,.2,1), bottom 1.2s cubic-bezier(.3,.1,.2,1), width 1.2s cubic-bezier(.3,.1,.2,1), opacity .5s; }
+.prop img { transition: filter 1s; }
+.prop.front { z-index: 2; } .farglow { transition: opacity .5s; } .farglow.gone { opacity: 0; }
+.prop.far { z-index: 0; }  .prop.far img { filter: brightness(.88) saturate(.9) drop-shadow(0 0 10px rgba(232,194,90,.55)); }
 .farglow { position: absolute; bottom: 31%; width: 15%; aspect-ratio: 2.4; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgba(232,194,90,.45), transparent); pointer-events: none; }
+/* the prisoner stays a shadow: the recruit is an Unknown until the fort (after .prop.far img, so it wins) */
+.stage .prop.prisoner img { filter: brightness(.22) saturate(0) drop-shadow(0 0 3px #c08cf0) drop-shadow(0 0 10px rgba(192,140,240,.8)); }
 /* loot on the stage, then into the bag */
 .lootshow { position: absolute; left: 50%; top: 9%; transform: translateX(-50%); display: flex; gap: clamp(6px, 2vw, 22px); z-index: 5; pointer-events: none; }
 .li { --rc: var(--gold-l); position: relative; display: grid; justify-items: center; gap: 6px; width: clamp(62px, 11vw, 124px); transition: transform .55s cubic-bezier(.2,1.5,.4,1), opacity .25s; }
@@ -625,12 +630,21 @@ code { font: 500 .9em var(--mono); }
       async play(st, g) {
         clearStage(); const chest = hoardOn(false); squadOn(st, 'idle', SPREAD);
         for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: 0, max: o.hp, scale: o.scale, nobar: true, frame: 'corpse' });
-        card('The hoard opens', 'The chest opens and the prisoner is freed. Each piece shows on the stage from where it came, then goes into the bag. The recruit stays an Unknown: you meet them at the fort.', '',
+        card('The hoard opens', 'The fallen fade away and the guarded hoard comes forward from the background into their place. The chest opens and the prisoner is freed; each piece shows on the stage from where it came, then goes into the bag. The recruit stays an Unknown: you meet them at the fort.', '',
           'The toll chest: 120 gold, Hides ×6, Gems ×2. The freed prisoner: an Unknown recruit (2★).');
-        await sleep(500, g); chest.querySelector('img').src = A['prop-chest-open']; chest.prisoner.querySelector('img').src = A['prisoner-idle']; stage.querySelector('.tag.guard')?.remove();
+        // D-1103 point 178: the fallen fade out, then the hoard comes from the background to the foreground, into their place
+        await sleep(500, g);
+        for (const o of BOSS) units[o.id].el.style.opacity = '0';
+        stage.querySelector('.tag.guard')?.remove(); stage.querySelector('.farglow')?.classList.add('gone');
+        await sleep(600, g);
+        const pr = chest.prisoner;
+        chest.classList.remove('far'); chest.classList.add('front'); Object.assign(chest.style, { left: '66%', bottom: '6%', width: '17%' });
+        pr.classList.add('front'); Object.assign(pr.style, { left: '83%', bottom: '5%', width: '30%' });
+        await sleep(1300, g);
+        chest.querySelector('img').src = A['prop-chest-open']; pr.querySelector('img').src = A['prisoner-idle'];
         for (const m of SQUAD) if (units[m.id].hp > 0) frame(units[m.id], 'celebrate');
         const nb = structuredClone(st); for (const x of HOARD) { if (x.gold) nb.gold += x.gold; else nb.bag.push(x); }
-        await sleep(300, g); await lootShow(g, HOARD, { x: .43, b: 40 }, nb);
+        await sleep(400, g); await lootShow(g, HOARD.map(x => (x.unk ? { ...x, from: { x: .83, b: 28 } } : x)), { x: .66, b: 18 }, nb);
       } });
     B.push({ node: null, title: 'Quest complete',
       apply() {},
