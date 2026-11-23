@@ -2,46 +2,45 @@
   "locationType": "Wilderness", "enemy": "Bandits", "location": "The robbers' woods",
   "curios": {
     "gold": [
-      {"name": "Buried strongbox", "type": "Hidden treasure", "form": "object", "look": "an iron-banded box half dug out of the leaf litter at the foot of a notched tree", "skills": ["Athletics", "Roguery", "Mining"]},
-      {"name": "Toll box", "type": "Stash", "form": "object", "look": "a padlocked money box nailed to a post, a rope strung from it across the track", "skills": ["Roguery", "Smithing", "Melee"]}
+      {"name": "Buried strongbox", "type": "Hidden treasure", "form": "object", "look": "an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp", "skills": ["Athletics", "Roguery", "Mining"]},
+      {"name": "Toll box", "type": "Stash", "form": "object", "look": "a padlocked iron money box nailed to a weathered wooden post, a frayed rope tied to the post", "skills": ["Roguery", "Smithing", "Melee"]}
     ],
     "lootbox": [
-      {"name": "Hollow-tree drop", "type": "Lucky find", "form": "object", "look": "a sealed coffer wedged deep in a hollow oak, a rag tied on the branch above", "skills": ["Nature", "Athletics", "Survival"]}
+      {"name": "Hollow-tree drop", "type": "Lucky find", "form": "object", "look": "a squat hollow oak stump, a small sealed coffer wedged in its dark opening, a red rag tied to a twig", "skills": ["Nature", "Athletics", "Survival"]}
     ],
     "recruit": [
-      {"name": "Bound traveller", "type": "Rescue", "form": "person", "look": "a caravan guard tied to a tree and gagged, bruised but awake", "skills": ["Roguery", "Ranged", "Doctor"]},
-      {"name": "Turncoat robber", "type": "Hire", "form": "person", "look": "a scarred robber sitting apart at his own small fire, his gear packed to leave", "skills": ["Negotiation", "Leadership", "Intimidation"]}
+      {"name": "Prisoner tied to a tree", "type": "Rescue", "form": "person", "look": "coils of rope around a stout tree trunk, a torn travelling pack and a dropped hat at its foot", "skills": ["Roguery", "Ranged", "Doctor"]},
+      {"name": "Bandit about to quit", "type": "Hire", "form": "person", "look": "a small campfire apart from the others, a rolled bedroll and a packed knapsack beside it", "skills": ["Negotiation", "Leadership", "Intimidation"]}
     ],
     "captive": [
-      {"name": "Fleeing lookout", "type": "Capture", "form": "person", "look": "a lean robber running off between the trunks with a horn at his belt", "skills": ["Ranged", "Athletics", "Survival"]}
+      {"name": "Fleeing lookout", "type": "Capture", "form": "person", "look": "a brass signal horn on a cord lying in trampled ferns, snapped branches beside it", "skills": ["Ranged", "Athletics", "Survival"]}
     ],
     "material": [
-      {"name": "Lightning-struck oak", "type": "Harvest", "form": "object", "look": "an old oak split down the middle, its heartwood black and hard as iron", "skills": ["Crafting", "Nature", "Melee"]}
+      {"name": "Lightning-struck oak", "type": "Harvest", "form": "object", "look": "a short broken oak trunk split down the middle by lightning, its exposed heartwood charred black", "skills": ["Crafting", "Nature", "Melee"]}
     ],
     "goods": [
-      {"name": "Plunder cart", "type": "Storage", "form": "object", "look": "a stolen wagon of cloth bales and casks, one wheel off, an ox still in the traces", "skills": ["Crafting", "Animal Handling", "Athletics"]}
+      {"name": "Plunder cart", "type": "Storage", "form": "object", "look": "a wooden farm cart piled with cloth bales and casks, one wheel off and lying against it", "skills": ["Crafting", "Animal Handling", "Athletics"]}
     ],
     "item": [
-      {"name": "Fence's trunk", "type": "Cabinet", "form": "object", "look": "a locked travelling trunk of stolen fineries sorted for sale, a ledger strapped to the lid", "skills": ["Roguery", "Lore", "Artistry"]}
+      {"name": "Fence's trunk", "type": "Cabinet", "form": "object", "look": "a brass-cornered travelling trunk, its lid locked, a leather ledger strapped on top", "skills": ["Roguery", "Lore", "Artistry"]}
     ],
     "healing": [
-      {"name": "Charcoal burner's hut", "type": "Rest spot", "form": "object", "look": "a smoky turf hut with a stew pot over the fire, the old burner in the doorway", "skills": ["Negotiation", "Cooking", "Survival"]}
+      {"name": "Charcoal burner's hut", "type": "Rest spot", "form": "object", "look": "a small domed turf hut with a smoking chimney hole, a stew pot hung over a fire at its door", "skills": ["Negotiation", "Cooking", "Survival"]}
     ],
     "injure": [
-      {"name": "Tripwire volley", "type": "Trap", "form": "object", "look": "a rack of crossbows lashed in the bushes, a cord running low across the path", "skills": ["Roguery", "Survival", "Athletics"]}
+      {"name": "Tripwire volley", "type": "Trap", "form": "object", "look": "a wooden rack of four loaded crossbows lashed together in a low bush, a taut cord running from the triggers", "skills": ["Roguery", "Survival", "Athletics"]}
     ],
     "strengthen": [
-      {"name": "Robbers' arms cache", "type": "Arms cache", "form": "object", "look": "a tarp pulled over spare crossbows, bundles of bolts and a pot of pitch", "skills": ["Smithing", "Ranged", "Crafting"]}
+      {"name": "Robbers' arms cache", "type": "Arms cache", "form": "object", "look": "a patched tarp half pulled off a pile of spare crossbows, bundled bolts and a clay pot of pitch", "skills": ["Smithing", "Ranged", "Crafting"]}
     ],
     "weaken": [
-      {"name": "Fouled stream", "type": "Sickness", "form": "ground", "look": "a brown stream with offal dumped upstream, the only water for miles", "skills": ["Nature", "Alchemy", "Doctor"]}
+      {"name": "Fouled stream", "type": "Sickness", "form": "ground", "look": "a strip of brown, scummy stream water across the ground, animal bones and offal on its bank", "skills": ["Nature", "Alchemy", "Doctor"]}
     ],
     "gate": [
-      {"name": "Felled-tree barricade", "type": "Barrier", "form": "object", "look": "great trunks dropped across the track, a sentry horn hung above them", "skills": ["Athletics", "Crafting", "Melee"]}
+      {"name": "Felled-tree barricade", "type": "Barrier", "form": "object", "look": "three great felled tree trunks stacked across the way, sharpened branches jutting out, a horn hung on a stake above", "skills": ["Athletics", "Crafting", "Melee"]}
     ],
     "wound": [
-      {"name": "Hidden archer", "type": "Lurker", "form": "person", "look": "a robber in a leafy blind high in an oak, an arrow on the string", "skills": ["Ranged", "Survival", "Magic"]},
-      {"name": "Bear trap", "type": "Trap", "form": "object", "look": "a rusted iron jaw-trap half hidden in the leaves", "skills": ["Roguery", "Survival", "Nature"]}
+      {"name": "Hidden archer's blind", "type": "Lurker", "form": "object", "look": "a leafy hunting blind of woven branches on a platform in an oak fork, an arrow tip showing through the leaves", "skills": ["Ranged", "Survival", "Magic"]}
     ]
   },
   "rooms": [
@@ -53,6 +52,8 @@
     {"name": "The old oak glade", "look": "a sunlit glade round one ancient oak, ferns and fallen branches", "curioTypes": ["Harvest", "Hidden treasure", "Lucky find"], "hosts": ["curio", "fight"]},
     {"name": "Robbers' camp", "look": "lean-tos round a cookfire, loot piled under tarps, a stewpot on a tripod", "curioTypes": ["Stash", "Rescue", "Hire", "Storage", "Cabinet", "Arms cache"], "hosts": ["curio", "fight"]},
     {"name": "Stream ford", "look": "a shallow ford over stepping stones, reeds and a muddy bank", "curioTypes": ["Hidden treasure", "Capture", "Sickness", "Barrier"], "hosts": ["curio", "fight"]},
+    {"name": "Thorn thicket", "look": "a narrow path squeezed through thorny scrub, low branches overhead", "curioTypes": ["Trap", "Lurker", "Lucky find"], "hosts": ["curio", "fight"]},
+    {"name": "Hilltop clearing", "look": "a bare rise above the treetops, a cold beacon pile of logs, wind-bent grass", "curioTypes": ["Capture", "Stash", "Rest spot"], "hosts": ["curio", "fight"]},
     {"name": "Sunken road", "look": "a deep cutting between root-hung banks, an overturned coach in the middle", "curioTypes": [], "hosts": ["fight", "boss"]},
     {"name": "The hideout", "look": "a cave mouth behind a log wall, lanterns and stolen goods inside", "curioTypes": [], "hosts": ["fight", "boss"]}
   ],

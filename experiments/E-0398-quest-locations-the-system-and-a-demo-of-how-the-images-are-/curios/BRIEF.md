@@ -1,4 +1,4 @@
-# Brief: the curios and rooms of one location type (E-0398 version 17, D-1103 point 221)
+# Brief: the curios and rooms of one location type (E-0398 version 18, D-1103 points 221-222)
 
 You design, for **each of the 22 LOCATIONS of one location type**, its curios (for all 13 prizes and hazards) and its rooms. One JSON file per LOCATION. Read this whole brief first; the input data is `curios/input.json` (the key is your location type; each entry: the enemy type, the LOCATION's name and line, the enemy's signs, its lair, and its lean 1-3: 3 = the enemy's home).
 
@@ -36,19 +36,20 @@ A fantasy mercenary-company game. A **quest** sends a squad of mercs to one **LO
 
 ## The rules for curios
 
-1. **Every key gets one curio. Two only when both are strong and clearly different** (a different form or a different curio type, not two flavours of one thing). Most keys have one.
+1. **Every key gets one curio. Two only when both are strong and clearly different** (a different form or a different curio type, not two flavours of one thing), and **at most two keys of a LOCATION have two**. Most keys have one.
 2. **Generic where it can be, flavoured where it shines.** A curio that fits any enemy here (a rope bridge, a woodcutter's hut) is good, and *reuse the exact same name* across the LOCATIONS of your type where it really is the same thing, so the merge pass can join them. But a curio that shows this enemy or this place well (a blood-wine cask in the vampire cellars, an egg sac in a hive) is welcome: the designer likes curios that represent the faction and the place.
 3. **Names** are plain and short: "Hanging cage", "Miser's strongbox", "Rope bridge". No proper nouns. One curio can serve several keys: a prison cell under both `recruit` and `captive` with the same name is fine and good.
-4. **The look** is one line, the thing alone as its picture will show it (no room around it, no squad): "an iron cage hung from a branch, a ragged man inside". Adults only.
-5. **Skills: 1-4 per curio, each one a real way to deal with it**, from this list of 21: Melee, Ranged, Magic, Spirit (the combat skills count too), Nature, Athletics, Cooking, Crafting, Tailoring, Mining, Artistry, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Survival. Spread them: across your 22 LOCATIONS every skill should appear often, and Roguery and Athletics must not take over. A curio with one obvious skill gets one; four only when all four make sense.
-6. **Curio types:** use the starting types above. You may add a new curio type when no starting type fits; give it a short name and list it, with a one-line meaning, in `newTypes`. A curio type may appear under several keys (Trap under `injure` and `wound`, Hidden treasure under `gold`, `material` and `item`).
+4. **The look is an image prompt:** one line, the thing alone as its picture will show it, cut out on a plain background (no room around it, no squad, no sky): concrete shapes, materials and colours a painter can draw ("an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp"). No writing or symbols to read, no feelings or story ("the only water for miles" can't be drawn), nothing that needs a second scene. Keep the size sensible for something standing in a side-on room (a trunk, a cart, a stump, not a whole forest).
+5. **Recruit and captive curios never fix the person.** The ticket can give anyone (any people, sex or trade), so the curio names the situation, not who: "Bandit about to quit", not "scarred robber". Their look draws only the props of the situation (coils of rope round a trunk and a dropped pack; a small apart campfire, a rolled bedroll and a packed knapsack); the person is the ticket's own unit art, placed in by the game. The same goes for any person-form curio whose person is not fixed by the game (a lurker: draw the blind, not the archer). A hazard's person who is always the same kind (a herb-wife healer) may be drawn.
+6. **Skills: 1-4 per curio, each one a real way to deal with it**, from this list of 21: Melee, Ranged, Magic, Spirit (the combat skills count too), Nature, Athletics, Cooking, Crafting, Tailoring, Mining, Artistry, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Survival. Spread them: across your 22 LOCATIONS every skill should appear often, and Roguery and Athletics must not take over. A curio with one obvious skill gets one; four only when all four make sense.
+7. **Curio types:** use the starting types above. You may add a new curio type when no starting type fits; give it a short name and list it, with a one-line meaning, in `newTypes`. A curio type may appear under several keys (Trap under `injure` and `wound`, Hidden treasure under `gold`, `material` and `item`).
 
 ## The rules for rooms
 
-1. **8-10 rooms a LOCATION**, more when the place logically has more spots (a town, a castle). Each room: a short name, a one-line look (the spot itself: what fills the back, what the ground is; the enemy's signs will be added by the code), its `curioTypes`, its `hosts`.
+1. **12 rooms a LOCATION** (up to 14 when the place logically has more spots: a town, a castle). Each room: a short name, a one-line look (the spot itself: what fills the back, what the ground is; the enemy's signs will be added by the code), its `curioTypes`, its `hosts`.
 2. **Most rooms host fights** (variety: the designer wants places able to be used for fights). A room with `curio` in `hosts` lists the curio types that can stand in it (a cage fits the camp's edge; a spring fits the glade); a room without `curio` has an empty list.
 3. **At least two rooms host `boss`**: the enemy's lair built into this place (the input's `lair`) is one; another strong set-piece spot is the other. The boss room shows the quest's other loot piled in its background.
-4. **Coverage** (the checker enforces it): every curio type you used in this LOCATION's curios stands in at least two rooms; at least 5 rooms host `fight`; and any quest (one prize curio, two hazard curios, two fights, the boss) can always be given six different rooms.
+4. **Coverage** (the checker enforces it): a LOCATION need not use every curio type, but every curio type it uses stands in at least two rooms; at least 5 rooms host `fight`; and any quest (one prize curio, two hazard curios, two fights, the boss) can always be given six different rooms.
 
 ## The output
 

@@ -194,6 +194,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 
 - **Version 16 (point 220):** all 220 LOCATIONS one option, general place names; injuries with values off the task list.
 - **Version 17 (point 221):** "role ideas" renamed curio types (a concept), with types for the six hazards too; a trial of one LOCATION's curios and rooms (Bandits in the Wilderness: 16 curios with 1-4 skills each, 10 rooms with curio types and hosts), by Claude; the brief for the other 219 (`curios/BRIEF.md`, one agent a location type) and the checker (`curios/check.mjs`), which places every longest quest in six different rooms. The two agents started were stopped for the trial, before writing anything.
+- **Version 18 (point 222):** the trial revised: recruit and captive curios name the situation, never the person (looks draw the props, the ticket's unit art is the person); looks written as image prompts; at most two keys with two curios (Wound back to one); 12 rooms (Thorn thicket, Hilltop clearing added); the brief and checker enforce it.
 
 ## Verdict
 

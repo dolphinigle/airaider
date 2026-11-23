@@ -51,8 +51,10 @@ for (const { enemy } of input[type]) {
       used.add(c.type);
     }
   }
+  const doubled = KEYS.filter((k) => d.curios?.[k]?.length === 2);
+  if (doubled.length > 2) E(`at most two keys may have two curios, here ${doubled.length}: ${doubled.join(', ')}`);
   const rooms = d.rooms;
-  if (!Array.isArray(rooms) || rooms.length < 8 || rooms.length > 14) { E('8-14 rooms'); continue; }
+  if (!Array.isArray(rooms) || rooms.length < 12 || rooms.length > 14) { E('12 rooms (up to 14 where the place has more spots)'); continue; }
   for (const r of rooms) {
     if (!r.name || !r.look) E(`room "${r.name}": name and look required`);
     if (!Array.isArray(r.hosts) || !r.hosts.length || r.hosts.some((h) => !HOSTS.includes(h))) E(`room "${r.name}": hosts from ${HOSTS.join(', ')}`);
