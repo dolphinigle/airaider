@@ -741,11 +741,11 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** not on paper yet.
 - **Status:** the counts, the prize's two forms and the order the designer's; that the gold form is the fallback when the reward has no piece, the node table, the lean on the node, the deterrent's HP and the fail on hard and nightmare only are Claude's.
 
-**R102. Abilities and mods are one system for foes and mercs, priced together.** Every ability is worth 100 on the one rule (Foe Archetypes section 4): an effect keeps its standard size, the damage part takes what it leaves, and an effect's worth is read from its user's own damage against its allies' (a merc's damage × is 1, R94; a foe's its archetype's share). A class's merc pool is the union of its four archetypes' pools (Melee 13, Ranged 12, Magic 14, Spirit 15). The mercs take the same ability-mod pool (Foe Archetypes 5b) plus the passive mods (mercs only). One name set; the AI names each merc's own ability as before and never a foe's.
-- Designer: "from now one make sure to balance the abilities TOGETHER. abilities are only ONE SYSTEM, used for both enemies and mercs." / "IN GENERAL UNIFY THE ABILITY/MODS SYSTEM. its ONE system now." / "so balance will happen for both." / "names should be the same. AI will name merc ability as before." / "AI SHOULDNT NAME FOE AIBLITYES" (D-1103 point 165).
+**R102. Abilities and mods are one system for foes and mercs, priced together.** Every ability is worth 100 on the one rule (Foe Archetypes section 4): an effect keeps its standard size, the damage part takes what it leaves, and an effect's worth is read from its user's own damage against its allies' (a merc's damage × is 1, R94; a foe's its archetype's share). A class's merc pool is its four archetypes' pools, less the designer's cuts (point 166): Melee 13, Ranged 9, Magic 11, Spirit 14; Mark is foe-only, Empower in no merc pool. Derived for a merc (damage × 1, its allies alike): Rally worth 19 (damage 81), Inspire 27 (damage 73). The mercs take the same ability-mod pool (Foe Archetypes 5b) plus the passive mods (mercs only). One name set; the AI names each merc's own ability as before and never a foe's.
+- Designer: "from now one make sure to balance the abilities TOGETHER. abilities are only ONE SYSTEM, used for both enemies and mercs." / "IN GENERAL UNIFY THE ABILITY/MODS SYSTEM. its ONE system now." / "so balance will happen for both." / "names should be the same. AI will name merc ability as before." / "AI SHOULDNT NAME FOE AIBLITYES" (D-1103 point 165); "remove empower, area dot, guard from ranged. remove mark, thats enemy only. remove guard and brace from magic." (point 166).
 - **Reads:** Foe Archetypes sections 2, 4, 5, 5b; R94.
 - **Check:** not on paper yet.
-- **Status:** ruled; the mercs still fight on the old moves and mods (the build is next).
+- **Status:** ruled; the build is D-1109 (in progress).
 
 ### Notes, not checked
 

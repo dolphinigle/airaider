@@ -25,11 +25,11 @@ export const elementType = (w: string | null): DamageType | null => (!w ? null :
 
 /**
  * The build spec section 2 (no new images): each type's art is the nearest existing family's sheet. Undead: Skeletons, Ghosts, Vampires;
- * Beast: Beasts, Insects, Dragons, Slimes, Plants, Ogres; Construct: Constructs, Gargoyles; Eldritch: Eldritch, Spirits, Demons; the rest Humanoid (Unknown its own).
+ * Beast: Beasts, Insects, Dragons, Slimes, Plants; Construct: Constructs, Gargoyles; Eldritch: Eldritch, Spirits, Demons; the rest Humanoid (Unknown its own).
  */
 const ART: Record<string, Family> = {
   Skeletons: 'Undead', Ghosts: 'Undead', Vampires: 'Undead',
-  Beasts: 'Beast', Insects: 'Beast', Dragons: 'Beast', Slimes: 'Beast', Plants: 'Beast', Ogres: 'Beast',
+  Beasts: 'Beast', Insects: 'Beast', Dragons: 'Beast', Slimes: 'Beast', Plants: 'Beast',
   Constructs: 'Construct', Gargoyles: 'Construct', Eldritch: 'Eldritch', Spirits: 'Eldritch', Demons: 'Eldritch', Unknown: 'Unknown',
 };
 export const artFamily = (type: string): Family => ART[type] ?? 'Humanoid';
