@@ -58,6 +58,19 @@ for f in sorted(os.listdir(RAW)):
     checks[id_] = c
     print(id_, json.dumps(c))
 
+# round 2 (point 201): every room is method B, so every image is keyed
+RAW2 = os.path.join(HERE, 'raw2')
+for f in sorted(os.listdir(RAW2)) if os.path.isdir(RAW2) else []:
+    if not f.endswith('.png'): continue
+    id_ = 'r2-' + f[:-4]
+    rgb = np.array(Image.open(os.path.join(RAW2, f)).convert('RGB')); h = rgb.shape[0]
+    rgba, alpha, m = key(rgb); gone = alpha < .5; kept = alpha >= 1
+    c = {'size': [rgb.shape[1], h], 'busy_top_mid_bottom': busy(rgb), 'keyed_top_mid_bottom': bands(gone, h), 'keyed_all': round(float(gone.mean()), 3),
+         'pink_left_in_kept': round(float(((m > 40) & kept).sum() / max(kept.sum(), 1)), 4),
+         'keyed_at_edges_left_right': [round(float(gone[:, :8].mean()), 3), round(float(gone[:, -8:].mean()), 3)]}
+    A[id_] = uri(Image.fromarray(rgba, 'RGBA')); checks[id_] = c
+    print(id_, json.dumps(c))
+
 def sprite(p, scale=.5):
     im = Image.open(p).convert('RGBA')
     return uri(im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS), 80)
@@ -67,6 +80,11 @@ for k, p in SQUAD.items():
         A[f'u-{k}-{fr}'] = sprite(os.path.join(UNITS, f'{p}-{fr}.webp'))
 A['u-orc-idle'] = sprite(os.path.join(L3, 'greenskins-idle.webp'))
 A['u-vamp-idle'] = sprite(os.path.join(UNITS, 'foes/type/vampires-idle.webp'))
+A['u-orc-hurt'] = sprite(os.path.join(L3, 'greenskins-hurt.webp'))
+A['u-vamp-hurt'] = sprite(os.path.join(UNITS, 'foes/type/vampires-hurt.webp'))
+for k, p in SQUAD.items():
+    for fr in ('attack', 'celebrate'):
+        A[f'u-{k}-{fr}'] = sprite(os.path.join(UNITS, f'{p}-{fr}.webp'))
 out = 'const A = ' + json.dumps(A) + ';\n'
 open(os.path.join(HERE, 'assets.js'), 'w').write(out)
 json.dump(checks, open(os.path.join(HERE, 'checks.json'), 'w'), indent=1)

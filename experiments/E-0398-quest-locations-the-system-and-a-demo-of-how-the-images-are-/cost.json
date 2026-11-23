@@ -271,5 +271,357 @@
    "total_tokens": 353
   },
   "cost": 0.00932
+ },
+ {
+  "at": "2026-11-23T12:22:47.492Z",
+  "round": 2,
+  "tag": "anime-forest-1",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 891,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 379
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 1193
+  },
+  "cost": 0.01505
+ },
+ {
+  "at": "2026-11-23T12:22:47.727Z",
+  "round": 2,
+  "tag": "anime-castle-1",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 881,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 369
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 1183
+  },
+  "cost": 0.015
+ },
+ {
+  "at": "2026-11-23T12:23:27.773Z",
+  "round": 2,
+  "tag": "film-castle-1",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 321,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 321
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 623
+  },
+  "cost": 0.01066
+ },
+ {
+  "at": "2026-11-23T12:23:29.499Z",
+  "round": 2,
+  "tag": "film-forest-1",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 331,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 331
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 633
+  },
+  "cost": 0.01072
+ },
+ {
+  "at": "2026-11-23T12:23:49.286Z",
+  "round": 2,
+  "tag": "anime-forest-2",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2445,
+   "input_tokens_details": {
+    "image_tokens": 2020,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2747
+  },
+  "cost": 0.02735
+ },
+ {
+  "at": "2026-11-23T12:23:50.174Z",
+  "round": 2,
+  "tag": "film-forest-2",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1884,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 376
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2186
+  },
+  "cost": 0.023
+ },
+ {
+  "at": "2026-11-23T12:23:50.286Z",
+  "round": 2,
+  "tag": "anime-forest-3",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2461,
+   "input_tokens_details": {
+    "image_tokens": 2020,
+    "text_tokens": 441
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2763
+  },
+  "cost": 0.02743
+ },
+ {
+  "at": "2026-11-23T12:23:53.481Z",
+  "round": 2,
+  "tag": "anime-forest-4",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2463,
+   "input_tokens_details": {
+    "image_tokens": 2020,
+    "text_tokens": 443
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2765
+  },
+  "cost": 0.02744
+ },
+ {
+  "at": "2026-11-23T12:24:10.044Z",
+  "round": 2,
+  "tag": "anime-castle-2",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2432,
+   "input_tokens_details": {
+    "image_tokens": 2020,
+    "text_tokens": 412
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2734
+  },
+  "cost": 0.02728
+ },
+ {
+  "at": "2026-11-23T12:24:11.665Z",
+  "round": 2,
+  "tag": "film-forest-3",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1900,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 392
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2202
+  },
+  "cost": 0.02308
+ },
+ {
+  "at": "2026-11-23T12:24:13.661Z",
+  "round": 2,
+  "tag": "anime-castle-3",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2435,
+   "input_tokens_details": {
+    "image_tokens": 2020,
+    "text_tokens": 415
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2737
+  },
+  "cost": 0.02729
+ },
+ {
+  "at": "2026-11-23T12:24:14.231Z",
+  "round": 2,
+  "tag": "film-forest-4",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1902,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 394
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2204
+  },
+  "cost": 0.02309
+ },
+ {
+  "at": "2026-11-23T12:24:29.786Z",
+  "round": 2,
+  "tag": "film-castle-2",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1871,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 363
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2173
+  },
+  "cost": 0.02294
+ },
+ {
+  "at": "2026-11-23T12:24:32.204Z",
+  "round": 2,
+  "tag": "anime-castle-4",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2446,
+   "input_tokens_details": {
+    "image_tokens": 2020,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2748
+  },
+  "cost": 0.02735
+ },
+ {
+  "at": "2026-11-23T12:24:35.055Z",
+  "round": 2,
+  "tag": "film-castle-3",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1874,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 366
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2176
+  },
+  "cost": 0.02295
+ },
+ {
+  "at": "2026-11-23T12:24:36.160Z",
+  "round": 2,
+  "tag": "film-castle-4",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1885,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 377
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 2187
+  },
+  "cost": 0.02301
  }
 ]

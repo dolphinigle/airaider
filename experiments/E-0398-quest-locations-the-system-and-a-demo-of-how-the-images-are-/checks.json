@@ -181,5 +181,357 @@
    2.4,
    4.9
   ]
+ },
+ "r2-anime-castle-1": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   13.9,
+   16.7,
+   8.8
+  ],
+  "keyed_top_mid_bottom": [
+   0.203,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.081,
+  "pink_left_in_kept": 0.0011,
+  "keyed_at_edges_left_right": [
+   0.148,
+   0.14
+  ]
+ },
+ "r2-anime-castle-2": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   15.0,
+   16.1,
+   8.5
+  ],
+  "keyed_top_mid_bottom": [
+   0.221,
+   0.045,
+   0.0
+  ],
+  "keyed_all": 0.104,
+  "pink_left_in_kept": 0.0046,
+  "keyed_at_edges_left_right": [
+   0.096,
+   0.0
+  ]
+ },
+ "r2-anime-castle-3": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   14.3,
+   14.6,
+   6.3
+  ],
+  "keyed_top_mid_bottom": [
+   0.072,
+   0.016,
+   0.0
+  ],
+  "keyed_all": 0.034,
+  "pink_left_in_kept": 0.0019,
+  "keyed_at_edges_left_right": [
+   0.0,
+   0.0
+  ]
+ },
+ "r2-anime-castle-4": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   14.2,
+   17.3,
+   9.1
+  ],
+  "keyed_top_mid_bottom": [
+   0.124,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.05,
+  "pink_left_in_kept": 0.0026,
+  "keyed_at_edges_left_right": [
+   0.0,
+   0.132
+  ]
+ },
+ "r2-anime-forest-1": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   13.3,
+   19.9,
+   9.1
+  ],
+  "keyed_top_mid_bottom": [
+   0.206,
+   0.007,
+   0.0
+  ],
+  "keyed_all": 0.084,
+  "pink_left_in_kept": 0.0074,
+  "keyed_at_edges_left_right": [
+   0.039,
+   0.0
+  ]
+ },
+ "r2-anime-forest-2": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   13.2,
+   21.4,
+   8.2
+  ],
+  "keyed_top_mid_bottom": [
+   0.209,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.084,
+  "pink_left_in_kept": 0.0084,
+  "keyed_at_edges_left_right": [
+   0.071,
+   0.0
+  ]
+ },
+ "r2-anime-forest-3": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   15.8,
+   22.2,
+   13.4
+  ],
+  "keyed_top_mid_bottom": [
+   0.167,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.067,
+  "pink_left_in_kept": 0.0064,
+  "keyed_at_edges_left_right": [
+   0.162,
+   0.0
+  ]
+ },
+ "r2-anime-forest-4": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   13.1,
+   23.4,
+   8.5
+  ],
+  "keyed_top_mid_bottom": [
+   0.101,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.04,
+  "pink_left_in_kept": 0.0046,
+  "keyed_at_edges_left_right": [
+   0.014,
+   0.072
+  ]
+ },
+ "r2-film-castle-1": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.4,
+   16.6,
+   9.7
+  ],
+  "keyed_top_mid_bottom": [
+   0.18,
+   0.002,
+   0.0
+  ],
+  "keyed_all": 0.073,
+  "pink_left_in_kept": 0.0022,
+  "keyed_at_edges_left_right": [
+   0.009,
+   0.0
+  ]
+ },
+ "r2-film-castle-2": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   12.1,
+   16.3,
+   8.8
+  ],
+  "keyed_top_mid_bottom": [
+   0.142,
+   0.071,
+   0.0
+  ],
+  "keyed_all": 0.081,
+  "pink_left_in_kept": 0.0129,
+  "keyed_at_edges_left_right": [
+   0.154,
+   0.143
+  ]
+ },
+ "r2-film-castle-3": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.0,
+   15.6,
+   12.5
+  ],
+  "keyed_top_mid_bottom": [
+   0.113,
+   0.042,
+   0.0
+  ],
+  "keyed_all": 0.06,
+  "pink_left_in_kept": 0.0023,
+  "keyed_at_edges_left_right": [
+   0.0,
+   0.0
+  ]
+ },
+ "r2-film-castle-4": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.0,
+   17.8,
+   8.4
+  ],
+  "keyed_top_mid_bottom": [
+   0.096,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.038,
+  "pink_left_in_kept": 0.0027,
+  "keyed_at_edges_left_right": [
+   0.0,
+   0.0
+  ]
+ },
+ "r2-film-forest-1": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.7,
+   16.2,
+   12.3
+  ],
+  "keyed_top_mid_bottom": [
+   0.134,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.053,
+  "pink_left_in_kept": 0.0059,
+  "keyed_at_edges_left_right": [
+   0.071,
+   0.0
+  ]
+ },
+ "r2-film-forest-2": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.9,
+   17.1,
+   11.2
+  ],
+  "keyed_top_mid_bottom": [
+   0.111,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.044,
+  "pink_left_in_kept": 0.0058,
+  "keyed_at_edges_left_right": [
+   0.037,
+   0.0
+  ]
+ },
+ "r2-film-forest-3": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   12.2,
+   20.0,
+   16.5
+  ],
+  "keyed_top_mid_bottom": [
+   0.133,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.053,
+  "pink_left_in_kept": 0.0059,
+  "keyed_at_edges_left_right": [
+   0.071,
+   0.0
+  ]
+ },
+ "r2-film-forest-4": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   8.1,
+   13.3,
+   9.1
+  ],
+  "keyed_top_mid_bottom": [
+   0.075,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.03,
+  "pink_left_in_kept": 0.0066,
+  "keyed_at_edges_left_right": [
+   0.0,
+   0.0
+  ]
  }
 }

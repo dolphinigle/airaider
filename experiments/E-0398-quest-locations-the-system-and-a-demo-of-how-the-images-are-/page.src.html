@@ -91,11 +91,34 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
   <p class="lede">Where a quest happens and what you see while it plays: the concepts, the list of location types, which enemy types camp where, the pool of scenes that keeps repeat runs fresh, and a live demo of three ways to make the images. Claude's draft for the designer, in the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#types">2 · The twelve location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#rooms"><b>Round 2 · rooms</b></a><a href="#concepts">1 · The concepts</a><a href="#types">2 · The twelve location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#scenes">4 · Scenes: the pool</a><a href="#demo">5 · How an image is made (demo)</a><a href="#light">6 · Hour and weather</a>
     <a href="#count">7 · Count and cost</a><a href="#games">8 · What other games do</a><a href="#ask">9 · For the designer</a>
   </nav>
 </header>
+
+<section id="rooms">
+  <div class="sec-head"><div class="eyebrow">Round 2 · point 201</div><h2>A LOCATION walked room to room, in the units' art style</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Method B</b> (the sky left magenta, filled by code); A is out. A sky behind is great (point 201).</li>
+    <li class="dec"><b>A LOCATION is one (location type, enemy type) pair, and it has ROOMS.</b> The squad fights in a room, walks off the right edge, and appears from the left in the next room (point 201).</li>
+    <li class="pro"><b>The art style, two tries.</b> Round 1 asked for hand-painted dark fantasy, while the units are anime gacha sprites with cel shading and clean lines. <b>Anime</b> passes the mercs' own style strip as a reference and asks for their line and shading, a little softer. <b>Anime film</b> asks for anime film background painting, text only. In both, rooms 2-4 take room 1 as a reference, so the four rooms read as one place.</li>
+    <li class="open"><b>Judge:</b> which style sits right behind the units? Do the four rooms feel like one place? Does the walk-off, walk-in read well, as a cut or a quick fade? Claude has not viewed these images.</li>
+  </ul>
+  <div class="demo">
+    <div class="stage"><canvas id="cv2" width="1280" height="720" aria-label="A location walked room to room"></canvas><div class="cap" id="cap2"></div></div>
+    <div class="controls">
+      <div class="row" id="q-loc"><span class="lbl">Location</span></div>
+      <div class="row" id="q-style"><span class="lbl">Style</span></div>
+      <div class="row" id="q-room"><span class="lbl">Room</span></div>
+      <div class="row" id="q-hour"><span class="lbl">Hour</span></div>
+      <div class="row" id="q-weather"><span class="lbl">Weather</span></div>
+      <div class="row" id="q-trans"><span class="lbl">Between</span></div>
+    </div>
+    <p class="note" id="measure2"></p>
+  </div>
+  <p class="note">Still to redo after the images: the location types list, to cover as wide as the enemy types do, so every enemy type has a sensible version of every type (point 201: "castle keep x spiders, does it make sense?"). Sections 1-9 below are round 1, kept for the record.</p>
+</section>
 
 <section id="concepts">
   <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes through scenes of one location</h2></div>
@@ -301,7 +324,8 @@ const LEAN = [
 }
 
 // ---------- the demo stage ----------
-const cv = document.getElementById('cv'), cx = cv.getContext('2d'), W = cv.width, H = cv.height;
+const cv = document.getElementById('cv'), W = cv.width, H = cv.height;
+let cx = cv.getContext('2d');
 const IMG = {};
 const load = k => IMG[k] || (IMG[k] = Object.assign(new Image(), { src: A[k] }));
 Object.keys(A).forEach(load);
@@ -423,7 +447,7 @@ function units(t) {
     const h = H * .40, w = h * im.width / im.height, x = W * (.08 + i * .12) + (walking ? Math.sin(t / 300 + i) * 4 : 0);
     cx.drawImage(im, x, foot - h + (walking && step ? -3 : 0), w, h);
   });
-  if (!walking) { const im = load(PAIRS[S.pair].foe); if (im.complete) { const h = H * .60, w = h * im.width / im.height; cx.drawImage(im, W * .68, foot - h, w, h); } }
+  if (!walking) { const im = load(PAIRS[S.pair].foe); if (im.complete) { const h = H * .60, w = h * im.width / im.height; cx.save(); cx.translate(W * .68 + w, 0); cx.scale(-1, 1); cx.drawImage(im, 0, foot - h, w, h); cx.restore(); } }
 }
 let pan = 0, last = 0, cutAt = 0, from = null;
 function frame(t) {
@@ -455,4 +479,94 @@ function frame(t) {
   requestAnimationFrame(frame);
 }
 ui(); requestAnimationFrame(frame);
+
+// ---------- round 2: a LOCATION walked room to room (point 201) ----------
+const cv2 = document.getElementById('cv2'), c2 = cv2.getContext('2d');
+const R = { loc: 'forest', style: 'anime', hour: 'noon', weather: 'clear', trans: 'cut' };
+const LOC2 = {
+  forest: { name: 'Greenskins in the Forest', foe: 'orc', indoor: [false, false, false, false], rooms: ['the forest edge', 'the camp', 'the stream crossing', 'the lair'] },
+  castle: { name: 'Vampires in the Castle', foe: 'vamp', indoor: [false, true, true, true], rooms: ['the courtyard', 'the great hall', 'the portrait gallery', 'the throne room (lair)'] },
+};
+const STY = { anime: 'anime, matched to the units', film: 'anime film painting' };
+const PH = { enter: 1900, fight: 2800, hoard: 1600, exit: 1900, fade: 450 };
+const Q = { room: 0, phase: 'enter', t0: null };
+const rk = i => `r2-${R.style}-${R.loc}-${i + 1}`;
+const g2 = new Map();
+function grade2(key, indoor) {
+  const k = key + '|' + R.hour + '|' + R.weather;
+  if (g2.has(k)) return g2.get(k);
+  const im = A[key] && load(key); if (!im || !im.complete || !im.naturalWidth) return null;
+  const c = document.createElement('canvas'); c.width = im.naturalWidth; c.height = im.naturalHeight;
+  const g = c.getContext('2d'); g.drawImage(im, 0, 0);
+  let hc = GRADE[R.hour]; if (indoor && R.hour === 'night') hc = [125, 100, 90];
+  for (const col of [hc, indoor ? null : WGRADE[R.weather]]) { if (!col) continue; g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgb(${col})`; g.fillRect(0, 0, c.width, c.height); }
+  g.globalCompositeOperation = 'destination-in'; g.drawImage(im, 0, 0);
+  g2.set(k, c); return c;
+}
+function withR(fn) { // the round-1 sky and weather helpers read S and draw on cx: point them at round 2 for one call
+  const s = { hour: S.hour, weather: S.weather }, ctx = cx; S.hour = R.hour; S.weather = R.weather; cx = c2;
+  try { fn(); } finally { S.hour = s.hour; S.weather = s.weather; cx = ctx; }
+}
+function ui2() {
+  seg('q-loc', Object.entries(LOC2).map(([k, v]) => [k, v.name]), () => R.loc, v => { R.loc = v; Q.room = 0; Q.phase = 'enter'; Q.t0 = null; });
+  seg('q-style', Object.entries(STY), () => R.style, v => { R.style = v; });
+  seg('q-room', LOC2[R.loc].rooms.map((n, i) => [i, `${i + 1} · ${n}`]), () => Q.room, v => { Q.room = v; Q.phase = 'enter'; Q.t0 = null; });
+  seg('q-hour', HOURS.filter(h => h !== 'as painted').map(h => [h, h]), () => R.hour, v => { R.hour = v; g2.clear(); });
+  seg('q-weather', WEATHERS.map(w => [w, w]), () => R.weather, v => { R.weather = v; g2.clear(); });
+  seg('q-trans', [['cut', 'a cut'], ['fade', 'a quick fade']], () => R.trans, v => { R.trans = v; });
+  const ids = LOC2[R.loc].rooms.map((_, i) => rk(i));
+  document.getElementById('measure2').textContent = 'Measured in code (not viewed): ' + ids.map(id => { const c = CHECKS[id]; if (!c) return `${id}: missing`;
+    return `${id.replace('r2-', '')}: sky keyed ${Math.round(c.keyed_all * 100)}%, pink left ${(c.pink_left_in_kept * 100).toFixed(1)}%`; }).join(' · ') + '.';
+}
+const ease = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
+function sprite2(key, x, foot, h, flip, alpha = 1, glow = null) {
+  const im = A[key] && load(key); if (!im || !im.complete) return;
+  const w = h * im.width / im.height;
+  c2.save(); c2.globalAlpha = alpha;
+  if (glow) { const g = c2.createRadialGradient(x + w / 2, foot - h * .35, 0, x + w / 2, foot - h * .35, h * .55); g.addColorStop(0, glow); g.addColorStop(1, 'rgba(0,0,0,0)'); c2.fillStyle = g; c2.fillRect(x - h * .2, foot - h, w + h * .4, h); }
+  if (flip) { c2.translate(x + w, 0); c2.scale(-1, 1); c2.drawImage(im, 0, foot - h, w, h); } else c2.drawImage(im, x, foot - h, w, h);
+  c2.restore();
+}
+function frame2(t) {
+  if (Q.t0 === null) Q.t0 = t;
+  const L = LOC2[R.loc], indoor = L.indoor[Q.room], boss = Q.room === L.rooms.length - 1;
+  let el = t - Q.t0;
+  const next = ph => { Q.phase = ph; Q.t0 = t; el = 0; };
+  if (Q.phase === 'enter' && el > PH.enter) next('fight');
+  else if (Q.phase === 'fight' && el > PH.fight) next(boss ? 'hoard' : 'exit');
+  else if (Q.phase === 'hoard' && el > PH.hoard) next('exit');
+  else if (Q.phase === 'exit' && el > PH.exit) { Q.room = (Q.room + 1) % L.rooms.length; next('enter'); ui2(); }
+  c2.fillStyle = '#000'; c2.fillRect(0, 0, W, H);
+  withR(() => drawSky(t, t * .03));
+  const land = grade2(rk(Q.room), indoor);
+  if (land) { const s = Math.max(W / land.width, H / land.height), w = land.width * s, h = land.height * s; c2.drawImage(land, (W - w) / 2, (H - h) / 2, w, h); }
+  const foot = H * .885, uh = H * .36, step = Math.floor(t / 170) % 2;
+  // the foes: two a room, one boss in the lair; they fall at the fight's end
+  const fe = Q.phase === 'fight' ? el / PH.fight : Q.phase === 'enter' ? 0 : 1;
+  if (Q.phase !== 'exit' && Q.phase !== 'hoard') {
+    const foes = boss ? [[.68, 1.4]] : [[.62, 1], [.79, 1]];
+    foes.forEach(([fx, sc], j) => {
+      const hitNow = Q.phase === 'fight' && fe < .82 && Math.floor(el / 420) % 3 === j % 3 && (el % 420) < 160;
+      const fall = Q.phase === 'fight' ? ease((fe - .82) / .18) : 0;
+      sprite2(`u-${L.foe}-${hitNow ? 'hurt' : 'idle'}`, W * fx, foot + fall * 20, H * .52 * sc, true, 1 - fall, boss ? `rgba(220,40,40,${.35 + .15 * Math.sin(t / 200)})` : null);
+    });
+  }
+  if (Q.phase === 'hoard') { const a = Math.sin(Math.min(1, el / PH.hoard) * Math.PI); const g = c2.createRadialGradient(W * .55, H * .62, 0, W * .55, H * .62, H * .45);
+    g.addColorStop(0, `rgba(255,215,90,${.55 * a})`); g.addColorStop(1, 'rgba(255,215,90,0)'); c2.fillStyle = g; c2.fillRect(0, 0, W, H); }
+  // the squad: walks in from the left, fights, walks off the right edge
+  ['brann', 'lyse', 'mira'].forEach((k, i) => {
+    const home = W * (.30 - i * .105);
+    let x = home, fr = 'idle';
+    if (Q.phase === 'enter') { x = -W * .25 - i * W * .06 + (home + W * .25 + i * W * .06) * ease(el / PH.enter * 1.05); fr = el < PH.enter * .95 ? (step ? 'walk' : 'walk-b') : 'idle'; }
+    if (Q.phase === 'fight') fr = fe < .82 && Math.floor(el / 420) % 3 === i ? 'attack' : 'idle';
+    if (Q.phase === 'hoard') fr = 'celebrate';
+    if (Q.phase === 'exit') { x = home + (W * 1.05 + i * W * .06 - home) * (el / PH.exit); fr = step ? 'walk' : 'walk-b'; }
+    sprite2(`u-${k}-${fr}`, x, foot + (fr.startsWith('walk') && step ? -3 : 0), uh / .93, false);
+  });
+  if (!indoor) withR(() => { weather(t, 1, false); fog(t); });
+  if (R.trans === 'fade') { let a = 0; if (Q.phase === 'exit') a = ease((el - (PH.exit - PH.fade)) / PH.fade); if (Q.phase === 'enter') a = 1 - ease(el / PH.fade); if (a > 0) { c2.fillStyle = `rgba(0,0,0,${a})`; c2.fillRect(0, 0, W, H); } }
+  document.getElementById('cap2').textContent = `${L.name} · room ${Q.room + 1} of ${L.rooms.length}: ${L.rooms[Q.room]} · ${STY[R.style]}`;
+  requestAnimationFrame(frame2);
+}
+ui2(); requestAnimationFrame(frame2);
 </script>

@@ -47,9 +47,27 @@ The code checks (keyed share in the top 40% / middle / bottom 25%; the pink left
 
 So B kept the land and opened the sky gaps and windows, and C's layers left their bands open as asked. The mid layer is dense: only 15% of its middle band is open, so little of the far layer shows. Its fringe is the highest, at 2%. In every A image the bottom band has the least detail, so the walking ground reads as clear, in code.
 
+### Round 2 (D-1103 point 201)
+
+The designer's verdict on round 1: B and C look best, A is out, B is the pick, and the sky behind is great. The art style needs fixing. A LOCATION has ROOMS, walked through: fight, walk off the right edge, appear from the left. The location types must cover wide.
+
+- **The setup:**
+  - `prompts2.mjs` and `gen2.mjs`, method B only: 2 locations (Greenskins in the Forest; Vampires in the Castle, with an outdoor courtyard and three indoor rooms) × 4 rooms × 2 styles = 16 images.
+  - **anime:** the mercs' style strip (E-0393 `style-ref.png`) as an input, asking for their line and cel shading, a little softer.
+  - **film:** anime film background painting, text only.
+  - Rooms 2-4 take room 1 as an input, so the rooms read as one place.
+  - The prompts were checked by a zero-context reader first. Its fixes were applied: the ground fills the bottom quarter, the log bridge is the walking ground, statues are allowed, and the input images are named.
+  - The first run's film room 1 failed: the edits endpoint needs an image, and that call has none. The rerun used the generations endpoint.
+- **Cost:** about $0.027 an image with the style strip, $0.023 with room 1 alone, $0.011 text only. The experiment's total is $0.48 (`cost.json`), under the $2 cap.
+- **The code checks** (`checks.json`):
+  - every room keyed some sky: 3-10% of the image, the windows 3-10% indoors;
+  - the pink left in the kept land is 0.1-1.3%;
+  - the stream crossing has the busiest bottom band in both styles (the stream in front).
+- **The demo:** the page's Round 2 section. The squad walks in from the left, fights two foes (a glowing boss in the lair), and walks off the right. The next room follows as a cut or a quick fade. The sky carries on across rooms; indoors, weather shows only through the windows. Page check: no errors, no sideways scroll.
+
 ## Verdict
 
-Waiting for the designer's look at the demo and answers to the five questions on the page.
+Waiting for the designer's look at round 2: the style, the rooms as one place, the cut or the fade.
 
 ## Next
 
