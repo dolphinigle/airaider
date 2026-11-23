@@ -7,7 +7,7 @@ decided-by: claude
 supersedes: []
 amends: []
 superseded-by:
-evidence: [E-0389]
+evidence: [E-0390]
 sources: []
 ---
 
@@ -98,4 +98,4 @@ and Withering Blast are gone); healing and warding abilities keep the "keeps the
 - design/combat.md's classes, moves and mods sections rewritten to the abilities; the Foe Archetypes page carries the merc pools and the
   merc worths; ARCHITECTURE.md's fight row.
 - The WP golden and the prompt renders move (the roster's deal draws differently; every merc now fights with an ability).
-- E-0389 is the report-only confirming run of the real sim after the build.
+- E-0390 is the report-only confirming run of the real sim after the build.

@@ -1,4 +1,4 @@
-// E-0389 (copied from E-0387's confirm-build3.ts, D-1109): the same confirming run after the abilities build, report only, no tuning.
+// E-0390 (copied from E-0387's confirm-build3.ts, D-1109): the same confirming run after the abilities build, report only, no tuning.
 // The one change: a merc is built as fightMerc builds it now (R102): the Attack ability (100% on the front foe) at P.foes.cooldown, its
 // hit Y x cd / 1.1 (the place passive) and its damage a second (its HPS) Y / 1.1, x the Whetstone where carried.
 // E-0387 Build 3's one confirming run of the real sim (report only, no tuning): the table's balanced squad (Build 1's confirm.ts) on 3

@@ -1,5 +1,5 @@
 ---
-id: E-0389
+id: E-0390
 title: Confirming run of the real sim after the abilities build (report only)
 date: 2026-11-23
 status: done
@@ -22,7 +22,7 @@ its cause in the code or the math and reported; no tunable is moved from it.
   (100% on the front foe) at `P.foes.cooldown` (2 s), its hit Y × 2 ÷ 1.1 (the place passive), its damage a second Y ÷ 1.1 (its HPS),
   × the Whetstone where carried. Front Melee, the rest Ranged, no crit. 3 generated quests a difficulty at Lv 6/11/16/21; hard and
   nightmare with their counters packed (a) and missing (b).
-- Run from `v5/`: `flock /tmp/airaider-heavy.lock npx tsx ../experiments/E-0389-*/confirm.ts`.
+- Run from `v5/`: `flock /tmp/airaider-heavy.lock npx tsx ../experiments/E-0390-*/confirm.ts`.
 
 ## Result
 
